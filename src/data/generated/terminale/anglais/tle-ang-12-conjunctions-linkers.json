@@ -6,262 +6,443 @@
   "numero_chapitre": 12,
   "titre_chapitre": "Conjunctions, Linking Adverbs and Subordination",
   "duree_heures": 4,
+  "partie": "Part I — Linguistic Competence",
+  "resume_court": "Maitrise complete des mots de liaison et de la subordination en anglais : typologie grammaticale (FANBOYS, subordonnants, adverbes de liaison) et ponctuation, concession (although vs despite), cause, but, consequence, condition (unless, provided that) et cohesion de l essai au BAC.",
   "objectifs_pedagogiques": [
-    "Distinguish coordinating conjunctions (FANBOYS), subordinating conjunctions and linking adverbs",
-    "Use concession, cause, purpose and result linkers with accurate punctuation",
-    "Upgrade Baccalauréat essay cohesion using formal connectors"
+    "Distinguer les trois familles grammaticales de connecteurs (conjonctions de coordination FANBOYS, conjonctions de subordination, adverbes de liaison) et leur ponctuation exacte.",
+    "Maitriser la difference syntaxique fondamentale entre les subordonnants suivis d une proposition (although, because, whereas) et les prepositions suivies d un nom ou d un gerondif (despite, in spite of, because of).",
+    "Exprimer avec precision la cause, le but (to / in order to / so that), la consequence (so / therefore / consequently) et la condition (unless, provided that, as long as, in case).",
+    "Structurer un essai argumentatif fluide et academique pour le Baccalaureat grace a des connecteurs logiques varies et bien ponctues."
   ],
   "prerequis": [
-    "Basic sentence structures (Subject-Verb-Object)",
-    "Simple and compound sentences",
-    "Basic punctuation rules (comma, full stop, semicolon)"
+    "Identification d une proposition independante (Sujet + Verbe conjugue) et d un groupe nominal.",
+    "Connaissance des temps verbaux de base (present simple, futur, modaux can/could/would).",
+    "Notions fondamentales de ponctuation en anglais (virgule, point-virgule, point)."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Choose the grammatically correct sentence:",
+      "options": [
+        "Despite he was tired, he finished his English essay.",
+        "Despite of his tiredness, he finished his English essay.",
+        "Despite his tiredness, he finished his English essay.",
+        "Although his tiredness, he finished his English essay."
+      ],
+      "correctIndex": 2,
+      "explanation": "\"Despite\" est une preposition (jamais suivie de \"of\", jamais suivie directement de Sujet + Verbe) : \"Despite + nom / -ing\"."
+    },
+    {
+      "question": "Complete: \"You will not improve your speaking skills _____ you practise regularly.\"",
+      "options": [
+        "if",
+        "unless",
+        "provided that",
+        "despite"
+      ],
+      "correctIndex": 1,
+      "explanation": "\"Unless\" signifie \"a moins que / si... ne... pas\" et est suivi d un verbe a la forme affirmative."
+    },
+    {
+      "question": "Choose the sentence with correct punctuation for a linking adverb:",
+      "options": [
+        "The exam was challenging, however, most students passed.",
+        "The exam was challenging; however, most students passed.",
+        "The exam was challenging however most students passed.",
+        "The exam was challenging, however most students passed."
+      ],
+      "correctIndex": 1,
+      "explanation": "\"However\" est un adverbe de liaison reliant deux propositions independantes : il exige un point-virgule (ou un point) avant lui et une virgule apres lui (eviter la \"comma splice\")."
+    }
   ],
   "sections": [
     {
-      "titre": "1. Essay Linkers by Logical Function",
+      "titre": "1. Typologie syntaxique et ponctuation : FANBOYS, subordonnants et adverbes de liaison",
       "explication_complete": [
-        "In advanced English writing, particularly in the Baccalauréat essay, the fluidity and logical progression of ideas are paramount. Cohesion is achieved through grammatical linkers that guide the reader through the argumentation. These connectors can be categorized based on their specific logical functions: addition, contrast, concession, cause, purpose, and result.",
-        "Understanding the grammatical category of each linker is vital. Coordinating conjunctions connect words, phrases, or clauses of equal grammatical rank. Subordinating conjunctions introduce dependent clauses, binding them to an independent clause. Linking adverbs (or conjunctive adverbs) are independent words that connect two independent clauses, requiring specific punctuation such as a semicolon or a period.",
-        "For instance, when writing an argumentative essay in Dakar about urbanization or rural exodus, candidates must balance arguments using concession and contrast linkers. Failing to use these transitional elements correctly often leads to disjointed sentences, lowering the overall coherence score of the examination paper."
+        "En Terminale, connaitre la traduction d un mot de liaison ne suffit plus : il faut connaitre sa CATEGORIE GRAMMATICALE, car celle-ci determine a la fois la structure qui suit et la ponctuation obligatoire. Les connecteurs anglais se repartissent en trois grandes familles syntaxiques : les conjonctions de coordination, les conjonctions de subordination et les adverbes de liaison (linking adverbs / conjunctive adverbs).",
+        "Les conjonctions de coordination sont au nombre de sept, faciles a memoriser grace a l acronyme FANBOYS : For (car), And (et), Nor (ni), But (mais), Or (ou), Yet (pourtant), So (donc). Elles relient deux elements de meme rang grammatical. Lorsqu elles relient deux propositions independantes completes, on place generalement une virgule avant la conjonction : \"The road to Saint-Louis was flooded, so the bus took an alternative route.\"",
+        "Les conjonctions de subordination (\"although\", \"because\", \"since\", \"while\", \"whereas\", \"unless\", \"if\", \"so that\", \"until\", \"as soon as\") introduisent une proposition subordonnee (qui contient obligatoirement un Sujet + un Verbe conjugue) et la rattachent a une proposition principale. Regle de ponctuation tres claire : si la subordonnee est en DEBUT de phrase, on met une virgule apres elle (\"Although the test was tough, Awa stayed calm\"). Si la subordonnee est en FIN de phrase, on ne met generalement pas de virgule (\"Awa stayed calm although the test was tough\") — sauf devant \"whereas\" ou \"while\" marquant un fort contraste.",
+        "Les adverbes de liaison (\"however\", \"nevertheless\", \"nonetheless\", \"moreover\", \"furthermore\", \"therefore\", \"consequently\", \"thus\", \"meanwhile\", \"otherwise\", \"in addition\") ne sont PAS des conjonctions : ils ne peuvent pas souder deux propositions independantes a l aide d une simple virgule (cette erreur s appelle la \"comma splice\"). Ils exigent soit un POINT (\". However, ...\"), soit un POINT-VIRGULE (\"; however, ...\") avant eux, et une VIRGULE juste apres eux. Exemple modele : \"Youth unemployment remains a major concern; therefore, vocational training must be expanded.\""
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "The FANBOYS Coordinating Conjunctions",
-          "contenu": "Coordinating conjunctions connect elements of equal syntactic rank. The mnemonic FANBOYS stands for: For, And, Nor, But, Or, Yet, So. They are preceded by a comma when linking two independent clauses.",
-          "conclusion": "Never start a formal sentence with a coordinating conjunction in strict academic writing, although it is acceptable in modern journalistic style."
+          "titre": "Les 3 familles et leur ponctuation exacte",
+          "contenu": "1) FANBOYS (for, and, nor, but, or, yet, so) : Clause 1, so Clause 2. 2) Subordonnants (although, because, unless...) : Sub + S + V, Main Clause. 3) Linking adverbs (however, therefore, moreover...) : Clause 1; however, Clause 2. (ou Clause 1. However, Clause 2.)"
         },
         {
-          "type": "METHODE",
-          "titre": "Punctuation with Linking Adverbs",
-          "contenu": "Linking adverbs like 'however', 'furthermore', 'consequently', and 'therefore' require a semicolon or a full stop before them, and a comma after them when they link two independent clauses.",
-          "conclusion": "Example: 'Rural migration is increasing rapidly; consequently, urban infrastructure in Thiès faces severe strain.'"
-        },
+          "type": "ATTENTION",
+          "titre": "Evitez la \"comma splice\" avec HOWEVER et THEREFORE !",
+          "contenu": "Faux : *\"It rained heavily, however, we attended class.\" -> Correct : \"It rained heavily; however, we attended class.\" OU \"It rained heavily. However, we attended class.\""
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "2. Concession et opposition : although / even though vs despite / in spite of, whereas vs however",
+      "explication_complete": [
+        "La concession (reconnaître un fait qui pourrait s opposer a la conclusion) est le pivot de toute argumentation nuancee au BAC, et le couple \"although / despite\" est l un des exercices de reecriture les plus frequents de l examen. La regle syntaxique est absolue : \"although\", \"though\" et \"even though\" (plus emphatique) sont des conjonctions de subordination suivies de SUJET + VERBE (\"Although Senegal faces climate challenges, renewable energy projects are expanding\").",
+        "A l inverse, \"despite\" et \"in spite of\" sont des PREPOSITIONS : elles sont suivies d un NOM, d un pronom ou d un verbe en \"-ING\" (gerondif), JAMAIS directement de Sujet + Verbe. Exemple : \"Despite the climate challenges, renewable energy projects are expanding\" ; \"In spite of working long hours, he always finds time to read.\" Deux fautes classiques a bannir absolument : ne JAMAIS ecrire *\"despite of\" (c est \"despite\" seul ou \"in spite of\") ; et si vous devez inserer une proposition complete apres \"despite / in spite of\", utilisez la passerelle obligatoire \"the fact that\" (\"Despite the fact that he was exhausted, he finished his revision\").",
+        "Pour exprimer une opposition directe (comparaison de deux realites contrastees sans idee de surprise), on emploie les subordonnants \"whereas\" ou \"while\" (\"alors que / tandis que\") : \"Dakar is densely populated, whereas Tambacounda has vast open spaces.\" Pour exprimer un contraste fort entre deux phrases independantes, on utilise les adverbes de liaison \"However,\", \"Nevertheless,\", \"Nonetheless,\", \"Yet,\" ou \"On the other hand,\".",
+        "Enfin, retenez deux tournures concessives de niveau avance qui impressionnent les correcteurs du BAC : 1) \"No matter + wh-word\" (\"No matter how difficult the exam is, never give up\") ; 2) \"Adjectif + as / though + Sujet + Verbe\" (\"Difficult though the task may seem, it is achievable\" = \"Aussi difficile que la tache puisse paraitre...\")."
+      ],
+      "encadres": [
         {
           "type": "EXEMPLE_RESOLU",
-          "titre": "Analyzing Logical Functions",
-          "contenu": "Task: Choose the appropriate linker for the sentence: '... economic hardships, many young Senegalese choose to emigrate.' Options: A) Although, B) Because of, C) Therefore.",
-          "conclusion": "Solution: Option B ('Because of'). 'Economic hardships' is a noun phrase, not a clause, so it requires a prepositional linker of cause followed by a noun, not a subordinating conjunction."
+          "titre": "Transformer ALTHOUGH en DESPITE / IN SPITE OF",
+          "contenu": "Depart : \"Although the weather was extremely hot, the farmers continued working.\" -> 1) Avec nom : \"Despite the extreme heat, the farmers continued working.\" -> 2) Avec -ing (si meme sujet) : \"Despite being tired, Moussa kept revising.\" -> 3) Avec \"the fact that\" : \"In spite of the fact that the weather was extremely hot, ...\""
         },
         {
           "type": "ATTENTION",
-          "titre": "Common Confusion: Although vs. Despite",
-          "contenu": "'Although' is a subordinating conjunction followed by a subject and a verb (e.g., 'Although it rained...'). 'Despite' and 'In spite of' are prepositions followed by a noun phrase or a gerund (e.g., 'Despite the rain...').",
-          "conclusion": "Mixing these up is a frequent penalty error in the Baccalauréat essay."
+          "titre": "Deux erreurs fatales a eliminer definitivement",
+          "contenu": "1) *\"Despite of\" n existe pas ! Ecrivez DESPITE (sans of) ou IN SPITE OF (en 3 mots). 2) Ne combinez JAMAIS \"Although\" et \"but\" dans la meme phrase (*\"Although he studied hard, but he failed\" -> supprimez \"but\")."
         }
       ],
-      "formules": [
-        "Subordinating Conjunction + Subject + Verb, Independent Clause",
-        "Independent Clause + Subordinating Conjunction + Subject + Verb",
-        "Independent Clause; Linking Adverb, + Independent Clause"
-      ]
+      "formules": []
     },
     {
-      "titre": "2. Concession, Contrast and Cause",
+      "titre": "3. Cause, but (purpose) et consequence (result)",
       "explication_complete": [
-        "Expressing concession and contrast is essential for a balanced essay. Concession involves acknowledging an opposing viewpoint before refuting it or presenting a contrasting reality. Common subordinating conjunctions for concession include 'although', 'even though', and 'though'. Prepositional alternatives include 'despite' and 'in spite of'.",
-        "Contrast, on the other hand, highlights differences between two distinct ideas without necessarily implying an unexpected outcome. Linkers such as 'whereas', 'while', 'conversely', and 'on the other hand' are standard tools for this purpose. For instance, comparing the economic realities of Dakar with those of rural regions in Saint-Louis lends itself perfectly to contrast structures.",
-        "Cause and effect relationships demand absolute precision. To explain why phenomena occur—such as climate change affecting agricultural yields in Senegal—students must differentiate between subordinating conjunctions of cause ('because', 'since', 'as') and prepositional equivalents ('because of', 'due to', 'owing to')."
+        "Pour exprimer la CAUSE, on retrouve la meme opposition fondamentale entre conjonctions (+ Sujet + Verbe) et prepositions (+ Nom / -ing). Les conjonctions de cause sont \"because\", \"since\" et \"as\" (\"Since\" et \"as\" se placent tres souvent en tete de phrase pour une cause deja connue : \"Since the exam starts at 8 a.m., we must leave early\"). Les prepositions de cause sont \"because of\", \"due to\", \"owing to\" et \"thanks to\" (pour une cause positive) : \"The match was postponed due to heavy rain\" ; \"Thanks to her determination, she won the scholarship.\" Attention : ne jamais utiliser \"because\" devant un simple nom (*\"because the rain\" est faux ; il faut \"because of the rain\").",
+        "Pour exprimer le BUT (purpose), la structure depend de l identite des sujets. Lorsque les deux actions ont le MEME sujet, on utilise l infinitif de but : \"to\", \"in order to\" (plus formel) ou \"so as to\" + Base Verbale (\"She attends extra classes in order to master essay writing\"). A la forme negative (\"pour ne pas\"), on ne dit JAMAIS *\"not to\" seul en debut ou milieu de phrase : on emploie obligatoirement \"in order not to\" ou \"so as not to\" (\"He left early so as not to miss the TER\").",
+        "Lorsque les deux propositions ont des sujets DIFFERENTS (ou quand on veut utiliser un modal), on emploie \"so that\" ou \"in order that\" suivi de SUJET + MODAL (\"can / will / may\" apres un present ou futur ; \"could / would / might\" apres un passe) : \"The teacher spoke slowly so that every student could take clear notes.\" Notez aussi \"for + -ing\" qui exprime la fonction generale d un objet (\"A thermometer is used for measuring temperature\"), mais JAMAIS le but d une action humaine specifique (on dit \"I went to Dakar to see my uncle\", jamais *\"for seeing\").",
+        "Pour exprimer la CONSEQUENCE (result), on dispose de la conjonction de coordination \"so\" (\"He forgot his ID card, so he had to go back home\"), des adverbes de liaison formels \"therefore\", \"consequently\", \"thus\", \"hence\", \"as a result\" (precedes d un point ou point-virgule), ainsi que des structures correlatives \"so + adj + that\" et \"such + (a/an) + adj + nom + that\" vues au chapitre precedent."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "Expressing Cause",
-          "contenu": "Use 'because', 'since', or 'as' before a full clause (Subject + Verb). Use 'because of', 'due to', or 'owing to' before a noun phrase or gerund.",
-          "conclusion": "Mastery of this distinction guarantees error-free syntax in exam papers."
+          "titre": "Cause vs But : choisir la bonne structure syntaxique",
+          "contenu": "CAUSE : because / since / as + S + V | because of / due to / owing to / thanks to + Nom/-ing. BUT : to / in order to / so as (not) to + BV (meme sujet) | so that + S + can/could/will/would + BV (sujets differents ou modal)."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Ne traduisez pas \"pour + verbe\" par \"for + -ing\" !",
+          "contenu": "Faux : *\"She studies hard for passing the BAC.\" -> Correct : \"She studies hard (in order) to pass the BAC.\" (\"For + -ing\" sert uniquement a decrire la fonction d un outil : \"This app is for revising lessons\")."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "4. Condition, temps et architecture cohésive de l essai au BAC",
+      "explication_complete": [
+        "Au-dela de \"if\", l anglais dispose de subordonnants de condition tres precieux pour les exercices de reecriture et les essais. \"Unless\" signifie \"if ... not\" (\"a moins que / si... ne... pas\") et est suivi d un verbe AFFIRMATIF : \"Unless we protect our coastline, erosion will worsen\" (= \"If we do not protect...\"). \"Provided (that)\", \"providing (that)\" et \"as long as\" signifient \"a condition que / pourvu que\" (\"You can borrow my notes provided that you return them tomorrow\"). \"In case\" signifie \"au cas ou\" (precaution prise AVANT un evenement eventuel : \"Take an umbrella in case it rains\", a ne pas confondre avec \"if\").",
+        "Une regle temporelle majeure regit TOUS les subordonnants de temps (\"when\", \"as soon as\", \"until / till\", \"before\", \"after\", \"once\", \"by the time\") et de condition (\"if\", \"unless\", \"as long as\", \"provided that\", \"in case\") lorsqu on parle de l avenir : on n emploie JAMAIS \"will\" juste apres le subordonnant ! On utilise le PRESENT SIMPLE (ou le present perfect) dans la subordonnee, et \"will\" uniquement dans la principale : \"As soon as the results ARE announced, I will call my parents\" (JAMAIS *\"as soon as the results will be announced\").",
+        "Dans l epreuve d Essay Writing du BAC Senegal, la qualite des connecteurs logiques compte directement dans le bareme de coherence et de cohesion. Plutot que de repeter \"and\", \"but\" et \"because\", organisez systematiquement votre essai autour d une architecture claire : Introduction / Amorces (\"First of all,\", \"To begin with,\") ; Addition d arguments (\"Furthermore,\", \"Moreover,\", \"In addition,\", \"Besides,\") ; Exemplification (\"For instance,\", \"For example,\", \"Such as\", \"Namely\") ; Concession et nuance (\"Admittedly,\", \"Although...\", \"Despite...\", \"However,\", \"Nevertheless,\", \"On the other hand,\") ; Cause/Consequence (\"Because of...\", \"Consequently,\", \"Therefore,\", \"As a result,\") ; Conclusion (\"To conclude,\", \"In conclusion,\", \"All things considered,\", \"Ultimately,\").",
+        "Gardez cependant une regle de mesure stylistique : la cohesion ne consiste pas a empiler un connecteur en debut de chaque phrase. Un essai excellent alterne des phrases reliees par la subordination (\"Although...\", \"Because...\", \"Whereas...\"), des adverbes de liaison bien ponctues (\"; therefore,\") et des phrases courtes et percutantes qui font progresser la demonstration."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Pas de futur (WILL) apres les subordonnants de temps et de condition !",
+          "contenu": "Apres when, as soon as, until, before, after, once, if, unless, provided that, in case -> PRESENT SIMPLE pour renvoyer au futur. Ex. : \"I will wait here until the rain STOPS.\" / \"We will succeed provided that we WORK together.\""
         },
         {
           "type": "METHODE",
-          "titre": "Structuring a Concessive Argument",
-          "contenu": "Step 1: Introduce the counter-argument using 'While it is true that...'. Step 2: Introduce your rebuttal using 'Nevertheless, one must consider...'.",
-          "conclusion": "This method ensures diplomatic and academically sound argumentation."
+          "titre": "Boite a outils des connecteurs pour l essai du BAC",
+          "contenu": "Ajouter : Furthermore, Moreover, In addition | Nuancer : However, Nevertheless, On the other hand, Whereas | Illustrer : For instance, Such as | Conclure : Therefore, Consequently, All things considered, Ultimately."
         }
       ],
-      "formules": [
-        "Despite + Noun Phrase, Independent Clause",
-        "Because + Subject + Verb, Independent Clause",
-        "Due to + Noun Phrase, Independent Clause"
-      ]
-    },
-    {
-      "titre": "3. Purpose and Result in Advanced Discourse",
-      "explication_complete": [
-        "Demonstrating the objective behind an action requires specific purpose linkers. In academic essays discussing public policies or educational reforms in Senegal, expressions like 'in order to', 'so as to', and 'so that' are indispensable.",
-        "'In order to' and 'so as to' are followed by the base form of a verb (infinitive), provided the subject of both clauses is the same. When the subjects differ, 'so that' followed by a modal auxiliary (such as 'can', 'could', 'will', 'would') is mandatory.",
-        "Result linkers denote the consequence of an action or state. Words such as 'therefore', 'consequently', 'as a result', and structures involving 'so... that' or 'such... that' allow candidates to clearly articulate outcomes, enhancing the logical rigor of their prose."
-      ],
-      "encadres": [
-        {
-          "type": "REGLE",
-          "titre": "Expressing Purpose with Different Subjects",
-          "contenu": "When the actor of the main clause and the subordinate clause are different, use 'so that' + subject + modal verb (can/could/will/would).",
-          "conclusion": "Example: 'The government invested in digital infrastructure so that students in remote areas could access online courses.'"
-        },
-        {
-          "type": "ATTENTION",
-          "titre": "Infinitive of Purpose",
-          "contenu": "Never use 'to' alone after a noun to express purpose in formal writing when 'in order to' is more explicit, though the bare infinitive is acceptable after verbs of motion.",
-          "conclusion": "Precision elevates the register of the essay."
-        }
-      ],
-      "formules": [
-        "Subject + Verb + In order to + Base Verb",
-        "Subject + Verb + So that + Subject + Modal + Base Verb",
-        "Cause + Consequently, + Result"
-      ]
+      "formules": []
     }
   ],
   "exercices": [
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Choosing the Correct Subordinator or Preposition",
-      "enonce": "Complete the following sentences set in a Senegalese context by selecting the appropriate connector: although, despite, because, because of, in order to. 1. ... the high cost of living in Dakar, many families manage to save money. 2. The match was postponed ... heavy rainfall in the stadium. 3. Young entrepreneurs work hard ... they can achieve financial independence. 4. ... it was late, the students remained in the library.",
+      "titre": "Choisir le bon connecteur selon la syntaxe et le sens",
+      "enonce": "Choose the correct connector in each sentence:\n1. (Although / Despite) the high cost of textbooks, the school library provides free access to all students.\n2. (Because / Because of) heavy traffic on the VDN, we arrived ten minutes late.\n3. She revised every evening (for / in order to) get a distinction at the Baccalaureat.\n4. The coach spoke loudly (so that / so as to) all the players could hear his instructions.\n5. You will miss the first bus (if / unless) you wake up before 6 a.m.\n6. Take some extra pens with you (if / in case) one of them stops working during the exam.",
       "corrige_etapes": [
-        "Analyze the grammatical structure following the blank space in each sentence.",
-        "Sentence 1: '... the high cost of living' is a noun phrase; therefore, use the preposition 'Despite'.",
-        "Sentence 2: '... heavy rainfall' is a noun phrase denoting cause; use 'Due to' or 'Because of'.",
-        "Sentence 3: '... they can achieve financial independence' is a full clause with a different subject and a modal verb expressing purpose; use 'So that'.",
-        "Sentence 4: '... it was late' is a full clause (Subject + Verb); use the subordinating conjunction 'Although'."
+        "1. Despite : suivi d un groupe nominal (\"the high cost of textbooks\").",
+        "2. Because of : suivi d un groupe nominal (\"heavy traffic\").",
+        "3. in order to : but avec le meme sujet + base verbale (\"get\").",
+        "4. so that : but avec deux sujets differents (\"the coach\" / \"all the players\") + modal \"could\".",
+        "5. unless : \"a moins que tu ne te reveilles avant 6h\".",
+        "6. in case : precaution prise a l avance (\"au cas ou\")."
       ],
       "necessite_schema": false
     },
     {
       "numero": 2,
       "type": "Application",
-      "titre": "Transforming Contrast Structures",
-      "enonce": "Rewrite the following sentences using the word given in parentheses, ensuring proper punctuation and grammatical transformation. 1. Although tourism generates significant revenue, it also causes environmental issues in Saly. (Despite) 2. He studied rigorously; consequently, he passed his Baccalauréat with honors. (Because)",
+      "titre": "Ponctuation, temps apres subordonnants et negation de but",
+      "enonce": "Complete or correct each sentence carefully:\n1. As soon as Fatou _____ (receive) her university admission letter, she will inform her family.\n2. He spoke quietly _____ (so as / not / wake) the baby.\n3. We can organize the debate outdoors _____ (provided that / unless) it does not rain.\n4. Dakar has a mild coastal climate, _____ (whereas / despite) Matam is much hotter and drier.\n5. Wait here until the examiner _____ (tell) you to turn over the exam paper.\n6. Punctuate correctly: \"Solar energy requires an initial investment however it saves money in the long run.\"",
       "corrige_etapes": [
-        "For sentence 1, convert the concessive clause into a noun phrase. 'Although tourism generates significant revenue' becomes 'Despite the significant revenue generated by tourism'.",
-        "For sentence 2, transform the linking adverb structure into a causal subordinating clause using 'Because'. 'He passed his Baccalauréat with honors because he studied rigorously.'"
+        "1. receives (ou \"has received\") : present simple apres \"as soon as\" pour un fait futur (jamais \"will receive\").",
+        "2. so as not to wake (ou \"in order not to wake\") : but negatif.",
+        "3. provided that : \"a condition qu il ne pleuve pas\".",
+        "4. whereas : opposition directe entre deux propositions completes.",
+        "5. tells : present simple apres \"until\" pour un fait futur.",
+        "6. \"Solar energy requires an initial investment; however, it saves money in the long run.\" (Ou point avant \"However,\")."
       ],
       "necessite_schema": false
     },
     {
       "numero": 3,
       "type": "Approfondissement",
-      "titre": "Paragraph Cohesion Repair",
-      "enonce": "Read the following paragraph about renewable energy in Senegal and insert appropriate linking adverbs (furthermore, however, consequently, for instance) in the blank spaces: Solar energy is expanding rapidly across rural communities. (1) ..., wind power projects are being developed along the coastal areas. Critics argue that initial installation costs are prohibitive. (2) ..., long-term economic benefits outweigh these initial expenses. (3) ..., electricity access has transformed local cottage industries in remote villages.",
+      "titre": "Reecritures classiques du BAC (Although/Despite, If/Unless, So that/In order to)",
+      "enonce": "Rewrite each sentence as indicated without changing its meaning:\n1. Although the road was in bad condition, the driver reached Ziguinchor safely.\n-> Despite ________________________________________________.\n2. If Senegal does not invest more in vocational schools, youth unemployment will persist.\n-> Unless ________________________________________________.\n3. The football match was cancelled because it rained heavily.\n-> Owing to ________________________________________________.\n4. Moussa saved part of his allowance every month so that he could buy a laptop.\n-> Moussa saved part of his allowance every month in order ________________________________________________.\n5. Despite being nervous before the oral exam, Awa spoke with remarkable confidence.\n-> Even though ________________________________________________.\n6. You can use the science laboratory only if you follow all safety rules.\n-> You can use the science laboratory as long as ________________________________________________.",
       "corrige_etapes": [
-        "Analyze the logical relation in sentence 1: adding an additional point about wind power. Insert 'Furthermore' or 'In addition'.",
-        "Analyze sentence 2: expressing a contrast with the critics' argument. Insert 'However'.",
-        "Analyze sentence 3: providing an example of the long-term benefits mentioned previously. Insert 'For instance'."
+        "1. Despite the bad condition of the road (ou \"Despite the fact that the road was in bad condition\"), the driver reached Ziguinchor safely.",
+        "2. Unless Senegal invests more in vocational schools, youth unemployment will persist. (Verbe affirmatif apres \"unless\" !).",
+        "3. Owing to the heavy rain, the football match was cancelled.",
+        "4. Moussa saved part of his allowance every month in order to buy a laptop.",
+        "5. Even though Awa / she was nervous before the oral exam, she / Awa spoke with remarkable confidence.",
+        "6. You can use the science laboratory as long as you follow all safety rules."
       ],
       "necessite_schema": false
     },
     {
       "numero": 4,
-      "type": "Sujet_Examen",
-      "titre": "Baccalauréat Essay Linker Integration",
-      "enonce": "Integrate formal connectors of concession, result, and addition into this Baccalauréat essay excerpt on globalization and local traditions: 'Globalization homogenizes cultural expressions worldwide. Local communities struggle to preserve their ancestral heritage. Governments must implement protective cultural policies.'",
+      "type": "Approfondissement",
+      "titre": "Correction d erreurs de connecteurs dans des copies d eleves",
+      "enonce": "Spot and correct the mistake in each sentence:\n1. Although he revised all night, but he forgot several irregular verbs.\n2. Despite of the noise in the street, I managed to concentrate on my homework.\n3. We will leave for Saint-Louis as soon as my father will finish work.\n4. She took a taxi for arriving on time at the examination centre.\n5. The novel is very long, therefore, some students struggle to finish it.\n6. Unless you don't wear your school uniform, you won't be allowed into the compound.",
       "corrige_etapes": [
-        "Identify where concession is needed between globalization and local struggles: 'While globalization homogenizes cultural expressions worldwide, local communities struggle to preserve their ancestral heritage.'",
-        "Identify where result or addition is needed before government action: 'Consequently, governments must implement protective cultural policies to safeguard national identity.'"
+        "1. Although he revised all night, he forgot several irregular verbs. (Supprimer \"but\" : jamais \"although... but\").",
+        "2. Despite the noise (ou \"In spite of the noise\") in the street, I managed to concentrate on my homework. (Jamais *\"despite of\").",
+        "3. We will leave for Saint-Louis as soon as my father FINISHES work. (Pas de \"will\" apres \"as soon as\").",
+        "4. She took a taxi (in order) TO ARRIVE on time at the examination centre. (Pas de \"for + -ing\" pour le but d une action).",
+        "5. The novel is very long; therefore, some students struggle to finish it. (Point-virgule ou point avant \"therefore\", pas de virgule seule).",
+        "6. Unless you WEAR your school uniform, you won't be allowed into the compound. (\"Unless\" = \"if... not\", donc verbe affirmatif)."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "BAC Senegal — Linguistic Competence (Conjunctions, Linkers & Subordination)",
+      "enonce": "I. Fill in the blanks with the most appropriate connector from the list (use each once): although, despite, therefore, unless, whereas, so that, due to, provided that (4 pts):\n(1) _____ rapid urbanization brings economic growth, it also creates major environmental challenges. In Dakar, many families struggle with traffic congestion (2) _____ the rising number of private vehicles. (3) _____ the government's recent investments in public transport, air pollution remains a serious issue. Green spaces are abundant in Casamance, (4) _____ concrete dominates much of the capital. City planners must plant more trees (5) _____ urban neighbourhoods can stay cooler during the dry season. (6) _____ citizens change their daily habits, waste management will remain difficult. (7) _____, environmental education should start in primary school. Senegal can build sustainable cities, (8) _____ both authorities and communities act responsibly.\n\nII. Rewrite the sentences as started (4 pts):\n1. In spite of his young age, he leads a successful agricultural cooperative.\n-> Although ________________________________________________.\n2. She set two alarms so that she would not oversleep on exam day.\n-> She set two alarms so as ________________________________________________.\n3. Because the power failed, the students had to study by candlelight.\n-> Because of ________________________________________________.\n4. If you do not check your punctuation, you will lose marks in the essay.\n-> Unless ________________________________________________.",
+      "corrige_etapes": [
+        "Partie I : (1) Although ; (2) due to ; (3) Despite ; (4) whereas ; (5) so that ; (6) Unless ; (7) Therefore ; (8) provided that.",
+        "Partie II.1 : Although he is young, he leads a successful agricultural cooperative.",
+        "Partie II.2 : She set two alarms so as not to oversleep on exam day.",
+        "Partie II.3 : Because of the power failure, the students had to study by candlelight.",
+        "Partie II.4 : Unless you check your punctuation, you will lose marks in the essay."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "BAC Senegal — Essay Writing (Full Cohesive Argumentative Essay)",
+      "enonce": "Topic (180-220 words): \"Brain drain — the emigration of skilled young graduates to foreign countries — is a major challenge for Senegal and Africa. Discuss the causes of this phenomenon and suggest realistic solutions.\"\nRequirement: Structure your essay clearly using a wide range of accurately punctuated linkers (concession, contrast, cause, purpose, result, and condition: although/despite, because of/due to, however/therefore, so that/in order to, unless/provided that).",
+      "corrige_etapes": [
+        "Etape 1 — Plan de l essai : Introduction (definition du \"brain drain\" et enjeu pour l Afrique) ; Paragraphe 1 (causes economiques et professionnelles) ; Paragraphe 2 (solutions concretes et realistes) ; Conclusion (condition de reussite pour l avenir).",
+        "Etape 2 — Modele redige (environ 195 mots) : \"In recent decades, brain drain has become one of the most pressing challenges facing Senegal and many other African nations. Although our universities train thousands of talented doctors, engineers, and teachers every year, a significant proportion choose to emigrate after graduation. This trend occurs primarily because of limited local job prospects, lower salaries, and inadequate research facilities. Moreover, some young professionals leave in order to gain international experience and support their families back home. However, the long-term cost for developing countries is severe; consequently, urgent solutions are needed. First, governments must improve working conditions and modernize hospitals and laboratories so that skilled graduates see a viable future at home. In addition, public authorities should promote entrepreneurship through fair loans and tax incentives. Furthermore, rather than viewing the diaspora solely as a loss, Senegal can build partnerships with expatriate experts, whereas rigid administrative barriers should be removed to encourage their return. Despite these complex economic obstacles, reversing brain drain is achievable. Ultimately, unless African nations create environments where merit is rewarded, talented youth will continue to leave; however, provided that bold reforms are implemented, young graduates will gladly stay and build the continent's future.\"",
+        "Etape 3 — Verification de la cohesion : Concession (\"Although...\", \"Despite...\") ; Cause (\"because of...\") ; Addition (\"Moreover,\", \"In addition,\", \"Furthermore,\") ; But (\"in order to...\", \"so that...\") ; Contraste/Opposition (\"However,\", \"whereas...\") ; Consequence (\"; consequently,\") ; Condition (\"unless...\", \"provided that...\") ; Ponctuation rigoureuse sans aucune \"comma splice\"."
       ],
       "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "Which of the following linkers expresses concession and is followed by a noun phrase?",
+      "question": "Complete: \"_____ the heavy rain, the students arrived at school on time.\"",
       "options": [
         "Although",
+        "Even though",
         "Despite",
-        "Because",
-        "Therefore"
-      ],
-      "correctIndex": 1,
-      "explanation": "'Despite' is a preposition of concession followed by a noun phrase, whereas 'although' is followed by a clause."
-    },
-    {
-      "question": "What punctuation is standard before a linking adverb when connecting two independent clauses?",
-      "options": [
-        "A comma only",
-        "A colon",
-        "A semicolon",
-        "No punctuation"
+        "Despite of"
       ],
       "correctIndex": 2,
-      "explanation": "Linking adverbs joining two independent clauses require a semicolon before them and a comma after them."
+      "explanation": "Devant un groupe nominal (\"the heavy rain\"), on emploie la preposition \"Despite\" (jamais *\"Despite of\")."
     },
     {
-      "question": "Choose the correct completion: 'He moved to Thiès ... find better employment opportunities.'",
+      "question": "Complete: \"_____ he had studied very hard, he felt nervous before the oral test.\"",
       "options": [
-        "so that",
-        "in order to",
-        "because",
-        "although"
-      ],
-      "correctIndex": 1,
-      "explanation": "'In order to' is followed by a base verb to express purpose when subjects match."
-    },
-    {
-      "question": "Which conjunction belongs to the FANBOYS group?",
-      "options": [
-        "However",
-        "Yet",
+        "Despite",
+        "In spite of",
         "Although",
-        "Because"
+        "Because of"
       ],
-      "correctIndex": 1,
-      "explanation": "'Yet' is part of the FANBOYS coordinating conjunctions (For, And, Nor, But, Or, Yet, So)."
+      "correctIndex": 2,
+      "explanation": "Devant une proposition complete (\"he had studied\"), on emploie la conjonction \"Although\"."
     },
     {
-      "question": "Identify the error in: 'Despite he was tired, he finished his assignment.'",
+      "question": "Complete: \"The flight was delayed _____ a technical problem.\"",
       "options": [
-        "The use of 'Despite' instead of 'Although'",
-        "The verb tense of 'was'",
-        "The absence of a semicolon",
-        "There is no error"
+        "because",
+        "since",
+        "due to",
+        "as"
       ],
-      "correctIndex": 0,
-      "explanation": "'Despite' cannot be followed directly by a subject and verb; 'Although' or 'Even though' must be used instead."
+      "correctIndex": 2,
+      "explanation": "Devant un groupe nominal (\"a technical problem\"), on emploie la preposition \"due to\" (ou \"because of\")."
     },
     {
-      "question": "Which connector introduces a result?",
+      "question": "Complete: \"She wrote down the new vocabulary _____ forget it.\"",
       "options": [
-        "Furthermore",
-        "Consequently",
-        "Whereas",
-        "Unless"
+        "for not",
+        "not to",
+        "so as not to",
+        "so that not"
+      ],
+      "correctIndex": 2,
+      "explanation": "Pour exprimer un but negatif avec le meme sujet, on utilise \"so as not to\" ou \"in order not to\"."
+    },
+    {
+      "question": "Complete: \"I explained the rule clearly _____ everyone could follow.\"",
+      "options": [
+        "in order to",
+        "so as to",
+        "so that",
+        "for"
+      ],
+      "correctIndex": 2,
+      "explanation": "Deux sujets differents (\"I\" / \"everyone\") + modal (\"could\") -> \"so that\"."
+    },
+    {
+      "question": "Complete: \"We cannot start the experiment _____ the teacher arrives.\"",
+      "options": [
+        "unless",
+        "provided that",
+        "until",
+        "despite"
+      ],
+      "correctIndex": 2,
+      "explanation": "\"Until\" exprime la limite temporelle (\"jusqu a ce que le professeur arrive\")."
+    },
+    {
+      "question": "Complete: \"_____ you revise your grammar regularly, you will make rapid progress.\"",
+      "options": [
+        "Unless",
+        "Provided that",
+        "Despite",
+        "Whereas"
       ],
       "correctIndex": 1,
-      "explanation": "'Consequently' indicates that the second clause is a direct result of the first."
+      "explanation": "\"Provided that\" signifie \"a condition que / pourvu que\"."
+    },
+    {
+      "question": "Complete: \"I will call you as soon as I _____ at Dakar airport.\"",
+      "options": [
+        "will arrive",
+        "arrived",
+        "arrive",
+        "would arrive"
+      ],
+      "correctIndex": 2,
+      "explanation": "Jamais de \"will\" apres un subordonnant de temps (\"as soon as\") : on emploie le present simple (\"arrive\")."
+    },
+    {
+      "question": "Which sentence is punctuated CORRECTLY?",
+      "options": [
+        "He wanted to study medicine, therefore, he chose Terminale S.",
+        "He wanted to study medicine; therefore, he chose Terminale S.",
+        "He wanted to study medicine therefore he chose Terminale S.",
+        "He wanted to study medicine, therefore he chose Terminale S."
+      ],
+      "correctIndex": 1,
+      "explanation": "\"Therefore\" est un adverbe de liaison : il demande un point-virgule (ou un point) avant lui et une virgule apres."
+    },
+    {
+      "question": "Complete: \"Northern Senegal is mostly arid, _____ Casamance in the south is lush and green.\"",
+      "options": [
+        "despite",
+        "therefore",
+        "whereas",
+        "unless"
+      ],
+      "correctIndex": 2,
+      "explanation": "\"Whereas\" introduit une opposition directe entre deux realites contrastees."
+    },
+    {
+      "question": "Complete: \"_____ you leave immediately, you will miss the train to Diamniadio.\"",
+      "options": [
+        "If",
+        "Unless",
+        "As long as",
+        "Provided that"
+      ],
+      "correctIndex": 1,
+      "explanation": "\"Unless you leave immediately\" = \"Si tu ne pars pas immediatement\"."
+    },
+    {
+      "question": "Choose the ONLY grammatically correct sentence:",
+      "options": [
+        "Although the book was long, but I enjoyed every chapter.",
+        "In spite of he was ill, he took the final exam.",
+        "Despite the fact that he was ill, he took the final exam.",
+        "She went to the library for borrowing a dictionary."
+      ],
+      "correctIndex": 2,
+      "explanation": "C est correcte (\"Despite the fact that + S + V\"). A combine although+but, B met S+V apres in spite of, D utilise for+-ing pour le but."
     }
   ],
   "fiche_memo": [
-    "Coordinating conjunctions (FANBOYS) connect grammatically equal elements.",
-    "Subordinating conjunctions introduce dependent clauses and require a subject and verb.",
-    "Linking adverbs require a semicolon before them when bridging independent clauses.",
-    "Use 'despite' or 'in spite of' before noun phrases; use 'although' before clauses.",
-    "Express purpose using 'in order to' for infinitives or 'so that' for clauses with modal verbs.",
-    "Distinguish cause connectors: 'because' + clause vs 'because of' + noun phrase."
+    "FANBOYS (for, and, nor, but, or, yet, so) relient deux propositions avec une virgule avant eux.",
+    "Linking adverbs (however, therefore, moreover, consequently, nevertheless) : JAMAIS de virgule seule devant eux -> utilisez \";\" ou \".\" avant, et \",\" apres.",
+    "Concession : although / though / even though + S + V (jamais suivi de \"but\") | despite / in spite of + Nom / -ing / the fact that (jamais *\"despite of\").",
+    "Cause : because / since / as + S + V | because of / due to / owing to / thanks to + Nom / -ing.",
+    "But : (in order / so as) to + BV (negatif : so as not to / in order not to) | so that + S + modal (can/could/will/would). Jamais \"for + -ing\" pour le but d une action.",
+    "Condition : unless = if... not (+ verbe AFFIRMATIF) ; provided that / as long as = a condition que ; in case = au cas ou (precaution).",
+    "Temps / Condition au futur : JAMAIS de \"will\" apres when, as soon as, until, before, after, if, unless, provided that -> PRESENT SIMPLE.",
+    "Dans l essai du BAC, variez les connecteurs (Furthermore, However, Whereas, Consequently, Ultimately) sans surcharger chaque phrase."
   ],
   "lexique": [
     {
+      "terme": "Coordinating conjunction (FANBOYS)",
+      "definition": "Conjonction reliant deux elements de meme rang grammatical : for, and, nor, but, or, yet, so."
+    },
+    {
+      "terme": "Subordinating conjunction",
+      "definition": "Conjonction introduisant une proposition subordonnee (S + V) : although, because, whereas, unless, so that, until."
+    },
+    {
+      "terme": "Linking adverb (conjunctive adverb)",
+      "definition": "Adverbe assurant la transition logique entre deux phrases independantes (however, therefore, moreover, nevertheless)."
+    },
+    {
+      "terme": "Comma splice",
+      "definition": "Faute de ponctuation consistant a relier deux propositions independantes par une simple virgule ou par \", however,\"."
+    },
+    {
       "terme": "Concession",
-      "definition": "A rhetorical device used to acknowledge an opposing point before presenting a counter-argument."
+      "definition": "Rapport logique reconnaissant un fait oppose sans annuler l idee principale (although, despite, nevertheless)."
     },
     {
-      "terme": "Cohesion",
-      "definition": "The grammatical and lexical linking within a text that holds it together and gives it meaning."
+      "terme": "Purpose clause",
+      "definition": "Proposition exprimant le but d une action (in order to, so as not to, so that + modal)."
     },
     {
-      "terme": "Subordinating Conjunction",
-      "definition": "A word that connects an independent clause to a dependent clause."
+      "terme": "Conditional subordinator",
+      "definition": "Connecteur introduisant une condition (if, unless, provided that, as long as, in case)."
     },
     {
-      "terme": "Linking Adverb",
-      "definition": "An adverb that connects ideas between independent clauses, establishing logical transitions."
+      "terme": "Essay cohesion",
+      "definition": "Enchainement fluide et logique des idees d un texte grace aux connecteurs et a la ponctuation."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Concession",
+      "front": "Quelle est la difference syntaxique entre ALTHOUGH et DESPITE ?",
+      "back": "ALTHOUGH + Sujet + Verbe (\"Although it rained\"). DESPITE / IN SPITE OF + Nom, -ing ou \"the fact that\" (\"Despite the rain\"). Jamais *\"despite of\"."
     },
     {
-      "terme": "Prepositional Phrase",
-      "definition": "A series of words consisting of a preposition and its object, functioning as a modifier or noun equivalent."
+      "tag": "Ponctuation",
+      "front": "Corrigez : \"The task was difficult, however, they succeeded.\"",
+      "back": "\"The task was difficult; however, they succeeded.\" (Ou point avant \"However,\" — eviter la comma splice)."
+    },
+    {
+      "tag": "Condition",
+      "front": "Transformez avec UNLESS : \"If you don't revise, you will fail.\"",
+      "back": "\"Unless you revise, you will fail.\" (\"Unless\" contient deja la negation -> verbe affirmatif)."
+    },
+    {
+      "tag": "But",
+      "front": "Comment dire \"pour ne pas rater le bus\" en anglais ?",
+      "back": "\"so as not to miss the bus\" ou \"in order not to miss the bus\" (jamais *\"for not missing\")."
+    },
+    {
+      "tag": "Temps futur",
+      "front": "Corrigez : \"I will text you as soon as I will arrive in Thies.\"",
+      "back": "\"I will text you as soon as I ARRIVE in Thies.\" (Present simple apres les subordonnants de temps)."
+    },
+    {
+      "tag": "Cause",
+      "front": "Choisissez BECAUSE ou BECAUSE OF : \"We stayed inside ___ the storm\" / \"___ it was storming\".",
+      "back": "\"BECAUSE OF the storm\" (+ nom) / \"BECAUSE it was storming\" (+ Sujet + Verbe)."
     }
   ],
   "metadata_future": {
     "wolof_pret": false
-  },
-  "partie": "Programme officiel",
-  "resume_court": "Comprehensive study of conjunctions, linking adverbs, and subordination for Baccalauréat essay cohesion and logical argumentation."
+  }
 }

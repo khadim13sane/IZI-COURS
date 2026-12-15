@@ -6,241 +6,433 @@
   "numero_chapitre": 18,
   "titre_chapitre": "Theme: Health, Welfare and Environment",
   "duree_heures": 4,
+  "partie": "Part II — Themes, Reading & Essay Writing",
+  "resume_court": "Maîtriser le lexique de la santé publique, du bien-être social et des crises environnementales (changement climatique, pollution plastique, érosion côtière, paludisme, accès aux soins), analyser des textes scientifiques/sociaux et réussir l’Essay Writing au BAC L et S.",
   "objectifs_pedagogiques": [
-    "Discuss public health issues such as prevention, vaccination, clean water, malaria, and nutrition.",
-    "Explain climate challenges in the Sahel including desertification, coastal erosion, and droughts.",
-    "Argue for renewable energy, reforestation, and waste reduction."
+    "Employer avec précision le lexique anglais de la santé (maladies, prévention, hygiène, santé mentale), du bien-être social (welfare) et de l’écologie.",
+    "Comprendre et expliquer les liens étroits entre dégradation de l’environnement et santé publique au Sénégal et dans le monde.",
+    "Mobiliser des exemples locaux et globaux précis (paludisme, accès à l’eau potable, érosion côtière à Saint-Louis et Bargny, Grande Muraille Verte, pollution plastique).",
+    "Maîtriser les stratégies de Reading Comprehension sur des articles médico-environnementaux (terminologie, cause-conséquence, synthèse).",
+    "Rédiger un essai argumentatif ou un discours de sensibilisation (Speech / Article / Essay) persuasif de 200 à 250 mots."
   ],
   "prerequis": [
-    "Maîtrise du lexique environnemental de base acquis en classe de Première.",
-    "Capacité à rédiger une argumentation structurée en anglais sur des sujets de société."
+    "Connaître les modaux d’urgence, de recommandation et de probabilité (must, ought to, should, may, might, could).",
+    "Savoir utiliser la voix passive pour décrire des phénomènes scientifiques et des mesures politiques (is caused by, must be protected, are threatened by).",
+    "Maîtriser les connecteurs de cause, conséquence et concession pour structurer une démonstration."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Que signifie le terme anglais \"sanitation\" dans les textes sur la santé publique ?",
+      "options": [
+        "La chirurgie cardiaque en hôpital",
+        "L’assainissement et les conditions d’hygiène (eau propre, évacuation des eaux usées)",
+        "La vente de médicaments en pharmacie",
+        "La pratique quotidienne du sport"
+      ],
+      "correctIndex": 1,
+      "explanation": "\"Sanitation\" désigne l’assainissement (accès aux toilettes hygiéniques, évacuation des eaux usées et des déchets), essentiel pour prévenir les maladies hydriques."
+    },
+    {
+      "question": "Que désigne l’expression \"greenhouse gases\" ?",
+      "options": [
+        "Les engrais biologiques naturels",
+        "Les gaz à effet de serre responsables du réchauffement climatique",
+        "Les parcs nationaux protégés",
+        "L’oxygène produit par les forêts"
+      ],
+      "correctIndex": 1,
+      "explanation": "\"Greenhouse gases\" (GHG : dioxyde de carbone CO2, méthane) sont les gaz à effet de serre qui retiennent la chaleur dans l’atmosphère (global warming)."
+    },
+    {
+      "question": "Quel proverbe anglais résume le mieux la priorité accordée à la santé préventive ?",
+      "options": [
+        "Time is money.",
+        "Prevention is better than cure.",
+        "Actions speak louder than words.",
+        "Better late than never."
+      ],
+      "correctIndex": 1,
+      "explanation": "\"Prevention is better than cure\" (\"Mieux vaut prévenir que guérir\") est une formule idéale pour introduire ou conclure un essai sur la santé publique."
+    }
   ],
   "sections": [
     {
-      "titre": "1. Public Health Challenges and Preventive Strategies in Sub-Saharan Africa",
-      "explication_complete": [
-        "Public health remains one of the most critical pillars of sustainable development in Senegal and across Sub-Saharan Africa. Ensuring the welfare of populations requires addressing systemic challenges related to access to clean water, proper sanitation, and the control of vector-borne diseases such as malaria. Malaria continues to impose a heavy socio-economic burden on vulnerable communities, particularly young children and pregnant women. Preventive strategies, therefore, rely heavily on community-based interventions, systematic vaccination campaigns, and public health education.",
-        "Nutrition is another cornerstone of public health. Malnutrition and food insecurity weaken immune systems, increasing susceptibility to infectious diseases. Interventions must combine medical treatments with nutritional education, promoting locally sourced foods and balanced diets. Furthermore, strengthening health infrastructure in rural areas like Tambacounda or Kédougou is essential to bridge the gap between urban centers like Dakar and remote villages."
-      ],
+      "titre": "1. Santé publique, prévention et bien-être social (Health & Welfare)",
+      "explication_complete": "Le thème \"Health, Welfare and Environment\" réunit trois dimensions vitales de la dignité humaine. Sur le plan sanitaire, il faut distinguer les maladies transmissibles ou infectieuses (infectious / communicable diseases : malaria = le paludisme, tuberculosis, cholera, HIV/AIDS, respiratory infections) des maladies non transmissibles ou chroniques (non-communicable diseases — NCDs : diabetes, hypertension, cardiovascular diseases, obesity), qui progressent rapidement dans les villes africaines en raison de la sédentarité et des changements alimentaires (processed foods, excessive sugar and salt).\n\nLe vocabulaire des systèmes de soins permet d’analyser les défis d’accès à la santé : l’accès universel aux soins (universal healthcare coverage — Couverture Maladie Universelle / CMU au Sénégal), les centres de santé ruraux (rural health centres / clinics), la pénurie de personnel médical (shortage of doctors and nurses), le coût des médicaments (affordable medicines), les campagnes de vaccination (vaccination / immunization campaigns), l’utilisation de moustiquaires imprégnées (insecticide-treated mosquito nets) et la santé maternelle et infantile (maternal and child health). Le proverbe \"Prevention is better than cure\" résume l’importance des campagnes de sensibilisation (awareness campaigns), de l’hygiène (hygiene) et de l’assainissement (sanitation).\n\nLa notion de bien-être (welfare / well-being) dépasse la simple absence de maladie physique. Elle englobe la santé mentale (mental health : stress, anxiety, depression — un sujet de plus en plus présent dans les textes contemporains sur les jeunes), la nutrition équilibrée (balanced diet, fighting malnutrition), la sécurité sociale (social safety nets), l’accès à un logement décent (decent housing) et la protection des groupes vulnérables (the elderly, orphans, people with disabilities, street children).\n\nEnfin, le fléau des conduites à risque chez les jeunes — tabagisme (smoking), toxicomanie (drug abuse / substance abuse), automédication dangereuse (self-medication) et vente de médicaments contrefaits dans la rue (counterfeit street medicines) — fait régulièrement l’objet de sujets d’essai où l’on attend du candidat des arguments médicaux, sociaux et éducatifs rigoureux.",
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "Key Vocabulary for Public Health",
-          "contenu": "To discuss health issues accurately, use precise terms: 'outbreak' (épidémie), 'waterborne diseases' (maladies d'origine hydrique), 'malnutrition' (malnutrition), 'healthcare access' (accès aux soins de santé), and 'preventive measures' (mesures préventives)."
+          "titre": "Lexique essentiel Santé & Bien-être (ne pas confondre)",
+          "contenu": "- disease / illness / ailment (maladie) ; outbreak / epidemic (épidémie)\n- cure (remède/guérir une maladie) vs heal (cicatriser/soigner une blessure) vs treat (traiter un patient)\n- symptom (symptôme) | diagnosis (diagnostic) | prescription (ordonnance) | side effects (effets secondaires)\n- welfare / social safety net (protection sociale / bien-être collectif).",
+          "conclusion": "On dit \"Doctors treat patients\", \"Antibiotics cure bacterial infections\" et \"The wound healed quickly\"."
         },
         {
-          "type": "METHODE",
-          "titre": "Structuring an Essay on Health Issues",
-          "contenu": "When writing an essay on public health for the Baccalaureate, follow a three-part structure: Introduction (hook, definition of the health issue, thesis statement), Body Paragraphs (causes, current challenges, government and community solutions), and Conclusion (summary of main points and a forward-looking perspective)."
+          "type": "ATTENTION",
+          "titre": "Faux amis fréquents dans le domaine médical",
+          "contenu": "- \"malaria\" = le paludisme (jamais *paludism en anglais courant).\n- \"physician\" = un médecin (PAS un physicien, qui se dit \"physicist\").\n- \"chemist / pharmacist\" = un pharmacien ; \"drugs\" peut signifier médicaments (prescription drugs) OU stupéfiants (illegal drugs) selon le contexte.",
+          "conclusion": "Vérifiez toujours le contexte avant de traduire \"drugs\" ou \"physician\"."
         }
       ],
-      "formules": [
-        "Health + Sanitation = Sustainable Human Capital",
-        "Prevention > Cure"
-      ]
+      "formules": []
     },
     {
-      "titre": "2. Climate Challenges in the Sahel: Desertification, Droughts, and Coastal Erosion",
-      "explication_complete": [
-        "The Sahelian region, stretching across Senegal from the northern silts to the arid zones, faces unprecedented environmental disruptions. Climate change has intensified the frequency and severity of droughts, leading to accelerated desertification. As arable land turns into barren soil, traditional agricultural and pastoral livelihoods are severely threatened, driving rural-urban migration towards major hubs like Dakar and Thiès.",
-        "In addition to inland degradation, coastal areas such as Saint-Louis and Rufisque are experiencing severe coastal erosion due to rising sea levels and intense storm surges. Entire communities are displaced, and vital marine ecosystems are destroyed. Addressing these challenges requires coordinated regional initiatives, such as the Great Green Wall project, which aims to combat land degradation and restore degraded ecosystems across the Sahel."
-      ],
+      "titre": "2. Crises environnementales et liens entre écologie et santé",
+      "explication_complete": "L’environnement et la santé humaine sont intimement liés : un écosystème dégradé menace directement la survie et le bien-être des populations. Au niveau mondial, le changement climatique (climate change) provoqué par les émissions de gaz à effet de serre (greenhouse gas emissions) issues des combustibles fossiles (fossil fuels : charbon, pétrole, gaz) entraîne le réchauffement climatique (global warming), la fonte des glaciers (melting ice caps), la montée du niveau des mers (rising sea levels) et la multiplication des phénomènes météorologiques extrêmes (extreme weather events : sécheresses prolongées = prolonged droughts, vagues de chaleur = heatwaves, inondations dévastatrices = devastating floods).\n\nAu Sénégal, ces crises écologiques ont des visages très concrets qu’un bachelier doit savoir nommer en anglais. Sur le littoral, l’érosion côtière (coastal erosion) menace des quartiers historiques de Saint-Louis (Langue de Barbarie), Bargny et Rufisque, détruisant habitations et infrastructures de pêche. À l’intérieur du pays, la déforestation (deforestation) liée à la coupe abusive de bois de chauffe et aux feux de brousse (bushfires) accélère la désertification (desertification) et l’appauvrissement des sols (soil degradation). En milieu urbain, la pollution de l’air (air pollution due to old vehicles and industrial fumes), la gestion insuffisante des déchets ménagers (waste management) et la pollution plastique (plastic waste clogging drains) aggravent l’asthme, les maladies respiratoires et les inondations pendant l’hivernage (the rainy season).\n\nLa relation de cause à effet entre écologie et santé publique est directe : les eaux stagnantes (stagnant water) après les inondations urbaines favorisent la prolifération des moustiques vecteurs du paludisme ; l’eau contaminée (polluted / unsafe drinking water) provoque des maladies diarrhéiques ; la surpêche (overfishing) et la pollution marine privent les familles côtières de protéines essentielles.\n\nFace à ces menaces, des réponses concrètes émergent : la Grande Muraille Verte (the Great Green Wall) au Sahel pour reboiser (reforestation) et restaurer les terres arides, l’interdiction des sacs plastiques à usage unique (banning single-use plastics), le recyclage et la règle des \"3R\" (Reduce, Reuse, Recycle), les journées citoyennes de propreté (\"Set Setal\" / community clean-up campaigns), l’éducation environnementale à l’école et la transition vers les énergies propres (clean / renewable energy).",
       "encadres": [
         {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Chaîne logique Environnement -> Santé -> Action citoyenne",
+          "contenu": "Problème : Plastic waste blocks urban drainage channels during the rainy season in Dakar.\nConséquence sanitaire : Stagnant water accumulates, creating breeding grounds for malaria-carrying mosquitoes and waterborne diseases.\nAction : Enforcing the ban on single-use plastics, improving municipal waste collection, and organizing regular community clean-up drives (\"Set Setal\") protect both the environment and public health.",
+          "conclusion": "Relier l’écologie à la santé quotidienne rend votre argumentation concrète et irréfutable."
+        },
+        {
+          "type": "REGLE",
+          "titre": "Vocabulaire écologique incontournable au BAC",
+          "contenu": "- greenhouse effect / global warming (effet de serre / réchauffement climatique)\n- deforestation / reforestation / desertification\n- coastal erosion / rising sea levels / prolonged droughts / flash floods\n- biodiversity / endangered species / wildlife conservation\n- waste disposal / recycling / biodegradable / eco-friendly / carbon footprint.",
+          "conclusion": "Maîtriser ces 15 termes couvre 90 % des textes environnementaux du Baccalauréat."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "3. Méthodologie Reading Comprehension : textes scientifiques et environnementaux",
+      "explication_complete": "Les textes de Reading Comprehension portant sur la santé et l’environnement sont fréquemment tirés de rapports de l’Organisation Mondiale de la Santé (WHO — World Health Organization), de l’UNICEF, du PNUE (UNEP) ou de rubriques scientifiques de la presse internationale. Ils présentent une structure très reconnaissable : un constat alarmant appuyé sur des faits ou des témoignages, une explication scientifique ou sociale des mécanismes en jeu, puis des recommandations ou initiatives positives.\n\nEn Terminale L et S, ces textes comportent souvent des phrases à la voix passive (\"Millions of tons of plastic are dumped into the oceans every year\", \"Rural clinics have been equipped with solar fridges\") et des participes employés comme adjectifs composés (\"malaria-carrying mosquitoes\", \"drought-resistant crops\", \"life-threatening diseases\", \"eco-friendly alternatives\"). Savoir décomposer ces adjectifs composés (nom/adverbe + participe présent ou passé) évite tout blocage de compréhension : \"life-threatening\" = qui menace la vie (mortel) ; \"waterborne\" = transmis par l’eau.\n\nDans les questions de compréhension, prêtez une attention particulière aux exercices de \"Gap-filling summary\" (compléter un résumé du texte avec des mots tirés du texte ou d’une liste) et aux \"Information Transfer\" (remplir un tableau : Disease / Cause / Consequence / Preventive measure). Vérifiez toujours que le mot choisi respecte à la fois le sens du passage et la grammaire du résumé (singulier/pluriel, temps verbal).\n\nPour les questions d’opinion personnelle en fin de Reading (\"Do you think citizens alone can solve plastic pollution? Why or why not?\"), répondez en 2 à 3 phrases claires et nuancées (une prise de position + une justification logique) sans recopier le texte.",
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "Décoder les adjectifs composés scientifiques et écologiques",
+          "contenu": "- life-threatening = qui menace la vie, mortel (a life-threatening infection)\n- waterborne = transmis par l’eau (waterborne diseases like cholera)\n- single-use = à usage unique (single-use plastic bags)\n- eco-friendly = respectueux de l’environnement\n- solar-powered = alimenté à l’énergie solaire (solar-powered cold rooms)\n- drought-resistant = résistant à la sécheresse.",
+          "conclusion": "Lisez l’adjectif composé de droite à gauche pour en saisir instantanément le sens."
+        },
+        {
           "type": "ATTENTION",
-          "titre": "Common Vocabulary Pitfall",
-          "contenu": "Do not confuse 'weather' (météo, atmospheric conditions over a short period) with 'climate' (climat, long-term patterns). When discussing global warming and Sahelian challenges, always use 'climate change'."
+          "titre": "Ne pas confondre \"climate\" et \"weather\" ; \"pollute\" et \"waste\"",
+          "contenu": "- weather = la météo du jour (rainy weather today).\n- climate = le climat sur le long terme (climate change, semi-arid climate).\n- waste (nom indénombrable) = les déchets (plastic waste, toxic waste — pas *wastes en usage courant) ou le gaspillage (a waste of water).",
+          "conclusion": "Employer \"climate\" et \"weather\" à bon escient est un marqueur de précision scientifique très apprécié."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "4. Méthodologie Essay Writing : discours de sensibilisation, article et essai",
+      "explication_complete": "Sur le thème \"Health, Welfare and Environment\", l’épreuve d’Essay Writing du BAC peut prendre la forme classique d’un essai argumentatif, mais aussi celle d’un discours (Speech — par exemple, un discours prononcé devant les élèves de votre lycée à l’occasion de la Journée mondiale de l’Environnement ou d’une campagne anti-tabac/anti-drogue) ou d’un article de journal scolaire/local (Article). Reconnaître le format demandé dans la consigne est capital : un discours doit s’adresser directement à l’auditoire, tandis qu’un article comporte un titre accrocheur.\n\nPour réussir un Speech (discours de sensibilisation), ouvrez par une formule d’adresse adaptée (\"Dear Principal, respected teachers, and fellow students,\" ou \"Ladies and gentlemen,\") suivie d’une question rhétorique ou d’un constat frappant qui capte l’attention (\"Have you ever wondered where the plastic bottle you threw away yesterday ends up?\"). Employez le pronom inclusif \"we / our\" pour impliquer l’auditoire (\"We cannot afford to wait for others to save our coastline\"), utilisez des phrases rythmées et des appels à l’action concrets, puis terminez par une conclusion inspirante et un remerciement (\"Thank you for your kind attention.\").\n\nPour un essai argumentatif classique (200–250 mots) sur la santé ou l’environnement, privilégiez une approche articulant responsabilité individuelle (individual responsibility : hygiène, alimentation équilibrée, gestion des déchets, reboisement, sport) et responsabilité collective/institutionnelle (government & international action : lois écologiques, infrastructures de santé, vaccination, financement climatique). Cette double échelle d’analyse garantit que votre devoir ne paraîtra jamais simpliste.\n\nEnfin, soignez la précision des temps et des modaux : présent simple pour les vérités scientifiques et constats actuels (\"Deforestation accelerates soil erosion\"), present perfect pour les évolutions récentes aux effets présents (\"Climate change has already displaced coastal families\"), et modaux d’action (\"must, should, ought to\") pour les recommandations.",
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "Conventions d’un Speech (Discours) au BAC Sénégal",
+          "contenu": "1. Salutation : \"Dear Headmaster, teachers, and fellow students,\"\n2. Accroche : question rhétorique ou chiffre marquant.\n3. Corps : 2 paragraphes avec \"we/our\", exemples proches du quotidien scolaire/local, mesures concrètes.\n4. Appel à l’action + clôture : \"Let us act today, because our health and our planet cannot wait. Thank you for listening.\"",
+          "conclusion": "Un discours doit sonner vivant, engagé et respectueux, tout en restant en anglais correct et soutenu."
         },
         {
           "type": "EXEMPLE_RESOLU",
-          "titre": "Case Study: Coastal Erosion in Saint-Louis",
-          "contenu": "Saint-Louis, a UNESCO World Heritage site, is highly vulnerable to rising sea waves. Encroaching oceans have destroyed homes in the historically significant neighborhoods of Goxu Mbacc, forcing the relocation of thousands of residents. This exemplifies the direct human cost of global climate dynamics."
+          "titre": "Phrases d’accroche percutantes sur la santé et l’environnement",
+          "contenu": "- Santé : \"As the timeless proverb reminds us, prevention is better than cure—yet millions of preventable illnesses still claim lives every year.\"\n- Environnement : \"We do not inherit the Earth from our ancestors; we borrow it from our children. Today, however, climate change and pollution are putting that precious heritage in jeopardy.\"",
+          "conclusion": "Une bonne phrase d’accroche met immédiatement le correcteur dans de bonnes dispositions."
         }
       ],
-      "formules": [
-        "Global Emissions -> Local Vulnerability (Sahel & Coastlines)"
-      ]
-    },
-    {
-      "titre": "3. Environmental Stewardship: Renewable Energy, Reforestation, and Waste Reduction",
-      "explication_complete": [
-        "Mitigating environmental degradation requires a decisive shift toward sustainable practices. Renewable energy sources—such as solar power, wind energy, and biomass—offer a viable alternative to fossil fuels, reducing carbon footprints while expanding energy access to off-grid rural communities. Senegal has made significant strides in this domain with large-scale solar power plants in Bokhol and Méouane.",
-        "Simultaneously, reforestation initiatives play a dual role: they capture carbon dioxide and restore soil fertility while providing sustainable economic opportunities for local populations. Finally, waste reduction and management remain pressing concerns in urban areas. Implementing circular economy models, promoting recycling, and banning single-use plastics are essential steps toward fostering true environmental welfare."
-      ],
-      "encadres": [
-        {
-          "type": "METHODE",
-          "titre": "Argumentative Essay Argumentation",
-          "contenu": "Use transition words to link environmental degradation to solutions: 'Consequently' (par conséquent), 'Furthermore' (en outre), 'On the one hand... On the other hand...' (d'une part... d'autre part), and 'To mitigate these impacts' (pour atténuer ces impacts)."
-        },
-        {
-          "type": "REGLE",
-          "titre": "Modal Verbs for Recommendations",
-          "contenu": "To express necessity or give strong advice in environmental arguments, use modal verbs correctly: 'Governments must invest in solar energy', 'Citizens should reduce plastic usage', and 'Communities ought to protect local forests'."
-        }
-      ],
-      "formules": [
-        "Renewable Energy + Reforestation = Sustainable Future"
-      ]
+      "formules": []
     }
   ],
   "exercices": [
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Vocabulary Matching and Sentence Building",
-      "enonce": "Match each environmental or health term with its correct definition, then use three of them in meaningful sentences related to Senegal's environmental context.",
+      "titre": "Vocabulaire de la santé publique et de l’environnement",
+      "enonce": "Fill in each blank with the most appropriate word from the box: [sanitation, malaria, erosion, deforestation, greenhouse, biodegradable, prevention, shortage].\n1. Sleeping under insecticide-treated nets is an effective way to fight _____.\n2. Poor _____ and lack of clean drinking water cause outbreaks of waterborne diseases.\n3. Rapid coastal _____ threatens homes and fishing boats in Saint-Louis and Bargny.\n4. Cutting down trees for charcoal without replanting leads to severe _____.\n5. Burning fossil fuels releases _____ gases that trap heat in the atmosphere.\n6. Rural health clinics often suffer from a _____ of qualified doctors and essential equipment.\n7. Switching to _____ packaging helps reduce long-lasting plastic pollution.\n8. In public health, _____ through vaccination and hygiene is always better than cure.",
       "corrige_etapes": [
-        "Step 1: Identify terms (Desertification, Vaccination, Coastal erosion, Renewable energy).",
-        "Step 2: Match Desertification with the process by which fertile land becomes desert.",
-        "Step 3: Match Coastal erosion with the wearing away of land by the sea.",
-        "Step 4: Draft sentences: 1. Desertification threatens agriculture in northern Senegal. 2. Coastal erosion forces families to leave Saint-Louis. 3. Solar power is a promising renewable energy source."
+        "1. malaria (le paludisme).",
+        "2. sanitation (l’assainissement).",
+        "3. erosion (coastal erosion = érosion côtière).",
+        "4. deforestation (la déforestation).",
+        "5. greenhouse (greenhouse gases = gaz à effet de serre).",
+        "6. shortage (une pénurie / un manque).",
+        "7. biodegradable (biodégradable).",
+        "8. prevention (la prévention)."
       ],
       "necessite_schema": false
     },
     {
       "numero": 2,
-      "type": "Approfondissement",
-      "titre": "Argumentative Writing on Public Health",
-      "enonce": "Write a 200-word paragraph arguing whether community-based prevention is more effective than hospital-centric treatment in rural Senegal.",
+      "type": "Application",
+      "titre": "Maîtriser CURE / TREAT / HEAL, CLIMATE / WEATHER et la voix passive",
+      "enonce": "Choose the right word or put the verb in brackets into the correct passive form:\n1. Doctors work tirelessly to _____ patients in crowded emergency wards. (cure / treat / heal)\n2. With proper rest and ointment, the wound will _____ in a week. (cure / heal / diagnose)\n3. Rising temperatures over several decades are a sign of _____ change, not just hot _____. (climate / weather)\n4. Every year, millions of tons of plastic waste _____ (DUMP) into the world’s oceans.\n5. Strict laws against illegal logging must _____ (ENFORCE) to protect our forests.\n6. Several rural health posts in Senegal _____ (EQUIP) with solar panels recently.",
       "corrige_etapes": [
-        "Step 1: State your thesis clearly in the topic sentence.",
-        "Step 2: Provide arguments for community prevention (accessibility, education, lower cost).",
-        "Step 3: Acknowledge the limits (serious cases still require hospitals).",
-        "Step 4: Conclude with a synthesized viewpoint on combining both approaches."
+        "1. treat (on traite/soigne un patient : treat patients).",
+        "2. heal (une blessure/plaie cicatrise : the wound heals).",
+        "3. climate ... weather (climat à long terme vs météo ponctuelle).",
+        "4. are dumped (présent simple passif pour un fait récurrent : Every year...).",
+        "5. be enforced (voix passive après le modal \"must\").",
+        "6. have been equipped (present perfect passif avec \"recently\")."
       ],
       "necessite_schema": false
     },
     {
       "numero": 3,
-      "type": "Sujet_Examen",
-      "titre": "Baccalaureate Style Reading Comprehension and Expression",
-      "enonce": "Read the following hypothetical excerpt: 'Climate change is no longer a distant threat in West Africa; it is an everyday reality reshaping livelihoods from the peanut basin to the coastal fishing towns.' Answer the following question: How does climate change impact both rural and urban areas in Senegal according to the text and your knowledge?",
+      "type": "Approfondissement",
+      "titre": "Décomposer et employer des adjectifs composés scientifiques",
+      "enonce": "Explain in clear English what each compound adjective means, then use FOUR of them in meaningful sentences about health or the environment in Senegal:\n1. waterborne\n2. life-threatening\n3. single-use\n4. eco-friendly\n5. drought-resistant\n6. solar-powered",
       "corrige_etapes": [
-        "Step 1: Analyze the prompt to isolate rural impacts (droughts, failed crops, rural exodus) and urban impacts (overcrowding in Dakar, coastal flooding).",
-        "Step 2: Structure the response with clear referencing to the text excerpt.",
-        "Step 3: Conclude with a strong argumentative summary regarding the need for regional adaptation strategies."
+        "Définitions : 1. waterborne = carried or transmitted by contaminated water ; 2. life-threatening = dangerous enough to cause death ; 3. single-use = designed to be used once and then thrown away ; 4. eco-friendly = not harmful to the environment ; 5. drought-resistant = able to survive with very little rainfall ; 6. solar-powered = operated using energy from the sun.",
+        "Exemples de phrases modèles :\n- \"Improving access to clean water is the best way to eliminate waterborne diseases in rural areas.\"\n- \"Banning single-use plastic bags protects cattle and prevents urban floods during the rainy season.\"\n- \"Farmers in the Sahel are adopting drought-resistant seeds to cope with irregular rainfall.\"\n- \"Solar-powered refrigerators allow remote clinics to store vaccines safely despite power outages.\""
       ],
       "necessite_schema": false
     },
     {
       "numero": 4,
-      "type": "Application",
-      "titre": "Environmental Policy Analysis",
-      "enonce": "Analyze the impact of the ban on single-use plastics implemented in Senegal. List two positive environmental outcomes and one economic challenge it presents to local vendors.",
+      "type": "Approfondissement",
+      "titre": "Rédiger l’ouverture et la clôture d’un Speech de sensibilisation",
+      "enonce": "Your school’s Environment & Health Club has asked you to deliver a speech on World Environment Day to encourage students to keep their school clean, plant trees, and avoid single-use plastics. Write (a) an engaging opening paragraph (50–60 words) and (b) a strong closing paragraph with a call to action (40–50 words).",
       "corrige_etapes": [
-        "Step 1: Identify positive environmental outcomes (reduction of street litter, protection of marine life in the Atlantic).",
-        "Step 2: Identify economic challenge (increased packaging costs for small shopkeepers and street food vendors).",
-        "Step 3: Synthesize how policymakers can support vendors during transitions."
+        "(a) Opening paragraph modèle :\n\"Dear Principal, respected teachers, and fellow students, take a look around our schoolyard and streets after break time. Have you ever stopped to think about where those discarded plastic bags and bottles end up? Today, on World Environment Day, we must recognize that protecting our environment is directly protecting our own health and future.\"",
+        "(b) Closing paragraph modèle :\n\"Change does not begin in distant international summits; it begins right here, with every bottle we recycle and every tree we plant together. Let us revive the spirit of Set Setal every single day, not just once a year. Thank you very much for your kind attention.\""
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "Type BAC — Reading Comprehension : The Great Green Wall — Restoring Land and Health in the Sahel",
+      "enonce": "Read the text carefully and answer the questions.\n\nTEXT:\n(1) Stretching across the southern edge of the Sahara Desert, from Senegal in the west to Djibouti in the east, the Great Green Wall is one of Africa’s most ambitious environmental initiatives. Launched by the African Union in 2007, the project was originally imagined as a continuous belt of trees designed to stop the desert from advancing southward. Over time, however, it has evolved into a broader mosaic of sustainable land management, reforestation, and community development.\n(2) In northern Senegal’s Ferlo region, decades of prolonged droughts, overgrazing, and tree cutting had turned once-fertile pastures into barren land. Dust storms aggravated respiratory illnesses among children and the elderly, while declining harvests pushed young men to abandon their villages in search of work in overcrowded cities. Since the launch of local Great Green Wall activities, millions of drought-resistant acacia and baobab trees have been planted, and multipurpose community gardens have been created.\n(3) The benefits extend far beyond ecology. By restoring degraded soil and retaining rainwater, the newly planted vegetation has revived local biodiversity and enabled women’s groups to grow nutritious vegetables such as tomatoes, onions, and moringa year-round. Families now enjoy healthier diets, earn extra income from selling gum arabic and garden produce, and experience improved social welfare.\n(4) Despite these encouraging results, experts warn that huge funding gaps, rapid population growth, and worsening heatwaves still threaten the pace of restoration. To reach its goal of restoring 100 million hectares of land by 2030, the initiative will require sustained political commitment, international climate finance, and the full involvement of local communities—who remain the true guardians of the Sahel.\n\nQUESTIONS:\n1. True or False — Justify by quoting from the text:\n   a) The Great Green Wall is only about planting a simple line of trees.\n   b) Before the project, land degradation in the Ferlo region harmed both people’s health and rural livelihoods.\n2. Mention TWO concrete health or economic benefits brought by the project in paragraph 3.\n3. List TWO challenges that still threaten the project’s progress (para. 4).\n4. Referencing: What do the following words refer to in the text?\n   a) \"it\" (para. 1: \"...however, it has evolved into...\")\n   b) \"who\" (para. 4: \"...who remain the true guardians of the Sahel.\")\n5. Find in the text words meaning: (a) empty and unable to produce crops (para. 2); (b) made worse (para. 2).",
+      "corrige_etapes": [
+        "1.a) FALSE — Quote: \"Over time, however, it has evolved into a broader mosaic of sustainable land management, reforestation, and community development\" (para. 1).",
+        "1.b) TRUE — Quote: \"Dust storms aggravated respiratory illnesses among children and the elderly, while declining harvests pushed young men to abandon their villages\" (para. 2).",
+        "2. Any two of the following: families eat healthier, more nutritious diets (vegetables/moringa year-round); women’s groups earn extra income from selling gum arabic and produce; improved social welfare.",
+        "3. Any two of the following: huge funding gaps, rapid population growth, and worsening heatwaves.",
+        "4. a) \"it\" refers to the Great Green Wall (project/initiative). b) \"who\" refers to local communities.",
+        "5. (a) barren (para. 2) ; (b) aggravated (para. 2)."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Type BAC — Essay Writing : Protecting Health and the Environment — Whose Responsibility Is It?",
+      "enonce": "ESSAY TOPIC (200–250 words):\nMany citizens blame the government alone for urban pollution, poor sanitation, and rising health problems in our cities. Do you agree that public authorities are solely responsible, or should ordinary citizens also play an active role? Give concrete examples to support your view.",
+      "corrige_etapes": [
+        "PLAN PROPOSÉ :\n- Introduction : constat de la pollution urbaine et des risques sanitaires (déchets plastiques, eaux stagnantes, qualité de l’air) ; thèse claire (responsabilité partagée entre État et citoyens).\n- Paragraphe 1 (Rôle incontournable des autorités publiques) : infrastructures d’assainissement, collecte régulière des ordures, centres de santé équipés, lois strictes contre la pollution industrielle et les plastiques.\n- Paragraphe 2 (Rôle indispensable des citoyens et communautés) : civisme quotidien (ne pas jeter ses déchets dans les caniveaux), hygiène familiale, campagnes \"Set Setal\", prévention sanitaire et éducation des jeunes.\n- Conclusion : aucune loi ne suffit sans civisme, et aucun effort individuel ne suffit sans infrastructures ; seule la synergie garantit des villes saines et durables.",
+        "RÉDACTION MODÈLE (environ 235 mots) :\nAcross rapidly growing cities in Senegal and West Africa, overflowing rubbish bins, clogged drains, and air pollution have become urgent threats to both the environment and public health. While many residents hold the government solely responsible for these problems, lasting improvement requires an active partnership between public authorities and everyday citizens.\n\nUndeniably, the state and local municipalities carry primary structural responsibilities. Only public authorities have the budget and legal power to build modern sewage systems, ensure regular waste collection, equip neighbourhood clinics, and enforce bans on single-use plastics or toxic industrial emissions. Without adequate infrastructure and transparent public health policies, even the most well-intentioned communities struggle to prevent outbreaks of malaria, cholera, or respiratory illnesses.\n\nNevertheless, blaming the government alone ignores the decisive impact of civic behaviour. Even the best drainage system fails if people continuously dump plastic waste and dirty water into the streets. Citizens must take personal responsibility by sorting household waste, protecting public spaces, adopting hygienic habits, and participating in community clean-up drives such as Set Setal. Schools, religious leaders, and youth clubs also play a crucial role in raising awareness so that environmental respect becomes a daily reflex rather than an occasional campaign.\n\nIn conclusion, clean cities and healthy populations cannot be achieved by laws or citizens acting in isolation. When strong public services meet responsible civic engagement, communities can successfully safeguard both human welfare and the natural environment."
       ],
       "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "What is the primary objective of the Great Green Wall project in Africa?",
+      "question": "Comment dit-on \"le paludisme\" en anglais ?",
       "options": [
-        "To build a massive tourist railway across the continent",
-        "To combat desertification and land degradation in the Sahel",
-        "To create an electric highway through the Sahara",
-        "To extract underground water reserves for industrial use"
+        "paludism",
+        "malaria",
+        "measles",
+        "fever"
       ],
       "correctIndex": 1,
-      "explanation": "The Great Green Wall is an African-led initiative aiming to combat desertification, restore degraded land, and sequester carbon across the Sahel."
+      "explanation": "En anglais, le paludisme se dit toujours \"malaria\" (transmis par les moustiques : malaria-carrying mosquitoes)."
     },
     {
-      "question": "Which of the following is considered a waterborne disease often linked to sanitation issues?",
+      "question": "Que signifie le faux ami anglais \"physician\" ?",
       "options": [
-        "Malaria",
-        "Cholera",
-        "Asthma",
-        "Diabetes"
-      ],
-      "correctIndex": 1,
-      "explanation": "Cholera is a classic waterborne disease spread through contaminated drinking water and poor sanitation."
-    },
-    {
-      "question": "What term describes the wearing away of land along a shoreline by wave action?",
-      "options": [
-        "Deforestation",
-        "Desertification",
-        "Coastal erosion",
-        "Urban sprawl"
+        "Un physicien",
+        "Un professeur de sport",
+        "Un médecin",
+        "Un pharmacien"
       ],
       "correctIndex": 2,
-      "explanation": "Coastal erosion refers specifically to the loss of coastal land due to sea level rise and waves, heavily affecting towns like Saint-Louis."
+      "explanation": "\"Physician\" = médecin (doctor). Un physicien se dit \"physicist\"."
     },
     {
-      "question": "Which energy source is most abundant and sustainable in Senegal due to its geographical location?",
+      "question": "Choisissez le verbe juste : \"Antibiotics cannot _____ viral infections like the common cold.\"",
       "options": [
-        "Nuclear energy",
-        "Geothermal energy",
-        "Solar energy",
-        "Tidal energy"
+        "heal",
+        "cure",
+        "wound",
+        "hurt"
+      ],
+      "correctIndex": 1,
+      "explanation": "On emploie \"cure\" pour guérir une maladie/infection ; \"heal\" s’emploie surtout pour une plaie ou une blessure."
+    },
+    {
+      "question": "Que désignent les \"non-communicable diseases\" (NCDs) ?",
+      "options": [
+        "Les maladies contagieuses transmises par l’air",
+        "Les maladies non transmissibles / chroniques (diabète, hypertension, maladies cardiaques)",
+        "Les maladies animales uniquement",
+        "Les accidents de la route"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les maladies non transmissibles (NCDs) ne se transmettent pas d’une personne à une autre mais sont souvent liées au mode de vie, à l’alimentation ou à la génétique."
+    },
+    {
+      "question": "Que signifie \"waterborne diseases\" ?",
+      "options": [
+        "Les maladies guéries par l’eau minérale",
+        "Les maladies transmises par l’eau contaminée (choléra, typhoïde, diarrhées)",
+        "Les maladies liées au froid hivernal",
+        "Les allergies au pollen"
+      ],
+      "correctIndex": 1,
+      "explanation": "\"Waterborne\" signifie transporté ou transmis par l’eau contaminée."
+    },
+    {
+      "question": "Quel terme décrit la disparition progressive du littoral sous l’effet de la mer à Saint-Louis ou Bargny ?",
+      "options": [
+        "deforestation",
+        "coastal erosion",
+        "overgrazing",
+        "heatwave"
+      ],
+      "correctIndex": 1,
+      "explanation": "\"Coastal erosion\" désigne l’érosion côtière aggravée par la montée du niveau de la mer (rising sea levels)."
+    },
+    {
+      "question": "Que signifie l’adjectif \"barren\" appliqué à une terre agricole ?",
+      "options": [
+        "Très fertile",
+        "Aride, stérile, improductive",
+        "Inondée",
+        "Boisée"
+      ],
+      "correctIndex": 1,
+      "explanation": "\"Barren land\" désigne une terre stérile, dégradée, qui ne produit plus de récoltes."
+    },
+    {
+      "question": "Complétez à la voix passive : \"Thousands of trees _____ (plant) in the Ferlo region since 2007.\"",
+      "options": [
+        "were planted",
+        "are planted",
+        "have been planted",
+        "had planted"
       ],
       "correctIndex": 2,
-      "explanation": "Senegal benefits from high levels of sunshine throughout the year, making solar energy a prime renewable resource."
+      "explanation": "Avec \"since 2007\" (action commencée dans le passé qui continue jusqu’au présent), on emploie le present perfect passif : have been planted."
     },
     {
-      "question": "Why is public health prevention emphasized over curative medicine in developing regions?",
+      "question": "Que représentent les \"3R\" de la gestion écologique des déchets ?",
       "options": [
-        "It is more expensive than hospitals",
-        "It reduces the overall burden on limited healthcare infrastructure",
-        "It eliminates the need for doctors entirely",
-        "It only focuses on urban populations"
+        "Read, Remember, Repeat",
+        "Reduce, Reuse, Recycle",
+        "Run, Rest, Recover",
+        "Remove, Replace, Rebuild"
       ],
       "correctIndex": 1,
-      "explanation": "Prevention reduces the incidence of diseases, preventing healthcare systems from being overwhelmed and saving critical financial resources."
+      "explanation": "Reduce (réduire sa consommation), Reuse (réutiliser) et Recycle (recycler)."
     },
     {
-      "question": "Which modal verb is best used to express a strong obligation or recommendation for environmental protection?",
+      "question": "Quelle est la différence entre \"climate\" et \"weather\" ?",
       "options": [
-        "Might",
-        "Must",
-        "Can",
-        "Could"
+        "Aucune différence, ils sont toujours interchangeables",
+        "Weather = conditions météo ponctuelles ; Climate = tendances climatiques sur le long terme",
+        "Climate = pluie uniquement ; Weather = soleil uniquement",
+        "Weather est un verbe et climate est un adjectif"
       ],
       "correctIndex": 1,
-      "explanation": "'Must' expresses strong obligation and necessity when discussing urgent ecological responsibilities."
+      "explanation": "On parle de \"climate change\" (sur des décennies) et de \"rainy weather today\" (à court terme)."
+    },
+    {
+      "question": "Quel élément caractérise un Speech (discours) par rapport à un essai classique ?",
+      "options": [
+        "L’absence totale de paragraphes",
+        "Une formule d’adresse directe à l’auditoire, l’emploi de \"we/our\" et un appel à l’action final",
+        "L’utilisation exclusive du passé simple",
+        "Une adresse postale en haut à droite"
+      ],
+      "correctIndex": 1,
+      "explanation": "Un discours s’adresse directement au public (\"Dear Principal, teachers, and fellow students...\"), l’implique avec \"we/our\" et se conclut par un appel à l’action et un remerciement."
+    },
+    {
+      "question": "Que signifie \"social safety net\" dans le domaine du bien-être (welfare) ?",
+      "options": [
+        "Une moustiquaire imprégnée",
+        "Un filet de protection sociale aidant les ménages les plus vulnérables",
+        "Un réseau social sur Internet",
+        "Une clôture autour d’un parc national"
+      ],
+      "correctIndex": 1,
+      "explanation": "\"Social safety net\" désigne les mécanismes d’aide et de couverture sociale (assurance maladie, bourses familiales, aides d’urgence) qui protègent les plus vulnérables."
     }
   ],
   "fiche_memo": [
-    "Public health relies heavily on vaccination, clean water access, and nutritional education.",
-    "Malaria is a major vector-borne disease managed through preventive measures like bed nets and medical treatments.",
-    "Sahelian climate challenges include severe droughts, erratic rainfall, and rapid desertification.",
-    "Coastal erosion severely threatens historical coastal settlements like Saint-Louis in Senegal.",
-    "Transitioning to renewable energy (solar, wind) is essential for sustainable national development.",
-    "Reforestation helps restore soil fertility, capture carbon, and protect vulnerable ecosystems."
+    "Santé publique : infectious diseases (malaria, cholera) vs non-communicable diseases (diabetes, hypertension) ; universal healthcare, vaccination, sanitation, hygiene, mental health.",
+    "Nuances et faux amis : malaria (= paludisme), physician (= médecin), treat a patient / cure a disease / heal a wound, climate (long terme) vs weather (météo du jour).",
+    "Crises environnementales : global warming, greenhouse gases, coastal erosion (Saint-Louis/Bargny), deforestation, desertification, prolonged droughts, plastic waste, air pollution.",
+    "Solutions durables : Great Green Wall (reforestation), 3Rs (Reduce, Reuse, Recycle), banning single-use plastics, Set Setal (community clean-up), clean/renewable energy.",
+    "Adjectifs composés utiles : waterborne, life-threatening, single-use, eco-friendly, drought-resistant, solar-powered.",
+    "Proverbe clé : \"Prevention is better than cure.\" ; Voix passive fréquente : must be enforced, are threatened by, have been planted.",
+    "Essay & Speech : toujours articuler responsabilité institutionnelle (infrastructures, lois, cliniques) et responsabilité citoyenne (civisme, hygiène, prévention)."
   ],
   "lexique": [
     {
-      "terme": "Desertification",
-      "definition": "The process by which fertile land becomes desert, typically as a result of drought, deforestation, or inappropriate agriculture."
+      "terme": "Sanitation",
+      "definition": "Assainissement (accès à l’eau propre, toilettes hygiéniques et évacuation des eaux usées)."
+    },
+    {
+      "terme": "Malaria",
+      "definition": "Paludisme (maladie transmise par les moustiques anophèles)."
+    },
+    {
+      "terme": "Waterborne disease",
+      "definition": "Maladie hydrique transmise par l’eau contaminée (choléra, typhoïde)."
+    },
+    {
+      "terme": "Social safety net",
+      "definition": "Filet de protection sociale soutenant les personnes et familles vulnérables."
+    },
+    {
+      "terme": "Greenhouse gases",
+      "definition": "Gaz à effet de serre (CO2, méthane) responsables du réchauffement climatique."
     },
     {
       "terme": "Coastal erosion",
-      "definition": "The wearing away of land and the removal of beach or dune sediments by wave action, tidal currents, and sea-level rise."
+      "definition": "Érosion côtière : recul du littoral causé par la montée des eaux et les tempêtes."
     },
     {
-      "terme": "Vector-borne disease",
-      "definition": "An illness caused by parasites, viruses, and bacteria transmitted by vectors such as mosquitoes."
+      "terme": "Deforestation / Reforestation",
+      "definition": "Déforestation (destruction des forêts) / Reboisement (plantation d’arbres)."
     },
     {
-      "terme": "Reforestation",
-      "definition": "The restocking of existing forests and woodlands that have been depleted, usually through deforestation."
+      "terme": "Drought / Flood",
+      "definition": "Sécheresse prolongée / Inondation."
     },
     {
-      "terme": "Renewable energy",
-      "definition": "Energy derived from natural resources that replenish themselves faster than they are consumed, such as solar and wind power."
+      "terme": "Biodegradable",
+      "definition": "Biodégradable, capable de se décomposer naturellement sans polluer."
     },
     {
-      "terme": "Malnutrition",
-      "definition": "Lack of proper nutrition, caused by not having enough food or not eating enough balanced meals."
+      "terme": "Awareness campaign",
+      "definition": "Campagne de sensibilisation destinée à informer et mobiliser le public."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Faux amis",
+      "front": "Traduisez correctement : \"malaria\", \"physician\", \"sanitation\".",
+      "back": "malaria = le paludisme ; physician = un médecin ; sanitation = l’assainissement."
+    },
+    {
+      "tag": "Verbes santé",
+      "front": "Quelle est la différence entre \"treat\", \"cure\" et \"heal\" ?",
+      "back": "treat = soigner un patient ; cure = guérir une maladie ; heal = cicatriser une blessure/plaie."
+    },
+    {
+      "tag": "Écologie",
+      "front": "Que signifient \"waterborne\", \"drought-resistant\" et \"single-use\" ?",
+      "back": "waterborne = transmis par l’eau ; drought-resistant = résistant à la sécheresse ; single-use = à usage unique."
+    },
+    {
+      "tag": "Sénégal",
+      "front": "Citez 3 enjeux environnementaux majeurs du Sénégal en anglais.",
+      "back": "Coastal erosion (Saint-Louis/Bargny), desertification in the Ferlo (Great Green Wall), urban plastic waste and floods."
+    },
+    {
+      "tag": "Proverbe",
+      "front": "Comment dire \"Mieux vaut prévenir que guérir\" en anglais ?",
+      "back": "Prevention is better than cure."
+    },
+    {
+      "tag": "Speech BAC",
+      "front": "Quels sont les 3 marqueurs indispensables d’un Speech (discours) réussi ?",
+      "back": "1) Salutation à l’auditoire (\"Dear Principal, teachers, and fellow students\"), 2) Emploi inclusif de \"we/our\" + question rhétorique, 3) Appel à l’action + \"Thank you for your attention.\""
     }
   ],
   "metadata_future": {
     "wolof_pret": false
-  },
-  "partie": "Programme officiel",
-  "resume_court": "Comprehensive study of public health challenges, climate issues in the Sahel, and environmental stewardship strategies for Terminale students."
+  }
 }

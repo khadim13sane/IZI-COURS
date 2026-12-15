@@ -6,229 +6,440 @@
   "numero_chapitre": 10,
   "titre_chapitre": "Adjectives: Order, Comparison, Intensifiers and -ed/-ing",
   "duree_heures": 4,
+  "partie": "Part I — Linguistic Competence",
+  "resume_court": "Maitrise complete des adjectifs en anglais : ordre canonique OSASCOMP, adjectifs participiaux en -ed vs -ing, comparatifs et superlatifs (simples, doubles et paralleles), adjectifs gradables vs non-gradables et intensifieurs (very/absolutely, so/such, too/enough).",
   "objectifs_pedagogiques": [
-    "Order multiple adjectives before a noun correctly",
-    "Distinguish -ed (feeling) from -ing (cause) participial adjectives",
-    "Pair gradable vs non-gradable adjectives with the right intensifiers (very vs absolutely)",
-    "Form and use comparative and superlative structures accurately"
+    "Ordonner correctement plusieurs adjectifs epithetes devant un nom en appliquant la sequence OSASCOMP.",
+    "Distinguer sans erreur les adjectifs participiaux en -ed (etat/ressenti) des adjectifs en -ing (cause/caracteristique).",
+    "Former et employer les comparatifs et superlatifs reguliers, irreguliers, doubles (more and more) et paralleles (The more..., the more...).",
+    "Associer les adjectifs gradables et non-gradables aux intensifieurs appropries (very vs absolutely, so...that vs such...that, too vs enough)."
   ],
   "prerequis": [
-    "Basic knowledge of noun phrases and modifier positions",
-    "Familiarity with regular and irregular comparative forms in English"
+    "Place fondamentale de l adjectif epithete devant le nom et invariabilite de l adjectif en anglais.",
+    "Notions de base sur le nombre de syllabes en anglais.",
+    "Connaissance des adverbes d intensite courants (very, really, quite)."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Choose the most natural adjective order:",
+      "options": [
+        "a Senegalese beautiful traditional cotton boubou",
+        "a traditional cotton beautiful Senegalese boubou",
+        "a beautiful traditional Senegalese cotton boubou",
+        "a cotton beautiful Senegalese traditional boubou"
+      ],
+      "correctIndex": 2,
+      "explanation": "Ordre OSASCOMP : Opinion (beautiful) -> Age/Style (traditional) -> Origin (Senegalese) -> Material (cotton) + Noun (boubou)."
+    },
+    {
+      "question": "Complete: \"After a four-hour mock exam, all the Terminale students felt completely _____.\"",
+      "options": [
+        "exhausting",
+        "exhausted",
+        "exhaust",
+        "very exhausted"
+      ],
+      "correctIndex": 1,
+      "explanation": "\"Exhausted\" (-ed) decrit le ressenti des eleves (epuises) et s associe a l intensifieur non-gradable \"completely\"."
+    },
+    {
+      "question": "Complete: \"The _____ you practise speaking English, the _____ confident you become.\"",
+      "options": [
+        "much / more",
+        "more / more",
+        "most / most",
+        "more / most"
+      ],
+      "correctIndex": 1,
+      "explanation": "Comparatif parallele (proportionnel) : \"The + comparatif..., the + comparatif...\" -> \"The more..., the more...\"."
+    }
   ],
   "sections": [
     {
-      "titre": "1. The Royal Order of Adjectives and Gradable vs Non-Gradable Concepts",
+      "titre": "1. Invariabilite, position et ordre canonique des adjectifs (OSASCOMP)",
       "explication_complete": [
-        "When multiple descriptive words are placed before a noun in English, native speakers naturally follow a precise structural sequence known as the royal order of adjectives. Violating this sequence immediately sounds unnatural to an examiner or native listener. The standard hierarchy moves from subjective evaluations to objective properties: Opinion, Size, Age, Shape, Color, Origin, Material, and Purpose. For instance, describing a traditional leather item from Dakar requires precise sequencing.",
-        "Furthermore, adjectives are divided into two fundamental semantic categories: gradable and non-gradable. Gradable adjectives represent qualities that can exist on a continuum or in varying degrees, such as cold, tired, or big. They can be modified by adverbs that scale the intensity up or down. Conversely, non-gradable adjectives express absolute, extreme, or classifying qualities, such as freezing, exhausted, or wooden. These cannot logically be graded with standard modifiers."
+        "Contrairement au francais, l adjectif anglais est strictement INVARIABLE : il ne prend jamais de marque de genre ni de pluriel (\"young students\", jamais \"youngs students\"). Il occupe deux positions principales : la position epithete (attributive), placee AVANT le nom (\"an ambitious project\"), et la position attribut (predicative), placee APRES un verbe d etat comme \"be\", \"become\", \"seem\", \"look\", \"feel\", \"sound\", \"taste\", \"smell\" (\"The exam seems difficult\", \"The thieboudienne smells delicious\"). Quelques adjectifs ne s emploient qu en position attribut, notamment ceux en \"a-\" (\"asleep\", \"awake\", \"alone\", \"alive\", \"afraid\", \"aware\" -> on dit \"The child is asleep\", jamais \"an asleep child\", mais \"a sleeping child\").",
+        "Lorsque plusieurs adjectifs epithetes qualifient un meme nom, l anglais impose un ordre strict allant du plus subjectif (l opinion du locuteur) au plus objectif et intrinseque (la matiere et la fonction). Pour le retenir infailliblement au BAC, utilisez le mnemonique OSASCOMP : Opinion (beautiful, brilliant, boring) -> Size (big, small, tall) -> Age (old, young, ancient, modern) -> Shape (round, square, long) -> Colour (red, dark, golden) -> Origin (Senegalese, African, French) -> Material (wooden, leather, cotton, plastic) -> Purpose (writing, running, sleeping, cooking).",
+        "Prenons un exemple concret : \"a charming (Opinion) small (Size) old (Age) white (Colour) colonial (Origin) stone (Material) house\" a Saint-Louis ; ou encore \"a comfortable (Opinion) new (Age) black (Colour) Italian (Origin) leather (Material) school (Purpose) bag\". Dans la pratique courante, on depasse rarement trois ou quatre adjectifs devant un meme nom pour garder une phrase fluide.",
+        "Enfin, retenez le cas particulier des pronoms indefinis (\"something\", \"anything\", \"nothing\", \"someone\") : l adjectif se place OBLIGATOIREMENT APRES le pronom (\"something interesting\", \"nothing new\", \"someone reliable\"). De meme, les adjectifs \"available\", \"possible\", \"responsible\" ou \"present\" peuvent suivre le nom avec une nuance precise (\"the students present\" = les eleves presents dans la salle, contre \"the present students\" = les eleves actuels)."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "The Royal Order of Adjectives (OSASCOMP)",
-          "contenu": "Opinion -> Size -> Age -> Shape -> Color -> Origin -> Material -> Purpose. Example: A beautiful (opinion) large (size) ancient (age) rectangular (shape) brown (color) Senegalese (origin) leather (material) writing (purpose) desk."
+          "titre": "Mnemonique OSASCOMP (du subjectif vers l objectif)",
+          "contenu": "O (Opinion) -> S (Size) -> A (Age) -> S (Shape) -> C (Colour) -> O (Origin) -> M (Material) -> P (Purpose) + NOM. Ex. : \"an impressive large modern Senegalese cultural centre\"."
         },
         {
           "type": "ATTENTION",
-          "titre": "Non-Gradable Adjectives",
-          "contenu": "Never use 'very' with non-gradable adjectives. Saying 'very exhausted' or 'very freezing' is a grammatical error in English grammar examinations."
+          "titre": "Adjectifs apres les verbes de perception et les indefinis",
+          "contenu": "1) Apres look, feel, sound, smell, taste, seem -> ADJECTIF (pas d adverbe) : \"You look tired\", \"This idea sounds great.\" 2) Apres something / nothing / anyone -> adjectif APRES : \"Did you learn anything useful today?\""
         }
       ],
-      "formules": [
-        "Opinion + Size + Age + Shape + Color + Origin + Material + Purpose + Noun"
-      ]
+      "formules": []
     },
     {
-      "titre": "2. Intensifiers: Gradable vs Non-Gradable Pairing",
+      "titre": "2. Adjectifs participiaux en -ed vs -ing et adjectifs composes",
       "explication_complete": [
-        "Choosing the correct intensifier depends entirely on whether the modified adjective is gradable or non-gradable. Gradable adjectives accept words like 'very', 'extremely', 'fairly', and 'slightly'. Non-gradable adjectives, being absolute, require absolute intensifiers such as 'absolutely', 'completely', 'totally', or 'utterly'.",
-        "Certain edge cases exist, such as strong adjectives that retain some gradability in informal spoken contexts, but for academic writing and national examinations, strict adherence to the absolute modifier rule for extreme adjectives is mandatory."
+        "Les adjectifs issus de verbes de sentiment ou de reaction psychologique forment des paires celebres en \"-ed\" et \"-ing\" : bored / boring, interested / interesting, tired / tiring, excited / exciting, surprised / surprising, disappointed / disappointing, confused / confusing, amazed / amazing, worried / worrying, frustrated / frustrating. Confondre ces deux terminaisons est une erreur classique qui peut provoquer des contresens comiques (\"I am boring\" signifie \"je suis ennuyeux pour les autres\", et non \"je m ennuie\").",
+        "La regle semantique est limpide : l adjectif en \"-ing\" (participe present) decrit la CAUSE, la qualite active de la chose ou de la personne qui provoque l emotion (\"a boring lecture\" = un cours qui provoque l ennui ; \"an inspiring teacher\" = un professeur qui inspire les autres). L adjectif en \"-ed\" (participe passe) decrit l ETAT, le RESSENTI passif de la personne qui subit l emotion (\"bored students\" = des eleves qui s ennuient ; \"an inspired audience\" = un public inspire).",
+        "Attention a ne pas tomber dans le raccourci faux selon lequel \"-ed\" serait reserve aux humains et \"-ing\" aux objets ! Une personne peut tout a fait etre qualifiee par un adjectif en \"-ing\" si c est elle qui suscite l emotion : \"Professor Diallo is an interesting speaker, so the students are always interested in his lessons.\" En revanche, un objet inanime ne peut generalement pas eprouver d emotion, donc il prend presque toujours \"-ing\" (\"a worrying trend\", \"a disappointing result\").",
+        "Pour enrichir le vocabulaire des essais du BAC, maitrisez aussi les adjectifs composes (compound adjectives), relies par un trait d union devant le nom : 1) Adverbe/Adjectif + participe passe : \"well-known\" (celebre), \"well-educated\", \"old-fashioned\", \"self-employed\", \"open-minded\", \"narrow-minded\" ; 2) Nom/Adjectif + participe present : \"hard-working\" (travailleur), \"time-consuming\" (chronophage), \"thought-provoking\" (qui donne a reflechir), \"heart-breaking\" ; 3) Chiffre + nom singulier : \"a twenty-page report\", \"a full-time job\"."
       ],
       "encadres": [
-        {
-          "type": "METHODE",
-          "titre": "Selecting the Right Intensifier",
-          "contenu": "Step 1: Identify the adjective. Step 2: Determine if it expresses an extreme or absolute quality (e.g., brilliant, starving, dead). Step 3: If extreme, use 'absolutely'. If relative, use 'very'."
-        },
         {
           "type": "EXEMPLE_RESOLU",
-          "titre": "Intensifier Selection",
-          "contenu": "Incorrect: The heat in Touba was very boiling. Correct: The heat in Touba was absolutely boiling. (Boiling is extreme/non-gradable)."
+          "titre": "Choisir entre -ed et -ing en 1 seconde",
+          "contenu": "Posez la question : \"Est-ce la CAUSE (-ing) ou le RESSENTI (-ed) ?\" Ex. : \"The grammar rules seemed CONFUSING (cause), so Moussa felt CONFUSED (ressenti).\" / \"The victory of Senegal was EXCITING (cause); the supporters were EXCITED (ressenti).\""
+        },
+        {
+          "type": "METHODE",
+          "titre": "Adjectifs composes valorises dans les essais du BAC",
+          "contenu": "Remplacez des adjectifs basiques par des composes precis : \"a hard-working youth\", \"a well-balanced argument\", \"a long-term solution\", \"a fast-growing city like Dakar\", \"a thought-provoking novel\"."
         }
-      ]
+      ],
+      "formules": []
     },
     {
-      "titre": "3. Participial Adjectives: -ed versus -ing",
+      "titre": "3. Comparatifs et superlatifs : formes simples, irregulieres, doubles et paralleles",
       "explication_complete": [
-        "Participles derived from verbs frequently function as adjectives in English. The critical distinction lies between the -ing participle and the -ed participle. The -ing adjective describes the characteristic, source, or cause of a feeling or state. It answers the question: What causes the reaction?",
-        "On the other hand, the -ed adjective describes the emotional state or reaction experienced by a person or sentient being. It answers the question: How does someone feel? Confusing these two forms is a frequent penalty point in senior secondary school evaluation tasks."
+        "Pour former le comparatif de superiorite et le superlatif, l anglais distingue les adjectifs courts des adjectifs longs. Les adjectifs courts (1 syllabe : tall, fast, cheap, big, safe ; ou 2 syllabes termines par -y : happy, easy, busy, heavy) prennent \"-er ... than\" au comparatif et \"the ... -est\" au superlatif (\"taller than / the tallest\", \"bigger than / the biggest\" avec doublement de la consonne finale apres voyelle courte, \"easier than / the easiest\" avec changement du -y en -i). Les adjectifs longs (2 syllabes sans -y, et 3 syllabes ou plus : modern, useful, expensive, intelligent, sustainable) utilisent \"more ... than\" et \"the most ...\".",
+        "Les formes irregulieres doivent etre parfaitement automatisees : \"good -> better -> the best\", \"bad -> worse -> the worst\", \"far -> farther/further -> the farthest/furthest\" (\"further\" signifie aussi \"supplementaire\" : \"for further information\"), \"little -> less -> the least\", \"much/many -> more -> the most\". Pour la comparaison d egalite, on emploie \"as + adjectif + as\" (\"Dakar is as lively as Abidjan\"), et a la forme negative \"not as / so + adjectif + as\". Pour l inferiorite, on emploie \"less + adjectif + than\" et \"the least + adjectif\".",
+        "Deux structures comparatives avancees sont particulierement appreciees aux epreuves de Terminale. Premierement, le double comparatif (progression continue = \"de plus en plus\") : \"comparatif + and + comparatif\" pour les adjectifs courts (\"Life in big cities is becoming harder and harder\", \"The weather is getting hotter and hotter\") et \"more and more + adjectif\" pour les adjectifs longs (\"Solar energy is becoming more and more affordable in rural Senegal\").",
+        "Deuxiemement, le comparatif parallele ou proportionnel (\"plus..., plus...\") : \"The + comparatif (+ sujet + verbe), the + comparatif (+ sujet + verbe)\". Exemples : \"The harder you work, the better your results will be\" ; \"The more accessible education becomes, the faster a country develops.\" Notez enfin que l on peut nuancer un comparatif avec \"much / a lot / far\" (beaucoup plus) ou \"a bit / slightly\" (un peu plus), mais JAMAIS avec \"very\" (on dit \"much better\", jamais \"very better\")."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "Participial Distinction",
-          "contenu": "-ing adjectives = The cause (The lecture was boring). -ed adjectives = The feeling (The students were bored)."
+          "titre": "Les 4 structures comparatives a maitriser au BAC",
+          "contenu": "1) Superiorite : -er / more ... than. 2) Superlatif : the -est / the most ... (+ IN pour un lieu/groupe : \"the best student IN the class\", \"the largest port IN West Africa\" — pas \"of\"). 3) Progression : \"harder and harder\" / \"more and more expensive\". 4) Proportion : \"The more..., the more...\" / \"The earlier..., the better...\"."
         },
         {
           "type": "ATTENTION",
-          "titre": "Inanimate Subjects",
-          "contenu": "Inanimate objects cannot experience feelings. Therefore, an object can never be -ed unless personified. A smartphone is frustrating, not frustrated."
+          "titre": "Jamais \"more + -er\" ni \"very + comparatif\"",
+          "contenu": "Fautes graves a bannir : *more better (correct : much better), *more easier (correct : much easier), *very taller (correct : much taller / far taller). Apres un superlatif de lieu, employez IN : \"the highest building IN Dakar\"."
         }
-      ]
+      ],
+      "formules": []
+    },
+    {
+      "titre": "4. Adjectifs gradables vs non-gradables et choix des intensifieurs (so/such, too/enough)",
+      "explication_complete": [
+        "Sur le plan semantique, les adjectifs anglais se divisent en deux categories : les adjectifs gradables (gradable adjectives), qui peuvent varier en degre sur une echelle (\"cold\", \"hot\", \"tired\", \"good\", \"bad\", \"big\", \"surprised\"), et les adjectifs non-gradables ou extremes/absolus (non-gradable / extreme adjectives), qui expriment deja un degre maximal ou une propriete absolue (\"freezing\", \"boiling\", \"exhausted\", \"wonderful / brilliant\", \"terrible / awful\", \"enormous / huge\", \"amazed\", \"impossible\", \"unique\").",
+        "Cette distinction commande strictement le choix de l intensifieur. Avec un adjectif gradable, on emploie : \"very\", \"extremely\", \"fairly\", \"rather\", \"slightly\", \"a bit\" (\"very tired\", \"extremely hot\"). Avec un adjectif non-gradable, on ne peut PAS employer \"very\" ; on utilise des intensifieurs d absolu comme \"absolutely\", \"completely\", \"totally\", \"utterly\" (\"absolutely exhausted\", \"completely impossible\", \"totally amazed\", \"absolutely freezing\"). Seul \"really\" (et \"pretty\" a l oral) fonctionne avec les deux categories (\"really tired\" / \"really exhausted\").",
+        "Les structures de consequence \"so ... that\" et \"such ... that\" tombent regulierement en reecriture au BAC. \"So\" s emploie devant un adjectif (ou adverbe) seul, sans nom qui suit : \"The exam was SO difficult THAT few candidates finished early.\" En revanche, \"such\" s emploie devant un groupe nominal (adjectif + nom) : \"It was SUCH a difficult exam THAT few candidates finished early.\" Attention a l article \"a/an\" avec \"such\" devant un denombrable singulier (\"such a brilliant student\"), mais pas d article devant un pluriel ou un indenombrable (\"such brilliant students\", \"such useful advice\"). Exception notable : on utilise \"so\" (et non \"such\") devant \"much / many / few / little + nom\" (\"so many students\", \"so much noise\").",
+        "Enfin, maitrisez la place opposee de \"too\" (trop -> exces negatif) et \"enough\" (assez -> suffisance). \"Too\" se place AVANT l adjectif (\"too young to vote\", \"too expensive for students to buy\"), tandis que \"enough\" se place APRES l adjectif (\"old enough to vote\", \"clear enough to understand\"), mais AVANT un nom (\"enough time\", \"enough money\")."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "SO ... THAT vs SUCH ... THAT",
+          "contenu": "SO + adjectif / adverbe + that : \"The speech was so moving that everyone applauded.\" SUCH + (a/an) + adjectif + nom + that : \"It was such a moving speech that everyone applauded.\" / \"They were such brave athletes that...\""
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Place de ENOUGH : apres l adjectif, avant le nom !",
+          "contenu": "Adjectif + ENOUGH : \"She is intelligent enough to pass.\" (JAMAIS \"enough intelligent\"). ENOUGH + Nom : \"We have enough textbooks.\" (JAMAIS \"textbooks enough\")."
+        }
+      ],
+      "formules": []
     }
   ],
   "exercices": [
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Adjective Ordering in a Local Context",
-      "enonce": "Rearrange the adjectives in brackets to correctly modify the noun phrase in the following sentence about a market scene in Sandaga, Dakar: 'Fatou bought a (...) handbag.' (leather, black, expensive, small, new)",
+      "titre": "Ordre des adjectifs (OSASCOMP) et participes -ed/-ing",
+      "enonce": "Part A — Put the adjectives in brackets in the correct order:\n1. She wore a (silk / gorgeous / Senegalese / blue) dress for Tabaski.\n2. They renovated an (stone / ancient / impressive / colonial) building on Goree Island.\n3. He bought a (leather / small / black / modern) laptop bag.\n\nPart B — Choose the right participial adjective (-ed or -ing):\n4. The documentary about solar energy in rural Senegal was truly (inspired / inspiring).\n5. Many candidates were (surprising / surprised) by the length of the reading passage.\n6. Working in noisy conditions for hours can be extremely (tired / tiring).",
       "corrige_etapes": [
-        "Identify the noun: handbag.",
-        "Classify each adjective: expensive (Opinion), small (Size), new (Age), black (Color), leather (Material).",
-        "Apply the OSASCOMP sequence.",
-        "Final sentence: Fatou bought an expensive, small, new, black, leather handbag."
+        "1. a gorgeous (Opinion) blue (Colour) Senegalese (Origin) silk (Material) dress.",
+        "2. an impressive (Opinion) ancient (Age) colonial (Origin) stone (Material) building.",
+        "3. a small (Size) modern (Age) black (Colour) leather (Material) laptop bag.",
+        "4. inspiring : le documentaire est la cause de l inspiration (-ing).",
+        "5. surprised : les candidats eprouvent le sentiment de surprise (-ed).",
+        "6. tiring : travailler dans le bruit est la cause de la fatigue (-ing)."
       ],
       "necessite_schema": false
     },
     {
       "numero": 2,
       "type": "Application",
-      "titre": "Choosing Intensifiers",
-      "enonce": "Fill in the blanks with either 'very' or 'absolutely' in the following sentences describing a journey from Dakar to Saint-Louis: 1. The speed of the taxi brousse was (...) terrifying. 2. The landscape near the delta was (...) green during the rainy season.",
+      "titre": "Comparatifs, superlatifs, intensifieurs et too/enough",
+      "enonce": "Complete each sentence with the correct form:\n1. Dakar is much _____ (crowded) than Saint-Louis, and it is the _____ (large) city in Senegal.\n2. With new digital platforms, revising for the BAC is becoming _____ (easy -> double comparative).\n3. The _____ (early) you start revising, the _____ (calm) you will feel on exam day.\n4. The heat in Matam in May is not just hot; it is _____ (very / absolutely) boiling.\n5. This suitcase is _____ heavy for the child to carry; he is not strong _____ (too / enough).",
       "corrige_etapes": [
-        "Analyze sentence 1: 'Terrifying' is a non-gradable extreme adjective. Therefore, use 'absolutely'.",
-        "Analyze sentence 2: 'Green' is a gradable adjective describing color intensity. Therefore, use 'very'.",
-        "Check final outputs: 1. absolutely terrifying, 2. very green."
+        "1. more crowded (adjectif de 2 syllabes en -ed -> more) ; largest (superlatif court -> the largest).",
+        "2. easier and easier (double comparatif d un adjectif court en -y).",
+        "3. earlier / calmer (comparatif parallele : \"The + comp..., the + comp...\").",
+        "4. absolutely (\"boiling\" est un adjectif extreme/non-gradable -> \"absolutely\", jamais \"very\").",
+        "5. too (avant l adjectif \"heavy\") ; enough (apres l adjectif \"strong\")."
       ],
       "necessite_schema": false
     },
     {
       "numero": 3,
       "type": "Approfondissement",
-      "titre": "Participial Adjective Correction",
-      "enonce": "Identify and correct the error in the student sentence: 'The examination questions were so confused that all the candidates felt confusing after two hours.'",
+      "titre": "Transformations avec so/such, comparatifs et adjectifs composes",
+      "enonce": "Rewrite each sentence as started without changing its meaning:\n1. The novel was so captivating that I finished it in two days.\n-> It was such ________________________________________________.\n2. They are such dedicated teachers that their students always succeed.\n-> The teachers are so ________________________________________________.\n3. No other river in Senegal is longer than the Senegal River.\n-> The Senegal River is ________________________________________________.\n4. Awa is not as tall as her older sister.\n-> Awa's older sister is ________________________________________________.\n5. This boy is sixteen years old and works very hard.\n-> He is a ________________________________________________ boy. (use two compound adjectives)",
       "corrige_etapes": [
-        "Examine the first clause subject ('questions'): questions are inanimate causes, so they must be described using an -ing adjective ('confusing').",
-        "Examine the second clause subject ('candidates'): candidates are people experiencing a mental state, so they require an -ed adjective ('confused').",
-        "Write the corrected sentence: 'The examination questions were so confusing that all the candidates felt confused after two hours.'"
+        "1. It was such a captivating novel that I finished it in two days. (\"such a\" + adjectif + nom singulier).",
+        "2. The teachers are so dedicated that their students always succeed. (\"so\" + adjectif seul).",
+        "3. The Senegal River is the longest river in Senegal. (Superlatif + \"in Senegal\").",
+        "4. Awa's older sister is taller than Awa (ou \"than her\").",
+        "5. He is a hard-working sixteen-year-old boy. (Opinion \"hard-working\" avant Age \"sixteen-year-old\", traits d union, \"year\" au singulier)."
       ],
       "necessite_schema": false
     },
     {
       "numero": 4,
-      "type": "Sujet_Examen",
-      "titre": "Comprehensive Adjective Transformation Test",
-      "enonce": "Rewrite the following sentences incorporating the words given in parentheses in the correct order and form: 1. Ousmane saw a building in downtown Dakar. (tall, modern, concrete, impressive). 2. The news about the exam results left the students shocked. (Make the news the cause adjective describing the situation).",
+      "type": "Approfondissement",
+      "titre": "Detection et correction d erreurs sur les adjectifs",
+      "enonce": "Spot and correct the error in each sentence:\n1. The second mock exam was more harder than the first one.\n2. She is enough mature to make her own career choices.\n3. We had a so wonderful holiday in Casamance that we want to return.\n4. He felt very exhausted after running ten kilometres along the Corniche.\n5. My cousin is an interesting student in robotics and artificial intelligence.\n6. I need to buy a plastic large round red bucket at the market.",
       "corrige_etapes": [
-        "For sentence 1, apply OSASCOMP: impressive (Opinion), tall (Size), modern (Age), concrete (Material). Result: 'Ousmane saw an impressive, tall, modern, concrete building in downtown Dakar.'",
-        "For sentence 2, transform the emotional state into a causal adjective: 'The news about the exam results was shocking, which left the students shocked.'"
+        "1. The second mock exam was MUCH harder (ou simplement \"harder\") than the first one. (Jamais \"more + -er\").",
+        "2. She is MATURE ENOUGH to make her own career choices. (\"enough\" apres l adjectif).",
+        "3. We had SUCH A wonderful holiday in Casamance that we want to return. (\"such a + adj + nom singulier\").",
+        "4. He felt ABSOLUTELY / COMPLETELY / REALLY exhausted... (\"exhausted\" est non-gradable -> pas de \"very\").",
+        "5. My cousin is a student INTERESTED in robotics and artificial intelligence. (\"interested in\" = ressenti/interet, pas \"interesting\").",
+        "6. I need to buy a large (Size) round (Shape) red (Colour) plastic (Material) bucket at the market."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "BAC Senegal — Linguistic Competence (Adjectives & Comparison)",
+      "enonce": "I. Fill in the blanks with the correct form of the word in brackets or the right intensifier (5 pts):\nOver the past decade, urban life in Dakar has become (1) _____ (fast -> double comparative) and (2) _____ (expensive -> double comparative). Many commuters find traffic jams absolutely (3) _____ (exhaust), and they feel deeply (4) _____ (frustrate) when they arrive late at work. Fortunately, the TER is (5) _____ (quick) and (6) _____ (reliable) than traditional buses. It was (7) _____ (so / such) an ambitious infrastructure project that it transformed daily mobility. The (8) _____ (modern) a transport network becomes, the (9) _____ (productive) a city can be. Today, Dakar is one of the (10) _____ (dynamic) capitals in West Africa.\n\nII. Rewrite the sentences as indicated (3 pts):\n1. The coffee is too hot for me to drink.\n-> The coffee is not ________________________________________________.\n2. He gave us such bad news that everyone was shocked.\n-> The news he gave us was ________________________________________________.\n3. She bought a rug. It is handmade, Moroccan, woollen, and beautiful.\n-> She bought a ________________________________________________ rug.",
+      "corrige_etapes": [
+        "Partie I : (1) faster and faster ; (2) more and more expensive ; (3) exhausting (cause -> -ing, avec \"absolutely\") ; (4) frustrated (ressenti -> -ed) ; (5) quicker ; (6) more reliable ; (7) such (\"such an ambitious... project\") ; (8) more modern ; (9) more productive ; (10) most dynamic.",
+        "Partie II.1 : The coffee is not cool / cold enough for me to drink.",
+        "Partie II.2 : The news he gave us was so bad that everyone was shocked.",
+        "Partie II.3 : She bought a beautiful handmade Moroccan woollen rug. (Opinion -> Age/Fabrication -> Origin -> Material)."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "BAC Senegal — Essay Writing (Comparing Urban and Rural Life in Senegal)",
+      "enonce": "Topic (150-200 words): \"Compare living in a big city like Dakar with living in a rural area or a smaller town in Senegal. Which environment do you find more appealing for young people, and why?\"\nRequirement: Use accurately at least 2 comparatives, 1 superlative, 1 parallel comparative (\"The more..., the more...\"), 1 \"-ed/-ing\" pair, 1 \"so/such...that\" structure, and 1 well-ordered multi-adjective noun phrase.",
+      "corrige_etapes": [
+        "Etape 1 — Plan comparatif : Introduction (contraste entre Dakar et les regions) ; Paragraphe 1 (avantages et defis de Dakar : opportunites mais cout de la vie et stress) ; Paragraphe 2 (qualite de vie des villes secondaires / zones rurales) ; Conclusion (choix personnel nuance).",
+        "Etape 2 — Modele redige (environ 175 mots) : \"Comparing life in a bustling metropolis like Dakar with life in a peaceful rural town reveals two contrasting realities. On the one hand, Dakar is undeniably the most dynamic economic hub in Senegal. It offers better universities, more diverse job opportunities, and an exciting cultural scene that attracts ambitious young people from every region. However, urban life is becoming more and more expensive, and daily traffic jams can be absolutely exhausting. On the other hand, smaller towns such as Saint-Louis or Ziguinchor offer a calmer, safer, and friendlier atmosphere. Walking down a quiet narrow colonial street in Saint-Louis is far less stressful than commuting across Dakar. Rural areas are also such welcoming communities that young residents rarely feel isolated. Yet, many students feel frustrated when rural regions lack modern digital equipment or specialized schools. Ultimately, the more balanced regional development becomes, the more attractive smaller towns will be. For me, living in a well-connected regional city combines the best of both worlds: professional ambition without sacrificing peace of mind.\"",
+        "Etape 3 — Verification des structures : Superlatif (\"the most dynamic economic hub in Senegal\") ; Comparatifs (\"better\", \"more diverse\", \"far less stressful\", \"more and more expensive\") ; Parallele (\"the more balanced..., the more attractive...\") ; -ed/-ing (\"exciting\", \"exhausting\", \"frustrated\") ; Such...that (\"such welcoming communities that...\") ; Ordre OSASCOMP (\"a quiet narrow colonial street\")."
       ],
       "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "What is the correct order of adjectives for opinion, color, and size?",
+      "question": "Choose the correct adjective order:",
       "options": [
-        "Color, Size, Opinion",
-        "Opinion, Size, Color",
-        "Size, Opinion, Color",
-        "Color, Opinion, Size"
+        "a wooden round small table",
+        "a small round wooden table",
+        "a round small wooden table",
+        "a small wooden round table"
       ],
       "correctIndex": 1,
-      "explanation": "Opinion always comes first, followed by physical dimensions such as size, then color."
+      "explanation": "OSASCOMP : Size (small) -> Shape (round) -> Material (wooden) + table."
     },
     {
-      "question": "Which intensifier is correct with the non-gradable adjective 'exhausted'?",
+      "question": "Complete: \"I was really _____ when I heard the _____ results.\"",
       "options": [
-        "Very",
-        "Slightly",
-        "Absolutely",
-        "More"
+        "disappointing / disappointed",
+        "disappointed / disappointing",
+        "disappointed / disappointed",
+        "disappointing / disappointing"
+      ],
+      "correctIndex": 1,
+      "explanation": "Ressenti de la personne (\"I\") -> disappointed (-ed) ; cause (\"results\") -> disappointing (-ing)."
+    },
+    {
+      "question": "Complete: \"Today's weather is _____ than yesterday's.\"",
+      "options": [
+        "more bad",
+        "badder",
+        "worse",
+        "worst"
       ],
       "correctIndex": 2,
-      "explanation": "Exhausted is an extreme non-gradable adjective and requires absolute modifiers like absolutely."
+      "explanation": "Comparatif irregulier de \"bad\" -> \"worse\"."
     },
     {
-      "question": "Choose the correct participial adjective: 'The football match was extremely ...'",
+      "question": "Which intensifier CANNOT be used with the extreme adjective \"freezing\"?",
       "options": [
-        "exciting",
-        "excited",
-        "excite",
-        "excitement"
+        "absolutely",
+        "completely",
+        "very",
+        "really"
+      ],
+      "correctIndex": 2,
+      "explanation": "\"Freezing\" est un adjectif non-gradable (extreme) : on ne l associe jamais a \"very\"."
+    },
+    {
+      "question": "Complete: \"It was _____ a long journey that everyone fell asleep on the bus.\"",
+      "options": [
+        "so",
+        "such",
+        "too",
+        "very"
+      ],
+      "correctIndex": 1,
+      "explanation": "Devant un groupe nominal singulier (\"a long journey\") -> \"such a long journey that...\"."
+    },
+    {
+      "question": "Complete: \"There were _____ many candidates that the school opened two extra rooms.\"",
+      "options": [
+        "such",
+        "so",
+        "very",
+        "enough"
+      ],
+      "correctIndex": 1,
+      "explanation": "Devant \"many / much / few / little + nom\", on utilise toujours \"so\" (\"so many candidates\")."
+    },
+    {
+      "question": "Choose the correct sentence:",
+      "options": [
+        "He is not enough old to drive a car.",
+        "He is not old enough to drive a car.",
+        "He is too old not to drive a car.",
+        "He is old too enough to drive a car."
+      ],
+      "correctIndex": 1,
+      "explanation": "\"Enough\" se place toujours APRES l adjectif (\"old enough\")."
+    },
+    {
+      "question": "Complete: \"The _____ you read in English, the _____ your vocabulary grows.\"",
+      "options": [
+        "more / faster",
+        "most / fastest",
+        "much / fast",
+        "more / more fast"
       ],
       "correctIndex": 0,
-      "explanation": "The match is the cause of the feeling, requiring the -ing form."
+      "explanation": "Comparatif parallele : \"The more..., the faster...\" (\"fast\" est court -> \"faster\")."
     },
     {
-      "question": "Which of the following sentences has the correct adjective order?",
+      "question": "Complete: \"This mango tastes _____.\"",
       "options": [
-        "A wooden round small table",
-        "A small round wooden table",
-        "A round small wooden table",
-        "A wooden small round table"
+        "sweetly",
+        "sweet",
+        "more sweetly",
+        "sweetness"
       ],
       "correctIndex": 1,
-      "explanation": "Size (small) comes before shape (round), which comes before material (wooden)."
+      "explanation": "Apres un verbe de perception/etat (\"taste\", \"smell\", \"look\", \"feel\"), on emploie un ADJECTIF (\"sweet\"), pas un adverbe."
     },
     {
-      "question": "Why is 'very freezing' grammatically incorrect?",
+      "question": "Complete: \"Did you meet _____ at the book fair in Dakar?\"",
       "options": [
-        "Because freezing is a verb",
-        "Because freezing is a non-gradable extreme adjective",
-        "Because freezing is an opinion adjective",
-        "Because freezing requires the -ing suffix"
+        "interesting anyone",
+        "anyone interesting",
+        "an interesting anyone",
+        "interested anyone"
       ],
       "correctIndex": 1,
-      "explanation": "Freezing means extremely cold; modifying an extreme adjective with 'very' creates a tautology or grammatical mismatch."
+      "explanation": "Apres un pronom indefini (\"anyone\", \"something\", \"nothing\"), l adjectif se place APRES le pronom."
     },
     {
-      "question": "Identify the -ed adjective representing a psychological state:",
+      "question": "Complete: \"Mount Toubkal is the highest peak _____ North Africa.\"",
       "options": [
-        "Fascinating",
-        "Surprised",
-        "Annoying",
-        "Depressing"
+        "of",
+        "from",
+        "in",
+        "at"
       ],
-      "correctIndex": 1,
-      "explanation": "Surprised ends in -ed and describes how a person feels, unlike the others which are causes."
+      "correctIndex": 2,
+      "explanation": "Apres un superlatif suivi d un lieu ou d un groupe singulier, on utilise \"in\" (\"in North Africa\", \"in the class\")."
+    },
+    {
+      "question": "Complete: \"Because of inflation, basic goods are getting _____.\"",
+      "options": [
+        "expensive and expensive",
+        "more expensive and more expensive",
+        "more and more expensive",
+        "expensiver and expensiver"
+      ],
+      "correctIndex": 2,
+      "explanation": "Double comparatif d un adjectif long : \"more and more + adjectif\"."
     }
   ],
   "fiche_memo": [
-    "Always follow the OSASCOMP rule when multiple adjectives precede a noun.",
-    "Gradable adjectives take 'very', 'fairly', and 'extremely'.",
-    "Non-gradable adjectives take 'absolutely', 'completely', and 'totally'.",
-    "-ing adjectives explain the cause of an emotion or state.",
-    "-ed adjectives describe the internal feeling experienced by a person.",
-    "Inanimate objects cannot be described using -ed participial adjectives in standard contexts."
+    "L adjectif anglais est INVARIABLE et se place avant le nom (sauf apres something/nothing/anyone -> \"something new\").",
+    "Ordre OSASCOMP : Opinion -> Size -> Age -> Shape -> Colour -> Origin -> Material -> Purpose + Nom.",
+    "Adjectifs participiaux : -ING = la cause qui provoque l emotion (\"a boring speech\") ; -ED = le ressenti de la personne (\"bored listeners\").",
+    "Comparatifs : courts -> -er / the -est ; longs -> more / the most ; irreguliers -> good/better/best, bad/worse/worst, far/farther-further.",
+    "Double comparatif (progression) : \"harder and harder\" / \"more and more important\". Comparatif parallele : \"The more..., the more...\".",
+    "Gradables (tired, cold, big) -> very / extremely / fairly. Non-gradables (exhausted, freezing, huge) -> absolutely / completely / totally (JAMAIS very).",
+    "SO + adj + that vs SUCH + (a/an) + adj + nom + that (exception : so much / so many + nom).",
+    "TOO + adjectif (avant) ; adjectif + ENOUGH (apres l adjectif) ; ENOUGH + nom (avant le nom)."
   ],
   "lexique": [
     {
-      "terme": "Intensifier",
-      "definition": "An adverb used to strengthen or weaken the meaning of another word, typically an adjective or adverb."
-    },
-    {
-      "terme": "Gradable Adjective",
-      "definition": "An adjective that can be measured in degrees or levels of intensity."
-    },
-    {
-      "terme": "Non-gradable Adjective",
-      "definition": "An adjective representing an absolute or extreme quality that cannot be scaled."
-    },
-    {
-      "terme": "Participial Adjective",
-      "definition": "An adjective formed from the present (-ing) or past (-ed) participle of a verb."
-    },
-    {
       "terme": "OSASCOMP",
-      "definition": "Mnemonic acronym for Opinion, Size, Age, Shape, Color, Origin, Material, Purpose."
+      "definition": "Mnemonique de l ordre canonique des adjectifs epithetes : Opinion, Size, Age, Shape, Colour, Origin, Material, Purpose."
+    },
+    {
+      "terme": "Attributive vs Predicative",
+      "definition": "Epithete (avant le nom : \"a tall building\") vs Attribut (apres un verbe d etat : \"the building is tall\")."
+    },
+    {
+      "terme": "Participial adjective",
+      "definition": "Adjectif forme a partir d un participe present (-ing, cause) ou d un participe passe (-ed, ressenti)."
+    },
+    {
+      "terme": "Gradable adjective",
+      "definition": "Adjectif exprimant une qualite susceptible de degres (cold, tired, big), compatible avec \"very\"."
+    },
+    {
+      "terme": "Non-gradable (extreme) adjective",
+      "definition": "Adjectif exprimant un degre absolu ou maximal (freezing, exhausted, huge), compatible avec \"absolutely/completely\"."
+    },
+    {
+      "terme": "Double comparative",
+      "definition": "Structure exprimant une evolution continue (\"hotter and hotter\", \"more and more complex\")."
+    },
+    {
+      "terme": "Parallel comparative",
+      "definition": "Structure de proportionnalite (\"The more you study, the better you perform\")."
+    },
+    {
+      "terme": "Compound adjective",
+      "definition": "Adjectif forme de deux mots relies par un trait d union (\"hard-working\", \"well-known\", \"ten-year-old\")."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "OSASCOMP",
+      "front": "Ordonnez : (cotton / white / comfortable / Senegalese) shirt.",
+      "back": "A comfortable (Opinion) white (Colour) Senegalese (Origin) cotton (Material) shirt."
+    },
+    {
+      "tag": "-ed vs -ing",
+      "front": "Quelle difference entre \"He is bored\" et \"He is boring\" ?",
+      "back": "\"He is bored\" = il s ennuie (son ressenti). \"He is boring\" = il est ennuyeux (il ennuie les autres)."
+    },
+    {
+      "tag": "Intensifieurs",
+      "front": "Pourquoi \"very exhausted\" est-il incorrect ? Par quoi le remplacer ?",
+      "back": "\"Exhausted\" est un adjectif extreme (non-gradable). On dit \"absolutely / completely / totally / really exhausted\"."
+    },
+    {
+      "tag": "So vs Such",
+      "front": "Completez : \"The lesson was ___ clear that...\" vs \"It was ___ a clear lesson that...\"",
+      "back": "\"SO clear that...\" (adjectif seul) vs \"SUCH a clear lesson that...\" (groupe nominal)."
+    },
+    {
+      "tag": "Enough",
+      "front": "Corrigez : \"This room is not enough big and we don't have chairs enough.\"",
+      "back": "\"This room is not BIG ENOUGH and we don't have ENOUGH CHAIRS.\""
+    },
+    {
+      "tag": "Parallele",
+      "front": "Traduisez : \"Plus tu t entraines, plus tu deviens confiant.\"",
+      "back": "\"The more you practise, the more confident you become.\""
     }
   ],
   "metadata_future": {
     "wolof_pret": false
-  },
-  "partie": "Programme officiel",
-  "resume_court": "Comprehensive study of adjective ordering using OSASCOMP, distinction between gradable and non-gradable adjectives with correct intensifier pairing, and mastery of -ed versus -ing participial adjectives."
+  }
 }

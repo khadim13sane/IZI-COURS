@@ -6,262 +6,434 @@
   "numero_chapitre": 15,
   "titre_chapitre": "Theme: Trade, Professions and Occupations",
   "duree_heures": 4,
+  "partie": "Part II — Themes, Reading & Essay Writing",
+  "resume_court": "Maîtriser le lexique thématique du commerce, des métiers, de l’emploi formel et informel, de l’entrepreneuriat et des droits des travailleurs au Sénégal et dans le monde, ainsi que la méthodologie BAC de Reading Comprehension et d’Essay Writing sur le monde du travail.",
   "objectifs_pedagogiques": [
-    "Master vocabulary of careers, skills, entrepreneurship and working conditions",
-    "Discuss youth employment, vocational training and informal vs formal jobs",
-    "Compare conventional commerce and fair trade",
-    "Analyze professional situations and express opinions in formal English"
+    "Mobiliser un vocabulaire anglais précis sur les métiers, le recrutement, les conditions de travail, l’entrepreneuriat et le commerce équitable (fair trade).",
+    "Distinguer les réalités du secteur formel (formal sector) et du secteur informel (informal sector) au Sénégal et en Afrique de l’Ouest.",
+    "Analyser un texte de presse anglophone sur l’emploi des jeunes, la formation professionnelle (vocational training) ou le commerce international.",
+    "Construire une argumentation équilibrée (pour/contre, causes/solutions) dans un Essay Writing ou une lettre de motivation / d’opinion de niveau BAC L/S.",
+    "Employer correctement les collocations professionnelles clés (apply for a job, earn a living, make ends meet, blue-collar / white-collar workers)."
   ],
   "prerequis": [
-    "Intermediate English grammar (modal verbs, present perfect vs past simple)",
-    "Basic socio-economic concepts related to employment and commerce",
-    "Ability to write structured argumentative essays"
+    "Connaître les structures grammaticales de l’expression de l’opinion, de la cause et de la conséquence (whereas, although, therefore, in order to).",
+    "Savoir utiliser les modaux de conseil et d’obligation (should, ought to, must, have to) pour formuler des recommandations.",
+    "Maîtriser la structure de base d’un paragraphe argumentatif en anglais (Topic sentence -> Explanation -> Example -> Mini-conclusion)."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Que désigne l’expression anglaise \"vocational training\" ?",
+      "options": [
+        "Les vacances scolaires annuelles",
+        "La formation professionnelle et technique",
+        "Le travail bénévole sans salaire",
+        "Les études exclusivement littéraires"
+      ],
+      "correctIndex": 1,
+      "explanation": "\"Vocational training\" (ou TVET : Technical and Vocational Education and Training) désigne la formation professionnelle qui prépare directement à un métier (menuiserie, mécanique, informatique, couture, agriculture moderne)."
+    },
+    {
+      "question": "Quelle collocation signifie \"joindre les deux bouts\" (arriver à couvrir ses dépenses mensuelles) ?",
+      "options": [
+        "make ends meet",
+        "do ends meet",
+        "take ends meet",
+        "get ends meet"
+      ],
+      "correctIndex": 0,
+      "explanation": "L’expression idiomatique exacte est \"to make ends meet\" (ex. \"Many street vendors struggle to make ends meet\")."
+    },
+    {
+      "question": "Dans le monde du travail, qui sont les \"white-collar workers\" ?",
+      "options": [
+        "Les ouvriers manuels et artisans",
+        "Les travailleurs agricoles saisonniers",
+        "Les employés de bureau et cadres administratifs",
+        "Les chômeurs de longue durée"
+      ],
+      "correctIndex": 2,
+      "explanation": "\"White-collar workers\" désigne les employés de bureau et cadres (cols blancs), par opposition aux \"blue-collar workers\" (ouvriers et travailleurs manuels)."
+    }
   ],
   "sections": [
     {
-      "titre": "1. Careers, Skills and the Changing Job Market in West Africa",
-      "explication_complete": [
-        "The contemporary labor market in Senegal and across West Africa is undergoing a profound transformation. With a young, dynamic population and the rise of digital technologies, traditional career paths are evolving. Young graduates must now combine academic degrees with technical and soft skills to remain competitive.",
-        "Vocational training (FPET) has become a cornerstone of economic development, providing hands-on expertise in fields such as agribusiness, renewable energy, and information technology. At the same time, entrepreneurship is no longer seen merely as an alternative to wage employment, but as the primary driver of sustainable economic growth and job creation in local communities from Dakar to Ziguinchor.",
-        "Furthermore, understanding the distinction between the formal sector—characterized by registered companies, taxation, and labor protections—and the informal sector—which employs a vast majority of the urban and rural workforce—is essential for analyzing modern economic structures and labor rights in developing nations."
-      ],
+      "titre": "1. Vocabulaire des métiers, du recrutement et des conditions de travail",
+      "explication_complete": "Le thème du travail et des professions (Trade, Professions and Occupations) est l’un des sujets les plus récurrents au Baccalauréat sénégalais, car il touche directement l’avenir des bacheliers. Il convient d’abord de distinguer avec rigueur quatre noms souvent confondus : \"work\" (indénombrable : le travail en général — jamais *a work pour un emploi), \"job\" (dénombrable : un emploi ou poste précis : a full-time job, a part-time job), \"profession\" (un métier exigeant une haute qualification académique : the medical/legal/teaching profession) et \"occupation / trade\" (un métier manuel, artisanal ou commercial : carpentry, tailoring, plumbing, masonry, retail trade).\n\nLe lexique du recrutement et de la carrière repose sur des collocations incontournables. Un candidat (applicant / job seeker) consulte une offre (job vacancy / job advertisement), envoie un CV et une lettre de motivation (CV / résumé and cover letter), postule (apply for a job), passe un entretien (attend a job interview) et est embauché (be hired / recruited). En échange de son travail, il perçoit un salaire mensuel (salary — pour les cadres et fonctionnaires) ou un salaire horaire/journalier (wages — pour les ouvriers), ainsi que des avantages sociaux (fringe benefits, health insurance, paid leave, pension). À l’inverse, la perte d’emploi peut prendre la forme d’un licenciement pour faute (be fired / dismissed), d’un licenciement économique (be laid off / made redundant) ou d’une démission volontaire (resign / quit).\n\nLes conditions de travail (working conditions) constituent un axe majeur des textes de compréhension. On oppose le travail décent (decent work), sécurisé par un contrat écrit (employment contract) et un salaire minimum (minimum wage), au travail précaire (precarious work), marqué par de bas salaires (low wages), des horaires excessifs (overtime / long working hours), l’absence de protection sociale (lack of social security) ou le travail des enfants (child labour). Les syndicats (trade unions) jouent un rôle clé dans la négociation collective (collective bargaining) et peuvent organiser des grèves (go on strike) pour défendre les droits des travailleurs (workers’ rights).\n\nDans le contexte contemporain, l’essor du numérique transforme profondément les professions : le télétravail (remote work / teleworking), les travailleurs indépendants (freelancers / self-employed workers) et l’économie des plateformes (gig economy) offrent plus de flexibilité (flexibility), mais posent de nouveaux défis en matière de stabilité financière et d’équilibre vie professionnelle / vie personnelle (work-life balance).",
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "Key Lexical Fields: Employment vs. Unemployment",
-          "contenu": "To discuss professional integration accurately, distinguish between 'wage employment' (salariat), 'self-employment' (travail indépendant), 'entrepreneurship' (entrepreneuriat), and 'underemployment' (sous-emploi). Avoid confusing 'job' (a specific task or position) with 'work' (the general activity) and 'career' (the long-term professional journey)."
-        },
-        {
-          "type": "METHODE",
-          "titre": "Analyzing an Essay Prompt on Youth Employment",
-          "contenu": "When facing a Baccalauréat essay prompt about youth employment, structure your argument into three parts: 1. Diagnosis of the current situation (brain drain, lack of formal jobs). 2. Evaluation of government and private initiatives (vocational centers, micro-credits). 3. Personal perspective on self-reliance and the potential of the digital economy."
+          "titre": "Collocations professionnelles indispensables (Verbe + Nom)",
+          "contenu": "- apply for a job (postuler à un emploi)\n- earn a living / make a living (gagner sa vie)\n- make ends meet (joindre les deux bouts)\n- climb the career ladder (gravir les échelons professionnels)\n- run a business (diriger une entreprise)\n- go on strike (faire grève) | sign a contract (signer un contrat).",
+          "conclusion": "Évitez les traductions littérales comme *win his life (dites earn a living) ou *make a strike (dites go on strike)."
         },
         {
           "type": "ATTENTION",
-          "titre": "Common Vocabulary Pitfalls",
-          "contenu": "Do not translate 'CV' as 'Curriculum' in English; use 'Resume' (US) or 'CV' (UK). Similarly, avoid 'boss' in formal academic writing when referring to employers or managers; prefer 'employer', 'manager', or 'executive'."
+          "titre": "WORK (indénombrable) vs JOB (dénombrable) ; SALARY vs WAGES",
+          "contenu": "- CORRECT : \"He is looking for work.\" / \"He is looking for a job.\"\n- FAUX : *\"He is looking for a work.\"\n- SALARY = rémunération mensuelle/annuelle fixe (teachers, engineers, civil servants).\n- WAGES = rémunération journalière ou hebdomadaire (factory workers, casual labourers).",
+          "conclusion": "Cette précision lexicale distingue immédiatement une bonne copie de Terminale."
         }
       ],
-      "formules": [
-        "To bridge the employment gap",
-        "To foster self-reliance",
-        "To acquire hands-on experience",
-        "The informal sector acts as a safety net"
-      ]
+      "formules": []
     },
     {
-      "titre": "2. Working Conditions, Labor Rights and Youth Empowerment",
-      "explication_complete": [
-        "Decent work, as defined by the International Labour Organization (ILO), involves opportunities for work that is productive and delivers a fair income, security in the workplace, and social protection for families. In many developing economies, ensuring these standards across both formal and informal sectors remains a major public policy challenge.",
-        "In Senegal, labor laws protect workers against unfair dismissal, guarantee minimum wages, and regulate working hours. However, enforcement in informal micro-enterprises, street vending, and domestic work is notoriously difficult. Youth empowerment relies heavily on closing this protection gap and ensuring that young workers are not exploited in precarious positions.",
-        "Moreover, continuous professional development and continuous learning are vital. Workers must adapt to automated processes and globalization, making lifelong training an indispensable tool for career progression and economic security."
-      ],
+      "titre": "2. Secteur informel, entrepreneuriat et commerce équitable au Sénégal",
+      "explication_complete": "En Afrique de l’Ouest et particulièrement au Sénégal, on ne peut analyser le monde du travail sans évoquer le poids considérable du secteur informel (the informal sector / informal economy), qui représente une part majoritaire des emplois urbains et ruraux. Des marchés emblématiques comme Sandaga, Tilène, Colobane ou Touba jusqu’aux ateliers de couture, de mécanique, de menuiserie et aux marchands ambulants (street vendors / hawkers), le secteur informel absorbe une grande partie de la main-d’œuvre jeune et garantit la survie quotidienne de millions de familles. Cependant, il reste vulnérable en raison de l’absence de contrats formels, de la difficulté d’accès au crédit bancaire (bank loans) et du manque de couverture sociale.\n\nFace au chômage des diplômés (graduate unemployment) et à la saturation de la fonction publique (civil service), l’entrepreneuriat (entrepreneurship) et l’auto-emploi (self-employment) apparaissent comme des alternatives stratégiques. De plus en plus de jeunes Sénégalais et de femmes regroupées en Groupements d’Intérêt Économique (GIE / women’s cooperatives) créent des petites et moyennes entreprises (SMEs — Small and Medium-sized Enterprises) dans la transformation agroalimentaire (food processing : jus locaux, céréales transformées, beurre de karité), l’artisanat (handicrafts), la mode et les services numériques (digital services, mobile money).\n\nSur le plan commercial, le passage du commerce traditionnel (retail and wholesale trade) au commerce électronique (e-commerce) et au commerce équitable (fair trade) redessine les échanges. Le commerce équitable vise à garantir aux producteurs agricoles (arachide, mangue, coton, cacao en Afrique de l’Ouest) un prix juste et stable (fair prices), des conditions de travail dignes et une prime de développement communautaire, par opposition au commerce inéquitable où les pays producteurs exportent des matières premières brutes (raw materials) à bas prix et importent des produits manufacturés coûteux (manufactured goods).\n\nPour soutenir cette dynamique, l’État et les partenaires insistent sur la revalorisation de l’enseignement technique et de la formation professionnelle (vocational training), l’apprentissage encadré (apprenticeship), la formalisation progressive des entreprises (formalization) et la facilitation de l’accès au micro-crédit (micro-finance).",
       "encadres": [
-        {
-          "type": "REGLE",
-          "titre": "Grammar Focus: Expressing Obligation and Recommendation in Professional Contexts",
-          "contenu": "Use modal verbs effectively: 'must' or 'have to' for strict legal obligations (e.g., 'Employers must respect labor codes'), 'should' or 'ought to' for strong recommendations (e.g., 'The government should invest more in vocational schools'), and 'can' or 'could' for abilities and possibilities."
-        },
         {
           "type": "EXEMPLE_RESOLU",
-          "titre": "Sentence Transformation: Modal Verbs",
-          "contenu": "Original: It is mandatory for companies to provide safe working conditions.\nTransformation using a modal: Companies must provide safe working conditions.",
-          "conclusion": "Always check whether the original sentence expresses obligation, permission, or prohibition."
-        }
-      ],
-      "formules": [
-        "Decent work standards",
-        "Labor rights and social protection",
-        "Precarious working conditions",
-        "To enforce safety regulations"
-      ]
-    },
-    {
-      "titre": "3. Conventional Commerce versus Fair Trade",
-      "explication_complete": [
-        "Global trade has traditionally operated on a conventional model focused primarily on profit maximization, often to the detriment of small-scale producers in developing countries. In agricultural sectors, such as peanut or mango production in Senegal, farmers frequently face volatile international market prices that barely cover their production costs.",
-        "Fair trade emerges as a vital alternative trading partnership based on dialogue, transparency, and respect. It seeks greater equity in international trade by offering better trading conditions to marginalized producers and workers. Key principles include fair prices, decent working conditions, environmental sustainability, and direct trade relationships.",
-        "By supporting fair trade cooperatives, consumers in both local and global markets contribute to community development, education, and health infrastructure in rural areas, transforming commerce into an instrument of social justice."
-      ],
-      "encadres": [
-        {
-          "type": "REGLE",
-          "titre": "Comparative Structures in English",
-          "contenu": "When comparing conventional commerce and fair trade, use comparative adjectives ('Fair trade is fairer than conventional trade'), equality structures ('Conventional trade is not as sustainable as fair trade'), and connectors of contrast ('Whereas conventional commerce prioritizes profit, fair trade emphasizes social equity')."
+          "titre": "Banque d’arguments équilibrés : Emploi salarié vs Entrepreneuriat",
+          "contenu": "Arguments pour l’emploi salarié (Salaried employment) : revenus réguliers (steady income), sécurité sociale (social protection), horaires prévisibles, moins de risque financier personnel.\nArguments pour l’entrepreneuriat (Self-employment) : autonomie (independence), création d’emplois pour autrui (job creation), potentiel de revenus plus élevé, valorisation de l’innovation locale.\nNuance BAC : l’entrepreneuriat exige formation, accès au capital de départ (start-up capital) et persévérance.",
+          "conclusion": "Dans un essai \"Discuss both views\", consacrer un paragraphe équilibré à chaque perspective garantit une note élevée en contenu."
         },
         {
           "type": "METHODE",
-          "titre": "Structuring a Contrast Paragraph",
-          "contenu": "Start with a topic sentence introducing the two economic models. Provide specific evidence regarding pricing and producer welfare for conventional trade, followed by the fair trade alternative. Conclude with an assessment of their long-term impact on local economies."
+          "titre": "Mobiliser le contexte sénégalais sans tomber dans le cliché",
+          "contenu": "Citez des réalités précises en anglais correct : vocational training centres, women’s agricultural cooperatives (GIE), local food processing, artisanal fishing, mobile banking services, informal workshops. Reliez toujours l’exemple concret à un argument général.",
+          "conclusion": "Un exemple local précis et bien formulé en anglais impressionne positivement les correcteurs du BAC."
         }
       ],
-      "formules": [
-        "To bridge the gap between producers and consumers",
-        "Price volatility in global markets",
-        "Socially responsible consumerism",
-        "Sustainable livelihoods"
-      ]
+      "formules": []
+    },
+    {
+      "titre": "3. Méthodologie BAC : Reading Comprehension sur le monde du travail",
+      "explication_complete": "Dans l’épreuve d’anglais du Baccalauréat sénégalais (séries L et S), la section Reading Comprehension évalue votre capacité à comprendre un texte authentique de 300 à 450 mots sans traduire mot à mot. Sur le thème \"Trade, Professions and Occupations\", les textes sont fréquemment extraits de journaux internationaux ou africains (The Guardian, BBC News, African Business, The New Times) et portent sur le chômage des jeunes, la fuite des cerveaux (brain drain), l’automatisation et l’intelligence artificielle, l’égalité femmes-hommes au travail (gender equality in the workplace) ou la formalisation du secteur informel.\n\nLa première étape méthodologique consiste à pratiquer le \"skimming\" (lecture rapide de survol : titre, premier paragraphe, phrases d’ouverture de chaque paragraphe et conclusion) pour saisir l’idée directrice (main idea) et le ton de l’auteur (optimistic, critical, concerned, informative). Ensuite, lisez les questions AVANT de relire le texte en détail (\"scanning\") afin de repérer les mots-clés, dates, chiffres, noms propres et connecteurs logiques (however, despite, although, as a result).\n\nPour les questions \"True or False — Justify by quoting from the text\", la rigueur est absolue : une réponse sans citation exacte ne rapporte souvent aucun point, et une citation trop longue qui recopie tout un paragraphe est pénalisée. Il faut citer uniquement le passage pertinent entre guillemets en indiquant le numéro du paragraphe. Pour les questions \"Referencing\" (\"What do the underlined words refer to?\"), remontez systématiquement dans la phrase précédente pour identifier l’antécédent exact (singulier vs pluriel, personne vs chose : they, their, which, this, the former, the latter).\n\nEnfin, pour les questions de vocabulaire en contexte (\"Find in paragraph X a word or phrase meaning...\"), respectez toujours la catégorie grammaticale demandée : si la définition commence par \"to + verbe\", le mot à trouver dans le texte est un verbe à la même forme ; si elle commence par \"a/an + nom\", il faut un nom singulier.",
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "Grille réflexe pour les 5 types de questions en Reading",
+          "contenu": "1. Main idea / Title : synthétiser l’ensemble du texte, jamais un détail isolé.\n2. True / False + Quote : vérifier les pièges de nuance (always, never, only, all, most, some).\n3. Wh- questions : reformuler avec vos propres mots autant que possible, de façon brève et précise.\n4. Referencing (it, they, them, whose, this) : vérifier l’accord en nombre et le sens dans le contexte immédiat.\n5. Vocabulary matching : vérifier la classe grammaticale (nom, verbe, adjectif, adverbe).",
+          "conclusion": "Relisez toujours votre citation pour vous assurer qu’elle prouve réellement le True ou le False."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Les pièges de quantification dans les True / False",
+          "contenu": "Si le texte dit \"Many young graduates struggle to find jobs\" et que l’affirmation dit \"ALL young graduates are unemployed\", la réponse est FALSE ! Méfiez-vous des mots absolus : all, every, only, never, always, exclusively.",
+          "conclusion": "Comparez toujours les quantifieurs du texte et ceux de la question."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "4. Méthodologie BAC : Essay Writing (Opinion, Discussion & Formal Letter)",
+      "explication_complete": "La section Essay Writing du Baccalauréat (environ 200 à 250 mots, soit 20 à 25 lignes manuscrites) propose généralement deux ou trois sujets au choix : un essai d’opinion (Opinion Essay : \"To what extent do you agree?\"), un essai de discussion équilibrée (For and Against / Discussion Essay), un essai causes-solutions (Problem-Solution Essay), ou une lettre formelle (Formal Letter — par exemple une lettre au rédacteur en chef d’un journal ou une lettre de candidature à un emploi : Letter of Application).\n\nQuelle que soit la forme choisie, la structure en quatre paragraphes clairs est la plus efficace et la plus sûre au BAC. L’introduction (3 à 4 lignes) part d’une phrase d’accroche générale (hook), reformule le sujet sans le recopier mot à mot, et annonce clairement la thèse ou le plan (thesis statement). Le corps du devoir comporte deux paragraphes développés (6 à 8 lignes chacun), chacun organisé autour d’une seule idée directrice formulée dans la première phrase (topic sentence), suivie d’une explication logique, d’un exemple concret et d’une phrase de liaison. La conclusion (3 à 4 lignes) résume l’essentiel sans introduire de nouvel argument et ouvre éventuellement sur une recommandation.\n\nPour la lettre formelle de candidature ou d’opinion, respectez impérativement les conventions anglophones : adresse de l’expéditeur en haut à droite, date, destinataire à gauche, formule d’appel (\"Dear Sir or Madam,\" si le nom est inconnu -> formule finale \"Yours faithfully,\" ; \"Dear Mr. Diop,\" si le nom est connu -> formule finale \"Yours sincerely,\"), registre soutenu sans contractions familières (écrivez \"I am writing to apply for...\", \"cannot\", \"do not\" au lieu de \"I’m\", \"can’t\", \"don’t\").\n\nSoignez enfin la cohérence grâce aux connecteurs logiques variés : addition (Furthermore, Moreover, In addition), contraste (However, Nevertheless, On the other hand, Whereas), cause/conséquence (Consequently, Therefore, As a result, Due to) et conclusion (In conclusion, To sum up, All things considered). Consacrez les 5 dernières minutes à la relecture ciblée : accord sujet-verbe (3e personne du singulier), temps verbaux, prépositions et orthographe.",
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Conventions de la Formal Letter (BAC Sénégal)",
+          "contenu": "- Destinataire inconnu : Dear Sir or Madam, ... -> Yours faithfully,\n- Destinataire nommé : Dear Mr. Ndiaye / Ms. Sow, ... -> Yours sincerely,\n- Registre : zéro contraction (I would like, I have been), politesse formelle (\"I look forward to hearing from you at your earliest convenience.\").",
+          "conclusion": "Une erreur entre \"Yours faithfully\" et \"Yours sincerely\" est l’un des points les plus faciles à éviter."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Construire un paragraphe modèle (Méthode PEEL)",
+          "contenu": "P (Point / Topic sentence) : Investing in vocational training is an effective way to curb youth unemployment.\nE (Explanation) : Unlike purely theoretical programmes, technical schools equip teenagers with practical skills that local industries immediately require.\nE (Example) : For instance, certified electricians, solar technicians, and agro-processors trained in regional centres across Senegal quickly find jobs or set up their own workshops.\nL (Link) : Therefore, modernizing vocational education directly bridges the gap between school and the labour market.",
+          "conclusion": "Appliquer PEEL (Point, Explanation, Example, Link) garantit des paragraphes denses, logiques et convaincants."
+        }
+      ],
+      "formules": []
     }
   ],
   "exercices": [
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Vocabulary Matching on Careers and Jobs",
-      "enonce": "Match each definition with the correct professional term: 1. A person who starts their own business bearing financial risks. 2. Work that provides no security, benefits, or legal protection. 3. Money earned regularly for working. 4. A period of learning a practical skill on the job.",
+      "titre": "Vocabulaire des professions et du recrutement",
+      "enonce": "Complete each sentence with the most suitable word from the box: [applicant, salary, wages, vocational, redundancy, self-employed, trade union, vacancy].\n1. The bank advertised a _____ for a bilingual financial analyst in Dakar.\n2. Every _____ must submit a CV and two reference letters before May 15th.\n3. Factory workers protested because their weekly _____ had not been paid on time.\n4. After ten years as a mechanic, Moussa became _____ and opened his own garage in Rufisque.\n5. Expanding _____ training helps young people acquire practical technical skills.\n6. The _____ negotiated better safety equipment for dock workers at the Port of Dakar.\n7. As a senior engineer, Fatou earns a comfortable monthly _____.\n8. Economic difficulties forced the textile factory to announce twenty cases of _____.",
       "corrige_etapes": [
-        "Step 1: Analyze definition 1 ('starts a business') -> Entrepreneur.",
-        "Step 2: Analyze definition 2 ('no security or protection') -> Precarious work / Informal employment.",
-        "Step 3: Analyze definition 3 ('money earned regularly') -> Salary / Wage.",
-        "Step 4: Analyze definition 4 ('learning a practical skill') -> Apprenticeship / Vocational training."
+        "1. vacancy (un poste vacant / offre d’emploi).",
+        "2. applicant (un candidat qui postule).",
+        "3. wages (salaire hebdomadaire/horaire d’ouvriers).",
+        "4. self-employed (travailleur indépendant / à son propre compte).",
+        "5. vocational (formation professionnelle : vocational training).",
+        "6. trade union (syndicat de travailleurs).",
+        "7. salary (salaire mensuel fixe d’un cadre).",
+        "8. redundancy (licenciement économique)."
       ],
       "necessite_schema": false
     },
     {
       "numero": 2,
       "type": "Application",
-      "titre": "Grammar Transformation: Expressing Advice and Obligation",
-      "enonce": "Rewrite the following sentences using the modal verbs provided in parentheses: a) It is important for young entrepreneurs to write a solid business plan. (should) ; b) Workers are forced to accept low wages in the informal sector. (have to) ; c) It is forbidden to employ children under the age of 16 in formal factories. (must not).",
+      "titre": "Collocations et expressions du monde du travail",
+      "enonce": "Choose the correct option to complete each sentence:\n1. Many young graduates struggle to _____ a living in big cities. (win / earn / do)\n2. Because of rising food prices, some families find it hard to make _____ meet. (both / ends / edges)\n3. After graduating, Awa applied _____ a position at a renewable energy firm. (to / for / at)\n4. Workers decided to _____ on strike to demand safer working conditions. (make / go / do)\n5. He is looking for _____ in the hospitality sector. (a work / work / works)\n6. Fair _____ ensures that small farmers receive decent prices for their crops. (trade / job / profession)",
       "corrige_etapes": [
-        "Step 1: Young entrepreneurs should write a solid business plan.",
-        "Step 2: Workers in the informal sector have to accept low wages.",
-        "Step 3: Employers must not employ children under the age of 16 in formal factories."
+        "1. earn (earn a living = gagner sa vie ; jamais *win a living).",
+        "2. ends (make ends meet = joindre les deux bouts).",
+        "3. for (apply for a position/job ; on emploie \"apply to\" devant le nom de l’entreprise).",
+        "4. go (go on strike = faire grève).",
+        "5. work (\"work\" au sens d’emploi est indénombrable -> ni article \"a\" ni pluriel).",
+        "6. trade (fair trade = commerce équitable)."
       ],
       "necessite_schema": false
     },
     {
       "numero": 3,
       "type": "Approfondissement",
-      "titre": "Reading Comprehension Analysis",
-      "enonce": "Read the following short excerpt regarding agricultural trade in Senegal and answer the question: 'Mango producers in the Niayes region often struggle with post-harvest losses and middleman exploitation. Fair trade cooperatives have enabled farmers to negotiate collectively, secure fairer prices, and invest in cold storage facilities.' Question: Explain in your own words how fair trade transforms the economic reality of Niayes mango farmers.",
+      "titre": "Transformer des arguments en paragraphe structuré (PEEL)",
+      "enonce": "Using the PEEL method (Point, Explanation, Example, Link), write a coherent 80-to-100-word paragraph in English arguing why the informal sector in Senegal should be supported and progressively formalized rather than eliminated.",
       "corrige_etapes": [
-        "Step 1: Identify the main problem mentioned (post-harvest losses and middlemen exploitation).",
-        "Step 2: Note the solution brought by fair trade (collective bargaining and fair pricing).",
-        "Step 3: Explain the long-term benefit (ability to invest in cold storage, improving independence and income stability).",
-        "Step 4: Synthesize the answer clearly in formal English."
+        "Étape 1 — Identifier les idées clés : le secteur informel crée la majorité des emplois (artisans, commerçants, transporteurs), mais manque de crédit et de protection sociale ; le formaliser progressivement protège les travailleurs et élargit l’assiette fiscale.",
+        "Étape 2 — Modèle de paragraphe rédigé :\n\"Supporting and gradually formalizing the informal sector is far more realistic than trying to abolish it. In Senegal, informal businesses provide daily livelihoods for millions of artisans, tailors, and market vendors who lack access to formal contracts. For example, simplifying business registration and offering tailored micro-insurance to mechanics or women’s food-processing cooperatives enables them to access bank loans and protect their families against illness. Consequently, progressive formalization transforms fragile survival activities into resilient enterprises that contribute fairly to national economic growth.\""
       ],
       "necessite_schema": false
     },
     {
       "numero": 4,
-      "type": "Sujet_Examen",
-      "titre": "Baccalauréat Style Essay Writing",
-      "enonce": "Topic: 'Some people argue that youth unemployment in West Africa can only be solved through massive industrialization and formal job creation, while others believe that self-employment and digital entrepreneurship are the true keys to the future.' Write a well-structured essay of 250 to 300 words discussing both views and giving your own opinion, contextualized with examples from Senegal (e.g., Dakar tech hubs, vocational training initiatives).",
+      "type": "Approfondissement",
+      "titre": "Rédiger le corps d’une lettre de candidature formelle",
+      "enonce": "You have just passed your Baccalauréat and saw an advertisement for a summer internship as a Bilingual Reception Assistant at a cultural centre in Saint-Louis. Write the opening, body paragraph (highlighting two skills), and closing of a formal application letter addressed to \"The Human Resources Manager\".",
       "corrige_etapes": [
-        "Step 1: Introduction (Hook defining the employment crisis in Senegal, thesis statement presenting both industrialization and digital entrepreneurship).",
-        "Step 2: Body Paragraph 1 (Arguments for industrialization and formal employment: stability, labor protection, large-scale hiring).",
-        "Step 3: Body Paragraph 2 (Arguments for digital entrepreneurship and self-employment: agility, low initial capital, alignment with youth skills in urban centers like Dakar).",
-        "Step 4: Personal stance (Combining both approaches: hybrid economic models where vocational training supports both sectors).",
-        "Step 5: Conclusion (Summarizing main points and opening to broader economic perspectives)."
+        "Étape 1 — Formule d’appel et d’introduction : \"Dear Sir or Madam, I am writing to apply for the position of Bilingual Reception Assistant advertised on your website.\"",
+        "Étape 2 — Paragraphe de compétences : \"Having recently completed my Baccalauréat with strong results in English and French, I am confident that my communication skills and cultural awareness make me a suitable candidate. Moreover, my experience volunteering at our school’s annual cultural festival taught me how to welcome visitors politely, manage schedules, and work effectively under pressure.\"",
+        "Étape 3 — Formule de conclusion et signature : \"Please find my CV attached for your consideration. I would be grateful for the opportunity to attend an interview at your convenience. I look forward to hearing from you. Yours faithfully, [Full Name].\""
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "Type BAC — Reading Comprehension : Vocational Training and Youth Employment",
+      "enonce": "Read the text carefully and answer the questions below.\n\nTEXT:\n(1) For decades, university degrees were viewed across West Africa as the only respectable path to social prestige and financial security. As a result, thousands of secondary school leavers crowded into general university faculties, while technical and vocational schools suffered from an unfair stigma. Today, however, changing labour-market realities are forcing families and policymakers to rethink this mindset.\n(2) Across Senegal, employers in construction, solar energy, agribusiness, and digital maintenance regularly complain that they cannot find enough qualified technicians—even though graduate unemployment remains high. This paradox, known as a skills mismatch, demonstrates that holding an academic diploma no longer guarantees a job if it is not accompanied by practical competence.\n(3) To close this gap, new vocational training centres have been established in regions such as Diamniadio, Thiès, and Ziguinchor. These institutes combine classroom instruction with paid apprenticeships in partner companies. Graduates leave not only with recognized certificates, but also with hands-on experience and professional networks. Many young women, too, are breaking traditional gender stereotypes by training as solar installers, automotive mechanics, and software developers.\n(4) Experts agree that vocational education should never be seen as a second-choice option for weak students. When properly funded and aligned with local economic needs, technical trades offer dignity, steady incomes, and strong opportunities for entrepreneurship.\n\nQUESTIONS:\n1. True or False — Justify by quoting from the text:\n   a) In the past, vocational schools enjoyed the same social prestige as universities.\n   b) Employers in Senegal easily find enough trained technicians in solar energy and construction.\n2. What does the expression \"skills mismatch\" (para. 2) mean in your own words?\n3. Mention TWO advantages of the new vocational training centres described in paragraph 3.\n4. Referencing: What do the following words refer to in the text?\n   a) \"they\" (para. 2: \"...complain that they cannot find...\")\n   b) \"These institutes\" (para. 3)\n5. Find in the text words meaning: (a) negative reputation/prejudice (para. 1); (b) practical, direct experience (para. 3).",
+      "corrige_etapes": [
+        "1.a) FALSE — Quote: \"while technical and vocational schools suffered from an unfair stigma\" (para. 1).",
+        "1.b) FALSE — Quote: \"employers in construction, solar energy, agribusiness, and digital maintenance regularly complain that they cannot find enough qualified technicians\" (para. 2).",
+        "2. \"Skills mismatch\" means a gap between the theoretical qualifications that graduates possess and the practical skills that employers actually need on the job market.",
+        "3. Two advantages: they combine classroom theory with paid apprenticeships in partner companies; graduates leave with recognized certificates, hands-on experience, and professional networks (and they also help women enter non-traditional technical fields).",
+        "4. a) \"they\" refers to employers (in construction, solar energy, agribusiness, and digital maintenance). b) \"These institutes\" refers to the new vocational training centres established in Diamniadio, Thiès, and Ziguinchor.",
+        "5. (a) stigma (para. 1) ; (b) hands-on experience (para. 3)."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Type BAC — Essay Writing : University Degrees vs Vocational Training",
+      "enonce": "ESSAY TOPIC (200–250 words):\nSome people believe that young people should prioritize university degrees to secure a good career, whereas others argue that learning a practical trade or starting a business is a better choice today. Discuss both views and give your own opinion.",
+      "corrige_etapes": [
+        "PLAN PROPOSÉ :\n- Introduction : évolution du marché de l’emploi au Sénégal ; présentation du débat entre études universitaires et métiers techniques/entrepreneuriat.\n- Paragraphe 1 (Valeur des diplômes universitaires) : accès aux professions hautement qualifiées (médecine, droit, ingénierie, recherche), esprit critique et mobilité internationale.\n- Paragraphe 2 (Atouts des métiers techniques et de l’entrepreneuriat) : insertion rapide, réponse aux besoins locaux (énergie solaire, agroalimentaire, BTP), création d’emplois.\n- Conclusion (Opinion personnelle) : complémentarité plutôt qu’opposition ; le choix doit dépendre des aptitudes de chacun et des besoins réels du pays.",
+        "RÉDACTION MODÈLE (environ 235 mots) :\nChoosing the right career path after the Baccalauréat has become a crucial dilemma for Senegalese families. While many parents still insist on traditional university degrees, an increasing number of observers advocate vocational training and entrepreneurship as smarter alternatives. Both options offer distinct advantages.\n\nOn the one hand, higher education remains indispensable for specialized professions such as medicine, law, engineering, and scientific research. University studies cultivate critical thinking, analytical skills, and broad general knowledge that prepare graduates for leadership roles in both the public and private sectors. Without well-trained academics and researchers, no nation can build strong institutions or compete in the global knowledge economy.\n\nOn the other hand, practical trades and self-employment address the urgent reality of graduate unemployment. Skilled plumbers, solar technicians, carpenters, and agribusiness entrepreneurs are in high demand across Senegal and can often earn a decent living much sooner than university students who spend years searching for scarce white-collar jobs. Moreover, entrepreneurs do not merely seek work; they generate employment for others and stimulate local trade.\n\nIn my opinion, society must stop treating academic degrees and vocational trades as rivals. A prosperous economy needs both doctors and skilled technicians. Instead of pushing every teenager down the same crowded university road, schools and parents should guide young people according to their individual talents, combining solid education with practical, market-relevant skills."
       ],
       "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "What does the term 'informal sector' primarily refer to in developing economies?",
+      "question": "Que signifie l’expression \"brain drain\" dans les textes sur l’emploi et les professions ?",
       "options": [
-        "State-owned enterprises with guaranteed pensions",
-        "Economic activities operating outside government regulation and taxation",
-        "Multinational corporations listed on stock exchanges",
-        "Strictly regulated banking institutions"
+        "La fatigue mentale au travail",
+        "La fuite des cerveaux (émigration des diplômés qualifiés)",
+        "La formation professionnelle accélérée",
+        "Le chômage des ouvriers non qualifiés"
       ],
       "correctIndex": 1,
-      "explanation": "The informal sector encompasses businesses and workers operating outside formal legal frameworks, taxes, and labor protections."
+      "explanation": "\"Brain drain\" désigne l’émigration des professionnels qualifiés (médecins, ingénieurs, chercheurs) vers des pays offrant de meilleurs salaires ou conditions de travail."
     },
     {
-      "question": "Which modal verb best expresses a strict legal obligation in labor regulations?",
+      "question": "Quelle formule finale correspond à une lettre formelle commencée par \"Dear Sir or Madam,\" ?",
       "options": [
-        "Might",
-        "Should",
-        "Must",
-        "Could"
+        "Yours sincerely,",
+        "Best wishes,",
+        "Yours faithfully,",
+        "See you soon,"
       ],
       "correctIndex": 2,
-      "explanation": "'Must' is used to express strict obligations, rules, and laws that cannot be broken."
+      "explanation": "Règle britannique stricte : Dear Sir or Madam -> Yours faithfully ; Dear Mr./Ms. + Nom -> Yours sincerely."
     },
     {
-      "question": "What is the primary objective of fair trade?",
+      "question": "Que désigne le terme \"blue-collar workers\" ?",
       "options": [
-        "Maximizing corporate profit at all costs",
-        "Eliminating all international shipping",
-        "Ensuring better trading conditions and equity for marginalized producers",
-        "Reducing product quality to lower prices"
+        "Les banquiers et avocats",
+        "Les travailleurs manuels et ouvriers",
+        "Les fonctionnaires de l’État",
+        "Les étudiants stagiaires"
+      ],
+      "correctIndex": 1,
+      "explanation": "\"Blue-collar workers\" renvoie aux métiers manuels, techniques et industriels (par opposition aux \"white-collar workers\", employés de bureau)."
+    },
+    {
+      "question": "Complétez : \"She was _____ redundant when the company closed its regional branch.\"",
+      "options": [
+        "done",
+        "made",
+        "put",
+        "taken"
+      ],
+      "correctIndex": 1,
+      "explanation": "Collocation figée : \"be made redundant\" = être licencié pour motif économique."
+    },
+    {
+      "question": "Quel terme désigne un contrat d’apprentissage pratique en entreprise ?",
+      "options": [
+        "apprenticeship",
+        "retirement",
+        "redundancy",
+        "strike"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"Apprenticeship\" désigne l’apprentissage d’un métier auprès d’un professionnel ou d’une entreprise."
+    },
+    {
+      "question": "Que signifie \"skills mismatch\" ?",
+      "options": [
+        "Un excès de salaires dans le secteur public",
+        "L’inadéquation entre les compétences des diplômés et les besoins du marché du travail",
+        "Une compétition sportive entre entreprises",
+        "L’absence totale de diplômés dans un pays"
+      ],
+      "correctIndex": 1,
+      "explanation": "\"Skills mismatch\" décrit le décalage entre les formations suivies (souvent trop théoriques) et les compétences recherchées par les employeurs."
+    },
+    {
+      "question": "Choisissez la phrase grammaticalement correcte :",
+      "options": [
+        "He found a very good work in Thiès.",
+        "He found a very good job in Thiès.",
+        "He applied to a job in Thiès.",
+        "He wins a good living in Thiès."
+      ],
+      "correctIndex": 1,
+      "explanation": "\"Job\" est dénombrable (a good job), alors que \"work\" est indénombrable. On dit aussi \"apply for a job\" et \"earn a living\"."
+    },
+    {
+      "question": "Quel est le sens de \"fair trade\" ?",
+      "options": [
+        "Le commerce illégal",
+        "Le commerce équitable garantissant un prix juste aux producteurs",
+        "Une foire commerciale annuelle uniquement",
+        "Le libre-échange sans aucune règle"
+      ],
+      "correctIndex": 1,
+      "explanation": "\"Fair trade\" est le commerce équitable, qui protège les petits producteurs contre les prix abusivement bas."
+    },
+    {
+      "question": "Que signifie \"fringe benefits\" (ou perks) dans un contrat de travail ?",
+      "options": [
+        "Les sanctions disciplinaires",
+        "Les avantages annexes (assurance santé, transport, primes)",
+        "Les impôts sur le revenu",
+        "Les heures supplémentaires non payées"
+      ],
+      "correctIndex": 1,
+      "explanation": "\"Fringe benefits\" désigne les avantages sociaux et matériels qui s’ajoutent au salaire de base."
+    },
+    {
+      "question": "Dans la méthode PEEL pour rédiger un paragraphe d’essai, que signifie le \"P\" ?",
+      "options": [
+        "Punctuation",
+        "Point (Topic sentence)",
+        "Preposition",
+        "Passive voice"
+      ],
+      "correctIndex": 1,
+      "explanation": "PEEL = Point (idée directrice), Explanation (explication), Example (exemple concret), Link (lien avec le sujet)."
+    },
+    {
+      "question": "Que signifie \"to resign\" ?",
+      "options": [
+        "Signer un nouveau contrat",
+        "Être promu",
+        "Démissionner volontairement",
+        "Partir en vacances"
       ],
       "correctIndex": 2,
-      "explanation": "Fair trade aims to create sustainable trading partnerships that empower producers in developing countries through fair prices and decent conditions."
+      "explanation": "\"To resign\" (nom : resignation) signifie quitter volontairement son poste, démissionner."
     },
     {
-      "question": "Which professional profile best describes someone who creates a new enterprise bearing financial risks for profit?",
+      "question": "Dans un True/False de Reading Comprehension, pourquoi faut-il se méfier du mot \"only\" ?",
       "options": [
-        "An employee",
-        "An entrepreneur",
-        "A civil servant",
-        "A consumer"
+        "Parce qu’il est toujours synonyme de \"many\"",
+        "Parce qu’il introduit une restriction absolue souvent contredite par le texte",
+        "Parce qu’il indique toujours une réponse True",
+        "Parce qu’il ne s’emploie pas en anglais formel"
       ],
       "correctIndex": 1,
-      "explanation": "An entrepreneur is defined by innovation, risk-taking, and business creation."
-    },
-    {
-      "question": "What is a major advantage of vocational training (FPET) for young people?",
-      "options": [
-        "It focuses exclusively on ancient history",
-        "It provides immediate hands-on skills for the job market",
-        "It guarantees retirement at age 35",
-        "It replaces all university education"
-      ],
-      "correctIndex": 1,
-      "explanation": "Vocational training equips learners with practical, technical competencies demanded by employers."
-    },
-    {
-      "question": "In English business correspondence, what is a 'resume'?",
-      "options": [
-        "A summary of a movie plot",
-        "A formal document detailing a job applicant's education and work experience",
-        "A tax declaration form",
-        "A contract of sale"
-      ],
-      "correctIndex": 1,
-      "explanation": "A resume (or CV) summarizes professional background, education, and skills for job applications."
+      "explanation": "Les mots absolus (only, always, never, all) rendent souvent une affirmation fausse lorsque le texte est plus nuancé."
     }
   ],
   "fiche_memo": [
-    "Vocational training (FPET) is essential for equipping youth with practical skills for modern markets.",
-    "The informal sector provides a vital safety net but often lacks social protection and labor rights.",
-    "Entrepreneurship and self-employment drive innovation and economic resilience in West Africa.",
-    "Fair trade prioritizes social justice, environmental sustainability, and fair compensation for producers.",
-    "Modal verbs like 'must' and 'should' are crucial for discussing duties, rules, and professional recommendations.",
-    "Comparing economic models requires precise comparative adjectives and transition words of contrast."
+    "Distinctions clés : work (indénombrable) vs job (dénombrable) ; salary (mensuel/cadres) vs wages (journalier/ouvriers) ; blue-collar (manuel) vs white-collar (bureau).",
+    "Collocations du travail : apply for a job, earn a living, make ends meet, be made redundant, go on strike, climb the career ladder, run a business.",
+    "Réalités sénégalaises à savoir formuler : informal sector, vocational training (TVET), skills mismatch, graduate unemployment, women’s cooperatives (GIE), local food processing, fair trade.",
+    "Reading Comprehension : 1) Skimming (idée générale), 2) Lire les questions, 3) Scanning ciblé, 4) Citer précisément entre guillemets pour True/False.",
+    "Referencing : toujours vérifier le nombre (singulier/pluriel) et l’antécédent exact dans la phrase précédente.",
+    "Essay Writing (200–250 mots) : 4 paragraphes (Intro + 2 corps en méthode PEEL + Conclusion), connecteurs variés, zéro contraction en registre formel.",
+    "Formal Letter : Dear Sir or Madam -> Yours faithfully ; Dear Mr./Ms. X -> Yours sincerely."
   ],
   "lexique": [
     {
-      "terme": "Entrepreneurship",
-      "definition": "The activity of setting up a business or businesses, taking on financial risks in the hope of profit."
+      "terme": "Vocational training",
+      "definition": "Formation professionnelle et technique préparant directement à un métier."
+    },
+    {
+      "terme": "Skills mismatch",
+      "definition": "Inadéquation entre les diplômes/compétences des jeunes et les besoins réels des employeurs."
     },
     {
       "terme": "Informal sector",
-      "definition": "The part of an economy that is neither taxed nor monitored by any form of government."
+      "definition": "Secteur informel (activités économiques non déclarées ou sans contrat formel)."
+    },
+    {
+      "terme": "Self-employed",
+      "definition": "Travailleur indépendant, à son propre compte."
+    },
+    {
+      "terme": "Make ends meet",
+      "definition": "Joindre les deux bouts, parvenir à couvrir ses dépenses essentielles."
+    },
+    {
+      "terme": "Trade union",
+      "definition": "Syndicat professionnel défendant les droits et conditions des travailleurs."
+    },
+    {
+      "terme": "Redundancy",
+      "definition": "Licenciement économique dû à la suppression d’un poste."
     },
     {
       "terme": "Fair trade",
-      "definition": "Trade in which fair prices are paid to producers in developing countries."
+      "definition": "Commerce équitable garantissant une rémunération juste aux petits producteurs."
     },
     {
-      "terme": "Vocational training",
-      "definition": "Training that emphasizes skills and knowledge required for a particular trade or occupation."
+      "terme": "Brain drain",
+      "definition": "Fuite des cerveaux (émigration des professionnels hautement qualifiés)."
     },
     {
-      "terme": "Decent work",
-      "definition": "Productive work for women and men in conditions of freedom, equity, security, and human dignity."
+      "terme": "Apprenticeship",
+      "definition": "Apprentissage pratique d’un métier encadré en atelier ou en entreprise."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Lexique",
+      "front": "Quelle est la différence entre \"salary\" et \"wages\" ?",
+      "back": "salary = rémunération mensuelle/annuelle fixe (cadres, professeurs) ; wages = rémunération horaire/hebdomadaire (ouvriers, journaliers)."
     },
     {
-      "terme": "Labor rights",
-      "definition": "Legal rights and human rights relating to labor and relations between workers and employers."
+      "tag": "Collocations",
+      "front": "Traduisez en anglais : \"gagner sa vie\", \"joindre les deux bouts\", \"faire grève\".",
+      "back": "earn a living ; make ends meet ; go on strike."
+    },
+    {
+      "tag": "Formal Letter",
+      "front": "Quelle formule finale utiliser après \"Dear Sir or Madam,\" et après \"Dear Ms. Diallo,\" ?",
+      "back": "Dear Sir or Madam -> Yours faithfully ; Dear Ms. Diallo -> Yours sincerely."
+    },
+    {
+      "tag": "Thème Sénégal",
+      "front": "Comment dire \"formation professionnelle\" et \"inadéquation des compétences\" en anglais ?",
+      "back": "vocational training ; skills mismatch."
+    },
+    {
+      "tag": "Méthode Essay",
+      "front": "Que signifient les quatre lettres de la méthode PEEL ?",
+      "back": "Point (idée directrice), Explanation (explication), Example (exemple concret), Link (lien/transition)."
+    },
+    {
+      "tag": "Nuances",
+      "front": "Quelle est la différence entre \"be fired\" et \"be made redundant\" ?",
+      "back": "be fired = licencié pour faute ou insuffisance ; be made redundant = licencié pour raison économique (suppression de poste)."
     }
   ],
   "metadata_future": {
     "wolof_pret": false
-  },
-  "partie": "Programme officiel",
-  "resume_court": "Comprehensive study of careers, vocational training, formal vs informal labor markets, and the principles of fair trade versus conventional commerce."
+  }
 }

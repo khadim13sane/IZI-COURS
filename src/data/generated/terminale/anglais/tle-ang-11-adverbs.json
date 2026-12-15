@@ -6,247 +6,443 @@
   "numero_chapitre": 11,
   "titre_chapitre": "Adverbs: Position, Order and Emphasis",
   "duree_heures": 4,
+  "partie": "Part I — Linguistic Competence",
+  "resume_court": "Etude rigoureuse des adverbes en anglais : formation et paires pieges (hard/hardly, late/lately), positions syntaxiques (Front, Mid, End), ordre canonique Manner-Place-Time et inversion sujet-auxiliaire apres adverbes negatifs ou restrictifs.",
   "objectifs_pedagogiques": [
-    "Place frequency, degree and comment adverbs in natural English order",
-    "Apply the Manner, Place, and Time sequence at the end of a clause",
-    "Use fronted negative adverbs with subject-verb inversion",
-    "Master emphasis and stylistic placement of adverbs in written English"
+    "Former correctement les adverbes et distinguer les paires pieges a sens different (hard/hardly, late/lately, near/nearly, high/highly, fast).",
+    "Placer avec precision les adverbes de frequence, de degre, de maniere et de commentaire dans la phrase anglaise (Front, Mid, End).",
+    "Appliquer l ordre canonique Manner - Place - Time (MPT) en fin de proposition et connaitre l exception des verbes de mouvement.",
+    "Maitriser l inversion sujet-auxiliaire apres les adverbes negatifs ou restrictifs en tete de phrase (Never, Rarely, Not only, Hardly... when, No sooner... than)."
   ],
   "prerequis": [
-    "Basic parts of speech and sentence structure (Subject-Verb-Object)",
-    "Identification of adjectives versus adverbs",
-    "Simple and compound verb tenses"
+    "Distinction claire entre adjectif (qui qualifie un nom) et adverbe (qui modifie un verbe, un adjectif ou une phrase).",
+    "Maitrise de la formation des auxiliaires (do/does/did, have/has/had, be, modaux) dans les phrases interrogatives.",
+    "Connaissance de la structure canonique Sujet - Verbe - Objet (SVO) en anglais."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Choose the sentence with the correct adverb position:",
+      "options": [
+        "She speaks very well English.",
+        "She speaks English very well.",
+        "She very well speaks English.",
+        "Very well she speaks English."
+      ],
+      "correctIndex": 1,
+      "explanation": "En anglais, on ne separe JAMAIS un verbe de son complement d objet direct par un adverbe de maniere (\"speaks English very well\")."
+    },
+    {
+      "question": "Complete: \"Moussa works very _____, whereas his cousin _____ ever revises.\"",
+      "options": [
+        "hardly / hard",
+        "hard / hardly",
+        "hardly / hardly",
+        "hard / hard"
+      ],
+      "correctIndex": 1,
+      "explanation": "\"Work hard\" = travailler dur ; \"hardly ever\" = presque jamais (\"hardly\" signifie \"a peine / presque pas\")."
+    },
+    {
+      "question": "Complete with correct inversion: \"Never _____ such a moving speech before.\"",
+      "options": [
+        "I have heard",
+        "I heard",
+        "have I heard",
+        "did I heard"
+      ],
+      "correctIndex": 2,
+      "explanation": "Apres l adverbe negatif \"Never\" place en tete de phrase pour l emphase, l inversion auxiliaire + sujet est obligatoire : \"Never have I heard...\"."
+    }
   ],
   "sections": [
     {
-      "titre": "1. Three Positions of Adverbs in English Sentences",
+      "titre": "1. Formation des adverbes, adverbes irreguliers et paires pieges",
       "explication_complete": [
-        "The placement of adverbs in the English language is governed by strict syntactic rules that determine how smoothly a sentence flows. Unlike French, which often allows greater flexibility in adverbial placement, English generally adheres to three main positions: front, mid, and end.",
-        "The front position places the adverb at the very beginning of the sentence, usually separated by a comma. This is frequently used for sentence adverbs, linking words, or time expressions establishing the contextual framework of the utterance. For instance, in Dakar, local entrepreneurs often initiate conversations with temporal or modal markers to set the tone.",
-        "The mid position is closely tied to the verb phrase. It generally occurs immediately before the main verb, but crucially after the auxiliary verb 'to be' or the first auxiliary in a complex verb chain. Mastering this position is essential for adverbs of indefinite frequency such as 'always', 'never', or 'often'.",
-        "The end position, also known as the final position, is situated at the conclusion of the clause. This is the natural home for adverbs or adverbial phrases of manner, place, and time, which complete the predicate information before any terminal punctuation."
+        "La majorite des adverbes de maniere se forment en ajoutant le suffixe \"-ly\" a un adjectif (\"careful -> carefully\", \"fluent -> fluently\", \"easy -> easily\", \"dramatic -> dramatically\", \"probable -> probably\"). Attention toutefois aux mots termines par \"-ly\" qui sont des ADJECTIFS et non des adverbes : \"friendly\", \"lovely\", \"lively\", \"silly\", \"lonely\", \"elderly\", \"cowardly\". On ne peut pas dire *\"He spoke to me friendly\" ; on utilise une locution adverbiale : \"He spoke to me in a friendly way / manner.\"",
+        "Par ailleurs, l adjectif \"good\" a pour adverbe irregulier \"well\" (\"She writes well\", \"He did well in the exam\"). Attention : \"well\" peut aussi etre adjectif au sens de \"en bonne sante\" (\"I do not feel well today\"). Certains adverbes ont exactement la meme forme que l adjectif et ne prennent JAMAIS de \"-ly\" dans ce sens : \"fast\" (\"He runs fast\", jamais *\"fastly\"), \"straight\", \"early\", \"daily\", \"weekly\".",
+        "Le piege le plus celebre du BAC concerne les paires d adverbes ou la forme sans \"-ly\" et la forme avec \"-ly\" ont deux sens totalement differents : 1) \"hard\" (dur, avec effort : \"They studied hard for the BAC\") vs \"hardly\" (a peine, presque pas — sens negatif : \"I could hardly hear the speaker\") ; 2) \"late\" (en retard, tard : \"The bus arrived late\") vs \"lately\" (recemment : \"Have you seen Awa lately?\") ; 3) \"near\" (pres : \"Come near\") vs \"nearly\" (presque : \"It is nearly midnight\") ; 4) \"high\" (haut physiquement : \"The bird flew high\") vs \"highly\" (extremement, tres : \"a highly respected professor\").",
+        "N oubliez pas que \"hardly\", \"scarcely\" et \"barely\" ont deja une valeur negative. Ils obéissent donc a la regle de la negation unique : on dit \"He can hardly read without glasses\" (et JAMAIS *\"He cannot hardly read\"), et on les associe a \"any / ever\" (\"We have hardly any time left\", \"She hardly ever misses class\")."
       ],
       "encadres": [
-        {
-          "type": "REGLE",
-          "titre": "The Three Canonical Positions",
-          "contenu": "Front position: Before the subject (e.g., 'Suddenly, the rain started'). Mid position: Between the subject and main verb, or after auxiliary/'to be' verbs (e.g., 'Fatou has always lived in Saint-Louis'). End position: After the verb or object (e.g., 'The students listened attentively').",
-          "conclusion": "Always analyze the verb structure to determine whether a mid or end position is required."
-        },
         {
           "type": "ATTENTION",
-          "titre": "Auxiliary Verb Rule in Mid Position",
-          "contenu": "Never place an adverb between a main verb and its direct object. The adverb must go before the main verb or after the auxiliary.",
-          "conclusion": "Incorrect: 'Aminata speaks fluently Wolof.' Correct: 'Aminata speaks Wolof fluently.'"
-        }
-      ],
-      "formules": [
-        "Front Position: [Adverb], [Subject] + [Verb] + [Object].",
-        "Mid Position (Main Verb): [Subject] + [Adverb] + [Main Verb].",
-        "Mid Position (Auxiliary/'Be'): [Subject] + [Auxiliary/'Be'] + [Adverb] + [Main Verb]."
-      ]
-    },
-    {
-      "titre": "2. The Manner, Place, and Time Sequence (M-P-T)",
-      "explication_complete": [
-        "When multiple adverbs or adverbial phrases appear at the end of a clause, English syntax imposes a rigid hierarchical order known as MPT: Manner, Place, then Time.",
-        "Violating this sequence results in awkward or ungrammatical sentences that disrupt comprehension. The principle underlying MPT is semantic weight and proximity to the verb: the element describing how an action is performed comes closest to the verb, followed by where it occurs, and finally when it happens.",
-        "Consider a scenario set in Thiès during a regional economic forum. Describing how delegates traveled, where they met, and the time frame requires a precise cascade of modifiers.",
-        "Exceptions do exist, particularly when a writer wishes to emphasize a specific time or place element by fronting it, but within the clause-final cluster, MPT remains the definitive standard for academic and professional English."
-      ],
-      "encadres": [
-        {
-          "type": "REGLE",
-          "titre": "The M-P-T Formula",
-          "contenu": "Order at the end of a clause: 1. Adverb of Manner (how), 2. Adverb of Place (where), 3. Adverb of Time (when).",
-          "conclusion": "Manner + Place + Time is unbreakable in standard neutral clauses."
+          "titre": "Les 4 paires pieges incontournables au BAC",
+          "contenu": "hard (dur) vs hardly (a peine) | late (en retard) vs lately (recemment) | near (pres) vs nearly (presque) | high (haut) vs highly (extremement). Et n oubliez jamais : *\"fastly\" n existe pas (toujours \"fast\") !"
         },
         {
           "type": "EXEMPLE_RESOLU",
-          "titre": "Applying M-P-T in context",
-          "contenu": "Analyze the sentence: 'The minister spoke passionately at the conference yesterday.'",
-          "conclusion": "Manner ('passionately') + Place ('at the conference') + Time ('yesterday')."
+          "titre": "Adjectifs en -ly : comment exprimer la maniere ?",
+          "contenu": "Incorrect : *\"The host welcomed us friendly.\" -> Correct : \"The host welcomed us in a friendly way / in a friendly manner.\" (Valable aussi pour lively, silly, cowardly)."
         }
       ],
-      "formules": [
-        "Clause-final Order = Manner + Place + Time"
-      ]
+      "formules": []
     },
     {
-      "titre": "3. Fronted Negative Adverbs and Subject-Verb Inversion",
+      "titre": "2. Les trois positions de l adverbe : Front, Mid et End",
       "explication_complete": [
-        "For advanced proficiency at the Baccalauréat level, students must master stylistic fronting for emphasis. When a negative or restrictive adverb (such as 'seldom', 'never', 'rarely', 'hardly', 'scarcely', or 'not only') is placed at the front of a sentence for dramatic or rhetorical effect, it triggers subject-verb inversion.",
-        "Inversion means that the auxiliary verb (or 'to be') precedes the grammatical subject, mimicking the structure of a direct question even though the sentence is an emphatic declarative statement.",
-        "This stylistic device is frequently encountered in literary texts, editorials, and high-register speeches. For instance, instead of saying 'We have rarely witnessed such resilience,' an author writing about local farmers in the peanut basin might write 'Rarely have we witnessed such resilience.'",
-        "Care must be taken with tense agreement: the auxiliary must match the original verb form (do/does/did for simple tenses, have/has/had for perfect tenses, and modals for modal verbs)."
+        "Contrairement au francais qui offre une grande liberte dans le placement de l adverbe, la syntaxe anglaise assigne a chaque categorie d adverbe une position privilegiee : position initiale (Front position), position mediane (Mid position) ou position finale (End position). Connaitre cette distribution elimine instantanement les calques syntaxiques les plus frequents dans les copies de Terminale.",
+        "La position initiale (Front position), en tout debut de phrase (souvent suivie d une virgule), est reservee aux adverbes de commentaire/opinion qui portent sur l ensemble de la phrase (\"Fortunately, the rain stopped before the match\", \"Honestly, this essay needs a clearer thesis\", \"Undoubtedly, digital literacy is essential\"), aux adverbes de liaison (\"However,\", \"Moreover,\", \"Therefore,\") et parfois aux complements de temps mis en relief (\"Yesterday, the Minister visited our high school\").",
+        "La position mediane (Mid position) est la place naturelle des adverbes de frequence indefinie (\"always\", \"never\", \"often\", \"usually\", \"sometimes\", \"rarely\", \"seldom\", \"ever\"), de certains adverbes de temps (\"already\", \"still\", \"just\", \"soon\") et de degre (\"almost\", \"probably\", \"definitely\"). Elle obeit a une regle mecanique infaillible : 1) AVANT le verbe lexical principal (\"She always revises her notes\") ; 2) APRES le verbe \"be\" quand il est verbe principal (\"He is never late for class\") ; 3) APRES le PREMIER auxiliaire dans les temps composes ou avec un modal (\"We have already finished the chapter\", \"You should definitely read this novel\", \"The project will probably be completed next year\").",
+        "Regle absolue d or en anglais : on ne place JAMAIS un adverbe (de maniere, de frequence ou de temps) entre un verbe transitif et son complement d objet direct ! Un francophone est tente d ecrire *\"I like very much English\" ou *\"She speaks fluently Wolof\". En anglais, c est une faute majeure : on dit \"I like English very much\" et \"She speaks Wolof fluently\" (ou \"She fluently speaks...\" seulement dans des cas rares ; la fin de proposition reste la norme sure)."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "Inversion Structure",
-          "contenu": "Negative Adverb + Auxiliary Verb + Subject + Main Verb. Apply this whenever words like 'Never', 'Seldom', 'Little', or 'Hardly' are fronted.",
-          "conclusion": "Never use standard subject-verb order when a negative adverb starts the clause."
+          "titre": "Position mediane (Mid position) en 3 regles simples",
+          "contenu": "1) Avant un verbe normal : \"They OFTEN study together.\" 2) Apres BE : \"She IS ALWAYS punctual.\" 3) Apres le 1er auxiliaire : \"I HAVE NEVER visited Ziguinchor.\" / \"He WILL PROBABLY pass.\" (Dans les phrases negatives, l adverbe de certitude comme \"probably\" ou \"definitely\" se place AVANT l auxiliaire contracte : \"She probably won't come\")."
         },
         {
-          "type": "METHODE",
-          "titre": "Transforming Standard Sentences",
-          "contenu": "Step 1: Identify the negative word. Step 2: Move it to the front. Step 3: Extract the auxiliary verb and place it before the subject. Step 4: Keep the main verb in its base or participle form.",
-          "conclusion": "Practice transforming simple statements into inverted emphatic forms."
+          "type": "ATTENTION",
+          "titre": "Ne separez JAMAIS le verbe de son COD !",
+          "contenu": "Faux : *\"I read carefully the instructions.\" / *\"He speaks very well French.\" -> Correct : \"I read the instructions carefully.\" / \"He speaks French very well.\""
         }
       ],
-      "formules": [
-        "Inversion Pattern: [Negative Adverb] + [Auxiliary] + [Subject] + [Verb]..."
-      ]
+      "formules": []
+    },
+    {
+      "titre": "3. L ordre canonique en fin de phrase : Manner - Place - Time (MPT)",
+      "explication_complete": [
+        "Lorsque plusieurs adverbes ou groupes adverbiaux se succedent a la fin d une meme proposition (End position), l anglais ne les place pas au hasard. Ils suivent un ordre standard appele MPT : Manner (Comment ?) -> Place (Ou ?) -> Time (Quand ?). Par exemple : \"The students worked quietly (Manner) in the school library (Place) all afternoon (Time).\" ou \"Youssou Ndour sang passionately (Manner) on stage in Dakar (Place) last Saturday (Time).\"",
+        "Il existe toutefois une exception tres importante a la regle MPT, qu il faut maitriser pour sonner naturel en anglais : apres un verbe de mouvement ou de deplacement (go, come, arrive, walk, drive, travel, fly, return), l indication de LIEU (la destination) est si etroitement liee au verbe qu elle passe EN PREMIER, donnant l ordre Place -> Manner -> Time (PMT). Exemple : \"She went to Saint-Louis (Place) by bus (Manner) yesterday morning (Time)\" ; \"The delegation arrived at the airport (Place) safely (Manner) at 6 p.m. (Time).\"",
+        "Par ailleurs, si une phrase comporte deux indications de lieu ou deux indications de temps a la suite, l anglais procede toujours du PLUS PRECIS vers le PLUS GENERAL (du petit vers le grand). Pour le lieu : \"He was born in a small village near Kaolack in Senegal.\" Pour le temps : \"The exam begins at 8 a.m. on Monday, 15th June.\"",
+        "Enfin, lorsque le groupe temporel est long ou que l on souhaite alleger une fin de phrase chargee, on peut deplacer le complement de temps en tout debut de phrase (Front position) suivi d une virgule : \"Last Friday evening, the students performed brilliantly in the auditorium.\" Cela conserve intact l ordre Manner -> Place en fin de proposition tout en rendant la phrase plus fluide."
+      ],
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "MPT vs PMT (verbes de mouvement)",
+          "contenu": "Verbe ordinaire -> Manner + Place + Time : \"He spoke clearly at the conference yesterday.\" Verbe de mouvement (go, arrive, travel, walk) -> Place + Manner + Time : \"They travelled to Ziguinchor by plane last week.\""
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Du plus precis au plus general (Temps et Lieu)",
+          "contenu": "Incorrect : *\"The ceremony took place in 2025 on July 4th at 10 a.m.\" -> Correct : \"The ceremony took place at 10 a.m. on July 4th, 2025.\""
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "4. Inversion sujet-auxiliaire apres adverbes negatifs ou restrictifs (Emphase au BAC)",
+      "explication_complete": [
+        "L inversion negative (negative inversion) est l une des structures syntaxiques les plus valorisees en Terminale (aussi bien en reecriture de Linguistic Competence que dans les essais argumentatifs). Elle consiste a placer un adverbe ou une locution adverbiale a sens negatif ou restrictif en TOUT DEBUT de phrase pour creer un fort effet d emphase. Ce deplacement declenche obligatoirement l inversion de l auxiliaire et du sujet, exactement comme dans une question : [Adverbe negatif/restrictif] + [Auxiliaire] + [Sujet] + [Verbe].",
+        "Les expressions declenchant cette inversion sont : \"Never\" (jamais), \"Rarely / Seldom\" (rarement), \"Little\" (peu — surtout avec know/realize/expect), \"Not only ... but also\" (non seulement... mais aussi), \"Under no circumstances / On no account / In no way\" (en aucun cas), \"At no time\" (a aucun moment), ainsi que les paires temporelles \"Hardly ... when\", \"Scarcely ... when\" et \"No sooner ... than\" (a peine... que). Exemples : \"Never have I seen such solidarity among classmates.\" ; \"Rarely does it rain in Dakar in March.\" ; \"Not only did she pass the BAC, but she also obtained the highest grade in her region.\"",
+        "Attention a la mecanique des auxiliaires : s il y a deja un auxiliaire dans la phrase (have, be, can, will, should...), on le place simplement avant le sujet (\"Under no circumstances should candidates use a mobile phone\"). Si le verbe est a un temps simple (present simple ou preterit sans auxiliaire), on DOIT introduire \"do / does / did\" suivi de la BASE VERBALE : \"Seldom do young people read printed newspapers today\" ; \"Little did he know that he had won the scholarship\" (et JAMAIS *\"Little knew he\").",
+        "Un cas subtil mais frequent au BAC concerne \"Only after\", \"Only when\", \"Only by\" et \"Not until\" places en tete de phrase. Lorsqu ils introduisent une subordonnee ou un groupe long, l inversion ne se produit PAS dans la subordonnee, mais dans la PROPOSITION PRINCIPALE qui suit ! Exemple : \"Only after the teacher explained the rule did the students understand their mistake.\" ; \"Not until I visited Goree Island did I fully grasp the weight of history.\" De meme, notez la paire exacte : \"No sooner had we arrived THAN the storm broke\" (toujours \"than\" avec le comparatif \"sooner\") vs \"Hardly had we arrived WHEN the storm broke\" (toujours \"when\" avec \"hardly/scarcely\")."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Formule de l inversion negative + paires exactes",
+          "contenu": "Adverbe negatif en tete + Auxiliaire (do/does/did/have/had/modal) + Sujet + Verbe. Paires a savoir par coeur : HARDLY / SCARCELY + had + S + PP ... WHEN ... | NO SOONER + had + S + PP ... THAN ... | NOT ONLY + Aux + S + V ... BUT ALSO ..."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Piege de \"Only after / Only when / Not until\"",
+          "contenu": "L inversion se fait dans la PRINCIPALE, jamais dans la subordonnee ! Correct : \"Not until she graduated DID she move to Dakar.\" (Faux : *\"Not until did she graduate she moved...\")."
+        }
+      ],
+      "formules": []
     }
   ],
   "exercices": [
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Placing Frequency Adverbs in Mid Position",
-      "enonce": "Rewrite the sentences inserting the adverb in parentheses in its correct mid position: 1. Ousmane arrives late for class. (often) 2. We have visited Gorée Island. (never) 3. Is Mariama satisfied with her grades? (always)",
+      "titre": "Paires pieges (hard/hardly, late/lately, near/nearly, fast, well)",
+      "enonce": "Choose the right word in each sentence:\n1. Fatou has been revising very (hard / hardly) since the beginning of the third term.\n2. There was so much dust in the air that we could (hard / hardly) see the road.\n3. Have you spoken to your English penfriend (late / lately)?\n4. The bus from Kaolack arrived twenty minutes (late / lately).\n5. The team played remarkably (good / well) and ran very (fast / fastly).\n6. Cheikh Anta Diop is a (high / highly) respected scholar across Africa.",
       "corrige_etapes": [
-        "1. Identify the verb type. In sentence 1, 'arrives' is a main verb, so 'often' goes before it: 'Ousmane often arrives late for class.'",
-        "2. In sentence 2, 'have' is an auxiliary verb, so 'never' goes after it: 'We have never visited Gorée Island.'",
-        "3. In sentence 3, 'Is' is the verb 'to be', so 'always' goes after it: 'Is Mariama always satisfied with her grades?'"
+        "1. hard : \"travailler / reviser dur\".",
+        "2. hardly : \"a peine / presque pas\" (avec \"could\").",
+        "3. lately : \"recemment\" (souvent avec le present perfect).",
+        "4. late : \"en retard\".",
+        "5. well (adverbe de \"good\") ; fast (invariable, *\"fastly\" n existe pas).",
+        "6. highly : \"hautement / extremement respecte\"."
       ],
       "necessite_schema": false
     },
     {
       "numero": 2,
       "type": "Application",
-      "titre": "Mastering the M-P-T Sequence",
-      "enonce": "Rearrange the scrambled elements at the end of the clause into the correct Manner-Place-Time order: 1. The fishermen worked / yesterday / hard / at the beach. 2. Awa danced / in the theatre / gracefully / last night.",
+      "titre": "Placer les adverbes (Front, Mid, End et ordre MPT / PMT)",
+      "enonce": "Put the words in the correct order to form natural English sentences:\n1. (always / is / punctual / our teacher / for morning classes)\n2. (never / have / I / visited / the Saloum Islands)\n3. (the candidate / clearly / answered / the questions / during the oral exam)\n4. (yesterday / by train / travelled / to Diamniadio / they)\n5. (very much / traditional Senegalese music / enjoys / she)\n6. (probably / won't / the meeting / start / before 10 a.m.)",
       "corrige_etapes": [
-        "1. Identify Manner, Place, and Time in sentence 1: Manner ('hard'), Place ('at the beach'), Time ('yesterday'). Result: 'The fishermen worked hard at the beach yesterday.'",
-        "2. Identify Manner, Place, and Time in sentence 2: Manner ('gracefully'), Place ('in the theatre'), Time ('last night'). Result: 'Awa danced gracefully in the theatre last night.'"
+        "1. Our teacher is always punctual for morning classes. (Apres le verbe \"be\").",
+        "2. I have never visited the Saloum Islands. (Apres l auxiliaire \"have\").",
+        "3. The candidate answered the questions clearly during the oral exam. (Verbe + COD + Manner + Time).",
+        "4. They travelled to Diamniadio by train yesterday. (Verbe de mouvement -> Place + Manner + Time).",
+        "5. She enjoys traditional Senegalese music very much. (Ne jamais separer le verbe \"enjoys\" de son COD).",
+        "6. The meeting probably won't start before 10 a.m. (\"probably\" avant l auxiliaire negatif contracte)."
       ],
       "necessite_schema": false
     },
     {
       "numero": 3,
       "type": "Approfondissement",
-      "titre": "Fronted Negative Adverbs and Inversion",
-      "enonce": "Transform the following sentences by fronting the italicized negative adverb and applying subject-verb inversion: 1. I have *rarely* seen such a vibrant celebration during the feast of Tabaski. 2. Coumba can *hardly* believe that she won the national scholarship.",
+      "titre": "Reecriture avec inversion sujet-auxiliaire (Style BAC)",
+      "enonce": "Rewrite each sentence starting with the adverbial expression given in bold:\n1. I have never read such a thought-provoking African novel.\n-> Never ________________________________________________.\n2. He did not only win the essay contest, but he also received a scholarship.\n-> Not only ________________________________________________.\n3. We rarely see such heavy rain in Dakar in April.\n-> Rarely ________________________________________________.\n4. Candidates must not bring smartphones into the exam hall under any circumstances.\n-> Under no circumstances ________________________________________________.\n5. As soon as the bell rang, the students started writing.\n-> No sooner ________________________________________________.\n6. She realized the value of teamwork only after joining the debate club.\n-> Only after joining the debate club ________________________________________________.",
       "corrige_etapes": [
-        "1. Front 'rarely'. Invert subject ('I') and auxiliary ('have'): 'Rarely have I seen such a vibrant celebration during the feast of Tabaski.'",
-        "2. Front 'hardly'. Invert subject ('Coumba') and modal ('can'): 'Hardly can Coumba believe that she won the national scholarship.'"
+        "1. Never have I read such a thought-provoking African novel.",
+        "2. Not only did he win the essay contest, but he also received a scholarship.",
+        "3. Rarely do we see such heavy rain in Dakar in April.",
+        "4. Under no circumstances must candidates bring smartphones into the exam hall.",
+        "5. No sooner had the bell rung than the students started writing. (Ou \"No sooner did the bell ring than...\").",
+        "6. Only after joining the debate club did she realize the value of teamwork."
       ],
       "necessite_schema": false
     },
     {
       "numero": 4,
-      "type": "Sujet_Examen",
-      "titre": "Comprehensive Adverb Placement and Emphasis Test",
-      "enonce": "In the context of a Dakar-based transport company managing microfinance loans worth 500,000 FCFA, correct the errors in adverb placement or rewrite using inversion where indicated: 1. The manager efficiently solved the financial problem yesterday in his office. (Check MPT order). 2. We *seldom* experience such severe traffic jams on the highway. (Rewrite with fronted inversion).",
+      "type": "Approfondissement",
+      "titre": "Correction d erreurs d adverbes et d inversion",
+      "enonce": "Identify and correct the grammatical mistake in each sentence:\n1. Hardly had the plane landed than the passengers stood up.\n2. She speaks very fluently English and French.\n3. Not until did the results come out he felt relieved.\n4. The new librarian welcomed the students very friendly.\n5. Little he knew that his essay would be published in the school magazine.\n6. I can't hardly believe that the Baccalaureat is only two months away.",
       "corrige_etapes": [
-        "1. Analyze sentence 1: 'efficiently' (Manner), 'in his office' (Place), 'yesterday' (Time). The sentence already follows the MPT rule correctly as written.",
-        "2. Analyze sentence 2: Front 'seldom'. Invert 'we' and auxiliary 'do' (present simple tense): 'Seldom do we experience such severe traffic jams on the highway.'"
+        "1. Hardly had the plane landed WHEN the passengers stood up. (\"Hardly... when\", et non \"than\" ; ou \"No sooner... than\").",
+        "2. She speaks English and French very fluently. (Ne jamais inserer un adverbe de maniere entre le verbe et le COD).",
+        "3. Not until the results came out DID HE FEEL relieved. (Inversion dans la principale uniquement).",
+        "4. The new librarian welcomed the students IN A VERY FRIENDLY WAY / MANNER. (\"friendly\" est un adjectif).",
+        "5. Little DID HE KNOW that his essay would be published in the school magazine. (Inversion obligatoire avec \"did\").",
+        "6. I CAN hardly believe that the Baccalaureat is only two months away. (\"hardly\" est deja negatif : pas de \"can't\")."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "BAC Senegal — Linguistic Competence (Adverbs, Order & Inversion)",
+      "enonce": "I. Choose the correct option to complete the text (4 pts):\nOver the last few years, Senegalese youth have been working (1) _____ (hard / hardly) to build a vibrant tech ecosystem. (2) _____ (Rarely have / Rarely) so many startups emerged in Dakar in such a short period. (3) _____ (Late / Lately), international investors have shown a (4) _____ (high / highly) encouraging interest in local innovations. However, young founders can (5) _____ (hard / hardly) succeed without strong mentorship. (6) _____ (Not only they need / Not only do they need) funding, but they also require clear regulations. Fortunately, universities are (7) _____ (gradual / gradually) adapting their curricula so that students can enter the job market (8) _____ (confident / confidently).\n\nII. Rewrite the sentences as started (4 pts):\n1. I had scarcely opened my textbook when the power went out.\n-> Scarcely ________________________________________________.\n2. He speaks Wolof, French, and English fluently.\n-> Not only ________________________________________________ (focus on Wolof and French vs English).\n3. You should on no account copy sentences directly from the text in your essay.\n-> On no account ________________________________________________.\n4. They did not understand the importance of grammar until they failed the mock test.\n-> Not until they failed the mock test ________________________________________________.",
+      "corrige_etapes": [
+        "Partie I : (1) hard ; (2) Rarely have ; (3) Lately ; (4) highly ; (5) hardly ; (6) Not only do they need ; (7) gradually ; (8) confidently.",
+        "Partie II.1 : Scarcely had I opened my textbook when the power went out.",
+        "Partie II.2 : Not only does he speak Wolof and French fluently, but he also speaks English fluently.",
+        "Partie II.3 : On no account should you copy sentences directly from the text in your essay.",
+        "Partie II.4 : Not until they failed the mock test did they understand the importance of grammar."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "BAC Senegal — Essay Writing (Using Adverbs and Inversion for Rhetorical Impact)",
+      "enonce": "Topic (150-200 words): \"Social media has dramatically changed how young people communicate and learn. Do you think its impact on Terminale students is mostly positive or negative?\"\nRequirement: Enhance your argumentative style by incorporating at least 2 sentence/comment adverbs (Undoubtedly, Unfortunately, However...), 2 accurate mid/end adverbs, 1 pair like hard/hardly or lately, and 2 negative inversions (e.g., \"Not only...\", \"Never...\", \"Only by...\").",
+      "corrige_etapes": [
+        "Etape 1 — Plan de l essai : Introduction (essor des reseaux sociaux chez les lyceens) ; Paragraphe 1 (atouts pedagogiques si bien utilises) ; Paragraphe 2 (risques de distraction et de perte de concentration) ; Conclusion (appel a la discipline avec inversion emphatique).",
+        "Etape 2 — Modele redige (environ 175 mots) : \"Undoubtedly, social media has rapidly transformed the daily habits of Terminale students in Senegal. On the positive side, educational groups on WhatsApp and YouTube allow candidates to share revision notes quickly and clarify difficult grammar rules together. Never before have students in remote regions had such immediate access to free academic resources. Unfortunately, however, these platforms also pose a serious threat to academic performance. Lately, many teachers have noticed that students can hardly concentrate on a single reading passage for thirty minutes without checking their phones. Not only does constant scrolling waste precious revision time, but it also reduces sleep quality before major exams. Students who study hard during the day often lose focus completely at night because of endless notifications. Clearly, social media is neither purely good nor entirely evil; its impact depends on how wisely young people manage it. Only by setting strict daily screen limits can Terminale candidates turn smartphones into genuine tools for Baccalaureat success.\"",
+        "Etape 3 — Verification des structures : Comment adverbs (\"Undoubtedly\", \"Unfortunately\", \"Clearly\") ; Mid/End adverbs (\"rapidly\", \"quickly\", \"completely\", \"wisely\") ; Paires (\"Lately\", \"hardly\", \"hard\") ; Inversions (\"Never before have students...\", \"Not only does constant scrolling waste...\", \"Only by setting strict daily screen limits can Terminale candidates turn...\")."
       ],
       "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "Where should an indefinite frequency adverb like 'always' be placed in a sentence with the verb 'to be'?",
+      "question": "Choose the correct sentence:",
       "options": [
-        "Before the verb to be",
-        "After the verb to be",
-        "At the very beginning of the sentence",
-        "At the end of the clause"
+        "He drives very fastly on the highway.",
+        "He drives very fast on the highway.",
+        "He fast drives on the highway.",
+        "He drives on the highway fastly."
       ],
       "correctIndex": 1,
-      "explanation": "Adverbs of frequency follow auxiliary verbs and the verb 'to be'."
+      "explanation": "\"Fast\" est a la fois adjectif et adverbe ; *\"fastly\" n existe pas en anglais."
     },
     {
-      "question": "What is the correct clause-final sequence for adverbs?",
+      "question": "Complete: \"I have been very busy _____ preparing for my mock exams.\"",
       "options": [
-        "Time - Place - Manner",
-        "Place - Manner - Time",
-        "Manner - Place - Time",
-        "Time - Manner - Place"
+        "late",
+        "lately",
+        "hardly",
+        "nearly"
+      ],
+      "correctIndex": 1,
+      "explanation": "\"Lately\" signifie \"recemment\" et s accorde naturellement avec le present perfect."
+    },
+    {
+      "question": "Complete: \"There is _____ any water left in the bottle.\"",
+      "options": [
+        "hard",
+        "hardly",
+        "near",
+        "late"
+      ],
+      "correctIndex": 1,
+      "explanation": "\"Hardly any\" signifie \"presque pas\"."
+    },
+    {
+      "question": "Choose the correct mid-position placement:",
+      "options": [
+        "She never has been to Casamance.",
+        "She has been never to Casamance.",
+        "She has never been to Casamance.",
+        "Never she has been to Casamance."
       ],
       "correctIndex": 2,
-      "explanation": "The standard English clause-final order is Manner, Place, then Time (MPT)."
+      "explanation": "L adverbe de frequence \"never\" se place apres le premier auxiliaire (\"has never been\")."
     },
     {
-      "question": "Which sentence demonstrates correct mid position placement with a main verb?",
+      "question": "Choose the sentence that respects the Manner-Place-Time (MPT) rule:",
       "options": [
-        "Aminata speaks fluently French.",
-        "Aminata fluently speaks French.",
-        "Aminata speaks French fluently.",
-        "Fluently Aminata speaks French."
+        "The choir sang yesterday in the hall beautifully.",
+        "The choir sang beautifully in the hall yesterday.",
+        "The choir sang in the hall yesterday beautifully.",
+        "The choir beautifully sang yesterday in the hall."
+      ],
+      "correctIndex": 1,
+      "explanation": "Ordre canonique MPT : Manner (beautifully) -> Place (in the hall) -> Time (yesterday)."
+    },
+    {
+      "question": "Choose the correct order with a verb of movement (\"went\"):",
+      "options": [
+        "They went by bus to Thies last Sunday.",
+        "They went last Sunday to Thies by bus.",
+        "They went to Thies by bus last Sunday.",
+        "They went to Thies last Sunday by bus."
       ],
       "correctIndex": 2,
-      "explanation": "Manner adverbs like 'fluently' go in end position when there is a direct object, or directly before the main verb if no object follows."
+      "explanation": "Avec un verbe de mouvement (\"go\"), l ordre est Place (to Thies) -> Manner (by bus) -> Time (last Sunday)."
     },
     {
-      "question": "What syntactic change occurs when a negative adverb like 'Never' is fronted?",
+      "question": "Complete: \"Seldom _____ such dedication in a young athlete.\"",
       "options": [
-        "Subject-verb inversion",
-        "Passive voice conversion",
-        "Elimination of auxiliary verbs",
-        "Gerund formation"
-      ],
-      "correctIndex": 0,
-      "explanation": "Fronted negative adverbs trigger subject-verb inversion for rhetorical emphasis."
-    },
-    {
-      "question": "Choose the correct inverted form of: 'I have never seen such dedication.'",
-      "options": [
-        "Never I have seen such dedication.",
-        "Never have I seen such dedication.",
-        "Have I never seen such dedication.",
-        "Never seen I have such dedication."
+        "we see",
+        "do we see",
+        "see we",
+        "we do see"
       ],
       "correctIndex": 1,
-      "explanation": "The auxiliary 'have' precedes the subject 'I' after the fronted negative adverb 'Never'."
+      "explanation": "Apres l adverbe restrictif \"Seldom\" en tete de phrase, inversion avec \"do\" : \"Seldom do we see...\"."
     },
     {
-      "question": "Which of the following is classified as an adverb of degree?",
+      "question": "Complete: \"No sooner had we left the house _____ it started pouring with rain.\"",
       "options": [
-        "Yesterday",
-        "Extremely",
-        "Dakar",
-        "Carefully"
+        "when",
+        "that",
+        "than",
+        "then"
+      ],
+      "correctIndex": 2,
+      "explanation": "\"No sooner\" est un comparatif : il est toujours suivi de \"than\" (\"No sooner... than\")."
+    },
+    {
+      "question": "Complete: \"Hardly had the match begun _____ the striker scored a goal.\"",
+      "options": [
+        "than",
+        "when",
+        "then",
+        "that"
       ],
       "correctIndex": 1,
-      "explanation": "'Extremely' modifies the intensity or degree of an adjective or another adverb."
+      "explanation": "\"Hardly\" et \"scarcely\" sont toujours suivis de \"when\" (\"Hardly... when\")."
+    },
+    {
+      "question": "Complete: \"Only when he read the report _____ the seriousness of the issue.\"",
+      "options": [
+        "he realized",
+        "did he realized",
+        "did he realize",
+        "realized he"
+      ],
+      "correctIndex": 2,
+      "explanation": "Avec \"Only when\", l inversion se fait dans la proposition principale avec \"did + base verbale\" (\"did he realize\")."
+    },
+    {
+      "question": "Which sentence is grammatically INCORRECT?",
+      "options": [
+        "She explained the rule patiently to the class.",
+        "She patiently explained the rule to the class.",
+        "She explained patiently the rule to the class.",
+        "Patiently, she explained the rule to the class."
+      ],
+      "correctIndex": 2,
+      "explanation": "On ne place pas l adverbe de maniere (\"patiently\") entre le verbe transitif (\"explained\") et son COD court (\"the rule\")."
+    },
+    {
+      "question": "Complete: \"Not only _____ fluent English, but she also speaks Spanish.\"",
+      "options": [
+        "she speaks",
+        "does she speak",
+        "does she speaks",
+        "speaks she"
+      ],
+      "correctIndex": 1,
+      "explanation": "Inversion au present simple avec \"does\" + base verbale : \"Not only does she speak...\"."
     }
   ],
   "fiche_memo": [
-    "Adverbs have three main positions: Front, Mid, and End.",
-    "Mid position: place frequency adverbs before main verbs, but after auxiliary verbs and 'to be'.",
-    "Clause-final sequence (MPT): Manner + Place + Time is strictly observed in neutral contexts.",
-    "Never place an adverb between a transitive verb and its direct object.",
-    "Fronted negative adverbs ('Seldom', 'Never', 'Not only') require subject-verb inversion.",
-    "Inversion pattern: Negative Adverb + Auxiliary + Subject + Main Verb."
+    "Paires pieges : hard (dur) / hardly (a peine) ; late (en retard) / lately (recemment) ; near (pres) / nearly (presque) ; high (haut) / highly (tres).",
+    "\"Fast\" est invariable (*fastly n existe pas). \"Good\" -> adverbe \"well\". \"Friendly/lively/silly\" sont des adjectifs -> \"in a friendly way\".",
+    "Regle d or : ne JAMAIS inserer un adverbe entre un verbe transitif et son COD (\"She speaks English well\", jamais *\"speaks well English\").",
+    "Mid position (always, never, often, already, probably) : AVANT le verbe principal, APRES \"be\", APRES le 1er auxiliaire.",
+    "Ordre final canonique : Manner -> Place -> Time (MPT). Exception verbes de mouvement (go, arrive, travel) : Place -> Manner -> Time (PMT).",
+    "Inversion negative en tete de phrase : Never / Rarely / Seldom / Little / Under no circumstances / Not only + Auxiliaire + Sujet + Verbe.",
+    "Paires exactes : Hardly / Scarcely had + S + PP ... WHEN ... | No sooner had + S + PP ... THAN ...",
+    "Apres Only after / Only when / Only by / Not until, l inversion a lieu dans la proposition PRINCIPALE."
   ],
   "lexique": [
     {
-      "terme": "Adverb",
-      "definition": "A word or phrase that modifies or qualifies an adjective, verb, or other adverb."
+      "terme": "Front position",
+      "definition": "Placement d un adverbe en debut de phrase (adverbes de commentaire, de liaison ou de temps emphatique)."
     },
     {
-      "terme": "Inversion",
-      "definition": "A grammatical construction where the verb precedes the subject for stylistic emphasis."
+      "terme": "Mid position",
+      "definition": "Placement d un adverbe pres du verbe (avant le verbe lexical, apres \"be\" ou apres le premier auxiliaire)."
     },
     {
-      "terme": "Mid Position",
-      "definition": "The placement of an adverb within the verb phrase, typically before main verbs and after auxiliaries."
+      "terme": "End position",
+      "definition": "Placement d un adverbe en fin de proposition (maniere, lieu, temps)."
     },
     {
-      "terme": "MPT Sequence",
-      "definition": "The hierarchical order of clause-final adverbs: Manner, Place, and Time."
+      "terme": "MPT order",
+      "definition": "Ordre canonique des complements adverbiaux en fin de phrase : Manner (maniere) -> Place (lieu) -> Time (temps)."
     },
     {
-      "terme": "Fronting",
-      "definition": "Moving an adverb or adverbial phrase to the beginning of a sentence for rhetorical effect."
+      "terme": "Negative inversion",
+      "definition": "Inversion auxiliaire-sujet declenchee par un adverbe negatif ou restrictif place en tete de phrase."
+    },
+    {
+      "terme": "Sentence (comment) adverb",
+      "definition": "Adverbe exprimant le point de vue du locuteur sur toute la phrase (fortunately, honestly, undoubtedly)."
+    },
+    {
+      "terme": "Frequency adverb",
+      "definition": "Adverbe indiquant la frequence d une action (always, usually, often, rarely, seldom, never)."
+    },
+    {
+      "terme": "Restrictive adverb",
+      "definition": "Adverbe limitatif (only, rarely, seldom, hardly, little) declenchant l inversion en tete de phrase."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Paires pieges",
+      "front": "Distinguez \"hard\" et \"hardly\", puis \"late\" et \"lately\".",
+      "back": "hard = dur / hardly = a peine (negatif). late = en retard / lately = recemment."
+    },
+    {
+      "tag": "Syntaxe",
+      "front": "Corrigez : \"I like very much reading African novels.\"",
+      "back": "\"I like reading African novels very much.\" (Jamais d adverbe entre le verbe et son COD)."
+    },
+    {
+      "tag": "Ordre final",
+      "front": "Quel est l ordre des adverbes en fin de phrase pour un verbe ordinaire vs un verbe de mouvement ?",
+      "back": "Verbe ordinaire : Manner - Place - Time (MPT). Verbe de mouvement (go, arrive...) : Place - Manner - Time (PMT)."
+    },
+    {
+      "tag": "Inversion",
+      "front": "Transformez en commencant par \"Never\" : \"I have never witnessed such courage.\"",
+      "back": "\"Never have I witnessed such courage.\" (Auxiliaire \"have\" avant le sujet \"I\")."
+    },
+    {
+      "tag": "Correlatifs",
+      "front": "Completez : \"No sooner had he arrived ___ ...\" vs \"Hardly had he arrived ___ ...\"",
+      "back": "\"No sooner had he arrived THAN...\" vs \"Hardly had he arrived WHEN...\""
+    },
+    {
+      "tag": "Piege BAC",
+      "front": "Transformez en commencant par \"Not until\" : \"He didn't understand the poem until he read it twice.\"",
+      "back": "\"Not until he read the poem twice DID HE UNDERSTAND it.\" (Inversion dans la principale !)."
     }
   ],
   "metadata_future": {
     "wolof_pret": false
-  },
-  "partie": "Programme officiel",
-  "resume_court": "Comprehensive study of adverb positions, the Manner-Place-Time sequence, and emphatic fronted inversion for terminal students."
+  }
 }

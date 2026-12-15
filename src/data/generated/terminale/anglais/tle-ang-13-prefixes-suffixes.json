@@ -6,243 +6,442 @@
   "numero_chapitre": 13,
   "titre_chapitre": "Word Building: Prefixes and Suffixes",
   "duree_heures": 4,
+  "partie": "Part I — Linguistic Competence",
+  "resume_court": "Maîtriser la dérivation lexicale en anglais (préfixes négatifs, de degré et de temps ; suffixes nominaux, adjectivaux, verbaux et adverbiaux) pour réussir les exercices de Linguistic Competence et enrichir son expression écrite au Baccalauréat sénégalais.",
   "objectifs_pedagogiques": [
-    "Form antonyms and nuanced meanings using common prefixes (un-, in-/im-, dis-, mis-, re-, over-)",
-    "Identify word classes from suffixes (-tion, -ment, -ness, -able, -ful/-less, -ize, -ly)",
-    "Apply word formation accurately in Baccalaureat gap-fill tasks"
+    "Identifier la racine (root/stem) et la nature grammaticale d’un mot anglais pour en déduire le sens en contexte lors de la Reading Comprehension.",
+    "Former des antonymes et des nuances de sens précis à l’aide des préfixes négatifs, réversatifs, péjoratifs et de degré (un-, in-, im-, il-, ir-, dis-, mis-, over-, under-, re-).",
+    "Transformer un mot d’une catégorie grammaticale à une autre (nom, adjectif, verbe, adverbe) grâce aux suffixes productifs et aux règles orthographiques associées.",
+    "Réussir sans faute l’exercice classique de \"Word Formation\" (mots entre parenthèses à transformer) dans la section Linguistic Competence du BAC L et S.",
+    "Varier son lexique et éviter les répétitions dans l’Essay Writing grâce aux familles de mots (word families)."
   ],
   "prerequis": [
-    "Basic knowledge of parts of speech (nouns, verbs, adjectives, adverbs)",
-    "Basic sentence structure and vocabulary acquisition in secondary education"
+    "Connaître les principales catégories grammaticales en anglais (noun, verb, adjective, adverb) et leur place dans la phrase.",
+    "Savoir repérer les indices syntaxiques autour d’un blanc (article, déterminant, préposition, auxiliaire, sujet).",
+    "Maîtriser les règles de base de l’orthographe anglaise (chute du -e muet, transformation du -y en -i, doublement de la consonne finale)."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Quel préfixe négatif forme correctement l’antonyme de \"responsible\" ?",
+      "options": [
+        "unresponsible",
+        "inresponsible",
+        "irresponsible",
+        "disresponsible"
+      ],
+      "correctIndex": 2,
+      "explanation": "Devant un adjectif commençant par la lettre \"r\", le préfixe in- s’assimile en ir- : responsible -> irresponsible (de même : regular -> irregular, relevant -> irrelevant)."
+    },
+    {
+      "question": "Complétez avec la forme dérivée correcte : \"Youth _____ is a major challenge in West Africa.\" (EMPLOY)",
+      "options": [
+        "employment",
+        "unemployment",
+        "employer",
+        "employable"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le contexte (\"a major challenge\") impose le sens négatif et un nom abstrait : unemployment (le chômage). Attention à ne pas oublier le préfixe négatif quand le sens de la phrase l’exige."
+    },
+    {
+      "question": "Quelle est la nature grammaticale du mot \"strengthen\" formé à partir de \"strength\" ?",
+      "options": [
+        "Un nom",
+        "Un adjectif",
+        "Un adverbe",
+        "Un verbe"
+      ],
+      "correctIndex": 3,
+      "explanation": "Le suffixe -en ajouté à certains noms ou adjectifs forme un verbe signifiant \"rendre plus...\" : strength -> strengthen (renforcer), wide -> widen (élargir), short -> shorten (raccourcir)."
+    }
   ],
   "sections": [
     {
-      "titre": "1. Introduction to Derivational Morphology and Prefixes",
-      "explication_complete": [
-        "In English grammar, word building or derivation is a crucial mechanism for expanding vocabulary and expressing precise semantic nuances without learning entirely new base words. By adding bound morphemes—specifically prefixes and suffixes—to a root or base word, speakers can modify both the word class and the exact meaning.",
-        "Prefixes are placed at the beginning of a base word. While they rarely change the fundamental grammatical category (part of speech) of the word, they profoundly alter its meaning, often creating direct opposites (antonyms) or indicating repetition, excess, or error.",
-        "Mastering these prefixes is essential for tackling the lexical competence sections of the Baccalaureat examination, where candidates are frequently tested on their ability to transform words to fit contextually within a reading passage or a cloze test."
-      ],
+      "titre": "1. Principes de la dérivation lexicale et préfixes négatifs",
+      "explication_complete": "En anglais, la formation des mots par dérivation (word building ou affixation) repose sur l’ajout d’un préfixe (prefix) au début d’une racine (root) ou d’un suffixe (suffix) à sa fin. Une règle fondamentale distingue les deux mécanismes : les préfixes modifient principalement le sens du mot (négation, répétition, excès, erreur) sans changer sa catégorie grammaticale, alors que les suffixes changent généralement sa catégorie grammaticale (par exemple d’un verbe à un nom ou d’un nom à un adjectif). Maîtriser cette logique est un levier décisif au Baccalauréat sénégalais, car un seul mot connu comme \"develop\" permet de générer toute une famille lexicale : development, developer, developed, developing, underdeveloped, overdeveloped.\n\nLes préfixes négatifs constituent la source d’erreurs la plus fréquente en Terminale. Le préfixe \"un-\" est le plus productif et s’applique surtout aux adjectifs et participes d’origine germanique ou courants (unfair, unable, unemployed, unexpected, unbelievable). Le préfixe \"in-\" s’emploie surtout devant les adjectifs d’origine latine (inaccurate, independent, invisible, inefficient), mais il subit des assimilations phonétiques strictes : il devient \"im-\" devant b, m et p (impossible, impatient, immoral, imbalanced), \"il-\" devant l (illegal, illiterate, illogical) et \"ir-\" devant r (irregular, irresponsible, irreversible, irrelevant).\n\nIl convient également de distinguer \"dis-\" et \"non-\". Le préfixe \"dis-\" exprime soit la négation (dishonest, dissatisfied, disadvantage, disagreement), soit l’action inverse ou réversative devant un verbe (disconnect, disappear, disapprove, disarm). Quant à \"non-\", il marque une absence neutre et objective, sans jugement de valeur, et s’emploie souvent avec ou sans trait d’union (non-governmental organization / NGO, non-violent, non-profit, non-renewable energy). Enfin, \"a-/an-\" apparaît dans des termes savants ou scientifiques (apolitical, anonymous, anaerobic).\n\nAttention aux exceptions célèbres qui reviennent régulièrement dans les épreuves du BAC : certains mots commençant par p, m ou r prennent tout de même \"un-\" et non \"im-/ir-\" (unpopular, unpleasant, unpredictable, unreliable, unreasonable, unmarried). De même, \"invaluable\" ne signifie pas \"sans valeur\" mais \"inestimable\" (d’une valeur incalculable), et \"inflammable\" signifie \"inflammable\" (son antonyme est non-flammable).",
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "Common Prefixes for Negation and Opposition",
-          "contenu": "The prefixes un-, in-, im-, il-, ir-, and dis- are primarily used to form antonyms. 'Un-' is typically Germanic and attaches to native English adjectives and participles (e.g., unusual, unbelievable). 'In-' and its assimilations (im- before b, m, p; il- before l; ir- before r) are of Latin origin (e.g., impossible, illegal, irregular). 'Dis-' often reverses an action or indicates negation (e.g., disagree, dishonest)."
+          "titre": "Assimilation du préfixe négatif IN-",
+          "contenu": "in- + l -> il- (illegal, illiterate, illegible)\nin- + r -> ir- (irregular, irresponsible, irreplaceable)\nin- + m / p / b -> im- (immature, impossible, impatient, imbalanced)\nin- + autres lettres -> in- (incorrect, incapable, insecure, inadequate).",
+          "conclusion": "Toujours vérifier la première lettre de la racine avant de choisir entre in-, im-, il- et ir-, puis mémoriser les exceptions en un- (unpopular, unreliable, unreasonable)."
         },
         {
           "type": "ATTENTION",
-          "titre": "Prefix Assimilation Rules",
-          "contenu": "Do not mix up prefix rules. For instance, the negative prefix 'in-' changes to 'im-' before words starting with 'p', 'b', or 'm' (possible becomes impossible). However, not all words starting with 'p' take 'im-'; always rely on etymological patterns tested in exams."
+          "titre": "Faux amis de la négation (Trap Words)",
+          "contenu": "- invaluable = inestimable (antonyme : worthless)\n- priceless = qui n’a pas de prix, précieux (antonyme : worthless)\n- inflammable = qui prend feu facilement (synonyme : flammable)\n- disinterested = impartial, objectif (à ne pas confondre avec uninterested = qui ne s’intéresse pas).",
+          "conclusion": "Ne jamais déduire mécaniquement un sens négatif sans vérifier le contexte global de la phrase."
         }
       ],
-      "formules": [
-        "Prefix + Base Word = New Word with Modified Meaning",
-        "un- + fortunate = unfortunate",
-        "im- + possible = impossible"
-      ]
+      "formules": []
     },
     {
-      "titre": "2. Action, Repetition, and Excess Prefixes",
-      "explication_complete": [
-        "Beyond simple negation, advanced English morphology utilizes prefixes to signal repetition, incorrect action, or excessive degree. These semantic markers provide invaluable clues when analyzing complex journalistic or literary texts encountered in terminal classes.",
-        "The prefix 're-' denotes repetition or doing something again, as seen in 'reorganize' or 'rewrite'. Conversely, 'mis-' implies doing something wrongly, mistakenly, or dishonestly, as in 'misunderstand' or 'mismanagement'.",
-        "The prefix 'over-' introduces a sense of excess, surpassing normal limits. In contemporary socio-economic debates—such as those surrounding urban development in Dakar or global economic policies—terms like 'overpopulation' or 'overspending' frequently appear and require precise morphological comprehension."
-      ],
+      "titre": "2. Préfixes de sens : erreur, degré, temps et relation",
+      "explication_complete": "Au-delà de la simple négation, l’anglais dispose d’une gamme très précise de préfixes sémantiques indispensables pour comprendre les textes de presse et rédiger des essais nuancés sur l’économie, l’éducation ou la société. Le préfixe péjoratif \"mis-\" indique une action mal faite ou faite par erreur : misunderstand (mal comprendre), mismanage (mal gérer), mislead (induire en erreur), misuse (faire un mauvais usage), misinformation (désinformation). Il ne faut jamais le confondre avec \"dis-\" : \"disuse\" signifie l’abandon ou le non-usage, tandis que \"misuse\" signifie le mauvais usage (par exemple, the misuse of public funds).\n\nLes préfixes de degré et de taille permettent d’exprimer l’excès, l’insuffisance ou le dépassement avec une grande économie de mots. \"Over-\" marque l’excès (overpopulation, overwork, overreact, overestimate, overcrowded classrooms), tandis que \"under-\" marque l’insuffisance ou l’infériorité (underdeveloped, underpaid, underestimate, underfunded schools). Le préfixe \"out-\" devant un verbe signifie \"dépasser, faire mieux ou plus que\" : outnumber (être plus nombreux que), outgrow (devenir trop grand pour), outperform (surpasser en performance). On retrouve aussi \"super-\", \"ultra-\", \"hyper-\", \"micro-\" et \"macro-\" dans les textes scientifiques et économiques.\n\nLes préfixes temporels et d’ordre structurent la chronologie des idées : \"pre-\" signifie avant (pre-colonial, preschool, precaution, predict), \"post-\" signifie après (post-independence, postgraduate, postpone), \"re-\" signifie à nouveau (rebuild, reconsider, renewable, reforestation, re-elect) et \"ex-\" désigne un statut ancien (ex-president, ex-convict). Le préfixe \"fore-\" renvoie à l’avant ou à l’anticipation (foresee, forecast, forefathers).\n\nEnfin, les préfixes relationnels sont omniprésents dans les sujets de géopolitique et de développement : \"co-\" / \"com-\" (coopération : co-exist, co-author, co-founder), \"inter-\" (entre plusieurs entités : international, interdependence, interact), \"intra-\" (à l’intérieur : intra-African trade), \"trans-\" (à travers : transnational, transport, transform), \"anti-\" (contre : anti-corruption, antibiotic), \"pro-\" (en faveur de : pro-democracy) et \"self-\" (soi-même : self-reliant, self-employment, self-confidence).",
       "encadres": [
         {
           "type": "EXEMPLE_RESOLU",
-          "titre": "Analyzing Prefixes in Context",
-          "contenu": "Sentence: 'The government faced severe criticism due to the misallocation of resources.' \nAnalysis: The base word is 'allocation' (noun). The prefix 'mis-' is added to indicate that the allocation was done wrongly or improperly, transforming the meaning entirely.",
-          "conclusion": "Identifying 'mis-' allows candidates to deduce negative management without needing a dictionary."
+          "titre": "Distinguer MIS-, OVER-, UNDER- et RE- en contexte sénégalais",
+          "contenu": "1. \"Many rural health centres are severely _____ (STAFF).\" -> understaffed (en sous-effectif).\n2. \"The _____ (MANAGE) of coastal resources threatens artisanal fishing in Saint-Louis.\" -> mismanagement (mauvaise gestion).\n3. \"Because of rapid urbanization, some suburbs of Dakar have become _____ (CROWD).\" -> overcrowded (surpeuplés).\n4. \"Senegal has launched vast _____ (FOREST) campaigns in the Ferlo region.\" -> reforestation (reboisement).",
+          "conclusion": "Le sens global de la phrase dicte le préfixe avant même que la syntaxe ne dicte le suffixe."
+        },
+        {
+          "type": "METHODE",
+          "titre": "Stratégie en 3 étapes face à un préfixe sémantique",
+          "contenu": "Étape 1 : Lire toute la phrase pour repérer la tonalité (problème, excès, manque, erreur, répétition, opposition).\nÉtape 2 : Associer l’idée au préfixe exact (excès = over-, manque = under-, erreur = mis-, à nouveau = re-, contre = anti-).\nÉtape 3 : Vérifier si un suffixe est également nécessaire (double affixation : manage -> mismanagement ; employ -> unemployment).",
+          "conclusion": "Au BAC, plus de 30 % des items de Word Formation exigent à la fois un préfixe et un suffixe."
         }
       ],
-      "formules": [
-        "re- + open = reopen",
-        "mis- + behave = misbehave",
-        "over- + charge = overcharge"
-      ]
+      "formules": []
     },
     {
-      "titre": "3. The Power of Suffixes in Word Class Conversion",
-      "explication_complete": [
-        "While prefixes primarily alter meaning, suffixes are the primary tools for changing word classes (parts of speech). A suffix transforms a verb into a noun, an adjective into an adverb, or a noun into an adjective.",
-        "Nominal suffixes such as '-tion', '-ment', and '-ness' convert verbs or adjectives into abstract nouns. For example, 'develop' becomes 'development', and 'happy' becomes 'happiness'. These are staples of Baccalaureat transformation exercises.",
-        "Adjectival suffixes like '-able', '-ful', and '-less' allow nouns and verbs to describe qualities. '-able' indicates capability ('manageable'), '-ful' denotes abundance ('successful'), and '-less' signifies absence or deprivation ('hopeless'). Finally, the adverbial suffix '-ly' converts adjectives into manner adverbs ('rapidly')."
+      "titre": "3. Suffixes nominaux et verbaux : construire noms et verbes",
+      "explication_complete": "Les suffixes nominaux transforment des verbes ou des adjectifs en noms abstraits, en noms d’action ou en noms de personnes. Pour former des noms abstraits à partir de verbes, les suffixes les plus fréquents sont \"-tion / -sion / -ation\" (educate -> education, decide -> decision, inform -> information, organize -> organization), \"-ment\" (develop -> development, achieve -> achievement, govern -> government, improve -> improvement), \"-ance / -ence\" (perform -> performance, differ -> difference, depend -> dependence, resist -> resistance) et \"-al\" (arrive -> arrival, refuse -> refusal, survive -> survival, approve -> approval). Certains verbes forment aussi un nom en \"-ure\" (fail -> failure, press -> pressure, depart -> departure) ou \"-y\" (discover -> discovery, deliver -> delivery).\n\nPour former des noms abstraits à partir d’adjectifs, on utilise principalement \"-ness\" (happy -> happiness, aware -> awareness, weak -> weakness, dark -> darkness), \"-ity / -ty\" (equal -> equality, able -> ability, responsible -> responsibility, loyal -> loyalty, safe -> safety), \"-ance / -ence\" (important -> importance, silent -> silence, violent -> violence, patient -> patience) et \"-th\" avec modification vocalique fréquente (strong -> strength, long -> length, wide -> width, deep -> depth, true -> truth, young -> youth, grow -> growth). Les suffixes \"-ship\" et \"-hood\" désignent un état, un lien ou une période (leadership, friendship, citizenship, scholarship ; childhood, neighbourhood, adulthood, livelihood).\n\nLes noms de personnes ou d’agents se forment grâce à \"-er / -or\" (teacher, farmer, researcher, actor, investor, governor), \"-ist\" (journalist, economist, scientist, activist), \"-ian\" (politician, musician, historian, technician), \"-ant / -ent\" (applicant, assistant, inhabitant, student, resident) et \"-ee\" qui désigne la personne qui subit ou reçoit l’action (employee, trainee, refugee, interviewee — par opposition à employer, trainer, interviewer).\n\nLes suffixes verbaux sont moins nombreux mais essentiels pour transformer un nom ou un adjectif en verbe d’action : \"-ize / -ise\" (modern -> modernize, priority -> prioritize, emphasis -> emphasize, symbol -> symbolize), \"-ify\" (class -> classify, simple -> simplify, pure -> purify, just -> justify), \"-en\" (broad -> broaden, weak -> weaken, strength -> strengthen, threat -> threaten, sharp -> sharpen) et \"-ate\" (active -> activate, motive -> motivate, origin -> originate). On notera aussi le préfixe verbal \"en-/em-\" (enable, encourage, empower, enrich, ensure).",
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Tableau synthétique des suffixes nominaux et verbaux",
+          "contenu": "Noms abstraits (verbes) : -tion/-sion, -ment, -ance/-ence, -al, -ure.\nNoms abstraits (adjectifs) : -ness, -ity/-ty, -ce, -th (strength, growth, wealth).\nNoms de personnes : -er/-or (agent), -ee (bénéficiaire), -ist, -ian, -ant/-ent.\nVerbes : -ize/-ise (modernize), -ify (simplify), -en (strengthen, widen), -ate (motivate), préfixe en-/em- (empower, enable).",
+          "conclusion": "En anglais britannique (norme du BAC sénégalais), -ise et -ize sont tous deux acceptés, mais il faut rester cohérent dans toute sa copie."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Pièges orthographiques courants dans la nominalisation",
+          "contenu": "- pronounce -> pronunciation (perte du \"o\")\n- explain -> explanation (perte du \"i\")\n- maintain -> maintenance (ai -> e)\n- high -> height ; weigh -> weight ; broad -> breadth ; true -> truth\n- argue -> argument (chute du \"e\" muet) ; judge -> judgement / judgment.",
+          "conclusion": "Ces irrégularités tombent très souvent dans les exercices de dérivation : apprenez-les par cœur."
+        }
       ],
+      "formules": []
+    },
+    {
+      "titre": "4. Suffixes adjectivaux, adverbiaux et méthode BAC Word Formation",
+      "explication_complete": "Les suffixes adjectivaux permettent de qualifier un nom avec précision. Les plus courants sont \"-ful\" (plein de : helpful, successful, peaceful, careful, meaningful) et son opposé \"-less\" (dépourvu de : helpless, homeless, jobless, careless, endless). Attention : tous les mots en \"-ful\" n’ont pas d’équivalent en \"-less\" (on dit successful / unsuccessful, mais jamais \"successless\" ; beautiful mais jamais \"beautiless\"). Les suffixes \"-able / -ible\" indiquent la possibilité ou la capacité (reliable, affordable, sustainable, renewable, accessible, responsible), tandis que \"-ive\" marque une tendance active (creative, productive, effective, decisive, supportive).\n\nD’autres suffixes adjectivaux très productifs au BAC incluent \"-al / -ial\" (national, cultural, economic/economical, environmental, industrial, influential), \"-ic / -ical\" (scientific, energetic, historic/historical, practical), \"-ous / -ious\" (dangerous, ambitious, prosperous, courageous, nutritious), \"-y\" (healthy, wealthy, noisy, rainy, dusty) et \"-ant / -ent\" (tolerant, reluctant, efficient, confident). Il est capital de distinguer certaines paires piégeuses : \"economic\" (lié à l’économie : economic growth) vs \"economical\" (économe, peu coûteux : an economical car) ; \"historic\" (marquant dans l’histoire : a historic victory) vs \"historical\" (relatif à l’histoire : historical documents) ; et les participes en \"-ed\" (ressenti par une personne : interested, tired, worried) vs \"-ing\" (qui provoque le sentiment : interesting, tiring, worrying).\n\nLes suffixes adverbiaux reposent majoritairement sur \"-ly\" ajouté à l’adjectif (quick -> quickly, rapid -> rapidly, dramatic -> dramatically, true -> truly, probable -> probably, happy -> happily). Quelques adverbes de direction ou de manière emploient \"-wards\" (upwards, backwards, towards) ou \"-wise\" (clockwise, otherwise, likewise). Attention aux adjectifs qui se terminent déjà en \"-ly\" (friendly, lively, lonely, costly, elderly) : on ne peut pas ajouter un second \"-ly\" ; on utilise une périphrase comme \"in a friendly way\". De même, \"hard\" (dur) et \"hardly\" (à peine), \"late\" (en retard) et \"lately\" (récemment) ont des sens totalement différents.\n\nPour réussir systématiquement l’exercice de Word Formation au BAC, il faut appliquer une méthode analytique rigoureuse : d’abord analyser la syntaxe autour du vide (après un article ou un adjectif possessif -> nom ; avant un nom ou après \"be/become/seem\" -> adjectif ; entre un auxiliaire et un participe ou pour modifier un verbe/adjectif -> adverbe ; après \"to\" ou un modal -> verbe à la base verbale), ensuite vérifier le sens (affirmatif ou négatif ? singulier ou pluriel ? personne ou concept ?), et enfin contrôler l’orthographe finale (doublement de consonne, -y en -i, chute du -e).",
       "encadres": [
         {
           "type": "METHODE",
-          "titre": "Methodology for Gap-Fill (Cloze) Tasks in the Baccalaureat",
-          "contenu": "1. Analyze the sentence structure around the gap. Determine which part of speech is missing (subject/object noun, modifying adjective, action verb, or manner adverb).\n2. Look at the root word provided in parentheses.\n3. Apply the appropriate suffix (for word class) or prefix (for meaning/antonym).\n4. Check spelling rules (e.g., dropping the 'e' before '-able' or changing 'y' to 'i' before '-ly' or '-ness')."
+          "titre": "Protocole en 4 vérifications pour la Linguistic Competence (BAC)",
+          "contenu": "1. Syntaxe : Quelle classe grammaticale manque ? (a/the/my + [ADJECTIF] + NOM ; verbe + ADVERBE ; modal/to + VERBE).\n2. Sens : La phrase exige-t-elle un préfixe négatif ou de degré (un-, dis-, mis-, over-, under-) ?\n3. Nombre / Temps : Si c’est un nom dénombrable, faut-il le pluriel (-s/-es) ? Si c’est un verbe, quel temps ou participe (-ed/-ing) ?\n4. Orthographe : happy -> happiness / happily ; dramatic -> dramatically ; rely -> reliable ; permit -> permission.",
+          "conclusion": "Ne remplissez jamais un trou \"à l’oreille\" : justifiez mentalement la catégorie grammaticale et le sens."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Analyse pas à pas d’un item complexe",
+          "contenu": "Phrase : \"The government’s new policy has _____ (SIGNIFICANCE) reduced maternal mortality.\" \n- Syntaxe : le mot se place entre l’auxiliaire \"has\" et le participe passé \"reduced\" -> il faut un ADVERBE.\n- Dérivation : significance (nom) -> significant (adjectif) -> significantly (adverbe).\n- Sens : positif (pas de préfixe négatif).\n- Réponse : significantly.",
+          "conclusion": "Passer par l’étape intermédiaire de l’adjectif évite de fabriquer des mots inexistants."
         }
       ],
-      "formules": [
-        "Verb + -ment = Noun (e.g., establish -> establishment)",
-        "Adjective + -ness = Noun (e.g., dark -> darkness)",
-        "Adjective + -ly = Adverb (e.g., quick -> quickly)"
-      ]
+      "formules": []
     }
   ],
   "exercices": [
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Prefix Matching and Antonym Formation",
-      "enonce": "Form the correct antonym or modified word for each term in parentheses using the appropriate prefix (un-, in-, im-, dis-, mis-, re-, over-).\n1. It is (possible) to complete this complex project in Dakar within a single day without proper equipment.\n2. Aminata felt that her contributions to the association meetings were (appreciated).\n3. Due to bad accounting practices, the local cooperative had to (write) its financial report.\n4. The student misunderstood the teacher's instructions and (judged) the difficulty of the English exam.",
+      "titre": "Former des antonymes avec les préfixes négatifs",
+      "enonce": "Form the correct negative form of each word in brackets using un-, in-, im-, il-, ir-, dis- or non-:\n1. It is _____ (LEGAL) to fish in protected marine reserves without a permit.\n2. Many students were _____ (SATISFIED) with the delay in publishing the exam results.\n3. Relying on a single export crop makes the national economy _____ (STABLE).\n4. The witness gave an _____ (RELEVANT) answer that did not help the judge.\n5. Walking alone on an unlit highway at night is extremely _____ (SAFE).\n6. Solar and wind power are clean alternatives to _____ (RENEWABLE) fossil fuels.\n7. His _____ (PATIENT) attitude prevented him from listening to his colleagues.\n8. In many villages, _____ (LITERATE) adults attend evening classes to learn how to read.",
       "corrige_etapes": [
-        "1. 'possible' takes the prefix 'im-' because it starts with 'p' -> impossible.",
-        "2. 'appreciated' takes the prefix 'dis-' to form the opposite meaning -> appreciated becomes unappreciated or disappreciated (unappreciated is standard here).",
-        "3. 'write' takes the prefix 're-' to indicate doing it again -> rewrite.",
-        "4. 'judged' takes the prefix 'mis-' to indicate a wrong judgment -> misjudged."
+        "1. illegal (in- devant \"l\" devient il-).",
+        "2. dissatisfied (le verbe/adjectif satisfy/satisfied prend le préfixe dis-).",
+        "3. unstable (adjectif courant prenant un- ; attention : le nom est instability, mais l’adjectif courant est unstable).",
+        "4. irrelevant (in- devant \"r\" devient ir-).",
+        "5. unsafe (adjectif d’origine germanique prenant un-).",
+        "6. non-renewable (absence neutre et technique de caractère renouvelable).",
+        "7. impatient (in- devant \"p\" devient im-).",
+        "8. illiterate (in- devant \"l\" devient il-)."
       ],
       "necessite_schema": false
     },
     {
       "numero": 2,
       "type": "Application",
-      "titre": "Suffix Conversion for Parts of Speech",
-      "enonce": "Transform the words in brackets using suffixes (-tion, -ment, -ness, -able, -ful, -less, -ize) to fit the gaps correctly.\n1. Rapid urban (grow) in Thiès presents significant challenges for local authorities.\n2. The new agricultural policy proved to be highly (benefit) for rural farmers in Senegal.\n3. Modernizing our administrative procedures will (modern) our public institutions.\n4. Poverty reduction requires strong economic (stable) and transparent governance.",
+      "titre": "Compléter des familles de mots (Word Families)",
+      "enonce": "Complete each sentence with the correct derivative of the word in capital letters:\n1. Education is the most powerful weapon for social _____ (EQUAL).\n2. The municipality decided to _____ (WIDE) the main avenue to ease traffic jams in Pikine.\n3. She spoke so _____ (CONFIDENCE) during the debate that the whole audience applauded.\n4. Good _____ (LEAD) is essential to guide a community through a crisis.\n5. This solar irrigation pump is very _____ (AFFORD) for smallholder farmers.\n6. The rapid _____ (GROW) of digital startups in Dakar attracts international investors.",
       "corrige_etapes": [
-        "1. Root 'grow' (verb) needs a noun suffix. 'grow' + '-th' or '-wth' -> growth (Note: irregular derivation, but standard nominalization). Let's use 'develop' -> development in similar contexts. For grow, growth is standard.",
-        "2. Root 'benefit' (noun/verb) needs an adjective suffix -> beneficial.",
-        "3. Root 'modern' (adjective) needs a verb suffix -> modernize.",
-        "4. Root 'stable' (adjective) needs a noun suffix -> stability (-ity suffix, related to -able/-ible family)."
+        "1. equality (après l’adjectif \"social\", il faut un nom abstrait : equal -> equality).",
+        "2. widen (après \"decided to\", il faut un verbe à l’infinitif : wide -> widen = élargir).",
+        "3. confidently (le mot modifie le verbe \"spoke\", il faut un adverbe : confidence -> confident -> confidently).",
+        "4. leadership (après l’adjectif \"Good\" en position sujet, il faut un nom abstrait désignant la qualité de dirigeant : lead -> leadership).",
+        "5. affordable (après \"is very\", il faut un adjectif signifiant \"abordable\" : afford -> affordable).",
+        "6. growth (après \"The rapid\", il faut le nom correspondant au verbe grow : growth)."
       ],
       "necessite_schema": false
     },
     {
       "numero": 3,
       "type": "Approfondissement",
-      "titre": "Comprehensive Sentence Transformation in Context",
-      "enonce": "Read the following short text about economic development in Saint-Louis and fill in the blanks using the correct derivative of the word in capital letters:\n'The municipal council of Saint-Louis recently launched an ambitious (1. DEVELOP) plan to protect the coastal heritage. Despite initial (2. CERTAIN) among local fishermen, public consultations proved extremely (3. VALUE). The mayor emphasized that sustainable tourism would (4. POWER) local youth and reduce unemployment.'",
+      "titre": "Double affixation et nuances sémantiques en contexte",
+      "enonce": "Fill in the blanks with the exact form of the words in brackets. Some items require BOTH a prefix and a suffix, or a plural form:\n1. _____ (EMPLOY) among university graduates remains a pressing issue despite new training programmes.\n2. The report condemned the _____ (MANAGE) of funds allocated to rural electrification.\n3. Many _____ (INHABIT) of Saint-Louis are worried about coastal erosion.\n4. It would be _____ (RESPONSIBILITY) to ignore the warnings of climate scientists.\n5. Due to a _____ (UNDERSTAND), the meeting started one hour later than planned.\n6. Young entrepreneurs need financial _____ (EMPOWER) to turn their ideas into viable businesses.",
       "corrige_etapes": [
-        "1. DEVELOP -> Noun needed after 'ambitious' -> development.",
-        "2. CERTAIN -> Noun needed after 'initial' and before 'among' -> uncertainty (adding prefix un- and suffix -ty).",
-        "3. VALUE -> Adjective needed after 'proved extremely' -> valuable.",
-        "4. POWER -> Verb needed after auxiliary modal 'would' -> empower (adding prefix em-)."
+        "1. Unemployment (sens négatif imposé par \"pressing issue\" + position sujet -> préfixe un- + suffixe -ment).",
+        "2. mismanagement (le verbe \"condemned\" indique une mauvaise gestion -> préfixe péjoratif mis- + suffixe nominal -ment).",
+        "3. inhabitants (après \"Many\", il faut un nom de personne au pluriel : inhabit -> inhabitant -> inhabitants).",
+        "4. irresponsible (après \"It would be\", il faut un adjectif négatif ; devant \"r\", in- devient ir- : responsibility -> responsible -> irresponsible).",
+        "5. misunderstanding (après l’article \"a\", il faut un nom signifiant \"malentendu\" : mis- + understand + -ing).",
+        "6. empowerment (après l’adjectif \"financial\", il faut le nom abstrait : empower -> empowerment = autonomisation)."
       ],
       "necessite_schema": false
     },
     {
       "numero": 4,
-      "type": "Sujet_Examen",
-      "titre": "Baccalaureat Style Lexical Competence Cloze Test",
-      "enonce": "Complete the passage with the correct form of the words given in parentheses. Test your mastery of prefixes and suffixes.\n'Education in Senegal is undergoing a profound transformation. Teachers strive to make lessons more (1. INTERACT) through digital tools. However, unequal access to computers in rural areas remains a major (2. ADVANTAGE). Educational planners must (3. EVALUATE) existing strategies to ensure that no student feels (4. INCLUDE) in the national learning process.'",
+      "type": "Approfondissement",
+      "titre": "Repérage et correction d’erreurs de dérivation (Error Analysis)",
+      "enonce": "Each sentence below contains ONE word-building error. Identify the wrong word and replace it with the correct form:\n1. The country has made an economical recovery after the crisis.\n2. Teachers work hardly to prepare candidates for the Baccalauréat.\n3. His explaination of the grammar rule was very clear.\n4. The new stadium was a historical event for Senegalese football.\n5. Pollution is a dangerful threat to marine biodiversity.\n6. She gave me a very friendlily welcome when I arrived in Ziguinchor.",
       "corrige_etapes": [
-        "1. INTERACT -> Adjective describing lessons -> interactive (adding suffix -ive).",
-        "2. ADVANTAGE -> Noun representing a negative condition -> disadvantage (adding prefix dis-).",
-        "3. EVALUATE -> Verb indicating doing the evaluation again or thoroughly -> reevaluate (adding prefix re-).",
-        "4. INCLUDE -> Adjective/participle showing exclusion -> excluded or unincluded (excluded is standard past participle acting as adjective)."
+        "1. economical -> economic (\"economic\" = relatif à l’économie ; \"economical\" = peu coûteux, économe).",
+        "2. hardly -> hard (\"work hard\" = travailler dur ; \"hardly\" = à peine, sens quasi négatif).",
+        "3. explaination -> explanation (chute du \"i\" lors de la dérivation explain -> explanation).",
+        "4. historical -> historic (\"historic\" = mémorable, qui entre dans l’histoire ; \"historical\" = relatif à l’histoire/au passé).",
+        "5. dangerful -> dangerous (l’adjectif dérivé de \"danger\" prend le suffixe -ous, jamais -ful).",
+        "6. friendlily -> friendly (\"friendly\" est déjà un adjectif qui qualifie le nom \"welcome\" ; on ne lui ajoute jamais -ly)."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "Type BAC — Reading Comprehension & Word Formation : Youth Innovation in Senegal",
+      "enonce": "Read the text carefully and answer the questions.\n\nTEXT:\n(1) Over the past decade, Senegal has witnessed a remarkable transformation in the way young people approach work and innovation. Faced with fierce competition in the formal job market, thousands of graduates are no longer waiting passively for civil service positions. Instead, they are turning to digital entrepreneurship, agro-processing, and green technologies to build self-reliant futures.\n(2) In Dakar, Thiès, and Saint-Louis, innovation hubs have multiplied, offering mentorship, affordable workspaces, and technical training. These centres aim to bridge the gap between theoretical university degrees and the practical skills demanded by modern employers. According to local coordinators, the biggest obstacle is rarely a lack of creativity; rather, it is the difficulty of securing initial funding and navigating administrative procedures.\n(3) Encouragingly, public institutions and private investors have started to respond. New micro-credit schemes and youth empowerment funds now prioritize projects with measurable social impact, such as solar-powered cold storage for rural farmers or mobile apps that simplify access to healthcare. Although challenges such as unreliable electricity in remote areas and market fragmentation persist, this generation is steadily redefining economic progress across West Africa.\n\nQUESTIONS:\nA. Comprehension (True or False — justify by quoting from the text):\n1. Young Senegalese graduates still rely exclusively on government jobs.\n2. Lack of imagination is the main barrier faced by young innovators.\nB. Word Building from the text:\n3. Find in the text: (a) a compound adjective meaning \"independent\" (para. 1); (b) an adjective formed with -able meaning \"not too expensive\" (para. 2); (c) a negative adjective meaning \"not dependable\" (para. 3).\nC. Linguistic Competence — Put the words in brackets into the right form:\n4. Young innovators show great _____ (DETERMINE) despite financial difficulties.\n5. Mobile applications have _____ (DRAMA) improved access to banking in rural Senegal.\n6. Investing in renewable energy is a _____ (SUSTAIN) solution for the future.",
+      "corrige_etapes": [
+        "A.1. FALSE — Justification : \"thousands of graduates are no longer waiting passively for civil service positions. Instead, they are turning to digital entrepreneurship, agro-processing, and green technologies\" (para. 1).",
+        "A.2. FALSE — Justification : \"the biggest obstacle is rarely a lack of creativity; rather, it is the difficulty of securing initial funding and navigating administrative procedures\" (para. 2).",
+        "B.3. (a) self-reliant (para. 1) ; (b) affordable (para. 2) ; (c) unreliable (para. 3).",
+        "C.4. determination (après l’adjectif \"great\", nom abstrait dérivé du verbe determine).",
+        "C.5. dramatically (entre l’auxiliaire \"have\" et le participe \"improved\", adverbe dérivé de drama -> dramatic -> dramatically).",
+        "C.6. sustainable (devant le nom \"solution\", adjectif dérivé de sustain -> sustainable = durable)."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Type BAC — Essay Writing : Learning Languages and Word Mastery",
+      "enonce": "ESSAY TOPIC (200–250 words):\n\"In a globalized world, mastering English is no longer a luxury but an essential key to academic and professional success for Senegalese youth.\" Discuss this statement with concrete arguments and examples.\n(Consigne : mobiliser activement des dérivés variés — préfixes et suffixes — pour démontrer votre richesse lexicale.)",
+      "corrige_etapes": [
+        "PLAN PROPOSÉ :\n- Introduction : contexte de la mondialisation et place de l’anglais comme langue internationale ; annonce de la problématique.\n- Paragraphe 1 (Réussite académique et scientifique) : accès aux publications, bourses internationales, ressources numériques.\n- Paragraphe 2 (Insertion professionnelle et économie) : commerce international, tourisme, tech, ONG et organisations panafricaines.\n- Conclusion : synthèse équilibrée (maîtriser l’anglais tout en valorisant le français et les langues nationales comme le wolof, le pulaar ou le sérère).",
+        "RÉDACTION MODÈLE (environ 230 mots) :\nIn an increasingly interconnected world, the ability to communicate effectively in English has become indispensable for young Senegalese citizens. Far from being a mere academic formality, fluency in English now opens doors to both higher education and sustainable employment.\n\nFirst and foremost, English is the primary language of scientific research, technology, and global knowledge. Most cutting-edge publications, online courses, and digital tools are produced in English. Consequently, students who master its vocabulary and structure gain immediate access to invaluable educational resources and prestigious international scholarships. Without this linguistic competence, even the most brilliant learners risk facing unnecessary barriers in their academic progression.\n\nFurthermore, English significantly strengthens employability in Senegal and across West Africa. As Dakar grows into a regional hub for international organizations, banking, tourism, and digital startups, employers increasingly prioritize bilingual applicants. Young entrepreneurs who wish to expand their businesses beyond national borders must negotiate with English-speaking partners in neighbouring countries such as Ghana, Nigeria, or The Gambia. Multilingualism thus transforms job seekers into competitive, self-reliant professionals.\n\nIn conclusion, mastering English is undeniably a powerful catalyst for personal empowerment and national development. However, learning global languages should never lead to the neglect of our own heritage: combining English proficiency with French and Senegalese national languages equips our youth to succeed globally while remaining deeply rooted in their cultural identity."
       ],
       "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "Which prefix is correctly attached to 'formal' to mean unofficial or informal?",
+      "question": "Quel est le préfixe négatif correct pour l’adjectif \"logical\" ?",
       "options": [
-        "un-",
-        "in-",
-        "dis-",
-        "mis-"
-      ],
-      "correctIndex": 1,
-      "explanation": "The correct negative prefix for 'formal' is 'in-', yielding 'informal'."
-    },
-    {
-      "question": "What is the correct noun form of the verb 'achieve' using a suffix?",
-      "options": [
-        "achievent",
-        "achievingness",
-        "achievement",
-        "achievation"
+        "unlogical",
+        "inlogical",
+        "illogical",
+        "dislogical"
       ],
       "correctIndex": 2,
-      "explanation": "The standard nominal suffix for 'achieve' is '-ment', resulting in 'achievement'."
+      "explanation": "Devant la lettre \"l\", le préfixe in- devient il- : logical -> illogical."
     },
     {
-      "question": "Which prefix indicates doing something wrongly or incorrectly?",
+      "question": "Choisissez la forme correcte : \"The teacher asked us to _____ the main ideas of the text.\" (SUMMARY)",
+      "options": [
+        "summarily",
+        "summarize",
+        "summarization",
+        "summarying"
+      ],
+      "correctIndex": 1,
+      "explanation": "Après \"asked us to\", il faut un verbe à l’infinitif : summary -> summarize (ou summarise)."
+    },
+    {
+      "question": "Que signifie le mot \"underfunded\" dans \"underfunded rural clinics\" ?",
+      "options": [
+        "Trop financées",
+        "Sous-financées",
+        "Récemment financées",
+        "Mal gérées"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le préfixe under- exprime l’insuffisance : underfunded = qui manque de financement."
+    },
+    {
+      "question": "Quel nom abstrait est correctement dérivé de l’adjectif \"strong\" ?",
+      "options": [
+        "strongness",
+        "strongity",
+        "strength",
+        "strengthen"
+      ],
+      "correctIndex": 2,
+      "explanation": "Strong forme son nom abstrait avec changement vocalique + -th : strength (la force). \"Strengthen\" est le verbe."
+    },
+    {
+      "question": "Complétez : \"The _____ of the agreement took everyone by surprise.\" (ANNOUNCE)",
+      "options": [
+        "announcer",
+        "announced",
+        "announcement",
+        "announcing"
+      ],
+      "correctIndex": 2,
+      "explanation": "Entre \"The\" et \"of\", il faut un nom abstrait : announce -> announcement."
+    },
+    {
+      "question": "Quel préfixe indique qu’une action a été mal effectuée ou faite par erreur ?",
       "options": [
         "re-",
         "mis-",
-        "un-",
-        "over-"
+        "pre-",
+        "out-"
       ],
       "correctIndex": 1,
-      "explanation": "The prefix 'mis-' denotes error or wrongdoing, as in 'misbehave' or 'misunderstand'."
+      "explanation": "Le préfixe mis- marque l’erreur ou la mauvaise exécution : misunderstand, misspell, mismanage."
     },
     {
-      "question": "Which suffix turns the noun 'danger' into an adjective meaning full of danger?",
+      "question": "Quelle est la différence entre \"employer\" et \"employee\" ?",
       "options": [
-        "-less",
-        "-ly",
-        "-ful",
-        "-ous"
-      ],
-      "correctIndex": 3,
-      "explanation": "The suffix '-ous' (or variations like -ful depending on the root, but for danger it is dangerous) forms adjectives. Note: danger takes '-ous', creating 'dangerous'."
-    },
-    {
-      "question": "What part of speech is typically created by adding the suffix '-ly' to an adjective?",
-      "options": [
-        "Noun",
-        "Verb",
-        "Adverb",
-        "Pronoun"
+        "Aucune différence, ce sont des synonymes.",
+        "Employer = employé ; employee = employeur.",
+        "Employer = employeur ; employee = employé.",
+        "Employee désigne un chômeur."
       ],
       "correctIndex": 2,
-      "explanation": "Adding '-ly' to adjectives (such as 'quick' -> 'quickly') forms manner adverbs."
+      "explanation": "Le suffixe -er désigne l’agent qui fait l’action (employer) et -ee désigne la personne qui la reçoit/subit (employee)."
     },
     {
-      "question": "Which prefix should be added to 'patient' to form its antonym?",
+      "question": "Complétez : \"This car is very _____ ; it uses very little fuel.\" (ECONOMY)",
       "options": [
-        "un-",
-        "im-",
-        "dis-",
-        "mis-"
+        "economic",
+        "economical",
+        "economist",
+        "economically"
       ],
       "correctIndex": 1,
-      "explanation": "Because 'patient' begins with the bilabial consonant 'p', the prefix 'in-' assimilates to 'im-', forming 'impatient'."
+      "explanation": "\"Economical\" signifie économe / peu coûteux à l’usage, alors que \"economic\" se rapporte à l’économie en général."
+    },
+    {
+      "question": "Quel adverbe est correctement formé à partir de \"dramatic\" ?",
+      "options": [
+        "dramaticly",
+        "dramaticaly",
+        "dramatically",
+        "dramatiquely"
+      ],
+      "correctIndex": 2,
+      "explanation": "Les adjectifs en -ic prennent généralement -ally pour former l’adverbe : dramatic -> dramatically, scientific -> scientifically (exception : public -> publicly)."
+    },
+    {
+      "question": "Quel est le sens exact de \"invaluable\" ?",
+      "options": [
+        "Sans aucune valeur",
+        "D’une valeur inestimable",
+        "Trop cher",
+        "Illégal"
+      ],
+      "correctIndex": 1,
+      "explanation": "\"Invaluable\" est un faux ami célèbre : il signifie \"tellement précieux qu’on ne peut en évaluer le prix\"."
+    },
+    {
+      "question": "Complétez : \"We must _____ our efforts to protect the environment.\" (INTENSE)",
+      "options": [
+        "intensify",
+        "intensity",
+        "intensive",
+        "intensely"
+      ],
+      "correctIndex": 0,
+      "explanation": "Après le modal \"must\", il faut un verbe à la base verbale : intense -> intensify (intensifier)."
+    },
+    {
+      "question": "Lequel de ces mots est un adjectif et NON un adverbe ?",
+      "options": [
+        "quickly",
+        "carefully",
+        "friendly",
+        "rapidly"
+      ],
+      "correctIndex": 2,
+      "explanation": "\"Friendly\" (amical), comme \"lonely\", \"lively\" et \"elderly\", est un adjectif formé de nom + -ly, et non un adverbe."
     }
   ],
   "fiche_memo": [
-    "Prefixes alter word meaning (e.g., negation, repetition, excess) without changing word class.",
-    "Suffixes primarily change word classes (nouns, verbs, adjectives, adverbs).",
-    "Negative prefixes include un-, in-, im-, il-, ir-, and dis-.",
-    "The prefix 're-' means repetition, while 'mis-' means error or wrong action.",
-    "Common noun suffixes include -tion, -ment, -ness, and -ity.",
-    "Common adjectival suffixes include -able, -ful, -less, -ive, and -ous.",
-    "Adverbs of manner are typically formed by adding -ly to adjectives."
+    "Un préfixe change le SENS (négation, degré, erreur, temps) sans changer la classe grammaticale ; un suffixe change la CLASSE GRAMMATICALE.",
+    "Assimilation de IN- : il- devant L (illegal), ir- devant R (irresponsible), im- devant B/M/P (impossible, immoral). Exceptions en un- : unpopular, unreliable, unreasonable.",
+    "Préfixes sémantiques clés : mis- (erreur : mismanage), over- (excès : overcrowded), under- (manque : underpaid), re- (à nouveau : rebuild), out- (dépasser : outnumber).",
+    "Suffixes nominaux majeurs : -tion/-sion, -ment, -ance/-ence, -ness, -ity, -ship, -hood, -th (strength, growth, width).",
+    "Agents vs bénéficiaires : -er/-or (teacher, employer) vs -ee (trainee, employee, refugee).",
+    "Suffixes verbaux : -ize/-ise (modernize), -ify (simplify), -en (strengthen, widen) et préfixe en-/em- (empower, enable).",
+    "Pièges fréquents au BAC : economic vs economical, historic vs historical, hard vs hardly, invaluable (= inestimable), explain -> explanation, pronounce -> pronunciation.",
+    "Méthode Word Formation : 1) Classe grammaticale (syntaxe), 2) Sens (préfixe ?), 3) Pluriel ou temps, 4) Orthographe finale."
   ],
   "lexique": [
     {
+      "terme": "Root / Stem",
+      "definition": "Racine d’un mot à laquelle on ajoute des préfixes ou suffixes (ex. \"employ\" dans \"unemployment\")."
+    },
+    {
       "terme": "Prefix",
-      "definition": "A morpheme added at the beginning of a base word to alter its meaning."
+      "definition": "Élément placé devant une racine pour en modifier le sens (un-, dis-, mis-, over-, re-)."
     },
     {
       "terme": "Suffix",
-      "definition": "A morpheme added at the end of a base word to change its word class or grammatical function."
+      "definition": "Élément placé après une racine pour changer sa catégorie grammaticale (-ment, -ness, -able, -ize, -ly)."
     },
     {
-      "terme": "Derivation",
-      "definition": "The process of forming a new word from an existing word, often by adding affixes."
+      "terme": "Self-reliant",
+      "definition": "Autonome, qui compte sur ses propres forces (dérivé avec le préfixe self-)."
     },
     {
-      "terme": "Antonym",
-      "definition": "A word opposite in meaning to another, often formed using negative prefixes."
+      "terme": "Empowerment",
+      "definition": "Autonomisation, renforcement du pouvoir d’action (nom formé sur le verbe empower)."
     },
     {
-      "terme": "Cloze Test",
-      "definition": "An exercise involving test items with missing parts, frequently used in exams to test lexical competence."
+      "terme": "Mismanagement",
+      "definition": "Mauvaise gestion (double affixation : mis- + manage + -ment)."
     },
     {
-      "terme": "Assimilation",
-      "definition": "A phonological or orthographic process where a prefix changes its spelling to match the initial sound of the base word (e.g., in- to im-)."
+      "terme": "Sustainable",
+      "definition": "Durable, soutenable sur le long terme (adjectif en -able issu de sustain)."
+    },
+    {
+      "terme": "Affordable",
+      "definition": "Abordable financièrement, accessible au budget moyen."
+    },
+    {
+      "terme": "Invaluable",
+      "definition": "Inestimable, d’une valeur immense (à ne pas confondre avec worthless = sans valeur)."
+    },
+    {
+      "terme": "Unreliable",
+      "definition": "Peu fiable, sur lequel on ne peut pas compter."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Préfixes",
+      "front": "Comment s’assimile le préfixe négatif in- devant L, R et M/P/B ?",
+      "back": "il- devant L (illegal), ir- devant R (irresponsible), im- devant M/P/B (immoral, impossible, imbalanced)."
+    },
+    {
+      "tag": "Nuances",
+      "front": "Quelle est la différence entre \"misuse\" et \"disuse\" ?",
+      "back": "misuse = mauvais usage, abus (misuse of funds) ; disuse = abandon, fait de ne plus être utilisé."
+    },
+    {
+      "tag": "Verbes",
+      "front": "Donnez 3 verbes formés avec le suffixe -en à partir de strength, wide et short.",
+      "back": "strengthen (renforcer), widen (élargir), shorten (raccourcir)."
+    },
+    {
+      "tag": "Pièges BAC",
+      "front": "Distinguez \"economic\" et \"economical\".",
+      "back": "economic = relatif à l’économie (economic growth) ; economical = économe, qui coûte peu (an economical engine)."
+    },
+    {
+      "tag": "Orthographe",
+      "front": "Quels sont les noms dérivés de \"explain\", \"pronounce\" et \"grow\" ?",
+      "back": "explanation (sans \"i\"), pronunciation (sans \"o\"), growth."
+    },
+    {
+      "tag": "Adverbes",
+      "front": "Pourquoi \"hardly\" ne signifie-t-il pas \"durement\" ?",
+      "back": "\"Hardly\" signifie \"à peine\" (sens quasi négatif). L’adverbe de manière correspondant à \"dur\" est \"hard\" (work hard)."
     }
   ],
   "metadata_future": {
     "wolof_pret": false
-  },
-  "partie": "Programme officiel",
-  "resume_court": "Comprehensive study of English word building covering essential prefixes for negation, repetition, and excess, as well as suffixes for word class conversion, tailored for Baccalaureat gap-fill tasks."
+  }
 }

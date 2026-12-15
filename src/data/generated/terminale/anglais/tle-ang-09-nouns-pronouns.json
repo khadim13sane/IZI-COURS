@@ -6,172 +6,346 @@
   "numero_chapitre": 9,
   "titre_chapitre": "Nouns, Pronouns and Quantifiers",
   "duree_heures": 4,
+  "partie": "Part I — Linguistic Competence",
+  "resume_court": "Etude approfondie des noms denombrables et indenombrables pieges, des pluriels irreguliers, du cas possessif, des pronoms reflechis vs reciproques et de l emploi precis des quantificateurs (much/many, few/little, some/any, both/either/neither).",
   "objectifs_pedagogiques": [
-    "Maitriser l'accord des noms incontables pieux en anglais (advice, information, equipment, luggage, news).",
-    "Distinguer l'emploi des pronoms reflechis (myself) et reciproques (each other, one another).",
-    "Selectionner avec precision les quantificateurs de quantite (much/many, a little/a few, some/any)."
+    "Maitriser les noms indenombrables pieges en anglais (advice, information, equipment, luggage, news, furniture, research) et leurs partitifs.",
+    "Accorder correctement les noms collectifs, les pluriels irreguliers et former le cas possessif (genitif en -s vs of).",
+    "Distinguer sans confusion les pronoms reflechis (myself, themselves) des pronoms reciproques (each other, one another).",
+    "Selectionner avec precision les quantificateurs selon le type de nom et la nuance de sens (much/many, few/a few, little/a little, some/any, both/neither/either)."
   ],
   "prerequis": [
-    "Notions de base sur les noms comptables et incontables.",
-    "Connaissance generale des pronoms personnels sujets et objets.",
-    "Utilisation basique des articles et quantificateurs elementaires."
+    "Connaissance des bases de l accord sujet-verbe au present et au passe.",
+    "Maitrise des pronoms personnels sujets, objets et des adjectifs possessifs.",
+    "Notions de base sur l emploi des articles (a/an, the, Ø)."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Choose the grammatically correct sentence:",
+      "options": [
+        "The teacher gave us many useful advices before the BAC.",
+        "The teacher gave us an useful advice before the BAC.",
+        "The teacher gave us a lot of useful advice before the BAC.",
+        "The teacher gave us several useful advices before the BAC."
+      ],
+      "correctIndex": 2,
+      "explanation": "\"Advice\" est un nom indenombrable en anglais : jamais de \"-s\", jamais de \"a/an\", jamais de \"many/several\". On utilise \"a lot of advice\" ou \"some pieces of advice\"."
+    },
+    {
+      "question": "Complete: \"Moussa and Ibrahima have known _____ since primary school in Thies.\"",
+      "options": [
+        "themselves",
+        "each other",
+        "ourselves",
+        "them"
+      ],
+      "correctIndex": 1,
+      "explanation": "L action est mutuelle (Moussa connait Ibrahima et Ibrahima connait Moussa) -> pronom reciproque \"each other\" (et non \"themselves\")."
+    },
+    {
+      "question": "Complete: \"We have very _____ time left before the bell rings; let us finish the last exercise!\"",
+      "options": [
+        "few",
+        "a few",
+        "little",
+        "many"
+      ],
+      "correctIndex": 2,
+      "explanation": "\"Time\" est indenombrable, et \"very little\" exprime une quantite presque insuffisante (nuance negative)."
+    }
   ],
   "sections": [
     {
-      "titre": "1. Uncountable Traps: Master the Singular and Plural Agreement",
+      "titre": "1. Noms denombrables, indenombrables pieges et noms collectifs",
       "explication_complete": [
-        "En anglais, la distinction entre les noms comptables et les noms incontables (uncountable nouns) est une source frequente d'erreurs pour les francophones, notamment en raison des interferences avec la langue francaise. Un nom incontable designe une realite que l'on ne peut pas compter individuellement avec un nombre entier (ex: l'eau, le sable, l'information).",
-        "Parmi les pieges les plus redoutables aux examens du Baccalaureat figurent des termes specifiquement cibles par le programme officiel : advice, information, equipment, luggage et news. Ces noms se comportent toujours comme des singuliers grammaticaux. Ils ne prennent jamais de 's' final au pluriel et exigent un verbe au singulier.",
-        "Il est imperatif de retenir que l'on ne peut pas les faire preceder de l'article indefini 'a' ou 'an'. Pour exprimer une unite ou une quantite precise avec ces noms, l'anglais utilise des structures partitives appropriees telles que 'a piece of advice', 'an item of news' ou 'a lot of equipment'."
+        "En anglais, la frontiere entre noms denombrables (countable nouns, qui ont un singulier et un pluriel) et noms indenombrables (uncountable nouns, qui designent une masse, une matiere ou une notion abstraite) ne coincide pas toujours avec le francais. C est l une des principales sources d erreurs au Baccalaureat. Un nom indenombrable ne prend JAMAIS de \"-s\" au pluriel, ne peut JAMAIS etre precede de \"a/an\" ni d un chiffre, et impose toujours un verbe au SINGULIER.",
+        "Une liste ciblee de \"faux amis\" denombrables en francais mais strictement indenombrables en anglais doit etre connue par coeur : advice (conseils), information (informations), news (nouvelles — malgre le -s final, le verbe est SINGULIER : \"The news IS encouraging\"), luggage / baggage (bagages), furniture (meubles), equipment (equipements), research (recherches), progress (progres), knowledge (connaissances), homework (devoirs), work (travail) et traffic (circulation). Pour denombrer ces noms, on utilise des partitifs : \"a piece of advice / information / furniture / news\", \"two items of luggage\", \"a great deal of research\".",
+        "A l inverse, certains noms sont toujours au pluriel (pluralia tantum) et exigent un verbe au pluriel : \"people\" (les gens — \"People ARE waiting for the bus\"), \"police\" (\"The police HAVE arrested the suspect\"), \"cattle\" (le betail), ainsi que les objets composes de deux parties symetriques (\"scissors\", \"trousers\", \"glasses\", \"jeans\" -> \"a pair of trousers\"). Attention : \"a person\" a pour pluriel courant \"people\", tandis que \"peoples\" designe des peuples/nations (\"the peoples of West Africa\").",
+        "Enfin, les noms collectifs designant un groupe (\"government\", \"team\", \"family\", \"staff\", \"committee\", \"class\") peuvent s accorder au singulier (quand on considere le groupe comme une unite : \"The Senegalese team IS playing well\") ou au pluriel en anglais britannique (quand on pense aux membres individuellement : \"The team ARE celebrating their victory\"). Par securite a l examen, l accord au singulier est toujours clair et universellement accepte, sauf pour \"police\" et \"people\" qui sont TOUJOURS pluriels."
       ],
       "encadres": [
-        {
-          "type": "REGLE",
-          "titre": "Accord des noms incontables specifiques",
-          "contenu": "Les noms 'advice', 'information', 'equipment', 'luggage' et 'news' sont toujours singuliers. Ils n'ont pas de forme plurielle et prennent un verbe au singulier.",
-          "conclusion": "Exemple correct : 'The news is good.' (Et non 'The news are good.')"
-        },
         {
           "type": "ATTENTION",
-          "titre": "Le piege du 's' final sur 'news'",
-          "contenu": "Bien que le mot 'news' se termine par un 's' en orthographe, il ne s'agit en aucun cas d'une marque de pluriel. C'est un nom indénombrable singulier.",
-          "conclusion": "Ne dites jamais 'These news are exciting', mais bien 'This news is exciting'."
+          "titre": "Les 10 indenombrables pieges du BAC Senegal",
+          "contenu": "advice, information, news, luggage, equipment, furniture, homework, progress, research, knowledge. Regle absolue : PAS de -s, PAS de a/an, VERBE AU SINGULIER. Ex. : \"This news is wonderful\" ; \"She made great progress\" ; \"Our lab needs new equipment.\""
         },
         {
-          "type": "EXEMPLE_RESOLU",
-          "titre": "Utilisation d'un partitif",
-          "contenu": "Enonce : Corrigez la phrase suivante si necessaire : 'He gave me two valuable informations about the scholarship in Dakar.'",
-          "conclusion": "Correction : 'He gave me two pieces of information about the scholarship in Dakar.' (On ne peut pas pluraliser information directement)."
+          "type": "REGLE",
+          "titre": "Accords speciaux : news vs police / people",
+          "contenu": "\"News\", \"mathematics\", \"physics\", \"economics\" et \"politics\" se terminent par -s mais sont SINGULIERS (\"Physics is fascinating\", \"No news is good news\"). A l inverse, \"people\" et \"police\" n ont pas de -s mais sont PLURIELS (\"The police are investigating\")."
         }
       ],
-      "formules": [
-        "Uncountable noun = Singular verb (ex: Information is crucial)",
-        "Partitive structure = Number + piece(s) of + Uncountable noun"
-      ]
+      "formules": []
     },
     {
-      "titre": "2. Pronoun Distinctions: Reflexive vs Reciprocal",
+      "titre": "2. Pluriels irreguliers, noms composes et cas possessif (genitif)",
       "explication_complete": [
-        "La maitrise des pronoms est essentielle pour assurer la cohésion et la précision d'un texte argumentatif en anglais. Une distinction particulièrement importante s'établit entre les pronoms réfléchis (reflexive pronouns) et les pronoms réciproques (reciprocal pronouns).",
-        "Les pronoms réfléchis se terminent par '-self' au singulier (myself, yourself, himself, herself, itself) et '-selves' au pluriel (ourselves, yourselves, themselves). Ils s'emploient lorsque le sujet et l'objet de l'action sont une seule et même personne. Par exemple, 'Fatou looked at herself in the mirror.'",
-        "À l'inverse, les pronoms réciproques 'each other' et 'one another' expriment une action mutuelle entre deux ou plusieurs participants. Bien qu'historiquement 'each other' s'utilise pour deux entités et 'one another' pour plus de deux, l'anglais contemporain tend à les employer de manière plus souple. Ils ne peuvent jamais être remplacés par un pronom réfléchi dans un contexte d'échange mutuel."
+        "Au-dela de la regle generale du pluriel en \"-s / -es\", l anglais comporte des pluriels irreguliers tres frequents dans les textes academiques et scientifiques : \"man -> men\", \"woman -> women\", \"child -> children\", \"foot -> feet\", \"tooth -> teeth\", \"mouse -> mice\", \"ox -> oxen\", \"person -> people\". Les mots termines en \"-f / -fe\" prennent souvent \"-ves\" (\"life -> lives\", \"wife -> wives\", \"knife -> knives\", \"leaf -> leaves\", \"thief -> thieves\", mais \"roof -> roofs\", \"chief -> chiefs\", \"belief -> beliefs\"). En Terminale, connaissez aussi les pluriels d origine grecque ou latine : \"criterion -> criteria\", \"phenomenon -> phenomena\", \"analysis -> analyses\", \"crisis -> crises\", \"basis -> bases\", \"curriculum -> curricula\".",
+        "Dans un nom compose anglais (compound noun), le premier nom joue le role d un adjectif et reste donc presque toujours au SINGULIER, meme si le sens est pluriel. On ecrit ainsi : \"a five-star hotel\" (et non \"five-stars\"), \"a three-hour exam\", \"a twenty-year-old student\", \"a shoe shop\" (magasin de chaussures), \"a toothbrush\" (brosse a dents). Le pluriel se porte uniquement sur le nom principal situe en fin de groupe : \"two bus stations\", \"three English teachers\".",
+        "Pour exprimer la possession, l anglais dispose du cas possessif (genitif saxon en \"'s\") et de la structure avec \"of\". Le genitif en \"'s\" s emploie prioritairement pour les personnes, les animaux, les pays/villes, les institutions et les expressions de temps ou de distance : \"Mariama Ba's novel\", \"Senegal's coastline\", \"the government's policy\", \"today's newspaper\", \"a week's holiday\", \"two hours' drive from Dakar\". Pour un nom pluriel deja termine en \"-s\", on ajoute simplement l apostrophe apres le \"s\" : \"the students' results\" (les resultats des eleves), contre \"the student's results\" (les resultats de l eleve).",
+        "Pour les objets inanimes, on prefere generalement \"of\" (\"the roof of the building\", \"the title of the book\", \"the causes of rural exodus\"). Enfin, retenez le double genitif (\"a friend of mine\", \"a colleague of my father's\") qui signifie \"un de mes amis / un des collegues de mon pere\" : il associe \"of\" a un pronom possessif (mine, yours, his, hers, ours, theirs) ou a un nom au genitif."
       ],
       "encadres": [
         {
-          "type": "REGLE",
-          "titre": "Emploi des pronoms reflechis et reciproques",
-          "contenu": "Utilisez un pronom en -self/-selves lorsque l'action revient sur le sujet. Utilisez 'each other' ou 'one another' pour une action partagee et mutuelle.",
-          "conclusion": "Exemple : 'The students helped each other prepare for the Baccalaureate exam in Saint-Louis.'"
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Placement de l apostrophe au genitif",
+          "contenu": "1) Singulier : \"the girl's notebook\" (le cahier de la fille). 2) Pluriel regulier en -s : \"the girls' notebooks\" (les cahiers des filles). 3) Pluriel irregulier sans -s : \"the children's school\", \"women's rights\", \"men's football\"."
         },
         {
           "type": "METHODE",
-          "titre": "Identifier le bon pronom dans un enonce d'examen",
-          "contenu": "1. Identifiez le verbe et ses actants. 2. Posez la question : l'action est-elle faite par le sujet sur lui-meme (Reflechi) ou les sujets agissent-ils l'un envers l'autre (Reciproque) ?",
-          "conclusion": "Cette verification methodique evite les confusions frequentes lors des exercices de reecriture."
+          "titre": "Noms composes avec chiffres : invariabilite du modifieur",
+          "contenu": "Des qu un groupe chiffre + nom qualifie un autre nom, utilisez un trait d union et laissez le nom modifieur au SINGULIER : \"a ten-minute break\" (une pause de dix minutes), \"a 5,000-FCFA note\", \"a four-year degree\"."
         }
       ],
-      "formules": [
-        "Subject + Verb + Reflexive pronoun (Action sur soi)",
-        "Subject (plural) + Verb + Each other / One another (Action mutuelle)"
-      ]
+      "formules": []
     },
     {
-      "titre": "3. Quantifiers Precision: Much, Many, A little, A few, Some, Any",
+      "titre": "3. Pronoms reflechis, pronoms reciproques et pronoms indefinis",
       "explication_complete": [
-        "Les quantificateurs permettent de preciser la quantite d'un nom sans utiliser de nombre precis. Leur selection depend strictement de la nature du nom qui les suit (comptable ou incontable) ainsi que de la nature de la phrase (affirmative, negative ou interrogative).",
-        "'Much' s'emploie exclusivement avec les noms incontables, generalement dans les phrases negatives et interrogatives (ex: 'How much money do you need for the transport to Thies?'). 'Many' s'utilise avec les noms comptables pluriels dans les memes contextes.",
-        "'A little' et 'a few' expriment une quantite insuffisante mais reelle ('un peu de'). 'A little' precede les incontables, tandis que 'A few' s'associe aux comptables pluriels. Attention a ne pas les confondre avec 'little' et 'few' qui ont une connotation negative et restrictive ('tres peu de, presque pas').",
-        "Enfin, 'some' est la regle generale des phrases affirmatives pour exprimer une quantite indeterminee, tandis que 'any' s'utilise principalement dans les contextes interrogatifs et negatifs, ainsi que pour exprimer l'indifferenciation ('n'importe lequel')."
+        "Les pronoms reflechis (myself, yourself, himself, herself, itself, ourselves, yourselves, themselves) s emploient principalement dans deux cas : premierement, lorsque le sujet et le complement d objet designent la meme personne (\"She taught herself how to code\", \"Be careful not to hurt yourself\") ; deuxiemement, pour insister sur l identite de la personne (emploi emphatique : \"The Minister himself attended the graduation ceremony in Saint-Louis\"). Place apres \"by\", le pronom reflechi signifie \"tout seul / sans aide\" (\"He prepared for the exam by himself\").",
+        "Attention a ne pas calquer les verbes pronominaux francais ! De nombreux verbes reflechis en francais (se lever, se laver, s habiller, se sentir, se reposer, se souvenir, se concentrer, s inquieter) ne prennent PAS de pronom reflechi en anglais : on dit \"I feel tired\" (jamais \"I feel myself tired\"), \"Concentrate on the text\", \"Remember this rule\", \"She got dressed quickly\".",
+        "Une confusion tres sanctionnee au BAC concerne l opposition entre pronoms reflechis (\"ourselves\", \"themselves\") et pronoms reciproques (\"each other\", \"one another\"). Le reflechi signifie que chacun fait l action sur lui-meme, tandis que le reciproque signifie que l action est mutuelle entre deux ou plusieurs personnes. Comparez : \"Awa and Fatou looked at themselves in the mirror\" (chacune regarde son propre reflet) vs \"Awa and Fatou looked at each other and smiled\" (Awa regarde Fatou et Fatou regarde Awa).",
+        "Enfin, les pronoms indefinis composes de \"some-\", \"any-\", \"no-\" et \"every-\" (somebody/someone, anybody/anyone, nobody/no one, everybody/everyone, something, anything, nothing, everything) presentent une regle d accord incontournable : ils sont TOUJOURS suivis d un verbe au SINGULIER (\"Everybody wants to succeed\", \"Nobody knows the answer\", \"Everything is ready\"). En revanche, pour eviter de choisir un genre lorsqu on reprend \"everybody / someone\" plus loin dans la phrase, l anglais moderne utilise naturellement \"they / their / them\" (\"Everyone should bring their own dictionary\")."
+      ],
+      "encadres": [
+        {
+          "type": "ATTENTION",
+          "titre": "Reflechi (themselves) vs Reciproque (each other)",
+          "contenu": "\"They blamed themselves\" = chacun s est accuse soi-meme. \"They blamed each other\" = ils se sont accuses mutuellement. Verifiez toujours si l action est mutuelle avant de choisir !"
+        },
+        {
+          "type": "REGLE",
+          "titre": "Accord des indefinis + regle de la negation unique",
+          "contenu": "1) Everybody / Someone / Nobody / Everything + VERBE SINGULIER (\"Everyone has arrived\"). 2) L anglais interdit la double negation : dites \"I did not see anyone\" OU \"I saw no one\" (JAMAIS \"I did not see nobody\")."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "4. Quantificateurs de precision : much/many, few/little, some/any, both/either/neither",
+      "explication_complete": [
+        "Le choix d un quantificateur depend d abord du caractere denombrable pluriel ou indenombrable du nom. Pour exprimer une grande quantite, \"many\" s emploie avec les denombrables pluriels (\"many students\", \"too many mistakes\") et \"much\" avec les indenombrables (\"much patience\", \"not much rain\"). A la forme affirmative en style courant, on prefere souvent \"a lot of / lots of\" (qui marche avec les deux), tandis que \"much\" et \"many\" dominent dans les phrases negatives, interrogatives, apres \"too / so / how / as\", et en style academique soutenu (\"Many scholars argue that...\").",
+        "La distinction entre \"few / a few\" (denombrables pluriels) et \"little / a little\" (indenombrables) est un grand classique du BAC, car la presence ou l absence de \"a\" inverse l orientation argumentative de la phrase. \"A few\" (quelques-uns) et \"a little\" (un peu) ont une valeur POSITIVE (c est peu, mais suffisant) : \"We still have a little money, so we can buy the books.\" A l inverse, \"few\" (peu de, presque pas) et \"little\" (peu de, presque pas) ont une valeur NEGATIVE (insuffisant) : \"Few students understood the poem, so the teacher explained it again\" ; \"There is little hope of rain this month.\"",
+        "\"Some\" s emploie principalement dans les phrases affirmatives (\"I have some questions\") ainsi que dans les offres et demandes polies ou l on attend une reponse positive (\"Would you like some tea?\", \"Could I have some water?\"). \"Any\" s emploie dans les phrases negatives (\"We do not have any time left\") et interrogatives (\"Do you have any experience?\"), mais aussi a la forme affirmative au sens de \"n importe quel\" (\"Any student can borrow books from the library\").",
+        "Pour deux elements exactement, on emploie : \"both\" (les deux + verbe pluriel : \"Both candidates are qualified\"), \"either\" (l un ou l autre + nom singulier : \"You can take either bus\") et \"neither\" (ni l un ni l autre + nom singulier, verbe singulier en style formel : \"Neither answer is correct\"). Pour trois elements ou plus, on distingue \"all\" (tous/tout + pluriel ou indenombrable), \"every\" (chaque, vue globale + singulier : \"Every citizen has rights\"), \"each\" (chaque, pris individuellement + singulier) et \"the whole\" (l ensemble d une unite singuliere : \"the whole country\", \"the whole class\")."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "Tableau de synthese des quantificateurs",
-          "contenu": "Comptables pluriels : Many, Few, A few, Several. Incontables : Much, Little, A little. Les deux (selon contexte) : Some, Any, All, No.",
-          "conclusion": "Memoriser cette repartition evite la majorite des erreurs aux epreuves de grammaire."
+          "titre": "Tableau comparatif : Few / A few vs Little / A little",
+          "contenu": "Denombrable pluriel : FEW = presque pas (negatif) / A FEW = quelques-uns (positif). Indenombrable : LITTLE = presque pas (negatif) / A LITTLE = un peu (positif). Ex. : \"He has few friends\" (il est seul) vs \"He has a few friends\" (il a quelques amis)."
         },
         {
-          "type": "ATTENTION",
-          "titre": "Nuance entre 'a little' et 'little'",
-          "contenu": "'A little' indique qu'il y a un peu de quelque chose (positif), alors que 'little' indique qu'il y a presque rien (negatif). La meme nuance s'applique entre 'a few' et 'few'.",
-          "conclusion": "Exemple : 'I have a few friends in Dakar' (j'en ai quelques-uns) vs 'I have few friends in Dakar' (j'en ai presque pas)."
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Both / Either / Neither et accord du verbe",
+          "contenu": "1) \"Both Awa and Ousmane speak English.\" (pluriel). 2) \"Neither of the solutions IS / ARE perfect.\" (singulier recommande en style formel BAC : \"is\"). 3) \"Either of the two books is suitable.\" (singulier)."
         }
       ],
-      "formules": [
-        "Much + Uncountable noun (Negative/Interrogative)",
-        "Many + Plural countable noun (Negative/Interrogative)",
-        "A little + Uncountable noun",
-        "A few + Plural countable noun"
-      ]
+      "formules": []
     }
   ],
   "exercices": [
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Correction d'incontables au marche de Tilene",
-      "enonce": "Complete the sentences with the correct form of the nouns or suitable quantifiers. 1. The trader gave me good (advice/advices) about the quality of the fabrics. 2. We received much (information/informations) concerning the new school curriculum.",
+      "titre": "Noms indenombrables, accords et partitifs",
+      "enonce": "Choose the correct option in each sentence and justify briefly:\n1. The news about the scholarship results (is / are) very encouraging.\n2. Could you give me (an advice / a piece of advice) on how to organize my essay?\n3. The police (is / are) investigating the road accident near Pikine.\n4. How (much / many) luggage are you taking to Saint-Louis?\n5. My father bought some new (furniture / furnitures) for the living room.\n6. Everybody in the examination room (was / were) silent when the bell rang.",
       "corrige_etapes": [
-        "Etape 1 : Analyser le terme 'advice'. C'est un nom incontable qui ne prend jamais de pluriel en anglais.",
-        "Etape 2 : Conclure pour la premiere phrase : 'advice' est la seule forme correcte.",
-        "Etape 3 : Analyser le terme 'information'. C'est egalement un nom incontable singulier.",
-        "Etape 4 : Conclure pour la seconde phrase : 'information' sans 's'."
+        "1. is : \"news\" est un nom indenombrable toujours suivi d un verbe au singulier.",
+        "2. a piece of advice : \"advice\" est indenombrable, on ne peut jamais utiliser \"an\".",
+        "3. are : \"police\" est toujours suivi d un verbe au pluriel.",
+        "4. much : \"luggage\" est indenombrable -> \"how much luggage\".",
+        "5. furniture : nom indenombrable invariable (jamais de \"-s\").",
+        "6. was : le pronom indefini \"everybody\" impose un verbe au singulier."
       ],
       "necessite_schema": false
     },
     {
       "numero": 2,
       "type": "Application",
-      "titre": "Choix des pronoms reflechis et reciproques",
-      "enonce": "Fill in the blanks with 'himself', 'herself', or 'each other'. 1. Aissatou and Mariama greeted ........ warmly when they met at the University of Dakar. 2. The young boy looked at ........ in the mirror before going to the exam room.",
+      "titre": "Quantificateurs : few/a few, little/a little, some/any, much/many",
+      "enonce": "Complete each sentence with the right quantifier from the brackets:\n1. Hurry up! We have very _____ time before the train leaves. (few / little / a little)\n2. I am glad because I have _____ good friends who always support me. (few / a few / little)\n3. Would you like _____ bissap juice before we start revising? (some / any / many)\n4. There were not _____ spectators in the stadium because of the heavy rain. (much / many / little)\n5. _____ of the two sisters passed the BAC with honours; their parents are thrilled. (Both / Either / Neither)\n6. We did not receive _____ information about the schedule change. (some / any / many)",
       "corrige_etapes": [
-        "Etape 1 : Analyser la premiere phrase. Deux sujets (Aissatou et Mariama) effectuent une action l'un envers l'autre. Il s'agit d'une action reciproque.",
-        "Etape 2 : Selectionner 'each other'.",
-        "Etape 3 : Analyser la seconde phrase. Le sujet 'The young boy' effectue l'action sur sa propre personne. Il s'agit d'un pronom reflechi.",
-        "Etape 4 : Selectionner 'himself'."
+        "1. little : \"time\" est indenombrable et le contexte (\"Hurry up!\") indique un manque (sens negatif).",
+        "2. a few : \"friends\" est denombrable pluriel et le contexte (\"I am glad\") est positif.",
+        "3. some : offre polie (\"Would you like...?\") ou l on attend une reponse positive.",
+        "4. many : \"spectators\" est denombrable pluriel dans une phrase negative.",
+        "5. Both : les deux soeurs ont reussi (\"their parents are thrilled\").",
+        "6. any : phrase negative avec le nom indenombrable \"information\"."
       ],
       "necessite_schema": false
     },
     {
       "numero": 3,
       "type": "Approfondissement",
-      "titre": "Selection rigoureuse des quantificateurs a l'aeroport",
-      "enonce": "Choose between much, many, a little, a few, some or any to complete this dialogue at Blaise Diagne International Airport : 'How ........ luggage do you have, Sir? - I only have ........ bags, but I also have ........ important equipment that requires ........ attention.'",
+      "titre": "Pronoms reflechis vs reciproques, genitif et noms composes",
+      "enonce": "Part A — Complete with a reflexive pronoun (myself, himself, themselves...) or a reciprocal pronoun (each other) or Ø (nothing):\n1. After the argument, the two neighbours refused to speak to _____ for a week.\n2. Moussa repaired his bicycle all by _____.\n3. You must concentrate _____ carefully during the reading comprehension test.\n4. The students helped _____ prepare for the oral examination.\n\nPart B — Rewrite using the possessive case ('s) or a compound noun:\n5. A journey that lasts three hours -> A ____________________.\n6. The rights of women -> ____________________.\n7. The notebooks belonging to the students -> ____________________.",
       "corrige_etapes": [
-        "Etape 1 : Analyser le premier trou. 'Luggage' est un nom incontable et la phrase est interrogative. On utilise 'much'.",
-        "Etape 2 : Analyser le second trou. 'Bags' est un nom comptable pluriel. On utilise 'a few'.",
-        "Etape 3 : Analyser le troisieme trou. 'Equipment' est un nom incontable dans une phrase affirmative. On utilise 'some'.",
-        "Etape 4 : Analyser le quatrieme trou. 'Attention' est un nom incontable. On utilise 'a little'."
+        "1. each other : action mutuelle entre les deux voisins.",
+        "2. himself : \"by himself\" = tout seul, sans aide.",
+        "3. Ø (rien) : \"concentrate\" n est pas reflechi en anglais (\"concentrate carefully\").",
+        "4. each other (ou one another) : entraide mutuelle entre les eleves.",
+        "5. A three-hour journey (modifieur au singulier avec trait d union).",
+        "6. Women's rights (pluriel irregulier sans -s -> 's).",
+        "7. The students' notebooks (pluriel regulier en -s -> apostrophe seule apres le s)."
       ],
       "necessite_schema": false
     },
     {
       "numero": 4,
-      "type": "Sujet_Examen",
-      "titre": "Epreuve de revision grammaticale type Baccalauréat",
-      "enonce": "Rewrite the following sentences without changing their meaning, correcting all grammatical errors regarding nouns, pronouns and quantifiers. 1. The news about the national exams are very encouraging. 2. The candidates discussed with one another to solve the difficult exercise in mathematics. 3. She has too many works to finish before traveling to Saint-Louis.",
+      "type": "Approfondissement",
+      "titre": "Correction d erreurs frequentes au BAC",
+      "enonce": "Find and correct the grammatical mistake in each sentence:\n1. She didn't tell nobody about her plans to study abroad.\n2. Neither of the two essays are completely free of spelling errors.\n3. This laboratory has very few modern equipments for chemistry experiments.\n4. He has a ten-years-old sister who already speaks fluent English.\n5. I met a friend of me at the Sandaga market yesterday.\n6. Every students in Terminale must master grammar rules.",
       "corrige_etapes": [
-        "Etape 1 : Pour la phrase 1, 'news' est singulier, le verbe doit donc etre 'is' ('The news... is very encouraging').",
-        "Etape 2 : Pour la phrase 2, plusieurs candidats ('The candidates') interagissent mutuellement. 'One another' ou 'each other' est correct, la phrase est donc syntaxiquement correcte.",
-        "Etape 3 : Pour la phrase 3, 'work' est un nom incontable en anglais. On ne peut pas dire 'many works', il faut utiliser 'much work' ou 'a lot of work'."
+        "1. She didn't tell ANYBODY (ou \"She told NOBODY\") about her plans to study abroad. (Pas de double negation).",
+        "2. Neither of the two essays IS completely free of spelling errors. (En style formel, \"neither of\" prend un verbe singulier).",
+        "3. This laboratory has very LITTLE modern EQUIPMENT for chemistry experiments. (\"Equipment\" est indenombrable -> \"little\", sans \"-s\").",
+        "4. He has a ten-year-old sister who already speaks fluent English. (Adjectif compose au singulier : \"ten-year-old\").",
+        "5. I met a friend of MINE at the Sandaga market yesterday. (Double genitif : \"of + pronom possessif\").",
+        "6. Every STUDENT (ou \"All students\") in Terminale must master grammar rules. (\"Every\" est toujours suivi d un nom singulier)."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "BAC Senegal — Linguistic Competence (Nouns, Pronouns & Quantifiers)",
+      "enonce": "I. Choose the best word to fill in each gap (0.5 pt each = 5 pts):\nNowadays, (1) _____ (much / many / a little) young Senegalese graduates are turning to agriculture and digital entrepreneurship. Although they often start with very (2) _____ (few / little / many) capital, they support (3) _____ (themselves / each other / itself) through local cooperatives. Before launching a business, (4) _____ (every / all / both) entrepreneur needs reliable (5) _____ (information / informations / an information) about the market. Unfortunately, (6) _____ (few / a few / little) banks are willing to lend money to beginners without collateral. However, (7) _____ (nobody / anybody / somebody) should give up easily: with (8) _____ (a little / little / a few) determination and good (9) _____ (advice / advices / an advice), anyone can make real (10) _____ (progress / progresses / a progress).\n\nII. Rewrite the sentences as started (3 pts):\n1. I didn't buy any souvenirs in Goree. -> I bought ______________________________.\n2. Both Awa and Khady failed to answer the last question. -> Neither ______________________________.\n3. We had a holiday that lasted two weeks. -> We had a ______________________________.",
+      "corrige_etapes": [
+        "Partie I : (1) many (\"graduates\" = denombrable pluriel) ; (2) little (\"capital\" = indenombrable, contexte restrictif \"Although\") ; (3) each other (entraide mutuelle) ; (4) every (suivi du singulier \"entrepreneur\") ; (5) information (indenombrable invariable).",
+        "Partie I (suite) : (6) few (\"banks\" = pluriel, contexte negatif \"Unfortunately\") ; (7) nobody (sujet negatif, sans double negation) ; (8) a little (\"determination\" = indenombrable, sens positif) ; (9) advice (indenombrable invariable) ; (10) progress (indenombrable invariable).",
+        "Partie II.1 : I bought no souvenirs in Goree.",
+        "Partie II.2 : Neither Awa nor Khady answered the last question. (Ou \"Neither of the two girls answered...\").",
+        "Partie II.3 : We had a two-week holiday. (Ou \"two weeks' holiday\")."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "BAC Senegal — Essay Writing (Youth Solidarity and Self-Reliance)",
+      "enonce": "Topic (150-200 words): \"Many young people complain that there are few job opportunities after school. How can students prepare themselves and help each other succeed in today's economy?\"\nRequirement: Use accurately at least 3 uncountable nouns (advice, information, progress, equipment, knowledge), 1 reflexive pronoun, 1 reciprocal pronoun, and 3 distinct quantifiers (few/a few, little/a little, both/neither/every).",
+      "corrige_etapes": [
+        "Etape 1 — Plan structure : Introduction (constat du marche de l emploi pour les jeunes) ; Paragraphe 1 (l autonomie individuelle : acquisition de competences et d informations fiables) ; Paragraphe 2 (la solidarite entre jeunes : entraide et projets collectifs) ; Conclusion (message d optimisme realiste).",
+        "Etape 2 — Modele redige (environ 175 mots) : \"In Senegal and across Africa, many young graduates worry because there are few traditional civil-service jobs available. Yet, waiting passively for employment is no longer a viable option. First, every student must prepare himself or herself early by acquiring practical knowledge alongside academic diplomas. Seeking reliable information and sound advice from experienced professionals can help young people identify promising sectors such as digital services, renewable energy, or modern agriculture. Even with very little initial funding, a student who learns a concrete skill can make remarkable progress. Second, young people should stop seeing one another as rivals and start supporting each other. By pooling a few resources together, friends can buy basic equipment and launch small businesses that neither of them could finance alone. Both individual discipline and collective solidarity are therefore essential. Ultimately, no one can guarantee instant success, but young people who combine self-reliance with teamwork will always create new opportunities for themselves and their communities.\"",
+        "Etape 3 — Verification grammaticale : indenombrables corrects (\"knowledge\", \"information\", \"advice\", \"progress\", \"equipment\") ; reflechis (\"prepare himself or herself\", \"for themselves\") ; reciproques (\"one another\", \"each other\") ; quantificateurs (\"many\", \"few\", \"every\", \"very little\", \"a few\", \"neither\", \"both\", \"no one\")."
       ],
       "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "Which of the following nouns is uncountable and never takes a plural form?",
+      "question": "Which sentence is grammatically correct?",
       "options": [
-        "Student",
-        "Advice",
-        "Chair",
-        "Candidate"
+        "The furnitures in this classroom are brand new.",
+        "The furniture in this classroom is brand new.",
+        "The furniture in this classroom are brand new.",
+        "A furniture in this classroom is brand new."
       ],
       "correctIndex": 1,
-      "explanation": "Advice is an uncountable noun in English and cannot be pluralized with an 's'."
+      "explanation": "\"Furniture\" est indenombrable : pas de \"-s\", pas de \"a\", et verbe au singulier (\"is\")."
     },
     {
-      "question": "Choose the correct verb form for this sentence: 'The latest news from Dakar .......... very surprising.'",
+      "question": "Complete: \"_____ students attended the optional workshop, so the teacher cancelled it.\"",
+      "options": [
+        "A few",
+        "Few",
+        "Little",
+        "A little"
+      ],
+      "correctIndex": 1,
+      "explanation": "\"Students\" est denombrable pluriel et le fait que l atelier soit annule montre un manque (sens negatif -> \"Few\")."
+    },
+    {
+      "question": "Complete: \"Don't worry, we still have _____ sugar left to make attaya.\"",
+      "options": [
+        "little",
+        "a little",
+        "few",
+        "a few"
+      ],
+      "correctIndex": 1,
+      "explanation": "\"Sugar\" est indenombrable et \"Don't worry\" indique une quantite suffisante (sens positif -> \"a little\")."
+    },
+    {
+      "question": "Complete: \"The two boxers shook hands with _____ before the match.\"",
+      "options": [
+        "themselves",
+        "each other",
+        "himself",
+        "them"
+      ],
+      "correctIndex": 1,
+      "explanation": "Action reciproque entre deux personnes -> \"each other\"."
+    },
+    {
+      "question": "Complete: \"The police _____ looking for the stolen motorbike.\"",
+      "options": [
+        "is",
+        "was",
+        "are",
+        "has been"
+      ],
+      "correctIndex": 2,
+      "explanation": "\"Police\" est toujours suivi d un verbe au pluriel (\"are\")."
+    },
+    {
+      "question": "Choose the correct plural of \"criterion\" and \"phenomenon\":",
+      "options": [
+        "criterions / phenomenons",
+        "criteria / phenomena",
+        "criterias / phenomenas",
+        "criterion / phenomenon"
+      ],
+      "correctIndex": 1,
+      "explanation": "Pluriels irreguliers d origine grecque : \"criterion -> criteria\", \"phenomenon -> phenomena\"."
+    },
+    {
+      "question": "Choose the correct compound noun phrase:",
+      "options": [
+        "a five-days conference",
+        "a five-day conference",
+        "a five-days' conference",
+        "five-day conferences of a"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le nom modifieur devant \"conference\" reste au singulier avec trait d union : \"a five-day conference\"."
+    },
+    {
+      "question": "Complete: \"_____ of my two brothers lives in Dakar; they both live in Thies.\"",
+      "options": [
+        "Both",
+        "Either",
+        "Neither",
+        "None"
+      ],
+      "correctIndex": 2,
+      "explanation": "Aucun des deux freres (exactement deux personnes) + verbe singulier \"lives\" -> \"Neither\"."
+    },
+    {
+      "question": "Complete: \"She didn't make _____ mistakes in her grammar test.\"",
+      "options": [
+        "no",
+        "some",
+        "any",
+        "much"
+      ],
+      "correctIndex": 2,
+      "explanation": "Phrase negative + nom denombrable pluriel -> \"any\" (jamais \"no\" avec \"didn't\")."
+    },
+    {
+      "question": "Complete: \"The school principal _____ congratulated the top candidates.\"",
+      "options": [
+        "him",
+        "himself",
+        "each other",
+        "own"
+      ],
+      "correctIndex": 1,
+      "explanation": "Pronom reflechi a valeur emphatique (\"le proviseur lui-meme\") -> \"himself\"."
+    },
+    {
+      "question": "Complete: \"Physics _____ one of the core subjects in Terminale S.\"",
       "options": [
         "are",
         "were",
@@ -179,86 +353,97 @@
         "have been"
       ],
       "correctIndex": 2,
-      "explanation": "'News' is singular, hence it requires the singular verb 'is'."
+      "explanation": "Les noms de disciplines en \"-ics\" (physics, mathematics, economics) prennent un verbe au singulier."
     },
     {
-      "question": "Which pronoun correctly completes: 'The two brothers looked at .......... in astonishment.'",
+      "question": "Choose the correct double genitive:",
       "options": [
-        "themself",
-        "himself",
-        "each other",
-        "herself"
+        "a colleague of me",
+        "a colleague of my",
+        "a colleague of mine",
+        "a colleague of myself"
       ],
       "correctIndex": 2,
-      "explanation": "When two entities perform a mutual action upon one another, the reciprocal pronoun 'each other' is required."
-    },
-    {
-      "question": "Select the appropriate quantifier for an uncountable noun in a negative sentence:",
-      "options": [
-        "Many",
-        "Much",
-        "A few",
-        "Several"
-      ],
-      "correctIndex": 1,
-      "explanation": "'Much' is used with uncountable nouns in negative and interrogative sentences."
-    },
-    {
-      "question": "What is the correct partitive expression for a single item of information?",
-      "options": [
-        "A piece of information",
-        "An information",
-        "A news of information",
-        "An information item"
-      ],
-      "correctIndex": 0,
-      "explanation": "To singularize or quantify an uncountable noun like information, we use the partitive 'a piece of'."
-    },
-    {
-      "question": "Identify the sentence with correct grammar:",
-      "options": [
-        "She gave me many good advices.",
-        "She gave me a lot of good advice.",
-        "She gave me much advices.",
-        "She gave me an advice."
-      ],
-      "correctIndex": 1,
-      "explanation": "'A lot of good advice' is correct because advice is uncountable and takes no plural 's'."
+      "explanation": "Le double genitif associe \"of\" a un pronom possessif : \"a colleague of mine\"."
     }
   ],
   "fiche_memo": [
-    "Les noms advice, information, equipment, luggage et news sont incontables et toujours singuliers.",
-    "On utilise un partitif comme 'a piece of' pour compter les noms incontables.",
-    "Les pronoms reflechis se terminent par -self ou -selves (ex: myself, themselves).",
-    "Les pronoms reciproques 'each other' et 'one another' expriment une action mutuelle.",
-    "Much s'emploie avec les incontables (negatif/interrogatif), Many avec les comptables pluriels.",
-    "A little s'associe aux incontables, A few s'associe aux comptables pluriels pour exprimer une petite quantite positive."
+    "Indenombrables pieges (PAS de -s, PAS de a/an, VERBE SINGULIER) : advice, information, news, luggage, equipment, furniture, homework, research, progress, knowledge.",
+    "Partitifs utiles : a piece of advice/information/news/furniture, an item of luggage, a great deal of research.",
+    "Toujours PLURIELS : people, police, cattle, scissors, trousers. Toujours SINGULIERS : news, physics, mathematics, economics, everybody/nobody/everything.",
+    "Nom compose avec chiffre : le modifieur reste au SINGULIER (\"a two-hour exam\", \"a five-star hotel\").",
+    "Genitif : singulier -> 's (the boy's bag) ; pluriel en -s -> s' (the boys' bags) ; pluriel irregulier -> 's (women's rights).",
+    "Reflechi (themselves = sur soi-meme) vs Reciproque (each other / one another = mutuellement). Pas de reflechi apres feel, concentrate, remember, get dressed.",
+    "FEW / LITTLE = presque pas (negatif) ; A FEW / A LITTLE = quelques / un peu (positif).",
+    "Pour 2 elements : both (les 2), either (l un ou l autre), neither (aucun des 2). Jamais de double negation en anglais !"
   ],
   "lexique": [
     {
       "terme": "Uncountable noun",
-      "definition": "Nom qui ne peut pas etre compte directement et ne possede pas de forme plurielle reguliere."
+      "definition": "Nom designant une matiere, une masse ou un concept abstrait, invariable et suivi d un verbe au singulier."
     },
     {
-      "terme": "Partitive",
-      "definition": "Expression utilisee pour quantifier un nom incontable (ex: a piece of)."
+      "terme": "Partitive expression",
+      "definition": "Expression permettant de quantifier un indenombrable (ex. : \"a piece of advice\", \"a bottle of water\")."
+    },
+    {
+      "terme": "Collective noun",
+      "definition": "Nom designant un groupe d individus (team, government, staff, family)."
+    },
+    {
+      "terme": "Possessive case (genitive)",
+      "definition": "Marque de possession en \"'s\" ou \"'\" utilisee surtout avec les personnes, pays et durees."
     },
     {
       "terme": "Reflexive pronoun",
-      "definition": "Pronom renvoyant au sujet de la phrase lorsque le sujet et l'objet coincident."
+      "definition": "Pronom en -self / -selves renvoyant au sujet lui-meme ou servant a l emphase."
     },
     {
       "terme": "Reciprocal pronoun",
-      "definition": "Pronom indiquant un echange mutuel entre deux ou plusieurs sujets."
+      "definition": "Pronom exprimant une action mutuelle entre deux ou plusieurs personnes (each other, one another)."
     },
     {
       "terme": "Quantifier",
-      "definition": "Mot place avant un nom pour preciser sa quantite sans donner de nombre exact."
+      "definition": "Determinant indiquant une quantite (much, many, few, little, some, any, several, all, both)."
+    },
+    {
+      "terme": "Double negation",
+      "definition": "Faute consistant a employer deux mots negatifs dans une meme proposition (ex. : *didn't see nobody)."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Indenombrables",
+      "front": "Corrigez : \"He gave me many good advices and interesting informations.\"",
+      "back": "\"He gave me a lot of good advice and interesting information\" (ou \"several pieces of good advice...\")."
+    },
+    {
+      "tag": "Nuance BAC",
+      "front": "Quelle difference entre \"Few students passed\" et \"A few students passed\" ?",
+      "back": "\"Few students passed\" = tres peu ont reussi (constat negatif/decevant). \"A few students passed\" = quelques-uns ont reussi (constat positif)."
+    },
+    {
+      "tag": "Pronoms",
+      "front": "Traduisez : \"Ils s entraident pour reussir au Baccalaureat.\"",
+      "back": "\"They help each other (ou one another) to succeed in the Baccalaureat.\" (Jamais \"themselves\")."
+    },
+    {
+      "tag": "Accords",
+      "front": "Singulier ou pluriel ? \"The news ___ good.\" / \"The police ___ here.\" / \"Everyone ___ ready.\"",
+      "back": "The news IS good (sing.) / The police ARE here (plur.) / Everyone IS ready (sing.)."
+    },
+    {
+      "tag": "Noms composes",
+      "front": "Traduisez : \"une epreuve d anglais de trois heures\".",
+      "back": "\"a three-hour English exam\" (trait d union et \"hour\" au singulier)."
+    },
+    {
+      "tag": "Negation",
+      "front": "Donnez les deux facons correctes de dire \"Je n ai vu personne\".",
+      "back": "1) \"I did not see anybody / anyone.\" 2) \"I saw nobody / no one.\" (Jamais \"I did not see nobody\")."
     }
   ],
   "metadata_future": {
     "wolof_pret": false
-  },
-  "partie": "Programme officiel",
-  "resume_court": "Etude approfondie des noms incontables pieux (advice, information, equipment, luggage, news), des pronoms reflechis et reciproques, ainsi que de la selection rigoureuse des quantificateurs."
+  }
 }

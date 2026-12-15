@@ -6,233 +6,455 @@
   "numero_chapitre": 19,
   "titre_chapitre": "Theme: Events and Social Changes",
   "duree_heures": 4,
+  "partie": "Part II — Themes, Reading & Essay Writing",
+  "resume_court": "Etude approfondie des mutations sociales contemporaines (urbanisation, exode rural, evolution des roles familiaux, autonomisation des femmes, engagement citoyen des jeunes) au Senegal et dans le monde. Ce chapitre associe vocabulaire sociologique en anglais, maitrise des liens de cause a effet et entrainement complet aux epreuves de Reading Comprehension et d'Essay Writing du BAC L.",
   "objectifs_pedagogiques": [
-    "Analyze major social transformations such as urbanization and women empowerment",
-    "Use cause-and-effect language to describe historical and social changes",
-    "Discuss civic participation and peaceful social progress in contemporary societies"
+    "Analyser en anglais les moteurs des transformations sociales contemporaines : urbanisation rapide, evolution des valeurs familiales, autonomisation des femmes (women's empowerment) et mobilisation citoyenne.",
+    "Maitriser le lexique et les collocations academiques lies aux evenements historiques, aux conflits generationnels (generation gap) et aux mouvements citoyens (grassroots movements).",
+    "Utiliser avec precision les structures de cause, de consequence et de contraste (due to, owing to, lead to, trigger, stem from, whereas, despite) dans un paragraphe argumente.",
+    "Reussir une comprehension de texte (Reading Comprehension) type BAC Senegal sur un fait de societe (justification True/False, referencing, vocabulaire en contexte).",
+    "Rediger un essai argumentatif (For & Against ou Opinion Essay) de 200 a 250 mots en anglais, structure et illustre d'exemples senegalais pertinents."
   ],
   "prerequis": [
-    "Mastery of past tenses and narrative structures",
-    "Basic knowledge of essay writing techniques in English",
-    "Understanding of general vocabulary related to society and community life"
+    "Maitrise des temps du passe (Past Simple, Present Perfect, Past Continuous) pour reciter et analyser des evenements.",
+    "Connaissance des connecteurs logiques de base (because, so, however, therefore) et de la structure d'un paragraphe en anglais.",
+    "Vocabulaire general de la vie en societe, de la famille et du monde du travail."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Complete the sentence with the correct connector: 'Rapid urban growth in Dakar is largely _____ rural exodus and the search for formal employment.'",
+      "options": [
+        "because",
+        "due to",
+        "therefore",
+        "consequently"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Due to' est suivi d'un groupe nominal ('rural exodus and the search...'), alors que 'because' introduit une proposition complete (sujet + verbe) et 'therefore/consequently' introduisent une consequence."
+    },
+    {
+      "question": "What does the English expression 'grassroots movement' refer to?",
+      "options": [
+        "A government policy imposed from the top down",
+        "An agricultural reform led by international banks",
+        "A collective initiative launched by ordinary citizens at the local community level",
+        "A traditional ceremony reserved for village elders"
+      ],
+      "correctIndex": 2,
+      "explanation": "Un 'grassroots movement' (mouvement citoyen de base) nait de l'initiative d'habitants ordinaires, de jeunes ou d'associations de quartier, et non des autorites centrales."
+    },
+    {
+      "question": "Which verb correctly collocates with 'social change' to mean 'provoquer / declencher'?",
+      "options": [
+        "to trigger social change",
+        "to do social change",
+        "to say social change",
+        "to attend social change"
+      ],
+      "correctIndex": 0,
+      "explanation": "En anglais academique, on utilise les collocations 'to trigger / spark / bring about / foster social change' (declencher / susciter / favoriser le changement social)."
+    }
   ],
   "sections": [
     {
-      "titre": "1. Drivers of Social Change in Contemporary Africa",
+      "titre": "1. Les moteurs des mutations sociales en Afrique et au Senegal",
       "explication_complete": [
-        "Social change refers to any significant alteration over time in behavior patterns, cultural values, and norms. In contemporary Africa, this phenomenon is driven by a complex interplay of internal and external forces. As traditional structures evolve, societies must constantly negotiate the balance between heritage and modernity.",
-        "Urbanization stands out as one of the most powerful catalysts. The massive rural exodus toward metropolitan areas like Dakar, Abidjan, or Lagos reshapes family dynamics, economic opportunities, and spatial organization. Concurrently, technological advancement and the proliferation of mobile internet have accelerated the dissemination of global ideas among the youth.",
-        "Furthermore, globalization and educational expansion have profoundly altered gender roles. Women are increasingly entering the formal labor force, challenging patriarchal traditions, and demanding political representation. These shifts do not occur in a vacuum; they provoke institutional friction and give rise to vibrant social movements."
+        "En sociologie comme dans les sujets du Baccalaureat serie L, l'expression 'social change' designe toute transformation durable des comportements collectifs, des normes culturelles, des structures familiales et des rapports de pouvoir au sein d'une societe. Au Senegal, ces mutations ne resultent pas d'un facteur unique mais d'une convergence entre urbanisation acceleree ('rapid urbanization'), croissance demographique ('demographic boom'), scolarisation massive et ouverture numerique. Le deplacement massif des populations rurales vers la presqu'ile du Cap-Vert (Dakar, Pikine, Guediawaye, Rufisque) ou vers les grands axes comme Thies et Touba illustre parfaitement l'exode rural ('rural exodus') : les jeunes quittent l'agriculture saisonniere dans le bassin arachidier ou le Fouta en quete d'opportunites economiques, de services de sante et de mobilite sociale ('upward social mobility').",
+        "Cette transition urbaine transforme profondement la cellule familiale. Alors que le modele traditionnel reposait sur la famille elargie ('extended family') reunie dans la grande concession ('compound') autour de l'autorite des aines ('elders'), la vie dans les metropoles favorise l'emergence de la famille nucleaire ('nuclear family') et de nouvelles formes d'individualisme. Parallèlement, la solidarite communautaire — pilier de la 'teranga' et de l'entraide familiale — ne disparait pas mais se reinvente : les transferts d'argent de la diaspora ('remittances'), les tontines feminines ('rotating savings associations') et les cagnottes solidaires via mobile money (Wave, Orange Money) maintiennent un filet de securite sociale ('social safety net') indispensable.",
+        "L'autonomisation des femmes ('women's empowerment') constitue un autre levier majeur de transformation sociale. Grace a l'acces croissant a l'education secondaire et universitaire, a la loi sur la parite ('gender parity law') adoptee au Senegal en 2010 et a l'essor de l'entrepreneuriat feminin (transformation de produits locaux, commerce digital, professions liberales), les femmes remettent progressivement en question les normes patriarcales ('patriarchal norms') et revendiquent une participation egale dans la prise de decision ('decision-making processes'). Dans les essais du BAC, il est essentiel de montrer que ce changement ne se fait pas sans tensions : il genere des debats sur la conciliation entre carriere et vie familiale, ainsi que sur le partage equitable des responsabilites domestiques.",
+        "Enfin, le fosse generationnel ('generation gap') s'accentue sous l'effet des reseaux sociaux et de la mondialisation culturelle. Les jeunes Senegalais, hyperconnectes et exposes aux standards internationaux, developpent des aspirations differentes de celles de leurs parents en matiere de mariage, de choix de metier ou d'expression politique. Pour traiter ce theme avec nuance en anglais, l'eleve doit eviter les cliches binaires ('tradition = retard' vs 'modernite = progres') et employer un vocabulaire precis : 'cultural shift' (bascule culturelle), 'social cohesion' (cohesion sociale), 'evolving norms' (normes en mutation), 'double-edged phenomenon' (phenomene a double tranchant)."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "Grammar Focus: Expressing Cause and Effect",
-          "contenu": "To articulate how social events trigger changes, use connectors such as 'consequently', 'as a result', 'due to', 'owing to', and 'lead to'. Follow 'due to' and 'owing to' with a noun phrase, whereas 'consequently' requires a complete clause.",
-          "conclusion": "Mastering these structures ensures precise academic argumentation in essay papers."
+          "titre": "Collocations essentielles : decrire une mutation sociale",
+          "contenu": "En anglais, les correcteurs du BAC valorisent les collocations idiomatiques plutot que la traduction mot a mot du francais : 'to undergo a major transformation' (subir une transformation majeure), 'to bridge the generation gap' (combler le fosse generationnel), 'to challenge traditional gender roles' (remettre en question les roles de genre traditionnels), 'to stem from poverty' (provenir de la pauvrete), 'to pave the way for equality' (ouvrir la voie a l'egalite), 'to reshape family dynamics' (reconfigurer la dynamique familiale).",
+          "conclusion": "Apprenez toujours le verbe avec son nom complement (verb + noun) pour eviter les calques du francais comme 'make a change'."
         },
         {
-          "type": "METHODE",
-          "titre": "Methodology: Analyzing a Social Document",
-          "contenu": "Step 1: Identify the nature of the document (press article, statistical report, literary excerpt). Step 2: Extract the main thesis regarding social transformation. Step 3: Categorize the drivers of change into economic, cultural, or technological factors.",
-          "conclusion": "Always link the author's arguments to broader sociological contexts."
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Transformer une idee simple en phrase de niveau BAC L",
+          "contenu": "Phrase faible : 'Many people go to Dakar because there are no jobs in villages, so Dakar is very crowded.'\nPhrase enrichie (niveau BAC) : 'Owing to the lack of economic prospects in rural areas, thousands of young people migrate to Dakar each year; consequently, the capital faces severe urban overcrowding and growing pressure on public infrastructure.'",
+          "conclusion": "L'usage de 'owing to', 'economic prospects', 'consequently' et 'urban overcrowding' eleve immediatement la qualite lexicale et grammaticale."
         }
       ],
-      "formules": [
-        "X leads to / results in Y",
-        "Y is caused by / stems from X",
-        "Owing to X, Y has emerged"
-      ]
+      "formules": []
     },
     {
-      "titre": "2. Urbanization and the Generation Gap",
+      "titre": "2. Evenements marquants, engagement citoyen et progres pacifique",
       "explication_complete": [
-        "The rapid expansion of urban centers has redefined communal solidarity. In traditional rural settings, extended families acted as the primary safety net and moral compass. In contrast, urban life fosters individualism and nuclear family models.",
-        "This spatial and lifestyle transition has widened the generational divide. Younger generations, exposed to international media and secular education, often adopt liberal values regarding marriage, career choices, and personal autonomy. Meanwhile, elders frequently perceive this evolution as a loss of cultural identity and respect for authority.",
-        "Bridging this gap requires active dialogue and institutional frameworks that honor ancestral wisdom while empowering youth to tackle contemporary economic challenges."
+        "L'histoire contemporaine montre que les changements sociaux durables sont souvent declenches ou acceleres par des evenements collectifs majeurs ('turning points' ou 'watershed moments') : crises sanitaires, reformes constitutionnelles, mobilisations ecologiques ou mouvements citoyens de jeunesse. En Afrique de l'Ouest et au Senegal, la participation civique ('civic participation') des jeunes a pris une ampleur considerable. Des initiatives citoyennes locales ('grassroots initiatives') — journees de nettoiement des quartiers ('Set-Setal' revisite), campagnes de reboisement, collectifs de veille democratique ou associations d'aide scolaire — demontrent que la jeunesse ne se contente plus d'etre spectatrice mais agit comme veritable 'agent of change' (acteur du changement).",
+        "L'engagement pacifique ('peaceful activism' / 'non-violent advocacy') repose sur des outils varies : petitions, debats communautaires, volontariat ('volunteering'), plaidoyer mediatique et campagnes numeriques ('digital activism'). Lorsqu'un mouvement social reste inclusif et non violent, il renforce la culture democratique ('democratic culture') et oblige les institutions a rendre des comptes ('accountability'). Toutefois, la mobilisation en ligne comporte aussi des limites : le 'slacktivism' (militantisme de canape qui se limite a un clic ou un partage) ne remplace jamais l'action concrete sur le terrain ('on-the-ground action').",
+        "Les evenements economiques et climatiques jouent egalement un role de catalyseur social. L'erosion cotiere a Saint-Louis ou a Bargny, la rarefaction des ressources halieutiques et l'inflation alimentaire poussent des communautes entieres a repenser leurs modes de vie ('livelihoods') et a s'organiser en cooperatives. Dans un devoir d'anglais, savoir relier un evenement concret ('a triggering event') a ses repercussions sociales a moyen et long terme ('ripple effects' / 'long-term repercussions') permet de construire une demonstration solide et ancree dans le reel."
       ],
       "encadres": [
         {
-          "type": "EXEMPLE_RESOLU",
-          "titre": "Case Study: The Rural Exodus in Senegal",
-          "contenu": "Statement: 'Thousands of young people leave rural agricultural zones for Dakar every year.' Cause: 'Decline in crop yields due to climate change.' Effect: 'Informal economy expansion and housing shortages in suburban areas like Pikine.'",
-          "conclusion": "Demonstrates the direct chain reaction from environmental shifts to urban sociological mutations."
+          "type": "METHODE",
+          "titre": "Analyser un evenement social selon 3 dimensions (E-S-C)",
+          "contenu": "Face a un texte ou un sujet d'essai sur un changement social, classez vos idees selon la grille E-S-C :\n1. Economic (causes financieres, emploi, chomage des jeunes, cout de la vie).\n2. Social (famille, education, sante, inegalites de genre, solidarite).\n3. Cultural & Civic (valeurs, traditions, democratie, citoyennete active).\nCette grille garantit un plan equilibre sans repetition d'arguments.",
+          "conclusion": "Trois dimensions bien distinctes donnent automatiquement trois paragraphes structures ou deux axes riches en exemples."
         },
         {
           "type": "ATTENTION",
-          "titre": "Common Pitfall",
-          "contenu": "Do not confuse 'urbanization' (the demographic shift of populations into towns and cities) with 'urbanism' (the study or design of urban areas).",
-          "conclusion": "Using the wrong term penalizes your lexical accuracy score."
+          "titre": "Faux amis frequents dans le champ lexical de la societe",
+          "contenu": "Ne confondez pas :\n- 'eventually' (= finalement, a terme) et 'eventuellement' (qui se dit 'possibly / perhaps').\n- 'actually' (= en fait, reellement) et 'actuellement' (qui se dit 'currently / nowadays').\n- 'politics' (la vie politique, singulier : 'Politics is...') et 'policy' (une politique publique, ex. 'an educational policy').\n- 'manifestation' (en anglais : 'a demonstration / a protest / a rally', jamais 'a manifestation' pour une marche de rue).",
+          "conclusion": "Ces quatre faux amis reviennent tres souvent dans les copies du BAC et coutent des points de langue faciles a eviter."
         }
       ],
-      "formules": [
-        "Rural exodus -> Urban crowding -> Strain on public services"
-      ]
+      "formules": []
     },
     {
-      "titre": "3. Women's Empowerment and Civic Participation",
+      "titre": "3. Outils grammaticaux : exprimer la cause, la consequence et le contraste",
       "explication_complete": [
-        "Women's empowerment remains a cornerstone of sustainable social progress. Across West Africa, grassroots women's associations have historically played pivotal roles in microfinance, health education, and agricultural cooperatives.",
-        "In recent decades, legislative reforms, such as parity laws in political assemblies, have enhanced female representation. However, legal frameworks alone are insufficient; deep-seated cultural prejudices must be dismantled through continuous civic education and advocacy.",
-        "Civic participation is not limited to voting. It encompasses peaceful protests, community volunteering, and digital activism aimed at holding public and private institutions accountable."
+        "Pour decrire comment un evenement provoque une transformation sociale, la maitrise des structures de cause et de consequence ('cause-and-effect language') est indispensable. En anglais, la regle d'or consiste a distinguer les mots-outils suivis d'une proposition complete (Sujet + Verbe) de ceux suivis d'un groupe nominal (Nom ou Verbe en -ING). Ainsi, 'because', 'since' et 'as' introduisent une proposition ('Since rural incomes have declined, many youths move to cities'), tandis que 'because of', 'due to', 'owing to' et 'as a result of' exigent un groupe nominal ('Owing to the decline in rural incomes, many youths move to cities').",
+        "Du cote de la consequence, les adverbes de liaison ('therefore', 'consequently', 'as a result', 'thus', 'hence') relient deux propositions independantes et sont generalement precedes d'un point ou d'un point-virgule et suivis d'une virgule ('Women have gained better access to higher education; consequently, they occupy more leadership positions'). On peut aussi recourir a des verbes causatifs tres idiomatiques : 'lead to + nom/-ing' (mener a), 'result in + nom/-ing' (aboutir a), 'bring about + nom' (provoquer), 'give rise to + nom' (donner naissance a) et, dans le sens inverse (effet -> cause), 'result from' ou 'stem from' (decouler de).",
+        "L'argumentation sociale exige egalement de nuancer ses propos grace aux connecteurs de concession et de contraste ('contrast & concession'). 'Although', 'even though' et 'whereas' introduisent une proposition ('Although urbanization creates jobs, it also strains housing'), alors que 'despite' et 'in spite of' sont suivis d'un nom ou d'un gerondif ('Despite creating jobs, urbanization strains housing'). Notez la faute classique a bannir : on n'ecrit JAMAIS 'despite of' ; c'est soit 'despite + nom', soit 'in spite of + nom'.",
+        "Enfin, le Present Perfect ('has transformed', 'have reshaped') est le temps privilegie pour relier un changement amorce dans le passe a ses effets visibles aujourd'hui ('Mobile banking has radically transformed financial inclusion in Senegal'). On le combine avec le Past Simple lorsqu'on mentionne une date precise ('In 2010, Senegal passed the gender parity law')."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "Vocabulary Enrichment: Social Justice",
-          "contenu": "Key terms include: 'grassroots movement' (mouvement de base), 'empowerment' (autonomisation), 'advocacy' (plaidoyer), 'gender parity' (parité hommes-femmes), and 'marginalization' (marginalisation).",
-          "conclusion": "Incorporate these terms actively in your composition tasks."
+          "titre": "Tableau synthetique : Proposition vs Groupe nominal",
+          "contenu": "CAUSE :\n- + Proposition (S + V) : because, since, as\n- + Nom / V-ing : because of, due to, owing to, thanks to, as a result of\nCONSEQUENCE :\n- Adverbes (apres ; ou .) : therefore, consequently, as a result, thus\n- Verbes : lead to, trigger, result in, bring about, foster\nCONCESSION / CONTRASTE :\n- + Proposition (S + V) : although, even though, while, whereas\n- + Nom / V-ing : despite, in spite of",
+          "conclusion": "Avant d'ecrire un connecteur, verifiez toujours ce qui le suit : un verbe conjugue ou un groupe nominal."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Reecriture grammaticale (Sentence Transformation — style BAC)",
+          "contenu": "Phrase initiale : 'Although traditional values are strong, young people embrace modern lifestyles.'\nReecriture avec 'Despite' :\n-> 'Despite the strength of traditional values, young people embrace modern lifestyles.'\n-> ou 'Despite the fact that traditional values are strong, young people embrace modern lifestyles.'",
+          "conclusion": "La tournure 'Despite the fact that + S + V' est une bouee de sauvetage grammaticalement correcte si vous ne trouvez pas le nom correspondant a l'adjectif."
         }
       ],
-      "formules": [
-        "Empowerment = Education + Economic Independence + Political Voice"
-      ]
+      "formules": []
+    },
+    {
+      "titre": "4. Methodologie BAC L : reussir le Reading Comprehension et le For & Against Essay",
+      "explication_complete": [
+        "A l'epreuve d'Anglais LV1 du Baccalaureat senegalais (serie L), les textes portant sur les changements sociaux evaluent votre capacite a degager les idees implicites et explicites sans recopier mecaniquement des phrases entieres. Dans les questions 'True or False: justify by quoting from the text', la regle est stricte : la reponse ('True' ou 'False') ne rapporte aucun point si la citation justificative est absente, inexacte ou trop longue. Il faut citer uniquement le passage pertinent entre guillemets en indiquant le numero de paragraphe ou de ligne.",
+        "Pour les questions de 'Referencing' ('What do the underlined words refer to in the text?'), remontez systematiquement dans la phrase precedente pour identifier l'antecedent exact d'un pronom ('they', 'their', 'which', 'this phenomenon', 'the former', 'the latter'). Verifiez l'accord en nombre (singulier/pluriel) et le sens logique en remplacant mentalement le pronom par votre reponse. Pour le vocabulaire en contexte ('Find in the text synonyms/antonyms for...'), respectez impérativement la categorie grammaticale : un nom appelle un nom, un adjectif appelle un adjectif, un verbe au passe appelle un verbe au passe.",
+        "Dans la partie Essay Writing (200 a 250 mots recommandes), le sujet sur les mutations sociales prend souvent la forme d'un 'For and Against Essay' (ex. : 'Does rapid urbanization bring more benefits than drawbacks to African youth?') ou d'un 'Opinion Essay'. Une copie excellente adopte une structure limpide en 4 paragraphes : (1) Introduction : phrase d'accroche generale ('hook'), definition/contextualisation du probleme et annonce claire du plan ('thesis statement') ; (2) Paragraphe 1 (arguments Pour / avantages) ; (3) Paragraphe 2 (arguments Contre / limites ou defis) ; (4) Conclusion : synthese nuancee, prise de position personnelle equilibree et ouverture constructive.",
+        "A l'interieur de chaque paragraphe de developpement, appliquez la methode PEEL : Point (phrase d'idee directrice / 'topic sentence'), Explanation (developpement logique avec connecteur de cause/effet), Example (illustration concrete, par exemple Dakar, la loi sur la parite, les initiatives de jeunes), Link (phrase de bilan ou transition). Relisez systematiquement trois points en fin d'epreuve : le '-s' a la 3e personne du singulier au Present Simple, l'absence de 'the' devant les noms abstraits generaux ('Society is changing', pas 'The society'), et l'orthographe des connecteurs."
+      ],
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "Plan type d'un Essay Writing (200-250 mots)",
+          "contenu": "- Introduction (~40 mots) : Hook + problematique + annonce ('While some argue that..., others contend that...').\n- Body Paragraph 1 (~75 mots) : 'On the one hand...' + 2 arguments relies par 'Furthermore / Moreover' + 1 exemple concret.\n- Body Paragraph 2 (~75 mots) : 'On the other hand / However...' + 2 limites ou contre-arguments + 1 exemple concret.\n- Conclusion (~40 mots) : 'To sum up / In conclusion...' + position personnelle nuancee ('In my view, the key lies in...').",
+          "conclusion": "Un essai equilibre de 220 mots bien structure et grammaticalement propre obtient une note bien superieure a un texte confus de 400 mots."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Pieges de redaction a eviter absolument",
+          "contenu": "1. Evitez les contractions familieres ('don't', 'can't', 'it's') dans un essai academique : preferez 'do not', 'cannot', 'it is'.\n2. Ne commencez pas votre introduction par 'Nowadays, in our modern world...' trop cliche ; entrez directement dans le sujet ('Over the past two decades, rapid urbanization has reshaped...').\n3. N'utilisez pas 'people' avec un verbe au singulier : 'People are' (toujours pluriel).",
+          "conclusion": "La tenue du registre formel (formal register) est un critere majeur du bareme BAC L."
+        }
+      ],
+      "formules": []
     }
   ],
   "exercices": [
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Vocabulary Matching on Social Change",
-      "enonce": "Match each term with its correct definition: 1. Urbanization, 2. Empowerment, 3. Generation gap, 4. Grassroots movement.",
+      "titre": "Lexique des mutations sociales : appariement en contexte",
+      "enonce": "Complete each sentence with the most appropriate term from the box below: [urban overcrowding - generation gap - grassroots initiative - upward mobility - rural exodus - women's empowerment].\n1. Better access to university scholarships has fostered _____ for students from low-income families.\n2. Every Saturday, youth associations in Rufisque organize beach clean-ups as part of a _____.\n3. The _____ between parents and teenagers often intensifies when they disagree on career choices and social media use.\n4. Prolonged droughts in rural zones accelerate the _____ toward Dakar and Thies.\n5. Microfinance cooperatives and parity laws are essential pillars of _____ in Senegal.\n6. Rapid migration to the capital has resulted in _____ and severe traffic congestion.",
       "corrige_etapes": [
-        "1 matches with the process by which large numbers of people permanently concentrate in relatively small areas, forming cities.",
-        "2 matches with the authority or power given to someone to do something, especially regarding social and economic independence.",
-        "3 matches with the difference in attitudes or behavior between a younger generation and their parents.",
-        "4 matches with a community-driven campaign originating from ordinary citizens."
+        "1. upward mobility (mobilite sociale ascendante) : les bourses universitaires permettent aux jeunes issus de milieux modestes d'acceder a de meilleurs emplois.",
+        "2. grassroots initiative (initiative citoyenne de base) : le nettoiement de plages par des associations de quartier illustre une action venue de la base.",
+        "3. generation gap (fosse generationnel) : l'ecart de valeurs entre parents et adolescents a propos des etudes et des reseaux sociaux.",
+        "4. rural exodus (exode rural) : les secheresses prolongées poussent les habitants des campagnes vers les villes.",
+        "5. women's empowerment (autonomisation des femmes) : le microcredit et la parite renforcent l'independance economique et politique des femmes.",
+        "6. urban overcrowding (surpopulation urbaine) : la migration rapide vers la capitale entraine la saturation des logements et des transports."
       ],
       "necessite_schema": false
     },
     {
       "numero": 2,
-      "type": "Approfondissement",
-      "titre": "Cause-and-Effect Sentence Transformation",
-      "enonce": "Rewrite the following sentences using the requested connector in brackets: (a) Rural youth migrated to the city because agricultural income dropped. [due to] (b) Digital technologies spread rapidly; consequently, traditional communication methods declined. [result in]",
+      "type": "Application",
+      "titre": "Grammaire : cause, consequence et concession",
+      "enonce": "Rewrite each sentence using the prompt given in brackets without changing its meaning.\n1. Many young graduates leave the countryside because there are few local industries. (Owing to)\n2. Although social media connects citizens, it sometimes spreads divisive rumors. (Despite)\n3. Better education for girls has led to lower infant mortality rates. (As a result of)\n4. Urban living costs are rising sharply; therefore, extended families struggle to live together. (Since)\n5. Even though traditional solidarity is challenged by individualism, mutual aid networks remain active. (In spite of)",
       "corrige_etapes": [
-        "(a) Due to a drop in agricultural income, rural youth migrated to the city.",
-        "(b) The rapid spread of digital technologies resulted in the decline of traditional communication methods."
+        "1. Owing to the lack of local industries (ou: Owing to the scarcity of local industries), many young graduates leave the countryside. (Apres 'owing to', on transforme la proposition en groupe nominal.)",
+        "2. Despite connecting citizens, social media sometimes spreads divisive rumors. (Ou : Despite the fact that social media connects citizens, it sometimes spreads divisive rumors. Jamais 'despite of'.)",
+        "3. As a result of better education for girls, infant mortality rates have decreased / dropped. (Passage de la structure verbale 'lead to' au groupe nominal introduit par 'as a result of'.)",
+        "4. Since urban living costs are rising sharply, extended families struggle to live together. ('Since' introduit la cause en debut de phrase et remplace 'therefore' qui marquait la consequence.)",
+        "5. In spite of traditional solidarity being challenged by individualism (ou : In spite of the challenges posed by individualism to traditional solidarity), mutual aid networks remain active."
       ],
       "necessite_schema": false
     },
     {
       "numero": 3,
-      "type": "Sujet_Examen",
-      "titre": "Essay Writing on Urbanization",
-      "enonce": "Write a well-structured essay (approx. 250-300 words) discussing whether urbanization in West Africa brings more opportunities or more challenges for the younger generation.",
+      "type": "Approfondissement",
+      "titre": "Formation des mots (Word Formation) et precision lexicale",
+      "enonce": "Complete the paragraph by putting the words in brackets into the correct grammatical form (noun, adjective, verb, or adverb).\nOver the last thirty years, Senegalese society has undergone profound (1. TRANSFORM) _____. The rapid (2. URBAN) _____ of coastal cities has created both economic opportunities and social tensions. While young people increasingly demand greater political (3. ACCOUNTABLE) _____ and equal rights, community leaders warn against the gradual (4. ERODE) _____ of traditional values such as respect for elders. Nevertheless, women's growing (5. PARTICIPATE) _____ in entrepreneurship proves that modernity can be (6. HARMONY) _____ combined with local solidarity to build an (7. INCLUDE) _____ future.",
       "corrige_etapes": [
-        "Introduction: Define urbanization in the context of West Africa and introduce the thesis statement balancing economic opportunities and social challenges.",
-        "Body Paragraph 1: Discuss economic opportunities (job markets, higher education access, technological hubs in cities like Dakar).",
-        "Body Paragraph 2: Analyze social challenges (housing crises, unemployment in the informal sector, weakening of traditional family support systems).",
-        "Conclusion: Summarize key points and offer a balanced perspective on sustainable urban planning."
+        "1. transformations (nom pluriel apres l'adjectif 'profound', ou 'transformation' au singulier si non denombrable ; 'transformations' est tres naturel ici).",
+        "2. urbanization (nom designant le processus d'urbanisation apres 'The rapid').",
+        "3. accountability (nom abstrait signifie 'redevabilite / obligation de rendre des comptes' apres l'adjectif 'political').",
+        "4. erosion (nom apres 'the gradual' : l'erosion progressive des valeurs traditionnelles).",
+        "5. participation (nom apres 'women's growing').",
+        "6. harmoniously (adverbe modifiant le participe passe 'combined' : combinee harmonieusement).",
+        "7. inclusive (adjectif qualifiant le nom 'future' : un avenir inclusif)."
       ],
       "necessite_schema": false
     },
     {
       "numero": 4,
-      "type": "Application",
-      "titre": "Reading Comprehension Analysis",
-      "enonce": "Read the following short excerpt: 'Women in rural cooperatives have transformed local economies by managing micro-credits.' Identify the main agent of change and the specific mechanism used.",
+      "type": "Approfondissement",
+      "titre": "Construire un paragraphe PEEL sur l'engagement des jeunes",
+      "enonce": "Write a well-structured argumentative paragraph (80-100 words) supporting the following topic sentence: 'Civic engagement among Senegalese youth is a powerful engine of peaceful social change.' You must follow the PEEL method (Point, Explanation, Example, Link) and use at least two cause-and-effect or contrast connectors.",
       "corrige_etapes": [
-        "Identify the agent of change: Women in rural cooperatives.",
-        "Identify the specific mechanism: Managing micro-credits to transform local economies."
+        "Etape 1 — Identifier les 4 elements PEEL : Point (phrase d'ouverture donnee), Explanation (pourquoi l'engagement des jeunes fait progresser la societe sans violence), Example (actions concretes au Senegal : associations de quartier, campagnes ecologiques ou soutien scolaire), Link (bilan reliant a la stabilite sociale).",
+        "Etape 2 — Modele de paragraphe redige (~92 mots) :\n'Civic engagement among Senegalese youth is a powerful engine of peaceful social change. Because young people represent the majority of the population, their active participation in local associations directly addresses urgent community needs without resorting to conflict. For instance, youth-led grassroots initiatives in Dakar, Thies, and Saint-Louis regularly organize neighborhood clean-ups, reforestation drives, and free tutoring for disadvantaged pupils. Consequently, these constructive actions not only improve living conditions but also strengthen democratic accountability. Although economic challenges persist, such civic commitment proves that youth energy can transform society sustainably.'",
+        "Etape 3 — Verification : connecteurs utilises ('Because', 'Consequently', 'Although'), registre formel respecte, longueur conforme (92 mots)."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "BAC L — Reading Comprehension : Women, Cities, and Changing Traditions in Senegal",
+      "enonce": "Read the text carefully and answer the questions below.\n\n[1] Over the past two decades, life in Senegalese cities has changed at a remarkable pace. Driven by the search for education, healthcare, and stable employment, thousands of families have settled in expanding urban hubs such as Dakar, Diamniadio, and Thies. While this demographic shift has stimulated trade and innovation, it has also reshaped household structures that remained almost unchanged for generations.\n[2] One of the most visible transformations concerns the role of women. In many urban households, mothers and daughters are no longer confined to unpaid domestic work. Equipped with university degrees, vocational training, or digital skills, they launch small businesses, manage agricultural processing cooperatives, and serve as doctors, engineers, and elected officials. Their financial independence has strengthened their voice in family decisions, particularly regarding children's schooling and healthcare.\n[3] Yet this evolution is not without friction. Older relatives sometimes express concern that busy urban schedules weaken the extended family and dilute the spirit of teranga. Young professionals, on the other hand, argue that they are not rejecting their heritage; they are adapting it to modern realities. Through mobile money transfers and weekend family gatherings, they continue to support relatives in rural villages despite living hundreds of kilometers away.\n[4] Sociologists observing West Africa emphasize that genuine social progress rarely means erasing the past. Instead, the most resilient communities are those that combine modern rights and economic inclusion with enduring values of solidarity and mutual respect.\n\nQUESTIONS:\nA. Are these statements True or False? Justify each answer by quoting from the text.\n1. Rural-to-urban migration in Senegal has only produced negative consequences.\n2. Women's economic autonomy influences how families invest in education and health.\n3. Young urban workers have completely abandoned their relatives in the countryside.\n\nB. Vocabulary in context: Find in the text words or expressions meaning:\n1. fast rhythm (paragraph 1)\n2. limited to (paragraph 2)\n3. tensions / disagreements (paragraph 3)\n4. lasting / permanent (paragraph 4)\n\nC. Referencing: What do the following words refer to in the text?\n1. 'it' (paragraph 1, 'it has also reshaped')\n2. 'Their' (paragraph 2, 'Their financial independence')\n3. 'those' (paragraph 4, 'those that combine')\n\nD. Open question: According to the text, how do young urban professionals reconcile modernity with traditional solidarity? (Answer in your own words, 2-3 sentences.)",
+      "corrige_etapes": [
+        "A. True or False with justification :\n1. FALSE — Justification : 'While this demographic shift has stimulated trade and innovation...' (par. 1). Le texte montre clairement des effets positifs (commerce et innovation), pas uniquement negatifs.\n2. TRUE — Justification : 'Their financial independence has strengthened their voice in family decisions, particularly regarding children's schooling and healthcare.' (par. 2).\n3. FALSE — Justification : 'Through mobile money transfers and weekend family gatherings, they continue to support relatives in rural villages despite living hundreds of kilometers away.' (par. 3).",
+        "B. Vocabulary in context :\n1. 'a remarkable pace' (ou 'pace' — par. 1).\n2. 'confined to' (par. 2).\n3. 'friction' (par. 3).\n4. 'enduring' (par. 4).",
+        "C. Referencing :\n1. 'it' refers to 'this demographic shift' (the migration of families to expanding urban hubs).\n2. 'Their' refers to 'mothers and daughters / urban women'.\n3. 'those' refers to 'communities' (the most resilient communities).",
+        "D. Open question (exemple de reponse redigee) :\nYoung urban professionals reconcile modernity with traditional solidarity by using modern tools to maintain ancestral bonds. Even when work keeps them far from their home villages, they send financial assistance via mobile money and visit their relatives during weekends, proving that urban life and teranga can coexist."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "BAC L — Essay Writing : Urbanization and Youth Future (200-250 words)",
+      "enonce": "Essay topic (For & Against / Opinion Essay):\n'Rapid urbanization in Senegal offers young people unprecedented opportunities, yet it also creates serious social challenges.'\nDiscuss both sides of this statement and give your own opinion. (200-250 words)",
+      "corrige_etapes": [
+        "Etape 1 — Plan detaille de l'essai :\n- Introduction : Constat de l'essor urbain au Senegal (Dakar, Thies, Diamniadio) + problematique (opportunites vs defis) + annonce du plan.\n- Paragraphe 1 (Avantages / Opportunites) : Acces a l'enseignement superieur et a la formation professionnelle, dynamisme economique et numerique (startups, services, emploi des femmes).\n- Paragraphe 2 (Limites / Defis sociaux) : Surpopulation urbaine, chomage des jeunes diplomes, cout du logement, affaiblissement de la solidarite traditionnelle et abandon de l'agriculture rurale.\n- Conclusion : Synthese + opinion personnelle (l'urbanisation est benefique si l'Etat decentralise les infrastructures vers les regions).",
+        "Etape 2 — Redaction modele en anglais (232 mots) :\nOver the past two decades, rapid urbanization has profoundly reshaped Senegalese society, drawing thousands of young people toward cities like Dakar, Thies, and Diamniadio. While this transformation unlocks remarkable opportunities for youth, it also generates pressing social challenges that deserve careful examination.\n\nOn the one hand, cities act as powerful engines of upward mobility. Urban centers concentrate universities, vocational institutes, and digital hubs where young citizens can acquire modern skills and launch innovative businesses. Moreover, urban life often broadens social horizons: young women, in particular, benefit from greater access to formal employment and civic participation, which fosters gender equality and economic growth.\n\nOn the other hand, unchecked urban growth comes at a heavy social cost. Owing to massive rural exodus, metropolitan areas suffer from overcrowded housing, traffic congestion, and fierce competition for scarce jobs, leaving many graduates unemployed. Furthermore, the high cost of living strains extended family ties and can fuel feelings of isolation among newcomers, while rural villages lose the young workforce needed to modernize agriculture.\n\nIn conclusion, urbanization is neither wholly beneficial nor entirely harmful; rather, it is a double-edged phenomenon. In my view, Senegal should not try to stop urban development, but instead decentralize universities, industries, and healthcare to regional towns. Only balanced territorial development will allow young people to thrive without sacrificing social cohesion.",
+        "Etape 3 — Points forts de ce modele pour le correcteur BAC : respect strict de la fourchette (232 mots), absence de contractions familieres, connecteurs varies ('While', 'On the one hand', 'Moreover', 'On the other hand', 'Owing to', 'Furthermore', 'In conclusion'), exemples locaux pertinents et conclusion nuancee."
       ],
       "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "What is a primary driver of urbanization in contemporary Africa?",
+      "question": "Which connector must be followed by a noun phrase rather than a full clause?",
       "options": [
-        "Rural exodus",
-        "Decline in urban populations",
-        "Strict agricultural regulations",
-        "Isolation from global markets"
+        "Although",
+        "Because",
+        "Owing to",
+        "Whereas"
+      ],
+      "correctIndex": 2,
+      "explanation": "'Owing to' (comme 'due to' et 'because of') est suivi d'un groupe nominal, alors que 'although', 'because' et 'whereas' introduisent une proposition avec sujet et verbe."
+    },
+    {
+      "question": "Identify the grammatically correct sentence expressing concession:",
+      "options": [
+        "Despite of rapid urbanization, rural traditions survive.",
+        "Despite rapid urbanization, rural traditions survive.",
+        "In spite rapid urbanization, rural traditions survive.",
+        "Although rapid urbanization, rural traditions survive."
+      ],
+      "correctIndex": 1,
+      "explanation": "On ecrit 'despite + nom' (sans 'of') ou 'in spite of + nom'. 'Although' demande une proposition complete (sujet + verbe)."
+    },
+    {
+      "question": "What is the best English translation for 'une politique publique'?",
+      "options": [
+        "a politics",
+        "a policy",
+        "a police",
+        "a politician"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Policy' designe une politique publique ou une ligne d'action (ex. 'a housing policy'), alors que 'politics' designe la vie politique en general."
+    },
+    {
+      "question": "Which phrase means 'declencher une transformation sociale'?",
+      "options": [
+        "to trigger a social transformation",
+        "to prevent a social transformation",
+        "to ignore a social transformation",
+        "to delay a social transformation"
       ],
       "correctIndex": 0,
-      "explanation": "Rural exodus refers to the migration of people from rural areas to cities, which is the main catalyst for urbanization."
+      "explanation": "'To trigger' (ou 'to spark / bring about') signifie declencher ou provoquer."
     },
     {
-      "question": "Which connector should be followed directly by a noun phrase?",
+      "question": "In English, what does the false friend 'actually' mean?",
       "options": [
-        "Consequently",
-        "As a result",
-        "Due to",
-        "Therefore"
+        "Currently",
+        "Nowadays",
+        "In fact / Really",
+        "Possibly"
       ],
       "correctIndex": 2,
-      "explanation": "'Due to' is a prepositional phrase followed by a noun or noun phrase, unlike 'consequently' which precedes a full clause."
+      "explanation": "'Actually' signifie 'en fait / en realite'. Pour dire 'actuellement', on utilise 'currently' ou 'at present'."
     },
     {
-      "question": "What does the term 'generation gap' refer to?",
+      "question": "What does 'remittances' refer to in the context of African social change?",
       "options": [
-        "The time difference between historical eras",
-        "Differences in attitudes and values between generations",
-        "The age gap between political leaders",
-        "Economic inequality among households"
+        "Local municipal taxes",
+        "Money sent home by migrants living abroad",
+        "Scholarships awarded by universities",
+        "Bank loans for large factories"
       ],
       "correctIndex": 1,
-      "explanation": "The generation gap describes cultural and behavioral differences separating younger and older generations."
+      "explanation": "Les 'remittances' sont les transferts financiers envoyes par la diaspora aux familles restees au pays, un pilier majeur de la solidarite au Senegal."
     },
     {
-      "question": "Which of the following best defines 'grassroots movement'?",
+      "question": "Choose the correct verb form: 'Mobile banking _____ financial inclusion across Senegal since 2015.'",
       "options": [
-        "A government-funded agricultural project",
-        "An initiative originating from ordinary citizens at the local level",
-        "An international corporate merger",
-        "A military defense strategy"
+        "transformed",
+        "has transformed",
+        "is transforming yesterday",
+        "had transform"
       ],
       "correctIndex": 1,
-      "explanation": "Grassroots movements are driven by community members and local populations rather than central authorities."
+      "explanation": "Avec 'since + date', on emploie le Present Perfect ('has transformed') pour exprimer une action commencee dans le passe qui continue ou a un impact present."
     },
     {
-      "question": "How does women's empowerment contribute to social change?",
+      "question": "What is 'slacktivism'?",
       "options": [
-        "By reinforcing patriarchal norms",
-        "By reducing educational standards",
-        "By enhancing economic independence and political voice",
-        "By discouraging civic participation"
+        "Organizing peaceful street protests",
+        "Low-effort online support (like clicking 'like') without real-world commitment",
+        "Volunteering in rural schools during holidays",
+        "Passing laws to protect workers' rights"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Slacktivism' (mot-valise de 'slacker' + 'activism') designe le militantisme paresseux sur internet qui ne se traduit par aucune action concrete."
+    },
+    {
+      "question": "In the PEEL paragraph method for BAC essays, what does the letter 'E' (first E) stand for?",
+      "options": [
+        "Ending",
+        "Explanation",
+        "Emotion",
+        "Exaggeration"
+      ],
+      "correctIndex": 1,
+      "explanation": "PEEL signifie Point (idee directrice), Explanation (explication logique), Example (exemple concret), Link (lien avec la these/transition)."
+    },
+    {
+      "question": "Which sentence correctly uses 'lead to'?",
+      "options": [
+        "Rural exodus leads to urban overcrowding.",
+        "Urban overcrowding leads to rural exodus.",
+        "Rural exodus leads that cities grow.",
+        "Rural exodus lead to crowded."
+      ],
+      "correctIndex": 0,
+      "explanation": "'Lead to' exprime la consequence (Cause -> leads to -> Effet) et est suivi d'un nom ou d'un verbe en -ing."
+    },
+    {
+      "question": "How should you justify a 'True or False' answer in a BAC Reading Comprehension test?",
+      "options": [
+        "By summarizing the entire text in French",
+        "By writing 'True' or 'False' without any explanation",
+        "By quoting the exact relevant passage from the text in quotation marks",
+        "By giving your personal opinion on the author"
       ],
       "correctIndex": 2,
-      "explanation": "Empowering women fosters economic participation and greater representation in public life."
+      "explanation": "Au BAC Senegal, une reponse True/False doit obligatoirement etre justifiee par une citation courte et exacte du texte entre guillemets."
+    },
+    {
+      "question": "Which expression best describes a phenomenon that has both positive and negative effects?",
+      "options": [
+        "A one-way street",
+        "A double-edged sword",
+        "A dead end",
+        "A turning back"
+      ],
+      "correctIndex": 1,
+      "explanation": "'A double-edged sword' (une arme a double tranchant) est une expression idiomatique tres appreciee pour nuancer un essai sur le changement social ou technologique."
     }
   ],
   "fiche_memo": [
-    "Urbanization is driven largely by the rural exodus in search of better economic prospects.",
-    "Cause-and-effect connectors: 'due to', 'owing to' (followed by nouns); 'consequently', 'therefore' (followed by clauses).",
-    "The generation gap arises from differing cultural exposures between youth and elders.",
-    "Women's empowerment relies on education, legal reforms, and grassroots initiatives.",
-    "Civic participation includes volunteering, peaceful protest, and community advocacy.",
-    "Globalization accelerates the diffusion of ideas and technological innovations across Africa."
+    "Social change = transformation durable des normes, des roles familiaux et des institutions (urbanisation, education, autonomisation des femmes, numerique).",
+    "Cause + proposition : because / since / as ; Cause + nom : because of / due to / owing to / as a result of.",
+    "Consequence : therefore, consequently, thus (+ proposition) ; lead to, result in, trigger, bring about (+ nom/-ing).",
+    "Concession + proposition : although / even though / whereas ; Concession + nom/-ing : despite / in spite of (JAMAIS 'despite of').",
+    "Faux amis cles : actually (en fait) != currently (actuellement) ; eventually (finalement) != possibly ; policy (politique publique) != politics (la politique).",
+    "Reading Comprehension BAC : toujours justifier True/False par une citation exacte entre guillemets et verifier la classe grammaticale des synonymes.",
+    "Essay Writing (200-250 mots) : 4 paragraphes (Intro, Pour, Contre, Conclusion nuancee), methode PEEL, registre formel sans contractions.",
+    "Ancrage senegalais utile : rural exodus vers Dakar/Diamniadio, loi sur la parite (2010), teranga et transferts mobile money, initiatives citoyennes de jeunes."
   ],
   "lexique": [
     {
-      "terme": "Urbanization",
-      "definition": "The process by which towns and cities are formed and become larger as more people begin and live in areas."
-    },
-    {
-      "terme": "Empowerment",
-      "definition": "The process of gaining freedom and power to do what you want or to control your life."
-    },
-    {
-      "terme": "Generation gap",
-      "definition": "A difference of opinions between older and younger people regarding beliefs and values."
-    },
-    {
-      "terme": "Grassroots",
-      "definition": "Involving ordinary people in a society or organization rather than the leaders."
+      "terme": "Social change",
+      "definition": "Changement social ; transformation durable des valeurs, des normes et des structures d'une societe."
     },
     {
       "terme": "Rural exodus",
-      "definition": "The mass migration of people from agricultural countryside to urban centers."
+      "definition": "Exode rural ; migration massive des populations rurales vers les centres urbains."
     },
     {
-      "terme": "Civic participation",
-      "definition": "Individual and collective actions designed to identify and address issues of public concern."
+      "terme": "Urban overcrowding",
+      "definition": "Surpopulation urbaine ; saturation des logements et des infrastructures en ville."
+    },
+    {
+      "terme": "Women's empowerment",
+      "definition": "Autonomisation des femmes ; acces des femmes a l'independance economique, educative et politique."
+    },
+    {
+      "terme": "Generation gap",
+      "definition": "Fosse generationnel ; ecart de valeurs, de references et de comportements entre aines et jeunes."
+    },
+    {
+      "terme": "Grassroots initiative",
+      "definition": "Initiative citoyenne de base, portee par des habitants ou des associations locales."
+    },
+    {
+      "terme": "Upward social mobility",
+      "definition": "Mobilite sociale ascendante ; possibilite d'ameliorer sa condition socio-economique."
+    },
+    {
+      "terme": "Accountability",
+      "definition": "Redevabilite ; obligation pour les dirigeants et institutions de rendre compte de leurs actions."
+    },
+    {
+      "terme": "Double-edged sword",
+      "definition": "Arme a double tranchant ; phenomene presentant a la fois des avantages et des risques."
+    },
+    {
+      "terme": "Watershed moment",
+      "definition": "Tournant decisif ; evenement historique qui marque un avant et un apres dans une societe."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Grammar",
+      "front": "Quelle est la difference d'emploi entre 'although' et 'despite' ?",
+      "back": "'Although' est suivi d'une proposition complete (Sujet + Verbe) ; 'despite' est suivi d'un nom ou d'un verbe en -ING (sans jamais ajouter 'of')."
+    },
+    {
+      "tag": "Vocabulary",
+      "front": "Comment traduire 'l'autonomisation des femmes' et 'un mouvement citoyen de base' ?",
+      "back": "'Women's empowerment' et 'a grassroots movement'."
+    },
+    {
+      "tag": "False Friends",
+      "front": "Quelle est la difference entre 'actually' et 'currently' ?",
+      "back": "'Actually' signifie 'en fait / reellement' ; 'currently' signifie 'actuellement / en ce moment'."
+    },
+    {
+      "tag": "Collocations",
+      "front": "Citez 3 verbes academiques pour dire 'provoquer un changement social'.",
+      "back": "To trigger / to spark / to bring about (ou to foster) social change."
+    },
+    {
+      "tag": "BAC Method",
+      "front": "Que signifie l'acronyme PEEL pour rediger un paragraphe d'essai en anglais ?",
+      "back": "Point (idee directrice), Explanation (developpement logique), Example (illustration concrete), Link (bilan ou transition)."
+    },
+    {
+      "tag": "Context",
+      "front": "Comment les jeunes urbains senegalais concilient-ils vie moderne et solidarite traditionnelle ?",
+      "back": "Par les transferts d'argent via mobile money (remittances locales), les associations de quartier et les visites familiales, adaptant la teranga a la modernite."
     }
   ],
   "metadata_future": {
     "wolof_pret": false
-  },
-  "resume_court": "Comprehensive study of social changes in contemporary Africa, focusing on urbanization, the generation gap, and women's empowerment, with grammatical tools for expressing cause and effect.",
-  "partie": "Programme officiel"
+  }
 }

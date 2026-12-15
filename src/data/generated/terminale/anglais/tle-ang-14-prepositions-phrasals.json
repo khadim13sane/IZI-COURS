@@ -6,245 +6,441 @@
   "numero_chapitre": 14,
   "titre_chapitre": "Prepositions and Phrasal Verbs Consolidation",
   "duree_heures": 4,
+  "partie": "Part I — Linguistic Competence",
+  "resume_court": "Consolider l’emploi des prépositions de temps, de lieu et des structures prépositionnelles figées (verbe/adjectif + préposition), ainsi que la maîtrise des phrasal verbs séparables, inséparables et à trois éléments essentiels pour le BAC.",
   "objectifs_pedagogiques": [
-    "Consolidate dependent prepositions with verbs, nouns and adjectives",
-    "Master essential B2 phrasal verbs including carry out, bring about, come up with, cope with",
-    "Place pronoun objects accurately in separable phrasal verbs"
+    "Employer avec exactitude les prépositions de temps et de lieu (at, on, in, since, for, during, by, until) sans calque du français.",
+    "Maîtriser les principales collocations \"adjectif + préposition\" et \"verbe + préposition\" (depend on, consist of, succeed in, interested in, responsible for).",
+    "Comprendre la structure et le sens idiomatique des phrasal verbs courants en contexte scolaire, social et professionnel.",
+    "Appliquer la règle de position du pronom complément avec les phrasal verbs séparables (turn it off vs look after it).",
+    "Utiliser des phrasal verbs appropriés et éviter les erreurs prépositionnelles dans la Linguistic Competence et l’Essay Writing."
   ],
   "prerequis": [
-    "Basic knowledge of verb-particle combinations",
-    "Familiarity with common prepositions of place and time",
-    "Understanding of basic sentence structure in English"
+    "Connaître les prépositions de base en anglais et leur traduction non littérale par rapport au français.",
+    "Savoir employer le gérondif (-ing) après une préposition (ex. keen on reading, look forward to meeting).",
+    "Identifier la différence entre un complément d’objet nominal et un pronom personnel complément (him, her, it, them)."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Complétez : \"Success in the Baccalauréat depends _____ regular revision.\"",
+      "options": [
+        "of",
+        "from",
+        "on",
+        "at"
+      ],
+      "correctIndex": 2,
+      "explanation": "Le verbe \"depend\" se construit toujours avec la préposition \"on\" (ou \"upon\"), jamais \"of\" malgré le français \"dépendre de\"."
+    },
+    {
+      "question": "Quelle phrase est grammaticalement correcte avec le phrasal verb séparable \"give up\" ?",
+      "options": [
+        "Never give up it.",
+        "Never give it up.",
+        "Never give up to it.",
+        "Never it give up."
+      ],
+      "correctIndex": 1,
+      "explanation": "Avec un phrasal verb transitif séparable, un pronom personnel complément (it, them, him) doit OBLIGATOIREMENT se placer entre le verbe et la particule : give it up."
+    },
+    {
+      "question": "Que signifie le phrasal verb \"put off\" dans \"They had to put off the match because of heavy rain\" ?",
+      "options": [
+        "Annuler définitivement",
+        "Reporter à plus tard",
+        "Commencer plus tôt",
+        "Éteindre"
+      ],
+      "correctIndex": 1,
+      "explanation": "\"Put off\" signifie reporter (postpone). \"Call off\" signifie annuler (cancel)."
+    }
   ],
   "sections": [
     {
-      "titre": "1. High-Frequency B2 Phrasal Verbs & Prepositions",
-      "explication_complete": [
-        "Les phrasal verbs constituent une composante essentielle de la maîtrise de l'anglais au niveau B2. Il s'agit de la combinaison d'un verbe lexical et d'une ou deux particules (prépositions ou adverbes) modifiant profondément le sens initial du verbe. Leur maîtrise est indispensable pour les épreuves du baccalauréat.",
-        "Il convient de distinguer les verbes intransitifs (sans objet) des verbes transitifs (avec objet). Parmi ces derniers, certains sont inséparables tandis que d'autres sont séparables, exigeant une attention particulière quant à la position du pronom complément.",
-        "Parallèlement, les prépositions dépendantes associées aux verbes, aux noms et aux adjectifs (dependent prepositions) ne relèvent pas toujours d'une logique spatiale pure mais obéissent à des conventions idiomatiques strictes qu'il faut mémoriser."
-      ],
+      "titre": "1. Prépositions de temps, de lieu et pièges franco-anglais",
+      "explication_complete": "Les prépositions anglaises ne correspondent presque jamais mot à mot aux prépositions françaises : traduire mentalement \"à\" par \"at\" ou \"de\" par \"of\" conduit à des fautes systématiques au Baccalauréat. Pour le temps, la pyramide \"AT — ON — IN\" constitue le repère fondamental : \"at\" désigne un point précis dans le temps (at 8 a.m., at noon, at midnight, at the weekend, at present, at the moment) ; \"on\" s’emploie pour un jour précis ou une date (on Monday, on April 4th, on Independence Day, on Sunday morning) ; \"in\" couvre une durée plus large : mois, saisons, années, siècles et moments de la journée (in July, in 2026, in the dry season, in the morning — exception : at night).\n\nLes couples temporels \"for / since / during\" et \"by / until\" méritent une vigilance particulière. \"For\" introduit une durée chiffrée ou mesurée (for three years, for two hours), \"since\" introduit un point de départ précis dans le passé (since 2019, since last Monday), et \"during\" précède toujours un nom événementiel (during the exam, during the rainy season — jamais suivi d’une durée chiffrée comme *during two hours). Quant à \"by\", il indique une date limite au plus tard (Submit the essay by Friday = au plus tard vendredi), tandis que \"until / till\" marque la continuité jusqu’à un terme (Wait here until 5 p.m.).\n\nPour l’espace, \"at\" renvoie à un point ou une fonction (at the bus stop, at school, at university, at the entrance), \"on\" renvoie à une surface, une ligne ou un moyen de transport collectif où l’on peut se tenir debout (on the table, on the coast, on the bus, on the train, on the radio/Internet), et \"in\" indique un volume ou un espace délimité (in Dakar, in Senegal, in the classroom, in a car, in a taxi). Pour le mouvement vers une destination, on emploie \"to\" (go to school, travel to Saint-Louis), mais jamais après \"arrive\" : on dit \"arrive in\" pour une ville ou un pays (arrive in Dakar) et \"arrive at\" pour un bâtiment ou un lieu précis (arrive at the airport, arrive at school).\n\nEnfin, certains verbes français suivis d’une préposition sont transitifs directs en anglais (zéro préposition !) : discuss a problem (discuter d’un problème), enter a room (entrer dans une pièce), marry someone (se marier avec), obey the rules (obéir aux règles), reach Dakar (atteindre / arriver à Dakar), attend a meeting (assister à une réunion), answer a question (répondre à une question).",
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "Separable vs Inseparable Phrasal Verbs",
-          "contenu": "With separable phrasal verbs, a noun object can come either after the particle or between the verb and the particle. However, if the object is a pronoun (me, you, him, her, it, us, them), it MUST be placed between the verb and the particle."
-        },
-        {
-          "type": "EXEMPLE_RESOLU",
-          "titre": "Placement of Pronoun Objects",
-          "contenu": "Incorrect: She carried out it. Correct: She carried it out. Explanation: 'Carry out' is separable, and the pronoun 'it' must be inserted between 'carry' and 'out'."
-        }
-      ],
-      "formules": [
-        "Verb + Particle + Noun OR Verb + Noun + Particle (Separable)",
-        "Verb + Particle + Noun (Inseparable)"
-      ]
-    },
-    {
-      "titre": "2. Essential B2 Phrasal Verbs in Context",
-      "explication_complete": [
-        "L'examen du baccalauréat évalue régulièrement la capacité des candidats à mobiliser des verbes à particule adaptés à des contextes socioprofessionnels, environnementaux ou économiques. Des termes tels que 'bring about', 'come up with', 'carry out' et 'cope with' sont particulièrement récurrents dans les articles de presse et les essais argumentés.",
-        "L'analyse du contexte s'avère déterminante pour choisir la particule idoine. Par exemple, 'cope with' exprime l'idée de faire face à une situation difficile, tandis que 'come up with' suggère la formulation d'une idée ou d'une solution novatrice face à un défi."
-      ],
-      "encadres": [
-        {
-          "type": "METHODE",
-          "titre": "Selecting the Correct Phrasal Verb",
-          "contenu": "1. Identify the core meaning needed (e.g., creation of an idea vs. execution of a task). 2. Check the required preposition or particle. 3. Ensure syntactic coherence regarding transitivity."
+          "titre": "Verbes sans préposition en anglais (calques à bannir)",
+          "contenu": "- discuss something (PAS *discuss about)\n- enter a building (PAS *enter in)\n- attend a conference (PAS *attend to)\n- reach a destination (PAS *reach at/to)\n- marry someone (PAS *marry with)\n- obey the law (PAS *obey to).",
+          "conclusion": "Éliminer ces six calques du français fait immédiatement gagner des points de précision en Expression Écrite."
         },
         {
           "type": "ATTENTION",
-          "titre": "Common Confusion with Dependent Prepositions",
-          "contenu": "Do not translate literally from French. For example, 's'intéresser à' translates to 'to be interested in' (not 'at'), and 'faire face à' translates to 'to cope with' or 'to face'."
+          "titre": "IN TIME vs ON TIME ; AT THE END vs IN THE END",
+          "contenu": "- on time = à l’heure pile, ponctuel (The train left on time).\n- in time = à temps, assez tôt avant qu’il ne soit trop tard (We arrived in time to catch the ferry).\n- at the end (of) = à la fin de quelque chose (at the end of the chapter).\n- in the end = finalement, au bout du compte (In the end, she passed with honours).",
+          "conclusion": "Ces quatre expressions reviennent fréquemment dans les QCM et exercices à trous du BAC."
         }
       ],
-      "formules": [
-        "Bring about = Cause to happen",
-        "Carry out = Perform or complete a task",
-        "Come up with = Produce a thought or plan",
-        "Cope with = Deal effectively with something difficult"
-      ]
+      "formules": []
     },
     {
-      "titre": "3. Dependent Prepositions with Nouns, Verbs and Adjectives",
-      "explication_complete": [
-        "La maîtrise des prépositions dépendantes exige un apprentissage systématique. Qu'elles régissent un nom, un verbe ou un adjectif, ces prépositions cimentent la cohésion textuelle et garantissent l'exactitude syntaxique.",
-        "Par exemple, les adjectifs exprimant l'attitude ou l'état d'esprit s'associent à des prépositions spécifiques : 'capable of', 'aware of', 'responsible for'. De même, les noms dérivés conservent souvent la même préposition que leur verbe d'origine, comme 'reduction in' lié au verbe 'reduce'."
+      "titre": "2. Collocations figées : verbes et adjectifs suivis d’une préposition",
+      "explication_complete": "Un grand nombre d’adjectifs et de verbes anglais exigent une préposition spécifique qui fait corps avec eux et doit être apprise en bloc. Règle d’or absolue : lorsqu’un verbe suit immédiatement une préposition, ce verbe doit OBLIGATOIREMENT se mettre au gérondif (-ing). On écrira donc \"She is good at solving problems\", \"He succeeded in passing the exam\", \"They insisted on participating\", et même après \"to\" lorsque \"to\" est une préposition et non la marque de l’infinitif : \"I look forward to hearing from you\", \"She is used to waking up early\", \"He is committed to improving rural schools\".\n\nParmi les combinaisons \"verbe + préposition\" les plus testées au BAC, il faut retenir : depend on / rely on (dépendre de / compter sur), consist of (consister en), succeed in (réussir à), apologize to someone for something (s’excuser auprès de quelqu’un pour), accuse someone of (accuser de), blame someone for (blâmer pour), prevent someone from + -ing (empêcher de), suffer from (souffrir de), belong to (appartenir à), listen to (écouter), wait for (attendre), apply for a job (postuler à), concentrate on / focus on (se concentrer sur), deal with / cope with (traiter / faire face à), insist on (insister pour), complain about (se plaindre de).\n\nDu côté des \"adjectifs + préposition\", les incontournables sont : interested in (intéressé par), good/bad at (doué/mauvais en), proud of (fier de), aware of (conscient de), capable of (capable de), tired of / fed up with (las de), afraid of / scared of (effrayé par), responsible for (responsable de), famous for (célèbre pour), keen on / fond of (passionné par / attaché à), similar to (semblable à), different from (différent de), married to (marié à), addicted to (accro à), worried about (inquiet au sujet de), angry with someone about something (en colère contre quelqu’un au sujet de).\n\nCertains noms exigent eux aussi une préposition précise : a solution to a problem, an increase/decrease in prices, the reason for, the impact/effect on, access to education, respect for elders, a threat to peace. Maîtriser ces collocations donne à une copie de Terminale une authenticité immédiate.",
+      "encadres": [
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Gérondif obligatoire après préposition (y compris TO prépositionnel)",
+          "contenu": "1. \"Heavy rains prevented the farmers from _____ (HARVEST) on time.\" -> harvesting.\n2. \"Senegalese youth are keen on _____ (LEARN) digital skills.\" -> learning.\n3. \"We look forward to _____ (WELCOME) you in Dakar.\" -> welcoming.\n4. \"She is used to _____ (STUDY) late at night.\" -> studying.",
+          "conclusion": "Repérez les expressions où \"to\" est une préposition (look forward to, be used to, get used to, object to, be committed to, be addicted to) : elles sont toujours suivies de V-ing ou d’un nom."
+        },
+        {
+          "type": "REGLE",
+          "titre": "Les 10 collocations les plus fréquentes au BAC Sénégal",
+          "contenu": "depend on | rely on | succeed in + V-ing | prevent from + V-ing | consist of | suffer from | aware of | responsible for | interested in | solution to.",
+          "conclusion": "Apprenez chaque mot avec sa préposition comme une unité inséparable."
+        }
       ],
+      "formules": []
+    },
+    {
+      "titre": "3. Comprendre et classer les Phrasal Verbs (grammaire et syntaxe)",
+      "explication_complete": "Un phrasal verb (verbe à particule) est formé d’un verbe de base (put, take, get, make, look, turn, bring, carry, give, set) associé à une ou deux particules adverbiales ou prépositionnelles (up, down, out, off, on, away, over, back, through). Sa particularité majeure est que son sens est souvent idiomatique, c’est-à-dire différent de la somme des sens individuels : \"give\" (donner) + \"up\" (en haut) signifie \"abandonner\" ; \"put\" + \"off\" signifie \"reporter\" ; \"bring\" + \"up\" signifie \"élever un enfant\" ou \"soulever un sujet\".\n\nSur le plan grammatical, on distingue quatre catégories de phrasal verbs. Premièrement, les phrasal verbs intransitifs (sans complément d’objet) : \"The car broke down on the highway to Thiès\" (tomber en panne), \"Prices have gone up\" (augmenter), \"She grew up in Kaolack\" (grandir), \"The plane took off at 10 a.m.\" (décoller). Deuxièmement, les phrasal verbs transitifs séparables : lorsque le complément est un nom, on peut le placer après ou au milieu (\"Turn off the light\" ou \"Turn the light off\") ; en revanche, lorsque le complément est un pronom personnel (me, him, her, it, us, them), il DOIT obligatoirement se placer au milieu (\"Turn it off\", jamais *Turn off it).\n\nTroisièmement, les phrasal verbs transitifs inséparables (souvent appelés prepositional verbs) : le complément, même pronominal, reste toujours APRÈS la particule. C’est le cas de \"look after\" (s’occuper de : She looks after her younger brothers -> She looks after them), \"look for\" (chercher : I am looking for it), \"come across\" (tomber par hasard sur : I came across an old friend -> I came across him), \"run into\" (rencontrer par hasard) et \"get over\" (se remettre d’une maladie ou d’un choc : He got over it).\n\nQuatrièmement, les phrasal verbs à trois éléments (verbe + adverbe + préposition) sont toujours inséparables : \"put up with\" (supporter/tolérer : We cannot put up with corruption), \"run out of\" (tomber à court de : The clinic ran out of medicine), \"look forward to\" (avoir hâte de), \"get along/on with\" (bien s’entendre avec), \"catch up with\" (rattraper son retard), \"come up with\" (trouver/proposer une idée ou une solution), \"cut down on\" (réduire sa consommation de).",
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "Adjective + Preposition Pairings",
-          "contenu": "Common B2 pairings include: afraid of, fond of, interested in, keen on, proud of, responsible for, similar to, tired of."
+          "titre": "Position du complément dans les Phrasal Verbs séparables",
+          "contenu": "Nom court : Turn off the radio. = Turn the radio off. (les deux sont corrects)\nPronom personnel : Turn it off. (OBLIGATOIRE au milieu ; *Turn off it est FAUX)\nNom très long : Turn off the noisy radio that has been playing since morning. (préférable à la fin).",
+          "conclusion": "Dès que vous remplacez un nom par it/them/him/her dans un verbe séparable, glissez le pronom entre le verbe et la particule."
         },
         {
-          "type": "EXEMPLE_RESOLU",
-          "titre": "Noun + Preposition Usage",
-          "contenu": "Sentence: 'There is a growing demand for renewable energy in Dakar.' Explanation: The noun 'demand' is followed by the dependent preposition 'for'."
+          "type": "METHODE",
+          "titre": "Comment deviner le sens d’un Phrasal Verb inconnu en Reading",
+          "contenu": "Observez la valeur fréquente de la particule :\n- UP = achèvement, augmentation, apparition (use up, go up, set up, bring up).\n- DOWN = baisse, réduction, arrêt (cut down, break down, turn down = refuser).\n- OUT = disparition, découverte, distribution (run out of, find out, hand out, carry out).\n- OFF = séparation, annulation, report (take off, call off, put off, cut off).\n- ON = continuité (carry on, keep on, go on).",
+          "conclusion": "La particule donne souvent un indice logique précieux lorsque vous rencontrez un phrasal verb nouveau dans un texte d’examen."
         }
       ],
-      "formules": [
-        "Adjective + Preposition + Gerund (-ing)",
-        "Noun + Preposition + Noun phrase"
-      ]
+      "formules": []
+    },
+    {
+      "titre": "4. Répertoire des Phrasal Verbs essentiels pour le BAC (L & S)",
+      "explication_complete": "Pour exceller tant en compréhension écrite qu’en expression écrite, un élève de Terminale doit maîtriser un noyau actif d’une trentaine de phrasal verbs organisés autour des grands thèmes du programme officiel (éducation, travail, économie, santé, environnement, vie sociale). Dans le domaine de l’éducation et de l’action, on retrouve : \"carry out\" (mener à bien une étude/expérience : carry out a survey), \"find out\" (découvrir une information), \"hand in\" (rendre un devoir), \"hand out\" (distribuer), \"drop out of\" (abandonner l’école), \"catch up with\" (rattraper son retard), \"figure out / work out\" (comprendre / résoudre un problème) et \"give up\" (abandonner).\n\nDans les thèmes de l’économie, du travail et de la gouvernance, les textes de presse utilisent constamment : \"set up\" (créer, fonder une entreprise ou une association : set up a startup), \"take over\" (reprendre le contrôle d’une société), \"turn down\" (refuser une offre : turn down a job offer), \"lay off\" (licencier pour raison économique), \"bring about\" (provoquer, entraîner un changement : bring about economic reforms), \"deal with\" (traiter un problème), \"come up with\" (proposer une solution innovante) et \"carry on\" (continuer malgré les difficultés).\n\nDans les domaines de la santé, de la famille et de l’environnement, les expressions clés sont : \"cut down on\" (réduire sa consommation de sucre, plastique, etc.), \"cut down\" (abattre des arbres), \"die out\" (disparaître / s’éteindre pour une espèce), \"run out of\" (épuiser ses réserves d’eau, de carburant), \"look after\" (prendre soin de), \"bring up\" (élever des enfants), \"pass away\" (décéder — registre poli), \"get over\" (guérir de / surmonter un deuil ou un échec) et \"give up smoking\" (arrêter de fumer).\n\nAttention enfin au registre de langue dans l’Essay Writing : les phrasal verbs très courants et neutres (carry out, bring about, deal with, set up, cut down on, cope with, lead to) enrichissent naturellement un essai de BAC, mais il faut éviter les expressions trop familières (comme \"hang out\" ou \"chill out\") dans un essai argumentatif formel, ou savoir les remplacer par leur équivalent latin plus soutenu (postpone = put off, cancel = call off, tolerate = put up with, investigate = look into, reject = turn down).",
+      "encadres": [
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Équivalences Phrasal Verb <-> Verbe formel (très utiles au BAC)",
+          "contenu": "- put off = postpone (reporter)\n- call off = cancel (annuler)\n- turn down = reject / refuse (refuser)\n- carry out = conduct (mener une enquête/expérience)\n- bring about = cause / trigger (provoquer)\n- put up with = tolerate (supporter)\n- look into = investigate (enquêter sur)\n- come up with = invent / propose (trouver une idée).",
+          "conclusion": "Connaître ces paires aide à réussir les questions de synonymes en Reading Comprehension et à éviter les répétitions dans l’Essay."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Confusions fréquentes à éviter",
+          "contenu": "- look for (chercher) vs look after (s’occuper de) vs look up (chercher un mot dans un dictionnaire) vs look up to (admirer) vs look down on (mépriser).\n- bring up (élever un enfant / évoquer un sujet) vs grow up (grandir — intransitif : \"I grew up in Dakar\", jamais *My parents grew me up).",
+          "conclusion": "Vérifiez toujours la transitivité : les parents \"bring up\" les enfants, et les enfants \"grow up\"."
+        }
+      ],
+      "formules": []
     }
   ],
   "exercices": [
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Pronoun Placement with Separable Phrasal Verbs",
-      "enonce": "Rewrite the following sentences by replacing the underlined direct object with the appropriate pronoun (it, them), ensuring correct placement.",
+      "titre": "Prépositions de temps, de lieu et collocations de base",
+      "enonce": "Fill in each blank with the correct preposition (in, on, at, for, since, during, of, from, to, with) or put Ø if NO preposition is needed:\n1. Senegal celebrates Independence Day _____ April 4th.\n2. She has been studying medicine in Dakar _____ five years.\n3. We discussed _____ the causes of youth migration during the seminar.\n4. Many rural families suffer _____ a lack of clean drinking water.\n5. He is very proud _____ his daughter’s success at the Baccalauréat.\n6. Please hand in your essays _____ Friday at 4 p.m. at the latest.\n7. The delegation arrived _____ Blaise Diagne International Airport late _____ night.\n8. Good teachers prevent students _____ losing motivation.",
       "corrige_etapes": [
-        "Identify the verb and the particle.",
-        "Determine if the phrasal verb is separable.",
-        "Insert the pronoun between the verb and the particle."
+        "1. on (devant une date précise : on April 4th).",
+        "2. for (devant une durée chiffrée : for five years ; on emploierait \"since\" devant une date comme 2021).",
+        "3. Ø (le verbe \"discuss\" est transitif direct en anglais : discuss something, jamais *discuss about).",
+        "4. from (collocation figée : suffer from).",
+        "5. of (collocation figée : proud of).",
+        "6. by (date limite \"au plus tard\" : by Friday).",
+        "7. at ... at (\"arrive at\" pour un lieu précis/bâtiment ; expression figée \"at night\").",
+        "8. from (collocation figée : prevent someone from + V-ing)."
       ],
       "necessite_schema": false
     },
     {
       "numero": 2,
       "type": "Application",
-      "titre": "Choosing the Right Phrasal Verb",
-      "enonce": "Fill in the blanks with the correct form of: bring about, carry out, come up with, cope with. Context: The local authorities in Saint-Louis had to ... severe flooding during the rainy season.",
+      "titre": "Associer et employer des Phrasal Verbs courants",
+      "enonce": "Replace the underlined formal verb with the appropriate phrasal verb from the list (conjugate it correctly): [put off, call off, turn down, carry out, set up, look into].\n1. The football federation decided to CANCEL the friendly match due to the storm.\n2. Scientists are CONDUCTING a major study on coastal erosion in Bargny.\n3. She REJECTED the job offer because the salary was too low.\n4. The ministry promised to INVESTIGATE the causes of the power outage.\n5. Three young engineers FOUNDED an agri-tech company in Thiès.\n6. They had to POSTPONE the conference until next month.",
       "corrige_etapes": [
-        "Analyze the context: managing a difficult situation.",
-        "Select the appropriate phrasal verb: 'cope with'.",
-        "Conjugate according to the tense required."
+        "1. call off (cancel = call off ; infinitif après \"decided to\").",
+        "2. carrying out (conduct = carry out ; présent continu \"are carrying out\").",
+        "3. turned down (reject = turn down ; prétérit \"turned down\").",
+        "4. look into (investigate = look into ; infinitif après \"promised to\").",
+        "5. set up (found/establish = set up ; prétérit invariable \"set up\").",
+        "6. put off (postpone = put off ; infinitif après \"had to\")."
       ],
       "necessite_schema": false
     },
     {
       "numero": 3,
       "type": "Approfondissement",
-      "titre": "Dependent Prepositions in Context",
-      "enonce": "Complete the sentences with the missing prepositions (in, on, for, of, with). 1. Young entrepreneurs in Thiès are very keen ... digital innovation. 2. Climate change is responsible ... coastal erosion.",
+      "titre": "Syntaxe des Phrasal Verbs séparables et inséparables",
+      "enonce": "Rewrite each sentence by replacing the underlined noun phrase with the appropriate pronoun (it, them, him, her) in the CORRECT position:\n1. Please switch off THE LIGHTS before leaving the classroom.\n2. Grandmother always looks after THE CHILDREN while their parents work.\n3. He decided to give up SMOKING for the sake of his health.\n4. I came across MY FORMER ENGLISH TEACHER at Sandaga market.\n5. Don’t forget to fill in THE APPLICATION FORM carefully.\n6. We must put up with THESE DIFFICULTIES until the road is repaired.",
       "corrige_etapes": [
-        "Identify the word governing the preposition (keen -> on, responsible -> for).",
-        "Insert the exact preposition required by standard English grammar."
+        "1. Please switch them off before leaving the classroom. (\"switch off\" est séparable -> pronom obligatoirement au milieu).",
+        "2. Grandmother always looks after them while their parents work. (\"look after\" est inséparable -> pronom après la particule).",
+        "3. He decided to give it up for the sake of his health. (\"give up\" est séparable -> pronom au milieu).",
+        "4. I came across him / her at Sandaga market. (\"come across\" est inséparable -> pronom après la particule).",
+        "5. Don’t forget to fill it in carefully. (\"fill in\" est séparable -> pronom au milieu).",
+        "6. We must put up with them until the road is repaired. (verbe à 3 éléments toujours inséparable -> pronom à la fin)."
       ],
       "necessite_schema": false
     },
     {
       "numero": 4,
-      "type": "Sujet_Examen",
-      "titre": "Baccalaureate Style Transformation and Integration",
-      "enonce": "Read the short paragraph about economic development in Senegal and correct the four prepositional and phrasal verb errors embedded in the text. Rewrite the corrected sentences.",
+      "type": "Approfondissement",
+      "titre": "Phrasal Verbs à trois éléments et gérondif après préposition",
+      "enonce": "Complete the sentences using the right phrasal verb or preposition + gerund:\n1. Unless we change our habits, the planet will _____ (épuiser ses réserves de) clean water.\n2. The students came _____ _____ a brilliant idea to recycle plastic bottles at school.\n3. My parents are looking forward to _____ (ATTEND) my graduation ceremony.\n4. Many villagers had to cut _____ _____ firewood consumption to fight deforestation.\n5. After missing two weeks of class, Moussa worked hard to catch _____ _____ his classmates.\n6. She is committed to _____ (PROMOTE) girls’ education in rural areas.",
       "corrige_etapes": [
-        "Scan the text for incorrect preposition usage or misplaced phrasal verb pronouns.",
-        "Apply standard B2 grammar rules to correct each error.",
-        "Verify overall sentence coherence and register."
+        "1. run out of (tomber à court de / épuiser ses réserves).",
+        "2. up with (come up with = trouver/proposer une idée ou solution).",
+        "3. attending (\"to\" dans \"look forward to\" est une préposition -> gérondif obligatoire).",
+        "4. down on (cut down on = réduire sa consommation de).",
+        "5. up with (catch up with = rattraper son retard par rapport à).",
+        "6. promoting (\"to\" dans \"be committed to\" est une préposition -> gérondif obligatoire)."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "Type BAC — Reading Comprehension & Prepositions/Phrasal Verbs : Fighting School Dropout",
+      "enonce": "Read the text carefully and answer the questions.\n\nTEXT:\n(1) Across many developing regions, keeping teenagers in secondary school until graduation remains a major concern. Every year, thousands of bright students drop out of school not because they lack intelligence, but because their families run out of financial resources or live far from the nearest lycée.\n(2) In the region of Kolda, a coalition of teachers, parents, and local NGOs decided to deal with the crisis rather than put up with it passively. Two years ago, they set up a community tutoring network and a bicycle-sharing scheme for girls living more than five kilometres away from school. Volunteers also look after younger siblings during examination periods so that older girls can concentrate on their revision.\n(3) The results have already brought about renewed hope. Last year, the pass rate in partner schools went up by eighteen percent, and several students who had nearly given up on their studies managed to catch up with their classes. Local coordinators insist on expanding the initiative nationwide, reminding policymakers that investing in education always pays off in the long run.\n\nQUESTIONS:\nA. Comprehension:\n1. According to paragraph 1, what are two main reasons why students leave school early?\n2. Mention two concrete actions taken by the coalition in Kolda (para. 2).\nB. Phrasal Verbs in Context — Match each phrasal verb from the text with its meaning:\n3. drop out of (para. 1) | 4. put up with (para. 2) | 5. bring about (para. 3) | 6. pay off (para. 3).\nMeanings: (a) produce good results ; (b) cause/create ; (c) leave school before finishing ; (d) tolerate.\nC. Linguistic Competence — Fill in the blanks with the correct preposition or particle:\n7. Success in life rarely depends _____ luck alone.\n8. The community came _____ with a practical solution to help rural girls.",
+      "corrige_etapes": [
+        "A.1. Two main reasons: their families lack / run out of financial resources, and they live far from the nearest secondary school (lycée).",
+        "A.2. Any two of the following: setting up a community tutoring network; creating a bicycle-sharing scheme for girls living far away; having volunteers look after younger siblings during exams.",
+        "B.3-6. 3 -> (c) leave school before finishing ; 4 -> (d) tolerate ; 5 -> (b) cause/create ; 6 -> (a) produce good results.",
+        "C.7. on (depend on).",
+        "C.8. up (come up with = trouver/proposer une solution)."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Type BAC — Essay Writing : Overcoming Obstacles to Academic Success",
+      "enonce": "ESSAY TOPIC (200–250 words):\nMany young people give up on their dreams when they face their first major failure at school or in life. Write an essay explaining why perseverance matters and how communities can help youth get over setbacks.\n(Consigne : intégrer naturellement au moins 6 phrasal verbs ou collocations prépositionnelles du chapitre.)",
+      "corrige_etapes": [
+        "PLAN PROPOSÉ :\n- Introduction : constat des difficultés rencontrées par les jeunes (échecs scolaires, pression sociale) et thèse sur le rôle de la persévérance et du soutien communautaire.\n- Paragraphe 1 (Pourquoi la persévérance est décisive) : l’échec comme étape d’apprentissage, ne pas abandonner (\"give up\"), se relever (\"get over setbacks\").\n- Paragraphe 2 (Le rôle des familles, enseignants et mentors) : accompagnement (\"look after\", \"rely on\"), solutions locales (\"set up\" des groupes de tutorat, \"deal with\" les obstacles financiers).\n- Conclusion : synthèse optimiste sur la réussite collective (\"pay off\").",
+        "RÉDACTION MODÈLE (environ 225 mots) :\nExperiencing failure is an unavoidable part of growing up, yet too many teenagers give up on their ambitions after a single disappointing exam result. In reality, perseverance combined with strong community support is the true foundation of long-term success.\n\nFirst, setbacks should be viewed as valuable lessons rather than permanent defeats. When students fail a test or struggle with a difficult subject, they need to figure out what went wrong and work hard to catch up with their peers. History is full of inspiring leaders, scientists, and entrepreneurs who faced rejection before their efforts finally paid off. Learning to cope with adversity builds resilience, self-confidence, and maturity—qualities that no diploma alone can guarantee.\n\nHowever, young people should not have to deal with pressure entirely on their own. Families, teachers, and local associations play a vital role in helping youth get over discouragement. Parents can encourage open dialogue instead of harsh criticism, while schools can set up peer-mentoring clubs where older students look after younger ones. Furthermore, communities must come up with affordable tutoring and scholarships so that financial hardship never forces talented learners to drop out of school.\n\nIn conclusion, success rarely depends on talent alone. When determination meets solidarity, young Senegalese citizens are fully capable of turning temporary obstacles into stepping stones toward a brighter future."
       ],
       "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "Which sentence places the pronoun object correctly?",
+      "question": "Complétez : \"The Baccalauréat oral exams start _____ Monday morning.\"",
       "options": [
-        "She looked up it in the dictionary.",
-        "She looked it up in the dictionary.",
-        "She looked up in it the dictionary.",
-        "It she looked up in the dictionary."
-      ],
-      "correctIndex": 1,
-      "explanation": "With separable phrasal verbs, pronoun objects must be placed between the verb and the particle."
-    },
-    {
-      "question": "Choose the correct phrasal verb meaning 'to invent or produce a new idea':",
-      "options": [
-        "Bring about",
-        "Carry out",
-        "Come up with",
-        "Cope with"
+        "at",
+        "in",
+        "on",
+        "by"
       ],
       "correctIndex": 2,
-      "explanation": "To 'come up with' means to think of or produce an idea, plan, or solution."
+      "explanation": "Dès qu’un jour de la semaine est précisé (même suivi de morning/afternoon/evening), on emploie \"on\" : on Monday morning."
     },
     {
-      "question": "What is the correct dependent preposition for the adjective 'responsible'?",
+      "question": "Choisissez la phrase correcte :",
       "options": [
-        "At",
-        "For",
-        "With",
-        "On"
-      ],
-      "correctIndex": 1,
-      "explanation": "The adjective 'responsible' is always followed by the preposition 'for'."
-    },
-    {
-      "question": "Which phrasal verb means 'to cause something to happen'?",
-      "options": [
-        "Bring about",
-        "Carry out",
-        "Come up with",
-        "Look into"
-      ],
-      "correctIndex": 0,
-      "explanation": "'Bring about' means to cause something to take place or happen."
-    },
-    {
-      "question": "Identify the correct preposition for the phrase 'interested ... learning English':",
-      "options": [
-        "At",
-        "On",
-        "In",
-        "For"
+        "We discussed about the new curriculum.",
+        "We discussed on the new curriculum.",
+        "We discussed the new curriculum.",
+        "We discussed of the new curriculum."
       ],
       "correctIndex": 2,
-      "explanation": "The adjective 'interested' takes the dependent preposition 'in'."
+      "explanation": "\"Discuss\" est transitif direct en anglais : discuss something (sans \"about\")."
     },
     {
-      "question": "Which of the following is an inseparable phrasal verb?",
+      "question": "Complétez : \"I am really looking forward to _____ my grandparents in Kaolack.\"",
       "options": [
-        "Turn down",
-        "Look after",
-        "Pick up",
-        "Fill out"
+        "visit",
+        "visiting",
+        "visited",
+        "have visited"
       ],
       "correctIndex": 1,
-      "explanation": "'Look after' is inseparable; the object must follow the particle."
+      "explanation": "Dans \"look forward to\", \"to\" est une préposition ; il exige donc le gérondif (-ing) : visiting."
+    },
+    {
+      "question": "Que signifie \"bring up\" dans \"She was brought up by her aunt in Saint-Louis\" ?",
+      "options": [
+        "Emmenée en voyage",
+        "Élevée / éduquée",
+        "Née",
+        "Employée"
+      ],
+      "correctIndex": 1,
+      "explanation": "\"Bring up a child\" signifie élever un enfant (forme passive : be brought up by)."
+    },
+    {
+      "question": "Complétez : \"The flight arrived _____ Dakar two hours late.\"",
+      "options": [
+        "to",
+        "at",
+        "in",
+        "on"
+      ],
+      "correctIndex": 2,
+      "explanation": "On utilise \"arrive in\" pour une ville ou un pays (arrive in Dakar, arrive in Senegal) et \"arrive at\" pour un bâtiment ou un lieu précis (arrive at the airport)."
+    },
+    {
+      "question": "Quel phrasal verb signifie \"annuler\" (cancel) ?",
+      "options": [
+        "put off",
+        "call off",
+        "turn off",
+        "take off"
+      ],
+      "correctIndex": 1,
+      "explanation": "\"Call off\" = cancel (annuler). \"Put off\" = postpone (reporter)."
+    },
+    {
+      "question": "Quelle est la préposition correcte : \"Citizens must be aware _____ their rights and duties.\"",
+      "options": [
+        "about",
+        "with",
+        "of",
+        "for"
+      ],
+      "correctIndex": 2,
+      "explanation": "L’adjectif \"aware\" se construit toujours avec \"of\" : be aware of."
+    },
+    {
+      "question": "Choisissez la phrase grammaticalement correcte :",
+      "options": [
+        "She turned down it immediately.",
+        "She turned it down immediately.",
+        "She it turned down immediately.",
+        "She turned down to it immediately."
+      ],
+      "correctIndex": 1,
+      "explanation": "\"Turn down\" (refuser) est un phrasal verb séparable : le pronom \"it\" doit se placer entre \"turned\" et \"down\"."
+    },
+    {
+      "question": "Que signifie \"run out of\" dans \"We have run out of fuel\" ?",
+      "options": [
+        "Courir dehors",
+        "Avoir trop de carburant",
+        "Ne plus avoir de carburant",
+        "Acheter du carburant"
+      ],
+      "correctIndex": 2,
+      "explanation": "\"Run out of something\" signifie être à court de / avoir épuisé ses réserves de."
+    },
+    {
+      "question": "Complétez : \"The new vaccination campaign prevented the disease _____ spreading.\"",
+      "options": [
+        "to",
+        "of",
+        "from",
+        "against"
+      ],
+      "correctIndex": 2,
+      "explanation": "Structure figée : prevent someone/something from + V-ing."
+    },
+    {
+      "question": "Que signifie \"carry out\" dans \"carry out an investigation\" ?",
+      "options": [
+        "Porter dehors",
+        "Abandonner",
+        "Mener / réaliser",
+        "Reporter"
+      ],
+      "correctIndex": 2,
+      "explanation": "\"Carry out\" signifie mener à bien, exécuter ou réaliser (une étude, une enquête, une expérience)."
+    },
+    {
+      "question": "Complétez : \"We must find a lasting solution _____ youth unemployment.\"",
+      "options": [
+        "of",
+        "to",
+        "against",
+        "at"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le nom \"solution\" se construit avec la préposition \"to\" : a solution to a problem."
     }
   ],
   "fiche_memo": [
-    "Phrasal verbs combine a verb and a particle, altering the original meaning.",
-    "Separable phrasal verbs require pronoun objects to be placed between the verb and the particle.",
-    "Inseparable phrasal verbs keep the object directly after the particle.",
-    "Bring about means to cause something to happen.",
-    "Carry out means to execute or perform a task.",
-    "Come up with means to produce an idea or solution.",
-    "Dependent prepositions must be memorized alongside their governing nouns, verbs, or adjectives."
+    "Temps : AT (heure précise, at night, at the weekend), ON (jour/date : on April 4th), IN (mois, année, saison, in the morning).",
+    "Durée : FOR + durée chiffrée ; SINCE + point de départ ; DURING + nom ; BY = au plus tard ; UNTIL = jusqu’à.",
+    "Zéro préposition après : discuss, enter, attend, reach, marry, obey, answer.",
+    "Gérondif (-ing) obligatoire après toute préposition, y compris \"to\" prépositionnel (look forward to + V-ing, be used to + V-ing, committed to + V-ing).",
+    "Collocations clés : depend on, rely on, consist of, succeed in, suffer from, prevent from, aware of, proud of, responsible for, solution to.",
+    "Phrasal verbs séparables : le pronom complément (it, them, him) se place OBLIGATOIREMENT au milieu (turn it off, give it up, fill it in).",
+    "Phrasal verbs inséparables et à 3 éléments : le pronom reste à la fin (look after them, come across him, put up with it, run out of it).",
+    "Paires synonymiques utiles : put off = postpone, call off = cancel, turn down = reject, carry out = conduct, bring about = cause, come up with = propose."
   ],
   "lexique": [
     {
-      "terme": "Phrasal verb",
-      "definition": "An idiomatic phrase consisting of a verb and another element, typically an adverb or a preposition."
+      "terme": "Carry out",
+      "definition": "Mener à bien, réaliser (une enquête, une expérience, une réforme)."
     },
     {
-      "terme": "Particle",
-      "definition": "A preposition or adverb functioning as part of a phrasal verb."
+      "terme": "Bring about",
+      "definition": "Provoquer, entraîner un changement ou une conséquence."
     },
     {
-      "terme": "Dependent preposition",
-      "definition": "A preposition that is obligatorily linked to a specific verb, noun, or adjective."
+      "terme": "Put off",
+      "definition": "Reporter à plus tard (synonyme formel : postpone)."
     },
     {
-      "terme": "Separable verb",
-      "definition": "A phrasal verb whose components can be separated by its object."
+      "terme": "Call off",
+      "definition": "Annuler définitivement (synonyme formel : cancel)."
     },
     {
-      "terme": "Inseparable verb",
-      "definition": "A phrasal verb whose components cannot be separated by an object."
+      "terme": "Turn down",
+      "definition": "Refuser une offre ou une demande (synonyme : reject) ; baisser le volume."
     },
     {
-      "terme": "Transitive",
-      "definition": "Requiring a direct object to complete its meaning."
+      "terme": "Put up with",
+      "definition": "Supporter, tolérer une situation pénible (synonyme : tolerate)."
+    },
+    {
+      "terme": "Come up with",
+      "definition": "Trouver, inventer ou proposer une idée ou une solution."
+    },
+    {
+      "terme": "Run out of",
+      "definition": "Tomber à court de, épuiser ses réserves de."
+    },
+    {
+      "terme": "Drop out of",
+      "definition": "Abandonner ses études ou une formation avant la fin."
+    },
+    {
+      "terme": "Pay off",
+      "definition": "Porter ses fruits, finir par être récompensé."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Temps",
+      "front": "Quelle est la différence entre \"by Friday\" et \"until Friday\" ?",
+      "back": "\"by Friday\" = au plus tard vendredi (date limite) ; \"until Friday\" = en continu jusqu’à vendredi."
+    },
+    {
+      "tag": "Calques",
+      "front": "Corrigez : \"We discussed about the problem and entered in the room.\"",
+      "back": "We discussed the problem and entered the room. (Zéro préposition après discuss et enter.)"
+    },
+    {
+      "tag": "Gérondif",
+      "front": "Complétez : \"I look forward to _____ (meet) you.\" Pourquoi ?",
+      "back": "meeting. Dans \"look forward to\", \"to\" est une préposition et toute préposition est suivie de V-ing."
+    },
+    {
+      "tag": "Syntaxe",
+      "front": "Où placer le pronom \"it\" dans \"turn off\" (séparable) et \"look after\" (inséparable) ?",
+      "back": "turn it off (au milieu) vs look after it (après la particule)."
+    },
+    {
+      "tag": "Synonymes",
+      "front": "Donnez les phrasal verbs correspondant à : postpone, cancel, reject.",
+      "back": "postpone = put off ; cancel = call off ; reject = turn down."
+    },
+    {
+      "tag": "Confusion",
+      "front": "Distinguez \"bring up\" et \"grow up\".",
+      "back": "bring up = élever un enfant (transitif : Parents bring up children) ; grow up = grandir (intransitif : Children grow up)."
     }
   ],
   "metadata_future": {
     "wolof_pret": false
-  },
-  "partie": "Programme officiel",
-  "resume_court": "Consolidation des phrasal verbs de niveau B2 et des prépositions dépendantes, avec un accent particulier sur la position des pronoms compléments et l'exactitude syntaxique exigée au baccalauréat."
+  }
 }

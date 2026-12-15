@@ -6,241 +6,440 @@
   "numero_chapitre": 7,
   "titre_chapitre": "Relative Clauses",
   "duree_heures": 4,
+  "partie": "Part I — Linguistic Competence",
+  "resume_court": "Etude complete des propositions relatives en anglais : distinction defining/non-defining, choix des pronoms et adverbes relatifs (who, whom, whose, which, that, where, when, what), omission, prepositions, relatif de phrase et relatives reduites.",
   "objectifs_pedagogiques": [
-    "Use who, whom, whose, which, that, where, when and what accurately",
-    "Distinguish defining and non-defining relative clauses",
-    "Use which to refer to an entire preceding clause"
+    "Distinguer avec precision une proposition relative determinante (defining) d une relative explicative (non-defining) et maitriser sa ponctuation.",
+    "Choisir sans erreur le pronom ou adverbe relatif adapte a l antecedent et a sa fonction (who, whom, whose, which, that, where, when, why, what).",
+    "Appliquer les regles d omission du pronom relatif (contact clauses) et de placement des prepositions selon le registre de langue.",
+    "Utiliser which pour reprendre toute une proposition et reduire des relatives a l aide de participes (-ing/-ed) pour enrichir son style au BAC."
   ],
   "prerequis": [
-    "Basic knowledge of English sentence structure and clause connection",
-    "Familiarity with personal and possessive pronouns"
+    "Maitrise de la structure de base de la phrase anglaise (sujet, verbe, complement d objet, complement circonstanciel).",
+    "Connaissance des pronoms personnels sujets/objets et des adjectifs possessifs (my, his, her, its, their).",
+    "Notions fondamentales sur les participes presents (-ing) et passes (-ed)."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Complete the sentence: \"The Senegalese writer _____ novel we studied in Terminale won a major literary prize.\"",
+      "options": [
+        "who",
+        "whom",
+        "whose",
+        "which"
+      ],
+      "correctIndex": 2,
+      "explanation": "\"Whose\" exprime la possession (\"dont le roman\") et remplace ici \"his/her\". Il est suivi directement du nom \"novel\" sans article."
+    },
+    {
+      "question": "Which sentence is grammatically correct?",
+      "options": [
+        "Saint-Louis, that is located in northern Senegal, is famous for its jazz festival.",
+        "Saint-Louis, which is located in northern Senegal, is famous for its jazz festival.",
+        "Saint-Louis which is located in northern Senegal is famous for its jazz festival.",
+        "Saint-Louis, what is located in northern Senegal, is famous for its jazz festival."
+      ],
+      "correctIndex": 1,
+      "explanation": "Saint-Louis est un nom propre deja identifie : la relative est non-defining (entre virgules) et interdit l emploi de \"that\" ou \"what\"."
+    },
+    {
+      "question": "Complete the sentence: \"He arrived thirty minutes late for the BAC mock exam, _____ worried his English teacher.\"",
+      "options": [
+        "that",
+        "what",
+        "who",
+        "which"
+      ],
+      "correctIndex": 3,
+      "explanation": "Pour reprendre l ensemble de la proposition precedente (\"ce qui\"), l anglais utilise obligatoirement une virgule suivie de \"which\"."
+    }
   ],
   "sections": [
     {
-      "titre": "1. Defining versus Non-Defining Relative Clauses",
+      "titre": "1. Defining vs Non-Defining Relative Clauses : sens et ponctuation",
       "explication_complete": [
-        "Relative clauses function as adjectives, modifying a noun or pronoun in the main clause. They are introduced by relative pronouns or adverbs. Understanding the distinction between defining and non-defining relative clauses is crucial for accurate punctuation and meaning.",
-        "A defining relative clause provides essential information identifying the noun it modifies. Without this clause, the sentence lacks necessary specificity and its core meaning changes. Commas are never used to set off defining relative clauses.",
-        "A non-defining relative clause provides supplementary, non-essential information about a noun that is already fully identified. If the clause is removed, the main sentence remains grammatically complete and retains its primary meaning. These clauses are always enclosed in commas."
+        "Une proposition relative (relative clause) joue le role d un adjectif developpe : elle vient preciser ou qualifier un nom ou un pronom appele antecedent (antecedent). En anglais, la distinction fondamentale oppose la relative determinante (defining ou restrictive relative clause) a la relative explicative (non-defining ou non-restrictive relative clause). Cette distinction n est pas une simple nuance de ponctuation : elle modifie directement le sens de la phrase et conditionne le choix des pronoms autorises.",
+        "La relative determinante (defining) apporte une information indispensable pour identifier de quelle personne ou de quelle chose on parle. Si on la supprime, la phrase perd sa precision ou devient vague. Elle ne prend JAMAIS de virgules. Par exemple : \"The candidates who revised regularly passed the Baccalaureat with honours.\" Ici, on ne parle pas de tous les candidats, mais uniquement de ceux qui ont revise regulierement. Dans ce type de relative, \"that\" peut remplacer \"who\" ou \"which\", et le pronom relatif peut meme disparaitre lorsqu il est complement d objet.",
+        "A l inverse, la relative explicative (non-defining) apporte une information supplementaire, accessoire, sur un antecedent deja parfaitement identifie (un nom propre comme \"Dakar\", \"Mariama Ba\", un nom precede d un possessif comme \"my father\", ou un nom unique). Si l on retire la relative, la phrase principale reste claire et complete. Elle est obligatoirement encadree par des virgules (ou precedee d une virgule en fin de phrase). Exemple : \"Mariama Ba, who wrote So Long a Letter, remains a major figure in African literature.\"",
+        "Deux regles absolues regissent la relative non-defining et tombent tres frequemment aux epreuves de Linguistic Competence du BAC : premierement, l emploi de \"that\" y est strictement interdit (on emploie uniquement \"who\", \"whom\", \"whose\", \"which\", \"where\", \"when\") ; deuxiemement, le pronom relatif ne peut JAMAIS y etre omis, meme s il est complement d objet. Comparez : \"My brother who lives in Thies is a doctor\" (j ai plusieurs freres, je precise celui de Thies) et \"My brother, who lives in Thies, is a doctor\" (je n ai qu un seul frere, et j ajoute qu il vit a Thies)."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "Defining vs Non-Defining Punctuation",
-          "contenu": "Defining relative clauses are integrated without commas (e.g., 'The students who studied hard passed the BAC.'). Non-defining clauses require commas before and after (e.g., 'The exam, which was very difficult, tested our grammar.')."
+          "titre": "Les 3 differences cles : Defining vs Non-Defining",
+          "contenu": "1) Ponctuation : aucune virgule en defining ; virgules obligatoires en non-defining. 2) Pronom \"that\" : autorise en defining ; strictement interdit en non-defining. 3) Omission du pronom objet : possible en defining ; impossible en non-defining."
         },
         {
           "type": "ATTENTION",
-          "titre": "The 'That' Trap",
-          "contenu": "The relative pronoun 'that' can replace 'who' or 'which' in defining clauses, but it can NEVER be used in non-defining clauses or after prepositions."
+          "titre": "Le piege du \"that\" apres une virgule",
+          "contenu": "Au BAC, si vous voyez une virgule juste avant le blanc a completer (\", _____\"), eliminez immediatement \"that\". Exemple correct : \"The TER, which connects Dakar to Diamniadio, saves commuters hours every week.\""
         }
       ],
-      "formules": [
-        "Noun + [Who / Which / That] + Defining Clause (No commas)",
-        "Noun + , + [Who / Which] + Non-Defining Clause (Commas required)"
-      ]
+      "formules": []
     },
     {
-      "titre": "2. Key Relative Pronouns and Their Specific Functions",
+      "titre": "2. Pronoms et adverbes relatifs : who, whom, whose, which, that, where, when, why et what",
       "explication_complete": [
-        "Selecting the correct relative pronoun depends on the grammatical role it plays within the relative clause (subject, object, or possessive) and the nature of the antecedent (person, place, time, or thing).",
-        "'Who' is used for people as subjects, while 'whom' serves as the formal object of a verb or preposition, though 'who' or 'that' frequently replaces 'whom' in modern spoken English. 'Whose' indicates possession for both people and things, replacing possessive adjectives like his, her, or their.",
-        "'Where' denotes places, and 'when' refers to time expressions. Additionally, 'what' acts as a fusion of 'the thing that', functioning independently without a preceding antecedent noun."
+        "Le choix du pronom relatif depend de deux criteres cumulatifs : la nature de l antecedent (humain vs non-humain/chose/animal/idee) et la fonction grammaticale du relatif dans la subordonnee (sujet, objet, possessif, lieu, temps ou cause). Pour un antecedent humain, on utilise \"who\" en fonction sujet (\"The teacher who explained the lesson is from Kaolack\"). En fonction objet, la langue soutenue emploie \"whom\" (\"The headmaster whom we met yesterday was very encouraging\"), tandis que l anglais courant accepte \"who\", \"that\" (en defining) ou l omission. En revanche, immediatement apres une preposition, \"whom\" est obligatoire pour un humain (\"The candidate to whom the scholarship was awarded\").",
+        "Pour les choses, les objets, les idees et les animaux, on emploie \"which\" (en defining et non-defining) ou \"that\" (en defining uniquement). Exemple : \"The solar panels which / that power the school library were installed last year.\" Le pronom possessif \"whose\" correspond au francais \"dont le / dont la / dont les\". Il s emploie aussi bien pour les personnes que pour les choses et les institutions, et il est TOUJOURS suivi immediatement du nom possede sans article : \"A student whose parents live in Ziguinchor\", \"A country whose economy relies on agriculture and services.\"",
+        "Les adverbes relatifs \"where\" (lieu), \"when\" (temps) et \"why\" (cause, apres \"the reason\") remplacent un groupe prepositionnel (in which, at which, on which, for which). Attention au piege classique entre \"where\" et \"which\" pour un lieu : utilisez \"where\" uniquement si le lieu est complement circonstanciel (on peut le remplacer par \"in/at that place\"), mais utilisez \"which/that\" si le lieu est sujet ou complement d objet direct du verbe de la relative ! Comparez : \"Dakar is the city where I was born\" (I was born IN Dakar) vs \"Dakar is the city which / that attracts thousands of tourists\" (Dakar est sujet de attracts) ou \"The city which we visited\" (we visited the city, COD direct).",
+        "Enfin, il ne faut jamais confondre \"which / that\" avec le relatif nominal \"what\". \"What\" signifie \"the thing(s) that\" (\"ce qui / ce que\") et contient deja son propre antecedent : il ne doit donc JAMAIS suivre un nom. On dit : \"What matters most in Terminale is regular work\" ou \"I did not understand what the examiner asked.\" En revanche, apres \"all\", \"everything\", \"nothing\", \"anything\", \"something\" ou un superlatif, on emploie \"that\" (et jamais \"what\") : \"Everything that she said was true\" (et non \"Everything what she said\")."
       ],
       "encadres": [
         {
           "type": "METHODE",
-          "titre": "Choosing Whose vs Who's",
-          "contenu": "Always verify if possession is intended. 'Whose' shows ownership (e.g., 'The teacher whose class we attend'), whereas 'who's' is a contraction of 'who is' or 'who has'."
-        },
-        {
-          "type": "EXEMPLE_RESOLU",
-          "titre": "Possessive Relative Clause",
-          "contenu": "Combine: 'We met an artist. Her paintings were exhibited in Dakar.' Result: 'We met an artist whose paintings were exhibited in Dakar.'"
-        }
-      ],
-      "formules": [
-        "Person + WHO (Subject) / WHOM (Object) / WHOSE (Possession)",
-        "Thing + WHICH / THAT",
-        "Place + WHERE, Time + WHEN"
-      ]
-    },
-    {
-      "titre": "3. Advanced Usage: 'Which' Referring to an Entire Clause",
-      "explication_complete": [
-        "A sophisticated feature of relative clauses is the ability of the pronoun 'which' to refer back to an entire preceding clause or statement, rather than a single noun antecedent.",
-        "In this structure, 'which' introduces a comment, evaluation, or consequence stemming from the main clause. It is invariably preceded by a comma to separate the main idea from the commentary.",
-        "This stylistic device elevates written expression, allowing students to synthesize complex arguments smoothly in argumentative essays or exam commentaries."
-      ],
-      "encadres": [
-        {
-          "type": "REGLE",
-          "titre": "Clausal 'Which'",
-          "contenu": "When 'which' modifies a whole clause, it translates roughly to 'and this fact' or 'which circumstance'. It always requires a comma."
+          "titre": "Test rapide pour choisir entre WHERE et WHICH",
+          "contenu": "Reconstruisez mentalement la relative en phrase simple : si vous avez besoin d une preposition (in/at/to + lieu), choisissez WHERE (\"The school where I study\" = I study IN the school). S il n y a pas de preposition (sujet ou COD direct), choisissez WHICH ou THAT (\"The school which won the award\" / \"The school which I visited\")."
         },
         {
           "type": "ATTENTION",
-          "titre": "Avoid 'That' for Sentences",
-          "contenu": "Never use 'that' to refer to an entire preceding clause. Only 'which' is grammatically correct in this specific role."
+          "titre": "Ne confondez jamais WHOSE et WHO S, ni WHAT et THAT",
+          "contenu": "\"Whose\" indique la possession et precede un nom (\"the girl whose bag was lost\"). \"Who s\" est la contraction de \"who is\" ou \"who has\". De meme, apres \"all / everything / nothing / the only thing\", utilisez toujours THAT (ou rien), jamais WHAT."
         }
       ],
-      "formules": [
-        "[Main Clause / Statement], which [Comment or Consequence]."
-      ]
+      "formules": []
+    },
+    {
+      "titre": "3. Omission du relatif (contact clauses), prepositions et relatif de phrase (sentential which)",
+      "explication_complete": [
+        "En anglais, il est tres frequent et tres naturel d omettre le pronom relatif (\"zero relative\" ou \"contact clause\"). Toutefois, cette omission obeit a deux conditions strictes qui doivent etre reunies simultanement : la relative doit etre determinante (defining, sans virgules) ET le pronom relatif doit etre complement d objet (direct ou d une preposition placee en fin de proposition). Exemple : \"The book (which / that) I borrowed from the UCAD library is fascinating.\" Ici, \"I\" est le sujet de \"borrowed\", donc le relatif est objet : on peut le supprimer.",
+        "En revanche, il est strictement impossible d omettre le pronom relatif lorsqu il est sujet du verbe de la relative. Dans \"The student who sits next to me speaks fluent English\", \"who\" est sujet de \"sits\" : le supprimer produirait une phrase agrammaticale. De meme, on ne peut jamais omettre \"whose\", ni omettre un pronom en proposition non-defining, ni omettre un pronom immediatement precede d une preposition.",
+        "La place des prepositions dans les relatives distingue nettement le registre formel (apprecie dans les essais academiques) du registre courant. En registre formel, la preposition precede le pronom relatif, qui doit alors etre obligatoirement \"whom\" (humain) ou \"which\" (chose) — jamais \"that\", jamais \"who\" : \"The professor to whom I sent my essay replied promptly\" ; \"The project in which Senegal invested is thriving.\" En registre courant, la preposition est rejetee en fin de proposition, ce qui permet d utiliser \"who\", \"which\", \"that\" ou meme d omettre le pronom : \"The professor (who/that) I sent my essay to replied promptly.\"",
+        "Un outil stylistique majeur pour le BAC est le relatif de phrase (sentential relative clause), introduit par une virgule suivie de \"which\". Dans ce cas, \"which\" ne reprend pas un nom precis, mais l ensemble de l idee ou du fait enonce dans la proposition principale. Il se traduit par \"ce qui\" ou \"ce que\" et s accorde toujours avec un verbe au singulier : \"Youth unemployment is rising in many cities, which pushes governments to promote vocational training.\" Attention : on ne peut jamais utiliser \"what\" ou \"that\" a la place de \", which\" dans cette structure."
+      ],
+      "encadres": [
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Deux registres pour une relative avec preposition",
+          "contenu": "Phrase de depart : \"This is the scholarship. Awa applied for it.\" -> Registre formel : \"This is the scholarship for which Awa applied.\" -> Registre courant : \"This is the scholarship (which/that) Awa applied for.\" (Interdit : \"for that Awa applied\")."
+        },
+        {
+          "type": "REGLE",
+          "titre": "Sentential \"which\" (reprise de toute une proposition)",
+          "contenu": "Structure : [Proposition principale] + virgule + which + verbe au singulier. Exemple : \"She passed her exam with distinction, which made her family in Saint-Louis extremely proud.\" Jamais de \"that\" ni de \"what\" apres la virgule."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "4. Propositions relatives reduites (participle clauses) et pieges des francophones",
+      "explication_complete": [
+        "Pour alleger leurs phrases et gagner en elegance dans les essais du Baccalaureat, les anglophones reduisent souvent les propositions relatives en supprimant le pronom relatif sujet et l auxiliaire \"be\" (ou en transformant un verbe actif en participe present). Lorsque la relative a un sens actif (action accomplie par l antecedent), on utilise le participe present en \"-ing\". Ainsi, \"The students who live in the campus residences share a study room\" devient \"The students living in the campus residences share a study room.\" Ce procede fonctionne meme si le verbe d origine n est pas a la forme progressive.",
+        "Lorsque la relative a un sens passif (action subie par l antecedent), on utilise le participe passe (\"-ed\" ou 3e colonne des verbes irreguliers). Par exemple, \"The essays which were written by Terminale L students showed strong critical thinking\" se reduit en \"The essays written by Terminale L students showed strong critical thinking.\" Cette structure est particulierement frequente dans les textes de presse et les sujets de comprehension ecrite du BAC.",
+        "Apres les expressions \"the first\", \"the second\", \"the last\", \"the only\" ou un superlatif, l anglais reduit tres souvent la relative a l aide d un infinitif complet (\"to + base verbale\"). Exemple : \"Cheikh Anta Diop was one of the first African scholars to challenge Eurocentric views of history\" (au lieu de \"who challenged\"). Cette tournure est un marqueur immediat de niveau avance en production ecrite.",
+        "Enfin, les candidats francophones doivent se mefier de trois interferences classiques : 1) Ne pas traduire le francais \"ce qui / ce que\" apres une virgule par \"what\" (utiliser \", which\") ; 2) Ne pas ajouter un pronom personnel redondant dans la relative (dire \"The girl whom I met\" et JAMAIS \"The girl whom I met her\") ; 3) Ne pas traduire \"le pays dont je parle\" par \"the country of which I speak about\" (eviter la double preposition : choisir \"the country of/about which I speak\" ou \"the country I am speaking about\")."
+      ],
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "Reduire une relative en 2 etapes",
+          "contenu": "Etape 1 : Verifiez si l antecedent fait l action (actif -> -ing) ou subit l action (passif -> participe passe). Etape 2 : Supprimez le relatif sujet et l auxiliaire. Ex. : \"The bridge that connects the two banks\" -> \"The bridge connecting the two banks\" ; \"The crops that are grown in Casamance\" -> \"The crops grown in Casamance\"."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Jamais de pronom redondant dans la relative",
+          "contenu": "Le pronom relatif remplace deja le nom dans la subordonnee. Ecrire \"The phone that I bought it yesterday\" est une faute grave. Forme correcte : \"The phone (that) I bought yesterday.\""
+        }
+      ],
+      "formules": []
     }
   ],
   "exercices": [
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Choosing Defining vs Non-Defining Pronouns",
-      "enonce": "Fill in the blanks with appropriate relative pronouns (who, which, whose, where). Add commas where necessary: 1. The university _______ is located in Dakar attracts international students. 2. My elder brother _______ lives in Saint-Louis is an engineer. 3. This is the boutique _______ I bought my traditional boubou.",
+      "titre": "Choisir le pronom ou adverbe relatif correct",
+      "enonce": "Complete each sentence with the most appropriate relative word (who, whom, whose, which, where, when, what). Justify each choice briefly.\n1. The doctor _____ treated my grandmother at Fann Hospital is very experienced.\n2. Gorée Island, _____ is a UNESCO World Heritage Site, attracts visitors from all over the world.\n3. The student _____ phone rang during the exam had to apologize.\n4. That is the exact village in Casamance _____ my mother grew up.\n5. I will never forget the day _____ the Baccalaureat results were announced.\n6. Do you remember _____ the teacher said about the essay introduction?",
       "corrige_etapes": [
-        "Step 1: Analyze sentence 1. The antecedent 'university' is modified by an essential defining clause. Answer: 'which' or 'that' with no commas.",
-        "Step 2: Analyze sentence 2. 'My elder brother' is already fully identified; the clause providing his location is extra information. Answer: ', who,' (commas required).",
-        "Step 3: Analyze sentence 3. 'The boutique' represents a location. Answer: 'where' (or 'in which')."
+        "1. who (ou that) : antecedent humain (\"The doctor\"), fonction sujet du verbe \"treated\", relative defining.",
+        "2. which : antecedent non-humain (\"Goree Island\"), relative non-defining entre virgules (\"that\" est interdit).",
+        "3. whose : exprime la possession (\"le telephone de l eleve\"), suivi directement du nom \"phone\".",
+        "4. where : complement circonstanciel de lieu (\"my mother grew up IN that village\").",
+        "5. when : complement circonstanciel de temps apres \"the day\" (\"on that day\").",
+        "6. what : signifie \"the thing that / ce que\", sans antecedent nominal devant lui."
       ],
       "necessite_schema": false
     },
     {
       "numero": 2,
       "type": "Application",
-      "titre": "Correcting Relative Pronoun Errors",
-      "enonce": "Identify and correct the errors in the following sentences related to Senegalese cultural life: 1. The musician that performed at the Théâtre National Daniel Sorano he was brilliant. 2. Aminata, that won the national academic award, is extremely dedicated.",
+      "titre": "Fusionner deux phrases avec une relative (defining ou non-defining)",
+      "enonce": "Combine each pair of sentences into a single sentence using a relative clause. Add commas ONLY when necessary.\n1. Moussa is my best friend. He won the national mathematics olympiad.\n2. We visited a museum in Dakar. The museum displays ancient West African artefacts.\n3. Fatou lent me a grammar book. Her sister studies English at UCAD.\n4. The bus was delayed by heavy rain. We were waiting for it.",
       "corrige_etapes": [
-        "Step 1: In sentence 1, remove the redundant subject pronoun 'he' after the relative clause.",
-        "Step 2: In sentence 2, 'Aminata' requires a non-defining clause. Replace 'that' with 'who' and enclose the clause in commas.",
-        "Step 3: Final corrected sentences: 'The musician who performed at the Théâtre National Daniel Sorano was brilliant.' and 'Aminata, who won the national academic award, is extremely dedicated.'"
+        "1. Moussa, who won the national mathematics olympiad, is my best friend. (Non-defining : \"Moussa\" est un nom propre deja identifie -> virgules obligatoires, pas de \"that\").",
+        "2. We visited a museum in Dakar which / that displays ancient West African artefacts. (Defining : identifie le musee -> pas de virgules).",
+        "3. Fatou, whose sister studies English at UCAD, lent me a grammar book. (Non-defining avec \"whose\" pour remplacer \"Her\").",
+        "4. The bus (which / that) we were waiting for was delayed by heavy rain. (Ou registre formel : \"The bus for which we were waiting was delayed by heavy rain.\" Aucune virgule, suppression du pronom redondant \"it\")."
       ],
       "necessite_schema": false
     },
     {
       "numero": 3,
       "type": "Approfondissement",
-      "titre": "Combining Sentences with Possessive and Clausal 'Which'",
-      "enonce": "Combine each pair of sentences into a single sentence using 'whose' or clausal 'which': 1. The local cooperative supports farmers. Their crops are exported to Europe. 2. The government announced a massive investment in renewable energy. This initiative will create thousands of jobs in rural areas.",
+      "titre": "Omission du relatif, prepositions et correction d erreurs",
+      "enonce": "Part A — Say whether the underlined relative pronoun can be omitted (YES / NO) and explain why:\n1. The article [that] we read in class dealt with climate change.\n2. The activist [who] spoke at the conference inspired the youth.\n3. Dakar, [which] I visited last summer, is growing rapidly.\n\nPart B — Correct the grammatical mistake in each sentence:\n4. Everything what he promised to the voters was forgotten.\n5. The man whom I spoke to him is the school principal.\n6. Senegal qualified for the finals, what delighted the entire nation.",
       "corrige_etapes": [
-        "Step 1: For pair 1, identify possession ('Their crops'). Replace with 'whose'. Result: 'The local cooperative supports farmers whose crops are exported to Europe.'",
-        "Step 2: For pair 2, recognize that the second sentence comments on the entire action of the first sentence.",
-        "Step 3: Apply clausal 'which'. Result: 'The government announced a massive investment in renewable energy, which will create thousands of jobs in rural areas.'"
+        "1. YES : relative defining sans virgule, et \"that\" est complement d objet direct de \"read\" (le sujet est \"we\").",
+        "2. NO : \"who\" est sujet du verbe \"spoke\" ; un pronom relatif sujet ne peut jamais etre omis.",
+        "3. NO : meme si \"which\" est objet de \"visited\", la relative est non-defining (entre virgules), ce qui interdit l omission.",
+        "4. Everything THAT he promised to the voters was forgotten. (Apres \"everything\", on utilise \"that\" ou rien, jamais \"what\").",
+        "5. The man (whom / who / that) I spoke to is the school principal. (Ou \"The man to whom I spoke...\". Suppression du pronom redondant \"him\").",
+        "6. Senegal qualified for the finals, WHICH delighted the entire nation. (Relatif de phrase : toujours \", which\", jamais \"what\")."
       ],
       "necessite_schema": false
     },
     {
       "numero": 4,
-      "type": "Sujet_Examen",
-      "titre": "BAC Style Transformation and Contextual Gap-Fill",
-      "enonce": "Rewrite the following passage about economic development in Thiès by integrating relative clauses smoothly: 'Last week, we visited a digital hub in Thiès. Young entrepreneurs work in this hub. They develop innovative mobile applications. The hub received a grant of 5 million FCFA. This funding allowed them to expand their workspace.'",
+      "type": "Approfondissement",
+      "titre": "Reduction de relatives et nuance de sens (where vs which)",
+      "enonce": "Part A — Rewrite each sentence using a reduced relative clause (-ing, -ed, or to-infinitive):\n1. The candidates who are sitting for the exam today must bring their ID cards.\n2. The solar energy project which was launched in northern Senegal creates local jobs.\n3. Aminata was the first girl in her village who graduated from medical school.\n\nPart B — Complete with WHERE or WHICH:\n4. Saint-Louis is a historic city _____ attracts many photographers.\n5. Saint-Louis is a historic city _____ the Senegal River meets the Atlantic Ocean.",
       "corrige_etapes": [
-        "Step 1: Combine sentences 1 and 2/3 regarding the hub and the entrepreneurs: 'Last week, we visited a digital hub in Thiès where young entrepreneurs work and develop innovative mobile applications.'",
-        "Step 2: Integrate the grant sentence using a non-defining clause or clausal 'which'.",
-        "Step 3: Final coherent paragraph: 'Last week, we visited a digital hub in Thiès where young entrepreneurs work and develop innovative mobile applications. The hub received a grant of 5 million FCFA, which allowed them to expand their workspace.'"
+        "1. The candidates sitting for the exam today must bring their ID cards. (Sens actif -> participe present \"-ing\").",
+        "2. The solar energy project launched in northern Senegal creates local jobs. (Sens passif -> participe passe \"-ed\").",
+        "3. Aminata was the first girl in her village to graduate from medical school. (Apres \"the first\" -> infinitif \"to + BV\").",
+        "4. which (ou that) : \"Saint-Louis\" est sujet du verbe \"attracts\" (pas de preposition de lieu).",
+        "5. where : complement circonstanciel de lieu (\"the river meets the ocean IN Saint-Louis\")."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "BAC Senegal — Linguistic Competence (Relative Clauses in Context)",
+      "enonce": "I. Fill in the blanks with the correct relative word (who, whom, whose, which, that, where, when, what) or write Ø where omission is best (4 pts):\nEducation is a powerful tool (1) _____ transforms societies. In Senegal, many young people (2) _____ come from rural areas move to cities (3) _____ universities are located. Professor Diop, (4) _____ lectures are always packed, often tells his students: \"(5) _____ you learn today shapes your future.\" Last year, the ministry built new science laboratories, (6) _____ significantly improved exam results in Terminale S. The mentor to (7) _____ I owe my success taught me that the only thing (8) _____ truly guarantees progress is perseverance.\n\nII. Rewrite the following sentences as indicated without changing their meaning (4 pts):\n1. I spoke to a journalist. Her report on youth entrepreneurship won a prize.\n-> I spoke to a journalist _______________________________________________.\n2. The textbooks that were distributed by the school helped the students.\n-> The textbooks _______________________________________________ (reduced clause).\n3. Many students neglect grammar revision. This explains why they lose easy marks.\n-> Many students neglect grammar revision, _______________________________________________.\n4. This is the exact conference hall. The Pan-African forum took place here.\n-> This is the exact conference hall _______________________________________________.",
+      "corrige_etapes": [
+        "Partie I : (1) which / that (sujet, chose) ; (2) who / that (sujet, humain) ; (3) where (lieu : universities are located IN those cities) ; (4) whose (possession : his lectures, non-defining) ; (5) What (ce que, sans antecedent) ; (6) which (sentential relative apres virgule) ; (7) whom (humain juste apres la preposition \"to\") ; (8) that ou Ø (apres \"the only thing\").",
+        "Partie II.1 : I spoke to a journalist whose report on youth entrepreneurship won a prize.",
+        "Partie II.2 : The textbooks distributed by the school helped the students.",
+        "Partie II.3 : Many students neglect grammar revision, which explains why they lose easy marks.",
+        "Partie II.4 : This is the exact conference hall where the Pan-African forum took place. (Ou \"...in which the Pan-African forum took place.\")"
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "BAC Senegal — Essay Writing (Guided Argumentative Essay)",
+      "enonce": "Topic (150-200 words): \"Write a short essay about a Senegalese figure (writer, scientist, artist, or community leader) or an educational initiative that has inspired you. Explain why this person or project matters for the youth today.\"\nRequirement: Include and underline mentally at least 5 different relative structures (a defining clause, a non-defining clause, \"whose\", a sentential \", which\", and a reduced relative clause).",
+      "corrige_etapes": [
+        "Etape 1 — Plan de l essai : Introduction (presentation de la figure choisie : Cheikh Anta Diop) ; Developpement (son parcours et son apport scientifique/culturel avec relatives variees) ; Conclusion (son heritage pour la jeunesse senegalaise actuelle).",
+        "Etape 2 — Modele redige (environ 175 mots) : \"Among the African intellectuals who have shaped modern thought, Cheikh Anta Diop holds a unique place. Born in Thieytou in 1923, he was a multidisciplinary scholar whose research in history, physics, and linguistics transformed the way the world views Africa. Cheikh Anta Diop, who founded the radiocarbon laboratory at IFAN in Dakar, dedicated his entire career to proving the cultural unity of the continent. At a time when colonial narratives dominated academic institutions, he was one of the first African scientists to use rigorous laboratory methods to defend historical truth. The books written by Diop, such as Nations Negres et Culture, still challenge students to think critically and independently. He also promoted the use of national languages in science and education, which remains a major debate in Senegal today. For young people preparing for the Baccalaureat, what matters most in his legacy is intellectual courage: he showed that rigorous work and self-confidence can open doors that once seemed permanently closed.\"",
+        "Etape 3 — Verification des structures exigees : Defining (\"who have shaped modern thought\", \"that once seemed permanently closed\") ; Whose (\"whose research...\") ; Non-defining (\"Cheikh Anta Diop, who founded...\") ; Reduced relative (\"The books written by Diop\", \"the first African scientists to use...\") ; Sentential which (\", which remains a major debate...\") ; Nominal what (\"what matters most...\")."
       ],
       "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "Which relative pronoun is used to indicate possession for both humans and things?",
+      "question": "Complete: \"The woman _____ lives next door in Mermoz is a pediatrician.\"",
       "options": [
-        "Who",
-        "Whose",
-        "Which",
-        "Whom"
+        "which",
+        "who",
+        "whom",
+        "whose"
       ],
       "correctIndex": 1,
-      "explanation": "'Whose' is the possessive relative pronoun corresponding to 'his', 'her', 'its', or 'their'."
+      "explanation": "Antecedent humain (\"The woman\") en fonction sujet du verbe \"lives\" -> \"who\"."
     },
     {
-      "question": "Choose the correct sentence regarding defining relative clauses.",
+      "question": "Complete: \"Dakar, _____ is the capital of Senegal, lies on the Cap-Vert peninsula.\"",
       "options": [
-        "The student, who studied diligently, passed the exam.",
-        "The student who studied diligently passed the exam.",
-        "The student, that studied diligently, passed the exam.",
-        "The student which studied diligently passed the exam."
+        "that",
+        "what",
+        "which",
+        "where"
+      ],
+      "correctIndex": 2,
+      "explanation": "Relative non-defining (apres virgule) et sujet du verbe \"is\" -> \"which\" uniquement (\"that\" est interdit, \"where\" ne peut pas etre sujet)."
+    },
+    {
+      "question": "Complete: \"We congratulated the candidate _____ essay received the highest mark.\"",
+      "options": [
+        "who",
+        "whom",
+        "who s",
+        "whose"
+      ],
+      "correctIndex": 3,
+      "explanation": "\"Whose\" exprime la possession (\"dont la redaction\")."
+    },
+    {
+      "question": "In which sentence can the relative pronoun be omitted?",
+      "options": [
+        "The teacher who gave us this homework is very strict.",
+        "The homework that the teacher gave us is very useful.",
+        "My uncle, whom you met yesterday, works in Thies.",
+        "The student whose laptop broke borrowed mine."
       ],
       "correctIndex": 1,
-      "explanation": "Defining clauses identifying a person take 'who' or 'that' without commas."
+      "explanation": "Dans \"The homework (that) the teacher gave us\", la relative est defining et \"that\" est objet de \"gave\"."
     },
     {
-      "question": "Can 'that' be used in a non-defining relative clause?",
+      "question": "Complete: \"She refused to tell me _____ had happened during the meeting.\"",
       "options": [
-        "Yes, always.",
-        "Yes, if referring to a person.",
-        "No, never.",
-        "Only after prepositions."
+        "that",
+        "which",
+        "what",
+        "whom"
       ],
       "correctIndex": 2,
-      "explanation": "'That' cannot be used in non-defining clauses or directly after prepositions."
+      "explanation": "\"What\" signifie \"ce qui\" et s emploie sans antecedent nominal."
     },
     {
-      "question": "What is the function of 'which' when preceded by a comma and referring to a whole sentence?",
+      "question": "Complete: \"The colleague to _____ I handed the report has already read it.\"",
       "options": [
-        "To indicate a physical location",
-        "To show possession",
-        "To comment on or state the consequence of the entire preceding clause",
-        "To replace a human subject"
+        "who",
+        "that",
+        "whom",
+        "which"
       ],
       "correctIndex": 2,
-      "explanation": "Clausal 'which' refers back to the entire preceding statement to add a comment or note a consequence."
+      "explanation": "Immediatement apres une preposition (\"to\"), on utilise obligatoirement \"whom\" pour une personne."
     },
     {
-      "question": "Identify the correct completion: 'The city _______ I was born is Dakar.'",
+      "question": "Complete: \"The stadium _____ the Lions of Teranga trained was completely renovated.\"",
       "options": [
         "which",
         "where",
-        "whose",
-        "whom"
+        "what",
+        "whose"
       ],
       "correctIndex": 1,
-      "explanation": "'Where' (or 'in which') is used as a relative adverb to refer to places."
+      "explanation": "\"Trained\" est intransitif ici : ils se sont entraines DANS le stade (\"in which\" = \"where\")."
     },
     {
-      "question": "Which sentence correctly uses 'whom'?",
+      "question": "Complete: \"The stadium _____ was built in Diamniadio can hold 50,000 spectators.\"",
       "options": [
-        "The mentor whom I respect most gave me advice.",
-        "The mentor whom gave me advice is wise.",
-        "The mentor whom house is near mine is kind.",
-        "The mentor whom works hard succeeds."
+        "where",
+        "who",
+        "which",
+        "what"
       ],
-      "correctIndex": 0,
-      "explanation": "'Whom' functions as the object of the verb 'respect' in the relative clause."
+      "correctIndex": 2,
+      "explanation": "Le nom de lieu \"The stadium\" est sujet du verbe \"was built\" -> \"which\" (ou \"that\"), jamais \"where\"."
+    },
+    {
+      "question": "Complete: \"All _____ glitters is not gold.\"",
+      "options": [
+        "what",
+        "which",
+        "that",
+        "whom"
+      ],
+      "correctIndex": 2,
+      "explanation": "Apres \"all\", \"everything\", \"nothing\", on utilise \"that\" (jamais \"what\")."
+    },
+    {
+      "question": "Complete: \"He failed to revise his irregular verbs, _____ cost him several points.\"",
+      "options": [
+        "that",
+        "what",
+        "which",
+        "who"
+      ],
+      "correctIndex": 2,
+      "explanation": "Le relatif de phrase reprenant toute la proposition precedente est toujours \", which\"."
+    },
+    {
+      "question": "Choose the correct reduced relative clause for: \"The mangoes that are harvested in Casamance are famous for their taste.\"",
+      "options": [
+        "The mangoes harvesting in Casamance are famous for their taste.",
+        "The mangoes harvested in Casamance are famous for their taste.",
+        "The mangoes to harvest in Casamance are famous for their taste.",
+        "The mangoes which harvested in Casamance are famous for their taste."
+      ],
+      "correctIndex": 1,
+      "explanation": "Sens passif (\"les mangues recoltees\") -> participe passe \"harvested\"."
+    },
+    {
+      "question": "Identify the ONLY grammatically correct sentence:",
+      "options": [
+        "The girl who I saw her at the library is in Terminale L2.",
+        "The hotel in that we stayed was near the beach.",
+        "I enjoyed the documentary about Senegal that we watched yesterday.",
+        "My English teacher, that comes from Louga, loves poetry."
+      ],
+      "correctIndex": 2,
+      "explanation": "La phrase C est une relative defining correcte. A a un pronom redondant (\"her\"), B met \"that\" apres une preposition, D met \"that\" apres une virgule."
     }
   ],
   "fiche_memo": [
-    "Relative clauses function as adjectives modifying nouns or pronouns.",
-    "Defining clauses are essential, contain no commas, and can use 'that'.",
-    "Non-defining clauses provide extra information, require commas, and cannot use 'that'.",
-    "Use 'who' for subjects and 'whom' for objects when referring to people.",
-    "Use 'whose' to express possession for both persons and things.",
-    "Use 'where' for places and 'when' for time expressions.",
-    "A comma-preceded 'which' can refer to an entire preceding clause."
+    "Defining (essentielle) : aucune virgule, \"that\" autorise, omission du relatif objet possible.",
+    "Non-defining (accessoire) : virgules obligatoires, \"that\" et omission strictement interdits.",
+    "Humain : who (sujet), whom (objet formel / apres preposition), whose (possession).",
+    "Chose / animal / idee : which (partout) ou that (defining uniquement, jamais apres preposition).",
+    "Lieu : where = in/at which (circonstanciel) ; which/that si le lieu est sujet ou COD direct.",
+    "What = \"the thing(s) that\" (jamais d antecedent devant ; apres all/everything/nothing -> that).",
+    "Sentential relative : virgule + which + verbe singulier pour reprendre toute une proposition.",
+    "Relative reduite : sens actif -> -ing ; sens passif -> participe passe (-ed) ; apres the first/last/only -> to + BV."
   ],
   "lexique": [
     {
-      "terme": "Relative Clause",
-      "definition": "A subordinate clause that modifies a noun or noun phrase."
-    },
-    {
       "terme": "Antecedent",
-      "definition": "The noun, pronoun, or clause to which a relative pronoun refers back."
+      "definition": "Nom, pronom ou proposition que le pronom relatif reprend et qualifie."
     },
     {
-      "terme": "Defining Clause",
-      "definition": "A restrictive relative clause essential for identifying the antecedent."
+      "terme": "Defining relative clause",
+      "definition": "Proposition relative determinante (sans virgules), indispensable a l identification de l antecedent."
     },
     {
-      "terme": "Non-Defining Clause",
-      "definition": "A non-restrictive relative clause that provides non-essential supplementary information."
+      "terme": "Non-defining relative clause",
+      "definition": "Proposition relative explicative (entre virgules), apportant une information supplementaire non essentielle."
     },
     {
-      "terme": "Relative Pronoun",
-      "definition": "A pronoun such as who, which, or that used to introduce a relative clause."
+      "terme": "Contact clause (zero relative)",
+      "definition": "Relative determinante dont le pronom relatif complement d objet a ete omis."
+    },
+    {
+      "terme": "Sentential relative clause",
+      "definition": "Relative introduite par \", which\" reprenant l ensemble de la proposition precedente."
+    },
+    {
+      "terme": "Reduced relative clause",
+      "definition": "Relative contractee a l aide d un participe present (-ing), d un participe passe (-ed) ou d un infinitif."
+    },
+    {
+      "terme": "Relative adverb",
+      "definition": "Mot relatif (where, when, why) remplacant une preposition suivie de which."
+    },
+    {
+      "terme": "Nominal relative (what)",
+      "definition": "Pronom relatif fusionnant l antecedent et le relatif (\"the thing that / ce qui, ce que\")."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Regle d or",
+      "front": "Peut-on utiliser \"that\" dans une proposition relative entre virgules (non-defining) ?",
+      "back": "Non, jamais. Apres une virgule, on emploie uniquement who, whom, whose, which, where ou when."
+    },
+    {
+      "tag": "Piege BAC",
+      "front": "Quelle est la difference entre \"Dakar is the city WHERE...\" et \"Dakar is the city WHICH...\" ?",
+      "back": "WHERE s utilise quand Dakar est complement de lieu (\"where I live\" = in Dakar). WHICH s utilise quand Dakar est sujet ou COD (\"which attracts tourists\" / \"which I visited\")."
+    },
+    {
+      "tag": "Omission",
+      "front": "Quand peut-on omettre le pronom relatif en anglais ?",
+      "back": "Uniquement dans une relative defining (sans virgules) lorsque le pronom relatif est complement d objet (jamais quand il est sujet, jamais avec whose)."
+    },
+    {
+      "tag": "Possession",
+      "front": "Comment traduire \"L eleve dont le pere est medecin\" sans erreur ?",
+      "back": "\"The student whose father is a doctor.\" Toujours \"whose + nom sans article\" (jamais \"whose the father\")."
+    },
+    {
+      "tag": "Style BAC",
+      "front": "Comment traduire \"Il a reussi son examen, ce qui a rendu sa famille fiere\" ?",
+      "back": "\"He passed his exam, which made his family proud.\" Toujours virgule + which (jamais what ni that)."
+    },
+    {
+      "tag": "Reduction",
+      "front": "Reduisez : \"The students who study in this library\" et \"The novels that were written in French\".",
+      "back": "Actif -> \"The students studying in this library.\" Passif -> \"The novels written in French.\""
     }
   ],
   "metadata_future": {
     "wolof_pret": false
-  },
-  "partie": "Grammar and Syntax",
-  "resume_court": "Comprehensive study of defining and non-defining relative clauses, key relative pronouns (who, whom, whose, which, that, where, when), and advanced clausal reference."
+  }
 }

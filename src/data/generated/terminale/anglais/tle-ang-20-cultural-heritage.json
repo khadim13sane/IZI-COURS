@@ -6,71 +6,147 @@
   "numero_chapitre": 20,
   "titre_chapitre": "Theme: Cultural Heritage and Identity",
   "duree_heures": 4,
+  "partie": "Part II — Themes, Reading & Essay Writing",
+  "resume_court": "Exploration du patrimoine culturel materiel et immateriel (tangible and intangible heritage), de la preservation des langues locales et des traditions (Goree, Saint-Louis, teranga, oralite) face a la mondialisation. Le chapitre fournit les outils lexicaux, grammaticaux et methodologiques pour reussir la comprehension ecrite et l'essai argumentatif au BAC L.",
   "objectifs_pedagogiques": [
-    "Define tangible and intangible cultural heritage with Senegalese examples",
-    "Discuss the tension between globalization and preserving local languages and traditions",
-    "Argue for cultural dialogue and heritage preservation",
-    "Master advanced argumentative writing on cultural topics"
+    "Distinguer en anglais le patrimoine materiel (tangible heritage) et le patrimoine immateriel (intangible heritage) a partir d'exemples senegalais et africains reconnus par l'UNESCO.",
+    "Analyser la tension entre mondialisation culturelle (cultural globalization / homogenization) et preservation de l'identite locale (cultural roots, mother tongues).",
+    "Maitriser les structures de comparaison, de concession et de voix passive utiles pour presenter des sites historiques et debattre d'identite culturelle.",
+    "Traiter un sujet de Reading Comprehension type BAC sur la sauvegarde du patrimoine et la restitution des biens culturels.",
+    "Rediger un essai argumentatif nuance (200 a 250 mots) sur le dialogue interculturel, la fierte identitaire et l'ouverture au monde."
   ],
   "prerequis": [
-    "Intermediate English reading and writing proficiency",
-    "Basic knowledge of globalization and cultural studies",
-    "Understanding of essay structuring"
+    "Maitrise de la voix passive au present et au passe (is preserved, was built, has been listed).",
+    "Connaissance des comparatifs et superlatifs en anglais.",
+    "Vocabulaire de base sur la culture, l'histoire, les arts et le tourisme."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Which of the following is an example of 'intangible cultural heritage' in Senegal?",
+      "options": [
+        "The colonial buildings of Saint-Louis Island",
+        "The Stone Circles of Senegambia",
+        "Oral storytelling, griot music, and the spirit of teranga",
+        "The House of Slaves on Goree Island"
+      ],
+      "correctIndex": 2,
+      "explanation": "Le patrimoine immateriel ('intangible heritage') designe les pratiques vivantes, traditions orales, musiques, rituels et valeurs (teranga, art des griots), par opposition aux monuments physiques ('tangible heritage')."
+    },
+    {
+      "question": "What does 'cultural homogenization' mean in debates about globalization?",
+      "options": [
+        "The gradual loss of cultural diversity as global dominant models replace local traditions",
+        "The creation of new local museums in rural regions",
+        "The translation of African novels into European languages",
+        "The protection of endangered animal species in national parks"
+      ],
+      "correctIndex": 0,
+      "explanation": "'Cultural homogenization' (uniformisation culturelle) designe la tendance des cultures locales a s'effacer au profit d'un modele mondial standardise."
+    },
+    {
+      "question": "Choose the correct passive sentence: 'Goree Island _____ a UNESCO World Heritage Site in 1978.'",
+      "options": [
+        "designated",
+        "was designated",
+        "is designating",
+        "has designate"
+      ],
+      "correctIndex": 1,
+      "explanation": "L'action est datee dans le passe ('in 1978') et le sujet subit l'action (l'ile a ete classee) : on utilise donc le Past Simple passif ('was designated')."
+    }
   ],
   "sections": [
     {
-      "titre": "1. Defining Cultural Heritage: Tangible and Intangible Realms",
+      "titre": "1. Patrimoine materiel et immateriel : les richesses du Senegal",
       "explication_complete": [
-        "Cultural heritage is not merely a collection of old artifacts stored in museums; it is a dynamic, living system of values, traditions, and expressions passed down from generation to generation. In Senegal, as in the rest of Africa, heritage serves as the foundation of collective memory and individual identity. It anchors citizens in a shared history while providing the moral compass necessary to navigate contemporary social changes.",
-        "We generally divide cultural heritage into two distinct yet deeply interconnected categories: tangible and intangible. Understanding this duality is crucial for any comprehensive study of post-colonial societies seeking to reclaim their narratives."
+        "Le patrimoine culturel ('cultural heritage') ne se reduit pas a des objets figes derriere les vitrines d'un musee : il constitue l'heritage vivant qu'une societe recoit de ses ancetres, fait vivre au present et transmet aux generations futures ('passes down from generation to generation'). En anglais academique et dans les textes de l'UNESCO, on distingue systematiquement deux dimensions complementaires : le patrimoine materiel ('tangible heritage') et le patrimoine immateriel ('intangible heritage').",
+        "Le patrimoine materiel ('tangible heritage') regroupe les monuments, les sites archeologiques, les architectures historiques et les oeuvres d'art physiques. Le Senegal abrite des joyaux reconnus mondialement ('UNESCO World Heritage Sites') : l'Ile de Goree ('Goree Island') et sa Maison des Esclaves ('House of Slaves'), lieu de memoire universel de la traite transatlantique ; l'Ile de Saint-Louis ('Saint-Louis Island'), celebre pour son architecture coloniale et son pont Faidherbe ; les Cercles megalithiques de Senegambie ('Stone Circles of Senegambia') ; ou encore le pays Bassari et le Delta du Saloum. A ces sites s'ajoutent des institutions contemporaines comme le Musee des Civilisations Noires (MCN) a Dakar, qui celebre la creativite africaine d'hier et d'aujourd'hui.",
+        "Le patrimoine immateriel ('intangible heritage') englobe tout ce qui ne peut etre touche mais qui fonde l'ame d'un peuple : les langues nationales (wolof, pulaar, serere, diola, mandinka, soninke), la tradition orale portee par les griots ('oral tradition' / 'storytelling'), les danses et musiques (sabar, kora, mbalax), les rituels communautaires comme le Xoy en pays serere, les savoir-faire artisanaux (tissage du pagne tisse) et surtout la 'teranga', cette ethique senegalaise de l'hospitalite, du partage et du respect de l'autre.",
+        "Au Baccalaureat serie L, montrer le lien indissociable entre materiel et immateriel valorise fortement une copie. Par exemple, Goree est un site materiel, mais sa valeur profonde reside dans la memoire immaterielle de la resilience ('resilience'), de la dignite humaine et de la reconciliation qu'elle incarne. De meme, la lutte traditionnelle ('traditional wrestling' / 'lamb') associe un espace physique a des chants, des recits genealogiques ('taasu' / 'bakk') et une cohesion populaire unique."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "Tangible vs. Intangible Heritage",
-          "contenu": "Tangible heritage comprises physical artifacts such as monuments, historical buildings (e.g., the colonial architecture of Saint-Louis), and archaeological sites (e.g., the stone circles of Senegambia). Intangible heritage encompasses non-physical practices, oral traditions, performing arts, social practices, rituals, and festive events (e.g., the Xoy ceremony in the Sine Saloum region or the Ndawrabine dance)."
+          "titre": "Vocabulaire precis : patrimoine et transmission",
+          "contenu": "- Tangible heritage : patrimoine materiel (monuments, artifacts, historical landmarks, archaeological sites).\n- Intangible heritage : patrimoine immateriel (oral traditions, folklore, rituals, craftsmanship, mother tongues).\n- Verbes de transmission : to pass down (transmettre), to hand down (leguer), to safeguard / preserve (sauvegarder), to cherish (cherir), to revive (faire revivre), to showcase (mettre en valeur).",
+          "conclusion": "Utilisez 'pass down to future generations' plutot que la traduction litterale 'transmit to the future'."
         },
         {
           "type": "EXEMPLE_RESOLU",
-          "titre": "Case Study: Gorée Island",
-          "contenu": "Gorée Island stands as a powerful tangible symbol of the transatlantic slave trade. However, its true heritage value is intrinsically linked to the intangible memory of resilience, pain, and reconciliation embodied by its inhabitants and visited annually by millions seeking connection with African roots."
-        }
-      ],
-      "formules": [
-        "Identity = Tangible History + Intangible Practices × Transmission"
-      ]
-    },
-    {
-      "titre": "2. Preserving Heritage in a Globalized World",
-      "explication_complete": [
-        "Globalization, often driven by Western media hegemony and digital connectivity, presents a profound paradox for developing nations. On one hand, it offers unprecedented platforms to showcase local cultures to a global audience. On the other hand, it accelerates cultural homogenization, threatening indigenous languages, traditional dress codes, and communal values.",
-        "In Senegal, the omnipresence of foreign cultural products via television, social media, and international music genres can lead to the marginalization of local artistic forms like Sabar or Mbalax among the younger generation. Therefore, active preservation strategies are required to maintain linguistic diversity and traditional knowledge systems."
-      ],
-      "encadres": [
-        {
-          "type": "ATTENTION",
-          "titre": "The Trap of Folklorigization",
-          "contenu": "When preserving culture, governments and communities must avoid reducing living traditions to mere tourist commodities or museum pieces frozen in time. Culture must remain dynamic and adaptable to modern realities without losing its core authenticity."
-        },
-        {
-          "type": "METHODE",
-          "titre": "Writing an Argumentative Paragraph on Globalization",
-          "contenu": "1. State the topic sentence clearly. 2. Provide a concrete Senegalese example (e.g., the rise of Senegalese hip-hop incorporating traditional instruments like the Kora). 3. Analyze the socio-cultural impact. 4. Conclude with a synthesizing statement on cultural resistance."
+          "titre": "Decrire un site patrimonial senegalais en anglais",
+          "contenu": "'Listed as a UNESCO World Heritage Site in 2000, the Island of Saint-Louis is renowned for its distinctive colonial architecture and vibrant jazz festival. However, rising sea levels and coastal erosion now threaten this priceless landmark, making urgent conservation policies vital for both local identity and cultural tourism.'",
+          "conclusion": "Trois elements cles en deux phrases : statut historique, valeur culturelle et enjeu contemporain de preservation."
         }
       ],
       "formules": []
     },
     {
-      "titre": "3. Cultural Dialogue as a Tool for Peace and Development",
+      "titre": "2. Mondialisation, identite culturelle et dialogue des cultures",
       "explication_complete": [
-        "Preserving heritage does not mean retreating into cultural isolationism or xenophobia. True cultural identity is forged through interaction, exchange, and dialogue with other civilizations. President Leopold Sedar Senghor's philosophy of the 'Rendez-vous du donner et du recevoir' (the meeting of giving and receiving) remains remarkably relevant today.",
-        "Cultural dialogue allows Senegalese youth to assert their place in the global village while remaining deeply rooted in 'Negritude' or local values ('Jom', 'Ngor', 'Teraanga'). It fosters mutual respect and transforms cultural diversity from a source of conflict into a driver for sustainable development and national cohesion."
+        "L'un des sujets les plus frequents au BAC L porte sur l'impact de la mondialisation ('globalization') sur les identites locales. D'un cote, la diffusion planetaire des films, des plateformes de streaming, des modes vestimentaires et de la langue anglaise expose la jeunesse africaine a une 'cultural homogenization' (uniformisation culturelle), parfois qualifiee d'acculturation ou de 'cultural alienation' (alienation culturelle). Certains observateurs s'inquietent de voir des adolescents maitriser les tendances internationales tout en negligeant leur langue maternelle ('mother tongue'), les proverbes de leurs grands-parents ou l'histoire precoloniale de leur pays.",
+        "D'un autre cote, il serait reducteur de presenter la mondialisation uniquement comme une menace. Le president-poete Leopold Sedar Senghor formulait deja l'ideal de la 'Civilisation de l'Universel', fonde sur 'enracinement et ouverture' ('rootedness and openness'). En anglais, on exprime cette dynamique par les expressions 'cultural cross-fertilization' (fecondation mutuelle des cultures) et 'intercultural dialogue' (dialogue interculturel). Les technologies numeriques permettent aujourd'hui aux artistes senegalais — musiciens, stylistes de la Dakar Fashion Week, cineastes, ecrivains — de rayonner sur la scene mondiale tout en puisant dans leurs racines africaines ('cultural roots').",
+        "La question des langues locales ('indigenous / national languages') occupe une place centrale dans ce debat. Une langue n'est pas un simple outil de communication : elle vehicule une vision du monde ('worldview'), un humour, des savoirs ecologiques et medicinaux ancestraux. Lorsqu'une langue disparait ('becomes extinct'), c'est une bibliotheque entiere qui brule, selon la celebre formule d'Amadou Hampate Ba ('In Africa, an old man who dies is a library that burns'). Promouvoir le bilinguisme ou le multilinguisme ('multilingualism') — maitriser a la fois le wolof ou le pulaar, le francais et l'anglais — represente donc un atout identitaire et economique majeur.",
+        "Enfin, le debat contemporain sur la restitution des oeuvres d'art africaines ('restitution of looted artifacts') illustre le desir des societes africaines de se reapproprier leur memoire ('reclaim their historical narrative'). Le retour d'objets emblematiques, comme le sabre d'El Hadj Omar Tall expose a Dakar, suscite une reflexion riche sur la justice historique, la souverainete culturelle et la cooperation museale internationale."
+      ],
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "Nuancer le debat 'Tradition vs Modernite' dans un essai",
+          "contenu": "Evitez les positions extremes ('Globalization destroys everything' ou 'Traditions are outdated'). Adoptez une posture synthetique inspiree d'enracinement et d'ouverture :\n- Reconnaissez les risques : loss of linguistic diversity, erosion of local customs, cultural mimicry.\n- Valorisez les opportunites : global visibility for African arts, cultural tourism, hybrid creativity.\n- Concluez sur l'equilibre : embracing modernity while remaining anchored in one's roots.",
+          "conclusion": "La nuance ('balanced argumentation') fait la difference entre une copie moyenne (11/20) et une excellente copie (16+/20)."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Erreurs frequentes sur 'heritage', 'culture' et 'tradition'",
+          "contenu": "- 'Heritage' est indénombrable (uncountable) : on dit 'our cultural heritage is rich', JAMAIS 'our cultural heritages are'.\n- 'Information', 'knowledge', 'furniture', 'advice' sont aussi indenombrables.\n- Ne confondez pas 'historic' (historique, qui a marque l'histoire : 'a historic speech') et 'historical' (relatif a l'histoire : 'a historical monument / novel').\n- 'Preserve' (preserver/sauvegarder) != 'prevent' (empecher).",
+          "conclusion": "Retenez bien 'heritage is' (singulier) et la nuance 'historic' vs 'historical'."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "3. Structures grammaticales : voix passive, comparaison et propositions relatives",
+      "explication_complete": [
+        "Pour decrire des monuments, des traditions ou des politiques patrimoniales en anglais, la voix passive ('Passive Voice') est incontournable car l'accent est mis sur le site ou l'objet plutot que sur l'auteur de l'action. On construit le passif avec 'BE (conjugue au temps voulu) + Participe Passe' : Present Simple ('The Kankurang rite is celebrated in southern Senegal'), Past Simple ('The House of Slaves was built in the late 18th century'), Present Perfect ('Several ancient manuscripts have been digitized to protect them from decay'), et Modaux ('Endangered dialects must be taught in primary schools').",
+        "Les propositions relatives ('Relative Clauses') permettent d'enrichir une description sans accumuler des phrases courtes et hachees. On utilise 'who' pour les personnes ('Griots, who serve as living archives, preserve royal genealogies'), 'which' pour les choses et lieux en tant qu'objets ('The Dakar Biennale, which attracts artists from five continents, promotes contemporary African art'), 'where' pour le lieu ('Saint-Louis is a coastal city where colonial and African influences blend'), et 'whose' pour la possession ('Senegal is a nation whose hospitality is praised worldwide'). Notez l'usage des virgules pour les relatives non-determinatives ('non-defining relative clauses'), ou 'that' est interdit.",
+        "Enfin, pour comparer les epoques ou evaluer l'influence des cultures, maitrisez les structures comparatives complexes : 'as + adj + as' ('Intangible values are just as vital as physical monuments'), 'the more..., the more...' ('The more young people learn about their history, the prouder they become of their identity'), ainsi que 'unlike' / 'in contrast to' ('Unlike mass tourism, eco-cultural tourism respects local communities')."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "Key Vocabulary for Cultural Dialogue",
-          "contenu": "Essential terms include: cross-cultural fertilization, hybridization, preservation, safeguarding, assimilation, cultural imperialism, and mutual enrichment."
+          "titre": "Les relatives non-determinatives (Non-defining Relative Clauses)",
+          "contenu": "Lorsqu'on ajoute une information supplementaire sur un nom propre (Goree Island, Saint-Louis, Leopold Sedar Senghor) :\n1. On encadre la relative par deux virgules.\n2. On utilise 'who', 'which', 'whose' ou 'where' — JAMAIS 'that'.\nExemple correct : 'Goree Island, which lies off the coast of Dakar, symbolizes remembrance.'\nExemple incorrect : 'Goree Island, that lies off the coast of Dakar...'",
+          "conclusion": "Cette regle tombe tres regulierement dans les exercices de grammaire (Linguistic Competence) du BAC."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Passer de la voix active a la voix passive avec precision",
+          "contenu": "Active : 'Local artisans have preserved the art of woven fabric for centuries.'\nPassive : 'The art of woven fabric has been preserved by local artisans for centuries.'\nActive : 'Authorities should allocate more funds to museums.'\nPassive : 'More funds should be allocated to museums (by authorities).'",
+          "conclusion": "Verifiez toujours l'accord du verbe 'be' avec le nouveau sujet (singulier 'has been' vs pluriel 'have been')."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "4. Methodologie BAC L : textes culturels, opinion essay et lettre formelle",
+      "explication_complete": [
+        "Dans les sujets du BAC portant sur le patrimoine et l'identite, le texte de Reading Comprehension adopte souvent un ton reflexif ou engage (article de presse culturelle, discours d'ecrivain africain, rapport de l'UNESCO). Pour reussir les questions d'inference ('What does the author imply when he says...?'), ne cherchez pas une reponse mot pour mot : identifiez l'attitude de l'auteur ('author's tone' : admiring, critical, concerned, optimistic, nostalgic) a travers le choix des adjectifs et des verbes.",
+        "Dans les exercices de 'Matching' ou d'Information Transfer (tableau a completer a partir du texte), lisez les en-tetes de colonnes avant de scanner le texte ('scanning') pour reperer dates, lieux, causes et solutions. Soyez concis dans un tableau : des groupes nominaux precis valent mieux que de longues phrases recopiees.",
+        "Pour l'Essay Writing, deux formats reviennent frequemment sur ce theme : l'Opinion Essay ('Do you think globalization threatens African cultural identity?') et la Lettre Formelle ou Discours ('Write a speech for International Heritage Day urging young people to protect local traditions'). Dans un discours ('Speech'), commencez par saluer l'auditoire ('Honorable guests, dear teachers, and fellow students,'), utilisez des questions rhetoriques ('Can a tree survive without its roots?') et concluez par un appel a l'action ('Let us be proud ambassadors of our heritage!').",
+        "Enfin, appuyez toujours vos arguments sur des exemples concrets et verifies : la teranga, le Festival de Jazz de Saint-Louis, le Dak'Art (Biennale de l'Art Africain Contemporain), la Maison des Esclaves de Goree, le Musee des Civilisations Noires ou l'oeuvre d'auteurs senegalais (Senghor, Mariama Ba, Birago Diop, Ousmane Sembene). Un exemple culturel bien explique en deux phrases demontre une maturite intellectuelle tres recompensee au BAC L."
+      ],
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "Expressions idiomatiques et citations utiles pour les essais culturels",
+          "contenu": "- 'A people without the knowledge of their past history, origin and culture is like a tree without roots.' (Marcus Garvey)\n- 'Rootedness and openness' (Enracinement et ouverture — L. S. Senghor)\n- 'To strike a balance between preserving ancestral values and embracing modern progress.'\n- 'Cultural diversity is not a barrier to unity; rather, it is a source of collective wealth.'",
+          "conclusion": "Integrer une citation pertinente ou une formule forte dans l'introduction ou la conclusion marque immediatement l'esprit du correcteur."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Ne pas confondre essai argumentatif et simple description touristique",
+          "contenu": "Si le sujet vous demande de debattre de la sauvegarde du patrimoine face a la mondialisation, ne passez pas trois paragraphes a decrire la beaute des plages ou des monuments. Repondez a la problematique posee : causes de l'erosion culturelle, enjeux identitaires et solutions concretes (education, numerisation, tourisme durable).",
+          "conclusion": "Relisez la consigne ('prompt') apres chaque paragraphe pour verifier que vous ne faites pas de hors-sujet ('off-topic')."
         }
       ],
       "formules": []
@@ -80,149 +156,303 @@
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Identifying Heritage Types",
-      "enonce": "Classify the following Senegalese cultural elements into either 'Tangible Heritage' or 'Intangible Heritage' and provide a one-sentence justification for each: 1. The Djembé drumming techniques. 2. The Bassari Country cultural landscapes. 3. The Wolof proverb 'Nit, nit ay garabam'. 4. The railway station building in Thies.",
+      "titre": "Vocabulaire du patrimoine : classer et utiliser en contexte",
+      "enonce": "Complete the sentences with the right word from the list: [intangible - artifacts - restitution - rootedness - homogenization - landmarks].\n1. The Stone Circles of Senegambia and the Faidherbe Bridge are famous historical _____.\n2. Oral poetry, proverbs, and traditional dances belong to our _____ cultural heritage.\n3. Many scholars warn that global media monopolies could lead to cultural _____.\n4. Museums in Dakar are advocating for the _____ of looted colonial _____.\n5. Senghor's philosophy encourages _____ in African values combined with openness to the world.",
       "corrige_etapes": [
-        "1. Djembé drumming techniques: Intangible heritage, because it relies on oral transmission, bodily skills, and musical knowledge rather than physical structures.",
-        "2. Bassari Country cultural landscapes: Tangible heritage, as it consists of physical geographical areas modified by human interaction and ancestral agricultural practices.",
-        "3. Wolof proverb: Intangible heritage, representing oral tradition, philosophy, and linguistic expression.",
-        "4. Railway station in Thies: Tangible heritage, representing colonial architecture and industrial history manifested in physical stone and mortar."
+        "1. landmarks (monuments / sites emblematiques) : les Cercles megalithiques et le pont Faidherbe sont des reperes historiques majeurs.",
+        "2. intangible (immateriel) : la poesie orale, les proverbes et les danses sont des expressions non physiques.",
+        "3. homogenization (uniformisation) : la domination des grands medias mondiaux risque de standardiser les cultures.",
+        "4. restitution ... artifacts (restitution ... objets/artefacts) : le retour des objets anciens pilles durant la periode coloniale.",
+        "5. rootedness (enracinement) : le concept senghorien d'enracinement dans les valeurs africaines."
       ],
       "necessite_schema": false
     },
     {
       "numero": 2,
-      "type": "Approfondissement",
-      "titre": "Analyzing the Impact of Social Media on Local Languages",
-      "enonce": "Read the following scenario: Many urban teenagers in Dakar communicate predominantly in a hybrid mixture of French, English, and Wolof (Wollofrançais), often neglecting traditional rural dialects like Serer, Pulaar, or Diola. Write a 150-word analytical paragraph discussing whether this linguistic evolution threatens or enriches Senegalese cultural identity.",
+      "type": "Application",
+      "titre": "Grammaire : voix passive et propositions relatives",
+      "enonce": "A. Rewrite the sentences in the passive voice:\n1. UNESCO recognized the Bassari Country as a World Heritage Site in 2012.\n2. Coastal erosion is threatening historical buildings in Saint-Louis.\n3. Schools must promote national languages alongside foreign languages.\n\nB. Combine each pair of sentences using a non-defining relative clause (who, which, whose, where):\n4. Birago Diop collected Wolof folktales. He was a renowned Senegalese writer.\n5. The Museum of Black Civilizations opened in 2018. It is located in Dakar.",
       "corrige_etapes": [
-        "Step 1: Introduce the phenomenon of linguistic hybridization in urban centers like Dakar.",
-        "Step 2: Present the argument that neglecting ancestral dialects weakens the transmission of deep indigenous knowledge systems and oral literature.",
-        "Step 3: Counter-argue that language is living and the emergence of new urban codes demonstrates cultural vitality and adaptation to globalization.",
-        "Step 4: Conclude that while linguistic creativity is positive, institutional support for national languages is vital to prevent linguistic erosion."
+        "1. The Bassari Country was recognized as a World Heritage Site by UNESCO in 2012. (Past Simple passif : was + participe passe.)",
+        "2. Historical buildings in Saint-Louis are being threatened by coastal erosion. (Present Continuous passif : are being + participe passe.)",
+        "3. National languages must be promoted alongside foreign languages by schools. (Modal passif : must be + participe passe.)",
+        "4. Birago Diop, who was a renowned Senegalese writer, collected Wolof folktales. (Virgules obligatoires, 'who' pour une personne.)",
+        "5. The Museum of Black Civilizations, which is located in Dakar, opened in 2018. (Virgules obligatoires, 'which' pour une chose/institution ; jamais 'that'.)"
       ],
       "necessite_schema": false
     },
     {
       "numero": 3,
-      "type": "Sujet_Examen",
-      "titre": "BAC Essay Question: Globalization vs. Tradition",
-      "enonce": "Some critics argue that globalization is eradicating local cultures, turning the world into a uniform Westernized marketplace. To what extent do you agree with this statement, using examples from Senegal and West Africa?",
+      "type": "Approfondissement",
+      "titre": "Reparer les erreurs typiques de copies BAC (Error Correction)",
+      "enonce": "Each sentence below contains ONE grammatical or lexical error. Identify the error and write the corrected sentence.\n1. Our cultural heritages are a source of pride for all Senegalese citizens.\n2. Goree Island, that attracts thousands of visitors every year, is a symbol of remembrance.\n3. We must prevent our ancestral traditions for the next generations.\n4. The historical speech of independence changed the destiny of the country.\n5. Despite globalization influences young people, local music remains very popular.",
       "corrige_etapes": [
-        "Step 1: Write an introduction defining globalization, introducing the thesis (globalization poses threats of homogenization, but local cultures actively resist and adapt through syncretism), and outlining the essay structure.",
-        "Step 2: Develop paragraph 1 on the threats of cultural imperialism (fast food, Western media dominance, loss of traditional attire in favor of imported clothing).",
-        "Step 3: Develop paragraph 2 on the mechanisms of resistance and re-appropriation (Senegalese cinema like Ousmane Sembene's works, local fashion designers using traditional fabrics like pagne tissé in modern cuts).",
-        "Step 4: Conclude by emphasizing that globalization is a two-way street where African nations can export their cultural values (Teraanga, Mbalax) to enrich the global community."
+        "1. Erreur : 'heritages are' -> Correction : 'Our cultural heritage is a source of pride for all Senegalese citizens.' ('Heritage' est indenombrable, donc toujours au singulier.)",
+        "2. Erreur : 'that' apres une virgule -> Correction : 'Goree Island, which attracts thousands of visitors every year, is a symbol of remembrance.' (On n'emploie jamais 'that' dans une relative entre virgules.)",
+        "3. Erreur : 'prevent' (= empecher) -> Correction : 'We must preserve (ou safeguard) our ancestral traditions for the next generations.'",
+        "4. Erreur : 'historical' -> Correction : 'The historic speech of independence changed the destiny of the country.' ('Historic' = qui a marque l'histoire ; 'historical' = qui appartient a l'etude de l'histoire.)",
+        "5. Erreur : 'Despite + sujet + verbe' -> Correction : 'Although globalization influences young people, local music remains very popular.' (Ou : 'Despite the influence of globalization on young people...')"
       ],
       "necessite_schema": false
     },
     {
       "numero": 4,
-      "type": "Application",
-      "titre": "Vocabulary in Context",
-      "enonce": "Fill in the blanks with the correct words from the chapter: assimilation, heritage, intangible, tangible, globalization. 1. The monuments of Saint-Louis represent our ______ heritage. 2. Oral poetry and traditional dances belong to ______ heritage. 3. Unchecked ______ can lead to the disappearance of minority languages.",
+      "type": "Approfondissement",
+      "titre": "Rediger une ouverture de discours pour la Journee du Patrimoine",
+      "enonce": "You have been chosen to deliver a short speech at your high school in Senegal on World Heritage Day. Write the opening paragraph (70-90 words) addressing the audience, using one rhetorical question, and introducing the theme of balancing cultural roots with modern openness.",
       "corrige_etapes": [
-        "1. tangible (referring to physical monuments)",
-        "2. intangible (referring to non-physical artistic expressions)",
-        "3. globalization (referring to worldwide economic and cultural integration processes)"
+        "Etape 1 — Criteres du genre 'Speech' : formule d'adresse directe au public, ton engage mais respectueux, question rhetorique, annonce claire du message.",
+        "Etape 2 — Modele redige (~82 mots) :\n'Honorable guests, dear teachers, and fellow students, thank you for gathering today to celebrate World Heritage Day. Allow me to begin with a simple question: can a baobab tree stand tall against the winds of time if its roots are cut? Of course not. Likewise, as Senegalese youth living in a fast-paced, globalized era, we cannot build a confident future if we forget our languages, our history, and our teranga. Today, let us explore how we can embrace modern progress while proudly safeguarding our cultural identity.'",
+        "Etape 3 — Analyse : metaphore culturelle locale ('baobab tree'), question rhetorique efficace, transition naturelle vers le corps du discours."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "BAC L — Reading Comprehension : Preserving Saint-Louis and Living Heritage",
+      "enonce": "Read the text carefully and answer the questions below.\n\n[1] Perched at the mouth of the Senegal River, the Island of Saint-Louis—locally known as Ndar—occupies a unique place in West African history. Founded in the seventeenth century, it served for generations as a crossroads of commerce, diplomacy, and artistic creativity. Its pastel-colored houses with wrought-iron balconies earned it a spot on the UNESCO World Heritage List in 2000.\n[2] Yet Saint-Louis is far more than an architectural treasure. Its true vitality lies in its intangible heritage: the legendary hospitality of its residents, the poetic elegance of its Wolof expressions, the regattas of the Guet Ndar fishermen, and an internationally celebrated jazz festival that blends African rhythms with global sounds. Every year, musicians, historians, and travelers arrive to experience this rare dialogue between memory and modernity.\n[3] Today, however, this historic city faces a dual threat. On the environmental front, climate change and coastal erosion are gradually swallowing parts of the Langue de Barbarie, forcing hundreds of fishing families to relocate. On the cultural front, rapid urbanization and the lack of funding make the restoration of aging buildings extremely difficult, while some young residents drift away from ancestral crafts in search of digital careers.\n[4] Fortunately, a new generation of architects, digital storytellers, and community associations is stepping forward. By creating 3D archives of endangered monuments, documenting elders' oral histories on podcasts, and promoting sustainable cultural tourism, they prove that modern technology does not have to destroy heritage—it can become its strongest guardian.\n\nQUESTIONS:\nA. True or False? Justify by quoting from the text.\n1. Saint-Louis is valuable solely because of its old colonial buildings.\n2. Environmental changes have already impacted local fishing communities.\n3. Young innovators are using digital tools to help save the city's heritage.\n\nB. Information Transfer: Complete the table with information from paragraph 3.\n- Environmental threat: ...\n- Consequence on population: ...\n- Cultural/economic challenge (give 1): ...\n\nC. Vocabulary: Find in the text synonyms for:\n1. meeting point / hub (paragraph 1)\n2. mixes / combines (paragraph 2)\n3. disappearing / taking in gradually (paragraph 3)\n4. protector / defender (paragraph 4)\n\nD. Referencing: What do these words refer to?\n1. 'it' (par. 1: 'it served for generations')\n2. 'they' (par. 4: 'they prove that modern technology')\n\nE. Open question: In your own words, explain how technology can support cultural preservation according to paragraph 4.",
+      "corrige_etapes": [
+        "A. True or False with justification :\n1. FALSE — Justification : 'Yet Saint-Louis is far more than an architectural treasure. Its true vitality lies in its intangible heritage...' (par. 2).\n2. TRUE — Justification : '...climate change and coastal erosion are gradually swallowing parts of the Langue de Barbarie, forcing hundreds of fishing families to relocate.' (par. 3).\n3. TRUE — Justification : 'By creating 3D archives of endangered monuments, documenting elders' oral histories on podcasts...' (par. 4).",
+        "B. Information Transfer (par. 3) :\n- Environmental threat : climate change and coastal erosion (affecting the Langue de Barbarie).\n- Consequence on population : hundreds of fishing families are forced to relocate.\n- Cultural/economic challenge : lack of funding for restoring aging buildings (ou : young residents drifting away from ancestral crafts).",
+        "C. Vocabulary in context :\n1. 'crossroads' (par. 1).\n2. 'blends' (par. 2).\n3. 'swallowing' (par. 3).\n4. 'guardian' (par. 4).",
+        "D. Referencing :\n1. 'it' refers to 'the Island of Saint-Louis / Ndar'.\n2. 'they' refers to 'a new generation of architects, digital storytellers, and community associations'.",
+        "E. Open question (modele de reponse) :\nAccording to paragraph 4, modern technology supports cultural preservation by allowing young people to record and safeguard threatened traditions. Specifically, they build 3D digital models of fragile monuments and produce podcasts to preserve the oral memories of elders for future generations."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "BAC L — Essay Writing : Globalization and Cultural Identity (200-250 words)",
+      "enonce": "Essay topic (Opinion / Discussion Essay):\n'Some people believe that globalization is destroying African cultural identity, while others argue that it offers new ways to share and enrich local heritage.'\nDiscuss both viewpoints and give your own opinion. (200-250 words)",
+      "corrige_etapes": [
+        "Etape 1 — Plan detaille :\n- Introduction : Presence quotidienne de la mondialisation en Afrique (medias, mode, langues) + problematique (menace d'uniformisation ou chance de rayonnement ?).\n- Paragraphe 1 (Risques de la mondialisation) : Uniformisation culturelle, recul des langues nationales chez les jeunes, imitation de modeles etrangers au detriment des valeurs locales.\n- Paragraphe 2 (Opportunites de la mondialisation) : Visibilite mondiale des arts africains (musique, mode, litterature), numerisation du patrimoine, tourisme culturel et dialogue interculturel.\n- Conclusion : Synthese inspiree d'enracinement et d'ouverture + role cle de l'ecole et de la famille.",
+        "Etape 2 — Redaction modele en anglais (236 mots) :\nIn an increasingly interconnected world, African youth are constantly exposed to global media, foreign lifestyles, and international languages. This reality has sparked a lively debate: does globalization erode African cultural identity, or does it provide powerful tools to revitalize and share local heritage?\n\nOn the one hand, critics rightly warn against cultural homogenization. Dominated by Western and global entertainment industries, social media and streaming platforms often promote uniform standards of beauty, consumption, and speech. Consequently, many young people neglect their mother tongues, ancestral proverbs, and traditional crafts, perceiving them as outdated. When local languages and customs fade, communities risk losing the collective memory that anchors their sense of belonging.\n\nOn the other hand, globalization can act as a catalyst for cultural visibility and innovation. Thanks to digital platforms and international festivals such as the Saint-Louis Jazz Festival or Dakar's Dak'Art Biennale, Senegalese musicians, designers, and writers now reach audiences across every continent. Furthermore, modern technologies enable historians and young creators to archive oral traditions, promote cultural tourism, and engage in respectful intercultural dialogue.\n\nIn conclusion, globalization itself is neither an enemy nor a savior; its impact depends on how societies respond to it. Echoing Leopold Sedar Senghor's call for rootedness and openness, I believe African nations should strengthen the teaching of national languages and local history in schools. Only by standing firmly on our cultural roots can we embrace the wider world without losing our soul.",
+        "Etape 3 — Verification : 236 mots, equilibre parfait entre les deux theses, reference culturelle senegalaise maitrisee (Senghor, Saint-Louis Jazz Festival, Dak'Art), grammaire et connecteurs irréprochables."
       ],
       "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "What is the primary difference between tangible and intangible cultural heritage?",
+      "question": "Which of the following belongs to 'tangible cultural heritage'?",
       "options": [
-        "Tangible heritage is old, while intangible heritage is modern.",
-        "Tangible heritage is physical and touchable, whereas intangible heritage consists of practices, oral traditions, and beliefs.",
-        "Tangible heritage is protected by UNESCO, while intangible heritage is not.",
-        "There is no difference between the two terms."
-      ],
-      "correctIndex": 1,
-      "explanation": "Tangible heritage refers to physical objects and structures, while intangible heritage encompasses living practices, expressions, and knowledge systems."
-    },
-    {
-      "question": "Which of the following is an example of intangible cultural heritage in Senegal?",
-      "options": [
-        "The House of Slaves on Gorée Island",
-        "The colonial buildings of Saint-Louis",
-        "The Xoy ritual in the Sine Saloum region",
-        "The railway tracks built during colonization"
+        "The Wolof oral tradition",
+        "The spirit of teranga",
+        "The Stone Circles of Senegambia",
+        "The Xoy divination ceremony"
       ],
       "correctIndex": 2,
-      "explanation": "The Xoy ritual is a traditional spiritual ceremony passed down orally and through practice, making it intangible heritage."
+      "explanation": "Les Cercles megalithiques de Senegambie sont un site archeologique materiel ('tangible heritage'), contrairement aux traditions orales et rituels ('intangible heritage')."
     },
     {
-      "question": "What did Leopold Sedar Senghor mean by 'le rendez-vous du donner et du recevoir'?",
+      "question": "Choose the grammatically correct sentence:",
       "options": [
-        "A policy of total economic isolation from Western nations",
-        "Cultural exchange where nations share their unique values and learn from others without losing their identity",
-        "The obligation to donate money to local museums",
-        "The rejection of all foreign languages in school curricula"
+        "Senegal's cultural heritages are famous worldwide.",
+        "Senegal's cultural heritage is famous worldwide.",
+        "Senegal's cultural heritage are famous worldwide.",
+        "A cultural heritages of Senegal is famous."
       ],
       "correctIndex": 1,
-      "explanation": "Senghor's philosophy advocates for fruitful cultural dialogue where African civilizations contribute their heritage to the world and receive elements from others while remaining authentic."
+      "explanation": "'Heritage' est un nom indenombrable (uncountable) en anglais : il ne prend pas de '-s' au pluriel et s'accorde toujours au singulier ('is')."
     },
     {
-      "question": "What is a major risk of unchecked globalization on local cultures?",
+      "question": "Complete the non-defining relative clause: 'Goree Island, _____ is a UNESCO site, attracts visitors from around the globe.'",
       "options": [
-        "Increased funding for local archives",
-        "Cultural homogenization and the dominance of Western cultural products",
-        "The revival of dead languages",
-        "Strict national border controls"
+        "that",
+        "who",
+        "which",
+        "what"
       ],
-      "correctIndex": 1,
-      "explanation": "Globalization often spreads dominant Western media and consumer habits, threatening local languages, traditions, and distinct cultural identities."
+      "correctIndex": 2,
+      "explanation": "Dans une proposition relative non-determinative (entre virgules) portant sur un lieu/une chose, on utilise 'which' et JAMAIS 'that'."
     },
     {
-      "question": "Which Senegalese value emphasizes hospitality and solidarity?",
+      "question": "What is the difference between 'historic' and 'historical'?",
       "options": [
-        "Teraanga",
-        "Assimilation",
-        "Homogenization",
-        "Colonialism"
+        "'Historic' means important in history; 'historical' means related to history or the past.",
+        "They have completely opposite meanings.",
+        "'Historical' is only used for people.",
+        "'Historic' is a verb and 'historical' is a noun."
       ],
       "correctIndex": 0,
-      "explanation": "Teraanga is the Wolof concept of hospitality, sharing, and generosity, which forms a core pillar of Senegalese cultural identity."
+      "explanation": "'A historic event' designe un evenement majeur qui marque l'histoire ; 'a historical document / museum' signifie lie a l'histoire."
+    },
+    {
+      "question": "Which phrasal verb means 'transmettre d'une generation a l'autre'?",
+      "options": [
+        "to pass down",
+        "to turn down",
+        "to break down",
+        "to put off"
+      ],
+      "correctIndex": 0,
+      "explanation": "'To pass down' (ou 'to hand down') signifie transmettre un heritage, des savoirs ou des traditions aux generations suivantes."
+    },
+    {
+      "question": "Put into the passive voice: 'Local communities are safeguarding the Kankurang tradition.'",
+      "options": [
+        "The Kankurang tradition is safeguarded by local communities.",
+        "The Kankurang tradition is being safeguarded by local communities.",
+        "The Kankurang tradition was safeguarded by local communities.",
+        "The Kankurang tradition has safeguarded by local communities."
+      ],
+      "correctIndex": 1,
+      "explanation": "Le Present Continuous actif ('are safeguarding') devient au passif 'is/are being + participe passe' -> 'is being safeguarded'."
+    },
+    {
+      "question": "Which phrase best translates Leopold Sedar Senghor's motto 'Enracinement et ouverture'?",
+      "options": [
+        "Isolation and rejection",
+        "Rootedness and openness",
+        "Tourism and profit",
+        "Tradition and nostalgia"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Rootedness and openness' traduit fidelement le concept senghorien d'enracinement dans ses valeurs culturelles et d'ouverture au monde."
+    },
+    {
+      "question": "What does 'the restitution of cultural artifacts' refer to?",
+      "options": [
+        "Selling ancient objects to private collectors",
+        "Returning looted or displaced historical objects to their countries of origin",
+        "Destroying old monuments to build skyscrapers",
+        "Translating folktales into English"
+      ],
+      "correctIndex": 1,
+      "explanation": "La restitution designe le retour dans leur pays d'origine d'oeuvres et d'objets culturels emportes notamment durant la periode coloniale."
+    },
+    {
+      "question": "Complete the sentence: 'The Museum of Black Civilizations is a landmark _____ architecture reflects African heritage.'",
+      "options": [
+        "who",
+        "which",
+        "whose",
+        "where"
+      ],
+      "correctIndex": 2,
+      "explanation": "'Whose' exprime la possession ('dont l'architecture reflete...') et peut s'utiliser pour des personnes comme pour des lieux ou objets."
+    },
+    {
+      "question": "Which expression means 'trouver un juste equilibre entre deux exigences'?",
+      "options": [
+        "To strike a balance between",
+        "To break a balance between",
+        "To lose a balance between",
+        "To fall a balance between"
+      ],
+      "correctIndex": 0,
+      "explanation": "La collocation idiomatique exacte est 'to strike a balance between X and Y'."
+    },
+    {
+      "question": "What is the main risk associated with 'cultural alienation'?",
+      "options": [
+        "Learning too many foreign languages at school",
+        "Becoming disconnected from one's own cultural roots and identity",
+        "Building too many museums in capital cities",
+        "Organizing international music festivals"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Cultural alienation' designe la perte de lien avec ses propres racines, sa langue et son identite culturelle."
+    },
+    {
+      "question": "In a BAC speech on heritage preservation, which rhetorical device is especially effective in the introduction?",
+      "options": [
+        "A bibliography of twenty books",
+        "A rhetorical question engaging the audience directly",
+        "Informal slang and text-message abbreviations",
+        "A long list of unrelated statistics"
+      ],
+      "correctIndex": 1,
+      "explanation": "Dans un discours ('speech'), une question rhetorique ('Can a tree survive without its roots?') capte immediatement l'attention de l'auditoire."
     }
   ],
   "fiche_memo": [
-    "Cultural heritage is divided into tangible (physical monuments, artifacts) and intangible (traditions, oral literature, rituals).",
-    "Globalization creates a tension between cultural homogenization and the preservation of local identities.",
-    "Senegal boasts world-renowned heritage sites such as Gorée Island, Saint-Louis, and the Bassari Country.",
-    "Linguistic diversity is a crucial component of intangible heritage that requires active protection against dominant global languages.",
-    "Cultural dialogue (Leopold Sedar Senghor's 'donner et du recevoir') promotes mutual enrichment rather than isolation.",
-    "Traditional values like 'Teraanga' and 'Jom' reinforce social cohesion in the face of modern challenges."
+    "Tangible heritage (monuments, sites : Goree, Saint-Louis, Cercles megalithiques) vs Intangible heritage (langues nationales, oralite des griots, Xoy, teranga).",
+    "'Heritage' est toujours indenombrable (singulier : 'our heritage is'). Ne jamais ecrire 'heritages'.",
+    "Voix passive incontournable pour le patrimoine : was listed / is celebrated / is being threatened / must be preserved.",
+    "Relatives entre virgules (non-defining) : utilisez who / which / whose / where — JAMAIS 'that'.",
+    "Distinction cle : 'historic' (marquant dans l'histoire) vs 'historical' (relatif a l'histoire) ; 'preserve' (preserver) vs 'prevent' (empecher).",
+    "Debat mondialisation : eviter le manicheisme ; opposer 'cultural homogenization' et 'cultural cross-fertilization' dans l'esprit d'enracinement et d'ouverture ('rootedness and openness').",
+    "Technologie et patrimoine : archives 3D, podcasts de memoire orale et tourisme culturel durable protegent la memoire au lieu de la detruire.",
+    "Dans un discours (Speech) au BAC : saluer le public, poser une question rhetorique, conclure par un appel a l'action positif."
   ],
   "lexique": [
     {
-      "terme": "Tangible Heritage",
-      "definition": "Physical artifacts, monuments, and structures that possess historical, artistic, or cultural significance."
+      "terme": "Tangible heritage",
+      "definition": "Patrimoine materiel (monuments, sites archeologiques, architectures, objets d'art)."
     },
     {
-      "terme": "Intangible Heritage",
-      "definition": "Non-physical practices, traditions, oral expressions, and performing arts passed down through generations."
+      "terme": "Intangible heritage",
+      "definition": "Patrimoine immateriel (langues, traditions orales, musiques, rituels, valeurs comme la teranga)."
     },
     {
-      "terme": "Globalization",
-      "definition": "The process of international integration arising from the interchange of world views, products, ideas, and culture."
+      "terme": "Cultural homogenization",
+      "definition": "Uniformisation culturelle ; perte de diversite culturelle sous l'effet d'un modele mondial dominant."
     },
     {
-      "terme": "Cultural Homogenization",
-      "definition": "The reduction in cultural diversity through the popularization and diffusion of a dominant cultural form."
+      "terme": "Rootedness and openness",
+      "definition": "Enracinement et ouverture ; concept de L. S. Senghor alliant fidelite identitaire et dialogue universel."
     },
     {
-      "terme": "Teraanga",
-      "definition": "A Senegalese Wolof concept representing hospitality, generosity, and communal solidarity."
+      "terme": "To pass down",
+      "definition": "Transmettre (des traditions, un savoir-faire, une memoire) d'une generation a la suivante."
     },
     {
-      "terme": "Syncretism",
-      "definition": "The amalgamation or attempted amalgamation of different religions, cultures, or schools of thought."
+      "terme": "Mother tongue",
+      "definition": "Langue maternelle ; premiere langue apprise dans la famille."
+    },
+    {
+      "terme": "Restitution",
+      "definition": "Restitution ; retour d'oeuvres ou d'objets culturels deplaces dans leur pays d'origine."
+    },
+    {
+      "terme": "Crossroads",
+      "definition": "Carrefour ; lieu de rencontre et d'echanges entre plusieurs cultures."
+    },
+    {
+      "terme": "Cultural alienation",
+      "definition": "Alienation culturelle ; detachement ou mepris envers sa propre culture d'origine."
+    },
+    {
+      "terme": "To strike a balance",
+      "definition": "Trouver un juste equilibre entre deux poles (ex. tradition et modernite)."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Heritage",
+      "front": "Quelle est la difference entre 'tangible heritage' et 'intangible heritage' ?",
+      "back": "'Tangible heritage' designe les biens physiques (Goree, Saint-Louis, objets), tandis que 'intangible heritage' designe les pratiques vivantes (langues, oralite, teranga, rituels)."
+    },
+    {
+      "tag": "Grammar",
+      "front": "Pourquoi la phrase 'Saint-Louis, that is a UNESCO site, is historic' est-elle fausse ?",
+      "back": "Dans une proposition relative non-determinative (entre virgules), 'that' est interdit : il faut ecrire 'Saint-Louis, which is a UNESCO site, is historic'."
+    },
+    {
+      "tag": "Vocabulary",
+      "front": "Quelle est la difference entre 'historic' et 'historical' ?",
+      "back": "'Historic' signifie marquant dans l'histoire ('a historic victory') ; 'historical' signifie qui concerne l'histoire ('a historical novel / building')."
+    },
+    {
+      "tag": "Uncountable",
+      "front": "Corrigez : 'Our cultural heritages are very rich.'",
+      "back": "'Our cultural heritage is very rich.' ('Heritage' est indenombrable, donc toujours au singulier.)"
+    },
+    {
+      "tag": "Philosophy",
+      "front": "Comment traduire 'Enracinement et ouverture' de Leopold Sedar Senghor ?",
+      "back": "'Rootedness and openness' — rester ancre dans ses racines africaines tout en s'ouvrant au dialogue interculturel."
+    },
+    {
+      "tag": "Idioms",
+      "front": "Comment dire en anglais 'trouver un juste equilibre entre tradition et modernite' ?",
+      "back": "'To strike a balance between tradition and modernity.'"
     }
   ],
   "metadata_future": {
     "wolof_pret": false
-  },
-  "partie": "Programme officiel",
-  "resume_court": "An in-depth exploration of cultural heritage, distinguishing between tangible and intangible forms using Senegalese examples, while analyzing the challenges of globalization and the importance of cultural dialogue."
+  }
 }

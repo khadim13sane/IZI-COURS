@@ -6,85 +6,145 @@
   "numero_chapitre": 23,
   "titre_chapitre": "Theme: Education and Lifelong Learning",
   "duree_heures": 4.5,
+  "partie": "Part II — Themes, Reading & Essay Writing",
+  "resume_court": "Etude approfondie de l'education comme droit fondamental et moteur de developpement humain : scolarisation et maintien des filles a l'ecole au Senegal, defis du systeme educatif (classes plethoriques, decrochage scolaire, formation professionnelle) et essor du e-learning et de l'apprentissage tout au long de la vie (lifelong learning). Inclut l'expression du but (purpose clauses), le gerondif/infinitif et une preparation complete aux epreuves du BAC L.",
   "objectifs_pedagogiques": [
-    "Argue why education is a fundamental right and an investment in human capital",
-    "Discuss challenges in education including overcrowded classrooms and dropout rates",
-    "Highlight the transformative impact of girls' education and lifelong learning",
-    "Master essay writing techniques and argumentative discourse for the BAC examination"
+    "Argumenter en anglais sur l'education en tant que droit humain fondamental (Article 26 de la DUDH) et investissement strategique en capital humain (human capital).",
+    "Analyser les defis contemporains des systemes educatifs africains : classes plethoriques (overcrowded classrooms), decrochage scolaire (school dropout), inegalites rurales et valorisation de la formation professionnelle (vocational training).",
+    "Expliquer l'impact transformateur de l'education des filles (girls' education), du e-learning et de la formation continue (lifelong learning) dans un marche du travail en mutation.",
+    "Maitriser les structures grammaticales du but (in order to, so as to, so that) ainsi que l'emploi du gerondif (V-ing) et de l'infinitif (to + BV) dans le discours academique.",
+    "Reussir une comprehension ecrite (Reading Comprehension) et un essai argumentatif de 200 a 250 mots type BAC L sur l'avenir de l'ecole et du numerique educatif."
   ],
   "prerequis": [
-    "Basic knowledge of global human rights instruments",
-    "Familiarity with vocabulary related to school systems and academic environments",
-    "Intermediate English grammar proficiency for argumentative essays"
+    "Maitrise des auxiliaires modaux de conseil et d'obligation (should, ought to, must, have to).",
+    "Vocabulaire courant de la vie scolaire et universitaire en anglais.",
+    "Connaissance de la methode de structuration d'un essai argumentatif (Introduction, Body Paragraphs PEEL, Conclusion)."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Complete the purpose clause correctly: 'The government built new regional high schools _____ rural girls would not have to walk ten kilometers every day.'",
+      "options": [
+        "in order to",
+        "so as to",
+        "so that",
+        "for to"
+      ],
+      "correctIndex": 2,
+      "explanation": "'So that' introduit une proposition complete avec un sujet different ('rural girls') suivi d'un modal ('would not have to'). 'In order to' et 'so as to' sont suivis d'une base verbale."
+    },
+    {
+      "question": "What does 'vocational training' refer to?",
+      "options": [
+        "Holiday camps organized during summer vacations",
+        "Practical education preparing learners directly for a specific trade or technical profession",
+        "Abstract theoretical research in philosophy",
+        "Private tutoring for elementary school pupils"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Vocational training' (la formation professionnelle et technique) forme directement a un metier concret (mecanique, electricite, couture, informatique, agronomie)."
+    },
+    {
+      "question": "Choose the correct verb pattern: 'Providing free textbooks can prevent disadvantaged students from _____ out of school.'",
+      "options": [
+        "drop",
+        "to drop",
+        "dropping",
+        "dropped"
+      ],
+      "correctIndex": 2,
+      "explanation": "La structure exacte est 'to prevent someone FROM + V-ing' ('empecher quelqu'un de faire quelque chose')."
+    }
   ],
   "sections": [
     {
-      "titre": "1. Education as Emancipation and Development",
+      "titre": "1. L'education : droit fondamental, emancipation et capital humain",
       "explication_complete": [
-        "Education is widely recognized not merely as a mechanism for acquiring academic knowledge, but as a powerful catalyst for human liberation and socio-economic development. At the individual level, acquiring critical thinking skills and literacy empowers citizens to break the cycle of poverty, make informed decisions regarding health and civic participation, and assert their fundamental human rights. In the context of developing nations, particularly in West Africa, education serves as the bedrock for building robust institutional frameworks and fostering democratic values.",
-        "From an economic perspective, human capital theory posits that investments in education yield significant returns both for the individual and the state. A well-educated workforce attracts foreign direct investment, stimulates innovation, and enhances national productivity. Consequently, governments must treat educational funding not as a discretionary budget item, but as a non-negotiable capital investment in the future of the nation."
+        "Reconnue comme droit humain inalienable par l'Article 26 de la Declaration universelle des droits de l'homme ('Universal Declaration of Human Rights'), l'education est bien plus que l'apprentissage de la lecture et du calcul ('literacy and numeracy'). Comme l'affirmait Nelson Mandela, 'Education is the most powerful weapon which you can use to change the world.' Au niveau individuel, l'ecole developpe l'esprit critique ('critical thinking'), l'autonomie intellectuelle et la capacite a exercer une citoyennete eclairee ('informed citizenship'). Elle constitue le levier le plus fiable pour briser le cercle vicieux de la pauvrete ('to break the cycle of poverty').",
+        "Sur le plan economique, les experts parlent de 'human capital' (capital humain) : investir dans des enseignants bien formes, des bibliotheques et des laboratoires scientifiques produit un rendement durable pour toute la nation. Un pays qui eleve le niveau de qualification de sa jeunesse attire les investissements, stimule l'entrepreneuriat local et renforce la resilience de ses institutions democratiques.",
+        "L'education des filles ('girls' education') occupe une place strategique dans les programmes de developpement au Senegal et en Afrique subsaharienne. Le celebre proverbe africain attribue a James Emman Kwegyir Aggrey — 'If you educate a man, you educate an individual; if you educate a woman, you educate a whole nation' — est confirme par toutes les etudes sociologiques : une jeune fille qui acheve ses etudes secondaires se marie plus tard (recul des mariages precoces / 'early marriages'), accede a une independance financiere, assure une meilleure sante et nutrition a ses enfants et veille a leur scolarisation. Au Senegal, les initiatives en faveur du maintien des filles a l'ecole (bourses, cantines scolaires, clubs scientifiques feminins et campagnes contre les grossesses precoces) illustrent cette priorite nationale."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "The Right to Education",
-          "contenu": "Article 26 of the Universal Declaration of Human Rights states that everyone has the right to education. This implies free elementary education, equal access to higher education based on merit, and the development of the human personality.",
-          "conclusion": "Education is an unalienable entitlement rather than a privilege."
-        },
-        {
-          "type": "METHODE",
-          "titre": "Structuring an Argumentative Paragraph",
-          "contenu": "When writing an essay for the BAC exam on education, use the PEEL structure: Point (topic sentence), Evidence (data or example), Explanation (analyzing the impact), and Link (connecting back to the thesis statement)."
-        }
-      ],
-      "formules": []
-    },
-    {
-      "titre": "2. Challenges in Modern Educational Systems",
-      "explication_complete": [
-        "Despite recognized benefits, contemporary educational systems face systemic hurdles that hinder progress. Overcrowded classrooms remain a pervasive issue in many urban centers across Senegal, where a single teacher may face upwards of sixty students. This infrastructural deficit severely limits individualized attention, compromises the quality of instruction, and leads to teacher burnout.",
-        "Furthermore, high dropout rates driven by economic hardship, early marriages, or child labor undermine completion targets. The mismatch between school curricula and labor market demands also creates graduate unemployment, fueling disillusionment among youth and necessitating urgent structural reforms."
-      ],
-      "encadres": [
-        {
-          "type": "ATTENTION",
-          "titre": "Distinguishing Causes and Consequences",
-          "contenu": "Students often confuse the root causes of educational dropout (such as extreme poverty and lack of infrastructure) with its consequences (such as youth unemployment and juvenile delinquency). Ensure clear separation in your essays."
+          "titre": "Collocations academiques sur l'education",
+          "contenu": "- To eradicate illiteracy : eradiquer l'analphabetisme\n- To break the cycle of poverty : briser le cercle de la pauvrete\n- To drop out of school / dropout rate : abandonner l'ecole / taux de decrochage scolaire\n- To bridge the gender gap in STEM : reduire l'ecart filles-garcons dans les filieres scientifiques\n- To foster critical thinking : developper l'esprit critique\n- Compulsory / free primary education : enseignement primaire obligatoire / gratuit",
+          "conclusion": "Notez que 'education' est un nom indenombrable dans son sens general : on dit 'Education is vital' (sans 'the'), mais 'a good education' lorsqu'il est qualifie par un adjectif."
         },
         {
           "type": "EXEMPLE_RESOLU",
-          "titre": "Analyzing Overcrowding",
-          "contenu": "Problem: Overcrowded classrooms in suburban Dakar high schools. Solution proposed: Public-private partnerships to build secondary infrastructure and decentralized vocational training centers."
+          "titre": "Developper un argument sur l'education des filles au BAC L",
+          "contenu": "'Investing in girls' education is not merely a matter of social justice; it is also an economic imperative. When young women complete secondary school and university, they delay early marriage, participate actively in the formal workforce, and reinvest a substantial share of their income into their children's health and schooling.'",
+          "conclusion": "L'usage de 'not merely... but also' (non seulement... mais aussi) structure l'argument avec elegance."
         }
       ],
       "formules": []
     },
     {
-      "titre": "3. The Transformative Impact of Girls' Education",
+      "titre": "2. Defis de l'ecole contemporaine, formation professionnelle et e-learning",
       "explication_complete": [
-        "Investing in the education of girls produces a multiplier effect that accelerates sustainable development. Educated women tend to marry later, have healthier children, and reinvest a significant portion of their income into their families and communities. Studies consistently demonstrate that closing the gender gap in secondary and tertiary education reduces infant mortality rates and improves overall societal well-being.",
-        "Overcoming cultural barriers, gender stereotypes, and security concerns on the way to school remains essential to achieving true parity in educational attainment."
-      ],
-      "encadres": [
-        {
-          "type": "REGLE",
-          "titre": "Gender Parity Principle",
-          "contenu": "Achieving Sustainable Development Goal 4 (SDG 4) requires eliminating gender disparities in education and ensuring equal access to all levels of education and vocational training for the vulnerable."
-        }
-      ],
-      "formules": []
-    },
-    {
-      "titre": "4. Lifelong Learning in a Changing World",
-      "explication_complete": [
-        "In the twenty-first century, formal schooling up to university level is no longer sufficient to guarantee lifelong employability. Rapid technological advancements, artificial intelligence, and evolving global markets demand a commitment to lifelong learning. Continuous upskilling and reskilling allow workers to adapt to disruptions in traditional job sectors.",
-        "Lifelong learning encompasses formal adult education programs, informal workshops, and digital self-teaching platforms, ensuring that citizens remain intellectually agile and economically resilient throughout their lives."
+        "Malgre les progres remarquables de la scolarisation primaire au Senegal, le systeme educatif fait face a des defis structurels que tout candidat au BAC L doit savoir analyser avec lucidite. Le premier defi concerne les effectifs plethoriques ('overcrowded classrooms') dans certaines ecoles urbaines et les abris provisoires ('temporary classrooms') dans des zones rurales reculees, qui compliquent le suivi individualise des eleves. S'y ajoutent le manque de manuels scolaires, la penurie de laboratoires et les greves recurrentes qui reduisent le temps effectif d'apprentissage.",
+        "Le second defi est l'adequation formation-emploi ('skills mismatch'). Pendant longtemps, les familles ont valorise presque exclusivement les filieres generales et les diplomes universitaires classiques, ce qui a alimente le chomage des jeunes diplomes ('graduate unemployment'). Aujourd'hui, revaloriser la formation professionnelle et technique ('vocational and technical training' — agrobusiness, energies renouvelables, BTP, metiers du numerique, artisanat moderne) apparait indispensable pour offrir des debouches concrets et lutter contre le decrochage scolaire.",
+        "Parallelement, la revolution numerique transforme l'acces au savoir grace au 'e-learning' (apprentissage en ligne) et a l'enseignement hybride ('blended learning'). Au Senegal, des institutions comme l'Universite Numerique Cheikh Hamidou Kane (UN-CHK, ex-UVS) ou les plateformes mobiles de revision hors ligne permettent a des milliers d'etudiants des regions (Tambacounda, Ziguinchor, Matam, Kaolack) d'acceder a des cours de qualite sans quitter leur ville. Toutefois, le e-learning ne peut remplacer entierement l'enseignant ('face-to-face interaction') : sans connexion abordable, electricite stable et encadrement pedagogique, il risque de creuser les inegalites scolaires.",
+        "Enfin, a l'ere de l'intelligence artificielle et de l'evolution rapide des metiers, l'education ne s'arrete plus a l'obtention d'un diplome a vingt ans : elle devient 'lifelong learning' (apprentissage tout au long de la vie). Se reconvertir ('reskilling'), actualiser ses competences ('upskilling') et cultiver sa curiosite intellectuelle deviennent des conditions essentielles de reussite professionnelle et d'epanouissement personnel."
       ],
       "encadres": [
         {
           "type": "METHODE",
-          "titre": "Vocabulary Enrichment for Essays",
-          "contenu": "Incorporate advanced terminology such as 'upskilling', 'reskilling', 'human capital', 'pedagogical framework', 'socio-economic disparity', and 'empowerment' to elevate your BAC essay score."
+          "titre": "Equilibrer un essai sur le E-Learning vs l'Ecole Traditionnelle",
+          "contenu": "Si le sujet compare cours en ligne et classe presentielle :\n- Atouts du E-learning : flexibilite horaire, acces pour les zones eloignees, ressources multimedia et revisions a son rythme (self-paced learning).\n- Limites du E-learning : fracture numerique (cout de la data/electricite), distraction, isolement social, absence de travaux pratiques en laboratoire.\n- Synthese ideale : le 'blended learning' (modele hybride) qui combine la chaleur humaine du professeur et la puissance des outils numeriques.",
+          "conclusion": "Le concept de 'blended learning' offre une conclusion moderne, realiste et tres appreciee au BAC."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Faux amis et confusions classiques du champ scolaire",
+          "contenu": "- 'College' (en anglais) = faculte / universite (aux USA) ou etablissement post-secondaire ; le 'college' francais (6e-3e) se dit 'middle school' ou 'junior high school'.\n- 'Library' = bibliotheque (PAS librairie, qui se dit 'bookshop / bookstore').\n- 'Diploma' vs 'Degree' : un diplome universitaire (Licence, Master) se dit 'a university degree' ('Bachelor's degree', 'Master's degree').\n- 'Pass an exam' = REUSSIR un examen (PAS 'passer' ! 'Passer un examen' se dit 'to take / sit an exam').",
+          "conclusion": "Ne jamais ecrire 'I will pass the BAC in July' pour dire 'je vais passer le BAC' : dites 'I will sit / take the BAC in July, and I hope to pass it!'"
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "3. Outils grammaticaux : exprimer le but (Purpose Clauses), gerondif et infinitif",
+      "explication_complete": [
+        "Dans les sujets sur l'education et les reformes scolaires, on exprime constamment l'objectif d'une politique ou d'une action ('Purpose Clauses'). En anglais, il existe deux familles de structures selon que les deux propositions ont le MEME sujet ou des sujets DIFFERENTS :\n- Meme sujet : 'to + BV', 'in order (not) to + BV', 'so as (not) to + BV'. Exemple : 'Students use offline revision apps in order to prepare for the BAC without spending too much mobile data.' Forme negative : 'She studies every evening so as not to fall behind.'\n- Sujets differents (ou quand on veut utiliser un modal) : 'so that + sujet + can / could / will / would + BV' (ou 'in order that', plus soutenu). Exemple : 'Schools provide free canteens so that rural children can focus on their lessons.' (Passe : '...provided free canteens so that rural children could focus...').",
+        "La maitrise des structures 'Gerund (V-ing)' vs 'Infinitive (to + BV)' evite de nombreuses fautes de syntaxe dans les essais. On utilise le gerondif (V-ing) :\n1. En position de sujet : 'Investing in vocational training reduces youth unemployment.'\n2. Apres toute preposition (of, in, for, from, by, without, committed to, look forward to) : 'By expanding e-learning, Senegal improves regional equity.' / 'Scholarships prevent bright girls from dropping out.'\n3. Apres certains verbes : avoid, enjoy, consider, suggest, keep, finish, deny, risk.",
+        "On utilise l'infinitif complet ('to + BV') apres les adjectifs ('It is essential to train qualified teachers'), apres des verbes comme decide, hope, manage, afford, strive, aim, et dans la structure 'verbe + objet + to + BV' ('encourage / allow / enable / urge someone to + BV' : 'Digital tools enable students to revise anywhere'). Attention enfin aux verbes 'make' et 'let' a la voix active, qui sont suivis de la base verbale SANS 'to' ('Good teachers make students feel confident')."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Synthese : Exprimer le but (Purpose) sans erreur",
+          "contenu": "- Meme sujet -> to / in order to / so as to + BV ('He works hard in order to pass.')\n- But negatif (meme sujet) -> in order not to / so as not to + BV (JAMAIS 'not to' seul en debut de but !)\n- Sujet different -> so that + Sujet + can/will (present) ou could/would (passe)\n- Pour la fonction d'un objet -> for + V-ing ('This app is designed for revising English grammar.') — JAMAIS 'for to revise' !",
+          "conclusion": "Bannissez definitivement la faute francophone 'for to + BV' : en anglais, c'est soit 'to + BV', soit 'for + V-ing'."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Reecrire des phrases de but au present et au passe",
+          "contenu": "1. 'Authorities built boarding schools. They wanted rural girls to finish high school.'\n-> 'Authorities built boarding schools so that rural girls could finish high school.'\n2. 'She revises her flashcards daily. She does not want to forget key vocabulary.'\n-> 'She revises her flashcards daily so as not to forget key vocabulary.'",
+          "conclusion": "Notez la concordance des temps avec 'so that' : passe ('built') -> 'could / would' ; present ('build') -> 'can / will'."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "4. Methodologie BAC L : synthese de fin de programme et excellence a l'ecrit",
+      "explication_complete": [
+        "Ce dernier chapitre de la partie thematique rassemble toutes les competences attendues le jour de l'epreuve d'Anglais LV1 au Baccalaureat. En Reading Comprehension, prenez l'habitude de gerer votre temps avec rigueur : 10 minutes pour une lecture globale ('skimming') et la comprehension des questions, 35 a 40 minutes pour repondre avec precision (justifications exactes, referencing, vocabulaire, questions ouvertes reformulees avec vos propres mots), et 5 minutes de verification.",
+        "Pour l'Essay Writing (environ 45 a 55 minutes), consacrez toujours 10 minutes au brouillon ('brainstorming & outlining') avant d'ecrire la premiere ligne au propre. Verifiez le type de sujet demande : Opinion Essay, For & Against Essay, Problem-Solution Essay, Formal Letter, Newspaper Article ou Speech. Chaque genre possede ses propres codes de presentation et de registre.",
+        "Une fois votre brouillon redige, gardez imperativement 5 a 7 minutes pour appliquer la grille de relecture 'C-G-V-P' :\n- C (Content & Count) : ai-je repondu a toute la consigne en 200-250 mots sans hors-sujet ?\n- G (Grammar) : accord sujet-verbe (-s a la 3e personne), temps coherents, pas de 'will' apres 'if', pas de '-s' aux indenombrables (information, advice, progress, heritage, education, research), pas de 'for to'.\n- V (Vocabulary) : ai-je evite les repetitions de 'very good / bad / people / things' en les remplacant par des termes precis ('beneficial', 'detrimental', 'citizens', 'challenges') ?\n- P (Punctuation & Paragraphs) : 4 paragraphes visuellement separes, majuscules aux noms propres, langues et nationalites ('Senegalese', 'English', 'Wolof', 'Africa')."
+      ],
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "Remplacer les mots faibles par du vocabulaire de niveau BAC L",
+          "contenu": "- 'very important' -> crucial, vital, paramount, indispensable\n- 'good / bad effects' -> beneficial impacts / detrimental consequences\n- 'a lot of problems' -> numerous challenges / pressing hurdles\n- 'people think' -> many scholars contend / citizens argue\n- 'give money to schools' -> allocate funds to / invest in education\n- 'stop children leaving school' -> curb / reduce school dropout rates",
+          "conclusion": "Cinq ou six remplacements lexicaux de ce type transforment immediatement la qualite percue d'une copie."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Les 5 fautes eliminatoires a traquer pendant la relecture finale",
+          "contenu": "1. Oublier le '-s' au Present Simple ('Education play' -> 'Education plays').\n2. Ecrire 'for to + BV' ('for to learn' -> 'to learn' ou 'in order to learn').\n3. Confondre 'take/sit an exam' (passer) et 'pass an exam' (reussir).\n4. Mettre 'the' devant un nom general ('The education is important' -> 'Education is important').\n5. Oublier la majuscule aux langues et nationalites ('english', 'senegalese' -> 'English', 'Senegalese').",
+          "conclusion": "Gardez toujours 5 minutes en fin d'epreuve uniquement pour cette verification ciblee."
         }
       ],
       "formules": []
@@ -94,160 +154,305 @@
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Vocabulary Matching and Sentence Construction",
-      "enonce": "Match the following educational terms with their correct definitions: 1. Literacy, 2. Dropout, 3. Human Capital, 4. Vocational Training. Then, write a sentence using each term in the context of the Senegalese educational system.",
+      "titre": "Vocabulaire de l'education et de la formation continue",
+      "enonce": "Complete the sentences with the appropriate term from the box: [lifelong learning - overcrowded - dropout rate - vocational training - literacy - blended learning].\n1. Combining in-person classroom discussions with online revision modules is known as _____.\n2. Expanding _____ programs helps young people acquire practical skills in solar installation, coding, or agribusiness.\n3. In rapidly growing suburbs, _____ classrooms with more than seventy pupils make individual follow-up difficult.\n4. School canteens and merit scholarships have helped lower the _____ among teenage girls in rural regions.\n5. Adult evening classes in national languages are vital to raise the national _____ rate.\n6. Because technology reshapes professions every decade, workers must embrace _____ to stay competitive.",
       "corrige_etapes": [
-        "Step 1: Define Literacy as the ability to read and write. Example sentence: Adult literacy programs in rural Senegal have empowered women to manage small businesses effectively.",
-        "Step 2: Define Dropout as a student who leaves school before completing a course of study. Example sentence: Economic hardships in suburban Dakar often lead to high dropout rates among teenage boys.",
-        "Step 3: Define Human Capital as the economic value of a worker's experience and skills. Example sentence: Investing in technical training builds strong human capital for national development.",
-        "Step 4: Define Vocational Training as education that prepares people for specific trades. Example sentence: Regional centers for vocational training in Thies provide practical skills to young graduates."
+        "1. blended learning (apprentissage hybride : presentiel + numerique).",
+        "2. vocational training (formation professionnelle et technique).",
+        "3. overcrowded (surcharges / plethoriques : classes de plus de 70 eleves).",
+        "4. dropout rate (taux de decrochage scolaire).",
+        "5. literacy (alphabetisation : cours du soir pour adultes).",
+        "6. lifelong learning (apprentissage tout au long de la vie)."
       ],
       "necessite_schema": false
     },
     {
       "numero": 2,
-      "type": "Approfondissement",
-      "titre": "Paragraph Writing on Overcrowding",
-      "enonce": "Write a structured paragraph of 100 to 120 words discussing the impact of overcrowded classrooms on the quality of teaching in public schools in Senegal.",
+      "type": "Application",
+      "titre": "Grammaire : expression du but (Purpose Clauses) et Gerund vs Infinitive",
+      "enonce": "A. Combine each pair of sentences using the prompt in brackets:\n1. Many students use offline educational apps. They want to revise without wasting mobile data. (in order to)\n2. The school created a quiet study room. Pupils can prepare for the BAC in good conditions. (so that)\n3. Aminata reviews her English notes every night. She does not want to fail her final exam. (so as not to)\n\nB. Put the verbs in brackets into the correct form (V-ing, to + BV, or bare infinitive):\n4. (Invest) _____ in girls' schooling benefits the entire community.\n5. Financial aid prevents low-income families from (withdraw) _____ their daughters from school.\n6. Inspiring teachers make shy students (believe) _____ in their own potential.",
       "corrige_etapes": [
-        "Step 1: Formulate a strong topic sentence highlighting the crisis of overcrowded classrooms.",
-        "Step 2: Provide specific context regarding student-teacher ratios reaching up to 60-to-1 in some urban establishments.",
-        "Step 3: Explain the consequences on teacher efficiency and student comprehension.",
-        "Step 4: Conclude with a clear link to the necessity of governmental intervention."
+        "1. Many students use offline educational apps in order to revise without wasting mobile data. (Meme sujet -> 'in order to + BV'.)",
+        "2. The school created a quiet study room so that pupils could prepare for the BAC in good conditions. (Sujets differents + passe 'created' -> 'so that + sujet + could + BV'.)",
+        "3. Aminata reviews her English notes every night so as not to fail her final exam. (But negatif avec meme sujet -> 'so as not to + BV'.)",
+        "4. Investing (Gerondif en position de sujet : 'Investing in girls' schooling benefits...').",
+        "5. withdrawing (Apres la preposition 'from' : 'prevent someone from + V-ing').",
+        "6. believe (Apres 'make + objet' a la voix active, on utilise la base verbale sans 'to' : 'make shy students believe')."
       ],
       "necessite_schema": false
     },
     {
       "numero": 3,
-      "type": "Sujet_Examen",
-      "titre": "BAC Essay: Girls' Education and Development",
-      "enonce": "Read the statement: 'Educate a boy and you educate an individual; educate a girl and you write the future of a whole nation.' To what extent do you agree with this view? Write an essay of 250 to 300 words.",
+      "type": "Approfondissement",
+      "titre": "Chasse aux fautes (Error Correction) — Special Relecture BAC",
+      "enonce": "Spot the single error in each sentence and write the corrected version.\n1. Next July, thousands of Senegalese students will pass the Baccalaureate exam.\n2. The education is the strongest foundation for national development.\n3. She went to the library for to borrow a dictionary of english idioms.\n4. Many graduates struggle to find a job because of the skills mismatch between university and the workplace. (Check if correct or find the error in: 'He graduated with a university diploma in physics and works in a bookshop to borrow books.')\n5. Teachers should encourage students developing critical thinking.",
       "corrige_etapes": [
-        "Step 1: Write an introductory paragraph introducing the quotation, acknowledging the importance of education for all, and stating your thesis that girls' education has a unique multiplier effect on society.",
-        "Step 2: Develop the first body paragraph focusing on health and demographic impact (lower fertility rates, better maternal health).",
-        "Step 3: Develop the second body paragraph highlighting economic contributions and poverty reduction through women's financial independence.",
-        "Step 4: Write a concluding paragraph summarizing main arguments and emphasizing that national development is impossible without gender equality in schools."
+        "1. Erreur : 'pass' (qui signifie reussir) -> Correction : 'Next July, thousands of Senegalese students will sit (ou: take) the Baccalaureate exam.'",
+        "2. Erreur : 'The education' -> Correction : 'Education is the strongest foundation for national development.' (Pas d'article 'the' devant un concept general.)",
+        "3. Erreurs : 'for to' + minuscule 'english' -> Correction : 'She went to the library to (ou: in order to) borrow a dictionary of English idioms.'",
+        "4. Erreur : 'works in a bookshop to borrow books' -> Correction : On emprunte des livres dans une bibliotheque ('library'), on les achete dans une librairie ('bookshop'). De plus, un diplome universitaire se dit 'university degree'. -> 'He graduated with a university degree in physics and goes to a library to borrow books.'",
+        "5. Erreur : 'encourage students developing' -> Correction : 'Teachers should encourage students to develop critical thinking.' ('Encourage someone TO + BV'.)"
       ],
       "necessite_schema": false
     },
     {
       "numero": 4,
-      "type": "Application",
-      "titre": "Comprehension and Critical Analysis",
-      "enonce": "Analyze the role of digital tools in modern lifelong learning initiatives across West Africa. Answer in three concise bullet points.",
+      "type": "Approfondissement",
+      "titre": "Rehausser le style d'un paragraphe (Upgrading to BAC L Distinction Level)",
+      "enonce": "Rewrite the following weak paragraph in more formal, academic English (75-95 words) by upgrading the vocabulary, adding linking words, and correcting grammar mistakes:\n'Many people think that technical schools are not good, and they want their kids to go only to university. But there are a lot of young people with diplomas who have no job. So the government must give more money to vocational training for to help youth find work fast.'",
       "corrige_etapes": [
-        "Step 1: Highlight the proliferation of smartphones and mobile internet as enablers of remote learning.",
-        "Step 2: Mention online platforms providing certification courses for working professionals.",
-        "Step 3: Address the digital divide and the need for reliable electricity and internet access in rural areas."
+        "Etape 1 — Diagnostic des faiblesses : expressions trop vagues ('many people think', 'not good', 'kids', 'a lot of', 'give more money'), faute grave ('for to help'), manque de connecteurs academiques.",
+        "Etape 2 — Version rehaussee niveau BAC L (~84 mots) :\n'For decades, vocational and technical schools have been unfairly undervalued by families who view traditional university degrees as the sole path to prestige. However, the persistence of graduate unemployment demonstrates that academic theory alone does not always match labor-market needs. Consequently, governments ought to allocate greater funding to modern vocational training centers—in fields such as renewable energy, agribusiness, and digital technology—in order to equip young people with marketable skills and reduce youth unemployment sustainably.'",
+        "Etape 3 — Gains observes : vocabulaire precis ('unfairly undervalued', 'graduate unemployment', 'labor-market needs', 'allocate greater funding', 'marketable skills'), correction de 'for to' en 'in order to', connecteurs fluides ('However', 'Consequently')."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "BAC L — Reading Comprehension : Girls' Education and Digital Classrooms in Senegal",
+      "enonce": "Read the text carefully and answer the questions below.\n\n[1] In a small town in the Kaffrine region, seventeen-year-old Fatou Ndiaye finishes her evening revisions using an offline learning app on her mother's smartphone. Just five years ago, girls in her village rarely reached the final year of high school. Long distances to the nearest lycée, household chores, and financial hardship forced many promising female students to drop out before sitting the BFEM or the Baccalaureate.\n[2] Today, a combination of targeted public policies and community engagement is gradually rewriting that story. Local authorities and non-governmental organizations have built nearby middle schools, provided solar lamps, and established school canteens so that rural students can remain on campus at midday. Simultaneously, mothers' associations visit families to challenge stereotypes and emphasize that educating a daughter strengthens the entire household.\n[3] Alongside these grassroots efforts, digital education is opening new horizons. Through Senegal's virtual university network and mobile revision platforms designed to work even with weak 3G connections, students in remote regions now access structured lessons, interactive quizzes, and exam archives once available only in elite Dakar schools.\n[4] Yet educators remind policymakers that screens cannot work miracles on their own. 'Digital tools are extraordinary equalizers,' observes Moussa Sarr, a veteran high school principal, 'provided we also reduce overcrowded classrooms, train dedicated teachers, and encourage lifelong learning beyond graduation. True education is not just about passing an exam; it is about forming free, creative, and responsible citizens.'\n\nQUESTIONS:\nA. True or False? Justify each answer by quoting from the text.\n1. Five years ago, most girls in Fatou's village easily completed high school.\n2. Mothers' associations play an active role in convincing families to keep girls in school.\n3. Principal Moussa Sarr believes that digital tools alone are enough to solve all educational problems.\n\nB. List THREE concrete measures mentioned in paragraph 2 that help keep rural students in school.\n\nC. Vocabulary in context: Find in the text words or expressions meaning:\n1. difficulties / poverty (paragraph 1)\n2. leave school before finishing (paragraph 1)\n3. isolated / far from urban centers (paragraph 3)\n4. experienced / long-serving (paragraph 4)\n\nD. Referencing: What do the following words refer to in the text?\n1. 'her' (par. 1: 'girls in her village')\n2. 'that story' (par. 2: 'gradually rewriting that story')\n3. 'we' (par. 4: 'provided we also reduce')\n\nE. Open question: According to Moussa Sarr in paragraph 4, what is the true purpose of education? Answer in 2-3 sentences in your own words.",
+      "corrige_etapes": [
+        "A. True or False with justification :\n1. FALSE — Justification : 'Just five years ago, girls in her village rarely reached the final year of high school.' (par. 1).\n2. TRUE — Justification : 'Simultaneously, mothers' associations visit families to challenge stereotypes and emphasize that educating a daughter strengthens the entire household.' (par. 2).\n3. FALSE — Justification : 'Yet educators remind policymakers that screens cannot work miracles on their own.' (par. 4) ou '...provided we also reduce overcrowded classrooms, train dedicated teachers, and encourage lifelong learning...' (par. 4).",
+        "B. Three concrete measures (par. 2) :\n1. Building nearby middle schools.\n2. Providing solar lamps.\n3. Establishing school canteens (so that rural students can stay at midday). (On peut aussi accepter : mothers' associations visiting families to challenge stereotypes.)",
+        "C. Vocabulary in context :\n1. 'hardship' (par. 1).\n2. 'drop out' (par. 1).\n3. 'remote' (par. 3).\n4. 'veteran' (par. 4).",
+        "D. Referencing :\n1. 'her' refers to 'Fatou Ndiaye'.\n2. 'that story' refers to 'the high dropout rate / the situation where village girls rarely reached the final year of high school'.\n3. 'we' refers to 'policymakers, educators, and society as a whole'.",
+        "E. Open question (modele de reponse) :\nAccording to Moussa Sarr, true education goes far beyond simply obtaining diplomas or passing exams. Its deeper mission is to cultivate independent, inventive, and civically responsible individuals who keep learning throughout their entire lives to contribute positively to society."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "BAC L — Essay Writing : E-Learning and the Future of Education in Senegal (200-250 words)",
+      "enonce": "Essay topic (Opinion / Discussion Essay — Serie L):\n'Online learning and digital platforms will eventually replace traditional classrooms and teachers.'\nTo what extent do you agree or disagree with this statement? Support your arguments with concrete examples. (200-250 words)",
+      "corrige_etapes": [
+        "Etape 1 — Plan detaille :\n- Introduction : Essor du e-learning et des plateformes numeriques au Senegal (ex. UN-CHK, applications mobiles) + problematique (remplacement total de la classe ou complementarite ?) + these claire (desaccord partiel : le numerique complete le professeur mais ne le remplace pas).\n- Paragraphe 1 (Apports incontestables du e-learning) : Democratisation de l'acces dans les zones eloignees, flexibilite horaire, apprentissage a son rythme et formation continue (lifelong learning).\n- Paragraphe 2 (Pourquoi la classe et le professeur restent irremplacables) : Mentorat humain, discipline, socialisation, travaux pratiques, et realite de la fracture numerique (connexion, electricite).\n- Conclusion : Plein soutien au modele hybride ('blended learning') ou la technologie amplifie le role du professeur sans jamais s'y substituer.",
+        "Etape 2 — Redaction modele en anglais (237 mots) :\nOver the past decade, digital platforms and online courses have revolutionized access to knowledge worldwide. In Senegal, initiatives such as the Virtual University and offline mobile revision tools have sparked a lively debate: will e-learning eventually replace traditional classrooms and teachers? While I recognize the transformative power of educational technology, I firmly disagree with the idea that it can fully replace human educators.\n\nOn the one hand, e-learning undeniably offers remarkable advantages. It breaks down geographical barriers so that students in remote regions like Matam or Kedougou can access quality lectures, interactive quizzes, and exam archives at affordable costs. Furthermore, online platforms support self-paced revision and lifelong learning, enabling working adults to acquire new professional skills without leaving their jobs.\n\nOn the other hand, traditional classrooms fulfill essential human and pedagogical needs that screens cannot replicate. Beyond transmitting facts, teachers inspire curiosity, detect emotional struggles, and adapt their explanations in real time. Classroom debates also nurture teamwork, tolerance, and oral confidence—skills vital for democratic citizenship. Moreover, relying solely on online learning would worsen educational inequalities in areas still facing power outages and costly internet access.\n\nIn conclusion, digital platforms should not be viewed as rivals to teachers, but as powerful allies. In my view, the future of education in Senegal lies in blended learning: combining well-trained, compassionate teachers with accessible digital tools in order to guarantee inclusive and high-quality education for every learner.",
+        "Etape 3 — Verification : 237 mots, reponse directe a 'To what extent do you agree or disagree', grammaire irreprochable ('so that', 'in order to', 'enabling... to'), ancrage senegalais naturel (Matam, Kedougou, Virtual University), conclusion claire sur le 'blended learning'."
       ],
       "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "What does human capital theory primarily emphasize?",
+      "question": "Which sentence correctly translates 'Je vais passer le BAC en juillet'?",
       "options": [
-        "The construction of physical school buildings",
-        "The economic value of education and skills in the workforce",
-        "The necessity of abolishing private schools",
-        "The reduction of teachers' salaries"
+        "I will pass the BAC in July.",
+        "I will sit the BAC in July.",
+        "I will succeed the BAC in July.",
+        "I will fail the BAC in July."
       ],
       "correctIndex": 1,
-      "explanation": "Human capital theory posits that investments in education and training increase the productivity and economic value of individuals."
+      "explanation": "'Passer un examen' se traduit par 'to sit an exam' ou 'to take an exam'. 'To pass an exam' signifie 'reussir un examen'."
     },
     {
-      "question": "Which international agreement recognizes education as a fundamental human right?",
+      "question": "Choose the correct purpose connector: 'She studies every day _____ fall behind in English.'",
       "options": [
-        "The Kyoto Protocol",
-        "The Universal Declaration of Human Rights (Article 26)",
-        "The Geneva Convention",
-        "The Paris Agreement"
-      ],
-      "correctIndex": 1,
-      "explanation": "Article 26 of the Universal Declaration of Human Rights explicitly guarantees the right to education for all individuals."
-    },
-    {
-      "question": "What is a major consequence of overcrowded classrooms?",
-      "options": [
-        "Increased personalized attention for every student",
-        "Higher student engagement and better grades",
-        "Compromised instructional quality and teacher burnout",
-        "Elimination of all homework assignments"
-      ],
-      "correctIndex": 2,
-      "explanation": "Overcrowded classrooms place excessive burdens on teachers, reducing the opportunity for individual interaction and lowering overall instruction quality."
-    },
-    {
-      "question": "Why is girls' education considered to have a 'multiplier effect'?",
-      "options": [
-        "It only benefits female students",
-        "It leads to later marriages, healthier families, and community development",
-        "It increases school tuition fees",
-        "It decreases the number of operational schools"
-      ],
-      "correctIndex": 1,
-      "explanation": "Educated women positively impact child health, family income, and societal progress beyond their own individual achievement."
-    },
-    {
-      "question": "What does the term 'lifelong learning' refer to?",
-      "options": [
-        "Repeating the final year of high school multiple times",
-        "Continuous acquisition of knowledge and skills throughout life",
-        "Stopping all education upon reaching adulthood",
-        "Studying exclusively in traditional classrooms"
-      ],
-      "correctIndex": 1,
-      "explanation": "Lifelong learning encompasses formal and informal educational pursuits undertaken throughout an individual's life to adapt to changing environments."
-    },
-    {
-      "question": "What is the primary purpose of vocational training?",
-      "options": [
-        "Preparing students for specific trades and labor market demands",
-        "Teaching ancient philosophy and classical literature",
-        "Eliminating secondary education entirely",
-        "Focusing exclusively on theoretical physics"
+        "so as not to",
+        "for not to",
+        "so that not",
+        "in order to not"
       ],
       "correctIndex": 0,
-      "explanation": "Vocational training equips learners with practical, hands-on skills directly applicable to specific careers and industries."
+      "explanation": "Pour exprimer un but negatif avec le meme sujet, on utilise 'so as not to + BV' ou 'in order not to + BV'."
+    },
+    {
+      "question": "Complete the sentence: 'School canteens were built _____ rural pupils could eat a warm meal at midday.'",
+      "options": [
+        "in order to",
+        "so as to",
+        "so that",
+        "for"
+      ],
+      "correctIndex": 2,
+      "explanation": "'So that' introduit une proposition avec un sujet ('rural pupils') et un auxiliaire modal ('could')."
+    },
+    {
+      "question": "Which verb form follows 'prevent someone from'?",
+      "options": [
+        "Bare infinitive (drop)",
+        "Full infinitive (to drop)",
+        "Gerund (dropping)",
+        "Past participle (dropped)"
+      ],
+      "correctIndex": 2,
+      "explanation": "Apres une preposition ('from'), le verbe se met toujours au gerondif (V-ing) : 'prevent girls from dropping out'."
+    },
+    {
+      "question": "What is the correct English word for 'une bibliotheque' (where you borrow books)?",
+      "options": [
+        "A bookstore",
+        "A bookshop",
+        "A library",
+        "A stationery"
+      ],
+      "correctIndex": 2,
+      "explanation": "'A library' est une bibliotheque (ou l'on emprunte des livres) ; 'a bookshop / bookstore' est une librairie (ou l'on achete des livres)."
+    },
+    {
+      "question": "Which sentence is grammatically correct?",
+      "options": [
+        "The education is essential for human progress.",
+        "Education is essential for human progress.",
+        "Educations are essential for human progress.",
+        "An education are essential for human progress."
+      ],
+      "correctIndex": 1,
+      "explanation": "Dans son sens general, 'education' est indenombrable et ne prend pas d'article 'the' : 'Education is essential'."
+    },
+    {
+      "question": "What does 'blended learning' mean?",
+      "options": [
+        "Learning exclusively through printed textbooks",
+        "Combining face-to-face classroom instruction with digital or online learning tools",
+        "Studying two foreign languages in the same hour",
+        "Replacing all teachers with artificial intelligence"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le 'blended learning' (apprentissage hybride) associe les cours en presentiel avec un professeur et les ressources numeriques."
+    },
+    {
+      "question": "Choose the correct verb pattern: 'Good teachers make their students _____ confident.'",
+      "options": [
+        "to feel",
+        "feeling",
+        "feel",
+        "felt"
+      ],
+      "correctIndex": 2,
+      "explanation": "A la voix active, 'make + objet' est suivi de la base verbale SANS 'to' ('make students feel')."
+    },
+    {
+      "question": "What does 'skills mismatch' refer to in debates on youth employment?",
+      "options": [
+        "A gap between the qualifications taught in schools and the practical skills employers actually need",
+        "A sports competition between rival high schools",
+        "A shortage of notebooks in primary schools",
+        "An agreement between two universities"
+      ],
+      "correctIndex": 0,
+      "explanation": "'Skills mismatch' designe l'inadequation entre les formations dispensees et les competences reelles recherchees sur le marche du travail."
+    },
+    {
+      "question": "Identify the sentence with NO grammatical error:",
+      "options": [
+        "He went to Dakar for to study engineering.",
+        "He went to Dakar in order to study engineering.",
+        "He went to Dakar for study engineering.",
+        "He went to Dakar so that study engineering."
+      ],
+      "correctIndex": 1,
+      "explanation": "On n'ecrit jamais 'for to + BV'. Pour exprimer le but avec le meme sujet, on emploie 'to + BV', 'in order to + BV' ou 'so as to + BV'."
+    },
+    {
+      "question": "What is 'lifelong learning'?",
+      "options": [
+        "Staying in primary school until age eighteen",
+        "Continuous acquisition of knowledge and skills throughout a person's entire life",
+        "Memorizing a single textbook by heart",
+        "Studying only during exam periods"
+      ],
+      "correctIndex": 1,
+      "explanation": "'Lifelong learning' (apprentissage tout au long de la vie) designe le developpement continu de ses connaissances et competences a tout age."
+    },
+    {
+      "question": "Which verb correctly completes the sentence: 'Scholarships encourage talented girls _____ scientific careers.'",
+      "options": [
+        "pursuing",
+        "pursue",
+        "to pursue",
+        "pursued"
+      ],
+      "correctIndex": 2,
+      "explanation": "Le verbe 'encourage' suit la structure 'encourage + objet + to + BV' ('encourage girls to pursue')."
     }
   ],
   "fiche_memo": [
-    "Education is a fundamental human right and a core pillar of human capital development.",
-    "Overcrowding and high dropout rates remain critical systemic challenges in developing nations.",
-    "Girls' education yields a multiplier effect, improving health, economic stability, and social well-being.",
-    "Lifelong learning is indispensable in the modern economy due to rapid technological and professional shifts.",
-    "Effective BAC essays require structured paragraphs (PEEL method) and precise vocabulary.",
-    "Public-private partnerships and digital integration are key solutions to educational deficits."
+    "Education = droit humain fondamental (Article 26 DUDH) et investissement en capital humain ('human capital') permettant de briser le cycle de la pauvrete.",
+    "Education des filles ('girls' education') : recul des mariages precoces, autonomie financiere, meilleure sante et scolarisation de la generation suivante.",
+    "Defis cles : 'overcrowded classrooms' (classes plethoriques), 'dropout rate' (decrochage), 'skills mismatch' (inadequation formation-emploi) -> valoriser la 'vocational training'.",
+    "E-learning & Lifelong learning : l'avenir repose sur le 'blended learning' (hybride : professeur + outils numeriques accessibles hors ligne).",
+    "Faux amis scolaires critiques : 'sit/take an exam' (passer) != 'pass an exam' (reussir) ; 'library' (bibliotheque) != 'bookshop' (librairie) ; 'university degree' (diplome universitaire).",
+    "Purpose Clauses : meme sujet -> 'to / in order (not) to / so as (not) to + BV' ; sujet different -> 'so that + S + can/could/will/would + BV'. JAMAIS 'for to + BV' !",
+    "Gerondif vs Infinitif : V-ing en sujet et apres preposition ('prevent from dropping out') ; 'encourage/enable sb TO + BV' ; 'make/let sb + BV' (sans 'to').",
+    "Relecture finale BAC (methode C-G-V-P) : verifier Content/Count (200-250 mots), Grammar (-s, indenombrables, temps), Vocabulary (precis), Punctuation (majuscules aux langues/nationalites)."
   ],
   "lexique": [
     {
-      "terme": "Human Capital",
-      "definition": "The skills, knowledge, and experience possessed by an individual or population, viewed in terms of their value or cost to an organization or country."
+      "terme": "Human capital",
+      "definition": "Capital humain ; ensemble des connaissances, competences et sante d'une population."
     },
     {
-      "terme": "Emancipation",
-      "definition": "The fact or process of being set free from legal, social, or political restrictions; liberation through knowledge."
+      "terme": "Dropout rate",
+      "definition": "Taux de decrochage scolaire ; proportion d'eleves qui quittent l'ecole sans diplome."
     },
     {
-      "terme": "Dropout Rate",
-      "definition": "The percentage of students who leave school before completing a particular level of education."
+      "terme": "Overcrowded classrooms",
+      "definition": "Classes plethoriques / surcharges en effectifs."
     },
     {
-      "terme": "Multiplier Effect",
-      "definition": "A proportionate increase in final economic or social impact that arises from a single foundational investment, such as educating girls."
+      "terme": "Vocational training",
+      "definition": "Formation professionnelle et technique preparant directement a un metier."
     },
     {
-      "terme": "Lifelong Learning",
-      "definition": "Ongoing, voluntary, and self-motivated pursuit of knowledge for either personal or professional reasons."
+      "terme": "Skills mismatch",
+      "definition": "Inadequation entre les diplomes/formations et les besoins reels du marche du travail."
     },
     {
-      "terme": "Vocational Training",
-      "definition": "Training that emphasizes skills and knowledge required for a particular job trade or profession."
+      "terme": "Blended learning",
+      "definition": "Apprentissage hybride combinant cours en presentiel et outils numeriques."
+    },
+    {
+      "terme": "Lifelong learning",
+      "definition": "Apprentissage tout au long de la vie ; formation continue a tout age."
+    },
+    {
+      "terme": "Literacy",
+      "definition": "Alphabetisation ; capacite a lire et ecrire (contraire : illiteracy)."
+    },
+    {
+      "terme": "To sit / take an exam",
+      "definition": "Passer un examen (a distinguer de 'to pass an exam' = reussir un examen)."
+    },
+    {
+      "terme": "Scholarship",
+      "definition": "Bourse d'etudes attribuee au merite ou sur criteres sociaux."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "False Friends",
+      "front": "Quelle est la difference entre 'to sit/take an exam' et 'to pass an exam' ?",
+      "back": "'To sit / take an exam' = passer un examen (se presenter a l'epreuve) ; 'to pass an exam' = reussir l'examen."
+    },
+    {
+      "tag": "False Friends",
+      "front": "Quelle est la difference entre 'library' et 'bookshop' ?",
+      "back": "'A library' = une bibliotheque (ou l'on emprunte des livres) ; 'a bookshop / bookstore' = une librairie (ou l'on achete des livres)."
+    },
+    {
+      "tag": "Grammar",
+      "front": "Quand utilise-t-on 'in order to' et quand utilise-t-on 'so that' ?",
+      "back": "'In order to + BV' quand le sujet est le meme ; 'so that + sujet + can/could/will/would + BV' quand le sujet change (ou pour introduire un modal)."
+    },
+    {
+      "tag": "Grammar",
+      "front": "Corrigez : 'Schools use tablets for to improve students' motivation.'",
+      "back": "'Schools use tablets to (ou in order to) improve students' motivation.' (Jamais 'for to + BV' en anglais.)"
+    },
+    {
+      "tag": "Education",
+      "front": "Que designe le 'blended learning' ?",
+      "back": "L'apprentissage hybride qui associe l'encadrement humain d'un professeur en classe et la souplesse des outils numeriques (e-learning)."
+    },
+    {
+      "tag": "Exam Strategy",
+      "front": "Que signifie la grille de relecture C-G-V-P avant de rendre sa copie du BAC ?",
+      "back": "Content & Count (hors-sujet et 200-250 mots), Grammar (-s, temps, indenombrables), Vocabulary (precis), Punctuation (paragraphes et majuscules)."
     }
   ],
   "metadata_future": {
     "wolof_pret": false
-  },
-  "partie": "Programme officiel",
-  "resume_court": "Comprehensive study of education as an instrument of emancipation, examining current systemic challenges, the transformative impact of girls' schooling, and the necessity of lifelong learning in the modern world."
+  }
 }

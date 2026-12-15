@@ -6,251 +6,455 @@
   "numero_chapitre": 3,
   "titre_chapitre": "Passive Voice and Active Voice",
   "duree_heures": 4,
+  "partie": "Part I — Linguistic Competence",
+  "resume_court": "Maîtrise complète de la voix passive et de la voix active en anglais (Terminale L et S) : mécanique de transformation à tous les temps et modaux, passif des verbes à double complément, passif impersonnel (It is said that / He is believed to), causatif (have/get something done) et usages stylistiques au Baccalauréat.",
   "objectifs_pedagogiques": [
-    "Transformer des phrases actives en passives à tous les temps simples, continus, parfaits et modaux.",
-    "Maîtriser les structures passives personnelles et impersonnelles (reporting passives).",
-    "Appliquer la structure causative have ou get something done dans des contextes variés."
+    "Transformer sans erreur une phrase de la voix active à la voix passive (et inversement) à tous les temps simples, continus, parfaits et modaux.",
+    "Identifier quand omettre le complément d'agent ('by + agent') pour produire un anglais naturel et idiomatique.",
+    "Construire le passif des verbes à double complément (give, offer, tell, award, ask) ainsi que des verbes prépositionnels (look after, rely on, laugh at).",
+    "Maîtriser les structures passives avancées du BAC : passif impersonnel ('It is reported that...' / 'He is said to...') et causatif ('have/get something done').",
+    "Utiliser la voix passive à bon escient dans les essais scientifiques, journalistiques et formels (Essay Writing)."
   ],
   "prerequis": [
-    "Conjugaison des verbes réguliers et irréguliers en anglais.",
-    "Maîtrise des temps verbaux fondamentaux (simple present, simple past, present perfect, etc.).",
-    "Distinction entre sujets, verbes et objets directs ou indirects."
+    "Maîtrise complète de la conjugaison de l'auxiliaire BE à tous les temps (Simple, Continuous, Perfect, Modals).",
+    "Connaissance fiable des participes passés des verbes irréguliers courants.",
+    "Capacité à distinguer sujet, verbe, complément d'objet direct (COD) et complément d'objet indirect (COI)."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Put into the passive voice: 'Engineers are building a new solar plant near Louga.'",
+      "options": [
+        "A new solar plant is built near Louga by engineers.",
+        "A new solar plant is being built near Louga by engineers.",
+        "A new solar plant was being built near Louga by engineers.",
+        "A new solar plant has been built near Louga by engineers."
+      ],
+      "correctIndex": 1,
+      "explanation": "Le verbe actif est au Present Continuous ('are building') ; le passif correspondant exige BE au Present Continuous + participe passé : 'is being built'."
+    },
+    {
+      "question": "Choose the most natural passive transformation of: 'The Ministry awarded Aminata a national scholarship.'",
+      "options": [
+        "Aminata was awarded a national scholarship by the Ministry.",
+        "A national scholarship was awarded Aminata by the Ministry.",
+        "Aminata has awarded a national scholarship by the Ministry.",
+        "Aminata is awarded a national scholarship by the Ministry."
+      ],
+      "correctIndex": 0,
+      "explanation": "Avec un verbe à double complément (award), l'anglais privilégie la personne (COI) comme sujet du passif : 'Aminata was awarded a national scholarship...'"
+    },
+    {
+      "question": "Complete the impersonal passive accurately: 'Experts believe that the new port boosts trade.' -> 'The new port ________ trade.'",
+      "options": [
+        "is believed that it boosts",
+        "is believed to boost",
+        "believes to boost",
+        "was believed boosting"
+      ],
+      "correctIndex": 1,
+      "explanation": "La structure personnelle du passif de report est : Subject + BE + Past Participle (said/believed/known/expected) + to-infinitive ('is believed to boost')."
+    }
   ],
   "sections": [
     {
-      "titre": "1. Fundamental Rules of Passive Transformations",
+      "titre": "1. Mécanique de la transformation active-passive à tous les temps",
       "explication_complete": [
-        "La voix passive en anglais est utilisée lorsque l'attention est portée sur l'action elle-même ou sur le récepteur de l'action plutôt que sur celui qui l'exécute. La transformation d'une phrase active à une phrase passive obéit à des règles syntaxiques strictes qui évitent toute ambiguïté dans l'expression écrite et orale.",
-        "Le passage du régime actif au régime passif nécessite l'inversion des fonctions syntaxiques primaires : l'objet direct du verbe actif devient le sujet grammatical de la phrase passive, tandis que le sujet initial est rejeté en fin de phrase, introduit par la préposition by si sa mention est jugée nécessaire ou pertinente. Le verbe principal est quant à lui converti en un groupe verbal composé de l'auxiliaire be conjugué au temps de la phrase active, suivi du participe passé du verbe lexical."
+        "La voix active met l'accent sur l'agent qui accomplit l'action ('Senegalese farmers grow groundnuts'), tandis que la voix passive place au premier plan l'objet qui subit l'action ou le résultat lui-même ('Groundnuts are grown in Senegal'). Au Baccalauréat, la maîtrise mécanique de la transformation est indispensable car une seule erreur d'auxiliaire fait perdre la totalité du point dans les exercices de réécriture (Rephrasing).",
+        "La formule universelle du passif repose sur une règle simple et infaillible : BE (conjugué exactement au temps et à l'aspect du verbe actif, et accordé avec le nouveau sujet) + PAST PARTICIPLE du verbe principal. Voici la correspondance complète en prose pour chaque temps au programme de Terminale : Present Simple ('writes' -> 'is/are written') ; Present Continuous ('is writing' -> 'is/are being written') ; Past Simple ('wrote' -> 'was/were written') ; Past Continuous ('was writing' -> 'was/were being written') ; Present Perfect ('has written' -> 'has/have been written') ; Past Perfect ('had written' -> 'had been written') ; Future Simple ('will write' -> 'will be written') ; Be going to ('is going to write' -> 'is/are going to be written') ; Modaux simples ('must write' -> 'must be written') ; Modaux parfaits ('should have written' -> 'should have been written').",
+        "Remarquez deux points cruciaux. Premièrement, les formes continues (Present Continuous et Past Continuous) exigent obligatoirement l'insertion de BEING ('is being built', 'was being repaired') ; l'oublier change le temps en simple et constitue une faute classique. Deuxièmement, les formes parfaites (Present Perfect, Past Perfect, Future Perfect, Modaux parfaits) exigent obligatoirement BEEN ('has been published', 'had been signed', 'will have been completed'). Enfin, l'accord sujet-verbe doit toujours être recalculé avec le nouveau sujet : 'The school organizes exams' (singulier) devient 'Exams are organized by the school' (pluriel).",
+        "Quant au complément d'agent introduit par 'by', il doit être omis dès que l'agent est vague, inconnu, générique ou évident (people, someone, somebody, they, one, the police dans 'He was arrested'). Ainsi, 'Someone stole my bicycle near the station' devient naturellement 'My bicycle was stolen near the station' (sans 'by someone'). On conserve 'by + agent' uniquement lorsque l'identité de l'agent apporte une information utile ou nouvelle ('The poem was written by Léopold Sédar Senghor'). Attention également aux prépositions instrumentales : on utilise 'with' pour un outil ou une matière ('The door was forced open with a crowbar'), et non 'by'."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "Structure fondamentale de la voix passive",
-          "contenu": "Sujet passif (ancien objet) + Be (conjugué au temps actif) + Participe passé du verbe lexical + (by + Agent optionnel). Exemple : Active: 'The government builds new schools.' -> Passive: 'New schools are built (by the government).'"
-        },
-        {
-          "type": "METHODE",
-          "titre": "Méthode en quatre étapes pour la transformation",
-          "contenu": "1. Identifier l'objet direct de la phrase active. 2. Placer cet objet en position de sujet dans la phrase passive. 3. Déterminer le temps du verbe actif et conjuguer l'auxiliaire 'be' à ce même temps. 4. Ajouter le participe passé du verbe lexical et placer l'agent précédé de 'by' si nécessaire."
+          "titre": "Tableau récapitulatif des correspondances Actif -> Passif",
+          "contenu": "Present Simple : writes -> is/are written\nPresent Continuous : is writing -> is/are being written\nPast Simple : wrote -> was/were written\nPast Continuous : was writing -> was/were being written\nPresent Perfect : has written -> has/have been written\nPast Perfect : had written -> had been written\nFuture / Modal : will/must write -> will/must be written\nPerfect Modal : should have written -> should have been written",
+          "conclusion": "Ne changez jamais le temps ni l'aspect d'origine lors du passage au passif : seul l'auxiliaire BE absorbe le temps."
         },
         {
           "type": "ATTENTION",
-          "titre": "Verbes intransitifs et passif",
-          "contenu": "Seuls les verbes transitifs (ceux qui acceptent un objet direct) peuvent être transformés à la voix passive. Les verbes intransitifs comme 'arrive', 'fall', 'sleep' ou 'happen' n'ont pas de forme passive."
+          "titre": "Pièges fréquents : accord du verbe, pronom objet et omission de 'by'",
+          "contenu": "1) Pronoms : un pronom objet (me, him, her, us, them) redevient sujet au passif (I, he, she, we, they), et un pronom sujet devient objet après 'by' ('They invited her' -> 'She was invited').\n2) Omission de 'by' : supprimez toujours 'by people', 'by someone', 'by they', 'by somebody'.\n3) Verbes intransitifs : des verbes sans COD (happen, occur, arrive, die, sleep, exist, belong) ne peuvent JAMAIS se mettre au passif ('An accident was happened' est totalement faux -> 'An accident happened').",
+          "conclusion": "Vérifiez toujours que le verbe possède un complément d'objet avant d'envisager la voix passive."
         }
       ],
-      "formules": [
-        "Active: S + V + O -> Passive: O + be (tense of V) + V-en + (by S)"
-      ]
+      "formules": []
     },
     {
-      "titre": "2. Passive Forms Across Tenses and Modals",
+      "titre": "2. Passif des verbes à double complément, prépositionnels et interrogatifs",
       "explication_complete": [
-        "Chaque temps verbal de la voix active possède son équivalent exact à la voix passive. L'application correcte de la règle exige une maîtrise rigoureuse de la conjugaison de l'auxiliaire be à travers les modes simples, continus et parfaits.",
-        "Pour les temps continus (Present Continuous, Past Continuous), on intercale l'auxiliaire 'being' entre l'auxiliaire 'be' et le participe passé. Pour les temps parfaits (Present Perfect, Past Perfect, Future Perfect), on utilise l'auxiliaire 'been'. Enfin, pour les modaux (can, must, should, will, may), la structure conserve le modal suivi de 'be' et du participe passé."
+        "De nombreux verbes anglais très courants admettent deux compléments d'objet : un complément de personne (COI) et un complément de chose (COD). C'est le cas de give, offer, send, show, tell, ask, teach, pay, award, lend, promise, refuse. Par exemple : 'The university offered Fatou a full scholarship.' Une telle phrase possède deux passifs grammaticaux possibles : soit à partir de la personne ('Fatou was offered a full scholarship by the university'), soit à partir de la chose ('A full scholarship was offered to Fatou by the university'). En anglais authentique et au Baccalauréat, le premier passif — celui qui prend la personne comme sujet — est de loin le plus naturel et le plus idiomatique, alors que le français ne permet pas cette tournure ('Fatou a été offerte une bourse' est impossible en français).",
+        "Les verbes prépositionnels et phrasal verbs (look after, look into, deal with, rely on, laugh at, listen to, speak to, take care of, carry out, put off) posent un autre piège redoutable : lors du passage au passif, la préposition ou la particule adverbiale DOIT impérativement rester collée immédiatement après le participe passé. Ainsi, 'The nurse looked after the patients' devient 'The patients were looked after by the nurse', et 'The committee put off the meeting' devient 'The meeting was put off by the committee'. Oublier la préposition ('The patients were looked by the nurse') détruit complètement le sens de la phrase.",
+        "La transformation passive des phrases négatives et interrogatives demande également une vigilance particulière. À la forme négative, la négation se porte sur le premier auxiliaire : 'They did not invite the journalists' -> 'The journalists were not invited.' Attention aux sujets négatifs comme 'Nobody' ou 'No one' : 'Nobody has solved this problem yet' devient 'This problem has not been solved yet' (jamais 'This problem has been solved by nobody', qui est lourd et maladroit).",
+        "À la forme interrogative, l'inversion porte toujours sur le premier auxiliaire, et 'Who...?' en position sujet devient 'By whom...?' (formel) ou 'Who... by?' (courant). Exemples : 'Did the regional council approve the budget?' -> 'Was the budget approved by the regional council?' ; 'Who designed the Monument de la Renaissance?' -> 'By whom was the Monument de la Renaissance designed?' (ou 'Who was the Monument de la Renaissance designed by?'). Enfin, avec 'make + objet + BV sans to' à l'actif, la particule 'to' réapparaît obligatoirement au passif : 'The teacher made us rewrite the paragraph' -> 'We were made to rewrite the paragraph.'"
       ],
       "encadres": [
         {
           "type": "EXEMPLE_RESOLU",
-          "titre": "Transformation aux temps continus et modaux",
-          "contenu": "Present Continuous: Active: 'They are cleaning the classroom.' -> Passive: 'The classroom is being cleaned.' Modal: Active: 'Students must submit their essays.' -> Passive: 'Essays must be submitted by students.'",
-          "conclusion": "L'auxiliaire de temps ou le modal dicte la structure initiale, tandis que le participe passé reste l'élément invariant du verbe principal."
+          "titre": "Quatre cas délicats fréquents au Baccalauréat",
+          "contenu": "1. Double complément : 'They gave the winners gold medals.' -> 'The winners were given gold medals.' (préféré) ou 'Gold medals were given to the winners.'\n2. Phrasal verb : 'The police are looking into the fraud.' -> 'The fraud is being looked into by the police.' (garder 'into' !)\n3. Sujet négatif 'Nobody' : 'Nobody can stop climate change alone.' -> 'Climate change cannot be stopped alone.'\n4. Verbe 'make' : 'Poverty made many children leave school.' -> 'Many children were made to leave school by poverty.' (retour de 'to' !)",
+          "conclusion": "Ces quatre transformations figurent parmi les classiques absolus de la rubrique Rephrasing du BAC Sénégal."
+        },
+        {
+          "type": "METHODE",
+          "titre": "Passer une question de la voix active à la voix passive en 3 étapes",
+          "contenu": "Exemple : 'Have the authorities repaired the bridge?'\nÉtape 1 : Transformez mentalement en phrase affirmative -> 'The authorities have repaired the bridge.'\nÉtape 2 : Passez au passif affirmatif -> 'The bridge has been repaired by the authorities.'\nÉtape 3 : Inversez le premier auxiliaire et le sujet -> 'Has the bridge been repaired by the authorities?'",
+          "conclusion": "Cette méthode en 3 étapes élimine presque totalement les erreurs d'ordre des mots dans les questions passives."
         }
       ],
-      "formules": [
-        "Present Continuous: is/are being + V-en",
-        "Past Continuous: was/were being + V-en",
-        "Present Perfect: has/have been + V-en",
-        "Modals: Modal + be + V-en"
-      ]
+      "formules": []
     },
     {
-      "titre": "3. Reporting Passives (Personal and Impersonal)",
+      "titre": "3. Le passif impersonnel et le passif de report (Reporting Passive)",
       "explication_complete": [
-        "Les structures passives de compte rendu ou reporting passives sont fréquemment employées dans les registres formels, journalistiques ou académiques pour rapporter des faits, des rumeurs ou des déclarations sans en attribuer la responsabilité directe à une source précise.",
-        "Il existe deux tournures principales : la tournure impersonnelle introduite par le pronom neutre 'It' (It is said that...) et la tournure personnelle où le sujet de la proposition subordonnée devient le sujet de la phrase principale au passif (He is said to...). Cette seconde structure nécessite l'utilisation d'un infinitif présent ou passé (to do / to have done)."
+        "Dans la presse anglophone, les rapports scientifiques et les dissertations du Baccalauréat, on évite souvent les sujets vagues comme 'People say that...', 'Experts believe that...' ou 'Journalists report that...'. L'anglais dispose alors de deux structures passives très élégantes appelées passif de report (Reporting Passive), utilisées avec des verbes d'opinion, de pensée ou de déclaration : say, believe, think, know, expect, report, claim, consider, estimate, allege, suppose.",
+        "La première structure est le passif impersonnel en IT : 'It + BE + Past Participle + that-clause'. Exemple : 'People say that Dakar is one of West Africa's most dynamic tech hubs' devient 'It is said that Dakar is one of West Africa's most dynamic tech hubs.' Le temps de BE suit celui du verbe introducteur ('Experts believed that...' -> 'It was believed that...'). Cette structure est simple, sûre et très appréciée dans les introductions d'essais.",
+        "La seconde structure, plus soutenue et très fréquemment exigée en Rephrasing au BAC, est le passif personnel avec infinitif : 'Subject + BE + Past Participle + to-infinitive'. Il faut faire très attention au rapport chronologique entre le verbe introducteur et le fait rapporté. Si le fait est présent ou habituel, on emploie l'infinitif simple ('to + BV') : 'Dakar is said to be one of West Africa's most dynamic tech hubs.' Si l'action est en train de se dérouler, on utilise l'infinitif continu ('to be + V-ing') : 'The company is reported to be building a new factory.'",
+        "Si le fait rapporté est antérieur (au Past Simple ou au Present Perfect dans la phrase active), il faut impérativement employer l'infinitif parfait ('to have + Past Participle') : 'People believe that ancient traders founded the port in the 15th century' devient 'Ancient traders are believed to have founded the port in the 15th century', ou au passif double 'The port is believed to have been founded in the 15th century.' Maîtriser l'opposition entre 'to + BV' (simultanéité) et 'to have + PP' (antériorité) distingue immédiatement une excellente copie de Terminale."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "Reporting Passives (It is said that / Subject + is said to)",
-          "contenu": "Impersonal : 'They say that the economy is growing.' -> 'It is said that the economy is growing.' / Personal : 'People believe that he stole the money.' -> 'He is believed to have stolen the money.'"
+          "titre": "Les deux structures du Passif de Report (Reporting Passive)",
+          "contenu": "Phrase active : 'People say that the Minister resigned yesterday.'\n1) Structure impersonnelle (It) : 'It is said that the Minister resigned yesterday.'\n2) Structure personnelle (Subject + to-infinitive) :\n- Fait présent/futur : Subject + is/are said + to + BV ('He is said to live in Thiès.')\n- Fait en cours : Subject + is/are said + to be + V-ing ('He is said to be preparing a reform.')\n- Fait passé/antérieur : Subject + is/are said + to have + PP ('The Minister is said to have resigned yesterday.')",
+          "conclusion": "Regardez toujours le temps du verbe dans la subordonnée 'that...' pour choisir entre 'to + BV', 'to be + V-ing' et 'to have + PP'."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Application BAC : transformer une phrase en passif personnel",
+          "contenu": "Énoncé : Historians know that Queen Ndaté Yalla resisted colonial expansion bravely.\n-> Queen Ndaté Yalla _______________________________________.\nAnalyse : 'know' est au présent -> 'is known'. L'action 'resisted' est au Past Simple (antérieure) -> infinitif parfait 'to have resisted'.\nRéponse : 'Queen Ndaté Yalla is known to have resisted colonial expansion bravely.'",
+          "conclusion": "Attention à ne jamais écrire 'Queen Ndaté Yalla is known that she resisted' : dès que le sujet réel est en tête, 'that' disparaît au profit de l'infinitif."
         }
-      ]
+      ],
+      "formules": []
     },
     {
-      "titre": "4. The Causative Structure: Have or Get Something Done",
+      "titre": "4. Le causatif (Have / Get Something Done) et l'usage stylistique en Essay Writing",
       "explication_complete": [
-        "La structure causative 'have or get something done' exprime le fait qu'une personne fait réaliser une action par une tierce personne, souvent un professionnel, plutôt que de l'accomplir elle-même.",
-        "Syntaxiquement, cette structure se compose du sujet, du verbe 'have' ou 'get' conjugué au temps requis, de l'objet sur lequel porte l'action, et enfin du participe passé du verbe lexical. La nuance entre 'have' et 'get' réside dans le fait que 'get' est légèrement plus informel et peut impliquer un effort ou une persuasion pour obtenir l'exécution de la tâche."
+        "En français, on dit couramment 'J'ai réparé ma voiture' ou 'Je vais couper mes cheveux' même lorsqu'on paie un garagiste ou un coiffeur pour le faire. En anglais, 'I repaired my car' signifie strictement que vous l'avez réparée vous-même ! Pour exprimer que l'on fait faire quelque chose par un professionnel ou un tiers, l'anglais emploie une structure passive particulière appelée le causatif : HAVE / GET + OBJECT + PAST PARTICIPLE.",
+        "Exemples à différents temps : 'My father has his car serviced every six months' (Present Simple) ; 'Awa is having her traditional dress tailored for Tabaski' (Present Continuous) ; 'The school had the roof repaired before the rainy season' (Past Simple) ; 'We should get our solar panels checked regularly' (Modal). Entre HAVE et GET, HAVE est plus neutre et plus formel (idéal à l'écrit), tandis que GET est plus courant à l'oral ou suggère un effort pour obtenir le résultat. Notez que 'have something done' sert aussi à rapporter un événement malheureux subi sans le vouloir : 'Moussa had his phone stolen on the bus' (Moussa s'est fait voler son téléphone).",
+        "À ne pas confondre avec le causatif actif où l'on mentionne la personne qui fait l'action : 'HAVE + person + Base Verb' ('The principal had the technician fix the projector') ou 'GET + person + to + Base Verb' ('She got her brother to proofread her essay'). Retenez le contraste de l'ordre des mots : quand l'objet est au milieu, le verbe est au participe passé ('have the projector fixed') ; quand la personne est au milieu, le verbe est à la base verbale après 'have' ou à l'infinitif avec 'to' après 'get'.",
+        "Enfin, dans la rédaction d'essais (Essay Writing) au Baccalauréat, la voix passive ne doit être ni bannie ni surutilisée. Elle est particulièrement efficace pour décrire des processus techniques ou scientifiques ('Solar energy is converted into electricity'), rapporter des politiques publiques de manière objective ('Strict environmental laws must be enforced'), ou assurer la cohésion entre deux phrases en reprenant un thème déjà introduit. À l'inverse, lorsque vous défendez une opinion engagée ou appelez à la responsabilité d'acteurs précis, la voix active donne plus de force et de clarté ('Citizens must protect coastal ecosystems')."
       ],
       "encadres": [
         {
-          "type": "METHODE",
-          "titre": "Construction de la causative",
-          "contenu": "Sujet + Have/Get (temps voulu) + Objet + Participe passé (V-en). Exemple : 'I am having my car repaired at the garage.' (Je fais réparer ma voiture au garage)."
+          "type": "REGLE",
+          "titre": "Structure du Causatif passif (Have / Get Something Done)",
+          "contenu": "Formule : Subject + HAVE / GET (conjugué au temps voulu) + Object + Past Participle.\n- Présent : 'She has her hair braided every two weeks.'\n- Passé : 'They had their house painted last month.'\n- Futur : 'We will have the documents translated tomorrow.'\n- Incident subi : 'He had his passport stolen at the airport.'",
+          "conclusion": "L'objet se place TOUJOURS entre 'have/get' et le participe passé : ne confondez pas 'She has painted her house' (elle-même) et 'She has had her house painted' (par un peintre)."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Piège de l'ordre des mots : Present Perfect vs Causatif",
+          "contenu": "Comparez attentivement :\n- 'I have repaired my laptop.' = J'ai réparé mon ordinateur moi-même (Present Perfect actif).\n- 'I have my laptop repaired.' = Je fais réparer mon ordinateur (Causatif au Present Simple).\n- 'I have had my laptop repaired.' = J'ai fait réparer mon ordinateur (Causatif au Present Perfect).\nDéplacer 'my laptop' avant ou après le participe passé change totalement le sens !",
+          "conclusion": "En Rephrasing, dès que vous lisez 'someone repaired X for her' ou 'a mechanic fixed X for him', pensez immédiatement à 'have X + Past Participle'."
         }
-      ]
+      ],
+      "formules": []
     }
   ],
   "exercices": [
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Transformation de phrases simples à divers temps",
-      "enonce": "Transform the following active sentences into the passive voice, maintaining the original tense. 1. The fisherman catches fresh fish in Saint-Louis. 2. The Ministry of Education distributed new books yesterday. 3. Local artisans are weaving traditional kente cloths. 4. President Faye will inaugurate the new hospital next month.",
+      "titre": "Active to Passive Across Tenses",
+      "enonce": "Rewrite the following sentences in the passive voice. Omit the agent when it is unnecessary.\n1. Senegalese artisans produce beautiful woven textiles in Fatick.\n2. The municipality is renovating the central market of Kaolack.\n3. Cheikh Hamidou Kane wrote 'Ambiguous Adventure' in 1961.\n4. The regional hospital has treated over two thousand patients this month.\n5. Authorities must protect mangrove forests in the Saloum Delta.\n6. Someone broke the laboratory window during the night.",
       "corrige_etapes": [
-        "1. Fresh fish is caught by the fisherman in Saint-Louis.",
-        "2. New books were distributed by the Ministry of Education yesterday.",
-        "3. Traditional kente cloths are being woven by local artisans.",
-        "4. The new hospital will be inaugurated by President Faye next month."
+        "1. 'Beautiful woven textiles are produced in Fatick by Senegalese artisans.' (Present Simple -> are produced).",
+        "2. 'The central market of Kaolack is being renovated by the municipality.' (Present Continuous -> is being renovated).",
+        "3. ''Ambiguous Adventure' was written by Cheikh Hamidou Kane in 1961.' (Past Simple -> was written ; on garde l'auteur).",
+        "4. 'Over two thousand patients have been treated by the regional hospital this month.' (Present Perfect -> have been treated, accord pluriel).",
+        "5. 'Mangrove forests in the Saloum Delta must be protected by authorities.' (Modal -> must be protected).",
+        "6. 'The laboratory window was broken during the night.' (Past Simple -> was broken ; on omet 'by someone')."
       ],
       "necessite_schema": false
     },
     {
       "numero": 2,
       "type": "Application",
-      "titre": "Maitrise des modaux et des temps parfaits",
-      "enonce": "Rewrite these sentences in the passive voice using modal verbs and perfect tenses. 1. Citizens must protect the environment in Dakar. 2. The committee has approved the new university budget. 3. Students should submit their assignments before Friday. 4. Workers had completed the road construction before the rainy season.",
+      "titre": "Double Objects, Phrasal Verbs and Questions",
+      "enonce": "Turn the following sentences into the passive voice using the most natural structure.\n1. The jury awarded Fatoumata the first prize for eloquence.\n2. Volunteers are looking after the rescued sea turtles in Joal.\n3. Nobody has answered my application letter yet.\n4. Did the school board approve the new library budget?\n5. The coach made the players run five laps around the pitch.\n6. Who invented the modern printing press?",
       "corrige_etapes": [
-        "1. The environment must be protected by citizens in Dakar.",
-        "2. The new university budget has been approved by the committee.",
-        "3. Assignments should be submitted by students before Friday.",
-        "4. The road construction had been completed by workers before the rainy season."
+        "1. 'Fatoumata was awarded the first prize for eloquence by the jury.' (sujet personne privilégié ; 'The first prize for eloquence was awarded to Fatoumata' est aussi acceptable).",
+        "2. 'The rescued sea turtles in Joal are being looked after by volunteers.' (maintien obligatoire de la préposition 'after').",
+        "3. 'My application letter has not been answered yet.' (transformation de 'Nobody' en négation verbale + omission de l'agent).",
+        "4. 'Was the new library budget approved by the school board?' (question au Past Simple -> inversion de 'Was').",
+        "5. 'The players were made to run five laps around the pitch by the coach.' (retour obligatoire de 'to' après 'made' au passif).",
+        "6. 'By whom was the modern printing press invented?' (ou 'Who was the modern printing press invented by?')."
       ],
       "necessite_schema": false
     },
     {
       "numero": 3,
       "type": "Approfondissement",
-      "titre": "Reporting Passives (Personal and Impersonal)",
-      "enonce": "Convert the following active sentences into both impersonal and personal passive structures. 1. Journalists report that inflation is decreasing in West Africa. 2. People expect that the national football team will win the match. 3. Experts claim that renewable energy can solve power shortages.",
+      "titre": "Impersonal & Personal Reporting Passive",
+      "enonce": "Rewrite each sentence in TWO ways: (a) starting with 'It...', and (b) starting with the underlined/indicated subject.\n1. People say that Saint-Louis possesses remarkable colonial architecture.\n-> (a) It... / (b) Saint-Louis...\n2. Economists expect that the new deep-water port in Ndayane will create thousands of jobs.\n-> (a) It... / (b) The new deep-water port in Ndayane...\n3. Historians believe that the empire of Jolof flourished in the 14th century.\n-> (a) It... / (b) The empire of Jolof...\n4. Journalists report that the delegates are negotiating a climate agreement right now.\n-> (a) It... / (b) The delegates...",
       "corrige_etapes": [
-        "1. Impersonal: It is reported that inflation is decreasing in West Africa. Personal: Inflation is reported to be decreasing in West Africa.",
-        "2. Impersonal: It is expected that the national football team will win the match. Personal: The national football team is expected to win the match.",
-        "3. Impersonal: It is claimed that renewable energy can solve power shortages. Personal: Renewable energy is claimed to be able to solve power shortages."
+        "1. (a) 'It is said that Saint-Louis possesses remarkable colonial architecture.' | (b) 'Saint-Louis is said to possess remarkable colonial architecture.' (fait présent -> to + BV).",
+        "2. (a) 'It is expected that the new deep-water port in Ndayane will create thousands of jobs.' | (b) 'The new deep-water port in Ndayane is expected to create thousands of jobs.' (fait futur -> to + BV).",
+        "3. (a) 'It is believed that the empire of Jolof flourished in the 14th century.' | (b) 'The empire of Jolof is believed to have flourished in the 14th century.' (fait passé antérieur -> to have + PP).",
+        "4. (a) 'It is reported that the delegates are negotiating a climate agreement right now.' | (b) 'The delegates are reported to be negotiating a climate agreement right now.' (action en cours -> to be + V-ing)."
       ],
       "necessite_schema": false
     },
     {
       "numero": 4,
-      "type": "Sujet_Examen",
-      "titre": "The Causative Structure in Context",
-      "enonce": "Rewrite the sentences using the causative structure 'have something done' based on the contextual cues provided. 1. A mechanic repairs my father's car every month. -> My father has... 2. A tailor made a grand boubou for Aminata for Korité. -> Aminata had... 3. Technicians installed fiber optic internet at our office yesterday. -> We had...",
+      "type": "Approfondissement",
+      "titre": "Causative Structure (Have / Get Something Done) & Active-Passive Restoration",
+      "enonce": "A. Rewrite using 'have something done' in the appropriate tense.\n1. A tailor is making a new boubou for my mother this week.\n-> My mother ______________________________________________.\n2. An electrician checked all the classroom wiring last Friday for the headmaster.\n-> The headmaster _________________________________________.\n3. Someone stole Ibrahima's wallet while he was boarding the bus.\n-> Ibrahima _______________________________________________.\n\nB. Turn these passive sentences back into the active voice.\n4. The new solar plant was inaugurated by the President in 2023.\n5. Strict hygiene rules should have been respected by the factory.\n6. The exam scripts are currently being marked by experienced teachers.",
       "corrige_etapes": [
-        "1. My father has his car repaired every month by a mechanic.",
-        "2. Aminata had a grand boubou made for her by a tailor for Korité.",
-        "3. We had fiber optic internet installed at our office yesterday by technicians."
+        "1. 'My mother is having a new boubou made this week.' (Present Continuous causatif).",
+        "2. 'The headmaster had all the classroom wiring checked last Friday.' (Past Simple causatif).",
+        "3. 'Ibrahima had his wallet stolen while he was boarding the bus.' (incident malheureux subi au Past Simple).",
+        "4. 'The President inaugurated the new solar plant in 2023.' (Past Simple actif).",
+        "5. 'The factory should have respected strict hygiene rules.' (Modal parfait actif).",
+        "6. 'Experienced teachers are currently marking the exam scripts.' (Present Continuous actif)."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "BAC Sénégal — Linguistic Competence Complete Task (Passive Voice & Causative)",
+      "enonce": "PART A — Contextual Gap-Filling (6 pts)\nPut the verbs in brackets into the correct active or passive form.\nIn recent years, major efforts (1. make) ________ to protect Senegal's marine resources. Traditionally, wooden pirogues (2. build) ________ by skilled carpenters along the coast of Cayar and Mbour. However, illegal industrial trawlers (3. threaten) ________ fish stocks for over a decade. Today, coastal waters (4. monitor) ________ closely by modern patrol boats and satellite systems. Last month, a new marine protected area (5. establish) ________ near Joal-Fadiouth, and experts hope that sustainable fishing quotas (6. respect) ________ by all fleets in the coming years.\n\nPART B — Rephrasing (4 pts)\n7. People think that young Senegalese developers created this educational app in 2024.\n-> Young Senegalese developers are ___________________________.\n8. A mechanic is going to repair our school bus before the excursion.\n-> We are going to _________________________________________.\n\nPART C — Error Correction (2 pts)\nCorrect the passive voice error in each sentence.\n9. A terrible fire was happened near the warehouse yesterday evening.\n10. The wounded cyclist was taken care by local residents until the ambulance arrived.",
+      "corrige_etapes": [
+        "PART A — 1. 'have been made' : 'In recent years' + sujet passif 'major efforts' (pluriel) -> Present Perfect passif.",
+        "2. 'are built' (ou 'have been built') : vérité générale / tradition artisanale -> Present Simple passif.",
+        "3. 'have threatened' (ou 'have been threatening') : voix ACTIVE car 'illegal industrial trawlers' est l'agent qui menace 'fish stocks' ('for over a decade').",
+        "4. 'are being monitored' (ou 'are monitored') : 'Today' + suivi actuel -> Present Continuous ou Present Simple passif.",
+        "5. 'was established' : 'Last month' + sujet singulier passif -> Past Simple passif.",
+        "6. 'will be respected' : perspective future ('in the coming years') -> Future Simple passif.",
+        "PART B — 7. 'Young Senegalese developers are thought to have created this educational app in 2024.' (antériorité 'created in 2024' -> to have + PP).",
+        "8. 'We are going to have (ou: get) our school bus repaired before the excursion.' (causatif avec be going to).",
+        "PART C — 9. 'A terrible fire happened near the warehouse yesterday evening.' ('happen' est intransitif et ne se met jamais au passif).",
+        "10. 'The wounded cyclist was taken care of by local residents until the ambulance arrived.' (ne pas oublier la préposition 'of' de 'take care of')."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "BAC Sénégal — Mini Reading Comprehension & Guided Essay Writing",
+      "enonce": "TEXT:\nThe Great Green Wall is widely considered to be one of the most ambitious ecological projects in Africa. Launched in 2007 by the African Union, the initiative was designed to combat desertification across the Sahel, from Senegal to Djibouti. In northern Senegal, millions of drought-resistant acacia trees have already been planted by local communities, particularly women's cooperatives. In addition to restoring degraded soil, nurseries are being managed to provide fruit, gum arabic, and steady incomes for rural families. Although the project is reported to have faced funding delays in some countries, Senegalese villages are said to have achieved some of the most encouraging results on the continent. If local communities continue to be supported, vast areas of arid land will be transformed into fertile ecosystems.\n\nI. READING COMPREHENSION (4 pts)\n1. What are two concrete benefits of the Great Green Wall for rural families in northern Senegal?\n2. Find in the text: (a) one Present Perfect Passive verb, (b) one Personal Reporting Passive with a perfect infinitive, and explain their grammatical value.\n\nII. GUIDED ESSAY WRITING (150–180 words)\nTopic: What steps are being taken — and what further actions must be implemented — to protect Senegal's environment against desertification and coastal erosion?\nUse a balanced mix of active and passive structures, including at least one Present Continuous Passive, one Modal Passive, and one Reporting Passive.",
+      "corrige_etapes": [
+        "I.1. It restores degraded soil and provides fruit, gum arabic, and steady incomes for rural families through locally managed tree nurseries.",
+        "I.2. (a) 'have already been planted' (Present Perfect Passive) — emphasizes the completed result up to the present. (b) 'is reported to have faced' or 'are said to have achieved' (Personal Reporting Passive + perfect infinitive) — reports past achievements/difficulties objectively without naming a specific source.",
+        "II. MODEL ESSAY (169 words):\nEnvironmental degradation is widely believed to be one of the greatest threats facing Senegal today. In the north, farmland is threatened by advancing desert sands, while historic cities such as Saint-Louis are severely affected by coastal erosion.\nEncouraging measures are already being taken across the country. Through the Great Green Wall initiative, millions of trees have been planted by rural cooperatives to stabilize soil and revive biodiversity. Meanwhile, protective seawalls are being constructed along vulnerable beaches, and environmental education is increasingly integrated into secondary school programmes.\nNevertheless, much more must be done to secure a sustainable future. Illegal sand mining and uncontrolled deforestation should be punished with strict fines. Furthermore, local municipalities must be given adequate funding to develop clean waste-management systems and solar-powered irrigation. Citizens also have a decisive role to play: every community can organize reforestation campaigns and reduce plastic consumption.\nIn conclusion, if strong laws are enforced and young people remain actively engaged, Senegal's natural heritage will be preserved for future generations."
       ],
       "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "What is the correct passive form of 'The teacher explains the lesson'?",
+      "question": "Put into the passive voice: 'The committee will announce the shortlist tomorrow.'",
       "options": [
-        "The lesson is explained by the teacher.",
-        "The lesson was explained by the teacher.",
-        "The lesson is being explained by the teacher.",
-        "The teacher is explained by the lesson."
-      ],
-      "correctIndex": 0,
-      "explanation": "Le verbe 'explains' est au présent simple. Le passif correspondant utilise l'auxiliaire 'is' suivi du participe passé 'explained'."
-    },
-    {
-      "question": "Transform into passive: 'They are building a new bridge.'",
-      "options": [
-        "A new bridge is built.",
-        "A new bridge is being built.",
-        "A new bridge was being built.",
-        "A new bridge has been built."
+        "The shortlist will announced tomorrow by the committee.",
+        "The shortlist will be announced tomorrow by the committee.",
+        "The shortlist is announced tomorrow by the committee.",
+        "The shortlist would be announced tomorrow by the committee."
       ],
       "correctIndex": 1,
-      "explanation": "Le temps actif est le present continuous ('are building'). Au passif, on utilise 'is being built'."
+      "explanation": "Le Future Simple passif se forme avec 'will be + participe passé'."
     },
     {
-      "question": "Which sentence correctly illustrates the personal reporting passive?",
+      "question": "Choose the correct passive form for the Past Continuous: 'Workers were repairing the bridge when the storm hit.'",
       "options": [
-        "It is said that he is rich.",
-        "He is said to be rich.",
-        "He says to be rich.",
-        "They are said he is rich."
+        "The bridge was repaired when the storm hit.",
+        "The bridge was being repaired when the storm hit.",
+        "The bridge has been repaired when the storm hit.",
+        "The bridge is being repaired when the storm hit."
       ],
       "correctIndex": 1,
-      "explanation": "La structure personnelle du reporting passif utilise le sujet suivi de 'is said to' et d'un infinitif."
+      "explanation": "Le Past Continuous passif exige impérativement 'was/were being + participe passé'."
     },
     {
-      "question": "Choose the correct causative sentence: 'I cut my hair at the hairdresser.'",
+      "question": "Identify the sentence where the agent should be omitted:",
       "options": [
-        "I had cut my hair.",
-        "I had my hair cut.",
-        "I got cut my hair.",
-        "I have cut my hair by someone."
+        "The novel was written by Mariama Bâ.",
+        "My bicycle was stolen last night by someone.",
+        "The bridge was designed by a Senegalese engineer.",
+        "The match was won by the Lions of Teranga."
       ],
       "correctIndex": 1,
-      "explanation": "La structure causative 'have something done' s'écrit ici 'I had my hair cut'."
+      "explanation": "Un agent vague comme 'by someone' doit être omis au passif : 'My bicycle was stolen last night.'"
     },
     {
-      "question": "Which verb cannot be transformed into the passive voice?",
+      "question": "Choose the grammatically correct passive sentence with a phrasal verb:",
       "options": [
-        "Write",
-        "Happen",
-        "Take",
-        "Give"
+        "The orphans were well looked by their aunt.",
+        "The orphans were well looked after by their aunt.",
+        "The orphans looked after well by their aunt.",
+        "The orphans were looking after by their aunt."
       ],
       "correctIndex": 1,
-      "explanation": "Le verbe 'happen' est intransitif et n'accepte pas d'objet direct, condition sine qua non pour former le passif."
+      "explanation": "La préposition 'after' de 'look after' doit rester collée au participe passé."
     },
     {
-      "question": "What is the passive form of the modal sentence: 'You must finish this report.'?",
+      "question": "Transform accurately: 'The teacher made the class rewrite the essay.'",
       "options": [
-        "This report must finished.",
-        "This report must be finish.",
-        "This report must be finished.",
-        "This report has to be finish."
+        "The class was made rewrite the essay.",
+        "The class was made to rewrite the essay.",
+        "The class was making to rewrite the essay.",
+        "The class made to rewrite the essay."
+      ],
+      "correctIndex": 1,
+      "explanation": "Au passif, 'make + objet + BV' reprend obligatoirement la particule 'to' : 'be made to + BV'."
+    },
+    {
+      "question": "Which verb CANNOT be used in the passive voice?",
+      "options": [
+        "build",
+        "discover",
+        "happen",
+        "organize"
       ],
       "correctIndex": 2,
-      "explanation": "Avec les modaux, la structure passive est Modal + be + participe passé ('must be finished')."
+      "explanation": "'happen' est un verbe intransitif (sans complément d'objet) et ne peut jamais se conjuguer au passif."
+    },
+    {
+      "question": "Complete the reporting passive: 'People say that she speaks five languages.' -> 'She ________ five languages.'",
+      "options": [
+        "is said that she speaks",
+        "is said to speak",
+        "says to speak",
+        "is said to have spoken"
+      ],
+      "correctIndex": 1,
+      "explanation": "Fait présent simultané ('speaks') -> structure 'is said + to + Base Verb' ('is said to speak')."
+    },
+    {
+      "question": "Complete the reporting passive for a past event: 'Experts believe that the manuscript disappeared in 1920.' -> 'The manuscript ________ in 1920.'",
+      "options": [
+        "is believed to disappear",
+        "is believed to have disappeared",
+        "believed to disappear",
+        "is believed disappearing"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le fait rapporté est antérieur ('disappeared in 1920') -> infinitif parfait 'to have disappeared'."
+    },
+    {
+      "question": "Choose the correct causative sentence meaning 'A technician fixed Fatou's phone yesterday':",
+      "options": [
+        "Fatou fixed her phone yesterday.",
+        "Fatou had fixed her phone yesterday.",
+        "Fatou had her phone fixed yesterday.",
+        "Fatou had her phone fixing yesterday."
+      ],
+      "correctIndex": 2,
+      "explanation": "Causatif au Past Simple : 'Subject + had + object + Past Participle' ('had her phone fixed')."
+    },
+    {
+      "question": "Choose the right passive of a negative subject: 'Nobody has solved the riddle yet.'",
+      "options": [
+        "The riddle has been solved by nobody yet.",
+        "The riddle has not been solved yet.",
+        "The riddle was not solved yet.",
+        "The riddle is not being solved yet."
+      ],
+      "correctIndex": 1,
+      "explanation": "Avec 'Nobody' au Present Perfect, on passe à la forme négative passive 'has not been solved yet'."
+    },
+    {
+      "question": "Select the correct preposition for an instrument: 'The locked door was opened ________ a spare key.'",
+      "options": [
+        "by",
+        "with",
+        "from",
+        "of"
+      ],
+      "correctIndex": 1,
+      "explanation": "Pour un outil ou instrument utilisé par l'agent, on emploie 'with' (et non 'by', réservé à l'agent)."
+    },
+    {
+      "question": "Identify the correct passive of a perfect modal: 'They should have informed the parents earlier.'",
+      "options": [
+        "The parents should be informed earlier.",
+        "The parents should have been informed earlier.",
+        "The parents should have informed earlier.",
+        "The parents must have been informed earlier."
+      ],
+      "correctIndex": 1,
+      "explanation": "Le passif d'un modal parfait se forme avec 'modal + have been + participe passé'."
     }
   ],
   "fiche_memo": [
-    "La voix passive déplace l'objet actif au rang de sujet passif.",
-    "L'auxiliaire 'be' se conjugue toujours au temps exact du verbe de la phrase active.",
-    "Le verbe lexical est systématiquement transformé en participe passé (V-en).",
-    "L'agent initial est introduit par la préposition 'by' si sa mention est nécessaire.",
-    "Les verbes intransitifs ne possèdent pas de forme passive.",
-    "La structure causative 'have/get something done' exprime une action réalisée par un tiers pour le compte du sujet."
+    "Formule universelle du passif : BE (conjugué au temps exact du verbe actif + accordé avec le nouveau sujet) + Past Participle.",
+    "Formes continues au passif : ne jamais oublier BEING ('is being built', 'was being repaired').",
+    "Formes parfaites au passif : ne jamais oublier BEEN ('has been signed', 'had been closed', 'should have been done').",
+    "Omettre 'by + agent' quand l'agent est vague ou inutile (someone, people, they) ; utiliser 'with' pour un outil.",
+    "Double complément (give, offer, award, tell) : privilégier la personne comme sujet du passif ('Aminata was awarded a prize').",
+    "Phrasal verbs : garder la préposition collée au participe passé ('was looked after', 'is being looked into').",
+    "Passif de report : 'It is said that...' OU 'He is said to + BV' (présent) / 'to have + PP' (passé).",
+    "Causatif : 'have/get + Object + Past Participle' pour faire faire quelque chose ('She had her car repaired')."
   ],
   "lexique": [
     {
-      "terme": "Active Voice",
-      "definition": "Voie active, structure syntaxique où le sujet effectue l'action exprimée par le verbe."
-    },
-    {
       "terme": "Passive Voice",
-      "definition": "Voie passive, structure syntaxique où le sujet subit l'action exprimée par le verbe."
+      "definition": "Tournure grammaticale (BE + Past Participle) dans laquelle le sujet subit l'action au lieu de l'accomplir."
     },
     {
-      "terme": "Agent",
-      "definition": "Auteur de l'action dans une phrase passive, généralement introduit par la préposition 'by'."
+      "terme": "Agent (by-phrase)",
+      "definition": "Complément introduit par 'by' qui désigne l'auteur réel de l'action dans une phrase passive ; il est omis lorsqu'il est inconnu ou générique."
     },
     {
-      "terme": "Causative Structure",
-      "definition": "Tournure grammaticale exprimant le fait de faire exécuter une tâche par une autre personne."
+      "terme": "Intransitive Verb",
+      "definition": "Verbe qui n'admet pas de complément d'objet direct (happen, arrive, die, exist, sleep) et ne peut donc jamais se mettre à la voix passive."
+    },
+    {
+      "terme": "Ditransitive Verb",
+      "definition": "Verbe à double complément (give, offer, send, award, tell) permettant deux constructions passives, dont celle centrée sur la personne."
     },
     {
       "terme": "Reporting Passive",
-      "definition": "Structure passive utilisée pour rapporter des déclarations ou des faits de manière objective et impersonnelle."
+      "definition": "Passif utilisé avec des verbes de déclaration ou d'opinion (say, believe, report, know) soit en forme impersonnelle ('It is said that...'), soit en forme personnelle ('He is said to...')."
     },
     {
-      "terme": "Transitive Verb",
-      "definition": "Verbe qui nécessite un objet direct pour compléter son sens, indispensable pour la mise au passif."
+      "terme": "Perfect Infinitive",
+      "definition": "Structure 'to have + Past Participle' employée dans le passif personnel de report lorsque le fait rapporté est antérieur au présent ('is believed to have existed')."
+    },
+    {
+      "terme": "Causative Passive",
+      "definition": "Structure 'have/get + object + Past Participle' indiquant que le sujet fait réaliser une tâche par un tiers ou subit un incident ('had his phone stolen')."
+    },
+    {
+      "terme": "Phrasal Verb Retention",
+      "definition": "Règle selon laquelle la préposition ou particule d'un verbe prépositionnel reste attachée au participe passé dans une phrase passive ('be dealt with')."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Temps Continus",
+      "front": "Comment transformer 'They are renovating the stadium' à la voix passive ?",
+      "back": "'The stadium is being renovated.' (Present Continuous actif -> am/is/are + BEING + Past Participle)."
+    },
+    {
+      "tag": "Piège BAC",
+      "front": "Pourquoi la phrase 'A serious accident was happened yesterday' est-elle fausse ?",
+      "back": "Parce que 'happen' est un verbe intransitif (sans COD) : il ne peut jamais se mettre au passif. Correct : 'A serious accident happened yesterday.'"
+    },
+    {
+      "tag": "Reporting Passive",
+      "front": "Transforme avec le sujet personnel : 'People believe that he left Dakar in 2022.'",
+      "back": "'He is believed to have left Dakar in 2022.' (Le fait étant passé, on utilise l'infinitif parfait 'to have + PP')."
+    },
+    {
+      "tag": "Verbe Make",
+      "front": "Quelle est la particularité du verbe 'make' au passif dans 'They made him apologize' ?",
+      "back": "La particule 'to' réapparaît obligatoirement au passif : 'He was made to apologize.'"
+    },
+    {
+      "tag": "Causatif",
+      "front": "Quelle différence entre 'She has repaired her roof' et 'She has had her roof repaired' ?",
+      "back": "'She has repaired her roof' = elle l'a réparé elle-même.\n'She has had her roof repaired' = elle l'a fait réparer par un artisan (causatif au Present Perfect)."
+    },
+    {
+      "tag": "Phrasal Verbs",
+      "front": "Mets au passif : 'The committee must deal with this issue immediately.'",
+      "back": "'This issue must be dealt with immediately by the committee.' (Ne jamais oublier la préposition 'with')."
     }
   ],
   "metadata_future": {
     "wolof_pret": false
-  },
-  "partie": "Programme officiel",
-  "resume_court": "Etude approfondie des transformations de la voix active à la voix passive à travers tous les temps et modaux, des structures de reporting passives et de la tournure causative."
+  }
 }

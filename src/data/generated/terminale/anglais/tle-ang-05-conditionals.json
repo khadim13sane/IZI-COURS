@@ -6,242 +6,461 @@
   "numero_chapitre": 5,
   "titre_chapitre": "Conditionals: Zero, First, Second, Third and Mixed",
   "duree_heures": 4,
+  "partie": "Part I — Linguistic Competence",
+  "resume_court": "Maîtrise intégrale des phrases conditionnelles au Baccalauréat (Zero, First, Second, Third et Mixed Conditionals) : concordance stricte entre proposition 'if' et principale, emploi de 'unless', 'provided that', 'in case', inversion formelle sans 'if' (Had I known, Were I, Should you) et expression du souhait/regret avec 'I wish' et 'If only'.",
   "objectifs_pedagogiques": [
-    "Master all standard conditional patterns from zero to third conditional",
-    "Comprehensively use mixed conditionals in complex literary or scientific contexts",
-    "Manipulate alternative conjunctions like unless, as long as, and provided that",
-    "Apply formal stylistic inversion structures such as Should, Were, and Had"
+    "Maîtriser les structures et valeurs exactes des quatre conditionnels classiques (Zero, First, Second, Third) sans jamais mettre 'will' ou 'would' dans la proposition en 'if'.",
+    "Construire et interpréter les Mixed Conditionals reliant une cause passée irréelle à une conséquence présente (et inversement).",
+    "Utiliser avec précision les connecteurs conditionnels alternatifs : unless, provided (that), as long as, in case, supposing, even if.",
+    "Employer l'inversion formelle sans 'if' (Should you..., Were I..., Had we...) ainsi que 'I wish / If only' pour enrichir les exercices de Rephrasing et d'Essay Writing.",
+    "Éviter les calques francophones majeurs ('If I would have...', 'Unless he doesn't...', 'I wish he will...')."
   ],
   "prerequis": [
-    "Mastery of English tenses (Present Simple, Past Simple, Present Perfect, Past Perfect)",
-    "Understanding of modal auxiliaries (will, would, could, might)",
-    "Basic sentence clause structure (if-clause and main clause)"
+    "Maîtrise du Present Simple, Past Simple, Past Perfect et des auxiliaires modaux (will, would, could, might).",
+    "Connaissance des participes passés des verbes réguliers et irréguliers.",
+    "Capacité à distinguer une hypothèse réalisable d'une hypothèse irréelle au présent ou au passé."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Complete the Second Conditional sentence: 'If I ________ the Minister of Education, I would build a science lab in every district.'",
+      "options": [
+        "am",
+        "were",
+        "would be",
+        "had been"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le Second Conditional (irréel du présent) utilise le Past Simple dans la proposition en 'if' (avec 'were' formel recommandé pour toutes les personnes) et 'would + BV' dans la principale."
+    },
+    {
+      "question": "Choose the correct Third Conditional: 'If the farmers ________ early enough, they would not have lost the harvest.'",
+      "options": [
+        "planted",
+        "would plant",
+        "had planted",
+        "have planted"
+      ],
+      "correctIndex": 2,
+      "explanation": "Le Third Conditional (irréel du passé) exige le Past Perfect ('had planted') dans la proposition en 'if' et 'would have + PP' dans la principale."
+    },
+    {
+      "question": "Rephrase accurately with 'unless': 'If you do not revise regularly, you will struggle in June.'",
+      "options": [
+        "Unless you do not revise regularly, you will struggle in June.",
+        "Unless you revise regularly, you will struggle in June.",
+        "Unless you will revise regularly, you will struggle in June.",
+        "Unless you revised regularly, you will struggle in June."
+      ],
+      "correctIndex": 1,
+      "explanation": "'Unless' signifie déjà 'if ... not' (à moins que ... ne) : il est toujours suivi d'un verbe à la forme affirmative ('Unless you revise')."
+    }
   ],
   "sections": [
     {
-      "titre": "1. Standard Conditionals: From Zero to Third",
+      "titre": "1. Zero Conditional et First Conditional : faits généraux et hypothèses réalisables",
       "explication_complete": [
-        "Conditional sentences express the dependence of one circumstance on another. They typically consist of an if-clause (condition) and a main clause (result). The choice of verb tenses within these clauses determines the degree of probability or the temporal frame of the hypothetical scenario.",
-        "The Zero Conditional is used for universal truths, scientific facts, or general habits where the condition always leads to the same result. The First Conditional addresses real or likely future situations, anchoring the condition in the present or future while projecting a probable consequence. The Second Conditional shifts focus to hypothetical or improbable situations in the present or future, imagining a reality contrary to current facts. Finally, the Third Conditional looks backward, speculating on past unrealities and their imagined past consequences."
+        "Une phrase conditionnelle comporte deux propositions : la subordonnée de condition (If-clause) et la proposition principale de résultat (Main clause). L'ordre est interchangeable : lorsque la subordonnée en 'if' est placée en tête, une virgule la sépare obligatoirement de la principale ; lorsqu'elle est placée en second, on ne met pas de virgule. Au Baccalauréat, la règle absolue qui vaut pour les quatre types classiques est la suivante : on ne met JAMAIS 'will' ni 'would' dans la proposition introduite par 'if' (sauf rares cas de politesse extrême hors programme de grammaire standard).",
+        "Le Zero Conditional (If + Present Simple, Present Simple) exprime une vérité générale, une loi scientifique, un mécanisme automatique ou une habitude systématique où le résultat se produit à 100 % chaque fois que la condition est remplie. Exemple : 'If you heat water to 100 degrees Celsius, it boils' ; 'If it rains heavily in Dakar, traffic slows down immediately.' Dans le Zero Conditional, 'if' peut souvent être remplacé par 'when' ou 'whenever' sans altérer le sens.",
+        "Le First Conditional (If + Present Simple, WILL / CAN / MAY / MIGHT / MUST / SHOULD + Base Verb ou Impératif) exprime une condition réelle, plausible et tournée vers l'avenir. Exemple : 'If Senegal invests massively in vocational training, youth unemployment will decline significantly.' Notez la richesse des variantes dans la principale : on peut utiliser 'might/may' pour un résultat incertain ('If we leave late, we might miss the ferry'), 'can' pour une permission/capacité, 'must/should' pour une obligation ou un conseil, ou l'impératif ('If you see Moussa, tell him to bring his workbook').",
+        "Attention aux variantes avancées dans la subordonnée du First Conditional : on peut employer le Present Continuous si la condition est en cours ('If you are looking for a scholarship, check this portal') ou le Present Perfect pour insister sur l'achèvement ('If you have finished your essay, proofread it carefully'). En Essay Writing, le First Conditional est l'outil idéal pour présenter des propositions concrètes et leurs effets attendus dans un paragraphe argumentatif."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "Standard Conditional Structures",
-          "contenu": "Zero: If + Present Simple, Present Simple. First: If + Present Simple, Future Simple (will + base verb). Second: If + Past Simple, Conditional Present (would + base verb). Third: If + Past Perfect, Conditional Perfect (would have + past participle).",
-          "conclusion": "Tense selection reflects the speaker's assessment of probability and time reference."
-        },
-        {
-          "type": "EXEMPLE_RESOLU",
-          "titre": "Application of Standard Conditionals in Context",
-          "contenu": "Examine the following sentences illustrating different tiers. 1. If it rains heavily in Dakar, streets flood (Zero). 2. If the Minister visits Saint-Louis tomorrow, students will welcome him (First). 3. If I were the Mayor of Thiès, I would improve public transport (Second). 4. If Fatou had revised harder, she would have passed her Baccalaureate examination (Third).",
-          "conclusion": "Notice how the grammatical shift modifies both time frame and factual reality."
-        }
-      ],
-      "formules": [
-        "Zero: If + Present, Present",
-        "First: If + Present, Will + V",
-        "Second: If + Past, Would + V",
-        "Third: If + Past Perfect, Would have + V-en"
-      ]
-    },
-    {
-      "titre": "2. Advanced Structures: Mixed Conditionals",
-      "explication_complete": [
-        "Mixed conditionals occur when the temporal timeframe of the if-clause differs from the timeframe of the main clause. They bridge past actions with present consequences, or present general states with past unrealized outcomes.",
-        "The most frequent combination merges a past unrealized condition (Third Conditional) with a present result (Second Conditional). For instance, an action not taken yesterday alters a person's current professional standing today. Conversely, a permanent present condition or trait can explain why a past event unfolded in a specific manner."
-      ],
-      "encadres": [
-        {
-          "type": "REGLE",
-          "titre": "Mixed Conditional Formulas",
-          "contenu": "Type A (Past Condition -> Present Result): If + Past Perfect, would + base verb. Type B (Present/Permanent Condition -> Past Result): If + Past Simple, would have + past participle.",
-          "conclusion": "Ensure temporal consistency between the logical premise and its manifested consequence."
+          "titre": "Schémas du Zero et du First Conditional",
+          "contenu": "ZERO CONDITIONAL (vérité générale / loi) : If + Present Simple, Present Simple.\nEx. : 'If plants do not get water, they die.'\nFIRST CONDITIONAL (futur réalisable) : If + Present Simple, WILL / modal / Impératif + BV.\nEx. : 'If she passes the BAC with honours, she will earn a university grant.'",
+          "conclusion": "Dans le First Conditional, le verbe après 'if' reste au Present Simple même si le français autorise parfois une tournure différente : jamais de 'will' après 'if' !"
         },
         {
           "type": "ATTENTION",
-          "titre": "Common Pitfalls in Mixed Conditionals",
-          "contenu": "Do not mechanically mix tenses without logical justification. The mismatch must reflect a genuine temporal bridge between a past event and a present state, or vice versa.",
-          "conclusion": "Always analyze the timeline of both clauses before writing."
+          "titre": "Piège francophone : 'If' + 'will' et 'In case' vs 'If'",
+          "contenu": "1) Incorrect : 'If it will rain tomorrow, we will stay inside.' -> Correct : 'If it rains tomorrow, we will stay inside.'\n2) 'In case' (au cas où) exprime une précaution prise à l'avance, et non une condition qui déclenche l'action : 'Take an umbrella in case it rains' (tu prends le parapluie maintenant, par précaution) diffère de 'Open your umbrella if it rains' (tu l'ouvres seulement s'il pleut).",
+          "conclusion": "Ne confondez jamais 'in case' (précaution préventive) et 'if' (condition déclenchante)."
         }
       ],
-      "formules": [
-        "Type A: If + Past Perfect, Would + V",
-        "Type B: If + Past Simple, Would have + V-en"
-      ]
+      "formules": []
     },
     {
-      "titre": "3. Conjunctions of Condition and Formal Inversion",
+      "titre": "2. Second Conditional et Third Conditional : l'irréel du présent et du passé",
       "explication_complete": [
-        "Beyond the standard 'if', English employs specialized conjunctions to introduce conditions with specific nuances. 'Unless' acts as a negative conditional equivalent to 'if not'. 'As long as' and 'provided that' impose stringent prerequisites or conditions under which a statement holds true.",
-        "In formal registers, particularly in literature, official discourse, or advanced academic writing, the conjunction 'if' can be omitted through subject-auxiliary inversion. This stylistic device elevates the discourse, utilizing auxiliary verbs such as 'should', 'were', or 'had' placed at the very head of the conditional clause."
+        "Le Second Conditional (If + Past Simple, WOULD / COULD / MIGHT + Base Verb) sert à exprimer une situation imaginaire, hypothétique, peu probable ou contraire à la réalité présente ou future (irréel du présent). Exemple : 'If every rural school had solar electricity, students could study safely after sunset.' Attention : bien que le verbe de la proposition en 'if' soit morphologiquement au Past Simple ('had', 'knew', 'lived'), sa valeur temporelle est PRÉSENTE ou FUTURE, et non passée ! C'est un prétérit modal qui marque la distance par rapport au réel.",
+        "Une particularité célèbre du Second Conditional concerne le verbe BE : en anglais académique et au Baccalauréat, on privilégie la forme subjonctive WERE pour toutes les personnes — y compris I, he, she, it — notamment dans l'expression de conseil 'If I were you, I would...' ('If I were you, I would start revising early' ; 'If the library were larger, more pupils could sit comfortably'). Même si 'was' se rencontre à l'oral familier, 'were' reste la norme attendue à l'écrit formel et dans les QCM d'examen.",
+        "Le Third Conditional (If + Past Perfect, WOULD / COULD / MIGHT + HAVE + Past Participle) porte exclusivement sur le PASSÉ : il exprime un regret, une critique ou une hypothèse rétrospective totalement irréelle car les faits ont déjà eu lieu et ne peuvent plus être modifiés. Exemple : 'If the driver had respected the speed limit, the accident would not have happened.' (Réalité : le conducteur n'a pas respecté la limite, et l'accident a eu lieu.) Le Third Conditional permet aussi d'analyser des tournants historiques ou des erreurs collectives : 'If colonial powers had respected local borders, fewer conflicts would have emerged.'",
+        "Les candidats francophones commettent souvent deux erreurs sur le Third Conditional : d'une part, introduire 'would have' dans la proposition en 'if' ('If he would have studied...' est gravement fautif -> 'If he had studied...') ; d'autre part, oublier 'have' dans la principale ('he would passed' -> 'he would have passed'). Vérifiez toujours l'équilibre exact des deux blocs : [had + PP] dans la subordonnée, [would/could/might + have + PP] dans la principale."
       ],
       "encadres": [
         {
-          "type": "METHODE",
-          "titre": "Inversion Transformation Technique",
-          "contenu": "To invert a conditional sentence: 1. Remove 'if'. 2. Invert the auxiliary verb and the subject. First conditional -> Should + subject + base verb. Second conditional -> Were + subject + noun/adjective/to-infinitive. Third conditional -> Had + subject + past participle.",
-          "conclusion": "Example: 'If I had known' transforms formally into 'Had I known'."
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Passer d’une réalité constatée à un Second ou Third Conditional (Rephrasing BAC)",
+          "contenu": "1. Réalité présente -> Second Conditional :\nRéalité : 'Moussa does not have a laptop, so he cannot code at home.'\nRephrasing : 'If Moussa had a laptop, he could code at home.' (Présent négatif -> Past Simple affirmatif + could/would + BV).\n2. Réalité passée -> Third Conditional :\nRéalité : 'Awa forgot her identity card, so she missed the oral exam.'\nRephrasing : 'If Awa had not forgotten her identity card, she would not have missed the oral exam.' (Passé affirmatif -> Past Perfect négatif + would not have + PP).",
+          "conclusion": "Lors d'un rephrasing depuis une situation réelle, pensez à inverser la polarité (affirmatif <-> négatif) et à reculer le temps d'un cran !"
+        },
+        {
+          "type": "REGLE",
+          "titre": "Tableau comparatif : Second vs Third Conditional",
+          "contenu": "SECOND CONDITIONAL (Irréel du présent/futur) :\nIf + Past Simple (were pour BE) | Subject + would / could / might + Base Verb.\nTHIRD CONDITIONAL (Irréel du passé / Regret) :\nIf + Past Perfect (had + PP) | Subject + would / could / might + have + Past Participle.",
+          "conclusion": "Un indice comme 'now / today' oriente vers le Second Conditional ; un indice comme 'yesterday / last year' oriente vers le Third Conditional."
         }
       ],
-      "formules": [
-        "First Inversion: Should + S + V...",
-        "Second Inversion: Were + S + ...",
-        "Third Inversion: Had + S + V-en..."
-      ]
+      "formules": []
+    },
+    {
+      "titre": "3. Mixed Conditionals et connecteurs conditionnels (Unless, Provided that, As long as)",
+      "explication_complete": [
+        "Au niveau Terminale, la réalité ne reste pas toujours enfermée dans une seule époque : une décision prise dans le passé a souvent des conséquences visibles AUJOURD'HUI, ou un trait permanent présent explique un événement passé. C'est précisément le rôle des Mixed Conditionals (conditionnels mixtes), très appréciés dans les sujets exigeants du BAC.",
+        "Le Mixed Conditional le plus fréquent (Type 3 + Type 2) combine une condition passée irréelle (If + Past Perfect) avec une conséquence présente (would/could + Base Verb, souvent accompagnée de 'now' ou 'today') : 'If Fatou had accepted the job in Dakar in 2022, she would be living near her family now.' (Passé : elle n'a pas accepté ; Présent : elle ne vit pas près de sa famille aujourd'hui). Le second type de Mixed Conditional (Type 2 + Type 3) relie une caractéristique permanente présente (If + Past Simple) à un résultat passé (would have + PP) : 'If I spoke better Spanish, I would have applied for that internship in Madrid last summer.'",
+        "Au-delà de 'if', l'anglais académique offre des connecteurs conditionnels nuancés qui apparaissent constamment en Linguistic Competence. UNLESS signifie 'if ... not' ('à moins que ... ne') : parce qu'il contient déjà la négation, il est suivi d'un verbe AFFIRMATIF ('Unless farmers receive drought-resistant seeds, the harvest will fail' = 'If farmers do not receive...'). Attention : 'unless' s'emploie surtout dans le Zero et le First Conditional (rarement dans le Third Conditional).",
+        "PROVIDED (THAT), PROVIDING (THAT), AS LONG AS et ON CONDITION THAT signifient 'à condition que / pourvu que' et insistent sur une exigence forte ('The bank will finance your startup provided that you present a solid business plan'). EVEN IF signifie 'même si' et marque la concession ('Even if it rains, the ceremony will take place'). SUPPOSING (THAT) ou IMAGINE introduisent une hypothèse frappante ('Supposing you won a national innovation prize, how would you invest it?'). Enfin, 'WITHOUT + nom' et 'BUT FOR + nom' remplacent élégamment une proposition négative au 2e ou 3e conditionnel : 'But for my teacher's encouragement, I would have given up' (= If it hadn't been for my teacher's encouragement...)."
+      ],
+      "encadres": [
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Rephrasing avec Mixed Conditional et Unless",
+          "contenu": "1. Mixed Conditional (Cause passée -> Effet présent) :\nRéalité : 'He did not study engineering at university, so he is not an architect today.'\nRephrasing : 'If he had studied engineering at university, he would be an architect today.'\n2. Transformation If... not <-> Unless :\nSource : 'If the municipality does not clean the drainage canals, the neighbourhood will flood.'\nRephrasing : 'Unless the municipality cleans the drainage canals, the neighbourhood will flood.' (Noter le -s à 'cleans' après suppression de 'does not' !)",
+          "conclusion": "En supprimant 'doesn't' après 'unless', n'oubliez jamais de remettre le -s de la 3e personne du singulier sur le verbe !"
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "L'erreur fatale de la double négation avec 'Unless'",
+          "contenu": "Incorrect : 'Unless you don't work hard, you won't succeed.'\nCorrect : 'Unless you work hard, you won't succeed.'\n'Unless' contient déjà le sens négatif ('si... ne... pas'). Lui ajouter 'don't' ou 'doesn't' inverse totalement le sens logique de la phrase.",
+          "conclusion": "Retenez l'équation : UNLESS + verbe affirmatif = IF + verbe négatif."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "4. Inversion formelle sans 'If' et structures de souhait/regret (I wish / If only)",
+      "explication_complete": [
+        "En anglais formel et dans les dissertations de haut niveau au Baccalauréat, on peut supprimer la conjonction 'if' dans les conditionnels de types 1, 2 et 3 en pratiquant une inversion entre l'auxiliaire et le sujet. Cette tournure élégante revient régulièrement dans les exercices de Rephrasing avancés. Au First Conditional, on utilise SHOULD + Sujet + Base Verb : 'Should you need further details, please contact the secretariat' (= If you should need / If you need...).",
+        "Au Second Conditional, l'inversion se fait avec WERE + Sujet (+ to + Base Verb pour un verbe d'action) : 'Were I the Minister of Health, I would expand rural clinics' (= If I were...) ; 'Were the government to abolish tuition fees, university enrolment would soar' (= If the government abolished...). Au Third Conditional, l'inversion est encore plus courante et très facile à former avec HAD + Sujet + Past Participle : 'Had we known about the strike earlier, we would have taken another route' (= If we had known...). Notez qu'à la forme négative inversée, 'not' reste après le sujet et ne se contracte jamais : 'Had she not acted quickly, the fire would have spread' (jamais 'Hadn't she acted...').",
+        "Étroitement liées aux conditionnels irréels, les expressions I WISH et IF ONLY ('Je souhaiterais que... / Si seulement...') suivent exactement la même logique de recul temporel. Pour un souhait ou un regret portant sur le PRÉSENT (situation actuelle que l'on voudrait différente), on utilise le Past Simple (avec 'were' pour BE) : 'I wish I spoke English fluently' ; 'If only Dakar were less congested!'",
+        "Pour un regret portant sur le PASSÉ (quelque chose qui s'est produit ou ne s'est pas produit et qu'on regrette), on utilise le Past Perfect : 'I wish I had revised this chapter last week' ; 'If only we hadn't wasted so much time!' Enfin, pour exprimer une irritation face au comportement présent d'autrui ou d'un facteur extérieur que l'on voudrait voir changer, on utilise WOULD + Base Verb (jamais avec le même sujet 'I wish I would') : 'I wish drivers would respect pedestrian crossings!' Maîtriser ces tournures offre une aisance remarquable en Rephrasing comme en Essay Writing."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Les 3 inversions formelles sans 'If' et les 3 temps de 'I wish / If only'",
+          "contenu": "INVERSIONS SANS 'IF' :\n- Type 1 : Should + S + BV ('Should you fail, you can retake the test.')\n- Type 2 : Were + S + (to + BV) ('Were I rich, I would fund scholarships.')\n- Type 3 : Had + S + (not) + PP ('Had they arrived earlier, they would have met him.')\n\nI WISH / IF ONLY :\n- Regret présent : I wish + Past Simple / were ('I wish I knew the answer.')\n- Regret passé : I wish + Past Perfect ('I wish I had studied harder.')\n- Irritation / désir de changement : I wish + S2 + would + BV ('I wish it would stop raining.')",
+          "conclusion": "Dans une inversion négative au Type 3, ne contractez jamais 'had not' : écrivez toujours 'Had + Sujet + not + PP'."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Rephrasing BAC : Regret passé avec I wish / If only et inversion",
+          "contenu": "Énoncé : What a pity! Ousmane did not apply for the scholarship before the deadline.\n1) Avec 'I wish' : 'Ousmane wishes he had applied for the scholarship before the deadline.'\n2) Avec 'If only' : 'If only Ousmane had applied for the scholarship before the deadline!'\n3) Avec inversion Type 3 : 'Had Ousmane applied for the scholarship before the deadline, he might have won it.'",
+          "conclusion": "Dès que vous voyez 'What a pity', 'It is a shame' ou 'regret' dans un énoncé de Rephrasing, testez immédiatement 'I wish' / 'If only' + Past Simple (présent) ou Past Perfect (passé)."
+        }
+      ],
+      "formules": []
     }
   ],
   "exercices": [
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Identifying and Completing Standard Conditionals",
-      "enonce": "Complete the sentences with the correct form of the verbs in brackets, reflecting the appropriate standard conditional structure set in a Senegalese context. 1. If the fishermen of Hann Bay (use) ______ modern nets, they would catch more fish. 2. If the weather forecast is favorable, farmers in the Peanut Basin (start) ______ harvesting next week. 3. Water boils at 100 degrees Celsius if you (heat) ______ it.",
+      "titre": "Zero, First, Second and Third Conditionals in Context",
+      "enonce": "Put the verbs in brackets into the correct conditional form.\n1. If you leave ice under the Dakar sun, it (melt) ________ rapidly.\n2. If the cooperative (export) ________ organic mangoes this season, its profits (double) ________.\n3. If I (be) ________ the mayor of my city, I (create) ________ more green parks for children.\n4. If Aminata (check) ________ the timetable yesterday, she (not / miss) ________ the train to Thiès.\n5. If you (need) ________ extra practice before June, (download) ________ the past exam papers.\n6. If rural clinics (have) ________ more specialists, patients (not / travel) ________ so far for care.",
       "corrige_etapes": [
-        "Analyze sentence 1: The main clause uses 'would catch' (Conditional Present), signaling a Second Conditional. The if-clause requires the Past Simple.",
-        "Result 1: used.",
-        "Analyze sentence 2: The if-clause uses 'is' (Present Simple) and refers to a probable future event, signaling a First Conditional.",
-        "Result 2: will start.",
-        "Analyze sentence 3: This expresses a scientific law, requiring the Zero Conditional.",
-        "Result 3: heat."
+        "1. 'melts' : Zero Conditional (vérité scientifique physique) -> Present Simple.",
+        "2. 'exports' / 'will double' : First Conditional (hypothèse future réalisable) -> Present Simple + will + BV.",
+        "3. 'were' / 'would create' : Second Conditional (irréel du présent) -> 'were' formel + would + BV.",
+        "4. 'had checked' / 'would not have missed' : Third Conditional (irréel du passé, 'yesterday') -> Past Perfect + would not have + PP.",
+        "5. 'need' / 'download' : First Conditional avec impératif dans la principale -> Present Simple + Base Verb.",
+        "6. 'had' / 'would not travel' (ou 'would not have to travel') : Second Conditional (situation actuelle imaginaire) -> Past Simple + would not + BV."
       ],
-      "necessite_schema": false,
-      "description_schema": ""
+      "necessite_schema": false
     },
     {
       "numero": 2,
-      "type": "Approfondissement",
-      "titre": "Mastering Mixed Conditionals in Professional Scenarios",
-      "enonce": "Rewrite or complete the following sentences using mixed conditionals. 1. Moussa did not study computer science at university five years ago, so he is not working as a software engineer at a Dakar tech hub today. (If...). 2. Oumy is not fluent in English, so she did not secure the international scholarship last month.",
+      "type": "Application",
+      "titre": "Using Unless, Provided that, In case and Even if",
+      "enonce": "Complete each sentence with the most logical connector: unless, provided that, in case, or even if.\n1. Take a spare pen to the exam hall ________ your first one runs out of ink.\n2. ________ the farmers receive early rainfall, the millet crop will suffer severely.\n3. You can borrow this reference book ________ you return it before Friday afternoon.\n4. ________ the weather is extremely hot, the marathon runners will complete the race.\n5. We will never solve urban flooding ________ citizens stop throwing plastic into the drains.\n6. Write down the emergency number ________ you get lost in the new district.",
       "corrige_etapes": [
-        "Analyze sentence 1: The condition is in the past ('did not study' -> Third Conditional premise), and the result is in the present ('is not working' -> Second Conditional result).",
-        "Apply Formula Type A: If Moussa had studied computer science at university five years ago, he would be working as a software engineer at a Dakar tech hub today.",
-        "Analyze sentence 2: The condition is a present state ('is not fluent' -> Second Conditional premise), and the result is in the past ('did not secure' -> Third Conditional result).",
-        "Apply Formula Type B: If Oumy were fluent in English, she would have secured the international scholarship last month."
+        "1. 'in case' : précaution prise à l'avance au cas où le stylo n'aurait plus d'encre.",
+        "2. 'Unless' : condition négative ('À moins que les agriculteurs ne reçoivent...').",
+        "3. 'provided that' : condition stricte ('à condition que tu le rendes avant vendredi').",
+        "4. 'Even if' : concession ('Même s'il fait extrêmement chaud').",
+        "5. 'unless' : 'à moins que les citoyens n'arrêtent de jeter du plastique'.",
+        "6. 'in case' : précaution préventive ('au cas où tu te perdrais')."
       ],
-      "necessite_schema": false,
-      "description_schema": ""
+      "necessite_schema": false
     },
     {
       "numero": 3,
-      "type": "Sujet_Examen",
-      "titre": "Stylistic Transformation via Formal Inversion",
-      "enonce": "Rewrite the following formal and literary conditional sentences using subject-auxiliary inversion, removing the word 'if'. 1. If the government should implement stricter environmental policies, carbon emissions in industrial zones would decrease. 2. If I were in charge of urban planning in Thiès, I would expand green spaces. 3. If the customs officers had inspected the cargo thoroughly, they would have discovered the contraband.",
+      "type": "Approfondissement",
+      "titre": "Mixed Conditionals and Real-to-Unreal Rephrasing",
+      "enonce": "Rewrite each situation as a Second, Third, or Mixed Conditional sentence.\n1. Modou did not learn how to drive last year, so he cannot take the delivery job today.\n-> If Modou _______________________________________________.\n2. I do not speak fluent Wolof, so I could not follow the elder's speech yesterday.\n-> If I ____________________________________________________.\n3. Fatoumata worked tirelessly all semester; that is why she passed with distinction.\n-> If Fatoumata ____________________________________________.\n4. Our neighbourhood lacks a public library, so pupils have nowhere quiet to revise.\n-> If our neighbourhood _____________________________________.\n5. Because the factory failed to filter its waste, the lagoon is polluted now.\n-> If the factory ___________________________________________.\n6. If the authorities do not repair the coastal dike soon, the village will be threatened.\n-> Unless __________________________________________________.",
       "corrige_etapes": [
-        "Sentence 1 transformation: Drop 'if' and invert 'the government' and 'should'. Result: Should the government implement stricter environmental policies, carbon emissions in industrial zones would decrease.",
-        "Sentence 2 transformation: Drop 'if' and invert 'I' and 'were'. Result: Were I in charge of urban planning in Thiès, I would expand green spaces.",
-        "Sentence 3 transformation: Drop 'if' and invert 'the customs officers' and 'had'. Result: Had the customs officers inspected the cargo thoroughly, they would have discovered the contraband."
+        "1. Mixed (Type 3 + Type 2) : 'If Modou had learned how to drive last year, he could take (ou: would be able to take) the delivery job today.'",
+        "2. Mixed (Type 2 + Type 3) : 'If I spoke fluent Wolof, I could have followed (ou: would have been able to follow) the elder's speech yesterday.'",
+        "3. Third Conditional : 'If Fatoumata had not worked tirelessly all semester, she would not have passed with distinction.'",
+        "4. Second Conditional : 'If our neighbourhood had a public library, pupils would have somewhere quiet to revise.'",
+        "5. Mixed (Type 3 + Type 2) : 'If the factory had filtered its waste, the lagoon would not be polluted now.'",
+        "6. Unless : 'Unless the authorities repair the coastal dike soon, the village will be threatened.'"
       ],
-      "necessite_schema": false,
-      "description_schema": ""
+      "necessite_schema": false
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Formal Inversion Without 'If' & Expressing Wishes (I wish / If only)",
+      "enonce": "A. Rewrite each sentence using formal inversion (without 'if').\n1. If the delegation had arrived ten minutes earlier, they would have met the President.\n-> Had ____________________________________________________.\n2. If I were in charge of urban transport, I would expand electric bus lines.\n-> Were ___________________________________________________.\n3. If any candidate should require extra paper, they must raise their hand.\n-> Should _________________________________________________.\n\nB. Express each wish or regret starting with 'I wish' or 'If only'.\n4. It is a pity that I didn't attend the career workshop in Diamniadio.\n-> I wish __________________________________________________.\n5. I regret not having enough time to read more African literature right now.\n-> If only _________________________________________________.\n6. It really annoys me that some drivers keep honking near the hospital.\n-> I wish __________________________________________________.",
+      "corrige_etapes": [
+        "1. 'Had the delegation arrived ten minutes earlier, they would have met the President.' (inversion Type 3).",
+        "2. 'Were I in charge of urban transport, I would expand electric bus lines.' (inversion Type 2).",
+        "3. 'Should any candidate require extra paper, they must raise their hand.' (inversion Type 1).",
+        "4. 'I wish I had attended the career workshop in Diamniadio.' (regret passé -> Past Perfect).",
+        "5. 'If only I had enough time to read more African literature right now!' (regret présent -> Past Simple).",
+        "6. 'I wish some drivers would stop honking near the hospital.' (irritation face au comportement d'autrui -> would + BV)."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "BAC Sénégal — Linguistic Competence Complete Task (Conditionals & Wishes)",
+      "enonce": "PART A — Contextual Gap-Filling (6 pts)\nPut the verbs in brackets into the correct tense/form.\nDuring an interview about renewable energy in Senegal, an engineer stated: 'If rural communities (1. have) ________ reliable solar mini-grids, local artisans (2. be able) ________ to work after dark and double their income. Unfortunately, years ago, many planners ignored clean energy. If governments (3. invest) ________ in solar technology twenty years ago, the country (4. not / depend) ________ so heavily on imported fuel today. We often wish earlier leaders (5. act) ________ faster. Still, unless we (6. train) ________ thousands of young technicians now, the green transition will slow down.'\n\nPART B — Rephrasing (4 pts)\n7. If the students had not collaborated so effectively, they would not have won the science contest.\n-> Had ____________________________________________________.\n8. What a shame! Our region doesn't have enough cold-storage facilities for fishermen.\n-> Local fishermen wish _____________________________________.\n\nPART C — Error Correction (2 pts)\nCorrect the conditional mistake in each sentence.\n9. If I would have known about the scholarship, I would have applied immediately.\n10. Unless he doesn't apologize, the committee will not reconsider his request.",
+      "corrige_etapes": [
+        "PART A — 1. 'had' (Second Conditional : hypothèse présente) ou 'have' (First Conditional si envisagé comme réel futur). Ici, la cohérence avec 'Unfortunately... today' et le potentiel général permet 'have / will be able' OU 'had / would be able' : privilégions le First Conditional prospectif ('have' / 'will be able') ou Second Conditional ('had' / 'would be able') — l'important est la stricte cohérence entre (1) et (2).",
+        "2. 'will be able' (avec 'have') ou 'would be able' (avec 'had').",
+        "3. 'had invested' : Mixed Conditional (cause passée 'twenty years ago' -> Past Perfect).",
+        "4. 'would not depend' (ou 'would not be depending') : conséquence présente ('today') d'une cause passée -> would not + BV.",
+        "5. 'had acted' : regret portant sur le passé ('earlier leaders') après 'wish' -> Past Perfect.",
+        "6. 'train' : 'unless' dans un First Conditional ('will slow down') exige le Present Simple affirmatif.",
+        "PART B — 7. 'Had the students not collaborated so effectively, they would not have won the science contest.' (pas de contraction 'Hadn't' !).",
+        "8. 'Local fishermen wish their region had enough cold-storage facilities.' (souhait présent -> Past Simple).",
+        "PART C — 9. 'If I had known about the scholarship, I would have applied immediately.' (jamais 'would have' dans la proposition en 'if').",
+        "10. 'Unless he apologizes, the committee will not reconsider his request.' (pas de double négation après 'unless', ne pas oublier le -s)."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "BAC Sénégal — Mini Reading Comprehension & Guided Essay Writing",
+      "enonce": "TEXT:\nBrain drain remains a major debate across West Africa. Every year, talented doctors, engineers, and researchers leave Senegal in search of better laboratories and higher salaries abroad. Many experts argue that if local universities received stronger research funding, fewer graduates would feel forced to emigrate. 'I wish I had found a well-equipped biotechnology lab in Dakar after my PhD,' confided Dr. Ndiaye, a Senegalese researcher working in Canada. 'Had there been stronger incentives ten years ago, I would be teaching at Cheikh Anta Diop University today.' However, analysts also note that unless African countries create merit-based recruitment systems, diaspora professionals will hesitate to return. Conversely, if governments build solid partnerships with the diaspora, brain drain could gradually turn into 'brain gain'.\n\nI. READING COMPREHENSION (4 pts)\n1. Why did Dr. Ndiaye leave Senegal, and what regret does he express?\n2. Identify in the text one Mixed Conditional with formal inversion and explain the two time references it connects.\n\nII. GUIDED ESSAY WRITING (150–180 words)\nTopic: What would happen if more young African graduates stayed to work on the continent, and what conditions must be met to turn 'brain drain' into 'brain gain'?\nUse at least: one First Conditional (or 'unless'), one Second Conditional, one Third or Mixed Conditional, and one 'I wish / If only' sentence.",
+      "corrige_etapes": [
+        "I.1. He left because he could not find a well-equipped biotechnology laboratory in Dakar after his PhD. He regrets not having had stronger local incentives ten years ago so that he could be teaching at Cheikh Anta Diop University today.",
+        "I.2. 'Had there been stronger incentives ten years ago, I would be teaching at Cheikh Anta Diop University today.' It connects an unreal past condition ('Had there been... ten years ago', Type 3 inversion) with an unreal present result ('would be teaching... today', Type 2).",
+        "II. MODEL ESSAY (169 words):\nThe departure of skilled professionals deprives African nations of vital expertise in medicine, engineering, and education. Many citizens often think: if only our hospitals and research centres had received adequate investment decades ago, thousands of brilliant specialists would be serving local communities today.\nIf more young Senegalese graduates chose to build their careers at home, the impact would be transformative. Were local startups and universities to retain their top talents, the country could accelerate innovation in agriculture, renewable energy, and digital health, reducing dependence on foreign consultants.\nHowever, patriotism alone is not enough. Unless governments guarantee transparent, merit-based recruitment and decent working conditions, ambitious graduates will continue to seek opportunities overseas. Provided that authorities modernize research facilities and encourage diaspora experts to mentor students remotely or return part-time, Senegal will gradually transform brain drain into genuine brain gain.\nIn short, if young talent is valued and empowered locally, Africa's future will be shaped from within."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "Which conditional type is used to express general truths and scientific facts?",
+      "question": "Which sentence is a correct Zero Conditional?",
       "options": [
-        "Zero Conditional",
-        "First Conditional",
-        "Second Conditional",
-        "Third Conditional"
+        "If you mix red and yellow, you will get orange.",
+        "If you mix red and yellow, you get orange.",
+        "If you mixed red and yellow, you get orange.",
+        "If you will mix red and yellow, you get orange."
+      ],
+      "correctIndex": 1,
+      "explanation": "Le Zero Conditional (vérité générale/loi) associe Present Simple + Present Simple."
+    },
+    {
+      "question": "Complete the First Conditional: 'If the bus ________ on time, we will reach Kaolack before noon.'",
+      "options": [
+        "will leave",
+        "leaves",
+        "left",
+        "would leave"
+      ],
+      "correctIndex": 1,
+      "explanation": "First Conditional : If + Present Simple ('leaves'), will + BV."
+    },
+    {
+      "question": "Choose the correct formal Second Conditional:",
+      "options": [
+        "If I am you, I would revise every evening.",
+        "If I were you, I would revise every evening.",
+        "If I would be you, I revised every evening.",
+        "If I had been you, I would revise every evening."
+      ],
+      "correctIndex": 1,
+      "explanation": "La tournure formelle de conseil au Second Conditional est 'If I were you, I would + BV'."
+    },
+    {
+      "question": "Complete the Third Conditional: 'If she had read the question carefully, she ________ that mistake.'",
+      "options": [
+        "would not make",
+        "will not have made",
+        "would not have made",
+        "did not make"
+      ],
+      "correctIndex": 2,
+      "explanation": "Third Conditional : If + Past Perfect, would (not) have + Past Participle."
+    },
+    {
+      "question": "Identify the Mixed Conditional (unreal past condition -> unreal present result):",
+      "options": [
+        "If I had slept earlier last night, I would not be so tired now.",
+        "If I slept earlier last night, I would not have been tired.",
+        "If I sleep earlier tonight, I will not be tired tomorrow.",
+        "If I had slept earlier last night, I would not have been tired this morning."
       ],
       "correctIndex": 0,
-      "explanation": "The Zero Conditional combines Present Simple in both clauses to state absolute truths or general rules."
+      "explanation": "Condition passée irréelle ('had slept last night') + conséquence présente ('would not be so tired now')."
     },
     {
-      "question": "Identify the correct structure for a Second Conditional sentence.",
+      "question": "Choose the correct sentence using 'unless':",
       "options": [
-        "If + Present Simple, Future Simple",
-        "If + Past Simple, Conditional Present (would + base verb)",
-        "If + Past Perfect, Conditional Perfect",
-        "If + Present, Present"
+        "Unless it does not rain, the crops will dry out.",
+        "Unless it rains, the crops will dry out.",
+        "Unless it will rain, the crops will dry out.",
+        "Unless it raining, the crops will dry out."
       ],
       "correctIndex": 1,
-      "explanation": "The Second Conditional uses the Past Simple in the conditional clause and 'would' plus the base verb in the main clause for hypothetical present scenarios."
+      "explanation": "'Unless' (= if ... not) exige un verbe affirmatif au Present Simple ('Unless it rains')."
     },
     {
-      "question": "What does a mixed conditional combining a past condition and a present result look like?",
+      "question": "Choose the correct formal inversion of 'If we had known the truth, we would have acted differently':",
       "options": [
-        "If + Present Simple, Present Simple",
-        "If + Past Simple, would have + past participle",
-        "If + Past Perfect, would + base verb",
-        "If + Future Simple, Past Simple"
-      ],
-      "correctIndex": 2,
-      "explanation": "Type A mixed conditionals employ Past Perfect in the if-clause to denote a past action, and 'would' + base verb in the main clause for a present consequence."
-    },
-    {
-      "question": "Which conjunction can replace 'if not' in conditional clauses?",
-      "options": [
-        "Provided that",
-        "As long as",
-        "Unless",
-        "Moreover"
-      ],
-      "correctIndex": 2,
-      "explanation": "'Unless' inherently carries a negative conditional meaning equivalent to 'if not'."
-    },
-    {
-      "question": "Transform the sentence 'If I had known the truth' into its formal inverted form.",
-      "options": [
-        "Should I know the truth",
-        "Were I known the truth",
-        "Had I known the truth",
-        "Did I had known the truth"
-      ],
-      "correctIndex": 2,
-      "explanation": "Inverting a third conditional clause requires placing 'Had' at the beginning followed by the subject and the past participle."
-    },
-    {
-      "question": "Which sentence correctly illustrates a First Conditional structure?",
-      "options": [
-        "If it rains, the ground gets wet.",
-        "If you study hard, you will pass your Baccalaureate.",
-        "If I won the lottery, I would buy a house in Ngor.",
-        "If she had seen you, she would have greeted you."
+        "Did we know the truth, we would have acted differently.",
+        "Had we known the truth, we would have acted differently.",
+        "Were we known the truth, we would have acted differently.",
+        "Would we have known the truth, we had acted differently."
       ],
       "correctIndex": 1,
-      "explanation": "Option 1 uses Present Simple ('study') and Future Simple ('will pass'), which defines the First Conditional for probable future outcomes."
+      "explanation": "L'inversion formelle du Third Conditional supprime 'if' et place 'Had' avant le sujet : 'Had we known...'."
+    },
+    {
+      "question": "Select the correct negative inversion without 'if':",
+      "options": [
+        "Hadn't he helped us, we would have failed.",
+        "Had he not helped us, we would have failed.",
+        "If had he not helped us, we would have failed.",
+        "Not had he helped us, we would have failed."
+      ],
+      "correctIndex": 1,
+      "explanation": "Dans une inversion conditionnelle négative, on ne contracte jamais 'Hadn't' : on écrit 'Had + sujet + not + PP'."
+    },
+    {
+      "question": "Complete the wish about a present situation: 'I wish I ________ a quieter room to study in.'",
+      "options": [
+        "have",
+        "had",
+        "will have",
+        "would have had"
+      ],
+      "correctIndex": 1,
+      "explanation": "Un souhait portant sur le présent après 'I wish' exige le Past Simple ('had')."
+    },
+    {
+      "question": "Complete the regret about a past mistake: 'If only I ________ my phone before leaving home!'",
+      "options": [
+        "charged",
+        "had charged",
+        "would charge",
+        "have charged"
+      ],
+      "correctIndex": 1,
+      "explanation": "Un regret portant sur le passé après 'If only' exige le Past Perfect ('had charged')."
+    },
+    {
+      "question": "Choose the right connector for a precaution: 'Save your document regularly ________ the power goes out.'",
+      "options": [
+        "unless",
+        "in case",
+        "even if",
+        "but for"
+      ],
+      "correctIndex": 1,
+      "explanation": "'in case' exprime une mesure de précaution prise par anticipation ('au cas où le courant couperait')."
+    },
+    {
+      "question": "Which phrase correctly uses 'But for' to replace a Third Conditional?",
+      "options": [
+        "But for the lifeguard's courage, the child would have drowned.",
+        "But for the lifeguard's courage, the child will drown.",
+        "But for the lifeguard's courage, the child drowned.",
+        "But for the lifeguard's courage, the child has drowned."
+      ],
+      "correctIndex": 0,
+      "explanation": "'But for + nom' équivaut à 'If it hadn't been for + nom' et se combine ici avec 'would have + PP'."
     }
   ],
   "fiche_memo": [
-    "Zero Conditional: If + Present Simple, Present Simple (Scientific facts / General truths).",
-    "First Conditional: If + Present Simple, Will + base verb (Probable future events).",
-    "Second Conditional: If + Past Simple, Would + base verb (Hypothetical present / Unreal future).",
-    "Third Conditional: If + Past Perfect, Would have + past participle (Unreal past / Regrets).",
-    "Mixed Conditional Type A: If + Past Perfect -> Present Result (Would + base verb).",
-    "Mixed Conditional Type B: If + Past Simple -> Past Result (Would have + past participle).",
-    "Formal Inversion replaces 'if' by fronting auxiliaries: Should, Were, Had."
+    "Règle d'or : jamais de WILL ni de WOULD dans la proposition introduite par 'if'.",
+    "Zero Conditional (vérité générale) : If + Present Simple, Present Simple.",
+    "First Conditional (futur plausible) : If + Present Simple, WILL / modal / Impératif + BV.",
+    "Second Conditional (irréel du présent) : If + Past Simple (WERE pour BE), WOULD / COULD / MIGHT + BV.",
+    "Third Conditional (irréel du passé / regret) : If + Past Perfect (had + PP), WOULD / COULD / MIGHT + HAVE + PP.",
+    "Mixed Conditional le plus courant : If + Past Perfect (cause passée), WOULD + BV (effet présent avec 'now/today').",
+    "UNLESS = If ... not -> toujours suivi d'un verbe AFFIRMATIF ('Unless he works', jamais 'Unless he doesn't work').",
+    "Inversions sans 'if' : Should + S + BV (Type 1) | Were + S + (to BV) (Type 2) | Had + S + (not) + PP (Type 3). I wish + Past Simple (présent) / Past Perfect (passé)."
   ],
   "lexique": [
     {
-      "terme": "Conditional Clause",
-      "definition": "The subordinate clause introduced by 'if' or an equivalent conjunction that specifies the condition."
+      "terme": "Zero Conditional",
+      "definition": "Structure 'If + Present Simple, Present Simple' exprimant une vérité générale, une loi scientifique ou un fait automatique."
     },
     {
-      "terme": "Main Clause",
-      "definition": "The independent clause that expresses the consequence or result of the conditional premise."
+      "terme": "First Conditional",
+      "definition": "Structure 'If + Present Simple, will/modal + BV' exprimant une condition réalisable et sa conséquence probable dans le futur."
     },
     {
-      "terme": "Hypothetical",
-      "definition": "Based on a suggested idea or imagined scenario rather than actual, proven facts."
+      "terme": "Second Conditional",
+      "definition": "Structure 'If + Past Simple (were), would/could/might + BV' exprimant une hypothèse imaginaire ou contraire à la réalité présente."
     },
     {
-      "terme": "Inversion",
-      "definition": "A stylistic grammatical structure where the auxiliary verb precedes the subject for emphasis or formal tone."
-    },
-    {
-      "terme": "Unless",
-      "definition": "A conjunction meaning 'except on condition that' or 'if not'."
+      "terme": "Third Conditional",
+      "definition": "Structure 'If + Past Perfect, would/could/might + have + PP' exprimant un regret ou une hypothèse irréelle portant sur le passé."
     },
     {
       "terme": "Mixed Conditional",
-      "definition": "A sentence combining elements from different conditional types to bridge different temporal timeframes."
+      "definition": "Phrase conditionnelle croisant deux repères temporels différents, le plus souvent une cause passée irréelle (Past Perfect) et un effet présent (would + BV)."
+    },
+    {
+      "terme": "Unless",
+      "definition": "Conjonction conditionnelle signifiant 'if ... not' (à moins que ... ne), toujours suivie d'un verbe affirmatif."
+    },
+    {
+      "terme": "Conditional Inversion",
+      "definition": "Tournure formelle supprimant 'if' en inversant l'auxiliaire et le sujet : 'Should you...', 'Were I...', 'Had they...'."
+    },
+    {
+      "terme": "In Case vs If",
+      "definition": "'In case' exprime une précaution préventive prise à l'avance, tandis que 'if' exprime la condition qui déclenche une action."
+    },
+    {
+      "terme": "But For",
+      "definition": "Locution prépositionnelle formelle suivie d'un groupe nominal signifiant 'sans / n'eût été' ('But for your help, I would have failed')."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Piège BAC",
+      "front": "Pourquoi 'If he would have studied, he would have passed' est-elle incorrecte ?",
+      "back": "On ne met jamais 'would have' dans la proposition en 'if'. Au Third Conditional, on utilise le Past Perfect : 'If he had studied, he would have passed.'"
+    },
+    {
+      "tag": "Unless",
+      "front": "Transforme avec 'Unless' : 'If she does not hurry, she will miss the coach.'",
+      "back": "'Unless she hurries, she will miss the coach.' (Suppression de 'does not' et ajout du -s/-ies à la 3e personne)."
+    },
+    {
+      "tag": "Mixed Conditional",
+      "front": "Relie ces deux faits en un Mixed Conditional : 'I didn't save money last year, so I can't buy a laptop today.'",
+      "back": "'If I had saved money last year, I could buy (ou: would be able to buy) a laptop today.'"
+    },
+    {
+      "tag": "Inversion Formelle",
+      "front": "Réécris sans 'if' : 'If we had not received the warning, we would have been trapped.'",
+      "back": "'Had we not received the warning, we would have been trapped.' (Attention : jamais de contraction 'Hadn't we...')."
+    },
+    {
+      "tag": "I wish / If only",
+      "front": "Quelle différence entre 'I wish I knew' et 'I wish I had known' ?",
+      "back": "'I wish I knew' = regret présent (je ne sais pas maintenant).\n'I wish I had known' = regret passé (je n'ai pas su à ce moment-là)."
+    },
+    {
+      "tag": "In Case",
+      "front": "Quelle différence de sens entre 'Call me if you arrive late' et 'Take my number in case you arrive late' ?",
+      "back": "'if' = tu appelles seulement à condition d'arriver en retard.\n'in case' = tu prends le numéro maintenant par précaution."
     }
   ],
   "metadata_future": {
     "wolof_pret": false
-  },
-  "partie": "Programme officiel",
-  "resume_court": "A comprehensive pedagogical exploration of English conditional structures, covering standard tiers from zero to third, advanced mixed conditionals, alternative conjunctions, and formal subject-auxiliary inversion."
+  }
 }

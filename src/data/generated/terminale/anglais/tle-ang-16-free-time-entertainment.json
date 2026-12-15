@@ -6,246 +6,433 @@
   "numero_chapitre": 16,
   "titre_chapitre": "Theme: Free Time and Entertainment",
   "duree_heures": 4,
+  "partie": "Part II — Themes, Reading & Essay Writing",
+  "resume_court": "Explorer le vocabulaire des loisirs, des arts, du sport, de la culture traditionnelle et des divertissements numériques au Sénégal et dans le monde, tout en perfectionnant l’analyse de textes littéraires/journalistiques et la rédaction d’essais nuancés pour le BAC Série L.",
   "objectifs_pedagogiques": [
-    "Discuss the benefits and risks of modern leisure",
-    "Contrast active cultural and sporting hobbies with passive screen consumption",
-    "Express preferences and habits in rich idiomatic English",
-    "Analyze the socioeconomic impact of the entertainment industry in Senegal"
+    "Maîtriser le lexique riche des loisirs, du sport, de la musique, du cinéma, de la lecture et des médias numériques (streaming, social media, gaming).",
+    "Comparer les loisirs traditionnels sénégalais (lutte sénégalaise, contes, théâtre, musique mbalax) et les formes modernes de divertissement.",
+    "Développer des arguments nuancés sur les bienfaits et les dérives des écrans, des réseaux sociaux et de la commercialisation du sport.",
+    "Réussir les exercices de Reading Comprehension (ton de l’auteur, inférence, vocabulaire) spécifiques à la Série L.",
+    "Rédiger un Essay Writing littéraire et argumenté (200–250 mots) sur la place des loisirs, de la culture ou du sport dans la société."
   ],
   "prerequis": [
-    "Mastery of present and past tenses to describe habits",
-    "Use of connectors of contrast and concession (whereas, while, although)",
-    "Basic vocabulary related to technology and media"
+    "Savoir exprimer ses goûts, préférences et habitudes (be fond of, be keen on, prefer A to B, would rather, used to).",
+    "Maîtriser les structures de comparaison (more... than, as... as, whereas, while, unlike) pour opposer passé et présent.",
+    "Connaître les bases de la structure d’un essai argumentatif et de l’analyse d’un texte de presse."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Que signifie l’expression \"couch potato\" en anglais ?",
+      "options": [
+        "Un sportif professionnel de haut niveau",
+        "Une personne très sédentaire qui passe son temps devant les écrans",
+        "Un critique de cinéma célèbre",
+        "Un plat traditionnel servi lors des fêtes"
+      ],
+      "correctIndex": 1,
+      "explanation": "\"Couch potato\" (littéralement \"patate de canapé\") désigne une personne inactive qui passe des heures assise à regarder la télévision ou des écrans."
+    },
+    {
+      "question": "Complétez correctement : \"Young people today prefer streaming series _____ reading printed novels.\"",
+      "options": [
+        "than",
+        "over than",
+        "to",
+        "against"
+      ],
+      "correctIndex": 2,
+      "explanation": "Le verbe \"prefer\" se construit toujours avec la préposition \"to\" : prefer A to B (prefer streaming to reading), jamais *prefer A than B."
+    },
+    {
+      "question": "Quel verbe utilise-t-on correctement avec les sports individuels sans ballon comme le karaté, le yoga ou l’athlétisme ?",
+      "options": [
+        "play",
+        "do",
+        "make",
+        "go"
+      ],
+      "correctIndex": 1,
+      "explanation": "En anglais : PLAY + sports d’équipe/de balle (play football, play basketball) ; DO + arts martiaux/exercices (do athletics, do karate, do wrestling) ; GO + activités en -ing (go swimming, go jogging)."
+    }
   ],
   "sections": [
     {
-      "titre": "1. From Traditional Leisure to Digital Entertainment",
-      "explication_complete": [
-        "Free time and entertainment have undergone a profound mutation over the last few decades, shifting from communal, outdoor traditional practices to hyper-connected, individualized digital consumption. In Senegal, as in the rest of the world, youth culture has transitioned from neighborhood wrestling matches (Laamb), storytelling under the baobab tree, and acoustic jam sessions to smartphone gaming, video-on-demand streaming, and social media scrolling.",
-        "This technological shift redefines the very definition of leisure. While traditional leisure fostered physical robustness, direct interpersonal communication, and deep community bonding, digital entertainment often isolates the individual behind a screen. However, digital platforms also offer unprecedented access to global knowledge, international cinema, and e-learning opportunities that bridge geographical divides.",
-        "Sociologically, this creates a generational gap. Older generations often view excessive screen time as idleness and a threat to cultural heritage, while the younger generation perceives digital platforms as spaces of liberation, self-expression, and global connectivity. Understanding this tension is essential for evaluating the psychological and social implications of modern entertainment."
-      ],
+      "titre": "1. Lexique des loisirs, du sport et de la culture (tradition et modernité)",
+      "explication_complete": "Le thème \"Free Time and Entertainment\" (spécifique à la Série L au Sénégal) recouvre l’ensemble des activités choisies en dehors du travail et des obligations scolaires : le temps libre (leisure time / spare time), les passe-temps (hobbies / pastimes), le sport, les spectacles vivants (live performances) et les loisirs numériques. Une maîtrise rigoureuse des collocations verbales est indispensable : on emploie \"play\" pour les sports de balle et les jeux de société (play football, play basketball, play scrabble, play the kora/guitar), \"go\" pour les activités exprimées en -ing (go swimming, go jogging, go sightseeing, go shopping) et \"do\" pour les sports de combat, l’athlétisme et l’exercice physique (do athletics, do gymnastics, do martial arts).\n\nAu Sénégal, la culture des loisirs se caractérise par une coexistence vivante entre patrimoine traditionnel et créativité contemporaine. La lutte sénégalaise (Senegalese traditional wrestling — \"laamb\"), à la fois sport de combat et spectacle culturel accompagné de tambours (drums / sabar) et de chants de griots (griots / storytellers), rassemble des foules immenses dans les arènes et devant les écrans. Les veillées de contes (storytelling), les danses communautaires, la musique mbalax, le hip-hop galsen, le théâtre populaire et les festivals internationaux comme le Saint-Louis Jazz Festival ou la Biennale de Dakar (Dak’Art) illustrent la vitalité artistique du pays.\n\nLe lexique des arts et du spectacle permet d’analyser finement cette richesse : un public (audience — pour un concert/théâtre/cinéma ; spectators — pour un match sportif), une pièce de théâtre (a play), une scène (a stage), une exposition (an exhibition), un chef-d’œuvre (a masterpiece), un roman captivant (a gripping / thought-provoking novel), un film à grand succès (a blockbuster), une critique (a review). Savoir qualifier une activité avec des adjectifs nuancés — relaxing, rewarding, fulfilling, entertaining, enriching, exhilarating (à l’opposé de dull, monotonous, time-consuming, addictive) — élève immédiatement la qualité stylistique d’une copie littéraire.\n\nEnfin, le tourisme de loisirs (leisure tourism) et l’écotourisme (ecotourism) occupent une place croissante : visiter l’île de Gorée, le Parc national des oiseaux du Djoudj, le Siné-Saloum ou les plages de Casamance permet à la fois de se détendre (unwind / recharge one’s batteries) et de valoriser le patrimoine naturel et historique national.",
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "Grammar Focus: Expressing Habits in the Past and Present",
-          "contenu": "Use 'used to + base verb' for past habits that no longer exist (e.g., 'We used to play football in the street'). Use 'be used to + gerund (-ing)' or 'get used to + gerund' for familiarity with a state or action (e.g., 'Senegalese youth are getting used to streaming movies online').",
-          "conclusion": "Do not confuse 'used to do' with 'be used to doing'."
-        },
-        {
-          "type": "ATTENTION",
-          "titre": "Common Pitfall in Essay Writing",
-          "contenu": "Students often use 'free time' and 'spare time' interchangeably without varying their vocabulary. Enrich your writing with synonyms such as 'leisure hours', 'recreational activities', 'pastimes', and 'down-time'.",
-          "conclusion": "Lexical variety is a key grading criterion in the BAC English examination."
-        }
-      ],
-      "formules": [
-        "Present Habit: Subject + present simple + frequency adverb",
-        "Past Habit: Subject + used to + infinitive",
-        "Contrast: Whereas / While + clause, clause"
-      ]
-    },
-    {
-      "titre": "2. Active Hobbies Versus Passive Screen Consumption",
-      "explication_complete": [
-        "A critical debate surrounding modern entertainment is the dichotomy between active engagement and passive consumption. Active hobbies encompass physical sports, playing musical instruments, painting, community volunteering, and theatrical arts. These activities stimulate cognitive development, enhance physical health, and foster teamwork.",
-        "Conversely, passive screen consumption involves binge-watching television series, mindlessly scrolling through TikTok feeds, or playing video games for excessive hours without physical exertion. Medical studies consistently link excessive passive screen time to sedentary lifestyles, obesity, eye strain, attention deficit disorders, and sleep deprivation.",
-        "Nevertheless, dismissing all screen-based activities as harmful would be reductive. Many digital platforms host educational content, creative design software, and interactive problem-solving games that stimulate intellectual curiosity. The key challenge lies in achieving a healthy balance between digital immersion and real-world physical engagement."
-      ],
-      "encadres": [
-        {
-          "type": "METHODE",
-          "titre": "Structuring a Discussion Essay on Leisure",
-          "contenu": "When asked whether technology ruins leisure time, adopt a nuanced approach (thesis, antithesis, synthesis). Paragraph 1: Acknowledge the benefits of digital connectivity. Paragraph 2: Highlight the risks of alienation and sedentary behavior. Paragraph 3: Propose a balanced perspective.",
-          "conclusion": "A balanced conclusion always scores higher than a dogmatic one."
+          "titre": "PLAY, DO ou GO ? + AUDIENCE vs SPECTATORS",
+          "contenu": "- PLAY : sports collectifs / de balle / instruments (play football, play chess, play the djembe).\n- DO : gymnastique, athlétisme, arts martiaux (do athletics, do yoga, do judo).\n- GO : activités en -ing (go swimming, go hiking, go cycling).\n- AUDIENCE : public d’un concert, théâtre, film, émission TV.\n- SPECTATORS : public d’un événement sportif dans un stade ou une arène.",
+          "conclusion": "Ne confondez jamais \"audience\" et \"spectators\", ni \"play\" et \"do\" dans vos essais."
         },
         {
           "type": "EXEMPLE_RESOLU",
-          "titre": "Idiomatic Expressions for Preferences",
-          "contenu": "Instead of writing 'I like sports', use idiomatic variations: 'I am dead keen on football', 'Outdoor sports are right up my street', or 'I am not really a big fan of video games; I prefer physical exertion.'",
-          "conclusion": "Idioms demonstrate linguistic maturity."
+          "titre": "Exprimer préférences et habitudes passées avec précision",
+          "contenu": "- \"In the past, children used to gather in the courtyard to listen to folktales.\" (habitude passée révolue)\n- \"Today, many teenagers would rather scroll through social media than read a book.\" (would rather + BV + than + BV)\n- \"She prefers visiting art galleries to watching reality TV.\" (prefer + V-ing + to + V-ing).",
+          "conclusion": "Ces trois structures grammaticales sont idéales pour comparer les loisirs d’hier et d’aujourd’hui."
         }
       ],
-      "formules": [
-        "Preference: To be keen on / to be fond of / to be into + gerund",
-        "Dislike: To be averse to / not to care much for + noun"
-      ]
+      "formules": []
     },
     {
-      "titre": "3. The Socio-Economic Impact of the Entertainment Industry in West Africa",
-      "explication_complete": [
-        "Entertainment is no longer viewed merely as a pastime; it is a booming economic sector known as the 'creative economy'. In Senegal, the music industry (Mbalax and urban hip-hop), the booming local film industry (Série télévisées like 'Maîtresse d'un homme marié'), and the fashion sector generate thousands of jobs for young professionals.",
-        "Major festivals such as the Dakar Biennale (Dak'Art) or local concerts contribute significantly to tourism and urban development. However, piracy, lack of intellectual property enforcement, and limited institutional funding remain major obstacles preventing artists from fully reaping the financial rewards of their labor.",
-        "Thus, investing in leisure infrastructure—such as modern community centers, theaters, and sports complexes—is a political and economic imperative for African governments aiming to harness the demographic dividend of their youth."
+      "titre": "2. Révolution numérique, réseaux sociaux et déclin de la lecture : débats clés",
+      "explication_complete": "L’un des sujets phares du BAC Série L concerne la transformation radicale des loisirs sous l’effet des smartphones, des plateformes de streaming (Netflix, YouTube, TikTok) et des jeux vidéo (video gaming). D’un côté, le divertissement numérique (digital entertainment) démocratise l’accès à la culture : un lycéen à Tambacounda ou à Ziguinchor peut aujourd’hui écouter des podcasts éducatifs, découvrir des films africains et internationaux, apprendre un instrument de musique en ligne ou partager sa propre créativité (content creation) avec le monde entier.\n\nD’un autre côté, de nombreux éducateurs et parents s’inquiètent des dérives liées à l’usage excessif des écrans (excessive screen time). Le phénomène de dépendance numérique (digital addiction / smartphone addiction) favorise la sédentarité (sedentary lifestyle — devenir un \"couch potato\"), les troubles du sommeil (sleep deprivation), la baisse de la capacité de concentration (shortened attention span) et l’isolement social paradoxal : les membres d’une même famille peuvent être assis dans le même salon tout en étant absorbés chacun par son écran.\n\nCe débat est étroitement lié à la crise de la lecture chez les jeunes (the decline of reading habits). Alors que la lecture de romans, de poésie et de presse de qualité développe l’imagination, l’empathie, l’esprit critique et la maîtrise de la langue, beaucoup d’adolescents la jugent lente face à la gratification instantanée (instant gratification) des vidéos courtes. Pourtant, les livres numériques (e-books), les livres audio (audiobooks) et les clubs de lecture en ligne montrent que la technologie peut aussi réconcilier la jeunesse avec les livres si elle est utilisée intelligemment.\n\nUn autre axe de réflexion très apprécié au BAC porte sur le sport : vecteur de santé physique, d’esprit d’équipe (team spirit), de discipline et de fierté nationale (comme les victoires des Lions de la Téranga), le sport moderne subit néanmoins des dérives telles que la commercialisation excessive (over-commercialization), la violence dans les stades (hooliganism), les paris sportifs abusifs chez les jeunes (gambling addiction) et le dopage (doping).",
+      "encadres": [
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Tableau Pour / Contre : Les divertissements numériques chez les jeunes",
+          "contenu": "POUR (Pros) : accès instantané à la culture mondiale, apprentissage ludique (edutainment), créativité (musique, vidéo, design), lien social à distance.\nCONTRE (Cons) : addiction aux écrans, baisse du temps de lecture et d’étude, sédentarité et risques sanitaires, exposition à des contenus violents ou trompeurs, affaiblissement des échanges familiaux directs.",
+          "conclusion": "La thèse la plus solide au BAC consiste à défendre un équilibre (a healthy balance) plutôt qu’une interdiction totale."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Éviter les généralisations abusives en Série L",
+          "contenu": "Au lieu d’écrire : \"Social media destroys all teenagers’ brains\", utilisez des nuances académiques (hedging) : \"Excessive use of social media tends to undermine teenagers’ concentration and academic performance.\"",
+          "conclusion": "Les verbes de nuance (tend to, may, can, often, partly) donnent à votre essai une maturité intellectuelle appréciée des jurys."
+        }
       ],
+      "formules": []
+    },
+    {
+      "titre": "3. Méthodologie Reading Comprehension (Série L) : inférence, ton et style",
+      "explication_complete": "En Série L (où le coefficient d’anglais est élevé), les questions de Reading Comprehension ne se limitent pas au simple repérage factuel : elles évaluent fréquemment la compréhension fine, l’inférence (lire entre les lignes) et l’identification du ton ou de l’attitude de l’auteur (author’s tone and attitude). Un texte sur les loisirs ou la culture peut par exemple mêler nostalgie envers les jeux d’enfance d’autrefois, ironie face à l’obsession des smartphones, et espoir dans le renouveau du cinéma africain.\n\nPour identifier le ton d’un texte, observez le champ lexical et les adjectifs évaluatifs employés par l’auteur : des mots comme \"alarming, regrettable, superficial, passive\" révèlent un ton critique ou inquiet (critical / concerned) ; des termes comme \"vibrant, inspiring, unifying, promising\" indiquent un ton enthousiaste ou optimiste (enthusiastic / optimistic) ; la présence de deux points de vue contrastés introduits par \"on the one hand / yet / nevertheless\" signale un ton équilibré et objectif (balanced / objective). Un ton nostalgique (nostalgic) s’appuie souvent sur \"used to\", \"back then\", \"in those days\".\n\nLes questions d’inférence (\"What does the author imply when he says...?\", \"Why does the writer mention X?\") exigent de relier un indice textuel à son sens implicite sans inventer d’informations absentes du texte. Par exemple, si un texte déclare : \"Today’s playgrounds stand eerily silent while Wi-Fi cafés overflow\", l’auteur implique que les enfants et les jeunes ont délaissé les jeux physiques en plein air au profit des activités en ligne.\n\nEnfin, dans les tableaux de synthèse (information transfer / table completion) ou les exercices de reformulation (rephrasing), soyez particulièrement vigilant à la concision : remplissez chaque case avec des groupes nominaux courts et précis plutôt que des phrases entières recopiées au hasard.",
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "Vocabulaire utile pour décrire le ton de l’auteur (Série L)",
+          "contenu": "- nostalgic (nostalgique) | optimistic (optimiste) | pessimistic (pessimiste)\n- critical (critique) | ironic / satirical (ironique) | humorous (humoristique)\n- balanced / objective (équilibré) | concerned / worried (inquiet) | informative (informatif).",
+          "conclusion": "Justifiez toujours votre choix de ton par 2 ou 3 mots précis tirés du texte."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Répondre à une question d’inférence",
+          "contenu": "Phrase du texte : \"Although tickets cost more than a week’s groceries, the stadium was packed two hours before kickoff.\"\nQuestion : What does this sentence imply about football in this community?\nRéponse modèle : It implies that football is an immense passion for local people, who are willing to make significant financial sacrifices to support their team live.",
+          "conclusion": "Expliquez l’idée implicite clairement avec vos propres mots sans simplement recopier la citation."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "4. Méthodologie Essay Writing (Série L) : style, richesse lexicale et transition",
+      "explication_complete": "En Série L, la note d’Essay Writing récompense autant la pertinence des idées que la qualité de la langue (variété syntaxique, précision lexicale, fluidité des transitions). Sur le thème des loisirs et du divertissement, les sujets courants portent sur la comparaison entre loisirs traditionnels et modernes, l’impact du sport sur la cohésion sociale, le rôle des arts et de la littérature dans la formation du citoyen, ou la question de savoir si les loisirs doivent être uniquement amusants ou aussi éducatifs.\n\nPour démarquer votre copie, variez la structure de vos phrases au lieu d’enchaîner des phrases simples commençant toutes par un sujet + verbe. Introduisez des subordonnées concessives (\"Although digital platforms offer undeniable convenience, they can never replace the warmth of face-to-face interaction\"), des propositions participiales (\"Exhausted by academic pressure, students genuinely need healthy outlets to unwind\"), des inversions ou mises en relief modérées (\"Not only does sport improve physical fitness, but it also fosters mutual respect\"), et des noms abstraits précis (social cohesion, cultural heritage, personal fulfilment, mental well-being).\n\nSoignez particulièrement l’accroche de l’introduction (hook) : évitez la formule banale et surutilisée *\"Since the dawn of time...\"* ou *\"Nowadays, entertainment is very important\"*. Préférez une observation concrète et vivante, par exemple : \"Walk through any neighbourhood in Dakar at dusk, and you will see two worlds of leisure side by side: teenagers glued to glowing smartphones and elders sharing tea and lively stories.\"\n\nEnfin, veillez à la cohérence entre vos paragraphes : chaque nouvelle partie doit répondre logiquement à la précédente grâce à des transitions naturelles (\"While digital leisure has widened access to global culture, its unregulated growth raises legitimate concerns...\"). Relisez systématiquement les temps du passé et du présent, les articles (\"the\" devant un nom précis, zéro article devant les généralités : \"Music unites people\", pas *\"The music unites the people\") et les accords.",
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "Vocabulary of the Creative Economy",
-          "contenu": "Key terms include: 'creative industry', 'intellectual property', 'copyright infringement', 'cultural heritage', 'monetization', and 'socio-economic development'.",
-          "conclusion": "Integrate these terms into essays dealing with arts and culture."
+          "titre": "Zéro article devant les généralités (faute très fréquente)",
+          "contenu": "- CORRECT : \"Sport promotes discipline and health.\" / \"Reading broadens the mind.\" / \"Music is a universal language.\"\n- FAUX : *\"The sport promotes the discipline...\" / *\"The reading broadens the mind.\"",
+          "conclusion": "En anglais, un nom abstrait ou pluriel pris dans un sens général ne prend pas \"the\"."
+        },
+        {
+          "type": "METHODE",
+          "titre": "Check-list stylistique Série L avant de rendre sa copie",
+          "contenu": "1. Accroche concrète et thèse claire dans l’introduction.\n2. Deux paragraphes équilibrés avec au moins 2 exemples précis (sénégalais et/ou internationaux).\n3. Au moins une structure complexe par paragraphe (Although..., Not only... but also..., Whereas...).\n4. Absence de répétition du mot \"good / bad / important\" (remplacer par enriching, rewarding, detrimental, vital).",
+          "conclusion": "Remplacer trois adjectifs faibles par des adjectifs précis transforme immédiatement l’impression générale d’un essai."
         }
       ],
-      "formules": [
-        "Economic impact: Subject + drive economic growth / boost employment rates"
-      ]
+      "formules": []
     }
   ],
   "exercices": [
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Vocabulary matching on leisure activities",
-      "enonce": "Match the following definitions with the correct leisure-related term: 1. Spending hours watching multiple episodes of a show. 2. A traditional Senegalese wrestling match. 3. Physical inactivity resulting from too much screen time. Terms: Sedentary lifestyle, Binge-watching, Laamb.",
+      "titre": "Maîtriser PLAY, DO, GO et le lexique des loisirs",
+      "enonce": "Fill in each blank with the correct verb (play, do, go) in the right tense, or choose the right noun (audience / spectators / pastime / masterpiece):\n1. Every Saturday morning, my cousins _____ jogging along the Corniche in Dakar.\n2. She has been learning to _____ the kora since she was ten years old.\n3. In secondary school, we used to _____ athletics and gymnastics twice a week.\n4. Over 50,000 _____ cheered enthusiastically at Abdoulaye Wade Stadium.\n5. The _____ gave a standing ovation at the end of the theatre performance.\n6. Cheikh Hamidou Kane’s \"Ambiguous Adventure\" is widely regarded as a literary _____.",
       "corrige_etapes": [
-        "Step 1: Analyze definition 1. Watching multiple episodes in one sitting corresponds to 'Binge-watching'.",
-        "Step 2: Analyze definition 2. The traditional wrestling sport in Senegal is 'Laamb'.",
-        "Step 3: Analyze definition 3. Physical inactivity linked to screens is 'Sedentary lifestyle'."
+        "1. go (go + activité en -ing : go jogging).",
+        "2. play (play + instrument de musique : play the kora).",
+        "3. do (do + athletics / gymnastics).",
+        "4. spectators (public d’un événement sportif dans un stade).",
+        "5. audience (public d’une pièce de théâtre, d’un concert ou d’un film).",
+        "6. masterpiece (chef-d’œuvre)."
       ],
       "necessite_schema": false
     },
     {
       "numero": 2,
       "type": "Application",
-      "titre": "Grammar transformation: Used to vs Be used to",
-      "enonce": "Rewrite the following sentences using 'used to' or 'be used to': a) When I was younger, I played marbles in the dirt every weekend. b) Fatou lives in Dakar now; she no longer finds the noisy traffic strange.",
+      "titre": "Enrichir son style : remplacer les mots faibles",
+      "enonce": "Rewrite the following basic sentences using richer vocabulary and structures suitable for a Série L essay (use: gripping, unwind, sedentary, broaden, not only... but also, prefer... to):\n1. Reading books is very good because it helps your mind.\n2. Watching TV all day is bad for your health.\n3. I like listening to live music more than watching videos online.\n4. Sport keeps you healthy and teaches you teamwork.\n5. After exams, students need free time to relax.\n6. That Senegalese film was very interesting from start to finish.",
       "corrige_etapes": [
-        "Step 1: For sentence a, past habit is expressed. Answer: 'When I was younger, I used to play marbles in the dirt every weekend.'",
-        "Step 2: For sentence b, familiarity with a state is expressed. Answer: 'Fatou is used to the noisy traffic in Dakar now.'"
+        "1. Reading books is deeply enriching because it broadens the mind and strengthens empathy.",
+        "2. Watching television all day encourages a sedentary lifestyle that is detrimental to physical health.",
+        "3. I prefer listening to live music to watching videos online.",
+        "4. Not only does sport keep you physically fit, but it also teaches you teamwork and discipline.",
+        "5. After stressful exams, students genuinely need leisure time to unwind and recharge their batteries.",
+        "6. That Senegalese film was gripping from start to finish."
       ],
       "necessite_schema": false
     },
     {
       "numero": 3,
       "type": "Approfondissement",
-      "titre": "Commentary on screen addiction",
-      "enonce": "Read the following statement: 'Smartphones have turned our youth into digital zombies, destroying real human interactions in Dakar.' Write a 150-word argumentative paragraph discussing this viewpoint using contrast connectors.",
+      "titre": "Analyse du ton et de l’implicite sur un extrait de presse",
+      "enonce": "Read the short passage and answer the questions:\n\"Thirty years ago, evening entertainment in our neighbourhood required neither electricity nor Wi-Fi. Children invented games with bottle caps and chalk, while elders turned the courtyard into a lively open-air theatre of riddles and proverbs. Today, a strange silence hangs over the same courtyards as every teenager retreats behind a glowing five-inch screen, connected to strangers across the globe yet barely speaking to the sibling sitting two metres away.\"\n1. What is the author’s dominant tone? Justify with two expressions from the passage.\n2. What paradox does the author highlight in the final sentence?",
       "corrige_etapes": [
-        "Step 1: State the thesis acknowledging the critics' viewpoint on screen isolation.",
-        "Step 2: Introduce a counter-argument using 'While' or 'Whereas' regarding global connectivity and educational access.",
-        "Step 3: Conclude with a synthesized perspective advocating for digital moderation."
+        "1. The author’s tone is nostalgic (towards the past) and mildly critical / regretful (towards modern digital habits). Justifications: \"lively open-air theatre of riddles and proverbs\" (fondness for past communal leisure) vs \"a strange silence hangs over the same courtyards\" / \"retreats behind a glowing five-inch screen\" (regret over modern isolation).",
+        "2. The author highlights the paradox of modern hyper-connectivity: smartphones connect young people instantly to distant strangers around the world, yet simultaneously disconnect them from their own family members sitting right next to them."
       ],
       "necessite_schema": false
     },
     {
       "numero": 4,
-      "type": "Sujet_Examen",
-      "titre": "BAC Essay Question: Active vs Passive Leisure",
-      "enonce": "Some argue that modern entertainment makes teenagers passive and lazy, whereas others believe it fosters creativity and global awareness. Discuss this statement in 250 to 300 words, using examples from your daily life in Senegal.",
+      "type": "Approfondissement",
+      "titre": "Comparer deux formes de loisirs avec des connecteurs concessifs",
+      "enonce": "Combine each pair of ideas into ONE sophisticated sentence using the connector in brackets:\n1. Video games improve reflexes and problem-solving. Excessive gaming harms sleep and schoolwork. (ALTHOUGH)\n2. Traditional Senegalese wrestling celebrates cultural heritage. Heavy commercialization threatens its original spirit. (WHEREAS)\n3. Live concerts are expensive. Nothing matches the energy of a live performance. (DESPITE)\n4. Reading requires patience. It offers deeper intellectual rewards than short online videos. (WHILE)",
       "corrige_etapes": [
-        "Step 1: Write a clear introduction defining modern entertainment and setting up the problem (passive consumption vs active digital creation).",
-        "Step 2: Develop paragraph 1 focusing on the dangers of passive consumption (sedentary lifestyle, social media addiction, loss of traditional outdoor games).",
-        "Step 3: Develop paragraph 2 highlighting the benefits (online education, creative digital arts, access to global knowledge).",
-        "Step 4: Write a balanced conclusion summarizing the main points and suggesting parental and personal regulation."
+        "1. Although video games can improve reflexes and problem-solving, excessive gaming harms sleep and schoolwork.",
+        "2. Traditional Senegalese wrestling celebrates cultural heritage, whereas heavy commercialization threatens its original spirit.",
+        "3. Despite the high cost of live concerts (ou: Despite being expensive), nothing matches the energy of a live performance.",
+        "4. While reading requires patience, it offers far deeper intellectual rewards than short online videos."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "Type BAC (Série L) — Reading Comprehension : The Revival of Cinema and Storytelling in West Africa",
+      "enonce": "Read the text carefully and answer the questions.\n\nTEXT:\n(1) For a long time, cinema lovers across West Africa lamented the disappearance of neighbourhood movie theatres. From Dakar to Abidjan, dozens of iconic cinemas closed their doors in the late twentieth century, replaced by home video discs and, later, illegal online streaming. Yet over the past few years, a vibrant cultural renaissance has been quietly reshaping how African audiences experience entertainment.\n(2) A new generation of Senegalese and West African filmmakers, scriptwriters, and actors is winning international acclaim while captivating local viewers. Rather than imitating foreign blockbusters, these creators draw inspiration from everyday urban life, historical memory, and oral storytelling traditions. Modern multiplexes in Dakar now attract full houses for locally produced dramas and comedies, while popular television series spark animated debates in homes, buses, and social media threads every evening.\n(3) Crucially, entertainment is proving to be far more than escapism. Well-crafted films and series tackle sensitive social issues—such as generational conflict, women’s empowerment, irregular migration, and corruption—in a way that feels accessible and emotionally resonant. At the same time, cultural festivals and travelling open-air screenings bring cinema back to rural towns that lack permanent theatres.\n(4) Nevertheless, artists still face tough hurdles, including limited local funding and rampant digital piracy, which deprives creators of fair earnings. If governments, private sponsors, and audiences work together to protect copyright and invest in creative industries, West African entertainment will not only preserve cultural identity but also generate thousands of skilled jobs for youth.\n\nQUESTIONS:\n1. True or False — Justify by quoting from the text:\n   a) West African cinemas have remained prosperous without interruption since the late twentieth century.\n   b) Modern West African filmmakers succeed mainly by copying Hollywood blockbusters.\n2. According to paragraph 3, why is local cinema \"more than escapism\"?\n3. Identify TWO obstacles still confronting African filmmakers (para. 4).\n4. What is the author’s overall tone in this text? Choose ONE and justify: (a) completely pessimistic ; (b) enthusiastically optimistic yet realistic ; (c) sarcastic.\n5. Find in the text words or expressions meaning: (a) praised internationally (para. 2); (b) widespread and uncontrolled (para. 4).",
+      "corrige_etapes": [
+        "1.a) FALSE — Quote: \"dozens of iconic cinemas closed their doors in the late twentieth century\" (para. 1).",
+        "1.b) FALSE — Quote: \"Rather than imitating foreign blockbusters, these creators draw inspiration from everyday urban life, historical memory, and oral storytelling traditions\" (para. 2).",
+        "2. Local cinema is more than mere escapism because it addresses important, sensitive social issues (generational conflict, women’s empowerment, irregular migration, corruption) in an accessible and emotionally engaging way.",
+        "3. Two obstacles: limited local funding and rampant digital piracy (which deprives artists of fair earnings).",
+        "4. (b) Enthusiastically optimistic yet realistic — Justification: the author celebrates a \"vibrant cultural renaissance\" and \"international acclaim\", while realistically acknowledging \"tough hurdles\" such as funding shortages and piracy.",
+        "5. (a) winning international acclaim (para. 2) ; (b) rampant (para. 4)."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Type BAC (Série L) — Essay Writing : Are Smartphones Killing Real Leisure?",
+      "enonce": "ESSAY TOPIC (200–250 words):\n\"Smartphones and social media have ruined the true meaning of free time by turning young people into passive consumers instead of active participants in sports, reading, and community life.\" To what extent do you agree with this statement?",
+      "corrige_etapes": [
+        "PLAN PROPOSÉ :\n- Introduction : omniprésence des smartphones dans les loisirs des jeunes ; annonce d’une position nuancée (partiellement d’accord : risques réels, mais potentiel positif si usage maîtrisé).\n- Paragraphe 1 (Limites et dérives du tout-écran) : sédentarité, déclin de la lecture, affaiblissement des jeux collectifs et des échanges familiaux.\n- Paragraphe 2 (Aspects positifs et créatifs des loisirs numériques) : accès à la musique, aux livres numériques, aux documentaires, créativité des jeunes artistes et organisation d’événements sportifs/culturels.\n- Conclusion : la technologie n’est qu’un outil ; l’enjeu est d’éduquer à un équilibre sain entre écrans, sport, lecture et vie communautaire.",
+        "RÉDACTION MODÈLE (environ 230 mots) :\nWalk into almost any home or café today, and you will notice how thoroughly smartphones have reshaped leisure. Critics argue that social media has hollowed out free time, transforming youth into passive screen-watchers. While this concern is largely justified, condemning digital entertainment altogether would be overly simplistic.\n\nAdmittedly, unregulated screen time poses a genuine threat to fulfilling leisure. Endless scrolling through short videos often encourages a sedentary lifestyle, undermines reading habits, and reduces face-to-face socializing. In many neighbourhoods, outdoor games, storytelling, and local library visits have declined because digital platforms offer instant gratification with minimal effort. When teenagers spend hours passively consuming online gossip, they miss out on the physical health, teamwork, and deep reflection that sports and literature cultivate.\n\nNevertheless, smartphones do not automatically produce passivity; much depends on how young people use them. Across Senegal, creative youths use digital tools to compose music, produce short films, learn foreign languages, and promote local football tournaments or reading clubs. E-books, podcasts, and cultural documentaries have also made knowledge and art more accessible than ever before, particularly outside major cities.\n\nIn conclusion, smartphones have not inherently ruined free time, but excessive and mindless use certainly can. Rather than banning technology, families and schools should foster a healthy balance—encouraging young people to put down their screens regularly to read, play sports, and engage actively with their communities."
       ],
       "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "What does the phrasal verb 'to chill out' mean?",
+      "question": "Complétez : \"In the evening, we often _____ chess with our neighbours.\"",
       "options": [
-        "To freeze outside",
-        "To relax and rest",
-        "To panic in an emergency",
-        "To work overtime"
-      ],
-      "correctIndex": 1,
-      "explanation": "'To chill out' is an informal idiomatic expression meaning to relax, calm down, or take a rest."
-    },
-    {
-      "question": "Which of the following describes a 'sedentary lifestyle'?",
-      "options": [
-        "Running a marathon every weekend",
-        "Working as a nomadic herder",
-        "Spending excessive time sitting or inactive",
-        "Traveling constantly across borders"
+        "do",
+        "go",
+        "play",
+        "make"
       ],
       "correctIndex": 2,
-      "explanation": "A sedentary lifestyle refers to a mode of living characterized by much sitting and little physical activity."
+      "explanation": "Les jeux de société et sports de balle s’emploient avec \"play\" : play chess, play scrabble, play football."
     },
     {
-      "question": "Choose the correct grammatical form: 'I am accustomed to _______ long hours on my computer.'",
+      "question": "Quel mot désigne le public rassemblé dans un stade pour un match de football ?",
       "options": [
-        "spend",
-        "spending",
-        "spent",
-        "have spent"
+        "audience",
+        "spectators",
+        "readers",
+        "listeners"
       ],
       "correctIndex": 1,
-      "explanation": "The expression 'to be accustomed to' or 'to be used to' is followed by a gerund (-ing form)."
+      "explanation": "\"Spectators\" désigne les spectateurs d’un événement sportif ; \"audience\" désigne le public d’un spectacle artistique ou d’un média."
     },
     {
-      "question": "What is 'binge-watching'?",
+      "question": "Complétez : \"I would rather _____ a novel than watch a noisy reality show.\"",
       "options": [
-        "Eating food while watching sports",
-        "Watching television news for 5 minutes",
-        "Watching multiple episodes of a series in one sitting",
-        "Refusing to watch screens"
+        "reading",
+        "to read",
+        "read",
+        "have read"
       ],
       "correctIndex": 2,
-      "explanation": "Binge-watching means viewing several episodes of a television program in rapid succession."
+      "explanation": "La structure \"would rather\" est toujours suivie de la base verbale sans \"to\" : would rather + BV + than + BV."
     },
     {
-      "question": "Which connector expresses contrast?",
+      "question": "Que signifie l’adjectif \"gripping\" appliqué à un roman ou un film ?",
       "options": [
-        "Furthermore",
-        "Consequently",
-        "Whereas",
-        "In addition"
-      ],
-      "correctIndex": 2,
-      "explanation": "'Whereas' is a conjunction used to contrast two different facts or ideas."
-    },
-    {
-      "question": "What does 'Laamb' represent in Senegalese culture?",
-      "options": [
-        "A video game tournament",
-        "Traditional Senegalese wrestling",
-        "A streaming platform",
-        "A musical instrument"
+        "Ennuyeux et lent",
+        "Captivant, haletant",
+        "Trop cher",
+        "Mal écrit"
       ],
       "correctIndex": 1,
-      "explanation": "Laamb is the national traditional wrestling sport in Senegal, combining athletic prowess with cultural mysticism."
+      "explanation": "\"Gripping\" signifie passionnant, captivant (synonyme : thrilling, captivating)."
+    },
+    {
+      "question": "Que signifie l’expression \"to unwind\" ?",
+      "options": [
+        "Travailler plus dur",
+        "Se détendre, relâcher la pression",
+        "Casser un objet",
+        "Perdre un match"
+      ],
+      "correctIndex": 1,
+      "explanation": "\"To unwind\" (synonyme : relax / recharge one’s batteries) signifie se détendre après une période de travail ou de stress."
+    },
+    {
+      "question": "Choisissez la phrase grammaticalement correcte :",
+      "options": [
+        "The music helps people to relax.",
+        "Music helps people relax.",
+        "The reading is a good hobby.",
+        "She prefers cinema than theatre."
+      ],
+      "correctIndex": 1,
+      "explanation": "Pas d’article \"the\" devant une généralité abstraite (Music, Reading) ; et on dit \"prefer A to B\"."
+    },
+    {
+      "question": "Que signifie \"escapism\" dans un texte sur le cinéma ou la littérature ?",
+      "options": [
+        "L’évasion hors des soucis du quotidien par le divertissement",
+        "La fuite d’un prisonnier uniquement",
+        "Le piratage informatique",
+        "La pratique d’un sport extrême"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"Escapism\" désigne le fait de s’évader mentalement de la réalité quotidienne grâce à la fiction, au cinéma ou aux jeux."
+    },
+    {
+      "question": "Quel est le sens de \"sedentary lifestyle\" ?",
+      "options": [
+        "Un mode de vie très sportif",
+        "Un mode de vie sédentaire, manquant d’activité physique",
+        "Un mode de vie nomade",
+        "Un mode de vie luxueux"
+      ],
+      "correctIndex": 1,
+      "explanation": "\"Sedentary lifestyle\" désigne un mode de vie inactif où l’on reste longtemps assis."
+    },
+    {
+      "question": "Quel terme décrit un ton où l’auteur regrette avec tendresse le passé ?",
+      "options": [
+        "sarcastic",
+        "nostalgic",
+        "alarmist",
+        "indifferent"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le ton nostalgique (\"nostalgic\") évoque le passé avec émotion et regret."
+    },
+    {
+      "question": "Que signifie \"copyright\" dans l’industrie culturelle ?",
+      "options": [
+        "Le droit de copier gratuitement n’importe quel film",
+        "Le droit d’auteur protégeant les créations artistiques",
+        "Une critique de livre",
+        "Un ticket de cinéma"
+      ],
+      "correctIndex": 1,
+      "explanation": "\"Copyright\" désigne les droits d’auteur qui protègent les artistes contre le piratage (piracy)."
+    },
+    {
+      "question": "Complétez avec l’inversion emphatique correcte : \"Not only _____ physical health, but it also builds unity.\"",
+      "options": [
+        "sport improves",
+        "does sport improve",
+        "improves sport",
+        "is sport improve"
+      ],
+      "correctIndex": 1,
+      "explanation": "Placé en tête de phrase, \"Not only\" entraîne une inversion sujet-auxiliaire : Not only does sport improve..."
+    },
+    {
+      "question": "Que signifie \"instant gratification\" ?",
+      "options": [
+        "La satisfaction immédiate sans effort ni patience",
+        "Une bourse d’études méritée",
+        "Un remerciement poli",
+        "Un entraînement sportif intensif"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"Instant gratification\" désigne le désir d’obtenir un plaisir immédiat, souvent associé aux réseaux sociaux et vidéos courtes."
     }
   ],
   "fiche_memo": [
-    "Use 'used to + base verb' for discontinued past habits.",
-    "Use 'be used to + gerund' for present familiarity with an action.",
-    "Contrast digital leisure and traditional hobbies using 'while', 'whereas', and 'conversely'.",
-    "Key vocabulary: sedentary lifestyle, binge-watching, pastime, creative economy, leisure hours.",
-    "Avoid overusing 'like'; use idiomatic preferences such as 'to be keen on' or 'to be right up my street'.",
-    "Structure essays with a balanced thesis, antithesis, and synthesis."
+    "Verbes d’activités : PLAY (football, chess, kora), DO (athletics, martial arts, yoga), GO (swimming, jogging, sightseeing).",
+    "Vocabulaire précis : audience (spectacle/concert) vs spectators (sport) ; unwind (se détendre), gripping (captivant), rewarding (enrichissant), couch potato (sédentaire devant écrans).",
+    "Structures de comparaison et préférence : prefer A to B ; would rather + BV + than + BV ; used to + BV ; Not only does... but it also...",
+    "Zéro article \"the\" devant les généralités : Sport builds teamwork ; Music unites people ; Reading broadens the mind.",
+    "Culture sénégalaise en anglais : traditional wrestling (laamb), griots / oral storytelling, Saint-Louis Jazz Festival, Dak’Art Biennale, local cinema and creative industries.",
+    "Reading Série L : savoir justifier le ton de l’auteur (nostalgic, critical, balanced, optimistic) et répondre aux questions d’inférence sans recopier.",
+    "Essay Série L : accroche vivante, thèse nuancée (équilibre entre numérique et loisirs actifs), connecteurs concessifs (Although, Whereas, Despite) et lexique précis."
   ],
   "lexique": [
     {
-      "terme": "Leisure",
-      "definition": "Free time spent away from work, school, or domestic chores for relaxation and enjoyment."
+      "terme": "Pastime / Leisure",
+      "definition": "Passe-temps, loisir pratiqué durant le temps libre."
     },
     {
-      "terme": "Sedentary",
-      "definition": "Tending to spend much time seated; somewhat inactive."
+      "terme": "Unwind",
+      "definition": "Se détendre, relâcher la pression après le travail ou les études."
     },
     {
-      "terme": "Binge-watching",
-      "definition": "The practice of watching multiple episodes of a television series in rapid succession."
+      "terme": "Couch potato",
+      "definition": "Personne très sédentaire passant son temps devant la télévision ou les écrans."
     },
     {
-      "terme": "Pastime",
-      "definition": "An activity that someone does regularly for enjoyment when they are not working."
+      "terme": "Gripping",
+      "definition": "Captivant, passionnant (pour un livre, un film ou un récit)."
     },
     {
-      "terme": "Creative economy",
-      "definition": "An evolving economic concept based on creative assets potentially generating economic growth."
+      "terme": "Escapism",
+      "definition": "Évasion mentale hors des soucis du quotidien grâce à la fiction ou aux loisirs."
     },
     {
-      "terme": "Tradition",
-      "definition": "The transmission of customs or beliefs from generation to generation."
+      "terme": "Instant gratification",
+      "definition": "Satisfaction ou plaisir immédiat recherché sans effort prolongé."
+    },
+    {
+      "terme": "Cultural heritage",
+      "definition": "Patrimoine culturel (traditions, arts, musique, contes, monuments)."
+    },
+    {
+      "terme": "Copyright / Piracy",
+      "definition": "Droit d’auteur / piratage illégal d’œuvres culturelles."
+    },
+    {
+      "terme": "Team spirit",
+      "definition": "Esprit d’équipe, solidarité dans un sport ou un projet collectif."
+    },
+    {
+      "terme": "Fulfilling",
+      "definition": "Épanouissant, qui procure un sentiment profond d’accomplissement."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Grammaire",
+      "front": "Complétez : \"She prefers _____ (read) _____ watching TV.\"",
+      "back": "reading ... to. (Structure : prefer + V-ing + to + V-ing, jamais \"than\")."
+    },
+    {
+      "tag": "Lexique",
+      "front": "Quelle est la différence entre \"audience\" et \"spectators\" ?",
+      "back": "audience = public d’un concert, film ou théâtre ; spectators = public d’un événement sportif."
+    },
+    {
+      "tag": "Expressions",
+      "front": "Que signifient \"couch potato\" et \"recharge one’s batteries\" ?",
+      "back": "couch potato = personne sédentaire collée aux écrans ; recharge one’s batteries = reprendre des forces, se ressourcer."
+    },
+    {
+      "tag": "Syntaxe L",
+      "front": "Complétez avec inversion : \"Not only _____ (music / entertain) us, but it also preserves history.\"",
+      "back": "does music entertain (Not only en tête de phrase impose l’inversion auxiliaire + sujet + BV)."
+    },
+    {
+      "tag": "Reading L",
+      "front": "Quels indices révèlent un ton \"nostalgic\" dans un texte ?",
+      "back": "L’emploi de \"used to\", \"in the past\", \"back then\" associés à un lexique chaleureux regrettant une époque révolue."
+    },
+    {
+      "tag": "Articles",
+      "front": "Corrigez : \"The reading and the sport are essential for the youth.\"",
+      "back": "Reading and sport are essential for youth. (Zéro article devant les noms abstraits pris dans un sens général)."
     }
   ],
   "metadata_future": {
     "wolof_pret": false
-  },
-  "partie": "Programme officiel",
-  "resume_court": "Comprehensive study of modern leisure, contrasting digital entertainment with traditional Senegalese hobbies, examining socioeconomic impacts, and mastering idiomatic English."
+  }
 }

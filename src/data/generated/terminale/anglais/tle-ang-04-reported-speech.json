@@ -6,265 +6,454 @@
   "numero_chapitre": 4,
   "titre_chapitre": "Direct and Indirect (Reported) Speech",
   "duree_heures": 4,
+  "partie": "Part I — Linguistic Competence",
+  "resume_court": "Maîtrise intégrale du discours direct et du discours indirect (Reported Speech) au Baccalauréat : concordance des temps (backshift), adaptation des pronoms et marqueurs spatio-temporels, rapport des questions (Yes/No et Wh-), ordres, demandes et verbes introducteurs variés (advise, warn, deny, suggest, apologize).",
   "objectifs_pedagogiques": [
-    "Convert statements, yes/no and wh- questions, and imperatives into reported speech",
-    "Apply tense backshift, pronoun changes and time/place shifts",
-    "Use varied reporting verbs (advise, warn, deny, suggest, apologize)"
+    "Appliquer systématiquement la règle de concordance des temps (backshift) ainsi que les exceptions (vérités générales, verbe introducteur au présent).",
+    "Adapter sans erreur les pronoms personnels, déterminants possessifs et adverbes de temps et de lieu lors du passage du discours direct au discours indirect.",
+    "Rapporter correctement les questions fermées (if / whether) et ouvertes (Wh-words) en rétablissant l'ordre affirmatif Sujet + Verbe sans auxiliaire do/did.",
+    "Transformer les ordres, conseils, demandes et suggestions grâce aux verbes introducteurs précis (tell, ask, warn, advise, suggest, deny, apologize for).",
+    "Intégrer avec aisance le discours rapporté dans les résumés de textes, comptes rendus journalistiques et dissertations du BAC."
   ],
   "prerequis": [
-    "Mastery of basic English verb tenses in the present, past, and future",
-    "Understanding of personal pronouns and possessive adjectives",
-    "Familiarity with basic sentence structures in English (subject-verb-object)"
+    "Maîtrise des temps du présent, du passé, du parfait et des principaux auxiliaires modaux.",
+    "Connaissance précise de l'ordre des mots dans les phrases affirmatives et interrogatives anglaises.",
+    "Distinction entre les structures verbales suivies de 'to + BV' et celles suivies de 'V-ing'."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Report the statement accurately: Fatou said, 'I am preparing my presentation today.'",
+      "options": [
+        "Fatou said that she is preparing her presentation today.",
+        "Fatou said that she was preparing her presentation that day.",
+        "Fatou said that she had prepared her presentation that day.",
+        "Fatou told that she was preparing her presentation that day."
+      ],
+      "correctIndex": 1,
+      "explanation": "Avec le verbe introducteur au passé ('said'), 'am preparing' recule au Past Continuous ('was preparing'), 'I/my' devient 'she/her', et 'today' devient 'that day'. Notez aussi que 'tell' exige un complément d'objet personne ('told me')."
+    },
+    {
+      "question": "Report the question correctly: The examiner asked Moussa, 'Where did you buy this dictionary?'",
+      "options": [
+        "The examiner asked Moussa where did he buy that dictionary.",
+        "The examiner asked Moussa where he had bought that dictionary.",
+        "The examiner asked Moussa if where he had bought that dictionary.",
+        "The examiner asked Moussa where had he bought that dictionary."
+      ],
+      "correctIndex": 1,
+      "explanation": "Dans une question rapportée, on rétablit l'ordre affirmatif Sujet + Verbe (sans 'did' et sans inversion) et le Past Simple recule au Past Perfect : 'where he had bought that dictionary'."
+    },
+    {
+      "question": "Report the negative order: The teacher told the students, 'Don't leave your papers on the desk.'",
+      "options": [
+        "The teacher told the students to not leave their papers on the desk.",
+        "The teacher told the students not to leave their papers on the desk.",
+        "The teacher said the students not to leave their papers on the desk.",
+        "The teacher told the students that they did not leave their papers on the desk."
+      ],
+      "correctIndex": 1,
+      "explanation": "Un ordre négatif se rapporte avec 'tell + personne + NOT TO + Base Verb' : 'told the students not to leave...'."
+    }
   ],
   "sections": [
     {
-      "titre": "1. Introduction and Transformation of Statements",
+      "titre": "1. Concordance des temps (Backshift), pronoms et marqueurs spatio-temporels",
       "explication_complete": [
-        "Le discours direct (Direct Speech) rapporte les paroles exactes d'une personne en utilisant des guillemets. En revanche, le discours indirect (Indirect ou Reported Speech) rapporte le sens de ce qui a été dit sans utiliser les mots exacts, souvent en introduisant une subordonnée complétive par la conjonction 'that'.",
-        "Le passage du discours direct au discours indirect en anglais obéit à des règles strictes de modification structurelle et temporelle lorsque le verbe introducteur (reporting verb) est au passé (ex: 'he said', 'she told me'). Cette modification implique le recul des temps (tense backshift), le changement des pronoms personnels et des adjectifs possessifs, ainsi que l'ajustement des indicateurs de temps et de lieu.",
-        "Il est fondamental d'analyser la situation d'énonciation initiale pour adapter correctement chaque élément du discours rapporté au nouveau contexte spatio-temporel de l'énoncier."
+        "Passer du discours direct (Direct Speech) au discours indirect (Reported / Indirect Speech) consiste à intégrer les paroles d'un locuteur dans une phrase principale en supprimant les guillemets et en adaptant la perspective temporelle, spatiale et personnelle. Lorsque le verbe introducteur est au présent ou au Present Perfect ('The director says that...', 'She has told us that...'), les temps des verbes rapportés NE changent pas : seuls les pronoms s'adaptent ('He says, \"I am ready\"' -> 'He says that he is ready').",
+        "En revanche, lorsque le verbe introducteur est au passé (said, told, explained, declared, admitted), la règle de concordance des temps — appelée backshift — s'applique systématiquement : chaque temps recule d'un cran vers le passé. Voici les correspondances exactes à connaître par coeur pour le Baccalauréat : Present Simple -> Past Simple ('works' -> 'worked') ; Present Continuous -> Past Continuous ('is working' -> 'was working') ; Past Simple -> Past Perfect ('worked' -> 'had worked') ; Past Continuous -> Past Perfect Continuous ('was working' -> 'had been working') ; Present Perfect -> Past Perfect ('has worked' -> 'had worked') ; Past Perfect -> reste Past Perfect ('had worked' -> 'had worked'). Du côté des modaux : will -> would, can -> could, may -> might, must (obligation) -> had to (ou reste must pour une règle permanente ou une déduction). Les modaux déjà au prétérit (would, could, should, might, ought to) ne changent pas.",
+        "Le backshift connaît toutefois une exception importante : si les paroles rapportées énoncent une vérité générale, une loi scientifique ou un fait toujours valable au moment où l'on rapporte, le présent peut être conservé ('The geography teacher explained that the Senegal River flows into the Atlantic Ocean'). En examen de grammaire pure, si la phrase n'est pas une vérité scientifique universelle, appliquez toujours le backshift dès que le verbe introducteur est au passé.",
+        "Parallèlement au recul des temps, les pronoms (I -> he/she, we -> they, my -> his/her, our -> their) et les repères de temps et de lieu doivent être transposés dans le cadre du narrateur : now -> then / at that moment ; today -> that day ; tonight -> that night ; yesterday -> the day before / the previous day ; tomorrow -> the next day / the following day ; last week -> the previous week / the week before ; next month -> the following month ; two days ago -> two days before / earlier ; here -> there ; this / these -> that / those. Enfin, respectez la différence syntaxique stricte entre SAY et TELL : 'say' ne prend pas de complément de personne direct (on dit 'She said that...' ou 'She said to me that...'), alors que 'tell' exige impérativement un complément de personne ('She told me that...', jamais 'She told that...')."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "Le recul des temps (Tense Backshift)",
-          "contenu": "Present Simple devient Past Simple. Present Continuous devient Past Continuous. Past Simple ou Present Perfect deviennent Past Perfect. Future (will) devient Conditional (would). Les modaux comme can, may, must deviennent could, might, had to.",
-          "conclusion": "Ce recul s'applique systématiquement si le verbe introducteur est au prétérit et que le fait rapporté n'est plus une vérité générale immuable."
-        },
-        {
-          "type": "EXEMPLE_RESOLU",
-          "titre": "Transformation d'une déclaration simple",
-          "contenu": "Direct : Aminata said, 'I am preparing my BAC examination today in Dakar.'",
-          "conclusion": "Indirect : Aminata said that she was preparing her BAC examination that day in Dakar."
-        }
-      ],
-      "formules": [
-        "Direct: Present Simple -> Indirect: Past Simple",
-        "Direct: Present Continuous -> Indirect: Past Continuous",
-        "Direct: Present Perfect -> Indirect: Past Perfect",
-        "Direct: Will -> Indirect: Would"
-      ]
-    },
-    {
-      "titre": "2. Reporting Questions (Yes/No and Wh- Questions)",
-      "explication_complete": [
-        "Transformer des interrogations du discours direct au discours indirect exige de modifier non seulement les temps et les pronoms, mais également la structure syntaxique de la phrase. En effet, l'interrogation directe (souvent marquée par une inversion sujet-auxiliaire et un point d'interrogation) devient une proposition subordonnée interrogative indirecte, ce qui implique l'adoption de l'ordre affirmatif (sujet + verbe) et la suppression du point d'interrogation.",
-        "Pour les questions fermées (Yes/No questions), on introduit la subordonnée à l'aide de 'if' ou 'whether'. Pour les questions ouvertes (Wh- questions), on conserve le pronom interrogatif initial (who, what, where, when, why, how) qui fait alors office de conjonction de subordination.",
-        "L'attention du locuteur doit se porter particulièrement sur l'élimination des auxiliaires 'do', 'does', 'did' au présent ou au prétérit simple dans la proposition subordonnée affirmative."
-      ],
-      "encadres": [
-        {
-          "type": "METHODE",
-          "titre": "Méthode pour rapporter une question",
-          "contenu": "1. Identifier le type de question (Yes/No ou Wh-). 2. Choisir le bon introducteur ('if/whether' ou le mot interrogatif). 3. Remettre la phrase à l'ordre affirmatif (Sujet + Verbe). 4. Appliquer le backshift et les changements de repères spatio-temporels.",
-          "conclusion": "Ne jamais conserver le point d'interrogation à la fin de la phrase au discours indirect."
+          "titre": "Tableau complet du Backshift et des marqueurs temps/lieu",
+          "contenu": "TEMPS : Present Simple -> Past Simple | Present Continuous -> Past Continuous | Past Simple -> Past Perfect | Present Perfect -> Past Perfect | will -> would | can -> could | may -> might | must -> had to.\nMARQUEURS : today -> that day | yesterday -> the day before | tomorrow -> the following day | now -> then | ago -> before | last week -> the previous week | next year -> the following year | here -> there | this -> that.",
+          "conclusion": "N'oubliez jamais de vérifier les trois axes de transformation : (1) Pronoms, (2) Temps verbal, (3) Marqueurs temps/lieu."
         },
         {
           "type": "ATTENTION",
-          "titre": "Piège des auxiliaires do/does/did",
-          "contenu": "Dans une question au prétérit comme 'Where did you buy this cloth in Sandaga?', l'auxiliaire 'did' disparaît au profit du Past Perfect et du verbe principal au participe passé : He asked me where I had bought that cloth in Sandaga.",
-          "conclusion": "Oublier de supprimer l'auxiliaire 'did' est l'une des erreurs les plus fréquentes commises par les candidats à l'examen."
+          "titre": "Piège classique : 'Say' vs 'Tell'",
+          "contenu": "Correct : 'Awa said (that) she had finished.' / 'Awa said to me (that) she had finished.'\nCorrect : 'Awa told me (that) she had finished.' / 'Awa told her classmates (that) she had finished.'\nIncorrect : 'Awa told that she had finished.' / 'Awa said me that she had finished.'",
+          "conclusion": "Retenez la formule mnémotechnique : SAY something (to someone) vs TELL someone something."
         }
       ],
-      "formules": [
-        "Yes/No question -> Reporting verb + if/whether + subject + verb (backshifted)",
-        "Wh- question -> Reporting verb + wh- word + subject + verb (backshifted)"
-      ]
+      "formules": []
     },
     {
-      "titre": "3. Reporting Imperatives and Advanced Reporting Verbs",
+      "titre": "2. Rapporter les questions : Yes/No Questions et Wh-Questions",
       "explication_complete": [
-        "Les ordres, les conseils et les interdictions formulés à l'impératif au discours direct se rapportent à l'aide de structures infinitives au discours indirect. La formule générale consiste à utiliser un verbe introducteur suivi d'un complément d'objet direct (la personne à qui l'on s'adresse) et d'un infinitif complet (to + verb) ou d'un infinitif négatif (not to + verb).",
-        "Cependant, la langue anglaise riche et nuancée permet de remplacer le verbe générique 'tell' ou 'order' par des verbes introducteurs spécialisés (advanced reporting verbs) tels que 'advise', 'warn', 'suggest', 'deny', 'apologize', 'promise', etc. Ces verbes possèdent leurs propres structures syntaxiques qu'il est impératif de maîtriser pour réussir les épreuves du baccalauréat.",
-        "Par exemple, le verbe 'suggest' peut être suivi d'une proposition en '-ing' ou d'une subordonnée en 'that' avec la base verbale (subjunctive), tandis que 'deny' est suivi d'un gérondif (-ing)."
+        "La transformation des questions directes en questions indirectes (Reported Questions) est l'exercice le plus rentable — mais aussi le plus piégeux — de l'épreuve de Linguistic Competence au BAC Sénégal. La règle d'or absolue est la suivante : une question rapportée n'est plus une question grammaticale, c'est une proposition subordonnée déclarative. Par conséquent, on supprime le point d'interrogation final, on supprime les auxiliaires interrogatifs DO / DOES / DID, et on rétablit impérativement l'ordre affirmatif SUJET + VERBE (jamais d'inversion auxiliaire-sujet).",
+        "Pour les questions fermées (Yes/No Questions, celles qui appellent une réponse par oui ou non), on introduit la subordonnée par IF ou WHETHER (souvent après ask, want to know, wonder, inquire). 'Whether' est plus formel et obligatoire devant 'or not' collé ('whether or not...'). Exemple : 'The journalist asked the mayor, \"Are you planning to renovate the port?\"' devient 'The journalist asked the mayor if / whether he was planning to renovate the port.' Autre exemple avec 'did' : 'She asked me, \"Did you attend the seminar yesterday?\"' devient 'She asked me if I had attended the seminar the day before.'",
+        "Pour les questions ouvertes (Wh-Questions, introduites par what, where, when, why, who, whose, which, how, how long, how much), on conserve le mot interrogatif comme lien subordonnant — sans jamais ajouter 'if' ni 'that' — puis on place immédiatement le SUJET suivi du VERBE reculé dans le temps. Exemple : 'The inspector asked, \"Why did the students arrive late?\"' devient 'The inspector asked why the students had arrived late.' (et surtout pas 'why had the students arrived' ni 'why did the students arrive').",
+        "Attention aux questions avec le verbe BE où le sujet est un groupe nominal long : 'He asked me, \"Where is the nearest pharmacy?\"' devient 'He asked me where the nearest pharmacy was.' (le verbe 'was' passe bien à la fin, après le sujet 'the nearest pharmacy'). De même, dans les questions polies enchâssées ('Could you tell me...', 'Do you know...', 'I wonder...'), l'ordre affirmatif s'applique exactement de la même manière : 'Could you tell me what time the train leaves?' (et non 'what time does the train leave?')."
+      ],
+      "encadres": [
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Transformation pas à pas de 4 questions types du BAC",
+          "contenu": "1. Yes/No (Present) : 'Do you speak Pulaar?' -> He asked me if I spoke Pulaar. (suppression de 'do', ordre S+V).\n2. Yes/No (Modal) : 'Can you help me tomorrow?' -> She asked him whether he could help her the following day.\n3. Wh-Question (Past) : 'When did Senegal join the UN?' -> The teacher asked when Senegal had joined the UN. (suppression de 'did', Past Simple -> Past Perfect).\n4. Wh-Question avec BE : 'What is your ambition?' -> The interviewer asked me what my ambition was.",
+          "conclusion": "Vérifiez systématiquement après votre rédaction : y a-t-il un 'do/does/did' résiduel ou une inversion ? Si oui, corrigez immédiatement."
+        },
+        {
+          "type": "METHODE",
+          "titre": "Les 4 réflexes pour réussir toute Reported Question",
+          "contenu": "1. Choisissez le lien : IF / WHETHER (question fermée) ou le mot Wh- existant (question ouverte).\n2. Identifiez le SUJET réel de la question et placez-le juste après le lien.\n3. Supprimez DO / DOES / DID et appliquez le backshift au verbe.\n4. Remplacez le point d'interrogation (?) par un point final (.) si la principale est déclarative.",
+          "conclusion": "Ordre sacré : [asked] + [if / Wh-] + [SUJET] + [VERBE reculé] + [compléments]."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "3. Rapporter les ordres, demandes, conseils et suggestions",
+      "explication_complete": [
+        "Les phrases impératives (ordres, consignes, interdictions, requêtes polies, conseils) ne suivent pas la règle du backshift avec 'that' : elles se rapportent à l'aide d'un verbe introducteur suivi d'un complément de personne et d'un infinitif avec TO ('to + Base Verb' pour un ordre affirmatif, 'NOT TO + Base Verb' pour un ordre négatif). Exemple affirmatif : 'The invigilator said to the candidates, \"Switch off your phones.\"' devient 'The invigilator ordered / told the candidates to switch off their phones.' Exemple négatif : 'The doctor told Modou, \"Don't skip your medication.\"' devient 'The doctor warned / advised Modou not to skip his medication.'",
+        "Les requêtes polies formulées sous forme de question directe ('Could you open the window, please?', 'Would you mind helping me?') ne se rapportent pas comme des questions d'information avec 'if', mais comme des demandes avec ASK + personne + TO + BV : 'She asked me to open the window.' De la même manière, une offre ('Shall I carry your suitcase?') se rapporte avec OFFER + TO + BV ('He offered to carry my suitcase'), et une promesse ('I will definitely send the report') avec PROMISE + TO + BV ('She promised to send the report').",
+        "Les suggestions introduites par 'Let's...', 'Why don't we...?', 'How about...?' ou 'Shall we...?' demandent une attention particulière car le verbe SUGGEST n'admet JAMAIS la structure 'suggest someone to do something' (erreur très fréquente chez les francophones qui calquent 'suggérer à quelqu'un de'). Avec SUGGEST (et RECOMMEND), seules deux constructions sont grammaticales : soit SUGGEST + V-ing ('Awa suggested revising together at the library'), soit SUGGEST + (that) + Sujet + (should) + Base Verb ('Awa suggested that we (should) revise together at the library').",
+        "Enfin, le discours exclamatif et les formules sociales se rapportent en traduisant l'intention communicative plutôt qu'en traduisant mot à mot : '\"What a brilliant essay!\" she said' devient 'She exclaimed that it was a brilliant essay' ; '\"Thank you for your hospitality,\" the guests said' devient 'The guests thanked their hosts for their hospitality' ; '\"Congratulations on passing the BAC!\" my uncle said' devient 'My uncle congratulated me on passing the BAC.'"
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "Structure des ordres et conseils",
-          "contenu": "Direct : 'Revise your lessons carefully, students,' said the teacher. -> Indirect : The teacher advised the students to revise their lessons carefully.",
-          "conclusion": "L'impératif direct se transforme systématiquement en 'to + verb' (ou 'not to + verb' pour une interdiction)."
+          "titre": "Constructions impératives et piège absolu de SUGGEST",
+          "contenu": "Ordre / Demande / Conseil : tell / ask / order / advise / warn / remind + PERSONNE + (not) to + BV.\nOffre / Promesse / Refus : offer / promise / refuse / agree / threaten + (not) to + BV (sans objet personne).\nSUGGEST : JAMAIS 'suggest me to go' !\nCorrect : 'He suggested going to Gorée.' OU 'He suggested that we (should) go to Gorée.'",
+          "conclusion": "Si vous voyez 'Let's...' ou 'Why don't we...?' dans un exercice du BAC, utilisez immédiatement 'suggested + V-ing' ou 'suggested that we should + BV'."
         },
         {
-          "type": "EXEMPLE_RESOLU",
-          "titre": "Utilisation de verbes avancés (Suggest et Deny)",
-          "contenu": "Direct : 'Let us take a taxi to reach Pikine,' said Modou. -> Indirect : Modou suggested taking a taxi to reach Pikine. / Direct : 'No, I did not steal the money,' said Ousmane. -> Indirect : Ousmane denied stealing the money.",
-          "conclusion": "L'utilisation de verbes comme 'suggest' et 'deny' élimine le besoin de structures lourdes et démontre un niveau linguistique supérieur."
+          "type": "ATTENTION",
+          "titre": "Placement de 'not' devant l'infinitif",
+          "contenu": "Correct : 'The nurse warned the children NOT TO drink unboiled water.'\nIncorrect : 'The nurse warned the children to not drink unboiled water.'\nLa négation 'not' se place toujours AVANT la particule 'to' dans les structures infinitives rapportées.",
+          "conclusion": "Retenez le bloc inséparable : NOT TO + Base Verb."
         }
       ],
-      "formules": [
-        "Order/Advice -> Subject + reporting verb + object + to do / not to do",
-        "Suggestion -> Subject + suggest + verb-ing (or that + subject + base verb)",
-        "Denial -> Subject + deny + verb-ing"
-      ]
+      "formules": []
+    },
+    {
+      "titre": "4. Enrichir l'expression : verbes introducteurs précis et usage en Essay Writing",
+      "explication_complete": [
+        "En Terminale, limiter le discours rapporté à la répétition mécanique de 'he said' et 'she told' appauvrit une copie. Les sujets de Rephrasing du Baccalauréat testent explicitement un répertoire riche de verbes introducteurs (Reporting Verbs) qui résument l'attitude du locuteur et imposent chacun un schéma syntaxique précis. Regrouper ces verbes par famille de construction est la meilleure stratégie de mémorisation.",
+        "Première famille — Verbe + to + BV : agree, refuse, promise, offer, threaten, decide, claim ('The union refused to accept the proposal'). Deuxième famille — Verbe + objet personne + to + BV : advise, ask, beg, encourage, invite, order, persuade, remind, tell, urge, warn ('The teacher encouraged the girls to pursue scientific careers'). Troisième famille — Verbe + V-ing : admit, deny, recommend, regret, suggest ('The suspect denied stealing the equipment' ou 'denied having stolen' pour insister sur l'antériorité).",
+        "Quatrième famille — Verbe + préposition + V-ing (très prisée au BAC) : apologize (to someone) FOR + V-ing ('He apologized for arriving late'), insist ON + V-ing ('She insisted on paying the bill'), complain ABOUT + V-ing, object TO + V-ing, accuse someone OF + V-ing ('They accused him of forging the document'), blame someone FOR + V-ing, congratulate someone ON + V-ing, warn someone AGAINST + V-ing, prevent someone FROM + V-ing. Cinquième famille — Verbe + that-clause : admit, claim, complain, deny, explain, insist, point out, promise, remind (someone), warn (someone).",
+        "Dans la rédaction d'essais (Essay Writing) ou de résumés de textes au BAC, ces verbes introducteurs permettent de citer des experts, des rapports de l'ONU ou des opinions adverses avec une élégance académique remarquable : 'Critics argue that rapid urbanization strains housing, whereas economists point out that cities drive innovation' ; 'Health specialists have repeatedly warned governments against neglecting rural clinics.' Maîtriser ces verbes élève immédiatement le niveau lexical et grammatical de la production écrite."
+      ],
+      "encadres": [
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Rephrasing BAC avec verbes introducteurs avancés",
+          "contenu": "1. 'I'm really sorry I broke your tablet,' said Ousmane.\n-> Ousmane apologized for breaking my tablet.\n2. 'I didn't take the money!' shouted the clerk.\n-> The clerk denied taking (ou: having taken) the money.\n3. 'Don't forget to bring your ID card tomorrow,' Mom told me.\n-> Mom reminded me to bring my ID card the following day.\n4. 'You stole the confidential file!' the manager told the employee.\n-> The manager accused the employee of stealing the confidential file.",
+          "conclusion": "Associez chaque verbe introducteur à sa préposition obligatoire : apologize FOR, accuse OF, congratulate ON, insist ON, warn AGAINST."
+        },
+        {
+          "type": "METHODE",
+          "titre": "Double transformation : passer du discours indirect au discours direct",
+          "contenu": "Au BAC, on peut aussi vous demander de rétablir le discours direct :\nExemple : 'Fatou asked her brother whether he had seen her keys the day before.'\n1. Rétablissez les guillemets et le pronom de 1re/2e personne (her -> my, he -> you).\n2. Avancez le temps d'un cran (had seen -> did you see / have you seen) et rétablissez l'inversion interrogative.\n3. Reconvertissez les marqueurs ('the day before' -> 'yesterday').\nRésultat : Fatou asked her brother, 'Did you see my keys yesterday?'",
+          "conclusion": "Vérifiez toujours la ponctuation du discours direct : virgule avant les guillemets, majuscule au début de la citation, point ou '?' à l'intérieur."
+        }
+      ],
+      "formules": []
     }
   ],
   "exercices": [
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Conversion de déclarations simples",
-      "enonce": "Convert the following direct speech statements into reported speech. The reporting verb must be in the past tense.\n1. Fatou said, 'I am living in a nice apartment in Mermoz.'\n2. The Minister announced, 'We will build three new high schools in Thiès next year.'\n3. 'I have already submitted my homework,' said Babacar to his teacher.",
+      "titre": "Reporting Statements (Backshift, Pronouns & Time Markers)",
+      "enonce": "Turn the following direct statements into reported speech.\n1. Moussa said, 'I work at a renewable energy startup in Diamniadio.'\n2. Awa told her mother, 'I am revising my English notes now.'\n3. The headmaster declared, 'Our school achieved a 92% pass rate last year.'\n4. The delegates announced, 'We have signed a new partnership today.'\n5. Modou promised, 'I will visit you in Saint-Louis next weekend.'\n6. The doctor said, 'You must drink at least two litres of water every day.'",
       "corrige_etapes": [
-        "1. Identifier le verbe introducteur et le temps de la phrase directe. 'am living' est au Present Continuous, il devient 'was living'. 'today' ou le contexte temporel s'ajuste si nécessaire.",
-        "2. Rédiger la première phrase : Fatou said that she was living in a nice apartment in Mermoz.",
-        "3. Pour la deuxième phrase, 'will build' devient 'would build'. 'next year' devient 'the following year'.",
-        "4. Rédiger la deuxième phrase : The Minister announced that they would build three new high schools in Thiès the following year.",
-        "5. Pour la troisième phrase, 'said to his teacher' devient 'told his teacher'. 'have already submitted' devient 'had already submitted'.",
-        "6. Rédiger la troisième phrase : Babacar told his teacher that he had already submitted his homework."
+        "1. 'Moussa said (that) he worked at a renewable energy startup in Diamniadio.' (Present Simple -> Past Simple).",
+        "2. 'Awa told her mother (that) she was revising her English notes then / at that moment.' (Present Continuous -> Past Continuous ; now -> then).",
+        "3. 'The headmaster declared (that) their school had achieved a 92% pass rate the previous year / the year before.' (Past Simple -> Past Perfect ; last year -> the previous year).",
+        "4. 'The delegates announced (that) they had signed a new partnership that day.' (Present Perfect -> Past Perfect ; today -> that day).",
+        "5. 'Modou promised (that) he would visit me/us in Saint-Louis the following weekend.' (will -> would ; next weekend -> the following weekend).",
+        "6. 'The doctor said (that) I/we had to (ou: must) drink at least two litres of water every day.' (must d'obligation -> had to)."
       ],
       "necessite_schema": false
     },
     {
       "numero": 2,
       "type": "Application",
-      "titre": "Traitement des questions directes",
-      "enonce": "Transform these direct questions into reported speech.\n1. The tourist asked the policeman, 'Where is the independence square in Dakar?'\n2. My mother asked me, 'Did you buy mangoes at the local market?'\n3. The examiner asked the candidate, 'Why are you shaking so much?'",
+      "titre": "Reporting Yes/No Questions and Wh-Questions",
+      "enonce": "Report the following questions carefully.\n1. The journalist asked the Minister, 'Is the government planning to build new vocational schools?'\n2. Fatoumata asked her friend, 'Did you enjoy the cultural festival in Kaolack yesterday?'\n3. The examiner asked the candidate, 'Where do you come from?'\n4. My uncle asked me, 'How long have you been studying English?'\n5. The tourist asked the guide, 'What time does the ferry to Gorée leave?'\n6. The teacher asked the class, 'Who wrote this remarkable essay?'",
       "corrige_etapes": [
-        "1. Première phrase : Question ouverte (Wh-). L'introducteur est 'asked'. Le mot interrogatif 'where' est conservé. Le présent 'is' devient le prétérit 'was'. L'ordre devient affirmatif.",
-        "2. Résultat 1 : The tourist asked the policeman where the independence square was in Dakar.",
-        "3. Deuxième phrase : Question fermée (Yes/No). On utilise 'if' ou 'whether'. L'auxiliaire 'did' disparaît et 'buy' passe au Past Perfect ('had bought').",
-        "4. Résultat 2 : My mother asked me if (or whether) I had bought mangoes at the local market.",
-        "5. Troisième phrase : Question ouverte. Le mot 'why' est conservé. Le présent progressif 'are shaking' devient 'were shaking'.",
-        "6. Résultat 3 : The examiner asked the candidate why he or she was shaking so much."
+        "1. 'The journalist asked the Minister if / whether the government was planning to build new vocational schools.' (question fermée -> if/whether + S + V).",
+        "2. 'Fatoumata asked her friend if / whether he/she had enjoyed the cultural festival in Kaolack the day before.' (suppression de 'did', Past Simple -> Past Perfect).",
+        "3. 'The examiner asked the candidate where he/she came from.' (suppression de 'do', Present Simple -> Past Simple).",
+        "4. 'My uncle asked me how long I had been studying English.' (Present Perfect Continuous -> Past Perfect Continuous, ordre S + V).",
+        "5. 'The tourist asked the guide what time the ferry to Gorée left.' (suppression de 'does', Present Simple -> Past Simple).",
+        "6. 'The teacher asked the class who had written that remarkable essay.' ('who' est déjà sujet -> Past Simple devient Past Perfect ; this -> that)."
       ],
       "necessite_schema": false
     },
     {
       "numero": 3,
       "type": "Approfondissement",
-      "titre": "Impératifs et verbes introducteurs nuancés",
-      "enonce": "Rewrite the following sentences using advanced reporting verbs (advise, warn, suggest, apologize, deny).\n1. 'Don't swim in the sea near Gorée Island today; the current is too strong,' said the lifeguard to the children.\n2. 'I am sorry I broke your tablet during the break,' said Penda to her friend.\n3. 'Let us organize a study group for the English exam,' suggested Oumy.",
+      "titre": "Orders, Requests, Advice and Reporting Verbs",
+      "enonce": "Rewrite each sentence using the reporting verb in brackets.\n1. 'Don't cross the flooded bridge!' the policeman shouted at the driver. (warn)\n2. 'Let's organize a clean-up day on the beach this Saturday,' said Khady. (suggest)\n3. 'I am really sorry I missed the rehearsal yesterday,' Ibrahima said. (apologize)\n4. 'I definitely did not leak the exam questions,' the clerk stated. (deny)\n5. 'Could you please check my application form before I submit it?' Aminata said to her teacher. (ask)\n6. 'Well done on winning the regional robotics prize!' the principal told the team. (congratulate)",
       "corrige_etapes": [
-        "1. Première phrase : Il s'agit d'un avertissement ('Don't swim'). On utilise le verbe 'warn'. Structure : warn + object + not to do.",
-        "2. Résultat 1 : The lifeguard warned the children not to swim in the sea near Gorée Island that day because the current was too strong.",
-        "3. Deuxième phrase : Il s'agit d'excuses. On utilise 'apologize for + verb-ing'.",
-        "4. Résultat 2 : Penda apologized to her friend for breaking her tablet during the break.",
-        "5. Troisième phrase : Il s'agit d'une suggestion. On utilise 'suggest + verb-ing'.",
-        "6. Résultat 3 : Oumy suggested organizing a study group for the English exam."
+        "1. 'The policeman warned the driver not to cross the flooded bridge.' (warn + personne + not to + BV).",
+        "2. 'Khady suggested organizing a clean-up day on the beach that Saturday.' (ou: 'Khady suggested that they should organize a clean-up day on the beach that Saturday.').",
+        "3. 'Ibrahima apologized for missing (ou: having missed) the rehearsal the day before.' (apologize for + V-ing).",
+        "4. 'The clerk denied leaking (ou: having leaked) the exam questions.' (deny + V-ing).",
+        "5. 'Aminata asked her teacher to check her application form before she submitted it.' (requête polie -> ask + personne + to + BV + concordance 'submitted').",
+        "6. 'The principal congratulated the team on winning the regional robotics prize.' (congratulate + personne + on + V-ing)."
       ],
       "necessite_schema": false
     },
     {
       "numero": 4,
-      "type": "Sujet_Examen",
-      "titre": "Synthèse BAC - Dialogue rapporté",
-      "enonce": "Read the dialogue below and convert the underlined exchanges into a cohesive paragraph using reported speech.\nDirector: 'Why did you arrive late this morning, Cheikh?'\nCheikh: 'My car broke down on the highway to Rufisque, Sir.'\nDirector: 'Do not let it happen again, or you will face disciplinary action.'",
+      "type": "Approfondissement",
+      "titre": "Reverse Transformation (Indirect to Direct) & Mixed Dialogue",
+      "enonce": "A. Rewrite the following sentences in Direct Speech with proper punctuation.\n1. The farmer explained that the rains had started two weeks earlier.\n2. The officer asked the traveller whether he had anything to declare.\n3. The coach told the players not to underestimate their opponents.\n\nB. Report this short dialogue in a cohesive paragraph.\nJournalist: 'Why did you launch this recycling project in Thiès?'\nMariama: 'I wanted to turn plastic waste into paving stones, and next year we will hire twenty young people.'",
       "corrige_etapes": [
-        "1. Analyser la première réplique (Question ouverte au prétérit). Verbe introducteur : asked. 'Why did you arrive' devient 'why Cheikh had arrived'. 'this morning' devient 'that morning'.",
-        "2. Analyser la deuxième réplique (Déclaration au prétérit). Verbe introducteur : replied / explained. 'My car broke down' devient 'his car had broken down'.",
-        "3. Analyser la troisième réplique (Ordre négatif + menace). Verbe introducteur : warned / ordered. 'Do not let' devient 'not to let'. 'you will face' devient 'he would face'.",
-        "4. Rédiger le paragraphe final en un seul tenant fluide et cohérent.",
-        "5. Texte final : The director asked Cheikh why he had arrived late that morning. Cheikh replied that his car had broken down on the highway to Rufisque. Then, the director warned him not to let it happen again or he would face disciplinary action."
+        "1. The farmer explained, 'The rains started two weeks ago.' (Past Perfect -> Past Simple ; earlier -> ago).",
+        "2. The officer asked the traveller, 'Do you have anything to declare?' (ou 'Have you got anything to declare?').",
+        "3. The coach told the players, 'Don't underestimate your opponents.'",
+        "4. Reported paragraph: The journalist asked Mariama why she had launched that recycling project in Thiès. Mariama replied that she had wanted to turn plastic waste into paving stones and added that the following year they would hire twenty young people."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "BAC Sénégal — Linguistic Competence Complete Task (Reported Speech)",
+      "enonce": "PART A — Rephrasing Direct to Indirect Speech (6 pts)\n1. 'We have been testing this solar irrigation system here since May,' the engineer told reporters.\n-> The engineer told reporters that ___________________________.\n2. 'How did your cooperative finance these new machines?' the visitor asked the president.\n-> The visitor asked the president ___________________________.\n3. 'Please do not park in front of the clinic gate,' the guard told the driver.\n-> The guard asked _________________________________________.\n4. 'Why don't we create an English debate club at school?' Moussa said.\n-> Moussa suggested _______________________________________.\n5. 'I will never forget the support my teachers gave me,' Fatou said.\n-> Fatou declared that _____________________________________.\n6. 'You forged the signature on this contract!' the director told the agent.\n-> The director accused ____________________________________.\n\nPART B — Contextual Gap-Filling (4 pts)\nComplete with the correct reporting verb and form: told, said, asked, warned.\nDuring the career seminar in Dakar, the guest speaker (7) ________ that discipline was the key to academic success. She (8) ________ the students to choose fields aligned with Senegal's future needs and (9) ________ them not to give up when facing obstacles. At the end, several pupils (10) ________ her how they could apply for engineering scholarships.\n\nPART C — Error Correction (2 pts)\nCorrect the reported speech error in each sentence.\n11. He told that he could not attend the conference the following week.\n12. The inspector asked the headmaster where did the new textbooks arrive.",
+      "corrige_etapes": [
+        "PART A — 1. 'The engineer told reporters that they had been testing that solar irrigation system there since May.' (have been testing -> had been testing ; this -> that ; here -> there).",
+        "2. 'The visitor asked the president how his/her cooperative had financed those new machines.' (suppression de 'did', ordre S + V, Past Simple -> Past Perfect, these -> those).",
+        "3. 'The guard asked the driver not to park in front of the clinic gate.' (ask + personne + not to + BV).",
+        "4. 'Moussa suggested creating an English debate club at school.' (ou 'suggested that they should create...').",
+        "5. 'Fatou declared that she would never forget the support her teachers had given her.' (will -> would ; gave -> had given).",
+        "6. 'The director accused the agent of forging (ou: having forged) the signature on that contract.' (accuse + personne + of + V-ing).",
+        "PART B — 7. 'said' (pas de complément de personne avant 'that') | 8. 'told' (suivi de 'the students to...') | 9. 'warned' (suivi de 'them not to...') | 10. 'asked' (introduit une question indirecte 'how they could...').",
+        "PART C — 11. 'He said that he could not attend the conference the following week.' (ou 'He told us that...').",
+        "12. 'The inspector asked the headmaster where the new textbooks had arrived.' (ou 'when the new textbooks had arrived' ; suppression de 'did' et rétablissement de l'ordre S + V)."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "BAC Sénégal — Mini Reading Comprehension & Guided Essay Writing",
+      "enonce": "TEXT:\nAt last week's Youth Climate Summit in Dakar, delegates from across West Africa debated the urgent challenges of urban pollution and coastal erosion. Opening the conference, the chairperson declared that young Africans could no longer wait for external solutions and urged governments to invest directly in green startups. When a journalist asked a delegate from Ziguinchor how local schools were contributing, she replied that pupils had planted over three thousand trees the previous year and explained that they were currently designing solar cookers. Several experts also warned municipalities not to ignore plastic waste management, while student leaders suggested integrating environmental citizenship into every secondary school curriculum.\n\nI. READING COMPREHENSION (4 pts)\n1. What two concrete ecological initiatives did the delegate from Ziguinchor mention?\n2. Rewrite the following sentence from the text in Direct Speech: 'The chairperson declared that young Africans could no longer wait for external solutions.'\n\nII. GUIDED ESSAY WRITING (150–180 words)\nTopic: You attended a conference at your school in Senegal about youth employment and entrepreneurship. Write a report summarizing what the guest speakers said, what questions students asked, and what recommendations were suggested.\nUse at least five varied reporting structures (e.g., declared that, asked whether/how, advised ... to, warned ... not to, suggested + V-ing).",
+      "corrige_etapes": [
+        "I.1. Pupils in Ziguinchor planted over three thousand trees the previous year, and they are currently designing solar cookers.",
+        "I.2. Direct Speech: The chairperson declared, 'Young Africans can no longer wait for external solutions.' (could -> can).",
+        "II. MODEL ESSAY (169 words):\nLast Friday, our secondary school hosted an inspiring conference on youth employment and entrepreneurship in Senegal. Opening the session, a tech founder from Diamniadio declared that academic diplomas alone were no longer sufficient and explained that young graduates had to develop practical digital and communication skills.\nDuring the interactive debate, a Terminale student asked the panel whether banks were willing to finance beginners without collateral. A microfinance representative replied that new public funds had been created the previous year to support viable projects. Another pupil asked how students could turn local agricultural products into profitable businesses. A female entrepreneur from Thiès explained that she had started by processing local fruit juices with modest savings.\nBefore closing, the speakers advised students to learn English and financial literacy seriously, and warned them not to give up after an initial failure. Finally, the headmaster suggested creating an entrepreneurship club at school so that learners could test their ideas collaboratively."
       ],
       "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "What happens to the Present Simple tense in direct speech when it is converted to reported speech after a past reporting verb?",
+      "question": "Report accurately: 'I saw your brother yesterday,' Aminata told me.",
       "options": [
-        "It remains in the Present Simple.",
-        "It changes to the Past Simple.",
-        "It changes to the Present Perfect.",
-        "It changes to the Future Simple."
+        "Aminata told me she saw my brother yesterday.",
+        "Aminata told me she had seen my brother the day before.",
+        "Aminata said me she had seen my brother the day before.",
+        "Aminata told me she has seen my brother the day before."
       ],
       "correctIndex": 1,
-      "explanation": "When the reporting verb is in the past tense, a tense backshift occurs, transforming the Present Simple into the Past Simple."
+      "explanation": "Past Simple ('saw') recule au Past Perfect ('had seen'), 'your' devient 'my', et 'yesterday' devient 'the day before'."
     },
     {
-      "question": "How do you transform a Yes/No question into reported speech?",
+      "question": "Which sentence uses 'say' or 'tell' correctly?",
       "options": [
-        "By using the wh- word directly.",
-        "By keeping the auxiliary verb inversion.",
-        "By using 'if' or 'whether' followed by affirmative word order.",
-        "By using the infinitive 'to'."
+        "He told that the bus was late.",
+        "She said me that she was tired.",
+        "He told us that the bus was late.",
+        "She told to me that she was tired."
       ],
       "correctIndex": 2,
-      "explanation": "Yes/No questions require the use of 'if' or 'whether' and the switch back to a standard subject-verb affirmative word order."
+      "explanation": "'tell' exige un complément d'objet personne direct sans 'to' ('told us that...')."
     },
     {
-      "question": "Convert this direct command: 'Study your books!' she told him.",
+      "question": "Report the question: 'Do you live in Rufisque?' she asked him.",
       "options": [
-        "She told him that he studies his books.",
-        "She told him to study his books.",
-        "She told him if he studied his books.",
-        "She told him studying his books."
+        "She asked him if did he live in Rufisque.",
+        "She asked him if he lived in Rufisque.",
+        "She asked him that he lived in Rufisque.",
+        "She asked him did he live in Rufisque."
       ],
       "correctIndex": 1,
-      "explanation": "Direct commands and imperatives are reported using the structure: reporting verb + object + infinitive ('to study')."
+      "explanation": "Question fermée -> 'if' + Sujet + Verbe reculé au Past Simple, sans auxiliaire 'do/did'."
     },
     {
-      "question": "Which reporting verb is best suited to express an apology in reported speech?",
+      "question": "Report the Wh-question: 'Where did you put the keys?' my father asked.",
       "options": [
-        "Deny",
-        "Threaten",
-        "Apologize",
-        "Promise"
+        "My father asked where had I put the keys.",
+        "My father asked where did I put the keys.",
+        "My father asked where I had put the keys.",
+        "My father asked if where I had put the keys."
       ],
       "correctIndex": 2,
-      "explanation": "The verb 'apologize' (followed by 'for' + gerund) is specifically used to report apologies."
+      "explanation": "Ordre affirmatif Sujet + Verbe obligatoire ('where I had put') et backshift du Past Simple au Past Perfect."
     },
     {
-      "question": "What is the correct reported form of 'tomorrow' in indirect speech?",
+      "question": "Which sentence correctly reports a negative command?",
       "options": [
-        "The next day or the following day",
-        "Yesterday",
-        "That day",
-        "The previous day"
+        "The doctor told him to not smoke.",
+        "The doctor told him not to smoke.",
+        "The doctor said him not to smoke.",
+        "The doctor told him do not smoke."
+      ],
+      "correctIndex": 1,
+      "explanation": "L'ordre négatif suit toujours le schéma : tell + personne + NOT TO + Base Verb."
+    },
+    {
+      "question": "Choose the grammatically correct sentence with 'suggest':",
+      "options": [
+        "Moussa suggested us to revise together.",
+        "Moussa suggested to revise together.",
+        "Moussa suggested revising together.",
+        "Moussa suggested me revising together."
+      ],
+      "correctIndex": 2,
+      "explanation": "'suggest' ne s'emploie jamais avec 'personne + to + BV' : on utilise 'suggest + V-ing' ou 'suggest that + S + (should) + BV'."
+    },
+    {
+      "question": "In reported speech after a past reporting verb, 'tomorrow' usually becomes:",
+      "options": [
+        "the previous day",
+        "that day",
+        "the following day",
+        "the day before"
+      ],
+      "correctIndex": 2,
+      "explanation": "'tomorrow' devient 'the following day' ou 'the next day'."
+    },
+    {
+      "question": "Report using the right preposition: 'I'm sorry I broke the vase,' he said.",
+      "options": [
+        "He apologized to break the vase.",
+        "He apologized for breaking the vase.",
+        "He apologized of breaking the vase.",
+        "He apologized on breaking the vase."
+      ],
+      "correctIndex": 1,
+      "explanation": "Le verbe 'apologize' se construit toujours avec 'for + V-ing'."
+    },
+    {
+      "question": "Which sentence correctly preserves a general scientific truth?",
+      "options": [
+        "The teacher explained that water boils at 100 degrees Celsius.",
+        "The teacher asked that water boiled at 100 degrees Celsius.",
+        "The teacher told that water boils at 100 degrees Celsius.",
+        "The teacher warned water to boil at 100 degrees Celsius."
       ],
       "correctIndex": 0,
-      "explanation": "Time expressions shift in reported speech. 'Tomorrow' changes to 'the following day' or 'the next day'."
+      "explanation": "Pour une loi scientifique ou vérité générale, le Present Simple peut être conservé même après un verbe introducteur au passé."
     },
     {
-      "question": "Choose the correct indirect speech for: He said, 'I have visited Saint-Louis.'",
+      "question": "Report the modal sentence: 'I can finish the report tonight,' she said.",
       "options": [
-        "He said that he has visited Saint-Louis.",
-        "He said that he visited Saint-Louis.",
-        "He said that he had visited Saint-Louis.",
-        "He said that he would visit Saint-Louis."
+        "She said she can finish the report tonight.",
+        "She said she could finish the report that night.",
+        "She said she would finish the report that night.",
+        "She said she had finished the report that night."
       ],
-      "correctIndex": 2,
-      "explanation": "The Present Perfect ('have visited') backshifts to the Past Perfect ('had visited')."
+      "correctIndex": 1,
+      "explanation": "'can' recule en 'could', et 'tonight' devient 'that night'."
+    },
+    {
+      "question": "Choose the correct reporting structure for 'deny':",
+      "options": [
+        "He denied to take the money.",
+        "He denied taking the money.",
+        "He denied for taking the money.",
+        "He denied me taking the money."
+      ],
+      "correctIndex": 1,
+      "explanation": "'deny' est suivi directement d'un gérondif (V-ing) ou d'une proposition 'that...'."
+    },
+    {
+      "question": "Convert back to Direct Speech: 'She asked me what my favourite subject was.'",
+      "options": [
+        "She asked me, 'What my favourite subject is?'",
+        "She asked me, 'What is your favourite subject?'",
+        "She asked me, 'What was my favourite subject?'",
+        "She asked me, 'Is what your favourite subject?'"
+      ],
+      "correctIndex": 1,
+      "explanation": "Au discours direct, on rétablit l'inversion interrogative ('What is...'), le présent ('is') et le possessif de 2e personne ('your')."
     }
   ],
   "fiche_memo": [
-    "Reporting statements: Use 'that' (optional) and apply tense backshift (Present -> Past, Past -> Past Perfect).",
-    "Reporting Yes/No questions: Use 'if' or 'whether' + subject + verb (affirmative order).",
-    "Reporting Wh- questions: Keep the wh- word + subject + verb (no auxiliary inversion like do/did).",
-    "Reporting imperatives: Transform the verb into an infinitive (to + verb or not to + verb).",
-    "Time & Place shifts: now -> then, here -> there, today -> that day, yesterday -> the day before, tomorrow -> the following day.",
-    "Advanced verbs: Use specialized verbs like 'suggest + -ing', 'deny + -ing', 'warn + object + not to'."
+    "Si le verbe introducteur est au présent ('says'), aucun changement de temps ; s'il est au passé ('said/told'), appliquer le backshift.",
+    "Backshift : Present -> Past | Past Simple / Present Perfect -> Past Perfect | will -> would | can -> could | may -> might | must -> had to.",
+    "Marqueurs : today -> that day | yesterday -> the day before | tomorrow -> the following day | now -> then | ago -> before | here -> there | this -> that.",
+    "SAY (that) / SAY to someone (that) vs TELL someone (that) — jamais 'told that' ni 'said me'.",
+    "Questions rapportées : IF/WHETHER (Yes/No) ou mot Wh- + SUJET + VERBE reculé (supprimer do/does/did, jamais d'inversion, pas de '?').",
+    "Ordres et demandes : tell / ask / advise / warn / remind + personne + (not) to + BV.",
+    "SUGGEST : jamais 'suggest someone to...' -> utiliser 'suggest + V-ing' ou 'suggest that + S + (should) + BV'.",
+    "Verbes introducteurs + préposition + V-ing : apologize FOR, accuse OF, congratulate ON, insist ON, warn AGAINST."
   ],
   "lexique": [
     {
-      "terme": "Reported Speech",
-      "definition": "A structure used to communicate what someone else said without using their exact words (also known as Indirect Speech)."
-    },
-    {
-      "terme": "Direct Speech",
-      "definition": "The exact words spoken by a person, usually enclosed in quotation marks."
-    },
-    {
-      "terme": "Tense Backshift",
-      "definition": "The grammatical process of moving verb tenses one step further into the past when reporting speech after a past reporting verb."
+      "terme": "Backshift",
+      "definition": "Recul systématique d'un cran vers le passé du temps verbal dans la proposition rapportée lorsque le verbe introducteur est au passé."
     },
     {
       "terme": "Reporting Verb",
-      "definition": "A verb used to introduce reported speech, such as 'say', 'tell', 'ask', 'warn', or 'suggest'."
+      "definition": "Verbe introducteur (say, tell, ask, explain, advise, warn, deny, suggest, apologize) qui indique la manière dont une parole est rapportée."
     },
     {
-      "terme": "Inversion",
-      "definition": "The reversal of the normal word order of a subject and auxiliary verb, which is removed in reported questions."
+      "terme": "Yes/No Reported Question",
+      "definition": "Question fermée rapportée au discours indirect à l'aide de 'if' ou 'whether' suivi de l'ordre affirmatif Sujet + Verbe."
     },
     {
-      "terme": "Subordinate Clause",
-      "definition": "A clause that depends on a main clause, introduced in reported speech by conjunctions like 'that', 'if', or wh- words."
+      "terme": "Wh- Reported Question",
+      "definition": "Question ouverte rapportée en conservant le mot interrogatif (where, why, how...) suivi directement de Sujet + Verbe sans do/does/did."
+    },
+    {
+      "terme": "Deictic Shift",
+      "definition": "Adaptation obligatoire des pronoms personnels, possessifs et adverbes de temps et de lieu (now -> then, here -> there, yesterday -> the day before)."
+    },
+    {
+      "terme": "Say vs Tell",
+      "definition": "Distinction syntaxique fondamentale : 'tell' exige un complément de personne direct ('told me'), tandis que 'say' s'emploie sans objet personne direct."
+    },
+    {
+      "terme": "Reported Imperative",
+      "definition": "Rapport d'un ordre, conseil ou interdiction à l'aide d'un infinitif : 'verb + person + (not) to + Base Verb'."
+    },
+    {
+      "terme": "Gerund Reporting Pattern",
+      "definition": "Construction de certains verbes introducteurs suivis de V-ing (suggest, deny, admit) ou d'une préposition + V-ing (apologize for, accuse of)."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Questions",
+      "front": "Quelle est l'erreur dans 'He asked me where did I live' ?",
+      "back": "Dans une question rapportée, on supprime 'did' et on rétablit l'ordre affirmatif S + V avec backshift : 'He asked me where I lived.'"
+    },
+    {
+      "tag": "Piège BAC",
+      "front": "Pourquoi 'She suggested me to buy this book' est-elle fausse ? Donne deux corrections.",
+      "back": "'suggest' n'admet jamais 'personne + to + BV'.\nCorrections : 'She suggested buying that book.' OU 'She suggested that I (should) buy that book.'"
+    },
+    {
+      "tag": "Say vs Tell",
+      "front": "Complète correctement avec 'said' ou 'told' : 1) He ___ me the truth. 2) He ___ that he was ready.",
+      "back": "1) He TOLD me the truth. (objet personne direct)\n2) He SAID that he was ready. (pas d'objet personne direct)."
+    },
+    {
+      "tag": "Marqueurs Temps",
+      "front": "Comment deviennent 'yesterday', 'tomorrow' et 'two days ago' au discours indirect au passé ?",
+      "back": "yesterday -> the day before / the previous day\ntomorrow -> the next day / the following day\ntwo days ago -> two days before / earlier."
+    },
+    {
+      "tag": "Ordres Négatifs",
+      "front": "Rapporte l'ordre : The teacher told us, 'Don't forget your calculators.'",
+      "back": "'The teacher told us not to forget our calculators.' (Toujours 'not to + BV', jamais 'to not')."
+    },
+    {
+      "tag": "Verbes Prépositionnels",
+      "front": "Quelle préposition suit chacun de ces verbes introducteurs : apologize ___, accuse someone ___, congratulate someone ___ ?",
+      "back": "apologize FOR + V-ing | accuse someone OF + V-ing | congratulate someone ON + V-ing."
     }
   ],
   "metadata_future": {
     "wolof_pret": false
-  },
-  "partie": "Programme officiel",
-  "resume_court": "Ce chapitre aborde de manière approfondie les règles du discours indirect (Reported Speech) en anglais, couvrant la transformation des déclarations, des questions (fermées et ouvertes), des ordres, ainsi que l'utilisation de verbes introducteurs avancés et le recul des temps."
+  }
 }

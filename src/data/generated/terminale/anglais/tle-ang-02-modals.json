@@ -6,262 +6,457 @@
   "numero_chapitre": 2,
   "titre_chapitre": "Modal Auxiliaries in Present and Past",
   "duree_heures": 4,
+  "partie": "Part I — Linguistic Competence",
+  "resume_court": "Étude approfondie des auxiliaires modaux au présent et au passé (can, could, may, might, must, have to, should, ought to, needn't) : capacité, permission, obligation, interdiction, conseil, déduction logique (certainty/possibility) et modaux parfaits (modal + have + participe passé) pour le regret et la critique au passé.",
   "objectifs_pedagogiques": [
-    "Use modals accurately for obligation, prohibition, permission and probability",
-    "Distinguish mustn't (prohibition) from don't have to / needn't (no obligation)",
-    "Master modal + have + past participle for past deduction and regret"
+    "Maîtriser les règles syntaxiques invariables des auxiliaires modaux et leurs équivalents périphrastiques (be able to, have to, be allowed to).",
+    "Distinguer avec rigueur l'obligation (must / have to), l'interdiction (mustn't) et l'absence d'obligation (don't have to / needn't).",
+    "Exprimer différents degrés de certitude et de probabilité au présent comme au passé grâce aux modaux épistémiques (must, may, might, could, can't).",
+    "Employer les modaux parfaits (should have, ought to have, needn't have, could have, must have, can't have) dans les exercices de rephrasing du BAC.",
+    "Nuancer une argumentation en Essay Writing grâce à un usage précis et académique des modaux (hedging, recommandations, critiques)."
   ],
   "prerequis": [
-    "Basic auxiliary verbs in English (do, be, have)",
-    "Present simple and past simple structures",
-    "Infinitive forms without 'to'"
+    "Maîtrise de la forme de base (Base Verb) et des participes passés des verbes réguliers et irréguliers.",
+    "Capacité à distinguer un auxiliaire d'un verbe lexical dans la formation de la négation et de l'interrogation.",
+    "Connaissance de base des notions d'obligation, de permission et de conseil en anglais."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Choose the correct sentence expressing lack of obligation:",
+      "options": [
+        "Candidates must not bring a dictionary because it is optional.",
+        "Candidates do not have to wear a uniform on Saturday.",
+        "Candidates cannot to leave the room early.",
+        "Candidates should not have to pay for free textbooks."
+      ],
+      "correctIndex": 1,
+      "explanation": "'do not have to' (ou 'needn't') exprime l'absence d'obligation, tandis que 'must not' exprime une interdiction stricte. De plus, un modal pur n'est jamais suivi de 'to'."
+    },
+    {
+      "question": "Complete the logical deduction in the past: 'Awa passed the exam with top marks; she ________ very hard.'",
+      "options": [
+        "must study",
+        "must have studied",
+        "should study",
+        "can have studied"
+      ],
+      "correctIndex": 1,
+      "explanation": "Pour une quasi-certitude portant sur un événement passé, on emploie 'must have + participe passé' (must have studied)."
+    },
+    {
+      "question": "Identify the sentence that expresses regret or criticism about a past mistake:",
+      "options": [
+        "You must revise before the mock exam.",
+        "You should have revised before the mock exam.",
+        "You might revise before the mock exam.",
+        "You had to revise before the mock exam."
+      ],
+      "correctIndex": 1,
+      "explanation": "'should have + participe passé' exprime un regret ou un reproche face à une action qui aurait dû être faite dans le passé mais ne l'a pas été."
+    }
   ],
   "sections": [
     {
-      "titre": "1. Introduction to Modal Auxiliaries and Present Modals",
+      "titre": "1. Syntaxe des modaux et modaux de capacité et de permission",
       "explication_complete": [
-        "Modal auxiliaries are special verbs that provide additional information about the function of the main verb that follows it. They have a great variety of communicative functions, such as expressing certainty, possibility, obligation, or permission. Unlike lexical verbs, modals do not take an 's' in the third person singular, they do not require 'do' to form negatives and interrogatives, and they are always followed by the base form of a verb (the bare infinitive).",
-        "In the context of the Senegalese Baccalaureate examination, mastery of modal auxiliaries in the present tense is crucial for reading comprehension, essay writing, and grammatical transformation exercises. Candidates are frequently tested on their ability to select the appropriate modal according to the degree of certainty or the exact nature of the social obligation implied in a given context."
+        "Les auxiliaires modaux purs (can, could, may, might, must, shall, should, will, would) obéissent à quatre règles grammaticales invariables qui les distinguent radicalement des verbes ordinaires. Premièrement, ils ne prennent jamais de -s à la troisième personne du singulier ('She must attend', jamais 'She musts'). Deuxièmement, ils sont toujours suivis directement de la base verbale sans 'to' ('He can speak Wolof and English', jamais 'He can to speak' ; seule exception semi-modale : 'ought to'). Troisièmement, ils forment eux-mêmes la négation et l'interrogation sans jamais recourir à l'auxiliaire DO ('Must we submit this today?', jamais 'Do we must...'). Quatrièmement, ils sont défectifs : ils n'ont ni infinitif, ni participe passé, ni futur propre ('will can' et 'will must' sont des fautes graves).",
+        "Pour pallier le caractère défectif des modaux à certains temps (futur, Present Perfect, infinitif), l'anglais recourt à des équivalents périphrastiques : BE ABLE TO remplace CAN/COULD ('Next year, graduates will be able to apply online' ; 'She has been able to finance her business'), HAVE TO remplace MUST ('Students will have to register before May'), et BE ALLOWED TO ou BE PERMITTED TO remplace CAN/MAY pour la permission ('Candidates were not allowed to use mobile phones').",
+        "Pour exprimer la capacité au passé, une nuance essentielle échappe souvent aux candidats francophones : COULD exprime une capacité générale dans le passé ('When he was ten, Modou could swim across the river'), tandis que pour une réussite ponctuelle survenue lors d'une occasion précise et difficile dans le passé, l'anglais préfère WAS/WERE ABLE TO ou MANAGED TO ('Despite the heavy rain, the driver was able to reach Kaolack on time', et non 'could reach'). En revanche, à la forme négative, COULDN'T convient dans tous les cas ('The bus broke down, so they couldn't arrive on time').",
+        "En matière de permission et de requêtes polies, le registre de langue oriente le choix : CAN est courant et familier ('Can I borrow your notes?'), COULD est plus poli et courtois ('Could you explain this rule again?'), et MAY est formel ou académique ('May I submit an additional sheet?'). Dans les essais ou lettres formelles du BAC (Formal Letter), privilégier 'could', 'may' et 'would' renforce immédiatement la qualité pragmatique du discours."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "General Rules for Modal Auxiliaries",
-          "contenu": "Modals never change form (no -ed, no -ing, no -s). They are followed directly by a bare infinitive (infinitive without 'to'), except for 'ought to', 'have to', and 'be supposed to'."
+          "titre": "Les quatre règles d’or des auxiliaires modaux purs",
+          "contenu": "1. Invariables : pas de -s à he/she/it (She can, He must).\n2. Suivis de la Base Verbale sans 'to' (must go, should study ; exception : ought to + BV).\n3. Pas d'auxiliaire DO/DID : négation directe (cannot / mustn't / shouldn't) et inversion directe (Could you...? Should they...?).\n4. Jamais deux modaux côte à côte : on remplace le second par son équivalent périphrastique (will be able to, will have to, might be allowed to).",
+          "conclusion": "Toute forme comme 'will can', 'to must', 'does she can' ou 'musts' est immédiatement sanctionnée au Baccalauréat."
         },
-        {
-          "type": "METHODE",
-          "titre": "Choosing the Right Modal for Present Obligation",
-          "contenu": "To express internal or external obligation in the present, distinguish between 'must' (speaker's authority or strong necessity) and 'have to' (external rules, laws, or institutional obligations)."
-        }
-      ],
-      "formules": [
-        "Subject + Modal + Base Verb (e.g., You must study hard.)",
-        "Subject + Modal + not + Base Verb (e.g., You shouldn't waste time.)"
-      ]
-    },
-    {
-      "titre": "2. Prohibition versus Absence of Obligation",
-      "explication_complete": [
-        "One of the most common pitfalls for students taking the terminale English examination is confusing prohibition with the complete absence of obligation. In English, these two notions are expressed by distinctly different structures that must not be interchanged under any circumstances.",
-        "Prohibition implies that an action is strictly forbidden by a rule, a law, or an authority figure. It is expressed using 'mustn't' or 'can't'. On the other hand, absence of obligation (or lack of necessity) indicates that an action is optional; the person is free to do it or not. This is conveyed using 'don't have to', 'doesn't have to', or 'needn't'."
-      ],
-      "encadres": [
         {
           "type": "ATTENTION",
-          "titre": "Mustn't vs Don't have to",
-          "contenu": "'Mustn't' means it is forbidden (You mustn't park here). 'Don't have to' means it is not necessary, you have a choice (You don't have to wash the car today, it's going to rain)."
-        },
-        {
-          "type": "EXEMPLE_RESOLU",
-          "titre": "Grammar Transformation Example",
-          "contenu": "Sentence: It is not necessary for us to wear uniforms on Wednesday. Transformation: We don't have to wear uniforms on Wednesday. (Do not use 'mustn't')."
+          "titre": "Capacité au passé : 'Could' vs 'Was able to / Managed to'",
+          "contenu": "Capacité générale durable dans le passé : 'Before his injury, Sadio could run 100 metres in 11 seconds.' (COULD correct).\nRéussite ponctuelle précise dans le passé (phrase affirmative) : 'Yesterday, the firefighters were able to / managed to save the market stalls.' (Éviter 'could save').\nForme négative (générale ou ponctuelle) : 'They couldn't open the locked gate.' (COULDN'T toujours correct).",
+          "conclusion": "Retenez le réflexe : succès ponctuel affirmatif dans le passé = was/were able to ou managed to."
         }
       ],
-      "formules": [
-        "Prohibition: Subject + mustn't / can't + Base Verb",
-        "No Obligation: Subject + don't / doesn't have to / needn't + Base Verb"
-      ]
+      "formules": []
     },
     {
-      "titre": "3. Modals of Deduction in the Present",
+      "titre": "2. Obligation, absence d'obligation, interdiction et conseil",
       "explication_complete": [
-        "When speakers make logical deductions or draw conclusions based on available evidence in the present moment, they use specific modal auxiliaries. The choice of the modal depends entirely on the degree of certainty the speaker holds regarding the situation.",
-        "When the speaker is almost certain that something is true, 'must' is employed. Conversely, when the speaker believes something is impossible, 'can't' or 'couldn't' is used. For situations that are possible but uncertain, 'may', 'might', or 'could' are the appropriate choices."
+        "L'expression de l'obligation repose sur deux formes complémentaires : MUST et HAVE TO. Au présent affirmatif, MUST traduit traditionnellement une obligation interne ou morale ressentie par le locuteur ('I must revise seriously to honour my parents'), une forte recommandation personnelle, ou une règle officielle écrite ('Candidates must write their index number on every sheet'). HAVE TO exprime plutôt une obligation externe imposée par les circonstances, la loi ou une autorité extérieure ('In Senegal, civil servants have to wear formal attire for official ceremonies'). Au passé et au futur, MUST n'existant pas pour l'obligation, HAD TO et WILL HAVE TO prennent systématiquement le relais ('Yesterday, we had to walk because of the strike').",
+        "Le piège le plus célèbre du BAC d'anglais concerne la forme négative de MUST et HAVE TO, car leurs sens deviennent totalement opposés. MUST NOT (mustn't) exprime une interdiction formelle ('Students must not cheat during the Baccalauréat' = Il est strictement interdit de tricher). À l'inverse, DO NOT / DOES NOT HAVE TO et NEED NOT (needn't) expriment l'absence d'obligation ou de nécessité ('You don't have to buy the book; it is available in the library' = Tu n'es pas obligé d'acheter le livre, c'est facultatif). Confondre 'mustn't' et 'don't have to' produit un contresens total.",
+        "Au passé, il existe une distinction subtile mais très appréciée en Terminale entre DIDN'T NEED TO + BV (ou DIDN'T HAVE TO + BV) et NEEDN'T HAVE + participe passé. 'She didn't need to bring water' indique que ce n'était pas nécessaire, et en général elle ne l'a pas fait. En revanche, 'She needn't have brought water' signifie qu'elle a bel et bien apporté de l'eau, mais que cet effort s'est révélé inutile après coup ('She needn't have worried; the exam was fair').",
+        "Pour donner un conseil, formuler une recommandation ou exprimer un devoir moral, on utilise SHOULD ou OUGHT TO (+ Base Verb), qui sont quasi synonymes, 'ought to' étant légèrement plus formel et insistant sur le devoir éthique ('Governments should / ought to invest more in rural clinics'). À la forme négative, 'shouldn't' est beaucoup plus usuel que 'ought not to'. Dans un essai argumentatif du BAC, SHOULD est le modal par excellence pour proposer des solutions constructives sans paraître trop autoritaire."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "Present Deduction Scale",
-          "contenu": "100% certainty (affirmative) = Must (He must be tired after working in Dakar all day). 100% certainty (negative) = Can't / Couldn't (She can't be French; she speaks Wolof fluently). 50% uncertainty = May / Might / Could (It might rain this afternoon)."
-        }
-      ],
-      "formules": [
-        "Affirmative Deduction: Subject + must + be / base verb",
-        "Negative Deduction: Subject + can't + be / base verb"
-      ]
-    },
-    {
-      "titre": "4. Past Modals: Deduction, Regret, and Criticism",
-      "explication_complete": [
-        "To speculate about past events or express attitudes toward actions that happened or failed to happen in the past, English uses modal auxiliaries followed by the auxiliary 'have' and a past participle (Modal + have + past participle).",
-        "Past deductions follow the same logical scale as present deductions: 'must have + past participle' indicates a logical conclusion about a past event, while 'can't have / couldn't have + past participle' indicates that a past event was impossible. Furthermore, structures like 'should have + past participle' express past regret or criticism regarding a missed opportunity or a poor decision."
-      ],
-      "encadres": [
-        {
-          "type": "METHODE",
-          "titre": "Analyzing Past Scenarios in Exam Papers",
-          "contenu": "Identify the time marker in the sentence. If the event occurred yesterday or last year and requires a logical conclusion, immediately switch to 'modal + have + past participle'."
+          "titre": "Opposition vitale : Mustn't vs Don't have to / Needn't",
+          "contenu": "Obligation : must / have to -> 'You must respect traffic lights.'\nInterdiction absolue : mustn't / cannot / be not allowed to -> 'Drivers mustn't use their phones while driving.'\nAbsence d'obligation (facultatif) : don't have to / doesn't have to / needn't -> 'Passengers don't have to print their e-tickets.'\nPassé d'obligation : had to -> 'She had to wake up at 5 a.m.'",
+          "conclusion": "En français, 'Il ne faut pas' (interdiction) = MUSTN'T ; 'Il n'est pas nécessaire de' = DON'T HAVE TO / NEEDN'T."
         },
         {
           "type": "EXEMPLE_RESOLU",
-          "titre": "Exam Style Transformation",
-          "contenu": "Context: It was a mistake for Fatou to spend all her savings on clothes. Answer: Fatou shouldn't have spent all her savings on clothes."
+          "titre": "Rephrasing BAC : 'Didn't need to' vs 'Needn't have'",
+          "contenu": "Énoncé : It was unnecessary for Moussa to take a taxi because his uncle drove him, yet he had already paid for one.\nTransformation : Moussa needn't have paid for a taxi.\nJustification : L'action a été accomplie alors qu'elle n'était pas nécessaire -> needn't have + participe passé.\nAutre exemple : Entry to the museum was free, so we didn't pay.\nTransformation : We didn't have to / didn't need to pay for entry to the museum.",
+          "conclusion": "Vérifiez toujours dans le contexte si l'action inutile a été réellement faite (needn't have + PP) ou non (didn't need to + BV)."
         }
       ],
-      "formules": [
-        "Past Deduction: Subject + must have + Past Participle",
-        "Past Regret: Subject + should have / ought to have + Past Participle",
-        "Unrealized Possibility: Subject + could have / might have + Past Participle"
-      ]
+      "formules": []
+    },
+    {
+      "titre": "3. Modaux épistémiques : certitude, probabilité et déduction logique",
+      "explication_complete": [
+        "En plus d'exprimer des attitudes sociales (obligation, permission, conseil), les auxiliaires modaux servent à évaluer le degré de vérité ou de probabilité d'un fait : c'est leur valeur épistémique (déduction logique). Cette fonction est omniprésente dans les épreuves de compréhension et de grammaire du Baccalauréat, où l'on demande souvent de reformuler une phrase contenant 'I am sure that...', 'Perhaps...', 'It is impossible that...' à l'aide d'un modal approprié.",
+        "Au présent, l'échelle de certitude s'organise clairement du plus certain au moins certain. Pour une quasi-certitude positive (95 % de certitude fondée sur des preuves), on emploie MUST (+ Base Verb ou BE + V-ing pour une action en cours) : 'The lights are on in the headmaster's office; he must be working late.' Pour une quasi-certitude négative (impossibilité logique), le contraire de MUST n'est JAMAIS MUSTN'T, mais CAN'T (ou COULDN'T) : 'That can't be Fatou at the gate; she is in Ziguinchor today!' (dire 'That mustn't be Fatou' est un solécisme grave).",
+        "Pour une possibilité incertaine (environ 30 % à 50 %), on emploie MAY, MIGHT ou COULD (+ Base Verb ou BE + V-ing) : 'The bus may / might / could be delayed because of the rain.' Entre les trois, MAY suggère une probabilité légèrement plus forte que MIGHT ou COULD. Attention à la forme négative : 'may not' et 'might not' expriment la possibilité que quelque chose ne soit pas vrai ('He might not know the new schedule'), tandis que 'couldn't' exprime l'impossibilité logique comme 'can't'.",
+        "Pour exprimer une attente logique raisonnable (environ 80 %, 'normalement / devrait'), on utilise SHOULD ou OUGHT TO : 'The train left Rufisque ten minutes ago, so it should arrive in Dakar any minute now.' Dans l'écriture académique (Essay Writing), l'utilisation maîtrisée de 'may', 'might' et 'could' permet de nuancer une thèse (technique du hedging) : au lieu d'une affirmation brutale ('Social media destroys youth culture'), on écrira plus finement ('Unregulated social media may weaken traditional values if left unchecked')."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Échelle des modaux de déduction au présent",
+          "contenu": "Certitude positive (I am sure it is...) -> MUST + BV / BE + V-ing ('He must be exhausted.')\nAttente logique (It is expected to...) -> SHOULD / OUGHT TO + BV ('The parcel should arrive today.')\nPossibilité (Perhaps / Maybe / It is possible...) -> MAY / MIGHT / COULD + BV ('She might be at the library.')\nImpossibilité logique (I am sure it is NOT...) -> CAN'T + BV / BE + V-ing ('You can't be serious!')",
+          "conclusion": "Règle d'or du BAC : le contraire déductif de MUST est toujours CAN'T, jamais MUSTN'T."
+        },
+        {
+          "type": "METHODE",
+          "titre": "Méthode de rephrasing pour les phrases de déduction",
+          "contenu": "1. Repérez l'indice de certitude dans la phrase source : 'I am certain / Obviously' (-> must), 'Perhaps / Possibly / It is likely' (-> may/might/could), 'It is impossible / I am sure... not' (-> can't).\n2. Identifiez le repère temporel du fait déduit : présent simple (-> modal + BV), présent en cours (-> modal + be + V-ing), passé (-> modal + have + PP).\n3. Supprimez l'expression d'origine ('Perhaps', 'I am sure') pour éviter la redondance : ne jamais écrire 'Maybe he might come'.",
+          "conclusion": "Ne cumulez jamais un adverbe de doute ('perhaps', 'maybe') avec un modal de doute ('may', 'might')."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "4. Les modaux parfaits (Modal + Have + Participe Passé) : passé, regret et critique",
+      "explication_complete": [
+        "Pour projeter une déduction logique, un regret, un reproche ou une occasion manquée dans le passé, l'anglais utilise la structure dite du modal parfait : MODAL + HAVE + PAST PARTICIPLE. Cette structure est l'un des marqueurs les plus nets du niveau Terminale et apparaît très régulièrement dans les exercices de transformation (Rephrasing) et de comblement de lacunes (Gap-filling) du Baccalauréat sénégalais.",
+        "Dans le domaine de la déduction sur le passé, MUST HAVE + PP exprime une quasi-certitude concernant un fait révolu ('The streets of Dakar are soaked; it must have rained heavily during the night'). CAN'T HAVE + PP (ou COULDN'T HAVE + PP) exprime l'impossibilité logique dans le passé ('Ibrahima can't have stolen the laptop; he was in Thiès all weekend'). MAY HAVE / MIGHT HAVE / COULD HAVE + PP expriment une hypothèse ou une possibilité passée ('She didn't answer her phone; she might have left it in the classroom').",
+        "Dans le domaine du jugement moral, du regret et de la critique, SHOULD HAVE + PP et OUGHT TO HAVE + PP expriment une action qui aurait dû être accomplie dans le passé mais qui ne l'a pas été ('You should have revised irregular verbs before the exam' = Tu aurais dû réviser, mais tu ne l'as pas fait). À la forme négative, SHOULDN'T HAVE + PP reproche une action qui a été faite à tort ('The factory shouldn't have dumped waste into the bay').",
+        "Enfin, COULD HAVE + PP possède une seconde valeur très fréquente : exprimer une possibilité non réalisée dans le passé ('He could have become a professional footballer, but he chose engineering' = Il aurait pu devenir footballeur). De même, MIGHT HAVE + PP peut exprimer un léger reproche ('You might have told me the meeting was cancelled!'). En Essay Writing, mobiliser 'should have + PP' ou 'could have + PP' permet d'analyser des erreurs historiques, environnementales ou économiques avec une grande finesse analytique."
+      ],
+      "encadres": [
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Tableau des transformations avec Modal + Have + PP",
+          "contenu": "1. Certitude passée : 'I am sure they missed the ferry.' -> 'They must have missed the ferry.'\n2. Impossibilité passée : 'It is impossible that Awa forgot her ID card.' -> 'Awa can't have forgotten her ID card.'\n3. Possibilité passée : 'Perhaps the message got lost.' -> 'The message may / might have got lost.'\n4. Regret / Reproche : 'It was wrong of him to ignore the warning.' -> 'He shouldn't have ignored the warning.'\n5. Action inutile faite : 'You bought extra bread, which was unnecessary.' -> 'You needn't have bought extra bread.'",
+          "conclusion": "Mémorisez ces cinq équivalences : elles couvrent plus de 90 % des questions sur les modaux au Baccalauréat."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Ne pas confondre 'Had to' et 'Must have + PP'",
+          "contenu": "HAD TO + BV exprime une obligation réelle subie dans le passé : 'Yesterday, the students had to stay until 6 p.m.' (Ils ont été obligés de rester).\nMUST HAVE + PP exprime une déduction logique sur le passé : 'They look tired; they must have stayed until 6 p.m.' (Ils ont dû rester = je déduis qu'ils sont restés).\nEn français, 'Il a dû partir' est ambigu ; en anglais, il faut choisir entre 'He had to leave' (obligation) et 'He must have left' (déduction).",
+          "conclusion": "Face au français 'a dû', demandez-vous toujours : obligation (had to) ou supposition logique (must have + PP) ?"
+        }
+      ],
+      "formules": []
     }
   ],
   "exercices": [
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Choosing Present Modals for School Rules",
-      "enonce": "Complete the following sentences with 'must', 'mustn't', 'don't have to', or 'can'. 1. Students ________ bring their student ID cards to enter the examination hall in Saint-Louis. 2. You ________ submit your assignment today; the deadline has been extended to next Monday. 3. Candidates ________ talk during the baccalaureate test under any circumstances. 4. Visitors ________ use the library computers provided they sign the register first.",
+      "titre": "Obligation, Prohibition and Lack of Obligation",
+      "enonce": "Fill in the blanks with the most appropriate modal: must, mustn't, have to, don't have to, had to, or shouldn't.\n1. During the Baccalauréat exam, candidates ________ keep their mobile phones switched on.\n2. Entry to the public library in Saint-Louis is completely free; students ________ pay any fee.\n3. Last week, the bus broke down near Diamniadio, so all passengers ________ wait for a replacement coach.\n4. You ________ waste water during the dry season; every drop counts.\n5. I really ________ improve my essay structure before June if I want a distinction.\n6. Tomorrow is a national holiday, so we ________ wake up at 6 a.m.",
       "corrige_etapes": [
-        "Step 1: Analyze sentence 1. Bringing an ID card for an official exam is an absolute rule and strict obligation. Answer: must.",
-        "Step 2: Analyze sentence 2. The deadline is extended, meaning the action is not necessary today. Answer: don't have to.",
-        "Step 3: Analyze sentence 3. Talking during a test is strictly forbidden. Answer: mustn't.",
-        "Step 4: Analyze sentence 4. Permission is granted under a specific condition. Answer: can."
+        "1. 'mustn't' : interdiction stricte pendant l'examen.",
+        "2. 'don't have to' (ou 'needn't') : absence d'obligation puisque l'entrée est gratuite.",
+        "3. 'had to' : obligation subie dans le passé ('Last week').",
+        "4. 'shouldn't' (ou 'mustn't') : conseil fort / devoir civique écologique -> shouldn't.",
+        "5. 'must' : obligation personnelle interne ressentie par le locuteur ('I really...').",
+        "6. 'don't have to' : absence d'obligation due au jour férié."
       ],
       "necessite_schema": false
     },
     {
       "numero": 2,
       "type": "Application",
-      "titre": "Deduction in the Present",
-      "enonce": "Fill in the blanks with 'must', 'can't', or 'might'. 1. Moussa is not answering his phone; he ________ be in class at the university. 2. Look at the clear blue sky over Dakar; it ________ rain today. 3. That man speaks fluent English with a Senegalese accent; he ________ have lived in an Anglophone country.",
+      "titre": "Present Logical Deduction (Must, Can't, May/Might)",
+      "enonce": "Complete each sentence with must, can't, or might/may (+ be / Base Verb).\n1. Look at the huge crowd outside Léopold Sédar Senghor Stadium; there ________ a major match today.\n2. That ________ be Mr. Ndiaye in the corridor — he flew to Abidjan yesterday morning!\n3. Take an umbrella just in case; it ________ rain this afternoon in Ziguinchor.\n4. Aminata has been revising for six hours without a break; she ________ exhausted.\n5. Don't call him now; he ________ be taking his driving test, though I am not completely sure.\n6. You ________ be hungry already! You finished a huge plate of thieboudienne twenty minutes ago.",
       "corrige_etapes": [
-        "Step 1: Sentence 1 implies a logical conclusion based on routine. Answer: must.",
-        "Step 2: Sentence 2 describes a clear sky, making rain improbable. Answer: might not (or might, depending on context, but here clear blue sky implies low probability, let's use 'might' for uncertainty).",
-        "Step 3: Sentence 3 indicates a strong logical deduction about identity. Answer: must."
+        "1. 'must be' : quasi-certitude positive fondée sur un indice évident (la foule immense).",
+        "2. 'can't' : impossibilité logique puisqu'il est à Abidjan.",
+        "3. 'might' (ou 'may') : simple éventualité incertaine ('just in case').",
+        "4. 'must be' : déduction logique évidente après six heures de révision continue.",
+        "5. 'might' (ou 'may' / 'could') : hypothèse non confirmée ('though I am not completely sure').",
+        "6. 'can't' : impossibilité logique humoristique ou évidente juste après un repas copieux."
       ],
       "necessite_schema": false
     },
     {
       "numero": 3,
       "type": "Approfondissement",
-      "titre": "Prohibition vs Absence of Obligation in Context",
-      "enonce": "Rewrite the following sentences using 'mustn't' or 'don't have to'. 1. It is prohibited for drivers to use their mobile phones while driving along the Corniche in Dakar. 2. It is not necessary for Aminata to buy a new textbook because she can borrow her sister's copy. 3. You are forbidden to enter the chemical laboratory without wearing safety goggles.",
+      "titre": "Perfect Modals in Context (Past Deduction, Regret & Criticism)",
+      "enonce": "Complete the sentences using a perfect modal (must have, can't have, might have, should have, shouldn't have, needn't have) + the past participle of the verb in brackets.\n1. The mango trees are broken and the streets are flooded; a violent storm (hit) ________ the town overnight.\n2. You (bring) ________ extra chairs; the school hall already had plenty of seats.\n3. Ousmane failed the test because he went out the night before. He (revise) ________ instead.\n4. Fatou (write) ________ this anonymous note; it is clearly not her handwriting.\n5. I cannot find my dictionary anywhere. I (leave) ________ it in the classroom, or maybe at home.\n6. The company (pollute) ________ the Hann Bay; now the ecosystem will take years to recover.",
       "corrige_etapes": [
-        "Step 1: Identify prohibition in sentence 1. Answer: Drivers mustn't use their mobile phones while driving along the Corniche in Dakar.",
-        "Step 2: Identify absence of obligation in sentence 2. Answer: Aminata doesn't have to buy a new textbook because she can borrow her sister's copy.",
-        "Step 3: Identify prohibition in sentence 3. Answer: You mustn't enter the chemical laboratory without wearing safety goggles."
+        "1. 'must have hit' : déduction quasi certaine au passé d'après les dégâts visibles.",
+        "2. 'needn't have brought' : action inutile qui a pourtant été accomplie.",
+        "3. 'should have revised' (ou 'ought to have revised') : reproche / conseil rétrospectif sur une action non réalisée.",
+        "4. 'can't have written' (ou 'couldn't have written') : impossibilité logique dans le passé (ce n'est pas son écriture).",
+        "5. 'might have left' (ou 'may / could have left') : hypothèse incertaine sur le passé ('or maybe').",
+        "6. 'shouldn't have polluted' : critique morale forte d'un acte passé condamnable."
       ],
       "necessite_schema": false
     },
     {
       "numero": 4,
-      "type": "Sujet_Examen",
-      "titre": "Past Modals for Regret and Deduction",
-      "enonce": "Rewrite the sentences using the appropriate past modal structure (should have, must have, can't have). 1. I am certain that Ousmane did not steal the money because he was with me at the market in Thiès. 2. It was wrong of the government not to invest more in renewable energy years ago. 3. Penda failed her English test; it is obvious she did not study at all over the weekend.",
+      "type": "Approfondissement",
+      "titre": "Rephrasing Sentences Using Modal Auxiliaries",
+      "enonce": "Rewrite each sentence using the modal indicated in brackets without changing the original meaning.\n1. It is strictly forbidden for motorcyclists to ride without a helmet. (mustn't)\n2. Perhaps the regional train was delayed by technical maintenance. (might)\n3. It was a mistake for the committee to ignore the students' proposals. (shouldn't)\n4. I am convinced that Cheikh prepared his oral presentation with great care. (must)\n5. Despite the difficult questions, Khady succeeded in finishing the exam on time. (able)\n6. It is impossible that they walked from Thiès to Dakar in two hours. (can't)",
       "corrige_etapes": [
-        "Step 1: Sentence 1 expresses a negative deduction about the past. Answer: Ousmane can't have stolen the money because he was with me at the market in Thiès.",
-        "Step 2: Sentence 2 expresses past criticism or regret regarding a collective decision. Answer: The government should have invested more in renewable energy years ago.",
-        "Step 3: Sentence 3 expresses a strong positive deduction about a past situation. Answer: Penda must have not studied... wait, positive deduction about past failure: Penda must not have studied? Better: She can't have studied, or Penda must have failed because she didn't study. Let's use: Penda must not have studied at all over the weekend."
+        "1. 'Motorcyclists mustn't ride without a helmet.' (interdiction formelle).",
+        "2. 'The regional train might have been delayed by technical maintenance.' (possibilité passée à la voix passive : might have been + PP).",
+        "3. 'The committee shouldn't have ignored the students' proposals.' (critique d'une erreur passée).",
+        "4. 'Cheikh must have prepared his oral presentation with great care.' (certitude déductive au passé).",
+        "5. 'Despite the difficult questions, Khady was able to finish the exam on time.' (réussite ponctuelle au passé).",
+        "6. 'They can't have walked from Thiès to Dakar in two hours.' (impossibilité logique au passé)."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "BAC Sénégal — Linguistic Competence Complete Task (Modals in Present and Past)",
+      "enonce": "PART A — Contextual Gap-Filling (6 pts)\nFill in each gap with the most accurate modal expression from the list: must have been, shouldn't have ignored, don't have to, will be able to, mustn't, was able to.\nWhen the coastal erosion first threatened fishing villages in Saint-Louis, local elders warned that authorities (1) ________ the signs of climate change. During last year's high tide, the emergency team (2) ________ evacuate dozens of families safely. Residents said the night (3) ________ terrifying as waves struck the houses. Today, experts remind builders that they (4) ________ construct homes too close to the shoreline. Fortunately, thanks to a new community fund, displaced families (5) ________ pay for temporary shelter, and with the protective seawall now under construction, fishermen hope they (6) ________ work peacefully again next year.\n\nPART B — Rephrasing (4 pts)\n7. I am sure she did not see your message because her phone was off.\n-> She can't _______________________________________________.\n8. It was unnecessary for you to print twenty copies of the handout.\n-> You needn't _____________________________________________.\n\nPART C — Error Correction (2 pts)\nCorrect the modal error in each sentence.\n9. Next semester, every student will can borrow two tablets from the lab.\n10. That mustn't be the principal's car; he sold it last month.",
+      "corrige_etapes": [
+        "PART A — 1. 'shouldn't have ignored' : reproche portant sur une négligence passée.",
+        "2. 'was able to' : réussite ponctuelle dans le passé ('During last year's high tide').",
+        "3. 'must have been' : quasi-certitude déductive sur une expérience passée.",
+        "4. 'mustn't' : interdiction stricte de construire trop près du rivage.",
+        "5. 'don't have to' : absence d'obligation financière grâce au fonds communautaire.",
+        "6. 'will be able to' : capacité projetée dans le futur ('next year').",
+        "PART B — 7. 'She can't have seen your message because her phone was off.' (impossibilité logique au passé).",
+        "8. 'You needn't have printed twenty copies of the handout.' (action inutile déjà effectuée).",
+        "PART C — 9. 'Next semester, every student will be able to borrow two tablets from the lab.' ('will can' est impossible).",
+        "10. 'That can't be the principal's car; he sold it last month.' (le contraire logique de 'must' est 'can't', jamais 'mustn't')."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "BAC Sénégal — Mini Reading Comprehension & Guided Essay Writing",
+      "enonce": "TEXT:\nRoad safety has become an urgent public concern in Senegal. Last month, a serious collision on the highway between Kaolack and Fatick reminded citizens that reckless driving must not be tolerated. Witnesses reported that the bus driver must have fallen asleep at the wheel after driving for twelve hours without rest. 'Transport companies should have enforced mandatory breaks years ago,' declared a road-safety advocate in Dakar. While modern speed cameras can help deter speeding, experts stress that drivers themselves ought to adopt responsible habits. Passengers also have a role to play: they mustn't remain silent when a driver endangers lives. With stricter training and regular vehicle inspections, the country may significantly reduce traffic fatalities before 2030.\n\nI. READING COMPREHENSION (4 pts)\n1. According to witnesses, what probably caused the collision between Kaolack and Fatick? Which modal structure conveys this deduction?\n2. What past criticism does the road-safety advocate express against transport companies?\n\nII. GUIDED ESSAY WRITING (150–180 words)\nTopic: What measures should authorities, drivers, and citizens take to reduce road accidents in Senegal?\nUse at least five distinct modal structures accurately (e.g., must / mustn't, should / ought to, should have + PP, may / might, will be able to).",
+      "corrige_etapes": [
+        "I.1. Witnesses believe the driver fell asleep at the wheel due to extreme fatigue after twelve hours without rest. This logical deduction about the past is conveyed by the perfect modal 'must have fallen asleep'.",
+        "I.2. The advocate criticizes transport companies for failing to impose mandatory rest breaks earlier, expressed through 'should have enforced'.",
+        "II. MODEL ESSAY (166 words):\nRoad accidents claim far too many lives on Senegalese highways every year, yet most tragedies could be prevented through collective discipline. Looking back, transport operators and local authorities should have enforced strict vehicle inspections and rest schedules much earlier.\nFirst, the government must modernize road infrastructure and apply traffic laws without compromise. Drivers who exceed speed limits or use mobile phones at the wheel mustn't escape severe penalties. Moreover, driving schools ought to provide more rigorous practical training before issuing licences.\nSecond, ordinary citizens also have a vital responsibility. Passengers don't have to accept dangerous behaviour passively; they should speak up firmly whenever a driver takes reckless risks. Awareness campaigns in schools and local languages may further encourage a lasting culture of caution.\nIn conclusion, if the state, transport unions, and travellers act together consistently, Senegal will be able to transform its roads into safer spaces for all citizens."
       ],
       "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "Which modal is used to express strict prohibition in a school?",
+      "question": "Which sentence is grammatically correct?",
+      "options": [
+        "She musts finish her assignment tonight.",
+        "Will you can attend the meeting tomorrow?",
+        "Candidates ought to read the instructions carefully.",
+        "Do we must bring our identity cards?"
+      ],
+      "correctIndex": 2,
+      "explanation": "'ought to + Base Verb' est la seule forme correcte. Les modaux purs ne prennent jamais -s, ne s'associent pas à 'will' ni à 'do'."
+    },
+    {
+      "question": "Choose the right modal for strict prohibition: 'Visitors ________ feed the animals in Djoudj National Park.'",
       "options": [
         "don't have to",
-        "mustn't",
         "needn't",
-        "shouldn't"
+        "mustn't",
+        "might not"
       ],
-      "correctIndex": 1,
-      "explanation": "'Mustn't' expresses prohibition, whereas 'don't have to' and 'needn't' express absence of obligation."
+      "correctIndex": 2,
+      "explanation": "'mustn't' exprime l'interdiction formelle, alors que 'don't have to' et 'needn't' indiquent l'absence d'obligation."
     },
     {
-      "question": "Choose the correct form for a logical deduction in the present when you are 100% sure.",
+      "question": "Choose the sentence expressing lack of obligation:",
       "options": [
-        "might",
+        "You must not submit the optional bonus question.",
+        "You do not have to answer the optional bonus question.",
+        "You cannot answer the optional bonus question.",
+        "You must have answered the optional bonus question."
+      ],
+      "correctIndex": 1,
+      "explanation": "'do not have to' signifie que ce n'est pas obligatoire (facultatif)."
+    },
+    {
+      "question": "Complete the logical deduction: 'He has lived in London for twenty years; he ________ speak English fluently.'",
+      "options": [
+        "must",
+        "can to",
+        "should have",
+        "had to"
+      ],
+      "correctIndex": 0,
+      "explanation": "'must + BV' exprime une quasi-certitude déductive au présent."
+    },
+    {
+      "question": "What is the logical opposite of 'She must be at home'?",
+      "options": [
+        "She mustn't be at home.",
+        "She can't be at home.",
+        "She doesn't have to be at home.",
+        "She shouldn't be at home."
+      ],
+      "correctIndex": 1,
+      "explanation": "Le contraire épistémique (impossibilité logique) de 'must' est toujours 'can't', jamais 'mustn't'."
+    },
+    {
+      "question": "Select the correct past ability form for a single difficult achievement: 'Despite the flood, the rescue boat ________ reach the island.'",
+      "options": [
         "could",
-        "must",
-        "can"
-      ],
-      "correctIndex": 2,
-      "explanation": "'Must' is used for positive logical deductions when the speaker is almost certain of the fact."
-    },
-    {
-      "question": "What is the past form used to express regret about an action that was not done?",
-      "options": [
-        "should have + past participle",
-        "must have + past participle",
-        "can't have + past participle",
-        "might have + past participle"
-      ],
-      "correctIndex": 0,
-      "explanation": "'Should have + past participle' expresses past regret or criticism for not doing something beneficial."
-    },
-    {
-      "question": "Select the correct sentence expressing absence of obligation.",
-      "options": [
-        "You mustn't pay for this museum ticket; children enter for free.",
-        "You can't pay for this museum ticket; children enter for free.",
-        "You don't have to pay for this museum ticket; children enter for free.",
-        "You shouldn't pay for this museum ticket; children enter for free."
-      ],
-      "correctIndex": 2,
-      "explanation": "Not having to pay because it is free implies absence of obligation ('don't have to')."
-    },
-    {
-      "question": "Which modal verb does NOT take the bare infinitive directly without 'to'?",
-      "options": [
-        "must",
-        "ought",
+        "was able to",
         "can",
-        "should"
+        "must"
       ],
       "correctIndex": 1,
-      "explanation": "'Ought' must always be followed by 'to' (ought to)."
+      "explanation": "Pour une réussite ponctuelle précise dans le passé à la forme affirmative, on emploie 'was able to' (ou 'managed to') plutôt que 'could'."
     },
     {
-      "question": "If someone arrives with a heavy winter coat in Dakar in April, what would you logically deduce?",
+      "question": "Complete the past deduction: 'The classroom is empty and the board is clean. The students ________ already.'",
       "options": [
-        "He must be crazy or freezing.",
-        "He mustn't be cold.",
-        "He don't have to wear it.",
-        "He shouldn't wear it yesterday."
+        "must leave",
+        "must have left",
+        "had to leave",
+        "should leave"
+      ],
+      "correctIndex": 1,
+      "explanation": "Quasi-certitude logique portant sur un fait passé -> 'must have + participe passé'."
+    },
+    {
+      "question": "Which sentence expresses regret about a past action that was done wrongly?",
+      "options": [
+        "I shouldn't have spent all my allowance in one day.",
+        "I didn't have to spend all my allowance in one day.",
+        "I couldn't spend all my allowance in one day.",
+        "I might not spend all my allowance in one day."
       ],
       "correctIndex": 0,
-      "explanation": "Wearing a heavy coat in hot weather leads to a logical deduction of anomaly expressed with 'must'."
+      "explanation": "'shouldn't have + PP' exprime le regret ou le reproche face à une action passée regrettable."
+    },
+    {
+      "question": "Identify the meaning of: 'You needn't have woken up so early; the exam was postponed.'",
+      "options": [
+        "You did not wake up early because you knew.",
+        "You woke up early, even though it turned out to be unnecessary.",
+        "You were forbidden to wake up early.",
+        "You must wake up early tomorrow."
+      ],
+      "correctIndex": 1,
+      "explanation": "'needn't have + PP' indique que l'action a effectivement été réalisée alors qu'elle s'est révélée inutile."
+    },
+    {
+      "question": "Choose the correct future equivalent of 'must': 'Next year, all applicants ________ pass an oral interview.'",
+      "options": [
+        "will must",
+        "must will",
+        "will have to",
+        "will ought to"
+      ],
+      "correctIndex": 2,
+      "explanation": "Le modal 'must' étant défectif, son équivalent au futur est 'will have to'."
+    },
+    {
+      "question": "Which sentence correctly expresses past impossibility?",
+      "options": [
+        "Moussa mustn't have broken the window.",
+        "Moussa can't have broken the window; he was in Louga.",
+        "Moussa shouldn't have broken the window; he was in Louga.",
+        "Moussa didn't have to break the window; he was in Louga."
+      ],
+      "correctIndex": 1,
+      "explanation": "'can't have + PP' exprime qu'il est logiquement impossible qu'un fait passé ait eu lieu."
+    },
+    {
+      "question": "Which sentence uses 'had to' accurately?",
+      "options": [
+        "The ground is wet; it had to rain last night.",
+        "Because of the power cut yesterday, we had to study by candlelight.",
+        "You had to not speak during the test.",
+        "She had to been very tired after the trip."
+      ],
+      "correctIndex": 1,
+      "explanation": "'had to + BV' exprime une obligation concrète subie dans le passé, et non une déduction logique."
     }
   ],
   "fiche_memo": [
-    "Modals are invariable and followed by a bare infinitive (except ought to, have to).",
-    "Must expresses strong obligation or 100% positive present deduction.",
-    "Mustn't expresses prohibition (forbidden), while Don't have to / Needn't express absence of obligation.",
-    "Can't / Couldn't express negative present deduction (impossibility).",
-    "Modal + have + past participle refers to past time situations (deduction, regret, speculation).",
-    "Should have + past participle indicates past regret or moral obligation unfulfilled."
+    "Modaux purs : invariables (pas de -s), suivis de la Base Verbale sans 'to' (sauf 'ought to'), pas de DO/DID, jamais deux modaux côte à côte.",
+    "Équivalents périphrastiques : can -> be able to | must -> have to | may/can (permission) -> be allowed to.",
+    "MUSTN'T = interdiction stricte | DON'T HAVE TO / NEEDN'T = absence d'obligation (facultatif).",
+    "Capacité au passé : COULD (capacité générale) vs WAS/WERE ABLE TO / MANAGED TO (réussite ponctuelle affirmative).",
+    "Déduction logique présent : MUST (certain) | SHOULD (probable) | MAY/MIGHT/COULD (possible) | CAN'T (impossible — jamais mustn't).",
+    "Déduction logique passé : MUST HAVE + PP (certain) | MAY/MIGHT/COULD HAVE + PP (possible) | CAN'T HAVE + PP (impossible).",
+    "Regret / Reproche au passé : SHOULD HAVE + PP (aurait dû faire) | SHOULDN'T HAVE + PP (n'aurait pas dû faire).",
+    "NEEDN'T HAVE + PP (fait inutilement) vs DIDN'T NEED TO + BV (pas nécessaire, donc généralement pas fait)."
   ],
   "lexique": [
     {
-      "terme": "Modal auxiliary",
-      "definition": "A type of auxiliary verb that expresses necessity, possibility, permission, or obligation."
+      "terme": "Modal Auxiliary",
+      "definition": "Auxiliaire défectif (can, could, may, might, must, should, will, would) qui modifie le sens du verbe principal pour exprimer capacité, obligation, permission, conseil ou probabilité."
     },
     {
-      "terme": "Prohibition",
-      "definition": "The action of forbidding something, stating that an activity is strictly not allowed."
+      "terme": "Periphrastic Equivalent",
+      "definition": "Expression verbale conjuguable à tous les temps (be able to, have to, be allowed to) utilisée pour remplacer un modal défectif au futur, au passé ou à l'infinitif."
     },
     {
-      "terme": "Deduction",
-      "definition": "The process of reaching a conclusion based on available evidence and logical reasoning."
+      "terme": "Epistemic Modality",
+      "definition": "Emploi des modaux pour exprimer le degré de certitude ou de déduction logique du locuteur (must = quasi-certitude, may/might = possibilité, can't = impossibilité)."
     },
     {
-      "terme": "Bare infinitive",
-      "definition": "The infinitive form of a verb without the particle 'to'."
+      "terme": "Deontic Modality",
+      "definition": "Emploi des modaux pour exprimer les règles sociales et morales : obligation (must, have to), interdiction (mustn't), permission (may, can) et conseil (should, ought to)."
     },
     {
-      "terme": "Obligation",
-      "definition": "A course of action that someone is morally or legally bound to do."
+      "terme": "Perfect Modal",
+      "definition": "Structure 'modal + have + participe passé' permettant de porter une déduction, un regret, un reproche ou une hypothèse sur un événement passé."
     },
     {
-      "terme": "Past participle",
-      "definition": "The third principal part of a verb, used to form perfect tenses and passive voice."
+      "terme": "Lack of Obligation",
+      "definition": "Absence de nécessité exprimée par 'don't/doesn't have to' ou 'needn't', à opposer strictement à l'interdiction ('mustn't')."
+    },
+    {
+      "terme": "Hedging",
+      "definition": "Stratégie d'écriture académique utilisant des modaux comme 'may', 'might' ou 'could' pour nuancer une affirmation dans un essai argumentatif."
+    },
+    {
+      "terme": "Ought to",
+      "definition": "Semi-modal quasi synonyme de 'should', suivi de 'to + Base Verb', exprimant un devoir moral ou une forte recommandation."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Piège BAC",
+      "front": "Quelle est la différence de sens entre 'You mustn't come' et 'You don't have to come' ?",
+      "back": "'You mustn't come' = Il est strictement interdit de venir (prohibition).\n'You don't have to come' = Tu n'es pas obligé de venir, c'est facultatif (lack of obligation)."
+    },
+    {
+      "tag": "Déduction logique",
+      "front": "Quel est le contraire logique de 'She must be the new director' ?",
+      "back": "'She can't be the new director.' (Le contraire déductif de MUST est toujours CAN'T, jamais MUSTN'T)."
+    },
+    {
+      "tag": "Modal Parfait",
+      "front": "Comment exprimer le reproche 'Tu aurais dû vérifier tes réponses avant de rendre ta copie' ?",
+      "back": "'You should have checked (ou: ought to have checked) your answers before handing in your paper.'"
+    },
+    {
+      "tag": "Nuance Passé",
+      "front": "Quelle différence entre 'He had to leave early' et 'He must have left early' ?",
+      "back": "'He had to leave early' = Obligation passée (il a été obligé de partir).\n'He must have left early' = Déduction logique (il a certainement dû partir tôt)."
+    },
+    {
+      "tag": "Nuance Passé",
+      "front": "Quand utilise-t-on 'needn't have + PP' plutôt que 'didn't need to + BV' ?",
+      "back": "'needn't have + PP' s'emploie quand la personne a réellement fait l'action, mais qu'elle s'est avérée inutile après coup."
+    },
+    {
+      "tag": "Syntaxe",
+      "front": "Comment corriger la phrase fautive 'Next year, students will can use the digital lab' ?",
+      "back": "'Next year, students will be able to use the digital lab.' (On remplace 'can' par son équivalent périphrastique 'be able to' après 'will')."
     }
   ],
   "metadata_future": {
     "wolof_pret": false
-  },
-  "partie": "Programme officiel",
-  "resume_court": "Etude approfondie des auxiliaires modaux au present et au passe, couvrant l'obligation, la prohibition, la deduction et le regret, conforme au programme du Baccalaureat au Senegal."
+  }
 }

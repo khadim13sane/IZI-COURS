@@ -6,261 +6,448 @@
   "numero_chapitre": 8,
   "titre_chapitre": "Articles: Indefinite, Definite and Zero Article",
   "duree_heures": 3,
+  "partie": "Part I — Linguistic Competence",
+  "resume_court": "Maitrise complete du systeme des articles en anglais : choix phonetique a/an, emplois de the, regle cruciale de l article zero dans les generalisations, institutions et noms geographiques.",
   "objectifs_pedagogiques": [
-    "Choose between a/an by sound rather than spelling",
-    "Master the use of the definite article the for specific references",
-    "Apply the zero article rule with plural and uncountable nouns in a general sense",
-    "Navigate article usage with institutions, meals, languages and geographical names"
+    "Choisir entre \"a\" et \"an\" en se fondant sur la prononciation initiale (son vocalique vs son consonantique) et non sur l orthographe.",
+    "Employer l article defini \"the\" a bon escient pour les references specifiques, les elements uniques, les superlatifs et les adjectifs substantives.",
+    "Appliquer systematiquement l article zero (Ø) dans les generalisations avec les pluriels et les indenombrables, afin d eviter les calques du francais.",
+    "Maitriser les regles particulieres d emploi des articles avec les institutions (school, hospital, prison) et les noms geographiques."
   ],
   "prerequis": [
-    "Basic distinction between countable and uncountable nouns",
-    "Familiarity with common nouns and proper nouns in English",
-    "Understanding of singular and plural noun forms"
+    "Distinction de base entre noms denombrables (countable) et indenombrables (uncountable).",
+    "Connaissance des notions de singulier, pluriel, nom commun et nom propre.",
+    "Notions elementaires de phonetique anglaise (h aspire vs h muet, son /ju:/)."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Choose the correct article: \"She won a scholarship to study at _____ European university.\"",
+      "options": [
+        "a",
+        "an",
+        "the",
+        "Ø (no article)"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"European\" commence par la lettre E mais se prononce /jʊə.../ (son consonantique /j/ comme dans \"yes\"). On emploie donc \"a\"."
+    },
+    {
+      "question": "Complete the generalization: \"_____ education is the key to sustainable development.\"",
+      "options": [
+        "The",
+        "An",
+        "A",
+        "Ø (no article)"
+      ],
+      "correctIndex": 3,
+      "explanation": "Nom indenombrable (\"education\") employe dans un sens general -> article zero (Ø), contrairement au francais \"L education\"."
+    },
+    {
+      "question": "Complete: \"My cousin broke his leg playing football and had to stay in _____ hospital for three days.\"",
+      "options": [
+        "a",
+        "an",
+        "the",
+        "Ø (no article)"
+      ],
+      "correctIndex": 3,
+      "explanation": "Il est a l hopital en tant que patient (fonction premiere de l institution) -> article zero : \"in hospital\"."
+    }
   ],
   "sections": [
     {
-      "titre": "1. Generalizations vs Specific Reference",
+      "titre": "1. L article indefini a / an : critere phonetique et emplois essentiels",
       "explication_complete": [
-        "The choice of article in English is fundamentally tied to the distinction between general statements and specific references. When speaking about a category or class of entities as a whole, the grammatical mechanism shifts depending on whether the noun is countable or uncountable. This section establishes the foundational dichotomy that governs article selection in formal academic discourse.",
-        "To make a general statement with plural countable nouns or uncountable nouns, the zero article (symbolized as Ø) is systematically required. Conversely, when pointing out a distinct, identifiable entity known to both the speaker and the listener, the definite article 'the' becomes mandatory. Understanding this distinction prevents common interference errors from French, where the definite article is often retained in broad generalizations."
+        "L article indefini \"a / an\" ne s emploie qu avec des noms denombrables au singulier (singular countable nouns). Il est totalement impossible devant un nom pluriel ou devant un nom indenombrable comme \"advice\", \"information\" ou \"water\". Son choix entre \"a\" et \"an\" ne depend JAMAIS de la lettre ecrite, mais exclusivement du premier SON prononce du mot qui suit immediatement l article.",
+        "On emploie \"a\" devant un son consonantique, y compris lorsque le mot commence a l ecrit par une voyelle prononcee /j/ (comme dans \"university\", \"uniform\", \"European\", \"useful\") ou /w/ (comme dans \"one-way ticket\", \"once-in-a-lifetime opportunity\"). Ainsi, on dit : \"a university in Dakar\", \"a useful book\", \"a European country\", \"a one-hour exam\".",
+        "Inversement, on emploie \"an\" devant un son vocalique, y compris devant un \"h\" muet (\"an hour\", \"an honest student\", \"an heir\", \"an honourable decision\") et devant certains sigles ou acronymes dont la premiere lettre se prononce avec une voyelle initiale (\"an NGO\" /en/, \"an SMS\" /es/, \"an MP\" /em/, \"an HIV test\" /eɪtʃ/, \"an FBI agent\" /ef/). En revanche, si le \"h\" est aspire, on garde \"a\" (\"a hospital\", \"a hotel\", \"a historic monument\", \"a hero\").",
+        "Outre la premiere mention d un element non identifie (\"I saw a fisherman near Soumbedioune\"), \"a / an\" est obligatoire en anglais dans plusieurs contextes ou le francais n emploie pas d article : devant les professions et statuts (\"My aunt is a pharmacist\", \"Cheikh Anta Diop was a renowned scientist\"), dans les exclamations avec \"What\" devant un denombrable singulier (\"What a brilliant idea!\"), et pour exprimer un taux, un prix ou une frequence (\"three times a week\", \"500 FCFA a kilo\", \"80 kilometres an hour\")."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "Generalizations with Plural and Uncountable Nouns",
-          "contenu": "Use the zero article (Ø) with plural countable nouns and uncountable nouns when speaking in a general sense. Example: 'Education is essential for national development' (uncountable general) and 'Students need guidance' (plural countable general).",
-          "conclusion": "Never use 'the' before a plural or uncountable noun when referring to the entire category."
-        },
-        {
-          "type": "METHODE",
-          "titre": "Identifying Specific vs General Reference",
-          "contenu": "Step 1: Ask whether the noun refers to all things of that type or one specific instance. Step 2: If it refers to all instances, check if it is plural or uncountable to apply Ø, or singular countable to use 'a/an'. Step 3: If it refers to a contextually unique or previously mentioned entity, apply 'the'."
+          "titre": "A vs AN : ecoutez le son, oubliez la lettre !",
+          "contenu": "Son consonne -> A : a university (/ju:/), a European (/ju:/), a useful tool, a one-year plan (/w/), a hospital (/h/). Son voyelle -> AN : an hour (h muet), an honest man, an NGO (/en/), an SMS (/es/), an umbrella (/ʌ/)."
         },
         {
           "type": "ATTENTION",
-          "titre": "The French Interference Trap",
-          "contenu": "French speakers frequently translate 'J'aime la musique' as 'I like the music'. In English, you are speaking about music in general, hence the correct form is 'I like music' (Ø)."
+          "titre": "Professions et exclamations : piege du calque francais",
+          "contenu": "En francais on dit \"Elle est medecin\" (sans article). En anglais, l article indefini est OBLIGATOIRE : \"She is a doctor.\" De meme : \"What a great day!\" (mais sans article au pluriel ou avec un indenombrable : \"What great news!\")."
         }
       ],
-      "formules": [
-        "Plural Noun (General) -> Ø + Plural Noun",
-        "Uncountable Noun (General) -> Ø + Uncountable Noun",
-        "Specific Noun -> The + Noun"
-      ]
+      "formules": []
     },
     {
-      "titre": "2. The Indefinite Article: A and An",
+      "titre": "2. L article defini THE : specificite, unicite et adjectifs substantives",
       "explication_complete": [
-        "The indefinite articles 'a' and 'an' are derived from the Old English word for 'one' and are exclusively used with singular, countable nouns. The fundamental rule governing their distribution is phonetic rather than orthographic: 'a' precedes words beginning with a consonant sound, while 'an' precedes words beginning with a vowel sound.",
-        "It is critical to remember that phonetic representation dictates the choice, not the spelling letter. Words starting with letters like 'u' or 'h' can yield varying phonetic realizations. For instance, 'a university' begins with a semi-vowel sound (/j/), whereas 'an umbrella' begins with a vowel sound (/ʌ/)."
+        "L article defini \"the\" peut accompagner un nom denombrable singulier, un nom pluriel ou un nom indenombrable. Il s emploie des que le locuteur et l interlocuteur savent exactement de quel referent precis il est question. Cette identification peut venir d une mention anterieure (\"I bought a dictionary yesterday. The dictionary is very clear\"), du contexte immediat (\"Please close the door\", \"Pass me the chalk\"), ou d une determination qui suit le nom, souvent introduite par \"of\" ou par une relative (\"The history of Senegal\", \"The water in this bottle is cold\", \"The student who won the prize\").",
+        "\"The\" est egalement obligatoire devant les elements uniques dans notre univers ou notre environnement partage (\"the sun\", \"the moon\", \"the earth\", \"the sky\", \"the environment\", \"the Internet\", \"the President of Senegal\"), ainsi que devant les superlatifs (\"the most important chapter\", \"the best score\"), les nombres ordinaux (\"the first candidate\", \"the second term\") et les mots \"same\" et \"only\" (\"the same problem\", \"the only solution\").",
+        "Un emploi tres frequemment teste au Baccalaureat concerne les adjectifs substantives : \"the + adjectif\" designe une categorie entiere de personnes et s accorde TOUJOURS avec un verbe au pluriel. Par exemple : \"the poor\" (les pauvres), \"the rich\", \"the elderly\", \"the unemployed\", \"the disabled\", \"the young\". Exemple : \"The government should create more opportunities for the unemployed.\" De meme, \"the + nationalite terminee par -sh, -ch, -ese\" designe tout un peuple (\"the Senegalese\", \"the French\", \"the British\", \"the Japanese\").",
+        "Enfin, \"the\" s utilise devant les instruments de musique avec le verbe \"play\" (\"She plays the kora and the piano\"), devant les inventions ou especes prises comme classe abstraite au singulier (\"The smartphone has changed communication\", \"The lion is the emblem of Senegal\"), devant les decennies (\"in the 1960s\") et devant les parties de la journee (\"in the morning\", \"in the afternoon\", \"in the evening\" — mais \"at night\" sans article)."
+      ],
+      "encadres": [
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Generalisation vs Determination par \"of\" ou une relative",
+          "contenu": "Comparez : \"Ø Information travels fast today.\" (sens general -> Ø) vs \"THE information that you gave me was accurate.\" (information precisee par une relative -> THE). De meme : \"Ø Music brings people together.\" vs \"THE music of Youssou Ndour is famous worldwide.\""
+        },
+        {
+          "type": "REGLE",
+          "titre": "The + Adjectif = Groupe humain au pluriel",
+          "contenu": "\"The rich\", \"the poor\", \"the blind\", \"the youth / the young\", \"the elderly\" ne prennent jamais de \"-s\" mais prennent un verbe au PLURIEL : \"The elderly deserve respect and proper healthcare.\""
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "3. L article zero (Ø) : la regle d or contre les interferences du francais",
+      "explication_complete": [
+        "L erreur la plus repandue chez les lyceens francophones en Terminale consiste a placer \"the\" devant des noms employes dans un sens general, par calque du francais (\"La liberte est precieuse\", \"Les jeunes aiment le sport\"). En anglais, la regle est absolue : pour exprimer une verite generale ou parler d une categorie dans son ensemble, on emploie l ARTICLE ZERO (Ø) devant les noms pluriels et devant les noms indenombrables (abstraits ou concrets). On ecrit donc : \"Ø Freedom is precious\", \"Ø Young people love Ø sports\", \"Ø Education reduces Ø poverty\", \"Ø Rice and Ø fish are staple foods in Senegal.\"",
+        "L article zero est egalement de rigueur devant les noms de repas pris de facon generale (\"We have Ø breakfast at 7 a.m.\", \"What did you eat for Ø lunch?\", \"Ø Dinner is ready\"), sauf si le repas est specifie par un adjectif ou un contexte precis (\"We had a delicious dinner at the restaurant\", \"The lunch my mother cooked was amazing\").",
+        "On emploie aussi l article zero devant les langues (\"She speaks Ø Wolof, Ø French and Ø English\" — mais \"the English language\"), les matieres scolaires et disciplines universitaires (\"He studies Ø mathematics, Ø physics and Ø philosophy\"), les sports et jeux (\"They play Ø football and Ø basketball\"), les jours de la semaine, les mois et les fetes (\"on Ø Monday\", \"in Ø July\", \"at Ø Korite / Ø Tabaski / Ø Christmas\"), ainsi que dans les moyens de transport apres \"by\" (\"by Ø bus\", \"by Ø train\", \"by Ø plane\", \"on Ø foot\").",
+        "Les noms propres de personnes, meme precedes d un titre suivi du nom, ne prennent pas d article : \"Ø President Diomaye Faye\", \"Ø Doctor Ndiaye\", \"Ø Professor Kane\", \"Ø Queen Elizabeth\". En revanche, si le titre apparait seul sans le nom de la personne, on emploie \"the\" : \"The President addressed the nation yesterday.\""
+      ],
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "Reflexe anti-calque pour vos essais du BAC",
+          "contenu": "Avant d ecrire \"THE\" devant un nom abstrait (education, technology, climate change, democracy, corruption, unemployment) ou un pluriel (students, women, governments), posez-vous la question : \"Est-ce que je parle du concept en general ou d un cas precis ?\" Si c est en general -> supprimez THE !"
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Les pieges de \"life\", \"nature\", \"society\" et \"man\"",
+          "contenu": "En sens general, on dit toujours : \"Ø Life is short\", \"Ø Nature must be protected\", \"Ø Society is evolving\", \"Ø Man is a social being\" — jamais \"The life\" ni \"The nature\"."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "4. Cas complexes au BAC : institutions et noms geographiques",
+      "explication_complete": [
+        "En anglais, une serie de noms designant des institutions ou des lieux sociaux (\"school\", \"college\", \"university\", \"hospital\", \"prison / jail\", \"church\", \"mosque\", \"bed\", \"work\", \"home\") obeit a une regle semantique elegante. Lorsque l on se refere a la fonction premiere de l institution (etudier a l ecole, etre soigne a l hopital, purger une peine en prison, prier a la mosquee, dormir dans son lit), on emploie l ARTICLE ZERO : \"Children go to Ø school\", \"He is in Ø hospital after the accident\", \"The thief was sent to Ø prison\", \"She goes to Ø bed at 10 p.m.\"",
+        "En revanche, lorsque l on considere le batiment physique ou que l on s y rend pour une autre raison (visiter un malade, reparer le toit, assister a une reunion de parents), on emploie \"the\" (ou \"a\"). Comparez : \"My father went to Ø hospital\" (il est malade et hospitalise) vs \"My father went to THE hospital to visit his friend\" (il est visiteur dans le batiment). De meme : \"My mother went to THE school to talk to my English teacher.\"",
+        "Les noms geographiques obeissent a des regles precises qu il faut memoriser pour les textes et exercices du BAC. Prennent l ARTICLE ZERO (Ø) : les continents (Ø Africa, Ø Europe), la grande majorite des pays au singulier (Ø Senegal, Ø Ghana, Ø Nigeria, Ø France, Ø Japan), les villes (Ø Dakar, Ø Saint-Louis, Ø London), les iles isolees (Ø Goree Island, Ø Madagascar), les sommets isoles (Ø Mount Kilimanjaro), les lacs (Ø Lake Retba / Lac Rose), ainsi que les rues, avenues et parcs (Ø Avenue Bourguiba, Ø Independence Square).",
+        "Prennent OBLIGATOIREMENT \"THE\" : les pays comportant un pluriel ou un nom politique commun comme Republic, Kingdom, States, Union (the United States, the United Kingdom, the Gambia, the Netherlands, the Republic of Senegal), les oceans, mers et fleuves (the Atlantic Ocean, the Senegal River, the Nile, the Mediterranean Sea), les chaines de montagnes et archipels au pluriel (the Atlas Mountains, the Canary Islands, the Saloum Islands), les deserts (the Sahara Desert) et les monuments/musees celebres (the Museum of Black Civilizations, the African Renaissance Monument)."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "Phonetic Selection of A and An",
-          "contenu": "Use 'a' before consonant sounds (e.g., a teacher, a European, a house). Use 'an' before vowel sounds (e.g., an apple, an hour, an honest mistake).",
-          "conclusion": "Always listen to the sound of the word, do not rely solely on the initial letter."
+          "titre": "Tableau express des noms geographiques",
+          "contenu": "Ø : continents (Africa), pays singuliers (Senegal, Mali), villes (Thies), lacs (Lake Guiers), sommets isoles (Mount Everest), iles uniques (Goree). THE : fleuves (the Senegal River), oceans/mers (the Atlantic), deserts (the Sahara), chaines de montagnes (the Alps), archipels (the Saloum Islands), pays pluriels ou avec Republic/Kingdom/States (the USA, the UK, the Gambia)."
         },
         {
           "type": "EXEMPLE_RESOLU",
-          "titre": "Choosing between A and An in Sentences",
-          "contenu": "Examine the noun phrase: 'He is ... honest official.' Solution: The word 'honest' starts with a silent 'h', producing a vowel sound (/ɒ/). Therefore, the correct article is 'an'.",
-          "conclusion": "He is an honest official."
+          "titre": "Institution : fonction premiere vs batiment",
+          "contenu": "1) \"After the BAC, Awa hopes to go to Ø university.\" (en tant qu etudiante -> Ø). 2) \"The technician went to THE university to install new Wi-Fi routers.\" (visite du batiment pour travailler -> THE)."
         }
       ],
-      "formules": [
-        "Consonant Sound -> a + Singular Countable Noun",
-        "Vowel Sound -> an + Singular Countable Noun"
-      ]
-    },
-    {
-      "titre": "3. The Definite Article: The",
-      "explication_complete": [
-        "The definite article 'the' signals that the reader or listener can uniquely identify the entity being referred to. This shared identification can arise from previous mention in the discourse, situational context, or modifying elements within the noun phrase, such as relative clauses or superlative adjectives.",
-        "Special attention must be paid to proper nouns. While proper names of people and most cities take the zero article, geographical features such as rivers, mountain ranges, oceans, and groups of islands require 'the'. Similarly, institutions like schools, hospitals, and prisons take 'the' only when referring to the physical building rather than their institutional purpose."
-      ],
-      "encadres": [
-        {
-          "type": "REGLE",
-          "titre": "Institutional Purpose vs Physical Location",
-          "contenu": "Use zero article for the primary purpose of an institution (e.g., 'go to school', 'be in hospital'). Use 'the' when referring to the building itself (e.g., 'meet at the school').",
-          "conclusion": "Purpose = Ø; Building = The."
-        },
-        {
-          "type": "METHODE",
-          "titre": "Geographical Names Management",
-          "contenu": "Check the category of the geographical name. Oceans (the Atlantic), rivers (the Senegal River), and mountain ranges (the Alps) take 'the'. Lakes (Lake Victoria), single mountains (Kilimanjaro), and countries without plural names (Senegal, France) take zero article."
-        }
-      ],
-      "formules": [
-        "Unique Entity / Superlative -> The + Noun",
-        "Institution (Purpose) -> Ø + Institution",
-        "Institution (Building) -> The + Institution"
-      ]
+      "formules": []
     }
   ],
   "exercices": [
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Choosing A or An Phonetically",
-      "enonce": "Fill in the blanks with 'a' or 'an' in the following sentences set in Dakar: 1. Fatou bought ... uniform for her new job. 2. Aminata waited for ... hour at the bus station. 3. Developing ... economy requires skilled labor. 4. He is ... honorable citizen of Thiès.",
+      "titre": "Choisir entre a, an, the et Ø (article zero)",
+      "enonce": "Fill in the blanks with a, an, the, or Ø (no article):\n1. My brother wants to become _____ engineer after graduating from _____ university.\n2. It takes about _____ hour to drive from Dakar to Thies on _____ toll highway.\n3. _____ honesty is _____ essential quality in _____ leadership.\n4. She bought _____ uniform and _____ umbrella before the rainy season started.\n5. We usually have _____ breakfast at 7 a.m. before going to _____ school.\n6. _____ sun rises in _____ east and sets in _____ west.",
       "corrige_etapes": [
-        "1. 'uniform' starts with a semi-vowel sound /j/ (yook-form), so use 'a'.",
-        "2. 'hour' starts with a silent 'h', producing a vowel sound /aʊə/, so use 'an'.",
-        "3. 'economy' starts with the vowel sound /ɪ/, so use 'an'.",
-        "4. 'honorable' starts with a silent 'h', producing a vowel sound /ɒ/, so use 'an'."
+        "1. an (son voyelle /e/ devant \"engineer\") ; Ø (\"university\" en tant qu institution d etudes).",
+        "2. an (\"hour\" a un h muet -> son voyelle) ; the (autoroute a peage specifique bien connue entre Dakar et Thies).",
+        "3. Ø (\"honesty\" : nom abstrait en sens general) ; an (\"essential\" commence par un son voyelle) ; Ø (\"leadership\" : abstrait general).",
+        "4. a (\"uniform\" commence par le son consonne /j/) ; an (\"umbrella\" commence par le son voyelle /ʌ/).",
+        "5. Ø (repas en general : \"have breakfast\") ; Ø (institution pour sa fonction premiere : \"go to school\").",
+        "6. The (element unique) ; the (point cardinal : \"in the east\") ; the (\"in the west\")."
       ],
       "necessite_schema": false
     },
     {
       "numero": 2,
       "type": "Application",
-      "titre": "Generalizations and Zero Article",
-      "enonce": "Complete the sentences using either 'the' or the zero article (Ø): 1. ... water is essential for life in the Sahel. 2. ... students in Terminale classes work very hard for the BAC. 3. I love ... music played by traditional artists in Saint-Louis. 4. ... honesty is a valuable virtue.",
+      "titre": "Noms geographiques et institutions",
+      "enonce": "Complete each sentence with THE or Ø:\n1. _____ Senegal is located in _____ West Africa, bordering _____ Atlantic Ocean.\n2. _____ Senegal River forms the northern border between _____ Senegal and _____ Mauritania.\n3. Tourists often visit _____ Lake Retba, _____ Goree Island, and _____ Saloum Islands.\n4. Last week, my uncle went to _____ prison to interview inmates for his sociology thesis.\n5. After committing fraud, the businessman was sentenced to five years in _____ prison.\n6. _____ United Kingdom and _____ Gambia both have strong historical links with _____ English language.",
       "corrige_etapes": [
-        "1. 'water' is an uncountable noun used in a general sense -> Ø.",
-        "2. 'students' is a plural countable noun used in a general sense -> Ø.",
-        "3. 'music' is restricted by the relative clause 'played by traditional artists', making it specific -> The.",
-        "4. 'honesty' is an abstract uncountable noun used generally -> Ø."
+        "1. Ø Senegal ; Ø West Africa ; the Atlantic Ocean (ocean -> the).",
+        "2. The Senegal River (fleuve -> the) ; Ø Senegal ; Ø Mauritania (pays singuliers -> Ø).",
+        "3. Ø Lake Retba (lac -> Ø) ; Ø Goree Island (ile unique -> Ø) ; the Saloum Islands (archipel au pluriel -> the).",
+        "4. the prison (il visite le batiment pour une enquete, il n est pas detenu -> the).",
+        "5. Ø prison (il y est en tant que prisonnier, fonction premiere -> Ø).",
+        "6. The United Kingdom (contient \"Kingdom\") ; the Gambia (exception geographique classique) ; the English language (avec le mot \"language\", on met \"the\")."
       ],
       "necessite_schema": false
     },
     {
       "numero": 3,
       "type": "Approfondissement",
-      "titre": "Institutions and Geographic Names",
-      "enonce": "Choose the correct option between 'the' and zero article (Ø) in context: 1. My brother went to ... prison to visit a friend. 2. Mount Djilor is located in ... Sine-Saloum region. 3. We crossed ... Atlantic Ocean on our way to America. 4. Children must go to ... school every morning.",
+      "titre": "Sens general vs sens specifique (correction d erreurs)",
+      "enonce": "Each sentence below contains ONE article mistake typical of French-speaking candidates. Spot the mistake and write the correct sentence:\n1. The climate change is one of the biggest challenges facing the Africa today.\n2. He is an honest man who works as teacher in a secondary school.\n3. The music she was listening to was traditional, and I really love the music.\n4. She received an useful advice from her mentor before the oral exam.\n5. The rich should help the poors in times of economic crisis.\n6. My sister plays piano very well and speaks the Spanish fluently.",
       "corrige_etapes": [
-        "1. Visiting someone implies going to the physical building rather than serving a sentence -> 'the prison'.",
-        "2. 'Sine-Saloum' is a specific region modified with a proper name taking 'the' -> 'the Sine-Saloum region'.",
-        "3. Oceans always take the definite article -> 'the Atlantic Ocean'.",
-        "4. Going for the primary institutional purpose (education) -> Ø school."
+        "1. Ø Climate change is one of the biggest challenges facing Ø Africa today. (Pas de \"the\" devant un concept general ni devant un continent).",
+        "2. He is an honest man who works as A teacher in a secondary school. (Article indefini obligatoire devant une profession).",
+        "3. The music she was listening to was traditional, and I really love Ø music. (\"The music she was listening to\" est specifique, mais le deuxieme \"music\" est general -> Ø).",
+        "4. She received Ø useful advice (ou \"a piece of useful advice\") from her mentor before the oral exam. (\"Advice\" est indenombrable : jamais de \"a/an\" ; de plus \"useful\" prendrait \"a\", pas \"an\").",
+        "5. The rich should help the poor in times of economic crisis. (Adjectif substantive invariable : jamais de \"-s\" a \"the poor\").",
+        "6. My sister plays THE piano very well and speaks Ø Spanish fluently. (\"The\" devant un instrument avec \"play\", mais Ø devant une langue)."
       ],
       "necessite_schema": false
     },
     {
       "numero": 4,
-      "type": "Sujet_Examen",
-      "titre": "Comprehensive BAC Style Gap-Fill",
-      "enonce": "Fill in all gaps with 'a', 'an', 'the', or 'Ø': In ... modern world, learning ... languages is crucial. Last year, Ousmane traveled to ... United States to attend ... conference in Washington. He stayed at ... hotel near ... Potomac River. He realized that ... communication is key to international cooperation.",
+      "type": "Approfondissement",
+      "titre": "Choix nuances : a/an, the ou Ø dans un texte continu",
+      "enonce": "Fill in the blanks with a, an, the, or Ø:\n(1) _____ NGO based in Saint-Louis has launched (2) _____ innovative programme to support (3) _____ young entrepreneurs. (4) _____ programme focuses on (5) _____ renewable energy and (6) _____ sustainable agriculture. According to (7) _____ director, (8) _____ youth of Senegal have (9) _____ extraordinary potential, provided they receive (10) _____ proper training and (11) _____ fair access to (12) _____ credit.",
       "corrige_etapes": [
-        "Gap 1: 'modern world' is unique -> 'the modern world'.",
-        "Gap 2: 'languages' is a plural noun used in a general sense -> 'Ø languages'.",
-        "Gap 3: 'United States' is a plural country name requiring 'the' -> 'the United States'.",
-        "Gap 4: 'conference' is a singular countable noun introduced for the first time -> 'a conference'.",
-        "Gap 5: 'hotel' is a singular countable noun mentioned for the first time -> 'a hotel'.",
-        "Gap 6: 'Potomac River' is a river name requiring 'the' -> 'the Potomac River'.",
-        "Gap 7: 'communication' is an uncountable noun used in a general sense -> 'Ø communication'."
+        "(1) An (\"NGO\" se prononce /en/ -> son voyelle) ; (2) an (\"innovative\" -> son voyelle) ; (3) Ø (pluriel en sens general : les jeunes entrepreneurs).",
+        "(4) The (deuxieme mention du programme -> reference definie) ; (5) Ø (indenombrable en sens general) ; (6) Ø (indenombrable en sens general).",
+        "(7) the (le directeur specifique de cette ONG) ; (8) the (\"youth\" est determine par \"of Senegal\" -> the) ; (9) Ø (ou \"an\" si l on insiste sur un type de potentiel ; \"potential\" est generalement indenombrable, mais \"an extraordinary potential\" est aussi admis ; preferer Ø en grammaire stricte).",
+        "(10) Ø (\"training\" est indenombrable) ; (11) Ø (\"access\" est indenombrable) ; (12) Ø (\"credit\" au sens general est indenombrable)."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "BAC Senegal — Linguistic Competence (Articles in Context)",
+      "enonce": "Complete the following passage with A, AN, THE, or Ø (0.5 pt each = 6 pts):\nLast July, I travelled by (1) _____ bus to (2) _____ Kaolack to attend (3) _____ youth summit on (4) _____ digital literacy. (5) _____ conference was held in (6) _____ modern auditorium near (7) _____ Saloum River. One of (8) _____ most inspiring speakers was (9) _____ honourable woman who works as (10) _____ university lecturer in (11) _____ United States. She explained that (12) _____ technology alone cannot solve our problems without human values.",
+      "corrige_etapes": [
+        "(1) Ø (\"by bus\" : moyen de transport apres \"by\" -> Ø).",
+        "(2) Ø (nom de ville -> Ø).",
+        "(3) a (\"youth\" commence par le son consonne /j/ -> \"a youth summit\").",
+        "(4) Ø (concept abstrait en sens general -> Ø).",
+        "(5) The (deuxieme mention de l evenement / reference specifique -> The).",
+        "(6) a (premiere mention d un nom denombrable singulier -> a).",
+        "(7) the (nom de fleuve -> the Saloum River).",
+        "(8) the (superlatif : \"one of the most inspiring speakers\").",
+        "(9) an (\"honourable\" a un h muet -> son voyelle -> an).",
+        "(10) a (\"university\" commence par le son /j/, et article obligatoire devant profession -> a).",
+        "(11) the (pays contenant \"States\" -> the United States).",
+        "(12) Ø (\"technology\" en sens general -> Ø)."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "BAC Senegal — Essay Writing (Guided Paragraph on Education and Youth)",
+      "enonce": "Topic (150-200 words): \"Why is quality education considered the cornerstone of development in Africa? Discuss using concrete examples from Senegal.\"\nRequirement: Pay particular attention to article accuracy (zero article in generalizations, definite article for specific references, and correct a/an phonetic choices).",
+      "corrige_etapes": [
+        "Etape 1 — Points de vigilance grammaticale : utiliser Ø devant \"education\", \"poverty\", \"development\", \"Africa\", \"Senegal\", \"young people\", \"science\" ; utiliser THE devant \"the African continent\", \"the future of our country\", \"the most effective way\", \"the unemployed\" ; verifier \"a university\", \"an essential tool\", \"an equal opportunity\".",
+        "Etape 2 — Modele redige (environ 170 mots) : \"Education is universally recognized as an essential driver of social and economic progress across Africa. First, quality schooling gives young people the skills they need to enter a competitive job market. In Senegal, where a large majority of the population is under twenty-five, investing in science, technology, and vocational training is the most effective way to reduce unemployment. When students leave school with practical competences, they can launch innovative businesses instead of waiting for public-sector jobs. Second, education promotes equality and active citizenship. Giving girls an equal opportunity to attend university transforms entire communities, because educated women tend to improve healthcare and family incomes. Finally, the history of developed nations shows that natural resources alone are never enough: human capital makes the real difference. Therefore, governments, teachers, and parents must work together to ensure that every child, whether in Dakar or in a remote village, has access to a solid and inspiring education.\"",
+        "Etape 3 — Auto-verification : verifier qu aucun \"the\" abusif n apparait devant \"Education\", \"Africa\", \"Senegal\", \"science\", \"unemployment\", \"equality\", \"healthcare\", \"human capital\" ou \"governments\"."
       ],
       "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "Which article should be used before an uncountable noun used in a general sense?",
+      "question": "Choose the right article: \"She gave _____ honest answer to the examiner.\"",
       "options": [
+        "a",
+        "an",
+        "the",
+        "Ø"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le \"h\" de \"honest\" est muet ; le mot commence par un son vocalique -> \"an\"."
+    },
+    {
+      "question": "Choose the right article: \"He is studying at _____ university in Saint-Louis.\"",
+      "options": [
+        "an",
+        "a",
+        "Ø",
+        "the"
+      ],
+      "correctIndex": 1,
+      "explanation": "\"University\" commence par le son consonantique /j/ -> \"a university\" (premiere mention non specifiee)."
+    },
+    {
+      "question": "Complete: \"_____ patience is a virtue that every student needs.\"",
+      "options": [
+        "The",
         "A",
         "An",
-        "The",
-        "Zero article (Ø)"
+        "Ø"
       ],
       "correctIndex": 3,
-      "explanation": "Uncountable nouns in a general sense require the zero article."
+      "explanation": "Nom abstrait indenombrable en sens general -> article zero (Ø)."
     },
     {
-      "question": "Choose the correct form: 'He is ... honest man.'",
+      "question": "Complete: \"_____ patience that this teacher shows is remarkable.\"",
+      "options": [
+        "Ø",
+        "A",
+        "The",
+        "An"
+      ],
+      "correctIndex": 2,
+      "explanation": "Ici \"patience\" est specifiee par la relative \"that this teacher shows\" -> \"The\"."
+    },
+    {
+      "question": "Complete: \"My father is _____ architect and my mother is _____ nurse.\"",
+      "options": [
+        "an / a",
+        "Ø / Ø",
+        "the / the",
+        "a / an"
+      ],
+      "correctIndex": 0,
+      "explanation": "Article indefini obligatoire devant les professions : \"an architect\" (son voyelle) et \"a nurse\" (son consonne)."
+    },
+    {
+      "question": "Complete: \"The Red Cross provides aid to _____ homeless and _____ elderly.\"",
+      "options": [
+        "Ø / Ø",
+        "a / an",
+        "the / the",
+        "the / Ø"
+      ],
+      "correctIndex": 2,
+      "explanation": "\"The + adjectif\" designe une categorie sociale complete (\"the homeless\", \"the elderly\")."
+    },
+    {
+      "question": "Complete: \"She goes to _____ work by _____ train every morning.\"",
+      "options": [
+        "the / the",
+        "Ø / Ø",
+        "the / Ø",
+        "Ø / a"
+      ],
+      "correctIndex": 1,
+      "explanation": "Expressions idiomatiques sans article : \"go to work\" et \"by train\"."
+    },
+    {
+      "question": "Complete: \"We spent two weeks near _____ Sahara Desert.\"",
+      "options": [
+        "Ø",
+        "a",
+        "the",
+        "an"
+      ],
+      "correctIndex": 2,
+      "explanation": "Les noms de deserts prennent toujours \"the\" (\"the Sahara Desert\")."
+    },
+    {
+      "question": "Complete: \"_____ Mount Kilimanjaro is the highest mountain in _____ Africa.\"",
+      "options": [
+        "The / the",
+        "Ø / Ø",
+        "The / Ø",
+        "Ø / the"
+      ],
+      "correctIndex": 1,
+      "explanation": "Sommet isole (\"Mount Kilimanjaro\") et continent (\"Africa\") -> article zero (Ø) pour les deux."
+    },
+    {
+      "question": "Complete: \"I sent _____ SMS to my classmate about the revision session.\"",
       "options": [
         "a",
         "an",
+        "Ø",
+        "the"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le sigle \"SMS\" commence par le son voyelle /es/ -> \"an SMS\"."
+    },
+    {
+      "question": "Complete: \"My aunt went to _____ school to meet the headmaster about my grades.\"",
+      "options": [
+        "Ø",
         "the",
-        "Ø"
-      ],
-      "correctIndex": 1,
-      "explanation": "'Honest' begins with a silent 'h', creating a vowel sound, hence 'an'."
-    },
-    {
-      "question": "When do we use 'the' before an institution like school or hospital?",
-      "options": [
-        "When going there to study or receive treatment",
-        "When referring to the physical building or visiting someone",
-        "Always",
-        "Never"
-      ],
-      "correctIndex": 1,
-      "explanation": "Primary purpose uses zero article; physical building or visiting uses 'the'."
-    },
-    {
-      "question": "Which geographical name requires the definite article 'the'?",
-      "options": [
-        "Lake Victoria",
-        "Mount Kilimanjaro",
-        "The Sahara Desert",
-        "Senegal"
-      ],
-      "correctIndex": 2,
-      "explanation": "Deserts, oceans, rivers, and mountain ranges take 'the'."
-    },
-    {
-      "question": "Identify the correct sentence:",
-      "options": [
-        "I like the cats.",
-        "I like cats.",
-        "I like a cats.",
-        "I like an cat."
-      ],
-      "correctIndex": 1,
-      "explanation": "Plural nouns in general statements take the zero article."
-    },
-    {
-      "question": "Choose the correct article: 'She plays ... piano very well.'",
-      "options": [
-        "a",
         "an",
-        "the",
-        "Ø"
+        "a"
+      ],
+      "correctIndex": 1,
+      "explanation": "Elle ne va pas a l ecole pour etudier, mais pour une visite/reunion dans le batiment -> \"the school\"."
+    },
+    {
+      "question": "Complete: \"Fatou plays _____ kora beautifully, and she also plays _____ basketball.\"",
+      "options": [
+        "the / the",
+        "Ø / the",
+        "the / Ø",
+        "Ø / Ø"
       ],
       "correctIndex": 2,
-      "explanation": "Musical instruments take the definite article 'the' when talking about playing them."
+      "explanation": "Instrument de musique avec \"play\" -> \"the kora\" ; sport avec \"play\" -> Ø \"basketball\"."
     }
   ],
   "fiche_memo": [
-    "Use zero article (Ø) for plural and uncountable nouns in general statements.",
-    "Choose 'a' before consonant sounds and 'an' before vowel sounds, regardless of spelling.",
-    "Use 'the' for specific, unique, or previously mentioned entities.",
-    "Institutional purpose takes Ø (go to school), while the building takes 'the' (go to the school).",
-    "Oceans, rivers, deserts, and mountain ranges require 'the'.",
-    "Countries with singular proper names take Ø, while plural country names take 'the'."
+    "A vs AN depend du SON initial, jamais de la lettre : a university, a European, a one-way ticket / an hour, an honest man, an NGO.",
+    "Article indefini obligatoire devant les professions (\"She is a doctor\") et les taux (\"twice a week\").",
+    "Generalisations : TOUJOURS article zero (Ø) devant les pluriels et les indenombrables (\"Ø Education matters\", \"Ø Students need Ø rest\").",
+    "Des qu un nom est precise par \"of...\" ou une relative, on emploie THE (\"The education of girls\", \"The water in this glass\").",
+    "The + adjectif (the poor, the rich, the unemployed) = groupe humain invariable avec verbe au PLURIEL.",
+    "Institutions (school, hospital, prison, bed, mosque, church) : Ø pour la fonction premiere, THE pour le batiment/une visite.",
+    "Geographie : Ø pour continents, pays singuliers, villes, lacs, sommets isoles ; THE pour fleuves, oceans, deserts, archipels, chaines de montagnes et USA/UK/Gambia.",
+    "Ø devant langues, sports, repas generaux, matieres scolaires et moyens de transport apres \"by\" (\"by bus\")."
   ],
   "lexique": [
     {
-      "terme": "Definite Article",
-      "definition": "The article 'the' used to refer to specific or previously mentioned nouns."
+      "terme": "Indefinite article (a / an)",
+      "definition": "Article utilise devant un nom denombrable singulier non identifie, choisi selon le son initial."
     },
     {
-      "terme": "Indefinite Article",
-      "definition": "The articles 'a' and 'an' used with singular countable nouns for general or first-time references."
+      "terme": "Definite article (the)",
+      "definition": "Article designant un referent precis, identifie, unique ou determine par le contexte."
     },
     {
-      "terme": "Zero Article",
-      "definition": "The absence of an overt article before a noun, typically used for plural and uncountable nouns in general contexts."
+      "terme": "Zero article (Ø)",
+      "definition": "Absence d article, obligatoire en anglais pour les generalisations avec pluriels et indenombrables."
     },
     {
-      "terme": "Phonetic Sound",
-      "definition": "The audible pronunciation of a word that dictates whether 'a' or 'an' is selected."
+      "terme": "Generic reference",
+      "definition": "Reference a une categorie ou un concept dans son ensemble (souvent Ø + pluriel/indenombrable)."
     },
     {
-      "terme": "Generalization",
-      "definition": "A statement about an entire class or category of items rather than a specific instance."
+      "terme": "Specific reference",
+      "definition": "Reference a un element particulier identifie par le locuteur et l interlocuteur (the)."
     },
     {
-      "terme": "Interference",
-      "definition": "The erroneous carryover of grammatical structures from one's native language into English."
+      "terme": "Nominalized adjective",
+      "definition": "Adjectif precede de \"the\" designant une classe de personnes (\"the poor\", \"the elderly\"), suivi d un verbe pluriel."
+    },
+    {
+      "terme": "Aspirated h vs Silent h",
+      "definition": "Distinction phonetique entre h prononce (\"a hospital\") et h muet (\"an hour\", \"an honest man\")."
+    },
+    {
+      "terme": "Institutional noun",
+      "definition": "Nom de lieu social (school, hospital, prison) qui prend Ø pour sa fonction premiere et THE pour le batiment."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Phonetique",
+      "front": "Pourquoi dit-on \"a university\" mais \"an umbrella\" ?",
+      "back": "\"University\" commence par le son consonne /j/ (a university), alors que \"umbrella\" commence par le son voyelle /ʌ/ (an umbrella)."
+    },
+    {
+      "tag": "Anti-calque",
+      "front": "Traduisez : \"La technologie change la vie des jeunes.\"",
+      "back": "\"Technology is changing the lives of young people.\" (Pas de \"the\" devant \"technology\" ni \"young people\" en sens general)."
+    },
+    {
+      "tag": "Institutions",
+      "front": "Quelle difference entre \"He is in hospital\" et \"He is in the hospital\" ?",
+      "back": "\"In hospital\" = il est hospitalise comme patient. \"In the hospital\" = il se trouve dans le batiment (visiteur, technicien, etc.)."
+    },
+    {
+      "tag": "Geographie",
+      "front": "Faut-il \"the\" devant : Senegal, Atlantic Ocean, Senegal River, Africa, Mount Kilimanjaro ?",
+      "back": "Ø Senegal, THE Atlantic Ocean, THE Senegal River, Ø Africa, Ø Mount Kilimanjaro."
+    },
+    {
+      "tag": "Adjectifs",
+      "front": "Corrigez : \"The unemployed needs help from the government.\"",
+      "back": "\"The unemployed NEED help from the government.\" (\"The + adjectif\" prend toujours un verbe au pluriel)."
+    },
+    {
+      "tag": "Sigles",
+      "front": "Choisissez A ou AN : ___ NGO, ___ UNESCO site, ___ SMS, ___ European project.",
+      "back": "AN NGO (/en/), A UNESCO site (/ju:/), AN SMS (/es/), A European project (/ju:/)."
     }
   ],
   "metadata_future": {
     "wolof_pret": false
-  },
-  "partie": "Programme officiel",
-  "resume_court": "Master the rules governing indefinite, definite, and zero articles in English, focusing on generalizations, phonetic selection of a/an, and proper usage with institutions and geographical names."
+  }
 }

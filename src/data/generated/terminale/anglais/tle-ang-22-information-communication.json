@@ -6,73 +6,146 @@
   "numero_chapitre": 22,
   "titre_chapitre": "Theme: Information and Communication",
   "duree_heures": 4,
+  "partie": "Part II — Themes, Reading & Essay Writing",
+  "resume_court": "Etude complete du paysage mediatique contemporain : liberte de la presse et democratie, revolution des reseaux sociaux et messageries (WhatsApp, X, TikTok) au Senegal, mecanismes de la desinformation (fake news, clickbait, echo chambers, deepfakes) et education aux medias (fact-checking, citoyennete numerique). Inclut les outils de discours rapporte (Reported Speech) et un entrainement complet BAC L & S.",
   "objectifs_pedagogiques": [
-    "Analyze the role of traditional media and social networks in democracy",
-    "Identify mechanisms of misinformation such as fake news, clickbait, and echo chambers",
-    "Promote fact-checking and responsible digital citizenship"
+    "Analyser en anglais le role democratique des medias traditionnels (the Fourth Estate) et la transformation apportee par les reseaux sociaux et le journalisme citoyen.",
+    "Identifier et decrire precisement les derives de l'ere numerique : misinformation, disinformation, fake news, clickbait, echo chambers et cyberbullying.",
+    "Maitriser le discours rapporte (Reported Speech) et les verbes introducteurs journalistiques (claim, allege, warn, deny, urge, confirm) pour rapporter des sources avec rigueur.",
+    "Reussir une comprehension ecrite type BAC L/S sur la lutte contre les fausses nouvelles et le fact-checking en Afrique de l'Ouest.",
+    "Rediger un essai argumentatif ou un article de presse (200 a 250 mots) sur la liberte d'expression et la responsabilite numerique."
   ],
   "prerequis": [
-    "Basic knowledge of print and broadcast journalism",
-    "Familiarity with social networking platforms",
-    "Intermediate English reading and argumentative skills"
+    "Connaissance des temps du passe et des transformations de base du discours indirect.",
+    "Experience quotidienne des medias (radio, television, presse ecrite, reseaux sociaux).",
+    "Maitrise des connecteurs d'opposition et d'addition en anglais."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "What is the key difference between 'misinformation' and 'disinformation'?",
+      "options": [
+        "Misinformation is always broadcast on TV, while disinformation is only in newspapers.",
+        "Misinformation is false information shared without intent to deceive, whereas disinformation is deliberately fabricated to mislead.",
+        "Disinformation is always true, whereas misinformation is satire.",
+        "There is no difference in meaning between the two words."
+      ],
+      "correctIndex": 1,
+      "explanation": "'Misinformation' designe une fausse information partagee par erreur ou ignorance, tandis que 'disinformation' designe une manipulation deliberee destinee a tromper l'opinion."
+    },
+    {
+      "question": "What does the media term 'clickbait' refer to?",
+      "options": [
+        "A verified investigative journalism report",
+        "Sensationalized or misleading headlines designed solely to attract clicks and advertising revenue",
+        "A cybersecurity tool that blocks spam emails",
+        "A government agency regulating radio frequencies"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le 'clickbait' (piege a clics) utilise des titres racoleurs ou exageres pour pousser les internautes a cliquer, souvent au detriment de la qualite de l'information."
+    },
+    {
+      "question": "Report the following journalist's statement correctly: 'We are verifying these viral rumors today,' the editor said.",
+      "options": [
+        "The editor said that they are verifying these viral rumors today.",
+        "The editor said that they were verifying those viral rumors that day.",
+        "The editor said that we were verifying those viral rumors yesterday.",
+        "The editor said that they verified these viral rumors that day."
+      ],
+      "correctIndex": 1,
+      "explanation": "Au discours rapporte au passe (backshift) : 'we' -> 'they', 'are verifying' -> 'were verifying', 'these' -> 'those', 'today' -> 'that day'."
+    }
   ],
   "sections": [
     {
-      "titre": "1. The Evolution of Press Freedom and Its Democratic Role",
+      "titre": "1. Medias traditionnels, liberte de la presse et revolution numerique",
       "explication_complete": [
-        "Press freedom is traditionally considered the cornerstone of any functioning democracy. It acts as the fourth estate, holding governments and institutions accountable to the public. In Senegal, Article 11 of the Constitution guarantees freedom of expression and the press, fostering an environment where independent newspapers, radio stations, and television channels operate to inform citizens.",
-        "However, the transition from traditional media, such as print newspapers and state broadcasting, to digital platforms has profoundly reshaped the information landscape. While traditional media adheres to professional ethics, editorial oversight, and verification processes, digital media operates at an unprecedented speed. This speed often compromises the depth and accuracy of reporting, creating new tensions between absolute freedom of expression and the societal need for reliable information."
+        "Dans toute societe democratique, une presse libre et independante est qualifiee de 'Fourth Estate' (quatrieme pouvoir), aux cotes des pouvoirs legislatif, executif et judiciaire. Son role fondamental est celui d'un 'watchdog' (chien de garde de la democratie) : enqueter sur la gestion publique ('investigative journalism'), informer objectivement les citoyens et demander des comptes aux dirigeants ('hold authorities accountable'). Au Senegal, la pluralite mediatique — quotidiens ecrits, radios communautaires en langues nationales, chaines de television privees et sites d'information en ligne — contribue activement a la vitalite du debat citoyen.",
+        "Cependant, le passage des medias traditionnels ('mainstream / traditional media') aux plateformes numeriques ('social media' et messageries instantanees comme WhatsApp, Facebook, X, TikTok et YouTube) a bouleverse la facon dont l'information est produite et consommee. Autrefois, chaque article passait par un filtre editorial rigoureux ('editorial oversight' et 'gatekeeping') : verification des sources, droit de reponse et deontologie journalistique ('journalistic ethics'). Aujourd'hui, tout citoyen muni d'un smartphone peut filmer un evenement et le diffuser en temps reel ('citizen journalism').",
+        "Cette democratisation de la parole comporte des avantages indeniables : elle brise les monopoles d'information, donne une voix aux communautes rurales ou marginalisees et permet d'alerter rapidement la population en cas d'urgence sanitaire ou climatique. Neanmoins, la course au buzz et a l'instantanéite ('the race for scoops and virality') fragilise la qualite de l'information. De nombreux sites privilegeant les revenus publicitaires cedent au 'sensationalism' et au 'clickbait' au lieu de verifier les faits avant de publier.",
+        "A l'examen du BAC (series L et S), il est crucial de savoir opposer de maniere structuree les atouts de l'ere numerique ('instant connectivity', 'democratized access to knowledge', 'civic awareness') a ses derives ('information overload', 'erosion of trust', 'loss of editorial standards')."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "Definition of the Fourth Estate",
-          "contenu": "The fourth estate refers to the press and news media both in explicit capacity of advocacy and implicit ability to frame political issues, serving as an unofficial branch of checks and balances against political power.",
-          "conclusion": "An independent press prevents authoritarian drifts."
-        },
-        {
-          "type": "METHODE",
-          "titre": "Analyzing Press Freedom in Essays",
-          "contenu": "When addressing media freedom in a Baccalaureate essay, always structure the argument around two axes: first, the indispensable watchdog role of journalists; second, the legal and ethical boundaries that prevent defamation and the incitement of violence.",
-          "conclusion": "Balance absolute rights with civic responsibility."
-        }
-      ],
-      "formules": []
-    },
-    {
-      "titre": "2. Mechanisms of Misinformation in the Digital Era",
-      "explication_complete": [
-        "The democratization of content creation through social networks has given rise to systemic misinformation. Unlike traditional journalism, digital ecosystems rely on algorithms designed to maximize user engagement rather than factual accuracy. Phenomena such as clickbait use sensationalist headlines to lure readers into clicking links containing unverified or misleading data.",
-        "Furthermore, echo chambers isolate users within information bubbles where their preexisting beliefs are constantly reinforced, while contradictory facts are dismissed as fake news. In urban centers like Dakar or regional hubs like Thiès and Saint-Louis, the rapid circulation of WhatsApp voice notes and manipulated imagery poses a severe threat to social cohesion and public health, as observed during recent health or political crises."
-      ],
-      "encadres": [
-        {
-          "type": "ATTENTION",
-          "titre": "The Danger of Virality over Veracity",
-          "contenu": "Social media algorithms reward emotional triggers like outrage and fear. A false sensational story spreads significantly faster on digital networks than a dry, nuanced correction by a professional journalist.",
-          "conclusion": "Do not share unverified content simply because it evokes a strong emotional reaction."
+          "titre": "Vocabulaire des medias et du journalisme",
+          "contenu": "- The Fourth Estate / watchdog : le quatrieme pouvoir / garant de la transparence\n- Mainstream media : medias traditionnels ou grand public\n- Citizen journalism : journalisme citoyen\n- Editorial oversight / bias : controle editorial / parti pris\n- Reliable / trustworthy source : source fiable\n- Breaking news / headline : derniere minute / gros titre\n- Freedom of speech / censorship : liberte d'expression / censure",
+          "conclusion": "Attention : 'news' est TOUJOURS singulier et indenombrable en anglais ('The news is shocking', 'a piece of news', JAMAIS 'a news' ni 'the news are')."
         },
         {
           "type": "EXEMPLE_RESOLU",
-          "titre": "Identifying Clickbait",
-          "contenu": "Statement: 'You will never believe what this Dakar politician did yesterday!' Analysis: This title relies on curiosity gaps and avoids stating facts, which is the hallmark of clickbait designed to generate ad revenue.",
-          "conclusion": "Look for informative headlines rather than emotional hooks."
+          "titre": "Comparer medias traditionnels et reseaux sociaux en une phrase",
+          "contenu": "'Whereas traditional newspapers rely on editorial verification before printing a story, social media platforms prioritize speed and viral engagement, often allowing unverified rumors to spread faster than facts.'",
+          "conclusion": "L'emploi de 'Whereas' (alors que) et de verbes precis ('rely on', 'prioritize', 'spread') cree un contraste clair et academique."
         }
       ],
       "formules": []
     },
     {
-      "titre": "3. Fact-Checking and Responsible Digital Citizenship",
+      "titre": "2. Desinformation, chambres d'echo et citoyennete numerique responsable",
       "explication_complete": [
-        "Combatting the proliferation of fake news requires active digital citizenship and rigorous fact-checking methodologies. Fact-checking involves verifying the factual accuracy of claims made in public discourse, media reports, and viral social media posts. Organizations in West Africa, such as Africa Check, play a vital role in debunking false rumors circulating in local and international languages.",
-        "Responsible digital citizenship requires individuals to pause before sharing, verify sources, cross-reference multiple reputable outlets, and consider the potential societal impact of spreading unverified information. Education systems must integrate media literacy to equip students with the critical thinking skills necessary to navigate the modern information ecosystem safely."
+        "L'un des defis majeurs du XXIe siecle est la proliferation de la fausse information. En anglais, les chercheurs distinguent trois phenomenes precis : 'misinformation' (fausse information partagee sans mauvaise intention, par exemple un remede medical errone transmis sur un groupe familial WhatsApp), 'disinformation' (fausse information fabriquee intentionnellement pour manipuler une election, escroquer ou attiser la haine) et 'malinformation' (information vraie utilisee hors contexte pour nuire, comme la divulgation malveillante de donnees privees).",
+        "Ces contenus se propagent d'autant plus vite qu'ils exploitent les algorithmes des reseaux sociaux et nos biais cognitifs. Les plateformes enferment souvent les utilisateurs dans des 'echo chambers' (chambres d'echo) ou des 'filter bubbles' (bulles de filtres) : l'algorithme ne leur montre que des opinions qui confirment leurs propres croyances ('confirmation bias'), ce qui accentue la polarisation sociale ('social polarization') et l'intolerance. L'apparition des 'deepfakes' (videos ou audios manipules par IA) rend la detection du faux encore plus difficile.",
+        "Au Senegal et en Afrique de l'Ouest, des redacteurs specialises et des organisations independantes de verification des faits — comme Africa Check a Dakar — jouent un role essentiel de 'fact-checking' (verification factuelle) en langues francaise, anglaise et nationales (wolof, pulaar) pour demonter les rumeurs sanitaires, economiques ou electorales ('debunking fake news').",
+        "Mais la lutte contre la desinformation ne repose pas uniquement sur les journalistes ou sur la loi : elle exige une veritable 'media and information literacy' (education aux medias et a l'information) des le lycee. Etre un 'responsible digital citizen' (citoyen numerique responsable) implique de pratiquer la reflexion critique avant de partager ('think before you share'), de recouper les sources ('cross-check sources'), de refuser le cyberharcelement ('cyberbullying') et de respecter la vie privee d'autrui."
       ],
       "encadres": [
         {
           "type": "METHODE",
-          "titre": "The SIFT Method for Fact-Checking",
-          "contenu": "1. Stop before sharing. 2. Investigate the source. 3. Find better coverage from trusted institutions. 4. Trace claims, quotes, and media to the original context.",
-          "conclusion": "Apply these four steps systematically before relaying digital content."
+          "titre": "La methode SIFT pour verifier une information (Fact-Checking)",
+          "contenu": "Pour presenter des solutions concretes dans un essai sur les fake news, citez 4 reflexes simples :\n1. Stop : ne pas partager sous le coup de l'emotion (colere, peur, surprise).\n2. Investigate the source : verifier qui publie l'information (media reconnu ou compte anonyme ?).\n3. Find better coverage : recouper l'info sur deux ou trois sources fiables.\n4. Trace claims & dates : verifier la date originale d'une photo ou video (souvent recyclee hors contexte).",
+          "conclusion": "Ces quatre etapes concretes enrichissent immediatement un paragraphe 'Solutions' dans un Problem-Solution Essay."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Pieges grammaticaux : 'news', 'media', 'information'",
+          "contenu": "- 'Information' est INDENOMBRABLE : on dit 'useful information' ou 'a piece of information', JAMAIS 'an information' ni 'informations'.\n- 'News' finit par '-s' mais est SINGULIER : 'Fake news spreads quickly' (avec '-s' au verbe !).\n- 'Media' est historiquement le pluriel de 'medium' ('The media play / plays a vital role' — les deux accords sont acceptes aujourd'hui, mais soyez coherent dans toute votre copie).",
+          "conclusion": "Ne jamais ecrire 'informations' ou 'the news are' est l'un des reflexes les plus rentables au BAC."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "3. Outils grammaticaux : discours rapporte (Reported Speech) et verbes journalistiques",
+      "explication_complete": [
+        "Dans le domaine de l'information et de la communication, rapporter fidelement les propos d'un temoin, d'un expert ou d'un dirigeant est fondamental. En anglais, le passage du discours direct au discours rapporte ('Reported Speech') obeit a la regle du recul des temps ('backshift') lorsque le verbe introducteur est au passe ('said', 'claimed', 'warned', 'explained') :\n- Present Simple -> Past Simple ('is' -> 'was')\n- Present Continuous -> Past Continuous ('are spreading' -> 'were spreading')\n- Past Simple / Present Perfect -> Past Perfect ('published / have published' -> 'had published')\n- Will -> Would ; Can -> Could ; May -> Might ; Must -> Had to.",
+        "Il faut egalement adapter les pronoms personnels et les marqueurs de temps et de lieu : 'now' -> 'then', 'today' -> 'that day', 'yesterday' -> 'the day before / the previous day', 'tomorrow' -> 'the next / following day', 'here' -> 'there', 'this / these' -> 'that / those'. Pour rapporter une question fermee (Yes/No), on utilise 'if' ou 'whether' SANS inversion sujet-verbe et SANS 'do/does/did' : 'Did you verify the source?' -> 'The editor asked if I had verified the source.' Pour une question ouverte (Wh-), on garde le mot interrogatif suivi de l'ordre affirmatif : 'Why do rumors go viral?' -> 'She asked why rumors went viral.'",
+        "Au niveau Terminale (L et S), les correcteurs apprecient particulierement l'usage de verbes introducteurs varies ('Reporting Verbs') qui expriment la nuance ou l'attitude de l'auteur :\n- + that-clause : claim (pretendre), allege (alleguer), confirm (confirmer), admit (admettre), warn (avertir).\n- + V-ing : deny (nier : 'He denied spreading false rumors'), accuse someone of ('They accused the blog of fabricating quotes'), suggest ('Experts suggested teaching media literacy').\n- + to + BV : advise / urge / warn / encourage someone to ('Fact-checkers urged citizens to verify WhatsApp forwards')."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Structures des verbes introducteurs (Reporting Verbs)",
+          "contenu": "- Verb + (that) + clause : say, explain, claim, allege, warn, admit, confirm\n- Verb + object + to + BV : tell, ask, advise, urge, warn (not) to, remind\n- Verb + V-ing : deny, admit, suggest, recommend\n- Verb + preposition + V-ing : accuse sb of, blame sb for, apologize for, insist on",
+          "conclusion": "Varier au-dela de 'he said / she said' demontre une maitrise avancee du style journalistique et academique."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Rapporter une question et un conseil au BAC",
+          "contenu": "1. Direct : 'Have you checked the original date of this video?' the teacher asked us.\n-> Reported : The teacher asked us whether (ou if) we had checked the original date of that video.\n2. Direct : 'Do not share unverified audio messages on WhatsApp!' the journalist warned citizens.\n-> Reported : The journalist warned citizens not to share unverified audio messages on WhatsApp.",
+          "conclusion": "Notez l'ordre affirmatif dans la question rapportee ('we had checked', jamais 'had we checked') et 'not to + BV' pour un ordre negatif."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "4. Methodologie BAC L & S : analyser un article de presse et rediger un Problem-Solution Essay",
+      "explication_complete": [
+        "Les textes de Reading Comprehension sur l'information et la communication sont tres souvent des articles de presse ou des tribunes ('op-eds'). Avant meme de lire les details, identifiez le titre ('headline'), la source et la date s'ils sont indiques, puis reperez le 'lead paragraph' (le chapeau ou premier paragraphe), qui repond generalement aux '5 Ws' du journalisme : Who, What, Where, When, Why. Distinguez toujours les faits etablis ('facts') des opinions ou citations ('opinions / allegations') signalees par des verbes comme 'claim', 'argue', 'according to'.",
+        "Sur ce theme, l'Essay Writing prend frequemment la forme d'un 'Problem-Solution Essay' (ex. : 'Fake news on social media poses a serious threat to social peace. Analyze the causes and consequences of this phenomenon and propose concrete solutions.'). La structure ideale en 4 paragraphes est la suivante : (1) Introduction : constat de l'essor des reseaux sociaux + problematique ; (2) Paragraphe 1 (Causes & Consequences) : anonymat, course aux clics, chambres d'echo -> panique, polarisation, perte de confiance ; (3) Paragraphe 2 (Solutions concretes) : education aux medias a l'ecole, fact-checking en langues locales, responsabilisation des plateformes et lois equilibrees sans censure ; (4) Conclusion : appel a la citoyennete numerique responsable.",
+        "Une autre consigne classique consiste a rediger un 'Newspaper Article' ou une 'Letter to the Editor' (lettre au redacteur en chef). Pour un article, ajoutez un titre accrocheur mais serieux ('Catchy Headline'), une attaque directe ('engaging lead') et des paragraphes courts. Pour une 'Letter to the Editor', utilisez la formule 'Dear Editor,' et 'Yours faithfully,' a la fin, en reference a un article recent ('I am writing in response to your recent article on...')."
+      ],
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "Structure gagnante du Problem-Solution Essay (200-250 mots)",
+          "contenu": "- Introduction (~40 mots) : Contexte numerique + enjeu de la desinformation + annonce ('This essay will examine the roots of this issue before suggesting practical remedies.').\n- Body 1 — Causes & Effects (~75 mots) : Pourquoi les fake news se propagent + consequences sur la societe.\n- Body 2 — Solutions (~80 mots) : 2 a 3 solutions concretes (ecole, fact-checking, regulation ethique).\n- Conclusion (~35 mots) : Bilan + message final sur la responsabilite individuelle ('Ultimately, fighting fake news begins with every citizen's critical mind.').",
+          "conclusion": "Equilibrez bien le volume entre l'analyse du probleme et la proposition de solutions."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Distinguer regulation democratique et censure",
+          "contenu": "Dans un essai sur les reseaux sociaux, evitez de proposer de 'couper Internet' ou 'd'interdire les reseaux sociaux' comme solution miracle. Montrez plutot comment concilier liberte d'expression ('freedom of expression') et responsabilite legale ('legal accountability') contre la diffamation et l'incitation a la haine.",
+          "conclusion": "Cette nuance democratique est particulierement valorisee par les jurys du BAC L et S."
         }
       ],
       "formules": []
@@ -82,153 +155,303 @@
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Vocabulary Matching on Media Terms",
-      "enonce": "Match each definition to the correct media term: 1. A sensational headline designed to attract clicks. 2. An environment where a person only encounters information that reinforces their opinions. 3. False information spread deliberately to deceive. A) Echo chamber. B) Clickbait. C) Disinformation.",
+      "titre": "Lexique des medias et de la desinformation",
+      "enonce": "Complete each sentence with the correct term from the box: [echo chamber - fact-checking - clickbait - watchdog - disinformation - media literacy].\n1. Independent journalism acts as a democratic _____ by exposing corruption and abuses of power.\n2. Sensational headlines that exaggerate a minor story just to earn ad revenue are known as _____.\n3. When algorithms only show users opinions they already agree with, they trap them inside an _____.\n4. Deliberately creating false videos before an election to mislead voters is a clear example of _____.\n5. Organizations like Africa Check specialize in _____ to verify public statements and viral rumors.\n6. Teaching _____ in high schools equips students to evaluate online sources critically.",
       "corrige_etapes": [
-        "Analyze term 1: Sensational headline matches clickbait (B).",
-        "Analyze term 2: Environment reinforcing opinions matches echo chamber (A).",
-        "Analyze term 3: False info spread to deceive matches disinformation (C).",
-        "Final matching: 1-B, 2-A, 3-C."
+        "1. watchdog (chien de garde de la democratie) : le role de contre-pouvoir du journalisme independant.",
+        "2. clickbait (piege a clics) : titres sensationnalistes destines a generer des clics et des revenus publicitaires.",
+        "3. echo chamber (chambre d'echo) : bulle algorithmique ou l'utilisateur ne voit que des avis identiques aux siens.",
+        "4. disinformation (desinformation intentionnelle) : fabrication deliberee de faux contenus pour tromper les electeurs.",
+        "5. fact-checking (verification des faits) : mission d'organisations comme Africa Check.",
+        "6. media literacy (education aux medias) : apprentissage de l'esprit critique face aux sources numeriques."
       ],
       "necessite_schema": false
     },
     {
       "numero": 2,
-      "type": "Approfondissement",
-      "titre": "Analyzing a Social Media Excerpt",
-      "enonce": "Read the following scenario: A viral WhatsApp message claims that a new tax of 5000 FCFA will be automatically deducted from all mobile money accounts in Senegal starting next Monday. No official government source confirms this. Explain why this constitutes misinformation and outline the steps a responsible citizen should take.",
+      "type": "Application",
+      "titre": "Grammaire : discours rapporte (Reported Speech) et verbes introducteurs",
+      "enonce": "Rewrite the following sentences in Reported Speech using the reporting verbs provided.\n1. 'We will launch a Wolof fact-checking hotline next week,' the director announced.\n-> The director announced that ...\n2. 'Did you verify this photo before sharing it yesterday?' the journalist asked the student.\n-> The journalist asked the student ...\n3. 'I did not fabricate the viral quote,' the blogger claimed.\n-> The blogger denied ...\n4. 'Do not forward alarming voice notes without checking reliable sources!' experts warned citizens.\n-> Experts warned citizens ...\n5. 'Why do sensational rumors spread so quickly on social media?' she asked.\n-> She asked ...",
       "corrige_etapes": [
-        "Identify the nature of the claim: Unverified financial rumor spread via instant messaging.",
-        "Explain the risk: Causes panic among citizens and disrupts economic trust.",
-        "Apply fact-checking: Check official government portals and reputable national newspapers (e.g., Le Soleil).",
-        "Conclusion: Refuse to forward the message and inform the sender that it is unverified fake news."
+        "1. The director announced that they would launch a Wolof fact-checking hotline the following week (ou: the next week). ('we' -> 'they', 'will' -> 'would', 'next week' -> 'the following week'.)",
+        "2. The journalist asked the student if (ou: whether) he/she had verified that photo before sharing it the day before (ou: the previous day). (Question fermee -> if/whether + ordre affirmatif + Past Perfect.)",
+        "3. The blogger denied fabricating (ou: having fabricated) the viral quote. ('Deny' est suivi d'un gerondif V-ing.)",
+        "4. Experts warned citizens not to forward alarming voice notes without checking reliable sources. ('Warn someone not to + BV'.)",
+        "5. She asked why sensational rumors spread so quickly on social media. (Question ouverte -> 'why' + sujet + verbe au Past Simple 'spread' ; pas d'auxiliaire 'did'.)"
       ],
       "necessite_schema": false
     },
     {
       "numero": 3,
-      "type": "Sujet_Examen",
-      "titre": "Essay Writing on Traditional Media vs Social Networks",
-      "enonce": "Discuss the statement: 'While social networks give a voice to everyone, they ultimately destroy the credibility of information that traditional media worked decades to build.' Write a structured essay of approximately 250 to 300 words.",
+      "type": "Approfondissement",
+      "titre": "Correction d'erreurs typiques sur le lexique mediatique et la grammaire",
+      "enonce": "Each sentence contains ONE error. Spot it and write the corrected version.\n1. The news about the new media law are broadcast on every channel tonight.\n2. Citizens need reliable informations to make informed voting choices.\n3. The reporter asked the minister where was he during the press conference.\n4. She accused the website for publishing misleading clickbait headlines.\n5. Social networks have became the primary source of news for teenagers.",
       "corrige_etapes": [
-        "Introduction: Define the shift from traditional media to social networks and state the problematic: How does democratization of speech impact information reliability?",
-        "First paragraph (Thesis): Highlight the benefits of social networks (inclusivity, grassroots reporting, breaking news speed).",
-        "Second paragraph (Antithesis): Discuss the flaws (lack of editorial filters, spread of fake news, polarization).",
-        "Synthesis/Conclusion: Argue that traditional and social media must coexist, with traditional media providing rigorous standards and social networks providing broad reach, provided digital literacy is enforced."
+        "1. Erreur : 'are' -> Correction : 'The news about the new media law is broadcast on every channel tonight.' ('News' est toujours singulier.)",
+        "2. Erreur : 'informations' -> Correction : 'Citizens need reliable information to make informed voting choices.' ('Information' est indenombrable, sans '-s'.)",
+        "3. Erreur : 'where was he' (ordre interrogatif conserve) -> Correction : 'The reporter asked the minister where he was during the press conference.' (Ordre affirmatif dans une question indirecte.)",
+        "4. Erreur : 'accused ... for' -> Correction : 'She accused the website of publishing misleading clickbait headlines.' (La preposition correcte apres 'accuse' est 'of'.)",
+        "5. Erreur : 'have became' -> Correction : 'Social networks have become the primary source of news for teenagers.' (Participe passe de 'become' = 'become', pas 'became'.)"
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Rediger une 'Letter to the Editor' courte sur la responsabilite numerique",
+      "enonce": "Write a short Letter to the Editor (85-100 words) of a Dakar English-language newspaper reacting to a recent article about viral WhatsApp rumors among high school students. Suggest two practical actions schools can take.",
+      "corrige_etapes": [
+        "Etape 1 — Codes de la Letter to the Editor : formule d'appel 'Dear Editor,', reference immediate a l'article recent, deux propositions concretes, formule finale 'Yours faithfully,' + signature.",
+        "Etape 2 — Modele redige (~94 mots) :\n'Dear Editor,\nI am writing in response to your timely article on the rapid spread of viral WhatsApp rumors among Senegalese students. While smartphones give us instant access to knowledge, unverified voice notes often cause unnecessary panic before exams.\nRather than banning digital devices, schools should act proactively. First, teachers ought to integrate practical media-literacy workshops into civic education classes so pupils learn to cross-check sources. Second, high schools could launch student fact-checking clubs that debunk local rumors in French, English, and Wolof. Responsible digital citizenship starts in the classroom.\nYours faithfully,\nA Terminale Student, Dakar'",
+        "Etape 3 — Verification : respect du format lettre formelle, ton constructif, 94 mots."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "BAC L & S — Reading Comprehension : Fighting Viral Rumors in West Africa",
+      "enonce": "Read the text carefully and answer the questions below.\n\n[1] Every morning across Dakar, millions of citizens wake up not to the rustle of a printed newspaper, but to the chime of WhatsApp notifications. Voice notes, forwarded videos, and breaking news alerts travel from phone to phone in seconds, crossing borders and reaching rural villages where traditional print media rarely arrive. In many respects, smartphones have democratized information and empowered ordinary people to participate in public debate.\n[2] Yet this hyper-connected ecosystem has a darker side. Because encrypted messaging apps make it difficult to trace the original author of a message, they have become fertile ground for both misinformation and deliberate disinformation. During public health campaigns or election periods, doctored images and alarming audio recordings in local languages frequently go viral, sparking confusion, distrust in doctors, or community tensions.\n[3] To counter this wave of falsehoods, a dedicated network of West African fact-checkers has emerged. Based in Dakar and partner cities, independent journalists monitor viral claims, interview scientific experts, and publish clear verification reports. Crucially, they do not limit their work to written articles in French or English; they also record short, accessible audio clips in Wolof, Pulaar, and Serer so that non-literate citizens can distinguish fact from fiction.\n[4] Still, fact-checkers insist that technology and journalism alone cannot solve the crisis. 'Every smartphone user is now a publisher,' explains Mariama Diallo, a Dakar-based media trainer. 'If citizens pause for ten seconds to question a shocking headline instead of forwarding it blindly, half of all fake news will die before it spreads.'\n\nQUESTIONS:\nA. True or False? Justify each answer by quoting from the text.\n1. Printed newspapers remain the main way most Dakar residents receive news every morning.\n2. Encrypted messaging platforms make it easy to identify who first created a rumor.\n3. West African fact-checkers translate their verifications into audio formats in local languages.\n\nB. Vocabulary in context: Find in the text words or expressions meaning:\n1. manipulated / altered (paragraph 2)\n2. causing / triggering (paragraph 2)\n3. observe closely / track (paragraph 3)\n4. without thinking critically (paragraph 4)\n\nC. Referencing: What do these words refer to in the text?\n1. 'they' (par. 2: 'they have become fertile ground')\n2. 'their' (par. 3: 'they do not limit their work')\n3. 'it' (par. 4: 'instead of forwarding it blindly')\n\nD. Open question: Why does Mariama Diallo say 'Every smartphone user is now a publisher' in paragraph 4, and what responsibility does this imply? (2-3 sentences in your own words.)",
+      "corrige_etapes": [
+        "A. True or False with justification :\n1. FALSE — Justification : 'Every morning across Dakar, millions of citizens wake up not to the rustle of a printed newspaper, but to the chime of WhatsApp notifications.' (par. 1).\n2. FALSE — Justification : 'Because encrypted messaging apps make it difficult to trace the original author of a message...' (par. 2).\n3. TRUE — Justification : '...they also record short, accessible audio clips in Wolof, Pulaar, and Serer so that non-literate citizens can distinguish fact from fiction.' (par. 3).",
+        "B. Vocabulary in context :\n1. 'doctored' (par. 2).\n2. 'sparking' (par. 2).\n3. 'monitor' (par. 3).\n4. 'blindly' (par. 4).",
+        "C. Referencing :\n1. 'they' refers to 'encrypted messaging apps'.\n2. 'their' refers to 'independent journalists / West African fact-checkers'.\n3. 'it' refers to 'a shocking headline'.",
+        "D. Open question (modele de reponse) :\nMariama Diallo means that anyone who owns a smartphone can instantly broadcast messages to hundreds of people, just like a traditional media outlet. Consequently, every citizen bears a personal responsibility to verify surprising or emotional content before sharing it, rather than amplifying unverified rumors."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "BAC L & S — Essay Writing : Social Media, Fake News, and Solutions (200-250 words)",
+      "enonce": "Essay topic (Problem-Solution Essay):\n'The rapid spread of fake news on social media poses a growing threat to social harmony and democracy.'\nExplain the main causes and dangers of this phenomenon, and propose concrete solutions to promote responsible digital citizenship. (200-250 words)",
+      "corrige_etapes": [
+        "Etape 1 — Plan detaille :\n- Introduction : Essor des reseaux sociaux et de l'information instantanee + menace croissante des fake news + annonce du plan (causes/dangers puis solutions).\n- Paragraphe 1 (Causes & Dangers) : Anonymat, course au clickbait et algorithmes (echo chambers) -> diffusion de rumeurs medicales ou politiques dangereuses, polarisation et perte de confiance dans les institutions.\n- Paragraphe 2 (Solutions concretes) : Education aux medias a l'ecole (media literacy), soutien aux organismes de fact-checking (y compris en langues nationales), et lois equilibrees responsabilisant les plateformes sans censurer la liberte de la presse.\n- Conclusion : Synthese — la technologie ne suffit pas, l'esprit critique de chaque citoyen reste le meilleur rempart.",
+        "Etape 2 — Redaction modele en anglais (234 mots) :\nIn the digital age, social networks and messaging apps have transformed how citizens access and share information. Yet this instant connectivity has also fueled an alarming rise in fake news, threatening both public trust and social harmony. Understanding the roots of this crisis is essential to designing effective remedies.\n\nThe spread of disinformation stems from both technological and human factors. On the one hand, social media algorithms prioritize emotional outrage and clickbait over accuracy, trapping users inside echo chambers where rumors go unchallenged. On the other hand, many citizens forward alarming voice notes or doctored videos without verifying their source. Consequently, false claims during health crises or elections can trigger public panic, undermine medical campaigns, and deepen political polarization.\n\nAddressing this challenge requires coordinated action rather than censorship. First, ministries of education should integrate media literacy into high school curricula so that young people learn to cross-check sources and recognize algorithmic bias. Second, governments and civil society must support independent fact-checking organizations—such as Dakar-based initiatives producing verification clips in Wolof and Pulaar—to reach every layer of society. Finally, digital platforms must be held legally accountable for removing deliberate disinformation and hate speech while preserving genuine freedom of expression.\n\nIn conclusion, fighting fake news is a collective responsibility. While institutions and journalists play a vital role, a healthy information ecosystem ultimately depends on each citizen choosing critical thinking over blind sharing.",
+        "Etape 3 — Verification : 234 mots, structure Problem-Solution exemplaire, vocabulaire precis ('clickbait', 'echo chambers', 'doctored videos', 'media literacy', 'fact-checking', 'legally accountable'), zero contraction familiere."
       ],
       "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "What is the primary role of the press as the 'fourth estate'?",
+      "question": "Which sentence uses the noun 'news' correctly?",
       "options": [
-        "To generate maximum advertising revenue",
-        "To act as a democratic check on political power",
-        "To replace government legislative bodies",
-        "To entertain citizens with fictional stories"
-      ],
-      "correctIndex": 1,
-      "explanation": "The fourth estate refers to the press acting as an independent watchdog holding power accountable."
-    },
-    {
-      "question": "Which term describes a misleading headline designed solely to attract web traffic?",
-      "options": [
-        "Editorial",
-        "Broadcast",
-        "Clickbait",
-        "Press release"
+        "These news are very encouraging.",
+        "I have a good news for you.",
+        "The evening news is broadcast at 8 p.m.",
+        "The news have spread rapidly."
       ],
       "correctIndex": 2,
-      "explanation": "Clickbait uses sensationalized titles to exploit user curiosity and drive clicks."
+      "explanation": "'News' est indenombrable et toujours singulier en anglais : 'The news is...', 'a piece of news' (jamais 'a news' ni 'are')."
     },
     {
-      "question": "What is an 'echo chamber'?",
+      "question": "What does the expression 'the Fourth Estate' refer to?",
       "options": [
-        "A physical room used for acoustic sound testing in radio stations",
-        "An environment where only opinions matching your own are amplified",
-        "A secure database used by professional journalists",
-        "A government agency regulating telecommunications"
+        "The Supreme Court",
+        "The press and independent news media",
+        "The national parliament",
+        "The banking sector"
       ],
       "correctIndex": 1,
-      "explanation": "An echo chamber isolates users from opposing views, reinforcing existing biases."
+      "explanation": "'The Fourth Estate' (le quatrieme pouvoir) designe la presse et les medias independants dans leur role de contre-pouvoir democratique."
     },
     {
-      "question": "What does the 'S' stand for in the SIFT method of fact-checking?",
+      "question": "Report the following question: 'Why did the video go viral?' the editor asked.",
       "options": [
-        "Scan",
-        "Share",
-        "Stop",
-        "Speak"
+        "The editor asked why did the video go viral.",
+        "The editor asked why had the video gone viral.",
+        "The editor asked why the video had gone viral.",
+        "The editor asked if why the video went viral."
       ],
       "correctIndex": 2,
-      "explanation": "The first step of SIFT is 'Stop before sharing' to prevent impulsive reactions."
+      "explanation": "Dans une question rapportee, on retablit l'ordre affirmatif (sujet + verbe) sans 'did', et le Past Simple recule au Past Perfect ('had gone')."
     },
     {
-      "question": "Which of the following is a characteristic of traditional media?",
+      "question": "Choose the correct structure after 'deny': 'The blogger denied _____ fake audio clips.'",
       "options": [
-        "Absolute anonymity for all authors",
-        "Strict editorial oversight and fact-checking",
-        "Instantaneous unverified user posts",
-        "Complete absence of regulatory frameworks"
+        "to publish",
+        "publishing",
+        "publish",
+        "published"
       ],
       "correctIndex": 1,
-      "explanation": "Traditional media relies on professional journalism ethics and editorial controls."
+      "explanation": "Le verbe 'deny' (nier) est suivi d'un gerondif (V-ing) : 'denied publishing' (ou 'denied having published')."
     },
     {
-      "question": "Why do false stories spread faster on social media than true ones?",
+      "question": "What is an 'echo chamber' on social media?",
       "options": [
-        "Because algorithms prioritize emotional triggers like outrage",
-        "Because governments force platforms to promote them",
-        "Because they are always shorter in length",
-        "Because traditional media endorses them"
+        "A recording studio for radio podcasts",
+        "An online environment where users only encounter beliefs that reinforce their own",
+        "A legal court for defamation cases",
+        "A rural community radio station"
+      ],
+      "correctIndex": 1,
+      "explanation": "Une chambre d'echo enferme l'utilisateur dans des contenus qui confirment ses propres opinions, reduisant l'exposition aux points de vue contradictoires."
+    },
+    {
+      "question": "Which sentence is grammatically correct?",
+      "options": [
+        "Journalists need accurate informations before writing.",
+        "Journalists need an accurate information before writing.",
+        "Journalists need accurate information before writing.",
+        "Journalists need many informations before writing."
+      ],
+      "correctIndex": 2,
+      "explanation": "'Information' est indenombrable en anglais : ni 'a/an', ni '-s', ni 'many'."
+    },
+    {
+      "question": "Report the command: 'Do not believe everything you read online,' the teacher told us.",
+      "options": [
+        "The teacher told us to not believe everything we read online.",
+        "The teacher told us not to believe everything we read online.",
+        "The teacher told us do not believe everything we read online.",
+        "The teacher told us not believing everything we read online."
+      ],
+      "correctIndex": 1,
+      "explanation": "Un imperatif negatif se rapporte avec 'told / warned + objet + not to + BV'."
+    },
+    {
+      "question": "What does 'to debunk a rumor' mean?",
+      "options": [
+        "To share a rumor with friends",
+        "To expose a rumor as false using verified facts",
+        "To invent a shocking headline",
+        "To censor a newspaper article"
+      ],
+      "correctIndex": 1,
+      "explanation": "'To debunk' signifie demonter ou demystifier une fausse information en apportant des preuves factuelles."
+    },
+    {
+      "question": "Which preposition follows the reporting verb 'accuse'?",
+      "options": [
+        "for",
+        "to",
+        "of",
+        "with"
+      ],
+      "correctIndex": 2,
+      "explanation": "On construit toujours 'to accuse someone OF + nom / V-ing' (ex. 'accused the site of spreading lies')."
+    },
+    {
+      "question": "What are the '5 Ws' traditionally answered in the opening of a news article?",
+      "options": [
+        "Who, What, Where, When, Why",
+        "Watch, Write, Warn, Win, Wait",
+        "Web, Wi-Fi, WhatsApp, World, Wire",
+        "Words, Writers, Witnesses, Weeks, Works"
       ],
       "correctIndex": 0,
-      "explanation": "Algorithms reward high user engagement, which is often driven by emotional and sensational content."
+      "explanation": "Le paragraphe d'attaque ('lead') d'un article repond aux 5 Ws : Who (qui), What (quoi), Where (ou), When (quand), Why (pourquoi)."
+    },
+    {
+      "question": "Which term describes a manipulated video or audio generated by AI to make someone appear to say something they never said?",
+      "options": [
+        "A podcast",
+        "A deepfake",
+        "An editorial",
+        "A broadcast"
+      ],
+      "correctIndex": 1,
+      "explanation": "Un 'deepfake' est un trucage audiovisuel hyperrealiste cree par intelligence artificielle."
+    },
+    {
+      "question": "In a formal 'Letter to the Editor' opening with 'Dear Editor,', which closing salutation is standard?",
+      "options": [
+        "See you soon,",
+        "Best wishes,",
+        "Yours faithfully,",
+        "Love from,"
+      ],
+      "correctIndex": 2,
+      "explanation": "Lorsqu'on ne nomme pas le destinataire par son nom de famille ('Dear Sir/Madam,' ou 'Dear Editor,'), la formule de politesse formelle est 'Yours faithfully,'."
     }
   ],
   "fiche_memo": [
-    "Press freedom is essential for democratic accountability and transparency.",
-    "Traditional media relies on editorial standards, whereas social networks often prioritize speed and engagement.",
-    "Clickbait uses exaggerated titles to manipulate reader curiosity.",
-    "Echo chambers reinforce cognitive biases by filtering out contradictory perspectives.",
-    "Fact-checking organizations like Africa Check are vital tools against misinformation.",
-    "The SIFT method helps citizens evaluate digital information: Stop, Investigate, Find, Trace.",
-    "Responsible digital citizenship requires critical thinking before sharing online content."
+    "Presse & democratie : 'the Fourth Estate' (quatrieme pouvoir), role de 'watchdog' (contre-pouvoir) et 'editorial oversight' (verification editoriale).",
+    "Trois nuances de fausse info : 'misinformation' (erreur involontaire), 'disinformation' (manipulation deliberee), 'malinformation' (fait vrai utilise pour nuire).",
+    "Mecanismes numeriques : 'clickbait' (piege a clics), 'echo chambers' (chambres d'echo), 'confirmation bias', 'deepfakes'.",
+    "Indenombrables pieges : 'news' (toujours singulier : 'the news is') et 'information' (jamais de '-s' ni de 'an').",
+    "Reported Speech : recul des temps (Present -> Past -> Past Perfect, will -> would), ordre affirmatif dans les questions indirectes ('asked if/why + S + V').",
+    "Verbes introducteurs : deny + V-ing ; accuse sb OF + V-ing ; warn/urge sb (not) to + BV ; claim/allege that + clause.",
+    "Solutions contre les fake news : 'media literacy' a l'ecole, 'fact-checking' (y compris audio en langues locales comme le wolof et le pulaar), responsabilite des plateformes sans censure.",
+    "Formats BAC : Problem-Solution Essay (Causes/Effets + Solutions) et Letter to the Editor ('Dear Editor,' ... 'Yours faithfully,')."
   ],
   "lexique": [
     {
-      "terme": "Fourth Estate",
-      "definition": "The press and news media viewed as an independent political force holding power accountable."
+      "terme": "The Fourth Estate",
+      "definition": "Le quatrieme pouvoir ; la presse libre dans son role de controle democratique."
     },
     {
       "terme": "Misinformation",
-      "definition": "False or inaccurate information spread regardless of whether there is intent to deceive."
+      "definition": "Fausse information diffusee par erreur, sans intention deliberee de tromper."
     },
     {
       "terme": "Disinformation",
-      "definition": "False information deliberately created and spread to manipulate public opinion."
+      "definition": "Desinformation ; fausse information fabriquee volontairement pour manipuler l'opinion."
     },
     {
       "terme": "Clickbait",
-      "definition": "Content whose main purpose is to attract attention and encourage visitors to click on a link."
+      "definition": "Piege a clics ; titre racoleur ou trompeur destine a attirer du trafic publicitaire."
     },
     {
-      "terme": "Echo Chamber",
-      "definition": "An environment in which beliefs are reinforced by communication and repetition inside a closed system."
+      "terme": "Echo chamber",
+      "definition": "Chambre d'echo ; espace numerique ou l'utilisateur ne recoit que des opinions identiques aux siennes."
     },
     {
-      "terme": "Fact-Checking",
-      "definition": "The act of investigating and verifying factual claims in non-fictional text."
+      "terme": "Fact-checking",
+      "definition": "Verification rigoureuse de la veracite des faits et declarations publiques."
     },
     {
-      "terme": "Media Literacy",
-      "definition": "The ability to access, analyze, evaluate, and create media in various forms."
+      "terme": "To debunk",
+      "definition": "Demonter, refuter une rumeur ou une fausse nouvelle par des preuves."
+    },
+    {
+      "terme": "Media literacy",
+      "definition": "Education aux medias et a l'information ; capacite a analyser les sources avec esprit critique."
+    },
+    {
+      "terme": "Deepfake",
+      "definition": "Video ou enregistrement audio truque par intelligence artificielle de facon tres realiste."
+    },
+    {
+      "terme": "Watchdog",
+      "definition": "Chien de garde (sens figure) ; presse ou organisme independant qui veille a la transparence."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Vocabulary",
+      "front": "Quelle est la difference entre 'misinformation' et 'disinformation' ?",
+      "back": "'Misinformation' est une fausse info partagee par erreur (sans intention de nuire) ; 'disinformation' est fabriquee deliberement pour tromper."
+    },
+    {
+      "tag": "Uncountables",
+      "front": "Corrigez : 'These news are fake and give wrong informations.'",
+      "back": "'This news is fake and gives wrong information.' ('News' est toujours singulier ; 'information' est indenombrable sans '-s'.)"
+    },
+    {
+      "tag": "Reported Speech",
+      "front": "Mettez au discours indirect : 'Did you check the source?' she asked me.",
+      "back": "'She asked me if (ou whether) I had checked the source.' (Ordre affirmatif, sans 'did', recul au Past Perfect.)"
+    },
+    {
+      "tag": "Reporting Verbs",
+      "front": "Quelle structure grammaticale suit les verbes 'deny' et 'warn' ?",
+      "back": "'Deny + V-ing' ('He denied spreading rumors') et 'Warn + objet + (not) to + BV' ('Experts warned citizens not to forward rumors')."
+    },
+    {
+      "tag": "Media",
+      "front": "Que signifie 'echo chamber' sur les reseaux sociaux ?",
+      "back": "Une chambre d'echo algorithmique ou l'internaute n'est expose qu'a des idees confirmant deja ses propres convictions."
+    },
+    {
+      "tag": "Letter Format",
+      "front": "Quelles formules d'ouverture et de cloture utiliser pour une 'Letter to the Editor' ?",
+      "back": "Ouverture : 'Dear Editor,' ; Cloture : 'Yours faithfully,'."
     }
   ],
   "metadata_future": {
     "wolof_pret": false
-  },
-  "partie": "Programme officiel",
-  "resume_court": "A comprehensive study of press freedom, the mechanics of digital misinformation, and the importance of fact-checking and responsible digital citizenship in modern democracies."
+  }
 }

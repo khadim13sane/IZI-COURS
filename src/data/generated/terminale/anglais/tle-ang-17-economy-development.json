@@ -6,251 +6,436 @@
   "numero_chapitre": 17,
   "titre_chapitre": "Theme: Economy and Sustainable Development",
   "duree_heures": 4,
+  "partie": "Part II — Themes, Reading & Essay Writing",
+  "resume_court": "Maîtriser le vocabulaire économique et du développement durable (croissance, souveraineté alimentaire, énergies renouvelables, gouvernance, intégration africaine), analyser des textes économiques authentiques et rédiger des essais structurés pour le BAC L et S.",
   "objectifs_pedagogiques": [
-    "Use precise economic English (GDP, inflation, purchasing power, microfinance, foreign investment)",
-    "Discuss challenges of African economies (raw material dependency, value addition, youth jobs)",
-    "Connect economic growth with environmental sustainability"
+    "Employer avec précision le lexique anglais de l’économie, de la pauvreté, des investissements, de la dette et du développement durable (sustainable development).",
+    "Expliquer les enjeux économiques contemporains du Sénégal et de l’Afrique (transformation locale, souveraineté alimentaire, transition énergétique, ZLECAf / AfCFTA).",
+    "Maîtriser les collocations économiques et les verbes de tendance (boost growth, curb inflation, bridge the gap, tackle poverty, diversify the economy).",
+    "Réussir la Reading Comprehension sur un article économique ou de développement (données chiffrées, causes/conséquences, vocabulaire technique).",
+    "Rédiger un Problem-Solution Essay ou un Discussion Essay convaincant (200–250 mots) articulant croissance économique et protection de la planète."
   ],
   "prerequis": [
-    "Basic knowledge of global trade mechanisms",
-    "Understanding of basic environmental issues in West Africa",
-    "Intermediate English reading and writing skills for argumentative essays"
+    "Savoir exprimer la cause, la conséquence et le but (because of, due to, lead to, result in, so that, in order to).",
+    "Connaître les conditionnels (If + Present -> Will ; If + Past -> Would) pour formuler des hypothèses et des solutions économiques.",
+    "Maîtriser la structure d’un essai argumentatif en 4 paragraphes (Introduction, 2 paragraphes PEEL, Conclusion)."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Quelle est la définition exacte du \"sustainable development\" (développement durable) ?",
+      "options": [
+        "Une croissance industrielle rapide sans aucune règle environnementale",
+        "Un développement qui répond aux besoins du présent sans compromettre la capacité des générations futures à répondre aux leurs",
+        "L’arrêt total de toute activité commerciale et agricole",
+        "La dépendance exclusive à l’aide financière étrangère"
+      ],
+      "correctIndex": 1,
+      "explanation": "Selon la définition internationale (Rapport Brundtland), le développement durable concilie progrès économique, équité sociale et préservation de l’environnement pour les générations futures."
+    },
+    {
+      "question": "Que signifie la collocation \"to diversify the economy\" ?",
+      "options": [
+        "Réduire le nombre de secteurs économiques à un seul",
+        "Développer plusieurs secteurs productifs pour ne pas dépendre d’une seule ressource",
+        "Fermer les frontières à tout commerce international",
+        "Augmenter les impôts sur les denrées de première nécessité"
+      ],
+      "correctIndex": 1,
+      "explanation": "Diversifier l’économie consiste à miser sur plusieurs piliers (agriculture transformée, industrie, numérique, tourisme, énergies vertes) au lieu de dépendre d’une seule matière première."
+    },
+    {
+      "question": "Complétez avec la collocation juste : \"Good governance is crucial to _____ poverty and attract foreign investment.\"",
+      "options": [
+        "tackle",
+        "do",
+        "make",
+        "win"
+      ],
+      "correctIndex": 0,
+      "explanation": "On emploie \"tackle poverty / alleviate poverty / eradicate poverty\" (lutter contre / réduire / éradiquer la pauvreté)."
+    }
   ],
   "sections": [
     {
-      "titre": "1. From Raw Exports to Value-Added Growth",
-      "explication_complete": [
-        "For decades, many sub-Saharan African nations have relied heavily on the export of raw materials and commodities—such as crude oil, peanuts, cotton, and phosphates—without transforming them locally. This primary commodity dependency exposes local economies to severe external shocks, including global price volatility and foreign currency fluctuations.",
-        "To achieve sustainable economic sovereignty, countries like Senegal are shifting their focus toward industrialization and local transformation. Value addition means processing raw goods domestically before export, which creates higher-paying jobs, fosters technological transfer, and generates higher tax revenues for national development.",
-        "However, transitioning from an extractive economy to a secondary and tertiary processing powerhouse requires massive infrastructural investments, reliable energy sources, and an educated workforce trained in technical and vocational fields."
-      ],
+      "titre": "1. Vocabulaire fondamental de l’économie et de la croissance",
+      "explication_complete": "Le thème \"Economy and Sustainable Development\" figure au cœur des sujets du Baccalauréat sénégalais, aussi bien en Série L qu’en Série S. Pour en parler avec rigueur en anglais, il faut maîtriser les indicateurs macroéconomiques de base : le produit intérieur brut (GDP — Gross Domestic Product), la croissance économique (economic growth), l’inflation (inflation / rising cost of living), le pouvoir d’achat (purchasing power), la dette publique (public debt / debt burden), la balance commerciale (trade balance : exports vs imports) et les investissements directs étrangers (foreign direct investment — FDI).\n\nLes textes sur les économies en développement (developing economies / emerging markets) insistent sur les obstacles structurels : la pauvreté (poverty / extreme poverty), les inégalités de revenus (income inequality / wealth gap), l’exode rural (rural-urban migration), le déficit d’infrastructures (poor infrastructure : routes, électricité, chemins de fer), la mauvaise gouvernance et la corruption (corruption / embezzlement of public funds), ainsi que la dépendance aux exportations de matières premières non transformées (reliance on raw materials).\n\nPour décrire des évolutions économiques avec précision (très utile en Reading comme en Essay), utilisez des verbes et collocations authentiques : stimuler la croissance (boost / foster / spur economic growth), juguler l’inflation (curb inflation), réduire la pauvreté (alleviate / eradicate poverty), combler le fossé (bridge the gap between urban and rural areas), créer de la valeur ajoutée (add value to local products), attirer les investisseurs (attract investors) et assurer la transparence (ensure accountability and transparency).\n\nUn autre concept majeur est le passage de l’aide internationale (foreign aid) au commerce équitable et à l’investissement productif (\"Trade, not aid\"). De nombreux économistes africains soulignent que l’aide humanitaire peut soulager une urgence (emergency relief), mais que seul le développement des capacités productives locales et la bonne gouvernance permettent une prospérité autonome (self-sustaining prosperity).",
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "Economic Vocabulary Essentials",
-          "contenu": "When discussing macroeconomics in English, always distinguish between 'Gross Domestic Product (GDP)' which measures total domestic output, and 'Purchasing Power Parity (PPP)' which accounts for local living costs. Use 'value addition' rather than 'transformation' when referring specifically to manufacturing processes that increase a product's market worth."
-        },
-        {
-          "type": "EXEMPLE_RESOLU",
-          "titre": "Analyzing a Trade Deficit Statement",
-          "contenu": "Statement: 'Despite exporting millions of tons of raw peanuts, the country suffers from a persistent trade deficit because imported manufactured goods are far more expensive.' Solution: Identify the core economic problem as 'terms of trade deterioration' where primary goods lose relative value against high-tech or manufactured imports."
+          "titre": "Collocations économiques à haute valeur ajoutée (BAC L & S)",
+          "contenu": "- boost / foster economic growth (stimuler la croissance)\n- alleviate / eradicate poverty (réduire / éradiquer la pauvreté)\n- bridge the wealth gap (réduire l’écart de richesse)\n- curb inflation / corruption (freiner l’inflation / la corruption)\n- add value to raw materials (transformer localement les matières premières)\n- ensure food sovereignty (assurer la souveraineté alimentaire).",
+          "conclusion": "Apprendre ces blocs verbe + nom évite les tournures vagues comme \"make the economy good\"."
         },
         {
           "type": "ATTENTION",
-          "titre": "Common Pitfall in Essay Writing",
-          "contenu": "Avoid confusing 'economic growth' (a quantitative increase in GDP) with 'economic development' (a qualitative improvement in living standards, education, healthcare, and environmental protection)."
+          "titre": "Ne pas confondre ECONOMY, ECONOMICS, ECONOMIC et ECONOMICAL",
+          "contenu": "- economy (nom) : le système économique d’un pays (Senegal’s economy).\n- economics (nom singulier) : la science économique (Economics is a fascinating subject).\n- economic (adjectif) : lié à l’économie (economic development, economic crisis).\n- economical (adjectif) : économe, peu coûteux (an economical solar pump).",
+          "conclusion": "Cette famille de mots tombe presque chaque année au BAC."
         }
       ],
-      "formules": [
-        "Trade Balance = Total Exports - Total Imports",
-        "GDP = Consumption + Investment + Government Spending + (Exports - Imports)"
-      ]
+      "formules": []
     },
     {
-      "titre": "2. Microfinance, Informal Sector, and Inclusive Growth",
-      "explication_complete": [
-        "In developing economies, particularly in West Africa, the informal sector represents a massive share of employment and economic activity. Street vendors, smallholder farmers, and artisans often operate outside the formal banking system, making it difficult for them to access traditional loans or insurance.",
-        "Microfinance institutions (MFIs) and digital financial services have emerged as powerful tools for financial inclusion. By providing small, collateral-free loans to women's cooperatives and young entrepreneurs, microcredit stimulates grassroots economic activity, reduces poverty, and empowers marginalized communities.",
-        "Nevertheless, integrating the informal economy into the formal tax and regulatory framework remains a delicate policy challenge. Governments must balance the need for public revenues with the necessity of protecting vulnerable micro-entrepreneurs from excessive bureaucratic burdens."
+      "titre": "2. Développement durable, souveraineté alimentaire et transition verte en Afrique",
+      "explication_complete": "Le développement durable (sustainable development) repose sur trois piliers indissociables : la viabilité économique (economic viability), l’inclusion sociale (social equity) et la protection de l’environnement (environmental protection). Il est encadré au niveau mondial par les Objectifs de Développement Durable des Nations Unies (SDGs — Sustainable Development Goals, Horizon 2030), qui couvrent notamment l’élimination de la pauvreté, la faim zéro, l’éducation de qualité, l’égalité des sexes, l’énergie propre et l’action climatique.\n\nAu Sénégal et en Afrique de l’Ouest, la souveraineté alimentaire (food sovereignty / food security) constitue une priorité économique absolue. Le pays dispose de terres fertiles (vallée du fleuve Sénégal, Niayes, Casamance) et d’un littoral poissonneux, mais importe encore une part importante de son riz, de son blé ou de ses produits transformés. Moderniser l’agriculture (modernize agriculture) grâce à l’irrigation goutte-à-goutte (drip irrigation), aux semences résistantes à la sécheresse (drought-resistant seeds), aux unités locales de transformation (local processing plants) et au stockage frigorifique solaire permet de réduire les pertes post-récolte (post-harvest losses) et de créer des emplois décents en milieu rural.\n\nLa transition énergétique (energy transition) représente un deuxième pilier stratégique. Alors que le Sénégal développe ses ressources gazières et pétrolières offshore (oil and gas resources), les experts rappellent le risque de la \"malédiction des ressources\" (resource curse) si les revenus ne sont pas gérés avec transparence et réinvestis dans l’éducation, la santé et les énergies renouvelables (renewable energies). Les centrales solaires comme Bokhol ou Malicounda et le parc éolien de Taïba Ndiaye montrent que le mix énergétique vert peut fournir une électricité propre et fiable aux industries et aux villages.\n\nEnfin, l’intégration régionale africaine — à travers la CEDEAO (ECOWAS), l’UEMOA et la Zone de Libre-Échange Continentale Africaine (AfCFTA — African Continental Free Trade Area) — vise à stimuler le commerce intra-africain (intra-African trade), qui reste encore faible comparé à l’Europe ou à l’Asie, en réduisant les barrières douanières (customs barriers) et en améliorant les infrastructures de transport transfrontalières.",
+      "encadres": [
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Relier croissance économique et durabilité dans un argument",
+          "contenu": "Idée brute : Il faut développer l’énergie solaire au Sénégal.\nFormulation BAC : \"Investing in renewable energy—such as solar farms in northern Senegal and wind power in Taïba Ndiaye—simultaneously lowers electricity costs for local factories, creates green jobs for young technicians, and reduces dependence on polluting imported fuels.\"",
+          "conclusion": "Montrer le triple bénéfice (économique, social, écologique) prouve que vous maîtrisez vraiment le concept de développement durable."
+        },
+        {
+          "type": "METHODE",
+          "titre": "Structure d’un débat économique équilibré",
+          "contenu": "Sur un sujet comme l’exploitation des ressources naturelles ou l’industrialisation :\n- Opportunités : création de richesses, infrastructures, réduction de la pauvreté, recettes publiques.\n- Risques : pollution, surexploitation, inégalités, corruption (\"resource curse\").\n- Solution durable : gouvernance transparente, transformation locale, réinvestissement dans le capital humain et les énergies vertes.",
+          "conclusion": "Ce schéma ternaire fonctionne sur presque tous les sujets économiques du BAC."
+        }
       ],
+      "formules": []
+    },
+    {
+      "titre": "3. Méthodologie Reading Comprehension : textes économiques et relations logiques",
+      "explication_complete": "Les textes de Reading Comprehension consacrés à l’économie et au développement comportent souvent des données chiffrées (pourcentages, milliards de dollars, projections démographiques), des sigles internationaux (GDP, NGO, AfCFTA, SDGs) et une architecture logique stricte fondée sur les rapports de cause à effet (cause and effect) et de problème-solution (problem and solution). Pour ne pas se perdre dans les détails chiffrés, identifiez d’abord la thèse centrale de chaque paragraphe : quel problème est diagnostiqué ? Quelles en sont les causes ? Quelles solutions ou perspectives sont proposées ?\n\nUne compétence très testée au BAC consiste à repérer les connecteurs logiques qui signalent un renversement d’argument ou une conséquence. Lorsque vous lisez \"However\", \"Yet\", \"Nevertheless\", \"Despite\", \"Although\" ou \"Whereas\", soyez très attentif : l’auteur introduit une limite ou une nuance essentielle qui fait presque toujours l’objet d’une question de compréhension ou d’un True/False. De même, les marqueurs de cause (\"due to\", \"owing to\", \"stem from\", \"triggered by\") et de conséquence (\"consequently\", \"hence\", \"thereby\", \"leading to\") permettent de remplir sans erreur les tableaux Causes / Effects.\n\nFace à un mot économique inconnu, utilisez les stratégies de décodage contextuel : observez sa formation (Chapitre 13 : \"underinvestment\", \"overexploitation\", \"self-sufficiency\", \"deforestation\"), repérez les définitions implicites entre tirets ou parenthèses (\"—such as...\", \"known as...\", \"which means...\"), et appuyez-vous sur les contrastes (\"unlike\", \"rather than\").\n\nEnfin, dans les questions ouvertes (\"According to the text, how can African countries achieve sustainable growth?\"), évitez le piège du recopiage aveugle : synthétisez les points clés en phrases courtes, grammaticalement correctes, en conservant les termes techniques indispensables du texte.",
       "encadres": [
         {
           "type": "METHODE",
-          "titre": "Structuring an Argumentative Paragraph on Microfinance",
-          "contenu": "1. Topic sentence: State the main role of microfinance in poverty reduction. 2. Evidence: Give a concrete example, such as mobile money platforms in Senegal (Orange Money, Wave). 3. Nuance: Acknowledge high interest rates or limited scalability. 4. Conclusion: Summarize its impact on grassroots empowerment."
-        },
-        {
-          "type": "REGLE",
-          "titre": "Grammar Focus: Expressing Purpose and Result",
-          "contenu": "Use 'so that' or 'in order to' to explain the purpose of economic policies (e.g., 'Governments subsidize agriculture so that rural poverty can be alleviated'). Use 'consequently' or 'as a result' for economic outcomes."
-        }
-      ],
-      "formules": [
-        "Financial Inclusion Index = (Account penetration + Availability of services + Usage of services) / 3"
-      ]
-    },
-    {
-      "titre": "3. Reconciling Economic Growth with Environmental Sustainability",
-      "explication_complete": [
-        "The traditional model of industrialization—often summarized as 'take, make, dispose'—has taken a heavy toll on the global and local environment. Deforestation, soil degradation, coastal erosion, and carbon emissions threaten the long-term viability of African economies, particularly in climate-sensitive sectors like agriculture and fisheries.",
-        "Sustainable development requires decoupling economic growth from environmental degradation. This involves investing in renewable energy sources such as solar, wind, and green hydrogen, as well as promoting circular economy principles where waste is minimized and materials are endlessly recycled.",
-        "In Senegal, initiatives like the Great Green Wall and the development of gas-to-power projects accompanied by massive solar farms illustrate the complex balancing act between satisfying immediate energy needs and meeting international climate commitments."
-      ],
-      "encadres": [
-        {
-          "type": "EXEMPLE_RESOLU",
-          "titre": "Translating Environmental Concepts",
-          "contenu": "French: 'Développement durable' -> English: 'Sustainable development'. French: 'Économie circulaire' -> English: 'Circular economy'. French: 'Empreinte carbone' -> English: 'Carbon footprint'."
+          "titre": "Lire un tableau Causes / Conséquences / Solutions en Reading",
+          "contenu": "- Indices de CAUSE : because of, due to, owing to, stem from, driven by, as a result of.\n- Indices de CONSÉQUENCE : therefore, consequently, lead to, result in, trigger, hinder (entraver).\n- Indices de SOLUTION : in order to, to tackle this issue, policymakers must, investing in... can.",
+          "conclusion": "Surlignez mentalement ces verbes et connecteurs dès la deuxième lecture du texte."
         },
         {
           "type": "ATTENTION",
-          "titre": "Nuance in Environmental Debates",
-          "contenu": "Do not argue that developing nations should halt industrialization for environmental reasons. Instead, discuss 'just transition' and climate justice, highlighting that industrialized nations bear historical responsibility for global emissions."
+          "titre": "Distinguer CAUSE et EFFET dans les verbes anglais",
+          "contenu": "- \"A leads to / results in B\" -> A est la CAUSE, B est l’EFFET.\n- \"B results from / stems from A\" -> B est l’EFFET, A est la CAUSE.\nExemple : \"Food insecurity results from climate shocks.\" (Cause = climate shocks ; Effet = food insecurity).",
+          "conclusion": "Confondre \"result in\" et \"result from\" inverse complètement le sens d’une réponse en Reading."
         }
       ],
-      "formules": [
-        "Net Zero Emissions = Total Greenhouse Gas Emissions Produced - Total Greenhouse Gas Emissions Removed"
-      ]
+      "formules": []
+    },
+    {
+      "titre": "4. Méthodologie Essay Writing : réussir le Problem-Solution Essay",
+      "explication_complete": "Sur le thème de l’économie et du développement durable, l’exercice d’expression écrite le plus fréquent au BAC est le \"Problem-Solution Essay\" (par exemple : comment réduire la pauvreté rurale, comment promouvoir le \"Consommer Local\" / \"Buy Local\", comment concilier croissance industrielle et protection de l’environnement, ou comment freiner l’émigration irrégulière par le développement économique). Ce type d’essai exige une progression claire, concrète et réaliste.\n\nLa structure optimale en quatre paragraphes s’organise ainsi : l’Introduction présente l’ampleur du problème dans le contexte sénégalais ou africain et annonce que des solutions durables existent (thesis statement). Le Paragraphe 1 analyse les causes principales et/ou les conséquences concrètes du problème (2 idées majeures bien développées). Le Paragraphe 2 propose des solutions précises, réalistes et réparties entre différents acteurs (l’État / public authorities, le secteur privé / entrepreneurs, et les citoyens / communities). La Conclusion synthétise l’idée que le développement durable est une responsabilité partagée et ouvre sur une vision positive.\n\nPour formuler des recommandations avec élégance en anglais, variez les structures grammaticales au lieu de répéter \"The government must...\" à chaque phrase : utilisez des modaux nuancés (\"Policymakers should prioritize...\"), la voix passive (\"Transparent regulations need to be enforced...\"), le conditionnel 1 ou 2 (\"If Senegal invests heavily in local food processing, rural incomes will rise significantly\"), et des structures impersonnelles (\"It is imperative to...\", \"One viable solution is to...\").\n\nGardez enfin un ton constructif et documenté : évitez les accusations vagues ou le fatalisme. Mentionner des leviers concrets — éducation des filles, transparence budgétaire, énergies renouvelables, transformation agricole locale, commerce intra-africain — montre au correcteur une solide culture générale au service d’un anglais maîtrisé.",
+      "encadres": [
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Varier les formulations de solutions (éviter la répétition de \"must\")",
+          "contenu": "1. \"Public authorities should invest in rural roads and solar cold storage.\"\n2. \"One practical measure is to grant low-interest loans to women-led agricultural cooperatives.\"\n3. \"If local products are properly packaged and marketed, consumers will gladly buy them.\"\n4. \"Strict anti-corruption laws need to be enforced to ensure fair resource management.\"",
+          "conclusion": "Quatre phrases, quatre structures grammaticales différentes : c’est la clé d’une note excellente en langue."
+        },
+        {
+          "type": "REGLE",
+          "titre": "Connecteurs d’organisation pour un Problem-Solution Essay",
+          "contenu": "- Diagnostiquer : One root cause of... is... ; This situation is largely driven by... ; As a consequence...\n- Proposer : To address this challenge, ... ; Another viable solution consists in + V-ing... ; Equally important is...\n- Conclure : Ultimately, sustainable progress requires... ; Only through collective commitment can we...",
+          "conclusion": "Utilisez des connecteurs sobres et précis, sans surcharger chaque phrase."
+        }
+      ],
+      "formules": []
     }
   ],
   "exercices": [
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Economic Vocabulary Matching",
-      "enonce": "Match each economic term with its correct definition in the context of West African development: 1. Inflation, 2. Foreign Direct Investment (FDI), 3. Remittances, 4. Remittance dependency. Provide short sentences illustrating each.",
+      "titre": "Maîtriser le vocabulaire économique et la famille d’ECONOMY",
+      "enonce": "Complete each sentence with the right word from the list: [economy, economics, economic, economical, sustainable, sovereignty, inflation, infrastructure].\n1. Rising _____ has reduced the purchasing power of low-income households.\n2. Achieving food _____ requires producing and processing more rice and cereals locally.\n3. Solar irrigation systems are more _____ in the long run than diesel pumps.\n4. Modern transport _____ such as highways and railways boosts regional trade.\n5. She plans to study _____ at Cheikh Anta Diop University next year.\n6. Diversifying Senegal’s _____ will protect the country against global price shocks.\n7. True _____ development balances financial growth with environmental care.\n8. Small businesses need favourable _____ policies to thrive.",
       "corrige_etapes": [
-        "1. Inflation: A general increase in prices and fall in the purchasing value of money. Sentence: Inflation in Dakar reduces the purchasing power of middle-class households.",
-        "2. Foreign Direct Investment (FDI): An investment made by a company or individual in one country in business interests in another country. Sentence: FDI in the Senegalese offshore gas sector has boosted capital inflows.",
-        "3. Remittances: Funds transferred by migrant workers to their home country. Sentence: Remittances from the diaspora are a vital lifeline for many families in rural Senegal.",
-        "4. Remittance dependency: A situation where a local economy relies heavily on money sent from abroad rather than domestic production."
+        "1. inflation (hausse générale des prix).",
+        "2. sovereignty (food sovereignty = souveraineté alimentaire).",
+        "3. economical (économe / moins coûteux à l’usage).",
+        "4. infrastructure (infrastructures de transport).",
+        "5. economics (la discipline universitaire : les sciences économiques).",
+        "6. economy (le système économique national).",
+        "7. sustainable (développement durable).",
+        "8. economic (relatif à l’économie : economic policies)."
       ],
       "necessite_schema": false
     },
     {
       "numero": 2,
       "type": "Application",
-      "titre": "Reading Comprehension and Analysis",
-      "enonce": "Read the following excerpt and answer the questions in English: 'Despite robust GDP growth averaging 6 percent over recent years, unemployment among young graduates in urban centers like Thiès and Dakar remains stubbornly high.' Question A: What is the apparent paradox highlighted in this sentence? Question B: Why might high GDP growth not automatically translate into job creation?",
+      "titre": "Distinguer RESULT IN / RESULT FROM et collocations économiques",
+      "enonce": "Choose the correct option in each sentence:\n1. Heavy reliance on imported food often _____ a trade deficit. (results in / results from)\n2. Rural poverty partly _____ inadequate access to credit and storage facilities. (leads to / stems from)\n3. Governments must implement transparent policies to _____ corruption. (curb / boost)\n4. Local factories can _____ value to raw mangoes and groundnuts before export. (do / add)\n5. Expanding renewable energy will _____ economic growth while cutting emissions. (foster / hinder)\n6. Education is the surest way to _____ the gap between rich and poor regions. (bridge / break)",
       "corrige_etapes": [
-        "Answer A: The paradox is the coexistence of strong macroeconomic growth (6 percent GDP increase) and high youth unemployment.",
-        "Answer B: Growth may be concentrated in capital-intensive sectors (such as oil and gas extraction) rather than labor-intensive sectors (such as manufacturing, agriculture, or tech services), creating wealth without broad-based employment."
+        "1. results in (Cause -> Effet : la dépendance entraîne un déficit commercial).",
+        "2. stems from (Effet -> Cause : la pauvreté rurale provient du manque de crédit).",
+        "3. curb (curb corruption = freiner / juguler la corruption).",
+        "4. add (add value to raw materials = créer de la valeur ajoutée).",
+        "5. foster (foster economic growth = stimuler la croissance ; \"hinder\" signifie entraver).",
+        "6. bridge (bridge the gap = combler le fossé)."
       ],
       "necessite_schema": false
     },
     {
       "numero": 3,
       "type": "Approfondissement",
-      "titre": "Essay Writing: Value Addition vs. Raw Exports",
-      "enonce": "Write a well-structured argumentative paragraph (120-150 words) discussing whether African nations should completely ban the export of raw commodities in favor of local processing.",
+      "titre": "Reformuler des solutions économiques au conditionnel et à la voix passive",
+      "enonce": "Rewrite each sentence following the prompt in brackets without changing the core meaning:\n1. Senegal must process its raw materials locally to create more jobs. (Start with: If Senegal...)\n2. Authorities should enforce strict environmental regulations on mining companies. (Passive: Strict environmental regulations...)\n3. Poor rural roads prevent farmers from selling their harvests easily. (Use: Due to...)\n4. We can only achieve sustainable development through transparent governance. (Start with: Only through transparent governance...)",
       "corrige_etapes": [
-        "Step 1: Write a clear thesis statement supporting or nuancedly evaluating raw export bans (e.g., banning raw exports forces industrialization but requires robust domestic infrastructure).",
-        "Step 2: Provide arguments for the policy (retention of wealth, creation of skilled manufacturing jobs).",
-        "Step 3: Provide counter-arguments or limitations (lack of immediate refining capacity, risk of short-term revenue collapse, need for international partnerships).",
-        "Step 4: Conclude with a balanced summary emphasizing gradual transition and regional trade agreements like the ZLECAf."
+        "1. If Senegal processes its raw materials locally, it will create more jobs. (Conditionnel 1 : If + Present -> will + BV).",
+        "2. Strict environmental regulations should be enforced on mining companies (by authorities). (Voix passive avec modal : should be + participe passé).",
+        "3. Due to poor rural roads, farmers cannot sell their harvests easily. (Due to + groupe nominal).",
+        "4. Only through transparent governance can we achieve sustainable development. (Inversion emphatique après \"Only through...\" en tête de phrase)."
       ],
       "necessite_schema": false
     },
     {
       "numero": 4,
-      "type": "Sujet_Examen",
-      "titre": "Baccalaureate Style Commentary and Discussion",
-      "enonce": "Comment on the following statement and discuss it in a 250-word essay: 'Economic development is impossible without protecting the environment, yet poor nations cannot afford the luxury of green policies.' Analyze the tension between immediate poverty alleviation and long-term sustainability.",
+      "type": "Approfondissement",
+      "titre": "Préparer un plan détaillé de Problem-Solution Essay",
+      "enonce": "Topic: \"Why do many African countries still import goods they could produce locally, and how can they promote local production (Consommer Local)?\"\nDraft a structured outline in English containing: (1) a thesis statement, (2) two root causes with brief explanations, and (3) two concrete solutions involving different actors.",
       "corrige_etapes": [
-        "Step 1: Introduction. Define the dilemma between urgent economic survival (poverty reduction, industrialization) and environmental preservation. State the thesis: sustainability and development are not mutually exclusive but require global climate justice and green financing.",
-        "Step 2: Body Paragraph 1. Argue that short-term economic desperation often leads to environmental degradation (overfishing, deforestation for charcoal, polluting industries).",
-        "Step 3: Body Paragraph 2. Discuss how climate change directly harms vulnerable economies (droughts in the Sahel, coastal erosion in Saint-Louis), proving that environmental protection is an economic necessity.",
-        "Step 4: Body Paragraph 3. Explore solutions: green economy, international climate funds (loss and damage funds), transfer of clean technologies to African nations.",
-        "Step 5: Conclusion. Summarize that green growth is the only viable path for sustainable development in West Africa."
+        "1. Thesis statement: Although colonial trade patterns and infrastructure gaps have long encouraged reliance on imports, African nations can strengthen local production through targeted investment, quality improvement, and civic awareness.",
+        "2. Root causes: (a) Lack of affordable energy, modern processing machinery, and rural transport increases local production costs compared to cheap subsidized imports. (b) Consumer prejudice often favours foreign brands over locally made products due to packaging and marketing gaps.",
+        "3. Concrete solutions: (a) Governments and banks should offer low-interest credit, reliable solar power, and technical training to local SMEs and farmers’ cooperatives. (b) Media campaigns, public procurement (buying local rice and uniforms for schools), and improved packaging can inspire citizens to take pride in \"Made in Senegal\" goods."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "Type BAC — Reading Comprehension : Adding Value Locally — A Path to Sustainable Growth",
+      "enonce": "Read the text carefully and answer the questions.\n\nTEXT:\n(1) For generations, many African economies have been trapped in an unfavourable trading pattern: exporting unprocessed raw materials—such as groundnuts, cotton, cocoa, and minerals—at fluctuating global prices, while spending billions of dollars importing finished consumer goods. Economists widely agree that breaking this cycle through local value addition is essential for sustainable prosperity.\n(2) Across Senegal, a quiet shift is already underway. Small and medium-sized enterprises, many of them led by women’s cooperatives in Thiès, Kaolack, and Casamance, are transforming local cereals like millet and fonio, tropical fruits, and cashew nuts into high-quality packaged foods sold in urban supermarkets and diaspora markets abroad. By processing crops before they leave the region, communities keep a far larger share of the profits and dramatically cut post-harvest waste.\n(3) Simultaneously, the transition to clean energy is reinforcing this economic transformation. In the past, frequent power outages and expensive diesel generators hindered rural factories from operating profitably. Today, decentralized solar mini-grids allow farming villages to power grain mills, cold storage rooms, and water pumps at a fraction of the previous cost—without polluting the atmosphere.\n(4) Scaling up this model across West Africa will require bold public policies: better rural roads, accessible micro-finance, fair trade rules under the African Continental Free Trade Area (AfCFTA), and stronger consumer confidence in locally made goods. When local industry, clean energy, and regional trade work hand in hand, economic growth becomes both inclusive and environmentally sustainable.\n\nQUESTIONS:\n1. True or False — Justify by quoting from the text:\n   a) Exporting raw materials without processing them has always brought stable and fair profits to African countries.\n   b) Women’s cooperatives play an active role in local food processing in Senegal.\n2. Mention TWO benefits of processing agricultural crops locally (para. 2).\n3. How do solar mini-grids help rural factories compared to the past (para. 3)?\n4. List THREE public policy measures needed to expand this model across West Africa (para. 4).\n5. Find in the text words meaning: (a) constantly changing/unstable (para. 1); (b) prevented or slowed down (para. 3).",
+      "corrige_etapes": [
+        "1.a) FALSE — Quote: \"exporting unprocessed raw materials—such as groundnuts, cotton, cocoa, and minerals—at fluctuating global prices\" / \"trapped in an unfavourable trading pattern\" (para. 1).",
+        "1.b) TRUE — Quote: \"Small and medium-sized enterprises, many of them led by women’s cooperatives in Thiès, Kaolack, and Casamance, are transforming local cereals...\" (para. 2).",
+        "2. Two benefits: communities keep a much larger share of the profits, and they dramatically reduce post-harvest waste.",
+        "3. Unlike the past when power outages and costly diesel generators hindered profitability, solar mini-grids enable rural villages to run mills, cold storage, and pumps much more cheaply and cleanly without polluting.",
+        "4. Any three of the following: better rural roads, accessible micro-finance, fair trade rules under the AfCFTA, and stronger consumer confidence in locally made goods.",
+        "5. (a) fluctuating (para. 1) ; (b) hindered (para. 3)."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Type BAC — Essay Writing : Can Developing Countries Grow Economically Without Harming the Environment?",
+      "enonce": "ESSAY TOPIC (200–250 words):\nSome argue that developing countries must prioritize rapid economic growth even if it harms the environment, while others insist that growth must be environmentally sustainable from the start. Discuss both viewpoints and present your own conclusion.",
+      "corrige_etapes": [
+        "PLAN PROPOSÉ :\n- Introduction : dilemme entre urgence de réduire la pauvreté et urgence écologique ; annonce de la thèse (une croissance verte et durable est la seule option viable à long terme).\n- Paragraphe 1 (Argument de la priorité à la croissance rapide) : création d’emplois, infrastructures, électrification, sortie de la pauvreté (les pays développés ont jadis industrialisé massivement).\n- Paragraphe 2 (Argument impératif du développement durable) : vulnérabilité climatique de l’Afrique (sécheresse, érosion côtière à Saint-Louis et Bargny), coût humain de la pollution, opportunité des énergies renouvelables.\n- Conclusion : rejeter la fausse opposition ; miser sur la croissance verte (solaire, agroécologie, gestion transparente des ressources).",
+        "RÉDACTION MODÈLE (environ 235 mots) :\nFor developing nations striving to eradicate poverty and create jobs for a rapidly growing youth population, balancing economic progress with environmental protection is a major policy challenge. While some contend that rapid industrialization should come first regardless of ecological costs, others firmly believe that growth must be sustainable from the outset.\n\nSupporters of fast-track growth point out that millions of citizens still lack reliable electricity, paved roads, and decent employment. From this perspective, strict environmental restrictions may seem like a luxury that slows down factories, mining, and infrastructure projects. After all, today’s wealthiest nations built their economies through heavy fossil-fuel industrialization before adopting greener standards.\n\nHowever, repeating the polluting mistakes of the past would be disastrous for countries like Senegal. Developing nations are already the most vulnerable to climate change: coastal erosion in Saint-Louis, irregular rainfall in the groundnut basin, and declining fish stocks directly destroy livelihoods and increase food insecurity. Damaging ecosystems for short-term profit ultimately undermines the very economy it seeks to build. Fortunately, clean technologies such as solar power, sustainable agriculture, and eco-friendly construction are now affordable and create thousands of skilled green jobs.\n\nIn conclusion, economic growth and environmental protection are not enemies but essential partners. By investing in renewable energy, local value addition, and transparent governance, developing countries can lift millions out of poverty while safeguarding their natural wealth for future generations."
       ],
       "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "What does GDP stand for in macroeconomic terminology?",
+      "question": "Que signifie le sigle anglais \"GDP\" en économie ?",
       "options": [
-        "Global Development Program",
-        "Gross Domestic Product",
-        "Government Debt Policy",
-        "General Domestic Pricing"
+        "Global Development Programme",
+        "Gross Domestic Product (Produit Intérieur Brut)",
+        "Green Digital Project",
+        "General Debt Policy"
       ],
       "correctIndex": 1,
-      "explanation": "GDP stands for Gross Domestic Product, which measures the total monetary value of all finished goods and services produced within a country's borders."
+      "explanation": "GDP = Gross Domestic Product, l’équivalent anglais du PIB (Produit Intérieur Brut)."
     },
     {
-      "question": "Which of the following best defines 'value addition' in international trade?",
+      "question": "Que désigne le sigle \"AfCFTA\" ?",
       "options": [
-        "Increasing the sales tax on luxury imported goods",
-        "Transforming raw materials into finished or semi-finished products locally before export",
-        "Subsidizing the transportation of agricultural products",
-        "Borrowing money from international financial institutions"
+        "African Centre for Technical Agriculture",
+        "African Continental Free Trade Area (ZLECAf)",
+        "Association for Climate Finance and Trade Aid",
+        "African Council for Tourism Agencies"
       ],
       "correctIndex": 1,
-      "explanation": "Value addition involves processing raw commodities domestically to capture higher profit margins and create skilled jobs."
+      "explanation": "AfCFTA = African Continental Free Trade Area, la Zone de Libre-Échange Continentale Africaine."
     },
     {
-      "question": "What is the primary purpose of microfinance institutions?",
+      "question": "Choisissez la phrase correcte :",
       "options": [
-        "To finance large-scale government infrastructure projects",
-        "To provide high-interest international loans to multinational corporations",
-        "To offer small, collateral-free loans to low-income entrepreneurs and informal workers",
-        "To regulate commercial banks and control national inflation"
-      ],
-      "correctIndex": 2,
-      "explanation": "Microfinance provides financial services to individuals and small businesses who lack access to traditional banking."
-    },
-    {
-      "question": "Which economic term refers to money sent by migrant workers back to their home country?",
-      "options": [
-        "Tariffs",
-        "Remittances",
-        "Subsidies",
-        "Dividends"
-      ],
-      "correctIndex": 1,
-      "explanation": "Remittances are financial transfers sent by diaspora workers to support their families and local economies back home."
-    },
-    {
-      "question": "What is a major risk of heavy primary commodity dependency?",
-      "options": [
-        "Excessive accumulation of high-tech manufacturing patents",
-        "Over-employment of software engineers",
-        "Vulnerability to global price volatility and external market shocks",
-        "Complete elimination of foreign debt"
-      ],
-      "correctIndex": 2,
-      "explanation": "Relying on raw commodity exports exposes an economy to volatile global market prices, threatening national revenues."
-    },
-    {
-      "question": "What does the concept of 'sustainable development' integrate?",
-      "options": [
-        "Economic growth, social inclusion, and environmental protection",
-        "Exclusive focus on industrial output regardless of pollution",
-        "Rapid urbanization at the expense of rural agriculture",
-        "Abolition of international trade agreements"
+        "Poor governance results in corruption and poverty.",
+        "Poor governance results from corruption and poverty.",
+        "Economics are my favourite subject.",
+        "We need an economical growth policy."
       ],
       "correctIndex": 0,
-      "explanation": "Sustainable development balances economic progress with social equity and environmental preservation for future generations."
+      "explanation": "\"Result in\" introduit la conséquence (cause -> effet). \"Economics\" prend un verbe au singulier, et on dit \"economic growth\"."
+    },
+    {
+      "question": "Que signifie \"resource curse\" (la malédiction des ressources) ?",
+      "options": [
+        "L’absence totale de ressources naturelles dans un pays",
+        "Le paradoxe où des pays riches en pétrole ou minerais souffrent de mauvaise gouvernance, d’inégalités ou de faible diversification",
+        "Le coût élevé des énergies renouvelables",
+        "La pénurie d’eau potable uniquement"
+      ],
+      "correctIndex": 1,
+      "explanation": "La \"resource curse\" désigne le risque qu’un pays riche en hydrocarbures ou minerais néglige les autres secteurs productifs ou souffre de mauvaise gestion."
+    },
+    {
+      "question": "Quel verbe signifie \"entraver / freiner\" le développement économique ?",
+      "options": [
+        "foster",
+        "boost",
+        "hinder",
+        "spur"
+      ],
+      "correctIndex": 2,
+      "explanation": "\"Hinder\" signifie entraver ou retarder (antonyme de foster, boost, spur = stimuler)."
+    },
+    {
+      "question": "Que signifie \"post-harvest losses\" en agriculture ?",
+      "options": [
+        "Les bénéfices réalisés après la vente",
+        "Les pertes de récoltes après la moisson faute de stockage ou de transformation",
+        "Les subventions agricoles de l’État",
+        "La plantation de nouvelles semences"
+      ],
+      "correctIndex": 1,
+      "explanation": "\"Post-harvest losses\" désigne les denrées perdues ou avariées après la récolte par manque de chambres froides, de routes ou d’unités de transformation."
+    },
+    {
+      "question": "Complétez : \"The government aims to _____ extreme poverty by 2030.\"",
+      "options": [
+        "eradicate",
+        "inflate",
+        "import",
+        "hinder"
+      ],
+      "correctIndex": 0,
+      "explanation": "Collocation standard : eradicate poverty / alleviate poverty."
+    },
+    {
+      "question": "Que désignent les \"SDGs\" des Nations Unies ?",
+      "options": [
+        "Senegal Development Grants",
+        "Sustainable Development Goals (Objectifs de Développement Durable)",
+        "Social Digital Guidelines",
+        "Standard Domestic Goods"
+      ],
+      "correctIndex": 1,
+      "explanation": "SDGs = Sustainable Development Goals (les 17 Objectifs de Développement Durable de l’ONU)."
+    },
+    {
+      "question": "Que signifie \"purchasing power\" ?",
+      "options": [
+        "Le pouvoir politique d’un gouvernement",
+        "Le pouvoir d’achat des ménages",
+        "La puissance électrique d’une centrale",
+        "Le droit de vote"
+      ],
+      "correctIndex": 1,
+      "explanation": "\"Purchasing power\" désigne la capacité des ménages à acheter des biens et services avec leur revenu."
+    },
+    {
+      "question": "Complétez : \"_____ frequent power cuts, many small factories are switching to solar panels.\"",
+      "options": [
+        "Because",
+        "Due to",
+        "Although",
+        "However"
+      ],
+      "correctIndex": 1,
+      "explanation": "Devant un groupe nominal (\"frequent power cuts\"), on emploie \"Due to\" ou \"Because of\" (jamais \"Because\" seul qui exige sujet + verbe)."
+    },
+    {
+      "question": "Que signifie l’expression \"value addition\" (ou \"adding value\") ?",
+      "options": [
+        "Augmenter les taxes sans raison",
+        "Transformer des matières premières sur place pour vendre des produits finis plus rentables",
+        "Emprunter de l’argent à l’étranger",
+        "Exporter uniquement des matières brutes"
+      ],
+      "correctIndex": 1,
+      "explanation": "\"Local value addition\" consiste à transformer les ressources (arachide, mangue, coton, céréales) localement afin de créer emplois et richesse sur place."
+    },
+    {
+      "question": "Dans un Problem-Solution Essay, quelle erreur faut-il éviter ?",
+      "options": [
+        "Proposer des solutions impliquant plusieurs acteurs (État, entreprises, citoyens)",
+        "Répéter \"The government must\" au début de chaque phrase",
+        "Donner des exemples concrets issus du contexte africain ou mondial",
+        "Rédiger une conclusion synthétique"
+      ],
+      "correctIndex": 1,
+      "explanation": "Il faut varier les structures de recommandation (should, need to be + PP, If..., One viable solution is to...) pour montrer sa maîtrise linguistique."
     }
   ],
   "fiche_memo": [
-    "GDP measures total domestic production; GNP includes income earned abroad.",
-    "Value addition transforms raw exports into finished goods, boosting local industrialization.",
-    "The informal sector provides vital grassroots employment but often lacks social protection and tax contributions.",
-    "Microfinance enhances financial inclusion by lending to women and youth without traditional collateral.",
-    "Sustainable development reconciles economic growth with environmental preservation and climate resilience.",
-    "Remittances from the diaspora constitute a major financial pillar for many West African households."
+    "Les 3 piliers du Sustainable Development : viabilité économique, inclusion sociale et protection de l’environnement (encadrés par les SDGs de l’ONU).",
+    "Famille clé : economy (système), economics (science, verbe singulier), economic (relatif à l’économie), economical (économe/peu coûteux).",
+    "Collocations clés : boost/foster growth, alleviate/eradicate poverty, curb inflation/corruption, bridge the wealth gap, add value to raw materials, diversify the economy.",
+    "Enjeux Sénégal/Afrique : food sovereignty, post-harvest losses, local processing, renewable energy (solar/wind), resource curse, intra-African trade (AfCFTA / ECOWAS).",
+    "Cause vs Effet en Reading : A leads to / results in B (cause -> effet) ; B stems from / results from A (effet -> cause) ; Due to / Owing to + nom.",
+    "Problem-Solution Essay : Intro (constat + thèse) -> Para 1 (causes/conséquences) -> Para 2 (solutions multi-acteurs) -> Conclusion (responsabilité partagée).",
+    "Varier les recommandations : should + BV, passive modal (need to be enforced), If + Present -> will, One viable solution is to..."
   ],
   "lexique": [
     {
-      "terme": "Gross Domestic Product (GDP)",
-      "definition": "The total monetary value of all goods and services produced within a country during a specific period."
+      "terme": "Sustainable development",
+      "definition": "Développement durable conciliant progrès économique, justice sociale et écologie."
     },
     {
-      "terme": "Value Addition",
-      "definition": "The enhancement a company or country gives its product before offering it to customers, such as processing raw cotton into textiles."
+      "terme": "GDP (Gross Domestic Product)",
+      "definition": "Produit Intérieur Brut (PIB), indicateur de la richesse produite par un pays."
     },
     {
-      "terme": "Microfinance",
-      "definition": "Financial services provided to unemployed or low-income individuals or groups who have no other access to traditional banking."
+      "terme": "Food sovereignty",
+      "definition": "Souveraineté alimentaire : capacité d’un pays à nourrir sa population grâce à sa propre production."
     },
     {
-      "terme": "Remittances",
-      "definition": "Transfers of money by foreign workers to individuals in their home country."
+      "terme": "Value addition",
+      "definition": "Création de valeur ajoutée par la transformation locale des matières premières."
     },
     {
-      "terme": "Sustainable Development",
-      "definition": "Economic development that is conducted without depletion of natural resources or environmental degradation."
+      "terme": "Purchasing power",
+      "definition": "Pouvoir d’achat des ménages face au coût de la vie."
     },
     {
-      "terme": "Trade Deficit",
-      "definition": "An economic measure of international trade in which a country's imports exceed its exports."
+      "terme": "Resource curse",
+      "definition": "Malédiction des ressources : vulnérabilité économique et mauvaise gouvernance liées à la rente pétrolière ou minière."
+    },
+    {
+      "terme": "Post-harvest losses",
+      "definition": "Pertes agricoles survenant après la récolte faute de stockage ou de transformation."
+    },
+    {
+      "terme": "Foreign Direct Investment (FDI)",
+      "definition": "Investissements directs étrangers dans l’économie d’un pays."
+    },
+    {
+      "terme": "Hinder",
+      "definition": "Entraver, freiner, ralentir (ex. corruption hinders economic growth)."
+    },
+    {
+      "terme": "Accountability",
+      "definition": "Redevabilité, obligation pour les dirigeants de rendre compte de la gestion publique."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Piège BAC",
+      "front": "Distinguez \"result in\" et \"result from\".",
+      "back": "result in = entraîner / avoir pour conséquence (Cause -> Effet) ; result from = résulter de / provenir de (Effet -> Cause)."
+    },
+    {
+      "tag": "Lexique",
+      "front": "Distinguez \"economy\", \"economics\", \"economic\" et \"economical\".",
+      "back": "economy = système économique ; economics = science économique (sing.) ; economic = lié à l’économie ; economical = peu coûteux/économe."
+    },
+    {
+      "tag": "Collocations",
+      "front": "Traduisez : \"éradiquer la pauvreté\", \"freiner l’inflation\", \"combler le fossé\".",
+      "back": "eradicate poverty ; curb inflation ; bridge the gap."
+    },
+    {
+      "tag": "Afrique",
+      "front": "Que désignent les sigles SDGs et AfCFTA ?",
+      "back": "SDGs = Sustainable Development Goals (ODD) ; AfCFTA = African Continental Free Trade Area (ZLECAf)."
+    },
+    {
+      "tag": "Grammaire",
+      "front": "Quelle est la différence d’emploi entre \"because\" et \"due to\" ?",
+      "back": "because + proposition (sujet + verbe) ; due to + groupe nominal (Due to rising prices, ...)."
+    },
+    {
+      "tag": "Essay",
+      "front": "Comment éviter de répéter \"The government must\" dans un Problem-Solution Essay ?",
+      "back": "Utiliser : Policymakers should..., Strict laws need to be enforced..., One viable measure is to..., If Senegal invests in..., will..."
     }
   ],
   "metadata_future": {
     "wolof_pret": false
-  },
-  "partie": "Programme officiel",
-  "resume_court": "This chapter explores the transition from raw commodity dependency to value-added growth, the role of microfinance in inclusive development, and the integration of economic growth with environmental sustainability."
+  }
 }

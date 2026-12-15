@@ -6,247 +6,461 @@
   "numero_chapitre": 6,
   "titre_chapitre": "Imperative, Infinitive, -ing Form, Had Better & Would Rather",
   "duree_heures": 4,
+  "partie": "Part I — Linguistic Competence",
+  "resume_court": "Maîtrise des formes non finies et des structures de conseil et de préférence au Baccalauréat : impératif (incluant Let's et Do + BV), choix entre infinitif (to + BV), base verbale (bare infinitive) et gérondif (-ing), verbes à double construction avec changement de sens (stop, remember, forget, try, regret), ainsi que 'had better', 'would rather', 'prefer' et 'It is high time'.",
   "objectifs_pedagogiques": [
-    "Choose between to-infinitive and -ing (gerund) after key verbs and prepositions",
-    "Distinguish meaning changes with stop, remember, forget and regret + to V vs + V-ing",
-    "Use had better and would rather (same or different subject) accurately",
-    "Master the imperative form for advice, instructions and prohibitions in context"
+    "Utiliser l'impératif affirmatif, négatif, emphatique ('Do + BV') et inclusif ('Let's / Let's not') dans les consignes, discours et essais.",
+    "Sélectionner avec précision entre gérondif (V-ing), infinitif complet (to + BV) et infinitif nu (Base Verb) après les verbes, adjectifs et prépositions courants.",
+    "Maîtriser les verbes à double sens selon la construction (stop, remember, forget, try, regret, go on) ainsi que la préposition 'to + V-ing' (look forward to, be used to, object to).",
+    "Appliquer rigoureusement les schémas grammaticaux de 'had better' (conseil urgent), 'would rather' (même sujet vs deux sujets), 'prefer' et 'It is high time'.",
+    "Éviter les fautes éliminatoires du BAC ('had better to', 'look forward to hear', 'I'd rather you come', 'It's time we go')."
   ],
   "prerequis": [
-    "Maîtrise des structures verbales de base en anglais",
-    "Connaissance des temps du présent et du passé",
-    "Notions fondamentales sur les propositions subordonnées"
+    "Distinction claire entre base verbale (Base Verb), infinitif avec 'to' et forme en '-ing'.",
+    "Connaissance des prépositions usuelles en anglais (of, for, about, without, before, after, instead of, in spite of).",
+    "Maîtrise du Past Simple et du Past Perfect pour les structures à prétérit modal ('would rather' à deux sujets, 'It is high time')."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Choose the grammatically correct sentence with 'had better':",
+      "options": [
+        "You had better to leave now before the rain starts.",
+        "You had better leave now before the rain starts.",
+        "You had better leaving now before the rain starts.",
+        "You had not better leave now before the rain starts."
+      ],
+      "correctIndex": 1,
+      "explanation": "'had better' fonctionne comme un modal et est toujours suivi de la Base Verbale sans 'to' ('had better leave') ; sa négation est 'had better not + BV'."
+    },
+    {
+      "question": "Complete accurately: 'I look forward to ________ from the scholarship committee soon.'",
+      "options": [
+        "hear",
+        "hearing",
+        "heard",
+        "be hear"
+      ],
+      "correctIndex": 1,
+      "explanation": "Dans 'look forward to', le mot 'to' est une PRÉPOSITION (et non la particule de l'infinitif) : il est donc obligatoirement suivi d'un nom ou de V-ing ('hearing')."
+    },
+    {
+      "question": "Select the correct sentence expressing a preference about someone else's action:",
+      "options": [
+        "I would rather you do not smoke near the school gate.",
+        "I would rather you did not smoke near the school gate.",
+        "I would rather you not to smoke near the school gate.",
+        "I would rather that you will not smoke near the school gate."
+      ],
+      "correctIndex": 1,
+      "explanation": "Lorsque 'would rather' est suivi d'un second sujet différent ('I' vs 'you'), le verbe qui suit se met obligatoirement au Past Simple modal ('did not smoke') pour une référence présente ou future."
+    }
   ],
   "sections": [
     {
-      "titre": "1. Verbs Changing Meaning: to-Infinitive vs -ing",
+      "titre": "1. L'impératif et l'infinitif (Full Infinitive vs Bare Infinitive)",
       "explication_complete": [
-        "En anglais, l'utilisation du to-infinitive ou de la forme en -ing (gérondif) après certains verbes modifie fondamentalement le sens de la phrase. Comprendre cette distinction est crucial pour l'expression écrite et orale de niveau Terminale, en particulier dans les épreuves du baccalauréat.",
-        "Des verbes courants tels que 'stop', 'remember', 'forget' et 'regret' adoptent des comportements sémantiques distincts selon la structure qui les suit. Le to-infinitive exprime généralement une action future, un objectif ou une intention, tandis que la forme en -ing renvoie à une action passée, un souvenir ou une expérience vécue.",
-        "L'analyse rigoureuse du contexte permet d'identifier l'intention de l'énonciateur et d'appliquer la règle grammaticale idoine sans ambiguïté."
+        "L'impératif (Imperative) sert à donner un ordre, une instruction, un avertissement, une invitation ou un conseil direct. Il se forme simplement avec la Base Verbale sans sujet exprimé ('Read the text twice before answering'), et sa forme négative utilise 'Do not / Don't + Base Verb' ('Do not leave any question unanswered'). Pour insister poliment ou avec emphase, l'anglais place 'Do' devant l'impératif affirmatif ('Do sit down and make yourself comfortable' ; 'Do check your tenses carefully'). À la première personne du pluriel, l'impératif inclusif emploie 'Let's + Base Verb' ('Let's protect our coastal heritage') et sa négation est 'Let's not + Base Verb' ('Let's not underestimate the impact of literacy'). En anglais soutenu, on rencontre aussi 'Let + pronom objet + Base Verb' ('Let young citizens take part in civic decisions').",
+        "L'infinitif complet (Full Infinitive : to + Base Verb) remplit quatre fonctions majeures en Terminale. Premièrement, il exprime le but ('in order to / so as to / to + BV') : 'She woke up early to catch the first TER to Dakar' (jamais 'for to catch' ni 'for catching' pour un but d'action ponctuelle !). Deuxièmement, il suit les adjectifs qualificatifs et les structures avec 'too / enough' : 'It is essential to diversify our agriculture' ; 'The suitcase is too heavy to carry' ; 'He is old enough to vote.'",
+        "Troisièmement, l'infinitif complet est exigé après une liste précise de verbes courants au BAC : agree, afford, aim, choose, decide, expect, fail, hope, intend, learn, manage, offer, plan, prepare, promise, refuse, seem, threaten, want, wish, would like ('The cooperative managed to double its harvest'). Quatrièmement, il apparaît dans la structure 'verbe + objet + to + BV' après advise, allow, ask, encourage, expect, force, invite, order, persuade, remind, teach, tell, urge, want, warn ('Our teacher encouraged us to participate in the English debate').",
+        "À l'inverse, l'infinitif nu (Bare Infinitive : Base Verb sans 'to') est obligatoire dans quatre contextes précis : (1) après tous les modaux purs (can, could, must, should, will, would, may, might) ; (2) après les verbes causatifs et de permission MAKE et LET à la voix active ('The headmaster let the club use the hall' ; 'The coach made us practise every afternoon' — rappel : 'make' reprend 'to' au passif : 'We were made to practise') ; (3) après HELP (qui accepte 'BV' ou 'to + BV' : 'She helped me revise / to revise') ; (4) après les verbes de perception (see, hear, watch, feel, notice) lorsqu'on observe une action du début à la fin ('We watched the fishermen pull the boat ashore', alors que V-ing montre l'action en cours : 'We watched them pulling the boat')."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "Stop, Remember, Forget et Regret",
-          "contenu": "Stop + to-infinitive : s'arrêter pour faire autre chose. Stop + -ing : cesser une action en cours. Remember/Forget + to-infinitive : se souvenir/oublier de faire quelque chose (action future). Remember/Forget + -ing : se souvenir/oublier d'avoir fait quelque chose (action passée). Regret + to-infinitive : regretter d'avoir à annoncer une mauvaise nouvelle. Regret + -ing : regretter une action passée.",
-          "conclusion": "Le choix du complément verbal est dicté par la chronologie de l'action par rapport au verbe principal."
-        },
-        {
-          "type": "EXEMPLE_RESOLU",
-          "titre": "Illustration en contexte",
-          "contenu": "Exemple 1 : Fatou stopped to buy a newspaper on her way to Dakar. (Elle s'est arrêtée dans le but d'acheter un journal). Exemple 2 : Fatou stopped smoking last year. (Elle a cessé de fumer).",
-          "enonce": "Analysez la différence de sens entre les deux énoncés proposés."
-        }
-      ],
-      "formules": [
-        "Verbe + to + V (Action future ou intentionnelle)",
-        "Verbe + V-ing (Action passée ou processus en cours)"
-      ]
-    },
-    {
-      "titre": "2. Modals of Preference and Advice: Had Better & Would Rather",
-      "explication_complete": [
-        "L'expression du conseil urgent et de la préférence s'articule autour de structures modales spécifiques dont la maîtrise syntaxique est exigée aux examens. 'Had better' exprime un conseil pressant assorti d'une mise en garde implicite contre les conséquences négatives.",
-        "De son côté, 'would rather' exprime la préférence. Sa construction varie selon que l'on exprime un souhait pour soi-même ou pour une tierce personne, introduisant alors le prétérit modal (Past Simple) pour marquer l'hypothèse.",
-        "L'examen attentif du sujet de la proposition subordonnée conditionne l'exactitude grammaticale de la structure."
-      ],
-      "encadres": [
-        {
-          "type": "REGLE",
-          "titre": "Syntaxe de Had Better et Would Rather",
-          "contenu": "Had better + base verbale (sans 'to'). Forme négative : had better not + base verbale. Would rather + base verbale (même sujet). Would rather + sujet + prétérit (sujets différents).",
-          "conclusion": "Ne jamais utiliser 'to' directement après ces structures modales."
+          "titre": "Full Infinitive (to + BV) vs Bare Infinitive (BV sans to)",
+          "contenu": "FULL INFINITIVE (to + BV) :\n- But : to / in order to / so as to + BV ('He studies hard to succeed.')\n- Après adjectifs + too/enough : 'easy to understand', 'too tired to walk'.\n- Après verbes : decide, hope, manage, afford, refuse, promise, expect, want, fail, seem.\n\nBARE INFINITIVE (BV sans 'to') :\n- Après modaux purs (must, should, can, will...).\n- Après MAKE / LET + objet (voix active) : 'Let him speak.' / 'Don't make her wait.'\n- Après HAD BETTER et WOULD RATHER (même sujet).",
+          "conclusion": "Ne jamais traduire le but français 'pour + infinitif' par 'for + V-ing' : pour exprimer l'intention d'un sujet, utilisez toujours 'to / in order to + Base Verb'."
         },
         {
           "type": "ATTENTION",
-          "titre": "Pièges fréquents au Baccalauréat",
-          "contenu": "Il est incorrect d'écrire 'You had to better study'. La forme correcte est 'You had better study'. De même, pour des sujets différents : 'I would rather you came tomorrow' (et non 'come').",
-          "enonce": "Vérifiez systématiquement la présence du prétérit après would rather lorsque les sujets diffèrent."
+          "titre": "Piège classique : 'Make' et 'Let' vs 'Allow'",
+          "contenu": "LET + objet + BV sans 'to' : 'My parents let me attend the seminar.'\nALLOW / PERMIT + objet + TO + BV : 'My parents allowed me to attend the seminar.'\nNotez que 'let' n'a pas de passif courant : au passif, 'They let us enter' devient 'We were allowed to enter.'",
+          "conclusion": "Ne jamais écrire 'let someone to do' ni 'allow someone do' : retenez le duo 'let + BV' vs 'allow + to BV'."
         }
       ],
-      "formules": [
-        "Had better + V",
-        "Would rather + V (same subject)",
-        "Would rather + Subject + Past Simple (different subject)"
-      ]
+      "formules": []
     },
     {
-      "titre": "3. The Imperative Form in Formal and Informal Contexts",
+      "titre": "2. Le gérondif (-ing Form) : emplois obligatoires et pièges prépositionnels",
       "explication_complete": [
-        "L'impératif en anglais s'utilise pour donner des ordres, des instructions, des conseils ou formuler des interdictions. Sa structure est identique à la base verbale pour la forme affirmative et utilise 'Do not' (Don't) pour la forme négative.",
-        "Dans les textes officiels, les manuels scolaires ou les consignes d'examen à Dakar, l'impératif structure la pensée pragmatique. L'utilisation de 'Let's' permet d'inclure le locuteur dans une suggestion collective.",
-        "L'analyse stylistique montre que l'adoucissement de l'impératif par des formules de politesse est requis dans les situations de communication formelle."
+        "Le gérondif (Gerund, formé de Base Verb + -ing) est un nom verbal qui cumule les propriétés d'un nom et d'un verbe. En Terminale, son premier grand rôle est d'occuper la fonction de SUJET ou de COMPLÉMENT D'OBJET en tête de phrase, notamment dans les dissertations (Essay Writing) : 'Investing in girls' education accelerates national development' ; 'Smoking damages public health.' Utiliser un gérondif sujet plutôt qu'une tournure lourde donne immédiatement un style académique très idiomatique en anglais.",
+        "Deuxièmement, le gérondif est OBLIGATOIRE après TOUTE préposition (in, on, at, of, for, about, without, before, after, by, from, instead of, in spite of, despite). C'est une règle mécanique sans aucune exception : 'Before submitting your essay, check your verb tenses' ; 'Farmers increased yields by adopting drip irrigation' ; 'She succeeded in winning a national scholarship' ; 'Instead of complaining, let us propose solutions.'",
+        "Troisièmement, le gérondif s'impose après une liste de verbes et d'expressions idiomatiques très testés au Baccalauréat : admit, avoid, consider, delay, deny, dislike, enjoy, finish, give up, imagine, involve, keep (on), mind, miss, postpone, practise, put off, recommend, risk, suggest, tolerate. Il est également obligatoire après des expressions figées comme : it is no use + V-ing, it is not worth + V-ing, cannot help + V-ing (ne pas pouvoir s'empêcher de), cannot stand + V-ing, feel like + V-ing, have difficulty / trouble + V-ing, spend / waste time + V-ing ('It is no use crying over spilt milk' ; 'Many students have trouble mastering phrasal verbs').",
+        "Le piège le plus redoutable du BAC réside dans les expressions qui se terminent par la PRÉPOSITION 'to' — à ne pas confondre avec la particule infinitive 'to'. Dans les expressions suivantes, 'to' est suivi d'un nom ou de V-ing : look forward to + V-ing ('I look forward to hearing from you'), be used to / get used to + V-ing ('She is used to waking up at 5 a.m.' — à opposer à 'used to + BV' pour l'habitude passée !), object to + V-ing, be opposed to + V-ing, be committed to + V-ing, be dedicated to + V-ing, confess to + V-ing, contribute to + V-ing, in addition to + V-ing. Écrire 'I look forward to meet you' dans une lettre formelle ou un QCM est une erreur classique à éradiquer définitivement."
       ],
       "encadres": [
         {
-          "type": "METHODE",
-          "titre": "Formulation correcte des instructions",
-          "contenu": "1. Identifier la nature de l'injonction (ordre direct, conseil, interdiction). 2. Utiliser la base verbale en début de phrase. 3. Employer 'Let us' ou 'Let's' pour la première personne du pluriel.",
-          "conclusion": "La concision et la clarté caractérisent l'impératif anglais."
+          "type": "REGLE",
+          "titre": "Les 4 déclencheurs absolus du Gérondif (V-ing)",
+          "contenu": "1. Sujet d'une phrase : 'Reading African literature broadens our horizon.'\n2. Après TOUTE préposition : without knowing, before leaving, by working, interested in learning, good at solving.\n3. Après verbes & locutions : avoid, enjoy, finish, mind, suggest, deny, admit, keep, risk, give up, can't help, be worth, it's no use, spend time.\n4. Après 'TO' prépositionnel : look forward to, be/get used to, object to, be committed to, contribute to, in addition to + V-ing.",
+          "conclusion": "Pour tester si 'to' est prépositionnel, essayez de placer un nom derrière ('look forward to the holidays') : si un nom marche, alors le verbe qui suit prend -ING !"
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Distinction vitale : 'Used to + BV' vs 'Be / Get used to + V-ing'",
+          "contenu": "- USED TO + Base Verb : habitude révolue dans le passé -> 'My grandfather used to travel by train to Bamako.'\n- BE USED TO + V-ing / Nom : être habitué à (état présent/passé) -> 'Dakar residents are used to heavy traffic / driving in heavy traffic.'\n- GET USED TO + V-ing / Nom : s'habituer progressivement à -> 'She quickly got used to living in Saint-Louis.'",
+          "conclusion": "Présence de BE ou GET devant 'used to' = + V-ing ou Nom. Absence de BE/GET = + Base Verb."
         }
       ],
-      "formules": [
-        "Base Verbale ! (Affirmatif)",
-        "Do not + Base Verbale ! (Négatif)",
-        "Let's + Base Verbale (Cohorte)"
-      ]
+      "formules": []
+    },
+    {
+      "titre": "3. Verbes à double construction avec changement de sens (Stop, Remember, Forget, Try, Regret)",
+      "explication_complete": [
+        "Alors que certains verbes comme begin, start, continue ou love acceptent aussi bien 'to + BV' que 'V-ing' sans changement majeur de sens, six verbes clés changent radicalement de signification selon qu'ils sont suivis de l'infinitif complet ou du gérondif. Ils constituent une source privilégiée de questions pièges au Baccalauréat.",
+        "1) STOP : 'stop + V-ing' signifie cesser définitivement ou interrompre l'activité elle-même ('He stopped smoking two years ago' = il a arrêté de fumer). À l'inverse, 'stop + to + BV' signifie s'arrêter dans son mouvement afin de faire autre chose (infinitif de but : 'On the way to Kaolack, the bus stopped to pick up passengers' = le bus s'est arrêté pour prendre des passagers).",
+        "2) REMEMBER et FORGET : la logique est purement chronologique. Suivis de V-ing, ils renvoient à un SOUVENIR d'une action déjà passée ('I clearly remember visiting Gorée Island as a child' ; 'I will never forget meeting my first English teacher'). Suivis de 'to + BV', ils renvoient à un DEVOIR ou une tâche à ne pas omettre avant de la faire ('Remember to lock the classroom door' ; 'He forgot to sign his exam sheet').",
+        "3) TRY, REGRET et GO ON : 'try + to + BV' signifie faire un effort difficile pour atteindre un objectif ('She tried to solve the equation for an hour'), tandis que 'try + V-ing' signifie expérimenter une méthode ou une solution pour voir si elle fonctionne ('If your phone freezes, try restarting it'). De même, 'regret + V-ing' exprime le remords d'un acte passé ('He regrets leaving school early'), alors que 'regret + to + BV' sert à annoncer poliment une mauvaise nouvelle formelle ('We regret to inform you that your application was unsuccessful'). Enfin, 'go on + V-ing' signifie continuer la même action ('She went on speaking despite the noise'), tandis que 'go on + to + BV' signifie passer à une étape nouvelle ('After his bachelor's degree, he went on to study law')."
+      ],
+      "encadres": [
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Synthèse des 5 verbes à changement de sens",
+          "contenu": "- STOP + V-ing (arrêter l'activité) vs STOP + to BV (s'arrêter POUR faire).\n- REMEMBER / FORGET + V-ing (souvenir du passé) vs + to BV (penser à faire un devoir).\n- TRY + to BV (faire un effort) vs TRY + V-ing (tester une solution).\n- REGRET + V-ing (regretter un acte passé) vs REGRET + to say/inform (être désolé d'annoncer).\n- GO ON + V-ing (continuer la même chose) vs GO ON + to BV (passer à l'étape suivante).",
+          "conclusion": "Retenez le repère chronologique pour remember/forget/regret : V-ing regarde vers le PASSÉ (déjà fait), tandis que 'to + BV' regarde vers l'AVENIR (à faire)."
+        },
+        {
+          "type": "METHODE",
+          "titre": "Comment trancher en 5 secondes dans un QCM du BAC ?",
+          "contenu": "Posez-vous deux questions simples sur le contexte :\n1. Pour 'stop' : peut-on remplacer par 'in order to' (afin de) ? Si oui -> 'to + BV' ; sinon -> 'V-ing'.\n2. Pour 'remember / forget / regret' : l'action du second verbe a-t-elle DÉJÀ eu lieu avant le souvenir/regret ? Si oui -> 'V-ing' ; si c'est une consigne ou une annonce -> 'to + BV'.",
+          "conclusion": "Lisez toujours la phrase entière jusqu'au point final : l'indice décisif se trouve souvent dans la seconde moitié de la phrase."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "4. Had Better, Would Rather, Prefer et It is (High) Time",
+      "explication_complete": [
+        "Quatre structures de conseil urgent et de préférence reviennent presque systématiquement dans les épreuves de Rephrasing et de Gap-Filling du Baccalauréat sénégalais : HAD BETTER, WOULD RATHER, PREFER et IT IS (HIGH) TIME. Leur difficulté tient au fait que leurs formes verbales ne correspondent pas à une traduction littérale du français.",
+        "1) HAD BETTER ('ferait mieux de') exprime un conseil fort, urgent ou une mise en garde impliquant une conséquence négative si on ne le suit pas. Bien qu'il contienne 'had', il renvoie au PRÉSENT ou au FUTUR (jamais au passé !). Sa syntaxe est invariable : Subject + had better ('d better) + Base Verb sans 'to' ('You'd better take an umbrella; it looks like rain'). À la forme négative, 'not' se place juste après 'better' : 'Candidates had better not leave their answers blank.' (jamais 'hadn't better' ni 'had better to').",
+        "2) WOULD RATHER ('préférerait') suit deux règles totalement distinctes selon le nombre de sujets. Avec UN SEUL sujet (la personne exprime sa propre préférence), on emploie WOULD RATHER + Base Verb sans 'to' (et 'than + BV' pour la comparaison) : 'I would rather revise in the morning than study late at night' ; forme négative : 'I would rather not discuss this in public.' Pour un regret personnel sur le passé, on emploie 'would rather have + PP' ('I'd rather have taken the train'). En revanche, avec DEUX SUJETS DIFFÉRENTS (S1 veut que S2 fasse quelque chose), on emploie un PRÉTÉRIT MODAL : S1 + would rather + S2 + Past Simple (pour le présent/futur) ou Past Perfect (pour le passé) ! Exemples : 'My father would rather I studied medicine' (= préférerait que j'étudie) ; 'I'd rather you didn't make noise' ; 'I'd rather he had told me the truth yesterday.'",
+        "3) PREFER obéit à des corrélations strictes : 'prefer + V-ing + TO + V-ing' pour une préférence générale ('Awa prefers reading novels to watching television' — attention : TO, jamais THAN avec V-ing !) ; 'would prefer + to + BV + RATHER THAN + BV' pour une préférence ponctuelle ('I would prefer to walk rather than wait for a crowded bus'). 4) IT IS TIME / IT IS HIGH TIME / IT IS ABOUT TIME ('Il est grand temps que...') suivi d'un sujet exige impérativement le PAST SIMPLE (prétérit modal marquant l'urgence face à un retard) : 'It is high time the municipality repaired this bridge' (et non 'repairs' ni 'should repair' en grammaire standard de Rephrasing). Sans sujet nommé, on utilise simplement 'It is time to + BV' ('It is time to act')."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Tableau de synthèse : Had Better, Would Rather, Prefer & It is High Time",
+          "contenu": "- HAD BETTER (conseil urgent) : S + 'd better (not) + Base Verb (jamais 'to' !).\n- WOULD RATHER (1 sujet) : S + 'd rather (not) + BV (+ than + BV).\n- WOULD RATHER (2 sujets) : S1 + 'd rather + S2 + Past Simple (présent/futur) / Past Perfect (passé).\n- PREFER (général) : prefer + V-ing + TO + V-ing | WOULD PREFER : would prefer + to BV + rather than + BV.\n- IT IS (HIGH) TIME + Sujet + Past Simple : 'It is high time we took action.'",
+          "conclusion": "Ces cinq formules représentent à elles seules un gisement de points assurés en Linguistic Competence si vous les mémorisez mot pour mot."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Rephrasing classique du BAC Sénégal",
+          "contenu": "1. 'You should leave immediately or you will miss the ferry.'\n-> You had better leave immediately or you will miss the ferry.\n2. 'I don't want you to borrow my laptop without asking.'\n-> I would rather you didn't borrow my laptop without asking.\n3. 'Authorities really ought to ban single-use plastic bags now.'\n-> It is high time authorities banned single-use plastic bags.\n4. 'Modou likes cycling more than driving in Dakar.'\n-> Modou prefers cycling to driving in Dakar.",
+          "conclusion": "Vérifiez toujours : après 'would rather + S2' et 'It is high time + S', le verbe passe au Past Simple même si le sens est présent ou futur !"
+        }
+      ],
+      "formules": []
     }
   ],
   "exercices": [
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Choix du complément verbal",
-      "enonce": "Complete the sentences with the correct form of the verb in brackets (to-infinitive or -ing). 1. Modou remembers (visit) Gorée Island when he was a child. 2. Aminata stopped (drink) tea to sleep better.",
+      "titre": "Infinitive (to + BV), Bare Infinitive (BV) or Gerund (-ing)",
+      "enonce": "Put the verbs in brackets into the correct form (to + BV, Bare Infinitive, or V-ing).\n1. The scholarship board agreed (fund) ________ three students from Ziguinchor.\n2. You must avoid (make) ________ careless spelling mistakes in your essay.\n3. The teacher made every candidate (check) ________ their index number twice.\n4. We are all looking forward to (welcome) ________ the guest lecturer from Dakar.\n5. Instead of (waste) ________ hours on social media, let us (revise) ________ together.\n6. Fatou went to the library early in order (borrow) ________ the English anthology.",
       "corrige_etapes": [
-        "Étape 1 : Analyser le verbe introducteur (remember ou stop) et le contexte temporel.",
-        "Étape 2 : Pour la phrase 1, l'action est un souvenir d'enfance (passé), donc 'visiting'.",
-        "Étape 3 : Pour la phrase 2, l'action a été interrompue définitivement, donc 'drinking'."
+        "1. 'to fund' : le verbe 'agree' est suivi de l'infinitif complet (to + BV).",
+        "2. 'making' : le verbe 'avoid' exige le gérondif (V-ing).",
+        "3. 'check' : 'make + objet' à la voix active est suivi de la base verbale sans 'to' (bare infinitive).",
+        "4. 'welcoming' : 'to' dans 'look forward to' est une préposition -> gérondif obligatoire.",
+        "5. 'wasting' / 'revise' : 'instead of' est une préposition (-> V-ing) ; 'let us' est un impératif inclusif (-> Base Verb sans 'to').",
+        "6. 'to borrow' : expression du but 'in order to + BV'."
       ],
       "necessite_schema": false
     },
     {
       "numero": 2,
-      "type": "Approfondissement",
-      "titre": "Conseils et préférences à Thiès",
-      "enonce": "Rewrite the following sentences using 'had better' or 'would rather'. 1. It is starting to rain; you should take an umbrella. 2. I prefer you not to park your car in front of the shop in downtown Thiès.",
+      "type": "Application",
+      "titre": "Verbs with Meaning Change (Stop, Remember, Forget, Try, Regret)",
+      "enonce": "Choose the correct form (to + BV or V-ing) according to the meaning of each sentence.\n1. Please remember (bring) ________ your national ID card to the exam centre tomorrow.\n2. I will never forget (visit) ________ the Djoudj Bird Sanctuary with my class last year.\n3. On our way to Saint-Louis, we stopped (buy) ________ fresh fruit at a roadside stall.\n4. The doctor advised my uncle to stop (eat) ________ overly salty food.\n5. If you cannot concentrate at home, try (study) ________ in the municipal library.\n6. We regret (inform) ________ applicants that the deadline has already passed.",
       "corrige_etapes": [
-        "Étape 1 : Identifier la valeur de la phrase initiale (conseil ou préférence).",
-        "Étape 2 : Transformer la première phrase : 'You had better take an umbrella.'",
-        "Étape 3 : Transformer la seconde phrase avec des sujets différents : 'I would rather you didn't park your car in front of the shop in downtown Thiès.'"
+        "1. 'to bring' : consigne / devoir à accomplir demain -> remember + to + BV.",
+        "2. 'visiting' : souvenir d'une expérience passée ('last year') -> forget + V-ing.",
+        "3. 'to buy' : s'arrêter en chemin AFIN D'acheter des fruits -> stop + to + BV.",
+        "4. 'eating' : cesser l'habitude alimentaire elle-même -> stop + V-ing.",
+        "5. 'studying' : tester une méthode / suggestion pour voir si elle fonctionne -> try + V-ing.",
+        "6. 'to inform' : annonce formelle d'une mauvaise nouvelle -> regret + to + BV."
       ],
       "necessite_schema": false
     },
     {
       "numero": 3,
-      "type": "Sujet_Examen",
-      "titre": "Synthèse grammaticale Baccalauréat",
-      "enonce": "Fill in the blanks with the appropriate grammatical form. Aissatou forgot (bring) her calculator to the mathematics examination in Saint-Louis, so she had to borrow one. She wishes she (stay) at home instead.",
+      "type": "Approfondissement",
+      "titre": "Had Better, Would Rather, Prefer and It is High Time",
+      "enonce": "Complete each sentence with the exact grammatical form of the verb in brackets.\n1. It is getting dark; we had better (head) ________ back to the campus before the buses stop running.\n2. I would rather (read) ________ a printed textbook than (stare) ________ at a small screen all night.\n3. My parents would rather I (choose) ________ engineering, although I love literature.\n4. It is high time local councils (invest) ________ in modern recycling centres.\n5. Aminata prefers (speak) ________ English in class to (translate) ________ every word into French.\n6. You had better (not / ignore) ________ the examiner's instructions if you want a high score.",
       "corrige_etapes": [
-        "Étape 1 : Analyser 'forgot'. S'agit-il d'un oubli d'action future ou passée ? C'est un oubli dans le passé, donc 'to bring'.",
-        "Étape 2 : Analyser la structure de souhait avec 'wishes' (exprimant un regret dans le passé), nécessitant le past perfect 'had stayed'."
+        "1. 'head' : 'had better' + Base Verb sans 'to'.",
+        "2. 'read' / 'stare' : 'would rather' (même sujet) + Base Verb + than + Base Verb.",
+        "3. 'chose' : 'would rather' avec deux sujets différents ('My parents' vs 'I') -> Past Simple modal.",
+        "4. 'invested' : 'It is high time' + sujet -> Past Simple obligatoire.",
+        "5. 'speaking' / 'translating' : 'prefer + V-ing + to + V-ing' pour une préférence générale.",
+        "6. 'not ignore' : forme négative de 'had better' -> 'had better not + Base Verb'."
       ],
       "necessite_schema": false
     },
     {
       "numero": 4,
-      "type": "Application",
-      "titre": "Utilisation de l'impératif",
-      "enonce": "Translate the following instructions into English using the imperative form: 1. Ne traversez pas la rue sans regarder. 2. Soyez ponctuels pour le cours d'anglais.",
+      "type": "Approfondissement",
+      "titre": "Targeted Rephrasing (Used to, Would Rather, Had Better, High Time)",
+      "enonce": "Rewrite each sentence starting as indicated without changing its meaning.\n1. It was a mistake for you not to save your work; you should back it up right now.\n-> You had better __________________________________________.\n2. Please don't use your mobile phone during our study group.\n-> I would rather you ______________________________________.\n3. Moussa finds it completely normal now to wake up at 5:30 a.m. for school.\n-> Moussa is used _________________________________________.\n4. The authorities should modernize rural roads without further delay.\n-> It is high time __________________________________________.\n5. She prefers attending live workshops rather than watching recorded videos.\n-> She prefers attending live workshops ______________________.\n6. We were really excited about meeting the author of the novel.\n-> We were looking forward _________________________________.",
       "corrige_etapes": [
-        "Étape 1 : Traduire 'Ne traversez pas' par la forme négative de l'impératif : 'Don't cross the street without looking.'",
-        "Étape 2 : Traduire 'Soyez ponctuels' avec l'auxiliaire be : 'Be punctual for the English class.'"
+        "1. 'You had better back up your work right now.' (had better + BV).",
+        "2. 'I would rather you did not use (ou: didn't use) your mobile phone during our study group.' (would rather + S2 + Past Simple négatif).",
+        "3. 'Moussa is used to waking up at 5:30 a.m. for school.' ('be used to' + V-ing).",
+        "4. 'It is high time the authorities modernized rural roads.' ('It is high time' + sujet + Past Simple).",
+        "5. 'She prefers attending live workshops to watching recorded videos.' (avec 'prefer + V-ing', on utilise 'to', jamais 'rather than').",
+        "6. 'We were looking forward to meeting the author of the novel.' ('look forward to' + V-ing)."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "BAC Sénégal — Linguistic Competence Complete Task (Non-Finite Forms & Preference)",
+      "enonce": "PART A — Contextual Gap-Filling (6 pts)\nPut the verbs in brackets into the correct form.\nPreparing for the Baccalauréat requires discipline and smart habits. First, students should avoid (1. cram) ________ the night before an exam. Instead of (2. memorize) ________ paragraphs blindly, it is far more effective (3. understand) ________ the underlying grammar rules. Many Terminale teachers say they would rather their pupils (4. write) ________ clear, accurate sentences than complicated ones full of errors. If you struggle with vocabulary, try (5. keep) ________ a personal notebook of useful expressions. Finally, it is high time every candidate (6. adopt) ________ a steady weekly revision schedule.\n\nPART B — Rephrasing (4 pts)\n7. The director didn't allow the students to leave the auditorium early.\n-> The director didn't let ___________________________________.\n8. You shouldn't wait until May to start practising past exam papers.\n-> You had better __________________________________________.\n\nPART C — Error Correction (2 pts)\nCorrect the grammatical error in each sentence.\n9. I am not used to study in a noisy room.\n10. She would prefer staying at home than go to the concert.",
+      "corrige_etapes": [
+        "PART A — 1. 'cramming' : 'avoid' + V-ing.",
+        "2. 'memorizing' : préposition 'Instead of' + V-ing.",
+        "3. 'to understand' : adjectif ('more effective') + infinitif complet (to + BV).",
+        "4. 'wrote' : 'would rather' avec deux sujets différents ('they' vs 'their pupils') -> Past Simple modal.",
+        "5. 'keeping' : 'try + V-ing' (tester une méthode pratique).",
+        "6. 'adopted' : 'it is high time' + sujet ('every candidate') -> Past Simple.",
+        "PART B — 7. 'The director didn't let the students leave the auditorium early.' ('let + objet + BV sans to').",
+        "8. 'You had better not wait until May to start practising past exam papers.' ('had better not + BV').",
+        "PART C — 9. 'I am not used to studying in a noisy room.' ('be used to' exige V-ing).",
+        "10. 'She would prefer to stay at home rather than go to the concert.' (ou 'She prefers staying at home to going to the concert.')."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "BAC Sénégal — Mini Reading Comprehension & Guided Essay Writing",
+      "enonce": "TEXT:\nAcross Senegal, many parents and educators are debating how young people use smartphones. While digital devices help students access online courses and practise English, excessive scrolling can prevent teenagers from concentrating deeply. 'I am used to seeing pupils check their notifications every five minutes,' says Mr. Diop, a secondary school teacher in Thiès. 'It is high time families set clear boundaries around screen time.' However, banning phones completely may not be the best answer. Most students say they would rather teachers showed them how to use technology responsibly than simply confiscate their devices. Meanwhile, youth mentors advise candidates preparing for national exams to stop checking social media after 9 p.m. and remind them to prioritize reading and sleep. In short, teenagers had better learn to control their screens before their screens control them.\n\nI. READING COMPREHENSION (4 pts)\n1. What solution do most students prefer regarding smartphone use at school, according to the text?\n2. Explain the grammatical form of the underlined/key structures in the text: (a) 'am used to seeing', (b) 'would rather teachers showed', (c) 'had better learn'.\n\nII. GUIDED ESSAY WRITING (150–180 words)\nTopic: Should smartphones be banned in Senegalese secondary schools, or should students be taught to use them responsibly? Give practical advice to fellow candidates.\nUse accurately at least: one Gerund as subject, one 'had better (not)', one 'would rather + S2 + Past Simple', one 'It is high time + S + Past Simple', and one 'stop + V-ing' or 'remember + to BV'.",
+      "corrige_etapes": [
+        "I.1. Most students prefer being taught by teachers how to use technology responsibly rather than simply having their devices confiscated.",
+        "I.2. (a) 'am used to seeing': 'be used to' is followed by V-ing because 'to' is a preposition (means 'being accustomed to'). (b) 'would rather teachers showed': two different subjects ('they' vs 'teachers') require the modal Past Simple ('showed'). (c) 'had better learn': 'had better' gives urgent advice and is always followed by the bare infinitive ('learn') without 'to'.",
+        "II. MODEL ESSAY (167 words):\nUsing smartphones wisely has become one of the defining challenges for Senegalese secondary school students today. While banning phones outright may seem tempting, educating learners to manage digital distractions is far more effective in the long run.\nFirst, smartphones allow pupils to download revision sheets, listen to English podcasts, and collaborate on group projects. However, many teenagers struggle to stop scrolling through entertainment videos late at night. It is high time school authorities and parents worked together to establish clear digital rules rather than relying solely on punishment.\nPersonally, I would rather schools integrated supervised digital workshops than prohibited educational apps entirely. At the same time, exam candidates had better not deceive themselves: studying with constant notifications ruins memory and focus. Before opening a revision app, students should remember to switch their phones to silent mode.\nUltimately, mastering self-discipline online will help young Senegalese learners turn smartphones from a distraction into a powerful tool for academic excellence."
       ],
       "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "Which sentence is correct when expressing a discontinued action?",
+      "question": "Choose the correct form: 'Let's ________ any time before the oral examination.'",
       "options": [
-        "He stopped to smoke.",
-        "He stopped smoking.",
-        "He stop smoking.",
-        "He stopping smoking."
+        "not to waste",
+        "not waste",
+        "don't waste",
+        "no wasting"
       ],
       "correctIndex": 1,
-      "explanation": "Stop + -ing means to cease an ongoing action, whereas stop + to-infinitive means to interrupt an activity in order to smoke."
+      "explanation": "La forme négative de l'impératif inclusif 'Let's' est toujours 'Let's not + Base Verb'."
     },
     {
-      "question": "Choose the correct form: 'You _____ study hard if you want to pass the BAC.'",
+      "question": "Complete accurately: 'She avoided ________ directly at the panel during the interview.'",
       "options": [
-        "had better to",
-        "would rather",
-        "had better",
-        "should to"
+        "to look",
+        "look",
+        "looking",
+        "looked"
       ],
       "correctIndex": 2,
-      "explanation": "'Had better' is followed directly by the base verb without 'to'."
+      "explanation": "Le verbe 'avoid' est obligatoirement suivi du gérondif (V-ing)."
     },
     {
-      "question": "What does 'I remember locking the door' mean?",
+      "question": "Identify the correct sentence expressing purpose:",
       "options": [
-        "I must lock the door in the future.",
-        "I have a memory of the action of locking the door in the past.",
-        "I forgot to lock the door.",
-        "I want to lock the door now."
+        "He moved to Dakar for finding a job.",
+        "He moved to Dakar for to find a job.",
+        "He moved to Dakar to find a job.",
+        "He moved to Dakar finding a job."
       ],
-      "correctIndex": 1,
-      "explanation": "Remember + -ing refers to a past action retained in memory."
+      "correctIndex": 2,
+      "explanation": "Pour exprimer le but d'une action, on utilise l'infinitif complet ('to / in order to + Base Verb'), jamais 'for + V-ing'."
     },
     {
-      "question": "Identify the correct structure for different subjects with would rather:",
+      "question": "Choose the right verb form: 'The principal let the students ________ the cultural festival.'",
       "options": [
-        "I would rather you come tomorrow.",
-        "I would rather you came tomorrow.",
-        "I would rather you to come tomorrow.",
-        "I would rather you coming tomorrow."
+        "to organize",
+        "organizing",
+        "organize",
+        "organized"
       ],
-      "correctIndex": 1,
-      "explanation": "When the subject changes after would rather, the verb in the sub-clause must be in the Past Simple."
+      "correctIndex": 2,
+      "explanation": "'let + objet' est toujours suivi de la Base Verbale sans 'to' (bare infinitive)."
     },
     {
-      "question": "Which form is the negative imperative?",
+      "question": "Complete the sentence with a prepositional 'to': 'Are you used to ________ in the heat of Kaolack?'",
       "options": [
-        "Not speak!",
-        "Don't speak!",
-        "You don't speak!",
-        "No speaking!"
+        "live",
+        "living",
+        "lived",
+        "be live"
       ],
       "correctIndex": 1,
-      "explanation": "The standard negative imperative in English is formed with 'Don't' followed by the base verb."
+      "explanation": "'be used to' signifie 'être habitué à' et est suivi d'un nom ou de V-ing ('living')."
     },
     {
-      "question": "Choose the correct option: 'Don't forget _____ your homework before Monday.'",
+      "question": "Choose the sentence meaning 'He halted his walk in order to greet his neighbour':",
       "options": [
-        "handing in",
-        "to hand in",
-        "handed in",
-        "hand"
+        "He stopped greeting his neighbour.",
+        "He stopped to greet his neighbour.",
+        "He stopped greet his neighbour.",
+        "He stopped for greeting his neighbour."
       ],
       "correctIndex": 1,
-      "explanation": "Forget + to-infinitive refers to a future obligation or task that must not be omitted."
+      "explanation": "'stop + to + BV' exprime l'arrêt pour accomplir une autre action ; 'stop + V-ing' signifierait qu'il ne le salue plus."
+    },
+    {
+      "question": "Complete the memory of a past event: 'I still remember ________ the ferry to Gorée when I was eight.'",
+      "options": [
+        "to take",
+        "taking",
+        "take",
+        "took"
+      ],
+      "correctIndex": 1,
+      "explanation": "'remember + V-ing' renvoie au souvenir d'une expérience déjà vécue dans le passé."
+    },
+    {
+      "question": "Choose the correct negative form of 'had better':",
+      "options": [
+        "You had not better forget your calculator.",
+        "You had better not to forget your calculator.",
+        "You had better not forget your calculator.",
+        "You hadn't better forget your calculator."
+      ],
+      "correctIndex": 2,
+      "explanation": "La négation standard est toujours 'had better not + Base Verb' (sans 'to')."
+    },
+    {
+      "question": "Complete the same-subject preference: 'I would rather ________ by train than ________ stuck in traffic.'",
+      "options": [
+        "travel / be",
+        "to travel / to be",
+        "travelling / being",
+        "travelled / was"
+      ],
+      "correctIndex": 0,
+      "explanation": "Avec un seul sujet, 'would rather' est suivi de la Base Verbale sans 'to' ('travel ... than be')."
+    },
+    {
+      "question": "Complete the two-subject preference: 'My mother would rather I ________ home before nightfall.'",
+      "options": [
+        "come",
+        "came",
+        "will come",
+        "coming"
+      ],
+      "correctIndex": 1,
+      "explanation": "Avec deux sujets distincts ('My mother' vs 'I'), 'would rather' exige le Past Simple modal ('came')."
+    },
+    {
+      "question": "Choose the right completion: 'It is high time we ________ action against plastic pollution.'",
+      "options": [
+        "take",
+        "will take",
+        "took",
+        "have taken"
+      ],
+      "correctIndex": 2,
+      "explanation": "'It is high time + Sujet' est toujours suivi du Past Simple ('took') pour marquer l'urgence."
+    },
+    {
+      "question": "Select the grammatically accurate sentence with 'prefer':",
+      "options": [
+        "Fatou prefers reading books than watching TV.",
+        "Fatou prefers reading books to watching TV.",
+        "Fatou prefers to reading books to watching TV.",
+        "Fatou would prefer reading books than watch TV."
+      ],
+      "correctIndex": 1,
+      "explanation": "La structure générale de 'prefer' avec le gérondif utilise toujours 'to' : 'prefer + V-ing + TO + V-ing'."
     }
   ],
   "fiche_memo": [
-    "Stop + to-infinitive : s'arrêter dans le but de faire autre chose.",
-    "Stop + -ing : cesser définitivement une activité.",
-    "Remember/Forget + to-infinitive : action future ou obligation.",
-    "Remember/Forget + -ing : souvenir ou oubli d'un événement passé.",
-    "Had better + Base Verbale : conseil pressant (équivalent de should en plus fort).",
-    "Would rather + Prétérit : préférence avec un sujet différent.",
-    "Impératif : Base verbale à l'affirmatif, Don't + BV au négatif."
+    "Impératif : Base Verb (affirmatif) | Don't + BV (négatif) | Do + BV (emphase) | Let's (not) + BV (inclusif).",
+    "Bare Infinitive (sans 'to') : après modaux purs, MAKE / LET + objet (actif), HAD BETTER et WOULD RATHER (1 sujet).",
+    "Full Infinitive (to + BV) : but (in order to), après adjectifs (too/enough), après decide/hope/manage/refuse/afford/allow + objet.",
+    "Gerund (V-ing) : sujet de phrase, après TOUTE préposition, après avoid/enjoy/mind/suggest/deny/finish/can't help/be worth.",
+    "Piège du 'TO' prépositionnel (+ V-ing) : look forward to, be/get used to, object to, be committed to, contribute to, in addition to.",
+    "Double sens : STOP/REMEMBER/FORGET/REGRET + V-ing (activité ou passé) vs + to BV (but, devoir ou annonce formelle).",
+    "HAD BETTER (conseil urgent présent/futur) : S + 'd better (not) + Base Verb (jamais de 'to' !).",
+    "Prétérit modal obligatoire : WOULD RATHER + S2 + Past Simple (présent/futur) | IT IS (HIGH) TIME + Sujet + Past Simple."
   ],
   "lexique": [
     {
-      "terme": "Gerund",
-      "definition": "Forme verbale en -ing fonctionnant comme un nom dans la phrase."
+      "terme": "Full Infinitive (to-infinitive)",
+      "definition": "Forme 'to + Base Verb' utilisée pour exprimer le but, après les adjectifs et après des verbes comme decide, hope, manage, allow."
     },
     {
-      "terme": "Infinitive",
-      "definition": "Forme de base du verbe précédée ou non de la particule 'to'."
+      "terme": "Bare Infinitive",
+      "definition": "Base verbale sans 'to' obligatoire après les auxiliaires modaux, make/let (à l'actif), had better et would rather (même sujet)."
     },
     {
-      "terme": "Modal auxiliary",
-      "definition": "Verbe auxiliaire exprimant la modalité, tel que la nécessité, le conseil ou la préférence."
+      "terme": "Gerund (-ing Form)",
+      "definition": "Forme verbale en '-ing' jouant le rôle d'un nom (sujet de phrase, complément après préposition ou après des verbes comme avoid, enjoy, suggest)."
     },
     {
-      "terme": "Imperative",
-      "definition": "Mode grammatical utilisé pour exprimer des ordres, des instructions ou des interdictions."
+      "terme": "Prepositional \"to\"",
+      "definition": "Préposition 'to' présente dans des expressions figées (look forward to, be used to, object to) qui exige un nom ou un gérondif (-ing) et non l'infinitif."
     },
     {
-      "terme": "Semantic shift",
-      "definition": "Modification du sens d'un verbe selon la structure grammaticale qui le suit."
+      "terme": "Had Better",
+      "definition": "Expression semi-modale suivie de la Base Verbale (négatif : had better not + BV) exprimant un conseil urgent assorti d'un risque si on ne le suit pas."
     },
     {
-      "terme": "Past modal",
-      "definition": "Utilisation d'un temps du passé (prétérit) après une expression de souhait ou de préférence."
+      "terme": "Would Rather",
+      "definition": "Expression de préférence suivie de la Base Verbale si le sujet est unique, mais du Past Simple (ou Past Perfect) dès qu'un second sujet est introduit."
+    },
+    {
+      "terme": "It is (High) Time",
+      "definition": "Locution d'urgence suivie de 'Sujet + Past Simple' pour souligner qu'une action aurait déjà dû être entreprise."
+    },
+    {
+      "terme": "Be Used To vs Used To",
+      "definition": "'Used to + BV' décrit une habitude passée révolue ; 'be/get used to + V-ing/nom' signifie être habitué ou s'habituer à quelque chose."
+    },
+    {
+      "terme": "Emphatic Imperative",
+      "definition": "Impératif renforcé par 'Do + Base Verb' ('Do come in!', 'Do check your answers!') pour marquer la politesse chaleureuse ou l'insistance."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Piège BAC",
+      "front": "Corrige l'erreur dans : 'I look forward to hear from you soon.'",
+      "back": "'I look forward to hearing from you soon.' (Dans 'look forward to', 'to' est une préposition toujours suivie de V-ing ou d'un nom)."
+    },
+    {
+      "tag": "Had Better",
+      "front": "Comment former l'affirmatif et le négatif de 'had better' avec le verbe 'leave' ?",
+      "back": "Affirmatif : 'You had better leave now.' (jamais 'to leave').\nNégatif : 'You had better not leave now.' (jamais 'hadn't better')."
+    },
+    {
+      "tag": "Would Rather",
+      "front": "Complète : 1) 'I would rather ___ (stay) at home.' 2) 'I would rather you ___ (stay) at home.'",
+      "back": "1) 'stay' (même sujet -> Base Verb).\n2) 'stayed' (deux sujets différents -> Past Simple modal)."
+    },
+    {
+      "tag": "It is High Time",
+      "front": "Transforme avec 'It is high time' : 'We really need to protect our forests now.'",
+      "back": "'It is high time we protected our forests.' ('It is high time' + sujet exige toujours le Past Simple)."
+    },
+    {
+      "tag": "Stop + V-ing / to BV",
+      "front": "Quelle différence entre 'He stopped smoking' et 'He stopped to smoke' ?",
+      "back": "'He stopped smoking' = Il a arrêté de fumer.\n'He stopped to smoke' = Il s'est arrêté (dans son trajet/activité) afin de fumer."
+    },
+    {
+      "tag": "Used To",
+      "front": "Complète : 1) 'She used to ___ (walk) to school.' 2) 'She is used to ___ (walk) to school.'",
+      "back": "1) 'walk' (habitude passée révolue -> used to + BV).\n2) 'walking' (être habitué à -> be used to + V-ing)."
     }
   ],
   "metadata_future": {
     "wolof_pret": false
-  },
-  "partie": "Programme officiel",
-  "resume_court": "Etude approfondie des structures verbales avancées en anglais : distinction sémantique entre to-infinitive et -ing après des verbes clés, maîtrise de had better et would rather, et utilisation rigoureuse de l'impératif."
+  }
 }
