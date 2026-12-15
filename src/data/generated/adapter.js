@@ -104,9 +104,26 @@ function mapRichSubsection(sub, secIdx, subIdx) {
     }));
   }
 
-  const remarque = String(sub.attention || sub.remarque || '').trim();
-  if (remarque) {
-    out.remarque = remarque;
+  const rawAtt = sub.attention ?? sub.remarque;
+  if (rawAtt) {
+    if (typeof rawAtt === 'object') {
+      const t = String(rawAtt.titre || rawAtt.title || '').trim();
+      const c = String(rawAtt.contenu || rawAtt.content || '').trim();
+      if (t || c) out.remarque = t ? `${t} : ${c}` : c;
+    } else {
+      const remarque = String(rawAtt).trim();
+      if (remarque) out.remarque = remarque;
+    }
+  }
+
+  if (Array.isArray(sub.encadres_svt) && sub.encadres_svt.length) {
+    out.svtBoxes = sub.encadres_svt;
+  }
+  if (Array.isArray(sub.schemas) && sub.schemas.length) {
+    out.schemas = sub.schemas;
+  }
+  if (Array.isArray(sub.schema_ids) && sub.schema_ids.length) {
+    out.schemaIds = sub.schema_ids;
   }
 
   return out;
@@ -124,11 +141,14 @@ function mapSection(sec, idx) {
           : [];
     return {
       id: `sec-${idx + 1}`,
-      title: /^\d+\./.test(String(sec.titre || '').trim())
+      title: /^(?:\d+|[IVX]+)\./.test(String(sec.titre || '').trim())
         ? String(sec.titre).trim()
         : `${idx + 1}. ${sec.titre || `Section ${idx + 1}`}`,
       paragraphs: introParas,
-      subsections: sec.sous_sections.map((sub, subIdx) => mapRichSubsection(sub, idx, subIdx))
+      subsections: sec.sous_sections.map((sub, subIdx) => mapRichSubsection(sub, idx, subIdx)),
+      ...(Array.isArray(sec.encadres_svt) && sec.encadres_svt.length ? { svtBoxes: sec.encadres_svt } : {}),
+      ...(Array.isArray(sec.schemas) && sec.schemas.length ? { schemas: sec.schemas } : {}),
+      ...(Array.isArray(sec.schema_ids) && sec.schema_ids.length ? { schemaIds: sec.schema_ids } : {})
     };
   }
 
@@ -223,7 +243,15 @@ export function adaptGeneratedChapterToLesson(raw) {
     categoryId: 'cours',
     part: raw.partie || 'Programme officiel du Sénégal',
     chapter: `Chapitre ${num} : ${title}`,
+    chapterNumber: num,
     title,
+    ...(raw.template ? { template: String(raw.template) } : {}),
+    ...(raw.accroche ? { accroche: String(raw.accroche) } : {}),
+    ...(raw.introduction ? { introduction: raw.introduction } : {}),
+    ...(raw.problematique ? { problematique: String(raw.problematique) } : {}),
+    ...(raw.conclusion ? { conclusion: raw.conclusion } : {}),
+    ...(Array.isArray(raw.vocabulaire) && raw.vocabulaire.length ? { vocabulaire: raw.vocabulaire } : {}),
+    ...(Array.isArray(raw.schemas) && raw.schemas.length ? { schemas: raw.schemas } : {}),
     description:
       raw.resume_court ||
       (Array.isArray(raw.objectifs_pedagogiques) ? raw.objectifs_pedagogiques.slice(0, 2).join(' · ') : title),

@@ -4,6 +4,8 @@ import { renderPedagogicalBox } from '../components/pedagogicalBox.js';
 import { renderQuizWidget, bindQuizWidget } from '../components/quizWidget.js';
 import { renderFlashcardsSection, bindFlashcardsWidget } from '../components/flashcardsWidget.js';
 import { renderDiagram } from '../components/diagrams.js';
+import { isSvtManualLesson, renderSvtManualBody } from '../components/svtLessonTemplate.js';
+import { bindSvtDiagrams } from '../components/svtDiagram.js';
 import { renderIcon } from '../components/icons.js';
 import { showToast } from '../components/toast.js';
 import { escapeHtml, nl2br, shareCurrentPage } from '../utils/dom.js';
@@ -541,7 +543,8 @@ export function renderLessonView(store, lessonId) {
   const totalSubjectChapters = subjectLessons.length || 1;
   const nextLesson = chapterPos >= 0 && chapterPos + 1 < subjectLessons.length ? subjectLessons[chapterPos + 1] : null;
 
-  const isHumanitiesTemplate = Boolean(
+  const isSvtManual = isSvtManualLesson(lesson);
+  const isHumanitiesTemplate = !isSvtManual && Boolean(
     lesson.template === 'humanities' || lesson.introduction || lesson.problematique || lesson.conclusion || lesson.vocabulaire?.length
   );
   const hasDiagnostic = Array.isArray(lesson.diagnosticQuiz) && lesson.diagnosticQuiz.length > 0;
@@ -645,8 +648,11 @@ export function renderLessonView(store, lessonId) {
             </div>
           </div>
 
-          <article class="lesson-paper is-paper-mode" id="lesson-paper">
-            <header class="stack-sm" id="lesson-paper-header">
+          <article class="lesson-paper is-paper-mode ${isSvtManual ? 'is-svt-manual' : ''}" id="lesson-paper">
+            ${
+              isSvtManual
+                ? renderSvtManualBody(lesson, { cls, chapterNum, nextLesson })
+                : `<header class="stack-sm" id="lesson-paper-header">
               <div class="cluster">
                 <span class="badge badge-violet">${escapeHtml(cls?.name || lesson.classId)}</span>
                 <span class="badge badge-indigo">${escapeHtml(subj?.name || lesson.subjectId)}</span>
@@ -776,7 +782,8 @@ export function renderLessonView(store, lessonId) {
 
             ${renderConclusionBlock(lesson)}
 
-            ${renderVocabulaireTableBlock(lesson)}
+            ${renderVocabulaireTableBlock(lesson)}`
+            }
 
             ${
               lesson.quiz?.length
@@ -886,6 +893,7 @@ export function bindLessonView(container, store, lessonId) {
 
   bindQuizWidget(container, lesson, store);
   bindFlashcardsWidget(container, lesson, store);
+  bindSvtDiagrams(container);
 
   container.querySelectorAll('[data-toc-target]').forEach((link) => {
     link.addEventListener('click', (e) => {

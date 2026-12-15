@@ -130,6 +130,15 @@ function mergeGeneratedLessons(baseLessons, generatedLessons) {
       const existing = result[matchIdx];
       result[matchIdx] = {
         ...existing,
+        ...(gen.template ? { template: gen.template } : {}),
+        ...(gen.part ? { part: gen.part } : {}),
+        ...(gen.chapterNumber ? { chapterNumber: gen.chapterNumber } : {}),
+        ...(gen.accroche ? { accroche: gen.accroche } : {}),
+        ...(gen.introduction ? { introduction: gen.introduction } : {}),
+        ...(gen.problematique ? { problematique: gen.problematique } : {}),
+        ...(gen.conclusion ? { conclusion: gen.conclusion } : {}),
+        ...(gen.vocabulaire?.length ? { vocabulaire: gen.vocabulaire } : {}),
+        ...(gen.schemas?.length ? { schemas: gen.schemas } : {}),
         description: gen.description || existing.description,
         objectives: gen.objectives?.length ? gen.objectives : existing.objectives,
         prerequisites: gen.prerequisites?.length ? gen.prerequisites : existing.prerequisites,

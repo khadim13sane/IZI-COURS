@@ -76333,1065 +76333,3825 @@ export const GENERATED_CHAPTERS_RAW = [
   },
   {
     "id": "tle-svt-01-encephale",
+    "template": "svt_manuel",
     "niveau": "terminale",
     "serie": "S1, S2",
     "matiere": "svt",
+    "partie": "Partie I — Relations de l’organisme avec le milieu extérieur",
     "numero_chapitre": 1,
     "titre_chapitre": "Organisation de l’encéphale",
+    "resume_court": "Localisation et triple protection de l'encéphale (boîte crânienne, méninges, liquide céphalo-rachidien), organisation externe (faces dorsale et ventrale), coupe sagittale interne, dualité structurale substance grise / substance blanche et aires corticales.",
+    "accroche": "Tout ce que nous percevons, décidons ou mémorisons passe par un organe fragile d'environ $1{,}35\\text{ kg}$, logé à l'abri dans la boîte crânienne : l'encéphale. Pour comprendre comment le système nerveux coordonne nos comportements et nos fonctions vitales, il faut d'abord connaître son architecture. En travaux pratiques, on l'étudie classiquement sur l'encéphale de mouton, dont le plan d'organisation est très proche de celui de l'Homme.",
     "duree_heures": 4.5,
     "objectifs_pedagogiques": [
-      "Identifier les trois grandes parties de l'encéphale à savoir le cerveau, le cervelet et le tronc cérébral.",
-      "Localiser la substance grise (cortex et noyaux gris) et la substance blanche au sein de l'encéphale.",
-      "Expliquer les moyens de protection de l'encéphale incluant la boîte crânienne, les méninges et le liquide céphalo-rachidien.",
-      "Caractériser les différentes aires corticales et leurs fonctions respectives."
+      "Localiser l'encéphale et décrire ses systèmes de protection (os du crâne, méninges, liquide céphalo-rachidien).",
+      "Décrire l'organisation externe de l'encéphale de mouton (faces dorsale et ventrale) et identifier cerveau, cervelet et tronc cérébral.",
+      "Décrire son organisation interne (coupe sagittale, cavités ventriculaires), la dualité structurale substance grise / substance blanche et les grandes aires corticales."
     ],
     "prerequis": [
-      "Notion de neurone et de synapse acquise en classe de première.",
-      "Structure générale du système nerveux central et périphérique.",
-      "Propriétés physiologiques de la fibre nerveuse (potentiel de repos et potentiel d'action)."
+      "Notion de système nerveux central (SNC) et de système nerveux périphérique (SNP).",
+      "Organisation générale d'un neurone (corps cellulaire, dendrites, axone, myéline).",
+      "Notion de message nerveux sensitif (afférent) et moteur (efférent)."
+    ],
+    "introduction": [
+      "Voir un paysage, entendre un appel, reconnaître une odeur, décider de marcher ou retenir une leçon : toutes ces activités dépendent du **système nerveux**. Chez les Mammifères, il comprend un **système nerveux central (SNC)**, formé de l'**encéphale** et de la **moelle épinière**, et un **système nerveux périphérique (SNP)**, constitué des nerfs qui relient ces centres nerveux à tous les organes du corps.",
+      "L'encéphale est la partie supérieure du système nerveux central logée dans la boîte crânienne. Son observation directe chez l'être humain étant difficile au lycée, on l'étudie expérimentalement à partir de l'**encéphale de mouton**, facilement accessible au laboratoire et dont l'organisation générale est homologue à celle de l'encéphale humain, même si le cerveau humain est proportionnellement beaucoup plus volumineux et plissé."
+    ],
+    "problematique": "Comment l'encéphale est-il protégé contre les agressions mécaniques et biologiques, et quelle est son organisation externe et interne ?",
+    "schemas": [
+      {
+        "id": "schema-enveloppes-encephale",
+        "titre": "Les enveloppes protectrices de l’encéphale",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 740 245\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma en coupe des enveloppes protectrices de l'encéphale\">\n  <defs>\n    <clipPath id=\"svt-dome-clip\"><rect x=\"20\" y=\"8\" width=\"530\" height=\"224\"/></clipPath>\n  </defs>\n  <rect x=\"0\" y=\"0\" width=\"740\" height=\"245\" fill=\"#ffffff\"/>\n  <g clip-path=\"url(#svt-dome-clip)\">\n    <!-- 1. Cuir chevelu -->\n    <path d=\"M 76 232 A 232 204 0 0 1 540 232\" fill=\"#9b6b3e\" stroke=\"#734c28\" stroke-width=\"2\"/>\n    <!-- Cheveux fins -->\n    <g stroke=\"#734c28\" stroke-width=\"1.1\" opacity=\"0.65\">\n      <line x1=\"96\" y1=\"162\" x2=\"86\" y2=\"155\"/><line x1=\"116\" y1=\"126\" x2=\"107\" y2=\"118\"/><line x1=\"144\" y1=\"92\" x2=\"136\" y2=\"83\"/>\n      <line x1=\"182\" y1=\"63\" x2=\"176\" y2=\"53\"/><line x1=\"226\" y1=\"43\" x2=\"222\" y2=\"32\"/><line x1=\"274\" y1=\"32\" x2=\"272\" y2=\"21\"/>\n      <line x1=\"322\" y1=\"29\" x2=\"322\" y2=\"18\"/><line x1=\"370\" y1=\"34\" x2=\"373\" y2=\"23\"/><line x1=\"416\" y1=\"47\" x2=\"421\" y2=\"37\"/>\n      <line x1=\"456\" y1=\"70\" x2=\"464\" y2=\"61\"/><line x1=\"490\" y1=\"101\" x2=\"499\" y2=\"93\"/><line x1=\"516\" y1=\"138\" x2=\"526\" y2=\"132\"/>\n    </g>\n    <!-- 2. Os du crâne -->\n    <path d=\"M 90 232 A 218 190 0 0 1 526 232\" fill=\"#efe0c4\" stroke=\"#c2aa82\" stroke-width=\"1.5\"/>\n    <!-- 3. Dure-mère -->\n    <path d=\"M 110 232 A 198 171 0 0 1 506 232\" fill=\"#d9c7b6\" stroke=\"#9c846f\" stroke-width=\"1.5\"/>\n    <!-- 4. Arachnoïde -->\n    <path d=\"M 118 232 A 190 163 0 0 1 498 232\" fill=\"#d7ecfa\" stroke=\"#7ba7c7\" stroke-width=\"1.4\"/>\n    <!-- 5. Espace sous-arachnoïdien + LCR + 6. Pie-mère + 7. Cerveau plissé -->\n    <path d=\"M 134 232 C 136 196 154 186 164 196 C 154 166 176 144 194 156 C 186 122 214 100 234 116 C 232 84 264 70 282 90 C 284 74 298 68 304 80 L 304 232 Z\" fill=\"#f6c9d2\" stroke=\"#c96c7e\" stroke-width=\"2.2\"/>\n    <path d=\"M 482 232 C 480 196 462 186 452 196 C 462 166 440 144 422 156 C 430 122 402 100 382 116 C 384 84 352 70 334 90 C 332 74 318 68 312 80 L 312 232 Z\" fill=\"#f6c9d2\" stroke=\"#c96c7e\" stroke-width=\"2.2\"/>\n    <!-- Substance blanche interne légère -->\n    <path d=\"M 164 232 C 170 185 208 132 298 115 L 298 232 Z\" fill=\"#fce8ec\" opacity=\"0.82\"/>\n    <path d=\"M 452 232 C 446 185 408 132 318 115 L 318 232 Z\" fill=\"#fce8ec\" opacity=\"0.82\"/>\n    <!-- Faux du cerveau (scissure interhémisphérique) -->\n    <rect x=\"304\" y=\"68\" width=\"8\" height=\"164\" fill=\"#d98b99\" opacity=\"0.85\"/>\n  </g>\n  <!-- Ligne de base -->\n  <line x1=\"18\" y1=\"232\" x2=\"722\" y2=\"232\" stroke=\"#cbd5e1\" stroke-width=\"1.2\"/>\n  <!-- Traits de rappel + pastilles numérotées + labels masquables -->\n  <g font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"12\" fill=\"#1e293b\">\n    <!-- 1 Cuir chevelu -->\n    <line x1=\"422\" y1=\"47\" x2=\"565\" y2=\"34\" stroke=\"#475569\" stroke-width=\"1\"/>\n    <circle cx=\"422\" cy=\"47\" r=\"2.2\" fill=\"#1e3a6e\"/>\n    <circle cx=\"576\" cy=\"34\" r=\"10\" fill=\"#ffffff\" stroke=\"#1e3a6e\" stroke-width=\"1.4\"/>\n    <text x=\"576\" y=\"38\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1e3a6e\">1</text>\n    <text x=\"593\" y=\"38\" class=\"svt-label-text\">Cuir chevelu</text>\n    <!-- 2 Os du crâne -->\n    <line x1=\"446\" y1=\"73\" x2=\"565\" y2=\"64\" stroke=\"#475569\" stroke-width=\"1\"/>\n    <circle cx=\"446\" cy=\"73\" r=\"2.2\" fill=\"#1e3a6e\"/>\n    <circle cx=\"576\" cy=\"64\" r=\"10\" fill=\"#ffffff\" stroke=\"#1e3a6e\" stroke-width=\"1.4\"/>\n    <text x=\"576\" y=\"68\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1e3a6e\">2</text>\n    <text x=\"593\" y=\"68\" class=\"svt-label-text\">Os du crâne</text>\n    <!-- 3 Dure-mère -->\n    <line x1=\"466\" y1=\"101\" x2=\"565\" y2=\"94\" stroke=\"#475569\" stroke-width=\"1\"/>\n    <circle cx=\"466\" cy=\"101\" r=\"2.2\" fill=\"#1e3a6e\"/>\n    <circle cx=\"576\" cy=\"94\" r=\"10\" fill=\"#ffffff\" stroke=\"#1e3a6e\" stroke-width=\"1.4\"/>\n    <text x=\"576\" y=\"98\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1e3a6e\">3</text>\n    <text x=\"593\" y=\"98\" class=\"svt-label-text\">Dure-mère</text>\n    <!-- 4 Arachnoïde -->\n    <line x1=\"476\" y1=\"129\" x2=\"565\" y2=\"124\" stroke=\"#475569\" stroke-width=\"1\"/>\n    <circle cx=\"476\" cy=\"129\" r=\"2.2\" fill=\"#1e3a6e\"/>\n    <circle cx=\"576\" cy=\"124\" r=\"10\" fill=\"#ffffff\" stroke=\"#1e3a6e\" stroke-width=\"1.4\"/>\n    <text x=\"576\" y=\"128\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1e3a6e\">4</text>\n    <text x=\"593\" y=\"128\" class=\"svt-label-text\">Arachnoïde</text>\n    <!-- 5 Espace sous-arachnoïdien -->\n    <line x1=\"478\" y1=\"156\" x2=\"565\" y2=\"154\" stroke=\"#475569\" stroke-width=\"1\"/>\n    <circle cx=\"478\" cy=\"156\" r=\"2.2\" fill=\"#1e3a6e\"/>\n    <circle cx=\"576\" cy=\"154\" r=\"10\" fill=\"#ffffff\" stroke=\"#1e3a6e\" stroke-width=\"1.4\"/>\n    <text x=\"576\" y=\"158\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1e3a6e\">5</text>\n    <text x=\"593\" y=\"158\" class=\"svt-label-text\">Espace sous-arachnoïdien</text>\n    <!-- 6 Pie-mère -->\n    <line x1=\"464\" y1=\"185\" x2=\"565\" y2=\"184\" stroke=\"#475569\" stroke-width=\"1\"/>\n    <circle cx=\"464\" cy=\"185\" r=\"2.2\" fill=\"#1e3a6e\"/>\n    <circle cx=\"576\" cy=\"184\" r=\"10\" fill=\"#ffffff\" stroke=\"#1e3a6e\" stroke-width=\"1.4\"/>\n    <text x=\"576\" y=\"188\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1e3a6e\">6</text>\n    <text x=\"593\" y=\"188\" class=\"svt-label-text\">Pie-mère</text>\n    <!-- 7 Cerveau -->\n    <line x1=\"426\" y1=\"210\" x2=\"565\" y2=\"214\" stroke=\"#475569\" stroke-width=\"1\"/>\n    <circle cx=\"426\" cy=\"210\" r=\"2.2\" fill=\"#1e3a6e\"/>\n    <circle cx=\"576\" cy=\"214\" r=\"10\" fill=\"#ffffff\" stroke=\"#1e3a6e\" stroke-width=\"1.4\"/>\n    <text x=\"576\" y=\"218\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1e3a6e\">7</text>\n    <text x=\"593\" y=\"218\" class=\"svt-label-text\">Cerveau</text>\n  </g>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "cuir chevelu"
+          },
+          {
+            "num": 2,
+            "label": "os du crâne"
+          },
+          {
+            "num": 3,
+            "label": "dure-mère"
+          },
+          {
+            "num": 4,
+            "label": "arachnoïde"
+          },
+          {
+            "num": 5,
+            "label": "espace sous-arachnoïdien et liquide céphalo-rachidien"
+          },
+          {
+            "num": 6,
+            "label": "pie-mère"
+          },
+          {
+            "num": 7,
+            "label": "cerveau"
+          }
+        ]
+      },
+      {
+        "id": "schema-faces-dorsale-ventrale",
+        "titre": "Encéphale de mouton : faces dorsale et ventrale",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 760 270\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Faces dorsale et ventrale de l'encéphale de mouton\">\n  <rect x=\"0\" y=\"0\" width=\"760\" height=\"270\" fill=\"#ffffff\"/>\n  <!-- En-têtes des deux vues -->\n  <g font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#475569\">\n    <text x=\"185\" y=\"22\" text-anchor=\"middle\">FACE DORSALE</text>\n    <text x=\"565\" y=\"22\" text-anchor=\"middle\">FACE VENTRALE</text>\n  </g>\n  <!-- Séparateur discret -->\n  <line x1=\"378\" y1=\"30\" x2=\"378\" y2=\"252\" stroke=\"#e2e8f0\" stroke-width=\"1.2\" stroke-dasharray=\"4 4\"/>\n\n  <!-- === VUE GAUCHE : FACE DORSALE === -->\n  <g transform=\"translate(18, 28)\">\n    <!-- Bulbe rachidien (3) -->\n    <path d=\"M 272 95 L 332 98 L 332 132 L 272 135 Z\" fill=\"#e8cfd2\" stroke=\"#9c6b75\" stroke-width=\"1.6\"/>\n    <!-- Cervelet (2) -->\n    <ellipse cx=\"266\" cy=\"115\" rx=\"34\" ry=\"52\" fill=\"#dfa9b3\" stroke=\"#9c5d6b\" stroke-width=\"1.8\"/>\n    <g stroke=\"#9c5d6b\" stroke-width=\"1\" opacity=\"0.65\">\n      <line x1=\"242\" y1=\"84\" x2=\"290\" y2=\"84\"/><line x1=\"236\" y1=\"96\" x2=\"296\" y2=\"96\"/><line x1=\"234\" y1=\"108\" x2=\"298\" y2=\"108\"/>\n      <line x1=\"234\" y1=\"120\" x2=\"298\" y2=\"120\"/><line x1=\"236\" y1=\"132\" x2=\"296\" y2=\"132\"/><line x1=\"242\" y1=\"144\" x2=\"290\" y2=\"144\"/>\n    </g>\n    <!-- Hémisphères cérébraux (1) -->\n    <path d=\"M 42 115 C 42 62 110 38 182 42 C 228 45 248 72 248 112 L 42 112 Z\" fill=\"#f3c2cb\" stroke=\"#a35f6e\" stroke-width=\"1.8\"/>\n    <path d=\"M 42 118 C 42 171 110 195 182 191 C 228 188 248 161 248 121 L 42 121 Z\" fill=\"#f3c2cb\" stroke=\"#a35f6e\" stroke-width=\"1.8\"/>\n    <!-- Scissure interhémisphérique -->\n    <line x1=\"42\" y1=\"115\" x2=\"246\" y2=\"115\" stroke=\"#8c4a58\" stroke-width=\"2.4\"/>\n    <!-- Circonvolutions -->\n    <g fill=\"none\" stroke=\"#b26a7a\" stroke-width=\"1.3\">\n      <path d=\"M 76 92 C 95 75 118 82 132 95 C 148 74 176 68 198 86 C 212 72 228 84 232 100\"/>\n      <path d=\"M 102 62 C 122 55 148 58 165 72 C 184 56 208 58 220 72\"/>\n      <path d=\"M 76 138 C 95 155 118 148 132 135 C 148 156 176 162 198 144 C 212 158 228 146 232 130\"/>\n      <path d=\"M 102 168 C 122 175 148 172 165 158 C 184 174 208 172 220 158\"/>\n    </g>\n    <!-- Pastilles 1, 2, 3 -->\n    <g font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"11.5\" font-weight=\"700\">\n      <line x1=\"145\" y1=\"82\" x2=\"145\" y2=\"24\" stroke=\"#475569\" stroke-width=\"1\"/>\n      <circle cx=\"145\" cy=\"24\" r=\"10\" fill=\"#ffffff\" stroke=\"#1e3a6e\" stroke-width=\"1.4\"/>\n      <text x=\"145\" y=\"28\" text-anchor=\"middle\" fill=\"#1e3a6e\">1</text>\n\n      <line x1=\"274\" y1=\"76\" x2=\"295\" y2=\"44\" stroke=\"#475569\" stroke-width=\"1\"/>\n      <circle cx=\"295\" cy=\"44\" r=\"10\" fill=\"#ffffff\" stroke=\"#1e3a6e\" stroke-width=\"1.4\"/>\n      <text x=\"295\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a6e\">2</text>\n\n      <line x1=\"312\" y1=\"128\" x2=\"312\" y2=\"186\" stroke=\"#475569\" stroke-width=\"1\"/>\n      <circle cx=\"312\" cy=\"186\" r=\"10\" fill=\"#ffffff\" stroke=\"#1e3a6e\" stroke-width=\"1.4\"/>\n      <text x=\"312\" y=\"190\" text-anchor=\"middle\" fill=\"#1e3a6e\">3</text>\n    </g>\n  </g>\n\n  <!-- === VUE DROITE : FACE VENTRALE === -->\n  <g transform=\"translate(396, 28)\">\n    <!-- Contour hémisphères face inférieure -->\n    <path d=\"M 92 115 C 92 55 155 34 218 44 C 258 50 278 78 278 115 C 278 152 258 180 218 186 C 155 196 92 175 92 115 Z\" fill=\"#f3c2cb\" stroke=\"#a35f6e\" stroke-width=\"1.8\"/>\n    <!-- Bulbes olfactifs (4) -->\n    <ellipse cx=\"68\" cy=\"94\" rx=\"32\" ry=\"15\" fill=\"#ecc0c7\" stroke=\"#9c5d6b\" stroke-width=\"1.6\"/>\n    <ellipse cx=\"68\" cy=\"136\" rx=\"32\" ry=\"15\" fill=\"#ecc0c7\" stroke=\"#9c5d6b\" stroke-width=\"1.6\"/>\n    <!-- Chiasma optique (5) -->\n    <path d=\"M 116 95 L 146 115 L 116 135 M 162 98 L 146 115 L 162 132\" fill=\"none\" stroke=\"#f9f1e2\" stroke-width=\"6\" stroke-linecap=\"round\"/>\n    <path d=\"M 116 95 L 146 115 L 116 135 M 162 98 L 146 115 L 162 132\" fill=\"none\" stroke=\"#9c7a62\" stroke-width=\"1.4\" stroke-linecap=\"round\"/>\n    <!-- Hypophyse (6) -->\n    <ellipse cx=\"174\" cy=\"115\" rx=\"13\" ry=\"16\" fill=\"#e8d4b4\" stroke=\"#8c6b3f\" stroke-width=\"1.6\"/>\n    <!-- Protubérance annulaire / Pont (7) -->\n    <path d=\"M 196 86 C 218 82 232 95 232 115 C 232 135 218 148 196 144 C 190 132 190 98 196 86 Z\" fill=\"#ead8d8\" stroke=\"#9c6b75\" stroke-width=\"1.6\"/>\n    <!-- Bulbe rachidien ventral + nerfs crâniens (8) -->\n    <path d=\"M 232 95 L 332 100 L 332 130 L 232 135 Z\" fill=\"#e8cfd2\" stroke=\"#9c6b75\" stroke-width=\"1.6\"/>\n    <line x1=\"232\" y1=\"115\" x2=\"332\" y2=\"115\" stroke=\"#9c6b75\" stroke-width=\"1.1\"/>\n    <!-- Nerfs crâniens émergents -->\n    <g stroke=\"#7c5646\" stroke-width=\"1.5\" fill=\"none\">\n      <path d=\"M 244 96 L 268 78\"/><path d=\"M 260 97 L 286 82\"/><path d=\"M 278 98 L 304 86\"/>\n      <path d=\"M 244 134 L 268 152\"/><path d=\"M 260 133 L 286 148\"/><path d=\"M 278 132 L 304 144\"/>\n    </g>\n    <!-- Pastilles 4, 5, 6, 7, 8 -->\n    <g font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"11.5\" font-weight=\"700\">\n      <line x1=\"62\" y1=\"82\" x2=\"44\" y2=\"44\" stroke=\"#475569\" stroke-width=\"1\"/>\n      <circle cx=\"44\" cy=\"44\" r=\"10\" fill=\"#ffffff\" stroke=\"#1e3a6e\" stroke-width=\"1.4\"/>\n      <text x=\"44\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a6e\">4</text>\n\n      <line x1=\"144\" y1=\"106\" x2=\"130\" y2=\"24\" stroke=\"#475569\" stroke-width=\"1\"/>\n      <circle cx=\"130\" cy=\"24\" r=\"10\" fill=\"#ffffff\" stroke=\"#1e3a6e\" stroke-width=\"1.4\"/>\n      <text x=\"130\" y=\"28\" text-anchor=\"middle\" fill=\"#1e3a6e\">5</text>\n\n      <line x1=\"174\" y1=\"131\" x2=\"156\" y2=\"204\" stroke=\"#475569\" stroke-width=\"1\"/>\n      <circle cx=\"156\" cy=\"204\" r=\"10\" fill=\"#ffffff\" stroke=\"#1e3a6e\" stroke-width=\"1.4\"/>\n      <text x=\"156\" y=\"208\" text-anchor=\"middle\" fill=\"#1e3a6e\">6</text>\n\n      <line x1=\"214\" y1=\"88\" x2=\"230\" y2=\"24\" stroke=\"#475569\" stroke-width=\"1\"/>\n      <circle cx=\"230\" cy=\"24\" r=\"10\" fill=\"#ffffff\" stroke=\"#1e3a6e\" stroke-width=\"1.4\"/>\n      <text x=\"230\" y=\"28\" text-anchor=\"middle\" fill=\"#1e3a6e\">7</text>\n\n      <line x1=\"288\" y1=\"146\" x2=\"314\" y2=\"186\" stroke=\"#475569\" stroke-width=\"1\"/>\n      <circle cx=\"314\" cy=\"186\" r=\"10\" fill=\"#ffffff\" stroke=\"#1e3a6e\" stroke-width=\"1.4\"/>\n      <text x=\"314\" y=\"190\" text-anchor=\"middle\" fill=\"#1e3a6e\">8</text>\n    </g>\n  </g>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "group": "Face dorsale",
+            "label": "hémisphère cérébral"
+          },
+          {
+            "num": 2,
+            "group": "Face dorsale",
+            "label": "cervelet"
+          },
+          {
+            "num": 3,
+            "group": "Face dorsale",
+            "label": "bulbe rachidien"
+          },
+          {
+            "num": 4,
+            "group": "Face ventrale",
+            "label": "lobe olfactif"
+          },
+          {
+            "num": 5,
+            "group": "Face ventrale",
+            "label": "chiasma optique"
+          },
+          {
+            "num": 6,
+            "group": "Face ventrale",
+            "label": "hypophyse"
+          },
+          {
+            "num": 7,
+            "group": "Face ventrale",
+            "label": "protubérance annulaire"
+          },
+          {
+            "num": 8,
+            "group": "Face ventrale",
+            "label": "nerf crânien"
+          }
+        ]
+      },
+      {
+        "id": "schema-coupe-sagittale",
+        "titre": "Coupe sagittale de l’encéphale de mouton",
+        "type": "svg",
+        "svgCode": "<svg viewBox=\"0 0 740 270\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Coupe sagittale médiane de l'encéphale\">\n  <rect x=\"0\" y=\"0\" width=\"740\" height=\"270\" fill=\"#ffffff\"/>\n  <!-- Hémisphère cérébral en coupe sagittale -->\n  <path d=\"M 218 148 C 202 108 228 52 295 36 C 362 20 434 32 478 72 C 495 88 498 112 486 126 C 460 130 435 128 416 142 C 392 158 352 174 300 174 C 258 174 228 168 218 148 Z\" fill=\"#f3dede\" stroke=\"#9c7a82\" stroke-width=\"2\"/>\n  <!-- Cortex périphérique plissé -->\n  <path d=\"M 232 142 C 222 108 242 66 298 52 C 356 38 418 48 458 80\" fill=\"none\" stroke=\"#b98e98\" stroke-width=\"1.5\" stroke-dasharray=\"6 4\"/>\n  <!-- 1. Corps calleux (arche blanche) -->\n  <path d=\"M 276 112 C 292 78 378 72 426 100 C 432 104 428 116 418 114 C 378 92 308 96 290 120 C 280 124 272 118 276 112 Z\" fill=\"#ffffff\" stroke=\"#64748b\" stroke-width=\"1.6\"/>\n  <!-- Ventricules + Aqueduc de Sylvius (5) -->\n  <path d=\"M 300 116 C 325 100 375 100 402 114 C 414 122 426 134 446 144 C 456 150 458 164 448 176 L 434 166 C 436 154 424 142 406 132 C 380 118 330 116 300 124 Z\" fill=\"#cbe5f6\" stroke=\"#5b8fb9\" stroke-width=\"1.4\"/>\n  <!-- 2. Thalamus -->\n  <ellipse cx=\"356\" cy=\"136\" rx=\"32\" ry=\"20\" fill=\"#e8c4c4\" stroke=\"#9c6b6b\" stroke-width=\"1.6\"/>\n  <!-- 3. Hypothalamus -->\n  <path d=\"M 318 152 C 330 148 346 156 346 170 C 336 176 320 172 314 162 Z\" fill=\"#d9b4a8\" stroke=\"#8c6258\" stroke-width=\"1.4\"/>\n  <!-- 4. Hypophyse -->\n  <line x1=\"328\" y1=\"172\" x2=\"322\" y2=\"186\" stroke=\"#8c6258\" stroke-width=\"2\"/>\n  <ellipse cx=\"320\" cy=\"195\" rx=\"11\" ry=\"12\" fill=\"#e5cfa8\" stroke=\"#8c6b3f\" stroke-width=\"1.6\"/>\n  <!-- 7. Protubérance annulaire & 8. Bulbe rachidien -->\n  <path d=\"M 374 152 C 394 150 412 162 418 180 C 424 198 442 222 462 246 L 436 254 C 414 228 394 202 382 186 C 368 176 364 160 374 152 Z\" fill=\"#e9e2df\" stroke=\"#7c706c\" stroke-width=\"1.8\"/>\n  <path d=\"M 372 166 C 386 164 398 174 396 190 C 382 192 368 182 372 166 Z\" fill=\"#dcd2ce\" stroke=\"#7c706c\" stroke-width=\"1.3\"/>\n  <!-- 6. Cervelet (arbre de vie) -->\n  <path d=\"M 446 130 C 478 122 520 138 524 170 C 528 200 494 222 464 212 C 446 206 440 186 448 172 C 454 158 446 142 446 130 Z\" fill=\"#dfb6be\" stroke=\"#965d6a\" stroke-width=\"1.8\"/>\n  <!-- Arborisation blanche du cervelet -->\n  <g stroke=\"#ffffff\" stroke-width=\"2.2\" fill=\"none\" stroke-linecap=\"round\">\n    <path d=\"M 454 172 L 496 168 M 472 170 L 492 146 M 478 170 L 504 188 M 464 172 L 478 198\"/>\n  </g>\n\n  <!-- Traits de rappel, pastilles 1 à 8 et labels -->\n  <g font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"11.5\" fill=\"#1e293b\">\n    <!-- 1 Corps calleux -->\n    <line x1=\"310\" y1=\"90\" x2=\"174\" y2=\"58\" stroke=\"#475569\" stroke-width=\"1\"/>\n    <circle cx=\"162\" cy=\"58\" r=\"10\" fill=\"#ffffff\" stroke=\"#1e3a6e\" stroke-width=\"1.4\"/>\n    <text x=\"162\" y=\"62\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1e3a6e\">1</text>\n    <text x=\"146\" y=\"62\" text-anchor=\"end\" class=\"svt-label-text\">Corps calleux</text>\n\n    <!-- 2 Thalamus -->\n    <line x1=\"346\" y1=\"136\" x2=\"174\" y2=\"114\" stroke=\"#475569\" stroke-width=\"1\"/>\n    <circle cx=\"162\" cy=\"114\" r=\"10\" fill=\"#ffffff\" stroke=\"#1e3a6e\" stroke-width=\"1.4\"/>\n    <text x=\"162\" y=\"118\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1e3a6e\">2</text>\n    <text x=\"146\" y=\"118\" text-anchor=\"end\" class=\"svt-label-text\">Thalamus</text>\n\n    <!-- 3 Hypothalamus -->\n    <line x1=\"320\" y1=\"162\" x2=\"174\" y2=\"168\" stroke=\"#475569\" stroke-width=\"1\"/>\n    <circle cx=\"162\" cy=\"168\" r=\"10\" fill=\"#ffffff\" stroke=\"#1e3a6e\" stroke-width=\"1.4\"/>\n    <text x=\"162\" y=\"172\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1e3a6e\">3</text>\n    <text x=\"146\" y=\"172\" text-anchor=\"end\" class=\"svt-label-text\">Hypothalamus</text>\n\n    <!-- 4 Hypophyse -->\n    <line x1=\"312\" y1=\"198\" x2=\"174\" y2=\"214\" stroke=\"#475569\" stroke-width=\"1\"/>\n    <circle cx=\"162\" cy=\"214\" r=\"10\" fill=\"#ffffff\" stroke=\"#1e3a6e\" stroke-width=\"1.4\"/>\n    <text x=\"162\" y=\"218\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1e3a6e\">4</text>\n    <text x=\"146\" y=\"218\" text-anchor=\"end\" class=\"svt-label-text\">Hypophyse</text>\n\n    <!-- 5 Ventricule & aqueduc -->\n    <line x1=\"414\" y1=\"124\" x2=\"560\" y2=\"78\" stroke=\"#475569\" stroke-width=\"1\"/>\n    <circle cx=\"572\" cy=\"78\" r=\"10\" fill=\"#ffffff\" stroke=\"#1e3a6e\" stroke-width=\"1.4\"/>\n    <text x=\"572\" y=\"82\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1e3a6e\">5</text>\n    <text x=\"588\" y=\"82\" class=\"svt-label-text\">Ventricules &amp; aqueduc</text>\n\n    <!-- 6 Cervelet -->\n    <line x1=\"516\" y1=\"156\" x2=\"560\" y2=\"144\" stroke=\"#475569\" stroke-width=\"1\"/>\n    <circle cx=\"572\" cy=\"144\" r=\"10\" fill=\"#ffffff\" stroke=\"#1e3a6e\" stroke-width=\"1.4\"/>\n    <text x=\"572\" y=\"148\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1e3a6e\">6</text>\n    <text x=\"588\" y=\"148\" class=\"svt-label-text\">Cervelet (arbre de vie)</text>\n\n    <!-- 7 Protubérance annulaire -->\n    <line x1=\"394\" y1=\"188\" x2=\"560\" y2=\"202\" stroke=\"#475569\" stroke-width=\"1\"/>\n    <circle cx=\"572\" cy=\"202\" r=\"10\" fill=\"#ffffff\" stroke=\"#1e3a6e\" stroke-width=\"1.4\"/>\n    <text x=\"572\" y=\"206\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1e3a6e\">7</text>\n    <text x=\"588\" y=\"206\" class=\"svt-label-text\">Protubérance annulaire</text>\n\n    <!-- 8 Bulbe rachidien -->\n    <line x1=\"448\" y1=\"244\" x2=\"560\" y2=\"246\" stroke=\"#475569\" stroke-width=\"1\"/>\n    <circle cx=\"572\" cy=\"246\" r=\"10\" fill=\"#ffffff\" stroke=\"#1e3a6e\" stroke-width=\"1.4\"/>\n    <text x=\"572\" y=\"250\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1e3a6e\">8</text>\n    <text x=\"588\" y=\"250\" class=\"svt-label-text\">Bulbe rachidien</text>\n  </g>\n</svg>",
+        "legende": [
+          {
+            "num": 1,
+            "label": "corps calleux"
+          },
+          {
+            "num": 2,
+            "label": "thalamus"
+          },
+          {
+            "num": 3,
+            "label": "hypothalamus"
+          },
+          {
+            "num": 4,
+            "label": "hypophyse"
+          },
+          {
+            "num": 5,
+            "label": "ventricule et aqueduc de Sylvius"
+          },
+          {
+            "num": 6,
+            "label": "cervelet (arbre de vie)"
+          },
+          {
+            "num": 7,
+            "label": "protubérance annulaire"
+          },
+          {
+            "num": 8,
+            "label": "bulbe rachidien"
+          }
+        ]
+      }
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Quelles sont les trois grandes parties macroscopiques qui constituent l'encéphale des Mammifères ?",
+        "options": [
+          "Le cerveau, la moelle épinière et les nerfs crâniens",
+          "Le cerveau, le cervelet et le tronc cérébral",
+          "Le cortex, le corps calleux et l'hypophyse",
+          "Le lobe frontal, le lobe pariétal et le lobe occipital"
+        ],
+        "correctIndex": 1,
+        "explanation": "L'encéphale, logé dans la boîte crânienne, comprend trois parties : le cerveau, le cervelet et le tronc cérébral."
+      },
+      {
+        "question": "Quelle est la position principale de la substance grise dans les hémisphères cérébraux ?",
+        "options": [
+          "Exclusivement au centre, autour d'un canal médian",
+          "En périphérie (cortex cérébral) ainsi que sous forme de noyaux gris centraux en profondeur",
+          "Uniquement dans le corps calleux",
+          "Exclusivement dans les nerfs optiques"
+        ],
+        "correctIndex": 1,
+        "explanation": "Dans le cerveau comme dans le cervelet, la substance grise forme le cortex périphérique plus des noyaux profonds."
+      },
+      {
+        "question": "Dans quel espace circule le liquide céphalo-rachidien (LCR) autour de l'encéphale ?",
+        "options": [
+          "Entre le cuir chevelu et l'os du crâne",
+          "Entre l'os du crâne et la dure-mère",
+          "Dans l'espace sous-arachnoïdien, entre l'arachnoïde et la pie-mère, ainsi que dans les ventricules",
+          "Uniquement dans les artères cérébrales"
+        ],
+        "correctIndex": 2,
+        "explanation": "Le LCR est sécrété dans les ventricules par les plexus choroïdes et circule dans l'espace sous-arachnoïdien."
+      }
     ],
     "sections": [
       {
-        "titre": "1. Organisation macroscopique et anatomie générale de l'encéphale",
-        "explication_complete": [
-          "L'encéphale humain est la partie centrale du système nerveux abritée dans la boîte crânienne. Il pèse en moyenne $1300$ à $1400\\text{ g}$ chez l'adulte et constitue le centre supérieur d'intégration, de commande et de régulation de l'organisme. Sur le plan macroscopique, l'encéphale se subdivise en trois grandes entités anatomiques majeures : le cerveau, le cervelet et le tronc cérébral.",
-          "Le cerveau représente la partie la plus volumineuse de l'encéphale. Il est divisé en deux hémisphères cérébraux (gauche et droit) reliés par le corps calleux, une importante commissure blanche. La surface des hémisphères est profondément plissée, formant des replis appelés circonvolutions ou gyri, séparés par des sillons (ou scissures). Ces replis augmentent considérablement la surface corticale sans accroître le volume crânien. On distingue notamment la scissure de Rolando (sillon central) et la scissure de Sylvio (sillon latéral), qui délimitent les lobes frontaux, pariétaux, temporaux et occipitaux.",
-          "Le cervelet est situé en position postérieure et inférieure, sous les hémisphères cérébraux, dans la fosse crânienne postérieure. Il présente une structure finement feuilletée, appelée folia. Le cervelet joue un rôle primordial dans la coordination des mouvements volontaires, le maintien de l'equilibre postural et l'apprentissage moteur.",
-          "Enfin, le tronc cérébral relie la moelle épinière au cerveau et au cervelet. Il est constitué de haut en bas par le mésencéphale, la protubérance annulaire (pont) et le bulbe rachidien. Le tronc cérébral est un carrefour anatomique et fonctionnel indispensable : il héberge les noyaux d'origine de la plupart des nerfs crâniens et intègre des fonctions vitales automatiques telles que la régulation du rythme cardiaque et de la ventilation pulmonaire."
-        ],
-        "encadres": [
+        "titre": "I. Localisation et protection de l’encéphale",
+        "sous_sections": [
           {
-            "type": "REGLE",
-            "titre": "Les trois subdivisions fondamentales",
-            "contenu": "L'encéphale comprend le cerveau (prosencéphale et télencéphale/diencéphale), le cervelet et le tronc cérébral. Chaque composant possède une cytoarchitecture spécifique et assure des fonctions coordonnées au sein du système nerveux central."
+            "numero": "A",
+            "titre": "Une protection osseuse : la boîte crânienne",
+            "contenu": [
+              "L'encéphale occupe la **boîte crânienne**, enceinte rigide formée d'os plats solidement soudés entre eux chez l'adulte (frontal, pariétaux, temporaux, occipital, sphénoïde et ethmoïde). Cette armure osseuse protège efficacement le tissu nerveux mou contre les chocs mécaniques directs.",
+              "À la base du crâne, un large orifice appelé **trou occipital** laisse passer la jonction entre l'encéphale (bulbe rachidien) et la moelle épinière. D'autres orifices plus petits permettent le passage des **nerfs crâniens** (12 paires) et des vaisseaux sanguins qui assurent l'oxygénation permanente du cerveau (environ $20\\,\\%$ du dioxygène consommé par l'organisme)."
+            ]
           },
           {
-            "type": "ATTENTION",
-            "titre": "Confusion fréquente entre encéphale et cerveau",
-            "contenu": "Le cerveau n'est pas l'encéphale entier. Le cerveau est seulement la partie antérieure et supérieure de l'encéphale, qui inclut également le cervelet et le tronc cérébral."
+            "numero": "B",
+            "titre": "Les méninges et le liquide céphalo-rachidien",
+            "contenu": [
+              "Entre la paroi osseuse et le tissu nerveux s'interposent trois enveloppes conjonctives superposées, les **méninges**, qui se prolongent autour de la moelle épinière. De l'extérieur vers l'intérieur, on distingue : la **dure-mère**, membrane externe épaisse, fibreuse et très résistante collée à l'os ; l'**arachnoïde**, membrane intermédiaire fine d'aspect en toile d'araignée ; enfin la **pie-mère**, membrane interne très mince et richement vascularisée qui épouse chaque sillon et assure la nutrition directe du cortex.",
+              "Entre l'arachnoïde et la pie-mère s'étend l'**espace sous-arachnoïdien**, dans lequel circule le **liquide céphalo-rachidien (LCR)**. Sécrété en continu par les plexus choroïdes dans les ventricules cérébraux ($\\approx 500\\text{ mL/jour}$ pour un volume stable d'environ $150\\text{ mL}$), ce liquide clair joue un rôle d'amortisseur hydraulique, allège le poids apparent de l'encéphale (réduit de $1400\\text{ g}$ à environ $50\\text{ g}$ par poussée d'Archimède) et participe aux échanges métaboliques."
+            ],
+            "schema_ids": [
+              "schema-enveloppes-encephale"
+            ],
+            "encadres_svt": [
+              {
+                "type": "definition",
+                "titre": "MÉNINGES ET LIQUIDE CÉPHALO-RACHIDIEN",
+                "contenu": "Les **méninges** sont les trois membranes (dure-mère, arachnoïde, pie-mère) qui enveloppent le système nerveux central. Le **liquide céphalo-rachidien (LCR)** est le liquide clair et stérile qui circule entre l'arachnoïde et la pie-mère ainsi que dans les cavités internes de l'encéphale et de la moelle épinière."
+              },
+              {
+                "type": "attention",
+                "titre": "UNE PROTECTION QUI PEUT ÊTRE ATTEINTE (SÉNÉGAL & AFRIQUE DE L'OUEST)",
+                "contenu": "L'inflammation des méninges, ou **méningite**, d'origine bactérienne (méningocoque, pneumocoque) ou virale, est une urgence médicale grave, particulièrement surveillée au Sénégal et en Afrique de l'Ouest dans la « ceinture africaine de la méningite » durant la saison sèche (harmattan). Le diagnostic repose sur l'analyse du LCR prélevé par **ponction lombaire** entre les vertèbres L4 et L5 (où la moelle épinière est déjà terminée) ; la vaccination permet de prévenir efficacement les formes épidémiques."
+              }
+            ]
           }
-        ],
-        "formules": [
-          "V_{\\text{encéphale}} \\approx 1200 - 1500 \\text{ cm}^3",
-          "M_{\\text{moyenne}} \\approx 1350 \\text{ g}"
         ]
       },
       {
-        "titre": "2. Répartition de la substance grise et de la substance blanche",
-        "explication_complete": [
-          "À l'instar de la moelle épinière, l'encéphale est constitué de deux types de tissus nerveux fondamentaux : la substance grise et la substance blanche. Toutefois, leur disposition spatiale dans l'encéphale diffère nettement de celle observée dans la moelle épinière.",
-          "La substance grise est formée par les corps cellulaires des neurones, les dendrites, les portions initiales non myélinisées des axones ainsi que les cellules gliales (astrocytes, microglie). Dans le cerveau et le cervelet, la substance grise forme une couche périphérique continue appelée cortex (ou écorce cérébrale et cérébelleuse). Ce cortex enveloppe la substance blanche sous-jacente. De plus, des amas de substance grise profonds, appelés noyaux gris centraux (ou noyaux sous-corticaux comme le striatum, le pallidum et le thalamus), se trouvent enfouis au cœur de la substance blanche.",
-          "La substance blanche, quant à elle, est constituée exclusivement d'axones myélinisés et de cellules gliales associées. Sa couleur blanchâtre provient de la gaine de myéline riche en lipides qui entoure les fibres nerveuses. Dans l'encéphale, la substance blanche occupe la position centrale. Elle forme des faisceaux de fibres de connexion qui unissent différentes régions du cortex entre elles (fibres d'association), relient les deux hémisphères (fibres commissurales comme le corps calleux) ou connectent l'encéphale aux centres inférieurs de la moelle épinière (fibres de projection)."
+        "titre": "II. Organisation externe de l’encéphale de mouton",
+        "introduction": [
+          "Débarrassé avec précaution de ses méninges, l'encéphale de mouton laisse apparaître trois grandes parties anatomiques : le **cerveau**, le **cervelet** et le **tronc cérébral**, qui se prolonge vers l'arrière par la moelle épinière."
         ],
-        "encadres": [
+        "sous_sections": [
           {
-            "type": "METHODE",
-            "titre": "Identification histologique",
-            "contenu": "Pour observer la substance grise au microscope optique, on utilise des colorations spécifiques mettant en évidence les corps cellulaires riches en réticulum endoplasmique granulaire (substance de Nissl), tandis que la substance blanche révèle des coupes transversales d'axones cernés d'un halo clair de myéline."
-          }
-        ],
-        "formules": []
-      },
-      {
-        "titre": "3. Systèmes de protection et d'intégrité de l'encéphale",
-        "explication_complete": [
-          "En raison de sa fragilité métabolique et fonctionnelle absolue, l'encéphale bénéficie d'un triple système de protection hautement spécialisé : une protection osseuse rigide, des enveloppes membraneuses conjonctives et un système liquidien amortisseur.",
-          "La protection osseuse est assurée par la boîte crânienne, formée de os plats soudés (frontal, pariétaux, temporaux, occipital, ethmoïde et sphénoïde). Cette structure rigide protège l'encéphale contre les traumatismes mécaniques directs.",
-          "Sous l'os crânien se trouvent les méninges, trois membranes de tissu conjonctif qui enveloppent et protègent l'encéphale de la périphérie vers la profondeur : 1) La dure-mère, membrane externe épaisse, fibreuse et résistante, accolée à la face interne du crâne ; 2) L'arachnoïde, membrane intermédiaire fine et aranéeuse (en toile d'araignée) ; 3) La pie-mère, membrane interne délicate, richement vascularisée, qui épouse fidèlement les moindres contours des circonvolutions et des sillons cérébraux.",
-          "Entre l'arachnoïde et la pie-mère s'étend l'espace sous-arachnoïdien, dans lequel circule le liquide céphalo-rachidien (LCR). Le LCR est un liquide clair, stérile, sécrété par les plexus choroïdes situés dans les ventricules cérébraux. Il assure un amortissement hydraulique, protège le tissu nerveux contre les chocs, assure la flottabilité de l'encéphale (réduisant son poids effectif de $1400\\text{ g}$ à environ $50\\text{ g}$) et participe aux échanges métaboliques et immunitaires."
-        ],
-        "encadres": [
-          {
-            "type": "REGLE",
-            "titre": "Séquence des enveloppes méningées",
-            "contenu": "De l'extérieur vers l'intérieur : Boîte crânienne $\\rightarrow$ Dure-mère $\\rightarrow$ Espace subdural $\\rightarrow$ Arachnoïde $\\rightarrow$ Espace sous-arachnoïdien (contenant le LCR) $\\rightarrow$ Pie-mère $\\rightarrow$ Tissu nerveux encéphalique."
+            "numero": "A",
+            "titre": "La face dorsale",
+            "contenu": [
+              "Observée de dessus, la face dorsale est dominée dans sa partie antérieure par les deux **hémisphères cérébraux** (gauche et droit), séparés par un profond sillon médian appelé **scissure interhémisphérique**. Leur surface est abondamment plissée en **circonvolutions** (gyri) séparées par des **sillons** et des scissures (comme la scissure de Rolando et la scissure de Sylvius chez l'Homme), ce qui augmente considérablement la surface corticale sans accroître le volume crânien.",
+              "En arrière et légèrement au-dessous des hémisphères se situe le **cervelet**, formé d'un lobe médian impair, le **vermis**, flanqué de deux **hémisphères cérébelleux** finement striés de plis parallèles. Plus en arrière encore apparaît le **bulbe rachidien**, cordon nerveux blanchâtre qui assure la transition avec la moelle épinière."
+            ]
           },
           {
-            "type": "ATTENTION",
-            "titre": "Inflammation méningée",
-            "contenu": "Une infection bactérienne ou virale des méninges provoque une méningite, urgence médicale absolue caractérisée par une inflammation douloureuse augmentée par la pression du LCR."
+            "numero": "B",
+            "titre": "La face ventrale",
+            "contenu": [
+              "En retournant délicatement l'encéphale, la face ventrale montre d'avant en arrière : les deux **lobes olfactifs** (ou bulbes olfactifs), très développés chez le mouton ; le **chiasma optique**, croisement en X des fibres issues des deux nerfs optiques indispensable à la vision binoculaire ; l'**hypophyse**, petite glande endocrine suspendue à la base de l'hypothalamus (souvent arrachée lors de l'extraction hors du crâne).",
+              "En arrière du complexe hypothalamo-hypophysaire s'étend l'ensemble du **tronc cérébral**, constitué successivement des **pédoncules cérébraux** (mésencéphale), du bourrelet transversal de la **protubérance annulaire** (pont de Varole) et du **bulbe rachidien**. Douze paires de **nerfs crâniens** émergent symétriquement de cette face ventrale pour innerver la tête, le cou et certains viscères (comme le nerf pneumogastrique ou vague X)."
+            ],
+            "schema_ids": [
+              "schema-faces-dorsale-ventrale"
+            ],
+            "encadres_svt": [
+              {
+                "type": "synthese",
+                "titre": "LES TROIS PARTIES DE L'ENCÉPHALE",
+                "contenu": "Le **cerveau** (hémisphères cérébraux et diencéphale) assure la sensibilité consciente, la motricité volontaire et les fonctions intellectuelles. Le **cervelet** coordonne les mouvements et maintient l'équilibre. Le **tronc cérébral** (pédoncules, protubérance annulaire, bulbe rachidien) constitue un carrefour nerveux et abrite les centres automatiques des fonctions vitales (respiration, rythme cardiaque, pression artérielle)."
+              }
+            ]
           }
-        ],
-        "formules": [
-          "P_{\\text{effectif}} = P_{\\text{réel}} - \\rho_{\\text{LCR}} \\cdot V_{\\text{ immergé}} \\approx 50 \\text{ g}"
         ]
       },
       {
-        "titre": "4. Cartographie fonctionnelle : les aires corticales",
-        "explication_complete": [
-          "Le cortex cérébral est loin d'être homogène sur le plan fonctionnel. L'analyse clinique, l'électrophysiologie et l'imagerie médicale moderne (IRM fonctionnelle) ont permis d'établir une cartographie précise subdivisant le cortex en aires fonctionnelles spécialisées.",
-          "On distingue schématiquement trois grandes catégories d'aires corticales : 1) Les aires sensitives (ou somesthésiques), qui reçoivent et traitent les messages nerveux afférents en provenance des récepteurs sensoriels périphériques (ex. l'aire somesthésique primaire dans le lobe pariétal, l'aire visuelle dans le lobe occipital, l'aire auditive dans le lobe temporal) ; 2) Les aires motrices, qui élaborent et commandent les mouvements volontaires en envoyant des influx nerveux vers les effecteurs musculaires (ex. l'aire motrice primaire située dans le lobe frontal en avant de la scissure de Rolando) ; 3) Les aires associatives, qui occupent la majeure partie du cortex et sont impliquées dans les fonctions cognitives complexes telles que le raisonnement, la mémoire, le langage (aires de Broca et de Wernicke) et la planification comportementale."
-        ],
-        "encadres": [
+        "titre": "III. Organisation interne de l’encéphale",
+        "sous_sections": [
           {
-            "type": "EXEMPLE_RESOLU",
-            "titre": "Somatotopie de l'homoncule de Penfield",
-            "contenu": "L'aire motrice primaire présente une organisation topographique inversée appelée homoncule moteur. Les parties du corps dotées d'une motricité fine très développée (mains, visage, langue) occupent une surface corticale disproportionnellement plus grande que les parties massives (tronc, jambes)."
+            "numero": "A",
+            "titre": "La coupe sagittale et les cavités ventriculaires",
+            "contenu": [
+              "Une coupe réalisée dans le plan de symétrie (coupe sagittale médiane, passant par la scissure interhémisphérique) révèle les grandes commissures de substance blanche qui relient les deux hémisphères, en particulier le **corps calleux** (épaisse lame arquée contenant plus de 200 millions d'axones) et le **trigone** (fornix) situé juste dessous.",
+              "Sous le trigone apparaît le **diencéphale**, comprenant le **thalamus** (volumineux relais sensoriel), l'**hypothalamus** (centre neuro-endocrinien relié à l'hypophyse) et l'**épiphyse** à l'arrière. L'encéphale est également creusé de quatre cavités communicantes remplies de LCR, les **ventricules** : deux ventricules latéraux ($V_1, V_2$) dans les hémisphères, le troisième ventricule ($V_3$) entre les deux thalamus, relié par l'**aqueduc de Sylvius** au quatrième ventricule ($V_4$) situé entre le tronc cérébral et le cervelet. En coupe sagittale, la substance blanche ramifiée dans le cervelet dessine un motif caractéristique appelé l'**arbre de vie**."
+            ],
+            "schema_ids": [
+              "schema-coupe-sagittale"
+            ]
+          },
+          {
+            "numero": "B",
+            "titre": "La dualité structurale : substance grise et substance blanche",
+            "contenu": [
+              "Une coupe transversale (frontale) des hémisphères cérébraux met en évidence deux tissus d'aspect bien distinct : la **substance grise**, gris-rosé, forme une couche périphérique continue de $2$ à $4\\text{ mm}$ d'épaisseur appelée **cortex cérébral**, ainsi que des amas profonds appelés **noyaux gris centraux** (thalamus, striatum). La **substance blanche**, blanc nacré, occupe l'intérieur des hémisphères. Le cervelet présente exactement la même organisation (cortex cérébelleux gris externe et substance blanche interne).",
+              "Cette **dualité structurale** reflète une spécialisation cellulaire précise : la substance grise renferme essentiellement les **corps cellulaires des neurones** et leurs synapses (c'est le lieu d'intégration et de traitement des informations), tandis que la substance blanche est composée de faisceaux de **fibres nerveuses myélinisées** (qui assurent le transport rapide des messages nerveux entre régions du cortex ou vers la moelle épinière)."
+            ],
+            "encadres_svt": [
+              {
+                "type": "attention",
+                "titre": "UNE DISPOSITION INVERSÉE DANS LA MOELLE ÉPINIÈRE",
+                "contenu": "Dans l'encéphale (cerveau et cervelet), la substance grise est principalement **périphérique** (cortex) et la substance blanche est centrale ; dans la moelle épinière, c'est l'inverse : la substance grise est **centrale**, en forme de H ou de papillon, entourée par la substance blanche (voir Leçon 2)."
+              }
+            ]
+          },
+          {
+            "numero": "C",
+            "titre": "Cartographie fonctionnelle : les aires corticales",
+            "contenu": [
+              "Les observations cliniques (AVC, lésions localisées) et l'imagerie médicale fonctionnelle (**IRMf**) montrent que le cortex cérébral est divisé en quatre lobes (frontal, pariétal, occipital, temporal) et organisé en **aires corticales** spécialisées : les **aires sensitives primaires** (somesthésique dans le lobe pariétal en arrière de la scissure de Rolando, visuelle dans le lobe occipital, auditive dans le lobe temporal), l'**aire motrice primaire** (lobe frontal, en avant de Rolando, à commande controlatérale et somatotopie représentée par l'**homoncule de Penfield**) et les **aires associatives** (dont les aires du langage de **Broca** et de **Wernicke** dans l'hémisphère gauche)."
+            ],
+            "encadres_svt": [
+              {
+                "type": "definition",
+                "titre": "LOCALISATION ET PLASTICITÉ CORTICALE",
+                "contenu": "Chaque aire corticale traite une fonction spécifique (vision, audition, toucher, motricité, langage), mais toute tâche complexe mobilise un **réseau coordonné** d'aires reliées par la substance blanche. Grâce à la **plasticité cérébrale**, les connexions synaptiques se remodèlent tout au long de la vie lors des apprentissages et de la rééducation."
+              }
+            ]
           }
-        ],
-        "formules": []
+        ]
+      }
+    ],
+    "conclusion": [
+      "L'encéphale des Mammifères est un centre nerveux hautement protégé (boîte crânienne, trois méninges et liquide céphalo-rachidien) dont l'architecture externe (cerveau, cervelet, tronc cérébral) et interne (dualité substance grise / substance blanche, ventricules, aires corticales spécialisées) est directement adaptée au traitement complexe des informations et à la commande des comportements.",
+      "Cette organisation anatomique n'est que la première étape : il faut maintenant étudier l'autre partie du système nerveux central, la **moelle épinière** (Leçon 2), puis le **tissu nerveux** lui-même (Leçon 3), pour comprendre comment ces centres élaborent et transmettent les messages nerveux."
+    ],
+    "vocabulaire": [
+      {
+        "mot": "Encéphale",
+        "sens": "partie du système nerveux central contenue dans la boîte crânienne (cerveau, cervelet, tronc cérébral)"
+      },
+      {
+        "mot": "Méninges",
+        "sens": "les trois membranes qui enveloppent l'encéphale et la moelle épinière : dure-mère, arachnoïde, pie-mère"
+      },
+      {
+        "mot": "Liquide céphalo-rachidien",
+        "sens": "liquide clair et stérile qui entoure et remplit les cavités du système nerveux central (protection et nutrition)"
+      },
+      {
+        "mot": "Circonvolution",
+        "sens": "repli sinueux de la surface du cerveau, délimité par des sillons, augmentant la surface du cortex"
+      },
+      {
+        "mot": "Cortex",
+        "sens": "couche superficielle de substance grise recouvrant le cerveau ou le cervelet"
+      },
+      {
+        "mot": "Corps calleux",
+        "sens": "épaisse lame de substance blanche qui relie les deux hémisphères cérébraux"
+      },
+      {
+        "mot": "Ventricules",
+        "sens": "cavités internes communicantes de l'encéphale, remplies de liquide céphalo-rachidien"
+      },
+      {
+        "mot": "Dualité structurale",
+        "sens": "présence de deux substances distinctes : grise (corps cellulaires des neurones) et blanche (fibres myélinisées)"
       }
     ],
     "exercices": [
       {
         "numero": 1,
         "type": "Application",
-        "titre": "Identification des structures encéphaliques",
-        "enonce": "Lors d'une séance de travaux pratiques au laboratoire de biologie du lycée de Pikine à Dakar, un groupe d'élèves de Terminale S2 dissèque un encéphale de mouton (homologue structural proche de l'encéphale humain). Ils repèrent nettement une masse volumineuse plissée, une structure feuilletée postérieure et un cordon cylindrique prolongeant l'ensemble vers le bas. Associez chaque observation à sa désignation anatomique correcte et indiquez la disposition générale de la substance grise.",
+        "titre": "Dissection d'un encéphale de mouton au laboratoire",
+        "enonce": "Lors d'une séance de travaux pratiques au lycée de Pikine (Dakar), un groupe d'élèves de Terminale S2 observe un encéphale frais de mouton. Ils repèrent : (A) une masse antérieure volumineuse parcourue de replis sinueux ; (B) une masse postérieure finement striée ; (C) un croisement en X de deux cordons blancs sous la région antérieure ; (D) une petite glande arrondie suspendue juste en arrière de ce croisement ; (E) un cordon blanc postérieur qui se poursuit hors du crâne.\n1. Nommer précisément chacune des structures A, B, C, D et E.\n2. Indiquer sur quelle face (dorsale ou ventrale) sont visibles C et D.\n3. Préciser le rôle physiologique principal de B et de D.",
         "corrige_etapes": [
-          "Étape 1 : La masse volumineuse plissée correspond aux hémisphères cérébraux (le cerveau).",
-          "Étape 2 : La structure feuilletée située en position postérieure et inférieure est le cervelet.",
-          "Étape 3 : Le cordon cylindrique prolongeant l'encéphale vers le bas est le tronc cérébral (qui se prolonge par la moelle épinière).",
-          "Étape 4 : Pour la disposition de la substance grise, elle forme le cortex en surface du cerveau et du cervelet, et se retrouve également sous forme de noyaux profonds, contrairement à la moelle épinière où elle est centrale."
+          "1. A = hémisphères cérébraux (cerveau) ; B = cervelet ; C = chiasma optique ; D = hypophyse ; E = bulbe rachidien.",
+          "2. C (chiasma optique) et D (hypophyse) sont visibles exclusivement sur la face ventrale (inférieure) de l'encéphale.",
+          "3. Le cervelet (B) assure la coordination motrice et l'équilibre postural ; l'hypophyse (D) est une glande endocrine maîtresse contrôlée par l'hypothalamus."
         ],
         "necessite_schema": true,
-        "description_schema": "Schéma annoté d'une coupe sagittale médiane de l'encéphale montrant le cerveau, le cervelet, le tronc cérébral et le corps calleux."
+        "description_schema": "Faces dorsale et ventrale de l'encéphale de mouton."
       },
       {
         "numero": 2,
         "type": "Application",
-        "titre": "Rôle mécanique et métabolique du liquide céphalo-rachidien",
-        "enonce": "Un patient admis aux urgences de l'hôpital Principal de Dakar suite à un accident de la circulation présente des céphalées intenses. Le médecin effectue une ponction lombaire et mesure la pression du liquide céphalo-rachidien. Expliquez comment le LCR protège physiologiquement l'encéphale contre les chocs et calculez schématiquement la réduction de la charge pondérale subie par un encéphale de $1400\\text{ g}$ sachant que sa densité immergée ramène son poids effectif à environ $50\\text{ g}$.",
+        "titre": "Substances grise et blanche : coupe frontale du cerveau et de la moelle",
+        "enonce": "On compare une coupe frontale du cerveau et une coupe transversale de la moelle épinière.\n1. Comparer la disposition de la substance grise et de la substance blanche dans ces deux organes.\n2. Rappeler la composition cellulaire de chacune de ces deux substances.\n3. Quel est le rôle du corps calleux ?",
         "corrige_etapes": [
-          "Étape 1 : Rappeler la localisation du LCR dans l'espace sous-arachnoïdien et son rôle d'amortisseur hydraulique qui absorbe l'énergie cinétique des chocs mécaniques appliqués à la boîte crânienne.",
-          "Étape 2 : Identifier le principe physique de la poussée d'Archimède exercée par le LCR sur l'encéphale.",
-          "Étape 3 : Calculer la force de flottaison : $F_{\\text{flottement}} = P_{\\text{réel}} - P_{\\text{effectif}} = 1400\\text{ g} - 50\\text{ g} = 1350\\text{ g}$.",
-          "Étape 4 : Conclure sur l'économie énergétique considérable pour les structures de soutien basal de l'encéphale."
+          "1. Dans le cerveau, la substance grise est périphérique (cortex) + noyaux gris centraux profonds, et la substance blanche est centrale. Dans la moelle épinière, c'est l'inverse : substance grise centrale en H et substance blanche périphérique.",
+          "2. Substance grise = corps cellulaires des neurones, dendrites, synapses et cellules gliales. Substance blanche = faisceaux d'axones myélinisés et cellules gliales.",
+          "3. Le corps calleux est une commissure de substance blanche reliant les deux hémisphères cérébraux pour assurer leur communication permanente."
         ],
         "necessite_schema": false
       },
       {
         "numero": 3,
         "type": "Approfondissement",
-        "titre": "Analyse d'une lésion corticale localisée",
-        "enonce": "À la suite d'un accident vasculaire cérébral (AVC) ischémique touchant spécifiquement le gyrus précentral gauche (aire motrice primaire) chez un patient droitier résidant à Saint-Louis, on observe une hémiplégie droite associée à une aphasie de Broca. Expliquez l'origine neuroanatomique de ces deux symptômes en précisant la notion de décussation des voies pyramidales.",
+        "titre": "Circuit du liquide céphalo-rachidien et ponction lombaire",
+        "enonce": "Chez l'adulte, les plexus choroïdes sécrètent environ $500\\text{ mL}$ de LCR par jour pour un volume total constant d'environ $150\\text{ mL}$.\n1. Calculer le nombre approximatif de renouvellements quotidiens du LCR.\n2. Retracer le trajet du LCR des ventricules latéraux jusqu'à l'espace sous-arachnoïdien.\n3. Expliquer pourquoi la ponction lombaire pratiquée entre L4 et L5 ne présente pas de risque de lésion de la moelle épinière.",
         "corrige_etapes": [
-          "Étape 1 : Le gyrus précentral gauche commande les mouvements volontaires de l'hémicorps controlatéral (droit) en raison de la décussation pyramidale (croisement des fibres motrices au niveau du bulbe rachidien), d'où l'hémiplégie droite.",
-          "Étape 2 : L'aire de Broca (située dans le lobe frontal gauche chez le droitier) est l'aire motrice de la parole. Sa destruction engendre une aphasie motrice (difficulté ou incapacité à articuler les mots malgré la compréhension intacte).",
-          "Étape 3 : Conclure sur la stricte spécialisation fonctionnelle et topographique du cortex cérébral."
+          "1. Nombre de renouvellements par $24\\text{ h}$ : $N = \\frac{500}{150} \\approx 3{,}3$ fois par jour.",
+          "2. Trajet : Ventricules latéraux ($V_1, V_2$) $\\rightarrow$ trous de Monro $\\rightarrow$ 3e ventricule ($V_3$) $\\rightarrow$ aqueduc de Sylvius $\\rightarrow$ 4e ventricule ($V_4$) $\\rightarrow$ espace sous-arachnoïdien et canal de l'épendyme.",
+          "3. Chez l'adulte, la moelle épinière s'arrête au niveau des vertèbres L1–L2 ; entre L4 et L5, le sac méningé ne contient plus que du LCR et les racines de la queue de cheval."
         ],
-        "necessite_schema": true,
-        "description_schema": "Schéma latéral de l'hémisphère cérébral gauche indiquant l'aire motrice primaire, l'aire de Broca et le sens de commande controlatéral."
+        "necessite_schema": false
       },
       {
         "numero": 4,
-        "type": "Sujet_Examen",
-        "titre": "Synthèse sur l'organisation structurale et fonctionnelle de l'encéphale",
-        "enonce": "Dans le cadre de l'épreuve de SVT au Baccalauréat sénégalais, un candidat est invité à disserter sur l'organisation générale de l'encéphale humain. Rédigez une synthèse structurée abordant : 1) Les trois grandes parties encéphaliques et leurs rôles généraux ; 2) La répartition comparée de la substance grise et de la substance blanche entre le cerveau et la moelle épinière ; 3) Le rôle du système de protection méningé.",
+        "type": "Approfondissement",
+        "titre": "Diagnostic clinique : trois patients, trois lésions corticales",
+        "enonce": "Trois patients dont les organes sensoriels et les muscles sont intacts présentent :\n- Patient 1 : hémiplégie droite et parole très lente/hachée, mais compréhension intacte.\n- Patient 2 : cécité totale malgré des yeux et nerfs optiques sains.\n- Patient 3 : parole fluide mais incohérente et perte de compréhension orale.\nIdentifier pour chaque patient le lobe et les aires corticales probablement lésés.",
         "corrige_etapes": [
-          "Introduction : Définir l'encéphale comme le centre supérieur du système nerveux central, abrité dans la boîte crânienne.",
-          "Développement - Partie 1 : Décrire le cerveau (intégration supérieure, sensoriel, moteur), le cervelet (coordination et équilibre) et le tronc cérébral (fonctions vitales automatiques et passage des voies nerveuses).",
-          "Développement - Partie 2 : Comparer la disposition tissulaire. Cerveau : substance grise en périphérie (cortex) et noyaux profonds, substance blanche centrale. Moelle épinière : substance grise en forme de papillon au centre, substance blanche en périphérie.",
-          "Développement - Partie 3 : Exposer le rôle protecteur de la boîte crânienne, des trois méninges (dure-mère, arachnoïde, pie-mère) et du liquide céphalo-rachidien.",
-          "Conclusion : Résumer l'interdépendance de ces structures pour garantir l'homéostasie et les facultés cognitives de l'organisme."
+          "Patient 1 : lobe frontal GAUCHE — aire motrice primaire (hémiplégie droite controlatérale) et aire de Broca (aphasie motrice avec compréhension intacte).",
+          "Patient 2 : lobe occipital (bilatéral) — aire visuelle primaire (cécité corticale).",
+          "Patient 3 : lobe temporal GAUCHE — aire de Wernicke (aphasie sensorielle de compréhension)."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 5,
+        "type": "Sujet_Examen",
+        "titre": "Type BAC S2 — Maîtrise des connaissances : protection et organisation de l'encéphale",
+        "enonce": "Partie I — Maîtrise des connaissances (Type BAC S2, 6 points).\nDans un exposé clair et structuré, illustré par un schéma annoté des enveloppes protectrices de l'encéphale :\n1. Présenter le triple système de protection qui préserve l'intégrité mécanique et biologique de l'encéphale.\n2. Décrire la dualité structurale de l'encéphale (substance grise / substance blanche) et l'organisation fonctionnelle des aires corticales.",
+        "corrige_etapes": [
+          "Introduction : Définir l'encéphale (cerveau, cervelet, tronc cérébral), rappeler sa fragilité et annoncer le plan.",
+          "I. Triple protection : (1) Boîte crânienne osseuse rigide ; (2) Les 3 méninges de l'extérieur vers l'intérieur : dure-mère (fibreuse), arachnoïde (toile conjonctive), pie-mère (nourricière très vascularisée) + schéma annoté ; (3) Liquide céphalo-rachidien (LCR) dans les ventricules et l'espace sous-arachnoïdien (amortisseur, allègement à ~50 g, échanges métaboliques).",
+          "II. Dualité structurale et aires corticales : Substance grise périphérique (cortex) + noyaux gris centraux (corps cellulaires = intégration) vs substance blanche centrale (corps calleux, faisceaux myélinisés = conduction), disposition inversée dans la moelle. Cartographie en 4 lobes : aires sensitives (pariétal, occipital, temporal), aire motrice primaire (frontal avant Rolando, controlatérale, homoncule de Penfield) et aires associatives (Broca, Wernicke).",
+          "Conclusion : Protection maximale et spécialisation corticale en réseau font de l'encéphale le centre de commande supérieur de l'organisme."
+        ],
+        "necessite_schema": true,
+        "description_schema": "Schéma en coupe des enveloppes protectrices de l'encéphale."
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Type BAC S2 — Exploitation de documents : analyse de LCR et IRMf",
+        "enonce": "Partie II — Compétences méthodologiques (Type BAC S2).\nDurant la saison sèche au Sénégal, un lycéen présente fièvre à $39{,}8\\,^\\circ\\text{C}$, maux de tête violents et raideur de la nuque. La ponction lombaire révèle un LCR trouble contenant $1800\\text{ polynucléaires/mm}^3$ (normale $< 5$), une glycorachie à $0{,}15\\text{ g/L}$ (normale $0{,}6\\text{ g/L}$) et une protéinorachie à $2{,}1\\text{ g/L}$ (normale $0{,}3\\text{ g/L}$).\n1. Identifier la pathologie et justifier chacune des trois anomalies biologiques du LCR.\n2. Rappeler par quel moyen de santé publique on prévient les épidémies de cette maladie en Afrique de l'Ouest.",
+        "corrige_etapes": [
+          "1. Il s'agit d'une méningite bactérienne aiguë. L'aspect trouble et les $1800\\text{ polynucléaires/mm}^3$ traduisent une réaction inflammatoire immunitaire intense dans les méninges ; la chute du glucose ($0{,}15\\text{ g/L}$) résulte de sa consommation par les bactéries et leucocytes ; la hausse des protéines ($2{,}1\\text{ g/L}$) traduit l'altération inflammatoire de la barrière hémato-encéphalique.",
+          "2. La prévention repose sur la vaccination contre les méningocoques et pneumocoques, complétée par le diagnostic précoce et l'antibiothérapie d'urgence."
         ],
         "necessite_schema": false
       }
     ],
     "quiz": [
       {
-        "question": "Quelle est la structure anatomique qui relie directement la moelle épinière au reste de l'encéphale ?",
+        "question": "Parmi les éléments suivants, lequel NE fait PAS partie de l'encéphale ?",
         "options": [
           "Le cervelet",
-          "Le tronc cérébral",
-          "Le corps calleux",
-          "Le cortex pariétal"
+          "Le bulbe rachidien",
+          "La moelle épinière",
+          "Le diencéphale"
         ],
-        "correctIndex": 1,
-        "explanation": "Le tronc cérébral est le carrefour anatomique reliant la moelle épinière au cerveau et au cervelet, hébergeant les centres régulateurs des fonctions vitales."
+        "correctIndex": 2,
+        "explanation": "L'encéphale comprend cerveau, cervelet et tronc cérébral ; la moelle épinière le prolonge dans le canal rachidien."
       },
       {
-        "question": "Où se situe principalement la substance grise dans les hémisphères cérébraux ?",
+        "question": "Quel est l'ordre exact des méninges de l'os crânien (extérieur) vers le cerveau (intérieur) ?",
         "options": [
-          "Au centre, formant un H",
-          "En périphérie, formant le cortex",
-          "Exclusivement dans le tronc cérébral",
-          "Uniquement dans le corps calleux"
+          "Pie-mère → Arachnoïde → Dure-mère",
+          "Arachnoïde → Dure-mère → Pie-mère",
+          "Dure-mère → Arachnoïde → Pie-mère",
+          "Dure-mère → Pie-mère → Arachnoïde"
         ],
-        "correctIndex": 1,
-        "explanation": "Dans les hémisphères cérébraux et le cervelet, la substance grise forme une couche périphérique externe appelée cortex cérébral."
+        "correctIndex": 2,
+        "explanation": "De l'extérieur vers l'intérieur : Dure-mère → Arachnoïde → Espace sous-arachnoïdien (LCR) → Pie-mère."
       },
       {
-        "question": "Quel est le rôle principal du cervelet ?",
-        "options": [
-          "La production des hormones hypophysaires",
-          "La coordination des mouvements volontaires et l'équilibre",
-          "L'intégration exclusive du langage parlé",
-          "La sécrétion directe du sang"
-        ],
-        "correctIndex": 1,
-        "explanation": "Le cervelet est spécialisé dans la coordination fine des mouvements et le maintien de la posture et de l'équilibre."
-      },
-      {
-        "question": "Comment s'appelle l'enveloppe méningée la plus interne, collée au tissu nerveux de l'encéphale ?",
+        "question": "Quelle méninge est richement vascularisée et nourrit directement le cortex cérébral ?",
         "options": [
           "La dure-mère",
           "L'arachnoïde",
           "La pie-mère",
-          "Le périoste"
+          "La boîte crânienne"
         ],
         "correctIndex": 2,
-        "explanation": "La pie-mère est la méninge la plus interne, fine et richement vascularisée, qui épouse tous les reliefs du cortex."
+        "explanation": "La pie-mère, membrane interne très fine, porte les capillaires nourriciers qui épousent les circonvolutions."
       },
       {
-        "question": "Où circule précisément le liquide céphalo-rachidien (LCR) protecteur ?",
+        "question": "Quel est le rôle principal du corps calleux visible en coupe sagittale ?",
         "options": [
-          "Dans l'espace épidural",
-          "Dans l'espace sous-arachnoïdien",
-          "À l'intérieur des axones myélinisés",
-          "Directement dans les capillaires sanguins du cortex"
+          "Sécréter le liquide céphalo-rachidien",
+          "Relier les deux hémisphères cérébraux par des fibres myélinisées",
+          "Sécréter les hormones hypophysaires",
+          "Réguler directement la fréquence cardiaque"
         ],
         "correctIndex": 1,
-        "explanation": "Le LCR circule dans les ventricules cérébraux et dans l'espace sous-arachnoïdien situé entre l'arachnoïde et la pie-mère."
+        "explanation": "Le corps calleux est une épaisse commissure de substance blanche reliant l'hémisphère gauche et l'hémisphère droit."
       },
       {
-        "question": "Quelle structure commissurale relie les deux hémisphères cérébraux entre eux ?",
+        "question": "Quel conduit relie le troisième ventricule (V3) au quatrième ventricule (V4) ?",
         "options": [
-          "Le tronc cérébral",
+          "Les trous de Monro",
+          "Le canal de l'épendyme",
+          "L'aqueduc de Sylvius",
+          "La scissure de Rolando"
+        ],
+        "correctIndex": 2,
+        "explanation": "L'aqueduc de Sylvius traverse les pédoncules cérébraux entre V3 et V4."
+      },
+      {
+        "question": "Sur quelle face de l'encéphale observe-t-on le chiasma optique et l'hypophyse ?",
+        "options": [
+          "La face dorsale",
+          "La face ventrale",
+          "Uniquement dans le cervelet",
+          "Dans la moelle épinière"
+        ],
+        "correctIndex": 1,
+        "explanation": "Les bulbes olfactifs, le chiasma optique, l'hypophyse et l'émergence des 12 paires de nerfs crâniens sont visibles sur la face ventrale."
+      },
+      {
+        "question": "Comment appelle-t-on le motif ramifié de la substance blanche visible dans le cervelet en coupe sagittale ?",
+        "options": [
           "Le corps calleux",
-          "La scissure de Rolando",
-          "Le bulbe rachidien"
+          "L'arbre de vie",
+          "Le trigone",
+          "L'homoncule"
         ],
         "correctIndex": 1,
-        "explanation": "Le corps calleux est un faisceau massif de fibres blanches commissurales assurant la communication interhémisphérique."
+        "explanation": "En coupe sagittale, la substance blanche interne du cervelet se ramifie dans le cortex gris en formant « l'arbre de vie »."
+      },
+      {
+        "question": "Que signifie la « dualité structurale » de l'encéphale ?",
+        "options": [
+          "La présence de deux hémisphères",
+          "La présence de substance grise (corps cellulaires) et de substance blanche (fibres myélinisées)",
+          "La présence de deux yeux",
+          "L'existence de deux méninges"
+        ],
+        "correctIndex": 1,
+        "explanation": "La dualité structurale désigne la coexistence de la substance grise (traitement) et de la substance blanche (conduction)."
+      },
+      {
+        "question": "Où se situe l'aire motrice primaire sur le cortex cérébral ?",
+        "options": [
+          "Dans le lobe occipital",
+          "Dans le lobe pariétal, en arrière de la scissure de Rolando",
+          "Dans le lobe frontal, en avant de la scissure de Rolando",
+          "Dans le lobe temporal"
+        ],
+        "correctIndex": 2,
+        "explanation": "L'aire motrice primaire occupe la circonvolution frontale ascendante, juste devant la scissure de Rolando."
+      },
+      {
+        "question": "Une lésion bilatérale du lobe occipital provoque :",
+        "options": [
+          "Une hémiplégie",
+          "Une cécité corticale malgré des yeux intacts",
+          "Une surdité",
+          "Une perte d'équilibre"
+        ],
+        "correctIndex": 1,
+        "explanation": "Le lobe occipital renferme l'aire visuelle primaire."
+      },
+      {
+        "question": "Un patient droitier comprend parfaitement ce qu'on lui dit mais ne peut plus articuler des phrases. Quelle aire est atteinte ?",
+        "options": [
+          "Aire de Wernicke",
+          "Aire de Broca (lobe frontal gauche)",
+          "Cervelet",
+          "Thalamus"
+        ],
+        "correctIndex": 1,
+        "explanation": "L'aire de Broca assure la production motrice du langage articulé."
+      },
+      {
+        "question": "Pourquoi réalise-t-on une ponction lombaire entre L4 et L5 pour diagnostiquer une méningite ?",
+        "options": [
+          "Parce que le cerveau descend jusqu'en L4",
+          "Parce que la moelle épinière s'arrête en L1–L2, évitant tout risque de la blesser",
+          "Parce que le LCR ne circule pas dans le crâne",
+          "Parce qu'il n'y a pas de méninges en L4–L5"
+        ],
+        "correctIndex": 1,
+        "explanation": "En dessous de L2, le sac méningé contient du LCR sans moelle épinière."
       }
     ],
     "fiche_memo": [
-      "L'encéphale se compose de trois parties majeures : le cerveau, le cervelet et le tronc cérébral.",
-      "La substance grise cérébrale forme le cortex en surface et des noyaux gris profonds, constitués de corps cellulaires neuronaux.",
-      "La substance blanche occupe la position centrale et est formée d'axones myélinisés assurant la conduction des messages.",
-      "Le système de protection de l'encéphale comprend la boîte crânienne, les trois méninges (dure-mère, arachnoïde, pie-mère) et le LCR.",
-      "Le liquide céphalo-rachidien (LCR) assure l'amortissement des chocs mécaniques et la flottabilité de l'encéphale.",
-      "Les aires corticales se subdivisent en aires sensitives, motrices et associatives spécialisées."
+      "Encéphale (boîte crânienne) = Cerveau (hémisphères + diencéphale) + Cervelet (coordination, équilibre) + Tronc cérébral (pédoncules, protubérance annulaire, bulbe rachidien : centres vitaux).",
+      "Triple protection : Boîte crânienne + 3 méninges (Dure-mère, Arachnoïde, Pie-mère nourricière) + LCR (~150 mL dans l'espace sous-arachnoïdien et les ventricules).",
+      "Face dorsale : hémisphères plissés (circonvolutions, scissure interhémisphérique), cervelet (vermis + lobes), bulbe. Face ventrale : lobes olfactifs, chiasma optique, hypophyse, tronc cérébral et 12 paires de nerfs crâniens.",
+      "Coupe sagittale : corps calleux, trigone, thalamus, hypothalamus, hypophyse, ventricules V1–V4 reliés par l'aqueduc de Sylvius, cervelet (arbre de vie).",
+      "Dualité structurale : substance grise périphérique (cortex + noyaux gris = corps cellulaires) et substance blanche centrale (fibres myélinisées) — disposition inversée dans la moelle épinière.",
+      "Aires corticales : Motrice (frontal avant Rolando), Somesthésique (pariétal arrière Rolando), Visuelle (occipital), Auditive (temporal) ; Langage : Broca (production) et Wernicke (compréhension)."
     ],
     "lexique": [
       {
         "terme": "Encéphale",
-        "definition": "Ensemble des centres nerveux supérieurs situés dans la boîte crânienne, comprenant le cerveau, le cervelet et le tronc cérébral."
-      },
-      {
-        "terme": "Cortex cérébral",
-        "definition": "Couche externe de substance grise recouvrant les hémisphères cérébraux, siège des fonctions nerveuses supérieures."
-      },
-      {
-        "terme": "Substance blanche",
-        "definition": "Tissu nerveux central constitué essentiellement d'axones myélinisés, responsable de la transmission des signaux entre les différentes régions."
+        "definition": "Partie du système nerveux central contenue dans la boîte crânienne (cerveau, cervelet, tronc cérébral)."
       },
       {
         "terme": "Méninges",
-        "definition": "Ensembles de trois membranes protectrices (dure-mère, arachnoïde, pie-mère) enveloppant le système nerveux central."
+        "definition": "Les trois membranes qui enveloppent l'encéphale et la moelle épinière : dure-mère, arachnoïde et pie-mère."
       },
       {
         "terme": "Liquide céphalo-rachidien (LCR)",
-        "definition": "Liquide biologique limpide circulant dans les ventricules et l'espace sous-arachnoïdien, assurant protection et nutrition."
+        "definition": "Liquide clair et stérile qui entoure et remplit les cavités du système nerveux central."
       },
       {
-        "terme": "Tronc cérébral",
-        "definition": "Structure basale de l'encéphale reliant la moelle épinière au cerveau, régulant les fonctions végétatives vitales."
+        "terme": "Circonvolution",
+        "definition": "Repli sinueux de la surface du cerveau, délimité par des sillons."
       },
       {
-        "terme": "Cervelet",
-        "definition": "Organe encéphalique postérieur intervenant dans la coordination motrice, la proprioception et l'équilibre."
+        "terme": "Cortex",
+        "definition": "Couche superficielle de substance grise du cerveau ou du cervelet."
+      },
+      {
+        "terme": "Corps calleux",
+        "definition": "Épaisse lame de substance blanche qui relie les deux hémisphères cérébraux."
+      },
+      {
+        "terme": "Ventricules",
+        "definition": "Cavités internes communicantes de l'encéphale, remplies de liquide céphalo-rachidien."
+      },
+      {
+        "terme": "Dualité structurale",
+        "definition": "Présence de deux substances distinctes : grise (corps cellulaires) et blanche (fibres myélinisées)."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Protection",
+        "front": "Citer dans l'ordre (extérieur → intérieur) les enveloppes protectrices de l'encéphale.",
+        "back": "Cuir chevelu → Os du crâne → Dure-mère → Arachnoïde → Espace sous-arachnoïdien (LCR) → Pie-mère → Cerveau."
+      },
+      {
+        "tag": "Anatomie",
+        "front": "Quelles sont les trois grandes parties de l'encéphale et leurs rôles majeurs ?",
+        "back": "Cerveau (sensibilité consciente, motricité volontaire, pensée), Cervelet (coordination et équilibre), Tronc cérébral (carrefour nerveux et centres vitaux cardiaque/respiratoire)."
+      },
+      {
+        "tag": "Face ventrale",
+        "front": "Quelles structures essentielles sont visibles uniquement sur la face ventrale de l'encéphale ?",
+        "back": "Les lobes olfactifs, le chiasma optique, l'hypophyse, les pédoncules cérébraux, la protubérance annulaire et l'émergence des 12 paires de nerfs crâniens."
+      },
+      {
+        "tag": "Ventricules",
+        "front": "Quel est le trajet du LCR dans les cavités internes de l'encéphale ?",
+        "back": "Ventricules latéraux (V1, V2) → trous de Monro → 3e ventricule (V3) → aqueduc de Sylvius → 4e ventricule (V4) → espace sous-arachnoïdien et canal de l'épendyme."
+      },
+      {
+        "tag": "Dualité",
+        "front": "Quelle différence de disposition oppose l'encéphale à la moelle épinière ?",
+        "back": "Dans l'encéphale, la substance grise est périphérique (cortex) + noyaux profonds et la substance blanche est centrale. Dans la moelle épinière, la substance grise est centrale (en H) et la substance blanche est périphérique."
+      },
+      {
+        "tag": "Santé",
+        "front": "Qu'est-ce que la méningite et comment établit-on son diagnostic de certitude ?",
+        "back": "Inflammation bactérienne ou virale des méninges (fréquente en Afrique de l'Ouest). Diagnostic par ponction lombaire entre L4 et L5 (analyse du LCR)."
       }
     ],
     "metadata_future": {
       "wolof_pret": false
-    },
-    "partie": "Programme officiel",
-    "resume_court": "Étude approfondie de l'organisation anatomique et fonctionnelle de l'encéphale humain, mettant en évidence ses trois subdivisions (cerveau, cervelet, tronc cérébral), la disposition de la substance grise et blanche, ainsi que ses systèmes de protection méningés et liquidiens."
+    }
   },
   {
     "id": "tle-svt-02-moelle-epiniere",
     "niveau": "terminale",
     "serie": "S1, S2",
     "matiere": "svt",
+    "partie": "Partie 1 · Relations avec le milieu extérieur et Neurophysiologie",
     "numero_chapitre": 2,
     "titre_chapitre": "Organisation de la moelle épinière",
+    "resume_court": "Anatomie macroscopique et coupe transversale de la moelle épinière, nerfs rachidiens et racines (postérieure à ganglion spinal, antérieure), expériences historiques de Bell et Magendie, dégénérescence wallérienne et rôle de centre réflexe et de conducteur.",
     "duree_heures": 4.5,
     "objectifs_pedagogiques": [
-      "Décrire la coupe transversale de la moelle épinière (corne dorsale/ventrale, canal de l'épendyme)",
-      "Interpréter les expériences historiques de Bell et Magendie sur les racines rachidiennes",
-      "Localiser le ganglion spinal et le caractère mixte du nerf rachidien",
-      "Comprendre l'arc réflexe médullaire et le rôle de la substance grise et blanche"
+      "Situer la moelle épinière dans le canal rachidien et décrire ses systèmes de protection (colonne vertébrale, méninges rachidiennes, LCR).",
+      "Réaliser et annoter le schéma d'une coupe transversale de la moelle épinière (substance grise centrale en H, substance blanche périphérique, sillons, canal de l'épendyme, racines et nerf rachidien).",
+      "Analyser et interpréter les expériences historiques de Bell et Magendie (sections et stimulations des racines rachidiennes) pour établir le rôle sensitif de la racine dorsale et moteur de la racine ventrale.",
+      "Localiser les corps cellulaires des neurones sensitifs (ganglion spinal) et moteurs (corne antérieure) grâce aux expériences de dégénérescence wallérienne.",
+      "Expliquer le double rôle physiologique de la moelle épinière : organe conducteur et centre nerveux réflexe."
     ],
     "prerequis": [
-      "Structure générale du neurone (corps cellulaire, dendrites, axone)",
-      "Notion de message nerveux et de potentiel d'action",
-      "Organisation générale du système nerveux central et périphérique"
+      "Organisation générale de l'encéphale et du système nerveux central (Chapitre 1).",
+      "Composition cellulaire de la substance grise et de la substance blanche.",
+      "Notions de stimulus, récepteur sensoriel, nerf et organe effecteur (muscle)."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Comment est disposée la substance grise sur une coupe transversale de la moelle épinière ?",
+        "choices": [
+          "En périphérie sous forme d'un cortex plissé",
+          "Au centre, en forme de papillon ou de lettre H, entourée par la substance blanche",
+          "Uniquement dans les racines postérieures",
+          "Exclusivement autour de la dure-mère"
+        ],
+        "answerIndex": 1,
+        "explanation": "Contrairement au cerveau, la moelle épinière possède une substance grise centrale en forme de H (ou papillon) et une substance blanche périphérique."
+      },
+      {
+        "question": "Quelle structure anatomique permet de reconnaître immédiatement la racine postérieure (dorsale) d'un nerf rachidien ?",
+        "choices": [
+          "L'absence totale de fibres nerveuses",
+          "La présence d'un renflement appelé ganglion spinal",
+          "Sa fusion directe avec le cervelet",
+          "Sa couleur exclusivement verte"
+        ],
+        "answerIndex": 1,
+        "explanation": "La racine dorsale (postérieure) porte un renflement caractéristique, le ganglion spinal, qui renferme les corps cellulaires des neurones sensitifs en T."
+      },
+      {
+        "question": "Selon les expériences de Bell et Magendie, la section de la racine antérieure (ventrale) d'un nerf rachidien provoque :",
+        "choices": [
+          "Une perte de sensibilité sans paralysie",
+          "Une paralysie des muscles innervés sans perte de sensibilité",
+          "Une perte simultanée de la sensibilité et de la motricité",
+          "Aucun trouble particulier"
+        ],
+        "answerIndex": 1,
+        "explanation": "La racine ventrale contient uniquement des fibres motrices (efférentes) : sa section entraîne une paralysie motrice tandis que la sensibilité (véhiculée par la racine dorsale) reste intacte."
+      }
     ],
     "sections": [
       {
-        "titre": "1. Macroscopie et topographie de la moelle épinière",
-        "explication_complete": [
-          "La moelle épinière est une portion du système nerveux central (SNC) logée et protégée dans le canal vertébral. Elle s'étend du trou occipital jusqu'à la première ou deuxième vertèbre lombaire chez l'adulte, où elle se prolonge par le filum terminal.",
-          "En coupe transversale, l'observation macroscopique de la moelle épinière met en évidence une organisation architecturale remarquable caractérisée par une symétrie bilatérale parfaite. On y distingue deux régions colorimétriquement et histologiquement distinctes : la substance blanche périphérique et la substance grise centrale.",
-          "La substance blanche entoure la substance grise et doit sa couleur à la forte concentration de fibres nerveuses myélinisées ascendantes et descendantes. Elle est divisée en cordons (antérieur, latéral et postérieur) par des sillons : le sillon médian antérieur, profond, et le sillon médian postérieur, moins marqué.",
-          "La substance grise, située au centre, affecte la forme d'un papillon ou de la lettre H majuscule. Elle est constituée des corps cellulaires des neurones, de dendrites, de névroglie et d'axones amyélinisés. Elle présente des prolongements appelés cornes : deux cornes ventrales (antérieures), larges et motrices, et deux cornes dorsales (postérieures), effilées et sensitives. Au centre de cette substance grise se trouve le canal de l'épendyme, vestige du tube neural primitif, rempli de liquide céphalo-rachidien (LCR)."
-        ],
-        "encadres": [
+        "titre": "1. Topographie, protection et anatomie externe de la moelle épinière",
+        "sous_sections": [
           {
-            "type": "REGLE",
-            "titre": "Loi de disposition de la substance nerveuse dans la moelle",
-            "contenu": "Contrairement à l'encéphale où la substance grise est périphérique (cortex) et la substance blanche centrale, la moelle épinière présente une disposition inverse : la substance grise est centrale et la substance blanche est périphérique."
+            "numero": "1.1",
+            "titre": "Situation dans le canal rachidien et moyens de protection",
+            "explication_complete": [
+              "La moelle épinière est un long cordon nerveux blanchâtre, cylindrique et légèrement aplati d'avant en arrière, qui prolonge le bulbe rachidien à partir du trou occipital. Chez l'adulte humain, elle mesure environ $42$ à $45\\text{ cm}$ de long pour un diamètre moyen de $1\\text{ cm}$ et une masse d'environ $30\\text{ g}$. Elle présente deux renflements correspondant aux zones d'émergence des nerfs destinés aux membres : le renflement cervical (membres supérieurs) et le renflement lombaire (membres inférieurs).",
+              "Elle ne descend pas jusqu'au bas de la colonne vertébrale : elle s'arrête au niveau du disque intervertébral entre la 1re et la 2e vertèbre lombaire (L1–L2), en formant le cône médullaire, prolongé par un filament conjonctif non nerveux (le filum terminal) entouré d'un faisceau de racines nerveuses descendantes appelé la queue de cheval.",
+              "Tout comme l'encéphale, la moelle épinière bénéficie d'un triple système de protection : (1) une protection osseuse rigide mais articulée assurée par le canal rachidien formé par l'empilement des vertèbres (colonne vertébrale) ; (2) une protection membraneuse assurée par les trois méninges rachidiennes (de l'extérieur vers l'intérieur : dure-mère, arachnoïde et pie-mère), séparées de l'os vertébral par un espace épidural riche en graisse et en veines (site de l'anesthésie péridurale) ; (3) une protection hydraulique assurée par le liquide céphalo-rachidien (LCR) circulant dans l'espace sous-arachnoïdien et dans le fin canal central de l'épendyme."
+            ],
+            "formules": [
+              "L_{\\text{moelle}} \\approx 45\\text{ cm} \\quad | \\quad \\text{Arrêt anatomique : } L_1 - L_2 \\quad | \\quad \\text{Nerfs rachidiens} = 31\\text{ paires}"
+            ],
+            "tableau": {
+              "titre": "Répartition des 31 paires de nerfs rachidiens (spinaux) chez l'Homme",
+              "colonnes": [
+                "Région vertébrale",
+                "Nombre de paires",
+                "Territoires principalement innervés"
+              ],
+              "lignes": [
+                [
+                  "Cervicale (C1–C8)",
+                  "8 paires",
+                  "Cou, diaphragme (nerf phrénique), membres supérieurs"
+                ],
+                [
+                  "Thoracique / Dorsale (T1–T12)",
+                  "12 paires",
+                  "Cage thoracique, muscles intercostaux, paroi abdominale"
+                ],
+                [
+                  "Lombaire (L1–L5)",
+                  "5 paires",
+                  "Bassin, face antérieure et interne des membres inférieurs"
+                ],
+                [
+                  "Sacrée (S1–S5)",
+                  "5 paires",
+                  "Face postérieure des membres inférieurs (nerf sciatique), périnée"
+                ],
+                [
+                  "Coccygienne (Co1)",
+                  "1 paire",
+                  "Région coccygienne"
+                ]
+              ]
+            },
+            "methode": {
+              "titre": "Comparer la protection de l'encéphale et de la moelle épinière",
+              "etapes": [
+                "Identifier les points communs : triple protection (os + 3 méninges Dure-mère / Arachnoïde / Pie-mère + LCR dans l'espace sous-arachnoïdien).",
+                "Noter les deux différences majeures : (a) l'os est immobile pour l'encéphale (crâne) mais articulé pour la moelle (vertèbres) ; (b) la dure-mère rachidienne n'est pas accolée à l'os (présence de l'espace épidural graisseux amortisseur)."
+              ]
+            },
+            "exemple_resolu": {
+              "titre": "Conséquences du niveau d'une fracture vertébrale",
+              "enonce": "Lors d'un accident de la circulation sur la route de Mbour, un patient subit une section complète de la moelle épinière au niveau thoracique T10, tandis qu'un second patient subit une section au niveau cervical C5. Comparer les déficits moteurs attendus chez ces deux patients.",
+              "etapes": [
+                "Les commandes motrices volontaires descendent de l'encéphale par la moelle épinière pour rejoindre les nerfs rachidiens situés en dessous.",
+                "En cas de section en T10 (sous le renflement cervical), les membres supérieurs (commandés par C5–T1) restent intacts, mais les membres inférieurs sont paralysés : c'est une paraplégie.",
+                "En cas de section en C5 (au-dessus ou au début du renflement cervical), les quatre membres sont privés des commandes descendantes : c'est une tétraplégie."
+              ],
+              "conclusion": "Plus la lésion médullaire est haute (proche de l'encéphale), plus l'étendue des territoires paralysés et insensibles sous la lésion est importante."
+            },
+            "attention": {
+              "titre": "31 paires de nerfs rachidiens vs 12 paires de nerfs crâniens",
+              "contenu": "Ne pas confondre les 12 paires de nerfs crâniens (reliés à l'encéphale) et les 31 paires de nerfs rachidiens ou spinaux (reliés symétriquement à la moelle épinière)."
+            }
           },
           {
-            "type": "ATTENTION",
-            "titre": "Orientation anatomique de la coupe",
-            "contenu": "Sur une coupe transversale de moelle épinière, la face ventrale (antérieure) se reconnait par la présence du sillon médian antérieur qui est très profond et large, tandis que la face dorsale (postérieure) porte une cloison plus fine et le ganglion spinal sur les racines correspondantes."
+            "numero": "1.2",
+            "titre": "Structure d'une coupe transversale de la moelle épinière",
+            "explication_complete": [
+              "L'observation à la loupe binoculaire et au microscope optique d'une coupe transversale colorée de moelle épinière révèle une symétrie bilatérale remarquable divisée en deux moitiés (gauche et droite) par deux sillons médians :",
+              "- Le sillon médian postérieur (ou dorsal) : étroit, profond et fin, qui atteint presque la substance grise.",
+              "- Le sillon médian antérieur (ou ventral) : plus large, plus ouvert et moins profond.",
+              "Au centre se trouve la substance grise, dessinant une forme caractéristique en papillon ou en lettre H. Elle présente de chaque côté deux prolongements : la corne postérieure (dorsale), fine et effilée, qui se prolonge presque jusqu'à la périphérie ; et la corne antérieure (ventrale), plus large, massive et arrondie. Dans la région thoracique existe aussi une petite corne latérale (système végétatif). La barre horizontale du H (commissure grise) est percée en son centre par un très fin conduit contenant du LCR : le canal de l'épendyme.",
+              "À la périphérie, tout autour de la substance grise, s'étend la substance blanche, organisée en trois paires de cordons (cordons postérieurs, latéraux et antérieurs) formés de faisceaux d'axones myélinisés ascendants (voies sensitives vers l'encéphale) et descendants (voies motrices venant de l'encéphale).",
+              "De chaque côté de la moelle épinière se détachent deux racines qui se rejoignent rapidement au niveau du trou de conjugaison pour former un nerf rachidien unique : la racine postérieure (dorsale), reconnaissable à son renflement appelé ganglion spinal, et la racine antérieure (ventrale), dépourvue de ganglion."
+            ],
+            "formules": [
+              "\\text{Nerf rachidien (mixte)} = \\text{Racine dorsale (avec ganglion spinal)} + \\text{Racine ventrale (sans ganglion)}"
+            ],
+            "tableau": {
+              "titre": "Critères permettant d'orienter une coupe transversale de moelle épinière",
+              "colonnes": [
+                "Repère anatomique",
+                "Face dorsale (postérieure)",
+                "Face ventrale (antérieure)"
+              ],
+              "lignes": [
+                [
+                  "Sillon médian",
+                  "Étroit et profond",
+                  "Large et peu profond"
+                ],
+                [
+                  "Corne de substance grise",
+                  "Fine et effilée (corne postérieure)",
+                  "Large et massive (corne antérieure)"
+                ],
+                [
+                  "Racine nerveuse associée",
+                  "Racine postérieure portant le ganglion spinal",
+                  "Racine antérieure sans ganglion"
+                ]
+              ]
+            },
+            "methode": {
+              "titre": "Orientier et annoter sans erreur une coupe de moelle épinière au BAC",
+              "etapes": [
+                "Repérer d'abord le ganglion spinal sur une racine : il indique immédiatement la face DORSALE (postérieure).",
+                "Vérifier la cohérence avec les trois autres repères : sillon dorsal fin et profond + corne dorsale fine ; en face, sillon ventral large + corne ventrale massive.",
+                "Placer toujours les 10 légendes indispensables : sillon postérieur, sillon antérieur, substance blanche, substance grise, corne postérieure, corne antérieure, canal de l'épendyme, racine postérieure avec ganglion spinal, racine antérieure, nerf rachidien."
+              ]
+            },
+            "exemple_resolu": {
+              "titre": "Orientation d'une coupe microscopique sans racines visibles",
+              "enonce": "Sur une microphotographie de coupe transversale de moelle épinière de lapin, les racines ont été arrachées lors de la préparation. En haut du cliché, le sillon est étroit et profond et les cornes de substance grise sont effilées. En bas, le sillon est large et les cornes sont massives et riches en gros corps cellulaires étoilés. Orienter la coupe et identifier les gros corps cellulaires observés en bas.",
+              "etapes": [
+                "Le sillon étroit et profond et les cornes effilées caractérisent la face dorsale (postérieure), donc le haut du cliché est dorsal.",
+                "Le sillon large et les cornes massives caractérisent la face ventrale (antérieure), donc le bas du cliché est ventral.",
+                "Les gros corps cellulaires multipolaires étoilés situés dans la corne antérieure sont les corps cellulaires des motoneurones (neurones moteurs) dont les axones quittent la moelle par la racine antérieure."
+              ],
+              "conclusion": "La coupe est orientée face dorsale en haut, face ventrale en bas, et les gros neurones de la corne ventrale sont des motoneurones."
+            },
+            "attention": {
+              "titre": "Ne jamais inverser face dorsale et face ventrale",
+              "contenu": "Sur certains sujets d'examen, la coupe est présentée face ventrale en haut ! Ne jamais se fier à une position mémorisée par cœur : vérifier systématiquement le ganglion spinal, la forme des cornes et la largeur des sillons."
+            }
           }
-        ],
-        "formules": []
+        ]
       },
       {
-        "titre": "2. Structure microscopique et organisation des nerfs rachidiens",
-        "explication_complete": [
-          "Les nerfs rachidiens (ou spinaux) relient la moelle épinière aux différentes parties du corps. Chez l'être humain, on dénombre 31 paires de nerfs rachidiens. Chacun d'eux émerge de la moelle par deux racines distinctes : une racine dorsale (postérieure) et une racine ventrale (antérieure).",
-          "La racine dorsale est caractérisée par le renflement qu'elle présente sur son trajet, appelé ganglion spinal (ou ganglion rachidien). Ce ganglion contient les corps cellulaires des neurones en T ou neurones sensitifs primaires. La racine ventrale, quant à elle, ne possède aucun ganglion et est formée par les axones des motoneurones dont les corps cellulaires siègent dans la corne ventrale de la substance grise.",
-          "Juste après le ganglion spinal, les racines dorsale et ventrale fusionnent pour former le nerf rachidien unique. Cette union confère au nerf rachidien son caractère mixte, c'est-à-dire qu'il contient à la fois des fibres sensitives (afférentes) et des fibres motrices (efférentes).",
-          "Histologiquement, le nerf rachidien est un assemblage de faisceaux de fibres nerveuses entourés de gaines conjonctives successives : l'épinèvre qui enveloppe tout le nerf, le périnèvre qui isole chaque faisceau, et l'endomètre qui entoure chaque fibre nerveuse individuelle."
-        ],
-        "encadres": [
+        "titre": "2. Rôles des racines et du nerf rachidien : expériences de Bell et Magendie",
+        "sous_sections": [
           {
-            "type": "REGLE",
-            "titre": "Caractère mixte du nerf rachidien",
-            "contenu": "Le nerf rachidien est mixte car il résulte de la réunion de la racine dorsale (sensitive) et de la racine ventrale (motrice). Il conduit les messages nerveux sensitifs vers le SNC et les messages moteurs vers les effecteurs."
+            "numero": "2.1",
+            "titre": "Les expériences de section de Bell et Magendie (1822)",
+            "explication_complete": [
+              "Au début du XIXe siècle, Charles Bell (1811) puis François Magendie (1822) réalisèrent sur de jeunes chiens une série célèbre d'expériences de section puis d'excitation électrique des racines rachidiennes et du nerf rachidien afin de déterminer le rôle exact de chaque voie nerveuse.",
+              "Expérience 1 — Section du nerf rachidien (tronc commun) : la région du corps innervée par ce nerf perd immédiatement à la fois toute sensibilité (elle ne réagit plus au pincement) et toute motricité (les muscles correspondants sont paralysés). Conclusion : le nerf rachidien est un nerf mixte, contenant à la fois des fibres nerveuses sensitives et des fibres nerveuses motrices.",
+              "Expérience 2 — Section de la racine antérieure (ventrale) seule : les muscles innervés par le nerf rachidien sont totalement paralysés, mais la région cutanée correspondante conserve intacte sa sensibilité (l'animal réagit à la douleur par des cris ou des mouvements d'autres parties du corps). Conclusion : la racine antérieure est exclusivement motrice (elle ne véhicule que des messages moteurs).",
+              "Expérience 3 — Section de la racine postérieure (dorsale) seule (de part ou d'autre du ganglion spinal) : la région innervée devient totalement insensible (anesthésie), mais les muscles conservent leur motricité volontaire et réflexe (si l'animal est stimulé ailleurs). Conclusion : la racine postérieure est exclusivement sensitive (elle ne véhicule que des messages sensitifs)."
+            ],
+            "formules": [
+              "\\text{Loi de Bell-Magendie} : \\text{Racine dorsale} = \\text{Sensitive (afférente)} \\quad | \\quad \\text{Racine ventrale} = \\text{Motrice (efférente)}"
+            ],
+            "tableau": {
+              "titre": "Bilan des expériences de section de Bell et Magendie",
+              "colonnes": [
+                "Structure sectionnée",
+                "Sensibilité du territoire",
+                "Motricité des muscles",
+                "Conclusion fonctionnelle"
+              ],
+              "lignes": [
+                [
+                  "Nerf rachidien",
+                  "Abolie",
+                  "Abolie (paralysie)",
+                  "Le nerf rachidien est un nerf mixte (sensitif + moteur)"
+                ],
+                [
+                  "Racine antérieure (ventrale)",
+                  "Conservée",
+                  "Abolie (paralysie)",
+                  "La racine antérieure contient uniquement des fibres motrices"
+                ],
+                [
+                  "Racine postérieure (dorsale)",
+                  "Abolie",
+                  "Conservée",
+                  "La racine postérieure contient uniquement des fibres sensitives"
+                ]
+              ]
+            },
+            "methode": {
+              "titre": "Rédiger une analyse rigoureuse des expériences de Bell et Magendie",
+              "etapes": [
+                "Pour chaque expérience, séparer clairement : (1) le geste expérimental (section de telle racine), (2) l'observation précise (perte de sensibilité ou paralysie), (3) la déduction logique.",
+                "Toujours utiliser le vocabulaire exact : « fibres sensitives (afférentes) » pour la racine dorsale, « fibres motrices (efférentes) » pour la racine ventrale, et « nerf mixte » pour le nerf rachidien."
+              ]
+            },
+            "exemple_resolu": {
+              "titre": "Interprétation d'une double section controlatérale",
+              "enonce": "Chez un animal de laboratoire, on sectionne la racine postérieure droite et la racine antérieure gauche correspondant aux deux pattes postérieures. Décrire les réactions observées lorsqu'on pince : (a) la patte droite ; (b) la patte gauche.",
+              "etapes": [
+                "(a) Pincement de la patte droite : la racine postérieure droite (sensitive) étant coupée, aucun message nerveux sensitif ne parvient à la moelle épinière. L'animal ne ressent rien et ne fait aucun mouvement.",
+                "(b) Pincement de la patte gauche : la racine postérieure gauche est intacte, donc le message sensitif atteint la moelle épinière et monte jusqu'à l'encéphale (l'animal ressent la douleur). En revanche, la racine antérieure gauche (motrice) étant coupée, la patte gauche est paralysée et ne peut pas se retirer ; seule la patte droite (dont la racine motrice est intacte) peut bouger par réflexe croisé."
+              ],
+              "conclusion": "Cet exercice démontre que la sensibilité dépend de la racine dorsale et l'exécution motrice de la racine ventrale."
+            },
+            "attention": {
+              "titre": "Sens de conduction : afférent vs efférent",
+              "contenu": "Un message sensitif est AFFÉRENT (il arrive vers le centre nerveux par la racine dorsale). Un message moteur est EFFÉRENT (il sort du centre nerveux vers le muscle par la racine ventrale)."
+            }
           },
           {
-            "type": "METHODE",
-            "titre": "Identification histologique des structures médullaires",
-            "contenu": "Pour identifier les structures sur une microphotographie : repérer le canal de l'épendyme au centre du H gris. Les branches orientées vers le haut et l'arrière sont les cornes dorsales ; les branches larges orientées vers le bas et l'avant sont les cornes ventrales."
+            "numero": "2.2",
+            "titre": "Expériences d'excitation des bouts centraux et périphériques",
+            "explication_complete": [
+              "Pour préciser non seulement la nature des fibres mais aussi le sens de propagation de l'influx nerveux dans chaque racine, Magendie a complété les sections par des stimulations électriques sur les deux extrémités sectionnées : le bout central (encore relié à la moelle épinière) et le bout périphérique (relié au nerf rachidien et aux organes).",
+              "1. Après section de la racine antérieure (ventrale) :",
+              "- Stimulation du bout périphérique : provoque immédiatement une contraction vigoureuse des muscles innervés. L'influx nerveux moteur circule donc de la moelle vers le muscle (sens centrifuge / efférent).",
+              "- Stimulation du bout central : ne provoque aucun effet (ni contraction, ni sensation de douleur). L'influx ne remonte pas vers la moelle par cette racine.",
+              "2. Après section de la racine postérieure (dorsale) :",
+              "- Stimulation du bout périphérique : ne produit aucun effet (ni mouvement, ni sensation), car l'influx ne peut pas se propager vers les muscles par cette racine.",
+              "- Stimulation du bout central : provoque une vive réaction de douleur (cris, agitation) et éventuellement un mouvement réflexe des muscles dont la racine ventrale est intacte. L'influx nerveux sensitif circule donc de la périphérie vers la moelle épinière (sens centripète / afférent)."
+            ],
+            "formules": [
+              "\\text{Sens du message} : \\text{Récepteur} \\xrightarrow{\\text{Racine dorsale (centripète)}} \\text{Moelle} \\xrightarrow{\\text{Racine ventrale (centrifuge)}} \\text{Muscle}"
+            ],
+            "tableau": {
+              "titre": "Résultats des stimulations des bouts centraux et périphériques (Bell et Magendie)",
+              "colonnes": [
+                "Racine sectionnée",
+                "Stimulation du bout périphérique",
+                "Stimulation du bout central",
+                "Sens de conduction démontré"
+              ],
+              "lignes": [
+                [
+                  "Racine antérieure (ventrale)",
+                  "Contraction musculaire",
+                  "Aucun effet",
+                  "Centrifuge (efférent) : moelle → muscle"
+                ],
+                [
+                  "Racine postérieure (dorsale)",
+                  "Aucun effet",
+                  "Douleur + réaction réflexe",
+                  "Centripète (afférent) : récepteur → moelle"
+                ]
+              ]
+            },
+            "demonstration": {
+              "titre": "Pourquoi la stimulation du bout central de la racine dorsale déclenche-t-elle aussi un mouvement ?",
+              "etapes": [
+                "La stimulation électrique du bout central de la racine dorsale fait naître des potentiels d'action qui pénètrent dans la corne dorsale de la moelle épinière.",
+                "Dans la substance grise, ces messages activent à la fois des voies ascendantes vers l'encéphale (d'où la perception de douleur) et, via des synapses, les motoneurones de la corne ventrale.",
+                "La racine ventrale étant intacte, les motoneurones envoient un message moteur efférent au muscle, produisant une contraction réflexe."
+              ],
+              "conclusion": "Un tel mouvement ne prouve pas que la racine dorsale est motrice : il résulte d'un arc réflexe passant par la racine ventrale intacte."
+            },
+            "exemple_resolu": {
+              "titre": "Expérience d'excitation sur un nerf rachidien sectionné",
+              "enonce": "On sectionne un nerf rachidien entier, puis on stimule successivement son bout périphérique et son bout central. Prévoir et expliquer les résultats observés.",
+              "etapes": [
+                "Le nerf rachidien est un nerf mixte contenant à la fois des fibres motrices et des fibres sensitives.",
+                "La stimulation du bout périphérique excite les fibres motrices reliées aux muscles → contraction musculaire immédiate.",
+                "La stimulation du bout central excite les fibres sensitives reliées à la moelle via la racine dorsale → sensation de douleur (et éventuels mouvements réflexes dans d'autres territoires)."
+              ],
+              "conclusion": "Contrairement aux racines qui ne répondent chacune que d'un seul côté, le nerf rachidien répond aux deux stimulations car il est mixte."
+            },
+            "attention": {
+              "titre": "Bout central vs bout périphérique",
+              "contenu": "Toujours définir les deux termes dans la tête avant de répondre : bout CENTRAL = côté relié au centre nerveux (la moelle épinière) ; bout PÉRIPHÉRIQUE = côté relié aux organes périphériques (peau, muscles)."
+            }
           }
-        ],
-        "formules": []
+        ]
       },
       {
-        "titre": "3. Expériences historiques et détermination des rôles des racines",
-        "explication_complete": [
-          "Au début du XIXe siècle, la physiologie nerveuse a réalisé une avancée majeure grâce aux travaux croisés du Britannique Charles Bell et du Français François Magendie. Leurs expérimentations rigoureuses sur les animaux (chiens, lapins) ont permis de lever le mystère sur la fonction unidirectionnelle des racines rachidiennes.",
-          "L'expérimentation de Magendie a consisté à sectionner séparément les racines dorsales et ventrales de nerfs rachidiens. Lorsque la racine dorsale est sectionnée unilatéralement, l'animal conserve la motricité du membre correspondant mais perd toute sensibilité cutanée dans cette zone : la racine dorsale est donc sensitive. Lorsque la racine ventrale est sectionnée, la sensibilité est conservée mais le membre est complètement paralysé : la racine ventrale est donc motrice.",
-          "Ces résultats, complétés par les observations de Charles Bell sur le sens de circulation de l'influx nerveux, ont conduit à l'énoncé de la loi de Bell-Magendie. Cette loi fondamentale stipule que la racine dorsale transmet les messages centripètes (sensitifs) et que la racine ventrale transmet les messages centrifuges (moteurs).",
-          "Des dégénérescences wallériennes observées après section confirment que le trophisme des fibres nerveuses dépend de leur corps cellulaire : la section de la racine dorsale en amont du ganglion spinal entraîne la dégénérescence de la partie périphérique, tandis que le corps cellulaire du ganglion survit."
-        ],
-        "encadres": [
+        "titre": "3. Localisation des corps cellulaires : expériences de dégénérescence wallérienne",
+        "sous_sections": [
           {
-            "type": "EXEMPLE_RESOLU",
-            "titre": "Analyse d'une section expérimentale",
-            "contenu": "Enoncé : On sectionne la racine dorsale gauche du nerf rachidien chez un rat. Observation : Perte de sensibilité du membre inférieur gauche, conservation de la motricité. Conclusion : La racine dorsale a un rôle sensitif. L'influx ne peut plus remonter vers la moelle épinière."
+            "numero": "3.1",
+            "titre": "Principe de la dégénérescence wallérienne (Waller, 1850)",
+            "explication_complete": [
+              "Les expériences de Bell et Magendie ont établi la nature sensitive ou motrice des racines, mais elles n'indiquaient pas où se situent les corps cellulaires (noyaux) des neurones dont les fibres constituent ces racines. Ce sont les travaux d'Augustus Waller (1850) sur la dégénérescence nerveuse qui ont résolu ce problème.",
+              "Principe biologique (confirmé par la mérotomie cellulaire) : le noyau contenu dans le corps cellulaire d'un neurone est indispensable à la synthèse des protéines et à la survie de toute la fibre nerveuse (rôle trophique du noyau). Lorsqu'un axone est sectionné, le fragment de fibre séparé de son corps cellulaire dégénère et meurt en quelques jours (fragmentation de l'axone et de la gaine de myéline, phagocytose par les macrophages) : c'est la dégénérescence wallérienne.",
+              "À l'inverse, le fragment qui reste relié au corps cellulaire survit et peut même régénérer lentement (dans le système nerveux périphérique, au rythme de $1$ à $2\\text{ mm/jour}$) grâce à la gaine de Schwann qui sert de guide."
+            ],
+            "formules": [
+              "\\text{Fragment relié au corps cellulaire} \\Longrightarrow \\text{Survie} \\quad | \\quad \\text{Fragment séparé du corps cellulaire} \\Longrightarrow \\text{Dégénérescence wallérienne}"
+            ],
+            "tableau": {
+              "titre": "Résultats des sections de Waller sur les racines rachidiennes",
+              "colonnes": [
+                "Lieu de la section",
+                "Zone qui dégénère",
+                "Zone qui survit",
+                "Localisation déduite des corps cellulaires"
+              ],
+              "lignes": [
+                [
+                  "Racine antérieure (ventrale)",
+                  "Bout périphérique (vers le nerf rachidien et le muscle)",
+                  "Bout central (côté moelle)",
+                  "Dans la substance grise (corne antérieure) de la moelle"
+                ],
+                [
+                  "Racine postérieure en aval du ganglion (côté nerf)",
+                  "Bout périphérique (dans le nerf rachidien)",
+                  "Racine côté ganglion et côté moelle",
+                  "Dans le ganglion spinal"
+                ],
+                [
+                  "Racine postérieure en amont du ganglion (côté moelle)",
+                  "Bout central (vers la corne dorsale de la moelle)",
+                  "Racine côté ganglion et nerf",
+                  "Dans le ganglion spinal (neurones unipolaires en T)"
+                ]
+              ]
+            },
+            "demonstration": {
+              "titre": "Démonstration complète de la position des corps cellulaires sensitifs dans le ganglion spinal",
+              "etapes": [
+                "Si on sectionne la racine postérieure entre le ganglion spinal et le nerf rachidien, seule la partie périphérique (côté nerf) dégénère : le corps cellulaire se trouve donc du côté du ganglion ou de la moelle.",
+                "Si on sectionne la racine postérieure entre la moelle épinière et le ganglion spinal, seule la partie centrale (côté moelle) dégénère, tandis que la partie reliée au ganglion survit : le corps cellulaire ne se trouve donc PAS dans la moelle, mais bien dans le ganglion spinal.",
+                "Puisque la fibre se prolonge à la fois vers la périphérie (dendrite) et vers la moelle (axone) à partir d'un corps cellulaire situé dans le ganglion spinal, le neurone sensitif est un neurone unipolaire (en T)."
+              ],
+              "conclusion": "Les corps cellulaires des neurones moteurs siègent dans la corne antérieure de la moelle épinière ; ceux des neurones sensitifs siègent dans le ganglion spinal."
+            },
+            "exemple_resolu": {
+              "titre": "Prévoir les zones de dégénérescence après une section du nerf rachidien",
+              "enonce": "On sectionne un nerf rachidien en aval de la réunion des deux racines. Au bout de deux semaines, on examine au microscope le bout central et le bout périphérique. Qu'observe-t-on et pourquoi ?",
+              "etapes": [
+                "Le nerf rachidien renferme des fibres motrices (corps cellulaire dans la corne antérieure de la moelle) et des fibres sensitives (corps cellulaire dans le ganglion spinal).",
+                "Les deux types de corps cellulaires sont situés du côté CENTRAL par rapport à la section du nerf rachidien.",
+                "Par conséquent, TOUTES les fibres (sensitives et motrices) du bout périphérique sont séparées de leur corps cellulaire et subissent la dégénérescence wallérienne, tandis que toutes les fibres du bout central survivent."
+              ],
+              "conclusion": "Après section d'un nerf rachidien, tout le bout périphérique dégénère, alors que le bout central reste intact."
+            },
+            "attention": {
+              "titre": "Erreur fréquente sur la section en amont du ganglion spinal",
+              "contenu": "Beaucoup d'élèves pensent à tort que c'est toujours le bout périphérique qui dégénère. FAUX ! Lorsqu'on coupe la racine dorsale entre le ganglion spinal et la moelle, c'est le bout CENTRAL (côté moelle) qui dégénère, car le corps cellulaire est dans le ganglion spinal."
+            }
           },
           {
-            "type": "REGLE",
-            "titre": "Loi de Bell-Magendie",
-            "contenu": "La racine dorsale (postérieure) d'un nerf rachidien est exclusivement sensitive (afférente), tandis que la racine ventrale (antérieure) est exclusivement motrice (efférente)."
+            "numero": "3.2",
+            "titre": "Trajet des neurones dans la moelle épinière et diversité neuronale",
+            "explication_complete": [
+              "Les expériences de Bell-Magendie et de Waller permettent de reconstituer avec précision le câblage cellulaire de la moelle épinière et de ses nerfs rachidiens. Trois grands types de neurones interviennent dans l'organisation médullaire :",
+              "1. Les neurones sensitifs (afférents, en T) : leur corps cellulaire est logé dans le ganglion spinal. Leur prolongement périphérique (dendrite myélinisée) chemine dans le nerf rachidien depuis les récepteurs sensoriels (peau, muscles, tendons) jusqu'au ganglion ; leur prolongement central (axone) entre dans la moelle par la racine dorsale et pénètre dans la corne postérieure ou monte dans les cordons postérieurs vers l'encéphale.",
+              "2. Les neurones moteurs ou motoneurones (efférents, multipolaires) : leur volumineux corps cellulaire étoilé siège dans la corne antérieure (ventrale) de la substance grise. Leur long axone myélinisé quitte la moelle par la racine antérieure, emprunte le nerf rachidien et se termine sur les fibres musculaires squelettiques (plaque motrice).",
+              "3. Les interneurones (neurones d'association) : entièrement situés dans la substance grise médullaire, ils relient les neurones sensitifs aux motoneurones (du même côté ou du côté opposé via la commissure grise) et assurent une intégration locale (excitation ou inhibition des muscles antagonistes)."
+            ],
+            "formules": [
+              "\\text{Arc réflexe polysynaptique} : \\text{Neurone sensitif (ganglion spinal)} \\longrightarrow \\text{Interneurone (substance grise)} \\longrightarrow \\text{Motoneurone (corne ventrale)}"
+            ],
+            "tableau": {
+              "titre": "Les trois types de neurones de la moelle épinière",
+              "colonnes": [
+                "Type de neurone",
+                "Forme",
+                "Position du corps cellulaire",
+                "Rôle"
+              ],
+              "lignes": [
+                [
+                  "Neurone sensitif",
+                  "Unipolaire (en T)",
+                  "Ganglion spinal (racine dorsale)",
+                  "Conduit le message afférent des récepteurs vers la moelle"
+                ],
+                [
+                  "Interneurone",
+                  "Multipolaire court",
+                  "Substance grise médullaire",
+                  "Relie et module (excitation/inhibition) les messages dans la moelle"
+                ],
+                [
+                  "Motoneurone",
+                  "Multipolaire géant",
+                  "Corne antérieure de la substance grise",
+                  "Conduit le message efférent vers les fibres musculaires"
+                ]
+              ]
+            },
+            "methode": {
+              "titre": "Tracer un arc réflexe complet sur une coupe de moelle épinière",
+              "etapes": [
+                "Tracer en bleu (ou trait plein fléché entrant) le neurone sensitif depuis le récepteur → nerf rachidien → ganglion spinal (dessiner le corps cellulaire rond avec prolongement en T) → racine dorsale → corne postérieure.",
+                "Dans la substance grise, ajouter soit une synapse directe (réflexe myotatique monosynaptique), soit un interneurone en vert (réflexe de flexion polysynaptique).",
+                "Tracer en rouge le motoneurone depuis son corps cellulaire étoilé dans la corne antérieure → racine ventrale → nerf rachidien → muscle effecteur."
+              ]
+            },
+            "exemple_resolu": {
+              "titre": "Conséquence de la poliomyélite sur la corne antérieure",
+              "enonce": "Le poliovirus détruit sélectivement les corps cellulaires situés dans la corne antérieure de la moelle épinière. Prédire les conséquences sur la sensibilité, la motricité et l'état des fibres de la racine antérieure.",
+              "etapes": [
+                "La corne antérieure renferme les corps cellulaires des motoneurones.",
+                "Leur destruction supprime toute commande motrice vers les muscles innervés → paralysie flasque et fonte musculaire (amyotrophie), avec dégénérescence des axones moteurs dans la racine antérieure et le nerf rachidien.",
+                "Les neurones sensitifs (corps cellulaires dans le ganglion spinal) et la corne postérieure étant épargnés, la sensibilité cutanée reste parfaitement conservée."
+              ],
+              "conclusion": "La poliomyélite confirme cliniquement que la corne antérieure est le siège exclusif des corps cellulaires moteurs."
+            },
+            "attention": {
+              "titre": "Où se trouve la synapse entre neurone sensitif et motoneurone ?",
+              "contenu": "Les synapses ne se forment JAMAIS dans le ganglion spinal ni dans le nerf rachidien : elles ont toujours lieu dans la SUBSTANCE GRISE de la moelle épinière."
+            }
           }
-        ],
-        "formules": []
+        ]
+      },
+      {
+        "titre": "4. Double fonction physiologique de la moelle épinière",
+        "sous_sections": [
+          {
+            "numero": "4.1",
+            "titre": "La moelle épinière, centre nerveux réflexe (mise en évidence sur la grenouille spinale)",
+            "explication_complete": [
+              "Pour démontrer que la moelle épinière est capable d'élaborer seule des réponses motrices involontaires sans l'intervention de l'encéphale, on utilise classiquement une grenouille spinale (ou médullaire), c'est-à-dire une grenouille dont l'encéphale a été détruit mais dont la moelle épinière reste intacte.",
+              "Expérience 1 (réflexe de retrait) : on trempe l'extrémité de la patte postérieure d'une grenouille spinale dans une solution d'acide dilué. Immédiatement, la patte se fléchit et se retire de la solution acide. L'animal réalise donc un mouvement coordonné et adapté en l'absence totale d'encéphale : c'est un réflexe médullaire inné.",
+              "Expérience 2 (rôle indispensable de la moelle) : on détruit ensuite la moelle épinière en introduisant une aiguille dans le canal rachidien (grenouille démédullée). La même stimulation à l'acide ne déclenche plus aucune réaction : la moelle épinière est donc bien le centre nerveux indispensable à ce réflexe.",
+              "Expérience 3 (rôle des autres éléments de l'arc réflexe) : l'anesthésie locale de la peau à l'éther (blocage des récepteurs), la section du nerf sciatique (conducteur mixte) ou la section du tendon musculaire (effecteur) abolissent également la réponse. Un réflexe médullaire exige donc l'intégrité des cinq éléments de l'arc réflexe : Récepteur sensoriel → Voie sensitive (afférente) → Centre nerveux (moelle épinière) → Voie motrice (efférente) → Organe effecteur (muscle)."
+            ],
+            "formules": [
+              "\\text{Arc réflexe} : \\text{Récepteur} \\xrightarrow{\\text{Afférente}} \\text{Moelle épinière} \\xrightarrow{\\text{Efférente}} \\text{Effecteur}"
+            ],
+            "tableau": {
+              "titre": "Mise en évidence expérimentale des 5 éléments de l'arc réflexe (grenouille spinale)",
+              "colonnes": [
+                "Manipulation expérimentale",
+                "Résultat après stimulation à l'acide",
+                "Élément indispensable démontré"
+              ],
+              "lignes": [
+                [
+                  "Grenouille spinale témoin",
+                  "Flexion immédiate de la patte",
+                  "L'encéphale n'est pas nécessaire au réflexe"
+                ],
+                [
+                  "Anesthésie cutanée à l'éther",
+                  "Aucune flexion",
+                  "Les récepteurs sensoriels cutanés"
+                ],
+                [
+                  "Section du nerf sciatique",
+                  "Aucune flexion",
+                  "Les voies conductrices (nerf mixte)"
+                ],
+                [
+                  "Destruction de la moelle épinière",
+                  "Aucune flexion",
+                  "Le centre nerveux réflexe (moelle épinière)"
+                ],
+                [
+                  "Section du tendon du muscle gastrocnémien",
+                  "Aucune flexion du pied",
+                  "L'organe effecteur (muscle)"
+                ]
+              ]
+            },
+            "methode": {
+              "titre": "Décrire les lois de Pflüger (extension des réflexes selon l'intensité)",
+              "etapes": [
+                "Intensité très faible (infraliminaire) : aucune réponse.",
+                "Intensité seuil (liminaire) : réponse localisée (uniquement les orteils de la patte excitée — loi de localisation).",
+                "Intensité moyenne : flexion de toute la patte excitée (loi d'unilatéralité), puis des deux pattes postérieures (loi de symétrie).",
+                "Intensité forte : contraction des quatre membres (loi d'irradiation et de généralisation), prouvant l'existence d'interneurones reliant les différents étages de la moelle."
+              ]
+            },
+            "exemple_resolu": {
+              "titre": "Analyse d'une série de manipulations sur une grenouille spinale",
+              "enonce": "Sur une grenouille spinale, on anesthésie la patte postérieure gauche à l'éther, puis on plonge successivement la patte gauche et la patte droite dans de l'acide acétique à $1\\,\\%$. Expliquer les résultats attendus, puis ce qui se passe si l'on stimule directement le nerf sciatique gauche.",
+              "etapes": [
+                "En plongeant la patte gauche (anesthésiée), les récepteurs cutanés sont temporairement inactivés : aucun message sensitif ne naît → aucune réponse.",
+                "En plongeant la patte droite (témoin), les récepteurs intacts génèrent des potentiels d'action qui atteignent la moelle → flexion normale de la patte droite.",
+                "En stimulant directement le nerf sciatique gauche (mixte), on court-circuite les récepteurs anesthésiés : la stimulation excite les fibres motrices (contraction directe de la patte gauche) et les fibres sensitives (réflexe possible)."
+              ],
+              "conclusion": "L'anesthésie à l'éther bloque exclusivement les récepteurs cutanés sans altérer le nerf, la moelle ni les muscles."
+            },
+            "attention": {
+              "titre": "Effet temporaire de l'éther",
+              "contenu": "L'éther est un anesthésique local réversible : après rinçage à l'eau et quelques minutes d'attente, les récepteurs cutanés retrouvent leur excitabilité et le réflexe réapparaît."
+            }
+          },
+          {
+            "numero": "4.2",
+            "titre": "La moelle épinière, organe conducteur entre l'encéphale et le reste du corps",
+            "explication_complete": [
+              "Outre son rôle de centre réflexe autonome (réflexe myotatique, réflexe de flexion), la moelle épinière joue un rôle fondamental d'organe conducteur bidirectionnel grâce aux faisceaux d'axones myélinisés de sa substance blanche périphérique.",
+              "1. Voies ascendantes (sensitives) : elles acheminent vers l'encéphale (thalamus puis cortex somesthésique pariétal) les messages nerveux issus des récepteurs de la peau, des muscles et des viscères. On distingue notamment la voie lemniscale (cordons postérieurs : toucher fin et proprioception) et la voie extra-lemniscale ou spino-thalamique (cordons antéro-latéraux : douleur et température). C'est grâce à ces voies ascendantes que nous prenons conscience d'une brûlure ou d'un contact.",
+              "2. Voies descendantes (motrices) : elles transmettent vers les motoneurones de la corne antérieure les ordres élaborés dans l'encéphale. La principale est la voie pyramidale (ou cortico-spinale), issue de l'aire motrice primaire du lobe frontal, dont environ $80\\,\\%$ des fibres croisent la ligne médiane dans le bulbe rachidien (décussation pyramidale) avant de descendre dans le cordon latéral de la moelle épinière. Elle assure la motricité volontaire fine. Les voies extrapyramidales (issues du tronc cérébral et des noyaux gris) contrôlent la posture, le tonus musculaire et les mouvements automatiques.",
+              "Ainsi, en cas de section transversale complète de la moelle épinière (traumatisme vertébral grave), les communications avec l'encéphale sont interrompues : sous la lésion, la sensibilité consciente et la motricité volontaire disparaissent définitivement, mais les réflexes médullaires (comme le réflexe rotulien) persistent car l'arc réflexe sous-jacent reste intact."
+            ],
+            "formules": [
+              "\\text{Voies ascendantes} : \\text{Périphérie} \\longrightarrow \\text{Substance blanche} \\longrightarrow \\text{Cortex pariétal (sensibilité consciente)}",
+              "\\text{Voies descendantes} : \\text{Cortex frontal} \\longrightarrow \\text{Décussation bulbaire} \\longrightarrow \\text{Motoneurones (motricité volontaire)}"
+            ],
+            "tableau": {
+              "titre": "Double rôle de la moelle épinière : synthèse fonctionnelle",
+              "colonnes": [
+                "Fonction",
+                "Structure médullaire impliquée",
+                "Effet d'une section haute de la moelle (ex. T8)"
+              ],
+              "lignes": [
+                [
+                  "Centre nerveux réflexe",
+                  "Substance grise centrale (synapses + interneurones + motoneurones)",
+                  "Réflexes sous-jacents conservés (et parfois exagérés car non freinés par le cerveau)"
+                ],
+                [
+                  "Organe conducteur ascendant",
+                  "Substance blanche périphérique (faisceaux sensitifs)",
+                  "Perte totale de la sensibilité consciente sous la lésion"
+                ],
+                [
+                  "Organe conducteur descendant",
+                  "Substance blanche périphérique (faisceaux moteurs pyramidaux)",
+                  "Paralysie volontaire complète (paraplégie) sous la lésion"
+                ]
+              ]
+            },
+            "methode": {
+              "titre": "Expliquer le paradoxe clinique d'un patient paraplégique ayant un réflexe rotulien normal",
+              "etapes": [
+                "Préciser que la section médullaire (ex. niveau thoracique T10) interrompt les faisceaux descendants (substance blanche) venant du cortex moteur : d'où la paralysie volontaire des jambes.",
+                "Montrer que le réflexe rotulien a son centre dans la moelle lombaire (L2–L4), située EN DESSOUS de la lésion.",
+                "Conclure que l'arc réflexe lombaire (récepteur → nerf → substance grise L2–L4 → muscle quadriceps) est intact : le réflexe persiste même sans conscience ni contrôle volontaire."
+              ]
+            },
+            "exemple_resolu": {
+              "titre": "Dissociation sensibilité consciente / réflexe médullaire",
+              "enonce": "Un patient victime d'une section complète de la moelle épinière en T6 ne sent absolument pas la piqûre d'une aiguille sous son pied, mais sa jambe se retire brusquement par flexion lors de cette piqûre. Expliquer ce phénomène.",
+              "etapes": [
+                "La piqûre excite les nocicepteurs plantaires qui envoient un message sensitif vers la moelle sacro-lombaire par la racine dorsale.",
+                "Ce message ne peut pas remonter jusqu'au cortex pariétal car les voies ascendantes de la substance blanche sont sectionnées en T6 : le patient ne ressent aucune douleur consciente.",
+                "En revanche, localement dans la substance grise sacro-lombaire intacte, le message sensitif active des interneurones puis les motoneurones des muscles fléchisseurs de la jambe, déclenchant le réflexe involontaire de retrait."
+              ],
+              "conclusion": "Cet exemple clinique illustre parfaitement l'autonomie de la moelle comme centre réflexe et son rôle indispensable de conducteur vers l'encéphale."
+            },
+            "attention": {
+              "titre": "Ne pas confondre réflexe et mouvement volontaire",
+              "contenu": "Un réflexe médullaire est involontaire, stéréotypé, rapide et a son centre dans la moelle épinière ; un mouvement volontaire est conscient, intentionnel et prend naissance dans l'aire motrice du cortex cérébral."
+            }
+          }
+        ]
       }
     ],
     "exercices": [
       {
         "numero": 1,
         "type": "Application",
-        "titre": "Identification des structures de la moelle",
-        "enonce": "À l'hôpital régional de Saint-Louis, un technicien de laboratoire analyse une coupe histologique transversale de la moelle épinière cervicale d'un mammifère. Décrivez les éléments repérés de la périphérie vers le centre et nommez les zones caractéristiques de la substance grise.",
+        "titre": "Annotation et orientation d'une coupe transversale de moelle épinière",
+        "enonce": "On observe au microscope une coupe transversale de moelle épinière d'un Mammifère.\n1. Citer trois critères anatomiques permettant de distinguer la face dorsale de la face ventrale.\n2. Comparer la position de la substance grise et de la substance blanche dans la moelle épinière à celle observée dans le cerveau.\n3. Indiquer le contenu et le rôle du canal de l'épendyme situé au centre de la commissure grise.",
         "corrige_etapes": [
-          "1. Observation de la périphérie : la substance blanche, formée de fibres myélinisées, divisée en cordons par des sillons.",
-          "2. Observation de la région centrale : la substance grise en forme de H.",
-          "3. Identification des cornes : deux cornes dorsales (fines et postérieures) et deux cornes ventrales (larges et antérieures).",
-          "4. Au centre exact de la substance grise, repérage du canal de l'épendyme contenant le liquide céphalo-rachidien."
+          "1. Trois critères : (a) le sillon médian dorsal est étroit et profond, le sillon médian ventral est large et peu profond ; (b) la corne dorsale de substance grise est fine et effilée, la corne ventrale est large et massive ; (c) la racine dorsale porte un renflement (le ganglion spinal), tandis que la racine ventrale en est dépourvue.",
+          "2. Dans la moelle épinière, la substance grise est centrale (en forme de H) et la substance blanche est périphérique ; dans le cerveau, c'est l'inverse : la substance grise forme le cortex périphérique (plus des noyaux gris centraux) et la substance blanche est centrale.",
+          "3. Le canal de l'épendyme est un fin conduit central qui prolonge le 4e ventricule cérébral ; il contient du liquide céphalo-rachidien (LCR) qui participe à la nutrition et à l'équilibre mécanique interne de la moelle."
         ],
         "necessite_schema": true,
-        "description_schema": "Schéma annoté d'une coupe transversale de la moelle épinière montrant la substance blanche, la substance grise (cornes dorsales et ventrales), le canal de l'épendyme et les racines rachidiennes avec le ganglion spinal."
+        "description_schema": "Coupe transversale annotée de la moelle épinière avec ses racines et le nerf rachidien."
       },
       {
         "numero": 2,
         "type": "Application",
-        "titre": "Interprétation de sections de racines",
-        "enonce": "Dans un laboratoire de physiologie à Dakar, un étudiant réalise des expériences de section sur le nerf rachidien d'une grenouille. Cas A : Section de la racine ventrale. Cas B : Section de la racine dorsale en aval du ganglion spinal. Indiquez les conséquences fonctionnelles de chaque cas sur la motricité et la sensibilité du membre.",
+        "titre": "Exploitation des expériences de Bell et Magendie",
+        "enonce": "Sur un chien anesthésié, on réalise les trois interventions indépendantes suivantes sur la paire de racines correspondant à la patte postérieure droite :\n- Expérience A : section de la racine ventrale, puis stimulation de son bout périphérique → contraction de la patte.\n- Expérience B : section de la racine ventrale, puis stimulation de son bout central → aucune réaction.\n- Expérience C : section de la racine dorsale, puis stimulation de son bout central → réaction de douleur et mouvement réflexe.\n1. Quelle propriété fonctionnelle de la racine ventrale les expériences A et B démontrent-elles ?\n2. Quelle propriété de la racine dorsale l'expérience C démontre-t-elle ?\n3. En déduire le caractère du nerf rachidien formé par la réunion de ces deux racines.",
         "corrige_etapes": [
-          "Cas A (section racine ventrale) : La voie motrice est interrompue. Résultat : paralysie totale du membre (perte de la motricité), mais sensibilité tactile et douloureuse conservée.",
-          "Cas B (section racine dorsale en aval du ganglion) : La voie sensitive est interrompue. Résultat : perte de toute sensibilité du membre, mais la motricité reste intacte car la racine ventrale est saine."
+          "1. Les expériences A et B montrent que la racine ventrale ne contient que des fibres motrices (efférentes) et qu'elle conduit les messages nerveux uniquement dans le sens centrifuge (de la moelle épinière vers les muscles).",
+          "2. L'expérience C montre que la racine dorsale contient uniquement des fibres sensitives (afférentes) qui conduisent les messages nerveux dans le sens centripète (des récepteurs périphériques vers la moelle épinière).",
+          "3. Puisque le nerf rachidien résulte de la fusion de la racine dorsale (sensitive) et de la racine ventrale (motrice), c'est un nerf mixte qui conduit des messages dans les deux sens (sensitifs afférents et moteurs efférents)."
         ],
         "necessite_schema": false
       },
       {
         "numero": 3,
         "type": "Approfondissement",
-        "titre": "Le mystère du double sens de conduction",
-        "enonce": "Un patient admis à l'hôpital Principal de Dakar suite à un accident de la circulation présente des troubles localisés : il ressent les stimulations sur sa jambe droite mais ne peut plus bouger cette jambe. Les examens neurologiques localisent la lésion au niveau des racines rachidiennes lombaires. Déduisez précisément quelle racine est lésée et justifiez votre raisonnement anatomophysiologique.",
+        "titre": "Dégénérescence wallérienne : localisation des corps cellulaires",
+        "enonce": "Chez un Mammifère, on pratique trois sections distinctes (S1, S2, S3) sur des nerfs et racines rachidiens différents, et on observe au microscope l'état des fibres nerveuses 10 jours plus tard :\n- Section S1 sur la racine antérieure : les fibres dégénèrent uniquement du côté périphérique (vers le nerf).\n- Section S2 sur la racine postérieure, entre la moelle et le ganglion spinal : les fibres dégénèrent uniquement du côté central (vers la moelle).\n- Section S3 sur la racine postérieure, entre le ganglion spinal et le nerf rachidien : les fibres dégénèrent uniquement du côté périphérique.\n1. Rappeler le principe biologique qui explique la dégénérescence d'une portion d'axone sectionné.\n2. Déduire de S1 la localisation des corps cellulaires des neurones moteurs.\n3. Déduire de S2 et S3 la localisation exacte des corps cellulaires des neurones sensitifs et la forme particulière de ces neurones.",
         "corrige_etapes": [
-          "1. Analyse des symptômes : Sensibilité conservée (la voie sensitive fonctionne) et motricité perdue (la voie motrice est altérée).",
-          "2. Rappel des rôles anatomiques : La racine dorsale gère la sensibilité, la racine ventrale gère la motricité.",
-          "3. Conclusion : La lésion touche exclusivement la racine ventrale droite de la zone lombaire, épargnant la racine dorsale."
+          "1. Le noyau (situé dans le corps cellulaire) assure la survie trophique de toute la fibre nerveuse (synthèse protéique). Tout segment d'axone séparé de son corps cellulaire subit la dégénérescence wallérienne.",
+          "2. Pour S1, le bout central (relié à la moelle) survit tandis que le bout périphérique dégénère : les corps cellulaires des motoneurones sont donc situés dans la moelle épinière (précisément dans la corne antérieure de la substance grise).",
+          "3. Pour S2 (dégénérescence côté moelle) et S3 (dégénérescence côté nerf), seule la portion reliée au ganglion spinal survit dans les deux cas : les corps cellulaires des neurones sensitifs sont donc situés dans le ganglion spinal. Chaque neurone sensitif possède un corps cellulaire d'où part un prolongement qui se divise en deux branches (une vers la périphérie, une vers la moelle) : c'est un neurone unipolaire (en T)."
+        ],
+        "necessite_schema": true,
+        "description_schema": "Schéma montrant les trois sections S1, S2, S3 et les zones de dégénérescence en pointillés."
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Expériences sur la grenouille spinale et lois des réflexes",
+        "enonce": "Au laboratoire d'un lycée de Thiès, on prépare une grenouille spinale suspendue à une potence. On applique sur sa patte postérieure droite des solutions d'acide acétique de concentrations croissantes :\n- Concentration $C_1 = 0{,}1\\,\\%$ : aucune réaction.\n- Concentration $C_2 = 0{,}3\\,\\%$ : flexion des seuls orteils de la patte droite.\n- Concentration $C_3 = 0{,}6\\,\\%$ : flexion complète de toute la patte droite.\n- Concentration $C_4 = 1{,}5\\,\\%$ : flexion simultanée des deux pattes postérieures.\n- Concentration $C_5 = 3{,}0\\,\\%$ : agitation des quatre membres.\n1. Définir « grenouille spinale » et expliquer l'intérêt de détruire son encéphale pour cette étude.\n2. Nommer la concentration $C_2$ et expliquer pourquoi $C_1$ ne produit aucune réponse.\n3. Comment explique-t-on l'extension progressive de la réponse de $C_2$ à $C_5$ au niveau de la substance grise médullaire ?",
+        "corrige_etapes": [
+          "1. Une grenouille spinale est une grenouille dont l'encéphale a été détruit mais dont la moelle épinière est intacte. Cela supprime tout mouvement volontaire afin d'étudier exclusivement les réflexes médullaires.",
+          "2. $C_2 = 0{,}3\\,\\%$ correspond au seuil d'excitation (intensité liminaire). $C_1$ est une intensité infraliminaire, insuffisante pour déclencher des potentiels d'action au niveau des récepteurs cutanés.",
+          "3. L'extension progressive (lois de Pflüger : localisation → unilatéralité → symétrie → généralisation) s'explique par le recrutement d'un nombre croissant d'interneurones dans la substance grise médullaire, qui transmettent l'excitation au côté opposé (via la commissure grise) et aux étages supérieurs de la moelle lorsque l'intensité du stimulus augmente."
         ],
         "necessite_schema": false
       },
       {
-        "numero": 4,
+        "numero": 5,
         "type": "Sujet_Examen",
-        "titre": "Exploitation rigoureuse des expériences de Magendie",
-        "enonce": "Au cours d'une séance de travaux pratiques au lycée de Thiès, les élèves étudient les travaux de François Magendie. Le tableau des résultats expérimentaux montre : Expérience 1 : Piqure de la racine dorsale -> Douleur ressentie par l'animal et contraction réflexe. Expérience 2 : Section de la racine dorsale -> Perte de sensibilité, conservation de la motricité. Expérience 3 : Section du nerf rachidien en aval de la fusion des racines -> Perte simultanée de la sensibilité et de la motricité. Analysez ces trois expériences pour valider le concept du caractère mixte du nerf rachidien.",
+        "titre": "Type BAC S2 — Maîtrise des connaissances : organisation et rôles de la moelle épinière",
+        "enonce": "Partie I — Maîtrise des connaissances (Type BAC S2, 6 points).\nLa moelle épinière assure la liaison entre l'encéphale et le reste du corps tout en commandant de nombreux réflexes vitaux.\nÀ l'aide d'un exposé structuré illustré par un schéma annoté d'une coupe transversale de la moelle épinière et de ses racines, présenter :\n1. L'organisation anatomique de la moelle épinière et la répartition des corps cellulaires des neurones sensitifs et moteurs.\n2. Les preuves expérimentales (Bell-Magendie et Waller) qui ont permis d'établir le rôle de chaque racine rachidienne.",
         "corrige_etapes": [
-          "1. Analyse de l'expérience 1 : L'excitation de la racine dorsale provoque une réaction sensitive et motrice, prouvant son implication dans l'arc réflexe.",
-          "2. Analyse de l'expérience 2 : La section confirme l'unidirectionnalité sensitive de la racine dorsale.",
-          "3. Analyse de l'expérience 3 : Le nerf rachidien unique, situé après la fusion, véhicule les deux types de messages. Sa section supprime donc les deux fonctions à la fois, démontrant qu'il est mixte."
+          "Introduction : Situer la moelle épinière dans le canal rachidien, rappeler son double rôle (conducteur + centre réflexe) et annoncer le plan.",
+          "I. Organisation anatomique et localisation neuronale : Schéma annoté complet (sillons dorsal/ventral, substance blanche périphérique en cordons, substance grise centrale en H avec cornes dorsale/ventrale et canal de l'épendyme, racines dorsale avec ganglion spinal et ventrale, nerf rachidien). Préciser que les corps cellulaires moteurs siègent dans la corne ventrale et les corps cellulaires sensitifs (neurones en T) dans le ganglion spinal.",
+          "II. Preuves expérimentales : (1) Expériences de Bell et Magendie : section/stimulation de la racine ventrale → exclusivement motrice (centrifuge) ; section/stimulation de la racine dorsale → exclusivement sensitive (centripète) ; nerf rachidien → mixte. (2) Expériences de Waller : dégénérescence du segment séparé du noyau après section de la racine ventrale (côté périphérique) et de la racine dorsale de part et d'autre du ganglion spinal, confirmant la localisation exacte des corps cellulaires.",
+          "Conclusion : L'organisation rigoureuse de la moelle épinière et de ses racines garantit la circulation ordonnée des messages sensitifs et moteurs ainsi que l'exécution rapide des arcs réflexes."
         ],
         "necessite_schema": true,
-        "description_schema": "Schéma fonctionnel d'un nerf rachidien montrant la fusion des deux racines et la localisation des sites de section des expériences 1, 2 et 3."
+        "description_schema": "Schéma complet d'une coupe transversale de la moelle épinière avec trajet d'un neurone sensitif en T, d'un interneurone et d'un motoneurone."
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Type BAC S2 — Exploitation de document clinique : syndrome de Brown-Séquard (hémisection médullaire)",
+        "enonce": "Partie II — Compétences méthodologiques (Type BAC S2).\nUn patient subit à la suite d'un traumatisme une hémisection (section de la moitié droite uniquement) de la moelle épinière au niveau thoracique T8. L'examen neurologique en dessous du niveau T8 révèle :\n- Du côté droit (même côté que la lésion) : paralysie volontaire de la jambe droite et perte du toucher fin, mais conservation de la sensibilité à la douleur et à la température.\n- Du côté gauche (côté opposé à la lésion) : motricité volontaire intacte et toucher fin normal, mais perte totale de la sensibilité à la douleur et à la température.\n- Des deux côtés : les réflexes rotuliens sont conservés.\n\n1. Expliquer pourquoi la paralysie volontaire touche la jambe droite (même côté que l'hémisection) alors que l'aire motrice est controlatérale.\n2. Déduire de ces observations à quel niveau croisent les fibres de la sensibilité douloureuse et thermique, et à quel niveau croisent celles du toucher fin.\n3. Justifier la conservation des réflexes rotuliens des deux côtés.",
+        "corrige_etapes": [
+          "1. Les fibres motrices pyramidales issues de l'hémisphère gauche ont DÉJÀ croisé la ligne médiane plus haut, au niveau du bulbe rachidien (décussation pyramidale), avant de descendre dans la moitié droite de la moelle épinière. Une hémisection droite en T8 coupe donc les fibres destinées à la jambe droite (paralysie homolatérale).",
+          "2. Puisque l'hémisection droite en T8 abolit la sensibilité douloureuse/thermique du côté GAUCHE, les fibres de la douleur et de la température croisent la ligne médiane dès leur entrée dans la moelle épinière (sous T8) avant de monter du côté opposé. À l'inverse, la perte du toucher fin étant du même côté (droit), les fibres du toucher fin montent sans croiser dans la moelle (cordons postérieurs) et ne croisent que plus haut dans le bulbe rachidien.",
+          "3. Le centre nerveux du réflexe rotulien siège dans la moelle lombaire (L2–L4), située au-dessous de la lésion thoracique T8. Les arcs réflexes lombaires étant intacts, les réflexes rotuliens sont conservés des deux côtés."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [
       {
-        "question": "Où se situe la substance grise dans la moelle épinière ?",
-        "options": [
-          "À la périphérie de la moelle",
-          "Au centre de la moelle en forme de H",
-          "Uniquement dans le ganglion spinal",
-          "À l'intérieur des racines rachidiennes"
+        "question": "Jusqu'à quel niveau vertébral descend approximativement la moelle épinière chez l'adulte humain ?",
+        "choices": [
+          "Jusqu'au coccyx",
+          "Jusqu'aux vertèbres lombaires L1–L2",
+          "Jusqu'à la 7e vertèbre cervicale (C7)",
+          "Jusqu'à la 5e vertèbre sacrée (S5)"
         ],
-        "correctIndex": 1,
-        "explanation": "La substance grise est centrale et disposée en forme de papillon ou de H dans la moelle épinière."
+        "answerIndex": 1,
+        "explanation": "La moelle épinière se termine au niveau de L1–L2 (cône médullaire), ce qui permet de pratiquer une ponction lombaire sans danger entre L4 et L5."
       },
       {
-        "question": "Quelle structure contient le corps cellulaire du neurone sensitif primaire ?",
-        "options": [
-          "La corne ventrale",
-          "Le canal de l'épendyme",
-          "Le ganglion spinal",
-          "La substance blanche"
+        "question": "Combien de paires de nerfs rachidiens (spinaux) sont rattachées à la moelle épinière chez l'Homme ?",
+        "choices": [
+          "12 paires",
+          "24 paires",
+          "31 paires",
+          "42 paires"
         ],
-        "correctIndex": 2,
-        "explanation": "Le ganglion spinal, situé sur la racine dorsale, renferme les corps cellulaires des neurones sensitifs."
+        "answerIndex": 2,
+        "explanation": "Il existe 31 paires de nerfs rachidiens (8 cervicales, 12 thoraciques, 5 lombaires, 5 sacrées, 1 coccygienne), contre 12 paires de nerfs crâniens."
       },
       {
-        "question": "Que stipule la loi de Bell-Magendie ?",
-        "options": [
-          "La racine dorsale est motrice et la ventrale est sensitive",
-          "La racine dorsale est sensitive et la ventrale est motrice",
-          "Le nerf rachidien est exclusivement sensitif",
-          "La substance blanche est centrale"
+        "question": "Sur une coupe transversale de moelle épinière, la corne antérieure (ventrale) de substance grise se reconnaît car elle est :",
+        "choices": [
+          "Fine et effilée",
+          "Large et massive, contenant les corps cellulaires des motoneurones",
+          "Située à l'extérieur de la substance blanche",
+          "Reliée au ganglion spinal"
         ],
-        "correctIndex": 1,
-        "explanation": "Selon la loi de Bell-Magendie, la racine dorsale est sensitive (afférente) et la racine ventrale est motrice (efférente)."
+        "answerIndex": 1,
+        "explanation": "La corne ventrale est large et arrondie ; elle abrite les gros corps cellulaires multipolaires des motoneurones."
       },
       {
-        "question": "Pourquoi qualifie-t-on le nerf rachidien de nerf mixte ?",
-        "options": [
-          "Car il contient du liquide céphalo-rachidien",
-          "Car il relie l'encéphale aux muscles",
-          "Car il résulte de la fusion d'une racine sensitive et d'une racine motrice",
-          "Car il ne possède pas de myéline"
+        "question": "Que contient le canal de l'épendyme au centre de la moelle épinière ?",
+        "choices": [
+          "Du sang artériel",
+          "De la myéline",
+          "Du liquide céphalo-rachidien (LCR)",
+          "Les corps cellulaires sensitifs"
         ],
-        "correctIndex": 2,
-        "explanation": "Le nerf rachidien est mixte car il véhicule à la fois des fibres sensitives et des fibres motrices."
+        "answerIndex": 2,
+        "explanation": "Le canal de l'épendyme prolonge le 4e ventricule et contient du liquide céphalo-rachidien."
       },
       {
-        "question": "Quel est le rôle de la corne ventrale de la substance grise ?",
-        "options": [
-          "Intégrer les messages sensitifs entrants",
-          "Abriter les corps cellulaires des motoneurones",
-          "Produire le liquide céphalo-rachidien",
-          "Isoler les fibres nerveuses par de la myéline"
+        "question": "Quelle est la conséquence de la section de la racine postérieure (dorsale) d'un nerf rachidien ?",
+        "choices": [
+          "Paralysie des muscles sans perte de sensibilité",
+          "Perte de sensibilité du territoire sans paralysie musculaire",
+          "Perte simultanée de la sensibilité et de la motricité",
+          "Exagération de la sensibilité cutanée"
         ],
-        "correctIndex": 1,
-        "explanation": "La corne ventrale de la substance grise contient les corps cellulaires des neurones moteurs (motoneurones)."
+        "answerIndex": 1,
+        "explanation": "La racine dorsale est exclusivement sensitive : sa section entraîne une anesthésie du territoire innervé tout en préservant la motricité."
       },
       {
-        "question": "Que provoque la section complète d'une racine ventrale chez un animal ?",
-        "options": [
-          "Une perte totale de la sensibilité du membre",
-          "Une paralysie du membre (perte de motricité)",
-          "Une suppression du ganglion spinal",
-          "Aucune modification visible"
+        "question": "Dans les expériences de Bell et Magendie, la stimulation du bout périphérique de la racine antérieure sectionnée provoque :",
+        "choices": [
+          "Aucun effet",
+          "Une vive douleur sans mouvement",
+          "Une contraction des muscles innervés",
+          "Une dégénérescence immédiate de la moelle"
         ],
-        "correctIndex": 1,
-        "explanation": "La racine ventrale étant motrice, sa section entraîne la paralysie du muscle effecteur (perte de la motricité)."
+        "answerIndex": 2,
+        "explanation": "La racine antérieure contient des fibres motrices efférentes (centrifuges) : exciter son bout périphérique déclenche directement la contraction musculaire."
+      },
+      {
+        "question": "Où sont situés les corps cellulaires des neurones sensitifs des nerfs rachidiens ?",
+        "choices": [
+          "Dans la corne antérieure de la moelle épinière",
+          "Dans le ganglion spinal de la racine postérieure",
+          "Dans la substance blanche périphérique",
+          "Dans les fibres musculaires"
+        ],
+        "answerIndex": 1,
+        "explanation": "Les expériences de dégénérescence wallérienne montrent que les corps cellulaires des neurones sensitifs (en T) sont logés dans le ganglion spinal."
+      },
+      {
+        "question": "Si on sectionne la racine postérieure entre la moelle épinière et le ganglion spinal, quelle partie subit la dégénérescence wallérienne ?",
+        "choices": [
+          "Le bout périphérique (côté nerf rachidien)",
+          "Le bout central (côté moelle épinière)",
+          "Les deux côtés simultanément",
+          "Aucun côté ne dégénère"
+        ],
+        "answerIndex": 1,
+        "explanation": "Le corps cellulaire étant dans le ganglion spinal, c'est le segment séparé du ganglion (le bout central allant vers la moelle) qui dégénère."
+      },
+      {
+        "question": "Pourquoi le nerf rachidien est-il qualifié de nerf mixte ?",
+        "choices": [
+          "Parce qu'il contient à la fois de la substance grise et de la substance blanche",
+          "Parce qu'il réunit des fibres sensitives (racine dorsale) et des fibres motrices (racine ventrale)",
+          "Parce qu'il relie le cerveau au cervelet",
+          "Parce qu'il contient du LCR"
+        ],
+        "answerIndex": 1,
+        "explanation": "Un nerf mixte renferme à la fois des fibres sensitives afférentes et des fibres motrices efférentes."
+      },
+      {
+        "question": "Qu'est-ce qu'une grenouille spinale (ou médullaire) ?",
+        "choices": [
+          "Une grenouille dont la moelle épinière est détruite",
+          "Une grenouille dont l'encéphale est détruit mais dont la moelle épinière est intacte",
+          "Une grenouille dont tous les nerfs sciatiques sont coupés",
+          "Une grenouille anesthésiée à l'éther"
+        ],
+        "answerIndex": 1,
+        "explanation": "La destruction de l'encéphale seul permet d'étudier les réflexes commandés exclusivement par la moelle épinière."
+      },
+      {
+        "question": "Quel est l'ordre exact des cinq éléments d'un arc réflexe médullaire ?",
+        "choices": [
+          "Effecteur → Voie motrice → Moelle → Voie sensitive → Récepteur",
+          "Récepteur → Voie sensitive → Moelle épinière → Voie motrice → Effecteur",
+          "Récepteur → Voie motrice → Encéphale → Voie sensitive → Effecteur",
+          "Moelle épinière → Récepteur → Nerf → Muscle"
+        ],
+        "answerIndex": 1,
+        "explanation": "Le message part du récepteur, emprunte la voie sensitive (racine dorsale), est intégré par la moelle épinière, repart par la voie motrice (racine ventrale) jusqu'à l'effecteur."
+      },
+      {
+        "question": "Chez un patient ayant subi une section complète de la moelle épinière au niveau thoracique T6, que deviennent les réflexes rotuliens (centre lombaire L2–L4) ?",
+        "choices": [
+          "Ils disparaissent définitivement",
+          "Ils persistent car l'arc réflexe lombaire sous-jacent est intact",
+          "Ils deviennent volontaires",
+          "Ils se déplacent vers les membres supérieurs"
+        ],
+        "answerIndex": 1,
+        "explanation": "La section en T6 supprime la motricité volontaire et la sensibilité consciente des jambes, mais laisse intact l'arc réflexe lombaire en dessous de la lésion."
       }
     ],
     "fiche_memo": [
-      "La moelle épinière est logée dans le canal vertébral et fait partie du système nerveux central.",
-      "La substance grise est centrale (en forme de H) et la substance blanche est périphérique.",
-      "La corne dorsale est sensitive, la corne ventrale est motrice.",
-      "Le nerf rachidien est mixte, formé par la réunion de la racine dorsale et de la racine ventrale.",
-      "Le ganglion spinal, situé sur la racine dorsale, contient les corps cellulaires des neurones sensitifs.",
-      "La loi de Bell-Magendie établit que la racine dorsale est sensitive et la racine ventrale est motrice."
+      "Moelle épinière : cordon de ~45 cm dans le canal rachidien (arrêt en L1–L2), protégé par les vertèbres, les 3 méninges (avec espace épidural) et le LCR ; 31 paires de nerfs rachidiens.",
+      "Coupe transversale : substance blanche périphérique (cordons conducteurs), substance grise centrale en H (corne dorsale fine, corne ventrale massive, canal de l'épendyme au centre).",
+      "Loi de Bell et Magendie : racine dorsale (avec ganglion spinal) = exclusivement sensitive (afférente/centripète) ; racine ventrale = exclusivement motrice (efférente/centrifuge) ; nerf rachidien = mixte.",
+      "Dégénérescence wallérienne : tout segment d'axone séparé de son corps cellulaire dégénère → corps cellulaires moteurs dans la corne ventrale, corps cellulaires sensitifs (neurones en T) dans le ganglion spinal.",
+      "Double rôle : (1) centre nerveux réflexe autonome (substance grise, démontré sur la grenouille spinale) ; (2) organe conducteur bidirectionnel (substance blanche : voies sensitives ascendantes et motrices descendantes).",
+      "Arc réflexe (5 maillons) : Récepteur → Voie sensitive (afférente) → Centre nerveux (moelle) → Voie motrice (efférente) → Organe effecteur (muscle)."
     ],
     "lexique": [
       {
-        "terme": "Moelle épinière",
-        "definition": "Cordon de tissu nerveux contenu dans la colonne vertébrale, constituant une part essentielle du système nerveux central."
-      },
-      {
-        "terme": "Substance grise",
-        "definition": "Région du système nerveux central constituée principalement de corps cellulaires de neurones, de dendrites et de cellules gliales."
-      },
-      {
-        "terme": "Substance blanche",
-        "definition": "Région du système nerveux composée d'axones myélinisés assurant la conduction rapide des messages nerveux."
-      },
-      {
         "terme": "Ganglion spinal",
-        "definition": "Renflement situé sur la racine dorsale du nerf rachidien abritant les corps cellulaires des neurones sensitifs primaires."
+        "definition": "Renflement porté par la racine postérieure (dorsale) de chaque nerf rachidien, renfermant les corps cellulaires des neurones sensitifs unipolaires en T."
       },
       {
         "terme": "Nerf mixte",
-        "definition": "Nerf contenant à la fois des fibres nerveuses sensitives (afférentes) et motrices (efférentes)."
+        "definition": "Nerf (comme le nerf rachidien ou le nerf sciatique) contenant à la fois des fibres sensitives (afférentes) et des fibres motrices (efférentes)."
+      },
+      {
+        "terme": "Dégénérescence wallérienne",
+        "definition": "Désintégration progressive (axone et gaine de myéline) de la portion d'une fibre nerveuse qui a été séparée de son corps cellulaire nucléé à la suite d'une section."
       },
       {
         "terme": "Canal de l'épendyme",
-        "definition": "Petit canal central de la moelle épinière, vestige du tube neural, rempli de liquide céphalo-rachidien."
+        "definition": "Fin conduit longitudinal creusé au centre de la substance grise de la moelle épinière, prolongeant le 4e ventricule et rempli de liquide céphalo-rachidien."
+      },
+      {
+        "terme": "Grenouille spinale",
+        "definition": "Grenouille dont l'encéphale a été détruit mais dont la moelle épinière reste intacte, utilisée expérimentalement pour mettre en évidence les réflexes médullaires."
+      },
+      {
+        "terme": "Arc réflexe",
+        "definition": "Trajet anatomique parcouru par le message nerveux lors d'un réflexe : récepteur sensoriel → voie sensitive → centre nerveux → voie motrice → organe effecteur."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Anatomie",
+        "front": "Quels sont les 3 repères pour identifier la face dorsale d'une coupe de moelle épinière ?",
+        "back": "1. Sillon médian étroit et profond. 2. Corne de substance grise fine et effilée. 3. Racine nerveuse portant le ganglion spinal."
+      },
+      {
+        "tag": "Bell-Magendie",
+        "front": "Que démontrent les expériences de section et de stimulation de Bell et Magendie ?",
+        "back": "La racine dorsale est exclusivement sensitive (conduction centripète), la racine ventrale est exclusivement motrice (conduction centrifuge), et le nerf rachidien est un nerf mixte."
+      },
+      {
+        "tag": "Waller",
+        "front": "Où sont situés les corps cellulaires des neurones moteurs et des neurones sensitifs ?",
+        "back": "Neurones moteurs (multipolaires) : dans la corne antérieure (ventrale) de la moelle épinière. Neurones sensitifs (unipolaires en T) : dans le ganglion spinal de la racine dorsale."
+      },
+      {
+        "tag": "Waller",
+        "front": "Que se passe-t-il si on sectionne la racine dorsale entre le ganglion spinal et la moelle ?",
+        "back": "Le bout central (côté moelle) subit la dégénérescence wallérienne, car il est séparé des corps cellulaires situés dans le ganglion spinal."
+      },
+      {
+        "tag": "Réflexes",
+        "front": "Quels sont les 5 éléments indispensables d'un arc réflexe médullaire ?",
+        "back": "1. Récepteur sensoriel → 2. Voie sensitive (afférente) → 3. Centre nerveux (moelle épinière) → 4. Voie motrice (efférente) → 5. Organe effecteur (muscle)."
+      },
+      {
+        "tag": "Physiologie",
+        "front": "Quel est le double rôle physiologique de la moelle épinière ?",
+        "back": "1. Centre nerveux réflexe autonome (substance grise). 2. Organe conducteur bidirectionnel entre l'encéphale et le corps (substance blanche : voies ascendantes sensitives et descendantes motrices)."
       }
     ],
     "metadata_future": {
       "wolof_pret": false
-    },
-    "partie": "Programme officiel",
-    "resume_court": "Étude détaillée de l'organisation anatomique et fonctionnelle de la moelle épinière, de la structure des nerfs rachidiens et de l'interprétation des expériences historiques de Bell et Magendie."
+    }
   },
   {
     "id": "tle-svt-03-tissu-nerveux",
     "niveau": "terminale",
     "serie": "S1, S2",
     "matiere": "svt",
+    "partie": "Partie 1 · Relations avec le milieu extérieur et Neurophysiologie",
     "numero_chapitre": 3,
     "titre_chapitre": "Structure du tissu nerveux",
+    "resume_court": "Organisation cytologique et ultrastructurale du neurone (corps cellulaire, dendrites, axone, gaine de myéline, cellules de Schwann et oligodendrocytes), cellules gliales, structure d'un nerf, expérience de mérotomie, dégénérescence wallérienne et régénération nerveuse.",
     "duree_heures": 4,
     "objectifs_pedagogiques": [
-      "Annoter un neurone multipolaire avec ses différents constituants.",
-      "Distinguer la substance grise et la substance blanche.",
-      "Expliquer l'expérience de mérotomie.",
-      "Comprendre le mécanisme de la dégénérescence wallérienne."
+      "Décrire la structure et l'ultrastructure d'un neurone multipolaire (corps cellulaire, corps de Nissl, dendrites, axone, arborisation terminale).",
+      "Comparer la structure microscopique de la substance grise, de la substance blanche et d'un nerf périphérique (fibres myélinisées et amyéliniques).",
+      "Expliquer le rôle des cellules gliales (cellules de Schwann, oligodendrocytes, astrocytes, microglie) dans le soutien, la nutrition et la myélinisation.",
+      "Analyser l'expérience de mérotomie sur une amibe et les expériences de dégénérescence wallérienne pour démontrer l'unité cellulaire et le rôle trophique du noyau du neurone.",
+      "Distinguer les différents types morphologiques de neurones (multipolaire, bipolaire, unipolaire en T) et leurs localisations."
     ],
     "prerequis": [
-      "Notions de base sur la cellule animale.",
-      "Organisation générale du système nerveux central et périphérique."
+      "Organisation générale d'une cellule eucaryote animale (noyau, réticulum endoplasmique, mitochondries, membrane plasmique).",
+      "Anatomie de l'encéphale (Chapitre 1) et de la moelle épinière (Chapitre 2).",
+      "Notions de substance grise, substance blanche et nerf rachidien."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Quelle est l'unité structurale, fonctionnelle et trophique fondamentale du tissu nerveux ?",
+        "choices": [
+          "La fibre de collagène",
+          "Le neurone (cellule nerveuse)",
+          "L'hématie",
+          "Le sarcomère"
+        ],
+        "answerIndex": 1,
+        "explanation": "Le tissu nerveux est constitué de neurones (cellules excitables et conductrices) accompagnés de cellules gliales de soutien (névroglie)."
+      },
+      {
+        "question": "Quelles cellules fabriquent la gaine de myéline autour des axones dans un nerf périphérique ?",
+        "choices": [
+          "Les astrocytes",
+          "Les cellules de Schwann",
+          "Les globules blancs",
+          "Les cellules épithéliales"
+        ],
+        "answerIndex": 1,
+        "explanation": "Dans le système nerveux périphérique (nerfs), la gaine de myéline est formée par l'enroulement de la membrane des cellules de Schwann ; dans le SNC, elle est formée par les oligodendrocytes."
+      },
+      {
+        "question": "Dans une fibre nerveuse myélinisée, comment appelle-t-on les étranglements réguliers où l'axone est nu entre deux manchons de myéline ?",
+        "choices": [
+          "Les corps de Nissl",
+          "Les nœuds de Ranvier",
+          "Les boutons synaptiques",
+          "Les scissures de Rolando"
+        ],
+        "answerIndex": 1,
+        "explanation": "Les nœuds (ou étranglements) de Ranvier interrompent régulièrement la gaine de myéline et permettent la conduction saltatoire rapide de l'influx nerveux."
+      }
     ],
     "sections": [
       {
-        "titre": "1. Organisation générale du neurone et du tissu nerveux",
-        "explication_complete": [
-          "Le tissu nerveux est constitué de cellules hautement spécialisées appelées neurones et de cellules de soutien formant la névroglie ou gliocytes. Le neurone est l'unité anatomique, fonctionnelle et trophique du système nerveux. Il est caractérisé par son excitabilité et sa conductibilité.",
-          "Morphologiquement, un neurone multipolaire classique comprend un corps cellulaire ou soma, des prolongements cytoplasmiques courts et ramifiés appelés dendrites, et un prolongement unique et long, l'axone. Le soma renferme le noyau, un cytoplasme riche en organites (réticulum endoplasmique rugueux formant les corps de Nissl, appareil de Golgi, mitochondries) témoignant d'une intense activité métabolique et de synthèse protéique.",
-          "L'axone prend naissance au niveau d'une zone conique appelée cône d'émergence. Il se termine par des arborisations terminales renflées en boutons synaptiques. Tout au long de son trajet, l'axone peut être entouré d'une gaine protectrice et isolante : la gaine de myéline. Cette gaine est discontinue, interrompue à intervalles réguliers par les nœuds de Ranvier, ce qui permet une conduction rapide de l'influx nerveux."
-        ],
-        "encadres": [
+        "titre": "1. Organisation cytologique et diversité des neurones",
+        "sous_sections": [
           {
-            "type": "REGLE",
-            "titre": "Polarité fonctionnelle du neurone",
-            "contenu": "Les messages nerveux circulent toujours dans le même sens : des dendrites et du soma (zone réceptrice) vers le cône d'émergence et l'axone (zone conductrice) jusqu'aux boutons synaptiques (zone effectrice)."
+            "numero": "1.1",
+            "titre": "Structure et ultrastructure d'un neurone multipolaire",
+            "explication_complete": [
+              "Le neurone (ou cellule nerveuse) est une cellule hautement différenciée et spécialisée dans la réception, l'intégration, la conduction et la transmission des messages nerveux. Il possède deux propriétés physiologiques caractéristiques : l'excitabilité et la conductibilité. Un neurone adulte typique ne se divise plus (cellule post-mitotique dépourvue de centrosome fonctionnel), mais il peut vivre toute la vie d'un individu.",
+              "Un neurone multipolaire (tel un motoneurone de la corne antérieure de la moelle épinière) comprend trois grandes régions :",
+              "1. Le corps cellulaire (ou péricaryon / soma) : de forme étoilée, mesurant de $10$ à $100\\,\\mu\\text{m}$, il renferme un gros noyau sphérique clair pourvu d'un nucléole bien visible. Son cytoplasme contient tous les organites d'une cellule eucaryote très active : de nombreuses mitochondries (production d'ATP), un appareil de Golgi développé, un cytosquelette dense de neurofibrilles (neurofilaments et microtubules assurant le transport axonal), et surtout des amas basophiles caractéristiques appelés corps de Nissl, qui correspondent au réticulum endoplasmique rugueux (RER) riche en ribosomes, siège d'une intense synthèse protéique.",
+              "2. Les dendrites : prolongements cytoplasmiques généralement courts, nombreux, ramifiés et de diamètre décroissant. Elles constituent le pôle récepteur du neurone, recevant les messages issus d'autres neurones au niveau de milliers de synapses et les conduisant vers le corps cellulaire (conduction cellulipète).",
+              "3. L'axone (ou cylindraxe) : prolongement unique, de calibre constant, pouvant atteindre plus d'un mètre de longueur (par exemple de la moelle lombaire jusqu'aux muscles du pied). Il naît d'une zone conique dépourvue de corps de Nissl appelée cône d'émergence (ou segment initial, lieu de naissance des potentiels d'action). Il conduit le message nerveux du corps cellulaire vers son extrémité (conduction cellulifuge) où il se ramifie en une arborisation terminale dont chaque branche se termine par un renflement appelé bouton synaptique (riche en vésicules synaptiques et mitochondries)."
+            ],
+            "formules": [
+              "\\text{Polarisation du neurone} : \\text{Dendrites (réception)} \\longrightarrow \\text{Corps cellulaire (intégration)} \\longrightarrow \\text{Axone (conduction)} \\longrightarrow \\text{Boutons synaptiques (transmission)}"
+            ],
+            "tableau": {
+              "titre": "Comparaison structurale et fonctionnelle entre dendrites et axone",
+              "colonnes": [
+                "Critère",
+                "Dendrites",
+                "Axone (cylindraxe)"
+              ],
+              "lignes": [
+                [
+                  "Nombre par neurone",
+                  "Généralement plusieurs (ramifiées)",
+                  "Toujours unique"
+                ],
+                [
+                  "Longueur et calibre",
+                  "Courtes, diamètre décroissant",
+                  "Long (jusqu'à > 1 m), diamètre constant"
+                ],
+                [
+                  "Corps de Nissl",
+                  "Présents à la base",
+                  "Absents"
+                ],
+                [
+                  "Gaine de myéline",
+                  "Généralement absente (sauf neurone en T)",
+                  "Souvent présent (fibre myélinisée)"
+                ],
+                [
+                  "Sens de conduction",
+                  "Cellulipète (vers le corps cellulaire)",
+                  "Cellulifuge (du corps cellulaire vers la synapse)"
+                ]
+              ]
+            },
+            "methode": {
+              "titre": "Annoter parfaitement un schéma de neurone multipolaire au BAC",
+              "etapes": [
+                "Dessiner le corps cellulaire étoilé avec son noyau, son nucléole et ses corps de Nissl (petits amas ponctués), entouré de dendrites ramifiées.",
+                "Faire partir du cône d'émergence un axone long et rectiligne entouré de manchons de myéline séparés par des nœuds de Ranvier, et enveloppé par la gaine de Schwann (avec noyau aplati).",
+                "Terminer par l'arborisation terminale et les boutons synaptiques, et ajouter une flèche indiquant le sens de propagation de l'influx nerveux."
+              ]
+            },
+            "exemple_resolu": {
+              "titre": "Rôle des corps de Nissl et du transport axonal",
+              "enonce": "L'observation au microscope électronique d'un motoneurone montre une abondance exceptionnelle de corps de Nissl (RER) et d'appareils de Golgi dans le corps cellulaire, mais leur absence totale dans l'axone et les boutons synaptiques. Expliquer comment les boutons synaptiques, parfois situés à $1\\text{ m}$ du noyau, disposent néanmoins des enzymes et protéines membranaires nécessaires à leur fonctionnement.",
+              "etapes": [
+                "Les protéines (canaux ioniques, enzymes de synthèse des neurotransmetteurs, protéines vésiculaires) sont synthétisées dans le corps cellulaire au niveau des corps de Nissl puis maturées dans l'appareil de Golgi.",
+                "Elles sont ensuite acheminées tout au long de l'axone jusqu'aux boutons synaptiques grâce au transport axonal antérograde, le long des microtubules du cytosquelette (neurofibrilles), en consommant de l'ATP."
+              ],
+              "conclusion": "Le corps cellulaire est le véritable centre métabolique et trophique dont dépend toute la longueur de l'axone."
+            },
+            "attention": {
+              "titre": "Ne pas confondre neurone et fibre nerveuse",
+              "contenu": "Un neurone est la cellule entière (corps cellulaire + dendrites + axone). Une fibre nerveuse désigne uniquement un prolongement long (axone ou longue dendrite) entouré de ses gaines (myéline et/ou Schwann)."
+            }
           },
           {
-            "type": "ATTENTION",
-            "titre": "Erreur classique sur le noyau",
-            "contenu": "Le noyau du neurone se trouve exclusivement dans le corps cellulaire (soma). L'axone et les dendrites sont des prolongements dépourvus de noyau cellulaire, ce qui conditionne leur dépendance trophique vis-à-vis du soma."
+            "numero": "1.2",
+            "titre": "Diversité morphologique des neurones et rôle des cellules gliales (névroglie)",
+            "explication_complete": [
+              "Selon le nombre et la disposition de leurs prolongements, on distingue trois grands types morphologiques de neurones dans l'organisme humain :",
+              "- Les neurones multipolaires : possèdent de nombreuses dendrites et un axone unique. Ce sont les plus abondants (motoneurones de la corne antérieure de la moelle, neurones pyramidaux du cortex cérébral, cellules de Purkinje du cervelet).",
+              "- Les neurones bipolaires : possèdent deux prolongements opposés (une dendrite et un axone). On les rencontre dans les organes des sens (rétine de l'œil, muqueuse olfactive, oreille interne).",
+              "- Les neurones unipolaires (ou pseudo-unipolaires en T) : un prolongement unique quitte le corps cellulaire puis se divise en T en une longue branche périphérique (dendrite myélinisée) et une branche centrale (axone). C'est la forme des neurones sensitifs des ganglions spinaux.",
+              "Autour des neurones se trouvent des cellules non excitables beaucoup plus nombreuses (jusqu'à 5 à 10 fois plus nombreuses que les neurones dans certaines régions) formant la névroglie ou cellules gliales. Elles assurent la survie, la protection et l'efficacité des neurones :",
+              "- Les oligodendrocytes (dans le SNC) et les cellules de Schwann (dans le SNP) fabriquent la gaine de myéline isolante.",
+              "- Les astrocytes (cellules étoilées du SNC) forment un lien entre les capillaires sanguins et les neurones : ils participent à la barrière hémato-encéphalique, nourrissent les neurones (glucose/lactate) et régulent la concentration extracellulaire d'ions $K^+$ et de neurotransmetteurs.",
+              "- Les cellules microgliales (microglie) sont les macrophages résidents du SNC qui assurent la défense immunitaire et l'élimination des débris cellulaires."
+            ],
+            "formules": [
+              "\\text{Tissu nerveux} = \\text{Neurones (excitables, conducteurs)} + \\text{Cellules gliales / Névroglie (soutien, myéline, nutrition, défense)}"
+            ],
+            "tableau": {
+              "titre": "Les principales catégories de cellules gliales et leurs fonctions",
+              "colonnes": [
+                "Cellule gliale",
+                "Localisation",
+                "Fonctions principales"
+              ],
+              "lignes": [
+                [
+                  "Cellule de Schwann",
+                  "Système nerveux périphérique (nerfs)",
+                  "Synthèse de la gaine de myéline (1 cellule par segment), guide la régénération axonale"
+                ],
+                [
+                  "Oligodendrocyte",
+                  "Système nerveux central (cerveau, moelle)",
+                  "Synthèse de la gaine de myéline (1 cellule myélinise plusieurs axones simultanément)"
+                ],
+                [
+                  "Astrocyte",
+                  "Système nerveux central",
+                  "Soutien mécanique, barrière hémato-encéphalique, nutrition et homéostasie ionique"
+                ],
+                [
+                  "Microglie",
+                  "Système nerveux central",
+                  "Défense immunitaire et phagocytose des débris cellulaires"
+                ]
+              ]
+            },
+            "methode": {
+              "titre": "Distinguer cellule de Schwann et oligodendrocyte",
+              "etapes": [
+                "Localisation : cellule de Schwann = nerfs périphériques (SNP) ; oligodendrocyte = encéphale et moelle épinière (SNC).",
+                "Rapport cellulaire : une cellule de Schwann s'enroule autour d'un seul segment d'un seul axone ; un oligodendrocyte émet plusieurs bras qui myélinisent simultanément plusieurs axones voisins.",
+                "Conséquence sur la réparation : la gaine de Schwann permet la régénération d'un nerf périphérique sectionné, alors que les lésions du SNC ne régénèrent pratiquement pas."
+              ]
+            },
+            "exemple_resolu": {
+              "titre": "Identifier un type de neurone d'après sa localisation",
+              "enonce": "Au cours d'un examen histologique, on prélève trois échantillons : (1) corne antérieure de la moelle épinière ; (2) ganglion spinal ; (3) rétine. Associer à chaque échantillon la forme morphologique du neurone dominant.",
+              "etapes": [
+                "(1) Corne antérieure de la moelle : présence de motoneurones à corps cellulaire étoilé et nombreuses dendrites → neurones multipolaires.",
+                "(2) Ganglion spinal : présence de neurones sensitifs dont le prolongement unique se bifurque en T → neurones unipolaires (en T).",
+                "(3) Rétine : présence de neurones intermédiaires possédant une dendrite d'un côté et un axone de l'autre → neurones bipolaires."
+              ],
+              "conclusion": "La morphologie d'un neurone est étroitement adaptée à sa fonction et à sa position dans les circuits nerveux."
+            },
+            "attention": {
+              "titre": "Les cellules gliales ne conduisent pas de potentiels d'action",
+              "contenu": "Contrairement aux neurones, les cellules gliales ne sont ni excitables ni conductrices d'influx nerveux, mais elles peuvent se diviser (mitose) tout au long de la vie."
+            }
           }
-        ],
-        "formules": []
+        ]
       },
       {
-        "titre": "2. Névroglie, myélinisation et distinction macroscopique",
-        "explication_complete": [
-          "La névroglie assure des rôles de soutien, de protection, d'isolation et de nutrition des neurones. Dans le système nerveux périphérique (SNP), les cellules de Schwann s'enroulent autour des axones pour former la gaine de myéline. Dans le système nerveux central (SNC), ce rôle est dévolu aux oligodendrocytes.",
-          "L'observation macroscopique du système nerveux central (cerveau, moelle épinière) permet de distinguer nettement deux types de substances : la substance grise et la substance blanche. Cette coloration dépend de la présence ou non de myéline.",
-          "La substance grise contient les corps cellulaires des neurones, les dendrites ainsi que les cellules gliales. C'est le siège du traitement des informations. La substance blanche est constituée essentiellement par les fibres nerveuses myélinisées (axones) dont la couleur blanchâtre est due à la nature lipidique de la myéline. Elle assure la transmission des messages entre les différentes régions du système nerveux."
-        ],
-        "encadres": [
+        "titre": "2. Structure des fibres nerveuses, d'un nerf et des substances grise et blanche",
+        "sous_sections": [
           {
-            "type": "METHODE",
-            "titre": "Distinction histologique SNC / SNP",
-            "contenu": "Pour identifier la nature d'un tissu nerveux en coupe histologique, repérer la disposition des corps cellulaires. Dans la moelle épinière, la substance grise est centrale en forme de papillon et la substance blanche est périphérique."
+            "numero": "2.1",
+            "titre": "Fibres nerveuses myélinisées et fibres amyéliniques",
+            "explication_complete": [
+              "L'observation d'un nerf dilacéré au microscope optique (coloré au bleu de méthylène ou à l'acide osmique) et au microscope électronique montre que les fibres nerveuses se classent en deux grandes catégories selon la présence ou l'absence de gaine de myéline :",
+              "1. Les fibres myélinisées (les plus nombreuses dans les nerfs rachidiens et la substance blanche) : l'axone central est entouré d'un manchon discontinu de myéline, substance blanchâtre riche en lipides (phospholipides, cholestérol) qui joue le rôle d'isolant électrique. Dans un nerf périphérique, la myéline résulte de l'enroulement serré en spirale de la membrane plasmique d'une cellule de Schwann autour de l'axone (jusqu'à 50 à 100 tours). La couche externe contenant le cytoplasme et le noyau aplati de la cellule forme la gaine de Schwann (ou neurilemme). Entre deux cellules de Schwann successives, la myéline s'interrompt : ces zones dénudées régulièrement espacées (tous les $0{,}5$ à $2\\text{ mm}$) sont les nœuds de Ranvier. Grâce à cette isolation discontinue, la conduction de l'influx y est rapide (conduction saltatoire, jusqu'à $120\\text{ m/s}$).",
+              "2. Les fibres amyéliniques (ou sans myéline) : de plus faible diamètre (fréquentes dans le système nerveux végétatif et certaines voies de la douleur lente), elles sont dépourvues de gaine de myéline. Dans les nerfs périphériques, plusieurs axones amyéliniques sont simplement logés dans des replis d'une même cellule de Schwann (fibres de Remak). La conduction de l'influx y est continue et beaucoup plus lente ($0{,}5$ à $2\\text{ m/s}$)."
+            ],
+            "formules": [
+              "v_{\\text{myélinisée}} \\approx 10\\text{ à } 120\\text{ m}\\cdot\\text{s}^{-1} \\quad \\gg \\quad v_{\\text{amyélinique}} \\approx 0{,}5\\text{ à } 2\\text{ m}\\cdot\\text{s}^{-1}"
+            ],
+            "tableau": {
+              "titre": "Comparaison des fibres nerveuses myélinisées et amyéliniques",
+              "colonnes": [
+                "Caractéristique",
+                "Fibre myélinisée",
+                "Fibre amyélinique"
+              ],
+              "lignes": [
+                [
+                  "Gaine de myéline",
+                  "Présente (enroulement lipidique isolant)",
+                  "Absente"
+                ],
+                [
+                  "Nœuds de Ranvier",
+                  "Présents (tous les 0,5 à 2 mm)",
+                  "Absents"
+                ],
+                [
+                  "Diamètre",
+                  "Généralement moyen à gros (2 à 20 µm)",
+                  "Fin (< 2 µm)"
+                ],
+                [
+                  "Mode et vitesse de conduction",
+                  "Saltatoire et rapide (10 à 120 m/s)",
+                  "Continue et lente (0,5 à 2 m/s)"
+                ]
+              ]
+            },
+            "demonstration": {
+              "titre": "Mise en évidence histologique des deux gaines dans un nerf dilacéré",
+              "etapes": [
+                "Sur un fragment de nerf sciatique de grenouille dilacéré dans du liquide physiologique (Ringer), on observe au microscope des tubes cylindriques parallèles.",
+                "L'acide osmique (tétroxyde d'osmium) colore spécifiquement les lipides en noir : il révèle des manchons noirs discontinus interrompus aux nœuds de Ranvier (c'est la gaine de myéline).",
+                "Le bleu de méthylène met en évidence l'axone central et les noyaux allongés des cellules de Schwann plaqués à la surface externe de chaque segment internodal."
+              ],
+              "conclusion": "Une fibre nerveuse périphérique myélinisée comporte trois éléments concentriques : axone central, gaine de myéline lipidique et gaine de Schwann externe."
+            },
+            "exemple_resolu": {
+              "titre": "Délai de perception entre une piqûre vive et une brûlure sourde",
+              "enonce": "Lorsqu'un élève se pique le pied (distance jusqu'à la moelle lombaire $d = 1{,}0\\text{ m}$), il ressent d'abord une douleur aiguë immédiate conduite par des fibres myélinisées fines ($v_1 = 20\\text{ m/s}$), puis une douleur sourde et diffuse conduite par des fibres amyéliniques ($v_2 = 1{,}0\\text{ m/s}$). Calculer le temps d'arrivée de chaque message à la moelle épinière.",
+              "etapes": [
+                "Pour les fibres myélinisées : $t_1 = \\frac{d}{v_1} = \\frac{1{,}0}{20} = 0{,}05\\text{ s} = 50\\text{ ms}$.",
+                "Pour les fibres amyéliniques : $t_2 = \\frac{d}{v_2} = \\frac{1{,}0}{1{,}0} = 1{,}0\\text{ s} = 1000\\text{ ms}$.",
+                "L'écart entre les deux perceptions est $\\Delta t = t_2 - t_1 = 0{,}95\\text{ s}$."
+              ],
+              "conclusion": "La présence de la gaine de myéline multiplie considérablement la vitesse de conduction du message nerveux."
+            },
+            "attention": {
+              "titre": "Les fibres de la substance blanche du SNC n'ont pas de gaine de Schwann",
+              "contenu": "Dans le cerveau et la moelle épinière (substance blanche), les fibres myélinisées possèdent une gaine de myéline (produite par les oligodendrocytes) mais PAS de gaine de Schwann."
+            }
+          },
+          {
+            "numero": "2.2",
+            "titre": "Structure d'une coupe transversale de nerf et relation avec la substance grise/blanche",
+            "explication_complete": [
+              "Un nerf périphérique (comme le nerf sciatique ou un nerf rachidien) n'est pas une cellule unique : c'est un organe comparable à un câble électrique multipolaire regroupant des milliers de fibres nerveuses (axones moteurs et dendrites sensitives) réunies en faisceaux par du tissu conjonctif vascularisé.",
+              "Sur une coupe transversale de nerf observée au microscope, on distingue de l'extérieur vers l'intérieur trois enveloppes conjonctives protectrices :",
+              "- L'épinèvre : gaine conjonctive externe épaisse et résistante qui entoure l'ensemble du nerf et contient des vaisseaux sanguins nourriciers et du tissu adipeux.",
+              "- Le périnèvre : enveloppe conjonctive qui regroupe les fibres nerveuses en plusieurs paquets ou faisceaux distincts.",
+              "- L'endonèvre : tissu conjonctif très fin qui entoure individuellement chaque fibre nerveuse à l'intérieur d'un faisceau.",
+              "En comparant les coupes microscopiques de trois structures du système nerveux, on établit une continuité cellulaire fondamentale : (1) la substance grise (cortex, cornes de la moelle) renferme les corps cellulaires des neurones, leurs dendrites et des cellules gliales ; (2) la substance blanche (centre du cerveau, périphérie de la moelle) renferme des fibres myélinisées sans gaine de Schwann ; (3) le nerf périphérique renferme des fibres myélinisées (avec gaine de Schwann) et amyéliniques groupées en faisceaux dans du tissu conjonctif. Il s'agit donc des différentes parties des MÊMES cellules : les neurones."
+            ],
+            "formules": [
+              "\\text{Nerf} = \\text{Épinèvre} + \\sum (\\text{Faisceaux entourés de périnèvre}) + \\text{Endonèvre} + \\text{Milliers de fibres nerveuses}"
+            ],
+            "tableau": {
+              "titre": "Comparaison histologique : substance grise, substance blanche et nerf",
+              "colonnes": [
+                "Structure",
+                "Corps cellulaires",
+                "Fibres myélinisées",
+                "Gaine de Schwann",
+                "Tissu conjonctif (épinèvre/périnèvre)"
+              ],
+              "lignes": [
+                [
+                  "Substance grise (SNC)",
+                  "Très nombreux",
+                  "Rares",
+                  "Absente",
+                  "Absent"
+                ],
+                [
+                  "Substance blanche (SNC)",
+                  "Absents",
+                  "Très nombreuses (oligodendrocytes)",
+                  "Absente",
+                  "Absent"
+                ],
+                [
+                  "Nerf périphérique (SNP)",
+                  "Absents (sauf ganglions)",
+                  "Très nombreuses + amyéliniques",
+                  "Présente",
+                  "Présent et abondant"
+                ]
+              ]
+            },
+            "methode": {
+              "titre": "Reconnaître immédiatement une coupe transversale de nerf au microscope",
+              "etapes": [
+                "Observer la présence de plusieurs faisceaux arrondis séparés par des cloisons conjonctives (périnèvre) et entourés d'une enveloppe externe (épinèvre).",
+                "À fort grossissement, chaque fibre myélinisée apparaît comme un petit cercle : un point central (l'axone) entouré d'un anneau clair ou noirci (la myéline, dissoute par les solvants histologiques classiques) et cerné d'une fine bordure (gaine de Schwann)."
+              ]
+            },
+            "exemple_resolu": {
+              "titre": "Unité cellulaire entre corne antérieure et nerf sciatique",
+              "enonce": "Pourquoi ne trouve-t-on jamais de corps cellulaires neuronaux sur une coupe transversale du nerf sciatique, alors qu'il contient des milliers d'axones vivants ?",
+              "etapes": [
+                "Un nerf périphérique est constitué exclusivement des prolongements cytoplasmiques (fibres nerveuses) de neurones, entourés de cellules de Schwann et de tissu conjonctif.",
+                "Les corps cellulaires correspondants sont localisés à distance : dans la corne antérieure de la moelle épinière (pour les fibres motrices) et dans les ganglions spinaux (pour les fibres sensitives)."
+              ],
+              "conclusion": "La substance grise (corps cellulaires) et le nerf (fibres nerveuses) représentent deux territoires anatomiques appartenant aux mêmes cellules neuronales."
+            },
+            "attention": {
+              "titre": "Ne pas confondre « fibre nerveuse » et « nerf »",
+              "contenu": "Un nerf est un organe macroscopique formé de milliers de fibres nerveuses regroupées en faisceaux ; une fibre nerveuse est un prolongement microscopique d'un seul neurone."
+            }
           }
-        ],
-        "formules": []
+        ]
       },
       {
-        "titre": "3. Trophicité cellulaire : expériences de mérotomie et dégénérescence wallérienne",
-        "explication_complete": [
-          "Le corps cellulaire joue un rôle trophique fondamental pour l'ensemble du neurone. L'expérience de mérotomie (section chirurgicale d'une fibre nerveuse) met en évidence cette dépendance. Si l'on sectionne un axone, le fragment périphérique séparé du corps cellulaire dégénère rapidement, tandis que le fragment relié au soma survit.",
-          "Ce phénomène de destruction du segment distal de l'axone sectionné est appelé dégénérescence wallérienne. Elle s'accompagne d'une phagocytose des débris cellulaires par les cellules de Schwann et les macrophages. Si le corps cellulaire reste intact, il peut émettre un bourgeon axonal qui repousse le long de la gaine de Schwann restante, permettant dans certains cas une régénération nerveuse.",
-          "Ainsi, le noyau et le cytoplasme du soma synthétisent en permanence les macromolécules indispensables au maintien et au renouvellement des constituants de l'axone par le biais d'un flux axoplasmique antérograde."
-        ],
-        "encadres": [
+        "titre": "3. Preuves expérimentales de l'unité cellulaire du neurone",
+        "sous_sections": [
           {
-            "type": "EXEMPLE_RESOLU",
-            "titre": "Analyse d'une expérience de section nerveuse",
-            "contenu": "Soit un nerf rachidien contenant des fibres sensitives et motrices. Si l'on sectionne la racine dorsale en amont du ganglion spinal (contenant les corps cellulaires), la fibre dégénère vers la périphérie. Si on la sectionne en aval du ganglion, la partie rattachée au corps cellulaire survit, prouvant que le corps cellulaire est le centre trophique.",
-            "conclusion": "La survie de toute fibre nerveuse est subordonnée à son intégrité anatomique et fonctionnelle avec son corps cellulaire d'origine."
+            "numero": "3.1",
+            "titre": "L'expérience de mérotomie et le rôle trophique du noyau",
+            "explication_complete": [
+              "Pendant longtemps, les biologistes ont débattu pour savoir si le corps cellulaire (dans la substance grise) et la fibre nerveuse (dans le nerf) appartenaient à la même cellule (théorie du neurone, Santiago Ramón y Cajal, 1888) ou constituaient des éléments séparés. Trois grands arguments expérimentaux ont définitivement prouvé l'unité cellulaire du neurone.",
+              "1. L'expérience de mérotomie sur une amibe (cellule unicellulaire géante) : à l'aide d'une micro-aiguille, on sectionne une amibe en deux fragments : un fragment nucléé (contenant le noyau) et un fragment anucléé (dépourvu de noyau). Observation : le fragment anucléé perd rapidement ses pseudopodes, s'arrondit, dégénère et meurt en quelques jours ; le fragment nucléé survit, régénère sa portion manquante et retrouve une activité normale (y compris la division). Conclusion : le noyau est indispensable à la survie et à la régénération du cytoplasme (rôle trophique du noyau).",
+              "2. L'analogie avec la dégénérescence wallérienne : lorsqu'on sectionne un nerf périphérique, le bout périphérique (séparé des corps cellulaires) dégénère exactement comme le fragment anucléé de l'amibe, tandis que le bout central (relié aux corps cellulaires contenant les noyaux) survit et peut régénérer.",
+              "3. Les observations embryologiques et la culture de tissus (Harrison, 1907) : chez l'embryon, on observe directement au microscope l'axone bourgeonner et s'allonger à partir du corps cellulaire d'un neuroblaste (cellule embryonnaire nerveuse), prouvant sans équivoque que corps cellulaire et fibre forment une unique cellule."
+            ],
+            "formules": [
+              "\\text{Mérotomie (Amibe)} \\Longleftrightarrow \\text{Dégénérescence wallérienne (Neurone)} \\Longrightarrow \\text{Unité cellulaire du neurone}"
+            ],
+            "tableau": {
+              "titre": "Parallèle entre la mérotomie de l'amibe et la section d'une fibre nerveuse",
+              "colonnes": [
+                "Élément comparé",
+                "Amibe (mérotomie)",
+                "Neurone (section d'axone / Waller)"
+              ],
+              "lignes": [
+                [
+                  "Fragment contenant le noyau",
+                  "Fragment nucléé → survit et régénère",
+                  "Bout central (relié au corps cellulaire) → survit et peut régénérer"
+                ],
+                [
+                  "Fragment dépourvu de noyau",
+                  "Fragment anucléé → dégénère et meurt",
+                  "Bout périphérique (séparé du corps cellulaire) → dégénère (Waller)"
+                ],
+                [
+                  "Conclusion biologique",
+                  "Le noyau a un rôle trophique indispensable",
+                  "La fibre nerveuse est le prolongement cytoplasmique du corps cellulaire"
+                ]
+              ]
+            },
+            "demonstration": {
+              "titre": "Enchaînement logique démontrant que substance grise + nerf = même cellule",
+              "etapes": [
+                "Prémisse 1 (Mérotomie) : toute portion de cytoplasme privée de son noyau dégénère et meurt.",
+                "Prémisse 2 (Waller) : après section d'un nerf rachidien, le bout périphérique dégénère alors que le bout central relié à la moelle/ganglion survit.",
+                "Déduction : les fibres du nerf ne possèdent pas de noyau propre ; leur noyau se trouve dans le corps cellulaire situé dans la corne ventrale ou le ganglion spinal. Le corps cellulaire et la fibre nerveuse constituent donc une seule et même cellule : le neurone."
+              ],
+              "conclusion": "La théorie du neurone (Ramón y Cajal) est validée par la convergence de la mérotomie, de la dégénérescence wallérienne et de l'embryologie."
+            },
+            "exemple_resolu": {
+              "titre": "Expérience de greffe de noyau chez l'amibe",
+              "enonce": "Si, quelques heures après avoir sectionné une amibe, on greffe un noyau d'une autre amibe dans le fragment anucléé, celui-ci cesse de dégénérer et reprend une vie normale. Quelle confirmation supplémentaire cette expérience apporte-t-elle ?",
+              "etapes": [
+                "Le traumatisme de la coupure seule n'est pas la cause de la mort du fragment anucléé, puisque la simple réintroduction d'un noyau le sauve.",
+                "C'est donc bien la présence de l'information génétique nucléaire (synthèse d'ARNm et de protéines indispensables au renouvellement cellulaire) qui conditionne la survie du cytoplasme."
+              ],
+              "conclusion": "Le noyau exerce un contrôle trophique permanent et irremplaçable sur l'ensemble du cytoplasme cellulaire."
+            },
+            "attention": {
+              "titre": "Les noyaux des cellules de Schwann ne sauvent pas l'axone !",
+              "contenu": "Dans le bout périphérique d'un nerf sectionné, les cellules de Schwann possèdent leurs propres noyaux et survivent, mais elles sont des cellules distinctes : elles ne peuvent pas empêcher la dégénérescence de l'axone séparé de son propre corps cellulaire."
+            }
+          },
+          {
+            "numero": "3.2",
+            "titre": "Étapes détaillées de la dégénérescence wallérienne et de la régénération nerveuse",
+            "explication_complete": [
+              "Lorsqu'un nerf périphérique est sectionné (par exemple lors d'une coupure profonde au poignet), une succession précise de phénomènes cellulaires se déroule dans le bout périphérique puis dans le bout central :",
+              "Phase 1 — Dégénérescence wallérienne du bout périphérique (jours 1 à 15) : privé du transport axonal venu du corps cellulaire, l'axone du bout périphérique se fragmente en tronçons puis se désintègre. Sa gaine de myéline se fragmente en gouttelettes lipidiques. Des macrophages (et les cellules de Schwann elles-mêmes) phagocytent et nettoient tous ces débris. En revanche, les cellules de Schwann survivent, se multiplient par mitose et s'alignent en un cordon cellulaire creux (bandes de Büngner) à l'intérieur de l'endonèvre intact.",
+              "Phase 2 — Réaction du corps cellulaire (chromatolyse) : le corps cellulaire du neurone lésé gonfle, son noyau se déplace en périphérie et les corps de Nissl semblent se disperser temporairement, traduisant une intense réorientation de la synthèse protéique vers la réparation.",
+              "Phase 3 — Régénération axonale (semaines 2 à plusieurs mois) : l'extrémité du bout central de l'axone émet un bourgeon de croissance (cône de croissance) qui s'engage dans le tube guide formé par les cellules de Schwann du bout périphérique. L'axone repousse à une vitesse moyenne de $1$ à $2\\text{ mm/jour}$ (soit environ $3$ à $6\\text{ cm/mois}$). Au fur et à mesure de sa progression, les cellules de Schwann s'enroulent à nouveau autour de lui pour reconstituer la gaine de myéline, jusqu'à ce que l'axone réinnerve son organe cible (muscle ou récepteur cutané).",
+              "Limite majeure : si les deux bouts du nerf sont trop éloignés (non suturés par microchirurgie), les bourgeons axonaux forment une pelote désordonnée douloureuse (névrome) et la récupération échoue. De plus, dans le SNC (cerveau, moelle épinière), l'absence de gaine de Schwann et la formation d'une cicatrice gliale empêchent la régénération fonctionnelle."
+            ],
+            "formules": [
+              "v_{\\text{régénération périphérique}} \\approx 1\\text{ à } 2\\text{ mm}\\cdot\\text{j}^{-1} \\quad \\Longrightarrow \\quad t = \\frac{d}{v}"
+            ],
+            "tableau": {
+              "titre": "Chronologie de la dégénérescence et de la régénération d'un nerf périphérique suturé",
+              "colonnes": [
+                "Étape",
+                "Délai approximatif",
+                "Phénomènes cellulaires clés"
+              ],
+              "lignes": [
+                [
+                  "Dégénérescence wallérienne",
+                  "2 à 15 jours",
+                  "Fragmentation de l'axone et de la myéline dans le bout périphérique ; phagocytose des débris"
+                ],
+                [
+                  "Prolifération de Schwann",
+                  "1 à 3 semaines",
+                  "Multiplication des cellules de Schwann formant un tube guide"
+                ],
+                [
+                  "Repousse axonale",
+                  "Plusieurs semaines à mois",
+                  "Allongement du bout central dans le tube guide à 1–2 mm/jour"
+                ],
+                [
+                  "Remyélinisation et réinnervation",
+                  "Fin de repousse",
+                  "Nouvelle gaine de myéline + rétablissement des synapses motrices/sensitives"
+                ]
+              ]
+            },
+            "methode": {
+              "titre": "Calculer le temps estimé de récupération motrice après suture d'un nerf",
+              "etapes": [
+                "Relever la distance $d$ (en mm) séparant le lieu de la section du nerf de l'organe cible (muscle ou peau).",
+                "Utiliser la vitesse moyenne de régénération $v$ donnée dans l'énoncé (en général $1$ à $2\\text{ mm/jour}$).",
+                "Calculer $t = \\frac{d}{v}$ en jours (puis convertir en mois en divisant par 30), en ajoutant éventuellement les ~10 jours de latence initiale."
+              ]
+            },
+            "exemple_resolu": {
+              "titre": "Récupération après suture microchirurgicale d'un nerf du bras",
+              "enonce": "Un menuisier de Kaolack se blesse au coude et subit une section complète du nerf ulnaire (cubital), immédiatement suturé par microchirurgie. La distance entre le coude et les muscles des doigts innervés par ce nerf est de $36\\text{ cm}$. Sachant que les axones régénèrent à la vitesse moyenne de $1{,}5\\text{ mm/jour}$, estimer le délai minimal avant le retour des mouvements des doigts.",
+              "etapes": [
+                "Conversion de la distance en millimètres : $d = 36\\text{ cm} = 360\\text{ mm}$.",
+                "Calcul de la durée de repousse : $t = \\frac{d}{v} = \\frac{360}{1{,}5} = 240\\text{ jours}$.",
+                "Conversion en mois : $\\frac{240}{30} = 8\\text{ mois}$."
+              ],
+              "conclusion": "Le patient devra suivre une rééducation pendant au moins $8\\text{ mois}$ avant de retrouver progressivement la motricité fine de ses doigts."
+            },
+            "attention": {
+              "titre": "Régénération possible dans le SNP, quasi impossible dans le SNC",
+              "contenu": "Un nerf périphérique suturé peut régénérer grâce à la gaine de Schwann, mais une section de la moelle épinière (SNC) entraîne une paralysie définitive en l'absence de gaine de Schwann et à cause de la cicatrice gliale inhibitrice."
+            }
           }
-        ],
-        "formules": []
+        ]
+      },
+      {
+        "titre": "4. Pathologies du tissu nerveux et méthodes d'observation histologique",
+        "sous_sections": [
+          {
+            "numero": "4.1",
+            "titre": "Maladies démyélinisantes et neurodégénératives",
+            "explication_complete": [
+              "L'étude structurale du tissu nerveux permet de comprendre les mécanismes biologiques de grandes maladies neurologiques qui touchent soit les gaines de myéline, soit les corps cellulaires neuronaux eux-mêmes.",
+              "1. Maladies démyélinisantes : dans la sclérose en plaques (SNC), le système immunitaire détruit par erreur la myéline produite par les oligodendrocytes ; dans le syndrome de Guillain-Barré (SNP), c'est la myéline des cellules de Schwann qui est attaquée. Privés de leur isolant, les axones conduisent l'influx beaucoup plus lentement ou subissent un blocage de conduction, provoquant faiblesses musculaires, troubles visuels ou fourmillements.",
+              "2. Maladies neurodégénératives : elles résultent de la mort progressive et irréversible de populations spécifiques de neurones (qui ne peuvent être remplacés). Dans la maladie de Parkinson, la dégénérescence touche les neurones dopaminergiques d'un noyau gris profond (substance noire), provoquant tremblements de repos et rigidité. Dans la maladie d'Alzheimer, la mort massive des neurones du cortex et de l'hippocampe entraîne une perte progressive de la mémoire et des fonctions cognitives.",
+              "3. Neuropathies périphériques métaboliques ou carentielles : un diabète mal équilibré ou une carence sévère en vitamine B12 peuvent endommager les fibres nerveuses périphériques (fourmillements, perte de sensibilité des pieds)."
+            ],
+            "formules": [
+              "\\text{Démyélinisation} \\Longrightarrow \\downarrow v_{\\text{conduction}} \\quad | \\quad \\text{Mort neuronale (SNC)} \\Longrightarrow \\text{Déficit irréversible}"
+            ],
+            "tableau": {
+              "titre": "Classification de quelques pathologies selon la structure nerveuse atteinte",
+              "colonnes": [
+                "Pathologie",
+                "Structure nerveuse lésée",
+                "Conséquence physiologique principale"
+              ],
+              "lignes": [
+                [
+                  "Sclérose en plaques",
+                  "Myéline du SNC (oligodendrocytes)",
+                  "Ralentissement/blocage de l'influx : troubles moteurs et visuels"
+                ],
+                [
+                  "Syndrome de Guillain-Barré",
+                  "Myéline du SNP (cellules de Schwann)",
+                  "Paralysie ascendante souvent réversible après remyélinisation"
+                ],
+                [
+                  "Maladie de Parkinson",
+                  "Neurones dopaminergiques (noyaux gris)",
+                  "Tremblements de repos, lenteur et rigidité motrice"
+                ],
+                [
+                  "Maladie d'Alzheimer",
+                  "Neurones du cortex et de l'hippocampe",
+                  "Perte progressive de mémoire et déclin cognitif"
+                ]
+              ]
+            },
+            "methode": {
+              "titre": "Relier une anomalie histologique à un symptôme clinique",
+              "etapes": [
+                "Identifier quelle composante du tissu nerveux est touchée : myéline (conduction), corps cellulaire (intégration/survie) ou synapse (transmission).",
+                "Préciser s'il s'agit du SNC (réparation très limitée) ou du SNP (régénération/remyélinisation possible grâce aux cellules de Schwann).",
+                "Expliquer le symptôme observé en s'appuyant sur la fonction normale de la structure atteinte."
+              ]
+            },
+            "exemple_resolu": {
+              "titre": "Comparaison de récupération : Guillain-Barré vs sclérose en plaques",
+              "enonce": "Expliquer pourquoi la majorité des patients atteints du syndrome de Guillain-Barré récupèrent une marche normale en quelques mois, alors que la sclérose en plaques laisse souvent des séquelles durables.",
+              "etapes": [
+                "Dans le syndrome de Guillain-Barré, l'atteinte concerne la myéline des nerfs périphériques (SNP) : une fois l'épisode immunitaire passé, les cellules de Schwann peuvent proliférer et reconstituer efficacement la gaine de myéline autour des axones.",
+                "Dans la sclérose en plaques, l'atteinte est chronique (poussées répétées) et touche les oligodendrocytes du SNC, dont la capacité de remyélinisation est limitée et s'accompagne à terme d'une dégénérescence axonale."
+              ],
+              "conclusion": "La capacité réparatrice supérieure des cellules de Schwann dans le SNP explique le meilleur pronostic de récupération du Guillain-Barré."
+            },
+            "attention": {
+              "titre": "Ne pas confondre démyélinisation et section axonale",
+              "contenu": "Dans une démyélinisation pure, l'axone est toujours continu (pas de dégénérescence wallérienne immédiate), mais la conduction saltatoire est perdue et fortement ralentie."
+            }
+          },
+          {
+            "numero": "4.2",
+            "titre": "Méthodes d'observation du tissu nerveux : frottis, coupes et microscopie électronique",
+            "explication_complete": [
+              "L'étude du tissu nerveux en SVT s'appuie sur trois techniques complémentaires d'observation microscopique :",
+              "1. Le frottis de substance grise de moelle épinière (coloré au bleu de méthylène) : permet d'observer des corps cellulaires entiers de motoneurones multipolaires, étoilés, avec leur gros noyau clair, leurs corps de Nissl et le départ de leurs dendrites et de leur axone, entourés de nombreux petits noyaux sombres appartenant aux cellules gliales.",
+              "2. La dilacération d'un nerf frais (ex. nerf sciatique) dans du liquide physiologique (Ringer) : permet d'isoler des fibres nerveuses myélinisées intactes et d'observer l'axone central, la gaine de myéline réfringente, les étranglements de Ranvier et les noyaux des cellules de Schwann.",
+              "3. La microscopie électronique à transmission (MET) : grâce à son très fort pouvoir séparateur, elle révèle l'ultrastructure invisible en microscopie optique : l'enroulement lamellaire en spirale de la membrane de la cellule de Schwann formant la myéline, les neurotubules dans l'axone, les ribosomes des corps de Nissl et les vésicules synaptiques dans les boutons terminaux."
+            ],
+            "formules": [
+              "G = \\frac{\\text{Taille sur le cliché}}{\\text{Taille réelle}} \\quad \\Longrightarrow \\quad \\text{Taille réelle} = \\frac{\\text{Taille mesurée}}{G}"
+            ],
+            "tableau": {
+              "titre": "Choix de la technique microscopique selon la structure à observer",
+              "colonnes": [
+                "Structure recherchée",
+                "Technique adaptée",
+                "Éléments visibles"
+              ],
+              "lignes": [
+                [
+                  "Corps cellulaire de motoneurone",
+                  "Frottis de substance grise (bleu de méthylène)",
+                  "Soma étoilé, noyau, corps de Nissl, cellules gliales"
+                ],
+                [
+                  "Fibre myélinisée et nœuds de Ranvier",
+                  "Dilacération de nerf frais (Ringer / acide osmique)",
+                  "Axone, manchons de myéline, nœuds de Ranvier, gaine de Schwann"
+                ],
+                [
+                  "Organisation des faisceaux d'un nerf",
+                  "Coupe transversale de nerf (microscope optique)",
+                  "Épinèvre, périnèvre, endonèvre, milliers de fibres en coupe"
+                ],
+                [
+                  "Enroulement de myéline et vésicules",
+                  "Microscopie électronique (MET)",
+                  "Lamelles membranaires de myéline, mitochondries, vésicules synaptiques"
+                ]
+              ]
+            },
+            "methode": {
+              "titre": "Calculer le diamètre réel d'une fibre nerveuse sur une électronographie",
+              "etapes": [
+                "Mesurer à la règle le diamètre apparent $D_{\\text{image}}$ de la fibre sur le document (en mm) et convertir en micromètres ($1\\text{ mm} = 1000\\,\\mu\\text{m}$).",
+                "Diviser par le grossissement $G$ indiqué sous le cliché (ou utiliser la barre d'échelle par règle de trois).",
+                "Vérifier la cohérence biologique : le diamètre d'une fibre myélinisée est généralement compris entre $2$ et $20\\,\\mu\\text{m}$."
+              ]
+            },
+            "exemple_resolu": {
+              "titre": "Calcul du diamètre réel d'un axone myélinisé",
+              "enonce": "Sur une électronographie au grossissement $G = \\times 5000$, une fibre nerveuse myélinisée mesure $40\\text{ mm}$ de diamètre total (avec sa gaine de myéline), dont $25\\text{ mm}$ pour l'axone seul. Calculer en $\\mu\\text{m}$ le diamètre réel de la fibre, celui de l'axone et l'épaisseur de la gaine de myéline.",
+              "etapes": [
+                "Diamètre réel total de la fibre : $D_{\\text{fibre}} = \\frac{40\\,000\\,\\mu\\text{m}}{5000} = 8{,}0\\,\\mu\\text{m}$.",
+                "Diamètre réel de l'axone : $D_{\\text{axone}} = \\frac{25\\,000\\,\\mu\\text{m}}{5000} = 5{,}0\\,\\mu\\text{m}$.",
+                "La gaine entoure l'axone des deux côtés, donc son épaisseur d'un côté vaut : $e = \\frac{D_{\\text{fibre}} - D_{\\text{axone}}}{2} = \\frac{8{,}0 - 5{,}0}{2} = 1{,}5\\,\\mu\\text{m}$."
+              ],
+              "conclusion": "La fibre mesure $8{,}0\\,\\mu\\text{m}$ de diamètre, l'axone $5{,}0\\,\\mu\\text{m}$ et la gaine de myéline a une épaisseur de $1{,}5\\,\\mu\\text{m}$."
+            },
+            "attention": {
+              "titre": "Ne pas oublier de diviser par 2 pour l'épaisseur de la gaine",
+              "contenu": "Sur une coupe transversale, la différence $D_{\\text{total}} - D_{\\text{axone}}$ correspond à DEUX fois l'épaisseur de la gaine de myéline (un côté gauche + un côté droit)."
+            }
+          }
+        ]
       }
     ],
     "exercices": [
       {
         "numero": 1,
         "type": "Application",
-        "titre": "Identification des structures d'un neurone",
-        "enonce": "Dans un laboratoire de lycée à Dakar, un élève observe au microscope optique une coupe histologique de tissu nerveux. Il relève la présence de cellules étoilées munies de prolongements. Décrivez les éléments caractéristiques visibles sur un neurone multipolaire type.",
+        "titre": "Annotation d'un neurone multipolaire et rôles de ses constituants",
+        "enonce": "Soit un motoneurone issu de la corne antérieure de la moelle épinière.\n1. Indiquer le rôle précis de chacun des éléments suivants : (a) corps de Nissl ; (b) dendrites ; (c) axone ; (d) gaine de myéline ; (e) nœuds de Ranvier ; (f) boutons synaptiques.\n2. Quel est le sens normal de propagation de l'influx nerveux le long de ce neurone ?\n3. Citer deux différences entre une dendrite et un axone.",
         "corrige_etapes": [
-          "1. Identifier le corps cellulaire ou soma contenant le noyau volumineux à nucléole visible.",
-          "2. Repérer les dendrites, prolongements cytoplasmiques courts et ramifiés.",
-          "3. Identifier l'axone, prolongement unique et long émergeant du cône d'originaire.",
-          "4. Noter la présence éventuelle de la gaine de myéline et des étranglements ou nœuds de Ranvier."
+          "1. (a) Corps de Nissl (RER) : synthèse intense de protéines neuronales. (b) Dendrites : réception des messages nerveux. (c) Axone : conduction du message nerveux vers les cibles. (d) Gaine de myéline : isolation électrique lipidique accélérant la conduction. (e) Nœuds de Ranvier : zones nues permettant la conduction saltatoire. (f) Boutons synaptiques : libération des neurotransmetteurs au niveau des synapses.",
+          "2. Le message nerveux circule des dendrites vers le corps cellulaire (sens cellulipète), puis du corps cellulaire le long de l'axone jusqu'aux boutons synaptiques (sens cellulifuge).",
+          "3. Les dendrites sont généralement multiples, courtes, ramifiées et de diamètre décroissant ; l'axone est unique, souvent très long, de diamètre constant et fréquemment myélinisé."
         ],
         "necessite_schema": true,
-        "description_schema": "Schéma annoté d'un neurone multipolaire montrant le soma, le noyau, les dendrites, l'axone, la gaine de myéline, les nœuds de Ranvier et les boutons synaptiques."
+        "description_schema": "Schéma complet et annoté d'un neurone multipolaire myélinisé."
       },
       {
         "numero": 2,
-        "type": "Approfondissement",
-        "titre": "Interprétation de l'expérience de mérotomie",
-        "enonce": "À l'hôpital régional de Saint-Louis, un patient subit un traumatisme du nerf sciatique suite à un accident de la circulation sur la route nationale. L'examen neurologique montre une interruption de la conduction nerveuse. Expliquez le devenir des fibres nerveuses sectionnées en distinguant la partie centrale et la partie périphérique.",
+        "type": "Application",
+        "titre": "Comparaison substance grise, substance blanche et nerf",
+        "enonce": "Un élève affirme : « Un nerf est un long neurone entouré de tissu conjonctif, et la substance blanche du cerveau a exactement la même structure qu'un nerf. »\n1. Relever les deux erreurs scientifiques contenues dans cette phrase.\n2. Rédiger une version scientifiquement rigoureuse comparant un nerf périphérique, la substance blanche et la substance grise.",
         "corrige_etapes": [
-          "1. Rappeler que la section sépare l'axone en deux fragments : un fragment proximal relié au corps cellulaire et un fragment distal isolé.",
-          "2. Analyser le fragment proximal : il conserve son métabolisme et peut initier une repousse grâce à l'activité du soma.",
-          "3. Analyser le fragment distal : coupé de son centre trophique, il subit la dégénérescence wallérienne avec lyse de l'axolemme et de la myéline.",
-          "4. Conclure sur les conditions de la régénération nerveuse dans le système nerveux périphérique guidée par les cellules de Schwann."
+          "1. Erreur 1 : Un nerf n'est pas un seul neurone, mais un organe regroupant des milliers de fibres nerveuses (prolongements de neurones) en faisceaux. Erreur 2 : La substance blanche du SNC ne possède ni gaine de Schwann (myéline faite par les oligodendrocytes) ni enveloppes conjonctives (épinèvre, périnèvre, endonèvre), contrairement au nerf périphérique.",
+          "2. Version correcte : La substance grise contient les corps cellulaires des neurones, les dendrites et les cellules gliales. La substance blanche du SNC est formée d'axones myélinisés par les oligodendrocytes (sans gaine de Schwann). Le nerf périphérique est un câble conjonctif (épinèvre, périnèvre, endonèvre) contenant des milliers de fibres myélinisées (par des cellules de Schwann) et amyéliniques."
         ],
         "necessite_schema": false
       },
       {
         "numero": 3,
-        "type": "Sujet_Examen",
-        "titre": "Analyse comparative de la substance grise et de la substance blanche",
-        "enonce": "Lors d'une séance de travaux pratiques au Prytanée Militaire de Saint-Louis, des coupes transversales de la moelle épinière de mammifère sont colorées au vert de methyl-pyronine. Comparez l'organisation ultrastructurale et la localisation de la substance grise et de la substance blanche.",
+        "type": "Approfondissement",
+        "titre": "Expérience de mérotomie et preuve de l'unité cellulaire du neurone",
+        "enonce": "On réalise deux expériences classiques de biologie cellulaire :\n- Expérience 1 (Mérotomie) : on coupe une amibe en un fragment A (avec noyau) et un fragment B (sans noyau). Le fragment B meurt en 5 jours ; le fragment A survit et se reconstitue entièrement.\n- Expérience 2 (Section nerveuse) : on coupe le nerf sciatique d'un lapin. Deux semaines plus tard, tous les axones du bout périphérique sont fragmentés et phagocytés, tandis que le bout central reste vivant.\n1. Quelle conclusion tire-t-on de l'expérience 1 concernant le noyau ?\n2. En mettant en relation les expériences 1 et 2, démontrer que les fibres du nerf sciatique et les corps cellulaires de la moelle/ganglions appartiennent aux mêmes cellules.\n3. Pourquoi les cellules de Schwann du bout périphérique ne meurent-elles pas lors de l'expérience 2 ?",
         "corrige_etapes": [
-          "1. Localiser la substance grise au centre de la moelle épinière, formant une figure en forme de papillon ou de H.",
-          "2. Préciser sa composition : forte concentration de corps cellulaires de neurones, de dendrites et de cellules gliales, colorés intensément par les colorants des acides nucléiques (corps de Nissl).",
-          "3. Localiser la substance blanche en périphérie de la moelle épinière.",
-          "4. Préciser sa composition : faisceaux de fibres nerveuses myélinisées, pauvre en corps cellulaires, expliquant l'aspect clair ou blanchâtre en raison des lipides de la myéline."
+          "1. L'expérience 1 démontre que le noyau exerce un rôle trophique indispensable : sans noyau (synthèse d'ARNm et de protéines), le cytoplasme dégénère et meurt.",
+          "2. Par analogie, si les fibres du bout périphérique dégénèrent après section (dégénérescence wallérienne) tandis que le bout central survit, c'est que les fibres nerveuses ne possèdent pas de noyau propre : leur noyau est situé dans les corps cellulaires de la corne ventrale (motoneurones) et des ganglions spinaux (neurones sensitifs). Corps cellulaire et fibre forment donc une seule cellule : le neurone.",
+          "3. Les cellules de Schwann sont des cellules gliales autonomes qui possèdent chacune leur propre noyau ; elles ne sont donc pas privées de noyau lors de la section et survivent (elles prolifèrent même pour guider la régénération)."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Régénération d'un nerf périphérique et calcul de délai",
+        "enonce": "Lors d'un accident domestique, une patiente se sectionne le nerf médian à $18\\text{ cm}$ des extrémités des doigts. Un chirurgien suture immédiatement les deux bouts du nerf (épinèvre et périnèvre alignés).\n1. Décrire les transformations successives observées dans le bout périphérique durant les deux premières semaines, puis lors des mois suivants.\n2. Quel rôle jouent les cellules de Schwann pendant la phase de repousse ?\n3. Sachant que la dégénérescence initiale dure $10\\text{ jours}$ et que la vitesse moyenne de régénération axonale est de $1{,}2\\text{ mm/jour}$, calculer le nombre total de jours nécessaires pour que les fibres atteignent à nouveau les récepteurs des doigts.",
+        "corrige_etapes": [
+          "1. Pendant les 2 premières semaines : dégénérescence wallérienne (fragmentation de l'axone et de la myéline du bout périphérique, phagocytose par les macrophages, survie et multiplication des cellules de Schwann). Durant les mois suivants : le bout central émet un bourgeon axonal qui repousse à l'intérieur du tube de Schwann, suivi d'une remyélinisation progressive jusqu'à la réinnervation des doigts.",
+          "2. Les cellules de Schwann s'alignent en un conduit guide (bandes de Büngner) qui oriente le bourgeon axonal vers sa cible, sécrètent des facteurs de croissance et reforment la gaine de myéline autour du nouvel axone.",
+          "3. Distance : $d = 18\\text{ cm} = 180\\text{ mm}$. Durée de repousse : $t_{\\text{repousse}} = \\frac{180}{1{,}2} = 150\\text{ jours}$. Durée totale avec la latence initiale : $t_{\\text{total}} = 10 + 150 = 160\\text{ jours}$ (soit environ $5\\text{ mois et } 10\\text{ jours}$)."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 5,
+        "type": "Sujet_Examen",
+        "titre": "Type BAC S2 — Maîtrise des connaissances : le neurone, unité du tissu nerveux",
+        "enonce": "Partie I — Maîtrise des connaissances (Type BAC S2, 6 points).\nLe tissu nerveux assure la communication rapide au sein de l'organisme grâce à son unité structurale et fonctionnelle : le neurone.\nDans un exposé clair et structuré, illustré par un schéma annoté d'un neurone multipolaire myélinisé :\n1. Présenter l'organisation cytologique du neurone et le rôle des cellules gliales qui l'accompagnent.\n2. Montrer par quels arguments expérimentaux (mérotomie et dégénérescence wallérienne) on prouve que la substance grise et les fibres des nerfs constituent une même unité cellulaire.",
+        "corrige_etapes": [
+          "Introduction : Définir le tissu nerveux (neurones + névroglie), rappeler les propriétés du neurone (excitabilité, conductibilité) et annoncer le plan.",
+          "I. Organisation du neurone et cellules gliales : Schéma annoté complet d'un neurone multipolaire (corps cellulaire, noyau, corps de Nissl, dendrites, cône d'émergence, axone, gaine de myéline, nœuds de Ranvier, gaine de Schwann, arborisation terminale et boutons synaptiques). Préciser les rôles des cellules gliales : Schwann (myéline SNP + régénération), oligodendrocytes (myéline SNC), astrocytes (nutrition, barrière hémato-encéphalique), microglie (défense).",
+          "II. Preuves de l'unité cellulaire : (1) Expérience de mérotomie de l'amibe : mort du fragment anucléé, survie et régénération du fragment nucléé (rôle trophique du noyau). (2) Dégénérescence wallérienne après section d'un nerf ou d'une racine : dégénérescence du segment séparé du corps cellulaire, survie et repousse possible du segment relié au corps cellulaire. (3) Conclusion : l'axone du nerf est bien le prolongement cytoplasmique du corps cellulaire situé dans la substance grise (ou le ganglion spinal).",
+          "Conclusion : Le neurone constitue une unité cellulaire polarisée hautement spécialisée, indissociable de son environnement glial."
         ],
         "necessite_schema": true,
-        "description_schema": "Coupe transversale schématique de la moelle épinière mettant en évidence la substance grise centrale et la substance blanche périphérique."
+        "description_schema": "Schéma annoté d'un neurone multipolaire myélinisé avec sens de propagation de l'influx."
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Type BAC S2 — Exploitation de documents : microscopie électronique et myélinisation",
+        "enonce": "Partie II — Compétences méthodologiques (Type BAC S2).\nOn compare au microscope électronique deux coupes transversales de fibres nerveuses prélevées dans un nerf rachidien :\n- Fibre A : diamètre total $12\\,\\mu\\text{m}$, entourée de $60$ couches concentriques serrées de membrane lipidique, vitesse de conduction mesurée : $72\\text{ m/s}$.\n- Fibre B : diamètre total $1{,}0\\,\\mu\\text{m}$, logée avec 4 autres fibres identiques dans une même cellule de Schwann sans enroulement lamellaire, vitesse de conduction mesurée : $1{,}2\\text{ m/s}$.\n1. Identifier la nature de la fibre A et de la fibre B.\n2. Nommer la structure formée par les $60$ couches membranaires autour de la fibre A et expliquer son mode de formation.\n3. Calculer le rapport des vitesses de conduction $v_A / v_B$ et expliquer deux facteurs structuraux responsables de cette différence considérable.",
+        "corrige_etapes": [
+          "1. La fibre A est une fibre nerveuse myélinisée de gros calibre ; la fibre B est une fibre nerveuse amyélinique (fibre de Remak).",
+          "2. Les 60 couches membranaires forment la gaine de myéline. Elle se forme par l'enroulement progressif en spirale de la membrane plasmique d'une cellule de Schwann autour de l'axone, avec expulsion du cytoplasme entre les spires (d'où une gaine riche en lipides isolants).",
+          "3. Rapport des vitesses : $\\frac{v_A}{v_B} = \\frac{72}{1{,}2} = 60$. La fibre A conduit 60 fois plus vite que la fibre B grâce à deux facteurs structuraux : (a) la présence de la gaine de myéline interrompue par les nœuds de Ranvier, qui impose une conduction saltatoire rapide ; (b) son diamètre beaucoup plus grand ($12\\,\\mu\\text{m}$ contre $1\\,\\mu\\text{m}$), qui réduit la résistance électrique interne de l'axoplasme."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [
       {
-        "question": "Quel organite cellulaire est absent de l'axone ?",
-        "options": [
-          "Mitochondries",
-          "Noyau",
-          "Microtubules",
-          "Vésicules de transport"
+        "question": "À quel organite cellulaire correspondent les corps de Nissl présents dans le corps cellulaire du neurone ?",
+        "choices": [
+          "Aux mitochondries",
+          "Au réticulum endoplasmique rugueux (RER) riche en ribosomes",
+          "Aux lysosomes",
+          "Aux vacuoles lipidiques"
         ],
-        "correctIndex": 1,
-        "explanation": "Le noyau est exclusivement localisé dans le corps cellulaire (soma) du neurone."
+        "answerIndex": 1,
+        "explanation": "Les corps de Nissl sont des amas de réticulum endoplasmique granulaire (RER), siège d'une intense synthèse protéique dans le soma du neurone."
       },
       {
-        "question": "Qu'appelle-t-on la zone de discontinuité de la gaine de myéline ?",
-        "options": [
-          "Fente synaptique",
-          "Cône d'émergence",
-          "Noeud de Ranvier",
-          "Plaque motrice"
+        "question": "Dans quel sens l'influx nerveux circule-t-il normalement dans un neurone ?",
+        "choices": [
+          "Des boutons synaptiques vers les dendrites",
+          "Des dendrites vers le corps cellulaire, puis le long de l'axone vers les boutons synaptiques",
+          "Uniquement dans le noyau",
+          "De la gaine de myéline vers les corps de Nissl"
         ],
-        "correctIndex": 2,
-        "explanation": "Les nœuds de Ranvier sont des interruptions périodiques de la gaine de myéline le long de l'axone."
+        "answerIndex": 1,
+        "explanation": "Le neurone est polarisé fonctionnellement : réception par les dendrites, intégration dans le corps cellulaire, conduction cellulifuge le long de l'axone."
       },
       {
-        "question": "Quelle structure forme la gaine de myéline dans le système nerveux périphérique ?",
-        "options": [
-          "Astrocyte",
-          "Cellule de Schwann",
-          "Oligodendrocyte",
-          "Microglie"
+        "question": "Quelle cellule gliale synthétise la gaine de myéline dans le système nerveux central (cerveau et moelle épinière) ?",
+        "choices": [
+          "La cellule de Schwann",
+          "L'oligodendrocyte",
+          "Le macrophage",
+          "Le neurone bipolaire"
         ],
-        "correctIndex": 1,
-        "explanation": "Les cellules de Schwann s'enroulent autour des axones dans le SNP pour constituer la myéline."
+        "answerIndex": 1,
+        "explanation": "Les oligodendrocytes myélinisent les axones dans le SNC, tandis que les cellules de Schwann myélinisent les axones dans les nerfs périphériques (SNP)."
       },
       {
-        "question": "Que traduit la dégénérescence wallérienne ?",
-        "options": [
-          "La mort du corps cellulaire",
-          "La destruction du fragment axonal distal après section",
-          "La multiplication des cellules gliales",
-          "La synthèse active de myéline"
+        "question": "Quelle est la nature chimique principale de la gaine de myéline qui lui confère son rôle d'isolant électrique ?",
+        "choices": [
+          "Glucidique (amidon)",
+          "Lipidique (phospholipides et cholestérol membranaires)",
+          "Minérale (calcium)",
+          "Nucléique (ADN)"
         ],
-        "correctIndex": 1,
-        "explanation": "La dégénérescence wallérienne correspond à la désintégration du segment d'axone séparé du soma."
+        "answerIndex": 1,
+        "explanation": "La myéline résulte de l'enroulement de dizaines de couches de membrane plasmique, très riches en lipides isolants."
       },
       {
-        "question": "Où se situent principalement les corps cellulaires dans la moelle épinière ?",
-        "options": [
-          "Dans la substance blanche",
-          "Dans la substance grise",
-          "Dans les racines nerveuses",
-          "Dans la pie-mère uniquement"
+        "question": "Quelle enveloppe conjonctive entoure l'ensemble d'un nerf périphérique ?",
+        "choices": [
+          "L'endonèvre",
+          "Le périnèvre",
+          "L'épinèvre",
+          "La pie-mère"
         ],
-        "correctIndex": 1,
-        "explanation": "La substance grise centrale de la moelle épinière abrite les corps cellulaires des neurones."
+        "answerIndex": 2,
+        "explanation": "De l'extérieur vers l'intérieur d'un nerf : épinèvre (tout le nerf) → périnèvre (chaque faisceau) → endonèvre (chaque fibre)."
       },
       {
-        "question": "Quel est le rôle principal des dendrites ?",
-        "options": [
-          "Conduire le message centrifugement",
-          "Recevoir et conduire centripétement les informations",
-          "Sécréter les neurotransmetteurs",
-          "Isoler thermiquement l'axone"
+        "question": "Quel type morphologique de neurone trouve-t-on dans les ganglions spinaux ?",
+        "choices": [
+          "Neurone multipolaire",
+          "Neurone unipolaire (en T)",
+          "Neurone pyramidal",
+          "Cellule de Purkinje"
         ],
-        "correctIndex": 1,
-        "explanation": "Les dendrites constituent la zone réceptrice qui conduit l'influx nerveux vers le corps cellulaire."
+        "answerIndex": 1,
+        "explanation": "Les neurones sensitifs des ganglions spinaux sont des neurones pseudo-unipolaires en T."
+      },
+      {
+        "question": "Quel est le rôle principal des astrocytes dans le système nerveux central ?",
+        "choices": [
+          "Produire les potentiels d'action",
+          "Assurer le soutien, la nutrition des neurones et participer à la barrière hémato-encéphalique",
+          "Former la gaine de Schwann des nerfs",
+          "Contracter les muscles squelettiques"
+        ],
+        "answerIndex": 1,
+        "explanation": "Les astrocytes relient les capillaires sanguins aux neurones, régulent le milieu extracellulaire et participent à la barrière hémato-encéphalique."
+      },
+      {
+        "question": "Que démontre l'expérience de mérotomie réalisée sur une amibe ?",
+        "choices": [
+          "Que le cytoplasme peut vivre indéfiniment sans noyau",
+          "Que le noyau a un rôle trophique indispensable à la survie et à la régénération cellulaire",
+          "Que les neurones se divisent rapidement par mitose",
+          "Que la myéline est produite par l'amibe"
+        ],
+        "answerIndex": 1,
+        "explanation": "Le fragment anucléé dégénère et meurt tandis que le fragment nucléé survit et régénère."
+      },
+      {
+        "question": "Lors de la régénération d'un nerf périphérique suturé, à partir de quelle partie l'axone repousse-t-il ?",
+        "choices": [
+          "Du bout périphérique vers la moelle",
+          "Du bout central (relié au corps cellulaire) vers la périphérie, guidé par les cellules de Schwann",
+          "Des macrophages",
+          "De l'épinèvre"
+        ],
+        "answerIndex": 1,
+        "explanation": "Le bout central émet un cône de croissance qui s'allonge à 1–2 mm/jour dans le tube formé par les cellules de Schwann."
+      },
+      {
+        "question": "Pourquoi une section complète de la moelle épinière (SNC) ne régénère-t-elle pas comme un nerf périphérique ?",
+        "choices": [
+          "Parce que les neurones de la moelle n'ont pas de noyau",
+          "En raison de l'absence de gaine de Schwann et de la formation d'une cicatrice gliale inhibitrice",
+          "Parce qu'il n'y a pas d'axones dans la moelle",
+          "Parce que le LCR détruit les axones"
+        ],
+        "answerIndex": 1,
+        "explanation": "Dans le SNC, les oligodendrocytes ne forment pas de tubes guides de régénération et la cicatrice gliale bloque la repousse axonale."
+      },
+      {
+        "question": "Quelle est la vitesse approximative de régénération d'un axone dans un nerf périphérique humain ?",
+        "choices": [
+          "10 cm par jour",
+          "1 à 2 mm par jour",
+          "1 mètre par heure",
+          "0,001 mm par an"
+        ],
+        "answerIndex": 1,
+        "explanation": "Un axone périphérique repousse lentement, à environ 1 à 2 mm par jour (3 à 6 cm par mois)."
+      },
+      {
+        "question": "Quelle maladie est due à une destruction auto-immune de la gaine de myéline dans le système nerveux central ?",
+        "choices": [
+          "La sclérose en plaques",
+          "Le paludisme",
+          "La drépanocytose",
+          "Le diabète de type 2"
+        ],
+        "answerIndex": 0,
+        "explanation": "La sclérose en plaques détruit la myéline des oligodendrocytes dans le SNC, ralentissant ou bloquant la conduction nerveuse."
       }
     ],
     "fiche_memo": [
-      "Le neurone est l'unité structurale et fonctionnelle du tissu nerveux.",
-      "Le corps cellulaire (soma) contient le noyau et constitue le centre trophique du neurone.",
-      "L'axone conduit le message nerveux loin du corps cellulaire.",
-      "La gaine de myéline est interrompue par les nœuds de Ranvier.",
-      "La substance grise contient les corps cellulaires, la substance blanche contient les axones myélinisés.",
-      "La section d'un axone entraîne sa dégénérescence distale ou dégénérescence wallérienne."
+      "Neurone = unité structurale, fonctionnelle et trophique du tissu nerveux : corps cellulaire (noyau, corps de Nissl = RER), dendrites (réception, cellulipète), axone unique (conduction, cellulifuge) et boutons synaptiques.",
+      "Cellules gliales (névroglie) : cellules de Schwann (myéline du SNP + guide de régénération), oligodendrocytes (myéline du SNC), astrocytes (nutrition, BHE), microglie (défense).",
+      "Fibre myélinisée : axone + gaine de myéline lipidique isolante interrompue par les nœuds de Ranvier → conduction saltatoire rapide (10–120 m/s) ; fibre amyélinique → conduction continue lente (0,5–2 m/s).",
+      "Nerf périphérique = câble de milliers de fibres groupées en faisceaux par 3 enveloppes conjonctives : épinèvre (externe), périnèvre (faisceaux), endonèvre (chaque fibre).",
+      "Preuves de l'unité cellulaire : mérotomie de l'amibe (rôle trophique du noyau) + dégénérescence wallérienne (mort du bout séparé du corps cellulaire) + embryologie.",
+      "Régénération nerveuse : possible dans le SNP après suture grâce aux cellules de Schwann (~1 à 2 mm/jour), mais pratiquement impossible dans le SNC."
     ],
     "lexique": [
       {
-        "terme": "Neurone",
-        "definition": "Cellule excitable constituant l'unité anatomique et fonctionnelle du système nerveux."
-      },
-      {
-        "terme": "Soma",
-        "definition": "Corps cellulaire du neurone renfermant le noyau et les principaux organites."
-      },
-      {
-        "terme": "Axone",
-        "definition": "Prolongement unique du neurone transmettant l'influx nerveux vers d'autres cellules."
+        "terme": "Corps de Nissl",
+        "definition": "Amas basophiles de réticulum endoplasmique rugueux (RER) présents dans le corps cellulaire du neurone, assurant une intense synthèse protéique."
       },
       {
         "terme": "Gaine de myéline",
-        "definition": "Revêtement lipidique isolant entourant certains axones et accélérant la conduction."
+        "definition": "Manchon lipidique isolant formé par l'enroulement membranaire des cellules de Schwann (SNP) ou des oligodendrocytes (SNC) autour de certains axones."
       },
       {
         "terme": "Nœud de Ranvier",
-        "definition": "Interruption de la gaine de myéline entre deux cellules de Schwann successives."
+        "definition": "Étranglement régulier de la fibre nerveuse myélinisée où la membrane de l'axone est directement exposée au milieu extracellulaire, siège de la conduction saltatoire."
       },
       {
-        "terme": "Dégénérescence wallérienne",
-        "definition": "Destruction du segment distal d'une fibre nerveuse suite à une section."
+        "terme": "Névroglie (cellules gliales)",
+        "definition": "Ensemble des cellules non excitables du tissu nerveux (astrocytes, oligodendrocytes, microglie, cellules de Schwann) qui soutiennent, nourrissent, protègent et myélinisent les neurones."
+      },
+      {
+        "terme": "Mérotomie",
+        "definition": "Section expérimentale d'une cellule (comme une amibe) en un fragment nucléé et un fragment anucléé, démontrant le rôle trophique indispensable du noyau."
+      },
+      {
+        "terme": "Épinèvre / Périnèvre / Endonèvre",
+        "definition": "Les trois enveloppes de tissu conjonctif qui protègent respectivement l'ensemble d'un nerf, chacun de ses faisceaux et chacune de ses fibres nerveuses."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Neurone",
+        "front": "Quelles sont les trois grandes parties d'un neurone multipolaire et leurs rôles ?",
+        "back": "1. Dendrites (réception, sens cellulipète). 2. Corps cellulaire / soma (intégration et métabolisme grâce au noyau et aux corps de Nissl). 3. Axone + boutons synaptiques (conduction cellulifuge et transmission synaptique)."
+      },
+      {
+        "tag": "Névroglie",
+        "front": "Quelle est la différence entre une cellule de Schwann et un oligodendrocyte ?",
+        "back": "La cellule de Schwann myélinise 1 segment d'axone dans le SNP (nerfs) et permet la régénération ; l'oligodendrocyte myélinise plusieurs axones dans le SNC (cerveau, moelle)."
+      },
+      {
+        "tag": "Fibres",
+        "front": "Pourquoi une fibre myélinisée conduit-elle l'influx beaucoup plus vite qu'une fibre amyélinique ?",
+        "back": "La myéline lipidique isole l'axone et force le potentiel d'action à sauter d'un nœud de Ranvier à l'autre (conduction saltatoire : 10–120 m/s contre 0,5–2 m/s)."
+      },
+      {
+        "tag": "Nerf",
+        "front": "Quelles sont les 3 enveloppes conjonctives d'un nerf périphérique de l'extérieur vers l'intérieur ?",
+        "back": "Épinèvre (entoure tout le nerf) → Périnèvre (entoure chaque faisceau de fibres) → Endonèvre (entoure chaque fibre individuelle)."
+      },
+      {
+        "tag": "Preuves",
+        "front": "Comment la mérotomie et la dégénérescence wallérienne prouvent-elles l'unité cellulaire du neurone ?",
+        "back": "La mérotomie prouve que le cytoplasme sans noyau meurt ; la dégénérescence du bout périphérique d'un nerf coupé prouve donc que l'axone est le prolongement d'un corps cellulaire nucléé situé dans la substance grise ou le ganglion spinal."
+      },
+      {
+        "tag": "Régénération",
+        "front": "À quelle vitesse régénère un nerf périphérique suturé et quel est le rôle des cellules de Schwann ?",
+        "back": "Environ 1 à 2 mm/jour ; les cellules de Schwann survivent, forment un tube guide pour le bourgeon axonal venu du bout central et reconstituent la gaine de myéline."
       }
     ],
     "metadata_future": {
       "wolof_pret": false
-    },
-    "partie": "Programme officiel",
-    "resume_court": "Etude approfondie de la structure du tissu nerveux, des composants du neurone multipolaire, de la distinction entre substance grise et blanche, ainsi que des mécanismes de trophicité et de dégénérescence wallérienne."
+    }
   },
   {
     "id": "tle-svt-04-proprietes-tissu-nerveux",
     "niveau": "terminale",
     "serie": "S1, S2",
     "matiere": "svt",
+    "partie": "Partie 1 · Relations avec le milieu extérieur et Neurophysiologie",
     "numero_chapitre": 4,
     "titre_chapitre": "Propriétés du tissu nerveux : excitabilité et conductibilité",
+    "resume_court": "Excitabilité du nerf et de la fibre isolée (stimuli, courbe seuil intensité-durée de Lapicque, rhéobase, temps utile, chronaxie, période réfractaire), loi du tout ou rien d'une fibre vs loi du recrutement d'un nerf entier, et conditions de la conductibilité nerveuse.",
     "duree_heures": 4,
     "objectifs_pedagogiques": [
-      "Définir les deux propriétés fondamentales du nerf et du neurone : excitabilité et conductibilité",
-      "Tracer et exploiter la courbe seuil intensité-durée : rhéobase, temps utile et chronaxie",
-      "Distinguer la réponse graduée d'un nerf entier de la loi du tout ou rien d'une fibre isolée"
+      "Définir les deux propriétés physiologiques fondamentales du tissu nerveux : l'excitabilité et la conductibilité.",
+      "Tracer et exploiter la courbe seuil intensité-durée (courbe de Lapicque) pour déterminer la rhéobase, le temps utile et la chronaxie, et comparer l'excitabilité de deux nerfs.",
+      "Expliquer la loi du tout ou rien sur une fibre nerveuse isolée et la loi du recrutement (réponse graduée) sur un nerf entier.",
+      "Distinguer la période réfractaire absolue et la période réfractaire relative et montrer leur rôle dans le codage en fréquence.",
+      "Énoncer les conditions physiologiques indispensables à la conductibilité de l'influx nerveux et la notion de conductibilité indifférente sur une fibre isolée."
     ],
     "prerequis": [
-      "Structure générale du neurone et de la fibre nerveuse",
-      "Notion de potentiel de repos et de potentiel d'action",
-      "Organisation générale du système nerveux central et périphérique"
+      "Structure microscopique du neurone, de la fibre nerveuse et d'un nerf entier (Chapitre 3).",
+      "Notion d'intensité électrique, de durée de stimulation et de lecture d'un graphique.",
+      "Notions élémentaires d'enregistrement à l'oscilloscope."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Comment définit-on la rhéobase sur la courbe intensité-durée (courbe de Lapicque) ?",
+        "choices": [
+          "La durée minimale pour exciter un nerf",
+          "L'intensité minimale (seuil) capable de déclencher une réponse quelle que soit la durée de stimulation",
+          "Le double de l'intensité maximale",
+          "La vitesse de conduction de l'influx nerveux"
+        ],
+        "answerIndex": 1,
+        "explanation": "La rhéobase (Rh) est l'intensité seuil minimale permettant d'obtenir une réponse pour une durée suffisante (asymptote horizontale de la courbe de Lapicque)."
+      },
+      {
+        "question": "Comment évolue l'amplitude de la réponse d'une fibre nerveuse ISOLÉE lorsque l'intensité de stimulation dépasse le seuil ?",
+        "choices": [
+          "Elle augmente proportionnellement à l'intensité",
+          "Elle reste constante et maximale d'emblée : c'est la loi du tout ou rien",
+          "Elle diminue progressivement",
+          "Elle disparaît totalement"
+        ],
+        "answerIndex": 1,
+        "explanation": "Une fibre nerveuse isolée obéit à la loi du tout ou rien : en dessous du seuil, aucune réponse ; dès que le seuil est atteint ou dépassé, la réponse est d'emblée maximale et d'amplitude constante."
+      },
+      {
+        "question": "Comment évolue l'amplitude de la réponse globale d'un NERF ENTIER lorsque l'intensité de stimulation augmente au-delà du seuil ?",
+        "choices": [
+          "Elle reste toujours constante",
+          "Elle augmente progressivement jusqu'à un plateau maximal (loi du recrutement des fibres)",
+          "Elle reste nulle",
+          "Elle devient négative"
+        ],
+        "answerIndex": 1,
+        "explanation": "Un nerf entier renferme des milliers de fibres ayant des seuils d'excitabilité différents : plus l'intensité augmente, plus on recrute de fibres, jusqu'à ce que toutes les fibres du nerf soient excitées (plateau)."
+      }
     ],
     "sections": [
       {
-        "titre": "1. Généralités sur les propriétés fondamentales du tissu nerveux",
-        "explication_complete": [
-          "Le tissu nerveux est constitué de cellules hautement spécialisées, les neurones, et de cellules de soutien formant la névroglie. Deux propriétés physiologiques majeures caractérisent ce tissu : l'excitabilité et la conductibilité.",
-          "L'excitabilité (ou irritabilité) est la capacité d'une cellule vivante à réagir à une stimulation extérieure en modifiant son activité électrique membranaire. Cette propriété n'est pas exclusive au tissu nerveux, mais elle y est particulièrement développée.",
-          "La conductibilité est l'aptitude de la fibre nerveuse à propager le message né sous l'effet de l'excitation le long de son axone, sous forme de potentiel d'action ou d'influx nerveux, sans décrément.",
-          "Pour mettre en évidence ces propriétés en laboratoire, on utilise traditionnellement le nerf sciatique de batracien ou des préparations cellulaires isolées. Les stimulations peuvent être de nature électrique, chimique, mécanique ou thermique, l'excitation électrique restant la plus utilisée en raison de sa précision et de sa réversibilité."
-        ],
-        "encadres": [
+        "titre": "1. L'excitabilité nerveuse et les conditions d'efficacité d'un stimulus",
+        "sous_sections": [
           {
-            "type": "REGLE",
-            "titre": "Définition des propriétés",
-            "contenu": "L'excitabilité est la capacité de réagir à un stimulus par une variation de potentiel. La conductibilité est la capacité de propager cette variation le long de la fibre sous forme d'un message nerveux."
-          }
-        ],
-        "formules": []
-      },
-      {
-        "titre": "2. Étude de l'excitabilité : Courbe intensité-durée de Lapicque",
-        "explication_complete": [
-          "Pour exciter une fibre nerveuse ou un nerf, il ne suffit pas d'appliquer un courant de n'importe quelle intensité. Il existe une relation étroite entre l'intensité $I$ du stimulus électrique efficace et la durée $d$ pendant laquelle ce courant est appliqué.",
-          "Si l'on fait varier la durée d'application d'un courant électrique et que l'on détermine l'intensité minimale (seuil) nécessaire pour obtenir une réponse, on obtient, en traçant $I$ en fonction de $d$, une courbe hyperbolique appelée courbe d'excitabilité ou courbe de Lapicque.",
-          "Cette courbe met en évidence des paramètres caractéristiques : la rhéobase (intensité minimale pour un temps infini), le temps utile (durée minimale nécessaire pour exciter la fibre avec la rhéobase) et la chronaxie (durée minimale nécessaire pour obtenir une réponse avec un courant d'intensité égale au double de la rhéobase)."
-        ],
-        "encadres": [
-          {
-            "type": "METHODE",
-            "titre": "Exploitation de la courbe de Lapicque",
-            "contenu": "Pour trouver la rhéobase $R$, on lit l'asymptote horizontale de la courbe pour les temps longs. Pour trouver la chronaxie $C$, on repère la valeur $2R$ sur l'axe des intensités, on rejoint la courbe, puis on lit la durée correspondante sur l'axe des abscisses."
+            "numero": "1.1",
+            "titre": "Définition de l'excitabilité et types de stimuli",
+            "explication_complete": [
+              "L'excitabilité est l'aptitude d'une cellule nerveuse (ou d'un nerf) à réagir à une variation de son environnement (appelée stimulus ou excitant) en donnant naissance à un message nerveux (potentiel d'action). Elle se met en évidence classiquement sur une préparation nerf sciatique – muscle gastrocnémien de grenouille : une stimulation efficace portée sur le nerf provoque la contraction immédiate du muscle.",
+              "Un nerf peut répondre à plusieurs natures d'excitants artificiels : mécaniques (pincement, choc), thermiques (chaleur ou froid brutal), chimiques (acide dilué, solution salée concentrée) ou électriques (courant continu ou décharge de condensateur). En physiologie expérimentale, on privilégie toujours le stimulus électrique car il est facilement dosable (en intensité et en durée), répétable avec précision et non destructeur pour le tissu nerveux tant qu'il reste modéré.",
+              "Pour qu'une stimulation électrique soit efficace, trois conditions doivent être réunies simultanément : (1) une intensité suffisante (supérieure ou égale au seuil) ; (2) une durée d'application suffisante ; (3) une variation suffisamment brusque de l'intensité (un courant qui augmente très lentement n'excite pas le nerf : c'est le phénomène d'accommodation). De plus, avec un courant continu, le nerf ne réagit qu'à la fermeture et à l'ouverture du circuit (variation brutale du courant), jamais pendant le passage d'un courant constant."
+            ],
+            "formules": [
+              "\\text{Stimulation efficace} \\Longleftrightarrow I \\ge I_{\\text{seuil}} \\;\\; \\text{ET} \\;\\; t \\ge t_{\\text{seuil}} \\;\\; \\text{ET} \\;\\; \\text{établissement brusque}"
+            ],
+            "tableau": {
+              "titre": "Comparaison des différents types d'excitants du nerf en laboratoire",
+              "colonnes": [
+                "Nature du stimulus",
+                "Exemple",
+                "Avantages / Limites en expérimentation"
+              ],
+              "lignes": [
+                [
+                  "Mécanique",
+                  "Pincement du nerf",
+                  "Simple, mais non quantifiable et lèse rapidement les fibres"
+                ],
+                [
+                  "Chimique",
+                  "Goutte d'acide ou de NaCl",
+                  "Difficile à doser précisément et altère la membrane"
+                ],
+                [
+                  "Thermique",
+                  "Contact d'une tige chaude",
+                  "Peu précis et risque de brûlure irréversible"
+                ],
+                [
+                  "Électrique",
+                  "Impulsion rectangulaire calibrée",
+                  "Idéal : intensité et durée réglables, reproductible, non destructeur"
+                ]
+              ]
+            },
+            "methode": {
+              "titre": "Justifier le choix du stimulus électrique au BAC",
+              "etapes": [
+                "Citer trois qualités précises : (1) facilement mesurable et réglable (intensité en mA ou mV, durée en ms) ; (2) répétable à l'identique ; (3) respectueux de l'intégrité du nerf (non lésionnel aux intensités physiologiques)."
+              ]
+            },
+            "exemple_resolu": {
+              "titre": "Mise en évidence du phénomène d'accommodation",
+              "enonce": "Sur un nerf sciatique de grenouille, une impulsion rectangulaire brusque de $3\\text{ mV}$ déclenche immédiatement la contraction du muscle gastrocnémien. En revanche, si on fait monter lentement la tension de $0$ à $10\\text{ mV}$ en $5\\text{ secondes}$, le muscle ne se contracte pas. Expliquer cette différence.",
+              "etapes": [
+                "La montée brusque à $3\\text{ mV}$ provoque une dépolarisation rapide qui ouvre simultanément les canaux sodium voltage-dépendants et déclenche un potentiel d'action.",
+                "Lors d'une montée très lente (pente trop faible), les canaux sodium s'inactivent progressivement avant que le seuil ne soit franchi : le nerf s'adapte sans répondre. C'est la loi d'accommodation."
+              ],
+              "conclusion": "L'efficacité d'un stimulus électrique dépend non seulement de son intensité et de sa durée, mais aussi de la brusquerie de son établissement."
+            },
+            "attention": {
+              "titre": "Ne pas confondre excitant naturel et excitant artificiel",
+              "contenu": "Dans l'organisme vivant, un nerf n'est pas excité par des électrodes mais par des récepteurs sensoriels (lumière, son, pression, étirement) ou par d'autres neurones au niveau des synapses."
+            }
           },
           {
-            "type": "ATTENTION",
-            "titre": "Unité de la chronaxie",
-            "contenu": "La chronaxie s'exprime généralement en millisecondes ($\text{ms}$) ou en microsecondes ($\\mu\\text{s}$). C'est un indicateur de l'excitabilité : plus la chronaxie est faible, plus le tissu est excitable."
+            "numero": "1.2",
+            "titre": "Courbe seuil intensité-durée (courbe de Lapicque) : rhéobase, temps utile et chronaxie",
+            "explication_complete": [
+              "Pour étudier quantitativement la relation entre l'intensité $I$ et la durée $t$ d'une stimulation électrique, on cherche pour différentes durées d'impulsion la plus petite intensité $I$ capable de déclencher une réponse (intensité liminaire ou seuil). En portant $I$ en ordonnée et $t$ en abscisse, on obtient une courbe hyperbolique décroissante appelée courbe seuil intensité-durée ou courbe de Lapicque.",
+              "Cette courbe partage le plan en deux zones : tout couple $(t, I)$ situé AU-DESSUS ou SUR la courbe est efficace (stimulation supraliminaire ou liminaire) ; tout couple situé EN DESSOUS de la courbe est inefficace (stimulation infraliminaire).",
+              "Elle permet de définir trois paramètres caractéristiques fondamentaux :",
+              "1. La rhéobase ($Rh$) : c'est l'intensité minimale (seuil absolu) en dessous de laquelle aucune excitation n'est possible, quelle que soit la durée de passage du courant. Graphiquement, c'est l'ordonnée de l'asymptote horizontale de la courbe.",
+              "2. Le temps utile ($Tu$) : c'est la durée minimale d'application nécessaire pour qu'une stimulation d'intensité exactement égale à la rhéobase ($I = Rh$) soit efficace. En pratique, il est imprécis à lire car la courbe approche lentement de son asymptote.",
+              "3. La chronaxie ($Ch$ ou $\\tau$) : introduite par Louis Lapicque pour pallier l'imprécision du temps utile, c'est la durée minimale d'application nécessaire pour déclencher une réponse avec une intensité égale au DOUBLE de la rhéobase ($I = 2\\,Rh$). La chronaxie se lit dans la partie pentue de la courbe (donc avec une grande précision) et constitue l'indice de référence de l'excitabilité : plus la chronaxie est petite, plus le tissu est excitable (un nerf myélinisé a une chronaxie très courte, de $0{,}1$ à $0{,}5\\text{ ms}$, alors qu'un muscle lisse a une chronaxie beaucoup plus longue)."
+            ],
+            "formules": [
+              "I = Rh \\Longrightarrow t_{\\min} = Tu \\text{ (temps utile)}",
+              "I = 2\\,Rh \\Longrightarrow t_{\\min} = Ch \\text{ (chronaxie)}",
+              "Ch_A < Ch_B \\Longrightarrow \\text{le nerf } A \\text{ est plus excitable que le nerf } B"
+            ],
+            "tableau": {
+              "titre": "Paramètres caractéristiques de la courbe de Lapicque",
+              "colonnes": [
+                "Paramètre",
+                "Définition exacte",
+                "Lecture graphique",
+                "Intérêt physiologique"
+              ],
+              "lignes": [
+                [
+                  "Rhéobase (Rh)",
+                  "Intensité seuil minimale pour une durée longue",
+                  "Ordonnée du plateau horizontal",
+                  "Donne le seuil absolu d'intensité"
+                ],
+                [
+                  "Temps utile (Tu)",
+                  "Durée minimale pour I = Rh",
+                  "Abscisse du début du plateau horizontal",
+                  "Imprécis à mesurer graphiquement"
+                ],
+                [
+                  "Chronaxie (Ch)",
+                  "Durée minimale pour I = 2 × Rh",
+                  "Abscisse correspondant à 2 Rh (zone pentue)",
+                  "Mesure précise de l'excitabilité (plus Ch est petit, plus c'est excitable)"
+                ]
+              ]
+            },
+            "methode": {
+              "titre": "Déterminer Rh, Tu et Ch sur un tableau de mesures ou un graphique au BAC",
+              "etapes": [
+                "Tracer la courbe $I = f(t)$ avec des échelles soignées et une courbe lissée (jamais en segments brisés).",
+                "Repérer le palier horizontal final : sa valeur en ordonnée est la rhéobase $Rh$, et la première abscisse qui atteint ce palier est le temps utile $Tu$.",
+                "Calculer $2\\,Rh$, repérer cette valeur sur l'axe des ordonnées, projeter horizontalement jusqu'à la courbe puis verticalement sur l'axe des abscisses : la valeur lue est la chronaxie $Ch$."
+              ]
+            },
+            "exemple_resolu": {
+              "titre": "Exploitation d'un tableau de mesures de Lapicque (type BAC)",
+              "enonce": "Sur un nerf sciatique de grenouille, on mesure les intensités seuils $I$ (en mV) pour différentes durées $t$ (en ms) : $(t=0{,}1\\text{ ms} ; I=120\\text{ mV})$, $(0{,}2 ; 70)$, $(0{,}3 ; 50)$, $(0{,}5 ; 38)$, $(0{,}8 ; 30)$, $(1{,}2 ; 26)$, $(1{,}6 ; 25)$, $(2{,}0 ; 25)$, $(2{,}5 ; 25)$.\n1. Déterminer la rhéobase $Rh$, le temps utile $Tu$ et la chronaxie $Ch$.\n2. Une stimulation de $I = 40\\text{ mV}$ pendant $t = 0{,}2\\text{ ms}$ est-elle efficace ?",
+              "etapes": [
+                "1. À partir de $t = 1{,}6\\text{ ms}$, l'intensité seuil reste constante à $25\\text{ mV}$ : donc $Rh = 25\\text{ mV}$ et $Tu = 1{,}6\\text{ ms}$.",
+                "Calcul du double de la rhéobase : $2\\,Rh = 2 \\times 25 = 50\\text{ mV}$. Dans le tableau, $I = 50\\text{ mV}$ correspond exactement à $t = 0{,}3\\text{ ms}$ : donc $Ch = 0{,}3\\text{ ms}$.",
+                "2. Pour $t = 0{,}2\\text{ ms}$, le seuil d'excitation est $I_{\\text{seuil}} = 70\\text{ mV}$. Comme $40\\text{ mV} < 70\\text{ mV}$, le point $(0{,}2 ; 40)$ est situé EN DESSOUS de la courbe : la stimulation est infraliminaire, donc inefficace."
+              ],
+              "conclusion": "$Rh = 25\\text{ mV}$, $Tu = 1{,}6\\text{ ms}$, $Ch = 0{,}3\\text{ ms}$, et la stimulation $(0{,}2\\text{ ms} ; 40\\text{ mV})$ est inefficace."
+            },
+            "attention": {
+              "titre": "Chronaxie petite = grande excitabilité !",
+              "contenu": "Ne pas inverser le sens de comparaison : un nerf dont la chronaxie est $0{,}2\\text{ ms}$ est PLUS excitable qu'un nerf dont la chronaxie est $0{,}8\\text{ ms}$, car il a besoin de moins de temps pour répondre à $2\\,Rh$."
+            }
           }
-        ],
-        "formules": [
-          "I = f(d)",
-          "\\text{Chronaxie} = d \\text{ pour } I = 2 \\times \\text{Rhéobase}"
         ]
       },
       {
-        "titre": "3. Réponse d'une fibre isolée versus réponse d'un nerf entier",
-        "explication_complete": [
-          "L'enregistrement de l'activité électrique d'une fibre nerveuse isolée (axone géant de calmar ou fibre unique) soumis à des stimulations d'intensités croissantes met en évidence la loi du 'tout ou rien'. En deçà d'un certain seuil d'intensité, aucun potentiel d'action n'est généré. Dès que le seuil est atteint ou dépassé, un potentiel d'action d'amplitude et de forme maximales et constantes apparaît, quelle que soit l'intensité du stimulus au-delà du seuil.",
-          "À l'inverse, si l'on stimule un nerf entier (qui est un assemblage de milliers de fibres nerveuses de diamètres et donc de seuils d'excitabilité différents), la réponse globale enregistrée n'obéit pas à la loi du tout ou rien.",
-          "Lorsque l'intensité de stimulation augmente progressivement à partir du seuil du nerf, l'amplitude du potentiel global augmente de manière graduée jusqu'à atteindre un palier maximal. Ce palier correspond au recrutement de la totalité des fibres constituant le nerf."
-        ],
-        "encadres": [
+        "titre": "2. Réponses à des intensités croissantes : fibre isolée vs nerf entier",
+        "sous_sections": [
           {
-            "type": "REGLE",
-            "titre": "Loi du tout ou rien (fibre isolée)",
-            "contenu": "Une fibre nerveuse isolée ne répond pas ou répond toujours avec la même amplitude maximale dès que le seuil d'excitabilité est atteint."
+            "numero": "2.1",
+            "titre": "La loi du tout ou rien sur une fibre nerveuse isolée",
+            "explication_complete": [
+              "Lorsqu'on stimule une fibre nerveuse isolée (par exemple un axone géant de calmar ou une fibre isolée de nerf sciatique) avec des chocs électriques d'intensité progressivement croissante ($I_1 < I_2 < I_3 < I_4 < I_5$) et qu'on enregistre sa réponse électrique à l'oscilloscope, on observe un comportement binaire remarquable :",
+              "- Pour toute intensité inférieure au seuil d'excitation ($I < I_{\\text{seuil}}$, stimulations infraliminaires), la fibre ne produit aucun potentiel d'action (aucune réponse propagée).",
+              "- Dès que l'intensité atteint le seuil ($I = I_{\\text{seuil}}$, stimulation liminaire), la fibre produit un potentiel d'action dont l'amplitude est d'emblée MAXIMALE (environ $100\\text{ mV}$, de $-70\\text{ mV}$ à $+30\\text{ mV}$).",
+              "- Si l'on continue d'augmenter l'intensité ($I > I_{\\text{seuil}}$, stimulations supraliminaires), l'amplitude du potentiel d'action n'augmente plus : elle demeure rigoureusement constante.",
+              "C'est la loi du tout ou rien : une fibre nerveuse isolée soit ne répond pas du tout, soit répond d'emblée au maximum de son amplitude. Conséquence capitale : sur une fibre nerveuse isolée, l'intensité d'un stimulus ne peut PAS être codée en amplitude ; elle est codée en FRÉQUENCE de potentiels d'action (plus le stimulus est intense, plus le nombre de potentiels d'action par seconde est élevé)."
+            ],
+            "formules": [
+              "\\text{Fibre isolée} : \\begin{cases} I < I_{\\text{seuil}} \\implies A = 0 \\\\ I \\ge I_{\\text{seuil}} \\implies A = A_{\\max} = \\text{constante} \\end{cases}",
+              "\\text{Codage sur une fibre} : I \\uparrow \\implies \\text{Fréquence des PA } \\uparrow \\quad (\\text{amplitude constante})"
+            ],
+            "tableau": {
+              "titre": "Comparaison de la réponse d'une fibre isolée et d'un nerf entier",
+              "colonnes": [
+                "Critère",
+                "Fibre nerveuse isolée",
+                "Nerf entier (milliers de fibres)"
+              ],
+              "lignes": [
+                [
+                  "Pour I < seuil",
+                  "Aucune réponse (0)",
+                  "Aucune réponse (0)"
+                ],
+                [
+                  "Pour I ≥ seuil (croissant)",
+                  "Amplitude d'emblée maximale et constante",
+                  "Amplitude croissante par paliers jusqu'à un maximum"
+                ],
+                [
+                  "Loi physiologique",
+                  "Loi du tout ou rien",
+                  "Loi du recrutement (réponse graduée)"
+                ],
+                [
+                  "Mode de codage de l'intensité",
+                  "En fréquence de PA",
+                  "En nombre de fibres recrutées (et en fréquence)"
+                ]
+              ]
+            },
+            "methode": {
+              "titre": "Reconnaître immédiatement un enregistrement de fibre isolée vs nerf entier",
+              "etapes": [
+                "Observer la courbe d'amplitude $A = f(I)$ : si elle présente un saut brutal vertical de $0$ à $A_{\\max}$ suivi d'un plateau horizontal plat, il s'agit d'une FIBRE ISOLÉE (loi du tout ou rien).",
+                "Si l'amplitude augmente progressivement avec $I$ avant d'atteindre un plateau maximal, il s'agit d'un NERF ENTIER (loi du recrutement)."
+              ]
+            },
+            "exemple_resolu": {
+              "titre": "Codage de la pression cutanée sur une fibre sensitive isolée",
+              "enonce": "On appuie sur un récepteur tactile de la peau (corpuscule de Pacini) avec des masses croissantes ($2\\text{ g}$, $10\\text{ g}$, $40\\text{ g}$) et on enregistre l'activité de la fibre nerveuse sensitive unique qui en part. Pour $2\\text{ g}$, on enregistre $5\\text{ PA/s}$ d'amplitude $100\\text{ mV}$ ; pour $10\\text{ g}$, $25\\text{ PA/s}$ de $100\\text{ mV}$ ; pour $40\\text{ g}$, $80\\text{ PA/s}$ de $100\\text{ mV}$. Quelle double conclusion tirer ?",
+              "etapes": [
+                "1. L'amplitude reste rigoureusement égale à $100\\text{ mV}$ quelle que soit la masse : la fibre isolée obéit bien à la loi du tout ou rien.",
+                "2. La fréquence des potentiels d'action passe de $5$ à $25$ puis $80\\text{ PA/s}$ lorsque la pression augmente : le message nerveux est codé en modulation de fréquence de potentiels d'action."
+              ],
+              "conclusion": "Le système nerveux code l'intensité d'une stimulation sur une fibre unique par la fréquence (nombre par seconde) de PA d'amplitude invariable."
+            },
+            "attention": {
+              "titre": "Ne pas appliquer la loi du tout ou rien à un nerf entier",
+              "contenu": "La loi du tout ou rien est valable UNIQUEMENT pour une fibre nerveuse isolée (un neurone), jamais pour un nerf entier qui est un faisceau de milliers de fibres."
+            }
           },
           {
-            "type": "EXEMPLE_RESOLU",
-            "titre": "Interprétation du recrutement",
-            "contenu": "Si l'intensité du stimulus augmente, de plus en plus de fibres de seuils élevés sont recrutées, ce qui explique l'augmentation progressive de l'amplitude du potentiel d'action global du nerf."
+            "numero": "2.2",
+            "titre": "La loi du recrutement sur un nerf entier (réponse globale graduée)",
+            "explication_complete": [
+              "Si l'on réalise la même expérience de stimulations d'intensités croissantes ($I_1 < I_2 < \\dots < I_7$) sur un nerf entier (tel le nerf sciatique de grenouille), l'oscilloscope enregistre un potentiel global (ou potentiel d'action composé) dont l'amplitude varie différemment :",
+              "- Pour $I_1$ (infraliminaire), aucune fibre n'est excitée : réponse nulle.",
+              "- Pour $I_2$ (seuil du nerf), seules les fibres les plus excitables (souvent les plus grosses et les plus proches des électrodes) répondent : on obtient une réponse de faible amplitude.",
+              "- De $I_2$ à $I_5$, à mesure que l'intensité augmente, de nouvelles fibres de moins en moins excitables (seuils plus élevés) atteignent leur propre seuil et entrent en jeu : l'amplitude globale du potentiel composé augmente progressivement. C'est le phénomène de recrutement (ou sommation spatiale des réponses individuelles des fibres).",
+              "- À partir de $I_6$ (intensité maximale ou saturante), toutes les fibres constituant le nerf sont excitées : même si l'on augmente encore l'intensité ($I_7 > I_6$), l'amplitude de la réponse globale n'augmente plus et reste bloquée sur un plateau maximal ($A_{\\max}$).",
+              "Ce comportement ne contredit absolument pas la loi du tout ou rien : chaque fibre individuelle du nerf obéit strictement à la loi du tout ou rien, mais comme les milliers de fibres d'un nerf ont des diamètres, des positions et des seuils d'excitabilité différents, la somme de leurs réponses produit une réponse globale graduée."
+            ],
+            "formules": [
+              "A_{\\text{nerf}}(I) = \\sum_{k=1}^{N_{\\text{recrutées}}(I)} a_k \\quad \\xrightarrow{I \\ge I_{\\text{sat}}} \\quad A_{\\max} \\text{ (100 \\% des fibres excitées)}"
+            ],
+            "demonstration": {
+              "titre": "Comment concilier loi du tout ou rien et réponse graduée du nerf ?",
+              "etapes": [
+                "Considérer un nerf contenant $N$ fibres de seuils croissants $s_1 < s_2 < \\dots < s_N$, chacune répondant en tout ou rien.",
+                "Quand $I$ augmente de $s_1$ à $s_N$, le nombre de fibres dont le seuil est dépassé augmente progressivement : la somme des potentiels élémentaires enregistrés par l'électrode externe croît donc avec $I$.",
+                "Dès que $I \\ge s_N$, les $N$ fibres répondent toutes simultanément à leur maximum : l'amplitude globale atteint un plateau constant $A_{\\max}$."
+              ],
+              "conclusion": "La réponse graduée d'un nerf entier est la conséquence directe de sa structure multifibrillaire et de l'hétérogénéité des seuils de ses fibres."
+            },
+            "exemple_resolu": {
+              "titre": "Interprétation d'une série de stimulations sur le nerf sciatique",
+              "enonce": "On stimule un nerf sciatique de grenouille avec 6 intensités croissantes : $I_1 = 0{,}2\\text{ V}$ (amplitude $0\\text{ mV}$), $I_2 = 0{,}5\\text{ V}$ ($2\\text{ mV}$), $I_3 = 1{,}0\\text{ V}$ ($6\\text{ mV}$), $I_4 = 1{,}5\\text{ V}$ ($11\\text{ mV}$), $I_5 = 2{,}0\\text{ V}$ ($14\\text{ mV}$), $I_6 = 2{,}5\\text{ V}$ ($14\\text{ mV}$). Interpréter chaque phase.",
+              "etapes": [
+                "Pour $I_1 = 0{,}2\\text{ V}$, l'intensité est infraliminaire pour toutes les fibres du nerf → réponse nulle.",
+                "De $I_2 = 0{,}5\\text{ V}$ (seuil du nerf) à $I_5 = 2{,}0\\text{ V}$, l'amplitude passe de $2\\text{ mV}$ à $14\\text{ mV}$ par recrutement progressif d'un nombre croissant de fibres nerveuses de seuils de plus en plus élevés.",
+                "Entre $I_5 = 2{,}0\\text{ V}$ et $I_6 = 2{,}5\\text{ V}$, l'amplitude stagne à $14\\text{ mV}$ : toutes les fibres du nerf sont déjà excitées dès $2{,}0\\text{ V}$ (intensité saturante)."
+              ],
+              "conclusion": "Ce nerf présente un seuil d'excitation de $0{,}5\\text{ V}$ et une saturation complète à $2{,}0\\text{ V}$."
+            },
+            "attention": {
+              "titre": "Le potentiel global d'un nerf peut présenter plusieurs pics",
+              "contenu": "À grande distance des électrodes stimulatrices, le potentiel composé d'un nerf entier se dédouble souvent en plusieurs sommets (fibres rapides de gros diamètre arrivant d'abord, puis fibres plus fines plus lentes)."
+            }
           }
-        ],
-        "formules": []
+        ]
+      },
+      {
+        "titre": "3. La période réfractaire et la limite de fréquence",
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "Période réfractaire absolue (PRA) et période réfractaire relative (PRR)",
+            "explication_complete": [
+              "Pour étudier comment une fibre nerveuse réagit à deux stimulations successives très rapprochées, on applique un premier choc supraliminaire $S_1$, puis un second choc $S_2$ séparé de $S_1$ par un intervalle de temps $\\Delta t$ décroissant.",
+              "1. Si $\\Delta t$ est suffisamment grand (ex. $> 5\\text{ ms}$), $S_2$ déclenche un second potentiel d'action identique au premier : la fibre a retrouvé son excitabilité normale.",
+              "2. Si $\\Delta t$ est très court (de $0$ à environ $1$–$2\\text{ ms}$, pendant la phase de dépolarisation et le début de la repolarisation du premier PA), $S_2$ ne déclenche AUCUNE réponse, quelle que soit son intensité (même énorme) : la fibre est totalement inexcitable. Cet intervalle est appelé période réfractaire absolue (PRA). Elle s'explique au niveau moléculaire par l'inactivation des canaux $Na^+$ voltage-dépendants.",
+              "3. Si $\\Delta t$ est intermédiaire (environ $2$ à $4\\text{ ms}$, durant la fin de la repolarisation et l'hyperpolarisation), $S_2$ ne déclenche pas de réponse si son intensité est égale au seuil habituel, mais peut déclencher un nouveau PA si l'on augmente fortement son intensité (stimulus très supraliminaire). Cet intervalle est appelé période réfractaire relative (PRR)."
+            ],
+            "formules": [
+              "f_{\\max} = \\frac{1}{\\text{PRA}} \\quad (\\text{ex. si } \\text{PRA} = 2\\text{ ms} = 2\\times 10^{-3}\\text{ s}, \\; f_{\\max} = 500\\text{ Hz})"
+            ],
+            "tableau": {
+              "titre": "Comparaison entre période réfractaire absolue et relative",
+              "colonnes": [
+                "Phase",
+                "Durée typique",
+                "Excitabilité par un 2e choc S2",
+                "Mécanisme ionique"
+              ],
+              "lignes": [
+                [
+                  "Période réfractaire absolue (PRA)",
+                  "1 à 2 ms",
+                  "Nulle (inexcitable même pour I très forte)",
+                  "Canaux Na+ voltage-dépendants ouverts puis inactivés"
+                ],
+                [
+                  "Période réfractaire relative (PRR)",
+                  "2 à 4 ms",
+                  "Diminuée (réponse possible seulement si I >> seuil)",
+                  "Canaux K+ encore ouverts (hyperpolarisation) + reprise progressive des canaux Na+"
+                ]
+              ]
+            },
+            "methode": {
+              "titre": "Calculer la fréquence maximale de décharge d'une fibre nerveuse",
+              "etapes": [
+                "Lire la durée de la période réfractaire absolue (PRA) en millisecondes et la convertir en secondes ($1\\text{ ms} = 10^{-3}\\text{ s}$).",
+                "Appliquer $f_{\\max} = \\frac{1}{\\text{PRA}}$ pour obtenir le nombre maximal de potentiels d'action par seconde (en Hz)."
+              ]
+            },
+            "exemple_resolu": {
+              "titre": "Calcul de la fréquence maximale d'un axone",
+              "enonce": "Sur une fibre nerveuse isolée, un second choc $S_2$ d'intensité $5$ fois supérieure au seuil ne produit aucune réponse tant que $\\Delta t \\le 1{,}6\\text{ ms}$, mais produit un PA dès $\\Delta t = 1{,}7\\text{ ms}$. Quelle est la durée de la PRA et la fréquence maximale théorique des PA sur cette fibre ?",
+              "etapes": [
+                "La durée de la période réfractaire absolue est $\\text{PRA} = 1{,}6\\text{ ms} = 1{,}6 \\times 10^{-3}\\text{ s}$.",
+                "Fréquence maximale : $f_{\\max} = \\frac{1}{1{,}6 \\times 10^{-3}} = 625\\text{ PA/s}$ (soit $625\\text{ Hz}$)."
+              ],
+              "conclusion": "La période réfractaire absolue impose une limite supérieure à la fréquence des potentiels d'action ($625\\text{ Hz}$ ici) et empêche les PA de fusionner."
+            },
+            "attention": {
+              "titre": "Rôle double de la période réfractaire",
+              "contenu": "La période réfractaire absolue joue deux rôles cruciaux : (1) elle limite la fréquence maximale des PA (les PA restent séparés, jamais fusionnés) ; (2) elle impose la propagation UNIDIRECTIONNELLE du PA (le PA ne peut pas revenir en arrière sur la zone qui vient juste d'être excitée)."
+            }
+          },
+          {
+            "numero": "3.2",
+            "titre": "Effet de la période réfractaire sur la propagation et la fatigabilité",
+            "explication_complete": [
+              "Grâce à la période réfractaire absolue, un potentiel d'action qui se propage le long d'un axone ne peut jamais rebrousser chemin : la zone membranaire immédiatement derrière lui se trouve en période réfractaire absolue et ne peut donc pas être réexcitée par les courants locaux.",
+              "De plus, contrairement au muscle squelettique qui se fatigue rapidement lors de contractions répétées, une fibre nerveuse isolée est pratiquement INFATIGABLE dans les conditions physiologiques normales (oxygénation et température adéquates). En effet, la quantité d'ions qui traverse la membrane lors d'un potentiel d'action est infime par rapport aux réserves ioniques de part et d'autre, et la pompe $Na^+/K^+$ restaure continuellement les gradients grâce à l'ATP produit par les mitochondries. La fatigue apparente observée lors d'un effort prolongé siège en réalité au niveau des synapses (épuisement des vésicules de neurotransmetteurs) et du muscle, et non dans l'axone lui-même."
+            ],
+            "formules": [
+              "\\text{Fatigabilité} : \\text{Axone (quasi infatigable)} \\ll \\text{Synapse et Muscle (fatigables)}"
+            ],
+            "tableau": {
+              "titre": "Conséquences physiologiques de la période réfractaire",
+              "colonnes": [
+                "Conséquence",
+                "Explication biologique"
+              ],
+              "lignes": [
+                [
+                  "Séparation des PA",
+                  "Impossible de déclencher un 2e PA avant la fin de la PRA → train d'impulsions distinctes"
+                ],
+                [
+                  "Propagation à sens unique",
+                  "La zone juste traversée par le PA est réfractaire → pas de retour en arrière"
+                ],
+                [
+                  "Saturation du codage",
+                  "La fréquence maximale est plafonnée par 1 / PRA"
+                ]
+              ]
+            },
+            "methode": {
+              "titre": "Expliquer pourquoi le nerf ne se fatigue presque pas",
+              "etapes": [
+                "Rappeler la faible consommation énergétique d'un PA isolé par rapport au travail mécanique d'un muscle.",
+                "Citer le rôle de la pompe $Na^+/K^+$ alimentée par la respiration cellulaire (mitochondries de l'axone) et préciser que la fatigue nerveuse est surtout synaptique."
+              ]
+            },
+            "exemple_resolu": {
+              "titre": "Localisation de la fatigue dans une préparation nerf-muscle",
+              "enonce": "On stimule de façon répétée le nerf sciatique d'une grenouille jusqu'à ce que le muscle gastrocnémien ne se contracte plus. On enregistre alors l'activité électrique sur le nerf lui-même : des potentiels d'action normaux y circulent toujours. Où siège la fatigue ?",
+              "etapes": [
+                "Puisque le nerf continue de générer et conduire des PA normaux, la fibre nerveuse n'est pas fatiguée.",
+                "La fatigue siège en aval : au niveau de la synapse neuromusculaire (plaque motrice, par épuisement des vésicules d'acétylcholine) et/ou dans le muscle lui-même."
+              ],
+              "conclusion": "Le nerf est pratiquement infatigable ; la fatigue se manifeste au niveau de la jonction neuromusculaire et de la fibre musculaire."
+            },
+            "attention": {
+              "titre": "Infatigabilité uniquement en présence de dioxygène",
+              "contenu": "Si l'on prive totalement un nerf de dioxygène (anoxie) ou si l'on bloque sa respiration cellulaire (cyanure), la pompe $Na^+/K^+$ s'arrête faute d'ATP et le nerf finit par perdre son excitabilité."
+            }
+          }
+        ]
+      },
+      {
+        "titre": "4. La conductibilité nerveuse : conditions et lois",
+        "sous_sections": [
+          {
+            "numero": "4.1",
+            "titre": "Conditions physiologiques de la conductibilité",
+            "explication_complete": [
+              "La conductibilité est la propriété qu'a une fibre nerveuse de propager le potentiel d'action né au point d'excitation tout au long de son axone, sans diminution d'amplitude (conduction sans décrément). Cette conduction exige des conditions anatomiques et physiologiques strictes :",
+              "1. Intégrité anatomique de la fibre : toute section, ligature serrée ou écrasement du nerf interrompt immédiatement la conduction (même si les deux extrémités sectionnées sont remises bout à bout, le message ne passe plus, ce qui prouve que l'influx nerveux n'est pas un simple courant électrique métallique).",
+              "2. Température physiologique convenable : le froid intense (refroidissement local autour de $0\\,^\\circ\\text{C}$) ralentit puis bloque réversiblement la conduction en inhibant l'activité des protéines membranaires ; une chaleur excessive ($> 45\\text{ à } 50\\,^\\circ\\text{C}$) dénature irréversiblement les protéines et détruit la conductibilité.",
+              "3. Oxygénation et métabolisme intacts : l'absence de dioxygène ($\\text{O}_2$) ou les poisons métaboliques bloquent la production d'ATP nécessaire à la pompe $Na^+/K^+$ et abolissent progressivement la conduction.",
+              "4. Absence d'anesthésiques locaux : des substances comme la lidocaïne, la novocaïne, le chloroforme ou l'éther bloquent réversiblement les canaux $Na^+$ voltage-dépendants, interrompant temporairement la conduction des messages (principe de l'anesthésie locale chez le dentiste ou en chirurgie)."
+            ],
+            "formules": [
+              "\\text{Conduction nerveuse} \\neq \\text{Courant électrique métallique} \\quad (\\text{phénomène biologique actif, dépendant d'ATP et de } T)"
+            ],
+            "tableau": {
+              "titre": "Agents modifiant ou bloquant la conductibilité d'un nerf",
+              "colonnes": [
+                "Agent / Condition",
+                "Effet sur la conduction",
+                "Réversibilité"
+              ],
+              "lignes": [
+                [
+                  "Section ou ligature serrée",
+                  "Arrêt immédiat de la conduction",
+                  "Irréversible (sans régénération)"
+                ],
+                [
+                  "Refroidissement local (~0 °C)",
+                  "Ralentissement puis blocage complet",
+                  "Réversible au réchauffement"
+                ],
+                [
+                  "Chaleur excessive (> 50 °C)",
+                  "Destruction par dénaturation protéique",
+                  "Irréversible"
+                ],
+                [
+                  "Anesthésique local (lidocaïne, éther)",
+                  "Blocage des canaux Na+ → arrêt de la conduction",
+                  "Réversible après élimination du produit"
+                ]
+              ]
+            },
+            "methode": {
+              "titre": "Démontrer que l'influx nerveux est un phénomène biologique et non un simple courant électrique",
+              "etapes": [
+                "Argument 1 (vitesse) : l'influx nerveux se déplace à $1$–$120\\text{ m/s}$, bien plus lentement que le courant électrique dans un fil de cuivre (~$3\\times 10^8\\text{ m/s}$).",
+                "Argument 2 (ligature / section remise bout à bout) : un fil électrique dont on met les bouts en contact conduit toujours, alors qu'un nerf coupé et recollé ne conduit plus.",
+                "Argument 3 (anesthésiques et froid) : l'éther ou le froid bloquent la conduction nerveuse sans empêcher le passage d'un courant électrique ordinaire."
+              ]
+            },
+            "exemple_resolu": {
+              "titre": "Principe de l'anesthésie locale à la lidocaïne",
+              "enonce": "Avant d'extraire une dent cariée dans une clinique de Saint-Louis, le dentiste injecte de la lidocaïne à proximité du nerf dentaire. Le patient ne ressent aucune douleur pendant l'intervention, mais retrouve toute sa sensibilité deux heures plus tard. Expliquer le mécanisme d'action de la lidocaïne.",
+              "etapes": [
+                "La lidocaïne diffuse dans la membrane des fibres nerveuses sensitives du nerf dentaire et bloque temporairement les canaux $Na^+$ voltage-dépendants.",
+                "Les potentiels d'action douloureux nés dans la dent ne peuvent plus se propager le long du nerf jusqu'au système nerveux central → suppression temporaire de la douleur.",
+                "Après environ deux heures, la lidocaïne est éliminée par la circulation sanguine : les canaux $Na^+$ se débloquent et la conductibilité redevient normale."
+              ],
+              "conclusion": "Les anesthésiques locaux bloquent de façon réversible la conductibilité nerveuse en inhibant l'ouverture des canaux $Na^+$."
+            },
+            "attention": {
+              "titre": "Ne pas confondre anesthésie locale et destruction nerveuse",
+              "contenu": "Un anesthésique local comme la lidocaïne ou l'éther suspend temporairement la conductibilité sans détruire la fibre nerveuse : l'effet est entièrement réversible."
+            }
+          },
+          {
+            "numero": "4.2",
+            "titre": "Conductibilité indifférente d'une fibre isolée vs polarisation dans l'organisme",
+            "explication_complete": [
+              "Expérience sur une fibre nerveuse isolée : si l'on stimule électriquement une fibre nerveuse isolée en son milieu et que l'on place deux électrodes réceptrices $R_1$ (à gauche) et $R_2$ (à droite) à égale distance du point de stimulation, on enregistre simultanément deux potentiels d'action identiques partant dans les deux sens opposés ! Une fibre nerveuse isolée possède donc une conductibilité indifférente (bidirectionnelle) : elle est capable de conduire un influx aussi bien dans un sens que dans l'autre.",
+              "Pourtant, dans l'organisme vivant (in vivo), le message nerveux circule toujours dans un SEUL sens : des dendrites vers les boutons synaptiques (polarisation fonctionnelle). Cette apparente contradiction s'explique par deux raisons majeures :",
+              "1. En conditions naturelles, le potentiel d'action naît toujours à une extrémité précise du neurone (au niveau du récepteur sensoriel ou du cône d'émergence de l'axone) et ne peut donc se propager que vers l'autre extrémité (la période réfractaire empêchant tout retour en arrière).",
+              "2. Les synapses chimiques entre deux neurones sont strictement unidirectionnelles (elles ne libèrent les neurotransmetteurs que du côté présynaptique vers le côté postsynaptique) : elles jouent le rôle de « valves » ou de « clapets anti-retour » qui imposent une conduction à sens unique dans tout le système nerveux."
+            ],
+            "formules": [
+              "\\text{Fibre isolée (in vitro)} : \\text{conduction bidirectionnelle} \\quad | \\quad \\text{Chaîne de neurones (in vivo)} : \\text{conduction unidirectionnelle (synapses)}"
+            ],
+            "tableau": {
+              "titre": "Comparaison de la conduction in vitro (fibre isolée) et in vivo (organisme)",
+              "colonnes": [
+                "Contexte",
+                "Sens de conduction",
+                "Cause explicative"
+              ],
+              "lignes": [
+                [
+                  "Fibre isolée stimulée en son milieu (in vitro)",
+                  "Bidirectionnelle (indifférente)",
+                  "La membrane axonale est homogène des deux côtés du point excité"
+                ],
+                [
+                  "Chaîne neuronale dans l'organisme (in vivo)",
+                  "Unidirectionnelle (polarisée)",
+                  "Naissance à une extrémité + période réfractaire + synapses chimiques unidirectionnelles"
+                ]
+              ]
+            },
+            "methode": {
+              "titre": "Répondre à la question classique : « Pourquoi un nerf conduit-il dans un seul sens in vivo ? »",
+              "etapes": [
+                "Rappeler d'abord que la fibre isolée est capable de conduire dans les deux sens (conductibilité indifférente).",
+                "Expliquer ensuite que dans l'organisme, deux verrous imposent un sens unique : (1) l'excitation naturelle naît à une extrémité et la période réfractaire interdit le retour ; (2) les synapses chimiques sont polarisées (vésicules d'un seul côté, récepteurs de l'autre)."
+              ]
+            },
+            "exemple_resolu": {
+              "titre": "Enregistrement bilatéral sur un axone géant stimulé en son milieu",
+              "enonce": "On stimule en son milieu $S$ un axone géant isolé de $10\\text{ cm}$ de long. Une électrode $R_1$ est placée à $2\\text{ cm}$ à gauche de $S$ et une électrode $R_2$ à $4\\text{ cm}$ à droite de $S$. Sachant que la vitesse de conduction de cet axone est $v = 20\\text{ m/s}$, déterminer les instants d'arrivée $t_1$ et $t_2$ des potentiels d'action en $R_1$ et $R_2$.",
+              "etapes": [
+                "La fibre isolée ayant une conductibilité indifférente, le PA né en $S$ part simultanément vers la gauche (vers $R_1$) et vers la droite (vers $R_2$) à la même vitesse $v = 20\\text{ m/s}$.",
+                "Temps d'arrivée en $R_1$ ($d_1 = 2\\text{ cm} = 0{,}02\\text{ m}$) : $t_1 = \\frac{0{,}02}{20} = 10^{-3}\\text{ s} = 1{,}0\\text{ ms}$.",
+                "Temps d'arrivée en $R_2$ ($d_2 = 4\\text{ cm} = 0{,}04\\text{ m}$) : $t_2 = \\frac{0{,}04}{20} = 2\\times 10^{-3}\\text{ s} = 2{,}0\\text{ ms}$."
+              ],
+              "conclusion": "Deux PA identiques sont enregistrés : le premier en $R_1$ à $1{,}0\\text{ ms}$ et le second en $R_2$ à $2{,}0\\text{ ms}$."
+            },
+            "attention": {
+              "titre": "La loi de conduction sans décrément",
+              "contenu": "Contrairement à un signal passif qui s'affaiblit avec la distance, le potentiel d'action se régénère activement de proche en proche (ou de nœud en nœud) : son amplitude reste rigoureusement identique du début jusqu'à la fin de l'axone."
+            }
+          }
+        ]
       }
     ],
     "exercices": [
       {
         "numero": 1,
         "type": "Application",
-        "titre": "Détermination graphique des paramètres d'excitabilité",
-        "enonce": "Dans un laboratoire de physiologie à Dakar, on étudie l'excitabilité d'une fibre nerveuse isolée. Les mesures de l'intensité seuil $I$ (en $\\text{mA}$) en fonction de la durée $d$ (en $\\text{ms}$) sont les suivantes : pour $0{,}1\\text{ ms}$, $I = 10\\text{ mA}$ ; pour $0{,}5\\text{ ms}$, $I = 3\\text{ mA}$ ; pour $1\\text{ ms}$, $I = 2\\text{ mA}$ ; pour $5\\text{ ms}$, $I = 1\\text{ mA}$ ; pour $10\\text{ ms}$, $I = 1\\text{ mA}$. Déterminer la valeur de la rhéobase et de la chronaxie.",
+        "titre": "Exploitation d'une courbe seuil intensité-durée (Lapicque)",
+        "enonce": "On détermine les intensités seuils $I$ (en mA) en fonction de la durée $t$ (en ms) pour un nerf A :\n$t = 0{,}2\\text{ ms} \\to I = 10\\text{ mA}$ ; $t = 0{,}4\\text{ ms} \\to 6\\text{ mA}$ ; $t = 0{,}6\\text{ ms} \\to 4{,}5\\text{ mA}$ ; $t = 1{,}0\\text{ ms} \\to 3{,}4\\text{ mA}$ ; $t = 1{,}5\\text{ ms} \\to 3{,}0\\text{ mA}$ ; $t = 2{,}0\\text{ ms} \\to 3{,}0\\text{ mA}$.\n1. Définir et déterminer graphiquement la rhéobase ($Rh$), le temps utile ($Tu$) et la chronaxie ($Ch$) du nerf A.\n2. Un second nerf B présente $Rh_B = 4\\text{ mA}$ et $Ch_B = 0{,}9\\text{ ms}$. Quel est le nerf le plus excitable ? Justifier.",
         "corrige_etapes": [
-          "1. Identifier la rhéobase en observant l'intensité limite pour les durées élevées ($10\\text{ ms}$). On trouve $\\text{Rhéobase} = 1\\text{ mA}$.",
-          "2. Calculer le double de la rhéobase : $2 \\times 1\\text{ mA} = 2\\text{ mA}$.",
-          "3. Rechercher sur la série de mesures la durée correspondant à une intensité de $2\\text{ mA}$. Le tableau donne directement $1\\text{ ms}$.",
-          "4. Conclure que la chronaxie de cette fibre est de $1\\text{ ms}$."
+          "1. L'intensité seuil se stabilise à $3{,}0\\text{ mA}$ dès $t = 1{,}5\\text{ ms}$ : donc $Rh_A = 3{,}0\\text{ mA}$ et $Tu_A = 1{,}5\\text{ ms}$. Pour $I = 2\\,Rh_A = 6{,}0\\text{ mA}$, le tableau donne directement $Ch_A = 0{,}4\\text{ ms}$.",
+          "2. Comme $Ch_A = 0{,}4\\text{ ms} < Ch_B = 0{,}9\\text{ ms}$ (et de plus $Rh_A < Rh_B$), le nerf A est nettement plus excitable que le nerf B : plus la chronaxie est faible, plus le tissu est excitable."
         ],
         "necessite_schema": true,
-        "description_schema": "Tracé de la courbe d'excitabilité I = f(d) avec placement des axes, de la rhéobase et du calcul graphique de la chronaxie."
+        "description_schema": "Courbe seuil intensité-durée I = f(t) indiquant Rh, Tu, 2Rh et Ch."
       },
       {
         "numero": 2,
-        "type": "Approfondissement",
-        "titre": "Analyse d'une expérience de stimulation d'un nerf",
-        "enonce": "On porte des stimulations électriques d'intensités croissantes (exprimées en unités arbitraires u.a.) sur un nerf sciatique de grenouille et sur l'une de ses fibres isolées. Pour le nerf entier, les amplitudes du potentiel global obtenues sont : $0$ u.a. pour $I=1$ ; $2$ u.a. pour $I=2$ ; $5$ u.a. pour $I=3$ ; $8$ u.a. pour $I=4$ ; $10$ u.a. pour $I=5$ et $10$ u.a. pour $I=6$. Pour la fibre isolée, l'amplitude est de $0$ u.a. pour $I < 3$ et de $4$ u.a. pour $I \\ge 3$. Interpréter ces résultats en comparant les deux comportements.",
+        "type": "Application",
+        "titre": "Distinction entre fibre isolée et nerf entier",
+        "enonce": "On stimule deux structures nerveuses X et Y avec des intensités croissantes $I_1 < I_2 < I_3 < I_4 < I_5$ et on mesure l'amplitude des réponses (en mV) :\n- Structure X : $0 ; 0 ; 100 ; 100 ; 100$.\n- Structure Y : $0 ; 3 ; 8 ; 15 ; 15$.\n1. Identifier laquelle des deux structures est une fibre isolée et laquelle est un nerf entier.\n2. Nommer et expliquer la loi physiologique vérifiée par chacune d'elles.",
         "corrige_etapes": [
-          "1. Analyser la fibre isolée : sa réponse est nulle en dessous de $3$ u.a. et passe immédiatement à une valeur constante de $4$ u.a. dès que $I=3$. C'est la parfaite illustration de la loi du tout ou rien.",
-          "2. Analyser le nerf entier : l'amplitude croît progressivement de $2$ à $10$ u.a. lorsque l'intensité passe de $2$ à $5$ u.a., puis stagne à $10$ u.a. (palier).",
-          "3. Expliquer la différence : le nerf est un organe formé de nombreuses fibres ayant des seuils d'excitabilité différents. L'augmentation de l'amplitude correspond au recrutement progressif des fibres.",
-          "4. Conclure sur le palier : à partir de $I=5$, toutes les fibres du nerf ont été recrutées."
+          "1. La structure X est une fibre nerveuse isolée ; la structure Y est un nerf entier.",
+          "2. X obéit à la loi du tout ou rien : aucune réponse sous le seuil ($I_1, I_2$), puis réponse d'emblée maximale et constante ($100\\text{ mV}$) dès que le seuil est atteint ($I_3, I_4, I_5$). Y obéit à la loi du recrutement : l'amplitude croît de $I_2$ à $I_4$ par mise en jeu progressive de fibres de seuils différents, puis atteint un plateau maximal ($15\\text{ mV}$) dès que toutes les fibres du nerf sont excitées."
         ],
         "necessite_schema": false
       },
       {
         "numero": 3,
-        "type": "Sujet_Examen",
-        "titre": "Comparaison de deux tissus nerveux dans un contexte clinique",
-        "enonce": "Au cours d'un TP de SVT dans un lycée à Thiès, deux lots de fibres nerveuses (A et B) sont testés. Le lot A a une rhéobase de $0{,}5\\text{ mA}$ et une chronaxie de $0{,}2\\text{ ms}$. Le lot B a une rhéobase de $1{,}5\\text{ mA}$ et une chronaxie de $0{,}8\\text{ ms}$. Quel est le lot le plus excitable ? Justifiez votre réponse à l'aide des définitions du cours.",
+        "type": "Approfondissement",
+        "titre": "Double stimulation et mesure de la période réfractaire",
+        "enonce": "On applique sur une fibre nerveuse isolée deux stimulations $S_1$ et $S_2$ séparées par un intervalle $\\Delta t$ variable :\n- Pour $\\Delta t = 5\\text{ ms}$ et $I_2 = I_{\\text{seuil}}$ : deux PA identiques.\n- Pour $\\Delta t = 3\\text{ ms}$ et $I_2 = I_{\\text{seuil}}$ : un seul PA ; mais si $I_2 = 2{,}5\\,I_{\\text{seuil}}$ : deux PA.\n- Pour $\\Delta t = 1{,}2\\text{ ms}$ : un seul PA même si $I_2 = 10\\,I_{\\text{seuil}}$.\n1. Identifier la phase dans laquelle se trouve la fibre à $\\Delta t = 1{,}2\\text{ ms}$ et à $\\Delta t = 3\\text{ ms}$.\n2. En déduire la fréquence maximale approximative des PA si la PRA vaut $1{,}5\\text{ ms}$.\n3. Citer deux rôles physiologiques de cette période réfractaire.",
         "corrige_etapes": [
-          "1. Rappeler la définition de la chronaxie : c'est le temps nécessaire pour exciter une fibre avec un courant égal au double de la rhéobase. Plus elle est faible, plus le tissu est excitable.",
-          "2. Comparer les chronaxies : $\\text{Chronaxie}(A) = 0{,}2\\text{ ms}$ et $\\text{Chronaxie}(B) = 0{,}8\\text{ ms}$.",
-          "3. Conclure que le lot A est plus excitable que le lot B car il nécessite une durée d'excitation plus courte pour le double de la rhéobase."
+          "1. À $\\Delta t = 1{,}2\\text{ ms}$, la fibre est totalement inexcitable quelle que soit l'intensité : c'est la période réfractaire absolue (PRA). À $\\Delta t = 3\\text{ ms}$, son seuil d'excitabilité est élevé mais elle répond à une forte intensité : c'est la période réfractaire relative (PRR).",
+          "2. Avec $\\text{PRA} = 1{,}5\\text{ ms} = 1{,}5 \\times 10^{-3}\\text{ s}$, la fréquence maximale est $f_{\\max} = \\frac{1}{1{,}5\\times 10^{-3}} \\approx 667\\text{ PA/s}$ ($667\\text{ Hz}$).",
+          "3. Deux rôles : (a) empêcher la fusion des PA (codage en impulsions discrètes) ; (b) imposer la propagation à sens unique du PA le long de l'axone."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Conditions de la conductibilité et action de l'éther",
+        "enonce": "Sur une préparation nerf sciatique – muscle gastrocnémien de grenouille, on dispose un coton imbibé d'éther au milieu du nerf, entre les électrodes stimulatrices $S$ (en amont) et le muscle $M$ (en aval).\n1. Après 2 minutes, la stimulation en $S$ ne déclenche plus la contraction du muscle $M$. En revanche, une stimulation portée entre le coton et le muscle déclenche la contraction. Interpréter.\n2. On retire le coton et on rince le nerf au liquide de Ringer. Après 5 minutes, la stimulation en $S$ provoque de nouveau la contraction. Que démontre cette observation ?\n3. Que se passerait-il si l'on remplaçait le coton d'éther par une goutte d'eau à $60\\,^\\circ\\text{C}$ ?",
+        "corrige_etapes": [
+          "1. L'éther bloque localement la conductibilité du nerf (fermeture des canaux $Na^+$) : le PA né en $S$ est arrêté au niveau du coton et n'atteint pas le muscle. La partie aval du nerf et le muscle restent excitables et intacts.",
+          "2. La reprise complète de la conduction après rinçage prouve que l'action de l'éther est réversible (anesthésique local qui ne détruit pas la structure du nerf).",
+          "3. Une eau à $60\\,^\\circ\\text{C}$ dénature irréversiblement les protéines membranaires (canaux ioniques) : la perte de conductibilité serait définitive même après refroidissement."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 5,
+        "type": "Sujet_Examen",
+        "titre": "Type BAC S2 — Maîtrise des connaissances : excitabilité et conductibilité du tissu nerveux",
+        "enonce": "Partie I — Maîtrise des connaissances (Type BAC S2, 6 points).\nLe nerf et la fibre nerveuse isolée présentent deux propriétés fondamentales : l'excitabilité et la conductibilité.\nDans un exposé structuré, accompagné des courbes caractéristiques annotées :\n1. Expliquer comment la courbe seuil intensité-durée permet de caractériser et de comparer l'excitabilité de deux nerfs.\n2. Comparer le comportement d'une fibre nerveuse isolée et celui d'un nerf entier soumis à des stimulations d'intensités croissantes, en précisant la signification physiologique de cette différence.",
+        "corrige_etapes": [
+          "Introduction : Définir excitabilité et conductibilité, rappeler qu'un nerf est composé de milliers de fibres nerveuses et annoncer le plan.",
+          "I. Courbe intensité-durée (Lapicque) : Tracer la courbe $I = f(t)$ séparant zone efficace (au-dessus) et inefficace (en dessous). Définir et placer Rhéobase ($Rh$), Temps utile ($Tu$) et Chronaxie ($Ch$, durée minimale pour $2\\,Rh$). Montrer que la chronaxie est le critère de comparaison le plus précis : plus $Ch$ est faible, plus le nerf est excitable.",
+          "II. Fibre isolée vs Nerf entier : Tracer les deux graphes d'amplitude $A = f(I)$. Fibre isolée : loi du tout ou rien (saut brutal au seuil vers $A_{\\max}$ constante → codage en fréquence de PA). Nerf entier : loi du recrutement (amplitude croissante par recrutement de fibres de seuils différents jusqu'à un plateau saturant lorsque 100 % des fibres sont excitées). Expliquer que les deux lois sont parfaitement compatibles.",
+          "Conclusion : L'excitabilité et la conductibilité permettent un codage fiable (fréquence + recrutement) des informations dans le système nerveux."
+        ],
+        "necessite_schema": true,
+        "description_schema": "Courbe de Lapicque I = f(t) + deux graphes A = f(I) comparant fibre isolée et nerf entier."
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Type BAC S2 — Exploitation de documents : recrutement et codage en fréquence",
+        "enonce": "Partie II — Compétences méthodologiques (Type BAC S2).\nOn étudie la réponse d'un récepteur à l'étirement (fuseau neuromusculaire) relié à sa fibre nerveuse sensitive unique, puis la réponse d'un nerf entier contenant 200 fibres identiques à des seuils échelonnés :\n- Sur la fibre unique, pour des étirements de $1\\text{ mm}$, $3\\text{ mm}$ et $6\\text{ mm}$, on enregistre respectivement $12\\text{ PA/s}$, $40\\text{ PA/s}$ et $95\\text{ PA/s}$, tous d'amplitude $105\\text{ mV}$.\n- Sur le nerf entier, pour des stimulations électriques de $0{,}4\\text{ V}$, $0{,}8\\text{ V}$, $1{,}4\\text{ V}$ et $2{,}0\\text{ V}$, l'amplitude du potentiel global passe de $0\\text{ mV}$ à $4\\text{ mV}$, $12\\text{ mV}$ puis $12\\text{ mV}$.\n1. Préciser les deux modes de codage de l'intensité mis en évidence par ces deux expériences.\n2. Pourquoi l'amplitude du potentiel global du nerf entier ne varie-t-elle plus entre $1{,}4\\text{ V}$ et $2{,}0\\text{ V}$ ?\n3. Expliquer pourquoi, même pour un étirement extrême de $15\\text{ mm}$, la fréquence sur la fibre unique ne pourra jamais dépasser $500\\text{ PA/s}$ si sa période réfractaire absolue est de $2\\text{ ms}$.",
+        "corrige_etapes": [
+          "1. Sur une fibre unique, l'intensité est codée en modulation de fréquence de PA (amplitude constante à $105\\text{ mV}$ : loi du tout ou rien). Sur un nerf entier, elle est en plus codée par recrutement spatial d'un nombre croissant de fibres nerveuses (amplitude globale graduée).",
+          "2. À $1{,}4\\text{ V}$, les 200 fibres du nerf sont déjà toutes excitées (intensité saturante) : augmenter la tension à $2{,}0\\text{ V}$ ne peut plus recruter de fibres supplémentaires, d'où le plateau à $12\\text{ mV}$.",
+          "3. Durant la période réfractaire absolue ($\\text{PRA} = 2\\text{ ms} = 2\\times 10^{-3}\\text{ s}$), la fibre est totalement inexcitable : la fréquence maximale théorique est donc plafonnée à $f_{\\max} = \\frac{1}{2\\times 10^{-3}} = 500\\text{ PA/s}$."
         ],
         "necessite_schema": false
       }
     ],
     "quiz": [
       {
-        "question": "Qu'appelle-t-on rhéobase sur la courbe d'excitabilité ?",
-        "options": [
-          "L'intensité minimale nécessaire pour obtenir une réponse pour un temps infini",
-          "Le temps minimal d'application du courant",
-          "La durée nécessaire pour un courant double de la rhéobase",
-          "L'amplitude maximale du potentiel d'action"
+        "question": "Quelles sont les deux propriétés physiologiques fondamentales du tissu nerveux ?",
+        "choices": [
+          "Contractilité et élasticité",
+          "Excitabilité et conductibilité",
+          "Sécrétion et digestion",
+          "Division rapide et phagocytose"
         ],
-        "correctIndex": 0,
-        "explanation": "La rhéobase est l'intensité liminaire au-dessous de laquelle aucune excitation n'est possible, mesurée pour une durée infinie."
+        "answerIndex": 1,
+        "explanation": "Le neurone est spécialisé dans l'excitabilité (réagir à un stimulus) et la conductibilité (propager le message nerveux)."
       },
       {
-        "question": "Qu'est-ce que la chronaxie ?",
-        "options": [
-          "La vitesse de conduction de l'influx nerveux",
-          "Le temps utile pour la rhéobase",
-          "La durée minimale d'excitation pour une intensité égale au double de la rhéobase",
-          "Le temps de repos de la fibre nerveuse"
+        "question": "Pourquoi utilise-t-on préférentiellement un excitant électrique en laboratoire de neurophysiologie ?",
+        "choices": [
+          "Parce qu'il détruit immédiatement le nerf",
+          "Parce qu'il est mesurable, réglable en intensité et durée, reproductible et non destructeur",
+          "Parce que le nerf ne répond à aucun autre excitant",
+          "Parce qu'il ne nécessite aucun appareil"
         ],
-        "correctIndex": 2,
-        "explanation": "Par définition, la chronaxie est le temps utile correspondant à une intensité égale à deux fois la rhéobase."
+        "answerIndex": 1,
+        "explanation": "L'excitant électrique permet de contrôler exactement l'intensité et la durée sans léser la fibre nerveuse."
       },
       {
-        "question": "Quelle est la propriété fondamentale d'une fibre nerveuse isolée face à un stimulus d'intensité supraliminaire ?",
-        "options": [
-          "Elle répond de façon graduée",
-          "Elle obéit à la loi du tout ou rien",
-          "Elle ne conduit pas l'influx",
-          "Elle change de rhéobase"
+        "question": "Quelle intensité utilise-t-on pour mesurer la chronaxie d'un nerf ?",
+        "choices": [
+          "La moitié de la rhéobase",
+          "Exactement la rhéobase",
+          "Le double de la rhéobase (2 Rh)",
+          "Dix fois la rhéobase"
         ],
-        "correctIndex": 1,
-        "explanation": "Une fibre isolée répond toujours par un potentiel d'action d'amplitude maximale dès que le seuil est atteint : c'est la loi du tout ou rien."
+        "answerIndex": 2,
+        "explanation": "La chronaxie est la durée minimale d'excitation pour une intensité égale à $2\\,Rh$."
       },
       {
-        "question": "Pourquoi la réponse d'un nerf entier est-elle graduée ?",
-        "options": [
-          "Parce que les fibres du nerf obéissent à la loi du tout ou rien individuellement mais ont des seuils différents",
-          "Parce que le nerf ne possède pas de membrane",
-          "Parce que l'influx ralentit au cours du trajet",
-          "Parce que la rhéobase est nulle"
+        "question": "Un nerf X a une chronaxie de 0,25 ms et un nerf Y une chronaxie de 1,1 ms. Lequel est le plus excitable ?",
+        "choices": [
+          "Le nerf Y",
+          "Le nerf X",
+          "Ils ont exactement la même excitabilité",
+          "On ne peut pas les comparer"
         ],
-        "correctIndex": 0,
-        "explanation": "Le recrutement progressif des fibres aux seuils variés explique que le nerf global présente une réponse d'amplitude croissante."
+        "answerIndex": 1,
+        "explanation": "Plus la chronaxie est petite, plus le nerf est excitable : $0{,}25\\text{ ms} < 1{,}1\\text{ ms}$ donc X est plus excitable."
       },
       {
-        "question": "L'excitabilité d'un tissu est inversement proportionnelle à :",
-        "options": [
-          "Sa rhéobase et sa chronaxie",
-          "Son diamètre",
-          "Sa longueur",
-          "Son potentiel de repos"
+        "question": "Qu'est-ce que le phénomène d'accommodation d'un nerf ?",
+        "choices": [
+          "La mise au point de l'œil",
+          "L'absence de réponse lorsque l'intensité électrique augmente trop lentement",
+          "L'augmentation d'amplitude du PA",
+          "La réparation d'un nerf sectionné"
         ],
-        "correctIndex": 0,
-        "explanation": "Plus la rhéobase et la chronaxie sont faibles, plus le tissu est excitable."
+        "answerIndex": 1,
+        "explanation": "Si la montée du courant est trop lente, les canaux $Na^+$ s'inactivent progressivement et le nerf ne réagit pas."
       },
       {
-        "question": "Quelle est l'unité internationale courante de la chronaxie dans les exercices classiques ?",
-        "options": [
-          "Le volt",
-          "L'ampère",
-          "La milliseconde",
-          "Le mètre par seconde"
+        "question": "À quelle loi obéit une fibre nerveuse isolée soumise à des intensités croissantes ?",
+        "choices": [
+          "La loi du recrutement",
+          "La loi du tout ou rien",
+          "La loi de la gravitation",
+          "La loi de fatigue immédiate"
         ],
-        "correctIndex": 2,
-        "explanation": "La chronaxie est une durée, elle s'exprime en millisecondes ou en microsecondes."
+        "answerIndex": 1,
+        "explanation": "Une fibre isolée ne répond pas sous le seuil, et répond d'emblée au maximum (amplitude constante) dès que le seuil est atteint."
+      },
+      {
+        "question": "Comment l'intensité d'un stimulus est-elle codée sur une fibre nerveuse isolée ?",
+        "choices": [
+          "Par l'amplitude croissante des potentiels d'action",
+          "Par la fréquence (nombre par seconde) des potentiels d'action",
+          "Par la couleur de la myéline",
+          "Par la disparition des nœuds de Ranvier"
+        ],
+        "answerIndex": 1,
+        "explanation": "L'amplitude étant constante (loi du tout ou rien), l'intensité est codée en modulation de fréquence de PA."
+      },
+      {
+        "question": "Pourquoi l'amplitude de la réponse d'un nerf entier atteint-elle un plateau maximal à forte intensité ?",
+        "choices": [
+          "Parce que le nerf est mort",
+          "Parce que toutes les fibres constituant le nerf sont déjà excitées",
+          "Parce que la myéline a fondu",
+          "Parce que le courant s'est inversé"
+        ],
+        "answerIndex": 1,
+        "explanation": "Lorsque l'intensité saturante est atteinte, 100 % des fibres du nerf sont recrutées."
+      },
+      {
+        "question": "Que se passe-t-il pendant la période réfractaire absolue (PRA) d'une fibre nerveuse ?",
+        "choices": [
+          "La fibre est hyperexcitable",
+          "La fibre est totalement inexcitable quelle que soit l'intensité de la seconde stimulation",
+          "L'amplitude du PA double",
+          "La conduction s'inverse"
+        ],
+        "answerIndex": 1,
+        "explanation": "Durant la PRA, les canaux $Na^+$ voltage-dépendants sont inactivés et aucun nouveau PA ne peut naître."
+      },
+      {
+        "question": "Si la période réfractaire absolue d'un axone vaut 2 ms, quelle est sa fréquence maximale théorique de PA ?",
+        "choices": [
+          "50 Hz",
+          "200 Hz",
+          "500 Hz",
+          "2000 Hz"
+        ],
+        "answerIndex": 2,
+        "explanation": "$f_{\\max} = 1 / (2 \\times 10^{-3}\\text{ s}) = 500\\text{ Hz}$."
+      },
+      {
+        "question": "Quel est l'effet d'un anesthésique local (comme l'éther ou la lidocaïne) sur un nerf ?",
+        "choices": [
+          "Une destruction irréversible de l'axone",
+          "Un blocage réversible de la conductibilité nerveuse",
+          "Une accélération de l'influx nerveux",
+          "Une multiplication des cellules de Schwann"
+        ],
+        "answerIndex": 1,
+        "explanation": "Les anesthésiques locaux bloquent temporairement les canaux $Na^+$ et interrompent de façon réversible la conduction."
+      },
+      {
+        "question": "Pourquoi la conduction est-elle unidirectionnelle dans l'organisme alors qu'elle est bidirectionnelle sur une fibre isolée ?",
+        "choices": [
+          "À cause de la gravité terrestre",
+          "À cause de la polarisation des synapses chimiques et de la période réfractaire",
+          "Parce que les fibres in vivo n'ont pas de myéline",
+          "Parce que les muscles bloquent le retour"
+        ],
+        "answerIndex": 1,
+        "explanation": "In vivo, le PA naît à une extrémité, la PRA empêche le retour en arrière, et les synapses chimiques ne transmettent que dans un seul sens."
       }
     ],
     "fiche_memo": [
-      "L'excitabilité est la capacité de réagir à un stimulus par un changement de potentiel.",
-      "La conductibilité est l'aptitude à propager le potentiel d'action sans atténuation.",
-      "La courbe de Lapicque relie l'intensité seuil à la durée du stimulus ($I = f(d)$).",
-      "La rhéobase est l'intensité limite pour un temps infini.",
-      "La chronaxie est le temps utile pour un stimulus d'intensité égale à deux fois la rhéobase.",
-      "Une fibre isolée obéit à la loi du tout ou rien.",
-      "Un nerf entier présente une réponse globale graduée par recrutement progressif des fibres."
+      "Excitabilité = aptitude à répondre à un stimulus efficace (intensité ≥ seuil, durée suffisante, établissement brusque pour éviter l'accommodation) ; le stimulus électrique est idéal en TP.",
+      "Courbe de Lapicque I = f(t) : Rhéobase (Rh, seuil minimal), Temps utile (Tu, durée pour Rh), Chronaxie (Ch, durée minimale pour 2 Rh). Plus Ch est petite, plus le nerf est excitable.",
+      "Fibre isolée → loi du tout ou rien (amplitude constante dès le seuil) → codage de l'intensité en FRÉQUENCE de PA.",
+      "Nerf entier → loi du recrutement (amplitude globale croissante par mise en jeu de fibres de seuils différents jusqu'à un plateau saturant).",
+      "Période réfractaire : absolue (PRA, inexcitable, fixe f_max = 1/PRA et empêche le retour du PA) puis relative (PRR, seuil élevé). L'axone est quasi infatigable (la fatigue est synaptique/musculaire).",
+      "Conductibilité sans décrément : exige intégrité anatomique, température physiologique, O2 et absence d'anesthésiques ; bidirectionnelle sur fibre isolée mais unidirectionnelle in vivo (synapses)."
     ],
     "lexique": [
       {
-        "terme": "Excitabilité",
-        "definition": "Propriété d'une cellule vivante de réagir à une stimulation par une modification de son état électrique."
+        "terme": "Rhéobase (Rh)",
+        "definition": "Intensité minimale (seuil absolu) d'une stimulation électrique capable de déclencher une réponse nerveuse pour une durée suffisante."
       },
       {
-        "terme": "Conductibilité",
-        "definition": "Capacité d'une fibre nerveuse à propager l'influx nerveux le long de son axone."
-      },
-      {
-        "terme": "Rhéobase",
-        "definition": "Intensité minimale de courant électrique capable d'exciter un tissu pour une durée d'application infinie."
-      },
-      {
-        "terme": "Chronaxie",
-        "definition": "Durée minimale nécessaire pour exciter un tissu avec un courant d'intensité égale au double de la rhéobase."
+        "terme": "Chronaxie (Ch)",
+        "definition": "Durée minimale d'application d'un stimulus d'intensité égale au double de la rhéobase (2 Rh) pour obtenir une réponse ; indice précis de l'excitabilité."
       },
       {
         "terme": "Loi du tout ou rien",
-        "definition": "Principe selon lequel une fibre nerveuse isolée ne répond pas ou répond toujours avec une amplitude maximale dès que le seuil est atteint."
+        "definition": "Propriété d'une fibre nerveuse isolée qui ne répond pas sous le seuil et répond d'emblée avec une amplitude maximale et constante dès que le seuil est atteint."
       },
       {
-        "terme": "Recrutement",
-        "definition": "Entrée progressive en action de fibres nerveuses supplémentaires lorsque l'intensité de la stimulation augmente sur un nerf entier."
+        "terme": "Loi du recrutement",
+        "definition": "Augmentation progressive de l'amplitude de la réponse globale d'un nerf entier avec l'intensité, due à la mise en jeu d'un nombre croissant de fibres de seuils différents."
+      },
+      {
+        "terme": "Période réfractaire absolue (PRA)",
+        "definition": "Bref intervalle (1 à 2 ms) suivant le déclenchement d'un PA durant lequel la membrane axonale est totalement inexcitable, quelle que soit l'intensité du second stimulus."
+      },
+      {
+        "terme": "Conductibilité indifférente",
+        "definition": "Capacité d'une fibre nerveuse isolée à propager un potentiel d'action dans les deux sens opposés à partir d'un point stimulé en son milieu."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Lapicque",
+        "front": "Définir rhéobase, temps utile et chronaxie sur la courbe intensité-durée.",
+        "back": "Rhéobase (Rh) = intensité seuil minimale (asymptote horizontale). Temps utile (Tu) = durée minimale pour Rh. Chronaxie (Ch) = durée minimale pour 2 Rh (plus Ch est petite, plus le nerf est excitable)."
+      },
+      {
+        "tag": "Loi",
+        "front": "Quelle est la différence entre la réponse d'une fibre isolée et celle d'un nerf entier quand I augmente ?",
+        "back": "Fibre isolée : loi du tout ou rien (amplitude constante dès le seuil). Nerf entier : loi du recrutement (amplitude croissante jusqu'à un plateau où 100 % des fibres sont excitées)."
+      },
+      {
+        "tag": "Codage",
+        "front": "Comment le message nerveux code-t-il l'intensité d'un stimulus sur une fibre isolée ?",
+        "back": "En modulation de fréquence de potentiels d'action (plus le stimulus est fort, plus le nombre de PA par seconde est élevé, leur amplitude restant constante)."
+      },
+      {
+        "tag": "Réfractaire",
+        "front": "Quels sont les deux rôles physiologiques de la période réfractaire absolue (PRA) ?",
+        "back": "1. Limiter la fréquence maximale des PA (f_max = 1/PRA) en les gardant séparés. 2. Assurer la propagation unidirectionnelle du PA (pas de retour en arrière)."
+      },
+      {
+        "tag": "Conduction",
+        "front": "Citer 4 conditions indispensables à la conductibilité d'un nerf.",
+        "back": "1. Intégrité anatomique (pas de section/ligature). 2. Température physiologique (le froid bloque, la chaleur > 50 °C détruit). 3. Oxygénation (ATP). 4. Absence d'anesthésiques locaux."
+      },
+      {
+        "tag": "Polarisation",
+        "front": "Pourquoi la conduction est-elle à sens unique dans l'organisme alors qu'elle est bidirectionnelle sur une fibre isolée ?",
+        "back": "In vivo, le PA naît à une extrémité, la PRA empêche son retour, et surtout les synapses chimiques ne transmettent le message que dans un seul sens."
       }
     ],
     "metadata_future": {
       "wolof_pret": false
-    },
-    "partie": "Programme officiel",
-    "resume_court": "Étude des propriétés fondamentales du tissu nerveux (excitabilité et conductibilité), analyse de la courbe d'excitabilité de Lapicque (rhéobase, chronaxie) et distinction entre la réponse d'une fibre isolée (tout ou rien) et celle d'un nerf entier."
+    }
   },
   {
     "id": "tle-svt-05-phenomenes-electriques",
     "niveau": "terminale",
     "serie": "S1, S2",
     "matiere": "svt",
+    "partie": "Partie 1 · Relations avec le milieu extérieur et Neurophysiologie",
     "numero_chapitre": 5,
     "titre_chapitre": "Phénomènes électriques de l’influx nerveux",
+    "resume_court": "Enregistrement à l'oscilloscope du potentiel de repos (-70 mV) et son origine ionique (gradients Na+/K+, canaux de fuite, pompe Na+/K+ ATPase), phases et mécanismes ioniques du potentiel d'action monophasique (dépolarisation, repolarisation, hyperpolarisation) et interprétation des tracés diphasiques.",
     "duree_heures": 4.5,
     "objectifs_pedagogiques": [
-      "Expliquer l’origine ionique du potentiel de repos (-70 mV : Na⁺, K⁺, pompe Na⁺/K⁺)",
-      "Décrire les phases d’un potentiel d’action monophasique (dépolarisation Na⁺, repolarisation K⁺, hyperpolarisation)",
-      "Interpréter un potentiel d’action diphasique enregistré à l’oscilloscope"
+      "Décrire le dispositif expérimental (oscilloscope cathodique et microélectrodes) permettant d'enregistrer le potentiel de repos (PR) et le potentiel d'action (PA).",
+      "Expliquer l'origine ionique et le maintien actif du potentiel de repos (-70 mV) par les canaux de fuite et la pompe Na+/K+ ATPase.",
+      "Analyser les différentes phases d'un potentiel d'action monophasique (artefact, latence, dépolarisation, repolarisation, hyperpolarisation) et les mouvements ioniques correspondants (canaux Na+ et K+ voltage-dépendants).",
+      "Interpréter un potentiel d'action diphasique enregistré par deux électrodes externes et calculer la vitesse de conduction à partir d'un oscillogramme.",
+      "Exploiter des expériences pharmacologiques (TTX, TEA, ouabaïne, cyanure) en sujet type BAC S1/S2."
     ],
     "prerequis": [
-      "Structure de la membrane plasmique (bicouche phospholipide et protéines)",
-      "Notions de transport membranaire (diffusion simple, transport actif)",
-      "Structure générale d'un neurone"
+      "Structure de la membrane plasmique (bicouche phospholipidique et protéines canaux/pompes).",
+      "Différence entre transport passif (diffusion selon le gradient) et transport actif (consommation d'ATP contre le gradient).",
+      "Excitabilité, seuil d'excitation et période réfractaire (Chapitre 4)."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Quelle est la valeur moyenne du potentiel de repos (PR) d'une fibre nerveuse de Mammifère ?",
+        "choices": [
+          "+30 mV",
+          "0 mV",
+          "-70 mV (intérieur négatif par rapport à l'extérieur)",
+          "+70 mV"
+        ],
+        "answerIndex": 2,
+        "explanation": "Au repos, la face interne de la membrane axonale est chargée négativement par rapport à la face externe : $V_i - V_e \\approx -70\\text{ mV}$."
+      },
+      {
+        "question": "Quel mouvement ionique déclenche la phase ascendante (dépolarisation rapide) du potentiel d'action ?",
+        "choices": [
+          "Une sortie massive d'ions K+",
+          "Une entrée massive et brusque d'ions Na+ par les canaux Na+ voltage-dépendants",
+          "Une sortie d'ions Ca2+",
+          "Un arrêt définitif de la respiration cellulaire"
+        ],
+        "answerIndex": 1,
+        "explanation": "Dès que le potentiel seuil (~ -55 mV) est atteint, les canaux $Na^+$ voltage-dépendants s'ouvrent brusquement et provoquent une entrée massive de $Na^+$ selon leur gradient électrochimique."
+      },
+      {
+        "question": "Quel type de potentiel d'action enregistre-t-on lorsque les DEUX électrodes réceptrices R1 et R2 sont posées à la surface externe de l'axone ?",
+        "choices": [
+          "Un potentiel d'action monophasique",
+          "Un potentiel d'action diphasique (deux ondes inversées)",
+          "Un potentiel de repos de -70 mV",
+          "Aucun signal"
+        ],
+        "answerIndex": 1,
+        "explanation": "Avec deux électrodes externes $R_1$ et $R_2$, l'onde de négativité passe d'abord sous $R_1$ puis sous $R_2$, produisant un tracé diphasique (une onde positive suivie d'une onde négative, ou inversement)."
+      }
     ],
     "sections": [
       {
-        "titre": "1. Mise en évidence et origine ionique du potentiel de repos",
-        "explication_complete": [
-          "À l'aide d'un dispositif d'oscillographie cathodique couplé à des microélectrodes, il est possible de mesurer la différence de potentiel électrique entre l'intérieur et l'extérieur de l'axone géant d'un calmar ou de tout autre axone de mammifère au repos. Lorsque la microélectrode réceptrice est introduite dans le cytoplasme (axoplasme) tandis que l'électrode de référence est placée dans le milieu extracellulaire, l'oscilloscope enregistre une valeur stable et négative, généralement de l'ordre de $-70 \\text{ mV}$. Cette différence de potentiel permanent est appelée potentiel de repos ($PR$).",
-          "Cette inégale répartition des charges électriques de part et d'autre de la membrane plasmique est la conséquence directe d'une inégale répartition des ions, principalement les ions sodium ($Na^+$), potassium ($K^+$), ainsi que les anions organiques protéiques imperméables ($A^-$). Au repos, la membrane plasmique présente une perméabilité sélective grâce à des canaux de fuite (canaux ioniques permanents), beaucoup plus perméables aux ions $K^+$ qu'aux ions $Na^+$.",
-          "Le maintien de ce potentiel de repos contre les gradients de concentration naturels nécessite un transport actif d'ions assuré par une protéine membranaire enzymatique : l'ATPase Na+/K+ (ou pompe sodium-potassium). Cette pompe expulse 3 ions $Na^+$ vers le milieu extracellulaire pour chaque paire de 2 ions $K^+$ introduite dans l'axoplasme, consommant de l'ATP."
-        ],
-        "encadres": [
+        "titre": "1. Le potentiel de repos (PR) : mise en évidence et origine ionique",
+        "sous_sections": [
           {
-            "type": "REGLE",
-            "titre": "Polarité de la membrane au repos",
-            "contenu": "Par convention, la valeur du potentiel transmembranaire est calculée ainsi : $V_m = V_{\\text{interieur}} - V_{\\text{exterieur}}$. Au repos, l'intérieur est négatif par rapport à l'extérieur, d'où la valeur négative typique de $-70 \\text{ mV}$. La membrane est dite polarisée."
+            "numero": "1.1",
+            "titre": "Mise en évidence à l'oscilloscope cathodique",
+            "explication_complete": [
+              "L'étude précise des phénomènes électriques ultra-rapides (de l'ordre de la milliseconde) et de faible amplitude (quelques millivolts) sur une fibre nerveuse exige un appareil sans inertie : l'oscilloscope cathodique (ou un système d'acquisition informatisé ExAO) relié à des microélectrodes très fines (pointe $< 1\\,\\mu\\text{m}$).",
+              "Expérience d'enregistrement du potentiel de repos : on place un axone géant de calmar (diamètre $\\approx 500\\,\\mu\\text{m}$, très pratique en laboratoire) dans une cuve contenant de l'eau de mer (milieu extracellulaire).",
+              "- Temps 1 : les deux électrodes réceptrices $R_1$ et $R_2$ (référence) sont toutes deux posées à la surface externe de l'axone. L'oscilloscope indique une différence de potentiel (ddp) égale à $0\\text{ mV}$ : toute la surface externe de la membrane au repos est au même potentiel électrique (équipotentielle).",
+              "- Temps 2 : on enfonce délicatement la microélectrode $R_1$ à l'intérieur de l'axone (dans l'axoplasme), tandis que $R_2$ reste à l'extérieur. Instantanément, le spot de l'oscilloscope dévie brusquement et se stabilise à $-70\\text{ mV}$ (entre $-60$ et $-80\\text{ mV}$ selon les fibres).",
+              "Conclusion : au repos, la membrane plasmique de tout neurone vivant est POLARISÉE ; elle maintient une différence de potentiel transmembranaire permanente appelée potentiel de repos ($PR = V_{\\text{int}} - V_{\\text{ext}} \\approx -70\\text{ mV}$), la face interne étant électriquement négative et la face externe électriquement positive."
+            ],
+            "formules": [
+              "PR = V_{\\text{intérieur}} - V_{\\text{extérieur}} \\approx -70\\text{ mV}"
+            ],
+            "tableau": {
+              "titre": "Concentrations ioniques typiques de part et d'autre de la membrane d'un axone au repos",
+              "colonnes": [
+                "Ion",
+                "Milieu intracellulaire (mmol/L)",
+                "Milieu extracellulaire (mmol/L)",
+                "Sens du gradient de concentration"
+              ],
+              "lignes": [
+                [
+                  "Sodium (Na+)",
+                  "15 (très faible)",
+                  "145 (très élevé)",
+                  "Entrant (de l'extérieur vers l'intérieur)"
+                ],
+                [
+                  "Potassium (K+)",
+                  "150 (très élevé)",
+                  "5 (très faible)",
+                  "Sortant (de l'intérieur vers l'extérieur)"
+                ],
+                [
+                  "Chlorure (Cl-)",
+                  "10",
+                  "120",
+                  "Entrant"
+                ],
+                [
+                  "Anions protéiques (A-)",
+                  "155 (élevé)",
+                  "0 (absent)",
+                  "Imperméants (bloqués à l'intérieur)"
+                ]
+              ]
+            },
+            "methode": {
+              "titre": "Interpréter le décrochement brutal de 0 mV à -70 mV sur un tracé",
+              "etapes": [
+                "Repérer l'instant exact où la courbe chute verticalement de $0\\text{ mV}$ à $-70\\text{ mV}$ : c'est le moment où la microélectrode $R_1$ pénètre à l'intérieur de l'axone.",
+                "En déduire la polarité de la membrane au repos : face interne négative ($-$), face externe positive ($+$)."
+              ]
+            },
+            "exemple_resolu": {
+              "titre": "Mesure du potentiel de repos avec inversion des branchements",
+              "enonce": "Un étudiant place $R_1$ à l'intérieur d'un axone et $R_2$ à l'extérieur, et lit $-70\\text{ mV}$. Que lirait-il s'il enfonçait également $R_2$ à l'intérieur de l'axone ?",
+              "etapes": [
+                "Lorsque $R_1$ et $R_2$ sont toutes les deux dans l'axoplasme, elles mesurent le même potentiel interne ($V_i$).",
+                "La différence de potentiel mesurée vaut alors $V_i - V_i = 0\\text{ mV}$."
+              ],
+              "conclusion": "Pour mesurer le potentiel de repos, il faut obligatoirement une électrode intracellulaire et une électrode extracellulaire de référence."
+            },
+            "attention": {
+              "titre": "Une membrane morte n'a plus de potentiel de repos",
+              "contenu": "Le potentiel de repos est une propriété d'une cellule vivante : sur une fibre nerveuse morte, les ions s'équilibrent par diffusion et la différence de potentiel tombe définitivement à $0\\text{ mV}$."
+            }
           },
           {
-            "type": "ATTENTION",
-            "titre": "Gradient de concentration vs Gradient électrique",
-            "contenu": "Les ions potassium ($K^+$) ont tendance à sortir de la cellule par simple diffusion en raison de leur fort gradient de concentration intracellulaire. Cependant, l'attraction électrostatique exercée par les anions intérieurs non diffusibles retient partiellement les $K^+$, établissant un équilibre électrochimique."
+            "numero": "1.2",
+            "titre": "Origine ionique du potentiel de repos et rôle de la pompe Na+/K+ ATPase",
+            "explication_complete": [
+              "L'analyse chimique des milieux intracellulaire et extracellulaire révèle une asymétrie ionique considérable : l'intérieur de l'axone est environ 30 fois plus riche en ions potassium ($K^+$) que l'extérieur (et contient de gros anions organiques protéiques $A^-$ incapables de traverser la membrane), tandis que l'extérieur est environ 10 fois plus riche en ions sodium ($Na^+$) que l'intérieur.",
+              "Cette asymétrie engendre le potentiel de repos par l'action conjuguée de deux mécanismes membranaires permanents :",
+              "1. Une perméabilité sélective passive (canaux de fuite toujours ouverts) : au repos, la membrane plasmique est environ 20 à 50 fois plus perméable aux ions $K^+$ qu'aux ions $Na^+$. Les ions $K^+$ diffusent donc continuellement vers l'extérieur selon leur gradient de concentration, emportant des charges positives et laissant derrière eux les gros anions protéiques $A^-$ négatifs, ce qui crée la négativité interne ($-70\\text{ mV}$). En parallèle, une faible fuite passive d'ions $Na^+$ entre lentement dans l'axone.",
+              "2. Un transport actif compensateur : la pompe $Na^+/K^+$ ATPase. Si seules les fuites passives existaient, les concentrations finiraient par s'égaliser et le potentiel de repos disparaîtrait. Pour maintenir indéfiniment les gradients ioniques, la pompe $Na^+/K^+$ (une protéine transmembranaire consommant de l'ATP) expulse activement 3 ions $Na^+$ hors de la cellule pour chaque entrée de 2 ions $K^+$ (contre leurs gradients de concentration). Comme elle fait sortir plus de charges positives (3) qu'elle n'en fait rentrer (2), la pompe est dite électrogène et contribue aussi directement à la négativité interne.",
+              "Preuves expérimentales : si l'on bloque la production d'ATP (par du cyanure ou du DNP) ou si l'on inhibe directement la pompe par l'ouabaïne, les fuites passives ne sont plus compensées et le potentiel de repos diminue progressivement vers $0\\text{ mV}$ ; l'injection directe d'ATP dans l'axone empoisonné au cyanure restaure aussitôt le potentiel de repos."
+            ],
+            "formules": [
+              "\\text{Pompe } \\text{Na}^+/\\text{K}^+\\text{ ATPase} : 3\\,\\text{Na}^+_{\\text{int}} + 2\\,\\text{K}^+_{\\text{ext}} + \\text{ATP} \\longrightarrow 3\\,\\text{Na}^+_{\\text{ext}} + 2\\,\\text{K}^+_{\\text{int}} + \\text{ADP} + \\text{P}_i"
+            ],
+            "tableau": {
+              "titre": "Rôles comparés des canaux de fuite et de la pompe Na+/K+ au repos",
+              "colonnes": [
+                "Protéine membranaire",
+                "Type de transport",
+                "Flux ionique",
+                "Rôle dans le potentiel de repos"
+              ],
+              "lignes": [
+                [
+                  "Canaux de fuite K+ (nombreux)",
+                  "Passif (sans ATP)",
+                  "Sortie continue de K+",
+                  "Génère la polarisation négative interne (~ -70 mV)"
+                ],
+                [
+                  "Canaux de fuite Na+ (rares)",
+                  "Passif (sans ATP)",
+                  "Faible entrée de Na+",
+                  "Tend à dépolariser légèrement la membrane"
+                ],
+                [
+                  "Pompe Na+/K+ ATPase",
+                  "Actif (consomme ATP)",
+                  "Expulse 3 Na+ / fait entrer 2 K+",
+                  "Maintient les gradients ioniques constants et renforce la négativité"
+                ]
+              ]
+            },
+            "demonstration": {
+              "titre": "Preuve expérimentale du rôle actif (ATP-dépendant) de la pompe Na+/K+",
+              "etapes": [
+                "On place un axone géant dans un milieu contenant du $^{24}\\text{Na}^+$ radioactif, puis on mesure le flux sortant de $Na^+$ au cours du temps.",
+                "L'ajout de cyanure (ou de DNP, inhibiteur de la synthèse mitochondriale d'ATP) fait chuter brutalement la sortie de $Na^+$ presque à zéro.",
+                "L'injection directe d'ATP dans l'axone empoisonné rétablit immédiatement le flux sortant de $Na^+$ : l'expulsion de $Na^+$ contre son gradient est donc un transport actif directement alimenté par l'hydrolyse de l'ATP."
+              ],
+              "conclusion": "Le maintien durable du potentiel de repos exige une dépense permanente d'énergie sous forme d'ATP par la pompe $Na^+/K^+$."
+            },
+            "exemple_resolu": {
+              "titre": "Effet de l'augmentation de la concentration extracellulaire de K+",
+              "enonce": "On augmente artificiellement la concentration extracellulaire de potassium $[K^+]_{\\text{ext}}$ de $5\\text{ mmol/L}$ à $50\\text{ mmol/L}$ autour d'un axone au repos. Comment varie le potentiel de repos et pourquoi ?",
+              "etapes": [
+                "L'augmentation de $[K^+]_{\\text{ext}}$ réduit fortement le gradient de concentration des ions $K^+$ entre l'intérieur ($150\\text{ mmol/L}$) et l'extérieur ($50\\text{ mmol/L}$).",
+                "La sortie passive de $K^+$ par les canaux de fuite diminue donc fortement : moins de charges positives quittent l'axone.",
+                "La face interne devient moins négative : le potentiel de repos passe par exemple de $-70\\text{ mV}$ à $-30\\text{ mV}$ (dépolarisation membranaire)."
+              ],
+              "conclusion": "Le potentiel de repos dépend très fortement du gradient de potassium $[K^+]_{\\text{int}} / [K^+]_{\\text{ext}}$."
+            },
+            "attention": {
+              "titre": "Rôle exact de la pompe Na+/K+ : 3 Na+ dehors, 2 K+ dedans",
+              "contenu": "Ne jamais inverser la stœchiométrie de la pompe : elle expulse 3 ions $Na^+$ vers l'extérieur et fait entrer 2 ions $K^+$ vers l'intérieur pour chaque molécule d'ATP hydrolysée."
+            }
           }
-        ],
-        "formules": [
-          "V_m = V_{\\text{int}} - V_{\\text{ext}} = -70 \\text{ mV}",
-          "3 \\text{ Na}^+_{\\text{int}} + 2 \\text{ K}^+_{\\text{ext}} + \\text{ATP} \\rightarrow 3 \\text{ Na}^+_{\\text{ext}} + 2 \\text{ K}^+_{\\text{int}} + \\text{ADP} + \\text{P}_i"
         ]
       },
       {
-        "titre": "2. Le potentiel d'action monophasique : description et mécanismes ioniques",
-        "explication_complete": [
-          "Lorsqu'un neurone reçoit une stimulation d'intensité supérieure ou égale au seuil rhéobasique, il répond par une modification brutale, transitoire et stéréotypée de la polarité membranaire : c'est le potentiel d'action (PA). Enregistré à l'aide d'une microélectrode intracellulaire, le PA monophasique présente plusieurs phases distinctes.",
-          "La première phase est la dépolarisation. Elle se traduit par une inversion brutale du potentiel membranaire : l'intérieur devient positif par rapport à l'extérieur, atteignant un pic de l'ordre de $+30 \\text{ mV}$. Cette phase est due à l'ouverture rapide et transitoire des canaux $Na^+$ voltage-dépendants, provoquant un flux massif d'ions $Na^+$ entrant dans la cellule selon leur gradient électrochimique.",
-          "La deuxième phase est la repolarisation. Elle correspond au retour rapide du potentiel vers les valeurs de repos. Elle est causée par l'inactivation des canaux $Na^+$ et l'ouverture retardée des canaux $K^+$ voltage-dépendants, entraînant une sortie massive d'ions $K^+$ hors de l'axoplasme.",
-          "La dernière phase, souvent observée, est l'hyperpolarisation post-potentiel. Le potentiel de membrane devient brièvement plus négatif que le potentiel de repos (ex: $-80 \\text{ mV}$) en raison de la fermeture lente des canaux $K^+$ voltage-dépendants. Enfin, la redistribution ionique par la pompe Na+/K+ restaure l'état initial."
-        ],
-        "encadres": [
+        "titre": "2. Le potentiel d'action (PA) monophasique : phases et mécanismes ioniques",
+        "sous_sections": [
           {
-            "type": "METHODE",
-            "titre": "Analyser un enregistrement de potentiel d'action",
-            "contenu": "Pour analyser un PA monophasique, il faut identifier chronologiquement : l'artefact de stimulation, le temps de latence, le seuil de déclenchement, le pic de dépolarisation, la repolarisation et l'hyperpolarisation finale, en associant chaque variation aux mouvements ioniques correspondants."
+            "numero": "2.1",
+            "titre": "Analyse des phases d'un potentiel d'action monophasique",
+            "explication_complete": [
+              "Lorsqu'on porte une stimulation électrique efficace (supraliminaire) sur un axone dont une microélectrode $R_1$ est intracellulaire et $R_2$ extracellulaire, on enregistre sur l'oscilloscope une variation brusque, brève (durée totale $\\approx 1$ à $2\\text{ ms}$) et stéréotypée du potentiel membranaire : c'est le potentiel d'action (PA) monophasique, qui constitue le signal élémentaire de l'influx nerveux.",
+              "L'oscillogramme d'un PA monophasique comporte une succession précise de 5 événements chronologiques :",
+              "1. L'artefact de stimulation (A) : très bref décrochement vertical qui marque l'instant exact $t_0$ de la stimulation électrique (dû à la diffusion instantanée d'une fraction du courant excitateur dans le liquide conducteur).",
+              "2. Le temps de latence (L) : intervalle de temps $\\Delta t$ séparant l'artefact de stimulation du début du PA. Il correspond exactement au temps mis par l'influx nerveux pour parcourir la distance $d$ entre l'électrode stimulatrice et l'électrode réceptrice $R_1$ ($v = d / \\Delta t$).",
+              "3. La phase de dépolarisation (BC) : montée extrêmement rapide du potentiel membranaire de $-70\\text{ mV}$ jusqu'à $0\\text{ mV}$, suivie d'une inversion de polarité jusqu'à $+30\\text{ mV}$ (pic du PA, soit une amplitude totale d'environ $100\\text{ mV}$). L'intérieur devient brièvement positif par rapport à l'extérieur.",
+              "4. La phase de repolarisation (CD) : descente rapide du potentiel membranaire de $+30\\text{ mV}$ jusqu'à $-70\\text{ mV}$ (retour à la polarité initiale).",
+              "5. La phase d'hyperpolarisation (ou post-hyperpolarisation, DE) : le potentiel descend brièvement en dessous du potentiel de repos (jusqu'à environ $-80\\text{ mV}$), avant de remonter lentement à sa valeur stable de $-70\\text{ mV}$."
+            ],
+            "formules": [
+              "\\text{Amplitude du PA} = V_{\\text{pic}} - PR = (+30) - (-70) = 100\\text{ mV}",
+              "v = \\frac{d}{\\Delta t_{\\text{latence}}}"
+            ],
+            "tableau": {
+              "titre": "Les étapes chronologiques d'un potentiel d'action monophasique",
+              "colonnes": [
+                "Phase",
+                "Évolution du potentiel",
+                "Durée approximative",
+                "Signification"
+              ],
+              "lignes": [
+                [
+                  "Artefact de stimulation",
+                  "Pic bref à t0",
+                  "< 0,1 ms",
+                  "Repère l'instant précis de l'excitation"
+                ],
+                [
+                  "Temps de latence",
+                  "Constant à -70 mV",
+                  "Dépend de la distance d",
+                  "Temps de trajet du PA jusqu'à R1 (permet de calculer v)"
+                ],
+                [
+                  "Dépolarisation",
+                  "De -70 mV à +30 mV",
+                  "~ 0,5 ms",
+                  "Inversion de polarité de la membrane"
+                ],
+                [
+                  "Repolarisation",
+                  "De +30 mV à -70 mV",
+                  "~ 0,8 ms",
+                  "Retour à la polarité négative interne"
+                ],
+                [
+                  "Hyperpolarisation",
+                  "De -70 mV à -80 mV puis -70 mV",
+                  "~ 1 à 2 ms",
+                  "Excès temporaire de charges négatives internes"
+                ]
+              ]
+            },
+            "methode": {
+              "titre": "Lire correctement les grandeurs d'un oscillogramme de PA au BAC",
+              "etapes": [
+                "Relever d'abord les sensibilités de l'oscilloscope : sensibilité verticale (en mV/div) et balayage horizontal (en ms/div).",
+                "Calculer l'amplitude totale en comptant les divisions de $-70\\text{ mV}$ au pic $+30\\text{ mV}$ (ex. $5\\text{ div} \\times 20\\text{ mV/div} = 100\\text{ mV}$).",
+                "Mesurer le temps de latence $\\Delta t$ entre l'artefact et le pied du PA (en divisions $\\times$ ms/div) pour calculer $v = d / \\Delta t$ en m/s (ne pas oublier de convertir $d$ en mètres et $\\Delta t$ en secondes !)."
+              ]
+            },
+            "exemple_resolu": {
+              "titre": "Calcul de la vitesse de conduction à partir d'un oscillogramme",
+              "enonce": "L'électrode réceptrice $R_1$ est placée à $d = 4{,}5\\text{ cm}$ des électrodes stimulatrices. Sur l'oscilloscope réglé sur un balayage horizontal de $0{,}5\\text{ ms/div}$, on mesure $3$ divisions entre l'artefact de stimulation et le début de la dépolarisation. Calculer la vitesse de conduction de cette fibre.",
+              "etapes": [
+                "Conversion de la distance : $d = 4{,}5\\text{ cm} = 0{,}045\\text{ m}$.",
+                "Temps de latence : $\\Delta t = 3\\text{ div} \\times 0{,}5\\text{ ms/div} = 1{,}5\\text{ ms} = 1{,}5 \\times 10^{-3}\\text{ s}$.",
+                "Vitesse de conduction : $v = \\frac{d}{\\Delta t} = \\frac{0{,}045}{1{,}5 \\times 10^{-3}} = 30\\text{ m/s}$."
+              ],
+              "conclusion": "L'influx nerveux se propage le long de cette fibre myélinisée à la vitesse de $30\\text{ m/s}$."
+            },
+            "attention": {
+              "titre": "L'artefact de stimulation n'est PAS une réponse biologique",
+              "contenu": "L'artefact apparaît même sur un nerf mort ou pour une stimulation infraliminaire : il sert uniquement de repère de temps $t_0$ sur le graphique."
+            }
           },
           {
-            "type": "EXEMPLE_RESOLU",
-            "titre": "Calcul de l'amplitude d'un potentiel d'action",
-            "contenu": "Si le potentiel de repos est de $-70 \\text{ mV}$ et que le pic de dépolarisation atteint $+30 \\text{ mV}$, l'amplitude totale du potentiel d'action est calculée par la différence absolue entre le pic et la valeur de repos : $\\text{Amplitude} = 30 - (-70) = 100 \\text{ mV}$."
+            "numero": "2.2",
+            "titre": "Mécanismes ioniques du potentiel d'action : canaux Na+ et K+ voltage-dépendants",
+            "explication_complete": [
+              "Les travaux de Hodgkin et Huxley (prix Nobel 1963) ont démontré que le potentiel d'action résulte de l'ouverture séquentielle et transitoire de deux catégories de protéines canaux sensibles au voltage : les canaux $Na^+$ voltage-dépendants (CVD $Na^+$) et les canaux $K^+$ voltage-dépendants (CVD $K^+$).",
+              "1. Déclenchement et dépolarisation (entrée massive de $Na^+$) : une stimulation efficace dépolarise localement la membrane jusqu'à un potentiel seuil critique (environ $-55\\text{ mV}$). Ce seuil déclenche l'ouverture brusque et massive des canaux $Na^+$ voltage-dépendants. Les ions $Na^+$ (très concentrés à l'extérieur) se précipitent massivement dans l'axone selon leur gradient électrochimique, apportant des charges positives qui font monter le potentiel jusqu'à $+30\\text{ mV}$ (inversion de polarité).",
+              "2. Repolarisation (inactivation des canaux $Na^+$ + sortie de $K^+$) : au bout d'environ $0{,}5\\text{ ms}$ (au voisinage de $+30\\text{ mV}$), les canaux $Na^+$ voltage-dépendants se ferment spontanément et passent dans un état inactivé (ce qui stoppe l'entrée de $Na^+$ et explique la période réfractaire absolue). Simultanément, les canaux $K^+$ voltage-dépendants (à ouverture plus lente) s'ouvrent largement : les ions $K^+$ sortent massivement de l'axone selon leur gradient de concentration, évacuant des charges positives et ramenant rapidement le potentiel vers $-70\\text{ mV}$.",
+              "3. Hyperpolarisation et retour au repos : les canaux $K^+$ voltage-dépendants se ferment lentement. Cette fermeture retardée laisse sortir un léger excès d'ions $K^+$, faisant descendre brièvement le potentiel à $-80\\text{ mV}$ (hyperpolarisation, correspondant à la période réfractaire relative). Enfin, les canaux $K^+$ se ferment complètement et la pompe $Na^+/K^+$ ATPase rétablit les concentrations initiales exactes (retour à $-70\\text{ mV}$).",
+              "Preuves pharmacologiques classiques (très fréquentes au BAC) : la tétrodotoxine (TTX, toxine du poisson-globe fugu) bloque spécifiquement les canaux $Na^+$ voltage-dépendants → suppression totale de la dépolarisation (aucun PA). Le tétraéthylammonium (TEA) bloque spécifiquement les canaux $K^+$ voltage-dépendants → la dépolarisation a lieu normalement, mais la repolarisation devient extrêmement lente et l'hyperpolarisation disparaît."
+            ],
+            "formules": [
+              "\\text{Dépolarisation} : \\text{Ouverture CVD } \\text{Na}^+ \\implies \\text{Entrée passive massive de } \\text{Na}^+",
+              "\\text{Repolarisation} : \\text{Inactivation CVD } \\text{Na}^+ + \\text{Ouverture CVD } \\text{K}^+ \\implies \\text{Sortie passive massive de } \\text{K}^+"
+            ],
+            "tableau": {
+              "titre": "État des canaux voltage-dépendants et flux ioniques au cours du PA",
+              "colonnes": [
+                "Phase du PA",
+                "Canaux Na+ voltage-dépendants",
+                "Canaux K+ voltage-dépendants",
+                "Flux ionique dominant"
+              ],
+              "lignes": [
+                [
+                  "Repos (-70 mV)",
+                  "Fermés",
+                  "Fermés",
+                  "Fuites passives équilibrées par la pompe Na+/K+"
+                ],
+                [
+                  "Dépolarisation (-55 à +30 mV)",
+                  "Ouverts (rapides)",
+                  "Fermés",
+                  "Entrée massive et passive de Na+"
+                ],
+                [
+                  "Repolarisation (+30 à -70 mV)",
+                  "Inactivés (fermés)",
+                  "Ouverts (retardés)",
+                  "Sortie massive et passive de K+"
+                ],
+                [
+                  "Hyperpolarisation (-70 à -80 mV)",
+                  "Retour à l'état fermé",
+                  "Encore partiellement ouverts",
+                  "Sortie prolongée de K+"
+                ]
+              ]
+            },
+            "methode": {
+              "titre": "Interpréter une expérience utilisant TTX, TEA ou ouabaïne au BAC",
+              "etapes": [
+                "TTX (tétrodotoxine) bloque les CVD $Na^+$ → abolit la phase de dépolarisation du PA (mais ne modifie pas le PR).",
+                "TEA (tétraéthylammonium) bloque les CVD $K^+$ → allonge fortement la repolarisation et supprime l'hyperpolarisation.",
+                "Ouabaïne (ou cyanure) bloque la pompe $Na^+/K^+$ → n'empêche pas immédiatement un PA isolé, mais fait disparaître progressivement le potentiel de repos à long terme."
+              ]
+            },
+            "exemple_resolu": {
+              "titre": "Analyse d'une expérience pharmacologique au TTX et au TEA",
+              "enonce": "On enregistre le PA d'un axone géant dans trois milieux : (1) eau de mer normale ; (2) eau de mer + TTX ; (3) eau de mer + TEA. Décrire et expliquer le tracé obtenu dans les milieux (2) et (3).",
+              "etapes": [
+                "Dans le milieu (2) avec TTX : le potentiel de repos reste à $-70\\text{ mV}$, mais la stimulation ne déclenche aucun PA car la TTX bloque les canaux $Na^+$ voltage-dépendants indispensables à la dépolarisation.",
+                "Dans le milieu (3) avec TEA : la phase ascendante (dépolarisation due aux $Na^+$) est normale jusqu'à $+30\\text{ mV}$, mais la phase descendante (repolarisation) est très prolongée et sans hyperpolarisation car les canaux $K^+$ voltage-dépendants sont bloqués."
+              ],
+              "conclusion": "La TTX et le TEA prouvent que la dépolarisation dépend spécifiquement des canaux $Na^+$ et la repolarisation rapide des canaux $K^+$."
+            },
+            "attention": {
+              "titre": "Les flux du PA sont PASSIFS (sans consommation directe d'ATP)",
+              "contenu": "Pendant le potentiel d'action lui-même, les ions $Na^+$ entrent et les ions $K^+$ sortent PASSIVEMENT selon leurs gradients de concentration par les canaux voltage-dépendants. L'ATP n'est consommé qu'ensuite (et en permanence) par la pompe $Na^+/K^+$ pour restaurer les gradients."
+            }
           }
-        ],
-        "formules": [
-          "\\text{Amplitude du PA} = V_{\\text{pic}} - V_{\\text{repos}}"
         ]
       },
       {
-        "titre": "3. Le potentiel d'action diphasique et la conduction de l'influx nerveux",
-        "explication_complete": [
-          "Lorsque l'enregistrement du potentiel d'action est réalisé à l'aide de deux électrodes réceptrices externes placées en deux points différents ($E_1$ et $E_2$) à la surface d'un axone non excité au préalable entre ces électrodes, on obtient un tracé particulier appelé potentiel d'action diphasique.",
-          "Ce tracé se caractérise par deux déviations successives de sens opposé. Lorsque l'influx nerveux parvient au niveau de la première électrode $E_1$, celle-ci devient négative par rapport à $E_2$, ce qui crée une première déviation (négative ou positive selon le montage de l'oscilloscope). Lorsque l'influx se propage et atteint la seconde électrode $E_2$, c'est au tour de $E_1$ de revenir à la normale tandis que $E_2$ devient négative, provoquant une seconde déviation de sens inverse.",
-          "La vitesse de conduction de cet influx nerveux le long de la fibre nerveuse dépend de plusieurs paramètres physiologiques, notamment le diamètre de la fibre et la présence ou l'absence de myéline. Dans les fibres myélinisées, la conduction est dite saltatoire : l'influx saute d'un étranglement de Ranvier à un autre, ce qui accélère considérablement la transmission du message."
-        ],
-        "encadres": [
+        "titre": "3. Enregistrement diphasique et interprétation des oscillogrammes",
+        "sous_sections": [
           {
-            "type": "ATTENTION",
-            "titre": "Différence entre PA monophasique et diphasique",
-            "contenu": "Le PA monophasique s'obtient avec une électrode intracellulaire et une électrode de référence extracellulaire. Le PA diphasique s'obtient exclusivement avec deux électrodes placées toutes les deux à la surface externe de la fibre."
+            "numero": "3.1",
+            "titre": "Principe et construction d'un potentiel d'action diphasique",
+            "explication_complete": [
+              "Sur un nerf entier (ou sur une fibre nerveuse où l'on ne peut pas introduire de microélectrode), on place les DEUX électrodes réceptrices $R_1$ et $R_2$ à la surface externe du nerf, séparées par une distance $d$. Au repos, les deux électrodes étant sur la même surface externe positive, la différence de potentiel mesurée vaut $V(R_1) - V(R_2) = 0\\text{ mV}$.",
+              "Lorsqu'on stimule le nerf en $S$ (en amont de $R_1$), l'onde de dépolarisation — qui se manifeste à l'extérieur de la membrane comme une onde de NÉGATIVITÉ (car la face externe devient négative par rapport à la face interne lors du passage du PA) — se propage de $S$ vers $R_1$ puis vers $R_2$ :",
+              "- Étape 1 (avant $R_1$) : $R_1$ et $R_2$ sont toutes deux sur une zone au repos (+) → ddp $= 0\\text{ mV}$ (temps de latence).",
+              "- Étape 2 (passage sous $R_1$) : la zone sous $R_1$ devient négative ($-$) tandis que $R_2$ est encore positive ($+$) → une différence de potentiel apparaît, provoquant une première onde (déviation vers le haut ou vers le bas selon le branchement des plaques de l'oscilloscope).",
+              "- Étape 3 (entre $R_1$ et $R_2$, si $R_1$ et $R_2$ sont assez éloignées) : $R_1$ s'est déjà repolarisée (+) et l'onde n'a pas encore atteint $R_2$ (+) → la ddp repasse temporairement par $0\\text{ mV}$ (retour à la ligne isoélectrique).",
+              "- Étape 4 (passage sous $R_2$) : $R_1$ est positive (+) et $R_2$ devient négative ($-$) → la ddp s'inverse exactement, produisant une seconde onde de sens OPPOSÉ à la première.",
+              "- Étape 5 (après $R_2$) : $R_1$ et $R_2$ sont de nouveau positives (+) → retour définitif à $0\\text{ mV}$.",
+              "L'enregistrement obtenu est appelé potentiel d'action DIPHASIQUE (symétrique si le nerf est intact entre $R_1$ et $R_2$)."
+            ],
+            "formules": [
+              "\\text{PA diphasique} : \\Delta V = V(R_1) - V(R_2) \\quad (\\text{onde 1 sous } R_1, \\text{ puis onde 2 inversée sous } R_2)"
+            ],
+            "tableau": {
+              "titre": "Comparaison entre PA monophasique et PA diphasique",
+              "colonnes": [
+                "Critère",
+                "PA monophasique",
+                "PA diphasique"
+              ],
+              "lignes": [
+                [
+                  "Position des électrodes",
+                  "R1 intracellulaire (ou R2 sur zone lésée), R2 référence",
+                  "R1 et R2 toutes deux à la surface externe intacte"
+                ],
+                [
+                  "Ligne de base au repos",
+                  "-70 mV (avec microélectrode interne)",
+                  "0 mV (ligne isoélectrique)"
+                ],
+                [
+                  "Forme du tracé",
+                  "Une seule onde (dépolarisation + repolarisation)",
+                  "Deux ondes successives de sens opposés"
+                ],
+                [
+                  "Effet si on écrase le nerf sous R2",
+                  "Inchangé si R1 interne",
+                  "Devient monophasique (l'onde n'atteint plus R2)"
+                ]
+              ]
+            },
+            "methode": {
+              "titre": "Expliquer le passage d'un PA diphasique à un PA monophasique par écrasement sous R2",
+              "etapes": [
+                "Si l'on écrase (ou anesthésie) le nerf juste avant ou sous l'électrode $R_2$, l'onde de dépolarisation passe normalement sous $R_1$ (créant la 1re onde) mais est bloquée avant d'atteindre $R_2$.",
+                "La 2e onde inversée disparaît donc : le tracé diphasique se transforme en un tracé MONOPHASIQUE."
+              ]
+            },
+            "exemple_resolu": {
+              "titre": "Calcul de la vitesse de conduction à partir d'un PA diphasique",
+              "enonce": "Deux électrodes externes $R_1$ et $R_2$ sont placées à $d = 3{,}0\\text{ cm}$ l'une de l'autre sur un nerf. Sur l'oscillogramme diphasique, le délai séparant le sommet de la première onde (passage sous $R_1$) et le sommet de la seconde onde inversée (passage sous $R_2$) est $\\Delta t = 1{,}2\\text{ ms}$. Calculer la vitesse de conduction.",
+              "etapes": [
+                "Distance entre $R_1$ et $R_2$ : $d = 3{,}0\\text{ cm} = 0{,}030\\text{ m}$.",
+                "Temps mis par l'onde pour aller de $R_1$ à $R_2$ : $\\Delta t = 1{,}2\\text{ ms} = 1{,}2 \\times 10^{-3}\\text{ s}$.",
+                "Vitesse de conduction : $v = \\frac{d}{\\Delta t} = \\frac{0{,}030}{1{,}2 \\times 10^{-3}} = 25\\text{ m/s}$."
+              ],
+              "conclusion": "La vitesse de conduction du nerf mesurée par la méthode diphasique est de $25\\text{ m/s}$."
+            },
+            "attention": {
+              "titre": "Effet de la distance entre R1 et R2 sur la forme du PA diphasique",
+              "contenu": "Si $R_1$ et $R_2$ sont très proches, l'onde arrive sous $R_2$ avant d'avoir quitté $R_1$ : les deux ondes se chevauchent (diphasique asymétrique ou sans retour à 0 entre les deux). Si elles sont éloignées, le tracé revient à $0\\text{ mV}$ entre les deux pics."
+            }
           },
           {
-            "type": "REGLE",
-            "titre": "Loi du tout ou rien",
-            "contenu": "Une fibre nerveuse isolée répond à une stimulation efficace par un potentiel d'action dont l'amplitude est maximale et constante, indépendamment de l'intensité de la stimulation (pourvu qu'elle atteigne le seuil). Si l'intensité est inférieure au seuil, il n'y a aucune réponse."
+            "numero": "3.2",
+            "titre": "Détermination précise de la vitesse par la méthode des deux distances",
+            "explication_complete": [
+              "Dans une mesure de vitesse à partir d'un seul temps de latence (entre l'artefact $S$ et une électrode $R_1$), une petite erreur peut survenir à cause du temps de naissance du PA sous l'électrode stimulatrice (temps de latence local). Pour éliminer totalement cette imprécision au BAC, on utilise la méthode différentielle des deux distances.",
+              "On enregistre le PA pour deux positions successives de l'électrode réceptrice : d'abord à la distance $d_1$ de $S$ (temps de latence $t_1$), puis à la distance $d_2 > d_1$ de $S$ (temps de latence $t_2$).",
+              "La vitesse de conduction exacte est alors donnée par : $v = \\frac{d_2 - d_1}{t_2 - t_1} = \\frac{\\Delta d}{\\Delta t}$. Cette formule élimine le temps de naissance du PA au point de stimulation et donne la vitesse réelle de propagation."
+            ],
+            "formules": [
+              "v = \\frac{d_2 - d_1}{t_2 - t_1} = \\frac{\\Delta d}{\\Delta t} \\quad (\\text{avec } \\Delta d \\text{ en m et } \\Delta t \\text{ en s})"
+            ],
+            "tableau": {
+              "titre": "Ordres de grandeur des vitesses de conduction chez les Mammifères",
+              "colonnes": [
+                "Type de fibre nerveuse",
+                "Diamètre moyen",
+                "Vitesse de conduction"
+              ],
+              "lignes": [
+                [
+                  "Fibres myélinisées motrices et proprioceptives (Aα)",
+                  "12 à 20 µm",
+                  "70 à 120 m/s"
+                ],
+                [
+                  "Fibres myélinisées tactiles (Aβ)",
+                  "6 à 12 µm",
+                  "30 à 70 m/s"
+                ],
+                [
+                  "Fibres myélinisées fines douleur aiguë (Aδ)",
+                  "2 à 5 µm",
+                  "10 à 30 m/s"
+                ],
+                [
+                  "Fibres amyéliniques douleur lente / végétatives (C)",
+                  "0,5 à 2 µm",
+                  "0,5 à 2 m/s"
+                ]
+              ]
+            },
+            "methode": {
+              "titre": "Vérifier ses unités dans tout calcul de vitesse en neurophysiologie",
+              "etapes": [
+                "Toujours convertir les distances données en cm ou mm en MÈTRES ($1\\text{ cm} = 10^{-2}\\text{ m}$).",
+                "Toujours convertir les temps donnés en ms en SECONDES ($1\\text{ ms} = 10^{-3}\\text{ s}$).",
+                "Astuce rapide : $\\frac{\\text{mm}}{\\text{ms}} = \\frac{\\text{m}}{\\text{s}}$ (car les facteurs $10^{-3}$ se simplifient) !"
+              ]
+            },
+            "exemple_resolu": {
+              "titre": "Calcul par la méthode des deux distances (type BAC)",
+              "enonce": "Sur un nerf sciatique, on enregistre un premier PA à $d_1 = 2{,}0\\text{ cm}$ de la stimulation avec un temps de latence $t_1 = 1{,}0\\text{ ms}$, puis un second PA à $d_2 = 6{,}0\\text{ cm}$ avec un temps de latence $t_2 = 2{,}0\\text{ ms}$. Calculer la vitesse de conduction du nerf.",
+              "etapes": [
+                "Différence de distance : $\\Delta d = d_2 - d_1 = 6{,}0 - 2{,}0 = 4{,}0\\text{ cm} = 0{,}040\\text{ m}$.",
+                "Différence de temps : $\\Delta t = t_2 - t_1 = 2{,}0 - 1{,}0 = 1{,}0\\text{ ms} = 1{,}0 \\times 10^{-3}\\text{ s}$.",
+                "Vitesse : $v = \\frac{0{,}040}{1{,}0 \\times 10^{-3}} = 40\\text{ m/s}$."
+              ],
+              "conclusion": "La vitesse de conduction exacte de ces fibres est $40\\text{ m/s}$ (on remarque que le délai local à la stimulation était de $0{,}5\\text{ ms}$, que la méthode différentielle a éliminé)."
+            },
+            "attention": {
+              "titre": "Ne pas confondre la durée du PA avec le temps de latence",
+              "contenu": "Pour calculer la vitesse de conduction, on mesure le temps de LATENCE (entre l'artefact et le début du PA, ou entre deux débuts de PA), jamais la largeur (durée) du PA lui-même !"
+            }
           }
-        ],
-        "formules": [
-          "v = \\frac{d}{t_2 - t_1}"
+        ]
+      },
+      {
+        "titre": "4. Synthèse : du potentiel gradué au potentiel d'action tout ou rien",
+        "sous_sections": [
+          {
+            "numero": "4.1",
+            "titre": "Potentiel local (potentiel de récepteur) vs potentiel d'action propagé",
+            "explication_complete": [
+              "Avant qu'un potentiel d'action ne naisse, une stimulation faible (infraliminaire) provoque néanmoins une petite dépolarisation locale et transitoire de la membrane (par exemple de $-70\\text{ mV}$ à $-62\\text{ mV}$). Ce signal, appelé potentiel local (ou potentiel de récepteur dans un récepteur sensoriel, ou PPS dans une synapse), possède des propriétés radicalement opposées à celles du potentiel d'action :",
+              "- Il est GRADUÉ en amplitude (plus la stimulation est forte, plus la dépolarisation locale est grande).",
+              "- Il s'amortit rapidement avec la distance (conduction passive avec décrément, sur quelques millimètres seulement).",
+              "- Dès que la somme des dépolarisations locales atteint ou dépasse le potentiel seuil ($-55\\text{ mV}$) au niveau du premier nœud de Ranvier ou du cône d'émergence de l'axone, les canaux $Na^+$ voltage-dépendants s'ouvrent en avalanche et déclenchent un potentiel d'action tout ou rien qui se propage sans décrément sur toute la longueur de l'axone."
+            ],
+            "formules": [
+              "V_m < -55\\text{ mV} \\implies \\text{Potentiel local (gradué, amorti)} \\quad | \\quad V_m \\ge -55\\text{ mV} \\implies \\text{PA (tout ou rien, propagé)}"
+            ],
+            "tableau": {
+              "titre": "Comparaison entre potentiel local et potentiel d'action",
+              "colonnes": [
+                "Propriété",
+                "Potentiel local (récepteur / PPS)",
+                "Potentiel d'action (PA)"
+              ],
+              "lignes": [
+                [
+                  "Amplitude",
+                  "Variable (proportionnelle au stimulus)",
+                  "Constante (~100 mV, loi du tout ou rien)"
+                ],
+                [
+                  "Propagation",
+                  "Locale et passive (avec décrément)",
+                  "Active sur longue distance (sans décrément)"
+                ],
+                [
+                  "Seuil de déclenchement",
+                  "Aucun seuil",
+                  "Oui (~ -55 mV)"
+                ],
+                [
+                  "Période réfractaire",
+                  "Absente (sommable)",
+                  "Présente (non sommable)"
+                ]
+              ]
+            },
+            "methode": {
+              "titre": "Expliquer la naissance du PA au niveau d'un corpuscule de Pacini",
+              "etapes": [
+                "Une pression mécanique déforme la terminaison nerveuse → ouverture de canaux $Na^+$ mécanosensibles → naissance d'un potentiel de récepteur gradué.",
+                "Si ce potentiel de récepteur dépasse le seuil ($-55\\text{ mV}$) au premier nœud de Ranvier, il déclenche un train de potentiels d'action dont la fréquence est proportionnelle à l'amplitude du potentiel de récepteur."
+              ]
+            },
+            "exemple_resolu": {
+              "titre": "Stimulations infraliminaires et seuil de dépolarisation",
+              "enonce": "Sur un axone au repos ($-70\\text{ mV}$, seuil à $-55\\text{ mV}$), on injecte trois courants dépolarisants brefs qui amènent successivement la membrane à $-65\\text{ mV}$, $-58\\text{ mV}$ et $-52\\text{ mV}$. Prédire la réponse enregistrée à $2\\text{ cm}$ du point de stimulation dans chaque cas.",
+              "etapes": [
+                "À $-65\\text{ mV}$ et $-58\\text{ mV}$, le seuil de $-55\\text{ mV}$ n'est pas atteint : il naît uniquement un potentiel local qui s'amortit sur quelques millimètres → rien n'est enregistré à $2\\text{ cm}$ ($-70\\text{ mV}$ constant).",
+                "À $-52\\text{ mV}$ ($> -55\\text{ mV}$), le seuil est dépassé : un PA complet de $100\\text{ mV}$ (pic à $+30\\text{ mV}$) naît et se propage sans décrément jusqu'à l'électrode située à $2\\text{ cm}$."
+              ],
+              "conclusion": "Le franchissement du seuil de $-55\\text{ mV}$ est le véritable « déclencheur » tout ou rien du potentiel d'action."
+            },
+            "attention": {
+              "titre": "Ne pas confondre dépolarisation locale et PA",
+              "contenu": "Une petite dépolarisation de $-70\\text{ mV}$ à $-60\\text{ mV}$ n'est PAS un « petit potentiel d'action » : c'est un potentiel local non propagé."
+            }
+          },
+          {
+            "numero": "4.2",
+            "titre": "Électroneurogramme (ENG) et applications médicales",
+            "explication_complete": [
+              "En médecine neurologique (par exemple au CHU de Fann à Dakar), l'enregistrement des phénomènes électriques des nerfs périphériques chez le patient s'appelle l'électroneurogramme (ENG) ou étude des vitesses de conduction nerveuse (VCN). On utilise des électrodes de surface (non invasives) posées sur la peau au-dessus du trajet d'un nerf (nerf médian au poignet/coude, nerf sciatique poplité) : on obtient donc des enregistrements globaux de nerf entier.",
+              "L'ENG permet de diagnostiquer avec précision deux grands types d'atteintes nerveuses :",
+              "- Une baisse marquée de la vitesse de conduction (ex. passage de $55\\text{ m/s}$ à $22\\text{ m/s}$) signe une atteinte de la gaine de myéline (neuropathie démyélinisante, comme le syndrome de Guillain-Barré ou un syndrome du canal carpien).",
+              "- Une diminution importante de l'amplitude du potentiel global (avec vitesse presque normale) signe une perte d'un grand nombre d'axones (neuropathie axonale, par exemple dans le diabète ou après un traumatisme)."
+            ],
+            "formules": [
+              "\\downarrow v_{\\text{conduction}} \\implies \\text{Démyélinisation} \\quad | \\quad \\downarrow A_{\\text{globale}} \\implies \\text{Perte axonale}"
+            ],
+            "tableau": {
+              "titre": "Interprétation clinique d'un électroneurogramme (ENG)",
+              "colonnes": [
+                "Anomalie de l'ENG",
+                "Mécanisme structural sous-jacent",
+                "Exemple clinique"
+              ],
+              "lignes": [
+                [
+                  "Vitesse fortement diminuée",
+                  "Perte de la gaine de myéline (conduction saltatoire altérée)",
+                  "Syndrome de Guillain-Barré, canal carpien"
+                ],
+                [
+                  "Amplitude globale fortement diminuée",
+                  "Dégénérescence d'une partie des axones du nerf",
+                  "Neuropathie diabétique, section partielle"
+                ]
+              ]
+            },
+            "methode": {
+              "titre": "Exploiter un électroneurogramme clinique en exercice",
+              "etapes": [
+                "Calculer la vitesse de conduction du patient par $v = \\frac{\\Delta d}{\\Delta t}$ et la comparer à la norme ($> 50\\text{ m/s}$ pour le nerf médian).",
+                "Comparer l'amplitude du potentiel global à la valeur témoin pour distinguer démyélinisation et perte axonale."
+              ]
+            },
+            "exemple_resolu": {
+              "titre": "Diagnostic par mesure de vitesse de conduction sur le nerf médian",
+              "enonce": "Lors d'un ENG du nerf médian chez un patient, on stimule au poignet ($t_1 = 3{,}2\\text{ ms}$) puis au coude, situé $25\\text{ cm}$ plus haut ($t_2 = 13{,}2\\text{ ms}$). Sachant que la vitesse normale du nerf médian est de $55\\text{ m/s}$, calculer la vitesse du patient et formuler une hypothèse diagnostique.",
+              "etapes": [
+                "Différence de distance : $\\Delta d = 25\\text{ cm} = 0{,}25\\text{ m}$.",
+                "Différence de temps : $\\Delta t = 13{,}2 - 3{,}2 = 10{,}0\\text{ ms} = 0{,}010\\text{ s}$.",
+                "Vitesse mesurée : $v = \\frac{0{,}25}{0{,}010} = 25\\text{ m/s}$ (moins de la moitié de la vitesse normale de $55\\text{ m/s}$)."
+              ],
+              "conclusion": "Ce ralentissement sévère de la conduction ($25\\text{ m/s}$ vs $55\\text{ m/s}$) oriente fortement vers une neuropathie démyélinisante du nerf médian."
+            },
+            "attention": {
+              "titre": "Rappel : la température cutanée influence l'ENG",
+              "contenu": "En clinique, on réchauffe toujours la main ou le pied du patient avant un ENG, car un membre froid ralentit artificiellement la vitesse de conduction nerveuse."
+            }
+          }
         ]
       }
     ],
@@ -77399,225 +80159,857 @@ export const GENERATED_CHAPTERS_RAW = [
       {
         "numero": 1,
         "type": "Application",
-        "titre": "Calcul de la vitesse de conduction nerveuse",
-        "enonce": "Dans un laboratoire de physiologie à Dakar, on étudie la vitesse de propagation de l'influx nerveux le long d'un axone géant de poisson. Deux électrodes stimulatrices sont placées à une distance $d = 4\\text{ cm}$. L'oscilloscope enregistre l'arrivée du potentiel d'action au niveau de l'électrode réceptrice $E_1$ à l'instant $t_1 = 1,2\\text{ ms}$ et au niveau de $E_2$ à l'instant $t_2 = 2,2\\text{ ms}$. Calculez la vitesse de conduction de l'influx nerveux en $\\text{m/s}$.",
+        "titre": "Origine et maintien du potentiel de repos",
+        "enonce": "On mesure les concentrations ioniques (en mmol/L) d'un axone au repos : $[K^+]_i = 150$, $[K^+]_e = 5$, $[Na^+]_i = 15$, $[Na^+]_e = 145$.\n1. Indiquer le sens de diffusion passive de $K^+$ et de $Na^+$ à travers la membrane.\n2. Pourquoi la face interne de la membrane est-elle chargée négativement ($-70\\text{ mV}$) au repos ?\n3. Quel est le rôle exact de la pompe $Na^+/K^+$ ATPase et que se passe-t-il si l'on ajoute de l'ouabaïne (inhibiteur de cette pompe) ?",
         "corrige_etapes": [
-          "1. Identifier la formule de la vitesse : $v = \\frac{\\Delta d}{\\Delta t} = \\frac{d}{t_2 - t_1}$.",
-          "2. Convertir les unités si nécessaire : $d = 4\\text{ cm} = 0,04\\text{ m}$ ; $\\Delta t = 2,2\\text{ ms} - 1,2\\text{ ms} = 1\\text{ ms} = 10^{-3}\\text{ s}$.",
-          "3. Appliquer l'application numérique : $v = \\frac{0,04}{10^{-3}} = 40\\text{ m/s}$.",
-          "4. Conclure : La vitesse de conduction de l'influx nerveux dans cet axone est de $40\\text{ m/s}$."
+          "1. Par diffusion passive (du milieu le plus concentré vers le moins concentré), les ions $K^+$ tendent à SORTIR de l'axone et les ions $Na^+$ tendent à ENTRER dans l'axone.",
+          "2. Au repos, la membrane possède beaucoup plus de canaux de fuite ouverts aux $K^+$ qu'aux $Na^+$. La sortie continue de charges positives ($K^+$) laisse en excès les anions protéiques $A^-$ imperméants à l'intérieur, créant la négativité interne de $-70\\text{ mV}$.",
+          "3. La pompe $Na^+/K^+$ expulse activement $3\\,Na^+$ et fait entrer $2\\,K^+$ en hydrolysant de l'ATP, compensant exactement les fuites passives pour maintenir les gradients constants. L'ouabaïne bloque cette pompe : les concentrations s'égalisent progressivement et le potentiel de repos tend vers $0\\text{ mV}$."
         ],
         "necessite_schema": false
       },
       {
         "numero": 2,
-        "type": "Approfondissement",
-        "titre": "Analyse des effets de toxines sur le potentiel d'action",
-        "enonce": "Au cours d'une expérience menée dans un lycée de Thiès, on applique de la tétrodotoxine (TTX), un poison violent extrait du poisson-globe, sur un axone géant avant de le stimuler. L'enregistrement ne montre aucun potentiel d'action, mais relève uniquement un potentiel de repos normal à $-70\\text{ mV}$. Expliquez le mode d'action de la TTX sur les structures membranaires.",
+        "type": "Application",
+        "titre": "Analyse complète d'un PA monophasique",
+        "enonce": "On enregistre un potentiel d'action monophasique sur un axone avec une microélectrode interne $R_1$ placée à $3{,}0\\text{ cm}$ de la stimulation $S$. Le tracé montre : ligne de base à $-70\\text{ mV}$, artefact à $t = 0\\text{ ms}$, début de montée à $t = 1{,}0\\text{ ms}$, sommet à $+30\\text{ mV}$ à $t = 1{,}5\\text{ ms}$, retour à $-70\\text{ mV}$ à $t = 2{,}3\\text{ ms}$, creux à $-80\\text{ mV}$ à $t = 2{,}8\\text{ ms}$.\n1. Nommer chaque phase du tracé et calculer l'amplitude totale du PA.\n2. Calculer la vitesse de conduction de cette fibre.\n3. Associer à chaque phase (montée, descente, creux) le mouvement ionique responsable.",
         "corrige_etapes": [
-          "1. Rappeler le mécanisme ionique responsable de la phase de dépolarisation du potentiel d'action : l'ouverture des canaux $Na^+$ voltage-dépendants.",
-          "2. Observer le résultat expérimental : absence totale de dépolarisation malgré la stimulation.",
-          "3. Déduire l'action de la TTX : la tétrodotoxine bloque spécifiquement les canaux $Na^+$ voltage-dépendants, empêchant l'entrée des ions $Na^+$ dans l'axone.",
-          "4. Conclure que sans l'entrée de $Na^+$, le potentiel d'action ne peut pas être généré."
+          "1. Phases : $0$ à $1{,}0\\text{ ms}$ = temps de latence ; $1{,}0$ à $1{,}5\\text{ ms}$ = dépolarisation ; $1{,}5$ à $2{,}3\\text{ ms}$ = repolarisation ; $2{,}3$ à $2{,}8\\text{ ms}$ = hyperpolarisation. Amplitude totale : $A = (+30) - (-70) = 100\\text{ mV}$.",
+          "2. Vitesse de conduction : $d = 3{,}0\\text{ cm} = 0{,}030\\text{ m}$, $\\Delta t = 1{,}0\\text{ ms} = 10^{-3}\\text{ s}$, donc $v = \\frac{0{,}030}{10^{-3}} = 30\\text{ m/s}$.",
+          "3. Dépolarisation : entrée massive passive de $Na^+$ (ouverture des CVD $Na^+$). Repolarisation : inactivation des CVD $Na^+$ et sortie massive passive de $K^+$ (ouverture des CVD $K^+$). Hyperpolarisation : fermeture lente des CVD $K^+$ laissant sortir un excès de $K^+$."
+        ],
+        "necessite_schema": true,
+        "description_schema": "Tracé annoté d'un potentiel d'action monophasique avec ses 5 phases et les flux ioniques."
+      },
+      {
+        "numero": 3,
+        "type": "Approfondissement",
+        "titre": "Interprétation d'un potentiel d'action diphasique",
+        "enonce": "On pose deux électrodes réceptrices $R_1$ et $R_2$ à la surface externe d'un nerf sciatique, distantes de $4{,}0\\text{ cm}$. On stimule en $S$ (en amont de $R_1$) et on enregistre un potentiel d'action diphasique.\n1. Expliquer pourquoi l'oscilloscope affiche $0\\text{ mV}$ avant la stimulation, puis deux ondes inversées séparées de $1{,}0\\text{ ms}$.\n2. Calculer la vitesse de conduction de ce nerf.\n3. Prévoir l'allure du tracé si l'on écrase le nerf juste entre $R_1$ et $R_2$.",
+        "corrige_etapes": [
+          "1. Avant la stimulation, $R_1$ et $R_2$ sont toutes deux sur la face externe positive au même potentiel : $V(R_1) - V(R_2) = 0\\text{ mV}$. Lorsque l'onde de négativité passe sous $R_1$, $R_1$ devient négative par rapport à $R_2$ (1re onde). Puis $R_1$ se repolarise et l'onde atteint $R_2$ qui devient négative par rapport à $R_1$ (2e onde de sens opposé).",
+          "2. Vitesse : $d = 4{,}0\\text{ cm} = 0{,}040\\text{ m}$, $\\Delta t = 1{,}0\\text{ ms} = 10^{-3}\\text{ s}$, donc $v = \\frac{0{,}040}{10^{-3}} = 40\\text{ m/s}$.",
+          "3. L'écrasement entre $R_1$ et $R_2$ bloque la propagation de l'influx : l'onde passe sous $R_1$ (1re onde normale) mais n'atteint jamais $R_2$ (disparition de la 2e onde). L'enregistrement devient monophasique."
+        ],
+        "necessite_schema": true,
+        "description_schema": "Montage diphasique (S, R1, R2 externes) et oscillogramme avant/après écrasement entre R1 et R2."
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Expériences pharmacologiques : TTX, TEA et DNP",
+        "enonce": "On soumet un axone géant de calmar à trois traitements chimiques indépendants :\n- Traitement 1 : ajout de TTX dans le milieu extracellulaire → PR normal ($-70\\text{ mV}$), mais aucun PA après stimulation supraliminaire.\n- Traitement 2 : ajout de TEA dans l'axoplasme → dépolarisation normale jusqu'à $+30\\text{ mV}$, mais plateau très long et disparition de l'hyperpolarisation.\n- Traitement 3 : ajout de DNP (inhibiteur de synthèse d'ATP) → baisse lente et progressive du PR de $-70\\text{ mV}$ vers $0\\text{ mV}$ en plusieurs heures ; l'injection d'ATP restaure le PR.\nExpliquer précisément le site d'action moléculaire de chaque substance et ce que chaque expérience prouve.",
+        "corrige_etapes": [
+          "1. La TTX bloque spécifiquement les canaux $Na^+$ voltage-dépendants : elle prouve que la phase de dépolarisation du PA est due à l'entrée de $Na^+$ par ces canaux (et que le PR n'en dépend pas).",
+          "2. Le TEA bloque spécifiquement les canaux $K^+$ voltage-dépendants : il prouve que la repolarisation rapide et l'hyperpolarisation sont dues à la sortie de $K^+$ par ces canaux.",
+          "3. Le DNP bloque la synthèse d'ATP par les mitochondries, ce qui paralyse la pompe $Na^+/K^+$ ATPase (confirmé par la restauration après injection d'ATP) : il prouve que le maintien à long terme du potentiel de repos nécessite un transport actif dépendant de l'ATP."
         ],
         "necessite_schema": false
       },
       {
-        "numero": 3,
+        "numero": 5,
         "type": "Sujet_Examen",
-        "titre": "Interprétation d'un enregistrement oscillographique diphasique",
-        "enonce": "Un sujet d'examen du Baccalauréat sénégalais présente un enregistrement oscillographique obtenu à l'aide de deux électrodes réceptrices externes $E_1$ et $E_2$ distantes de $2\\text{ cm}$. Le tracé montre une première déviation vers le bas à $t = 0,5\\text{ ms}$, puis une deuxième déviation vers le haut à $t = 1,5\\text{ ms}$. Déterminez la vitesse de l'influx nerveux et expliquez l'origine de ces deux déviations.",
+        "titre": "Type BAC S2 — Maîtrise des connaissances : origine ionique du PR et du PA",
+        "enonce": "Partie I — Maîtrise des connaissances (Type BAC S2, 6 points).\nLe message nerveux repose sur des modifications rapides et transitoires de l'état électrique de la membrane axonale.\nDans un exposé clair, structuré et illustré par le tracé annoté d'un potentiel d'action monophasique :\n1. Expliquer l'origine ionique et le maintien du potentiel de repos ($-70\\text{ mV}$).\n2. Décrire les phases du potentiel d'action monophasique en les reliant aux mouvements ioniques transmembranaires et au fonctionnement des canaux voltage-dépendants.",
         "corrige_etapes": [
-          "1. Calculer l'intervalle de temps entre l'excitation des deux électrodes : $\\Delta t = 1,5\\text{ ms} - 0,5\\text{ ms} = 1\\text{ ms}$.",
-          "2. Calculer la vitesse : $v = \\frac{d}{\\Delta t} = \\frac{2\\text{ cm}}{1\\text{ ms}} = \\frac{0,02\\text{ m}}{10^{-3}\\text{ s}} = 20\\text{ m/s}$.",
-          "3. Expliquer la première déviation : l'influx nerveux atteint l'électrode $E_1$, modifiant localement la polarité externe.",
-          "4. Expliquer la seconde déviation : l'influx atteint l'électrode $E_2$, créant une variation de potentiel inverse."
+          "Introduction : Définir le potentiel de repos (polarisation permanente de $-70\\text{ mV}$) et le potentiel d'action (inversion brève et propagée de polarité), et annoncer le plan.",
+          "I. Origine et maintien du potentiel de repos : (1) Asymétrie ionique ($K^+$ et $A^-$ concentrés à l'intérieur, $Na^+$ à l'extérieur). (2) Canaux de fuite passifs beaucoup plus perméables à $K^+$ qu'à $Na^+$ → sortie continue de $K^+$ générant la négativité interne ($-70\\text{ mV}$). (3) Pompe $Na^+/K^+$ ATPase expulsant activement $3\\,Na^+$ contre l'entrée de $2\\,K^+$ avec consommation d'ATP → maintien durable des gradients.",
+          "II. Phases et mécanismes ioniques du PA monophasique : Schéma annoté complet (artefact, latence, seuil $-55\\text{ mV}$, dépolarisation jusqu'à $+30\\text{ mV}$, repolarisation, hyperpolarisation à $-80\\text{ mV}$, retour à $-70\\text{ mV}$). Expliquer : (a) dépolarisation = ouverture brusque des CVD $Na^+$ → entrée massive passive de $Na^+$ ; (b) repolarisation = inactivation des CVD $Na^+$ + ouverture retardée des CVD $K^+$ → sortie massive passive de $K^+$ ; (c) hyperpolarisation = fermeture lente des CVD $K^+$ ; (d) retour à l'équilibre ionique par la pompe $Na^+/K^+$.",
+          "Conclusion : Les phénomènes électriques nerveux reposent sur une perméabilité membranaire sélective et dynamique aux ions $Na^+$ et $K^+$."
         ],
         "necessite_schema": true,
-        "description_schema": "Schéma du dispositif expérimental montrant un axone, un stimulateur, deux électrodes réceptrices externes E1 et E2 reliées à un oscilloscope, ainsi que le tracé diphasique correspondant."
+        "description_schema": "Oscillogramme d'un PA monophasique couplé à l'état des canaux Na+ et K+ voltage-dépendants."
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Type BAC S2 — Exploitation de documents : variation de [Na+] extracellulaire",
+        "enonce": "Partie II — Compétences méthodologiques (Type BAC S2).\nOn enregistre le potentiel d'action d'un axone géant de calmar placé dans trois solutions d'eau de mer de concentrations différentes en ions $Na^+$ :\n- Solution 1 ($100\\,\\%$ de $Na^+$ normal) : $PR = -70\\text{ mV}$, pic du PA $= +30\\text{ mV}$.\n- Solution 2 ($50\\,\\%$ de $Na^+$ normal) : $PR = -70\\text{ mV}$, pic du PA $= +10\\text{ mV}$.\n- Solution 3 ($0\\,\\%$ de $Na^+$ : remplacé par de la choline imperméante) : $PR = -70\\text{ mV}$, aucun PA enregistré malgré une forte stimulation.\n1. Analyser l'influence de la concentration extracellulaire en $Na^+$ sur le potentiel de repos, puis sur l'amplitude du potentiel d'action.\n2. Formuler une explication ionique rigoureuse pour ces deux résultats.\n3. Quel serait l'effet d'une diminution analogue de $[Na^+]_{\\text{ext}}$ sur la vitesse de conduction ? Justifier.",
+        "corrige_etapes": [
+          "1. Analyse : (a) Le potentiel de repos reste strictement inchangé à $-70\\text{ mV}$ quelle que soit la concentration externe de $Na^+$. (b) En revanche, lorsque $[Na^+]_{\\text{ext}}$ diminue de moitié, l'amplitude du PA chute de $100\\text{ mV}$ à $80\\text{ mV}$ (pic $+10\\text{ mV}$), et en absence totale de $Na^+$ externe, le PA disparaît complètement.",
+          "2. Explication : (a) Au repos, la membrane est très peu perméable aux $Na^+$ (le PR dépend surtout de la sortie de $K^+$), donc $[Na^+]_{\\text{ext}}$ influence très peu le PR. (b) Lors du PA, la dépolarisation est due à l'entrée massive de $Na^+$ selon son gradient de concentration : réduire $[Na^+]_{\\text{ext}}$ réduit la force motrice d'entrée des $Na^+$ (donc l'amplitude du pic), et supprimer les $Na^+$ externes rend toute dépolarisation impossible.",
+          "3. Une diminution de $[Na^+]_{\\text{ext}}$ réduit la pente et l'amplitude de dépolarisation, ce qui ralentit l'activation des zones voisines et diminue donc la vitesse de conduction."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [
       {
-        "question": "Quelle est la valeur moyenne du potentiel de repos d'un axone géant de calmar ?",
-        "options": [
+        "question": "Quel est le signe de la face interne de la membrane d'un axone au repos par rapport à sa face externe ?",
+        "choices": [
+          "Positif (+70 mV)",
+          "Négatif (-70 mV)",
+          "Nul (0 mV)",
+          "Alternativement positif et négatif"
+        ],
+        "answerIndex": 1,
+        "explanation": "Au repos, la membrane est polarisée avec l'intérieur négatif ($-70\\text{ mV}$) et l'extérieur positif."
+      },
+      {
+        "question": "Quel ion est environ 30 fois plus concentré à l'INTÉRIEUR de l'axone qu'à l'extérieur ?",
+        "choices": [
+          "Na+",
+          "K+",
+          "Ca2+",
+          "Cl-"
+        ],
+        "answerIndex": 1,
+        "explanation": "L'axoplasme est très riche en $K^+$ (~150 mmol/L) et pauvre en $Na^+$ (~15 mmol/L)."
+      },
+      {
+        "question": "Comment fonctionne la pompe Na+/K+ ATPase à chaque cycle ?",
+        "choices": [
+          "Elle fait entrer 3 Na+ et sortir 2 K+ sans ATP",
+          "Elle expulse 3 Na+ et fait entrer 2 K+ en consommant 1 ATP",
+          "Elle expulse 2 Na+ et fait entrer 3 K+ en consommant 1 ATP",
+          "Elle laisse diffuser librement tous les ions"
+        ],
+        "answerIndex": 1,
+        "explanation": "La pompe $Na^+/K^+$ assure un transport actif électrogène : 3 $Na^+$ expulsés contre 2 $K^+$ importés par molécule d'ATP."
+      },
+      {
+        "question": "Quel est le potentiel seuil approximatif à atteindre pour déclencher un potentiel d'action ?",
+        "choices": [
+          "-90 mV",
+          "-55 mV",
           "+30 mV",
-          "0 mV",
-          "-70 mV",
-          "-90 mV"
+          "+100 mV"
         ],
-        "correctIndex": 2,
-        "explanation": "Au repos, le potentiel transmembranaire est stable et négatif, évalué généralement à environ -70 mV."
+        "answerIndex": 1,
+        "explanation": "Autour de $-55\\text{ mV}$, les canaux $Na^+$ voltage-dépendants s'ouvrent massivement et déclenchent le PA."
       },
       {
-        "question": "Quel ion est principalement responsable de la phase de dépolarisation du potentiel d'action ?",
-        "options": [
-          "L'ion potassium (K+)",
-          "L'ion sodium (Na+)",
-          "L'ion calcium (Ca2+)",
-          "L'ion chlorure (Cl-)"
+        "question": "Quelle est l'amplitude totale habituelle d'un potentiel d'action (de -70 mV à +30 mV) ?",
+        "choices": [
+          "30 mV",
+          "70 mV",
+          "100 mV",
+          "140 mV"
         ],
-        "correctIndex": 1,
-        "explanation": "La dépolarisation est provoquée par une entrée massive d'ions sodium (Na+) à travers les canaux voltage-dépendants."
+        "answerIndex": 2,
+        "explanation": "Amplitude = $(+30) - (-70) = 100\\text{ mV}$."
       },
       {
-        "question": "Quel est le rôle de la pompe Na+/K+ ATPase ?",
-        "options": [
-          "Assurer la diffusion passive des ions",
-          "Transporter activement Na+ vers l'intérieur et K+ vers l'extérieur",
-          "Maintenir les gradients ioniques en transportant 3 Na+ vers l'extérieur et 2 K+ vers l'intérieur",
-          "Générer directement le potentiel d'action lors d'une stimulation"
+        "question": "À quel événement ionique correspond la phase de repolarisation (descente de +30 mV à -70 mV) ?",
+        "choices": [
+          "Entrée massive de Na+",
+          "Inactivation des canaux Na+ et sortie massive de K+ par les canaux K+ voltage-dépendants",
+          "Entrée massive d'anions protéiques",
+          "Arrêt de tous les canaux ioniques"
         ],
-        "correctIndex": 2,
-        "explanation": "La pompe Na+/K+ utilise l'ATP pour expulser 3 ions Na+ et faire entrer 2 ions K+, maintenant ainsi le potentiel de repos."
+        "answerIndex": 1,
+        "explanation": "Les canaux $Na^+$ s'inactivent et les canaux $K^+$ voltage-dépendants s'ouvrent, provoquant une sortie rapide de $K^+$."
       },
       {
-        "question": "Qu'appelle-t-on la loi du 'tout ou rien' relative à la fibre nerveuse ?",
-        "options": [
-          "Le neurone réagit toujours avec la même intensité quelle que soit la stimulation",
-          "La fibre ne répond que si l'intensité de la stimulation atteint ou dépasse un seuil critique, générant un PA d'amplitude constante",
-          "L'amplitude du potentiel d'action dépend proportionnellement de l'intensité du stimulus",
-          "Le neurone transmet soit tout le message soit s'arrête définitivement"
+        "question": "Pourquoi observe-t-on une brève hyperpolarisation (jusqu'à -80 mV) à la fin du potentiel d'action ?",
+        "choices": [
+          "Parce que les canaux Na+ restent ouverts trop longtemps",
+          "Parce que les canaux K+ voltage-dépendants se ferment lentement, laissant sortir un léger excès de K+",
+          "Parce que la pompe Na+/K+ s'arrête",
+          "Parce que l'électrode s'est déplacée"
         ],
-        "correctIndex": 1,
-        "explanation": "En dessous du seuil, il n'y a pas de réponse. Au-delà, la fibre répond toujours par un potentiel d'action d'amplitude maximale identique."
+        "answerIndex": 1,
+        "explanation": "La fermeture retardée des canaux $K^+$ voltage-dépendants entraîne une sortie prolongée de charges positives $K^+$."
       },
       {
-        "question": "Comment qualifie-t-on la conduction de l'influx nerveux le long d'une fibre myélinisée ?",
-        "options": [
-          "Continue",
-          "Saltatoire",
-          "Synaptique",
-          "Rétrograde"
+        "question": "Quel est l'effet de la tétrodotoxine (TTX) sur un axone stimulé ?",
+        "choices": [
+          "Elle double l'amplitude du PA",
+          "Elle bloque les canaux Na+ voltage-dépendants et supprime le PA",
+          "Elle bloque uniquement la pompe Na+/K+",
+          "Elle accélère la repolarisation"
         ],
-        "correctIndex": 1,
-        "explanation": "Dans les fibres myélinisées, la gaine de myélinisation isole l'axone sauf au niveau des nœuds de Ranvier, ce qui oblige l'influx à sauter d'un nœud à l'autre (conduction saltatoire)."
+        "answerIndex": 1,
+        "explanation": "La TTX est un inhibiteur spécifique des canaux $Na^+$ voltage-dépendants, empêchant toute dépolarisation."
+      },
+      {
+        "question": "Que signifie l'artefact de stimulation sur un oscillogramme ?",
+        "choices": [
+          "La mort de la fibre",
+          "L'instant précis t0 auquel la stimulation électrique a été portée",
+          "L'hyperpolarisation",
+          "La contraction du muscle"
+        ],
+        "answerIndex": 1,
+        "explanation": "L'artefact sert de repère chronologique exact du début de l'excitation (pour mesurer le temps de latence)."
+      },
+      {
+        "question": "Si l'on place les deux électrodes réceptrices R1 et R2 à la surface externe d'un nerf intact, on enregistre :",
+        "choices": [
+          "Un PA monophasique",
+          "Un PA diphasique",
+          "Un potentiel de repos de -70 mV",
+          "Un potentiel local"
+        ],
+        "answerIndex": 1,
+        "explanation": "Le passage de l'onde de négativité d'abord sous $R_1$ puis sous $R_2$ produit deux ondes de sens opposés (PA diphasique)."
+      },
+      {
+        "question": "Un PA parcourt 6 cm entre deux électrodes en 2 ms. Quelle est sa vitesse de conduction ?",
+        "choices": [
+          "3 m/s",
+          "12 m/s",
+          "30 m/s",
+          "120 m/s"
+        ],
+        "answerIndex": 2,
+        "explanation": "$v = 0{,}06\\text{ m} / (2 \\times 10^{-3}\\text{ s}) = 30\\text{ m/s}$."
+      },
+      {
+        "question": "Que se passe-t-il sur un enregistrement diphasique si l'on écrase le nerf entre R1 et R2 ?",
+        "choices": [
+          "Le tracé disparaît totalement",
+          "La seconde onde disparaît et le tracé devient monophasique",
+          "L'amplitude double",
+          "Les deux ondes s'inversent"
+        ],
+        "answerIndex": 1,
+        "explanation": "L'influx passe sous $R_1$ (1re onde) puis est bloqué par l'écrasement avant d'atteindre $R_2$."
       }
     ],
     "fiche_memo": [
-      "Le potentiel de repos (PR) est de l'ordre de -70 mV, l'intérieur de la cellule étant négatif par rapport à l'extérieur.",
-      "La membrane est polarisée au repos grâce aux canaux de fuite et à la pompe Na+/K+ ATPase.",
-      "Le potentiel d'action (PA) monophasique comprend trois phases : dépolarisation (entrée de Na+), repolarisation (sortie de K+) et hyperpolarisation.",
-      "L'amplitude d'un potentiel d'action est constante pour une fibre donnée (loi du tout ou rien).",
-      "Le PA diphasique est enregistré à l'aide de deux électrodes placées à la surface externe de la fibre nerveuse.",
-      "La vitesse de conduction de l'influx nerveux dépend du diamètre de l'axone et de la présence de myéline."
+      "Potentiel de repos (PR ≈ -70 mV) : membrane polarisée (intérieur -, extérieur +), dû à l'asymétrie ionique (K+ riche à l'intérieur, Na+ riche à l'extérieur) et aux canaux de fuite surtout perméables à K+.",
+      "Maintien du PR : pompe Na+/K+ ATPase (transport actif consommant de l'ATP : expulse 3 Na+ et fait entrer 2 K+). Bloquée par l'ouabaïne ou le cyanure (manque d'ATP).",
+      "PA monophasique (1 électrode interne) : artefact → latence → dépolarisation (-70 à +30 mV, amplitude ~100 mV) → repolarisation (+30 à -70 mV) → hyperpolarisation (-80 mV) → retour à -70 mV.",
+      "Mécanismes ioniques du PA : dépolarisation = ouverture des CVD Na+ (entrée passive de Na+, bloquée par la TTX) ; repolarisation = inactivation CVD Na+ + ouverture CVD K+ (sortie passive de K+, bloquée par le TEA) ; hyperpolarisation = fermeture lente des CVD K+.",
+      "PA diphasique (R1 et R2 externes) : ligne de base à 0 mV, deux ondes inversées ; devient monophasique si le nerf est écrasé entre R1 et R2.",
+      "Vitesse de conduction : v = d / Δt (ou v = (d2 - d1) / (t2 - t1) par la méthode des deux distances), avec d en m et t en s."
     ],
     "lexique": [
       {
-        "terme": "Potentiel de repos",
-        "definition": "Différence de potentiel électrique de part et d'autre de la membrane d'un neurone au repos, évaluée à environ -70 mV."
+        "terme": "Potentiel de repos (PR)",
+        "definition": "Différence de potentiel électrique permanente (~ -70 mV) existant de part et d'autre de la membrane d'une fibre nerveuse non excitée (face interne négative)."
       },
       {
-        "terme": "Potentiel d'action",
-        "definition": "Inversion brève et transitoire du potentiel de membrane suite à une stimulation efficace."
+        "terme": "Pompe Na+/K+ ATPase",
+        "definition": "Protéine membranaire assurant un transport actif contre les gradients (3 Na+ expulsés, 2 K+ importés par ATP hydrolysé) afin de maintenir le potentiel de repos."
       },
       {
-        "terme": "Dépolarisation",
-        "definition": "Phase initiale du potentiel d'action caractérisée par une entrée massive d'ions Na+ rendant l'intérieur positif."
+        "terme": "Potentiel d'action (PA)",
+        "definition": "Inversion brusque, brève (1–2 ms), d'amplitude constante (~100 mV) et propagée sans décrément du potentiel membranaire lors d'une excitation efficace."
       },
       {
-        "terme": "Repolarisation",
-        "definition": "Phase de retour du potentiel membranaire vers sa valeur de repos grâce à la sortie des ions K+."
+        "terme": "Canaux voltage-dépendants (CVD)",
+        "definition": "Protéines canaux ioniques (spécifiques à Na+ ou K+) dont l'ouverture et la fermeture sont commandées par les variations du potentiel transmembranaire."
       },
       {
-        "terme": "Pompe Na+/K+",
-        "definition": "Protéine membranaire assurant le transport actif d'ions Na+ vers l'extérieur et K+ vers l'intérieur contre leurs gradients."
+        "terme": "Artefact de stimulation",
+        "definition": "Bref signal électrique enregistré instantanément sur l'oscilloscope au moment précis où la stimulation est appliquée, servant de repère t0."
       },
       {
-        "terme": "Conduction saltatoire",
-        "definition": "Mode de propagation rapide de l'influx nerveux d'un nœud de Ranvier à un autre dans les fibres myélinisées."
+        "terme": "Potentiel d'action diphasique",
+        "definition": "Tracé à deux ondes de sens opposés obtenu lorsque les deux électrodes réceptrices R1 et R2 sont placées à la surface externe d'une fibre ou d'un nerf intact."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Repos",
+        "front": "Quelle est la valeur du potentiel de repos et quels sont les deux mécanismes qui le créent et le maintiennent ?",
+        "back": "PR ≈ -70 mV (intérieur négatif). 1. Sortie passive de K+ par les canaux de fuite (plus perméables à K+ qu'à Na+). 2. Pompe Na+/K+ ATPase (expulse 3 Na+, importe 2 K+ avec ATP) qui maintient les gradients."
+      },
+      {
+        "tag": "PA Ionique",
+        "front": "Quels mouvements ioniques expliquent la dépolarisation, la repolarisation et l'hyperpolarisation ?",
+        "back": "Dépolarisation : entrée passive massive de Na+ (CVD Na+ ouverts). Repolarisation : inactivation CVD Na+ + sortie passive de K+ (CVD K+ ouverts). Hyperpolarisation : fermeture lente des CVD K+."
+      },
+      {
+        "tag": "Pharmacologie",
+        "front": "Quels sont les effets respectifs de la TTX, du TEA et de l'ouabaïne ?",
+        "back": "TTX bloque CVD Na+ (plus de dépolarisation). TEA bloque CVD K+ (repolarisation très lente, pas d'hyperpolarisation). Ouabaïne bloque la pompe Na+/K+ (disparition progressive du PR)."
+      },
+      {
+        "tag": "Diphasique",
+        "front": "Comment obtient-on un PA diphasique et que devient-il si on écrase le nerf entre R1 et R2 ?",
+        "back": "Avec R1 et R2 toutes deux à la surface externe intacte (onde de négativité sous R1 puis sous R2). Si on écrase entre R1 et R2, la 2e onde disparaît : le tracé devient monophasique."
+      },
+      {
+        "tag": "Calcul",
+        "front": "Quelle est la formule la plus précise pour calculer la vitesse de conduction à partir de deux enregistrements ?",
+        "back": "v = (d2 - d1) / (t2 - t1) en m/s (avec d en mètres et t en secondes), ce qui élimine le délai de naissance du PA au point de stimulation."
+      },
+      {
+        "tag": "Potentiel local",
+        "front": "Quelle est la différence entre un potentiel local et un potentiel d'action ?",
+        "back": "Potentiel local : gradué en amplitude, sans seuil, amorti sur quelques mm. Potentiel d'action : tout ou rien (~100 mV), déclenché au seuil (-55 mV), propagé sans décrément."
       }
     ],
     "metadata_future": {
       "wolof_pret": false
-    },
-    "partie": "Programme officiel",
-    "resume_court": "Etude approfondie des phénomènes électriques de l'influx nerveux, incluant l'origine ionique du potentiel de repos, les phases du potentiel d'action monophasique et diphasique ainsi que la conduction nerveuse."
+    }
   },
   {
     "id": "tle-svt-06-conduction-influx",
     "niveau": "terminale",
     "serie": "S1, S2",
     "matiere": "svt",
+    "partie": "Partie 1 · Relations avec le milieu extérieur et Neurophysiologie",
     "numero_chapitre": 6,
     "titre_chapitre": "Conduction de l’influx nerveux",
+    "resume_court": "Mécanismes de propagation du potentiel d'action (courants locaux), comparaison entre conduction continue (fibres amyéliniques) et conduction saltatoire (fibres myélinisées à nœuds de Ranvier), facteurs influençant la vitesse de conduction (myéline, diamètre, température) et codage du message nerveux.",
     "duree_heures": 4.5,
     "objectifs_pedagogiques": [
-      "Comparer la conduction continue (fibre amyélinique) et la conduction saltatoire (fibre myélinisée)",
-      "Calculer la vitesse de propagation d'un influx nerveux v = \\frac{\\Delta d}{\\Delta t}",
-      "Expliquer les facteurs influençant la vitesse (diamètre, myéline, température)",
-      "Expliquer le codage du message nerveux en fréquence de potentiels d'action"
+      "Expliquer le mécanisme des courants locaux qui assure la propagation de proche en proche du potentiel d'action le long d'une fibre amyélinique (conduction continue).",
+      "Expliquer le mécanisme de la conduction saltatoire (d'un nœud de Ranvier au suivant) dans une fibre nerveuse myélinisée et ses avantages vitesse/énergie.",
+      "Calculer la vitesse de propagation de l'influx nerveux à partir d'enregistrements oscilloscopiques ($v = \\Delta d / \\Delta t$).",
+      "Analyser l'influence des trois grands facteurs biologiques sur la vitesse de conduction : présence de myéline, diamètre de la fibre et température.",
+      "Expliquer le codage du message nerveux en modulation de fréquence de potentiels d'action le long de la fibre nerveuse."
     ],
     "prerequis": [
-      "Potentiel de repos et potentiel d'action",
-      "Structure et ultrastructure du neurone",
-      "Canaux ioniques voltage-dépendants"
+      "Structure des fibres myélinisées (gaine de myéline, nœuds de Ranvier) et amyéliniques (Chapitre 3).",
+      "Période réfractaire absolue et conductibilité sans décrément (Chapitre 4).",
+      "Origine ionique du potentiel de repos et du potentiel d'action (Chapitre 5)."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Comment se propage un potentiel d'action le long d'une fibre nerveuse MYÉLINISÉE ?",
+        "choices": [
+          "De proche en proche sur chaque micromètre de membrane (conduction continue)",
+          "En sautant d'un nœud de Ranvier au suivant (conduction saltatoire)",
+          "Par transport sanguin dans les capillaires",
+          "Avec une perte progressive d'amplitude"
+        ],
+        "answerIndex": 1,
+        "explanation": "La gaine de myéline isolante empêche les flux ioniques dans les internœuds : les courants locaux sautent directement d'un nœud de Ranvier au suivant (conduction saltatoire)."
+      },
+      {
+        "question": "Parmi les facteurs suivants, lesquels AUGMENTENT la vitesse de conduction de l'influx nerveux ?",
+        "choices": [
+          "Un diamètre plus petit et l'absence de myéline",
+          "La présence de myéline, un grand diamètre axonal et une température physiologique plus élevée",
+          "Un refroidissement proche de 0 °C",
+          "L'ajout d'un anesthésique local"
+        ],
+        "answerIndex": 1,
+        "explanation": "La myélinisation (conduction saltatoire), l'augmentation du diamètre (moindre résistance interne) et l'élévation modérée de la température (homéothermes) accélèrent la conduction."
+      },
+      {
+        "question": "Pourquoi un potentiel d'action ne revient-il jamais en arrière lors de sa propagation naturelle ?",
+        "choices": [
+          "Parce que la zone située juste derrière lui est en période réfractaire absolue",
+          "Parce que l'axone se ferme derrière lui",
+          "Parce que les ions Na+ disparaissent définitivement",
+          "Parce que la gravité le pousse vers l'avant"
+        ],
+        "answerIndex": 0,
+        "explanation": "Les canaux $Na^+$ voltage-dépendants de la zone qui vient d'être excitée sont inactivés (période réfractaire absolue), empêchant toute réexcitation vers l'arrière."
+      }
     ],
     "sections": [
       {
-        "titre": "1. Propagation du potentiel d'action le long de la fibre nerveuse",
-        "explication_complete": [
-          "Le potentiel d'action (PA), une fois généré au niveau du cône axonique, ne reste pas localisé : il se propage le long de l'axone sous la forme d'un message nerveux. Cette propagation s'effectue sans décrément, c'est-à-dire sans diminution d'amplitude tout au long de la fibre.",
-          "La nature de cette propagation dépend essentiellement de la structure anatomique de l'axone, et plus particulièrement de la présence ou de l'absence d'une gaine de myéline. On distingue ainsi deux modes majeurs de conduction : la conduction continue et la conduction saltatoire."
-        ],
-        "encadres": [
+        "titre": "1. Mécanismes de propagation du potentiel d'action : courants locaux",
+        "sous_sections": [
           {
-            "type": "REGLE",
-            "titre": "Propagation locale",
-            "contenu": "La propagation du potentiel d'action repose sur des courants locaux de ions Na^+ et K^+ entre la zone dépolarisée (active) et les zones adjacentes encore au repos."
+            "numero": "1.1",
+            "titre": "Conduction continue dans une fibre amyélinique",
+            "explication_complete": [
+              "Dans une fibre nerveuse amyélinique (dépourvue de gaine de myéline), les canaux $Na^+$ et $K^+$ voltage-dépendants sont répartis uniformément sur toute la surface de la membrane axonale. Lorsqu'un potentiel d'action naît en un point $M$ de l'axone, la polarité de la membrane s'y inverse brutalement : la face interne devient positive ($+30\\text{ mV}$) et la face externe devient négative, alors que la zone immédiatement voisine $M'$ est encore au repos (face interne négative à $-70\\text{ mV}$, face externe positive).",
+              "Cette différence de potentiel entre la zone excitée $M$ et la zone voisine au repos $M'$ crée immédiatement des déplacements d'ions appelés courants locaux : à l'intérieur de l'axoplasme, les charges positives se dirigent de $M$ vers $M'$ ; à l'extérieur, elles se dirigent de $M'$ vers $M$. Ces courants locaux dépolarisent la membrane en $M'$ jusqu'au seuil critique ($-55\\text{ mV}$), ce qui ouvre les canaux $Na^+$ voltage-dépendants en $M'$ et y déclenche un NOUVEAU potentiel d'action identique au premier.",
+              "Le potentiel d'action se régénère ainsi de proche en proche sur chaque point adjacent de la membrane, sans aucune perte d'amplitude (conduction sans décrément) : c'est la conduction continue. Pendant ce temps, la zone $M$ située juste derrière entre en repolarisation et en période réfractaire absolue, ce qui empêche le potentiel d'action de rebrousser chemin. Toutefois, cette régénération point par point est relativement lente ($0{,}5$ à $2\\text{ m/s}$ chez les Mammifères, et jusqu'à $20\\text{ m/s}$ chez le calmar grâce à son axone géant de $500\\,\\mu\\text{m}$)."
+            ],
+            "formules": [
+              "\\text{Fibre amyélinique} \\Longrightarrow \\text{Courants locaux de proche en proche} \\Longrightarrow \\text{Conduction continue (lente : } 0{,}5\\text{ à } 2\\text{ m}\\cdot\\text{s}^{-1}\\text{)}"
+            ],
+            "tableau": {
+              "titre": "Étapes de la conduction continue par courants locaux",
+              "colonnes": [
+                "Étape",
+                "État du point M (excité)",
+                "État du point voisin M' (aval)",
+                "Phénomène électrique"
+              ],
+              "lignes": [
+                [
+                  "1. Naissance du PA en M",
+                  "Dépolarisé (+30 mV interne)",
+                  "Au repos (-70 mV interne)",
+                  "Inversion de polarité en M"
+                ],
+                [
+                  "2. Courants locaux",
+                  "Charges + internes diffusent vers M'",
+                  "Dépolarisation progressive vers -55 mV",
+                  "Boucle de courant entre M et M'"
+                ],
+                [
+                  "3. Régénération en M'",
+                  "Entre en repolarisation + PRA",
+                  "Seuil atteint → nouveau PA (+30 mV)",
+                  "Propagation sans décrément vers l'aval"
+                ]
+              ]
+            },
+            "methode": {
+              "titre": "Schématiser clairement la conduction continue au BAC",
+              "etapes": [
+                "Dessiner un cylindre représentant l'axone nu avec des signes $+$ à l'extérieur et $-$ à l'intérieur sur les zones au repos, et l'inverse ($-$ dehors, $+$ dedans) sur la zone excitée.",
+                "Tracer les flèches courbes des courants locaux allant des $+$ vers les $-$ (de la zone excitée vers la zone aval à l'intérieur, et inversement à l'extérieur).",
+                "Indiquer par une mention « Zone en période réfractaire absolue » l'arrière de la zone excitée pour justifier le sens unique de propagation."
+              ]
+            },
+            "exemple_resolu": {
+              "titre": "Pourquoi la conduction est-elle sans décrément ?",
+              "enonce": "Un fil électrique sous-marin perd une partie de son signal sur de longues distances à cause de la résistance électrique. Expliquer pourquoi un potentiel d'action qui parcourt $1\\text{ m}$ le long du nerf sciatique arrive au pied avec exactement la même amplitude ($100\\text{ mV}$) qu'au départ de la moelle épinière.",
+              "etapes": [
+                "L'influx nerveux ne se propage pas passivement comme un simple signal électrique dans un câble inerte.",
+                "À chaque point de l'axone (ou à chaque nœud de Ranvier), les courants locaux déclenchent l'ouverture de nouveaux canaux $Na^+$ voltage-dépendants qui régénèrent intégralement un PA neuf de $100\\text{ mV}$ grâce à l'énergie stockée dans les gradients ioniques."
+              ],
+              "conclusion": "C'est cette régénération active permanente qui garantit une conduction rigoureusement sans décrément."
+            },
+            "attention": {
+              "titre": "Ne pas confondre sens des courants locaux et sens de l'influx",
+              "contenu": "Dans la zone excitée, les courants locaux partent dans les deux sens, mais seule la zone AVAL est excitable (la zone AMONT est en période réfractaire absolue) : l'influx ne progresse donc que vers l'aval."
+            }
           },
           {
-            "type": "METHODE",
-            "titre": "Calcul de la vitesse de conduction",
-            "contenu": "La vitesse de conduction $v$ se calcule en mesurant la distance $\\Delta d$ entre deux électrodes stimulatrices ou enregistreuses et le temps de latence $\\Delta t$ séparant l'apparition des potentiels d'action : $$v = \\frac{\\Delta d}{\\Delta t}$$ Les unités légales sont le mètre par seconde ($m \\cdot s^{-1}$).",
-            "conclusion": "Veiller à convertir systématiquement les millimètres en mètres et les millisecondes en secondes."
+            "numero": "1.2",
+            "titre": "Conduction saltatoire dans une fibre myélinisée",
+            "explication_complete": [
+              "Dans une fibre nerveuse myélinisée, l'axone est enveloppé par une épaisse gaine de myéline lipidique isolante, interrompue régulièrement tous les $0{,}5$ à $2\\text{ mm}$ par les nœuds de Ranvier. Sous la myéline (dans les segments internodaux), aucun échange ionique transmembranaire ne peut avoir lieu ; en revanche, la membrane axonale au niveau des nœuds de Ranvier est extrêmement riche en canaux $Na^+$ voltage-dépendants (plus de $10\\,000\\text{ canaux/}\\mu\\text{m}^2$).",
+              "Lorsqu'un potentiel d'action naît au nœud de Ranvier $N_1$, les courants locaux ne peuvent pas traverser la gaine isolante : ils se propagent instantanément dans l'axoplasme et dans le liquide extracellulaire jusqu'au nœud de Ranvier suivant $N_2$, qu'ils dépolarisent immédiatement jusqu'au seuil ($-55\\text{ mV}$). Un nouveau potentiel d'action naît alors en $N_2$, puis saute à $N_3$, et ainsi de suite.",
+              "Le potentiel d'action semble ainsi « sauter » d'un nœud de Ranvier au suivant : c'est la conduction saltatoire. Ce mécanisme procure deux avantages biologiques décisifs aux Vertébrés :",
+              "1. Un gain de vitesse considérable : la conduction atteint $10$ à $120\\text{ m/s}$ (jusqu'à 50 à 100 fois plus rapide qu'une fibre amyélinique de même calibre), ce qui permet des réflexes ultra-rapides sans avoir besoin d'axones géants encombrants.",
+              "2. Une économie d'énergie (ATP) massive : les échanges d'ions $Na^+$ et $K^+$ n'ayant lieu qu'au niveau des minuscules nœuds de Ranvier (moins de $1\\,\\%$ de la surface totale de l'axone), la pompe $Na^+/K^+$ ATPase consomme beaucoup moins d'ATP pour restaurer les gradients ioniques."
+            ],
+            "formules": [
+              "\\text{Fibre myélinisée} \\Longrightarrow \\text{Conduction saltatoire (de nœud en nœud)} \\Longrightarrow v \\text{ élevée (10–120 m/s) + économie d'ATP}"
+            ],
+            "tableau": {
+              "titre": "Comparaison entre conduction continue et conduction saltatoire",
+              "colonnes": [
+                "Critère",
+                "Conduction continue",
+                "Conduction saltatoire"
+              ],
+              "lignes": [
+                [
+                  "Type de fibre",
+                  "Fibre amyélinique",
+                  "Fibre myélinisée (à nœuds de Ranvier)"
+                ],
+                [
+                  "Zone de naissance des PA",
+                  "Toute la surface membranaire, de proche en proche",
+                  "Uniquement au niveau des nœuds de Ranvier"
+                ],
+                [
+                  "Vitesse chez l'Homme",
+                  "Lente (0,5 à 2 m/s)",
+                  "Rapide (10 à 120 m/s)"
+                ],
+                [
+                  "Consommation d'ATP (pompe Na+/K+)",
+                  "Élevée (échanges sur toute la longueur)",
+                  "Faible (échanges limités aux nœuds)"
+                ]
+              ]
+            },
+            "demonstration": {
+              "titre": "Preuve expérimentale de la conduction saltatoire (expérience de Tasaki)",
+              "etapes": [
+                "On applique un anesthésique local (novocaïne) ou de la TTX sur un segment internodal (recouvert de myéline) d'une fibre myélinisée isolée : la conduction du PA continue normalement sans perturbation.",
+                "On applique le même anesthésique sur un seul nœud de Ranvier $N_2$ : les courants locaux arrivent parfois à sauter par-dessus un nœud inactivé jusqu'à $N_3$ (facteur de sécurité), mais si l'on anesthésie deux nœuds consécutifs ($N_2$ et $N_3$), la conduction est totalement bloquée."
+              ],
+              "conclusion": "La régénération du potentiel d'action a exclusivement lieu au niveau des nœuds de Ranvier."
+            },
+            "exemple_resolu": {
+              "titre": "Temps de trajet d'un influx entre la moelle et le pied",
+              "enonce": "Un motoneurone myélinisé de $1{,}2\\text{ m}$ relie la moelle lombaire aux muscles du pied avec une vitesse $v = 80\\text{ m/s}$. Calculer la durée du trajet, puis la durée qu'aurait mise cet influx si la fibre avait été amyélinique ($v' = 1{,}0\\text{ m/s}$).",
+              "etapes": [
+                "Fibre myélinisée : $t = \\frac{d}{v} = \\frac{1{,}2}{80} = 0{,}015\\text{ s} = 15\\text{ ms}$.",
+                "Fibre amyélinique : $t' = \\frac{d}{v'} = \\frac{1{,}2}{1{,}0} = 1{,}2\\text{ s} = 1200\\text{ ms}$."
+              ],
+              "conclusion": "La conduction saltatoire divise le temps de réaction par $80$ ($15\\text{ ms}$ au lieu de $1{,}2\\text{ s}$), rendant possibles la course, l'équilibre et les réflexes protecteurs."
+            },
+            "attention": {
+              "titre": "Le PA ne « vole » pas dans l'air au-dessus de la myéline",
+              "contenu": "Dire que le PA « saute » d'un nœud à l'autre est une image : physiquement, ce sont les courants locaux électriques qui circulent très vite dans l'axoplasme (intérieur) et le liquide extracellulaire entre deux nœuds de Ranvier successifs."
+            }
           }
-        ],
-        "formules": [
-          "v = \\frac{\\Delta d}{\\Delta t}"
         ]
       },
       {
-        "titre": "2. Conduction continue versus conduction saltatoire",
-        "explication_complete": [
-          "Dans les fibres amyéliniques (dépourvues de myéline), le potentiel d'action progresse de proche en proche. Chaque point de la membrane axolemmique doit successivement déclencher un potentiel d'action. Ce mécanisme est relativement lent car l'ouverture séquentielle de tous les canaux ioniques voltage-dépendants le long de l'axone demande un temps cumulé non négligeable.",
-          "Dans les fibres myélinisées, la gaine de myéline formée par les cellules de Schwann (dans le système périphérique) ou les oligodendrocytes (dans le système central) joue un rôle d'isolant électrique parfait. La dépolarisation ne peut se faire qu'au niveau des étranglements de Ranvier, seuls endroits où la membrane est nue et riche en canaux ioniques. L'influx nerveux saute ainsi d'un nœud de Ranvier à l'autre : c'est la conduction saltatoire. Ce mode est beaucoup plus rapide et économe en énergie pour le neurone."
-        ],
-        "encadres": [
+        "titre": "2. Facteurs influençant la vitesse de conduction de l'influx nerveux",
+        "sous_sections": [
           {
-            "type": "ATTENTION",
-            "titre": "La myéline n'est pas absolue",
-            "contenu": "L'isolation par la myéline n'empêche pas les échanges ioniques, elle les restreint strictement aux nœuds de Ranvier espacés de 1 à 2 millimètres."
+            "numero": "2.1",
+            "titre": "Influence de la myélinisation et du diamètre de la fibre",
+            "explication_complete": [
+              "La vitesse de propagation d'un potentiel d'action varie énormément d'une fibre nerveuse à une autre (de $0{,}5\\text{ m/s}$ à $120\\text{ m/s}$ chez l'Homme). Deux facteurs structuraux majeurs expliquent ces écarts :",
+              "1. La présence de la gaine de myéline : à diamètre égal, une fibre myélinisée conduit 10 à 50 fois plus vite qu'une fibre amyélinique grâce à la conduction saltatoire. De plus, chez une fibre myélinisée, plus les internœuds sont longs, moins il y a de nœuds à franchir par mètre, donc plus la vitesse augmente.",
+              "2. Le diamètre de la fibre nerveuse : plus le diamètre interne d'un axone est grand, plus sa résistance électrique longitudinale (résistance de l'axoplasme au passage des courants locaux) est FAIBLE. Les courants locaux portent donc plus loin et dépolarisent plus rapidement les zones aval. Chez les fibres myélinisées des Mammifères, la vitesse de conduction est approximativement proportionnelle au diamètre externe $D$ : $v\\,(\\text{m/s}) \\approx 6 \\times D\\,(\\mu\\text{m})$. Chez les Invertébrés dépourvus de myéline (comme le calmar), l'évolution a compensé l'absence de myéline en développant des axones géants de $500$ à $1000\\,\\mu\\text{m}$ de diamètre pour assurer un réflexe de fuite rapide ($20$ à $25\\text{ m/s}$)."
+            ],
+            "formules": [
+              "\\text{Fibre myélinisée (Mammifère)} : v\\,(\\text{m}\\cdot\\text{s}^{-1}) \\approx 6 \\times D\\,(\\mu\\text{m})",
+              "D \\uparrow \\implies R_{\\text{axoplasme}} \\downarrow \\implies v \\uparrow"
+            ],
+            "tableau": {
+              "titre": "Comparaison des vitesses selon l'espèce, la myéline et le diamètre",
+              "colonnes": [
+                "Fibre étudiée",
+                "Myéline",
+                "Diamètre",
+                "Température",
+                "Vitesse mesurée"
+              ],
+              "lignes": [
+                [
+                  "Fibre C humaine (douleur lente)",
+                  "Non",
+                  "1 µm",
+                  "37 °C",
+                  "1 m/s"
+                ],
+                [
+                  "Axone géant de calmar",
+                  "Non",
+                  "500 µm",
+                  "20 °C",
+                  "20–25 m/s"
+                ],
+                [
+                  "Nerf sciatique de grenouille",
+                  "Oui",
+                  "12 µm",
+                  "20 °C",
+                  "25–35 m/s"
+                ],
+                [
+                  "Fibre motrice Aα humaine",
+                  "Oui",
+                  "20 µm",
+                  "37 °C",
+                  "100–120 m/s"
+                ]
+              ]
+            },
+            "methode": {
+              "titre": "Expliquer un potentiel global composé à plusieurs pics sur un nerf entier",
+              "etapes": [
+                "Rappeler qu'un nerf entier contient plusieurs catégories de fibres de diamètres différents (fibres Aα grosses et rapides, Aβ moyennes, Aδ fines, C amyéliniques très lentes).",
+                "Montrer que près du point de stimulation, tous les PA arrivent presque ensemble (un seul pic), mais qu'à grande distance, les fibres rapides prennent de l'avance sur les fibres lentes → séparation en plusieurs sommets distincts."
+              ]
+            },
+            "exemple_resolu": {
+              "titre": "Exploitation d'un potentiel global à deux pics sur un nerf sciatique",
+              "enonce": "À $d = 6{,}0\\text{ cm}$ du point de stimulation d'un nerf mixte, on enregistre un potentiel global présentant deux pics distincts : le pic 1 débute à $t_1 = 1{,}0\\text{ ms}$ et le pic 2 débute à $t_2 = 3{,}0\\text{ ms}$. Calculer la vitesse de chaque population de fibres et expliquer l'existence de ces deux pics.",
+              "etapes": [
+                "Population 1 : $v_1 = \\frac{0{,}060}{1{,}0 \\times 10^{-3}} = 60\\text{ m/s}$ (fibres myélinisées de gros diamètre).",
+                "Population 2 : $v_2 = \\frac{0{,}060}{3{,}0 \\times 10^{-3}} = 20\\text{ m/s}$ (fibres myélinisées de diamètre plus faible).",
+                "Le nerf contient deux populations majoritaires de fibres conduisant à des vitesses différentes : elles partent ensemble au point de stimulation mais se séparent en cours de route."
+              ],
+              "conclusion": "L'apparition de plusieurs pics sur un nerf entier reflète l'hétérogénéité de diamètre (et de myélinisation) de ses fibres."
+            },
+            "attention": {
+              "titre": "Comparer toujours à température comparable !",
+              "contenu": "Si l'on compare une fibre de grenouille ($20\\,^\\circ\\text{C}$) et une fibre de chat ($37\\,^\\circ\\text{C}$) de même diamètre ($12\\,\\mu\\text{m}$), la fibre du chat conduit plus vite principalement grâce à la température interne plus élevée."
+            }
           },
           {
-            "type": "EXEMPLE_RESOLU",
-            "titre": "Comparaison des vitesses",
-            "contenu": "Une fibre géante de calmar (amyélinique, diamètre 500 $\\mu m$) conduit l'influx à environ 25 $m \\cdot s^{-1}$, tandis qu'une fibre myélinisée humaine de seulement 10 $\\mu m$ de diamètre atteint 100 $m \\cdot s^{-1}$.",
-            "enonce": "Pourquoi la myéline compense-t-elle la faiblesse du diamètre ?"
+            "numero": "2.2",
+            "titre": "Influence de la température et comparaison homéothermes / poïkilothermes",
+            "explication_complete": [
+              "La propagation du potentiel d'action dépend de la vitesse d'ouverture et de fermeture des protéines canaux ($Na^+$ et $K^+$ voltage-dépendants) ainsi que de l'activité enzymatique de la pompe $Na^+/K^+$. Comme tous les processus biochimiques, la vitesse de conduction est fortement sensible à la température.",
+              "Dans la gamme physiologique ($10\\,^\\circ\\text{C}$ à $40\\,^\\circ\\text{C}$), la vitesse de conduction augmente nettement avec la température (elle double environ pour chaque hausse de $10\\,^\\circ\\text{C}$, coefficient thermique $Q_{10} \\approx 1{,}5$ à $2$).",
+              "Conséquence écologique majeure : les Mammifères et Oiseaux (animaux homéothermes à température interne constante autour de $37\\,^\\circ\\text{C}$ à $40\\,^\\circ\\text{C}$) bénéficient en permanence d'une conduction nerveuse très rapide, même par temps frais ; à l'inverse, les Amphibiens et Reptiles (poïkilothermes ou ectothermes comme la grenouille ou le margouillat) voient leur conduction nerveuse ralentir fortement lorsque la température ambiante baisse, d'où leur engourdissement matinal.",
+              "En revanche, au-delà de $45$–$50\\,^\\circ\\text{C}$, la dénaturation thermique des canaux protéiques entraîne une chute brutale puis l'arrêt irréversible de la conduction."
+            ],
+            "formules": [
+              "T \\in [10\\,^\\circ\\text{C} ; 40\\,^\\circ\\text{C}] : T \\uparrow \\implies v_{\\text{conduction}} \\uparrow \\quad | \\quad T > 50\\,^\\circ\\text{C} : \\text{dénaturation (blocage irréversible)}"
+            ],
+            "tableau": {
+              "titre": "Effet de la température sur une fibre myélinisée de 12 µm",
+              "colonnes": [
+                "Température",
+                "Vitesse approximative",
+                "État des canaux ioniques"
+              ],
+              "lignes": [
+                [
+                  "0 °C",
+                  "0 m/s (blocage réversible)",
+                  "Cinétique d'ouverture trop lente / bloquée"
+                ],
+                [
+                  "18–20 °C (grenouille)",
+                  "25 à 30 m/s",
+                  "Fonctionnement modéré"
+                ],
+                [
+                  "37 °C (Homme / Mammifères)",
+                  "70 à 80 m/s",
+                  "Fonctionnement optimal rapide"
+                ],
+                [
+                  "55 °C",
+                  "0 m/s (blocage irréversible)",
+                  "Dénaturation définitive des protéines membranaires"
+                ]
+              ]
+            },
+            "methode": {
+              "titre": "Isoler l'effet d'un seul facteur dans un tableau comparatif au BAC",
+              "etapes": [
+                "Pour prouver l'effet du diamètre, choisir deux fibres ayant la MÊME myélinisation et la MÊME température, mais des diamètres différents.",
+                "Pour prouver l'effet de la myéline, choisir deux fibres de même température (et diamètre proche si possible) dont l'une est myélinisée et l'autre amyélinique.",
+                "Pour prouver l'effet de la température, comparer deux fibres myélinisées de même diamètre à deux températures différentes (ex. grenouille à $20\\,^\\circ\\text{C}$ vs chat à $37\\,^\\circ\\text{C}$)."
+              ]
+            },
+            "exemple_resolu": {
+              "titre": "Analyse d'un tableau multi-espèces (type BAC S2)",
+              "enonce": "On donne : Fibre 1 (calmar, amyélinique, $500\\,\\mu\\text{m}$, $20\\,^\\circ\\text{C}$, $v = 25\\text{ m/s}$) ; Fibre 2 (grenouille, myélinisée, $10\\,\\mu\\text{m}$, $20\\,^\\circ\\text{C}$, $v = 25\\text{ m/s}$) ; Fibre 3 (chat, myélinisée, $10\\,\\mu\\text{m}$, $37\\,^\\circ\\text{C}$, $v = 60\\text{ m/s}$).\n1. Que montre la comparaison 1 vs 2 ?\n2. Que montre la comparaison 2 vs 3 ?",
+              "etapes": [
+                "1. Comparaison 1 vs 2 (même température $20\\,^\\circ\\text{C}$, même vitesse $25\\text{ m/s}$) : la fibre de grenouille atteint la même vitesse avec un diamètre $50$ fois plus petit ($10\\,\\mu\\text{m}$ vs $500\\,\\mu\\text{m}$) uniquement grâce à la présence de la gaine de myéline (conduction saltatoire).",
+                "2. Comparaison 2 vs 3 (toutes deux myélinisées et de même diamètre $10\\,\\mu\\text{m}$) : la vitesse passe de $25\\text{ m/s}$ à $60\\text{ m/s}$ lorsque la température passe de $20\\,^\\circ\\text{C}$ à $37\\,^\\circ\\text{C}$, démontrant l'effet accélérateur de la température."
+              ],
+              "conclusion": "La myélinisation permet un énorme gain de place (compacité du système nerveux des Vertébrés), et l'homéothermie à $37\\,^\\circ\\text{C}$ amplifie encore la vitesse de conduction."
+            },
+            "attention": {
+              "titre": "Ne jamais comparer deux fibres qui diffèrent par 2 facteurs à la fois",
+              "contenu": "En méthodologie SVT, pour conclure rigoureusement sur l'effet d'un facteur, il faut toujours comparer deux lignes qui ne diffèrent que par UN SEUL paramètre."
+            }
           }
-        ],
-        "formules": []
+        ]
       },
       {
-        "titre": "3. Facteurs influençant la vitesse de conduction et codage du message",
-        "explication_complete": [
-          "Plusieurs facteurs physiologiques et physiques modulent la vitesse de propagation de l'influx nerveux. Le premier est le diamètre de l'axone : plus le diamètre est grand, plus la résistance interne axoplasmique est faible, ce qui facilite la diffusion des courants locaux. Le second facteur est la myélinisation qui accélère drastiquement la vitesse. Enfin, la température joue un rôle cinétique : une élévation modérée de la température augmente l'agitation thermique et la vitesse des réactions enzymatiques et des ouvertures de canaux, jusqu'à un seuil de dénaturation protéique.",
-          "Concernant le codage de l'information, le potentiel d'action répond à la loi du tout ou rien : son amplitude est constante pour une fibre donnée, quelle que soit l'intensité de la stimulation au-delà du seuil. Par conséquent, l'intensité d'une stimulation n'est pas codée par l'amplitude du PA, mais par sa fréquence (le nombre de potentiels d'action par unité de temps). Plus la stimulation est intense, plus la fréquence des potentiels d'action est élevée."
-        ],
-        "encadres": [
+        "titre": "3. Codage du message nerveux le long de la fibre nerveuse",
+        "sous_sections": [
           {
-            "type": "REGLE",
-            "titre": "Loi du tout ou rien",
-            "contenu": "Un stimulus inférieur au seuil ne déclenche aucun PA. Un stimulus égal ou supérieur au seuil déclenche un PA d'amplitude maximale et constante."
+            "numero": "3.1",
+            "titre": "Naissance du message au récepteur : potentiel de récepteur et codage en fréquence",
+            "explication_complete": [
+              "Dans l'organisme, les messages nerveux sensitifs prennent naissance au niveau de récepteurs sensoriels spécialisés (corpuscules de Pacini dans la peau pour la pression, fuseaux neuromusculaires pour l'étirement, photorécepteurs de la rétine, cellules ciliées de l'oreille interne). Chaque récepteur est un transducteur biologique qui convertit un stimulus physique ou chimique en un signal électrique.",
+              "Le codage s'effectue en deux étapes successives :",
+              "1. Au niveau du site transducteur (terminaison sensorielle) : le stimulus provoque l'ouverture de canaux ioniques spécifiques (ex. canaux mécanosensibles), créant un potentiel de récepteur dont l'AMPLITUDE est proportionnelle à l'intensité du stimulus (codage en amplitude, signal local gradué).",
+              "2. Au niveau du site générateur (premier nœud de Ranvier de la fibre sensitive) : dès que le potentiel de récepteur dépasse le seuil ($-55\\text{ mV}$), il déclenche un train de potentiels d'action tous identiques ($100\\text{ mV}$, loi du tout ou rien), dont la FRÉQUENCE (nombre de PA par seconde) augmente avec l'amplitude du potentiel de récepteur — donc avec l'intensité du stimulus. Le long de l'axone, le message nerveux est donc codé en MODULATION DE FRÉQUENCE de potentiels d'action."
+            ],
+            "formules": [
+              "\\text{Stimulus (intensité } I\\text{)} \\xrightarrow{\\text{Récepteur}} \\text{Potentiel de récepteur (codage en amplitude)} \\xrightarrow{\\text{1er nœud}} \\text{Train de PA (codage en fréquence)}"
+            ],
+            "tableau": {
+              "titre": "Double codage de l'information dans une voie sensitive",
+              "colonnes": [
+                "Niveau anatomique",
+                "Type de signal électrique",
+                "Mode de codage de l'intensité"
+              ],
+              "lignes": [
+                [
+                  "Site transducteur (récepteur)",
+                  "Potentiel de récepteur (local, gradué)",
+                  "Codage en AMPLITUDE (plus le stimulus est fort, plus la dépolarisation est grande)"
+                ],
+                [
+                  "Fibre nerveuse sensitive (axone)",
+                  "Train de potentiels d'action (tout ou rien)",
+                  "Codage en FRÉQUENCE (nombre de PA par seconde)"
+                ],
+                [
+                  "Synapse chimique (aval)",
+                  "Libération de neurotransmetteurs",
+                  "Codage en CONCENTRATION de neurotransmetteurs libérés"
+                ]
+              ]
+            },
+            "methode": {
+              "titre": "Calculer la fréquence d'un train de PA sur un enregistrement au BAC",
+              "etapes": [
+                "Compter le nombre $N$ de potentiels d'action complets pendant la durée $\\Delta t$ de la stimulation (en secondes).",
+                "Calculer la fréquence moyenne $f = \\frac{N}{\\Delta t}$ (en PA/s ou Hz), ou bien mesurer la période $T$ entre deux pics successifs et calculer $f = \\frac{1}{T}$."
+              ]
+            },
+            "exemple_resolu": {
+              "titre": "Mesure de fréquence sur un corpuscule de Pacini",
+              "enonce": "On exerce une pression constante pendant $0{,}2\\text{ s}$ sur un corpuscule de Pacini. Pour une pression de $5\\text{ g}$, on compte $4\\text{ PA}$ durant $0{,}2\\text{ s}$ ; pour $20\\text{ g}$, on compte $16\\text{ PA}$ durant $0{,}2\\text{ s}$. Calculer les deux fréquences et conclure.",
+              "etapes": [
+                "Pour $5\\text{ g}$ : $f_1 = \\frac{4}{0{,}2} = 20\\text{ PA/s}$ ($20\\text{ Hz}$).",
+                "Pour $20\\text{ g}$ : $f_2 = \\frac{16}{0{,}2} = 80\\text{ PA/s}$ ($80\\text{ Hz}$)."
+              ],
+              "conclusion": "Lorsque la pression quadruple, la fréquence des potentiels d'action quadruple (de $20$ à $80\\text{ Hz}$) tandis que leur amplitude reste constante : c'est le codage en modulation de fréquence."
+            },
+            "attention": {
+              "titre": "Adaptation des récepteurs sensoriels",
+              "contenu": "Certains récepteurs (comme les corpuscules de Pacini) s'adaptent rapidement : si la pression reste constante, la fréquence des PA diminue vite puis s'arrête (c'est pourquoi on ne sent plus ses vêtements quelques secondes après s'être habillé)."
+            }
           },
           {
-            "type": "METHODE",
-            "titre": "Interprétation d'un enregistrement en fréquence",
-            "contenu": "Pour analyser le codage, on compte le nombre de pics de potentiel d'action sur une durée déterminée (par exemple 10 ms) et on établit la relation de proportionnalité entre l'intensité de la stimulation et le nombre de PA."
+            "numero": "3.2",
+            "titre": "Codage de la nature (qualité) du stimulus et spécificité des voies",
+            "explication_complete": [
+              "Un fait fondamental de neurophysiologie mérite d'être souligné : tous les potentiels d'action de l'organisme ont exactement la MÊME nature électrique (environ $100\\text{ mV}$, durée $1$–$2\\text{ ms}$), qu'ils proviennent de l'œil, de l'oreille, de la peau ou du nez !",
+              "Comment le cerveau sait-il alors qu'un train de PA à $50\\text{ Hz}$ correspond à une lumière rouge, à un son aigu ou à une brûlure au doigt ? La qualité (nature) de la sensation est codée par la SPÉCIFICITÉ DE LA VOIE NERVEUSE ET DE L'AIRE CORTICALE D'ARRIVÉE (loi des énergies spécifiques de Müller) :",
+              "- Tout train de PA arrivant à l'aire visuelle (lobe occipital) par le nerf optique est interprété comme une image lumineuse (même si l'œil a reçu un coup mécanique : on « voit trente-six chandelles » !).",
+              "- Tout train de PA arrivant à l'aire auditive (lobe temporal) est interprété comme un son.",
+              "- Tout train de PA arrivant à l'aire somesthésique (lobe pariétal) est interprété comme un contact, une température ou une douleur."
+            ],
+            "formules": [
+              "\\text{Intensité} \\longleftrightarrow \\text{Fréquence des PA} \\quad | \\quad \\text{Nature (qualité)} \\longleftrightarrow \\text{Voie nerveuse et aire corticale d'arrivée}"
+            ],
+            "tableau": {
+              "titre": "Synthèse des différents codes du message nerveux",
+              "colonnes": [
+                "Information codée",
+                "Support biologique du codage"
+              ],
+              "lignes": [
+                [
+                  "Intensité du stimulus (1 fibre)",
+                  "Fréquence des potentiels d'action (PA/s)"
+                ],
+                [
+                  "Intensité du stimulus (1 nerf)",
+                  "Nombre de fibres recrutées + fréquence"
+                ],
+                [
+                  "Durée du stimulus",
+                  "Durée du train de potentiels d'action"
+                ],
+                [
+                  "Nature et localisation du stimulus",
+                  "Origine anatomique de la fibre et aire corticale de projection"
+                ]
+              ]
+            },
+            "methode": {
+              "titre": "Rédiger une synthèse claire sur le codage nerveux au BAC",
+              "etapes": [
+                "Rappeler l'universalité du langage nerveux (tous les PA sont identiques).",
+                "Distinguer nettement : codage de l'intensité (fréquence sur une fibre + recrutement sur un nerf), codage de la durée (durée du train de PA), codage de la nature (spécificité de la voie et de l'aire corticale)."
+              ]
+            },
+            "exemple_resolu": {
+              "titre": "Pourquoi un choc sur l'œil fait-il voir des éclairs lumineux ?",
+              "enonce": "Dans l'obscurité totale, une pression mécanique brusque sur le globe oculaire provoque la perception d'éclairs lumineux (phosphènes). Expliquer ce phénomène.",
+              "etapes": [
+                "La déformation mécanique excite artificiellement les cellules de la rétine, qui émettent des potentiels d'action le long du nerf optique.",
+                "Ces potentiels d'action atteignent l'aire visuelle primaire du lobe occipital.",
+                "Comme la nature de la sensation dépend de l'aire corticale d'arrivée (et non de la nature du stimulus initial), le cortex occipital interprète ces PA comme de la lumière."
+              ],
+              "conclusion": "La qualité sensorielle est déterminée par le territoire cortical qui reçoit le message nerveux."
+            },
+            "attention": {
+              "titre": "Un PA visuel et un PA auditif sont physiquement identiques",
+              "contenu": "Ne jamais écrire qu'un PA visuel a une forme ou une amplitude différente d'un PA tactile : seule leur destination corticale change l'interprétation consciente."
+            }
           }
-        ],
-        "formules": [
-          "f = \\frac{N}{\\Delta t}"
+        ]
+      },
+      {
+        "titre": "4. Synthèse méthodologique et applications au BAC",
+        "sous_sections": [
+          {
+            "numero": "4.1",
+            "titre": "Exploiter des enregistrements simultanés à deux distances",
+            "explication_complete": [
+              "Dans les sujets du BAC S1/S2 au Sénégal, on présente très souvent deux oscillogrammes enregistrés simultanément par deux électrodes $R_1$ et $R_2$ situées respectivement à des distances $d_1$ et $d_2$ du point de stimulation $S$, parfois avec modification d'un paramètre (température, ajout d'un produit, comparaison de deux fibres).",
+              "Une lecture rigoureuse suit toujours la même logique : (1) repérer l'artefact de stimulation commun $t_0$ ; (2) relever les temps de latence $t_1$ et $t_2$ au début de la dépolarisation ; (3) calculer la vitesse exacte $v = \\frac{d_2 - d_1}{t_2 - t_1}$ ; (4) vérifier si l'amplitude reste constante entre $R_1$ et $R_2$ (preuve de la conduction sans décrément) ; (5) déduire de la valeur de $v$ s'il s'agit d'une fibre myélinisée ($v > 10\\text{ m/s}$) ou amyélinique ($v \\approx 1\\text{ m/s}$)."
+            ],
+            "formules": [
+              "v = \\frac{d_2 - d_1}{t_2 - t_1} \\quad | \\quad A(R_1) = A(R_2) \\implies \\text{Conduction sans décrément}"
+            ],
+            "tableau": {
+              "titre": "Grille de diagnostic rapide à partir de la vitesse calculée (Mammifère à 37 °C)",
+              "colonnes": [
+                "Vitesse calculée",
+                "Nature probable de la fibre",
+                "Mode de conduction"
+              ],
+              "lignes": [
+                [
+                  "0,5 à 2 m/s",
+                  "Fibre amyélinique fine (type C)",
+                  "Conduction continue"
+                ],
+                [
+                  "10 à 30 m/s",
+                  "Fibre myélinisée fine (type Aδ)",
+                  "Conduction saltatoire"
+                ],
+                [
+                  "30 à 120 m/s",
+                  "Fibre myélinisée moyenne à grosse (Aβ, Aα)",
+                  "Conduction saltatoire rapide"
+                ]
+              ]
+            },
+            "methode": {
+              "titre": "Éviter les 3 pièges classiques des calculs de vitesse au BAC",
+              "etapes": [
+                "Piège 1 : oublier de convertir cm en m ($1\\text{ cm} = 0{,}01\\text{ m}$) ou ms en s ($1\\text{ ms} = 0{,}001\\text{ s}$).",
+                "Piège 2 : mesurer la distance depuis $S$ au lieu de la distance entre $R_1$ et $R_2$ quand on utilise $\\Delta t = t_2 - t_1$.",
+                "Piège 3 : confondre un enregistrement sur un nerf entier (potentiel composé pouvant s'étaler avec la distance) et un enregistrement sur une fibre isolée (amplitude rigoureusement constante)."
+              ]
+            },
+            "exemple_resolu": {
+              "titre": "Vérification de la conduction sans décrément et calcul de vitesse",
+              "enonce": "Sur une fibre isolée de Mammifère à $37\\,^\\circ\\text{C}$, on enregistre un PA en $R_1$ ($d_1 = 1{,}5\\text{ cm}$) à $t_1 = 0{,}5\\text{ ms}$ (amplitude $100\\text{ mV}$) et en $R_2$ ($d_2 = 6{,}5\\text{ cm}$) à $t_2 = 1{,}5\\text{ ms}$ (amplitude $100\\text{ mV}$). Calculer $v$, déduire la nature de la fibre et nommer la propriété démontrée par l'amplitude.",
+              "etapes": [
+                "$\\Delta d = 6{,}5 - 1{,}5 = 5{,}0\\text{ cm} = 0{,}050\\text{ m}$ ; $\\Delta t = 1{,}5 - 0{,}5 = 1{,}0\\text{ ms} = 10^{-3}\\text{ s}$.",
+                "$v = \\frac{0{,}050}{10^{-3}} = 50\\text{ m/s}$. Une vitesse de $50\\text{ m/s}$ chez un Mammifère prouve qu'il s'agit d'une fibre myélinisée à conduction saltatoire.",
+                "L'amplitude reste strictement égale à $100\\text{ mV}$ en $R_1$ et $R_2$ : la conduction se fait sans décrément."
+              ],
+              "conclusion": "Fibre myélinisée ($v = 50\\text{ m/s}$), conduction saltatoire sans décrément."
+            },
+            "attention": {
+              "titre": "Contrôler toujours l'ordre de grandeur de sa réponse !",
+              "contenu": "Si ton calcul de vitesse d'un nerf donne $0{,}005\\text{ m/s}$ ou $50\\,000\\text{ m/s}$, c'est qu'il y a une erreur de conversion d'unités : la vitesse d'un nerf est toujours comprise entre $0{,}5$ et $120\\text{ m/s}$."
+            }
+          },
+          {
+            "numero": "4.2",
+            "titre": "Impact des neurotoxines et de la démyélinisation sur la propagation",
+            "explication_complete": [
+              "Toute altération de la gaine de myéline ou des canaux $Na^+$ des nœuds de Ranvier perturbe gravement la propagation du message nerveux. En cas de démyélinisation segmentaire (comme dans la sclérose en plaques ou le syndrome de Guillain-Barré), l'isolant lipidique disparaît sur un internœud : les courants locaux fuient alors à travers la membrane internodale (qui est pauvre en canaux $Na^+$), ce qui affaiblit le courant arrivant au nœud suivant.",
+              "Deux conséquences apparaissent : soit le temps nécessaire pour atteindre $-55\\text{ mV}$ au nœud suivant augmente fortement (ralentissement sévère de la vitesse de conduction), soit le courant est trop faible pour atteindre le seuil (bloc de conduction : l'influx s'arrête net, provoquant paralysie ou perte de sensibilité). Ce mécanisme illustre directement le rôle irremplaçable de la gaine de myéline dans la physiologie de la conduction."
+            ],
+            "formules": [
+              "\\text{Démyélinisation} \\implies \\text{Fuite des courants locaux} \\implies v \\downarrow\\downarrow \\text{ ou bloc de conduction}"
+            ],
+            "tableau": {
+              "titre": "Effets d'altérations ciblées sur la conduction de l'influx",
+              "colonnes": [
+                "Altération",
+                "Mécanisme biophysique",
+                "Conséquence sur la propagation"
+              ],
+              "lignes": [
+                [
+                  "Démyélinisation",
+                  "Fuite des courants locaux dans les internœuds",
+                  "Chute drastique de la vitesse ou bloc de conduction"
+                ],
+                [
+                  "Anesthésique local (lidocaïne)",
+                  "Blocage des canaux Na+ aux nœuds de Ranvier",
+                  "Arrêt réversible de la régénération du PA"
+                ],
+                [
+                  "Hypothermie locale",
+                  "Ralentissement cinétique des canaux Na+/K+",
+                  "Diminution réversible de la vitesse de conduction"
+                ]
+              ]
+            },
+            "methode": {
+              "titre": "Expliquer le lien entre démyélinisation et perte de vitesse",
+              "etapes": [
+                "Rappeler qu'une fibre myélinisée saine utilise la conduction saltatoire (courants locaux isolés sautant de nœud en nœud).",
+                "Expliquer que la perte de myéline provoque une fuite des courants locaux le long de l'internœud, ralentissant la dépolarisation du nœud suivant voire empêchant d'atteindre le seuil."
+              ]
+            },
+            "exemple_resolu": {
+              "titre": "Conséquence de la fièvre chez un patient atteint de sclérose en plaques",
+              "enonce": "Chez certains patients atteints de sclérose en plaques (fibres partiellement démyélinisées), une fièvre ou un bain très chaud aggrave temporairement les troubles visuels ou moteurs (phénomène d'Uhthoff). Sachant que la chaleur raccourcit la durée d'ouverture des canaux $Na^+$, proposer une explication.",
+              "etapes": [
+                "Dans une fibre partiellement démyélinisée, le courant local arrivant au nœud suivant est déjà affaibli (proche du seuil minimal).",
+                "Lorsque la température monte au-dessus de $38\\,^\\circ\\text{C}$, les canaux $Na^+$ s'inactivent plus vite : la durée du PA raccourcit, le courant disponible diminue encore et ne suffit plus à dépolariser le nœud suivant → bloc de conduction temporaire."
+              ],
+              "conclusion": "La fragilité des fibres démyélinisées montre l'importance du facteur de sécurité assuré normalement par la gaine de myéline."
+            },
+            "attention": {
+              "titre": "Ne pas confondre ralentissement et diminution d'amplitude d'un PA isolé",
+              "contenu": "Sur une fibre qui conduit encore, tant que le seuil est franchi au nœud suivant, l'amplitude du PA reste normale (tout ou rien) ; c'est la vitesse de propagation qui chute (ou alors le PA s'arrête complètement)."
+            }
+          }
         ]
       }
     ],
@@ -77625,223 +81017,867 @@ export const GENERATED_CHAPTERS_RAW = [
       {
         "numero": 1,
         "type": "Application",
-        "titre": "Calcul de la vitesse de propagation à Dakar",
-        "enonce": "Au laboratoire de physiologie animale de l'Université Cheikh Anta Diop de Dakar, on stimule un nerf sciatique de grenouille à l'aide de deux paires d'électrodes S1 et S2. La distance séparant S1 et S2 est $\\Delta d = 40\\text{ mm}$. Le temps de latence enregistré entre les deux réponses est de $\\Delta t = 2\\text{ ms}$. Calculez la vitesse de propagation de l'influx nerveux dans ce nerf.",
+        "titre": "Comparaison conduction continue vs conduction saltatoire",
+        "enonce": "On considère deux fibres nerveuses d'un Mammifère à $37\\,^\\circ\\text{C}$ : la fibre A est amyélinique ($D = 1\\,\\mu\\text{m}$, $v = 1\\text{ m/s}$) et la fibre B est myélinisée ($D = 15\\,\\mu\\text{m}$, $v = 90\\text{ m/s}$).\n1. Nommer le mode de conduction de chaque fibre et schématiser le mécanisme des courants locaux dans chaque cas.\n2. Calculer le temps mis par l'influx nerveux pour parcourir $90\\text{ cm}$ sur la fibre A puis sur la fibre B.\n3. Citer deux avantages biologiques de la myélinisation.",
         "corrige_etapes": [
-          "1. Rappeler la formule de la vitesse : $v = \\frac{\\Delta d}{\\Delta t}$.",
-          "2. Convertir les unités dans le système international : $\\Delta d = 40\\text{ mm} = 0{,}04\\text{ m}$ et $\\Delta t = 2\\text{ ms} = 2 \\cdot 10^{-3}\\text{ s}$.",
-          "3. Appliquer l'application numérique : $v = \\frac{0{,}04}{2 \\cdot 10^{-3}} = 20\\text{ m} \\cdot \\text{s}^{-1}$."
+          "1. Fibre A : conduction continue (de proche en proche par courants locaux sur toute la membrane). Fibre B : conduction saltatoire (les courants locaux sautent d'un nœud de Ranvier au suivant grâce à l'isolation lipidique de la myéline).",
+          "2. Distance $d = 90\\text{ cm} = 0{,}90\\text{ m}$. Fibre A : $t_A = \\frac{0{,}90}{1} = 0{,}90\\text{ s} = 900\\text{ ms}$. Fibre B : $t_B = \\frac{0{,}90}{90} = 0{,}010\\text{ s} = 10\\text{ ms}$.",
+          "3. Deux avantages : (a) vitesse de conduction très élevée avec un faible encombrement (petit diamètre) ; (b) forte économie d'ATP car les flux ioniques (et le travail de la pompe $Na^+/K^+$) sont limités aux nœuds de Ranvier."
         ],
-        "necessite_schema": false
+        "necessite_schema": true,
+        "description_schema": "Schémas comparatifs des courants locaux dans une fibre amyélinique et une fibre myélinisée."
       },
       {
         "numero": 2,
-        "type": "Approfondissement",
-        "titre": "Influence de la température à Saint-Louis",
-        "enonce": "À l'Institut de recherche de Saint-Louis, des chercheurs étudient l'effet de la température sur la vitesse de conduction d'une fibre myélinisée de mammifère. À 37 °C (température corporelle normale), la vitesse est de $110\\text{ m} \\cdot \\text{s}^{-1}$. Lorsque la température descend accidentellement à 27 °C, la vitesse chute à $65\\text{ m} \\cdot \\text{s}^{-1}$. Expliquez biochimiquement cette variation et calculez le pourcentage de baisse de la vitesse.",
+        "type": "Application",
+        "titre": "Calcul de vitesse par la méthode différentielle",
+        "enonce": "On stimule un nerf sciatique en $S$ et on enregistre le PA en $R_1$ ($d_1 = 2{,}5\\text{ cm}$, temps de latence $t_1 = 1{,}2\\text{ ms}$) puis en $R_2$ ($d_2 = 8{,}5\\text{ cm}$, temps de latence $t_2 = 2{,}7\\text{ ms}$).\n1. Calculer la vitesse de conduction $v$ par la méthode des deux distances.\n2. Quel est l'avantage de cette méthode par rapport au calcul direct $d_1 / t_1$ ?",
         "corrige_etapes": [
-          "1. Expliquer que la baisse de température diminue l'énergie cinétique et ralentit l'ouverture des canaux ioniques voltage-dépendants ainsi que les flux ioniques.",
-          "2. Calculer la variation absolue de vitesse : $\\Delta v = 110 - 65 = 45\\text{ m} \\cdot \\text{s}^{-1}$.",
-          "3. Calculer le pourcentage de baisse : $\\frac{45}{110} \\times 100 \\approx 40{,}9\\%.$"
+          "1. $\\Delta d = 8{,}5 - 2{,}5 = 6{,}0\\text{ cm} = 0{,}060\\text{ m}$ ; $\\Delta t = 2{,}7 - 1{,}2 = 1{,}5\\text{ ms} = 1{,}5 \\times 10^{-3}\\text{ s}$. Donc $v = \\frac{0{,}060}{1{,}5 \\times 10^{-3}} = 40\\text{ m/s}$.",
+          "2. La méthode différentielle élimine le temps de latence local (délai de naissance du PA au niveau des électrodes stimulatrices), qui fausserait le calcul direct $d_1 / t_1 = 20{,}8\\text{ m/s}$."
         ],
         "necessite_schema": false
       },
       {
         "numero": 3,
-        "type": "Sujet_Examen",
-        "titre": "Étude comparative de deux fibres et codage",
-        "enonce": "On étudie deux fibres nerveuses isolées d'un patient à Thiès : la fibre A (amyélinique, diamètre 2 $\\mu m$) et la fibre B (myélinisée, diamètre 10 $\\mu m$). 1. Attribuez à chaque fibre son mode de conduction probable. 2. Justifiez pourquoi la fibre B conduit l'influx plus rapidement que la fibre A. 3. Si l'on applique un choc électrique d'intensité croissante sur la fibre B, comment varie le message nerveux ?",
+        "type": "Approfondissement",
+        "titre": "Influence de la température, du diamètre et de la myéline",
+        "enonce": "Le tableau suivant donne les vitesses de conduction de quatre fibres nerveuses :\n- Fibre 1 (calmar) : amyélinique, $D = 500\\,\\mu\\text{m}$, $T = 20\\,^\\circ\\text{C}$, $v = 25\\text{ m/s}$.\n- Fibre 2 (calmar) : amyélinique, $D = 125\\,\\mu\\text{m}$, $T = 20\\,^\\circ\\text{C}$, $v = 12{,}5\\text{ m/s}$.\n- Fibre 3 (grenouille) : myélinisée, $D = 12\\,\\mu\\text{m}$, $T = 20\\,^\\circ\\text{C}$, $v = 30\\text{ m/s}$.\n- Fibre 4 (chat) : myélinisée, $D = 12\\,\\mu\\text{m}$, $T = 37\\,^\\circ\\text{C}$, $v = 72\\text{ m/s}$.\n1. Par des comparaisons deux à deux judicieusement choisies, mettre en évidence l'influence du diamètre, de la myéline et de la température sur la vitesse de conduction.\n2. Expliquer physiquement pourquoi un grand diamètre accélère la conduction.",
         "corrige_etapes": [
-          "1. Fibre A : conduction continue ; Fibre B : conduction saltatoire.",
-          "2. La fibre B bénéficie d'une isolation par la myéline obligeant l'influx à sauter de nœud en nœud de Ranvier, ce qui évite de dépolariser toute la longueur de la membrane.",
-          "3. L'amplitude des potentiels d'action reste constante (loi du tout ou rien), mais leur fréquence (le nombre de PA par seconde) augmente proportionnellement à l'intensité de la stimulation."
+          "1. Effet du diamètre : comparaison Fibre 1 vs Fibre 2 (toutes deux amyéliniques à $20\\,^\\circ\\text{C}$) → quand $D$ passe de $125$ à $500\\,\\mu\\text{m}$, $v$ double ($12{,}5 \\to 25\\text{ m/s}$). Effet de la myéline : comparaison Fibre 1 vs Fibre 3 (même température $20\\,^\\circ\\text{C}$) → la fibre myélinisée de $12\\,\\mu\\text{m}$ conduit plus vite ($30\\text{ m/s}$) que la fibre amyélinique 40 fois plus grosse ($25\\text{ m/s}$). Effet de la température : comparaison Fibre 3 vs Fibre 4 (toutes deux myélinisées de $12\\,\\mu\\text{m}$) → de $20\\,^\\circ\\text{C}$ à $37\\,^\\circ\\text{C}$, $v$ passe de $30$ à $72\\text{ m/s}$.",
+          "2. Un diamètre axonal plus grand diminue la résistance électrique interne de l'axoplasme, ce qui facilite la propagation à plus grande distance des courants locaux et accélère la dépolarisation des zones aval."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Codage du message nerveux dans un récepteur tactile",
+        "enonce": "On stimule un corpuscule de Pacini avec trois pressions croissantes ($P_1 < P_2 < P_3$) pendant $0{,}5\\text{ s}$ chacune et on enregistre simultanément : (a) le potentiel au niveau de la terminaison sensorielle (récepteur) ; (b) les potentiels sur la fibre nerveuse sensitive.\n- Pour $P_1$ : potentiel de récepteur de $+8\\text{ mV}$ (soit $-62\\text{ mV}$) ; $0\\text{ PA}$ sur la fibre.\n- Pour $P_2$ : potentiel de récepteur de $+20\\text{ mV}$ (soit $-50\\text{ mV}$) ; $15\\text{ PA}$ d'amplitude $100\\text{ mV}$ sur la fibre.\n- Pour $P_3$ : potentiel de récepteur de $+35\\text{ mV}$ (soit $-35\\text{ mV}$) ; $45\\text{ PA}$ d'amplitude $100\\text{ mV}$ sur la fibre.\n1. Expliquer l'absence de PA pour la pression $P_1$.\n2. Calculer la fréquence des PA sur la fibre pour $P_2$ et $P_3$.\n3. Comparer le mode de codage au niveau du récepteur et au niveau de la fibre nerveuse.",
+        "corrige_etapes": [
+          "1. Pour $P_1$, le potentiel de récepteur n'amène la membrane qu'à $-62\\text{ mV}$, ce qui reste inférieur au potentiel seuil ($-55\\text{ mV}$) : aucun PA ne peut naître au premier nœud de Ranvier.",
+          "2. Pour $P_2$ : $f_2 = \\frac{15}{0{,}5} = 30\\text{ PA/s}$. Pour $P_3$ : $f_3 = \\frac{45}{0{,}5} = 90\\text{ PA/s}$.",
+          "3. Au niveau du récepteur, l'intensité est codée en AMPLITUDE du potentiel de récepteur ($+8$, $+20$, $+35\\text{ mV}$). Au niveau de la fibre nerveuse, elle est codée en FRÉQUENCE de potentiels d'action d'amplitude constante ($30\\text{ Hz}$ puis $90\\text{ Hz}$, à $100\\text{ mV}$)."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 5,
+        "type": "Sujet_Examen",
+        "titre": "Type BAC S2 — Maîtrise des connaissances : propagation et codage de l'influx nerveux",
+        "enonce": "Partie I — Maîtrise des connaissances (Type BAC S2, 6 points).\nUne fois généré, le message nerveux doit être conduit rapidement et fidèlement jusqu'aux centres nerveux ou aux effecteurs.\nDans un exposé structuré illustré par deux schémas annotés :\n1. Comparer les mécanismes de propagation du potentiel d'action le long d'une fibre amyélinique et le long d'une fibre myélinisée.\n2. Présenter les facteurs qui font varier la vitesse de conduction ainsi que les principes du codage du message nerveux le long d'une fibre sensitive.",
+        "corrige_etapes": [
+          "Introduction : Rappeler que le PA se propage sans décrément et annoncer le plan : I. Modes de propagation (continue vs saltatoire) ; II. Facteurs de vitesse et codage du message nerveux.",
+          "I. Propagation continue et saltatoire : Expliquer le mécanisme des courants locaux et le rôle de la période réfractaire absolue (sens unique). Schéma 1 : fibre amyélinique (conduction continue de proche en proche, lente). Schéma 2 : fibre myélinisée (isolation lipidique + canaux Na+ concentrés aux nœuds de Ranvier → conduction saltatoire rapide et économe en ATP).",
+          "II. Facteurs de vitesse et codage : (1) Facteurs : myélinisation, diamètre axonal (moindre résistance interne), température (homéothermes > poïkilothermes). (2) Codage : potentiel de récepteur gradué en amplitude → au-delà du seuil, codage en fréquence de PA (amplitude constante) sur la fibre ; codage de la nature par la spécificité de la voie et de l'aire corticale.",
+          "Conclusion : La conduction saltatoire et le codage en fréquence assurent une transmission rapide, économique et fiable des informations dans l'organisme."
         ],
         "necessite_schema": true,
-        "description_schema": "Graphique montrant l'enregistrement oscillographique des potentiels d'action pour des stimulations d'intensités croissantes I1, I2 et I3."
+        "description_schema": "Schémas de conduction continue (fibre amyélinique) et conduction saltatoire (fibre myélinisée)."
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Type BAC S2 — Exploitation de documents : électroneurogramme et démyélinisation",
+        "enonce": "Partie II — Compétences méthodologiques (Type BAC S2).\nOn enregistre la réponse d'un nerf sciatique chez un sujet sain et chez un patient souffrant d'une neuropathie périphérique en stimulant en deux points distants de $\\Delta d = 30\\text{ cm}$ :\n- Sujet sain : $\\Delta t = 5{,}0\\text{ ms}$, amplitude du potentiel global $= 12\\text{ mV}$.\n- Patient : $\\Delta t = 15{,}0\\text{ ms}$, amplitude du potentiel global $= 11\\text{ mV}$.\n1. Calculer la vitesse de conduction du nerf chez le sujet sain et chez le patient.\n2. Comparer les deux résultats et déterminer si l'atteinte touche principalement la gaine de myéline ou le nombre d'axones. Justifier.\n3. Expliquer au niveau biophysique comment cette lésion provoque le ralentissement observé.",
+        "corrige_etapes": [
+          "1. Sujet sain : $v_{\\text{sain}} = \\frac{0{,}30}{5{,}0 \\times 10^{-3}} = 60\\text{ m/s}$. Patient : $v_{\\text{patient}} = \\frac{0{,}30}{15{,}0 \\times 10^{-3}} = 20\\text{ m/s}$.",
+          "2. La vitesse de conduction est divisée par 3 ($20\\text{ m/s}$ contre $60\\text{ m/s}$), alors que l'amplitude globale reste presque intacte ($11\\text{ mV}$ vs $12\\text{ mV}$). Les axones sont donc presque tous vivants, mais la gaine de myéline est gravement atteinte (neuropathie démyélinisante).",
+          "3. La démyélinisation détruit l'isolant lipidique internodal : les courants locaux fuient à travers la membrane au lieu de sauter efficacement d'un nœud de Ranvier au suivant, ce qui remplace partiellement la conduction saltatoire par une conduction continue beaucoup plus lente."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [
       {
-        "question": "Quel est le principal rôle de la gaine de myéline ?",
-        "options": [
-          "Fournir de l'énergie au neurone",
-          "Isoler électriquement l'axone et accélérer la conduction",
-          "Fabriquer des neurotransmetteurs",
-          "Ralentir la vitesse de propagation"
+        "question": "Quel phénomène électrique permet au potentiel d'action de se propager le long de l'axone ?",
+        "choices": [
+          "Les courants locaux entre la zone excitée et la zone voisine au repos",
+          "La circulation du sang dans l'axone",
+          "La contraction de la gaine de myéline",
+          "La division cellulaire de l'axone"
         ],
-        "correctIndex": 1,
-        "explanation": "La myéline est un isolant lipidique qui permet la conduction saltatoire, beaucoup plus rapide."
+        "answerIndex": 0,
+        "explanation": "La différence de potentiel entre la zone dépolarisée et la zone adjacente au repos crée des courants locaux qui amènent la zone aval au seuil."
       },
       {
-        "question": "Comment appelle-t-on le mode de conduction dans une fibre amyélinique ?",
-        "options": [
-          "Conduction saltatoire",
-          "Conduction continue",
-          "Conduction synaptique",
-          "Conduction passive"
+        "question": "Où sont concentrés les canaux Na+ voltage-dépendants dans une fibre nerveuse myélinisée ?",
+        "choices": [
+          "Uniquement sous la gaine de myéline",
+          "Au niveau des nœuds de Ranvier",
+          "Dans le noyau de la cellule de Schwann",
+          "Dans l'épinèvre"
         ],
-        "correctIndex": 1,
-        "explanation": "Dans les fibres amyéliniques, le potentiel d'action se propage de proche en proche de manière continue."
+        "answerIndex": 1,
+        "explanation": "Les nœuds de Ranvier concentrent une très forte densité de canaux $Na^+$ voltage-dépendants, seuls sites de régénération du PA."
       },
       {
-        "question": "Quelle est l'unité légale de la vitesse de propagation de l'influx nerveux ?",
-        "options": [
-          "kilomètres par heure (km/h)",
-          "mètres par seconde (m/s)",
-          "millisecondes par mètre (ms/m)",
-          "volts par mètre (V/m)"
+        "question": "Quel est le principal avantage énergétique de la conduction saltatoire ?",
+        "choices": [
+          "Elle ne nécessite aucune protéine",
+          "Les échanges d'ions étant limités aux nœuds de Ranvier, la pompe Na+/K+ consomme beaucoup moins d'ATP",
+          "Elle produit de l'ATP directement",
+          "Elle supprime totalement les ions K+"
         ],
-        "correctIndex": 1,
-        "explanation": "La vitesse v = Δd / Δt s'exprime en mètres par seconde (m/s ou m·s⁻¹)."
+        "answerIndex": 1,
+        "explanation": "Moins de 1 % de la surface membranaire échange des ions lors du PA, ce qui économise énormément d'ATP."
       },
       {
-        "question": "Qu'est-ce que la loi du tout ou rien ?",
-        "options": [
-          "Le neurone répond toujours avec la même intensité maximale dès que le seuil est atteint",
-          "Le neurone ne transmet aucun message",
-          "L'amplitude du potentiel d'action dépend de l'intensité du stimulus",
-          "La vitesse dépend de la durée du stimulus"
+        "question": "Comment varie la vitesse de conduction lorsque le diamètre d'une fibre nerveuse augmente ?",
+        "choices": [
+          "Elle diminue",
+          "Elle augmente car la résistance électrique interne de l'axoplasme diminue",
+          "Elle reste rigoureusement constante",
+          "Elle devient nulle"
         ],
-        "correctIndex": 0,
-        "explanation": "Dès que le seuil d'excitabilité est atteint, le potentiel d'action généré a une amplitude maximale et constante."
+        "answerIndex": 1,
+        "explanation": "Un plus grand diamètre réduit la résistance longitudinale de l'axoplasme, facilitant la propagation rapide des courants locaux."
       },
       {
-        "question": "Comment le message nerveux code-t-il l'intensité d'une stimulation forte ?",
-        "options": [
-          "Par l'augmentation de l'amplitude des potentiels d'action",
-          "Par la diminution de la vitesse",
-          "Par l'augmentation de la fréquence des potentiels d'action",
-          "Par la modification de la nature chimique du message"
+        "question": "Entre une fibre de grenouille (20 °C) et une fibre de chat (37 °C), toutes deux myélinisées de diamètre 12 µm, laquelle conduit le plus vite ?",
+        "choices": [
+          "La fibre de grenouille",
+          "La fibre de chat grâce à la température plus élevée",
+          "Les deux ont exactement la même vitesse",
+          "Aucune ne conduit"
         ],
-        "correctIndex": 2,
-        "explanation": "Le codage de l'intensité se fait en modulation de fréquence des potentiels d'action."
+        "answerIndex": 1,
+        "explanation": "Une température de $37\\,^\\circ\\text{C}$ accélère l'ouverture des canaux voltage-dépendants par rapport à $20\\,^\\circ\\text{C}$."
       },
       {
-        "question": "Où se produisent les échanges ioniques dans une fibre myélinisée ?",
-        "options": [
-          "Sous toute la longueur de la gaine de myéline",
-          "Uniquement au niveau des corps cellulaires",
-          "Exclusivement au niveau des nœuds de Ranvier",
-          "Uniquement dans les dendrites"
+        "question": "Un PA est enregistré à d1 = 2 cm (t1 = 1,0 ms) puis à d2 = 10 cm (t2 = 3,0 ms). Quelle est sa vitesse de conduction ?",
+        "choices": [
+          "20 m/s",
+          "40 m/s",
+          "60 m/s",
+          "80 m/s"
         ],
-        "correctIndex": 2,
-        "explanation": "La myéline isolant l'axone, les canaux ioniques voltage-dépendants sont concentrés aux nœuds de Ranvier."
+        "answerIndex": 1,
+        "explanation": "$v = (0{,}10 - 0{,}02) / (0{,}003 - 0{,}001) = 0{,}08 / 0{,}002 = 40\\text{ m/s}$."
+      },
+      {
+        "question": "Que signifie « conduction sans décrément » ?",
+        "choices": [
+          "La vitesse augmente sans cesse",
+          "L'amplitude du potentiel d'action reste constante tout au long de l'axone",
+          "Le PA disparaît au bout de 2 cm",
+          "La fréquence devient nulle"
+        ],
+        "answerIndex": 1,
+        "explanation": "Le PA se régénère activement à chaque point ou nœud de Ranvier, conservant son amplitude de $100\\text{ mV}$ jusqu'au bout de l'axone."
+      },
+      {
+        "question": "Au niveau du récepteur sensoriel (site transducteur), comment est codée l'intensité du stimulus ?",
+        "choices": [
+          "En fréquence de PA",
+          "En amplitude du potentiel de récepteur",
+          "En vitesse de conduction",
+          "En nombre de noyaux"
+        ],
+        "answerIndex": 1,
+        "explanation": "Le potentiel de récepteur est un potentiel local gradué dont l'amplitude est proportionnelle à l'intensité du stimulus."
+      },
+      {
+        "question": "Le long d'une fibre nerveuse sensitive, comment est codée l'intensité d'un stimulus ?",
+        "choices": [
+          "En amplitude des PA",
+          "En fréquence (nombre par seconde) de PA d'amplitude constante",
+          "En durée de chaque PA",
+          "En polarité inversée"
+        ],
+        "answerIndex": 1,
+        "explanation": "Sur l'axone, les PA obéissent à la loi du tout ou rien : l'intensité est codée en modulation de fréquence."
+      },
+      {
+        "question": "Qu'est-ce qui détermine la NATURE (vision, audition, toucher) d'une sensation consciente ?",
+        "choices": [
+          "L'amplitude des potentiels d'action",
+          "La voie nerveuse empruntée et l'aire corticale d'arrivée",
+          "La vitesse exacte du PA",
+          "La concentration en Na+ du sang"
+        ],
+        "answerIndex": 1,
+        "explanation": "Tous les PA sont identiques ; c'est la destination corticale (lobe occipital, temporal, pariétal) qui détermine la nature de la perception."
+      },
+      {
+        "question": "Sur un nerf entier stimulé, pourquoi le potentiel global peut-il présenter deux ou trois sommets distincts à grande distance ?",
+        "choices": [
+          "À cause d'une panne de l'oscilloscope",
+          "Parce que le nerf contient plusieurs populations de fibres de diamètres et vitesses différents",
+          "Parce que le PA rebondit",
+          "Parce que le nerf se divise en deux"
+        ],
+        "answerIndex": 1,
+        "explanation": "Les fibres rapides (gros diamètre) prennent de l'avance sur les fibres plus lentes au cours du trajet."
+      },
+      {
+        "question": "Comment la démyélinisation affecte-t-elle la conduction nerveuse ?",
+        "choices": [
+          "Elle accélère la conduction",
+          "Elle provoque une fuite des courants locaux, ralentissant fortement la conduction voire la bloquant",
+          "Elle augmente le diamètre de l'axone",
+          "Elle n'a aucun effet"
+        ],
+        "answerIndex": 1,
+        "explanation": "Sans isolant myélinique, les courants locaux se dissipent et la conduction saltatoire est perdue."
       }
     ],
     "fiche_memo": [
-      "La vitesse de l'influx nerveux se calcule par la formule v = \\frac{\\Delta d}{\\Delta t}.",
-      "Fibre amyélinique : conduction continue, plus lente, dépolarisation de proche en proche.",
-      "Fibre myélinisée : conduction saltatoire, plus rapide, sauts d'un nœud de Ranvier à l'autre.",
-      "Facteurs de variation de la vitesse : diamètre de l'axone, présence de myéline et température.",
-      "Loi du tout ou rien : amplitude constante du potentiel d'action au-delà du seuil.",
-      "Codage de l'intensité : modulation en fréquence des potentiels d'action."
+      "Propagation du PA = phénomène actif sans décrément assuré par les courants locaux entre la zone dépolarisée et la zone aval au repos ; sens unique garanti par la période réfractaire absolue.",
+      "Fibre amyélinique → conduction continue de proche en proche (lente : 0,5–2 m/s, gourmande en ATP).",
+      "Fibre myélinisée → conduction saltatoire d'un nœud de Ranvier au suivant (rapide : 10–120 m/s, très économe en ATP).",
+      "3 facteurs accélérant la conduction : présence de myéline, grand diamètre axonal (faible résistance interne), température physiologique plus élevée (homéothermes 37 °C > poïkilothermes 20 °C).",
+      "Vitesse de conduction : v = (d2 - d1) / (t2 - t1) en m/s (avec d en mètres et t en secondes ; 1 mm/ms = 1 m/s).",
+      "Codage du message nerveux : amplitude du potentiel de récepteur → fréquence des PA sur une fibre (modulation de fréquence) ; nature de la sensation = spécificité de la voie et de l'aire corticale."
     ],
     "lexique": [
       {
-        "terme": "Conduction saltatoire",
-        "definition": "Mode de propagation de l'influx nerveux dans les fibres myélinisées où le potentiel d'action saute d'un nœud de Ranvier à l'autre."
+        "terme": "Courants locaux",
+        "definition": "Déplacements d'ions entre une zone membranaire dépolarisée (en PA) et la zone adjacente au repos, qui amènent cette dernière au seuil de déclenchement d'un nouveau PA."
       },
       {
         "terme": "Conduction continue",
-        "definition": "Mode de propagation de l'influx nerveux le long des fibres amyéliniques, de proche en proche."
+        "definition": "Mode de propagation lent du potentiel d'action de proche en proche sur toute la surface d'une fibre nerveuse amyélinique."
       },
       {
-        "terme": "Nœud de Ranvier",
-        "definition": "Interruption circulaire de la gaine de myéline le long de l'axone où se concentrent les canaux ioniques."
+        "terme": "Conduction saltatoire",
+        "definition": "Mode de propagation rapide et économe en énergie du potentiel d'action d'un nœud de Ranvier au suivant le long d'une fibre myélinisée."
       },
       {
-        "terme": "Loi du tout ou rien",
-        "definition": "Principe selon lequel un neurone ne génère un potentiel d'action d'amplitude maximale que si la stimulation atteint ou dépasse le seuil."
+        "terme": "Conduction sans décrément",
+        "definition": "Propriété du potentiel d'action de se propager sur toute la longueur de l'axone en conservant une amplitude rigoureusement constante grâce à sa régénération active."
       },
       {
-        "terme": "Codage en fréquence",
-        "definition": "Mode de traduction de l'intensité d'une stimulation par la variation du nombre de potentiels d'action par unité de temps."
+        "terme": "Potentiel de récepteur",
+        "definition": "Dépolarisation locale et graduée naissant au niveau d'un récepteur sensoriel sous l'effet d'un stimulus, dont l'amplitude code l'intensité avant sa conversion en fréquence de PA."
       },
       {
-        "terme": "Temps de latence",
-        "definition": "Durée qui s'écoule entre le moment de la stimulation et l'enregistrement de la réponse sur la fibre nerveuse."
+        "terme": "Codage en modulation de fréquence",
+        "definition": "Codage de l'intensité d'un stimulus sur une fibre nerveuse par le nombre de potentiels d'action émis par seconde (leur amplitude restant constante)."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Propagation",
+        "front": "Quelle est la différence entre conduction continue et conduction saltatoire ?",
+        "back": "Conduction continue (fibre amyélinique) : courants locaux de proche en proche, lente (0,5–2 m/s). Conduction saltatoire (fibre myélinisée) : courants locaux sautant de nœud de Ranvier en nœud de Ranvier, rapide (10–120 m/s) et économe en ATP."
+      },
+      {
+        "tag": "Facteurs",
+        "front": "Quels sont les 3 grands facteurs qui augmentent la vitesse de conduction d'une fibre nerveuse ?",
+        "back": "1. La présence d'une gaine de myéline. 2. L'augmentation du diamètre axonal (diminution de la résistance interne). 3. L'augmentation de la température dans la zone physiologique (ex. 37 °C > 20 °C)."
+      },
+      {
+        "tag": "Calcul",
+        "front": "Comment calculer la vitesse de conduction à partir de deux enregistrements à d1 et d2 ?",
+        "back": "v = (d2 - d1) / (t2 - t1), en convertissant les distances en mètres et les temps en secondes (ou directement en mm/ms = m/s)."
+      },
+      {
+        "tag": "Codage",
+        "front": "Comment l'intensité d'un stimulus est-elle codée au récepteur puis sur la fibre sensitive ?",
+        "back": "Au récepteur : codage en AMPLITUDE du potentiel de récepteur. Sur la fibre nerveuse (à partir du 1er nœud de Ranvier) : codage en FRÉQUENCE de PA d'amplitude constante."
+      },
+      {
+        "tag": "Qualité",
+        "front": "Puisque tous les PA sont identiques, comment le cerveau distingue-t-il un son d'une image ?",
+        "back": "Par la spécificité de la voie nerveuse empruntée et de l'aire corticale d'arrivée (lobe occipital = vision, lobe temporal = audition, lobe pariétal = toucher)."
+      },
+      {
+        "tag": "Pathologie",
+        "front": "Pourquoi une démyélinisation ralentit-elle ou bloque-t-elle la conduction nerveuse ?",
+        "back": "Sans isolant lipidique, les courants locaux fuient dans les internœuds et n'arrivent plus à dépolariser rapidement (ou suffisamment) le nœud de Ranvier suivant."
       }
     ],
     "metadata_future": {
       "wolof_pret": false
-    },
-    "partie": "Programme officiel",
-    "resume_court": "Étude approfondie des modes de propagation de l'influx nerveux (conduction continue et saltatoire), des calculs de vitesse, des facteurs influents et du codage du message en fréquence."
+    }
   },
   {
     "id": "tle-svt-07-synapse",
     "niveau": "terminale",
     "serie": "S1, S2",
     "matiere": "svt",
+    "partie": "Partie 1 · Relations avec le milieu extérieur et Neurophysiologie",
     "numero_chapitre": 7,
     "titre_chapitre": "Notion de synapse et transmission synaptique",
+    "resume_court": "Ultrastructure de la synapse chimique (bouton présynaptique, vésicules, fente, récepteurs postsynaptiques), mécanisme complet de transmission (rôle du Ca2+, exocytose, codage chimique), synapses excitatrices (PPSE) et inhibitrices (PPSI), intégration neuronale (sommation spatiale et temporelle) et effets des drogues/poisons.",
     "duree_heures": 4,
     "objectifs_pedagogiques": [
-      "Annoter l’ultrastructure d’une synapse chimique (bouton synaptique, vésicules, fente, récepteurs)",
-      "Décrire les étapes de la transmission synaptique (rôle indispensable du Ca^2+)",
-      "Distinguer synapse excitatrice (PPSE) et inhibitrice (PPSI)",
-      "Expliquer la sommation neuronale spatiale et temporelle"
+      "Annoter l'ultrastructure d'une synapse chimique (élément présynaptique, vésicules synaptiques, mitochondries, fente synaptique, récepteurs postsynaptiques) et justifier sa polarisation unidirectionnelle.",
+      "Décrire dans l'ordre chronologique les étapes de la transmission synaptique chimique, en soulignant le rôle indispensable des ions Ca2+ et les mécanismes d'inactivation du neurotransmetteur.",
+      "Distinguer le fonctionnement ionique d'une synapse excitatrice (PPSE par entrée de Na+) et d'une synapse inhibitrice (PPSI par entrée de Cl- ou sortie de K+).",
+      "Expliquer les propriétés intégratrices d'un neurone postsynaptique grâce aux sommations spatiale et temporelle des PPSE et PPSI.",
+      "Analyser le mode d'action de substances pharmacologiques ou toxiques sur la synapse (curare, venins, nicotine, morphine, benzodiazépines) en sujet type BAC S1/S2."
     ],
     "prerequis": [
-      "Structure et ultrastructure d'un neurone",
-      "Genèse et propagation du potentiel d'action le long de l'axone",
-      "Canaux ioniques voltage-dépendants et chimio-dépendants"
+      "Ultrastructure du neurone et des boutons synaptiques (Chapitre 3).",
+      "Genèse et propagation du potentiel d'action (Chapitres 5 et 6).",
+      "Différence entre canaux voltage-dépendants et canaux chimio-dépendants."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Quel ion extracellulaire doit obligatoirement entrer dans le bouton présynaptique pour déclencher l'exocytose des vésicules de neurotransmetteurs ?",
+        "choices": [
+          "L'ion chlorure Cl-",
+          "L'ion calcium Ca2+",
+          "L'ion potassium K+",
+          "L'ion fer Fe2+"
+        ],
+        "answerIndex": 1,
+        "explanation": "L'arrivée du PA ouvre les canaux $Ca^{2+}$ voltage-dépendants présynaptiques : l'entrée de $Ca^{2+}$ déclenche la migration et la fusion (exocytose) des vésicules synaptiques."
+      },
+      {
+        "question": "Qu'est-ce qu'un PPSE (Potentiel Post-Synaptique Excitateur) ?",
+        "choices": [
+          "Une hyperpolarisation qui éloigne du seuil",
+          "Une dépolarisation locale de la membrane postsynaptique qui la rapproche du potentiel seuil (-55 mV)",
+          "Un blocage de la pompe Na+/K+",
+          "La destruction des vésicules synaptiques"
+        ],
+        "answerIndex": 1,
+        "explanation": "Un PPSE est une dépolarisation (souvent due à une entrée de $Na^+$) qui augmente la probabilité de déclencher un PA au cône d'émergence."
+      },
+      {
+        "question": "Quelle est la conséquence de l'ouverture de canaux Cl- chimio-dépendants (par le GABA) sur la membrane postsynaptique ?",
+        "choices": [
+          "Une entrée de Cl- provoquant une hyperpolarisation (PPSI)",
+          "Une entrée de Na+ provoquant un PPSE",
+          "Un PA immédiat",
+          "Aucun effet électrique"
+        ],
+        "answerIndex": 0,
+        "explanation": "L'entrée d'ions négatifs $Cl^-$ rend l'intérieur encore plus négatif (hyperpolarisation = PPSI), ce qui inhibe le neurone postsynaptique."
+      }
     ],
     "sections": [
       {
-        "titre": "1. Ultrastructure et diversité des synapses",
-        "explication_complete": [
-          "La communication entre deux neurones ou entre un neurone et une cellule effectrice (muscle, glande) s'effectue au niveau d'une zone spécialisée appelée synapse. On distingue principalement les synapses électriques, où les membranes cellulaires sont reliées par des jonctions gap permettant un passage direct des ions, et les synapses chimiques, beaucoup plus fréquentes dans le système nerveux central des Vertébrés.",
-          "Dans une synapse chimique, les deux cellules ne se touchent pas directement. Elles sont séparées par un espace intercellulaire d'environ $20\\ \\text{nm}$ à $50\\ \\text{nm}$ appelé fente synaptique. L'élément pré-synaptique correspond généralement à l'arborisation terminale d'un axone qui se dilate en un bouton synaptique. Ce dernier renferme de nombreuses mitochondries, témoignant d'une intense activité métabolique, ainsi que des milliers de petites vésicules synaptiques contenant des molécules de neurotransmetteurs.",
-          "L'élément post-synaptique porte sur sa membrane des récepteurs spécifiques de nature protéique capables de lier le neurotransmetteur libéré. Entre ces deux structures, la fente synaptique baigne dans le liquide interstitiel. L'organisation spatiale de cette machinerie garantit une transmission unidirectionnelle de l'information nerveuse, du neurone présynaptique vers le neurone postsynaptique."
-        ],
-        "encadres": [
+        "titre": "1. Ultrastructure de la synapse chimique et étapes de la transmission",
+        "sous_sections": [
           {
-            "type": "REGLE",
-            "titre": "Polarité de la transmission synaptique",
-            "contenu": "La transmission synaptique chimique est univoque : l'information circule exclusivement de l'élément présynaptique vers l'élément postsynaptique, en raison de la localisation asymétrique des vésicules synaptiques et des récepteurs spécifiques."
-          }
-        ],
-        "formules": []
-      },
-      {
-        "titre": "2. Mécanismes moléculaires de la transmission synaptique chimique",
-        "explication_complete": [
-          "Lorsqu'un potentiel d'action parvient au niveau du bouton synaptique, il provoque la dépolarisation de la membrane présynaptique. Cette modification du potentiel de membrane entraîne l'ouverture de canaux calciques voltage-dépendants spécifiques aux ions calcium ($Ca^{2+}$). En raison du gradient électrochimique très favorable, les ions $Ca^{2+}$ pénètrent massivement du milieu extracellulaire vers le cytoplasme du bouton synaptique.",
-          "L'élévation de la concentration intracellulaire en ions calcium déclenche la mobilisation et l'exocytose des vésicules synaptiques. Ces vésicules fusionnent avec la membrane présynaptique, libérant leur contenu (le neurotransmetteur, tel que l'acétylcholine) dans la fente synaptique par un mécanisme calcium-dépendant.",
-          "Le neurotransmetteur diffuse à travers la fente synaptique et se fixe de manière stéréospécifique sur ses récepteurs postsynaptiques. Cette fixation induit l'ouverture de canaux ioniques chimio-dépendants, provoquant une variation locale du potentiel de membrane postsynaptique appelée potentiel postsynaptique (PPS). Après son action, le neurotransmetteur est rapidement inactivé soit par hydrolyse enzymatique (comme l'acétylcholinestérase), soit par recapture cellulaire, afin d'éviter une stimulation prolongée."
-        ],
-        "encadres": [
-          {
-            "type": "METHODE",
-            "titre": "Étapes chronologiques de la transmission synaptique",
-            "contenu": "1. Arrivée du PA au niveau du bouton présynaptique.\n2. Ouverture des canaux $Ca^{2+}$ voltage-dépendants et influx de calcium.\n3. Exocytose du neurotransmetteur dans la fente synaptique.\n4. Fixation du neurotransmetteur sur les récepteurs postsynaptiques.\n5. Variation du potentiel postsynaptique (PPSE ou PPSI).\n6. Inactivation du neurotransmetteur."
+            "numero": "1.1",
+            "titre": "Ultrastructure d'une synapse chimique et justification de sa polarisation",
+            "explication_complete": [
+              "Une synapse est une zone de jonction fonctionnelle spécialisée entre un neurone (élément présynaptique) et une autre cellule excitable (élément postsynaptique) : soit un autre neurone (synapse neuro-neuronique : axo-dendritique, axo-somatique ou axo-axonique), soit une fibre musculaire (synapse neuromusculaire ou plaque motrice), soit une cellule glandulaire.",
+              "L'observation au microscope électronique à transmission (MET) montre que dans une synapse chimique, les deux cellules ne sont pas en contact physique : elles sont séparées par un espace extracellulaire étroit ($20$ à $50\\text{ nm}$) appelé fente synaptique. Cette organisation présente une asymétrie structurale totale :",
+              "1. L'élément présynaptique (bouton synaptique terminal de l'axone) contient de nombreuses mitochondries (fournissant l'ATP indispensable à la synthèse et au recyclage des vésicules) et de très nombreuses vésicules synaptiques remplies d'un messager chimique appelé neurotransmetteur (ou neuromédiateur : acétylcholine, glutamate, GABA, dopamine, sérotonine, noradrénaline...). Sa membrane possède des canaux $Ca^{2+}$ voltage-dépendants.",
+              "2. L'élément postsynaptique (membrane d'une dendrite, d'un soma ou d'un muscle) est dépourvu de vésicules synaptiques, mais sa membrane présente un épaississement dense riche en protéines réceptrices spécifiques (canaux ioniques chimio-dépendants complémentaires du neurotransmetteur).",
+              "Conséquence capitale : cette asymétrie structurale (vésicules uniquement du côté présynaptique, récepteurs uniquement du côté postsynaptique) impose une transmission STRICTEMENT UNIDIRECTIONNELLE (polarisée) du message nerveux, et introduit un bref délai de transmission appelé délai synaptique (environ $0{,}5$ à $1\\text{ ms}$ par synapse franchie)."
+            ],
+            "formules": [
+              "\\text{Délai synaptique} \\approx 0{,}5\\text{ à } 1\\text{ ms par synapse} \\quad | \\quad \\text{Fente synaptique} \\approx 20\\text{ à } 50\\text{ nm}"
+            ],
+            "tableau": {
+              "titre": "Éléments ultrastructuraux d'une synapse chimique et leurs fonctions",
+              "colonnes": [
+                "Élément ultrastructural",
+                "Localisation",
+                "Rôle dans la transmission"
+              ],
+              "lignes": [
+                [
+                  "Mitochondries",
+                  "Bouton présynaptique",
+                  "Production d'ATP (synthèse du neurotransmetteur, exocytose, recyclage)"
+                ],
+                [
+                  "Vésicules synaptiques",
+                  "Bouton présynaptique",
+                  "Stockage et libération par exocytose du neurotransmetteur"
+                ],
+                [
+                  "Canaux Ca2+ voltage-dépendants",
+                  "Membrane présynaptique",
+                  "Entrée de Ca2+ déclenchant l'exocytose à l'arrivée du PA"
+                ],
+                [
+                  "Fente synaptique (20–50 nm)",
+                  "Entre les deux membranes",
+                  "Espace de diffusion du neurotransmetteur"
+                ],
+                [
+                  "Récepteurs-canaux chimio-dépendants",
+                  "Membrane postsynaptique",
+                  "Fixation spécifique du neurotransmetteur → ouverture ionique (PPS)"
+                ]
+              ]
+            },
+            "methode": {
+              "titre": "Reconnaître immédiatement le sens de transmission sur une électronographie de synapse",
+              "etapes": [
+                "Localiser les petites sphères regroupées d'un seul côté de la fente : ce sont les vésicules synaptiques, qui désignent obligatoirement le neurone PRÉSYNAPTIQUE.",
+                "Le côté opposé, sans vésicules et présentant une membrane épaissie (densité postsynaptique), est l'élément POSTSYNAPTIQUE.",
+                "Tracer la flèche du sens de transmission du côté à vésicules vers le côté sans vésicules."
+              ]
+            },
+            "exemple_resolu": {
+              "titre": "Calcul du nombre de synapses dans une chaîne neuronale par le délai synaptique",
+              "enonce": "Un message nerveux parcourt une chaîne de neurones de longueur totale $L = 60\\text{ cm}$ à la vitesse moyenne $v = 60\\text{ m/s}$. Le temps total mesuré entre la stimulation initiale et la réponse finale est $t_{\\text{total}} = 12{,}1\\text{ ms}$. Sachant que chaque synapse introduit un délai synaptique d'environ $0{,}7\\text{ ms}$, estimer le nombre de synapses présentes sur ce trajet.",
+              "etapes": [
+                "Temps de conduction le long des axones seuls : $t_{\\text{conduction}} = \\frac{L}{v} = \\frac{0{,}60}{60} = 0{,}010\\text{ s} = 10{,}0\\text{ ms}$.",
+                "Retard total dû aux synapses : $t_{\\text{synapses}} = t_{\\text{total}} - t_{\\text{conduction}} = 12{,}1 - 10{,}0 = 2{,}1\\text{ ms}$.",
+                "Nombre de synapses : $n = \\frac{2{,}1}{0{,}7} = 3\\text{ synapses}$."
+              ],
+              "conclusion": "La mesure du délai supplémentaire par rapport au temps de conduction pur révèle l'existence de $3$ synapses sur ce circuit."
+            },
+            "attention": {
+              "titre": "Existence de synapses électriques (rares mais à connaître)",
+              "contenu": "Dans certains tissus (cœur, quelques neurones), il existe des synapses électriques (jonctions communicantes / gap) sans fente large ni neurotransmetteur, où la transmission est quasi instantanée et parfois bidirectionnelle. Mais au BAC SVT, « synapse » désigne par défaut la synapse chimique."
+            }
           },
           {
-            "type": "ATTENTION",
-            "titre": "Rôle du calcium",
-            "contenu": "Ne pas confondre le rôle du sodium ($Na^+$) et du potassium ($K^+$), responsables de la genèse du potentiel d'action le long de l'axone, avec le rôle du calcium ($Ca^{2+}$), qui est indispensable spécifiquement au déclenchement de l'exocytose du neurotransmetteur dans le bouton synaptique."
+            "numero": "1.2",
+            "titre": "Mécanisme chronologique de la transmission synaptique chimique",
+            "explication_complete": [
+              "Au niveau d'une synapse chimique, le message nerveux change temporairement de nature : il passe d'un codage électrique (fréquence de PA) à un codage chimique (quantité de neurotransmetteurs libérés), puis de nouveau à un signal électrique (PPS puis PA). Ce processus se déroule en 6 étapes rigoureusement ordonnées :",
+              "Étape 1 : Arrivée d'un train de potentiels d'action au niveau du bouton présynaptique, provoquant sa dépolarisation.",
+              "Étape 2 : Ouverture des canaux $Ca^{2+}$ voltage-dépendants de la membrane présynaptique et entrée massive d'ions $Ca^{2+}$ dans le bouton synaptique (en l'absence de $Ca^{2+}$ extracellulaire, aucune transmission n'a lieu).",
+              "Étape 3 : Sous l'effet de l'augmentation intracellulaire de $Ca^{2+}$, les vésicules synaptiques migrent, fusionnent avec la membrane présynaptique et libèrent leur neurotransmetteur dans la fente synaptique par EXOCYTOSE. Plus la fréquence des PA présynaptiques est élevée, plus l'entrée de $Ca^{2+}$ est grande et plus le nombre de vésicules exocytées (donc la concentration de neurotransmetteur) est élevé.",
+              "Étape 4 : Diffusion rapide du neurotransmetteur à travers la fente synaptique et fixation spécifique sur ses récepteurs-canaux chimio-dépendants de la membrane postsynaptique (complémentarité de forme clé-serrure).",
+              "Étape 5 : Ouverture des canaux ioniques postsynaptiques chimio-dépendants, provoquant des flux d'ions qui modifient le potentiel de la membrane postsynaptique (naissance d'un PPSE ou d'un PPSI).",
+              "Étape 6 : Arrêt rapide du signal (indispensable pour permettre une nouvelle transmission) par élimination du neurotransmetteur de la fente synaptique selon deux mécanismes : (a) dégradation enzymatique dans la fente (exemple : l'acétylcholinestérase hydrolyse l'acétylcholine en acétate + choline, qui est recapturée) ; ou (b) recapture active par des transporteurs du bouton présynaptique (cas de la dopamine, sérotonine, GABA, noradrénaline)."
+            ],
+            "formules": [
+              "\\text{PA présynaptique} \\xrightarrow{\\text{Entrée } \\text{Ca}^{2+}} \\text{Exocytose (NT)} \\xrightarrow{\\text{Fixation récepteur}} \\text{Ouverture canal chimio-dépendant} \\longrightarrow \\text{PPS}"
+            ],
+            "tableau": {
+              "titre": "Changement de codage au franchissement d'une synapse chimique",
+              "colonnes": [
+                "Compartiment",
+                "Nature du message",
+                "Paramètre codant l'intensité"
+              ],
+              "lignes": [
+                [
+                  "Axone présynaptique",
+                  "Électrique (PA)",
+                  "Fréquence des PA"
+                ],
+                [
+                  "Fente synaptique",
+                  "Chimique (neurotransmetteur)",
+                  "Concentration de neurotransmetteur libéré par exocytose"
+                ],
+                [
+                  "Membrane postsynaptique",
+                  "Électrique local (PPS)",
+                  "Amplitude du PPSE ou du PPSI"
+                ],
+                [
+                  "Axone postsynaptique",
+                  "Électrique (PA)",
+                  "Fréquence des PA (si seuil atteint au cône d'émergence)"
+                ]
+              ]
+            },
+            "demonstration": {
+              "titre": "Preuve expérimentale du rôle indispensable du Ca2+ dans la transmission",
+              "etapes": [
+                "Si l'on place une synapse dans un milieu dépourvu de $Ca^{2+}$ et que l'on stimule le neurone présynaptique, le PA arrive normalement au bouton présynaptique mais aucun neurotransmetteur n'est libéré et aucun PPS n'apparaît.",
+                "Si l'on injecte directement des ions $Ca^{2+}$ dans le bouton présynaptique (même sans PA !), on observe immédiatement une exocytose de vésicules et l'apparition d'un PPS dans le neurone postsynaptique."
+              ],
+              "conclusion": "L'entrée d'ions $Ca^{2+}$ dans le bouton présynaptique est le signal déclencheur indispensable et suffisant de l'exocytose des neurotransmetteurs."
+            },
+            "exemple_resolu": {
+              "titre": "Effet de l'ésérine (inhibiteur de l'acétylcholinestérase) sur une synapse cholinergique",
+              "enonce": "L'ésérine est une molécule qui inhibe spécifiquement l'acétylcholinestérase (enzyme de la fente synaptique). Prévoir son effet sur l'activité d'une synapse neuromusculaire (plaque motrice) stimulée une seule fois.",
+              "etapes": [
+                "Normalement, l'acétylcholine libérée dans la fente se fixe sur ses récepteurs (contraction musculaire), puis est immédiatement hydrolysée par l'acétylcholinestérase, ce qui permet le relâchement.",
+                "En présence d'ésérine, l'acétylcholine n'est plus dégradée : elle reste accumulée dans la fente et continue de stimuler en permanence les récepteurs postsynaptiques.",
+                "Il en résulte des dépolarisations répétées et prolongées du muscle (contraction soutenue / tétanisation, voire blocage par désensibilisation)."
+              ],
+              "conclusion": "L'inactivation rapide du neurotransmetteur est indispensable au fonctionnement normal et précis de la synapse."
+            },
+            "attention": {
+              "titre": "Un neurotransmetteur n'entre PAS dans le neurone postsynaptique !",
+              "contenu": "Le neurotransmetteur ne traverse jamais la membrane postsynaptique : il se fixe temporairement sur la face EXTERNE de son récepteur-canal pour l'ouvrir, puis se détache pour être dégradé ou recapturé."
+            }
           }
-        ],
-        "formules": []
+        ]
       },
       {
-        "titre": "3. Nature des messages postsynaptiques et intégration neuronale",
-        "explication_complete": [
-          "La fixation du neurotransmetteur sur les récepteurs de la membrane postsynaptique engendre deux types de réponses selon la nature des canaux ioniques mis en jeu et le type de synapse.",
-          "Dans une synapse excitatrice, le neurotransmetteur (par exemple, l'acétylcholine ou le glutamate) provoque l'ouverture de canaux perméables aux ions sodium ($Na^+$). L'entrée de charges positives dépolarise la membrane postsynaptique, générant un Potentiel PostSynaptique Excitateur (PPSE). Ce potentiel local se rapproche du seuil de déclenchement du potentiel d'action.",
-          "Dans une synapse inhibitrice, le neurotransmetteur (comme le GABA) ouvre des canaux perméables aux ions potassium ($K^+$) ou chlorure ($Cl^-$). L'entrée de $Cl^-$ ou la sortie de $K^+$ hyperpolarise la membrane postsynaptique, créant un Potentiel PostSynaptique Inhibiteur (PPSI), qui éloigne le neurone du seuil d'excitation.",
-          "Le neurone postsynaptique intègre en permanence l'ensemble des signaux excitateurs et inhibiteurs qu'il reçoit par sommation spatiale (addition de signaux provenant de synapses différentes au même moment) et sommation temporelle (addition de signaux successifs d'une même synapse). Si la dépolarisation globale au niveau du cône axonique atteint le seuil critique (environ $-50\\ \\text{mV}$), un train de potentiels d'action est généré."
-        ],
-        "encadres": [
+        "titre": "2. Synapses excitatrices (PPSE) et synapses inhibitrices (PPSI)",
+        "sous_sections": [
           {
-            "type": "REGLE",
-            "titre": "Sommation neuronale",
-            "contenu": "La décision d'un neurone de générer ou non un potentiel d'action dépend de la sommation algébrique de tous les PPSE et PPSI reçus à un instant donné au niveau de sa zone gâchette (cône axonique)."
+            "numero": "2.1",
+            "titre": "Synapse excitatrice : naissance d'un PPSE",
+            "explication_complete": [
+              "Dans une synapse excitatrice (par exemple à acétylcholine sur le muscle squelettique, ou à glutamate dans le cerveau), la fixation du neurotransmetteur sur les récepteurs-canaux postsynaptiques provoque l'ouverture de canaux chimio-dépendants perméables aux ions $Na^+$ (et faiblement aux $K^+$).",
+              "L'entrée passive d'ions $Na^+$ selon leur gradient électrochimique apporte des charges positives à l'intérieur du neurone postsynaptique : le potentiel membranaire passe par exemple de $-70\\text{ mV}$ à $-60\\text{ mV}$ (dépolarisation locale de $+10\\text{ mV}$). Cette dépolarisation locale, graduée en amplitude (proportionnelle à la quantité de neurotransmetteur fixée) et s'amortissant avec la distance, est appelée Potentiel Post-Synaptique Excitateur (PPSE).",
+              "Un PPSE rapproche le potentiel membranaire du potentiel seuil ($-55\\text{ mV}$) et augmente donc la probabilité qu'un potentiel d'action naisse au cône d'émergence du neurone postsynaptique. Dans le système nerveux central, un seul PPSE isolé (souvent $+2$ à $+5\\text{ mV}$) est généralement insuffisant (infraliminaire) pour atteindre $-55\\text{ mV}$ ; en revanche, au niveau de la synapse neuromusculaire (plaque motrice), un seul PA moteur libère suffisamment d'acétylcholine pour créer un énorme PPSE (potentiel de plaque motrice) qui dépasse systématiquement le seuil et déclenche un PA musculaire."
+            ],
+            "formules": [
+              "\\text{Synapse excitatrice (Glutamate, ACh)} \\implies \\text{Entrée } \\text{Na}^+ \\implies \\text{Dépolarisation (PPSE : ex. } -70 \\to -60\\text{ mV)}"
+            ],
+            "tableau": {
+              "titre": "Comparaison entre synapse excitatrice (PPSE) et synapse inhibitrice (PPSI)",
+              "colonnes": [
+                "Caractéristique",
+                "Synapse excitatrice",
+                "Synapse inhibitrice"
+              ],
+              "lignes": [
+                [
+                  "Neurotransmetteurs typiques",
+                  "Acétylcholine (muscle), Glutamate",
+                  "GABA, Glycine"
+                ],
+                [
+                  "Ions impliqués",
+                  "Entrée de Na+ (canaux cationiques)",
+                  "Entrée de Cl- et/ou sortie de K+"
+                ],
+                [
+                  "Variation du potentiel",
+                  "Dépolarisation (ex. -70 → -62 mV) = PPSE",
+                  "Hyperpolarisation (ex. -70 → -78 mV) = PPSI"
+                ],
+                [
+                  "Effet sur le neurone postsynaptique",
+                  "Rapproche du seuil (-55 mV) → facilite le PA",
+                  "Éloigne du seuil (-55 mV) → freine / empêche le PA"
+                ]
+              ]
+            },
+            "methode": {
+              "titre": "Reconnaître un PPSE et un PPSI sur un oscillogramme au BAC",
+              "etapes": [
+                "Repérer la ligne de base au repos ($-70\\text{ mV}$).",
+                "Si la courbe MONTE légèrement au-dessus de $-70\\text{ mV}$ (ex. $-63\\text{ mV}$, moins négatif) sans atteindre $+30\\text{ mV}$ : c'est une dépolarisation locale = PPSE (synapse excitatrice).",
+                "Si la courbe DESCEND en dessous de $-70\\text{ mV}$ (ex. $-76\\text{ mV}$, plus négatif) : c'est une hyperpolarisation locale = PPSI (synapse inhibitrice)."
+              ]
+            },
+            "exemple_resolu": {
+              "titre": "Identification de la nature de deux synapses reliées à un même motoneurone",
+              "enonce": "Un motoneurone $M$ au repos ($-70\\text{ mV}$) reçoit deux afférences $A$ et $B$. Une stimulation isolée de $A$ amène le potentiel de $M$ à $-64\\text{ mV}$. Une stimulation isolée de $B$ amène le potentiel de $M$ à $-75\\text{ mV}$. Identifier la nature de chaque synapse.",
+              "etapes": [
+                "La stimulation de $A$ provoque une dépolarisation de $+6\\text{ mV}$ ($-70 \\to -64\\text{ mV}$) : il s'agit d'un PPSE, donc la synapse $A-M$ est EXCITATRICE.",
+                "La stimulation de $B$ provoque une hyperpolarisation de $-5\\text{ mV}$ ($-70 \\to -75\\text{ mV}$) : il s'agit d'un PPSI, donc la synapse $B-M$ est INHIBITRICE."
+              ],
+              "conclusion": "La synapse $A-M$ est excitatrice (PPSE) et la synapse $B-M$ est inhibitrice (PPSI)."
+            },
+            "attention": {
+              "titre": "C'est le RÉCEPTEUR postsynaptique qui décide si une synapse est excitatrice ou inhibitrice !",
+              "contenu": "Un même neurotransmetteur comme l'acétylcholine est EXCITATEUR sur le muscle squelettique (ouverture de canaux $Na^+$ → PPSE) mais INHIBITEUR sur le cœur (ouverture de canaux $K^+$ → PPSI ralentissant le cœur) car les récepteurs postsynaptiques sont différents."
+            }
+          },
+          {
+            "numero": "2.2",
+            "titre": "Synapse inhibitrice : naissance d'un PPSI",
+            "explication_complete": [
+              "Dans une synapse inhibitrice (utilisant notamment le GABA dans l'encéphale ou la glycine dans la moelle épinière), la fixation du neurotransmetteur sur les récepteurs postsynaptiques ouvre des canaux chimio-dépendants sélectifs aux ions chlorure ($Cl^-$) et/ou aux ions potassium ($K^+$).",
+              "Selon leurs gradients électrochimiques, les ions négatifs $Cl^-$ entrent dans le neurone postsynaptique (et/ou les ions positifs $K^+$ en sortent), ce qui rend la face interne de la membrane ENCORE PLUS NÉGATIVE : le potentiel passe par exemple de $-70\\text{ mV}$ à $-78\\text{ mV}$ (hyperpolarisation locale de $-8\\text{ mV}$). Ce signal est appelé Potentiel Post-Synaptique Inhibiteur (PPSI).",
+              "Un PPSI éloigne la membrane postsynaptique du seuil d'excitation ($-55\\text{ mV}$), rendant beaucoup plus difficile (voire impossible) la naissance d'un potentiel d'action. Les synapses inhibitrices jouent un rôle fondamental dans la précision des mouvements (par exemple l'inhibition du muscle antagoniste lors du réflexe myotatique) et dans le contrôle de l'excitabilité cérébrale (un défaut d'inhibition GABAergique favorise les crises d'épilepsie)."
+            ],
+            "formules": [
+              "\\text{Synapse inhibitrice (GABA, Glycine)} \\implies \\text{Entrée } \\text{Cl}^- \\text{ (ou sortie } \\text{K}^+\\text{)} \\implies \\text{Hyperpolarisation (PPSI : ex. } -70 \\to -78\\text{ mV)}"
+            ],
+            "tableau": {
+              "titre": "Rôles physiologiques majeurs des synapses inhibitrices",
+              "colonnes": [
+                "Contexte physiologique",
+                "Neurotransmetteur",
+                "Effet obtenu"
+              ],
+              "lignes": [
+                [
+                  "Réflexe myotatique (innervation réciproque)",
+                  "Glycine / GABA (interneurone inhibiteur)",
+                  "Relâchement du muscle antagoniste pendant la contraction de l'agoniste"
+                ],
+                [
+                  "Régulation cardiaque (nerf vague X)",
+                  "Acétylcholine (récepteurs muscariniques)",
+                  "Hyperpolarisation → ralentissement du rythme cardiaque"
+                ],
+                [
+                  "Contrôle de l'anxiété et du sommeil",
+                  "GABA (encéphale)",
+                  "Freinage de la surexcitation neuronale"
+                ]
+              ]
+            },
+            "methode": {
+              "titre": "Justifier le signe d'un PPSI par les mouvements ioniques",
+              "etapes": [
+                "Vérifier le gradient de $Cl^-$ : $[Cl^-]_{\\text{ext}} \\gg [Cl^-]_{\\text{int}}$, donc l'ouverture des canaux $Cl^-$ provoque une ENTRÉE de charges négatives.",
+                "Conclure que l'intérieur devient plus négatif ($-70\\text{ mV} \\to -78\\text{ mV}$) : c'est une hyperpolarisation (PPSI)."
+              ]
+            },
+            "exemple_resolu": {
+              "titre": "Action de la strychnine (poison bloquant les récepteurs à glycine)",
+              "enonce": "La strychnine bloque spécifiquement les récepteurs à la glycine des synapses inhibitrices de la moelle épinière. Expliquer pourquoi une intoxication à la strychnine provoque de violentes convulsions musculaires généralisées.",
+              "etapes": [
+                "Dans la moelle épinière, les interneurones inhibiteurs à glycine génèrent des PPSI qui freinent en permanence l'activité des motoneurones.",
+                "En bloquant les récepteurs à glycine, la strychnine supprime tous ces PPSI : les PPSE ne sont plus contrecarrés et les motoneurones déchargent de façon incontrôlée, déclenchant des contractions tétaniques généralisées."
+              ],
+              "conclusion": "L'inhibition synaptique est aussi indispensable que l'excitation à l'équilibre du système nerveux."
+            },
+            "attention": {
+              "titre": "Ne pas confondre hyperpolarisation du PA et PPSI",
+              "contenu": "L'hyperpolarisation qui suit un PA sur un axone est due à la fermeture lente des canaux $K^+$ VOLTAGE-dépendants ; un PPSI sur une dendrite ou un soma est dû à l'ouverture de canaux $Cl^-$ (ou $K^+$) CHIMIO-dépendants par un neurotransmetteur inhibiteur."
+            }
           }
-        ],
-        "formules": [
-          "V_{m} = \\sum PPSE + \\sum PPSI"
+        ]
+      },
+      {
+        "titre": "3. Propriétés intégratrices du neurone : sommation spatiale et temporelle",
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "Sommation spatiale et sommation temporelle",
+            "explication_complete": [
+              "Dans le système nerveux central, un même neurone postsynaptique (par exemple un motoneurone de la moelle épinière) reçoit simultanément des milliers de synapses (certaines excitatrices, d'autres inhibitrices) sur ses dendrites et son corps cellulaire. Chacune produit un petit PPS (PPSE ou PPSI) qui se propage passivement jusqu'au cône d'émergence de l'axone (seule zone riche en canaux $Na^+$ voltage-dépendants où peut naître un PA).",
+              "Le neurone postsynaptique réalise en permanence la somme algébrique de tous ces signaux reçus : c'est l'intégration neuronale. Elle s'effectue selon deux modalités complémentaires :",
+              "1. La sommation SPATIALE : c'est l'addition des PPS (PPSE et/ou PPSI) arrivant SIMULTANÉMENT au niveau de PLUSIEURS synapses différentes situées sur le même neurone. Par exemple, si la synapse excitatrice $E_1$ donne $+9\\text{ mV}$ (insuffisant) et la synapse excitatrice $E_2$ donne $+9\\text{ mV}$ (insuffisant), leur activation simultanée produit $+18\\text{ mV}$ ($-70 + 18 = -52\\text{ mV} > -55\\text{ mV}$) → naissance d'un PA ! En revanche, si une synapse inhibitrice $I_1$ ($-8\\text{ mV}$) s'active en même temps que $E_1$ et $E_2$, la somme vaut $+9 + 9 - 8 = +10\\text{ mV}$ ($-60\\text{ mV} < -55\\text{ mV}$) → aucun PA !",
+              "2. La sommation TEMPORELLE : c'est l'addition de plusieurs PPSE (ou PPSI) générés au niveau d'UNE MÊME synapse par une salve de PA présynaptiques très rapprochés dans le temps (le second PPSE arrive avant que le premier ne soit retombé à $-70\\text{ mV}$, de sorte que leurs amplitudes s'additionnent jusqu'à franchir le seuil de $-55\\text{ mV}$)."
+            ],
+            "formules": [
+              "V_{\\text{cône}} = PR + \\sum \\text{PPSE} + \\sum \\text{PPSI} \\quad \\Longrightarrow \\quad \\text{PA si et seulement si } V_{\\text{cône}} \\ge V_{\\text{seuil}} (-55\\text{ mV})"
+            ],
+            "tableau": {
+              "titre": "Comparaison entre sommation spatiale et sommation temporelle",
+              "colonnes": [
+                "Type de sommation",
+                "Condition de déclenchement",
+                "Mécanisme"
+              ],
+              "lignes": [
+                [
+                  "Sommation spatiale",
+                  "Plusieurs synapses différentes activées simultanément",
+                  "Addition algébrique des PPSE et PPSI provenant de différents points du soma/dendrites"
+                ],
+                [
+                  "Sommation temporelle",
+                  "Une même synapse activée par plusieurs PA très rapprochés",
+                  "Cumul des PPS successifs avant le retour au potentiel de repos"
+                ]
+              ]
+            },
+            "methode": {
+              "titre": "Résoudre un calcul d'intégration neuronale au BAC",
+              "etapes": [
+                "Relever le potentiel de repos ($PR$, ex. $-70\\text{ mV}$) et le potentiel seuil ($V_{\\text{seuil}}$, ex. $-55\\text{ mV}$, soit un écart minimal de $+15\\text{ mV}$).",
+                "Faire la somme algébrique des variations : compter positivement chaque PPSE et négativement chaque PPSI.",
+                "Comparer $V_{\\text{résultant}} = PR + \\sum \\Delta V$ à $V_{\\text{seuil}}$ : si $V_{\\text{résultant}} \\ge V_{\\text{seuil}}$, un PA naît au cône d'émergence et se propage sur l'axone ; sinon, aucun PA."
+              ]
+            },
+            "exemple_resolu": {
+              "titre": "Intégration sur un motoneurone recevant trois afférences (E1, E2 et I)",
+              "enonce": "Un motoneurone $M$ ($PR = -70\\text{ mV}$, seuil $= -55\\text{ mV}$) reçoit trois synapses : $E_1$ ($+10\\text{ mV}$), $E_2$ ($+8\\text{ mV}$) et $I$ ($-6\\text{ mV}$). Prévoir s'il y a naissance d'un PA dans les trois cas : (a) $E_1$ seule ; (b) $E_1 + E_2$ simultanément ; (c) $E_1 + E_2 + I$ simultanément.",
+              "etapes": [
+                "(a) $E_1$ seule : $V = -70 + 10 = -60\\text{ mV} < -55\\text{ mV}$ → aucun PA.",
+                "(b) $E_1 + E_2$ : $V = -70 + 10 + 8 = -52\\text{ mV} \\ge -55\\text{ mV}$ → naissance d'un PA par sommation spatiale.",
+                "(c) $E_1 + E_2 + I$ : $V = -70 + 10 + 8 - 6 = -58\\text{ mV} < -55\\text{ mV}$ → le PPSI neutralise l'excitation : aucun PA."
+              ],
+              "conclusion": "Le motoneurone agit comme un véritable calculateur analogique qui intègre en permanence excitations et inhibitions."
+            },
+            "attention": {
+              "titre": "Les PA ne s'additionnent pas, seuls les PPS se somment !",
+              "contenu": "Seuls les potentiels locaux (PPSE et PPSI) peuvent s'additionner par sommation spatiale et temporelle ; une fois le PA déclenché au cône d'émergence, il est tout ou rien."
+            }
+          },
+          {
+            "numero": "3.2",
+            "titre": "Rôle du cône d'émergence et codage en sortie",
+            "explication_complete": [
+              "Pourquoi la décision finale (naissance ou non d'un PA) se prend-elle précisément au niveau du cône d'émergence (segment initial de l'axone) ? Parce que la membrane des dendrites et du corps cellulaire est riche en canaux CHIMIO-dépendants (récepteurs aux neurotransmetteurs) mais pauvre en canaux $Na^+$ voltage-dépendants, tandis que le cône d'émergence possède la plus forte densité de canaux $Na^+$ voltage-dépendants de tout le neurone (seuil le plus bas, vers $-55\\text{ mV}$).",
+              "De plus, si la dépolarisation résultante au cône d'émergence dépasse largement le seuil (par exemple $-40\\text{ mV}$ au lieu de $-54\\text{ mV}$), elle ne produit pas un PA plus grand, mais elle déclenche un TRAIN de potentiels d'action dont la fréquence est d'autant plus élevée que la dépolarisation résultante est forte. Le neurone postsynaptique convertit ainsi une somme complexe de PPSE et PPSI en une nouvelle fréquence de PA envoyée sur son axone."
+            ],
+            "formules": [
+              "\\text{Cône d'émergence} : \\text{Intégration (PPSE + PPSI)} \\longrightarrow \\text{Nouvelle fréquence de PA sur l'axone}"
+            ],
+            "tableau": {
+              "titre": "Répartition des canaux ioniques le long d'un neurone",
+              "colonnes": [
+                "Région du neurone",
+                "Canaux dominants",
+                "Signal électrique généré"
+              ],
+              "lignes": [
+                [
+                  "Dendrites et corps cellulaire",
+                  "Canaux chimio-dépendants (récepteurs)",
+                  "PPSE et PPSI (sommables)"
+                ],
+                [
+                  "Cône d'émergence (segment initial)",
+                  "Très forte densité de CVD Na+",
+                  "Décision tout ou rien : naissance des PA"
+                ],
+                [
+                  "Axone (nœuds de Ranvier)",
+                  "CVD Na+ et CVD K+",
+                  "Propagation des PA sans décrément"
+                ],
+                [
+                  "Bouton synaptique",
+                  "Canaux Ca2+ voltage-dépendants",
+                  "Entrée de Ca2+ → exocytose du neurotransmetteur"
+                ]
+              ]
+            },
+            "methode": {
+              "titre": "Expliquer le rôle intégrateur du neurone en conclusion de devoir",
+              "etapes": [
+                "Rappeler la convergence synaptique (milliers de synapses excitatrices et inhibitrices sur un même neurone).",
+                "Préciser que le cône d'émergence réalise la sommation spatiale et temporelle des PPSE/PPSI et décide de l'émission (et de la fréquence) des PA sortants."
+              ]
+            },
+            "exemple_resolu": {
+              "titre": "Influence de la distance d'une synapse au cône d'émergence",
+              "enonce": "Sur un même motoneurone, une synapse inhibitrice $I$ située directement sur le corps cellulaire près du cône d'émergence est beaucoup plus efficace qu'une synapse excitatrice $E$ située au bout d'une longue dendrite. Pourquoi ?",
+              "etapes": [
+                "Les PPSE et PPSI sont des potentiels locaux qui s'amortissent avec la distance (conduction passive avec décrément).",
+                "Le PPSE né loin sur une dendrite arrive très affaibli au cône d'émergence, alors que le PPSI né juste à côté du cône d'émergence conserve presque toute son amplitude."
+              ],
+              "conclusion": "La position anatomique d'une synapse sur le neurone module fortement son poids dans l'intégration finale."
+            },
+            "attention": {
+              "titre": "Ne pas confondre sommation temporelle et tétanos musculaire",
+              "contenu": "La sommation temporelle synaptique additionne des PPSE sur un neurone avant la naissance du PA ; elle se situe au niveau du soma/cône d'émergence, pas dans le sarcomère musculaire."
+            }
+          }
+        ]
+      },
+      {
+        "titre": "4. Pharmacologie synaptique : drogues, poisons et médicaments",
+        "sous_sections": [
+          {
+            "numero": "4.1",
+            "titre": "Modes d'action des substances agonistes et antagonistes sur la synapse",
+            "explication_complete": [
+              "La synapse chimique est le point le plus vulnérable — et la cible privilégiée — des médicaments neurologiques, des venins animaux et des drogues psychoactives. Toute molécule extérieure capable de modifier le fonctionnement synaptique agit sur l'une des étapes précises de la transmission :",
+              "1. Agonistes (miment le neurotransmetteur) : possèdent une structure spatiale proche du neurotransmetteur naturel, se fixent sur ses récepteurs postsynaptiques et les activent (exemple : la nicotine imite l'acétylcholine ; la morphine et l'héroïne imitent les endorphines naturelles antidouleur ; les benzodiazépines amplifient l'effet inhibiteur du GABA).",
+              "2. Antagonistes (bloquent le récepteur sans l'activer) : se fixent sur le récepteur postsynaptique à la place du neurotransmetteur et empêchent son ouverture (exemple : le curare et le venin de cobra/mamba bloquent les récepteurs à acétylcholine de la plaque motrice → paralysie flasque pouvant entraîner l'asphyxie).",
+              "3. Modificateurs de la libération présynaptique : la toxine botulique (botulisme) bloque l'exocytose de l'acétylcholine → paralysie flasque ; à l'inverse, la toxine tétanique bloque l'exocytose de la glycine dans les synapses inhibitrices de la moelle → contractures musculaires permanentes (tétanos).",
+              "4. Inhibiteurs de la recapture ou de la dégradation : la cocaïne et les amphétamines bloquent la recapture de la dopamine dans le circuit de la récompense (euphorie artificielle puis dépendance sévère) ; certains insecticides organophosphorés et gaz neurotoxiques inhibent l'acétylcholinestérase (accumulation toxique d'acétylcholine)."
+            ],
+            "formules": [
+              "\\text{Agoniste} \\implies \\text{Active le récepteur (mime le NT)} \\quad | \\quad \\text{Antagoniste} \\implies \\text{Bloque le récepteur (empêche le NT d'agir)}"
+            ],
+            "tableau": {
+              "titre": "Cibles synaptiques de substances classiques étudiées au BAC SVT",
+              "colonnes": [
+                "Substance",
+                "Synapse / Cible",
+                "Mécanisme précis",
+                "Effet physiologique"
+              ],
+              "lignes": [
+                [
+                  "Curare / Venin de cobra",
+                  "Plaque motrice (récepteur ACh)",
+                  "Antagoniste : bloque le récepteur ACh",
+                  "Paralysie musculaire flasque"
+                ],
+                [
+                  "Toxine botulique",
+                  "Bouton présynaptique (ACh)",
+                  "Empêche l'exocytose des vésicules",
+                  "Paralysie flasque"
+                ],
+                [
+                  "Toxine tétanique",
+                  "Synapse inhibitrice (glycine)",
+                  "Empêche l'exocytose de glycine",
+                  "Contractions spasmodiques (tétanos)"
+                ],
+                [
+                  "Morphine / Endorphines",
+                  "Synapses de la douleur",
+                  "Agoniste des récepteurs opioïdes (inhibe la transmission douloureuse)",
+                  "Analgésie (suppression de la douleur)"
+                ],
+                [
+                  "Cocaïne",
+                  "Synapses dopaminergiques",
+                  "Bloque la recapture de dopamine",
+                  "Stimulation excessive du circuit de récompense → dépendance"
+                ]
+              ]
+            },
+            "methode": {
+              "titre": "Exploiter un document sur une drogue ou un venin au BAC",
+              "etapes": [
+                "Identifier sur le schéma ou le texte à quelle étape exacte (1 à 6) agit la molécule : exocytose, fixation sur le récepteur, dégradation enzymatique ou recapture.",
+                "Déterminer si elle AUGMENTE ou BLOQUE l'activité d'une synapse EXCITATRICE ou INHIBITRICE (attention aux doubles négations : bloquer une synapse inhibitrice = surexciter le neurone postsynaptique !).",
+                "En déduire logiquement le symptôme clinique (paralysie, convulsion, analgésie, dépendance)."
+              ]
+            },
+            "exemple_resolu": {
+              "titre": "Mécanisme d'action du venin de mamba ou de cobra (alpha-bungarotoxine)",
+              "enonce": "Lors d'une morsure de serpent élapidé (cobra) en zone rurale au Sénégal, la neurotoxine du venin provoque rapidement une faiblesse des paupières puis une paralysie respiratoire alors que les nerfs moteurs conduisent toujours des PA normaux et que les muscles répondent encore à une stimulation électrique directe. Localiser le site d'action du venin et expliquer son mécanisme.",
+              "etapes": [
+                "Les nerfs moteurs conduisent normalement et les muscles se contractent s'ils sont stimulés directement : le blocage siège donc obligatoirement à la jonction neuromusculaire (plaque motrice).",
+                "La neurotoxine est un antagoniste compétitif qui se fixe irréversiblement sur les récepteurs postsynaptiques à acétylcholine sans ouvrir le canal $Na^+$.",
+                "L'acétylcholine libérée par le motoneurone ne peut plus déclencher de PPSE ni de contraction du diaphragme → paralysie flasque nécessitant d'urgence un sérum antivenimeux."
+              ],
+              "conclusion": "Le venin bloque les récepteurs postsynaptiques à acétylcholine de la plaque motrice (effet curarisant)."
+            },
+            "attention": {
+              "titre": "Double négation : bloquer une inhibition = exciter !",
+              "contenu": "Si une toxine (tétanos, strychnine) bloque une synapse INHIBITRICE, le neurone postsynaptique n'est plus freiné : il devient hyperactif (convulsions / contractures), et non paralysé !"
+            }
+          },
+          {
+            "numero": "4.2",
+            "titre": "Circuit de la récompense, tolérance et dépendance aux drogues",
+            "explication_complete": [
+              "Dans le cerveau humain, le circuit de la récompense (reliant l'aire tegmentale ventrale au noyau accumbens et au cortex préfrontal) utilise la dopamine comme neurotransmetteur principal. Naturellement, ce circuit procure une sensation de plaisir lors d'activités essentielles à la survie (manger, apprendre, réussir un examen).",
+              "Toutes les drogues addictives (nicotine, cannabis, cocaïne, alcool, amphétamines, opiacés) perturbent ce circuit en provoquant une libération ou une accumulation excessive et artificielle de dopamine dans les fentes synaptiques (soit en bloquant sa recapture comme la cocaïne, soit en levant l'inhibition GABAergique sur les neurones dopaminergiques comme la morphine et le THC du cannabis).",
+              "Face à cet excès répété, le cerveau s'adapte en réduisant le nombre ou la sensibilité de ses récepteurs à la dopamine : c'est le phénomène de tolérance (il faut des doses de plus en plus fortes pour obtenir le même effet). Lorsque la consommation s'arrête, le déficit brutal en dopamine provoque un état de souffrance physique et psychique intense (syndrome de sevrage) qui enferme le consommateur dans la dépendance."
+            ],
+            "formules": [
+              "\\text{Drogues} \\implies \\uparrow\\uparrow [\\text{Dopamine}]_{\\text{fente}} \\implies \\downarrow \\text{Récepteurs} \\implies \\text{Tolérance et Dépendance}"
+            ],
+            "tableau": {
+              "titre": "Effet de trois drogues sur les synapses dopaminergiques",
+              "colonnes": [
+                "Substance",
+                "Cible synaptique directe",
+                "Conséquence sur la dopamine"
+              ],
+              "lignes": [
+                [
+                  "Cocaïne",
+                  "Transporteurs de recapture de la dopamine",
+                  "Accumulation prolongée de dopamine dans la fente"
+                ],
+                [
+                  "Nicotine",
+                  "Récepteurs nicotiniques des neurones dopaminergiques",
+                  "Activation directe et libération accrue de dopamine"
+                ],
+                [
+                  "Morphine / Cannabis (THC)",
+                  "Interneurones inhibiteurs à GABA",
+                  "Inhibition de l'inhibiteur → libération massive de dopamine"
+                ]
+              ]
+            },
+            "methode": {
+              "titre": "Expliquer la dépendance en éducation à la santé / BAC SVT",
+              "etapes": [
+                "Citer le circuit de la récompense et le rôle central de la dopamine.",
+                "Montrer comment la substance détourne la transmission synaptique (blocage de recapture ou levée d'inhibition).",
+                "Relier l'adaptation postsynaptique (baisse des récepteurs) à la tolérance et au syndrome de sevrage."
+              ]
+            },
+            "exemple_resolu": {
+              "titre": "Mécanisme indirect de la morphine sur les neurones dopaminergiques",
+              "enonce": "Des interneurones à GABA inhibent en permanence les neurones dopaminergiques du circuit de la récompense. La morphine se fixe sur des récepteurs inhibiteurs portés par ces interneurones à GABA. Quel est l'effet final de la morphine sur la libération de dopamine ?",
+              "etapes": [
+                "La morphine inhibe les interneurones à GABA, qui libèrent donc moins de GABA.",
+                "Les neurones dopaminergiques ne sont plus inhibés (levée d'inhibition) : leur activité augmente fortement et ils libèrent une grande quantité de dopamine dans le noyau accumbens."
+              ],
+              "conclusion": "Par double inhibition (inhiber un inhibiteur), la morphine provoque une hyperactivation dopaminergique à l'origine de son fort potentiel addictif."
+            },
+            "attention": {
+              "titre": "Distinguer usage médical contrôlé et toxicomanie",
+              "contenu": "La morphine prescrite à l'hôpital est un antalgique précieux contre les douleurs intenses, mais son usage détourné entraîne rapidement tolérance, dépendance et risque d'overdose respiratoire."
+            }
+          }
         ]
       }
     ],
@@ -77849,630 +81885,1962 @@ export const GENERATED_CHAPTERS_RAW = [
       {
         "numero": 1,
         "type": "Application",
-        "titre": "Analyse d'une expérience de micro-injection de calcium",
-        "enonce": "Dans un laboratoire de physiologie à Dakar, on réalise une expérience sur une synapse géante. On bloque l'arrivée des potentiels d'action présynaptiques par application de tétrodotoxine (TTX). On procède ensuite à une micro-injection directe d'ions $Ca^{2+}$ dans le cytoplasme du bouton présynaptique. On observe la libération du neurotransmetteur dans la fente synaptique. Interpréter cette observation.",
+        "titre": "Étapes de la transmission synaptique et rôle du Ca2+",
+        "enonce": "On étudie une synapse neuro-neuronique excitatrice à acétylcholine.\n1. Citer dans l'ordre chronologique les 6 étapes de la transmission du message nerveux de l'élément présynaptique à l'élément postsynaptique.\n2. Quel est le rôle précis des ions $Ca^{2+}$ dans ce mécanisme ?\n3. Expliquer pourquoi la transmission chimique est toujours unidirectionnelle et introduit un délai synaptique.",
         "corrige_etapes": [
-          "L'application de TTX bloque les canaux sodium voltage-dépendants et empêche la propagation du potentiel d'action dans le bouton présynaptique.",
-          "Normalement, l'entrée de $Ca^{2+}$ est consécutive à la dépolarisation liée au PA.",
-          "La micro-injection directe de $Ca^{2+}$ contourne l'étape électrique et rétablit artificiellement une forte concentration intracellulaire en calcium.",
-          "L'observation de la libération du neurotransmetteur prouve que l'ion $Ca^{2+}$ est l'agent direct indispensable et suffisant pour déclencher l'exocytose des vésicules synaptiques, indépendamment du potentiel d'action."
+          "1. (1) Arrivée du PA au bouton présynaptique ; (2) ouverture des canaux $Ca^{2+}$ voltage-dépendants et entrée de $Ca^{2+}$ ; (3) migration et exocytose des vésicules d'acétylcholine dans la fente ; (4) diffusion et fixation de l'acétylcholine sur ses récepteurs postsynaptiques ; (5) ouverture des canaux $Na^+$ chimio-dépendants et naissance d'un PPSE ; (6) hydrolyse rapide de l'acétylcholine par l'acétylcholinestérase et recapture de la choline.",
+          "2. L'entrée de $Ca^{2+}$ dans le bouton présynaptique déclenche la fusion des vésicules synaptiques avec la membrane (exocytose).",
+          "3. L'unidirectionnalité résulte de l'asymétrie structurale (vésicules uniquement en présynaptique, récepteurs uniquement en postsynaptique). Le délai synaptique ($0{,}5$–$1\\text{ ms}$) correspond au temps nécessaire à l'exocytose, la diffusion dans la fente et l'ouverture des canaux postsynaptiques."
         ],
-        "necessite_schema": false
+        "necessite_schema": true,
+        "description_schema": "Schéma ultrastructural annoté d'une synapse chimique indiquant les 6 étapes numérotées."
       },
       {
         "numero": 2,
-        "type": "Approfondissement",
-        "titre": "Étude de la sommation spatio-temporelle à Thiès",
-        "enonce": "Un chercheur étudie un motoneurone recevant des informations de deux synapses excitatrices $S_1$ et $S_2$ et d'une synapse inhibitrice $S_3$. La stimulation isolée de $S_1$ produit un PPSE de $+8\\ \\text{mV}$. La stimulation simultanée de $S_1$ et $S_2$ produit un PPSE global de $+15\\ \\text{mV}$. La stimulation de $S_3$ produit un PPSI de $-6\\ \\text{mV}$. Le seuil d'excitabilité du neurone est fixé à $+10\\ \\text{mV}$ par rapport au potentiel de repos.",
+        "type": "Application",
+        "titre": "PPSE, PPSI et sommations spatiale et temporelle",
+        "enonce": "Un motoneurone $M$ ($PR = -70\\text{ mV}$, seuil $= -55\\text{ mV}$) est connecté à trois neurones présynaptiques $N_1$, $N_2$ et $N_3$. Des stimulations isolées donnent sur $M$ : $N_1 \\to -61\\text{ mV}$ ; $N_2 \\to -63\\text{ mV}$ ; $N_3 \\to -76\\text{ mV}$.\n1. Préciser la nature (excitatrice ou inhibitrice) de chaque synapse et l'ion principalement impliqué.\n2. Y a-t-il naissance d'un PA sur l'axone de $M$ si l'on stimule simultanément : (a) $N_1$ et $N_2$ ? (b) $N_1$, $N_2$ et $N_3$ ?\n3. Comment obtenir un PA en ne stimulant QUE $N_1$ ?",
         "corrige_etapes": [
-          "Calculer l'effet combiné des stimulations $S_1$ et $S_2$ : Somme des PPSE = $+15\\ \\text{mV}$.",
-          "Ajouter l'effet de la stimulation inhibitrice $S_3$ : $+15\\ \\text{mV} + (-6\\ \\text{mV}) = +9\\ \\text{mV}$.",
-          "Comparer la valeur obtenue au seuil d'excitabilité : $+9\\ \\text{mV} < +10\\ \\text{mV}$.",
-          "Conclure : Le seuil n'étant pas atteint, le motoneurone ne générera pas de potentiel d'action."
+          "1. $N_1$ ($+9\\text{ mV}$) et $N_2$ ($+7\\text{ mV}$) créent des PPSE → synapses EXCITATRICES (entrée de $Na^+$). $N_3$ ($-6\\text{ mV}$) crée un PPSI → synapse INHIBITRICE (entrée de $Cl^-$ ou sortie de $K^+$).",
+          "2. (a) $N_1 + N_2$ : $V = -70 + 9 + 7 = -54\\text{ mV} \\ge -55\\text{ mV}$ → OUI, naissance d'un PA (sommation spatiale). (b) $N_1 + N_2 + N_3$ : $V = -70 + 9 + 7 - 6 = -60\\text{ mV} < -55\\text{ mV}$ → NON, aucun PA.",
+          "3. En stimulant $N_1$ par deux ou plusieurs chocs très rapprochés dans le temps, les PPSE successifs s'additionnent par sommation TEMPORELLE ($-70 + 9 + 9 = -52\\text{ mV} \\ge -55\\text{ mV}$) et déclenchent un PA."
         ],
         "necessite_schema": false
       },
       {
         "numero": 3,
-        "type": "Sujet_Examen",
-        "titre": "Effet du curare sur la transmission neuromusculaire",
-        "enonce": "Au cours d'une séance de travaux pratiques dans un lycée de Saint-Louis, on étudie l'effet du curare, une substance végétale utilisée traditionnellement pour empoisonner les flèches. Après administration de curare sur une préparation neuromusculaire, la stimulation du nerf moteur provoque bien un potentiel d'action dans l'axone, mais aucune contraction du muscle squelettique n'est enregistrée. Expliquer le mode d'action du curare en vous basant sur les mécanismes de la synapse chimique.",
+        "type": "Approfondissement",
+        "titre": "Expériences de micro-injection sur une synapse géante",
+        "enonce": "On injecte par micropipette de l'acétylcholine (ACh) au niveau d'une synapse neuromusculaire dans trois conditions :\n- Expérience 1 : injection d'ACh dans la fente synaptique → naissance d'un PPSE puis contraction musculaire.\n- Expérience 2 : injection d'ACh directement à l'intérieur de la fibre musculaire → aucune réponse.\n- Expérience 3 : injection d'ACh dans la fente en présence de curare → aucune réponse.\nExpliquer rigoureusement chacune des trois expériences.",
         "corrige_etapes": [
-          "Constater que le potentiel d'action se propage normalement dans le nerf (la conduction axonique n'est pas altérée).",
-          "Analyser l'absence de contraction musculaire : le problème se situe au niveau de la synapse neuromusculaire (plaque motrice).",
-          "Identifier la cible du curare : il s'agit d'un antagoniste compétitif des récepteurs à l'acétylcholine situés sur la membrane postsynaptique du muscle.",
-          "Conclure : Le curare se fixe sur ces récepteurs sans induire l'ouverture des canaux ioniques, empêchant l'acétylcholine de s'y fixer et bloquant ainsi la genèse du PPSE postsynaptique indispensable à la contraction musculaire."
+          "1. Expérience 1 : l'ACh injectée dans la fente imite la libération présynaptique ; elle se fixe sur les récepteurs postsynaptiques externes, ouvre les canaux $Na^+$ et déclenche un PPSE puis la contraction.",
+          "2. Expérience 2 : aucune réponse car les sites de fixation de l'ACh sont portés exclusivement sur la face EXTERNE de la membrane postsynaptique (l'ACh n'agit pas de l'intérieur).",
+          "3. Expérience 3 : le curare est un antagoniste compétitif qui occupe les récepteurs à ACh sans les ouvrir, empêchant l'ACh de se fixer et bloquant ainsi la naissance du PPSE."
         ],
-        "necessite_schema": true,
-        "description_schema": "Schéma annoté comparant la fixation normale de l'acétylcholine sur ses récepteurs et le blocage concurrentiel par les molécules de curare au niveau de la fente synaptique."
+        "necessite_schema": false
       },
       {
         "numero": 4,
-        "type": "Application",
-        "titre": "Calcul du délai synaptique",
-        "enonce": "Lors de la transmission d'un message nerveux à travers une chaîne synaptique comportant 3 synapses successives, on mesure un temps total de latence de $3\\ \\text{ms}$ entre l'excitation du premier neurone et la réponse du dernier neurone. Sachant que la conduction le long des axones prend au total $1,2\\ \\text{ms}$, calculez la valeur du délai synaptique moyen pour une synapse.",
+        "type": "Approfondissement",
+        "titre": "Toxine botulique vs toxine tétanique",
+        "enonce": "Deux bactéries du genre Clostridium produisent des neurotoxines qui empêchent toutes les deux l'exocytose des vésicules synaptiques, mais provoquent des symptômes cliniques exactement opposés : la toxine botulique provoque une paralysie flasque (muscles mous), tandis que la toxine tétanique provoque une paralysie spastique (contractures violentes permanentes).\nExpliquer ce paradoxe apparent en précisant la nature des synapses ciblées par chaque toxine.",
         "corrige_etapes": [
-          "Isoler le temps total imputable aux transmissions synaptiques : $Temps_{synapses} = Temps_{total} - Temps_{conduction}$.",
-          "Effectuer le calcul : $3\\ \\text{ms} - 1,2\\ \\text{ms} = 1,8\\ \\text{ms}$.",
-          "Calculer le délai moyen pour une seule synapse en divisant par le nombre de synapses (3) : $1,8\\ \\text{ms} / 3 = 0,6\\ \\text{ms}$.",
-          "Conclure : Le délai synaptique moyen est de $0,6\\ \\text{ms}$ par synapse, ce qui correspond au temps nécessaire pour l'exocytose, la diffusion et la fixation du neurotransmetteur."
+          "La toxine botulique agit en périphérie sur les synapses neuromusculaires (synapses EXCITATRICES à acétylcholine) : en bloquant l'exocytose d'ACh, elle empêche toute contraction musculaire → paralysie flasque.",
+          "La toxine tétanique remonte dans la moelle épinière et agit sur les interneurones INHIBITEURS (synapses à glycine/GABA) qui freinent les motoneurones : en bloquant l'exocytose de glycine, elle supprime les PPSI, laissant les motoneurones décharger sans frein → contractures permanentes (tétanos)."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 5,
+        "type": "Sujet_Examen",
+        "titre": "Type BAC S2 — Maîtrise des connaissances : transmission synaptique et intégration",
+        "enonce": "Partie I — Maîtrise des connaissances (Type BAC S2, 6 points).\nLes neurones communiquent entre eux au niveau des synapses chimiques et intègrent en permanence de multiples messages.\nDans un exposé clair et structuré, illustré par un schéma annoté d'une synapse chimique :\n1. Expliquer les mécanismes permettant la transmission d'un message nerveux au niveau d'une synapse chimique excitatrice.\n2. Montrer comment un neurone postsynaptique intègre les messages excitateurs et inhibiteurs qu'il reçoit pour élaborer une réponse adaptée.",
+        "corrige_etapes": [
+          "Introduction : Définir la synapse chimique, souligner son rôle de relais unidirectionnel et de site d'intégration, et annoncer le plan.",
+          "I. Mécanisme de la transmission synaptique excitatrice : Schéma ultrastructural annoté (bouton présynaptique, mitochondries, vésicules, canaux Ca2+, fente 20–50 nm, récepteurs postsynaptiques). Décrire les 6 étapes : PA → entrée de Ca2+ → exocytose du NT (codage en concentration) → fixation sur récepteurs postsynaptiques → entrée de Na+ (PPSE) → dégradation enzymatique ou recapture.",
+          "II. Intégration neuronale : Distinguer PPSE (dépolarisation, entrée Na+) et PPSI (hyperpolarisation, entrée Cl- / sortie K+). Expliquer la sommation spatiale (plusieurs synapses simultanées) et la sommation temporelle (salve de PA sur une même synapse) au niveau du cône d'émergence. Si $V_{\\text{cône}} \\ge -55\\text{ mV}$, naissance d'un train de PA dont la fréquence traduit la résultante de l'intégration.",
+          "Conclusion : La synapse chimique est bien plus qu'un simple relais : c'est un véritable centre de traitement de l'information nerveuse."
+        ],
+        "necessite_schema": true,
+        "description_schema": "Schéma d'une synapse chimique + schéma d'un motoneurone intégrant PPSE et PPSI."
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Type BAC S2 — Exploitation de documents : mode d'action de la cocaïne",
+        "enonce": "Partie II — Compétences méthodologiques (Type BAC S2).\nDans le cerveau, des neurones à dopamine libèrent leur neurotransmetteur dans la fente synaptique lors d'une stimulation, puis la dopamine est normalement recapturée en moins de $0{,}5\\text{ s}$ par des transporteurs membranaires présynaptiques.\nOn mesure la concentration de dopamine dans la fente synaptique (en unités arbitraires) après stimulation :\n- Sans cocaïne : pic à $10\\text{ u.a.}$ à $t = 0{,}1\\text{ s}$, retour à $0\\text{ u.a.}$ à $t = 0{,}5\\text{ s}$ ; fréquence sur le neurone postsynaptique $= 15\\text{ PA/s}$.\n- Avec cocaïne : pic à $28\\text{ u.a.}$ à $t = 0{,}2\\text{ s}$, reste $> 15\\text{ u.a.}$ pendant plus de $4\\text{ s}$ ; fréquence sur le neurone postsynaptique $= 65\\text{ PA/s}$.\n1. Analyser l'effet de la cocaïne sur la concentration de dopamine dans la fente et sur la réponse postsynaptique.\n2. En déduire le mécanisme d'action moléculaire de la cocaïne.\n3. Expliquer comment la consommation répétée de cocaïne conduit à la tolérance et à la dépendance.",
+        "corrige_etapes": [
+          "1. En présence de cocaïne, la concentration maximale de dopamine dans la fente presque triple ($28$ vs $10\\text{ u.a.}$), persiste plus de 8 fois plus longtemps ($> 4\\text{ s}$ vs $0{,}5\\text{ s}$), et la fréquence de décharge du neurone postsynaptique passe de $15$ à $65\\text{ PA/s}$.",
+          "2. La cocaïne se fixe sur les transporteurs membranaires présynaptiques de la dopamine et bloque sa recapture : la dopamine s'accumule alors durablement dans la fente et stimule excessivement les récepteurs postsynaptiques.",
+          "3. Pour compenser cette stimulation excessive chronique, le neurone postsynaptique diminue le nombre de ses récepteurs à la dopamine (tolérance : besoin d'augmenter les doses). À l'arrêt, la stimulation naturelle devient insuffisante, créant un manque intense (dépendance)."
         ],
         "necessite_schema": false
       }
     ],
     "quiz": [
       {
-        "question": "Quel est le rôle principal des ions calcium ($Ca^{2+}$) dans le bouton synaptique ?",
-        "options": [
-          "Générer le potentiel de repos",
-          "Provoquer l'exocytose des vésicules synaptiques",
-          "Ouvrir les canaux sodium de l'axone",
-          "Détruire l'acétylcholine"
+        "question": "Quelle est la largeur moyenne de la fente synaptique d'une synapse chimique ?",
+        "choices": [
+          "20 à 50 nanomètres",
+          "20 à 50 millimètres",
+          "1 centimètre",
+          "0 nm (contact direct)"
         ],
-        "correctIndex": 1,
-        "explanation": "L'entrée massive de $Ca^{2+}$ par des canaux voltage-dépendants lors de l'arrivée du PA déclenche la fusion des vésicules synaptiques avec la membrane présynaptique."
+        "answerIndex": 0,
+        "explanation": "La fente synaptique est un espace microscopique de $20$ à $50\\text{ nm}$, visible uniquement au microscope électronique."
       },
       {
-        "question": "Qu'est-ce qu'un PPSE (Potentiel PostSynaptique Excitateur) ?",
-        "options": [
-          "Une hyperpolarisation de la membrane postsynaptique",
-          "Une dépolarisation locale de la membrane postsynaptique",
-          "Un potentiel d'action axonal",
-          "La destruction du neurotransmetteur"
+        "question": "Qu'est-ce qui impose le sens unique de transmission dans une synapse chimique ?",
+        "choices": [
+          "La gravité",
+          "La présence de vésicules uniquement en présynaptique et de récepteurs uniquement en postsynaptique",
+          "La gaine de myéline dans la fente",
+          "La taille du noyau"
         ],
-        "correctIndex": 1,
-        "explanation": "Le PPSE correspond à une dépolarisation locale due à l'entrée d'ions positifs (comme $Na^+$) favorisant l'atteinte du seuil d'excitabilité."
+        "answerIndex": 1,
+        "explanation": "L'asymétrie ultrastructurale de la synapse chimique garantit sa polarisation fonctionnelle."
       },
       {
-        "question": "Quelle est la nature de la fente synaptique dans une synapse chimique ?",
-        "options": [
-          "Un espace cytoplasmique continu",
-          "Une jonction communicante directe",
-          "Un espace intercellulaire rempli de liquide interstitiel",
-          "Une gaine de myéline"
+        "question": "Quel phénomène déclenche l'entrée d'ions Ca2+ dans le bouton présynaptique ?",
+        "choices": [
+          "La destruction des mitochondries",
+          "La migration et l'exocytose des vésicules de neurotransmetteurs",
+          "La fermeture de la fente synaptique",
+          "L'entrée de Na+ dans le noyau"
         ],
-        "correctIndex": 2,
-        "explanation": "La fente synaptique est un espace physique séparant les deux membranes cellulaires et baignant dans le liquide extracellulaire."
+        "answerIndex": 1,
+        "explanation": "Les ions $Ca^{2+}$ provoquent la fusion des vésicules synaptiques avec la membrane présynaptique (exocytose)."
       },
       {
-        "question": "Comment qualifie-t-on la sommation qui implique des stimulations simultanées de plusieurs synapses différentes ?",
-        "options": [
-          "Sommation temporelle",
-          "Sommation spatiale",
-          "Sommation axonique",
-          "Sommation rétrograde"
+        "question": "Comment est codée l'intensité du message nerveux au niveau de la fente synaptique ?",
+        "choices": [
+          "En fréquence de PA",
+          "En concentration (quantité) de neurotransmetteurs libérés",
+          "En vitesse de conduction",
+          "En épaisseur de myéline"
         ],
-        "correctIndex": 1,
-        "explanation": "La sommation spatiale additionne les potentiels postsynaptiques générés en des points différents de la membrane du neurone."
+        "answerIndex": 1,
+        "explanation": "Plus la fréquence des PA présynaptiques est élevée, plus la quantité de neurotransmetteur exocytée est grande."
       },
       {
-        "question": "Quel enzyme assure l'inactivation de l'acétylcholine dans la fente synaptique ?",
-        "options": [
-          "L'ATP synthase",
-          "L'amynase",
-          "L'acétylcholinestérase",
-          "La DNA polymérase"
+        "question": "L'ouverture de canaux Na+ chimio-dépendants sur la membrane postsynaptique provoque :",
+        "choices": [
+          "Un PPSI (hyperpolarisation)",
+          "Un PPSE (dépolarisation)",
+          "Une inactivation définitive",
+          "Une recapture du neurotransmetteur"
         ],
-        "correctIndex": 2,
-        "explanation": "L'acétylcholinestérase hydrolyse rapidement l'acétylcholine en choline et acétate pour stopper le signal."
+        "answerIndex": 1,
+        "explanation": "L'entrée d'ions $Na^+$ dépolarise la membrane postsynaptique, générant un PPSE."
       },
       {
-        "question": "Quel effet provoque un PPSI sur le neurone postsynaptique ?",
-        "options": [
-          "Une hyperpolarisation",
-          "Une dépolarisation",
-          "Un maintien du potentiel de repos",
-          "Une accélération du PA"
+        "question": "Quel neurotransmetteur est le principal médiateur INHIBITEUR de l'encéphale ?",
+        "choices": [
+          "Le glutamate",
+          "Le GABA",
+          "L'adrénaline",
+          "L'insuline"
         ],
-        "correctIndex": 0,
-        "explanation": "Le PPSI (Potentiel PostSynaptique Inhibiteur) entraîne une hyperpolarisation qui éloigne le potentiel de membrane du seuil de déclenchement."
+        "answerIndex": 1,
+        "explanation": "Le GABA (acide gamma-aminobutyrique) ouvre des canaux $Cl^-$ et génère des PPSI."
+      },
+      {
+        "question": "Quelle est l'action de l'acétylcholinestérase dans la fente synaptique ?",
+        "choices": [
+          "Synthétiser l'acétylcholine",
+          "Hydrolyser rapidement l'acétylcholine pour interrompre la stimulation",
+          "Ouvrir les canaux Ca2+",
+          "Bloquer les récepteurs au GABA"
+        ],
+        "answerIndex": 1,
+        "explanation": "Elle dégrade l'acétylcholine en acétate et choline afin que la synapse puisse répondre à de nouveaux messages."
+      },
+      {
+        "question": "Qu'appelle-t-on sommation SPATIALE ?",
+        "choices": [
+          "L'addition de PPS issus de plusieurs synapses différentes activées simultanément",
+          "L'addition de PPS successifs sur une même synapse",
+          "La multiplication des neurones",
+          "La conduction saltatoire"
+        ],
+        "answerIndex": 0,
+        "explanation": "La sommation spatiale additionne algébriquement les PPSE et PPSI arrivant en même temps depuis plusieurs synapses distinctes."
+      },
+      {
+        "question": "Un neurone (PR = -70 mV, seuil = -55 mV) reçoit simultanément deux PPSE de +10 mV chacun et un PPSI de -8 mV. Que se passe-t-il ?",
+        "choices": [
+          "Un PA naît car V = -52 mV",
+          "Aucun PA ne naît car V = -58 mV < -55 mV",
+          "Le neurone meurt",
+          "Le PR devient +30 mV"
+        ],
+        "answerIndex": 1,
+        "explanation": "$V = -70 + 10 + 10 - 8 = -58\\text{ mV}$, inférieur au seuil de $-55\\text{ mV}$ : aucun PA."
+      },
+      {
+        "question": "Où naît le potentiel d'action sur le neurone postsynaptique lorsque la sommation dépasse le seuil ?",
+        "choices": [
+          "Dans la fente synaptique",
+          "Au niveau du cône d'émergence (segment initial de l'axone)",
+          "Dans les vésicules synaptiques",
+          "Dans les mitochondries"
+        ],
+        "answerIndex": 1,
+        "explanation": "Le cône d'émergence possède la plus forte densité de canaux $Na^+$ voltage-dépendants."
+      },
+      {
+        "question": "Comment agit le curare au niveau de la plaque motrice ?",
+        "choices": [
+          "Il bloque les récepteurs postsynaptiques à acétylcholine (antagoniste) → paralysie flasque",
+          "Il stimule l'exocytose de dopamine",
+          "Il détruit l'acétylcholinestérase",
+          "Il ouvre les canaux Ca2+"
+        ],
+        "answerIndex": 0,
+        "explanation": "Le curare empêche l'acétylcholine de se fixer sur ses récepteurs, bloquant la transmission neuromusculaire."
+      },
+      {
+        "question": "Comment agit la cocaïne dans les synapses du circuit de la récompense ?",
+        "choices": [
+          "Elle détruit la dopamine",
+          "Elle bloque la recapture présynaptique de la dopamine, prolongeant son action",
+          "Elle bloque les récepteurs à acétylcholine du muscle",
+          "Elle empêche l'entrée de Ca2+"
+        ],
+        "answerIndex": 1,
+        "explanation": "En bloquant les transporteurs de recapture, la cocaïne provoque une accumulation excessive de dopamine dans la fente."
       }
     ],
     "fiche_memo": [
-      "Une synapse chimique comprend un élément présynaptique (bouton synaptique), une fente synaptique et un élément postsynaptique muni de récepteurs.",
-      "L'arrivée d'un PA ouvre les canaux $Ca^{2+}$ voltage-dépendants dans le bouton présynaptique.",
-      "L'entrée des ions $Ca^{2+}$ provoque l'exocytose des neurotransmetteurs par fusion des vésicules.",
-      "Le neurotransmetteur se fixe sur des récepteurs chimio-dépendants postsynaptiques.",
-      "Le PPSE est une dépolarisation excitatrice tandis que le PPSI est une hyperpolarisation inhibitrice.",
-      "L'intégration neuronale repose sur la sommation spatiale et temporelle des PPS au niveau du cône axonique."
+      "Synapse chimique : bouton présynaptique (mitochondries, vésicules de NT, canaux Ca2+) + fente synaptique (20–50 nm) + membrane postsynaptique (récepteurs chimio-dépendants) → transmission unidirectionnelle + délai synaptique (~0,5–1 ms).",
+      "6 étapes : arrivée PA → entrée de Ca2+ → exocytose du NT (codage en concentration) → fixation récepteur → ouverture canal chimio-dépendant (PPS) → dégradation enzymatique (AChE) ou recapture.",
+      "PPSE (synapse excitatrice : ACh, glutamate) = entrée de Na+ → dépolarisation (rapproche de -55 mV).",
+      "PPSI (synapse inhibitrice : GABA, glycine) = entrée de Cl- / sortie de K+ → hyperpolarisation (éloigne de -55 mV).",
+      "Intégration neuronale au cône d'émergence : sommation spatiale (plusieurs synapses simultanées) + sommation temporelle (salve sur 1 synapse) → PA si V ≥ -55 mV.",
+      "Pharmacologie : agonistes (morphine, nicotine), antagonistes (curare, venin de cobra), bloqueurs d'exocytose (botulisme, tétanos), bloqueurs de recapture/dégradation (cocaïne, ésérine)."
     ],
     "lexique": [
       {
-        "terme": "Synapse chimique",
-        "definition": "Zone de contact fonctionnelle entre deux neurones où la transmission de l'information s'effectue par l'intermédiaire d'un neurotransmetteur chimique."
+        "terme": "Neurotransmetteur (neuromédiateur)",
+        "definition": "Molécule chimique (acétylcholine, glutamate, GABA, dopamine...) stockée dans les vésicules présynaptiques et libérée par exocytose pour transmettre le message à travers la fente synaptique."
       },
       {
-        "terme": "Vésicule synaptique",
-        "definition": "Petit sac membranaire présent dans le bouton présynaptique et contenant des molécules de neurotransmetteurs."
-      },
-      {
-        "terme": "Fente synaptique",
-        "definition": "Espace étroit séparant la membrane présynaptique de la membrane postsynaptique."
-      },
-      {
-        "terme": "Neurotransmetteur",
-        "definition": "Molécule messagère chimique libérée par exocytose dans la fente synaptique et assurant la transmission du signal."
+        "terme": "Délai synaptique",
+        "definition": "Temps (environ 0,5 à 1 ms) nécessaire au franchissement d'une synapse chimique (entrée de Ca2+, exocytose, diffusion et fixation du neurotransmetteur)."
       },
       {
         "terme": "PPSE",
-        "definition": "Potentiel PostSynaptique Excitateur, variation locale dépolarisante de la membrane postsynaptique."
+        "definition": "Potentiel Post-Synaptique Excitateur : dépolarisation locale graduée de la membrane postsynaptique (entrée de Na+) qui la rapproche du seuil d'excitation."
       },
       {
         "terme": "PPSI",
-        "definition": "Potentiel PostSynaptique Inhibiteur, variation locale hyperpolarisante de la membrane postsynaptique."
+        "definition": "Potentiel Post-Synaptique Inhibiteur : hyperpolarisation locale graduée de la membrane postsynaptique (entrée de Cl- ou sortie de K+) qui l'éloigne du seuil."
       },
       {
-        "terme": "Sommation neuronale",
-        "definition": "Processus par lequel le neurone postsynaptique additionne algébriquement les différents PPSE et PPSI reçus."
+        "terme": "Sommation spatiale / temporelle",
+        "definition": "Addition algébrique par le neurone postsynaptique des PPS arrivant simultanément de plusieurs synapses (spatiale) ou successivement sur une même synapse (temporelle)."
+      },
+      {
+        "terme": "Agoniste / Antagoniste",
+        "definition": "Molécule qui imite l'action d'un neurotransmetteur sur son récepteur (agoniste) ou qui bloque le récepteur sans l'activer (antagoniste)."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Transmission",
+        "front": "Quelles sont les 6 étapes chronologiques de la transmission synaptique chimique ?",
+        "back": "1. Arrivée du PA → 2. Entrée de Ca2+ → 3. Exocytose du neurotransmetteur → 4. Diffusion et fixation sur les récepteurs postsynaptiques → 5. Ouverture des canaux chimio-dépendants (PPSE/PPSI) → 6. Dégradation ou recapture du NT."
+      },
+      {
+        "tag": "PPSE / PPSI",
+        "front": "Différence ionique et électrique entre une synapse excitatrice (PPSE) et inhibitrice (PPSI) ?",
+        "back": "PPSE : entrée de Na+ → dépolarisation (rapproche de -55 mV). PPSI : entrée de Cl- ou sortie de K+ → hyperpolarisation (éloigne de -55 mV)."
+      },
+      {
+        "tag": "Intégration",
+        "front": "Quelle est la différence entre sommation spatiale et sommation temporelle ?",
+        "back": "Spatiale : addition de PPS venant simultanément de plusieurs synapses différentes. Temporelle : addition de PPS rapprochés dans le temps sur une même synapse."
+      },
+      {
+        "tag": "Polarisation",
+        "front": "Pourquoi une synapse chimique ne transmet-elle le message que dans un seul sens ?",
+        "back": "Parce que les vésicules de neurotransmetteurs ne sont présentes que dans le bouton présynaptique et les récepteurs uniquement sur la membrane postsynaptique."
+      },
+      {
+        "tag": "Poisons",
+        "front": "Pourquoi la toxine botulique donne-t-elle une paralysie flasque et la toxine tétanique des contractures ?",
+        "back": "Botulisme : bloque l'exocytose d'ACh (excitatrice) sur le muscle → muscle mou. Tétanos : bloque l'exocytose de glycine (inhibitrice) dans la moelle → motoneurones sans frein → contractures."
+      },
+      {
+        "tag": "Drogues",
+        "front": "Comment la cocaïne agit-elle sur la synapse dopaminergique et pourquoi crée-t-elle une tolérance ?",
+        "back": "Elle bloque la recapture de la dopamine (accumulation excessive dans la fente). Le neurone postsynaptique réduit alors ses récepteurs → tolérance et dépendance."
       }
     ],
     "metadata_future": {
       "wolof_pret": false
-    },
-    "partie": "Neurophysiologie",
-    "resume_court": "Étude approfondie de l'ultrastructure de la synapse chimique, des mécanismes moléculaires de l'exocytose dépendante du calcium, et de l'intégration des messages excitateurs et inhibiteurs par sommation."
+    }
   },
   {
     "id": "tle-svt-08-reflexes",
     "niveau": "terminale",
     "serie": "S1, S2",
     "matiere": "svt",
+    "partie": "Partie 1 · Relations avec le milieu extérieur et Neurophysiologie",
     "numero_chapitre": 8,
     "titre_chapitre": "Les mouvements involontaires ou réflexes",
+    "resume_court": "Définition et caractères des réflexes innés, étude approfondie du réflexe myotatique (rotulien et achilléen : arc monosynaptique, fuseau neuromusculaire, innervation réciproque par interneurone inhibiteur), réflexes de flexion polysynaptiques et réflexes acquis conditionnels (Pavlov et Skinner).",
     "duree_heures": 4,
     "objectifs_pedagogiques": [
-      "Décrire les cinq éléments anatomiques d’un arc réflexe médullaire inné",
-      "Expliquer le réflexe myotatique (rotulien ou achilléen) et l’innervation réciproque",
-      "Distinguer réflexe inné (absolu) et réflexe acquis (conditionnel de Pavlov)"
+      "Définir un acte réflexe et rappeler les cinq maillons anatomiques indispensables d'un arc réflexe médullaire.",
+      "Expliquer le mécanisme complet du réflexe myotatique (rotulien et achilléen) : rôle du fuseau neuromusculaire, circuit monosynaptique excitateur et innervation réciproque du muscle antagoniste.",
+      "Comparer un réflexe myotatique (monosynaptique, maintien de la posture) et un réflexe de retrait/flexion (polysynaptique, protection).",
+      "Analyser les expériences de Pavlov pour distinguer réflexe inné (absolu) et réflexe acquis (conditionnel), en précisant les conditions d'établissement et d'extinction.",
+      "Exploiter des enregistrements électromyographiques (EMG) et des schémas de circuits réflexes en sujet type BAC S1/S2."
     ],
     "prerequis": [
-      "Structure et fonction du neurone",
-      "Potentiel de repos et potentiel d'action",
-      "Transmission synaptique et neurotransmetteurs"
+      "Anatomie de la moelle épinière et rôle des racines rachidiennes (Chapitre 2).",
+      "Conduction de l'influx nerveux et calcul du délai synaptique (Chapitres 6 et 7).",
+      "Synapses excitatrices (PPSE) et inhibitrices (PPSI) (Chapitre 7)."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Quel est le stimulus naturel qui déclenche un réflexe myotatique (comme le réflexe rotulien ou achilléen) ?",
+        "choices": [
+          "Une brûlure de la peau",
+          "L'étirement brusque du muscle (capté par les fuseaux neuromusculaires)",
+          "Un son fort",
+          "Une décision volontaire du cortex frontal"
+        ],
+        "answerIndex": 1,
+        "explanation": "Le réflexe myotatique est la contraction involontaire d'un muscle en réponse à son propre étirement."
+      },
+      {
+        "question": "Combien de synapses relient directement le neurone sensitif (Ia) au motoneurone (α) du muscle étiré dans le réflexe myotatique ?",
+        "choices": [
+          "Aucune synapse",
+          "Une seule synapse (circuit monosynaptique)",
+          "Cinq synapses",
+          "Dix synapses"
+        ],
+        "answerIndex": 1,
+        "explanation": "La fibre sensitive Ia entre par la racine dorsale et forme directement une synapse excitatrice avec le motoneurone α dans la corne ventrale : c'est un réflexe monosynaptique."
+      },
+      {
+        "question": "Dans l'expérience de Pavlov, que devient la salivation du chien si l'on fait sonner la cloche de nombreuses fois SANS jamais donner de viande ensuite ?",
+        "choices": [
+          "Elle devient définitive et héréditaire",
+          "Elle diminue progressivement puis disparaît (extinction du réflexe conditionnel)",
+          "Elle se transforme en réflexe inné",
+          "Elle augmente indéfiniment"
+        ],
+        "answerIndex": 1,
+        "explanation": "Un réflexe conditionnel est acquis, individuel et réversible : sans renforcement périodique par le stimulus absolu, il finit par s'éteindre."
+      }
     ],
     "sections": [
       {
-        "titre": "1. Notions fondamentales et organisation de l'arc réflexe",
-        "explication_complete": [
-          "Un acte réflexe est une réponse involontaire, rapide et stéréotypée de l'organisme à un stimulus perçu par un récepteur sensoriel. Contrairement aux actes volontaires qui naissent dans le cortex cérébral, le réflexe médullaire utilise la moelle épinière comme centre nerveux principal.",
-          "L'arc réflexe est le trajet anatomique parcouru par l'influx nerveux depuis la stimulation jusqu'à l'effecteur. Il comprend obligatoirement cinq éléments fondamentaux indissociables : le récepteur, le conducteur sensoriel, le centre nerveux, le conducteur moteur et l'effecteur."
-        ],
-        "encadres": [
+        "titre": "1. Caractères généraux des réflexes innés et du réflexe myotatique",
+        "sous_sections": [
           {
-            "type": "REGLE",
-            "titre": "Les 5 composants de l'arc réflexe",
-            "contenu": "1. Le récepteur (capte le stimulus). 2. Le neurone sensitif ou afférent (transmet l'information vers le centre). 3. Le centre nerveux (analyse et élabore la réponse). 4. Le neurone moteur ou efférent (achemine l'ordre). 5. L'effecteur (muscle ou glande qui exécute la réponse)."
-          }
-        ],
-        "formules": [
-          "Vitesse_conduction = \\frac{\\Delta d}{\\Delta t}"
-        ]
-      },
-      {
-        "titre": "2. Le réflexe myotatique et l'innervation réciproque",
-        "explication_complete": [
-          "Le réflexe myotatique est la contraction d'un muscle en réponse à son propre étirement. C'est un réflexe monosynaptique, ce qui signifie qu'il n'y a qu'une seule synapse entre le neurone sensoriel et le neurone moteur au sein de la moelle épinière.",
-          "L'innervation réciproque assure la coordination parfaite du mouvement : lorsqu'un muscle extenseur se contracte suite à son étirement, son antagoniste fléchisseur se relâchez simultanément grâce à l'intervention d'un interneurone inhibiteur."
-        ],
-        "encadres": [
-          {
-            "type": "EXEMPLE_RESOLU",
-            "titre": "Le réflexe rotulien",
-            "contenu": "La percussion du tendon rotulien étire le muscle quadriceps. Les fuseaux neuromusculaires envoient un message via le nerf crural vers la moelle épinière ($L_2-L_4$). Le message revient directement au quadriceps qui se contracte, entraînant l'extension de la jambe."
+            "numero": "1.1",
+            "titre": "Définition, caractères des réflexes innés et rôle du fuseau neuromusculaire",
+            "explication_complete": [
+              "Un mouvement réflexe inné (ou absolu) est une réponse motrice (ou sécrétoire) involontaire, rapide, prévisible et stéréotypée à un stimulus précis. Il présente quatre caractères fondamentaux : il est inné (présent dès la naissance sans apprentissage), spécifique (commun à tous les individus d'une même espèce), invariable (même stimulus → même réponse) et immuable (ne disparaît pas, tant que l'arc réflexe est intact).",
+              "Parmi les réflexes médullaires, le réflexe myotatique (du grec myos = muscle, tasis = tension) occupe une place centrale en physiologie et au BAC S1/S2 : c'est la contraction réflexe d'un muscle squelettique en réponse à son propre étirement. Il assure en permanence le maintien de la posture debout (lutte contre la gravité) et le tonus musculaire. En médecine, le médecin teste facilement deux réflexes myotatiques au marteau à réflexes : le réflexe rotulien (percussion du tendon rotulien → étirement du quadriceps → extension de la jambe) et le réflexe achilléen (percussion du tendon d'Achille → étirement du triceps sural / mollet → extension du pied).",
+              "Particularité remarquable du réflexe myotatique : le muscle est à la fois le RÉCEPTEUR et l'EFFECTEUR ! En effet, à l'intérieur du muscle strié se trouvent de minuscules récepteurs sensoriels encapsulés disposés en parallèle des fibres musculaires ordinaires : les fuseaux neuromusculaires. Lorsqu'un coup de marteau étire brutalement le muscle, les fuseaux neuromusculaires sont étirés, ce qui augmente immédiatement la fréquence des potentiels d'action émis sur les fibres sensitives myélinisées très rapides (fibres Ia, $80$ à $120\\text{ m/s}$) enroulées autour d'eux."
+            ],
+            "formules": [
+              "\\text{Réflexe myotatique} : \\text{Étirement du muscle} \\xrightarrow{\\text{Fuseau neuromusculaire}} \\text{Contraction du MÊME muscle}"
+            ],
+            "tableau": {
+              "titre": "Les deux réflexes myotatiques classiques testés en examen neurologique",
+              "colonnes": [
+                "Réflexe",
+                "Tendon percuté",
+                "Muscle étiré et contracté (agoniste)",
+                "Muscle relâché (antagoniste)",
+                "Centre médullaire"
+              ],
+              "lignes": [
+                [
+                  "Réflexe rotulien",
+                  "Tendon rotulien (sous la rotule)",
+                  "Quadriceps (extenseur de la jambe)",
+                  "Ischio-jambiers (fléchisseurs)",
+                  "Moelle lombaire (L2–L4)"
+                ],
+                [
+                  "Réflexe achilléen",
+                  "Tendon d'Achille (au-dessus du talon)",
+                  "Triceps sural / mollet (extenseur du pied)",
+                  "Jambier antérieur (fléchisseur du pied)",
+                  "Moelle sacrée (S1–S2)"
+                ]
+              ]
+            },
+            "methode": {
+              "titre": "Expliquer pourquoi le réflexe myotatique est le plus rapide de tous les réflexes",
+              "etapes": [
+                "Argument 1 : les fibres nerveuses impliquées (sensitives Ia et motrices α) sont des fibres myélinisées de gros calibre conduisant très vite ($80$ à $120\\text{ m/s}$).",
+                "Argument 2 : le circuit excitateur est MONOSYNAPTIQUE (une seule synapse centrale dans la moelle épinière, soit un seul délai synaptique d'environ $0{,}5$ à $1\\text{ ms}$)."
+              ]
+            },
+            "exemple_resolu": {
+              "titre": "Vérification du caractère monosynaptique du réflexe achilléen par le temps de latence",
+              "enonce": "Lors d'un réflexe achilléen chez un homme adulte, la distance aller-retour entre le mollet et la moelle sacrée est de $1{,}8\\text{ m}$ ($0{,}9\\text{ m}$ aller + $0{,}9\\text{ m}$ retour). La vitesse moyenne des fibres Ia et α est de $90\\text{ m/s}$, le délai à la plaque motrice vaut $0{,}5\\text{ ms}$, et le temps total mesuré entre la percussion et le début du potentiel musculaire est de $21{,}3\\text{ ms}$. Combien de synapses centrales sont franchies dans la moelle ?",
+              "etapes": [
+                "Temps de conduction nerveuse aller-retour : $t_{\\text{cond}} = \\frac{1{,}8}{90} = 0{,}020\\text{ s} = 20{,}0\\text{ ms}$.",
+                "Temps restant après soustraction de la plaque motrice : $t_{\\text{central}} = 21{,}3 - 20{,}0 - 0{,}5 = 0{,}8\\text{ ms}$.",
+                "Sachant qu'une synapse chimique introduit un délai d'environ $0{,}7$ à $1{,}0\\text{ ms}$, un délai central de $0{,}8\\text{ ms}$ correspond exactement à UNE SEULE synapse centrale (circuit monosynaptique)."
+              ],
+              "conclusion": "Le calcul chronométrique prouve que le réflexe achilléen est un réflexe monosynaptique."
+            },
+            "attention": {
+              "titre": "Ne pas oublier la synapse neuromusculaire dans le bilan total",
+              "contenu": "Dire que le réflexe myotatique est « monosynaptique » signifie qu'il ne comporte qu'UNE SEULE synapse dans le CENTRE NERVEUX (moelle épinière), en plus de la plaque motrice sur le muscle."
+            }
           },
           {
-            "type": "ATTENTION",
-            "titre": "Monosynaptique vs Polysynaptique",
-            "contenu": "Ne pas confondre le réflexe myotatique (monosynaptique) avec le réflexe de retrait (polysynaptique, comportant un ou plusieurs interneurones)."
+            "numero": "1.2",
+            "titre": "Circuit nerveux complet du réflexe myotatique et innervation réciproque",
+            "explication_complete": [
+              "Pour que le mouvement réflexe (par exemple l'extension du pied dans le réflexe achilléen ou de la jambe dans le réflexe rotulien) soit fluide et efficace, la contraction du muscle étiré (muscle agoniste, ex. quadriceps) doit obligatoirement s'accompagner du RELÂCHEMENT simultané du muscle opposé (muscle antagoniste, ex. ischio-jambiers). Cette coordination automatique porte le nom d'innervation réciproque (loi de Sherrington).",
+              "Dans la substance grise de la moelle épinière, l'axone du neurone sensitif Ia (issu du fuseau neuromusculaire du muscle étiré, entré par la racine dorsale) se divise en deux branches collatérales :",
+              "1. Voie excitatrice monosynaptique (vers le muscle agoniste) : la première branche fait synapse DIRECTEMENT (synapse excitatrice à glutamate → PPSE) avec le motoneurone α commandant le muscle étiré. Celui-ci envoie un train de PA par la racine ventrale → contraction réflexe du muscle étiré.",
+              "2. Voie inhibitrice disynaptique (vers le muscle antagoniste) : la seconde branche fait synapse excitatrice avec un INTERNEURONE INHIBITEUR situé dans la substance grise médullaire. Cet interneurone libère de la glycine (ou du GABA) sur le motoneurone α du muscle antagoniste → naissance de PPSI (hyperpolarisation) → arrêt des PA vers le muscle antagoniste → relâchement simultané du muscle antagoniste.",
+              "Ce circuit élégant montre que le même message sensitif issu du muscle étiré produit deux effets opposés et coordonnés grâce à l'interposition d'un seul interneurone inhibiteur."
+            ],
+            "formules": [
+              "\\text{Voie agoniste (monosynaptique)} : \\text{Ia} \\xrightarrow{(+)} \\text{Motoneurone } \\alpha_1 \\implies \\text{Contraction}",
+              "\\text{Voie antagoniste (disynaptique)} : \\text{Ia} \\xrightarrow{(+)} \\text{Interneurone inhibiteur} \\xrightarrow{(-)} \\text{Motoneurone } \\alpha_2 \\implies \\text{Relâchement}"
+            ],
+            "tableau": {
+              "titre": "Comparaison des deux branches du circuit d'innervation réciproque",
+              "colonnes": [
+                "Branche du circuit",
+                "Nombre de synapses centrales",
+                "Type de PPS sur le motoneurone",
+                "État du muscle"
+              ],
+              "lignes": [
+                [
+                  "Vers le muscle étiré (agoniste)",
+                  "1 synapse (monosynaptique)",
+                  "PPSE (dépolarisation)",
+                  "Contraction réflexe"
+                ],
+                [
+                  "Vers le muscle opposé (antagoniste)",
+                  "2 synapses (avec 1 interneurone inhibiteur)",
+                  "PPSI (hyperpolarisation)",
+                  "Relâchement simultané"
+                ]
+              ]
+            },
+            "methode": {
+              "titre": "Réussir le schéma du circuit du réflexe myotatique (très demandé au BAC)",
+              "etapes": [
+                "Dessiner la coupe transversale de la moelle épinière (substance grise en H, racine dorsale avec ganglion spinal, racine ventrale) et les deux muscles antagonistes (ex. triceps sural et jambier antérieur).",
+                "Tracer le neurone sensitif Ia depuis le fuseau neuromusculaire → ganglion spinal → corne dorsale → bifurcation en 2 branches.",
+                "Relier la branche 1 directement (+) au motoneurone α du muscle étiré ; relier la branche 2 (+) à un interneurone inhibiteur qui fait synapse (−) sur le motoneurone α du muscle antagoniste."
+              ]
+            },
+            "exemple_resolu": {
+              "titre": "Analyse d'enregistrements EMG simultanés sur les deux muscles antagonistes",
+              "enonce": "Lors d'une percussion du tendon d'Achille, on enregistre simultanément l'électromyogramme (EMG) du muscle extenseur du pied (triceps sural) et du muscle fléchisseur antagoniste (jambier antérieur) : le triceps sural présente une bouffée intense de PA musculaires à $t = 25\\text{ ms}$, tandis que l'activité électrique de base du jambier antérieur chute à zéro à $t = 26\\text{ ms}$. Expliquer le léger retard ($1\\text{ ms}$) de l'inhibition du jambier antérieur.",
+              "etapes": [
+                "L'activation du triceps sural passe par une voie monosynaptique (1 seule synapse centrale).",
+                "L'inhibition du jambier antérieur nécessite une synapse supplémentaire (celle de l'interneurone inhibiteur dans la substance grise).",
+                "Cette synapse supplémentaire introduit un délai synaptique additionnel d'environ $0{,}7$ à $1\\text{ ms}$, ce qui explique exactement le décalage observé ($26\\text{ ms}$ vs $25\\text{ ms}$)."
+              ],
+              "conclusion": "Le retard de $1\\text{ ms}$ du relâchement de l'antagoniste est la signature expérimentale de la présence de l'interneurone inhibiteur."
+            },
+            "attention": {
+              "titre": "L'interneurone est inhibiteur, PAS le neurone sensitif Ia !",
+              "contenu": "Le neurone sensitif Ia est TOUJOURS excitateur (ses deux branches libèrent du glutamate). C'est l'interneurone intercalé sur la voie antagoniste qui inverse le signe du signal en libérant de la glycine (PPSI)."
+            }
           }
-        ],
-        "formules": [
-          "Synapse = \\text{Neurone afférent} \\rightarrow \\text{Neurone efférent}"
         ]
       },
       {
-        "titre": "3. Réflexes innés versus réflexes acquis",
-        "explication_complete": [
-          "Les réflexes innés (ou absolus) sont héréditaires, communs à toute l'espèce et ne nécessitent aucun apprentissage préalable. Leurs circuits sont préprogrammés génétiquement.",
-          "À l'inverse, les réflexes acquis (ou conditionnels, mis en évidence par Ivan Pavlov) se développent au cours de la vie de l'individu par apprentissage et association répétée d'un stimulus neutre à un stimulus absolu."
-        ],
-        "encadres": [
+        "titre": "2. Diversité des réflexes innés : réflexes polysynaptiques de protection",
+        "sous_sections": [
           {
-            "type": "METHODE",
-            "titre": "Protocole du conditionnement paulinien",
-            "contenu": "Associer de manière répétée un stimulus neutre (sonnette) à un stimulus inconditionnel (nourriture) jusqu'à ce que le stimulus neutre déclenche seul la réponse salivaire."
+            "numero": "2.1",
+            "titre": "Le réflexe de retrait (flexion) face à un stimulus douloureux",
+            "explication_complete": [
+              "Si vous posez par inadvertance la main sur une marmite brûlante ou le pied nu sur une épine, votre membre se retire brusquement AVANT même que vous n'ayez pleinement pris conscience de la douleur : il s'agit d'un réflexe de flexion (ou réflexe nociceptif de retrait), dont la fonction est de protéger l'organisme contre une agression.",
+              "Contrairement au réflexe myotatique (monosynaptique, récepteur dans le muscle), le réflexe de flexion possède trois caractéristiques propres :",
+              "1. Ses récepteurs sont des nocicepteurs (terminaisons nerveuses libres sensibles à la douleur, à la chaleur intense ou à la piqûre) situés dans la peau.",
+              "2. Son circuit médullaire est POLYSYNAPTIQUE : le neurone sensitif fait synapse dans la corne dorsale avec PLUSIEURS interneurones (excitateurs vers les motoneurones des muscles fléchisseurs du membre agressé, et inhibiteurs vers les muscles extenseurs antagonistes).",
+              "3. Il s'accompagne souvent, au niveau des membres inférieurs, d'un réflexe d'extension croisée : si le pied droit marche sur une épine, des interneurones traversent la commissure grise vers le côté gauche pour contracter les muscles EXTENSEURS de la jambe gauche afin de supporter tout le poids du corps et éviter la chute pendant que la jambe droite se fléchit !"
+            ],
+            "formules": [
+              "\\text{Réflexe de flexion} : \\text{Nocicepteur cutané} \\longrightarrow \\text{Plusieurs interneurones (polysynaptique)} \\longrightarrow \\text{Flexion homolatérale + Extension croisée}"
+            ],
+            "tableau": {
+              "titre": "Comparaison entre réflexe myotatique et réflexe de flexion",
+              "colonnes": [
+                "Critère",
+                "Réflexe myotatique",
+                "Réflexe de flexion (retrait)"
+              ],
+              "lignes": [
+                [
+                  "Stimulus",
+                  "Étirement du muscle",
+                  "Stimulus douloureux (piqûre, brûlure)"
+                ],
+                [
+                  "Récepteur",
+                  "Fuseau neuromusculaire (dans le muscle)",
+                  "Nocicepteur cutané (dans la peau)"
+                ],
+                [
+                  "Circuit excitateur",
+                  "Monosynaptique (1 synapse centrale)",
+                  "Polysynaptique (plusieurs interneurones)"
+                ],
+                [
+                  "Rôle biologique",
+                  "Maintien de la posture et du tonus",
+                  "Protection contre les agressions"
+                ]
+              ]
+            },
+            "methode": {
+              "titre": "Distinguer réflexe myotatique et réflexe de flexion dans un sujet",
+              "etapes": [
+                "Regarder le récepteur : dans le muscle (fuseau neuromusculaire) → myotatique ; dans la peau (nocicepteur, acide, brûlure) → réflexe de flexion.",
+                "Regarder le nombre de synapses sur la voie activatrice : 1 synapse directe → myotatique ; plusieurs interneurones → flexion."
+              ]
+            },
+            "exemple_resolu": {
+              "titre": "Rôle du réflexe d'extension croisée",
+              "enonce": "Un enfant marchant pieds nus sur la plage de Saly pose le pied droit sur un morceau de verre. Décrire la coordination des muscles des deux jambes commandée par la moelle épinière.",
+              "etapes": [
+                "Côté droit (agressé) : les interneurones excitateurs contractent les fléchisseurs de la jambe droite, tandis que les interneurones inhibiteurs relâchent les extenseurs droits → retrait rapide du pied droit.",
+                "Côté gauche (opposé) : des interneurones traversant la commissure grise contractent les extenseurs de la jambe gauche et relâchent les fléchisseurs gauches → raidissement de la jambe gauche pour maintenir l'équilibre debout."
+              ],
+              "conclusion": "La richesse en interneurones de la substance grise permet des réponses réflexes bilatérales parfaitement coordonnées."
+            },
+            "attention": {
+              "titre": "Douleur consciente = voie parallèle ascendante",
+              "contenu": "Lors d'une brûlure, la moelle déclenche le retrait en ~40 ms, et en parallèle une collatérale du message monte par la substance blanche jusqu'au cortex pariétal (la sensation consciente de douleur arrive légèrement après le début du mouvement)."
+            }
+          },
+          {
+            "numero": "2.2",
+            "titre": "Contrôle encéphalique des réflexes médullaires",
+            "explication_complete": [
+              "Bien que le centre nerveux des réflexes médullaires soit la moelle épinière, ces réflexes ne sont pas isolés du reste du système nerveux chez un individu normal : les centres supérieurs de l'encéphale exercent en permanence un contrôle modulateur (souvent inhibiteur/modérateur) sur les motoneurones médullaires via les voies descendantes.",
+              "Ainsi, un être humain peut parfois freiner volontairement un réflexe de retrait (par exemple retenir un plat très chaud le temps de le poser sur la table au lieu de le lâcher par terre), car le cortex frontal envoie des influx inhibiteurs sur les motoneurones concernés. À l'inverse, si les voies descendantes sont interrompues (lésion haute de la moelle ou AVC ancien), cette inhibition cérébrale disparaît et les réflexes myotatiques deviennent exagérés (hyperréflexie / spasticité)."
+            ],
+            "formules": [
+              "\\text{Motoneurone médullaire} = \\text{Intégration de (Voies réflexes locales + Voies descendantes encéphaliques)}"
+            ],
+            "tableau": {
+              "titre": "Effet de l'intégrité des voies descendantes sur les réflexes médullaires",
+              "colonnes": [
+                "État clinique",
+                "Réflexe myotatique",
+                "Explication"
+              ],
+              "lignes": [
+                [
+                  "Sujet sain",
+                  "Normal et modéré",
+                  "Équilibre entre arc réflexe médullaire et freinage encéphalique"
+                ],
+                [
+                  "Section du nerf sciatique",
+                  "Aboli (aréflexie)",
+                  "Interruption de l'arc réflexe périphérique"
+                ],
+                [
+                  "Lésion médullaire haute ancienne",
+                  "Exagéré (hyperréflexie)",
+                  "Arc réflexe intact mais perte du freinage descendant encéphalique"
+                ]
+              ]
+            },
+            "methode": {
+              "titre": "Interpréter l'intérêt clinique du test au marteau à réflexes",
+              "etapes": [
+                "Un réflexe aboli signe une atteinte de l'arc réflexe lui-même (nerf périphérique, racine ou moelle au niveau concerné).",
+                "Un réflexe exagéré signe une atteinte des voies descendantes encéphaliques (au-dessus du centre réflexe)."
+              ]
+            },
+            "exemple_resolu": {
+              "titre": "Retenir un plat brûlant : intégration au niveau du motoneurone",
+              "enonce": "Expliquer en termes de PPSE et PPSI comment un cuisinier réussit à tenir une casserole brûlante pendant 2 secondes sans la lâcher malgré l'activation des nocicepteurs de ses doigts.",
+              "etapes": [
+                "Les nocicepteurs cutanés envoient via la moelle des messages déclenchant normalement le réflexe d'ouverture de la main (PPSE sur les extenseurs des doigts, PPSI sur les fléchisseurs).",
+                "Simultanément, la décision volontaire du cortex moteur envoie par la voie pyramidale descendante de puissants PPSE sur les fléchisseurs des doigts et des PPSI sur les extenseurs.",
+                "Au niveau des motoneurones médullaires, la sommation spatiale penche temporairement en faveur de la commande volontaire : la main reste fermée."
+              ],
+              "conclusion": "Le motoneurone médullaire est la « voie finale commune » qui intègre commandes réflexes et commandes volontaires."
+            },
+            "attention": {
+              "titre": "Le réflexe rotulien reste involontaire même s'il est modulable",
+              "contenu": "Le contrôle encéphalique module l'amplitude des réflexes, mais ne change pas la localisation de leur centre nerveux qui reste la moelle épinière."
+            }
           }
-        ],
-        "formules": []
+        ]
+      },
+      {
+        "titre": "3. Les réflexes acquis ou conditionnels (Pavlov et Skinner)",
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "Le conditionnement classique (répondant) d'Ivan Pavlov",
+            "explication_complete": [
+              "À côté des réflexes innés, les Mammifères (et l'Homme en particulier) sont capables d'acquérir au cours de leur vie de nouveaux réflexes par apprentissage : ce sont les réflexes acquis ou conditionnels, mis en évidence par le physiologiste russe Ivan Pavlov (prix Nobel 1904) grâce à ses célèbres expériences sur la salivation du chien.",
+              "Protocole expérimental de Pavlov en 4 étapes :",
+              "1. Avant conditionnement : la présentation de poudre de viande dans la gueule du chien (stimulus absolu ou inconditionnel, SA) déclenche immédiatement la salivation (réflexe inné ou absolu). À l'inverse, le son d'un métronome ou d'une cloche seul (stimulus neutre, SN) ne provoque aucune salivation (simple réflexe d'orientation).",
+              "2. Phase d'acquisition (conditionnement) : on associe de façon répétée le son de la cloche (SN) suivi immédiatement ($1$ à $2\\text{ secondes}$ après) de la présentation de viande (SA). Cette association est répétée plusieurs dizaines de fois.",
+              "3. Résultat (réflexe conditionnel établi) : le son de la cloche présenté SEUL suffit désormais à déclencher une abondante salivation ! Le stimulus neutre (cloche) est devenu un stimulus conditionnel (SC) et la salivation obtenue est un réflexe conditionnel.",
+              "4. Phase d'extinction : si l'on fait ensuite sonner la cloche de nombreuses fois sans jamais la faire suivre de viande (absence de renforcement), la salivation diminue progressivement puis disparaît complètement. Le réflexe conditionnel est donc temporaire et réversible."
+            ],
+            "formules": [
+              "\\text{Avant} : \\text{SN (cloche)} \\to 0 \\quad ; \\quad \\text{SA (viande)} \\to \\text{Salivation (inné)}",
+              "\\text{Conditionnement} : (\\text{SN} \\text{ suivi de } \\text{SA}) \\times n \\implies \\text{SC (cloche seule)} \\to \\text{Salivation (conditionnel)}"
+            ],
+            "tableau": {
+              "titre": "Comparaison rigoureuse entre réflexe inné et réflexe acquis (conditionnel)",
+              "colonnes": [
+                "Critère",
+                "Réflexe inné (absolu)",
+                "Réflexe acquis (conditionnel)"
+              ],
+              "lignes": [
+                [
+                  "Origine",
+                  "Héréditaire, présent dès la naissance",
+                  "Acquis individuellement par apprentissage"
+                ],
+                [
+                  "Distribution",
+                  "Commun à toute l'espèce",
+                  "Propre à chaque individu entraîné"
+                ],
+                [
+                  "Stabilité",
+                  "Immuable, permanent toute la vie",
+                  "Temporaire, s'éteint sans renforcement"
+                ],
+                [
+                  "Centre nerveux principal",
+                  "Moelle épinière ou tronc cérébral",
+                  "Nécessite l'intégrité du cortex cérébral"
+                ],
+                [
+                  "Exemples",
+                  "Réflexe rotulien, salivation à la viande, retrait à la brûlure",
+                  "Salivation à la cloche, freinage au feu rouge, lecture"
+                ]
+              ]
+            },
+            "methode": {
+              "titre": "Citer les 4 conditions indispensables à l'établissement d'un réflexe conditionnel de Pavlov",
+              "etapes": [
+                "1. Ordre chronologique strict : le stimulus neutre (SN) doit TOUJOURS précéder le stimulus absolu (SA) (jamais l'inverse).",
+                "2. Répétition suffisante de l'association (SN + SA).",
+                "3. Absence de stimuli parasites perturbateurs et état de vigilance/motivation (chien à jeun).",
+                "4. Intégrité du cortex cérébral (un animal décérébré ne peut plus former de réflexes conditionnels)."
+              ]
+            },
+            "exemple_resolu": {
+              "titre": "Établissement d'une nouvelle liaison nerveuse corticale",
+              "enonce": "Expliquer schématiquement comment, dans le cerveau du chien de Pavlov, le son de la cloche finit par activer la glande salivaire alors qu'aucune connexion directe n'existait au départ entre l'oreille et les glandes salivaires.",
+              "etapes": [
+                "Voie innée initiale : papilles gustatives (viande) → nerf sensitif → centre salivaire du bulbe rachidien → nerf moteur sécrétoire → glande salivaire (et en parallèle projection vers l'aire gustative corticale).",
+                "Voie auditive : oreille (cloche) → nerf auditif → aire auditive du cortex temporal.",
+                "Lors des associations répétées (cloche puis viande), l'activation quasi simultanée de l'aire auditive et de l'aire gustative crée par plasticité synaptique une nouvelle liaison fonctionnelle corticale entre l'aire auditive et le centre gustatif/salivaire. Dès lors, la cloche seule active l'aire auditive → liaison nouvelle → centre salivaire bulbaire → salivation."
+              ],
+              "conclusion": "Le conditionnement repose sur la création de nouvelles connexions synaptiques au niveau du cortex cérébral."
+            },
+            "attention": {
+              "titre": "Si on donne la viande AVANT la cloche, le conditionnement échoue !",
+              "contenu": "L'ordre chronologique est impératif : le stimulus neutre (signal annonciateur) doit obligatoirement PRÉCÉDER de peu le stimulus absolu."
+            }
+          },
+          {
+            "numero": "3.2",
+            "titre": "Conditionnement opérant (Skinner) et importance des réflexes acquis chez l'Homme",
+            "explication_complete": [
+              "En complément du conditionnement répondant de Pavlov (où l'animal est passif face à deux stimuli), le psychologue Burrhus Frederic Skinner a décrit le conditionnement opérant (ou instrumental), où l'animal agit activement sur son environnement.",
+              "Expérience de la boîte de Skinner : un rat affamé est placé dans une cage munie d'un levier. En explorant la cage au hasard, il appuie accidentellement sur le levier, ce qui libère immédiatement une boulette de nourriture (renforcement positif). Très vite, le rat associe l'action « appuyer sur le levier » à la récompense alimentaire et appuie volontairement et fréquemment sur le levier. À l'inverse, si une action entraîne un choc électrique désagréable (renforcement négatif / punition), l'animal apprend à l'éviter.",
+              "Chez l'être humain, les réflexes conditionnels jouent un rôle fondamental dans la vie quotidienne et les apprentissages : la conduite automobile (freiner instantanément au feu rouge), la pratique sportive (gestes techniques du football ou de la lutte sénégalaise), l'apprentissage du langage, de l'écriture et de la lecture libèrent le cortex conscient en automatisant des comportements complexes."
+            ],
+            "formules": [
+              "\\text{Pavlov (répondant)} : \\text{Stimulus} \\to \\text{Réponse passive} \\quad | \\quad \\text{Skinner (opérant)} : \\text{Action active} \\to \\text{Récompense (renforcement)}"
+            ],
+            "tableau": {
+              "titre": "Comparaison entre conditionnement de Pavlov et conditionnement de Skinner",
+              "colonnes": [
+                "Critère",
+                "Conditionnement de Pavlov (répondant)",
+                "Conditionnement de Skinner (opérant)"
+              ],
+              "lignes": [
+                [
+                  "Rôle du sujet",
+                  "Passif (reçoit les stimuli)",
+                  "Actif (agit sur son milieu par essais-erreurs)"
+                ],
+                [
+                  "Mécanisme",
+                  "Association de 2 stimuli (SN avant SA)",
+                  "Association d'un comportement et de sa conséquence (récompense/punition)"
+                ],
+                [
+                  "Exemple",
+                  "Chien salivant au son de la cloche",
+                  "Rat appuyant sur un levier pour obtenir de la nourriture"
+                ]
+              ]
+            },
+            "methode": {
+              "titre": "Identifier le type de réflexe dans une situation de la vie courante",
+              "etapes": [
+                "Est-il présent dès la naissance sans apprentissage (clignement des yeux, retrait d'une brûlure, rotulien) ? → Réflexe INNE.",
+                "A-t-il été appris par association de signaux (saliver en voyant un plat de thiéboudienne, freiner au feu rouge) ou par récompense/entraînement ? → Réflexe ACQUIS (conditionnel)."
+              ]
+            },
+            "exemple_resolu": {
+              "titre": "Analyse du freinage d'urgence au feu rouge",
+              "enonce": "Un conducteur expérimenté voit un feu passer au rouge et son pied droit se déplace instantanément sur la pédale de frein sans réflexion consciente. S'agit-il d'un réflexe inné ou acquis ? Justifier et préciser le rôle du cortex cérébral.",
+              "etapes": [
+                "Personne ne naît en sachant qu'une lumière rouge signifie « freiner » : ce comportement a été appris à l'auto-école par répétition et renforcement → c'est un réflexe ACQUIS (conditionnel).",
+                "Il repose sur une liaison corticale nouvelle établie entre l'aire visuelle (lobe occipital) et l'aire motrice (lobe frontal), automatisée par l'entraînement."
+              ],
+              "conclusion": "La conduite automobile repose sur de nombreux réflexes conditionnels acquis qui réduisent considérablement le temps de réaction."
+            },
+            "attention": {
+              "titre": "Le conditionnement n'est pas transmis génétiquement",
+              "contenu": "Les chiots d'un chien conditionné par Pavlov ne naissent PAS conditionnés au son de la cloche : un réflexe conditionnel est strictement individuel et non héréditaire."
+            }
+          }
+        ]
+      },
+      {
+        "titre": "4. Synthèse et méthodologie des sujets de réflexes au BAC",
+        "sous_sections": [
+          {
+            "numero": "4.1",
+            "titre": "Exploitation des tracés électromyographiques et chronométrie réflexe",
+            "explication_complete": [
+              "Au BAC S1/S2, l'étude du réflexe myotatique s'appuie fréquemment sur l'analyse quantitative de la latence du réflexe et de l'électromyogramme (EMG). Pour démontrer qu'un réflexe est monosynaptique, on procède toujours en 3 temps : (1) mesurer la distance totale $D = d_{\\text{aller}} + d_{\\text{retour}}$ entre le muscle et la moelle ; (2) calculer le temps de conduction pure $t_{\\text{cond}} = D / v$ ; (3) calculer le délai central $t_{\\text{central}} = t_{\\text{total}} - t_{\\text{cond}} - t_{\\text{plaque motrice}}$.",
+              "Si $t_{\\text{central}} \\approx 0{,}5$ à $1{,}0\\text{ ms}$, cela prouve qu'il n'y a qu'une SEULE synapse centrale (monosynaptique). Si $t_{\\text{central}} \\approx 2$ à $5\\text{ ms}$, cela prouve l'existence de PLUSIEURS synapses centrales en série (réflexe polysynaptique avec interneurones)."
+            ],
+            "formules": [
+              "t_{\\text{central}} = t_{\\text{total}} - \\frac{d_{\\text{aller}}}{v_{\\text{sens}}} - \\frac{d_{\\text{retour}}}{v_{\\text{mot}}} - t_{\\text{NM}} \\implies n_{\\text{synapses}} \\approx \\frac{t_{\\text{central}}}{0{,}7\\text{ ms}}"
+            ],
+            "tableau": {
+              "titre": "Interprétation du délai central dans un exercice de chronométrie",
+              "colonnes": [
+                "Délai central calculé",
+                "Nombre estimé de synapses centrales",
+                "Type de réflexe"
+              ],
+              "lignes": [
+                [
+                  "0,5 à 1,0 ms",
+                  "1 synapse",
+                  "Monosynaptique (réflexe myotatique agoniste)"
+                ],
+                [
+                  "1,4 à 2,0 ms",
+                  "2 synapses",
+                  "Disynaptique (inhibition de l'antagoniste)"
+                ],
+                [
+                  "> 2,5 ms",
+                  "3 synapses ou plus",
+                  "Polysynaptique (réflexe de flexion / retrait)"
+                ]
+              ]
+            },
+            "methode": {
+              "titre": "Ne rien oublier dans un calcul de délai réflexe",
+              "etapes": [
+                "Vérifier si la distance donnée est la distance SIMPLE (muscle → moelle) ou ALLER-RETOUR (muscle → moelle → muscle) !",
+                "Vérifier si les vitesses aller ($v_{\\text{sens}}$) et retour ($v_{\\text{mot}}$) sont identiques ou différentes.",
+                "Soustraire le délai de la plaque motrice (et du récepteur) s'ils sont fournis dans l'énoncé avant de conclure sur le nombre de synapses centrales."
+              ]
+            },
+            "exemple_resolu": {
+              "titre": "Calcul de latence d'un réflexe rotulien",
+              "enonce": "La distance entre le quadriceps et la moelle lombaire est de $0{,}60\\text{ m}$. Les fibres sensitives Ia conduisent à $100\\text{ m/s}$ et les fibres motrices α à $75\\text{ m/s}$. Le délai de chaque synapse (centrale ou neuromusculaire) est de $0{,}8\\text{ ms}$. Calculer le temps de latence théorique du réflexe rotulien.",
+              "etapes": [
+                "Temps aller (sensitif) : $t_1 = \\frac{0{,}60}{100} = 0{,}0060\\text{ s} = 6{,}0\\text{ ms}$.",
+                "Temps retour (moteur) : $t_2 = \\frac{0{,}60}{75} = 0{,}0080\\text{ s} = 8{,}0\\text{ ms}$.",
+                "Délais synaptiques (1 synapse centrale + 1 synapse neuromusculaire = 2 synapses) : $t_{\\text{syn}} = 2 \\times 0{,}8 = 1{,}6\\text{ ms}$.",
+                "Temps total : $t_{\\text{total}} = 6{,}0 + 8{,}0 + 1{,}6 = 15{,}6\\text{ ms}$."
+              ],
+              "conclusion": "La contraction réflexe du quadriceps débute environ $15{,}6\\text{ ms}$ après la percussion du tendon rotulien."
+            },
+            "attention": {
+              "titre": "Attention à la distance simple vs aller-retour !",
+              "contenu": "C'est l'erreur de calcul n°1 au BAC : si l'énoncé dit « la distance entre le muscle et la moelle est de $0{,}8\\text{ m}$ », le trajet total du message nerveux (aller + retour) est bien de $2 \\times 0{,}8 = 1{,}6\\text{ m}$."
+            }
+          },
+          {
+            "numero": "4.2",
+            "titre": "Rôle des réflexes myotatiques dans le maintien de la posture debout",
+            "explication_complete": [
+              "La station debout chez l'Homme est un équilibre instable soumis en permanence à la pesanteur qui tend à faire fléchir les genoux, les chevilles et le dos. Le maintien automatique de cette posture ne demande aucun effort volontaire conscient grâce au jeu permanent des réflexes myotatiques des muscles extenseurs (dits muscles antigravitaires : triceps sural, quadriceps, muscles fessiers et dorsaux).",
+              "Dès que le corps oscille légèrement vers l'avant, le triceps sural (mollet) est légèrement étiré ; ses fuseaux neuromusculaires augmentent leur fréquence de PA → contraction réflexe immédiate du mollet + relâchement du jambier antérieur → le corps est ramené à la verticale. Ce mécanisme constitue une véritable boucle de rétroaction négative (régulation automatique de la longueur musculaire)."
+            ],
+            "formules": [
+              "\\text{Oscillation (gravité)} \\implies \\text{Étirement du muscle antigravitaire} \\implies \\text{Réflexe myotatique} \\implies \\text{Correction posturale}"
+            ],
+            "tableau": {
+              "titre": "Rôle du réflexe myotatique comme boucle de régulation posturale",
+              "colonnes": [
+                "Perturbation",
+                "Détecteur",
+                "Centre intégrateur",
+                "Effecteur et correction"
+              ],
+              "lignes": [
+                [
+                  "Fléchissement du genou sous le poids du corps",
+                  "Fuseaux neuromusculaires du quadriceps",
+                  "Moelle lombaire (L2–L4)",
+                  "Contraction du quadriceps + relâchement ischio-jambiers → redressement"
+                ]
+              ]
+            },
+            "methode": {
+              "titre": "Conclure un sujet sur le réflexe myotatique par son intérêt fonctionnel",
+              "etapes": [
+                "Rappeler que le test au marteau à réflexes n'est qu'une mise en évidence médicale pratique.",
+                "Souligner sa vraie fonction quotidienne : maintien permanent du tonus musculaire et de la station debout contre la gravité sans mobiliser la conscience."
+              ]
+            },
+            "exemple_resolu": {
+              "titre": "Pourquoi s'effondre-t-on en cas de syncope (perte de connaissance) ?",
+              "enonce": "Lors d'un malaise vagal, la personne perd brutalement son tonus musculaire et s'effondre. Quel rôle joue le contrôle encéphalique sur le tonus postural ?",
+              "etapes": [
+                "Les réflexes myotatiques médullaires sont en permanence ajustés et entretenus par des influx toniques descendants issus du tronc cérébral (formation réticulée, noyaux vestibulaires).",
+                "Lors d'une syncope (hypoperfusion cérébrale transitoire), ces commandes toniques cessent brutalement : le tonus antigravitaire chute et le corps s'effondre."
+              ],
+              "conclusion": "La posture debout résulte de la synergie entre les arcs réflexes myotatiques médullaires et le contrôle tonique de l'encéphale."
+            },
+            "attention": {
+              "titre": "Le tonus musculaire existe même au repos apparent",
+              "contenu": "Même immobile debout, nos muscles antigravitaires maintiennent un léger état de contraction permanente (le tonus musculaire) entretenu par l'activité continue des fuseaux neuromusculaires."
+            }
+          }
+        ]
       }
     ],
     "exercices": [
       {
         "numero": 1,
         "type": "Application",
-        "titre": "Analyse d'une section nerveuse expérimentale",
-        "enonce": "Dans un laboratoire de physiologie à Dakar, on réalise des expériences sur un animal endormi. La section de la racine postérieure (dorsale) du nerf spinal entraîne la perte de la sensibilité mais conserve la motricité. La section de la racine antérieure (ventre) provoque l'effet inverse. Interprétez ces résultats en appliquant la loi de Magendie.",
+        "titre": "Anatomie et fonctionnement du réflexe rotulien",
+        "enonce": "Un médecin percute légèrement le tendon rotulien d'un élève assis jambes pendantes : la jambe se projette brusquement vers l'avant (extension).\n1. Quel est le stimulus efficace et quel est le récepteur sensoriel excité ?\n2. Nommer le muscle agoniste qui se contracte et le muscle antagoniste qui se relâche simultanément.\n3. Expliquer pourquoi ce réflexe est qualifié de monosynaptique pour le muscle agoniste et disynaptique pour le muscle antagoniste.",
         "corrige_etapes": [
-          "Étape 1 : Analyser la section de la racine postérieure. La perte de la sensibilité indique que les fibres sensitives cheminent par cette voie.",
-          "Étape 2 : Analyser la section de la racine antérieure. La perte de la motricité prouve que les fibres motrices empruntent cette voie.",
-          "Étape 3 : Conclure selon la loi de Bell-Magendie : la racine dorsale est sensitive (afférente) et la racine ventrale est motrice (efférente)."
+          "1. Le stimulus efficace est l'étirement brusque du muscle quadriceps provoqué par la percussion du tendon. Le récepteur excité est le fuseau neuromusculaire situé dans le quadriceps.",
+          "2. Le muscle agoniste (qui se contracte) est le quadriceps (extenseur de la jambe) ; le muscle antagoniste (qui se relâche) est l'ensemble des ischio-jambiers (fléchisseurs de la jambe).",
+          "3. La fibre sensitive Ia fait directement UNE seule synapse excitatrice avec le motoneurone α du quadriceps (monosynaptique), tandis qu'une collatérale active un interneurone inhibiteur qui fait une seconde synapse (inhibitrice) sur le motoneurone α des ischio-jambiers (disynaptique)."
         ],
         "necessite_schema": true,
-        "description_schema": "Schéma de la moelle épinière en coupe transversale montrant les racines dorsales et ventrales ainsi que les zones de section."
+        "description_schema": "Circuit complet du réflexe rotulien avec innervation réciproque."
       },
       {
         "numero": 2,
-        "type": "Approfondissement",
-        "titre": "Étude du temps de latence d'un réflexe",
-        "enonce": "Lors d'une manipulation à l'Université Cheikh Anta Diop, on mesure le temps de latence d'un réflexe achilléen chez un sujet sain. La distance entre le récepteur et la moelle est de $1,2\\text{ m}$, et la vitesse de conduction nerveuse est de $60\\text{ m/s}$. Calculez le temps théorique de parcours sachant que le délai synaptique est de $0,5\\text{ ms}$.",
+        "type": "Application",
+        "titre": "Expérience de Pavlov : salivation conditionnelle",
+        "enonce": "On souhaite conditionner un chien à saliver à la vue d'une lampe rouge.\n1. Identifier le stimulus neutre (SN), le stimulus absolu (SA) et le réflexe inné de départ.\n2. Décrire précisément le protocole à suivre pour établir le réflexe conditionnel.\n3. Que se passe-t-il si l'on allume la lampe rouge 30 fois de suite sans donner de nourriture ? Nommer ce phénomène.",
         "corrige_etapes": [
-          "Étape 1 : Calculer le temps de trajet aller (sensitif) et retour (moteur). Distance totale = $2,4\\text{ m}$.",
-          "Étape 2 : $t_{conduction} = \\frac{d}{v} = \\frac{2,4}{60} = 0,04\\text{ s} = 40\\text{ ms}$.",
-          "Étape 3 : Ajouter le délai synaptique ($0,5\\text{ ms}$). Temps total = $40 + 0,5 = 40,5\\text{ ms}$."
+          "1. SN = lumière de la lampe rouge (ne fait pas saliver initialement) ; SA = nourriture (viande) ; réflexe inné = salivation déclenchée par la viande dans la gueule.",
+          "2. Protocole : allumer la lampe rouge (SN) puis, 1 à 2 secondes après, présenter la nourriture (SA) au chien à jeun, au calme, et répéter cette association plusieurs dizaines de fois. Au terme de l'apprentissage, la lampe rouge seule (devenue SC) déclenche la salivation.",
+          "3. En l'absence de renforcement par la nourriture, la salivation diminue puis cesse complètement : c'est l'extinction du réflexe conditionnel."
         ],
-        "necessite_schema": false,
-        "description_schema": ""
+        "necessite_schema": false
       },
       {
         "numero": 3,
-        "type": "Sujet_Examen",
-        "titre": "Dysfonctionnement du réflexe myotatique et pathologies",
-        "enonce": "Un patient se présente dans un centre de santé à Thiès avec une absence totale de réflexe rotulien (aréflexie). Les examens montrent une atteinte soit du récepteur, soit de la fibre sensitive, soit du muscle effecteur. Proposez une démarche scientifique pour identifier l'élément lésé.",
+        "type": "Approfondissement",
+        "titre": "Chronométrie d'un réflexe achilléen et nombre de synapses",
+        "enonce": "Lors de l'étude d'un réflexe achilléen chez un adulte, la distance entre le triceps sural (mollet) et la moelle sacrée est de $0{,}84\\text{ m}$. La vitesse des fibres sensitives Ia est de $84\\text{ m/s}$ et celle des motoneurones α est de $70\\text{ m/s}$. Le délai de la plaque motrice vaut $0{,}6\\text{ ms}$. On mesure à l'EMG une latence totale de $23{,}4\\text{ ms}$.\n1. Calculer le temps de conduction aller (sensitif) et le temps de conduction retour (moteur).\n2. Calculer le temps perdu dans le centre nerveux (délai central).\n3. Sachant qu'une synapse centrale introduit un délai de $0{,}7$ à $0{,}9\\text{ ms}$, conclure sur le nombre de synapses centrales de ce réflexe.",
         "corrige_etapes": [
-          "Étape 1 : Tester la sensibilité superficielle et profonde pour vérifier l'intégrité du neurone sensitif.",
-          "Étape 2 : Vérifier la contraction volontaire du quadriceps pour éliminer une myopathie ou une lésion de l'effecteur.",
-          "Étape 3 : Examiner l'intégrité de la moelle épinière au niveau lombaire par imagerie médicale."
+          "1. Temps aller : $t_{\\text{aller}} = \\frac{0{,}84}{84} = 0{,}010\\text{ s} = 10{,}0\\text{ ms}$. Temps retour : $t_{\\text{retour}} = \\frac{0{,}84}{70} = 0{,}012\\text{ s} = 12{,}0\\text{ ms}$.",
+          "2. Délai central : $t_{\\text{central}} = 23{,}4 - (10{,}0 + 12{,}0 + 0{,}6) = 23{,}4 - 22{,}6 = 0{,}8\\text{ ms}$.",
+          "3. Un délai central de $0{,}8\\text{ ms}$ correspond exactement à UNE SEULE synapse centrale : le réflexe achilléen est donc monosynaptique."
         ],
-        "necessite_schema": false,
-        "description_schema": ""
+        "necessite_schema": false
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Localisation d'une lésion à partir de l'étude des réflexes",
+        "enonce": "Trois patients consultent pour des troubles moteurs au membre inférieur droit :\n- Patient A : réflexe rotulien droit aboli, perte de sensibilité de la cuisse droite, mais force musculaire volontaire de la jambe droite presque conservée.\n- Patient B : réflexe rotulien droit aboli, paralysie du quadriceps droit, mais sensibilité cutanée intacte.\n- Patient C : réflexe rotulien droit très exagéré (hyperréflexie), avec paralysie volontaire de la jambe droite.\nEn vous appuyant sur l'arc réflexe et les voies médullaires, localiser la structure probablement lésée chez chaque patient.",
+        "corrige_etapes": [
+          "Patient A : abolition du réflexe + perte de sensibilité avec motricité volontaire conservée → lésion de la voie sensitive afférente (racine dorsale L2–L4 droite).",
+          "Patient B : abolition du réflexe + paralysie du quadriceps avec sensibilité intacte → lésion de la voie motrice efférente (racine ventrale L2–L4 droite ou motoneurones de la corne ventrale).",
+          "Patient C : paralysie volontaire + hyperréflexie → l'arc réflexe lombaire est intact, mais les voies motrices descendantes venant de l'encéphale sont lésées au-dessus de L2 (lésion médullaire haute ou cérébrale supprimant le freinage encéphalique)."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 5,
+        "type": "Sujet_Examen",
+        "titre": "Type BAC S2 — Maîtrise des connaissances : le réflexe myotatique et l'innervation réciproque",
+        "enonce": "Partie I — Maîtrise des connaissances (Type BAC S2, 6 points).\nLe maintien de notre posture debout repose sur le réflexe myotatique, qui coordonne l'activité de deux muscles antagonistes.\nDans un exposé clair et structuré, illustré par un schéma fonctionnel annoté du réflexe achilléen (ou rotulien) :\n1. Présenter les différents éléments anatomiques de l'arc réflexe myotatique.\n2. Expliquer les mécanismes synaptiques (PPSE, PPSI) assurant l'innervation réciproque des deux muscles antagonistes.",
+        "corrige_etapes": [
+          "Introduction : Définir le réflexe myotatique (contraction involontaire d'un muscle en réponse à son propre étirement), souligner son rôle postural et annoncer le plan.",
+          "I. Les 5 éléments de l'arc réflexe myotatique : (1) Récepteur : fuseau neuromusculaire dans le muscle étiré ; (2) Voie afférente : neurone sensitif Ia (corps cellulaire dans le ganglion spinal, entrée par racine dorsale) ; (3) Centre nerveux : substance grise de la moelle épinière ; (4) Voie efférente : motoneurones α (corne ventrale, sortie par racine ventrale) ; (5) Effecteurs : muscle agoniste (étiré) et muscle antagoniste.",
+          "II. Mécanisme synaptique de l'innervation réciproque : Schéma annoté montrant la bifurcation de l'axone Ia dans la substance grise. Branche 1 : synapse directe excitatrice (glutamate → PPSE) sur le motoneurone α1 → PA → contraction du muscle étiré (circuit monosynaptique). Branche 2 : synapse excitatrice sur un interneurone inhibiteur qui libère de la glycine (PPSI = hyperpolarisation) sur le motoneurone α2 → arrêt des PA → relâchement du muscle antagoniste (circuit disynaptique).",
+          "Conclusion : L'innervation réciproque garantit l'efficacité mécanique du réflexe myotatique et l'équilibre postural."
+        ],
+        "necessite_schema": true,
+        "description_schema": "Schéma complet du réflexe myotatique avec bifurcation de Ia, interneurone inhibiteur et muscles antagonistes."
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Type BAC S2 — Exploitation de documents : conditionnement de Pavlov et rôle du cortex",
+        "enonce": "Partie II — Compétences méthodologiques (Type BAC S2).\nOn réalise les expériences suivantes sur un chien muni d'une fistule salivaire permettant de compter les gouttes de salive sécrétées :\n- Essai 1 : son de cloche seul → 0 goutte.\n- Essai 2 : viande dans la gueule → 12 gouttes.\n- Essais 3 à 25 : son de cloche suivi 2 s plus tard de viande → 12 à 14 gouttes.\n- Essai 26 : son de cloche seul → 10 gouttes.\n- Essais 27 à 45 : son de cloche seul répété sans viande → 8, 5, 2, puis 0 goutte.\n- Expérience complémentaire : chez un chien dont le cortex auditif a été lésé, l'essai 2 donne 12 gouttes mais l'essai 26 donne 0 goutte.\n1. Analyser l'évolution de la sécrétion salivaire des essais 1 à 45 et nommer les phénomènes observés aux essais 2, 26 et 45.\n2. Que démontre l'expérience complémentaire concernant la localisation nerveuse des réflexes innés et des réflexes conditionnels ?",
+        "corrige_etapes": [
+          "1. Essai 1 : la cloche est un stimulus neutre (0 goutte). Essai 2 : la viande déclenche le réflexe inné de salivation (12 gouttes). Essais 3 à 25 : phase d'acquisition par associations répétées (SN puis SA). Essai 26 : la cloche seule déclenche 10 gouttes → établissement du réflexe conditionnel. Essais 27 à 45 : sans renforcement, la réponse décroît jusqu'à 0 goutte → extinction du réflexe conditionnel.",
+          "2. Chez le chien à cortex auditif lésé, le réflexe inné (essai 2 = 12 gouttes) persiste car son centre siège dans le bulbe rachidien (sous-cortical), tandis que le réflexe conditionnel devient impossible (essai 26 = 0 goutte) : l'établissement d'un réflexe conditionnel nécessite obligatoirement l'intégrité du cortex cérébral (où se créent les nouvelles liaisons synaptiques)."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [
       {
-        "question": "Quel est le nombre de synapses impliquées dans un réflexe myotatique pur ?",
-        "options": [
-          "Zéro",
-          "Une seule (monosynaptique)",
-          "Deux synapses",
-          "Plus de cinq synapses"
+        "question": "Quel est le récepteur sensoriel du réflexe myotatique ?",
+        "choices": [
+          "Le corpuscule de Pacini de la peau",
+          "Le fuseau neuromusculaire situé dans le muscle lui-même",
+          "La rétine de l'œil",
+          "La cochlée de l'oreille"
         ],
-        "correctIndex": 1,
-        "explanation": "Le réflexe myotatique est le seul réflexe médullaire monosynaptique chez les vertébrés."
+        "answerIndex": 1,
+        "explanation": "Les fuseaux neuromusculaires détectent l'étirement du muscle et génèrent les PA sur les fibres sensitives Ia."
       },
       {
-        "question": "Quelle racine du nerf spinal contient les fibres nerveuses motrices ?",
-        "options": [
-          "La racine dorsale",
-          "La racine postérieure",
-          "La racine ventrale",
+        "question": "Lors du réflexe rotulien, quel muscle est l'agoniste (qui se contracte) ?",
+        "choices": [
+          "Le biceps brachial",
+          "Le quadriceps (extenseur de la jambe)",
+          "Les ischio-jambiers",
+          "Le jambier antérieur"
+        ],
+        "answerIndex": 1,
+        "explanation": "La percussion du tendon rotulien étire le quadriceps, qui se contracte par réflexe et provoque l'extension de la jambe."
+      },
+      {
+        "question": "Quel élément nerveux permet le relâchement simultané du muscle antagoniste lors d'un réflexe myotatique ?",
+        "choices": [
+          "Un interneurone inhibiteur dans la substance grise médullaire",
+          "La gaine de myéline",
+          "Le corps calleux",
           "Le ganglion spinal"
         ],
-        "correctIndex": 2,
-        "explanation": "La loi de Bell-Magendie établit que la racine ventrale (antérieure) est motrice."
+        "answerIndex": 0,
+        "explanation": "Une collatérale de la fibre Ia active un interneurone inhibiteur qui génère un PPSI sur le motoneurone du muscle antagoniste."
       },
       {
-        "question": "Qu'est-ce qu'un réflexe inné ?",
-        "options": [
-          "Un réflexe acquis par apprentissage",
-          "Un comportement héréditaire et stéréotypé",
-          "Un acte purement volontaire",
-          "Un réflexe nécessitant le cortex cérébral"
+        "question": "Comment qualifie-t-on la coordination simultanée contraction de l'agoniste / relâchement de l'antagoniste ?",
+        "choices": [
+          "L'innervation réciproque",
+          "La conduction saltatoire",
+          "La dégénérescence wallérienne",
+          "L'accommodation"
         ],
-        "correctIndex": 1,
-        "explanation": "Les réflexes innés sont inscrits dans le patrimoine génétique de l'espèce."
+        "answerIndex": 0,
+        "explanation": "C'est le principe d'innervation réciproque (loi de Sherrington)."
       },
       {
-        "question": "Quel chercheur a mis en évidence les réflexes conditionnels ?",
-        "options": [
-          "Louis Pasteur",
-          "Ivan Pavlov",
-          "Charles Darwin",
-          "Claude Bernard"
+        "question": "Quelle est la principale différence entre un réflexe myotatique et un réflexe de flexion (retrait) ?",
+        "choices": [
+          "Le réflexe myotatique est volontaire",
+          "Le réflexe myotatique est monosynaptique (posture) alors que le réflexe de flexion est polysynaptique (protection)",
+          "Le réflexe de flexion n'utilise pas la moelle épinière",
+          "Le réflexe myotatique est acquis par apprentissage"
         ],
-        "correctIndex": 1,
-        "explanation": "Ivan Pavlov a démontré le conditionnement classique chez le chien."
+        "answerIndex": 1,
+        "explanation": "Le réflexe myotatique ne compte qu'une synapse centrale excitatrice ; le réflexe de flexion fait intervenir plusieurs interneurones."
       },
       {
-        "question": "Où se situe le corps cellulo-fugal du neurone sensitif d'un arc réflexe ?",
-        "options": [
-          "Dans la substance grise de la moelle",
-          "Dans le muscle effecteur",
-          "Dans le ganglion spinal de la racine dorsale",
-          "Dans le cortex moteur"
+        "question": "Dans un réflexe d'extension croisée (marche sur une épine du pied droit), que fait la jambe gauche ?",
+        "choices": [
+          "Elle se fléchit aussi",
+          "Elle s'étend (contraction des extenseurs) pour supporter le poids du corps",
+          "Elle se paralyse",
+          "Elle ne fait rien"
         ],
-        "correctIndex": 2,
-        "explanation": "Les neurones en T sensitifs ont leur corps cellulaire regroupé dans le ganglion spinal."
+        "answerIndex": 1,
+        "explanation": "Des interneurones traversent la commissure grise pour activer les extenseurs de la jambe opposée et maintenir l'équilibre."
+      },
+      {
+        "question": "Lequel des caractères suivants s'applique à un réflexe INNE (absolu) ?",
+        "choices": [
+          "Individuel et temporaire",
+          "Héréditaire, commun à toute l'espèce et immuable",
+          "Disparaît sans renforcement",
+          "Nécessite un apprentissage"
+        ],
+        "answerIndex": 1,
+        "explanation": "Un réflexe inné est inscrit dans le patrimoine génétique, présent dès la naissance et stable toute la vie."
+      },
+      {
+        "question": "Dans l'expérience de Pavlov, quel est le rôle initial du son de la cloche avant le conditionnement ?",
+        "choices": [
+          "Stimulus absolu",
+          "Stimulus neutre",
+          "Réflexe inné",
+          "Effecteur"
+        ],
+        "answerIndex": 1,
+        "explanation": "Avant association avec la viande, le son de la cloche ne déclenche aucune salivation : c'est un stimulus neutre."
+      },
+      {
+        "question": "Quel ordre chronologique est indispensable pour réussir le conditionnement de Pavlov ?",
+        "choices": [
+          "Stimulus absolu (viande) AVANT stimulus neutre (cloche)",
+          "Stimulus neutre (cloche) juste AVANT stimulus absolu (viande)",
+          "Cloche le matin et viande le soir",
+          "L'ordre n'a aucune importance"
+        ],
+        "answerIndex": 1,
+        "explanation": "Le stimulus neutre doit toujours annoncer (précéder de 1 à 2 s) le stimulus absolu."
+      },
+      {
+        "question": "Quelle structure nerveuse est indispensable à l'établissement d'un réflexe conditionnel ?",
+        "choices": [
+          "Uniquement la moelle épinière",
+          "Le cortex cérébral (création de nouvelles liaisons synaptiques)",
+          "Le ganglion spinal seul",
+          "Le cervelet seul"
+        ],
+        "answerIndex": 1,
+        "explanation": "Les réflexes conditionnels exigent l'intégrité du cortex cérébral."
+      },
+      {
+        "question": "Quelle différence distingue le conditionnement de Skinner (opérant) de celui de Pavlov (répondant) ?",
+        "choices": [
+          "Chez Skinner, l'animal agit activement sur son milieu (ex. appuie sur un levier) pour obtenir une récompense",
+          "Chez Skinner, l'animal est endormi",
+          "Chez Pavlov, le réflexe est héréditaire",
+          "Il n'y a aucune différence"
+        ],
+        "answerIndex": 0,
+        "explanation": "Le conditionnement opérant associe un comportement actif du sujet à sa conséquence (renforcement positif ou négatif)."
+      },
+      {
+        "question": "Lors d'un réflexe myotatique, le délai central mesuré est de 0,8 ms. Que prouve cette valeur ?",
+        "choices": [
+          "Qu'il n'y a aucune synapse",
+          "Que le circuit excitateur est monosynaptique (1 seule synapse centrale)",
+          "Qu'il y a 10 interneurones",
+          "Que le nerf est amyélinique"
+        ],
+        "answerIndex": 1,
+        "explanation": "Un délai synaptique valant environ $0{,}7$–$1\\text{ ms}$, un délai central de $0{,}8\\text{ ms}$ prouve l'existence d'une unique synapse centrale."
       }
     ],
     "fiche_memo": [
-      "Un arc réflexe comporte 5 éléments : récepteur, voie afférente, centre nerveux, voie efférente, effecteur.",
-      "Le réflexe myotatique est monosynaptique et myotatique (contraction suite à l'étirement).",
-      "La loi de Bell-Magendie : racines dorsales = sensitives, racines ventrales = motrices.",
-      "L'innervation réciproque permet la contraction du muscle agoniste et le relâchement de l'antagoniste.",
-      "Les réflexes innés sont automatiques et héréditaires.",
-      "Les réflexes acquis (conditionnels) résultent d'un apprentissage et d'associations répétées."
+      "Réflexe inné : involontaire, rapide, stéréotypé, héréditaire, commun à l'espèce et immuable (5 maillons : Récepteur → Voie afférente → Centre nerveux → Voie efférente → Effecteur).",
+      "Réflexe myotatique (rotulien, achilléen) : contraction d'un muscle en réponse à son propre étirement (détecté par les fuseaux neuromusculaires) → maintien de la posture et du tonus.",
+      "Innervation réciproque : la fibre sensitive Ia fait 1 synapse excitatrice directe (monosynaptique, PPSE) sur le motoneurone du muscle étiré, ET active 1 interneurone inhibiteur (disynaptique, PPSI) qui relâche le muscle antagoniste.",
+      "Réflexe de flexion (retrait) : nocicepteurs cutanés, circuit polysynaptique (plusieurs interneurones), rôle de protection (souvent couplé à l'extension croisée).",
+      "Réflexe conditionnel (Pavlov) : acquis, individuel, temporaire (s'éteint sans renforcement), exige le cortex cérébral et l'ordre strict SN juste avant SA répété.",
+      "Conditionnement opérant (Skinner) : apprentissage actif par essais-erreurs et renforcement (récompense/punition) ; automatisation des gestes quotidiens."
     ],
     "lexique": [
       {
-        "terme": "Arc réflexe",
-        "definition": "Trajet anatomique suivi par l'influx nerveux au cours d'un acte réflexe."
-      },
-      {
-        "terme": "Monosynaptique",
-        "definition": "Se dit d'un arc réflexe ne comportant qu'une seule synapse."
+        "terme": "Réflexe myotatique",
+        "definition": "Contraction réflexe et involontaire d'un muscle squelettique en réponse à son propre étirement, assurant le maintien de la posture et du tonus musculaire."
       },
       {
         "terme": "Fuseau neuromusculaire",
-        "definition": "Récepteur sensoriel sensible à l'étirement situé à l'intérieur du muscle."
+        "definition": "Récepteur sensoriel spécialisé logé à l'intérieur du muscle strié, sensible à l'étirement et relié au centre nerveux par des fibres sensitives rapides Ia."
       },
       {
         "terme": "Innervation réciproque",
-        "definition": "Mécanisme assurant la contraction d'un muscle et le relâchement simultané de son antagoniste."
+        "definition": "Coordination nerveuse réflexe assurant simultanément la contraction du muscle agoniste (voie monosynaptique excitatrice) et le relâchement du muscle antagoniste (interneurone inhibiteur)."
       },
       {
-        "terme": "Stimulus",
-        "definition": "Variation du milieu extérieur ou intérieur capable de déclencher une réponse nerveuse."
+        "terme": "Réflexe polysynaptique",
+        "definition": "Réflexe (tel le réflexe de retrait à la douleur) dont le circuit médullaire fait intervenir plusieurs interneurones en série entre le neurone sensitif et le motoneurone."
+      },
+      {
+        "terme": "Réflexe conditionnel (acquis)",
+        "definition": "Réflexe appris individuellement par association répétée d'un stimulus neutre précédant un stimulus absolu (Pavlov), nécessitant le cortex cérébral et s'éteignant sans renforcement."
+      },
+      {
+        "terme": "Conditionnement opérant",
+        "definition": "Apprentissage actif (Skinner) dans lequel la fréquence d'un comportement augmente s'il est suivi d'une récompense (renforcement positif) ou diminue s'il est suivi d'une punition."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Myotatique",
+        "front": "Définir le réflexe myotatique et préciser quel organe joue à la fois le rôle de récepteur et d'effecteur.",
+        "back": "C'est la contraction réflexe d'un muscle en réponse à son propre étirement (ex. rotulien, achilléen). Le muscle lui-même est à la fois récepteur (via ses fuseaux neuromusculaires) et effecteur."
+      },
+      {
+        "tag": "Circuit",
+        "front": "Comment fonctionne l'innervation réciproque dans la moelle épinière ?",
+        "back": "La fibre sensitive Ia se divise : 1 branche excite directement (monosynaptique, PPSE) le motoneurone du muscle étiré (contraction) ; 1 branche active un interneurone inhibiteur (PPSI) sur le motoneurone antagoniste (relâchement)."
+      },
+      {
+        "tag": "Chronométrie",
+        "front": "Comment prouver par le calcul qu'un réflexe est monosynaptique ?",
+        "back": "Calculer t_central = t_total - t_aller - t_retour - t_plaque_motrice. Si t_central ≈ 0,5 à 1 ms (soit 1 seul délai synaptique), le réflexe est monosynaptique."
+      },
+      {
+        "tag": "Comparaison",
+        "front": "Quelles sont les 4 grandes différences entre un réflexe inné et un réflexe conditionnel ?",
+        "back": "Inné : héréditaire, commun à l'espèce, permanent, centre sous-cortical (moelle/bulbe). Conditionnel : acquis, individuel, réversible (extinction sans renforcement), exige le cortex cérébral."
+      },
+      {
+        "tag": "Pavlov",
+        "front": "Quelles sont les conditions indispensables pour établir un réflexe conditionnel de Pavlov ?",
+        "back": "1. Ordre strict : SN juste avant SA. 2. Répétition de l'association. 3. Vigilance / absence de distractions. 4. Intégrité du cortex cérébral."
+      },
+      {
+        "tag": "Skinner",
+        "front": "Quelle différence entre le conditionnement de Pavlov et celui de Skinner ?",
+        "back": "Pavlov (répondant) : sujet passif associant deux stimuli (cloche → viande). Skinner (opérant) : sujet actif associant une action volontaire à sa récompense (levier → nourriture)."
       }
     ],
     "metadata_future": {
       "wolof_pret": false
-    },
-    "partie": "Programme officiel",
-    "resume_court": "Étude détaillée des mouvements involontaires, de l'arc réflexe médullaire, du réflexe myotatique monosynaptique et de la distinction entre réflexes innés et acquis."
+    }
   },
   {
     "id": "tle-svt-09-mouvements-volontaires",
     "niveau": "terminale",
     "serie": "S1, S2",
     "matiere": "svt",
+    "partie": "Partie 1 · Relations avec le milieu extérieur et Neurophysiologie",
     "numero_chapitre": 9,
     "titre_chapitre": "Les mouvements volontaires ou spontanés",
+    "resume_court": "Élaboration corticale de la commande motrice (aires préfrontale, prémotrice et aire motrice primaire, homoncule de Penfield), trajet anatomique des voies motrices pyramidales (faisceau croisé dans le bulbe rachidien et faisceau direct) et extrapyramidales, rôle du cervelet et conséquences cliniques des AVC (hémiplégie controlatérale).",
     "duree_heures": 4,
     "objectifs_pedagogiques": [
-      "Localiser l'aire motrice primaire dans le cortex frontal (homonculus moteur)",
-      "Expliquer le croisement des voies motrices pyramidales au niveau du bulbe rachidien",
-      "Relier lésions cérébrales (AVC) et hémiplégie controlatérale"
+      "Distinguer un mouvement volontaire d'un mouvement réflexe et localiser les aires corticales motrices (aire motrice primaire, aire prémotrice, aire motrice supplémentaire) dans le lobe frontal.",
+      "Expliquer la somatotopie de l'aire motrice primaire (homoncule moteur de Penfield) et la notion de plasticité corticale motrice.",
+      "Tracer le trajet complet de la voie motrice principale (voie pyramidale / cortico-spinale) depuis le cortex frontal jusqu'au muscle, en soulignant la décussation bulbaire.",
+      "Préciser les rôles complémentaires des voies extrapyramidales, des noyaux gris centraux et du cervelet dans la coordination et la posture.",
+      "Relier des lésions cérébrales (AVC) ou médullaires à leurs conséquences cliniques (hémiplégie controlatérale, paraplégie, tétraplégie) en sujet type BAC S1/S2."
     ],
     "prerequis": [
-      "Structure générale du système nerveux central et périphérique",
-      "Propriétés physiologiques des neurones : potentiel de repos et potentiel d'action",
-      "Fonctionnement de la synapse neuro-neuronique"
+      "Organisation de l'encéphale et cartographie des lobes cérébraux (Chapitre 1).",
+      "Organisation de la moelle épinière et rôle conducteur de la substance blanche (Chapitre 2).",
+      "Transmission synaptique, intégration neuronale et réflexes médullaires (Chapitres 7 et 8)."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Dans quel lobe cérébral se situe l'aire motrice primaire qui déclenche l'exécution des mouvements volontaires ?",
+        "choices": [
+          "Le lobe occipital",
+          "Le lobe frontal, juste en avant de la scissure de Rolando",
+          "Le lobe temporal, sous la scissure de Sylvius",
+          "Le lobe pariétal, en arrière de la scissure de Rolando"
+        ],
+        "answerIndex": 1,
+        "explanation": "L'aire motrice primaire (circonvolution frontale ascendante) se situe dans le lobe frontal, immédiatement en avant de la scissure de Rolando."
+      },
+      {
+        "question": "À quel niveau anatomique croisent majoritairement les fibres de la voie motrice pyramidale ?",
+        "choices": [
+          "Dans le corps calleux",
+          "Au niveau du bulbe rachidien (décussation pyramidale)",
+          "Dans le ganglion spinal",
+          "Dans les muscles squelettiques"
+        ],
+        "answerIndex": 1,
+        "explanation": "Environ 80 % des fibres pyramidales croisent la ligne médiane dans le bulbe rachidien, expliquant que l'hémisphère gauche commande la moitié droite du corps."
+      },
+      {
+        "question": "Quelle est la conséquence d'un AVC détruisant l'aire motrice primaire de l'hémisphère cérébral DROIT ?",
+        "choices": [
+          "Une hémiplégie du côté droit",
+          "Une hémiplégie du côté gauche (controlatérale)",
+          "Une cécité totale",
+          "Aucun trouble moteur"
+        ],
+        "answerIndex": 1,
+        "explanation": "En raison du croisement des voies pyramidales dans le bulbe rachidien, une lésion corticale motrice droite entraîne une paralysie de l'hémicorps gauche."
+      }
     ],
     "sections": [
       {
-        "titre": "1. Organisation générale de la motricité volontaire et genèse de la commande corticale",
-        "explication_complete": [
-          "Le mouvement volontaire se distingue du mouvement réflexe par son caractère conscient, intentionnel et adaptable aux variations de l'environnement. Il prend naissance non pas au niveau de la moelle épinière, mais dans les aires supérieures du cortex cérébral, plus précisément dans le lobe frontal.",
-          "L'élaboration de la commande motrice est un processus complexe qui mobilise plusieurs structures interconnectées. Elle débute dans les aires associatives préfrontales et prémoristes, où s'élabore le projet moteur (que faire et comment le faire). Ces aires préparent la stratégie du mouvement avant de confier l'exécution finale à l'aire motrice primaire, située en avant du sillon central (scissure de Rolando).",
-          "L'aire motrice primaire (ou aire 4 de Brodmann) contient les neurones pyramidaux géants (cellules de Betz), dont les axones constituent le point de départ de la voie motrice principale. La somatotopie motrice est la représentation ordonnée de la surface corporelle au niveau de cette aire corticale. Cette représentation n'est pas proportionnelle à la taille réelle des parties du corps, mais à la finesse et à la complexité des mouvements qu'elles réalisent : on parle de l'homonculus moteur de Penfield.",
-          "Sur cet homonculus inversé (la tête en bas, les pieds en haut), les mains, les doigts et les organes de la phonation occupent une surface disproportionnée par rapport au tronc ou aux membres inférieurs, traduisant l'hyper-représentation corticale des structures impliquées dans la manipulation fine et le langage."
-        ],
-        "encadres": [
+        "titre": "1. Naissance de la commande motrice dans le cortex cérébral",
+        "sous_sections": [
           {
-            "type": "REGLE",
-            "titre": "Somatotopie et Homonculus moteur",
-            "contenu": "L'organisation topographique de l'aire motrice primaire montre qu'à chaque région du corps correspond un territoire cortical spécifique. La surface allouée à une partie du corps est directement proportionnelle à la précision de sa commande motrice."
+            "numero": "1.1",
+            "titre": "Du projet moteur à l'exécution : aires préfrontale, prémotrice et motrice primaire",
+            "explication_complete": [
+              "Un mouvement volontaire (ou spontané) — comme écrire un devoir, saisir un verre d'eau ou frapper un ballon — se caractérise par son caractère conscient, intentionnel, précis et adaptable au contexte. Contrairement au réflexe médullaire, il prend naissance dans le cortex du lobe frontal et met en jeu une hiérarchie fonctionnelle de trois régions corticales interconnectées :",
+              "1. Le cortex préfrontal (partie antérieure du lobe frontal) : c'est le siège de l'intention, de la décision et de la motivation (« je décide de prendre mon stylo »).",
+              "2. Les aires motrices associatives — aire prémotrice et aire motrice supplémentaire (situées juste en avant de l'aire motrice primaire) : elles planifient et programment la séquence ordonnée et coordonnée des contractions musculaires nécessaires au geste. Les études d'IRMf montrent que ces aires s'activent déjà lorsqu'on se contente d'IMAGINER un mouvement sans le faire ! Une lésion de l'aire prémotrice ne paralyse pas le patient mais provoque une apraxie (incapacité à coordonner un geste complexe comme boutonner sa chemise).",
+              "3. L'aire motrice primaire (circonvolution frontale ascendante, juste en avant de la scissure de Rolando) : c'est l'aire d'EXÉCUTION finale. Elle contient des neurones pyramidaux géants (cellules de Betz) dont les longs axones descendent directement vers les centres moteurs du tronc cérébral et de la moelle épinière pour commander la contraction des muscles."
+            ],
+            "formules": [
+              "\\text{Cortex préfrontal (intention)} \\longrightarrow \\text{Aire prémotrice (programmation)} \\longrightarrow \\text{Aire motrice primaire (exécution)}"
+            ],
+            "tableau": {
+              "titre": "Hiérarchie des aires corticales impliquées dans le mouvement volontaire",
+              "colonnes": [
+                "Aire du lobe frontal",
+                "Fonction précise",
+                "Effet d'une lésion"
+              ],
+              "lignes": [
+                [
+                  "Cortex préfrontal",
+                  "Décision, intention et stratégie comportementale",
+                  "Troubles du jugement, perte d'initiative motrice"
+                ],
+                [
+                  "Aire prémotrice / AMS",
+                  "Planification et programmation séquentielle des gestes",
+                  "Apraxie (gestes maladroits ou impossibles à enchaîner sans paralysie)"
+                ],
+                [
+                  "Aire motrice primaire",
+                  "Exécution finale (cellules pyramidales de Betz)",
+                  "Paralysie volontaire (hémiplégie) controlatérale"
+                ]
+              ]
+            },
+            "methode": {
+              "titre": "Distinguer aire prémotrice et aire motrice primaire sur un document d'IRMf",
+              "etapes": [
+                "Condition « imaginer le geste sans bouger » : seule l'aire prémotrice / AMS s'active.",
+                "Condition « exécuter réellement le geste » : l'aire prémotrice ET l'aire motrice primaire (juste devant Rolando) s'activent simultanément."
+              ]
+            },
+            "exemple_resolu": {
+              "titre": "Expérience d'ablation sélective chez l'animal et observations cliniques",
+              "enonce": "Un patient ayant subi une lésion localisée juste en avant de l'aire motrice primaire gauche conserve toute sa force musculaire dans la main droite, mais ne parvient plus à réaliser dans l'ordre les gestes simples pour allumer une allumette ou écrire son nom. Nommer l'aire lésée et ce symptôme.",
+              "etapes": [
+                "La force musculaire étant intacte, l'aire motrice primaire (exécutrice) et la voie pyramidale ne sont pas détruites.",
+                "L'impossibilité de programmer et d'enchaîner une séquence gestuelle malgré l'absence de paralysie caractérise une apraxie, liée à une lésion de l'aire prémotrice (aire motrice associative) du lobe frontal gauche."
+              ],
+              "conclusion": "L'aire prémotrice est indispensable à la programmation des gestes coordonnés avant leur exécution par l'aire motrice primaire."
+            },
+            "attention": {
+              "titre": "Mouvement volontaire ≠ absence de retours sensoriels",
+              "contenu": "Tout mouvement volontaire précis s'appuie en permanence sur des informations sensorielles (vision, toucher, proprioception des muscles) qui renseignent le cortex en temps réel pour corriger la trajectoire."
+            }
           },
           {
-            "type": "ATTENTION",
-            "titre": "Ne pas confondre aire motrice et aire sensitive",
-            "contenu": "L'aire motrice primaire est située en avant du sillon central (dans le lobe frontal). L'aire somesthésique primaire est située en arrière de ce même sillon (dans le lobe pariétal). Bien que les deux possèdent un homonculus, l'un gère la motricité et l'autre la sensibilité."
+            "numero": "1.2",
+            "titre": "Somatotopie motrice (homoncule de Penfield) et plasticité corticale",
+            "explication_complete": [
+              "Grâce à des stimulations électriques localisées pratiquées sur le cortex moteur de patients éveillés lors d'interventions neurochirurgicales, le neurochirurgien Wilder Penfield (1937) a dressé une carte précise de l'aire motrice primaire : chaque groupe musculaire du corps est commandé par un territoire cortical bien délimité, disposé de haut en bas (pied et jambe en haut, vers la scissure interhémisphérique ; tronc et bras au milieu ; main, doigts, visage et langue en bas, vers la scissure de Sylvius).",
+              "Cette organisation topographique est appelée somatotopie motrice (représentée par l'homoncule moteur de Penfield). Sa caractéristique frappante est la DISPROPORTION des surfaces : les régions douées d'une motricité extrêmement fine et précise — en particulier la main (le pouce), les lèvres, la langue et le larynx — occupent une surface corticale immense (plus de la moitié de l'aire motrice primaire !), alors que des muscles très volumineux mais peu précis comme le dos ou la cuisse occupent un territoire minuscule.",
+              "De plus, cette carte motrice n'est pas figée à la naissance : elle présente une plasticité cérébrale remarquable. Chez un joueur de kora, un pianiste ou un artisan qui entraîne quotidiennement ses doigts, la surface corticale dédiée aux doigts s'étend aux dépens des territoires voisins ; de même, après un AVC, une rééducation kinésithérapique intensive permet à des territoires corticaux voisins sains de prendre partiellement le relais des zones détruites."
+            ],
+            "formules": [
+              "\\text{Surface corticale motrice} \\propto \\text{Finesse et précision du mouvement (et non volume du muscle)}"
+            ],
+            "tableau": {
+              "titre": "Organisation de l'homoncule moteur de Penfield (du haut vers le bas de l'aire motrice)",
+              "colonnes": [
+                "Position sur l'aire motrice primaire",
+                "Territoires commandés",
+                "Surface corticale relative"
+              ],
+              "lignes": [
+                [
+                  "Sommet (face interne et bord supérieur)",
+                  "Orteils, pied, jambe, hanche",
+                  "Modérée"
+                ],
+                [
+                  "Partie moyenne",
+                  "Tronc, épaule, bras, avant-bras",
+                  "Petite pour le tronc, moyenne pour le bras"
+                ],
+                [
+                  "Partie moyenne-basse",
+                  "Main, doigts, pouce",
+                  "Très grande (motricité fine)"
+                ],
+                [
+                  "Base (près de la scissure de Sylvius)",
+                  "Visage, lèvres, langue, larynx",
+                  "Très grande (mimiques et parole)"
+                ]
+              ]
+            },
+            "methode": {
+              "titre": "Justifier la disproportion de l'homoncule de Penfield au BAC",
+              "etapes": [
+                "Rappeler que chaque fibre musculaire d'un muscle précis (doigts, œil, langue) fait partie de petites unités motrices commandées par un très grand nombre de neurones pyramidaux corticaux.",
+                "Conclure que la surface corticale est proportionnelle à la densité d'innervation et à la précision du contrôle moteur, jamais à la masse anatomique du muscle."
+              ]
+            },
+            "exemple_resolu": {
+              "titre": "Plasticité corticale chez un musicien pratiquant la kora",
+              "enonce": "Par IRMf, on mesure la surface du cortex moteur dédiée aux doigts de la main chez des joueurs professionnels de kora à Dakar et chez des témoins non musiciens : elle est en moyenne $40\\,\\%$ plus étendue chez les musiciens. Comment nommer et expliquer cette différence ?",
+              "etapes": [
+                "Ce phénomène est la plasticité cérébrale (ou plasticité corticale).",
+                "L'entraînement quotidien intensif des doigts renforce les synapses existantes et recrute des neurones corticaux voisins pour améliorer la vitesse et la précision gestuelle, augmentant ainsi la représentation corticale des doigts."
+              ],
+              "conclusion": "La carte motrice corticale se remodèle dynamiquement en fonction de l'apprentissage et de la pratique."
+            },
+            "attention": {
+              "titre": "Somatotopie inversée : les pieds en haut, la tête en bas !",
+              "contenu": "Sur l'aire motrice primaire, le corps est représenté « la tête en bas » : les membres inférieurs sont tout en haut du lobe frontal, tandis que le visage et la langue sont tout en bas, près de la scissure de Sylvius."
+            }
           }
-        ],
-        "formules": []
-      },
-      {
-        "titre": "2. Les voies de la motricité volontaire : le trajet de l'influx nerveux moteur",
-        "explication_complete": [
-          "Une fois élaborée dans le cortex cérébral, la commande motrice doit être acheminée rapidement et précisément vers les effecteurs musculaires squelettiques situés dans tout l'organisme. Ce transport est assuré par la voie pyramidale (ou voie corticospinale).",
-          "Le trajet de la voie pyramidale est direct et monosynaptique pour les mouvements les plus fins. Les axones des neurones pyramidaux quittent le cortex, traversent la substance blanche sous-corticale (capsule interne), le pédoncule cérébral (mésencéphale), la protubérance annulaire (pont) pour atteindre la face ventrale du bulbe rachidien.",
-          "Au niveau de la partie inférieure du bulbe rachidien, la grande majorité de ces fibres nerveuses (environ $80\\%$ à $90\\%$) croisent la ligne médiane : c'est la décussation pyramidale. Ces fibres forment le faisceau corticospinal croisé (ou latéral) qui descend dans le cordon latéral de la moelle épinière du côté opposé. Les fibres restantes ($10\\%$ à $20\\%$) descendent du même côté et constituent le faisceau corticospinal direct (ou ventral).",
-          "Cette organisation anatomique explique la commande croisée (controlatérale) de la motricité : l'hémisphère cérébral droit commande les muscles de la moitié gauche du corps, et réciproquement."
-        ],
-        "encadres": [
-          {
-            "type": "METHODE",
-            "titre": "Tracer le trajet de la voie pyramidale",
-            "contenu": "Pour restituer correctement le trajet de la voie motrice dans une épreuve d'examen, il faut respecter l'ordre anatomique strict : Cortex moteur $\\rightarrow$ Capsule interne $\\rightarrow$ Pédoncule cérébral $\\rightarrow$ Bulbe rachidien (décussation) $\\rightarrow$ Moelle épinière $\\rightarrow$ Motoneurone $\\rightarrow$ Muscle squelettique."
-          },
-          {
-            "type": "EXEMPLE_RESOLU",
-            "titre": "Analyse d'une lésion unilatérale de la capsule interne",
-            "contenu": "Enoncé : Un patient victime d'un accident vasculaire cérébral (AVC) ischémique touchant la capsule interne gauche présente une paralysie de tout le côté droit du corps. Expliquer ce symptôme.\n\nRésolution : La capsule interne est traversée par toutes les fibres motrices descendant du cortex vers la moelle épinière, avant qu'elles ne décussent dans le bulbe. Une lésion de la capsule interne gauche interrompt le flux nerveux issu de l'hémisphère gauche. Comme ces fibres vont majoritairement croiser plus bas pour innerver le côté droit, l'interruption se traduit par une paralysie totale du côté droit (hémiplégie controlatérale)."
-          }
-        ],
-        "formules": [
-          "\\text{Voie pyramidale} = \\text{Cortex moteur} \\xrightarrow{\\text{Capsule interne}} \\text{Tronc Cérébral} \\xrightarrow{\\text{Décussation bulbaire}} \\text{Moelle épinière}"
         ]
       },
       {
-        "titre": "3. Physiopathologie de la motricité volontaire : les accidents vasculaires cérébraux et l'hémiplégie",
-        "explication_complete": [
-          "L'intégrité de la commande volontaire dépend entièrement d'un apport suffisant en oxygène et en glucose pour les neurones du système nerveux central. Lorsque la vascularisation cérébrale est interrompue, les cellules nerveuses subissent une nécrose rapide : c'est l'accident vasculaire cérébral (AVC).",
-          "Selon la nature de l'obstruction, on distingue l'AVC ischémique (occlusion d'une artère cérébrale par un thrombus ou un embole) et l'AVC hémorragique (rupture d'un vaisseau sanguin provoquant un hématome compressif). Dans les deux cas, la destruction du tissu de l'aire motrice primaire ou de la capsule interne entraîne un syndrome clinique caractéristique appelé hémiplégie.",
-          "L'hémiplégie se manifeste par la perte de la motricité volontaire d'une moitié du corps. Si la lésion siège dans l'hémisphère cérébral droit, l'hémiplégie est à gauche (controlatérale). On observe initialement une phase flasque (perte de tonus et abolition des réflexes), suivie d'une phase spastique (exagération des réflexes ostéo-tendineux et hypertonie musculaire par levée du contrôle inhibiteur des centres supérieurs).",
-          "La plasticité cérébrale, capacité des neurones sains environnants à réorganiser les réseaux synaptiques, constitue le principal espoir de récupération fonctionnelle lors de la rééducation physique et motrice menée après la phase aiguë."
-        ],
-        "encadres": [
+        "titre": "2. Les voies motrices descendantes : voies pyramidale et extrapyramidales",
+        "sous_sections": [
           {
-            "type": "REGLE",
-            "titre": "Loi de controlatéralité des lésions motrices",
-            "contenu": "Toute lésion unilatérale située au-dessus de la décussation pyramidale (cortex moteur, capsule interne, pédoncule) entraîne une atteinte motrice (paralysie ou parésie) strictement controlatérale, c'est-à-dire du côté opposé à la lésion."
+            "numero": "2.1",
+            "titre": "La voie pyramidale (cortico-spinale) : trajet direct à deux neurones",
+            "explication_complete": [
+              "La voie pyramidale (ou faisceau cortico-spinal) est la voie royale de la motricité volontaire fine et précise (en particulier des mains et des doigts). Elle est remarquablement directe puisqu'elle ne comporte qu'une chaîne de DEUX neurones successifs entre le cortex cérébral et le muscle squelettique :",
+              "1. Le neurone central (neurone pyramidal de Betz) : son corps cellulaire siège dans l'aire motrice primaire du lobe frontal. Son très long axone myélinisé descend dans la substance blanche cérébrale (capsule interne), traverse le mésencéphale et le pont, puis atteint la partie antérieure du bulbe rachidien (les « pyramides bulbaires », d'où son nom). À ce niveau, les fibres se séparent en deux faisceaux :",
+              "- Le faisceau pyramidal CROISÉ (majoritaire, environ $80$ à $85\\,\\%$ des fibres) : ses axones croisent la ligne médiane dans le bulbe rachidien (décussation pyramidale), puis descendent dans le cordon latéral de la substance blanche de la moelle épinière du côté OPPOSÉ à leur hémisphère d'origine.",
+              "- Le faisceau pyramidal DIRECT (minoritaire, environ $15$ à $20\\,\\%$ des fibres) : ses axones descendent sans croiser dans le cordon antérieur de la moelle du même côté, puis finissent eux aussi par croiser la ligne médiane à l'étage médullaire où ils s'arrêtent !",
+              "2. Le neurone périphérique (motoneurone α) : dans la corne antérieure de la substance grise médullaire, l'axone pyramidal fait synapse (directement ou via un interneurone) avec le corps cellulaire du motoneurone α. L'axone de ce motoneurone quitte la moelle par la racine ventrale, emprunte le nerf rachidien et commande directement la contraction des fibres musculaires au niveau de la plaque motrice.",
+              "Conséquence fondamentale : puisque la quasi-totalité des fibres pyramidales croisent la ligne médiane (dans le bulbe ou dans la moelle), la commande motrice volontaire est CONTROLATÉRALE : l'hémisphère cérébral gauche commande la moitié droite du corps, et l'hémisphère droit commande la moitié gauche du corps."
+            ],
+            "formules": [
+              "\\text{Voie pyramidale (2 neurones)} : \\text{Neurone pyramidal (cortex frontal)} \\xrightarrow{\\text{Décussation bulbaire}} \\text{Motoneurone } \\alpha \\text{ (corne ventrale)} \\longrightarrow \\text{Muscle controlatéral}"
+            ],
+            "tableau": {
+              "titre": "Les deux faisceaux de la voie motrice pyramidale",
+              "colonnes": [
+                "Faisceau",
+                "Proportion",
+                "Lieu du croisement (décussation)",
+                "Trajet dans la moelle épinière"
+              ],
+              "lignes": [
+                [
+                  "Faisceau pyramidal croisé",
+                  "80 à 85 %",
+                  "Bulbe rachidien (décussation pyramidale)",
+                  "Cordon latéral controlatéral"
+                ],
+                [
+                  "Faisceau pyramidal direct",
+                  "15 à 20 %",
+                  "À l'étage terminal dans la moelle épinière",
+                  "Cordon antérieur homolatéral puis croisement"
+                ]
+              ]
+            },
+            "methode": {
+              "titre": "Schématiser la voie pyramidale au BAC en 4 étages",
+              "etapes": [
+                "Empiler verticalement 4 coupes simples : (1) Hémisphères cérébraux (aire motrice primaire) ; (2) Bulbe rachidien (marquer nettement le croisement en X) ; (3) Moelle épinière (corne antérieure) ; (4) Muscle du côté opposé.",
+                "Tracer le 1er neurone (central) de l'aire motrice gauche → croisement dans le bulbe → corne antérieure droite de la moelle.",
+                "Tracer le 2e neurone (motoneurone α) de la corne antérieure droite → racine ventrale → nerf rachidien → muscle droit."
+              ]
+            },
+            "exemple_resolu": {
+              "titre": "Comparaison d'une lésion au-dessus vs en dessous du bulbe rachidien",
+              "enonce": "Deux patients présentent une lésion unilatérale du côté GAUCHE du système nerveux central : chez le patient 1, la lésion touche l'aire motrice primaire gauche ; chez le patient 2, la lésion touche la moitié gauche de la moelle épinière en T10. De quel côté siège la paralysie chez chacun ?",
+              "etapes": [
+                "Patient 1 (lésion au-dessus de la décussation bulbaire) : les fibres pyramidales gauches n'ont pas encore croisé → paralysie de l'hémicorps DROIT (controlatérale).",
+                "Patient 2 (lésion en dessous de la décussation bulbaire) : les fibres qui descendent dans la moitié gauche de la moelle proviennent déjà de l'hémisphère droit et commandent la jambe gauche → paralysie de la jambe GAUCHE (homolatérale)."
+              ],
+              "conclusion": "Toute lésion au-dessus du bulbe donne une paralysie controlatérale ; toute hémisection médullaire sous le bulbe donne une paralysie homolatérale."
+            },
+            "attention": {
+              "titre": "Ne pas oublier le rôle de « voie finale commune » du motoneurone α",
+              "contenu": "Le motoneurone α de la corne antérieure reçoit à la fois les fibres pyramidales (volontaires), les fibres extrapyramidales (posture) et les fibres sensitives réflexes : c'est lui qui intègre tous ces signaux avant de commander le muscle."
+            }
           },
           {
-            "type": "ATTENTION",
-            "titre": "Atteintes sous-bulbaires",
-            "contenu": "Si la lésion nerveuse survient dans la moelle épinière (en aval de la décussation) ou au niveau du nerf périphérique, la paralysie est ipsilatérale (du même côté que la lésion). Il ne faut donc pas généraliser la controlatéralité aux atteintes médullaires."
+            "numero": "2.2",
+            "titre": "Rôles complémentaires des voies extrapyramidales, des noyaux gris et du cervelet",
+            "explication_complete": [
+              "Si la voie pyramidale commande le mouvement volontaire fin, elle ne pourrait jamais produire un geste harmonieux et équilibré sans le concours permanent de trois systèmes moteurs associés : les voies extrapyramidales, les noyaux gris centraux et le cervelet.",
+              "1. Les voies extrapyramidales (voies indirectes polysynaptiques) : elles prennent naissance dans les aires motrices et associatives du cortex, font plusieurs relais synaptiques dans les noyaux gris centraux (striatum, substance noire) et les noyaux du tronc cérébral (noyau rouge, formation réticulée, noyaux vestibulaires), avant de descendre vers les motoneurones médullaires. Elles assurent l'ajustement automatique de la posture, le tonus musculaire de fond et les mouvements semi-automatiques associés (comme le balancement des bras pendant la marche).",
+              "2. Les noyaux gris centraux (ganglions de la base) : ils filtrent et facilitent le déclenchement des programmes moteurs sélectionnés tout en inhibant les mouvements parasites. Leur dysfonctionnement (déficit en dopamine de la substance noire dans la maladie de Parkinson) provoque lenteur d'initiation du mouvement (akinésie), rigidité musculaire et tremblements de repos.",
+              "3. Le cervelet : relié à la fois au cortex moteur, aux récepteurs proprioceptifs des muscles et à l'oreille interne (équilibre), il joue le rôle d'un véritable « comparateur » en temps réel. Il compare l'ordre moteur envoyé par le cortex avec le mouvement réellement exécuté par les muscles, et corrige instantanément la force, la direction et la chronologie du geste. Une lésion du cervelet ne paralyse pas, mais provoque une ataxie cérébelleuse (démarche titubante « ébrieuse », gestes imprécis dépassant leur cible, tremblements d'intention)."
+            ],
+            "formules": [
+              "\\text{Geste volontaire harmonieux} = \\text{Voie pyramidale (précision)} + \\text{Extrapyramidale (posture/tonus)} + \\text{Cervelet (coordination/équilibre)}"
+            ],
+            "tableau": {
+              "titre": "Rôles complémentaires des grands acteurs de la motricité volontaire",
+              "colonnes": [
+                "Structure motrice",
+                "Rôle physiologique",
+                "Troubles en cas de lésion"
+              ],
+              "lignes": [
+                [
+                  "Aire motrice primaire + voie pyramidale",
+                  "Commande volontaire fine et précise",
+                  "Hémiplégie (paralysie controlatérale)"
+                ],
+                [
+                  "Aire prémotrice",
+                  "Programmation des séquences gestuelles",
+                  "Apraxie (perte de l'enchaînement des gestes)"
+                ],
+                [
+                  "Noyaux gris centraux + extrapyramidal",
+                  "Initiation, fluidité, tonus de fond",
+                  "Maladie de Parkinson (rigidité, tremblements de repos, lenteur)"
+                ],
+                [
+                  "Cervelet",
+                  "Coordination, précision spatiale, équilibre",
+                  "Ataxie (démarche titubante, gestes imprécis, perte d'équilibre)"
+                ]
+              ]
+            },
+            "methode": {
+              "titre": "Distinguer lésion pyramidale et lésion cérébelleuse en clinique",
+              "etapes": [
+                "Lésion pyramidale : le patient est PARALYSÉ (il ne peut plus bouger son membre).",
+                "Lésion cérébelleuse : le patient N'EST PAS paralysé (il a toute sa force), mais ses mouvements sont maladroits, saccadés, imprécis et son équilibre est perturbé."
+              ]
+            },
+            "exemple_resolu": {
+              "titre": "Test doigt-nez en consultation neurologique",
+              "enonce": "Au cours d'un examen neurologique, on demande à un patient les yeux fermés de porter rapidement le bout de son index sur la pointe de son nez. Le patient possède une force normale dans le bras, mais son doigt oscille fortement et dépasse systématiquement la cible (hypermétrie). Quelle structure encéphalique est probablement atteinte ?",
+              "etapes": [
+                "La force musculaire étant normale, l'aire motrice primaire et la voie pyramidale sont intactes.",
+                "Le manque de précision spatiale et le dépassement de la cible (hypermétrie) traduisent un défaut de coordination et de freinage en temps réel du geste.",
+                "Cette fonction de comparateur et de régulateur de la précision motrice appartient au cervelet."
+              ],
+              "conclusion": "Ce test clinique (syndrome cérébelleux) révèle une atteinte du cervelet."
+            },
+            "attention": {
+              "titre": "Le cervelet contrôle le côté HOMOLATÉRAL du corps",
+              "contenu": "Contrairement aux hémisphères cérébraux (contrôle controlatéral), chaque hémisphère du cervelet coordonne les mouvements du MÊME côté du corps (double croisement de ses connexions)."
+            }
           }
-        ],
-        "formules": []
+        ]
+      },
+      {
+        "titre": "3. Troubles de la motricité volontaire : AVC et lésions médullaires",
+        "sous_sections": [
+          {
+            "numero": "3.1",
+            "titre": "Les Accidents Vasculaires Cérébraux (AVC) : mécanismes et conséquences",
+            "explication_complete": [
+              "Un Accident Vasculaire Cérébral (AVC) est l'interruption brutale de l'irrigation sanguine d'une région de l'encéphale. Comme les neurones sont extrêmement dépendants du dioxygène ($\\text{O}_2$) et du glucose (sans réserves propres), quelques minutes d'arrêt circulatoire suffisent à provoquer la mort irréversible (nécrose) des neurones de la zone touchée.",
+              "On distingue deux grands types d'AVC : (1) l'AVC ischémique (environ $80\\,\\%$ des cas), dû à l'obstruction d'une artère cérébrale par un caillot sanguin (thrombose ou embolie) ; (2) l'AVC hémorragique (environ $20\\,\\%$ des cas), dû à la rupture d'une artère cérébrale (souvent favorisée par l'hypertension artérielle non traitée, fréquente au Sénégal).",
+              "Lorsque l'AVC touche l'aire motrice primaire ou le trajet de la capsule interne dans un hémisphère (par exemple l'hémisphère gauche), il entraîne brutalement une hémiplégie controlatérale (paralysie de la moitié droite du corps : visage, bras et jambe droits), souvent associée à une aphasie si l'hémisphère gauche (aires de Broca/Wernicke) est touché. Les principaux facteurs de risque modifiables sont l'hypertension artérielle, le diabète, l'excès de cholestérol, le tabagisme et la sédentarité."
+            ],
+            "formules": [
+              "\\text{Obstruction ou rupture artérielle} \\implies \\text{Anoxie locale} \\implies \\text{Nécrose corticale} \\implies \\text{Hémiplégie controlatérale}"
+            ],
+            "tableau": {
+              "titre": "Classification des paralysies selon le siège de la lésion du SNC",
+              "colonnes": [
+                "Type de paralysie",
+                "Territoire paralysé",
+                "Siège typique de la lésion"
+              ],
+              "lignes": [
+                [
+                  "Hémiplégie",
+                  "Une moitié verticale du corps (gauche ou droite)",
+                  "Encéphale (aire motrice ou capsule interne de l'hémisphère opposé)"
+                ],
+                [
+                  "Paraplégie",
+                  "Les deux membres inférieurs (et bas du tronc)",
+                  "Moelle épinière thoracique ou lombaire (section complète)"
+                ],
+                [
+                  "Tétraplégie",
+                  "Les quatre membres (supérieurs et inférieurs)",
+                  "Moelle épinière cervicale (au-dessus de C7)"
+                ],
+                [
+                  "Monoplégie",
+                  "Un seul membre (ex. un bras)",
+                  "Lésion très localisée du cortex moteur ou d'un nerf périphérique"
+                ]
+              ]
+            },
+            "methode": {
+              "titre": "Reconnaître les signes d'alerte d'un AVC (urgence vitale)",
+              "etapes": [
+                "Symptôme 1 : déformation brutale d'un côté du visage (bouche qui tombe).",
+                "Symptôme 2 : faiblesse ou paralysie brutale d'un bras ou d'une jambe d'un même côté.",
+                "Symptôme 3 : trouble brutal de la parole ou de la compréhension.",
+                "Conduite à tenir : transfert immédiat aux urgences (chaque minute compte pour dissoudre un caillot ischémique)."
+              ]
+            },
+            "exemple_resolu": {
+              "titre": "Prédiction clinique d'un AVC touchant le sommet du lobe frontal droit",
+              "enonce": "Une IRM cérébrale révèle un petit AVC ischémique localisé uniquement tout en haut de l'aire motrice primaire de l'hémisphère droit (près de la scissure interhémisphérique). Quel membre sera paralysé ? Justifier.",
+              "etapes": [
+                "L'hémisphère droit commande le côté GAUCHE du corps (organisation controlatérale due à la décussation bulbaire).",
+                "D'après la somatotopie de l'homoncule de Penfield, la partie tout en haut de l'aire motrice primaire correspond au membre inférieur (pied et jambe).",
+                "La lésion étant très localisée, seule la jambe gauche sera touchée (monoplégie crurale gauche), sans paralysie du bras ni du visage."
+              ],
+              "conclusion": "La combinaison de la controlatéralité et de l'homoncule de Penfield permet de prédire exactement le membre atteint."
+            },
+            "attention": {
+              "titre": "Ne pas confondre hémiplégie et paraplégie",
+              "contenu": "Hémiplégie = moitié GAUCHE ou DROITE du corps (origine cérébrale). Paraplégie = les DEUX jambes (origine médullaire thoracique/lombaire)."
+            }
+          },
+          {
+            "numero": "3.2",
+            "titre": "Rééducation motrice et récupération par plasticité cérébrale",
+            "explication_complete": [
+              "Après un AVC, les neurones nécrosés ne sont pas remplacés par de nouveaux neurones issus de mitoses massives. Pourtant, de nombreux patients récupèrent une grande partie de leur motricité (marche, préhension) grâce à une rééducation précoce et régulière (kinésithérapie, ergothérapie).",
+              "Cette récupération repose sur la plasticité cérébrale : les circuits neuronaux voisins restés sains dans l'hémisphère lésé (et partiellement dans l'hémisphère opposé) développent de nouveaux bourgeonnements synaptiques et réorganisent leurs connexions pour prendre en charge les fonctions motrices perdues. Les clichés d'IRMf avant et après 6 mois de rééducation montrent clairement l'extension de nouvelles zones d'activation autour de la cicatrice de l'AVC."
+            ],
+            "formules": [
+              "\\text{Rééducation répétée} \\implies \\text{Bourgeonnement synaptique et réorganisation corticale} \\implies \\text{Récupération fonctionnelle}"
+            ],
+            "tableau": {
+              "titre": "Comparaison de la récupération après lésion centrale (AVC) vs périphérique (nerf)",
+              "colonnes": [
+                "Type de lésion",
+                "Mécanisme principal de récupération",
+                "Délai / Conditions"
+              ],
+              "lignes": [
+                [
+                  "AVC (cortex cérébral)",
+                  "Plasticité cérébrale (réorganisation des neurones voisins sains)",
+                  "Mois de rééducation kinésithérapique intensive"
+                ],
+                [
+                  "Section d'un nerf périphérique",
+                  "Régénération axonale guidée par les cellules de Schwann",
+                  "Suture microchirurgicale + repousse à 1–2 mm/jour"
+                ]
+              ]
+            },
+            "methode": {
+              "titre": "Interpréter des clichés d'IRMf avant et après rééducation d'un AVC",
+              "etapes": [
+                "Noter la disparition initiale du signal dans la zone nécrosée (correspondant à la paralysie).",
+                "Observer sur le cliché après rééducation l'apparition de nouvelles zones actives en périphérie de la lésion, traduisant la réorganisation fonctionnelle par plasticité cérébrale."
+              ]
+            },
+            "exemple_resolu": {
+              "titre": "Exploitation d'un suivi post-AVC par IRMf",
+              "enonce": "Un patient victime d'un AVC détruisant le territoire de la main droite dans l'hémisphère gauche retrouve 70 % de l'usage de sa main après 4 mois de kinésithérapie. L'IRMf montre que la zone détruite reste inactive, mais que des territoires voisins du cortex prémoteur et moteur gauche s'activent fortement lorsqu'il bouge les doigts. Expliquer.",
+              "etapes": [
+                "La zone nécrosée reste inactive car les neurones morts ne régénèrent pas dans le SNC.",
+                "La stimulation répétée lors de la kinésithérapie a induit une réorganisation des connexions synaptiques (plasticité cérébrale) dans les aires voisines intactes, qui ont pris le relais de la commande des doigts."
+              ],
+              "conclusion": "La plasticité cérébrale explique le rôle irremplaçable de la rééducation précoce après un AVC."
+            },
+            "attention": {
+              "titre": "Plasticité ≠ multiplication massive de nouveaux neurones corticaux",
+              "contenu": "La récupération après un AVC provient surtout de la réorganisation des synapses et des réseaux de neurones SAINS voisins, pas de la repousse des neurones morts."
+            }
+          }
+        ]
+      },
+      {
+        "titre": "4. Synthèse : mouvement réflexe vs mouvement volontaire",
+        "sous_sections": [
+          {
+            "numero": "4.1",
+            "titre": "Tableau comparatif complet : réflexe médullaire vs mouvement volontaire",
+            "explication_complete": [
+              "En fin d'étude de la motricité (Chapitres 8 et 9), il est indispensable de savoir comparer de manière synthétique un mouvement involontaire (réflexe médullaire inné) et un mouvement volontaire, tout en montrant comment les deux systèmes coopèrent sur la même voie finale commune : le motoneurone α de la corne antérieure de la moelle épinière.",
+              "Alors que le réflexe médullaire est déclenché par un stimulus externe précis, traité rapidement dans la moelle épinière sans intervention obligatoire de la conscience et exécuté de manière stéréotypée, le mouvement volontaire naît d'une décision interne dans le cortex frontal, est programmé par les aires associatives et le cervelet, descend par la voie pyramidale croisée et s'adapte en permanence aux objectifs du sujet."
+            ],
+            "formules": [
+              "\\text{Voie finale commune} = \\text{Motoneurone } \\alpha \\text{ (reçoit les ordres volontaires ET les afférences réflexes)}"
+            ],
+            "tableau": {
+              "titre": "Comparaison synthétique : mouvement réflexe médullaire vs mouvement volontaire",
+              "colonnes": [
+                "Critère",
+                "Mouvement réflexe inné (médullaire)",
+                "Mouvement volontaire"
+              ],
+              "lignes": [
+                [
+                  "Caractère",
+                  "Involontaire, rapide, stéréotypé",
+                  "Conscient, intentionnel, précis et adaptable"
+                ],
+                [
+                  "Origine / Déclencheur",
+                  "Stimulus externe précis (étirement, douleur)",
+                  "Décision interne (cortex préfrontal)"
+                ],
+                [
+                  "Centre nerveux principal",
+                  "Moelle épinière (substance grise)",
+                  "Cortex cérébral (lobe frontal : aires prémotrice + motrice primaire)"
+                ],
+                [
+                  "Voies motrices",
+                  "Arc réflexe court (1 motoneurone)",
+                  "Voie pyramidale croisée (2 neurones) + extrapyramidale + cervelet"
+                ],
+                [
+                  "Effet d'une lésion corticale motrice",
+                  "Conservé (voire exagéré)",
+                  "Aboli (hémiplégie controlatérale)"
+                ]
+              ]
+            },
+            "methode": {
+              "titre": "Construire une synthèse comparative au BAC",
+              "etapes": [
+                "Comparer toujours point par point : déclencheur, centre nerveux, trajet nerveux, rapidité/adaptabilité et point de convergence (le motoneurone α).",
+                "Illustrer par un exemple concret montrant leur coopération (ex. marcher : intention volontaire + réflexes myotatiques posturaux + coordination cérébelleuse)."
+              ]
+            },
+            "exemple_resolu": {
+              "titre": "Coopération des trois systèmes moteurs lors d'un tir au football",
+              "enonce": "Expliquer comment interviennent le cortex frontal, le cervelet et les réflexes myotatiques lorsqu'un attaquant sénégalais effectue un tir cadré au football.",
+              "etapes": [
+                "Cortex préfrontal + aire prémotrice + aire motrice primaire : décident du tir, programment le geste et envoient la commande volontaire via la voie pyramidale croisée vers la jambe de frappe.",
+                "Cervelet : ajuste en temps réel la trajectoire, la force de frappe et l'équilibre dynamique.",
+                "Réflexes myotatiques médullaires : stabilisent automatiquement la jambe d'appui contre la gravité pendant le mouvement."
+              ],
+              "conclusion": "Tout geste quotidien ou sportif résulte de la synergie permanente entre motricité volontaire, coordination cérébelleuse et réflexes posturaux."
+            },
+            "attention": {
+              "titre": "Le motoneurone α appartient aux DEUX systèmes",
+              "contenu": "Un muscle ne possède pas des motoneurones séparés pour les réflexes et pour les mouvements volontaires : ce sont les MÊMES motoneurones α de la corne antérieure qui servent de voie finale commune."
+            }
+          },
+          {
+            "numero": "4.2",
+            "titre": "Hygiène du système nerveux et prévention des troubles moteurs",
+            "explication_complete": [
+              "La préservation des fonctions motrices et cognitives du système nerveux central repose sur des mesures de santé publique essentielles :",
+              "1. Prévention des AVC : dépistage et contrôle régulier de la tension artérielle (limiter le sel et les graisses saturées), activité physique régulière, contrôle du diabète, évitement du tabac et de l'alcool.",
+              "2. Prévention des traumatismes crâniens et médullaires : port systématique du casque à moto et de la ceinture de sécurité en voiture pour prévenir les fractures cervicales (tétraplégie) et les hématomes intracrâniens.",
+              "3. Prévention des substances neurotoxiques : l'alcool altère particulièrement le cervelet (perte d'équilibre, allongement du temps de réaction) et le cortex préfrontal (baisse de vigilance), augmentant drastiquement les risques d'accidents ; le sommeil suffisant est indispensable à la consolidation synaptique et à l'apprentissage."
+            ],
+            "formules": [
+              "\\text{Alcoolémie} \\uparrow \\implies \\text{Atteinte cérébelleuse et corticale} \\implies \\text{Temps de réaction } \\uparrow\\uparrow"
+            ],
+            "tableau": {
+              "titre": "Facteurs de risque majeurs pour le système nerveux moteur et prévention",
+              "colonnes": [
+                "Risque",
+                "Cible nerveuse",
+                "Mesure de prévention"
+              ],
+              "lignes": [
+                [
+                  "Hypertension artérielle",
+                  "Artères cérébrales (AVC)",
+                  "Suivi tensionnel, alimentation équilibrée, activité physique"
+                ],
+                [
+                  "Accidents sans casque/ceinture",
+                  "Crâne et colonne vertébrale",
+                  "Casque homologué, ceinture de sécurité"
+                ],
+                [
+                  "Alcool et drogues",
+                  "Cervelet, synapses corticales",
+                  "Abstinence au volant, information préventive"
+                ]
+              ]
+            },
+            "methode": {
+              "titre": "Relier une question d'hygiène nerveuse aux mécanismes du cours",
+              "etapes": [
+                "Toujours expliquer le lien biologique : par exemple, l'hypertension fragilise les artérioles cérébrales → risque d'AVC hémorragique → nécrose de l'aire motrice → hémiplégie."
+              ]
+            },
+            "exemple_resolu": {
+              "titre": "Pourquoi l'alcool provoque-t-il une démarche titubante ?",
+              "enonce": "Expliquer pourquoi une alcoolisation aiguë entraîne des gestes imprécis, une élocution pâteuse et une démarche titubante, ressemblant à un syndrome cérébelleux.",
+              "etapes": [
+                "L'éthanol traverse facilement la barrière hémato-encéphalique et potentialise les synapses inhibitrices à GABA (tout en inhibant les récepteurs au glutamate), notamment dans le cervelet.",
+                "Le cervelet étant temporairement perturbé dans son rôle de coordinateur de l'équilibre et de la précision gestuelle, le sujet présente une ataxie transitoire (démarche ébrieuse)."
+              ],
+              "conclusion": "L'alcool perturbe directement la transmission synaptique du cervelet et du cortex frontal."
+            },
+            "attention": {
+              "titre": "Les cellules nerveuses détruites par un AVC ou une fracture médullaire ne se remplacent pas",
+              "contenu": "La prévention (casque, tension artérielle, vigilance routière) est donc toujours infiniment plus efficace que le traitement a posteriori."
+            }
+          }
+        ]
       }
     ],
     "exercices": [
       {
         "numero": 1,
         "type": "Application",
-        "titre": "Analyse de la somatotopie motrice",
-        "enonce": "À Dakar, lors d'une consultation neurologique, un médecin examine un patient présentant une incapacité totale et isolée à bouger les doigts de la main droite, alors que la mobilité du bras et de l'épaule est conservée. En vous basant sur les connaissances relatives à l'homonculus moteur, indiquez la zone corticale précise qui a subi une lésion localisée.",
+        "titre": "Localisation des aires motrices et homoncule de Penfield",
+        "enonce": "1. Situer précisément l'aire motrice primaire et l'aire prémotrice sur un hémisphère cérébral.\n2. Quel est le rôle spécifique de chacune de ces deux aires ?\n3. Expliquer pourquoi la surface corticale dédiée aux doigts de la main est beaucoup plus grande que celle dédiée au dos sur l'homoncule de Penfield.",
         "corrige_etapes": [
-          "Étape 1 : Rappeler le principe de l'homonculus moteur de Penfield et la somatotopie de l'aire motrice primaire.",
-          "Étape 2 : Identifier la correspondance anatomique : la commande des doigts de la main occupe une région spécifique, très étendue et située dans la partie inférieure de l'aire motrice primaire (près de la scissure de Sylvius).",
-          "Étape 3 : Conclure que la lésion est extrêmement restreinte et localisée dans la zone corticale controlatérale (hémisphère gauche) correspondant précisément à la représentation de la main droite."
+          "1. Toutes deux sont situées dans le lobe frontal : l'aire motrice primaire occupe la circonvolution frontale ascendante, juste en avant de la scissure de Rolando ; l'aire prémotrice est située immédiatement en avant de l'aire motrice primaire.",
+          "2. L'aire prémotrice planifie et programme la séquence coordonnée du geste ; l'aire motrice primaire déclenche son exécution finale en envoyant les ordres moteurs via la voie pyramidale.",
+          "3. La surface corticale est proportionnelle à la finesse et à la précision du contrôle moteur (densité de neurones et petites unités motrices), et non à la taille ou à la masse musculaire : les doigts réalisent des mouvements infiniment plus fins que le dos."
         ],
-        "necessite_schema": false
+        "necessite_schema": true,
+        "description_schema": "Vue latérale du lobe frontal montrant scissure de Rolando, aire motrice primaire, aire prémotrice et homoncule."
       },
       {
         "numero": 2,
-        "type": "Approfondissement",
-        "titre": "Le trajet de l'influx moteur et la décussation",
-        "enonce": "Un étudiant en classe de Terminale S1 à Saint-Louis s'interroge sur le devenir des messages nerveux moteurs. Décrivez précisément le trajet parcouru par un train de potentiels d'action généré dans le cortex moteur gauche pour contracter le muscle biceps du bras droit. Précisez à quel niveau précis s'effectue le croisement des voies.",
+        "type": "Application",
+        "titre": "Trajet de la voie pyramidale et décussation",
+        "enonce": "1. Combien de neurones successifs constituent la voie motrice pyramidale du cortex jusqu'au muscle squelettique ? Préciser l'emplacement du corps cellulaire de chacun.\n2. Où se situe le croisement majoritaire (décussation) de cette voie ?\n3. Quelle est la conséquence clinique d'un AVC détruisant l'aire motrice primaire de l'hémisphère gauche ?",
         "corrige_etapes": [
-          "Étape 1 : Naissance du message dans les neurones pyramidaux de l'aire motrice primaire de l'hémisphère cérébral gauche.",
-          "Étape 2 : Descente des axones à travers la capsule interne gauche et les pédoncules cérébraux.",
-          "Étape 3 : Passage par la face ventrale du bulbe rachidien et décussation pyramidale (croisement de 85 % des fibres vers le côté droit).",
-          "Étape 4 : Descente dans le cordon latéral de la moelle épinière du côté droit (faisceau corticospinal croisé).",
-          "Étape 5 : Synapse avec le motoneurone alpha dans la corne ventrale de la moelle épinière cervicale droite, puis acheminement par le nerf rachidien jusqu'au muscle biceps droit."
+          "1. La voie pyramidale comprend 2 neurones : (a) le neurone central (pyramidal de Betz), corps cellulaire dans l'aire motrice primaire du lobe frontal ; (b) le neurone périphérique (motoneurone α), corps cellulaire dans la corne antérieure de la moelle épinière.",
+          "2. Environ 80 à 85 % des fibres pyramidales croisent la ligne médiane au niveau du bulbe rachidien (décussation pyramidale) ; les 15 à 20 % restantes croisent dans la moelle épinière.",
+          "3. En raison de cette décussation, un AVC de l'aire motrice primaire gauche provoque une hémiplégie controlatérale (paralysie volontaire de la moitié droite du corps)."
         ],
         "necessite_schema": true,
-        "description_schema": "Schéma fonctionnel et anatomique montrant l'encéphale, la décussation au niveau du bulbe rachidien, la moelle épinière et la commande du membre supérieur controlatéral."
+        "description_schema": "Schéma de la voie pyramidale en 4 étages montrant la décussation bulbaire."
       },
       {
         "numero": 3,
-        "type": "Sujet_Examen",
-        "titre": "Diagnostic clinique d'un AVC et hémiplégie",
-        "enonce": "À Thiès, un patient de 65 ans est admis aux urgences. L'examen clinique révèle une hémiplégie gauche totale (paralysie complète du bras gauche et de la jambe gauche), accompagnée d'une déviation de la commissure labiale du côté droit. L'imagerie médicale (IRM) met en évidence un foyer d'ischémie. Déterminez l'hémisphère cérébral touché par cet AVC et justifiez rigoureusement votre réponse en expliquant l'origine de l'atteinte motrice.",
+        "type": "Approfondissement",
+        "titre": "Diagnostic différentiel de 4 patients atteints de troubles moteurs",
+        "enonce": "Quatre patients présentent des troubles moteurs différents :\n- Patient 1 : paralysie complète des deux jambes (paraplégie) après une chute d'un échafaudage, réflexes rotuliens conservés.\n- Patient 2 : paralysie complète du bras gauche et de la jambe gauche (hémiplégie gauche) apparue brutalement.\n- Patient 3 : force musculaire normale dans les 4 membres, mais démarche titubante, perte d'équilibre et gestes qui dépassent leur cible.\n- Patient 4 : force normale, mais impossibilité d'enchaîner les gestes pour s'habiller.\nIdentifier pour chaque patient la structure nerveuse lésée et justifier brièvement.",
         "corrige_etapes": [
-          "Étape 1 : Analyser les symptômes cliniques : l'hémiplégie est localisée du côté gauche du corps (membres supérieurs et inférieurs gauches).",
-          "Étape 2 : Appliquer la règle de la commande controlatérale des mouvements volontaires pour les lésions sus-bulbaires.",
-          "Étape 3 : Déduire que l'interruption des voies motrices siège nécessairement dans l'hémisphère cérébral droit.",
-          "Étape 4 : Conclure que l'AVC ischémique a endommagé soit l'aire motrice primaire droite, soit la capsule interne droite, entraînant la perte de la motricité volontaire controlatérale."
+          "Patient 1 : section complète de la moelle épinière thoracique (ou lombaire haute) interrompant les voies pyramidales descendantes vers les deux jambes, tout en laissant intacts les arcs réflexes lombaires sous-jacents.",
+          "Patient 2 : AVC (ischémique ou hémorragique) de l'aire motrice primaire (ou capsule interne) de l'hémisphère cérébral DROIT (commande controlatérale).",
+          "Patient 3 : atteinte du cervelet (syndrome cérébelleux : ataxie, hypermétrie sans paralysie).",
+          "Patient 4 : lésion de l'aire prémotrice (apraxie : perte de la programmation séquentielle des gestes sans paralysie)."
         ],
         "necessite_schema": false
       },
       {
         "numero": 4,
-        "type": "Application",
-        "titre": "Comparaison réflexe et mouvement volontaire",
-        "enonce": "Expliquez brièvement pourquoi un mouvement volontaire présente un temps de latence (temps séparant la décision de l'action) beaucoup plus long qu'un mouvement réflexe myotatique.",
+        "type": "Approfondissement",
+        "titre": "Expériences de stimulation électrique et d'IRMf chez l'Homme",
+        "enonce": "Lors d'une étude d'IRMf chez un volontaire droitier, on compare deux tâches :\n- Tâche 1 : le volontaire imagine qu'il tape un message sur son téléphone avec son pouce droit, sans bouger aucun muscle → activation forte de l'aire prémotrice et de l'aire motrice supplémentaire (AMS) gauches ; aucune activation de l'aire motrice primaire.\n- Tâche 2 : le volontaire tape réellement le message avec son pouce droit → activation forte de l'aire prémotrice, de l'AMS ET de la région moyenne-basse de l'aire motrice primaire gauches, ainsi que du cervelet droit.\n1. Déduire de la comparaison des tâches 1 et 2 le rôle spécifique de l'aire prémotrice/AMS et celui de l'aire motrice primaire.\n2. Pourquoi les aires corticales activées sont-elles à GAUCHE alors que le cervelet activé est à DROITE ?",
         "corrige_etapes": [
-          "Étape 1 : Définir le circuit du réflexe myotatique (monosynaptique, trajet court moelle-muscle).",
-          "Étape 2 : Décrire le circuit du mouvement volontaire (intégration corticale complexe, analyse associative, transmission par la voie pyramidale longue avec de multiples relais synaptiques).",
-          "Étape 3 : Conclure que la complexité des traitements cérébraux et la longueur des voies ascendantes et descendantes expliquent la durée accrue du temps de latence volontaire."
+          "1. La tâche 1 montre que l'aire prémotrice et l'AMS élaborent et planifient le programme moteur (même sans mouvement). La tâche 2 montre que l'aire motrice primaire intervient spécifiquement pour l'exécution réelle du mouvement (envoi des PA vers les muscles du pouce).",
+          "2. Le cortex moteur contrôle le côté opposé du corps (controlatéral : hémisphère gauche → pouce droit, à cause de la décussation bulbaire), tandis que le cervelet coordonne le même côté du corps (homolatéral : cervelet droit → pouce droit)."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 5,
+        "type": "Sujet_Examen",
+        "titre": "Type BAC S2 — Maîtrise des connaissances : commande et voies de la motricité volontaire",
+        "enonce": "Partie I — Maîtrise des connaissances (Type BAC S2, 6 points).\nLa réalisation d'un mouvement volontaire précis met en jeu des structures corticales spécialisées et des voies motrices descendantes jusqu'aux muscles effecteurs.\nDans un exposé clair et structuré, illustré par un schéma annoté du trajet de la voie motrice principale :\n1. Expliquer comment s'élabore la commande motrice dans le lobe frontal (aires impliquées et somatotopie).\n2. Décrire le trajet anatomique de la voie pyramidale, le rôle complémentaire du cervelet et la conséquence d'un AVC de l'hémisphère gauche.",
+        "corrige_etapes": [
+          "Introduction : Définir le mouvement volontaire (conscient, intentionnel, adaptable) par opposition au réflexe, et annoncer le plan.",
+          "I. Élaboration corticale de la commande motrice : Cortex préfrontal (intention) → aire prémotrice / AMS (programmation séquentielle) → aire motrice primaire (en avant de Rolando, exécution par les cellules pyramidales de Betz). Présenter la somatotopie (homoncule de Penfield : tête en bas, grande surface pour les mains et le visage) et sa plasticité.",
+          "II. Voies motrices descendantes, cervelet et conséquences cliniques : Schéma annoté de la voie pyramidale à 2 neurones (neurone pyramidal cortical → décussation bulbaire pour 80 % des fibres → synapse dans la corne antérieure controlatérale avec le motoneurone α → racine ventrale → nerf → muscle). Rappeler le rôle des voies extrapyramidales (tonus/posture) et du cervelet (coordination, précision, équilibre). Expliquer qu'un AVC de l'aire motrice gauche provoque une hémiplégie droite (controlatérale), partiellement récupérable par rééducation grâce à la plasticité cérébrale.",
+          "Conclusion : La motricité volontaire repose sur un réseau hiérarchisé et plastique reliant le cortex frontal aux motoneurones médullaires."
+        ],
+        "necessite_schema": true,
+        "description_schema": "Schéma anatomique complet de la voie pyramidale croisée du lobe frontal jusqu'au muscle controlatéral."
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Type BAC S2 — Exploitation de documents : plasticité corticale et rééducation post-AVC",
+        "enonce": "Partie II — Compétences méthodologiques (Type BAC S2).\nÀ la suite d'un AVC ischémique localisé dans l'hémisphère cérébral gauche, un patient droitier souffre d'une paralysie de la main droite. On réalise des mesures de force de préhension de la main droite (en % de la normale) et des cartographies d'IRMf de l'aire motrice gauche :\n- Jour 3 (post-AVC) : force $= 5\\,\\%$ ; zone nécrosée de $3\\text{ cm}^2$ dans le territoire de la main (aucune activation) ; territoires voisins normaux.\n- Mois 2 (avec kinésithérapie quotidienne) : force $= 45\\,\\%$ ; zone nécrosée toujours inactive ($3\\text{ cm}^2$), mais apparition d'une activation nouvelle dans les territoires corticaux adjacents.\n- Mois 6 (avec kinésithérapie poursuivie) : force $= 80\\,\\%$ ; forte extension des zones activées autour de la lésion.\n1. Justifier pourquoi la lésion de l'hémisphère gauche paralyse la main droite.\n2. Analyser l'évolution de la force musculaire et des clichés d'IRMf du jour 3 au mois 6.\n3. Expliquer le mécanisme biologique permettant cette récupération alors que la zone nécrosée reste définitivement inactive.",
+        "corrige_etapes": [
+          "1. La commande motrice volontaire est controlatérale en raison de la décussation (croisement) des fibres de la voie pyramidale au niveau du bulbe rachidien : l'hémisphère gauche commande la main droite.",
+          "2. Entre le jour 3 et le mois 6, la force de la main droite passe de $5\\,\\%$ à $45\\,\\%$ puis $80\\,\\%$. Parallèlement, la cicatrice de l'AVC ($3\\text{ cm}^2$) ne se réactive jamais, mais les zones corticales saines voisines s'activent de plus en plus largement lors des mouvements de la main.",
+          "3. Cette récupération s'explique par la plasticité cérébrale stimulée par la kinésithérapie répétée : les neurones sains adjacents réorganisent leurs connexions synaptiques et prennent progressivement le relais fonctionnel de la commande de la main droite."
         ],
         "necessite_schema": false
       }
     ],
     "quiz": [
       {
-        "question": "Où est située l'aire motrice primaire responsable des mouvements volontaires ?",
-        "options": [
-          "Dans le lobe occipital en arrière du cerveau",
-          "Dans le lobe frontal en avant du sillon central",
-          "Dans le cervelet au niveau des hémisphères cérébelleux",
-          "Dans la corne ventrale de la moelle épinière"
+        "question": "Où se situe exactement l'aire motrice primaire ?",
+        "choices": [
+          "Dans le lobe pariétal, en arrière de la scissure de Rolando",
+          "Dans le lobe frontal, immédiatement en avant de la scissure de Rolando",
+          "Dans le lobe occipital",
+          "Dans le cervelet"
         ],
-        "correctIndex": 1,
-        "explanation": "L'aire motrice primaire (aire 4) est localisée dans le lobe frontal, précisément en avant du sillon central (scissure de Rolando)."
+        "answerIndex": 1,
+        "explanation": "L'aire motrice primaire correspond à la circonvolution frontale ascendante, juste en avant de la scissure de Rolando."
       },
       {
-        "question": "Qu'est-ce que l'homonculus moteur ?",
-        "options": [
-          "Une représentation cartographique sensitive de la peau sur le cortex pariétal",
-          "Une malformation congénitale du système nerveux central",
-          "Une représentation proportionnelle distordue du corps sur l'aire motrice primaire",
-          "Un noyau gris central impliqué dans la régulation du tonus musculaire"
+        "question": "Quel est le rôle principal de l'aire prémotrice (lobe frontal) ?",
+        "choices": [
+          "Analyser les images visuelles",
+          "Planifier et programmer l'enchaînement des mouvements complexes avant leur exécution",
+          "Commander le réflexe rotulien",
+          "Sécréter la dopamine"
         ],
-        "correctIndex": 2,
-        "explanation": "L'homonculus moteur est la représentation topographique corticale de l'organisme, où la taille des parties du corps est proportionnelle à la finesse de leur contrôle moteur."
+        "answerIndex": 1,
+        "explanation": "L'aire prémotrice prépare la séquence motrice ; sa lésion provoque une apraxie."
       },
       {
-        "question": "Où s'effectue la décussation pyramidale de la voie motrice principale ?",
-        "options": [
-          "Dans la capsule interne",
-          "Dans le thalamus",
-          "Dans le bulbe rachidien",
-          "Dans la moelle épinière lombaire"
+        "question": "Sur l'homoncule moteur de Penfield, pourquoi la main et les lèvres occupent-elles une surface énorme ?",
+        "choices": [
+          "Parce que ce sont les muscles les plus lourds du corps",
+          "Parce qu'ils assurent des mouvements d'une très grande finesse nécessitant beaucoup de neurones corticaux",
+          "Parce qu'ils ne sont pas reliés à la moelle épinière",
+          "Parce qu'ils sont situés dans le lobe occipital"
         ],
-        "correctIndex": 2,
-        "explanation": "La décussation pyramidale, croisement de la majorité des fibres de la voie corticospinale, se situe à la partie inférieure du bulbe rachidien."
+        "answerIndex": 1,
+        "explanation": "La surface corticale est proportionnelle à la précision motrice, pas à la masse anatomique."
       },
       {
-        "question": "Quelle est la conséquence clinique d'une lésion unilatérale de la capsule interne droite ?",
-        "options": [
-          "Une hémiplégie droite",
+        "question": "Combien de neurones en série comporte la voie pyramidale directe du cortex au muscle ?",
+        "choices": [
+          "1 seul neurone",
+          "2 neurones (neurone pyramidal + motoneurone α)",
+          "5 neurones",
+          "10 neurones"
+        ],
+        "answerIndex": 1,
+        "explanation": "Un neurone central (pyramidal de Betz) fait synapse dans la corne ventrale avec un motoneurone α qui innerve directement le muscle."
+      },
+      {
+        "question": "Où croise la majorité (80 %) des fibres de la voie pyramidale ?",
+        "choices": [
+          "Dans le corps calleux",
+          "Dans le bulbe rachidien (décussation pyramidale)",
+          "Dans le nerf sciatique",
+          "Dans le thalamus"
+        ],
+        "answerIndex": 1,
+        "explanation": "La décussation pyramidale a lieu dans la partie inférieure du bulbe rachidien."
+      },
+      {
+        "question": "Une lésion de l'aire motrice primaire de l'hémisphère gauche entraîne :",
+        "choices": [
           "Une hémiplégie gauche",
+          "Une hémiplégie droite (controlatérale)",
           "Une paraplégie",
-          "Une tétraplégie flasque"
+          "Une tétraplégie"
         ],
-        "correctIndex": 1,
-        "explanation": "Une lésion située dans l'hémisphère droit (comme la capsule interne droite) interrompt les fibres avant leur croisement bulbaire, provoquant une paralysie du côté controlatéral, soit à gauche."
+        "answerIndex": 1,
+        "explanation": "En raison de la décussation bulbaire, l'hémisphère gauche commande l'hémicorps droit."
       },
       {
-        "question": "Quel faisceau assure la transmission de la commande motrice volontaire croisée ?",
-        "options": [
-          "Le faisceau spinothalamique",
-          "Le faisceau corticospinal croisé (latéral)",
-          "Le cordon dorsal de Goll et Burdach",
-          "Le faisceau spino-cérébelleux"
+        "question": "Quelle est la principale conséquence d'une section complète de la moelle épinière au niveau thoracique T10 ?",
+        "choices": [
+          "Une hémiplégie droite",
+          "Une paraplégie (paralysie des deux jambes)",
+          "Une tétraplégie",
+          "Une apraxie"
         ],
-        "correctIndex": 1,
-        "explanation": "Le faisceau corticospinal croisé (ou latéral), issu de la décussation bulbaire, descend dans le cordon latéral de la moelle épinière pour innerver les motoneurones controlatéraux."
+        "answerIndex": 1,
+        "explanation": "La section thoracique coupe les voies pyramidales bilatérales destinées aux membres inférieurs (paraplégie)."
       },
       {
-        "question": "Qu'appelle-t-on phase spastique d'une hémiplégie ancienne ?",
-        "options": [
-          "Une abolition totale de tous les réflexes musculaires",
-          "Une atrophie musculaire irréversible immédiate",
-          "Une hypertonie musculaire avec exagération des réflexes ostéo-tendineux",
-          "Une disparition complète de l'activité électrique corticale"
+        "question": "Quel est le rôle majeur du cervelet dans le mouvement volontaire ?",
+        "choices": [
+          "Décider de l'intention du mouvement",
+          "Coordonner en temps réel la précision, la force et l'équilibre du geste",
+          "Produire l'acétylcholine des muscles",
+          "Remplacer la moelle épinière"
         ],
-        "correctIndex": 2,
-        "explanation": "Après la phase flasque initiale, l'hémiplégie évolue vers une spasticité caractérisée par une augmentation du tonus musculaire et une exagération des réflexes par levée du contrôle inhibiteur."
+        "answerIndex": 1,
+        "explanation": "Le cervelet ajuste la coordination et l'équilibre ; sa lésion donne une ataxie sans paralysie."
+      },
+      {
+        "question": "Quelle est la cause d'un AVC ischémique (80 % des AVC) ?",
+        "choices": [
+          "La rupture d'un muscle",
+          "L'obstruction d'une artère cérébrale par un caillot sanguin privant les neurones d'O2 et de glucose",
+          "Une infection de la peau",
+          "Un excès de liquide céphalo-rachidien"
+        ],
+        "answerIndex": 1,
+        "explanation": "L'obstruction artérielle provoque une ischémie (manque d'O2) et la nécrose rapide du tissu cérébral."
+      },
+      {
+        "question": "Quel phénomène biologique permet à un patient de récupérer partiellement après un AVC grâce à la rééducation ?",
+        "choices": [
+          "La conduction saltatoire",
+          "La plasticité cérébrale (réorganisation des connexions des neurones voisins sains)",
+          "La dégénérescence wallérienne",
+          "Le réflexe de Pavlov"
+        ],
+        "answerIndex": 1,
+        "explanation": "Les territoires corticaux sains adjacents se réorganisent pour prendre le relais des fonctions perdues."
+      },
+      {
+        "question": "Qu'appelle-t-on la « voie finale commune » des mouvements volontaires et des réflexes médullaires ?",
+        "choices": [
+          "Le corps calleux",
+          "Le motoneurone α de la corne antérieure de la moelle épinière",
+          "Le fuseau neuromusculaire",
+          "Le nerf optique"
+        ],
+        "answerIndex": 1,
+        "explanation": "Le motoneurone α intègre à la fois les commandes volontaires descendantes et les messages réflexes locaux."
+      },
+      {
+        "question": "Quel symptôme caractérise une lésion des noyaux gris centraux (comme dans la maladie de Parkinson) ?",
+        "choices": [
+          "Une cécité corticale",
+          "Lenteur des mouvements, rigidité musculaire et tremblements de repos",
+          "Une paralysie flasque des deux jambes",
+          "Une perte auditive"
+        ],
+        "answerIndex": 1,
+        "explanation": "Les noyaux gris centraux (voies extrapyramidales) régulent l'initiation et la fluidité des mouvements."
       }
     ],
     "fiche_memo": [
-      "Le mouvement volontaire naît dans le cortex cérébral frontal (aire motrice primaire).",
-      "L'homonculus moteur reflète la complexité de commande des différentes parties du corps (mains et visage hypertrophiés).",
-      "La voie pyramidale (corticospinale) achemine la commande motrice du cortex vers la moelle épinière.",
-      "La décussation pyramidale a lieu dans le bulbe rachidien (croisement de 80 à 90 % des fibres).",
-      "Une lésion cérébrale unilatérale sus-bulbaire entraîne une hémiplégie controlatérale.",
-      "La plasticité cérébrale permet une récupération partielle des fonctions motrices après une rééducation adaptée."
+      "Élaboration corticale (lobe frontal) : cortex préfrontal (intention) → aire prémotrice/AMS (programmation ; lésion = apraxie) → aire motrice primaire devant Rolando (exécution, cellules pyramidales de Betz).",
+      "Homoncule moteur de Penfield : somatotopie inversée (pieds en haut, visage/langue en bas) et disproportionnée (grande surface pour mains/lèvres/langue) ; carte remodelable par plasticité cérébrale.",
+      "Voie pyramidale (2 neurones) : neurone pyramidal cortical → décussation bulbaire (80 % croisés dans le bulbe, 20 % dans la moelle) → synapse en corne antérieure avec le motoneurone α → muscle controlatéral.",
+      "Systèmes complémentaires : voies extrapyramidales & noyaux gris (posture, tonus, fluidité ; déficit = Parkinson) + cervelet (coordination, précision, équilibre homolatéral ; lésion = ataxie).",
+      "Clinique : AVC (ischémique 80 % ou hémorragique 20 %) dans l'aire motrice → hémiplégie controlatérale ; section médullaire thoracique → paraplégie ; cervicale → tétraplégie.",
+      "Récupération post-AVC : possible grâce à la kinésithérapie précoce qui stimule la plasticité cérébrale des zones voisines saines ; prévention par contrôle de la tension artérielle."
     ],
     "lexique": [
       {
         "terme": "Aire motrice primaire",
-        "definition": "Région du cortex frontal située en avant du sillon central, responsable de l'initiation des mouvements volontaires."
+        "definition": "Territoire du lobe frontal situé immédiatement en avant de la scissure de Rolando, contenant les neurones pyramidaux géants qui commandent l'exécution des mouvements volontaires."
       },
       {
-        "terme": "Homonculus moteur",
-        "definition": "Représentation schématique et déformée du corps humain sur l'aire motrice primaire selon la finesse de l'innervation."
+        "terme": "Homoncule moteur de Penfield",
+        "definition": "Représentation cartographique somatotopique du corps sur l'aire motrice primaire, où chaque région occupe une surface proportionnelle à la finesse de sa motricité."
       },
       {
-        "terme": "Voie pyramidale",
-        "definition": "Ensemble des fibres nerveuses motrices descendantes reliant le cortex moteur aux motoneurones spinaux."
+        "terme": "Voie pyramidale (cortico-spinale)",
+        "definition": "Voie motrice descendante directe à deux neurones reliant l'aire motrice primaire aux motoneurones médullaires controlatéraux après décussation dans le bulbe rachidien."
       },
       {
         "terme": "Décussation pyramidale",
-        "definition": "Croisement des fibres de la voie pyramidale sur la ligne médiane au niveau du bulbe rachidien."
+        "definition": "Croisement de la ligne médiane par la majorité (80 %) des fibres motrices pyramidales au niveau du bulbe rachidien, expliquant la commande controlatérale."
       },
       {
         "terme": "Hémiplégie",
-        "definition": "Paralysie motrice touchant la moitié gauche ou droite du corps, généralement consécutive à un AVC."
+        "definition": "Paralysie volontaire d'une moitié verticale du corps (gauche ou droite) résultant d'une lésion (souvent un AVC) des voies motrices de l'hémisphère cérébral opposé."
       },
       {
-        "terme": "Controlatéral",
-        "definition": "Qui se situe ou se manifeste du côté opposé du corps par rapport à une structure ou une lésion de référence."
+        "terme": "Ataxie cérébelleuse",
+        "definition": "Trouble de la coordination motrice et de l'équilibre (démarche titubante, gestes imprécis sans paralysie) dû à une atteinte du cervelet."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Cortex",
+        "front": "Quelles sont les 3 aires du lobe frontal qui interviennent successivement dans un mouvement volontaire ?",
+        "back": "1. Cortex préfrontal (intention/décision) → 2. Aire prémotrice / AMS (programmation séquentielle) → 3. Aire motrice primaire (exécution finale devant la scissure de Rolando)."
       },
       {
-        "terme": "Capsule interne",
-        "definition": "Lame de substance blanche encadrant les noyaux gris centraux, traversée par l'ensemble des fibres de la voie pyramidale."
+        "tag": "Penfield",
+        "front": "Que montre l'homoncule moteur de Penfield sur l'aire motrice primaire ?",
+        "back": "Une somatotopie inversée (pieds en haut, visage en bas) et disproportionnée : la surface corticale est proportionnelle à la finesse motrice (mains, lèvres, langue), pas au volume du muscle."
+      },
+      {
+        "tag": "Pyramidale",
+        "front": "Décrire le trajet de la voie pyramidale et expliquer la commande controlatérale.",
+        "back": "2 neurones : neurone pyramidal (cortex frontal) → croisement (décussation) de 80 % des fibres dans le bulbe rachidien → synapse dans la corne ventrale opposée avec le motoneurone α → muscle."
+      },
+      {
+        "tag": "Cervelet",
+        "front": "Quelle différence clinique distingue une lésion de la voie pyramidale d'une lésion du cervelet ?",
+        "back": "Lésion pyramidale = paralysie (hémiplégie controlatérale). Lésion du cervelet = pas de paralysie, mais manque de coordination, gestes imprécis et perte d'équilibre (ataxie)."
+      },
+      {
+        "tag": "Paralysies",
+        "front": "Distinguer hémiplégie, paraplégie et tétraplégie selon le lieu de la lésion.",
+        "back": "Hémiplégie (moitié gauche/droite) : encéphale opposé (AVC). Paraplégie (2 jambes) : moelle thoracique/lombaire. Tétraplégie (4 membres) : moelle cervicale."
+      },
+      {
+        "tag": "AVC",
+        "front": "Comment un patient récupère-t-il après un AVC si les neurones nécrosés ne repoussent pas ?",
+        "back": "Grâce à la plasticité cérébrale stimulée par la rééducation : les neurones corticaux sains voisins créent de nouvelles connexions synaptiques et prennent le relais."
       }
     ],
     "metadata_future": {
       "wolof_pret": false
-    },
-    "partie": "Programme officiel",
-    "resume_court": "Étude approfondie de la commande corticale des mouvements volontaires, de l'organisation de l'aire motrice primaire, du trajet de la voie pyramidale avec sa décussation bulbaire et des conséquences cliniques des lésions cérébrales unilatérales (hémiplégie controlatérale)."
+    }
   },
   {
     "id": "tle-svt-10-structure-muscle",

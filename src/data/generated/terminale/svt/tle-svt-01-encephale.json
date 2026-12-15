@@ -1,269 +1,465 @@
 {
   "id": "tle-svt-01-encephale",
+  "template": "svt_manuel",
   "niveau": "terminale",
   "serie": "S1, S2",
   "matiere": "svt",
+  "partie": "Partie I — Relations de l’organisme avec le milieu extérieur",
   "numero_chapitre": 1,
   "titre_chapitre": "Organisation de l’encéphale",
+  "resume_court": "Localisation et triple protection de l'encéphale (boîte crânienne, méninges, liquide céphalo-rachidien), organisation externe (faces dorsale et ventrale), coupe sagittale interne, dualité structurale substance grise / substance blanche et aires corticales.",
+  "accroche": "Tout ce que nous percevons, décidons ou mémorisons passe par un organe fragile d'environ $1{,}35\\text{ kg}$, logé à l'abri dans la boîte crânienne : l'encéphale. Pour comprendre comment le système nerveux coordonne nos comportements et nos fonctions vitales, il faut d'abord connaître son architecture. En travaux pratiques, on l'étudie classiquement sur l'encéphale de mouton, dont le plan d'organisation est très proche de celui de l'Homme.",
   "duree_heures": 4.5,
   "objectifs_pedagogiques": [
-    "Identifier les trois grandes parties de l'encéphale à savoir le cerveau, le cervelet et le tronc cérébral.",
-    "Localiser la substance grise (cortex et noyaux gris) et la substance blanche au sein de l'encéphale.",
-    "Expliquer les moyens de protection de l'encéphale incluant la boîte crânienne, les méninges et le liquide céphalo-rachidien.",
-    "Caractériser les différentes aires corticales et leurs fonctions respectives."
+    "Localiser l'encéphale et décrire ses systèmes de protection (os du crâne, méninges, liquide céphalo-rachidien).",
+    "Décrire l'organisation externe de l'encéphale de mouton (faces dorsale et ventrale) et identifier cerveau, cervelet et tronc cérébral.",
+    "Décrire son organisation interne (coupe sagittale, cavités ventriculaires), la dualité structurale substance grise / substance blanche et les grandes aires corticales."
   ],
   "prerequis": [
-    "Notion de neurone et de synapse acquise en classe de première.",
-    "Structure générale du système nerveux central et périphérique.",
-    "Propriétés physiologiques de la fibre nerveuse (potentiel de repos et potentiel d'action)."
+    "Notion de système nerveux central (SNC) et de système nerveux périphérique (SNP).",
+    "Organisation générale d'un neurone (corps cellulaire, dendrites, axone, myéline).",
+    "Notion de message nerveux sensitif (afférent) et moteur (efférent)."
+  ],
+  "introduction": [
+    "Voir un paysage, entendre un appel, reconnaître une odeur, décider de marcher ou retenir une leçon : toutes ces activités dépendent du **système nerveux**. Chez les Mammifères, il comprend un **système nerveux central (SNC)**, formé de l'**encéphale** et de la **moelle épinière**, et un **système nerveux périphérique (SNP)**, constitué des nerfs qui relient ces centres nerveux à tous les organes du corps.",
+    "L'encéphale est la partie supérieure du système nerveux central logée dans la boîte crânienne. Son observation directe chez l'être humain étant difficile au lycée, on l'étudie expérimentalement à partir de l'**encéphale de mouton**, facilement accessible au laboratoire et dont l'organisation générale est homologue à celle de l'encéphale humain, même si le cerveau humain est proportionnellement beaucoup plus volumineux et plissé."
+  ],
+  "problematique": "Comment l'encéphale est-il protégé contre les agressions mécaniques et biologiques, et quelle est son organisation externe et interne ?",
+  "schemas": [
+    {
+      "id": "schema-enveloppes-encephale",
+      "titre": "Les enveloppes protectrices de l’encéphale",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 740 245\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma en coupe des enveloppes protectrices de l'encéphale\">\n  <defs>\n    <clipPath id=\"svt-dome-clip\"><rect x=\"20\" y=\"8\" width=\"530\" height=\"224\"/></clipPath>\n  </defs>\n  <rect x=\"0\" y=\"0\" width=\"740\" height=\"245\" fill=\"#ffffff\"/>\n  <g clip-path=\"url(#svt-dome-clip)\">\n    <!-- 1. Cuir chevelu -->\n    <path d=\"M 76 232 A 232 204 0 0 1 540 232\" fill=\"#9b6b3e\" stroke=\"#734c28\" stroke-width=\"2\"/>\n    <!-- Cheveux fins -->\n    <g stroke=\"#734c28\" stroke-width=\"1.1\" opacity=\"0.65\">\n      <line x1=\"96\" y1=\"162\" x2=\"86\" y2=\"155\"/><line x1=\"116\" y1=\"126\" x2=\"107\" y2=\"118\"/><line x1=\"144\" y1=\"92\" x2=\"136\" y2=\"83\"/>\n      <line x1=\"182\" y1=\"63\" x2=\"176\" y2=\"53\"/><line x1=\"226\" y1=\"43\" x2=\"222\" y2=\"32\"/><line x1=\"274\" y1=\"32\" x2=\"272\" y2=\"21\"/>\n      <line x1=\"322\" y1=\"29\" x2=\"322\" y2=\"18\"/><line x1=\"370\" y1=\"34\" x2=\"373\" y2=\"23\"/><line x1=\"416\" y1=\"47\" x2=\"421\" y2=\"37\"/>\n      <line x1=\"456\" y1=\"70\" x2=\"464\" y2=\"61\"/><line x1=\"490\" y1=\"101\" x2=\"499\" y2=\"93\"/><line x1=\"516\" y1=\"138\" x2=\"526\" y2=\"132\"/>\n    </g>\n    <!-- 2. Os du crâne -->\n    <path d=\"M 90 232 A 218 190 0 0 1 526 232\" fill=\"#efe0c4\" stroke=\"#c2aa82\" stroke-width=\"1.5\"/>\n    <!-- 3. Dure-mère -->\n    <path d=\"M 110 232 A 198 171 0 0 1 506 232\" fill=\"#d9c7b6\" stroke=\"#9c846f\" stroke-width=\"1.5\"/>\n    <!-- 4. Arachnoïde -->\n    <path d=\"M 118 232 A 190 163 0 0 1 498 232\" fill=\"#d7ecfa\" stroke=\"#7ba7c7\" stroke-width=\"1.4\"/>\n    <!-- 5. Espace sous-arachnoïdien + LCR + 6. Pie-mère + 7. Cerveau plissé -->\n    <path d=\"M 134 232 C 136 196 154 186 164 196 C 154 166 176 144 194 156 C 186 122 214 100 234 116 C 232 84 264 70 282 90 C 284 74 298 68 304 80 L 304 232 Z\" fill=\"#f6c9d2\" stroke=\"#c96c7e\" stroke-width=\"2.2\"/>\n    <path d=\"M 482 232 C 480 196 462 186 452 196 C 462 166 440 144 422 156 C 430 122 402 100 382 116 C 384 84 352 70 334 90 C 332 74 318 68 312 80 L 312 232 Z\" fill=\"#f6c9d2\" stroke=\"#c96c7e\" stroke-width=\"2.2\"/>\n    <!-- Substance blanche interne légère -->\n    <path d=\"M 164 232 C 170 185 208 132 298 115 L 298 232 Z\" fill=\"#fce8ec\" opacity=\"0.82\"/>\n    <path d=\"M 452 232 C 446 185 408 132 318 115 L 318 232 Z\" fill=\"#fce8ec\" opacity=\"0.82\"/>\n    <!-- Faux du cerveau (scissure interhémisphérique) -->\n    <rect x=\"304\" y=\"68\" width=\"8\" height=\"164\" fill=\"#d98b99\" opacity=\"0.85\"/>\n  </g>\n  <!-- Ligne de base -->\n  <line x1=\"18\" y1=\"232\" x2=\"722\" y2=\"232\" stroke=\"#cbd5e1\" stroke-width=\"1.2\"/>\n  <!-- Traits de rappel + pastilles numérotées + labels masquables -->\n  <g font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"12\" fill=\"#1e293b\">\n    <!-- 1 Cuir chevelu -->\n    <line x1=\"422\" y1=\"47\" x2=\"565\" y2=\"34\" stroke=\"#475569\" stroke-width=\"1\"/>\n    <circle cx=\"422\" cy=\"47\" r=\"2.2\" fill=\"#1e3a6e\"/>\n    <circle cx=\"576\" cy=\"34\" r=\"10\" fill=\"#ffffff\" stroke=\"#1e3a6e\" stroke-width=\"1.4\"/>\n    <text x=\"576\" y=\"38\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1e3a6e\">1</text>\n    <text x=\"593\" y=\"38\" class=\"svt-label-text\">Cuir chevelu</text>\n    <!-- 2 Os du crâne -->\n    <line x1=\"446\" y1=\"73\" x2=\"565\" y2=\"64\" stroke=\"#475569\" stroke-width=\"1\"/>\n    <circle cx=\"446\" cy=\"73\" r=\"2.2\" fill=\"#1e3a6e\"/>\n    <circle cx=\"576\" cy=\"64\" r=\"10\" fill=\"#ffffff\" stroke=\"#1e3a6e\" stroke-width=\"1.4\"/>\n    <text x=\"576\" y=\"68\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1e3a6e\">2</text>\n    <text x=\"593\" y=\"68\" class=\"svt-label-text\">Os du crâne</text>\n    <!-- 3 Dure-mère -->\n    <line x1=\"466\" y1=\"101\" x2=\"565\" y2=\"94\" stroke=\"#475569\" stroke-width=\"1\"/>\n    <circle cx=\"466\" cy=\"101\" r=\"2.2\" fill=\"#1e3a6e\"/>\n    <circle cx=\"576\" cy=\"94\" r=\"10\" fill=\"#ffffff\" stroke=\"#1e3a6e\" stroke-width=\"1.4\"/>\n    <text x=\"576\" y=\"98\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1e3a6e\">3</text>\n    <text x=\"593\" y=\"98\" class=\"svt-label-text\">Dure-mère</text>\n    <!-- 4 Arachnoïde -->\n    <line x1=\"476\" y1=\"129\" x2=\"565\" y2=\"124\" stroke=\"#475569\" stroke-width=\"1\"/>\n    <circle cx=\"476\" cy=\"129\" r=\"2.2\" fill=\"#1e3a6e\"/>\n    <circle cx=\"576\" cy=\"124\" r=\"10\" fill=\"#ffffff\" stroke=\"#1e3a6e\" stroke-width=\"1.4\"/>\n    <text x=\"576\" y=\"128\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1e3a6e\">4</text>\n    <text x=\"593\" y=\"128\" class=\"svt-label-text\">Arachnoïde</text>\n    <!-- 5 Espace sous-arachnoïdien -->\n    <line x1=\"478\" y1=\"156\" x2=\"565\" y2=\"154\" stroke=\"#475569\" stroke-width=\"1\"/>\n    <circle cx=\"478\" cy=\"156\" r=\"2.2\" fill=\"#1e3a6e\"/>\n    <circle cx=\"576\" cy=\"154\" r=\"10\" fill=\"#ffffff\" stroke=\"#1e3a6e\" stroke-width=\"1.4\"/>\n    <text x=\"576\" y=\"158\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1e3a6e\">5</text>\n    <text x=\"593\" y=\"158\" class=\"svt-label-text\">Espace sous-arachnoïdien</text>\n    <!-- 6 Pie-mère -->\n    <line x1=\"464\" y1=\"185\" x2=\"565\" y2=\"184\" stroke=\"#475569\" stroke-width=\"1\"/>\n    <circle cx=\"464\" cy=\"185\" r=\"2.2\" fill=\"#1e3a6e\"/>\n    <circle cx=\"576\" cy=\"184\" r=\"10\" fill=\"#ffffff\" stroke=\"#1e3a6e\" stroke-width=\"1.4\"/>\n    <text x=\"576\" y=\"188\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1e3a6e\">6</text>\n    <text x=\"593\" y=\"188\" class=\"svt-label-text\">Pie-mère</text>\n    <!-- 7 Cerveau -->\n    <line x1=\"426\" y1=\"210\" x2=\"565\" y2=\"214\" stroke=\"#475569\" stroke-width=\"1\"/>\n    <circle cx=\"426\" cy=\"210\" r=\"2.2\" fill=\"#1e3a6e\"/>\n    <circle cx=\"576\" cy=\"214\" r=\"10\" fill=\"#ffffff\" stroke=\"#1e3a6e\" stroke-width=\"1.4\"/>\n    <text x=\"576\" y=\"218\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1e3a6e\">7</text>\n    <text x=\"593\" y=\"218\" class=\"svt-label-text\">Cerveau</text>\n  </g>\n</svg>",
+      "legende": [
+        { "num": 1, "label": "cuir chevelu" },
+        { "num": 2, "label": "os du crâne" },
+        { "num": 3, "label": "dure-mère" },
+        { "num": 4, "label": "arachnoïde" },
+        { "num": 5, "label": "espace sous-arachnoïdien et liquide céphalo-rachidien" },
+        { "num": 6, "label": "pie-mère" },
+        { "num": 7, "label": "cerveau" }
+      ]
+    },
+    {
+      "id": "schema-faces-dorsale-ventrale",
+      "titre": "Encéphale de mouton : faces dorsale et ventrale",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 760 270\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Faces dorsale et ventrale de l'encéphale de mouton\">\n  <rect x=\"0\" y=\"0\" width=\"760\" height=\"270\" fill=\"#ffffff\"/>\n  <!-- En-têtes des deux vues -->\n  <g font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#475569\">\n    <text x=\"185\" y=\"22\" text-anchor=\"middle\">FACE DORSALE</text>\n    <text x=\"565\" y=\"22\" text-anchor=\"middle\">FACE VENTRALE</text>\n  </g>\n  <!-- Séparateur discret -->\n  <line x1=\"378\" y1=\"30\" x2=\"378\" y2=\"252\" stroke=\"#e2e8f0\" stroke-width=\"1.2\" stroke-dasharray=\"4 4\"/>\n\n  <!-- === VUE GAUCHE : FACE DORSALE === -->\n  <g transform=\"translate(18, 28)\">\n    <!-- Bulbe rachidien (3) -->\n    <path d=\"M 272 95 L 332 98 L 332 132 L 272 135 Z\" fill=\"#e8cfd2\" stroke=\"#9c6b75\" stroke-width=\"1.6\"/>\n    <!-- Cervelet (2) -->\n    <ellipse cx=\"266\" cy=\"115\" rx=\"34\" ry=\"52\" fill=\"#dfa9b3\" stroke=\"#9c5d6b\" stroke-width=\"1.8\"/>\n    <g stroke=\"#9c5d6b\" stroke-width=\"1\" opacity=\"0.65\">\n      <line x1=\"242\" y1=\"84\" x2=\"290\" y2=\"84\"/><line x1=\"236\" y1=\"96\" x2=\"296\" y2=\"96\"/><line x1=\"234\" y1=\"108\" x2=\"298\" y2=\"108\"/>\n      <line x1=\"234\" y1=\"120\" x2=\"298\" y2=\"120\"/><line x1=\"236\" y1=\"132\" x2=\"296\" y2=\"132\"/><line x1=\"242\" y1=\"144\" x2=\"290\" y2=\"144\"/>\n    </g>\n    <!-- Hémisphères cérébraux (1) -->\n    <path d=\"M 42 115 C 42 62 110 38 182 42 C 228 45 248 72 248 112 L 42 112 Z\" fill=\"#f3c2cb\" stroke=\"#a35f6e\" stroke-width=\"1.8\"/>\n    <path d=\"M 42 118 C 42 171 110 195 182 191 C 228 188 248 161 248 121 L 42 121 Z\" fill=\"#f3c2cb\" stroke=\"#a35f6e\" stroke-width=\"1.8\"/>\n    <!-- Scissure interhémisphérique -->\n    <line x1=\"42\" y1=\"115\" x2=\"246\" y2=\"115\" stroke=\"#8c4a58\" stroke-width=\"2.4\"/>\n    <!-- Circonvolutions -->\n    <g fill=\"none\" stroke=\"#b26a7a\" stroke-width=\"1.3\">\n      <path d=\"M 76 92 C 95 75 118 82 132 95 C 148 74 176 68 198 86 C 212 72 228 84 232 100\"/>\n      <path d=\"M 102 62 C 122 55 148 58 165 72 C 184 56 208 58 220 72\"/>\n      <path d=\"M 76 138 C 95 155 118 148 132 135 C 148 156 176 162 198 144 C 212 158 228 146 232 130\"/>\n      <path d=\"M 102 168 C 122 175 148 172 165 158 C 184 174 208 172 220 158\"/>\n    </g>\n    <!-- Pastilles 1, 2, 3 -->\n    <g font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"11.5\" font-weight=\"700\">\n      <line x1=\"145\" y1=\"82\" x2=\"145\" y2=\"24\" stroke=\"#475569\" stroke-width=\"1\"/>\n      <circle cx=\"145\" cy=\"24\" r=\"10\" fill=\"#ffffff\" stroke=\"#1e3a6e\" stroke-width=\"1.4\"/>\n      <text x=\"145\" y=\"28\" text-anchor=\"middle\" fill=\"#1e3a6e\">1</text>\n\n      <line x1=\"274\" y1=\"76\" x2=\"295\" y2=\"44\" stroke=\"#475569\" stroke-width=\"1\"/>\n      <circle cx=\"295\" cy=\"44\" r=\"10\" fill=\"#ffffff\" stroke=\"#1e3a6e\" stroke-width=\"1.4\"/>\n      <text x=\"295\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a6e\">2</text>\n\n      <line x1=\"312\" y1=\"128\" x2=\"312\" y2=\"186\" stroke=\"#475569\" stroke-width=\"1\"/>\n      <circle cx=\"312\" cy=\"186\" r=\"10\" fill=\"#ffffff\" stroke=\"#1e3a6e\" stroke-width=\"1.4\"/>\n      <text x=\"312\" y=\"190\" text-anchor=\"middle\" fill=\"#1e3a6e\">3</text>\n    </g>\n  </g>\n\n  <!-- === VUE DROITE : FACE VENTRALE === -->\n  <g transform=\"translate(396, 28)\">\n    <!-- Contour hémisphères face inférieure -->\n    <path d=\"M 92 115 C 92 55 155 34 218 44 C 258 50 278 78 278 115 C 278 152 258 180 218 186 C 155 196 92 175 92 115 Z\" fill=\"#f3c2cb\" stroke=\"#a35f6e\" stroke-width=\"1.8\"/>\n    <!-- Bulbes olfactifs (4) -->\n    <ellipse cx=\"68\" cy=\"94\" rx=\"32\" ry=\"15\" fill=\"#ecc0c7\" stroke=\"#9c5d6b\" stroke-width=\"1.6\"/>\n    <ellipse cx=\"68\" cy=\"136\" rx=\"32\" ry=\"15\" fill=\"#ecc0c7\" stroke=\"#9c5d6b\" stroke-width=\"1.6\"/>\n    <!-- Chiasma optique (5) -->\n    <path d=\"M 116 95 L 146 115 L 116 135 M 162 98 L 146 115 L 162 132\" fill=\"none\" stroke=\"#f9f1e2\" stroke-width=\"6\" stroke-linecap=\"round\"/>\n    <path d=\"M 116 95 L 146 115 L 116 135 M 162 98 L 146 115 L 162 132\" fill=\"none\" stroke=\"#9c7a62\" stroke-width=\"1.4\" stroke-linecap=\"round\"/>\n    <!-- Hypophyse (6) -->\n    <ellipse cx=\"174\" cy=\"115\" rx=\"13\" ry=\"16\" fill=\"#e8d4b4\" stroke=\"#8c6b3f\" stroke-width=\"1.6\"/>\n    <!-- Protubérance annulaire / Pont (7) -->\n    <path d=\"M 196 86 C 218 82 232 95 232 115 C 232 135 218 148 196 144 C 190 132 190 98 196 86 Z\" fill=\"#ead8d8\" stroke=\"#9c6b75\" stroke-width=\"1.6\"/>\n    <!-- Bulbe rachidien ventral + nerfs crâniens (8) -->\n    <path d=\"M 232 95 L 332 100 L 332 130 L 232 135 Z\" fill=\"#e8cfd2\" stroke=\"#9c6b75\" stroke-width=\"1.6\"/>\n    <line x1=\"232\" y1=\"115\" x2=\"332\" y2=\"115\" stroke=\"#9c6b75\" stroke-width=\"1.1\"/>\n    <!-- Nerfs crâniens émergents -->\n    <g stroke=\"#7c5646\" stroke-width=\"1.5\" fill=\"none\">\n      <path d=\"M 244 96 L 268 78\"/><path d=\"M 260 97 L 286 82\"/><path d=\"M 278 98 L 304 86\"/>\n      <path d=\"M 244 134 L 268 152\"/><path d=\"M 260 133 L 286 148\"/><path d=\"M 278 132 L 304 144\"/>\n    </g>\n    <!-- Pastilles 4, 5, 6, 7, 8 -->\n    <g font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"11.5\" font-weight=\"700\">\n      <line x1=\"62\" y1=\"82\" x2=\"44\" y2=\"44\" stroke=\"#475569\" stroke-width=\"1\"/>\n      <circle cx=\"44\" cy=\"44\" r=\"10\" fill=\"#ffffff\" stroke=\"#1e3a6e\" stroke-width=\"1.4\"/>\n      <text x=\"44\" y=\"48\" text-anchor=\"middle\" fill=\"#1e3a6e\">4</text>\n\n      <line x1=\"144\" y1=\"106\" x2=\"130\" y2=\"24\" stroke=\"#475569\" stroke-width=\"1\"/>\n      <circle cx=\"130\" cy=\"24\" r=\"10\" fill=\"#ffffff\" stroke=\"#1e3a6e\" stroke-width=\"1.4\"/>\n      <text x=\"130\" y=\"28\" text-anchor=\"middle\" fill=\"#1e3a6e\">5</text>\n\n      <line x1=\"174\" y1=\"131\" x2=\"156\" y2=\"204\" stroke=\"#475569\" stroke-width=\"1\"/>\n      <circle cx=\"156\" cy=\"204\" r=\"10\" fill=\"#ffffff\" stroke=\"#1e3a6e\" stroke-width=\"1.4\"/>\n      <text x=\"156\" y=\"208\" text-anchor=\"middle\" fill=\"#1e3a6e\">6</text>\n\n      <line x1=\"214\" y1=\"88\" x2=\"230\" y2=\"24\" stroke=\"#475569\" stroke-width=\"1\"/>\n      <circle cx=\"230\" cy=\"24\" r=\"10\" fill=\"#ffffff\" stroke=\"#1e3a6e\" stroke-width=\"1.4\"/>\n      <text x=\"230\" y=\"28\" text-anchor=\"middle\" fill=\"#1e3a6e\">7</text>\n\n      <line x1=\"288\" y1=\"146\" x2=\"314\" y2=\"186\" stroke=\"#475569\" stroke-width=\"1\"/>\n      <circle cx=\"314\" cy=\"186\" r=\"10\" fill=\"#ffffff\" stroke=\"#1e3a6e\" stroke-width=\"1.4\"/>\n      <text x=\"314\" y=\"190\" text-anchor=\"middle\" fill=\"#1e3a6e\">8</text>\n    </g>\n  </g>\n</svg>",
+      "legende": [
+        { "num": 1, "group": "Face dorsale", "label": "hémisphère cérébral" },
+        { "num": 2, "group": "Face dorsale", "label": "cervelet" },
+        { "num": 3, "group": "Face dorsale", "label": "bulbe rachidien" },
+        { "num": 4, "group": "Face ventrale", "label": "lobe olfactif" },
+        { "num": 5, "group": "Face ventrale", "label": "chiasma optique" },
+        { "num": 6, "group": "Face ventrale", "label": "hypophyse" },
+        { "num": 7, "group": "Face ventrale", "label": "protubérance annulaire" },
+        { "num": 8, "group": "Face ventrale", "label": "nerf crânien" }
+      ]
+    },
+    {
+      "id": "schema-coupe-sagittale",
+      "titre": "Coupe sagittale de l’encéphale de mouton",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 740 270\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Coupe sagittale médiane de l'encéphale\">\n  <rect x=\"0\" y=\"0\" width=\"740\" height=\"270\" fill=\"#ffffff\"/>\n  <!-- Hémisphère cérébral en coupe sagittale -->\n  <path d=\"M 218 148 C 202 108 228 52 295 36 C 362 20 434 32 478 72 C 495 88 498 112 486 126 C 460 130 435 128 416 142 C 392 158 352 174 300 174 C 258 174 228 168 218 148 Z\" fill=\"#f3dede\" stroke=\"#9c7a82\" stroke-width=\"2\"/>\n  <!-- Cortex périphérique plissé -->\n  <path d=\"M 232 142 C 222 108 242 66 298 52 C 356 38 418 48 458 80\" fill=\"none\" stroke=\"#b98e98\" stroke-width=\"1.5\" stroke-dasharray=\"6 4\"/>\n  <!-- 1. Corps calleux (arche blanche) -->\n  <path d=\"M 276 112 C 292 78 378 72 426 100 C 432 104 428 116 418 114 C 378 92 308 96 290 120 C 280 124 272 118 276 112 Z\" fill=\"#ffffff\" stroke=\"#64748b\" stroke-width=\"1.6\"/>\n  <!-- Ventricules + Aqueduc de Sylvius (5) -->\n  <path d=\"M 300 116 C 325 100 375 100 402 114 C 414 122 426 134 446 144 C 456 150 458 164 448 176 L 434 166 C 436 154 424 142 406 132 C 380 118 330 116 300 124 Z\" fill=\"#cbe5f6\" stroke=\"#5b8fb9\" stroke-width=\"1.4\"/>\n  <!-- 2. Thalamus -->\n  <ellipse cx=\"356\" cy=\"136\" rx=\"32\" ry=\"20\" fill=\"#e8c4c4\" stroke=\"#9c6b6b\" stroke-width=\"1.6\"/>\n  <!-- 3. Hypothalamus -->\n  <path d=\"M 318 152 C 330 148 346 156 346 170 C 336 176 320 172 314 162 Z\" fill=\"#d9b4a8\" stroke=\"#8c6258\" stroke-width=\"1.4\"/>\n  <!-- 4. Hypophyse -->\n  <line x1=\"328\" y1=\"172\" x2=\"322\" y2=\"186\" stroke=\"#8c6258\" stroke-width=\"2\"/>\n  <ellipse cx=\"320\" cy=\"195\" rx=\"11\" ry=\"12\" fill=\"#e5cfa8\" stroke=\"#8c6b3f\" stroke-width=\"1.6\"/>\n  <!-- 7. Protubérance annulaire & 8. Bulbe rachidien -->\n  <path d=\"M 374 152 C 394 150 412 162 418 180 C 424 198 442 222 462 246 L 436 254 C 414 228 394 202 382 186 C 368 176 364 160 374 152 Z\" fill=\"#e9e2df\" stroke=\"#7c706c\" stroke-width=\"1.8\"/>\n  <path d=\"M 372 166 C 386 164 398 174 396 190 C 382 192 368 182 372 166 Z\" fill=\"#dcd2ce\" stroke=\"#7c706c\" stroke-width=\"1.3\"/>\n  <!-- 6. Cervelet (arbre de vie) -->\n  <path d=\"M 446 130 C 478 122 520 138 524 170 C 528 200 494 222 464 212 C 446 206 440 186 448 172 C 454 158 446 142 446 130 Z\" fill=\"#dfb6be\" stroke=\"#965d6a\" stroke-width=\"1.8\"/>\n  <!-- Arborisation blanche du cervelet -->\n  <g stroke=\"#ffffff\" stroke-width=\"2.2\" fill=\"none\" stroke-linecap=\"round\">\n    <path d=\"M 454 172 L 496 168 M 472 170 L 492 146 M 478 170 L 504 188 M 464 172 L 478 198\"/>\n  </g>\n\n  <!-- Traits de rappel, pastilles 1 à 8 et labels -->\n  <g font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"11.5\" fill=\"#1e293b\">\n    <!-- 1 Corps calleux -->\n    <line x1=\"310\" y1=\"90\" x2=\"174\" y2=\"58\" stroke=\"#475569\" stroke-width=\"1\"/>\n    <circle cx=\"162\" cy=\"58\" r=\"10\" fill=\"#ffffff\" stroke=\"#1e3a6e\" stroke-width=\"1.4\"/>\n    <text x=\"162\" y=\"62\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1e3a6e\">1</text>\n    <text x=\"146\" y=\"62\" text-anchor=\"end\" class=\"svt-label-text\">Corps calleux</text>\n\n    <!-- 2 Thalamus -->\n    <line x1=\"346\" y1=\"136\" x2=\"174\" y2=\"114\" stroke=\"#475569\" stroke-width=\"1\"/>\n    <circle cx=\"162\" cy=\"114\" r=\"10\" fill=\"#ffffff\" stroke=\"#1e3a6e\" stroke-width=\"1.4\"/>\n    <text x=\"162\" y=\"118\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1e3a6e\">2</text>\n    <text x=\"146\" y=\"118\" text-anchor=\"end\" class=\"svt-label-text\">Thalamus</text>\n\n    <!-- 3 Hypothalamus -->\n    <line x1=\"320\" y1=\"162\" x2=\"174\" y2=\"168\" stroke=\"#475569\" stroke-width=\"1\"/>\n    <circle cx=\"162\" cy=\"168\" r=\"10\" fill=\"#ffffff\" stroke=\"#1e3a6e\" stroke-width=\"1.4\"/>\n    <text x=\"162\" y=\"172\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1e3a6e\">3</text>\n    <text x=\"146\" y=\"172\" text-anchor=\"end\" class=\"svt-label-text\">Hypothalamus</text>\n\n    <!-- 4 Hypophyse -->\n    <line x1=\"312\" y1=\"198\" x2=\"174\" y2=\"214\" stroke=\"#475569\" stroke-width=\"1\"/>\n    <circle cx=\"162\" cy=\"214\" r=\"10\" fill=\"#ffffff\" stroke=\"#1e3a6e\" stroke-width=\"1.4\"/>\n    <text x=\"162\" y=\"218\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1e3a6e\">4</text>\n    <text x=\"146\" y=\"218\" text-anchor=\"end\" class=\"svt-label-text\">Hypophyse</text>\n\n    <!-- 5 Ventricule & aqueduc -->\n    <line x1=\"414\" y1=\"124\" x2=\"560\" y2=\"78\" stroke=\"#475569\" stroke-width=\"1\"/>\n    <circle cx=\"572\" cy=\"78\" r=\"10\" fill=\"#ffffff\" stroke=\"#1e3a6e\" stroke-width=\"1.4\"/>\n    <text x=\"572\" y=\"82\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1e3a6e\">5</text>\n    <text x=\"588\" y=\"82\" class=\"svt-label-text\">Ventricules &amp; aqueduc</text>\n\n    <!-- 6 Cervelet -->\n    <line x1=\"516\" y1=\"156\" x2=\"560\" y2=\"144\" stroke=\"#475569\" stroke-width=\"1\"/>\n    <circle cx=\"572\" cy=\"144\" r=\"10\" fill=\"#ffffff\" stroke=\"#1e3a6e\" stroke-width=\"1.4\"/>\n    <text x=\"572\" y=\"148\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1e3a6e\">6</text>\n    <text x=\"588\" y=\"148\" class=\"svt-label-text\">Cervelet (arbre de vie)</text>\n\n    <!-- 7 Protubérance annulaire -->\n    <line x1=\"394\" y1=\"188\" x2=\"560\" y2=\"202\" stroke=\"#475569\" stroke-width=\"1\"/>\n    <circle cx=\"572\" cy=\"202\" r=\"10\" fill=\"#ffffff\" stroke=\"#1e3a6e\" stroke-width=\"1.4\"/>\n    <text x=\"572\" y=\"206\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1e3a6e\">7</text>\n    <text x=\"588\" y=\"206\" class=\"svt-label-text\">Protubérance annulaire</text>\n\n    <!-- 8 Bulbe rachidien -->\n    <line x1=\"448\" y1=\"244\" x2=\"560\" y2=\"246\" stroke=\"#475569\" stroke-width=\"1\"/>\n    <circle cx=\"572\" cy=\"246\" r=\"10\" fill=\"#ffffff\" stroke=\"#1e3a6e\" stroke-width=\"1.4\"/>\n    <text x=\"572\" y=\"250\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1e3a6e\">8</text>\n    <text x=\"588\" y=\"250\" class=\"svt-label-text\">Bulbe rachidien</text>\n  </g>\n</svg>",
+      "legende": [
+        { "num": 1, "label": "corps calleux" },
+        { "num": 2, "label": "thalamus" },
+        { "num": 3, "label": "hypothalamus" },
+        { "num": 4, "label": "hypophyse" },
+        { "num": 5, "label": "ventricule et aqueduc de Sylvius" },
+        { "num": 6, "label": "cervelet (arbre de vie)" },
+        { "num": 7, "label": "protubérance annulaire" },
+        { "num": 8, "label": "bulbe rachidien" }
+      ]
+    }
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Quelles sont les trois grandes parties macroscopiques qui constituent l'encéphale des Mammifères ?",
+      "options": [
+        "Le cerveau, la moelle épinière et les nerfs crâniens",
+        "Le cerveau, le cervelet et le tronc cérébral",
+        "Le cortex, le corps calleux et l'hypophyse",
+        "Le lobe frontal, le lobe pariétal et le lobe occipital"
+      ],
+      "correctIndex": 1,
+      "explanation": "L'encéphale, logé dans la boîte crânienne, comprend trois parties : le cerveau, le cervelet et le tronc cérébral."
+    },
+    {
+      "question": "Quelle est la position principale de la substance grise dans les hémisphères cérébraux ?",
+      "options": [
+        "Exclusivement au centre, autour d'un canal médian",
+        "En périphérie (cortex cérébral) ainsi que sous forme de noyaux gris centraux en profondeur",
+        "Uniquement dans le corps calleux",
+        "Exclusivement dans les nerfs optiques"
+      ],
+      "correctIndex": 1,
+      "explanation": "Dans le cerveau comme dans le cervelet, la substance grise forme le cortex périphérique plus des noyaux profonds."
+    },
+    {
+      "question": "Dans quel espace circule le liquide céphalo-rachidien (LCR) autour de l'encéphale ?",
+      "options": [
+        "Entre le cuir chevelu et l'os du crâne",
+        "Entre l'os du crâne et la dure-mère",
+        "Dans l'espace sous-arachnoïdien, entre l'arachnoïde et la pie-mère, ainsi que dans les ventricules",
+        "Uniquement dans les artères cérébrales"
+      ],
+      "correctIndex": 2,
+      "explanation": "Le LCR est sécrété dans les ventricules par les plexus choroïdes et circule dans l'espace sous-arachnoïdien."
+    }
   ],
   "sections": [
     {
-      "titre": "1. Organisation macroscopique et anatomie générale de l'encéphale",
-      "explication_complete": [
-        "L'encéphale humain est la partie centrale du système nerveux abritée dans la boîte crânienne. Il pèse en moyenne $1300$ à $1400\\text{ g}$ chez l'adulte et constitue le centre supérieur d'intégration, de commande et de régulation de l'organisme. Sur le plan macroscopique, l'encéphale se subdivise en trois grandes entités anatomiques majeures : le cerveau, le cervelet et le tronc cérébral.",
-        "Le cerveau représente la partie la plus volumineuse de l'encéphale. Il est divisé en deux hémisphères cérébraux (gauche et droit) reliés par le corps calleux, une importante commissure blanche. La surface des hémisphères est profondément plissée, formant des replis appelés circonvolutions ou gyri, séparés par des sillons (ou scissures). Ces replis augmentent considérablement la surface corticale sans accroître le volume crânien. On distingue notamment la scissure de Rolando (sillon central) et la scissure de Sylvio (sillon latéral), qui délimitent les lobes frontaux, pariétaux, temporaux et occipitaux.",
-        "Le cervelet est situé en position postérieure et inférieure, sous les hémisphères cérébraux, dans la fosse crânienne postérieure. Il présente une structure finement feuilletée, appelée folia. Le cervelet joue un rôle primordial dans la coordination des mouvements volontaires, le maintien de l'equilibre postural et l'apprentissage moteur.",
-        "Enfin, le tronc cérébral relie la moelle épinière au cerveau et au cervelet. Il est constitué de haut en bas par le mésencéphale, la protubérance annulaire (pont) et le bulbe rachidien. Le tronc cérébral est un carrefour anatomique et fonctionnel indispensable : il héberge les noyaux d'origine de la plupart des nerfs crâniens et intègre des fonctions vitales automatiques telles que la régulation du rythme cardiaque et de la ventilation pulmonaire."
-      ],
-      "encadres": [
+      "titre": "I. Localisation et protection de l’encéphale",
+      "sous_sections": [
         {
-          "type": "REGLE",
-          "titre": "Les trois subdivisions fondamentales",
-          "contenu": "L'encéphale comprend le cerveau (prosencéphale et télencéphale/diencéphale), le cervelet et le tronc cérébral. Chaque composant possède une cytoarchitecture spécifique et assure des fonctions coordonnées au sein du système nerveux central."
+          "numero": "A",
+          "titre": "Une protection osseuse : la boîte crânienne",
+          "contenu": [
+            "L'encéphale occupe la **boîte crânienne**, enceinte rigide formée d'os plats solidement soudés entre eux chez l'adulte (frontal, pariétaux, temporaux, occipital, sphénoïde et ethmoïde). Cette armure osseuse protège efficacement le tissu nerveux mou contre les chocs mécaniques directs.",
+            "À la base du crâne, un large orifice appelé **trou occipital** laisse passer la jonction entre l'encéphale (bulbe rachidien) et la moelle épinière. D'autres orifices plus petits permettent le passage des **nerfs crâniens** (12 paires) et des vaisseaux sanguins qui assurent l'oxygénation permanente du cerveau (environ $20\\,\\%$ du dioxygène consommé par l'organisme)."
+          ]
         },
         {
-          "type": "ATTENTION",
-          "titre": "Confusion fréquente entre encéphale et cerveau",
-          "contenu": "Le cerveau n'est pas l'encéphale entier. Le cerveau est seulement la partie antérieure et supérieure de l'encéphale, qui inclut également le cervelet et le tronc cérébral."
+          "numero": "B",
+          "titre": "Les méninges et le liquide céphalo-rachidien",
+          "contenu": [
+            "Entre la paroi osseuse et le tissu nerveux s'interposent trois enveloppes conjonctives superposées, les **méninges**, qui se prolongent autour de la moelle épinière. De l'extérieur vers l'intérieur, on distingue : la **dure-mère**, membrane externe épaisse, fibreuse et très résistante collée à l'os ; l'**arachnoïde**, membrane intermédiaire fine d'aspect en toile d'araignée ; enfin la **pie-mère**, membrane interne très mince et richement vascularisée qui épouse chaque sillon et assure la nutrition directe du cortex.",
+            "Entre l'arachnoïde et la pie-mère s'étend l'**espace sous-arachnoïdien**, dans lequel circule le **liquide céphalo-rachidien (LCR)**. Sécrété en continu par les plexus choroïdes dans les ventricules cérébraux ($\\approx 500\\text{ mL/jour}$ pour un volume stable d'environ $150\\text{ mL}$), ce liquide clair joue un rôle d'amortisseur hydraulique, allège le poids apparent de l'encéphale (réduit de $1400\\text{ g}$ à environ $50\\text{ g}$ par poussée d'Archimède) et participe aux échanges métaboliques."
+          ],
+          "schema_ids": ["schema-enveloppes-encephale"],
+          "encadres_svt": [
+            {
+              "type": "definition",
+              "titre": "MÉNINGES ET LIQUIDE CÉPHALO-RACHIDIEN",
+              "contenu": "Les **méninges** sont les trois membranes (dure-mère, arachnoïde, pie-mère) qui enveloppent le système nerveux central. Le **liquide céphalo-rachidien (LCR)** est le liquide clair et stérile qui circule entre l'arachnoïde et la pie-mère ainsi que dans les cavités internes de l'encéphale et de la moelle épinière."
+            },
+            {
+              "type": "attention",
+              "titre": "UNE PROTECTION QUI PEUT ÊTRE ATTEINTE (SÉNÉGAL & AFRIQUE DE L'OUEST)",
+              "contenu": "L'inflammation des méninges, ou **méningite**, d'origine bactérienne (méningocoque, pneumocoque) ou virale, est une urgence médicale grave, particulièrement surveillée au Sénégal et en Afrique de l'Ouest dans la « ceinture africaine de la méningite » durant la saison sèche (harmattan). Le diagnostic repose sur l'analyse du LCR prélevé par **ponction lombaire** entre les vertèbres L4 et L5 (où la moelle épinière est déjà terminée) ; la vaccination permet de prévenir efficacement les formes épidémiques."
+            }
+          ]
         }
-      ],
-      "formules": [
-        "V_{\\text{encéphale}} \\approx 1200 - 1500 \\text{ cm}^3",
-        "M_{\\text{moyenne}} \\approx 1350 \\text{ g}"
       ]
     },
     {
-      "titre": "2. Répartition de la substance grise et de la substance blanche",
-      "explication_complete": [
-        "À l'instar de la moelle épinière, l'encéphale est constitué de deux types de tissus nerveux fondamentaux : la substance grise et la substance blanche. Toutefois, leur disposition spatiale dans l'encéphale diffère nettement de celle observée dans la moelle épinière.",
-        "La substance grise est formée par les corps cellulaires des neurones, les dendrites, les portions initiales non myélinisées des axones ainsi que les cellules gliales (astrocytes, microglie). Dans le cerveau et le cervelet, la substance grise forme une couche périphérique continue appelée cortex (ou écorce cérébrale et cérébelleuse). Ce cortex enveloppe la substance blanche sous-jacente. De plus, des amas de substance grise profonds, appelés noyaux gris centraux (ou noyaux sous-corticaux comme le striatum, le pallidum et le thalamus), se trouvent enfouis au cœur de la substance blanche.",
-        "La substance blanche, quant à elle, est constituée exclusivement d'axones myélinisés et de cellules gliales associées. Sa couleur blanchâtre provient de la gaine de myéline riche en lipides qui entoure les fibres nerveuses. Dans l'encéphale, la substance blanche occupe la position centrale. Elle forme des faisceaux de fibres de connexion qui unissent différentes régions du cortex entre elles (fibres d'association), relient les deux hémisphères (fibres commissurales comme le corps calleux) ou connectent l'encéphale aux centres inférieurs de la moelle épinière (fibres de projection)."
+      "titre": "II. Organisation externe de l’encéphale de mouton",
+      "introduction": [
+        "Débarrassé avec précaution de ses méninges, l'encéphale de mouton laisse apparaître trois grandes parties anatomiques : le **cerveau**, le **cervelet** et le **tronc cérébral**, qui se prolonge vers l'arrière par la moelle épinière."
       ],
-      "encadres": [
+      "sous_sections": [
         {
-          "type": "METHODE",
-          "titre": "Identification histologique",
-          "contenu": "Pour observer la substance grise au microscope optique, on utilise des colorations spécifiques mettant en évidence les corps cellulaires riches en réticulum endoplasmique granulaire (substance de Nissl), tandis que la substance blanche révèle des coupes transversales d'axones cernés d'un halo clair de myéline."
-        }
-      ],
-      "formules": []
-    },
-    {
-      "titre": "3. Systèmes de protection et d'intégrité de l'encéphale",
-      "explication_complete": [
-        "En raison de sa fragilité métabolique et fonctionnelle absolue, l'encéphale bénéficie d'un triple système de protection hautement spécialisé : une protection osseuse rigide, des enveloppes membraneuses conjonctives et un système liquidien amortisseur.",
-        "La protection osseuse est assurée par la boîte crânienne, formée de os plats soudés (frontal, pariétaux, temporaux, occipital, ethmoïde et sphénoïde). Cette structure rigide protège l'encéphale contre les traumatismes mécaniques directs.",
-        "Sous l'os crânien se trouvent les méninges, trois membranes de tissu conjonctif qui enveloppent et protègent l'encéphale de la périphérie vers la profondeur : 1) La dure-mère, membrane externe épaisse, fibreuse et résistante, accolée à la face interne du crâne ; 2) L'arachnoïde, membrane intermédiaire fine et aranéeuse (en toile d'araignée) ; 3) La pie-mère, membrane interne délicate, richement vascularisée, qui épouse fidèlement les moindres contours des circonvolutions et des sillons cérébraux.",
-        "Entre l'arachnoïde et la pie-mère s'étend l'espace sous-arachnoïdien, dans lequel circule le liquide céphalo-rachidien (LCR). Le LCR est un liquide clair, stérile, sécrété par les plexus choroïdes situés dans les ventricules cérébraux. Il assure un amortissement hydraulique, protège le tissu nerveux contre les chocs, assure la flottabilité de l'encéphale (réduisant son poids effectif de $1400\\text{ g}$ à environ $50\\text{ g}$) et participe aux échanges métaboliques et immunitaires."
-      ],
-      "encadres": [
-        {
-          "type": "REGLE",
-          "titre": "Séquence des enveloppes méningées",
-          "contenu": "De l'extérieur vers l'intérieur : Boîte crânienne $\\rightarrow$ Dure-mère $\\rightarrow$ Espace subdural $\\rightarrow$ Arachnoïde $\\rightarrow$ Espace sous-arachnoïdien (contenant le LCR) $\\rightarrow$ Pie-mère $\\rightarrow$ Tissu nerveux encéphalique."
+          "numero": "A",
+          "titre": "La face dorsale",
+          "contenu": [
+            "Observée de dessus, la face dorsale est dominée dans sa partie antérieure par les deux **hémisphères cérébraux** (gauche et droit), séparés par un profond sillon médian appelé **scissure interhémisphérique**. Leur surface est abondamment plissée en **circonvolutions** (gyri) séparées par des **sillons** et des scissures (comme la scissure de Rolando et la scissure de Sylvius chez l'Homme), ce qui augmente considérablement la surface corticale sans accroître le volume crânien.",
+            "En arrière et légèrement au-dessous des hémisphères se situe le **cervelet**, formé d'un lobe médian impair, le **vermis**, flanqué de deux **hémisphères cérébelleux** finement striés de plis parallèles. Plus en arrière encore apparaît le **bulbe rachidien**, cordon nerveux blanchâtre qui assure la transition avec la moelle épinière."
+          ]
         },
         {
-          "type": "ATTENTION",
-          "titre": "Inflammation méningée",
-          "contenu": "Une infection bactérienne ou virale des méninges provoque une méningite, urgence médicale absolue caractérisée par une inflammation douloureuse augmentée par la pression du LCR."
+          "numero": "B",
+          "titre": "La face ventrale",
+          "contenu": [
+            "En retournant délicatement l'encéphale, la face ventrale montre d'avant en arrière : les deux **lobes olfactifs** (ou bulbes olfactifs), très développés chez le mouton ; le **chiasma optique**, croisement en X des fibres issues des deux nerfs optiques indispensable à la vision binoculaire ; l'**hypophyse**, petite glande endocrine suspendue à la base de l'hypothalamus (souvent arrachée lors de l'extraction hors du crâne).",
+            "En arrière du complexe hypothalamo-hypophysaire s'étend l'ensemble du **tronc cérébral**, constitué successivement des **pédoncules cérébraux** (mésencéphale), du bourrelet transversal de la **protubérance annulaire** (pont de Varole) et du **bulbe rachidien**. Douze paires de **nerfs crâniens** émergent symétriquement de cette face ventrale pour innerver la tête, le cou et certains viscères (comme le nerf pneumogastrique ou vague X)."
+          ],
+          "schema_ids": ["schema-faces-dorsale-ventrale"],
+          "encadres_svt": [
+            {
+              "type": "synthese",
+              "titre": "LES TROIS PARTIES DE L'ENCÉPHALE",
+              "contenu": "Le **cerveau** (hémisphères cérébraux et diencéphale) assure la sensibilité consciente, la motricité volontaire et les fonctions intellectuelles. Le **cervelet** coordonne les mouvements et maintient l'équilibre. Le **tronc cérébral** (pédoncules, protubérance annulaire, bulbe rachidien) constitue un carrefour nerveux et abrite les centres automatiques des fonctions vitales (respiration, rythme cardiaque, pression artérielle)."
+            }
+          ]
         }
-      ],
-      "formules": [
-        "P_{\\text{effectif}} = P_{\\text{réel}} - \\rho_{\\text{LCR}} \\cdot V_{\\text{ immergé}} \\approx 50 \\text{ g}"
       ]
     },
     {
-      "titre": "4. Cartographie fonctionnelle : les aires corticales",
-      "explication_complete": [
-        "Le cortex cérébral est loin d'être homogène sur le plan fonctionnel. L'analyse clinique, l'électrophysiologie et l'imagerie médicale moderne (IRM fonctionnelle) ont permis d'établir une cartographie précise subdivisant le cortex en aires fonctionnelles spécialisées.",
-        "On distingue schématiquement trois grandes catégories d'aires corticales : 1) Les aires sensitives (ou somesthésiques), qui reçoivent et traitent les messages nerveux afférents en provenance des récepteurs sensoriels périphériques (ex. l'aire somesthésique primaire dans le lobe pariétal, l'aire visuelle dans le lobe occipital, l'aire auditive dans le lobe temporal) ; 2) Les aires motrices, qui élaborent et commandent les mouvements volontaires en envoyant des influx nerveux vers les effecteurs musculaires (ex. l'aire motrice primaire située dans le lobe frontal en avant de la scissure de Rolando) ; 3) Les aires associatives, qui occupent la majeure partie du cortex et sont impliquées dans les fonctions cognitives complexes telles que le raisonnement, la mémoire, le langage (aires de Broca et de Wernicke) et la planification comportementale."
-      ],
-      "encadres": [
+      "titre": "III. Organisation interne de l’encéphale",
+      "sous_sections": [
         {
-          "type": "EXEMPLE_RESOLU",
-          "titre": "Somatotopie de l'homoncule de Penfield",
-          "contenu": "L'aire motrice primaire présente une organisation topographique inversée appelée homoncule moteur. Les parties du corps dotées d'une motricité fine très développée (mains, visage, langue) occupent une surface corticale disproportionnellement plus grande que les parties massives (tronc, jambes)."
+          "numero": "A",
+          "titre": "La coupe sagittale et les cavités ventriculaires",
+          "contenu": [
+            "Une coupe réalisée dans le plan de symétrie (coupe sagittale médiane, passant par la scissure interhémisphérique) révèle les grandes commissures de substance blanche qui relient les deux hémisphères, en particulier le **corps calleux** (épaisse lame arquée contenant plus de 200 millions d'axones) et le **trigone** (fornix) situé juste dessous.",
+            "Sous le trigone apparaît le **diencéphale**, comprenant le **thalamus** (volumineux relais sensoriel), l'**hypothalamus** (centre neuro-endocrinien relié à l'hypophyse) et l'**épiphyse** à l'arrière. L'encéphale est également creusé de quatre cavités communicantes remplies de LCR, les **ventricules** : deux ventricules latéraux ($V_1, V_2$) dans les hémisphères, le troisième ventricule ($V_3$) entre les deux thalamus, relié par l'**aqueduc de Sylvius** au quatrième ventricule ($V_4$) situé entre le tronc cérébral et le cervelet. En coupe sagittale, la substance blanche ramifiée dans le cervelet dessine un motif caractéristique appelé l'**arbre de vie**."
+          ],
+          "schema_ids": ["schema-coupe-sagittale"]
+        },
+        {
+          "numero": "B",
+          "titre": "La dualité structurale : substance grise et substance blanche",
+          "contenu": [
+            "Une coupe transversale (frontale) des hémisphères cérébraux met en évidence deux tissus d'aspect bien distinct : la **substance grise**, gris-rosé, forme une couche périphérique continue de $2$ à $4\\text{ mm}$ d'épaisseur appelée **cortex cérébral**, ainsi que des amas profonds appelés **noyaux gris centraux** (thalamus, striatum). La **substance blanche**, blanc nacré, occupe l'intérieur des hémisphères. Le cervelet présente exactement la même organisation (cortex cérébelleux gris externe et substance blanche interne).",
+            "Cette **dualité structurale** reflète une spécialisation cellulaire précise : la substance grise renferme essentiellement les **corps cellulaires des neurones** et leurs synapses (c'est le lieu d'intégration et de traitement des informations), tandis que la substance blanche est composée de faisceaux de **fibres nerveuses myélinisées** (qui assurent le transport rapide des messages nerveux entre régions du cortex ou vers la moelle épinière)."
+          ],
+          "encadres_svt": [
+            {
+              "type": "attention",
+              "titre": "UNE DISPOSITION INVERSÉE DANS LA MOELLE ÉPINIÈRE",
+              "contenu": "Dans l'encéphale (cerveau et cervelet), la substance grise est principalement **périphérique** (cortex) et la substance blanche est centrale ; dans la moelle épinière, c'est l'inverse : la substance grise est **centrale**, en forme de H ou de papillon, entourée par la substance blanche (voir Leçon 2)."
+            }
+          ]
+        },
+        {
+          "numero": "C",
+          "titre": "Cartographie fonctionnelle : les aires corticales",
+          "contenu": [
+            "Les observations cliniques (AVC, lésions localisées) et l'imagerie médicale fonctionnelle (**IRMf**) montrent que le cortex cérébral est divisé en quatre lobes (frontal, pariétal, occipital, temporal) et organisé en **aires corticales** spécialisées : les **aires sensitives primaires** (somesthésique dans le lobe pariétal en arrière de la scissure de Rolando, visuelle dans le lobe occipital, auditive dans le lobe temporal), l'**aire motrice primaire** (lobe frontal, en avant de Rolando, à commande controlatérale et somatotopie représentée par l'**homoncule de Penfield**) et les **aires associatives** (dont les aires du langage de **Broca** et de **Wernicke** dans l'hémisphère gauche)."
+          ],
+          "encadres_svt": [
+            {
+              "type": "definition",
+              "titre": "LOCALISATION ET PLASTICITÉ CORTICALE",
+              "contenu": "Chaque aire corticale traite une fonction spécifique (vision, audition, toucher, motricité, langage), mais toute tâche complexe mobilise un **réseau coordonné** d'aires reliées par la substance blanche. Grâce à la **plasticité cérébrale**, les connexions synaptiques se remodèlent tout au long de la vie lors des apprentissages et de la rééducation."
+            }
+          ]
         }
-      ],
-      "formules": []
+      ]
     }
+  ],
+  "conclusion": [
+    "L'encéphale des Mammifères est un centre nerveux hautement protégé (boîte crânienne, trois méninges et liquide céphalo-rachidien) dont l'architecture externe (cerveau, cervelet, tronc cérébral) et interne (dualité substance grise / substance blanche, ventricules, aires corticales spécialisées) est directement adaptée au traitement complexe des informations et à la commande des comportements.",
+    "Cette organisation anatomique n'est que la première étape : il faut maintenant étudier l'autre partie du système nerveux central, la **moelle épinière** (Leçon 2), puis le **tissu nerveux** lui-même (Leçon 3), pour comprendre comment ces centres élaborent et transmettent les messages nerveux."
+  ],
+  "vocabulaire": [
+    { "mot": "Encéphale", "sens": "partie du système nerveux central contenue dans la boîte crânienne (cerveau, cervelet, tronc cérébral)" },
+    { "mot": "Méninges", "sens": "les trois membranes qui enveloppent l'encéphale et la moelle épinière : dure-mère, arachnoïde, pie-mère" },
+    { "mot": "Liquide céphalo-rachidien", "sens": "liquide clair et stérile qui entoure et remplit les cavités du système nerveux central (protection et nutrition)" },
+    { "mot": "Circonvolution", "sens": "repli sinueux de la surface du cerveau, délimité par des sillons, augmentant la surface du cortex" },
+    { "mot": "Cortex", "sens": "couche superficielle de substance grise recouvrant le cerveau ou le cervelet" },
+    { "mot": "Corps calleux", "sens": "épaisse lame de substance blanche qui relie les deux hémisphères cérébraux" },
+    { "mot": "Ventricules", "sens": "cavités internes communicantes de l'encéphale, remplies de liquide céphalo-rachidien" },
+    { "mot": "Dualité structurale", "sens": "présence de deux substances distinctes : grise (corps cellulaires des neurones) et blanche (fibres myélinisées)" }
   ],
   "exercices": [
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Identification des structures encéphaliques",
-      "enonce": "Lors d'une séance de travaux pratiques au laboratoire de biologie du lycée de Pikine à Dakar, un groupe d'élèves de Terminale S2 dissèque un encéphale de mouton (homologue structural proche de l'encéphale humain). Ils repèrent nettement une masse volumineuse plissée, une structure feuilletée postérieure et un cordon cylindrique prolongeant l'ensemble vers le bas. Associez chaque observation à sa désignation anatomique correcte et indiquez la disposition générale de la substance grise.",
+      "titre": "Dissection d'un encéphale de mouton au laboratoire",
+      "enonce": "Lors d'une séance de travaux pratiques au lycée de Pikine (Dakar), un groupe d'élèves de Terminale S2 observe un encéphale frais de mouton. Ils repèrent : (A) une masse antérieure volumineuse parcourue de replis sinueux ; (B) une masse postérieure finement striée ; (C) un croisement en X de deux cordons blancs sous la région antérieure ; (D) une petite glande arrondie suspendue juste en arrière de ce croisement ; (E) un cordon blanc postérieur qui se poursuit hors du crâne.\n1. Nommer précisément chacune des structures A, B, C, D et E.\n2. Indiquer sur quelle face (dorsale ou ventrale) sont visibles C et D.\n3. Préciser le rôle physiologique principal de B et de D.",
       "corrige_etapes": [
-        "Étape 1 : La masse volumineuse plissée correspond aux hémisphères cérébraux (le cerveau).",
-        "Étape 2 : La structure feuilletée située en position postérieure et inférieure est le cervelet.",
-        "Étape 3 : Le cordon cylindrique prolongeant l'encéphale vers le bas est le tronc cérébral (qui se prolonge par la moelle épinière).",
-        "Étape 4 : Pour la disposition de la substance grise, elle forme le cortex en surface du cerveau et du cervelet, et se retrouve également sous forme de noyaux profonds, contrairement à la moelle épinière où elle est centrale."
+        "1. A = hémisphères cérébraux (cerveau) ; B = cervelet ; C = chiasma optique ; D = hypophyse ; E = bulbe rachidien.",
+        "2. C (chiasma optique) et D (hypophyse) sont visibles exclusivement sur la face ventrale (inférieure) de l'encéphale.",
+        "3. Le cervelet (B) assure la coordination motrice et l'équilibre postural ; l'hypophyse (D) est une glande endocrine maîtresse contrôlée par l'hypothalamus."
       ],
       "necessite_schema": true,
-      "description_schema": "Schéma annoté d'une coupe sagittale médiane de l'encéphale montrant le cerveau, le cervelet, le tronc cérébral et le corps calleux."
+      "description_schema": "Faces dorsale et ventrale de l'encéphale de mouton."
     },
     {
       "numero": 2,
       "type": "Application",
-      "titre": "Rôle mécanique et métabolique du liquide céphalo-rachidien",
-      "enonce": "Un patient admis aux urgences de l'hôpital Principal de Dakar suite à un accident de la circulation présente des céphalées intenses. Le médecin effectue une ponction lombaire et mesure la pression du liquide céphalo-rachidien. Expliquez comment le LCR protège physiologiquement l'encéphale contre les chocs et calculez schématiquement la réduction de la charge pondérale subie par un encéphale de $1400\\text{ g}$ sachant que sa densité immergée ramène son poids effectif à environ $50\\text{ g}$.",
+      "titre": "Substances grise et blanche : coupe frontale du cerveau et de la moelle",
+      "enonce": "On compare une coupe frontale du cerveau et une coupe transversale de la moelle épinière.\n1. Comparer la disposition de la substance grise et de la substance blanche dans ces deux organes.\n2. Rappeler la composition cellulaire de chacune de ces deux substances.\n3. Quel est le rôle du corps calleux ?",
       "corrige_etapes": [
-        "Étape 1 : Rappeler la localisation du LCR dans l'espace sous-arachnoïdien et son rôle d'amortisseur hydraulique qui absorbe l'énergie cinétique des chocs mécaniques appliqués à la boîte crânienne.",
-        "Étape 2 : Identifier le principe physique de la poussée d'Archimède exercée par le LCR sur l'encéphale.",
-        "Étape 3 : Calculer la force de flottaison : $F_{\\text{flottement}} = P_{\\text{réel}} - P_{\\text{effectif}} = 1400\\text{ g} - 50\\text{ g} = 1350\\text{ g}$.",
-        "Étape 4 : Conclure sur l'économie énergétique considérable pour les structures de soutien basal de l'encéphale."
+        "1. Dans le cerveau, la substance grise est périphérique (cortex) + noyaux gris centraux profonds, et la substance blanche est centrale. Dans la moelle épinière, c'est l'inverse : substance grise centrale en H et substance blanche périphérique.",
+        "2. Substance grise = corps cellulaires des neurones, dendrites, synapses et cellules gliales. Substance blanche = faisceaux d'axones myélinisés et cellules gliales.",
+        "3. Le corps calleux est une commissure de substance blanche reliant les deux hémisphères cérébraux pour assurer leur communication permanente."
       ],
       "necessite_schema": false
     },
     {
       "numero": 3,
       "type": "Approfondissement",
-      "titre": "Analyse d'une lésion corticale localisée",
-      "enonce": "À la suite d'un accident vasculaire cérébral (AVC) ischémique touchant spécifiquement le gyrus précentral gauche (aire motrice primaire) chez un patient droitier résidant à Saint-Louis, on observe une hémiplégie droite associée à une aphasie de Broca. Expliquez l'origine neuroanatomique de ces deux symptômes en précisant la notion de décussation des voies pyramidales.",
+      "titre": "Circuit du liquide céphalo-rachidien et ponction lombaire",
+      "enonce": "Chez l'adulte, les plexus choroïdes sécrètent environ $500\\text{ mL}$ de LCR par jour pour un volume total constant d'environ $150\\text{ mL}$.\n1. Calculer le nombre approximatif de renouvellements quotidiens du LCR.\n2. Retracer le trajet du LCR des ventricules latéraux jusqu'à l'espace sous-arachnoïdien.\n3. Expliquer pourquoi la ponction lombaire pratiquée entre L4 et L5 ne présente pas de risque de lésion de la moelle épinière.",
       "corrige_etapes": [
-        "Étape 1 : Le gyrus précentral gauche commande les mouvements volontaires de l'hémicorps controlatéral (droit) en raison de la décussation pyramidale (croisement des fibres motrices au niveau du bulbe rachidien), d'où l'hémiplégie droite.",
-        "Étape 2 : L'aire de Broca (située dans le lobe frontal gauche chez le droitier) est l'aire motrice de la parole. Sa destruction engendre une aphasie motrice (difficulté ou incapacité à articuler les mots malgré la compréhension intacte).",
-        "Étape 3 : Conclure sur la stricte spécialisation fonctionnelle et topographique du cortex cérébral."
+        "1. Nombre de renouvellements par $24\\text{ h}$ : $N = \\frac{500}{150} \\approx 3{,}3$ fois par jour.",
+        "2. Trajet : Ventricules latéraux ($V_1, V_2$) $\\rightarrow$ trous de Monro $\\rightarrow$ 3e ventricule ($V_3$) $\\rightarrow$ aqueduc de Sylvius $\\rightarrow$ 4e ventricule ($V_4$) $\\rightarrow$ espace sous-arachnoïdien et canal de l'épendyme.",
+        "3. Chez l'adulte, la moelle épinière s'arrête au niveau des vertèbres L1–L2 ; entre L4 et L5, le sac méningé ne contient plus que du LCR et les racines de la queue de cheval."
       ],
-      "necessite_schema": true,
-      "description_schema": "Schéma latéral de l'hémisphère cérébral gauche indiquant l'aire motrice primaire, l'aire de Broca et le sens de commande controlatéral."
+      "necessite_schema": false
     },
     {
       "numero": 4,
-      "type": "Sujet_Examen",
-      "titre": "Synthèse sur l'organisation structurale et fonctionnelle de l'encéphale",
-      "enonce": "Dans le cadre de l'épreuve de SVT au Baccalauréat sénégalais, un candidat est invité à disserter sur l'organisation générale de l'encéphale humain. Rédigez une synthèse structurée abordant : 1) Les trois grandes parties encéphaliques et leurs rôles généraux ; 2) La répartition comparée de la substance grise et de la substance blanche entre le cerveau et la moelle épinière ; 3) Le rôle du système de protection méningé.",
+      "type": "Approfondissement",
+      "titre": "Diagnostic clinique : trois patients, trois lésions corticales",
+      "enonce": "Trois patients dont les organes sensoriels et les muscles sont intacts présentent :\n- Patient 1 : hémiplégie droite et parole très lente/hachée, mais compréhension intacte.\n- Patient 2 : cécité totale malgré des yeux et nerfs optiques sains.\n- Patient 3 : parole fluide mais incohérente et perte de compréhension orale.\nIdentifier pour chaque patient le lobe et les aires corticales probablement lésés.",
       "corrige_etapes": [
-        "Introduction : Définir l'encéphale comme le centre supérieur du système nerveux central, abrité dans la boîte crânienne.",
-        "Développement - Partie 1 : Décrire le cerveau (intégration supérieure, sensoriel, moteur), le cervelet (coordination et équilibre) et le tronc cérébral (fonctions vitales automatiques et passage des voies nerveuses).",
-        "Développement - Partie 2 : Comparer la disposition tissulaire. Cerveau : substance grise en périphérie (cortex) et noyaux profonds, substance blanche centrale. Moelle épinière : substance grise en forme de papillon au centre, substance blanche en périphérie.",
-        "Développement - Partie 3 : Exposer le rôle protecteur de la boîte crânienne, des trois méninges (dure-mère, arachnoïde, pie-mère) et du liquide céphalo-rachidien.",
-        "Conclusion : Résumer l'interdépendance de ces structures pour garantir l'homéostasie et les facultés cognitives de l'organisme."
+        "Patient 1 : lobe frontal GAUCHE — aire motrice primaire (hémiplégie droite controlatérale) et aire de Broca (aphasie motrice avec compréhension intacte).",
+        "Patient 2 : lobe occipital (bilatéral) — aire visuelle primaire (cécité corticale).",
+        "Patient 3 : lobe temporal GAUCHE — aire de Wernicke (aphasie sensorielle de compréhension)."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "Type BAC S2 — Maîtrise des connaissances : protection et organisation de l'encéphale",
+      "enonce": "Partie I — Maîtrise des connaissances (Type BAC S2, 6 points).\nDans un exposé clair et structuré, illustré par un schéma annoté des enveloppes protectrices de l'encéphale :\n1. Présenter le triple système de protection qui préserve l'intégrité mécanique et biologique de l'encéphale.\n2. Décrire la dualité structurale de l'encéphale (substance grise / substance blanche) et l'organisation fonctionnelle des aires corticales.",
+      "corrige_etapes": [
+        "Introduction : Définir l'encéphale (cerveau, cervelet, tronc cérébral), rappeler sa fragilité et annoncer le plan.",
+        "I. Triple protection : (1) Boîte crânienne osseuse rigide ; (2) Les 3 méninges de l'extérieur vers l'intérieur : dure-mère (fibreuse), arachnoïde (toile conjonctive), pie-mère (nourricière très vascularisée) + schéma annoté ; (3) Liquide céphalo-rachidien (LCR) dans les ventricules et l'espace sous-arachnoïdien (amortisseur, allègement à ~50 g, échanges métaboliques).",
+        "II. Dualité structurale et aires corticales : Substance grise périphérique (cortex) + noyaux gris centraux (corps cellulaires = intégration) vs substance blanche centrale (corps calleux, faisceaux myélinisés = conduction), disposition inversée dans la moelle. Cartographie en 4 lobes : aires sensitives (pariétal, occipital, temporal), aire motrice primaire (frontal avant Rolando, controlatérale, homoncule de Penfield) et aires associatives (Broca, Wernicke).",
+        "Conclusion : Protection maximale et spécialisation corticale en réseau font de l'encéphale le centre de commande supérieur de l'organisme."
+      ],
+      "necessite_schema": true,
+      "description_schema": "Schéma en coupe des enveloppes protectrices de l'encéphale."
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Type BAC S2 — Exploitation de documents : analyse de LCR et IRMf",
+      "enonce": "Partie II — Compétences méthodologiques (Type BAC S2).\nDurant la saison sèche au Sénégal, un lycéen présente fièvre à $39{,}8\\,^\\circ\\text{C}$, maux de tête violents et raideur de la nuque. La ponction lombaire révèle un LCR trouble contenant $1800\\text{ polynucléaires/mm}^3$ (normale $< 5$), une glycorachie à $0{,}15\\text{ g/L}$ (normale $0{,}6\\text{ g/L}$) et une protéinorachie à $2{,}1\\text{ g/L}$ (normale $0{,}3\\text{ g/L}$).\n1. Identifier la pathologie et justifier chacune des trois anomalies biologiques du LCR.\n2. Rappeler par quel moyen de santé publique on prévient les épidémies de cette maladie en Afrique de l'Ouest.",
+      "corrige_etapes": [
+        "1. Il s'agit d'une méningite bactérienne aiguë. L'aspect trouble et les $1800\\text{ polynucléaires/mm}^3$ traduisent une réaction inflammatoire immunitaire intense dans les méninges ; la chute du glucose ($0{,}15\\text{ g/L}$) résulte de sa consommation par les bactéries et leucocytes ; la hausse des protéines ($2{,}1\\text{ g/L}$) traduit l'altération inflammatoire de la barrière hémato-encéphalique.",
+        "2. La prévention repose sur la vaccination contre les méningocoques et pneumocoques, complétée par le diagnostic précoce et l'antibiothérapie d'urgence."
       ],
       "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "Quelle est la structure anatomique qui relie directement la moelle épinière au reste de l'encéphale ?",
-      "options": [
-        "Le cervelet",
-        "Le tronc cérébral",
-        "Le corps calleux",
-        "Le cortex pariétal"
-      ],
-      "correctIndex": 1,
-      "explanation": "Le tronc cérébral est le carrefour anatomique reliant la moelle épinière au cerveau et au cervelet, hébergeant les centres régulateurs des fonctions vitales."
+      "question": "Parmi les éléments suivants, lequel NE fait PAS partie de l'encéphale ?",
+      "options": ["Le cervelet", "Le bulbe rachidien", "La moelle épinière", "Le diencéphale"],
+      "correctIndex": 2,
+      "explanation": "L'encéphale comprend cerveau, cervelet et tronc cérébral ; la moelle épinière le prolonge dans le canal rachidien."
     },
     {
-      "question": "Où se situe principalement la substance grise dans les hémisphères cérébraux ?",
+      "question": "Quel est l'ordre exact des méninges de l'os crânien (extérieur) vers le cerveau (intérieur) ?",
       "options": [
-        "Au centre, formant un H",
-        "En périphérie, formant le cortex",
-        "Exclusivement dans le tronc cérébral",
-        "Uniquement dans le corps calleux"
-      ],
-      "correctIndex": 1,
-      "explanation": "Dans les hémisphères cérébraux et le cervelet, la substance grise forme une couche périphérique externe appelée cortex cérébral."
-    },
-    {
-      "question": "Quel est le rôle principal du cervelet ?",
-      "options": [
-        "La production des hormones hypophysaires",
-        "La coordination des mouvements volontaires et l'équilibre",
-        "L'intégration exclusive du langage parlé",
-        "La sécrétion directe du sang"
-      ],
-      "correctIndex": 1,
-      "explanation": "Le cervelet est spécialisé dans la coordination fine des mouvements et le maintien de la posture et de l'équilibre."
-    },
-    {
-      "question": "Comment s'appelle l'enveloppe méningée la plus interne, collée au tissu nerveux de l'encéphale ?",
-      "options": [
-        "La dure-mère",
-        "L'arachnoïde",
-        "La pie-mère",
-        "Le périoste"
+        "Pie-mère → Arachnoïde → Dure-mère",
+        "Arachnoïde → Dure-mère → Pie-mère",
+        "Dure-mère → Arachnoïde → Pie-mère",
+        "Dure-mère → Pie-mère → Arachnoïde"
       ],
       "correctIndex": 2,
-      "explanation": "La pie-mère est la méninge la plus interne, fine et richement vascularisée, qui épouse tous les reliefs du cortex."
+      "explanation": "De l'extérieur vers l'intérieur : Dure-mère → Arachnoïde → Espace sous-arachnoïdien (LCR) → Pie-mère."
     },
     {
-      "question": "Où circule précisément le liquide céphalo-rachidien (LCR) protecteur ?",
-      "options": [
-        "Dans l'espace épidural",
-        "Dans l'espace sous-arachnoïdien",
-        "À l'intérieur des axones myélinisés",
-        "Directement dans les capillaires sanguins du cortex"
-      ],
-      "correctIndex": 1,
-      "explanation": "Le LCR circule dans les ventricules cérébraux et dans l'espace sous-arachnoïdien situé entre l'arachnoïde et la pie-mère."
+      "question": "Quelle méninge est richement vascularisée et nourrit directement le cortex cérébral ?",
+      "options": ["La dure-mère", "L'arachnoïde", "La pie-mère", "La boîte crânienne"],
+      "correctIndex": 2,
+      "explanation": "La pie-mère, membrane interne très fine, porte les capillaires nourriciers qui épousent les circonvolutions."
     },
     {
-      "question": "Quelle structure commissurale relie les deux hémisphères cérébraux entre eux ?",
+      "question": "Quel est le rôle principal du corps calleux visible en coupe sagittale ?",
       "options": [
-        "Le tronc cérébral",
-        "Le corps calleux",
-        "La scissure de Rolando",
-        "Le bulbe rachidien"
+        "Sécréter le liquide céphalo-rachidien",
+        "Relier les deux hémisphères cérébraux par des fibres myélinisées",
+        "Sécréter les hormones hypophysaires",
+        "Réguler directement la fréquence cardiaque"
       ],
       "correctIndex": 1,
-      "explanation": "Le corps calleux est un faisceau massif de fibres blanches commissurales assurant la communication interhémisphérique."
+      "explanation": "Le corps calleux est une épaisse commissure de substance blanche reliant l'hémisphère gauche et l'hémisphère droit."
+    },
+    {
+      "question": "Quel conduit relie le troisième ventricule (V3) au quatrième ventricule (V4) ?",
+      "options": ["Les trous de Monro", "Le canal de l'épendyme", "L'aqueduc de Sylvius", "La scissure de Rolando"],
+      "correctIndex": 2,
+      "explanation": "L'aqueduc de Sylvius traverse les pédoncules cérébraux entre V3 et V4."
+    },
+    {
+      "question": "Sur quelle face de l'encéphale observe-t-on le chiasma optique et l'hypophyse ?",
+      "options": ["La face dorsale", "La face ventrale", "Uniquement dans le cervelet", "Dans la moelle épinière"],
+      "correctIndex": 1,
+      "explanation": "Les bulbes olfactifs, le chiasma optique, l'hypophyse et l'émergence des 12 paires de nerfs crâniens sont visibles sur la face ventrale."
+    },
+    {
+      "question": "Comment appelle-t-on le motif ramifié de la substance blanche visible dans le cervelet en coupe sagittale ?",
+      "options": ["Le corps calleux", "L'arbre de vie", "Le trigone", "L'homoncule"],
+      "correctIndex": 1,
+      "explanation": "En coupe sagittale, la substance blanche interne du cervelet se ramifie dans le cortex gris en formant « l'arbre de vie »."
+    },
+    {
+      "question": "Que signifie la « dualité structurale » de l'encéphale ?",
+      "options": [
+        "La présence de deux hémisphères",
+        "La présence de substance grise (corps cellulaires) et de substance blanche (fibres myélinisées)",
+        "La présence de deux yeux",
+        "L'existence de deux méninges"
+      ],
+      "correctIndex": 1,
+      "explanation": "La dualité structurale désigne la coexistence de la substance grise (traitement) et de la substance blanche (conduction)."
+    },
+    {
+      "question": "Où se situe l'aire motrice primaire sur le cortex cérébral ?",
+      "options": [
+        "Dans le lobe occipital",
+        "Dans le lobe pariétal, en arrière de la scissure de Rolando",
+        "Dans le lobe frontal, en avant de la scissure de Rolando",
+        "Dans le lobe temporal"
+      ],
+      "correctIndex": 2,
+      "explanation": "L'aire motrice primaire occupe la circonvolution frontale ascendante, juste devant la scissure de Rolando."
+    },
+    {
+      "question": "Une lésion bilatérale du lobe occipital provoque :",
+      "options": ["Une hémiplégie", "Une cécité corticale malgré des yeux intacts", "Une surdité", "Une perte d'équilibre"],
+      "correctIndex": 1,
+      "explanation": "Le lobe occipital renferme l'aire visuelle primaire."
+    },
+    {
+      "question": "Un patient droitier comprend parfaitement ce qu'on lui dit mais ne peut plus articuler des phrases. Quelle aire est atteinte ?",
+      "options": ["Aire de Wernicke", "Aire de Broca (lobe frontal gauche)", "Cervelet", "Thalamus"],
+      "correctIndex": 1,
+      "explanation": "L'aire de Broca assure la production motrice du langage articulé."
+    },
+    {
+      "question": "Pourquoi réalise-t-on une ponction lombaire entre L4 et L5 pour diagnostiquer une méningite ?",
+      "options": [
+        "Parce que le cerveau descend jusqu'en L4",
+        "Parce que la moelle épinière s'arrête en L1–L2, évitant tout risque de la blesser",
+        "Parce que le LCR ne circule pas dans le crâne",
+        "Parce qu'il n'y a pas de méninges en L4–L5"
+      ],
+      "correctIndex": 1,
+      "explanation": "En dessous de L2, le sac méningé contient du LCR sans moelle épinière."
     }
   ],
   "fiche_memo": [
-    "L'encéphale se compose de trois parties majeures : le cerveau, le cervelet et le tronc cérébral.",
-    "La substance grise cérébrale forme le cortex en surface et des noyaux gris profonds, constitués de corps cellulaires neuronaux.",
-    "La substance blanche occupe la position centrale et est formée d'axones myélinisés assurant la conduction des messages.",
-    "Le système de protection de l'encéphale comprend la boîte crânienne, les trois méninges (dure-mère, arachnoïde, pie-mère) et le LCR.",
-    "Le liquide céphalo-rachidien (LCR) assure l'amortissement des chocs mécaniques et la flottabilité de l'encéphale.",
-    "Les aires corticales se subdivisent en aires sensitives, motrices et associatives spécialisées."
+    "Encéphale (boîte crânienne) = Cerveau (hémisphères + diencéphale) + Cervelet (coordination, équilibre) + Tronc cérébral (pédoncules, protubérance annulaire, bulbe rachidien : centres vitaux).",
+    "Triple protection : Boîte crânienne + 3 méninges (Dure-mère, Arachnoïde, Pie-mère nourricière) + LCR (~150 mL dans l'espace sous-arachnoïdien et les ventricules).",
+    "Face dorsale : hémisphères plissés (circonvolutions, scissure interhémisphérique), cervelet (vermis + lobes), bulbe. Face ventrale : lobes olfactifs, chiasma optique, hypophyse, tronc cérébral et 12 paires de nerfs crâniens.",
+    "Coupe sagittale : corps calleux, trigone, thalamus, hypothalamus, hypophyse, ventricules V1–V4 reliés par l'aqueduc de Sylvius, cervelet (arbre de vie).",
+    "Dualité structurale : substance grise périphérique (cortex + noyaux gris = corps cellulaires) et substance blanche centrale (fibres myélinisées) — disposition inversée dans la moelle épinière.",
+    "Aires corticales : Motrice (frontal avant Rolando), Somesthésique (pariétal arrière Rolando), Visuelle (occipital), Auditive (temporal) ; Langage : Broca (production) et Wernicke (compréhension)."
   ],
   "lexique": [
+    { "terme": "Encéphale", "definition": "Partie du système nerveux central contenue dans la boîte crânienne (cerveau, cervelet, tronc cérébral)." },
+    { "terme": "Méninges", "definition": "Les trois membranes qui enveloppent l'encéphale et la moelle épinière : dure-mère, arachnoïde et pie-mère." },
+    { "terme": "Liquide céphalo-rachidien (LCR)", "definition": "Liquide clair et stérile qui entoure et remplit les cavités du système nerveux central." },
+    { "terme": "Circonvolution", "definition": "Repli sinueux de la surface du cerveau, délimité par des sillons." },
+    { "terme": "Cortex", "definition": "Couche superficielle de substance grise du cerveau ou du cervelet." },
+    { "terme": "Corps calleux", "definition": "Épaisse lame de substance blanche qui relie les deux hémisphères cérébraux." },
+    { "terme": "Ventricules", "definition": "Cavités internes communicantes de l'encéphale, remplies de liquide céphalo-rachidien." },
+    { "terme": "Dualité structurale", "definition": "Présence de deux substances distinctes : grise (corps cellulaires) et blanche (fibres myélinisées)." }
+  ],
+  "flashcards": [
     {
-      "terme": "Encéphale",
-      "definition": "Ensemble des centres nerveux supérieurs situés dans la boîte crânienne, comprenant le cerveau, le cervelet et le tronc cérébral."
+      "tag": "Protection",
+      "front": "Citer dans l'ordre (extérieur → intérieur) les enveloppes protectrices de l'encéphale.",
+      "back": "Cuir chevelu → Os du crâne → Dure-mère → Arachnoïde → Espace sous-arachnoïdien (LCR) → Pie-mère → Cerveau."
     },
     {
-      "terme": "Cortex cérébral",
-      "definition": "Couche externe de substance grise recouvrant les hémisphères cérébraux, siège des fonctions nerveuses supérieures."
+      "tag": "Anatomie",
+      "front": "Quelles sont les trois grandes parties de l'encéphale et leurs rôles majeurs ?",
+      "back": "Cerveau (sensibilité consciente, motricité volontaire, pensée), Cervelet (coordination et équilibre), Tronc cérébral (carrefour nerveux et centres vitaux cardiaque/respiratoire)."
     },
     {
-      "terme": "Substance blanche",
-      "definition": "Tissu nerveux central constitué essentiellement d'axones myélinisés, responsable de la transmission des signaux entre les différentes régions."
+      "tag": "Face ventrale",
+      "front": "Quelles structures essentielles sont visibles uniquement sur la face ventrale de l'encéphale ?",
+      "back": "Les lobes olfactifs, le chiasma optique, l'hypophyse, les pédoncules cérébraux, la protubérance annulaire et l'émergence des 12 paires de nerfs crâniens."
     },
     {
-      "terme": "Méninges",
-      "definition": "Ensembles de trois membranes protectrices (dure-mère, arachnoïde, pie-mère) enveloppant le système nerveux central."
+      "tag": "Ventricules",
+      "front": "Quel est le trajet du LCR dans les cavités internes de l'encéphale ?",
+      "back": "Ventricules latéraux (V1, V2) → trous de Monro → 3e ventricule (V3) → aqueduc de Sylvius → 4e ventricule (V4) → espace sous-arachnoïdien et canal de l'épendyme."
     },
     {
-      "terme": "Liquide céphalo-rachidien (LCR)",
-      "definition": "Liquide biologique limpide circulant dans les ventricules et l'espace sous-arachnoïdien, assurant protection et nutrition."
+      "tag": "Dualité",
+      "front": "Quelle différence de disposition oppose l'encéphale à la moelle épinière ?",
+      "back": "Dans l'encéphale, la substance grise est périphérique (cortex) + noyaux profonds et la substance blanche est centrale. Dans la moelle épinière, la substance grise est centrale (en H) et la substance blanche est périphérique."
     },
     {
-      "terme": "Tronc cérébral",
-      "definition": "Structure basale de l'encéphale reliant la moelle épinière au cerveau, régulant les fonctions végétatives vitales."
-    },
-    {
-      "terme": "Cervelet",
-      "definition": "Organe encéphalique postérieur intervenant dans la coordination motrice, la proprioception et l'équilibre."
+      "tag": "Santé",
+      "front": "Qu'est-ce que la méningite et comment établit-on son diagnostic de certitude ?",
+      "back": "Inflammation bactérienne ou virale des méninges (fréquente en Afrique de l'Ouest). Diagnostic par ponction lombaire entre L4 et L5 (analyse du LCR)."
     }
   ],
   "metadata_future": {
     "wolof_pret": false
-  },
-  "partie": "Programme officiel",
-  "resume_court": "Étude approfondie de l'organisation anatomique et fonctionnelle de l'encéphale humain, mettant en évidence ses trois subdivisions (cerveau, cervelet, tronc cérébral), la disposition de la substance grise et blanche, ainsi que ses systèmes de protection méningés et liquidiens."
+  }
 }

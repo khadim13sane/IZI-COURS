@@ -3,252 +3,694 @@
   "niveau": "terminale",
   "serie": "S1, S2",
   "matiere": "svt",
+  "partie": "Partie 1 · Relations avec le milieu extérieur et Neurophysiologie",
   "numero_chapitre": 9,
   "titre_chapitre": "Les mouvements volontaires ou spontanés",
+  "resume_court": "Élaboration corticale de la commande motrice (aires préfrontale, prémotrice et aire motrice primaire, homoncule de Penfield), trajet anatomique des voies motrices pyramidales (faisceau croisé dans le bulbe rachidien et faisceau direct) et extrapyramidales, rôle du cervelet et conséquences cliniques des AVC (hémiplégie controlatérale).",
   "duree_heures": 4,
   "objectifs_pedagogiques": [
-    "Localiser l'aire motrice primaire dans le cortex frontal (homonculus moteur)",
-    "Expliquer le croisement des voies motrices pyramidales au niveau du bulbe rachidien",
-    "Relier lésions cérébrales (AVC) et hémiplégie controlatérale"
+    "Distinguer un mouvement volontaire d'un mouvement réflexe et localiser les aires corticales motrices (aire motrice primaire, aire prémotrice, aire motrice supplémentaire) dans le lobe frontal.",
+    "Expliquer la somatotopie de l'aire motrice primaire (homoncule moteur de Penfield) et la notion de plasticité corticale motrice.",
+    "Tracer le trajet complet de la voie motrice principale (voie pyramidale / cortico-spinale) depuis le cortex frontal jusqu'au muscle, en soulignant la décussation bulbaire.",
+    "Préciser les rôles complémentaires des voies extrapyramidales, des noyaux gris centraux et du cervelet dans la coordination et la posture.",
+    "Relier des lésions cérébrales (AVC) ou médullaires à leurs conséquences cliniques (hémiplégie controlatérale, paraplégie, tétraplégie) en sujet type BAC S1/S2."
   ],
   "prerequis": [
-    "Structure générale du système nerveux central et périphérique",
-    "Propriétés physiologiques des neurones : potentiel de repos et potentiel d'action",
-    "Fonctionnement de la synapse neuro-neuronique"
+    "Organisation de l'encéphale et cartographie des lobes cérébraux (Chapitre 1).",
+    "Organisation de la moelle épinière et rôle conducteur de la substance blanche (Chapitre 2).",
+    "Transmission synaptique, intégration neuronale et réflexes médullaires (Chapitres 7 et 8)."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Dans quel lobe cérébral se situe l'aire motrice primaire qui déclenche l'exécution des mouvements volontaires ?",
+      "choices": [
+        "Le lobe occipital",
+        "Le lobe frontal, juste en avant de la scissure de Rolando",
+        "Le lobe temporal, sous la scissure de Sylvius",
+        "Le lobe pariétal, en arrière de la scissure de Rolando"
+      ],
+      "answerIndex": 1,
+      "explanation": "L'aire motrice primaire (circonvolution frontale ascendante) se situe dans le lobe frontal, immédiatement en avant de la scissure de Rolando."
+    },
+    {
+      "question": "À quel niveau anatomique croisent majoritairement les fibres de la voie motrice pyramidale ?",
+      "choices": [
+        "Dans le corps calleux",
+        "Au niveau du bulbe rachidien (décussation pyramidale)",
+        "Dans le ganglion spinal",
+        "Dans les muscles squelettiques"
+      ],
+      "answerIndex": 1,
+      "explanation": "Environ 80 % des fibres pyramidales croisent la ligne médiane dans le bulbe rachidien, expliquant que l'hémisphère gauche commande la moitié droite du corps."
+    },
+    {
+      "question": "Quelle est la conséquence d'un AVC détruisant l'aire motrice primaire de l'hémisphère cérébral DROIT ?",
+      "choices": [
+        "Une hémiplégie du côté droit",
+        "Une hémiplégie du côté gauche (controlatérale)",
+        "Une cécité totale",
+        "Aucun trouble moteur"
+      ],
+      "answerIndex": 1,
+      "explanation": "En raison du croisement des voies pyramidales dans le bulbe rachidien, une lésion corticale motrice droite entraîne une paralysie de l'hémicorps gauche."
+    }
   ],
   "sections": [
     {
-      "titre": "1. Organisation générale de la motricité volontaire et genèse de la commande corticale",
-      "explication_complete": [
-        "Le mouvement volontaire se distingue du mouvement réflexe par son caractère conscient, intentionnel et adaptable aux variations de l'environnement. Il prend naissance non pas au niveau de la moelle épinière, mais dans les aires supérieures du cortex cérébral, plus précisément dans le lobe frontal.",
-        "L'élaboration de la commande motrice est un processus complexe qui mobilise plusieurs structures interconnectées. Elle débute dans les aires associatives préfrontales et prémoristes, où s'élabore le projet moteur (que faire et comment le faire). Ces aires préparent la stratégie du mouvement avant de confier l'exécution finale à l'aire motrice primaire, située en avant du sillon central (scissure de Rolando).",
-        "L'aire motrice primaire (ou aire 4 de Brodmann) contient les neurones pyramidaux géants (cellules de Betz), dont les axones constituent le point de départ de la voie motrice principale. La somatotopie motrice est la représentation ordonnée de la surface corporelle au niveau de cette aire corticale. Cette représentation n'est pas proportionnelle à la taille réelle des parties du corps, mais à la finesse et à la complexité des mouvements qu'elles réalisent : on parle de l'homonculus moteur de Penfield.",
-        "Sur cet homonculus inversé (la tête en bas, les pieds en haut), les mains, les doigts et les organes de la phonation occupent une surface disproportionnée par rapport au tronc ou aux membres inférieurs, traduisant l'hyper-représentation corticale des structures impliquées dans la manipulation fine et le langage."
-      ],
-      "encadres": [
+      "titre": "1. Naissance de la commande motrice dans le cortex cérébral",
+      "sous_sections": [
         {
-          "type": "REGLE",
-          "titre": "Somatotopie et Homonculus moteur",
-          "contenu": "L'organisation topographique de l'aire motrice primaire montre qu'à chaque région du corps correspond un territoire cortical spécifique. La surface allouée à une partie du corps est directement proportionnelle à la précision de sa commande motrice."
+          "numero": "1.1",
+          "titre": "Du projet moteur à l'exécution : aires préfrontale, prémotrice et motrice primaire",
+          "explication_complete": [
+            "Un mouvement volontaire (ou spontané) — comme écrire un devoir, saisir un verre d'eau ou frapper un ballon — se caractérise par son caractère conscient, intentionnel, précis et adaptable au contexte. Contrairement au réflexe médullaire, il prend naissance dans le cortex du lobe frontal et met en jeu une hiérarchie fonctionnelle de trois régions corticales interconnectées :",
+            "1. Le cortex préfrontal (partie antérieure du lobe frontal) : c'est le siège de l'intention, de la décision et de la motivation (« je décide de prendre mon stylo »).",
+            "2. Les aires motrices associatives — aire prémotrice et aire motrice supplémentaire (situées juste en avant de l'aire motrice primaire) : elles planifient et programment la séquence ordonnée et coordonnée des contractions musculaires nécessaires au geste. Les études d'IRMf montrent que ces aires s'activent déjà lorsqu'on se contente d'IMAGINER un mouvement sans le faire ! Une lésion de l'aire prémotrice ne paralyse pas le patient mais provoque une apraxie (incapacité à coordonner un geste complexe comme boutonner sa chemise).",
+            "3. L'aire motrice primaire (circonvolution frontale ascendante, juste en avant de la scissure de Rolando) : c'est l'aire d'EXÉCUTION finale. Elle contient des neurones pyramidaux géants (cellules de Betz) dont les longs axones descendent directement vers les centres moteurs du tronc cérébral et de la moelle épinière pour commander la contraction des muscles."
+          ],
+          "formules": [
+            "\\text{Cortex préfrontal (intention)} \\longrightarrow \\text{Aire prémotrice (programmation)} \\longrightarrow \\text{Aire motrice primaire (exécution)}"
+          ],
+          "tableau": {
+            "titre": "Hiérarchie des aires corticales impliquées dans le mouvement volontaire",
+            "colonnes": ["Aire du lobe frontal", "Fonction précise", "Effet d'une lésion"],
+            "lignes": [
+              ["Cortex préfrontal", "Décision, intention et stratégie comportementale", "Troubles du jugement, perte d'initiative motrice"],
+              ["Aire prémotrice / AMS", "Planification et programmation séquentielle des gestes", "Apraxie (gestes maladroits ou impossibles à enchaîner sans paralysie)"],
+              ["Aire motrice primaire", "Exécution finale (cellules pyramidales de Betz)", "Paralysie volontaire (hémiplégie) controlatérale"]
+            ]
+          },
+          "methode": {
+            "titre": "Distinguer aire prémotrice et aire motrice primaire sur un document d'IRMf",
+            "etapes": [
+              "Condition « imaginer le geste sans bouger » : seule l'aire prémotrice / AMS s'active.",
+              "Condition « exécuter réellement le geste » : l'aire prémotrice ET l'aire motrice primaire (juste devant Rolando) s'activent simultanément."
+            ]
+          },
+          "exemple_resolu": {
+            "titre": "Expérience d'ablation sélective chez l'animal et observations cliniques",
+            "enonce": "Un patient ayant subi une lésion localisée juste en avant de l'aire motrice primaire gauche conserve toute sa force musculaire dans la main droite, mais ne parvient plus à réaliser dans l'ordre les gestes simples pour allumer une allumette ou écrire son nom. Nommer l'aire lésée et ce symptôme.",
+            "etapes": [
+              "La force musculaire étant intacte, l'aire motrice primaire (exécutrice) et la voie pyramidale ne sont pas détruites.",
+              "L'impossibilité de programmer et d'enchaîner une séquence gestuelle malgré l'absence de paralysie caractérise une apraxie, liée à une lésion de l'aire prémotrice (aire motrice associative) du lobe frontal gauche."
+            ],
+            "conclusion": "L'aire prémotrice est indispensable à la programmation des gestes coordonnés avant leur exécution par l'aire motrice primaire."
+          },
+          "attention": {
+            "titre": "Mouvement volontaire ≠ absence de retours sensoriels",
+            "contenu": "Tout mouvement volontaire précis s'appuie en permanence sur des informations sensorielles (vision, toucher, proprioception des muscles) qui renseignent le cortex en temps réel pour corriger la trajectoire."
+          }
         },
         {
-          "type": "ATTENTION",
-          "titre": "Ne pas confondre aire motrice et aire sensitive",
-          "contenu": "L'aire motrice primaire est située en avant du sillon central (dans le lobe frontal). L'aire somesthésique primaire est située en arrière de ce même sillon (dans le lobe pariétal). Bien que les deux possèdent un homonculus, l'un gère la motricité et l'autre la sensibilité."
+          "numero": "1.2",
+          "titre": "Somatotopie motrice (homoncule de Penfield) et plasticité corticale",
+          "explication_complete": [
+            "Grâce à des stimulations électriques localisées pratiquées sur le cortex moteur de patients éveillés lors d'interventions neurochirurgicales, le neurochirurgien Wilder Penfield (1937) a dressé une carte précise de l'aire motrice primaire : chaque groupe musculaire du corps est commandé par un territoire cortical bien délimité, disposé de haut en bas (pied et jambe en haut, vers la scissure interhémisphérique ; tronc et bras au milieu ; main, doigts, visage et langue en bas, vers la scissure de Sylvius).",
+            "Cette organisation topographique est appelée somatotopie motrice (représentée par l'homoncule moteur de Penfield). Sa caractéristique frappante est la DISPROPORTION des surfaces : les régions douées d'une motricité extrêmement fine et précise — en particulier la main (le pouce), les lèvres, la langue et le larynx — occupent une surface corticale immense (plus de la moitié de l'aire motrice primaire !), alors que des muscles très volumineux mais peu précis comme le dos ou la cuisse occupent un territoire minuscule.",
+            "De plus, cette carte motrice n'est pas figée à la naissance : elle présente une plasticité cérébrale remarquable. Chez un joueur de kora, un pianiste ou un artisan qui entraîne quotidiennement ses doigts, la surface corticale dédiée aux doigts s'étend aux dépens des territoires voisins ; de même, après un AVC, une rééducation kinésithérapique intensive permet à des territoires corticaux voisins sains de prendre partiellement le relais des zones détruites."
+          ],
+          "formules": [
+            "\\text{Surface corticale motrice} \\propto \\text{Finesse et précision du mouvement (et non volume du muscle)}"
+          ],
+          "tableau": {
+            "titre": "Organisation de l'homoncule moteur de Penfield (du haut vers le bas de l'aire motrice)",
+            "colonnes": ["Position sur l'aire motrice primaire", "Territoires commandés", "Surface corticale relative"],
+            "lignes": [
+              ["Sommet (face interne et bord supérieur)", "Orteils, pied, jambe, hanche", "Modérée"],
+              ["Partie moyenne", "Tronc, épaule, bras, avant-bras", "Petite pour le tronc, moyenne pour le bras"],
+              ["Partie moyenne-basse", "Main, doigts, pouce", "Très grande (motricité fine)"],
+              ["Base (près de la scissure de Sylvius)", "Visage, lèvres, langue, larynx", "Très grande (mimiques et parole)"]
+            ]
+          },
+          "methode": {
+            "titre": "Justifier la disproportion de l'homoncule de Penfield au BAC",
+            "etapes": [
+              "Rappeler que chaque fibre musculaire d'un muscle précis (doigts, œil, langue) fait partie de petites unités motrices commandées par un très grand nombre de neurones pyramidaux corticaux.",
+              "Conclure que la surface corticale est proportionnelle à la densité d'innervation et à la précision du contrôle moteur, jamais à la masse anatomique du muscle."
+            ]
+          },
+          "exemple_resolu": {
+            "titre": "Plasticité corticale chez un musicien pratiquant la kora",
+            "enonce": "Par IRMf, on mesure la surface du cortex moteur dédiée aux doigts de la main chez des joueurs professionnels de kora à Dakar et chez des témoins non musiciens : elle est en moyenne $40\\,\\%$ plus étendue chez les musiciens. Comment nommer et expliquer cette différence ?",
+            "etapes": [
+              "Ce phénomène est la plasticité cérébrale (ou plasticité corticale).",
+              "L'entraînement quotidien intensif des doigts renforce les synapses existantes et recrute des neurones corticaux voisins pour améliorer la vitesse et la précision gestuelle, augmentant ainsi la représentation corticale des doigts."
+            ],
+            "conclusion": "La carte motrice corticale se remodèle dynamiquement en fonction de l'apprentissage et de la pratique."
+          },
+          "attention": {
+            "titre": "Somatotopie inversée : les pieds en haut, la tête en bas !",
+            "contenu": "Sur l'aire motrice primaire, le corps est représenté « la tête en bas » : les membres inférieurs sont tout en haut du lobe frontal, tandis que le visage et la langue sont tout en bas, près de la scissure de Sylvius."
+          }
         }
-      ],
-      "formules": []
-    },
-    {
-      "titre": "2. Les voies de la motricité volontaire : le trajet de l'influx nerveux moteur",
-      "explication_complete": [
-        "Une fois élaborée dans le cortex cérébral, la commande motrice doit être acheminée rapidement et précisément vers les effecteurs musculaires squelettiques situés dans tout l'organisme. Ce transport est assuré par la voie pyramidale (ou voie corticospinale).",
-        "Le trajet de la voie pyramidale est direct et monosynaptique pour les mouvements les plus fins. Les axones des neurones pyramidaux quittent le cortex, traversent la substance blanche sous-corticale (capsule interne), le pédoncule cérébral (mésencéphale), la protubérance annulaire (pont) pour atteindre la face ventrale du bulbe rachidien.",
-        "Au niveau de la partie inférieure du bulbe rachidien, la grande majorité de ces fibres nerveuses (environ $80\\%$ à $90\\%$) croisent la ligne médiane : c'est la décussation pyramidale. Ces fibres forment le faisceau corticospinal croisé (ou latéral) qui descend dans le cordon latéral de la moelle épinière du côté opposé. Les fibres restantes ($10\\%$ à $20\\%$) descendent du même côté et constituent le faisceau corticospinal direct (ou ventral).",
-        "Cette organisation anatomique explique la commande croisée (controlatérale) de la motricité : l'hémisphère cérébral droit commande les muscles de la moitié gauche du corps, et réciproquement."
-      ],
-      "encadres": [
-        {
-          "type": "METHODE",
-          "titre": "Tracer le trajet de la voie pyramidale",
-          "contenu": "Pour restituer correctement le trajet de la voie motrice dans une épreuve d'examen, il faut respecter l'ordre anatomique strict : Cortex moteur $\\rightarrow$ Capsule interne $\\rightarrow$ Pédoncule cérébral $\\rightarrow$ Bulbe rachidien (décussation) $\\rightarrow$ Moelle épinière $\\rightarrow$ Motoneurone $\\rightarrow$ Muscle squelettique."
-        },
-        {
-          "type": "EXEMPLE_RESOLU",
-          "titre": "Analyse d'une lésion unilatérale de la capsule interne",
-          "contenu": "Enoncé : Un patient victime d'un accident vasculaire cérébral (AVC) ischémique touchant la capsule interne gauche présente une paralysie de tout le côté droit du corps. Expliquer ce symptôme.\n\nRésolution : La capsule interne est traversée par toutes les fibres motrices descendant du cortex vers la moelle épinière, avant qu'elles ne décussent dans le bulbe. Une lésion de la capsule interne gauche interrompt le flux nerveux issu de l'hémisphère gauche. Comme ces fibres vont majoritairement croiser plus bas pour innerver le côté droit, l'interruption se traduit par une paralysie totale du côté droit (hémiplégie controlatérale)."
-        }
-      ],
-      "formules": [
-        "\\text{Voie pyramidale} = \\text{Cortex moteur} \\xrightarrow{\\text{Capsule interne}} \\text{Tronc Cérébral} \\xrightarrow{\\text{Décussation bulbaire}} \\text{Moelle épinière}"
       ]
     },
     {
-      "titre": "3. Physiopathologie de la motricité volontaire : les accidents vasculaires cérébraux et l'hémiplégie",
-      "explication_complete": [
-        "L'intégrité de la commande volontaire dépend entièrement d'un apport suffisant en oxygène et en glucose pour les neurones du système nerveux central. Lorsque la vascularisation cérébrale est interrompue, les cellules nerveuses subissent une nécrose rapide : c'est l'accident vasculaire cérébral (AVC).",
-        "Selon la nature de l'obstruction, on distingue l'AVC ischémique (occlusion d'une artère cérébrale par un thrombus ou un embole) et l'AVC hémorragique (rupture d'un vaisseau sanguin provoquant un hématome compressif). Dans les deux cas, la destruction du tissu de l'aire motrice primaire ou de la capsule interne entraîne un syndrome clinique caractéristique appelé hémiplégie.",
-        "L'hémiplégie se manifeste par la perte de la motricité volontaire d'une moitié du corps. Si la lésion siège dans l'hémisphère cérébral droit, l'hémiplégie est à gauche (controlatérale). On observe initialement une phase flasque (perte de tonus et abolition des réflexes), suivie d'une phase spastique (exagération des réflexes ostéo-tendineux et hypertonie musculaire par levée du contrôle inhibiteur des centres supérieurs).",
-        "La plasticité cérébrale, capacité des neurones sains environnants à réorganiser les réseaux synaptiques, constitue le principal espoir de récupération fonctionnelle lors de la rééducation physique et motrice menée après la phase aiguë."
-      ],
-      "encadres": [
+      "titre": "2. Les voies motrices descendantes : voies pyramidale et extrapyramidales",
+      "sous_sections": [
         {
-          "type": "REGLE",
-          "titre": "Loi de controlatéralité des lésions motrices",
-          "contenu": "Toute lésion unilatérale située au-dessus de la décussation pyramidale (cortex moteur, capsule interne, pédoncule) entraîne une atteinte motrice (paralysie ou parésie) strictement controlatérale, c'est-à-dire du côté opposé à la lésion."
+          "numero": "2.1",
+          "titre": "La voie pyramidale (cortico-spinale) : trajet direct à deux neurones",
+          "explication_complete": [
+            "La voie pyramidale (ou faisceau cortico-spinal) est la voie royale de la motricité volontaire fine et précise (en particulier des mains et des doigts). Elle est remarquablement directe puisqu'elle ne comporte qu'une chaîne de DEUX neurones successifs entre le cortex cérébral et le muscle squelettique :",
+            "1. Le neurone central (neurone pyramidal de Betz) : son corps cellulaire siège dans l'aire motrice primaire du lobe frontal. Son très long axone myélinisé descend dans la substance blanche cérébrale (capsule interne), traverse le mésencéphale et le pont, puis atteint la partie antérieure du bulbe rachidien (les « pyramides bulbaires », d'où son nom). À ce niveau, les fibres se séparent en deux faisceaux :",
+            "- Le faisceau pyramidal CROISÉ (majoritaire, environ $80$ à $85\\,\\%$ des fibres) : ses axones croisent la ligne médiane dans le bulbe rachidien (décussation pyramidale), puis descendent dans le cordon latéral de la substance blanche de la moelle épinière du côté OPPOSÉ à leur hémisphère d'origine.",
+            "- Le faisceau pyramidal DIRECT (minoritaire, environ $15$ à $20\\,\\%$ des fibres) : ses axones descendent sans croiser dans le cordon antérieur de la moelle du même côté, puis finissent eux aussi par croiser la ligne médiane à l'étage médullaire où ils s'arrêtent !",
+            "2. Le neurone périphérique (motoneurone α) : dans la corne antérieure de la substance grise médullaire, l'axone pyramidal fait synapse (directement ou via un interneurone) avec le corps cellulaire du motoneurone α. L'axone de ce motoneurone quitte la moelle par la racine ventrale, emprunte le nerf rachidien et commande directement la contraction des fibres musculaires au niveau de la plaque motrice.",
+            "Conséquence fondamentale : puisque la quasi-totalité des fibres pyramidales croisent la ligne médiane (dans le bulbe ou dans la moelle), la commande motrice volontaire est CONTROLATÉRALE : l'hémisphère cérébral gauche commande la moitié droite du corps, et l'hémisphère droit commande la moitié gauche du corps."
+          ],
+          "formules": [
+            "\\text{Voie pyramidale (2 neurones)} : \\text{Neurone pyramidal (cortex frontal)} \\xrightarrow{\\text{Décussation bulbaire}} \\text{Motoneurone } \\alpha \\text{ (corne ventrale)} \\longrightarrow \\text{Muscle controlatéral}"
+          ],
+          "tableau": {
+            "titre": "Les deux faisceaux de la voie motrice pyramidale",
+            "colonnes": ["Faisceau", "Proportion", "Lieu du croisement (décussation)", "Trajet dans la moelle épinière"],
+            "lignes": [
+              ["Faisceau pyramidal croisé", "80 à 85 %", "Bulbe rachidien (décussation pyramidale)", "Cordon latéral controlatéral"],
+              ["Faisceau pyramidal direct", "15 à 20 %", "À l'étage terminal dans la moelle épinière", "Cordon antérieur homolatéral puis croisement"]
+            ]
+          },
+          "methode": {
+            "titre": "Schématiser la voie pyramidale au BAC en 4 étages",
+            "etapes": [
+              "Empiler verticalement 4 coupes simples : (1) Hémisphères cérébraux (aire motrice primaire) ; (2) Bulbe rachidien (marquer nettement le croisement en X) ; (3) Moelle épinière (corne antérieure) ; (4) Muscle du côté opposé.",
+              "Tracer le 1er neurone (central) de l'aire motrice gauche → croisement dans le bulbe → corne antérieure droite de la moelle.",
+              "Tracer le 2e neurone (motoneurone α) de la corne antérieure droite → racine ventrale → nerf rachidien → muscle droit."
+            ]
+          },
+          "exemple_resolu": {
+            "titre": "Comparaison d'une lésion au-dessus vs en dessous du bulbe rachidien",
+            "enonce": "Deux patients présentent une lésion unilatérale du côté GAUCHE du système nerveux central : chez le patient 1, la lésion touche l'aire motrice primaire gauche ; chez le patient 2, la lésion touche la moitié gauche de la moelle épinière en T10. De quel côté siège la paralysie chez chacun ?",
+            "etapes": [
+              "Patient 1 (lésion au-dessus de la décussation bulbaire) : les fibres pyramidales gauches n'ont pas encore croisé → paralysie de l'hémicorps DROIT (controlatérale).",
+              "Patient 2 (lésion en dessous de la décussation bulbaire) : les fibres qui descendent dans la moitié gauche de la moelle proviennent déjà de l'hémisphère droit et commandent la jambe gauche → paralysie de la jambe GAUCHE (homolatérale)."
+            ],
+            "conclusion": "Toute lésion au-dessus du bulbe donne une paralysie controlatérale ; toute hémisection médullaire sous le bulbe donne une paralysie homolatérale."
+          },
+          "attention": {
+            "titre": "Ne pas oublier le rôle de « voie finale commune » du motoneurone α",
+            "contenu": "Le motoneurone α de la corne antérieure reçoit à la fois les fibres pyramidales (volontaires), les fibres extrapyramidales (posture) et les fibres sensitives réflexes : c'est lui qui intègre tous ces signaux avant de commander le muscle."
+          }
         },
         {
-          "type": "ATTENTION",
-          "titre": "Atteintes sous-bulbaires",
-          "contenu": "Si la lésion nerveuse survient dans la moelle épinière (en aval de la décussation) ou au niveau du nerf périphérique, la paralysie est ipsilatérale (du même côté que la lésion). Il ne faut donc pas généraliser la controlatéralité aux atteintes médullaires."
+          "numero": "2.2",
+          "titre": "Rôles complémentaires des voies extrapyramidales, des noyaux gris et du cervelet",
+          "explication_complete": [
+            "Si la voie pyramidale commande le mouvement volontaire fin, elle ne pourrait jamais produire un geste harmonieux et équilibré sans le concours permanent de trois systèmes moteurs associés : les voies extrapyramidales, les noyaux gris centraux et le cervelet.",
+            "1. Les voies extrapyramidales (voies indirectes polysynaptiques) : elles prennent naissance dans les aires motrices et associatives du cortex, font plusieurs relais synaptiques dans les noyaux gris centraux (striatum, substance noire) et les noyaux du tronc cérébral (noyau rouge, formation réticulée, noyaux vestibulaires), avant de descendre vers les motoneurones médullaires. Elles assurent l'ajustement automatique de la posture, le tonus musculaire de fond et les mouvements semi-automatiques associés (comme le balancement des bras pendant la marche).",
+            "2. Les noyaux gris centraux (ganglions de la base) : ils filtrent et facilitent le déclenchement des programmes moteurs sélectionnés tout en inhibant les mouvements parasites. Leur dysfonctionnement (déficit en dopamine de la substance noire dans la maladie de Parkinson) provoque lenteur d'initiation du mouvement (akinésie), rigidité musculaire et tremblements de repos.",
+            "3. Le cervelet : relié à la fois au cortex moteur, aux récepteurs proprioceptifs des muscles et à l'oreille interne (équilibre), il joue le rôle d'un véritable « comparateur » en temps réel. Il compare l'ordre moteur envoyé par le cortex avec le mouvement réellement exécuté par les muscles, et corrige instantanément la force, la direction et la chronologie du geste. Une lésion du cervelet ne paralyse pas, mais provoque une ataxie cérébelleuse (démarche titubante « ébrieuse », gestes imprécis dépassant leur cible, tremblements d'intention)."
+          ],
+          "formules": [
+            "\\text{Geste volontaire harmonieux} = \\text{Voie pyramidale (précision)} + \\text{Extrapyramidale (posture/tonus)} + \\text{Cervelet (coordination/équilibre)}"
+          ],
+          "tableau": {
+            "titre": "Rôles complémentaires des grands acteurs de la motricité volontaire",
+            "colonnes": ["Structure motrice", "Rôle physiologique", "Troubles en cas de lésion"],
+            "lignes": [
+              ["Aire motrice primaire + voie pyramidale", "Commande volontaire fine et précise", "Hémiplégie (paralysie controlatérale)"],
+              ["Aire prémotrice", "Programmation des séquences gestuelles", "Apraxie (perte de l'enchaînement des gestes)"],
+              ["Noyaux gris centraux + extrapyramidal", "Initiation, fluidité, tonus de fond", "Maladie de Parkinson (rigidité, tremblements de repos, lenteur)"],
+              ["Cervelet", "Coordination, précision spatiale, équilibre", "Ataxie (démarche titubante, gestes imprécis, perte d'équilibre)"]
+            ]
+          },
+          "methode": {
+            "titre": "Distinguer lésion pyramidale et lésion cérébelleuse en clinique",
+            "etapes": [
+              "Lésion pyramidale : le patient est PARALYSÉ (il ne peut plus bouger son membre).",
+              "Lésion cérébelleuse : le patient N'EST PAS paralysé (il a toute sa force), mais ses mouvements sont maladroits, saccadés, imprécis et son équilibre est perturbé."
+            ]
+          },
+          "exemple_resolu": {
+            "titre": "Test doigt-nez en consultation neurologique",
+            "enonce": "Au cours d'un examen neurologique, on demande à un patient les yeux fermés de porter rapidement le bout de son index sur la pointe de son nez. Le patient possède une force normale dans le bras, mais son doigt oscille fortement et dépasse systématiquement la cible (hypermétrie). Quelle structure encéphalique est probablement atteinte ?",
+            "etapes": [
+              "La force musculaire étant normale, l'aire motrice primaire et la voie pyramidale sont intactes.",
+              "Le manque de précision spatiale et le dépassement de la cible (hypermétrie) traduisent un défaut de coordination et de freinage en temps réel du geste.",
+              "Cette fonction de comparateur et de régulateur de la précision motrice appartient au cervelet."
+            ],
+            "conclusion": "Ce test clinique (syndrome cérébelleux) révèle une atteinte du cervelet."
+          },
+          "attention": {
+            "titre": "Le cervelet contrôle le côté HOMOLATÉRAL du corps",
+            "contenu": "Contrairement aux hémisphères cérébraux (contrôle controlatéral), chaque hémisphère du cervelet coordonne les mouvements du MÊME côté du corps (double croisement de ses connexions)."
+          }
         }
-      ],
-      "formules": []
+      ]
+    },
+    {
+      "titre": "3. Troubles de la motricité volontaire : AVC et lésions médullaires",
+      "sous_sections": [
+        {
+          "numero": "3.1",
+          "titre": "Les Accidents Vasculaires Cérébraux (AVC) : mécanismes et conséquences",
+          "explication_complete": [
+            "Un Accident Vasculaire Cérébral (AVC) est l'interruption brutale de l'irrigation sanguine d'une région de l'encéphale. Comme les neurones sont extrêmement dépendants du dioxygène ($\\text{O}_2$) et du glucose (sans réserves propres), quelques minutes d'arrêt circulatoire suffisent à provoquer la mort irréversible (nécrose) des neurones de la zone touchée.",
+            "On distingue deux grands types d'AVC : (1) l'AVC ischémique (environ $80\\,\\%$ des cas), dû à l'obstruction d'une artère cérébrale par un caillot sanguin (thrombose ou embolie) ; (2) l'AVC hémorragique (environ $20\\,\\%$ des cas), dû à la rupture d'une artère cérébrale (souvent favorisée par l'hypertension artérielle non traitée, fréquente au Sénégal).",
+            "Lorsque l'AVC touche l'aire motrice primaire ou le trajet de la capsule interne dans un hémisphère (par exemple l'hémisphère gauche), il entraîne brutalement une hémiplégie controlatérale (paralysie de la moitié droite du corps : visage, bras et jambe droits), souvent associée à une aphasie si l'hémisphère gauche (aires de Broca/Wernicke) est touché. Les principaux facteurs de risque modifiables sont l'hypertension artérielle, le diabète, l'excès de cholestérol, le tabagisme et la sédentarité."
+          ],
+          "formules": [
+            "\\text{Obstruction ou rupture artérielle} \\implies \\text{Anoxie locale} \\implies \\text{Nécrose corticale} \\implies \\text{Hémiplégie controlatérale}"
+          ],
+          "tableau": {
+            "titre": "Classification des paralysies selon le siège de la lésion du SNC",
+            "colonnes": ["Type de paralysie", "Territoire paralysé", "Siège typique de la lésion"],
+            "lignes": [
+              ["Hémiplégie", "Une moitié verticale du corps (gauche ou droite)", "Encéphale (aire motrice ou capsule interne de l'hémisphère opposé)"],
+              ["Paraplégie", "Les deux membres inférieurs (et bas du tronc)", "Moelle épinière thoracique ou lombaire (section complète)"],
+              ["Tétraplégie", "Les quatre membres (supérieurs et inférieurs)", "Moelle épinière cervicale (au-dessus de C7)"],
+              ["Monoplégie", "Un seul membre (ex. un bras)", "Lésion très localisée du cortex moteur ou d'un nerf périphérique"]
+            ]
+          },
+          "methode": {
+            "titre": "Reconnaître les signes d'alerte d'un AVC (urgence vitale)",
+            "etapes": [
+              "Symptôme 1 : déformation brutale d'un côté du visage (bouche qui tombe).",
+              "Symptôme 2 : faiblesse ou paralysie brutale d'un bras ou d'une jambe d'un même côté.",
+              "Symptôme 3 : trouble brutal de la parole ou de la compréhension.",
+              "Conduite à tenir : transfert immédiat aux urgences (chaque minute compte pour dissoudre un caillot ischémique)."
+            ]
+          },
+          "exemple_resolu": {
+            "titre": "Prédiction clinique d'un AVC touchant le sommet du lobe frontal droit",
+            "enonce": "Une IRM cérébrale révèle un petit AVC ischémique localisé uniquement tout en haut de l'aire motrice primaire de l'hémisphère droit (près de la scissure interhémisphérique). Quel membre sera paralysé ? Justifier.",
+            "etapes": [
+              "L'hémisphère droit commande le côté GAUCHE du corps (organisation controlatérale due à la décussation bulbaire).",
+              "D'après la somatotopie de l'homoncule de Penfield, la partie tout en haut de l'aire motrice primaire correspond au membre inférieur (pied et jambe).",
+              "La lésion étant très localisée, seule la jambe gauche sera touchée (monoplégie crurale gauche), sans paralysie du bras ni du visage."
+            ],
+            "conclusion": "La combinaison de la controlatéralité et de l'homoncule de Penfield permet de prédire exactement le membre atteint."
+          },
+          "attention": {
+            "titre": "Ne pas confondre hémiplégie et paraplégie",
+            "contenu": "Hémiplégie = moitié GAUCHE ou DROITE du corps (origine cérébrale). Paraplégie = les DEUX jambes (origine médullaire thoracique/lombaire)."
+          }
+        },
+        {
+          "numero": "3.2",
+          "titre": "Rééducation motrice et récupération par plasticité cérébrale",
+          "explication_complete": [
+            "Après un AVC, les neurones nécrosés ne sont pas remplacés par de nouveaux neurones issus de mitoses massives. Pourtant, de nombreux patients récupèrent une grande partie de leur motricité (marche, préhension) grâce à une rééducation précoce et régulière (kinésithérapie, ergothérapie).",
+            "Cette récupération repose sur la plasticité cérébrale : les circuits neuronaux voisins restés sains dans l'hémisphère lésé (et partiellement dans l'hémisphère opposé) développent de nouveaux bourgeonnements synaptiques et réorganisent leurs connexions pour prendre en charge les fonctions motrices perdues. Les clichés d'IRMf avant et après 6 mois de rééducation montrent clairement l'extension de nouvelles zones d'activation autour de la cicatrice de l'AVC."
+          ],
+          "formules": [
+            "\\text{Rééducation répétée} \\implies \\text{Bourgeonnement synaptique et réorganisation corticale} \\implies \\text{Récupération fonctionnelle}"
+          ],
+          "tableau": {
+            "titre": "Comparaison de la récupération après lésion centrale (AVC) vs périphérique (nerf)",
+            "colonnes": ["Type de lésion", "Mécanisme principal de récupération", "Délai / Conditions"],
+            "lignes": [
+              ["AVC (cortex cérébral)", "Plasticité cérébrale (réorganisation des neurones voisins sains)", "Mois de rééducation kinésithérapique intensive"],
+              ["Section d'un nerf périphérique", "Régénération axonale guidée par les cellules de Schwann", "Suture microchirurgicale + repousse à 1–2 mm/jour"]
+            ]
+          },
+          "methode": {
+            "titre": "Interpréter des clichés d'IRMf avant et après rééducation d'un AVC",
+            "etapes": [
+              "Noter la disparition initiale du signal dans la zone nécrosée (correspondant à la paralysie).",
+              "Observer sur le cliché après rééducation l'apparition de nouvelles zones actives en périphérie de la lésion, traduisant la réorganisation fonctionnelle par plasticité cérébrale."
+            ]
+          },
+          "exemple_resolu": {
+            "titre": "Exploitation d'un suivi post-AVC par IRMf",
+            "enonce": "Un patient victime d'un AVC détruisant le territoire de la main droite dans l'hémisphère gauche retrouve 70 % de l'usage de sa main après 4 mois de kinésithérapie. L'IRMf montre que la zone détruite reste inactive, mais que des territoires voisins du cortex prémoteur et moteur gauche s'activent fortement lorsqu'il bouge les doigts. Expliquer.",
+            "etapes": [
+              "La zone nécrosée reste inactive car les neurones morts ne régénèrent pas dans le SNC.",
+              "La stimulation répétée lors de la kinésithérapie a induit une réorganisation des connexions synaptiques (plasticité cérébrale) dans les aires voisines intactes, qui ont pris le relais de la commande des doigts."
+            ],
+            "conclusion": "La plasticité cérébrale explique le rôle irremplaçable de la rééducation précoce après un AVC."
+          },
+          "attention": {
+            "titre": "Plasticité ≠ multiplication massive de nouveaux neurones corticaux",
+            "contenu": "La récupération après un AVC provient surtout de la réorganisation des synapses et des réseaux de neurones SAINS voisins, pas de la repousse des neurones morts."
+          }
+        }
+      ]
+    },
+    {
+      "titre": "4. Synthèse : mouvement réflexe vs mouvement volontaire",
+      "sous_sections": [
+        {
+          "numero": "4.1",
+          "titre": "Tableau comparatif complet : réflexe médullaire vs mouvement volontaire",
+          "explication_complete": [
+            "En fin d'étude de la motricité (Chapitres 8 et 9), il est indispensable de savoir comparer de manière synthétique un mouvement involontaire (réflexe médullaire inné) et un mouvement volontaire, tout en montrant comment les deux systèmes coopèrent sur la même voie finale commune : le motoneurone α de la corne antérieure de la moelle épinière.",
+            "Alors que le réflexe médullaire est déclenché par un stimulus externe précis, traité rapidement dans la moelle épinière sans intervention obligatoire de la conscience et exécuté de manière stéréotypée, le mouvement volontaire naît d'une décision interne dans le cortex frontal, est programmé par les aires associatives et le cervelet, descend par la voie pyramidale croisée et s'adapte en permanence aux objectifs du sujet."
+          ],
+          "formules": [
+            "\\text{Voie finale commune} = \\text{Motoneurone } \\alpha \\text{ (reçoit les ordres volontaires ET les afférences réflexes)}"
+          ],
+          "tableau": {
+            "titre": "Comparaison synthétique : mouvement réflexe médullaire vs mouvement volontaire",
+            "colonnes": ["Critère", "Mouvement réflexe inné (médullaire)", "Mouvement volontaire"],
+            "lignes": [
+              ["Caractère", "Involontaire, rapide, stéréotypé", "Conscient, intentionnel, précis et adaptable"],
+              ["Origine / Déclencheur", "Stimulus externe précis (étirement, douleur)", "Décision interne (cortex préfrontal)"],
+              ["Centre nerveux principal", "Moelle épinière (substance grise)", "Cortex cérébral (lobe frontal : aires prémotrice + motrice primaire)"],
+              ["Voies motrices", "Arc réflexe court (1 motoneurone)", "Voie pyramidale croisée (2 neurones) + extrapyramidale + cervelet"],
+              ["Effet d'une lésion corticale motrice", "Conservé (voire exagéré)", "Aboli (hémiplégie controlatérale)"]
+            ]
+          },
+          "methode": {
+            "titre": "Construire une synthèse comparative au BAC",
+            "etapes": [
+              "Comparer toujours point par point : déclencheur, centre nerveux, trajet nerveux, rapidité/adaptabilité et point de convergence (le motoneurone α).",
+              "Illustrer par un exemple concret montrant leur coopération (ex. marcher : intention volontaire + réflexes myotatiques posturaux + coordination cérébelleuse)."
+            ]
+          },
+          "exemple_resolu": {
+            "titre": "Coopération des trois systèmes moteurs lors d'un tir au football",
+            "enonce": "Expliquer comment interviennent le cortex frontal, le cervelet et les réflexes myotatiques lorsqu'un attaquant sénégalais effectue un tir cadré au football.",
+            "etapes": [
+              "Cortex préfrontal + aire prémotrice + aire motrice primaire : décident du tir, programment le geste et envoient la commande volontaire via la voie pyramidale croisée vers la jambe de frappe.",
+              "Cervelet : ajuste en temps réel la trajectoire, la force de frappe et l'équilibre dynamique.",
+              "Réflexes myotatiques médullaires : stabilisent automatiquement la jambe d'appui contre la gravité pendant le mouvement."
+            ],
+            "conclusion": "Tout geste quotidien ou sportif résulte de la synergie permanente entre motricité volontaire, coordination cérébelleuse et réflexes posturaux."
+          },
+          "attention": {
+            "titre": "Le motoneurone α appartient aux DEUX systèmes",
+            "contenu": "Un muscle ne possède pas des motoneurones séparés pour les réflexes et pour les mouvements volontaires : ce sont les MÊMES motoneurones α de la corne antérieure qui servent de voie finale commune."
+          }
+        },
+        {
+          "numero": "4.2",
+          "titre": "Hygiène du système nerveux et prévention des troubles moteurs",
+          "explication_complete": [
+            "La préservation des fonctions motrices et cognitives du système nerveux central repose sur des mesures de santé publique essentielles :",
+            "1. Prévention des AVC : dépistage et contrôle régulier de la tension artérielle (limiter le sel et les graisses saturées), activité physique régulière, contrôle du diabète, évitement du tabac et de l'alcool.",
+            "2. Prévention des traumatismes crâniens et médullaires : port systématique du casque à moto et de la ceinture de sécurité en voiture pour prévenir les fractures cervicales (tétraplégie) et les hématomes intracrâniens.",
+            "3. Prévention des substances neurotoxiques : l'alcool altère particulièrement le cervelet (perte d'équilibre, allongement du temps de réaction) et le cortex préfrontal (baisse de vigilance), augmentant drastiquement les risques d'accidents ; le sommeil suffisant est indispensable à la consolidation synaptique et à l'apprentissage."
+          ],
+          "formules": [
+            "\\text{Alcoolémie} \\uparrow \\implies \\text{Atteinte cérébelleuse et corticale} \\implies \\text{Temps de réaction } \\uparrow\\uparrow"
+          ],
+          "tableau": {
+            "titre": "Facteurs de risque majeurs pour le système nerveux moteur et prévention",
+            "colonnes": ["Risque", "Cible nerveuse", "Mesure de prévention"],
+            "lignes": [
+              ["Hypertension artérielle", "Artères cérébrales (AVC)", "Suivi tensionnel, alimentation équilibrée, activité physique"],
+              ["Accidents sans casque/ceinture", "Crâne et colonne vertébrale", "Casque homologué, ceinture de sécurité"],
+              ["Alcool et drogues", "Cervelet, synapses corticales", "Abstinence au volant, information préventive"]
+            ]
+          },
+          "methode": {
+            "titre": "Relier une question d'hygiène nerveuse aux mécanismes du cours",
+            "etapes": [
+              "Toujours expliquer le lien biologique : par exemple, l'hypertension fragilise les artérioles cérébrales → risque d'AVC hémorragique → nécrose de l'aire motrice → hémiplégie."
+            ]
+          },
+          "exemple_resolu": {
+            "titre": "Pourquoi l'alcool provoque-t-il une démarche titubante ?",
+            "enonce": "Expliquer pourquoi une alcoolisation aiguë entraîne des gestes imprécis, une élocution pâteuse et une démarche titubante, ressemblant à un syndrome cérébelleux.",
+            "etapes": [
+              "L'éthanol traverse facilement la barrière hémato-encéphalique et potentialise les synapses inhibitrices à GABA (tout en inhibant les récepteurs au glutamate), notamment dans le cervelet.",
+              "Le cervelet étant temporairement perturbé dans son rôle de coordinateur de l'équilibre et de la précision gestuelle, le sujet présente une ataxie transitoire (démarche ébrieuse)."
+            ],
+            "conclusion": "L'alcool perturbe directement la transmission synaptique du cervelet et du cortex frontal."
+          },
+          "attention": {
+            "titre": "Les cellules nerveuses détruites par un AVC ou une fracture médullaire ne se remplacent pas",
+            "contenu": "La prévention (casque, tension artérielle, vigilance routière) est donc toujours infiniment plus efficace que le traitement a posteriori."
+          }
+        }
+      ]
     }
   ],
   "exercices": [
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Analyse de la somatotopie motrice",
-      "enonce": "À Dakar, lors d'une consultation neurologique, un médecin examine un patient présentant une incapacité totale et isolée à bouger les doigts de la main droite, alors que la mobilité du bras et de l'épaule est conservée. En vous basant sur les connaissances relatives à l'homonculus moteur, indiquez la zone corticale précise qui a subi une lésion localisée.",
+      "titre": "Localisation des aires motrices et homoncule de Penfield",
+      "enonce": "1. Situer précisément l'aire motrice primaire et l'aire prémotrice sur un hémisphère cérébral.\n2. Quel est le rôle spécifique de chacune de ces deux aires ?\n3. Expliquer pourquoi la surface corticale dédiée aux doigts de la main est beaucoup plus grande que celle dédiée au dos sur l'homoncule de Penfield.",
       "corrige_etapes": [
-        "Étape 1 : Rappeler le principe de l'homonculus moteur de Penfield et la somatotopie de l'aire motrice primaire.",
-        "Étape 2 : Identifier la correspondance anatomique : la commande des doigts de la main occupe une région spécifique, très étendue et située dans la partie inférieure de l'aire motrice primaire (près de la scissure de Sylvius).",
-        "Étape 3 : Conclure que la lésion est extrêmement restreinte et localisée dans la zone corticale controlatérale (hémisphère gauche) correspondant précisément à la représentation de la main droite."
+        "1. Toutes deux sont situées dans le lobe frontal : l'aire motrice primaire occupe la circonvolution frontale ascendante, juste en avant de la scissure de Rolando ; l'aire prémotrice est située immédiatement en avant de l'aire motrice primaire.",
+        "2. L'aire prémotrice planifie et programme la séquence coordonnée du geste ; l'aire motrice primaire déclenche son exécution finale en envoyant les ordres moteurs via la voie pyramidale.",
+        "3. La surface corticale est proportionnelle à la finesse et à la précision du contrôle moteur (densité de neurones et petites unités motrices), et non à la taille ou à la masse musculaire : les doigts réalisent des mouvements infiniment plus fins que le dos."
       ],
-      "necessite_schema": false
+      "necessite_schema": true,
+      "description_schema": "Vue latérale du lobe frontal montrant scissure de Rolando, aire motrice primaire, aire prémotrice et homoncule."
     },
     {
       "numero": 2,
-      "type": "Approfondissement",
-      "titre": "Le trajet de l'influx moteur et la décussation",
-      "enonce": "Un étudiant en classe de Terminale S1 à Saint-Louis s'interroge sur le devenir des messages nerveux moteurs. Décrivez précisément le trajet parcouru par un train de potentiels d'action généré dans le cortex moteur gauche pour contracter le muscle biceps du bras droit. Précisez à quel niveau précis s'effectue le croisement des voies.",
+      "type": "Application",
+      "titre": "Trajet de la voie pyramidale et décussation",
+      "enonce": "1. Combien de neurones successifs constituent la voie motrice pyramidale du cortex jusqu'au muscle squelettique ? Préciser l'emplacement du corps cellulaire de chacun.\n2. Où se situe le croisement majoritaire (décussation) de cette voie ?\n3. Quelle est la conséquence clinique d'un AVC détruisant l'aire motrice primaire de l'hémisphère gauche ?",
       "corrige_etapes": [
-        "Étape 1 : Naissance du message dans les neurones pyramidaux de l'aire motrice primaire de l'hémisphère cérébral gauche.",
-        "Étape 2 : Descente des axones à travers la capsule interne gauche et les pédoncules cérébraux.",
-        "Étape 3 : Passage par la face ventrale du bulbe rachidien et décussation pyramidale (croisement de 85 % des fibres vers le côté droit).",
-        "Étape 4 : Descente dans le cordon latéral de la moelle épinière du côté droit (faisceau corticospinal croisé).",
-        "Étape 5 : Synapse avec le motoneurone alpha dans la corne ventrale de la moelle épinière cervicale droite, puis acheminement par le nerf rachidien jusqu'au muscle biceps droit."
+        "1. La voie pyramidale comprend 2 neurones : (a) le neurone central (pyramidal de Betz), corps cellulaire dans l'aire motrice primaire du lobe frontal ; (b) le neurone périphérique (motoneurone α), corps cellulaire dans la corne antérieure de la moelle épinière.",
+        "2. Environ 80 à 85 % des fibres pyramidales croisent la ligne médiane au niveau du bulbe rachidien (décussation pyramidale) ; les 15 à 20 % restantes croisent dans la moelle épinière.",
+        "3. En raison de cette décussation, un AVC de l'aire motrice primaire gauche provoque une hémiplégie controlatérale (paralysie volontaire de la moitié droite du corps)."
       ],
       "necessite_schema": true,
-      "description_schema": "Schéma fonctionnel et anatomique montrant l'encéphale, la décussation au niveau du bulbe rachidien, la moelle épinière et la commande du membre supérieur controlatéral."
+      "description_schema": "Schéma de la voie pyramidale en 4 étages montrant la décussation bulbaire."
     },
     {
       "numero": 3,
-      "type": "Sujet_Examen",
-      "titre": "Diagnostic clinique d'un AVC et hémiplégie",
-      "enonce": "À Thiès, un patient de 65 ans est admis aux urgences. L'examen clinique révèle une hémiplégie gauche totale (paralysie complète du bras gauche et de la jambe gauche), accompagnée d'une déviation de la commissure labiale du côté droit. L'imagerie médicale (IRM) met en évidence un foyer d'ischémie. Déterminez l'hémisphère cérébral touché par cet AVC et justifiez rigoureusement votre réponse en expliquant l'origine de l'atteinte motrice.",
+      "type": "Approfondissement",
+      "titre": "Diagnostic différentiel de 4 patients atteints de troubles moteurs",
+      "enonce": "Quatre patients présentent des troubles moteurs différents :\n- Patient 1 : paralysie complète des deux jambes (paraplégie) après une chute d'un échafaudage, réflexes rotuliens conservés.\n- Patient 2 : paralysie complète du bras gauche et de la jambe gauche (hémiplégie gauche) apparue brutalement.\n- Patient 3 : force musculaire normale dans les 4 membres, mais démarche titubante, perte d'équilibre et gestes qui dépassent leur cible.\n- Patient 4 : force normale, mais impossibilité d'enchaîner les gestes pour s'habiller.\nIdentifier pour chaque patient la structure nerveuse lésée et justifier brièvement.",
       "corrige_etapes": [
-        "Étape 1 : Analyser les symptômes cliniques : l'hémiplégie est localisée du côté gauche du corps (membres supérieurs et inférieurs gauches).",
-        "Étape 2 : Appliquer la règle de la commande controlatérale des mouvements volontaires pour les lésions sus-bulbaires.",
-        "Étape 3 : Déduire que l'interruption des voies motrices siège nécessairement dans l'hémisphère cérébral droit.",
-        "Étape 4 : Conclure que l'AVC ischémique a endommagé soit l'aire motrice primaire droite, soit la capsule interne droite, entraînant la perte de la motricité volontaire controlatérale."
+        "Patient 1 : section complète de la moelle épinière thoracique (ou lombaire haute) interrompant les voies pyramidales descendantes vers les deux jambes, tout en laissant intacts les arcs réflexes lombaires sous-jacents.",
+        "Patient 2 : AVC (ischémique ou hémorragique) de l'aire motrice primaire (ou capsule interne) de l'hémisphère cérébral DROIT (commande controlatérale).",
+        "Patient 3 : atteinte du cervelet (syndrome cérébelleux : ataxie, hypermétrie sans paralysie).",
+        "Patient 4 : lésion de l'aire prémotrice (apraxie : perte de la programmation séquentielle des gestes sans paralysie)."
       ],
       "necessite_schema": false
     },
     {
       "numero": 4,
-      "type": "Application",
-      "titre": "Comparaison réflexe et mouvement volontaire",
-      "enonce": "Expliquez brièvement pourquoi un mouvement volontaire présente un temps de latence (temps séparant la décision de l'action) beaucoup plus long qu'un mouvement réflexe myotatique.",
+      "type": "Approfondissement",
+      "titre": "Expériences de stimulation électrique et d'IRMf chez l'Homme",
+      "enonce": "Lors d'une étude d'IRMf chez un volontaire droitier, on compare deux tâches :\n- Tâche 1 : le volontaire imagine qu'il tape un message sur son téléphone avec son pouce droit, sans bouger aucun muscle → activation forte de l'aire prémotrice et de l'aire motrice supplémentaire (AMS) gauches ; aucune activation de l'aire motrice primaire.\n- Tâche 2 : le volontaire tape réellement le message avec son pouce droit → activation forte de l'aire prémotrice, de l'AMS ET de la région moyenne-basse de l'aire motrice primaire gauches, ainsi que du cervelet droit.\n1. Déduire de la comparaison des tâches 1 et 2 le rôle spécifique de l'aire prémotrice/AMS et celui de l'aire motrice primaire.\n2. Pourquoi les aires corticales activées sont-elles à GAUCHE alors que le cervelet activé est à DROITE ?",
       "corrige_etapes": [
-        "Étape 1 : Définir le circuit du réflexe myotatique (monosynaptique, trajet court moelle-muscle).",
-        "Étape 2 : Décrire le circuit du mouvement volontaire (intégration corticale complexe, analyse associative, transmission par la voie pyramidale longue avec de multiples relais synaptiques).",
-        "Étape 3 : Conclure que la complexité des traitements cérébraux et la longueur des voies ascendantes et descendantes expliquent la durée accrue du temps de latence volontaire."
+        "1. La tâche 1 montre que l'aire prémotrice et l'AMS élaborent et planifient le programme moteur (même sans mouvement). La tâche 2 montre que l'aire motrice primaire intervient spécifiquement pour l'exécution réelle du mouvement (envoi des PA vers les muscles du pouce).",
+        "2. Le cortex moteur contrôle le côté opposé du corps (controlatéral : hémisphère gauche → pouce droit, à cause de la décussation bulbaire), tandis que le cervelet coordonne le même côté du corps (homolatéral : cervelet droit → pouce droit)."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "Type BAC S2 — Maîtrise des connaissances : commande et voies de la motricité volontaire",
+      "enonce": "Partie I — Maîtrise des connaissances (Type BAC S2, 6 points).\nLa réalisation d'un mouvement volontaire précis met en jeu des structures corticales spécialisées et des voies motrices descendantes jusqu'aux muscles effecteurs.\nDans un exposé clair et structuré, illustré par un schéma annoté du trajet de la voie motrice principale :\n1. Expliquer comment s'élabore la commande motrice dans le lobe frontal (aires impliquées et somatotopie).\n2. Décrire le trajet anatomique de la voie pyramidale, le rôle complémentaire du cervelet et la conséquence d'un AVC de l'hémisphère gauche.",
+      "corrige_etapes": [
+        "Introduction : Définir le mouvement volontaire (conscient, intentionnel, adaptable) par opposition au réflexe, et annoncer le plan.",
+        "I. Élaboration corticale de la commande motrice : Cortex préfrontal (intention) → aire prémotrice / AMS (programmation séquentielle) → aire motrice primaire (en avant de Rolando, exécution par les cellules pyramidales de Betz). Présenter la somatotopie (homoncule de Penfield : tête en bas, grande surface pour les mains et le visage) et sa plasticité.",
+        "II. Voies motrices descendantes, cervelet et conséquences cliniques : Schéma annoté de la voie pyramidale à 2 neurones (neurone pyramidal cortical → décussation bulbaire pour 80 % des fibres → synapse dans la corne antérieure controlatérale avec le motoneurone α → racine ventrale → nerf → muscle). Rappeler le rôle des voies extrapyramidales (tonus/posture) et du cervelet (coordination, précision, équilibre). Expliquer qu'un AVC de l'aire motrice gauche provoque une hémiplégie droite (controlatérale), partiellement récupérable par rééducation grâce à la plasticité cérébrale.",
+        "Conclusion : La motricité volontaire repose sur un réseau hiérarchisé et plastique reliant le cortex frontal aux motoneurones médullaires."
+      ],
+      "necessite_schema": true,
+      "description_schema": "Schéma anatomique complet de la voie pyramidale croisée du lobe frontal jusqu'au muscle controlatéral."
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Type BAC S2 — Exploitation de documents : plasticité corticale et rééducation post-AVC",
+      "enonce": "Partie II — Compétences méthodologiques (Type BAC S2).\nÀ la suite d'un AVC ischémique localisé dans l'hémisphère cérébral gauche, un patient droitier souffre d'une paralysie de la main droite. On réalise des mesures de force de préhension de la main droite (en % de la normale) et des cartographies d'IRMf de l'aire motrice gauche :\n- Jour 3 (post-AVC) : force $= 5\\,\\%$ ; zone nécrosée de $3\\text{ cm}^2$ dans le territoire de la main (aucune activation) ; territoires voisins normaux.\n- Mois 2 (avec kinésithérapie quotidienne) : force $= 45\\,\\%$ ; zone nécrosée toujours inactive ($3\\text{ cm}^2$), mais apparition d'une activation nouvelle dans les territoires corticaux adjacents.\n- Mois 6 (avec kinésithérapie poursuivie) : force $= 80\\,\\%$ ; forte extension des zones activées autour de la lésion.\n1. Justifier pourquoi la lésion de l'hémisphère gauche paralyse la main droite.\n2. Analyser l'évolution de la force musculaire et des clichés d'IRMf du jour 3 au mois 6.\n3. Expliquer le mécanisme biologique permettant cette récupération alors que la zone nécrosée reste définitivement inactive.",
+      "corrige_etapes": [
+        "1. La commande motrice volontaire est controlatérale en raison de la décussation (croisement) des fibres de la voie pyramidale au niveau du bulbe rachidien : l'hémisphère gauche commande la main droite.",
+        "2. Entre le jour 3 et le mois 6, la force de la main droite passe de $5\\,\\%$ à $45\\,\\%$ puis $80\\,\\%$. Parallèlement, la cicatrice de l'AVC ($3\\text{ cm}^2$) ne se réactive jamais, mais les zones corticales saines voisines s'activent de plus en plus largement lors des mouvements de la main.",
+        "3. Cette récupération s'explique par la plasticité cérébrale stimulée par la kinésithérapie répétée : les neurones sains adjacents réorganisent leurs connexions synaptiques et prennent progressivement le relais fonctionnel de la commande de la main droite."
       ],
       "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "Où est située l'aire motrice primaire responsable des mouvements volontaires ?",
-      "options": [
-        "Dans le lobe occipital en arrière du cerveau",
-        "Dans le lobe frontal en avant du sillon central",
-        "Dans le cervelet au niveau des hémisphères cérébelleux",
-        "Dans la corne ventrale de la moelle épinière"
+      "question": "Où se situe exactement l'aire motrice primaire ?",
+      "choices": [
+        "Dans le lobe pariétal, en arrière de la scissure de Rolando",
+        "Dans le lobe frontal, immédiatement en avant de la scissure de Rolando",
+        "Dans le lobe occipital",
+        "Dans le cervelet"
       ],
-      "correctIndex": 1,
-      "explanation": "L'aire motrice primaire (aire 4) est localisée dans le lobe frontal, précisément en avant du sillon central (scissure de Rolando)."
+      "answerIndex": 1,
+      "explanation": "L'aire motrice primaire correspond à la circonvolution frontale ascendante, juste en avant de la scissure de Rolando."
     },
     {
-      "question": "Qu'est-ce que l'homonculus moteur ?",
-      "options": [
-        "Une représentation cartographique sensitive de la peau sur le cortex pariétal",
-        "Une malformation congénitale du système nerveux central",
-        "Une représentation proportionnelle distordue du corps sur l'aire motrice primaire",
-        "Un noyau gris central impliqué dans la régulation du tonus musculaire"
+      "question": "Quel est le rôle principal de l'aire prémotrice (lobe frontal) ?",
+      "choices": [
+        "Analyser les images visuelles",
+        "Planifier et programmer l'enchaînement des mouvements complexes avant leur exécution",
+        "Commander le réflexe rotulien",
+        "Sécréter la dopamine"
       ],
-      "correctIndex": 2,
-      "explanation": "L'homonculus moteur est la représentation topographique corticale de l'organisme, où la taille des parties du corps est proportionnelle à la finesse de leur contrôle moteur."
+      "answerIndex": 1,
+      "explanation": "L'aire prémotrice prépare la séquence motrice ; sa lésion provoque une apraxie."
     },
     {
-      "question": "Où s'effectue la décussation pyramidale de la voie motrice principale ?",
-      "options": [
-        "Dans la capsule interne",
-        "Dans le thalamus",
-        "Dans le bulbe rachidien",
-        "Dans la moelle épinière lombaire"
+      "question": "Sur l'homoncule moteur de Penfield, pourquoi la main et les lèvres occupent-elles une surface énorme ?",
+      "choices": [
+        "Parce que ce sont les muscles les plus lourds du corps",
+        "Parce qu'ils assurent des mouvements d'une très grande finesse nécessitant beaucoup de neurones corticaux",
+        "Parce qu'ils ne sont pas reliés à la moelle épinière",
+        "Parce qu'ils sont situés dans le lobe occipital"
       ],
-      "correctIndex": 2,
-      "explanation": "La décussation pyramidale, croisement de la majorité des fibres de la voie corticospinale, se situe à la partie inférieure du bulbe rachidien."
+      "answerIndex": 1,
+      "explanation": "La surface corticale est proportionnelle à la précision motrice, pas à la masse anatomique."
     },
     {
-      "question": "Quelle est la conséquence clinique d'une lésion unilatérale de la capsule interne droite ?",
-      "options": [
-        "Une hémiplégie droite",
+      "question": "Combien de neurones en série comporte la voie pyramidale directe du cortex au muscle ?",
+      "choices": ["1 seul neurone", "2 neurones (neurone pyramidal + motoneurone α)", "5 neurones", "10 neurones"],
+      "answerIndex": 1,
+      "explanation": "Un neurone central (pyramidal de Betz) fait synapse dans la corne ventrale avec un motoneurone α qui innerve directement le muscle."
+    },
+    {
+      "question": "Où croise la majorité (80 %) des fibres de la voie pyramidale ?",
+      "choices": [
+        "Dans le corps calleux",
+        "Dans le bulbe rachidien (décussation pyramidale)",
+        "Dans le nerf sciatique",
+        "Dans le thalamus"
+      ],
+      "answerIndex": 1,
+      "explanation": "La décussation pyramidale a lieu dans la partie inférieure du bulbe rachidien."
+    },
+    {
+      "question": "Une lésion de l'aire motrice primaire de l'hémisphère gauche entraîne :",
+      "choices": [
         "Une hémiplégie gauche",
+        "Une hémiplégie droite (controlatérale)",
         "Une paraplégie",
-        "Une tétraplégie flasque"
+        "Une tétraplégie"
       ],
-      "correctIndex": 1,
-      "explanation": "Une lésion située dans l'hémisphère droit (comme la capsule interne droite) interrompt les fibres avant leur croisement bulbaire, provoquant une paralysie du côté controlatéral, soit à gauche."
+      "answerIndex": 1,
+      "explanation": "En raison de la décussation bulbaire, l'hémisphère gauche commande l'hémicorps droit."
     },
     {
-      "question": "Quel faisceau assure la transmission de la commande motrice volontaire croisée ?",
-      "options": [
-        "Le faisceau spinothalamique",
-        "Le faisceau corticospinal croisé (latéral)",
-        "Le cordon dorsal de Goll et Burdach",
-        "Le faisceau spino-cérébelleux"
+      "question": "Quelle est la principale conséquence d'une section complète de la moelle épinière au niveau thoracique T10 ?",
+      "choices": [
+        "Une hémiplégie droite",
+        "Une paraplégie (paralysie des deux jambes)",
+        "Une tétraplégie",
+        "Une apraxie"
       ],
-      "correctIndex": 1,
-      "explanation": "Le faisceau corticospinal croisé (ou latéral), issu de la décussation bulbaire, descend dans le cordon latéral de la moelle épinière pour innerver les motoneurones controlatéraux."
+      "answerIndex": 1,
+      "explanation": "La section thoracique coupe les voies pyramidales bilatérales destinées aux membres inférieurs (paraplégie)."
     },
     {
-      "question": "Qu'appelle-t-on phase spastique d'une hémiplégie ancienne ?",
-      "options": [
-        "Une abolition totale de tous les réflexes musculaires",
-        "Une atrophie musculaire irréversible immédiate",
-        "Une hypertonie musculaire avec exagération des réflexes ostéo-tendineux",
-        "Une disparition complète de l'activité électrique corticale"
+      "question": "Quel est le rôle majeur du cervelet dans le mouvement volontaire ?",
+      "choices": [
+        "Décider de l'intention du mouvement",
+        "Coordonner en temps réel la précision, la force et l'équilibre du geste",
+        "Produire l'acétylcholine des muscles",
+        "Remplacer la moelle épinière"
       ],
-      "correctIndex": 2,
-      "explanation": "Après la phase flasque initiale, l'hémiplégie évolue vers une spasticité caractérisée par une augmentation du tonus musculaire et une exagération des réflexes par levée du contrôle inhibiteur."
+      "answerIndex": 1,
+      "explanation": "Le cervelet ajuste la coordination et l'équilibre ; sa lésion donne une ataxie sans paralysie."
+    },
+    {
+      "question": "Quelle est la cause d'un AVC ischémique (80 % des AVC) ?",
+      "choices": [
+        "La rupture d'un muscle",
+        "L'obstruction d'une artère cérébrale par un caillot sanguin privant les neurones d'O2 et de glucose",
+        "Une infection de la peau",
+        "Un excès de liquide céphalo-rachidien"
+      ],
+      "answerIndex": 1,
+      "explanation": "L'obstruction artérielle provoque une ischémie (manque d'O2) et la nécrose rapide du tissu cérébral."
+    },
+    {
+      "question": "Quel phénomène biologique permet à un patient de récupérer partiellement après un AVC grâce à la rééducation ?",
+      "choices": [
+        "La conduction saltatoire",
+        "La plasticité cérébrale (réorganisation des connexions des neurones voisins sains)",
+        "La dégénérescence wallérienne",
+        "Le réflexe de Pavlov"
+      ],
+      "answerIndex": 1,
+      "explanation": "Les territoires corticaux sains adjacents se réorganisent pour prendre le relais des fonctions perdues."
+    },
+    {
+      "question": "Qu'appelle-t-on la « voie finale commune » des mouvements volontaires et des réflexes médullaires ?",
+      "choices": [
+        "Le corps calleux",
+        "Le motoneurone α de la corne antérieure de la moelle épinière",
+        "Le fuseau neuromusculaire",
+        "Le nerf optique"
+      ],
+      "answerIndex": 1,
+      "explanation": "Le motoneurone α intègre à la fois les commandes volontaires descendantes et les messages réflexes locaux."
+    },
+    {
+      "question": "Quel symptôme caractérise une lésion des noyaux gris centraux (comme dans la maladie de Parkinson) ?",
+      "choices": [
+        "Une cécité corticale",
+        "Lenteur des mouvements, rigidité musculaire et tremblements de repos",
+        "Une paralysie flasque des deux jambes",
+        "Une perte auditive"
+      ],
+      "answerIndex": 1,
+      "explanation": "Les noyaux gris centraux (voies extrapyramidales) régulent l'initiation et la fluidité des mouvements."
     }
   ],
   "fiche_memo": [
-    "Le mouvement volontaire naît dans le cortex cérébral frontal (aire motrice primaire).",
-    "L'homonculus moteur reflète la complexité de commande des différentes parties du corps (mains et visage hypertrophiés).",
-    "La voie pyramidale (corticospinale) achemine la commande motrice du cortex vers la moelle épinière.",
-    "La décussation pyramidale a lieu dans le bulbe rachidien (croisement de 80 à 90 % des fibres).",
-    "Une lésion cérébrale unilatérale sus-bulbaire entraîne une hémiplégie controlatérale.",
-    "La plasticité cérébrale permet une récupération partielle des fonctions motrices après une rééducation adaptée."
+    "Élaboration corticale (lobe frontal) : cortex préfrontal (intention) → aire prémotrice/AMS (programmation ; lésion = apraxie) → aire motrice primaire devant Rolando (exécution, cellules pyramidales de Betz).",
+    "Homoncule moteur de Penfield : somatotopie inversée (pieds en haut, visage/langue en bas) et disproportionnée (grande surface pour mains/lèvres/langue) ; carte remodelable par plasticité cérébrale.",
+    "Voie pyramidale (2 neurones) : neurone pyramidal cortical → décussation bulbaire (80 % croisés dans le bulbe, 20 % dans la moelle) → synapse en corne antérieure avec le motoneurone α → muscle controlatéral.",
+    "Systèmes complémentaires : voies extrapyramidales & noyaux gris (posture, tonus, fluidité ; déficit = Parkinson) + cervelet (coordination, précision, équilibre homolatéral ; lésion = ataxie).",
+    "Clinique : AVC (ischémique 80 % ou hémorragique 20 %) dans l'aire motrice → hémiplégie controlatérale ; section médullaire thoracique → paraplégie ; cervicale → tétraplégie.",
+    "Récupération post-AVC : possible grâce à la kinésithérapie précoce qui stimule la plasticité cérébrale des zones voisines saines ; prévention par contrôle de la tension artérielle."
   ],
   "lexique": [
     {
       "terme": "Aire motrice primaire",
-      "definition": "Région du cortex frontal située en avant du sillon central, responsable de l'initiation des mouvements volontaires."
+      "definition": "Territoire du lobe frontal situé immédiatement en avant de la scissure de Rolando, contenant les neurones pyramidaux géants qui commandent l'exécution des mouvements volontaires."
     },
     {
-      "terme": "Homonculus moteur",
-      "definition": "Représentation schématique et déformée du corps humain sur l'aire motrice primaire selon la finesse de l'innervation."
+      "terme": "Homoncule moteur de Penfield",
+      "definition": "Représentation cartographique somatotopique du corps sur l'aire motrice primaire, où chaque région occupe une surface proportionnelle à la finesse de sa motricité."
     },
     {
-      "terme": "Voie pyramidale",
-      "definition": "Ensemble des fibres nerveuses motrices descendantes reliant le cortex moteur aux motoneurones spinaux."
+      "terme": "Voie pyramidale (cortico-spinale)",
+      "definition": "Voie motrice descendante directe à deux neurones reliant l'aire motrice primaire aux motoneurones médullaires controlatéraux après décussation dans le bulbe rachidien."
     },
     {
       "terme": "Décussation pyramidale",
-      "definition": "Croisement des fibres de la voie pyramidale sur la ligne médiane au niveau du bulbe rachidien."
+      "definition": "Croisement de la ligne médiane par la majorité (80 %) des fibres motrices pyramidales au niveau du bulbe rachidien, expliquant la commande controlatérale."
     },
     {
       "terme": "Hémiplégie",
-      "definition": "Paralysie motrice touchant la moitié gauche ou droite du corps, généralement consécutive à un AVC."
+      "definition": "Paralysie volontaire d'une moitié verticale du corps (gauche ou droite) résultant d'une lésion (souvent un AVC) des voies motrices de l'hémisphère cérébral opposé."
     },
     {
-      "terme": "Controlatéral",
-      "definition": "Qui se situe ou se manifeste du côté opposé du corps par rapport à une structure ou une lésion de référence."
+      "terme": "Ataxie cérébelleuse",
+      "definition": "Trouble de la coordination motrice et de l'équilibre (démarche titubante, gestes imprécis sans paralysie) dû à une atteinte du cervelet."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Cortex",
+      "front": "Quelles sont les 3 aires du lobe frontal qui interviennent successivement dans un mouvement volontaire ?",
+      "back": "1. Cortex préfrontal (intention/décision) → 2. Aire prémotrice / AMS (programmation séquentielle) → 3. Aire motrice primaire (exécution finale devant la scissure de Rolando)."
     },
     {
-      "terme": "Capsule interne",
-      "definition": "Lame de substance blanche encadrant les noyaux gris centraux, traversée par l'ensemble des fibres de la voie pyramidale."
+      "tag": "Penfield",
+      "front": "Que montre l'homoncule moteur de Penfield sur l'aire motrice primaire ?",
+      "back": "Une somatotopie inversée (pieds en haut, visage en bas) et disproportionnée : la surface corticale est proportionnelle à la finesse motrice (mains, lèvres, langue), pas au volume du muscle."
+    },
+    {
+      "tag": "Pyramidale",
+      "front": "Décrire le trajet de la voie pyramidale et expliquer la commande controlatérale.",
+      "back": "2 neurones : neurone pyramidal (cortex frontal) → croisement (décussation) de 80 % des fibres dans le bulbe rachidien → synapse dans la corne ventrale opposée avec le motoneurone α → muscle."
+    },
+    {
+      "tag": "Cervelet",
+      "front": "Quelle différence clinique distingue une lésion de la voie pyramidale d'une lésion du cervelet ?",
+      "back": "Lésion pyramidale = paralysie (hémiplégie controlatérale). Lésion du cervelet = pas de paralysie, mais manque de coordination, gestes imprécis et perte d'équilibre (ataxie)."
+    },
+    {
+      "tag": "Paralysies",
+      "front": "Distinguer hémiplégie, paraplégie et tétraplégie selon le lieu de la lésion.",
+      "back": "Hémiplégie (moitié gauche/droite) : encéphale opposé (AVC). Paraplégie (2 jambes) : moelle thoracique/lombaire. Tétraplégie (4 membres) : moelle cervicale."
+    },
+    {
+      "tag": "AVC",
+      "front": "Comment un patient récupère-t-il après un AVC si les neurones nécrosés ne repoussent pas ?",
+      "back": "Grâce à la plasticité cérébrale stimulée par la rééducation : les neurones corticaux sains voisins créent de nouvelles connexions synaptiques et prennent le relais."
     }
   ],
   "metadata_future": {
     "wolof_pret": false
-  },
-  "partie": "Programme officiel",
-  "resume_court": "Étude approfondie de la commande corticale des mouvements volontaires, de l'organisation de l'aire motrice primaire, du trajet de la voie pyramidale avec sa décussation bulbaire et des conséquences cliniques des lésions cérébrales unilatérales (hémiplégie controlatérale)."
+  }
 }

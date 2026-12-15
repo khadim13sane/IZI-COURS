@@ -224,6 +224,141 @@ const DEEP_CHAPTER_SCHEMA = {
   ]
 };
 
+const SVT_MANUAL_SCHEMA = {
+  type: Type.OBJECT,
+  properties: {
+    id: { type: Type.STRING },
+    template: { type: Type.STRING, description: 'Toujours "svt_manuel"' },
+    niveau: { type: Type.STRING },
+    serie: { type: Type.STRING },
+    matiere: { type: Type.STRING },
+    partie: { type: Type.STRING },
+    numero_chapitre: { type: Type.INTEGER },
+    titre_chapitre: { type: Type.STRING },
+    resume_court: { type: Type.STRING },
+    accroche: { type: Type.STRING, description: 'Paragraphe concret d’accroche (3-4 lignes) pour la page Présentation' },
+    duree_heures: { type: Type.NUMBER },
+    objectifs_pedagogiques: { type: Type.ARRAY, items: { type: Type.STRING } },
+    prerequis: { type: Type.ARRAY, items: { type: Type.STRING } },
+    introduction: { type: Type.ARRAY, items: { type: Type.STRING }, description: '2 paragraphes avec mots-clés en **gras**' },
+    problematique: { type: Type.STRING, description: 'Question scientifique directrice de la leçon' },
+    schemas: {
+      type: Type.ARRAY,
+      description: '2 à 3 schémas scientifiques légendés (type "svg" avec svgCode propre ou type "image" avec imagePath)',
+      items: {
+        type: Type.OBJECT,
+        properties: {
+          id: { type: Type.STRING },
+          titre: { type: Type.STRING },
+          type: { type: Type.STRING, enum: ['svg', 'image'] },
+          svgCode: { type: Type.STRING, description: 'Code SVG propre responsive (viewBox, pastilles numérotées, labels .svt-label-text)' },
+          imagePath: { type: Type.STRING, description: 'Chemin relatif assets/svt/[niveau]/[fichier].png si type image' },
+          legende: {
+            type: Type.ARRAY,
+            items: {
+              type: Type.OBJECT,
+              properties: {
+                num: { type: Type.INTEGER },
+                label: { type: Type.STRING }
+              },
+              required: ['num', 'label']
+            }
+          }
+        },
+        required: ['id', 'titre', 'type', 'legende']
+      }
+    },
+    diagnostic_quiz: DEEP_CHAPTER_SCHEMA.properties.diagnostic_quiz,
+    sections: {
+      type: Type.ARRAY,
+      description: '3 grandes parties (I., II., III.), chacune découpée en sous-parties (A., B., C.)',
+      items: {
+        type: Type.OBJECT,
+        properties: {
+          titre: { type: Type.STRING, description: 'Ex: I. Localisation et protection...' },
+          introduction: { type: Type.ARRAY, items: { type: Type.STRING } },
+          sous_sections: {
+            type: Type.ARRAY,
+            items: {
+              type: Type.OBJECT,
+              properties: {
+                numero: { type: Type.STRING, description: 'Lettre A, B ou C' },
+                titre: { type: Type.STRING },
+                contenu: { type: Type.ARRAY, items: { type: Type.STRING } },
+                schema_ids: { type: Type.ARRAY, items: { type: Type.STRING } },
+                encadres_svt: {
+                  type: Type.ARRAY,
+                  items: {
+                    type: Type.OBJECT,
+                    properties: {
+                      type: { type: Type.STRING, enum: ['definition', 'synthese', 'attention'] },
+                      titre: { type: Type.STRING },
+                      contenu: { type: Type.STRING }
+                    },
+                    required: ['type', 'titre', 'contenu']
+                  }
+                }
+              },
+              required: ['numero', 'titre', 'contenu']
+            }
+          }
+        },
+        required: ['titre', 'sous_sections']
+      }
+    },
+    conclusion: { type: Type.ARRAY, items: { type: Type.STRING }, description: 'Synthèse courte + transition vers la leçon suivante' },
+    vocabulaire: {
+      type: Type.ARRAY,
+      description: '6 à 8 mots clés (Mot | Sens) pour le tableau Vocabulaire',
+      items: {
+        type: Type.OBJECT,
+        properties: {
+          mot: { type: Type.STRING },
+          sens: { type: Type.STRING }
+        },
+        required: ['mot', 'sens']
+      }
+    },
+    exercices: DEEP_CHAPTER_SCHEMA.properties.exercices,
+    quiz: DEEP_CHAPTER_SCHEMA.properties.quiz,
+    fiche_memo: DEEP_CHAPTER_SCHEMA.properties.fiche_memo,
+    lexique: DEEP_CHAPTER_SCHEMA.properties.lexique,
+    flashcards: DEEP_CHAPTER_SCHEMA.properties.flashcards,
+    metadata_future: DEEP_CHAPTER_SCHEMA.properties.metadata_future
+  },
+  required: [
+    'id', 'template', 'niveau', 'serie', 'matiere', 'numero_chapitre', 'titre_chapitre',
+    'accroche', 'duree_heures', 'objectifs_pedagogiques', 'prerequis', 'introduction',
+    'problematique', 'schemas', 'diagnostic_quiz', 'sections', 'conclusion', 'vocabulaire',
+    'exercices', 'quiz', 'fiche_memo', 'lexique', 'flashcards', 'metadata_future'
+  ]
+};
+
+function buildSvtPrompt(lesson, num) {
+  const examLabel = lesson.classId === '3eme' ? 'BFEM' : lesson.classId === 'terminale' ? 'BAC' : 'devoir surveillé';
+  return `Tu es un professeur agrégé de SVT et auteur de manuels scolaires scientifiques au Sénégal pour **DaradjiSN**.
+Rédige une leçon complète au **TEMPLATE ÉDITORIAL MANUEL SVT** (\`template: "svt_manuel"\`), 100 % originale, rigoureuse et conforme au programme officiel du Sénégal (MEN / DEMSG).
+
+LEÇON CIBLE :
+- Classe : ${lesson.classId} (${examLabel}) | Série : ${lesson.series || 'Tronc Commun'}
+- Partie officielle : ${lesson.part || 'Programme officiel SVT'}
+- Leçon n° ${num} : ${lesson.title}
+- Objectifs : ${(lesson.objectives || []).join(' ; ')}
+
+STRUCTURE OBLIGATOIRE :
+1. **Présentation** : \`accroche\` (3-4 lignes concrètes), 3 \`objectifs_pedagogiques\` clairs, 3 \`prerequis\`.
+2. **1. Introduction** : 2 paragraphes fluides avec mots-clés en **gras** + \`problematique\` explicite.
+3. **2. Développement** : 3 grandes parties (\`I.\`, \`II.\`, \`III.\`) découpées en sous-parties (\`A.\`, \`B.\`, \`C.\`) avec de vrais paragraphes rédigés et les 3 types d'encadrés \`encadres_svt\` :
+   - \`definition\` (notion clé scientifique),
+   - \`synthese\` (bilan / à retenir),
+   - \`attention\` (piège d'examen ou lien santé Sénégal / Afrique de l'Ouest).
+4. **Schémas légendés (\`schemas\`)** : 2 à 3 schémas scientifiques au format \`{ id, titre, type: "svg", svgCode, legende: [{ num, label }] }\`, référencés par \`schema_ids\` dans les sous-sections concernées. Chaque SVG doit avoir un \`viewBox\` responsive, des couleurs scientifiques douces, des pastilles numérotées et des textes portant \`class="svt-label-text"\` (pour le mode schéma muet).
+5. **3. Conclusion** : 2 paragraphes (synthèse + transition vers la leçon suivante).
+6. **Vocabulaire** : 6 à 8 entrées \`{ mot, sens }\` alimentant le tableau 2 colonnes.
+7. **Évaluation** : 3 \`diagnostic_quiz\`, 5 à 6 \`exercices\` corrigés (dont sujets type ${examLabel}), 10 à 12 \`quiz\`, 6 \`fiche_memo\`, 6 \`lexique\`, 6 \`flashcards\` (\`{ tag, front, back }\`).
+8. Zéro emoji brut, zéro mention de plateforme tierce. Mets \`template: "svt_manuel"\` et \`metadata_future: { "wolof_pret": false }\`.`;
+}
+
 function buildPrompt(lesson, num) {
   const isScience = ['mathematiques', 'physique-chimie', 'svt'].includes(lesson.subjectId);
   const examLabel = lesson.classId === '3eme' ? 'BFEM' : lesson.classId === 'terminale' ? 'BAC' : 'devoir surveillé';
@@ -343,12 +478,13 @@ async function main() {
 
     console.log(`[${i + 1}/${batch.length}] Rédaction approfondie : ${lesson.id} — ${lesson.title}`);
     try {
+      const isSvt = matiere === 'svt';
       const res = await generateWithRetry(ai, {
         model,
-        contents: [{ role: 'user', parts: [{ text: buildPrompt(lesson, num) }] }],
+        contents: [{ role: 'user', parts: [{ text: isSvt ? buildSvtPrompt(lesson, num) : buildPrompt(lesson, num) }] }],
         config: {
           responseMimeType: 'application/json',
-          responseSchema: DEEP_CHAPTER_SCHEMA,
+          responseSchema: isSvt ? SVT_MANUAL_SCHEMA : DEEP_CHAPTER_SCHEMA,
           temperature: 0.25,
           maxOutputTokens: 16384
         }
@@ -356,6 +492,7 @@ async function main() {
 
       const chapter = JSON.parse(res.text || '{}');
       chapter.id = lesson.id;
+      if (isSvt) chapter.template = 'svt_manuel';
       chapter.niveau = niveau;
       chapter.matiere = matiere;
       chapter.serie = lesson.series || chapter.serie || 'Tronc Commun';

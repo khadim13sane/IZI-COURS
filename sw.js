@@ -1,4 +1,4 @@
-const CACHE_NAME = 'daraji-cache-v145';
+const CACHE_NAME = 'daraji-cache-v149';
 const ASSETS = [
   './',
   './index.html',
@@ -21,6 +21,8 @@ const ASSETS = [
   './src/utils/mathFormat.js',
   './src/components/brandLogo.js',
   './src/components/pedagogicalBox.js',
+  './src/components/svtDiagram.js',
+  './src/components/svtLessonTemplate.js',
   './src/components/classSidebar.js',
   './src/components/annalesReader.js',
   './src/data/annales/bfem-maths-2025.js',
