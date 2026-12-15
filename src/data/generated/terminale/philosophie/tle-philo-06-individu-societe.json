@@ -6,200 +6,437 @@
   "numero_chapitre": 6,
   "titre_chapitre": "Individu et société",
   "duree_heures": 6,
+  "partie": "Domaine II — La vie sociale",
+  "resume_court": "Analyse philosophique et sociologique des rapports entre l’individu et la société : la société est-elle naturelle (Aristote) ou artificielle et contractuelle (Hobbes, Rousseau) ? Le paradoxe de l’« insociable sociabilité » (Kant), le déterminisme social et le fait social (Émile Durkheim, Karl Marx), la tension entre conformisme et liberté individuelle (John Stuart Mill), et l’éthique africaine de la personne en communauté (Ubuntu, Nit nit ay garabam).",
   "objectifs_pedagogiques": [
-    "Opposer la sociabilite naturelle aux theories du contrat social.",
-    "Analyser la tension entre autonomie individuelle et contrainte sociale.",
-    "Comprendre l insociable sociabilite et le role des echanges."
+    "Opposer la conception naturaliste de la société (Aristote : « animal politique ») aux théories modernes du contrat social (Hobbes, Rousseau)",
+    "Expliquer le paradoxe kantien de l’« insociable sociabilité » comme moteur du développement humain",
+    "Analyser le poids des contraintes et des déterminismes sociaux sur l’individu (Émile Durkheim, Karl Marx) sans nier la possibilité de l’émancipation",
+    "Problématiser le rapport entre liberté individuelle, conformisme social et solidarité communautaire (John Stuart Mill, pensée africaine de la personne)",
+    "Maîtriser les distinctions conceptuelles clés (individu / personne / sujet / citoyen ; société / communauté) pour le BAC"
   ],
   "prerequis": [
-    "Notion de conscience et d inauthenticite",
-    "La question de la liberte et du determinisme",
-    "Le concept de culture et de nature"
+    "Avoir assimilé les rapports entre nature et culture (Chapitre 5)",
+    "Savoir distinguer le droit naturel (avant les lois) et le droit positif (lois instituées)",
+    "Connaître la différence entre liberté comme absence de contrainte et liberté comme autonomie"
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Dans Les Politiques (I, 2), comment Aristote définit-il la nature sociale de l’être humain ?",
+      "options": [
+        "L’homme est un être naturellement solitaire qui ne s’associe que par peur",
+        "L’homme est par nature un « animal politique » (zoon politikon)",
+        "La société est une prison inventée par les riches",
+        "Seuls les animaux vivent en société"
+      ],
+      "correctIndex": 1,
+      "explanation": "Aristote affirme que l’homme est naturellement destiné à vivre dans la cité (polis), notamment parce qu’il possède le langage rationnel (logos) permettant de délibérer sur le juste et l’injuste."
+    },
+    {
+      "question": "Chez Thomas Hobbes (Léviathan, 1651), pourquoi les hommes concluent-ils un pacte social pour créer la société civile et l’État ?",
+      "options": [
+        "Par amour désintéressé de leurs semblables",
+        "Pour sortir de l’état de nature marqué par la « guerre de tous contre tous » et assurer leur sécurité",
+        "Pour obéir à un oracle divin",
+        "Pour retourner vivre dans les forêts"
+      ],
+      "correctIndex": 1,
+      "explanation": "Pour Hobbes, à l’état de nature « l’homme est un loup pour l’homme » ; la peur de la mort violente pousse les individus à transférer leurs droits à un souverain (le Léviathan) garantissant la paix."
+    },
+    {
+      "question": "Comment le sociologue Émile Durkheim définit-il le « fait social » dans Les Règles de la méthode sociologique (1895) ?",
+      "options": [
+        "Un simple choix psychologique purement individuel",
+        "Une manière d’agir, de penser et de sentir extérieure à l’individu et douée d’un pouvoir de coercition qui s’impose à lui",
+        "Un instinct biologique inscrit dans l’ADN",
+        "Une règle qui ne s’applique qu’aux tribunaux"
+      ],
+      "correctIndex": 1,
+      "explanation": "Durkheim caractérise le fait social par son extériorité et son pouvoir coercitif (langue, monnaie, règles morales, modes, institutions)."
+    }
   ],
   "sections": [
     {
-      "titre": "Sociabilite naturelle ou artifice du contrat ?",
+      "titre": "1. Origine de la société : nature (Aristote) ou contrat artificiel (Hobbes, Rousseau) ?",
       "explication_complete": [
-        "La question de l origine de la societe est l un des problemes fondamentaux de la philosophie politique et sociale. L homme est-il fait pour vivre en societe par nature, ou la societe n est-elle que le produit d une convention artificielle ?",
-        "D un cote, la tradition classicale representee par Aristote affirme que l homme est par nature un animal politique. Vivre en communaute n est pas un choix ou un artifice, mais l accomplissement de la nature humaine.",
-        "D un autre cote, la modernite politique de l age classique et des lumieres developpe l hypothese de l etat de nature et du contrat social. Pour des penseurs comme Hobbes ou Rousseau, la societe n existe pas originellement ; elle resulte d un pacte volontaire institue pour sortir de l insecurite ou de l inegalite."
+        "La première grande question que pose le couple « individu / société » concerne l’origine même du lien social : l’individu précède-t-il la société, ou la société est-elle constitutive de l’humanité ? Pour Aristote, dans Les Politiques (Livre I, 2), la réponse est sans équivoque : « L’homme est par nature un animal politique (zoon politikon). » Cela signifie que la cité (polis) ne résulte pas d’un calcul artificiel, mais de l’accomplissement naturel des besoins humains (famille -> village -> cité). Aristote en donne une preuve décisive : la nature ne fait rien en vain ; or seul l’homme possède le logos (parole articulée et raison), qui ne sert pas seulement à crier sa douleur comme la voix animale, mais à discuter du juste et de l’injuste. Dès lors, « celui qui est sans cité est ou un être dégradé [une bête] ou un être surhumain [un dieu] ».",
+        "À l’époque moderne (XVIIe-XVIIIe siècles), les philosophes contractualistes renversent radicalement cette perspective en affirmant que la société civile n’est pas naturelle mais artificielle : elle naît d’un contrat social conclu entre des individus initialement libres et égaux dans un « état de nature » (fiction méthodologique permettant de penser ce que serait l’homme sans État ni lois). Chez Thomas Hobbes, dans le Léviathan (1651), l’état de nature est un état de pénurie, de méfiance et de rivalité où chacun possède un droit illimité sur toute chose : c’est la « guerre de tous contre tous » (bellum omnium contra omnes), résumée par la formule reprise de Plaute « L’homme est un loup pour l’homme » (Homo homini lupus). Pour échapper à la peur permanente d’une mort violente, les individus passent un contrat de soumission qui transfère leur force à un souverain absolu (le Léviathan) chargé d’imposer la paix civile.",
+        "Jean-Jacques Rousseau, dans le Discours sur l’origine de l’inégalité (1755) puis Du contrat social (1762), récuse le tableau sombre de Hobbes : l’homme naturel n’est ni méchant ni belliqueux ; il est solitaire, paisible et animé par deux sentiments pré-rationnels, l’amour de soi (conservation) et la pitié (répugnance naturelle à voir souffrir son semblable). Ce sont la propriété privée et les inégalités sociales mal instituées qui ont engendré la violence et l’esclavage (« L’homme est né libre, et partout il est dans les fers »). Dès lors, le contrat social légitime chez Rousseau n’est pas une soumission à un maître, mais un pacte d’association où chacun, en s’unissant à la « volonté générale », « n’obéisse pourtant qu’à lui-même et reste aussi libre qu’auparavant ».",
+        "Entre le naturalisme d’Aristote et le contractualisme moderne, Emmanuel Kant propose une synthèse dynamique remarquable dans son Idée d’une histoire universelle au point de vue cosmopolitique (1784) : l’homme est animé par une « insociable sociabilité ». D’une part, il a un penchant à s’associer parce qu’il se sent davantage homme en société ; d’autre part, il a un penchant à s’isoler parce qu’il veut tout diriger selon son propre sens et craint la résistance d’autrui. Paradoxalement, c’est cet antagonisme créateur qui réveille les talents humains, stimule la culture et pousse l’humanité à instituer une société de droit."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "L animal politique selon Aristote",
-          "contenu": "L homme est par nature un animal politique (zoon politikon). Quiconque est sans cite, soit par nature, soit par fortune, est superieur ou inferieur a l homme. La cite est posterieure a l individu dans l ordre de la generation, mais anterieure dans l ordre de la nature."
+          "titre": "Naturalisme vs Contractualisme",
+          "contenu": "Aristote (naturalisme) : le tout social précède l’individu ; vivre en cité réalise la nature humaine. Hobbes et Rousseau (contractualisme) : l’individu est premier en droit ; la société civile résulte d’une convention (contrat de soumission pour la sécurité chez Hobbes ; contrat d’association fondé sur la volonté générale chez Rousseau)."
         },
         {
           "type": "EXEMPLE_RESOLU",
-          "titre": "Le passage de l etat de nature au pacte social",
-          "contenu": "Dans le Contrat social de Rousseau, l enjeu est de trouver une forme d association qui defende et protege de toute la force commune la personne et les biens de chaque associe, et par laquelle chacun s unissant a tous n obeisse pourtant qu a lui-meme et reste aussi libre qu auparavant."
+          "titre": "L’image des arbres dans une forêt chez Kant",
+          "contenu": "Pour illustrer l’« insociable sociabilité », Kant compare les hommes en société aux arbres d’une forêt : en cherchant chacun à priver l’autre d’air et de soleil, ils se forcent mutuellement à pousser droit et haut vers la lumière, alors qu’un arbre isolé en plein champ pousse tordu et rabougri."
         }
       ],
-      "formules": [
-        "Contrat social = Alienation des droits naturels au profit de la volonte generale"
-      ]
+      "formules": []
     },
     {
-      "titre": "L individu faconne par le fait social",
+      "titre": "2. Le poids de la société sur l’individu : socialisation, fait social et aliénation",
       "explication_complete": [
-        "Au-dela de sa fondation, la societe exerce sur l individu une puissante emprise. L anthropologie et la sociologie contemporaines montrent que l individu n est pas une substance isolee qui preexisterait a la societe, mais qu il est largement constitue par elle.",
-        "Emile Durkheim definit le fait social comme toute maniere d agir, fixee ou non, susceptible d exercer sur l individu une contrainte exterieure. Les institutions, les croyances, les coutumes et les systemes educatifs s imposent a nous bien avant que nous n ayons la possibilite de les critiquer.",
-        "Des lors, la conscience individuelle est en grande partie le produit de la conscience collective. La liberte humaine ne consiste donc pas a s affranchir totalement de toute influence sociale, ce qui serait une illusion metaphysique, mais a comprendre ces determinismes pour mieux les apprivoiser."
+        "Si l’individu moderne aime se croire parfaitement autonome et auteur exclusif de ses goûts et de ses opinions, la sociologie et la philosophie sociale révèlent l’emprise profonde de la société sur chaque conscience. Fondateur de la sociologie française, Émile Durkheim montre dans Les Règles de la méthode sociologique (1895) que la société n’est pas une simple addition d’individus : elle constitue une réalité sui generis (propre) qui dépasse et façonne ses membres à travers les « faits sociaux ». Un fait social (la langue que nous parlons, la monnaie que nous utilisons, nos normes de politesse, nos croyances religieuses ou nos choix professionnels) se reconnaît à deux caractères : il est extérieur à l’individu (il existe avant sa naissance) et doué d’un pouvoir de coercition (qui s’y oppose subit une sanction juridique, économique ou simplement le ridicule social).",
+        "Dans De la division du travail social (1893), Durkheim distingue également deux formes historiques de lien social : la « solidarité mécanique » des sociétés traditionnelles (fondée sur la ressemblance des individus et la force de la conscience collective) et la « solidarité organique » des sociétés modernes (fondée sur la différenciation des métiers, l’interdépendance et la montée de l’individualisme). Même dans nos sociétés individualistes, le fait que nous valorisions l’individu est encore un produit de la société moderne ! Dans Le Suicide (1897), Durkheim va jusqu’à démontrer que l’acte en apparence le plus intime et solitaire obéit à des régularités sociales liées au degré d’intégration (anomie, isolement).",
+        "De son côté, Karl Marx analyse dans L’Idéologie allemande (1845) et la Préface à la Contribution à la critique de l’économie politique (1859) comment les rapports économiques de production façonnent l’individu : « Ce n’est pas la conscience des hommes qui détermine leur être ; c’est inversement leur être social qui détermine leur conscience. » Dans une société divisée en classes sociales antagonistes, les idées dominantes sont celles de la classe dominante, et l’individu travailleur subit l’aliénation : dépossédé du produit de son travail et réduit à une marchandise, il devient étranger à lui-même.",
+        "Au XXe siècle, Pierre Bourdieu prolonge cette analyse avec le concept d’habitus : l’ensemble des dispositions durables (façon de parler, goûts culturels, ambitions scolaires) inconsciemment intériorisées par l’individu selon son milieu social d’origine. Prendre conscience de ces déterminismes sociaux ne signifie pas céder au fatalisme : c’est au contraire, comme le rappelle Bourdieu, la première condition pour conquérir une liberté réelle."
       ],
       "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Les concepts clés du déterminisme social",
+          "contenu": "Fait social (Durkheim) : extérieur et coercitif. Être social / Aliénation (Marx) : la place dans les rapports économiques façonne la conscience. Habitus (Bourdieu) : structures sociales intériorisées qui orientent nos goûts et nos choix sans que nous en ayons toujours conscience."
+        },
         {
           "type": "ATTENTION",
-          "titre": "Le danger du sociologisme absolu",
-          "contenu": "Reduire l homme uniquement a un produit de son milieu social revient a nier toute responsabilite morale et toute initiative creatrice de la conscience individuelle. Il faut penser l articulation complexe entre l habitus social et la capacite critique de l agent."
+          "titre": "Ne pas confondre holisme et individualisme méthodologique",
+          "contenu": "Le holisme (Durkheim, Marx) explique l’individu à partir du tout social qui le façonne. L’individualisme méthodologique (Max Weber, Raymond Boudon) explique les phénomènes sociaux à partir des actions et des intentions des individus. En philosophie, il faut articuler les deux dimensions."
         }
-      ]
+      ],
+      "formules": []
     },
     {
-      "titre": "Autonomie individuelle et contrainte sociale",
+      "titre": "3. L’individu face à la société : conformisme, liberté et émancipation",
       "explication_complete": [
-        "La tension entre l aspiration a l autonomie et l exigence de la regle collective constitue le noyau dur de la vie en societe. Kant definit l autonomie comme la capacite de l homme a se donner a lui-meme sa propre loi, par opposition a l heteronomie.",
-        "Pourtant, la vie en societe exige necessairement des contraintes, des lois juridiques et des regles morales qui limitent les appetits egoistes de chacun. L insociable sociabilite, concept forge par Kant, exprime cette ambivalence : l homme a un penchant a s associer car il se sent plus homme dans l etat de societe, mais il a aussi un grand penchant a s isoler car il rencontre en meme temps en soi la qualite antisociale de vouloir tout diriger selon son sens.",
-        "Cette contradiction est feconde : c est precisement le frottement des egoismes et des exigences de la coexistence pacifique qui stimule les talents humains, le progres technique et l institution du droit."
+        "Si la société nous forme et nous protège, ne menace-t-elle pas en même temps notre singularité et notre liberté ? C’est la grande inquiétude de la philosophie libérale et existentielle. Dès le XIXe siècle, Alexis de Tocqueville (De la démocratie en Amérique, 1835-1840) et John Stuart Mill (De la liberté, 1859) alertent contre une nouvelle forme de servitude propre aux sociétés modernes : non plus seulement la tyrannie politique d’un roi, mais la « tyrannie de la majorité » et du conformisme social. La pression de l’opinion publique, la peur du « qu’en-dira-t-on » et l’uniformisation des modes de vie étouffent l’originalité et l’esprit critique.",
+        "Dans De la liberté (1859), John Stuart Mill défend avec vigueur le droit de l’individu à l’excentricité, à la libre pensée et à la dissidence pacifique, en formulant le célèbre « principe de non-nuisance » (harm principle) : « La seule raison légitime que puisse avoir une communauté pour user de la force contre un de ses membres est de l’empêcher de nuire aux autres. » Sur tout ce qui ne concerne que lui-même (sa conscience, ses opinions, son mode de vie), l’individu est souverain. Mill ajoute un argument décisif : la société elle-même a besoin d’individus non conformistes (penseurs, artistes, réformateurs) pour progresser et éviter la stagnation.",
+        "Au-delà du libéralisme, des penseurs comme Henri Bergson (Les Deux Sources de la morale et de la religion, 1932) distinguent la « société close » (qui impose par pression sociale la conformité et l’obéissance mécanique au groupe) de la « société ouverte » (portée par l’élan créateur de personnalités morales — Socrate, les prophètes, les grands humanistes — qui élargissent la solidarité à l’humanité entière). De même, la figure de Socrate ou celle d’Antigone illustre le droit — et parfois le devoir — de la conscience individuelle de résister à une norme sociale injuste.",
+        "Cependant, l’exaltation excessive de l’individu contre toute règle collective débouche aujourd’hui sur une pathologie inverse : l’individualisme égoïste et l’atomisation sociale. Lorsque chacun ne reconnaît plus aucun devoir envers la communauté et réduit la liberté au caprice du consommateur isolé, le lien social se défait, engendrant solitude, indifférence et fragilisation de la démocratie. La liberté authentique ne consiste donc pas à fuir la société, mais à y exercer sa responsabilité critique."
       ],
       "encadres": [
         {
-          "type": "METHODE",
-          "titre": "Dissertation : Traiter la notion d aliénation sociale",
-          "contenu": "Il faut eviter d aborder la contrainte sociale de maniere uniquement negative. Montrez d abord qu elle est la condition de l humanisation de l individu, puis analysez les formes pathologiques ou l institution opprime l emancipateur."
+          "type": "REGLE",
+          "titre": "Distinction : Individualité (autonomie) vs Individualisme (égoïsme)",
+          "contenu": "L’individualité (ou autonomie de la personne) est la capacité d’un être humain à penser par lui-même et à assumer sa singularité responsable (Kant, Mill). L’individualisme (au sens critique de Tocqueville) est le repli égoïste sur la sphère privée et le désintérêt pour le bien commun."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "La pression sociale et l’autonomie au quotidien",
+          "contenu": "Dans nos sociétés contemporaines (y compris sur les réseaux sociaux à Dakar ou ailleurs), la pression du groupe sur les tenues, les dépenses cérémonielles ou les choix d’orientation scolaire illustre la « tyrannie de l’opinion » dénoncée par Mill. L’esprit philosophique consiste à distinguer le respect des valeurs communautaires authentiques de la soumission aveugle au conformisme."
         }
-      ]
+      ],
+      "formules": []
+    },
+    {
+      "titre": "4. Dépasser l’opposition : reconnaissance mutuelle et personnalisme communautaire africain",
+      "explication_complete": [
+        "Opposer frontalement l’individu (supposé purement libre) et la société (supposée purement oppressive) repose en réalité sur une fausse alternative. Comme le montre Georg Wilhelm Friedrich Hegel dans la Phénoménologie de l’esprit (1807), la conscience de soi individuelle ne peut accéder à sa propre valeur que par la reconnaissance d’une autre conscience de soi. L’individu ne s’accomplit pas contre la société, mais à travers des institutions justes (famille, société civile, État de droit) qui garantissent sa liberté concrète et lui permettent de déployer ses talents.",
+        "Au XXe siècle, le philosophe Emmanuel Mounier (fondateur du personnalisme) propose une distinction conceptuelle lumineuse entre l’« individu » et la « personne ». L’individu est l’être replié sur son égoïsme et sa défense matérielle ; la personne, au contraire, est un être libre qui ne s’épanouit que dans la relation, l’ouverture à autrui, le dialogue et l’engagement communautaire. Dès lors, une société juste n’est pas celle qui écrase la personne sous le collectif (totalitarisme), ni celle qui abandonne l’individu isolé à la loi du marché (ultra-individualisme), mais une communauté de personnes libres et solidaires.",
+        "Cette synthèse trouve une expression particulièrement féconde dans la philosophie sociale africaine. Au Sénégal, l’adage wolof « Nit, nit ay garabam » (« L’homme est le remède de l’homme ») et les valeurs de Teranga (hospitalité active) et de Mbooloo (solidarité communautaire), tout comme le concept sud-africain d’Ubuntu (« Umuntu ngumuntu ngabantu » : « Je suis parce que nous sommes », analysé par Desmond Tutu et Mogobe Ramose), affirment une ontologie relationnelle : loin d’être un ennemi pour l’individu, autrui est la condition même de son humanité.",
+        "Toutefois, comme le soulignent des philosophes africains contemporains (Kwame Gyekye avec son « communautarisme modéré », Souleymane Bachir Diagne, Felwine Sarr), cette solidarité africaine ne doit pas être confondue avec un communautarisme étouffant qui nierait les droits individuels (notamment l’autonomie des jeunes et des femmes). L’idéal contemporain consiste à articuler l’exigence universelle des droits de la personne individuelle avec la richesse éthique de la solidarité communautaire."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Quatre notions à ne jamais confondre au BAC",
+          "contenu": "Individu : unité biologique et sociale singulière, indivisible. Sujet : être doué de conscience, de pensée et de volonté libre. Personne : être moral doué d’une dignité inaliénable et ouvert à la relation à autrui (Kant, Mounier). Citoyen : membre souverain d’une communauté politique, titulaire de droits et de devoirs."
+        },
+        {
+          "type": "METHODE",
+          "titre": "Mobiliser la philosophie africaine sur Individu et Société",
+          "contenu": "Dans une dissertation sur Individu et Société au BAC Sénégal, citez avec rigueur le « communautarisme modéré » (Kwame Gyekye), l’Ubuntu ou l’adage wolof « Nit, nit ay garabam » en les confrontant à Hobbes (« L’homme est un loup pour l’homme ») et à John Stuart Mill (autonomie individuelle)."
+        }
+      ],
+      "formules": []
     }
   ],
   "exercices": [
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Definition et distinction des concepts de base",
-      "enonce": "Definissez brievement les notions d 'etat de nature' et de 'pacte social' chez Thomas Hobbes, puis expliquez pourquoi l etat de nature est decrit comme une guerre de tous contre tous.",
+      "titre": "Comparer Hobbes et Rousseau sur le contrat social",
+      "enonce": "Comparez les conceptions de l’état de nature et du contrat social chez Thomas Hobbes (Léviathan) et chez Jean-Jacques Rousseau (Du contrat social) selon trois critères : la vision de l’homme naturel, la cause du contrat et la nature du pouvoir politique institué.",
       "corrige_etapes": [
-        "Rappeler que l etat de nature chez Hobbes designe la condition hypothetique de l humanite sans pouvoir souverain ni lois.",
-        "Expliquer que l egalite naturelle des hommes engendre une rivalite permanente pour les ressources et la securite.",
-        "Conclure que le pacte social est l acte rationnel par lequel les individus cedent leur droit absolut a un souverain en echange de la securite."
+        "1. Vision de l’homme à l’état de nature : chez Hobbes, l’homme est animé par le désir de pouvoir et la peur ; l’état de nature est une « guerre de tous contre tous » (« L’homme est un loup pour l’homme »). Chez Rousseau, l’homme naturel est solitaire, paisible, guidé par l’amour de soi et la pitié.",
+        "2. Cause du contrat : chez Hobbes, la peur de la mort violente et la recherche prioritaire de la sécurité. Chez Rousseau, les obstacles de la vie naturelle et la nécessité de protéger la liberté et l’égalité face aux inégalités naissantes.",
+        "3. Pouvoir institué : chez Hobbes, un pacte de soumission créant un souverain absolu (le Léviathan) auquel les sujets cèdent leur liberté en échange de la paix. Chez Rousseau, un pacte d’association où le peuple reste souverain : obéir à la loi issue de la volonté générale, c’est rester libre."
       ],
       "necessite_schema": false
     },
     {
       "numero": 2,
-      "type": "Approfondissement",
-      "titre": "L homme produit de la societe ou createur de valeurs ?",
-      "enonce": "A partir de la notion de fait social chez Emile Durkheim, discutez l idee selon laquelle nos choix moraux ne seraient que le reflet de notre milieu culturel et educatif regional.",
+      "type": "Application",
+      "titre": "Identifier un fait social selon Émile Durkheim",
+      "enonce": "Expliquez pourquoi la langue wolof (ou française), le système monétaire (le franc CFA) et le mariage sont des « faits sociaux » au sens d’Émile Durkheim. Quels sont les deux critères qui les caractérisent ?",
       "corrige_etapes": [
-        "Exposer la definition durkheimienne du fait social et son caractere exterieur et coercitif.",
-        "Illustrer par des exemples d usages et de traditions au Senegal (comme la solidarite communautaire ou la teranga) qui s imposent a l individu.",
-        "Nuancer en introduisant la perspective existentialiste ou kantienne selon laquelle l individu possede une capacite de reflexivite critique face aux normes recues."
+        "Critère 1 — L’extériorité : la langue, la monnaie et les règles du mariage existent en dehors de la conscience individuelle et préexistent à la naissance de chaque citoyen ; nous les recevons par l’éducation et la socialisation.",
+        "Critère 2 — La coercition (contrainte) : ils s’imposent à l’individu. Si je refuse de parler la langue commune, je ne peux communiquer ; si j’invente ma propre monnaie, aucun commerçant ne l’acceptera ; si je viole les règles juridiques ou morales du mariage, je m’expose à des sanctions légales ou à la réprobation sociale.",
+        "Conclusion : ces phénomènes prouvent selon Durkheim l’existence d’une réalité sociale autonome qui modèle l’individu."
       ],
       "necessite_schema": false
     },
     {
       "numero": 3,
-      "type": "Sujet_Examen",
-      "titre": "Dissertation philosophique",
-      "enonce": "Peut-on concevoir un individu hors de la societe ?",
+      "type": "Approfondissement",
+      "titre": "Le paradoxe de l’« insociable sociabilité » chez Kant",
+      "enonce": "Expliquez pourquoi Emmanuel Kant affirme que la tendance de l’homme à s’opposer à ses semblables en société (« insociable sociabilité ») est paradoxalement bénéfique pour le progrès de la culture et du droit.",
       "corrige_etapes": [
-        "Introduction : poser le probleme de l ireductibilite de l individu face au groupe. Problematique : l individu est-il une realite premiere ou un produit secondaire de la socialisation ?",
-        "Premiere partie : l impossibilite de penser l humain en dehors du lien social (Aristote, le langage, l education, la culture).",
-        "Deuxieme partie : la dimension irreductible de la conscience et de l interieur subjectif que nulle societe ne peut totalement absorber (Descartes, Kant, l insoumission possible).",
-        "Synthese : l homme est un etre de relation, sa singularite meme se construit dans et par la confrontation avec le tissu social."
+        "Définir la double tendance : l’homme a besoin de la société pour développer ses facultés (sociabilité), mais son égoïsme et son désir d’indépendance le poussent à résister aux autres (insociabilité).",
+        "Rôle moteur de l’antagonisme : sans cette rivalité (désir d’honneur, de reconnaissance, d’émulation), les hommes vivraient comme des « moutons paisibles » dans une indolence éternelle et leurs talents resteraient endormis.",
+        "Finalité juridique : parce que cette rivalité illimitée deviendrait destructrice, la raison pousse les humains à instituer une constitution civile juste où la liberté de chacun est encadrée par des lois universelles."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Solidarité communautaire africaine et autonomie individuelle",
+      "enonce": "En vous appuyant sur la notion d’Ubuntu (ou l’adage wolof « Nit, nit ay garabam ») et sur le principe de liberté individuelle chez John Stuart Mill, montrez comment concilier solidarité communautaire et autonomie personnelle dans l’Afrique contemporaine.",
+      "corrige_etapes": [
+        "Richesse de la solidarité communautaire : l’Ubuntu (« Je suis parce que nous sommes ») et la Teranga rappellent que l’individu ne s’humanise que par l’entraide, l’écoute et la responsabilité mutuelle, offrant un antidote à la solitude individualiste.",
+        "Nécessité de l’autonomie (John Stuart Mill) : lorsque la pression communautaire devient conformisme rigide ou empêche un individu (un jeune, une femme) de choisir librement ses études, son métier ou ses convictions, elle étouffe le potentiel créateur de la personne.",
+        "Synthèse (communautarisme modéré de Kwame Gyekye) : la communauté soutient et éduque la personne, mais doit reconnaître et protéger ses droits individuels inaliénables ; en retour, la personne libre met ses talents au service du bien commun."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "Dissertation philosophique (Type BAC Sénégal)",
+      "enonce": "Sujet : La société est-elle un obstacle à la liberté de l’individu ?",
+      "corrige_etapes": [
+        "ANALYSE DU SUJET & PROBLÉMATIQUE : Termes clés : « société » (ensemble organisé d’individus régis par des institutions, des lois et des normes communes), « obstacle » (frein, barrière qui empêche ou restreint), « liberté de l’individu » (capacité d’agir selon sa propre volonté, indépendance ou autonomie). Paradoxe : d’un côté, la société impose des lois, des devoirs et des normes qui limitent nos désirs immédiats ; d’un autre côté, un individu totalement isolé hors de toute société serait-il réellement libre ou simplement impuissant ? Problématique : Faut-il voir dans la vie sociale une contrainte qui aliène la liberté individuelle, ou au contraire la condition nécessaire de son exercice véritable ?",
+        "INTRODUCTION RÉDIGÉE : Au quotidien, l’individu ressent souvent la société comme un ensemble de contraintes : lois juridiques, impôts, règles morales, attentes familiales et pression du regard d’autrui semblent limiter sans cesse nos désirs. Dès lors, une question classique mais toujours actuelle se pose : la société est-elle un obstacle à la liberté de l’individu ? S’il est indéniable que les normes sociales et le conformisme peuvent brider l’indépendance personnelle, une liberté véritable est-elle seulement concevable en dehors de la sécurité, de l’éducation et des droits garantis par la vie sociale ? Nous montrerons d’abord pourquoi la société apparaît comme une entrave et une source de conformisme pour l’individu ; nous établirons ensuite que la société constitue en réalité la condition de possibilité de la liberté concrète ; enfin, nous préciserons à quelles conditions une société juste favorise l’autonomie de la personne.",
+        "I. THÈSE — La société peut effectivement faire obstacle à la liberté individuelle : 1) La contrainte des faits sociaux (Émile Durkheim) : normes, coutumes et institutions exercent une coercition extérieure qui façonne l’individu malgré lui. 2) La tyrannie de la majorité et du conformisme (Tocqueville, John Stuart Mill, De la liberté) : la pression de l’opinion publique uniformise les comportements et étouffe l’originalité. 3) L’aliénation sociale et économique (Karl Marx) et la corruption par les inégalités (Rousseau, Discours sur l’inégalité) : des structures sociales injustes privent la majorité des individus de leur liberté réelle.",
+        "II. ANTITHÈSE — Loin d’être seulement un obstacle, la société est la condition même de la liberté : 1) Hors de la société, il n’y a pas de liberté humaine mais impuissance et insécurité : chez Hobbes (Léviathan), l’état de nature livre chacun à la loi du plus fort ; chez Lucien Malson, sans socialisation, l’homme n’accède même pas au langage et à la pensée libre. 2) La liberté politique n’est pas l’absence de lois mais l’obéissance à des lois justes : Rousseau (Du contrat social) montre que « l’obéissance à la loi qu’on s’est prescrite est liberté » ; la loi protège le faible contre l’arbitraire du fort. 3) Kant (« insociable sociabilité ») et Aristote (« animal politique ») montrent que la société permet le déploiement des talents et de la raison.",
+        "III. SYNTHÈSE — Distinguer société oppressive et société émancipatrice : 1) Ce n’est pas la société en tant que telle qui menace la liberté, mais la société injuste, totalitaire ou conformiste (« société close » de Bergson). 2) Une société démocratique fondée sur l’État de droit et le principe de non-nuisance (John Stuart Mill) garantit à chacun un espace d’autonomie tout en organisant la solidarité. 3) L’articulation entre la dignité de la personne (Kant, Mounier) et l’entraide communautaire (Ubuntu, « Nit, nit ay garabam ») prouve que la liberté individuelle s’accomplit avec autrui et non contre lui.",
+        "CONCLUSION RÉDIGÉE : Au terme de cette analyse, la société n’est un obstacle à la liberté de l’individu que lorsqu’on réduit la liberté au caprice solitaire ou lorsque les institutions sociales deviennent oppressives et conformistes. En réalité, parce qu’elle nous éduque, nous protège par le droit et nous ouvre à la reconnaissance d’autrui, la société est le berceau indispensable de la liberté humaine. Le véritable enjeu n’est donc pas de s’affranchir de la société, mais de construire ensemble une société juste où la loi commune garantit l’autonomie de chaque personne."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Commentaire de texte philosophique (Type BAC Sénégal — Aristote)",
+      "enonce": "Dégagez l’intérêt philosophique du texte suivant en procédant à son étude ordonnée :\n\n« Il est donc évident que la cité fait partie des choses naturelles, et que l’homme est par nature un animal politique, et que celui qui est hors cité, naturellement bien sûr et non par le hasard des circonstances, est soit un être dégradé soit un être surhumain. [...] Car la nature, nous le disons souvent, ne fait rien en vain ; or, seul parmi les animaux l’homme a un langage. Certes la voix est le signe du douloureux et de l’agréable, aussi la rencontre-t-on chez les animaux ; mais le langage existe en vue de manifester l’avantageux et le nuisible, et par suite aussi le juste et l’injuste. Il n’y a en effet qu’une chose qui soit propre aux hommes par rapport aux autres animaux : le fait que seuls ils aient la perception du bien, du mal, du juste, de l’injuste et des autres notions de ce genre. Or avoir de telles notions en commun c’est ce qui fait une famille et une cité. »\n— Aristote, Les Politiques, Livre I, 2, 1253a (trad. P. Pellegrin).",
+      "corrige_etapes": [
+        "1. SITUATION & PROBLÉMATIQUE DU TEXTE : Auteur : Aristote (384-322 av. J.-C.), penseur grec fondateur de la science politique. Thème : la sociabilité naturelle de l’homme et le rôle du langage dans la fondation de la cité. Problème : la vie en société politique est-elle un fait de nature ou une convention artificielle, et sur quoi repose-t-elle ? Thèse : l’homme est par nature un « animal politique » (zoon politikon), et cette destination sociale est prouvée par le fait que lui seul possède le langage rationnel (logos) permettant de délibérer en commun sur le juste et l’injuste.",
+        "2. STRUCTURE LOGIQUE (3 mouvements) : Premier mouvement (« Il est donc évident... être surhumain ») : affirmation de la naturalité de la cité et statut paradoxal de l’individu radicalement solitaire. Deuxième mouvement (« Car la nature... juste et l’injuste ») : démonstration téléologique par la distinction entre la voix animale (phônè) et le langage humain (logos). Troisième mouvement (« Il n’y a en effet... famille et une cité ») : fondement éthique de la communauté — la cité naît du partage des valeurs morales et juridiques.",
+        "3. EXPLICATION ANALYTIQUE : Aristote affirme que la cité (polis) est « naturelle » au sens où elle réalise la fin (telos) de l’être humain : vivre seul par nature signifie être soit inférieur à l’homme (bête incapable de loi), soit supérieur (dieu qui se suffit à lui-même). Pour prouver cette thèse, Aristote s’appuie sur un principe finaliste (« la nature ne fait rien en vain ») et trace une distinction capitale entre la voix (phônè), commune aux animaux pour exprimer des sensations immédiates (plaisir/douleur), et le langage rationnel (logos), propre à l’homme, qui permet d’argumenter sur des valeurs collectives (utile/nuisible, juste/injuste). Ainsi, la société humaine ne repose pas sur le simple instinct grégaire (comme la ruche des abeilles), mais sur la délibération morale et politique.",
+        "4. DISCUSSION (INTÉRÊT ET LIMITES) : Intérêt : texte fondateur qui démontre le lien indissociable entre langage, morale et politique et réfute l’illusion de l’individu autosuffisant. Limites / Prolongements : 1) Les penseurs modernes du contrat social (Hobbes, Rousseau) contesteront le caractère « naturel » de l’État politique : si la cité était purement naturelle, tous les peuples auraient spontanément le même régime et il n’y aurait pas de guerres civiles ; la société politique exige un acte volontaire (contrat) et une institution historique. 2) De plus, Kant rappellera avec l’« insociable sociabilité » que le lien social est traversé par des conflits d’intérêts que le naturalisme harmonieux d’Aristote tend à sous-estimer."
       ],
       "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "Quel philosophe qualifie l homme d animal politique ?",
+      "question": "Selon Aristote dans Les Politiques, quelle faculté propre à l’homme prouve qu’il est naturellement un « animal politique » ?",
       "options": [
-        "Thomas Hobbes",
+        "La simple voix (phônè) exprimant la douleur",
+        "Le langage rationnel (logos) permettant de délibérer sur le juste et l’injuste",
+        "La force physique supérieure aux autres espèces",
+        "La capacité à accumuler de l’or"
+      ],
+      "correctIndex": 1,
+      "explanation": "Contrairement à la voix animale qui signale seulement plaisir et douleur, le logos humain permet de discuter des valeurs morales et juridiques qui fondent la cité."
+    },
+    {
+      "question": "À quel philosophe attribue-t-on la reprise célèbre de l’expression « L’homme est un loup pour l’homme » pour décrire l’état de nature ?",
+      "options": [
         "Aristote",
+        "Thomas Hobbes",
         "Jean-Jacques Rousseau",
-        "Emile Durkheim"
+        "Émile Durkheim"
       ],
       "correctIndex": 1,
-      "explanation": "Aristote soutient dans les Politiques que l homme est par nature fait pour vivre en cite."
+      "explanation": "Thomas Hobbes (De Cive, Léviathan) reprend cet adage de Plaute pour illustrer la « guerre de tous contre tous » qui règne en l’absence d’un pouvoir commun."
     },
     {
-      "question": "Comment Thomas Hobbes caracterise-t-il l etat de nature ?",
+      "question": "Chez Jean-Jacques Rousseau (Du contrat social), comment l’individu reste-t-il libre en entrant dans la société civile ?",
       "options": [
-        "Un age d or de concorde",
-        "Une societe egalitaire sans etat",
-        "Une guerre de tous contre tous",
-        "Une communaute religieuse primitive"
-      ],
-      "correctIndex": 2,
-      "explanation": "Chez Hobbes, en l absence d un pouvoir fort, l etat de nature engendre l insecurite generale et la guerre permanente."
-    },
-    {
-      "question": "Qu est-ce qu un fait social selon Emile Durkheim ?",
-      "options": [
-        "Un choix strictement intime et personnel",
-        "Une maniere d agir exterieure dotee d un pouvoir de contrainte",
-        "Une loi biologique immuable",
-        "Une invention artistique isolee"
+        "En refusant toute loi commune",
+        "En obéissant à la loi qu’il a lui-même contribué à élaborer au sein de la volonté générale",
+        "En déléguant tous ses droits à un monarque absolu",
+        "En vivant isolé dans la forêt"
       ],
       "correctIndex": 1,
-      "explanation": "Le fait social se caracterise par son exteriorite par rapport aux consciences individuelles et par la contrainte qu il exerce."
+      "explanation": "Rousseau définit la liberté civile et morale comme l’autonomie : « L’obéissance à la loi qu’on s’est prescrite est liberté. »"
     },
     {
-      "question": "Que designe l expression 'insociable sociabilite' chez Kant ?",
+      "question": "Que désigne l’expression d’Emmanuel Kant « l’insociable sociabilité » ?",
       "options": [
-        "Le refus total de tout contact humain",
-        "La tendance contradictoire de l homme a s associer tout en voulant garder son independance egoiste",
-        "La pathologie mentale des ermites",
-        "L incapacite de fonder un etat democratique"
+        "Le refus définitif de vivre avec d’autres humains",
+        "La double tendance contradictoire de l’homme à s’associer en société tout en résistant aux autres par égoïsme",
+        "L’absence totale de conflit dans les sociétés démocratiques",
+        "Une maladie psychologique rare"
       ],
       "correctIndex": 1,
-      "explanation": "Kant montre que l homme recherche la societe mais eprouve simultanement un penchant a resister aux autres."
+      "explanation": "Kant montre que cette tension entre besoin d’autrui et désir d’indépendance est le moteur qui développe les talents humains et conduit à l’État de droit."
     },
     {
-      "question": "Quel est l objectif du contrat social chez Rousseau ?",
+      "question": "Quels sont les deux critères du « fait social » selon Émile Durkheim ?",
       "options": [
-        "Soumettre les faibles aux puissants",
-        "Justifier la monarchie de droit divin",
-        "Garantir la liberte civile tout en obeissant a la loi qu on s est prescrite",
-        "Supprimer toute forme de propriete privee definitivement"
+        "La spontanéité et l’innéité",
+        "L’extériorité par rapport à l’individu et le pouvoir de coercition",
+        "La beauté et la richesse",
+        "L’isolement et le secret"
       ],
-      "correctIndex": 2,
-      "explanation": "Le pacte rousseauiste vise a concilier l ordre social et la preservation de la liberte originelle de l homme."
+      "correctIndex": 1,
+      "explanation": "Dans Les Règles de la méthode sociologique (1895), Durkheim définit le fait social comme extérieur à la conscience individuelle et doué d’une force contraignante."
+    },
+    {
+      "question": "Chez Durkheim, quelle solidarité caractérise les sociétés modernes fondées sur la spécialisation et la complémentarité des métiers ?",
+      "options": [
+        "La solidarité mécanique",
+        "La solidarité organique",
+        "La solidarité naturelle",
+        "La solidarité militaire"
+      ],
+      "correctIndex": 1,
+      "explanation": "Durkheim oppose la solidarité mécanique (par similitude) à la solidarité organique (par différenciation et interdépendance des fonctions sociales)."
+    },
+    {
+      "question": "Quelle célèbre thèse Karl Marx formule-t-il sur le rapport entre conscience individuelle et être social ?",
+      "options": [
+        "La conscience individuelle est totalement indépendante des conditions matérielles",
+        "Ce n’est pas la conscience des hommes qui détermine leur être, mais leur être social qui détermine leur conscience",
+        "La société n’existe pas, seuls les individus existent",
+        "Les idées dominantes sont toujours celles des travailleurs opprimés"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le matérialisme historique de Marx montre que les rapports économiques et sociaux de production façonnent les représentations et les consciences."
+    },
+    {
+      "question": "Quel concept Pierre Bourdieu utilise-t-il pour désigner les dispositions durables intériorisées par l’individu selon son milieu social ?",
+      "options": [
+        "Le Cogito",
+        "L’habitus",
+        "Le Léviathan",
+        "L’ataraxie"
+      ],
+      "correctIndex": 1,
+      "explanation": "L’habitus désigne l’ensemble des schèmes de perception, de goût et d’action acquis socialement et vécus comme s’ils étaient naturels."
+    },
+    {
+      "question": "Dans De la liberté (1859), quelle est selon John Stuart Mill la seule raison légitime permettant à la société de limiter la liberté d’un individu ?",
+      "options": [
+        "L’empêcher d’exprimer une opinion minoritaire",
+        "L’empêcher de nuire à autrui (principe de non-nuisance)",
+        "L’obliger à suivre la mode majoritaire",
+        "Assurer l’uniformité religieuse absolue"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le « harm principle » de Mill protège la souveraineté de l’individu sur lui-même contre la tyrannie de la majorité."
+    },
+    {
+      "question": "Quelle distinction Emmanuel Mounier établit-il entre « individu » et « personne » ?",
+      "options": [
+        "Ce sont deux synonymes parfaits",
+        "L’individu est replié sur son égoïsme, tandis que la personne s’accomplit librement dans la relation et l’engagement envers autrui",
+        "Seul l’État est une personne",
+        "L’individu est libre alors que la personne est esclave"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le personnalisme de Mounier dépasse à la fois l’individualisme égoïste et le collectivisme oppressif."
+    },
+    {
+      "question": "Que signifie l’adage wolof « Nit, nit ay garabam » en philosophie sociale ?",
+      "options": [
+        "L’homme doit vivre loin de ses semblables",
+        "L’homme est le remède de l’homme (l’humanité se réalise par la solidarité et le soin mutuel)",
+        "Seule la nature guérit les maladies",
+        "La compétition détruit toute solidarité"
+      ],
+      "correctIndex": 1,
+      "explanation": "Cet adage exprime une anthropologie relationnelle proche de l’Ubuntu, selon laquelle autrui est indispensable à l’épanouissement de l’individu."
+    },
+    {
+      "question": "Dans Les Deux Sources de la morale et de la religion, comment Henri Bergson oppose-t-il « société close » et « société ouverte » ?",
+      "options": [
+        "La société close fonctionne par pression sociale et conformisme du groupe ; la société ouverte s’élargit par aspiration créatrice à l’humanité entière",
+        "La société close est démocratique et la société ouverte est tyrannique",
+        "La société close n’a aucune règle morale",
+        "La société ouverte interdit toute liberté individuelle"
+      ],
+      "correctIndex": 0,
+      "explanation": "Bergson distingue la morale de la pression sociale (qui protège un groupe fermé) de la morale ouverte, portée par l’élan universel de grandes consciences."
     }
   ],
   "fiche_memo": [
-    "L homme est un animal politique (Aristote) : la sociabilite est inscrite dans la nature humaine.",
-    "L etat de nature (Hobbes, Rousseau) est une hypothese theorique pour penser la legitimation du pouvoir.",
-    "Le contrat social fonde la legitimite de l autorite politique sur le consentement des associes.",
-    "Le fait social (Durkheim) s impose a l individu par l education, les coutumes et les institutions.",
-    "L insociable sociabilite (Kant) est le moteur des progres de la civilisation.",
-    "L autonomie morale consiste a obeir a la loi qu on s est donnee soi-meme contre l heteronomie sociale."
+    "Naturalisme (Aristote, Les Politiques) : l’homme est par nature un « animal politique » (zoon politikon) ; le langage rationnel (logos) permet de délibérer sur le juste et l’injuste.",
+    "Contractualisme : Hobbes (Léviathan : état de nature = guerre de tous contre tous, « L’homme est un loup pour l’homme », pacte de soumission pour la sécurité) vs Rousseau (Du contrat social : homme naturel paisible, pacte d’association fondé sur la volonté générale pour rester libre).",
+    "Kant : « l’insociable sociabilité » — la tension entre besoin d’autrui et désir d’indépendance stimule la culture et pousse vers l’État de droit.",
+    "Déterminisme social : Émile Durkheim (fait social = extérieur et coercitif ; solidarité mécanique vs organique), Karl Marx (« l’être social détermine la conscience », aliénation), Pierre Bourdieu (habitus).",
+    "Défense de l’individu : Tocqueville et John Stuart Mill (De la liberté — lutte contre la « tyrannie de la majorité » ; principe de non-nuisance).",
+    "Distinctions clés : Individu (unité isolée) / Personne (être moral relationnel, Kant & Mounier) / Sujet (conscience libre) / Citoyen (membre souverain de la cité).",
+    "Philosophie sociale africaine : « Nit, nit ay garabam » (« L’homme est le remède de l’homme »), Ubuntu (« Je suis parce que nous sommes ») et « communautarisme modéré » (Kwame Gyekye) articulant solidarité et droits individuels."
   ],
   "lexique": [
     {
-      "terme": "Animal politique",
-      "definition": "Expression d Aristote signifiant que l homme ne peut s realiser pleinement qu au sein de la cite."
+      "terme": "Zoon politikon",
+      "definition": "Expression grecque d’Aristote (« animal politique ») signifiant que l’homme est naturellement destiné à vivre dans une cité régie par le droit."
     },
     {
       "terme": "Contrat social",
-      "definition": "Pacte hypothtique fondateur de la societe civile par lequel les individus transferent une part de leurs droits a une autorite souveraine."
+      "definition": "Pacte rationnel et fondateur (Hobbes, Locke, Rousseau) par lequel des individus instituent volontairement la société civile et l’autorité politique légitime."
+    },
+    {
+      "terme": "Insociable sociabilité",
+      "definition": "Concept de Kant désignant la double inclination contradictoire de l’homme à rechercher la société tout en résistant à ses semblables."
     },
     {
       "terme": "Fait social",
-      "definition": "Concept sociologique durkheimien designant les manieres d agir et de penser dotees d une puissance imperative exterieure."
+      "definition": "Selon Émile Durkheim, manière d’agir, de penser et de sentir extérieure à l’individu et douée d’un pouvoir de coercition qui s’impose à lui."
     },
     {
-      "terme": "Insociable sociabilite",
-      "definition": "Tendance ambivalente de l homme a rechercher la compagnie des autres tout en tendant a faire cavalier seul."
+      "terme": "Habitus",
+      "definition": "Concept de Pierre Bourdieu désignant les dispositions durables (goûts, comportements, façons de penser) intériorisées inconsciemment selon le milieu social."
     },
     {
-      "terme": "Autonomie",
-      "definition": "Capacite d un sujet a se gouverner par ses propres lois rationnelles."
+      "terme": "Aliénation",
+      "definition": "Situation dans laquelle l’individu devient étranger à lui-même, dépossédé de sa liberté ou du produit de son travail par des structures sociales oppressives (Rousseau, Marx)."
+    },
+    {
+      "terme": "Conformisme",
+      "definition": "Soumission passive de l’individu aux opinions, modes et normes de la majorité, au détriment de son jugement critique."
+    },
+    {
+      "terme": "Principe de non-nuisance",
+      "definition": "Règle libérale formulée par John Stuart Mill : la société ne peut restreindre la liberté d’un individu que pour l’empêcher de nuire à autrui."
+    },
+    {
+      "terme": "Personne",
+      "definition": "Être humain considéré dans sa dignité morale absolue (fin en soi chez Kant) et dans son ouverture relationnelle à autrui (Emmanuel Mounier)."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Aristote",
+      "front": "Comment Aristote distingue-t-il la voix animale (phônè) du langage humain (logos) ?",
+      "back": "La voix animale exprime seulement le plaisir et la douleur ; le logos humain permet de délibérer en commun sur le juste et l’injuste, fondant la cité."
+    },
+    {
+      "tag": "Contrat social",
+      "front": "Quelle différence essentielle oppose le contrat social de Hobbes à celui de Rousseau ?",
+      "back": "Chez Hobbes, c’est un pacte de soumission au souverain absolu pour la sécurité ; chez Rousseau, c’est un pacte d’association où chacun obéit à la volonté générale pour rester libre."
+    },
+    {
+      "tag": "Durkheim",
+      "front": "À quels deux critères reconnaît-on un « fait social » chez Émile Durkheim ?",
+      "back": "À son extériorité (il préexiste à l’individu) et à son pouvoir de coercition (il s’impose à lui par des sanctions légales ou morales)."
+    },
+    {
+      "tag": "Kant",
+      "front": "Qu’est-ce que l’« insociable sociabilité » chez Emmanuel Kant ?",
+      "back": "Le paradoxe de l’homme qui a besoin de la société pour s’épanouir mais résiste par égoïsme à autrui — antagonisme qui stimule la culture et le droit."
+    },
+    {
+      "tag": "Liberté",
+      "front": "Quel est le « principe de non-nuisance » défendu par John Stuart Mill dans De la liberté ?",
+      "back": "La société n’a le droit de limiter la liberté d’un individu que pour l’empêcher de causer un tort à autrui ; sur lui-même, l’individu est souverain."
+    },
+    {
+      "tag": "Philosophie africaine",
+      "front": "Comment l’adage wolof « Nit, nit ay garabam » et l’Ubuntu éclairent-ils le lien individu/société ?",
+      "back": "Ils affirment que l’individu ne devient pleinement humain que par la relation solidaire et la reconnaissance mutuelle avec autrui, dépassant l’égoïsme isolé."
     }
   ],
   "metadata_future": {
     "wolof_pret": false
-  },
-  "partie": "Philosophie politique et morale",
-  "resume_court": "Etude approfondie des fondements de la societe, opposant la vision naturaliste d Aristote aux theories contractuelles de Hobbes et Rousseau, et analysant la contrainte exercee par le fait social sur la conscience individuelle."
+  }
 }

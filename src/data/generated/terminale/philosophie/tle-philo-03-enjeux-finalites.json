@@ -6,77 +6,140 @@
   "numero_chapitre": 3,
   "titre_chapitre": "Enjeux, finalités et perspectives philosophiques",
   "duree_heures": 4,
+  "partie": "Domaine I — La réflexion philosophique",
+  "resume_court": "Analyse des finalités existentielles, éthiques, scientifiques et politiques de la philosophie : la philosophie comme art de vivre et thérapie de l’âme (Antiquité), comme outil d’émancipation critique et de transformation du monde (Lumières, Marx), et comme boussole face aux défis contemporains (technoscience, écologie, démocratie et développement en Afrique).",
   "objectifs_pedagogiques": [
-    "Repondre aux critiques utilitaristes jugeant la philosophie abstraite ou inutile",
-    "Montrer la fonction emancipatrice de la philosophie et son role dans l'autonomie intellectuelle",
-    "Relier la reflexion philosophique, la citoyennete democratique et l'ethique contemporaine"
+    "Répondre de manière argumentée au procès de l’inutilité de la philosophie",
+    "Expliquer la conception antique de la philosophie comme art de vivre et quête de sagesse (Socrate, Épicure, Stoïciens)",
+    "Analyser les enjeux politiques et émancipateurs de la philosophie (Platon, Descartes, Kant, Marx, Hannah Arendt)",
+    "Évaluer les perspectives contemporaines de la philosophie face à la technoscience, la bioéthique, la crise écologique et le développement africain",
+    "Construire une dissertation ou un commentaire rigoureux sur l’utilité et la vocation de la philosophie au BAC"
   ],
   "prerequis": [
-    "Notion de verite et de demonstration",
-    "Le role de la conscience et de la liberte",
-    "La distinction entre l'opinion (doxa) et le savoir (episteme)"
+    "Maîtriser les origines et la spécificité de la réflexion philosophique (Chapitre 1)",
+    "Connaître les grands domaines d’interrogation philosophique (Chapitre 2)",
+    "Savoir distinguer l’utile immédiat (moyen matériel) de la valeur en soi (fin humaine)"
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Dans la Lettre à Ménécée, à quoi Épicure compare-t-il la philosophie ?",
+      "options": [
+        "À un jeu de société réservé aux vieillards",
+        "À une médecine de l’âme permettant d’atteindre le bonheur à tout âge",
+        "À un art militaire destiné à conquérir le pouvoir",
+        "À une science purement mathématique"
+      ],
+      "correctIndex": 1,
+      "explanation": "Épicure écrit au début de la Lettre à Ménécée : « Quand on est jeune, il ne faut pas hésiter à philosopher, et quand on est vieux, il ne faut pas se lasser de philosopher. Car personne ne peut trouver qu’il soit trop tôt ou trop tard pour assurer la santé de son âme. »"
+    },
+    {
+      "question": "Dans la Préface aux Principes de la philosophie, quelle métaphore Descartes emploie-t-il pour montrer l’utilité globale de la philosophie ?",
+      "options": [
+        "Une tour d’ivoire isolée du monde",
+        "Un arbre dont les racines sont la métaphysique, le tronc la physique et les branches la médecine, la mécanique et la morale",
+        "Un labyrinthe sans issue",
+        "Un miroir brisé"
+      ],
+      "correctIndex": 1,
+      "explanation": "Descartes compare toute la philosophie à un arbre dont les fruits pratiques (médecine, mécanique, morale) améliorent concrètement la vie humaine."
+    },
+    {
+      "question": "Que reproche Karl Marx aux philosophes qui l’ont précédé dans sa 11e Thèse sur Feuerbach (1845) ?",
+      "options": [
+        "D’avoir trop participé aux révolutions politiques",
+        "De s’être contentés d’interpréter le monde au lieu de le transformer",
+        "D’avoir négligé l’étude des mythes grecs",
+        "D’avoir écrit dans des langues modernes"
+      ],
+      "correctIndex": 1,
+      "explanation": "Marx écrit : « Les philosophes n’ont fait qu’interpréter le monde de différentes manières ; ce qui importe, c’est de le transformer. » Il assigne ainsi à la philosophie une finalité pratique et émancipatrice."
+    }
   ],
   "sections": [
     {
-      "titre": "1. L'illusion de l'utilite immediate et la critique de la philosophie",
+      "titre": "1. Le procès de l’inutilité : la philosophie est-elle un luxe stérile ?",
       "explication_complete": [
-        "L'une des objections les plus frequentes formulees a l'encontre de la philosophie reside dans le reproche de son inutilite pratique. Dans une societe dominee par l'efficacite economique, la rentabilite financiere et le calcul technique, le savoir philosophique apparait souvent comme un luxe superflu, une activite purement speculative delivree de toute prise sur le reel. Cette conception utilitariste de la valeur humaine reduit l'homme a un simple agent economique ou a un technicien specialise, incapable de s'interroger sur les fins de son action.",
-        "Pourtant, c'est precisely confondre l'utilite immediate et la fecondite de la pensee critique. Comme le souligne Platon dans le mythe de la cave ou a travers la figure de Thales tombe dans un puits a force de contempler les astres, le philosophe peut sembler inadapte aux affaires immediates de la cite. Neanmoins, cette inaptitude apparente masque une exigence superieure : celle de juger les normes etablies au lieu de s'y soumettre aveuglement. La philosophie n'est pas inutile ; elle est d'une utilite radicale parce qu'elle interroge le sens meme de ce que nous faisons.",
-        "A l'epoque contemporaine, au Senegal comme ailleurs, le developpement technique et la mondialisation marchande exigent plus que jamais des boussoles ethique et politique. Reduire l'education aux seules filieres technologiques ou mercantiles sous pretexte qu'elles garantissent un emploi immediat risque de produire des techniciens competents mais des citoyens demunis face aux manipulations ideologiques et aux defis societaux majeurs."
+        "Dès l’Antiquité, la philosophie a fait l’objet d’un soupçon récurrent : celui d’être inutile, rêveuse, voire nuisible aux affaires pratiques. Dans le Théétète (174a) de Platon, Socrate rapporte l’anecdote célèbre de Thalès de Milet qui, absorbé par l’observation des astres, tombe dans un puits et provoque les rires d’une servante thrace : le philosophe prétend connaître le ciel mais ignore ce qui est à ses pieds. Dans le Gorgias (484c-485d), le sophiste Calliclès va plus loin : si la philosophie est tolérable comme exercice de jeunesse, elle devient ridicule et paralysante chez l’adulte qui doit réussir en politique et défendre ses intérêts.",
+        "À l’époque contemporaine, ce procès prend une tournure économique et techniciste. Dans une société dominée par la rentabilité immédiate, la performance marchande et l’urgence du développement matériel — notamment en Afrique, où les besoins en infrastructures, en santé et en emplois sont pressants —, nombreux sont ceux qui jugent la philosophie superflue face à l’ingénierie, à l’informatique ou à la finance. À quoi sert-il de débattre sur l’être ou la justice quand il faut bâtir des routes, soigner et nourrir les populations ?",
+        "Or, cette critique repose sur une confusion philosophique majeure : l’assimilation de toute valeur à l’utilité instrumentale. Est « utile » ce qui sert de moyen en vue d’une autre fin (un marteau sert à enfoncer un clou, l’argent sert à acheter des biens). Mais si tout n’était qu’un moyen, la vie humaine n’aurait aucune fin dernière ! Aristote (Métaphysique, A, 2) retourne ainsi l’objection : la philosophie n’est pas « utile » au sens servile du terme précisément parce qu’elle est libre et qu’elle interroge les fins mêmes pour lesquelles nous travaillons et produisons. Comme l’écrit Gilles Deleuze dans Nietzsche et la philosophie (1962), la philosophie sert à « attrister la bêtise », c’est-à-dire à dénoncer la bassesse, les illusions et toute forme de servitude.",
+        "René Descartes, dans la Préface aux Principes de la philosophie (1647), répond sur un autre plan en montrant que la philosophie est la plus haute forme d’utilité civilisatrice : « C’est proprement avoir les yeux fermés, sans tâcher jamais de les ouvrir, que de vivre sans philosopher. » Comparant la philosophie à un arbre dont les racines sont la métaphysique, le tronc la physique et les branches la médecine, la mécanique et la morale, Descartes démontre que la réflexion théorique est la sève même du progrès technique et éthique d’une nation."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "La distinction entre utilite technique et valeur humaine",
-          "contenu": "L'utilite technique mesure l'adequation d'un moyen a une fin donnee. La valeur philosophique interroge la legitimite de la fin elle-meme. Ce qui n'a pas de prix marchand possede une dignite irreductible."
+          "titre": "Distinction : Utilité instrumentale vs Valeur intrinsèque",
+          "contenu": "L’utile est un moyen subordonné à un but extérieur (un outil, un salaire). La valeur intrinsèque (dignité, liberté, vérité, justice) est recherchée pour elle-même. La philosophie ne fabrique pas de marchandises, mais elle donne sens et direction à ce que les humains fabriquent."
         },
         {
           "type": "ATTENTION",
-          "titre": "Ne pas confondre gratuite et inefficacite",
-          "contenu": "Dire que la philosophie est gratuite ne signifie pas qu'elle est inutile. Sa gratuite est la condition meme de sa liberte : elle ne sert aucun interet particulier, ce qui lui permet d'incarner l'interet general et la verite."
+          "titre": "Éviter la réponse simpliste sur l’utilité de la philosophie",
+          "contenu": "Au BAC, ne répondez pas platement que « la philosophie sert à avoir une bonne note ou un métier ». Montrez que sa véritable utilité réside dans sa capacité critique à éclairer nos choix de vie, nos lois et nos modèles de développement."
         }
       ],
       "formules": []
     },
     {
-      "titre": "2. Emancipation et responsabilite dans la cite",
+      "titre": "2. Finalité existentielle et éthique : la philosophie comme art de vivre",
       "explication_complete": [
-        "La philosophie trouve son accomplissement dans l'exercice de la liberte de penser, que Kant definit comme la capacite de penser par soi-meme (savoir oser son propre entendement). Cette autonomie intellectuelle arrache l'individu a la tutelle des dogmes, des prejuges traditionnels et des propagandes politiques. S'emanciper, ce n'est pas rejeter toute autorite, mais soumettre toute autorite au tribunal de la raison critique.",
-        "Cette demarche intellectuelle est inseparable d'une responsabilite ethique et politique. Dans un Etat de droit democratique, la philosophie forme des citoyens eclaires capables de deliberer de maniere critique. Loin de se refermer dans une tour d'ivoire, le philosophe participe a la vie de la cite en denoncant les injustices, les formes d'alienation et les abus du pouvoir. La figure socratique du taon, qui pique et reveille la conscience endormie des Atheniens, illustre parfaitement cette fonction civique.",
-        "Au Senegal, la tradition du dialogue (Waxtaan) et la vitalite du debat public trouvent dans la philosophie un appui conceptuel rigoureux. La democratie ne se resume pas a l'organisation d'elections periodiques ; elle presuppose un peuple d'esprits critiques, capables de resister au clientelisme, a la desinformation et aux replis identitaires."
+        "Pour les philosophes de l’Antiquité, la philosophie n’est pas d’abord un cours magistral ni un système de livres : elle est une manière de vivre, un « exercice spirituel » (selon l’expression de l’historien Pierre Hadot) destiné à transformer l’individu et à le conduire à la sagesse et à la sérénité. Dans l’Apologie de Socrate (38a), Socrate affirme devant ses juges qu’« une vie sans examen ne vaut pas la peine d’être vécue ». Se connaître soi-même (Gnôthi seauton, devise du temple de Delphes reprise par Socrate), c’est examiner ses désirs, ses peurs et ses valeurs afin de vivre selon la justice plutôt que selon l’opinion de la foule.",
+        "Dans cette perspective, Épicure (341-270 av. J.-C.) conçoit la philosophie comme une véritable médecine de l’âme. Dans la Lettre à Ménécée, il propose le « quadruple remède » (tétrapharmakos) pour libérer l’homme des angoisses qui empoisonnent son existence : les dieux ne sont pas à craindre, la mort n’est rien pour nous (puisque quand nous sommes, la mort n’est pas, et quand elle est là, nous ne sommes plus), le bien (les plaisirs naturels et nécessaires) est facile à obtenir, et la douleur est supportable ou brève. La finalité de la philosophie est alors l’ataraxie (absence de trouble de l’âme) et l’aponie (absence de douleur du corps).",
+        "Les Stoïciens (Épictète, Sénèque, Marc Aurèle) assignent également à la philosophie une vocation thérapeutique et libératrice. Dans le Manuel (I, 1), Épictète — ancien esclave devenu philosophe — fonde toute la sagesse sur une règle d’or : distinguer « ce qui dépend de nous » (nos jugements, nos désirs, nos actions volontaires) de « ce qui ne dépend pas de nous » (la maladie, la fortune, la réputation, la mort). En consentant lucidement à l’ordre du monde tout en exerçant pleinement sa maîtrise intérieure, le sage demeure libre même dans les chaînes.",
+        "Bien que la philosophie moderne soit devenue plus académique et analytique, cette finalité existentielle demeure vivante. Chez Montaigne (« Philosopher, c’est apprendre à mourir », Essais, I, 20), chez Spinoza (la béatitude par la connaissance rationnelle des passions dans l’Éthique) ou chez Albert Camus (affronter l’absurde sans résignation ni suicide), la philosophie reste une école de lucidité, de courage et de maîtrise de soi."
       ],
       "encadres": [
         {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Le quadruple remède (Tétrapharmakos) d’Épicure",
+          "contenu": "Épicure montre que la plupart de nos souffrances proviennent de fausses opinions (peur irrationnelle de la mort, poursuite insatiable de la richesse et de la gloire). En triant nos désirs (naturels et nécessaires / naturels et non nécessaires / vains), la philosophie apprend à vivre pleinement dans la sobriété et l’amitié."
+        },
+        {
+          "type": "REGLE",
+          "titre": "La règle d’or du stoïcisme (Épictète)",
+          "contenu": "« Parmi les choses, les unes dépendent de nous, les autres n’en dépendent pas. » La liberté intérieure consiste à ne pas se rendre esclave de ce qui nous échappe et à concentrer notre responsabilité morale sur nos propres jugements et choix."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "3. Finalité critique, sociale et politique : éclairer la cité et émanciper l’homme",
+      "explication_complete": [
+        "La philosophie ne s’arrête pas au souci individuel de soi ; elle possède une vocation éminemment politique. Dès Platon (La République, V, 473d), le philosophe ne peut rester contempler le soleil du Bien hors de la Caverne : il doit « redescendre » pour éclairer ses concitoyens et fonder une cité juste. Certes, l’idéal platonicien du « philosophe-roi » a pu être critiqué comme tentation autoritaire (notamment par Karl Popper dans La Société ouverte et ses ennemis), mais il témoigne de la conviction que le pouvoir politique ne peut se passer de raison et de justice.",
+        "Au XVIIIe siècle, les philosophes des Lumières (Locke, Montesquieu, Voltaire, Rousseau, Kant) font de la philosophie un combat contre l’absolutisme, l’intolérance religieuse, la torture et l’esclavage. En formulant les principes de la séparation des pouvoirs, de la souveraineté populaire et des droits inaliénables de la personne humaine, la réflexion philosophique a directement inspiré les constitutions démocratiques modernes. Pour Kant (Qu’est-ce que les Lumières ?), la finalité politique de la philosophie est de garantir l’« usage public de la raison », condition de la paix perpétuelle et du progrès juridique.",
+        "Au XIXe siècle, Karl Marx radicalise cette mission en refusant que la philosophie soit une simple contemplation consolatrice des injustices sociales. Dans sa célèbre 11e Thèse sur Feuerbach (1845), il proclame : « Les philosophes n’ont fait qu’interpréter le monde de différentes manières ; ce qui importe, c’est de le transformer. » La philosophie doit devenir critique des idéologies (qui masquent la domination économique) et praxis émancipatrice. De son côté, au XXe siècle, Hannah Arendt montre dans Eichmann à Jérusalem (1963) que la « banalité du mal » naît précisément de l’absence de pensée : c’est en renonçant à exercer son jugement critique qu’un individu ordinaire devient l’instrument aveugle d’un régime criminel.",
+        "En Afrique postcoloniale, des penseurs comme Marcien Towa (Essai sur la problématique philosophique dans l’Afrique actuelle, 1971) et Fabien Eboussi Boulaga assignent à la philosophie une mission de libération historique : elle doit rompre avec le culte passéiste des traditions comme avec l’aliénation néocoloniale, afin de forger une pensée critique, scientifique et démocratique capable de soutenir la souveraineté et le développement du continent."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "La philosophie comme rempart contre la « banalité du mal » (Hannah Arendt)",
+          "contenu": "Penser, ce n’est pas seulement résoudre des équations : c’est dialoguer avec sa propre conscience pour évaluer la justice de ses actes. Selon Hannah Arendt, l’habitude de penser critique peut empêcher les individus d’obéir aveuglément à des ordres inhumains."
+        },
+        {
           "type": "METHODE",
-          "titre": "Analyser un sujet portant sur la fonction politique de la philosophie",
-          "contenu": "Il convient d'eviter l'ecueil de la defense incantatoire. Il faut demontrer dialectiquement comment la distance critique de la pensee n'est pas une fuite du monde, mais la condition sine qua non d'une action politique juste et eclairee."
+          "titre": "Articuler théorie et pratique dans une dissertation",
+          "contenu": "Pour dépasser l’opposition stérile entre « philosophie contemplative » et « action concrète », montrez qu’il n’y a pas d’action juste sans pensée préalable (Descartes, Arendt) ni de pensée féconde coupée des réalités sociales (Marx, Marcien Towa)."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "4. Perspectives contemporaines : technoscience, écologie, dialogue interculturel et Afrique",
+      "explication_complete": [
+        "Loin d’être dépassée au XXIe siècle, la philosophie fait face à des défis inédits qui rendent son rôle plus décisif que jamais. Le premier défi est celui de la technoscience et de la bioéthique. Les avancées vertigineuses de la génétique (édition du génome), des neurosciences et de l’intelligence artificielle posent une question vertigineuse : tout ce qui est techniquement possible est-il moralement souhaitable ? Comme l’avertissait déjà Rabelais (« Science sans conscience n’est que ruine de l’âme »), la philosophie contemporaine (Hans Jonas, Jürgen Habermas) est indispensable pour fixer des repères éthiques face à la toute-puissance technique.",
+        "Le deuxième défi majeur est la crise écologique et climatique. Dans Le Principe responsabilité (1979), le philosophe allemand Hans Jonas montre que les éthiques traditionnelles ne concernaient que le présent et le prochain ; désormais, notre puissance technologique menace l’habitabilité même de la planète pour les générations futures. Il formule un nouvel impératif catégorique écologique : « Agis de façon que les effets de ton action soient compatibles avec la permanence d’une vie authentiquement humaine sur terre. » En Afrique de l’Ouest et au Sénégal (érosion côtière, désertification, transition énergétique), cette éthique de la responsabilité est au cœur des choix de développement durable.",
+        "Le troisième horizon est celui du dialogue interculturel et de l’universel pluriel dans un monde globalisé. Face au repli identitaire et à l’uniformisation culturelle, le philosophe sénégalais Souleymane Bachir Diagne propose un « universel latéral » (inspiré de Maurice Merleau-Ponty) : l’universel n’est pas une norme occidentale imposée d’en haut, mais le fruit patient de la traduction et du dialogue entre les cultures, les langues et les traditions de pensée.",
+        "Ainsi, les perspectives de la philosophie au XXIe siècle ne sont ni la nostalgie du passé ni la soumission au marché : elles consistent à rester la vigie critique de l’humanité. Former des jeunes Africains à la philosophie, c’est former non pas de simples exécutants techniques, mais des esprits libres, capables d’inventer les modèles politiques, éthiques et scientifiques de demain."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Le Principe responsabilité de Hans Jonas (1979)",
+          "contenu": "Face aux risques irréversibles de la technoscience sur la biosphère, Hans Jonas propose une « heuristique de la peur » et une responsabilité envers les générations futures qui n’existent pas encore mais dont la survie dépend de nos décisions présentes."
         },
         {
           "type": "EXEMPLE_RESOLU",
-          "titre": "Socratique et citoyennete",
-          "contenu": "Socrate accepte de mourir par respect pour les lois de la cite, tout en refusant de cesser d'interroger ses concitoyens. Il montre ainsi que l'obeissance politique n'exclut jamais l'independance de la conscience morale.",
-          "conclusion": "La contestation philosophique est l'expression la plus haute de la fidelite aux valeurs democratiques."
-        }
-      ],
-      "formules": []
-    },
-    {
-      "titre": "3. Perspectives contemporaines : ethique, technique et developpement",
-      "explication_complete": [
-        "A l'ere de la revolution numerique, de la biogenetique et des crises ecologiques mondiales, la philosophie elargit ses perspectives pour repondre aux defis inedits de l'humanite. La question philosophique n'est plus seulement 'que puis-je savoir ?' ou 'que dois-je faire ?', mais 'quel monde allons-nous laisser aux generations futures ?'.",
-        "Hans Jonas, dans son ouvrage 'Le Principe responsabilite', introduit une nouveaute radicale : la puissance de la technique moderne est telle qu'elle menace l'existence meme de l'espece humaine. Par consequent, l'ethique ne peut plus se limiter aux relations interhumaines de proximite ; elle doit integrer la dimension planetaire et temporelle de nos actes.",
-        "Pour le continent africain et pour le Senegal en particulier, la reflexion philosophique contemporaine interroge les modeles de developpement importes. Elle cherche a articuler la modernisation technologique et la preservation des identites culturelles, a travers des figures comme Souleymane Bachir Diagne qui montrent la fecondite du dialogue des cultures et la compatibilite de la rationalite scientifique avec la pluralite des traditions spirituelles."
-      ],
-      "encadres": [
-        {
-          "type": "REGLE",
-          "titre": "Le principe responsabilite de Hans Jonas",
-          "contenu": "Agis de telle sorte que les effets de ton action soient compatibles avec la permanence d'une vie authentiquement humaine sur Terre."
-        },
-        {
-          "type": "ATTENTION",
-          "titre": "Eviter le piege du technophobe ou du technophile naif",
-          "contenu": "La philosophie ne condamne pas la technique en bloc ni ne l'admire aveuglement ; elle analyse ses conditions d'usage pour soumettre la puissance technique a la sagesse humaine."
+          "titre": "L’enjeu philosophique de l’IA et de l’écologie au Sénégal",
+          "contenu": "Déployer l’intelligence artificielle dans l’éducation ou l’agriculture au Sénégal exige des ingénieurs, mais aussi une réflexion philosophique : qui contrôle les données ? Comment inclure les langues nationales (wolof, pulaar, sérère) ? Comment concilier croissance économique et préservation des écosystèmes côtiers ?"
         }
       ],
       "formules": []
@@ -86,159 +149,295 @@
     {
       "numero": 1,
       "type": "Application",
-      "titre": "La critique de l'utilitarisme immediat",
-      "enonce": "Dans un debat au sein d'un lycee a Dakar, un eleve affirmer 'Apprendre la philosophie ne rapporte aucun argent et ne construit pas de routes; c'est donc une perte de temps pour un pays en voie de developpement'. Redigez un argumentaire philosophique rigoureux pour repondre a cette objection.",
+      "titre": "La métaphore de l’arbre chez Descartes",
+      "enonce": "Expliquez la métaphore cartésienne de l’arbre de la philosophie (Préface aux Principes de la philosophie) en précisant ce que représentent les racines, le tronc et les branches, puis indiquez ce que Descartes veut prouver par cette image.",
       "corrige_etapes": [
-        "Identifier le postulat utilitariste implicite de l'interlocuteur : la valeur d'une discipline se mesure a son rendement economique immediat.",
-        "Conter par la distinction entre les causes materielles du developpement et ses conditions intellectuelles et morales.",
-        "Montrer que la construction d'un Etat de droit et d'une economie saine necessite des citoyens capables d'honnetete intellectuelle, d'esprit critique et de creativite, que seule cultive la philosophie."
+        "Les racines : la métaphysique, qui contient les principes premiers de la connaissance (Dieu, l’âme, les vérités claires et distinctes).",
+        "Le tronc : la physique, qui étudie les lois générales de la nature matérielle.",
+        "Les branches : toutes les autres sciences qui se réduisent à trois principales — la médecine (santé du corps), la mécanique (maîtrise technique) et la morale (sagesse ultime qui suppose la connaissance des autres sciences).",
+        "Portée de l’image : comme les fruits se cueillent sur les branches mais dépendent de la sève des racines, la philosophie théorique n’est pas stérile ; elle est la condition même de l’utilité pratique et du progrès humain."
       ],
       "necessite_schema": false
     },
     {
       "numero": 2,
       "type": "Application",
-      "titre": "Autonomie et minorite selon Kant",
-      "enonce": "Expliquez le passage kantien de la minorite a la majorite intellectuelle. En quoi constitue-t-il le fondement de l'emancipation philosophique ?",
+      "titre": "Thérapie de l’âme : Épicure et Épictète",
+      "enonce": "Comparez la manière dont Épicure (épicurisme) et Épictète (stoïcisme) conçoivent la finalité de la philosophie comme art de vivre.",
       "corrige_etapes": [
-        "Definir la minorite selon Kant : l'incapacite de se servir de son entendement sans la direction d'autrui.",
-        "Identifier la cause de cette minorite : la paresse et la lachete (ne pas vouloir assumer sa liberte de penser).",
-        "Conclure que l'emancipation est un acte de courage intellectuel ('Sapere aude') exige par la demarche philosophique."
+        "Point commun : pour les deux écoles hellénistiques, la philosophie est une médecine de l’âme visant le bonheur et la sérénité intérieure (ataraxie) par la maîtrise des passions et des fausses opinions.",
+        "Spécificité d’Épicure : le bonheur réside dans le plaisir sobre et mesuré (absence de douleur corporelle et de trouble psychique), atteint en éliminant les craintes vaines (dieux, mort) et en cultivant l’amitié loin des tumultes politiques.",
+        "Spécificité d’Épictète : la vertu seule suffit au bonheur ; la sérénité vient de la distinction rigoureuse entre ce qui dépend de nous (nos jugements) et ce qui n’en dépend pas (les événements extérieurs), ce qui rend le sage libre en toute circonstance."
       ],
       "necessite_schema": false
     },
     {
       "numero": 3,
       "type": "Approfondissement",
-      "titre": "Philosophie et citoyennete democratique",
-      "enonce": "Dans quelle mesure la pratique philosophique est-elle la garante d'une veritable participation democratique a l'ere de la communication de masse et des reseaux sociaux ?",
+      "titre": "Interpréter ou transformer le monde ?",
+      "enonce": "Commentez et discutez la 11e Thèse sur Feuerbach de Karl Marx : « Les philosophes n’ont fait qu’interpréter le monde de différentes manières ; ce qui importe, c’est de le transformer. »",
       "corrige_etapes": [
-        "Analyser le contexte contemporain : proliferation des fake news, emprise des emotions collectives et de la publicite sur l'opinion.",
-        "Mettre en evidence le role protecteur de la pensee conceptuelle qui exige la verification des hypotheses et le refus des evidences trompeuses.",
-        "Justifier que la democratie exige non pas des consommateurs passifs de discours politiques, mais des citoyens capables de discernement argumente."
+        "Sens de la thèse : Marx critique la philosophie spéculative (notamment l’idéalisme allemand) qui croit libérer les hommes en changeant seulement leurs idées dans la conscience, sans s’attaquer aux structures économiques et sociales d’exploitation.",
+        "Pertinence : une pensée totalement indifférente aux injustices concrètes risque de devenir une idéologie qui justifie l’ordre établi ; la philosophie doit s’articuler à la praxis (action historique transformatrice).",
+        "Limite et nuance : peut-on transformer le monde de manière juste sans d’abord l’interpréter lucidement ? Une action aveugle sans réflexion théorique sur ses fins (liberté, dignité, droit) risque de sombrer dans le dogmatisme ou la tyrannie. Interprétation critique et transformation doivent donc aller de pair."
       ],
       "necessite_schema": false
     },
     {
       "numero": 4,
-      "type": "Sujet_Examen",
-      "titre": "Dissertation philosophique officielle",
-      "enonce": "Sujet : La philosophie peut-elle etre utile a l'action politique ? Redigez le plan detaille (introduction, parties de la dissertation avec arguments et references, conclusion).",
+      "type": "Approfondissement",
+      "titre": "Bioéthique, écologie et développement africain",
+      "enonce": "En vous appuyant sur le « Principe responsabilité » de Hans Jonas et sur la pensée de Marcien Towa, montrez pourquoi les pays africains ont autant besoin de philosophes que d’ingénieurs et d’économistes.",
       "corrige_etapes": [
-        "Introduction : enoncer le paradoxe entre la contemplation philosophique et l'urgence de l'action. Poser la problematique : la philosophie est-elle condamnee a l'impuissance contemplative ou fournit-elle au contraire le fondement indispensable de toute politique juste ?",
-        "Premiere partie : L'apparente deconnexion entre la philosophie et la realite politique (le mythe du philosophe-roi irrealiste, le risque du dogmatisme theorique).",
-        "Deuxieme partie : La philosophie comme eclairage critique et ethique de l'action (denonciation de la tyrannie, exigence de justice, formation du jugement politique).",
-        "Synthese / Troisieme partie : La synthese dialectique montrant que le philosophe ne gouverne pas directement, mais qu'il eclaire le citoyen et le dirigeant pour que la puissance politique soit regulee par la raison.",
-        "Conclusion : Bilan synthetique et ouverture sur la responsabilite contemporaine face aux crises mondiales."
+        "Le rôle des ingénieurs et économistes est indispensable pour répondre aux besoins matériels (infrastructures, santé, production), mais la technique seule est aveugle quant aux fins : elle dit « comment faire », non « quoi choisir ».",
+        "Apport de Marcien Towa : la philosophie apporte la rationalité critique nécessaire pour s’approprier la science moderne sans aliénation culturelle et pour construire des États souverains et démocratiques.",
+        "Apport de Hans Jonas : face à l’exploitation des ressources naturelles (pétrole, gaz, mines) et aux changements climatiques, l’éthique de la responsabilité oblige à évaluer l’impact à long terme des choix économiques sur les générations futures."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "Dissertation philosophique (Type BAC Sénégal)",
+      "enonce": "Sujet : La philosophie est-elle un luxe inutile face aux urgences matérielles et techniques de notre temps ?",
+      "corrige_etapes": [
+        "ANALYSE DU SUJET & PROBLÉMATIQUE : Termes clés : « philosophie » (réflexion critique sur le sens, la vérité et les valeurs), « luxe inutile » (activité superflue, réservée aux privilégiés, sans rendement matériel), « urgences matérielles et techniques » (pauvreté, santé, emploi, développement industriel et numérique). Tension : dans un monde confronté à des besoins vitaux urgents, la spéculation philosophique semble improductive ; pourtant, le développement matériel sans réflexion sur ses fins humaines et éthiques ne risque-t-il pas de devenir aveugle voire destructeur ? Problématique : L’apparente inutilité matérielle de la philosophie la condamne-t-elle à être un divertissement superflu, ou constitue-t-elle au contraire la condition critique d’un progrès véritablement humain ?",
+        "INTRODUCTION RÉDIGÉE : À l’ère de la révolution numérique et face aux défis économiques majeurs auxquels sont confrontées nos sociétés — chômage, santé, industrialisation, transition énergétique —, l’utilité des savoirs se mesure souvent à leur rentabilité immédiate. Dans ce contexte, une interrogation récurrente surgit : la philosophie est-elle un luxe inutile face aux urgences matérielles et techniques de notre temps ? De prime abord, parce qu’elle ne construit ni hôpitaux ni algorithmes, la philosophie paraît superflue face à la priorité des besoins vitaux. Néanmoins, un développement purement technique privé de boussole éthique et politique ne risquerait-il pas d’aggraver les inégalités et d’aliéner l’homme ? Nous examinerons d’abord les raisons qui nourrissent le procès en inutilité de la philosophie ; nous montrerons ensuite que sa vocation critique, existentielle et politique la rend indispensable ; enfin, nous établirons que la philosophie est la condition même d’un développement intégral et responsable.",
+        "I. THÈSE — Les apparences d’un luxe inutile face à l’urgence vitale : 1) Le constat du sens commun et de Calliclès (Gorgias) : la philosophie semble détourner de l’action efficace et des réalités concrètes (anecdote de Thalès tombant dans le puits). 2) La priorité biologique et économique (primum vivere, deinde philosophari — d’abord vivre, ensuite philosopher) : selon Aristote lui-même, les arts théoriques naissent une fois les besoins vitaux satisfaits grâce au loisir (scholè). 3) La critique marxiste d’une philosophie purement contemplative coupée des conditions matérielles d’existence.",
+        "II. ANTITHÈSE — La philosophie est une nécessité vitale pour l’individu et la cité : 1) Confusion entre « inutile » et « non marchand » : la philosophie interroge les fins dernières (justice, dignité, bonheur) qui donnent sens aux moyens techniques. 2) Utilité existentielle : médecine de l’âme (Épicure, Épictète) et exigence d’une vie examinée (Socrate). 3) Utilité scientifique et politique : Descartes montre avec la métaphore de l’arbre que la philosophie féconde la science et la morale ; les Lumières et Hannah Arendt montrent que l’esprit critique protège la démocratie contre le fanatisme et la banalité du mal.",
+        "III. SYNTHÈSE — Pour une alliance féconde entre philosophie, technoscience et développement : 1) Refuser le faux dilemme entre le pain et la pensée : les urgences matérielles en Afrique sont aussi des problèmes politiques, éthiques et institutionnels (gouvernance, justice sociale, souveraineté) que la philosophie aide à penser (Marcien Towa). 2) Face aux dérives possibles de la technoscience et à la crise écologique, le Principe responsabilité de Hans Jonas prouve que la technique a besoin de la philosophie pour ne pas détruire son propre avenir. 3) La philosophie n’est donc pas un luxe d’après-développement, mais la conscience lucide qui accompagne et oriente le développement.",
+        "CONCLUSION RÉDIGÉE : En somme, qualifier la philosophie de luxe inutile revient à réduire l’être humain à un simple consommateur ou producteur soumis aux seules urgences techniques. Si la philosophie ne remplace évidemment ni la médecine ni l’ingénierie, elle demeure irremplaçable pour orienter l’usage de nos techniques, fonder la justice de nos institutions et préserver notre liberté intérieure. Loin d’être un superflu réservé aux temps de prospérité, la réflexion philosophique est l’exigence la plus urgente pour que le progrès matériel serve réellement la dignité humaine."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Commentaire de texte philosophique (Type BAC Sénégal — Descartes)",
+      "enonce": "Dégagez l’intérêt philosophique du texte suivant en procédant à son étude ordonnée :\n\n« C’est proprement avoir les yeux fermés, sans tâcher jamais de les ouvrir, que de vivre sans philosopher ; et le plaisir de voir toutes les choses que notre vue découvre n’est point comparable à la satisfaction que donne la connaissance de celles qu’on trouve par la philosophie ; et enfin cette étude est plus nécessaire pour régler nos mœurs et nous conduire en cette vie, que n’est l’usage de nos yeux pour guider nos pas. Les bêtes brutes, qui n’ont que leur corps à conserver, s’occupent continuellement à chercher de quoi le nourrir ; mais les hommes, dont la principale partie est l’esprit, devraient employer leurs principaux soins à la recherche de la sagesse, qui en est la vraie nourriture. »\n— René Descartes, Préface aux Principes de la philosophie (1647).",
+      "corrige_etapes": [
+        "1. SITUATION & PROBLÉMATIQUE DU TEXTE : Thème : la valeur et la nécessité de la philosophie dans l’existence humaine. Problème : pourquoi l’homme doit-il nécessairement philosopher pour accomplir sa vie ? Thèse de Descartes : loin d’être un passe-temps facultatif, la philosophie est la lumière indispensable à la conduite morale et la véritable nourriture de l’esprit qui distingue l’homme de l’animal.",
+        "2. STRUCTURE LOGIQUE (3 mouvements) : Premier mouvement (« C’est proprement... par la philosophie ») : métaphore de la cécité volontaire et supériorité de la connaissance philosophique sur la simple perception sensible. Deuxième mouvement (« et enfin cette étude... pour guider nos pas ») : nécessité pratique et morale de la philosophie pour orienter notre conduite. Troisième mouvement (« Les bêtes brutes... vraie nourriture ») : fondement anthropologique — la distinction entre l’animal (limité à la survie corporelle) et l’homme (défini par l’esprit en quête de sagesse).",
+        "3. EXPLICATION ANALYTIQUE : Descartes assimile le refus de philosopher à une cécité volontaire (« sans tâcher jamais de les ouvrir ») : vivre sans examiner ses préjugés, c’est avancer à l’aveugle dans l’existence. Il établit ensuite une hiérarchie entre le plaisir des sens (limité aux apparences) et la satisfaction intellectuelle de la vérité. Surtout, Descartes réfute l’idée d’une philosophie abstraite : elle est « plus nécessaire pour régler nos mœurs » que la vue ne l’est pour marcher, car une erreur morale ou existentielle engage toute une vie. Enfin, le dualisme cartésien (corps/esprit) justifie cette exigence : se réduire à la seule recherche matérielle (« nourrir son corps ») revient à s’aligner sur l’animalité, alors que la sagesse est la nourriture propre de l’âme humaine.",
+        "4. DISCUSSION (INTÉRÊT ET LIMITES) : Intérêt : texte lumineux qui unit la vocation théorique (connaître), morale (régler nos mœurs) et anthropologique (accomplir son humanité) de la philosophie. Limites / Prolongements : 1) L’opposition cartésienne entre « bêtes brutes » et hommes (thèse de l’animal-machine) est aujourd’hui nuancée par l’éthologie et la philosophie animale contemporaine. 2) De plus, Marx rappellera que pour s’occuper de la « nourriture de l’esprit », encore faut-il que les conditions matérielles et sociales ne réduisent pas la majorité des hommes à une lutte épuisante pour la survie quotidienne."
       ],
       "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "Quel philosophe associe-t-on traditionnellement a la definition de l'Aufklarung (les Lumieres) comme sortie de la minorite ?",
+      "question": "Selon Socrate dans l’Apologie de Socrate (38a), quelle vie « ne vaut pas la peine d’être vécue » ?",
       "options": [
-        "Descartes",
-        "Kant",
-        "Nietzsche",
-        "Platon"
+        "Une vie sans richesse",
+        "Une vie sans examen (sans réflexion critique)",
+        "Une vie sans pouvoir politique",
+        "Une vie sans voyages"
       ],
       "correctIndex": 1,
-      "explanation": "Kant definit les Lumieres dans son texte 'Qu'est-ce que les Lumieres ?' par la formule 'Sapere aude' et la sortie de la minorite intellectuelle."
+      "explanation": "Socrate affirme qu’une vie non examinée par la raison ne mérite pas d’être vécue par un être humain."
     },
     {
-      "question": "Selon la perspective utilitariste critique dans ce chapitre, pourquoi la philosophie n'est-elle pas inutile ?",
+      "question": "Que signifie le terme grec « ataraxie » recherché par Épicure et les Stoïciens ?",
       "options": [
-        "Parce qu'elle permet de gagner de l'argent rapidement",
-        "Parce qu'elle interroge la legitimite des fins et forme l'esprit critique",
-        "Parce qu'elle remplace les sciences exactes dans les laboratoires",
-        "Parce qu'elle supprime toute forme de loi dans la cite"
+        "La domination politique sur autrui",
+        "L’absence de trouble de l’âme, la sérénité intérieure",
+        "L’accumulation illimitée de plaisirs matériels",
+        "La peur permanente de la mort"
       ],
       "correctIndex": 1,
-      "explanation": "L'utilite de la philosophie reside dans sa capacite a questionner le sens et les finalites de nos actions, bien au-delà de la simple efficacite technique."
+      "explanation": "L’ataraxie désigne la tranquillité de l’âme libérée des angoisses vaines et des passions destructrices."
     },
     {
-      "question": "Que symbolise la figure de Socrate comparee au 'taon' par Platon ?",
+      "question": "Dans le Gorgias de Platon, quel personnage reproche à la philosophie d’être un passe-temps puéril qui rend inapte à la vie politique ?",
       "options": [
-        "Un animal dangereux qu'il faut eliminer de la cite",
-        "Un insecte qui perturbe le sommeil de la cite pour eveiller la conscience critique",
-        "Un symbole de la soumission aveugle au pouvoir en place",
-        "Un critique litteraire sans interet politique"
+        "Thalès",
+        "Calliclès",
+        "Aristote",
+        "Épictète"
       ],
       "correctIndex": 1,
-      "explanation": "Socrate se compare a un taon envahissant envoye par les dieux pour piquer le cheval endormi (Athenes) afin de le maintenir eveille et vigilant."
+      "explanation": "Calliclès défend la loi du plus fort et accuse la philosophie de détourner l’adulte des affaires publiques et du pouvoir."
     },
     {
-      "question": "Quel philosophe contemporain a formule le 'principe responsabilite' face aux exces de la technique ?",
+      "question": "Dans le Manuel d’Épictète, sur quelle distinction fondamentale repose la liberté du sage ?",
       "options": [
-        "Jean-Paul Sartre",
+        "Entre les riches et les pauvres",
+        "Entre ce qui dépend de nous et ce qui ne dépend pas de nous",
+        "Entre la science et la poésie",
+        "Entre les Grecs et les Barbares"
+      ],
+      "correctIndex": 1,
+      "explanation": "Épictète fonde la sagesse stoïcienne sur la maîtrise de nos jugements et désirs (qui dépendent de nous) et l’acceptation lucide des événements extérieurs."
+    },
+    {
+      "question": "Selon Gilles Deleuze (Nietzsche et la philosophie), à quoi « sert » la philosophie ?",
+      "options": [
+        "À justifier les pouvoirs établis",
+        "À attrister la bêtise et dénoncer les formes de servitude",
+        "À remplacer la médecine",
+        "À prédire la bourse"
+      ],
+      "correctIndex": 1,
+      "explanation": "Deleuze souligne la fonction critique et démystificatrice de la philosophie contre la bêtise, le conformisme et la soumission."
+    },
+    {
+      "question": "Quel concept Hannah Arendt forge-t-elle en 1963 pour montrer le danger politique de l’absence de pensée ?",
+      "options": [
+        "La lutte des classes",
+        "La banalité du mal",
+        "L’état de nature",
+        "La volonté de puissance"
+      ],
+      "correctIndex": 1,
+      "explanation": "Dans Eichmann à Jérusalem, Hannah Arendt analyse comment l’incapacité à penser par soi-même permet à des individus ordinaires de commettre les pires crimes par simple obéissance."
+    },
+    {
+      "question": "Quel philosophe a formulé le « Principe responsabilité » face aux menaces de la technoscience sur les générations futures ?",
+      "options": [
         "Hans Jonas",
-        "Michel Foucault",
-        "Gaston Bachelard"
-      ],
-      "correctIndex": 1,
-      "explanation": "Hans Jonas est le principal penseur de l'ethique du futur et du principe responsabilite adapte a la puissance technologique moderne."
-    },
-    {
-      "question": "Quelle est la nature principale de l'emancipation philosophique ?",
-      "options": [
-        "L'obeissance aveugle aux traditions ancestrales",
-        "L'acquisition d'un savoir technique specialise",
-        "L'autonomie de la pensee et la liberation des prejuges",
-        "Le refus de toute regle de vie en societe"
-      ],
-      "correctIndex": 2,
-      "explanation": "L'emancipation philosophique consiste a penser par soi-meme en s'affranchissant des tutelles dogmatiques et des prejuges recus."
-    },
-    {
-      "question": "Comment qualifie-t-on l'attitude qui consiste a reduire toute valeur humaine a sa rentabilite financiere ?",
-      "options": [
-        "L'utilitarisme",
-        "Le criticisme",
-        "L'idealistme",
-        "Le rationalisme"
+        "René Descartes",
+        "David Hume",
+        "Parménide"
       ],
       "correctIndex": 0,
-      "explanation": "L'utilitarisme evalue la valeur des actions et des savoirs a l'aune de leur utilite pratique ou marchande immediate."
+      "explanation": "Dans Le Principe responsabilité (1979), Hans Jonas élabore une éthique pour la civilisation technologique orientée vers la préservation de l’humanité et de la biosphère."
+    },
+    {
+      "question": "Quelle conception de l’universel propose le philosophe sénégalais Souleymane Bachir Diagne ?",
+      "options": [
+        "Un universel unique imposé par la force militaire",
+        "Un universel latéral construit par le dialogue et la traduction entre les cultures",
+        "Le rejet absolu de tout dialogue entre civilisations",
+        "La disparition de toutes les langues africaines"
+      ],
+      "correctIndex": 1,
+      "explanation": "S’inspirant de Merleau-Ponty, Souleymane Bachir Diagne défend un universel latéral qui se construit horizontalement par la rencontre et la traduction mutuelle des cultures."
+    },
+    {
+      "question": "Selon Pierre Hadot, comment la philosophie était-elle principalement vécue dans l’Antiquité ?",
+      "options": [
+        "Uniquement comme une matière scolaire pour réussir un concours",
+        "Comme un art de vivre et un ensemble d’exercices spirituels transformant l’existence",
+        "Comme une activité secrète interdite aux citoyens",
+        "Comme une branche de la comptabilité"
+      ],
+      "correctIndex": 1,
+      "explanation": "Pierre Hadot (Qu’est-ce que la philosophie antique ?) a montré que le discours philosophique antique était indissociable d’un choix de vie concret."
+    },
+    {
+      "question": "Que signifie l’adage latin « Primum vivere, deinde philosophari » ?",
+      "options": [
+        "Philosopher avant même de respirer",
+        "D’abord vivre (assurer sa subsistance), ensuite philosopher",
+        "Vivre sans jamais penser",
+        "La philosophie dispense de travailler"
+      ],
+      "correctIndex": 1,
+      "explanation": "Cet adage rappelle l’argument matérialiste selon lequel la satisfaction des besoins vitaux précède la réflexion théorique, argument que la philosophie nuance en montrant que bien vivre exige aussi de penser."
+    },
+    {
+      "question": "Quelle mission Marcien Towa assigne-t-il à la philosophie dans l’Afrique contemporaine ?",
+      "options": [
+        "Répéter sans critique les coutumes anciennes",
+        "Exercer une rationalité critique au service de la libération, de la science et de la souveraineté africaine",
+        "Interdire l’enseignement des sciences modernes",
+        "Se limiter à la poésie lyrique"
+      ],
+      "correctIndex": 1,
+      "explanation": "Dans Essai sur la problématique philosophique dans l’Afrique actuelle (1971), Marcien Towa fait de l’esprit critique philosophique un levier d’émancipation historique."
+    },
+    {
+      "question": "Selon Descartes (Préface aux Principes de la philosophie), à quoi revient le fait de vivre sans philosopher ?",
+      "options": [
+        "À atteindre immédiatement le bonheur",
+        "À avoir les yeux fermés sans tâcher jamais de les ouvrir",
+        "À devenir plus intelligent que les savants",
+        "À respecter parfaitement la morale"
+      ],
+      "correctIndex": 1,
+      "explanation": "Descartes compare le refus de philosopher à une cécité volontaire qui empêche de bien conduire sa vie et de nourrir son esprit."
     }
   ],
   "fiche_memo": [
-    "La philosophie ne sert pas a fabriquer des objets, mais a former des sujets libres et responsables.",
-    "L'utilite de la philosophie est critique et ethique : elle juge les fins et les valeurs.",
-    "Emanciper l'esprit, c'est passer de la tutelle des dogmes a l'autonomie de la raison (Kant).",
-    "La citoyennete democratique exige un esprit critique capable de resister aux manipulations et aux sophismes.",
-    "Hans Jonas rappelle que la puissance technique moderne impose une ethique de la responsabilite envers les generations futures.",
-    "Le dialogue philosophique promeut la rationalite tout en respectant la pluralite des cultures."
+    "Procès de l’inutilité (Thalès dans le puits, Calliclès dans le Gorgias) : repose sur la confusion entre utilité instrumentale (moyen marchand) et valeur intrinsèque (fins humaines).",
+    "Descartes (Préface aux Principes) : la philosophie est un arbre (racines = métaphysique, tronc = physique, branches = médecine, mécanique, morale) ; « vivre sans philosopher, c’est avoir les yeux fermés ».",
+    "Art de vivre antique (Pierre Hadot) : Socrate (« une vie sans examen ne vaut pas la peine d’être vécue »), Épicure (tétrapharmakos et ataraxie), Épictète (ce qui dépend de nous vs ce qui n’en dépend pas).",
+    "Enjeu politique : Platon (redescendre dans la Caverne), Lumières & Kant (usage public de la raison), Hannah Arendt (penser pour résister à la « banalité du mal »).",
+    "Karl Marx (11e Thèse sur Feuerbach) : « Les philosophes n’ont fait qu’interpréter le monde ; ce qui importe, c’est de le transformer. »",
+    "Défis contemporains : bioéthique et technoscience (« Science sans conscience n’est que ruine de l’âme », Rabelais), crise écologique (Principe responsabilité de Hans Jonas).",
+    "Perspectives africaines : Marcien Towa (philosophie critique au service de l’émancipation) et Souleymane Bachir Diagne (l’universel latéral par la traduction entre cultures)."
   ],
   "lexique": [
     {
-      "terme": "Autonomie",
-      "definition": "Capacite pour un sujet de se donner a lui-meme ses propres lois et de penser par soi-meme."
+      "terme": "Ataraxie",
+      "definition": "État de tranquillité et d’absence de trouble de l’âme recherché par les épicuriens, les stoïciens et les sceptiques."
     },
     {
-      "terme": "Emancipation",
-      "definition": "Processus par lequel un individu s'affranchit des tutelles, des prejuges et des formes d'alienation."
+      "terme": "Tétrapharmakos",
+      "definition": "« Quadruple remède » d’Épicure destiné à guérir l’âme des peurs irrationnelles (dieux, mort, manque, douleur)."
     },
     {
-      "terme": "Utilitarisme",
-      "definition": "Doctrine qui mesure la valeur des choses ou des actions a leur utilite pratique et a leur rendement."
+      "terme": "Utilitarisme / Instrumentalisation",
+      "definition": "Attitude consistant à n’évaluer une activité ou un être qu’en fonction de son utilité matérielle ou de sa rentabilité immédiate."
     },
     {
-      "terme": "Responsabilite",
-      "definition": "Obligation morale et juridique de repondre de ses actes et de leurs consequences sur autrui et sur l'avenir."
+      "terme": "Praxis",
+      "definition": "Chez Aristote puis Marx, action humaine consciente par laquelle l’homme transforme le monde social et se transforme lui-même."
     },
     {
-      "terme": "Esprit critique",
-      "definition": "Disposition intellectuelle a examiner rigoureusement toute assertion avant de l'admettre pour vraie."
+      "terme": "Banalité du mal",
+      "definition": "Concept d’Hannah Arendt désignant la capacité d’individus ordinaires à commettre des crimes de masse par obéissance bureaucratique et absence de pensée critique."
     },
     {
-      "terme": "Dogmatisme",
-      "definition": "Attitude qui affirmer des verites de maniere absolue sans examen critique ni demonstration."
+      "terme": "Technoscience",
+      "definition": "Fusion contemporaine de la recherche scientifique et de l’innovation technique, soulevant des enjeux éthiques et politiques majeurs."
+    },
+    {
+      "terme": "Bioéthique",
+      "definition": "Réflexion morale et philosophique sur les limites et la légitimité des interventions biomédicales sur le vivant et l’être humain."
+    },
+    {
+      "terme": "Principe responsabilité",
+      "definition": "Éthique formulée par Hans Jonas imposant d’agir de sorte que nos choix techniques préservent la permanence d’une vie humaine authentique pour les générations futures."
+    },
+    {
+      "terme": "Universel latéral",
+      "definition": "Conception défendue par Merleau-Ponty et Souleymane Bachir Diagne selon laquelle l’universel se construit par le dialogue et la traduction entre cultures plutôt que par l’imposition d’une norme unique."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Descartes",
+      "front": "Dans la métaphore cartésienne de l’arbre de la philosophie, que représentent les racines, le tronc et les branches ?",
+      "back": "Racines = métaphysique ; tronc = physique ; branches = médecine, mécanique et morale (les fruits pratiques du savoir)."
+    },
+    {
+      "tag": "Antiquité",
+      "front": "Quels sont les quatre éléments du tétrapharmakos (quadruple remède) d’Épicure ?",
+      "back": "1) Les dieux ne sont pas à craindre ; 2) La mort n’est rien pour nous ; 3) Le bien est facile à atteindre ; 4) La douleur est supportable ou brève."
+    },
+    {
+      "tag": "Politique",
+      "front": "Pourquoi Hannah Arendt relie-t-elle la « banalité du mal » à l’absence de pensée ?",
+      "back": "Parce que renoncer à exercer son jugement critique transforme le citoyen en rouage obéissant capable de participer à des crimes sans même éprouver de haine."
+    },
+    {
+      "tag": "Marx",
+      "front": "Quelle est la célèbre formule de la 11e Thèse sur Feuerbach de Karl Marx ?",
+      "back": "« Les philosophes n’ont fait qu’interpréter le monde de différentes manières ; ce qui importe, c’est de le transformer. »"
+    },
+    {
+      "tag": "Écologie",
+      "front": "Quel est le nouvel impératif formulé par Hans Jonas dans Le Principe responsabilité ?",
+      "back": "« Agis de façon que les effets de ton action soient compatibles avec la permanence d’une vie authentiquement humaine sur terre. »"
+    },
+    {
+      "tag": "Développement",
+      "front": "Comment réfuter l’idée que la philosophie est inutile parce qu’elle ne produit pas de biens matériels ?",
+      "back": "En distinguant l’utile (moyen) de la valeur (fin) : la philosophie éclaire les fins humaines (justice, dignité, éthique) sans lesquelles la technique est aveugle."
     }
   ],
   "metadata_future": {
     "wolof_pret": false
-  },
-  "partie": "Programme officiel",
-  "resume_court": "Etude approfondie des enjeux, des finalites et de la fonction emancipatrice et citoyenne de la philosophie face aux critiques utilitaristes et aux defis technologiques contemporains."
+  }
 }

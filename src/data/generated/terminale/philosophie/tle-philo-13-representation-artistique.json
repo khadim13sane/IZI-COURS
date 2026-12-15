@@ -6,246 +6,440 @@
   "numero_chapitre": 13,
   "titre_chapitre": "La représentation artistique",
   "duree_heures": 4,
+  "partie": "Domaine IV — Esthétique",
+  "resume_court": "De la mimesis antique chez Platon et Aristote à l’esthétique du génie chez Kant, de la manifestation sensible de l’Idée chez Hegel au regard révélateur de Bergson, ce chapitre examine comment l’œuvre d’art transforme le réel plutôt que de simplement le copier.",
   "objectifs_pedagogiques": [
-    "Discuter la conception de l'art comme imitation de la nature selon Platon et Aristote",
-    "Expliquer l'originalite creatrice de l'artiste et la notion de genie d'apres Kant",
-    "Distinguer rigoureusement le beau (desinteresse et universel) de l'agreable et de l'utile",
-    "Analyser la valeur de l'oeuvre d'art face au reel et a la technique"
+    "Analyser et confronter les conceptions de la mimesis chez Platon (illusion) et Aristote (connaissance et catharsis).",
+    "Distinguer rigoureusement le beau, l’agréable et l’utile à partir de la Critique de la faculté de juger de Kant.",
+    "Expliquer la spécificité de la création artistique (génie, style, originalité) face à la production technique et artisanale.",
+    "Montrer comment l’art révèle le réel (Bergson) et incarne la vie de l’Esprit (Hegel) dans un dialogue entre esthétique universelle et création africaine."
   ],
   "prerequis": [
-    "Notion de technique et de nature",
-    "La perception et la conscience",
-    "Le desir et la sensibilite"
+    "La distinction entre nature et culture ainsi que la notion de technique.",
+    "Les notions de perception, d’imagination et de conscience.",
+    "La différence entre apparence sensible et réalité intelligible."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Pourquoi Platon condamne-t-il l’art mimétique au livre X de La République ?",
+      "options": [
+        "Parce que l’artiste produit une copie de copie, éloignée de trois degrés de la Vérité intelligible.",
+        "Parce que l’art exige un travail manuel réservé aux seuls philosophes.",
+        "Parce que les œuvres d’art coûtent trop cher à la cité athénienne.",
+        "Parce que la beauté sensible est supérieure à l’Idée du Bien."
+      ],
+      "correctIndex": 0,
+      "explanation": "Chez Platon, l’Idée est le modèle vrai, l’objet sensible en est une première copie, et l’œuvre d’art qui imite le sensible est une copie de copie, donc un simulacre trompeur."
+    },
+    {
+      "question": "Selon Kant, qu’est-ce qui caractérise le jugement de goût portant sur le beau ?",
+      "options": [
+        "Il exprime une simple préférence sensorielle liée à l’agréable.",
+        "Il est intéressé par la possession matérielle de l’objet.",
+        "Il repose sur une satisfaction désintéressée et prétend à une universalité sans concept.",
+        "Il se démontre mathématiquement comme un théorème géométrique."
+      ],
+      "correctIndex": 2,
+      "explanation": "Dans la Critique de la faculté de juger, Kant définit le beau comme ce qui plaît universellement sans concept, dans une contemplation libre et désintéressée."
+    },
+    {
+      "question": "Quelle fonction Bergson attribue-t-il à l’artiste face au monde ?",
+      "options": [
+        "Reproduire photographiquement les objets utiles de la vie quotidienne.",
+        "Soulever le voile des étiquettes utilitaires pour nous révéler la singularité du réel.",
+        "Remplacer la science expérimentale par des mythes religieux.",
+        "Divertir le public afin de lui faire oublier la conscience du temps."
+      ],
+      "correctIndex": 1,
+      "explanation": "Dans Le Rire, Bergson montre que l’artiste, plus détaché des besoins pratiques, perçoit la nuance unique des choses et nous aide à voir ce que l’habitude nous cachait."
+    }
   ],
   "sections": [
     {
-      "titre": "1. L'art entre imitation de la nature et invention de formes",
+      "titre": "1. L’art comme mimesis : le procès platonicien et la réhabilitation aristotélicienne",
       "explication_complete": [
-        "La question de l'origine et de la definition de l'art s'ouvre historiquement sur le concept mimetique. Dans l'Antiquite grecque, l'art (technè) est d'abord pense comme imitation (mimesis) de la nature. Pour Platon, cette imitation presente toutefois un probleme ontologique majeur : l'art s'eloigne de la verite. Si l'Idee (ou Forme intelligible) est la realite vraie, et que l'objet naturel n'en est que la copie sensible, l'oeuvre d'art executee par l'homme n'est que la copie d'une copie, soit une illusion eloignee de trois degres du vrai. Dans le livre X de La Republique, Platon critique ainsi le peintre ou le poete qui produisent des apparences trompeuses, flattant la partie passionnelle de l'ame plutot que la raison.",
-        "A l'inverse, Aristote rehabilite la mimesis dans sa Poetique. Loin d'etre une vaine supercherie, l'imitation est pour l'homme une tendance naturelle source de connaissance et de plaisir. Nous prenons plaisir a contempler des representations fideles d'objets meme repoussants dans la realite, car apprendre est un grand plaisir. L'art aristotelicien ne se borne pas a copier passivement le reel ; il le reinterprete, l'universalise et accomplit les virtualites que la nature n'a pas achevees. La tragedie, par exemple, opere une catharsis (purification des passions) par le biais de la representation dramatique.",
-        "Cependant, reduire l'art a la simple imitation revient a nier sa specificite creatrice. L'art ne se contente pas de dupliquer le monde visible. Avec l'emergence de la modernite esthetique, et plus nettement a partir du romantisme, l'artiste n'est plus considere comme un simple artisan habile reproduisant la nature, mais comme un createur qui fait advenir des mondes inedits. Comme le soutient Hegel dans ses Lecons d'esthetique, l'art est la manifestation sensible de l'Idee. Loin d'etre inferieur a la nature, l'art lui est superieur par son origine spirituelle : une oeuvre d'art, meme la plus modeste, possede un esprit, une vie interieure dont la nature depourvue de conscience est incapable."
+        "Dans l’Antiquité grecque, l’art (technè) n’est pas d’abord séparé du savoir-faire artisanal, et la représentation artistique se pense essentiellement sous le concept de mimesis, c’est-à-dire d’imitation de la nature. Toutefois, cette imitation fait immédiatement l’objet d’un conflit philosophique majeur entre Platon et Aristote. Au livre X de La République, Platon instruit un procès sévère contre les peintres et les poètes tragiques. Sa critique repose sur sa théorie des Idées : il existe trois degrés de réalité. Au sommet se trouve l’Idée (par exemple l’Idée du lit, unique et éternelle, œuvre de Dieu) ; au deuxième niveau se situe l’objet sensible fabriqué par l’artisan en prenant modèle sur l’Idée ; enfin, au troisième degré, le peintre ne reproduit même pas l’Idée, mais seulement l’apparence extérieure du lit matériel sous un certain angle.",
+        "L’œuvre d’art mimétique est donc, selon Platon, une copie de copie, un simulacre (phantasma) éloigné de trois degrés de la vérité ontologique. Plus grave encore, cette illusion a des effets moraux et politiques dangereux dans la cité : en imitant les pleurs, la colère ou les passions excessives des héros, le poète flatte la partie irrationnelle et désirante de l’âme au détriment de la raison (logos). C’est pourquoi Platon exclut les poètes imitateurs de la cité idéale, ne tolérant que les hymnes aux dieux et les éloges des hommes vertueux capables d’éduquer les citoyens.",
+        "Aristote, disciple de Platon, opère dans sa Poétique un renversement décisif qui réhabilite durablement la représentation artistique. Loin d’être une falsification méprisable, la mimesis est inscrite dans la nature humaine dès l’enfance : l’homme est le plus imitateur des animaux, et c’est par l’imitation qu’il acquiert ses premières connaissances. Aristote remarque que nous éprouvons un plaisir intellectuel à contempler la représentation fidèle d’objets pourtant pénibles ou repoussants dans la réalité, comme des cadavres ou des bêtes féroces, parce que reconnaître la forme représentée procure la joie d’apprendre.",
+        "De plus, chez Aristote, imiter ne signifie pas recopier servilement le réel particulier. Alors que l’historien raconte ce qui a eu lieu (le singulier), le poète tragique représente ce qui pourrait arriver selon la vraisemblance ou la nécessité : la poésie est donc « plus philosophique et plus noble que l’histoire » parce qu’elle vise l’universel. Enfin, loin d’empoisonner l’âme par les passions, la tragédie exerce une fonction thérapeutique appelée catharsis : en suscitant la terreur (phobos) et la pitié (eleos) dans l’espace protégé de la scène, elle purifie et apaise les passions excessives du spectateur."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "La mimesis antique",
-          "contenu": "L'imitation (mimesis) designe le rapport originel que l'art entretien avec la nature. Chez Platon, elle possede une valeur pejorative (copie illusoire). Chez Aristote, elle possede une valeur cognitive et cathartique."
+          "titre": "Les deux sens philosophiques de la mimesis",
+          "contenu": "Chez Platon (La République, X), la mimesis est une imitation illusoire, copie d’apparence éloignée du vrai et corruptrice de l’âme. Chez Aristote (Poétique), la mimesis est une recréation vraisemblable qui produit de la connaissance et réalise la catharsis (purification des passions)."
         },
         {
           "type": "EXEMPLE_RESOLU",
-          "titre": "Exemple de dissertation : L'art n'imite-t-il que la nature ?",
-          "contenu": "Probleme : Si l'art n'etait qu'imitation, il serait subordonne au reel et redondant. En quoi consiste alors le propre de la creation artistique ?",
-          "conclusion": "L'analyse doit montrer que l'art depasse la copie pour devenir production de sens et manifestation de la liberte humaine."
+          "titre": "Pourquoi un tableau représentant une scène tragique nous plaît-il ?",
+          "contenu": "Face à une toile illustrant la souffrance ou l’exil, comme certaines œuvres exposées à la Biennale de Dakar (Dak’Art), le spectateur n’éprouve pas une douleur brute, mais une émotion esthétique lucide. Selon Aristote, la médiation de la forme artistique met à distance le réel immédiat, transforme le choc en compréhension universelle et opère une catharsis."
         }
       ],
-      "formules": [
-        "Art = mimesis (imitation)",
-        "Art = production de l'Esprit (Hegel)"
-      ]
+      "formules": []
     },
     {
-      "titre": "2. Le genie artistique et la creation de regles",
+      "titre": "2. Le jugement esthétique et le génie créateur chez Kant",
       "explication_complete": [
-        "Si l'artiste n'imite pas mecaniquement la nature, d'ou vient la beaute de son oeuvre ? Comment nait l'originalite ? C'est a cette interrogation qu'Immanuel Kant repond dans sa Critique de la faculte de juger en introduisant le concept de genie. Le genie est defini par Kant comme le talent (don naturel) qui donne la regle a l'art. Puisque l'art ne peut etre enferme dans des regles academiques preetablies et mecaniques, c'est le genie qui, par sa production originale, fournit la regle nouvelle selon laquelle l'oeuvre se realise.",
-        "La caracteristique fondamentale du genie est l'originalite exemplaire. Une oeuvre de genie ne se contente pas d'etre bizarre ou extravagante ; elle doit servir de modele ou de norme pour d'autres creations. Le genie ne sait pas lui-meme comment il realise ses idees et ne peut formuler scientifiquement les preceptes de sa creation. En cela, la nature (entendue ici comme disposition innee) donne la regle a l'art a travers le sujet dote de genie. L'art se distingue ainsi radicalement de la science : la science s'apprend par des methodes et desdemonstrations transmissibles, tandis que l'art requiert un don innee inexplicable par de simples concepts.",
-        "Cette conception kantienne trouve un prolongement dans la reflexion sur l'originalite creatrice au Senegal et en Afrique. Les creations sculpturales traditionnelles (masques sereres, diolas ou dogons) ou l'art contemporain dakarois (exprime lors de la Biennale de Dakar) illustrent cette capacite a generer des formes symboliques profondes qui ne copient pas le monde physique, mais en traduisent la dimension spirituelle et cosmique."
-      ],
-      "encadres": [
-        {
-          "type": "REGLE",
-          "titre": "La definition du genie selon Kant",
-          "contenu": "Le genie est la disposition innée de l'esprit (ingenium) par le biais de laquelle la nature donne la regle a l'art."
-        },
-        {
-          "type": "ATTENTION",
-          "titre": "Confusion courante sur le genie",
-          "contenu": "Ne pas confondre l'habileté technique (qui s'apprend par l'exercice et l'application de regles) et le genie artistique (qui invente de nouvelles regles de creation)."
-        }
-      ],
-      "formules": [
-        "Genie = Originalite exemplaire + Incommunicabilite conceptuelle de la creation"
-      ]
-    },
-    {
-      "titre": "3. Le jugement de beau : du desinteressement a l'universalite",
-      "explication_complete": [
-        "Pour comprendre ce qu'est l'oeuvre d'art, Kant opere une distinction fondamentale entre le beau, l'agreable et l'utile. Le jugement de gout, qui evalue la beaute, possede des proprietes specifiques qui le separent de la simple appétence ou de l'utilite pratique.",
-        "Premirement, le beau est l'objet d'un plaisir desinteresse. Dire qu'un objet est agreable (comme un plat prepare a Dakar ou un fruit sucre), c'est eprouver un desir possessif et sensoriel lie a sa consommation ou a sa disparition. En revanche, contempler la beaute d'un paysage ou d'une oeuvre d'art ne vise aucune satisfaction des besoins biologiques ou des interets economiques. Le spectateur contemple l'objet pour lui-meme, dans une liberte a l'egard de toute utilite.",
-        "Deuxiemement, le beau plait universellement sans concept. Quand nous jugeons qu'une chose est belle, nous n'affirmons pas simplement une preference subjective du type 'cela me plait a moi', mais nous exigons l'assentiment d'autrui. Cette universalite ne repose pas sur une regle logique ou un concept rationnel, mais sur le libre jeu des facultes de l'imagination et de l'entendement qui s'accorde harmonieusement chez tous les sujets dotes de conscience.",
-        "Troisiemement, le beau se distingue de l'utile. L'utile est un moyen en vue d'une fin exterieure (un outil agricole ou un vehicule de transport a un objectif pratique). L'oeuvre d'art, selon la celebre formule de Kant, possede une 'finalite sans fin' : elle s'organise comme si elle avait un but, mais ce but ne se reduit a aucune utilite particuliere. C'est cette autonomie esthetique qui fonde la dignite de l'art face aux logiques marchandes et instrumentales de notre epoque."
+        "Avec Emmanuel Kant, dans la Critique de la faculté de juger (1790), la question de l’art cesse de se réduire à la conformité de l’œuvre à un modèle extérieur pour s’ancrer dans l’analyse du jugement de goût et de l’activité créatrice. Kant commence par opérer une triple distinction capitale entre l’agréable, le bon (ou l’utile) et le beau. L’agréable est ce qui plaît immédiatement aux sens dans la sensation : il est strictement subjectif, relatif aux inclinations individuelles et lié au désir de consommation (« à chacun son goût » pour un plat ou une boisson). Le bon ou l’utile suppose toujours un concept préalable et une finalité extérieure : un outil est bon s’il remplit efficacement sa fonction, une action est bonne si elle se conforme à la loi morale.",
+        "Le beau, en revanche, relève d’une satisfaction entièrement désintéressée : contempler une œuvre d’art ou un coucher de soleil sur la corniche de Dakar ne suppose aucun désir de posséder, de consommer ou d’utiliser l’objet. De cette gratuité découle le paradoxe célèbre de l’esthétique kantienne : « Est beau ce qui plaît universellement sans concept. » Bien que le jugement esthétique soit subjectif (il naît d’un sentiment de plaisir issu du libre jeu harmonieux de l’imagination et de l’entendement), celui qui dit « ceci est beau » ne dit pas simplement « cela me plaît à moi » ; il revendique l’adhésion potentielle de tout autre sujet humain, sans pouvoir pour autant prouver la beauté par un raisonnement logique.",
+        "Sur le plan de la production, Kant distingue rigoureusement l’art libre (les beaux-arts) du métier (l’artisanat) et de la science. L’artisan exécute un travail mercenaire en suivant des règles préétablies pour obtenir un salaire et produire un objet utile ; le savant découvre des lois déjà présentes dans la nature et peut expliquer méthodiquement la démarche de sa découverte. L’artiste authentique, au contraire, crée par génie. Kant définit le génie comme « le talent (don naturel) qui donne ses règles à l’art ».",
+        "Le génie n’est pas un caprice dépourvu de discipline, mais une puissance d’originalité exemplaire : il n’imite pas servilement les recettes du passé, il invente des formes inédites qui deviennent à leur tour des modèles inspirants pour d’autres créateurs. L’artiste lui-même ne peut pas réduire son œuvre à un mode d’emploi mécanique. Ainsi, la représentation artistique échappe définitivement à la simple copie technique : elle est l’acte par lequel la liberté humaine fait surgir un sens neuf dans la matière."
       ],
       "encadres": [
         {
           "type": "METHODE",
-          "titre": "Analyser une citation sur l'art",
-          "contenu": "Face a une citation de Kant ou Hegel, commencez par definir les termes cles (desinteressement, universel, finalite sans fin) avant d'illustrer par un exemple precis d'oeuvre d'art."
+          "titre": "Mobiliser les distinctions kantiennes en dissertation",
+          "contenu": "Pour éviter le relativisme banal (« les goûts et les couleurs ne se discutent pas »), distinguez toujours le goût des sens (l’agréable, purement privé) du goût de réflexion (le beau, qui vise une universalité partageable et fonde le dialogue critique autour des œuvres)."
         },
         {
-          "type": "REGLE",
-          "titre": "La triple distinction kantienne",
-          "contenu": "- L'agreable : lie a l'interet et aux sens (subjectif).\n- L'utile : lie a une fin pratique (instrumental).\n- Le beau : desinteresse, universel et sans fin conceptuelle."
+          "type": "ATTENTION",
+          "titre": "Ne pas confondre génie et absence totale de travail",
+          "contenu": "Si Kant voit dans le génie un don naturel qui crée ses propres règles, il précise aussi que le génie sans formation technique ni goût discipliné ne produit que des extravagances. Nietzsche, dans Humain, trop humain, rappellera encore plus fortement que le prétendu « génie » est le fruit d’un long labeur et de multiples esquisses."
         }
       ],
-      "formules": [
-        "Beau = Plaisir desinteresse + Universalite sans concept + Finalite sans fin"
-      ]
+      "formules": []
+    },
+    {
+      "titre": "3. L’art comme manifestation sensible de l’Idée et expression de l’Esprit (Hegel)",
+      "explication_complete": [
+        "Au XIXe siècle, Georg Wilhelm Friedrich Hegel propose dans ses Cours d’esthétique une critique décisive de la théorie de l’imitation. Si le but de l’art était seulement de copier la nature, l’art serait une entreprise superflue et nécessairement inférieure à son modèle : un oiseau peint ne chantera jamais comme un oiseau vivant, et un portrait ne remplacera jamais la présence réelle d’un être humain. À quoi bon s’efforcer péniblement de fabriquer un double imparfait de ce qui existe déjà en abondance dans le monde naturel ? Hegel répond que la beauté artistique n’est pas inférieure, mais radicalement supérieure à la beauté naturelle.",
+        "En effet, la beauté naturelle est inconsciente d’elle-même, contingente et éphémère ; la beauté artistique, au contraire, est « née et renée de l’esprit ». Dans l’œuvre d’art, la matière brute (pierre, bois, pigments, sons, mots) est travaillée, transfigurée et pénétrée par la conscience humaine. Hegel définit ainsi le beau artistique comme « la manifestation sensible de l’Idée ». Par l’art, l’humanité ne se contente pas d’observer le monde extérieur : elle se donne une image d’elle-même, extériorise ses aspirations profondes et prend conscience de sa propre liberté.",
+        "Pour illustrer ce besoin anthropologique de l’art, Hegel donne l’exemple célèbre du petit garçon qui jette des pierres dans une rivière et admire avec fascination les cercles qui se forment à la surface de l’eau. Ce geste apparemment anodin manifeste le désir humain d’imprimer sa marque sur les choses extérieures afin de s’y reconnaître. De la même manière, l’homme transforme la matière par la sculpture, la peinture ou la musique pour dépouiller le monde de son étrangeté froide et le rendre habitable pour l’esprit.",
+        "Dès lors, la représentation artistique possède une vérité historique et spirituelle propre. Un masque rituel casamançais, une fresque murale de Dakar ou une tragédie grecque ne cherchent pas à copier exactement l’anatomie extérieure : ils traduisent dans une forme sensible la vision du monde, les valeurs sacrées et la conscience de soi d’un peuple à une époque donnée. L’art est donc l’un des grands chemins par lesquels l’Esprit accède à la vérité de lui-même, avant la religion et la philosophie."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Formule clé de l’esthétique hégélienne",
+          "contenu": "Pour Hegel, le beau artistique est « la manifestation sensible de l’Idée » : supérieur au beau naturel car produit par la liberté consciente, l’art permet à l’homme de se reconnaître dans la matière transformée."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "La stylisation dans la sculpture africaine face à la mimesis",
+          "contenu": "Dans la statuaire traditionnelle d’Afrique de l’Ouest (masques diolas, statuettes dogons ou sénoufos), les proportions ne sont pas réalistes au sens photographique : la tête ou le regard sont volontairement amplifiés. Loin d’une maladresse technique, cette stylisation exprime une idée spirituelle (la sagesse, la force vitale), confirmant la thèse hégélienne selon laquelle l’art rend l’invisible visible."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "4. L’art nous éloigne-t-il du réel ou nous le révèle-t-il ? (Bergson, Nietzsche, Senghor)",
+      "explication_complete": [
+        "Une objection tenace accompagne l’histoire de l’esthétique : si l’art n’est pas une copie exacte du réel et relève de l’imagination, ne risque-t-il pas de nous enfermer dans le rêve, l’évasion et l’illusion ? Henri Bergson apporte une réponse lumineuse dans Le Rire en renversant complètement la perspective commune. Selon lui, ce n’est pas l’artiste qui vit dans l’illusion, mais l’homme ordinaire absorbé par les nécessités pratiques de la vie quotidienne. Pour agir efficacement, notre perception sélectionne uniquement ce qui nous est utile et plaque sur les choses des étiquettes générales et anonymes : nous ne voyons plus vraiment cet arbre précis ni ce visage singulier, nous lisons des catégories abstraites.",
+        "Un voile épais s’interpose ainsi entre la nature et nous, et même entre nous et notre propre conscience. Or, l’artiste possède par tempérament un détachement naturel à l’égard de l’action utilitaire. N’étant pas prisonnier du besoin immédiat, il perçoit le réel pour lui-même, dans sa nuance irremplaçable et sa durée vivante. L’art a donc pour mission essentielle de « soulever le voile » : le peintre, le romancier ou le musicien nous rendent sensibles à des couleurs, des émotions et des vérités intérieures qui étaient déjà là, mais que notre regard distrait ne savait pas voir.",
+        "Cette capacité révélatrice de l’art rejoint la formule célèbre du peintre Paul Klee : « L’art ne reproduit pas le visible, il rend visible. » Friedrich Nietzsche pousse cette réflexion sur le plan existentiel dans La Naissance de la tragédie et ses fragments posthumes : face au caractère parfois absurde, tragique ou douloureux de l’existence, l’art est le grand stimulant de la vie. « Nous avons l’art pour ne pas mourir de la vérité », écrit-il, soulignant que la transfiguration artistique donne à la vie la force d’être affirmée dans sa splendeur tragique plutôt que fuie dans le nihilisme.",
+        "Dans le contexte africain et sénégalais, Léopold Sédar Senghor montre dans son esthétique négro-africaine (notamment dans Liberté I : Négritude et humanisme) que la représentation artistique n’est jamais une froide copie extérieure (un simple « calque » du réel), mais une « image analogique » et rythmée qui saisit la force vitale sous-jacente aux apparences. Que l’on songe aux tapisseries de la Manufacture nationale de Thiès, aux peintures de l’École de Dakar (Papa Ibra Tall, Iba Ndiaye) ou au cinéma d’Ousmane Sembène, l’œuvre d’art ne fuit pas le réel : elle le condense, l’interroge et le donne à penser avec une intensité que le regard ordinaire ignore."
+      ],
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "Articuler l’axe « illusion vs révélation » au Bac",
+          "contenu": "Dans un sujet demandant si l’art nous détourne de la réalité, évitez de répondre par un simple « oui » ou « non ». Montrez d’abord la critique de l’illusion (Platon, évasion esthétique), puis démontrez que le détour par la fiction et le style est précisément ce qui révèle la vérité profonde du réel (Aristote, Hegel, Bergson, Senghor)."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Distinguer vérité scientifique et vérité artistique",
+          "contenu": "Dire que l’art révèle une vérité ne signifie pas qu’il fonctionne comme une science. La science vise l’objectivité universelle par des lois et des preuves ; l’art vise une vérité sensible, symbolique et existentielle qui s’éprouve dans la rencontre avec une œuvre singulière."
+        }
+      ],
+      "formules": []
     }
   ],
   "exercices": [
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Identification des registres esthetiques",
-      "enonce": "Classez les elements suivants selon la categorisation kantienne (Agreable, Utile, Beau) en justifiant brievement pour chacun : 1. Une pirogue traditionnelle peinte a Saint-Louis servant a la peche en mer. 2. Un plat de Thieboudienne bien epice. 3. Une symphonie de Beethoven ou un poeme de Leopold Sedar Senghor.",
+      "titre": "Distinguer le beau, l’agréable et l’utile selon Kant",
+      "enonce": "Classez les quatre situations suivantes selon les catégories kantiennes (agréable, utile/bon, beau) et justifiez brièvement chaque classement : (a) Apprécier la fraîcheur d’un jus de bissap glacé par une journée de chaleur ; (b) Juger qu’une pirogue est bien construite parce qu’elle résiste aux vagues ; (c) Contempler en silence une tapisserie de Papa Ibra Tall sans vouloir l’acheter ; (d) Admirer l’équilibre formel d’un pont tout en oubliant sa fonction de circulation.",
       "corrige_etapes": [
-        "1. La pirogue de peche releve d'abord de l'utile car elle repond a une fin pratique (la peche economique), bien que sa decoration puisse acceder a la beaute.",
-        "2. Le plat de Thieboudienne releve de l'agreable car il procure une satisfaction sensorielle immediate liee a la satisfaction d'un besoin biologique (l'appetit) et depend du gout subjectif.",
-        "3. La symphonie ou le poeme releve du beau car sa contemplation procure un plaisir desinteresse, universel et affranchi de toute utilite materielle directe."
+        "1. Situation (a) — L’agréable : le plaisir provient directement de la satisfaction sensorielle et physiologique (la soif). Il est intéressé, lié à la consommation et purement subjectif.",
+        "2. Situation (b) — L’utile / le bon : le jugement dépend d’un concept de finalité extérieure (naviguer en sécurité). La pirogue est évaluée comme moyen en vue d’une fin pratique.",
+        "3. Situation (c) — Le beau : la contemplation est désintéressée (absence de désir de possession ou d’usage) et repose sur le libre jeu de la sensibilité et de l’esprit devant la forme.",
+        "4. Situation (d) — Le beau (finalité sans fin) : dès que le spectateur suspend la considération technique de l’utilité pour contempler la pure harmonie des lignes, le jugement devient esthétique et prétend à une universalité sans concept."
       ],
       "necessite_schema": false
     },
     {
       "numero": 2,
-      "type": "Approfondissement",
-      "titre": "L'art et la technique au Senegal",
-      "enonce": "Dans quelle mesure l'artisanat d'art (comme la vannerie ou la sculpture sur bois des artisans de l'ile de Fadial ou de Dakar) se distingue-t-il de l'oeuvre d'art pure selon les criteres de Kant ?",
+      "type": "Application",
+      "titre": "Comparer la mimesis chez Platon et chez Aristote",
+      "enonce": "En vous appuyant sur le livre X de La République de Platon et sur la Poétique d’Aristote, construisez un tableau comparatif argumenté selon trois critères : le statut ontologique de l’œuvre d’art, son rapport à la connaissance et son effet psychologique sur le spectateur.",
       "corrige_etapes": [
-        "Definir l'artisanat : activite technique regie par des normes preetablies en vue de produire un objet a la fois utile et beau.",
-        "Confronter a la definition de l'oeuvre d'art : l'art pur requiert le genie et une finalite sans fin, sans attachement utilitaire strict.",
-        "Montrer la zone de flou : l'objet artisanal africain porte souvent une charge spirituelle et esthetique qui depasse sa simple fonction utilitaire, accedant ainsi au statut d'oeuvre d'art."
+        "1. Statut ontologique : pour Platon, l’œuvre d’art est un simulacre, copie de la copie sensible, située à trois degrés de l’Idée vraie. Pour Aristote, elle est une recréation autonome du réel selon le vraisemblable et le nécessaire.",
+        "2. Rapport à la connaissance : pour Platon, l’artiste ignore l’essence de ce qu’il représente et trompe l’intelligence. Pour Aristote, l’imitation est un mode naturel d’apprentissage qui dégage l’universel (la poésie est plus philosophique que l’histoire).",
+        "3. Effet psychologique : pour Platon, l’art nourrit les passions irrationnelles et affaiblit la maîtrise rationnelle de soi. Pour Aristote, la représentation tragique opère une catharsis, c’est-à-dire une purification et une régulation des passions par la pitié et la terreur."
       ],
       "necessite_schema": false
     },
     {
       "numero": 3,
-      "type": "Sujet_Examen",
-      "titre": "Dissertation philosophique : L'art nous eloigne-t-il de la realite ?",
-      "enonce": "Redigez l'introduction et le plan detaille d'une dissertation portant sur le sujet : L'art nous eloigne-t-il de la realite ?",
+      "type": "Approfondissement",
+      "titre": "Analyse de concept : artisanat, technique et création artistique",
+      "enonce": "Un logiciel d’intelligence artificielle ou un artisan très habile capable de reproduire parfaitement un tableau célèbre fait-il œuvre d’artiste ? Répondez de manière structurée en mobilisant Kant et Hegel.",
       "corrige_etapes": [
-        "Amenee : Constat de la production artistique qui semble fabriquer des images fictives ou des apparences.",
-        "Problematique : L'art est-il une evasion sterile loin du monde reel (illusion) ou une revelation superieure de la verite de ce meme monde ?",
-        "Plan en trois parties : I. L'art comme imitation illusoire et eloignement du vrai (Platon). II. L'art comme revelation de la realite profonde et de l'Esprit (Hegel, Heidegger). III. L'art comme creation d'une realite autonome et inedite par le genie."
+        "1. Poser la distinction entre exécution technique et création : l’artisan ou l’algorithme applique des règles déjà connues ou recombine des modèles existants en vue d’un résultat calculé.",
+        "2. Mobiliser Kant : l’art véritable suppose le génie, c’est-à-dire une liberté originale qui invente ses propres règles et produit un sens exemplaire non réductible à un procédé mécanique.",
+        "3. Mobiliser Hegel : l’œuvre d’art est la manifestation d’une conscience spirituelle vivante. Une machine dépourvue d’intériorité, de vécu et de liberté peut imiter des formes extérieures, mais elle ne manifeste aucune expérience humaine vécue.",
+        "4. Nuancer : la maîtrise technique (technè) demeure toutefois indispensable à l’artiste comme instrument au service de sa vision, mais elle ne suffit jamais à elle seule à fonder l’œuvre d’art."
       ],
       "necessite_schema": false
     },
     {
       "numero": 4,
-      "type": "Application",
-      "titre": "Commentaire de texte philosophique",
-      "enonce": "Expliquez l'idee principale du texte suivant extrait de Kant : 'Le beau est ce qui plait universellement sans concept.'",
+      "type": "Approfondissement",
+      "titre": "Expliquer une formule philosophique : Bergson et le voile de l’habitude",
+      "enonce": "Expliquez et discutez cette thèse d’Henri Bergson (Le Rire) : « L’art n’a d’autre objet que d’écarter les symboles pratiquement utiles, les généralités conventionnellement et socialement acceptées, enfin tout ce qui nous masque la réalité, pour nous mettre face à face avec la réalité même. »",
       "corrige_etapes": [
-        "Identifier la source et le concept central : Immanuel Kant, Critique de la faculte de juger, definition du jugement de gout.",
-        "Expliquer l'absence de concept : un jugement de beaute ne s'appuie pas sur une demonstration rationnelle ou une regle logique.",
-        "Expliquer l'universalite : malgre cette absence de concept, le sujet s'attend a ce que le spectateur partage son approbation esthetique en vertu de l'harmonie des facultes humaines."
+        "1. Identifier le paradoxe : le sens commun associe l’art à l’imaginaire et la vie quotidienne au réel ; Bergson soutient exactement l’inverse.",
+        "2. Expliquer la thèse : notre perception ordinaire est utilitaire et sélective. Nous ne voyons pas les choses dans leur singularité, mais à travers des étiquettes sociales utiles à l’action.",
+        "3. Montrer le rôle de l’artiste : grâce à son détachement pratique, l’artiste perçoit la nuance unique d’un visage, d’un paysage ou d’une émotion et nous la rend visible par son œuvre.",
+        "4. Discuter les limites : l’art ne révèle pas seulement une réalité déjà donnée ; il invente aussi des formes nouvelles (art abstrait, musique pure, surréalisme) qui enrichissent le réel plus qu’elles ne le dévoilent."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "Dissertation type BAC Sénégal : L’art nous éloigne-t-il de la réalité ?",
+      "enonce": "Sujet de dissertation (BAC L/S Sénégal) : « L’art nous éloigne-t-il de la réalité ? » Vous construirez une dissertation complète comportant introduction, développement en trois parties avec transitions et conclusion.",
+      "corrige_etapes": [
+        "INTRODUCTION — Accroche : Devant une toile surréaliste ou un film de fiction, le spectateur semble quitter le monde concret pour entrer dans un univers inventé. Définition et paradoxe : L’art, activité créatrice de formes sensibles belles, paraît s’opposer à la réalité, entendue comme ce qui existe objectivement hors de notre imagination. Pourtant, les plus grandes œuvres nous touchent justement parce qu’elles nous paraissent profondément vraies. Problématique : L’art est-il un simple refuge illusoire qui nous détourne du monde réel, ou constitue-t-il au contraire un détour privilégié pour en révéler le sens profond ? Annonce du plan : Nous verrons d’abord en quoi l’art semble nous éloigner du réel par l’illusion et la fiction ; nous montrerons ensuite qu’il opère en vérité un dévoilement plus aigu de la réalité ; nous établirons enfin que l’art ne se borne ni à fuir ni à copier le réel, mais qu’il le transforme et l’enrichit.",
+        "PARTIE I — L’art comme mise à distance et illusion face au réel : 1) La critique ontologique de Platon (La République, X) : l’art mimétique est une copie de copie, un simulacre qui séduit les sens et détourne l’âme de la vérité intelligible. 2) La rupture avec le monde utilitaire : l’œuvre d’art suspend les exigences pratiques (Kant, contemplation désintéressée) et invente des mondes imaginaires qui peuvent servir de divertissement ou d’évasion hors des conflits réels. Transition : Mais cet écart par rapport au réel immédiat est-il nécessairement une fuite aveugle, ou n’est-il pas la condition même d’une vision plus lucide ?",
+        "PARTIE II — L’art comme révélation et approfondissement de la réalité : 1) La réhabilitation aristotélicienne (Poétique) : par la mimesis créatrice, la tragédie dégage l’universel caché sous les faits particuliers et éclaire la condition humaine. 2) Bergson (Le Rire) : c’est la vie utilitaire qui nous masque le réel sous des clichés ; l’artiste soulève le voile de l’habitude et nous fait rencontrer la singularité vivante du monde. 3) Exemples : le cinéma réaliste d’Ousmane Sembène (Le Mandat, Xala) ou la peinture sociale révèlent des vérités politiques et humaines que les discours ordinaires dissimulent. Transition : Toutefois, si l’art ne se contente pas de décrire le réel existant, n’ajoute-t-il pas au monde une réalité nouvelle qui n’existait pas avant lui ?",
+        "PARTIE III — L’art comme transfiguration et création d’une réalité humaine supérieure : 1) Hegel (Esthétique) : l’art est la manifestation sensible de l’Idée ; il spiritualise la matière et crée un monde proprement humain supérieur à la nature brute. 2) Nietzsche et Senghor : loin d’être une fuite, l’art transfigure le réel par le style et le rythme, rendant la vie intelligible et digne d’être vécue (image analogique chez Senghor, affirmation tragique chez Nietzsche). L’artiste réinvente notre manière d’habiter le réel.",
+        "CONCLUSION — Bilan : Si l’art s’écarte effectivement de la réalité triviale et utilitaire, cet éloignement apparent n’est pas une tromperie stérile. Réponse finale : En suspendant nos automatismes, l’œuvre d’art nous ramène à une réalité plus dense, à la fois dévoilée et recréée par la liberté humaine. Ouverture : C’est cette puissance de dévoilement et de recréation qui fonde la valeur sociale et critique de l’art dans la cité."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Commentaire de texte philosophique type BAC : Hegel, Esthétique",
+      "enonce": "Dégagez l’intérêt philosophique du texte suivant en procédant à son étude ordonnée : « En quoi l’homme a-t-il besoin de produire des œuvres d’art ? [...] Le besoin général et absolu d’où dérive l’art trouve son origine dans le fait que l’homme est une conscience pensante, c’est-à-dire qu’il tire de lui-même et pose pour soi ce qu’il est et en général ce qui est. Les choses de la nature n’existent qu’immédiatement et d’une seule façon, tandis que l’homme, en tant qu’esprit, se redouble : il est d’abord au même titre que les choses de la nature, mais ensuite il est aussi pour soi, il se contemple, se représente à lui-même, pense, et c’est seulement par cet être-pour-soi actif qu’il est esprit. » — G. W. F. Hegel, Cours d’esthétique.",
+      "corrige_etapes": [
+        "INTRODUCTION — Présentation : Dans cet extrait des Cours d’esthétique, Hegel interroge l’origine anthropologique et spirituelle du besoin d’art. Thème et problème : Pourquoi l’être humain, contrairement aux autres êtres naturels, éprouve-t-il la nécessité de créer des œuvres d’art alors qu’elles ne servent pas à sa survie biologique ? Thèse de l’auteur : L’art naît du fait que l’homme est un esprit conscient qui a besoin de se redoubler et de se contempler lui-même dans ses productions extérieures. Structure du texte : 1) Position de la question du besoin d’art et réponse de principe par la conscience pensante ; 2) Opposition ontologique entre l’existence immédiate des choses naturelles et le redoublement réflexif de l’homme comme esprit.",
+        "ÉTUDE ORDONNÉE — 1er mouvement (Le besoin d’art enraciné dans la conscience pensante) : Hegel refuse d’expliquer l’art par un simple passe-temps ou par un instinct d’imitation. Il parle d’un « besoin général et absolu », universel à toute l’humanité. L’homme ne se contente pas de vivre : comme « conscience pensante », il doit « tirer de lui-même » (extérioriser) et « poser pour soi » (rendre explicite et conscient) ce qu’il est. L’art répond à cette exigence de connaissance de soi.",
+        "ÉTUDE ORDONNÉE — 2e mouvement (Choses de la nature vs redoublement de l’esprit) : Une pierre ou un arbre existent « immédiatement et d’une seule façon » : ils sont en soi, sans recul réflexif. L’homme existe doublement : d’une part comme corps naturel soumis aux lois physiques, d’autre part « pour soi » par la pensée et la représentation. L’activité artistique est l’un des lieux privilégiés de cet « être-pour-soi actif » : en sculptant, peignant ou écrivant, l’homme se regarde dans le miroir de son œuvre.",
+        "INTÉRÊT PHILOSOPHIQUE ET DISCUSSION — Valeur de la thèse : Hegel arrache l’art à la gratuité frivole et à la copie servile (critique de la mimesis) pour en faire une conquête essentielle de la liberté et de la conscience de soi. Limites et confrontation : On peut toutefois confronter cet intellectualisme hégélien à Nietzsche (qui insiste sur la dimension corporelle, pulsionnelle et dionysiaque de l’art) ou à Freud (qui montre que l’œuvre exprime aussi des désirs inconscients que la conscience ne maîtrise pas totalement). De même, la beauté naturelle ne reste-t-elle pas une source d’émerveillement irréductible (Kant) ?",
+        "CONCLUSION — En montrant que l’art est inscrit dans le mouvement même de l’esprit humain qui cherche à se connaître, Hegel établit la dignité philosophique des œuvres d’art : elles ne sont pas un luxe superflu, mais la preuve visible que l’homme n’est pas une simple chose de la nature."
       ],
       "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "Selon Platon, quel est le statut de l'imitation artistique ?",
+      "question": "Dans le livre X de La République, à quel degré de la réalité Platon situe-t-il l’œuvre du peintre ?",
       "options": [
-        "Une connaissance superieure de la verite",
-        "Une illusion eloignee de l'Idee vraie",
-        "La creation d'un monde spirituel autonome",
-        "Une technique scientifique exacte"
-      ],
-      "correctIndex": 1,
-      "explanation": "Pour Platon, l'art est imitation de seconde main, eloignee de trois degres de la verite intelligible des Idees."
-    },
-    {
-      "question": "Comment Kant definit-il le genie ?",
-      "options": [
-        "La capacite d'apprendre des regles rigoureuses par le travail",
-        "Le talent naturel qui donne la regle a l'art",
-        "L'habilete technique de l'artisan d'art",
-        "La volonte de reproduire fidelement la nature"
-      ],
-      "correctIndex": 1,
-      "explanation": "Le genie est le don inné par lequel la nature donne la regle a l'art, creant ainsi des oeuvres originales et exemplaires."
-    },
-    {
-      "question": "Qu'est-ce qui caracterise principalement le plaisir esthetique du beau selon Kant ?",
-      "options": [
-        "Il est interesse et lie a la possession",
-        "Il depend de l'utilite pratique de l'objet",
-        "Il est desinteresse et universel",
-        "Il est purement subjectif et sans exigence d'partage"
+        "Au premier degré, à égalité avec l’Idée éternelle.",
+        "Au deuxième degré, au même niveau que l’objet fabriqué par l’artisan.",
+        "Au troisième degré, comme copie d’une copie sensible.",
+        "En dehors de toute réalité, dans le néant absolu."
       ],
       "correctIndex": 2,
-      "explanation": "Le beau procure un plaisir desinteresse (sans recherche d'utilite ni de satisfaction appetitive) et pretend a l'universalite."
+      "explanation": "Chez Platon, l’Idée est au 1er degré, l’objet sensible fabriqué par l’artisan au 2e degré, et la peinture imitative au 3e degré."
     },
     {
-      "question": "Quelle est la position d'Aristote vis-a-vis de la mimesis par rapport a Platon ?",
+      "question": "Que désigne le terme grec « catharsis » dans la Poétique d’Aristote ?",
       "options": [
-        "Il rejette totalement l'imitation",
-        "Il considere l'imitation comme source de connaissance et de plaisir",
-        "Il assimile l'art a un mensonge absolu",
-        "Il refuse toute distinction entre art et science"
+        "La destruction des œuvres d’art jugées immorales par la cité.",
+        "La purification des passions (pitié et terreur) opérée par la représentation tragique.",
+        "La copie mathématiquement exacte des proportions du corps humain.",
+        "L’inspiration divine qui prive le poète de sa raison."
       ],
       "correctIndex": 1,
-      "explanation": "Aristote rehabilite l'imitation comme une activite naturelle propre a l'homme et source d'apprentissage et de catharsis."
+      "explanation": "La catharsis désigne l’épuration et l’apaisement des passions chez le spectateur grâce à la mise à distance tragique."
     },
     {
-      "question": "Selon Hegel, que manifeste l'oeuvre d'art ?",
+      "question": "Pourquoi Aristote affirme-t-il que la poésie est « plus philosophique que l’histoire » ?",
       "options": [
-        "La beaute brute de la nature materielle",
-        "La manifestation sensible de l'Idee (ou de l'Esprit)",
-        "Les lois mecaniques de la physique",
-        "Le desir utilitaire de l'homme"
+        "Parce que la poésie raconte uniquement des faits archivés et datés.",
+        "Parce que la poésie vise le vraisemblable et l’universel, tandis que l’histoire relate le particulier.",
+        "Parce que les poètes sont toujours des philosophes professionnels.",
+        "Parce que l’histoire est interdite dans la cité grecque."
       ],
       "correctIndex": 1,
-      "explanation": "Pour Hegel, l'art a pour fonction de rendre perceptible l'Esprit ou l'Idee sous une forme sensible."
+      "explanation": "L’histoire dit ce qui est arrivé à tel individu précis ; la poésie dit ce qui pourrait arriver selon la vraisemblance, atteignant ainsi l’universel."
     },
     {
-      "question": "Que signifie l'expression kantienne 'finalite sans fin' appliquee a l'art ?",
+      "question": "Dans la Critique de la faculté de juger, quelle formule résume la définition kantienne du beau ?",
       "options": [
-        "L'oeuvre est inutile et ratee",
-        "L'oeuvre est ordonnee comme si elle avait un but, mais sans repondre a une utilite particuliere",
-        "L'artiste n'a aucun projet en creant",
-        "L'art vise exclusivement la finalite economique"
+        "Est beau ce qui est utile à la survie biologique.",
+        "Est beau ce qui plaît universellement sans concept.",
+        "Est beau ce qui procure le maximum de plaisir sensoriel immédiat.",
+        "Est beau ce qui imite fidèlement la photographie."
       ],
       "correctIndex": 1,
-      "explanation": "La finalite sans fin exprime l'autonomie de l'oeuvre d'art qui possede une structure interne organisee sans servir d'instrument utilitaire."
+      "explanation": "Kant définit le beau comme une satisfaction désintéressée qui prétend à l’universalité sans reposer sur une démonstration conceptuelle."
+    },
+    {
+      "question": "Quelle différence essentielle Kant établit-il entre l’agréable et le beau ?",
+      "options": [
+        "L’agréable est universel tandis que le beau est strictement individuel.",
+        "L’agréable relève d’une satisfaction intéressée des sens, le beau d’une contemplation désintéressée.",
+        "Il n’existe aucune différence entre les deux notions.",
+        "L’agréable concerne uniquement la musique, le beau uniquement la peinture."
+      ],
+      "correctIndex": 1,
+      "explanation": "L’agréable engage un intérêt sensible et ne vaut que pour le sujet qui le ressent ; le beau est désintéressé et communicable universellement."
+    },
+    {
+      "question": "Comment Kant définit-il le génie artistique ?",
+      "options": [
+        "La capacité d’appliquer mécaniquement les règles scolaires héritées du passé.",
+        "Le talent (don naturel) qui donne ses règles à l’art.",
+        "L’habileté commerciale permettant de vendre cher une œuvre.",
+        "La mémoire encyclopédique des œuvres des musées."
+      ],
+      "correctIndex": 1,
+      "explanation": "Le génie selon Kant est une disposition innée par laquelle la nature donne ses règles à l’art, produisant une originalité exemplaire."
+    },
+    {
+      "question": "Pour Hegel, pourquoi le beau artistique est-il supérieur au beau naturel ?",
+      "options": [
+        "Parce que la nature est toujours laide et chaotique.",
+        "Parce que le beau artistique est produit par la conscience et la liberté de l’Esprit.",
+        "Parce que les œuvres d’art durent éternellement sans s’user.",
+        "Parce que l’artiste maîtrise mieux la physique que la nature."
+      ],
+      "correctIndex": 1,
+      "explanation": "Chez Hegel, le beau artistique est « né et rené de l’esprit » : il manifeste la conscience de soi et la liberté humaine."
+    },
+    {
+      "question": "Que signifie la formule hégélienne selon laquelle l’art est « la manifestation sensible de l’Idée » ?",
+      "options": [
+        "L’art rend perceptible dans une forme matérielle une vérité spirituelle.",
+        "L’art doit abandonner toute matière pour devenir un traité abstrait.",
+        "Les idées n’existent que dans les musées d’art moderne.",
+        "L’art est une illusion créée par les sens contre la raison."
+      ],
+      "correctIndex": 0,
+      "explanation": "Dans l’œuvre d’art, l’Idée (le contenu spirituel) s’incarne adéquatement dans une forme sensible (pierre, couleur, son, langage)."
+    },
+    {
+      "question": "Selon Bergson dans Le Rire, qu’est-ce qui nous empêche ordinairement de percevoir le réel dans sa richesse ?",
+      "options": [
+        "Le manque d’appareils optiques perfectionnés.",
+        "Les nécessités pratiques et les étiquettes utilitaires de la vie quotidienne.",
+        "L’excès d’imagination propre à tous les êtres humains.",
+        "L’influence des philosophes rationalistes."
+      ],
+      "correctIndex": 1,
+      "explanation": "Notre perception ordinaire est orientée vers l’action utile ; elle simplifie le réel en catégories générales qui nous masquent sa singularité."
+    },
+    {
+      "question": "Quel sens a la célèbre phrase de Paul Klee : « L’art ne reproduit pas le visible, il rend visible » ?",
+      "options": [
+        "L’art doit être interdit aux personnes qui peignent des paysages.",
+        "L’art ne se limite pas à copier les apparences ; il dévoile des dimensions invisibles du réel.",
+        "Seule la peinture réaliste mérite le nom d’art.",
+        "L’artiste doit travailler dans l’obscurité totale."
+      ],
+      "correctIndex": 1,
+      "explanation": "Cette formule rompt avec la mimesis servile : l’œuvre révèle des forces, des émotions ou des structures cachées du réel."
+    },
+    {
+      "question": "Comment Léopold Sédar Senghor caractérise-t-il l’image dans l’esthétique négro-africaine ?",
+      "options": [
+        "Comme un calque photographique froid et géométrique.",
+        "Comme une image analogique et rythmée qui exprime la force vitale.",
+        "Comme un simple divertissement sans rapport avec le sens ou la communauté.",
+        "Comme une copie inférieure des canons de la Renaissance européenne."
+      ],
+      "correctIndex": 1,
+      "explanation": "Senghor montre que l’art négro-africain privilégie l’image-symbole et le rythme pour saisir la dynamique vitale sous les apparences."
+    },
+    {
+      "question": "Quelle critique Nietzsche adresse-t-il au mythe romantique du génie inspiré sans effort ?",
+      "options": [
+        "Il nie totalement l’existence des artistes.",
+        "Il rappelle que le génie est le résultat d’un travail acharné, d’essais et d’erreurs patients.",
+        "Il affirme que la beauté dépend uniquement des lois de l’État.",
+        "Il soutient que seul l’artisanat mérite le titre d’art."
+      ],
+      "correctIndex": 1,
+      "explanation": "Dans Humain, trop humain, Nietzsche démystifie le « miracle » du génie en montrant l’activité incessante, la sélection et le labeur de l’artiste."
     }
   ],
   "fiche_memo": [
-    "L'art comme mimesis : opposition entre Platon (l'art est illusion) et Aristote (l'art est source de connaissance et catharsis).",
-    "Le genie selon Kant : talent inné qui invente les regles de la creation artistique de maniere originale et exemplaire.",
-    "Le beau vs l'agreable : l'agreable depend du desir et de l'interet subjectif ; le beau procure un plaisir desinteresse.",
-    "Le beau vs l'utile : l'utile est un moyen en vue d'une fin pratique ; le beau presente une finalite sans fin.",
-    "L'universalite du jugement de beau : le sujet jugeant reclame l'adhesion d'autrui sans pouvoir s'appuyer sur un concept logique strict.",
-    "L'art selon Hegel : manifestation sensible de l'Idee, superieure a la nature par sa dimension spirituelle."
+    "Mimesis (Platon vs Aristote) : simulacre éloigné de trois degrés du vrai chez Platon (La République, X) ; tendance naturelle cognitive et cathartique visant l’universel chez Aristote (Poétique).",
+    "Triple distinction de Kant : l’agréable (sensible, privé, intéressé), l’utile/bon (soumis à un concept de fin), le beau (satisfaction désintéressée, universelle sans concept).",
+    "Génie (Kant) : don naturel par lequel l’artiste invente ses propres règles et crée une œuvre originale exemplaire, distincte du travail mécanique de l’artisan.",
+    "Hegel (Esthétique) : le beau artistique est supérieur au beau naturel car il est « la manifestation sensible de l’Idée » et le redoublement réflexif de l’Esprit.",
+    "Bergson (Le Rire) : l’artiste, détaché des besoins utilitaires, soulève le voile de l’habitude et nous met face à face avec la singularité du réel.",
+    "Paul Klee : « L’art ne reproduit pas le visible, il rend visible. »",
+    "Senghor : dans l’esthétique négro-africaine, la représentation est une image analogique rythmée qui manifeste la force vitale, non une copie servile.",
+    "Au Bac : toujours dépasser l’alternative simpliste « copie vs mensonge » en montrant que l’écart esthétique est le moyen d’une révélation et d’une recréation du réel."
   ],
   "lexique": [
     {
+      "terme": "Esthétique",
+      "definition": "Branche de la philosophie (du grec aisthesis, sensation) qui étudie le beau, le jugement de goût et la nature des œuvres d’art."
+    },
+    {
       "terme": "Mimesis",
-      "definition": "Terme grec signifiant imitation. Designe la conception classique de l'art comme representation du monde naturel."
-    },
-    {
-      "terme": "Genie",
-      "definition": "Disposition innee de l'esprit par laquelle la nature donne la regle a l'art (Kant)."
-    },
-    {
-      "terme": "Desinteresse",
-      "definition": "Qualite du plaisir esthetique qui n'est lie ni a la possession de l'objet ni a la satisfaction d'un besoin biologique ou economique."
+      "definition": "Terme grec signifiant imitation ou représentation ; condamnée comme illusion par Platon, réhabilitée comme création vraisemblable par Aristote."
     },
     {
       "terme": "Catharsis",
-      "definition": "Purger ou purifier les passions (pitie, crainte) par le biais de la representation dramatique ou artistique (Aristote)."
+      "definition": "Chez Aristote, purification et apaisement des passions (notamment la pitié et la terreur) provoqués chez le spectateur par la représentation tragique."
     },
     {
-      "terme": "Finalite sans fin",
-      "definition": "Caracteristique de l'oeuvre d'art qui presente une organisation harmonieuse sans repondre a une utilite ou une fonction exterieure precise."
+      "terme": "Technè",
+      "definition": "Chez les Grecs, savoir-faire méthodique réglé par la raison, englobant à la fois l’artisanat, la technique et les arts."
     },
     {
-      "terme": "Jugement de gout",
-      "definition": "Faculte de juger de la beaute d'un objet de maniere subjective mais pretendant a l'universalite."
+      "terme": "Jugement de goût",
+      "definition": "Chez Kant, faculté d’apprécier le beau par un sentiment de plaisir désintéressé prétendant à une validité universelle sans concept."
+    },
+    {
+      "terme": "Génie",
+      "definition": "Chez Kant, disposition innée de l’esprit par laquelle la nature donne ses règles à l’art et produit une originalité exemplaire."
+    },
+    {
+      "terme": "Finalité sans fin",
+      "definition": "Expression kantienne désignant l’harmonie interne d’une œuvre belle qui semble organisée comme une fin, sans servir à aucun usage extérieur."
+    },
+    {
+      "terme": "Simulacre",
+      "definition": "Apparence trompeuse dépourvue de réalité substantielle ; statut attribué par Platon aux œuvres d’art imitant le monde sensible."
+    },
+    {
+      "terme": "Image analogique",
+      "definition": "Dans l’esthétique de Senghor, représentation symbolique et rythmée qui exprime l’essence vitale d’un être au-delà de sa seule apparence matérielle."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Platon vs Aristote",
+      "front": "Quelle est la différence fondamentale entre Platon et Aristote sur la mimesis ?",
+      "back": "Platon condamne la mimesis comme copie de copie éloignée du vrai et corruptrice ; Aristote la réhabilite comme source de connaissance de l’universel et instrument de catharsis."
+    },
+    {
+      "tag": "Kant",
+      "front": "Comment Kant définit-il le beau par opposition à l’agréable et à l’utile ?",
+      "back": "Le beau procure une satisfaction désintéressée et plaît universellement sans concept, alors que l’agréable est privé/sensoriel et l’utile soumis à une fin pratique."
+    },
+    {
+      "tag": "Hegel",
+      "front": "Pourquoi Hegel affirme-t-il que le beau artistique est supérieur au beau naturel ?",
+      "back": "Parce que l’œuvre d’art est produite par un esprit conscient et libre : elle est la « manifestation sensible de l’Idée », où l’homme se reconnaît lui-même."
+    },
+    {
+      "tag": "Bergson",
+      "front": "En quoi l’artiste nous rapproche-t-il du réel selon Bergson ?",
+      "back": "Détaché des automatismes utilitaires qui voilent le monde, l’artiste perçoit la singularité vivante des choses et nous la rend perceptible."
+    },
+    {
+      "tag": "Création",
+      "front": "Qu’est-ce qui distingue le génie artistique de l’artisanat selon Kant ?",
+      "back": "L’artisan applique des règles préexistantes en vue d’une utilité ; le génie invente des règles nouvelles et crée des œuvres originales exemplaires."
+    },
+    {
+      "tag": "Esthétique africaine",
+      "front": "Pourquoi la stylisation dans l’art africain n’est-elle pas un défaut de réalisme ?",
+      "back": "Parce que, comme le montre Senghor, elle vise une image analogique et rythmée exprimant la force vitale et le sens spirituel, plutôt qu’une copie photographique."
     }
   ],
   "metadata_future": {
     "wolof_pret": false
-  },
-  "partie": "Programme officiel",
-  "resume_court": "Etude approfondie de la representation artistique : confrontation entre l'art comme imitation (Platon, Aristote) et l'art comme creation originale par le genie (Kant), en distinguant rigoureusement le beau de l'agreable et de l'utile."
+  }
 }

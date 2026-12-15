@@ -6,249 +6,438 @@
   "numero_chapitre": 5,
   "titre_chapitre": "Nature et culture",
   "duree_heures": 8,
+  "partie": "Domaine II — La vie sociale",
+  "resume_court": "Étude approfondie des rapports entre nature et culture : définitions et critères de démarcation (inné/acquis, universel/particulier, instinct/institution), l’homme comme être de culture (Kant, Rousseau, Lucien Malson, Lévi-Strauss et la prohibition de l’inceste), la diversité des cultures face à l’ethnocentrisme et au relativisme (Montaigne, Lévi-Strauss), et le rapport contemporain entre culture technique et protection de la nature.",
   "objectifs_pedagogiques": [
-    "Distinguer ce qui relève de la nature (inné, universel, biologique) et de la culture (acquis, institué)",
-    "Expliquer l'articulation nature/culture chez Rousseau, Lévi-Strauss et Hegel",
-    "Critiquer l'ethnocentrisme au nom de l'unité et de la diversité des cultures"
+    "Définir rigoureusement les notions de nature et de culture et maîtriser leurs critères de distinction (universel/particulier, inné/acquis, spontané/normé)",
+    "Expliquer pourquoi l’homme est fondamentalement un être de culture (perfectibilité chez Rousseau, éducation chez Kant, enfants sauvages chez Lucien Malson)",
+    "Analyser le critère anthropologique de Claude Lévi-Strauss (la prohibition de l’inceste comme charnière entre nature et culture)",
+    "Combattre l’ethnocentrisme sans tomber dans un relativisme moral destructeur (Montaigne, Lévi-Strauss, droits universels)",
+    "Penser la crise écologique contemporaine comme remise en cause de la domination technique illimitée de la nature (Descartes vs Hans Jonas)"
   ],
   "prerequis": [
-    "Notion de conscience et d'inconscient",
-    "Notion de liberté et de déterminisme",
-    "Notion de société et d'État"
+    "Connaître la définition philosophique de l’homme comme être rationnel et libre (Chapitre 2)",
+    "Distinguer une loi naturelle (nécessaire et universelle) d’une règle culturelle (conventionnelle et variable)",
+    "Avoir des repères de base sur la diversité des civilisations et des langues"
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Selon Claude Lévi-Strauss dans Les Structures élémentaires de la parenté (1949), quelle règle constitue le point de passage universel de la nature à la culture ?",
+      "options": [
+        "L’invention de l’écriture",
+        "La prohibition de l’inceste",
+        "La découverte du feu",
+        "L’apparition de la monnaie"
+      ],
+      "correctIndex": 1,
+      "explanation": "La prohibition de l’inceste présente le caractère universel de la nature (elle existe dans toutes les sociétés) et le caractère normatif de la culture (c’est une règle qui varie dans ses modalités)."
+    },
+    {
+      "question": "Quelle formule célèbre d’Emmanuel Kant résume le rôle décisif de l’éducation et de la culture dans l’hominisation ?",
+      "options": [
+        "L’homme naît déjà parfaitement achevé par son instinct",
+        "L’homme ne peut devenir homme que par l’éducation",
+        "La culture détruit totalement la raison humaine",
+        "Seule la génétique détermine la morale"
+      ],
+      "correctIndex": 1,
+      "explanation": "Dans ses Réflexions sur l’éducation (1803), Kant affirme : « L’homme est la seule créature qui soit susceptible d’éducation... L’homme ne peut devenir homme que par l’éducation. Il n’est rien que ce que l’éducation fait de lui. »"
+    },
+    {
+      "question": "Qu’appelle-t-on « ethnocentrisme » en anthropologie et en philosophie ?",
+      "options": [
+        "L’étude scientifique comparée de toutes les cultures",
+        "La tendance à juger les autres cultures à partir des valeurs de sa propre culture érigée en norme absolue",
+        "Le refus de vivre dans une société organisée",
+        "L’apprentissage de plusieurs langues étrangères"
+      ],
+      "correctIndex": 1,
+      "explanation": "L’ethnocentrisme consiste à confondre ses propres habitudes culturelles avec la « nature » ou la « civilisation » universelle et à qualifier de « barbares » ceux qui diffèrent."
+    }
   ],
   "sections": [
     {
-      "titre": "1. Critères de distinction entre nature et culture",
+      "titre": "1. Définir et distinguer nature et culture : critères et paradoxes",
       "explication_complete": [
-        "La distinction entre la nature et la culture constitue l'un des problèmes fondamentaux de l'anthropologie philosophique. D'un côté, la nature désigne ce qui est inné, universel, et indépendant de la volonté humaine. Elle renvoie au domaine de la nécessité biologique, c'est-à-dire l'ensemble des caractéristiques transmises par l'hérédité génétique et communes à l'espèce humaine, voire au monde vivant en général. De l'autre côté, la culture englobe tout ce qui relève de l'acquis, de l'artificiel, de l'institué et du symbolique. Elle se manifeste à travers le langage, les techniques, les croyances, les institutions juridiques et politiques, ainsi que les productions artistiques.",
-        "Cependant, cette opposition apparente entre le brut et le façonné se révèle complexe à l'analyse. Dès l'instant où l'être humain vient au monde, il est pris dans un réseau de significations culturelles qui modèlent l'expression même de ses besoins biologiques. Manger, dormir, se reproduire, bien que fondés sur des instincts naturels, font l'objet de codifications culturelles strictes selon les sociétés. Dès lors, poser la limite exacte où s'arrête la nature et où commence la culture relève d'une construction conceptuelle délicate."
+        "Dans le langage courant comme en philosophie, le couple « nature / culture » structure toute réflexion sur l’humanité. La nature (du latin natura, naître ; grec physis) désigne en un premier sens l’ensemble de l’univers physique et biologique qui existe indépendamment de l’intervention humaine (les astres, les océans, les espèces vivantes). En un second sens, appliqué à l’homme, la nature désigne ce qui est inné, héréditaire, biologique et universel : respirer, dormir, vieillir, ressentir la faim. La culture (du latin colere, cultiver la terre, puis cultiver l’esprit), à l’inverse, désigne tout ce que l’homme ajoute à la nature par son travail, son langage, ses techniques, ses institutions, ses arts et ses valeurs : c’est le domaine de l’acquis, du transmis et du conventionnel.",
+        "Au sens individuel, on parle de « culture générale » ou d’un « esprit cultivé » (ce que les Grecs appelaient paideia et les Allemands Bildung) : la formation intellectuelle et esthétique de la personne. Au sens anthropologique — celui qui prévaut en Terminale —, la culture désigne, selon la définition classique d’Edward Tylor (1871), « cet ensemble complexe qui comprend les connaissances, les croyances, l’art, le droit, la morale, les coutumes et toutes les autres aptitudes et habitudes qu’acquiert l’homme en tant que membre d’une société ». Selon ce sens, il n’existe aucun peuple « sans culture ».",
+        "Comment tracer concrètement la frontière entre ce qui relève de la nature et ce qui relève de la culture chez l’homme ? Dans Les Structures élémentaires de la parenté (1949), l’anthropologue Claude Lévi-Strauss propose un critère opératoire clair : « Partout où la règle se manifeste, nous savons avec certitude être à l’étage de la culture. Symétriquement, il est aisé de reconnaître dans l’universel le critère de la nature. » Ce qui est spontané, constant et universel appartient à la nature (manger, se reproduire) ; ce qui est soumis à une norme particulière, variable selon les sociétés, appartient à la culture (manger avec les mains autour d’un bol de thiéboudienne à Dakar, avec des baguettes à Tokyo ou avec une fourchette à Paris).",
+        "Pourtant, Lévi-Strauss lui-même découvre un « scandale » logique qui brouille cette frontière trop nette : la prohibition de l’inceste. D’un côté, elle est universelle (aucune société humaine n’autorise indistinctement l’union sexuelle entre parents proches), ce qui l’apparente à la nature ; d’un autre côté, elle constitue une règle sociale qui varie selon les systèmes de parenté (quels cousins sont interdits ou autorisés), ce qui l’inscrit dans la culture. La prohibition de l’inceste n’est donc ni purement naturelle ni purement culturelle : elle est la démarche fondamentale par laquelle la nature se dépasse elle-même en imposant l’exogamie, c’est-à-dire l’échange et l’alliance entre familles, acte de naissance de toute société humaine."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "Définitions fondamentales",
-          "contenu": "La nature est caractérisée par l'innéité, l'universalité et la permanence. La culture est caractérisée par l'acquis, la variabilité historique et géographique, et la normativité sociale."
+          "titre": "Les critères de distinction Nature / Culture (Claude Lévi-Strauss)",
+          "contenu": "Nature : inné, héréditaire, biologique, spontané, régi par des lois universelles et constantes. Culture : acquis, appris, social, normé, régi par des règles particulières et variables. Charnière : la prohibition de l’inceste (à la fois universelle et normative)."
         },
         {
           "type": "ATTENTION",
-          "titre": "Piège conceptuel à éviter",
-          "contenu": "Ne pas confondre la culture avec le simple raffinement intellectuel (l'homme cultivé). En philosophie, la culture désigne l'ensemble des réalisations humaines qui s'ajoutent à la nature, incluant les techniques rudimentaires."
+          "titre": "Chez l’homme, il n’y a pas de nature à l’état pur",
+          "contenu": "Comme le montre Maurice Merleau-Ponty (Phénoménologie de la perception), chez l’être humain tout est à la fois fabriqué et naturel : même les besoins biologiques (manger, dormir, pleurer) sont immédiatement façonnés par la culture. On ne peut pas découper l’homme en deux couches séparées."
         }
       ],
-      "formules": [
-        "Nature = Inné + Biologique + Universel",
-        "Culture = Acquis + Social + Particulier"
-      ]
+      "formules": []
     },
     {
-      "titre": "2. L'articulation entre nature et culture chez Rousseau, Lévi-Strauss et Hegel",
+      "titre": "2. L’homme : un être de nature ou un être de culture ?",
       "explication_complete": [
-        "Chez Jean-Jacques Rousseau, l'état de nature est une hypothèse philosophique permettant de penser l'homme originel, bon, pacifique et guidé par la pitié et l'amour de soi. Le passage à l'état de société (et donc à la culture) introduit l'inégalité, la propriété privée et l'aliénation, mais il permet aussi le développement de la perfectibilité, faculté proprement humaine qui distingue l'homme de l'animal.",
-        "Claude Lévi-Strauss, dans ses 'Les Structures élémentaires de la parenté', pose un critère logique pour identifier le passage de la nature à la culture : la règle. Tout ce qui est universel chez l'homme relève de la nature, car il est constant et indépendant de la norme sociale (les besoins physiologiques). Tout ce qui est soumis à une règle dépend de la culture. L'interdit de l'inceste constitue précisément le seuil où la nature et la culture s'articulent : c'est une règle universelle (nature) mais imposée par la société (culture).",
-        "Pour Georg Wilhelm Friedrich Hegel, l'homme ne se contente pas de subir la nature ; il la nie et la transforme par son action. Par le travail et l'éducation, l'homme se libère de sa condition animale immédiate. La culture est ainsi la 'seconde naissance' de l'homme, le processus par lequel l'esprit s'approprie le monde extérieur et se réalise comme liberté."
+        "Si l’animal est largement guidé par des instincts biologiques précis qui assurent sa survie dès la naissance ou très rapidement (l’abeille construit ses alvéoles sans école d’architecture), l’être humain naît biologiquement « inachevé », démuni et totalement dépendant de son entourage. Dans le Discours sur l’origine et les fondements de l’inégalité parmi les hommes (1755), Jean-Jacques Rousseau identifie le trait distinctif de l’homme non pas d’abord à la raison achevée, mais à la liberté et à la « perfectibilité » : la faculté indéfinie de se perfectionner, d’apprendre, d’inventer et de transformer sa propre condition — mais aussi, revers tragique, la possibilité de se corrompre ou de devenir « plus imbécile » que les bêtes.",
+        "Emmanuel Kant confirme cette thèse dans ses Réflexions sur l’éducation (1803) : « L’homme ne peut devenir homme que par l’éducation. Il n’est rien que ce que l’éducation fait de lui. » Sans discipline, sans instruction et sans transmission culturelle d’une génération à l’autre, l’être humain ne développe pas spontanément ses facultés proprement humaines (langage articulé, pensée abstraite, sens moral). La culture n’est donc pas un simple vernis superficiel posé sur une nature humaine déjà constituée : elle est le milieu vital qui accomplit l’hominisation.",
+        "Le cas dramatique des « enfants sauvages » (tels Victor de l’Aveyron au XVIIIe siècle ou Kamala et Amala en Inde au XXe siècle), étudié par le philosophe et psychologue Lucien Malson dans Les Enfants sauvages (1964), apporte une confirmation empirique saisissante. Privés très tôt de tout contact humain, ces enfants ne parlent pas, ne marchent pas spontanément debout, ne sourient pas et ne développent aucune pensée conceptuelle. Malson en tire une conclusion radicale : « Il faut admettre que les hommes ne sont pas des hommes hors de l’ambiance sociale. [...] L’homme n’a point de nature, il a — ou plutôt il est — une histoire. »",
+        "Il serait cependant excessif de nier totalement la part biologique de l’homme (thèse du « tout culturel »). Notre cerveau, notre appareil phonatoire, notre bipédie et notre plasticité neuronale sont des données naturelles qui rendent précisément la culture possible : un chimpanzé élevé dans une famille humaine n’apprendra jamais à parler ni à composer une symphonie. La nature humaine consiste donc paradoxalement en cette ouverture biologique à la culture : l’homme est « naturellement culturel »."
       ],
       "encadres": [
         {
-          "type": "METHODE",
-          "titre": "Analyser un texte philosophique sur la culture",
-          "contenu": "Pour disserter sur ce thème, il faut toujours identifier si l'auteur défend une thèse dualiste (séparation radicale) ou interactionniste (dialectique entre le biologique et le social) de l'homme."
+          "type": "EXEMPLE_RESOLU",
+          "titre": "L’enseignement des enfants sauvages (Lucien Malson)",
+          "contenu": "Si le langage ou la station debout étaient purement instinctifs (comme le vol chez l’oiseau), un enfant abandonné en forêt les développerait seul. Or Victor de l’Aveyron marchait à quatre pattes et ne parlait pas : cela prouve que l’humanité n’est pas un simple donné génétique mais un héritage culturel transmis par la société."
+        },
+        {
+          "type": "REGLE",
+          "titre": "La perfectibilité chez Rousseau",
+          "contenu": "Contrairement à l’animal qui reste identique au bout de mille ans à ce qu’il était au premier jour, l’homme possède la perfectibilité : il n’est pas prisonnier de l’instinct, il crée son histoire par la culture — pour le meilleur (sciences, arts, droit) comme pour le pire (inégalités, guerres)."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "3. Diversité des cultures, ethnocentrisme et relativisme",
+      "explication_complete": [
+        "S’il n’existe qu’une seule espèce humaine sur le plan biologique, il existe une immense pluralité de cultures (langues, religions, systèmes de parenté, arts, cuisines). Face à cette diversité, l’attitude la plus spontanée et la plus répandue dans l’histoire est l’ethnocentrisme : juger les autres peuples à l’aune de sa propre culture, érigée inconsciemment en norme naturelle et universelle. Dans son célèbre chapitre « Des Cannibales » (Essais, I, 31, 1580), Michel de Montaigne démasque cette illusion avec une lucidité remarquable : « Chacun appelle barbarie ce qui n’est pas de son usage ; comme de vrai, il semble que nous n’avons autre mire de la vérité et de la raison que l’exemple et idée des opinions et usances du pays où nous sommes. »",
+        "Au XXe siècle, dans Race et Histoire (1952, rédigé pour l’UNESCO), Claude Lévi-Strauss approfondit cette critique contre le racisme et l’évolutionnisme unilinéaire qui classait les civilisations en « primitives » et « avancées ». Il démontre qu’il n’existe aucun lien entre race biologique et valeur culturelle, et que le progrès de l’humanité n’est jamais l’œuvre d’une seule culture isolée mais le résultat de la collaboration et des échanges entre cultures différentes (« coalition des cultures »). Il renverse ainsi l’accusation de sauvagerie dans une formule devenue classique : « Le barbare, c’est d’abord l’homme qui croit à la barbarie. »",
+        "Toutefois, la critique légitime de l’ethnocentrisme expose à un écueil symétrique : le relativisme culturel absolu. Si l’on affirme que toutes les pratiques culturelles se valent strictement et qu’aucune norme universelle ne permet de les juger, on se trouve désarmé face à des pratiques qui portent atteinte à la dignité humaine (esclavage, mariages forcés, discriminations, violences faites aux femmes ou aux minorités). Au nom du « respect de la tradition », le relativisme intégral risque d’enfermer les individus dans l’oppression et de nier les droits humains universels.",
+        "Comment dès lors penser la diversité culturelle sans tomber ni dans l’ethnocentrisme arrogant ni dans le relativisme résigné ? La voie philosophique consiste à distinguer la diversité légitime des expressions culturelles (langues, arts, coutumes culinaires, formes de sociabilité) des principes éthiques universels fondés sur la dignité de la personne humaine (Kant, Déclaration universelle des droits de l’homme). Comme le montre Souleymane Bachir Diagne, les cultures ne sont pas des prisons closes mais des créations vivantes qui se critiquent de l’intérieur et s’enrichissent par le dialogue."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Éviter le double piège : Ethnocentrisme vs Relativisme absolu",
+          "contenu": "Ethnocentrisme : imposer sa culture particulière comme norme universelle (mépris de l’autre). Relativisme absolu : tout accepter au nom de la différence culturelle (indifférence morale face aux injustices). Voie critique : respecter la diversité des cultures tout en défendant l’universalité de la dignité humaine."
         },
         {
           "type": "EXEMPLE_RESOLU",
-          "titre": "L'interdit de l'inceste selon Lévi-Strauss",
-          "contenu": "L'interdit de l'inceste est universel dans toutes les sociétés humaines (caractère naturel par l'universalité), mais il est institué par des lois et des coutumes variables (caractère culturel par la normativité)."
+          "titre": "La métaphore du voyageur chez Lévi-Strauss (Race et Histoire)",
+          "contenu": "Lévi-Strauss compare les cultures à des trains roulant sur des voies différentes : un voyageur dans un train en marche juge « immobiles » les trains qui vont dans une autre direction. De même, nous jugeons « stationnaires » les cultures dont les priorités (harmonie spirituelle, liens sociaux) diffèrent des nôtres (accumulation technique)."
         }
       ],
-      "formules": [
-        "Perfectibilité (Rousseau) = Passage de l'animalité à l'humanité",
-        "L'interdit de l'inceste = Articulation fondatrice nature/culture (Lévi-Strauss)"
-      ]
+      "formules": []
     },
     {
-      "titre": "3. Travail, transformation et ethnocentrisme",
+      "titre": "4. La culture contre la nature ? Maîtrise technique et crise écologique",
       "explication_complete": [
-        "Le travail est l'instrument privilégié par lequel la culture s'inscrit dans la nature. En modifiant les objets naturels pour subvenir à ses besoins, l'homme humanise la nature et s'humanise lui-même. C'est par l'effort productif et l'artifice technique que l'humanité s'arrache à la simple passivité biologique.",
-        "Cependant, cette diversité des cultures engendre souvent un biais cognitif et moral : l'ethnocentrisme. L'ethnocentrisme consiste à juger les autres cultures à partir des critères, des valeurs et des normes de sa propre culture, érigée en modèle absolu. Ce réflexe conduit à disqualifier les modes de vie étrangers en les qualifiant de 'barbares', de 'sauvages' ou de 'primitifs'.",
-        "Contre cet écueil, Claude Lévi-Strauss, dans 'Race et Histoire', démontre que la notion de sauvagerie n'a aucune pertinence scientifique. Le barbare est d'abord celui qui croit en la barbarie. La diversité culturelle ne doit pas être pensée selon un schéma évolutionniste linéaire où l'Occident serait le sommet de la civilisation, mais comme une pluralité de trajectoires originales et irréductibles."
+        "Par la technique et le travail, la culture ne se contente pas de compléter la nature humaine : elle transforme profondément la nature extérieure. Au XVIIe siècle, René Descartes formule dans la sixième partie du Discours de la méthode (1637) le programme de la modernité scientifique et technique : connaître les lois de la physique afin de nous rendre « comme maîtres et possesseurs de la nature ». L’objectif cartésien est humaniste et émancipateur : inventer des machines pour alléger la peine du travail et développer la médecine pour préserver la santé.",
+        "Cependant, avec l’industrialisation massive, la surexploitation des ressources fossiles et la puissance nucléaire, ce projet de maîtrise s’est mué en domination destructrice. La nature n’est plus perçue que comme un stock inépuisable de matières premières (ce que Martin Heidegger appelle l’« arraisonnement » de la nature par la technique moderne). Le réchauffement climatique, l’effondrement de la biodiversité, la pollution des océans et la désertification rappellent brutalement que l’humanité ne domine pas la nature de l’extérieur : en détruisant les écosystèmes, la culture technique sape les conditions naturelles de sa propre survie.",
+        "Face à cette crise, la philosophie contemporaine invite à repenser radicalement le rapport entre nature et culture. Dès le XVIIe siècle, Francis Bacon avertissait : « On ne commande à la nature qu’en lui obéissant » (Novum Organum), c’est-à-dire en respectant ses lois. Aujourd’hui, Michel Serres (Le Contrat naturel, 1990) propose de compléter le contrat social entre humains par un « contrat naturel » de symbiose et de réciprocité avec la Terre, tandis que Hans Jonas (Le Principe responsabilité) exige une autolimitation éthique de notre puissance technologique.",
+        "Cette réconciliation entre nature et culture fait également écho à de nombreuses traditions africaines où la terre, les fleuves et les forêts ne sont pas de simples marchandises mais un patrimoine sacré confié en dépôt aux vivants par les ancêtres pour les générations futures. Loin d’opposer stérilement progrès culturel et respect de la nature, la sagesse philosophique contemporaine appelle à une culture écologique responsable."
       ],
       "encadres": [
         {
-          "type": "REGLE",
-          "titre": "Définition de l'ethnocentrisme",
-          "contenu": "Tendance inconsciente ou réflexe à privilégier les valeurs de son groupe d'appartenance et à rejeter comme inférieures les manifestations des autres cultures."
+          "type": "ATTENTION",
+          "titre": "Bien lire la citation de Descartes (« comme maîtres et possesseurs »)",
+          "contenu": "Descartes écrit « comme maîtres et possesseurs de la nature » : le mot « comme » indique une nuance importante ! Descartes ne prône pas le pillage aveugle de la Terre, mais la connaissance rationnelle des lois physiques au service de la médecine et du bien-être humain."
         },
         {
-          "type": "ATTENTION",
-          "titre": "Attention au relativisme culturel absolu",
-          "contenu": "Critiquer l'ethnocentrisme ne signifie pas légitimer toutes les pratiques au nom de la seule coutume. Le respect de la diversité culturelle n'exclut pas l'exigence des droits universels de la personne humaine."
+          "type": "METHODE",
+          "titre": "Mobiliser les deux sens du mot « nature » dans une copie",
+          "contenu": "Dans un sujet sur Nature et Culture, précisez toujours si « nature » désigne : 1) la nature en l’homme (l’inné, le biologique, l’instinct) ; ou 2) la nature hors de l’homme (l’environnement physique transformé par la technique). Cette distinction clarifie immédiatement votre plan."
         }
       ],
-      "formules": [
-        "Ethnocentrisme = Universalisation abusive de sa propre culture",
-        "Humanisme critique = Reconnaissance de la pluralité des cultures sans hiérarchie"
-      ]
+      "formules": []
     }
   ],
   "exercices": [
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Inné et Acquis dans les pratiques vestimentaires et alimentaires",
-      "enonce": "Expliquez en vous appuyant sur un exemple concret pris dans le contexte sénégalais (par exemple la préparation du Ceebu Jën ou les codes vestimentaires lors des cérémonies familiales) en quoi un besoin purement biologique est totalement investi et transformé par la culture.",
+      "titre": "Naturel ou culturel ? Analyse de comportements",
+      "enonce": "Pour chacun des comportements suivants, expliquez quelle est la part de la nature et quelle est la part de la culture : (a) le besoin de se nourrir ; (b) le langage ; (c) le deuil et les rites funéraires ; (d) la prohibition de l’inceste.",
       "corrige_etapes": [
-        "1. Définir le besoin biologique de base : se nourrir (besoin naturel) ou se protéger du climat (couvrir le corps).",
-        "2. Introduire la dimension culturelle : le choix des ingrédients, la technique de cuisson du Ceebu Jën, le partage du bol selon des règles de bienséance sénégalaises (teranga).",
-        "3. Conclure sur le fait que l'homme ne mange jamais de la simple matière brute, mais toujours un plat culturellement signifiant."
+        "(a) Se nourrir : le besoin physiologique de calories est naturel et universel ; mais le choix des aliments, les interdits alimentaires, les recettes (ex. thiéboudienne) et les manières de table sont culturels.",
+        "(b) Le langage : la capacité biologique à parler (cerveau, cordes vocales) est naturelle ; mais chaque langue particulière (wolof, français, arabe, anglais) est apprise, conventionnelle et culturelle.",
+        "(c) Le deuil : la mort biologique et la douleur de la perte sont naturelles ; mais les cérémonies funéraires, les vêtements de deuil (noir en Europe, blanc dans certaines traditions asiatiques ou africaines) sont culturels.",
+        "(d) La prohibition de l’inceste (Lévi-Strauss) : phénomène charnière, naturel par son universalité dans toutes les sociétés humaines, mais culturel par son statut de règle normative dont le périmètre varie selon les cultures."
       ],
       "necessite_schema": false
     },
     {
       "numero": 2,
-      "type": "Approfondissement",
-      "titre": "L'analyse lévi-straussienne de l'interdit de l'inceste",
-      "enonce": "Comment l'interdit de l'inceste permet-il à Claude Lévi-Strauss de résoudre le paradoxe de la transition de l'état de nature à l'état de culture ?",
+      "type": "Application",
+      "titre": "Expliquer une citation clé de Lévi-Strauss",
+      "enonce": "Expliquez avec précision le sens et la portée de la célèbre formule de Claude Lévi-Strauss dans Race et Histoire (1952) : « Le barbare, c’est d’abord l’homme qui croit à la barbarie. »",
       "corrige_etapes": [
-        "1. Poser le problème : la difficulté de trouver un fait humain qui soit à la fois biologique et social.",
-        "2. Montrer que l'universalité de l'interdit de l'inceste renvoie à la nature (présent chez tous les hommes sans exception).",
-        "3. Montrer que son caractère prohibitif et normatif relève de la culture (variable dans ses modalités d'application selon les clans).",
-        "4. Conclure que cet interdit est le pivot logique fondateur de l'ordre culturel."
+        "Sens littéral et étymologique : le mot « barbare » désignait chez les Grecs l’étranger dont la langue semblait un bredouillement incompréhensible, puis par extension un être jugé inférieur ou sauvage.",
+        "Renversement paradoxal : celui qui traite un autre peuple de « barbare » parce que ses coutumes diffèrent des siennes fait précisément preuve d’étroitesse d’esprit, d’ethnocentrisme et d’intolérance.",
+        "Portée philosophique : Lévi-Strauss montre que la véritable civilisation ne consiste pas à imposer son modèle unique, mais à reconnaître l’égale dignité de l’autre et à dialoguer avec la diversité culturelle."
       ],
       "necessite_schema": false
     },
     {
       "numero": 3,
-      "type": "Sujet_Examen",
-      "titre": "Dissertation philosophique : 'Peut-on parler d'une nature humaine ?'",
-      "enonce": "Rédigez l'introduction et le plan détaillé d'une dissertation portant sur la question : 'Peut-on parler d'une nature humaine ?'",
+      "type": "Approfondissement",
+      "titre": "Les limites du relativisme culturel",
+      "enonce": "Si l’ethnocentrisme est condamnable, faut-il pour autant admettre que toutes les pratiques culturelles se valent et doivent être tolérées sans exception ? Argumentez en confrontant Montaigne/Lévi-Strauss et l’exigence morale universelle de Kant.",
       "corrige_etapes": [
-        "1. Accroche : Le constat de la diversité des coutumes humaines à travers le monde (référence aux récits de voyages ou à l'anthropologie).",
-        "2. Problématique : S'il existe une nature humaine universelle et figée, comment expliquer la grande plasticité des cultures et des mœurs ? N'est-ce pas la culture qui se substitue à la nature chez l'homme ?",
-        "3. Plan détaillé : I. La thèse substantialiste de la nature humaine (inné, universel, essence immuable). II. La critique existentialiste et culturaliste (l'homme n'a pas de nature, il a une histoire, il se définit par la culture). III. Dépassement : L'homme comme être amphibie, nature façonnée par la culture (second nature)."
+        "Acquis contre l’ethnocentrisme : avec Montaigne (« Des Cannibales ») et Lévi-Strauss (Race et Histoire), il faut rejeter toute hiérarchie raciale ou culturelle et comprendre chaque coutume dans son contexte.",
+        "Limite du relativisme absolu : tout justifier par « c’est notre culture » empêche de condamner des pratiques qui violent l’intégrité physique ou la liberté des personnes (esclavage, discriminations de caste, violences).",
+        "Dépassement kantien : l’impératif catégorique de Kant (« traiter l’humanité toujours comme une fin et jamais simplement comme un moyen ») fournit un critère universel permettant de respecter la diversité des cultures tout en critiquant ce qui, dans toute culture (y compris la sienne), blesse la dignité humaine."
       ],
       "necessite_schema": false
     },
     {
       "numero": 4,
-      "type": "Application",
-      "titre": "Le piège de l'ethnocentrisme dans le regard sur l'Autre",
-      "enonce": "À partir du concept d'ethnocentrisme analysé par Claude Lévi-Strauss dans 'Race et Histoire', expliquez pourquoi qualifier de 'sauvage' une société techniquement moins développée constitue une erreur philosophique et méthodologique.",
+      "type": "Approfondissement",
+      "titre": "De la maîtrise cartésienne au « Contrat naturel »",
+      "enonce": "Montrez comment la crise écologique contemporaine remet en question une lecture simpliste du projet cartésien (« maîtres et possesseurs de la nature ») et appelle une nouvelle alliance entre culture technique et nature.",
       "corrige_etapes": [
-        "1. Définir l'ethnocentrisme comme un réflexe identitaire consistant à rejeter hors de la culture les formes de vie qui diffèrent des nôtres.",
-        "2. Expliquer l'erreur du critère technologique unique : une société orientée vers la maîtrise technique de la matière (Occident) n'est pas supérieure moralement ou spirituellement à une société orientée vers la maîtrise des relations sociales ou spirituelles.",
-        "3. Conclure par l'appel à la tolérance active et à la reconnaissance de la pluralité des cultures."
+        "Rappeler le projet moderne (Descartes, Discours de la méthode) : utiliser la science et la technique pour soulager le travail humain et vaincre les maladies.",
+        "Constater la dérive contemporaine : l’exploitation industrielle illimitée traite la nature comme un simple objet inerte, provoquant réchauffement climatique, érosion côtière et perte de biodiversité qui menacent la survie humaine.",
+        "Proposer le dépassement : avec Francis Bacon (« commander à la nature en lui obéissant »), Hans Jonas (Principe responsabilité) et Michel Serres (Contrat naturel), la culture doit désormais intégrer le respect des équilibres naturels comme condition de sa propre pérennité."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "Dissertation philosophique (Type BAC Sénégal)",
+      "enonce": "Sujet : La culture s’oppose-t-elle nécessairement à la nature ?",
+      "corrige_etapes": [
+        "ANALYSE DU SUJET & PROBLÉMATIQUE : Termes clés : « culture » (ensemble des créations humaines, règles, techniques, valeurs acquises), « nature » (à la fois le donné biologique inné en l’homme et le monde physique extérieur), « s’oppose-t-elle nécessairement » (rapport de conflit inévitable ou de négation réciproque). Tension : la culture semble se construire en arrachant l’homme à l’instinct et en transformant la nature brute ; pourtant, la culture n’est-elle pas rendue possible par la nature biologique de l’homme, et son opposition destructrice à l’environnement ne menace-t-elle pas aujourd’hui l’humanité ? Problématique : Faut-il penser la culture comme une rupture antagoniste avec la nature, ou comme un prolongement qui doit s’harmoniser avec elle ?",
+        "INTRODUCTION RÉDIGÉE : Au premier regard, tout semble opposer la nature, domaine du spontané, de l’inné et des lois immuables, à la culture, œuvre libre de l’homme faite de règles, de techniques et d’histoire. Construire une ville, éduquer un enfant ou édicter des lois morales, n’est-ce pas toujours corriger ou contrarier la nature ? Dès lors, une question fondamentale s’impose : la culture s’oppose-t-elle nécessairement à la nature ? Si l’humanisation suppose un arrachement à l’immédiateté biologique, une opposition absolue ne risque-t-elle pas d’ignorer les fondements naturels de la culture et de conduire à la destruction écologique ? Nous montrerons d’abord en quoi la culture se définit comme un dépassement et une rupture par rapport à la nature ; nous verrons ensuite que la culture s’enracine dans la nature et ne peut s’y opposer absolument sans se détruire ; enfin, nous envisagerons une réconciliation critique entre nature et culture.",
+        "I. THÈSE — La culture se constitue par arrachement et transformation de la nature : 1) Sur le plan anthropologique, la culture impose des règles là où la nature suit l’instinct : Claude Lévi-Strauss montre que la prohibition de l’inceste institue l’ordre social contre la spontanéité biologique. 2) Sur le plan éducatif et moral, Kant (Réflexions sur l’éducation) explique que l’éducation discipline l’animalité en l’homme pour faire advenir la raison et la liberté ; Lucien Malson confirme par le cas des enfants sauvages que sans culture, l’homme ne devient pas humain. 3) Sur le plan technique, l’homme transforme la nature extérieure par le travail (Descartes, « comme maîtres et possesseurs de la nature »).",
+        "II. ANTITHÈSE — La culture ne s’oppose pas absolument à la nature : elle en procède et en dépend : 1) Sans les prédispositions naturelles de l’espèce humaine (cerveau, plasticité neuronale, appareil phonatoire, perfectibilité selon Rousseau), aucune culture ne serait possible : la nature humaine appelle la culture. 2) Chez l’homme concret, nature et culture sont indissociablement mêlées (Merleau-Ponty) : la culture ne supprime pas les besoins naturels, elle leur donne une forme humaine (cuisine, médecine, art). 3) L’opposition violente à la nature se retourne contre l’homme : la crise écologique montre que détruire la biosphère, c’est détruire le socle même de toute culture humaine.",
+        "III. SYNTHÈSE — Vers une culture en harmonie responsable avec la nature : 1) La culture n’est pas la négation de la nature mais son accomplissement critique : selon l’adage de Francis Bacon, « on ne commande à la nature qu’en lui obéissant ». 2) Il convient de remplacer le rêve de domination absolue par une éthique de la responsabilité (Hans Jonas) et un « contrat naturel » (Michel Serres), en résonance avec les sagesses africaines du respect de la terre nourricière. 3) Ainsi, la plus haute culture est celle qui préserve la nature en l’homme (sa dignité biologique et psychique) comme hors de l’homme (la planète).",
+        "CONCLUSION RÉDIGÉE : En définitive, la culture ne s’oppose pas nécessairement à la nature comme un ennemi irréductible. Si elle suppose effectivement un arrachement salutaire à l’instinct aveugle et une transformation créatrice du monde, elle demeure toujours enracinée dans la nature qui la rend possible. L’enjeu du XXIe siècle est précisément de dépasser une conception conquérante et destructrice de la culture pour bâtir une culture de la responsabilité, capable de cultiver l’humain tout en prenant soin de la nature."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Commentaire de texte philosophique (Type BAC Sénégal — Montaigne)",
+      "enonce": "Dégagez l’intérêt philosophique du texte suivant en procédant à son étude ordonnée :\n\n« Or je trouve, pour revenir à mon propos, qu’il n’y a rien de barbare et de sauvage en cette nation, à ce qu’on m’en a rapporté, sinon que chacun appelle barbarie ce qui n’est pas de son usage ; comme de vrai, il semble que nous n’avons autre mire de la vérité et de la raison que l’exemple et idée des opinions et usances du pays où nous sommes. Là est toujours la parfaite religion, la parfaite police, parfait et accompli usage de toutes choses. Ils sont sauvages, de même que nous appelons sauvages les fruits que nature, de soi et de son progrès ordinaire, a produits : là où, à la vérité, ce sont ceux que nous avons altérés par notre artifice et détournés de l’ordre commun, que nous devrions appeler plutôt sauvages. »\n— Michel de Montaigne, Essais, Livre I, chapitre 31 « Des Cannibales » (1580).",
+      "corrige_etapes": [
+        "1. SITUATION & PROBLÉMATIQUE DU TEXTE : Auteur : Michel de Montaigne (1533-1592), humaniste français de la Renaissance, réfléchissant à la découverte des peuples amérindiens du Brésil. Thème : la diversité culturelle, le préjugé ethnocentrique et le rapport nature/artifice. Problème : de quel droit une civilisation qualifie-t-elle une autre culture de « barbare » ou de « sauvage » ? Thèse : la notion de « barbarie » n’a aucun fondement objectif ; elle traduit uniquement l’ethnocentrisme de chaque peuple qui prend ses coutumes locales pour la norme absolue de la raison, alors que les peuples dits « sauvages » sont simplement plus proches de la nature originelle.",
+        "2. STRUCTURE LOGIQUE (2 mouvements) : Premier mouvement (« Or je trouve... usage de toutes choses ») : critique ironique de l’ethnocentrisme et relativisation du concept de « barbarie ». Deuxième mouvement (« Ils sont sauvages... plutôt sauvages ») : renversement sémantique du mot « sauvage » par la métaphore des fruits naturels opposés aux fruits artificiellement altérés.",
+        "3. EXPLICATION ANALYTIQUE : Dans le 1er mouvement, Montaigne dénonce l’illusion universelle de l’ethnocentrisme : « chacun appelle barbarie ce qui n’est pas de son usage ». L’ironie culmine dans l’anaphore de l’adjectif « parfaite » (« parfaite religion, parfaite police, parfait et accompli usage ») : chaque société s’aveugle en érigeant ses habitudes particulières (« usances du pays ») en critère absolu de vérité et de raison. Dans le 2e mouvement, Montaigne joue sur le double sens du mot « sauvage » (du latin silva, la forêt) : un fruit sauvage est un fruit pur, spontané, non corrompu. Ce qui est véritablement dénaturé (« sauvage » au sens péjoratif), ce sont les raffinements cruels et hypocrites de la civilisation européenne (guerres de religion, torture).",
+        "4. DISCUSSION (INTÉRÊT ET LIMITES) : Intérêt : texte pionnier de l’anthropologie moderne, qui annonce directement Lévi-Strauss (« Le barbare, c’est d’abord l’homme qui croit à la barbarie ») et détruit la légitimation idéologique de la colonisation. Limites / Prolongements : 1) Montaigne risque d’idéaliser la « nature » pure (mythe du « bon sauvage » que Rousseau nuancera) alors que les Amérindiens possèdent eux aussi une culture complexe faite de règles et de rites. 2) De plus, la critique de l’ethnocentrisme ne doit pas conduire à un relativisme moral intégral qui empêcherait de fonder des valeurs universelles (droits humains, dignité de la personne selon Kant)."
       ],
       "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "Qu'est-ce qui caractérise principalement la nature selon les critères philosophiques ?",
+      "question": "Selon Edward Tylor (1871), que recouvre la culture au sens anthropologique ?",
       "options": [
-        "L'acquis et la variabilité historique",
-        "L'inné, l'universel et la permanence biologique",
-        "L'artifice technique et le droit positif",
-        "La convention sociale et le langage articulé"
+        "Uniquement la connaissance de la littérature classique",
+        "L’ensemble complexe des connaissances, croyances, arts, lois, morales et coutumes acquis par l’homme en société",
+        "Uniquement les traits génétiques hérités des parents",
+        "Uniquement le travail agricole de la terre"
       ],
       "correctIndex": 1,
-      "explanation": "La nature relève de ce qui est inné, universel et indépendant des conventions humaines, par opposition à la culture qui est acquise et variable."
+      "explanation": "Au sens anthropologique, toute société humaine possède une culture, définie comme l’ensemble des acquis sociaux transmis."
     },
     {
-      "question": "Quel philosophe associe le passage de la nature à la culture à la notion de 'perfectibilité' ?",
+      "question": "Selon Claude Lévi-Strauss, quel est le critère qui permet de reconnaître avec certitude le domaine de la culture ?",
       "options": [
-        "Jean-Jacques Rousseau",
-        "Claude Lévi-Strauss",
+        "L’universalité biologique",
+        "La présence de la règle et de la norme",
+        "L’instinct héréditaire",
+        "La taille du cerveau"
+      ],
+      "correctIndex": 1,
+      "explanation": "Lévi-Strauss écrit : « Partout où la règle se manifeste, nous savons avec certitude être à l’étage de la culture. »"
+    },
+    {
+      "question": "Pourquoi Lévi-Strauss qualifie-t-il la prohibition de l’inceste de « scandale » logique ?",
+      "options": [
+        "Parce qu’elle n’existe qu’en Europe",
+        "Parce qu’elle est à la fois universelle (comme un fait de nature) et normative/variable (comme une règle de culture)",
+        "Parce qu’elle interdit tout mariage",
+        "Parce qu’elle est observée chez tous les insectes"
+      ],
+      "correctIndex": 1,
+      "explanation": "La prohibition de l’inceste unit les deux critères habituellement opposés (universalité et règle), constituant l’articulation même entre nature et culture."
+    },
+    {
+      "question": "Quelle faculté Jean-Jacques Rousseau identifie-t-il en 1755 comme la différence spécifique de l’homme par rapport à l’animal ?",
+      "options": [
+        "L’instinct infaillible",
+        "La perfectibilité",
+        "La force musculaire",
+        "L’immortalité biologique"
+      ],
+      "correctIndex": 1,
+      "explanation": "Dans le Discours sur l’origine de l’inégalité, Rousseau définit la perfectibilité comme la capacité indéfinie de l’homme à se transformer et à progresser (ou à se dégrader) par la culture."
+    },
+    {
+      "question": "Que conclut Lucien Malson de l’étude des « enfants sauvages » (1964) ?",
+      "options": [
+        "Que le langage est purement inné",
+        "Que l’homme n’a pas de nature figée mais une histoire et ne devient humain que dans la culture sociale",
+        "Que l’éducation est inutile",
+        "Que les animaux possèdent une culture identique à celle de l’homme"
+      ],
+      "correctIndex": 1,
+      "explanation": "Lucien Malson montre que privé de milieu social et culturel, l’enfant ne développe ni langage articulé ni posture pleinement humaine."
+    },
+    {
+      "question": "Qui est l’auteur de la phrase : « Chacun appelle barbarie ce qui n’est pas de son usage » ?",
+      "options": [
         "René Descartes",
-        "Platon"
+        "Michel de Montaigne",
+        "Emmanuel Kant",
+        "Thomas Hobbes"
+      ],
+      "correctIndex": 1,
+      "explanation": "Montaigne dénonce l’ethnocentrisme dans son célèbre essai « Des Cannibales » (Essais, I, 31, 1580)."
+    },
+    {
+      "question": "Dans quel ouvrage Claude Lévi-Strauss critique-t-il l’ethnocentrisme et défend-il la « coalition des cultures » ?",
+      "options": [
+        "Le Contrat social",
+        "Race et Histoire",
+        "La Pensée africaine",
+        "Le Principe responsabilité"
+      ],
+      "correctIndex": 1,
+      "explanation": "Publié en 1952 pour l’UNESCO, Race et Histoire réfute le racisme et montre que le progrès humain naît de l’échange entre cultures diverses."
+    },
+    {
+      "question": "Quel est le danger principal du relativisme culturel absolu ?",
+      "options": [
+        "Il encourage le dialogue entre les peuples",
+        "Il empêche de condamner des pratiques contraires aux droits humains et à la dignité universelle",
+        "Il impose la langue française à toute la planète",
+        "Il nie l’existence de la nature"
+      ],
+      "correctIndex": 1,
+      "explanation": "En affirmant que toutes les pratiques se valent absolument, le relativisme intégral désarme toute critique éthique face aux injustices commises au nom de la tradition."
+    },
+    {
+      "question": "Dans la sixième partie du Discours de la méthode, quelle ambition René Descartes formule-t-il grâce à la science pratique ?",
+      "options": [
+        "Abandonner toute technique pour vivre dans les forêts",
+        "Nous rendre « comme maîtres et possesseurs de la nature »",
+        "Interdire la médecine",
+        "Supprimer la philosophie"
+      ],
+      "correctIndex": 1,
+      "explanation": "Descartes espère que la connaissance des lois physiques permettra d’alléger le travail humain et de perfectionner la médecine."
+    },
+    {
+      "question": "Que signifie l’adage de Francis Bacon : « On ne commande à la nature qu’en lui obéissant » ?",
+      "options": [
+        "Qu’il faut renoncer à toute science",
+        "Que l’action technique efficace suppose de connaître et de respecter les lois propres de la nature",
+        "Que la nature est dotée d’une volonté politique",
+        "Que les humains doivent obéir aux animaux"
+      ],
+      "correctIndex": 1,
+      "explanation": "Dans le Novum Organum, Bacon rappelle que toute technique qui méconnaît ou viole les lois naturelles finit par échouer ou se retourner contre l’homme."
+    },
+    {
+      "question": "Quel philosophe français propose en 1990 de compléter le contrat social par un « Contrat naturel » avec la Terre ?",
+      "options": [
+        "Michel Serres",
+        "Auguste Comte",
+        "Jean-Paul Sartre",
+        "Lucien Lévy-Bruhl"
       ],
       "correctIndex": 0,
-      "explanation": "C'est Jean-Jacques Rousseau qui met en avant la perfectibilité comme faculté spécifique permettant à l'homme de se transformer hors de la simple nécessité animale."
+      "explanation": "Dans Le Contrat naturel (1990), Michel Serres appelle à passer d’une relation de parasitisme destructeur envers la planète à une relation de symbiose et de droit."
     },
     {
-      "question": "Selon Claude Lévi-Strauss, quel phénomène marque le seuil de passage de la nature à la culture ?",
+      "question": "Selon Maurice Merleau-Ponty, comment s’articulent nature et culture chez l’être humain ?",
       "options": [
-        "L'invention de l'écriture",
-        "L'interdit de l'inceste",
-        "La découverte du feu",
-        "La fondation de la cité politique"
+        "Elles sont totalement séparées en deux étages étanches",
+        "Tout est à la fois fabriqué (culturel) et naturel chez l’homme : la culture façonne jusqu’à nos comportements biologiques",
+        "La nature disparaît complètement dès la naissance",
+        "Seule la culture existe réellement"
       ],
       "correctIndex": 1,
-      "explanation": "L'interdit de l'inceste est à la fois universel (nature) et normatif (culture), constituant ainsi le pont logique entre les deux ordres."
-    },
-    {
-      "question": "Comment définit-on l'ethnocentrisme ?",
-      "options": [
-        "Une étude scientifique objective des différentes ethnies",
-        "Le refus total de toute forme d'appartenance nationale",
-        "La tendance à juger les autres cultures à partir des normes de sa propre culture",
-        "L'égalitarisme absolu entre toutes les civilisations de la planète"
-      ],
-      "correctIndex": 2,
-      "explanation": "L'ethnocentrisme consiste à ériger sa propre culture en norme universelle pour disqualifier ou juger négativement les modes de vie étrangers."
-    },
-    {
-      "question": "Quel auteur a écrit 'Race et Histoire' pourfendant l'attitude ethnocentriste ?",
-      "options": [
-        "Karl Marx",
-        "Friedrich Nietzsche",
-        "Claude Lévi-Strauss",
-        "Jean-Paul Sartre"
-      ],
-      "correctIndex": 2,
-      "explanation": "Claude Lévi-Strauss a rédigé 'Race et Histoire' à la demande de l'UNESCO pour dénoncer le racisme et l'ethnocentrisme."
-    },
-    {
-      "question": "Pour Hegel, quel rôle joue le travail dans la relation entre l'homme et la nature ?",
-      "options": [
-        "Il aliène définitivement l'homme dans la matière brute",
-        "Il permet à l'homme de nier la nature extérieure et de se réaliser comme conscience libre",
-        "Il est sans impact sur l'évolution spirituelle de l'humanité",
-        "Il soumet l'homme aux lois implacables de la nécessité biologique"
-      ],
-      "correctIndex": 1,
-      "explanation": "Chez Hegel, le travail est l'activité négatrice par laquelle l'homme transforme la nature et s'objective en elle pour prendre conscience de sa liberté."
+      "explanation": "Merleau-Ponty souligne l’imbrication profonde de la nature et de la culture dans le corps vécu humain."
     }
   ],
   "fiche_memo": [
-    "La nature désigne l'inné, le biologique et l'universel ; la culture désigne l'acquis, le social et le divers.",
-    "Rousseau analyse le passage de l'état de nature à la société à travers le concept de perfectibilité.",
-    "Lévi-Strauss identifie l'interdit de l'inceste comme le fait charnière entre nature (universalité) et culture (règle sociale).",
-    "Le travail selon Hegel est l'acte par lequel l'homme humanise la nature et se libère de l'animalité.",
-    "L'ethnocentrisme est le biais par lequel on absolutise ses propres valeurs culturelles pour rejeter l'Autre dans la barbarie.",
-    "Le relativisme culturel invite à reconnaître la dignité de chaque culture sans tomber dans l'apologie aveugle de toutes les coutumes."
+    "Définitions : Nature = l’inné, le biologique, l’universel spontané (et l’environnement extérieur). Culture = l’acquis, l’institué, le transmis en société (sens anthropologique d’E. Tylor).",
+    "Critère de Claude Lévi-Strauss (1949) : l’universel = nature ; la règle particulière = culture. La prohibition de l’inceste (universelle et normative) est la charnière entre les deux et fonde l’échange social (exogamie).",
+    "Hominisation par la culture : Rousseau (la « perfectibilité » distingue l’homme de l’animal), Kant (« L’homme ne peut devenir homme que par l’éducation »), Lucien Malson (les « enfants sauvages » prouvent que l’homme n’a pas de nature achevée hors de la société).",
+    "Imbrication : Merleau-Ponty rappelle que chez l’homme, nature et culture sont indissociables (l’homme est « naturellement culturel »).",
+    "Critique de l’ethnocentrisme : Montaigne (« Chacun appelle barbarie ce qui n’est pas de son usage », Essais) et Lévi-Strauss (Race et Histoire : « Le barbare, c’est d’abord l’homme qui croit à la barbarie » ; coalition des cultures).",
+    "Limite du relativisme absolu : respecter la diversité culturelle ne doit jamais conduire à justifier des atteintes à la dignité humaine universelle (Kant).",
+    "Nature extérieure et technique : Descartes (« comme maîtres et possesseurs de la nature »), nuance de Bacon (« commander à la nature en lui obéissant »), réponse écologique contemporaine (Hans Jonas, Michel Serres — Le Contrat naturel)."
   ],
   "lexique": [
     {
       "terme": "Nature",
-      "definition": "Ensemble des caractères innés, universels et biologiques transmis par hérédité et indépendants des conventions humaines."
+      "definition": "Ensemble de ce qui existe indépendamment de l’action humaine (monde physique) ; chez l’homme, ce qui est inné, biologique et héréditaire."
     },
     {
       "terme": "Culture",
-      "definition": "Ensemble des acquis, des techniques, des institutions, des croyances et des valeurs transmis par l'éducation et la vie en société."
+      "definition": "Ensemble des œuvres, langues, techniques, normes, croyances et valeurs créées et transmises par l’homme en société."
     },
     {
-      "terme": "Inné",
-      "definition": "Qualifie ce qui est présent dès la naissance chez un individu, inscrit dans son patrimoine génétique."
-    },
-    {
-      "terme": "Acquis",
-      "definition": "Qualifie ce qui est obtenu au cours de l'existence par l'apprentissage, l'expérience et l'influence du milieu social."
-    },
-    {
-      "terme": "Ethnocentrisme",
-      "definition": "Attitude consistant à privilégier les normes de sa propre culture et à disqualifier les autres groupes humains jugés inférieurs."
+      "terme": "Instinct",
+      "definition": "Comportement héréditaire, stéréotypé et propre à une espèce animale, permettant l’adaptation immédiate sans apprentissage."
     },
     {
       "terme": "Perfectibilité",
-      "definition": "Faculté propre à l'homme, mise en avant par Rousseau, qui lui permet de se perfectionner et de se transformer au cours de l'histoire."
+      "definition": "Chez Rousseau, faculté propre à l’être humain de se transformer, d’apprendre et de progresser (ou de se dégrader) indéfiniment par la culture."
     },
     {
-      "terme": "Universalité",
-      "definition": "Caractère de ce qui s'applique à l'ensemble des êtres humains sans exception, critère souvent associé à la nature."
+      "terme": "Prohibition de l’inceste",
+      "definition": "Interdit universel mais variable des unions sexuelles entre proches parents ; selon Lévi-Strauss, règle fondatrice du passage de la nature à la culture."
+    },
+    {
+      "terme": "Ethnocentrisme",
+      "definition": "Attitude consistant à ériger sa propre culture en norme absolue et à juger inférieures ou « barbares » les cultures différentes."
+    },
+    {
+      "terme": "Relativisme culturel",
+      "definition": "Position selon laquelle chaque culture ne peut être comprise qu’à partir de ses propres valeurs ; poussé à l’extrême, il nie toute norme éthique universelle."
+    },
+    {
+      "terme": "Acculturation",
+      "definition": "Processus de transformation culturelle résultant du contact prolongé entre deux cultures différentes (échange, métissage ou domination)."
+    },
+    {
+      "terme": "Contrat naturel",
+      "definition": "Concept de Michel Serres (1990) invitant l’humanité à établir un rapport juridique et éthique de symbiose et de respect envers la Terre."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Lévi-Strauss",
+      "front": "Pourquoi la prohibition de l’inceste est-elle la charnière entre nature et culture selon Lévi-Strauss ?",
+      "back": "Parce qu’elle est universelle (comme la nature) tout en étant une règle sociale variable (comme la culture), obligeant les familles à l’alliance (exogamie)."
+    },
+    {
+      "tag": "Éducation",
+      "front": "Quelle est la thèse d’Emmanuel Kant sur le rapport entre nature humaine et éducation ?",
+      "back": "« L’homme ne peut devenir homme que par l’éducation » : l’humanité n’est pas achevée par l’instinct, elle s’accomplit par la transmission culturelle."
+    },
+    {
+      "tag": "Anthropologie",
+      "front": "Que prouve le cas des « enfants sauvages » analysé par Lucien Malson ?",
+      "back": "Que privé de milieu social et culturel, un individu biologiquement humain ne développe ni langage articulé ni comportement proprement humain."
+    },
+    {
+      "tag": "Montaigne",
+      "front": "Comment Montaigne démasque-t-il l’ethnocentrisme dans « Des Cannibales » ?",
+      "back": "Par la formule : « Chacun appelle barbarie ce qui n’est pas de son usage » — chaque peuple prend ses coutumes locales pour la norme de la raison."
+    },
+    {
+      "tag": "Éthique",
+      "front": "Comment éviter à la fois l’ethnocentrisme et le relativisme culturel absolu ?",
+      "back": "En valorisant la diversité légitime des cultures tout en maintenant des principes universels de dignité humaine (droits humains, impératif catégorique)."
+    },
+    {
+      "tag": "Écologie",
+      "front": "Quelle nuance Francis Bacon et Michel Serres apportent-ils au rêve de maîtrise technique de la nature ?",
+      "back": "Bacon rappelle qu’on ne commande à la nature qu’en obéissant à ses lois, et Serres propose un « contrat naturel » de symbiose avec la Terre."
     }
   ],
   "metadata_future": {
     "wolof_pret": false
-  },
-  "partie": "Programme officiel",
-  "resume_court": "Étude approfondie de la distinction et de l'articulation entre nature et culture à travers les philosophies de Rousseau, Lévi-Strauss et Hegel, tout en interrogeant la critique de l'ethnocentrisme."
+  }
 }

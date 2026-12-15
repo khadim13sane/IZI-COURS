@@ -6,74 +6,140 @@
   "numero_chapitre": 1,
   "titre_chapitre": "Les origines et la spécificité de la réflexion philosophique",
   "duree_heures": 4,
+  "partie": "Domaine I — La réflexion philosophique",
+  "resume_court": "Étude approfondie de la naissance historique et existentielle de la philosophie : passage du mythe au logos, rôle moteur de l’étonnement et du doute, distinction rigoureuse entre philosophie, sens commun, religion et science, et débat contemporain sur la pluralité des foyers d’origine (Grèce antique et Égypte pharaonique).",
   "objectifs_pedagogiques": [
-    "Expliquer le passage du mythe au logos",
-    "Distinguer la philosophie de la religion, de la science et du sens commun",
-    "Comprendre l'étonnement et le doute comme moteurs du questionnement"
+    "Expliquer la rupture intellectuelle et politique du passage du mythos au logos en Grèce antique tout en intégrant le débat sur les origines égyptiennes",
+    "Analyser l’étonnement (thaumazein) et le doute méthodique comme moteurs originels du questionnement philosophique",
+    "Distinguer rigoureusement la philosophie de l’opinion (doxa), de la religion et de la science expérimentale",
+    "Caractériser la philosophie comme amour critique de la sagesse et effort autonome de conceptualisation",
+    "Mobiliser les auteurs de référence (Socrate, Platon, Aristote, Descartes, Kant, Cheikh Anta Diop) dans une dissertation ou un commentaire de texte au BAC"
   ],
   "prerequis": [
-    "Notions de base sur la culture et la société",
-    "Capacité à analyser un texte argumentatif"
+    "Maîtriser la distinction entre récit narratif, discours argumentatif et explication scientifique",
+    "Connaître les grandes lignes de l’Antiquité méditerranéenne et africaine (Égypte pharaonique, Grèce classique)",
+    "Savoir identifier la thèse et les arguments d’un texte d’idées"
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Que signifie étymologiquement le mot « philosophie » (philosophia) ?",
+      "options": [
+        "La possession définitive de la sagesse",
+        "L’amour et la recherche constante de la sagesse",
+        "L’art de convaincre par des discours séduisants",
+        "L’étude exclusive des textes religieux"
+      ],
+      "correctIndex": 1,
+      "explanation": "Composé de philein (aimer, tendre vers) et sophia (sagesse, savoir), le terme philosophia, attribué à Pythagore et repris par Platon, désigne non pas la possession orgueilleuse du savoir, mais sa quête humble et inachevée."
+    },
+    {
+      "question": "Dans le Théétète de Platon, quel affect est présenté comme le seul véritable commencement de la philosophie ?",
+      "options": [
+        "La crainte des dieux",
+        "Le désir de pouvoir politique",
+        "L’étonnement (thaumazein)",
+        "La résignation face au destin"
+      ],
+      "correctIndex": 2,
+      "explanation": "Platon écrit dans le Théétète (155d) : « Cet état qui consiste à s’étonner est tout à fait d’un philosophe ; la philosophie en effet ne débute pas autrement. » Aristote reprendra cette thèse au livre A de la Métaphysique."
+    },
+    {
+      "question": "Par quoi la démarche philosophique se distingue-t-elle fondamentalement de la doxa (opinion commune) ?",
+      "options": [
+        "Elle s’appuie sur la majorité populaire",
+        "Elle soumet toute croyance à l’examen critique et à la justification rationnelle",
+        "Elle rejette systématiquement l’usage de la langue courante",
+        "Elle interdit tout débat contradictoire"
+      ],
+      "correctIndex": 1,
+      "explanation": "La doxa est une croyance immédiate, non examinée et souvent dictée par l’habitude ou le préjugé ; la philosophie exige au contraire de rendre raison (logon didonai) de chaque affirmation."
+    }
   ],
   "sections": [
     {
-      "titre": "1. Du mythe au logos : l'éveil critique",
+      "titre": "1. Origines historiques : du mythos au logos et débat sur les foyers originels",
       "explication_complete": [
-        "L'acte de naissance de la philosophie en Grèce ancienne, aux VIe et Ve siècles avant notre ère, correspond à une rupture intellectuelle majeure qualifiée de passage du mythe au logos.",
-        "Le mythe, ou mythos, constitue une explication du monde et des origines fondée sur le récit fabuleux, la tradition sacrée et l'intervention de puissances surnaturelles ou divines. Il s'impose par l'autorité de la coutume et ne tolère pas la discussion critique.",
-        "Avec l'émergence de la cité (polis) et le développement de la démocratie, un espace de débat public se libère. Le logos, quant à lui, désigne la raison discursive, le discours argumenté, la recherche de causes rationnelles et l'explication logique du monde.",
-        "Cette mutation est inséparable de l'étonnement (thaumazein), que Platon et Aristote considèrent comme le commencement de la philosophie. C'est parce que l'être humain s'arrête pour contempler l'univers avec perplexité qu'il cherche à comprendre au-delà des apparences."
+        "La tradition historiographique occidentale situe la naissance de la philosophie en Ionie (Grèce antique), au VIe siècle avant notre ère, avec l’école de Milet (Thalès, Anaximandre, Anaximène). Cet événement est classiquement décrit comme le passage du mythos au logos. Le mythos désigne le récit sacré, anonyme et traditionnel qui explique la genèse du cosmos (cosmogonie) et les phénomènes naturels par l’intervention arbitraire de divinités anthropomorphes : la foudre est l’arme de Zeus, les séismes résultent de la colère de Poséidon. Le logos, à l’inverse, désigne la raison discursive, la parole argumentée et l’ordre intelligible du monde : les Milésiens cherchent un principe matériel immanent (l’eau chez Thalès, l’apeiron ou indéfini chez Anaximandre, l’air chez Anaximène) pour rendre compte de la nature (physis) sans recourir au surnaturel.",
+        "L’historien Jean-Pierre Vernant a montré dans Les Origines de la pensée grecque (1962) que cette mutation intellectuelle est inséparable d’une révolution politique : l’avènement de la polis (cité grecque). Lorsque la souveraineté cesse d’être le secret du palais royal pour être déposée « au milieu » (es meson) sur l’agora, la parole devient l’outil central de la décision collective. Le citoyen doit désormais persuader ses égaux par des arguments publics et soumis à la contradiction. La raison philosophique est ainsi « fille de la cité » : elle naît dans un espace d’isonomie (égalité devant la loi) où la vérité n’est plus décrétée d’en haut mais construite par la discussion critique.",
+        "Toutefois, l’expression « miracle grec » — popularisée au XIXe siècle par Ernest Renan pour suggérer une apparition ex nihilo de la raison en Grèce — est aujourd’hui vivement contestée par l’historiographie critique et par les penseurs africains. Dès l’Antiquité, Hérodote, Platon (dans le Timée) et Aristote (dans la Métaphysique, A, 1, 981b) reconnaissent l’antériorité des prêtres égyptiens dans l’invention des mathématiques et des arts théoriques grâce au loisir (scholè) dont ils disposaient. Au XXe siècle, le savant sénégalais Cheikh Anta Diop, dans Nations nègres et culture (1954) puis Civilisation ou barbarie (1981), démontre que Thalès, Pythagore et Platon ont séjourné et étudié en Égypte pharaonique, où les cosmogonies d’Héliopolis, d’Hermopolis et de Memphis contenaient déjà des catégories conceptuelles élaborées (le Noun comme matière primordiale, la Maât comme ordre cosmique et justice).",
+        "Il convient donc de nuancer l’opposition trop rigide entre mythe et raison : le logos n’anéantit pas brutalement le mythe, pas plus que la raison n’est le monopole d’un seul peuple. Platon lui-même recourt au mythe (mythe de la Caverne, mythe d’Er) lorsque le discours purement démonstratif atteint ses limites. Reconnaître la pluralité des foyers de rationalité (Égypte ancienne, Mésopotamie, Inde, Chine, Grèce) permet d’aborder l’origine de la philosophie sans eurocentrisme tout en conservant la rigueur de sa définition : la philosophie commence partout où l’esprit humain ose examiner rationnellement ses propres croyances."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "La rupture épistémologique du mythe au logos",
-          "contenu": "Le passage du mythe au logos marque le passage d'une explication par le récit surnaturel et dogmatique à une explication par la démonstration rationnelle et l'argumentation critique."
+          "titre": "Définition du passage du mythos au logos",
+          "contenu": "Le passage du mythos au logos ne signifie pas la disparition totale de l’imaginaire, mais le déplacement du critère de vérité : on passe d’un récit légitimé par l’autorité sacrée de la tradition à un discours argumenté, cohérent et exposé à la réfutation rationnelle."
         },
         {
           "type": "EXEMPLE_RESOLU",
-          "titre": "L'exemple de Thalès de Milet",
-          "contenu": "Plutôt que d'attribuer les tremblements de terre à la colère de Poséidon (explication mythique), le philosophe présocratique Thalès avance que la Terre flotte sur l'eau et subit des mouvements analogues à ceux d'un navire. Même si cette hypothèse physique sera dépassée, la méthode d'investigation est désormais rationnelle."
-        }
-      ],
-      "formules": [
-        "Philosophie = Passage du Mythos au Logos"
-      ]
-    },
-    {
-      "titre": "2. L'étonnement et le doute : moteurs du questionnement",
-      "explication_complete": [
-        "Pour philosopher, il faut d'abord rompre avec l'évidence quotidienne et le sens commun. Le sens commun se contente d'opinions (doxa) non examinées, dictées par l'utilité pratique ou l'habitude.",
-        "L'étonnement bouleverse cette quiétude. Face à la complexité du réel, l'esprit prend conscience de son ignorance, ce qui constitue le premier pas vers la connaissance véritable, illustré par la formule socratique : Je sais que je ne sais rien.",
-        "À cet étonnement s'ajoute le doute méthodique. Qu'il s'agisse du doute cartésien, qui consiste à rejeter tout ce qui n'est pas certain pour bâtir la science sur un roc indubitable, ou du doute philosophique général, il permet de suspendre le jugement pour atteindre la vérité."
-      ],
-      "encadres": [
-        {
-          "type": "METHODE",
-          "titre": "Comment problématiser une notion",
-          "contenu": "Problematiser consiste à refuser les évidences premières. Face à un sujet, il ne faut jamais répondre par un simple oui ou non immédiat, mais mettre en lumière la contradiction ou la tension interne que le sujet recèle."
-        },
-        {
-          "type": "ATTENTION",
-          "titre": "Confusion fréquente avec le scepticisme destructeur",
-          "contenu": "Le doute philosophique ne doit pas être confondu avec un scepticisme stérile qui renoncerait à toute vérité. Il est un outil d'exigence intellectuelle visant à fonder la certitude."
+          "titre": "Thalès de Milet et la Maât égyptienne",
+          "contenu": "Au lieu d’expliquer une éclipse de soleil (celle de 585 av. J.-C.) comme un mauvais présage divin, Thalès s’appuie sur les relevés astronomiques accumulés en Égypte et en Mésopotamie pour la prédire rationnellement. De même, dans l’Égypte ancienne, la notion de Maât articule déjà ordre de la nature, vérité et justice sociale, préfigurant la réflexion cosmologique et éthique."
         }
       ],
       "formules": []
     },
     {
-      "titre": "3. Spécificité de la démarche philosophique",
+      "titre": "2. Origines existentielles : étonnement, doute et conscience de l’ignorance",
       "explication_complete": [
-        "La philosophie se distingue nettement des autres formes de pensée et d'activité humaine, bien qu'elle entretienne avec elles des relations étroites.",
-        "Face à la religion, la philosophie se différencie par son recours exclusif à la raison critique et à l'argumentation, là où la religion repose sur la foi, la révélation et le dogme sacré. La philosophie ne demande pas de croire, mais de comprendre.",
-        "Face à la science, la philosophie se distingue par son objet et sa méthode. La science découpe des objets particuliers et utilise l'expérimentation et la formalisation mathématique pour formuler des lois vérifiables. La philosophie, quant à elle, interroge le sens global de l'existence, les valeurs et les conditions de possibilité de la science elle-même (épistémologie).",
-        "Enfin, face au sens commun, la philosophie exige une rupture radicale : elle transforme l'opinion en savoir fondé."
+        "Au-delà de son commencement historique (début dans le temps), la philosophie possède une origine permanente (source toujours active dans chaque conscience), selon la distinction établie par Karl Jaspers dans son Introduction à la philosophie (1950). Cette origine existentielle réside d’abord dans l’étonnement (thaumazein). Dans le Théétète (155d), Platon fait dire à Socrate que l’étonnement est la marque propre du philosophe ; Aristote précise dans la Métaphysique (A, 2, 982b) : « C’est en effet l’étonnement qui poussa, comme aujourd’hui, les premiers penseurs aux spéculations philosophiques. » S’étonner en philosophie, ce n’est pas être surpris par un fait extraordinaire, mais s’arrêter devant ce qui semble aller de soi (le temps, la justice, la mort, le langage) et découvrir soudain qu’on ne le comprend pas véritablement.",
+        "L’étonnement conduit immédiatement à la conscience de sa propre ignorance, incarnée par la figure fondatrice de Socrate. Dans l’Apologie de Socrate de Platon, l’oracle de Delphes ayant déclaré que nul n’est plus sage que Socrate, celui-ci interroge les hommes politiques, les poètes et les artisans d’Athènes. Il découvre qu’ils croient savoir ce qu’ils ignorent, alors que lui possède une « sagesse humaine » décisive : il sait qu’il ne sait rien. Par sa méthode — l’ironie (feindre l’ignorance pour amener l’interlocuteur à contredire ses faux savoirs) suivie de la maïeutique (l’art d’accoucher les esprits) —, Socrate montre que la philosophie est une purification de l’opinion (doxa) qui libère l’individu de la suffisance dogmatique.",
+        "À l’époque moderne, René Descartes érige le doute méthodique en véritable porte d’entrée de la philosophie. Dans les Méditations métaphysiques (1641) et le Discours de la méthode (1637), Descartes décide de rejeter provisoirement comme absolument faux tout ce en quoi il peut imaginer le moindre doute : les témoignages des sens (parfois trompeurs), les raisonnements (sujets à l’erreur) et même la réalité du monde extérieur (hypothèse du rêve puis du malin génie). Contrairement au doute sceptique qui s’installe dans l’incertitude par lassitude, le doute cartésien est méthodique, volontaire et hyperbolique : il vise à dégager une certitude première inébranlable, le Cogito (« Je pense, donc je suis »).",
+        "Karl Jaspers ajoute une troisième source existentielle : les « situations-limites » (la mort, la souffrance, la faute, l’échec, la lutte). Face à l’expérience brutale de sa finitude, l’homme ne peut plus se réfugier dans les automatismes du quotidien ni dans les recettes techniques. Le questionnement philosophique jaillit alors comme un besoin vital de sens. Philosopher, c’est ainsi convertir le malaise de l’incertitude en exigence de lucidité."
+      ],
+      "encadres": [
+        {
+          "type": "ATTENTION",
+          "titre": "Ne pas confondre doute méthodique et scepticisme",
+          "contenu": "Le sceptique (tel Pyrrhon) doute pour douter et conclut à la suspension définitive du jugement (épokhè). Descartes, au contraire, doute pour fonder la certitude : son doute est un instrument provisoire destiné à éliminer le sable mouvant des préjugés pour atteindre le roc de la vérité."
+        },
+        {
+          "type": "METHODE",
+          "titre": "Transformer une évidence en problème philosophique",
+          "contenu": "Pour problématiser un sujet au BAC, appliquez le geste socratique : partez de la réponse spontanée du sens commun (« il est évident que... »), puis montrez en quoi cette évidence se heurte à une contradiction ou à une autre exigence légitime (« pourtant, si l’on admet cela, ne risque-t-on pas de... ? »)."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "3. Spécificité de la philosophie face au sens commun, à la religion et à la science",
+      "explication_complete": [
+        "Pour saisir ce qu’est la philosophie, il faut la délimiter par rapport aux trois grands discours avec lesquels elle coexiste : le sens commun, la religion et la science. Le sens commun (la doxa) est l’ensemble des croyances immédiates, des proverbes et des habitudes qui permettent d’agir efficacement dans la vie quotidienne. Or, comme l’observe Gaston Bachelard dans La Formation de l’esprit scientifique (1938), « l’opinion pense mal ; elle ne pense pas : elle traduit des besoins en connaissances ». La philosophie opère une rupture critique avec l’opinion en exigeant définitions rigoureuses, cohérence logique et mise à l’épreuve des préjugés.",
+        "Face à la religion, la distinction porte sur le fondement de l’adhésion et le rapport à l’autorité. La religion repose sur la foi, la Révélation transcendante, les textes sacrés et la transmission communautaire de dogmes tenus pour intangibles. Le croyant adhère librement à une vérité qui dépasse la seule raison humaine. La philosophie, en revanche, s’appuie exclusivement sur les ressources de la raison naturelle et de l’expérience critique : elle ne reconnaît aucun dogme soustrait à l’examen. Cela ne signifie nullement que la philosophie soit nécessairement athée ou hostile à la religion ; de grands philosophes (Saint Augustin, Ibn Rushd/Averroès, Thomas d’Aquin, Descartes, Souleymane Bachir Diagne) ont pensé l’articulation féconde entre foi et raison. Mais même lorsqu’il réfléchit sur Dieu, le philosophe argumente par concepts et non par argument d’autorité.",
+        "Face à la science, la démarcation concerne l’objet, la méthode et la finalité. Chaque science positive (physique, biologie, chimie, sociologie) découpe un secteur particulier du réel, élabore des hypothèses quantifiables et les soumet à la vérification expérimentale afin d’établir des lois universelles expliquant le « comment » des phénomènes. En science, les résultats s’accumulent et les théories anciennes sont dépassées (la physique d’Einstein dépasse celle de Newton). La philosophie, elle, ne dispose ni de laboratoire ni de preuves expérimentales définitives : elle interroge le sens global de l’existence, les valeurs morales et politiques (le bien, le juste, le beau) ainsi que les fondements et limites de la science elle-même (épistémologie).",
+        "Contrairement à une idée reçue, la philosophie n’est pas une « pré-science » vouée à disparaître au fur et à mesure que les sciences progressent (thèse positiviste d’Auguste Comte). Lorsque la biologie explique comment modifier un génome humain, elle ne dit pas s’il est juste ou légitime de le faire : la question éthique reste intégralement philosophique. C’est pourquoi l’histoire de la philosophie n’est pas un cimetière d’erreurs périmées : Platon, Aristote ou Kant demeurent nos contemporains dans la discussion des problèmes humains."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "Distinction fondamentale : Philosophie et Science",
-          "contenu": "La science cherche le comment des phénomènes mesurables et expérimentaux, tandis que la philosophie recherche le pourquoi ultime et le sens des concepts."
+          "titre": "Tableau de démarcation : Philosophie, Science, Religion, Doxa",
+          "contenu": "Doxa : certitude immédiate, utilitaire et non examinée. Religion : adhésion par la foi à une Révélation et à des dogmes sacrés. Science : explication objective et vérifiable du « comment » d’un domaine précis du réel. Philosophie : questionnement rationnel, critique et ouvert sur le sens, les valeurs et les fondements."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Un même phénomène sous trois regards : la mort",
+          "contenu": "Le médecin (science) constate et explique l’arrêt irréversible des fonctions cérébrales et cardiaques. L’imam ou le prêtre (religion) situe la mort dans l’horizon de l’au-delà et du salut selon la Révélation. Le philosophe (de Platon à Heidegger) interroge ce que la conscience de notre finitude change à la valeur de notre vie et à notre liberté."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "4. La philosophie comme activité critique : « apprendre à philosopher »",
+      "explication_complete": [
+        "S’il n’existe pas de définition unique et close de la philosophie, c’est parce que la question « Qu’est-ce que la philosophie ? » est déjà une question philosophique. Une formule célèbre d’Emmanuel Kant dans la Critique de la raison pure (1781) éclaire cette spécificité : « On ne peut apprendre la philosophie ; on ne peut qu’apprendre à philosopher. » Kant oppose ici la connaissance historique (répéter fidèlement la doctrine d’un maître comme un « masque de plâtre ») à la connaissance rationnelle (exercer par soi-même sa faculté de juger). Mémoriser des citations de Platon ou de Descartes sans les confronter à un problème vivant, ce n’est pas encore philosopher.",
+        "Dans son opuscule Qu’est-ce que les Lumières ? (1784), Kant résume cet esprit d’autonomie par la devise latine Sapere aude ! (« Aie le courage de te servir de ton propre entendement »). La philosophie exige de sortir de l’état de « minorité », cette paresse qui consiste à laisser des tuteurs (livres, gourous, rumeurs, algorithmes) penser à notre place. Elle est donc une discipline de libération intellectuelle indissociable de l’esprit critique et de la responsabilité individuelle.",
+        "Au XXe siècle, Gilles Deleuze et Félix Guattari, dans Qu’est-ce que la philosophie ? (1991), proposent une définition rigoureuse de l’activité philosophique : « La philosophie est l’art de former, d’inventer, de fabriquer des concepts. » Un concept n’est pas un simple mot du dictionnaire ; c’est un outil intellectuel forgé pour résoudre un problème précis (comme le Cogito chez Descartes, le contrat social chez Rousseau ou la négritude critique chez Senghor). Philosopher, c’est donc clarifier les notions, tracer des distinctions fines (ex. : légalité vs légitimité, croire vs savoir) et construire une argumentation cohérente.",
+        "Dans le contexte sénégalais et africain contemporain — marqué par la saturation informationnelle des réseaux sociaux, les manipulations idéologiques et les défis de la gouvernance démocratique — cette spécificité de la philosophie revêt une actualité brûlante. Apprendre à philosopher en classe de Terminale, ce n’est pas fuir le réel dans des abstractions stériles : c’est s’armer de la rigueur du logos pour discerner le vrai du faux, résister au fanatisme et participer de façon éclairée à la vie de la cité."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Les trois opérations fondamentales du travail philosophique",
+          "contenu": "Philosopher mobilise trois gestes inséparables : 1) Problématiser (mettre en lumière la tension cachée dans une question) ; 2) Conceptualiser (définir avec précision et distinguer les notions voisines) ; 3) Argumenter (justifier une thèse par des raisons cohérentes et discuter les objections)."
+        },
+        {
+          "type": "METHODE",
+          "titre": "Comment utiliser les auteurs au BAC sans réciter un cours",
+          "contenu": "Ne présentez jamais un philosophe comme une autorité indiscutable (« Platon dit que... donc c’est vrai »). Introduisez l’auteur comme un allié conceptuel qui éclaire un argument précis, puis montrez si nécessaire les limites de sa thèse pour faire progresser votre réflexion."
         }
       ],
       "formules": []
@@ -83,146 +149,296 @@
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Définition et distinction conceptuelle",
-      "enonce": "Expliquez brièvement en quoi la démarche philosophique se distingue du dogmatisme religieux à partir de la notion de liberté de pensée.",
+      "titre": "Distinctions conceptuelles fondamentales",
+      "enonce": "Expliquez avec précision la différence entre les trois couples de notions suivants : (a) mythos et logos ; (b) doxa et épistémè ; (c) doute sceptique et doute méthodique.",
       "corrige_etapes": [
-        "Définir le dogmatisme religieux comme l'adhésion à des vérités révélées indiscutables.",
-        "Montrer que la philosophie fonde sa démarche sur l'examen critique et le refus de l'autorité aveugle.",
-        "Conclure que la philosophie fait de la liberté de penser son exigence fondamentale."
+        "(a) Mythos vs Logos : le mythos est un récit sacré et traditionnel expliquant le monde par l’action de dieux et s’imposant par l’autorité de la coutume ; le logos est un discours rationnel, argumenté et cohérent qui recherche des causes intelligibles et accepte la réfutation.",
+        "(b) Doxa vs Épistémè : la doxa désigne l’opinion commune, immédiate, variable et non fondée sur des preuves ; l’épistémè désigne le savoir rigoureux, universel et justifié par la raison (Platon, République, V).",
+        "(c) Doute sceptique vs Doute méthodique : le doute sceptique est une fin en soi qui conclut à l’impossibilité d’atteindre la vérité ; le doute méthodique (Descartes) est un outil provisoire et volontaire visant à écarter toute opinion douteuse afin de fonder une certitude indubitable (le Cogito)."
       ],
       "necessite_schema": false
     },
     {
       "numero": 2,
-      "type": "Approfondissement",
-      "titre": "L'actualité du passage du mythe au logos",
-      "enonce": "Dans un contexte contemporain marqué par la prolifération des infox (fake news) et des croyances irrationnelles sur les réseaux sociaux, comment la méthode philosophique du logos reste-t-elle un rempart démocratique à Dakar ou ailleurs ?",
+      "type": "Application",
+      "titre": "Identifier le registre d’un discours",
+      "enonce": "Un élève affirme : « La philosophie ne sert à rien parce qu’elle ne donne jamais de réponses définitives comme les mathématiques ou la physique. » En vous appuyant sur la spécificité de la philosophie, réfutez méthodiquement cette objection en trois arguments.",
       "corrige_etapes": [
-        "Analyser le phénomène des infox comme une résurgence de formes de croyances non vérifiées comparables aux anciens mythes.",
-        "Mettre en valeur le rôle de l'esprit critique et de l'argumentation rationnelle (le logos) prôné par la philosophie.",
-        "Établir le lien entre cette exigence rationnelle et la maturité du citoyen dans l'espace public démocratique."
+        "Argument 1 (Différence d’objet) : les mathématiques et la physique étudient des objets formels ou mesurables pour établir des lois (« comment »). La philosophie interroge le sens, les valeurs (justice, liberté, dignité) et les fondements, qui ne se mesurent pas en laboratoire.",
+        "Argument 2 (Valeur de la question) : en philosophie, l’absence de consensus définitif n’est pas un échec mais le signe de la liberté de la raison face à des problèmes toujours vivants. Comme l’écrit Karl Jaspers, « en philosophie, les questions sont plus essentielles que les réponses ».",
+        "Argument 3 (Utilité critique) : la philosophie est utile précisément parce qu’elle échappe à l’utilitarisme immédiat ; elle permet d’évaluer l’usage même des sciences et des techniques (bioéthique, intelligence artificielle) et de former l’esprit critique du citoyen."
       ],
       "necessite_schema": false
     },
     {
       "numero": 3,
-      "type": "Sujet_Examen",
-      "titre": "Dissertation philosophique",
-      "enonce": "Sujet : La philosophie est-elle un luxe inutile face aux urgences socio-économiques de l'Afrique contemporaine ?",
+      "type": "Approfondissement",
+      "titre": "Le débat sur le « miracle grec »",
+      "enonce": "Analysez la thèse du « miracle grec » et montrez comment les travaux de Jean-Pierre Vernant d’une part, et de Cheikh Anta Diop d’autre part, permettent de la dépasser selon deux angles complémentaires.",
       "corrige_etapes": [
-        "Introduction : Amener le sujet en constatant les défis matériels et économiques, poser la problématique liée à l'utilité de la réflexion conceptuelle, annoncer le plan.",
-        "Première partie : Examiner l'idée selon laquelle la philosophie serait superflue face à la pauvreté ou au sous-développement matériel.",
-        "Deuxième partie : Montrer au contraire que la philosophie est indispensable pour penser le développement humain, la justice sociale, l'éthique politique et fonder les institutions.",
-        "Synthèse et conclusion : Dépasser l'opposition en affirmant que la liberté de penser et l'esprit critique constituent les conditions même d'un développement authentique et durable."
+        "Définir la thèse du « miracle grec » (Ernest Renan) : l’idée que la raison philosophique et scientifique serait apparue soudainement en Grèce au VIe siècle av. J.-C., sans antécédent extérieur.",
+        "Angle socio-politique (Jean-Pierre Vernant) : la raison grecque n’a rien d’un miracle inexplicable ; elle résulte de conditions historiques concrètes, notamment l’émergence de la cité (polis), de l’écriture alphabétique, de la monnaie et du débat public sur l’agora.",
+        "Angle historique et africain (Cheikh Anta Diop, Nations nègres et culture) : les premiers penseurs grecs (Thalès, Pythagore, Platon) se sont formés auprès des prêtres savants d’Égypte pharaonique, où les mathématiques, l’astronomie et les cosmogonies conceptuelles (Noun, Maât) existaient déjà depuis des siècles.",
+        "Synthèse : ces deux approches se complètent pour récuser le mythe d’une raison née de rien et situer la philosophie dans une histoire humaine plurielle et cumulative."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Logos, rumeurs et citoyenneté numérique",
+      "enonce": "À Dakar comme partout dans le monde, les réseaux sociaux accélèrent la diffusion de rumeurs et d’infox (fake news). En quoi la distinction platonicienne entre doxa et logos ainsi que le doute méthodique cartésien constituent-ils des armes intellectuelles pour le citoyen contemporain ?",
+      "corrige_etapes": [
+        "Diagnostic : les infox reposent sur l’émotion immédiate, le biais de confirmation et l’argument d’autorité anonyme (« on dit que... »), ce qui reproduit la logique de la doxa dénoncée par Platon et Bachelard.",
+        "Apport du doute méthodique (Descartes) : appliquer la première règle de la méthode (ne jamais recevoir aucune chose pour vraie qu’on ne la connaisse évidemment être telle) invite à suspendre son clic de partage, à vérifier la source et à exiger des preuves.",
+        "Apport de la maïeutique socratique et du logos : le débat démocratique exige de confronter les arguments sans céder à l’invective. La philosophie forme ainsi la vigilance critique indispensable à la souveraineté du citoyen."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "Dissertation philosophique (Type BAC Sénégal)",
+      "enonce": "Sujet : La philosophie doit-elle rompre avec l’opinion pour atteindre la vérité ?",
+      "corrige_etapes": [
+        "ANALYSE DU SUJET & PROBLÉMATIQUE : Termes clés : « philosophie » (recherche rationnelle et critique de la vérité), « doit-elle » (obligation de méthode et d’exigence), « rompre » (séparation radicale, coupure), « opinion » (doxa, croyance immédiate non justifiée), « vérité » (accord de la pensée avec le réel et avec elle-même). Paradoxe : si la philosophie se définit par le dépassement des préjugés du sens commun, peut-elle totalement s’affranchir de l’opinion sans se couper de l’expérience humaine et du langage ordinaire dont elle part nécessairement ? Problématique : La rupture avec l’opinion est-elle la condition absolue d’accès à la vérité, ou bien l’opinion recèle-t-elle un point de départ incontournable que la philosophie doit travailler plutôt qu’anéantir ?",
+        "INTRODUCTION RÉDIGÉE : Dans la vie quotidienne, chacun possède des avis spontanés sur la justice, le bonheur ou le bien. Pourtant, dès sa naissance dans l’Athènes antique, la philosophie s’est présentée comme une mise en question radicale de ces évidences communes. Dès lors, une question fondamentale se pose : la philosophie doit-elle rompre avec l’opinion pour atteindre la vérité ? À première vue, l’opinion, changeante et dictée par les habitudes, apparaît comme l’obstacle principal à tout savoir rigoureux. Toutefois, une rupture totale ne risquerait-elle pas de rendre la philosophie élitiste et étrangère au monde vécu, alors même que la recherche du vrai s’amorce toujours à partir de nos croyances initiales ? Nous montrerons d’abord pourquoi la rupture avec la doxa constitue un moment fondateur de la démarche philosophique ; nous examinerons ensuite les limites d’un rejet absolu de l’opinion ; enfin, nous établirons que la philosophie entretient avec l’opinion un rapport dialectique de dépassement critique plutôt que de mépris stérile.",
+        "I. THÈSE — La rupture avec l’opinion est la condition inaugurale de la recherche de la vérité : 1) L’opinion (doxa) est une illusion de savoir : dans l’allégorie de la Caverne (République, VII), Platon montre que les prisonniers prennent les ombres pour le réel ; la libération exige une conversion douloureuse hors de la caverne des opinions. 2) Le doute méthodique de Descartes (Discours de la méthode) impose de faire table rase des préjugés reçus depuis l’enfance pour édifier un savoir certain. 3) Bachelard confirme en épistémologie que « l’opinion a, en droit, toujours tort » et qu’il faut opérer une rupture épistémologique.",
+        "II. ANTITHÈSE — Une rupture absolue avec l’opinion est cependant impossible et risquée : 1) La philosophie part toujours du langage ordinaire et des opinions déjà là : Socrate ne philosophe pas dans une tour d’ivoire, il dialogue sur l’agora avec des citoyens et part de leurs définitions initiales pour les faire accoucher d’une vérité plus haute. 2) Aristote (Topiques, Éthique à Nicomaque) réhabilite les endoxa (opinions probables et partagées par la majorité ou les sages) comme point de départ fécond de la réflexion éthique et politique. 3) L’« opinion droite » (orthè doxa) évoquée par Platon dans le Ménon peut déjà guider efficacement l’action, même si elle manque de fondement stable.",
+        "III. SYNTHÈSE — Ni soumission à l’opinion, ni mépris dogmatique : le travail critique de rectification : 1) La philosophie ne détruit pas l’opinion par arrogance ; elle la soumet à l’examen rationnel pour distinguer ce qui, en elle, résiste à la critique de ce qui relève du préjugé. 2) Kant (Qu’est-ce que les Lumières ?) montre que le passage de la minorité à la majorité intellectuelle est un processus progressif de confrontation publique des idées (« usage public de la raison »). 3) Ainsi, la vérité philosophique n’est pas un dogme coupé du monde, mais une conquête permanente sur nos propres illusions.",
+        "CONCLUSION RÉDIGÉE : Au terme de cette analyse, il apparaît que la philosophie ne peut se contenter de l’opinion, dont la nature irréfléchie fait obstacle à l’exigence de vérité. En ce sens, la rupture initiée par l’étonnement socratique et le doute cartésien demeure une étape irremplaçable. Néanmoins, cette rupture ne signifie pas l’abandon méprisant du sens commun : l’opinion reste la matière première que la réflexion critique interroge, épure et élève à la rigueur du concept. Philosopher, ce n’est donc pas fuir le monde des opinions, mais apprendre à y introduire la lumière exigeante de la raison."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Commentaire de texte philosophique (Type BAC Sénégal — Aristote)",
+      "enonce": "Dégagez l’intérêt philosophique du texte suivant en procédant à son étude ordonnée :\n\n« C’est en effet l’étonnement qui poussa, comme aujourd’hui, les premiers penseurs aux spéculations philosophiques. Au début, leur étonnement porta sur les difficultés qui se présentaient les premières à l’esprit ; puis, s’avançant ainsi peu à peu, ils étendirent leur exploration à des problèmes plus importants, tels que les phénomènes de la Lune, ceux du Soleil et des Étoiles, enfin la genèse de l’Univers. Or, apercevoir une difficulté et s’étonner, c’est reconnaître sa propre ignorance (c’est pourquoi même l’amour des mythes est, en quelque manière, amour de la sagesse, car le mythe est un assemblage de merveilleux). Ainsi donc, si ce fut bien pour échapper à l’ignorance que les premiers philosophes se livrèrent à la philosophie, c’est qu’évidemment ils poursuivaient le savoir en vue de la seule connaissance et non pour une fin utilitaire. »\n— Aristote, Métaphysique, Livre A, 2, 982b (trad. J. Tricot).",
+      "corrige_etapes": [
+        "1. SITUATION & PROBLÉMATIQUE DU TEXTE : Thème : l’origine et la finalité de la philosophie. Problème : qu’est-ce qui pousse l’homme à philosopher et quel est le but de cette activité ? Thèse d’Aristote : la philosophie naît de l’étonnement qui révèle à l’homme son ignorance, et elle se définit comme une recherche désintéressée du savoir pour lui-même, affranchie de toute fin utilitaire.",
+        "2. STRUCTURE LOGIQUE (3 mouvements) : Premier mouvement (« C’est en effet... la genèse de l’Univers ») : la genèse progressive du questionnement philosophique à partir de l’étonnement. Deuxième mouvement (« Or, apercevoir... assemblage de merveilleux ») : l’essence de l’étonnement comme conscience de l’ignorance, et le lien subtil entre mythe et philosophie. Troisième mouvement (« Ainsi donc... fin utilitaire ») : la conséquence sur la nature de la philosophie comme savoir libre et désintéressé.",
+        "3. EXPLICATION ANALYTIQUE : Dans le 1er mouvement, Aristote souligne la permanence de l’origine (« comme aujourd’hui ») : l’étonnement (thaumazein) est à la fois historique et actuel ; il suit un mouvement ascendant des difficultés proches vers les grandes questions cosmologiques. Dans le 2e mouvement, il relie étonnement et aveu d’ignorance (écho socratique) et fait une remarque capitale : loin d’opposer brutalement mythe et logos, il reconnaît que le « philomythe » (ami des mythes) est déjà d’une certaine façon philosophe parce que le mythe naît lui aussi de l’émerveillement face au mystère du monde. Dans le 3e mouvement, Aristote déduit le caractère désintéressé de la philosophie : comme l’homme libre existe pour lui-même et non pour un autre, la philosophie est la science la plus libre car elle n’est soumise à aucun besoin matériel immédiat.",
+        "4. DISCUSSION (INTÉRÊT ET LIMITES) : Intérêt : ce texte offre une défense magistrale de la dignité de la pensée théorique contre l’utilitarisme étroit et nuance l’opposition scolaire entre mythe et philosophie. Limites / Prolongements : 1) La philosophie est-elle vraiment sans utilité pratique ? Pour Descartes (Préface aux Principes de la philosophie), la philosophie est un arbre dont les fruits sont la médecine, la mécanique et la morale ; pour Karl Marx (11e Thèse sur Feuerbach), « les philosophes n’ont fait qu’interpréter le monde de différentes manières, ce qui importe c’est de le transformer ». 2) Dans un pays en développement comme le Sénégal, la philosophie ne saurait se couper de l’action citoyenne et éthique, même si sa liberté critique reste la condition de son efficacité."
       ],
       "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "Quel concept grec désigne le discours rationnel opposé au mythe ?",
+      "question": "Quel historien a montré que la raison grecque est « fille de la cité » (polis) ?",
       "options": [
-        "Doxa",
-        "Logos",
-        "Mythos",
-        "Pathos"
+        "Ernest Renan",
+        "Jean-Pierre Vernant",
+        "Auguste Comte",
+        "Placide Tempels"
       ],
       "correctIndex": 1,
-      "explanation": "Le logos est le terme grec désignant la raison, le discours argumenté et la rationalité, par opposition au mythe."
+      "explanation": "Dans Les Origines de la pensée grecque (1962), Jean-Pierre Vernant lie l’essor du logos à l’avènement de la polis et du débat public sur l’agora."
     },
     {
-      "question": "Selon Platon et Aristote, quel sentiment est à l'origine de la philosophie ?",
+      "question": "Quel auteur sénégalais a démontré l’antériorité et l’influence de la pensée égyptienne pharaonique sur les premiers philosophes grecs ?",
       "options": [
-        "La peur",
-        "L'étonnement",
-        "La colère",
-        "L'ambition"
+        "Léopold Sédar Senghor",
+        "Cheikh Anta Diop",
+        "Ousmane Sembène",
+        "Birago Diop"
       ],
       "correctIndex": 1,
-      "explanation": "L'étonnement (thaumazein) face à l'incompréhension du monde pousse l'être humain à philosopher."
+      "explanation": "Cheikh Anta Diop, dans Nations nègres et culture (1954) et Civilisation ou barbarie (1981), documente le séjour des savants grecs en Égypte et l’héritage des cosmogonies égyptiennes."
     },
     {
-      "question": "Quelle est la principale distinction entre philosophie et religion ?",
+      "question": "Dans l’école de Milet, quel principe premier (arkhè) Thalès propose-t-il pour expliquer l’univers ?",
       "options": [
-        "La philosophie n'a pas de concepts",
-        "La religion repose sur la foi et le dogme, la philosophie sur la raison critique",
-        "La philosophie refuse toute spiritualité",
-        "La religion utilise uniquement la démonstration mathématique"
+        "Le feu",
+        "L’eau",
+        "Les nombres",
+        "Les atomes"
       ],
       "correctIndex": 1,
-      "explanation": "La religion exige la foi dans des vérités révélées, tandis que la philosophie exige la démonstration et l'examen critique."
+      "explanation": "Thalès de Milet identifie l’eau comme principe matériel primordial de toute chose, inaugurant une explication rationnelle de la nature."
     },
     {
-      "question": "Que signifie la célèbre formule socratique 'Je sais que je ne sais rien' ?",
+      "question": "En quoi consiste la « maïeutique » pratiquée par Socrate ?",
       "options": [
-        "Le désespoir intellectuel",
-        "La conscience de son ignorance comme point de départ du savoir",
-        "L'inutilité de l'étude",
-        "La négation de toute vérité"
+        "L’art de persuader un tribunal par des effets rhétoriques",
+        "L’art d’accoucher les esprits des vérités qu’ils portent en eux par le dialogue",
+        "La mémorisation de poèmes mythologiques",
+        "L’expérimentation en laboratoire"
       ],
       "correctIndex": 1,
-      "explanation": "Reconnaître son ignorance permet de se libérer des fausses certitudes du sens commun pour accéder à la véritable connaissance."
+      "explanation": "Fils de la sage-femme Phénarète, Socrate compare sa méthode dialectique à un accouchement des esprits permettant de dépasser les fausses opinions."
     },
     {
-      "question": "Qu'appelle-t-on la 'doxa' en philosophie ?",
+      "question": "Quelle célèbre affirmation résume la pédagogie philosophique d’Emmanuel Kant ?",
       "options": [
-        "La science exacte",
-        "L'opinion commune non fondée",
-        "La méthode expérimentale",
-        "Le raisonnement logique"
+        "Il faut apprendre par cœur tous les systèmes philosophiques",
+        "On ne peut apprendre la philosophie ; on ne peut qu’apprendre à philosopher",
+        "La philosophie doit être remplacée par la sociologie",
+        "Philosopher, c’est apprendre à obéir aux dogmes"
       ],
       "correctIndex": 1,
-      "explanation": "La doxa désigne l'opinion, par opposition à l'épistémè (le savoir rigoureux)."
+      "explanation": "Dans la Critique de la raison pure, Kant distingue la simple répétition historique d’une doctrine de l’exercice autonome de sa propre raison."
     },
     {
-      "question": "Quel penseur associe le doute méthodique à la recherche de la vérité ?",
+      "question": "Selon Gaston Bachelard dans La Formation de l’esprit scientifique, quel est le statut de l’opinion ?",
       "options": [
-        "René Descartes",
-        "Karl Marx",
-        "Friedrich Nietzsche",
-        "Auguste Comte"
+        "Elle est le fondement indiscutable de toute science",
+        "Elle pense mal, voire ne pense pas, et constitue un obstacle à surmonter",
+        "Elle est supérieure à la démonstration mathématique",
+        "Elle ne concerne que la politique"
+      ],
+      "correctIndex": 1,
+      "explanation": "Bachelard affirme que « l’opinion pense mal ; elle ne pense pas : elle traduit des besoins en connaissances » et appelle à une rupture épistémologique."
+    },
+    {
+      "question": "Quelle est la principale différence entre le doute de Descartes et le doute sceptique ?",
+      "options": [
+        "Descartes doute pour trouver un fondement certain, tandis que le sceptique suspend définitivement son jugement",
+        "Descartes refuse de douter des sens",
+        "Le sceptique croit au Cogito",
+        "Il n’existe aucune différence entre les deux"
       ],
       "correctIndex": 0,
-      "explanation": "René Descartes fait du doute méthodique le fondement de son édifice philosophique."
+      "explanation": "Le doute cartésien est méthodique et provisoire : il sert de tamis pour atteindre une vérité indubitable (le Cogito)."
+    },
+    {
+      "question": "Dans la Métaphysique (A, 2), comment Aristote qualifie-t-il l’amateur de mythes (philomythe) ?",
+      "options": [
+        "Comme l’ennemi irréductible de toute raison",
+        "Comme étant déjà, d’une certaine manière, philosophe, car le mythe est fait de merveilleux",
+        "Comme un pur sophiste intéressé par l’argent",
+        "Comme un savant mathématicien"
+      ],
+      "correctIndex": 1,
+      "explanation": "Aristote reconnaît une parenté entre le mythe et la philosophie dans la mesure où tous deux procèdent de l’étonnement face au mystère du réel."
+    },
+    {
+      "question": "Quelles sont les « situations-limites » évoquées par Karl Jaspers comme source existentielle de la philosophie ?",
+      "options": [
+        "Les examens scolaires et les concours",
+        "La mort, la souffrance, la faute et la lutte",
+        "Le commerce et la navigation maritime",
+        "La grammaire et la syntaxe"
+      ],
+      "correctIndex": 1,
+      "explanation": "Karl Jaspers identifie les situations-limites (expériences indépassables de la finitude humaine) comme l’une des trois origines permanentes de la philosophie, aux côtés de l’étonnement et du doute."
+    },
+    {
+      "question": "Selon Gilles Deleuze et Félix Guattari, quelle est l’activité propre de la philosophie ?",
+      "options": [
+        "Établir des lois physiques par l’expérience",
+        "Former, inventer et fabriquer des concepts",
+        "Raconter des mythes ancestraux",
+        "Commenter uniquement la Bible et le Coran"
+      ],
+      "correctIndex": 1,
+      "explanation": "Dans Qu’est-ce que la philosophie ? (1991), Deleuze et Guattari définissent la philosophie comme création de concepts pour répondre à des problèmes."
+    },
+    {
+      "question": "Que signifie la devise des Lumières « Sapere aude ! » reprise par Kant ?",
+      "options": [
+        "Sache obéir sans discuter",
+        "Aie le courage de te servir de ton propre entendement",
+        "Doute de l’existence de Dieu",
+        "Fuis la société pour vivre seul"
+      ],
+      "correctIndex": 1,
+      "explanation": "Dans Qu’est-ce que les Lumières ? (1784), Kant fait de Sapere aude la devise de l’émancipation intellectuelle et de la sortie de l’état de minorité."
+    },
+    {
+      "question": "Pourquoi la science ne rend-elle pas la philosophie inutile ?",
+      "options": [
+        "Parce que la science ne fait jamais de progrès",
+        "Parce que la science explique le « comment » des phénomènes mais ne répond pas aux questions de sens, de valeurs et d’éthique",
+        "Parce que la philosophie possède de meilleurs microscopes",
+        "Parce que la philosophie interdit la méthode expérimentale"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les sciences établissent des faits et des lois mesurables, mais les questions éthiques, politiques et existentielles relèvent irréductiblement de la réflexion philosophique."
     }
   ],
   "fiche_memo": [
-    "Le passage du mythe au logos marque la naissance de la philosophie en Grèce antique au VIe siècle avant J.-C.",
-    "Le mythe explique le monde par le récit fabuleux et sacré ; le logos l'explique par la raison et l'argumentation.",
-    "L'étonnement (thaumazein) et le doute sont les moteurs psychologiques et intellectuels du questionnement philosophique.",
-    "Le sens commun et la doxa (opinion) constituent les obstacles initiaux que la philosophie doit surmonter.",
-    "La philosophie se distingue de la religion par l'absence de dogme révélé et par l'usage exclusif de l'esprit critique.",
-    "La science étudie le comment des phénomènes mesurables, tandis que la philosophie interroge le sens et les fondements conceptuels."
+    "Étymologie : philosophia (philein + sophia) = amour et quête de la sagesse, non possession orgueilleuse du savoir.",
+    "Origine historique : passage du mythos (récit sacré indiscutable) au logos (discours rationnel argumenté) en Ionie au VIe s. av. J.-C., lié à la polis (J.-P. Vernant) et nourri par l’héritage égyptien pharaonique (Cheikh Anta Diop).",
+    "Origine existentielle (Platon, Aristote, Jaspers) : l’étonnement (thaumazein), le doute méthodique et les situations-limites.",
+    "Socrate : « Je sais que je ne sais rien » — la conscience de l’ignorance est le début du savoir ; ironie + maïeutique pour dépasser la doxa.",
+    "Descartes : le doute méthodique, provisoire et hyperbolique se distingue du scepticisme car il vise une certitude première (le Cogito).",
+    "Démarcation : Doxa (préjugé immédiat) / Religion (foi et Révélation) / Science (« comment » vérifiable et cumulatif) / Philosophie (sens, valeurs, critique rationnelle).",
+    "Kant : « On ne peut apprendre la philosophie ; on ne peut qu’apprendre à philosopher » ; devise Sapere aude ! (« Aie le courage de te servir de ton propre entendement »).",
+    "Deleuze & Guattari : la philosophie est l’art de créer des concepts pour répondre à des problèmes."
   ],
   "lexique": [
     {
       "terme": "Logos",
-      "definition": "Terme grec signifiant la parole, la raison, le discours logique et argumenté."
+      "definition": "Terme grec signifiant à la fois parole, raison, discours argumenté et principe d’intelligibilité du monde."
     },
     {
       "terme": "Mythos",
-      "definition": "Récit traditionnel, fabuleux, mettant en scène des dieux et des forces surnaturelles."
-    },
-    {
-      "terme": "Doxa",
-      "definition": "Opinion commune, croyance non fondée sur un examen critique."
+      "definition": "Récit sacré, traditionnel et anonyme qui explique l’origine du monde et des institutions par l’action de puissances surnaturelles."
     },
     {
       "terme": "Thaumazein",
-      "definition": "Terme grec désignant l'étonnement ou l'admiration perplexe face au monde."
+      "definition": "Étonnement philosophique : trouble lucide qui naît lorsque ce qui semblait évident devient soudain problématique."
     },
     {
-      "terme": "Dogme",
-      "definition": "Affirmation considérée comme incontestable et imposée par l'autorité religieuse ou politique."
+      "terme": "Doxa",
+      "definition": "Opinion commune, croyance immédiate et non examinée, opposée par Platon à l’épistémè (science, savoir fondé)."
+    },
+    {
+      "terme": "Maïeutique",
+      "definition": "Méthode socratique du dialogue consistant à aider l’interlocuteur à accoucher par lui-même d’une vérité rationnelle."
+    },
+    {
+      "terme": "Doute méthodique",
+      "definition": "Démarche cartésienne consistant à suspendre provisoirement son adhésion à toute proposition incertaine afin d’établir une vérité indubitable."
+    },
+    {
+      "terme": "Dogmatisme",
+      "definition": "Attitude qui consiste à affirmer des thèses comme des vérités absolues et indiscutables, sans examen critique préalable."
     },
     {
       "terme": "Épistémologie",
-      "definition": "Étude critique des sciences, de leurs méthodes et de leurs principes."
+      "definition": "Branche de la philosophie qui étudie de manière critique les principes, les méthodes et la valeur des sciences."
+    },
+    {
+      "terme": "Maât",
+      "definition": "Concept fondamental de la pensée égyptienne antique unissant l’ordre cosmique, la vérité, la justice et l’harmonie morale."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Étymologie",
+      "front": "Quelle différence y a-t-il entre le sage (sophos) et le philosophe (philosophos) ?",
+      "back": "Le sage prétend posséder la sagesse achevée ; le philosophe, conscient de ses limites, désire et recherche sans cesse la sagesse."
+    },
+    {
+      "tag": "Origines",
+      "front": "Pourquoi Jean-Pierre Vernant affirme-t-il que la raison grecque est « fille de la cité » ?",
+      "back": "Parce que l’avènement de la polis et du débat public sur l’agora a imposé la parole argumentée et contradictoire (logos) à la place du secret royal et du mythe."
+    },
+    {
+      "tag": "Méthode",
+      "front": "En quoi le doute méthodique de Descartes s’oppose-t-il au scepticisme ?",
+      "back": "Le sceptique doute pour conclure que rien n’est vrai ; Descartes doute provisoirement et volontairement pour fonder une certitude absolue (le Cogito)."
+    },
+    {
+      "tag": "Démarcation",
+      "front": "Comment distinguer en une phrase la science et la philosophie ?",
+      "back": "La science explique par lois vérifiables le « comment » d’un secteur précis du réel ; la philosophie interroge rationnellement le sens global, les valeurs et les fondements."
+    },
+    {
+      "tag": "Auteur clé",
+      "front": "Que signifie la formule de Kant : « On ne peut qu’apprendre à philosopher » ?",
+      "back": "Philosopher ne consiste pas à réciter passivement des doctrines passées, mais à exercer soi-même son jugement critique de manière autonome."
+    },
+    {
+      "tag": "Histoire",
+      "front": "Que reproche Cheikh Anta Diop à la thèse du « miracle grec » ?",
+      "back": "Elle occulte l’antériorité scientifique et conceptuelle de l’Égypte pharaonique, où Thalès, Pythagore et Platon se sont initiés."
     }
   ],
   "metadata_future": {
     "wolof_pret": false
-  },
-  "partie": "Programme officiel de Philosophie Terminale",
-  "resume_court": "Étude approfondie de la genèse de la philosophie à travers la transition du mythe au logos, l'analyse du rôle de l'étonnement et du doute, et la démarcation entre la réflexion philosophique, la science, la religion et le sens commun."
+  }
 }

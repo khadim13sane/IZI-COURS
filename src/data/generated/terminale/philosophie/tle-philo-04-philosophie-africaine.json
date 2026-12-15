@@ -6,88 +6,140 @@
   "numero_chapitre": 4,
   "titre_chapitre": "L’idée d’une philosophie africaine",
   "duree_heures": 6,
+  "partie": "Domaine I — La réflexion philosophique",
+  "resume_court": "Étude complète du grand débat philosophique africain du XXe et XXIe siècles : réfutation des thèses coloniales niant la rationalité africaine (Hegel, Lévy-Bruhl), naissance et critique de l’ethnophilosophie (Placide Tempels, Alexis Kagame vs Paulin Hountondji, Marcien Towa), héritage historique de l’Égypte pharaonique et de Tombouctou (Cheikh Anta Diop, Souleymane Bachir Diagne), et voies contemporaines de la philosophie africaine (Alassane Ndaw, sagesse critique et universalisme pluriel).",
   "objectifs_pedagogiques": [
-    "Comprendre les enjeux historiques de la controverse autour de la philosophie africaine",
-    "Opposer l'ethnophilosophie à sa critique radicale",
-    "Analyser les contributions majeures de Marcien Towa et Paulin Hountondji",
-    "Appréhender la dimension scientifique et universaliste de la pensée de Cheikh Anta Diop"
+    "Analyser le contexte historique et idéologique (colonialisme, Hegel, Lévy-Bruhl) qui a suscité le débat sur l’existence d’une philosophie africaine",
+    "Exposer la thèse ethnophilosophique (Placide Tempels, Alexis Kagame) et comprendre ses motivations comme ses limites conceptuelles",
+    "Restituer la critique radicale de l’ethnophilosophie par le courant critique (Paulin Hountondji, Marcien Towa, Fabien Eboussi Boulaga)",
+    "Évaluer la contribution de l’école historique (Cheikh Anta Diop) et des approches contemporaines (Alassane Ndaw, Souleymane Bachir Diagne) à l’articulation entre identité africaine et universalité philosophique",
+    "Traiter avec nuance et précision un sujet de dissertation ou de commentaire sur la philosophie africaine au BAC Sénégal"
   ],
   "prerequis": [
-    "Notion générale de philosophie et de sagesse",
-    "Rapports entre culture, mythe et raison",
-    "Histoire coloniale et décolonisation en Afrique"
+    "Maîtriser la définition rigoureuse de la philosophie (passage du mythe au logos, esprit critique, conceptualisation)",
+    "Connaître les grandes lignes de l’histoire coloniale et des mouvements d’émancipation culturelle (Négritude, indépendances)",
+    "Distinguer vision du monde collective (culture, coutume) et réflexion philosophique critique et individuelle"
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Quel ouvrage publié en 1945 par le missionnaire belge Placide Tempels a déclenché le débat moderne sur la « philosophie africaine » ?",
+      "options": [
+        "Nations nègres et culture",
+        "La Philosophie bantoue",
+        "Sur la « philosophie africaine »",
+        "La Pensée africaine"
+      ],
+      "correctIndex": 1,
+      "explanation": "Publié en 1945, La Philosophie bantoue de Placide Tempels affirme l’existence d’une ontologie collective africaine centrée sur la « force vitale », ouvrant le débat sur l’ethnophilosophie."
+    },
+    {
+      "question": "Quel philosophe béninois a forgé la critique célèbre de l’ethnophilosophie en définissant la philosophie africaine comme « un ensemble de textes » écrits par des Africains et qualifiés par leurs auteurs eux-mêmes de philosophiques ?",
+      "options": [
+        "Placide Tempels",
+        "Paulin Hountondji",
+        "Alexis Kagame",
+        "Lucien Lévy-Bruhl"
+      ],
+      "correctIndex": 1,
+      "explanation": "Dans Sur la « philosophie africaine » (1976), Paulin Hountondji récuse le mythe d’une philosophie collective inconsciente et propose une définition géographique, historique et critique de la philosophie africaine."
+    },
+    {
+      "question": "Dans la Philosophie bantoue de Tempels, quel concept central est censé résumer l’ontologie des peuples bantous ?",
+      "options": [
+        "Le Cogito cartésien",
+        "La force vitale (ntu)",
+        "L’impératif catégorique",
+        "La lutte des classes"
+      ],
+      "correctIndex": 1,
+      "explanation": "Tempels soutient que là où l’Occident penserait l’être de manière statique, les Bantous identifieraient l’être à la force vitale dynamique."
+    }
   ],
   "sections": [
     {
-      "titre": "1. L'ethnophilosophie et la réhabilitation culturelle",
+      "titre": "1. Genèse du débat : le déni colonial de la raison africaine",
       "explication_complete": [
-        "La question de l'existence d'une philosophie africaine a d'abord émergé dans un contexte de domination coloniale où l'Occident niait à l'Africain toute capacité à la pensée conceptuelle et rationnelle, réduisant les peuples africains à une conscience primitive prisonnière du mythe et de la magie. Face à ce dogme eurocentriste, la première réaction intellectuelle, portée par le mouvement de la Négritude et des penseurs africanistes, a consisté à affirmer l'existence d'une vision du monde spécifiquement africaine.",
-        "C'est dans ce sillage que se développe ce que l'on nommera plus tard l'ethnophilosophie, dont l'ouvrage pionnier est La Philosophie bantoue du missionnaire belge Placide Tempels paru en 1945. Tempels prétend y systématiser la vision ontologique des Bantous du Congo, démontrant que ceux-ci possèdent une conception cohérente de l'être, articulée autour de la force vitale. Cette démarche sera poursuivie par des intellectuels africains comme le prêtre rwandais Alexis Kagame avec La Philosophie bantu-rwandaise de l'être.",
-        "Cependant, si l'ethnophilosophie a rendu le service historique de réhabiliter la dignité culturelle des Africains en montrant qu'ils ne sont pas dépourvus de pensée, elle pose un problème épistémologique majeur. En confondant la philosophie comme démarche critique et conceptuelle avec la mentalité collective, le mythe, le conte ou la coutume d'un peuple, elle enferme la pensée africaine dans un culturalisme statique et unanime, incapable de progrès et de débat interne."
+        "La question « Existe-t-il une philosophie africaine ? » n’est pas une interrogation neutre : elle est née en réaction à un déni historique et idéologique qui a accompagné la traite négrière et la colonisation européenne. Au XIXe siècle, dans ses Leçons sur la philosophie de l’histoire (1830), le philosophe allemand Georg Wilhelm Friedrich Hegel exclut brutalement l’Afrique subsaharienne de l’histoire universelle de l’Esprit, la décrivant comme un continent « enveloppé dans la couleur noire de la nuit », sans État rationnel, sans conscience de l’universel et donc sans philosophie. Avant lui, David Hume et Emmanuel Kant avaient eux aussi relayé certains préjugés raciaux de leur époque.",
+        "Au début du XXe siècle, l’anthropologue français Lucien Lévy-Bruhl renforce ce préjugé en élaborant dans Les Fonctions mentales dans les sociétés inférieures (1910) et La Mentalité primitive (1922) la théorie d’une « mentalité prélogique » : selon lui, les peuples dits « primitifs » (dont les Africains) seraient régis par la « loi de participation » mystique et ignoreraient le principe logique de non-contradiction. Bien que Lévy-Bruhl ait loyalement renié cette thèse à la fin de sa vie dans ses Carnets (1949) en reconnaissant l’unité logique de l’esprit humain, le mal idéologique était fait : la colonisation se légitimait comme une prétendue « mission civilisatrice » apportant la raison à des peuples jugés irrationnels.",
+        "C’est dans ce climat d’humiliation culturelle que des missionnaires sympathisants puis des intellectuels africains entreprennent de réhabiliter la dignité intellectuelle de l’Afrique. La question de la philosophie devient alors un enjeu hautement politique et ontologique : prouver que l’Africain pense, c’est prouver son appartenance plénière à l’humanité et récuser la légitimité de la domination coloniale.",
+        "Toutefois, cette réaction défensive recèle un piège méthodologique : fallait-il prouver l’existence d’une philosophie africaine en élargissant la définition de la philosophie jusqu’à y inclure tout mythe, tout proverbe et toute coutume collective ? Ou fallait-il au contraire maintenir l’exigence universelle de rigueur critique tout en contestant le monopole occidental sur la raison ? Toute l’histoire du débat philosophique africain du XXe siècle s’organise autour de cette alternative décisive."
       ],
       "encadres": [
         {
-          "type": "REGLE",
-          "titre": "Définition de l'ethnophilosophie",
-          "contenu": "L'ethnophilosophie désigne une approche qui consiste à étudier la vision du monde implicite, les croyances collectives et les structures culturelles d'un groupe ethnique donné pour les ériger en système philosophique unanime."
+          "type": "ATTENTION",
+          "titre": "Précision historique sur Lucien Lévy-Bruhl",
+          "contenu": "Dans vos copies du BAC, mentionnez que Lévy-Bruhl a lui-même abandonné la notion de « mentalité prélogique » dans ses Carnets posthumes (1949), reconnaissant qu’il n’existe pas deux logiques humaines distinctes mais une même structure logique chez tous les peuples."
         },
         {
-          "type": "ATTENTION",
-          "titre": "Le piège de l'unanimisme",
-          "contenu": "L'ethnophilosophie postule l'existence d'une âme collective figée où tous les membres d'une ethnie pensent exactement de la même manière, niant ainsi la liberté individuelle de pensée et la contradiction."
+          "type": "REGLE",
+          "titre": "Enjeu du débat sur la philosophie africaine",
+          "contenu": "Le débat ne porte pas sur la capacité intellectuelle des Africains (qui est une évidence anthropologique), mais sur le statut épistémologique du mot « philosophie » : désigne-t-il une vision du monde collective et implicite (ethnophilosophie) ou une discipline critique, individuelle et argumentée ?"
         }
       ],
       "formules": []
     },
     {
-      "titre": "2. La critique radicale de Marcien Towa et Paulin Hountondji",
+      "titre": "2. L’ethnophilosophie : réhabilitation culturelle ou impasse conceptuelle ?",
       "explication_complete": [
-        "Face aux dérives de l'ethnophilosophie, une rupture épistémologique radicale s'opère dans les années 1970 sous la plume de philosophes africains formés à l'école occidentale, notamment le Camerounais Marcien Towa et le Béninois Paulin Hountondji. Ces derniers entreprennent de déconstruire l'ethnophilosophie pour refonder la philosophie africaine sur des bases authentiquement rigoureuses et universelles.",
-        "Paulin Hountondji, dans son ouvrage Sur la « philosophie africaine » publié en 1977, forge le concept d'ethnophilosophie pour la rejeter. Il définit la philosophie non pas comme une vision du monde inconsciente ou implicite qu'il s'agirait de décrire par l'ethnologie, mais comme une littérature critique, c'est-à-dire un ensemble de textes écrits, discutés, critiqués et amendés par des individus. Pour Hountondji, il n'y a pas de philosophie sans historicité ni sans débat critique.",
-        "De son côté, Marcien Towa, dans Essai sur la problématique philosophique dans l'Afrique actuelle, pose la question préalable de la légitimité et de la nature de la démarche philosophique en Afrique. Towa soutient que la philosophie commence là où s'arrête le mythe : par le doute méthodique, la contestation de l'autorité établie et l'exercice de la raison critique. Accepter la sagesse ancestrale sans la soumettre au tribunal de la raison, c'est abdiquer la liberté philosophique."
+        "En 1945, le missionnaire franciscain belge Placide Tempels publie La Philosophie bantoue, ouvrage fondateur de ce que ses critiques baptiseront l’ethnophilosophie. Contre Lévy-Bruhl, Tempels affirme que les peuples bantous du Congo possèdent bel et bien un système philosophique cohérent, articulé autour d’une ontologie de la « force vitale » : pour le Bantou, « l’être est force et la force est être ». Cependant, Tempels précise que cette philosophie est « vécue » plutôt que formulée consciemment par les Africains eux-mêmes, de sorte qu’il reviendrait à l’ethnologue européen de la dégager et de la systématiser afin de mieux « civiliser » et évangéliser les colonisés.",
+        "Malgré cette ambiguïté coloniale, le livre de Tempels connaît un immense retentissement parmi les intellectuels noirs (Aimé Césaire, Léopold Sédar Senghor, Alioune Diop de Présence Africaine), qui y voient une première brèche dans le dogme de la « mentalité prélogique ». L’abbé rwandais Alexis Kagame prolonge et corrige Tempels dans La Philosophie bantu-rwandaise de l’être (1956) : au lieu d’une spéculation extérieure, il s’appuie sur une analyse linguistique rigoureuse du kinyarwanda pour dégager quatre grandes catégories ontologiques (Muntu = être intelligent, Kintu = chose, Hantu = espace-temps, Kuntu = modalité), en parallèle aux catégories d’Aristote.",
+        "Mais dès les années 1950-1970, une critique implacable s’élève contre l’ethnophilosophie. Aimé Césaire, dans le Discours sur le colonialisme (1950), dénonce déjà la manœuvre politique de Tempels : « Puisque la pensée bantoue est ontologique, les Bantous ne demandent que des satisfactions d’ordre ontologique. Salaires décents ! Logements confortables ! Nourriture ! Ces Bantous sont de purs esprits, vous dis-je ! » Sur le plan strictement philosophique, le Camerounais Marcien Towa (Essai sur la problématique philosophique dans l’Afrique actuelle, 1971) et le Béninois Paulin Hountondji (Sur la « philosophie africaine », 1976) démontrent que l’ethnophilosophie est une discipline hybride — ni vraie ethnologie, ni vraie philosophie.",
+        "Hountondji identifie deux erreurs majeures de l’ethnophilosophie : d’abord le « mythe de l’unanimisme », qui suppose que tous les Africains d’une ethnie penseraient d’un seul bloc sans jamais se contredire ni débattre ; ensuite la confusion entre vision du monde collective implicite (mythes, coutumes, religions traditionnelles) et philosophie au sens strict, qui exige une démarche individuelle, critique, argumentée et ouverte au débat. En enfermant l’Africain dans une « philosophie » collective et immuable du passé, l’ethnophilosophie finirait paradoxalement par valider le préjugé qu’elle voulait combattre."
       ],
       "encadres": [
         {
-          "type": "METHODE",
-          "titre": "La critique de l'unanimisme selon Hountondji",
-          "contenu": "Pour invalider l'ethnophilosophie, il faut montrer que l'appel à la tradition collective bloque la discussion. La philosophie exige un sujet pensant capable de dire 'je' et non seulement un groupe qui répète 'nous'."
+          "type": "REGLE",
+          "titre": "Les trois objections majeures contre l’ethnophilosophie (Hountondji & Towa)",
+          "contenu": "1) L’unanimisme : croire qu’une société africaine pense d’une seule voix, sans pluralisme ni dissidence. 2) Le confusionnisme : confondre philosophie critique et vision du monde implicite (mythes, proverbes). 3) Le passéisme extraverti : s’adresser à un public occidental pour prouver sa « différence » au lieu d’affronter les défis actuels de l’Afrique."
         },
         {
           "type": "EXEMPLE_RESOLU",
-          "titre": "Philosophie versus Sagesse populaire",
-          "contenu": "Un proverbe wolof ou sérère porte certes une sagesse profonde, mais il appartient à l'ordre de la tradition. La philosophie commence lorsque le philosophe analyse, questionne et éventuellement réfute ce proverbe par des arguments rationnels."
+          "titre": "Distinction : Proverbe et Concept philosophique",
+          "contenu": "Le proverbe wolof « Nit, nit ay garabam » (« L’homme est le remède de l’homme ») exprime une profonde sagesse communautaire. En soi, il relève de la culture et de la sagesse orale ; il devient matière philosophique lorsqu’un penseur l’interroge critiquement, le confronte à d’autres thèses (ex. Hobbes : « L’homme est un loup pour l’homme ») et en discute les limites."
         }
       ],
       "formules": []
     },
     {
-      "titre": "3. Cheikh Anta Diop et l'historicité de la pensée africaine",
+      "titre": "3. Le courant critique et l’école historique : Hountondji, Towa et Cheikh Anta Diop",
       "explication_complete": [
-        "La question de la philosophie africaine ne peut faire l'économie de la contribution majeure de Cheikh Anta Diop. Bien que physicien, historien et égyptologue, Diop a profondément transformé le paysage intellectuel africain en s'attaquant aux fondements mêmes de l'historiographie occidentale qui excluait l'Afrique de l'histoire universelle de la pensée.",
-        "Dans des œuvres majeures comme Nations nègres et culture ou Antériorité des civilisations nègres, Cheikh Anta Diop démontre l'historicité profonde et la continuité de la civilisation égyptienne ancienne, qu'il établit comme nègre. Cette démonstration brise le mythe colonial de l'immobilité historique de l'Afrique noire. Pour Diop, l'Afrique n'est pas le continent sans histoire décrit par Hegel ; elle est au contraire l'un des berceaux fondateurs de la science, de l'écriture et de la conceptualisation philosophique.",
-        "En restituant à l'Afrique son épaisseur historique, Diop fournit les bases matérielles et culturelles d'une philosophie africaine souveraine, capable de s'approprier la science moderne et la technique sans renoncer à son identité."
+        "Pour sortir de l’impasse ethnophilosophique, le courant critique (ou « euro-critique » / rationaliste) redéfinit la philosophie africaine avec rigueur. Paulin Hountondji propose dans Sur la « philosophie africaine » (1976) une définition claire et non essentialiste : « J’appelle philosophie africaine un ensemble de textes : l’ensemble, précisément, des textes écrits par des Africains et qualifiés par leurs auteurs eux-mêmes de philosophiques. » Ce critère n’est ni racial ni thématique, mais géographique et historique : la philosophie africaine n’est pas un trésor enfoui derrière nous dans un passé mythique, elle est devant nous, comme une littérature scientifique et critique vivante produite par des Africains débattant librement de tous les problèmes humains.",
+        "De son côté, Marcien Towa (1931-2014) lie indissociablement philosophie et libération politique. Dans Essai sur la problématique philosophique dans l’Afrique actuelle (1971), il critique aussi bien Tempels que la Négritude de Senghor (notamment la formule controversée « L’émotion est nègre comme la raison est hellène »), qu’il juge démobilisatrice face à l’impérialisme. Selon Towa, la philosophie commence par le « sacrilège » : oser soumettre même l’absolu et les traditions ancestrales au tribunal de la raison critique. Pour se libérer de la domination, l’Afrique doit s’approprier le secret de la puissance moderne — la science et la pensée rationnelle critique — sans complexe d’identité.",
+        "Parallèlement à ce courant critique, l’école historique menée par le savant sénégalais Cheikh Anta Diop (1923-1986) et prolongée par le Congolais Théophile Obenga aborde la question par l’histoire des civilisations. Dans Nations nègres et culture (1954) et Civilisation ou barbarie (1981), Cheikh Anta Diop démontre que l’Égypte pharaonique était une civilisation négro-africaine ayant élaboré des systèmes cosmogoniques, éthiques (la Maât) et scientifiques rigoureux bien avant la Grèce, et que les Grecs eux-mêmes (Thalès, Pythagore, Platon) s’y sont formés. Il réhabilite ainsi la profondeur historique de la rationalité en Afrique.",
+        "De plus, les recherches contemporaines sur les manuscrits de Tombouctou (XVe-XVIIe siècles) — où enseignait le grand érudit Ahmed Baba (1556-1627) — ainsi que sur le philosophe éthiopien Zera Yacob (XVIIe siècle, auteur du Hatata, véritable traité rationaliste contemporain du Discours de la méthode de Descartes) et sur le Ghanéen Anton Wilhelm Amo (XVIIIe siècle, docteur en philosophie en Allemagne) apportent une preuve factuelle irréfutable : l’Afrique possède aussi une longue tradition écrite d’argumentation philosophique."
+      ],
+      "encadres": [
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Des figures historiques de la philosophie africaine écrite",
+          "contenu": "Ptahhotep (Égypte ancienne, maximes de sagesse) ; Zera Yacob (Éthiopie, XVIIe s., Hatata : examen critique des religions par la lumière naturelle de la raison) ; Ahmed Baba de Tombouctou (XVIe s., logique, droit et critique de l’esclavage) ; Anton Wilhelm Amo (Ghana/Allemagne, XVIIIe s., critique du dualisme cartésien)."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Nuancer la citation de Senghor sur l’émotion et la raison",
+          "contenu": "Si Marcien Towa critique sévèrement la phrase de Senghor (« L’émotion est nègre comme la raison est hellène », 1939), rappelez avec honnêteté intellectuelle que Senghor a précisé plus tard qu’il opposait « raison intuitive » et « raison discursive » et qu’il n’a jamais nié la raison chez les Africains (cf. Souleymane Bachir Diagne)."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "4. Synthèses contemporaines : herméneutique, langues africaines et universel pluriel",
+      "explication_complete": [
+        "À partir des années 1980, une nouvelle génération de philosophes africains dépasse la querelle frontale entre ethnophilosophes et critiques radicaux. En effet, si l’ethnophilosophie pèche par manque de rigueur critique, un rejet total des traditions orales risquerait d’appauvrir la pensée africaine et de la couper des langues et des réalités vécues par les peuples. C’est la voie de l’herméneutique philosophique et de la réappropriation critique, illustrée au Sénégal par Alassane Ndaw et Souleymane Bachir Diagne, au Kenya par Henry Odera Oruka (« philosophie de la sagacité ») et au Ghana par Kwasi Wiredu.",
+        "Dans La Pensée africaine : recherches sur les fondements de la pensée négro-africaine (1983), le philosophe sénégalais Alassane Ndaw montre que la pensée traditionnelle africaine ne doit ni être sacralisée aveuglément ni méprisée comme irrationnelle. Elle constitue un riche matériau symbolique, éthique et anthropologique que le philosophe contemporain doit interpréter critiquement pour penser la modernité africaine. De son côté, Henry Odera Oruka identifie au sein même des sociétés rurales africaines des « sages philosophes » (sage philosophy) : des penseurs individuels capables de prendre une distance critique par rapport aux coutumes de leur propre communauté, réfutant ainsi le mythe de l’unanimisme.",
+        "Le philosophe sénégalais Souleymane Bachir Diagne (né en 1955) ouvre aujourd’hui des perspectives majeures sur le rôle des langues africaines et de la traduction. Dans L’Encre des savants (2013) et En quête d’Afrique(s) (2018), il rappelle que la philosophie n’est pas attachée à une langue privilégiée (le grec ou l’allemand) : on peut et on doit philosopher aussi en wolof, en pulaar, en swahili ou en yoruba, tout en dialoguant avec l’ensemble du patrimoine mondial (Aristote, Ibn Rushd, Descartes, Kant, Bergson). S’appuyant sur la notion d’« universel latéral », il montre que la philosophie africaine n’a pas à choisir entre enfermement identitaire et dissolution dans l’Occident.",
+        "Au final, l’idée d’une philosophie africaine n’est plus aujourd’hui un objet de doute, mais une réalité vivante et plurielle. Elle se déploie sur les grands chantiers contemporains du continent : théorie de la démocratie et de l’État en Afrique (Achille Mbembe, Fabien Eboussi Boulaga), éthique de la solidarité (Ubuntu, Teranga), épistémologie des savoirs endogènes et justice climatique. Elle prouve que toute philosophie authentique est à la fois enracinée dans un lieu singulier et ouverte à l’universel."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "L'historicité comme condition de la philosophie",
-          "contenu": "Il n'y a pas de philosophie possible sans inscription dans l'histoire humaine. Prouver l'ancienneté des réalisations scientifiques et politiques africaines, c'est prouver la capacité d'abstraction et de rationalité des peuples du continent."
-        }
-      ],
-      "formules": []
-    },
-    {
-      "titre": "4. Perspectives contemporaines : pluralité et universalité",
-      "explication_complete": [
-        "Aujourd'hui, le débat sur la philosophie africaine a évolué vers des problématiques plus pluralistes. Des penseurs contemporains s'efforcent de dépasser le clivage stérile entre partisans exclusifs de la tradition et tenants d'une rationalité purement occidentale.",
-        "La philosophie africaine contemporaine s'ouvre aux enjeux mondiaux : la démocratie, les droits humains, l'éthique environnementale, l'économie postcoloniale et les migrations. Elle se conjugue au pluriel, reconnaissant qu'il existe plusieurs manières d'être philosophe en Afrique, qu'on s'inscrive dans la tradition analytique, herméneutique, marxiste ou phénoménologique.",
-        "Ainsi, la philosophie en Afrique se définit moins par une essence géographique fermée que par une pratique critique ancrée dans les urgences du continent, tout en participant activement au dialogue interculturel universel."
-      ],
-      "encadres": [
+          "titre": "Les quatre grands courants de la philosophie africaine (typologie de H. Odera Oruka)",
+          "contenu": "1) L’ethnophilosophie (Tempels, Kagame) ; 2) La philosophie de la sagacité (Oruka : sages critiques individuels) ; 3) La philosophie idéologique et politique (Nkrumah, Nyerere, Senghor, Fanon) ; 4) La philosophie professionnelle et critique (Hountondji, Towa, Wiredu, S. B. Diagne, Alassane Ndaw)."
+        },
         {
-          "type": "ATTENTION",
-          "titre": "Le piège de l'exotisme",
-          "contenu": "Prétendre qu'il existerait une 'raison nègre' irréductible et imperméable à la science universelle est une forme de racisme inversé que les philosophes africains rigoureux rejettent avec force."
+          "type": "METHODE",
+          "titre": "Comment réussir un sujet sur la philosophie africaine au BAC Sénégal",
+          "contenu": "Évitez les deux extrêmes : le complexe d’infériorité (croire que la philosophie est uniquement européenne) et le culturalisme aveugle (appeler « philosophie » n’importe quelle coutume non critiquée). Articulez toujours l’enracinement historique/culturel africain et l’exigence universelle de la raison critique."
         }
       ],
       "formules": []
@@ -97,159 +149,295 @@
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Définition et distinction conceptuelle",
-      "enonce": "Expliquez la différence fondamentale entre la notion de 'sagesse populaire' et celle de 'philosophie' selon Paulin Hountondji.",
+      "titre": "Définir l’ethnophilosophie et ses critiques",
+      "enonce": "Expliquez ce qu’est l’ethnophilosophie à partir de l’ouvrage de Placide Tempels (La Philosophie bantoue), puis exposez deux critiques majeures que lui adresse Paulin Hountondji.",
       "corrige_etapes": [
-        "Identifier la sagesse populaire comme un ensemble de croyances, proverbes et traditions tacites partagés par une communauté.",
-        "Définir la philosophie chez Hountondji comme une production textuelle, critique, individuelle et soumise au débat public.",
-        "Conclure que toute culture possède une sagesse, mais que la philosophie requiert l'exercice explicite et critique de la raison."
+        "Définition de l’ethnophilosophie : démarche initiée par Placide Tempels (1945) consistant à extraire des mythes, des langues et des coutumes collectives une prétendue philosophie implicite et inconsciente propre à un peuple africain (ex. l’ontologie de la « force vitale » chez les Bantous).",
+        "Critique 1 de Hountondji (le mythe de l’unanimisme) : l’ethnophilosophie suppose à tort que tous les membres d’une société africaine partagent une pensée unique et figée, niant ainsi le pluralisme et le débat critique interne.",
+        "Critique 2 de Hountondji (la confusion conceptuelle) : elle confond une vision du monde collective non critiquée avec la philosophie au sens strict, qui est une réflexion individuelle, argumentée, consciente et ouverte à la contradiction."
       ],
       "necessite_schema": false
     },
     {
       "numero": 2,
-      "type": "Approfondissement",
-      "titre": "L'analyse de l'ethnophilosophie",
-      "enonce": "Pourquoi Marcien Towa qualifie-t-il l'ethnophilosophie d'aliénante alors même qu'elle prétend réhabiliter la culture africaine ?",
+      "type": "Application",
+      "titre": "Identifier les thèses des auteurs africains",
+      "enonce": "Associez chacun des auteurs suivants à sa thèse centrale et à l’une de ses œuvres majeures : (a) Cheikh Anta Diop ; (b) Marcien Towa ; (c) Alassane Ndaw ; (d) Souleymane Bachir Diagne.",
       "corrige_etapes": [
-        "Reconnaître l'intention positive de l'ethnophilosophie : prouver que les Africains ont une pensée.",
-        "Montrer le paradoxe souligné par Towa : en figeant la pensée africaine dans le mythe et le passé unanime, l'ethnophilosophie prive les Africains de la capacité critique et scientifique nécessaire pour affronter les défis du monde moderne.",
-        "Expliquer que la véritable émancipation passe par l'appropriation du doute philosophique et non par la contemplation béate d'une tradition intouchable."
+        "(a) Cheikh Anta Diop — Nations nègres et culture (1954) / Civilisation ou barbarie (1981) : démontre l’appartenance négro-africaine de l’Égypte pharaonique et l’antériorité de ses savoirs scientifiques et cosmogoniques sur la Grèce.",
+        "(b) Marcien Towa — Essai sur la problématique philosophique dans l’Afrique actuelle (1971) : rejette l’ethnophilosophie et la Négritude passéiste ; fait de la raison critique et scientifique l’arme de la libération politique de l’Afrique.",
+        "(c) Alassane Ndaw — La Pensée africaine (1983) : propose une relecture critique et herméneutique des traditions africaines pour penser la modernité sans rupture brutale ni dogmatisme.",
+        "(d) Souleymane Bachir Diagne — L’Encre des savants (2013) / Léopold Sédar Senghor : L’art africain comme philosophie (2007) : valorise la tradition écrite africaine (Tombouctou), la philosophie en langues africaines et l’« universel latéral »."
       ],
       "necessite_schema": false
     },
     {
       "numero": 3,
-      "type": "Sujet_Examen",
-      "titre": "Dissertation philosophique",
-      "enonce": "Peut-on parler d'une philosophie africaine au singulier ?",
+      "type": "Approfondissement",
+      "titre": "Philosophie africaine et universalité",
+      "enonce": "L’expression « philosophie africaine » n’est-elle pas contradictoire si la philosophie se veut universelle ? Répondez en mobilisant Paulin Hountondji et Souleymane Bachir Diagne.",
       "corrige_etapes": [
-        "Introduction : Poser le problème de la définition de la philosophie africaine entre l'écueil de l'ethnophilosophie (unanimisme) et l'exigence universaliste. Problématique : La philosophie africaine est-elle une essence culturelle unique ou un champ pluriel de recherches critiques ?",
-        "Première partie : L'illusion de l'unicité culturelle (critique de l'ethnophilosophie par Hountondji et Towa).",
-        "Deuxième partie : La pluralité des courants philosophiques en Afrique (marxisme, existentialisme, herméneutique, pensée postcoloniale).",
-        "Troisième partie : Synthèse montrant que l'unité réside non dans un contenu ethnique figé, mais dans l'adhésion commune aux exigences universelles de la raison face aux problèmes du continent.",
-        "Conclusion : Bilan rappelant que la philosophie en Afrique est multiple et vivante."
+        "Formuler le paradoxe : la philosophie vise des vérités rationnelles valables pour tout être humain (universalité), tandis que l’adjectif « africaine » semble renvoyer à une particularité géographique ou culturelle.",
+        "Réponse de Hountondji : on parle bien de philosophie grecque, allemande ou française sans nier leur universalité ; l’adjectif « africaine » désigne simplement l’origine géographique et historique des auteurs et du débat, non une essence raciale close.",
+        "Réponse de Souleymane Bachir Diagne : l’universel n’existe jamais hors-sol ; il se construit latéralement à partir de lieux, de langues et d’expériences singulières qui entrent en dialogue et en traduction mutuelle."
       ],
       "necessite_schema": false
     },
     {
       "numero": 4,
-      "type": "Application",
-      "titre": "Le rôle de Cheikh Anta Diop",
-      "enonce": "En quoi l'œuvre de Cheikh Anta Diop constitue-t-elle un préalable indispensable à l'exercice de la philosophie en Afrique ?",
+      "type": "Approfondissement",
+      "titre": "Tradition orale, sagacité et esprit critique",
+      "enonce": "Montrez comment la « philosophie de la sagacité » (Henry Odera Oruka) et la redécouverte de penseurs comme Zera Yacob ou Ahmed Baba permettent de dépasser le cliché d’une Afrique exclusivement prisonnière de la tradition orale unanimiste.",
       "corrige_etapes": [
-        "Rappeler la thèse du néo-colonialisme culturel qui niait l'historicité de l'Afrique.",
-        "Expliquer que Diop rétablit la vérité historique et scientifique sur les origines des civilisations.",
-        "Conclure que sans cette reconquête de l'histoire, la pensée africaine resterait subordonnée au regard de l'Altermétaphysique occidentale."
+        "Double réfutation du cliché : d’une part, l’Afrique n’a pas ignoré l’écriture philosophique (manuscrits de Tombouctou avec Ahmed Baba au XVIe s., le Hatata rationaliste de l’Éthiopien Zera Yacob au XVIIe s., Anton Wilhelm Amo au XVIIIe s.).",
+        "D’autre part, même au sein de l’oralité, Odera Oruka distingue le « sage folklorique » (qui répète la coutume) du « sage philosophe » (qui évalue critiquement les normes de sa société et argumente de façon personnelle).",
+        "Conclusion : la rationalité critique n’est le monopole ni de l’écriture occidentale ni d’un seul continent."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "Dissertation philosophique (Type BAC Sénégal)",
+      "enonce": "Sujet : Peut-on parler d’une philosophie africaine ?",
+      "corrige_etapes": [
+        "ANALYSE DU SUJET & PROBLÉMATIQUE : Termes clés : « peut-on parler » (légitimité logique, historique et épistémologique), « philosophie » (démarche rationnelle, critique et universelle), « africaine » (qualification géographique, culturelle ou historique). Paradoxe : si la philosophie est une exigence universelle de raison, lui accoler un adjectif continental ne risque-t-il pas de la réduire à un folklore local ? À l’inverse, nier l’expression « philosophie africaine » ne revient-il pas à reconduire le préjugé colonial qui réserve la raison à l’Occident ? Problématique : À quelles conditions est-il légitime de parler d’une philosophie africaine sans tomber ni dans le déni colonial ni dans le piège culturaliste de l’ethnophilosophie ?",
+        "INTRODUCTION RÉDIGÉE : Pendant longtemps, le discours colonial occidental a dénié à l’Afrique toute tradition philosophique, assimilant le continent à l’irrationalité ou au mythe. En réaction, de nombreux penseurs ont cherché à affirmer l’existence d’une pensée proprement africaine, suscitant toutefois un vif débat parmi les philosophes africains eux-mêmes. Dès lors, une question centrale s’impose : peut-on parler d’une philosophie africaine ? Si l’on considère d’une part l’exigence d’universalité de la philosophie et d’autre part les dérives d’une approche purement ethnologique, cette expression semble problématique. Pourtant, l’histoire intellectuelle du continent et la vitalité de la réflexion africaine contemporaine n’attestent-elles pas sa pleine légitimité ? Nous analyserons d’abord les obstacles qui ont fait douter de l’existence d’une philosophie africaine (déni colonial et impasse ethnophilosophique) ; nous montrerons ensuite les fondements historiques et critiques qui légitiment pleinement cette notion ; enfin, nous définirons la philosophie africaine comme un lieu singulier d’exercice de la raison universelle.",
+        "I. THÈSE — Les raisons qui rendent problématique l’idée d’une « philosophie africaine » : 1) Le déni eurocentrique hérité de Hegel (Afrique hors de l’histoire) et du premier Lévy-Bruhl (« mentalité prélogique »). 2) L’impasse de l’ethnophilosophie (Tempels, La Philosophie bantoue) : en assimilant la philosophie à une vision du monde collective, inconsciente et unanime (« force vitale »), elle vide la philosophie de sa rigueur critique (critique de Paulin Hountondji et Marcien Towa). 3) Le risque d’enfermement identitaire : une « philosophie » définie par la race ou la coutume contredirait la vocation universelle du logos.",
+        "II. ANTITHÈSE — La réalité historique et critique indiscutable de la philosophie africaine : 1) L’héritage historique et écrit : l’Égypte pharaonique et la Maât (Cheikh Anta Diop), les manuscrits de Tombouctou (Ahmed Baba), le rationalisme de l’Éthiopien Zera Yacob (Hatata, XVIIe s.), Anton Wilhelm Amo (XVIIIe s.). 2) La définition critique de Paulin Hountondji : la philosophie africaine existe comme corpus vivant de textes argumentés produits par des Africains, au même titre que la philosophie grecque ou allemande. 3) La philosophie de la sagacité (Odera Oruka) et l’herméneutique critique (Alassane Ndaw) montrent que l’esprit critique existe aussi au cœur des traditions africaines.",
+        "III. SYNTHÈSE — Enracinement africain et horizon de l’universel latéral : 1) La philosophie africaine n’est ni une essence figée du passé ni une simple copie de la philosophie occidentale : elle est une pratique critique située qui affronte les problèmes concrets du continent (démocratie, développement, souveraineté scientifique, Marcien Towa). 2) Avec Souleymane Bachir Diagne, elle participe à la construction d’un « universel latéral » par le dialogue et la traduction entre les langues (y compris les langues africaines) et les cultures du monde.",
+        "CONCLUSION RÉDIGÉE : Au terme de cette réflexion, il est pleinement légitime de parler d’une philosophie africaine, à condition de rompre aussi bien avec le préjugé colonial qui exclut l’Afrique de la raison qu’avec l’illusion ethnophilosophique qui réduit la philosophie aux coutumes collectives. Forte de son passé historique comme de son dynamisme critique contemporain, la philosophie africaine démontre que l’on pense toujours à partir d’un lieu et d’une histoire singuliers, mais toujours en direction de l’universel."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Commentaire de texte philosophique (Type BAC Sénégal — Paulin Hountondji)",
+      "enonce": "Dégagez l’intérêt philosophique du texte suivant en procédant à son étude ordonnée :\n\n« J’appelle philosophie africaine un ensemble de textes : l’ensemble, précisément, des textes écrits par des Africains et qualifiés par leurs auteurs eux-mêmes de \"philosophiques\". [...] Si donc l’on veut bien admettre que l’africanité d’une philosophie ne réside pas dans une prétendue spécificité thématique ou doctrinale, mais uniquement dans l’appartenance géographique de ses auteurs, on s’apercevra que la philosophie africaine n’est pas un système clos, un dogme figé qu’il s’agirait de reconstituer à partir des mythes du passé, mais un débat pluriel, libre et ouvert, tourné vers l’avenir. »\n— Paulin Hountondji, d’après Sur la « philosophie africaine » (1976).",
+      "corrige_etapes": [
+        "1. SITUATION & PROBLÉMATIQUE DU TEXTE : Auteur : Paulin Hountondji (1942-2024), figure majeure du courant critique africain. Thème : la définition et le statut de la philosophie africaine. Problème : sur quel critère rigoureux fonder l’africanité d’une philosophie sans tomber dans l’ethnophilosophie ? Thèse : la philosophie africaine se définit par un critère géographique et littéraire (les textes philosophiques produits par des Africains) et constitue un débat pluriel ouvert sur l’avenir, non un système collectif figé dans le passé.",
+        "2. STRUCTURE LOGIQUE (2 grands mouvements) : Premier mouvement (« J’appelle philosophie africaine... de \"philosophiques\" ») : définition positive, rigoureuse et démythifiée de la philosophie africaine comme corpus de textes assumés par leurs auteurs. Deuxième mouvement (« Si donc l’on veut bien admettre... tourné vers l’avenir ») : double conséquence — rejet de l’essentialisme doctrinal (ethnophilosophie) et affirmation du caractère pluraliste, libre et prospectif de la philosophie en Afrique.",
+        "3. EXPLICATION ANALYTIQUE : Hountondji opère une rupture épistémologique décisive. En parlant d’« ensemble de textes » signés par des « auteurs », il restitue à la philosophie africaine la responsabilité individuelle, l’historicité et la possibilité de la contradiction — tout ce que l’ethnophilosophie de Tempels effaçait derrière une « pensée bantoue » anonyme. Le refus d’une « spécificité thématique ou doctrinale » libère le philosophe africain : il a le droit de travailler sur Kant, la logique mathématique, l’IA ou la démocratie sans qu’on lui reproche de « ne pas faire assez africain ». Enfin, l’orientation « vers l’avenir » rompt avec la nostalgie passéiste pour faire de la philosophie un levier de transformation contemporaine.",
+        "4. DISCUSSION (INTÉRÊT ET LIMITES) : Intérêt : ce texte met fin au paternalisme ethnologique et replace le penseur africain à égalité dans la communauté philosophique mondiale. Limites / Prolongements : 1) Le critère exclusif de l’« écrit » a été jugé trop restrictif par certains penseurs (Odera Oruka, Alassane Ndaw, Kwame Gyekye) : Socrate lui-même n’a rien écrit, et l’oralité africaine recèle des formes individuelles et critiques de pensée (sagacité). 2) Hountondji lui-même nuancera plus tard sa position en appelant à réinvestir critiquement les savoirs endogènes et les langues africaines."
       ],
       "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "Quel auteur a publié 'La Philosophie bantoue' en 1945 ?",
+      "question": "Quel philosophe allemand du XIXe siècle a affirmé dans ses Leçons sur la philosophie de l’histoire que l’Afrique subsaharienne était « hors de l’histoire » ?",
       "options": [
-        "Marcien Towa",
-        "Placide Tempels",
-        "Paulin Hountondji",
-        "Cheikh Anta Diop"
+        "Emmanuel Kant",
+        "Georg Wilhelm Friedrich Hegel",
+        "Karl Marx",
+        "Friedrich Nietzsche"
       ],
       "correctIndex": 1,
-      "explanation": "Placide Tempels est le missionnaire belge auteur de La Philosophie bantoue, considéré comme l'acte fondateur de l'ethnophilosophie."
+      "explanation": "Dans ses Leçons sur la philosophie de l’histoire (1830), Hegel exclut l’Afrique noire du mouvement de l’Esprit universel, thèse qui a servi de cible aux penseurs africains du XXe siècle."
     },
     {
-      "question": "Comment Paulin Hountondji définit-il principalement la philosophie ?",
+      "question": "Quelle théorie Lucien Lévy-Bruhl a-t-il soutenue en 1910 avant de la renier lui-même dans ses Carnets en 1949 ?",
       "options": [
-        "Une sagesse ancestrale transmise par les contes",
-        "Une littérature critique constituée de textes et de débats",
-        "Une intuition mystique propre à chaque ethnie",
-        "Un dogme religieux immuable"
+        "La théorie de la force vitale",
+        "La théorie de la mentalité prélogique",
+        "La théorie de l’universel latéral",
+        "La théorie de la sagacité"
       ],
       "correctIndex": 1,
-      "explanation": "Pour Hountondji, la philosophie est une discipline textuelle et discursive marquée par le débat critique et non une simple mentalité collective."
+      "explanation": "Lévy-Bruhl avait d’abord opposé une « mentalité prélogique » des peuples dits primitifs à la logique occidentale, avant de reconnaître en 1949 l’unité logique de l’esprit humain."
     },
     {
-      "question": "Quel philosophe camerounais a écrit 'Essai sur la problématique philosophique dans l'Afrique actuelle' ?",
+      "question": "Dans La Philosophie bantu-rwandaise de l’être (1956), sur quelle méthode Alexis Kagame s’appuie-t-il pour dégager les catégories ontologiques (Muntu, Kintu, Hantu, Kuntu) ?",
       "options": [
-        "Kwame Gyekye",
-        "Marcien Towa",
+        "L’archéologie égyptienne",
+        "L’analyse linguistique du kinyarwanda",
+        "La physique quantique",
+        "L’enquête économique"
+      ],
+      "correctIndex": 1,
+      "explanation": "Alexis Kagame analyse les structures grammaticales et les classes nominales du kinyarwanda pour établir un parallèle avec les catégories d’Aristote."
+    },
+    {
+      "question": "Que désigne le « mythe de l’unanimisme » dénoncé par Paulin Hountondji ?",
+      "options": [
+        "L’idée que tous les philosophes grecs étaient d’accord entre eux",
+        "L’illusion ethnophilosophique selon laquelle tous les membres d’une société africaine partageraient une même pensée collective sans débat",
+        "La règle de vote à l’unanimité à l’ONU",
+        "L’accord entre la science et la religion"
+      ],
+      "correctIndex": 1,
+      "explanation": "Hountondji critique l’unanimisme qui efface les individus, les conflits d’idées et l’esprit critique dans les sociétés africaines."
+    },
+    {
+      "question": "Dans le Discours sur le colonialisme (1950), quel poète et penseur martiniquais ironise sur La Philosophie bantoue de Tempels en dénonçant son usage colonial ?",
+      "options": [
+        "Aimé Césaire",
         "Frantz Fanon",
-        "Ebenezer Njoh-Mouellé"
+        "Édouard Glissant",
+        "Birago Diop"
       ],
-      "correctIndex": 1,
-      "explanation": "Marcien Towa est l'auteur de cet essai majeur qui critique vigoureusement l'ethnophilosophie au nom de la liberté critique."
+      "correctIndex": 0,
+      "explanation": "Aimé Césaire montre que réduire les aspirations des Bantous à une « ontologie » sert à détourner l’attention de leurs revendications matérielles et politiques face au colonialisme."
     },
     {
-      "question": "Quel est le principal reproche fait à l'ethnophilosophie ?",
+      "question": "Quel philosophe camerounais affirme dans son Essai de 1971 que la philosophie commence par le « sacrilège » (soumettre même les traditions à la critique rationnelle) ?",
       "options": [
-        "D'être trop scientifique",
-        "D'enfermer la pensée africaine dans l'unanimisme et le mythe",
-        "D'ignorer totalement la culture bantoue",
-        "De promouvoir l'athéisme"
+        "Placide Tempels",
+        "Marcien Towa",
+        "Alexis Kagame",
+        "Lucien Lévy-Bruhl"
       ],
       "correctIndex": 1,
-      "explanation": "L'ethnophilosophie est critiquée pour son unanimisme culturel qui nie la possibilité du débat et de la contradiction interne."
+      "explanation": "Marcien Towa fait de l’audace critique face aux dogmes et aux traditions la marque même de la philosophie et le levier de l’émancipation africaine."
     },
     {
-      "question": "Quelle est la contribution majeure de Cheikh Anta Diop dans ce débat ?",
+      "question": "Qui est Zera Yacob (XVIIe siècle), auteur du Hatata ?",
       "options": [
-        "La systomatisations des contes wolofs",
-        "La démonstration de l'historicité et de l'ancienneté des civilisations africaines",
-        "La fondation du premier parti politique sénégalais",
-        "La traduction du Coran en langues nationales"
+        "Un pharaon de la XVIIIe dynastie",
+        "Un philosophe éthiopien rationaliste contemporain de Descartes",
+        "Un missionnaire belge au Congo",
+        "Un poète grec de l’Antiquité"
       ],
       "correctIndex": 1,
-      "explanation": "Cheikh Anta Diop démontre l'historicité des civilisations nègres, brisant le mythe de l'immobilité de l'Afrique."
+      "explanation": "Zera Yacob (1599-1692) a rédigé en guèze le Hatata (« Enquête »), où il soumet les traditions religieuses et sociales à l’examen critique de la raison naturelle."
     },
     {
-      "question": "Que signifie la rupture épistémologique prônée par les critiques de l'ethnophilosophie ?",
+      "question": "Quel grand savant de Tombouctou (XVIe-XVIIe siècle) est célèbre pour ses traités de logique, de droit et sa critique de la réduction en esclavage des musulmans noirs ?",
       "options": [
-        "Le retour aux traditions orales",
-        "Le passage de la croyance collective et unanime au doute critique individuel",
-        "L'abandon total de la culture africaine",
-        "L'adoption de la philosophie occidentale sans modification"
+        "Ptahhotep",
+        "Ahmed Baba",
+        "Anton Wilhelm Amo",
+        "Kwasi Wiredu"
       ],
       "correctIndex": 1,
-      "explanation": "La rupture consiste à abandonner l'approche ethnologique descriptive pour adopter une posture philosophique critique et argumentative."
+      "explanation": "Ahmed Baba de Tombouctou (1556-1627) incarne la brillante tradition universitaire et manuscrite de l’Afrique de l’Ouest précoloniale."
+    },
+    {
+      "question": "Que met en évidence la « philosophie de la sagacité » (sage philosophy) développée par le Kényan Henry Odera Oruka ?",
+      "options": [
+        "Que seuls les professeurs diplômés d’Europe peuvent philosopher",
+        "Qu’il existe dans les sociétés africaines traditionnelles des sages capables de pensée individuelle et critique à l’égard de leur propre coutume",
+        "Que la philosophie africaine n’existe que dans les pyramides",
+        "Que les proverbes suffisent à remplacer la science"
+      ],
+      "correctIndex": 1,
+      "explanation": "Odera Oruka distingue le sage folklorique (répétiteur de la coutume) du sage philosophe (penseur critique autonome)."
+    },
+    {
+      "question": "Dans La Pensée africaine (1983), quelle approche adopte le philosophe sénégalais Alassane Ndaw ?",
+      "options": [
+        "Le rejet absolu de tout héritage africain",
+        "Une approche herméneutique et critique valorisant les fondements de la pensée africaine pour éclairer la modernité",
+        "La défense de la mentalité prélogique",
+        "L’abandon de l’enseignement de la philosophie"
+      ],
+      "correctIndex": 1,
+      "explanation": "Alassane Ndaw cherche à dégager critiquement la richesse conceptuelle et éthique des cultures africaines sans céder au dogmatisme."
+    },
+    {
+      "question": "Quelle limite a souvent été opposée à la définition de la philosophie africaine donnée par Paulin Hountondji en 1976 ?",
+      "options": [
+        "Elle accorde trop de place aux mythes",
+        "Elle exclut initialement les formes orales de pensée critique en liant strictement la philosophie au texte écrit",
+        "Elle interdit aux Africains d’étudier Platon",
+        "Elle défend la colonisation"
+      ],
+      "correctIndex": 1,
+      "explanation": "Des penseurs comme Odera Oruka et Alassane Ndaw ont rappelé que la pensée critique peut aussi s’exercer dans l’oralité (comme chez Socrate)."
+    },
+    {
+      "question": "Pourquoi Souleymane Bachir Diagne insiste-t-il sur la traduction et les langues africaines en philosophie ?",
+      "options": [
+        "Pour interdire l’usage du français et de l’anglais",
+        "Parce qu’aucune langue n’a le monopole de la pensée philosophique et que la traduction construit un universel pluriel (latéral)",
+        "Parce que les langues africaines ne peuvent pas exprimer de concepts",
+        "Pour revenir à l’ethnophilosophie de Tempels"
+      ],
+      "correctIndex": 1,
+      "explanation": "Souleymane Bachir Diagne montre que philosopher dans et entre plusieurs langues enrichit l’universalité conceptuelle."
     }
   ],
   "fiche_memo": [
-    "L'ethnophilosophie confonds sagesse collective et philosophie conceptuelle.",
-    "Placide Tempels (1945) inaugure l'ethnophilosophie avec La Philosophie bantoue.",
-    "Paulin Hountondji définit la philosophie comme une littérature critique et textuelle.",
-    "Marcien Towa pose la question préalable de la légitimité de la philosophie par le doute méthodique.",
-    "Cheikh Anta Diop rétablit l'historicité de l'Afrique, condition sine qua non de la liberté de penser.",
-    "La philosophie africaine authentique est plurielle, critique et ouverte sur l'universel."
+    "Déni colonial : Hegel (Afrique « hors de l’histoire », 1830) et Lévy-Bruhl (« mentalité prélogique », 1910, puis reniée dans ses Carnets en 1949).",
+    "Ethnophilosophie : Placide Tempels (La Philosophie bantoue, 1945 — « force vitale ») et Alexis Kagame (catégories linguistiques du kinyarwanda : Muntu, Kintu, Hantu, Kuntu).",
+    "Critique de l’ethnophilosophie : Aimé Césaire (critique politique), Marcien Towa (Essai, 1971 — la philosophie comme critique sacrilège au service de la libération) et Paulin Hountondji (Sur la « philosophie africaine », 1976 — refus de l’unanimisme).",
+    "Définition de Paulin Hountondji : « Un ensemble de textes écrits par des Africains et qualifiés par leurs auteurs eux-mêmes de philosophiques » (critère géographique et historique, non racial).",
+    "École historique & traditions écrites : Cheikh Anta Diop (Égypte pharaonique, Maât), Ahmed Baba (Tombouctou, XVIe s.), Zera Yacob (Hatata, Éthiopie, XVIIe s.), Anton Wilhelm Amo (XVIIIe s.).",
+    "Dépassement contemporain : Henry Odera Oruka (philosophie de la sagacité), Alassane Ndaw (La Pensée africaine, 1983 — herméneutique critique).",
+    "Souleymane Bachir Diagne : L’Encre des savants (2013), philosophie en langues africaines et « universel latéral » construit par la traduction."
   ],
   "lexique": [
     {
       "terme": "Ethnophilosophie",
-      "definition": "Approche qui érige les croyances et visions du monde collectives d'une ethnie en système philosophique unanime."
+      "definition": "Courant (initié par Placide Tempels) qui prétend dégager une philosophie collective et implicite à partir des mythes, des langues et des coutumes d’une ethnie."
     },
     {
       "terme": "Unanimisme",
-      "definition": "Postulat selon lequel tous les membres d'une même culture partagent exactement les mêmes pensées sans esprit critique."
+      "definition": "Illusion critiquée par Paulin Hountondji consistant à croire que tous les individus d’une société africaine pensent de manière identique et sans débat critique."
     },
     {
-      "terme": "Rupture épistémologique",
-      "definition": "Changement radical de méthode et de concept permettant de passer d'une connaissance naïve à une science critique."
+      "terme": "Force vitale",
+      "definition": "Concept central de La Philosophie bantoue de Tempels selon lequel l’ontologie africaine identifierait l’être à une force dynamique."
     },
     {
-      "terme": "Historicité",
-      "definition": "Caractère de ce qui s'inscrit dans l'histoire, le mouvement et l'évolution temporelle."
+      "terme": "Mentalité prélogique",
+      "definition": "Thèse coloniale initiale de Lucien Lévy-Bruhl (1910), reniée par lui-même en 1949, qui prétendait que les peuples dits « primitifs » ignoraient le principe de non-contradiction."
     },
     {
-      "terme": "Esprit critique",
-      "definition": "Faculté d'analyser, de questionner et de juger les idées et les dogmes sans se plier à l'autorité aveugle."
+      "terme": "Philosophie de la sagacité",
+      "definition": "Approche de Henry Odera Oruka distinguant les sages folkloriques (gardiens de la coutume) des sages philosophes capables d’examen critique personnel dans les sociétés africaines."
     },
     {
-      "terme": "Universel",
-      "definition": "Ce qui vaut pour tous les hommes en tout temps et en tout lieu, par opposition au particulier culturel."
+      "terme": "Herméneutique",
+      "definition": "Art et méthode d’interprétation critique des textes, des symboles et des traditions culturelles (Alassane Ndaw, Paul Ricœur)."
+    },
+    {
+      "terme": "Eurocentrisme",
+      "definition": "Tendance idéologique à ériger la culture et l’histoire européennes en norme unique et universelle de la civilisation et de la rationalité."
+    },
+    {
+      "terme": "Hatata",
+      "definition": "Traité philosophique (« Enquête ») écrit en guèze au XVIIe siècle par le penseur éthiopien Zera Yacob, fondé sur l’examen critique par la raison."
+    },
+    {
+      "terme": "Ubuntu",
+      "definition": "Concept éthique d’Afrique australe (« Je suis parce que nous sommes ») exprimant l’humanité comme relation solidaire et reconnaissance mutuelle."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Ethnophilosophie",
+      "front": "Quelle est la thèse centrale de Placide Tempels dans La Philosophie bantoue (1945) ?",
+      "back": "Il affirme que les Bantous possèdent une ontologie implicite fondée sur la « force vitale » (l’être est force), vécue collectivement mais à systématiser par l’ethnologue."
+    },
+    {
+      "tag": "Hountondji",
+      "front": "Comment Paulin Hountondji définit-il la philosophie africaine en 1976 ?",
+      "back": "Comme un ensemble de textes écrits par des Africains et qualifiés par leurs auteurs eux-mêmes de philosophiques : un débat pluriel tourné vers l’avenir."
+    },
+    {
+      "tag": "Marcien Towa",
+      "front": "Pourquoi Marcien Towa critique-t-il à la fois l’ethnophilosophie et le culte passéiste des traditions ?",
+      "back": "Parce que la philosophie est une critique rationnelle (« sacrilège ») indispensable pour s’approprier la science et conquérir la souveraineté africaine."
+    },
+    {
+      "tag": "Histoire",
+      "front": "Citez trois preuves historiques d’une tradition philosophique écrite en Afrique avant le XXe siècle.",
+      "back": "1) Les textes de sagesse et cosmogonies de l’Égypte ancienne (Ptahhotep, Maât) ; 2) Les manuscrits de Tombouctou (Ahmed Baba, XVIe s.) ; 3) Le Hatata rationaliste de Zera Yacob en Éthiopie (XVIIe s.)."
+    },
+    {
+      "tag": "Odera Oruka",
+      "front": "Quelle différence Henry Odera Oruka fait-il entre « sage folklorique » et « sage philosophe » ?",
+      "back": "Le sage folklorique transmet fidèlement la coutume ; le sage philosophe prend une distance critique et argumente librement face aux normes de sa communauté."
+    },
+    {
+      "tag": "S. B. Diagne",
+      "front": "Comment Souleymane Bachir Diagne concilie-t-il philosophie africaine et universalité ?",
+      "back": "Par l’« universel latéral » : l’universel naît du dialogue et de la traduction entre cultures et langues (y compris les langues africaines), non d’une norme unique."
     }
   ],
   "metadata_future": {
     "wolof_pret": false
-  },
-  "partie": "Programme officiel",
-  "resume_court": "Etude critique de l'idee d'une philosophie africaine, opposant l'ethnophilosophie a la demarche critique de Hountondji et Towa, et integrant l'apport historique de Cheikh Anta Diop."
+  }
 }

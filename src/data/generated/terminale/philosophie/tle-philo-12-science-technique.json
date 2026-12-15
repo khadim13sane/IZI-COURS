@@ -6,195 +6,439 @@
   "numero_chapitre": 12,
   "titre_chapitre": "Science et technique",
   "duree_heures": 6,
+  "partie": "Domaine III — Épistémologie",
+  "resume_court": "Examen approfondi des rapports entre science et technique : de leur distinction antique (épistémè et technè) à l’avènement moderne de la technoscience inaugurée par Descartes, suivi d’une analyse critique de l’ambivalence technique (aliénation et arraisonnement chez Heidegger) et de la refondation éthique proposée par Hans Jonas dans Le Principe responsabilité.",
   "objectifs_pedagogiques": [
-    "Distinguer la science (recherche du vrai) de la technique (recherche de l'utile et de l'efficace)",
-    "Analyser l'alliance moderne des deux : la technoscience et le projet cartésien",
-    "Évaluer les risques écologiques et éthiques face au développement technologique"
+    "Distinguer conceptuellement la science (quête théorique du vrai) et la technique (savoir-faire pratique visant l’utile et l’efficace).",
+    "Analyser la nature anthropologique de la technique (mythe de Prométhée, Homo faber chez Bergson) et le projet cartésien de maîtrise de la nature.",
+    "Expliquer la fusion contemporaine entre science et technique dans la technoscience et ses effets sur les sociétés modernes.",
+    "Exposer la critique heideggérienne de la technique moderne comme « arraisonnement » (Gestell) et perte de maîtrise.",
+    "Mobiliser Le Principe responsabilité de Hans Jonas pour penser l’éthique écologique, bioéthique et démocratique face aux risques technologiques."
   ],
   "prerequis": [
-    "Notion de vérité et de certitude",
-    "Notion de nature et de culture",
-    "Notion de morale et de devoir"
+    "Les caractéristiques de la pensée scientifique moderne (mathématisation, expérimentation).",
+    "La distinction entre nature et culture, ainsi que la notion de travail.",
+    "Les notions de liberté, de devoir moral et de responsabilité."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Comment distingue-t-on traditionnellement la finalité de la science de celle de la technique ?",
+      "options": [
+        "La science vise l’utile immédiat et la technique la contemplation pure.",
+        "La science vise la connaissance désintéressée du vrai (épistémè), tandis que la technique vise l’action efficace et l’utile (technè).",
+        "La science et la technique ont toujours été totalement identiques depuis l’Antiquité.",
+        "La technique est réservée aux animaux."
+      ],
+      "correctIndex": 1,
+      "explanation": "Originairement, l’épistémè cherche à comprendre le monde par la théorie, tandis que la technè cherche à transformer le monde par des procédés efficaces."
+    },
+    {
+      "question": "Quel philosophe assigne à la science pratique moderne la mission de nous rendre « comme maîtres et possesseurs de la nature » ?",
+      "options": [
+        "Martin Heidegger",
+        "René Descartes",
+        "Hans Jonas",
+        "Jean-Jacques Rousseau"
+      ],
+      "correctIndex": 1,
+      "explanation": "Dans la sixième partie du Discours de la méthode (1637), Descartes propose une philosophie pratique capable de soulager la peine humaine et d’améliorer la médecine."
+    },
+    {
+      "question": "Quel nouvel impératif éthique Hans Jonas formule-t-il face à la puissance de la technoscience contemporaine ?",
+      "options": [
+        "Produire le maximum de marchandises le plus vite possible",
+        "Agir de telle sorte que les effets de notre action soient compatibles avec la permanence d’une vie authentiquement humaine sur terre",
+        "Interdire définitivement toute recherche scientifique",
+        "Soumettre la morale aux seules lois du marché"
+      ],
+      "correctIndex": 1,
+      "explanation": "Dans Le Principe responsabilité (1979), Jonas étend la responsabilité morale à la préservation de la biosphère et aux générations futures."
+    }
   ],
   "sections": [
     {
-      "titre": "1. De la distinction conceptuelle à l'alliance de la technoscience",
+      "titre": "1. De la distinction antique à la vocation anthropologique de la technique",
       "explication_complete": [
-        "Dans l'histoire de la pensée, la science et la technique ont longtemps emprunté des voies séparées. La science, du grec episteme, se définit comme une recherche désintéressée de la vérité, une tentative rationnelle de comprendre les lois qui régissent la nature sans viser nécessairement une application immédiate. Elle relève de la contemplation et de la théorie. La technique, en revanche, du grec techne, renvoie à l'art, au savoir-faire et à l'ensemble des procédés pratiques permettant de fabriquer des objets ou d'agir sur le monde matériel en vue de l'utilité et de l'efficacité.",
-        "Cependant, la modernité a consacré un bouleversement épistémologique majeur avec l'avènement de la technoscience. Inaugurée philosophiquement par le projet cartésien, qui assigne à l'homme le rôle de se rendre 'comme maître et possesseur de la nature', cette union fusionnelle subordonne la recherche scientifique aux impératifs de l'efficacité technique et industrielle. La science moderne n'expérimente plus seulement pour connaître ; elle mobilise des instruments sophistiqués et des technologies de pointe pour transformer le réel, créant ainsi une interdépendance radicale entre la théorie et l'application."
+        "Dans la Grèce antique, science et technique constituaient deux domaines nettement séparés et même hiérarchisés. La science (épistémè) désignait la connaissance théorique et désintéressée des causes et des lois universelles, jugée noble parce qu’elle visait la contemplation de la vérité. La technique (technè) regroupait les savoir-faire artisanaux et les procédés de fabrication orientés vers l’utile et les besoins matériels ; souvent laissée aux artisans ou aux esclaves, elle évoluait de manière empirique, longtemps avant que l’on comprenne les lois scientifiques sous-jacentes (l’homme a su allumer le feu, forger le fer ou naviguer des millénaires avant la thermodynamique ou la mécanique des fluides).",
+        "Sur le plan anthropologique, la technique apparaît pourtant comme un trait constitutif de l’humanité. Le mythe de Prométhée, raconté par Platon dans le Protagoras, l’illustre magnifiquement : alors que les animaux ont été dotés par Épiméthée d’organes spécialisés (griffes, fourrure, rapidité), l’homme est né « nu, sans chaussures, sans couverture et sans armes ». C’est le vol du feu et des arts techniques par Prométhée qui permet à l’espèce humaine de compenser sa faiblesse biologique initiale et de survivre en transformant son environnement.",
+        "Au XXe siècle, Henri Bergson prolonge cette intuition dans L’Évolution créatrice (1907) en affirmant que l’homme est d’abord Homo faber (l’homme fabricant) avant même d’être Homo sapiens : l’intelligence humaine se caractérise originairement par « la faculté de fabriquer des objets artificiels, en particulier des outils à faire des outils, et d’en varier indéfiniment la fabrication ». Loin d’être un simple supplément extérieur, l’outil prolonge nos organes et libère l’homme des tâches répétitives.",
+        "De même, la technique est inséparable du travail et de la culture : en aménageant des rizières en Casamance, en creusant des puits ou en construisant des ponts, les sociétés humaines humanisent la nature, créent un monde habitable et transmettent un patrimoine de savoir-faire de génération en génération. Ainsi, la technique répond originairement à une exigence d’émancipation face aux contraintes de la nature."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "Définition fondamentale",
-          "contenu": "La science cherche le pourquoi par la démonstration et l'expérimentation, tandis que la technique cherche le comment par l'action transformatrice et l'utilité."
+          "titre": "Science (épistémè) vs Technique (technè)",
+          "contenu": "Science : visée théorique (connaître le vrai, expliquer les lois du réel). Technique : visée pratique (agir sur le réel, fabriquer des objets utiles et efficaces). Historiquement, la technique a longtemps précédé la science."
         },
         {
           "type": "EXEMPLE_RESOLU",
-          "titre": "Illustration du projet cartésien",
-          "contenu": "La découverte de la fission nucléaire illustre comment une recherche théorique pure débouche immédiatement sur la fabrication d'une application technique colossale, qu'elle soit civile ou militaire."
+          "titre": "Le sens philosophique du mythe de Prométhée",
+          "contenu": "Dans le Protagoras de Platon, la nudité biologique de l’homme n’est pas une malédiction : elle fait de la technique (le feu et les savoir-faire) la condition de sa survie, mais Platon ajoute aussitôt que sans la justice et la politique (données par Zeus), la technique seule ne suffit pas à faire vivre les hommes ensemble."
         }
       ],
-      "formules": [
-        "Science = Recherche de la vérité",
-        "Technique = Recherche de l'utilité",
-        "Technoscience = Fusion de la science et de la technique"
-      ]
+      "formules": []
     },
     {
-      "titre": "2. Ambivalence et impératif d'une éthique de responsabilité",
+      "titre": "2. Le projet cartésien et l’avènement moderne de la technoscience",
       "explication_complete": [
-        "Si la technoscience a permis d'accroître le bien-être matériel de l'humanité, d'éradiquer certaines maladies et de repousser les limites de la condition humaine, elle engendre également une ambivalence profonde. L'efficacité technique tend à devenir sa propre fin, menaçant d'assujettir l'homme à ses propres créations selon l'analyse de penseurs comme Martin Heidegger. La technique moderne ne se contente plus d'aider l'homme ; elle le met en demeure de l'exploiter dans une logique de rendement permanent, réduisant la nature à un simple 'fonds disponible' destockable.",
-        "Face aux menaces écologiques globales (changement climatique, épuisement des ressources) et aux manipulations du vivant, l'éthique traditionnelle, axée sur l'immédiateté des actions individuelles, montre ses limites. Hans Jonas, dans Le Principe responsabilité, propose une refonte totale de la morale. Puisque les actes technologiques modernes ont des portées planétaires et transgénérationnelles, il énonce un nouvel impératif catégorique : 'Agis de telle sorte que les effets de ton action soient compatibles avec la permanence d'une vie authentiquement humaine sur terre'. La responsabilité devient ainsi proportionnelle à la puissance de nos outils."
+        "À partir du XVIIe siècle, la séparation antique entre science contemplative et technique empirique s’effondre au profit d’une alliance sans précédent. René Descartes formule le programme de la modernité dans la sixième partie du Discours de la méthode (1637) : à la philosophie spéculative stérile des écoles, il oppose une « philosophie pratique » qui, en connaissant la force et les actions du feu, de l’eau, de l’air et des astres, nous permettra de nous rendre « comme maîtres et possesseurs de la nature ». Notons la prudence du mot « comme » : l’homme ne devient pas créateur absolu de la nature, mais il apprend à obéir aux lois de la nature pour mieux la commander (selon l’adage de Francis Bacon : « On ne commande à la nature qu’en lui obéissant »).",
+        "Cette promesse cartésienne a une visée profondément humaniste : alléger la pénibilité du travail humain, inventer une infinité d’artifices utiles et surtout développer la médecine pour préserver la santé et prolonger la vie. Dès lors, la technique moderne cesse d’être un savoir-faire empirique transmis par tradition : elle devient technologie, c’est-à-dire application systématique de théories scientifiques (électricité, thermodynamique, informatique, génétique).",
+        "Mais le rapport n’est plus à sens unique : à l’époque contemporaine, science et technique sont si étroitement imbriquées que les philosophes (notamment Gilbert Hottois) parlent de technoscience. Non seulement la science engendre des innovations techniques (de la physique quantique naissent le laser, le transistor et le smartphone), mais inversement la recherche scientifique fondamentale dépend entièrement d’équipements technologiques colossaux (accélérateurs de particules, télescopes spatiaux, séquenceurs d’ADN, supercalculateurs).",
+        "Cette fusion transforme profondément le statut du savoir. La recherche scientifique est de plus en plus orientée et financée en fonction de sa rentabilité économique, industrielle ou militaire. Au Sénégal comme ailleurs dans le monde, le développement du numérique, des énergies renouvelables ou des biotechnologies agricoles illustre à la fois le potentiel immense de la technoscience pour le développement humain et la nécessité de ne pas abandonner son orientation aux seuls impératifs marchands."
       ],
       "encadres": [
         {
           "type": "ATTENTION",
-          "titre": "Piège fréquent en dissertation",
-          "contenu": "Évitez de réduire la technique à un simple outil neutre. Sa neutralité apparente est battue en brèche par les orientations politiques et économiques qui la guident et structurent notre mode de vie."
+          "titre": "Bien lire la formule de Descartes",
+          "contenu": "Descartes écrit « comme maîtres et possesseurs de la nature » (et non maîtres absolus). Le « comme » marque une limite : la maîtrise humaine suppose toujours le respect des lois objectives de la nature et vise le bien-être et la santé des hommes."
         },
         {
-          "type": "METHODE",
-          "titre": "Analyse d'un sujet sur la technique",
-          "contenu": "Toujours nuancer l'opposition entre optimisme technologique (progrès infini) et pessimisme radical (aliénation totale) en mobilisant la notion de maîtrise démocratique des choix scientifiques."
+          "type": "REGLE",
+          "titre": "Qu’est-ce que la technoscience ?",
+          "contenu": "La technoscience désigne l’interdépendance structurelle contemporaine entre recherche scientifique, innovation technologique et industrie : la science produit la technique, et la technique rend possible la science."
         }
       ],
-      "formules": [
-        "Impératif de Jonas : Agir pour la survie des générations futures"
-      ]
+      "formules": []
+    },
+    {
+      "titre": "3. Ambivalence du progrès technique : aliénation et arraisonnement (Marx, Heidegger)",
+      "explication_complete": [
+        "Si le progrès technoscientifique a permis des avancées considérables (vaccins, recul des famines, communication instantanée, énergie), le XXe siècle a dissipé l’illusion naïve selon laquelle tout progrès technique entraîne automatiquement un progrès moral et humain. L’usage industriel de la chimie et de la physique nucléaire dans les guerres mondiales (Hiroshima), la crise climatique, l’épuisement des ressources naturelles et la surveillance numérique de masse révèlent l’ambivalence profonde de la technique.",
+        "Sur le plan social et économique, Karl Marx avait déjà analysé dans Le Capital comment le machinisme industriel, loin de libérer spontanément l’ouvrier, peut le soumettre à la cadence de la machine et en faire un simple « appendice vivant » d’un système productif qui l’aliène. La technique n’est donc pas un simple outil neutre : son déploiement dépend des rapports de pouvoir et des choix économiques qui la structurent.",
+        "Martin Heidegger, dans sa célèbre conférence La Question de la technique (1953), propose un diagnostic philosophique encore plus radical. Selon lui, la conception purement instrumentale de la technique — qui y voit un simple moyen neutre entre les mains de l’homme — est insuffisante pour saisir l’essence de la technique moderne. Tandis que le moulin à vent traditionnel s’accordait au rythme de la nature, la technique moderne repose sur la provocation et l’« arraisonnement » (Gestell) : elle somme la nature de livrer de l’énergie stockable et calculable, réduisant les fleuves, les forêts et les sols à un simple « fonds disponible » (Bestand) exploitable sans limite.",
+        "Le danger suprême, avertit Heidegger, est que l’homme lui-même finisse par être pris dans cette logique d’arraisonnement et réduit à du « matériel humain » ou à des « ressources humaines » optimisables. La technique cesse alors d’être un moyen au service de fins humaines choisies : l’efficacité technique devient une fin en soi qui dicte nos rythmes de vie, nos désirs et notre rapport au monde. Comme le résume Jacques Ellul, l’impératif technicien devient : « tout ce qui est techniquement faisable doit être fait », menaçant ainsi la souveraineté morale et politique de l’humanité."
+      ],
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "Dépasser la thèse de la neutralité de la technique",
+          "contenu": "Dire simplement « la technique est neutre, tout dépend de l’usage qu’on en fait » est une réponse trop courte au BAC. Montrez avec Heidegger et Ellul que les systèmes techniques (réseaux numériques, centrales, algorithmes) orientent nos modes de vie et imposent une logique de rendement qui dépasse les intentions individuelles."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Le fleuve selon Heidegger : le pont traditionnel vs la centrale hydroélectrique",
+          "contenu": "Un vieux pont relie deux rives et respecte le cours naturel du fleuve. Une centrale hydroélectrique moderne « somme » le fleuve de fournir une puissance électrique calculable : la nature n’est plus contemplée ni habitée, elle est arraisonnée comme un réservoir d’énergie."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "4. Maîtriser la puissance : Le Principe responsabilité de Hans Jonas et le contrôle démocratique",
+      "explication_complete": [
+        "Face aux défis sans précédent de la technoscience — réchauffement climatique, pollution des océans, armes de destruction massive, intelligence artificielle et manipulations génétiques — les morales traditionnelles se révèlent insuffisantes. C’est la thèse centrale du philosophe allemand Hans Jonas dans son ouvrage majeur Le Principe responsabilité (1979). Selon Jonas, les éthiques classiques (comme celle de Kant) reposaient sur trois présupposés désormais dépassés : elles ne concernaient que les relations entre humains contemporains, dans un espace proche, et supposaient la nature intacte et capable de se régénérer indéfiniment.",
+        "Or, la puissance de la technique moderne a radicalement changé l’échelle de nos actions : nos décisions énergétiques, industrielles ou génétiques produisent des effets irréversibles à l’échelle planétaire et engagent le sort des générations futures qui n’existent pas encore pour se défendre. C’est pourquoi Hans Jonas reformule l’impératif catégorique de Kant sous la forme d’une éthique du futur : « Agis de façon que les effets de ton action soient compatibles avec la permanence d’une vie authentiquement humaine sur terre. » La responsabilité devient ainsi proportionnelle à notre puissance technologique.",
+        "Pour guider la prudence collective, Jonas propose une « heuristique de la peur » : loin d’être une panique irrationnelle, il s’agit d’accorder méthodologiquement plus de poids au pronostic de malheur qu’au pronostic de bonheur lorsque l’enjeu touche à la survie de l’humanité ou des écosystèmes. Ce principe inspire directement le principe de précaution en droit de l’environnement et en bioéthique : l’absence de certitude scientifique absolue sur un risque grave ne doit pas servir de prétexte pour retarder les mesures de protection.",
+        "Toutefois, critiquer les dérives de la technoscience ne signifie pas sombrer dans la technophobie ni renoncer à la science, dont les pays africains et le Sénégal ont pleinement besoin pour la santé, l’agriculture durable, l’énergie solaire et l’éducation. La véritable issue consiste à restaurer le primat de l’éthique et de la démocratie sur la logique purement technicienne. Ce n’est pas aux seuls ingénieurs ou aux marchés financiers de décider de ce qui est souhaitable pour l’humanité : il appartient aux citoyens éclairés, aux comités d’éthique et aux institutions démocratiques de définir les fins humaines que la science et la technique doivent servir."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "L’impératif de Hans Jonas (Le Principe responsabilité)",
+          "contenu": "« Agis de façon que les effets de ton action soient compatibles avec la permanence d’une vie authentiquement humaine sur terre. » Il impose une responsabilité envers la nature et les générations futures."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Principe de précaution et enjeux écologiques au Sénégal",
+          "contenu": "Face à l’érosion côtière (Rufisque, Saint-Louis), à la surexploitation halieutique ou à l’exploitation pétrolière et gazière offshore, le principe responsabilité de Hans Jonas invite à évaluer rigoureusement les impacts écologiques à long terme afin de ne pas sacrifier les générations futures à un gain économique immédiat."
+        }
+      ],
+      "formules": []
     }
   ],
   "exercices": [
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Distinction conceptuelle de base",
-      "enonce": "Expliquez en quoi la démarche d'un physicien étudiant les ondes électromagnétiques diffère de celle d'un technicien installant un réseau de fibre optique à Dakar.",
+      "titre": "Distinguer science, technique et technoscience sur un exemple concret",
+      "enonce": "À partir de l’exemple de l’énergie solaire photovoltaïque déployée au Sénégal (centrales solaires de Bokhol ou Senergy), distinguez précisément ce qui relève de la science, ce qui relève de la technique et ce qui illustre la technoscience.",
       "corrige_etapes": [
-        "1. Définir la science comme quête de la connaissance théorique et des lois universelles, illustrée ici par le physicien.",
-        "2. Définir la technique comme application pratique orientée vers l'utilité et la mise en place d'outils, illustrée par l'installation du réseau.",
-        "3. Conclure sur la complémentarité moderne où la technique s'appuie sur la science, mais garde une finalité pragmatique distincte."
+        "Étape 1 — La science : l’étude théorique de l’effet photoélectrique (expliqué par Albert Einstein) et de la physique des semi-conducteurs visant à comprendre les lois d’interaction entre lumière et matière.",
+        "Étape 2 — La technique : le savoir-faire d’ingénierie permettant de fabriquer, installer, orienter et raccorder des panneaux solaires pour fournir efficacement de l’électricité aux ménages.",
+        "Étape 3 — La technoscience : l’interdépendance étroite entre les laboratoires de recherche, les industriels et les technologies de pointe qui améliorent sans cesse le rendement des cellules tout en ouvrant de nouveaux champs de recherche."
       ],
       "necessite_schema": false
     },
     {
       "numero": 2,
-      "type": "Sujet_Examen",
-      "titre": "Dissertation philosophique",
-      "enonce": "La technique émancipe-t-elle l'homme ou l'aliène-t-elle ? Rédigez le plan détaillé d'une dissertation sur ce sujet au baccalauréat.",
+      "type": "Application",
+      "titre": "Expliquer la portée du « comme » chez Descartes",
+      "enonce": "Expliquez le sens exact de la célèbre formule de René Descartes dans le Discours de la méthode : « nous rendre comme maîtres et possesseurs de la nature ». En quoi serait-ce un contresens de voir en Descartes un partisan de la destruction écologique ?",
       "corrige_etapes": [
-        "1. Introduction : Amener le sujet par l'omniprésence des objets techniques, poser le paradoxe (libération du travail versus dépendance et chosification) et formuler la problématique.",
-        "2. Thèse 1 : La technique comme instrument d'émancipation et de maîtrise de la nature (progrès médical, réduction de la peine de travail, confort).",
-        "3. Thèse 2 : La technique comme source d'aliénation et de domination (technocratie, perte de sens, destruction de la nature, dépendance psychologique).",
-        "4. Synthèse / Dépassement : Nécessité d'une régulation éthique et politique pour que la technique serve l'humanisation de l'homme et non son asservissement.",
-        "5. Conclusion : Bilan et ouverture sur la responsabilité écologique."
+        "Étape 1 — Contextualiser la formule : Descartes oppose à la philosophie purement spéculative une science pratique destinée à soulager le travail humain et à faire progresser la médecine.",
+        "Étape 2 — Analyser le mot « comme » : il marque une nuance essentielle. L’homme ne possède pas un pouvoir divin ou arbitraire sur la nature ; il doit connaître et respecter ses lois objectives pour agir efficacement.",
+        "Étape 3 — Nuancer face à la crise écologique : si la modernité industrielle a parfois transformé le projet cartésien en exploitation prédatrice (Heidegger), l’intention originelle de Descartes était humaniste et non destructrice."
       ],
       "necessite_schema": false
     },
     {
       "numero": 3,
       "type": "Approfondissement",
-      "titre": "L'éthique de Hans Jonas face aux crises contemporaines",
-      "enonce": "Analysez l'application du principe responsabilité de Hans Jonas face aux projets d'exploitation pétrolière off-shore au large des côtes sénégalaises.",
+      "titre": "La technique est-elle un simple outil neutre ?",
+      "enonce": "On entend souvent dire que « la technique n’est ni bonne ni mauvaise en soi, tout dépend de l’usage que l’homme en fait ». Discutez cette thèse à la lumière des analyses de Karl Marx et de Martin Heidegger.",
       "corrige_etapes": [
-        "1. Présenter le contexte de l'exploitation des ressources énergétiques et la promesse de développement économique.",
-        "2. Exposer le risque écologique majeur inhérent à la haute technologie extractive (pollution marine, destruction des écosystèmes halieutiques).",
-        "3. Convoquer le principe responsabilité de Hans Jonas : le doute scientifique doit profiter à la préservation de la nature pour les générations futures sénégalaises.",
-        "4. Conclure sur la conciliation difficile mais nécessaire entre impératif économique et précaution éthique."
+        "Étape 1 — Reconnaître la part de vérité de la thèse instrumentale : un même couteau peut soigner (chirurgien) ou tuer ; un smartphone peut servir à réviser ses cours ou à diffuser des rumeurs.",
+        "Étape 2 — Montrer les limites avec Marx : un système technique industriel n’est jamais isolé des rapports sociaux ; le machinisme capitaliste impose ses rythmes et peut aliéner le travailleur.",
+        "Étape 3 — Approfondir avec Heidegger (Gestell) : la technique moderne n’est pas un simple outil passif, mais un mode de rapport au monde qui réduit la nature et l’homme à des ressources exploitables.",
+        "Étape 4 — Conclure : parce que la technique transforme nos valeurs et nos comportements, elle exige un contrôle éthique et politique collectif, et non une simple bonne volonté individuelle."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Pourquoi faut-il une éthique nouvelle selon Hans Jonas ?",
+      "enonce": "Expliquez pourquoi Hans Jonas estime que les morales traditionnelles ne suffisent plus face à la technoscience contemporaine, et précisez le rôle de « l’heuristique de la peur » dans Le Principe responsabilité.",
+      "corrige_etapes": [
+        "Étape 1 — Limites des éthiques traditionnelles : elles portaient sur des actes de portée limitée dans le temps et l’espace (le prochain immédiat) et supposaient une nature invulnérable.",
+        "Étape 2 — Nouveauté de la technoscience : nucléaire, changement climatique et génie génétique ont des effets planétaires, cumulatifs et irréversibles affectant les générations futures.",
+        "Étape 3 — L’heuristique de la peur : ce n’est pas une lâcheté, mais une vigilance rationnelle qui incite à prendre au sérieux les scénarios de catastrophe pour agir par précaution avant qu’il ne soit trop tard."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "Dissertation type BAC Sénégal : Le développement technique libère-t-il l’homme ou l’asservit-il ?",
+      "enonce": "Sujet de dissertation : « Le développement de la technique libère-t-il l’homme ou l’asservit-il ? »",
+      "corrige_etapes": [
+        "INTRODUCTION RÉDIGÉE : Du premier outil taillé en pierre jusqu’à l’intelligence artificielle et aux réseaux numériques mondiaux, l’histoire humaine se confond avec le déploiement prodigieux de la technique. Conçue à l’origine pour compenser la fragilité naturelle de l’homme et alléger la peine de son travail, la technique apparaît spontanément comme un puissant facteur d’émancipation. Pourtant, face à la dépendance aux écrans, à l’automatisation du travail, à la menace nucléaire et au dérèglement climatique, l’humanité semble aujourd’hui dépassée par ses propres créations. Dès lors, le développement technique accomplit-il la libération de l’homme ou engendre-t-il de nouvelles formes d’asservissement ? Comment l’humanité peut-elle rester maîtresse de sa puissance technique ? Nous montrerons d’abord en quoi la technique constitue un instrument décisif d’émancipation, puis nous analyserons les mécanismes par lesquels son développement autonome menace d’asservir l’homme, avant d’établir que la technique ne libère véritablement qu’à condition d’être subordonnée à une responsabilité éthique et démocratique.",
+        "I. THÈSE — LA TECHNIQUE EST ORIGINAIRESMENT UN FACTEUR D’ÉMANCIPATION HUMAINE : 1) Sur le plan biologique (mythe de Prométhée, Bergson et l’Homo faber), la technique affranchit l’homme de sa nudité naturelle et lui permet de survivre et d’habiter tous les climats. 2) Sur le plan matériel et médical, l’alliance moderne de la science et de la technique annoncée par Descartes (« comme maîtres et possesseurs de la nature ») a fait reculer les épidémies, multiplié l’espérance de vie, réduit la pénibilité de nombreux travaux physiques et démocratisé l’accès au savoir (imprimerie, numérique éducatif). 3) En libérant du temps et de l’énergie, la technique crée les conditions matérielles de la culture, du loisir et de la vie intellectuelle. — Transition : Cependant, cette promesse d’émancipation n’est-elle pas aujourd’hui retournée contre l’homme lorsque la puissance technique échappe à son contrôle ?",
+        "II. ANTITHÈSE — LE DÉVELOPPEMENT TECHNIQUE PEUT ENGENDRER ALIÉNATION ET ASSERVISSEMENT : 1) Dans le travail industriel et numérique, Karl Marx a montré comment la machine peut dicter sa cadence à l’ouvrier et le réduire à un simple rouage ; aujourd’hui, l’économie de l’attention et les algorithmes créent de nouvelles addictions et une surveillance généralisée. 2) Martin Heidegger (La Question de la technique) révèle que la technique moderne relève de l’« arraisonnement » (Gestell) : elle réduit la nature à un fonds exploitable et menace de transformer l’homme lui-même en simple ressource optimisable. 3) Enfin, l’emballement technoscientifique engendre des périls globaux (crise écologique, armes de destruction massive) qui privent les générations présentes et futures de la maîtrise de leur propre avenir. — Transition : Faut-il pour autant condamner la technique en bloc et rêver d’un retour illusoire à la nature, ou inventer une maîtrise éthique et politique de la technique ?",
+        "III. SYNTHÈSE — LA TECHNIQUE NE LIBÈRE QUE SOUS LE CONTRÔLE DE L’ÉTHIQUE ET DE LA DÉMOCRATIE : 1) Comme le rappelle déjà Platon dans le Protagoras, la technique (don de Prométhée) reste ambivalente et dangereuse tant qu’elle n’est pas gouvernée par la justice et la sagesse politique (don de Zeus). 2) Hans Jonas (Le Principe responsabilité) propose la boussole éthique indispensable : subordonner toute innovation technique à la permanence d’une vie authentiquement humaine sur terre et au principe de précaution. 3) Politiquement, il revient aux citoyens et aux institutions démocratiques — non aux seuls marchés ni aux experts — de choisir quelles techniques développer (énergies propres, santé publique, éducation) et quelles limites poser pour que la technique demeure un moyen au service de la dignité humaine.",
+        "CONCLUSION RÉDIGÉE : Le développement technique n’est ni une garantie automatique de liberté, ni une fatalité d’asservissement. S’il affranchit effectivement l’humanité de nombreuses servitudes naturelles et matérielles, son autonomisation aveugle engendre l’aliénation sociale, l’arraisonnement de la nature et des risques existentiels majeurs. Pour que la technique demeure fidèle à sa vocation émancipatrice, il faut donc lui adjoindre ce que Bergson appelait un « supplément d’âme » : une responsabilité éthique lucide et un contrôle démocratique exigeant."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Commentaire de texte philosophique : Hans Jonas, le nouvel impératif responsabilité",
+      "enonce": "Dégagez l’intérêt philosophique de ce texte à partir de son étude ordonnée :\n\n« L’impératif catégorique de Kant disait : “Agis de telle sorte que tu puisses aussi vouloir que ta maxime devienne une loi universelle.” [...] Un impératif adapté au nouveau type de l’agir humain et qui s’adresse au nouveau type de sujets de l’action s’énoncerait à peu près ainsi : “Agis de façon que les effets de ton action soient compatibles avec la permanence d’une vie authentiquement humaine sur terre” ; ou pour l’exprimer négativement : “Agis de façon que les effets de ton action ne soient pas destructeurs pour la possibilité future d’une telle vie.” »\n— Hans Jonas, Le Principe responsabilité (1979).",
+      "corrige_etapes": [
+        "INTRODUCTION RÉDIGÉE : Dans cet extrait central du Principe responsabilité (1979), le philosophe allemand Hans Jonas aborde le problème de la refondation de l’éthique à l’âge de la puissance technoscientifique. Partant de l’impératif catégorique d’Emmanuel Kant, Jonas défend la thèse selon laquelle l’extension planétaire et irréversible de nos pouvoirs techniques rend insuffisante l’éthique traditionnelle et impose un nouvel impératif orienté vers la survie durable de l’humanité et de la biosphère. Le texte progresse en deux mouvements : d’abord le rappel de l’impératif kantien comme point de référence classique, ensuite la formulation positive puis négative du nouvel impératif responsabilité.",
+        "ÉTUDE ORDONNÉE — MOUVEMENT 1 (Rappel et dépassement de l’impératif kantien) : Jonas cite d’abord la formule célèbre de Kant afin de marquer à la fois une continuité (le caractère inconditionnel et universel du devoir moral) et une rupture. L’impératif kantien testait la cohérence logique d’une maxime individuelle au présent ; il ne prenait pas en compte les effets cumulatifs et lointains d’une action collective armée par la haute technologie.",
+        "ÉTUDE ORDONNÉE — MOUVEMENT 2 (La double formulation de l’impératif responsabilité) : Jonas énonce son nouvel impératif pour le « nouveau type de sujets de l’action » (non plus seulement l’individu isolé, mais les États, les industries et l’humanité collective). La formulation positive exige que les « effets » concrets de nos actes — et non nos seules bonnes intentions — préservent « une vie authentiquement humaine sur terre » (ce qui implique à la fois la survie biologique de la planète et la dignité morale de l’homme). La formulation négative insiste sur l’interdiction absolue de compromettre la « possibilité future » de cette vie : les générations à venir deviennent ainsi des sujets de devoirs pour nous dès aujourd’hui.",
+        "INTÉRÊT PHILOSOPHIQUE ET DISCUSSION CRITIQUE : Ce texte constitue l’acte de naissance de l’éthique écologique contemporaine et du principe de précaution. Il rompt avec l’anthropocentrisme imprévoyant qui traitait la nature comme un stock inépuisable (dénoncé aussi par Heidegger). On peut toutefois discuter une difficulté pratique de la position de Jonas : comment concilier cette exigence stricte de précaution avec le droit légitime au développement économique, énergétique et industriel des pays du Sud qui ont peu contribué au réchauffement climatique historique ? La réponse exige d’associer le principe responsabilité à une justice climatique internationale et à des technologies véritablement durables.",
+        "CONCLUSION RÉDIGÉE : En renouvelant l’impératif kantien pour y intégrer la durée, la nature et les générations futures, Hans Jonas démontre que la croissance de notre pouvoir technique appelle une croissance égale de notre responsabilité morale. L’avenir de l’humanité n’est plus garanti par la nature : il dépend désormais de notre sagesse collective."
       ],
       "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "Quelle est la définition première de la science par opposition à la technique ?",
+      "question": "Dans la Grèce antique, que désigne le terme technè par opposition à épistémè ?",
       "options": [
-        "La recherche de l'utilité immédiate",
-        "La recherche désintéressée de la vérité",
-        "La fabrication d'objets industriels",
-        "L'optimisation du rendement économique"
+        "La contemplation pure des idées éternelles",
+        "Le savoir-faire pratique et l’art de fabriquer des objets utiles",
+        "La démonstration géométrique",
+        "La réflexion morale sur le bien"
       ],
       "correctIndex": 1,
-      "explanation": "La science vise originellement la connaissance théorique et la vérité, tandis que la technique recherche l'efficacité pratique."
+      "explanation": "L’épistémè désigne la science théorique visant la vérité, tandis que la technè renvoie aux arts et savoir-faire pratiques orientés vers l’utile."
     },
     {
-      "question": "Quel philosophe est associé au projet moderne de se rendre 'maître et possesseur de la nature' ?",
+      "question": "Que symbolise le vol du feu par Prométhée dans le Protagoras de Platon ?",
       "options": [
-        "Platon",
-        "René Descartes",
-        "Jean-Jacques Rousseau",
-        "Friedrich Nietzsche"
+        "La destruction volontaire de la cité",
+        "Le don de la technique qui permet à l’homme, biologiquement vulnérable, de survivre et de transformer la nature",
+        "La supériorité physique de l’homme sur tous les animaux",
+        "Le rejet de toute justice politique"
       ],
       "correctIndex": 1,
-      "explanation": "René Descartes formule explicitement ce projet dans le Discours de la méthode, posant les bases de la science et de la technique modernes."
+      "explanation": "La technique compense la nudité biologique originelle de l’homme, mais Platon ajoute que la justice et la politique sont indispensables pour vivre en société."
     },
     {
-      "question": "Que désigne le terme 'technoscience' ?",
+      "question": "Pourquoi Henri Bergson qualifie-t-il l’homme d’Homo faber dans L’Évolution créatrice ?",
       "options": [
-        "L'indépendance totale entre la recherche et l'industrie",
-        "L'usage exclusif de la science dans les laboratoires théoriques",
-        "L'intrication intime entre la recherche scientifique et le développement technologique",
-        "Le rejet de toute application pratique de la physique"
-      ],
-      "correctIndex": 2,
-      "explanation": "La technoscience caractérise l'époque contemporaine où la science et la technique forment un bloc indissociable orienté vers l'efficacité."
-    },
-    {
-      "question": "Quel auteur a théorisé le 'principe responsabilité' face aux menaces technologiques ?",
-      "options": [
-        "Karl Marx",
-        "Hans Jonas",
-        "Auguste Comte",
-        "Émile Durkheim"
+        "Parce que l’homme ne pense jamais",
+        "Parce que l’intelligence humaine se définit d’abord par la faculté de fabriquer des outils pour fabriquer d’autres outils",
+        "Parce que seul le travail agricole compte",
+        "Parce que l’homme est incapable de créer de l’art"
       ],
       "correctIndex": 1,
-      "explanation": "Hans Jonas publie en 1979 'Le Principe responsabilité', proposant une éthique adaptée aux pouvoirs destructeurs de la technique moderne."
+      "explanation": "Bergson souligne que la fabrication d’outils artificiels et variés constitue la marque originaire de l’intelligence humaine."
     },
     {
-      "question": "Selon Martin Heidegger, quelle est la menace principale de la technique moderne ?",
+      "question": "Dans le Discours de la méthode, quelle finalité humaniste Descartes assigne-t-il à la maîtrise pratique de la nature ?",
       "options": [
-        "Elle coûte trop cher à produire",
-        "Elle réduit la nature et l'homme à de simples stocks exploitables",
-        "Elle rend les hommes trop paresseux pour penser",
-        "Elle empêche le développement des mathématiques"
+        "La conquête militaire du monde",
+        "L’allègement du travail humain et les progrès de la médecine pour la conservation de la santé",
+        "L’épuisement volontaire des ressources naturelles",
+        "La suppression de la philosophie"
       ],
       "correctIndex": 1,
-      "explanation": "Heidegger analyse la technique comme un 'geste' (Gestell) qui met en demeure l'homme et la nature de se présenter comme des ressources."
+      "explanation": "Descartes vise une science pratique utile à la vie humaine, en particulier pour inventer des artifices et vaincre les maladies."
+    },
+    {
+      "question": "Que signifie l’adage de Francis Bacon : « On ne commande à la nature qu’en lui obéissant » ?",
+      "options": [
+        "Il faut renoncer à toute technique.",
+        "Pour agir efficacement sur la nature, il faut d’abord connaître et respecter ses lois objectives.",
+        "La nature obéit aux souhaits magiques de l’homme.",
+        "La science n’a aucun lien avec l’action."
+      ],
+      "correctIndex": 1,
+      "explanation": "L’efficacité technique moderne repose sur la connaissance rigoureuse des lois physiques et biologiques."
+    },
+    {
+      "question": "Que désigne le terme contemporain de « technoscience » ?",
+      "options": [
+        "La séparation totale entre laboratoires et industrie",
+        "L’imbrication étroite et réciproque entre la recherche scientifique, l’innovation technologique et les applications industrielles",
+        "Le retour à l’artisanat antique",
+        "L’étude philosophique de l’art"
+      ],
+      "correctIndex": 1,
+      "explanation": "Aujourd’hui, la science nourrit la technique et dépend en retour d’instruments technologiques de plus en plus complexes."
+    },
+    {
+      "question": "Que signifie le concept d’« arraisonnement » (Gestell) chez Martin Heidegger ?",
+      "options": [
+        "L’usage raisonnable et écologique des outils",
+        "Le mode de rapport de la technique moderne qui somme la nature de livrer de l’énergie et la réduit à un simple fonds exploitable",
+        "La démonstration mathématique des lois physiques",
+        "Le contrôle démocratique des usines"
+      ],
+      "correctIndex": 1,
+      "explanation": "Dans La Question de la technique, Heidegger montre que la technique moderne provoque la nature comme un stock disponible et menace d’en faire autant avec l’homme."
+    },
+    {
+      "question": "Pourquoi Karl Marx critique-t-il le machinisme industriel dans le système capitaliste ?",
+      "options": [
+        "Parce qu’il déteste toute science",
+        "Parce que la machine, au lieu de libérer le travailleur, l’asservit à sa cadence et l’aliène au profit du rendement",
+        "Parce que les machines ne produisent aucune richesse",
+        "Parce que le machinisme supprime totalement le profit"
+      ],
+      "correctIndex": 1,
+      "explanation": "Pour Marx, le machinisme capitaliste transforme l’ouvrier en appendice vivant de la machine."
+    },
+    {
+      "question": "Pourquoi Hans Jonas juge-t-il que les morales traditionnelles ne suffisent plus à l’ère technologique ?",
+      "options": [
+        "Parce qu’elles interdisaient toute recherche médicale",
+        "Parce que nos actions technoscientifiques ont désormais des effets planétaires et irréversibles engageant la survie des générations futures",
+        "Parce que la morale n’a plus aucun rôle aujourd’hui",
+        "Parce que la nature se répare toujours toute seule"
+      ],
+      "correctIndex": 1,
+      "explanation": "L’ampleur spatiale et temporelle de nos pouvoirs techniques impose une nouvelle éthique tournée vers l’avenir et la biosphère."
+    },
+    {
+      "question": "Qu’appelle Hans Jonas « l’heuristique de la peur » ?",
+      "options": [
+        "La panique irrationnelle qui interdit toute innovation",
+        "Une méthode de prudence rationnelle consistant à accorder plus de poids au risque de catastrophe qu’aux promesses de gain lorsque la survie humaine est en jeu",
+        "La peur des examens scolaires",
+        "Une doctrine politique autoritaire"
+      ],
+      "correctIndex": 1,
+      "explanation": "L’heuristique de la peur éclaire notre responsabilité en nous aidant à anticiper les dangers graves avant qu’ils ne deviennent irréversibles."
+    },
+    {
+      "question": "Quel principe juridique et politique contemporain découle directement de la pensée de Hans Jonas ?",
+      "options": [
+        "Le droit du plus fort",
+        "Le principe de précaution",
+        "Le laisser-faire industriel absolu",
+        "Le doute hyperbolique"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le principe de précaution impose de prendre des mesures préventives face à un risque de dommage grave et irréversible, même en l’absence de certitude scientifique absolue."
+    },
+    {
+      "question": "Quelle expression Henri Bergson utilise-t-il à la fin des Deux Sources de la morale et de la religion face au « corps démesurément grandi » par la technique ?",
+      "options": [
+        "Un « supplément de vitesse »",
+        "Un « supplément d’âme »",
+        "Un « supplément de machines »",
+        "Une « rupture épistémologique »"
+      ],
+      "correctIndex": 1,
+      "explanation": "Bergson appelle de ses vœux un « supplément d’âme », c’est-à-dire une élévation morale et spirituelle à la hauteur de notre puissance technique."
     }
   ],
   "fiche_memo": [
-    "Science : recherche théorique du vrai, indépendante des applications immédiates.",
-    "Technique : ensemble des procédés pratiques orientés vers l'utilité et la transformation du monde.",
-    "Technoscience : fusion contemporaine de la science et de la technique au service de la puissance.",
-    "Projet cartésien : volonté de rendre l'homme 'maître et possesseur de la nature'.",
-    "Ambivalence : la technique apporte le confort mais génère des risques planétaires inédits.",
-    "Principe responsabilité (Hans Jonas) : agir en tenant compte de la survie des générations futures."
+    "Distinction antique : science (épistémè, recherche désintéressée du vrai) vs technique (technè, savoir-faire pratique visant l’utile et l’efficace).",
+    "Mythe de Prométhée (Platon, Protagoras) et Homo faber (Bergson) : la technique est constitutive de l’humanité mais doit être guidée par la justice et la politique.",
+    "René Descartes (Discours de la méthode) : la science pratique doit nous rendre « comme maîtres et possesseurs de la nature » (santé, allègement du travail).",
+    "Francis Bacon : « On ne commande à la nature qu’en lui obéissant » — la technique moderne repose sur la connaissance des lois scientifiques.",
+    "Technoscience : fusion contemporaine entre recherche scientifique, innovation technologique et enjeux industriels.",
+    "Critiques de l’aliénation technique : Karl Marx (ouvrier asservi à la machine) et Martin Heidegger (arraisonnement / Gestell réduisant nature et homme à un fonds exploitable).",
+    "Hans Jonas (Le Principe responsabilité) : « Agis de façon que les effets de ton action soient compatibles avec la permanence d’une vie authentiquement humaine sur terre. »",
+    "Heuristique de la peur, principe de précaution et contrôle démocratique : conditions pour que la technique reste un moyen au service des fins humaines (Bergson : « supplément d’âme »)."
   ],
   "lexique": [
     {
-      "terme": "Épistémologie",
-      "definition": "Étude critique des sciences, de leurs méthodes et de leurs valides."
+      "terme": "Science (épistémè)",
+      "definition": "Activité rationnelle et méthodique visant la connaissance désintéressée du réel et l’établissement de lois universelles."
     },
     {
-      "terme": "Technocratie",
-      "definition": "Système de gouvernement où le pouvoir est exercé par des experts techniciens et scientifiques."
+      "terme": "Technique (technè)",
+      "definition": "Ensemble des procédés, outils et savoir-faire permettant d’agir efficacement sur la nature pour répondre aux besoins humains."
     },
     {
-      "terme": "Aliénation",
-      "definition": "État par lequel l'homme est dominé par ses propres créations et perd sa liberté."
+      "terme": "Technoscience",
+      "definition": "Réalité contemporaine caractérisée par l’interdépendance structurelle entre science fondamentale, technologie avancée et industrie."
+    },
+    {
+      "terme": "Homo faber",
+      "definition": "Expression reprise par Bergson pour définir l’homme comme être intelligent capable de fabriquer et de perfectionner indéfiniment des outils."
+    },
+    {
+      "terme": "Aliénation technique",
+      "definition": "Situation dans laquelle l’homme perd la maîtrise de ses propres créations techniques et se trouve dominé par leur logique de rendement."
+    },
+    {
+      "terme": "Arraisonnement (Gestell)",
+      "definition": "Concept de Heidegger désignant l’essence de la technique moderne qui provoque la nature et la réduit à un fonds disponible calculable et exploitable."
+    },
+    {
+      "terme": "Principe responsabilité",
+      "definition": "Éthique du futur élaborée par Hans Jonas exigeant de préserver les conditions d’une vie authentiquement humaine pour les générations présentes et futures."
     },
     {
       "terme": "Heuristique de la peur",
-      "definition": "Concept de Hans Jonas selon lequel l'anticipation des catastrophes doit guider nos choix technologiques."
+      "definition": "Démarche de vigilance rationnelle chez Hans Jonas consistant à privilégier l’anticipation des périls majeurs pour éviter des catastrophes irréversibles."
     },
     {
-      "terme": "Pragmatisme",
-      "definition": "Philosophie qui mesure la valeur d'une idée ou d'une action à ses résultats pratiques."
+      "terme": "Principe de précaution",
+      "definition": "Principe d’action éthique et juridique imposant d’éviter les risques graves et irréversibles pour l’environnement ou la santé même en cas d’incertitude scientifique."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Distinction",
+      "front": "Quelle différence distingue la science (épistémè) de la technique (technè) ?",
+      "back": "La science cherche la connaissance désintéressée de la vérité ; la technique cherche l’efficacité pratique et la transformation utile du réel."
+    },
+    {
+      "tag": "Descartes",
+      "front": "Que signifie la formule de Descartes « comme maîtres et possesseurs de la nature » ?",
+      "back": "Grâce à la connaissance des lois naturelles, la science pratique permet d’alléger le travail et de soigner les maladies, sans donner à l’homme un pouvoir absolu sur la nature."
+    },
+    {
+      "tag": "Technoscience",
+      "front": "Pourquoi parle-t-on aujourd’hui de technoscience ?",
+      "back": "Parce que science et technique sont inséparables : la science engendre des technologies et dépend en retour d’instruments technologiques très avancés."
+    },
+    {
+      "tag": "Heidegger",
+      "front": "Qu’entend Martin Heidegger par « arraisonnement » (Gestell) ?",
+      "back": "Le fait que la technique moderne somme la nature de fournir de l’énergie stockable, réduisant le réel (et potentiellement l’homme) à un simple fonds exploitable."
+    },
+    {
+      "tag": "Hans Jonas",
+      "front": "Quelle est la formule de l’impératif responsabilité chez Hans Jonas ?",
+      "back": "« Agis de façon que les effets de ton action soient compatibles avec la permanence d’une vie authentiquement humaine sur terre. »"
+    },
+    {
+      "tag": "Éthique",
+      "front": "Comment éviter que la technique n’asservisse l’humanité ?",
+      "back": "En soumettant les choix technoscientifiques au principe de précaution, à l’éthique de responsabilité et au contrôle démocratique des citoyens."
     }
   ],
   "metadata_future": {
     "wolof_pret": false
-  },
-  "partie": "Programme officiel",
-  "resume_court": "Étude approfondie de la distinction entre science et vérité, de l'émergence de la technoscience moderne et des enjeux éthiques soulevés par le principe responsabilité de Hans Jonas."
+  }
 }

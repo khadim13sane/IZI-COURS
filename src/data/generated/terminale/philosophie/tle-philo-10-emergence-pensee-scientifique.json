@@ -6,245 +6,440 @@
   "numero_chapitre": 10,
   "titre_chapitre": "L’émergence de la pensée scientifique",
   "duree_heures": 4,
+  "partie": "Domaine III — Épistémologie",
+  "resume_court": "Analyse épistémologique de la naissance et du progrès de la pensée scientifique : du passage du mythe à la raison et de la loi des trois états d’Auguste Comte à la révolution galiléenne, aux notions d’obstacle et de rupture épistémologiques chez Gaston Bachelard, à la méthode expérimentale de Claude Bernard et au critère de falsifiabilité de Karl Popper.",
   "objectifs_pedagogiques": [
-    "Comprendre la notion d'obstacle et de rupture épistémologique selon Gaston Bachelard",
-    "Expliquer la révolution scientifique moderne à travers la mathématisation et l'expérimentation",
-    "Analyser la falsifiabilité comme critère de scientificité selon Karl Popper",
-    "Distinguer la démarche hypothético-déductive du dogmatisme empiriste"
+    "Expliquer le passage historique et conceptuel de la pensée mythique et du sens commun à la rationalité scientifique (Auguste Comte, Galilée).",
+    "Définir et illustrer les notions d’obstacle épistémologique et de rupture épistémologique selon Gaston Bachelard.",
+    "Décrire les étapes de la démarche expérimentale hypothético-déductive à partir de Claude Bernard.",
+    "Analyser le critère de falsifiabilité (réfutabilité) chez Karl Popper comme ligne de démarcation entre science et pseudo-science."
   ],
   "prerequis": [
-    "Notion de vérité et de certitude",
-    "Distinction entre doxa (opinion) et épistémè (science)",
-    "Rôle de la raison et des sens dans la connaissance"
+    "La distinction platonicienne entre doxa (opinion) et épistémè (science).",
+    "Les notions de raison, d’expérience sensible et de vérité.",
+    "Les bases de la démarche scientifique acquises en physique-chimie et SVT."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Selon Auguste Comte, quels sont les trois états successifs traversés par l’esprit humain ?",
+      "options": [
+        "Sensible, rationnel et intuitif",
+        "Théologique, métaphysique et positif (scientifique)",
+        "Ancien, médiéval et contemporain",
+        "Empirique, logique et moral"
+      ],
+      "correctIndex": 1,
+      "explanation": "La loi des trois états (Cours de philosophie positive) décrit le passage de l’explication par des volontés surnaturelles (théologique), puis par des essences abstraites (métaphysique), enfin par des lois observables (positif)."
+    },
+    {
+      "question": "Que désigne un « obstacle épistémologique » chez Gaston Bachelard ?",
+      "options": [
+        "Le manque de matériel dans un laboratoire",
+        "Une résistance interne à l’esprit lui-même (préjugés, opinion première, habitudes) qui bloque l’accès à la connaissance scientifique",
+        "Une erreur de calcul arithmétique",
+        "Une loi physique trop complexe"
+      ],
+      "correctIndex": 1,
+      "explanation": "Dans La Formation de l’esprit scientifique, Bachelard montre que l’obstacle épistémologique se situe dans l’acte même de connaître (opinion, expérience première non critiquée)."
+    },
+    {
+      "question": "Quel est le critère de scientificité proposé par Karl Popper ?",
+      "options": [
+        "L’unanimité des opinions populaires",
+        "La falsifiabilité (ou réfutabilité) d’une théorie par des tests empiriques",
+        "L’ancienneté historique d’une doctrine",
+        "L’impossibilité absolue d’être contredite"
+      ],
+      "correctIndex": 1,
+      "explanation": "Pour Popper, une théorie n’est scientifique que si elle formule des prédictions précises susceptibles d’être réfutées par l’expérience."
+    }
   ],
   "sections": [
     {
-      "titre": "1. Rupture avec le sens commun et révolution galiléenne",
+      "titre": "1. Du mythe à la science : la loi des trois états et la révolution galiléenne",
       "explication_complete": [
-        "L'émergence de la pensée scientifique ne constitue pas le prolongement naturel ou l'affinage progressif de la connaissance empirique ordinaire. Bien au contraire, elle suppose une rupture radicale avec ce que Gaston Bachelard nomme le 'sens commun' ou la 'connaissance première'. Le sens commun est tissé d'intuitions immédiates, d'images utilitaires et de préjugés ancrés dans la perception sensible. Pour Bachelard, 'l'esprit scientifique doit se constituer contre la nature, contre le désir d'image, contre le fait coloré et immédiat'. C'est dire que la science commence là où l'évidence sensible est récusée et mise en question.",
-        "Historiquement, cette rupture s'incarne dans la révolution galiléenne au XVIIe siècle, qui bascule la vision du monde d'un cosmos clos et qualitatif (aristotélicien) à un univers infini, géométrisé et mécaniste. Galilée énonce cette idée fondamentale selon laquelle 'le grand livre de la nature est écrit en langue mathématique'. Dès lors, expliquer un phénomène ne consiste plus à chercher une essence ou une finalité cachée, mais à traduire les relations physiques en équations rigoureuses. La chute des corps, par exemple, n'est plus comprise par la tendance naturelle des objets lourds à rejoindre le centre de la terre, mais par une loi cinématique précise reliant l'espace parcouru au carré du temps écoulé."
+        "L’émergence de la pensée scientifique marque l’une des mutations intellectuelles les plus profondes de l’histoire humaine. Pendant des millénaires, les sociétés ont expliqué les phénomènes naturels — sécheresses, éclipses, maladies, crues des fleuves — par des récits mythiques ou religieux faisant appel à des volontés surnaturelles. Dès l’Antiquité grecque (Thalès, Démocrite, Aristote) et dans les foyers savants d’Égypte ancienne, du monde arabo-musulman et d’Afrique (comme l’université de Sankoré à Tombouctou), la raison s’efforce de substituer aux causes surnaturelles des explications naturelles et rigoureuses.",
+        "Au XIXe siècle, Auguste Comte systématise cette évolution historique dans son Cours de philosophie positive (1830-1842) à travers la célèbre « loi des trois états ». Selon Comte, l’esprit humain passe successivement par : 1) l’état théologique (ou fictif), où l’homme explique la nature par des dieux ou des esprits ; 2) l’état métaphysique (ou abstrait), où les divinités sont remplacées par des forces occultes ou des essences abstraites (« l’horreur du vide », la « vertu dormitive ») ; 3) l’état positif (ou scientifique), stade de maturité où l’esprit renonce à chercher les causes premières absolues (le « pourquoi » métaphysique) pour établir, par l’observation et la raison, les lois invariables qui relient les phénomènes (le « comment »).",
+        "Toutefois, c’est la révolution scientifique du XVIIe siècle, incarnée par Galilée (1564-1642), Descartes et Newton, qui inaugure véritablement la science moderne. Alors que la physique aristotélicienne reposait sur un cosmos clos, hiérarchisé et qualitatif (où les corps lourds tombent vers leur « lieu naturel »), Galilée impose une rupture radicale en déclarant dans L’Essayeur (1623) que « le grand livre de la nature est écrit en langue mathématique ». Connaître scientifiquement un phénomène, ce n’est plus en décrire les qualités sensibles, mais le traduire en relations quantitatives mesurables (comme la loi de la chute des corps).",
+        "Cette mathématisation s’accompagne de l’invention d’instruments (lunette astronomique, thermomètre, baromètre) qui corrigent les illusions des sens. Comme le soulignera Emmanuel Kant dans la préface de la Critique de la raison pure, Galilée et Torricelli ont compris que la raison ne doit pas rester un « écolier docile » devant la nature, mais agir comme un « juge en fonction qui contraint les témoins à répondre aux questions qu’il leur pose ». La science moderne naît ainsi de l’alliance indissociable entre le calcul mathématique et l’expérimentation active."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "La rupture épistémologique",
-          "contenu": "La science ne progresse pas par accumulation linéaire de savoirs, mais par rectifications successives et ruptures avec les évidences premières."
+          "titre": "La loi des trois états (Auguste Comte)",
+          "contenu": "1) État théologique : explication par des volontés surnaturelles. 2) État métaphysique : explication par des entités abstraites. 3) État positif : recherche des lois constantes reliant les phénomènes observables."
         },
         {
-          "type": "METHODE",
-          "titre": "Analyser un texte épistémologique",
-          "contenu": "Identifier la thèse adverse (le sens commun ou l'empirisme naif), repérer le moment de la rupture (le concept ou l'instrument) et expliciter la nouvelle rationalité mise en place."
+          "type": "EXEMPLE_RESOLU",
+          "titre": "La chute des corps : d’Aristote à Galilée",
+          "contenu": "Aristote pensait par observation immédiate qu’une pierre lourde tombe plus vite qu’une plume à cause de sa nature. Galilée montre par l’expérience idéalisée et le calcul mathématique que dans le vide, tous les corps subissent la même accélération indépendamment de leur masse."
         }
       ],
-      "formules": [
-        "e = 1/2 g t^2 (Loi de la chute des corps de Galilée)"
-      ]
+      "formules": []
     },
     {
-      "titre": "2. Mathématisation et expérimentation moderne",
+      "titre": "2. Obstacles et rupture épistémologiques selon Gaston Bachelard",
       "explication_complete": [
-        "La science moderne ne se réduit ni à la pure spéculation abstraite coupée du réel, ni à l'enregistrement passif des faits par les sens. Elle articule indissociablement la raison mathématique et l'expérimentation méthodique. L'expérience scientifique, contrairement à l'observation quotidienne, est toujours une 'question posée à la nature' façonnée et guidée par la théorie. Comme l'affirme Kant dans la préface de la Critique de la raison pure, 'la raison ne voit que ce qu'elle produit selon ses propres plans' et elle doit contraindre la nature à répondre à ses questions.",
-        "Cette démarche implique un va-et-vient constant entre le concept et le fait. Le savant élabore un modèle hypothétique formalisé mathématiquement, puis il construit un dispositif expérimental pour tester la validité de ce modèle. L'instrument de mesure prolonge et corrige l'organe sensoriel. Ainsi, à l'Université Cheikh Anta Diop de Dakar ou dans les grands laboratoires internationaux, la recherche physique ou biomédicale moderne montre que le fait scientifique est toujours construit, objectivé et mesuré par le truchement de la technique."
+        "Contrairement à une idée reçue héritée du positivisme naïf, la pensée scientifique ne prolonge pas en douceur la connaissance commune : elle se construit contre elle. Gaston Bachelard (1884-1962), dans La Formation de l’esprit scientifique (1938), montre que le principal ennemi de la science n’est pas l’ignorance vide, mais les connaissances antérieures mal faites, les habitudes intellectuelles et les certitudes spontanées qu’il nomme des obstacles épistémologiques.",
+        "L’obstacle premier et le plus tenace est l’opinion (la doxa). Bachelard écrit dans une formule devenue classique : « La science, dans son besoin d’achèvement comme dans son principe, s’oppose absolument à l’opinion. [...] L’opinion pense mal ; elle ne pense pas : elle traduit des besoins en connaissances. » Parce que l’opinion répond à des intérêts pratiques immédiats ou à des apparences sensibles (nous « voyons » le Soleil tourner autour de la Terre), on ne peut rien fonder sur elle : « il faut d’abord la détruire ».",
+        "Bachelard recense d’autres obstacles internes à l’esprit : l’expérience première (fascination pour les faits spectaculaires ou pittoresques sans analyse), la connaissance générale hâtive (qui ramène trop vite des phénomènes divers à une formule vague), et l’obstacle substantialiste (qui attribue une qualité cachée à une substance). Dès lors, accéder à la scientificité exige une rupture épistémologique : une remise en cause radicale des évidences sensibles pour reconstruire rationnellement l’objet d’étude.",
+        "De cette analyse découle une thèse fondamentale sur la nature même du fait scientifique : « Rien ne va de soi. Rien n’est donné. Tout est construit. » Dans un laboratoire de biologie à l’UCAD ou à l’Institut Pasteur de Dakar, le chercheur ne se contente pas d’enregistrer passivement ce qu’il voit ; il pose un problème précis, élabore des concepts théoriques et mobilise des instruments qui sont eux-mêmes des « théories matérialisées ». L’histoire des sciences n’est donc pas une accumulation linéaire, mais une suite de rectifications d’erreurs : « on connaît contre une connaissance antérieure »."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Thèses clés de Gaston Bachelard",
+          "contenu": "1) « L’opinion pense mal ; elle ne pense pas. » 2) « On connaît contre une connaissance antérieure, en détruisant des connaissances mal faites. » 3) « Rien n’est donné. Tout est construit. »"
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Ne pas confondre obstacle matériel et obstacle épistémologique",
+          "contenu": "Un microscope en panne ou un manque de financement sont des obstacles externes (matériels). Un obstacle épistémologique est interne à la pensée du sujet : ce sont ses préjugés, ses images familières et son attachement aux apparences sensibles."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "3. La méthode expérimentale : observation, hypothèse et vérification (Claude Bernard)",
+      "explication_complete": [
+        "Si la science rompt avec l’observation passive du sens commun, comment articule-t-elle concrètement le travail de la raison et l’épreuve des faits ? Le médecin et physiologiste Claude Bernard répond à cette question dans son Introduction à l’étude de la médecine expérimentale (1865), texte de référence de la méthode hypothético-déductive. Il récuse à la fois l’empirisme pur (qui accumule des faits sans idée directrice) et le rationalisme dogmatique (qui construit des systèmes spéculatifs sans jamais les soumettre au contrôle de la nature).",
+        "Selon Claude Bernard, la démarche expérimentale s’organise autour d’un cycle rigoureux souvent résumé par le sigle OHERIC (Observation, Hypothèse, Expérimentation, Résultat, Interprétation, Conclusion), dont le moteur véritable est le fait polémique. Tout commence par une observation surprenante qui contredit une attente ou une théorie admise. Ainsi, Claude Bernard remarque que des lapins achetés au marché — pourtant herbivores — ont des urines claires et acides semblables à celles des carnivores. Ce fait inhabituel fait naître un problème scientifique.",
+        "L’étape décisive est alors l’invention de l’hypothèse, acte créateur de la raison : Claude Bernard suppose que ces lapins, à jeun depuis longtemps, se nourrissent de leurs propres tissus (autophagie) et deviennent temporairement carnivores. Loin d’être une simple copie des faits, l’hypothèse est une « idée a priori » guidée par le génie du chercheur. Mais le savant ne doit jamais s’attacher dogmatiquement à son hypothèse : il en déduit des conséquences testables et conçoit un protocole expérimental (donner de l’herbe aux lapins, puis les remettre à jeun, et comparer leurs urines).",
+        "L’expérimentation se distingue donc radicalement de la simple observation : observer, c’est constater passivement ; expérimenter, c’est provoquer artificiellement un phénomène en faisant varier un paramètre précis pour contraindre la nature à confirmer ou infirmer l’hypothèse. Comme le résume Claude Bernard : « Le savant complet est celui qui embrasse à la fois la théorie et la pratique expérimentale. » La science progresse ainsi par un dialogue permanent et discipliné entre l’imagination théorique et la sanction objective de l’expérience."
       ],
       "encadres": [
         {
           "type": "EXEMPLE_RESOLU",
-          "titre": "Le thermomètre et la température",
-          "contenu": "La sensation chaude ou froide est subjective. L'utilisation du thermomètre représente une objectivation scientifique de la chaleur par une échelle mathématique conventionnelle."
+          "titre": "L’expérience des lapins de Claude Bernard",
+          "contenu": "Fait polémique : des lapins herbivores ont des urines acides de carnivores. Hypothèse : étant à jeun, ils consomment leurs propres réserves animales. Expérimentation : nourris d’herbe, leurs urines redeviennent troubles et alcalines ; remis à jeun, elles redeviennent claires et acides. L’hypothèse est corroborée."
         },
         {
-          "type": "ATTENTION",
-          "titre": "Confusion entre observation et expérimentation",
-          "contenu": "Observer consiste à regarder passivement ce qui se passe. Expérimenter, c'est provoquer artificiellement un phénomène pour isoler des variables et tester une hypothèse."
+          "type": "METHODE",
+          "titre": "Distinguer empirisme, rationalisme et méthode expérimentale",
+          "contenu": "L’empirisme privilégie les sens seuls ; le rationalisme dogmatique privilégie la raison seule. La méthode expérimentale (Claude Bernard, Bachelard) unit les deux : la raison invente l’hypothèse, l’expérience la tranche."
         }
-      ]
+      ],
+      "formules": []
     },
     {
-      "titre": "3. Falsifiabilité et progrès scientifique selon Karl Popper",
+      "titre": "4. Induction, falsifiabilité et progrès scientifique : la révolution de Karl Popper",
       "explication_complete": [
-        "L'un des problèmes majeurs de l'épistémologie contemporaine est le critère de démarcation entre la science et la pseudo-science (ou la métaphysique). Longtemps, le positivisme logique a soutenu qu'une proposition est scientifique si elle peut être vérifiée par l'expérience (principe de vérification). Karl Popper s'oppose radicalement à cette conception en montrant qu'aucune accumulation d'observations ne peut logiquement prouver la vérité définitive d'une loi universelle (problème de l'induction).",
-        "Pour Popper, le véritable critère de scientificité est la falsifiabilité (ou réfutabilité). Une théorie est scientifique non pas si elle peut être vérifiée à l'infini, mais si elle formule des prévisions audacieuses qui s'exposent au risque d'être contredites par les faits. Si un test empirique contredit la théorie, celle-ci est falsifiée et doit être abandonnée ou amendée. Le progrès scientifique réside donc dans ce processus d'élimination des erreurs : la science progresse par conjectures et réfutations, s'approchant de la vérité sans jamais pouvoir affirmer dogmatiquement qu'elle la détient de manière absolue."
+        "Reste un problème épistémologique redoutable : une expérience qui confirme une hypothèse prouve-t-elle définitivement la vérité d’une loi scientifique ? Déjà au XVIIIe siècle, David Hume avait souligné la fragilité logique du raisonnement inductif : observer mille ou un million de cygnes blancs ne garantit jamais logiquement que le prochain cygne observé sera blanc. Au XXe siècle, le philosophe des sciences Karl Popper (La Logique de la découverte scientifique, 1934 ; Conjectures et réfutations, 1963) reprend cette critique pour renverser le critère classique de scientificité.",
+        "Contre les positivistes logiques du Cercle de Vienne qui faisaient de la vérifiabilité le critère de la science, Popper montre qu’une loi universelle ne peut jamais être définitivement vérifiée par un nombre fini d’observations. En revanche, une seule contre-expérience rigoureuse (un seul cygne noir) suffit logiquement à la réfuter. Popper propose donc un nouveau critère de démarcation entre science et non-science : la falsifiabilité (ou réfutabilité). Une théorie est scientifique si et seulement si elle énonce des prédictions précises qui prennent le risque d’être démenties par l’expérience.",
+        "Ce critère permet à Popper de distinguer la physique d’Einstein des systèmes qu’il qualifie de pseudo-scientifiques (comme l’astrologie, le marxisme vulgaire ou la psychanalyse dogmatique). Einstein a prédit que la lumière des étoiles devait être déviée par la masse du Soleil ; si l’observation de l’éclipse de 1919 avait contredit ce calcul, sa théorie de la relativité générale aurait été réfutée. À l’inverse, une théorie qui parvient toujours à expliquer tout et son contraire sans jamais pouvoir être prise en défaut n’est pas invincible : elle est scientifiquement stérile.",
+        "Dès lors, la vérité scientifique n’est jamais un dogme figé et définitif. Une théorie qui résiste à des tests sévères n’est pas « prouvée absolument vraie », elle est simplement corroborée provisoirement. Le progrès de la science suit une dynamique critique de « conjectures et réfutations » : en éliminant progressivement nos erreurs grâce à l’esprit critique et au débat ouvert, la science s’approche de la vérité (vérisimilarité) sans jamais prétendre la posséder de façon absolue. L’esprit scientifique est ainsi par essence antidogmatique et modeste."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "Le critère de Popper",
-          "contenu": "Une théorie qui ne peut être réfutée par aucune observation concevable n'est pas scientifique. La non-réfutable n'est pas vraie, elle est vide de contenu empirique."
-        }
-      ]
-    },
-    {
-      "titre": "4. La démarche hypothético-déductive",
-      "explication_complete": [
-        "La science contemporaine utilise principalement la méthode hypothético-déductive. Contrairement à l'induction baconienne qui prétendait induire des lois générales à partir de l'accumulation pure des faits, la méthode hypothético-déductive part de l'esprit pour aller vers le réel. Le chercheur face à un problème formule une hypothèse théorique, en déduit logiquement des conséquences observables, puis soumet ces dernières à l'épreuve de l'expérimentation.",
-        "Cette démarche montre la suprématie de la créativité rationnelle dans la science. Les concepts fondamentaux de la physique moderne (les courbures de l'espace-temps d'Einstein, les quanta de Planck) ne découlent d'aucune observation sensible immédiate ; ils sont des créations de l'esprit humain validées par leur fécondité explicative et prédictive. La science apparaît ainsi comme une œuvre de la raison humaine en dialogue rigoureux avec l'expérience."
-      ],
-      "encadres": [
+          "titre": "Le critère de falsifiabilité (Karl Popper)",
+          "contenu": "« Une théorie qui n’est réfutable par aucun événement qui se puisse concevoir est dépourvue de caractère scientifique. Pour les théories, l’irréfutabilité n’est pas vertu mais défaut. »"
+        },
         {
-          "type": "METHODE",
-          "titre": "Les étapes de la démarche hypothético-déductive",
-          "contenu": "1. Position du problème. 2. Formulation de l'hypothèse. 3. Déduction des conséquences. 4. Test expérimental et conclusion."
+          "type": "ATTENTION",
+          "titre": "Ne pas confondre « falsifiable » et « faux »",
+          "contenu": "Dire qu’une théorie scientifique est falsifiable ne signifie pas qu’elle est fausse ! Cela signifie qu’il est logiquement et empiriquement concevable d’imaginer un test capable de la mettre en échec si elle était erronée."
         }
-      ]
+      ],
+      "formules": []
     }
   ],
   "exercices": [
     {
       "numero": 1,
       "type": "Application",
-      "titre": "La distinction entre opinion et science",
-      "enonce": "Un agriculteur de la région de Thiès affirme que la pluie dépend des offrandes faites aux génies de la terre. Un agronome soutient que la pluie est le résultat de phénomènes météorologiques mesurables (pression, évaporation, masses d'air). Analysez cette situation à la lumière de la notion de rupture épistémologique.",
+      "titre": "Identifier des obstacles épistémologiques dans le quotidien",
+      "enonce": "Un élève affirme que « le bois est naturellement plus chaud que le fer » parce qu’en touchant une table en bois et un banc métallique le matin à Saint-Louis, le fer lui paraît plus froid. Analysez cette erreur à l’aide de la notion d’obstacle épistémologique de Gaston Bachelard.",
       "corrige_etapes": [
-        "Étape 1 : Identifier le discours de l'agriculteur comme relevant du sens commun, de la croyance ou de la doxa, fondé sur des explications causales magico-religieuses.",
-        "Étape 2 : Identifier le discours de l'agronome comme relevant de la pensée scientifique, qui cherche des relations universelles et mesurables.",
-        "Étape 3 : Montrer que passer de la première explication à la seconde exige une rupture épistémologique, c'est-à-dire l'abandon des représentations imaginaires au profit de concepts physiques et rationnels."
+        "Étape 1 — Identifier l’obstacle : l’élève se fie à son « expérience première » et à la sensation tactile immédiate, qui relèvent de l’opinion (doxa).",
+        "Étape 2 — Montrer la rupture épistémologique : mesurés avec un thermomètre, le bois et le fer placés dans la même pièce ont exactement la même température. La sensation de froid vient de la conductivité thermique plus élevée du fer, qui absorbe plus vite la chaleur de la main.",
+        "Étape 3 — Conclure avec Bachelard : la connaissance scientifique se construit contre l’évidence sensible en remplaçant la sensation subjective par la mesure instrumentale et le concept physique."
       ],
       "necessite_schema": false
     },
     {
       "numero": 2,
-      "type": "Approfondissement",
-      "titre": "L'induction et ses limites selon Popper",
-      "enonce": "On observe à Dakar que le soleil s'est levé à l'est chaque jour depuis des millénaires. Peut-on en déduire avec une certitude absolue qu'il se lèvera encore demain ? Discutez cette question en vous appuyant sur la critique poppérienne de l'induction.",
+      "type": "Application",
+      "titre": "Appliquer le critère de falsifiabilité de Karl Popper",
+      "enonce": "Comparez ces deux énoncés au regard du critère de Popper : (A) « Demain, il pleuvra ou il ne pleuvra pas à Dakar » ; (B) « L’eau pure bout à 100 °C sous une pression atmosphérique normale de 1013 hPa ». Lequel est scientifique et pourquoi ?",
       "corrige_etapes": [
-        "Étape 1 : Définir l'induction comme le procédé logique consistant à généraliser à partir d'un nombre fini d'observations particulières.",
-        "Étape 2 : Exposer la limite logique de l'induction : le nombre d'observations passées, aussi grand soit-il, ne garantit pas logiquement l'occurrence future.",
-        "Étape 3 : Conclure avec Karl Popper que la science ne repose pas sur la certitude inductive, mais sur des hypothèses falsifiables constamment soumises à l'épreuve."
+        "Étape 1 — Analyser l’énoncé (A) : il s’agit d’une tautologie toujours vraie quoi qu’il arrive ; aucune observation concevable ne peut le réfuter. Il est donc infalsifiable et dépourvu de contenu scientifique empirique.",
+        "Étape 2 — Analyser l’énoncé (B) : il formule une prédiction précise et risquée ; si l’on observait de l’eau pure bouillir à 80 °C à 1013 hPa, l’énoncé serait réfuté.",
+        "Étape 3 — Conclure : l’énoncé (B) est scientifique parce qu’il est falsifiable (testable et exposé au risque de réfutation)."
       ],
       "necessite_schema": false
     },
     {
       "numero": 3,
-      "type": "Sujet_Examen",
-      "titre": "Dissertation philosophique",
-      "enonce": "Sujet : 'La science moderne détruit-elle le mystère de la nature ou en révèle-t-elle la véritable rationalité ?' Rédigez le plan détaillé de cette dissertation.",
+      "type": "Approfondissement",
+      "titre": "La loi des trois états d’Auguste Comte a-t-elle encore une valeur ?",
+      "enonce": "Exposez la loi des trois états d’Auguste Comte, puis discutez ses limites en montrant que la science ne fait pas disparaître toute interrogation philosophique ou religieuse.",
       "corrige_etapes": [
-        "Étape 1 : Introduction amenant le sujet par la désacralisation de la nature opérée par Galilée et Descartes, posant le problème de la valeur de la science et annonçant le plan.",
-        "Étape 2 : Première partie : La science comme démystification. Elle chasse les esprits et les finalités cachées pour objectiver le réel en quantités mesurables.",
-        "Étape 3 : Deuxième partie : La science ne détruit pas le mystère, elle le déplace et l'approfondit. Plus la science progresse, plus elle découvre la complexité abyssale de l'univers (physique quantique, astrophysique).",
-        "Étape 4 : Troisième partie : Synthèse montrant que le véritable émerveillement scientifique n'est plus contemplatif et passif, mais intellectuel et actif face à l'intelligibilité du monde.",
-        "Étape 5 : Conclusion résumant l'argumentation et ouvrant sur la responsabilité éthique du scientifique."
+        "Étape 1 — Rappeler les trois états : théologique (causes surnaturelles), métaphysique (entités abstraites), positif (lois observables du « comment »).",
+        "Étape 2 — Reconnaître la fécondité historique de Comte : il met en lumière l’autonomisation progressive des sciences expérimentales et la rigueur du savoir positif.",
+        "Étape 3 — Discuter les limites du scientisme : la science répond au « comment » des phénomènes mais ne répond pas aux questions de sens, de valeurs morales ou de finalité humaine (le « pourquoi » existentiel).",
+        "Étape 4 — Conclure : la maturité scientifique n’abolit pas la philosophie ; elle appelle au contraire une réflexion critique sur les limites et les usages du savoir scientifique."
       ],
       "necessite_schema": false
     },
     {
       "numero": 4,
-      "type": "Application",
-      "titre": "Falsifiabilité d'une théorie",
-      "enonce": "Soit l'énoncé suivant : 'Tous les cygnes sont blancs'. S'agit-il d'un énoncé scientifique au sens de Karl Popper ? Justifiez votre réponse.",
+      "type": "Approfondissement",
+      "titre": "Le fait scientifique est-il donné ou construit ?",
+      "enonce": "Expliquez l’affirmation de Gaston Bachelard : « Rien n’est donné. Tout est construit. » En quoi cette formule s’oppose-t-elle à l’empirisme naïf ?",
       "corrige_etapes": [
-        "Étape 1 : Rappeler le critère de la falsifiabilité de Popper.",
-        "Étape 2 : Examiner si l'énoncé peut être réfuté : l'observation d'un seul cygne noir suffit logiquement à falsifier l'énoncé universel.",
-        "Étape 3 : Conclure que l'énoncé est bien falsifiable et donc scientifiquement recevable, contrairement à une affirmation métaphorique ou dogmatique improuvable."
+        "Étape 1 — Définir l’empirisme naïf : conception selon laquelle les faits existent tout prêts dans la nature et il suffit au savant d’ouvrir les yeux pour les recueillir.",
+        "Étape 2 — Expliquer la thèse constructiviste de Bachelard : un fait scientifique (comme un électron, un gène ou la pression atmosphérique) n’est saisi qu’au terme d’une problématisation théorique et grâce à des instruments qui matérialisent des théories.",
+        "Étape 3 — Relier à Claude Bernard : sans idée directrice ni hypothèse préalable, l’observateur ne sait même pas quoi regarder ni quoi mesurer.",
+        "Étape 4 — Conclure : dire que le fait est construit ne signifie pas qu’il est arbitraire, mais que la réalité scientifique résulte d’un dialogue actif entre la raison et le réel."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "Dissertation type BAC Sénégal : La science est-elle le prolongement du sens commun ?",
+      "enonce": "Sujet de dissertation : « La connaissance scientifique prolonge-t-elle le sens commun ou doit-elle rompre avec lui ? »",
+      "corrige_etapes": [
+        "INTRODUCTION RÉDIGÉE : Le sens commun désigne l’ensemble des opinions spontanées, des intuitions sensibles et des savoir-faire pratiques que les hommes partagent dans leur vie quotidienne. À première vue, la science semble naître de cette expérience ordinaire en la rendant simplement plus précise et plus méthodique : observer les saisons a conduit à l’astronomie, soigner par les plantes a préparé la pharmacologie. Pourtant, les théories scientifiques modernes — de l’héliocentrisme de Galilée à la relativité d’Einstein — heurtent frontalement nos évidences immédiates. Dès lors, la connaissance scientifique s’inscrit-elle dans la continuité du sens commun, ou exige-t-elle au contraire une rupture radicale avec lui ? Nous examinerons d’abord les arguments qui plaident pour une continuité entre expérience commune et science, puis nous montrerons avec Bachelard et Galilée pourquoi la science se constitue par rupture épistémologique, avant de préciser comment les résultats scientifiques peuvent en retour transformer et éclairer le sens commun.",
+        "I. THÈSE — LA SCIENCE SEMBLE PROLONGER ET AFFINER L’EXPÉRIENCE COMMUNE : 1) Historiquement, les sciences trouvent souvent leur point de départ dans des problèmes pratiques quotidiens (arpentage des terres et géométrie, navigation et astronomie, agriculture et météorologie). 2) Comme le souligne la tradition empiriste (Bacon, Locke), toute connaissance commence par l’observation sensible du monde ; la science ne ferait que prolonger nos sens par des instruments (microscope, télescope) et systématiser le raisonnement inductif ordinaire. 3) Certains concepts scientifiques restent ancrés dans des questions déjà formulées par l’expérience commune (la chaleur, le mouvement, la maladie). — Transition : Mais affiner une perception immédiate suffit-il à produire une vérité scientifique, ou les évidences du sens commun constituent-elles au contraire des obstacles qu’il faut renverser ?",
+        "II. ANTITHÈSE — LA SCIENCE SE CONSTITUE PAR RUPTURE ÉPISTÉMOLOGIQUE CONTRE LE SENS COMMUN : 1) Galilée rompt avec le monde qualitatif des sens en mathématisant la nature : alors que nos yeux voient le Soleil se lever et tourner autour d’une Terre immobile, la science démontre l’héliocentrisme et le principe d’inertie. 2) Gaston Bachelard (La Formation de l’esprit scientifique) établit que l’opinion et l’expérience première sont des obstacles épistémologiques : « l’opinion pense mal ; elle ne pense pas ». La science conquiert son objet en détruisant les apparences immédiates (« rien n’est donné, tout est construit »). 3) Enfin, Karl Popper montre que la science avance par conjectures audacieuses et réfutations critiques, à l’opposé du dogmatisme paresseux des préjugés quotidiens. — Transition : Si la rupture est méthodologiquement indispensable à la naissance de la science, faut-il en conclure que la science et le sens commun demeurent définitivement étrangers l’un à l’autre ?",
+        "III. SYNTHÈSE — UNE RUPTURE FÉCONDE QUI PERMET D’ÉDUQUER ET DE TRANSFORMER LE SENS COMMUN : 1) La rupture épistémologique concerne la méthode de production du savoir, non l’isolement social de la science : l’expérience quotidienne fournit souvent les « faits polémiques » (Claude Bernard) qui déclenchent la recherche. 2) Inversement, les acquis scientifiques finissent par irriguer la culture commune par l’école et la vulgarisation (la notion de microbe, la rotondité de la Terre ou la vaccination font aujourd’hui partie du sens commun instruit). 3) Ainsi, la science rompt avec le sens commun naïf non pour le mépriser, mais pour le rectifier sans cesse et élever la rationalité collective.",
+        "CONCLUSION RÉDIGÉE : La connaissance scientifique ne saurait être réduite au simple prolongement linéaire du sens commun. Si elle part parfois des interrogations pratiques de la vie quotidienne, elle ne devient véritablement scientifique qu’au prix d’une rupture épistémologique qui récuse les évidences sensibles, mathématise le réel et soumet ses hypothèses à la critique expérimentale. C’est précisément grâce à cette exigence de rupture que la science peut ensuite revenir vers la société pour dissiper les préjugés et enrichir le sens commun."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Commentaire de texte philosophique : Bachelard, la science contre l’opinion",
+      "enonce": "Dégagez l’intérêt philosophique de ce texte à partir de son étude ordonnée :\n\n« La science, dans son besoin d’achèvement comme dans son principe, s’oppose absolument à l’opinion. S’il lui arrive, sur un point particulier, de légitimer l’opinion, c’est pour d’autres raisons que celles qui fondent l’opinion ; de sorte que l’opinion a, en droit, toujours tort. L’opinion pense mal ; elle ne pense pas : elle traduit des besoins en connaissances. En désignant les objets par leur utilité, elle s’interdit de les connaître. On ne peut rien fonder sur l’opinion : il faut d’abord la détruire. Elle est le premier obstacle à surmonter. »\n— Gaston Bachelard, La Formation de l’esprit scientifique (1938).",
+      "corrige_etapes": [
+        "INTRODUCTION RÉDIGÉE : Dans cet extrait célèbre de La Formation de l’esprit scientifique (1938), Gaston Bachelard examine le statut de l’opinion face à l’esprit scientifique et pose le problème de la continuité ou de la rupture entre connaissance commune et science. Contre l’empirisme continuiste qui voit dans la science un perfectionnement de l’opinion, Bachelard soutient la thèse radicale selon laquelle la science s’oppose absolument à l’opinion et doit la détruire comme son premier obstacle. Le texte se déploie en trois mouvements : d’abord l’affirmation de l’opposition de principe entre science et opinion, ensuite la disqualification de l’opinion comme fausse pensée utilitaire, enfin l’exigence méthodologique de destruction de cet obstacle premier.",
+        "ÉTUDE ORDONNÉE — MOUVEMENT 1 (Une opposition de principe et de droit) : Bachelard récuse toute conciliation entre science et opinion. Même lorsqu’une opinion tombe par hasard sur un énoncé exact (par exemple une croyance populaire confirmée ensuite par la chimie), elle a « en droit, toujours tort », car elle ignore la démonstration et la preuve rationnelle qui seules fondent la vérité scientifique.",
+        "ÉTUDE ORDONNÉE — MOUVEMENT 2 (La nature utilitaire de l’opinion) : Par une formule saisissante — « L’opinion pense mal ; elle ne pense pas » — Bachelard montre que l’opinion n’est pas une pensée rationnelle défectueuse, mais une absence de pensée critique. Elle « traduit des besoins en connaissances » : soumise à l’utilité immédiate et aux affects, elle empêche l’objectivité scientifique.",
+        "ÉTUDE ORDONNÉE — MOUVEMENT 3 (La destruction de l’obstacle premier) : La conclusion est catégorique : « On ne peut rien fonder sur l’opinion : il faut d’abord la détruire. » L’esprit scientifique naît d’une catharsis intellectuelle, d’une rupture épistémologique qui libère la raison de ses habitudes familières.",
+        "INTÉRÊT PHILOSOPHIQUE ET DISCUSSION CRITIQUE : Ce texte prolonge la distinction platonicienne entre doxa et épistémè tout en la renouvelant à l’ère de la physique moderne. Il fournit un outil décisif contre les préjugés, les rumeurs et les pseudo-sciences. On peut néanmoins nuancer la radicalité de Bachelard : dans la vie politique, morale ou quotidienne, nous ne pouvons pas toujours attendre une démonstration scientifique pour agir (Descartes évoquait une « morale par provision »), et les savoirs locaux traditionnels (en pharmacopée ou en agronomie) peuvent constituer des pistes fécondes à condition d’être ensuite passés au crible de la méthode expérimentale.",
+        "CONCLUSION RÉDIGÉE : En démontrant que l’opinion est le premier obstacle épistémologique à détruire, Gaston Bachelard rappelle que la vérité scientifique ne se recueille pas passivement : elle se conquiert par un effort constant de critique et de rupture contre nos propres évidences."
       ],
       "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "Quel philosophe a introduit le concept de rupture épistémologique ?",
+      "question": "Selon Auguste Comte, à quoi l’état positif (scientifique) renonce-t-il ?",
       "options": [
-        "René Descartes",
-        "Gaston Bachelard",
-        "Auguste Comte",
-        "Karl Popper"
+        "À l’observation des phénomènes",
+        "À la recherche des causes premières absolues (le pourquoi métaphysique) pour établir les lois du comment",
+        "Aux mathématiques",
+        "À toute utilité sociale de la science"
       ],
       "correctIndex": 1,
-      "explanation": "Gaston Bachelard est l'auteur qui théorise la notion de rupture et d'obstacle épistémologique dans la formation de l'esprit scientifique."
+      "explanation": "Dans l’état positif, l’esprit cherche les relations constantes (lois) entre les phénomènes plutôt que des essences cachées ou des causes surnaturelles."
     },
     {
-      "question": "Selon Galilée, dans quelle langue est écrit le grand livre de la nature ?",
+      "question": "Quelle formule célèbre de Galilée résume la révolution scientifique du XVIIe siècle ?",
       "options": [
-        "En langue latine",
-        "En langue mathématique",
-        "En langue poétique",
-        "En langue théologique"
+        "« La nature a horreur du vide. »",
+        "« Le grand livre de la nature est écrit en langue mathématique. »",
+        "« L’homme est la mesure de toutes choses. »",
+        "« Rien ne se crée sans mythe. »"
       ],
       "correctIndex": 1,
-      "explanation": "Galilée affirme célèbrement que la nature est écrite en langue mathématique, marquant la naissance de la physique moderne."
+      "explanation": "Dans L’Essayeur (1623), Galilée pose la mathématisation de la nature comme fondement de la physique moderne."
     },
     {
-      "question": "Quel est le critère de scientificité d'une théorie selon Karl Popper ?",
+      "question": "Comment Kant décrit-il le rôle de la raison dans l’expérimentation moderne ?",
       "options": [
-        "Sa vérifiabilité absolue",
-        "Son utilité technique",
-        "Sa falsifiabilité (ou réfutabilité)",
-        "Son accord avec le sens commun"
-      ],
-      "correctIndex": 2,
-      "explanation": "Pour Popper, une théorie est scientifique si elle formule des risques d'être réfutée par l'expérience."
-    },
-    {
-      "question": "Qu'est-ce qu'un obstacle épistémologique selon Bachelard ?",
-      "options": [
-        "Un manque de financement pour la recherche",
-        "Une habitude psychologique ou une évidence sensible qui entrave la pensée scientifique",
-        "Une interdiction religieuse de faire de la science",
-        "Un problème mathématique irrésolu"
+        "Un écolier passif qui répète ce que dit la nature",
+        "Un juge en fonction qui contraint la nature à répondre aux questions qu’il lui pose",
+        "Un poète guidé par son imagination seule",
+        "Un spectateur indifférent"
       ],
       "correctIndex": 1,
-      "explanation": "L'obstacle épistémologique est interne à la pensée ; il s'agit des connaissances premières et des images qui bloquent l'accès à l'esprit scientifique."
+      "explanation": "Dans la préface de la Critique de la raison pure, Kant souligne que l’expérimentation est toujours guidée par un plan rationnel préalable."
     },
     {
-      "question": "La méthode hypothético-déductive commence par :",
+      "question": "Pourquoi Gaston Bachelard affirme-t-il que « l’opinion a, en droit, toujours tort » ?",
       "options": [
-        "L'accumulation passive de faits",
-        "L'observation pure sans idée préconçue",
-        "La formulation d'une hypothèse explicative",
-        "La vérification universelle"
-      ],
-      "correctIndex": 2,
-      "explanation": "La démarche hypothético-déductive part de l'hypothèse conçue par la raison avant d'en tester les conséquences dans l'expérience."
-    },
-    {
-      "question": "Pourquoi l'induction pure est-elle critiquée en épistémologie ?",
-      "options": [
-        "Parce qu'elle est trop mathématique",
-        "Parce qu'aucun nombre d'observations ne garantit logiquement une vérité universelle future",
-        "Parce qu'elle refuse toute expérience",
-        "Parce qu'elle a été inventée par les Anciens"
+        "Parce que les gens mentent volontairement",
+        "Parce que même lorsqu’elle tombe juste par hasard, elle ne repose pas sur des raisons scientifiques démontrées",
+        "Parce que l’opinion utilise trop de mathématiques",
+        "Parce que la science rejette toute observation"
       ],
       "correctIndex": 1,
-      "explanation": "C'est le problème logique de l'induction : voir 1000 cygnes blancs ne prouve pas logiquement que le 1001e ne sera pas noir."
+      "explanation": "L’opinion traduit des besoins pratiques en croyances sans critique ni preuve rationnelle."
+    },
+    {
+      "question": "Que signifie la rupture épistémologique selon Bachelard ?",
+      "options": [
+        "La fermeture des laboratoires",
+        "La remise en cause radicale des évidences du sens commun pour construire scientifiquement un objet",
+        "Le retour aux explications mythiques",
+        "L’abandon de toute théorie"
+      ],
+      "correctIndex": 1,
+      "explanation": "La science ne prolonge pas l’expérience première ; elle rompt avec elle pour conquérir et construire son objet."
+    },
+    {
+      "question": "Dans la méthode expérimentale de Claude Bernard, quel est le point de départ d’une recherche ?",
+      "options": [
+        "Un dogme indiscutable",
+        "Un fait polémique (observation surprenante qui contredit une attente) suscitant une hypothèse",
+        "Un sondage d’opinion",
+        "Une simple compilation sans question"
+      ],
+      "correctIndex": 1,
+      "explanation": "Chez Claude Bernard, l’observation d’un fait inattendu (comme les urines acides des lapins à jeun) suscite l’hypothèse que l’expérimentation va tester."
+    },
+    {
+      "question": "Quelle différence distingue l’observation de l’expérimentation ?",
+      "options": [
+        "L’observation se fait avec des yeux, l’expérimentation sans aucun sens.",
+        "Observer c’est constater un phénomène tel qu’il se produit ; expérimenter c’est le provoquer artificiellement en contrôlant des variables pour tester une hypothèse.",
+        "Il n’y a aucune différence entre les deux.",
+        "L’expérimentation précède toujours toute question."
+      ],
+      "correctIndex": 1,
+      "explanation": "L’expérimentation est une intervention active et maîtrisée destinée à mettre une hypothèse à l’épreuve des faits."
+    },
+    {
+      "question": "Quel problème logique menace le raisonnement inductif selon David Hume et Karl Popper ?",
+      "options": [
+        "L’induction est trop mathématique.",
+        "Un nombre fini d’observations passées ne permet jamais de prouver logiquement une loi universelle pour tous les cas futurs.",
+        "L’induction interdit toute observation.",
+        "L’induction ne s’applique qu’aux mathématiques."
+      ],
+      "correctIndex": 1,
+      "explanation": "C’est le problème de l’induction : observer des milliers de cygnes blancs ne prouve pas qu’il n’existe aucun cygne noir."
+    },
+    {
+      "question": "Selon Karl Popper, quand une théorie peut-elle être qualifiée de scientifique ?",
+      "options": [
+        "Quand elle explique absolument tout sans jamais pouvoir être contredite",
+        "Quand elle est falsifiable, c’est-à-dire exposée au risque d’être réfutée par une expérience concevable",
+        "Quand elle est acceptée par la majorité politique",
+        "Quand elle repose sur une intuition personnelle"
+      ],
+      "correctIndex": 1,
+      "explanation": "La falsifiabilité (réfutabilité) est le critère de démarcation poppérien entre science et pseudo-science."
+    },
+    {
+      "question": "Comment Popper qualifie-t-il une théorie qui a résisté à de nombreux tests sévères ?",
+      "options": [
+        "Définitivement et absolument prouvée pour l’éternité",
+        "Provisoirement corroborée",
+        "Totalement fausse",
+        "Métaphysique"
+      ],
+      "correctIndex": 1,
+      "explanation": "Pour Popper, aucune théorie empirique n’est définitivement vérifiée ; elle reste provisoirement corroborée tant qu’elle n’a pas été réfutée."
+    },
+    {
+      "question": "Que signifie la formule de Bachelard : « un instrument est une théorie matérialisée » ?",
+      "options": [
+        "Les instruments sont fabriqués par hasard.",
+        "Un appareil de mesure (thermomètre, spectromètre) intègre déjà dans sa conception des lois et des théories scientifiques.",
+        "Les théories n’ont pas besoin d’instruments.",
+        "Les instruments remplacent totalement l’esprit humain."
+      ],
+      "correctIndex": 1,
+      "explanation": "Mesurer avec un instrument suppose d’admettre les lois physiques qui en régissent le fonctionnement."
+    },
+    {
+      "question": "Quel enseignement philosophique se dégage de la conception poppérienne du progrès scientifique ?",
+      "options": [
+        "La science est un dogme infaillible.",
+        "La science progresse par conjectures, critique rationnelle et élimination des erreurs.",
+        "La science ne peut jamais progresser.",
+        "Toutes les opinions se valent."
+      ],
+      "correctIndex": 1,
+      "explanation": "Le faillibilisme poppérien fait de l’esprit critique et de la mise à l’épreuve le moteur même du progrès vers la vérité."
     }
   ],
   "fiche_memo": [
-    "La science se constitue contre le sens commun par une rupture épistémologique (Gaston Bachelard).",
-    "Galilée opère la mathématisation de la nature : le livre de l'univers est écrit en géométrie.",
-    "L'expérimentation scientifique est une question méthodique posée à la nature guidée par la théorie (Kant).",
-    "Karl Popper introduit la falsifiabilité comme critère distinctif entre science et pseudo-science.",
-    "La démarche hypothético-déductive articule l'invention rationnelle et le contrôle empirique.",
-    "Le progrès scientifique n'est pas une accumulation linéaire mais un processus de rectifications d'erreurs."
+    "Auguste Comte (Cours de philosophie positive) : loi des trois états — théologique (dieux), métaphysique (essences abstraites), positif (lois observables du comment).",
+    "Galilée (L’Essayeur) : « Le grand livre de la nature est écrit en langue mathématique » — naissance de la physique moderne (mathématisation + expérimentation).",
+    "Kant (Critique de la raison pure) : dans l’expérience scientifique, la raison agit comme un juge qui questionne la nature selon ses propres plans.",
+    "Gaston Bachelard (La Formation de l’esprit scientifique) : l’opinion et l’expérience première sont des obstacles épistémologiques qu’il faut détruire par rupture épistémologique.",
+    "Bachelard : « Rien ne va de soi. Rien n’est donné. Tout est construit » — le fait scientifique est conquis contre les apparences et construit par théorie et instruments.",
+    "Claude Bernard (Introduction à l’étude de la médecine expérimentale) : méthode hypothético-déductive (fait polémique -> hypothèse -> expérimentation -> conclusion).",
+    "Karl Popper (La Logique de la découverte scientifique) : critique de l’induction et critère de falsifiabilité (réfutabilité) pour démarquer la science des pseudo-sciences.",
+    "Le progrès scientifique n’est ni dogmatique ni linéaire : il procède par rectifications (Bachelard) et par conjectures et réfutations (Popper)."
   ],
   "lexique": [
     {
       "terme": "Épistémologie",
-      "definition": "Étude critique des sciences, de leurs méthodes, de leurs principes et de leur valeur de vérité."
+      "definition": "Discipline philosophique qui étudie de manière critique les principes, les méthodes, l’histoire et la validité des connaissances scientifiques."
+    },
+    {
+      "terme": "Loi des trois états",
+      "definition": "Loi historique formulée par Auguste Comte décrivant le passage de l’esprit humain par les stades théologique, métaphysique puis positif."
+    },
+    {
+      "terme": "Obstacle épistémologique",
+      "definition": "Chez Bachelard, résistance interne à l’esprit (opinion, préjugé, expérience première) qui freine la constitution d’un savoir scientifique."
     },
     {
       "terme": "Rupture épistémologique",
-      "definition": "Coupure radicale entre la connaissance première (sens commun) et la connaissance scientifique."
-    },
-    {
-      "terme": "Falsifiabilité",
-      "definition": "Caractère d'une théorie qui peut être soumise à des tests empiriques capables de la réfuter."
+      "definition": "Renversement par lequel la pensée scientifique s’arrache aux apparences du sens commun pour construire rationnellement son objet."
     },
     {
       "terme": "Induction",
-      "definition": "Opération logique qui consiste à passer des faits particuliers à une loi générale."
+      "definition": "Raisonnement qui généralise une loi universelle à partir d’un nombre fini d’observations particulières."
     },
     {
-      "terme": "Déduction",
-      "definition": "Opération logique par laquelle on tire d'une ou plusieurs propositions (prémisses) une conclusion nécessaire."
+      "terme": "Méthode hypothético-déductive",
+      "definition": "Démarche scientifique qui formule une hypothèse explicative, en déduit des conséquences observables et les soumet au test expérimental."
     },
     {
-      "terme": "Sens commun",
-      "definition": "Ensemble des opinions, croyances et évidences partagées spontanément par tous avant l'examen critique."
+      "terme": "Expérimentation",
+      "definition": "Procédure active consistant à provoquer et contrôler un phénomène en faisant varier des paramètres afin de tester une hypothèse."
+    },
+    {
+      "terme": "Falsifiabilité (réfutabilité)",
+      "definition": "Critère de scientificité de Karl Popper : capacité d’une théorie à formuler des prédictions susceptibles d’être démenties par l’expérience."
+    },
+    {
+      "terme": "Corroboration",
+      "definition": "Chez Popper, statut d’une théorie qui a résisté à des tentatives rigoureuses de réfutation, sans être pour autant prouvée définitivement vraie."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Auguste Comte",
+      "front": "Quels sont les trois états de l’esprit humain selon Auguste Comte ?",
+      "back": "L’état théologique (volontés surnaturelles), l’état métaphysique (entités abstraites) et l’état positif (recherche des lois observables)."
+    },
+    {
+      "tag": "Galilée",
+      "front": "En quoi consiste la révolution galiléenne au XVIIe siècle ?",
+      "back": "Elle rompt avec la physique qualitative d’Aristote en unissant la mathématisation de la nature et l’expérimentation instrumentale."
+    },
+    {
+      "tag": "Bachelard",
+      "front": "Qu’est-ce qu’un obstacle épistémologique ?",
+      "back": "Une résistance interne à l’acte même de connaître (opinion, habitudes, images familières) que l’esprit doit détruire par une rupture épistémologique."
+    },
+    {
+      "tag": "Claude Bernard",
+      "front": "Quel rôle joue l’hypothèse dans la méthode expérimentale ?",
+      "back": "Inventée par la raison face à un fait polémique, l’hypothèse guide l’expérimentation mais doit être abandonnée si les faits la contredisent."
+    },
+    {
+      "tag": "Karl Popper",
+      "front": "Pourquoi Popper remplace-t-il la vérifiabilité par la falsifiabilité ?",
+      "back": "Parce qu’aucun nombre fini d’observations ne prouve une loi universelle, tandis qu’un seul contre-exemple suffit à la réfuter. Est scientifique ce qui accepte le risque d’être réfuté."
+    },
+    {
+      "tag": "Épistémologie",
+      "front": "Que signifie « falsifiable » chez Popper ?",
+      "back": "Non pas que la théorie est fausse, mais qu’elle est suffisamment précise pour qu’on puisse concevoir un test empirique capable de la démentir."
     }
   ],
   "metadata_future": {
     "wolof_pret": false
-  },
-  "partie": "Programme officiel de Philosophie Terminale",
-  "resume_court": "Étude approfondie de l'émergence de la science moderne, de la rupture bachelardienne avec le sens commun, de la révolution galiléenne et du critère de falsifiabilité chez Karl Popper."
+  }
 }

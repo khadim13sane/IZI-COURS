@@ -6,188 +6,439 @@
   "numero_chapitre": 17,
   "titre_chapitre": "Méthodologie du Bac : dissertation et commentaire de texte",
   "duree_heures": 8,
+  "partie": "Domaine VI — Méthodologie du Baccalauréat",
+  "resume_court": "Guide méthodologique intégral pour réussir l’épreuve de philosophie au Baccalauréat sénégalais (4 heures) : analyse et problématisation du sujet, construction du plan dialectique, rédaction de la dissertation, étude ordonnée et discussion critique du commentaire de texte.",
   "objectifs_pedagogiques": [
-    "Construire une introduction de dissertation (accroche, définition, paradoxe/problématique, plan).",
-    "Élaborer un plan progressif en 2 ou 3 parties (thèse, antithèse/limites, synthèse/dépassement).",
-    "Rédiger un commentaire de texte philosophique rigoureux (thèse, structure logique, explication, critique)."
+    "Analyser méthodiquement tout sujet de dissertation (termes clés, présupposés, paradoxe) afin de formuler une problématique rigoureuse.",
+    "Rédiger une introduction complète, un développement progressif en trois parties avec transitions et une conclusion nette.",
+    "Maîtriser les étapes du commentaire de texte philosophique au Bac Sénégal : introduction, étude ordonnée sans paraphrase et intérêt philosophique (critique).",
+    "Gérer efficacement les 4 heures de l’épreuve et éviter les fautes méthodologiques éliminatoires (hors-sujet, récitation de cours, paraphrase, catalogue d’auteurs)."
   ],
   "prerequis": [
-    "Maîtrise des notions fondamentales du programme (liberté, conscience, vérité, justice, art, etc.).",
-    "Connaissance des repères philosophiques essentiels (en soi / pour soi, abstrait / concret, légitime / lgal)."
+    "Maîtrise des grandes notions du programme de Terminale (conscience, liberté, vérité, État, justice, art, science).",
+    "Connaissance des repères conceptuels essentiels (en soi / pour soi, légal / légitime, absolu / relatif, objectif / subjectif).",
+    "Capacité à rédiger un paragraphe argumenté en français clair et précis."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Au Baccalauréat sénégalais, quelle est la principale qualité attendue d’une introduction de dissertation ?",
+      "options": [
+        "Donner immédiatement sa réponse personnelle dès la deuxième phrase.",
+        "Amener le sujet, définir les concepts, dégager le problème (tension/paradoxe) et annoncer le plan.",
+        "Réciter la biographie complète de trois philosophes du programme.",
+        "Recopier intégralement le cours sur la notion principale."
+      ],
+      "correctIndex": 1,
+      "explanation": "L’introduction doit ouvrir le problème philosophique caché dans le sujet et annoncer la démarche qui va permettre de l’examiner, sans jamais trancher dès le départ."
+    },
+    {
+      "question": "Dans un commentaire de texte philosophique au Bac Sénégal, quelles sont les deux grandes exigences du développement ?",
+      "options": [
+        "Un résumé rapide du texte suivi d’une dissertation libre sur un autre thème.",
+        "L’étude ordonnée (explication fidèle et rigoureuse de la démarche du texte) et l’intérêt philosophique (discussion critique et confrontation).",
+        "La biographie de l’auteur suivie d’une liste de citations sans lien avec le texte.",
+        "La simple reformulation mot à mot de chaque phrase du texte."
+      ],
+      "correctIndex": 1,
+      "explanation": "Le commentaire au Bac Sénégal articule l’explication interne ordonnée du texte (sans paraphrase) et la mise en perspective critique (valeur, portée et limites de la thèse)."
+    },
+    {
+      "question": "Qu’est-ce qui caractérise une bonne transition entre la Partie I et la Partie II d’une dissertation ?",
+      "options": [
+        "Un simple mot comme « Cependant » suivi d’une affirmation qui contredit brutalement la Partie I.",
+        "Un bref bilan de ce que la Partie I a établi, suivi d’une objection ou d’une limite qui rend nécessaire le passage à la Partie II.",
+        "Une nouvelle accroche sans aucun rapport avec ce qui précède.",
+        "Une citation longue non expliquée."
+      ],
+      "correctIndex": 1,
+      "explanation": "Une transition réussie montre pourquoi la réponse provisoire de la Partie I reste insuffisante, créant ainsi un mouvement progressif de pensée."
+    }
   ],
   "sections": [
     {
-      "titre": "1. L'art de la dissertation philosophique",
+      "titre": "1. La dissertation : analyser le sujet, problématiser et rédiger l’introduction",
       "explication_complete": [
-        "La dissertation philosophique n'est ni un inventaire de connaissances encyclopédiques ni une profession de foi subjective. Elle est un exercice de pensée critique qui consiste à examiner un problème posé par un sujet à travers une argumentation rigoureuse et structurée.",
-        "Le moment inaugural de cet exercice est l'analyse du sujet. Il s'agit de définir les termes clés, de repérer les présupposés et de mettre au jour la tension ou le paradoxe qui fait problème. Sans problématisation, la dissertation sombre dans la simple paraphrase ou l'accumulation de doctrines d'auteurs."
+        "Au Baccalauréat sénégalais (séries L et S), le candidat choisit entre deux sujets de dissertation et un commentaire de texte philosophique, pour une durée de 4 heures. La dissertation philosophique n’est ni une récitation de cours, ni une confession personnelle, ni un catalogue de citations : elle est la conduite rigoureuse d’un problème. Tout se joue durant les 30 à 45 premières minutes au brouillon, dans l’analyse patiente du sujet. Il faut lire l’intitulé mot à mot — y compris les petits mots décisifs comme « toujours », « seulement », « peut-on », « faut-il », « suffit-il » — puis définir chaque concept clé dans ses différents sens possibles, ses synonymes et ses contraires (par exemple : distinguer liberté comme absence de contrainte extérieure et liberté comme autonomie rationnelle).",
+        "L’étape décisive qui distingue une copie excellente d’une copie moyenne est la problématisation. Problématiser ne consiste pas à reformuler la question du sujet avec d’autres mots, mais à mettre au jour la tension interne, l’obstacle ou le paradoxe qui rend toute réponse immédiate insuffisante. Par exemple, devant le sujet « L’État menace-t-il la liberté ? », le paradoxe vient de ce que l’État impose des lois contraignantes (ce qui semble limiter la liberté naturelle), mais que sans État ni lois, la loi du plus fort menace encore davantage la liberté de chacun (Hobbes, Rousseau). Un problème philosophique prend ainsi la forme d’une contradiction féconde entre deux exigences également légitimes.",
+        "L’analyse doit aussi repérer la forme logique du sujet : un sujet en « Est-ce que / Peut-on / Faut-il... ? » appelle généralement un examen dialectique des thèses en présence ; un sujet comparatif (« Science et philosophie s’opposent-elles ? ») exige d’examiner les différences, les points communs et l’articulation des deux termes ; une citation à discuter (« Expliquez et discutez... ») impose d’abord d’expliquer fidèlement la thèse de l’auteur avant d’en évaluer les limites et de la dépasser.",
+        "Une fois le problème clairement formulé, la rédaction de l’introduction (environ 12 à 18 lignes, en un seul bloc fluide ou trois alinéas liés, sans titres) suit quatre temps rigoureux : 1) L’accroche ou amenée du sujet (un constat concret, un fait culturel ou un paradoxe vécu qui conduit naturellement au thème, en évitant les formules creuses comme « De tout temps les hommes... ») ; 2) L’énoncé et l’analyse du sujet (définition précise des termes clés et mise en évidence de la tension qui crée le problème) ; 3) La formulation explicite de la problématique (une question centrale précise, éventuellement prolongée par deux sous-questions ordonnées) ; 4) L’annonce claire et élégante du plan, sans jamais donner la réponse finale dès l’introduction."
       ],
       "encadres": [
         {
           "type": "METHODE",
-          "titre": "La construction de l'introduction",
-          "contenu": "L'introduction se compose de trois mouvements obligatoires : l'amenée du sujet (par une accroche pertinente), la définition des termes et la mise en évidence du problème (le paradoxe), puis l'annonce du plan.",
-          "conclusion": "L'introduction doit tenir en 10 à 15 lignes et être rédigée directement sur la copie après un travail préparatoire au brouillon."
+          "titre": "Les 4 étapes obligatoires de l’introduction de dissertation",
+          "contenu": "1) Accroche pertinente ancrée dans l’expérience ou la culture. 2) Définition des concepts et mise en évidence du paradoxe. 3) Formulation de la problématique. 4) Annonce fluide des trois axes du développement."
         },
         {
-          "type": "REGLE",
-          "titre": "L'impératif de la problématisation",
-          "contenu": "Un sujet de philosophie ne se contente pas d'être illustré. Il demande à être résolu en montrant pourquoi la réponse évidente est insuffisante et en ouvrant la voie à une réflexion dialectique.",
-          "conclusion": "Pas de problème explicite, pas de dissertation philosophique valable."
+          "type": "ATTENTION",
+          "titre": "Les trois pièges fatals de l’introduction",
+          "contenu": "1) Démarrer par « Depuis la nuit des temps... » ou « De nos jours... ». 2) Répondre « oui » ou « non » dès l’introduction, ce qui tue tout l’intérêt du développement. 3) Oublier de poser la question précise du sujet."
         }
       ],
-      "formules": [
-        "Problème = Tension entre deux thèses apparemment inconciliables mais fondées."
-      ]
+      "formules": []
     },
     {
-      "titre": "2. La structure de l'argumentation : thèse, antithèse, synthèse",
+      "titre": "2. Construire le développement dialectique, argumenter et conclure",
       "explication_complete": [
-        "Le développement de la dissertation obéit à une logique dialectique. La première partie expose généralement la thèse spontanée ou la position admise, en l'appuyant sur des arguments solides et des références conceptuelles précises.",
-        "La deuxième partie introduit l'antithèse : elle montre les limites de la première position, examine le revers de la médaille ou propose une objection fondamentale. Enfin, la troisième partie (synthèse ou dépassement) ne se contente pas d'un compromis mou, elle élève le débat vers un nouveau concept ou une solution plus profonde."
+        "Le développement d’une dissertation au Bac s’organise idéalement en trois parties progressives et équilibrées (et non en une simple juxtaposition « Oui / Non / Un peu des deux »). La première partie examine la thèse la plus spontanée ou la réponse immédiate, en la défendant avec le maximum de rigueur et de loyauté philosophique — on ne commence jamais par une caricature facile à démolir. La deuxième partie montre les insuffisances, les contradictions internes ou les objections décisives que rencontre cette première thèse, ce qui conduit à explorer la thèse opposée ou un autre point de vue plus profond. La troisième partie ne se contente pas d’un compromis mou (« ça dépend ») : elle opère un dépassement conceptuel (synthèse) en reformulant les termes du problème pour montrer à quelles conditions les deux exigences apparemment opposées s’articulent.",
+        "À l’intérieur de chaque grande partie, il convient de construire 2 ou 3 paragraphes argumentés rigoureusement structurés selon la méthode A.E.I.C. : 1) Affirmer une idée directrice claire en lien direct avec la question posée ; 2) Expliquer et démontrer conceptuellement cette idée en analysant ses causes et ses implications ; 3) Illustrer par un exemple concret précis (historique, scientifique, littéraire ou issu du contexte sénégalais et africain) et/ou mobiliser une référence philosophique maîtrisée ; 4) Conclure partiellement en rattachant le paragraphe à la problématique centrale.",
+        "Une règle d’or concerne l’usage des auteurs et des citations : un philosophe n’est jamais un argument d’autorité destiné à dispenser de réfléchir (« Comme dit Kant... donc c’est vrai »). L’auteur doit être convoqué comme un allié conceptuel qui éclaire un moment précis de votre propre raisonnement. Il vaut toujours mieux expliquer avec précision la thèse d’un auteur (par exemple le contrat social chez Rousseau ou le doute chez Descartes) dans ses propres mots que d’empiler cinq citations approximatives non analysées. De même, les transitions entre les parties (I -> II et II -> III) sont indispensables : elles font le bilan de l’acquis et formulent la question-objection qui justifie la suite.",
+        "Enfin, la conclusion (8 à 12 lignes) clôt véritablement l’enquête sans jamais introduire de nouvel argument inattendu. Elle comprend trois mouvements : 1) Un bilan synthétique et ordonné du chemin parcouru à travers les trois parties ; 2) Une réponse claire, assumée et nuancée à la problématique posée dans l’introduction ; 3) Éventuellement une ouverture sobre et pertinente vers un problème connexe du programme, qui ne doit jamais ressembler à une question artificielle ou hors-sujet."
       ],
       "encadres": [
         {
-          "type": "ATTENTION",
-          "titre": "Le piège de la juxtaposition",
-          "contenu": "Changer de partie ne signifie pas changer de sujet sans transition. Chaque partie doit découler logiquement de la précédente par un bilan et une transition explicite.",
-          "conclusion": "Le correcteur doit percevoir le fil conducteur de votre pensée du début à la fin."
+          "type": "REGLE",
+          "titre": "Structure d’un paragraphe argumenté (méthode A.E.I.C.)",
+          "contenu": "Idée directrice (lien avec le sujet) -> Explication conceptuelle et démonstration -> Illustration précise ou référence d’auteur analysée -> Mini-bilan rattaché à la problématique."
+        },
+        {
+          "type": "METHODE",
+          "titre": "Transformer un plan « Oui / Non » en plan progressif",
+          "contenu": "Au lieu de « I. Oui, la technique libère / II. Non, elle aliène / III. Elle libère et aliène à la fois », construisez : « I. La technique comme instrument d’émancipation matérielle / II. Les risques d’aliénation quand le moyen devient fin / III. L’éthique et la maîtrise politique comme conditions d’une technique véritablement libératrice »."
         }
-      ]
+      ],
+      "formules": []
     },
     {
-      "titre": "3. La rigueur du commentaire de texte philosophique",
+      "titre": "3. Le commentaire de texte philosophique : analyse interne et étude ordonnée",
       "explication_complete": [
-        "Le commentaire de texte n'est pas un résumé ni une suite de digressions personnelles à partir d'un mot du texte. Il s'agit d'expliquer un texte d'auteur en restituant sa thèse centrale, en analysant sa structure logique et en procédant à une évaluation critique.",
-        "L'explication exige une lecture linéaire et minutieuse. Chaque concept employé par l'auteur doit être interrogé dans son contexte textuel et théorique."
+        "Le commentaire de texte philosophique (troisième sujet au choix au Baccalauréat sénégalais) est souvent mal compris par les candidats qui le choisissent par défaut en pensant qu’il demande moins de connaissances. En réalité, c’est un exercice très exigeant qui requiert à la fois une lecture extrêmement précise, une grande rigueur logique et une solide culture philosophique pour la discussion finale. Avant toute rédaction, il faut lire le texte au moins trois fois crayon en main : souligner les connecteurs logiques (« car », « mais », « donc », « en effet », « cependant », « c’est pourquoi »), repérer les concepts clés, les oppositions, les exemples et les métaphores, et identifier les mouvements qui articulent l’argumentation.",
+        "De cette lecture préparatoire, le candidat dégage quatre éléments fondamentaux qui forment l’ossature de l’introduction : 1) Le thème (de quoi parle le texte ? ex. : le fondement de la justice) ; 2) Le problème philosophique auquel l’auteur répond implicitement ou explicitement (quelle question se pose-t-il ?) ; 3) La thèse défendue par l’auteur (la réponse précise qu’il apporte au problème) ; 4) La structure logique du texte (les deux ou trois mouvements successifs de son argumentation, délimités par les lignes ou les articulations logiques, sans jamais annoncer la critique dans le découpage interne).",
+        "La première grande phase du développement est l’étude ordonnée (ou explication linéaire suivie). Contrairement à la dissertation qui crée son propre plan, l’étude ordonnée suit fidèlement l’ordre des mouvements du texte. Son principe absolu est d’expliquer sans jamais paraphraser. Paraphraser consiste à redire la phrase de l’auteur avec des synonymes plats (« Ici l’auteur dit que... ») sans rien éclaircir. Expliquer philosophiquement consiste à répondre systématiquement à trois questions sur chaque idée importante : Que signifie exactement ce concept ? Pourquoi l’auteur affirme-t-il cela (quels sont ses présupposés et son raisonnement) ? Quel est le rôle de cet exemple, de cette image ou de ce connecteur dans la démonstration d’ensemble ?",
+        "Durant l’étude ordonnée, il faut citer brièvement les expressions décisives du texte entre guillemets pour ancrer chaque analyse dans la lettre du texte, élucider les allusions implicites (par exemple une critique cachée de Descartes ou des sophistes) et restituer la cohérence interne de la pensée de l’auteur avec bienveillance, avant même de songer à la discuter."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Les 4 éléments obligatoires de l’introduction du commentaire",
+          "contenu": "1) Situer l’auteur et l’œuvre (sobrement) et indiquer le thème. 2) Formuler le problème philosophique du texte. 3) Énoncer clairement la thèse de l’auteur. 4) Annoncer la structure logique (les mouvements du texte) qui guidera l’étude ordonnée."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Comment éviter le piège de la paraphrase ?",
+          "contenu": "Si votre phrase se contente de remplacer « liberté » par « le fait d’être libre » ou de répéter « l’auteur affirme que... », vous paraphrasez. Pour expliquer, définissez les concepts, explicitez les liens logiques (« car », « donc »), analysez le statut des exemples et montrez ce que l’auteur refuse implicitement."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "4. L’intérêt philosophique du texte, la gestion du temps (4h) et les critères du correcteur",
+      "explication_complete": [
+        "Au Baccalauréat sénégalais, l’énoncé du commentaire demande explicitement : « Dégagez l’intérêt philosophique de ce texte à partir de son étude ordonnée. » Après l’étude ordonnée, une deuxième phase essentielle du développement — reliée par une transition claire — est donc consacrée à l’évaluation critique (l’intérêt philosophique). Celle-ci comporte toujours deux volets complémentaires : d’abord l’intérêt positif (ou valeur de la thèse), qui montre en quoi la position de l’auteur est féconde, originale, éclairante pour l’histoire de la pensée et pertinente face aux enjeux contemporains ; ensuite l’examen critique (limites et confrontation), qui interroge les présupposés de l’auteur, relève d’éventuelles difficultés internes et confronte sa thèse à celle d’autres grands philosophes (par exemple confronter Descartes à Freud sur la conscience, ou Platon à Aristote sur l’art).",
+        "La conclusion du commentaire rappelle synthétiquement le problème et la thèse du texte, résume l’essentiel de sa portée et de ses limites dégagées dans la discussion, et souligne ce que cette lecture apporte durablement à la réflexion philosophique. Là encore, la critique doit toujours rester respectueuse, argumentée et centrée sur le problème exact du texte : il ne s’agit jamais de « donner raison » ou de « condamner » l’auteur de manière superficielle, ni de dériver vers une dissertation parallèle qui oublierait le texte.",
+        "La gestion rigoureuse des 4 heures de l’épreuve du Bac est un facteur déterminant de réussite. Une répartition optimale consiste à consacrer : 15 minutes au choix réfléchi du sujet (ne jamais se précipiter sur un sujet sans avoir vérifié qu’on en voit le problème) ; 1 heure au travail au brouillon (analyse approfondie, problématique, plan détaillé avec arguments, transitions et références, rédaction intégrale de l’introduction au brouillon) ; 2 heures 20 à la rédaction proprement dite au propre, en veillant à la clarté de la mise en page (sauter une ligne entre l’introduction, les grandes parties et la conclusion, faire des alinéas nets) ; enfin 25 minutes pour rédiger soigneusement la conclusion et relire intégralement la copie afin de corriger l’orthographe, la ponctuation et les maladresses d’expression.",
+        "Enfin, connaître la grille d’évaluation des correcteurs du Bac Sénégal permet de cibler précisément ce qui fait la différence : compréhension exacte du sujet ou du texte et absence de hors-sujet, qualité de la problématisation, cohérence et progressivité de l’argumentation, précision conceptuelle et usage pertinent des références philosophiques, et enfin maîtrise de la langue française. Une copie sobre, claire, rigoureusement problématisée et bien relue surpasse toujours une copie verbeuse remplie de formules obscures."
       ],
       "encadres": [
         {
           "type": "METHODE",
-          "titre": "Les étapes du commentaire",
-          "contenu": "1. Dégager l'intérêt philosophique du texte (thèse, problème, enjeu). 2. Expliquer le texte de manière ordonnée (mouvements du texte). 3. Formuler une critique objective et argumentée.",
-          "conclusion": "Le respect de la lettre du texte est la condition sine qua non de la réussite."
+          "titre": "Planification optimale des 4 heures au Bac Sénégal",
+          "contenu": "0h00–0h15 : Choix du sujet. 0h15–1h15 : Analyse au brouillon, problématique, plan détaillé + rédaction de l’introduction. 1h15–3h35 : Rédaction au propre (introduction, développement, transitions). 3h35–4h00 : Conclusion + relecture complète (orthographe, syntaxe, cohérence)."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Les deux temps de l’intérêt philosophique d’un texte",
+          "contenu": "Sur un texte de Rousseau sur la liberté civile : 1) Valeur / portée : Rousseau montre brillamment que la loi démocratique ne détruit pas la liberté mais la garantit contre la loi du plus fort. 2) Limites / confrontation : mais que devient la liberté de la minorité lorsque la « volonté générale » est invoquée par un pouvoir autoritaire (critique libérale de Benjamin Constant ou Tocqueville) ?"
         }
-      ]
+      ],
+      "formules": []
     }
   ],
   "exercices": [
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Analyse de sujet et formulation de problématique",
-      "enonce": "Soit le sujet suivant : 'La liberté consiste-t-elle à faire tout ce que l'on veut ?'. Rédigez l'introduction complète de ce sujet en respectant les trois étapes méthodologiques.",
+      "titre": "Problématiser trois sujets de dissertation du Bac",
+      "enonce": "Pour chacun des trois sujets suivants, identifiez les deux termes en tension et formulez en 3 à 4 lignes une problématique philosophique claire : (a) « Faut-il se méfier de l’imagination ? » ; (b) « La technique nous rend-elle plus libres ? » ; (c) « Peut-on être juste tout seul ? »",
       "corrige_etapes": [
-        "Étape 1 : Accroche partant de l'illusion commune selon laquelle la liberté serait l'absence de toute entrave.",
-        "Étape 2 : Définition de la liberté (autonomie vs arbitraire) et formulation du paradoxe : si la liberté est de faire tout ce que l'on veut, la loi et autrui deviennent des obstacles insupportables, menant au chaos.",
-        "Étape 3 : Annonce du plan articulé autour de l'illusion de la toute-puissance, de la nécessité de la règle pour fonder la vraie liberté, et du dépassement dans la soumission à la loi que l'on s'est prescrite."
+        "1. Sujet (a) : Tension entre imagination comme faculté d’illusion/erreur (Pascal, Descartes) et imagination comme moteur de la création artistique et de l’hypothèse scientifique (Kant, Bachelard). Problématique : L’imagination est-elle une puissance trompeuse dont la raison doit se défier pour accéder au vrai, ou constitue-t-elle au contraire une ressource indispensable à l’invention et à la liberté humaine ?",
+        "2. Sujet (b) : Tension entre la technique comme libération des contraintes naturelles (Descartes) et la technique comme nouvelle source de dépendance et d’aliénation (Marx, Heidegger). Problématique : Les outils techniques que l’homme crée pour s’émanciper de la nature assurent-ils véritablement sa liberté, ou finissent-ils par l’asservir à de nouvelles contraintes ?",
+        "3. Sujet (c) : Tension entre la justice comme vertu intérieure de l’âme (Platon, conscience morale) et la justice comme vertu essentiellement relationnelle et politique tournée vers autrui (Aristote, Rawls). Problématique : La justice peut-elle exister dans la solitude d’une conscience individuelle en accord avec elle-même, ou n’a-t-elle de sens réel que dans la relation équitable avec autrui au sein d’une communauté ?"
       ],
       "necessite_schema": false
     },
     {
       "numero": 2,
-      "type": "Approfondissement",
-      "titre": "Élaboration d'un plan détaillé",
-      "enonce": "Pour le sujet 'L'art est-il inutile ?', construisez un plan en trois parties avec pour chacune l'intitulé et l'idée directrice des arguments.",
+      "type": "Application",
+      "titre": "Corriger la paraphrase dans un commentaire de texte",
+      "enonce": "Soit la phrase de Rousseau (Du contrat social) : « L’obéissance à la loi qu’on s’est prescrite est liberté. » Un élève écrit : « Dans cette phrase, Rousseau dit que quand on obéit à une loi qu’on a écrite soi-même, on est libre. » Expliquez pourquoi cette phrase est une paraphrase et réécrivez un véritable paragraphe d’explication philosophique.",
       "corrige_etapes": [
-        "Partie 1 : L'art du côté de l'inutilité pratique (gratuité de l'œuvre, distinction entre le technique utile et l'esthétique pure).",
-        "Partie 2 : L'art comme utilité sociale et politique (engagement, éveil des consciences, catharsis, rôle dans la mémoire collective à Dakar ou ailleurs).",
-        "Partie 3 : Dépassement montrant que l'art possède une utilité supérieure : il révèle la vérité de l'homme et réconcilie l'esprit avec le monde."
+        "1. Diagnostic : la phrase de l’élève se contente de remplacer « prescrite » par « écrite » et « liberté » par « libre », sans dégager le paradoxe ni expliquer le concept d’autonomie.",
+        "2. Réécriture philosophique : Rousseau renverse ici la conception ordinaire qui oppose radicalement obéissance et liberté. Si obéir à la volonté arbitraire d’un maître est servitude, obéir à une loi universelle à l’élaboration de laquelle le citoyen participe rationnellement constitue la véritable liberté civile (autonomie).",
+        "3. En effet, suivre ses seules impulsions immédiates (« l’impulsion du seul appétit ») est un esclavage intérieur ; se soumettre à la loi commune rationnelle, c’est se gouverner soi-même et garantir l’égalité de tous."
       ],
       "necessite_schema": false
     },
     {
       "numero": 3,
-      "type": "Sujet_Examen",
-      "titre": "Rédaction d'un mouvement de texte en commentaire",
-      "enonce": "Dans le cadre d'un extrait de la 'Lettre à Ménécée' d'Épicure, expliquez comment l'auteur démontre que la mort n'est rien pour nous.",
+      "type": "Approfondissement",
+      "titre": "Construire une transition rigoureuse entre deux parties",
+      "enonce": "Sur le sujet « La vérité dépend-elle de nous ? », vous venez de montrer dans une Partie I que la vérité scientifique et historique s’impose objectivement à nous et ne dépend pas de nos désirs ni de nos opinions. Rédigez une transition de 5 à 6 lignes qui ouvre logiquement vers une Partie II consacrée au rôle actif du sujet dans la construction de la vérité.",
       "corrige_etapes": [
-        "Étape 1 : Identifier la thèse du texte (la crainte de la mort est absurde).",
-        "Étape 2 : Analyser l'argument physique et logique (quand nous sommes, la mort n'est pas ; quand la mort est, nous ne sommes plus).",
-        "Étape 3 : Conclure sur la visée thérapeutique de la philosophie épicurienne."
+        "1. Bilan de la Partie I : Il apparaît ainsi que la vérité ne saurait être réduite à une préférence subjective : elle suppose une objectivité qui résiste à nos caprices et s’impose à tout esprit rationnel.",
+        "2. Objection / déplacement : Cependant, affirmer que la vérité ne dépend pas de nos désirs signifie-t-il qu’elle nous soit donnée toute faite sans aucune intervention de l’esprit humain ?",
+        "3. Annonce de la Partie II : En réalité, loin d’être le simple reflet passif des choses, la vérité exige l’activité méthodique du sujet qui pose des questions, construit des concepts et élabore des preuves — de sorte qu’en un autre sens, la conquête du vrai dépend étroitement de notre effort rationnel."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Diagnostiquer les défauts d’une introduction médiocre",
+      "enonce": "Analysez cette introduction d’élève sur le sujet « Le travail n’est-il qu’une contrainte ? » et listez quatre défauts précis à corriger : « Depuis la nuit des temps, l’homme travaille pour survivre. Le travail est une activité fatigante et pénible. Donc oui, le travail est une contrainte comme le montre l’étymologie tripalium. Dans une première partie nous parlerons de Karl Marx, puis de Hegel et enfin de Nietzsche. »",
+      "corrige_etapes": [
+        "1. Accroche cliché : « Depuis la nuit des temps... » est une formule vide et passe-partout à proscrire absolument.",
+        "2. Absence de problématisation et réponse prématurée : l’élève répond « Donc oui » dès l’introduction au lieu de faire surgir la tension entre travail-contrainte et travail-émancipation.",
+        "3. Oubli du mot clé restrictif « ne... que » : le sujet demande si le travail n’est QUE contrainte, ce qui invite précisément à examiner ses autres dimensions (création, reconnaissance, humanisation).",
+        "4. Plan catalogue d’auteurs : annoncer « I. Marx, II. Hegel, III. Nietzsche » transforme la dissertation en récitation ; le plan doit annoncer des thèses et des idées, non des noms propres."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "Dissertation modèle BAC Sénégal : Peut-on renoncer à la vérité ?",
+      "enonce": "Sujet de dissertation (BAC L/S Sénégal) : « Peut-on renoncer à la vérité ? » Rédigez le corrigé complet illustrant toutes les exigences méthodologiques du Baccalauréat.",
+      "corrige_etapes": [
+        "INTRODUCTION — Accroche : À l’ère des réseaux sociaux où les rumeurs séduisantes circulent plus vite que les faits vérifiés, nombreux sont ceux qui semblent préférer des illusions rassurantes à des vérités dérangeantes. Définition et paradoxe : La vérité désigne l’accord de la pensée avec le réel ou la cohérence rigoureuse de la raison ; y renoncer signifierait abandonner délibérément son exigence pour lui préférer le mensonge, l’indifférence ou le relativisme. Or, si certaines vérités douloureuses ou difficiles d’accès nous tentent d’y renoncer, une vie humaine et une société juste peuvent-elles réellement se passer de tout rapport au vrai ? Problématique : Renoncer à la vérité est-il une option possible et parfois salutaire pour l’homme, ou constitue-t-il une impossibilité logique, morale et politique ? Annonce du plan : Nous verrons d’abord pourquoi l’homme est souvent tenté de renoncer à la vérité ; nous montrerons ensuite qu’un renoncement total au vrai est contradictoire et destructeur ; nous établirons enfin que loin de renoncer à la vérité, il faut apprendre à la chercher lucidement comme un horizon exigeant.",
+        "PARTIE I — Les raisons qui poussent l’homme à renoncer à la vérité : 1) L’obstacle épistémologique du scepticisme : face aux limites de nos sens et aux conflits des doctrines, le sceptique (Pyrrhon) renonce à atteindre une vérité absolue pour trouver la tranquillité de l’âme (ataraxie). 2) La tentation psychologique de l’illusion consolatrice : la vérité sur notre finitude, nos échecs ou nos responsabilités peut être douloureuse (Nietzsche : la vérité n’est pas toujours utile à la vie immédiate ; Pascal : le divertissement). 3) L’usage politique du mensonge : le sophiste ou le démagogue préfèrent l’efficacité persuasive à la vérité exigeante. Transition : Mais cette tentation fréquente prouve-t-elle que l’homme puisse réellement et durablement vivre en renonçant à toute vérité ?",
+        "PARTIE II — L’impossibilité logique, éthique et politique de renoncer à la vérité : 1) Contradiction logique du relativisme absolu (Platon, Théétète ; Descartes) : affirmer « il n’y a aucune vérité » prétend encore énoncer une vérité ; la pensée ne peut fonctionner sans la norme du vrai et du faux. 2) Exigence morale (Kant) : le mensonge détruit la confiance qui fonde toute promesse et toute dignité humaine ; renoncer au vrai, c’est ruiner le contrat moral. 3) Exigence politique et sociale (Hannah Arendt, Vérité et politique) : sans respect minimal des vérités de fait, la démocratie sombre dans la manipulation généralisée et la tyrannie. Transition : Dès lors, s’il est impossible de renoncer à la vérité, comment éviter que l’attachement au vrai ne dégénère en fanatisme dogmatique ?",
+        "PARTIE III — Chercher la vérité sans dogmatisme : la vérité comme horizon critique : 1) Distinguer renoncer au dogmatisme et renoncer à la vérité : la science moderne (Bachelard, Popper) renonce aux certitudes figées précisément par fidélité à la recherche du vrai, qui progresse par erreurs rectifiées. 2) En philosophie (Platon, Ménon ; Socrate), la vérité n’est pas une propriété qu’on possède avec arrogance, mais une quête partagée qui exige humilité, dialogue et courage intellectuel.",
+        "CONCLUSION — Bilan : S’il est humainement tentant de fuir des vérités inconfortables, le renoncement radical à la vérité se détruit lui-même sur les plans logique, moral et politique. Réponse finale : L’homme ne peut ni ne doit renoncer à la vérité ; il doit seulement renoncer à l’illusion dogmatique d’une vérité définitive et sans critique. Ouverture : Défendre l’esprit critique à l’école et dans la cité reste ainsi la meilleure garantie de notre liberté commune."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Commentaire modèle BAC Sénégal : Emmanuel Kant, Qu’est-ce que les Lumières ?",
+      "enonce": "Dégagez l’intérêt philosophique du texte suivant en procédant à son étude ordonnée : « Les Lumières, c’est la sortie de l’homme hors de l’état de minorité, dont il est lui-même responsable. La minorité est l’incapacité de se servir de son entendement sans la conduite d’un autre. On est soi-même responsable de cette minorité quand la cause tient non pas à une absence d’entendement, mais à une absence de décision et de courage de s’en servir sans la conduite d’un autre. Sapere aude ! Aie le courage de te servir de ton propre entendement ! Voilà la devise des Lumières. La paresse et la lâcheté sont les causes qui expliquent qu’un si grand nombre d’hommes [...] restent volontiers mineurs leur vie durant. » — Emmanuel Kant, Qu’est-ce que les Lumières ? (1784).",
+      "corrige_etapes": [
+        "INTRODUCTION — Présentation : Dans cet extrait célèbre de son opuscule Qu’est-ce que les Lumières ? (1784), Emmanuel Kant définit le sens philosophique de l’émancipation intellectuelle. Thème et problème : Pourquoi tant d’êtres humains, bien que doués de raison, demeurent-ils intellectuellement soumis à des autorités extérieures, et comment peuvent-ils accéder à l’autonomie de pensée ? Thèse de l’auteur : L’état de tutelle intellectuelle (la minorité) ne résulte pas d’un manque d’intelligence, mais d’un manque de courage et de décision ; les Lumières exigent d’oser penser par soi-même. Structure du texte : 1) Définition des Lumières comme sortie de la minorité volontaire ; 2) Analyse de la responsabilité morale de cette minorité et proclamation de la devise « Sapere aude ! » ; 3) Explication psychologique de la persistance de la servitude par la paresse et la lâcheté.",
+        "ÉTUDE ORDONNÉE — 1er mouvement (Lumières et minorité intellectuelle) : Kant emprunte au droit le terme de « minorité » (statut de l’enfant placé sous tuteur) pour le transposer sur le plan intellectuel : est mineur celui qui refuse d’utiliser son propre « entendement » (sa raison) sans un guide extérieur. Les Lumières ne sont pas une simple accumulation de connaissances, mais un acte de « sortie », c’est-à-dire une dynamique active d’émancipation.",
+        "ÉTUDE ORDONNÉE — 2e mouvement (Responsabilité et courage de penser) : Si cette minorité est fautive (« dont il est lui-même responsable »), c’est parce que tous les hommes disposent de la raison (en écho au « bon sens » de Descartes). Ce qui fait défaut, c’est la « décision » et le « courage ». D’où la devise empruntée au poète Horace, « Sapere aude ! » (« Ose savoir / aie le courage de te servir de ton propre entendement ») : penser par soi-même est un acte moral courageux.",
+        "ÉTUDE ORDONNÉE — 3e mouvement (Paresse et lâcheté) : Kant identifie deux ressorts affectifs de la servitude volontaire : la « paresse » (il est tellement confortable qu’un livre, un directeur de conscience ou un gourou pense à notre place) et la « lâcheté » (la peur de se tromper, de déplaire ou d’assumer ses responsabilités).",
+        "INTÉRÊT PHILOSOPHIQUE ET DISCUSSION — Portée : Ce texte fonde l’idéal moderne de l’autonomie critique, au cœur de la philosophie, de l’éducation et de la citoyenneté démocratique ; il garde une actualité brûlante face à la passivité devant les rumeurs numériques ou les algorithmes. Limites et confrontation : Kant n’exagère-t-il pas la seule responsabilité individuelle ? Karl Marx et Pierre Bourdieu montrent que l’émancipation intellectuelle dépend aussi de conditions matérielles, économiques et sociales (accès à l’instruction, liberté de la presse, lutte contre la pauvreté). De plus, penser par soi-même ne signifie pas rejeter tout maître ou toute tradition : comme le rappelle Aristote ou la tradition éducative, on apprend d’abord à penser avec les autres avant de pouvoir penser seul.",
+        "CONCLUSION — En liant la raison au courage moral, Kant rappelle que la liberté de pensée n’est jamais acquise une fois pour toutes : elle est une conquête quotidienne contre notre propre paresse et contre toutes les formes de tutelle."
       ],
       "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "Quelle est la première étape indispensable d'une dissertation philosophique ?",
+      "question": "Combien de temps dure l’épreuve de philosophie au Baccalauréat sénégalais (séries L et S) ?",
       "options": [
-        "Donner son avis personnel dès la première ligne",
-        "Analyser les termes du sujet pour dégager le problème",
-        "Citer au moins trois philosophes grecs",
-        "Recopier l'énoncé en entier"
+        "2 heures.",
+        "3 heures.",
+        "4 heures.",
+        "5 heures."
       ],
-      "correctIndex": 1,
-      "explanation": "L'analyse du sujet et la problématisation permettent d'éviter le hors-sujet et de justifier toute la suite de la réflexion."
+      "correctIndex": 2,
+      "explanation": "L’épreuve de philosophie au Baccalauréat dure 4 heures, durant lesquelles le candidat traite un sujet au choix parmi deux dissertations et un commentaire de texte."
     },
     {
-      "question": "Dans un plan dialectique classique, que fait la deuxième partie ?",
+      "question": "En quoi consiste réellement la problématisation d’un sujet de dissertation ?",
       "options": [
-        "Elle répète la première partie en d'autres termes",
-        "Elle propose une antithèse ou montre les limites de la première thèse",
-        "Elle conclue définitivement le devoir sans transition",
-        "Elle présente une biographie de l'auteur"
+        "Répéter la question du sujet en changeant deux mots.",
+        "Mettre au jour la tension ou le paradoxe qui rend toute réponse immédiate insuffisante.",
+        "Donner directement son opinion personnelle dès la première ligne.",
+        "Citer un maximum de dates historiques."
       ],
       "correctIndex": 1,
-      "explanation": "La deuxième partie introduit la contradiction ou les limites de la thèse initiale pour faire progresser la réflexion."
+      "explanation": "Problématiser, c’est faire apparaître l’obstacle conceptuel ou la contradiction féconde qui justifie une enquête philosophique."
     },
     {
-      "question": "Le commentaire de texte philosophique autorise-t-il la critique de l'auteur ?",
+      "question": "Quelle formule d’accroche est strictement déconseillée en début d’introduction ?",
       "options": [
-        "Non, il faut toujours encenser l'auteur",
-        "Oui, à condition qu'elle soit argumentée et respectueuse",
-        "Oui, en insultant la pensée de l'auteur",
-        "Non, la critique est réservée à la dissertation"
+        "Un constat précis tiré de l’expérience humaine ou de l’actualité culturelle.",
+        "Une formule vague et cliché telle que « Depuis la nuit des temps, les hommes... ».",
+        "Un paradoxe issu du sens commun.",
+        "Un exemple concret qui conduit directement au thème du sujet."
       ],
       "correctIndex": 1,
-      "explanation": "La critique (ou discussion) est un moment fort du commentaire, montrant que l'élève s'approprie le texte de manière philosophique."
+      "explanation": "Les formules creuses (« De tout temps... », « Depuis l’aube de l’humanité... ») n’apportent aucune analyse philosophique et indisposent le correcteur."
     },
     {
-      "question": "Qu'est-ce qu'une référence philosophique pertinente ?",
+      "question": "Quelle fonction doit remplir la troisième partie d’une dissertation dialectique ?",
       "options": [
-        "Une citation mémorisée sans lien avec le sujet",
-        "Un concept ou une doctrine d'auteur clairement rattaché à l'argumentation",
-        "Le titre d'un roman policier",
-        "Une date historique précise"
+        "Dire simplement « ça dépend des cas » sans trancher.",
+        "Opérer un dépassement conceptuel en reformulant les conditions qui articulent les thèses examinées.",
+        "Répéter exactement les mêmes arguments que la première partie.",
+        "Présenter un nouveau sujet hors programme."
       ],
       "correctIndex": 1,
-      "explanation": "Les auteurs et concepts doivent servir d'outils d'argumentation et non de simple décor ornemental."
+      "explanation": "La troisième partie dépasse l’opposition figée des deux premières parties en clarifiant le niveau conceptuel qui résout la tension."
+    },
+    {
+      "question": "Dans une dissertation, comment doit-on mobiliser une référence à un philosophe ?",
+      "options": [
+        "Comme un argument d’autorité qui dispense d’expliquer.",
+        "Pour éclairer, fonder ou discuter un moment précis de sa propre argumentation.",
+        "En consacrant une partie entière à la biographie de chaque auteur.",
+        "En citant des phrases en latin sans jamais les traduire ni les expliquer."
+      ],
+      "correctIndex": 1,
+      "explanation": "Les références philosophiques sont au service du problème traité et doivent toujours être expliquées et intégrées au raisonnement."
+    },
+    {
+      "question": "Que doit absolument éviter la conclusion d’une dissertation ?",
+      "options": [
+        "De faire un bilan ordonné du parcours.",
+        "D’apporter une réponse claire et nuancée à la problématique.",
+        "D’introduire un nouvel argument majeur non traité dans le développement.",
+        "De proposer une ouverture sobre et pertinente."
+      ],
+      "correctIndex": 2,
+      "explanation": "La conclusion clôt le raisonnement ; tout argument essentiel doit figurer dans le développement."
+    },
+    {
+      "question": "Quels quatre éléments doivent impérativement apparaître dans l’introduction d’un commentaire de texte philosophique ?",
+      "options": [
+        "Biographie longue, résumé du livre entier, opinion personnelle, ouverture.",
+        "Thème, problème, thèse de l’auteur et structure logique du texte.",
+        "Liste de synonymes, date de naissance de l’auteur, trois citations, conclusion.",
+        "Critique immédiate de l’auteur, hors-texte, plan dialectique, bilan."
+      ],
+      "correctIndex": 1,
+      "explanation": "L’introduction du commentaire pose les quatre repères indispensables : thème, problème, thèse et structure logique."
+    },
+    {
+      "question": "Qu’est-ce que la paraphrase, défaut majeur du commentaire de texte ?",
+      "options": [
+        "Expliquer les concepts implicites et les liens logiques du texte.",
+        "Redire platement ce que dit l’auteur avec des synonymes sans rien analyser ni démontrer.",
+        "Citer une courte expression du texte entre guillemets pour la commenter.",
+        "Confronter la thèse du texte à un autre philosophe dans la discussion."
+      ],
+      "correctIndex": 1,
+      "explanation": "La paraphrase répète le texte au lieu d’en dégager le sens profond, les enjeux conceptuels et la logique argumentative."
+    },
+    {
+      "question": "Dans un commentaire de texte au Bac Sénégal, que comprend la partie « intérêt philosophique » ?",
+      "options": [
+        "Uniquement des critiques négatives pour montrer que l’auteur a tort.",
+        "La mise en valeur de la portée/fécondité de la thèse, suivie de l’examen de ses limites et de confrontations avec d’autres penseurs.",
+        "La recopie mot à mot du texte commenté.",
+        "Une liste de dates historiques sans lien avec le problème."
+      ],
+      "correctIndex": 1,
+      "explanation": "L’intérêt philosophique évalue de manière équilibrée la richesse de la pensée de l’auteur puis ses limites ou prolongements critiques."
+    },
+    {
+      "question": "Pourquoi faut-il analyser attentivement les mots restrictifs comme « ne... que », « toujours » ou « suffit-il » dans un sujet ?",
+      "options": [
+        "Parce qu’ils sont décoratifs et peuvent être ignorés.",
+        "Parce qu’ils orientent directement le problème philosophique et évitent le hors-sujet.",
+        "Parce qu’ils indiquent toujours qu’il faut répondre « non » dès l’introduction.",
+        "Parce qu’ils concernent uniquement les sujets d’esthétique."
+      ],
+      "correctIndex": 1,
+      "explanation": "Un sujet comme « Le travail n’est-il qu’une contrainte ? » ne demande pas seulement si le travail contraint, mais si cette dimension épuise toute sa nature."
+    },
+    {
+      "question": "Quelle durée approximative est recommandée pour le travail préparatoire au brouillon lors d’une épreuve de 4 heures ?",
+      "options": [
+        "5 minutes pour commencer vite à écrire.",
+        "Environ 1 heure (analyse, problématique, plan détaillé et brouillon d’introduction).",
+        "3 heures au brouillon et 1 heure pour recopier.",
+        "Aucun brouillon n’est nécessaire."
+      ],
+      "correctIndex": 1,
+      "explanation": "Consacrer environ une heure à un brouillon structuré évite les hors-sujets, les répétitions et les pannes en cours de rédaction."
+    },
+    {
+      "question": "À quoi servent principalement les connecteurs logiques (« car », « or », « mais », « donc ») dans la lecture d’un texte philosophique ?",
+      "options": [
+        "À compter le nombre de lignes du texte.",
+        "À repérer les articulations du raisonnement et à découper rigoureusement la structure logique du texte.",
+        "À deviner la biographie de l’auteur.",
+        "À remplacer l’analyse des concepts."
+      ],
+      "correctIndex": 1,
+      "explanation": "Les connecteurs révèlent l’architecture argumentative du texte (cause, objection, conséquence, concession)."
     }
   ],
   "fiche_memo": [
-    "La dissertation évalue la capacité à problématiser et argumenter de manière autonome.",
-    "L'introduction comporte obligatoirement l'accroche, la définition/problématique et l'annonce du plan.",
-    "Le plan dialectique s'articule idéalement en trois mouvements : thèse, antithèse, synthèse.",
-    "Le commentaire de texte exige l'explication linéaire et l'analyse de la structure logique.",
-    "Le hors-sujet guette celui qui confond notion philosophique et simple fait divers ou opinion commune.",
-    "La rigueur conceptuelle prime sur le style lyrique ou rhétorique."
+    "Épreuve BAC Sénégal (4h) : au choix 2 dissertations ou 1 commentaire de texte ; consacrer ~15 min au choix, ~1h au brouillon, ~2h20 à la rédaction, ~25 min à la conclusion et relecture.",
+    "Dissertation — Introduction en 4 temps : Accroche pertinente -> Analyse des termes et paradoxe -> Problématique explicite -> Annonce fluide du plan (jamais de réponse dès l’introduction).",
+    "Dissertation — Plan progressif en 3 parties : Thèse examinée avec rigueur -> Limites et objection approfondie -> Dépassement conceptuel (synthèse, jamais un compromis mou).",
+    "Paragraphe argumenté (A.E.I.C.) : Idée directrice -> Explication conceptuelle -> Illustration précise ou auteur analysé -> Mini-bilan relié au sujet.",
+    "Transitions indispensables : bilan de l’acquis de la partie achevée + objection qui rend nécessaire la partie suivante.",
+    "Commentaire de texte — Introduction en 4 temps : Thème (et brève situation) -> Problème -> Thèse de l’auteur -> Structure logique du texte.",
+    "Commentaire de texte — Développement en 2 temps : 1) Étude ordonnée fidèle aux mouvements du texte (zéro paraphrase) ; 2) Intérêt philosophique (portée positive + limites et confrontations).",
+    "Fautes éliminatoires à éviter : hors-sujet, récitation de cours plaquée, catalogue d’auteurs sans lien, paraphrase, absence de problématique et copie non relue."
   ],
   "lexique": [
     {
       "terme": "Problématisation",
-      "definition": "Action de transformer une question en un problème philosophique complexe révélant une contradiction."
+      "definition": "Opération centrale de la philosophie consistant à mettre au jour la tension, le paradoxe ou la contradiction qui rend une question véritablement difficile et digne d’examen."
     },
     {
-      "terme": "Dialectique",
-      "definition": "Mouvement de la pensée qui progresse par confrontation de thèses contraires pour atteindre une vérité supérieure."
+      "terme": "Présupposé",
+      "definition": "Idée implicite admise sans être dite dans l’énoncé d’un sujet, que le candidat doit dégager et interroger de façon critique."
     },
     {
-      "terme": "Thèse",
-      "definition": "Position ou opinion soutenue et argumentée par un auteur ou par l'élève dans une partie."
+      "terme": "Plan dialectique",
+      "definition": "Progression argumentative en trois moments (thèse, examen des limites / antithèse, dépassement synthétique) qui fait avancer la résolution du problème."
     },
     {
-      "terme": "Antithèse",
-      "definition": "Thèse opposée à la première, introduite pour nuancer ou contredire la position initiale."
+      "terme": "Transition",
+      "definition": "Court paragraphe reliant deux grandes parties en dressant le bilan de la première et en formulant l’objection qui ouvre la seconde."
+    },
+    {
+      "terme": "Thèse (d’un texte)",
+      "definition": "Réponse centrale et précise que l’auteur d’un texte philosophique défend face au problème qu’il examine."
+    },
+    {
+      "terme": "Étude ordonnée",
+      "definition": "Première grande étape du commentaire au Bac Sénégal consistant à expliquer rigoureusement les mouvements successifs du texte selon sa propre logique interne."
     },
     {
       "terme": "Paraphrase",
-      "definition": "Défaut consistant à répéter le texte ou le sujet avec d'autres mots sans apporter d'explication conceptuelle."
+      "definition": "Défaut méthodologique consistant à répéter le texte avec d’autres mots sans en expliquer les concepts, les raisons ni les enjeux."
+    },
+    {
+      "terme": "Intérêt philosophique",
+      "definition": "Phase critique du commentaire évaluant d’abord la valeur et la fécondité de la thèse de l’auteur, puis ses limites à la lumière d’autres pensées."
+    },
+    {
+      "terme": "Argument d’autorité",
+      "definition": "Erreur logique consistant à invoquer le nom d’un philosophe célèbre pour imposer une idée sans la démontrer rationnellement."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Introduction Dissertation",
+      "front": "Quels sont les quatre moments obligatoires d’une introduction de dissertation au Bac ?",
+      "back": "1) Accroche pertinente ; 2) Définition des termes clés et mise au jour du paradoxe ; 3) Formulation de la problématique ; 4) Annonce fluide du plan."
+    },
+    {
+      "tag": "Paragraphe",
+      "front": "Que signifie la méthode A.E.I.C. pour rédiger un paragraphe argumenté ?",
+      "back": "Affirmer une idée directrice -> Expliquer conceptuellement -> Illustrer par un exemple ou un auteur analysé -> Conclure en reliant à la problématique."
+    },
+    {
+      "tag": "Commentaire",
+      "front": "Quels quatre repères doivent figurer dans l’introduction d’un commentaire de texte ?",
+      "back": "Le thème, le problème philosophique, la thèse de l’auteur et la structure logique (les mouvements du texte)."
+    },
+    {
+      "tag": "Anti-paraphrase",
+      "front": "Comment passer de la paraphrase à une vraie explication de texte ?",
+      "back": "En définissant les concepts clés, en explicitant les connecteurs logiques (pourquoi l’auteur dit cela), en analysant le rôle des exemples et en dégageant ce que l’auteur critique implicitement."
+    },
+    {
+      "tag": "Intérêt philosophique",
+      "front": "Quels sont les deux volets de l’intérêt philosophique dans un commentaire au Bac Sénégal ?",
+      "back": "1) La valeur et l’actualité féconde de la thèse de l’auteur ; 2) L’examen critique de ses limites et sa confrontation avec d’autres philosophes."
+    },
+    {
+      "tag": "Gestion du temps",
+      "front": "Comment répartir efficacement les 4 heures de l’épreuve de philosophie au Bac ?",
+      "back": "15 min pour choisir le sujet, 1h pour le brouillon (analyse, plan, intro), 2h20 pour la rédaction au propre, et 25 min pour la conclusion et la relecture."
     }
   ],
   "metadata_future": {
     "wolof_pret": false
-  },
-  "partie": "Méthodologie",
-  "resume_court": "Ce chapitre détaille les exigences méthodologiques de la dissertation et du commentaire de texte philosophique pour l'examen du Baccalauréat."
+  }
 }

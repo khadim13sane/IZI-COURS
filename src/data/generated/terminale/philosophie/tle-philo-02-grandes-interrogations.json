@@ -6,83 +6,140 @@
   "numero_chapitre": 2,
   "titre_chapitre": "Les grandes interrogations philosophiques",
   "duree_heures": 4,
+  "partie": "Domaine I — La réflexion philosophique",
+  "resume_court": "Exploration systématique des grands domaines du questionnement philosophique à partir des quatre questions d’Emmanuel Kant : métaphysique et ontologie, théorie de la connaissance, morale et liberté, philosophie politique et esthétique, unifiées par la question anthropologique : « Qu’est-ce que l’homme ? ».",
   "objectifs_pedagogiques": [
-    "Formuler les quatre questions fondamentales résumées par Emmanuel Kant",
-    "Relier chaque interrogation au domaine philosophique correspondant",
-    "Comprendre l'unité anthropologique du questionnement philosophique",
-    "Analyser la portée de la condition humaine à travers le questionnement"
+    "Articuler les quatre questions fondamentales formulées par Kant dans sa Logique",
+    "Distinguer les grands domaines de la philosophie : métaphysique, épistémologie, éthique, politique et esthétique",
+    "Expliquer l’opposition entre rationalisme et empirisme sur l’origine et les limites de la connaissance",
+    "Analyser le lien entre liberté, responsabilité morale et recherche du sens de l’existence",
+    "Mobiliser les grandes problématiques (être, connaître, agir, espérer) dans les exercices du BAC"
   ],
   "prerequis": [
-    "Notion générale de philosophie",
-    "Distinction entre mythe, science et philosophie",
-    "Premières notions sur l'homme et la conscience"
+    "Avoir assimilé la spécificité du questionnement philosophique (Chapitre 1)",
+    "Distinguer un jugement de fait (ce qui est) d’un jugement de valeur (ce qui doit être)",
+    "Connaître les notions élémentaires de raison, expérience et liberté"
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Selon Emmanuel Kant, à quelle question ultime se ramènent les trois questions « Que puis-je savoir ? », « Que dois-je faire ? » et « Que m’est-il permis d’espérer ? » ?",
+      "options": [
+        "Comment devenir riche ?",
+        "Qu’est-ce que l’homme ?",
+        "Quelle est la vitesse de la lumière ?",
+        "Comment gouverner par la force ?"
+      ],
+      "correctIndex": 1,
+      "explanation": "Dans son cours de Logique (1800), Kant explique que les trois premières questions (métaphysique, morale, religion) se rapportent toutes à la quatrième : « Qu’est-ce que l’homme ? » (anthropologie)."
+    },
+    {
+      "question": "Quelle branche de la philosophie étudie l’être en tant qu’être et les principes premiers au-delà de l’expérience sensible ?",
+      "options": [
+        "L’esthétique",
+        "La métaphysique (et l’ontologie)",
+        "La linguistique",
+        "L’économie politique"
+      ],
+      "correctIndex": 1,
+      "explanation": "La métaphysique (mot issu du classement des œuvres d’Aristote « après la physique ») et l’ontologie (science de l’être) interrogent les réalités ultimes : l’être, le néant, l’âme, Dieu, la liberté."
+    },
+    {
+      "question": "Quelle thèse définit l’empirisme en théorie de la connaissance ?",
+      "options": [
+        "Toutes nos idées sont innées dès la naissance",
+        "Toutes nos connaissances proviennent originairement de l’expérience sensible",
+        "La raison seule suffit à connaître les lois de la nature sans observer le monde",
+        "Aucune connaissance n’est possible"
+      ],
+      "correctIndex": 1,
+      "explanation": "Pour les empiristes (John Locke, David Hume), l’esprit est à la naissance une « table rase » (tabula rasa) sur laquelle l’expérience sensible inscrit progressivement nos idées."
+    }
   ],
   "sections": [
     {
-      "titre": "1. Les quatre questions kantiennes et leurs domaines philosophiques",
+      "titre": "1. La question de l’être et du sens : métaphysique et ontologie",
       "explication_complete": [
-        "Dans sa Logique, Emmanuel Kant résume toute la tâche et l'ambition de la philosophie en quatre interrogations fondamentales : Que puis-je savoir ? Que dois-je faire ? Que m'est-il permis d'espérer ? Qu'est-ce que l'homme ?",
-        "La première question, Que puis-je savoir ?, relève de la gnoséologie et de l'épistémologie. Elle intercepte les limites de l'entendement humain, la valeur de la connaissance scientifique et la distinction entre le phénomène et le noumène. Il s'agit de déterminer ce que l'esprit humain peut légitimement connaître sans sombrer dans le dogmatisme ou le scepticisme absolu.",
-        "La deuxième question, Que dois-je faire ?, introduit le domaine de l'éthique et de la morale. Elle pose la question de l'action juste, de la liberté et du devoir. L'homme n'est pas seulement un être contemplatif ; il est un agent moral qui doit orienter sa volonté selon des principes universels, comme l'exprime l'impératif catégorique kantien.",
-        "La troisième question, Que m'est-il permis d'espérer ?, explore la métaphysique et la religion. Elle touche aux aspirations ultimes de l'homme, au sens de l'histoire, à l'immortalité de l'âme et à l'existence de Dieu. Cette espérance n'est pas une simple illusion, mais un postulat de la raison pratique qui donne un horizon à l'effort moral.",
-        "Enfin, la quatrième question, Qu'est-ce que l'homme ?, englobe et synthétise les trois précédentes. Kant affirme explicitement que l'on pourrait tout ramener à cette anthropologie philosophique, car les trois premières questions se rapportent à la dernière."
+        "La plus vertigineuse des interrogations philosophiques porte sur l’être lui-même. Leibniz la formule en une phrase célèbre dans les Principes de la nature et de la grâce (1714) : « Pourquoi y a-t-il quelque chose plutôt que rien ? » Cette question fonde la métaphysique — littéralement ce qui vient « après la physique » (ta meta ta physika) dans le classement des traités d’Aristote — et l’ontologie, définie par Aristote comme la science de « l’être en tant qu’être ». Alors que les sciences particulières étudient tel ou tel type d’étant (le vivant, la matière, le nombre), l’ontologie demande ce que signifie exister, distinguer l’être de l’apparence, le permanent du changeant.",
+        "Dès l’Antiquité grecque, cette interrogation engendre une opposition structurante entre Héraclite d’Éphèse et Parménide d’Élée. Pour Héraclite, tout est devenir perpétuel et conflit des contraires (« On ne se baigne jamais deux fois dans le même fleuve »). Pour Parménide au contraire, le changement est une illusion des sens : seul l’Être est, immuable, un et éternel, tandis que le non-être n’est pas. Platon résout cette tension par sa théorie des deux mondes (République, VI-VII) : le monde sensible, soumis au devenir et à la corruption, n’est que le reflet imparfait du monde intelligible des Idées (ou Formes éternelles : le Beau en soi, le Juste en soi, le Bien).",
+        "Au fil de l’histoire, la métaphysique a également interrogé l’existence de Dieu, l’immortalité de l’âme et la finalité de l’univers. Mais à l’époque moderne, Emmanuel Kant, dans la Critique de la raison pure (1781), met en lumière la crise de la métaphysique dogmatique : la raison humaine est naturellement poussée à poser des questions métaphysiques (le monde a-t-il un commencement ? L’âme est-elle immortelle ?), mais elle ne peut y répondre scientifiquement parce que toute connaissance objective exige une intuition sensible. Dieu, l’âme et la liberté ne sont donc pas des objets de savoir démonstratif, mais des « Idées de la raison » et des postulats de la raison pratique (morale).",
+        "Au XXe siècle, l’interrogation sur l’être se renouvelle avec l’existentialisme. Martin Heidegger (Être et Temps, 1927) souligne que l’homme (Dasein) est l’unique étant pour lequel il y va en son être de cet être même. Jean-Paul Sartre (L’Existentialisme est un humanisme, 1946) renverse la métaphysique classique en affirmant que, chez l’homme, « l’existence précède l’essence » : contrairement à un coupe-papier fabriqué selon un plan préalable, l’homme existe d’abord, se rencontre dans le monde et se définit ensuite librement par ses actes."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "La synthèse anthropologique de Kant",
-          "contenu": "Les quatre questions kantiennes ne sont pas juxtaposées : elles convergent vers l'unité de la subjectivité humaine, faisant de l'homme le carrefour de la connaissance, de l'action et de l'espérance."
-        },
-        {
-          "type": "EXEMPLE_RESOLU",
-          "titre": "Application de la question morale",
-          "contenu": "Face à un dilemme éthique dans la vie publique ou professionnelle à Dakar, la question 'Que dois-je faire ?' exige de s'élever au-dessus de l'intérêt particulier pour agir selon une maxime universalisable."
-        }
-      ],
-      "formules": [
-        "Que puis-je savoir ? -> Épistémologie",
-        "Que dois-je faire ? -> Éthique",
-        "Que m'est-il permis d'espérer ? -> Métaphysique / Religion",
-        "Qu'est-ce que l'homme ? -> Anthropologie"
-      ]
-    },
-    {
-      "titre": "2. L'être humain comme être de question",
-      "explication_complete": [
-        "Contrairement à l'animal qui est rivé à son milieu immédiat et dont les instincts commandent l'existence sans contestation, l'homme se caractérise par sa capacité à suspendre l'évidence. C'est ce que les Grecs appelaient l'étonnement (thaumazein), point de départ de toute philosophie selon Platon et Aristote.",
-        "Être un être de question, c'est refuser l'immédiateté du monde. L'homme est cet être qui se sépare de soi et du monde pour se poser en face de lui-même. C'est cette distance critique qui fonde la conscience et la liberté. Poser des questions, c'est reconnaître son inachèvement fondamental.",
-        "Cette condition questionnante se manifeste dans toutes les sphères de la culture : l'art, la science, la politique et la religion. Chaque civilisation sénégalaise et africaine, à travers ses traditions orales, ses sagesses et ses mythes, a formulé ses propres réponses aux énigmes de la mort, du destin et de l'ordre social.",
-        "Ainsi, le questionnement philosophique n'est pas un luxe abstrait réservé à une élite érudite, mais l'expression même de la dignité humaine. Interroger, c'est exister consciemment."
-      ],
-      "encadres": [
-        {
-          "type": "METHODE",
-          "titre": "Analyser une citation sur l'étonnement",
-          "contenu": "Pour disserter sur 'L'étonnement est l'origine de la philosophie', il faut montrer en quoi cet étonnement n'est pas de la simple curiosité, mais une rupture avec l'utilitaire et le dogmatisme."
+          "titre": "Distinction : Essence et Existence",
+          "contenu": "L’essence répond à la question « qu’est-ce que c’est ? » (la définition, la nature propre d’une chose). L’existence répond à la question « est-ce que cela est ? » (le fait brut d’être présent dans le réel). Pour Sartre, l’homme n’a pas d’essence prédéfinie : il se fait par ses choix."
         },
         {
           "type": "ATTENTION",
-          "titre": "Piège fréquent dans la dissertation",
-          "contenu": "Ne pas confondre 'poser des questions' au sens vulgaire (interroger quelqu'un pour obtenir une information) et le questionnement philosophique qui vise le sens ultime de l'existence."
+          "titre": "Kant ne détruit pas la métaphysique",
+          "contenu": "Attention à un contresens fréquent au BAC : Kant ne dit pas que Dieu ou la liberté n’existent pas. Il démontre simplement qu’on ne peut ni prouver ni réfuter scientifiquement leur existence, ce qui « laisse une place à la foi » et à la responsabilité morale."
         }
       ],
-      "formules": [
-        "Conscience + Distance critique = Questionnement philosophique"
-      ]
+      "formules": []
     },
     {
-      "titre": "3. L'unité et la diversité des interrogations philosophiques",
+      "titre": "2. « Que puis-je savoir ? » : vérité, raison et expérience",
       "explication_complete": [
-        "Bien que les questions philosophiques soient universelles et traversent l'histoire humaine depuis les Présocratiques jusqu'aux contemporains, leurs modalités d'expression varient selon les époques et les contextes culturels.",
-        "L'unité du questionnement tient à la permanence des invariants de la condition humaine : la finitude, la recherche de la vérité, le désir de justice et la conscience du temps. Qu'il s'agisse de Socrate sur l'agora d'Athènes ou d'un penseur africain contemporain s'interrogeant sur la mondialisation, la structure de la quête reste identique.",
-        "Cependant, la diversité historique et géographique enrichit la philosophie. Les traditions philosophiques négro-africaines, par exemple, ont souvent insisté sur l'ontologie de la force vitale et la relation communautaire (le 'nous' avant le 'je' cartésien), montrant que la question de l'homme ('Qu'est-ce que l'homme ?') reçoit des inflexions culturelles singulières sans perdre son universalité.",
-        "Cette dialectique entre l'universel et le particulier garantit que la philosophie demeure vivante, ancrée dans les réalités de son temps tout en visant l'intemporel."
+        "La deuxième grande interrogation philosophique porte sur la connaissance (gnoséologie et épistémologie) : comment savons-nous que ce que nous croyons vrai l’est réellement ? Quels sont l’origine, les critères et les limites du savoir humain ? Cette question naît de l’expérience banale de l’erreur et de l’illusion : nos sens nous trompent (un bâton plongé dans l’eau paraît brisé) et nos raisonnements peuvent être biaisés. La vérité se définit classiquement comme l’adéquation de l’esprit et de la chose (adaequatio rei et intellectus), mais encore faut-il savoir par quelle faculté atteindre cet accord.",
+        "Deux grands courants modernes s’affrontent sur l’origine de nos connaissances : le rationalisme et l’empirisme. Le rationalisme (Platon, Descartes, Spinoza, Leibniz) soutient que la raison est la source principale et le juge ultime de la vérité. Dans les Méditations métaphysiques (1641), Descartes montre à travers l’analyse du morceau de cire que ce ne sont pas nos yeux ni nos mains qui connaissent la cire (dont la couleur, l’odeur et la forme changent près du feu), mais une « inspection de l’esprit ». Il affirme en outre l’existence d’idées innées (l’idée de l’infini, de Dieu, les principes mathématiques).",
+        "À l’opposé, l’empirisme (John Locke, George Berkeley, David Hume) récuse les idées innées. Dans l’Essai sur l’entendement humain (1690), Locke compare l’esprit à la naissance à une feuille blanche (tabula rasa) : rien n’est dans l’intellect qui n’ait d’abord été dans les sens. David Hume pousse l’empirisme jusqu’au scepticisme modéré dans l’Enquête sur l’entendement humain (1748) : nous ne percevons jamais un lien de causalité nécessaire entre deux événements, mais seulement leur succession habituelle (le soleil s’est toujours levé, donc l’habitude nous fait croire qu’il se lèvera demain).",
+        "Emmanuel Kant opère la synthèse décisive de ce débat par sa « révolution copernicienne » (Critique de la raison pure, 1781) : la connaissance résulte de la collaboration indissociable de la sensibilité (qui reçoit les données de l’expérience dans les formes de l’espace et du temps) et de l’entendement (qui les organise grâce à ses catégories, comme la causalité). Comme le résume sa formule célèbre : « Des pensées sans contenu sont vides, des intuitions sans concepts sont aveugles. » Ce faisant, Kant fixe aussi une limite : nous connaissons les phénomènes (les choses telles qu’elles nous apparaissent), jamais les noumènes (les choses en soi)."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "Universalisme et enracinement",
-          "contenu": "La philosophie authentique articule toujours un enracinement culturel local et une prétention à la validité universelle."
+          "titre": "Rationalisme, Empirisme et Criticisme kantien",
+          "contenu": "Rationalisme (Descartes) : la raison et les idées innées fondent la certitude. Empirisme (Locke, Hume) : toute connaissance dérive de l’expérience sensible. Criticisme (Kant) : toute connaissance commence avec l’expérience, mais ne dérive pas toute de l’expérience ; sensibilité et entendement sont inséparables."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Le morceau de cire de Descartes (Méditation seconde)",
+          "contenu": "Un morceau de cire fraîchement tiré de la ruche est dur, parfumé et jaune. Approché du feu, il fond, perd son odeur et devient liquide. Toutes ses qualités sensibles ont changé, et pourtant nous savons que c’est la même cire. Preuve, selon Descartes, que l’essence de la matière (l’étendue) est saisie par l’entendement et non par les seuls sens."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "3. « Que dois-je faire ? » et « Que m’est-il permis d’espérer ? » : éthique, politique et espérance",
+      "explication_complete": [
+        "La philosophie ne cherche pas seulement à décrire ce qui est ; elle interroge ce qui doit être. La question « Que dois-je faire ? » ouvre le champ de la philosophie pratique : la morale (ou éthique) et la philosophie politique. Si l’homme n’est pas intégralement programmé par l’instinct, il doit orienter librement sa conduite en choisissant des valeurs. Mais sur quoi fonder le bien et le devoir ? Dans l’Antiquité, l’éthique est principalement eudémoniste : Aristote affirme dans l’Éthique à Nicomaque que toute action humaine vise un bien, et que le Souverain Bien est le bonheur (eudaimonia), atteint par la pratique habituelle de la vertu (juste milieu guidé par la prudence ou phronèsis).",
+        "À l’époque moderne, Emmanuel Kant rompt avec la morale fondée sur le bonheur ou l’intérêt pour établir une morale déontologique (morale du devoir pur). Dans les Fondements de la métaphysique des mœurs (1785), il distingue l’impératif hypothétique (conditionnel : « si tu veux réussir, travaille ») de l’impératif catégorique, qui commande absolument et universellement : « Agis uniquement d’après la maxime qui fait que tu peux vouloir en même temps qu’elle devienne une loi universelle », ou encore : « Agis de telle sorte que tu traites l’humanité aussi bien dans ta personne que dans la personne de tout autre toujours en même temps comme une fin, et jamais simplement comme un moyen. » La dignité humaine n’a pas de prix.",
+        "À cette exigence individuelle s’ajoute la question politique : comment organiser une cité juste où la liberté de chacun coexiste avec celle d’autrui ? De Platon (La République) à Rousseau (Du contrat social) et John Rawls (Théorie de la justice), la philosophie politique interroge la légitimité du pouvoir, le fondement des lois, l’égalité des citoyens et les droits humains. Au Sénégal, la réflexion morale et politique s’enrichit aussi des valeurs communautaires de dignité (jom), d’hospitalité (teranga) et de solidarité, que les philosophes contemporains confrontent aux exigences de l’État de droit moderne.",
+        "Enfin, la troisième question de Kant — « Que m’est-il permis d’espérer ? » — relie la morale à la religion et à l’histoire. Si j’agis par devoir, puis-je espérer que le monde ait un sens, que la justice triomphe un jour et que le bonheur finisse par s’accorder avec la vertu ? Cette interrogation ouvre sur la philosophie de la religion (rapport entre foi, raison et tolérance) et sur la philosophie de l’histoire (l’humanité progresse-t-elle vers plus de liberté et de paix, ou l’histoire est-elle absurde ?)."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Éthique de la vertu, Déontologie et Conséquentialisme",
+          "contenu": "Trois grandes réponses à « Que dois-je faire ? » : 1) Aristote (vertu et recherche du bonheur accompli) ; 2) Kant (devoir universel et respect absolu de la personne humaine) ; 3) Utilitarisme de Bentham et Mill (maximiser le bien-être du plus grand nombre selon les conséquences des actes)."
+        },
+        {
+          "type": "METHODE",
+          "titre": "Distinguer jugement de fait et jugement de valeur",
+          "contenu": "Un jugement de fait constate ce qui est (« 60 % des électeurs ont voté »). Un jugement de valeur évalue ce qui est juste, beau ou bien (« la corruption est inacceptable »). Ne déduisez jamais automatiquement un devoir moral d’un simple fait majoritaire."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "4. « Qu’est-ce que l’homme ? » : l’unité anthropologique et la question du beau",
+      "explication_complete": [
+        "Dans son cours de Logique (1800), Emmanuel Kant révèle l’architecture secrète de toute la philosophie en affirmant que les trois questions précédentes — savoir, devoir, espérer — convergent vers une quatrième, qui les englobe toutes : « Qu’est-ce que l’homme ? » L’homme est en effet un être paradoxal, à la charnière de deux mondes : par son corps, il appartient à la nature et subit les lois physiques et biologiques ; par sa conscience, son langage et sa liberté, il s’arrache au déterminisme naturel pour créer de la culture, du droit et des œuvres.",
+        "L’histoire de la philosophie a multiplié les définitions de l’homme sans jamais épuiser son mystère. Aristote le définit comme « animal doué de logos » (raison et langage articulé) et « animal politique » (zoon politikon) destiné à vivre dans la cité. Blaise Pascal, dans les Pensées (1670), souligne sa double condition de faiblesse physique et de grandeur spirituelle par une métaphore inoubliable : « L’homme n’est qu’un roseau, le plus faible de la nature ; mais c’est un roseau pensant. » Chez Karl Marx, l’homme se définit d’abord par le travail (homo faber) par lequel il transforme la nature et se produit lui-même.",
+        "À côté du vrai (connaissance) et du bien (morale), l’humanité s’interroge enfin sur le beau, objet de l’esthétique (du grec aisthèsis, sensation). Pourquoi certaines œuvres d’art ou certains paysages nous procurent-ils une émotion désintéressée ? Dans la Critique de la faculté de juger (1790), Kant définit le beau comme « ce qui plaît universellement sans concept » : le jugement esthétique se distingue du simple agréable (qui dépend du goût personnel) par sa prétention à être partagé par tous. En Afrique, le philosophe sénégalais Souleymane Bachir Diagne (Léopold Sédar Senghor : L’art africain comme philosophie, 2007) montre que la sculpture, la musique et le rythme sont aussi des langages conceptuels qui expriment une vision du monde et du vivant.",
+        "Ainsi, les grandes interrogations philosophiques ne sont pas des tiroirs isolés : elles forment un système vivant. Chercher ce qu’est le vrai, ce qu’est le juste et ce qu’est le beau, c’est toujours tenter de comprendre qui nous sommes et quelle humanité nous voulons construire."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Les quatre questions de Kant (Logique, 1800)",
+          "contenu": "1) Que puis-je savoir ? -> Métaphysique et épistémologie. 2) Que dois-je faire ? -> Morale et politique. 3) Que m’est-il permis d’espérer ? -> Religion et philosophie de l’histoire. 4) Qu’est-ce que l’homme ? -> Anthropologie philosophique (question centrale qui unifie les trois autres)."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Relier les quatre questions à un problème contemporain : l’IA",
+          "contenu": "Face à l’intelligence artificielle : Que puis-je savoir ? (Une machine comprend-elle vraiment ou calcule-t-elle ?) — Que dois-je faire ? (Quelles règles éthiques imposer aux algorithmes ?) — Que puis-je espérer ? (Progrès humain ou aliénation ?) — Qu’est-ce que l’homme ? (Qu’est-ce qui distingue la conscience humaine de l’automate ?)."
         }
       ],
       "formules": []
@@ -92,130 +149,295 @@
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Identification des domaines kantiens",
-      "enonce": "Associez chacune des situations suivantes à la question kantienne correspondante : 1. Un étudiant de l'Université Cheikh Anta Diop s'interroge sur la validité des lois de la physique quantique. 2. Un citoyen se demande s'il doit corrompre un agent pour obtenir un document administratif à Thiès. 3. Un poète contemple le fleuve Sénégal au couchant et médite sur la destinée de l'âme.",
+      "titre": "Associer une question à son domaine philosophique",
+      "enonce": "Classez chacune des questions suivantes dans le domaine philosophique correspondant (métaphysique/ontologie, épistémologie, éthique, philosophie politique, esthétique) et justifiez brièvement : (1) Toute vérité est-elle démontrable ? (2) Faut-il obéir à une loi injuste ? (3) Pourquoi y a-t-il quelque chose plutôt que rien ? (4) Peut-on discuter des goûts et des couleurs ? (5) La fin justifie-t-elle les moyens ?",
       "corrige_etapes": [
-        "Analyser la nature de la situation 1 : Elle concerne la connaissance scientifique et la vérité, ce qui correspond à 'Que puis-je savoir ?'.",
-        "Analyser la situation 2 : Elle porte sur l'obligation morale, le bien et le mal, ce qui relève de 'Que dois-je faire ?'.",
-        "Analyser la situation 3 : Elle touche à l'espérance métaphysique et au sens de l'existence, ce qui correspond à 'Que m'est-il permis d'espérer ?'."
+        "(1) Épistémologie / Théorie de la connaissance : porte sur les critères et les limites de la démonstration et du savoir.",
+        "(2) Philosophie politique (et morale) : interroge la légitimité de l’autorité politique et le conflit entre légalité et justice.",
+        "(3) Métaphysique / Ontologie : question fondamentale de Leibniz sur l’origine ultime de l’être face au néant.",
+        "(4) Esthétique : porte sur le statut du jugement de goût et l’universalité éventuelle du beau (Kant).",
+        "(5) Éthique / Morale : oppose une morale des conséquences (utilitarisme) à une morale du devoir et de la dignité (Kant)."
       ],
       "necessite_schema": false
     },
     {
       "numero": 2,
-      "type": "Approfondissement",
-      "titre": "L'homme, un être insatisfait",
-      "enonce": "Expliquez la formule de Pascal selon laquelle 'l'homme passe l'homme'. En quoi cette disproportion entre l'homme et lui-même fonde-t-elle sa nature de question ?",
+      "type": "Application",
+      "titre": "Rationalisme vs Empirisme",
+      "enonce": "Expliquez comment Kant dépasse l’opposition entre le rationalisme de Descartes et l’empirisme de Hume à partir de sa formule : « Des pensées sans contenu sont vides, des intuitions sans concepts sont aveugles. »",
       "corrige_etapes": [
-        "Définir la formule pascalienne : l'homme n'est jamais enfermé dans une nature achevée ou purement animale.",
-        "Montrer que cette insatisfaction perpétuelle le pousse à se dépasser et à s'interroger sur sa finitude et son infini.",
-        "Conclure que le questionnement philosophique naît précisément de cet écart indépassable entre ce que l'homme est et ce qu'il aspire à être."
+        "Position rationaliste (Descartes) : privilégie la raison et les idées innées, au risque de bâtir des systèmes abstraits détachés de l’expérience (« pensées sans contenu »).",
+        "Position empiriste (Hume) : réduit toute connaissance aux impressions sensibles et à l’habitude, au risque de dissoudre la nécessité des lois scientifiques (« intuitions sans concepts »).",
+        "Synthèse kantienne (Criticisme) : connaître exige l’union de deux sources : la sensibilité fournit la matière (intuitions sensibles) et l’entendement fournit la forme (concepts et catégories comme la causalité)."
       ],
       "necessite_schema": false
     },
     {
       "numero": 3,
-      "type": "Sujet_Examen",
-      "titre": "Dissertation philosophique",
-      "enonce": "Peut-on affirmer que la question 'Qu'est-ce que l'homme ?' résume à elle seule toute la philosophie ?",
+      "type": "Approfondissement",
+      "titre": "Impératif hypothétique et impératif catégorique",
+      "enonce": "Un commerçant ne trompe jamais ses clients sur le poids du riz uniquement par crainte de perdre sa clientèle. Selon Emmanuel Kant, cet acte est-il moralement estimable ? Distinguez légalité (conformité au devoir) et moralité (action par devoir).",
       "corrige_etapes": [
-        "Introduction : Poser le problème de l'anthropologie philosophique comme carrefour de toutes les interrogations, en citant Kant.",
-        "Première partie : Montrer que les questions de la connaissance, de l'éthique et de la métaphysique n'ont de sens que rapportées au sujet humain qui les formule.",
-        "Deuxième partie : Nuancer en montrant que la philosophie s'ouvre aussi sur l'altérité, la nature, la logique pure et l'absolu, qui excèdent la simple subjectivité humaine.",
-        "Synthèse / Conclusion : Établir que l'homme est bien le foyer central du questionnement, sans pour autant épuiser la totalité de l'être."
+        "Définir la conformité au devoir : l’acte extérieur du commerçant est honnête et utile ; il respecte la règle de justice.",
+        "Appliquer la distinction kantienne (Fondements de la métaphysique des mœurs) : le commerçant agit selon un impératif hypothétique (par intérêt bien compris : conserver ses clients). Son acte est conforme au devoir (légal), mais non accompli par devoir (moral).",
+        "Condition de la valeur morale chez Kant : un acte n’a de valeur morale authentique que lorsque son mobile est le pur respect de la loi morale (impératif catégorique), indépendamment de tout calcul de profit ou de réputation."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "La définition de l’homme chez Pascal et Sartre",
+      "enonce": "Comparez la conception pascalienne de l’homme (« roseau pensant ») et la formule sartrienne (« l’existence précède l’essence »). Qu’ont-elles en commun et en quoi divergent-elles ?",
+      "corrige_etapes": [
+        "Point commun : les deux penseurs refusent de réduire l’homme à un simple objet matériel ou animal. Chez Pascal, la pensée confère à l’homme sa dignité face à l’immensité de l’univers ; chez Sartre, la conscience et la liberté l’arrachent à tout déterminisme.",
+        "Divergence métaphysique : Pascal inscrit l’homme dans une perspective chrétienne où sa grandeur et sa misère renvoient à Dieu et à une nature humaine déchue. Sartre adopte un existentialisme athée : il n’y a pas de nature humaine conçue par un Dieu créateur ; l’homme est « condamné à être libre » et invente seul ses valeurs."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "Dissertation philosophique (Type BAC Sénégal)",
+      "enonce": "Sujet : Peut-on tout connaître par la seule raison ?",
+      "corrige_etapes": [
+        "ANALYSE DU SUJET & PROBLÉMATIQUE : Termes clés : « peut-on » (possibilité de fait et de droit), « tout connaître » (totalité du réel : nature, homme, métaphysique), « seule raison » (faculté logique et déductive, indépendamment des sens, de l’expérience et de la foi). Tension : la raison est l’instrument par excellence de l’universalité et de la démonstration ; pourtant, coupée de l’expérience sensible, ne tourne-t-elle pas à vide ? Et certaines réalités (le sensible, le cœur, l’absolu) ne lui échappent-elles pas ? Problématique : La raison autonome suffit-elle à fonder une connaissance intégrale du réel, ou doit-elle nécessairement composer avec l’expérience et reconnaître ses propres limites ?",
+        "INTRODUCTION RÉDIGÉE : Depuis l’Antiquité, l’être humain se définit comme un animal rationnel capable de déchiffrer l’ordre du monde grâce aux mathématiques et à la logique. Forts des succès de la science moderne, certains penseurs ont rêvé d’une raison toute-puissante apte à percer tous les mystères de l’univers. Pourtant, nos erreurs, nos limites sensorielles et l’énigme de l’existence obligent à poser la question suivante : peut-on tout connaître par la seule raison ? Si la raison paraît capable d’atteindre des vérités universelles et nécessaires, l’expérience ne demeure-t-elle pas indispensable pour nous relier au réel concret, et n’existe-t-il pas des domaines qui résistent par principe à toute démonstration rationnelle ? Nous examinerons d’abord la puissance et les ambitions du rationalisme ; nous montrerons ensuite les limites d’une raison isolée face à l’expérience empirique ; enfin, nous verrons comment une raison critique et ouverte reconnaît ses bornes sans renoncer à la rigueur.",
+        "I. THÈSE — La puissance de la raison comme fondement du savoir universel : 1) Les sens sont trompeurs et particuliers ; seule la raison accède à l’universel et au nécessaire (Platon, monde intelligible ; Descartes, analyse du morceau de cire). 2) Les mathématiques montrent que la raison peut construire des vérités absolument certaines par pure déduction (Descartes, Discours de la méthode). 3) Pour le rationalisme classique (Spinoza, Leibniz), le réel lui-même est rationnel (« rien n’est sans raison »).",
+        "II. ANTITHÈSE — La seule raison est insuffisante pour connaître le réel concret : 1) L’empirisme (Locke, Hume) rappelle que sans l’expérience sensible, la raison ne possède aucune matière sur laquelle travailler : on ne déduit pas les lois de la chimie ou de la biologie du fond de son fauteuil. 2) La méthode scientifique moderne (Claude Bernard, Bachelard) est un dialogue permanent entre la raison (hypothèse) et l’expérience (vérification expérimentale). 3) Kant (Critique de la raison pure) établit que lorsque la raison prétend connaître sans l’expérience (Dieu, âme, totalité du monde), elle tombe dans des illusions et des contradictions insolubles (antinomies).",
+        "III. SYNTHÈSE — Une raison critique, articulée à l’expérience et lucide sur ses limites : 1) La véritable connaissance naît de la synthèse kantienne entre concepts de l’entendement et intuitions sensibles. 2) Connaître les limites de la raison est encore un acte suprême de la raison : Pascal écrit que « la dernière démarche de la raison est de reconnaître qu’il y a une infinité de choses qui la surpassent ». 3) À côté du connaître scientifique, d’autres rapports au sens (éthique, esthétique, foi réfléchie) enrichissent l’expérience humaine sans contredire l’exigence rationnelle.",
+        "CONCLUSION RÉDIGÉE : En définitive, la seule raison ne peut pas tout connaître. Si elle demeure indispensable pour démontrer, unifier et critiquer nos savoirs, elle reste vide lorsqu’elle se coupe de l’expérience sensible et impuissante lorsqu’elle prétend saisir scientifiquement l’absolu métaphysique. Loin d’être un aveu d’échec, la reconnaissance de ses limites fait la grandeur de la raison critique : elle protège l’esprit humain aussi bien du dogmatisme orgueilleux que de l’irrationalisme."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Commentaire de texte philosophique (Type BAC Sénégal — Pascal)",
+      "enonce": "Dégagez l’intérêt philosophique du texte suivant en procédant à son étude ordonnée :\n\n« L’homme n’est qu’un roseau, le plus faible de la nature ; mais c’est un roseau pensant. Il ne faut pas que l’univers entier s’arme pour l’écraser : une vapeur, une goutte d’eau suffit pour le tuer. Mais, quand l’univers l’écraserait, l’homme serait encore plus noble que ce qui le tue, puisqu’il sait qu’il meurt, et l’avantage que l’univers a sur lui, l’univers n’en sait rien. Toute notre dignité consiste donc en la pensée. C’est de là qu’il faut nous relever et non de l’espace et de la durée, que nous ne saurions remplir. Travaillons donc à bien penser : voilà le principe de la morale. »\n— Blaise Pascal, Pensées, fragment 347 (éd. Brunschvicg).",
+      "corrige_etapes": [
+        "1. SITUATION & PROBLÉMATIQUE DU TEXTE : Thème : la condition humaine, la pensée et la dignité. Problème : comment fonder la grandeur de l’homme malgré sa fragilité physique manifeste face à l’univers ? Thèse de Pascal : toute la dignité de l’homme réside dans la pensée consciente, ce qui fait de l’exigence de « bien penser » le principe fondamental de la morale.",
+        "2. STRUCTURE LOGIQUE (3 mouvements) : Premier mouvement (« L’homme n’est qu’un roseau... pour le tuer ») : constat paradoxal de l’extrême fragilité biologique de l’homme. Deuxième mouvement (« Mais, quand l’univers... n’en sait rien ») : renversement dialectique — la conscience de la mort fonde la supériorité ontologique de l’homme sur l’univers matériel. Troisième mouvement (« Toute notre dignité... principe de la morale ») : conclusion normative — la dignité dans la pensée appelle un devoir moral, celui de bien penser.",
+        "3. EXPLICATION ANALYTIQUE : La métaphore du « roseau » souligne la vulnérabilité corporelle de l’homme (une goutte d’eau, un virus suffisent à l’anéantir) ; l’adjectif « pensant » introduit immédiatement la rupture anthropologique. L’univers possède la force brute (« l’avantage » matériel), mais il est aveugle (« n’en sait rien »). L’homme, parce qu’il se sait mortel et dépassé, englobe par sa conscience cela même qui l’écrase : la lucidité retourne la faiblesse en noblesse. Enfin, Pascal lie étroitement théorie et pratique : « bien penser » ne signifie pas seulement raisonner juste (logique), mais orienter sa pensée avec droiture, humilité et exigence éthique.",
+        "4. DISCUSSION (INTÉRÊT ET LIMITES) : Intérêt : ce fragment condense magistralement l’anthropologie philosophique et rejoint Kant en fondant la dignité humaine sur la conscience et non sur la puissance matérielle. Limites / Prolongements : 1) La pensée consciente est-elle toujours transparente et souveraine ? Freud montrera l’importance de l’inconscient psychique, et Marx rappellera que nos pensées sont aussi conditionnées par nos conditions matérielles d’existence. 2) De plus, la dignité humaine ne réside-t-elle que dans la pensée, ou aussi dans la sensibilité, le corps et la relation fraternelle à autrui (Lévinas, philosophie africaine de la solidarité) ?"
       ],
       "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "Qui est l'auteur de la formulation des quatre questions fondamentales de la philosophie ?",
+      "question": "Dans quelle œuvre Leibniz pose-t-il la question « Pourquoi y a-t-il quelque chose plutôt que rien ? » ?",
       "options": [
-        "René Descartes",
-        "Emmanuel Kant",
-        "Platon",
-        "Friedrich Nietzsche"
+        "Le Contrat social",
+        "Principes de la nature et de la grâce",
+        "L’Éthique à Nicomaque",
+        "Le Discours de la méthode"
       ],
       "correctIndex": 1,
-      "explanation": "Emmanuel Kant résume la tâche de la philosophie dans sa 'Logique' à travers quatre questions fondamentales."
+      "explanation": "Leibniz formule cette question métaphysique fondamentale au paragraphe 7 des Principes de la nature et de la grâce fondés en raison (1714)."
     },
     {
-      "question": "À quel domaine philosophique rattachera-t-on la question 'Que dois-je faire ?'",
+      "question": "Quel philosophe antique affirme que tout est en perpétuel devenir (« On ne se baigne jamais deux fois dans le même fleuve ») ?",
       "options": [
-        "L'épistémologie",
-        "L'esthétique",
-        "L'éthique et la morale",
-        "La logique formelle"
+        "Parménide",
+        "Héraclite",
+        "Épicure",
+        "Zénon"
+      ],
+      "correctIndex": 1,
+      "explanation": "Héraclite d’Éphèse pense l’être comme flux incessant et tension des contraires, à l’opposé de Parménide qui affirme l’immutabilité de l’Être."
+    },
+    {
+      "question": "Que signifie la formule existentialiste de Jean-Paul Sartre : « l’existence précède l’essence » ?",
+      "options": [
+        "L’homme a un destin figé avant même de naître",
+        "L’homme existe d’abord puis se définit librement par ses choix et ses actes",
+        "Les objets techniques sont plus libres que les humains",
+        "La pensée n’existe pas avant le langage"
+      ],
+      "correctIndex": 1,
+      "explanation": "Dans L’Existentialisme est un humanisme (1946), Sartre refuse toute nature humaine prédéterminée : l’homme n’est rien d’autre que ce qu’il se fait."
+    },
+    {
+      "question": "Quel philosophe compare l’esprit humain à la naissance à une « table rase » (tabula rasa) ?",
+      "options": [
+        "Platon",
+        "René Descartes",
+        "John Locke",
+        "Baruch Spinoza"
       ],
       "correctIndex": 2,
-      "explanation": "La question 'Que dois-je faire ?' interroge l'action juste, le devoir et la liberté, ce qui relève de l'éthique."
+      "explanation": "Chef de file de l’empirisme, John Locke (Essai sur l’entendement humain) soutient que toutes nos idées proviennent de l’expérience sensible et de la réflexion."
     },
     {
-      "question": "Quel concept grec désigne l'étonnement comme origine de la philosophie ?",
+      "question": "Selon David Hume, sur quoi repose notre croyance au lien de causalité entre deux événements ?",
       "options": [
-        "Logos",
-        "Thaumazein",
-        "Apatheia",
-        "Episteme"
+        "Sur une idée innée déposée par Dieu",
+        "Sur l’habitude née de la conjonction constante des phénomènes",
+        "Sur une démonstration purement géométrique",
+        "Sur l’autorité de l’État"
       ],
       "correctIndex": 1,
-      "explanation": "Thaumazein désigne l'étonnement ou laW sainte stupeur face au monde qui pousse l'homme à philosopher."
+      "explanation": "Hume montre que nous n’observons pas la causalité elle-même, mais seulement une succession répétée qui engendre une habitude psychologique."
     },
     {
-      "question": "Quelle question kantienne englobe toutes les autres selon l'auteur lui-même ?",
+      "question": "Chez Emmanuel Kant, qu’appelle-t-on le « noumène » (ou chose en soi) ?",
       "options": [
-        "Que puis-je savoir ?",
-        "Que dois-je faire ?",
-        "Que m'est-il permis d'espérer ?",
-        "Qu'est-ce que l'homme ?"
-      ],
-      "correctIndex": 3,
-      "explanation": "Pour Kant, l'anthropologie philosophique ('Qu'est-ce que l'homme ?') synthétise les trois autres interrogations."
-    },
-    {
-      "question": "Pourquoi l'animal ne se pose-t-il pas de questions philosophiques ?",
-      "options": [
-        "Il n'a pas de voix",
-        "Il est immédiatement rivé à son milieu et guidé par l'instinct",
-        "Il possède trop de connaissances",
-        "Il refuse de penser"
+        "L’objet tel qu’il apparaît à nos sens",
+        "La réalité telle qu’elle est indépendamment de notre sensibilité, et donc inconnaissable scientifiquement",
+        "Une illusion d’optique banale",
+        "Un théorème mathématique"
       ],
       "correctIndex": 1,
-      "explanation": "L'animal vit dans l'immédiateté de son environnement naturel, contrairement à l'homme qui prend une distance critique."
+      "explanation": "Kant distingue le phénomène (connaissable car donné dans l’espace et le temps) du noumène (pensable mais inaccessible à la connaissance scientifique)."
+    },
+    {
+      "question": "Quel est le Souverain Bien selon l’Éthique à Nicomaque d’Aristote ?",
+      "options": [
+        "La richesse matérielle",
+        "Le bonheur (eudaimonia) réalisé par la vertu",
+        "L’obéissance aveugle",
+        "La gloire militaire"
+      ],
+      "correctIndex": 1,
+      "explanation": "Aristote fonde une éthique eudémoniste : le bonheur est l’activité de l’âme conforme à la vertu dans une vie accomplie."
+    },
+    {
+      "question": "Qu’est-ce qui caractérise l’impératif catégorique chez Kant ?",
+      "options": [
+        "Il dépend de l’intérêt personnel de celui qui agit",
+        "Il commande de manière absolue, inconditionnelle et universelle",
+        "Il varie selon les coutumes de chaque région",
+        "Il ne s’applique qu’aux chefs d’État"
+      ],
+      "correctIndex": 1,
+      "explanation": "Contrairement à l’impératif hypothétique (conditionné par un but), l’impératif catégorique ordonne le devoir pour le devoir et impose de respecter l’humanité comme une fin en soi."
+    },
+    {
+      "question": "Que signifie la formule de Blaise Pascal : « L’homme n’est qu’un roseau, mais c’est un roseau pensant » ?",
+      "options": [
+        "L’homme est l’être physiquement le plus robuste de la nature",
+        "Malgré sa fragilité corporelle extrême, la conscience confère à l’homme toute sa dignité",
+        "La pensée rend l’homme immortel physiquement",
+        "Les végétaux possèdent la même conscience que l’homme"
+      ],
+      "correctIndex": 1,
+      "explanation": "Pascal oppose la faiblesse biologique de l’homme à la noblesse de sa pensée consciente qui surpasse l’univers matériel aveugle."
+    },
+    {
+      "question": "Comment Kant définit-il le beau dans la Critique de la faculté de juger ?",
+      "options": [
+        "Ce qui rapporte de l’argent",
+        "Ce qui plaît universellement sans concept",
+        "Ce qui respecte strictement un règlement policier",
+        "Ce qui satisfait uniquement un besoin biologique"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le jugement esthétique est désintéressé et prétend à l’universalité sans reposer sur une démonstration conceptuelle."
+    },
+    {
+      "question": "Quelle discipline philosophique répond directement à la question kantienne « Que dois-je faire ? » ?",
+      "options": [
+        "L’ontologie",
+        "La morale (éthique)",
+        "L’esthétique",
+        "La logique formelle"
+      ],
+      "correctIndex": 1,
+      "explanation": "La question « Que dois-je faire ? » relève de la philosophie pratique, c’est-à-dire de la morale et de la politique."
+    },
+    {
+      "question": "Dans le morceau de cire de la Méditation seconde, que veut prouver Descartes ?",
+      "options": [
+        "Que les sens suffisent à connaître la nature des corps",
+        "Que c’est l’entendement (la raison), et non les seuls sens, qui connaît l’essence des corps",
+        "Que la cire n’existe pas réellement",
+        "Que le feu détruit la pensée humaine"
+      ],
+      "correctIndex": 1,
+      "explanation": "Toutes les propriétés sensibles de la cire changent à la chaleur, mais l’esprit saisit qu’elle demeure une substance étendue."
     }
   ],
   "fiche_memo": [
-    "Les quatre questions de Kant : Savoir, Agir, Espérer, Être humain.",
-    "La philosophie naît de l'étonnement (thaumazein).",
-    "L'homme est un être de rupture avec l'immédiateté animale.",
-    "L'anthropologie philosophique est le carrefour de toutes les disciplines.",
-    "Le questionnement philosophique articule universalité et enracinement culturel."
+    "Architecture de Kant (Logique) : 1) Que puis-je savoir ? (métaphysique/épistémologie) ; 2) Que dois-je faire ? (morale) ; 3) Que m’est-il permis d’espérer ? (religion/histoire) ; 4) Qu’est-ce que l’homme ? (anthropologie, synthèse des trois).",
+    "Ontologie : Héraclite (tout change) vs Parménide (l’Être est immuable) ; Platon (monde sensible vs monde intelligible des Idées).",
+    "Leibniz : « Pourquoi y a-t-il quelque chose plutôt que rien ? » — question inaugurale de la métaphysique.",
+    "Théorie de la connaissance : Rationalisme (Descartes, idées innées) vs Empirisme (Locke, tabula rasa ; Hume, habitude) -> Synthèse critique de Kant (« pensées sans contenu vides, intuitions sans concepts aveugles »).",
+    "Morale : Eudémonisme d’Aristote (bonheur et vertu) vs Déontologie de Kant (impératif catégorique, traiter l’humanité comme une fin en soi).",
+    "Anthropologie : Aristote (« animal politique et doué de logos »), Pascal (« roseau pensant »), Sartre (« l’existence précède l’essence »).",
+    "Esthétique : le beau selon Kant « plaît universellement sans concept » ; selon Souleymane Bachir Diagne, l’art africain porte aussi une pensée philosophique."
   ],
   "lexique": [
     {
-      "terme": "Anthropologie philosophique",
-      "definition": "Branche de la philosophie qui s'interroge sur la nature, l'essence et la condition de l'homme."
+      "terme": "Métaphysique",
+      "definition": "Branche de la philosophie portant sur les causes premières, l’être en tant qu’être et les réalités dépassant l’expérience sensible (Dieu, âme, liberté)."
     },
     {
-      "terme": "Épistémologie",
-      "definition": "Étude critique de la connaissance scientifique, de ses méthodes et de sa validité."
+      "terme": "Ontologie",
+      "definition": "Science philosophique de l’être en tant qu’être, de ses modes d’existence et de ses catégories fondamentales."
+    },
+    {
+      "terme": "Rationalisme",
+      "definition": "Doctrine selon laquelle la raison est la source principale et le critère ultime de toute connaissance vraie."
+    },
+    {
+      "terme": "Empirisme",
+      "definition": "Doctrine selon laquelle toutes nos connaissances proviennent originairement de l’expérience sensible."
+    },
+    {
+      "terme": "Phénomène / Noumène",
+      "definition": "Chez Kant, le phénomène est la chose telle qu’elle nous apparaît dans l’espace et le temps (connaissable) ; le noumène est la chose en soi (inconnaissable scientifiquement)."
     },
     {
       "terme": "Impératif catégorique",
-      "definition": "Principe moral kantien commandant d'agir selon une maxime qui puisse être universalisée."
+      "definition": "Commandement moral absolu et universel chez Kant, qui oblige par pur devoir sans condition d’intérêt."
     },
     {
-      "terme": "Thaumazein",
-      "definition": "Terme grec ancien désignant l'étonnement admiratif et perplexe, origine de la pensée philosophique."
+      "terme": "Eudémonisme",
+      "definition": "Doctrine morale (comme celle d’Aristote) qui fait du bonheur (eudaimonia) la fin suprême de l’existence humaine."
     },
     {
-      "terme": "Finitude",
-      "definition": "Caractère de ce qui est limité, mortel et soumis aux conditions du temps et de l'espace."
+      "terme": "Esthétique",
+      "definition": "Réflexion philosophique sur le beau, le jugement de goût et la création artistique."
+    },
+    {
+      "terme": "Existentialisme",
+      "definition": "Courant philosophique (Kierkegaard, Sartre) affirmant que l’homme se définit librement par son existence et ses actes, non par une essence préalable."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Kant",
+      "front": "Quelles sont les quatre grandes questions qui résument toute la philosophie selon Kant ?",
+      "back": "1) Que puis-je savoir ? 2) Que dois-je faire ? 3) Que m’est-il permis d’espérer ? 4) Qu’est-ce que l’homme ?"
+    },
+    {
+      "tag": "Connaissance",
+      "front": "Comment résumer la synthèse de Kant entre rationalisme et empirisme ?",
+      "back": "« Des pensées sans contenu sont vides, des intuitions sans concepts sont aveugles » : il faut à la fois les données sensibles et les concepts de l’entendement."
+    },
+    {
+      "tag": "Morale",
+      "front": "Quelle est la différence entre agir conformément au devoir et agir par devoir chez Kant ?",
+      "back": "Agir conformément au devoir respecte la règle extérieurement (parfois par intérêt) ; agir par devoir obéit au pur respect de la loi morale."
+    },
+    {
+      "tag": "Métaphysique",
+      "front": "Qu’oppose Sartre à la métaphysique traditionnelle dans L’Existentialisme est un humanisme ?",
+      "back": "Chez l’homme, « l’existence précède l’essence » : aucune nature prédéfinie n’excuse nos actes, nous sommes libres et responsables de ce que nous devenons."
+    },
+    {
+      "tag": "Anthropologie",
+      "front": "Pourquoi Pascal dit-il que « travailler à bien penser » est le principe de la morale ?",
+      "back": "Parce que toute la dignité de l’homme face à l’univers aveugle réside dans la pensée consciente et droite."
+    },
+    {
+      "tag": "Esthétique",
+      "front": "En quoi le jugement de beauté diffère-t-il du simple agréable selon Kant ?",
+      "back": "L’agréable relève du goût purement subjectif et intéressé ; le beau procure une satisfaction désintéressée qui prétend à l’universalité sans concept."
     }
   ],
   "metadata_future": {
     "wolof_pret": false
-  },
-  "partie": "Programme officiel",
-  "resume_court": "Étude approfondie des quatre grandes questions kantiennes et de la nature de l'homme comme être de question."
+  }
 }

@@ -6,268 +6,442 @@
   "numero_chapitre": 9,
   "titre_chapitre": "L’État : souveraineté, justice et légitimité",
   "duree_heures": 8,
+  "partie": "Domaine II — La vie sociale",
+  "resume_court": "Étude complète de l’État moderne : ses fondements contractualistes (Hobbes, Locke, Rousseau) et sa définition wébérienne, les garanties de l’État de droit par la séparation des pouvoirs (Montesquieu), les critiques radicales marxiste et anarchiste (Marx, Bakounine), et la tension entre légalité, légitimité et désobéissance civile.",
   "objectifs_pedagogiques": [
-    "Definir l'Etat, la souverainete et le monopole de la violence legitime selon Max Weber",
-    "Expliquer les garanties de l'Etat de droit a travers la separation des pouvoirs de Montesquieu",
-    "Confronter les justifications de l'Etat de Hobbes et Hegel a ses critiques libertaires, anarchistes et marxistes",
-    "Analyser la notion de desobeissance civile face a la loi injuste"
+    "Définir l’État, la souveraineté et le monopole de la violence physique légitime (Max Weber).",
+    "Comparer les théories du contrat social chez Thomas Hobbes, John Locke et Jean-Jacques Rousseau.",
+    "Expliquer les garanties de l’État de droit et la séparation des pouvoirs selon Montesquieu.",
+    "Exposer les critiques radicales de l’État développées par le marxisme (Karl Marx) et l’anarchisme (Mikhaïl Bakounine).",
+    "Distinguer légalité et légitimité afin d’évaluer la portée politique et morale de la désobéissance civile."
   ],
   "prerequis": [
-    "Notions de liberte, de justice et de societe",
-    "Distinction entre legalite et legitimite",
-    "Rapport entre l'individu et la collectivite"
+    "Les notions de liberté naturelle, liberté civile et loi commune.",
+    "La distinction entre fait (ce qui est) et droit (ce qui doit être).",
+    "Les principes généraux de la vie en société et de la citoyenneté."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Selon Max Weber, quel est le trait distinctif de l’État moderne ?",
+      "options": [
+        "L’abolition de toute force publique",
+        "Le monopole de la violence physique légitime sur un territoire donné",
+        "La suppression de la propriété privée",
+        "L’absence de Constitution écrite"
+      ],
+      "correctIndex": 1,
+      "explanation": "Dans Le Savant et le Politique, Max Weber définit l’État comme la communauté humaine qui revendique avec succès le monopole de la contrainte physique légitime."
+    },
+    {
+      "question": "Quel auteur formule le principe selon lequel « il faut que, par la disposition des choses, le pouvoir arrête le pouvoir » ?",
+      "options": [
+        "Thomas Hobbes",
+        "Montesquieu",
+        "Karl Marx",
+        "Mikhaïl Bakounine"
+      ],
+      "correctIndex": 1,
+      "explanation": "Dans De l’esprit des lois (1748), Montesquieu fonde la liberté politique sur la séparation et l’équilibre des pouvoirs législatif, exécutif et judiciaire."
+    },
+    {
+      "question": "Comment Karl Marx analyse-t-il l’État dans la société capitaliste ?",
+      "options": [
+        "Comme un arbitre parfaitement neutre au-dessus des classes sociales",
+        "Comme un instrument de domination au service de la classe économiquement dominante",
+        "Comme une institution naturelle éternelle",
+        "Comme la réalisation suprême de la morale universelle"
+      ],
+      "correctIndex": 1,
+      "explanation": "Pour Marx, loin d’incarner un intérêt général neutre, l’État bourgeois protège les rapports de production et les intérêts de la classe dominante."
+    }
   ],
   "sections": [
     {
-      "titre": "1. Necessite et legitimite de l'Etat : le passage de la nature au politique",
+      "titre": "1. Origine, souveraineté et légitimité de l’État : les théories du contrat social",
       "explication_complete": [
-        "L'interrogation sur l'origine de l'Etat renvoie necessairement a la fiction methodologique de l'etat de nature. Pour les philosophes contractualistes du XVIIe et du XVIIIe siecle, l'etat de nature designe la condition hypothetique de l'homme avant l'institution de la societe politique et des lois positives. C'est un etat sans loi commune, sans juge impartial et sans autorite souveraine.",
-        "Selon Thomas Hobbes dans le Leviathan, l'etat de nature est un etat de guerre de tous contre tous, ou l'homme est un loup pour l'homme (homo homini lupus). Dans cette situation d'insecurite permanente, la vie est solitaire, pouilleuse, brutes et courte. Pour echapper a cette mort violente, les individus concluent un contrat social par lequel ils alienent une partie de leur liberte naturelle au profit d'un souverain absolu en echange de la securite et de la paix civile.",
-        "A l'inverse, Jean-Jacques Rousseau dans le Contrat social critique la vision hobbesienne et cherche a concilier l'autorite de l'Etat et la liberte originelle de l'individu. Pour Rousseau, le pacte social fonde une association qui defend et protege de toute la force commune la personne et les biens de chaque associe, et par laquelle chacun s'unissant a tous n'obeit pourtant qu'a lui-meme et reste aussi libre qu'auparavant. L'Etat legitime incarne ainsi la volonte generale, qui vise toujours l'interet general et echappe aux particulieres.",
-        "Max Weber definit l'Etat moderne par un attribut monopolistique essentiel : le monopole de l'usage physique legitime de la force sur un territoire donne. La violence n'est plus l'apanage des individus ou des clans, elle est centralisee et reglementee par le droit. Cependant, la force ne suffit pas a fonder la duree de l'Etat ; elle doit s'accompagner de la legitimite, c'est-a-dire de la croyance des sujets dans le bien-fonde de l'autorite exercee."
+        "L’État se distingue de la simple société civile : c’est l’ensemble des institutions politiques, juridiques, administratives et coercitives qui exercent une autorité souveraine sur une population établie sur un territoire déterminé. Dans Le Savant et le Politique (1919), le sociologue Max Weber le définit par un critère décisif : l’État détient « le monopole de la violence physique légitime ». Nul individu ni clan n’a le droit de se faire justice lui-même ; seule la puissance publique peut recourir légitimement à la contrainte pour faire respecter la loi. Mais la force nue ne saurait fonder durablement un État : comme le remarque Rousseau, « le plus fort n’est jamais assez fort pour être toujours le maître, s’il ne transforme sa force en droit et l’obéissance en devoir ».",
+        "Pour fonder rationnellement la légitimité de l’État sans recourir au droit divin, les philosophes modernes recourent à l’hypothèse du contrat social à partir d’un « état de nature » fictif. Chez Thomas Hobbes (Léviathan, 1651), l’état de nature est un état de « guerre de chacun contre chacun » où « l’homme est un loup pour l’homme » (homo homini lupus). Guidés par la peur d’une mort violente et par la raison, les individus concluent un pacte de soumission : chacun abandonne son droit naturel illimité au profit d’un souverain absolu (le Léviathan), chargé de garantir la paix civile et la sécurité. La finalité première de l’État hobbesien est donc la sécurité, même au prix de la liberté politique.",
+        "John Locke, dans le Second Traité du gouvernement civil (1690), réfute l’absolutisme de Hobbes. Selon lui, l’état de nature n’est pas originellement un état de guerre, mais un état où les hommes jouissent déjà de droits naturels (vie, liberté, propriété) qui demeurent toutefois précaires faute de juge impartial. Le contrat social a donc pour unique but de protéger ces droits naturels. Par conséquent, le pouvoir de l’État est limité et révocable : si le gouvernement viole les droits des citoyens et devient tyrannique, le peuple conserve un droit légitime de résistance.",
+        "Jean-Jacques Rousseau (Du contrat social, 1762) propose une troisième voie, fondatrice de la souveraineté populaire. Le problème politique consiste à trouver une forme d’association par laquelle chacun, s’unissant à tous, n’obéisse pourtant qu’à lui-même et reste aussi libre qu’auparavant. La solution réside dans l’aliénation totale de chacun à toute la communauté : le souverain n’est ni un monarque ni un gouvernement, mais le peuple tout entier exprimant la volonté générale (distincte de la simple « volonté de tous », qui n’est qu’une somme d’intérêts privés). L’État n’est donc légitime que s’il est républicain, c’est-à-dire gouverné par des lois visant l’intérêt commun."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "Contrat social et legitimite",
-          "contenu": "Un Etat ne peut pretendre a la durabilite s'il repose uniquement sur la contrainte brute. La force fonde la legalite, mais seule la legitimite fonde l'obligation politique et l'fidelite des citoyens.",
-          "conclusion": "L'obeissance politique doit etre consentie et fondee sur des valeurs partagees."
+          "titre": "Les trois modèles du contrat social",
+          "contenu": "Hobbes (absolutisme sécuritaire) : on cède sa liberté contre la paix civile. Locke (libéralisme) : on institue un État limité pour protéger les droits naturels. Rousseau (démocratie républicaine) : le peuple souverain obéit aux lois qu’il se donne via la volonté générale."
         },
         {
-          "type": "EXEMPLE_RESOLU",
-          "titre": "L'application du contrat social",
-          "contenu": "Dans un Etat de droit contemporain comme le Senegal, le paiement de l'impot et le respect du Code de la route illustrent l'alienation consentie d'une liberte individuelle absolue au profit du bien commun et de la securite routiere collective.",
-          "conclusion": "L'individu gagne en securite et en droits civils ce qu'il perd en liberte d'action arbitraire."
+          "type": "ATTENTION",
+          "titre": "Ne pas confondre État et gouvernement",
+          "contenu": "L’État est la personne morale permanente incarnant la souveraineté de la nation (institutions, Constitution, lois). Le gouvernement est l’équipe politique temporaire qui exerce le pouvoir exécutif au nom de l’État."
         }
       ],
-      "formules": [
-        "Contrat social = Alienation des droits naturels -> Creation d'une autorite souveraine protectrice."
-      ]
+      "formules": []
     },
     {
-      "titre": "2. L'Etat de droit et la separation des pouvoirs",
+      "titre": "2. L’État de droit, la séparation des pouvoirs et la garantie des libertés",
       "explication_complete": [
-        "L'avenement de l'Etat de droit marque une rupture fondamentale avec l'arbitraire du pouvoir absolutiste. Dans l'Etat de droit, l'activite de l'Etat est encadree et limitee par le droit lui-meme. Les gouvernants sont soumis aux lois au meme titre que les gouvernes, garantissant ainsi l'egalite civique et la protection des droits fondamentaux.",
-        "Pour eviter le despotisme et la concentration des pouvoirs entre les mains d'un seul homme ou d'un seul organe, Montesquieu formule le principe de la separation des pouvoirs dans De l'esprit des lois. Selon sa formule celebre, c'est uneexperience eternelle que tout homme qui a du pouvoir est porte a en abuser ; il va jusqu'a ce qu'il trouve des limites. Pour qu'on ne puisse abuser du pouvoir, il faut que, par la disposition des choses, le pouvoir arrete le pouvoir.",
-        "Cette tripartition fonctionnelle distingue le pouvoir legislatif (qui concoit et vote les lois), le pouvoir executif (qui applique les lois et conduit la politique nationale) et le pouvoir judiciaire (qui tranche les litiges et veille au respect de la legalite). L'independance de la justice est la pierre angulaire de l'Etat de droit, car elle protege le citoyen contre les exces de l'administration et garantit l'equite.",
-        "Au Senegal, la Constitution de 2001 et ses revisions successives consacrent ce principe de separation des pouvoirs, tout en prevoyant des mecanismes de controle mutuel entre l'Assemblee nationale et l'Executif, ainsi que l'existence d'un Conseil constitutionnel charge de controler la conformite des lois a la Constitution."
+        "Si l’État détient le monopole de la contrainte légale, un danger majeur apparaît aussitôt : qui protège les citoyens contre les abus de l’État lui-même ? L’histoire montre que le pouvoir politique tend spontanément à s’étendre et à dégénérer en despotisme lorsqu’il ne rencontre aucun contrepoids. C’est à ce défi que répond le concept moderne d’État de droit, dans lequel la puissance publique est elle-même soumise au droit, encadrée par une Constitution et contrôlée par des juridictions indépendantes.",
+        "Charles de Montesquieu, dans De l’esprit des lois (1748), énonce le principe cardinal qui garantit la liberté politique : « C’est une expérience éternelle que tout homme qui a du pouvoir est porté à en abuser ; il va jusqu’à ce qu’il trouve des limites. [...] Pour qu’on ne puisse abuser du pouvoir, il faut que, par la disposition des choses, le pouvoir arrête le pouvoir. » Contre la confusion absolutiste où un seul organe fait la loi, l’exécute et juge les infractions, Montesquieu théorise la séparation et la balance des trois pouvoirs : le pouvoir législatif (élaborer et voter les lois), le pouvoir exécutif (appliquer les lois et conduire la politique) et le pouvoir judiciaire (trancher les litiges et sanctionner les infractions).",
+        "Dans cette architecture, l’indépendance du pouvoir judiciaire joue un rôle irremplaçable : un citoyen doit pouvoir contester devant un juge impartial une décision illégale prise par l’administration ou par le gouvernement. Au Sénégal, la Constitution consacre cette séparation des pouvoirs entre le Président de la République et le Gouvernement (exécutif), l’Assemblée nationale (législatif) et le pouvoir judiciaire incarné notamment par la Cour suprême et le Conseil constitutionnel, garant de la conformité des lois aux droits fondamentaux.",
+        "En outre, Baruch Spinoza dans le Traité théologico-politique (1670) rappelle que la fin véritable de l’État n’est pas de dominer les hommes ni de les maintenir dans la crainte, mais d’assurer la sécurité afin que chacun puisse exercer librement sa raison : « La fin de l’État est donc en réalité la liberté ». Un État qui étouffe la liberté de pensée, de presse ou d’expression trahit sa propre raison d’être et s’expose à l’instabilité."
       ],
       "encadres": [
         {
           "type": "METHODE",
-          "titre": "Analyser une citation politique en dissertation",
-          "contenu": "Face a une citation de Montesquieu, il convient d'identifier d'abord le danger denonce (le despotisme), ensuite le mecanisme propose (la balance des pouvoirs), et enfin la finalite recherchee (la preservation de la liberte politique).",
-          "conclusion": "Eviter la simple paraphrase et relier la pensee aux realites institutionnelles contemporaines."
+          "titre": "Mobiliser Montesquieu sur la liberté politique",
+          "contenu": "Rappelez toujours que la liberté politique selon Montesquieu ne consiste pas à faire ce que l’on veut, mais à « pouvoir faire ce que l’on doit vouloir » sous la protection de lois qui limitent l’arbitraire grâce à la séparation des pouvoirs."
         },
         {
-          "type": "ATTENTION",
-          "titre": "Confusion entre legalite et legitimite",
-          "contenu": "Une loi peut parfaitement etre legale (votee selon les formes reglementaires) tout en etant injuste ou illegitime au regard de la conscience morale ou des droits humains.",
-          "conclusion": "Le juriste examine la legalite, le philosophe interroge la legitimite."
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Le contrôle de constitutionnalité au Sénégal",
+          "contenu": "Lorsqu’une loi votée par l’Assemblée nationale ou un décret est déféré devant le Conseil constitutionnel sénégalais et censuré parce qu’il porte atteinte à un principe constitutionnel, on assiste à la mise en œuvre concrète de l’État de droit : le pouvoir arrête le pouvoir."
         }
       ],
-      "formules": [
-        "Pouvoir legislatif + Pouvoir executif + Pouvoir judiciaire = Separation et equilibre institutionnel."
-      ]
+      "formules": []
     },
     {
-      "titre": "3. Critiques philosophiques de l'Etat : de l'alienation a l'anarchisme",
+      "titre": "3. Les critiques radicales de l’État : marxisme, anarchisme et dérive totalitaire",
       "explication_complete": [
-        "Malgré ses pretentions protectrices, l'Etat fait l'objet de critiques radicales qui denoncent sa nature oppressive ou son inutilite fonciere. Dans la tradition marxiste, l'Etat n'est nullement un organisme neutre destine a realiser l'interet general. Selon Karl Marx et Friedrich Engels dans Le Manifeste du parti communiste, l'arme de l'Etat moderne n'est qu'un comite qui gere les affaires communes de la classe bourgeoise tout entiere.",
-        "Pour Marx, l'Etat est l'expression politique de l'alienation economique. Il reflete et consolide les rapports de domination de classe nes de la propriete privee des moyens de production. Dans une societe sans classes, l'Etat est appele a s'eteindre (depérissement de l'Etat) au profit d'une simple administration des choses.",
-        "Parallelement, la pensee anarchiste (avec Proudhon, Bakounine ou Stirner) rejette l'Etat de maniere absolue. Pour Pierre-Joseph Proudhon, quiconque met la main sur moi pour me gouverner est un usurpateur et un tyrannique; je le declare mon ennemi. L'anarchisme soutient que l'ordre social peut s'etablir spontanement par la cooperation libre et federative des individus, sans qu'il soit besoin d'un appareil coercitif centralise.",
-        "Friedrich Nietzsche, quant a lui, qualifie l'Etat de plus froid de tous les monstres froids. Il y voit un instrument de nivellement des consciences, un mecanisme artificiel qui etouffe la creativite individuelle, l'esprit critique et la volonte de puissance au profit d'une mediocrite de masse anonyme et bureaucratique."
+        "Malgré les promesses de l’État de droit, plusieurs grands courants philosophiques contestent l’idée que l’État puisse réellement incarner l’intérêt général et la justice. Au XIXe siècle, Karl Marx et Friedrich Engels (L’Idéologie allemande, 1846 ; Manifeste du parti communiste, 1848) renversent la conception hégélienne de l’État comme réalisation de la Raison universelle. Selon le matérialisme historique, l’État appartient à la superstructure politique et juridique déterminée par l’infrastructure économique. Dans une société divisée en classes antagonistes, l’État n’est pas un arbitre neutre : « le gouvernement moderne n’est qu’un comité qui gère les affaires communes de la classe bourgeoise tout entière ».",
+        "Par l’armée, la police, la fiscalité et le droit de propriété, l’État perpétue la domination économique de la classe possédante tout en présentant ses intérêts particuliers sous le masque universel de l’« intérêt général ». Pour Marx, l’émancipation humaine passe par l’abolition des classes sociales, qui rendra l’appareil coercitif inutile et conduira au « dépérissement de l’État », remplacé par une libre association des producteurs.",
+        "L’anarchisme (du grec an-arkhê, sans commandement), incarné notamment par Pierre-Joseph Proudhon et Mikhaïl Bakounine (Étatisme et anarchie, 1873), va encore plus loin en refusant même un État révolutionnaire transitoire. Pour Bakounine, tout pouvoir étatique corrompt nécessairement ceux qui l’exercent : « Si l’État existe, il y a forcément domination, par conséquent esclavage ». Loin de croire que la disparition de l’État engendre le chaos, les anarchistes affirment que l’ordre véritable naît de la coopération volontaire, du fédéralisme et de l’autogestion des travailleurs, sans appareil bureaucratique ni contrainte verticale.",
+        "Au XXe siècle, Friedrich Nietzsche avait déjà dénoncé dans Ainsi parlait Zarathoustra l’État comme « le plus froid de tous les monstres froids » qui ment en disant « Moi, l’État, je suis le peuple ». Hannah Arendt, dans Les Origines du totalitarisme (1951), analyse enfin le basculement extrême de l’État moderne dans le totalitarisme (nazisme, stalinisme), où l’appareil étatique abolit la frontière entre vie publique et vie privée, supprime tout pluralisme et recourt à la terreur et à l’idéologie pour dominer totalement les consciences. Ces critiques rappellent que l’État, même nécessaire, exige une vigilance citoyenne constante."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "L'illusion de l'interet general",
-          "contenu": "Selon la critique marxiste, l'invocation de l'interet general par l'appareil d'Etat dissimule les interets particuliers de la classe dominante economiquement.",
-          "conclusion": "L'appareil etatique est un instrument de domination de classe."
+          "titre": "Marx vs Bakounine sur la fin de l’État",
+          "contenu": "Marx prévoit une phase transitoire (prise du pouvoir d’État par le prolétariat) menant au dépérissement progressif de l’État. Bakounine rejette toute transition étatique et exige l’abolition immédiate de l’État, jugé intrinsèquement oppressif."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Ne pas caricaturer l’anarchisme",
+          "contenu": "En philosophie politique, l’anarchisme ne signifie pas le désordre violent ni la loi de la jungle, mais un projet d’organisation sociale horizontale fondé sur l’égalité, l’entraide et le refus de toute autorité coercitive."
         }
       ],
-      "formules": [
-        "Etat = Instrument d'oppression de classe (Marx) ou Monstre froid destructeur de la singularite (Nietzsche)."
-      ]
+      "formules": []
     },
     {
-      "titre": "4. Le citoyen face a l'injustice : la desobeissance civile",
+      "titre": "4. Légalité, légitimité et désobéissance civile face à la loi injuste",
       "explication_complete": [
-        "Lorsque l'Etat faillit a sa mission de justice ou promulgue des lois iniques, la question de la legitimite de la resistance se pose avec acuite. Faut-il obeir inconditionnellement aux lois de la cite ? Socrate, dans le Criton de Platon, choisit d'obeir aux lois d'Athenes et d'accepter sa condamnation a mort injuste pour ne pas ruiner l'ordre juridique de la cite qui l'a nourri et eduque.",
-        "Cependant, la tradition democratique moderne reconnait la legitimite de la desobeissance civile. Theorisee par Henry David Thoreau dans son essai eponyme, puis pratiquee par Mahatma Gandhi (Satyagraha) et Martin Luther King, la desobeissance civile est un acte public, non violent, conscient et de nature politique, contraires a la loi mais accompli generalement en vue d'apporter un changement dans la legislation ou la politique du gouvernement.",
-        "Contrairement au rivoltant ou au delinquant, le desobei civil accepte la sanction penale prevue par la loi car il en appelle a la conscience superieure de la communaute et a la justice fondamentale. Il ne s'agit pas de detruire l'Etat de droit, mais de le purifier de ses contradictions internes et de ses injustices institutionnalisees.",
-        "Au Senegal, la culture democratique accorde une place importante aux luttes citoyennes pacifiques et aux mouvements sociaux organises, encadres par les garanties constitutionnelles relatives aux libertes d'expression, de manifestation et d'association."
+        "L’existence de lois votées par un État ne suffit pas à garantir la justice. La philosophie politique établit ici une distinction capitale entre la légalité — ce qui est conforme aux lois positives en vigueur dans un État donné à un moment donné — et la légitimité — ce qui est juste, rationnel et conforme aux valeurs morales universelles et aux droits humains. Des régimes historiques tels que l’esclavage codifié par le Code noir, l’apartheid en Afrique du Sud ou les lois ségrégationnistes aux États-Unis étaient parfaitement légaux, mais profondément illégitimes et injustes.",
+        "Dès lors, que doit faire le citoyen lorsqu’une loi positive entre en conflit avec la justice ? L’Antiquité offre déjà deux figures emblématiques de ce dilemme. Dans le Criton de Platon, Socrate condamné injustement refuse de s’évader de prison afin de ne pas saper l’autorité des lois de la cité qui l’ont élevé. À l’inverse, dans l’Antigone de Sophocle, l’héroïne enfreint ouvertement le décret du roi Créon qui interdisait d’ensevelir son frère Polynice, invoquant les « lois non écrites et immuables » supérieures aux ordres d’un mortel.",
+        "À l’époque moderne, cette tension s’exprime dans le concept de désobéissance civile, théorisé par Henry David Thoreau (La Désobéissance civile, 1849), puis illustré par le Mahatma Gandhi (Satyagraha en Inde), Martin Luther King (mouvement des droits civiques) et John Rawls (Théorie de la justice, 1971). La désobéissance civile se définit comme un acte public, non violent, conscient et politique, contraire à une loi jugée gravement injuste, accompli dans le but d’éveiller la conscience collective et d’obtenir la réforme de cette loi.",
+        "Contrairement au délinquant qui agit en secret pour son intérêt personnel ou au révolutionnaire qui cherche à renverser l’État par les armes, le citoyen qui pratique la désobéissance civile assume ouvertement sa responsabilité et accepte la sanction légale pour témoigner de son respect envers l’idée même de droit. Loin de détruire l’État démocratique, cette vigilance critique — soutenue au Sénégal par une forte tradition de mobilisation citoyenne pacifique — constitue un ultime rempart qui rappelle aux gouvernants que la souveraineté appartient au peuple et que la loi doit servir la justice."
       ],
       "encadres": [
         {
-          "type": "EXEMPLE_RESOLU",
-          "titre": "La non-violence de Martin Luther King",
-          "contenu": "En refusant de ceder sa place dans le bus a Montgomery ou en manifestant pacifiquement a Birmingham, Martin Luther King violait les lois de segregation raciale (legalite injuste) pour affirmer la justice universelle (legitimite morale).",
-          "conclusion": "La desobeissance civile revele la tension saine entre la loi positive et la justice universelle."
+          "type": "REGLE",
+          "titre": "Les quatre critères de la désobéissance civile (John Rawls)",
+          "contenu": "Pour être distinguée de la simple délinquance, la désobéissance civile doit être : 1) publique, 2) non violente, 3) motivée par un principe de justice partagé (non par l’intérêt privé), 4) accompagnée de l’acceptation de la sanction légale."
+        },
+        {
+          "type": "METHODE",
+          "titre": "Utiliser la distinction légalité / légitimité au BAC",
+          "contenu": "Chaque fois qu’un sujet porte sur la justice, la loi ou l’obéissance à l’État, posez la distinction légalité (conformité au droit positif) / légitimité (conformité à la justice morale) : elle permet de dépasser la soumission aveugle sans tomber dans l’anomie."
         }
       ],
-      "formules": [
-        "Desobeissance civile = Action pacifique + Violation de la loi positive + Acceptation de la sanction + Appel a la justice."
-      ]
+      "formules": []
     }
   ],
   "exercices": [
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Definition et distinction des concepts etatiques",
-      "enonce": "Definissez brievement les notions de legalite et de legitimite. En vous appuyant sur un exemple concret pris dans le contexte socio-politique du Senegal, montrez qu'une mesure legale peut parfois etre contestee sur le plan de sa legitimite.",
+      "titre": "Distinguer légalité et légitimité par des exemples historiques",
+      "enonce": "Définissez précisément les notions de légalité et de légitimité, puis montrez à partir de deux exemples historiques précis qu’une loi peut être légale tout en étant moralement et politiquement illégitime.",
       "corrige_etapes": [
-        "Etape 1 : Definir la legalite comme la conformite d'un acte ou d'une loi aux regles juridiques etablies.",
-        "Etape 2 : Definir la legitimite comme la conformite de cette meme loi aux valeurs morales, ethiques et a l'acceptation populaire.",
-        "Etape 3 : Proposer un exemple senegalais, par exemple l'expropriation fonciere pour cause d'utilite publique dans une zone rurale ou periurbaine (comme a Diamniadio).",
-        "Etape 4 : Expliquer en quoi la procedure respecte la loi (legalite) mais peut susciter des contestations si les compensations sont jugees iniques par les populations concernees (defaut de legitimite)."
+        "Étape 1 — Définir la légalité : caractère de ce qui est conforme au droit positif (lois, décrets) officiellement promulgué par un État.",
+        "Étape 2 — Définir la légitimité : caractère de ce qui est fondé en raison, en justice et conforme aux droits fondamentaux de la personne humaine.",
+        "Étape 3 — Exemple 1 : Le régime de l’apartheid en Afrique du Sud reposait sur un arsenal législatif parfaitement légal au regard du droit interne, mais radicalement illégitime car il niait l’égalité humaine.",
+        "Étape 4 — Exemple 2 : Le Code noir (1685) légalisait l’esclavage dans les colonies françaises tout en violant la dignité inaliénable des êtres humains. Conclure que la justice exige toujours de soumettre la légalité au tribunal de la légitimité."
       ],
       "necessite_schema": false
     },
     {
       "numero": 2,
       "type": "Application",
-      "titre": "L'analyse du monopole de la violence",
-      "enonce": "Expliquez la formule de Max Weber selon laquelle l'Etat possede le monopole de l'usage physique legitime de la force. Pourquoi ce monopole est-il indispensable a l'existence de la societe civile ?",
+      "titre": "Comparer Hobbes et Rousseau sur le contrat social",
+      "enonce": "Expliquez pourquoi Thomas Hobbes et Jean-Jacques Rousseau, tout en recourant tous deux à la notion de contrat social, aboutissent à deux conceptions opposées de la souveraineté.",
       "corrige_etapes": [
-        "Etape 1 : Expliciter le concept weberien de l'Etat moderne fonde sur la centralisation de la force.",
-        "Etape 2 : Montrer que sans ce monopole, on retombe dans l'etat de nature hobbesien caracterise par la vendetta et l'insecurite generalisee.",
-        "Etape 3 : Souligner le caractere indissociable de la force et de la legitimite : la force seule engendre la tyrannie, la legitimite sans force reste impuissante."
+        "Étape 1 — Point commun méthodologique : tous deux rejettent le droit divin et fondent la légitimité de l’État sur un pacte rationnel entre les individus.",
+        "Étape 2 — Position de Hobbes (Léviathan) : l’état de nature étant une guerre permanente, les individus cèdent leur liberté à un souverain absolu extérieur au pacte afin d’obtenir la paix et la sécurité.",
+        "Étape 3 — Position de Rousseau (Du contrat social) : renoncer à sa liberté, c’est renoncer à sa qualité d’homme. Le contrat instaure la souveraineté inaliénable du peuple qui s’obéit à lui-même par la volonté générale.",
+        "Étape 4 — Bilan : Hobbes privilégie la sécurité au prix de l’absolutisme, tandis que Rousseau concilie sécurité et liberté dans la république démocratique."
       ],
       "necessite_schema": false
     },
     {
       "numero": 3,
       "type": "Approfondissement",
-      "titre": "Dissertation philosophique : L'Etat est-il l'ennemi de la liberte ?",
-      "enonce": "Redigez l'introduction et le plan detaille d'une dissertation portant sur le sujet suivant : L'Etat est-il l'ennemi de la liberte ?",
+      "titre": "La séparation des pouvoirs face au risque despotique",
+      "enonce": "Expliquez la formule de Montesquieu : « Pour qu’on ne puisse abuser du pouvoir, il faut que, par la disposition des choses, le pouvoir arrête le pouvoir. » En quoi ce principe est-il vital pour un État de droit contemporain ?",
       "corrige_etapes": [
-        "Etape 1 : Amorce (constat de la tension apparente entre l'autorite coercitive de l'Etat et l'autonomie individuelle).",
-        "Etape 2 : Problematique (Dans quelle mesure l'Etat, cense reprimer et contraindre, garantit-il paradoxalement la liberte au lieu de l'aneantir ?).",
-        "Etape 3 : Plan en trois parties : I. L'Etat percu comme menace et oppresseur (vision anarchiste et marxiste). II. L'Etat comme condition de la liberte civile et de la securite (vision contractualiste de Hobbes et Rousseau). III. L'Etat de droit et la garantie institutionnelle des libertes concretes (separation des pouvoirs)."
+        "Étape 1 — Partir du constat réaliste de Montesquieu : tout homme investi d’un pouvoir tend naturellement à en abuser ; on ne peut donc compter sur la seule vertu personnelle des dirigeants.",
+        "Étape 2 — Expliciter le mécanisme institutionnel : diviser les fonctions étatiques en trois pouvoirs distincts (législatif, exécutif, judiciaire) dotés de facultés d’empêcher ou de contrôler les excès des autres.",
+        "Étape 3 — Montrer l’actualité dans l’État de droit (exemple du Sénégal) : contrôle parlementaire, indépendance de la magistrature et contrôle de constitutionnalité garantissent les droits des citoyens contre l’arbitraire.",
+        "Étape 4 — Nuancer : la séparation des pouvoirs n’est pas un isolement paralysant mais un équilibre dynamique au service de la liberté politique."
       ],
       "necessite_schema": false
     },
     {
       "numero": 4,
-      "type": "Sujet_Examen",
-      "titre": "Commentaire de texte philosophique (Montesquieu)",
-      "enonce": "Degagez l'interet philosophique du texte suivant extrait de De l'esprit des lois de Montesquieu : 'C'est une experience eternelle que tout homme qui a du pouvoir est porte a en abuser... Pour qu'on ne puisse abuser du pouvoir, il faut que, par la disposition des choses, le pouvoir arrete le pouvoir.'",
+      "type": "Approfondissement",
+      "titre": "Désobéissance civile et respect de l’État de droit",
+      "enonce": "Désobéir publiquement à une loi injuste, est-ce détruire l’État de droit ou au contraire en défendre l’esprit ? Appuyez votre argumentation sur Socrate, Thoreau et John Rawls.",
       "corrige_etapes": [
-        "Etape 1 : Formuler la these du texte (la tendance naturelle au despotisme liee a l'exercice du pouvoir et la necessite d'un contre-pouvoir institutionnel).",
-        "Etape 2 : Expliquer les notions cles ('experience eternelle', 'abuser du pouvoir', 'le pouvoir arrete le pouvoir').",
-        "Etape 3 : Discuter la portee de ce texte en montrant qu'il fonde l'architecture moderne de l'Etat de droit et du constitutionnalisme."
+        "Étape 1 — Exposer l’objection de l’ordre juridique (Socrate dans le Criton) : si chaque citoyen choisissait les lois auxquelles il obéit, l’autorité du droit s’effondrerait au profit du chaos.",
+        "Étape 2 — Montrer la légitimité morale de la résistance pacifique (Thoreau, Gandhi, Martin Luther King) : obéir aveuglément à une loi manifestement inique rend le citoyen complice de l’injustice.",
+        "Étape 3 — Articuler la synthèse avec John Rawls : la désobéissance civile ne détruit pas l’État de droit car elle est publique, non violente et accepte la sanction ; elle vise à corriger une contradiction interne du droit au nom des principes mêmes de justice qui fondent la démocratie."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "Dissertation type BAC Sénégal : Peut-on se passer de l’État ?",
+      "enonce": "Sujet de dissertation : « L’État est-il un mal nécessaire ou un obstacle à la liberté des hommes ? »",
+      "corrige_etapes": [
+        "INTRODUCTION RÉDIGÉE : Présent dans presque tous les aspects de notre existence — de l’état civil aux impôts, de l’école publique à la police et aux tribunaux — l’État apparaît comme une réalité incontournable de la vie moderne. Pourtant, son statut suscite un profond paradoxe : d’un côté, il est invoqué comme le garant indispensable de la paix, de la justice et des droits fondamentaux ; de l’autre, il exerce une contrainte permanente qui semble brider l’autonomie des individus et qui peut basculer dans l’oppression. Dès lors, faut-il considérer l’État comme un obstacle structurel à la liberté humaine dont on devrait s’affranchir, ou comme un mal nécessaire, voire une institution positive indispensable à l’épanouissement de la liberté ? Nous montrerons d’abord pourquoi l’État est dénoncé comme une menace pour la liberté, nous établirons ensuite en quoi son existence apparaît nécessaire pour garantir la sécurité et les droits, avant de préciser à quelles conditions un État démocratique de droit dépasse le statut de simple mal nécessaire pour devenir le cadre même de la liberté.",
+        "I. THÈSE — L’ÉTAT COMME OBSTACLE ET INSTRUMENT DE DOMINATION : 1) Par sa nature coercitive (monopole de la violence physique selon Max Weber), l’État impose des lois, des taxes et des sanctions qui restreignent la spontanéité individuelle. 2) Selon la critique marxiste (Marx, Manifeste du parti communiste), l’État n’est pas un arbitre impartial mais l’instrument par lequel la classe économiquement dominante protège ses privilèges sous couvert d’intérêt général. 3) Les penseurs anarchistes (Bakounine, Proudhon) et Nietzsche (« le plus froid de tous les monstres froids ») dénoncent la logique intrinsèquement bureaucratique et oppressive de tout appareil étatique, dont les dérives totalitaires du XXe siècle (Hannah Arendt) illustrent le danger suprême. — Transition : Cependant, supprimer l’État suffirait-il à instaurer une société libre et harmonieuse, ou livrerait-il au contraire les plus faibles à la loi du plus fort ?",
+        "II. ANTITHÈSE — L’ÉTAT COMME CONDITION NÉCESSAIRE DE LA PAIX ET DE LA SÉCURITÉ : 1) Sans autorité commune ni juge impartial, la société risque de sombrer dans l’état de guerre de tous contre tous décrit par Thomas Hobbes dans le Léviathan, où la peur permanente rend toute liberté illusoire. 2) John Locke montre que l’État est institué précisément pour protéger les droits naturels (vie, liberté, propriété) qui resteraient précaires sans puissance publique. 3) Dans les sociétés contemporaines, l’État assure en outre des missions vitales de solidarité et d’égalité (éducation publique, infrastructures, santé, justice indépendante) qu’aucune initiative privée isolée ne saurait garantir à tous les citoyens. — Transition : Si l’on ne peut se passer de l’État sans péril, faut-il pour autant se résigner à le subir comme un simple « mal nécessaire », ou peut-on l’organiser pour qu’il devienne l’instrument même de notre liberté ?",
+        "III. SYNTHÈSE — L’ÉTAT DE DROIT DÉMOCRATIQUE COMME ACCOMPLISSEMENT DE LA LIBERTÉ : 1) L’État cesse d’être un obstacle lorsqu’il repose sur la souveraineté populaire et la volonté générale (Rousseau) : en obéissant à la loi qu’il contribue à faire, le citoyen n’est soumis à aucun maître particulier. 2) Pour prévenir tout abus de pouvoir, l’État doit être encadré par la séparation des pouvoirs (Montesquieu), une Constitution protectrice des libertés et une justice indépendante. 3) Comme l’affirme Spinoza, « la fin de l’État est en réalité la liberté » ; cette finalité exige toutefois une citoyenneté active, capable d’exercer un contrôle démocratique permanent et, si besoin, une résistance pacifique face aux lois injustes.",
+        "CONCLUSION RÉDIGÉE : L’État n’est ni un bien absolu qu’il faudrait vénérer aveuglément, ni un mal irrémédiable qu’il conviendrait de détruire. S’il devient effectivement un obstacle redoutable lorsqu’il confisque le pouvoir ou sert des intérêts particuliers, son absence expose les hommes à l’arbitraire des plus forts. C’est donc sous la forme d’un État de droit démocratique, limité par la séparation des pouvoirs et vivifié par la vigilance critique des citoyens, que l’État cesse d’être un simple mal nécessaire pour devenir la garantie concrète de la justice et de la liberté."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Commentaire de texte philosophique : Spinoza, la véritable fin de l’État",
+      "enonce": "Dégagez l’intérêt philosophique de ce texte à partir de son étude ordonnée :\n\n« La fin de l’État n’est pas de faire passer les hommes de la condition d’êtres raisonnables à celle de bêtes brutes ou d’automates, mais au contraire il est institué pour que leur âme et leur corps s’acquittent en sûreté de toutes leurs fonctions, pour qu’eux-mêmes usent d’une raison libre, pour qu’ils ne luttent point de haine, de colère ou de ruse, pour qu’ils se supportent sans malveillance les uns les autres. La fin de l’État est donc en réalité la liberté. »\n— Baruch Spinoza, Traité théologico-politique, chapitre XX (1670).",
+      "corrige_etapes": [
+        "INTRODUCTION RÉDIGÉE : Dans cet extrait du chapitre XX du Traité théologico-politique (1670), Baruch Spinoza s’interroge sur la finalité ultime de l’institution étatique et sur son rapport à la liberté des citoyens. Contre les conceptions autoritaires qui réduisent la politique à la domination et à la soumission passive, Spinoza défend la thèse paradoxale et exigeante selon laquelle la véritable fin de l’État n’est pas l’asservissement mais la liberté. Le texte s’organise en trois étapes : d’abord le rejet de la dérive despotique qui déshumanise les sujets, ensuite l’énoncé des buts positifs de l’État (sécurité, usage libre de la raison, concorde civile), enfin la formule synthétique qui identifie la finalité de l’État à la liberté.",
+        "ÉTUDE ORDONNÉE — MOUVEMENT 1 (Ce que l’État ne doit pas être) : Spinoza commence par une définition négative vigoureuse. Un État qui gouverne par la terreur, la censure ou la manipulation transforme des « êtres raisonnables » en « bêtes brutes » (livrées aux passions aveugles) ou en « automates » (obéissant mécaniquement sans penser). Un tel régime trahit l’essence même de la communauté politique.",
+        "ÉTUDE ORDONNÉE — MOUVEMENT 2 (Sécurité, raison libre et paix civile) : Spinoza précise ensuite les fonctions positives de l’État : assurer la « sûreté » matérielle et physique du corps et de l’âme afin que les citoyens puissent exercer une « raison libre ». On note ici la complémentarité entre sécurité et liberté : loin de s’opposer, la paix civile (absence de haine, de colère et de ruse) est le terreau nécessaire à la libre expression de la pensée et à la tolérance mutuelle.",
+        "ÉTUDE ORDONNÉE — MOUVEMENT 3 (La liberté comme fin suprême) : La conclusion lapidaire « La fin de l’État est donc en réalité la liberté » renverse l’opposition simpliste entre ordre étatique et émancipation. L’État n’est légitime que dans la mesure où il crée les conditions d’une vie rationnelle et pacifique.",
+        "INTÉRÊT PHILOSOPHIQUE ET DISCUSSION CRITIQUE : Ce texte constitue un manifeste majeur en faveur de la liberté de pensée et d’expression, en rupture directe avec l’absolutisme hobbesien qui subordonnait la liberté à la sécurité. Il préfigure l’État de droit libéral et démocratique (Locke, Montesquieu). On peut toutefois confronter cet idéal aux réalités historiques soulignées par Marx (l’État peut masquer des rapports de domination économique) et par Hannah Arendt (les États totalitaires ont précisément réalisé le cauchemar spinoziste de transformer les citoyens en automates). L’actualité du texte demeure donc entière comme critère normatif pour juger tout pouvoir politique.",
+        "CONCLUSION RÉDIGÉE : En affirmant que l’État est institué pour permettre l’usage d’une raison libre dans la sûreté, Spinoza offre un critère décisif de légitimité politique. Tout pouvoir qui exige l’obéissance aveugle au prix de la dignité intellectuelle se condamne lui-même : la sécurité n’a de valeur que lorsqu’elle sert la liberté."
       ],
       "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "Quel philosophe definit l'Etat par le monopole de l'usage physique legitime de la force ?",
+      "question": "Selon Max Weber, qu’est-ce qui caractérise spécifiquement l’État moderne ?",
       "options": [
-        "Thomas Hobbes",
-        "Max Weber",
-        "Karl Marx",
-        "Jean-Jacques Rousseau"
+        "L’absence de lois écrites",
+        "Le monopole de la violence physique légitime sur un territoire donné",
+        "La suppression de la justice",
+        "La fusion de tous les partis politiques"
       ],
       "correctIndex": 1,
-      "explanation": "Max Weber est le sociologue et philosophe celebre pour avoir defini l'Etat moderne par ce monopole coercitif et territorial."
+      "explanation": "Max Weber définit l’État par le monopole de la contrainte physique reconnue comme légitime sur un territoire donné."
     },
     {
-      "question": "Selon Thomas Hobbes, quel est l'etat initial de l'humanite avant le contrat social ?",
+      "question": "Comment Thomas Hobbes décrit-il l’état de nature dans le Léviathan ?",
       "options": [
-        "Un age d'or de paix et d'egalite",
-        "Une societe equitable et cooperative",
-        "Un etat de guerre de tous contre tous",
-        "Une democratie directe primitive"
-      ],
-      "correctIndex": 2,
-      "explanation": "Pour Hobbes, l'etat de nature est un etat d'insecurite totale et de guerre permanente qui necessite l'instauration d'un souverain fort."
-    },
-    {
-      "question": "A qui doit-on la theorie de la separation des pouvoirs legislatif, executif et judiciaire ?",
-      "options": [
-        "Montesquieu",
-        "Voltaire",
-        "Rousseau",
-        "Descartes"
-      ],
-      "correctIndex": 0,
-      "explanation": "Montesquieu formalise la separation des pouvoirs dans De l'esprit des lois pour eviter le despotisme."
-    },
-    {
-      "question": "Comment Karl Marx considere-t-il l'Etat dans la societe capitaliste ?",
-      "options": [
-        "Un arbitre neutre au service de l'interet general",
-        "Un comite gerant les affaires de la classe bourgeoise",
-        "Une institution divine intouchable",
-        "Le produit direct de la volonte generale"
+        "Un âge d’or parfaitement pacifique",
+        "Un état de guerre de tous contre tous où l’homme est un loup pour l’homme",
+        "Une démocratie directe achevée",
+        "Un État de droit déjà constitué"
       ],
       "correctIndex": 1,
-      "explanation": "Marx analyse l'Etat comme un instrument d'oppression au service de la classe dominante economiquement."
+      "explanation": "Chez Hobbes, l’absence d’autorité commune engendre une insécurité permanente qui pousse les hommes à conclure le contrat social."
     },
     {
-      "question": "Qu'est-ce que la desobeissance civile selon Henry David Thoreau et Martin Luther King ?",
+      "question": "Selon John Locke, quelle est la finalité première du contrat social ?",
       "options": [
-        "Une revolution armee pour renverser le gouvernement",
-        "Un acte delictueux cache et guide par l'interet personnel",
-        "Un acte public, pacifique et conscient de violation d'une loi injuste",
-        "Une soumission aveugle a toutes les decisions de l'autorite"
+        "Instaurer un souverain absolu sans limites",
+        "Garantir et protéger les droits naturels des individus (vie, liberté, propriété)",
+        "Abolir toute propriété privée",
+        "Supprimer le pouvoir judiciaire"
       ],
-      "correctIndex": 2,
-      "explanation": "La desobeissance civile est pacifique, publique et assume la sanction legale tout en contestant la legitimite morale d'une loi."
+      "correctIndex": 1,
+      "explanation": "Locke fonde le libéralisme politique : le pouvoir étatique est limité et révocable s’il viole les droits naturels."
     },
     {
-      "question": "Quel auteur qualifie l'Etat de 'plus froid de tous les monstres froids' ?",
+      "question": "Chez Jean-Jacques Rousseau, quelle différence distingue la « volonté générale » de la « volonté de tous » ?",
       "options": [
-        "Friedrich Nietzsche",
-        "Baruch Spinoza",
-        "Emmanuel Kant",
-        "John Locke"
+        "Aucune, les deux expressions sont identiques.",
+        "La volonté générale vise l’intérêt commun, tandis que la volonté de tous n’est que la somme d’intérêts particuliers.",
+        "La volonté générale est décidée par un seul roi.",
+        "La volonté de tous exclut les citoyens."
+      ],
+      "correctIndex": 1,
+      "explanation": "Dans Du contrat social, seule la volonté générale orientée vers le bien commun fonde des lois véritablement légitimes."
+    },
+    {
+      "question": "Quels sont les trois pouvoirs distingués par Montesquieu dans De l’esprit des lois ?",
+      "options": [
+        "Économique, militaire et religieux",
+        "Législatif, exécutif et judiciaire",
+        "Local, régional et international",
+        "Naturel, moral et technique"
+      ],
+      "correctIndex": 1,
+      "explanation": "La séparation entre pouvoir législatif, pouvoir exécutif et pouvoir judiciaire empêche le despotisme en faisant en sorte que « le pouvoir arrête le pouvoir »."
+    },
+    {
+      "question": "Quelle est la finalité ultime de l’État selon Baruch Spinoza dans le Traité théologico-politique ?",
+      "options": [
+        "La conquête militaire",
+        "La liberté",
+        "L’uniformité absolue des opinions",
+        "La crainte permanente des sujets"
+      ],
+      "correctIndex": 1,
+      "explanation": "Spinoza affirme que l’État assure la sûreté afin que les citoyens puissent exercer librement leur raison : « La fin de l’État est donc en réalité la liberté »."
+    },
+    {
+      "question": "Selon Karl Marx, que devient l’État dans une société sans classes ?",
+      "options": [
+        "Il devient un empire absolu.",
+        "Il est appelé au dépérissement car sa fonction de domination de classe disparaît.",
+        "Il remplace totalement la société civile.",
+        "Il reste identique à l’État bourgeois."
+      ],
+      "correctIndex": 1,
+      "explanation": "Pour Marx et Engels, l’État étant lié à l’antagonisme des classes, la fin des classes sociales entraîne le dépérissement de l’appareil coercitif."
+    },
+    {
+      "question": "Quelle est la position de l’anarchiste Mikhaïl Bakounine face à l’État ?",
+      "options": [
+        "Il souhaite renforcer l’État central.",
+        "Il exige l’abolition immédiate de tout État, jugé intrinsèquement source de domination.",
+        "Il défend la monarchie absolue.",
+        "Il soutient la dictature provisoire de l’État."
+      ],
+      "correctIndex": 1,
+      "explanation": "Bakounine s’oppose à Marx en affirmant que même un État dit révolutionnaire reproduit la domination et doit être immédiatement aboli."
+    },
+    {
+      "question": "Comment Friedrich Nietzsche qualifie-t-il l’État dans Ainsi parlait Zarathoustra ?",
+      "options": [
+        "Le gardien parfait de la vertu",
+        "Le plus froid de tous les monstres froids",
+        "La volonté générale incarnée",
+        "Le garant absolu de l’art"
+      ],
+      "correctIndex": 1,
+      "explanation": "Nietzsche critique l’État moderne comme un mécanisme impersonnel qui nivelle les individus et se fait passer frauduleusement pour le peuple."
+    },
+    {
+      "question": "Quelle distinction sépare la légalité de la légitimité ?",
+      "options": [
+        "La légalité renvoie à la conformité aux lois positives, la légitimité à la conformité à la justice et aux valeurs morales.",
+        "La légalité dépend de la morale, la légitimité dépend de la police.",
+        "Toute loi légale est automatiquement légitime.",
+        "La légitimité n’existe pas en démocratie."
       ],
       "correctIndex": 0,
-      "explanation": "Nietzsche critique l'Etat comme une machine artificielle et anonyme qui etouffe la vitalite et la creativite humaine."
+      "explanation": "Une loi peut être votée régulièrement (légale) tout en étant injuste (illégitime), comme les lois ségrégationnistes ou l’apartheid."
+    },
+    {
+      "question": "Lequel de ces caractères est indispensable à la désobéissance civile selon Thoreau et Rawls ?",
+      "options": [
+        "Le secret et l’usage de la violence armée",
+        "Le caractère public, non violent et l’acceptation de la sanction légale",
+        "La recherche d’un enrichissement personnel",
+        "Le refus de tout dialogue avec la société"
+      ],
+      "correctIndex": 1,
+      "explanation": "La désobéissance civile est un acte politique public et pacifique qui assume la sanction pour appeler la communauté à corriger une loi injuste."
+    },
+    {
+      "question": "Dans le Criton de Platon, quelle attitude Socrate adopte-t-il face à sa condamnation injuste ?",
+      "options": [
+        "Il organise une révolte armée contre Athènes.",
+        "Il refuse de s’évader afin de ne pas ruiner l’autorité des lois de la cité.",
+        "Il fuit secrètement en exil.",
+        "Il nie l’existence de toute justice."
+      ],
+      "correctIndex": 1,
+      "explanation": "Socrate distingue l’injustice des juges de la valeur des lois de la cité et refuse de détruire le pacte civique par une fuite illégale."
     }
   ],
   "fiche_memo": [
-    "Etat de nature : Situation hypothetique d'absence de loi et d'autorite politique.",
-    "Contrat social : Pacte fondateur par lequel les individus instituent l'Etat pour garantir leur securite et leurs droits.",
-    "Monopole de la violence legitime : Attribut exclusif de l'Etat selon Max Weber.",
-    "Separation des pouvoirs : Principe de Montesquieu garantissant la liberte politique par l'equilibre des institutions.",
-    "Legalite : Conformite d'un acte aux lois ecrites en vigueur.",
-    "Legitimite : Valeur morale et acceptation populaire qui fonde le droit d'obeir a l'autorite.",
-    "Desobeissance civile : Resistance pacifique et publique face a une loi jugee injuste."
+    "Max Weber (Le Savant et le Politique) : l’État détient « le monopole de la violence physique légitime » sur un territoire donné.",
+    "Thomas Hobbes (Léviathan) : face à la guerre de tous contre tous, le contrat social fonde un souverain absolu garant de la paix et de la sécurité.",
+    "John Locke (Second Traité du gouvernement civil) : le contrat social institue un État limité chargé de protéger les droits naturels (vie, liberté, propriété).",
+    "Jean-Jacques Rousseau (Du contrat social) : la souveraineté appartient au peuple ; la loi légitime exprime la volonté générale (intérêt commun).",
+    "Montesquieu (De l’esprit des lois) : séparation des pouvoirs (législatif, exécutif, judiciaire) afin que « le pouvoir arrête le pouvoir ».",
+    "Spinoza (Traité théologico-politique) : « La fin de l’État est donc en réalité la liberté. »",
+    "Critiques radicales : Marx voit dans l’État un instrument de domination de classe appelé à dépérir ; Bakounine (anarchisme) réclame son abolition immédiate.",
+    "Légalité (droit positif) vs légitimité (justice morale) : fonde la désobéissance civile (Thoreau, Gandhi, Martin Luther King, Rawls), acte public et non violent."
   ],
   "lexique": [
     {
-      "terme": "Anarchisme",
-      "definition": "Doctrine politique qui rejette toute forme d'autorite etatique et prone l'auto-organisation spontanee de la societe."
+      "terme": "État",
+      "definition": "Ensemble permanent d’institutions politiques, juridiques et administratives exerçant la souveraineté sur un peuple et un territoire."
     },
     {
-      "terme": "Contractualisme",
-      "definition": "Courant philosophique fondant l'origine de la societe et de l'Etat sur un contrat ou pacte social entre les individus."
+      "terme": "Souveraineté",
+      "definition": "Autorité politique suprême et indépendante, qui ne reconnaît aucun pouvoir au-dessus d’elle dans l’ordre interne."
     },
     {
-      "terme": "Despotisme",
-      "definition": "Regime politique ou un gouvernant exerce un pouvoir absolu et arbitraire sans contre-pouvoir."
+      "terme": "Contrat social",
+      "definition": "Fictions ou pactes rationnels par lesquels les individus fondent légitimement la société politique et l’autorité de l’État."
     },
     {
-      "terme": "Legalite",
-      "definition": "Caractere de ce qui est conforme aux textes juridiques et aux lois etablies par l'Etat."
+      "terme": "Volonté générale",
+      "definition": "Chez Rousseau, volonté du corps politique orientée exclusivement vers l’intérêt commun, distincte de la somme des intérêts privés."
     },
     {
-      "terme": "Legitimite",
-      "definition": "Fondement moral et politique qui donne a une autorite le droit d'etre respectee et obei."
+      "terme": "État de droit",
+      "definition": "Système institutionnel dans lequel la puissance publique est elle-même soumise au droit, à la Constitution et au contrôle de juges indépendants."
     },
     {
-      "terme": "Souverainete",
-      "definition": "Autorite supreme detentrice du pouvoir politique supreme et inconditionnel sur un territoire."
+      "terme": "Séparation des pouvoirs",
+      "definition": "Principe formulé par Montesquieu consistant à répartir les fonctions législative, exécutive et judiciaire entre des organes distincts pour éviter le despotisme."
+    },
+    {
+      "terme": "Légalité",
+      "definition": "Conformité d’un acte ou d’une norme aux lois positives effectivement en vigueur dans un État."
+    },
+    {
+      "terme": "Légitimité",
+      "definition": "Conformité d’un pouvoir ou d’une loi aux principes de justice, de raison et de dignité humaine, fondant l’adhésion libre des citoyens."
+    },
+    {
+      "terme": "Désobéissance civile",
+      "definition": "Violation publique, consciente et non violente d’une loi jugée gravement injuste, visant sa réforme tout en acceptant la sanction légale."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Weber",
+      "front": "Quelle est la définition sociologique de l’État selon Max Weber ?",
+      "back": "L’État est la communauté humaine qui revendique avec succès le monopole de la violence physique légitime sur un territoire donné."
+    },
+    {
+      "tag": "Contractualisme",
+      "front": "En quoi Locke s’oppose-t-il à Hobbes sur le contrat social ?",
+      "back": "Hobbes fonde un souverain absolu pour garantir la sécurité ; Locke institue un État limité qui protège les droits naturels et peut être révoqué s’il devient tyrannique."
+    },
+    {
+      "tag": "Montesquieu",
+      "front": "Quel mécanisme protège la liberté politique contre le despotisme selon Montesquieu ?",
+      "back": "La séparation et l’équilibre des trois pouvoirs (législatif, exécutif, judiciaire), afin que « le pouvoir arrête le pouvoir »."
+    },
+    {
+      "tag": "Critiques",
+      "front": "Comment Marx et Bakounine critiquent-ils l’État ?",
+      "back": "Marx y voit un instrument de domination de la classe bourgeoise appelé à dépérir ; Bakounine juge tout État intrinsèquement oppressif et veut son abolition immédiate."
+    },
+    {
+      "tag": "Distinction",
+      "front": "Quelle est la différence entre légalité et légitimité ?",
+      "back": "La légalité est la conformité au droit positif en vigueur ; la légitimité est la conformité à la justice morale et aux droits fondamentaux."
+    },
+    {
+      "tag": "Citoyenneté",
+      "front": "Qu’est-ce qui distingue la désobéissance civile de la délinquance ?",
+      "back": "La désobéissance civile est publique, non violente, motivée par l’exigence de justice universelle et assume ouvertement la sanction prévue par la loi."
     }
   ],
   "metadata_future": {
     "wolof_pret": false
-  },
-  "partie": "Philosophie politique",
-  "resume_court": "Etude approfondie de l'Etat, de sa necessite fondee sur le contrat social, des garanties de l'Etat de droit et des critiques marxistes et anarchistes."
+  }
 }

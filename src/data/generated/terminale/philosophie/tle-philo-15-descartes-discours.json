@@ -6,244 +6,440 @@
   "numero_chapitre": 15,
   "titre_chapitre": "Œuvre : Descartes, Discours de la méthode",
   "duree_heures": 6,
+  "partie": "Domaine V — Étude d’œuvres intégrales",
+  "resume_court": "Publié en 1637, le Discours de la méthode inaugure la philosophie moderne en plaçant la raison autonome au fondement du savoir : critique de la scolastique, quatre règles de la méthode, morale par provision, doute méthodique, Cogito, preuves de Dieu et maîtrise technique de la nature.",
   "objectifs_pedagogiques": [
-    "Connaître la structure en six parties du Discours de la méthode (1637)",
-    "Maîtriser les quatre préceptes de la méthode (évidence, analyse, synthèse, dénombrement)",
-    "Expliquer le doute méthodique, le Cogito et la morale par provision"
+    "Maîtriser l’architecture en six parties du Discours de la méthode (1637) et son projet rationaliste.",
+    "Expliquer et appliquer les quatre règles de la méthode (évidence, analyse, synthèse, dénombrement).",
+    "Comprendre le rôle de la morale par provision (ses maximes) face à la table rase intellectuelle.",
+    "Reconstituer la démarche métaphysique de la quatrième partie : doute méthodique, Cogito, dualisme et preuves de l’existence de Dieu.",
+    "Analyser le projet scientifique et technique de la sixième partie (« comme maîtres et possesseurs de la nature »)."
   ],
   "prerequis": [
-    "Notion de vérité et de certitude",
-    "Définition de la conscience et de la pensée",
-    "Sens de la critique des traditions et du dogmatisme"
+    "La distinction entre opinion, croyance, doute et certitude.",
+    "Les notions de raison, de conscience et de vérité.",
+    "La critique des préjugés et du dogmatisme."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "En quelle année et dans quelle langue Descartes publie-t-il le Discours de la méthode ?",
+      "options": [
+        "En 1637, en français, afin d’être lu par tout esprit usant de sa raison naturelle.",
+        "En 1789, en latin, exclusivement pour les professeurs de la Sorbonne.",
+        "En 1515, en grec ancien, comme commentaire d’Aristote.",
+        "En 1680, en anglais, à Londres."
+      ],
+      "correctIndex": 0,
+      "explanation": "Publié anonymement à Leyde en 1637 en français, le Discours rompt avec le latin scolastique pour s’adresser au « bon sens » universel."
+    },
+    {
+      "question": "Quel est l’ordre exact des quatre règles de la méthode dans la deuxième partie ?",
+      "options": [
+        "Synthèse, dénombrement, évidence, analyse.",
+        "Évidence, analyse (division), synthèse (ordre), dénombrement (revue complète).",
+        "Doute, foi, autorité, expérience.",
+        "Observation, hypothèse, tradition, conclusion."
+      ],
+      "correctIndex": 1,
+      "explanation": "Les quatre préceptes sont : 1) l’évidence (éviter précipitation et prévention), 2) l’analyse, 3) la synthèse, 4) le dénombrement."
+    },
+    {
+      "question": "Pourquoi Descartes élabore-t-il une « morale par provision » dans la troisième partie ?",
+      "options": [
+        "Parce qu’il renonce définitivement à chercher la vérité en morale.",
+        "Pour continuer à vivre et agir résolument pendant que sa raison reconstruit les fondements du savoir.",
+        "Pour obéir aux passions plutôt qu’à la raison.",
+        "Pour renverser immédiatement les lois politiques de son pays."
+      ],
+      "correctIndex": 1,
+      "explanation": "Comme on se loge commodément pendant qu’on rebâtit sa maison, la morale par provision évite l’irrésolution dans l’action durant le doute théorique."
+    }
   ],
   "sections": [
     {
-      "titre": "1. Le projet cartésien et la structure du Discours de la méthode",
+      "titre": "1. Le projet cartésien et l’architecture en six parties du Discours (1637)",
       "explication_complete": [
-        "Publié en 1637 de manière anonyme à Leyde, le Discours de la méthode pour bien conduire sa raison, et chercher la vérité dans les sciences constitue l'acte de naissance de la philosophie moderne. René Descartes y dresse un bilan critique de sa formation au Collège de La Flèche. Bien qu'ayant reçu l'une des instructions les plus prestigieuses de son époque, il constate que l'érudition traditionnelle accumule des opinions incertaines, des controverses stériles et des savoirs dépourvus de fondements solides.",
-        "Face à cette crise du savoir scolastique, Descartes ne propose pas une simple réforme de l'école, mais une refondation totale de la connaissance humaine. L'ouvrage est conçu comme une préface modeste à trois traités scientifiques (la Dioptrique, les Météores et la Géométrie), mais il est devenu le manifeste universel du rationalisme. La structure de l'œuvre s'articule en six parties rigoureusement agencées qui mènent le lecteur de l'autobiographie intellectuelle aux considérations métaphysiques et physiques les plus audacieuses.",
-        "La première partie pose les bases d'une critique radicale du savoir établi à travers le parcours biographique de l'auteur. La deuxième partie expose les quatre règles fondamentales de la nouvelle méthode. La troisième partie élabore une morale par provision pour agir pendant que la raison fait table rase. La quatrième partie établit le fondement métaphysique incontestable de la pensée : le doute méthodique et le Cogito. Enfin, les cinquième et sixième parties explorent les applications scientifiques de la physique mécaniste et esquissent les conditions éthiques et politiques de la recherche."
+        "Publié en 1637 à Leyde comme préface à trois essais scientifiques (La Dioptrique, Les Météores et La Géométrie), le Discours de la méthode pour bien conduire sa raison et chercher la vérité dans les sciences marque l’acte de naissance de la philosophie moderne. Dès la célèbre phrase inaugurale — « Le bon sens est la chose du monde la mieux partagée » — René Descartes affirme l’égalité fondamentale des êtres humains quant à la faculté de juger et de distinguer le vrai du faux (la raison). Si nos opinions divergent tant, ce n’est pas que certains soient privés de raison, mais parce que nous conduisons nos pensées par des voies différentes : « ce n’est pas assez d’avoir l’esprit bon, mais le principal est de l’appliquer bien. »",
+        "Rédigé à la première personne et en langue française plutôt qu’en latin universitaire, l’ouvrage se présente comme une « histoire » ou une « fable » intellectuelle, et non comme un traité dogmatique imposé par autorité. Dans la première partie, Descartes dresse un bilan lucide et déçu de ses études au prestigieux collège jésuite de La Flèche. Il rend hommage aux lettres, aux langues et surtout aux mathématiques pour « la certitude et l’évidence de leurs raisons », mais constate que la philosophie scolastique héritée d’Aristote n’offre que des disputes stériles où rien n’est hors de doute. Il décide alors d’abandonner l’étude des livres pour lire dans « le grand livre du monde » (les voyages, la fréquentation d’hommes divers), avant de se tourner vers l’étude de soi-même.",
+        "L’ensemble du Discours s’organise en six parties étroitement solidaires : la première partie critique le savoir traditionnel reçu par autorité ; la deuxième partie formule les quatre règles universelles de la méthode inspirées de la rigueur mathématique ; la troisième partie expose la morale par provision destinée à guider la conduite pratique pendant le doute ; la quatrième partie fonde la métaphysique (doute méthodique, Cogito, distinction de l’âme et du corps, existence de Dieu) ; la cinquième partie présente les résultats de la physique mécaniste (formation du monde, circulation du sang, théorie de l’animal-machine et spécificité du langage humain) ; enfin, la sixième partie définit les conditions pratiques et éthiques du progrès scientifique pour le bien de l’humanité.",
+        "À travers cette architecture, Descartes réalise une révolution culturelle majeure : la vérité ne repose plus sur la tradition, la coutume ou l’autorité des Anciens, mais sur l’examen libre et méthodique de la raison individuelle. L’image de l’architecte unique qui préfère abattre un édifice mal bâti plutôt que de rapiécer des murs fissurés résume cette exigence de refondation radicale : il faut faire « table rase » des opinions reçues sans examen afin de rebâtir tout le savoir sur un socle absolument inébranlable."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "La rupture avec le savoir traditionnel",
-          "contenu": "Descartes pose le principe de l'autonomie de la raison : aucun savoir transmis par l'autorité des Anciens ne saurait être accepté comme vrai s'il ne résiste pas à l'examen critique de l'esprit humain.",
-          "conclusion": "La vérité ne se reçoit pas par tradition, elle se conquiert par la méthode."
+          "titre": "Les six parties du Discours de la méthode à connaître par cœur",
+          "contenu": "I. Bilan critique des sciences scolaires. II. Les 4 règles de la méthode. III. La morale par provision. IV. Métaphysique (doute, Cogito, Dieu). V. Physique, biologie et animal-machine. VI. Conditions du progrès scientifique et maîtrise de la nature."
         },
         {
           "type": "METHODE",
-          "titre": "Lire le Discours de la méthode en dissertation",
-          "contenu": "Pour exploiter correctement l'œuvre dans une épreuve de philosophie au baccalauréat, il convient de ne pas se limiter à la simple récitation des quatre règles. Il faut relier la méthode à la quête du fondement métaphysique (le Cogito) et montrer comment la table rase est la condition sine qua non de l'édification d'une science universelle.",
-          "conclusion": "Toujours contextualiser la méthode comme un instrument de libération intellectuelle contre le dogmatisme."
+          "titre": "Exploiter le choix de la langue française au Bac",
+          "contenu": "En écrivant en français plutôt qu’en latin savant, Descartes pose un geste philosophique démocratique : tout individu qui utilise sa raison naturelle — même sans diplôme scolastique — est capable d’accéder à la vérité par la méthode."
         }
       ],
-      "formules": [
-        "Cogito, ergo sum (Je pense, donc je suis)"
-      ]
+      "formules": []
     },
     {
-      "titre": "2. Les quatre règles de la méthode",
+      "titre": "2. Les quatre règles de la méthode et la morale par provision (Parties II et III)",
       "explication_complete": [
-        "Dans la deuxième partie du Discours, Descartes formule sa méthode en rejetant la logique syllogistique d'Aristote, qu'il juge plus propre à expliquer ce qu'on sait qu'à découvrir ce qu'on ignore. Constatant que la multiplicité des lois et des règles embrouille l'esprit, il réduit sa logique à quatre préceptes simples, évidents et universels, inspirés de la certitude mathématique.",
-        "La première règle est celle de l'évidence : ne recevoir jamais aucune chose pour vraie que je ne la connusse évidemment être telle. Cela signifie qu'il faut éviter soigneusement la précipitation et la prévention, et ne comprendre rien de plus en mes jugements que ce qui se présenterait si clairement et si distinctement à mon esprit que je n'eusse aucune occasion de le mettre en doute.",
-        "La deuxième règle est celle de l'analyse : diviser chacune des difficultés que j'examinerais en autant de parcelles qu'il se pourrait, et qu'il serait requis pour les mieux résoudre. Cette opération permet de ramener le complexe au simple.",
-        "La troisième règle est celle de la synthèse : conduire par ordre mes pensées, en commençant par les objets les plus simples et les plus aisés à connaître, pour monter peu à peu, comme par degrés, jusqu'à la connaissance des plus composés. La quatrième règle, enfin, est celle du dénombrement : faire partout des dénombrements si entiers, et des revues si générales, que je fusse assuré de rien omettre.",
-        "Ces quatre règles forment un système organique où l'intuition (évidence) et la déduction (analyse, synthèse, dénombrement) s'unissent pour garantir la certitude de la science."
+        "Dans la deuxième partie, méditant « dans un poêle » en Allemagne durant l’hiver 1619, Descartes rejette la logique scolastique, qu’il juge bonne seulement pour expliquer ce que l’on sait déjà, et ramène l’art de penser à quatre préceptes simples, fermes et suffisants. La première règle est la règle de l’évidence : « ne recevoir jamais aucune chose pour vraie que je ne la connusse évidemment être telle », ce qui exige d’éviter deux vices intellectuels majeurs : la précipitation (juger trop vite avant d’avoir examiné) et la prévention (se fier aveuglément aux préjugés reçus depuis l’enfance). Est évidente une idée « claire et distincte » qui s’impose à l’esprit attentif sans aucune occasion de doute.",
+        "La deuxième règle est la règle de l’analyse (ou division) : diviser chacune des difficultés examinées en autant de parcelles qu’il se pourrait et qu’il serait requis pour les mieux résoudre, afin de remonter jusqu’aux natures simples immédiatement intelligibles. La troisième règle est la règle de la synthèse (ou ordre) : conduire par ordre ses pensées en commençant par les objets les plus simples et les plus aisés à connaître, pour monter peu à peu comme par degrés jusqu’à la connaissance des plus composés. La quatrième règle est la règle du dénombrement (ou revue complète) : faire partout des dénombrements si entiers et des revues si générales qu’on soit assuré de ne rien omettre dans la chaîne des raisons.",
+        "Cependant, suspendre tous ses jugements dans le domaine théorique pose un problème immédiat dans la vie pratique : si la pensée peut attendre l’évidence, l’action, elle, ne souffre aucun délai. C’est pourquoi la troisième partie institue une « morale par provision » (morale provisoire mais ferme), comparable au logement temporaire qu’on se prépare pendant la reconstruction de sa demeure. Sa première maxime prescrit d’obéir aux lois et coutumes de son pays, de conserver sa religion et de suivre les opinions les plus modérées des hommes les plus sensés, en refusant tout engagement excessif qui aliénerait la liberté future.",
+        "La deuxième maxime commande d’être le plus ferme et le plus résolu possible dans ses actions : comme un voyageur égaré dans une forêt ne doit pas tourner en rond mais marcher tout droit dans une même direction pour en sortir, il vaut mieux suivre fermement une opinion probable que de rester paralysé par l’indécision. La troisième maxime, d’inspiration stoïcienne, invite à « tâcher toujours plutôt à me vaincre que la fortune, et à changer mes désirs que l’ordre du monde », car seules nos pensées dépendent entièrement de notre pouvoir. Une quatrième résolution couronne le tout : employer toute sa vie à cultiver sa raison et à avancer dans la connaissance de la vérité."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "Les quatre préceptes cartésiens",
-          "contenu": "1. L'Évidence (clarté et distinction).\n2. L'Analyse (division du complexe en simple).\n3. La Synthèse (ordre du simple au complexe).\n4. Le Dénombrement (exhaustivité et contrôle).",
-          "conclusion": "L'application rigoureuse de ces règles immunise l'esprit contre l'erreur."
+          "titre": "Les deux ennemis de l’évidence selon Descartes",
+          "contenu": "La précipitation (conclure trop vite sous l’impulsion de l’impatience ou de la passion) et la prévention (accepter passivement des préjugés transmis par l’éducation, la coutume ou l’autorité sans examen rationnel)."
         },
-        {
-          "type": "ATTENTION",
-          "titre": "Confusion fréquente sur l'évidence",
-          "contenu": "L'évidence cartésienne ne relève pas de la simple impression subjective ou de l'intime conviction affective. Elle est une clarté intellectuelle absolue, immédiate et indubitable.",
-          "conclusion": "Ce qui est évident pour le sens commun ne l'est pas nécessairement pour la raison rigoureuse."
-        }
-      ],
-      "formules": [
-        "Clarté + Distinction = Évidence"
-      ]
-    },
-    {
-      "titre": "3. Doute méthodique, Cogito et morale par provision",
-      "explication_complete": [
-        "Pour appliquer sa méthode, Descartes doit d'abord faire place nette. C'est l'objet du doute méthodique, exposé dans la quatrième partie de l'ouvrage. Contrairement au doute des sceptiques qui doutent pour douter et s'abritent dans l'incertitude, le doute cartésien est provisoire, volontaire et hyperbolique. Il s'agit de rejeter provisoirement toutes ses anciennes opinions afin de trouver enfin une certitude absolument inébranlable.",
-        "Descartes soumet au doute les témoignages des sens (qui nous trompent parfois), les raisonnements mathématiques (par l'hypothèse fictive d'un malin génie trompeur) et la distinction entre la veille et le sommeil. Au terme de cette déconstruction radicale, une certitude surgit invinciblement : tandis que je veux douter de tout, le fait même que je doute prouve que je pense, et si je pense, je suis. C'est la découverte du Cogito : 'Je pense, donc je suis' (Cogito, ergo sum).",
-        "Toutefois, pendant que la raison procède à cette table rase théorique, l'homme d'action ne peut suspendre ses choix pratiques. C'est pourquoi Descartes élabore dans la troisième partie une 'morale par provision', constituée de maximes provisoires : obéir aux lois et coutumes de son pays, être le plus ferme et le plus résolu dans ses actions, tâcher de se vaincre plutôt que la fortune, et enfin choisir la meilleure occupation qui soit en cette vie, à savoir cultiver sa raison."
-      ],
-      "encadres": [
         {
           "type": "EXEMPLE_RESOLU",
-          "titre": "Le statut du doute méthodique",
-          "contenu": "Enoncé : Pourquoi le doute de Descartes n'est-il pas un doute sceptique ?\nRésolution : Le sceptique fait du doute un état définitif et renonce à la vérité. Descartes fait du doute un outil stratégique, un levier d'Archimède destiné à trouver un point fixe et immobile qui servira de fondement à toute la connaissance.",
-          "conclusion": "Le doute cartésien est constructif et non destructif."
+          "titre": "La métaphore du voyageur égaré en forêt (2e maxime)",
+          "contenu": "Dans la vie pratique, attendre une certitude mathématique avant d’agir mène à la paralysie. Suivre avec constance la décision la plus raisonnable disponible — comme un voyageur qui marche droit dans la forêt — permet d’avancer avec sérénité et d’éviter le remords."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "3. Le doute méthodique, le Cogito et les preuves de Dieu (Partie IV)",
+      "explication_complete": [
+        "La quatrième partie constitue le cœur métaphysique du Discours de la méthode. Pour trouver une vérité absolument indubitable servant de premier principe à toute la philosophie, Descartes décide de rejeter comme absolument faux tout ce en quoi il pourra imaginer le moindre doute. Ce doute n’est pas celui des sceptiques, qui doutent pour douter et s’installent dans l’incertitude : c’est un doute méthodique, volontaire, provisoire et hyperbolique, destiné à atteindre la certitude pure. Descartes applique ce doute en trois vagues successives : d’abord les sens, car « il est de la prudence de ne se fier jamais entièrement à ceux qui nous ont une fois trompés » ; ensuite les raisonnements mathématiques, car des hommes se méprennent parfois en démontrant ; enfin l’ensemble de nos perceptions éveillées, puisque les mêmes pensées peuvent nous venir en songe sans être vraies.",
+        "Mais au moment même où Descartes feint que tout ce qui est jamais entré en son esprit n’est pas plus vrai que les illusions de ses songes, surgit une résistance absolue : « Aussitôt après je pris garde que, pendant que je voulais ainsi penser que tout était faux, il fallait nécessairement que moi, qui le pensais, fusse quelque chose. » Même si je doute de tout, même si je me trompe, il est impossible que je ne sois rien pendant que je pense. D’où la vérité première et inébranlable : « Je pense, donc je suis » (Cogito ergo sum). Il ne s’agit pas d’un syllogisme formel, mais d’une intuition intellectuelle immédiate où l’existence du sujet se saisit dans l’acte même de penser.",
+        "De cette découverte découle immédiatement la distinction substantielle entre l’âme et le corps (le dualisme cartésien). Je peux feindre que je n’ai aucun corps et qu’il n’y a aucun monde, mais je ne puis feindre que je ne suis pas en tant que je pense : je suis donc une « substance dont toute l’essence ou la nature n’est que de penser » (res cogitans), entièrement distincte du corps (substance étendue, res extensa) et même plus aisée à connaître que lui. Le Cogito fournit également le critère général de la vérité : les choses que nous concevons très clairement et très distinctement sont toutes vraies.",
+        "Toutefois, comment garantir durablement que nos idées claires et distinctes ne nous trompent pas lorsque nous n’avons plus l’évidence présente à l’esprit ? Descartes démontre alors l’existence d’un Dieu parfait et vérace par trois arguments : 1) la preuve par l’idée d’infini et de perfection (moi qui doute, être imparfait, je ne peux être la cause de l’idée d’un être parfait qui est en moi ; seule une nature réellement parfaite a pu la mettre en moi) ; 2) la preuve par la contingence de mon être (si j’étais l’auteur de mon propre être, je me serais donné toutes les perfections) ; 3) l’argument ontologique (l’existence appartient à l’essence de l’Être parfait au même titre que la somme des angles égale à deux droits appartient à l’essence du triangle). Dieu étant parfait, il ne saurait être trompeur : la véracité divine fonde ultimement la valeur objective de la science."
+      ],
+      "encadres": [
+        {
+          "type": "ATTENTION",
+          "titre": "Ne jamais confondre doute cartésien et doute sceptique",
+          "contenu": "Le sceptique (Pyrrhon) fait du doute une fin définitive conduisant à la suspension du jugement. Descartes fait du doute un moyen méthodique, radical et provisoire pour éliminer l’incertain et fonder une certitude absolue : le Cogito."
         },
         {
           "type": "REGLE",
-          "titre": "Les maximes de la morale par provision",
-          "contenu": "1. Respecter les traditions et les lois locales.\n2. Agir avec fermeté dans les décisions prises.\n3. Maîtriser ses désirs plutôt que modifier l'ordre du monde.\n4. Consacrer sa vie à la culture de la raison.",
-          "conclusion": "Une éthique pragmatique pour encadrer l'existence humaine pendant l'investigation philosophique."
+          "titre": "Le double apport du Cogito",
+          "contenu": "1) Il établit l’existence indubitable du sujet pensant (« Je pense, donc je suis »). 2) Il fonde le dualisme cartésien (l’âme pensante est distincte du corps étendu) et livre la règle de l’évidence claire et distincte."
         }
       ],
-      "formules": [
-        "Doute -> Pensée -> Existence"
-      ]
+      "formules": []
+    },
+    {
+      "titre": "4. La physique mécaniste, l’homme face à l’animal-machine et la maîtrise de la nature (Parties V et VI)",
+      "explication_complete": [
+        "Fort des fondements métaphysiques de la quatrième partie, Descartes présente dans la cinquième partie les principes de sa physique nouvelle, fondée sur la géométrie et le mécanisme : la matière n’est qu’étendue en mouvement, régie par des lois mathématiques universelles établies par Dieu. Il explique ainsi la formation du monde, la lumière, puis le fonctionnement du corps vivant, en s’appuyant notamment sur la découverte récente de la circulation du sang par William Harvey. Le corps est conçu comme une machine complexe d’os, de nerfs et d’artères obéissant aux lois de la mécanique.",
+        "C’est dans ce cadre que Descartes formule sa célèbre thèse de l’« animal-machine » pour dégager la singularité radicale de l’être humain. Selon lui, même si l’on construisait un automate imitant parfaitement l’anatomie d’un singe ou d’un perroquet, deux critères infaillibles permettraient toujours de reconnaître un véritable être humain : d’abord le langage créateur, car les animaux ou les machines peuvent émettre des sons stéréotypés liés à leurs organes, mais sont incapables d’agencer des paroles pour répondre librement et de manière pertinente à tout ce qui se dit devant eux ; ensuite l’universalité de la raison, alors que l’animal agit par la seule disposition de ses organes dans un domaine spécialisé, comme une horloge qui mesure mieux le temps que nous sans penser.",
+        "La sixième partie ouvre enfin le Discours sur une ambition scientifique, technique et humaniste d’une portée historique immense. Contre la philosophie purement spéculative et stérile des écoles, Descartes appelle de ses vœux une philosophie « pratique » fondée sur la connaissance des forces naturelles (feu, eau, air, astres). Grâce à cette science appliquée, nous pourrions « nous rendre comme maîtres et possesseurs de la nature ». Notons l’importance décisive du mot « comme » : l’homme n’est pas le créateur absolu de la nature, mais un intendant rationnel capable de la connaître pour améliorer la condition humaine.",
+        "Descartes précise aussitôt la finalité humaniste de cette maîtrise : inventer une infinité d’artifices techniques pour alléger la peine du travail et surtout développer la médecine, car « la conservation de la santé » est « sans doute le premier bien et le fondement de tous les autres biens de cette vie », l’esprit dépendant si fortement du tempérament et de la disposition des organes du corps. Aujourd’hui, à l’heure de la crise écologique et de l’intelligence artificielle, ce programme cartésien demeure au cœur des débats philosophiques contemporains sur la responsabilité de la technique."
+      ],
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "Exploiter la formule « comme maîtres et possesseurs de la nature »",
+          "contenu": "N’oubliez jamais l’adverbe « comme » dans la citation exacte de Descartes ! Il montre que la maîtrise cartésienne est une maîtrise rationnelle et humaniste (médecine, soulagement du travail), non une destruction aveugle ; en discussion critique, confrontez-la toutefois à l’éthique de la responsabilité (Hans Jonas) face aux crises écologiques contemporaines."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Les deux critères humains face à la machine (Partie V)",
+          "contenu": "Pour distinguer l’homme de l’automate (et aujourd’hui pour discuter l’intelligence artificielle au Bac), mobilisez les deux tests de Descartes : la créativité libre du langage adapté au sens des situations, et la raison comme « instrument universel » capable de s’adapter à toute circonstance imprévue."
+        }
+      ],
+      "formules": []
     }
   ],
   "exercices": [
     {
       "numero": 1,
       "type": "Application",
-      "titre": "L'identification des règles de la méthode",
-      "enonce": "Un ingénieur civil à Dakar souhaite concevoir un système complexe d'évacuation des eaux pluviales pour éviter les inondations dans un quartier bas. Pour ce faire, il commence par diviser le réseau en petits bassins versants élémentaires, puis étudie chaque canalisation de manière distincte avant de réassembler l'ensemble de façon ordonnée. Identifiez les règles du Discours de la méthode mises en œuvre dans cette démarche.",
+      "titre": "Identifier et appliquer les quatre règles de la méthode",
+      "enonce": "Un élève de Terminale prépare un exposé de philosophie sur la justice. Il recopie sans vérifier les opinions trouvées sur un réseau social, traite tout le sujet d’un seul bloc confus et oublie un aspect essentiel de la question. Montrez précisément quelles règles cartésiennes de la deuxième partie du Discours il a enfreintes et comment il doit procéder.",
       "corrige_etapes": [
-        "Étape 1 : Définir le problème général posé par l'ingénieur à Dakar en référence à la rationalité cartésienne.",
-        "Étape 2 : Mettre en correspondance la division du réseau en bassins élémentaires avec la deuxième règle de la méthode, qui est l'analyse.",
-        "Étape 3 : Mettre en correspondance l'examen distinct de chaque canalisation avec l'exigence de clarté et de distinction (évidence).",
-        "Étape 4 : Mettre en correspondance le réassemblage ordonné de l'ensemble avec la troisième règle, qui est la synthèse.",
-        "Conclusion : Cette démarche illustre parfaitement la transposition pratique des préceptes cartésiens dans l'ingénierie moderne."
+        "1. Violation de la règle de l’évidence (prévention et précipitation) : en recopiant des opinions sans examen critique, l’élève cède aux préjugés. Il doit n’admettre que des idées claires, distinctes et examinées par sa propre raison.",
+        "2. Violation de la règle de l’analyse : en traitant le sujet d’un bloc, il reste dans la confusion. Il doit diviser le problème de la justice en questions élémentaires (justice légale, justice morale, équité, droit naturel).",
+        "3. Violation de la règle de la synthèse : il doit réorganiser ses idées par ordre progressif, des définitions les plus simples aux problèmes politiques les plus complexes.",
+        "4. Violation de la règle du dénombrement : en oubliant un aspect essentiel, il manque d’exhaustivité. Il doit relire et vérifier l’ensemble de son plan pour s’assurer qu’aucun maillon logique ne manque."
       ],
       "necessite_schema": false
     },
     {
       "numero": 2,
-      "type": "Approfondissement",
-      "titre": "La nature et la fonction du doute cartésien",
-      "enonce": "Analysez la citation suivante extraite de la quatrième partie du Discours de la méthode : 'Mais, aussitôt après, je pris garde que, pendant que je voulais ainsi penser que tout était faux, il fallait nécessairement que moi, qui le pensais, fusse quelque chose.' Expliquez en quoi cette prise de conscience constitue le fondement de la certitude chez Descartes.",
+      "type": "Application",
+      "titre": "Distinguer les trois maximes de la morale par provision",
+      "enonce": "Rappelez le contenu des trois maximes de la morale par provision (Partie III) et expliquez pourquoi la première maxime (obéir aux lois et coutumes de son pays) ne contredit pas la table rase radicale de la méthode.",
       "corrige_etapes": [
-        "Étape 1 : Contextualiser l'extrait en rappelant le rôle du doute méthodique et hyperbolique qui vient de balayer toutes les certitudes sensibles et rationnelles.",
-        "Étape 2 : Expliquer le paradoxe du doute absolu : même si un malin génie trompe l'esprit sur la réalité du monde extérieur, il ne peut empêcher celui qui doute d'exister en tant qu'il doute.",
-        "Étape 3 : Montrer le passage de l'acte de penser (douter, nier, vouloir) à la certitude de l'existence du sujet pensant (le Cogito).",
-        "Étape 4 : Conclure sur la portée métaphysique de ce premier principe : le sujet souverain devient la source et le critère de toute vérité future."
+        "1. Les trois maximes : (1) Obéir aux lois, coutumes et religion de son pays en suivant les opinions les plus modérées ; (2) Être ferme et résolu dans ses actions même quand l’opinion n’est que probable ; (3) Se vaincre plutôt que la fortune et changer ses désirs plutôt que l’ordre du monde.",
+        "2. Résolution de la contradiction apparente : Descartes sépare strictement l’ordre de la contemplation théorique (où le doute radical est exigé) et l’ordre de l’action pratique et politique (où l’urgence de la vie interdit de tout bouleverser sans fondement certain).",
+        "3. De plus, cette obéissance extérieure est provisoire et préserve la liberté intérieure de l’esprit, qui reste entièrement libre de réviser ses jugements par la raison."
       ],
       "necessite_schema": false
     },
     {
       "numero": 3,
-      "type": "Sujet_Examen",
-      "titre": "Dissertation philosophique : Faut-il douter de tout ?",
-      "enonce": "Traitez le sujet suivant dans le cadre d'une épreuve de philosophie : 'Faut-il douter de tout ?' Vous vous appuierez notamment sur la démarche de Descartes dans le Discours de la méthode pour structurer votre argumentation.",
+      "type": "Approfondissement",
+      "titre": "Le Cogito est-il un raisonnement déductif ou une intuition immédiate ?",
+      "enonce": "Analysez la portée du « donc » dans la formule « Je pense, donc je suis ». Pourquoi Descartes refuse-t-il que le Cogito soit réduit à un simple syllogisme scolastique (« Tout ce qui pense est ; or je pense ; donc je suis ») ?",
       "corrige_etapes": [
-        "Étape 1 : Introduction amener le sujet par le constat du dogmatisme ambiant, poser le problème du doute (entre stérilité sceptique et nécessité critique), et annoncer le plan (le doute comme piège, le doute comme libération méthodologique, le dépassement du doute par le Cogito).",
-        "Étape 2 : Thèse 1 : Le doute érigé en système absolu (scepticisme) paralyse l'action humaine et conduit au nihilisme ou à l'impossibilité de la science.",
-        "Étape 3 : Thèse 2 : Le doute méthodique et provisoire (Descartes) est indispensable pour purger l'esprit des préjugés, secouer l'autorité aveugle et accéder à une vérité indubitable.",
-        "Étape 4 : Synthèse / Dépassement : Le doute n'est pas une fin en soi mais un passage obligé. Il s'arrête dès qu'il rencontre la certitude du Cogito pour permettre la construction de la connaissance et de l'action morale.",
-        "Étape 5 : Conclusion résumant l'argumentation et ouvrant sur la responsabilité de la raison."
+        "1. Le problème : la conjonction « donc » suggère un raisonnement déductif qui dépendrait d’une majeure préalable (« Tout ce qui pense existe »).",
+        "2. La réponse cartésienne : si le Cogito dépendait d’une règle générale antérieure, il ne serait plus le premier principe absolu, et cette règle aurait elle-même été emportée par le doute hyperbolique.",
+        "3. Nature réelle du Cogito : il s’agit d’une intuition intellectuelle immédiate et singulière. C’est dans l’expérience vécue de ma propre pensée en acte que je saisis indissociablement mon existence ; la règle générale (« pour penser, il faut être ») n’est connue qu’après coup, à partir de cette évidence première."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Actualité critique du projet « comme maîtres et possesseurs de la nature »",
+      "enonce": "En vous appuyant sur la sixième partie du Discours de la méthode, montrez d’abord la grandeur humaniste du projet technoscientifique de Descartes, puis examinez les limites écologiques et éthiques qu’on peut lui opposer aujourd’hui.",
+      "corrige_etapes": [
+        "1. Grandeur humaniste : Descartes veut mettre la science au service de l’émancipation humaine — réduire la pénibilité du travail, prévenir les maladies, prolonger la santé et libérer l’homme de la peur superstitieuse face aux forces naturelles.",
+        "2. Prudence cartésienne : le mot « comme » indique que l’homme n’est pas propriétaire absolu mais gestionnaire rationnel connaissant les lois de la nature.",
+        "3. Limites contemporaines : l’exploitation industrielle démesurée, le réchauffement climatique et l’épuisement des ressources montrent que la volonté de maîtrise technique sans sagesse éthique se retourne contre l’humanité. Avec Hans Jonas (Le Principe responsabilité), l’homme doit passer de la logique de domination à celle de sauvegarde de la biosphère."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "Dissertation type BAC Sénégal : Le doute est-il un obstacle à la vérité ?",
+      "enonce": "Sujet de dissertation (BAC L/S Sénégal) : « Le doute est-il un obstacle à la vérité ? » Vous rédigerez un corrigé complet en mobilisant notamment le Discours de la méthode de Descartes.",
+      "corrige_etapes": [
+        "INTRODUCTION — Accroche : Dans la vie quotidienne, celui qui doute est souvent perçu comme un esprit indécis, faible ou incapable d’atteindre des certitudes. Définition et paradoxe : Le doute désigne la suspension du jugement face à une incertitude, tandis que la vérité est l’adéquation de la pensée au réel ou la cohérence rigoureuse de la raison. À première vue, douter semble donc nous éloigner du vrai. Pourtant, toute science et toute philosophie authentique commencent par la remise en question des fausses évidences. Problématique : Le doute condamne-t-il l’esprit à l’impuissance et à l’erreur, ou constitue-t-il au contraire la voie méthodique indispensable pour conquérir la vérité ? Annonce du plan : Nous montrerons d’abord comment un doute stérile ou sceptique peut faire obstacle à la vérité ; nous établirons ensuite, avec Descartes, que le doute méthodique est l’instrument privilégié de la certitude ; nous verrons enfin que le doute doit s’exercer avec mesure comme esprit critique permanent au service du progrès du savoir.",
+        "PARTIE I — Quand le doute devient un obstacle à la connaissance et à l’action : 1) Le doute sceptique radical (Pyrrhon) : en affirmant que rien ne peut être connu avec certitude, le scepticisme enferme la pensée dans l’impuissance et nie la possibilité même de la science. 2) Le doute psychologique et l’irrésolution : dans l’action pratique (Descartes, 3e partie, image du voyageur perdu en forêt), hésiter perpétuellement paralyse la volonté et empêche d’agir efficacement. 3) Le doute relativiste contemporain : douter de tout sans critère rationnel (théories du complot, défiance systématique envers les faits scientifiques) détruit la vérité commune. Transition : Mais faut-il pour autant renoncer au doute et s’abandonner au dogmatisme aveugle ?",
+        "PARTIE II — Le doute méthodique comme chemin royal vers la vérité (Descartes) : 1) Le véritable obstacle à la vérité n’est pas le doute, mais le préjugé (la prévention et la précipitation dénoncées dans le Discours, Partie II). 2) Chez Descartes (Partie IV), le doute est volontaire, provisoire et hyperbolique : il sert de crible pour éliminer les illusions sensibles et les opinions mal fondées. 3) Loin de détruire la vérité, ce doute radical fait surgir une certitude absolument indestructible : le Cogito (« Je pense, donc je suis »), qui fonde à son tour le critère de l’évidence claire et distincte et la science rationnelle. Transition : Toutefois, une fois certaines vérités atteintes, le doute disparaît-il définitivement de la recherche humaine ?",
+        "PARTIE III — Le doute critique comme moteur permanent du progrès scientifique et philosophique : 1) Gaston Bachelard : la connaissance scientifique progresse contre les « obstacles épistémologiques » et les opinions premières ; « l’opinion pense mal, elle ne pense pas ». 2) Karl Popper : une théorie scientifique n’est jamais un dogme définitif, mais une hypothèse soumise à la réfutation critique. 3) En philosophie (Socrate et l’aporie dans le Ménon), savoir que l’on ne sait pas ouvre seul l’accès à la recherche authentique du vrai.",
+        "CONCLUSION — Bilan : Seul le doute sceptique érigé en fin en soi ou l’indécision stérile fait obstacle à la vérité. Réponse finale : Discipliné par la méthode, le doute est au contraire la condition libératrice qui arrache l’esprit aux préjugés et fonde la certitude rationnelle. Ouverture : Former un esprit critique, c’est donc apprendre non pas à tout nier, mais à savoir quand et pourquoi douter."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Commentaire de texte philosophique type BAC : Descartes, Discours de la méthode (Partie I)",
+      "enonce": "Dégagez l’intérêt philosophique du texte suivant en procédant à son étude ordonnée : « Le bon sens est la chose du monde la mieux partagée : car chacun pense en être si bien pourvu, que ceux même qui sont les plus difficiles à contenter en toute autre chose, n’ont point coutume d’en désirer plus qu’ils en ont. En quoi il n’est pas vraisemblable que tous se trompent ; mais plutôt cela témoigne que la puissance de bien juger, et distinguer le vrai d’avec le faux, qui est proprement ce qu’on nomme le bon sens ou la raison, est naturellement égale en tous les hommes ; et ainsi que la diversité de nos opinions ne vient pas de ce que les uns sont plus raisonnables que les autres, mais seulement de ce que nous conduisons nos pensées par diverses voies, et ne considérons pas les mêmes choses. Car ce n’est pas assez d’avoir l’esprit bon, mais le principal est de l’appliquer bien. » — René Descartes, Discours de la méthode, Première partie (1637).",
+      "corrige_etapes": [
+        "INTRODUCTION — Présentation : Ce célèbre incipit de la première partie du Discours de la méthode (1637) ouvre le manifeste du rationalisme moderne de René Descartes. Thème et problème : Si tous les êtres humains possèdent la raison, comment expliquer la diversité et les conflits incessants de leurs opinions ? Thèse de l’auteur : La raison (ou bon sens) est naturellement égale en tous les hommes ; nos erreurs et désaccords ne proviennent pas d’une inégalité de nature, mais de l’absence d’une bonne méthode pour conduire notre esprit. Structure du texte : 1) Constat ironique sur la satisfaction universelle à l’égard du bon sens ; 2) Définition philosophique du bon sens comme raison universellement partagée ; 3) Explication de la diversité des opinions par la diversité des voies suivies et nécessité de la méthode.",
+        "ÉTUDE ORDONNÉE — 1er mouvement (L’ironie initiale comme point de départ) : Descartes commence par une observation psychologique pleine d’humour : alors que les hommes réclament toujours plus de richesses ou d’honneurs, personne ne se plaint jamais de manquer de jugement. Loin d’y voir une simple vanité absurde, Descartes en tire un indice anthropologique sérieux : il n’est pas vraisemblable que toute l’humanité se trompe sur ce point.",
+        "ÉTUDE ORDONNÉE — 2e mouvement (Définition et égalité naturelle de la raison) : Le « bon sens » n’est pas l’érudition ni la ruse, mais « la puissance de bien juger, et distinguer le vrai d’avec le faux », c’est-à-dire la raison elle-même. En la déclarant « naturellement égale en tous les hommes », Descartes affirme l’unité et la dignité universelle de l’espèce humaine, rompant avec toute hiérarchie naturelle des intelligences.",
+        "ÉTUDE ORDONNÉE — 3e mouvement (Origine des erreurs et nécessité de la méthode) : Comment concilier cette égalité de la raison avec la multiplicité des erreurs et des controverses ? La faute n’incombe pas à la faculté, mais à son usage : nous suivons des « voies » (méthodes) différentes et nous ne portons pas attention aux mêmes objets. La formule finale — « ce n’est pas assez d’avoir l’esprit bon, mais le principal est de l’appliquer bien » — justifie tout le projet du Discours : élaborer une méthode rigoureuse.",
+        "INTÉRÊT PHILOSOPHIQUE ET DISCUSSION — Portée humaniste et démocratique : Ce texte fonde l’universalisme rationaliste et légitime l’éducation pour tous, car nul n’est exclu par nature de la vérité. Limites et confrontation : On peut toutefois nuancer cet optimisme rationaliste : la raison suffit-elle sans tenir compte des conditions sociales, matérielles et culturelles qui facilitent ou entravent son exercice (Marx, Bourdieu) ? Par ailleurs, les passions et l’inconscient (Freud) ne faussent-ils pas secrètement l’usage même de notre bon sens ?",
+        "CONCLUSION — En dissociant la possession universelle de la raison et son application méthodique, Descartes libère l’homme du fatalisme intellectuel : accéder à la vérité n’est pas le privilège d’une élite de naissance, mais le fruit d’une discipline rigoureuse de l’esprit."
       ],
       "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "En quelle année a été publié le Discours de la méthode ?",
+      "question": "Que signifie le « bon sens » dès la première phrase du Discours de la méthode ?",
       "options": [
-        "1596",
-        "1637",
-        "1650",
-        "1789"
+        "L’accumulation de citations latines apprises au collège.",
+        "La puissance de bien juger et de distinguer le vrai d’avec le faux, c’est-à-dire la raison.",
+        "La capacité de deviner l’avenir par l’intuition mystique.",
+        "L’obéissance aveugle aux coutumes populaires."
       ],
       "correctIndex": 1,
-      "explanation": "Le Discours de la méthode a été publié en 1637 à Leyde de manière anonyme."
+      "explanation": "Descartes identifie explicitement le « bon sens » à la raison, naturellement égale en tous les êtres humains."
     },
     {
-      "question": "Combien de parties composent le Discours de la méthode ?",
+      "question": "Quelle discipline scolaire Descartes admire-t-il particulièrement dans la première partie du Discours ?",
       "options": [
-        "Quatre",
-        "Cinq",
-        "Six",
-        "Huit"
+        "Les mathématiques, à cause de la certitude et de l’évidence de leurs raisons.",
+        "La rhétorique sophistique, pour l’art de convaincre sans preuve.",
+        "L’astrologie judiciaire.",
+        "La scolastique médiévale."
       ],
-      "correctIndex": 2,
-      "explanation": "L'œuvre est structurée en six parties distinctes, allant de l'autobiographie intellectuelle aux considérations métaphysiques et physiques."
+      "correctIndex": 0,
+      "explanation": "Les mathématiques offrent le modèle de rigueur démonstrative dont Descartes s’inspire pour bâtir sa méthode universelle."
     },
     {
-      "question": "Quelle est la première règle de la méthode cartésienne ?",
+      "question": "Dans la première règle de la méthode (l’évidence), quels deux défauts de l’esprit faut-il éviter ?",
       "options": [
-        "L'analyse",
-        "La synthèse",
-        "L'évidence",
-        "Le dénombrement"
-      ],
-      "correctIndex": 2,
-      "explanation": "La première règle est l'évidence, qui consiste à ne recevoir pour vrai que ce qui se présente clairement et distinctement à l'esprit."
-    },
-    {
-      "question": "Comment qualifie-t-on le doute de Descartes ?",
-      "options": [
-        "Dogmatique",
-        "Sceptique et définitif",
-        "Méthodique, provisoire et hyperbolique",
-        "Empirique"
-      ],
-      "correctIndex": 2,
-      "explanation": "Le doute cartésien est méthodique (utilisé comme un outil), provisoire (destiné à être dépassé) et hyperbolique (poussé à l'extrême)."
-    },
-    {
-      "question": "Que signifie la formule 'Cogito, ergo sum' ?",
-      "options": [
-        "Je sens, donc je vis",
-        "Je pense, donc je suis",
-        "Je doute, donc je sais",
-        "Dieu existe nécessairement"
+        "L’analyse et la synthèse.",
+        "La précipitation et la prévention.",
+        "La mémoire et l’imagination.",
+        "La modestie et la patience."
       ],
       "correctIndex": 1,
-      "explanation": "La formule latine se traduit par 'Je pense, donc je suis', marquant la découverte de la première certitude métaphysique."
+      "explanation": "La précipitation consiste à juger trop vite ; la prévention consiste à rester prisonnier de préjugés reçus sans examen."
     },
     {
-      "question": "Quel est l'objectif de la morale par provision formulée dans la troisième partie ?",
+      "question": "En quoi consiste la deuxième règle de la méthode cartésienne (l’analyse) ?",
       "options": [
-        "Remplacer définitivement la science",
-        "Permettre à l'homme d'agir pendant qu'il doute de ses connaissances théoriques",
-        "Instaurer un nouveau régime politique",
-        "Prôner l'obéissance aveugle aux tyrans"
+        "Recopier les conclusions des auteurs anciens.",
+        "Diviser chaque difficulté en autant de parcelles qu’il est requis pour la résoudre.",
+        "Recomposer le tout sans examiner les détails.",
+        "Rejeter toute question difficile."
       ],
       "correctIndex": 1,
-      "explanation": "La morale par provision fournit des règles de conduite pratiques pour ne pas demeurer irrésolu dans ses actions pendant la table rase théorique."
+      "explanation": "L’analyse décompose un problème complexe en éléments simples et clairs."
+    },
+    {
+      "question": "Quelle image célèbre Descartes utilise-t-il dans la 2e maxime de la morale par provision ?",
+      "options": [
+        "Le navire sans gouvernail.",
+        "Les voyageurs égarés dans une forêt qui doivent marcher tout droit plutôt que de tourner en rond.",
+        "La caverne souterraine.",
+        "Le poisson-torpille."
+      ],
+      "correctIndex": 1,
+      "explanation": "Cette métaphore illustre la nécessité de la fermeté et de la résolution dans l’action même en l’absence de certitude absolue."
+    },
+    {
+      "question": "Quelle maxime de la morale par provision porte une nette influence stoïcienne ?",
+      "options": [
+        "La troisième : « tâcher toujours plutôt à me vaincre que la fortune, et à changer mes désirs que l’ordre du monde ».",
+        "La première : obéir aux lois de son pays.",
+        "La règle du dénombrement.",
+        "L’hypothèse du songe."
+      ],
+      "correctIndex": 0,
+      "explanation": "Comme Épictète et les stoïciens, Descartes rappelle que seules nos pensées et nos désirs sont entièrement en notre pouvoir."
+    },
+    {
+      "question": "Quel caractère NE correspond PAS au doute cartésien de la quatrième partie ?",
+      "options": [
+        "Méthodique.",
+        "Volontaire.",
+        "Provisoire.",
+        "Sceptique et définitif."
+      ],
+      "correctIndex": 3,
+      "explanation": "Descartes se distingue explicitement des sceptiques : son doute est un instrument provisoire pour atteindre une certitude indubitable."
+    },
+    {
+      "question": "Que démontre le « Je pense, donc je suis » (Cogito ergo sum) ?",
+      "options": [
+        "Que les sens ne nous trompent jamais.",
+        "Que l’existence du sujet pensant résiste au doute le plus radical.",
+        "Que le corps existe avant l’esprit.",
+        "Que le monde matériel est une certitude première."
+      ],
+      "correctIndex": 1,
+      "explanation": "Même si je doute de tout ou me trompe, l’acte même de penser prouve immédiatement que moi qui pense existe."
+    },
+    {
+      "question": "Qu’appelle-t-on le « dualisme cartésien » ?",
+      "options": [
+        "L’opposition politique entre deux partis dans l’État.",
+        "La distinction réelle entre deux substances : l’âme pensante (res cogitans) et le corps étendu (res extensa).",
+        "La coexistence de deux méthodes contradictoires.",
+        "Le partage du savoir entre philosophie et poésie."
+      ],
+      "correctIndex": 1,
+      "explanation": "Descartes définit l’âme comme substance purement pensante, réellement distincte du corps matériel étendu dans l’espace."
+    },
+    {
+      "question": "Pourquoi l’existence d’un Dieu parfait et vérace est-elle décisive dans la quatrième partie ?",
+      "options": [
+        "Parce qu’elle dispense l’homme d’appliquer les règles de la méthode.",
+        "Parce qu’elle garantit que nos idées claires et distinctes sont vraies et ne résultent pas d’une illusion permanente.",
+        "Parce qu’elle prouve que les sens sont infaillibles.",
+        "Parce qu’elle supprime la liberté humaine."
+      ],
+      "correctIndex": 1,
+      "explanation": "Dieu étant parfait ne peut être trompeur ; sa véracité garantit la validité objective des évidences rationnelles."
+    },
+    {
+      "question": "Dans la cinquième partie, quels deux critères distinguent radicalement l’homme de l’animal-machine ou de l’automate ?",
+      "options": [
+        "La force musculaire et la vitesse de course.",
+        "La créativité libre du langage et l’universalité de la raison.",
+        "La taille du cerveau et la durée de vie.",
+        "La capacité de répéter des mots appris par cœur."
+      ],
+      "correctIndex": 1,
+      "explanation": "Seul l’homme combine librement des signes pour répondre au sens des situations et dispose de la raison comme instrument universel."
+    },
+    {
+      "question": "Quel est le sens exact de la formule de la sixième partie : « nous rendre comme maîtres et possesseurs de la nature » ?",
+      "options": [
+        "Détruire l’environnement pour le plaisir de dominer.",
+        "Connaître les lois naturelles par la science afin de soulager le travail humain et préserver la santé.",
+        "Remplacer la nature par des illusions virtuelles.",
+        "Renoncer définitivement à toute recherche médicale."
+      ],
+      "correctIndex": 1,
+      "explanation": "Descartes assigne à la science pratique un but humaniste : améliorer la vie matérielle et surtout faire progresser la médecine."
     }
   ],
   "fiche_memo": [
-    "Auteur et œuvre : René Descartes, Discours de la méthode (1637).",
-    "Structure : Ouvrage en six parties articulant critique, méthode, morale et métaphysique.",
-    "Les 4 règles : Évidence, Analyse, Synthèse, Dénombrement.",
-    "Le doute cartésien : Méthodique, volontaire, provisoire et hyperbolique.",
-    "Le Cogito : 'Je pense, donc je suis' comme premier principe indubitable.",
-    "La morale par provision : Règles pratiques transitoires pour l'action quotidienne.",
-    "Portée philosophique : Fondation du rationalisme moderne et de l'autonomie du sujet."
+    "Projet du Discours (1637, en français) : fonder l’autonomie de la raison universelle (« le bon sens est la chose du monde la mieux partagée ») contre le dogmatisme scolastique.",
+    "Les 6 parties : I. Critique des études ; II. 4 règles de la méthode ; III. Morale par provision ; IV. Métaphysique (doute, Cogito, Dieu) ; V. Physique & animal-machine ; VI. Progrès scientifique.",
+    "Les 4 règles : 1) Évidence (éviter précipitation et prévention) ; 2) Analyse (diviser) ; 3) Synthèse (aller du simple au complexe) ; 4) Dénombrement (revue complète).",
+    "Morale par provision (Partie III) : obéir aux lois/coutumes modérées, être résolu dans l’action (voyageur en forêt), se vaincre plutôt que la fortune (stoïcisme).",
+    "Doute méthodique (Partie IV) : volontaire, provisoire, hyperbolique (sens, mathématiques, rêve) — opposé au doute sceptique.",
+    "Cogito ergo sum (« Je pense, donc je suis ») : intuition première indestructible qui fonde le dualisme âme (res cogitans) / corps (res extensa) et le critère d’évidence.",
+    "Preuves de Dieu : idée de perfection/infini, contingence du moi, argument ontologique -> la véracité divine garantit la science.",
+    "Parties V-VI : l’homme se distingue de la machine par le langage libre et la raison universelle ; la science pratique vise à nous rendre « comme maîtres et possesseurs de la nature » pour la santé et le bien humain."
   ],
   "lexique": [
     {
-      "terme": "Cogito",
-      "definition": "Premier principe de la philosophie cartésienne ('Je pense, donc je suis') affirmant l'existence indubitable du sujet pensant."
-    },
-    {
-      "terme": "Doute méthodique",
-      "definition": "Démarche volontaire consistant à suspendre l'adhésion à toutes ses opinions pour découvrir une certitude absolue."
+      "terme": "Rationalisme",
+      "definition": "Doctrine philosophique (incarnée par Descartes) qui fait de la raison autonome la source principale et le critère ultime de la connaissance vraie."
     },
     {
       "terme": "Évidence",
-      "definition": "Caractéristique d'une idée claire et distincte qui s'impose immédiatement à l'esprit sans laisser place au doute."
+      "definition": "Caractère d’une idée si claire et si distincte qu’elle s’impose immédiatement à l’esprit attentif sans laisser place au moindre doute."
     },
     {
-      "terme": "Analyse",
-      "definition": "Opération logique consistant à diviser une difficulté complexe en autant de parties simples que possible."
-    },
-    {
-      "terme": "Synthèse",
-      "definition": "Opération logique consistant à conduire par ordre les pensées du plus simple au plus complexe."
+      "terme": "Précipitation / Prévention",
+      "definition": "Les deux sources d’erreur dénoncées par Descartes : juger trop vite sans examen suffisant (précipitation) et s’attacher passivement à des préjugés reçus (prévention)."
     },
     {
       "terme": "Morale par provision",
-      "definition": "Ensemble de maximes pratiques provisoires adoptées par Descartes pour guider sa conduite pendant la mise en œuvre du doute."
+      "definition": "Ensemble de maximes pratiques provisoires permettant d’agir avec constance et sagesse pendant que la raison procède au doute méthodique."
+    },
+    {
+      "terme": "Doute méthodique",
+      "definition": "Suspension volontaire et provisoire du jugement appliquée à toute opinion incertaine afin de dégager une certitude absolument inébranlable."
+    },
+    {
+      "terme": "Cogito",
+      "definition": "Abréviation de « Cogito ergo sum » (« Je pense, donc je suis ») : vérité première saisie par intuition directe dans l’acte même de douter."
+    },
+    {
+      "terme": "Dualisme",
+      "definition": "Thèse cartésienne selon laquelle l’être humain est composé de deux substances réellement distinctes : l’âme pensante (res cogitans) et le corps étendu (res extensa)."
+    },
+    {
+      "terme": "Véracité divine",
+      "definition": "Attribut de Dieu selon lequel, étant souverainement parfait, il ne saurait être trompeur et garantit la vérité de nos idées claires et distinctes."
+    },
+    {
+      "terme": "Mécanisme",
+      "definition": "Conception cartésienne de la nature expliquant tous les phénomènes matériels et biologiques uniquement par la figure, la grandeur et le mouvement."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Méthode",
+      "front": "Quelles sont les quatre règles de la méthode cartésienne dans l’ordre ?",
+      "back": "1) L’évidence (claire et distincte), 2) L’analyse (division), 3) La synthèse (ordre du simple au complexe), 4) Le dénombrement (revue complète)."
+    },
+    {
+      "tag": "Morale",
+      "front": "Pourquoi Descartes appelle-t-il sa morale « morale par provision » ?",
+      "back": "Parce qu’elle sert d’abri pratique provisoire pour agir résolument pendant que la raison suspend ses jugements théoriques pour rebâtir la science."
+    },
+    {
+      "tag": "Métaphysique",
+      "front": "En quoi le doute cartésien diffère-t-il du doute sceptique ?",
+      "back": "Le doute sceptique est une fin définitive qui renonce à la vérité ; le doute cartésien est un moyen méthodique, volontaire et provisoire pour atteindre une certitude absolue."
+    },
+    {
+      "tag": "Cogito",
+      "front": "Quelles deux grandes conséquences Descartes tire-t-il immédiatement du Cogito ?",
+      "back": "1) La distinction réelle de l’âme pensante et du corps (dualisme) ; 2) Le critère général de vérité : tout ce que nous concevons très clairement et distinctement est vrai."
+    },
+    {
+      "tag": "Partie V",
+      "front": "Quels deux critères prouvent selon Descartes qu’un homme n’est pas un automate ?",
+      "back": "La capacité d’inventer des réponses verbales adaptées au sens (langage créateur) et la raison comme instrument universel applicable à toutes les situations."
+    },
+    {
+      "tag": "Partie VI",
+      "front": "Quelle est la finalité du projet « comme maîtres et possesseurs de la nature » ?",
+      "back": "Mettre la physique pratique au service du progrès technique, du soulagement du labeur et surtout de la médecine pour préserver la santé humaine."
     }
   ],
   "metadata_future": {
     "wolof_pret": false
-  },
-  "partie": "Programme officiel",
-  "resume_court": "Étude approfondie du Discours de la méthode de René Descartes, mettant en lumière la structure de l'œuvre, les quatre règles de la pensée, le doute méthodique, le Cogito et la morale par provision."
+  }
 }
