@@ -6,61 +6,139 @@
   "numero_chapitre": 11,
   "titre_chapitre": "Civilisations négro-africaines : cadre géographique et histoire",
   "duree_heures": 4,
+  "partie": "Partie III — Étude des civilisations : le monde négro-africain",
+  "resume_court": "Présentation de l’aire négro-africaine et de ses milieux naturels (Sahel, savane, forêt, grands fleuves), méthodologie des sources de l’histoire africaine (tradition orale, archéologie, écrits arabes et locaux), essor des grands empires précoloniaux (Ghana, Mali, Songhaï, Djolof, Kongo, Grand Zimbabwe) et ruptures majeures (traites et colonisation).",
   "objectifs_pedagogiques": [
-    "Délimiter l'aire négro-africaine et ses grands milieux naturels",
-    "Rappeler les grands repères de l'histoire ancienne africaine",
-    "Expliquer l'importance du commerce transsaharien et des sources historiques"
+    "Délimiter l’aire négro-africaine et expliquer comment ses milieux naturels (Sahel, savane, forêt, fleuves) ont orienté le peuplement et les activités humaines.",
+    "Identifier les différentes sources de l’histoire africaine (archéologie, tradition orale, sources écrites) et expliquer leur complémentarité méthodologique.",
+    "Retracer l’apogée et les caractéristiques des grands États précoloniaux : empires du Ghana, du Mali, du Songhaï, Empire du Djolof et grands foyers d’Afrique centrale et australe.",
+    "Analyser les bouleversements majeurs provoqués par la traite négrière atlantique et la conquête coloniale du XIXe siècle."
   ],
   "prerequis": [
-    "Notions de géographie physique du continent africain",
-    "Connaissance générale des grands empires soudaniens",
-    "Introduction aux sources de l'histoire africaine"
+    "Les grandes zones climatiques et hydrographiques du continent africain.",
+    "La définition braudélienne de la civilisation et la critique de l’ethnocentrisme (Chapitre 10).",
+    "Les grandes étapes de l’expansion européenne outre-mer du XVe au XIXe siècle."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Quel grand empire ouest-africain connaît son apogée au XIVe siècle sous le règne de Kankou Moussa (Mansa Moussa) ?",
+      "options": [
+        "L’Empire du Ghana",
+        "L’Empire du Mali",
+        "L’Empire du Songhaï",
+        "L’Empire du Djolof"
+      ],
+      "correctIndex": 1,
+      "explanation": "Fondé par Soundiata Keïta vers 1235, l’Empire du Mali atteint son apogée territorial, économique et culturel sous Kankou Moussa (1312-1337)."
+    },
+    {
+      "question": "Quel grand foyer politique sénégalais est fondé au XIIIe-XIVe siècle par Ndiadiane Ndiaye avant de se fragmenter au XVIe siècle (bataille de Danki, 1549) ?",
+      "options": [
+        "Le royaume du Tekrour",
+        "L’Empire du Djolof",
+        "Le royaume du Gabou",
+        "Le royaume du Kongo"
+      ],
+      "correctIndex": 1,
+      "explanation": "L’Empire du Djolof fédère les royaumes wolofs et sérères (Cayor, Baol, Walo, Sine, Saloum) jusqu’à l’émancipation du Cayor menée par Amary Ngoné Sobel à Danki en 1549."
+    },
+    {
+      "question": "Quelle célèbre phrase d’Amadou Hampâté Bâ illustre la valeur patrimoniale de la tradition orale en Afrique ?",
+      "options": [
+        "« Le barbare, c’est l’homme qui croit à la barbarie »",
+        "« En Afrique, un vieillard qui meurt est une bibliothèque qui brûle »",
+        "« L’Afrique est un continent sans histoire »",
+        "« L’indépendance du Ghana est liée à celle du continent »"
+      ],
+      "correctIndex": 1,
+      "explanation": "Prononcée à l’UNESCO en 1960, cette formule souligne le rôle central des détenteurs de la mémoire orale comme archives vivantes."
+    }
   ],
   "sections": [
     {
-      "titre": "1. Le cadre géographique : milieux et contraintes de l'aire négro-africaine",
+      "titre": "I. L’aire négro-africaine : diversité des milieux naturels et axes de peuplement",
       "explication_complete": [
-        "L'aire négro-africaine se caractérise par une immense diversité de milieux naturels qui ont façonné les modes de peuplement et les dynamiques civilisationnelles. Du nord au sud, l'alternance des zones climatiques structure l'espace de manière radicale.",
-        "Les zones bioclimatiques s'étendent de la zone sahélienne, marquée par la semi-aridité et la transition vers le désert, jusqu'aux forêts denses équatoriales, en passant par les vastes savanes arborées et herbeuses. Ces écosystèmes ont imposé des stratégies d'adaptation spécifiques en matière d'agriculture, d'élevage et d'habitat.",
-        "Les fleuves majeurs, tels que le Sénégal, le Niger, le Nil et le Congo, constituent des axes vitaux de circulation, d'échange et de peuplement. Les vallées fluviales ont été le berceau de civilisations agraires prospères, favorisant l'émergence d'organisations politiques centralisées."
+        "L’aire négro-africaine s’étend sur l’immense espace situé au sud du Sahara (environ 24 millions de km2), bordé par l’océan Atlantique à l’ouest et l’océan Indien à l’est. Loin de constituer un bloc monotone, elle se caractérise par une remarquable zonation bioclimatique symétrique de part et d’autre de l’équateur. Du nord au sud de l’Afrique occidentale se succèdent la bande sahélienne (steppes semi-arides propices à l’élevage pastoral et au contact caravanier), les vastes savanes soudaniennes (terres de céréales pluviales — mil, sorgho, fonio — et berceau des grands empires cavaliers), puis la forêt dense équatoriale (cultures de tubercules comme l’igname et le manioc, palmier à huile, kola et bois précieux), avant de retrouver des savanes et hauts plateaux en Afrique orientale et australe.",
+        "Cette géographie impose des contraintes réelles (irrégularité des pluies au Sahel, sols parfois fragiles, endémies tropicales comme le paludisme ou la mouche tsé-tsé qui limite l’élevage bovin en zone forestière, massivité du littoral peu découpé et fleuves coupés de rapides). Mais les sociétés africaines ont su transformer ces milieux par des réponses techniques ingénieuses : maîtrise très précoce de la métallurgie du fer (civilisation de Nok au Nigeria dès le Ier millénaire av. J.-C., sites de la vallée du Sénégal), riziculture inondée de mangrove développée par les Diola de Casamance, cultures en terrasses et irrigation dans les hautes terres.",
+        "Loin d’être une barrière infranchissable, le Sahara a longtemps fonctionné comme une véritable « mer intérieure » reliant l’Afrique méditerranéenne à l’Afrique subsaharienne grâce à l’introduction du dromadaire dès l’Antiquité. Les grands fleuves — Nil, Sénégal, Niger, Congo, Zambèze — ont joué un rôle vital comme axes de circulation, de pêche, d’agriculture de décrue et de concentration urbaine. C’est dans la boucle du Niger (Djenné-Djenno, Tombouctou, Gao) et dans la vallée du fleuve Sénégal (royaume du Tekrour dès le IXe-XIe siècle) que se forment précocement des foyers de peuplement denses et dynamiques.",
+        "Sur le plan humain et linguistique, l’aire négro-africaine associe unité profonde et grande diversité. Les migrations anciennes — notamment la grande expansion des peuples bantous depuis la région Nigeria-Cameroun vers l’Afrique centrale, orientale et australe — ont tissé un fond culturel commun. Les linguistes regroupent les langues de l’aire en grandes familles (Niger-Congo incluant le wolof, le pulaar, le sérère, le mandingue et les langues bantoues ; Nilo-Saharien ; Afro-Asiatique au Sahel et dans la Corne ; Khoïsan en Afrique australe), reflétant des millénaires de brassages et de mobilités."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "Définition de l'aire négro-africaine",
-          "contenu": "L'aire négro-africaine désigne l'ensemble des populations et des civilisations autochtones situées au sud du Sahara, caractérisées par des structures culturelles, linguistiques et socio-politiques spécifiques tout en présentant une grande hétérogénéité interne."
+          "titre": "Complémentarité écologique et échanges régionaux",
+          "contenu": "La diversité des milieux (Sahara, Sahel, savane, forêt) n’a pas isolé les peuples africains : elle a au contraire stimulé des échanges complémentaires intenses (sel et bétail du nord contre mil, or, kola et fer du sud)."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Dépasser le déterminisme géographique",
+          "contenu": "Le milieu naturel influence les modes de vie (agriculture, habitat, élevage), mais ne détermine pas mécaniquement la grandeur d’une civilisation : des royaumes puissants se sont épanouis aussi bien en savane (Mali, Djolof) qu’en forêt (Bénin, Ashanti, Kongo)."
         }
       ],
       "formules": []
     },
     {
-      "titre": "2. Les sources de l'histoire africaine : oralité et archéologie",
+      "titre": "II. Les sources et les méthodes de l’histoire africaine",
       "explication_complete": [
-        "Pendant longtemps, l'historiographie occidentale a nié l'historicité de l'Afrique subsaharienne en raison de la prédominance de la tradition orale. Pourtant, la parole transmise par les détenteurs du savoir, tels que les griots, constitue une source historique de premier ordre lorsqu'elle est combinée à la critique historique.",
-        "L'archéologie et les sources écrites, qu'elles soient internes comme les manuscrits de Tombouctou ou externes laissées par les voyageurs arabes et européens (Ibn Battuta, Al-Idrisi), permettent de recouper les données et de reconstituer la chronologie des civilisations africaines.",
-        "L'étude des vestiges matériels, des sites mégalithiques aux ruines de cités anciennes, témoigne d'un haut degré de complexité technique, sociale et artistique bien avant les contacts coloniaux."
+        "Pour réfuter le mythe colonial d’une « Afrique sans histoire », les historiens contemporains (Cheikh Anta Diop, Joseph Ki-Zerbo, Djibril Tamsir Niane, Boubacar Barry, projet de l’Histoire générale de l’Afrique de l’UNESCO) ont élaboré une méthodologie pluridisciplinaire rigoureuse qui croise trois grands types de sources : l’archéologie, les sources écrites et la tradition orale.",
+        "L’archéologie constitue une preuve matérielle irréfutable de l’ancienneté et de la sophistication des civilisations africaines. Les fouilles en Afrique de l’Est (vallée du Rift) confirment que l’Afrique est le berceau de l’humanité (Australopithèques, Homo sapiens). Pour les périodes historiques, les vestiges de Méroé (pyramides nubiennes), d’Aksoum (obélisques), de Djenné-Djenno (cité urbaine dès le IIIe siècle av. J.-C.), de Koumbi Saleh (capitale présumée du Ghana), les cercles mégalithiques de Sénégambie (Sine Ngayène, Wassu, classés au patrimoine mondial de l’UNESCO), les bronzes d’Ifè et du Bénin ou les murailles en pierre sèche du Grand Zimbabwe attestent une maîtrise architecturale, métallurgique et artistique exceptionnelle.",
+        "Les sources écrites sont beaucoup plus abondantes qu’on ne l’affirme souvent. Elles comprennent d’abord des écrits externes : textes gréco-romains (Hérodote), puis à partir du VIIIe-IXe siècle les récits précieux des géographes et voyageurs arabo-musulmans comme Al-Bakri (XIe siècle, décrivant l’Empire du Ghana et le Tekrour), Al-Idrisi (XIIe siècle) et surtout Ibn Battuta qui visite l’Empire du Mali en 1352-1353, suivis dès le XVe siècle par les chroniques européennes (Alvise Ca’ da Mosto sur la Sénégambie). À ces sources s’ajoutent d’importantes sources écrites africaines internes : les chroniques de Tombouctou rédigées en arabe aux XVIe-XVIIe siècles (Tarikh el-Fettach de Mahmoud Kâti, Tarikh es-Soudan d’Abderrahmane Es-Saadi), les centaines de milliers de manuscrits anciens conservés à Tombouctou, Chinguetti ou Pir, ainsi que les textes en ajami (langues africaines — wolofal, pulaar, haoussa — transcrites en caractères arabes).",
+        "Enfin, la tradition orale occupe une place irremplaçable. Transmise de génération en génération par des spécialistes formés (les griots ou gewel en wolof, jeli en pays mandingue, les généalogistes royaux et les maîtres initiatiques), elle conserve les chartes politiques, les épopées fondatrices (comme l’épopée de Soundiata recueillie par Djibril Tamsir Niane), les généalogies dynastiques et le droit coutumier. Comme toute source historique, la tradition orale n’est pas acceptée naïvement : l’historien la soumet à une critique interne (repérer les ajouts ou les biais élogieux) et externe (la recouper avec l’archéologie, la linguistique comparée et les textes écrits)."
       ],
       "encadres": [
         {
           "type": "METHODE",
-          "titre": "Méthode d'analyse d'une source orale en histoire",
-          "contenu": "L'utilisation de la tradition orale exige une triple vérification : l'identification de la fonction du transmetteur, la comparaison avec les données archéologiques et textuelles, et l'analyse du contexte sociopolitique de la transmission."
+          "titre": "La règle d’or du croisement des sources",
+          "contenu": "En histoire africaine, aucune source n’est suffisante à elle seule : la tradition orale apporte le sens interne et la mémoire des peuples, l’archéologie fournit la datation matérielle (carbone 14) et les textes arabes ou européens apportent des repères chronologiques précis."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Comment connaît-on la prospérité de l’Empire du Mali au XIVe siècle ?",
+          "contenu": "Par le croisement de trois sources : l’épopée orale de Soundiata (tradition des griots jeli), les récits écrits du voyageur marocain Ibn Battuta (1352-1353) et d’Al-Omari, et les fouilles archéologiques de Niani et Djenné."
         }
       ],
       "formules": []
     },
     {
-      "titre": "3. Les grands foyers historiques et les empires soudaniens",
+      "titre": "III. L’âge d’or des grands empires et royaumes précoloniaux (VIIIe-XVIe siècles)",
       "explication_complete": [
-        "L'histoire ancienne de l'Afrique subsaharienne est marquée par l'émergence de civilisations prestigieuses, notamment dans la vallée du Nil (Égypte ancienne, Méroé, Aksoum) et en Afrique de l'Ouest avec la civilisation de Nok et les grands empires du Soudan occidental.",
-        "Les empires du Ghana, du Mali et du Songhaï se sont développés grâce à leur position stratégique au carrefour des routes commerciales transsahariennes. Ils ont centralisé le pouvoir politique, stimulé l'urbanisation et favorisé le rayonnement culturel et intellectuel, notamment à travers des foyers d'enseignement comme Djenné et Tombouctou.",
-        "Ces formations étatiques reposaient sur une organisation administrative complexe, une armée puissante et une diplomatie active, démontrant la capacité des sociétés négro-africaines à bâtir des structures politiques pérennes."
+        "Entre l’Antiquité et le XVIe siècle, l’Afrique noire voit fleurir des formations étatiques puissantes, remarquablement administrées et intégrées aux grands courants commerciaux mondiaux. Après l’Égypte pharaonique, la Nubie de Méroé et le royaume chrétien d’Aksoum (Éthiopie), l’Afrique de l’Ouest sahélo-soudanienne devient le théâtre de trois grands empires successifs adossés au commerce transsaharien de l’or (du Bambouk, du Bouré et de l’Ashanti) échangé contre le sel saharien (Taghaza), les textiles, les chevaux et les livres.",
+        "Le premier est l’Empire du Ghana (ou Wagadou), fondé par les Soninké dès le IVe-VIIIe siècle et à son apogée aux IXe-XIe siècles autour de sa capitale Koumbi Saleh. Le souverain, le Tounka (ou Kaya Maghan, « maître de l’or »), contrôle les pistes caravanières et maintient une coexistence pacifique entre cultes traditionnels et marchands musulmans avant l’affaiblissement lié à la poussée almoravide (1076). Il cède la place au XIIIe siècle au prestigieux Empire du Mali, fondé par Soundiata Keïta après sa victoire de Kirina (1235) contre Soumaoro Kanté. Soundiata promulgue la Charte de Kouroukan Fouga (1236), véritable constitution orale garantissant la paix sociale, le respect de la vie et les droits des groupes. Sous Kankou Moussa (1312-1337), dont le fastueux pèlerinage à La Mecque en 1324-1325 frappe le monde entier, l’Empire s’étend de l’Atlantique (Sénégambie) jusqu’au Niger, et Tombouctou ainsi que Djenné deviennent des centres intellectuels majeurs (université de Sankoré).",
+        "Au XVe-XVIe siècle, l’Empire du Songhaï, centré sur Gao, prend le relais sous Sonni Ali Ber (1464-1492), grand conquérant militaire, puis sous Askia Mohamed Touré (1493-1528), administrateur brillant qui structure l’empire en provinces, crée une armée professionnelle et protège les savants de Tombouctou (comme Ahmed Baba). L’Empire du Songhaï s’effondre en 1591 à la bataille de Tondibi face à l’expédition marocaine équipée d’armes à feu. Parallèlement, dans l’espace sénégambien, après l’ancien royaume islamisé du Tekrour (vallée du fleuve Sénégal), s’épanouit dès le XIIIe-XIVe siècle l’Empire du Djolof fondé par Ndiadiane Ndiaye, qui rassemble sous l’autorité du Bourba Djolof les provinces du Walo, du Cayor, du Baol, du Sine et du Saloum, jusqu’à l’émancipation du Cayor à la bataille de Danki (1549) qui donne naissance à une constellation de royaumes souverains.",
+        "Loin de se limiter au Soudan occidental, cette vitalité étatique embrasse tout le continent : cités-États haoussa et royaume du Kanem-Bornou autour du lac Tchad ; royaumes forestiers d’Ifè, d’Oyo et du Bénin (actuel Nigeria) célèbres pour leurs sculptures en bronze et laiton ; puissant royaume du Kongo en Afrique centrale (structuré dès le XIVe siècle autour de Mbanza-Kongo) ; cités marchandes swahilies de la côte orientale (Kilwa, Zanzibar, Mombasa) tournées vers l’océan Indien ; et royaume du Monomotapa (Grand Zimbabwe) en Afrique australe, bâti sur le commerce de l’or et de l’ivoire."
       ],
       "encadres": [
         {
+          "type": "REGLE",
+          "titre": "Les fondements de la puissance des empires soudaniens",
+          "contenu": "La prospérité du Ghana, du Mali et du Songhaï repose sur quatre piliers : une agriculture vivrière abondante, le contrôle fiscal du commerce transsaharien (or et sel), une armée mobile (cavalerie) et une tolérance religieuse favorisant l’essor urbain et intellectuel."
+        },
+        {
           "type": "EXEMPLE_RESOLU",
-          "titre": "Le rôle du commerce transsaharien",
-          "contenu": "Le commerce transsaharien reliait l'Afrique méditerranéenne à l'Afrique subsaharienne à travers des pistes caravanières contrôlées par des empires comme celui du Mali. L'or de l'Afrique de l'Ouest s'y échangeait contre le sel du Sahara, les textiles et les chevaux, dynamisant l'économie régionale et favorisant les contacts culturels."
+          "titre": "La Charte de Kouroukan Fouga (1236)",
+          "contenu": "Proclamée lors de l’intronisation de Soundiata Keïta, cette charte orale en 44 articles organise la société mandingue, affirme la valeur sacrée de la vie humaine, protège les femmes et les captifs, et institue le cousinage à plaisanterie (sanankuya) comme mécanisme de paix sociale."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "IV. Les grandes ruptures historiques : traites négrières et conquête coloniale (XVIe-XIXe siècles)",
+      "explication_complete": [
+        "À partir de la fin du XVe siècle, l’ouverture des routes maritimes atlantiques par les navigateurs portugais (arrivée au Cap-Vert en 1444, à Gorée, à Elmina en 1482) modifie profondément l’équilibre géopolitique du continent. Le centre de gravité économique bascule progressivement des pistes transsahariennes intérieures vers les comptoirs côtiers de l’Atlantique. Cette réorientation favorise l’éclatement des grands ensembles continentaux (comme la dislocation du Songhaï en 1591 ou l’émancipation des royaumes côtiers sénégambiens comme le Cayor et le Baol par rapport au Djolof enclavé) et ouvre l’ère tragique de la traite négrière transatlantique.",
+        "Du XVIe au XIXe siècle, la traite atlantique (ou commerce triangulaire reliant l’Europe, l’Afrique et les plantations d’Amérique), qui s’ajoute aux traites transsaharienne et orientale plus anciennes, constitue une saignée démographique, économique et morale sans précédent. Plus de 12 millions d’Africains sont déportés vivants vers les Amériques (et des millions d’autres périssent lors des razzias intérieures et de la traversée), depuis des comptoirs comme Saint-Louis, Gorée, Ouidah ou Elmina. L’importation d’armes à feu européennes alimente les guerres intestines entre royaumes, instaure une insécurité chronique dans les campagnes, désorganise l’artisanat local et brise l’essor démographique du continent au moment même où l’Europe amorce sa révolution industrielle.",
+        "Au XIXe siècle, l’abolition progressive de la traite (Royaume-Uni en 1807, France en 1848) cède la place au « commerce licite » (arachide au Sénégal, huile de palme au golfe de Guinée) qui prépare la pénétration impérialiste. L’Afrique connaît alors d’importants mouvements de réorganisation interne et de réforme religieuse (révolutions toroodo au Fouta-Toro, empire toucouleur d’El Hadj Omar Tall, empire wassoulou de Samory Touré, royaume zoulou de Chaka). Mais les puissances européennes, avides de matières premières et de débouchés, se partagent le continent à la conférence de Berlin (novembre 1884 - février 1885) sans la présence d’aucun représentant africain.",
+        "Face à la conquête coloniale armée, les sociétés négro-africaines opposent des résistances héroïques, à la fois militaires et spirituelles : Lat Dior Diop (Damel du Cayor, tombé à Dékhlé en 1886), Alboury Ndiaye (Bourba Djolof), Aline Sitoé Diatta en Casamance, Samory Touré, Béhanzin au Dahomey, ou encore la résistance culturelle et pacifique de Cheikh Ahmadou Bamba au Sénégal. Malgré la supériorité technique momentanée des armées coloniales (fusils à répétition, mitrailleuses), la mémoire de ces résistances et la solidité des valeurs civilisationnelles négro-africaines nourriront au XXe siècle le combat victorieux pour les indépendances."
+      ],
+      "encadres": [
+        {
+          "type": "ATTENTION",
+          "titre": "Distinguer les différentes traites et mesurer l’impact de la traite atlantique",
+          "contenu": "Sans ignorer les traites orientale et transsaharienne, l’historien souligne la spécificité de la traite atlantique (XVIe-XIXe siècle) par son ampleur industrielle, son caractère racialisé (Code noir) et son rôle direct dans l’affaiblissement démographique et politique de l’Afrique à la veille de la colonisation."
+        },
+        {
+          "type": "METHODE",
+          "titre": "Relier l’histoire précoloniale aux résistances du XIXe siècle",
+          "contenu": "En dissertation, évitez de présenter l’Afrique précoloniale comme passive face à l’Europe : mettez en valeur la continuité entre la vitalité des anciens États (Mali, Djolof, Cayor) et les résistances armées (Lat Dior, Samory) ou spirituelles (Cheikh Ahmadou Bamba) du XIXe siècle."
         }
       ],
       "formules": []
@@ -70,123 +148,293 @@
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Les milieux naturels et leurs contraintes",
-      "enonce": "Identifiez les trois grands milieux naturels de l'aire négro-africaine et expliquez brièvement comment l'environnement de la savane a influencé les activités humaines.",
+      "titre": "Grands milieux naturels et grands empires africains",
+      "enonce": "1) Citez les trois grandes zones bioclimatiques de l’Afrique de l’Ouest du nord au sud et indiquez une activité économique dominante pour chacune. 2) Classez dans l’ordre chronologique les quatre ensembles politiques suivants en précisant un souverain célèbre pour chacun : Empire du Songhaï, Empire du Ghana, Empire du Djolof, Empire du Mali.",
       "corrige_etapes": [
-        "Citer les trois grands milieux : le désert/sahéla, la savane et la forêt dense.",
-        "Préciser que la savane offre des conditions favorables à l'agriculture pluviale (mil, sorgho) et à l'élevage pastoral.",
-        "Conclure que ces potentialités ont favorisé la sédentarisation et la constitution de structures politiques stables."
+        "1. Zones bioclimatiques : Sahel semi-aride (élevage pastoral nomade et échanges caravaniers) ; Savane soudanienne (agriculture céréalière pluviale — mil, sorgho — et élevage sédentaire) ; Forêt dense (cultures de tubercules — igname —, palmier à huile, noix de kola).",
+        "2. Ordre chronologique des empires : 1) Empire du Ghana / Wagadou (apogée IXe-XIe siècle — le Tounka / Kaya Maghan) ; 2) Empire du Mali (XIIIe-XVe siècle — Soundiata Keïta, Kankou Moussa) ; 3) Empire du Djolof (XIIIe/XIVe-XVIe siècle — Ndiadiane Ndiaye, puis les Bourba) ; 4) Empire du Songhaï (apogée XVe-XVIe siècle — Sonni Ali Ber, Askia Mohamed Touré)."
       ],
       "necessite_schema": false
     },
     {
       "numero": 2,
-      "type": "Approfondissement",
-      "titre": "La complémentarité des sources historiques",
-      "enonce": "Pourquoi l'historien de l'Afrique ancienne doit-il croiser les sources orales et les sources archéologiques ? Illustrez votre propos par des exemples précis.",
+      "type": "Application",
+      "titre": "Classer les sources de l’histoire africaine",
+      "enonce": "Classez les documents et vestiges suivants selon la catégorie de source historique (archéologie, source écrite externe, source écrite interne africaine, tradition orale) et indiquez ce que chacun apporte : a) Les cercles mégalithiques de Sine Ngayène ; b) Le récit d’Ibn Battuta (1352) ; c) L’épopée de Soundiata récitée par les griots ; d) Le Tarikh es-Soudan d’Abderrahmane Es-Saadi.",
       "corrige_etapes": [
-        "Définir la nature des sources orales (transmises par les griots) et leur importance pour la mémoire collective.",
-        "Montrer les limites de l'oralité (variations temporelles, subjectivité) qui nécessitent une vérification matérielle.",
-        "Présenter l'apport de l'archéologie (datation au carbone 14, vestiges de cités comme à Koumbi Saleh ou Oualata).",
-        "Conclure sur la nécessité d'une approche pluridisciplinaire pour objectiver l'histoire africaine."
+        "a) Cercles mégalithiques de Sine Ngayène (Sénégal) : source archéologique — prouve l’ancienneté du peuplement, l’organisation sociale et les rites funéraires complexes en Sénégambie (datation C14).",
+        "b) Récit d’Ibn Battuta (1352) : source écrite externe (voyageur arabe) — témoignage daté et oculaire sur la sécurité, la justice, la richesse et les coutumes de l’Empire du Mali.",
+        "c) Épopée de Soundiata : tradition orale — transmet de l’intérieur la mémoire fondatrice du Mandé, la Charte de Kouroukan Fouga et les valeurs sociales.",
+        "d) Tarikh es-Soudan (XVIIe siècle) : source écrite interne africaine — chronique rédigée à Tombouctou retraçant l’histoire politique, dynastique et savante du Songhaï et de la boucle du Niger."
       ],
       "necessite_schema": false
     },
     {
       "numero": 3,
-      "type": "Sujet_Examen",
-      "titre": "Dissertation historique : Le commerce transsaharien",
-      "enonce": "Le commerce transsaharien a-t-il été le seul facteur de prospérité des grands empires du Soudan occidental ? Vous rédigerez une argumentation structurée.",
+      "type": "Approfondissement",
+      "titre": "Le commerce transsaharien : moteur et limite des empires soudaniens",
+      "enonce": "Montrez que le commerce transsaharien a été un puissant facteur d’essor des empires du Ghana, du Mali et du Songhaï, mais expliquez aussi pourquoi le basculement vers l’Atlantique au XVIe siècle a contribué à leur déclin.",
       "corrige_etapes": [
-        "Introduction : Poser le problème, définir le cadre spatial et temporel (Soudan occidental, empires médiévaux) et annoncer le plan.",
-        "Première partie : Analyser le rôle moteur du commerce transsaharien (flux d'or et de sel, enrichissement des souverains, essor des villes caravanières).",
-        "Deuxième partie : Mettre en avant les facteurs internes de prospérité (maîtrise de l'agriculture dans la vallée du Niger, organisation politique, stabilité sociale et militaire).",
-        "Conclusion : Synthétiser les arguments en montrant que le commerce et l'organisation interne étaient interdépendants."
+        "Facteur d’essor : les taxes prélevées sur les caravanes (or du sud contre sel de Taghaza, chevaux et produits manufacturés du nord) financent l’administration, la cavalerie et les cités marchandes (Koumbi Saleh, Djenné, Tombouctou, Gao).",
+        "Rayonnement intellectuel et diplomatique : les pistes caravanières véhiculent aussi l’islam, l’écriture arabe, les livres et les savants (université de Sankoré), intégrant le Soudan occidental au monde méditerranéen.",
+        "Fragilité liée au basculement atlantique : à partir de la fin du XVe-XVIe siècle, les caravelles européennes détournent une partie de l’or ouest-africain vers les côtes atlantiques, réduisant les revenus fiscaux des empires de l’intérieur.",
+        "Facteurs internes et externes combinés : ce déclin commercial s’ajoute aux crises successorales et à l’invasion marocaine de 1591 (Tondibi) pour précipiter la fin des grands empires sahéliens."
       ],
-      "necessite_schema": true,
-      "description_schema": "Carte schématique des routes transsahariennes reliant l'Afrique de l'Ouest (Ghana, Mali) aux ports de la Méditerranée à travers le Sahara."
+      "necessite_schema": false
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Les conséquences multidimensionnelles de la traite atlantique sur l’Afrique",
+      "enonce": "Analysez les conséquences démographiques, économiques et politiques de la traite négrière transatlantique sur les sociétés négro-africaines entre le XVIe et le XIXe siècle.",
+      "corrige_etapes": [
+        "Conséquences démographiques : déportation de plus de 12 millions de jeunes adultes (forces vives en âge de travailler et de procréer) et millions de morts lors des guerres de capture, provoquant une stagnation démographique séculaire.",
+        "Conséquences économiques : recul des cultures vivrières dû à l’insécurité, déclin de l’artisanat local (textile, métallurgie) concurrencé par la pacotille européenne, extraversion des économies africaines.",
+        "Conséquences politiques et sociales : militarisation des États côtiers, diffusion des armes à feu, multiplication des conflits entre royaumes (comme en Sénégambie ou dans le golfe de Guinée) et affaiblissement général du continent à la veille du partage de Berlin (1884-1885)."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "Dissertation type BAC Sénégal — L’apogée des civilisations négro-africaines précoloniales",
+      "enonce": "Sujet : « En vous appuyant sur les sources historiques et l’exemple des grands empires ouest-africains (Ghana, Mali, Songhaï, Djolof), montrez que l’Afrique subsaharienne a connu des civilisations brillantes et organisées bien avant la colonisation européenne. »",
+      "corrige_etapes": [
+        "Introduction : Amorce réfutant le préjugé colonial d’une « Afrique sans histoire ». Cadre spatio-temporel (aire négro-africaine, en particulier l’Afrique de l’Ouest du VIIIe au XVIe siècle). Problématique : Quelles sources attestent la profondeur historique de l’Afrique noire et comment s’est manifesté le rayonnement politique, économique et culturel des grands empires précoloniaux ? Annonce d’un plan en trois parties.",
+        "I. Un cadre géographique maîtrisé et des sources historiques convergentes : A) Diversité et complémentarité des milieux (Sahel, savane, forêt, fleuves Niger et Sénégal) et maîtrise technique ancienne (métallurgie du fer, riziculture). B) Complémentarité des sources : archéologie (Djenné-Djenno, Koumbi Saleh, mégalithes de Sénégambie), tradition orale institutionnalisée (griots, Amadou Hampâté Bâ) et sources écrites (Al-Bakri, Ibn Battuta, Tarikhs de Tombouctou).",
+        "II. L’âge d’or des grands empires soudaniens et sénégambiens : A) Le Ghana (Wagadou), premier grand empire de l’or, et le Mali de Soundiata Keïta (Charte de Kouroukan Fouga, 1236) et de Kankou Moussa (pèlerinage de 1324, rayonnement de Tombouctou). B) L’apogée administratif et intellectuel du Songhaï sous Sonni Ali Ber et Askia Mohamed (université de Sankoré). C) L’organisation politique originale de l’Empire du Djolof fondé par Ndiadiane Ndiaye jusqu’à la bataille de Danki (1549), complétée par d’autres foyers brillants (Ifè, Bénin, Kongo, Grand Zimbabwe).",
+        "III. Les ruptures externes qui ont brisé cet essor (XVIe-XIXe siècles) : A) Le basculement des routes commerciales du Sahara vers l’Atlantique et la chute du Songhaï (Tondibi, 1591). B) La saignée démographique, économique et politique de la traite négrière transatlantique. C) La conférence de Berlin (1884-1885), la conquête coloniale et la vigueur des résistances africaines (Lat Dior, Samory Touré, Cheikh Ahmadou Bamba).",
+        "Conclusion : Synthèse confirmant que la colonisation a interrompu des dynamiques étatiques et culturelles millénaires loin de créer la civilisation en Afrique. Ouverture sur l’héritage vivant de ces civilisations dans l’Afrique contemporaine."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Commentaire de texte historique type BAC Sénégal — Ibn Battuta dans l’Empire du Mali (1352-1353)",
+      "enonce": "Texte : « Les Noirs possèdent d’admirables qualités. Ils sont rarement injustes et ont plus d’horreur de l’injustice que tout autre peuple. Leur sultan ne pardonne à personne qui s’en rende coupable. Dans tout le pays règne une sécurité complète : ni le voyageur ni l’habitant n’ont rien à craindre des brigands ou des hommes violents. Ils ne confisquent pas les biens des hommes blancs qui meurent dans leur pays, même s’il s’agit de trésors immenses ; ils les confient au contraire à un homme de confiance jusqu’à ce que les ayants droit viennent les réclamer. » (Ibn Battuta, Voyages / Rihla, récit de son séjour au Mali en 1352-1353).\nConsignes : 1) Présentez l’auteur, la nature et le contexte historique du texte. 2) Relevez et analysez les aspects de l’organisation politique, juridique et économique de l’Empire du Mali mis en évidence par le voyageur. 3) Montrez l’intérêt et les limites de ce type de source pour l’historien de l’Afrique précoloniale.",
+      "corrige_etapes": [
+        "1. Présentation et contexte : Extrait de la Rihla (relation de voyage) du grand voyageur et juriste marocain Ibn Battuta (1304-1377), qui traverse le Sahara et séjourne dans l’Empire du Mali en 1352-1353 sous le règne du Mansa Souleymane (frère de Kankou Moussa). L’Empire du Mali est alors à son apogée territorial et commercial.",
+        "2. Analyse des traits de civilisation relevés : Premièrement, l’existence d’un État de droit et d’une justice rigoureuse garantie par le souverain (« le sultan ne pardonne à personne »). Deuxièmement, une sécurité remarquable sur tout le territoire, condition indispensable au dynamisme du commerce transsaharien. Troisièmement, le respect absolu du droit de propriété et de l’hospitalité envers les marchands étrangers (« hommes blancs » venus du Maghreb), preuve d’une administration commerciale fiable et cosmopolite.",
+        "3. Intérêt et limites de la source : Intérêt majeur : c’est un témoignage écrit, daté et oculaire qui réfute directement les stéréotypes coloniaux ultérieurs présentant l’Afrique précoloniale comme anarchique ou barbare. Limites : regard d’un lettré musulman extérieur, surtout attentif aux cours royales, aux milieux marchands et à la pratique islamique urbaine, mais beaucoup moins informé sur la vie quotidienne des campagnes non islamisées ; d’où la nécessité de croiser ce texte avec la tradition orale (épopée de Soundiata) et l’archéologie."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "Quel empire du Soudan occidental a atteint son apogée sous le règne de Kanga Moussa au XIVe siècle ?",
+      "question": "Quelle zone bioclimatique d’Afrique de l’Ouest a été le berceau privilégié des grands empires cavaliers (Ghana, Mali, Songhaï) ?",
       "options": [
-        "L'empire du Ghana",
-        "L'empire du Mali",
-        "L'empire du Songhaï",
-        "Le royaume du Kanem-Bornou"
+        "La forêt dense équatoriale",
+        "La savane soudano-sahélienne",
+        "La toundra montagneuse",
+        "Le désert absolu"
       ],
       "correctIndex": 1,
-      "explanation": "L'empire du Mali connut son expansion maximale et un rayonnement international remarquable sous le règne de Kanga Moussa (Mansa Moussa)."
+      "explanation": "Les savanes soudano-sahéliennes offraient à la fois des céréales vivrières, un terrain ouvert pour la cavalerie et la proximité des pistes transsahariennes."
     },
     {
-      "question": "Quelle source historique est traditionnellement incarnée par la caste des griots en Afrique de l'Ouest ?",
+      "question": "Quel site sénégambien classé au patrimoine mondial de l’UNESCO témoigne de rites funéraires anciens antérieurs au XVe siècle ?",
       "options": [
-        "La source épigraphique",
-        "La source numismatique",
-        "La tradition orale",
-        "La source architecturale"
+        "Les pyramides de Méroé",
+        "Les cercles mégalithiques de Sénégambie (Sine Ngayène, Wassu)",
+        "Les ruines du Grand Zimbabwe",
+        "Les obélisques d’Aksoum"
       ],
-      "correctIndex": 2,
-      "explanation": "Les griots sont les dépositaires et les transmetteurs attitrés de la tradition orale en pays mandingue et dans toute l'Afrique de l'Ouest."
+      "correctIndex": 1,
+      "explanation": "Les cercles de pierres de Sénégambie constituent un témoignage archéologique majeur de l’ancienneté des sociétés organisées de la région."
     },
     {
-      "question": "Quelle civilisation ancienne d'Afrique subsaharienne est célèbre pour ses sculptures en terre cuite et sa métallurgie du fer très précoce ?",
+      "question": "Comment appelle-t-on la transcription des langues africaines (wolof, pulaar, haoussa) à l’aide de l’alphabet arabe ?",
       "options": [
-        "La civilisation de Nok",
-        "La civilisation d'Aksoum",
-        "Le royaume de Méroé",
-        "L'empire du Monomotapa"
+        "Le guèze",
+        "L’ajami (ou wolofal en wolof)",
+        "Le cunéiforme",
+        "Le tifinagh"
+      ],
+      "correctIndex": 1,
+      "explanation": "L’ajami a permis une abondante production écrite africaine en poésie, histoire, droit et religion bien avant la colonisation."
+    },
+    {
+      "question": "Quel peuple a fondé le premier grand empire ouest-africain, l’Empire du Ghana (Wagadou), autour de Koumbi Saleh ?",
+      "options": [
+        "Les Soninké",
+        "Les Yoruba",
+        "Les Zoulou",
+        "Les Ashanti"
       ],
       "correctIndex": 0,
-      "explanation": "La civilisation de Nok, située dans l'actuel Nigeria, est mondialement reconnue pour son art statuaire en terre cuite datant du premier millénaire avant notre ère."
+      "explanation": "L’Empire du Wagadou (Ghana) est fondé par les Soninké et connaît son apogée entre le IXe et le XIe siècle."
     },
     {
-      "question": "Quel produit d'échange majeur venait du Sahara et était indispensable à la conservation des aliments en zone soudanienne ?",
+      "question": "Quelle bataille décisive de 1235 permet à Soundiata Keïta de fonder l’Empire du Mali ?",
       "options": [
-        "L'or",
-        "Le fer",
-        "Le sel",
-        "Le cuivre"
+        "La bataille de Danki",
+        "La bataille de Kirina",
+        "La bataille de Tondibi",
+        "La bataille de Dékhlé"
       ],
-      "correctIndex": 2,
-      "explanation": "Le sel extrait des mines sahariennes (comme à Taghaza) était échangé contre l'or du Soudan et constituait une denrée vitale."
+      "correctIndex": 1,
+      "explanation": "À Kirina (1235), Soundiata Keïta vainc Soumaoro Kanté (roi du Sosso) et unifie le Mandé."
+    },
+    {
+      "question": "Quel texte fondateur oral promulgué en 1236 organise la société et les droits dans l’Empire du Mali ?",
+      "options": [
+        "Le Tarikh es-Soudan",
+        "La Charte de Kouroukan Fouga",
+        "Le Code noir",
+        "L’Acte de Berlin"
+      ],
+      "correctIndex": 1,
+      "explanation": "Proclamée à Kouroukan Fouga lors du sacre de Soundiata, cette charte est reconnue par l’UNESCO comme patrimoine culturel immatériel."
+    },
+    {
+      "question": "Quel souverain de l’Empire du Songhaï réorganise l’administration impériale et protège l’université de Sankoré à Tombouctou (1493-1528) ?",
+      "options": [
+        "Kankou Moussa",
+        "Askia Mohamed Touré",
+        "Ndiadiane Ndiaye",
+        "Chaka Zoulou"
+      ],
+      "correctIndex": 1,
+      "explanation": "Askia Mohamed succède à la dynastie des Sonni et porte le Songhaï à son apogée administratif et intellectuel."
+    },
+    {
+      "question": "Quel événement de 1591 entraîne la chute de l’Empire du Songhaï ?",
+      "options": [
+        "La bataille de Danki",
+        "La bataille de Tondibi face à l’expédition marocaine armée de mousquets",
+        "La conférence de Berlin",
+        "L’arrivée de Vasco de Gama"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les troupes saadiennes du Maroc, équipées d’armes à feu, défont l’armée songhaï à Tondibi en 1591."
+    },
+    {
+      "question": "Quelle bataille de 1549 marque l’émancipation du Cayor (mené par Amary Ngoné Sobel) et la dislocation de l’Empire du Djolof ?",
+      "options": [
+        "La bataille de Kirina",
+        "La bataille de Danki",
+        "La bataille de Tondibi",
+        "La bataille de Guillé"
+      ],
+      "correctIndex": 1,
+      "explanation": "Après la victoire du Cayor à Danki (1549), le Cayor, le Baol, le Walo, le Sine et le Saloum deviennent des royaumes indépendants."
+    },
+    {
+      "question": "Quels étaient les deux produits phares échangés de part et d’autre du Sahara dans le commerce transsaharien ?",
+      "options": [
+        "Le pétrole et le cacao",
+        "L’or d’Afrique de l’Ouest et le sel du Sahara",
+        "Le caoutchouc et le blé",
+        "Le café et le charbon"
+      ],
+      "correctIndex": 1,
+      "explanation": "L’or des placers soudaniens s’échangeait contre le sel gemme saharien (Taghaza), vital pour les populations de savane."
+    },
+    {
+      "question": "Quelle conférence internationale de 1884-1885 fixe les règles du partage colonial de l’Afrique entre puissances européennes ?",
+      "options": [
+        "La conférence de Bandung",
+        "La conférence de Berlin",
+        "La conférence de Brazzaville",
+        "La conférence de San Remo"
+      ],
+      "correctIndex": 1,
+      "explanation": "Réunie à l’initiative de Bismarck sans aucun représentant africain, la conférence de Berlin accélère la conquête coloniale du continent."
+    },
+    {
+      "question": "Lequel de ces résistants sénégalais est tombé les armes à la main à la bataille de Dékhlé en 1886 face à la pénétration coloniale ?",
+      "options": [
+        "Ndiadiane Ndiaye",
+        "Lat Dior Diop",
+        "Kankou Moussa",
+        "Soundiata Keïta"
+      ],
+      "correctIndex": 1,
+      "explanation": "Damel du Cayor, Lat Dior Diop a incarné la résistance armée contre la construction du chemin de fer Dakar-Saint-Louis et la conquête française."
     }
   ],
   "fiche_memo": [
-    "L'aire négro-africaine s'étend au sud du Sahara et présente une grande diversité de milieux (désert, savane, forêt).",
-    "Les fleuves majeurs (Niger, Sénégal, Nil) ont favorisé l'essor de civilisations agraires et fluviales.",
-    "La tradition orale, portée par les griots, est un pilier de la mémoire historique africaine malgré ses limites méthodologiques.",
-    "L'archéologie et les sources écrites (arabes et locales) complètent et valident les données historiques.",
-    "La civilisation de Nok illustre l'ancienneté de la métallurgie du fer et de l'art statuaire en Afrique.",
-    "Les empires du Ghana, du Mali et du Songhaï tirent leur puissance du commerce transsaharien et d'une administration centralisée.",
-    "Tombouctou et Djenné furent des carrefours commerciaux et des foyers intellectuels majeurs."
+    "Aire négro-africaine : située au sud du Sahara, structurée par des milieux complémentaires (Sahel, savane, forêt dense) et de grands fleuves (Nil, Niger, Sénégal, Congo).",
+    "Trois sources complémentaires de l’histoire africaine : archéologie (Djenné-Djenno, Koumbi Saleh, mégalithes de Sénégambie, Grand Zimbabwe), écrits (Ibn Battuta, Tarikhs de Tombouctou, ajami) et tradition orale (griots).",
+    "Empire du Ghana / Wagadou (IXe-XIe s.) : fondé par les Soninké, capitale Koumbi Saleh, maître du commerce transsaharien de l’or.",
+    "Empire du Mali (XIIIe-XVe s.) : fondé par Soundiata Keïta (Kirina 1235, Charte de Kouroukan Fouga 1236), apogée sous Kankou Moussa (pèlerinage de 1324, essor de Tombouctou).",
+    "Empire du Songhaï (XVe-XVIe s.) : apogée sous Sonni Ali Ber et Askia Mohamed (université de Sankoré), détruit par l’expédition marocaine à Tondibi (1591).",
+    "Empire du Djolof (Sénégambie) : fondé par Ndiadiane Ndiaye (XIIIe-XIVe s.), disloqué après la bataille de Danki (1549) au profit des royaumes du Cayor, Baol, Walo, Sine et Saloum.",
+    "Grandes ruptures (XVIe-XIXe s.) : basculement commercial vers l’Atlantique, saignée de la traite négrière transatlantique (> 12 millions de déportés), partage de Berlin (1884-1885) et résistances africaines (Lat Dior, Samory Touré, Cheikh Ahmadou Bamba)."
   ],
   "lexique": [
     {
-      "terme": "Aire négro-africaine",
-      "definition": "Ensemble géographique et culturel des populations autochtones situées au sud du Sahara."
-    },
-    {
       "terme": "Commerce transsaharien",
-      "definition": "Réseau d'échanges commerciaux caravaniers traversant le désert du Sahara pour relier l'Afrique du Nord à l'Afrique subsaharienne."
+      "definition": "Réseau de pistes caravanières reliant l’Afrique du Nord à l’Afrique subsaharienne, fondé notamment sur l’échange de l’or soudanien contre le sel saharien."
     },
     {
       "terme": "Tradition orale",
-      "definition": "Mode de transmission de la connaissance, des récits historiques et des coutumes de génération en génération par la parole."
+      "definition": "Ensemble des récits, généalogies, chartes et savoirs transmis oralement de génération en génération par des spécialistes comme les griots."
     },
     {
-      "terme": "Civilisation de Nok",
-      "definition": "Ancienne culture de l'âge du fer apparue au Nigeria vers 1000 av. J.-C., célèbre pour ses terres cuites."
+      "terme": "Ajami",
+      "definition": "Système d’écriture consistant à transcrire des langues africaines (wolofal, pulaar, haoussa, swahili) au moyen de l’alphabet arabe."
     },
     {
-      "terme": "Mansa",
-      "definition": "Titre porté par le souverain suprême dans l'empire du Mali."
+      "terme": "Charte de Kouroukan Fouga",
+      "definition": "Constitution orale proclamée en 1236 lors de l’intronisation de Soundiata Keïta, organisant la paix sociale et les droits dans l’Empire du Mali."
+    },
+    {
+      "terme": "Université de Sankoré",
+      "definition": "Célèbre foyer d’enseignement supérieur et de recherche de Tombouctou qui rayonna dans le monde musulman et africain aux XIVe-XVIe siècles."
+    },
+    {
+      "terme": "Bataille de Danki (1549)",
+      "definition": "Victoire du Cayor (Amary Ngoné Sobel) sur le Bourba Djolof, marquant l’émancipation des royaumes côtiers sénégambiens."
+    },
+    {
+      "terme": "Bataille de Tondibi (1591)",
+      "definition": "Défaite de l’Empire du Songhaï face à l’armée marocaine équipée d’armes à feu, marquant la fin des grands empires soudaniens."
+    },
+    {
+      "terme": "Traite négrière atlantique",
+      "definition": "Déportation massive et mise en esclavage de plus de 12 millions d’Africains vers les Amériques entre le XVIe et le XIXe siècle dans le cadre du commerce triangulaire."
+    },
+    {
+      "terme": "Conférence de Berlin (1884-1885)",
+      "definition": "Réunion des puissances européennes fixant les règles du partage colonial du continent africain sans aucune participation africaine."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Sources",
+      "front": "Quelles sont les trois grandes catégories de sources que doit croiser l’historien de l’Afrique ancienne ?",
+      "back": "L’archéologie (vestiges matériels, C14), les sources écrites (voyageurs arabes/européens, Tarikhs de Tombouctou, ajami) et la tradition orale (griots, épopées)."
+    },
+    {
+      "tag": "Empire du Mali",
+      "front": "Quels deux grands événements caractérisent les règnes de Soundiata Keïta et de Kankou Moussa ?",
+      "back": "Soundiata Keïta : victoire de Kirina (1235) et Charte de Kouroukan Fouga (1236). Kankou Moussa : pèlerinage légendaire à La Mecque (1324-1325) et essor de Tombouctou."
+    },
+    {
+      "tag": "Empire du Songhaï",
+      "front": "Qui porte le Songhaï à son apogée administratif et quelle bataille précipite sa chute ?",
+      "back": "Sonni Ali Ber et Askia Mohamed Touré (XVe-XVIe s.) portent le Songhaï à son apogée ; il chute à la bataille de Tondibi (1591) face aux armes à feu marocaines."
+    },
+    {
+      "tag": "Sénégambie",
+      "front": "Quel rôle joue l’Empire du Djolof et que se passe-t-il en 1549 ?",
+      "back": "Fondé par Ndiadiane Ndiaye, le Djolof fédère les royaumes wolofs et sérères jusqu’à la bataille de Danki (1549), où le Cayor s’émancipe et ouvre l’ère des royaumes indépendants."
+    },
+    {
+      "tag": "Traite atlantique",
+      "front": "Quelles sont les trois grandes conséquences de la traite négrière atlantique pour l’Afrique ?",
+      "back": "Saignée démographique (plus de 12 millions de déportés), désorganisation économique et artisanale, et militarisation/instabilité politique des royaumes."
+    },
+    {
+      "tag": "Résistances",
+      "front": "Citez deux formes de résistance africaine face à la conquête coloniale du XIXe siècle au Sénégal.",
+      "back": "Résistance armée (Lat Dior Diop au Cayor, Alboury Ndiaye au Djolof) et résistance culturelle et spirituelle pacifique (Cheikh Ahmadou Bamba)."
     }
   ],
   "metadata_future": {
     "wolof_pret": false
-  },
-  "partie": "Programme officiel",
-  "resume_court": "Étude approfondie du cadre géographique, des milieux naturels, des sources historiques et des grands foyers de civilisation de l'Afrique subsaharienne ancienne."
+  }
 }

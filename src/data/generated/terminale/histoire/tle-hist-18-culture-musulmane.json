@@ -6,250 +6,448 @@
   "numero_chapitre": 18,
   "titre_chapitre": "La culture musulmane : pensée, sciences et arts",
   "duree_heures": 4,
+  "partie": "Partie IV — Étude des civilisations : la civilisation musulmane",
+  "resume_court": "Ce chapitre explore l’âge d’or intellectuel, scientifique et artistique de la civilisation musulmane (VIIIe–XIVe siècles) : le mouvement de traduction autour de la Maison de la Sagesse de Bagdad, les percées scientifiques (Al-Khwarizmi, Ibn Sina, Ibn al-Haytham), la philosophie et l’historiographie (Ibn Rushd, Ibn Khaldoun), l’esthétique de l’art et de l’architecture islamiques ainsi que la transmission des savoirs vers l’Europe médiévale.",
   "objectifs_pedagogiques": [
-    "Expliquer l'age d'or scientifique et philosophique (Bagdad, Cordoue, Le Caire)",
-    "Connaitre les grands savants musulmans (Al-Khwarizmi, Avicenne/Ibn Sina, Averroes/Ibn Rochd, Ibn Khaldoun)",
-    "Identifier les traits majeurs de l'art et de l'architecture islamiques",
-    "Comprendre l'impact de la transmission des savoirs sur la civilisation occidentale"
+    "Expliquer les facteurs et les foyers majeurs de l’âge d’or intellectuel musulman (Bagdad et la Maison de la Sagesse, Cordoue, Le Caire, Fès, Tombouctou).",
+    "Présenter les contributions majeures des savants musulmans aux sciences exactes, à la médecine et à la méthode expérimentale (Al-Khwarizmi, Al-Razi, Ibn Sina, Ibn al-Haytham).",
+    "Analyser les grands débats philosophiques et l’essor de l’histoire scientifique à travers Al-Farabi, Al-Ghazali, Ibn Rushd (Averroès) et Ibn Khaldoun.",
+    "Identifier les caractéristiques esthétiques et architecturales de l’art islamique (calligraphie, arabesque, géométrie, mosquées du Maghreb à l’Afrique de l’Ouest).",
+    "Montrer comment la transmission des savoirs arabo-musulmans (Tolède, Sicile) a fécondé l’Occident médiéval et préparé la Renaissance."
   ],
   "prerequis": [
-    "L'avenement de l'islam et l'expansion du monde musulman au Moyen Age",
-    "Les grands foyers de civilisation de la periode medievale",
-    "Les relations entre l'Orient et l'Occident au Moyen Age (croisades et commerce)"
+    "Connaissance de l’expansion et de la prospérité du monde musulman sous les Abbassides, en Al-Andalus et chez les Fatimides.",
+    "Notions de base sur l’héritage scientifique et philosophique de l’Antiquité grecque (Aristote, Euclide, Galien).",
+    "Repères généraux sur les échanges entre Orient et Occident au Moyen Âge."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Quelle institution fondée à Bagdad sous le calife abbasside Al-Ma’mun fut le cœur du grand mouvement de traduction scientifique ?",
+      "options": [
+        "La Maison de la Sagesse (Bayt al-Hikma)",
+        "L’École de Tolède",
+        "L’Université de Sankoré",
+        "L’Académie de Platon"
+      ],
+      "correctIndex": 0,
+      "explanation": "La Maison de la Sagesse (Bayt al-Hikma), développée à Bagdad au IXe siècle sous Al-Ma’mun, réunit des traducteurs et savants musulmans, chrétiens et juifs autour de l’héritage grec, perse et indien."
+    },
+    {
+      "question": "Quel mathématicien du IXe siècle a donné son nom au mot « algorithme » et fondé l’algèbre ?",
+      "options": [
+        "Ibn Sina",
+        "Al-Khwarizmi",
+        "Ibn Khaldoun",
+        "Al-Idrisi"
+      ],
+      "correctIndex": 1,
+      "explanation": "Muhammad ibn Musa al-Khwarizmi est l’auteur du traité fondateur d’algèbre (Al-Jabr) ; la latinisation de son nom (Algoritmi) est à l’origine du mot « algorithme »."
+    },
+    {
+      "question": "Quel grand penseur maghrébin du XIVe siècle est considéré comme un précurseur de la sociologie et de l’histoire scientifique grâce à sa Muqaddima ?",
+      "options": [
+        "Ibn Rushd (Averroès)",
+        "Al-Ghazali",
+        "Ibn Khaldoun",
+        "Al-Biruni"
+      ],
+      "correctIndex": 2,
+      "explanation": "Dans sa Muqaddima (Prolégomènes, 1377), Ibn Khaldoun formule une véritable science de l’histoire et des sociétés humaines, analysant la dynamique des États et de l’asabiyya."
+    }
   ],
   "sections": [
     {
-      "titre": "1. Le rayonnement intellectuel, philosophique et scientifique de l'age d'or islamique",
+      "titre": "1. L’âge d’or intellectuel : facteurs, foyers et mouvement de traduction (VIIIe–XIIIe siècles)",
       "explication_complete": [
-        "Entre le VIIIe et le XIIIe siecle, le monde musulman connait une periode d'effervescence intellectuelle sans precedent, souvent qualifiee d'age d'or. Portee par l'expansion territoriale de l'empire islamique et l'unification linguistique autour de l'arabe, cette civilisation devient le grand carrefour des savoirs de l'epoque. Les califes abbassides a Bagdad encouragent activement la traduction des oeuvres grecques, perses, indiennes et syriaques, donnant naissance au celebre mouvement de traduction et a l'institution de la Maison de la Sagesse (Bayt al-Hikma).",
-        "Cette appropriation desheritage antique ne se limite pas a une simple conservation. Les savants musulmans soumettent les textes a une critique rigoureuse, les completent et developpent une demarche experimentale avant l'heure. Des foyers intellectuels majeurs emergent ainsi, non seulement a Bagdad en Orient, mais aussi au Caire en Egypte et a Cordoue dans l'Espagne musulmane (Al-Andalus). Cette derniere constitue un pont fondamental entre le monde islamique et l'Europe chretienne, favorisant la diffusion des connaissances philosophiques et scientifiques.",
-        "La philosophie et l'historiographie connaissent egalement des sommets remarquables. Face aux defis de concilier la foi (revelee) et la raison (philosophique), des penseurs d'envergure tentent de batir des syntheses rigoureuses. Ibn Sina (Avicenne) redéfinit la metaphysique et la medecine dans son Canon, tandis qu'en Occident musulman, Ibn Rochd (Averroes) s'impose comme le grand commentateur d'Aristote. Plus tard, Ibn Khaldoun revolutionne l'approche de l'histoire en fondant la sociologie historique et la philosophie de l'histoire a travers sa celebre Muqaddima."
+        "Entre le VIIIe et le XIIIe siècle, la civilisation musulmane connaît un rayonnement intellectuel et scientifique sans équivalent dans le bassin méditerranéen et au Proche-Orient. Cet « âge d’or » résulte de la convergence de facteurs favorables : l’unification linguistique autour de l’arabe devenu langue savante internationale de l’Atlantique à l’Indus ; l’incitation religieuse à la recherche du savoir (ilm) ; la prospérité urbaine et marchande ; et une révolution technologique décisive, la diffusion du papier — appris des artisans chinois après la bataille de Talas (751) puis fabriqué à Samarcande, Bagdad, Damas et Fès — qui remplace avantageusement le parchemin coûteux et multiplie les bibliothèques.",
+        "Au cœur de cette effervescence se trouve le grand mouvement de traduction soutenu par le mécénat des califes abbassides, en particulier Haroun al-Rachid et son fils Al-Ma’mun (813-833). À Bagdad, la Maison de la Sagesse (Bayt al-Hikma) rassemble des traducteurs de toutes confessions — comme le médecin chrétien syriaque Hunayn ibn Ishaq — qui traduisent en arabe l’essentiel du patrimoine philosophique, médical et mathématique grec (Aristote, Platon, Euclide, Ptolémée, Hippocrate, Galien), mais aussi les traités d’astronomie et de calcul indiens ainsi que la littérature politique persane.",
+        "Ce dynamisme savant ne se limite pas à Bagdad ; la fragmentation politique du Xe siècle stimule au contraire une vive émulation culturelle entre métropoles. En Al-Andalus, la bibliothèque du calife Al-Hakam II à Cordoue compte plusieurs centaines de milliers de manuscrits alors que les plus grandes abbayes d’Europe chrétienne n’en possèdent que quelques centaines. En Afrique du Nord et en Afrique de l’Ouest, des institutions pionnières forment des générations de savants : la mosquée-université Al-Qarawiyyin fondée à Fès en 859 par Fatima al-Fihriya, Al-Azhar au Caire (970), et plus tard l’université de Sankoré à Tombouctou.",
+        "Il serait erroné de réduire la culture musulmane médiévale à un simple rôle de « passeur » ou de copiste des Grecs. Les savants musulmans soumettent les textes antiques à un examen critique rigoureux, corrigent leurs erreurs (en médecine, en optique, en astronomie) et produisent des synthèses originales qui fondent de nouvelles disciplines scientifiques."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "La synthese des savoirs medievaux",
-          "contenu": "La civilisation islamique medievale n'a pas seulement conserve le patrimoine des Anciens (Grec, Indien, Perse) : elle l'a feconde en introduisant l'observation methodique, l'experimentation et la formalisation mathematique."
+          "titre": "Au-delà de la conservation : l’innovation scientifique",
+          "contenu": "La civilisation musulmane n’a pas seulement sauvegardé l’héritage antique ; elle l’a confronté aux savoirs indiens et persans, l’a soumis à l’observation et à l’expérimentation, et a créé des disciplines neuves comme l’algèbre, l’optique expérimentale et la sociologie historique."
         },
         {
           "type": "EXEMPLE_RESOLU",
-          "titre": "L'invention de l'algebre par Al-Khwarizmi",
-          "contenu": "Au IXe siecle, le mathematicien Al-Khwarizmi publie 'Al-Kitab al-mukhtasar fi hisab al-jabr wal-muqabala'. Il y pose les bases de l'algebre (terme derive d'al-jabr) et formalise la resolution systematique des equations du premier et du second degre.",
-          "conclusion": "L'etymologie meme du mot 'algorithme' derive directement de la latinisation de son nom (Algoritmi)."
+          "titre": "Le rôle décisif du papier dans la diffusion du savoir",
+          "contenu": "Introduit à Samarcande au VIIIe siècle puis à Bagdad en 794, le papier a considérablement abaissé le coût des livres. Bagdad comptait plus d’une centaine de libraires (warraqun) regroupés dans un quartier dédié, favorisant une culture écrite urbaine sans précédent."
         }
       ],
-      "formules": [
-        "Ax^2 + Bx + C = 0 (resolution algebrique formalisee par Al-Khwarizmi)"
-      ]
+      "formules": []
     },
     {
-      "titre": "2. Les figures majeures de la science et de la pensee musulmane",
+      "titre": "2. L’essor des sciences exactes, de la médecine et de la géographie",
       "explication_complete": [
-        "L'histoire intellectuelle de l'islam medieval est jalonnée de figures universelles dont les apports structurent encore les disciplines modernes. En mathematiques et en astronomie, outre Al-Khwarizmi, des esprits brillants comme Alhazen (Ibn al-Haytham) en optics posent les fondements de la methode scientifique experimentale. Ses travaux sur la propagation de la lumiere et la structure de l'œil annoncent la revolution scientifique moderne.",
-        "Dans le domaine medical, Avicenne (Ibn Sina) redige le 'Canon de la medecine', une encyclopedie monumentale qui restera la reference absolue dans les universites europeennes et orientales pendant plus de cinq siecles. Il y decrit avec precision la circulation sanguine, les maladies contagieuses et l'efficacite therapeutique de nombreuses plantes. De son cote, au XIIe siecle, Averroes (Ibn Rochd) defend la necessite de la libre recherche rationnelle, affirmant qu'il ne saurait y avoir de contradiction fonciere entre la verite revelee et la verite demontree par la raison.",
-        "Enfin, au XIVe siecle, Ibn Khaldoun opere une rupture epistemologique majeure avec la publication de sa 'Muqaddima' (Prolopegomenes). Il y etablit les lois generales du devenir historique, analysant l'ascension et la chute des empires a travers le concept de la 'asabiyya' (la solidarite ou cohésion sociale). Il est ainsi considere comme le precurseur de la sociologie moderne et de l'economie politique."
+        "En mathématiques, l’apport du monde musulman est fondamental. Au IXe siècle, au sein de la Maison de la Sagesse de Bagdad, le savant originaire d’Asie centrale Muhammad ibn Musa al-Khwarizmi (v. 780-850) rédige le Kitab al-mukhtasar fi hisab al-jabr wal-muqabala, acte de naissance de l’algèbre (dérivé d’al-jabr) comme discipline autonome permettant la résolution systématique des équations du premier et du second degré. Il contribue également à diffuser le système décimal positionnel indien et le zéro (sifr, d’où le mot « chiffre »), qui révolutionnent le calcul ; son nom latinisé (Algoritmi) donnera le terme « algorithme ». Après lui, des mathématiciens comme Omar Khayyam perfectionnent la géométrie et la résolution des équations cubiques, tandis que la trigonométrie se constitue en science indépendante.",
+        "Dans le domaine médical, la civilisation musulmane allie rigueur clinique et organisation hospitalière moderne (les bimaristans, hôpitaux publics gratuits disposant de services spécialisés et d’écoles de médecine à Bagdad, Damas et Le Caire). Al-Razi (Rhazès, 865-925) distingue cliniquement la variole de la rougeole et rédige une vaste encyclopédie médicale. Mais la figure la plus illustre est Ibn Sina (Avicenne, 980-1037), médecin et philosophe persan dont le Canon de la médecine (Al-Qanun fi al-Tibb) synthétise les connaissances anatomiques, cliniques et pharmacologiques et demeurera le manuel de référence des universités européennes jusqu’au XVIIe siècle. En chirurgie, l’Andalou Al-Zahrawi (Abulcasis) invente de nombreux instruments chirurgicaux, et au XIIIe siècle le médecin syrien Ibn al-Nafis décrit la petite circulation pulmonaire du sang.",
+        "Les sciences physiques et l’astronomie connaissent des percées majeures grâce à la méthode expérimentale. Au XIe siècle, Ibn al-Haytham (Alhazen, 965-1040) révolutionne l’optique dans son Traité d’optique (Kitab al-Manazir) : par des expériences contrôlées sur la chambre noire, il démontre que la vision résulte de la lumière entrant dans l’œil et non de rayons émis par celui-ci, posant les jalons de la démarche scientifique moderne. En astronomie — stimulée par le besoin de déterminer avec précision les horaires des prières, le calendrier lunaire et la direction de La Mecque (Qibla) —, les observatoires de Bagdad, Maragha et Samarcande perfectionnent l’astrolabe et affinent les tables astronomiques.",
+        "L’immensité du Dar al-Islam, le devoir du pèlerinage et l’intensité du commerce favorisent enfin un essor remarquable de la géographie et de la cartographie. Al-Biruni calcule la circonférence de la Terre avec une précision stupéfiante, Al-Idrisi dresse au XIIe siècle une célèbre mappemonde pour le roi normand Roger II de Sicile, et les grands voyageurs comme Al-Bakri et surtout le Tangérois Ibn Battuta (1304-1369) laissent des récits précieux — notamment sur l’empire du Mali qu’Ibn Battuta visite en 1352-1353."
       ],
       "encadres": [
         {
           "type": "METHODE",
-          "titre": "Analyser une biographie savante en dissertation historique",
-          "contenu": "Lorsqu'il s'agit d'evoquer un grand savant dans une copie d'histoire, evitez l'accumulation de dates. Montrez toujours : 1. Son contexte d'emergence (le foyer intellectuel). 2. Sa contribution theorique ou pratique precise. 3. La posterite de son œuvre en Orient et en Occident."
+          "titre": "Citer avec exactitude les savants et leurs apports au Bac",
+          "contenu": "Associez toujours chaque grand savant à sa discipline et à son œuvre phare : Al-Khwarizmi (algèbre, algorithmes), Ibn Sina/Avicenne (Canon de la médecine), Ibn al-Haytham/Alhazen (optique expérimentale), Al-Idrisi et Ibn Battuta (géographie et voyages)."
         },
         {
           "type": "ATTENTION",
-          "titre": "Ne pas reduire la philosophie islamique a un simple calque grec",
-          "contenu": "Bien que les philosophes musulmans (falasifa) se soient nourris des textes d'Aristote et de Platon, ils ont developpe des problematiques originales, notamment liees au monotheisme abrahamique, a la creation du monde ex nihilo et au statut de la prophetie."
+          "titre": "Les chiffres dits « arabes »",
+          "contenu": "Les chiffres utilisés aujourd’hui dans le monde entier (0 à 9) sont d’origine indienne, mais ils ont été adoptés, perfectionnés et transmis à l’Europe via les traités mathématiques en langue arabe (d’où leur appellation historique de « chiffres arabes »)."
         }
-      ]
+      ],
+      "formules": []
     },
     {
-      "titre": "3. Architecture et arts islamiques : esthetique et spiritualite",
+      "titre": "3. Pensée, philosophie (Falsafa) et naissance de l’histoire scientifique",
       "explication_complete": [
-        "L'art et l'architecture islamiques traduisent dans la matiere la vision du monde et la spiritualite portees par le Coran. En l'absence de representation figuree du Divin et des etres animes dans les espaces sacres, l'esthetique islamique developpe un langage formel original fonde sur la geometrie, la calligraphie et l'ornementation vegetale (les arabesques). Cette abstraction vise a elever l'esprit vers la contemplation de l'infini et de l'unite divine (Tawhid).",
-        "L'architecture religieuse et civile atteint des sommets d'ingeniosite technique et de raffinement esthetique a travers l'edification de mosquees, de palais, de medersas et de mausolees. Les elements architecturaux caracteristiques comprennent la cour centrale (sahn), la salle de priere hypostyle ou couverte de vastes coupoles, le minaret (tour d'appel a la priere) et le mihrab (niche indiquant la direction de la Mecque). Des chefs-d'œuvre comme le Dome du Rocher a Jerusalem, la Grande Mosquee de Cordoue ou l'Alhambra de Grenade illustrent la diversite et la splendeur des styles regionaux.",
-        "Les arts mineurs ou decoratifs (ceramique, verre emaille, tapis noues, dinanderie, ivoire carve) temoignent egalement du haut niveau technique atteint par les artisans du monde musulman. La calligraphie arabe, elevee au rang d'art supreme, orne les murs des edifices et les manuscrits precieux, transformant la parole sacree en une geometrie visuelle d'une grande puissance esthetique."
+        "La rencontre entre la révélation coranique et l’héritage philosophique grec suscite dans le monde musulman un débat intellectuel d’une richesse exceptionnelle sur les rapports entre la foi et la raison. Dans le champ de la théologie spéculative (Kalam), l’école rationaliste des Mu’tazilites défend au IXe siècle le libre arbitre humain et la capacité de la raison à connaître le bien et le mal, avant que l’école ash’arite (fondée par Al-Ash’ari au Xe siècle) n’élabore une synthèse médiane devenue dominante dans le sunnisme, conciliant primauté de la révélation et usage argumentatif de la raison.",
+        "Parallèlement se développe la Falsafa (philosophie d’inspiration aristotélicienne et néoplatonicienne). Al-Kindi (IXe siècle), surnommé « le philosophe des Arabes », affirme que la vérité philosophique ne peut contredire la vérité révélée. Al-Farabi (872-950) réfléchit à la « Cité vertueuse » et à la philosophie politique, tandis qu’Ibn Sina (Avicenne) bâtit une métaphysique de l’être qui influencera durablement la scolastique chrétienne (saint Thomas d’Aquin). À la fin du XIe siècle, le grand théologien et mystique Al-Ghazali (1058-1111) soumet toutefois les prétentions de la métaphysique grecque à une critique acerbe dans son ouvrage L’Incohérence des philosophes (Tahafut al-Falasifa), privilégiant la certitude spirituelle du soufisme.",
+        "Au XIIe siècle, en Al-Andalus, le grand philosophe, juge et médecin de Cordoue Ibn Rushd (Averroès, 1126-1198) répond à Al-Ghazali dans L’Incohérence de l’incohérence et défend l’autonomie de la raison philosophique dans son Traité décisif (Fasl al-Maqal) : pour lui, la philosophie et la religion sont « sœurs de lait » qui expriment la même vérité sous des formes différentes. Ses commentaires monumentaux d’Aristote lui valent d’être appelé simplement « le Commentateur » en Europe médiévale, où le courant averroïste joue un rôle majeur dans l’émancipation de la pensée rationnelle.",
+        "Au XIVe siècle, la pensée musulmane atteint un nouveau sommet dans le domaine des sciences humaines avec le Tunisien Ibn Khaldoun (1332-1406). Rompant avec les simples chroniques événementielles, il compose en 1377 sa célèbre Muqaddima (Prolégomènes à l’Histoire universelle), où il fonde une véritable science de la civilisation (ilm al-umran), ancêtre de la sociologie et de l’histoire économique et politique. Il y analyse les lois qui régissent la naissance, l’apogée et le déclin des dynasties en fonction de la cohésion sociale (asabiyya), des facteurs géographiques et économiques, tout en posant les règles d’une critique rigoureuse des sources historiques."
+      ],
+      "encadres": [
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Le débat Al-Ghazali vs Ibn Rushd (Averroès)",
+          "contenu": "Ce débat célèbre illustre la vitalité critique de la pensée musulmane classique : alors qu’Al-Ghazali met en garde contre une raison qui prétendrait tout expliquer sans la révélation ni l’expérience mystique, Ibn Rushd soutient que le Coran lui-même invite l’homme à user de sa raison pour comprendre l’univers."
+        },
+        {
+          "type": "REGLE",
+          "titre": "L’originalité d’Ibn Khaldoun en histoire",
+          "contenu": "Dans la Muqaddima, Ibn Khaldoun distingue l’histoire apparente (simple récit des faits) de l’histoire profonde (recherche des causes sociales, économiques et politiques des événements), faisant de lui un pionnier de la méthodologie historique moderne."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "4. Arts, architecture islamiques et transmission des savoirs à l’Occident",
+      "explication_complete": [
+        "L’art islamique se caractérise par une esthétique originale qui unifie les régions du monde musulman tout en absorbant les traditions artistiques locales (byzantine, persane, berbère, indienne, soudano-sahélienne). Par fidélité au monothéisme strict et pour prévenir tout retour à l’idolâtrie, l’art sacré privilégie l’aniconisme (absence de représentation de Dieu et d’images figuratives dans les lieux de culte), bien que la miniature figurative se soit épanouie dans l’art profane (manuscrits persans, arabes et moghols). Trois langages décoratifs atteignent une perfection inégalée : la calligraphie arabe (art suprême magnifiant la parole coranique en styles coufique ou naskhi), l’arabesque végétale (entrelacs stylisés infinis) et la géométrie mathématique (étoiles, polygones, céramiques et zelliges).",
+        "L’architecture religieuse s’organise autour de la mosquée (masjid), cœur spirituel et civique de la cité. Ses éléments canoniques comprennent la cour à ablutions (sahn), la salle de prière hypostyle ou à coupole, la niche indiquant la direction de La Mecque (mihrab), la chaire du prédicateur (minbar) et la tour d’appel à la prière (minaret). Des chefs-d’œuvre témoignent de cette diversité créatrice : la Grande Mosquée de Damas, la Grande Mosquée de Kairouan, la Grande Mosquée de Cordoue (célèbre forêt de colonnes et d’arcs bicolores), le palais de l’Alhambra à Grenade, le Taj Mahal en Inde, ou encore les mosquées en banco d’architecture soudano-sahélienne de Djenné et Tombouctou (Sankoré, Djingareyber) en Afrique de l’Ouest.",
+        "L’influence de cette brillante civilisation sur l’Europe chrétienne médiévale — alors en retard scientifique et urbain — est décisive entre le XIe et le XIIIe siècle. La transmission s’effectue par plusieurs grands foyers de contact : l’Espagne reconquise avec la célèbre École de traducteurs de Tolède (XIIe siècle, où Gérard de Crémone et des érudits chrétiens, juifs et musulmans traduisent en latin Aristote commenté par Averroès, le Canon d’Avicenne et les traités d’Al-Khwarizmi), la Sicile normande de Roger II et Frédéric II, les universités naissantes de Salerne et Montpellier, ainsi que les échanges marchands méditerranéens.",
+        "Cet apport ne se limite pas aux sciences et à la philosophie : l’agriculture européenne reçoit des techniques d’irrigation et de nouvelles cultures (riz, agrumes, canne à sucre, coton), la navigation adopte l’astrolabe et la voile latine, et les langues européennes intègrent des centaines de mots d’origine arabe (algèbre, algorithme, chiffre, zéro, zénith, alchimie, amiral, tarif, magasin, sucre, coton). En redonnant accès à Aristote et aux sciences expérimentales, la culture musulmane a directement nourri l’essor des universités européennes et préparé la Renaissance."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "Les trois piliers de l'ornementation islamique",
-          "contenu": "L'art islamique se structure autour de trois grands registres visuels : la calligraphie (exaltation de la langue arabe et de la parole divine), la geometrie (expression de l'ordre cosmique et de l'infini) et l'arabesque (stylisation infinie des motifs vegetaux)."
+          "titre": "Les trois piliers esthétiques de l’art sacré islamique",
+          "contenu": "1) La calligraphie (transfiguration artistique de l’écriture arabe) ; 2) L’arabesque (motifs végétaux stylisés) ; 3) La géométrie (symétries et entrelacs évoquant l’harmonie infinie de la Création)."
         },
         {
           "type": "EXEMPLE_RESOLU",
-          "titre": "L'Alhambra de Grenade",
-          "contenu": "Palais et fortgre des rois nasrides en Andalousie, l'Alhambra illustre la symbiose parfaite entre architecture, jeux d'eau, jardins et stucs cisele. Les jeux de lumiere et l'utilisation de muqarnas (voûtes a alveoles) y creent une impression d'impesanteur et de volatilite de la matiere.",
-          "conclusion": "Ce chef-d'œuvre temoigne du sommet atteint par l'art islamique occidental a la veille de sa fin en peninsule Iberique."
+          "titre": "L’architecture soudano-sahélienne, fleuron africain de l’art islamique",
+          "contenu": "Construite au XIVe siècle sous l’impulsion de Mansa Moussa par l’architecte andalou Es-Saheli, la mosquée Djingareyber de Tombouctou illustre la synthèse réussie entre le plan canonique de la mosquée musulmane et les matériaux (banco, bois de rônier) et formes monumentales d’Afrique de l’Ouest."
         }
-      ]
+      ],
+      "formules": []
     }
   ],
   "exercices": [
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Identifier les foyers et les grands savants",
-      "enonce": "Dans le cadre d'un expose prepare dans un lycee de Dakar, un eleve doit associer chaque savant musulman medieval a son domaine de predilection et a sa ville d'activite principale. Completez le tableau comparatif comprenant Al-Khwarizmi, Avicenne, Averroes et Ibn Khaldoun.",
+      "titre": "Associer les grands savants musulmans à leurs œuvres et disciplines",
+      "enonce": "Pour chacun des cinq savants suivants, précisez son époque approximative, sa discipline principale et son apport majeur : 1) Al-Khwarizmi ; 2) Ibn Sina (Avicenne) ; 3) Ibn al-Haytham (Alhazen) ; 4) Ibn Rushd (Averroès) ; 5) Ibn Khaldoun.",
       "corrige_etapes": [
-        "1. Al-Khwarizmi : Mathematiques / Astronomie, actif a Bagdad (Maison de la Sagesse).",
-        "2. Avicenne (Ibn Sina) : Medecine / Philosophie, actif en Perse et en Asie centrale (Boukhara, Ispahan).",
-        "3. Averroes (Ibn Rochd) : Philosophie / Droit malikite, actif a Cordoue et Seville (Al-Andalus).",
-        "4. Ibn Khaldoun : Historiographie / Sociologie, actif au Caire et a Tunis."
+        "1) Al-Khwarizmi (IXe siècle, Bagdad) : mathématiques — fondateur de l’algèbre (Al-Jabr), diffuseur des chiffres indiens et du zéro, à l’origine du terme « algorithme ».",
+        "2) Ibn Sina / Avicenne (Xe-XIe siècles, Perse) : médecine et philosophie — auteur du Canon de la médecine, manuel de référence en Orient et en Europe jusqu’au XVIIe siècle.",
+        "3) Ibn al-Haytham / Alhazen (Xe-XIe siècles, Irak/Égypte) : physique et optique — auteur du Traité d’optique, pionnier de la méthode expérimentale et de la compréhension moderne de la vision.",
+        "4) Ibn Rushd / Averroès (XIIe siècle, Cordoue/Al-Andalus) : philosophie, droit et médecine — grand commentateur d’Aristote, défenseur de l’harmonie entre foi et raison (Traité décisif).",
+        "5) Ibn Khaldoun (XIVe siècle, Maghreb) : histoire et sociologie — auteur de la Muqaddima (1377), fondateur de la critique historique et de la science des civilisations (ilm al-umran)."
       ],
-      "necessite_schema": false,
-      "description_schema": ""
+      "necessite_schema": false
     },
     {
       "numero": 2,
       "type": "Application",
-      "titre": "Caracteriser l'esthetique de l'architecture islamique",
-      "enonce": "Analysez les raisons pour lesquelles la representation figurative des etres animes est absente des mosquees et expliquez par quoi elle est remplacee dans la decoration murale.",
+      "titre": "Vocabulaire de la culture et de l’architecture islamiques",
+      "enonce": "Définissez précisément les cinq notions suivantes : 1) Bayt al-Hikma ; 2) Mihrab et Minbar ; 3) Calligraphie et Arabesque ; 4) Falsafa ; 5) École de Tolède.",
       "corrige_etapes": [
-        "1. Rappeler le principe monotheiste strict (interdiction de l'idolatrie et du mimicme createur reserve a Dieu).",
-        "2. Montrer que l'absence de figures humaines ou animales conduit a l'epanouissement de l'art abstrait.",
-        "3. Decrire les substituts esthetiques : la calligraphie monumentale (versets coraniques), les motifs geometriques complexes et les arabesques vegetales."
+        "1) Bayt al-Hikma (Maison de la Sagesse) : institution savante et centre de traduction fondé à Bagdad au IXe siècle sous les Abbassides (notamment Al-Ma’mun).",
+        "2) Mihrab et Minbar : deux éléments clés de la salle de prière d’une mosquée — le mihrab est la niche indiquant la direction de La Mecque (Qibla), et le minbar est la chaire d’où l’imam prononce le sermon du vendredi.",
+        "3) Calligraphie et Arabesque : deux arts décoratifs majeurs de l’esthétique islamique aniconique — l’art de la belle écriture arabe et l’entrelacs de motifs végétaux stylisés.",
+        "4) Falsafa : philosophie rationnelle développée dans le monde musulman médiéval à partir du dialogue critique avec Aristote et Platon (Al-Kindi, Al-Farabi, Avicenne, Averroès).",
+        "5) École de Tolède : foyer espagnol de traduction de l’arabe vers le latin au XIIe siècle, principal canal de transmission des sciences et philosophies gréco-arabes vers l’Occident chrétien."
       ],
-      "necessite_schema": false,
-      "description_schema": ""
+      "necessite_schema": false
     },
     {
       "numero": 3,
       "type": "Approfondissement",
-      "titre": "Le role de la transmission des savoirs vers l'Occident medieval",
-      "enonce": "Redigez un paragraphe argumente montrant comment Al-Andalus et la Sicile normande ont joue un role de pont entre la science islamique et l'Europe chretienne du XIIe siecle.",
+      "titre": "Expliquer les conditions de l’âge d’or scientifique musulman",
+      "enonce": "Montrez que le rayonnement scientifique du monde musulman entre le VIIIe et le XIIIe siècle s’explique par un ensemble de facteurs politiques, économiques, techniques et religieux complémentaires.",
       "corrige_etapes": [
-        "1. Introduire le contexte des echanges culturels en Mediterranee medievale (villes frontieres, ecoles de traduction comme celle de Tolede).",
-        "2. Expliquer la traduction massive des ouvrages arabes (scientifiques, philosophiques et medicaux) en latin.",
-        "3. Montrer l'impact direct sur la renaissance du XIIe siecle en Europe et la creation des premieres universites (Paris, Bologne, Oxford)."
+        "1) Facteurs religieux et culturels : valorisation coranique et prophétique de la recherche du savoir (ilm), besoins pratiques du culte (astronomie pour la Qibla et les horaires de prière, mathématiques pour le partage des héritages), unité de la langue arabe savante.",
+        "2) Facteurs politiques et institutionnels : mécénat actif des califes abbassides (Bayt al-Hikma), omeyyades de Cordoue et fatimides du Caire ; émulation intellectuelle entre capitales et fondation de grandes bibliothèques, hôpitaux (bimaristans) et universités (Al-Qarawiyyin, Al-Azhar).",
+        "3) Facteurs techniques et économiques : prospérité commerciale reliant Méditerranée, Inde et Chine ; révolution du papier (introduit après 751) qui démocratise la copie et la circulation des manuscrits.",
+        "4) Synthèse : cet écosystème ouvert a permis à des savants d’origines et de confessions diverses (musulmans, chrétiens, juifs) de dépasser la simple compilation antique pour innover."
       ],
-      "necessite_schema": false,
-      "description_schema": ""
+      "necessite_schema": false
     },
     {
       "numero": 4,
-      "type": "Sujet_Examen",
-      "titre": "Dissertation historique : La civilisation musulmane au Moyen Age, un carrefour universel",
-      "enonce": "Traitez le sujet suivant sous forme de dissertation (introduction, developpement en deux parties equilibrees, conclusion) : Dans quelle mesure peut-on affirmer que l'age d'or de la civilisation musulmane constitue un moment cle de l'histoire universelle des sciences et des arts ?",
+      "type": "Approfondissement",
+      "titre": "L’apport de la civilisation musulmane à l’Occident médiéval",
+      "enonce": "Par quels canaux et dans quels domaines la culture musulmane médiévale a-t-elle contribué au réveil intellectuel et scientifique de l’Europe chrétienne ?",
       "corrige_etapes": [
-        "1. Introduction : Accroche sur le rayonnement de Bagdad et Cordoue ; Definition des termes (age d'or, civilisation musulmane) ; Problematique (En quoi cette civilisation a-t-elle a la fois sauvegarde, enrichi et transmis le patrimoine universel ?) ; Annonce du plan.",
-        "2. Premiere partie : Un centre d'impulsion scientifique et philosophique sans egal (synthese des savoirs antiques, avancees en mathematiques, medecine, astronomie grace a Al-Khwarizmi et Avicenne).",
-        "3. Deuxieme partie : Un art et une pensee originale tournes vers l'universel (architecture sacree, esthetique de l'abstraction, rupture historienne d'Ibn Khaldoun et transmission a l'Occident).",
-        "4. Conclusion : Bilan synthetique soulignant que la culture musulmane est un pilier indissociable de la modernite scientifique mondiale ; Ouverture sur l'importance du dialogue interculturel."
+        "1) Les grands points de contact géographiques : Al-Andalus et l’École de traducteurs de Tolède (XIIe s.), la Sicile normande (cour de Roger II et Frédéric II), les cités marchandes italiennes (Venise, Gênes, Pise) et les universités médicales (Salerne, Montpellier).",
+        "2) Les apports scientifiques et philosophiques : transmission et enrichissement d’Aristote via Averroès, adoption du Canon de la médecine d’Avicenne, introduction des chiffres indo-arabes, du zéro, de l’algèbre d’Al-Khwarizmi et de l’optique d’Alhazen.",
+        "3) Les apports techniques, agricoles et linguistiques : techniques d’irrigation, nouvelles plantes (agrumes, riz, canne à sucre), papier, astrolabe, et enrichissement du lexique européen (algèbre, algorithme, chiffre, zénith, amiral, tarif).",
+        "4) Conclusion : loin d’une simple opposition militaire (Croisades, Reconquista), les échanges culturels islamo-chrétiens ont été un moteur essentiel de la Renaissance européenne."
       ],
-      "necessite_schema": false,
-      "description_schema": ""
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "Dissertation type BAC Sénégal : La civilisation musulmane médiévale, simple héritière ou véritable créatrice ?",
+      "enonce": "Sujet : « La culture musulmane médiévale (VIIIe–XIVe siècles) ne s’est pas bornée à transmettre l’héritage antique ; elle a été une grande civilisation créatrice dans les sciences, la pensée et les arts. » Discutez cette affirmation.",
+      "corrige_etapes": [
+        "Introduction : 1) Amorce : Pendant près de six siècles, de Bagdad à Cordoue et Tombouctou, le monde musulman a constitué le principal foyer intellectuel de l’Ancien Monde. 2) Problématique : Comment la civilisation musulmane a-t-elle assimilé les savoirs antérieurs pour produire des créations scientifiques, philosophiques et artistiques originales, et quel fut son rayonnement universel ? 3) Annonce du plan.",
+        "I. Une vaste entreprise d’appropriation et de synthèse des héritages anciens : A) Facteurs favorables (langue arabe unifiée, papier, mécénat califal, commerce). B) Le mouvement de traduction à la Maison de la Sagesse de Bagdad (Al-Ma’mun, Hunayn ibn Ishaq) puisant aux sources grecques, perses et indiennes, relayé par Cordoue, Le Caire et Fès.",
+        "II. Une créativité remarquable dans les sciences, la philosophie et l’histoire : A) Percées scientifiques : algèbre et algorithmes (Al-Khwarizmi), médecine clinique et hôpitaux (Al-Razi, Canon d’Ibn Sina), méthode expérimentale en optique (Ibn al-Haytham), géographie (Al-Idrisi, Ibn Battuta). B) Pensée et sciences humaines : débats foi/raison (Al-Farabi, Al-Ghazali, Averroès) et naissance de la sociologie historique (Ibn Khaldoun, Muqaddima).",
+        "III. Une esthétique originale et un rayonnement décisif vers l’Afrique et l’Europe : A) Originalité de l’art et de l’architecture islamiques (aniconisme sacré, calligraphie, arabesque, géométrie ; chefs-d’œuvre de Cordoue, Kairouan, Alhambra et mosquées soudano-sahéliennes de Djenné et Tombouctou). B) Transmission vers l’Occident chrétien (Tolède, Sicile) préparant la Renaissance européenne.",
+        "Conclusion : Réaffirmer le caractère profondément novateur de la culture musulmane classique, véritable carrefour créateur de l’humanité. Ouverture sur le défi contemporain de la renaissance scientifique dans les pays musulmans et africains."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Commentaire de texte historique type BAC Sénégal : La méthode historique selon Ibn Khaldoun (1377)",
+      "enonce": "Texte : « L’histoire, considérée en elle-même, est l’information sur la société humaine, qui est la civilisation du monde, et sur les phénomènes qui affectent la nature de cette civilisation, tels que la vie nomade, la vie sédentaire, les solidarités claniques (asabiyya), les diverses formes de domination des hommes les uns sur les autres, d’où naissent les empires et les dynasties [...]. Le mensonge s’introduit naturellement dans les récits historiques pour plusieurs raisons : l’esprit de parti, la confiance aveugle dans les transmetteurs, l’ignorance des lois qui régissent la société. » (Ibn Khaldoun, Al-Muqaddima, 1377). Consigne : Commentez ce document en présentant son auteur et son contexte historique (XIVe siècle), en expliquant sa conception novatrice de la science historique, puis en appréciant son apport durable à la pensée universelle.",
+      "corrige_etapes": [
+        "Introduction : Présentation de l’auteur (Ibn Khaldoun, 1332-1406, historien, juriste et homme d’État maghrébin né à Tunis, actif au Maghreb, en Al-Andalus et en Égypte) et de l’œuvre (la Muqaddima ou Prolégomènes, rédigée en 1377). Contexte : XIVe siècle marqué par le déclin politique du Maghreb et d’Al-Andalus et la peste noire, poussant l’auteur à méditer sur les causes de l’essor et de la chute des civilisations. Problématique : En quoi Ibn Khaldoun rompt-il avec l’historiographie traditionnelle pour fonder une véritable science critique de l’histoire et des sociétés ? Annonce du plan.",
+        "I. Une redéfinition ambitieuse de l’objet de l’histoire (« la société humaine, la civilisation du monde ») : expliquer qu’Ibn Khaldoun dépasse la simple chronique des rois et des batailles pour étudier les structures sociales, économiques et géographiques (opposition nomades/sédentaires, rôle moteur de l’asabiyya dans la naissance et le déclin cyclique des dynasties).",
+        "II. Une méthode critique rigoureuse contre les erreurs historiques : analyser les trois causes d’erreur pointées par le texte (partialité idéologique/« esprit de parti », crédulité envers les sources sans vérification, méconnaissance de la vraisemblance sociologique), qui annoncent la critique historique moderne.",
+        "III. Portée et rayonnement de l’œuvre : montrer qu’Ibn Khaldoun s’inscrit dans la grande tradition rationnelle de la civilisation musulmane (aux côtés d’Ibn al-Haytham et d’Averroès) et est reconnu aujourd’hui comme le précurseur mondial de la sociologie et de l’histoire économique et sociale.",
+        "Conclusion : Ce texte prouve que même après la chute de Bagdad (1258), la pensée musulmane a continué de produire des œuvres révolutionnaires. Ouverture sur l’actualité de la méthode critique d’Ibn Khaldoun face à la désinformation contemporaine."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "Quel savant du IXe siecle est considere comme le fondateur de l'algebre ?",
+      "question": "Quel calife abbasside a donné toute son ampleur à la Maison de la Sagesse (Bayt al-Hikma) de Bagdad au IXe siècle ?",
       "options": [
-        "Avicenne",
-        "Al-Khwarizmi",
-        "Averroes",
-        "Ibn Khaldoun"
+        "Abou Bakr",
+        "Mu’awiya",
+        "Al-Ma’mun",
+        "Saladin"
       ],
-      "correctIndex": 1,
-      "explanation": "Al-Khwarizmi a formalise la resolution des equations dans son traite redige a Bagdad au IXe siecle."
+      "correctIndex": 2,
+      "explanation": "Le calife Al-Ma’mun (813-833), fils d’Haroun al-Rachid, fit de la Maison de la Sagesse le premier grand centre mondial de traduction et de recherche scientifique."
     },
     {
-      "question": "Comment nomme-t-on la celebre institution de traduction fondee a Bagdad par les Khalifes abbassides ?",
+      "question": "Quelle innovation technique venue de Chine après la bataille de Talas (751) a favorisé l’essor des livres et bibliothèques dans le monde musulman ?",
       "options": [
-        "La Medersa de Cordoue",
-        "La Maison de la Sagesse (Bayt al-Hikma)",
-        "L'Universite Al-Azhar",
-        "Le Dar al-Mulk"
+        "L’imprimerie à caractères mobiles",
+        "La fabrication du papier",
+        "La boussole magnétique",
+        "La machine à vapeur"
       ],
       "correctIndex": 1,
-      "explanation": "La Maison de la Sagesse (Bayt al-Hikma) etait le grand centre de traduction et de recherche de Bagdad."
+      "explanation": "La fabrication du papier, rapidement maîtrisée à Samarcande et Bagdad, permit de produire des livres en grand nombre et à faible coût."
     },
     {
-      "question": "Quel philosophe d'Al-Andalus est celebre pour ses commentaires approfondis sur l'œuvre d'Aristote ?",
+      "question": "Quelle célèbre mosquée-université fut fondée à Fès (Maroc) en 859 par Fatima al-Fihriya ?",
       "options": [
-        "Ibn Sina",
+        "Al-Azhar",
+        "Al-Qarawiyyin",
+        "Sankoré",
+        "La Nizamiyya"
+      ],
+      "correctIndex": 1,
+      "explanation": "Al-Qarawiyyin à Fès (859) est reconnue par l’UNESCO comme la plus ancienne université au monde toujours en activité."
+    },
+    {
+      "question": "Quelle discipline mathématique tire directement son nom du traité Al-Jabr d’Al-Khwarizmi ?",
+      "options": [
+        "La géométrie",
+        "L’algèbre",
+        "La trigonométrie",
+        "Les probabilités"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le mot français « algèbre » vient de l’arabe al-jabr (« restauration », « réduction »), titre du traité fondateur d’Al-Khwarizmi au IXe siècle."
+    },
+    {
+      "question": "Quel est le titre de l’ouvrage médical majeur d’Ibn Sina (Avicenne) enseigné en Europe jusqu’au XVIIe siècle ?",
+      "options": [
+        "Le Traité d’optique",
+        "Le Canon de la médecine (Al-Qanun fi al-Tibb)",
+        "La Muqaddima",
+        "Le Traité décisif"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le Canon de la médecine d’Ibn Sina synthétisait le savoir médical gréco-arabe et servit de référence pendant plus de cinq siècles."
+    },
+    {
+      "question": "Quel savant du XIe siècle a fondé l’optique moderne grâce à la méthode expérimentale et à l’étude de la chambre noire ?",
+      "options": [
+        "Ibn al-Haytham (Alhazen)",
         "Al-Farabi",
-        "Ibn Rochd (Averroes)",
-        "Al-Biruni"
+        "Ibn Battuta",
+        "Al-Kindi"
       ],
-      "correctIndex": 2,
-      "explanation": "Ibn Rochd (Averroes), ne a Cordoue, est le grand commentateur d'Aristote en Occident musulman."
+      "correctIndex": 0,
+      "explanation": "Dans son Kitab al-Manazir (Traité d’optique), Ibn al-Haytham a démontré expérimentalement les lois de la réflexion, de la réfraction et de la vision."
     },
     {
-      "question": "Quelle est la principale caracteristique de l'ornementation dans l'architecture religieuse islamique ?",
+      "question": "Dans quelle ville d’Al-Andalus le philosophe Ibn Rushd (Averroès) a-t-il rédigé ses célèbres commentaires d’Aristote ?",
       "options": [
-        "La representation detaillee des prophetes",
-        "L'usage exclusif de statues de marbre",
-        "L'absence de figures animees, au profit de la calligraphie, de la geometrie et des arabesques",
-        "La peinture murale de scenes de batailles"
-      ],
-      "correctIndex": 2,
-      "explanation": "L'aniconisme dans les lieux sacres favorise l'essor de la calligraphie, des motifs geometriques et des arabesques."
-    },
-    {
-      "question": "Quel ouvrage d'Ibn Khaldoun pose les bases de la sociologie historique et de la philosophie de l'histoire ?",
-      "options": [
-        "Le Canon de la medecine",
-        "La Muqaddima (Prolopegomenes)",
-        "Le Livre des Rois",
-        "Kitab al-Masalik"
-      ],
-      "correctIndex": 1,
-      "explanation": "La Muqaddima analyse les lois de l'evolution des societes et la notion de cohésion sociale (asabiyya)."
-    },
-    {
-      "question": "Quel foyer intellectuel de l'Occident musulman a joue un role majeur dans la transmission des sciences a l'Europe chretienne ?",
-      "options": [
-        "La Mecque",
-        "Samarcande",
-        "Cordoue (Al-Andalus)",
+        "Bagdad",
+        "Cordoue",
+        "Damas",
         "Le Caire"
       ],
-      "correctIndex": 2,
-      "explanation": "Al-Andalus, et notamment par le biais des ecoles de traduction de Tolede et du rayonnement de Cordoue, a ete un pont culturel majeur vers l'Europe."
+      "correctIndex": 1,
+      "explanation": "Né à Cordoue en 1126, Ibn Rushd (Averroès) fut cadi, médecin et philosophe en Al-Andalus, où il défendit l’accord entre la foi et la raison."
+    },
+    {
+      "question": "Quel grand voyageur musulman du XIVe siècle a laissé un témoignage précieux sur l’empire du Mali qu’il visita en 1352–1353 ?",
+      "options": [
+        "Al-Khwarizmi",
+        "Ibn Battuta",
+        "Al-Razi",
+        "Hunayn ibn Ishaq"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le voyageur marocain Ibn Battuta a parcouru plus de 120 000 km de l’Afrique de l’Ouest à la Chine et décrit avec admiration la sécurité et la piété de l’empire du Mali."
+    },
+    {
+      "question": "Quel terme désigne l’absence de représentation figurative dans l’art sacré islamique, privilégiant calligraphie, arabesque et géométrie ?",
+      "options": [
+        "L’aniconisme",
+        "Le réalisme",
+        "Le classicisme",
+        "Le baroque"
+      ],
+      "correctIndex": 0,
+      "explanation": "L’aniconisme dans les mosquées vise à prévenir toute idolâtrie et a stimulé l’essor extraordinaire de la calligraphie, de l’arabesque et des motifs géométriques."
+    },
+    {
+      "question": "Dans une mosquée, quel élément architectural indique aux fidèles la direction de La Mecque (Qibla) ?",
+      "options": [
+        "Le minaret",
+        "Le mihrab",
+        "Le sahn",
+        "Le bimaristan"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le mihrab est la niche aménagée dans le mur de la qibla pour orienter la prière vers la Kaaba de La Mecque."
+    },
+    {
+      "question": "Quelle célèbre mosquée d’Afrique de l’Ouest, construite au XIVe siècle sous Mansa Moussa, incarne la synthèse entre art islamique et architecture soudano-sahélienne ?",
+      "options": [
+        "La mosquée Djingareyber de Tombouctou",
+        "La Grande Mosquée de Damas",
+        "La Mosquée Bleue d’Istanbul",
+        "La Grande Mosquée de Cordoue"
+      ],
+      "correctIndex": 0,
+      "explanation": "Bâtie en banco à Tombouctou avec le concours de l’architecte andalou Es-Saheli, la mosquée Djingareyber est un chef-d’œuvre du patrimoine africain et islamique."
+    },
+    {
+      "question": "Quel fut le principal foyer espagnol de traduction des ouvrages scientifiques et philosophiques de l’arabe vers le latin au XIIe siècle ?",
+      "options": [
+        "L’École de Tolède",
+        "L’Université de Paris",
+        "L’École de Tombouctou",
+        "L’Académie de Bagdad"
+      ],
+      "correctIndex": 0,
+      "explanation": "L’École de traducteurs de Tolède transmit à l’Europe chrétienne les œuvres d’Avicenne, d’Averroès, d’Al-Khwarizmi et d’Aristote traduites de l’arabe au latin."
     }
   ],
   "fiche_memo": [
-    "Age d'or islamique : periode du VIIIe au XIIIe siecle marquant l'apogee des sciences, des arts et de la philosophie dans le monde musulman.",
-    "Maison de la Sagesse (Bagdad) : grand centre de traduction des savoirs antiques grecs, perses et indiens en arabe.",
-    "Al-Khwarizmi : pere de l'algebre et initiateur du systeme decimale positionnel diffuse en Occident.",
-    "Avicenne (Ibn Sina) : auteur du Canon de la medecine, reference medicale mondiale pendant des siecles.",
-    "Averroes (Ibn Rochd) : philosophe rationaliste d'Al-Andalus, commentateur majeur d'Aristote.",
-    "Ibn Khaldoun : precurseur de la sociologie et de l'historiographie moderne grace a sa Muqaddima.",
-    "Esthetique islamique : mariage de la calligraphie, de la geometrie et des arabesques en l'absence de representation figuree."
+    "Facteurs de l’âge d’or (VIIIe–XIIIe s.) : langue arabe unifiée, diffusion du papier (après Talas 751), mécénat califal, commerce mondial et valorisation religieuse du savoir (ilm).",
+    "Grands foyers intellectuels : Bagdad (Maison de la Sagesse sous Al-Ma’mun), Cordoue (bibliothèque d’Al-Hakam II), Fès (Al-Qarawiyyin, 859), Le Caire (Al-Azhar, 970) et Tombouctou (Sankoré).",
+    "Sciences exactes et médecine : Al-Khwarizmi (algèbre, algorithmes, chiffres indo-arabes), Al-Razi et Ibn Sina/Avicenne (Canon de la médecine), Ibn al-Haytham/Alhazen (optique expérimentale).",
+    "Géographie et voyages : Al-Biruni (mesure de la Terre), Al-Idrisi (cartographie), Ibn Battuta (voyages jusqu’à l’empire du Mali en 1352-1353).",
+    "Philosophie (Falsafa) et histoire : Al-Kindi, Al-Farabi, débat entre Al-Ghazali et Ibn Rushd/Averroès (foi et raison), et Ibn Khaldoun (Muqaddima, 1377, sociologie et critique historique).",
+    "Art islamique : aniconisme dans l’art sacré ; trois langages majeurs — calligraphie arabe, arabesque végétale et géométrie mathématique.",
+    "Architecture : mosquée (sahn, mihrab, minbar, minaret) ; chefs-d’œuvre de Kairouan, Cordoue, Alhambra de Grenade et mosquées en banco de Djenné et Tombouctou.",
+    "Transmission à l’Occident : École de Tolède, Sicile normande et Salerne transmettent sciences, techniques, cultures agricoles et lexique arabe, préparant la Renaissance."
   ],
   "lexique": [
     {
-      "terme": "Al-Andalus",
-      "definition": "Nom donne aux territoires de la peninsule Iberique sous domination musulmane du VIIIe au XVe siecle."
+      "terme": "Aniconisme",
+      "definition": "Absence de représentation figurée d’êtres humains ou de Dieu dans l’art religieux islamique afin de préserver le monothéisme pur."
     },
     {
       "terme": "Arabesque",
-      "definition": "Motif d'ornementation compose de lignes courbes entrelacees imitant des formes vegetales."
+      "definition": "Motif décoratif typique de l’art islamique composé d’entrelacs végétaux stylisés se déployant à l’infini."
     },
     {
-      "terme": "Asabiyya",
-      "definition": "Concept forge par Ibn Khaldoun designant le sentiment de solidarite et de cohésion sociale au sein d'un groupe."
+      "terme": "Bayt al-Hikma",
+      "definition": "« Maison de la Sagesse » fondée à Bagdad sous les Abbassides (IXe s.), haut lieu de traduction, de recherche scientifique et de débats philosophiques."
+    },
+    {
+      "terme": "Bimaristan",
+      "definition": "Hôpital public de la civilisation musulmane médiévale offrant des soins gratuits, des services spécialisés et une formation médicale clinique."
     },
     {
       "terme": "Calligraphie",
-      "definition": "Art de l'ecriture belle et elaboree, eleve dans la civilisation islamique au rang d'art supreme."
+      "definition": "Art de la belle écriture arabe, considéré comme l’art majeur de la civilisation islamique car il transcrit la parole coranique."
     },
     {
-      "terme": "Medersa",
-      "definition": "Etablissement d'enseignement superieu d'etudes islamiques, juridiques et scientifiques."
+      "terme": "Falsafa",
+      "definition": "Tradition philosophique rationnelle du monde musulman médiéval dialoguant avec la pensée grecque (Al-Kindi, Al-Farabi, Avicenne, Averroès)."
+    },
+    {
+      "terme": "Kalam",
+      "definition": "Théologie spéculative musulmane utilisant l’argumentation rationnelle pour exposer et défendre les dogmes de la foi."
     },
     {
       "terme": "Mihrab",
-      "definition": "Niche ornementee dans le mur d'une mosquee indiquant la direction de la Qibla (La Mecque)."
+      "definition": "Niche architecturale aménagée dans le mur de la salle de prière d’une mosquée pour indiquer la direction de La Mecque (Qibla)."
     },
     {
-      "terme": "Tawhid",
-      "definition": "Dogme fondamental de l'unicite absolue de Dieu en islam."
+      "terme": "Minbar",
+      "definition": "Chaire à degrés située à droite du mihrab, du haut de laquelle l’imam prononce le sermon du vendredi (khutba)."
+    },
+    {
+      "terme": "Muqaddima",
+      "definition": "« Prolégomènes » (1377) : ouvrage fondateur d’Ibn Khaldoun jetant les bases de la sociologie historique et de la critique des sources."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Foyers",
+      "front": "Qu’était la Maison de la Sagesse (Bayt al-Hikma) de Bagdad ?",
+      "back": "Un grand centre de traduction, de bibliothèque et de recherche scientifique développé au IXe siècle sous le calife abbasside Al-Ma’mun."
+    },
+    {
+      "tag": "Maths",
+      "front": "Quels sont les grands apports d’Al-Khwarizmi (IXe siècle) ?",
+      "back": "Il fonde l’algèbre (Al-Jabr), diffuse le système décimal indien avec le zéro (sifr) et donne son nom latinisé au mot « algorithme »."
+    },
+    {
+      "tag": "Sciences",
+      "front": "Qu’ont apporté Ibn Sina (Avicenne) et Ibn al-Haytham (Alhazen) ?",
+      "back": "Ibn Sina a écrit le Canon de la médecine (référence jusqu’au XVIIe s.) ; Ibn al-Haytham a fondé l’optique moderne et la méthode expérimentale."
+    },
+    {
+      "tag": "Pensée",
+      "front": "Que défend Ibn Rushd (Averroès) face à Al-Ghazali ?",
+      "back": "L’harmonie entre foi révélée et raison philosophique, considérées comme « sœurs de lait », tout en commentant en profondeur l’œuvre d’Aristote."
+    },
+    {
+      "tag": "Histoire",
+      "front": "Pourquoi Ibn Khaldoun est-il considéré comme un pionnier des sciences sociales ?",
+      "back": "Dans la Muqaddima (1377), il fonde la science des civilisations (ilm al-umran), analyse les cycles dynastiques via l’asabiyya et impose la critique des sources."
+    },
+    {
+      "tag": "Transmission",
+      "front": "Par quels canaux la science musulmane a-t-elle été transmise à l’Europe médiévale ?",
+      "back": "Principalement par l’École de traducteurs de Tolède en Espagne (XIIe s.), la Sicile normande, les universités de Salerne et Montpellier et le commerce méditerranéen."
     }
   ],
   "metadata_future": {
     "wolof_pret": false
-  },
-  "partie": "Programme officiel",
-  "resume_court": "Etude approfondie du rayonnement scientifique, philosophique et artistique du monde musulman medieval a travers ses grands foyers (Bagdad, Cordoue, Le Caire), ses savants universels (Al-Khwarizmi, Avicenne, Averroes, Ibn Khaldoun) et son esthetique architecturale unique."
+  }
 }

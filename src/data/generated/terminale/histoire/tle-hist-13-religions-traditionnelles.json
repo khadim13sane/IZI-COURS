@@ -6,72 +6,139 @@
   "numero_chapitre": 13,
   "titre_chapitre": "Les religions traditionnelles africaines",
   "duree_heures": 4,
+  "partie": "Partie III — Étude des civilisations : le monde négro-africain",
+  "resume_court": "Déconstruction des stéréotypes coloniaux (« animisme », « fétichisme »), étude de la cosmogonie et de la hiérarchie du sacré (Dieu créateur suprême, génies intermédiaires, ancêtres, force vitale), rôle des rites initiatiques, du bois sacré et des médiateurs (devins, saltigués, guérisseurs), éthique écologique et dialogue avec l’islam et le christianisme.",
   "objectifs_pedagogiques": [
-    "Corriger le terme reducteur d'animisme ou de fetichisme",
-    "Expliquer la hierarchie du sacre : Dieu createur supreme, esprits intermediaires et ancêtres",
-    "Comprendre le rôle des rites d'initiation, des devins et guerisseurs",
-    "Analyser le respect de la nature dans la cosmogonie africaine"
+    "Déconstruire les appellations réductrices et ethnocentriques d’« animisme », de « fétichisme » ou de « paganisme » héritées de la période coloniale.",
+    "Expliquer la cosmogonie et la hiérarchie du sacré dans les religions traditionnelles africaines : Dieu créateur suprême, esprits intermédiaires, ancêtres et principe de la force vitale.",
+    "Analyser le rôle éducatif, social et spirituel des rites de passage (initiation, bois sacré, masques) et des médiateurs religieux (prêtres, devins, saltigués, guérisseurs).",
+    "Montrer comment ces spiritualités fondent une éthique du respect de la nature et interagissent aujourd’hui avec l’islam et le christianisme en Afrique."
   ],
   "prerequis": [
-    "Notions generales sur l'histoire des civilisations africaines",
-    "Approche anthropologique des societes traditionnelles",
-    "Connaissance des influences monotheistes en Afrique"
+    "La critique de l’ethnocentrisme et la notion de relativisme culturel (Chapitre 10).",
+    "Les structures sociales négro-africaines : lignage, ancêtres, classes d’âge et lamanat (Chapitre 12).",
+    "Notions générales sur les religions monothéistes (islam et christianisme) en Afrique."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Pourquoi les historiens et anthropologues rejettent-ils aujourd’hui les termes « fétichisme » et « animisme » pour désigner les religions traditionnelles africaines ?",
+      "options": [
+        "Parce qu’ils sont trop récents",
+        "Parce qu’ils sont ethnocentriques et réduisent des systèmes philosophiques et théologiques complexes à de simples superstitions",
+        "Parce qu’il n’existe aucune religion traditionnelle en Afrique",
+        "Parce qu’ils ne concernent que l’Europe antique"
+      ],
+      "correctIndex": 1,
+      "explanation": "Forgés dans le contexte de l’expansion européenne (du portugais feitiço et des théories évolutionnistes du XIXe siècle), ces mots dévalorisent la pensée spirituelle africaine."
+    },
+    {
+      "question": "Chez les Sérères du Sénégal, comment appelle-t-on le Dieu créateur suprême et les esprits ancestraux protecteurs ?",
+      "options": [
+        "Amma et Nommo",
+        "Roog (Roog Sene) et les Pangool",
+        "Olodumare et les Orisha",
+        "Nyame et les Abosom"
+      ],
+      "correctIndex": 1,
+      "explanation": "Dans la spiritualité sérère, Roog Sene est le Créateur unique et transcendant, tandis que les Pangool assurent la médiation entre Dieu, les ancêtres et la communauté."
+    },
+    {
+      "question": "Quelle fonction essentielle remplit le « bois sacré » dans de nombreuses sociétés ouest-africaines (comme chez les Diola de Casamance ou les Sérères) ?",
+      "options": [
+        "Un simple terrain de chasse commerciale",
+        "Un sanctuaire spirituel, une école d’initiation civique et morale, et une réserve écologique protégée",
+        "Un marché hebdomadaire ouvert à tous les touristes",
+        "Une caserne militaire coloniale"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le bois sacré est à la fois un lieu d’éducation initiatique (comme le Bukut chez les Diola) et un espace naturel inviolable préservant la biodiversité."
+    }
   ],
   "sections": [
     {
-      "titre": "Deconstruire les stereotypes coloniaux : au-dela de l'animisme",
+      "titre": "I. Déconstruire les stéréotypes : au-delà de « l’animisme » et du « fétichisme »",
       "explication_complete": [
-        "L'historiographie occidentale a longtemps qualifie les religions africaines de primitives, utilisant des termes pejoratifs et reducteurs tels que l'animisme ou le fetichisme. Ces concepts traduisent une incompréhension profonde de la spiritualite africaine, reduisant la veneration des forces de la nature a de la simple superstition.",
-        "Il convient de retablir la verite historique et scientifique en affirmant que les religions traditionnelles africaines reposent sur des systemes philosophiques complexes. Elles proposent une explication globale de l'univers, de la creation et de la place de l'homme dans le cosmos.",
-        "Le terme animisme, forge par leanthropologue Edward Tylor au XIXe siecle, suggere une attribution d'âmes a des objets inanimes. Or, dans la realite ontologique africaine, la matiere n'est pas simplement animee, elle est le receptacle d'une force vitale emanation directe du Createur."
+        "Lors de la rencontre coloniale, voyageurs, missionnaires et administrateurs européens ont longtemps nié le caractère proprement religieux des spiritualités africaines endogènes. Ils ont popularisé des qualificatifs péjoratifs et réducteurs : « fétichisme » (dérivé du portugais feitiço, « chose fabriquée, sortilège », laissant croire que les Africains adoraient de simples morceaux de bois ou de pierre), « paganisme » ou encore « animisme » (concept théorisé par l’anthropologue évolutionniste britannique Edward Tylor en 1871 pour désigner un stade primitif supposé de l’humanité attribuant une âme aux objets inanimés).",
+        "Les recherches contemporaines d’historiens, d’anthropologues et de philosophes africains et internationaux (Amadou Hampâté Bâ, John Mbiti, Bolaji Idowu, Marcel Griaule, Placide Tempels, Léopold Sédar Senghor) ont définitivement invalidé ces clichés. Les religions traditionnelles africaines (RTA) ne sont ni des superstitions naïves ni un culte rendu à la matière brute : elles constituent de véritables systèmes théologiques, cosmogoniques et éthiques dotés d’une profonde cohérence interne, qui répondent aux grandes questions universelles sur l’origine du monde, le sens de la vie, la souffrance, la mort et la morale.",
+        "Loin d’adorer un objet matériel, le fidèle perçoit l’objet rituel (masque, statuette, arbre, source) comme un simple support symbolique ou réceptacle temporaire d’une réalité spirituelle invisible. C’est ce que l’on appelle l’ontologie de la « force vitale » (nyama en pays mandingue, fit en wolof) : l’univers entier — Dieu, ancêtres, êtres humains, animaux, végétaux, minéraux — forme un réseau dynamique et solidaire parcouru par une énergie vitale émanant du Créateur. Chaque acte humain peut accroître ou troubler cette harmonie cosmique.",
+        "Bien qu’elles ne reposent pas sur un livre sacré écrit unique ni sur un fondateur historique individuel (à la différence de l’islam ou du christianisme), les religions traditionnelles africaines sont inscrites dans la mémoire vivante : mythes cosmogoniques, chants liturgiques, proverbes, danses sacrées, art sculptural et organisation quotidienne du village. Elles ne séparent jamais le sacré du profane : la spiritualité imprègne le travail agricole, la naissance, la parole, la justice et la politique."
       ],
       "encadres": [
         {
           "type": "ATTENTION",
-          "titre": "Le piege du vocabulaire colonial",
-          "contenu": "Eviter absolument d'utiliser les termes animisme et fetichisme dans une copie d'examen d'histoire ou de philosophie sans les contextualiser ou les critiquer. Privileger l'expression religions traditionnelles africaines ou spiritualites endogenes."
+          "titre": "Bannir les termes ethnocentriques non critiqués au BAC",
+          "contenu": "N’écrivez jamais que les Africains étaient « fétichistes » ou « païens ». Employez les expressions scientifiques « religions traditionnelles africaines (RTA) » ou « spiritualités africaines endogènes », et ne citez « animisme » que pour en montrer les limites historiques."
         },
         {
           "type": "REGLE",
-          "titre": "L'unite de la force vitale",
-          "contenu": "Tout dans l'univers participe d'une meme energie divine. L'homme, la faune, la flore et les elements naturels sont interconnectes par cette force vitale."
+          "titre": "Le principe de l’unité cosmique et de la force vitale",
+          "contenu": "Dans la pensée négro-africaine, il n’existe pas de coupure absolue entre le visible et l’invisible, ni entre les vivants et les morts : toute la création participe d’une même force vitale ordonnée par le Créateur."
         }
       ],
       "formules": []
     },
     {
-      "titre": "La hierarchie du sacre : du Dieu supreme aux ancêtres",
+      "titre": "II. Cosmogonie et hiérarchie du sacré : Dieu suprême, esprits intermédiaires et ancêtres",
       "explication_complete": [
-        "L'architecture spirituelle des religions traditionnelles s'articule autour d'une triade ou d'une hierarchie bien definie qui garantit l'ordre cosmique et social. Au sommet trône un Dieu createur supreme, omnipotent et omnipresent, generalement qualifie de lointain car il n'intervient pas directement dans les affaires quotidiennes.",
-        "Sous cette divinite supreme se trouvent des entites intermediaires, souvent appelees genies ou divinités locales, qui gèrent les elements naturels tels que l'eau, la terre, le feu et les forets sacrees. Ces entites font l'objet d'un culte regulier pour maintenir l'harmonie.",
-        "Enfin, les ancêtres occupent une place centrale dans la vie des vivants. Ils constituent le pont entre le monde visible et l'invisible. Proches de Dieu par leur condition de desincarnes, ils sont les garants de l'ordre moral et social du clan."
+        "Au-delà de la diversité des langues et des rites locaux, les religions traditionnelles africaines partagent une architecture théologique remarquablement convergente, structurée en une hiérarchie pyramidale du sacré. Au sommet absolu trône un Dieu créateur unique, suprême, omniscient et transcendant : Roog (ou Roog Sene) chez les Sérères du Sénégal, Emitaï chez les Diola de Casamance, Amma chez les Dogon du Mali, Olodumare chez les Yoruba du Nigeria, Nyame chez les Akan du Ghana, Nzambi en Afrique centrale bantoue. Ce Dieu suprême est à l’origine de l’univers ; il est si élevé et transcendant qu’on ne le représente généralement pas par des statues et qu’on s’adresse à lui par respect à travers des intermédiaires — ce que certains chercheurs appellent un « monothéisme diffus » ou une « théologie de la médiation ».",
+        "Au deuxième niveau de la hiérarchie se situent les entités spirituelles intermédiaires — divinités secondaires, génies tutélaires ou forces de la nature — créées par le Dieu suprême pour régir les grands domaines du cosmos (la pluie, la terre fertile, les fleuves, la mer, le tonnerre, la forge). Ce sont par exemple les Orisha chez les Yoruba (Shango, Ogun, Yemoja), les Pangool chez les Sérères, les Tuur ou Rab dans la tradition wolof et léboue (comme Leuk Daour Mbaye, génie protecteur de Dakar). Ces esprits veillent sur le territoire du lignage ou du village et reçoivent libations, prières et offrandes afin de maintenir la paix et la prospérité.",
+        "Au troisième niveau, immédiatement proches des vivants, se tiennent les ancêtres vénérés (les « morts qui ne sont pas morts », selon le célèbre poème Souffles du Sénégalais Birago Diop). On ne devient pas automatiquement ancêtre vénéré par le seul fait de mourir : il faut avoir mené une vie exemplaire, avoir transmis la vie et avoir reçu des funérailles conformes à la coutume. Invisibles mais présents, les ancêtres servent d’intercesseurs privilégiés auprès des génies et de Dieu ; ils sont les gardiens exigeants de la morale familiale, de la justice, du respect des anciens et de la solidarité.",
+        "Enfin, à la base de la pyramide, l’être humain occupe une position centrale et responsable au sein de la nature. Placé au carrefour du visible et de l’invisible, il a pour devoir de préserver l’équilibre cosmique par le respect des interdits (totems claniques, jours sacrés), la justesse de la parole et l’accomplissement des rites. Le mal, la maladie ou la sécheresse ne sont jamais perçus comme de simples accidents matériels : ils signalent souvent une rupture morale, un conflit social non résolu ou une transgression de l’ordre sacré qu’il convient de réparer collectivement."
       ],
       "encadres": [
         {
           "type": "METHODE",
-          "titre": "Analyser une structure cosmologique",
-          "contenu": "Pour disserter sur la religion traditionnelle, demontrez toujours que le Dieu supreme n'est pas absent par indifference, mais qu'il est dote d'une transcendence qui necessite des intermediaires."
+          "titre": "Schématiser la pyramide du sacré dans une copie",
+          "contenu": "Présentez toujours la hiérarchie en quatre niveaux articulés : 1) Dieu créateur suprême (transcendant : Roog, Emitaï, Amma, Olodumare) ; 2) Esprits et génies intermédiaires (Pangool, Orisha, Tuur) ; 3) Ancêtres exemplaires (intercesseurs et garants moraux) ; 4) Communauté humaine solidaire de la nature."
         },
         {
           "type": "EXEMPLE_RESOLU",
-          "titre": "Illustration dans l'espace ouest-africain",
-          "contenu": "Chez les Sereres au Senegal, Roog ou Roog Sen est le Createur supreme. Les Pangool representent les ancêtres fondateurs et les esprits protecteurs veneres a travers des rites precis."
+          "titre": "La présence des ancêtres chez Birago Diop",
+          "contenu": "Dans son poème « Souffles » (Leurres et Lueurs), l’écrivain sénégalais Birago Diop exprime magistralement cette ontologie : « Les morts ne sont pas sous la terre : ils sont dans l’arbre qui frémit, ils sont dans le bois qui gémit, ils sont dans l’eau qui coule... »"
         }
       ],
       "formules": []
     },
     {
-      "titre": "Rites, mediations et ecologie spirituelle",
+      "titre": "III. Rites initiatiques, bois sacré et médiateurs spirituels",
       "explication_complete": [
-        "Les pratiques cultuelles des religions traditionnelles s'organisent autour de mediateurs sociaux et spirituels indispensables : les devins, les guerisseurs et les chefs de terre. Ceux-ci possedent la science des signes et des remedes traditionnels.",
-        "Les rites d'initiation marquent les grandes etapes de la vie humaine, notamment le passage de l'enfance a l'âge adulte. Ils inculquent le sens des responsabilités, la solidarite communautaire et le respect des traditions.",
-        "Sur le plan environnemental, ces spiritualites integrent une veritable ethique ecologique. Les forets sacrees, les rivieres protegees et les totems animaliers traduisent une gestion durable des ressources foncières et naturelles bien avant l'emergence du developpement durable moderne."
+        "La vie religieuse traditionnelle s’incarne dans un ensemble de rites qui rythment les grandes étapes de l’existence humaine (rites de passage : naissance et dation du nom, initiation, mariage, funérailles) ainsi que le calendrier agraire (semailles, appels à la pluie, récoltes). Parmi eux, l’initiation occupe une place cardinale : véritable « université de la brousse », elle opère la mort symbolique de l’enfant et sa renaissance en adulte responsable, instruit des valeurs civiques, de la généalogie du clan, de la maîtrise de soi, des secrets de la nature et des devoirs envers la communauté.",
+        "Le lieu par excellence de cette transmission est le bois sacré (espace forestier inviolable situé en bordure du village), où se déroulent par exemple le Bukut (grande cérémonie d’initiation des jeunes hommes chez les Diola de Casamance, organisée environ tous les vingt à trente ans), le Kankourang en pays mandingue (masque protecteur et régulateur social inscrit au patrimoine immatériel de l’UNESCO) ou les rites du Ndut chez les Sérères. Durant la retraite initiatique, les néophytes apprennent le courage, la solidarité de leur classe d’âge, le respect des femmes et des aînés, et les lois morales qui garantissent la survie du groupe.",
+        "La communication entre le monde visible et le monde invisible repose sur des médiateurs spécialisés, dont la légitimité s’appuie sur un long apprentissage et une droiture reconnue : les prêtres de sanctuaires et chefs de terre (Laman), les devins et voyants — tels les Saltigués chez les Sérères, qui se réunissent chaque année lors du Xoy à Fatick pour prédire la qualité de l’hivernage (pluies, récoltes, paix sociale) et recommander des offrandes préventives —, ainsi que les guérisseurs-tradipraticiens qui conjuguent connaissance approfondie de la pharmacopée végétale (plantes médicinales) et prise en charge psychologique et communautaire du malade.",
+        "Les rites thérapeutiques collectifs, comme le Ndeup pratiqué en milieu lébou et wolof au Sénégal, illustrent cette approche holistique de la personne : loin de stigmatiser la souffrance psychique, la cérémonie mobilise la famille, les chants, les tambours et les prêtresses (ndëppkat) pour réconcilier le malade avec ses esprits protecteurs (rab) et le réintégrer harmonieusement dans la communauté. De même, les masques et statues rituels (chez les Dogon, les Dan, les Fang ou les Baoulé) ne sont pas des objets décoratifs de musée, mais des supports vivants de prière, de justice et de pédagogie."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "Le caractere sacre de la terre",
-          "contenu": "La terre n'est pas une simple marchandise ou un bien economique. Elle appartient aux ancêtres, est utilisee par les vivants et doit être preservee pour les generations futures."
+          "titre": "Les trois fonctions de l’initiation dans le bois sacré",
+          "contenu": "1) Fonction spirituelle : relier le jeune aux ancêtres et à l’ordre cosmique ; 2) Fonction éducative et civique : transmettre le courage, le sens de l’honneur et les lois de la cité ; 3) Fonction sociale : souder définitivement la classe d’âge."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Le Xoy des Saltigués à Fatick (Sénégal)",
+          "contenu": "Chaque année avant la saison des pluies, les grands devins sérères (Saltigués) tiennent une assemblée publique où ils livrent leurs prédictions sur la pluviométrie, la santé et la paix nationale, témoignant de la vitalité contemporaine de la tradition."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "IV. Éthique écologique et rencontre avec l’islam et le christianisme",
+      "explication_complete": [
+        "Les religions traditionnelles africaines portent une véritable éthique écologique bien antérieure aux débats modernes sur le développement durable. Parce que la terre, les fleuves, certains arbres géants (baobab, fromager) et les animaux totémiques sont investis d’une dimension sacrée, la nature n’est jamais traitée comme un simple stock de marchandises à exploiter sans limite. L’homme fait partie de la nature et doit en prélever les fruits avec mesure et gratitude. Les bois sacrés, où toute coupe de bois et toute chasse sont strictement interdites sous peine de sanction communautaire et spirituelle, fonctionnent depuis des siècles comme d’efficaces réserves de biodiversité et de protection des sols.",
+        "À partir du Moyen Âge pour l’islam (dès le XIe siècle au Tekrour et dans les empires du Mali et du Songhaï) et du XVe puis XIXe siècle pour le christianisme, les religions traditionnelles africaines sont entrées en contact prolongé avec les deux grands monothéismes révélés. Aujourd’hui, la grande majorité des Africains subsahariens se réclament de l’islam ou du christianisme, mais ce basculement ne s’est pas opéré par un effacement brutal du socle spirituel ancien.",
+        "Deux facteurs expliquent la fécondité de cette rencontre. D’une part, la croyance ancienne en un Dieu créateur suprême unique (Roog, Emitaï, Olodumare), le sens profond de la prière, de l’hospitalité (teranga), du respect des parents et de la solidarité ont facilité l’enracinement de l’islam et du christianisme, perçus non comme des corps totalement étrangers mais en résonance avec de nombreuses valeurs africaines. D’autre part, les sociétés africaines ont pratiqué une inculturation créatrice : les confréries musulmanes sénégalaises (Mouridisme, Tidjaniya, Layènes, Qadiriya) comme les Églises africaines (liturgie en langues nationales, chants et tam-tams dans les messes, rôle de la communauté) ont intégré la sensibilité esthétique et sociale négro-africaine.",
+        "Il en résulte en Afrique contemporaine une culture remarquable de tolérance religieuse et de coexistence pacifique, particulièrement visible au Sénégal : au sein d’une même famille élargie ou d’un même village (en pays sérère ou en Casamance), musulmans, chrétiens et fidèles des rites traditionnels partagent les mêmes cérémonies familiales, les mêmes valeurs de respect des ancêtres et parfois les mêmes cimetières mixtes (comme à Joal-Fadiouth). Loin d’être un vestige archaïque, l’héritage des religions traditionnelles demeure un ciment précieux de paix sociale, d’humanisme et de sauvegarde de l’environnement."
+      ],
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "Articuler spiritualité traditionnelle et enjeux contemporains",
+          "contenu": "Pour enrichir votre conclusion au BAC, reliez les religions traditionnelles africaines à deux défis actuels majeurs : la crise écologique mondiale (modèle des bois sacrés et du respect de la terre) et le dialogue interreligieux (tolérance et inculturation au Sénégal)."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Ne pas confondre inculturation et syncrétisme péjoratif",
+          "contenu": "L’inculturation désigne l’enracinement authentique d’une religion universelle (islam ou christianisme) dans les langues, les rythmes et les valeurs humanistes d’une culture locale, sans renier ses dogmes fondamentaux."
         }
       ],
       "formules": []
@@ -81,131 +148,297 @@
     {
       "numero": 1,
       "type": "Application",
-      "titre": "La critique des concepts occidentaux",
-      "enonce": "Expliquez pourquoi les termes animisme et fetichisme sont consideres comme des constructions ethnocentriques inadaptees pour decrire les religions traditionnelles africaines.",
+      "titre": "Corriger le vocabulaire et identifier la hiérarchie du sacré",
+      "enonce": "1) Expliquez brièvement pourquoi les expressions « fétichisme » et « animisme » sont inadaptées pour qualifier les religions traditionnelles africaines. 2) Classez du sommet vers la base les quatre niveaux de la hiérarchie du sacré en donnant un exemple africain pour les deux premiers niveaux.",
       "corrige_etapes": [
-        "Definir l'origine coloniale et europeenne du terme animisme (E. Tylor) et du terme fetichisme (de feitiço, portugais).",
-        "Montrer que ces termes reduisent des systemes philosophiques et ontologiques complexes a des superstitions enfantines.",
-        "Conclure sur la necessite d'adopter un regard anthropologique neutre et respectueux des realites africaines."
+        "1. Critique du vocabulaire : « Fétichisme » (du portugais feitiço) laisse croire à tort que les Africains adorent des objets matériels, alors que ceux-ci ne sont que des supports symboliques ; « animisme » (Tylor, 1871) renvoie à une théorie évolutionniste coloniale présentant les spiritualités africaines comme primitives.",
+        "2. Hiérarchie du sacré : Niveau 1 : Dieu créateur suprême et transcendant (ex. Roog Sene chez les Sérères, Emitaï chez les Diola, Amma chez les Dogon, Olodumare chez les Yoruba). Niveau 2 : Esprits et génies intermédiaires (ex. Pangool sérères, Orisha yoruba, Tuur/Rab wolofs et lébous). Niveau 3 : Ancêtres exemplaires (intercesseurs et garants moraux). Niveau 4 : Communauté des vivants unie à la nature par la force vitale."
       ],
       "necessite_schema": false
     },
     {
       "numero": 2,
-      "type": "Approfondissement",
-      "titre": "La hierarchie invisible et l'ordre social",
-      "enonce": "Dans une dissertation redigée, montrez en quoi la veneration des ancêtres dans les societes traditionnelles ouest-africaines constitue un ciment pour la cohésion sociale et la preservation de l'environnement.",
+      "type": "Application",
+      "titre": "Rites et médiateurs dans l’espace sénégambien",
+      "enonce": "Associez chacun des termes suivants à sa signification et à son rôle social ou spirituel : a) Bukut ; b) Kankourang ; c) Saltigué ; d) Xoy ; e) Ndeup.",
       "corrige_etapes": [
-        "Introduction : poser la problematique du lien entre le monde spirituel invisible et la gestion de la cite terrestre.",
-        "Developpement 1 : Le rôle des ancêtres comme garants de la morale, de la justice et de la transmission des valeurs.",
-        "Developpement 2 : La gestion de l'environnement a travers les tabous, les totems et la sacralisation de la nature.",
-        "Conclusion : Synthese montrant la modernite de cette vision holistique de l'existence."
+        "a) Bukut : grande cérémonie d’initiation des jeunes hommes chez les Diola de Casamance dans le bois sacré, assurant le passage à l’âge adulte et la transmission des valeurs civiques.",
+        "b) Kankourang : figure masquée initiatique et protectrice en pays mandingue (Sénégal, Gambie), garant de l’ordre moral et de la protection des circoncis (patrimoine UNESCO).",
+        "c) Saltigué : devin, voyant et médiateur spirituel traditionnel en milieu sérère, détenteur de savoirs rituels et de la pharmacopée.",
+        "d) Xoy : assemblée annuelle publique des Saltigués (notamment à Fatick) précédant l’hivernage pour annoncer les prévisions pluviométriques et les recommandations rituelles pour la paix sociale.",
+        "e) Ndeup : rite thérapeutique collectif traditionnel lébou et wolof mobilisant la communauté, la musique et les offrandes pour guérir les troubles psychiques et rétablir l’harmonie avec les esprits protecteurs (rab)."
       ],
       "necessite_schema": false
     },
     {
       "numero": 3,
-      "type": "Sujet_Examen",
-      "titre": "Dissertation historique : Religion et pouvoir traditionnel",
-      "enonce": "Sujet : Les religions traditionnelles africaines ne sont pas de simples cultes du passe, mais des systemes dynamiques d'organisation du monde. Discutez cette affirmation en prenant appui sur des exemples precis pris en Afrique de l'Ouest.",
+      "type": "Approfondissement",
+      "titre": "Le bois sacré : école citoyenne et modèle écologique",
+      "enonce": "Montrez que l’institution du bois sacré dans les sociétés traditionnelles africaines remplit à la fois une fonction éducative majeure et une fonction de protection durable de l’environnement.",
       "corrige_etapes": [
-        "Analyser les termes du sujet : religions dynamiques versus vision figee du passe.",
-        "Mobiliser les connaissances sur le pouvoir des chefs de terre et des specialistes religieux dans la regulation politique.",
-        "Examiner la resilience de ces pratiques face aux monotheismes abrahamiques et a la colonisation.",
-        "Rediger une argumentation structuree avec introduction, parties equilibrees et conclusion."
+        "Fonction éducative et civique : véritable « école de la vie », le bois sacré accueille les rites d’initiation (comme le Bukut) qui forgent le caractère, enseignent le courage, la maîtrise de soi, l’histoire du clan, la solidarité de la classe d’âge et le respect des lois morales.",
+        "Fonction écologique : en raison des interdits sacrés stricts (interdiction d’abattre les arbres, de braconner ou de défricher), les bois sacrés forment des îlots forestiers intacts qui protègent les nappes phréatiques, les plantes médicinales et la biodiversité locale.",
+        "Actualité : face au dérèglement climatique et à la déforestation au Sahel et en Casamance, les écologistes contemporains s’appuient sur la sacralité coutumière des bois sacrés pour encourager la conservation participative."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Pourquoi les religions révélées (islam, christianisme) ont-elles connu un dialogue fécond avec le socle spirituel africain ?",
+      "enonce": "Analysez les convergences profondes et les formes d’inculturation qui expliquent la coexistence harmonieuse entre l’héritage des religions traditionnelles, l’islam et le christianisme au Sénégal.",
+      "corrige_etapes": [
+        "Convergences théologiques et morales : existence préalable de la foi en un Dieu créateur unique (Roog, Emitaï), valeur sacrée de la prière, respect absolu des anciens, solidarité communautaire et sens de l’hospitalité (teranga).",
+        "Inculturation créatrice : adaptation de l’islam par les confréries sénégalaises (Mouridisme, Tidjaniya, Layènes, Qadiriya) valorisant le travail, le chant religieux et la solidarité ; inculturation chrétienne utilisant les langues nationales (sérère, wolof, diola) et les instruments locaux (tam-tam) dans la liturgie.",
+        "Culture de tolérance : partage des mêmes valeurs familiales et cérémonies entre musulmans, chrétiens et traditionalistes, illustré par les cimetières mixtes de Joal-Fadiouth et le respect mutuel lors des fêtes religieuses."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "Dissertation type BAC Sénégal — Sens et portée des religions traditionnelles africaines",
+      "enonce": "Sujet : « Loin d’être de simples superstitions, les religions traditionnelles africaines constituent des systèmes cohérents qui fondent l’ordre moral, social et écologique des sociétés négro-africaines. » Commentez et discutez cette affirmation.",
+      "corrige_etapes": [
+        "Introduction : Amorce sur la longue méconnaissance coloniale des spiritualités africaines qualifiées à tort de « fétichisme » ou d’« animisme ». Définition des religions traditionnelles africaines (RTA) comme systèmes cosmogoniques et éthiques endogènes. Problématique : En quoi les religions traditionnelles africaines forment-elles une vision structurée du sacré garantissant la cohésion sociale et la préservation de la nature, et comment évoluent-elles face aux mutations contemporaines ? Annonce d’un plan en trois parties.",
+        "I. Une architecture théologique et philosophique cohérente, loin du « fétichisme » : A) Déconstruction des préjugés coloniaux (« fétichisme », « animisme » de Tylor) : les objets rituels ne sont que des supports symboliques. B) La pyramide du sacré : Dieu créateur suprême et transcendant (Roog, Emitaï, Amma, Olodumare), esprits et génies intermédiaires (Pangool, Orisha, Tuur), ancêtres exemplaires (Birago Diop). C) L’ontologie de la force vitale reliant le visible et l’invisible dans une unité dynamique.",
+        "II. Un puissant facteur d’éducation, de cohésion sociale et d’éthique écologique : A) Les rites de passage et le bois sacré (Bukut diola, Kankourang mandingue, Ndut sérère) comme écoles de citoyenneté, de courage et de solidarité. B) Le rôle régulateur et thérapeutique des médiateurs : prêtres, Saltigués (Xoy de Fatick), guérisseurs et rites communautaires (Ndeup). C) Une écologie spirituelle avant l’heure : inaliénabilité de la terre, totems protecteurs et préservation des bois sacrés comme réserves de biodiversité.",
+        "III. Permanences, limites et dialogue avec la modernité et les religions révélées : A) Le recul numérique des pratiques exclusives face à la diffusion massive de l’islam et du christianisme, ainsi qu’aux mutations urbaines et scientifiques. B) Les dérives parfois observées (charlatanisme mercantile dévoyant la tradition, poids de certains interdits rigides). C) Une vitalité culturelle et morale intacte à travers l’inculturation dans l’islam confrérique et le christianisme africain, et une culture exemplaire de tolérance religieuse (Joal-Fadiouth).",
+        "Conclusion : Synthèse confirmant la profondeur philosophique, sociale et écologique des religions traditionnelles africaines. Ouverture sur la contribution de ces sagesses endogènes aux défis contemporains de la paix interreligieuse et de la protection de la planète."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Commentaire de texte historique type BAC Sénégal — Amadou Hampâté Bâ sur la sacralité de la nature",
+      "enonce": "Texte : « Dans la tradition africaine, le spirituel et le matériel ne sont pas dissociés. L’homme n’est pas le maître absolu de la nature, il en est le gardien responsable. Avant d’abattre un grand arbre ou de défricher un champ, l’ancien demande pardon aux forces visibles et invisibles qui habitent ce lieu, car toute vie — celle de la plante, de l’animal et de l’homme — procède d’une même source divine. Tuer ou détruire sans nécessité constitue une faute grave qui rompt l’équilibre du monde et appelle la réparation rituelle. » (Synthèse inspirée de la pensée d’Amadou Hampâté Bâ sur la tradition spirituelle africaine).\nConsignes : 1) Présentez l’idée générale du texte et rattachez-la à la vision cosmogonique des religions traditionnelles africaines. 2) Expliquez la formule : « L’homme n’est pas le maître absolu de la nature, il en est le gardien responsable », en mobilisant la notion de force vitale. 3) Montrez en quoi cette conception spirituelle rejoint les préoccupations écologiques contemporaines.",
+      "corrige_etapes": [
+        "1. Idée générale et ancrage cosmogonique : Le texte met en évidence l’unité indissociable entre le sacré, l’homme et la nature dans les religions traditionnelles africaines. Cette vision s’enracine dans la croyance en un Dieu créateur suprême (« une même source divine ») dont l’énergie anime l’ensemble du cosmos, reliant les êtres humains aux végétaux, aux animaux et aux forces invisibles.",
+        "2. Explication de la formule et force vitale : Contrairement à une conception productiviste qui ferait de la nature une simple matière première à dominer et exploiter sans limite, la pensée négro-africaine fait de l’homme un intendant solidaire de la création. Selon le principe de la force vitale (nyama / fit), chaque être vivant participe d’un équilibre cosmique : couper un arbre ou prélever une ressource sans nécessité ni respect rituel (« demander pardon ») brise cette harmonie et constitue une faute morale exigeant réparation.",
+        "3. Portée écologique contemporaine : Cette spiritualité fonde des pratiques concrètes de gestion durable bien avant l’écologie moderne : protection des bois sacrés (sanctuaires de biodiversité), respect des totems animaliers, caractère inaliénable de la terre transmise aux générations futures (lamanat). À l’ère du réchauffement climatique et de la dégradation des écosystèmes sahéliens, cette éthique de sobriété et de responsabilité offre une ressource culturelle précieuse pour le développement durable."
       ],
       "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "Quel anthropologue a popularise le terme animisme au XIXe siecle ?",
+      "question": "De quelle langue provient le terme « fétiche », à l’origine du mot colonial et réducteur « fétichisme » ?",
       "options": [
+        "Du wolof",
+        "Du portugais (feitiço)",
+        "De l’arabe",
+        "Du mandingue"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les navigateurs portugais du XVe siècle ont utilisé le mot feitiço (« chose fabriquée, charme ») par incompréhension des objets rituels africains."
+    },
+    {
+      "question": "Quel anthropologue britannique du XIXe siècle a théorisé le terme « animisme » dans une perspective évolutionniste aujourd’hui critiquée ?",
+      "options": [
+        "Fernand Braudel",
         "Edward Tylor",
+        "Claude Lévi-Strauss",
+        "Arnold Toynbee"
+      ],
+      "correctIndex": 1,
+      "explanation": "Dans Primitive Culture (1871), Edward Tylor présentait à tort l’animisme comme le stade infantile et primitif de la religion."
+    },
+    {
+      "question": "Dans la philosophie des religions traditionnelles africaines, quel concept désigne l’énergie divine dynamique qui relie Dieu, les ancêtres, les humains et la nature ?",
+      "options": [
+        "La force vitale (nyama / fit)",
+        "Le darwinisme social",
+        "La lutte des classes",
+        "Le matérialisme mécaniste"
+      ],
+      "correctIndex": 0,
+      "explanation": "La force vitale unit le monde visible et le monde invisible dans une solidarité cosmique permanente."
+    },
+    {
+      "question": "Chez les Diola de Casamance, quel nom porte le Dieu créateur suprême ?",
+      "options": [
+        "Roog",
+        "Emitaï",
+        "Amma",
+        "Olodumare"
+      ],
+      "correctIndex": 1,
+      "explanation": "Emitaï est le Dieu suprême chez les Diola (Roog chez les Sérères, Amma chez les Dogon, Olodumare chez les Yoruba)."
+    },
+    {
+      "question": "Pourquoi les fidèles des religions traditionnelles africaines passent-ils souvent par des esprits intermédiaires et les ancêtres pour s’adresser à Dieu ?",
+      "options": [
+        "Parce qu’ils ignorent l’existence d’un Dieu créateur",
+        "Par respect pour la transcendance absolue du Dieu suprême, à l’image du protocole royal africain",
+        "Parce que Dieu est considéré comme un ennemi",
+        "Parce que la prière est interdite"
+      ],
+      "correctIndex": 1,
+      "explanation": "Comme on s’adresse à un souverain par l’intermédiaire de ses porte-parole, la médiation des génies et ancêtres honore la grandeur de Dieu."
+    },
+    {
+      "question": "Quelle condition est nécessaire pour accéder au statut d’ancêtre vénéré dans la tradition négro-africaine ?",
+      "options": [
+        "Être mort très jeune sans descendance",
+        "Avoir mené une vie droite et exemplaire, avoir transmis la vie et reçu des funérailles conformes",
+        "Avoir possédé une grande fortune en or",
+        "Avoir voyagé en Europe"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le statut d’ancêtre vénéré récompense une vie morale irréprochable au service de la communauté."
+    },
+    {
+      "question": "Quel écrivain sénégalais a rendu célèbre la formule « Les morts ne sont pas morts » dans son poème « Souffles » ?",
+      "options": [
         "Cheikh Anta Diop",
-        "Leo Frobenius",
-        "Claude Levi-Strauss"
-      ],
-      "correctIndex": 0,
-      "explanation": "Edward Tylor a forge le concept d'animisme dans son ouvrage Primitive Culture en 1871."
-    },
-    {
-      "question": "Quelle est la place du Dieu supreme dans les religions traditionnelles africaines ?",
-      "options": [
-        "Il est absent et ignore",
-        "Il est le Createur supreme, souvent distant car transcendant",
-        "Il est confondu avec le chef du village",
-        "Il est represente par des idoles en bois"
+        "Birago Diop",
+        "Mamadou Dia",
+        "Ousmane Sembène"
       ],
       "correctIndex": 1,
-      "explanation": "Le Dieu createur supreme est reconnu comme l'architecte de l'univers, mais sa transcendance justifie le recours a des intermediaires."
+      "explanation": "Birago Diop exprime dans « Souffles » la présence spirituelle continue des ancêtres dans les éléments de la nature."
     },
     {
-      "question": "Quel est le rôle principal des ancêtres dans le monde invisible ?",
+      "question": "Comment s’appelle la grande cérémonie d’initiation masculine organisée dans le bois sacré chez les Diola de Casamance ?",
       "options": [
-        "Provoquer des catastrophes naturelles",
-        "Servir d'intermédiaires et garantir l'ordre moral",
-        "Remplacer definitivement le Dieu supreme",
-        "Recolter les impôts fonciers"
+        "Le Xoy",
+        "Le Bukut",
+        "Le Ndeup",
+        "Le Lamanat"
       ],
       "correctIndex": 1,
-      "explanation": "Les ancêtres font office de ponts spirituels entre les vivants et le divin tout en veillant au respect des traditions."
+      "explanation": "Le Bukut est un rite de passage majeur qui transmet les valeurs civiques, morales et communautaires aux jeunes Diola."
     },
     {
-      "question": "Que traduit la notion de foret sacree dans la tradition africaine ?",
+      "question": "Quel est le rôle principal des Saltigués sérères lors de la cérémonie annuelle du Xoy à Fatick ?",
       "options": [
-        "Une zone interdite d'acces sans aucune utilite",
-        "Un espace de preservation ecologique et de communion spirituelle",
-        "Un simple terrain agricole abandonne",
-        "Un lieu reserve exclusivement aux chasses royales"
+        "Collecter les impôts fonciers",
+        "Livrer des prédictions sur l’hivernage (pluies, récoltes, paix) et conseiller des rites préventifs",
+        "Élire les députés de l’Assemblée nationale",
+        "Diriger les caravanes transsahariennes"
       ],
       "correctIndex": 1,
-      "explanation": "La foret sacree est protegee par des interdits spirituels, ce qui en fait un mode de conservation de la biodiversite."
+      "explanation": "Les Saltigués exercent une fonction de divination, de médiation spirituelle et de veille pour l’équilibre communautaire."
     },
     {
-      "question": "Comment qualifie-t-on la force vitale presente dans l'univers selon la cosmogonie africaine ?",
+      "question": "Quelle fonction remplit le rite traditionnel du Ndeup en milieu lébou et wolof au Sénégal ?",
       "options": [
-        "Une energie divine partagee par toute la creation",
-        "Une invention de la periode coloniale",
-        "Une simple croyance populaire sans fondement",
-        "Une propriete exclusive des rois"
+        "Un rituel guerrier de conquête",
+        "Une thérapie communautaire visant à guérir la souffrance psychique et à rétablir l’harmonie avec les esprits protecteurs (rab)",
+        "Une cérémonie d’intronisation du Damel",
+        "Un marché de troc maritime"
       ],
-      "correctIndex": 0,
-      "explanation": "La force vitale irrigue l'ensemble des etres et des elements, unissant l'homme a la nature."
+      "correctIndex": 1,
+      "explanation": "Le Ndeup mobilise la famille et le groupe pour réintégrer la personne en souffrance sans la rejeter."
+    },
+    {
+      "question": "Quel bénéfice écologique concret découle de l’existence des bois sacrés et des totems animaliers ?",
+      "options": [
+        "L’accélération de la déforestation commerciale",
+        "La préservation durable de la biodiversité, des forêts et des plantes médicinales grâce aux interdits sacrés",
+        "La disparition de l’agriculture vivrière",
+        "La privatisation des fleuves"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les interdits rituels protègent depuis des siècles des écosystèmes fragiles contre la surexploitation."
+    },
+    {
+      "question": "Quelle localité sénégalaise est célèbre pour son cimetière mixte où reposent côte à côte chrétiens et musulmans, symbole de tolérance religieuse ?",
+      "options": [
+        "Touba",
+        "Joal-Fadiouth",
+        "Koumbi Saleh",
+        "Tombouctou"
+      ],
+      "correctIndex": 1,
+      "explanation": "L’île aux coquillages de Joal-Fadiouth incarne le dialogue interreligieux et l’enracinement dans les valeurs partagées du vivre-ensemble."
     }
   ],
   "fiche_memo": [
-    "Rejet des termes pejoratifs d'animisme et de fetichisme au profit de spiritualites endogenes.",
-    "Hierarchie claire : Dieu createur supreme, esprits intermediaires et ancêtres veneres.",
-    "Rôle central des ancêtres comme gardiens de l'ethique, de la morale et de la cohésion sociale.",
-    "Fonction des mediateurs : devins, guerisseurs et chefs de terre assurent l'equilibre communautaire.",
-    "Ethique environnementale fondee sur la sacralite de la nature et la gestion durable des ressources."
+    "Critique du vocabulaire : rejeter les termes ethnocentriques « fétichisme » et « animisme » au profit de « religions traditionnelles africaines (RTA) » ou « spiritualités endogènes ».",
+    "Ontologie de la force vitale (nyama / fit) : le visible et l’invisible forment une unité dynamique ; les objets rituels sont des supports symboliques, jamais des idoles matérielles.",
+    "Hiérarchie du sacré : Dieu créateur suprême et transcendant (Roog chez les Sérères, Emitaï chez les Diola, Amma chez les Dogon, Olodumare chez les Yoruba) -> génies intermédiaires (Pangool, Orisha, Tuur) -> ancêtres exemplaires -> humains.",
+    "Rôle des ancêtres (« Les morts ne sont pas morts », Birago Diop) : intercesseurs auprès de Dieu et gardiens exigeants de la morale, de la justice et de la cohésion familiale.",
+    "Rites initiatiques et bois sacré : « université de la brousse » formant des adultes responsables (Bukut diola, Kankourang mandingue, Ndut sérère).",
+    "Médiateurs et thérapie communautaire : prêtres, devins (Saltigués lors du Xoy de Fatick), tradipraticiens et rites collectifs d’harmonisation (Ndeup lébou/wolof).",
+    "Écologie sacrée et dialogue religieux : protection des bois sacrés et des totems ; inculturation féconde et tolérance exemplaire avec l’islam et le christianisme (Joal-Fadiouth)."
   ],
   "lexique": [
     {
-      "terme": "Animisme",
-      "definition": "Concept colonial attribuant une âme aux objets de la nature, juge reducteur par l'historiographie moderne."
+      "terme": "Religions traditionnelles africaines (RTA)",
+      "definition": "Spiritualités endogènes de l’Afrique noire reposant sur une cosmogonie structurée, la foi en un Dieu créateur suprême, la vénération des ancêtres et l’harmonie cosmique."
+    },
+    {
+      "terme": "Force vitale (nyama / fit)",
+      "definition": "Énergie spirituelle d’origine divine qui circule dans tous les êtres (humains, ancêtres, animaux, plantes, éléments) et fonde leur interdépendance."
     },
     {
       "terme": "Cosmogonie",
-      "definition": "Theorie ou recit mythologique expliquant la creation et l'organisation de l'univers."
+      "definition": "Récit fondateur et vision philosophique expliquant l’origine de l’univers, l’ordre du cosmos et la place de l’être humain."
     },
     {
-      "terme": "Force vitale",
-      "definition": "Energie divine et universelle qui relie l'ensemble des etres vivants et des elements naturels."
+      "terme": "Roog / Emitaï / Olodumare",
+      "definition": "Noms du Dieu créateur suprême et transcendant respectivement chez les Sérères, les Diola et les Yoruba."
     },
     {
-      "terme": "Transcendence",
-      "definition": "Caractère d'une realite superieure qui echappe a la totalite du monde sensible et humain."
+      "terme": "Pangool",
+      "definition": "Dans la tradition sérère, esprits des ancêtres fondateurs et entités protectrices servant de médiateurs entre Roog et la communauté."
     },
     {
-      "terme": "Foret sacree",
-      "definition": "Espace naturel protege par des interdits religieux et spirituels garantissant sa conservation."
+      "terme": "Bois sacré",
+      "definition": "Espace forestier inviolable dédié aux rites d’initiation et à la prière, jouant aussi un rôle majeur de sanctuaire écologique."
+    },
+    {
+      "terme": "Bukut",
+      "definition": "Grande cérémonie périodique d’initiation masculine en pays diola (Casamance), marquant le passage à l’âge adulte."
+    },
+    {
+      "terme": "Saltigué / Xoy",
+      "definition": "Devin-guérisseur traditionnel sérère (Saltigué) participant à l’assemblée annuelle de prédictions pré-hivernales (Xoy) à Fatick."
+    },
+    {
+      "terme": "Ndeup",
+      "definition": "Rite thérapeutique collectif traditionnel lébou et wolof destiné à apaiser les esprits protecteurs (rab) et à restaurer l’équilibre psychique et social du malade."
+    },
+    {
+      "terme": "Inculturation",
+      "definition": "Processus par lequel une religion universelle (islam ou christianisme) s’enracine dans les langues, les expressions artistiques et les valeurs positives d’une culture locale."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Vocabulaire",
+      "front": "Pourquoi faut-il éviter les mots « animisme » et « fétichisme » pour parler des religions traditionnelles africaines ?",
+      "back": "Ce sont des termes coloniaux ethnocentriques qui réduisent des systèmes théologiques et philosophiques structurés à de prétendues superstitions primitives."
+    },
+    {
+      "tag": "Hiérarchie",
+      "front": "Quels sont les quatre niveaux de la hiérarchie du sacré dans les religions traditionnelles africaines ?",
+      "back": "1) Dieu créateur suprême (Roog, Emitaï, Amma, Olodumare) ; 2) Esprits/génies intermédiaires (Pangool, Orisha) ; 3) Ancêtres exemplaires ; 4) Communauté humaine reliée à la nature."
+    },
+    {
+      "tag": "Ancêtres",
+      "front": "Quel rôle jouent les ancêtres dans la vie quotidienne des sociétés négro-africaines ?",
+      "back": "Intercesseurs privilégiés auprès de Dieu et des génies, ils garantissent la morale familiale, la justice, la solidarité et la continuité entre générations."
+    },
+    {
+      "tag": "Initiation",
+      "front": "Pourquoi qualifie-t-on le bois sacré d’« université de la brousse » ?",
+      "back": "Parce que les rites initiatiques (ex. Bukut diola) y forment les jeunes à la citoyenneté, au courage, à l’histoire du clan et aux responsabilités d’adultes."
+    },
+    {
+      "tag": "Médiateurs",
+      "front": "Citez deux pratiques rituelles traditionnelles toujours vivantes au Sénégal et leur fonction.",
+      "back": "Le Xoy des Saltigués à Fatick (prédictions pluviométriques et paix sociale avant l’hivernage) et le Ndeup lébou/wolof (thérapie psychique communautaire)."
+    },
+    {
+      "tag": "Écologie & Dialogue",
+      "front": "En quoi les religions traditionnelles africaines éclairent-elles les défis contemporains ?",
+      "back": "Elles offrent une éthique écologique durable (bois sacrés, respect de la terre) et ont nourri une culture africaine de tolérance et d’inculturation avec l’islam et le christianisme."
     }
   ],
   "metadata_future": {
     "wolof_pret": false
-  },
-  "partie": "Programme officiel",
-  "resume_court": "Etude approfondie des religions traditionnelles africaines deconstruisant les stereotypes coloniaux, analysant la hierarchie du sacre et soulignant l'ethique ecologique et sociale de ces spiritualites."
+  }
 }

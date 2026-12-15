@@ -6,77 +6,139 @@
   "numero_chapitre": 10,
   "titre_chapitre": "Introduction à l’étude des civilisations",
   "duree_heures": 4,
+  "partie": "Partie III — Étude des civilisations : le monde négro-africain",
+  "resume_court": "Définition historique et anthropologique de la notion de civilisation, distinction entre culture et civilisation, composantes fondamentales selon Fernand Braudel, déconstruction de l’ethnocentrisme colonial (Cheikh Anta Diop, Claude Lévi-Strauss) et dynamique du dialogue des cultures.",
   "objectifs_pedagogiques": [
-    "Définir la notion de civilisation et la distinguer de culture ou de simple progrès matériel",
-    "Identifier les composantes d'une civilisation comme l'espace, l'histoire, la langue, les croyances, les techniques et les arts",
-    "Critiquer le préjugé hiérarchisant les civilisations opposant civilisés et primitifs"
+    "Définir scientifiquement le concept de civilisation et expliquer le passage de « la Civilisation » au singulier aux « civilisations » au pluriel.",
+    "Distinguer rigoureusement les notions voisines de culture et de civilisation dans les sciences humaines.",
+    "Identifier les grandes composantes d’une civilisation (espace, société, économie, mentalités collectives, longue durée) à la lumière de Fernand Braudel.",
+    "Déconstruire les préjugés ethnocentriques et analyser les mécanismes de contacts, d’emprunts et de métissage entre civilisations (Cheikh Anta Diop, Lévi-Strauss, Senghor)."
   ],
   "prerequis": [
-    "Notions de base en anthropologie historique",
-    "Compréhension des dynamiques de colonisation et de décolonisation",
-    "Analyse critique des sources historiques"
+    "Notions de base sur l’idéologie coloniale du XIXe siècle (« mission civilisatrice »).",
+    "Repères généraux de géographie humaine et d’histoire universelle.",
+    "Principes de critique historique et d’objectivité dans les sciences sociales."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "De quel mot latin dérive étymologiquement le terme « civilisation » ?",
+      "options": [
+        "Cultura (culture de la terre)",
+        "Civis / Civitas (le citoyen, la cité)",
+        "Orbis (le cercle du monde)",
+        "Natio (la naissance)"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le mot dérive du latin civis (citoyen) et civitas (cité), renvoyant à l’organisation policée de la vie collective."
+    },
+    {
+      "question": "Quel grand historien français définit les civilisations à la fois comme des espaces, des sociétés, des économies et des mentalités collectives inscrites dans la « longue durée » ?",
+      "options": [
+        "Arthur de Gobineau",
+        "Fernand Braudel",
+        "Georg Wilhelm Friedrich Hegel",
+        "Jules Ferry"
+      ],
+      "correctIndex": 1,
+      "explanation": "Dans sa Grammaire des civilisations (1963), Fernand Braudel propose une grille d’analyse en quatre dimensions ancrée dans la longue durée."
+    },
+    {
+      "question": "Quel savant sénégalais a réhabilité l’antériorité et la contribution des civilisations négro-africaines à l’histoire universelle dès 1954 dans Nations nègres et culture ?",
+      "options": [
+        "Cheikh Anta Diop",
+        "Amadou Hampâté Bâ",
+        "Joseph Ki-Zerbo",
+        "Aimé Césaire"
+      ],
+      "correctIndex": 0,
+      "explanation": "Historien, anthropologue et physicien, Cheikh Anta Diop démontre scientifiquement la profondeur historique et culturelle du monde négro-africain."
+    }
   ],
   "sections": [
     {
-      "titre": "1. Définir la civilisation et dépasser les préjugés",
+      "titre": "I. Genèse et évolution du concept : de « la Civilisation » aux « civilisations »",
       "explication_complete": [
-        "La notion de civilisation est l'un des concepts les plus complexes et débattus de l'histoire et de l'anthropologie. Étymologiquement liée à la cité et au civisme, elle a longtemps été utilisée en Europe au singulier pour désigner le stade ultime et supérieur du progrès humain, incarné par l'Occident. Cette vision ethnocentrique a longtemps exclu les sociétés africaines, asiatiques ou amérindiennes de la sphère de la civilisation, les reléguant au rang de sauvagerie ou de barbarie.",
-        "Il est donc impératif de substituer à cette vision linéaire et hiérarchique une approche plurielle. Les civilisations existent au pluriel, comme l'a démontré l'historien Arnold Toynbee ou le penseur sénégalais Cheikh Anta Diop. Chaque civilisation constitue un ensemble complexe de traits culturels, sociaux, politiques, techniques et spirituels partagés par un groupe humain sur une longue durée et dans un espace géographique déterminé.",
-        "La distinction entre culture et civilisation, bien que subtile, mérite d'être établie. La culture renvoie souvent aux productions symboliques, artistiques et intellectuelles d'un groupe, ainsi qu'à son mode de vie quotidien, tandis que la civilisation englobe ces éléments en y ajoutant une dimension d'organisation institutionnelle, technique et matérielle de grande envergure. Cependant, toute civilisation plonge ses racines dans un terreau culturel spécifique."
+        "Le mot « civilisation », forgé en France au milieu du XVIIIe siècle (chez Mirabeau en 1756) à partir du latin civis (citoyen) et civitas (cité), appartient d’abord au vocabulaire des Lumières. Employé exclusivement au singulier, il désigne alors un processus universel de progrès moral, juridique, scientifique et matériel par lequel l’humanité s’arracherait progressivement à l’état de nature. Au XIXe siècle, dans le contexte de la révolution industrielle et de l’expansion impériale européenne, ce concept au singulier est confisqué par l’ethnocentrisme occidental : « la Civilisation » est identifiée au modèle européen, tandis que les sociétés africaines, asiatiques ou océaniennes sont classées comme « primitives », « sauvages » ou « sans histoire » (comme l’affirmait à tort le philosophe Hegel).",
+        "Ce discours évolutionniste et hiérarchique sert directement de justification idéologique à la colonisation, présentée comme une « mission civilisatrice » (Jules Ferry, 1885) destinée à élever des peuples jugés inférieurs. Les théories pseudo-scientifiques du XIXe siècle (comme le darwinisme social ou l’essai d’Arthur de Gobineau sur l’inégalité des races) renforcent cette vision biaisée en confondant puissance militaire ou technologique ponctuelle et supériorité intrinsèque.",
+        "Au XXe siècle, le traumatisme des deux guerres mondiales, la Shoah, l’essor de l’anthropologie moderne et les mouvements de décolonisation brisent ce monopole. Les historiens (Arnold Toynbee, Fernand Braudel), les ethnologues (Claude Lévi-Strauss dans Race et Histoire, 1952) et les intellectuels africains (Cheikh Anta Diop dans Nations nègres et culture, 1954 ; Aimé Césaire dans Discours sur le colonialisme, 1950) imposent l’usage du pluriel : les civilisations. Désormais, chaque grande aire humaine est reconnue comme porteuse d’une civilisation propre, dotée de sa cohérence, de son génie et de sa dignité, sans échelle absolue de supériorité.",
+        "Il convient également de clarifier la nuance entre « culture » et « civilisation », deux notions proches souvent confondues. Dans la tradition anthropologique (Edward Tylor), la culture désigne l’ensemble des savoirs, croyances, langues, arts, lois et coutumes acquis par l’homme en tant que membre d’une société particulière. La civilisation englobe plusieurs cultures apparentées à une échelle spatiale et temporelle beaucoup plus vaste, en y ajoutant les infrastructures matérielles, économiques, techniques et institutionnelles qui assurent leur rayonnement durable (par exemple, la civilisation négro-africaine réunit la richesse des cultures wolof, sérère, mandingue, peule, yoruba, bantoue, etc.)."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "Le refus du darwinisme social en histoire",
-          "contenu": "Il n'existe pas de hiérarchie intrinsèque entre les civilisations. Les différences technologiques constatées à une époque donnée ne traduisent pas une supériorité biologique ou intellectuelle, mais résultent de conjonctures historiques, géographiques et économiques particulières."
+          "titre": "Relativisme méthodologique et pluralité des civilisations",
+          "contenu": "En histoire, il n’existe ni peuple « sans histoire » ni hiérarchie biologique entre civilisations. Les écarts techniques constatés à un moment donné s’expliquent par des facteurs géographiques, économiques et historiques évolutifs, jamais par une supériorité naturelle."
         },
         {
           "type": "ATTENTION",
-          "titre": "La confusion entre progrès technique et valeur humaine",
-          "contenu": "Ne pas assimiler la maîtrise de la machine à vapeur ou de l'énergie nucléaire à une supériorité morale ou spirituelle. Une civilisation se mesure aussi à sa capacité à assurer la cohésion sociale et le respect de la dignité humaine."
+          "titre": "Éviter la confusion entre culture et civilisation",
+          "contenu": "La culture s’applique plutôt à un groupe humain précis et à ses productions symboliques ou quotidiennes ; la civilisation désigne un ensemble plus vaste (aire culturelle, institutions, techniques, mentalités) qui traverse les siècles."
         }
       ],
       "formules": []
     },
     {
-      "titre": "2. Les composantes fondamentales d'une civilisation",
+      "titre": "II. Les composantes fondamentales d’une civilisation (grille de Fernand Braudel)",
       "explication_complete": [
-        "L'étude d'une civilisation repose sur l'analyse de plusieurs piliers indissociables. Le premier est l'espace géographique. L'environnement physique (fleuves, climats, reliefs) conditionne en partie les activités économiques primaires, les modes d'habitat et les voies de communication, bien que l'action humaine sache s'en affranchir.",
-        "Le deuxième pilier est l'histoire et la mémoire collective. Une civilisation se construit dans la durée par la sédimentation d'expériences historiques partagées, de traumatismes surmontés (comme la traite négérlae ou la colonisation) et de victoires communes. La langue joue ensuite un rôle crucial en tant que véhicule de la pensée, de la philosophie et de la vision du monde propre à un peuple.",
-        "Enfin, les croyances (religieuses ou philosophiques), les systèmes techniques (modes de production, artisanat, architecture) et les arts (musique, sculpture, littérature) forment le tissu vivant de la civilisation. En Afrique de l'Ouest, par exemple, la civilisation mandingue ou la civilisation sérère possèdent des structures politiques, des traditions orales et des systèmes cosmologiques hautement sophistiqués."
+        "Dans sa célèbre Grammaire des civilisations (1963), l’historien français Fernand Braudel propose une définition opératoire devenue classique dans l’enseignement secondaire sénégalais. Selon lui, une civilisation ne se réduit ni à une religion ni à un État : elle s’appréhende simultanément comme un espace, une société, une économie et une mentalité collective, le tout inscrit dans la « longue durée ».",
+        "Premièrement, une civilisation est un espace : elle s’enracine dans une aire géographique précise (reliefs, climats, fleuves, ressources) dont elle subit les contraintes tout en la transformant par le travail humain. Deuxièmement, elle est une société : elle repose sur des structures de parenté (famille, lignage), des hiérarchies ou solidarités sociales, des formes d’habitat (villes et campagnes) et des institutions politiques assurant la régulation du groupe. Troisièmement, elle est une économie : chaque civilisation développe des modes de production (agriculture, élevage, artisanat, industrie), des techniques propres et des circuits d’échange (commerce transsaharien, routes maritimes) qui assurent sa survie matérielle et ses surplus.",
+        "Quatrièmement, une civilisation est une mentalité collective : elle se caractérise par une vision du monde (cosmogonie), des croyances religieuses ou philosophiques, des langues, des valeurs morales, des expressions artistiques (architecture, musique, littérature orale ou écrite) qui forgent la psychologie profonde des peuples. La langue joue ici un rôle cardinal : comme le souligne Cheikh Anta Diop, elle est le véhicule vivant de la mémoire historique et des concepts scientifiques ou philosophiques d’une société.",
+        "Enfin, Braudel insiste sur la continuité dans la longue durée : les régimes politiques passent, les frontières bougent, les dynasties disparaissent, mais les structures profondes d’une civilisation (habitudes alimentaires, langues, croyances, esthétique, solidarités familiales) résistent sur plusieurs siècles, voire des millénaires. C’est cette permanence adaptative qui permet de reconnaître une civilisation au-delà des ruptures événementielles."
       ],
       "encadres": [
         {
           "type": "METHODE",
-          "titre": "Méthode d'analyse d'une civilisation en dissertation",
-          "contenu": "Pour traiter un sujet portant sur une civilisation, structurez toujours votre analyse autour du triptyque : Milieu naturel et économie (le cadre matériel), Organisation sociale et politique (le cadre institutionnel), et enfin Spiritualité, art et pensée (le cadre immatériel)."
+          "titre": "Les quatre clés de Braudel à mobiliser au BAC",
+          "contenu": "Pour analyser n’importe quelle civilisation (négro-africaine, arabo-musulmane, occidentale...), retenez le carré braudélien : 1) Espace (milieu et aire) ; 2) Société (liens sociaux et pouvoir) ; 3) Économie (techniques et échanges) ; 4) Mentalités collectives (langues, religions, arts) dans la longue durée."
         },
         {
           "type": "EXEMPLE_RESOLU",
-          "titre": "Exemple de l'aire culturelle et de la civilisation ouest-africaine",
-          "contenu": "L'empire du Ghana puis du Mali illustre la conjonction d'un espace (le bassin du Niger), d'une économie florissante (le commerce de l'or et du sel), d'une structure politique complexe (la Charte de Kouroukan Fouga) et d'une transmission orale rigoureuse par les griots.",
-          "conclusion": "La civilisation n'est donc pas l'apanage des sociétés lettrées par l'écrit alphabétique occidental."
+          "titre": "Application de la grille à la civilisation ouest-africaine",
+          "contenu": "Espace : Sahel, savanes et forêts autour des bassins du Niger et du Sénégal. Société : famille étendue, lignages, royautés à contre-pouvoirs. Économie : agriculture vivrière, métallurgie du fer, commerce transsaharien de l’or et du sel. Mentalités : tradition orale, force vitale, solidarité communautaire."
         }
       ],
       "formules": []
     },
     {
-      "titre": "3. Dialogue des cultures et métissage civilisationnel",
+      "titre": "III. Déconstruire l’ethnocentrisme : l’apport de Cheikh Anta Diop et de l’anthropologie",
       "explication_complete": [
-        "Aucune civilisation ne s'est développée en vase clos. Le concept de pureté civilisationnelle est un mythe politique contredit par l'histoire universelle. Les civilisations naissent, se transforment et prospèrent grâce aux contacts, aux échanges commerciaux, aux migrations et aux influences réciproques.",
-        "Le Sénégal, carrefour historique entre le monde sahélo-saharien et l'océan Atlantique, illustre parfaitement ce métissage. Les influences africaines endogènes s'y sont croisées avec les apports de la civilisation arabo-islamique dès le Moyen Âge, puis avec les apports de la modernité occidentale lors de la période coloniale et contemporaine.",
-        "Le poète et homme d'État Léopold Sédar Senghor a théorisé ce phénomène à travers le concept du 'rendez-vous du donner et du recevoir'. Selon cette vision humaniste, le dialogue des cultures n'est pas un anéantissement des identités particulières, mais un enrichissement mutuel où chaque peuple apporte son originalité propre pour bâtir la civilisation de l'universel."
+        "L’étude scientifique des civilisations exige un combat constant contre l’ethnocentrisme, défini par Claude Lévi-Strauss comme l’attitude spontanée consistant à juger les autres cultures à l’aune exclusive des valeurs de sa propre société. Dans Race et Histoire (1952), commandé par l’UNESCO au lendemain du nazisme, Lévi-Strauss démontre que le progrès humain n’est jamais l’œuvre d’une civilisation isolée ou d’une « race » prétendument supérieure, mais le fruit de la collaboration et de la diversité des cultures, chaque société excellant dans un domaine particulier (maîtrise des techniques mécaniques en Occident, harmonie corps-esprit en Orient, richesse des systèmes de parenté et de cohésion sociale en Afrique et en Océanie).",
+        "Sur le continent africain, la réhabilitation scientifique de l’histoire et des civilisations négro-africaines doit beaucoup à l’école historique africaine, au premier rang de laquelle figure le savant sénégalais Cheikh Anta Diop (1923-1986). Dans son œuvre majeure — Nations nègres et culture (1954), L’Unité culturelle de l’Afrique noire (1959), Antériorité des civilisations nègres (1967), Civilisation ou Barbarie (1981) —, il mobilise une approche pluridisciplinaire (archéologie, linguistique comparée, anthropologie, datation au radiocarbone au laboratoire de l’IFAN à Dakar) pour réfuter les thèses coloniales.",
+        "Cheikh Anta Diop développe deux thèses majeures qui ont profondément renouvelé l’historiographie : d’une part, l’ancrage africain de la civilisation pharaonique égyptienne, qui joue pour l’Afrique noire le rôle de référence classique comparable à celui de la Grèce et de Rome pour l’Europe ; d’autre part, l’unité culturelle profonde de l’Afrique subsaharienne, au-delà de sa diversité apparente (parenté des structures familiales, des conceptions politiques et des langues). Aux côtés d’autres grands historiens comme le Burkinabè Joseph Ki-Zerbo et le Malien Amadou Hampâté Bâ, il impose la reconnaissance de la tradition orale, de l’archéologie et de la linguistique comme sources historiques légitimes.",
+        "Cette démarche critique conduit aussi à réviser le critère étroit de l’écriture alphabétique comme seuil unique de civilisation. Si l’Afrique ancienne a connu de prestigieux systèmes d’écriture (hiéroglyphes égyptiens, écriture méroïtique, guèze d’Éthiopie, tifinagh, ajami en Afrique de l’Ouest, écriture bamoun ou vaï), elle a surtout porté l’oralité au rang d’une véritable institution de conservation du savoir historique, juridique et littéraire. Juger une civilisation sur le seul critère de l’écrit occidental revient donc à une erreur méthodologique majeure."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "Le principe du métissage culturel",
-          "contenu": "Tout emprunt culturel est réinterprété et réapproprié par la société qui le reçoit. Il ne s'agit jamais d'une simple aliénation, mais d'une assimilation active."
+          "titre": "Les trois piliers de la conscience historique selon Cheikh Anta Diop",
+          "contenu": "Pour Cheikh Anta Diop, l’identité culturelle d’un peuple repose sur trois facteurs : le facteur historique (mémoire collective partagée), le facteur linguistique (langues africaines) et le facteur psychologique (vision du monde et valeurs communes)."
         },
         {
           "type": "ATTENTION",
-          "titre": "Le piège du repli identitaire",
-          "contenu": "Affirmer sa propre civilisation ne doit pas conduire au fondamentalisme culturel ou au rejet xénophobe de l'autre. L'enracinement et l'ouverture sont les deux faces d'une même médaille."
+          "titre": "Éviter l’ethnocentrisme inversé",
+          "contenu": "Réhabiliter les civilisations africaines ne signifie pas tomber dans un chauvinisme culturel ni rejeter les apports extérieurs : l’historien adopte toujours une rigueur scientifique fondée sur les preuves et l’esprit critique."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "IV. Vie des civilisations : contacts, emprunts, mutations et dialogue des cultures",
+      "explication_complete": [
+        "Contrairement aux thèses fixistes qui imaginent des civilisations étanches ou condamnées à un « choc des civilisations » inéluctable (thèse controversée de Samuel Huntington en 1993), l’histoire montre que les civilisations sont des organismes vivants qui naissent, s’épanouissent, se transforment et dialoguent. L’historien britannique Arnold Toynbee (A Study of History) explique leur dynamisme par le mécanisme de « défi et réponse » : une civilisation progresse tant qu’elle trouve des réponses créatrices aux défis naturels, économiques ou extérieurs qu’elle rencontre, et décline lorsqu’elle se fige.",
+        "Les contacts entre civilisations prennent des formes variées : échanges commerciaux pacifiques (route de la soie, commerce transsaharien reliant Afrique noire et monde arabo-musulman), migrations, diffusion religieuse et intellectuelle, mais aussi confrontations violentes (conquêtes, traites esclavagistes, colonisation). Dans tous les cas, ces rencontres produisent des phénomènes d’acculturation (transformation réciproque lors d’un contact prolongé) et de syncrétisme (fusion créatrice d’éléments d’origines diverses). Aucune grande civilisation contemporaine n’est « pure » : l’Europe a reçu l’écriture du Proche-Orient, les chiffres de l’Inde via le monde arabe, le papier et la boussole de Chine, et des plantes vivrières d’Amérique.",
+        "L’espace sénégalais et ouest-africain constitue un laboratoire exemplaire de ce dialogue civilisationnel. Sur un socle négro-africain ancien et vivace (valeurs de solidarité, teranga, parenté à plaisanterie), se sont greffés dès le XIe siècle les apports de la civilisation arabo-islamique (islam confrérique adapté aux réalités locales, enseignement coranique, architecture soudano-sahélienne), puis à partir du XVe siècle et surtout du XIXe-XXe siècle les apports de la civilisation occidentale (langue française, droit moderne, sciences techniques). Ce croisement n’a pas effacé le fond africain : il a engendré une modernité sénégalaise originale.",
+        "C’est cette dynamique créatrice que le poète et homme d’État sénégalais Léopold Sédar Senghor a résumée par la formule du « rendez-vous du donner et du recevoir » devant mener à la « Civilisation de l’Universel ». À l’heure de la mondialisation contemporaine, marquée à la fois par l’uniformisation culturelle et par des crispations identitaires, l’étude des civilisations rappelle que « l’enracinement » dans ses propres valeurs et « l’ouverture » féconde aux autres constituent la condition indispensable de la paix et du progrès humain."
+      ],
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "Nuancer les notions d’acculturation et d’assimilation",
+          "contenu": "Ne confondez pas acculturation (échange réciproque et réappropriation active d’éléments extérieurs, souvent fécond) avec aliénation ou déculturation (perte forcée de ses propres repères culturels sous une domination)."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Un exemple concret de dialogue réussi : l’islam ouest-africain",
+          "contenu": "Au Sénégal, l’islam transmis par le monde arabo-berbère a été réinterprété de façon originale par les confréries locales (Tidjaniya, Mouridisme fondé par Cheikh Ahmadou Bamba, Layènes, Qadiriya), alliant orthodoxie religieuse et valeurs négro-africaines de travail et de solidarité."
         }
       ],
       "formules": []
@@ -86,159 +148,295 @@
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Définition et distinction conceptuelle",
-      "enonce": "Expliquez en quoi la définition moderne de la civilisation diffère de l'acception européenne du XIXe siècle qui opposait les peuples dits civilisés aux peuples dits primitifs.",
+      "titre": "Définir et distinguer les concepts clés",
+      "enonce": "Définissez précisément les notions suivantes et indiquez ce qui distingue chaque paire : a) Culture et Civilisation ; b) Ethnocentrisme et Relativisme culturel ; c) Acculturation et Déculturation.",
       "corrige_etapes": [
-        "Rappeler l'acception unilinéaire et ethnocentrique du XIXe siècle, fondée sur le critère unique du développement technologique et industriel occidental.",
-        "Montrer comment l'anthropologie du XXe siècle (avec des figures comme Claude Lévi-Strauss ou Cheikh Anta Diop) a réhabilité la pluralité des civilisations.",
-        "Conclure sur le fait que chaque civilisation possède sa propre cohérence interne et sa dignité intrinsèque."
+        "a) Culture vs Civilisation : La culture regroupe les pratiques, croyances, langues et arts propres à une communauté donnée ; la civilisation est un ensemble plus vaste englobant plusieurs cultures apparentées, leurs techniques, leur économie et leurs institutions dans la longue durée.",
+        "b) Ethnocentrisme vs Relativisme culturel : L’ethnocentrisme consiste à juger les autres sociétés selon les seuls critères de sa propre culture (souvent en se croyant supérieur) ; le relativisme culturel consiste à comprendre chaque culture de l’intérieur selon sa propre logique sans hiérarchie raciale.",
+        "c) Acculturation vs Déculturation : L’acculturation désigne l’ensemble des transformations et emprunts réciproques issus du contact entre cultures ; la déculturation désigne la perte ou la destruction forcée des repères culturels d’un peuple dominé."
       ],
       "necessite_schema": false
     },
     {
       "numero": 2,
       "type": "Application",
-      "titre": "Les composantes matérielles et immatérielles",
-      "enonce": "À partir de l'exemple de l'Empire du Jolof ou de l'ancien Sénégal, citez trois composantes majeures qui attestent de l'existence d'une organisation civilisationnelle complexe avant la colonisation.",
+      "titre": "Appliquer la grille d’analyse de Fernand Braudel",
+      "enonce": "À l’aide des quatre dimensions définies par Fernand Braudel (espace, société, économie, mentalités collectives), présentez synthétiquement les grands traits de la civilisation sénégalaise contemporaine.",
       "corrige_etapes": [
-        "Identifier la composante politique et institutionnelle (l'organisation administrative, le système électif du Lingeer ou des grands électeurs pour désigner le Damel ou le Buur).",
-        "Identifier la composante socio-économique (la maîtrise de l'agriculture, de la métallurgie du fer, et le commerce transsaharien ou régional).",
-        "Identifier la composante culturelle et spirituelle (les structures de castes, les traditions orales, l'éthique du 'Jom' et du 'Kersa')."
+        "Espace : carrefour ouest-africain entre Sahel, savane soudanienne, forêt casamançaise et façade atlantique (Dakar, vallée du fleuve Sénégal).",
+        "Société : coexistence d’une organisation républicaine moderne et de solidarités familiales et communautaires héritées (famille étendue, cousinage à plaisanterie ou kal, rôle des autorités coutumières et religieuses).",
+        "Économie : combinaison d’activités primaires traditionnelles (agriculture, élevage, pêche artisanale) et de secteurs modernes (services, commerce, industrie, économie numérique).",
+        "Mentalités collectives : métissage fécond entre valeurs négro-africaines (teranga, jom, kersa), spiritualité islamique (confréries) et chrétienne, langues nationales (wolof, pulaar, sérère, diola...) et langue française."
       ],
       "necessite_schema": false
     },
     {
       "numero": 3,
       "type": "Approfondissement",
-      "titre": "Analyse d'un texte historique",
-      "enonce": "Commentez la citation suivante de Léopold Sédar Senghor : 'La culture est au bout du compte l'art de vivre, l'ensemble des valeurs spirituelles et matérielles créées par un peuple au cours des siècles. C'est le donner et le recevoir.'",
+      "titre": "Pourquoi l’argument de l’absence d’écriture ne disqualifie-t-il pas une civilisation ?",
+      "enonce": "Un manuel colonial du début du XXe siècle affirmait que « sans écriture, il n’y a ni histoire ni véritable civilisation ». Réfutez cette affirmation à l’aide d’arguments historiques et méthodologiques précis.",
       "corrige_etapes": [
-        "Introduction : Situer l'auteur (père de la Négritude et chantre du métissage culturel) et problématiser le texte autour de la finalité de la culture et de la civilisation.",
-        "Premier axe : Analyser la culture comme création endogène (valeurs spirituelles et matérielles accumulées par l'histoire d'un peuple).",
-        "Deuxième axe : Analyser la dimension universelle de la culture à travers le 'donner et le recevoir' (refus du repli identitaire et nécessité des échanges).",
-        "Conclusion : Synthétiser l'importance de ce concept pour penser l'Afrique moderne dans la mondialisation."
+        "1. Fausseté factuelle pour l’Afrique : l’Afrique a inventé et utilisé plusieurs systèmes d’écriture anciens (hiéroglyphes égyptiens, écriture méroïtique, guèze en Éthiopie, manuscrits de Tombouctou en caractères arabes et langues africaines en ajami).",
+        "2. Valeur scientifique de l’oralité : dans les sociétés à prédominance orale, la mémoire est institutionnalisée (griots, généalogistes, écoles initiatiques) et constitue une source historique fiable dès qu’elle est soumise à la critique historique.",
+        "3. Pluralité des sources historiques : l’histoire ne s’écrit pas seulement avec des archives écrites ; l’archéologie (datation C14, métallurgie, ruines de Koumbi Saleh ou Grand Zimbabwe), la linguistique comparée et l’anthropologie permettent de reconstituer des millénaires d’histoire.",
+        "4. Critères complets d’une civilisation : une civilisation se mesure aussi à son organisation politique (Charte de Kouroukan Fouga), sa cohésion sociale, sa philosophie et ses arts, non au seul critère de l’alphabet latin."
       ],
       "necessite_schema": false
     },
     {
       "numero": 4,
-      "type": "Sujet_Examen",
-      "titre": "Dissertation historique",
-      "enonce": "Sujet : 'L'histoire des civilisations est celle d'un dialogue permanent et non d'un choc inévitable.' Discutez cette affirmation à la lumière de l'histoire africaine et mondiale.",
+      "type": "Approfondissement",
+      "titre": "Choc des civilisations ou dialogue des cultures ?",
+      "enonce": "Comparez la thèse du « choc des civilisations » (Samuel Huntington) à la vision humaniste du « rendez-vous du donner et du recevoir » (Léopold Sédar Senghor) en vous appuyant sur des exemples historiques.",
       "corrige_etapes": [
-        "Compréhension du sujet : Discuter l'opposition entre la thèse du 'choc des civilisations' (Samuel Huntington) et celle du métissage et des échanges pacifiques ou féconds.",
-        "Première partie (Thèse) : Montrer que les civilisations se construisent par les contacts, le commerce, les influences croisées (ex: influences arabo-islamiques en Afrique de l'Ouest, apports de l'emprunt technique).",
-        "Deuxième partie (Antithèse) : Reconnaître les périodes de ruptures violentes, de dominations impérialistes, de guerres de conquêtes et de colonisation destructrices de patrimoines.",
-        "Troisième partie (Synthèse) : Conclure sur la nécessité contemporaine de promouvoir le dialogue interculturel et la paix face aux replis identitaires."
+        "La thèse du choc (Huntington, 1993) : postule qu’après la Guerre froide, les conflits majeurs opposeront de grands blocs civilisationnels aux identités religieuses et culturelles jugées incompatibles.",
+        "Limites historiques de cette thèse : elle oublie que les conflits les plus meurtriers ont souvent eu lieu à l’intérieur d’une même aire civilisationnelle (guerres européennes de 1914 et 1939, guerres interarabes) et fige les cultures comme des blocs homogènes.",
+        "La vision du dialogue (Senghor, Lévi-Strauss) : montre que les civilisations s’enrichissent mutuellement par l’échange (apport des savants arabes et africains à la Renaissance européenne, métissage culturel au Sénégal, contribution mondiale de l’art négro-africain au cubisme).",
+        "Conclusion nuancée : les tensions existent lorsqu’un groupe cherche à dominer l’autre, mais l’histoire longue prouve que le métissage et le dialogue sont les véritables moteurs du progrès humain."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "Dissertation type BAC Sénégal — Existe-t-il des civilisations supérieures ?",
+      "enonce": "Sujet : « Les progrès techniques suffisent-ils à définir une civilisation et à établir une hiérarchie entre les civilisations ? » Vous répondrez à cette question dans une dissertation historique argumentée.",
+      "corrige_etapes": [
+        "Introduction : Amorce sur le paradoxe contemporain où la puissance technologique est souvent confondue avec le degré de civilisation. Définition des termes (progrès technique, civilisation au pluriel selon Braudel). Problématique : Si la maîtrise technique constitue une composante importante d’une civilisation, peut-elle à elle seule en épuiser la définition et fonder une hiérarchie de valeur entre les peuples ? Annonce d’un plan dialectique en trois parties.",
+        "I. La tentation historique d’identifier progrès technique et supériorité civilisationnelle : A) La genèse du concept au singulier au XVIIIe-XIXe siècle et l’impact de la révolution industrielle européenne. B) L’instrumentalisation coloniale (« mission civilisatrice », opposition « civilisés / primitifs », négation de l’historicité africaine). C) Le rôle réel mais partiel des techniques dans l’épanouissement matériel d’une civilisation (métallurgie du fer, agriculture, architecture).",
+        "II. Les limites d’une définition purement technicienne de la civilisation : A) La richesse multidimensionnelle des civilisations selon Fernand Braudel (espace, société, économie, mentalités collectives, longue durée). B) Les dérives tragiques d’une technique sans humanisme (guerres totales du XXe siècle, armes de destruction massive, crise écologique). C) La grandeur non technicienne d’autres civilisations : cohésion sociale, spiritualité, droit coutumier et arts dans le monde négro-africain (Cheikh Anta Diop, Charte de Kouroukan Fouga).",
+        "III. Pour une approche plurielle et dialogique des civilisations : A) L’apport de Claude Lévi-Strauss (Race et Histoire) : toute civilisation est le fruit d’emprunts cumulatifs et aucun peuple n’est supérieur par nature. B) La dynamique « défi et réponse » (Toynbee) : les avancées techniques se déplacent historiquement d’une aire à l’autre (Égypte ancienne, Chine, monde arabo-musulman, Europe, Asie). C) L’idéal de la « Civilisation de l’Universel » (Senghor) alliant enracinement identitaire et ouverture au dialogue des savoirs.",
+        "Conclusion : Synthèse réfutant toute hiérarchie intrinsèque fondée sur la seule technique. Ouverture sur les enjeux du XXIe siècle (intelligence artificielle, transition écologique) où le dialogue entre savoirs techniques et sagesses humanistes est vital."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Commentaire de texte historique type BAC Sénégal — Claude Lévi-Strauss, Race et Histoire (1952)",
+      "enonce": "Texte : « L’attitude la plus ancienne, et qui repose sans doute sur des fondements psychologiques solides puisqu’elle tend à réapparaître chez chacun de nous quand nous sommes placés dans une situation inattendue, consiste à répudier purement et simplement les formes culturelles : morales, religieuses, sociales, esthétiques, qui sont les plus éloignées de celles auxquelles nous nous identifions. [...] En refusant l’humanité à ceux qui apparaissent comme les plus \"sauvages\" ou \"barbares\" de ses représentants, on ne fait que leur emprunter une de leurs attitudes typiques. Le barbare, c’est d’abord l’homme qui croit à la barbarie. » (Claude Lévi-Strauss, Race et Histoire, UNESCO, 1952).\nConsignes : 1) Présentez l’auteur, l’œuvre et le contexte historique de sa publication. 2) Expliquez le phénomène psychologique et historique décrit par l’auteur dans le premier paragraphe. 3) Commentez la formule finale : « Le barbare, c’est d’abord l’homme qui croit à la barbarie », en la reliant à l’histoire coloniale et à l’étude des civilisations.",
+      "corrige_etapes": [
+        "1. Présentation et contexte : Extrait de Race et Histoire, essai publié en 1952 par l’anthropologue français Claude Lévi-Strauss (1908-2009) à la demande de l’UNESCO. Le contexte est celui de l’après-Seconde Guerre mondiale : après les horreurs du racisme nazi (Shoah) et alors que montent les luttes anticoloniales en Asie et en Afrique, l’ONU et l’UNESCO mobilisent la science pour combattre les préjugés raciaux.",
+        "2. Analyse du phénomène décrit : Lévi-Strauss définit ici l’ethnocentrisme : le réflexe universel qui pousse tout groupe humain à considérer ses propres normes morales, religieuses, sociales et esthétiques comme la seule norme humaine valable, et à rejeter les autres cultures comme anormales ou inférieures.",
+        "3. Commentaire de la formule finale : La phrase opère un renversement critique brillant : traiter autrui de « barbare » ou de « primitif » pour lui nier son humanité est précisément le comble de la barbarie intellectuelle et morale. Sur le plan historique, elle condamne directement le discours colonial qui qualifiait les peuples africains de « sauvages » pour justifier la traite, la conquête et l’exploitation. En lien avec Cheikh Anta Diop et Senghor, elle fonde la démarche moderne de l’étude des civilisations : reconnaître l’égale dignité de toutes les cultures et la fécondité de leur diversité."
       ],
       "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "Quel auteur a popularisé l'idée de la pluralité des civilisations en étudiant leur morphologie et leur cycle vital ?",
+      "question": "À quelle époque le mot « civilisation » apparaît-il en français au singulier pour désigner le progrès de l’humanité ?",
       "options": [
-        "Adolf Hitler",
-        "Arnold Toynbee",
-        "Karl Marx",
-        "Max Weber"
+        "Au Moyen Âge (XIIe siècle)",
+        "Au siècle des Lumières (milieu du XVIIIe siècle)",
+        "Après la Seconde Guerre mondiale (1945)",
+        "Lors de la chute du mur de Berlin (1989)"
       ],
       "correctIndex": 1,
-      "explanation": "Arnold Toynbee, dans son monumental 'Study of History', analyse l'histoire à travers l'étude comparative de plusieurs grandes civilisations."
+      "explanation": "Le terme est forgé au milieu du XVIIIe siècle (Mirabeau, 1756) dans le contexte philosophique des Lumières."
     },
     {
-      "question": "Que signifie rejeter l'ethnocentrisme en histoire des civilisations ?",
+      "question": "Quelle conception fautive du XIXe siècle a servi à justifier la colonisation européenne ?",
       "options": [
-        "Considérer sa propre culture comme supérieure à toutes les autres",
-        "Refuser de juger les autres civilisations à l'aune des critères exclusifs de sa propre culture",
-        "Prôner l'uniformisation culturelle mondiale",
-        "Ignorer l'histoire des peuples sans écriture"
+        "Le relativisme culturel",
+        "L’ethnocentrisme opposant « peuples civilisés » et « peuples primitifs »",
+        "La grille braudélienne de la longue durée",
+        "Le dialogue des cultures"
       ],
       "correctIndex": 1,
-      "explanation": "L'ethnocentrisme consiste à ériger les normes de sa propre société en étalon universel. Le rejeter implique de comprendre chaque civilisation selon ses propres valeurs."
+      "explanation": "L’identification de la Civilisation (au singulier) au seul modèle européen a légitimé le discours de la « mission civilisatrice »."
     },
     {
-      "question": "Quelle distinction principale fait-on généralement entre culture et civilisation ?",
+      "question": "Dans la définition de Fernand Braudel, quelle dimension temporelle caractérise fondamentalement une civilisation ?",
       "options": [
-        "La culture concerne l'art et l'esprit, tandis que la civilisation englobe aussi l'organisation matérielle, technique et institutionnelle.",
-        "Il n'y a strictement aucune différence entre les deux termes.",
-        "La civilisation est uniquement artistique, la culture est politique.",
-        "La civilisation ne concerne que les pays industrialisés."
-      ],
-      "correctIndex": 0,
-      "explanation": "La civilisation est un concept plus englobant qui intègre les structures socio-politiques et techniques en plus des productions culturelles."
-    },
-    {
-      "question": "Quel concept léopoldien illustre l'idée que les cultures doivent s'enrichir mutuellement sans s'annihiler ?",
-      "options": [
-        "L'assimilation coloniale",
-        "Le repli identitaire",
-        "Le rendez-vous du donner et du recevoir",
-        "La table rase"
+        "L’événement quotidien",
+        "La conjoncture électorale",
+        "La longue durée",
+        "L’instantané médiatique"
       ],
       "correctIndex": 2,
-      "explanation": "Le 'rendez-vous du donner et du recevoir' est la formule consacrée par Léopold Sédar Senghor pour définir un humanisme du métissage."
+      "explanation": "Selon Braudel, les civilisations sont des réalités de longue durée qui survivent aux changements politiques et aux crises passagères."
     },
     {
-      "question": "Lequel de ces éléments ne constitue PAS une composante fondamentale d'une civilisation ?",
+      "question": "Laquelle de ces propositions ne fait PAS partie des quatre composantes de la civilisation selon Fernand Braudel ?",
       "options": [
-        "L'espace géographique et le milieu naturel",
-        "La pureté biologique de la population",
-        "La langue et les systèmes de communication",
-        "Les croyances et les systèmes de valeurs"
+        "L’espace géographique",
+        "La société",
+        "Les mentalités collectives",
+        "La pureté génétique"
       ],
-      "correctIndex": 1,
-      "explanation": "La science historique moderne rejette catégoriquement tout lien entre race biologique et civilisation. La pureté biologique est un mythe sans fondement scientifique."
+      "correctIndex": 3,
+      "explanation": "Braudel définit la civilisation comme espace, société, économie et mentalité collective — jamais en termes raciaux ou génétiques."
     },
     {
-      "question": "Comment qualifie-t-on la vision de l'histoire qui classe les sociétés humaines sur une ligne droite allant du 'primitif' au 'civilisé' ?",
+      "question": "Quelle est la principale différence entre « culture » et « civilisation » en sciences humaines ?",
       "options": [
-        "Une vision cyclique",
-        "Une vision unilinéaire et eurocentriste",
-        "Une vision matérialiste dialectique",
-        "Une vision existentialiste"
+        "La culture concerne uniquement les arts, la civilisation uniquement l’armée",
+        "La civilisation englobe à grande échelle plusieurs cultures apparentées ainsi que leurs structures économiques, techniques et institutionnelles",
+        "Les deux termes sont strictement opposés et incompatibles",
+        "Seules les sociétés européennes possèdent une civilisation"
       ],
       "correctIndex": 1,
-      "explanation": "Cette vision unilinéaire et eurocentriste a longtemps justifié les entreprises coloniales en prétendant apporter la 'lumière' aux peuples jugés arriérés."
+      "explanation": "Une grande civilisation (comme le monde négro-africain) fédère une multitude de cultures locales dans une aire et une durée vastes."
+    },
+    {
+      "question": "Dans quel ouvrage célèbre de 1952 Claude Lévi-Strauss combat-il l’ethnocentrisme et le racisme scientifique ?",
+      "options": [
+        "Nations nègres et culture",
+        "Race et Histoire",
+        "Grammaire des civilisations",
+        "Le Choc des civilisations"
+      ],
+      "correctIndex": 1,
+      "explanation": "Écrit pour l’UNESCO en 1952, Race et Histoire démontre que le progrès naît de la diversité et des échanges entre cultures."
+    },
+    {
+      "question": "Quel historien britannique analyse l’essor et le déclin des civilisations à travers le mécanisme de « défi et réponse » ?",
+      "options": [
+        "Arnold Toynbee",
+        "Jules Ferry",
+        "Arthur de Gobineau",
+        "Samuel Huntington"
+      ],
+      "correctIndex": 0,
+      "explanation": "Dans A Study of History, Arnold Toynbee montre qu’une civilisation progresse en apportant des réponses créatrices aux défis de son milieu et de son temps."
+    },
+    {
+      "question": "Quelle thèse majeure Cheikh Anta Diop défend-il dans Nations nègres et culture (1954) ?",
+      "options": [
+        "L’Afrique subsaharienne n’a pas d’histoire avant le XVe siècle",
+        "L’Égypte pharaonique est une civilisation profondément ancrée dans le monde négro-africain",
+        "Les langues africaines ne peuvent pas exprimer la science",
+        "La colonisation a créé les premières villes africaines"
+      ],
+      "correctIndex": 1,
+      "explanation": "Cheikh Anta Diop démontre les liens historiques, culturels et linguistiques entre l’Égypte ancienne et le reste de l’Afrique noire."
+    },
+    {
+      "question": "Comment appelle-t-on le processus d’échanges et de transformations réciproques résultant du contact prolongé entre deux cultures ?",
+      "options": [
+        "L’isolement",
+        "L’acculturation",
+        "La ségrégation",
+        "L’autarcie"
+      ],
+      "correctIndex": 1,
+      "explanation": "L’acculturation désigne les modifications culturelles mutuelles produites par la rencontre durable entre sociétés différentes."
+    },
+    {
+      "question": "Quelle expression célèbre Léopold Sédar Senghor utilise-t-il pour définir le dialogue fécond entre les civilisations ?",
+      "options": [
+        "Le choc des civilisations",
+        "Le rendez-vous du donner et du recevoir",
+        "La fin de l’Histoire",
+        "La lutte des classes"
+      ],
+      "correctIndex": 1,
+      "explanation": "Senghor appelle chaque peuple à apporter sa contribution originale à la « Civilisation de l’Universel »."
+    },
+    {
+      "question": "Que désigne le terme « syncrétisme » dans l’étude des civilisations ?",
+      "options": [
+        "Le rejet total de toute influence étrangère",
+        "La fusion créatrice d’éléments issus de traditions culturelles ou religieuses différentes",
+        "La disparition violente d’une langue",
+        "L’uniformisation économique mondiale"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le syncrétisme combine des apports variés en une synthèse originale vivante."
+    },
+    {
+      "question": "Pourquoi la thèse du « choc des civilisations » (Samuel Huntington, 1993) est-elle vivement critiquée par de nombreux historiens ?",
+      "options": [
+        "Parce qu’elle nie l’existence de l’Europe",
+        "Parce qu’elle fige les civilisations en blocs homogènes et oublie l’importance historique des échanges et des conflits intra-civilisationnels",
+        "Parce qu’elle date du XVIIIe siècle",
+        "Parce qu’elle défend le métissage culturel"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les historiens rappellent que les civilisations sont plurielles, évolutives et traversées d’échanges constants."
     }
   ],
   "fiche_memo": [
-    "Civilisation : Ensemble complexe de traits culturels, sociaux, politiques, techniques et spirituels partagés par un groupe sur une longue durée.",
-    "Refus de l'ethnocentrisme : Aucune civilisation n'est supérieure par nature à une autre.",
-    "Composantes clés : Espace géographique, histoire, langue, croyances, systèmes techniques et artistiques.",
-    "Métissage culturel : Les civilisations se développent par le contact, l'échange et l'emprunt réciproque.",
-    "Donner et recevoir : Concept de Léopold Sédar Senghor prônant un humanisme universel fondé sur le dialogue des cultures.",
-    "Rejet du darwinisme social : La différence de niveau technique à un moment donné ne prouve pas une supériorité humaine intrinsèque."
+    "Étymologie : « Civilisation » vient du latin civis (citoyen) / civitas (cité) ; né au singulier au XVIIIe siècle (Lumières), il est passé au pluriel au XXe siècle pour rejeter l’ethnocentrisme.",
+    "Culture vs Civilisation : la culture renvoie à un groupe particulier (langue, coutumes, arts) ; la civilisation est un vaste ensemble spatial et temporel fédérant plusieurs cultures et leurs structures matérielles.",
+    "Grille de Fernand Braudel (1963) : une civilisation est à la fois un espace, une société, une économie et une mentalité collective inscrits dans la longue durée.",
+    "Critique de l’ethnocentrisme : Claude Lévi-Strauss (Race et Histoire, 1952) démontre qu’il n’existe pas de hiérarchie raciale et que « le barbare, c’est d’abord l’homme qui croit à la barbarie ».",
+    "Apport de Cheikh Anta Diop (Nations nègres et culture, 1954) : réhabilitation scientifique des civilisations négro-africaines, unité culturelle africaine et rôle de la mémoire historique et linguistique.",
+    "Vie des civilisations (Arnold Toynbee) : elles évoluent selon une dynamique de « défi et réponse » et se nourrissent d’échanges, d’acculturation et de syncrétisme.",
+    "Dialogue des cultures (Léopold Sédar Senghor) : refus du repli identitaire au profit du « rendez-vous du donner et du recevoir » bâtissant la Civilisation de l’Universel."
   ],
   "lexique": [
     {
       "terme": "Civilisation",
-      "definition": "Ensemble des caractères communs aux sociétés d'une aire géographique ou d'une époque, englobant institutions, techniques, arts et valeurs."
+      "definition": "Ensemble cohérent et durable de traits spatiaux, sociaux, économiques, techniques, artistiques et spirituels partagés par une grande aire humaine dans la longue durée."
+    },
+    {
+      "terme": "Culture",
+      "definition": "Ensemble des savoirs, croyances, langues, pratiques sociales et expressions artistiques propres à un groupe humain particulier."
     },
     {
       "terme": "Ethnocentrisme",
-      "definition": "Tendance à privilégier et à prendre pour norme le groupe ethnique auquel on appartient, en jugeant les autres cultures selon ces critères."
+      "definition": "Tendance à évaluer les autres sociétés à partir des seules valeurs de sa propre culture, conduisant souvent à les juger inférieures."
     },
     {
-      "terme": "Métissage culturel",
-      "definition": "Processus par lequel deux ou plusieurs cultures en contact s'influencent mutuellement pour donner naissance à de nouvelles formes originales."
+      "terme": "Relativisme culturel",
+      "definition": "Démarche scientifique consistant à étudier chaque culture selon sa propre cohérence interne, sans préjugé hiérarchique."
     },
     {
-      "terme": "Anthropologie",
-      "definition": "Science humaine qui étudie l'homme et les groupes humains sous tous leurs aspects, notamment culturels et sociaux."
+      "terme": "Longue durée",
+      "definition": "Concept de Fernand Braudel désignant les structures profondes (géographie, mentalités, langues) qui évoluent très lentement sur plusieurs siècles."
     },
     {
-      "terme": "Universel",
-      "definition": "Qui s'applique à l'ensemble des êtres humains, par opposition au particulier ou au strictement culturel."
+      "terme": "Acculturation",
+      "definition": "Processus d’emprunts et de transformations réciproques qui se produit lorsque deux civilisations entrent en contact prolongé."
     },
     {
-      "terme": "Tradition orale",
-      "definition": "Mode de transmission des connaissances, de l'histoire et des valeurs d'une génération à une autre par la parole."
+      "terme": "Syncrétisme",
+      "definition": "Synthèse originale combinant des éléments issus de traditions culturelles ou spirituelles différentes."
+    },
+    {
+      "terme": "Déculturation",
+      "definition": "Processus d’effacement ou de destruction des repères culturels d’une société soumise à une domination extérieure."
+    },
+    {
+      "terme": "Civilisation de l’Universel",
+      "definition": "Concept humaniste formulé par Léopold Sédar Senghor désignant une humanité enrichie par l’apport spécifique de chaque culture (« donner et recevoir »)."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Concept",
+      "front": "Pourquoi les historiens parlent-ils aujourd’hui « des civilisations » au pluriel plutôt que de « la Civilisation » au singulier ?",
+      "back": "Pour rompre avec l’ethnocentrisme colonial du XIXe siècle qui identifiait la civilisation au seul modèle européen et classait les autres peuples comme « primitifs »."
+    },
+    {
+      "tag": "Braudel",
+      "front": "Quelles sont les quatre composantes d’une civilisation selon Fernand Braudel ?",
+      "back": "Un espace géographique, une société, une économie et une mentalité collective, le tout inscrit dans la longue durée."
+    },
+    {
+      "tag": "Nuance",
+      "front": "Comment distinguer « culture » et « civilisation » dans une copie de BAC ?",
+      "back": "La culture concerne un groupe particulier (usages, langue, arts) ; la civilisation englobe plusieurs cultures apparentées ainsi que leurs infrastructures matérielles et institutionnelles sur une vaste aire."
+    },
+    {
+      "tag": "Cheikh Anta Diop",
+      "front": "Quel est l’apport majeur de Cheikh Anta Diop à l’étude des civilisations ?",
+      "back": "Il démontre scientifiquement (archéologie, linguistique, C14) l’antériorité et l’unité culturelle des civilisations négro-africaines, ainsi que le lien profond avec l’Égypte pharaonique."
+    },
+    {
+      "tag": "Lévi-Strauss",
+      "front": "Que signifie la formule de Claude Lévi-Strauss : « Le barbare, c’est d’abord l’homme qui croit à la barbarie » ?",
+      "back": "Nier l’humanité ou la dignité d’une autre culture au nom de sa prétendue supériorité constitue l’attitude ethnocentrique par excellence."
+    },
+    {
+      "tag": "Dialogue",
+      "front": "Que recouvre le « rendez-vous du donner et du recevoir » chez Léopold Sédar Senghor ?",
+      "back": "L’idée que chaque civilisation doit s’enraciner dans ses valeurs propres tout en s’ouvrant aux apports extérieurs pour enrichir la Civilisation de l’Universel."
     }
   ],
   "metadata_future": {
     "wolof_pret": false
-  },
-  "partie": "Programme officiel",
-  "resume_court": "Ce chapitre explore la notion complexe de civilisation, en la distinguant de la simple culture ou du progrès technique, tout en déconstruisant les préjugés hiérarchiques issus de l'eurocentrisme."
+  }
 }

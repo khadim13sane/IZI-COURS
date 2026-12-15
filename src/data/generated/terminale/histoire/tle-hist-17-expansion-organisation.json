@@ -6,79 +6,140 @@
   "numero_chapitre": 17,
   "titre_chapitre": "Expansion et organisation du monde musulman",
   "duree_heures": 4,
+  "partie": "Partie IV — Étude des civilisations : la civilisation musulmane",
+  "resume_court": "Ce chapitre retrace l’expansion fulgurante du monde musulman du VIIe au XIIIe siècle — des Califes Rachidun aux Omeyyades de Damas puis aux Abbassides de Bagdad, sans oublier Al-Andalus et les Fatimides —, analyse l’organisation administrative, fiscale et juridique de l’État califal (dont le statut des dhimmis) et étudie les modalités pacifiques de l’islamisation de l’Afrique de l’Ouest.",
   "objectifs_pedagogiques": [
-    "Retracer les grandes phases de l'expansion territoriale du VIIe au VIIIe siècle et analyser ses causes profondes.",
-    "Comparer l'évolution des trois grandes périodes politiques fondatrices : les califes Rachidun, les Omeyyades de Damas et les Abbassides de Bagdad.",
-    "Examiner l'appareil administratif califal et expliciter le statut juridique et social des 'gens du Livre' (dhimmis)."
+    "Retracer les grandes étapes de l’expansion territoriale du Dar al-Islam (VIIe-VIIIe siècles) et expliquer ses facteurs religieux, militaires, économiques et géopolitiques.",
+    "Comparer les modèles politiques et les apports respectifs des Califes Rachidun, des Omeyyades de Damas et des Abbassides de Bagdad.",
+    "Expliquer la fragmentation politique du Xe siècle (califats rivaux de Bagdad, Cordoue/Al-Andalus et Le Caire/Fatimides) jusqu’à la chute de Bagdad en 1258.",
+    "Décrire l’appareil politico-administratif et fiscal califal ainsi que le statut juridique des « Gens du Livre » (dhimmis).",
+    "Analyser les voies spécifiques, pacifiques et marchandes de l’islamisation en Afrique de l’Ouest (Tekrour, Ghana, Mali, Songhaï)."
   ],
   "prerequis": [
-    "Connaissance sommaire de la péninsule arabique avant l'islam.",
-    "Notions de base sur la naissance de l'islam au Hijaz avec le prophète Mahomet.",
-    "Compréhension des grands empires riverains de la Méditerranée au VIIe siècle (Byzantin et Sassanide)."
+    "Connaissance de la naissance de l’islam et de l’unification de l’Arabie à la mort du Prophète en 632.",
+    "Repères sur les Empires byzantin et perse sassanide au VIIe siècle.",
+    "Notions sur le commerce transsaharien et les grands empires ouest-africains médiévaux."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Comment appelle-t-on les quatre premiers successeurs du Prophète Mouhammad (PSL) entre 632 et 661 ?",
+      "options": [
+        "Les Califes omeyyades",
+        "Les Califes Rachidun (« bien guidés »)",
+        "Les Sultans ottomans",
+        "Les Imams fatimides"
+      ],
+      "correctIndex": 1,
+      "explanation": "Abou Bakr, Omar ibn al-Khattab, Othmân ibn Affân et Ali ibn Abi Talib sont désignés par la tradition sunnite comme les quatre califes Rachidun (632-661)."
+    },
+    {
+      "question": "Quelle dynastie a déplacé la capitale du califat à Damas et instauré le principe dynastique héréditaire en 661 ?",
+      "options": [
+        "Les Abbassides",
+        "Les Fatimides",
+        "Les Omeyyades",
+        "Les Almohades"
+      ],
+      "correctIndex": 2,
+      "explanation": "Mu’awiya fonda la dynastie des Omeyyades en 661, installa la capitale à Damas et transforma le califat électif en monarchie héréditaire."
+    },
+    {
+      "question": "Quel statut juridique protégeait les chrétiens et les juifs vivant dans l’Empire musulman moyennant un impôt de capitation (jizya) ?",
+      "options": [
+        "Le statut de Mawali",
+        "Le statut de Dhimmi",
+        "Le statut de Kharidjite",
+        "Le statut de Vizir"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les dhimmis (« protégés ») conservaient leur liberté de culte, leurs biens et leurs tribunaux communautaires en échange du paiement de la jizya et de la loyauté envers l’État."
+    }
   ],
   "sections": [
     {
-      "titre": "1. Les grandes phases de l'expansion territoriale et ses dynamiques (VIIe-VIIIe siècles)",
+      "titre": "1. Les Califes Rachidun (632–661) : conquêtes fondatrices et première crise politique",
       "explication_complete": [
-        "L'expansion fulgurante du monde musulman constitue l'un des retournements géopolitiques majeurs du haut Moyen Âge. À la mort du Prophète en 632, l'islam est confiné à la péninsule arabique. En l'espace d'un siècle, sous l'impulsion des premiers califes et des dynasties omeyyades, le nouvel État islamique se déploie de l'océan Atlantique aux frontières de l'Inde et de la Chine.",
-        "Cette expansion ne saurait être réduite à une simple irruption militaire aveugle. Elle s'explique par la conjonction de facteurs religieux (l'appel au djihad comme devoir d'extension de la umma), économiques (la recherche de nouvelles terres cultivables et de routes commerciales) et politiques. Face à l'expansion, les empires voisins, l'Empire byzantin et l'Empire perse sassanide, sont militairement épuisés par des décennies de guerres fratricides.",
-        "La première phase correspond aux conquêtes des califes dits 'bien guidés' ou Rachidun (632-661). Les armées musulmanes s'emparent de la Syrie, de la Palestine, de l'Égypte et de l'ensemble de l'Empire perse sassanide. La seconde phase, menée par les Omeyyades (661-750), voit l'avancée se poursuivre en Afrique du Nord, dans la péninsule Ibérique (711) et en Asie centrale jusqu'aux rives de l'Indus.",
-        "L'intégration de ces territoires immenses pose immédiatement la question de leur administration et de leur gouvernance. Les conquérants arabes doivent composer avec des populations indigènes majoritairement chrétiennes, juives ou zoroastriennes, tout en instaurant un ordre nouveau centré sur la loi islamique et la centralité du pouvoir arabo-musulman."
+        "À la mort du Prophète Mouhammad (PSL) en juin 632, la Oumma affronte le défi inédit de sa succession politique. Quatre compagnons proches, choisis par consultation (shura) ou désignation, gouvernent successivement depuis Médine (puis Koufa sous Ali) : ce sont les Califes Rachidun (« bien guidés »), à savoir Abou Bakr (632-634), Omar ibn al-Khattab (634-644), Othmân ibn Affân (644-656) et Ali ibn Abi Talib (656-661). Après avoir consolidé l’unité de la péninsule Arabique lors des guerres de la Ridda (apostasie et refus de l’impôt), Abou Bakr puis surtout Omar lancent une expansion hors d’Arabie d’une rapidité stupéfiante.",
+        "En une décennie, les armées musulmanes — mobiles, disciplinées et portées par une forte cohésion morale — profitent de l’épuisement militaire et financier de deux empires rivaux affaiblis par des décennies de guerres incessantes : Byzance et la Perse sassanide. Elles écrasent les Byzantins à la bataille de Yarmouk (636), ouvrant la Syrie et la Palestine (prise pacifique de Jérusalem en 638), puis anéantissent les Perses sassanides à Qadisiyya (637) et Nihavand (642), intégrant l’Irak et l’Iran. Entre 640 et 642, le général Amr ibn al-As conquiert l’Égypte, grenier à blé de la Méditerranée, où il fonde la ville-camp de Fostat (futur Le Caire).",
+        "Loin d’être destructrice, cette conquête s’appuie sur un pragmatisme administratif remarquable inauguré par le calife Omar. Les conquérants créent des villes-camps (amsar) comme Koufa, Bassora et Fostat pour éviter l’accaparement des terres paysannes, instituent un registre des soldes et pensions (diwan), maintiennent en place les cadres administratifs locaux (grecs et persans) et garantissent la sécurité des populations chrétiennes, juives et zoroastriennes, souvent lassées des lourds impôts et persécutions religieuses byzantines.",
+        "Cependant, la gestion d’un empire devenu gigantesque suscite des tensions politiques et claniques. Sous le califat d’Othmân, accusé par ses opposants de favoriser son clan omeyyade, une révolte éclate et conduit à son assassinat en 656. L’accession d’Ali, cousin et gendre du Prophète, ouvre la « Grande Fitna » (première guerre civile musulmane) : il affronte le gouverneur de Syrie Mu’awiya lors de la bataille de Siffin (657). L’arbitrage qui suit provoque la sécession des Kharidjites, dont l’un assassine Ali à Koufa en 661, ouvrant l’ère dynastique."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "Facteurs structurants de l'expansion",
-          "contenu": "L'expansion arabo-musulmane repose sur trois piliers indissociables : la cohésion idéologique et religieuse portée par l'islam, la supériorité tactique de la cavalerie légère dans les zones arides et semi-arides, et enfin la lassitude des populations locales face aux persécutions fiscales et religieuses de Byzance et de Ctésiphon.",
-          "conclusion": "La conquête militaire est rapidement relayée par une administration pragmatique qui favorise l'assimilation progressive des élites locales."
+          "titre": "Expliquer la rapidité des conquêtes arabo-musulmanes",
+          "contenu": "Le succès fulgurant des conquêtes du VIIe siècle tient à la conjonction de quatre facteurs : la cohésion idéologique de la Oumma, la maîtrise tactique de la cavalerie légère, l’épuisement réciproque de Byzance et des Sassanides, et l’accueil pragmatique de populations locales fiscalement écrasées."
         },
         {
           "type": "ATTENTION",
-          "titre": "Idée reçue sur l'islamisation par l'épée",
-          "contenu": "Il ne faut pas commettre l'anachronisme d'assimiler conquête militaire et conversion religieuse immédiate. Durant les premiers siècles de l'expansion, la grande majorité des populations conquises (chrétiens, juifs, zoroastriens) est restée fidèle à ses croyances moyennant le paiement d'un impôt spécifique, l'islamisation de la masse des sujets ayant été un processus lent et progressif étalé sur plusieurs siècles.",
-          "conclusion": "L'expansion territoriale est d'abord politique, fiscale et militaire avant d'être religieuse à grande échelle."
+          "titre": "Ne pas confondre conquête politique et islamisation immédiate",
+          "contenu": "Les conquêtes militaires des VIIe et VIIIe siècles établissent la souveraineté politique musulmane, mais n’imposent pas de conversions forcées massives : l’islamisation majoritaire de l’Égypte, de la Syrie ou de l’Iran fut un processus lent s’étalant sur deux à trois siècles."
         }
       ],
       "formules": []
     },
     {
-      "titre": "2. Évolution politique : des Rachidun aux Abbassides en passant par les Omeyyades",
+      "titre": "2. L’Empire omeyyade de Damas (661–750) : monarchie arabe et apogée territorial",
       "explication_complete": [
-        "L'organisation politique du monde musulman connaît trois grandes mutations institutionnelles successives qui reflètent le déplacement progressif du centre de gravité de l'empire et les tensions liées à la succession légitime du pouvoir.",
-        "La période des califes Rachidun (632-661), établis à Médine, se caractérise par un mode de désignation fondé sur la consultation (shura) et la proximité spirituelle avec le Prophète. Abu Bakr, Omar, Uthman et Ali incarnent un califat patriarcal et proche des traditions tribales arabes. Cependant, les divisions politiques et l'assassinat d'Uthman puis d'Ali débouchent sur la première grande fitna (guerre civile) et l'émergence du chiisme, qui conteste la légitimité des califes non issus de la descendance d'Ali.",
-        "En 661, Muawiya Ier s'empare du pouvoir et fonde la dynastie des Omeyyades. Il transfère la capitale à Damas en Syrie. Le califat perd son caractère électif pour devenir héréditaire et monarchique. L'administration s'arabisations et se bureaucratise. Les Omeyyades s'appuient sur l'aristocratie arabe syrienne, ce qui provoque des mécontentements croissants chez les musulmans non arabes (les mawali ou clients), notamment en Perse et en Irak.",
-        "En 750, une révolution menée par la famille des Abbassides renversa les Omeyyades. Les Abbassides déplacent la capitale à Bagdad, fondée en 762. Cette période marque l'apogée culturelle et scientifique de l'islam classique, mais aussi une profonde mutation politique : l'influence perse supplante l'hégémonie arabe, le pouvoir devient universel et théocratique, et l'empire commence à se fragmenter en sultanats et émirs autonomes dès le IXe siècle."
+        "En 661, Mu’awiya ibn Abi Soufyan fonde la dynastie des Omeyyades et opère deux mutations politiques décisives : il transfère la capitale de Médine à Damas, au cœur de la Syrie prospère et ouverte sur la Méditerranée, et transforme le califat électif en une monarchie héréditaire (en faisant reconnaître son fils Yazid comme successeur). L’État califal adopte désormais un faste impérial inspiré des traditions byzantines, symbolisé par des monuments prestigieux comme le Dôme du Rocher à Jérusalem (691) et la Grande Mosquée des Omeyyades à Damas.",
+        "Sous les Omeyyades, l’Empire musulman atteint son extension territoriale maximale, s’étendant de l’océan Atlantique jusqu’aux confins de l’Inde et de la Chine. À l’ouest, Oqba ibn Nafi fonde Kairouan en 670 en Ifriqiya (Tunisie actuelle) et achève la conquête du Maghreb malgré la farouche résistance berbère (Koceïla, la Kahina). En 711, le général berbère Tariq ibn Ziyad franchit le détroit de Gibraltar (Jabal Tariq) et conquiert presque toute la péninsule Ibérique, donnant naissance à Al-Andalus ; les raids au nord des Pyrénées sont finalement stoppés par Charles Martel à Poitiers en 732. À l’est, les armées omeyyades soumettent la Transoxiane (Boukhara, Samarcande) et la vallée de l’Indus (Sind) dès 711-712.",
+        "Pour unifier cet espace immense, le calife Abd al-Malik (685-705) entreprend une vaste réforme administrative et culturelle : il remplace le grec et le persan par la langue arabe dans les chancelleries officielles et frappe la première monnaie purement islamique (le dinar d’or et le dirham d’argent portant des versets coraniques), remplaçant les pièces byzantines et sassanides.",
+        "Malgré cette puissance, le régime omeyyade souffre d’une contradiction sociale majeure : il fonctionne comme un « royaume arabe » privilégiant l’aristocratie arabe syrienne au détriment des non-Arabes convertis à l’islam (les mawali, notamment Persans et Berbères), qui restent souvent soumis à des impôts discriminatoires et écartés des hauts postes. Conjuguée à l’opposition des chiites (marqués par le drame de Kerbala en 680) et des kharidjites, cette frustration alimente la révolution abbasside partie du Khorassan (Iran oriental), qui renverse les Omeyyades en 750."
       ],
       "encadres": [
         {
-          "type": "METHODE",
-          "titre": "Analyser une transition politique en dissertation historique",
-          "contenu": "Pour traiter de l'évolution politique du califat, il convient de structurer l'analyse autour de trois axes : le lieu du pouvoir (Médine, Damas, Bagdad), le mode de transmission du pouvoir (électif, héréditaire clanique, dynastique universaliste) et la composition sociologique de l'élite dirigeante (tribale arabe, aristocratie syrienne, coalition irako-perse).",
-          "conclusion": "Cette méthode permet d'éviter la simple énumération chronologique et d'expliquer les causes structurelles des ruptures."
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Les réformes unificatrices d’Abd al-Malik (685–705)",
+          "contenu": "En imposant l’arabe comme langue administrative unique et en créant le dinar d’or islamique épigraphique (sans effigie humaine), Abd al-Malik a doté l’empire d’une souveraineté monétaire et linguistique qui a survécu à la chute même des Omeyyades."
         },
         {
-          "type": "EXEMPLE_RESOLU",
-          "titre": "Comparaison Damas / Bagdad",
-          "contenu": "Sous les Omeyyades à Damas, l'État est tourné vers la Méditerranée et l'Afrique du Nord, dominé par une élite arabe. Sous les Abbassides à Bagdad, le regard se tourne vers l'Orient (Perse, Inde, Asie centrale), avec la création du vizirat et une structure administrative fortement inspirée des traditions sassanides.",
-          "conclusion": "Le passage de Damas à Bagdad symbolise l'acculturation de l'islam aux civilisations du Proche-Orient ancien."
+          "type": "METHODE",
+          "titre": "Comparer Omeyyades et Abbassides au Bac",
+          "contenu": "Opposez clairement : Omeyyades (661-750, capitale Damas, domination de l’aristocratie arabe, apogée des conquêtes territoriales) vs Abbassides (750-1258, capitale Bagdad, empire cosmopolite intégrant les Persans et non-Arabes, apogée culturel et scientifique)."
         }
       ],
       "formules": []
     },
     {
-      "titre": "3. Administration califale et statut des « gens du Livre » (dhimmis)",
+      "titre": "3. Les Abbassides de Bagdad (750–1258) et la fragmentation du monde musulman",
       "explication_complete": [
-        "Pour administrer un territoire aussi vaste, les califes mettent en place des institutions sophistiquées héritées pour partie des structures byzantines et perses. Le pouvoir central est incarné par le calife, commandeur des croyants, assisté par le vizir (premier ministre sous les Abbassides) et par différents secrétariats ou bureaux (diwan), chargés des finances, de la chancellerie, de l'armée et de la poste (barid).",
-        "La monnaie unique est créée sous Abd al-Malik (fin du VIIe siècle) avec le dinar d'or et le dirham d'argent, unifiant l'espace économique. L'arabe devient la langue officielle de l'administration dans tout l'empire, facilitant la centralisation.",
-        "Au sein de cette société impériale pluriethnique et multiconfessionnelle, la question de la gestion des non-musulmans est centrale. Les 'gens du Livre' (ahl al-kitab), c'est-à-dire les chrétiens, les juifs et les sabéens, bénéficient du statut de dhimmi (protégé). En contrepartie du paiement de l'impôt de capitation (la jizya) et de l'impôt foncier (le kharaj), ils obtiennent la liberté de culte, le droit de conserver leurs propres tribunaux pour les affaires civiles et la protection de leurs biens et de leurs vies par l'État musulman.",
-        "Ce système a permis une cohabitation pacifique séculaire, bien que les dhimmis fussent soumis à certaines restrictions juridiques et vestimentaires destinées à marquer la prépondérance de l'islam dans l'espace public."
+        "Issus d’Al-Abbas, oncle du Prophète, les Abbassides instaurent en 750 un califat universel et cosmopolite où l’égalité fiscale et politique est reconnue aux mawali non arabes, en particulier les Persans qui occupent les plus hautes fonctions de l’État (famille des vizirs Barmakides). En 762, le calife Al-Mansour fonde une nouvelle capitale circulaire sur le Tigre : Bagdad (« Madinat al-Salam », la Ville de la Paix), qui devient sous Haroun al-Rachid (786-809) et Al-Ma’mun (813-833) la métropole la plus peuplée, la plus riche et la plus savante du monde médiéval, carrefour du commerce entre l’océan Indien, la route de la Soie et la Méditerranée.",
+        "Si les conquêtes militaires se stabilisent (victoire de Talas en 751 contre la Chine Tang, permettant l’introduction du papier dans le monde musulman), l’immensité de l’empire rend le contrôle centralisé de plus en plus difficile dès le IXe-Xe siècle. L’unité politique du Dar al-Islam se brise alors durablement : au Xe siècle coexistent trois califats rivaux. À l’ouest, un prince omeyyade rescapé, Abd al-Rahman Ier, avait fondé un émirat indépendant à Cordoue dès 756 ; son descendant Abd al-Rahman III proclame le Califat de Cordoue en 929, faisant d’Al-Andalus un joyau de tolérance relative et de rayonnement scientifique.",
+        "Au Maghreb puis en Égypte, la dynastie chiite ismaélienne des Fatimides fonde un troisième califat concurrent, conquiert l’Égypte en 969 et bâtit Le Caire (Al-Qahira) ainsi que la célèbre mosquée-université Al-Azhar (970). Parallèlement, en Orient même, les califes abbassides de Bagdad perdent leur pouvoir militaire effectif au profit de dynasties régionales (Bouyides chiites puis sultans turcs seldjoukides sunnites au XIe siècle), ne conservant plus qu’une autorité spirituelle symbolique.",
+        "Aux XIe-XIIIe siècles, le monde musulman fragmenté subit deux chocs extérieurs majeurs : les Croisades lancées par l’Europe chrétienne (prise de Jérusalem en 1099, reconquise par Saladin en 1187) et surtout les invasions mongoles. En février 1258, les armées mongoles de Houlagou Khan prennent et saccagent Bagdad, exécutent le dernier calife abbasside Al-Musta’sim et détruisent ses bibliothèques. Si les Mamelouks d’Égypte arrêtent les Mongols à Aïn Jalout en 1260, la chute de Bagdad marque la fin définitive du califat universel médiéval."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "Le pacte de la dhimma",
-          "contenu": "Le statut de dhimmi est un contrat social et fiscal garantissant la sécurité des personnes et des biens des minorités monothéistes en échange de leur soumission politique à l'autorité musulmane et du paiement régulier des impôts discriminatoires mais protecteurs.",
-          "conclusion": "Ce système institutionnel a assuré la stabilité interne de l'empire face à sa grande diversité confessionnelle."
+          "titre": "Unité culturelle malgré la fragmentation politique",
+          "contenu": "À partir du Xe siècle, l’unité politique du monde musulman disparaît (trois califats rivaux : Bagdad, Cordoue, Le Caire), mais l’unité religieuse, linguistique (arabe savant), juridique et commerciale du Dar al-Islam demeure intacte et stimule même l’émulation entre capitales."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Ne pas confondre Al-Andalus omeyyade et califat abbasside",
+          "contenu": "Après la chute des Omeyyades à Damas en 750, la dynastie survit en Espagne musulmane (Al-Andalus) avec Cordoue comme capitale, indépendante de Bagdad dès 756 et érigée en califat rival en 929."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "4. Organisation de l’État, statut des dhimmis et islamisation de l’Afrique de l’Ouest",
+      "explication_complete": [
+        "L’administration de l’État musulman médiéval combine autorité religieuse et pragmatisme politique. À son sommet se trouve le Calife (« successeur » du Prophète, portant le titre d’Amir al-Mu’minin, Commandeur des croyants), garant de l’application de la loi et de la défense de la Oumma. À partir des Abbassides, il est secondé par un premier ministre, le Vizir, qui coordonne les bureaux administratifs (diwans : finances, armée, chancellerie). Dans les provinces, les gouverneurs (émirs ou walis) représentent le pouvoir central, tandis que les juges (cadis) rendent la justice selon le Fiqh, et qu’un réseau postal et de renseignement très efficace (le barid) relie Bagdad aux frontières.",
+        "Les finances impériales reposent sur une fiscalité codifiée : les musulmans s’acquittent de la Zakat (aumône légale), tandis que les terres conquises paient l’impôt foncier (kharaj). Quant aux populations non musulmanes appartenant aux « Gens du Livre » (Ahl al-Kitab : juifs, chrétiens, puis zoroastriens), elles bénéficient du statut de Dhimmi (« protégé ») : moyennant le paiement d’une capitation modérée (la jizya) dont sont exemptés femmes, enfants, vieillards et indigents, elles sont dispensées du service militaire, jouissent de la sécurité de leurs personnes et biens, pratiquent librement leur culte et gèrent leur statut personnel devant leurs propres tribunaux communautaires.",
+        "Contrairement à l’expansion militaire qui a caractérisé le Proche-Orient et le Maghreb, l’islamisation de l’Afrique de l’Ouest subsaharienne obéit à une dynamique originale, essentiellement pacifique, marchande et savante. Dès le VIIIe-XIe siècle, les caravanes transsahariennes transportant l’or du Soudan (Bambouk, Bouré) et le sel du Sahara (Taghaza) mettent en contact les commerçants arabo-berbères du Maghreb avec les royaumes du Sahel. Des quartiers musulmans s’établissent dans les capitales (comme Koumbi Saleh au Ghana), et les souverains apprécient les compétences des lettrés musulmans (écriture, comptabilité, diplomatie).",
+        "Au XIe siècle, le royaume du Tekrour (vallée du fleuve Sénégal) embrasse l’islam sous War Diaby, et l’influence des Almoravides accélère la diffusion du rite malikite. Entre le XIIIe et le XVIe siècle, l’islam devient la religion des élites et des grands réseaux marchands (Wangara, Dioula) dans les empires du Mali (Mansa Moussa) et du Songhaï (Askia Mohammed). Des métropoles intellectuelles africaines comme Tombouctou (université de Sankoré), Djenné, Walata — et plus tard les écoles sénégalaises de Pir et Coki — forment des générations de savants africains qui enracinent durablement l’islam dans les cultures ouest-africaines."
+      ],
+      "encadres": [
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Originalité de l’islamisation de l’Afrique de l’Ouest",
+          "contenu": "À la différence de la Syrie ou de l’Espagne conquises militairement, l’Afrique de l’Ouest s’est islamisée par le commerce transsaharien, l’exemple des lettrés africains (marabouts, savants de Tombouctou et du Tekrour) et les échanges diplomatiques, ce qui explique la profonde harmonie entre islam et cultures locales."
+        },
+        {
+          "type": "REGLE",
+          "titre": "Les quatre piliers institutionnels de l’État abbasside",
+          "contenu": "1) Le Calife (autorité suprême) ; 2) Le Vizir et les Diwans (administration centrale) ; 3) Les Émirs et Cadis (gouvernance et justice provinciales) ; 4) Le Barid (poste impériale) et la fiscalité codifiée (zakat, kharaj, jizya)."
         }
       ],
       "formules": []
@@ -88,162 +149,304 @@
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Chronologie et localisation des capitales du califat",
-      "enonce": "Identifiez les trois capitales successives du monde musulman entre 632 et 750, précisez la période historique correspondante pour chacune d'elles ainsi que la dynastie ou le groupe dirigeant associé.",
+      "titre": "Maîtriser les institutions et la fiscalité du monde musulman",
+      "enonce": "Définissez précisément les cinq notions suivantes : 1) Calife ; 2) Vizir ; 3) Cadi ; 4) Dhimmi ; 5) Mawali.",
       "corrige_etapes": [
-        "Première capitale : Médine (632-661), sous la période des califes Rachidun (ou 'bien guidés').",
-        "Deuxième capitale : Damas (661-750), sous la dynastie des Omeyyades.",
-        "Troisième capitale : Bagdad (fondée en 762), sous la dynastie des Abbassides.",
-        "Conclusion : Cette évolution géographique montre le glissement du centre de gravité politique du Hijaz vers le Levant puis vers la Mésopotamie."
+        "1) Calife : « successeur » politique du Prophète Mouhammad (PSL) et Commandeur des croyants, chargé de défendre la Oumma et de faire appliquer la loi islamique.",
+        "2) Vizir : premier ministre et chef de l’administration centrale à partir de l’époque abbasside, coordonnant les différents ministères (diwans).",
+        "3) Cadi : juge musulman nommé par le pouvoir pour rendre la justice civile et pénale conformément au Fiqh.",
+        "4) Dhimmi : statut juridique des « Gens du Livre » (juifs, chrétiens, zoroastriens) protégés par l’État musulman, jouissant de la liberté de culte moyennant l’impôt de capitation (jizya).",
+        "5) Mawali : musulmans non arabes (Persans, Berbères, etc.) convertis dans les terres conquises ; d’abord discriminés sous les Omeyyades, ils obtiennent l’égalité civique sous les Abbassides."
       ],
       "necessite_schema": false
     },
     {
       "numero": 2,
-      "type": "Approfondissement",
-      "titre": "L'administration et la centralisation abbasside",
-      "enonce": "Dans une analyse structurée, montrez en quoi l'avènement des Abbassides en 750 marque une rupture avec l'hégémonie arabo-centrée des Omeyyades en examinant l'organisation administrative et le rôle du vizirat.",
+      "type": "Application",
+      "titre": "Tableau chronologique des grandes phases politiques (632–1258)",
+      "enonce": "Pour chacune des périodes suivantes, indiquez les dates, la capitale principale et deux faits historiques majeurs : A) Califes Rachidun ; B) Omeyyades de Damas ; C) Abbassides de Bagdad ; D) Califat de Cordoue (Al-Andalus) ; E) Califat fatimide.",
       "corrige_etapes": [
-        "Introduction : Définir la révolution abbasside de 750 et poser la problématique de la rupture avec le modèle omeyyade.",
-        "Premier axe : Le transfert de la capitale à Bagdad et l'intégration des élites perses dans l'appareil d'État.",
-        "Deuxième axe : L'institutionnalisation du vizirat, fonction calquée sur les modèles perses sassanides où le vizir devient le véritable chef de l'administration.",
-        "Troisième axe : La réorganisation des bureaux administratifs (diwan) et la rationalisation de la fiscalité (séparation nette entre impôts fonciers et capitation).",
-        "Conclusion : Synthèse montrant l'émergence d'une civilisation islamique universaliste et cosmopolite."
+        "A) Califes Rachidun (632-661) — Capitale : Médine (puis Koufa). Faits majeurs : conquête de la Syrie (Yarmouk 636), de la Perse (Qadisiyya 637) et de l’Égypte (640-642) ; compilation officielle du Coran sous Othmân et Grande Fitna.",
+        "B) Omeyyades de Damas (661-750) — Capitale : Damas. Faits majeurs : dynastie héréditaire, conquête du Maghreb (Kairouan 670), de l’Espagne (711) et du Sind ; arabisation administrative et monnaie islamique sous Abd al-Malik.",
+        "C) Abbassides de Bagdad (750-1258) — Capitale : Bagdad (fondée en 762). Faits majeurs : intégration des non-Arabes, âge d’or sous Haroun al-Rachid et Al-Ma’mun, chute face aux Mongols en 1258.",
+        "D) Al-Andalus / Califat de Cordoue (émirat 756, califat 929-1031) — Capitale : Cordoue. Faits majeurs : survivance omeyyade en Espagne, proclamation du califat par Abd al-Rahman III, foyer intellectuel et architectural majeur.",
+        "E) Califat fatimide (909-1171) — Capitale : Mahdia puis Le Caire (969). Faits majeurs : califat chiite ismaélien rival de Bagdad, fondation du Caire et de l’université Al-Azhar (970)."
       ],
       "necessite_schema": false
     },
     {
       "numero": 3,
-      "type": "Sujet_Examen",
-      "titre": "Dissertation historique : Expansion et cohabitation confessionnelle",
-      "enonce": "Sujet : 'L'expansion du monde musulman (VIIe-VIIIe siècles) : conquêtes territoriales, mutations politiques et gestion de la diversité religieuse.' Rédigez l'introduction complète et le plan détaillé de cette composition historique adaptée aux exigences du baccalauréat.",
+      "type": "Approfondissement",
+      "titre": "Du califat arabe au califat cosmopolite : la révolution abbasside de 750",
+      "enonce": "Expliquez les causes du renversement des Omeyyades en 750 et montrez les transformations politiques, sociales et géographiques introduites par les Abbassides.",
       "corrige_etapes": [
-        "1. Amorce : L'irruption fulgurante des Arabes musulmans sur la scène internationale au VIIe siècle depuis la péninsule arabique.",
-        "2. Définition des termes : Expansion territoriale, califat (Rachidun, Omeyyades, Abbassides), dhimmi (gens du Livre).",
-        "3. Problématique : Comment l'expansion fulgurante de l'islam a-t-elle conduit à une profonde transformation des structures politiques du califat et à l'instauration d'un mode original de gestion des populations non musulmanes ?",
-        "4. Annonce du plan : I. Les dynamiques et les phases de l'expansion territoriale. II. Les mutations institutionnelles et politiques de Médine à Bagdad. III. La centralisation administrative et le statut des dhimmis."
+        "1) Les causes de la crise omeyyade : marginalisation fiscale et politique des musulmans non arabes (mawali), contestation chiite (traumatisme de Kerbala en 680) et kharidjite, rivalités entre tribus arabes et critique du luxe dynastique.",
+        "2) Le déplacement du centre de gravité : passage de Damas (tournée vers la Méditerranée byzantine) à Bagdad en Irak (fondée en 762), au cœur des influences persanes et des routes commerciales vers l’Asie.",
+        "3) L’égalité au sein de la Oumma : intégration pleine des Persans et autres non-Arabes dans l’administration (vizirs) et l’armée, transformant un « empire arabe » en un « empire musulman cosmopolite ».",
+        "4) Limite : l’immensité de l’empire et le recours ultérieur à des mercenaires turcs affaiblissent le pouvoir central, conduisant à la fragmentation politique dès le Xe siècle."
       ],
       "necessite_schema": false
     },
     {
       "numero": 4,
-      "type": "Application",
-      "titre": "Le statut juridique des dhimmis",
-      "enonce": "Expliquez les obligations et les droits des 'gens du Livre' (dhimmis) au sein de l'Empire musulman classique. En quoi ce statut garantissait-il la pérennité des minorités chrétiennes et juives ?",
+      "type": "Approfondissement",
+      "titre": "Les spécificités de l’islamisation de l’Afrique de l’Ouest",
+      "enonce": "En quoi la diffusion de l’islam en Afrique de l’Ouest (VIIIe-XVIe siècles) se distingue-t-elle des conquêtes militaires du Proche-Orient et de la péninsule Ibérique ?",
       "corrige_etapes": [
-        "Définition des dhimmis : Monothéistes bénéficiant du pacte de protection (chrétiens, juifs, sabéens).",
-        "Les droits reconnus : Liberté de culte, protection militaire et policière, autonomie judiciaire pour les affaires internes.",
-        "Les obligations fiscales : Paiement de la jizya (impôt de capitation) et du kharaj (impôt foncier).",
-        "Conclusion : Un compromis pragmatique garantissant la paix civile et la continuité des cultes dans un empire multiconfessionnel."
+        "1) Un vecteur pacifique et économique : alors que le Proche-Orient, le Maghreb et l’Espagne ont connu des conquêtes militaires directes, l’Afrique de l’Ouest a été touchée par les marchands transsahariens (or, sel, manuscrits) et les lettrés itinérants.",
+        "2) Une adhésion progressive des élites puis des peuples : conversion volontaire des souverains (War Diaby au Tekrour, empereurs du Mali et du Songhaï) séduits par le prestige diplomatique, l’écriture arabe et l’accès au monde méditerranéen.",
+        "3) L’émergence de pôles savants proprement africains : Tombouctou (Sankoré), Djenné, Walata, puis Pir et Coki au Sénégal, qui diffusent le droit malikite et forment des savants autochtones.",
+        "4) Une synthèse culturelle durable : respect des structures sociales africaines et coexistence prolongée avec les traditions locales avant l’approfondissement populaire par les confréries."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "Dissertation type BAC Sénégal : Expansion fulgurante et organisation du monde musulman (VIIe–XIIIe siècles)",
+      "enonce": "Sujet : « Comment expliquer la rapidité de l’expansion du monde musulman aux VIIe et VIIIe siècles, et par quels mécanismes politiques, administratifs et sociaux les califes ont-ils organisé et gouverné ce vaste empire jusqu’en 1258 ? »",
+      "corrige_etapes": [
+        "Introduction : 1) Amorce : En un siècle à peine après la mort du Prophète (632), un empire immense s’étend de l’Atlantique à l’Indus. 2) Problématique : Quels facteurs expliquent cette expansion exceptionnelle, comment l’État califal s’est-il structuré pour gouverner une mosaïque de peuples, et pourquoi son unité politique s’est-elle finalement fragmentée ? 3) Annonce du plan.",
+        "I. Une expansion fulgurante aux facteurs multiples (632–750) : A) Les deux grandes vagues : Rachidun (Syrie, Perse, Égypte) puis Omeyyades (Maghreb, Al-Andalus 711, Asie centrale, Indus). B) Les causes conjuguées : cohésion religieuse, supériorité tactique, épuisement de Byzance et des Sassanides, accueil pragmatique des populations locales ; mention de l’expansion pacifique ultérieure vers l’Afrique de l’Ouest.",
+        "II. Une organisation politique, administrative et sociale pragmatique : A) Évolution du pouvoir califal : du califat consultatif (Rachidun) à la monarchie arabe (Omeyyades, réformes d’Abd al-Malik) puis à l’empire cosmopolite (Abbassides de Bagdad, vizir, diwans, barid). B) Gestion de la diversité : maintien des cadres locaux, fiscalité codifiée (zakat, kharaj, jizya), statut protecteur des dhimmis et justice des cadis.",
+        "III. De la fragmentation politique au maintien de l’unité de civilisation (Xe–XIIIe siècles) : A) L’éclatement en trois califats rivaux (Bagdad, Cordoue en 929, Le Caire fatimide en 969) et les chocs extérieurs (Croisades, chute de Bagdad face aux Mongols en 1258). B) Persistance d’une unité culturelle, linguistique et commerciale rayonnant jusqu’au Sahel ouest-africain (Tekrour, Mali).",
+        "Conclusion : Bilan montrant que le succès durable du monde musulman tient moins à la force des armes qu’à sa capacité d’organisation administrative et d’intégration culturelle. Ouverture sur l’âge d’or scientifique et artistique né de cette prospérité."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Commentaire de texte historique type BAC Sénégal : Le traité de capitulation de Jérusalem (638)",
+      "enonce": "Texte : « Au nom de Dieu, le Clément, le Miséricordieux. Voici la sauvegarde (aman) qu’accorde le serviteur de Dieu, Omar, Commandeur des croyants, aux habitants de Jérusalem. Il leur garantit la sécurité pour leurs personnes, leurs biens, leurs églises et leurs croix [...]. Leurs églises ne seront ni occupées ni détruites ; rien ne sera retranché de leur enceinte ni de leurs biens. Ils ne seront pas contraints en matière de religion et nul d’entre eux ne subira de dommage. [...] Les habitants de Jérusalem paieront la jizya comme les habitants des autres villes. » (Chronique d’Al-Tabari, Xe siècle, rapportant le pacte de 638). Consigne : Commentez ce document en présentant son contexte historique, en analysant les principes du statut de dhimmi qui s’y expriment, puis en évaluant l’intérêt politique et historique de cette tolérance pragmatique pour l’expansion musulmane.",
+      "corrige_etapes": [
+        "Introduction : Présentation du texte (pacte de sauvegarde ou aman accordé en 638 par le deuxième calife Rachidun, Omar ibn al-Khattab, aux habitants chrétiens de Jérusalem, rapporté par le grand historien abbasside Al-Tabari). Contexte : lendemain de la bataille de Yarmouk (636), conquête rapide de la Syrie-Palestine sur l’Empire byzantin. Problématique : Comment ce traité illustre-t-il le pragmatisme administratif et la politique religieuse des premiers califes envers les populations conquises ? Annonce du plan.",
+        "I. La garantie de la sécurité et de la liberté religieuse : analyser les clauses précises (« sécurité pour leurs personnes, leurs biens, leurs églises », « ne seront pas contraints en matière de religion »), conformes au principe coranique « Nulle contrainte en religion » et au respect des « Gens du Livre ».",
+        "II. La contrepartie fiscale et politique : expliquer la jizya (impôt de capitation marquant l’acceptation de la souveraineté musulmane et la dispense du service militaire), en rappelant que les dhimmis conservaient leur organisation communautaire et judiciaire interne.",
+        "III. Une clé d’explication majeure du succès de l’expansion : montrer que cette politique pragmatique a facilité la reddition pacifique des grandes cités (Damas, Jérusalem, Alexandrie), souvent soulagées d’échapper aux querelles théologiques et aux impôts écrasants de Byzance, réfutant ainsi le cliché d’une islamisation imposée par l’épée.",
+        "Conclusion : Le pacte de Jérusalem est le modèle fondateur du statut de dhimmi dans le Dar al-Islam médiéval. Ouverture sur la coexistence fructueuse des savants musulmans, chrétiens et juifs à Bagdad et à Cordoue."
       ],
       "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "Quelle ville a servi de capitale sous la période des califes Rachidun ?",
+      "question": "Quelle victoire décisive de 636 ouvrit la Syrie et la Palestine aux armées musulmanes face à l’Empire byzantin ?",
       "options": [
-        "Damas",
-        "Bagdad",
-        "Médine",
-        "Le Caire"
-      ],
-      "correctIndex": 2,
-      "explanation": "Les califes Rachidun (632-661) ont gouverné depuis Médine, ville historique du Prophète."
-    },
-    {
-      "question": "Quelle dynastie a transféré la capitale du califat à Damas en 661 ?",
-      "options": [
-        "Les Abbassides",
-        "Les Omeyyades",
-        "Les Fatimides",
-        "Les Seldjoukides"
+        "La bataille de Badr",
+        "La bataille de Yarmouk",
+        "La bataille de Poitiers",
+        "La bataille de Talas"
       ],
       "correctIndex": 1,
-      "explanation": "Muawiya Ier, fondateur de la dynastie omeyyade, a établi sa capitale à Damas en Syrie."
+      "explanation": "Remportée sous le califat d’Omar en 636, la bataille de Yarmouk brisa la domination byzantine au Levant."
     },
     {
-      "question": "Quel est le nom de l'impôt de capitation payé par les dhimmis dans l'Empire musulman ?",
+      "question": "Quelle bataille de 637 marqua l’effondrement de l’Empire perse sassanide face aux armées musulmanes ?",
       "options": [
-        "La Zakat",
-        "Le Kharaj",
-        "La Jizya",
-        "Le Diwan"
+        "Qadisiyya",
+        "Siffin",
+        "Uhud",
+        "Aïn Jalout"
       ],
-      "correctIndex": 2,
-      "explanation": "La jizya est l'impôt de capitation acquitté par les non-musulmans (dhimmis) en échange de leur protection."
+      "correctIndex": 0,
+      "explanation": "La victoire de Qadisiyya (637) ouvrit la Mésopotamie (Irak) et la capitale Ctésiphon aux forces du calife Omar."
     },
     {
-      "question": "En quelle année la dynastie des Abbassides prend-elle le pouvoir en renversant les Omeyyades ?",
+      "question": "Quelle ville-camp (misr) fut fondée en Égypte par Amr ibn al-As en 641-642 ?",
+      "options": [
+        "Kairouan",
+        "Fostat",
+        "Damas",
+        "Cordoue"
+      ],
+      "correctIndex": 1,
+      "explanation": "Fostat, fondée par Amr ibn al-As sur le Nil, constitue le noyau originel de la future ville du Caire."
+    },
+    {
+      "question": "Quel événement majeur de 657 opposa le calife Ali à Mu’awiya et déboucha sur un arbitrage contesté ?",
+      "options": [
+        "La bataille de Siffin",
+        "La bataille de Badr",
+        "La prise de Bagdad",
+        "Le traité de Houdaybiyya"
+      ],
+      "correctIndex": 0,
+      "explanation": "La bataille de Siffin (657) au cours de la Grande Fitna entraîna un arbitrage et la sécession des Kharidjites."
+    },
+    {
+      "question": "Quelle cité du Maghreb fut fondée en 670 par Oqba ibn Nafi et devint un foyer religieux et savant majeur ?",
+      "options": [
+        "Marrakech",
+        "Kairouan",
+        "Alger",
+        "Tanger"
+      ],
+      "correctIndex": 1,
+      "explanation": "Fondée en 670 en Ifriqiya (Tunisie actuelle), Kairouan fut la base de l’islamisation du Maghreb et un grand centre de l’école malikite."
+    },
+    {
+      "question": "En quelle année Tariq ibn Ziyad franchit-il le détroit de Gibraltar pour conquérir la péninsule Ibérique (Al-Andalus) ?",
       "options": [
         "632",
         "661",
         "711",
         "750"
       ],
-      "correctIndex": 3,
-      "explanation": "La révolution abbasside triomphe en 750, marquant la chute des Omeyyades de Damas."
-    },
-    {
-      "question": "Qui sont les 'gens du Livre' (ahl al-kitab) selon le droit musulman classique ?",
-      "options": [
-        "Tous les sujets de l'empire sans exception",
-        "Uniquement les Arabes païens convertis",
-        "Les chrétiens, les juifs et les sabéens",
-        "Les adeptes des religions polythéistes d'Asie"
-      ],
       "correctIndex": 2,
-      "explanation": "Les dhimmis ou gens du Livre désignent principalement les monothéistes possédant des écritures révélées antérieures (chrétiens et juifs)."
+      "explanation": "En 711, les troupes berbères et arabes commandées par Tariq ibn Ziyad débarquèrent en Espagne wisigothique, donnant naissance à Al-Andalus."
     },
     {
-      "question": "Quelle innovation monétaire majeure est introduite par le calife omeyyade Abd al-Malik ?",
+      "question": "Quel calife omeyyade a imposé la langue arabe dans l’administration et frappé la première monnaie purement islamique (dinar d’or) ?",
       "options": [
-        "La création du dinar d'or et du dirham d'argent unifiés",
-        "L'utilisation exclusive du papier-monnaie",
-        "Le troc institutionnalisé dans les provinces",
-        "L'adoption de la monnaie byzantine sans modification"
+        "Mu’awiya",
+        "Abd al-Malik",
+        "Al-Mansour",
+        "Haroun al-Rachid"
       ],
-      "correctIndex": 0,
-      "explanation": "Abd al-Malik unifie la monnaie de l'empire en frappant le dinar d'or et le dirham d'argent arabes."
+      "correctIndex": 1,
+      "explanation": "Abd al-Malik (685-705) unifia l’empire par l’arabisation des diwans et la réforme monétaire."
+    },
+    {
+      "question": "Quelle capitale fut fondée sur le Tigre en 762 par le calife abbasside Al-Mansour ?",
+      "options": [
+        "Damas",
+        "Bagdad",
+        "Le Caire",
+        "Samarcande"
+      ],
+      "correctIndex": 1,
+      "explanation": "Bagdad, « la Ville de la Paix », devint le cœur politique, économique et intellectuel du califat abbasside."
+    },
+    {
+      "question": "Quels étaient les trois califats rivaux qui se partageaient le monde musulman au Xe siècle ?",
+      "options": [
+        "Médine, La Mecque et Jérusalem",
+        "Abbassides de Bagdad, Omeyyades de Cordoue et Fatimides du Caire",
+        "Ottomans, Safavides et Moghols",
+        "Mali, Songhaï et Tekrour"
+      ],
+      "correctIndex": 1,
+      "explanation": "Au Xe siècle, le Dar al-Islam était divisé entre le califat abbasside (Bagdad), le califat omeyyade sunnite de Cordoue (proclamé en 929) et le califat chiite fatimide (installé au Caire en 969)."
+    },
+    {
+      "question": "Quelle université prestigieuse fut fondée au Caire en 970 par la dynastie fatimide ?",
+      "options": [
+        "Al-Qarawiyyin",
+        "Al-Azhar",
+        "Sankoré",
+        "La Nizamiyya"
+      ],
+      "correctIndex": 1,
+      "explanation": "Fondée en 970 au Caire par les Fatimides (puis devenue haut lieu du sunnisme sous Saladin), Al-Azhar est l’une des plus anciennes universités du monde."
+    },
+    {
+      "question": "Quel événement tragique mit fin au califat abbasside de Bagdad en 1258 ?",
+      "options": [
+        "La prise de la ville par les Croisés",
+        "La prise et le sac de Bagdad par les Mongols de Houlagou Khan",
+        "Une invasion de l’Empire byzantin",
+        "La reconquête espagnole"
+      ],
+      "correctIndex": 1,
+      "explanation": "En 1258, les Mongols détruisirent Bagdad et mirent à mort le dernier calife abbasside, mettant un terme au califat médiéval unifié."
+    },
+    {
+      "question": "Quel fut le principal vecteur de l’islamisation de l’Afrique de l’Ouest entre le VIIIe et le XVIe siècle ?",
+      "options": [
+        "Les armées omeyyades de Damas",
+        "Le commerce transsaharien, les marchands et les lettrés musulmans",
+        "Les croisades européennes",
+        "L’administration coloniale"
+      ],
+      "correctIndex": 1,
+      "explanation": "L’islam pénétra pacifiquement en Afrique de l’Ouest par les pistes caravanières reliant le Maghreb au Sahel, relayé par les souverains et savants africains (Tekrour, Mali, Songhaï)."
     }
   ],
   "fiche_memo": [
-    "1. Expansion territoriale (VIIe-VIIIe s.) : Passage de la péninsule arabique à un empire s'étendant de l'Atlantique à l'Indus.",
-    "2. Califat Rachidun (632-661) : Période élective et patriarcale centrée à Médine, marquée par les premières grandes conquêtes.",
-    "3. Califat Omeyyade (661-750) : Dynastie héréditaire centrée à Damas, privilégiant l'aristocratie arabe.",
-    "4. Califat Abbasside (à partir de 750) : Dynastie centrée à Bagdad, caractérisée par une influence perse marquée et l'apogée culturelle de l'islam.",
-    "5. Administration : Mise en place des diwans (bureaux), du vizirat et d'une monnaie unifiée (dinar et dirham).",
-    "6. Statut de dhimmi : Protection juridique et religieuse accordée aux gens du Livre en échange du paiement de la jizya."
+    "Califes Rachidun (632-661) : Abou Bakr, Omar, Othmân, Ali ; conquêtes rapides (Syrie/Yarmouk 636, Perse/Qadisiyya 637, Égypte 640-642) ; Grande Fitna (656-661).",
+    "Omeyyades de Damas (661-750) : monarchie héréditaire arabe, apogée territorial (Maghreb/Kairouan 670, Al-Andalus 711, Indus), arabisation et monnaie islamique sous Abd al-Malik.",
+    "Abbassides de Bagdad (750-1258) : empire cosmopolite intégrant les mawali, fondation de Bagdad (762), âge d’or sous Haroun al-Rachid et Al-Ma’mun, chute face aux Mongols en 1258.",
+    "Fragmentation du Xe siècle : trois califats rivaux — Abbassides (Bagdad), Omeyyades (Cordoue, 929) et Fatimides chiites (Le Caire et Al-Azhar, 969-970).",
+    "Appareil d’État : Calife, Vizir, Diwans (ministères), Émirs (gouverneurs), Cadis (juges) et Barid (poste impériale).",
+    "Fiscalité et tolérance pragmatique : Zakat (musulmans), Kharaj (impôt foncier) et statut de Dhimmi (liberté de culte des Gens du Livre contre paiement de la jizya).",
+    "Islamisation de l’Afrique de l’Ouest : dynamique pacifique et marchande par le commerce transsaharien (Tekrour au XIe s., Mali, Songhaï, pôles savants de Tombouctou et Djenné)."
   ],
   "lexique": [
     {
-      "terme": "Califat",
-      "definition": "Institution politique suprême de l'islam, dirigeant la umma (communauté des croyants) et succédant au prophète Mahomet."
+      "terme": "Al-Andalus",
+      "definition": "Nom arabe désignant les territoires de la péninsule Ibérique sous domination musulmane de 711 à 1492, dont Cordoue fut le joyau."
+    },
+    {
+      "terme": "Amsar (sing. Misr)",
+      "definition": "Villes-camps militaires fondées par les conquérants arabes (Koufa, Bassora, Fostat, Kairouan) devenues de grandes métropoles."
+    },
+    {
+      "terme": "Barid",
+      "definition": "Service impérial de poste, de relais rapides et de renseignement permettant au calife de contrôler les provinces."
+    },
+    {
+      "terme": "Cadi",
+      "definition": "Magistrat musulman chargé de rendre la justice selon les règles du droit islamique (Fiqh)."
+    },
+    {
+      "terme": "Dar al-Islam",
+      "definition": "« Demeure de l’islam » : ensemble des territoires placés sous souveraineté musulmane où la loi islamique est appliquée."
     },
     {
       "terme": "Dhimmi",
-      "definition": "Sujet non musulman (chrétien, juif) vivant en terres d'islam, bénéficiant d'un statut de protection moyennant l'impôt."
-    },
-    {
-      "terme": "Jizya",
-      "definition": "Impôt de capitation annuel dû par les dhimmis adultes en échange de leur protection et de la liberté de culte."
-    },
-    {
-      "terme": "Vizir",
-      "definition": "Haut fonctionnaire, premier ministre ou conseiller principal du calife, particulièrement influent sous les Abbassides."
-    },
-    {
-      "terme": "Fitna",
-      "definition": "Terme arabe désignant les guerres civiles et les troubles politiques qui ont déchiré la communauté musulmane aux premiers temps."
+      "definition": "Non-musulman appartenant aux Gens du Livre (juif, chrétien, zoroastrien) bénéficiant de la protection de l’État et de la liberté de culte en échange de la jizya."
     },
     {
       "terme": "Diwan",
-      "definition": "Bureau ou secrétariat administratif chargé des finances, des impôts et de l'armée dans l'administration califale."
+      "definition": "Registre administratif puis ministère spécialisé (finances, armée, chancellerie) au sein de l’État califal."
+    },
+    {
+      "terme": "Jizya",
+      "definition": "Impôt de capitation acquitté par les hommes adultes valides dhimmis en échange de la protection de l’État et de l’exemption militaire."
+    },
+    {
+      "terme": "Mawali",
+      "definition": "Musulmans d’origine non arabe (Persans, Berbères, Égyptiens) rattachés initialement par clientélisme aux tribus arabes avant leur émancipation sous les Abbassides."
+    },
+    {
+      "terme": "Vizir",
+      "definition": "Chef du gouvernement et principal collaborateur du calife abbasside, chargé de diriger l’administration impériale."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Rachidun",
+      "front": "Quels territoires sont conquis sous les quatre Califes Rachidun (632–661) ?",
+      "back": "La Syrie-Palestine (Yarmouk 636, Jérusalem 638), l’Irak et la Perse sassanide (Qadisiyya 637), ainsi que l’Égypte (640-642)."
+    },
+    {
+      "tag": "Omeyyades",
+      "front": "Quelles sont les grandes caractéristiques du califat omeyyade (661–750) ?",
+      "back": "Capitale à Damas, monarchie héréditaire arabe, expansion jusqu’en Espagne (711) et à l’Indus, arabisation administrative et création du dinar d’or sous Abd al-Malik."
+    },
+    {
+      "tag": "Abbassides",
+      "front": "En quoi la révolution abbasside de 750 transforme-t-elle l’Empire musulman ?",
+      "back": "Elle déplace la capitale à Bagdad (762), intègre pleinement les non-Arabes (mawali, Persans), crée le vizirat et inaugure l’âge d’or culturel et scientifique."
+    },
+    {
+      "tag": "Fragmentation",
+      "front": "Quels trois califats rivaux coexistent au Xe siècle ?",
+      "back": "Les Abbassides sunnites à Bagdad, les Omeyyades sunnites à Cordoue (Al-Andalus, 929) et les Fatimides chiites au Caire (969)."
+    },
+    {
+      "tag": "Administration",
+      "front": "Que garantit le statut de Dhimmi aux Gens du Livre ?",
+      "back": "La sécurité des personnes et des biens, la liberté de culte, l’autonomie judiciaire communautaire et l’exemption militaire en échange de la jizya."
+    },
+    {
+      "tag": "Afrique Ouest",
+      "front": "Comment l’islam s’est-il implanté en Afrique de l’Ouest médiévale ?",
+      "back": "Pacifiquement par les routes du commerce transsaharien, l’adhésion des souverains (Tekrour, Mali, Songhaï) et le rayonnement des centres savants comme Tombouctou et Djenné."
     }
   ],
   "metadata_future": {
     "wolof_pret": false
-  },
-  "partie": "Programme officiel",
-  "resume_court": "Étude approfondie de l'expansion territoriale arabo-musulmane, des mutations politiques des Rachidun aux Abbassides et de l'organisation administrative et confessionnelle de l'empire."
+  }
 }

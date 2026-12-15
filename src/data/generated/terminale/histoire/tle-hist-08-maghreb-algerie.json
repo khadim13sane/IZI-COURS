@@ -6,211 +6,442 @@
   "numero_chapitre": 8,
   "titre_chapitre": "La décolonisation au Maghreb : l’Algérie (1954-1962)",
   "duree_heures": 4,
+  "partie": "Partie II — Décolonisation et affirmation du Tiers-Monde",
+  "resume_court": "De la singularité coloniale de l’Algérie et des massacres de Sétif (1945) à l’insurrection de la Toussaint rouge (1er novembre 1954), la guerre d’Algérie ébranle la IVe République, ramène le général de Gaulle au pouvoir en 1958 et s’achève par les accords d’Évian (18 mars 1962) et l’indépendance.",
   "objectifs_pedagogiques": [
-    "Expliquer les causes du blocage politique en Algérie avant 1954",
-    "Retracer les grandes phases de la guerre d’Algérie (1954-1962)",
-    "Analyser le rôle du général de Gaulle et les accords d’Évian"
+    "Expliquer les spécificités juridiques, démographiques et sociales de l’Algérie coloniale qui expliquent le blocage des réformes avant 1954.",
+    "Analyser le déclenchement de l’insurrection du 1er novembre 1954 (Toussaint rouge), l’organisation du FLN/ALN et les phases militaires et diplomatiques de la guerre.",
+    "Montrer comment la crise algérienne entraîne la chute de la IVe République (13 mai 1958) et le retour du général de Gaulle.",
+    "Évaluer l’évolution de la politique gaullienne vers l’autodétermination, la résistance de l’OAS et les clauses des accords d’Évian (1962)."
   ],
   "prerequis": [
-    "La fin de la Seconde Guerre mondiale et la contestation de l'ordre colonial",
-    "La création de l'ONU et le principe du droit des peuples à disposer d'eux-mêmes",
-    "Les situations de la Tunisie et du Maroc vers l'indépendance"
+    "Les conséquences de la Seconde Guerre mondiale sur les empires coloniaux et la conférence de Bandung (1955).",
+    "L’accession à l’indépendance des protectorats voisins du Maroc et de la Tunisie (1956).",
+    "Les institutions et l’instabilité ministérielle de la IVe République française."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Quel statut juridique particulier distingue l’Algérie du Maroc et de la Tunisie sous la domination française ?",
+      "options": [
+        "C’est un protectorat géré par le ministère des Affaires étrangères",
+        "C’est un territoire sous mandat de l’ONU",
+        "Elle est divisée en départements français rattachés au ministère de l’Intérieur",
+        "C’est un dominion autonome depuis 1936"
+      ],
+      "correctIndex": 2,
+      "explanation": "Depuis 1848, l’Algérie du Nord est organisée en trois départements français (Alger, Oran, Constantine), considérés comme partie intégrante de la République."
+    },
+    {
+      "question": "Quel événement marque le début officiel de la guerre d’indépendance algérienne le 1er novembre 1954 ?",
+      "options": [
+        "Les manifestations de Sétif",
+        "La Toussaint rouge",
+        "Le congrès de la Soummam",
+        "La crise du 13 mai"
+      ],
+      "correctIndex": 1,
+      "explanation": "Dans la nuit du 31 octobre au 1er novembre 1954 (« Toussaint rouge »), le FLN déclenche une série d’attentats coordonnés et publie sa proclamation exigeant l’indépendance."
+    },
+    {
+      "question": "Quels accords signés le 18 mars 1962 mettent fin à la guerre d’Algérie ?",
+      "options": [
+        "Les accords de Genève",
+        "Les accords de Carthage",
+        "Les accords d’Évian",
+        "Les accords de La Celle-Saint-Cloud"
+      ],
+      "correctIndex": 2,
+      "explanation": "Signés entre le gouvernement français et le GPRA, les accords d’Évian établissent le cessez-le-feu et organisent le référendum d’autodétermination."
+    }
   ],
   "sections": [
     {
-      "titre": "I. Le statut particulier de l’Algérie et le blocage politique (1945-1954)",
+      "titre": "I. Une colonie de peuplement et le blocage des réformes (1830-1954)",
       "explication_complete": [
-        "Contrairement aux protectorats du Maroc et de la Tunisie, l'Algérie était administrativement rattachée à la métropole française, divisée en départements depuis 1848. Cette singularité juridique créait une situation unique dans l'empire colonial français.",
-        "La présence d'une communauté européenne importante et influente, les 'pieds-noirs', ancrée sur la terre algérienne depuis plusieurs générations, constituait un obstacle infranchissable à toute réforme d'émancipation. Pour ces colons, l'Algérie c'était la France, et toute autonomie signifiait leur expropriation ou leur soumission à une majorité indigène.",
-        "Les musulmans algériens, malgré le statut octroyé par le statut organique de 1947, étaient maintenus dans une situation d'inégalité flagrante, avec un système de double collège électoral qui neutralisait leur poids démographique. La répression sanglante des manifestations nationalistes de Sétif et Guelma le 8 mai 1945 avait consommé la rupture psychologique et scellé l'échec définitif de l'assimilation."
+        "Conquise à partir de 1830, l’Algérie occupe une place unique dans l’Empire colonial français. Alors que la Tunisie (1881) et le Maroc (1912) sont des protectorats qui conservent formellement leurs souverains et accèdent à l’indépendance par la négociation en mars 1956, l’Algérie du Nord est découpée depuis 1848 en trois départements français (Alger, Oran, Constantine) relevant du ministère de l’Intérieur. Elle abrite en 1954 près d’un million d’Européens — les « pieds-noirs », d’origine française, espagnole, italienne ou maltaise — face à environ 8,5 millions d’Algériens musulmans. Pour la classe politique métropolitaine comme pour les colons, le dogme de « l’Algérie, c’est la France » interdit toute perspective d’indépendance.",
+        "Derrière cette fiction d’intégration républicaine règne une profonde inégalité économique, sociale et politique. Les colons contrôlent les terres agricoles les plus fertiles (plaines de la Mitidja, d’Oranie) dédiées aux cultures d’exportation comme la vigne, tandis que la majorité musulmane connaît la paupérisation, le sous-emploi, l’exode rural vers les bidonvilles et un taux d’analphabétisme supérieur à 80 %. Sur le plan civique, les musulmans algériens sont longtemps soumis au régime discriminatoire du Code de l’indigénat. Même lorsque le statut organique de septembre 1947 crée une Assemblée algérienne, il institue un double collège électoral inégalitaire : un million de citoyens européens élisent 60 délégués, autant que les huit millions de musulmans, et les élections sont systématiquement truquées par l’administration coloniale.",
+        "Face à ce blocage, le mouvement nationaliste algérien se structure dès l’entre-deux-guerres autour de trois courants : les oulémas réformistes d’Abdelhamid Ben Badis (« L’islam est ma religion, l’arabe est ma langue, l’Algérie est ma patrie »), les libéraux partisans de l’assimilation puis de l’autonomie autour de Ferhat Abbas (UDMA), et les indépendantistes radicaux de Messali Hadj (Étoile nord-africaine, PPA puis MTLD). L’espoir de réformes né de la participation des soldats algériens à la libération de la France est brisé le 8 mai 1945 : des manifestations nationalistes à Sétif, Guelma et Kherrata dégénèrent en émeutes et déclenchent une répression féroce de l’armée et de milices européennes faisant plusieurs milliers de morts algériens.",
+        "L’échec du statut de 1947, la division interne du MTLD et la défaite française de Diên Biên Phu en Indochine (mai 1954) convainquent une jeune génération de militants issus de l’Organisation spéciale (OS) — parmi lesquels Ahmed Ben Bella, Hocine Aït Ahmed, Mohamed Boudiaf, Krim Belkacem, Larbi Ben M’hidi — que seule la lutte armée peut arracher la souveraineté. Ils fondent en mars 1954 le CRUA (Comité révolutionnaire d’unité et d’action), qui se transforme en octobre en Front de libération nationale (FLN) doté d’une branche armée, l’Armée de libération nationale (ALN)."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "La spécificité algérienne dans l'Empire français",
-          "contenu": "L'Algérie n'est pas une colonie d'exploitation classique ou un protectorat, mais une terre de peuplement intégrée à la République française, rendant toute issue négociée de type constitutionnel extrêmement complexe."
+          "titre": "Pourquoi l’Algérie n’a-t-elle pas suivi la voie du Maroc et de la Tunisie ?",
+          "contenu": "Trois verrous expliquent la violence de la décolonisation algérienne : le statut départemental français, le poids démographique et politique d’un million de pieds-noirs, et la richesse stratégique du pays (notamment la découverte du pétrole saharien à Hassi Messaoud en 1956)."
         },
         {
           "type": "ATTENTION",
-          "titre": "Le mirage du double collège de 1947",
-          "contenu": "Le statut de 1947 créant l'Assemblée algérienne est souvent présenté comme une avancée, mais le système de pondération garantissait que les voix de quelques centaines de milliers de colons valaient autant que celles de millions de musulmans."
+          "titre": "Ne pas sous-estimer la rupture du 8 mai 1945",
+          "contenu": "La répression de Sétif et Guelma, le jour même de la capitulation nazie, crée un fossé psychologique irréversible entre les deux communautés et pousse la jeunesse nationaliste vers la clandestinité."
         }
-      ]
+      ],
+      "formules": []
     },
     {
-      "titre": "II. L'insurrection de la Toussaint rouge et les phases de la guerre (1954-1958)",
+      "titre": "II. De la Toussaint rouge à l’enlisement de la IVe République (1954-1958)",
       "explication_complete": [
-        "Le 1er novembre 1954, date connue sous le nom de 'Toussaint rouge', le Front de Libération Nationale (FLN) et sa branche armée, l'Armée de Libération Nationale (ALN), déclenchent une série d'attentats à travers le territoire algérien. C'est le début officiel de la lutte armée pour l'indépendance.",
-        "Face à cette insurrection, la France réagit par une mobilisation militaire massive, envoyant le contingent en Algérie. La guerre prend rapidement des formes asymétriques : le FLN utilise la guérilla rurale, le terrorisme urbain et l'action diplomatique internationale, tandis que l'armée française réplique par le quadrillage du territoire, le regroupement des populations et des méthodes de contre-insurrection sévères.",
-        "La bataille d'Alger en 1957 marque un tournant tactique où les parachutistes français parviennent à démanteler les réseaux urbains du FLN au prix d'une utilisation généralisée de la torture, provoquant une profonde crise morale et politique en métropole."
+        "Dans la nuit du 31 octobre au 1er novembre 1954, dite « Toussaint rouge », le FLN déclenche une trentaine d’attentats synchronisés dans les Aurès, en Kabylie et dans l’Algérois, et diffuse un manifeste fixant comme objectif l’indépendance nationale par la restauration d’un État algérien souverain, démocratique et social. À Paris, le gouvernement de Pierre Mendès France et son ministre de l’Intérieur François Mitterrand refusent toute négociation sur l’indépendance, qualifient l’insurrection d’« événements » relevant du maintien de l’ordre et répliquent par la fermeté militaire accompagnée d’un programme tardif de réformes économiques (plan Soustelle).",
+        "L’insurrection change d’échelle en août 1955 avec les massacres du Nord-Constantinois (Philippeville), suivis d’une répression impitoyable qui élargit le fossé communautaire et rallie les modérés comme Ferhat Abbas au FLN. En août 1956, le congrès de la Soummam organise politiquement et militairement le FLN : le territoire est divisé en six wilayas, le principe de la primauté du politique sur le militaire et de l’intérieur sur l’extérieur est posé. Parallèlement, le FLN mène une offensive diplomatique efficace : soutenu dès 1955 à la conférence de Bandung, aidé par l’Égypte de Nasser, la Tunisie et le Maroc indépendants, il parvient à inscrire la question algérienne à l’ordre du jour de l’ONU.",
+        "Pour écraser la guérilla, le gouvernement socialiste de Guy Mollet fait voter les « pouvoirs spéciaux » en mars 1956 et envoie le contingent (les jeunes appelés du service militaire), portant les effectifs français à plus de 400 000 hommes. L’armée adopte une doctrine de guerre contre-révolutionnaire : quadrillage du territoire, création de zones interdites et de camps de regroupement de populations rurales, construction de barrages électrifiés aux frontières tunisienne et marocaine (ligne Morice). En octobre 1956, le détournement en plein vol de l’avion transportant cinq chefs historiques du FLN (dont Ben Bella et Aït Ahmed) envenime encore le conflit.",
+        "De janvier à octobre 1957, la « bataille d’Alger » oppose les réseaux poseurs de bombes du FLN aux parachutistes du général Massu investis des pouvoirs de police. Si l’armée française démantèle militairement l’organisation urbaine du FLN, elle recourt systématiquement à la torture et aux exécutions sommaires. Révélées en métropole par des journalistes, des intellectuels (Henri Alleg, Jean-Paul Sartre, François Mauriac) et des militants anticolonialistes, ces pratiques provoquent une grave crise morale et divisent profondément l’opinion française. En février 1958, le bombardement par l’aviation française du village tunisien de Sakiet Sidi Youssef déclenche un tollé international et accélère l’agonie de la IVe République."
       ],
       "encadres": [
         {
           "type": "METHODE",
-          "titre": "Analyser une rupture chronologique en histoire",
-          "contenu": "Pour étudier un événement déclencheur comme la Toussaint rouge, il convient de le resituer dans la faillite des voies légales menées par le Mouvement pour le Triomphe des Libertés Démocratiques (MTLD) et l'impasse des réformes pacifiques."
+          "titre": "Analyser une guerre asymétrique et totale",
+          "contenu": "Montrez toujours les deux dimensions du conflit : sur le terrain militaire (guérilla de l’ALN face à la contre-insurrection et au quadrillage français), mais aussi sur le terrain politique et diplomatique (congrès de la Soummam, ONU, opinion publique métropolitaine)."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Le paradoxe de la bataille d’Alger (1957)",
+          "contenu": "Victoire tactique de l’armée française qui démantèle les cellules urbaines du FLN, mais défaite politique et morale décisive : l’usage de la torture aliène l’opinion internationale et mine la légitimité de la présence française."
         }
-      ]
+      ],
+      "formules": []
     },
     {
-      "titre": "III. Le retour du général de Gaulle et la résolution du conflit (1958-1962)",
+      "titre": "III. Crise du 13 mai 1958, retour de de Gaulle et marche vers l’autodétermination",
       "explication_complete": [
-        "La crise du 13 mai 1958 à Alger, menée par les partisans de l'Algérie française et les généraux en mal de pouvoir, provoque l'effondrement de la IVe République et le retour au pouvoir du général de Gaulle. Les colons croient trouver en lui le champion de l'Algérie française, résumant leur espoir par le célèbre 'Je vous ai comprends'.",
-        "Cependant, de Gaulle comprend rapidement que la guerre d'Algérie est un gouffre financier, diplomatique et humain intenable. Il opère un tournant stratégique progressif, introduisant le concept de l'autodétermination en septembre 1959, ce qui déclenche la fronde des généraux et la création de l'Organisation armée secrète (OAS).",
-        "Après des années de négociations ardues, les accords d'Évian sont signés le 18 mars 1962, prévoyant un cessez-le-feu immédiat et l'organisation d'un référendum d'autodétermination. Le 1er juillet 1962, les Algériens votent massivement pour l'indépendance, marquant la fin de 132 ans de présence française."
+        "Au printemps 1958, l’instabilité chronique de la IVe République atteint son paroxysme. Redoutant que le nouveau président du Conseil pressenti, Pierre Pflimlin, n’engage des négociations avec le FLN, les partisans de l’Algérie française et des officiers supérieurs (les généraux Salan et Massu) prennent le contrôle du gouvernement général à Alger le 13 mai 1958 et forment un Comité de salut public. Sous la menace d’un coup de force militaire en métropole (opération Résurrection), le président René Coty fait appel au général de Gaulle, qui obtient l’investiture le 1er juin 1958, reçoit les pleins pouvoirs et fait adopter par référendum en septembre la Constitution de la Ve République, dont il devient le premier président en décembre.",
+        "Dans un premier temps, de Gaulle entretient une habile ambiguïté. Le 4 juin 1958, devant une foule européenne enthousiaste au Forum d’Alger, il lance le célèbre « Je vous ai compris ! », qui rassure momentanément les pieds-noirs. Il combine une relance de l’offensive militaire (le plan Challe en 1959, qui affaiblit sévèrement les maquis de l’ALN à l’intérieur) avec un ambitieux programme de modernisation économique et sociale en faveur des musulmans (le plan de Constantine d’octobre 1958), tout en proposant aux combattants du FLN la « paix des braves » (reddition honorable), aussitôt rejetée par le Gouvernement provisoire de la République algérienne (GPRA) formé au Caire en septembre 1958 sous la présidence de Ferhat Abbas.",
+        "Lucide sur l’impossibilité d’intégrer durablement une population algérienne en forte croissance démographique et conscient que la guerre paralyse le rayonnement international de la France, de Gaulle amorce un tournant décisif. Dans son discours télévisé du 16 septembre 1959, il reconnaît solennellement le droit des Algériens à l’autodétermination en proposant trois choix : la francisation, l’association ou la sécession. Ce revirement provoque la rupture avec les partisans de l’Algérie française, qui déclenchent la « semaine des barricades » à Alger en janvier 1960.",
+        "Malgré les manifestations massives des Algériens musulmans en faveur du FLN en décembre 1960 et le soutien massif des Français métropolitains qui approuvent l’autodétermination par référendum à 75 % le 8 janvier 1961, la résistance ultras s’organise. En avril 1961, quatre généraux à la retraite (Challe, Jouhaud, Salan, Zeller) tentent un putsch à Alger ; de Gaulle fait échouer la tentative grâce à la fermeté de son discours télévisé et à la loyauté des soldats du contingent. Les officiers factieux et les activistes pieds-noirs créent alors l’Organisation armée secrète (OAS), qui multiplie les attentats sanglants en Algérie et en métropole (y compris contre de Gaulle) pour saboter la négociation."
       ],
       "encadres": [
         {
-          "type": "EXEMPLE_RESOLU",
-          "titre": "La mutation de la position gaullienne",
-          "contenu": "De Gaulle passe de l'idée d'une intégration ou d'une association étroite (Paix des braves) à la reconnaissance explicite de l'indépendance, dictée par le réalisme géopolitique international et la volonté de préserver le rang de la France."
+          "type": "REGLE",
+          "titre": "Les étapes du revirement gaullien (1958-1961)",
+          "contenu": "Retenez la progression en quatre temps : ambiguïté initiale (« Je vous ai compris », juin 1958), offre de « paix des braves » (octobre 1958), reconnaissance de l’autodétermination (16 septembre 1959), puis acceptation d’une « Algérie algérienne » souveraine négociée avec le GPRA (1961)."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "La tragédie du 17 octobre 1961 à Paris",
+          "contenu": "La guerre d’Algérie se déroule aussi en métropole : la répression par la police parisienne (préfet Maurice Papon) d’une manifestation pacifique d’Algériens organisée par la Fédération de France du FLN fait des dizaines de morts."
         }
-      ]
+      ],
+      "formules": []
+    },
+    {
+      "titre": "IV. Les accords d’Évian (1962), l’indépendance et le bilan d’une guerre déchirante",
+      "explication_complete": [
+        "Après des contacts secrets préliminaires (Melun en 1960, Lugrin en 1961), les négociations officielles entre la délégation française conduite par Louis Joxe et celle du GPRA menée par Krim Belkacem achoppent longtemps sur le statut du Sahara (riche en pétrole et site des essais nucléaires français) et les garanties offertes à la minorité européenne. De Gaulle finit par reconnaître la souveraineté algérienne sur le Sahara. Le 18 mars 1962 sont signés les accords d’Évian, qui fixent le cessez-le-feu au 19 mars à midi.",
+        "Les clauses des accords d’Évian organisent une transition coopérative. Ils prévoient un référendum d’autodétermination en Algérie, la garantie des droits civiques, culturels et des biens des Européens qui choisiraient de rester, ainsi qu’une coopération économique, technique et pétrolière privilégiée entre Paris et Alger. La France obtient également le maintien temporaire de sa base navale de Mers el-Kébir et de ses sites d’expérimentation sahariens. En France métropolitaine, les accords sont massivement approuvés par référendum le 8 avril 1962 (plus de 90 % de « oui »).",
+        "Toutefois, la période de transition entre mars et juillet 1962 sombre dans le chaos. L’OAS pratique la politique de la « terre brûlée » (incendie de la bibliothèque universitaire d’Alger, assassinats quotidiens) pour provoquer la rupture du cessez-le-feu, tandis que des enlèvements et le massacre d’Oran (5 juillet) sèment la terreur parmi les Européens. Le 1er juillet 1962, les Algériens votent à 99,7 % pour l’indépendance ; de Gaulle la proclame officiellement le 3 juillet, et le FLN fixe la fête nationale au 5 juillet 1962, jour anniversaire du débarquement français de 1830.",
+        "Le bilan humain, politique et mémoriel de près de huit années de guerre est considérable. Les pertes militaires françaises s’élèvent à environ 25 000 morts, tandis que les pertes algériennes (combattants et civils) sont estimées par les historiens entre 300 000 et 400 000 morts (les autorités algériennes évoquant le chiffre symbolique d’un million et demi de martyrs). Près d’un million de pieds-noirs quittent précipitamment l’Algérie durant l’été 1962 (« la valise ou le cercueil »), et des dizaines de milliers de harkis (supplétifs algériens de l’armée française), abandonnés sur place, sont victimes de représailles sanglantes. Sur le plan politique, l’Algérie indépendante, bientôt dirigée par Ahmed Ben Bella puis Houari Boumédiène, devient un phare du Tiers-Monde et du non-alignement, tandis que la France tourne définitivement la page de son grand empire colonial."
+      ],
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "Distinguer les dates clés de 1962",
+          "contenu": "18 mars 1962 : signature des accords d’Évian. 19 mars : cessez-le-feu. 8 avril : référendum en France. 1er juillet : référendum d’autodétermination en Algérie. 3 juillet : proclamation par la France. 5 juillet : proclamation officielle par l’Algérie."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Un bilan aux mémoires longtemps conflictuelles",
+          "contenu": "La guerre d’Algérie laisse des mémoires fracturées (combattants du FLN, appelés français, pieds-noirs rapatriés, harkis). En France, l’expression officielle « guerre d’Algérie » ne remplace juridiquement celle d’« opérations de maintien de l’ordre » qu’en 1999."
+        }
+      ],
+      "formules": []
     }
   ],
   "exercices": [
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Les fondements de l'inégalité coloniale",
-      "enonce": "Expliquez en deux paragraphes la nature du statut des départements algériens et montrez comment le système électoral de 1947 favorisait la minorité européenne au détriment de la majorité musulmane.",
+      "titre": "Chronologie de la guerre d’Algérie (1945-1962)",
+      "enonce": "Replacez dans l’ordre chronologique et datez précisément les six événements suivants : accords d’Évian, crise d’Alger et chute de la IVe République, discours sur l’autodétermination, Toussaint rouge, massacres de Sétif et Guelma, congrès de la Soummam.",
       "corrige_etapes": [
-        "Rappeler le statut juridique de l'Algérie, divisée en départements français depuis 1848.",
-        "Analyser le système du double collège de la loi de 1947 et son impact sur la représentation politique."
+        "1. Massacres de Sétif et Guelma : 8 mai 1945.",
+        "2. Toussaint rouge (déclenchement de l’insurrection par le FLN) : 1er novembre 1954.",
+        "3. Congrès de la Soummam (structuration politico-militaire du FLN) : août 1956.",
+        "4. Crise d’Alger et chute de la IVe République : 13 mai 1958.",
+        "5. Discours du général de Gaulle sur l’autodétermination : 16 septembre 1959.",
+        "6. Signature des accords d’Évian : 18 mars 1962 (indépendance proclamée les 3 et 5 juillet 1962)."
       ],
       "necessite_schema": false
     },
     {
       "numero": 2,
-      "type": "Approfondissement",
-      "titre": "La stratégie militaire et politique du FLN",
-      "enonce": "Analysez les méthodes employées par le FLN entre 1954 et 1958 pour internationaliser le conflit algérien et saper l'autorité de l'État français.",
+      "type": "Application",
+      "titre": "Identifier les sigles et acteurs du conflit",
+      "enonce": "Définissez précisément les sigles et notions suivants en précisant leur rôle pendant la guerre d’Algérie : FLN, ALN, GPRA, OAS, harkis, pieds-noirs.",
       "corrige_etapes": [
-        "Présenter le déclenchement de l'insurrection le 1er novembre 1954 par la création de l'ALN.",
-        "Décrire la double stratégie de guérilla interne et de diplomatie internationale (notamment la conférence de Bandung de 1955)."
+        "FLN (Front de libération nationale) : mouvement nationaliste créé en octobre 1954 qui déclenche la lutte armée et s’impose comme le seul interlocuteur indépendantiste.",
+        "ALN (Armée de libération nationale) : branche armée du FLN, organisée en six wilayas au congrès de la Soummam (1956).",
+        "GPRA (Gouvernement provisoire de la République algérienne) : organe exécutif en exil créé au Caire en septembre 1958 (présidé par Ferhat Abbas puis Benyoucef Benkhedda) qui négocie les accords d’Évian.",
+        "OAS (Organisation armée secrète) : organisation terroriste clandestine créée en 1961 par des officiers factieux et des ultras pour empêcher par la violence l’indépendance de l’Algérie.",
+        "Harkis : supplétifs algériens musulmans engagés aux côtés de l’armée française pendant la guerre, souvent abandonnés et persécutés en 1962.",
+        "Pieds-noirs : Français et Européens d’Algérie (environ un million en 1954), massivement rapatriés en métropole lors de l’exode de l’été 1962."
       ],
       "necessite_schema": false
     },
     {
       "numero": 3,
-      "type": "Sujet_Examen",
-      "titre": "Le tournant gaullien et la fin de la guerre d'Algérie",
-      "enonce": "Dans une dissertation historique, vous montrerez comment le général de Gaulle, porté au pouvoir par les partisans de l'Algérie française en 1958, a conduit la France vers la reconnaissance de l'indépendance algérienne en 1962.",
+      "type": "Approfondissement",
+      "titre": "Comparer la décolonisation de l’Algérie avec celles du Maroc et de la Tunisie",
+      "enonce": "Expliquez pourquoi la décolonisation du Maghreb sous domination française s’est déroulée de manière négociée et rapide au Maroc et en Tunisie (1956), mais a débouché sur une guerre longue et sanglante en Algérie (1954-1962).",
       "corrige_etapes": [
-        "Introduction : poser le contexte de la crise de mai 1958, la chute de la IVe République et la problématique de la position ambiguë de de Gaulle.",
-        "Développement partie 1 : L'illusion des partisans de l'Algérie française et la prise de conscience gaulliste de l'impasse du conflit.",
-        "Développement partie 2 : L'évolution vers l'autodétermination, l'opposition violente de l'OAS et la rupture avec les ultras.",
-        "Développement partie 3 : Les accords d'Évian de mars 1962 et l'accession de l'Algérie à l'indépendance.",
-        "Conclusion : Bilan de la guerre et fin de l'Empire français."
+        "Statut juridique : le Maroc et la Tunisie sont des protectorats qui conservent leurs souverains légitimes (sultan Mohammed V, bey de Tunis) et une souveraineté interne formelle ; l’Algérie est divisée en départements français depuis 1848.",
+        "Facteur démographique : la minorité européenne reste réduite au Maroc et en Tunisie, alors que près d’un million de pieds-noirs résident en Algérie et disposent d’un puissant relais politique à Paris.",
+        "Enjeu économique et stratégique : la France cherche à préserver les riches terres agricoles coloniales, le Sahara pétrolier (découvert en 1956) et son statut de grande puissance après l’humiliation de l’Indochine (1954).",
+        "Réaction politique : Paris choisit de lâcher les protectorats en mars 1956 précisément pour concentrer ses forces militaires sur le maintien de l’Algérie française, ce qui rend le conflit algérien inévitable."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "L’impact de la guerre d’Algérie sur la vie politique française",
+      "enonce": "Montrez que la guerre d’Algérie n’a pas seulement transformé le Maghreb, mais a aussi provoqué une crise politique, institutionnelle et morale majeure en France métropolitaine.",
+      "corrige_etapes": [
+        "Crise institutionnelle : l’incapacité des gouvernements successifs de la IVe République à résoudre le conflit entraîne le coup de force du 13 mai 1958 à Alger, la chute du régime et la naissance de la Ve République présidée par de Gaulle.",
+        "Crise militaire et menace terroriste : l’armée est tentée par l’insubordination (putsch des généraux d’avril 1961) et l’OAS porte le terrorisme jusqu’en métropole (attentats contre des personnalités et contre de Gaulle).",
+        "Crise morale et intellectuelle : l’envoi du contingent, la pratique de la torture durant la bataille d’Alger (1957) et la répression du 17 octobre 1961 fracturent profondément la société, les Églises, les partis et les intellectuels (Manifeste des 121).",
+        "Transformation sociale : le rapatriement brutal de près d’un million de pieds-noirs et l’arrivée de familles harkies modifient durablement la société française."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "Dissertation type BAC Sénégal — La guerre d’Algérie (1954-1962)",
+      "enonce": "Sujet : « Comment expliquer que l’Algérie, considérée comme partie intégrante de la République française, soit parvenue à l’indépendance au terme de huit années de guerre (1954-1962) ? » Vous rédigerez une dissertation structurée.",
+      "corrige_etapes": [
+        "Introduction : Amorce sur la singularité de la guerre d’Algérie, conflit le plus long et le plus violent de la décolonisation africaine française. Définition du cadre (Algérie départementalisée depuis 1848, 1954-1962). Problématique : Quels facteurs militaires, politiques, diplomatiques et métropolitains ont contraint la France à renoncer au dogme de l’Algérie française et à signer l’indépendance en 1962 ? Annonce d’un plan en trois parties.",
+        "I. Les racines du blocage et le déclenchement de la lutte armée (1945-1956) : A) Une colonie de peuplement inégalitaire (pieds-noirs, statut de 1947, double collège). B) De la rupture de Sétif (1945) à la création du FLN et à la Toussaint rouge (1er novembre 1954). C) La structuration politico-militaire du FLN (congrès de la Soummam, août 1956) et l’internationalisation (Bandung, ONU).",
+        "II. L’escalade militaire, la crise morale et la chute de la IVe République (1956-1958) : A) L’engagement massif du contingent, le quadrillage et la bataille d’Alger (1957). B) La défaite politique cachée derrière le succès tactique (usage de la torture, crise morale en France, affaire de Sakiet Sidi Youssef). C) Le 13 mai 1958 à Alger, l’effondrement de la IVe République et le retour du général de Gaulle.",
+        "III. Le tournant gaullien et la victoire politique de l’indépendance (1958-1962) : A) De l’ambiguïté initiale (« Je vous ai compris », plan Challe, plan de Constantine) à la reconnaissance de l’autodétermination (16 septembre 1959). B) L’échec des ultras (barricades de 1960, putsch d’avril 1961, terrorisme de l’OAS) face à la volonté populaire en France et en Algérie. C) Les accords d’Évian (18 mars 1962), le référendum d’autodétermination et la proclamation de l’indépendance (juillet 1962).",
+        "Conclusion : Synthèse montrant que la défaite militaire partielle de l’ALN sur le terrain a été compensée par la victoire politique et diplomatique totale du FLN. Ouverture sur le rôle de l’Algérie indépendante dans le mouvement des non-alignés et les défis de la construction nationale."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Commentaire de texte historique type BAC Sénégal — La Proclamation du FLN (1er novembre 1954)",
+      "enonce": "Texte : « Peuple algérien, militants de la cause nationale, [...] un groupe de jeunes responsables et militants conscients, ralliant autour de lui la majorité des éléments encore sains et décidés, a jugé que le moment était venu de sortir le mouvement national de l’impasse où l’ont acculé les luttes de personnes et d’influence, pour le lancer aux côtés des frères marocains et tunisiens dans la véritable lutte révolutionnaire. [...] But : L’indépendance nationale par : 1) La restauration de l’État algérien souverain, démocratique et social dans le cadre des principes islamiques ; 2) Le respect de toutes les libertés fondamentales sans distinction de races et de confessions. » (Extrait de la Proclamation du FLN, 1er novembre 1954).\nConsignes : 1) Présentez le document et son contexte historique. 2) Expliquez pourquoi les auteurs parlent d’« impasse » du mouvement national avant 1954 et situent leur lutte dans un cadre maghrébin. 3) Analysez le projet politique défini par le FLN et montrez sa portée jusqu’aux accords d’Évian.",
+      "corrige_etapes": [
+        "1. Présentation et contexte : Extrait de la Proclamation du Front de libération nationale (FLN), tract fondateur diffusé le 1er novembre 1954 (jour de la Toussaint rouge), simultanément aux premiers attentats armés. Rédigé par les chefs du CRUA/FLN (Boudiaf, Ben M’hidi, Didouche Mourad...), il s’adresse au peuple algérien dans le contexte de l’après-Diên Biên Phu (mai 1954) et de la radicalisation anticoloniale.",
+        "2. L’impasse nationaliste et la solidarité maghrébine : L’« impasse » renvoie à la fois au refus français d’appliquer sincèrement les réformes (statut truqué de 1947, traumatisme de Sétif en 1945) et à la crise interne du MTLD divisé entre partisans de Messali Hadj et « centralistes ». L’évocation des « frères marocains et tunisiens » inscrit le combat dans une dynamique maghrébine commune, alors que la Tunisie et le Maroc sont déjà en lutte avancée pour la fin du protectorat.",
+        "3. Projet politique et portée : Le FLN fixe un objectif clair et non négociable : l’indépendance totale, excluant l’assimilation ou la simple autonomie. Le futur État est défini comme souverain, démocratique, social et fidèle aux valeurs islamiques, tout en promettant le respect des libertés sans distinction de race ni de confession (main tendue théorique à la minorité européenne). Ce texte reste la charte de référence du FLN pendant huit ans et trouve son aboutissement juridique dans les accords d’Évian de mars 1962, même si l’exode des pieds-noirs et l’instauration d’un régime de parti unique limiteront ensuite la dimension pluraliste annoncée."
       ],
       "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "En quelle année l'Algérie a-t-elle été divisée en départements français ?",
+      "question": "En quelle année l’Algérie du Nord est-elle organisée en trois départements français ?",
       "options": [
         "1830",
         "1848",
-        "1914",
-        "1945"
+        "1912",
+        "1947"
       ],
       "correctIndex": 1,
-      "explanation": "L'Algérie est rattachée et divisée en départements français en 1848 sous la IIe République."
+      "explanation": "La IIe République rattache administrativement les départements d’Alger, Oran et Constantine à la métropole en 1848."
     },
     {
-      "question": "Quel événement marque le déclenchement officiel de la guerre d'Algérie ?",
+      "question": "Quel événement tragique du 8 mai 1945 creuse un fossé durable entre Algériens musulmans et autorité coloniale ?",
       "options": [
-        "Les massacres de Sétif",
-        "La bataille d'Alger",
-        "La Toussaint rouge",
-        "Le putsch des généraux"
-      ],
-      "correctIndex": 2,
-      "explanation": "La Toussaint rouge, le 1er novembre 1954, marque le début de l'insurrection armée menée par le FLN."
-    },
-    {
-      "question": "Quel statut politique est accordé aux Algériens musulmans en 1947 ?",
-      "options": [
-        "L'indépendance totale",
-        "Le statut organique créant un double collège",
-        "L'assimilation complète sans aucune distinction",
-        "Le statut de protectorat"
+        "La bataille d’Alger",
+        "Les massacres de Sétif et Guelma",
+        "Le bombardement de Sakiet Sidi Youssef",
+        "La semaine des barricades"
       ],
       "correctIndex": 1,
-      "explanation": "Le statut de 1947 institue l'Assemblée algérienne élue par un double collège électoral maintenant les inégalités."
+      "explanation": "Les manifestations nationalistes du 8 mai 1945 sont suivies d’une répression sanglante faisant plusieurs milliers de morts algériens."
     },
     {
-      "question": "Quel événement provoque la chute de la IVe République française en 1958 ?",
+      "question": "Quelle caractéristique rend le statut organique de l’Algérie de 1947 profondément inégalitaire ?",
       "options": [
-        "La crise de Suez",
-        "La crise du 13 mai à Alger",
-        "La signature des accords d'Évian",
-        "La défaite de Diên Bien Phu"
+        "Il interdit toute langue autre que le français dans les mosquées",
+        "Il institue un double collège donnant autant de sièges à un million d’Européens qu’à huit millions de musulmans",
+        "Il rattache l’Algérie au protectorat tunisien",
+        "Il supprime l’Assemblée algérienne"
       ],
       "correctIndex": 1,
-      "explanation": "La crise du 13 mai 1958 à Alger entraîne la chute de la IVe République et le retour au pouvoir du général de Gaulle."
+      "explanation": "Le double collège électoral neutralise le poids démographique de la majorité musulmane et s’accompagne de fraudes administratives."
     },
     {
-      "question": "Quand les accords d'Évian ont-ils été signés ?",
+      "question": "Quelle réunion d’août 1956 dote le FLN d’une organisation politique et militaire structurée en six wilayas ?",
       "options": [
-        "1er novembre 1954",
-        "13 mai 1958",
-        "18 mars 1962",
+        "La conférence de Bandung",
+        "Le congrès de la Soummam",
+        "La conférence de Brazzaville",
+        "Les accords de Melun"
+      ],
+      "correctIndex": 1,
+      "explanation": "Tenu clandestinement en Kabylie, le congrès de la Soummam consacre la primauté du politique sur le militaire et de l’intérieur sur l’extérieur."
+    },
+    {
+      "question": "Quel général français dirige les parachutistes chargés du maintien de l’ordre lors de la bataille d’Alger en 1957 ?",
+      "options": [
+        "Le général Challe",
+        "Le général Massu",
+        "Le général Leclerc",
+        "Le général Catroux"
+      ],
+      "correctIndex": 1,
+      "explanation": "Jacques Massu démantèle les réseaux urbains du FLN en recourant à la torture, déclenchant une crise morale majeure en métropole."
+    },
+    {
+      "question": "Quel gouvernement en exil le FLN crée-t-il au Caire en septembre 1958 sous la présidence de Ferhat Abbas ?",
+      "options": [
+        "Le CRUA",
+        "Le GPRA",
+        "Le MTLD",
+        "L’UDMA"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le Gouvernement provisoire de la République algérienne (GPRA) incarne la diplomatie indépendantiste et négocie ensuite les accords d’Évian."
+    },
+    {
+      "question": "Quelle conséquence institutionnelle directe entraîne la crise du 13 mai 1958 à Alger ?",
+      "options": [
+        "L’indépendance immédiate de l’Algérie",
+        "La chute de la IVe République et le retour au pouvoir du général de Gaulle",
+        "L’intervention militaire de l’ONU à Alger",
+        "La dissolution du FLN"
+      ],
+      "correctIndex": 1,
+      "explanation": "La crise d’Alger précipite la fin de la IVe République et la fondation de la Ve République par de Gaulle."
+    },
+    {
+      "question": "À quelle date le général de Gaulle prononce-t-il son discours reconnaissant le droit des Algériens à l’autodétermination ?",
+      "options": [
+        "4 juin 1958",
+        "16 septembre 1959",
+        "22 avril 1961",
+        "18 mars 1962"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le 16 septembre 1959, de Gaulle rompt avec le dogme de l’Algérie française en proposant l’autodétermination."
+    },
+    {
+      "question": "Quelle organisation clandestine recourt au terrorisme en 1961-1962 pour empêcher l’indépendance algérienne ?",
+      "options": [
+        "L’ALN",
+        "L’OAS",
+        "Le PPA",
+        "Le CRUA"
+      ],
+      "correctIndex": 1,
+      "explanation": "L’Organisation armée secrète (OAS), dirigée notamment par le général Salan, pratique la politique de la terre brûlée et multiplie les attentats."
+    },
+    {
+      "question": "Qui dirige la délégation du GPRA lors des négociations finales des accords d’Évian ?",
+      "options": [
+        "Messali Hadj",
+        "Krim Belkacem",
+        "Houari Boumédiène",
+        "Abdelhamid Ben Badis"
+      ],
+      "correctIndex": 1,
+      "explanation": "Krim Belkacem conduit la délégation algérienne face au ministre français Louis Joxe lors des négociations d’Évian."
+    },
+    {
+      "question": "À quelle date le cessez-le-feu prévu par les accords d’Évian entre-t-il en vigueur ?",
+      "options": [
+        "1er novembre 1961",
+        "19 mars 1962",
+        "8 avril 1962",
         "5 juillet 1962"
       ],
-      "correctIndex": 2,
-      "explanation": "Les accords d'Évian mettant fin au conflit sont signés le 18 mars 1962."
+      "correctIndex": 1,
+      "explanation": "Signés le 18 mars 1962, les accords d’Évian instaurent le cessez-le-feu officiel dès le lendemain, 19 mars 1962 à midi."
     },
     {
-      "question": "Quelle organisation clandestine terroriste s'est opposée par la violence à l'indépendance de l'Algérie ?",
+      "question": "Quelle date l’Algérie choisit-elle pour proclamer officiellement sa fête nationale de l’indépendance ?",
       "options": [
-        "Le FLN",
-        "L'ALN",
-        "L'OAS",
-        "Le MTLD"
+        "19 mars 1962",
+        "1er juillet 1962",
+        "3 juillet 1962",
+        "5 juillet 1962"
       ],
-      "correctIndex": 2,
-      "explanation": "L'Organisation armée secrète (OAS) a mené des attentats terroristes pour maintenir l'Algérie française."
+      "correctIndex": 3,
+      "explanation": "Le 5 juillet 1962 est choisi par le FLN en symbole d’effacement du 5 juillet 1830, date de la capitulation d’Alger devant les troupes françaises."
     }
   ],
   "fiche_memo": [
-    "L'Algérie était constituée de départements français depuis 1848, ce qui la distinguait du Maroc et de la Tunisie.",
-    "La minorité européenne (les pieds-noirs) s'opposait farouchement à toute émancipation remettant en cause ses privilèges.",
-    "Le 1er novembre 1954 (Toussaint rouge) marque le début de la lutte armée menée par le FLN.",
-    "Le statut de 1947 instaura un double collège électoral discriminatoire pour les musulmans.",
-    "Le retour du général de Gaulle en 1958 fut d'abord salué par les colons avant qu'il n'oriente sa politique vers l'autodétermination.",
-    "Les accords d'Évian, signés le 18 mars 1962, actent le cessez-le-feu et ouvrent la voie à l'indépendance."
+    "1848 : L’Algérie du Nord est divisée en trois départements français ; près d’un million de pieds-noirs y vivent en 1954 face à 8,5 millions d’Algériens musulmans.",
+    "8 mai 1945 : Massacres de Sétif et Guelma, rupture irréversible ; le statut de 1947 (double collège truqué) bloque la voie réformiste.",
+    "1er novembre 1954 (« Toussaint rouge ») : Insurrection armée déclenchée par le FLN et sa branche armée l’ALN.",
+    "Août 1956 (Congrès de la Soummam) et 1957 (Bataille d’Alger) : Structuration du FLN en 6 wilayas ; envoi du contingent français et crise morale liée à la torture.",
+    "13 mai 1958 : Crise d’Alger, chute de la IVe République et retour du général de Gaulle (naissance de la Ve République) ; création du GPRA en septembre 1958.",
+    "16 septembre 1959 : Discours de de Gaulle reconnaissant l’autodétermination ; opposition violente des ultras (barricades de 1960, putsch d’avril 1961, terrorisme de l’OAS).",
+    "18 mars 1962 : Accords d’Évian (cessez-le-feu le 19 mars), référendum du 1er juillet et indépendance proclamée les 3 et 5 juillet 1962."
   ],
   "lexique": [
     {
       "terme": "Pieds-noirs",
-      "definition": "Nom donné aux Européens d'Algérie nés sur place ou installés de longue date avant l'indépendance."
-    },
-    {
-      "terme": "FLN",
-      "definition": "Front de Libération Nationale, organisation politico-militaire algérienne créée pour mener la lutte armée contre la France."
-    },
-    {
-      "terme": "Toussaint rouge",
-      "definition": "Série d'attentats perpétrés par le FLN le 1er novembre 1954, marquant le début de la guerre d'Algérie."
+      "definition": "Français et Européens d’Algérie (environ un million en 1954), majoritairement rapatriés en métropole lors de l’indépendance en 1962."
     },
     {
       "terme": "Double collège",
-      "definition": "Système électoral séparant les citoyens européens et les musulmans, donnant un poids politique disproportionné à la minorité européenne."
+      "definition": "Système électoral inégalitaire du statut de 1947 accordant autant de représentants à la minorité européenne qu’à la majorité musulmane."
+    },
+    {
+      "terme": "Toussaint rouge",
+      "definition": "Série d’attentats coordonnés déclenchés par le FLN le 1er novembre 1954, marquant le début officiel de la guerre d’indépendance algérienne."
+    },
+    {
+      "terme": "FLN / ALN",
+      "definition": "Front de libération nationale et son Armée de libération nationale, mouvement indépendantiste qui conduit la guerre contre la France (1954-1962)."
+    },
+    {
+      "terme": "Congrès de la Soummam",
+      "definition": "Réunion clandestine du FLN en août 1956 qui découpe l’Algérie en six wilayas et affirme la primauté du politique sur le militaire."
+    },
+    {
+      "terme": "GPRA",
+      "definition": "Gouvernement provisoire de la République algérienne, créé en septembre 1958 pour représenter le peuple algérien sur la scène internationale et négocier la paix."
+    },
+    {
+      "terme": "Autodétermination",
+      "definition": "Principe reconnu par de Gaulle le 16 septembre 1959 permettant aux Algériens de décider librement par référendum de leur avenir politique."
     },
     {
       "terme": "OAS",
-      "definition": "Organisation armée secrète, mouvement terroriste clandestin formé par des partisans de l'Algérie française."
+      "definition": "Organisation armée secrète, mouvement terroriste clandestin créé en 1961 par des officiers factieux et des partisans de l’Algérie française."
     },
     {
-      "terme": "Accords d'Évian",
-      "definition": "Traités signés le 18 mars 1962 entre la France et le FLN instaurant le cessez-le-feu et l'autodétermination de l'Algérie."
+      "terme": "Harkis",
+      "definition": "Algériens musulmans engagés comme supplétifs dans l’armée française pendant la guerre, victimes de représailles tragiques après l’indépendance."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Spécificité",
+      "front": "Pourquoi la décolonisation de l’Algérie est-elle plus violente que celle du Maroc et de la Tunisie ?",
+      "back": "Statut de départements français (depuis 1848), présence d’un million de pieds-noirs, enjeux pétroliers du Sahara et refus initial de Paris après Diên Biên Phu."
+    },
+    {
+      "tag": "Déclenchement",
+      "front": "Que se passe-t-il le 1er novembre 1954 en Algérie ?",
+      "back": "La « Toussaint rouge » : le FLN déclenche une vague d’attentats et publie sa Proclamation exigeant l’indépendance nationale."
+    },
+    {
+      "tag": "Tournant 1957",
+      "front": "Pourquoi dit-on que la bataille d’Alger est une victoire militaire mais une défaite politique pour la France ?",
+      "back": "Les parachutistes de Massu démantèlent le FLN à Alger, mais l’emploi systématique de la torture provoque une crise morale en France et une condamnation internationale."
+    },
+    {
+      "tag": "Ve République",
+      "front": "Quel est le lien entre la guerre d’Algérie et la naissance de la Ve République ?",
+      "back": "Le coup de force du 13 mai 1958 à Alger entraîne la chute de la IVe République et le retour du général de Gaulle, qui fonde la Ve République en 1958."
+    },
+    {
+      "tag": "Revirement",
+      "front": "Quelle rupture marque le discours du 16 septembre 1959 et quelle réaction suscite-t-il ?",
+      "back": "De Gaulle reconnaît le droit à l’autodétermination des Algériens, provoquant la rupture avec les ultras : barricades (1960), putsch des généraux (1961) et terrorisme de l’OAS."
+    },
+    {
+      "tag": "Paix 1962",
+      "front": "Quelles sont les grandes clauses des accords d’Évian du 18 mars 1962 ?",
+      "back": "Cessez-le-feu le 19 mars, référendum d’autodétermination, souveraineté algérienne incluant le Sahara, garanties théoriques pour les Européens et coopération franco-algérienne."
     }
   ],
   "metadata_future": {
     "wolof_pret": false
-  },
-  "partie": "Programme officiel",
-  "resume_court": "Étude de la guerre d'Algérie de 1954 à 1962, de l'échec du blocage politique colonial jusqu'aux accords d'Évian sous la présidence du général de Gaulle."
+  }
 }

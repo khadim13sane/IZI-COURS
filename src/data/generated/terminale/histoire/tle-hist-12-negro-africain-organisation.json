@@ -6,71 +6,139 @@
   "numero_chapitre": 12,
   "titre_chapitre": "Organisation sociale, politique et économique négro-africaine",
   "duree_heures": 4,
+  "partie": "Partie III — Étude des civilisations : le monde négro-africain",
+  "resume_court": "Étude approfondie des structures sociales négro-africaines (famille étendue, lignage, castes, classes d’âge, cousinage à plaisanterie), des systèmes politiques (des sociétés lignagères au consensus des anciens aux monarchies sacrées encadrées par des contre-pouvoirs) et de l’économie traditionnelle (inaliénabilité de la terre, travail collectif, artisanat, marchés et échanges).",
   "objectifs_pedagogiques": [
-    "Décrire la structure sociale traditionnelle (lignage, famille étendue, castes, classes d'âge)",
-    "Expliquer l'organisation politique, des conseils des anciens aux monarchies sacrées et contre-pouvoirs",
-    "Caractériser l'économie traditionnelle fondée sur l'inaliénabilité de la terre, le travail collectif et les marchés locaux"
+    "Décrire les piliers de la structure sociale négro-africaine : famille étendue, lignage (patrilinéaire ou matrilinéaire), classes d’âge, castes et solidarités communautaires.",
+    "Expliquer la diversité des régimes politiques précoloniaux, des sociétés sans État centralisé (sociétés acéphales / gérontocratiques) aux monarchies sacrées tempérées par des contre-pouvoirs.",
+    "Caractériser l’économie traditionnelle : statut sacré et inaliénable de la terre (lamanat), organisation collective du travail, artisanat spécialisé et réseaux de marchés.",
+    "Analyser la permanence et les mutations de ces structures traditionnelles face à la modernité et à l’État contemporain."
   ],
   "prerequis": [
-    "Notions de base sur l'histoire précoloniale de l'Afrique de l'Ouest",
-    "Compréhension des structures anthropologiques fondamentales (parenté, alliance)",
-    "Notions élémentaires d'anthropologie économique"
+    "Les grands foyers historiques et empires précoloniaux d’Afrique noire (Chapitre 11).",
+    "Les notions de base en anthropologie sociale (parenté, alliance, coutume).",
+    "La distinction entre économie de subsistance, économie d’échange et économie marchande capitaliste."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Quelle unité sociale constitue le socle de la société négro-africaine traditionnelle ?",
+      "options": [
+        "L’individu isolé",
+        "La famille nucléaire restreinte aux parents et à un enfant",
+        "La famille étendue et le lignage unis par un ancêtre commun",
+        "La corporation industrielle"
+      ],
+      "correctIndex": 2,
+      "explanation": "L’individu se définit d’abord par son appartenance à la famille étendue, au lignage et au clan, qui assurent protection et solidarité."
+    },
+    {
+      "question": "Dans les anciens royaumes sénégambiens (Djolof, Cayor, Sine), quel titre porte le maître de la terre chargé de répartir les parcelles cultivables ?",
+      "options": [
+        "Le Laman",
+        "Le Mansa",
+        "Le Tounka",
+        "Le Fara"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le Laman (issu du système du lamanat) est le dépositaire coutumier de la terre au nom des ancêtres et de la communauté villageoise."
+    },
+    {
+      "question": "Pourquoi les monarchies sacrées africaines précoloniales n’étaient-elles généralement pas des tyrannies absolues ?",
+      "options": [
+        "Parce que les rois n’avaient aucune armée",
+        "Parce qu’elles étaient encadrées par des contre-pouvoirs coutumiers (conseils d’électeurs, notables, reines mères, droit de destitution)",
+        "Parce qu’elles appliquaient une Constitution écrite européenne",
+        "Parce que le roi changeait chaque mois"
+      ],
+      "correctIndex": 1,
+      "explanation": "Des institutions puissantes (Jaraaf au Djolof et au Cayor, Linguère, assemblées de notables) contrôlaient le souverain et pouvaient le destituer en cas de manquement."
+    }
   ],
   "sections": [
     {
-      "titre": "1. Les structures sociales et les solidarités traditionnelles",
+      "titre": "I. L’organisation sociale : famille étendue, lignages, castes et classes d’âge",
       "explication_complete": [
-        "La société négro-africaine traditionnelle repose avant tout sur le groupe et non sur l'individu isolé. Le socle de cette organisation est la famille étendue, placée sous l'autorité du patriarche ou chef de famille, garant de la cohésion et du culte des ancêtres. Au-delà de la famille, le lignage constitue l'ensemble des descendants en ligne directe d'un ancêtre commun, qu'il soit mythique ou historique.",
-        "Cette armature parentale est complétée par des institutions transversales telles que les classes d'âge et les castes. Les classes d'âge regroupent les individus nés dans une période rapprochée, constituant un instrument privilégié de socialisation, d'éducation civique et de mobilisation pour les travaux d'intérêt général. Quant au système des castes, il regroupe les corps de métiers spécialisés (forgerons, griots, tisserands, cordonniers), indispensables à l'équilibre et au fonctionnement de la communauté.",
-        "La solidarité organique est le ciment de ces sociétés. Elle se manifeste par l'entraide mutuelle lors des grands travaux agricoles, les cérémonies familiales et la prise en charge des veuves et des orphelins. L'individualisme y est perçu comme une rupture de l'ordre cosmique et social."
+        "La société négro-africaine traditionnelle repose sur la primauté de la communauté sur l’individu isolé (« Je suis parce que nous sommes », principe de l’Ubuntu). Sa cellule de base est la famille étendue (kër en wolof, concession regroupant plusieurs générations issues d’un même ancêtre sous l’autorité morale du patriarche ou doyen). Au-dessus se déploient le lignage (ensemble des descendants d’un ancêtre historique connu) et le clan (regroupement de lignages liés à un ancêtre mythique et à un totem commun). La filiation peut être patrilinéaire (transmission par le père), matrilinéaire (transmission des biens, du sang ou de la légitimité royale par la mère, très présente chez les Sérères, les Wolofs — le meen — et les Akan) ou bilinéaire.",
+        "À cette armature familiale s’ajoutent des structures transversales qui renforcent la cohésion villageoise. Les classes d’âge (maas en wolof) rassemblent tous les jeunes nés durant une même tranche d’années et initiés ensemble : elles créent une fraternité durable, assurent l’éducation civique, l’entraide agricole et la défense collective. Un autre mécanisme remarquable de régulation sociale est la parenté ou cousinage à plaisanterie (kal en wolof, sanankuya en mandingue, dendiraagu en pulaar) : des pactes historiques entre lignages ou groupes ethniques (par exemple entre Sérères et Diola, ou Peuls et Sérères au Sénégal) interdisent le conflit violent et désamorcent les tensions par l’humour rituel et l’assistance mutuelle.",
+        "De nombreuses sociétés sahélo-soudaniennes (Wolofs, Toucouleurs, Mandingues, Soninké) connaissent également une stratification sociale statutaire distinguant trois grands ordres : les hommes libres (geer en wolof, horon en mandingue), incluant aristocratie et paysans ; les gens de castes artisanales (ñeeño en wolof, nyamakala en mandingue : forgerons, griots, tisserands, cordonniers, boisseliers), liés par l’endogamie mais détenteurs de savoirs techniques, artistiques et spirituels indispensables et respectés ; enfin les captifs (jaam), dont le statut variait fortement entre captifs de traite et captifs de case (jaam juddu) intégrés à la famille ou même dignitaires de la couronne (ceddo / jaami buur).",
+        "La solidarité communautaire constitue le filet de sécurité de cette société : entraide lors des baptêmes, mariages et funérailles, prise en charge collective des orphelins, des veuves et des anciens, partage des récoltes lors des années de soudure. Quant à la femme, loin du cliché d’une soumission totale, elle joue un rôle social, économique et souvent politique essentiel : garante de la lignée matrilinéaire, actrice majeure de l’agriculture et du petit commerce, médiatrice dans les conflits, et parfois haute dignitaire politique comme la Linguère dans les royaumes wolofs et sérères."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "Principe de la primauté du groupe",
-          "contenu": "Dans la société négro-africaine traditionnelle, l'identité de l'individu se définit par son appartenance au clan, au lignage et à la communauté villageoise. Le droit coutumier privilégie toujours l'intérêt collectif sur l'intérêt particulier."
+          "titre": "Distinguer les castes ouest-africaines du système indien",
+          "contenu": "En Afrique de l’Ouest, les castes (ñeeño / nyamakala) ne reposent pas sur une hiérarchie théologique d’impureté absolue comme en Inde : ce sont des corps socioprofessionnels spécialisés (forgerons, griots, artisans) entretenant des relations d’interdépendance et de réciprocité avec les hommes libres."
         },
         {
-          "type": "ATTENTION",
-          "titre": "Nuance sur la notion de caste",
-          "contenu": "Il convient d'éviter l'assimilation hâtive entre le système des castes en Afrique noire et le système des castes en Inde. En Afrique de l'Ouest, les castes (nyamakala) désignent des corps de métiers dépositaires de savoirs ésotériques et techniques, et non des strates étanches fondées sur une hiérarchie de pureté religieuse."
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Le cousinage à plaisanterie (kal / sanankuya), outil de paix sociale",
+          "contenu": "Au Sénégal, le pacte de kal entre Sérères et Diola ou entre patronymes alliés (Diop et Ndiaye) oblige les partenaires à se secourir mutuellement, à accepter la médiation en cas de litige et à transformer toute rivalité en plaisanterie bienveillante."
         }
       ],
       "formules": []
     },
     {
-      "titre": "2. L'organisation politique : entre monarchies sacrées et contre-pouvoirs",
+      "titre": "II. Les systèmes politiques : sociétés sans État centralisé et monarchies sacrées à contre-pouvoirs",
       "explication_complete": [
-        "L'exercice du pouvoir politique en Afrique noire précoloniale se caractérise par une grande diversité, allant des sociétés acéphales ou gérontocratiques (où le pouvoir est exercé par un conseil des anciens) aux vastes empires centralisés (Ghana, Mali, Songhaï, Jolof).",
-        "Dans le cadre des monarchies sacrées, le souverain (que ce soit le Bourba au Jolof, le Damel au Cayor ou le Mansa au Mali) détient un pouvoir légitimé par le sacré et les ancêtres. Il est le garant de la fertilité de la terre et de la prospérité du royaume. Cependant, ce pouvoir absolu en apparence est strictement tempéré par des contre-pouvoirs institutionnels.",
-        "Le conseil des grands électeurs, les assemblées de notables, les dignitaires religieux et les institutions coutumières veillent au respect des us et coutumes. Si le souverain venait à rompre le pacte social ou à tyranniser son peuple, des mécanismes de destitution, tels que le suicide rituel exigé du Damel au Cayor ou l'exil forcé, étaient mis en œuvre pour rétablir l'ordre constitutionnel."
+        "Contrairement aux préjugés coloniaux oscillant entre « anarchie primitive » et « despotisme sanguinaire », l’Afrique noire précoloniale a inventé une grande variété d’organisations politiques adaptées à la taille et aux valeurs de chaque société. On distingue schématiquement deux grands modèles : les sociétés dites « acéphales » (ou segmentaires, sans appareil d’État centralisé) et les sociétés étatiques (chefferies, royaumes et empires).",
+        "Dans les sociétés segmentaires ou lignagères (comme les Diola de Basse-Casamance, les Bassari, les Igbo du Nigeria ou les Kikuyu du Kenya), il n’existe ni roi ni bureaucratie permanente. L’autorité est décentralisée et collégiale : elle s’exerce par les chefs de lignage, les conseils des anciens (gérontocratie), les classes d’âge et les prêtres des bois sacrés. Les décisions se prennent sous l’arbre à palabres par la recherche patiente du consensus plutôt que par le vote majoritaire qui divise en vainqueurs et vaincus. Ce modèle garantit une forte égalité sociale et une grande résilience face aux tentatives de domination extérieure.",
+        "Dans les sociétés étatiques — qu’il s’agisse des grands empires soudaniens (Ghana, Mali, Songhaï) ou des royaumes sénégambiens (Djolof, Cayor, Baol, Walo, Sine, Saloum, Fouta-Toro) — prévaut souvent le modèle de la monarchie sacrée et élective. Le souverain (Bourba au Djolof, Damel au Cayor, Teigne au Baol, Bour Sine, Mansa au Mali) n’est pas un simple chef administratif : il est le médiateur entre les ancêtres, les forces cosmiques et les vivants, garant de la pluie, de la fertilité des champs et de la justice. Toutefois, la succession n’est presque jamais automatiquement héréditaire de père en fils : le roi est choisi parmi les candidats éligibles des lignages royaux (garmi) par un collège de grands électeurs.",
+        "Surtout, le pouvoir royal est strictement encadré par des contre-pouvoirs constitutionnels coutumiers. Au Cayor, le Damel est élu et contrôlé par le conseil des grands électeurs dirigé par le Jawrin Mbul, représentant les hommes libres, ainsi que par les chefs provinciaux (Kangam), les dignitaires de la couronne (Farba) et la Linguère (reine mère ou sœur aînée du roi, qui dispose de ses propres terres et voix au conseil). Dans l’Empire d’Oyo (Yoruba), le conseil des sept notables (Oyo Mesi) peut exiger d’un roi tyrannique qu’il abdique ou se donne rituellement la mort en lui présentant une calebasse contenant des œufs de perroquet. Au Fouta-Toro, après la révolution toroodo de 1776 (Souleymane Baal, Abdoul Kader Kane), l’Almamy est élu par un conseil d’électeurs (Jaggorde) et révocable s’il viole la loi. La tradition politique africaine connaît donc de véritables mécanismes de séparation et de limitation des pouvoirs."
       ],
       "encadres": [
         {
           "type": "METHODE",
-          "titre": "Analyse d'une institution politique traditionnelle",
-          "contenu": "Pour analyser une institution politique traditionnelle comme le système des Damels au Cayor, il faut identifier : 1. La source de la légitimité du pouvoir. 2. Les contre-pouvoirs (le Grand Diaraf, les ceddo). 3. Les limites constitutionnelles imposées au souverain."
+          "titre": "Analyser un système politique précolonial en dissertation",
+          "contenu": "Montrez toujours deux réalités complémentaires : 1) la diversité institutionnelle (sociétés acéphales fondées sur le consensus vs monarchies sacrées) ; 2) l’existence généralisée de contre-pouvoirs coutumiers (collèges électoraux, conseils de notables, Linguère, palabre) empêchant l’autocratie pure."
         },
         {
-          "type": "EXEMPLE_RESOLU",
-          "titre": "Le contre-pouvoir des Jaraaf dans l'Empire du Jolof",
-          "contenu": "Dans l'Empire du Jolof, le Bourba Jolof était élu par un collège de grands électeurs dominé par les Jaraaf. Ce système empêchait l'autocratie pure et garantissait l'équilibre entre les différentes provinces composant l'empire."
+          "type": "ATTENTION",
+          "titre": "Ne pas confondre « société sans État » et « désordre »",
+          "contenu": "Une société acéphale (comme les Diola) n’est pas anarchique : elle obéit à des règles juridiques, morales et religieuses extrêmement précises, appliquées par la communauté et les anciens sans recourir à une police centralisée."
         }
       ],
       "formules": []
     },
     {
-      "titre": "3. L'économie traditionnelle : terre, travail et échanges",
+      "titre": "III. L’économie traditionnelle : terre inaliénable, travail collectif et circuits d’échange",
       "explication_complete": [
-        "L'économie traditionnelle négro-africaine repose essentiellement sur l'agriculture pluviale, l'élevage pastoral et la cueillette. Le facteur de production fondamental est la terre, considérée non pas comme une marchandise aliénable, mais comme un bien inaliénable appartenant aux ancêtres, confié aux vivants et destiné aux générations futures.",
-        "Le chef de terre (laman) ou le chef de village distribue les parcels aux différents lignages en fonction de leurs besoins stricts. Le travail est organisé de manière collective. Les champs du village ou du lignage sont cultivés en commun grâce à la mobilisation des classes d'âge (le mbotayé en milieu wolof), garantissant ainsi l'autosuffisance alimentaire.",
-        "Les surplus agricoles et artisanaux alimentent un réseau dynamique de marchés locaux et régionaux. Ces marchés périodiques ne sont pas seulement des lieux d'échange économique, mais aussi des espaces de socialisation, de mariage et d'information politique. Le troc y côtoie l'utilisation de monnaies primitives (cauris, barres de sel, lingots de fer)."
+        "L’économie négro-africaine traditionnelle est d’abord une économie communautaire et agro-pastorale tournée vers la sécurité alimentaire et la reproduction du groupe plutôt que vers l’accumulation capitaliste individuelle. Le facteur de production fondamental est la terre, qui jouit d’un statut juridique et spirituel original : elle est sacrée et inaliénable. Selon la formule célèbre d’un chef traditionnel ouest-africain, « la terre appartient à une vaste famille dont beaucoup sont morts, quelques-uns sont vivants et un nombre infini sont encore à naître ». On ne vend donc pas la terre ; on en détient un droit d’usage (usufruit) garanti tant qu’on la cultive.",
+        "En Sénégambie, ce régime foncier est incarné par le lamanat : le Laman (descendant du premier défricheur par le feu ou la hache) gère le patrimoine foncier collectif, attribue les parcelles aux familles selon leurs besoins et reçoit en retour une redevance symbolique reconnaissant l’alliance avec les ancêtres et les génies du lieu. Les activités productives reflètent une fine adaptation aux milieux : agriculture pluviale et de décrue (mil, sorgho, fonio, riz, igname, niébé), élevage transhumant (bovins, ovins, caprins chez les Peuls), pêche fluviale et maritime (Subalbe du fleuve Sénégal, Lébous de la presqu’île du Cap-Vert, Nyominka du Saloum).",
+        "Le travail est majoritairement organisé de façon collective et coopérative. À côté des champs individuels, les champs du lignage et les grands travaux (défrichage, semailles, récolte, construction de cases ou de digues rizicoles) mobilisent les classes d’âge et les associations d’entraide villageoises (santaane ou mbootaay en wolof), souvent rythmés par les tambours et les chants qui transforment l’effort physique en moment de cohésion sociale. L’artisanat, confié aux castes spécialisées, assure l’autonomie technique du village : forge (outils agricoles, armes), tissage du coton, poterie, vannerie, travail du cuir et sculpture sur bois.",
+        "Loin d’être fermée ou autarcique, l’économie traditionnelle est irriguée par des échanges actifs à trois échelles : les marchés locaux hebdomadaires (lieux de troc, de vente de surplus vivriers, mais aussi espaces d’information, de justice et de rencontres sociales), le commerce interrégional reliant savane, forêt et littoral (kola, poisson séché, sel marin, tissus, fer), et le commerce à longue distance (transsaharien vers le Maghreb, maritime vers l’océan Indien). Aux côtés du troc circulent de véritables monnaies traditionnelles acceptées sur de vastes espaces : coquillages cauris (importés des Maldives), barres de sel, bandes de coton tissé (sor), manilles de cuivre, lingots de fer et poudre d’or pesée au mithqal."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "Le principe de l'inaliénabilité de la terre",
-          "contenu": "La terre ne s'achète pas et ne se vend pas. Elle est un patrimoine sacré inaliénable. L'usufruit peut être concédé, mais la propriété éminente demeure attachée à la communauté et aux ancêtres."
+          "titre": "Les trois traits majeurs de l’économie traditionnelle africaine",
+          "contenu": "1) Propriété collective et inaliénabilité de la terre (droit d’usage, système du lamanat) ; 2) Organisation coopérative du travail (classes d’âge, santaane) ; 3) Intégration dans des marchés locaux et régionaux animés par le troc et des monnaies (cauris, bandes de coton, or)."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Le rôle des greniers collectifs dans la sécurité alimentaire",
+          "contenu": "Dans les villages sahéliens, une partie des récoltes des champs lignagers était stockée dans des greniers communs gérés par le chef de famille : cette réserve assurait la nourriture de tous durant la période de soudure (avant les récoltes suivantes) et prévenait la famine."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "IV. Permanences et mutations face à la colonisation et à la modernité contemporaine",
+      "explication_complete": [
+        "La pénétration coloniale au XIXe-XXe siècle puis l’insertion dans l’économie mondiale contemporaine ont profondément bousculé l’architecture sociale, politique et économique négro-africaine. Sur le plan économique, l’imposition de l’impôt de capitation en monnaie coloniale, l’introduction des cultures commerciales d’exportation (arachide au Sénégal, cacao en Gold Coast, café en Côte d’Ivoire) et la propriété foncière privée immatriculée ont affaibli l’agriculture vivrière communautaire et le système du lamanat, favorisant l’exode rural et l’urbanisation rapide.",
+        "Sur le plan politique, l’administration coloniale a démantelé les anciens royaumes ou instrumentalisé les chefs traditionnels en les transformant en auxiliaires administratifs (chefs de canton), rompant souvent l’équilibre ancien des contre-pouvoirs. Après les indépendances, les jeunes États-nations ont adopté des Constitutions modernes de type républicain (Assemblée nationale, suffrage universel, droit positif écrit), posant la question délicate de l’articulation entre légitimité démocratique moderne et autorités coutumières ou religieuses.",
+        "Sur le plan social, l’école moderne, le salariat urbain, les migrations internationales et le numérique ont favorisé l’émergence de la famille nucléaire en ville, l’affirmation de l’autonomie individuelle et la remise en cause progressive des barrières de castes (notamment pour les mariages). Cependant, l’idée d’une disparition totale des structures traditionnelles est démentie par les faits : les valeurs négro-africaines font preuve d’une remarquable capacité d’adaptation dans la longue durée.",
+        "Aujourd’hui encore au Sénégal et en Afrique subsaharienne, les solidarités communautaires se réinventent au cœur même des métropoles modernes : tontines financières féminines (natt en wolof), associations de ressortissants finançant écoles et postes de santé dans les villages d’origine, transferts solidaires de la diaspora, médiation sociale des anciens, des chefs religieux et du cousinage à plaisanterie (kal) lors des tensions politiques. L’enjeu du développement contemporain consiste précisément à concilier la modernité institutionnelle et économique avec les ressources éthiques et solidaires héritées des civilisations négro-africaines."
+      ],
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "Éviter l’opposition caricaturale « tradition figée vs modernité »",
+          "contenu": "En conclusion de dissertation, montrez toujours que la tradition négro-africaine est dynamique : loin de disparaître, elle s’hybride avec la modernité (tontines urbaines, solidarité de la diaspora, rôle du kal dans la stabilité nationale sénégalaise)."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Nuancer l’impact de la loi sur le domaine national au Sénégal (1964)",
+          "contenu": "Au Sénégal, la loi du 17 juin 1964 sur le domaine national s’est partiellement inspirée du principe traditionnel de non-appropriation privée marchande de la terre en confiant sa gestion à la communauté (collectivités locales) au profit de ceux qui la mettent en valeur."
         }
       ],
       "formules": []
@@ -80,147 +148,299 @@
     {
       "numero": 1,
       "type": "Application",
-      "titre": "La structure de la famille étendue et du lignage",
-      "enonce": "Dans un village de la savane sénégalaise, la gestion des greniers communs et l'attribution des terres de culture incombent au patriarche. Expliquez comment cette structure lignagère garantit la cohésion sociale et prévient la pauvreté individuelle.",
+      "titre": "Vocabulaire des structures sociales et politiques africaines",
+      "enonce": "Définissez précisément les six termes suivants en précisant le domaine (social, politique ou économique) auquel chacun appartient : a) Lignage ; b) Classes d’âge ; c) Kal / Sanankuya ; d) Société acéphale ; e) Lamanat ; f) Cauris.",
       "corrige_etapes": [
-        "Identifier le rôle central du patriarche comme régulateur des ressources du lignage.",
-        "Expliquer la mise en commun des récoltes dans les greniers collectifs qui protègent les ménages en cas de soudure difficile.",
-        "Démontrer que la prise en charge collective des membres empêche l'exclusion sociale et la précarité individuelle."
+        "a) Lignage (social) : groupe de parenté réunissant tous les descendants en ligne paternelle ou maternelle d’un ancêtre commun connu.",
+        "b) Classes d’âge (social / civique) : regroupement des jeunes nés durant une même période et initiés ensemble, assurant socialisation, travaux collectifs et solidarité.",
+        "c) Kal / Sanankuya (social) : cousinage ou parenté à plaisanterie instituant un pacte de paix, d’humour rituel et d’assistance mutuelle entre lignages ou ethnies.",
+        "d) Société acéphale (politique) : société sans pouvoir étatique centralisé ni roi, gouvernée de façon collégiale par les conseils d’anciens et le consensus (ex. Diola).",
+        "e) Lamanat (économique / foncier) : système traditionnel sénégambien de gestion de la terre inaliénable par un maître de terre (Laman) qui en répartit l’usufruit.",
+        "f) Cauris (économique) : petits coquillages marins ayant servi de monnaie d’échange largement reconnue sur les marchés d’Afrique de l’Ouest."
       ],
       "necessite_schema": false
     },
     {
       "numero": 2,
-      "type": "Approfondissement",
-      "titre": "Monarchie et contre-pouvoirs dans l'ancien Sénégal",
-      "enonce": "Analysez le rôle des assemblées de notables et des dignitaires dans la limitation du pouvoir des rois (Loul, Damel, Bourba) dans les sociétés ouest-africaines précoloniales.",
+      "type": "Application",
+      "titre": "Identifier les contre-pouvoirs dans les monarchies précoloniales",
+      "enonce": "À l’aide de deux exemples précis tirés du cours (par exemple le Cayor/Djolof et l’Empire d’Oyo ou le Fouta-Toro), expliquez deux mécanismes qui limitaient le pouvoir des souverains précoloniaux.",
       "corrige_etapes": [
-        "Poser le paradoxe de la monarchie sacrée : un pouvoir fort mais soumis à des contraintes coutumières strictes.",
-        "Mettre en évidence le rôle des électeurs et des conseils (comme le Grand Conseil du Cayor) qui participent à la désignation et au contrôle du souverain.",
-        "Conclure sur l'existence d'une véritable tradition constitutionnelle coutumière en Afrique précoloniale."
+        "1. L’élection par un collège de grands électeurs : au Cayor (Jawrin Mbul et notables) ou au Djolof (Jaraaf), le roi n’accède pas automatiquement au trône ; il est choisi parmi les candidats légitimes des lignages royaux (garmi) et doit respecter le pacte coutumier.",
+        "2. Le contrôle par les conseils et la possibilité de destitution : la Linguère et les conseils de notables participent aux grandes décisions. Dans l’Empire d’Oyo (Oyo Mesi) ou au Fouta-Toro (conseil des Jaggorde face à l’Almamy), un souverain qui viole la coutume ou tyrannise le peuple peut être destitué."
       ],
       "necessite_schema": false
     },
     {
       "numero": 3,
-      "type": "Sujet_Examen",
-      "titre": "Dissertation historique : Organisation socio-économique de l'Afrique traditionnelle",
-      "enonce": "Sujet : 'L'économie traditionnelle négro-africaine, loin d'être archaïque, était fondée sur une rationalité communautaire axée sur l'autosuffisance et la préservation du milieu.' Discutez cette affirmation en vous appuyant sur le statut de la terre et l'organisation du travail.",
+      "type": "Approfondissement",
+      "titre": "L’économie traditionnelle africaine était-elle une économie fermée de pure subsistance ?",
+      "enonce": "Répondez de manière nuancée et argumentée à cette question en mobilisant les notions de sécurité alimentaire, de marchés locaux, de commerce interrégional et de monnaies traditionnelles.",
       "corrige_etapes": [
-        "Introduction : Définir le cadre spatio-temporel de l'Afrique précoloniale, poser la problématique de la rationalité économique non capitaliste et annoncer le plan (le statut sacré et inaliénable de la terre, l'organisation collective du travail et des solidarités).",
-        "Développement partie 1 : Analyser le statut de la terre (inaliénabilité, rôle du laman, gestion intergénérationnelle qui évite la spéculation et la prolétarisation).",
-        "Développement partie 2 : Analyser l'organisation du travail (entraide, classes d'âge, mbotayé, primauté de la sécurité alimentaire sur la recherche exclusive du profit marchand).",
-        "Conclusion : Synthétiser les arguments montrant que cette économie répondait aux impératifs de survie et d'harmonie sociale, tout en ouvrant sur les bouleversements introduits par la colonisation."
+        "Oui en partie : la priorité est donnée à l’autosubsistance communautaire (agriculture vivrière, greniers collectifs, inaliénabilité de la terre, travail coopératif des classes d’âge) plutôt qu’au profit individuel.",
+        "Mais non, elle n’était pas fermée : les surplus agricoles et artisanaux alimentaient un réseau dense de marchés locaux périodiques et de circuits interrégionaux complémentaires (sel marin et poisson séché contre mil, fer, tissus et noix de kola).",
+        "Existence d’échanges à longue distance et de monnaies : intégration aux commerces transsaharien et de l’océan Indien avec l’usage de monnaies reconnues (cauris, barres de sel, bandes de coton, poudre d’or).",
+        "Conclusion : c’était une économie communautaire ouverte sur l’échange, combinant sécurité alimentaire locale et dynamisme commercial."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Tradition communautaire et défis de la modernité urbaine au Sénégal",
+      "enonce": "Montrez par des exemples concrets comment les solidarités issues de l’organisation traditionnelle négro-africaine se maintiennent et se transforment aujourd’hui dans les villes africaines comme Dakar.",
+      "corrige_etapes": [
+        "Mutations visibles : l’urbanisation et le salariat réduisent la taille des ménages (tendance à la famille nucléaire), affaiblissent le lamanat rural et font reculer les tabous liés aux castes dans la vie professionnelle et citoyenne.",
+        "Permanences adaptées : développement des tontines urbaines (natt) qui prolongent l’entraide financière communautaire, vitalité des associations de ressortissants et de la solidarité familiale élargie (transferts de la diaspora).",
+        "Régulation sociale et politique : rôle toujours actif du cousinage à plaisanterie (kal) dans la cohésion nationale et des autorités morales/coutumières dans la prévention des conflits."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "Dissertation type BAC Sénégal — Pouvoir et solidarité dans la société négro-africaine traditionnelle",
+      "enonce": "Sujet : « L’organisation sociale, politique et économique négro-africaine traditionnelle était-elle fondée sur la primauté de la communauté et la recherche de l’équilibre ? » Vous traiterez ce sujet dans une dissertation structurée.",
+      "corrige_etapes": [
+        "Introduction : Amorce sur la richesse institutionnelle et humaniste des sociétés négro-africaines précoloniales, longtemps caricaturées par l’idéologie coloniale. Définition des termes clés (organisation sociale, politique, économique ; communauté et équilibre). Problématique : Dans quelle mesure les structures sociales, les institutions politiques et les pratiques économiques du monde négro-africain traditionnel privilégiaient-elles la cohésion collective et la régulation des pouvoirs, et quelles en étaient les limites ? Annonce d’un plan en trois parties.",
+        "I. Une organisation sociale centrée sur la solidarité et la cohésion du groupe : A) La famille étendue, le lignage et le clan comme cadres protecteurs de l’individu. B) Les institutions transversales d’intégration et de paix : classes d’âge, cousinage à plaisanterie (kal / sanankuya) et solidarité cérémonielle. C) Une société toutefois hiérarchisée (hommes libres, castes artisanales spécialisées ñeeño, statut des captifs) mais tempérée par l’interdépendance et le rôle éminent des femmes (matrilinéarité, Linguère).",
+        "II. Une vie politique variée mais marquée par le consensus et les contre-pouvoirs : A) Les sociétés acéphales (Diola, Igbo) fondées sur la collégialité des conseils d’anciens et la palabre consensuelle. B) Les monarchies sacrées (Djolof, Cayor, Mali, Oyo) où le roi est le garant cosmique et moral de la prospérité. C) Des contre-pouvoirs constitutionnels coutumiers efficaces (grands électeurs Jaraaf, conseils de notables, droit de destitution) qui limitent l’arbitraire sans empêcher totalement les guerres dynastiques.",
+        "III. Une économie communautaire tournée vers la sécurité collective et l’échange : A) Le caractère sacré et inaliénable de la terre (système du lamanat) empêchant l’accaparement spéculatif. B) Le travail collectif (classes d’âge, santaane) et les greniers lignagers comme remparts contre la précarité. C) L’ouverture commerciale par les marchés périodiques, l’artisanat et les monnaies traditionnelles (cauris, or), avant les bouleversements introduits par la traite, la colonisation et l’économie marchande moderne.",
+        "Conclusion : Bilan confirmant que la recherche de l’équilibre communautaire et la limitation des excès individuels constituent l’âme de la civilisation négro-africaine traditionnelle. Ouverture sur la manière dont ces valeurs (solidarité, palabre, gestion durable) peuvent inspirer la gouvernance africaine contemporaine."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Commentaire de texte historique type BAC Sénégal — Le régime foncier traditionnel en Afrique noire",
+      "enonce": "Texte : « Dans la conception négro-africaine traditionnelle, la terre n’est pas un bien individuel dont on puisse disposer par vente ou par spéculation. Elle est d’abord un héritage sacré confié par les ancêtres fondateurs à la lignée et à la communauté villageoise. Le maître de la terre — appelé Laman en pays wolof et sérère — n’en est pas le propriétaire absolu au sens romain du terme, mais le gérant moral et rituel. Il accorde à chaque famille le droit de cultiver les parcelles nécessaires à sa subsistance, et ce droit se maintient tant que la terre est effectivement mise en valeur par le travail. » (Synthèse d’anthropologie historique sur le lamanat en Sénégambie).\nConsignes : 1) Présentez le thème du texte et définissez la notion de lamanat. 2) Expliquez pourquoi le texte distingue la conception négro-africaine de la terre de la « propriété absolue au sens romain ». 3) Montrez quelles conséquences sociales et économiques découlait de ce système, puis évoquez son évolution depuis la période coloniale.",
+      "corrige_etapes": [
+        "1. Présentation et définition : Le document porte sur le droit foncier traditionnel négro-africain, illustré par le lamanat en Sénégambie (pays wolof et sérère). Le lamanat est l’institution coutumière dans laquelle le Laman (descendant du premier défricheur) administre la terre au nom de la communauté et des ancêtres.",
+        "2. Opposition avec la propriété romaine/occidentale : Dans le droit romain et moderne, la propriété privée donne le droit d’user, de jouir et de vendre ou aliéner la terre comme une marchandise. Dans la tradition africaine, la terre est sacrée et inaliénable : nul ne peut la vendre définitivement ; le Laman n’est qu’un gérant rituel et le paysan détient un droit d’usufruit lié à la mise en valeur effective par le travail.",
+        "3. Conséquences et évolution historique : Conséquences positives : accès équitable de chaque famille à un moyen de subsistance, absence de paysans sans terre, préservation écologique pour les générations futures. Évolution : la colonisation introduit l’immatriculation foncière privée et les cultures de rente (arachide) qui fragilisent le lamanat ; après l’indépendance, des textes comme la loi sénégalaise sur le domaine national (1964) tentent de concilier l’héritage communautaire (terre à celui qui la travaille) avec les impératifs du développement moderne, aujourd’hui encore confrontés à la pression urbaine et à l’accaparement foncier."
       ],
       "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "Quel est le socle fondamental de l'organisation sociale en Afrique noire traditionnelle ?",
+      "question": "Comment qualifie-t-on une filiation transmise par la lignée maternelle, très répandue chez les Sérères, les Akan et dans les lignages royaux wolofs ?",
       "options": [
-        "L'État centralisé",
-        "La famille étendue et le lignage",
-        "Le syndicat professionnel",
-        "La classe sociale bourgeoise"
+        "Patrilinéaire",
+        "Matrilinéaire",
+        "Unilinéaire fiscale",
+        "Corporative"
       ],
       "correctIndex": 1,
-      "explanation": "La société traditionnelle repose avant tout sur la parenté, incarnée par la famille étendue et le lignage."
+      "explanation": "La filiation matrilinéaire (meen en wolof, tim en sérère) joue un rôle clé dans la transmission du sang, des biens et de la légitimité dynastique."
     },
     {
-      "question": "Comment qualifie-t-on la terre dans l'économie traditionnelle négro-africaine ?",
+      "question": "Quelle institution traditionnelle permet de prévenir et de désamorcer les conflits entre ethnies ou patronymes alliés par l’humour rituel ?",
       "options": [
-        "Un bien marchand aliénable",
-        "Une propriété privée individuelle",
-        "Un bien sacré et inaliénable appartenant aux ancêtres",
-        "Une ressource entièrement publique gérée par l'administration coloniale"
-      ],
-      "correctIndex": 2,
-      "explanation": "La terre est inaliénable, considérée comme un dépôt sacré confié par les ancêtres aux vivants."
-    },
-    {
-      "question": "Quel rôle jouent les classes d'âge dans la société traditionnelle ?",
-      "options": [
-        "Elles servent uniquement à organiser des festivités musicales",
-        "Elles constituent un instrument de socialisation et de mobilisation pour les travaux collectifs",
-        "Elles élisent directement le roi des empires",
-        "Elles remplacent les conseils de famille"
+        "Le lamanat",
+        "La parenté ou cousinage à plaisanterie (kal / sanankuya)",
+        "Le double collège",
+        "La capitation"
       ],
       "correctIndex": 1,
-      "explanation": "Les classes d'âge structurent la jeunesse pour l'éducation, l'initiation et l'exécution des grands travaux d'intérêt commun."
+      "explanation": "Le cousinage à plaisanterie interdit la violence et impose la solidarité et la médiation entre groupes alliés."
     },
     {
-      "question": "Qu'est-ce qui caractérise le pouvoir dans les monarchies sacrées africaines ?",
+      "question": "Dans la société wolof traditionnelle, quel terme désigne les corps de métiers artisanaux et les griots (forgerons, tisserands, cordonniers, gewel) ?",
       "options": [
-        "Une absence totale de lois",
-        "Un pouvoir absolu et tyrannique sans aucun contrôle",
-        "Une légitimité sacrée tempérée par des contre-pouvoirs institutionnels et coutumiers",
-        "Un système purement démocratique de type occidental"
-      ],
-      "correctIndex": 2,
-      "explanation": "Bien que sacrées, ces monarchies possédaient des contre-pouvoirs stricts (conseils, dignitaires) pour limiter les dérives."
-    },
-    {
-      "question": "Quelle institution désigne les corps de métiers spécialisés dans l'Afrique de l'Ouest ?",
-      "options": [
-        "Les classes d'âge",
-        "Les castes ou nyamakala",
-        "Les corporations coloniales",
-        "Les conseils des anciens"
+        "Les Geer",
+        "Les Ñeeño",
+        "Les Garmi",
+        "Les Laman"
       ],
       "correctIndex": 1,
-      "explanation": "Les castes regroupent les artisans spécialisés (forgerons, griots, etc.) détenteurs de savoirs techniques."
+      "explanation": "Les Ñeeño (équivalent des Nyamakala en pays mandingue) regroupent les artisans et détenteurs de la parole, indispensables à la vie sociale."
     },
     {
-      "question": "Quel est le principal objectif de l'économie traditionnelle par rapport au profit ?",
+      "question": "Quel rôle principal remplissent les classes d’âge (maas) dans la société négro-africaine traditionnelle ?",
       "options": [
-        "L'accumulation maximale de capital financier",
-        "La recherche de la plus-value boursière",
-        "L'autosuffisance et la cohésion communautaire",
-        "L'exportation systématique vers l'Europe"
+        "Percevoir l’impôt colonial",
+        "Assurer l’éducation civique, la solidarité horizontale et les travaux collectifs d’intérêt général",
+        "Interdire les échanges entre villages",
+        "Nommer les gouverneurs européens"
       ],
-      "correctIndex": 2,
-      "explanation": "L'économie traditionnelle privilégie la sécurité alimentaire et la reproduction sociale du groupe plutôt que le profit individuel."
+      "correctIndex": 1,
+      "explanation": "Les classes d’âge tissent des liens de fraternité durables entre pairs initiés ensemble et mobilisent la jeunesse pour la communauté."
+    },
+    {
+      "question": "Quelle société sénégalaise illustre traditionnellement le modèle de la société acéphale (sans roi ni État centralisé), fondée sur le consensus et les bois sacrés ?",
+      "options": [
+        "Le royaume du Cayor",
+        "Les Diola de Basse-Casamance",
+        "L’Empire du Djolof",
+        "Le royaume du Sine"
+      ],
+      "correctIndex": 1,
+      "explanation": "La société diola traditionnelle privilégie une organisation décentralisée, égalitaire et consensuelle sans monarchie."
+    },
+    {
+      "question": "Quel titre portait le souverain du royaume du Cayor au Sénégal précolonial ?",
+      "options": [
+        "Bourba",
+        "Damel",
+        "Almamy",
+        "Mansa"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le Damel régnait sur le Cayor (le Bourba sur le Djolof, le Teigne sur le Baol, l’Almamy sur le Fouta-Toro)."
+    },
+    {
+      "question": "Quel rôle politique occupait la Linguère dans les royaumes wolofs et sérères ?",
+      "options": [
+        "Simple servante du palais",
+        "Reine mère ou sœur aînée du souverain, haute dignitaire siégeant au conseil et disposant de ses propres fiefs",
+        "Chef militaire étranger",
+        "Marchande caravanière du Sahara"
+      ],
+      "correctIndex": 1,
+      "explanation": "La Linguère représentait la lignée maternelle royale et exerçait une autorité politique, arbitrale et morale considérable."
+    },
+    {
+      "question": "Dans le royaume du Fouta-Toro après la révolution toroodo de 1776, quel principe limitait le pouvoir de l’Almamy ?",
+      "options": [
+        "Il était élu par un conseil d’électeurs (Jaggorde) et pouvait être destitué en cas de manquement",
+        "Il était nommé à vie par le roi de France",
+        "Il gouvernait sans aucun conseil",
+        "Son pouvoir ne durait qu’une semaine"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le régime de l’Almamiyat reposait sur l’élection et le contrôle permanent par les grands électeurs lettrés."
+    },
+    {
+      "question": "Quel principe fondamental régit le statut de la terre dans l’économie négro-africaine traditionnelle ?",
+      "options": [
+        "La spéculation immobilière individuelle",
+        "L’inaliénabilité : la terre appartient aux ancêtres et à la communauté, et seul l’usufruit est attribué pour la culture",
+        "La propriété exclusive des commerçants étrangers",
+        "L’interdiction de cultiver les céréales"
+      ],
+      "correctIndex": 1,
+      "explanation": "La terre est un patrimoine sacré et collectif qui ne se vend pas ; son usage est garanti à celui qui la travaille."
+    },
+    {
+      "question": "Comment s’appelle en milieu wolof la mobilisation collective d’entraide pour cultiver un champ ou réaliser un grand travail ?",
+      "options": [
+        "Le santaane",
+        "Le mithqal",
+        "Le tarikh",
+        "Le corpus separatum"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le santaane mobilise les jeunes et voisins dans une ambiance festive pour soutenir un membre de la communauté lors des grands travaux agricoles."
+    },
+    {
+      "question": "Lequel de ces objets a largement servi de monnaie traditionnelle sur les marchés d’Afrique de l’Ouest ?",
+      "options": [
+        "Le billet de banque en papier",
+        "Le coquillage cauri",
+        "La pièce d’euro",
+        "Le chèque bancaire"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les cauris, ainsi que les barres de sel, les bandes de coton et la poudre d’or, assuraient la fluidité des échanges commerciaux."
+    },
+    {
+      "question": "Quelle pratique urbaine contemporaine au Sénégal illustre la réinvention moderne des solidarités communautaires traditionnelles ?",
+      "options": [
+        "Les tontines financières (natt) et les associations de ressortissants",
+        "L’abandon total de la famille élargie",
+        "Le retour au troc exclusif dans les banques",
+        "La suppression des marchés hebdomadaires"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les tontines (natt) et caisses d’entraide prolongent l’esprit de solidarité communautaire au cœur de l’économie urbaine moderne."
     }
   ],
   "fiche_memo": [
-    "La société traditionnelle est holiste : le groupe prime sur l'individu.",
-    "Le lignage et la famille étendue constituent le socle de la solidarité et de l'identité.",
-    "Les classes d'âge encadrent la jeunesse et assurent la mobilisation pour le travail (mbotayé).",
-    "Les castes (nyamakala) regroupent les corps de métiers spécialisés indispensables à la communauté.",
-    "La terre est inaliénable : elle appartient aux ancêtres, aux vivants et aux générations futures.",
-    "Les monarchies sacrées disposent d'une légitimité religieuse mais sont encadrées par des contre-pouvoirs coutumiers.",
-    "Les marchés locaux sont des carrefours d'échanges économiques et de sociabilité."
+    "Primauté du groupe : la société traditionnelle repose sur la famille étendue, le lignage (patrilinéaire ou matrilinéaire) et le clan, garants de protection et de solidarité.",
+    "Cohésion sociale : classes d’âge (maas), cousinage à plaisanterie (kal / sanankuya) et complémentarité entre hommes libres (geer) et castes artisanales spécialisées (ñeeño / nyamakala).",
+    "Diversité politique : sociétés acéphales/segmentaires (Diola, Igbo) gouvernées par les conseils d’anciens et le consensus sous l’arbre à palabres, face aux monarchies sacrées (Djolof, Cayor, Mali, Oyo).",
+    "Contre-pouvoirs coutumiers : élection royale par des grands électeurs (Jaraaf, Jaggorde), rôle politique de la Linguère, conseils de notables et procédures de destitution contre la tyrannie.",
+    "Statut sacré de la terre : la terre est inaliénable (patrimoine des ancêtres et des générations futures) ; le Laman (système du lamanat) en attribue l’usufruit selon les besoins.",
+    "Travail et échanges : entraide collective (santaane), greniers communs, artisanat spécialisé, marchés périodiques, commerce interrégional et monnaies traditionnelles (cauris, bandes de coton, or).",
+    "Permanences actuelles : malgré les mutations coloniales et urbaines, les solidarités se réinventent (tontines natt, diaspora, kal, loi sénégalaise de 1964 sur le domaine national)."
   ],
   "lexique": [
     {
+      "terme": "Famille étendue",
+      "definition": "Cellule sociale regroupant plusieurs générations issues d’un même ancêtre sous l’autorité morale d’un doyen ou patriarche."
+    },
+    {
       "terme": "Lignage",
-      "definition": "Ensemble des descendants en ligne directe d'un ancêtre commun connu."
+      "definition": "Ensemble des personnes descendant en ligne paternelle (patrilignage) ou maternelle (matrilignage) d’un ancêtre commun connu."
     },
     {
-      "terme": "Classes d'âge",
-      "definition": "Groupement d'individus nés au cours d'une même période, unis par des rites d'initiation et des devoirs collectifs."
+      "terme": "Castes (ñeeño / nyamakala)",
+      "definition": "Groupes socioprofessionnels endogames spécialisés dans l’artisanat et la parole (forgerons, griots, tisserands, cordonniers), détenteurs de savoirs respectés."
     },
     {
-      "terme": "Castes",
-      "definition": "Groupes sociaux endogames exerçant un métier artisanal ou artistique spécifique (forgerons, griots)."
+      "terme": "Classes d’âge",
+      "definition": "Associations regroupant les individus d’une même génération initiés ensemble, piliers de l’éducation civique et des travaux collectifs."
     },
     {
-      "terme": "Inaliénable",
-      "definition": "Caractérise un bien qui ne peut être ni vendu, ni cédé de manière définitive à autrui."
+      "terme": "Cousinage à plaisanterie (kal / sanankuya)",
+      "definition": "Pacte coutumier unissant deux lignages ou ethnies par l’humour rituel, la solidarité obligatoire et l’interdiction de la violence."
+    },
+    {
+      "terme": "Société acéphale",
+      "definition": "Société sans État centralisé ni roi, régulée par les conseils d’anciens, les lignages et la recherche du consensus."
     },
     {
       "terme": "Monarchie sacrée",
-      "definition": "Régime politique où le pouvoir du souverain trouve sa source et sa légitimité dans le sacré et l'ancrage ancestral."
+      "definition": "Royauté dans laquelle le souverain, légitimé par les ancêtres et le sacré, garantit l’ordre cosmique tout en étant encadré par des contre-pouvoirs."
     },
     {
-      "terme": "Gérontocratie",
-      "definition": "Système politique où le pouvoir est exercé par les vieillards ou les anciens, réputés pour leur sagesse."
+      "terme": "Linguère",
+      "definition": "Haute dignitaire féminine (mère ou sœur du roi) dans les royaumes wolofs et sérères, disposant d’un rôle politique et arbitral majeur."
+    },
+    {
+      "terme": "Lamanat",
+      "definition": "Système foncier traditionnel sénégambien dans lequel le Laman gère la terre inaliénable de la communauté et répartit son droit d’usage."
+    },
+    {
+      "terme": "Cauris",
+      "definition": "Coquillages marins utilisés comme monnaie d’échange dans une grande partie de l’Afrique précoloniale."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Société",
+      "front": "Quels sont les quatre grands piliers de la cohésion sociale dans le monde négro-africain traditionnel ?",
+      "back": "La famille étendue et le lignage, les classes d’âge (maas), le cousinage à plaisanterie (kal / sanankuya) et la solidarité communautaire."
+    },
+    {
+      "tag": "Castes",
+      "front": "Pourquoi ne faut-il pas confondre les castes ouest-africaines (ñeeño / nyamakala) avec celles de l’Inde ?",
+      "back": "En Afrique de l’Ouest, ce sont des corps de métiers spécialisés (forgerons, griots, tisserands) détenteurs de savoirs respectés, liés par réciprocité aux hommes libres et non par un tabou religieux d’intouchabilité."
+    },
+    {
+      "tag": "Politique",
+      "front": "Comment se prennent les décisions dans une société acéphale comme celle des Diola ?",
+      "back": "De façon collégiale et égalitaire par les conseils d’anciens, les lignages et la palabre visant le consensus plutôt que l’autoritarisme."
+    },
+    {
+      "tag": "Contre-pouvoirs",
+      "front": "Citez trois contre-pouvoirs qui limitaient l’autorité des rois précoloniaux en Afrique de l’Ouest.",
+      "back": "Le collège des grands électeurs (Jaraaf au Djolof/Cayor, Jaggorde au Fouta), la Linguère (reine mère) et le droit de destitution (Oyo Mesi chez les Yoruba)."
+    },
+    {
+      "tag": "Économie foncière",
+      "front": "Que signifie le principe d’inaliénabilité de la terre dans le système du lamanat ?",
+      "back": "La terre appartient aux ancêtres et aux générations futures ; elle ne peut être vendue. Le Laman en concède seulement le droit d’usage (usufruit) à ceux qui la cultivent."
+    },
+    {
+      "tag": "Échanges",
+      "front": "Quelles preuves montrent que l’économie traditionnelle africaine était ouverte aux échanges ?",
+      "back": "Les marchés périodiques, le commerce interrégional (sel, poisson, kola, tissus, fer), les échanges transsahariens et l’usage de monnaies (cauris, barres de sel, poudre d’or)."
     }
   ],
   "metadata_future": {
     "wolof_pret": false
-  },
-  "partie": "Histoire ancienne et précoloniale de l'Afrique",
-  "resume_court": "Étude approfondie de l'organisation sociale (lignage, castes, classes d'âge), politique (monarchies sacrées et contre-pouvoirs) et économique (terre inaliénable, travail collectif) de l'Afrique noire traditionnelle."
+  }
 }

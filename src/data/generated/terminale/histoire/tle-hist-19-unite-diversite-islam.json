@@ -6,69 +6,140 @@
   "numero_chapitre": 19,
   "titre_chapitre": "Unité et diversité du monde musulman",
   "duree_heures": 4,
+  "partie": "Partie IV — Étude des civilisations : la civilisation musulmane",
+  "resume_court": "Ce chapitre synthétise les tensions créatrices entre l’unité spirituelle et rituelle de la Oumma et la grande diversité doctrinale, culturelle et géopolitique du monde musulman : grands courants historiques (sunnisme, chiisme, kharidjisme), essor du soufisme et rôle structurant des confréries au Sénégal (Qadiriyya, Tidjaniyya, Mouridisme, Layènes), géographie contemporaine de l’islam et modèle sénégalais de dialogue islamo-chrétien.",
   "objectifs_pedagogiques": [
-    "Identifier ce qui fonde l'unite spirituelle et rituelle des musulmans",
-    "Expliquer l'origine historique et les differences entre sunnisme, chiisme et kharidjisme",
-    "Comprendre la diversite geographique actuelle et le role des confreries soufies"
+    "Identifier les fondements dogmatiques, rituels et culturels qui assurent l’unité spirituelle de la Oumma à travers le monde.",
+    "Expliquer les origines historiques et les spécificités doctrinales des trois grands courants de l’islam : sunnisme, chiisme et kharidjisme.",
+    "Analyser le soufisme et le rôle spirituel, social, éducatif et économique des grandes confréries musulmanes au Sénégal (Qadiriyya, Tidjaniyya, Mouridisme, Layènes).",
+    "Décrire la diversité géographique, démographique et politique du monde musulman contemporain (majorité asiatique, pluralité des régimes, défis de la modernité).",
+    "Mettre en valeur l’originalité du modèle sénégalais de laïcité apaisée et de dialogue islamo-chrétien."
   ],
   "prerequis": [
-    "La naissance de l'Islam et l'expansion au Moyen-Age",
-    "Les grands empires islamiques historiques",
-    "Les concepts de base de la geopolitique contemporaine"
+    "Connaissance des fondements religieux de l’islam (Coran, Sunna, cinq piliers, écoles juridiques).",
+    "Repères sur la Grande Fitna (656-661) et l’histoire des califats médiévaux.",
+    "Connaissance de l’histoire coloniale et contemporaine du Sénégal."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Quel courant doctrinal regroupe aujourd’hui environ 85 à 90 % des musulmans dans le monde ?",
+      "options": [
+        "Le chiisme",
+        "Le sunnisme",
+        "Le kharidjisme",
+        "L’ibadisme"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le sunnisme est largement majoritaire dans le monde musulman (85 à 90 %), suivi du chiisme (10 à 15 %) et de l’ibadisme issu du kharidjisme (moins de 1 %)."
+    },
+    {
+      "question": "Quelle confrérie soufie proprement sénégalaise a été fondée par Cheikh Ahmadou Bamba autour de Touba à la fin du XIXe siècle ?",
+      "options": [
+        "La Tidjaniyya",
+        "La Qadiriyya",
+        "Le Mouridisme",
+        "La Sanusiyya"
+      ],
+      "correctIndex": 2,
+      "explanation": "Cheikh Ahmadou Bamba (1853-1927) a fondé la voie mouride (Mouridiyya) et la ville sainte de Touba, en alliant spiritualité, non-violence face au colonisateur et sanctification du travail."
+    },
+    {
+      "question": "Dans quelle grande région du monde vit aujourd’hui la majorité démographique des musulmans ?",
+      "options": [
+        "Au Moyen-Orient arabe",
+        "En Asie du Sud et du Sud-Est (Indonésie, Pakistan, Inde, Bangladesh)",
+        "En Europe occidentale",
+        "En Amérique du Nord"
+      ],
+      "correctIndex": 1,
+      "explanation": "Plus de 60 % des musulmans vivent en Asie (l’Indonésie étant le premier pays musulman par la population), alors que les pays arabes représentent environ 20 % de la Oumma."
+    }
   ],
   "sections": [
     {
-      "titre": "1. Les fondements spirituels et rituels de l'unite musulmane",
+      "titre": "1. Les facteurs d’unité spirituelle, rituelle et culturelle de la Oumma",
       "explication_complete": [
-        "Malgré son immense diversité géographique, linguistique et culturelle, le monde musulman est cimente par un socle dogmatique et rituel commun intangible. Cette unite se fonde d'abord sur la profession de foi (Shahada), l'unicite divine absolue (Tawhid) et la centralite du Coran considere comme la parole innee et inimitable d'Allah.",
-        "A ce socle s'ajoutent les cinq piliers de l'islam qui rythment la vie quotidienne du croyant du Nord au Sud de la planeta, creant une fraternite transnationale (la Oumma). La priere orientee vers la Mecque, le jeun du ramadan, l'aumone legale (Zakat) et le pèlerinage aux lieux saints constituent des marqueurs d'appartenance universelle indissociables.",
-        "Sur le plan juridique, la charia et les sources jurisprudentielles (Coran, Sunna, Ijma, Qiyas) unifient la vision morale et normative des populations, meme si les applications varient selon les ecoles juridiques (madhhabs) sunnites hanafite, malikite, chaféite et hanbalite."
+        "Fort aujourd’hui de près de deux milliards de fidèles répartis sur les cinq continents, le monde musulman présente une unité spirituelle et rituelle remarquable qui transcende les frontières étatiques, les langues et les ethnies. Cette unité repose en premier lieu sur un socle dogmatique identique partagé par tous les courants : la profession de foi (Shahada), l’unicité absolue de Dieu (Tawhid), la reconnaissance de Mouhammad (PSL) comme dernier des prophètes et l’unicité du texte sacré, le Coran, lu et récité partout dans le monde dans sa version arabe originelle sans aucune divergence textuelle entre sunnites et chiites.",
+        "L’unité de la Oumma s’exprime ensuite de manière visible et quotidienne à travers les cinq piliers de l’islam. Cinq fois par jour, de Dakar à Jakarta et de Casablanca à Karachi, les fidèles accomplissent les mêmes gestes de prière (Salat) tournés vers un centre géographique unique, la Kaaba de La Mecque (Qibla). Le jeûne simultané du mois de Ramadan, la solidarité de la Zakat et surtout le grand pèlerinage du Hajj — où des millions de croyants de toutes origines se retrouvent vêtus du même ihram blanc — réactivent chaque année le sentiment d’appartenance à une fraternité universelle.",
+        "Un patrimoine culturel et mémoriel commun renforce cette cohésion : la langue arabe comme langue liturgique universelle (même chez les peuples non arabophones qui constituent 80 % de la Oumma), le calendrier lunaire hégirien, les grandes fêtes partagées de l’Aïd al-Fitr (Korité) et de l’Aïd al-Adha (Tabaski), ainsi qu’un vocabulaire éthique et spirituel commun (salam, baraka, jihad au sens d’effort moral, zakat).",
+        "Sur le plan contemporain, ce sentiment de solidarité s’est traduit par la création en 1969 d’une organisation intergouvernementale dédiée : l’Organisation de la Coopération Islamique (OCI), qui regroupe 57 États membres — dont le Sénégal, pays très actif qui a accueilli deux sommets de l’OCI à Dakar (1991 et 2008) — pour promouvoir la coopération économique, culturelle et humanitaire entre pays musulmans."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "Le Dogme de l'Unite (Tawhid)",
-          "contenu": "Le principe fondamental de l'islam repose sur le monotheïsme absolu, rejetant toute association (shirk). C'est le ciment primordial de la Oumma au-delà des divergences politiques et ethniques."
+          "titre": "Distinguer l’unité religieuse de la diversité politique",
+          "contenu": "Dans le monde musulman, l’unité est d’abord spirituelle, scripturaire et rituelle (un seul Dieu, un seul Coran, une seule Qibla, cinq piliers), même si l’unité politique impériale a disparu depuis le Moyen Âge."
         },
         {
           "type": "METHODE",
-          "titre": "Analyse d'un texte historique ou religieux",
-          "contenu": "Pour traiter une question portant sur l'unite musulmane, il convient de distinguer soigneusement le dogme theologique (invariable) des pratiques culturelles et des clivages politiques (variables)."
-        }
-      ],
-      "formules": [
-        "Tawhid = Unicite divine absolue",
-        "Oumma = Communaute universelle des croyants"
-      ]
-    },
-    {
-      "titre": "2. Les origines des divisions historiques : sunnisme, chiisme et kharidjisme",
-      "explication_complete": [
-        "Les divisions au sein du monde musulman ne relèvent pas initialement du dogme, mais d'une question politique cruciale surgie des la mort du prophete Mahomet en 632 : la succession a la tete de la Oumma et la direction de l'Etat islamique.",
-        "Le sunnisme, majoritaire a l'echelle mondiale, defend le principe de l'election et de la legitimite des quatre premiers califes bien guides, privilegiant le consensus de la communaute et la tradition prophetique. Le chiisme emerge du parti d'Ali (Shi'at Ali), cousin et gendre du Prophete, affirmant que la direction de la communaute revient de droit divin aux descendants directs de la famille prophetique (les imams).",
-        "Le kharidjisme, plus ancien des mouvements dissidents, nait lors de la bataille de Siffin en 657 suite a l'arbitrage entre Ali et Mu'awiya. Les kharidjites soutiennent une conception rigoriste et egalitaire du pouvoir, estimant que tout musulman pieux, quelle que soit son origine, peut pretendre au califat, et que le pecheur grave est exclu de la communaute."
-      ],
-      "encadres": [
-        {
-          "type": "EXEMPLE_RESOLU",
-          "titre": "La crise de la succession apres 632",
-          "contenu": "Enonce : Expliquez comment la question du califat a fracture l'islam primitif.\nResolution : La mort du Prophete sans heir male designe a ouvert une crise institutionnelle. La nomination d'Abu Bakr a l'egard de la majorite contraste avec la revendication legitimiste d'Ali, creant la faille originelle entre sunnites et chiites."
+          "titre": "Construire un plan équilibré sur « Unité et diversité »",
+          "contenu": "Face à un sujet intitulé « Unité et diversité du monde musulman », évitez de juxtaposer deux catalogues : montrez comment un socle religieux unique s’est incarné dans des courants historiques, des confréries et des aires culturelles plurielles sans perdre son identité."
         }
       ],
       "formules": []
     },
     {
-      "titre": "3. Diversite geographique actuelle et specificites des confreries soufies",
+      "titre": "2. Les grands courants doctrinaux : sunnisme, chiisme et kharidjisme",
       "explication_complete": [
-        "Aujourd'hui, la geographie de l'islam s'est considerablement eloignee de son berceau moyen-oriental. L'Asie abrite la plus grande concentration de musulmans au monde, avec des pays comme l'Indonasie, le Pakistan, l'Inde et le Bangladesh. Le Moyen-Orient reste le cœur historique et symbolique, tandis que l'Afrique subsaharienne et du Nord presente une vitalite religieuse remarquable.",
-        "En Afrique de l'Ouest, et particulierement au Senegal, l'islam s'est structure en profondeur grace au soufisme, dimension mystique et spirituelle de l'islam. Les confreries (Tidjaniya, Mouridisme, Qadiriya, Layene) jouent un role sociopolitique et economique majeur.",
-        "Ces confreries agissent comme des agents de cohesion sociale, de regulation politique et de transmission des valeurs de paix, de travail et de solidarite, modelant l'identite particuliere de l'islam senegalais marque par la tolerance et le dialogue interreligieux."
+        "La division interne de l’islam en trois grands courants historiques trouve son origine non pas dans un désaccord sur le Coran, mais dans une crise politique majeure : la question de la succession du Prophète (le califat) et la « Grande Fitna » (656-661) opposant le quatrième calife Ali ibn Abi Talib au gouverneur omeyyade Mu’awiya. De cet affrontement sont nées trois grandes familles doctrinales : le sunnisme, le chiisme et le kharidjisme.",
+        "Le sunnisme (Ahl al-Sunna wal-Jama’a, « gens de la Tradition et de la Communauté »), largement majoritaire aujourd’hui (85 à 90 % des musulmans, dominant au Maghreb, en Afrique subsaharienne, en Égypte, en Turquie et en Asie du Sud-Est), reconnaît la légitimité des quatre premiers califes Rachidun (Abou Bakr, Omar, Othmân, Ali). Il considère que le chef de la communauté doit être choisi par consensus selon ses compétences, sans droit héréditaire sacré, et s’appuie sur le Coran, la Sunna (recueils d’Al-Boukhari et Mouslim) et les quatre écoles juridiques orthodoxes (hanafite, malikite, chaféite, hanbalite). Le sunnisme ne possède pas de clergé hiérarchisé : l’autorité religieuse y appartient aux savants (oulémas).",
+        "Le chiisme (de Shi’at Ali, « le parti d’Ali »), qui rassemble 10 à 15 % des musulmans (majoritaire en Iran, en Irak, à Bahreïn et en Azerbaïdjan, avec d’importantes communautés au Liban, au Yémen et au Pakistan), affirme que la direction légitime de la Oumma revenait de droit à Ali et à sa descendance issue du Prophète (Ahl al-Bayt). Le drame de Kerbala (680), au cours duquel Al-Hussein (petit-fils du Prophète) est tué par les troupes omeyyades, forge l’identité spirituelle chiite commémorée lors de l’Achoura. Les chiites vénèrent la figure de l’Imam, guide spirituel inspiré et doté d’un clergé structuré (ayatollahs). Le chiisme se subdivise principalement en chiisme duodécimain (le plus nombreux, reconnaissant douze imams, religion d’État en Iran), ismaélien (septimain, à l’origine des Fatimides) et zaydite (présent au Yémen).",
+        "Le kharidjisme (« ceux qui sortent ») naît en 657 lorsque des partisans radicaux d’Ali refusent l’arbitrage de Siffin. Rejetant toute légitimité dynastique ou tribale, les kharidjites proclamaient que n’importe quel musulman pieux, même un esclave noir, pouvait devenir calife, mais excommuniaient les pêcheurs graves. Ses branches extrémistes ont disparu au Moyen Âge, laissant place aujourd’hui à une branche modérée et tolérante : l’ibadisme, majoritaire au sultanat d’Oman et présent dans quelques communautés du Maghreb (Mzab en Algérie, Djerba en Tunisie)."
       ],
       "encadres": [
         {
           "type": "ATTENTION",
-          "titre": "Confusions frequentes en geographie religieuse",
-          "contenu": "Ne pas confondre 'monde arabe' et 'monde musulman'. Les Arabes ne representent qu'une minorite (environ 20%) de la population musulmane mondiale, la majorite se trouvant en Asie."
+          "titre": "Origine politique avant d’être théologique",
+          "contenu": "Rappelez toujours que le clivage sunnisme / chiisme / kharidjisme est né d’un conflit politique sur la légitimité du pouvoir après la mort du Prophète (632-661), avant de se traduire progressivement par des sensibilités théologiques, juridiques et rituelles distinctes."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Répartition actuelle des trois courants",
+          "contenu": "Sunnisme : ~85-90 % (Sénégal, Maroc, Égypte, Arabie saoudite, Turquie, Indonésie). Chiisme : ~10-15 % (Iran, Irak, Liban sud, Bahreïn, Yémen). Ibadisme (issu du kharidjisme) : < 1 % (Oman, Mzab, Djerba)."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "3. Le soufisme et le rayonnement des confréries musulmanes au Sénégal",
+      "explication_complete": [
+        "Au-delà des clivages juridiques, le soufisme (tasawwuf) représente la dimension mystique, intérieure et spirituelle de l’islam. Né dès les premiers siècles de l’Hégire en réaction au matérialisme impérial, il vise la purification du cœur, l’amour de Dieu et la maîtrise de l’ego à travers le rappel divin (dhikr), la méditation et l’accompagnement par un maître spirituel (cheikh ou mourchid). À partir du XIIe siècle, le soufisme s’organise en confréries ou voies initiatiques (turuq, sing. tariqa) qui ont joué un rôle décisif dans la diffusion pacifique de l’islam en Afrique noire et en Asie.",
+        "Au Sénégal, pays majoritairement sunnite de rite malikite, l’islam confrérique constitue un pilier historique, social et culturel original. Confrontées au XIXe siècle à l’effondrement des royaumes traditionnels (Cayor, Baol, Djolof, Sine, Fouta) et à l’installation de la colonisation française, les confréries ont offert aux populations un refuge identitaire, une résistance morale pacifique et un cadre de réorganisation sociale. Quatre grandes familles confrériques structurent le paysage sénégalais : la Qadiriyya, la plus ancienne en Afrique de l’Ouest (implantée notamment par Cheikh Bou Kounta à Ndiassane et les cheikhs maures et sénégalais) ; et la Tidjaniyya, introduite au XIXe siècle par El Hadj Oumar Tall puis diffusée pacifiquement et massivement par de grands érudits comme El Hadj Malick Sy (1855-1922) à Tivaouane et Cheikh Ibrahima Niass (Baye Niass, 1900-1975) à Kaolack (Médina Baye), dont le rayonnement s’étend aujourd’hui dans toute l’Afrique de l’Ouest et jusqu’aux Amériques.",
+        "Deux autres voies sont authentiquement nées au Sénégal même. Le Mouridisme (Mouridiyya), fondé par Cheikh Ahmadou Bamba (Khadimou Rassoul, 1853-1927), incarne une réponse spirituelle et non violente d’une puissance remarquable face à l’ordre colonial — qui l’exila au Gabon (1895-1902) puis en Mauritanie sans jamais briser son rayonnement. Articulé autour de la ville sainte de Touba, le mouridisme valorise le savoir (xam-xam), l’humilité, la solidarité et la sanctification du travail (« Travaille comme si tu ne devais jamais mourir et prie comme si tu devais mourir demain »). De son côté, la confrérie des Layènes, fondée en 1883 à Yoff (presqu’île du Cap-Vert) par Seydina Limamou Laye (1843-1909) et poursuivie par son fils Seydina Issa Rohou Laye, prône la pureté morale, la simplicité, l’égalité sociale et la fraternité en milieu lébou et au-delà.",
+        "Aujourd’hui encore, les confréries jouent un rôle majeur dans la stabilité sociale et le développement du Sénégal : encadrement éducatif (daaras et instituts islamo-modernes), solidarité économique (réseaux marchands et diasporas), médiation politique en cas de crise et grands rassemblements spirituels annuels tels que le Grand Magal de Touba, le Gamou (Maouloud) de Tivaouane et Médina Baye, l’Appel des Layènes à Cambérène et le Gamou de Ndiassane."
+      ],
+      "encadres": [
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Rôle historique des confréries face à la colonisation au Sénégal",
+          "contenu": "Alors que la résistance armée des rois traditionnels (Lat Dior, Alboury Ndiaye) fut vaincue militairement, des guides comme Cheikh Ahmadou Bamba, El Hadj Malick Sy et Seydina Limamou Laye ont mené une résistance culturelle et spirituelle qui a préservé la dignité, les valeurs et la cohésion du peuple sénégalais."
+        },
+        {
+          "type": "REGLE",
+          "titre": "Les quatre grandes confréries du Sénégal à maîtriser",
+          "contenu": "1) Qadiriyya (Ndiassane, Cheikh Bou Kounta) ; 2) Tidjaniyya (Tivaouane avec El Hadj Malick Sy, Médina Baye/Kaolack avec Cheikh Ibrahima Niass, Fouta avec El Hadj Oumar Tall) ; 3) Mouridisme (Touba, Cheikh Ahmadou Bamba) ; 4) Layènes (Yoff/Cambérène, Seydina Limamou Laye)."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "4. Diversité géopolitique contemporaine et modèle sénégalais de dialogue islamo-chrétien",
+      "explication_complete": [
+        "Contrairement à un préjugé tenace qui assimile « musulman » et « arabe », la géographie contemporaine de l’islam révèle une immense diversité ethnique, linguistique et culturelle. Le centre de gravité démographique du monde musulman se situe en Asie du Sud et du Sud-Est, qui regroupe plus de 60 % des croyants : l’Indonésie est le premier pays musulman du monde (plus de 230 millions de musulmans), suivie du Pakistan, de l’Inde et du Bangladesh. L’Afrique subsaharienne constitue l’une des zones les plus dynamiques (Nigeria, Sénégal, Mali, Niger, Éthiopie, Tanzanie), tandis que d’importantes communautés musulmanes vivent également en Europe et en Amérique du Nord.",
+        "La diversité politique n’est pas moins frappante. Le monde musulman contemporain ignore tout modèle étatique unique : il englobe des républiques laïques et démocratiques (Sénégal, Turquie, Indonésie), des monarchies constitutionnelles ou traditionnelles (Maroc, Jordanie, Arabie saoudite), des républiques à référence constitutionnelle islamique (Égypte, Pakistan) et une république islamique théocratique chiite (Iran depuis 1979). Sur le plan économique, le contraste est tout aussi vif entre les pétromonarchies très riches du Golfe (Qatar, Émirats arabes unis), les puissances émergentes industrialisées (Turquie, Malaisie, Indonésie) et les pays en développement d’Afrique sahélienne ou d’Asie du Sud.",
+        "Au XXIe siècle, les sociétés musulmanes relèvent des défis majeurs : concilier fidélité spirituelle et modernité scientifique, renforcer l’éducation et la place des femmes, accélérer le développement économique et lutter contre les dérives de l’extrémisme violent (groupes djihadistes au Sahel ou au Moyen-Orient) qui trahissent les principes de paix et de tolérance de l’islam tout en alimentant les tensions géopolitiques et l’islamophobie.",
+        "Dans ce contexte mondial parfois crispé, le Sénégal fait figure de modèle international de coexistence pacifique et de dialogue islamo-chrétien. Bien que musulman à près de 95 %, le Sénégal est une République laïque dont la Constitution garantit la liberté de conscience et l’égalité de tous les citoyens. Il a été dirigé pendant vingt ans par un président catholique, Léopold Sédar Senghor, élu par une population massivement musulmane. Cette harmonie singulière s’enracine à la fois dans les valeurs culturelles locales (téranga, cousinage à plaisanterie ou kal entre ethnies), dans le message de paix des guides religieux musulmans et chrétiens, et dans le vécu quotidien des familles souvent mixtes qui partagent ensemble la Tabaski, la Korité, Noël et Pâques (notamment le partage du ngalakh)."
+      ],
+      "encadres": [
+        {
+          "type": "ATTENTION",
+          "titre": "Éviter l’amalgame « Monde musulman = Monde arabe »",
+          "contenu": "Les Arabes ne représentent qu’environ 20 % des musulmans dans le monde. Les quatre pays comptant le plus grand nombre de musulmans sont asiatiques (Indonésie, Pakistan, Inde, Bangladesh), et l’Afrique noire abrite un islam dynamique et en plein essor."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Le dialogue islamo-chrétien au Sénégal, un patrimoine vivant",
+          "contenu": "Au Sénégal, la coexistence religieuse n’est pas qu’un principe constitutionnel : elle se vit dans les cimetières mixtes (comme à Joal-Fadiouth), lors des visites officielles des autorités catholiques au Magal et au Gamou, et lors du partage traditionnel du ngalakh entre voisins chrétiens et musulmans le Vendredi saint."
         }
       ],
       "formules": []
@@ -78,153 +149,304 @@
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Les piliers et les fondements de l'unite",
-      "enonce": "Definissez le concept de 'Oumma' et citez trois elements rituels qui renforcent l'unite spirituelle des musulmans a travers le monde.",
+      "titre": "Maîtriser les notions clés de la diversité musulmane",
+      "enonce": "Définissez précisément les cinq notions suivantes : 1) Sunnisme ; 2) Chiisme ; 3) Soufisme (Tasawwuf) ; 4) Tariqa (confrérie) ; 5) Organisation de la Coopération Islamique (OCI).",
       "corrige_etapes": [
-        "Etape 1 : Definir la Oumma comme la communaute transnationale et universelle des croyants sans distinction d'ethnie ou de nationalite.",
-        "Etape 2 : Citer la priere quotidienne orientee vers la Mecque (Qibla).",
-        "Etape 3 : Mentionner le pèlerinage annuel a la Mecque (Hajj) qui rassemble des millions de fideles de tous horizons.",
-        "Etape 4 : Indiquer le jeun du mois de Ramadan comme pratique collective unificatrice."
+        "1) Sunnisme : courant majoritaire de l’islam (85-90 %) reconnaissant les quatre califes Rachidun, la Sunna prophétique et les quatre écoles juridiques orthodoxes (hanafite, malikite, chaféite, hanbalite).",
+        "2) Chiisme : second grand courant de l’islam (10-15 %) qui réserve la légitimité spirituelle et politique à Ali et à sa descendance (les Imams), marqué par le drame de Kerbala (680).",
+        "3) Soufisme (Tasawwuf) : dimension mystique et spirituelle de l’islam centrée sur la purification du cœur, le rappel de Dieu (dhikr) et l’éducation morale.",
+        "4) Tariqa : voie ou confrérie soufie structurée autour d’un maître fondateur, d’une chaîne spirituelle et de pratiques collectives (ex. Qadiriyya, Tidjaniyya, Mouridisme, Layènes au Sénégal).",
+        "5) OCI : organisation intergouvernementale fondée en 1969 regroupant 57 États membres (dont le Sénégal) pour renforcer la solidarité politique, économique et culturelle du monde musulman."
       ],
       "necessite_schema": false
     },
     {
       "numero": 2,
-      "type": "Approfondissement",
-      "titre": "Analyse comparative des branches de l'islam",
-      "enonce": "Redigez un paragraphe compare expliquant les origines et les divergences fondamentales entre le sunnisme et le chiisme.",
+      "type": "Application",
+      "titre": "Identifier les grandes confréries musulmanes du Sénégal",
+      "enonce": "Complétez le tableau mental en associant à chacune des quatre grandes confréries du Sénégal (Qadiriyya, Tidjaniyya, Mouridisme, Layènes) une ou deux figures fondatrices ou majeures, un foyer spirituel principal et un trait caractéristique.",
       "corrige_etapes": [
-        "Etape 1 : Rappeler l'origine politique commune liee a la succession du prophete Mahomet en 632.",
-        "Etape 2 : Exposer la position sunnite fondee sur le consensus (Ijma) et l'election des califes.",
-        "Etape 3 : Exposer la position chiite fondee sur le principe de l'imamat et la filiation d'Ali.",
-        "Etape 4 : Conclure sur la permanence de cette fracture dans la geopolitique contemporaine du Moyen-Orient."
+        "1) Qadiriyya : figure majeure au Sénégal — Cheikh Bou Kounta ; foyer — Ndiassane ; trait caractéristique — plus ancienne confrérie implantée en Afrique de l’Ouest, attachée à l’érudition et à la piété.",
+        "2) Tidjaniyya : figures majeures — El Hadj Oumar Tall, El Hadj Malick Sy, Cheikh Ibrahima Niass ; foyers — Tivaouane et Médina Baye (Kaolack) ; trait caractéristique — vaste rayonnement intellectuel et panafricain, célébration du Gamou.",
+        "3) Mouridisme : fondateur — Cheikh Ahmadou Bamba (Khadimou Rassoul) ; foyer — Touba ; trait caractéristique — voie née au Sénégal, résistance pacifique au colonialisme, sanctification du travail, Grand Magal.",
+        "4) Layènes : fondateur — Seydina Limamou Laye (et Seydina Issa Rohou Laye) ; foyers — Yoff et Cambérène ; trait caractéristique — voie née au Sénégal en 1883, prônant pureté morale, simplicité et fraternité."
       ],
       "necessite_schema": false
     },
     {
       "numero": 3,
-      "type": "Sujet_Examen",
-      "titre": "Dissertation historique : Unite et diversite du monde musulman",
-      "enonce": "Traitez le sujet suivant : 'Dans quelle mesure la diversite geographique et culturelle du monde musulman cohabite-t-elle avec une unite spirituelle profonde ?'",
+      "type": "Approfondissement",
+      "titre": "Comparer sunnisme, chiisme et kharidjisme",
+      "enonce": "Expliquez l’origine historique commune des trois grands courants de l’islam et mettez en évidence leurs principales différences en matière d’autorité religieuse, de doctrine et de répartition géographique.",
       "corrige_etapes": [
-        "Etape 1 : Introduire en definissant le sujet, en posant la problematique de l'unite dogmatique face a la pluralite culturelle et politique, et en annoncant le plan.",
-        "Etape 2 : Developper l'axe de l'unite fondee sur le Coran, la langue liturgique arabe, la Shahada et les piliers de l'islam.",
-        "Etape 3 : Analyser la diversite a travers la repartition geographique mondiale (Asie, Afrique, Moyen-Orient) et les divisions historico-theologiques (sunnisme, chiisme).",
-        "Etape 4 : Illustrer la diversite par le cas des confreries soufies en Afrique de l'Ouest, notamment au Senegal.",
-        "Etape 5 : Conclure en resumant les apports et en ouvrant sur les defis contemporains de la Oumma face a la mondialisation."
+        "1) Une origine historique commune : la crise politique de succession après la mort du Prophète (632) et surtout la Grande Fitna (656-661) entre Ali et Mu’awiya (bataille de Siffin en 657).",
+        "2) Conception de l’autorité : les sunnites privilégient le consensus communautaire et les savants (oulémas) sans clergé hiérarchisé ; les chiites reconnaissent la lignée sacrée des Imams descendants d’Ali et un clergé structuré ; les kharidjites défendaient l’élection du plus pieux sans critère tribal ou dynastique.",
+        "3) Poids démographique et géographie : sunnisme ultra-majoritaire (85-90 %, Afrique, Maghreb, monde arabe, Turquie, Asie du Sud-Est) ; chiisme (10-15 %, Iran, Irak, Liban, Bahreïn, Yémen) ; ibadisme héritier modéré du kharidjisme (< 1 %, Oman, Mzab, Djerba).",
+        "4) Points de convergence : malgré ces divergences historiques, tous partagent le même Dieu (Allah), le même Prophète, le même texte coranique et les mêmes cinq piliers."
       ],
       "necessite_schema": false
     },
     {
       "numero": 4,
-      "type": "Application",
-      "titre": "Cartographie du monde musulman contemporain",
-      "enonce": "Citez les quatre pays comptant les plus grandes populations musulmanes au monde et precisez leur continent d'appartenance.",
+      "type": "Approfondissement",
+      "titre": "Les fondements du modèle sénégalais de coexistence religieuse",
+      "enonce": "En vous appuyant sur l’histoire et la société sénégalaises, expliquez pourquoi le Sénégal est souvent cité comme un modèle de tolérance et de dialogue islamo-chrétien dans le monde contemporain.",
       "corrige_etapes": [
-        "Etape 1 : Identifier l'Indonasie (Asie du Sud-Est, premier pays musulman).",
-        "Etape 2 : Identifier le Pakistan (Asie du Sud).",
-        "Etape 3 : Identifier l'Inde (Asie du Sud, forte minorite musulmane pesant demographiquement).",
-        "Etape 4 : Identifier le Bangladesh (Asie du Sud)."
+        "1) Des bases culturelles ancestrales : la téranga (hospitalité), la parenté à plaisanterie (kal) entre groupes ethniques et les liens familiaux qui unissent souvent musulmans et chrétiens au sein des mêmes lignages.",
+        "2) Un islam confrérique pacifique et ouvert : l’enseignement des grands guides sénégalais (Cheikh Ahmadou Bamba, El Hadj Malick Sy, Cheikh Ibrahima Niass, Seydina Limamou Laye) fondé sur la paix, l’humilité et le respect d’autrui.",
+        "3) Un cadre politique laïc et apaisé : Constitution laïque respectueuse des croyances, présidence de Léopold Sédar Senghor (catholique élu dans un pays à 95 % musulman), rôle de médiation des chefs religieux musulmans et chrétiens.",
+        "4) Des pratiques quotidiennes partagées : célébrations communes des fêtes (Tabaski, Korité, Noël, Pâques/ngalakh), cimetières mixtes (Joal-Fadiouth) et dialogue permanent entre institutions religieuses."
       ],
-      "necessite_schema": true,
-      "description_schema": "Carte du monde mettant en evidence les zones de forte concentration de la population musulmane, avec un zoom sur l'Asie du Sud-Est et le sous-continent indien."
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "Dissertation type BAC Sénégal : Le monde musulman contemporain, entre unité profonde et pluralité",
+      "enonce": "Sujet : « Un par sa foi et ses rites, pluriel par son histoire, sa géographie et ses expressions culturelles : dans quelle mesure peut-on parler aujourd’hui d’un monde musulman à la fois uni et divers ? »",
+      "corrige_etapes": [
+        "Introduction : 1) Amorce : Regroupant près de deux milliards de fidèles de Dakar à Jakarta, le monde musulman occupe une place majeure sur la scène mondiale. 2) Problématique : Quels facteurs assurent l’unité spirituelle durable de la Oumma, et comment expliquer l’extrême diversité doctrinale, culturelle et géopolitique qui la traverse ? 3) Annonce du plan.",
+        "I. Un socle spirituel et rituel qui fonde l’unité de la Oumma : A) Unité dogmatique et scripturaire (Tawhid, unicité du Coran en arabe, Prophète Mouhammad). B) Unité rituelle et symbolique (cinq piliers, Qibla, Hajj, fêtes de l’Aïd) et solidarité internationale (OCI).",
+        "II. Une diversité historique et spirituelle héritée des siècles : A) Les grands courants doctrinaux issus de la Grande Fitna : sunnisme (85-90 %), chiisme (10-15 %, Kerbala, Imamat) et kharidjisme/ibadisme. B) La vitalité du soufisme et des expressions locales, illustrée de manière exemplaire par les confréries au Sénégal (Qadiriyya, Tidjaniyya, Mouridisme de Cheikh Ahmadou Bamba, Layènes).",
+        "III. Une mosaïque géopolitique et culturelle contemporaine face aux défis du XXIe siècle : A) Diversité démographique (majorité asiatique, dynamisme africain, minorités occidentales), diversité des régimes politiques (républiques laïques, monarchies, républiques islamiques) et contrastes économiques. B) Défis contemporains (modernité, lutte contre l’extrémisme) et valeur d’exemple du modèle sénégalais de laïcité et de dialogue islamo-chrétien.",
+        "Conclusion : Synthèse montrant que la force historique de l’islam réside précisément dans cette dialectique entre unité de la foi et plasticité culturelle. Ouverture sur le rôle du dialogue interculturel et interreligieux pour la paix mondiale."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Commentaire de texte historique type BAC Sénégal : Résistance spirituelle et éthique de paix chez Cheikh Ahmadou Bamba",
+      "enonce": "Texte : « Si tu veux réellement vaincre tes ennemis, ne cherche pas d’armes matérielles : arme-toi de la science utile, de la piété sincère, de la patience et du travail licite. Dieu m’a ordonné de mener le combat par la plume et la connaissance, non par le sang versé. Que celui qui me suit s’attache à l’adoration de son Seigneur et à la paix avec toutes les créatures. » (Synthèse d’enseignements de Cheikh Ahmadou Bamba, fin XIXe – début XXe siècle). Consigne : Commentez ce document en présentant son auteur et son contexte historique au Sénégal colonial, en analysant l’originalité de sa méthode de résistance et d’éducation, puis en montrant son héritage dans l’islam sénégalais contemporain.",
+      "corrige_etapes": [
+        "Introduction : Présentation de l’auteur (Cheikh Ahmadou Bamba Mbacké, 1853-1927, érudit musulman, poète soufi et fondateur du Mouridisme et de la ville sainte de Touba). Contexte : fin du XIXe siècle au Sénégal, après la défaite militaire des royaumes wolofs (mort de Lat Dior en 1886) et l’installation de l’administration coloniale française qui redoute tout mouvement musulman organisé et exile le Cheikh au Gabon (1895-1902) puis en Mauritanie. Problématique : Comment Cheikh Ahmadou Bamba a-t-il renouvelé la résistance face à la colonisation en fondant une voie soufie originale centrée sur la paix, le savoir et le travail ? Annonce du plan.",
+        "I. Le choix du « jihad de l’âme et de la plume » contre la violence armée : expliquer le rejet des « armes matérielles » et du « sang versé » ; face à la supériorité militaire coloniale, le Cheikh privilégie la résistance morale, la maîtrise de soi et la production intellectuelle (des milliers de poèmes/khassaïdes).",
+        "II. Les piliers de son projet éducatif et social (« science utile, piété, travail licite ») : analyser la synthèse entre spiritualité soufie (adoration, patience) et éthique économique (sanctification du travail agraire puis urbain), qui a redonné dignité et autonomie aux populations paysannes déstabilisées par la colonisation.",
+        "III. Un héritage vivant au cœur de l’islam sénégalais : montrer comment cet esprit pacifique — partagé par les autres grands maîtres sénégalais (El Hadj Malick Sy, Cheikh Ibrahima Niass, Seydina Limamou Laye) — explique la tolérance de l’islam sénégalais, le rayonnement du Grand Magal de Touba et la qualité du dialogue islamo-chrétien au Sénégal.",
+        "Conclusion : Ce témoignage illustre la capacité du soufisme ouest-africain à enraciner l’universalisme musulman dans une éthique de paix et de dignité humaine. Ouverture sur la portée de ce message face aux défis actuels de l’extrémisme au Sahel."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "Quel est le fondement premier de l'unite de la Oumma ?",
+      "question": "Quel élément scripturaire est rigoureusement identique chez tous les musulmans, qu’ils soient sunnites, chiites ou ibadites ?",
       "options": [
-        "L'unite linguistique arabe",
-        "Le monotheïsme absolu et le Tawhid",
-        "L'appartenance a une meme ethnie",
-        "L'obeissance a un calife unique"
+        "Les recueils de Hadiths",
+        "Le texte arabe du Coran",
+        "Le statut du clergé",
+        "L’organisation des confréries soufies"
       ],
       "correctIndex": 1,
-      "explanation": "L'unite de la Oumma repose avant tout sur le dogme du Tawhid (unicite divine) et le partage des valeurs coraniques."
+      "explanation": "Tous les courants de l’islam reconnaissent et récitent le même texte coranique en arabe."
     },
     {
-      "question": "Quelle est l'origine historique du schisme entre sunnites et chiites ?",
+      "question": "Quelle organisation intergouvernementale fondée en 1969 regroupe 57 pays musulmans dont le Sénégal ?",
       "options": [
-        "Un désaccord sur la traduction du Coran",
-        "Une guerre contre l'Empire romain",
-        "La question de la succession politique a la tete de la communaute apres 632",
-        "Le choix de la capitale de l'empire"
+        "La Ligue arabe",
+        "L’Organisation de la Coopération Islamique (OCI)",
+        "L’Union africaine",
+        "L’OPEP"
+      ],
+      "correctIndex": 1,
+      "explanation": "L’OCI (57 États membres) incarne la solidarité diplomatique, économique et culturelle contemporaine du monde musulman ; Dakar a accueilli deux de ses sommets."
+    },
+    {
+      "question": "Quel événement historique est à l’origine de la séparation entre sunnites, chiites et kharidjites ?",
+      "options": [
+        "La chute de Bagdad en 1258",
+        "La crise de succession du Prophète et la Grande Fitna (656-661)",
+        "La bataille de Poitiers en 732",
+        "La conquête de l’Égypte en 642"
+      ],
+      "correctIndex": 1,
+      "explanation": "La division est née d’un différend politique sur la succession légitime du Prophète, culminant lors de la Grande Fitna entre Ali et Mu’awiya."
+    },
+    {
+      "question": "Quel drame historique de 680 occupe une place centrale dans la mémoire et la spiritualité chiites (commémoration de l’Achoura) ?",
+      "options": [
+        "La bataille de Badr",
+        "La mort d’Al-Hussein à Kerbala",
+        "La prise de Jérusalem",
+        "La bataille de Yarmouk"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le martyre d’Al-Hussein (fils d’Ali et petit-fils du Prophète) à Kerbala en 680 face aux forces omeyyades est un événement fondateur de l’identité chiite."
+    },
+    {
+      "question": "Quelle branche modérée issue du kharidjisme est aujourd’hui majoritaire au sultanat d’Oman ?",
+      "options": [
+        "Le zaydisme",
+        "L’ismaélisme",
+        "L’ibadisme",
+        "Le hanbalisme"
       ],
       "correctIndex": 2,
-      "explanation": "Le schisme trouve son origine dans le debat sur la succession du prophete Mahomet et la legitimite des dirigeants."
+      "explanation": "L’ibadisme est la seule branche survivante du courant kharidjite, connue pour sa modération, principalement à Oman et au Mzab."
     },
     {
-      "question": "Quel continent abrite la plus grande population musulmane au monde ?",
+      "question": "Que désigne le terme arabe « Tasawwuf » ?",
       "options": [
-        "L'Afrique",
-        "Le Moyen-Orient",
-        "L'Asie",
-        "L'Europe"
+        "Le droit commercial islamique",
+        "Le soufisme, dimension mystique et spirituelle de l’islam",
+        "La fiscalité des terres conquises",
+        "L’architecture des mosquées"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le tasawwuf (soufisme) est la voie mystique de purification intérieure et de rapprochement spirituel avec Dieu."
+    },
+    {
+      "question": "Quel grand érudit sénégalais a profondément enraciné la confrérie Tidjaniyya à Tivaouane au début du XXe siècle ?",
+      "options": [
+        "Cheikh Ahmadou Bamba",
+        "El Hadj Malick Sy",
+        "Seydina Limamou Laye",
+        "Cheikh Bou Kounta"
+      ],
+      "correctIndex": 1,
+      "explanation": "El Hadj Malick Sy (1855-1922) fit de Tivaouane un grand centre d’enseignement islamique et popularisa la célébration du Gamou (Maouloud)."
+    },
+    {
+      "question": "Quel guide tidjane de Kaolack (Médina Baye) a donné à la Tidjaniyya un rayonnement exceptionnel en Afrique de l’Ouest et dans le monde ?",
+      "options": [
+        "Cheikh Ibrahima Niass (Baye Niass)",
+        "Lat Dior Diop",
+        "Mansa Moussa",
+        "Al-Ghazali"
+      ],
+      "correctIndex": 0,
+      "explanation": "Cheikh Ibrahima Niass (1900-1975), fondateur de Médina Baye à Kaolack, a fédéré des millions de disciples au Sénégal, au Nigeria, au Niger, au Ghana et au-delà."
+    },
+    {
+      "question": "Où Cheikh Ahmadou Bamba a-t-il été exilé par l’administration coloniale française entre 1895 et 1902 ?",
+      "options": [
+        "En Algérie",
+        "Au Gabon",
+        "À Madagascar",
+        "En Guyane"
+      ],
+      "correctIndex": 1,
+      "explanation": "Redoutant son influence morale croissante, l’administration coloniale exila Cheikh Ahmadou Bamba au Gabon (1895-1902), exil dont le retour victorieux est célébré lors du Grand Magal de Touba."
+    },
+    {
+      "question": "Quel guide religieux a fondé la confrérie des Layènes en 1883 à Yoff (Dakar) ?",
+      "options": [
+        "Seydina Limamou Laye",
+        "El Hadj Oumar Tall",
+        "Maba Diakhou Bâ",
+        "Cheikh Anta Diop"
+      ],
+      "correctIndex": 0,
+      "explanation": "Seydina Limamou Laye (1843-1909) lança son appel spirituel en 1883 à Yoff, prônant la pureté morale, la fraternité et la simplicité."
+    },
+    {
+      "question": "Quel pays compte aujourd’hui la plus grande population musulmane du monde ?",
+      "options": [
+        "L’Arabie saoudite",
+        "L’Égypte",
+        "L’Indonésie",
+        "Le Maroc"
       ],
       "correctIndex": 2,
-      "explanation": "L'Asie abrite les plus fortes populations musulmanes, notamment en Indonasie, au Pakistan, en Inde et au Bangladesh."
+      "explanation": "Avec plus de 230 millions de musulmans, l’Indonésie (en Asie du Sud-Est) est le premier pays musulman par la population."
     },
     {
-      "question": "Quel mouvement mystique joue un role social majeur en Afrique de l'Ouest et au Senegal ?",
+      "question": "Quelle particularité politique et sociale illustre le mieux le dialogue islamo-chrétien au Sénégal ?",
       "options": [
-        "Le kharidjisme",
-        "Le soufisme et ses confreries",
-        "Le zoroastrisme",
-        "Le wahhabisme politique"
+        "L’interdiction des fêtes chrétiennes dans l’espace public",
+        "Une République laïque à ~95 % musulmane ayant élu un président catholique (Senghor) pendant 20 ans, avec des fêtes partagées au quotidien",
+        "La séparation stricte des quartiers musulmans et chrétiens",
+        "L’absence totale de communauté chrétienne au Sénégal"
       ],
       "correctIndex": 1,
-      "explanation": "Le soufisme structure l'islam ouest-africain a travers des confreries comme la Tidjaniya ou le Mouridisme."
-    },
-    {
-      "question": "Que signifie le terme 'Oumma' ?",
-      "options": [
-        "Le territoire conquis",
-        "La communaute universelle des croyants",
-        "La loi islamique",
-        "Le pèlerinage"
-      ],
-      "correctIndex": 1,
-      "explanation": "Oumma designe la communaute spirituelle de tous les musulmans par-dela les frontieres nationales."
+      "explanation": "Le Sénégal associe laïcité constitutionnelle, majorité musulmane apaisée, héritage culturel de la téranga et partage fraternel des fêtes religieuses (Tabaski, Korité, Noël, Pâques/ngalakh)."
     }
   ],
   "fiche_memo": [
-    "L'unite de la Oumma repose sur le Coran, la Sunna et les cinq piliers de l'islam.",
-    "La fracture originelle (632) oppose sunnites (partisans du consensus) et chiites (partisans de la lignee d'Ali).",
-    "Le kharidjisme defend une vision rigoriste et egalitaire du pouvoir issu du VIIe siecle.",
-    "L'Asie est le continent comptant la plus forte concentration de musulmans (Indonasie, Pakistan).",
-    "Les Arabes ne representent qu'une minorite au sein du monde musulman mondial.",
-    "Le soufisme incarne la dimension mystique et spirituelle, structuree en confreries en Afrique de l'Ouest.",
-    "Au Senegal, les confreries religieuses jouent un role fondamental dans la stabilite politique et sociale."
+    "Unité de la Oumma : même Dieu (Tawhid), même Coran en arabe, même Qibla, cinq piliers communs, calendrier hégirien, fêtes partagées (Korité, Tabaski) et solidarité internationale (OCI).",
+    "Trois grands courants historiques nés de la Grande Fitna (656-661) : Sunnisme (~85-90 %, oulémas et 4 écoles juridiques), Chiisme (~10-15 %, Imams descendants d’Ali, Kerbala 680) et Kharidjisme (survivance modérée : ibadisme à Oman).",
+    "Soufisme (Tasawwuf) : voie mystique intérieure de l’islam structurée en confréries (turuq) qui ont porté l’islamisation pacifique de l’Afrique noire.",
+    "Confréries au Sénégal : Qadiriyya (Ndiassane, Cheikh Bou Kounta), Tidjaniyya (El Hadj Oumar Tall, El Hadj Malick Sy à Tivaouane, Cheikh Ibrahima Niass à Médina Baye).",
+    "Confréries nées au Sénégal : Mouridisme (Cheikh Ahmadou Bamba à Touba : non-violence, savoir et sanctification du travail) et Layènes (Seydina Limamou Laye à Yoff/Cambérène : pureté et fraternité).",
+    "Géographie contemporaine : près de 2 milliards de musulmans ; plus de 60 % vivent en Asie (Indonésie 1er pays musulman), ~20 % dans le monde arabe, fort dynamisme en Afrique subsaharienne.",
+    "Pluralité politique et économique : républiques laïques, monarchies, républiques islamiques ; défis de la modernité, de l’éducation et de la lutte contre l’extrémisme.",
+    "Modèle sénégalais : État laïc à ~95 % musulman, dialogue islamo-chrétien exemplaire nourri par la téranga, le cousinage à plaisanterie et le partage des fêtes."
   ],
   "lexique": [
     {
-      "terme": "Oumma",
-      "definition": "Communaute internationale et spirituelle de l'ensemble des musulmans."
-    },
-    {
-      "terme": "Tawhid",
-      "definition": "Dogme de l'unicite absolue d'Allah, pilier central de la foi islamique."
-    },
-    {
-      "terme": "Sunnisme",
-      "definition": "Branche majoritaire de l'islam privilegiant la tradition prophetique et le consensus de la communaute."
+      "terme": "Ahl al-Bayt",
+      "definition": "« Gens de la Maison » : famille et descendance directe du Prophète Mouhammad (PSL), occupant une place doctrinale centrale dans le chiisme."
     },
     {
       "terme": "Chiisme",
-      "definition": "Branche de l'islam affirmant que la direction de la communaute revient aux descendants d'Ali."
+      "definition": "Second grand courant de l’islam (10-15 %) reconnaissant la légitimité spirituelle et politique d’Ali et de sa descendance (les Imams)."
     },
     {
-      "terme": "Kharidjisme",
-      "definition": "Mouvement dissident ancien caracterise par un rigorisme moral et politique extreme."
+      "terme": "Daara",
+      "definition": "École traditionnelle d’enseignement coranique et d’éducation religieuse et morale au Sénégal et en Afrique de l’Ouest."
     },
     {
-      "terme": "Soufisme",
-      "definition": "Voie mystique et ascetique de l'islam, organisee en confreries (turuq)."
+      "terme": "Dialogue islamo-chrétien",
+      "definition": "Relations de respect mutuel, de coopération sociale et de partage fraternel entre musulmans et chrétiens, particulièrement exemplaires au Sénégal."
+    },
+    {
+      "terme": "Ibadisme",
+      "definition": "Branche modérée et tolérante issue du kharidjisme historique, aujourd’hui majoritaire au sultanat d’Oman."
+    },
+    {
+      "terme": "Magal / Gamou",
+      "definition": "Grands pèlerinages et célébrations spirituelles annuelles du Sénégal : le Grand Magal de Touba (mouride) et le Gamou/Maouloud (notamment à Tivaouane, Médina Baye et Ndiassane)."
+    },
+    {
+      "terme": "OCI",
+      "definition": "Organisation de la Coopération Islamique, fondée en 1969, regroupant 57 États membres (dont le Sénégal)."
+    },
+    {
+      "terme": "Soufisme (Tasawwuf)",
+      "definition": "Dimension mystique et spirituelle de l’islam visant la purification intérieure, l’amour de Dieu et l’excellence morale."
+    },
+    {
+      "terme": "Sunnisme",
+      "definition": "Courant majoritaire de l’islam (85-90 %) fidèle à la Sunna prophétique, aux quatre califes Rachidun et aux quatre écoles juridiques orthodoxes."
+    },
+    {
+      "terme": "Tariqa (pl. Turuq)",
+      "definition": "« Voie » ou confrérie soufie rassemblant des disciples autour d’un enseignement spirituel et de pratiques dévotionnelles communes."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Unité",
+      "front": "Quels éléments assurent l’unité spirituelle de la Oumma à travers le monde ?",
+      "back": "Le monothéisme (Tawhid), l’unicité du Coran en arabe, la Qibla, les cinq piliers (notamment la Salat et le Hajj), le calendrier hégirien et les fêtes communes."
+    },
+    {
+      "tag": "Courants",
+      "front": "Quelle est la différence essentielle entre sunnisme et chiisme ?",
+      "back": "Les sunnites (85-90 %) reconnaissent les 4 califes Rachidun et l’autorité des oulémas ; les chiites (10-15 %) réservent la légitimité à Ali et aux Imams descendants du Prophète."
+    },
+    {
+      "tag": "Kharidjisme",
+      "front": "Qu’est devenu le courant kharidjite dans le monde contemporain ?",
+      "back": "Ses branches radicales ont disparu, laissant place à l’ibadisme, un courant modéré et tolérant majoritaire à Oman et présent au Mzab et à Djerba."
+    },
+    {
+      "tag": "Confréries",
+      "front": "Quelles sont les quatre grandes confréries musulmanes du Sénégal ?",
+      "back": "La Qadiriyya (Ndiassane), la Tidjaniyya (Tivaouane, Médina Baye), le Mouridisme (Touba, Cheikh Ahmadou Bamba) et les Layènes (Yoff/Cambérène, Seydina Limamou Laye)."
+    },
+    {
+      "tag": "Géographie",
+      "front": "Pourquoi est-il faux d’assimiler monde musulman et monde arabe ?",
+      "back": "Les Arabes ne représentent qu’environ 20 % des musulmans ; plus de 60 % vivent en Asie (Indonésie 1er pays musulman) et l’Afrique noire compte un islam très dynamique."
+    },
+    {
+      "tag": "Sénégal",
+      "front": "Sur quoi repose le modèle sénégalais de dialogue islamo-chrétien ?",
+      "back": "Sur une Constitution laïque, l’esprit pacifique des confréries, la téranga, le cousinage à plaisanterie et le partage quotidien des fêtes (Tabaski, Korité, Noël, Pâques)."
     }
   ],
   "metadata_future": {
     "wolof_pret": false
-  },
-  "partie": "Programme officiel",
-  "resume_court": "Etude approfondie de l'unite spirituelle du monde musulman et de sa diversite historique, geographique et confrerique."
+  }
 }

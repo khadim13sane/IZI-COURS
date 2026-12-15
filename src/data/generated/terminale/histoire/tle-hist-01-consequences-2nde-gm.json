@@ -6,70 +6,140 @@
   "numero_chapitre": 1,
   "titre_chapitre": "Les conséquences de la Seconde Guerre mondiale et les règlements du conflit",
   "duree_heures": 6,
+  "partie": "Partie I — Le monde de 1945 à nos jours",
+  "resume_court": "Analyse approfondie du bilan humain, matériel, économique et moral de la Seconde Guerre mondiale (1939-1945), des conférences interalliées de Yalta et Potsdam, du reclassement géopolitique mondial au profit des États-Unis et de l'URSS, ainsi que de la fondation, de l'architecture et des limites de l'Organisation des Nations Unies (ONU).",
   "objectifs_pedagogiques": [
-    "Mesurer le bilan humain, materiel et moral de la Seconde Guerre mondiale",
-    "Expliquer les decisions des conferences de Yalta et Potsdam en 1945",
-    "Decrire la naissance, les organes et les missions de l'ONU fondee a San Francisco en 1945"
+    "Évaluer avec précision le bilan démographique, matériel, économique et moral de la Seconde Guerre mondiale en Europe, en Asie et dans les colonies africaines",
+    "Analyser les enjeux, les décisions et les divergences des grandes conférences interalliées (Téhéran, Yalta, Potsdam) ainsi que les traités de paix de 1947",
+    "Expliquer les mécanismes du reclassement géopolitique mondial : déclin de l'Europe occidentale et émergence des deux superpuissances (États-Unis et URSS)",
+    "Décrire la genèse, les objectifs, les organes principaux et le fonctionnement de l'ONU fondée à San Francisco le 26 juin 1945",
+    "Maîtriser la méthodologie de la dissertation et du commentaire de texte historique au Baccalauréat sénégalais sur l'ordre international de 1945"
   ],
   "prerequis": [
-    "Les causes et le deroulement global de la Seconde Guerre mondiale",
-    "L'echec de la Societe des Nations (SDN) face aux aggressions des regimes totalitaires dans les annees 1930"
+    "Les origines, les grandes phases et les acteurs majeurs de la Seconde Guerre mondiale (1939-1945)",
+    "L'échec de la Société des Nations (SDN) face aux agressions totalitaires des années 1930",
+    "La participation des colonies africaines, notamment des tirailleurs sénégalais, à l'effort de guerre allié"
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Quelle est l'estimation généralement retenue par les historiens pour le nombre total de morts de la Seconde Guerre mondiale ?",
+      "options": [
+        "Environ 10 millions de morts, essentiellement des soldats",
+        "Entre 50 et 60 millions de morts, dont une majorité de civils",
+        "Environ 20 millions de morts, uniquement en Europe",
+        "Plus de 120 millions de morts, majoritairement sur le continent américain"
+      ],
+      "correctIndex": 1,
+      "explanation": "La Seconde Guerre mondiale a causé entre 50 et 60 millions de victimes, dont plus de la moitié sont des civils, ce qui illustre le caractère total et idéologique du conflit."
+    },
+    {
+      "question": "Quels chefs d'État participent à la conférence de Yalta du 4 au 11 février 1945 ?",
+      "options": [
+        "Harry Truman, Clement Attlee et Joseph Staline",
+        "Charles de Gaulle, Franklin D. Roosevelt et Joseph Staline",
+        "Franklin D. Roosevelt, Winston Churchill et Joseph Staline",
+        "Dwight Eisenhower, Winston Churchill et Nikita Khrouchtchev"
+      ],
+      "correctIndex": 2,
+      "explanation": "Les « Trois Grands » réunis à Yalta en Crimée sont Franklin D. Roosevelt (États-Unis), Winston Churchill (Royaume-Uni) et Joseph Staline (URSS)."
+    },
+    {
+      "question": "À quelle date et dans quelle ville la Charte des Nations Unies est-elle signée ?",
+      "options": [
+        "Le 26 juin 1945 à San Francisco",
+        "Le 8 mai 1945 à Berlin",
+        "Le 2 septembre 1945 à Tokyo",
+        "Le 10 décembre 1948 à Paris"
+      ],
+      "correctIndex": 0,
+      "explanation": "La Charte de l'ONU est signée le 26 juin 1945 par 51 États fondateurs lors de la conférence de San Francisco, et entre en vigueur le 24 octobre 1945."
+    }
   ],
   "sections": [
     {
-      "titre": "I. Le lourd bilan de la Seconde Guerre mondiale : destructions et ondes de choc morales",
+      "titre": "I. Le bilan catastrophique de la Seconde Guerre mondiale : un traumatisme humain, matériel et moral sans précédent",
       "explication_complete": [
-        "La Seconde Guerre mondiale s'acheve en septembre 1945 sur un constat effroyable qui surpasse de loin toutes les catastrophes anterieures de l'histoire humaine. Le bilan demographique est le plus lourd jamais enregistre, estime entre 50 et 60 millions de morts, dont une majorite de civils. Cette mortalite de masse revele la nature ideologique et totale du conflit, ou les populations non combattantes ont ete ciblees de maniere systematique par les bombardements strategiques, les famines organisees et les politiques d'extermination de masse.",
-        "En Europe et en Asie, le paysage economique et materiel est un immense champ de ruines. Les villes de Berlin, Varsovie, Stalingrad, Hiroshima ou Nagasaki sont rasees. Les infrastructures de transport, les reseaux ferroviaires, les usines et les terres agricoles sont aneantis. La production industrielle europeenne chute a des niveaux infimes, plongeant les populations dans la penurie alimentaire et energetique la plus absolue durant les annees d'immediat apres-guerre.",
-        "Au-dela des pertes materielles et humaines, le conflit laisse une empreinte morale indelebile. La revelation de la Shoah, l'extermination industrielle des Juifs et des Tziganes par les nazis, ainsi que l'utilisation de l'arme atomique aux Etats-Unis, provoquent une rupture anthropologique. Le proces de Nuremberg (1945-1946) cree un nouveau concept juridique fondamental, le crime contre l'humanite, consacrant l'emergence d'une conscience universelle des droits de la personne."
+        "Achevée le 8 mai 1945 en Europe par la capitulation sans condition de l'Allemagne nazie et le 2 septembre 1945 en Asie après la capitulation du Japon, la Seconde Guerre mondiale laisse un bilan humain d'une ampleur inégalée. On estime les pertes entre 50 et 60 millions de morts, auxquels s'ajoutent plus de 35 millions de blessés et de mutilés. L'URSS paie le tribut le plus lourd avec environ 20 à 27 millions de victimes (près de 14 % de sa population), suivie par la Chine (entre 10 et 15 millions), l'Allemagne (7 millions), la Pologne (6 millions, soit près de 17 % de sa population) et le Japon (2,5 à 3 millions). Contrairement à la Première Guerre mondiale où les pertes étaient majoritairement militaires, les civils représentent ici plus de la moitié des tués, victimes des bombardements stratégiques (Londres, Dresde, Tokyo, Hiroshima, Nagasaki), des famines, des représailles et des déplacements forcés de populations qui touchent plus de 30 millions d'Européens. L'Afrique coloniale, notamment l'Afrique occidentale française (AOF) et le Sénégal, a également payé un lourd tribut humain et économique, avec des dizaines de milliers de tirailleurs mobilisés sur les fronts européens et le drame de Thiaroye le 1er décembre 1944.",
+        "Sur le plan matériel et économique, l'Europe et une grande partie de l'Asie orientale ne sont qu'un immense champ de ruines. Les combats terrestres et les bombardements aériens ont rasé des villes entières comme Varsovie (détruite à plus de 80 %), Stalingrad, Berlin, Le Havre, Caen, Hiroshima et Nagasaki. Les infrastructures stratégiques — voies ferrées, ponts, ports, centrales électriques, mines et usines — sont largement anéanties. En 1945, la production industrielle européenne a chuté de moitié par rapport à 1938 et la production agricole a reculé d'environ 40 %. Les États européens sortent exsangues, lourdement endettés, confrontés à une inflation galopante, au rationnement alimentaire et à l'essor du marché noir. À l'inverse, certains pays épargnés par les combats sur leur territoire sortent considérablement enrichis : les États-Unis, devenus « l'arsenal des démocraties », doublent leur production industrielle entre 1939 et 1945 et détiennent en 1945 près des deux tiers du stock d'or mondial ainsi que la moitié de la production industrielle planétaire.",
+        "Mais le choc le plus profond est d'ordre moral et psychologique. La découverte par les armées alliées des camps de concentration (Buchenwald, Dachau, Bergen-Belsen) et des centres d'extermination nazis (Auschwitz-Birkenau, Treblinka, Sobibor) révèle l'horreur industrielle de la Shoah, qui a coûté la vie à près de 6 millions de Juifs européens, ainsi que le génocide des Tsiganes (Samudaripen) et l'élimination des handicapés, des opposants politiques et des prisonniers soviétiques. Parallèlement, l'utilisation par les États-Unis de la bombe atomique sur Hiroshima (6 août 1945) et Nagasaki (9 août 1945), tuant instantanément plus de 110 000 personnes et ouvrant l'ère nucléaire, fait naître une angoisse existentielle nouvelle : l'humanité possède désormais les moyens techniques de sa propre autodestruction.",
+        "Face à l'ampleur de ces atrocités, la communauté internationale ressent la nécessité d'une justice supranationale afin que de tels actes ne restent pas impunis. Les Alliés instituent le Tribunal militaire international de Nuremberg (20 novembre 1945 – 1er octobre 1946) pour juger 24 hauts dirigeants nazis (dont Hermann Göring et Joachim von Ribbentrop), puis le Tribunal militaire international pour l'Extrême-Orient à Tokyo (1946-1948) pour les responsables japonais (dont le général Hideki Tojo). Ces procès consacrent trois chefs d'accusation majeurs : crimes contre la paix, crimes de guerre et surtout la notion juridique nouvelle de « crime contre l'humanité ». Cette dynamique morale aboutit à l'adoption par l'Assemblée générale de l'ONU de la Déclaration universelle des droits de l'homme le 10 décembre 1948 à Paris, proclamant l'égalité en dignité et en droits de tous les êtres humains."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "Definition du crime contre l'humanite",
-          "contenu": "Introduit lors du proces de Nuremberg, il designe l'assassinat, l'extermination, la reduction en esclavage, la deportation, et tout autre acte inhumain commis contre toutes populations civiles, avant ou pendant la guerre, ou bien les persecutions pour des motifs politiques, raciaux ou religieux."
+          "titre": "Les trois chefs d'accusation de Nuremberg (1945-1946)",
+          "contenu": "Le statut de Londres (8 août 1945) fonde le procès de Nuremberg sur trois incriminations : 1) Crime contre la paix (préparation et conduite d'une guerre d'agression) ; 2) Crime de guerre (violation des lois et coutumes de la guerre, mauvais traitements de prisonniers) ; 3) Crime contre l'humanité (assassinat, extermination, réduction en esclavage, déportation ou persécutions raciales, politiques ou religieuses contre des populations civiles). Ce dernier concept est imprescriptible."
         },
         {
           "type": "ATTENTION",
-          "titre": "La specificite des pertes civiles",
-          "contenu": "Il ne faut jamais confondre les bilans de la Premiere et de la Seconde Guerre mondiale. Lors du premier conflit, les pertes militaires l'emportaient. En 1939-1945, les civils representent plus de la moitie des victimes, illustrant la militarisation totale de la societe."
+          "titre": "Ne pas limiter le bilan à l'Europe seule",
+          "contenu": "Dans une copie de BAC au Sénégal, un candidat brillant évite l'européocentrisme : il mentionne l'immense bilan asiatique (Chine, Japon, Indochine) ainsi que la contribution humaine et matérielle de l'Afrique (tirailleurs sénégalais, réquisitions agricoles de l'effort de guerre, massacre de Thiaroye en décembre 1944), qui annonce directement l'éveil nationaliste et la décolonisation."
         }
       ],
       "formules": []
     },
     {
-      "titre": "II. Les reglements diplomatiques et la partition du monde : Yalta et Potsdam",
+      "titre": "II. Les règlements diplomatiques du conflit : de Téhéran et Yalta à Potsdam et aux traités de paix",
       "explication_complete": [
-        "Des avant la fin des hostilites, les grandes puissances victorieuses se reunissent pour organiser le monde de l'apres-guerre. La conference de Yalta, en fevrier 1945, reine Franklin D. Roosevelt, Winston Churchill et Joseph Staline en Crimee. Les Alliages y posent les bases de la future cooperation internationale et actent implicitement le partage de l'Europe en zones d'influence. La Declaration sur l'Europe liberee promet des elections libres dans les pays reconquis, mais laisse deja entrevoir les divergences profondes entre l'Ouest capitaliste et l'Est sovietique.",
-        "En juillet-aout 1945, la conference de Potsdam precise ces accords dans l'Allemagne vaincue. Les Quatre Grands (Etats-Unis, URSS, Royaume-Uni et France) s'accordent sur les principes des '4 D' : Democratisation, Demilitarisation, Denazification et Decartellisation de l'Allemagne. Le pays est divise en quatre zones d'occupation militaire, de meme que sa capitale Berlin, situee pourtant au coeur de la zone sovietique.",
-        "Ces conferenciers consacrent le declin definitif des puissances coloniales europeennes traditionnelles et l'emergence de deux nouveaux geants planetaires : les Etats-Unis et l'URSS. L'Europe perd son statut de centre du monde et devient l'enjeu principal de la future confrontation bipolaire, ouvrant la voie a la Guerre froide."
+        "Avant même la défaite définitive de l'Axe, les dirigeants de la Grande Alliance se réunissent à plusieurs reprises pour coordonner la fin des opérations militaires et jeter les bases du monde d'après-guerre. Après la Charte de l'Atlantique (14 août 1941) qui proclame le droit des peuples à disposer d'eux-mêmes et la conférence de Téhéran (novembre-décembre 1943) qui décide du débarquement en Normandie, la conférence de Yalta (4 au 11 février 1945, en Crimée) marque l'apogée apparent de l'entente entre Franklin D. Roosevelt, Winston Churchill et Joseph Staline. Les Trois Grands y actent le principe de la capitulation sans condition de l'Allemagne, sa division en zones d'occupation (avec attribution d'une quatrième zone à la France sur insistance de Churchill), le versement de réparations, la convocation de la conférence de San Francisco pour créer l'ONU et l'entrée en guerre de l'URSS contre le Japon trois mois après la capitulation allemande.",
+        "Contrairement à une idée reçue tenace, Yalta ne procède pas formellement au « partage du monde », mais elle entérine les rapports de force militaires sur le terrain : l'Armée rouge libère l'Europe centrale et orientale. Staline obtient le déplacement des frontières de la Pologne vers l'ouest (ligne Curzon à l'est, ligne Oder-Neisse à l'ouest), créant un glacis protecteur pour l'URSS. En contrepartie, Roosevelt obtient la « Déclaration sur l'Europe libérée », qui promet des élections libres et démocratiques dans tous les pays libérés du nazisme. Toutefois, les conceptions de la « démocratie » divergent radicalement entre Washington et Moscou, semant les germes des tensions futures.",
+        "Cinq mois plus tard, la conférence de Potsdam (17 juillet au 2 août 1945, près de Berlin) se déroule dans un climat nettement plus tendu. Les protagonistes ont changé : Roosevelt est mort le 12 avril 1945 et a été remplacé par Harry Truman, beaucoup plus méfiant envers Staline ; Churchill, battu aux élections britanniques, cède sa place en cours de conférence au travailliste Clement Attlee. De plus, Truman apprend durant la conférence le succès du premier essai nucléaire américain (Trinity, 16 juillet 1945), ce qui renforce sa fermeté. Les Alliés s'accordent néanmoins sur le sort de l'Allemagne à travers le programme des « 4 D » : Dénazification, Démilitarisation, Démocratisation et Décartellisation (démantèlement des grands trusts industriels). L'Allemagne et sa capitale Berlin, bien qu'enclavée en zone soviétique, sont divisées en quatre zones d'occupation (américaine, soviétique, britannique et française), de même que l'Autriche et Vienne.",
+        "Les règlements territoriaux définitifs s'avèrent complexes en raison de la détérioration rapide des relations Est-Ouest. Les traités de paix de Paris, signés le 10 février 1947, règlent le sort des anciens satellites européens de l'Allemagne : l'Italie perd ses colonies africaines (Libye, Érythrée, Somalie) et cède des territoires à la France et à la Yougoslavie ; la Roumanie, la Hongrie, la Bulgarie et la Finlande doivent payer des réparations et céder des territoires, notamment à l'URSS qui annexe les pays baltes, la Carélie finlandaise, la Bessarabie et la Prusse orientale septentrionale (Kaliningrad). En revanche, aucun traité de paix global n'est signé avec l'Allemagne, bientôt coupée en deux États (RFA et RDA en 1949). Quant au Japon, occupé par les États-Unis du général MacArthur, il signe le traité de paix de San Francisco le 8 septembre 1951 (sans l'URSS ni la Chine communiste), perdant l'ensemble de son empire colonial asiatique."
       ],
       "encadres": [
         {
           "type": "METHODE",
-          "titre": "Analyser un traite ou un communique de conference",
-          "contenu": "Pour une dissertation ou un commentaire de texte historique portant sur Yalta ou Potsdam, il faut systematiquement analyser le contexte de redaction, identifier les rapports de force entre Staline, Roosevelt et Truman, et evaluer l'ecart entre les belles declarations de principe et la realite concrete du partage du monde."
+          "titre": "Distinguer Yalta (février 1945) et Potsdam (juillet-août 1945)",
+          "contenu": "Pour ne jamais confondre les deux conférences au BAC : à Yalta, la guerre continue en Europe, Roosevelt et Churchill sont face à Staline, le ton est à la coopération et aux grands principes (Déclaration sur l'Europe libérée, projet ONU). À Potsdam, l'Allemagne a capitulé, Truman et Attlee remplacent Roosevelt et Churchill, les États-Unis possèdent l'arme atomique, et les désaccords éclatent sur les réparations et la Pologne malgré l'adoption des 4 D."
         },
         {
           "type": "EXEMPLE_RESOLU",
-          "titre": "Cas pratique : La zone d'influence sovietique en Europe de l'Est",
-          "contenu": "A Yalta, Staline obtient la reconnaissance d'une 'frontiere de securite' a l'ouest de l'URSS. Cela se traduit par l'installation progressive de regimes communistes sous tutelle directe de Moscou en Pologne, en Roumanie et en Bulgarie des 1945-1947."
+          "titre": "Pourquoi parle-t-on à tort du « partage de Yalta » ?",
+          "contenu": "Question fréquente au BAC : « La conférence de Yalta a-t-elle partagé le monde ? » Réponse nuancée : juridiquement non, car la Déclaration sur l'Europe libérée prévoyait des élections libres partout. Mais concrètement, en reconnaissant la réalité militaire de l'avancée de l'Armée rouge à l'Est et des Anglo-Américains à l'Ouest, Yalta a posé les prémices de la future division de l'Europe en deux sphères d'influence."
         }
       ],
       "formules": []
     },
     {
-      "titre": "III. La naissance de l'Organisation des Nations Unies (ONU) a San Francisco",
+      "titre": "III. Le nouveau rapport de forces mondial : déclin de l'Europe et émergence des deux Superpuissances",
       "explication_complete": [
-        "Face a l'echec de la Societe des Nations (SDN) et pour eviter une troisieme guerre mondiale destructrice, les delegations de 50 nations se reunissent a San Francisco du 25 avril au 26 juin 1945. Ils y redigent la Charte des Nations Unies, signee le 26 juin 1945, qui officialise la naissance de l'ONU.",
-        "L'Organisation repose sur des objectifs clairs : maintenir la paix et la securite internationales, developper des relations amicales fondees sur le respect du principe d'egalite des peuples et de leur droit a disposer d'eux-memes, realiser la cooperation internationale dans l'ordre economique, social, culturel et humanitaire.",
-        "Pour accomplir ces missions, l'ONU se dote de structures operationnelles solides. L'Assemblee generale reunit tous les Etats membres sur un pied d'egalite (une voix par pays). Le Conseil de securite, charge du maintien de la paix, compte 15 membres dont 5 permanents dotes du droit de veto (Etats-Unis, URSS/Russie, Royaume-Uni, France, Chine). Cette architecture institutionnelle reflete les rapports de force de 1945 tout en offrant une tribune mondiale inedite."
+        "La Seconde Guerre mondiale provoque un bouleversement géopolitique majeur qui met fin à quatre siècles d'hégémonie européenne sur le monde. Les anciennes grandes puissances coloniales, le Royaume-Uni et la France, bien que figurant dans le camp des vainqueurs, sortent profondément affaiblies. La Grande-Bretagne est au bord de la faillite financière : elle a dû liquider une grande partie de ses avoirs à l'étranger et contracter des dettes colossales auprès des États-Unis pour financer son effort de guerre. La France, humiliée par la défaite de 1940, divisée par le régime de Vichy et ruinée par l'occupation, ne doit son rang parmi les Quatre Grands qu'à l'action de la France libre du général de Gaulle et au soutien diplomatique de Churchill. Surtout, les défaites subies face au Japon en Asie (Singapour, Indochine) et en Europe en 1940 ont définitivement brisé le mythe de l'invincibilité de l'homme blanc aux yeux des peuples colonisés.",
+        "Ce vide de puissance est immédiatement comblé par l'ascension irrésistible de deux géants aux idéologies antagonistes : les États-Unis et l'URSS, que l'on qualifie désormais de « Superpuissances » (ou Grands). Les États-Unis dominent sans partage sur les plans économique, financier, technologique et militaire. Leur territoire n'a subi aucune destruction (hormis Pearl Harbor), leurs pertes humaines sont relativement limitées (environ 400 000 morts) et leur économie tourne à plein régime. Ils imposent leur leadership monétaire et commercial dès la conférence de Bretton Woods (juillet 1944), qui fait du dollar la monnaie de référence internationale convertible en or (Gold Exchange Standard) et crée le Fonds monétaire international (FMI) ainsi que la Banque internationale pour la reconstruction et le développement (BIRD, future Banque mondiale), complétés par l'accord du GATT en 1947. Jusqu'en août 1949, ils détiennent en outre le monopole de l'arme atomique.",
+        "De son côté, l'Union soviétique, bien que durement éprouvée par les destructions et les pertes humaines, émerge comme la première puissance militaire terrestre du continent eurasiatique. L'Armée rouge, forte de plusieurs millions d'hommes aguerris par les victoires de Stalingrad et de Berlin, occupe toute l'Europe centrale et orientale jusqu'à l'Elbe. L'URSS bénéficie par ailleurs d'un immense prestige idéologique et moral : elle apparaît comme le principal artisan de la défaite nazie et attire les sympathies des partis communistes puissants en Europe occidentale (France, Italie) ainsi que des mouvements anticoloniaux dans le monde. Staline entreprend rapidement de transformer son glacis militaire en bloc idéologique homogène de « démocraties populaires ».",
+        "Parallèlement à cette bipolarisation naissante entre Washington et Moscou, le reclassement de 1945 ouvre une brèche historique pour les peuples colonisés d'Asie et d'Afrique. Affaiblies économiquement et militairement, les métropoles européennes n'ont plus les moyens d'entretenir sans contestation de vastes empires coloniaux. De surcroît, les deux nouvelles Superpuissances affichent, pour des raisons idéologiques et stratégiques différentes, un anticolonialisme de principe : les États-Unis au nom de leur propre histoire révolutionnaire et de la liberté commerciale, l'URSS au nom de la lutte marxiste-léniniste contre l'impérialisme. L'ordre mondial de 1945 porte ainsi en germe à la fois la Guerre froide et la grande vague de décolonisation."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "Le droit de veto au Conseil de securite",
-          "contenu": "Chacun des 5 membres permanents du Conseil de securite dispose d'un droit de veto. Une seule voix negative d'un de ces membres bloque instantaneement l'adoption d'une resolution, garantissant que l'ONU ne puisse agir contre les interets vitaux des superpuissances."
+          "titre": "Le système de Bretton Woods (juillet 1944)",
+          "contenu": "Réunis à Bretton Woods (États-Unis), 44 États fondent le nouvel ordre monétaire international : le dollar américain devient la seule devise directement convertible en or (35 dollars l'once d'or), les autres monnaies ayant des parités fixes par rapport au dollar. Deux institutions gardiennes sont créées : le FMI (stabilité monétaire) et la BIRD / Banque mondiale (reconstruction et développement)."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Puissance complète vs puissance militaire",
+          "contenu": "En 1945, la symétrie entre les deux Superpuissances est imparfaite : les États-Unis sont une superpuissance complète (économique, financière, navale, aérienne, nucléaire et culturelle), tandis que l'URSS est surtout une superpuissance militaire terrestre et idéologique, dont l'économie ravagée doit être reconstruite par un 4e plan quinquennal très rigoureux."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "IV. L'Organisation des Nations Unies (ONU) : genèse, architecture, missions et limites",
+      "explication_complete": [
+        "Pour éviter le retour d'une tragédie mondiale et corriger les faiblesses structurelles de l'ancienne Société des Nations (SDN), les Alliés décident de fonder une nouvelle organisation internationale dotée de réels moyens d'action. Le projet, esquissé dès la Charte de l'Atlantique (1941) et la Déclaration des Nations Unies (1er janvier 1942), est préparé lors de la conférence de Dumbarton Oaks (août-octobre 1944) puis finalisé à Yalta. Il aboutit à la conférence de San Francisco (25 avril – 26 juin 1945), où 51 États signent la Charte des Nations Unies, qui entre officiellement en vigueur le 24 octobre 1945. Le siège permanent de l'organisation est établi à New York, symbole du basculement du centre de gravité mondial vers l'Amérique. Ses objectifs fondamentaux sont inscrits dans le préambule et l'article 1er de la Charte : maintenir la paix et la sécurité internationales, développer des relations amicales fondées sur l'égalité des droits et le droit des peuples à disposer d'eux-mêmes, et promouvoir la coopération économique, sociale, culturelle et humanitaire.",
+        "L'architecture institutionnelle de l'ONU repose sur six organes principaux. L'Assemblée générale (AG) réunit tous les États membres sur le principe d'égalité souveraine (« un État, une voix ») ; elle débat des grands enjeux mondiaux, vote le budget et adopte des recommandations non contraignantes. Le Conseil de sécurité est l'organe exécutif suprême, seul habilité à prendre des résolutions contraignantes, à imposer des sanctions économiques ou à autoriser le recours à la force (Casques bleus). Il se compose initialement de 11 membres (portés à 15 en 1965), dont 5 membres permanents — États-Unis, URSS (puis Russie), Royaume-Uni, France et Chine — disposant chacun d'un droit de veto capable de bloquer toute décision. Le Secrétariat général, dirigé par un Secrétaire général élu pour cinq ans (le premier étant le Norvégien Trygve Lie, suivi notamment par Dag Hammarskjöld ou plus tard le Ghanéen Kofi Annan), assure l'administration quotidienne et joue un rôle de médiateur diplomatique.",
+        "À ces trois organes politiques s'ajoutent trois autres piliers essentiels : le Conseil économique et social (ECOSOC), qui coordonne les activités de développement et les agences spécialisées ; le Conseil de tutelle, chargé de superviser l'administration des territoires sous tutelle (comme le Togo et le Cameroun) jusqu'à leur accession à l'indépendance ; et la Cour internationale de justice (CIJ), basée à La Haye aux Pays-Bas, qui règle les différends juridiques entre États. L'ONU s'appuie également sur un vaste réseau d'institutions spécialisées et de programmes qui œuvrent au quotidien pour le progrès humain : l'UNESCO (éducation, science et culture), l'OMS (santé mondiale), la FAO (alimentation et agriculture), l'UNICEF (enfance), le HCR (réfugiés), l'OIT (travail), ainsi que le FMI et la Banque mondiale.",
+        "Le bilan de l'ONU apparaît cependant contrasté dès ses premières années. Sur les plans humanitaire, sanitaire, culturel et anticolonial, son action est remarquable : elle sert de tribune décisive aux mouvements indépendantistes du Tiers-Monde (résolution 1514 de 1960 sur l'octroi de l'indépendance), lutte contre les épidémies et diffuse la culture des droits humains. En revanche, sur le plan du maintien de la paix, son efficacité est rapidement paralysée par la Guerre froide : l'usage abusif du droit de veto au Conseil de sécurité — particulièrement par l'URSS dans les années 1945-1960 puis par les États-Unis par la suite — bloque de nombreuses résolutions. L'ONU ne dispose pas d'armée permanente propre et dépend des contributions financières et militaires de ses États membres. Malgré ces limites, elle demeure un forum irremplaçable de dialogue multilatéral empêchant l'éclatement d'un troisième conflit mondial."
+      ],
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "Comparer SDN (1919) et ONU (1945)",
+          "contenu": "Pour montrer la supériorité institutionnelle de l'ONU sur la SDN : 1) Universalité : les États-Unis et l'URSS sont membres fondateurs de l'ONU (les États-Unis n'avaient jamais rejoint la SDN) ; 2) Vote : fin de la règle paralysante de l'unanimité à l'Assemblée générale (vote à la majorité simple ou des 2/3) ; 3) Force coercitive : le Conseil de sécurité peut imposer des sanctions et déployer des forces de maintien de la paix (Casques bleus)."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Le rôle des organes onusiens face à une crise",
+          "contenu": "Exemple concret : en juin 1950, lors de l'invasion de la Corée du Sud par la Corée du Nord, le Conseil de sécurité parvient exceptionnellement à voter une intervention militaire sous drapeau de l'ONU uniquement parce que l'URSS pratiquait alors la politique de la « chaise vide » pour protester contre le maintien de la Chine nationaliste (Taïwan) au siège permanent chinois."
         }
       ],
       "formules": []
@@ -79,155 +149,302 @@
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Le bilan humain et materiel de la guerre",
-      "enonce": "A partir de vos connaissances, redigez un paragraphe argumente montrant comment la Seconde Guerre mondiale a bouleverse la structure demographique et economique de l'Europe, en prenant l'exemple des destructions urbaines.",
+      "titre": "Chronologie et acteurs des règlements de 1945",
+      "enonce": "Reliez chacun des événements suivants à sa date exacte et précisez-en l'enjeu majeur en deux phrases : a) Conférence de Yalta ; b) Capitulation de l'Allemagne nazie ; c) Signature de la Charte de l'ONU à San Francisco ; d) Conférence de Potsdam ; e) Bombardements atomiques d'Hiroshima et Nagasaki.",
       "corrige_etapes": [
-        "1. Rappeler le chiffre global des pertes humaines (50 a 60 millions de morts) en insistant sur la proportion elevee de civils.",
-        "2. Decrire l'aneantissement des infrastructures et des centres urbains en Europe centrale et orientale.",
-        "3. Conclure sur la rupture economique marquee par la penurie et l'affaiblissement durable des Etats europeens."
+        "a) Conférence de Yalta : 4 au 11 février 1945 (Crimée). Réunissant Roosevelt, Churchill et Staline, elle organise la fin de la guerre, prévoit l'occupation quadripartite de l'Allemagne et adopte la Déclaration sur l'Europe libérée.",
+        "b) Capitulation de l'Allemagne nazie : 8 mai 1945 (signée à Reims le 7 mai et ratifiée à Berlin le 8 mai). Elle met fin à la Seconde Guerre mondiale sur le théâtre européen après la chute de Berlin et le suicide d'Hitler.",
+        "c) Signature de la Charte de l'ONU à San Francisco : 26 juin 1945. Adoptée par 51 États fondateurs, elle fonde l'Organisation des Nations Unies pour garantir la paix collective et la coopération internationale.",
+        "d) Conférence de Potsdam : 17 juillet au 2 août 1945 (près de Berlin). Réunissant Truman, Staline et Churchill (remplacé par Attlee), elle fixe le programme des « 4 D » pour l'Allemagne et révèle les premières tensions vives entre l'Est et l'Ouest.",
+        "e) Bombardements atomiques : 6 août 1945 (Hiroshima) et 9 août 1945 (Nagasaki). Ces frappes américaines précipitent la capitulation du Japon (2 septembre 1945) et inaugurent l'ère de la dissuasion nucléaire."
       ],
       "necessite_schema": false
     },
     {
       "numero": 2,
-      "type": "Approfondissement",
-      "titre": "Les ambiguites de la conference de Yalta",
-      "enonce": "Analysez la declaration sur l'Europe liberee adoptee a Yalta en fevrier 1945. Dans quelle mesure les decisions prises ont-elles prepare le terrain de la Guerre froide ?",
+      "type": "Application",
+      "titre": "Architecture et fonctionnement de l'ONU",
+      "enonce": "Présentez dans un tableau structuré ou sous forme organisée les six organes principaux de l'ONU en précisant pour chacun sa composition et son rôle essentiel, puis expliquez le mécanisme du droit de veto.",
       "corrige_etapes": [
-        "1. Definir le cadre de la conference de Yalta (fevrier 1945, Roosevelt, Churchill, Staline).",
-        "2. Expliquer la contradiction entre la volonte affichee de democratie (elections libres) et la realite des interets sovietiques en Europe de l'Est.",
-        "3. Montrer comment ce compromis fragile consacre le debut de la division du monde en blocs antagonistes."
+        "1. Assemblée générale : rassemble tous les États membres (1 État = 1 voix). Rôle : forum de discussion mondiale, vote du budget, adoption de recommandations non contraignantes.",
+        "2. Conseil de sécurité : 5 membres permanents (États-Unis, URSS/Russie, Royaume-Uni, France, Chine) et 6 (puis 10 dès 1965) membres non permanents élus pour 2 ans. Rôle : maintien de la paix, résolutions contraignantes, sanctions et opérations de maintien de la paix.",
+        "3. Secrétariat général : dirigé par le Secrétaire général élu pour 5 ans et son administration. Rôle : gestion quotidienne, exécution des décisions et médiation diplomatique.",
+        "4. Conseil économique et social (ECOSOC) : coordonne la coopération économique, sociale, culturelle et les agences spécialisées (OMS, UNESCO, FAO, UNICEF).",
+        "5. Conseil de tutelle : supervise l'administration des territoires sous tutelle jusqu'à leur autodétermination ou indépendance.",
+        "6. Cour internationale de justice (CIJ, La Haye) : 15 juges indépendants chargés de trancher les litiges juridiques entre États.",
+        "Mécanisme du droit de veto : chacun des 5 membres permanents du Conseil de sécurité peut bloquer seul l'adoption d'une résolution de fond par un vote négatif, reflet du rapport de force des vainqueurs de 1945."
       ],
       "necessite_schema": false
     },
     {
       "numero": 3,
-      "type": "Sujet_Examen",
-      "titre": "Dissertation historique : De la guerre totale a la paix ordonnee (1945)",
-      "enonce": "Sujet : 'En quoi les reglements de 1945 (Yalta, Potsdam, San Francisco) ont-ils refonde l'ordre mondial tout en portant en germe les tensions de la Guerre froide ?' Traitez ce sujet sous forme de plan detaille (Introduction, Parties, Conclusion).",
+      "type": "Approfondissement",
+      "titre": "Le reclassement géopolitique mondial au lendemain de 1945",
+      "enonce": "Montrez en quoi la Seconde Guerre mondiale a provoqué le déclin de l'Europe occidentale et consacré l'hégémonie de deux nouvelles superpuissances aux atouts différents.",
       "corrige_etapes": [
-        "1. Introduction : Accroche sur l'onde de choc de 1945, definition des termes (Yalta, Potsdam, ONU), problematique axee sur la double dynamique de paix cooperative et de division bipolaire.",
-        "2. Premiere partie : La volonte d'un nouvel ordre mondial pacifique et reglemente (Creation de l'ONU, proces de Nuremberg, reconstruction).",
-        "3. Seconde partie : L'emergence de la bipolarisation et des zones d'influence (Accords de Yalta et Potsdam, partage de l'Allemagne, opposition systemique).",
-        "4. Conclusion : Bilan general montrant que la paix de 1945 est une paix armee qui accouche de la Guerre froide."
+        "1. L'effondrement matériel et financier de l'Europe : champs de ruines, chute de 50 % de la production industrielle, endettement massif envers les États-Unis (notamment pour le Royaume-Uni) et pénuries alimentaires durables.",
+        "2. Le discrédit moral et colonial des puissances européennes : la défaite de 1940, les capitulations en Asie face au Japon et la révélation de la barbarie nazie brisent le mythe de la supériorité européenne et fragilisent les empires coloniaux.",
+        "3. La toute-puissance multiforme des États-Unis : territoire épargné, doublement de la production industrielle, détention des 2/3 du stock d'or mondial, hégémonie du dollar à Bretton Woods (1944) et monopole atomique jusqu'en 1949.",
+        "4. La puissance militaire et idéologique de l'URSS : malgré 20 à 27 millions de morts, l'Armée rouge contrôle l'Europe de l'Est jusqu'à l'Elbe ; Moscou jouit d'un fort prestige antifasciste et diffuse le modèle communiste."
       ],
       "necessite_schema": false
     },
     {
       "numero": 4,
-      "type": "Application",
-      "titre": "Les organes de l'ONU et le droit de veto",
-      "enonce": "Expliquez la composition du Conseil de securite de l'ONU et precisez le role strategique du droit de veto dans le fonctionnement de l'institution internationale depuis 1945.",
+      "type": "Approfondissement",
+      "titre": "Les avancées et les limites de l'ONU face à la SDN",
+      "enonce": "Après avoir rappelé les causes de l'échec de la SDN dans l'entre-deux-guerres, expliquez comment les fondateurs de l'ONU ont tenté d'y remédier en 1945 et pourquoi l'ONU a néanmoins rencontré des blocages dès le début de la Guerre froide.",
       "corrige_etapes": [
-        "1. Presenter l'ONU et son Assemblee generale.",
-        "2. Definir le Conseil de securite (15 membres : 5 permanents et 10 elus).",
-        "3. Expliciter la nature et les consequences du droit de veto detenu par les 5 grands vainqueurs de 1945."
+        "1. Faiblesses de la SDN (1919-1939) : absence des États-Unis, exclusion tardive ou retrait des puissances totalitaires, règle paralysante de l'unanimité et absence totale de force armée pour faire respecter ses décisions.",
+        "2. Innovations de la Charte de San Francisco (1945) : adhésion initiale des deux Grands (USA et URSS), votes à la majorité à l'Assemblée générale, pouvoirs contraignants du Conseil de sécurité (chapitre VII : sanctions économiques et intervention militaire des Casques bleus).",
+        "3. Limites précoces de l'ONU : le droit de veto des 5 membres permanents transforme le Conseil de sécurité en arène de la Guerre froide ; l'absence d'armée permanente propre et la dépendance financière envers les grands États limitent son autonomie."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "Dissertation type BAC Sénégal : L'ordre mondial issu de la Seconde Guerre mondiale",
+      "enonce": "Sujet de dissertation (BAC L/S Sénégal) : « En 1945, la fin de la Seconde Guerre mondiale ouvre l'espoir d'un monde pacifié et coopératif, mais porte déjà en germe les grandes fractures de la seconde moitié du XXe siècle. » Discutez cette affirmation.",
+      "corrige_etapes": [
+        "PROBLÉMATIQUE : Dans quelle mesure les règlements et les bouleversements issus de la Seconde Guerre mondiale en 1945 oscillent-ils entre une volonté sincère de paix collective et l'émergence immédiate de nouvelles rivalités géopolitiques et coloniales ?",
+        "INTRODUCTION RÉDIGÉE : Le 2 septembre 1945, la capitulation officielle du Japon met un terme à la Seconde Guerre mondiale, conflit total le plus meurtrier de l'histoire humaine avec 50 à 60 millions de victimes. Sur les décombres de l'Europe et de l'Asie, les Alliés victorieux entendent bâtir un nouvel ordre international fondé sur le droit, la sécurité collective et la coopération. Pourtant, dès les conférences de 1945, les divergences idéologiques et le déclin des vieilles puissances coloniales annoncent de profondes recompositions. Dès lors, comment l'année 1945 parvient-elle à incarner à la fois l'espoir d'un monde pacifié et le point de départ des fractures majeures de l'après-guerre ? Nous analyserons d'abord les fondements de cet espoir de paix et de justice internationale, avant d'étudier les tensions bipolaires et les bouleversements coloniaux qui fissurent rapidement cet ordre nouveau.",
+        "PLAN DÉTAILLÉ — I. 1945 : L'ambition d'un monde pacifié, juste et coopératif. A) Le sursaut moral face aux horreurs du conflit : découverte de la Shoah, procès de Nuremberg (1945-1946) et de Tokyo créant la notion de crime contre l'humanité, prélude à la DUDH (1948). B) La création de l'ONU à San Francisco (26 juin 1945) : sécurité collective renforcée par rapport à la SDN, Conseil de sécurité, agences spécialisées (UNESCO, OMS, FAO). C) La volonté de régulation économique et diplomatique : accords de Bretton Woods (1944) et esprit de coopération affiché à Yalta (Déclaration sur l'Europe libérée).",
+        "PLAN DÉTAILLÉ — II. Mais un ordre immédiatement miné par la rivalité des deux Superpuissances. A) Le reclassement géopolitique : effacement de l'Europe ruinée au profit de deux géants idéologiquement opposés, les États-Unis (puissance économique, dollar, monopole atomique) et l'URSS (puissance militaire terrestre et prestige communiste). B) De Yalta à Potsdam : la rupture progressive de la Grande Alliance sur la question polonaise, le sort de l'Allemagne (4 zones, désaccords sur les réparations) et la méfiance de Truman face à Staline. C) La paralysie rapide de l'ONU par le droit de veto et l'absence de traité de paix global avec l'Allemagne, prélude direct à la Guerre froide.",
+        "PLAN DÉTAILLÉ — III. Une autre fracture majeure en germe : l'ébranlement des empires coloniaux. A) L'affaiblissement matériel et moral des métropoles européennes (France, Royaume-Uni) et la fin du mythe de leur invincibilité. B) L'éveil politique des peuples colonisés ayant contribué à l'effort de guerre (tirailleurs africains, drame de Thiaroye en 1944, mouvements nationalistes asiatiques). C) L'anticolonialisme de principe des deux Superpuissances et la tribune offerte par la Charte de l'ONU (droit des peuples à disposer d'eux-mêmes).",
+        "CONCLUSION RÉDIGÉE : En définitive, l'année 1945 constitue une véritable charnière historique au visage ambivalent. Si la naissance de l'ONU, la justice internationale de Nuremberg et la reconstruction économique témoignent d'une volonté réelle de tourner la page de la barbarie, le vide laissé par le déclin européen et l'antagonisme structurel entre Washington et Moscou rendent illusoire la concorde durable des vainqueurs. Dès 1947, l'espoir de paix collective cède la place à la bipolarisation de la Guerre froide, tandis que la contestation coloniale annonce l'irruption historique du Tiers-Monde sur la scène internationale."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Commentaire de texte historique type BAC Sénégal : Le Préambule de la Charte des Nations Unies (26 juin 1945)",
+      "enonce": "Extrait : « Nous, peuples des Nations Unies, résolus à préserver les générations futures du fléau de la guerre qui deux fois en l'espace d'une vie humaine a infligé à l'humanité d'indicibles souffrances, à proclamer à nouveau notre foi dans les droits fondamentaux de l'homme, dans la dignité et la valeur de la personne humaine, dans l'égalité de droits des hommes et des femmes, ainsi que des nations, grandes et petites, à créer les conditions nécessaires au maintien de la justice et du respect des obligations nées des traités [...], à favoriser le progrès social et instaurer de meilleures conditions de vie dans une liberté plus grande [...], avons décidé d'associer nos efforts pour réaliser ces desseins. » (Préambule de la Charte des Nations Unies, San Francisco, 26 juin 1945). Consigne : Présentez le document, dégagez les grands objectifs assignés à l'ONU à travers cet extrait, puis évaluez la portée et les limites de ces principes au lendemain de 1945.",
+      "corrige_etapes": [
+        "1. PRÉSENTATION ET CONTEXTE : Nature : préambule d'un traité international fondateur (Charte des Nations Unies). Auteurs : les représentants des 51 États réunis à la conférence de San Francisco. Date : 26 juin 1945. Contexte : l'Allemagne nazie a capitulé le 8 mai 1945 mais la guerre se poursuit encore dans le Pacifique contre le Japon ; l'humanité découvre l'ampleur des destructions et des crimes de masse (50 à 60 millions de morts, Shoah).",
+        "2. ANALYSE DES OBJECTIFS DANS LE TEXTE : a) La sécurité collective et la paix (« préserver les générations futures du fléau de la guerre ») en tirant les leçons des deux guerres mondiales (1914-1918 et 1939-1945) et de l'échec de la SDN ; b) La défense des droits humains et de l'égalité souveraine (« droits fondamentaux de l'homme », « égalité de droits [...] des nations, grandes et petites »), en rupture directe avec l'idéologie raciste nazie ; c) Le progrès économique et social (« favoriser le progrès social »), convaincu que la misère nourrit les conflits.",
+        "3. CONFRONTATION AUX RÉALITÉS ET LIMITES (CRITIQUE HISTORIQUE) : L'idéal d'égalité entre « nations, grandes et petites » est immédiatement nuancé dans la Charte elle-même par l'octroi du droit de veto aux seuls 5 membres permanents du Conseil de sécurité. De plus, en 1945, la majorité des peuples d'Afrique et d'Asie sont encore colonisés et absents de San Francisco. Enfin, dès 1947, la Guerre froide paralyse le Conseil de sécurité par l'usage répété du veto.",
+        "4. PORTÉE HISTORIQUE : Malgré ses limites, ce texte fonde le droit international contemporain, légitime les luttes anticoloniales (droit des peuples à disposer d'eux-mêmes), inspire la Déclaration universelle des droits de l'homme de 1948 et permet le développement d'une action humanitaire et culturelle sans précédent (UNESCO, OMS, UNICEF)."
       ],
       "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "Quel est le nombre estime de victimes de la Seconde Guerre mondiale ?",
+      "question": "Quel pays a subi les pertes humaines les plus élevées durant la Seconde Guerre mondiale ?",
       "options": [
-        "Entre 10 et 15 millions",
-        "Entre 50 et 60 millions",
-        "Plus de 100 millions",
-        "Exactement 5 millions"
+        "L'Allemagne",
+        "La France",
+        "L'URSS",
+        "Les États-Unis"
       ],
-      "correctIndex": 1,
-      "explanation": "Le bilan humain est evalue entre 50 et 60 millions de morts, avec une majorite de victimes civiles."
+      "correctIndex": 2,
+      "explanation": "L'URSS a perdu entre 20 et 27 millions d'habitants (soldats et civils), soit près de la moitié des pertes totales du conflit."
     },
     {
-      "question": "Quand s'est deroulee la conference de Yalta ?",
+      "question": "Quel drame colonial survient au Sénégal le 1er décembre 1944, révélant les tensions liées à l'effort de guerre ?",
       "options": [
-        "Janvier 1943",
-        "Fevrier 1945",
-        "Juillet 1945",
-        "Juin 1946"
+        "La révolte de Madagascar",
+        "Le massacre de Thiaroye",
+        "Les émeutes de Sétif",
+        "La conférence de Brazzaville"
       ],
       "correctIndex": 1,
-      "explanation": "La conference de Yalta s'est tenue du 4 au 11 fevrier 1945 en Crimee."
+      "explanation": "Le 1er décembre 1944, au camp de Thiaroye près de Dakar, l'armée coloniale française ouvre le feu sur des tirailleurs sénégalais démobilisés qui réclamaient le paiement de leurs arriérés de solde."
     },
     {
-      "question": "Quel nouveau concept juridique est consacre lors du proces de Nuremberg ?",
+      "question": "Quel concept juridique nouveau est appliqué pour la première fois lors du procès de Nuremberg (1945-1946) ?",
       "options": [
-        "Le crime de lese-majeste",
-        "Le crime contre l'humanite",
-        "Le delit d'ingerence",
-        "La haute trahison"
+        "Le délit d'opinion",
+        "Le crime contre l'humanité",
+        "La haute trahison",
+        "Le droit d'ingérence écologique"
       ],
       "correctIndex": 1,
-      "explanation": "Le proces de Nuremberg cree et applique pour la premiere fois la notion de crime contre l'humanite."
+      "explanation": "Le tribunal militaire international de Nuremberg consacre la notion de crime contre l'humanité pour juger les atrocités nazies contre les populations civiles."
     },
     {
-      "question": "Quels sont les 'quatre D' decidés pour l'Allemagne a Potsdam ?",
+      "question": "Quels sont les « quatre D » décidés pour l'Allemagne à la conférence de Potsdam ?",
       "options": [
-        "Dislocation, Division, Disparition, Debauche",
-        "Democratisation, Demilitarisation, Denazification, Decartellisation",
-        "Developpement, Dynamisme, Diplomatie, Droiture",
-        "Domination, Dictature, Decentralisation, Devaluation"
+        "Division, Déportation, Domination, Destruction",
+        "Dénazification, Démilitarisation, Démocratisation, Décartellisation",
+        "Développement, Diplomatie, Décolonisation, Désarmement",
+        "Décentralisation, Dévaluation, Délocalisation, Détente"
       ],
       "correctIndex": 1,
-      "explanation": "Les Allies s'entendent a Potsdam sur la democratisation, la demilitarisation, la denazification et la decartellisation de l'Allemagne."
+      "explanation": "À Potsdam (juillet-août 1945), les Alliés adoptent les « 4 D » : Dénazification, Démilitarisation, Démocratisation et Décartellisation de l'Allemagne."
     },
     {
-      "question": "Où et quand la Charte des Nations Unies a-t-elle ete signee ?",
+      "question": "Quel président américain représente les États-Unis à la conférence de Potsdam ?",
       "options": [
-        "A Yalta en fevrier 1945",
-        "A San Francisco en juin 1945",
-        "A New York en septembre 1945",
-        "A Paris en janvier 1946"
+        "Franklin D. Roosevelt",
+        "Dwight D. Eisenhower",
+        "Harry S. Truman",
+        "John F. Kennedy"
       ],
-      "correctIndex": 1,
-      "explanation": "La conference de San Francisco accouche de la signature de la Charte constitutive de l'ONU le 26 juin 1945."
+      "correctIndex": 2,
+      "explanation": "Après la mort de Roosevelt le 12 avril 1945, le vice-président Harry Truman devient président et représente les États-Unis à Potsdam."
     },
     {
-      "question": "Combien de membres permanents siegent au Conseil de securite de l'ONU ?",
+      "question": "Quelles institutions financières sont créées par les accords de Bretton Woods en juillet 1944 ?",
       "options": [
-        "3",
-        "5",
-        "10",
-        "15"
+        "L'OMC et la Banque centrale européenne",
+        "Le FMI et la BIRD (Banque mondiale)",
+        "L'UNESCO et la FAO",
+        "L'OTAN et l'OECE"
       ],
       "correctIndex": 1,
-      "explanation": "Il y a 5 membres permanents dotes du droit de veto : les Etats-Unis, la Russie (successeur de l'URSS), le Royaume-Uni, la France et la Chine."
+      "explanation": "Bretton Woods met en place le système monétaire centré sur le dollar convertible en or ainsi que le FMI et la BIRD (future Banque mondiale)."
+    },
+    {
+      "question": "À quelles dates les bombes atomiques américaines frappent-elles Hiroshima et Nagasaki ?",
+      "options": [
+        "Le 8 mai et le 14 mai 1945",
+        "Le 6 août et le 9 août 1945",
+        "Le 26 juin et le 2 juillet 1945",
+        "Le 2 septembre et le 10 septembre 1945"
+      ],
+      "correctIndex": 1,
+      "explanation": "Hiroshima est bombardée le 6 août 1945 et Nagasaki le 9 août 1945, entraînant la capitulation du Japon."
+    },
+    {
+      "question": "Quel organe de l'ONU est le seul habilité à adopter des résolutions contraignantes pour le maintien de la paix ?",
+      "options": [
+        "L'Assemblée générale",
+        "Le Conseil économique et social",
+        "Le Conseil de sécurité",
+        "Le Conseil de tutelle"
+      ],
+      "correctIndex": 2,
+      "explanation": "Le Conseil de sécurité est l'organe exécutif chargé de la paix et de la sécurité internationales ; ses résolutions s'imposent aux États membres."
+    },
+    {
+      "question": "Quels sont les cinq membres permanents du Conseil de sécurité de l'ONU dotés du droit de veto ?",
+      "options": [
+        "États-Unis, URSS, Royaume-Uni, France, Chine",
+        "États-Unis, URSS, Allemagne, Japon, France",
+        "États-Unis, Royaume-Uni, Canada, Inde, Brésil",
+        "URSS, Chine, France, Italie, Espagne"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les 5 membres permanents sont les grands vainqueurs de 1945 : États-Unis, URSS (aujourd'hui Russie), Royaume-Uni, France et Chine."
+    },
+    {
+      "question": "Où siège la Cour internationale de justice (CIJ) de l'ONU ?",
+      "options": [
+        "À New York",
+        "À Genève",
+        "À La Haye",
+        "À San Francisco"
+      ],
+      "correctIndex": 2,
+      "explanation": "Contrairement au siège principal de l'ONU situé à New York, la Cour internationale de justice siège au Palais de la Paix à La Haye (Pays-Bas)."
+    },
+    {
+      "question": "Quelle déclaration majeure est adoptée par l'Assemblée générale de l'ONU le 10 décembre 1948 ?",
+      "options": [
+        "La Charte de l'Atlantique",
+        "La Déclaration sur l'Europe libérée",
+        "La Déclaration universelle des droits de l'homme",
+        "La Déclaration de Bandoeng"
+      ],
+      "correctIndex": 2,
+      "explanation": "La Déclaration universelle des droits de l'homme est adoptée le 10 décembre 1948 au palais de Chaillot à Paris."
+    },
+    {
+      "question": "Pourquoi aucun traité de paix global n'est-il signé avec l'Allemagne en 1947 ?",
+      "options": [
+        "Parce que l'Allemagne refuse de capituler",
+        "En raison de la rupture entre l'URSS et les Occidentaux sur l'avenir de l'Allemagne",
+        "Parce que l'ONU interdit tout traité avec les pays vaincus",
+        "Parce que l'Allemagne est annexée par la Pologne"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les désaccords profonds entre les États-Unis et l'URSS empêchent un règlement pacifique global pour l'Allemagne, qui finit divisée en deux États (RFA et RDA) en 1949."
     }
   ],
   "fiche_memo": [
-    "Bilan demographique : 50 a 60 millions de morts, majorite de civils, traumatisme moral absolu.",
-    "Proces de Nuremberg (1945-1946) : Creation du concept juridique de crime contre l'humanite.",
-    "Conference de Yalta (fevrier 1945) : Partage implicite de l'Europe et promesse d'elections libres.",
-    "Conference de Potsdam (ete 1945) : Application des quatre D en Allemagne et division en zones d'occupation.",
-    "Conference de San Francisco (juin 1945) : Signature de la Charte de l'ONU pour preserver la paix mondiale.",
-    "Conseil de securite : Instance cle de l'ONU dominee par les 5 membres permanents beneficiant du droit de veto.",
-    "Declinaison geopolitique : Effacement de l'Europe et emergence du biliarisme USA-URSS."
+    "Bilan 1939-1945 : 50 à 60 millions de morts (majorité de civils), dont 20 à 27 millions en URSS et près de 6 millions de victimes de la Shoah.",
+    "Bretton Woods (juillet 1944) : suprématie du dollar convertible en or, création du FMI et de la BIRD (Banque mondiale).",
+    "Yalta (4-11 février 1945) : Roosevelt, Churchill, Staline ; occupation de l'Allemagne, Déclaration sur l'Europe libérée, préparation de l'ONU.",
+    "Capitulations : Allemagne le 8 mai 1945 ; Japon le 2 septembre 1945 après Hiroshima (6 août) et Nagasaki (9 août).",
+    "Potsdam (17 juillet – 2 août 1945) : Truman, Attlee, Staline ; programme des 4 D en Allemagne et premières tensions Est-Ouest.",
+    "ONU (San Francisco, 26 juin 1945) : 51 États fondateurs, 6 organes principaux, droit de veto des 5 membres permanents au Conseil de sécurité.",
+    "Justice internationale : procès de Nuremberg (1945-1946) et de Tokyo (1946-1948) ; consécration du « crime contre l'humanité » ; DUDH le 10 décembre 1948.",
+    "Reclassement mondial : déclin de l'Europe coloniale, émergence des deux Superpuissances (USA et URSS) et montée des revendications anticoloniales."
   ],
   "lexique": [
     {
-      "terme": "Bilan",
-      "definition": "Evaluation d'une situation apres un evenement majeur, comptabilisant les pertes et les gains."
+      "terme": "Crime contre l'humanité",
+      "definition": "Infraction imprescriptible définie à Nuremberg en 1945, désignant l'extermination, la déportation, l'asservissement ou les persécutions systématiques contre des civils pour des motifs raciaux, religieux ou politiques."
     },
     {
-      "terme": "Crime contre l'humanite",
-      "definition": "Infraction grave commise de maniere systematique contre une population civile pour des motifs politiques, raciaux ou religieux."
+      "terme": "Shoah",
+      "definition": "Terme hébreu signifiant « catastrophe », désignant le génocide systématique d'environ 6 millions de Juifs européens perpétré par l'Allemagne nazie et ses collaborateurs entre 1941 et 1945."
     },
     {
-      "terme": "Bipolarisation",
-      "definition": "Organisation du monde autour de deux puissances ou deux blocs antagonistes (ici, l'Ouest capitaliste et l'Est sovietique)."
+      "terme": "Les « 4 D »",
+      "definition": "Programme fixé à Potsdam en 1945 pour l'Allemagne vaincue : Dénazification, Démilitarisation, Démocratisation et Décartellisation."
     },
     {
       "terme": "Droit de veto",
-      "definition": "Faculte accordee aux membres permanents du Conseil de securite de bloquer unilatéralement l'adoption d'une resolution."
+      "definition": "Prérogative accordée aux cinq membres permanents du Conseil de sécurité de l'ONU (USA, URSS/Russie, Royaume-Uni, France, Chine) leur permettant de bloquer seuls toute résolution de fond."
     },
     {
-      "terme": "Zone d'influence",
-      "definition": "Territoire ou region sur lequel une grande puissance exerce une domination politique, economique ou militaire indirecte ou directe."
+      "terme": "Superpuissance",
+      "definition": "État disposant d'une capacité d'influence et d'intervention planétaire sur les plans militaire, économique, diplomatique et idéologique (États-Unis et URSS après 1945)."
+    },
+    {
+      "terme": "Gold Exchange Standard",
+      "definition": "Système monétaire instauré à Bretton Woods (1944) dans lequel le dollar américain est la seule monnaie directement convertible en or, servant d'étalon aux autres devises."
+    },
+    {
+      "terme": "Glacis protecteur",
+      "definition": "Ensemble de territoires ou d'États tampons placés sous le contrôle militaire et politique de l'URSS en Europe centrale et orientale pour protéger ses frontières occidentales."
+    },
+    {
+      "terme": "Casques bleus",
+      "definition": "Forces militaires multinationales mises à la disposition de l'ONU par des États membres pour mener des opérations de maintien de la paix."
+    },
+    {
+      "terme": "Déclaration sur l'Europe libérée",
+      "definition": "Texte adopté à Yalta en février 1945 par lequel les Alliés s'engagent à organiser des élections libres et démocratiques dans les pays libérés du nazisme."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Bilan",
+      "front": "Qu'est-ce qui distingue fondamentalement le bilan humain de la Seconde Guerre mondiale de celui de 1914-1918 ?",
+      "back": "Entre 50 et 60 millions de morts dont plus de la moitié sont des civils (bombardements, famines, Shoah), contre environ 10 millions de morts majoritairement militaires en 1914-1918."
+    },
+    {
+      "tag": "Justice",
+      "front": "Quel est l'apport juridique majeur du procès de Nuremberg (1945-1946) ?",
+      "back": "Il définit et applique pour la première fois la notion de crime contre l'humanité (aux côtés des crimes de guerre et crimes contre la paix) et établit la responsabilité pénale individuelle des dirigeants."
+    },
+    {
+      "tag": "Conférences",
+      "front": "Quelles sont les grandes différences entre Yalta (fév. 1945) et Potsdam (juil.-août 1945) ?",
+      "back": "À Yalta : Roosevelt, Churchill, Staline coopèrent alors que la guerre continue. À Potsdam : Truman et Attlee remplacent Roosevelt et Churchill, les USA ont la bombe atomique, les 4 D sont actés mais la méfiance Est-Ouest éclate."
+    },
+    {
+      "tag": "Économie",
+      "front": "Que décident les accords de Bretton Woods (juillet 1944) ?",
+      "back": "Ils font du dollar la monnaie de référence internationale convertible en or (35 $/once) et créent le FMI et la BIRD (Banque mondiale)."
+    },
+    {
+      "tag": "ONU",
+      "front": "Quels sont les 5 membres permanents du Conseil de sécurité de l'ONU et leur privilège ?",
+      "back": "États-Unis, URSS (Russie), Royaume-Uni, France et Chine. Ils détiennent chacun le droit de veto sur les résolutions de fond."
+    },
+    {
+      "tag": "Géopolitique",
+      "front": "Comment résumer le reclassement géopolitique mondial de 1945 ?",
+      "back": "Déclin matériel, financier et moral de l'Europe coloniale ; avènement d'un monde dominé par deux Superpuissances antagonistes (USA et URSS) ; éveil des revendications d'indépendance dans les colonies."
     }
   ],
   "metadata_future": {
     "wolof_pret": false
-  },
-  "partie": "Programme officiel",
-  "resume_court": "Etude approfondie des consequences humaines, materielles et morales de la Seconde Guerre mondiale, des reglements diplomatiques de Yalta et Potsdam, et de la fondation de l'ONU a San Francisco en 1945."
+  }
 }

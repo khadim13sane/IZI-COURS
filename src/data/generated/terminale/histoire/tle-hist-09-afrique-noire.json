@@ -6,88 +6,139 @@
   "numero_chapitre": 9,
   "titre_chapitre": "Décolonisation en Afrique noire : Gold Coast, Sénégal, Guinée-Bissau, Angola",
   "duree_heures": 6,
+  "partie": "Partie II — Décolonisation et affirmation du Tiers-Monde",
+  "resume_court": "Comparaison des grandes voies de la décolonisation en Afrique subsaharienne : l’évolution négociée britannique en Gold Coast (Ghana, 1957), la marche institutionnelle en Afrique noire française et au Sénégal (Loi-cadre 1956, Communauté 1958, Fédération du Mali, 4 avril 1960), et la lutte armée tardive dans les colonies portugaises de Guinée-Bissau (PAIGC, Amílcar Cabral) et d’Angola (MPLA, 1975).",
   "objectifs_pedagogiques": [
-    "Comparer les voies britannique, francaise et portugaise de decolonisation",
-    "Retracer les etapes cles de l'accession a l'independance du Senegal",
-    "Analyser l'action des figures historiques majeures de la liberation africaine"
+    "Analyser le rôle pionnier de la Gold Coast (Ghana) et la stratégie politique de Kwame Nkrumah jusqu’au 6 mars 1957.",
+    "Retracer les étapes constitutionnelles de la décolonisation au Sénégal, de l’Union française (1946) et la Loi-cadre Defferre (1956) à la Communauté (1958), à la Fédération du Mali et à l’indépendance (4 avril / 20 août 1960).",
+    "Expliquer pourquoi la décolonisation en Guinée-Bissau et en Angola a pris la forme d’une guerre de libération nationale face à la dictature portugaise.",
+    "Comparer les itinéraires, les méthodes et les visions politiques des grandes figures africaines : Nkrumah, Senghor, Mamadou Dia, Amílcar Cabral et Agostinho Neto."
   ],
   "prerequis": [
-    "La situation de l'Afrique au lendemain de la Seconde Guerre mondiale",
-    "L'impact de la Conference de Bandung et du panafricanisme",
-    "Le systeme colonial francais et britannique en Afrique subsaharienne"
+    "L’impact de la Seconde Guerre mondiale sur la prise de conscience politique en Afrique (tirailleurs africains, affaiblissement des métropoles).",
+    "Les principes du panafricanisme (congrès de Manchester en 1945) et la conférence de Bandung (1955).",
+    "Les différences entre l’administration indirecte britannique (Indirect Rule) et l’administration directe française."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Quel territoire d’Afrique subsaharienne devient le premier État indépendant le 6 mars 1957 sous la conduite de Kwame Nkrumah ?",
+      "options": [
+        "Le Nigeria",
+        "La Gold Coast (Ghana)",
+        "Le Sénégal",
+        "La Guinée"
+      ],
+      "correctIndex": 1,
+      "explanation": "La Gold Coast accède à l’indépendance le 6 mars 1957 en prenant le nom historique de Ghana, inspirant tout le continent africain."
+    },
+    {
+      "question": "Quelle loi française de juin 1956 instaure le suffrage universel, le collège unique et des conseils de gouvernement locaux en Afrique noire ?",
+      "options": [
+        "La loi Lamine Guèye",
+        "La loi Houphouët-Boigny",
+        "La Loi-cadre Defferre",
+        "La Constitution de la IVe République"
+      ],
+      "correctIndex": 2,
+      "explanation": "La Loi-cadre Defferre du 23 juin 1956 accorde une large autonomie interne aux territoires d’AOF et d’AEF, tout en favorisant leur éclatement politique."
+    },
+    {
+      "question": "Quel mouvement dirigé par Amílcar Cabral mène la lutte armée pour l’indépendance de la Guinée-Bissau et du Cap-Vert ?",
+      "options": [
+        "Le MPLA",
+        "Le FRELIMO",
+        "Le PAIGC",
+        "L’UNITA"
+      ],
+      "correctIndex": 2,
+      "explanation": "Fondé en 1956 par Amílcar Cabral, le Parti africain pour l’indépendance de la Guinée et du Cap-Vert (PAIGC) libère la majeure partie du pays avant la reconnaissance de 1974."
+    }
   ],
   "sections": [
     {
-      "titre": "1. Cadre general et typologie des processus de decolonisation",
+      "titre": "I. La voie britannique : la Gold Coast pionnière et Kwame Nkrumah (1947-1957)",
       "explication_complete": [
-        "La decolonisation de l'Afrique noire intervenue principalement entre 1957 et 1975 constitue l'un des basculements geopolitiques majeurs du XXe siecle. Elle ne s'est pas produite selon un modele unique mais a revele des diversites profondes liees a la nature des metropoles colonisatrices, a leurs politiques d'assimilation ou d'association, ainsi qu'aux rapports de force locaux et internationaux.",
-        "On distingue traditionnellement la voie pacifique ou reformiste, incarnee par le Royaume-Uni et dans une certaine mesure par la France a travers le dialogue parlementaire et la pression syndicale, de la voie de la lutte armée radicale, imposee par l'intransigeance des autorites portugaises arc-boutees sur leur empire d'outre-mer. Chaque trajectoire nationale reflete des structures politiques propres et des strategies d'emancipation adaptees au contexte geostrategique de la Guerre froide."
+        "Au lendemain de la Seconde Guerre mondiale, le Royaume-Uni, déjà engagé dans le retrait de l’Inde (1947) et attaché à une politique pragmatique d’Indirect Rule et d’évolution vers le self-government, accepte plus rapidement que la France ou le Portugal le principe d’une autonomie graduelle de ses colonies africaines. La Gold Coast (actuel Ghana) réunit les conditions les plus favorables : une économie cacaoyère prospère, une élite urbaine instruite, une presse active et des anciens combattants démobilisés qui réclament des droits politiques et économiques.",
+        "En 1947, l’avocat Joseph Danquah fonde l’UGCC (United Gold Coast Convention), parti modéré qui appelle comme secrétaire général le jeune intellectuel panafricaniste Kwame Nkrumah, rentré de Londres après le congrès de Manchester (1945). Les émeutes d’Accra de février 1948, déclenchées par le boycott des produits européens et la répression d’une marche d’anciens combattants, révèlent la profondeur du mécontentement populaire. Jugé trop radical par les dirigeants modérés de l’UGCC, Nkrumah fonde en juin 1949 son propre parti de masse, le Convention People’s Party (CPP), avec un mot d’ordre clair : « Self-government now ! » (« L’autonomie maintenant ! »).",
+        "Pour faire plier Londres, Nkrumah lance en janvier 1950 la campagne de « Positive Action » (« Action positive »), inspirée de la désobéissance civile gandhienne : grèves générales, boycotts pacifiques et manifestations de masse. Emprisonné par le gouverneur britannique Sir Charles Arden-Clarke, Nkrumah voit pourtant son parti remporter triomphalement les élections législatives de février 1951 (34 sièges sur 38). Faisant preuve de réalisme politique, le gouverneur libère Nkrumah pour le nommer chef des affaires gouvernementales, puis Premier ministre en 1952 : c’est le début d’une coopération constitutionnelle ordonnée.",
+        "Malgré l’opposition régionaliste du National Liberation Movement (NLM) ashanti qui réclame un État fédéral, le CPP remporte de nouveau les élections de 1954 et 1956, et le Togo britannique choisit par plébiscite de l’ONU de se rattacher au futur État. Le 6 mars 1957, la Gold Coast devient le premier pays d’Afrique subsaharienne colonisée à accéder à l’indépendance, prenant le nom prestigieux de Ghana en hommage à l’ancien empire ouest-africain. Devenu président de la République en 1960, Kwame Nkrumah fait d’Accra la capitale du panafricanisme militant, affirmant que « l’indépendance du Ghana n’a de sens que si elle est liée à la libération totale du continent africain »."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "La diversite des voies de decolonisation",
-          "contenu": "La nature de la decolonisation depend de la reponse de la puissance tutelaire aux revendications nationalistes : le compromis negocie (cas britannique et francais) s'oppose a la guerre revolutionnaire prolongee (cas portugais)."
+          "titre": "Les trois piliers de la stratégie de Kwame Nkrumah",
+          "contenu": "Un parti de masse structuré (le CPP), la pression pacifique organisée (« Action positive » de 1950) et la conquête légale des urnes (élections de 1951, 1954 et 1956) contraignant Londres au transfert pacifique du pouvoir."
         },
         {
-          "type": "ATTENTION",
-          "titre": "Ne pas confondre decolonisation et independance nominale",
-          "contenu": "L'acces a la souverainete internationale ne signifie pas automatiquement l'independance economique totale, les nouveaux etats restant souvent inseres dans des reseaux de dependance post-coloniale."
+          "type": "EXEMPLE_RESOLU",
+          "titre": "L’onde de choc du 6 mars 1957 en Afrique noire",
+          "contenu": "L’indépendance du Ghana démontre concrètement qu’un État africain peut accéder à la souveraineté dans la paix ; elle accélère l’émancipation du Nigeria (1960), de la Sierra Leone (1961) et radicalise les revendications dans les colonies françaises voisines."
         }
       ],
       "formules": []
     },
     {
-      "titre": "2. Gold Coast et Senegal : la voie politique et institutionnelle",
+      "titre": "II. L’Afrique noire française et le Sénégal : de la Loi-cadre à l’indépendance (1946-1960)",
       "explication_complete": [
-        "La Gold Coast ouvre la voie a l'Afrique subsaharienne anglophone en accedant a l'independance le 6 mars 1957 sous le nom de Ghana, sous la conduite charismatique de Kwame Nkrumah et de son parti, le Convention People's Party (CPP). Fondee sur le slogan 'Seek ye first the political kingdom', la strategie ghaneenne combine mobilisation de masse, action syndicale et victoires electorales successives pour contraindre Londres a l'abandon progressif de la tutelle.",
-        "Dans l'Empire colonial francais, l'evolution est marquee par la transition de l'Union francaise a la Communaute, passee par l'abolition du travail force (loi Houphouet-Boigny de 1946) et surtout par la Loi-cadre Defferre de 1956 qui institue desassemblees territoriales dotees de larges competences. Le Senegal, sous l'impulsion de Lamine Gueye puis de Leopold Sedar Senghor, s'inscrit pleinement dans ce combat legaliste et parlementaire. Apres l'echec de la Federation du Mali, le Senegal proclame son independance le 4 avril 1960, privilegiant la continuite institutionnelle et des liens cooperatifs étroits avec la France."
+        "Contrairement à l’évolution britannique, la France tente d’abord de sauver son empire par l’assimilation réformatrice au sein de l’Union française (Constitution d’octobre 1946). Après la conférence de Brazzaville (1944), qui avait pourtant écarté toute idée d’autonomie hors du bloc français, les députés africains élus à Paris arrachent des avancées majeures : abolition du travail forcé (loi Houphouët-Boigny, avril 1946) et extension de la citoyenneté à tous les ressortissants d’outre-mer (loi Lamine Guèye, mai 1946). Au Sénégal, la vie politique s’anime autour de la SFIO de Lamine Guèye, puis du Bloc démocratique sénégalais (BDS) fondé en 1948 par Léopold Sédar Senghor et Mamadou Dia, qui s’appuie sur le monde rural et les chefs religieux pour devenir la première force politique du territoire (devenue UPS en 1958).",
+        "Face à la guerre d’Algérie et à l’exemple ghanéen, Paris adopte la Loi-cadre Defferre le 23 juin 1956. Elle marque un progrès décisif en instaurant le suffrage universel, le collège unique et un conseil de gouvernement élu dans chaque territoire (Mamadou Dia devient vice-président du Conseil au Sénégal, et la capitale est transférée de Saint-Louis à Dakar en 1957). Cependant, en dotant chaque territoire d’institutions autonomes au détriment des gouvernements généraux de l’AOF (Dakar) et de l’AEF (Brazzaville), la Loi-cadre consacre ce que Senghor dénonce comme la « balkanisation » de l’Afrique occidentale française, contre la position territorialiste de Félix Houphouët-Boigny en Côte d’Ivoire.",
+        "De retour au pouvoir en 1958, le général de Gaulle propose aux territoires africains une Communauté franco-africaine par le référendum constitutionnel du 28 septembre 1958 : voter « oui » signifie l’autonomie interne dans la Communauté ; voter « non » entraîne l’indépendance immédiate avec rupture de l’aide française. Lors de la visite de de Gaulle à Dakar le 26 août 1958 (place Protêt, actuelle place de l’Indépendance), les « porteurs de pancartes » du PAI (Parti africain de l’indépendance de Majhemout Diop) et du PRA-Sénégal (Abdoulaye Ly, Assane Seck) réclament l’indépendance immédiate. L’UPS de Senghor et Mamadou Dia choisit finalement le « oui » tactique (97 % au Sénégal) pour préparer l’indépendance dans la coopération, tandis que la Guinée de Sékou Touré vote « non » et proclame seule son indépendance le 2 octobre 1958.",
+        "Fidèles à leur idéal fédéraliste, le Sénégal (Senghor, Mamadou Dia) et le Soudan français (Modibo Keïta) constituent en janvier 1959 la Fédération du Mali (d’abord rejointe puis quittée par le Dahomey et la Haute-Volta). À la conférence de Saint-Louis en décembre 1959, de Gaulle accepte le transfert des compétences communes vers l’indépendance au sein d’une Communauté rénovée. Les accords franco-maliens sont signés à Paris le 4 avril 1960 par Mamadou Dia, Modibo Keïta et Michel Debré, et l’indépendance de la Fédération du Mali est officiellement proclamée le 20 juin 1960. Mais de profondes divergences politiques, économiques et institutionnelles (élection présidentielle, centralisme socialiste de Modibo Keïta contre fédéralisme souple de Senghor et Dia) provoquent l’éclatement de la Fédération dans la nuit du 19 au 20 août 1960 : le Sénégal proclame son indépendance propre le 20 août 1960, tout en choisissant le 4 avril comme date de fête nationale ; Senghor est élu premier président de la République le 5 septembre 1960 et Mamadou Dia devient président du Conseil."
       ],
       "encadres": [
         {
           "type": "METHODE",
-          "titre": "Analyser une trajectoire d'independance pacifique",
-          "contenu": "Pour etudier les cas du Ghana ou du Senegal, il convient de structurer l'analyse autour de trois axes : l'emergence des elites nationalistes et des partis politiques, les etapes de la liberalisation institutionnelle (Loi-cadre, referendums), et enfin la proclamation de l'independance et ses implications."
+          "titre": "Maîtriser les trois dates de l’indépendance du Sénégal",
+          "contenu": "4 avril 1960 : signature à Paris des accords de transfert de compétences entre la France et la Fédération du Mali (date retenue pour la fête nationale du Sénégal). 20 juin 1960 : proclamation officielle de l’indépendance de la Fédération du Mali. 20 août 1960 : retrait du Sénégal et proclamation de l’indépendance de la République du Sénégal."
         },
         {
-          "type": "EXEMPLE_RESOLU",
-          "titre": "Le role cle de la Loi-cadre de 1956",
-          "contenu": "La Loi-cadre a permis l'instauration du suffrage universel et la creation de conseils de gouvernement locaux en Afrique noire francaise, offrant aux leaders africains comme Senghor une veritable experience de gestion des affaires publiques avant la souverainete."
+          "type": "ATTENTION",
+          "titre": "Le débat fédéralisme vs territorialisme en AOF",
+          "contenu": "Ne pas confondre les positions : Senghor et Modibo Keïta défendent de grands ensembles fédéraux pour éviter la « balkanisation » issue de la Loi-cadre (1956), tandis qu’Houphouët-Boigny (Côte d’Ivoire) refuse de financer une fédération et privilégie l’autonomie de chaque territoire."
         }
       ],
       "formules": []
     },
     {
-      "titre": "3. Guineess-Bissau et Angola : la lutte armee tardive face au Portugal",
+      "titre": "III. Les colonies portugaises : lutte armée tardive en Guinée-Bissau et en Angola (1961-1975)",
       "explication_complete": [
-        "Contrairement aux empires britannique et francais, le regime autoritaire de l'Estado Novo au Portugal, dirige par Salazar puis Caetano, refuse categoriquement toute idee d'autodetermination pour ses 'provinces d'outre-mer'. Cette intransigeance ferme la porte a la contestation pacifique et contraint les nationalistes a basculer dans la lutte armée de liberation nationale.",
-        "En Guineee-Bissau et aux Îles du Cap-Vert, le Parti Africain pour l'Independance de la Guineee et du Cap-Vert (PAIGC), fonde par Amílcar Cabral en 1956, mene une guerre de guerilla redoutable qui parvient a liberer de vaste zones rurales des le debut des annees 1970. En Angola, la lutte est menee par des mouvements pluriels et rivaux : le MPLA d'Agostinho Neto, le FNLA de Holden Roberto et l'UNITA de Jonas Savimbi. C'est l'epuisement financier des forces armees portugaises combine a la Revolution des Œillets a Lisbonne le 25 avril 1974 qui conduit finalement a la reconnaissance des independances en 1974 pour la Guineee-Bissau et en 1975 pour l'Angola."
+        "Alors que la quasi-totalité de l’Afrique anglophone et francophone accède à la souveraineté autour de 1960, l’empire colonial portugais (Guinée-Bissau, Cap-Vert, Angola, Mozambique, Sao Tomé-et-Principe) demeure figé. Dirigé depuis 1932 par la dictature autoritaire de l’Estado Novo d’António de Oliveira Salazar (puis de Marcelo Caetano à partir de 1968), le Portugal — pays pauvre et isolé en Europe — refuse tout dialogue constitutionnel. En 1951, Lisbonne rebaptise juridiquement ses colonies « provinces d’outre-mer » afin d’échapper aux pressions de l’ONU et de maintenir le mythe d’une nation pluricontinentale. La police politique (PIDE) réprime impitoyablement toute revendication pacifique, comme le massacre des dockers en grève du port de Pidjiguiti à Bissau le 3 août 1959.",
+        "En Guinée-Bissau et au Cap-Vert, l’agronome et théoricien révolutionnaire Amílcar Cabral fonde clandestinement en 1956 le PAIGC (Parti africain pour l’indépendance de la Guinée et du Cap-Vert). Après Pidjiguiti, le PAIGC prépare méthodiquement la guerre de libération nationale, déclenchée en janvier 1963 depuis ses bases arrière en Guinée (Conakry) et au Sénégal (Casamance). Alliant rigueur militaire, soutien logistique soviétique et cubain et remarquable travail politique auprès des paysans (écoles, dispensaires, « magasins du peuple » dans les zones libérées), le PAIGC contrôle près des deux tiers du territoire au début des années 1970. Malgré l’assassinat d’Amílcar Cabral à Conakry le 20 janvier 1973, le PAIGC proclame unilatéralement l’indépendance à Madina do Boé le 24 septembre 1973, immédiatement reconnue par plus de 80 États et par l’ONU.",
+        "En Angola, vaste territoire riche en pétrole (Cabinda), diamants et café, peuplé de plus de 300 000 colons portugais, la lutte armée éclate dès février-mars 1961 mais souffre d’une division durable en trois mouvements rivaux aux bases ethniques, idéologiques et extérieures distinctes : le MPLA (Mouvement populaire de libération de l’Angola) d’Agostinho Neto, d’orientation marxiste, implanté à Luanda et chez les Mbundu, soutenu par l’URSS et Cuba ; le FNLA (Front national de libération de l’Angola) de Holden Roberto, ancré au nord chez les Bakongo, appuyé par le Zaïre de Mobutu et les États-Unis ; et l’UNITA (Union nationale pour l’indépendance totale de l’Angola) de Jonas Savimbi, créée en 1966 chez les Ovimbundu du centre-sud, soutenue plus tard par l’Afrique du Sud de l’apartheid et Washington.",
+        "L’issue militaire se joue autant dans les maquis africains qu’à Lisbonne. Enlisée dans trois guerres coloniales simultanées (Angola, Guinée-Bissau, Mozambique) qui absorbent près de 40 % du budget de l’État et mobilisent plus de 150 000 soldats, l’armée portugaise se retourne contre la dictature. Le 25 avril 1974, le Mouvement des forces armées (MFA) renverse Caetano lors de la « Révolution des Œillets » et s’engage à décoloniser immédiatement. Lisbonne reconnaît officiellement l’indépendance de la Guinée-Bissau le 10 septembre 1974 (et du Cap-Vert en juillet 1975). En Angola, malgré les accords d’Alvor (janvier 1975) prévoyant un gouvernement de transition tripartite, les rivalités entre MPLA, FNLA et UNITA dégénèrent en guerre civile internationalisée. Le 11 novembre 1975, Agostinho Neto proclame l’indépendance de la République populaire d’Angola à Luanda avec l’appui décisif des troupes cubaines, mais le pays bascule dans près de trois décennies de guerre civile."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "Le facteur militaire et international dans la decolonisation portugaise",
-          "contenu": "L'effondrement du colonialisme portugais demontre que face a un regime dictatorial refuse le dialogue, seule la lutte armée couplee a la crise politique interieure de la metropole permet d'imposer l'independance."
+          "titre": "Le lien dialectique entre guérillas africaines et Révolution des Œillets",
+          "contenu": "C’est l’usure financière, humaine et morale infligée à l’armée portugaise par les maquis du PAIGC, du MPLA et du FRELIMO qui pousse les jeunes officiers portugais à renverser la dictature le 25 avril 1974, ouvrant la voie à la décolonisation."
         },
         {
           "type": "ATTENTION",
-          "titre": "La complexite du nationalisme angolais",
-          "contenu": "Il ne faut pas reduire la lutte en Angola a un front unique : la division ideologique et ethnique entre le MPLA, le FNLA et l'UNITA a immediatement plonge le pays dans une guerre civile post-independance."
+          "titre": "Guerre froide et guerre civile en Angola (1975)",
+          "contenu": "À la différence de la Guinée-Bissau unifiée par le PAIGC, l’Angola aborde l’indépendance divisé entre trois mouvements (MPLA, FNLA, UNITA), ce qui en fait immédiatement un champ de bataille majeur de la Guerre froide (interventions cubaine et sud-africaine)."
         }
       ],
       "formules": []
     },
     {
-      "titre": "4. Etude comparee des leaders : Nkrumah, Senghor, Cabral et Neto",
+      "titre": "IV. Bilan comparé : voies d’émancipation, figures historiques et défis postcoloniaux",
       "explication_complete": [
-        "L'histoire de la decolonisation africaine porte l'empreinte de personnalites d'envergure exceptionnelle qui ont articule la pensee politique et l'action militante. Kwame Nkrumah s'affirme comme le pionnier du panafricanisme radical, concevant l'independance du Ghana non comme une fin en soi mais comme le point de depart de l'unite continentale totale face au neo-colonialisme.",
-        "Leopold Sedar Senghor incarne quant a lui un nationalisme pragmatique et culturel, fonde sur la Negritude et le socialisme democratique, privilegiant un federalisme africain modere avant de consolider l'etat national senegalais. Du cote de la lutte armee, Amilcar Cabral se distingue par sa clarte ideologique et sa pensee theorique liant la revolution nationale a la liberation culturelle et sociale. Enfin, Agostinho Neto, medecin et poete, dirige le MPLA tout en ancrant la lutte angolaise dans les reseaux de solidarite anti-imperialiste mondiale. Leurs trajectoires diverses illustrent la richesse et la complexite des ideologies de l'emancipation africaine."
+        "L’étude comparée de la Gold Coast, du Sénégal, de la Guinée-Bissau et de l’Angola révèle que le mode de décolonisation dépend étroitement de la nature politique de la métropole et de sa capacité à négocier. Les démocraties parlementaires britannique et française, conscientes du coût économique de l’empire et soumises aux pressions internationales (ONU, États-Unis, URSS), choisissent finalement la voie politique et constitutionnelle, même si la France recourt à des transitions plus centralisées (Union française, Communauté). À l’inverse, la dictature corporatiste portugaise, fermée à toute réforme interne, rend la lutte armée inévitable et retarde l’indépendance de quinze ans.",
+        "Les quatre grandes figures qui incarnent ces trajectoires illustrent la diversité des pensées politiques africaines du XXe siècle. Kwame Nkrumah incarne le panafricanisme militant et l’anti-néocolonialisme, appelant à la création immédiate des « États-Unis d’Afrique » (groupe de Casablanca). Léopold Sédar Senghor, théoricien de la Négritude et du socialisme africain démocratique, défend un nationalisme pragmatique fondé sur la coopération franco-africaine et une unité continentale progressive par cercles concentriques (groupe de Monrovia), tout en affrontant la crise politique de décembre 1962 avec Mamadou Dia, partisan d’un développement autocentré et coopératif plus volontariste.",
+        "Du côté lusophone, Amílcar Cabral se distingue comme l’un des plus grands penseurs politiques de l’Afrique moderne : loin de tout dogmatisme, il définit la libération nationale comme un « acte de culture » et une transformation sociale profonde associant paysans, femmes et intellectuels. Agostinho Neto, médecin et poète de la lutte anticoloniale, tente pour sa part de bâtir un État souverain marxiste-léniniste dans un pays ravagé par les ingérences étrangères. Tous partagent le refus de la domination coloniale mais divergent sur la place du marxisme, le rythme de l’unité africaine et la nature des liens à conserver avec les anciennes métropoles.",
+        "Au lendemain des indépendances, les nouveaux États africains font face à des défis structurels comparables : la fragilité de frontières héritées de la conférence de Berlin (consacrées intangibles par la charte de l’OUA créée à Addis-Abeba en mai 1963), la dépendance économique vis-à-vis des exportations de matières premières (cacao au Ghana, arachide au Sénégal, pétrole en Angola), l’insuffisance des cadres administratifs et les tensions entre construction nationale et pluralisme politique. Si la décolonisation consacre la dignité politique recouvrée, la conquête de la souveraineté économique demeure le grand chantier des décennies suivantes."
       ],
       "encadres": [
         {
+          "type": "METHODE",
+          "titre": "Construire un tableau comparatif pour le BAC",
+          "contenu": "En dissertation, comparez systématiquement les cas selon quatre critères : 1) Politique de la métropole (pragmatisme britannique, gradualisme français, intransigeance portugaise) ; 2) Forme de lutte (électorale/pacifique vs guérilla armée) ; 3) Acteurs clés (CPP, BDS/UPS, PAIGC, MPLA/FNLA/UNITA) ; 4) Dates et conditions de l’indépendance."
+        },
+        {
           "type": "EXEMPLE_RESOLU",
-          "titre": "La vision de l'unite africaine chez Nkrumah",
-          "contenu": "Nkrumah defendait l'idee que 'l'independance du Ghana est denuee de sens si elle n'est pas liee a la liberation totale de l'ensemble du continent', appelant a la creation des Etats-Unis d'Afrique."
+          "titre": "Senghor vs Nkrumah sur l’unité africaine (1963)",
+          "contenu": "Lors de la fondation de l’OUA à Addis-Abeba en mai 1963, la thèse gradualiste et respectueuse des souverainetés nationales (défendue par Senghor et le groupe de Monrovia) l’emporte sur le fédéralisme continental immédiat prôné par Nkrumah (groupe de Casablanca)."
         }
       ],
       "formules": []
@@ -97,158 +148,299 @@
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Definition et chronologie des independances",
-      "enonce": "Classez par ordre chronologique les evenements suivants et indiquez pour chacun la puissance coloniale concernee : Proclamation de l'independance du Ghana, Adoption de la Loi-cadre Defferre, Independance de la Guineee-Bissau, Proclamation de l'independance du Senegal (4 avril 1960).",
+      "titre": "Repères chronologiques des indépendances africaines",
+      "enonce": "Associez chacune des dates suivantes à l’événement précis de la décolonisation africaine qu’elle marque : a) 23 juin 1956 ; b) 6 mars 1957 ; c) 28 septembre 1958 ; d) 4 avril 1960 ; e) 20 août 1960 ; f) 25 avril 1974 ; g) 11 novembre 1975.",
       "corrige_etapes": [
-        "1. Adoption de la Loi-cadre Defferre (1956) - Puissance tutelaire : France.",
-        "2. Proclamation de l'independance du Ghana (6 mars 1957) - Puissance tutelaire : Royaume-Uni.",
-        "3. Proclamation de l'independance du Senegal (4 avril 1960) - Puissance tutelaire : France.",
-        "4. Independance de la Guineee-Bissau (1974) - Puissance tutelaire : Portugal."
+        "a) 23 juin 1956 : adoption de la Loi-cadre Defferre accordant l’autonomie interne aux territoires d’Afrique noire française.",
+        "b) 6 mars 1957 : indépendance de la Gold Coast qui devient le Ghana sous la direction de Kwame Nkrumah.",
+        "c) 28 septembre 1958 : référendum sur la Communauté franco-africaine (« oui » majoritaire au Sénégal, « non » en Guinée).",
+        "d) 4 avril 1960 : signature à Paris des accords de transfert de compétences ouvrant l’indépendance de la Fédération du Mali (fête nationale du Sénégal).",
+        "e) 20 août 1960 : éclatement de la Fédération du Mali et proclamation de l’indépendance propre de la République du Sénégal.",
+        "f) 25 avril 1974 : Révolution des Œillets au Portugal, qui renverse la dictature et débloque la décolonisation lusophone.",
+        "g) 11 novembre 1975 : proclamation de l’indépendance de l’Angola par Agostinho Neto (MPLA) à Luanda."
       ],
       "necessite_schema": false
     },
     {
       "numero": 2,
-      "type": "Approfondissement",
-      "titre": "Comparaison des methodes de decolonisation",
-      "enonce": "Comparez en deux paragraphes argumentes la voie reformiste suivie par le Senegal et la voie de la lutte armée menee en Angola.",
+      "type": "Application",
+      "titre": "Partis politiques et leaders de la libération",
+      "enonce": "Pour chacun des quatre pays au programme (Gold Coast/Ghana, Sénégal, Guinée-Bissau, Angola), indiquez le ou les principaux mouvements nationalistes, leurs leaders historiques et la forme principale prise par la lutte d’émancipation.",
       "corrige_etapes": [
-        "Premier paragraphe : Analyser la voie senegalaise fondee sur le dialogue parlementaire, la participation aux institutions de la IVe et Ve Republique francaise, et l'utilisation de la Loi-cadre de 1956 menant a une transition pacifique en 1960.",
-        "Second paragraphe : Mettre en contraste la voie angolaise marquee par le refus du Portugal fasciste d'accorder l'autodetermination, entrainant un soulvement arme generalise mene par des mouvements revolutionnaires et l'aboutissement a l'independance en 1975 suite a la revolution de Lisbonne."
+        "Gold Coast (Ghana) : UGCC (Danquah) puis surtout CPP (Kwame Nkrumah) ; lutte politique pacifique de masse (« Action positive ») et victoires électorales menant à l’indépendance négociée (6 mars 1957).",
+        "Sénégal : SFIO (Lamine Guèye), BDS puis UPS (Léopold Sédar Senghor, Mamadou Dia), PAI (Majhemout Diop), PRA-Sénégal ; lutte parlementaire, syndicale et institutionnelle négociée (Loi-cadre, Communauté, Fédération du Mali, 1960).",
+        "Guinée-Bissau : PAIGC fondé par Amílcar Cabral ; guerre de libération nationale rurale et politique (1963-1974) unifiée, aboutissant à l’indépendance proclamée en 1973 et reconnue par Lisbonne en septembre 1974.",
+        "Angola : trois mouvements rivaux — MPLA (Agostinho Neto), FNLA (Holden Roberto) et UNITA (Jonas Savimbi) ; guerre de libération nationale (1961-1974) suivie d’une guerre civile internationalisée lors de l’indépendance (11 novembre 1975)."
       ],
       "necessite_schema": false
     },
     {
       "numero": 3,
-      "type": "Sujet_Examen",
-      "titre": "Dissertation historique",
-      "enonce": "Sujet : 'Les voies de l'independance en Afrique noire : diversite des trajectoires et des methodes de lutte.' Redigez l'introduction complete et le plan detaille de ce sujet d'examen.",
+      "type": "Approfondissement",
+      "titre": "La Loi-cadre Defferre (1956) : avancée ou « balkanisation » ?",
+      "enonce": "Expliquez pourquoi la Loi-cadre Defferre de juin 1956 a suscité des jugements contrastés chez les dirigeants africains, en particulier chez Léopold Sédar Senghor.",
       "corrige_etapes": [
-        "Etape 1 : Redaction de l'introduction (amorce sur la fin des empires coloniaux apres 1945, definition des termes, problematique interrogeant comment la diversite des metropoles et des contextes locaux a engendre des voies pacifiques et des luttes armees, annonces du plan).",
-        "Etape 2 : Elaboration du Plan detaille en deux parties equilibrees (I. La voie pacifique et reformiste : Gold Coast et Senegal ; II. La voie de la lutte armee et radicale : Guineee-Bissau et Angola)."
+        "Les avancées réelles : instauration du suffrage universel direct et du collège unique, création d’assemblées territoriales aux pouvoirs élargis et de conseils de gouvernement locaux (Mamadou Dia au Sénégal), permettant l’africanisation des cadres et l’apprentissage du pouvoir exécutif.",
+        "La critique fédéraliste de Senghor : en transférant les compétences directement de Paris à chaque territoire pris isolément, la loi vide de leur substance les grands ensembles fédéraux de l’AOF (Dakar) et de l’AEF (Brazzaville).",
+        "Le risque de « balkanisation » : Senghor craint l’émergence de micro-États économiquement fragiles et dépendants de l’ancienne métropole, alors qu’Houphouët-Boigny (Côte d’Ivoire) salue l’autonomie territoriale.",
+        "Prolongement : c’est pour corriger cette balkanisation que le Sénégal et le Soudan français tentent l’expérience de la Fédération du Mali (1959-1960)."
       ],
       "necessite_schema": false
     },
     {
       "numero": 4,
-      "type": "Application",
-      "titre": "Role des leaders nationalistes",
-      "enonce": "Associez chaque leader politique a son pays d'origine et a son mouvement politique principal : Kwame Nkrumah, Leopold Sedar Senghor, Amilcar Cabral, Agostinho Neto.",
+      "type": "Approfondissement",
+      "titre": "Pourquoi la Guinée-Bissau et l’Angola ont-ils connu des lendemains d’indépendance opposés ?",
+      "enonce": "Comparez les conditions d’accession à l’indépendance de la Guinée-Bissau (1973-1974) et de l’Angola (1975) pour expliquer pourquoi le premier pays évite la guerre civile tandis que le second y sombre durablement.",
       "corrige_etapes": [
-        "Kwame Nkrumah : Ghana (Gold Coast) - Parti : CPP (Convention People's Party).",
-        "Leopold Sedar Senghor : Senegal - Parti : BPS puis UPS (Union Progressiste Senegalaise).",
-        "Amilcar Cabral : Guineee-Bissau - Parti : PAIGC.",
-        "Agostinho Neto : Angola - Parti : MPLA."
+        "Unité vs division nationaliste : en Guinée-Bissau, le PAIGC d’Amílcar Cabral s’impose comme mouvement unique, discipliné et implanté dans tout le pays ; en Angola, trois mouvements rivaux (MPLA, FNLA, UNITA) se disputent le pouvoir sur des bases ethniques et idéologiques.",
+        "Poids colonial et ressources : la Guinée-Bissau compte très peu de colons portugais et peu de ressources minières stratégiques ; l’Angola abrite plus de 300 000 colons et possède pétrole et diamants qui aiguisent les convoitises extérieures.",
+        "Ingérence de la Guerre froide et de l’apartheid : voisin de la Namibie contrôlée par Pretoria, l’Angola subit l’intervention directe de l’Afrique du Sud, du Zaïre, des États-Unis (soutien au FNLA/UNITA) et de Cuba/URSS (soutien au MPLA), transformant la décolonisation en guerre civile prolongée."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "Dissertation type BAC Sénégal — Les voies de la décolonisation en Afrique noire (1957-1975)",
+      "enonce": "Sujet : « En vous appuyant sur les exemples de la Gold Coast, du Sénégal, de la Guinée-Bissau et de l’Angola, montrez la diversité des formes et des rythmes de la décolonisation en Afrique noire entre 1957 et 1975. »",
+      "corrige_etapes": [
+        "Introduction : Amorce sur la vague d’émancipation qui transforme la carte politique de l’Afrique subsaharienne en moins de vingt ans. Définition des bornes (1957 : Ghana, premier État indépendant ; 1975 : Angola, fin de l’empire portugais). Problématique : Comment expliquer que la décolonisation en Afrique noire ait emprunté des voies aussi contrastées — de la négociation pacifique à la guerre de libération nationale — et selon des rythmes décalés ? Annonce d’un plan comparatif en trois parties.",
+        "I. La voie négociée et constitutionnelle : Gold Coast et Sénégal (1957-1960) : A) Le modèle britannique pragmatique en Gold Coast : le CPP de Kwame Nkrumah, l’« Action positive » (1950), les victoires électorales et l’indépendance pionnière du Ghana le 6 mars 1957. B) Le modèle français gradualiste au Sénégal : de l’Union française (1946) et de la Loi-cadre Defferre (1956) à la Communauté (1958) et à la Fédération du Mali (accords du 4 avril 1960, indépendance du Sénégal le 20 août 1960) sous la conduite de Senghor et Mamadou Dia. C) Points communs et nuances : rôle central des élites politiques, maintien de liens économiques et culturels (Commonwealth, coopération franco-africaine), mais débat sur la balkanisation en AOF.",
+        "II. La voie violente et tardive : Guinée-Bissau et Angola face au Portugal (1961-1975) : A) L’intransigeance de la dictature portugaise (Salazar, Caetano, mythe des « provinces d’outre-mer », massacre de Pidjiguiti en 1959). B) La guerre de libération unifiée et victorieuse du PAIGC d’Amílcar Cabral en Guinée-Bissau (1963-1974), reconnue après la proclamation de Madina do Boé (1973). C) La lutte divisée en Angola (MPLA, FNLA, UNITA) et le rôle déclencheur de la Révolution des Œillets à Lisbonne (25 avril 1974) menant à l’indépendance dans la guerre civile (11 novembre 1975).",
+        "III. Les facteurs explicatifs de cette diversité et les défis communs : A) La nature des régimes métropolitains (démocraties réformistes vs dictature corporatiste) et le poids des minorités européennes (colons en Angola). B) Le jeu de la Guerre froide et des solidarités panafricaines (Bandung, Cuba, URSS, États-Unis, Afrique du Sud). C) Des défis postcoloniaux convergents : consolidation d’États-nations dans des frontières coloniales, unité africaine (création de l’OUA en 1963) et quête de souveraineté économique.",
+        "Conclusion : Synthèse sur le contraste entre décolonisations négociées (1957-1960) et guerres de libération tardives (1974-1975). Ouverture sur l’achèvement de la libération du continent en Afrique australe (Zimbabwe en 1980, Namibie en 1990, fin de l’apartheid en 1994)."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Commentaire de texte historique type BAC Sénégal — Discours de Kwame Nkrumah (6 mars 1957)",
+      "enonce": "Texte : « Enfin, la bataille est terminée ! Et ainsi le Ghana, votre pays bien-aimé, est libre pour toujours. [...] À partir de maintenant, il y a un nouvel Africain dans le monde, et ce nouvel Africain est prêt à mener son propre combat et à montrer qu’après tout, l’homme noir est capable de gérer ses propres affaires. Nous allons démontrer au monde, aux autres nations, que nous sommes préparés à jeter nos propres fondations — notre propre personnalité africaine. [...] Notre indépendance n’a aucun sens si elle n’est pas liée à la libération totale du continent africain. » (Extrait du discours de Kwame Nkrumah à Accra, 6 mars 1957).\nConsignes : 1) Présentez l’auteur, la nature et le contexte historique de ce document. 2) Analysez les deux idées-forces du discours : la dignité du « nouvel Africain » et l’exigence panafricaine. 3) Montrez quelle a été la portée de l’indépendance du Ghana sur le reste de l’Afrique noire jusqu’en 1975.",
+      "corrige_etapes": [
+        "1. Présentation et contexte : Extrait du discours prononcé à minuit le 6 mars 1957 à Accra (Old Polo Grounds) par Kwame Nkrumah (1909-1972), Premier ministre et fondateur du CPP, lors de la proclamation de l’indépendance de la Gold Coast rebaptisée Ghana. L’événement survient dans un contexte mondial marqué par la conférence de Bandung (1955), la crise de Suez (1956) et la montée des nationalismes en Afrique.",
+        "2. Analyse des deux idées-forces : Premièrement, l’affirmation de la « personnalité africaine » et de la capacité de « l’homme noir » à se gouverner lui-même : Nkrumah rejette frontalement le paternalisme colonial qui prétendait les Africains immatures pour la souveraineté. Deuxièmement, le panafricanisme solidaire : l’indépendance ghanéenne n’est pas un repli égoïste mais le tremplin de la « libération totale » du continent encore largement colonisé (AOF, AEF, Congo belge, colonies portugaises, Afrique australe).",
+        "3. Portée historique (1957-1975) : L’indépendance du Ghana agit comme un catalyseur puissant : elle accélère l’émancipation des colonies britanniques (Nigeria 1960) et françaises (Guinée 1958, vague de 1960 dont le Sénégal). Accra accueille la conférence des peuples africains (1958) et soutient les mouvements de libération (dont le PAIGC et le MPLA). Toutefois, le rêve nkrumahiste d’une fédération continentale immédiate (« États-Unis d’Afrique ») se heurte au réalisme des souverainetés nationales lors de la création de l’OUA en 1963, et Nkrumah lui-même est renversé par un coup d’État en 1966."
       ],
       "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "En quelle annee la Gold Coast est-elle devenue independante sous le nom de Ghana ?",
+      "question": "Quel parti de masse Kwame Nkrumah fonde-t-il en juin 1949 en Gold Coast ?",
       "options": [
-        "1956",
-        "1957",
-        "1960",
-        "1974"
+        "L’UGCC",
+        "Le CPP (Convention People’s Party)",
+        "Le BDS",
+        "Le PAIGC"
       ],
       "correctIndex": 1,
-      "explanation": "La Gold Coast a accede a l'independance le 6 mars 1957 sous la conduite de Kwame Nkrumah."
+      "explanation": "En rupture avec les modérés de l’UGCC, Nkrumah crée le CPP autour du slogan « Self-government now ! »."
     },
     {
-      "question": "Quelle loi adoptee en France en 1956 a introduit le suffrage universel et des assemblees territoriales en Afrique noire ?",
+      "question": "Comment s’appelle la campagne de grèves et de boycotts pacifiques lancée par Nkrumah en janvier 1950 ?",
       "options": [
-        "La loi Lamine Gueye",
+        "La Révolution des Œillets",
+        "L’Action positive (Positive Action)",
+        "La Toussaint rouge",
+        "Le Plan de Constantine"
+      ],
+      "correctIndex": 1,
+      "explanation": "Inspirée de Gandhi, l’Action positive mobilise les syndicats et la population urbaine pour contraindre Londres à négocier."
+    },
+    {
+      "question": "Quelle loi votée en avril 1946 par le Parlement français abolit le travail forcé dans les colonies ?",
+      "options": [
+        "La loi Lamine Guèye",
+        "La loi Houphouët-Boigny",
         "La Loi-cadre Defferre",
-        "La loi d'orientation",
-        "Les accords de Matignon"
+        "La loi de Brazzaville"
       ],
       "correctIndex": 1,
-      "explanation": "La Loi-cadre Defferre de 1956 a pose les bases de l'autonomie interne des territoires d'outre-mer."
+      "explanation": "Portée par le député ivoirien Félix Houphouët-Boigny, la loi du 11 avril 1946 met fin au travail forcé dans l’Empire français."
     },
     {
-      "question": "Quel mouvement arme Amilcar Cabral a-t-il fonde pour liberer la Guineee-Bissau ?",
+      "question": "Quel parti Léopold Sédar Senghor et Mamadou Dia fondent-ils en 1948 au Sénégal ?",
       "options": [
-        "Le MPLA",
-        "Le PAIGC",
-        "L'UNITA",
-        "Le FLN"
+        "La SFIO",
+        "Le BDS (Bloc démocratique sénégalais)",
+        "Le PAI",
+        "Le RDA"
       ],
       "correctIndex": 1,
-      "explanation": "Amilcar Cabral a fonde le PAIGC en 1956 pour mener la lutte contre la domination portugaise."
+      "explanation": "Le BDS s’appuie sur le monde rural sénégalais, l’emporte sur la SFIO de Lamine Guèye et devient l’UPS en 1958."
     },
     {
-      "question": "A quelle date officielle le Senegal a-t-il proclame son independance ?",
+      "question": "Quel reproche majeur Léopold Sédar Senghor adresse-t-il à la Loi-cadre Defferre de 1956 ?",
       "options": [
-        "14 juillet 1958",
-        "4 avril 1960",
-        "20 aout 1960",
-        "1er janvier 1961"
+        "Elle supprime le suffrage universel",
+        "Elle provoque la « balkanisation » de l’AOF en affaiblissant l’échelon fédéral",
+        "Elle rattache le Sénégal au Ghana",
+        "Elle rétablit le travail forcé"
       ],
       "correctIndex": 1,
-      "explanation": "Le Senegal proclame officiellement son independance le 4 avril 1960."
+      "explanation": "Senghor craint que l’autonomie accordée séparément à chaque territoire ne morcelle l’Afrique occidentale française en États trop faibles."
     },
     {
-      "question": "Quel evenement survenu a Lisbonne en avril 1974 a precipite la fin des colonies portugaises d'Afrique ?",
+      "question": "Quel territoire d’AOF vote « non » au référendum du 28 septembre 1958 et obtient immédiatement son indépendance ?",
       "options": [
-        "La Revolution des Œillets",
-        "La signature du traite de Rome",
-        "Le coup d'etat de Salazar",
-        "La crise petroliere"
-      ],
-      "correctIndex": 0,
-      "explanation": "La Revolution des Œillets du 25 avril 1974 au Portugal renverse la dictature et ouvre la voie a la decolonisation."
-    },
-    {
-      "question": "Quel leader nationaliste est associe au concept de la Negritude et a la direction du Senegal independant ?",
-      "options": [
-        "Kwame Nkrumah",
-        "Agostinho Neto",
-        "Leopold Sedar Senghor",
-        "Amilcar Cabral"
+        "Le Sénégal",
+        "La Côte d’Ivoire",
+        "La Guinée (Sékou Touré)",
+        "Le Soudan français"
       ],
       "correctIndex": 2,
-      "explanation": "Leopold Sedar Senghor est l'un des peres fondateurs de la Negritude et le premier president du Senegal."
+      "explanation": "La Guinée d’Ahmed Sékou Touré rejette la Communauté franco-africaine et proclame son indépendance le 2 octobre 1958."
+    },
+    {
+      "question": "Quels deux territoires composent finalement la Fédération du Mali (1959-1960) ?",
+      "options": [
+        "Le Sénégal et la Côte d’Ivoire",
+        "Le Sénégal et le Soudan français (actuel Mali)",
+        "Le Sénégal et la Guinée",
+        "Le Soudan français et la Haute-Volta"
+      ],
+      "correctIndex": 1,
+      "explanation": "Après le retrait du Dahomey et de la Haute-Volta, la Fédération du Mali réunit le Sénégal (Senghor, Mamadou Dia) et le Soudan français (Modibo Keïta)."
+    },
+    {
+      "question": "À quelle date le Sénégal proclame-t-il son indépendance propre à la suite de l’éclatement de la Fédération du Mali ?",
+      "options": [
+        "4 avril 1960",
+        "20 juin 1960",
+        "20 août 1960",
+        "5 septembre 1960"
+      ],
+      "correctIndex": 2,
+      "explanation": "La Fédération éclate dans la nuit du 19 au 20 août 1960 ; le Sénégal proclame aussitôt son indépendance propre le 20 août, tout en gardant le 4 avril comme fête nationale."
+    },
+    {
+      "question": "Quel événement tragique de 1959 à Bissau convainc le PAIGC d’Amílcar Cabral de passer à la lutte armée ?",
+      "options": [
+        "Les émeutes d’Accra",
+        "Le massacre de Pidjiguiti",
+        "La crise du 13 mai",
+        "Les accords d’Alvor"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le 3 août 1959, la police portugaise tire sur les dockers grévistes du port de Pidjiguiti, faisant une cinquantaine de morts."
+    },
+    {
+      "question": "Où et quand le PAIGC proclame-t-il unilatéralement l’indépendance de la Guinée-Bissau ?",
+      "options": [
+        "À Conakry en 1963",
+        "À Madina do Boé le 24 septembre 1973",
+        "À Lisbonne le 25 avril 1974",
+        "À Dakar en 1975"
+      ],
+      "correctIndex": 1,
+      "explanation": "Huit mois après l’assassinat d’Amílcar Cabral, l’Assemblée nationale populaire réunie dans les zones libérées à Madina do Boé proclame l’indépendance le 24 septembre 1973."
+    },
+    {
+      "question": "Quel coup d’État militaire à Lisbonne met fin à la dictature portugaise et ouvre la voie aux indépendances de 1974-1975 ?",
+      "options": [
+        "Le putsch d’Alger",
+        "La Révolution des Œillets (25 avril 1974)",
+        "La conférence de Brazzaville",
+        "Le congrès de Manchester"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le Mouvement des forces armées (MFA) renverse Caetano sans effusion de sang le 25 avril 1974 et engage la décolonisation immédiate."
+    },
+    {
+      "question": "Quel mouvement dirigé par Agostinho Neto proclame l’indépendance de l’Angola à Luanda le 11 novembre 1975 ?",
+      "options": [
+        "Le FNLA",
+        "L’UNITA",
+        "Le MPLA",
+        "Le PAIGC"
+      ],
+      "correctIndex": 2,
+      "explanation": "Soutenu par Cuba et l’URSS, le MPLA d’Agostinho Neto prend le contrôle de Luanda et proclame la République populaire d’Angola face au FNLA et à l’UNITA."
     }
   ],
   "fiche_memo": [
-    "La decolonisation de l'Afrique noire s'etend de 1957 (Ghana) a 1975 (Angola et Mozambique).",
-    "La voie britannique (Ghana) et française (Senegal) privilegie la transition institutionnelle et politique.",
-    "La Loi-cadre Defferre (1956) elargit l'autonomie interne des territoires d'Afrique occidentale francaise.",
-    "Le Senegal accede a l'independance le 4 avril 1960 apres l'echeance de la Federation du Mali.",
-    "La voie portugaise se caracterise par une lutte armée prolongee face a l'intransigeance de l'Estado Novo.",
-    "La Revolution des Œillets (1974) au Portugal met un terme aux guerres coloniales en Guineee-Bissau et en Angola.",
-    "Les figures majeures de cette periode sont Kwame Nkrumah, Leopold Sedar Senghor, Amilcar Cabral et Agostinho Neto."
+    "6 mars 1957 : Indépendance de la Gold Coast (Ghana) sous la conduite de Kwame Nkrumah (CPP) — premier État indépendant d’Afrique noire colonisée.",
+    "23 juin 1956 : Loi-cadre Defferre en Afrique noire française (suffrage universel, collège unique, conseils de gouvernement, mais risque de « balkanisation » dénoncé par Senghor).",
+    "28 septembre 1958 : Référendum sur la Communauté franco-africaine (« oui » tactique de Senghor et Mamadou Dia au Sénégal ; « non » de Sékou Touré en Guinée).",
+    "4 avril 1960 : Signature à Paris des accords d’indépendance de la Fédération du Mali (Sénégal + Soudan français) ; proclamation le 20 juin 1960.",
+    "20 août 1960 : Éclatement de la Fédération du Mali et proclamation de l’indépendance propre du Sénégal (Senghor président, Mamadou Dia président du Conseil).",
+    "1963-1974 (Guinée-Bissau) : Lutte armée exemplaire du PAIGC d’Amílcar Cabral (assassiné en janvier 1973) ; indépendance proclamée à Madina do Boé (24 sept. 1973) et reconnue en sept. 1974.",
+    "25 avril 1974 : Révolution des Œillets au Portugal, précipitant la fin du dernier empire colonial européen.",
+    "11 novembre 1975 : Indépendance de l’Angola proclamée par Agostinho Neto (MPLA) dans un contexte de guerre civile face au FNLA et à l’UNITA."
   ],
   "lexique": [
     {
-      "terme": "Decolonisation",
-      "definition": "Processus historique par lequel un territoire colonial accede a l'independance et a la souverainete internationale."
+      "terme": "Action positive (Positive Action)",
+      "definition": "Campagne de désobéissance civile pacifique (grèves, boycotts) lancée par Kwame Nkrumah en 1950 en Gold Coast pour obtenir l’autonomie."
     },
     {
-      "terme": "Loi-cadre Defferre",
-      "definition": "Loi votee en 1956 en France accordant l'autonomie interne et le suffrage universel aux territoires d'outre-mer."
+      "terme": "Loi-cadre Defferre (1956)",
+      "definition": "Loi française accordant le suffrage universel et des conseils de gouvernement locaux aux territoires d’outre-mer, tout en affaiblissant les fédérations d’AOF et d’AEF."
     },
     {
-      "terme": "Negritude",
-      "definition": "Courant litteraire et politique de rehabilitation des valeurs culturelles noires, fonde notamment par Senghor et Cesaire."
+      "terme": "Balkanisation",
+      "definition": "Terme employé par Léopold Sédar Senghor pour dénoncer le morcellement de l’AOF en petits États politiquement et économiquement fragiles."
     },
     {
-      "terme": "Guerilla",
-      "definition": "Forme de guerre de mouvement menee par des unites irregulieres basees sur la surprise et le soutien des populations rurales."
+      "terme": "Communauté franco-africaine",
+      "definition": "Ensemble institutionnel créé par la Constitution de la Ve République (1958) associant la France et les États africains autonomes ayant voté « oui »."
     },
     {
-      "terme": "Panafricanisme",
-      "definition": "Mouvement politique et ideologique visant a l'unite et a la solidarite de tous les peuples d'origine africaine."
+      "terme": "Fédération du Mali",
+      "definition": "Union politique formée en 1959-1960 entre le Sénégal et le Soudan français, qui accède à l’indépendance en 1960 avant d’éclater le 20 août 1960."
     },
     {
       "terme": "Estado Novo",
-      "definition": "Regime politique dictatorial en vigueur au Portugal de 1933 a 1974, fonde par Antonio de Oliveira Salazar."
+      "definition": "Régime dictatorial et corporatiste portugais dirigé par Salazar (1932-1968) puis Caetano (1968-1974), farouchement opposé à la décolonisation."
+    },
+    {
+      "terme": "PAIGC",
+      "definition": "Parti africain pour l’indépendance de la Guinée et du Cap-Vert, fondé par Amílcar Cabral en 1956, artisan de la libération de la Guinée-Bissau."
+    },
+    {
+      "terme": "Révolution des Œillets",
+      "definition": "Coup d’État militaire démocratique du 25 avril 1974 à Lisbonne qui renverse la dictature portugaise et met fin aux guerres coloniales."
+    },
+    {
+      "terme": "MPLA / FNLA / UNITA",
+      "definition": "Les trois mouvements nationalistes angolais rivaux qui combattent le Portugal puis s’affrontent dans une longue guerre civile internationalisée à partir de 1975."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Ghana 1957",
+      "front": "Comment Kwame Nkrumah obtient-il l’indépendance de la Gold Coast le 6 mars 1957 ?",
+      "back": "Par une stratégie combinant parti de masse (CPP), pression pacifique (« Action positive », 1950) et victoires électorales (1951, 1954, 1956) face au pragmatisme britannique."
+    },
+    {
+      "tag": "Sénégal 1956-1958",
+      "front": "Quel rôle jouent la Loi-cadre Defferre (1956) et la Communauté (1958) dans la marche du Sénégal vers l’indépendance ?",
+      "back": "La Loi-cadre instaure le suffrage universel et un exécutif local (Mamadou Dia), mais morcelle l’AOF. En 1958, l’UPS choisit le « oui » tactique pour négocier ensuite l’indépendance fédérale."
+    },
+    {
+      "tag": "Sénégal 1960",
+      "front": "Pourquoi retient-on les dates du 4 avril, du 20 juin et du 20 août 1960 au Sénégal ?",
+      "back": "4 avril : signature des accords d’indépendance de la Fédération du Mali (fête nationale). 20 juin : proclamation officielle de la Fédération. 20 août : éclatement et indépendance propre du Sénégal."
+    },
+    {
+      "tag": "Guinée-Bissau",
+      "front": "Qu’est-ce qui fait l’originalité de la lutte d’Amílcar Cabral et du PAIGC ?",
+      "back": "Une guérilla rurale unifiée combinée à une construction sociale dans les zones libérées (écoles, santé), menant à la proclamation unilatérale de Madina do Boé (24 sept. 1973)."
+    },
+    {
+      "tag": "Portugal 1974",
+      "front": "Pourquoi la Révolution des Œillets (25 avril 1974) est-elle décisive pour l’Afrique lusophone ?",
+      "back": "Épuisée par trois guerres coloniales, l’armée portugaise renverse la dictature de Caetano et engage immédiatement la reconnaissance des indépendances (1974-1975)."
+    },
+    {
+      "tag": "Angola 1975",
+      "front": "Pourquoi l’indépendance de l’Angola (11 novembre 1975) débouche-t-elle sur une guerre civile ?",
+      "back": "Trois mouvements rivaux (MPLA, FNLA, UNITA) se disputent le pouvoir et sont instrumentalisés par la Guerre froide (Cuba/URSS contre États-Unis/Afrique du Sud/Zaïre)."
     }
   ],
   "metadata_future": {
     "wolof_pret": false
-  },
-  "partie": "Programme officiel",
-  "resume_court": "Etude comparee des processus de decolonisation en Afrique noire a travers les trajectoires reformistes de la Gold Coast et du Senegal, et les luttes armees de la Guineee-Bissau et de l'Angola."
+  }
 }

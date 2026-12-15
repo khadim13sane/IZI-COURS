@@ -6,235 +6,438 @@
   "numero_chapitre": 4,
   "titre_chapitre": "Les causes générales de la décolonisation",
   "duree_heures": 4,
+  "partie": "Partie II — Décolonisation et affirmation du Tiers-Monde",
+  "resume_court": "Analyse synthétique des facteurs internes et externes qui expliquent l'effondrement des empires coloniaux européens après 1945 : contradictions économiques et sociales du système colonial, éveil des élites et des mouvements nationalistes, choc décisif de la Seconde Guerre mondiale, pressions anticoloniales des Superpuissances et de l'ONU, et solidarité afro-asiatique consacrée à la conférence de Bandoeng (1955).",
   "objectifs_pedagogiques": [
-    "Identifier les causes internes de la montée des nationalismes dans les colonies",
-    "Expliquer les facteurs externes favorables après 1945 tels que l'affaiblissement européen, le rôle des superpuissances et de l'ONU",
-    "Analyser la portée historique de la Conférence de Bandoeng en 1955",
-    "Comprendre l'émergence du Tiers-Monde sur la scène internationale"
+    "Identifier les contradictions internes du système colonial (exploitation économique, inégalités juridiques, discriminations) qui nourrissent la contestation des peuples colonisés",
+    "Expliquer le rôle moteur des élites intellectuelles, des mouvements culturels (Négritude), des syndicats, des partis nationalistes et des anciens combattants dans l'éveil des consciences",
+    "Montrer comment la Seconde Guerre mondiale a accéléré de manière irréversible le processus de décolonisation",
+    "Analyser l'impact des facteurs externes : anticolonialisme des États-Unis et de l'URSS, action de l'ONU et solidarité afro-asiatique née à Bandoeng (1955)",
+    "Construire une argumentation rigoureuse au BAC articulant causes internes et facteurs internationaux de la décolonisation"
   ],
   "prerequis": [
-    "La Seconde Guerre mondiale et ses bilans humains et matériels",
-    "L'impérialisme et la domination coloniale en Afrique et en Asie au XIXe siècle",
-    "La Charte de l'Atlantique de 1941"
+    "Les fondements, les méthodes et l'apogée de la colonisation européenne en Afrique et en Asie au XIXe et au début du XXe siècle",
+    "Le bilan de la Seconde Guerre mondiale et le déclin des puissances européennes en 1945",
+    "La création de l'ONU et l'émergence des deux Superpuissances (États-Unis et URSS)"
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Quel régime juridique discriminatoire soumettait les « sujets » coloniaux de l'Empire français à des sanctions arbitraires et au travail forcé jusqu'en 1946 ?",
+      "options": [
+        "Le Code civil",
+        "Le Code de l'Indigénat",
+        "La Charte de l'Atlantique",
+        "Le pacte fédéral"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le Code de l'Indigénat imposait aux sujets coloniaux des sanctions administratives sans procès, le travail forcé et l'absence de droits civiques ; il est aboli par les lois Lamine Guèye et Houphouët-Boigny en 1946."
+    },
+    {
+      "question": "En quelle année et dans quel pays se tient la conférence afro-asiatique de Bandoeng ?",
+      "options": [
+        "1945 en Inde",
+        "1955 en Indonésie",
+        "1960 au Ghana",
+        "1961 en Yougoslavie"
+      ],
+      "correctIndex": 1,
+      "explanation": "La conférence de Bandoeng réunit 29 États d'Asie et d'Afrique du 18 au 24 avril 1955 en Indonésie, à l'initiative notamment de Soekarno, Nehru et Nasser."
+    },
+    {
+      "question": "Pourquoi la Seconde Guerre mondiale affaiblit-elle considérablement le prestige des puissances coloniales européennes ?",
+      "options": [
+        "Parce qu'elle met fin au commerce maritime mondial",
+        "Parce que les défaites européennes de 1940 et en Asie brisent le mythe de l'invincibilité du colonisateur",
+        "Parce que la France vend toutes ses colonies en 1945",
+        "Parce que les colonies n'ont pas participé à la guerre"
+      ],
+      "correctIndex": 1,
+      "explanation": "La défaite rapide de la France en juin 1940 et les victoires japonaises sur les Britanniques, Français et Néerlandais en Asie détruisent le mythe de la supériorité invincible de l'homme blanc."
+    }
   ],
   "sections": [
     {
-      "titre": "1. Les facteurs internes de la décolonisation : la maturation des nationalismes",
+      "titre": "I. Les contradictions internes du système colonial : exploitation, humiliations et résistances",
       "explication_complete": [
-        "La dynamique de la décolonisation ne s'explique pas uniquement par les bouleversements exogènes consécutifs à la Seconde Guerre mondiale ; elle trouve également ses racines profondes dans les mutations internes des sociétés colonisées.",
-        "L'exploitation économique brutale, matérialisée par le pacte colonial, le travail forcé et l'expropriation des terres arables, a généré un mécontentement généralisé. Les populations, en particulier dans les territoires soumis à l'administration directe ou indirecte comme en Afrique Occidentale Française, ont subi des ponctions démographiques et économiques sévères.",
-        "Parallèlement, l'introduction de l'école coloniale, bien que conçue à l'origine pour former des auxiliaires dociles à l'administration, a paradoxalement accouché d'une élite intellectuelle nationaliste. Des figures majeures formées dans les métropoles ou dans les établissements d'élite, tels que Léopold Sédar Senghor ou Ho Chi Minh, ont assimilé les concepts politiques occidentaux (droits de l'homme, autodétermination, démocratie) pour mieux contester la légitimité du système colonial.",
-        "Enfin, l'émergence d'une conscience nationaliste s'est structurée à travers la création de syndicats, de partis politiques et d'associations culturelles. Les anciens combattants, nombreux à avoir versé leur sang pour la métropole en Europe, sont rentrés au pays avec un regard transformé sur le colonisateur, exigeant la reconnaissance de leurs droits et l'égalité des statuts."
+        "La première cause profonde de la décolonisation réside dans les contradictions structurelles du système colonial lui-même, qui porte en germe sa propre contestation. Sur le plan économique, le « pacte colonial » repose sur une économie de traite fondamentalement inégalitaire : les colonies sont cantonnées au rôle de fournisseurs de matières premières agricoles ou minières à bas prix (arachide au Sénégal, cacao en Côte d'Ivoire et en Gold Coast, caoutchouc en Indochine) et de marchés captifs pour les produits manufacturés vendus cher par la métropole. Cette spécialisation extravertie ruine l'artisanat local, accapare les meilleures terres au profit des colons (en Algérie, au Kenya, en Rhodésie) et empêche toute véritable industrialisation autonome. La crise économique mondiale de 1929, en faisant s'effondrer les cours des matières premières, aggrave la paupérisation des masses rurales et urbaines, renforçant le rejet de la tutelle coloniale.",
+        "Sur le plan juridique, social et humain, la domination coloniale repose sur une négation quotidienne de la dignité et de l'égalité. Dans l'Empire français, le Code de l'Indigénat distingue une infime minorité de « citoyens » (tels les originaires des Quatre Communes du Sénégal : Saint-Louis, Gorée, Dakar et Rufisque) de l'immense majorité des « sujets » dépourvus de droits politiques, soumis à l'impôt de capitation, aux réquisitions arbitraires et au travail forcé (construction des routes et voies ferrées comme le Congo-Océan). Dans les colonies britanniques ou belges, la ségrégation spatiale (« ville européenne » face au « quartier indigène ») et les discriminations salariales entre Européens et autochtones à qualification égale nourrissent un profond ressentiment.",
+        "La colonisation engendre paradoxalement les outils culturels et intellectuels de sa propre remise en cause. Pour faire fonctionner l'administration coloniale (commis, instituteurs, infirmiers, interprètes), les métropoles forment une élite locale dans les écoles coloniales (comme l'École normale William-Ponty au Sénégal) puis dans les universités européennes (Paris, Londres). Or, ces intellectuels colonisés y découvrent les valeurs universelles de liberté, d'égalité, de souveraineté nationale et les droits de l'homme de 1789 — valeurs que les métropoles bafouent dans leurs propres empires ! L'écart criant entre le discours de la « mission civilisatrice » et la réalité de l'oppression coloniale éveille une conscience nationale aiguë.",
+        "Cet éveil prend d'abord une forme culturelle et identitaire, avant de devenir une force politique organisée. Dès les années 1930, des intellectuels noirs comme le Sénégalais Léopold Sédar Senghor, le Martiniquais Aimé Césaire et le Guyanais Léon-Gontran Damas fondent à Paris le mouvement de la Négritude (et plus tard la revue Présence Africaine créée par Alioune Diop en 1947), réhabilitant les civilisations africaines tandis que l'historien sénégalais Cheikh Anta Diop démontre l'antériorité et la grandeur de l'histoire africaine (Nations nègres et culture, 1954). Parallèlement, des syndicats puissants (comme la grande grève des cheminots du Dakar-Niger en 1947-1948, immortalisée par Ousmane Sembène dans Les Bouts de bois de Dieu) et des partis nationalistes structurés — Congrès national indien de Gandhi et Nehru, Vietminh d'Hô Chi Minh, Rassemblement démocratique africain (RDA) fondé à Bamako en 1946, CPP de Kwame Nkrumah en Gold Coast — encadrent les masses populaires et transforment le mécontentement en revendication d'indépendance."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "Le réveil nationaliste",
-          "contenu": "La prise de conscience nationaliste dans les colonies est le fruit d'une double réaction : le rejet de l'exploitation économique et l'appropriation des concepts politiques occidentaux par l'intelligentsia locale."
+          "titre": "Le paradoxe fondamental de l'école coloniale",
+          "contenu": "Conçue pour former des auxiliaires dociles de l'administration, l'école coloniale a formé les futurs leaders indépendantistes (Gandhi, Nehru, Hô Chi Minh, Senghor, Houphouët-Boigny, Nkrumah, Sekou Touré). En s'appropriant les idées européennes de démocratie, de nation et de marxisme, ces élites ont retourné les principes des métropoles contre la colonisation."
         },
         {
-          "type": "METHODE",
-          "titre": "Analyser un facteur interne en dissertation",
-          "contenu": "Pour traiter des causes internes, il faut éviter de les réduire à une simple réaction spontanée. Il convient de structurer l'analyse autour de trois axes : les frustrations socio-économiques, le rôle de l'élite scolarisée et l'impact des anciens combattants."
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Un exemple sénégalais majeur : la grève du Dakar-Niger (1947-1948)",
+          "contenu": "D'octobre 1947 à mars 1948, près de 20 000 cheminots africains de la ligne Dakar-Niger mènent une grève historique de cinq mois pour obtenir l'égalité de statut et de salaire avec les cheminots européens (« à travail égal, salaire égal »). Ce combat syndical victorieux a démontré la maturité politique des travailleurs africains et galvanisé le mouvement anticolonial en AOF."
         }
-      ]
+      ],
+      "formules": []
     },
     {
-      "titre": "2. Les facteurs externes : l'onde de choc de la Seconde Guerre mondiale et le nouvel ordre mondial",
+      "titre": "II. La Seconde Guerre mondiale : le grand accélérateur historique de la décolonisation",
       "explication_complete": [
-        "La Seconde Guerre mondiale constitue un véritable séisme pour les empires coloniaux. L'effondrement militaire rapide de la France et des Pays-Bas en 1940, ainsi que les défaites initiales de la Grande-Bretagne face au Japon en Asie, ont brisé le mythe de l'invincibilité de l'homme blanc et de la supériorité civilisationnelle européenne.",
-        "Sur le plan géopolitique, l'émergence de deux superpuissances anticolonialistes, les États-Unis et l'URSS, redessine les équilibres mondiaux. Les États-Unis, fondés sur une tradition anticoloniale et soucieux d'ouvrir les marchés protégés des empires européens, favorisent l'émancipation sous conditions de la tutelle occidentale. L'URSS, quant à elle, fidèle au dogme marxiste-léniniste, soutient activement les mouvements de libération nationale qu'elle perçoit comme le prolongement de la lutte contre le capitalisme mondial.",
-        "La création de l'Organisation des Nations Unies (ONU) en 1945 insuffle une dynamique institutionnelle irréversible. La Charte des Nations Unies consacre le principe du 'droit des peuples à disposer d'eux-mêmes'. L'Assemblée générale de l'ONU devient une tribune privilégiée où les pays colonisés et leurs alliés dénoncent régulièrement les tares de l'ordre colonial."
+        "Si les contestations anticoloniales existent dès l'entre-deux-guerres, la Seconde Guerre mondiale (1939-1945) agit comme un catalyseur décisif qui rend la décolonisation inéluctable. En premier lieu, le conflit brise définitivement le mythe de la supériorité et de l'invincibilité des puissances européennes. En juin 1940, la France s'effondre en six semaines face à l'Allemagne nazie, offrant aux colonisés le spectacle d'une métropole vaincue, occupée et divisée entre le régime de Vichy et la France libre. En Asie, entre 1941 et 1942, une puissance asiatique — le Japon — humilie et chasse les Occidentaux en quelques mois : prise de Singapour aux Britanniques, occupation des Indes néerlandaises, des Philippines américaines et mise sous tutelle de l'Indochine française (coup de force japonais du 9 mars 1945). En proclamant « l'Asie aux Asiatiques », le Japon favorise, malgré la brutalité de sa propre occupation, l'éclosion de gouvernements nationalistes qui refusent le retour des Européens en 1945.",
+        "En deuxième lieu, la guerre ruine matériellement, militairement et financièrement les métropoles européennes. En 1945, le Royaume-Uni, la France, les Pays-Bas et la Belgique sont exsangues, lourdement endettés et contraints de consacrer l'essentiel de leurs ressources (et de l'aide du Plan Marshall) à leur propre reconstruction. Ils n'ont plus ni les moyens financiers ni la volonté démographique de maintenir indéfiniment par la force d'immenses empires contestés sur plusieurs continents. Par ailleurs, la guerre a montré que les métropoles avaient eu vitalement besoin de leurs colonies pour survivre : l'Empire a fourni des bases stratégiques (Dakar, Brazzaville, Alger), des ressources agricoles et minières réquisitionnées dans le cadre de « l'effort de guerre » et surtout des centaines de milliers de combattants.",
+        "En troisième lieu, la participation massive des soldats coloniaux (tirailleurs sénégalais, goumiers marocains, soldats algériens, troupes indiennes de la British Indian Army) bouleverse profondément les mentalités. Ayant combattu sur les champs de bataille d'Europe, d'Afrique du Nord et de Birmanie au nom de la liberté contre le racisme nazi, ces anciens combattants reviennent transformés : ils ont côtoyé les Européens dans leur vie quotidienne, mesuré leur vulnérabilité et refusent désormais de retourner sous le joug du Code de l'Indigénat. Lorsque leurs revendications légitimes (paiement des arriérés de solde, égalité des pensions) se heurtent à la répression coloniale — comme lors du tragique massacre de Thiaroye au Sénégal le 1er décembre 1944 ou les massacres de Sétif et Guelma en Algérie le 8 mai 1945 — la rupture morale avec la métropole devient irréversible.",
+        "Enfin, pour s'assurer la loyauté des colonies pendant la guerre, les puissances alliées ont dû multiplier les promesses politiques solennelles. Le 14 août 1941, Franklin D. Roosevelt et Winston Churchill signent la Charte de l'Atlantique, dont l'article 3 proclame « le droit qu'a chaque peuple de choisir la forme de gouvernement sous laquelle il doit vivre ». Même si Churchill tente ensuite d'en restreindre la portée à l'Europe occupée, les nationalistes asiatiques et africains s'en emparent immédiatement. De son côté, le général de Gaulle convoque la conférence de Brazzaville (30 janvier – 8 février 1944) : bien qu'elle écarte « toute idée d'autonomie » et « toute évolution hors du bloc français », elle promet l'abolition du travail forcé et la représentation des Africains dans les assemblées françaises, ouvrant une brèche réformiste qui s'avérera impossible à refermer."
       ],
       "encadres": [
         {
           "type": "ATTENTION",
-          "titre": "L'attitude ambiguë des superpuissances",
-          "contenu": "Bien que les États-Unis et l'URSS soient officiellement anticoloniaux, leur opposition dans le cadre de la Guerre froide les conduit souvent à subordonner le soutien aux mouvements de décolonisation à leurs intérêts stratégiques respectifs."
+          "titre": "Bien interpréter la conférence de Brazzaville (1944)",
+          "contenu": "Erreur fréquente au BAC : affirmer que la conférence de Brazzaville a promis l'indépendance à l'Afrique. C'est FAUX ! Elle proclame explicitement que « toute constitution, même lointaine, de self-governments dans les colonies est à écarter ». Toutefois, en promettant des réformes sociales et une participation politique (Union française de 1946), elle a ouvert une dynamique d'émancipation que la France ne pourra plus arrêter."
         },
         {
-          "type": "EXEMPLE_RESOLU",
-          "titre": "L'impact de la Charte de l'Atlantique (1941)",
-          "contenu": "Signée par Roosevelt et Churchill, la Charte de l'Atlantique proclame le droit de tous les peuples à choisir la forme de gouvernement sous laquelle ils vivent. Bien que Churchill ait tenté de restreindre sa portée à l'Europe occupée, les nationalistes coloniaux l'ont brandie comme un engagement universel."
+          "type": "METHODE",
+          "titre": "Relier 1945 aux tragédies coloniales fondatrices",
+          "contenu": "Citez toujours le contraste saisissant de l'année 1944-1945 : au moment même où l'Europe célèbre sa libération du nazisme, la répression de Thiaroye (1er décembre 1944 au Sénégal) et celle de Sétif-Guelma (8 mai 1945 en Algérie) révèlent aux colonisés l'hypocrisie coloniale et radicalisent les luttes indépendantistes."
         }
-      ]
+      ],
+      "formules": []
     },
     {
-      "titre": "3. La Conférence de Bandoeng (1955) et l'émergence du Tiers-Monde",
+      "titre": "III. Un contexte international favorable : les deux Superpuissances et l'action de l'ONU",
       "explication_complete": [
-        "Tenue du 18 au 24 avril 1955 en Indonésie, la Conférence de Bandoeng rassemble vingt-neuf pays d'Afrique et d'Asie nouvellement indépendants ou en lutte pour leur émancipation. C'est la première grande conférence internationale de pays non-blancs se tenant sans la participation des puissances européennes ou des superpuissances.",
-        "Sous l'impulsion de leaders charismatiques tels que Nehru (Inde), Sukarno (Indonésie), Chou En-lai (Chine) ou Gamal Abdel Nasser (Égypte), Bandoeng consacre la condamnation sans appel du colonialisme sous toutes ses formes, qualifié de 'fléau'. La conférence proclame l'égalité souveraine de toutes les nations, qu'elles soient grandes ou petites.",
-        "Cet événement historique consacre l'émergence politique du 'Tiers-Monde', concept forgé par l'économiste Alfred Sauvy par analogie avec le Tiers État de la Révolution française. Ce groupe de pays refuse d'être réduit à un simple enjeu dans la bipolarisation Est-Ouest et pose les jalons du futur mouvement des Non-Alignés. Bandoeng insuffle ainsi une énergie nouvelle aux processus de décolonisation encore en cours, notamment en Afrique subsaharienne et en Algérie."
+        "L'ordre géopolitique issu de 1945 crée un environnement international inédit, profondément hostile au maintien des empires coloniaux européens. Les deux nouvelles Superpuissances qui dominent le monde — les États-Unis et l'URSS — affichent toutes deux un anticolonialisme de principe, bien que motivé par des raisons idéologiques et économiques différentes. Les États-Unis se présentent comme une ancienne colonie britannique émancipée par la révolution de 1776 et défendent la tradition wilsonienne du droit des peuples à disposer d'eux-mêmes. Sur le plan économique, le capitalisme américain souhaite démanteler les zones commerciales protégées (préférence impériale britannique, zone franc) afin d'ouvrir les marchés et les matières premières d'Asie et d'Afrique aux firmes américaines. Toutefois, avec l'intensification de la Guerre froide, l'anticolonialisme américain devient sélectif : Washington privilégie l'endiguement du communisme et soutient parfois les puissances coloniales européennes (comme la France en Indochine après 1950) lorsqu'un mouvement indépendantiste est jugé trop proche de Moscou ou de Pékin.",
+        "De son côté, l'Union soviétique fonde son anticolonialisme sur la doctrine marxiste-léniniste qui analyse la colonisation comme « le stade suprême du capitalisme » (Lénine). Pour Moscou, soutenir la décolonisation est à la fois un impératif idéologique et un levier stratégique majeur pour affaiblir les puissances impérialistes occidentales en les privant de leurs arrières économiques et militaires. L'URSS — rejointe puis concurrencée par la Chine populaire de Mao Zedong après 1949 — apporte un soutien diplomatique constant à l'ONU, forme des cadres et des étudiants africains et asiatiques (université Patrice Lumumba à Moscou) et fournit armes et financements aux mouvements de libération nationale armés (Vietminh en Indochine, FLN en Algérie, MPLA en Angola, PAIGC en Guinée-Bissau).",
+        "Parallèlement, l'Organisation des Nations Unies (ONU) joue un rôle institutionnel et moral déterminant dès sa création en 1945. Sa Charte affirme solennellement « l'égalité des droits des peuples et leur droit à disposer d'eux-mêmes ». Le Conseil de tutelle supervise directement l'évolution vers l'indépendance des anciens mandats de la SDN (comme le Togo et le Cameroun) et contrôle les rapports des puissances administrantes. Surtout, l'Assemblée générale de l'ONU devient une caisse de résonance planétaire où les mouvements indépendantistes viennent dénoncer les exactions coloniales et mobiliser l'opinion mondiale.",
+        "Au fur et à mesure que de nouveaux États indépendants d'Asie puis d'Afrique rejoignent l'ONU, la majorité à l'Assemblée générale bascule en faveur de l'anticolonialisme. Cette évolution culmine le 14 décembre 1960 avec l'adoption historique de la résolution 1514 (« Déclaration sur l'octroi de l'indépendance aux pays et aux peuples coloniaux »), votée sans aucune voix contre (89 pour, 9 abstentions dont la France, le Royaume-Uni et les États-Unis). Ce texte proclame solennellement que « la sujétion des peuples à une subjugation, à une domination et à une exploitation étrangères constitue un déni des droits fondamentaux de l'homme » et exige la fin immédiate et inconditionnelle du colonialisme sous toutes ses formes."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "Bandoeng et le Tiers-Monde",
-          "contenu": "Bandoeng marque le passage des peuples colonisés de l'objet de l'histoire internationale au sujet agissant, en s'affirmant comme une force autonome sur l'échiquier mondial."
+          "titre": "La résolution 1514 de l'ONU (14 décembre 1960)",
+          "contenu": "Adoptée en pleine « année de l'Afrique » (17 pays africains indépendants en 1960), la résolution 1514 de l'Assemblée générale de l'ONU déclare le colonialisme illégitime au regard du droit international et refuse l'argument selon lequel « le manque de préparation politique, économique ou sociale » pourrait retarder l'indépendance."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Les ambiguïtés de l'anticolonialisme américain",
+          "contenu": "Nuance essentielle au BAC : l'anticolonialisme américain est réel (pression sur les Pays-Bas en Indonésie en 1949, condamnation de la France et du Royaume-Uni lors de la crise de Suez en 1956), mais il s'efface dès que la menace communiste apparaît (financement massif de la guerre française d'Indochine de 1950 à 1954)."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "IV. La solidarité du Tiers-Monde (Bandoeng, 1955) et l'évolution des opinions métropolitaines",
+      "explication_complete": [
+        "La décolonisation s'auto-entretient également par un puissant effet de contagion et de solidarité internationale entre peuples colonisés ou nouvellement émancipés. Les premières indépendances acquises en Asie dès la fin des années 1940 — Inde et Pakistan en 1947, Birmanie et Ceylan en 1948, Indonésie en 1949, puis la victoire vietnamienne à Diên Biên Phu en mai 1954 — prouvent aux peuples d'Afrique du Nord et d'Afrique noire qu'il est possible de vaincre ou de contraindre les empires coloniaux à céder. Ce nouvel ensemble géopolitique, baptisé « Tiers-Monde » par le démographe français Alfred Sauvy en 1952 (par référence au Tiers-État de 1789 qui « n'est rien et veut devenir quelque chose »), s'affirme spectaculairement lors de la conférence afro-asiatique de Bandoeng.",
+        "Réunie du 18 au 24 avril 1955 en Indonésie à l'initiative de cinq pays asiatiques (Inde, Pakistan, Indonésie, Birmanie, Ceylan), la conférence de Bandoeng rassemble 29 États indépendants d'Asie et d'Afrique (représentant plus de la moitié de l'humanité, parmi lesquels l'Inde de Jawaharlal Nehru, l'Indonésie de Soekarno, l'Égypte de Gamal Abdel Nasser, la Chine de Zhou Enlai, ainsi que l'Éthiopie, le Liberia, la Libye et le futur Ghana en observateur). Le communiqué final en dix points condamne sans appel le colonialisme comme « un mal auquel il doit être mis fin rapidement », réclame l'indépendance immédiate de l'Afrique du Nord (Algérie, Maroc, Tunisie) et des territoires africains, affirme l'égalité des races et jette les bases du neutralisme positif qui donnera naissance au Mouvement des Non-Alignés à la conférence de Belgrade en septembre 1961 (Nehru, Nasser, Tito).",
+        "À cette pression afro-asiatique s'ajoute l'action des courants anticolonialistes au sein même des sociétés occidentales. Les Églises chrétiennes, longtemps associées à l'œuvre missionnaire coloniale, prennent progressivement leurs distances avec le système colonial et défendent la dignité égale des peuples (comme l'encyclique Fidei Donum de Pie XII en 1957 et les prises de position de Jean XXIII). En Europe, des partis de gauche (Parti travailliste britannique, partis communistes, courants socialistes), des syndicats et des intellectuels engagés (Jean-Paul Sartre, Frantz Fanon, Aimé Césaire avec son Discours sur le colonialisme en 1950) dénoncent l'immoralité des guerres coloniales et de la torture.",
+        "Enfin, l'opinion publique et une partie des milieux d'affaires européens finissent par douter de la rentabilité même des colonies. En France, le journaliste Raymond Cartier lance en 1956 le « cartiérisme » (« La Corrèze avant le Zambèze ! »), soutenant que les colonies coûtent désormais plus cher au budget métropolitain en investissements et en guerres qu'elles ne lui rapportent, et que l'avenir économique de l'Europe se trouve dans la construction du Marché commun européen (Traité de Rome, 1957). La conjonction de tous ces facteurs internes et externes rend la fin des empires coloniaux irréversible entre 1945 et 1975."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Les grandes figures et décisions de Bandoeng (18-24 avril 1955)",
+          "contenu": "29 pays d'Asie et d'Afrique réunis autour de Soekarno (Indonésie), Nehru (Inde), Nasser (Égypte) et Zhou Enlai (Chine). Décisions clés : 1) Condamnation solennelle du colonialisme et du racisme ; 2) Soutien actif aux peuples encore colonisés (notamment en Afrique) ; 3) Refus d'adhérer aux pactes militaires de la Guerre froide (prélude au Non-Alignement de Belgrade, 1961)."
         },
         {
           "type": "METHODE",
-          "titre": "Restituer l'importance de Bandoeng",
-          "contenu": "Dans une copie d'examen, il faut analyser Bandoeng à travers une triple dimension : symbolique (fin du eurocentrisme), politique (condonation du colonialisme) et géopolitique (naissance de la contestation du bipolarisme)."
+          "titre": "Hiérarchiser les causes dans une dissertation",
+          "contenu": "N'énumérez jamais les causes en vrac ! Regroupez-les toujours en deux ou trois grands ensembles logiques : 1) Les causes internes (contradictions du système colonial et éveil nationaliste des colonisés) ; 2) Le choc accélérateur de la Seconde Guerre mondiale ; 3) Les facteurs externes favorables (Superpuissances, ONU, solidarité de Bandoeng et lassitude métropolitaine)."
         }
-      ]
+      ],
+      "formules": []
     }
   ],
   "exercices": [
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Identification des facteurs internes et externes",
-      "enonce": "Classez les éléments suivants selon qu'ils relèvent de facteurs internes ou externes de la décolonisation : A. La création de l'ONU en 1945 ; B. L'action des anciens combattants sénégalais rentrant d'Europe ; C. L'affaiblissement militaire de la France et de la Grande-Bretagne ; D. L'émergence d'une élite intellectuelle locale formées dans les écoles coloniales.",
+      "titre": "Classer les causes internes et externes de la décolonisation",
+      "enonce": "Classez chacun des huit facteurs suivants dans la catégorie appropriée (« Causes internes aux colonies » ou « Facteurs externes et internationaux ») et expliquez en une phrase son rôle : 1) Le Code de l'Indigénat ; 2) La Charte de l'ONU (1945) ; 3) L'action des élites formées à l'école coloniale ; 4) La conférence de Bandoeng (1955) ; 5) Le mouvement de la Négritude ; 6) L'anticolonialisme de l'URSS et des États-Unis ; 7) L'économie de traite ; 8) L'essor du cartiérisme en métropole.",
       "corrige_etapes": [
-        "Étape 1 : Définir le critère de distinction (interne = dynamique propre aux sociétés colonisées ; externe = bouleversements géopolitiques mondiaux).",
-        "Étape 2 : Analyser l'élément A (Création de l'ONU) -> Facteur externe.",
-        "Étape 3 : Analyser l'élément B (Action des anciens combattants) -> Facteur interne.",
-        "Étape 4 : Analyser l'élément C (Affaiblissement militaire des métropoles) -> Facteur externe.",
-        "Étape 5 : Analyser l'élément D (Élite intellectuelle locale) -> Facteur interne."
+        "CAUSES INTERNES : 1) Le Code de l'Indigénat (humiliations juridiques et travail forcé suscitant la révolte) ; 3) Les élites formées à l'école coloniale (retournent les idéaux de liberté et d'égalité contre le colonisateur) ; 5) Le mouvement de la Négritude (réhabilitation de l'identité culturelle africaine) ; 7) L'économie de traite (exploitation économique appauvrissant les colonisés).",
+        "FACTEURS EXTERNES ET INTERNATIONAUX : 2) La Charte de l'ONU (consacre le droit des peuples à disposer d'eux-mêmes et offre une tribune mondiale) ; 4) La conférence de Bandoeng (solidarité afro-asiatique condamnant le colonialisme) ; 6) L'anticolonialisme des USA et de l'URSS (pression diplomatique, économique ou militaire sur les métropoles) ; 8) Le cartiérisme (doute croissant en métropole sur le coût excessif des colonies)."
       ],
       "necessite_schema": false
     },
     {
       "numero": 2,
-      "type": "Approfondissement",
-      "titre": "L'impact psychologique de la Seconde Guerre mondiale",
-      "enonce": "Expliquez en un paragraphe rédigé comment la défaite française de juin 1940 a bouleversé le rapport psychologique entre le colonisateur et le colonisé en Afrique de l'Ouest.",
+      "type": "Application",
+      "titre": "Repères chronologiques de l'éveil anticolonial (1941-1961)",
+      "enonce": "Indiquez la date exacte et la signification historique des cinq repères suivants : a) La Charte de l'Atlantique ; b) La conférence de Brazzaville ; c) Le massacre de Thiaroye ; d) La conférence de Bandoeng ; e) La résolution 1514 de l'ONU.",
       "corrige_etapes": [
-        "Étape 1 : Rappeler le contexte de la défaite de 1940 face à l'Allemagne nazie.",
-        "Étape 2 : Mettre en évidence le mythe colonial de l'invincibilité et de la supériorité absolue de l'Europe.",
-        "Étape 3 : Montrer comment cet effondrement militaire a libéré la parole nationaliste et ruiné le prestige de l'administration coloniale."
+        "a) Charte de l'Atlantique : 14 août 1941. Signée par Roosevelt et Churchill, elle proclame le droit de chaque peuple à choisir son gouvernement, offrant un levier juridique aux nationalistes.",
+        "b) Conférence de Brazzaville : 30 janvier – 8 février 1944. Convoquée par de Gaulle, elle écarte l'indépendance mais promet des réformes sociales (fin du travail forcé) et politiques qui enclenchent une dynamique émancipatrice.",
+        "c) Massacre de Thiaroye : 1er décembre 1944 (Sénégal). Répression sanglante de tirailleurs sénégalais démobilisés réclamant leurs soldes, symbole de la rupture morale avec l'ordre colonial.",
+        "d) Conférence de Bandoeng : 18 – 24 avril 1955 (Indonésie). 29 États afro-asiatiques condamnent le colonialisme et affirment l'entrée du Tiers-Monde sur la scène internationale.",
+        "e) Résolution 1514 de l'ONU : 14 décembre 1960. Déclaration solennelle exigeant l'octroi immédiat et inconditionnel de l'indépendance à tous les peuples colonisés."
       ],
       "necessite_schema": false
     },
     {
       "numero": 3,
-      "type": "Sujet_Examen",
-      "titre": "Dissertation historique : Les causes de la décolonisation",
-      "enonce": "Sujet : 'La décolonisation est avant tout le produit de la Seconde Guerre mondiale.' Discutez cette affirmation en montrant l'articulation entre facteurs externes et internes.",
+      "type": "Approfondissement",
+      "titre": "Le rôle décisif de la Seconde Guerre mondiale dans la décolonisation",
+      "enonce": "Expliquez en trois points argumentés pourquoi la Seconde Guerre mondiale (1939-1945) est qualifiée par les historiens de « catalyseur » ou « d'accélérateur décisif » de la décolonisation.",
       "corrige_etapes": [
-        "Étape 1 : Introduction amenant le sujet, problématisant la part respective des facteurs exogènes (guerre, superpuissances) et endogènes (nationalismes locaux) et annonçant le plan.",
-        "Étape 2 : Première partie : La Seconde Guerre mondiale et les facteurs externes comme catalyseurs décisifs (affaiblissement des métropoles, rôle de l'ONU, pressions des USA et de l'URSS).",
-        "Étape 3 : Deuxième partie : Les facteurs internes comme fondements indispensables de la décolonisation (maturation des nationalismes, rôle des élites, syndicalisme, exaspération face au pacte colonial).",
-        "Étape 4 : Troisième partie : La convergence des luttes et l'institutionnalisation de la contestation avec la Conférence de Bandoeng (1955).",
-        "Étape 5 : Conclusion dressant un bilan synthétique et ouvrant sur l'accès des pays africains à la souveraineté."
+        "1. Effondrement du prestige et du mythe d'invincibilité des Européens : défaite française de juin 1940, victoires japonaises fulgurantes en Asie (Singapour, Indochine, Indes néerlandaises) qui prouvent que les colonisateurs peuvent être vaincus.",
+        "2. Affaiblissement matériel, financier et militaire des métropoles : l'Europe ruinée et endettée en 1945 n'a plus les ressources nécessaires pour contrôler par la force des empires immenses.",
+        "3. Éveil politique et prise de conscience des colonisés : participation massive des soldats coloniaux (tirailleurs) à la libération de l'Europe, promesses de la Charte de l'Atlantique (1941) et de Brazzaville (1944), et choc moral des répressions de Thiaroye (1944) et Sétif (1945)."
       ],
       "necessite_schema": false
     },
     {
       "numero": 4,
-      "type": "Application",
-      "titre": "La portée historique de Bandoeng",
-      "enonce": "Répondez par Vrai ou Faux en justifiant votre choix : 'La Conférence de Bandoeng en 1955 s'est déroulée en présence des représentants des États-Unis et de l'URSS pour arbitrer les conflits coloniaux.'",
+      "type": "Approfondissement",
+      "titre": "L'anticolonialisme des deux Superpuissances : convergences et limites",
+      "enonce": "Comparez les fondements de l'anticolonialisme des États-Unis et de l'URSS après 1945, puis montrez comment la Guerre froide a influencé leur attitude concrète face aux luttes de libération.",
       "corrige_etapes": [
-        "Étape 1 : Analyser l'énoncé de l'affirmation.",
-        "Étape 2 : Constater que Bandoeng rassemble exclusivement des pays d'Asie et d'Afrique, sans la participation des superpuissances ou des anciennes métropoles.",
-        "Étape 3 : Conclure que l'affirmation est fausse et formuler la justification correcte."
+        "1. Fondements divergents : les États-Unis s'appuient sur leur propre passé d'ancienne colonie émancipée (1776), l'idéal démocratique et surtout la volonté économique d'ouvrir les marchés coloniaux protégés au libre-échange. L'URSS s'appuie sur l'idéologie marxiste-léniniste (lutte contre l'impérialisme) et cherche à affaiblir le camp capitaliste occidental.",
+        "2. Actions concrètes : pressions diplomatiques américaines (Indonésie 1949, Suez 1956) ; soutien politique, militaire et financier de l'URSS (et de la Chine) aux mouvements révolutionnaires (Vietminh, FLN, mouvements de libération en Afrique australe).",
+        "3. Limites liées à la Guerre froide : dès qu'un mouvement indépendantiste est communiste ou jugé favorable à Moscou, Washington fait passer l'endiguement avant l'anticolonialisme (financement de la guerre française d'Indochine après 1950, puis intervention américaine au Vietnam)."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "Dissertation type BAC Sénégal : Facteurs internes et facteurs externes dans la décolonisation",
+      "enonce": "Sujet de dissertation (BAC L/S Sénégal) : « La décolonisation résulte-t-elle principalement de l'éveil des peuples colonisés ou du contexte international favorable de l'après-Seconde Guerre mondiale ? »",
+      "corrige_etapes": [
+        "PROBLÉMATIQUE : Dans quelle mesure l'effondrement des empires coloniaux après 1945 est-il d'abord le fruit des contradictions internes et des luttes des peuples colonisés, ou bien le produit d'une conjoncture internationale radicalement nouvelle ?",
+        "INTRODUCTION RÉDIGÉE : Au lendemain de la Seconde Guerre mondiale, les empires coloniaux européens, qui couvraient encore près d'un tiers des terres émergées en 1939, s'effondrent en l'espace de trois décennies, donnant naissance à une centaine de nouveaux États indépendants en Asie et en Afrique. Si l'historiographie a longtemps débattu du poids respectif des dynamiques locales et des pressions géopolitiques dans ce bouleversement majeur du XXe siècle, l'ampleur du phénomène invite à croiser les échelles d'analyse. Dès lors, la décolonisation s'explique-t-elle avant tout par l'éveil et le combat des peuples colonisés, ou par le contexte international inédit issu de 1945 ? Nous montrerons d'abord que les causes profondes et motrices résident au cœur même du système colonial et de la mobilisation des colonisés, avant d'analyser le rôle accélérateur décisif de la Seconde Guerre mondiale et des facteurs internationaux, pour enfin souligner l'interaction indissociable de ces deux dynamiques.",
+        "PLAN DÉTAILLÉ — I. Les causes internes : le moteur premier de la décolonisation. A) Les contradictions et abus du système colonial : économie de traite, accaparement des terres, Code de l'Indigénat, travail forcé et discriminations raciales. B) Le rôle des élites intellectuelles et du réveil culturel : paradoxe de l'école coloniale, mouvement de la Négritude (Senghor, Césaire), travaux de Cheikh Anta Diop, presse anticoloniale. C) L'organisation de la contestation de masse : syndicats (grève du Dakar-Niger 1947-1948) et partis nationalistes (Congrès indien, Vietminh, RDA, CPP de Nkrumah).",
+        "PLAN DÉTAILLÉ — II. Le contexte international de l'après-1945 : un accélérateur extérieur décisif. A) Le choc de la Seconde Guerre mondiale : défaites européennes (1940, Asie), affaiblissement économique et militaire des métropoles, prise de conscience des anciens combattants (Thiaroye 1944, Sétif 1945). B) Les pressions des Superpuissances et de l'ONU : anticolonialisme américain et soviétique, Charte de San Francisco (1945), Conseil de tutelle et résolution 1514 (1960). C) L'émergence de la solidarité du Tiers-Monde (conférence de Bandoeng en avril 1955) et l'évolution des opinions publiques en métropole (intellectuels, Églises, cartiérisme).",
+        "PLAN DÉTAILLÉ — III. Une convergence indispensable entre luttes internes et opportunités externes. A) Sans la détermination des colonisés, le contexte international n'aurait pas suffi (résistance tenace des métropoles en Indochine, en Algérie ou dans les colonies portugaises). B) Inversement, sans l'affaiblissement de l'Europe et les relais internationaux (ONU, Bandoeng, aides extérieures), les luttes anticoloniales auraient été plus longtemps réprimées comme dans l'entre-deux-guerres.",
+        "CONCLUSION RÉDIGÉE : En somme, opposer causes internes et facteurs externes serait artificiel : la décolonisation procède de leur rencontre historique après 1945. Les contradictions du système colonial et l'action courageuse des élites, des syndicats et des peuples colonisés constituent le moteur fondamental de l'émancipation, tandis que la Seconde Guerre mondiale, la pression des Superpuissances, la tribune de l'ONU et l'esprit de Bandoeng ont offert la brèche géopolitique décisive permettant de précipiter la chute des empires et d'ouvrir l'ère de la souveraineté nationale, quoique selon des formes très variées."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Commentaire de texte historique type BAC Sénégal : Le communiqué final de la conférence de Bandoeng (24 avril 1955)",
+      "enonce": "Extrait : « La Conférence afro-asiatique a discuté les problèmes des peuples dépendants et du colonialisme ainsi que les maux résultant de la soumission des peuples à l'assujettissement, à la domination et à l'exploitation étrangère. La Conférence est d'accord : a) pour déclarer que le colonialisme, dans toutes ses manifestations, est un mal auquel il doit être mis fin rapidement ; b) pour déclarer que la question des peuples soumis à l'assujettissement à l'étranger, à sa domination et à son exploitation constitue une négation des droits fondamentaux de l'homme, est contraire à la Charte des Nations Unies et empêche de favoriser la paix et la coopération mondiales ; c) pour déclarer qu'elle appuie la cause de la liberté et de l'indépendance de ces peuples ; d) et pour faire appel aux puissances intéressées pour qu'elles accordent la liberté et l'indépendance à ces peuples. » (Communiqué final de la conférence de Bandoeng, Indonésie, 24 avril 1955). Consigne : Présentez le document et son contexte, analysez les arguments avancés contre le colonialisme, puis évaluez la portée historique de la conférence de Bandoeng sur le mouvement de décolonisation.",
+      "corrige_etapes": [
+        "1. PRÉSENTATION ET CONTEXTE : Nature : extrait du communiqué final officiel d'une conférence diplomatique internationale. Auteurs : les représentants des 29 pays indépendants d'Asie et d'Afrique réunis à Bandoeng (Indonésie), dont Nehru (Inde), Soekarno (Indonésie), Nasser (Égypte) et Zhou Enlai (Chine). Date : 24 avril 1955. Contexte : l'Asie est en grande partie décolonisée (Inde 1947, Indonésie 1949, accords de Genève sur l'Indochine en juillet 1954), tandis que l'Afrique reste encore largement colonisée et que la guerre d'Algérie vient d'éclater (1er novembre 1954).",
+        "2. ANALYSE DES ARGUMENTS ANTICOLONIAUX : a) Condamnation morale et politique totale (« un mal auquel il doit être mis fin rapidement », « dans toutes ses manifestations » — formule qui vise le colonialisme européen mais aussi implicitement toute domination impériale) ; b) Légitimation juridique internationale en s'appuyant sur les droits de l'homme et la Charte de l'ONU (1945), retournant ainsi le droit international contre les métropoles ; c) Liaison entre décolonisation et paix mondiale : tant que le colonialisme subsiste, les guerres de libération menacent la paix ; d) Engagement concret de solidarité active (« appuie la cause de la liberté ») et mise en demeure adressée aux puissances coloniales.",
+        "3. PORTÉE HISTORIQUE : Bandoeng marque l'acte de naissance politique du Tiers-Monde sur la scène internationale et donne un élan moral et diplomatique considérable aux luttes d'indépendance africaines (indépendance du Maroc et de la Tunisie en 1956, du Ghana en 1957, vague de 1960 en Afrique noire, soutien au FLN algérien). Elle prépare également la résolution 1514 de l'ONU (1960) et le Mouvement des Non-Alignés (Belgrade, 1961)."
       ],
       "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "Quel événement majeur de la Seconde Guerre mondiale a brisé le mythe de l'invincibilité des puissances coloniales européennes ?",
+      "question": "Qu'appelle-t-on « l'économie de traite » dans le système colonial ?",
       "options": [
-        "La signature du Traité de Versailles",
-        "La défaite de la France en juin 1940",
-        "La création de la Société des Nations",
-        "La crise de Berlin"
+        "L'industrialisation lourde des colonies",
+        "L'exportation de matières premières coloniales à bas prix et l'importation de produits manufacturés métropolitains",
+        "Le commerce libre entre colonies africaines sans droits de douane",
+        "La redistribution des terres aux paysans locaux"
       ],
       "correctIndex": 1,
-      "explanation": "La défaite rapide de la France en 1940 face à l'Allemagne a ruiné le prestige de l'État colonial et montré sa vulnérabilité."
+      "explanation": "L'économie de traite (pacte colonial) cantonne les colonies à fournir des matières premières brutes bon marché et à acheter les produits finis de la métropole."
     },
     {
-      "question": "Quelle superpuissance, par opposition idéologique au capitalisme, a soutenu les mouvements de libération nationale au nom du marxisme-léninisme ?",
+      "question": "Quels intellectuels fondent le mouvement littéraire et culturel de la Négritude dans les années 1930 à Paris ?",
       "options": [
-        "Les États-Unis",
-        "L'URSS",
-        "Le Royaume-Uni",
-        "La France"
+        "Gandhi, Nehru et Jinnah",
+        "Léopold Sédar Senghor, Aimé Césaire et Léon-Gontran Damas",
+        "Hô Chi Minh, Mao Zedong et Zhou Enlai",
+        "Jean-Paul Sartre, Raymond Cartier et Alfred Sauvy"
       ],
       "correctIndex": 1,
-      "explanation": "L'URSS percevait la décolonisation comme une étape affaiblissant l'impérialisme capitaliste mondial."
+      "explanation": "Senghor (Sénégal), Césaire (Martinique) et Damas (Guyane) lancent la Négritude pour réhabiliter les valeurs culturelles et la dignité des peuples noirs."
     },
     {
-      "question": "En quelle année s'est tenue la Conférence de Bandoeng ?",
+      "question": "Quel grand mouvement syndical ouest-africain marque la lutte anticoloniale en AOF d'octobre 1947 à mars 1948 ?",
       "options": [
-        "1945",
-        "1950",
-        "1955",
-        "1960"
+        "La grève des mineurs du Katanga",
+        "La grève des cheminots du Dakar-Niger",
+        "La marche du sel",
+        "La grève générale de Saïgon"
       ],
-      "correctIndex": 2,
-      "explanation": "La Conférence de Bandoeng s'est déroulée du 18 au 24 avril 1955 en Indonésie."
+      "correctIndex": 1,
+      "explanation": "La grève des cheminots du Dakar-Niger (1947-1948) mobilise près de 20 000 travailleurs africains pour l'égalité de statut et de salaire."
     },
     {
-      "question": "Qui est l'auteur du concept de 'Tiers-Monde', par analogie avec le Tiers État ?",
+      "question": "Quel texte signé le 14 août 1941 par Roosevelt et Churchill proclame le droit des peuples à choisir leur forme de gouvernement ?",
       "options": [
-        "Léopold Sédar Senghor",
-        "Alfred Sauvy",
+        "Le traité de San Francisco",
+        "La Charte de l'Atlantique",
+        "L'Acte final d'Helsinki",
+        "Les accords de Brazzaville"
+      ],
+      "correctIndex": 1,
+      "explanation": "L'article 3 de la Charte de l'Atlantique affirme le droit de tous les peuples à choisir la forme de gouvernement sous laquelle ils entendent vivre."
+    },
+    {
+      "question": "Quelle position adopte la conférence de Brazzaville (janvier-février 1944) vis-à-vis de l'indépendance des colonies françaises ?",
+      "options": [
+        "Elle proclame l'indépendance immédiate de l'AOF et de l'AEF",
+        "Elle écarte toute idée d'autonomie ou d'indépendance tout en promettant des réformes sociales et politiques",
+        "Elle cède les colonies françaises à l'ONU",
+        "Elle rétablit le travail forcé pour vingt ans"
+      ],
+      "correctIndex": 1,
+      "explanation": "La conférence de Brazzaville rejette l'idée de self-government et d'indépendance, mais annonce la fin du travail forcé et une représentation coloniale accrue."
+    },
+    {
+      "question": "Quel parti politique interterritorial africain est fondé à Bamako en octobre 1946 pour coordonner la lutte anticoloniale en Afrique française ?",
+      "options": [
+        "Le Parti du Congrès",
+        "Le Rassemblement démocratique africain (RDA)",
+        "Le Front de libération nationale (FLN)",
+        "Le Guomindang"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le RDA (Rassemblement démocratique africain), présidé par Félix Houphouët-Boigny, fédère de nombreux partis d'AOF et d'AEF dans le combat pour l'émancipation."
+    },
+    {
+      "question": "Pourquoi les États-Unis s'opposent-ils en principe aux empires coloniaux européens après 1945 ?",
+      "options": [
+        "Pour appliquer la doctrine marxiste-léniniste",
+        "Par tradition anticoloniale (1776) et pour ouvrir les marchés coloniaux au libre-échange américain",
+        "Pour annexer l'Afrique occidentale",
+        "Pour plaire à Staline"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les États-Unis combinent leur héritage d'ancienne colonie émancipée et l'intérêt économique d'accéder librement aux marchés et matières premières coloniaux."
+    },
+    {
+      "question": "Quel organe de l'ONU est spécifiquement chargé de superviser l'évolution vers l'indépendance des territoires sous tutelle (comme le Togo et le Cameroun) ?",
+      "options": [
+        "La Cour internationale de justice",
+        "Le Conseil de tutelle",
+        "Le FMI",
+        "L'UNESCO"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le Conseil de tutelle de l'ONU contrôle l'administration des territoires sous tutelle afin de préparer leur accession à la souveraineté."
+    },
+    {
+      "question": "Que proclame la résolution 1514 adoptée par l'Assemblée générale de l'ONU le 14 décembre 1960 ?",
+      "options": [
+        "Le partage de l'Afrique entre les deux Superpuissances",
+        "L'octroi immédiat et inconditionnel de l'indépendance aux peuples colonisés",
+        "La création du Pacte de Varsovie",
+        "Le maintien du Code de l'Indigénat"
+      ],
+      "correctIndex": 1,
+      "explanation": "La résolution 1514 condamne solennellement le colonialisme comme un déni des droits fondamentaux de l'homme et exige la fin rapide de toute domination coloniale."
+    },
+    {
+      "question": "Qui a forgé l'expression « Tiers-Monde » en 1952 ?",
+      "options": [
         "Jawaharlal Nehru",
-        "Gamal Abdel Nasser"
+        "Alfred Sauvy",
+        "Frantz Fanon",
+        "Winston Churchill"
       ],
       "correctIndex": 1,
-      "explanation": "C'est l'économiste et démographe français Alfred Sauvy qui a forgé le terme en 1952."
+      "explanation": "Le démographe français Alfred Sauvy invente l'expression « Tiers-Monde » en août 1952 dans L'Observateur, en référence au Tiers-État de 1789."
     },
     {
-      "question": "Quel principe fondamental de l'ONU, inscrit dans sa charte de 1945, a servi d'argument juridique aux nationalistes coloniaux ?",
+      "question": "Combien d'États d'Asie et d'Afrique participent à la conférence de Bandoeng en avril 1955 ?",
       "options": [
-        "Le libre-échange douanier",
-        "Le droit des peuples à disposer d'eux-mêmes",
-        "L'interdiction absolue de la guerre",
-        "Le monopole de l'énergie nucléaire"
+        "12 États",
+        "29 États",
+        "51 États",
+        "100 États"
       ],
       "correctIndex": 1,
-      "explanation": "Le droit des peuples à disposer d'eux-mêmes est le fondement juridique international invoqué pour contester la légitimité du colonialisme."
+      "explanation": "La conférence de Bandoeng rassemble 29 États indépendants d'Asie et d'Afrique, représentant plus de la moitié de la population mondiale."
     },
     {
-      "question": "Laquelle de ces options constitue un facteur interne de la décolonisation ?",
+      "question": "Qu'appelle-t-on le « cartiérisme » apparu en France en 1956 ?",
       "options": [
-        "La création de l'ONU",
-        "L'action des syndicats et des partis politiques locaux",
-        "La doctrine Truman",
-        "La signature de la Charte de l'Atlantique"
+        "Une doctrine militaire favorable aux guerres coloniales",
+        "Un courant d'opinion estimant que les colonies coûtent trop cher à la métropole et freinent son développement",
+        "Une politique d'assimilation culturelle totale",
+        "Un mouvement syndical des cheminots africains"
       ],
       "correctIndex": 1,
-      "explanation": "L'organisation politique locale, à travers les partis et les syndicats, relève de la dynamique interne des colonies."
+      "explanation": "Théorisé par le journaliste Raymond Cartier (« La Corrèze avant le Zambèze »), le cartiérisme critique le coût budgétaire des colonies et prône la priorité à la métropole et à l'Europe."
     }
   ],
   "fiche_memo": [
-    "La décolonisation résulte de la conjugaison de facteurs internes (montée des nationalismes, élites formées, frustrations socio-économiques) et externes (Seconde Guerre mondiale, attitude des superpuissances, rôle de l'ONU).",
-    "La défaite de la France en 1940 et les revers britanniques en Asie détruisent le mythe de la supériorité européenne.",
-    "Les États-Unis et l'URSS, pour des raisons géopolitiques et idéologiques propres, affichent une posture anticoloniale après 1945.",
-    "La Charte de l'ONU consacre le principe du droit des peuples à disposer d'eux-mêmes, offrant une tribune légitime aux nationalistes.",
-    "La Conférence de Bandoeng (avril 1955) rassemble 29 pays d'Asie et d'Afrique et condamne formellement le colonialisme.",
-    "Bandoeng consacre l'émergence du Tiers-Monde comme force géopolitique autonome refusant la bipolarisation de la Guerre froide."
+    "Contradictions internes : économie de traite (pacte colonial), Code de l'Indigénat, travail forcé et discriminations nourrissent le rejet de la colonisation.",
+    "Éveil des colonisés : élites formées à l'école coloniale, Négritude (Senghor, Césaire, Damas), Cheikh Anta Diop (1954), syndicats (grève Dakar-Niger 1947-1948) et partis nationalistes (RDA 1946).",
+    "Choc de la Seconde Guerre mondiale : défaites européennes (1940, Asie), ruine des métropoles, prise de conscience des tirailleurs et choc de Thiaroye (1er déc. 1944) et Sétif (8 mai 1945).",
+    "Promesses de guerre : Charte de l'Atlantique (14 août 1941) et conférence de Brazzaville (janvier-février 1944, réformes sans indépendance).",
+    "Anticolonialisme des Superpuissances : USA (tradition anti-impérialiste + libre-échange, mais nuancé par la Guerre froide) et URSS (marxisme-léninisme + soutien aux mouvements de libération).",
+    "Action de l'ONU : Charte de San Francisco (1945), Conseil de tutelle, tribune de l'Assemblée générale et résolution 1514 (14 décembre 1960).",
+    "Conférence de Bandoeng (18-24 avril 1955) : 29 États afro-asiatiques (Nehru, Soekarno, Nasser, Zhou Enlai) condamnent le colonialisme et affirment le Tiers-Monde (prélude à Belgrade, 1961).",
+    "Évolution des métropoles : anticolonialisme des intellectuels (Sartre, Césaire, Fanon), prise de distance des Églises et essor du cartiérisme (1956)."
   ],
   "lexique": [
     {
       "terme": "Décolonisation",
-      "definition": "Processus historique par lequel un territoire colonial accède à l'indépendance et à la souveraineté internationale."
+      "definition": "Processus historique par lequel les territoires colonisés accèdent à l'indépendance politique et recouvrent leur souveraineté nationale."
     },
     {
-      "terme": "Pacte colonial",
-      "definition": "Système économique inégalitaire organisé par la métropole pour exploiter les ressources des colonies au seul profit de son économie."
+      "terme": "Économie de traite",
+      "definition": "Système économique colonial fondé sur l'exportation de matières premières brutes à bas prix vers la métropole et l'importation de produits manufacturés européens."
+    },
+    {
+      "terme": "Code de l'Indigénat",
+      "definition": "Ensemble de dispositions juridiques discriminatoires appliquées aux sujets coloniaux de l'Empire français (sanctions arbitraires, travail forcé, privation de droits civiques), aboli en 1946."
+    },
+    {
+      "terme": "Négritude",
+      "definition": "Mouvement littéraire, culturel et politique né à Paris dans les années 1930 autour de Senghor, Césaire et Damas pour affirmer la dignité et la richesse des civilisations noires."
+    },
+    {
+      "terme": "Charte de l'Atlantique",
+      "definition": "Déclaration signée le 14 août 1941 par Roosevelt et Churchill proclamant notamment le droit de chaque peuple à choisir sa forme de gouvernement."
     },
     {
       "terme": "Tiers-Monde",
-      "definition": "Ensemble des pays d'Asie, d'Afrique et d'Amérique latine qui, issus de la décolonisation, partagent des défis de développement et refusent l'alignement sur les blocs Est-Ouest."
+      "definition": "Expression créée par Alfred Sauvy en 1952 pour désigner l'ensemble des pays colonisés ou nouvellement indépendants d'Asie, d'Afrique et d'Amérique latine, confrontés au sous-développement."
     },
     {
-      "terme": "Nationalisme",
-      "definition": "Idéologie et mouvement politique revendiquant l'émancipation d'un peuple colonisé et la création d'un État souverain."
+      "terme": "Conférence de Bandoeng",
+      "definition": "Sommet afro-asiatique réuni en Indonésie du 18 au 24 avril 1955 (29 États) condamnant le colonialisme et affirmant la solidarité du Tiers-Monde."
     },
     {
-      "terme": "Bipolarisation",
-      "definition": "Division de la scène internationale pendant la Guerre froide autour de deux superpuissances antagonistes : les États-Unis et l'URSS."
+      "terme": "Résolution 1514",
+      "definition": "Déclaration adoptée par l'Assemblée générale de l'ONU le 14 décembre 1960 proclamant l'illégitimité du colonialisme et le droit immédiat à l'indépendance."
+    },
+    {
+      "terme": "Cartiérisme",
+      "definition": "Courant d'opinion apparu en France en 1956 sous l'impulsion de Raymond Cartier estimant que l'entretien des colonies coûte trop cher à la métropole."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Causes internes",
+      "front": "Pourquoi dit-on que l'école coloniale a été un « paradoxe » pour les métropoles ?",
+      "back": "Destinée à former des auxiliaires locaux de l'administration, elle a inculqué aux élites colonisées les idéaux de liberté, d'égalité et de nation que celles-ci ont retournés contre la colonisation."
+    },
+    {
+      "tag": "Guerre 39-45",
+      "front": "Quels sont les trois effets majeurs de la Seconde Guerre mondiale sur les empires coloniaux ?",
+      "back": "1) Fin du mythe d'invincibilité des Européens (1940, défaites face au Japon) ; 2) Ruine financière et militaire des métropoles ; 3) Éveil politique des anciens combattants coloniaux (Thiaroye 1944, Sétif 1945)."
+    },
+    {
+      "tag": "Superpuissances",
+      "front": "Pourquoi les États-Unis et l'URSS adoptent-ils tous deux un anticolonialisme de principe en 1945 ?",
+      "back": "Les USA au nom de leur histoire (1776) et de la liberté commerciale (ouvrir les marchés protégés) ; l'URSS au nom du marxisme-léninisme et pour affaiblir le bloc capitaliste occidental."
+    },
+    {
+      "tag": "ONU",
+      "front": "Comment l'ONU contribue-t-elle concrètement à la décolonisation ?",
+      "back": "Par sa Charte (droit des peuples à disposer d'eux-mêmes), le Conseil de tutelle, sa tribune diplomatique et la résolution 1514 du 14 décembre 1960 exigeant la fin immédiate du colonialisme."
+    },
+    {
+      "tag": "Bandoeng",
+      "front": "Quelle est la portée historique de la conférence de Bandoeng (18-24 avril 1955) ?",
+      "back": "Réunissant 29 États d'Asie et d'Afrique (Nehru, Soekarno, Nasser, Zhou Enlai), elle condamne le colonialisme, consacre l'irruption politique du Tiers-Monde et soutient les luttes africaines."
+    },
+    {
+      "tag": "Métropoles",
+      "front": "Qu'est-ce que le cartiérisme et comment influence-t-il l'opinion française dès 1956 ?",
+      "back": "Théorisé par Raymond Cartier (« La Corrèze avant le Zambèze »), il affirme que les colonies coûtent plus qu'elles ne rapportent, préparant l'opinion métropolitaine à accepter les indépendances."
     }
   ],
   "metadata_future": {
     "wolof_pret": false
-  },
-  "partie": "Programme officiel",
-  "resume_court": "Étude approfondie des causes de la décolonisation à travers l'analyse croisée des facteurs internes (maturation des nationalismes, élites) et externes (impact de la Seconde Guerre mondiale, rôle de l'ONU et des superpuissances), couronnée par l'étude de la Conférence de Bandoeng (1955) et l'émergence du Tiers-Monde."
+  }
 }

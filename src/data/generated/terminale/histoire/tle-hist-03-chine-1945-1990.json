@@ -6,82 +6,140 @@
   "numero_chapitre": 3,
   "titre_chapitre": "La Chine de 1945 aux années 1990",
   "duree_heures": 4,
+  "partie": "Partie I — Le monde de 1945 à nos jours",
+  "resume_court": "Parcours historique complet de la Chine de 1945 aux années 1990 : de la guerre civile et la proclamation de la République populaire de Chine (1949) par Mao Zedong aux bouleversements du Grand Bond en avant et de la Révolution culturelle, puis l'ouverture économique pragmatique des « Quatre Modernisations » de Deng Xiaoping et la répression de Tiananmen (1989).",
   "objectifs_pedagogiques": [
-    "Retracer la guerre civile chinoise (1945-1949) et la proclamation de la République populaire de Chine",
-    "Analyser les grands tournants maoïstes (Grand Bond en avant, Révolution culturelle)",
-    "Expliquer l'ouverture économique de Deng Xiaoping et ses limites politiques"
+    "Expliquer les causes et les étapes de la victoire communiste de Mao Zedong face au Guomindang de Tchang Kaï-chek (1945-1949)",
+    "Analyser la construction du modèle socialiste maoïste, ses ruptures (Grand Bond en avant, Révolution culturelle) et son bilan humain et économique",
+    "Retracer l'évolution diplomatique de la Chine : de l'alliance avec l'URSS à la rupture sino-soviétique, l'entrée à l'ONU (1971) et le rapprochement avec les États-Unis (1972)",
+    "Caractériser le tournant des « Quatre Modernisations » et de l'économie socialiste de marché impulsé par Deng Xiaoping à partir de 1978 ainsi que ses limites politiques (Tiananmen, 1989)",
+    "Exploiter des documents historiques et construire une dissertation de niveau BAC sur les mutations de la Chine contemporaine"
   ],
   "prerequis": [
-    "La Seconde Guerre mondiale et ses consequences en Asie",
-    "La genese du bloc communiste et la bipolarisation de la guerre froide",
-    "Le concept de decolonisation et d'emergence du Tiers-Monde"
+    "L'invasion japonaise de la Chine et les conséquences de la Seconde Guerre mondiale en Asie (1937-1945)",
+    "Le contexte de la Guerre froide en Asie (guerre de Corée, rivalité Est-Ouest)",
+    "Les principes généraux d'une économie planifiée socialiste et d'une économie de marché"
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "À quelle date Mao Zedong proclame-t-il la naissance de la République populaire de Chine (RPC) à Pékin ?",
+      "options": [
+        "Le 8 mai 1945",
+        "Le 1er octobre 1949",
+        "Le 25 juin 1950",
+        "Le 9 septembre 1976"
+      ],
+      "correctIndex": 1,
+      "explanation": "Après la victoire de l'Armée populaire de libération sur les nationalistes, Mao Zedong proclame la République populaire de Chine le 1er octobre 1949 sur la place Tiananmen."
+    },
+    {
+      "question": "Sur quelle île se réfugient Tchang Kaï-chek et les nationalistes du Guomindang en 1949 ?",
+      "options": [
+        "Hong Kong",
+        "Taïwan (Formose)",
+        "Hainan",
+        "Okinawa"
+      ],
+      "correctIndex": 1,
+      "explanation": "Vaincu sur le continent, Tchang Kaï-chek se replie en décembre 1949 sur l'île de Taïwan (Formose), où il maintient la « République de Chine » sous protection américaine."
+    },
+    {
+      "question": "Quel dirigeant chinois lance la politique de réforme économique et d'ouverture (« Quatre Modernisations ») à partir de 1978 ?",
+      "options": [
+        "Zhou Enlai",
+        "Lin Biao",
+        "Deng Xiaoping",
+        "Liu Shaoqi"
+      ],
+      "correctIndex": 2,
+      "explanation": "Après la mort de Mao (1976), Deng Xiaoping s'impose en 1978 et engage la Chine dans les Quatre Modernisations et l'économie socialiste de marché."
+    }
   ],
   "sections": [
     {
-      "titre": "1. L'ere maoiste et la construction du socialisme (1949-1976)",
+      "titre": "I. La guerre civile et la naissance de la République populaire de Chine (1945-1949)",
       "explication_complete": [
-        "A l'issue de la Seconde Guerre mondiale, la Chine plonge dans une guerre civile meurtriere entre les nationalistes du Guomindang diriges par Chiang Kai-shek et les communistes du Parti communiste chinois (PCC) menes par Mao Zedong. Malgre le soutien financier et materiel des Etats-Unis au Guomindang, le PCC beneficie d'un ancrage paysan profond et d'une organisation militaire redoutable basee sur la guerilla. La defaite des nationalistes se solde par leur repli sur l'ile de Taouan en decembre 1949.",
-        "Le 1er octobre 1949, Mao Zedong proclame a Pekin la naissance de la Republique populaire de Chine (RPC). Cet evenement majeur bouleverse l'equilibre geopolitique mondial, elargissant considerablement le bloc socialiste. Sur le plan interieur, les premieres annees sont marquees par des reformes structurelles profondes : la loi sur la reforme agraire de 1950 redistribue les terres des riches proprietaires aux paysans pauvres, brisant l'ancien systeme feodal. Sur le plan exterieur, la Chine s'aligne d'abord sur l'URSS par le traite d'amitie de 1950, avant de s'engager dans la guerre de Coree.",
-        "Devant la lenteur de l'industrialisation, Mao Zedong lance en 1958 le Grand Bond en avant. Cette politique de mobilisation ideologique et humaine vise a depasser rapidement les puissances occidentales en combinant collectivisation agricole acceleree (creation des communes populaires) et production industrielle decentralisee dans les campagnes. C'est un desastre economique total combine a des conditions climatiques defavorables, provoquant la plus grande famine de l'histoire humaine et des dizaines de millions de morts. Cet echec cuisant entraine un retrait temporaire de Mao au profit de pragmatiques comme Liu Shaoqi et Deng Xiaoping.",
-        "Pour retablir son pouvoir absolu et eliminer toute derive bourgeoise ou revisionniste au sein du parti, Mao declenche en 1966 la Grande Revolution culturelle proletarienne. Il s'appuie sur la jeunesse radicalisee, les Gardes rouges, pour purger l'appareil d'Etat et les intellectuels. Le pays sombre dans le chaos politique, la violence de masse et la paralyse economique et educative pendant une decennie, jusqu'a la mort de Mao Zedong en septembre 1976."
+        "En 1945, la capitulation du Japon laisse la Chine exsangue, meurtrie par huit années d'occupation et profondément divisée entre deux forces politiques rivales qui avaient conclu une trêve précaire face à l'envahisseur. D'un côté, le parti nationaliste du Guomindang (Kuomintang), dirigé par le généralissime Tchang Kaï-chek, contrôle les grandes villes côtières, dispose d'une armée nombreuse et bénéficie de l'appui financier, logistique et diplomatique des États-Unis. De l'autre, le Parti communiste chinois (PCC), dirigé par Mao Zedong et secondé par Zhou Enlai et Zhu De, est solidement implanté dans les campagnes du Nord et du Nord-Ouest (base de Yan'an) et dispose d'une Armée populaire de libération (APL) disciplinée et aguerrie par la guérilla.",
+        "Malgré les tentatives de médiation américaine (mission du général George Marshall en 1946), la guerre civile reprend avec une rare intensité à l'été 1946. Si les troupes nationalistes semblent d'abord avantagées par leur supériorité numérique et matérielle, le régime de Tchang Kaï-chek s'effondre rapidement de l'intérieur. Miné par une corruption généralisée, une hyperinflation catastrophique qui ruine les classes moyennes urbaines et le refus d'engager une réforme agraire, le Guomindang perd le soutien de la population et voit des divisions entières déserter.",
+        "À l'inverse, Mao Zedong et le PCC gagnent l'adhésion massive de la paysannerie pauvre, qui représente plus de 80 % de la population chinoise, en distribuant les terres des grands propriétaires dans les zones libérées et en imposant une discipline stricte à l'APL vis-à-vis des civils. Passant de la guérilla rurale à la guerre conventionnelle, les communistes conquièrent la Mandchourie en 1948, remportent la bataille décisive de Huaihai, puis s'emparent successivement de Pékin (janvier 1949), Nankin et Shanghai. Tchang Kaï-chek et près de deux millions de partisans se réfugient en décembre 1949 sur l'île de Taïwan (Formose), où ils maintiennent la « République de Chine » reconnue par les États-Unis et détentrice du siège chinois à l'ONU jusqu'en 1971.",
+        "Le 1er octobre 1949, du haut de la porte de la Paix céleste (place Tiananmen) à Pékin, Mao Zedong proclame solennellement la naissance de la République populaire de Chine (RPC) en lançant : « Le peuple chinois s'est levé ! ». Cet événement constitue un séisme géopolitique majeur de la Guerre froide : le pays le plus peuplé de la planète (plus de 540 millions d'habitants en 1949) bascule dans le camp communiste, bouleversant l'équilibre stratégique en Asie."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "La doctrine de la Nouvelle Democratie",
-          "contenu": "Avant d'instaurer le socialisme pur, Mao Zedong theorise une etape de transition appelee la Nouvelle Democratie (1949-1953), associant la classe ouvriere, la paysannerie, la petite bourgeoisie et la bourgeoisie nationale sous la direction du PCC."
+          "titre": "Les clés de la victoire de Mao Zedong (1946-1949)",
+          "contenu": "La victoire communiste repose sur quatre facteurs combinés : 1) Le soutien massif de la paysannerie grâce à la réforme agraire ; 2) La discipline et l'efficacité stratégique de l'Armée populaire de libération (encerclement des villes par les campagnes) ; 3) La corruption, l'hyperinflation et l'impopularité du Guomindang de Tchang Kaï-chek ; 4) L'appui matériel soviétique en Mandchourie."
         },
         {
           "type": "ATTENTION",
-          "titre": "Le bilan humain du Grand Bond en avant",
-          "contenu": "Ne pas confondre les difficultes conjoncturelles et la mauvaise gestion ideologique. Le Grand Bond en avant a entraine une famine generalisee evaluee entre 30 et 45 millions de morts entre 1958 et 1962."
-        },
-        {
-          "type": "EXEMPLE_RESOLU",
-          "titre": "Methode de dissertation historique : Analyser le basculement geostrategique de 1949",
-          "contenu": "Problematisation : Dans quelle mesure la proclamation de la Republique populaire de Chine en 1949 reconfigure-t-elle les equilibres de la guerre froide ? Plan type : 1. L'achevement victorieux de la longue marche du communisme chinois. 2. L'extension du bloc de l'Est en Asie et la rupture sino-sovietique latente. 3. L'emergence d'un pole autonome contestataire de l'hegemonie des deux superpuissances."
+          "titre": "La question des « deux Chines » dès 1949",
+          "contenu": "Ne confondez jamais la République populaire de Chine (RPC, Pékin, communiste, fondée par Mao en 1949) et la République de Chine (Taïwan/Formose, nationaliste, réfugiée avec Tchang Kaï-chek). Jusqu'en 1971, c'est Taïwan qui occupe le siège permanent de la Chine au Conseil de sécurité de l'ONU sous l'impulsion américaine."
         }
       ],
       "formules": []
     },
     {
-      "titre": "2. Le tournant de Deng Xiaoping et l'ouverture economique (des 1978)",
+      "titre": "II. La Chine de Mao Zedong (1949-1976) : construction socialiste, Grand Bond en avant et Révolution culturelle",
       "explication_complete": [
-        "A la mort de Mao et l'eviction de la Bande des Quatre, Deng Xiaoping s'impose progressivement comme l'homme fort du regime a partir de decembre 1978 lors du IIIe Plenum du XIe Comite central du PCC. Il abandonne l'ideologie de la lutte des classes permanente pour retablir le pragmatisme economique, resume par sa formule celebre : 'Peu importe que le chat soit blanc ou noir, pourvu qu'il attrape les souris'.",
-        "Deng Xiaoping lance le programme des Quatre Modernisations (agriculture, industrie, science et technologie, defense nationale). Dans les campagnes, le systeme des communes populaires est demantele au profit de la responsabilite familiale, permettant aux paysans de vendre leurs excedents sur le marche libre. Dans les villes, l'economie est decentralisee.",
-        "Pour attirer les capitaux et les technologies occidentales, la Chine etablit a partir de 1980 des Zones economiques speciales (ZES) sur le littoral (Shenzhen, Zhuhai, Xiamen, Shantou). Ces enclaves beneficiaient d'exonerations fiscales et de souplesse reglementaire. Ce modele marque la naissance du 'socialisme de marche', associant capitalisme d'Etat et direction politique monopolistique du PCC."
+        "De 1949 à 1957, le nouveau régime s'attelle à la reconstruction d'un pays dévasté et à l'instauration d'un État socialiste inspiré du modèle soviétique. Sur le plan social, la loi sur le mariage (1950) proclame l'égalité hommes-femmes et abolit les mariages arrangés et le concubinage ; de vastes campagnes d'alphabétisation et d'hygiène publique sont lancées. Sur le plan agraire, la réforme de juin 1950 redistribue les terres des propriétaires fonciers (souvent persécutés ou exécutés) à 300 millions de paysans sans terre, avant d'engager dès 1955 la collectivisation en coopératives. Le premier plan quinquennal (1953-1957), soutenu par des ingénieurs et des crédits soviétiques, accorde la priorité absolue à l'industrie lourde (acier, charbon, machines) et enregistre une forte croissance industrielle, tout en renforçant le contrôle autoritaire du PCC (campagne des « Cent Fleurs » en 1956-1957 suivie d'une sévère purge anti-droitière).",
+        "À partir de 1958, estimant le modèle soviétique trop lent et trop bureaucratique, Mao Zedong impose une voie chinoise radicale et volontariste : le « Grand Bond en avant » (1958-1961). L'objectif affiché est de « rattraper le Royaume-Uni en quinze ans » en « marchant sur les deux jambes » (développement simultané de l'agriculture et de l'industrie). Les campagnes sont regroupées en immenses « communes populaires » réunissant chacune plusieurs milliers de familles où la vie quotidienne (cantines, crèches, travail) est entièrement collectivisée. Pour produire de l'acier partout, on érige des millions de hauts-fourneaux artisanaux dans les villages. Ce volontarisme utopique vire au désastre absolu : l'acier produit est inutilisable, les travaux agricoles sont négligés, les cadres locaux falsifient les chiffres de récoltes par peur des sanctions, et les calamités climatiques aggravent la crise. Entre 1959 et 1961, une famine effroyable cause entre 20 et 35 millions de morts. Mis en minorité au sein du Parti, Mao doit céder la présidence de la République au pragmatique Liu Shaoqi (secondé par Deng Xiaoping), qui restaure une gestion économique plus réaliste.",
+        "Refusant d'être marginalisé et convaincu que le Parti s'embourgeoise comme l'URSS « révisionniste », Mao Zedong lance en mai 1966 la « Grande Révolution culturelle prolétarienne » (1966-1976) pour reconquérir le pouvoir absolu et purger ses rivaux. S'appuyant sur l'armée commandée par Lin Biao et sur la jeunesse mobilisée au sein des « Gardes rouges » armés du Petit Livre rouge, Mao appelle à « bombarder le quartier général » et à détruire les « quatre vieilleries » (vieilles idées, vieille culture, vieilles coutumes, vieilles habitudes). Le pays plonge dans le chaos : universités et écoles ferment, temples et monuments sont saccagés, intellectuels et cadres du Parti (dont Liu Shaoqi, mort en détention, et Deng Xiaoping, envoyé en rééducation) sont publiquement humiliés, emprisonnés ou tués.",
+        "À partir de 1968-1969, face au risque de guerre civile, Mao fait rétablir l'ordre par l'armée et envoie des millions de jeunes instruits travailler à la campagne. Les dernières années du règne sont marquées par l'élimination mystérieuse de Lin Biao (1971) et par la lutte féroce entre les radicaux de la « Bande des Quatre » (menée par l'épouse de Mao, Jiang Qing) et les modérés conduits par le Premier ministre Zhou Enlai. À la mort de Mao Zedong le 9 septembre 1976, la Chine laisse un bilan profondément contrasté : elle a recouvré sa souveraineté nationale, amélioré l'espérance de vie et l'alphabétisation et s'est dotée d'une base industrielle et de l'arme nucléaire (1964), mais elle sort économiquement exsangue et profondément traumatisée par des décennies de terreur idéologique."
       ],
       "encadres": [
         {
           "type": "METHODE",
-          "titre": "Comment etudier l'impact des ZES en dissertation",
-          "contenu": "Il faut toujour relier l'implantation des ZES littorales a la volonte de creer un effet d'entrainement vers l'interieur du pays, tout en analysant les inegalites spatiales croissantes engendrees entre le littoral develloppe et l'interieur rural."
+          "titre": "Dresser un bilan nuancé de l'ère maoïste (1949-1976)",
+          "contenu": "Au BAC, ne faites jamais un bilan caricatural de Mao. Distinguez clairement : 1) Les acquis réels (unification et indépendance nationale, recul de l'analphabétisme, amélioration sanitaire, statut juridique des femmes, industrialisation de base et statut de puissance nucléaire) ; 2) Les échecs et tragédies (dictature du parti unique, famine meurtrière du Grand Bond en avant, chaos économique, humain et culturel de la Révolution culturelle)."
         },
         {
-          "type": "REGLE",
-          "titre": "Le socialisme de marche",
-          "contenu": "Le socialisme de marche se definit par la coexistence d'un secteur prive dynamique et d'entreprises publiques strategiques, l'ensemble restant sous le controle politique absolu du Parti communiste chinois."
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Le sens politique de la Révolution culturelle (1966-1976)",
+          "contenu": "Derrière le discours idéologique de « lutte contre le retour du capitalisme », la Révolution culturelle est avant tout un coup de force politique de Mao Zedong pour reprendre le contrôle du Parti face aux dirigeants pragmatiques (Liu Shaoqi, Deng Xiaoping) qui avaient corrigé les erreurs du Grand Bond en avant."
         }
       ],
       "formules": []
     },
     {
-      "titre": "3. Les limites du systeme : contradictions politiques et deﬁs contemporains",
+      "titre": "III. La Chine dans les relations internationales : de l'alliance soviétique à l'affirmation d'une grande puissance",
       "explication_complete": [
-        "Si l'ouverture economique engendre une croissance spectaculaire et sort des centaines de millions de Chinois de la pauvrete, elle revele des contradictions politiques profondes. L'enrichissement rapide favorise l'emergence d'inegalites sociales siderables et la corruption generalisee au sein des cadres du parti, trahissant les ideaux egalitaires du maoisme originel.",
-        "Sur le plan politique, l'aspiration a la democratisation est severement reprimee. Le printemps de Pekin en avril-mai 1989, anime par des etudiants sur la place Tiananmen demandant des reformes politiques et la fin de la corruption, se solde par un massacre militaire le 4 juin 1989. Cet evenement montre la determination du PCC a separer strictement liberalisation economique et ouverture politique.",
-        "A la fin des annees 1990, la Chine s'affirme desormais comme une puissance montante incontournable, prete a integrer l'Organisation mondiale du commerce (OMC) et a peser durablement sur les relations internationales, tout en maintenant un regime autoritaire verrouille."
+        "Dès le lendemain de sa proclamation, la Chine populaire doit briser son isolement diplomatique face à l'hostilité des États-Unis. Le 14 février 1950, Mao Zedong signe à Moscou avec Staline le Traité d'amitié, d'alliance et d'assistance mutuelle sino-soviétique, qui garantit à Pékin la protection militaire de l'URSS et une aide économique et technique précieuse. Engagée militairement en Corée (1950-1953) face aux forces de l'ONU dirigées par Washington, la Chine s'impose comme un acteur incontournable en Asie. En avril 1955, la participation remarquée du Premier ministre Zhou Enlai à la conférence de Bandoeng (Indonésie) permet à Pékin de se présenter comme un champion de l'anticolonialisme et des cinq principes de coexistence pacifique auprès des pays nouvellement indépendants d'Asie et d'Afrique.",
+        "Pourtant, dès la fin des années 1950, les divergences idéologiques, stratégiques et territoriales provoquent une rupture spectaculaire avec l'URSS : c'est le schisme sino-soviétique. Mao condamne violemment la déstalinisation et la « coexistence pacifique » prônées par Khrouchtchev en 1956, qu'il juge comme une trahison « révisionniste » du marxisme-léninisme. Moscou, de son côté, critique l'aventurisme du Grand Bond en avant et refuse en 1959 de livrer à Pékin la technologie de la bombe atomique. En juillet 1960, Khrouchtchev rappelle brutalement tous les techniciens soviétiques travaillant en Chine. La rupture idéologique devient ouverte en 1963 et dégénère même en affrontements militaires frontaliers sur le fleuve Oussouri en mars 1969. Dès lors, la Chine se pose en troisième voie révolutionnaire, concurrente de l'URSS dans le Tiers-Monde (en Afrique notamment, avec la construction du chemin de fer Tanzam entre la Tanzanie et la Zambie dans les années 1970).",
+        "Parallèlement, Pékin affirme son indépendance stratégique absolue en procédant à son premier essai nucléaire le 16 octobre 1964 (bombe A, suivie de la bombe H en 1967), devenant la cinquième puissance atomique mondiale. Sur le plan diplomatique, la France du général de Gaulle ouvre une brèche occidentale en reconnaissant officiellement la RPC dès janvier 1964. Isolée face à la menace militaire soviétique au nord, la direction chinoise (Mao et Zhou Enlai) accepte au début des années 1970 un spectaculaire renversement géopolitique orchestré par le président américain Richard Nixon et son conseiller Henry Kissinger.",
+        "L'année 1971-1972 consacre le retour triomphal de la Chine populaire sur la scène internationale. Le 25 octobre 1971, grâce notamment au soutien massif des États africains (dont le Sénégal qui reconnaît Pékin en décembre 1971), l'Assemblée générale de l'ONU adopte la résolution 2758 : la République populaire de Chine récupère le siège de la Chine à l'ONU et son droit de veto au Conseil de sécurité, au détriment de Taïwan. En février 1972, la visite historique de Richard Nixon à Pékin et la signature du communiqué de Shanghai scellent le rapprochement sino-américain (suivi de la reconnaissance diplomatique officielle en janvier 1979). La Guerre froide cesse d'être strictement bipolaire pour intégrer un jeu triangulaire Washington–Moscou–Pékin."
       ],
       "encadres": [
         {
-          "type": "ATTENTION",
-          "titre": "Le paradoxe chinois post-1978",
-          "contenu": "Ne jamais presenter la Chine de Deng Xiaoping comme une democratie liberale. La reforme est strictement economique ; le monolitisme politique du Parti communiste demeure intransigeant."
+          "type": "REGLE",
+          "titre": "Les trois grandes phases diplomatiques de la RPC (1949-1979)",
+          "contenu": "1) 1950-1959 : Alliance étroite avec l'URSS (« pencher d'un seul côté ») et rayonnement à Bandoeng (1955) ; 2) 1960-1970 : Rupture sino-soviétique, isolement relatif, arme nucléaire (1964) et influence tiers-mondiste ; 3) 1971-1979 : Réintégration à l'ONU (oct. 1971), visite de Nixon (fév. 1972) et normalisation avec l'Occident."
         },
         {
-          "type": "EXEMPLE_RESOLU",
-          "titre": "Etude de cas : La repression de Tiananmen (1989)",
-          "contenu": "Enonce : Expliquez la signification historique des evenements de Tiananmen. Corrige : Ils marquent la rupture definitive entre les aspirations democratiques de la jeunesse urbaine et le statu quo autoritaire du PCC. Ils demontrent que le socialisme de marche exclut toute transition vers le pluralisme politique."
+          "type": "ATTENTION",
+          "titre": "Le rôle de l'Afrique dans l'entrée de la RPC à l'ONU (1971)",
+          "contenu": "Le vote de la résolution 2758 du 25 octobre 1971 (76 voix pour, 35 contre) a été largement rendu possible par le bloc des jeunes États africains indépendants. Mao Zedong déclara à cette occasion que « ce sont nos frères africains qui nous ont portés à l'ONU »."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "IV. L'ère Deng Xiaoping (1978 aux années 1990) : les « Quatre Modernisations » et le verrou politique",
+      "explication_complete": [
+        "Après la mort de Mao Zedong en septembre 1976, la « Bande des Quatre » est rapidement arrêtée et écartée du pouvoir. Après une brève transition dirigée par Hua Guofeng, Deng Xiaoping — vétéran du Parti purgé deux fois pendant la Révolution culturelle — s'impose comme le véritable homme fort de la Chine lors du 3e plénum du Comité central du PCC en décembre 1978. Pragmatique et réaliste, célèbre pour sa formule « Peu importe qu'un chat soit noir ou blanc, pourvu qu'il attrape les souris », Deng tourne résolument le dos au dogmatisme idéologique maoïste. Il lance la politique de « réforme et d'ouverture » fondée sur les « Quatre Modernisations » (initialement formulées par Zhou Enlai) : agriculture, industrie, défense nationale, et sciences et technologies.",
+        "La transformation économique commence par les campagnes dès 1979 : les communes populaires sont démantelées au profit du système de « responsabilité familiale ». Les paysans obtiennent des baux de longue durée sur leurs parcelles et peuvent vendre librement leurs surplus sur les marchés après avoir livré un quota à l'État. Les résultats sont spectaculaires : la production agricole bondit, mettant définitivement fin aux famines et élevant le niveau de vie rural. Dans l'industrie et les services, l'État autorise les entreprises privées, encourage l'autonomie de gestion des entreprises publiques et introduit les mécanismes du marché tout en maintenant le contrôle stratégique du Parti : c'est le concept d'« économie socialiste de marché ».",
+        "Le second pilier de la stratégie de Deng Xiaoping est l'ouverture contrôlée au capitalisme mondial. À partir de 1980, Pékin crée quatre Zones Économiques Spéciales (ZES) sur la côte sud-est — Shenzhen (face à Hong Kong), Zhuhai, Shantou et Xiamen — suivies par l'ouverture de 14 villes portuaires en 1984 (dont Shanghai et Canton). Grâce à des avantages fiscaux, des infrastructures modernes et une main-d'œuvre abondante et peu coûteuse, ces zones attirent massivement les capitaux de la diaspora chinoise (Hong Kong, Taïwan) et des firmes multinationales occidentales et japonaises. En une décennie, la Chine enregistre une croissance annuelle moyenne proche de 10 %, devient progressivement « l'atelier du monde » et sort des centaines de millions de citoyens de la pauvreté extrême, même si cette croissance s'accompagne d'une forte inflation, de corruption et d'un creusement marqué des inégalités entre le littoral prospère et l'intérieur rural.",
+        "Toutefois, Deng Xiaoping refuse catégoriquement la « cinquième modernisation » réclamée par les intellectuels et les étudiants : la démocratisation politique. Le monopole absolu du Parti communiste demeure intangible. Au printemps 1989, dans un contexte de forte inflation et d'espoirs suscités par la Glasnost de Gorbatchev (en visite à Pékin en mai 1989), des centaines de milliers d'étudiants et de citoyens occupent pacifiquement la place Tiananmen à Pékin pour réclamer la liberté d'expression, la démocratie et la fin de la corruption. Après sept semaines de blocage, la direction du PCC décide l'épreuve de force : dans la nuit du 3 au 4 juin 1989, l'Armée populaire de libération intervient avec des chars et réprime le mouvement dans le sang, faisant plusieurs centaines à quelques milliers de morts. Malgré la condamnation occidentale, Deng Xiaoping relance dès 1992 (« tournée du Sud ») l'accélération des réformes économiques capitalistes sous dictature politique du PCC, posant les bases de la superpuissance chinoise du XXIe siècle."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Les « Quatre Modernisations » et les ZES",
+          "contenu": "Lancées en décembre 1978 par Deng Xiaoping, les Quatre Modernisations concernent : 1) L'agriculture (décollectivisation) ; 2) L'industrie ; 3) La défense nationale ; 4) Les sciences et technologies. Elles s'appuient sur les Zones Économiques Spéciales (ZES, ex. Shenzhen), vitrines côtières ouvertes aux investissements étrangers et aux technologies occidentales."
+        },
+        {
+          "type": "METHODE",
+          "titre": "Comparer la trajectoire de la Chine (Deng) et de l'URSS (Gorbatchev)",
+          "contenu": "Parallèle très apprécié au BAC : alors que Gorbatchev a engagé la libéralisation politique (Glasnost) en même temps que des réformes économiques hésitantes (Perestroïka), ce qui a conduit à la dislocation de l'URSS en 1991, Deng Xiaoping a ouvert radicalement l'économie au marché et au monde tout en verrouillant strictement le pouvoir politique du Parti (Tiananmen, 1989)."
         }
       ],
       "formules": []
@@ -91,145 +149,297 @@
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Chronologie et etapes clefs de la Chine contemporaine",
-      "enonce": "Classez par ordre chronologique les evenements suivants en precisant l'annee exacte de leur survenance : le debut du Grand Bond en avant, la proclamation de la Republique populaire de Chine, le lancement des Zones economiques speciales, le debut de la Revolution culturelle.",
+      "titre": "Chronologie des grandes étapes de la Chine (1949-1989)",
+      "enonce": "Replacez dans l'ordre chronologique les six événements suivants, donnez leur date précise et expliquez en une phrase leur importance : a) Répression de la place Tiananmen ; b) Lancement du Grand Bond en avant ; c) Proclamation de la République populaire de Chine ; d) Entrée de la RPC à l'ONU ; e) Lancement des Quatre Modernisations par Deng Xiaoping ; f) Début de la Révolution culturelle.",
       "corrige_etapes": [
-        "1er octobre 1949 : Proclamation de la Republique populaire de Chine par Mao Zedong a Pekin.",
-        "1958 : Lancement du Grand Bond en avant visant la collectivisation integrale et l'industrialisation acceleree.",
-        "1966 : Declenchement de la Grande Revolution culturelle proletarienne par les Gardes rouges.",
-        "1980 : Creation des premieres Zones economiques speciales (ZES) marquant le tournant de l'ouverture sous Deng Xiaoping."
+        "1. c) 1er octobre 1949 : Proclamation de la République populaire de Chine par Mao Zedong à Pékin après la victoire sur le Guomindang.",
+        "2. b) 1958 (1958-1961) : Lancement du Grand Bond en avant, tentative volontariste de collectivisation totale et d'industrialisation rurale soldée par une famine tragique.",
+        "3. f) Mai 1966 (1966-1976) : Début de la Révolution culturelle prolétarienne, purge politique et idéologique menée par Mao avec les Gardes rouges.",
+        "4. d) 25 octobre 1971 : Entrée de la RPC à l'ONU (résolution 2758), où elle remplace Taïwan au Conseil de sécurité.",
+        "5. e) Décembre 1978 : Lancement des Quatre Modernisations et de la politique d'ouverture par Deng Xiaoping.",
+        "6. a) 3-4 juin 1989 : Répression sanglante du mouvement étudiant prodémocratie sur la place Tiananmen à Pékin."
       ],
       "necessite_schema": false
     },
     {
       "numero": 2,
-      "type": "Approfondissement",
-      "titre": "Analyse comparee de l'ere maoiste et de l'ere dengiste",
-      "enonce": "Redigez un paragraphe argumente comparant la politique economique de Mao Zedong (1949-1976) et celle de Deng Xiaoping (d'es 1978) en mettant en evidence la rupture ideologique.",
+      "type": "Application",
+      "titre": "Comparer le modèle économique de Mao et celui de Deng Xiaoping",
+      "enonce": "Opposez point par point les choix économiques de la Chine sous Mao Zedong (1949-1976) et sous Deng Xiaoping (à partir de 1978) dans les domaines suivants : agriculture, industrie/commerce et relations avec l'économie mondiale.",
       "corrige_etapes": [
-        "Identifier la primaute de l'ideologie et de la lutte des classes sous Mao Zedong (priorite au volontarisme politique et aux collectivisations forcees comme lors du Grand Bond en avant).",
-        "Mettre en valeur le pragmatisme et le realisme economique sous Deng Xiaoping (abandon du dogmatisme, introduction du marche et des incitations financieres).",
-        "Conclure sur le passage d'une economie autarcique et collectivisee a un socialisme de marche integre dans le commerce mondial."
+        "1. Agriculture : Sous Mao, collectivisation poussée jusqu'aux communes populaires (1958) et suppression de l'initiative privée. Sous Deng, décollectivisation dès 1979 (système de responsabilité familiale) et vente libre des surplus agricoles.",
+        "2. Industrie et commerce : Sous Mao, planification centrale rigide, nationalisation intégrale et priorité à l'industrie lourde. Sous Deng, « économie socialiste de marché », coexistence du secteur public et du secteur privé, essor de l'industrie légère et des biens de consommation.",
+        "3. Relations avec l'économie mondiale : Sous Mao, recherche de l'autarcie (« compter sur ses propres forces ») après la rupture avec l'URSS en 1960. Sous Deng, ouverture stratégique aux investissements étrangers, création des ZES (Shenzhen) et intégration croissante dans le commerce mondial."
       ],
       "necessite_schema": false
     },
     {
       "numero": 3,
-      "type": "Sujet_Examen",
-      "titre": "Dissertation historique : De Mao a Deng, rupture ou continuite ?",
-      "enonce": "Traitez le sujet suivant dans le cadre d'un entrainement aux epreuves du Baccalaureat au Senegal : 'La politique de la Chine de 1949 aux annees 1990 : rupture ou continuite ?'",
+      "type": "Approfondissement",
+      "titre": "La rupture sino-soviétique et ses répercussions internationales",
+      "enonce": "Expliquez les causes idéologiques et stratégiques du schisme sino-soviétique (1960-1963), puis montrez comment cette rupture a transformé la politique étrangère chinoise jusqu'en 1972.",
       "corrige_etapes": [
-        "Introduction : Definir le cadre spatio-temporel, poser la problematique sur le double visage de la Chine (revolutionnaire sous Mao, mercantile sous Deng) et annoncer le plan.",
-        "Partie 1 : La rupture de l'ouverture economique de Deng Xiaoping par rapport aux echecs et aux dogmes de l'ere maoiste (fin des famines, ZES, capitalisme d'Etat).",
-        "Partie 2 : La profonde continuite politique fondee sur le monopole absolu du pouvoir par le Parti communiste chinois et le rejet du liberalisme politique (repression de Tiananmen en 1989).",
-        "Conclusion : Bilan synthetique montrant que la Chine change de paradigme economique tout en preservant son ossature autoritaire."
+        "1. Causes idéologiques : Mao rejette la déstalinisation et la coexistence pacifique proclamées par Khrouchtchev en 1956, accusant l'URSS de « révisionnisme » ; Moscou désapprouve le Grand Bond en avant.",
+        "2. Causes stratégiques et territoriales : refus soviétique de partager la technologie nucléaire (1959), rappel brutal des techniciens soviétiques (1960), rivalité pour le leadership du monde communiste et incidents armés sur le fleuve Oussouri (1969).",
+        "3. Conséquences diplomatiques : développement autonome de la bombe atomique chinoise (1964), offensive diplomatique en direction du Tiers-Monde (Afrique), puis renversement d'alliance stratégique avec le rapprochement sino-américain (visite de Nixon à Pékin en février 1972) et l'entrée à l'ONU (octobre 1971)."
       ],
       "necessite_schema": false
     },
     {
       "numero": 4,
-      "type": "Application",
-      "titre": "Cartographie geographique des ZES chinoises",
-      "enonce": "Localisez les principales zones geographiques de l'industrialisation chinoise des annees 1980 et expliquez pourquoi le littoral a ete choisi en priorite par rapport aux provinces de l'interieur.",
+      "type": "Approfondissement",
+      "titre": "Les paradoxes de la Chine de Deng Xiaoping dans les années 1980",
+      "enonce": "Montrez que la Chine des années 1980 est caractérisée par une contradiction majeure entre libéralisation économique rapide et maintien d'un régime politique autoritaire.",
       "corrige_etapes": [
-        "Identifier l'implantation des premieres ZES sur la cote sud-est (Shenzhen pres de Hong Kong, Zhuhai, Xiamen, Shantou).",
-        "Expliquer l'interet strategique du littoral : proximite des dragons asiatiques (Hong Kong, Taiwan), facilites de transport maritime international et connexion immediate avec les marches mondiaux.",
-        "Souligner que cela cree une dichotomie spatiale entre un littoral developpe et un interieur rural en retard."
+        "1. Dynamisme économique sans précédent : décollectivisation agricole, création des ZES (Shenzhen), afflux de capitaux étrangers, croissance moyenne proche de 10 % par an et recul massif de la pauvreté.",
+        "2. Tensions sociales nées de la croissance : inflation élevée à la fin des années 1980, corruption des cadres du Parti profitant de l'ouverture, et creusement des disparités régionales entre la Chine côtière et l'intérieur.",
+        "3. Verrouillage politique absolu : refus de la « cinquième modernisation » (la démocratie), maintien du parti unique (PCC) illustré tragiquement par l'écrasement du mouvement étudiant de la place Tiananmen le 4 juin 1989."
       ],
-      "necessite_schema": true,
-      "description_schema": "Carte simplifiee de la Chine montrant l'emplacement des cotes orientales avec les symboles localisant les quatre premieres Zones economiques speciales (ZES) face a la mer de Chine."
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "Dissertation type BAC Sénégal : De Mao Zedong à Deng Xiaoping, deux voies pour la modernisation de la Chine (1949-1990)",
+      "enonce": "Sujet de dissertation (BAC L/S Sénégal) : « De 1949 aux années 1990, la Chine est passée d'une révolution idéologique volontariste à un pragmatisme économique ouvert sur le monde, sans jamais renoncer au contrôle du Parti communiste. » Analysez cette évolution.",
+      "corrige_etapes": [
+        "PROBLÉMATIQUE : Comment la Chine populaire a-t-elle profondément transformé son modèle économique et sa place dans le monde entre l'ère Mao et l'ère Deng Xiaoping tout en préservant la permanence politique de l'État-Parti ?",
+        "INTRODUCTION RÉDIGÉE : Le 1er octobre 1949, la proclamation de la République populaire de Chine par Mao Zedong met fin à des décennies d'humiliations étrangères et de guerre civile. Pays immense mais ravagé et majoritairement rural, la Chine se fixe alors un double objectif : construire le socialisme et redevenir une grande puissance mondiale. Pourtant, en quarante ans, les méthodes choisies pour atteindre cette modernisation connaissent un renversement spectaculaire, passant de l'utopie révolutionnaire maoïste au capitalisme d'État pragmatique de Deng Xiaoping. Dès lors, comment expliquer ce basculement de stratégie économique et diplomatique de 1949 aux années 1990, et quelle continuité politique demeure au cœur du régime ? Nous analyserons d'abord l'expérience révolutionnaire maoïste et ses impasses (1949-1976), puis le tournant pragmatique et l'ouverture économique de Deng Xiaoping (1978-1990), avant de souligner la constance de l'autoritarisme du PCC et l'affirmation internationale de la Chine.",
+        "PLAN DÉTAILLÉ — I. L'ère Mao Zedong (1949-1976) : la voie idéologique et volontariste du socialisme. A) Reconstruction et modèle soviétique (1949-1957) : réforme agraire, loi sur le mariage, 1er plan quinquennal. B) La radicalisation idéologique : le Grand Bond en avant (1958-1961) et les communes populaires, soldés par une famine meurtrière. C) La Révolution culturelle (1966-1976) : mobilisation des Gardes rouges, purges politiques et paralysie économique, malgré certains acquis (souveraineté, santé, alphabétisation, bombe atomique de 1964).",
+        "PLAN DÉTAILLÉ — II. Le tournant de Deng Xiaoping (1978 aux années 1990) : le pragmatisme de l'économie socialiste de marché. A) Les Quatre Modernisations (décembre 1978) : priorité à l'efficacité économique sur l'idéologie (« chat noir ou chat blanc »). B) La libéralisation interne : décollectivisation des campagnes, essor de l'entreprise privée et recul spectaculaire de la misère. C) L'ouverture au capitalisme mondial : création des ZES (Shenzhen), ouverture des villes côtières, afflux d'investissements étrangers et décollage industriel, au prix de nouvelles inégalités.",
+        "PLAN DÉTAILLÉ — III. Permanence politique et affirmation internationale de la Chine. A) La continuité intangible du monopole du PCC : rejet de la « cinquième modernisation » (démocratie), illustré par la répression sanglante de la place Tiananmen (4 juin 1989), à l'opposé de la Glasnost soviétique. B) L'affirmation d'une puissance diplomatique autonome : de l'alliance soviétique (1950) au schisme (1960), puis l'entrée à l'ONU (1971) et le rapprochement avec les États-Unis (1972) qui préparent l'insertion de la Chine dans la mondialisation.",
+        "CONCLUSION RÉDIGÉE : De 1949 aux années 1990, la Chine offre l'exemple unique d'une mutation économique radicale menée sans rupture du pouvoir politique. Si Mao Zedong a unifié le pays et restauré sa souveraineté au prix d'expériences idéologiques tragiques, Deng Xiaoping a su tirer les leçons de ces échecs en combinant économie de marché, ouverture internationale et autoritarisme du Parti communiste. Cette synthèse originale, scellée après 1989, explique pourquoi le régime chinois a survécu à l'effondrement du bloc soviétique et s'est hissé au rang de géant économique mondial."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Commentaire de texte historique type BAC Sénégal : Le pragmatisme de Deng Xiaoping (1978-1984)",
+      "enonce": "Extrait : « Pour réaliser les Quatre Modernisations, il nous faut mener une politique d'ouverture sur l'extérieur et dynamiser notre économie intérieure. [...] L'expérience des trente dernières années nous a montré que le développement en vase clos ne peut réussir. [...] Nous avons créé des zones économiques spéciales afin d'attirer les capitaux étrangers, les technologies avancées et les méthodes de gestion modernes. Certains craignent que cela n'introduise le capitalisme. Notre économie socialiste reste dominante, et le Parti dirige l'État. L'important est de développer les forces productives et d'améliorer la vie du peuple : la pauvreté n'est pas le socialisme. » (Deng Xiaoping, Extraits de déclarations sur la réforme et l'ouverture, 1984). Consigne : Présentez l'auteur et le contexte du texte, dégagez les axes de la nouvelle politique économique chinoise et leurs justifications, puis montrez les résultats et les limites de cette orientation jusqu'en 1989.",
+      "corrige_etapes": [
+        "1. PRÉSENTATION ET CONTEXTE : Nature : déclarations politiques officielles. Auteur : Deng Xiaoping (1904-1997), dirigeant de fait de la République populaire de Chine depuis décembre 1978. Date : 1984, alors que les premières réformes agricoles et les quatre premières ZES (créées en 1980) donnent des résultats spectaculaires et que Pékin ouvre 14 villes portuaires supplémentaires aux investissements étrangers.",
+        "2. ANALYSE DES AXES ET JUSTIFICATIONS : a) Critique implicite de l'autarcie maoïste (« le développement en vase clos ne peut réussir ») après l'échec du Grand Bond en avant et de la Révolution culturelle ; b) Double levier économique : dynamisation interne (décollectivisation, autonomie des entreprises) et ouverture extérieure via les ZES pour capter capitaux, technologies et savoir-faire ; c) Justification idéologique pragmatique : « la pauvreté n'est pas le socialisme », tout en rassurant les conservateurs du PCC (« le Parti dirige l'État »).",
+        "3. RÉSULTATS, LIMITES ET PORTÉE : Résultats remarquables : taux de croissance avoisinant 10 % par an, essor agricole et industriel spectaculaire, réduction massive de la pauvreté. Limites : creusement des écarts entre littoral (ZES) et campagnes intérieures, inflation et corruption, et surtout contradiction croissante entre liberté économique et dictature politique, qui éclate dramatiquement lors de la répression de la place Tiananmen en juin 1989."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "En quelle annee la Republique populaire de Chine a-t-elle ete proclamee ?",
+      "question": "Quel parti nationaliste affronte le Parti communiste chinois durant la guerre civile de 1946-1949 ?",
       "options": [
-        "1945",
+        "Le Vietminh",
+        "Le Guomindang (Kuomintang)",
+        "Le Congrès national",
+        "Le Parti socialiste"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le Guomindang (Parti nationaliste), dirigé par Tchang Kaï-chek, est battu par les communistes de Mao Zedong en 1949."
+    },
+    {
+      "question": "Quelle réforme sociale majeure de 1950 transforme profondément le statut des femmes en Chine populaire ?",
+      "options": [
+        "La loi sur le mariage",
+        "La loi sur l'enfant unique",
+        "La charte des ZES",
+        "Le Petit Livre rouge"
+      ],
+      "correctIndex": 0,
+      "explanation": "La loi sur le mariage de 1950 interdit les mariages arrangés, la polygamie et le concubinage, et proclame l'égalité juridique entre hommes et femmes."
+    },
+    {
+      "question": "Quelle structure rurale est généralisée en Chine lors du Grand Bond en avant (1958-1961) ?",
+      "options": [
+        "Les kolkhozes privés",
+        "Les communes populaires",
+        "Les zones économiques spéciales",
+        "Les fermes familiales"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le Grand Bond en avant regroupe les paysans en gigantesques communes populaires où le travail et la vie quotidienne sont collectivisés."
+    },
+    {
+      "question": "Quelle a été la conséquence humaine la plus tragique du Grand Bond en avant (1958-1961) ?",
+      "options": [
+        "L'émigration massive vers les États-Unis",
+        "Une famine catastrophique causant entre 20 et 35 millions de morts",
+        "Une guerre nucléaire avec le Japon",
+        "La perte de la Mandchourie"
+      ],
+      "correctIndex": 1,
+      "explanation": "La désorganisation agricole, les faux bilans et les aléas climatiques provoquent entre 1959 et 1961 la pire famine du XXe siècle."
+    },
+    {
+      "question": "En quelle année la Chine populaire réalise-t-elle son premier essai de bombe atomique ?",
+      "options": [
         "1949",
         "1958",
-        "1978"
-      ],
-      "correctIndex": 1,
-      "explanation": "La Republique populaire de Chine a ete proclamee le 1er octobre 1949 par Mao Zedong a Pekin apres la victoire des communistes sur le Guomindang."
-    },
-    {
-      "question": "Quel evenement economique desastreux a ete lance par Mao Zedong en 1958 ?",
-      "options": [
-        "La Revolution culturelle",
-        "Les Quatre Modernisations",
-        "Le Grand Bond en avant",
-        "Le plan Marshall"
+        "1964",
+        "1972"
       ],
       "correctIndex": 2,
-      "explanation": "Le Grand Bond en avant (1958-1962) fut une politique de mobilisation ideologique et agraire qui entraina une famine catastrophique."
+      "explanation": "La Chine teste sa première bombe atomique le 16 octobre 1964 dans le désert du Lop Nor, affirmant son indépendance stratégique."
     },
     {
-      "question": "Quel dirigeant chinois est l'artisan du tournant de l'ouverture economique et du 'socialisme de marche' ?",
+      "question": "Qui sont les « Gardes rouges » mobilisés par Mao Zedong à partir de 1966 ?",
       "options": [
-        "Chiang Kai-shek",
-        "Zhou Enlai",
-        "Mao Zedong",
-        "Deng Xiaoping"
-      ],
-      "correctIndex": 3,
-      "explanation": "Deng Xiaoping lance les reformes economiques et l'ouverture de la Chine a partir du IIIe Plenum de 1978."
-    },
-    {
-      "question": "Que designent les ZES creees des 1980 en Chine ?",
-      "options": [
-        "Des Zones d'Education Specialisee",
-        "Des Zones Economiques Speciales",
-        "Des Zones d'Exclusion Sanitaire",
-        "Des Zones d'Expansion Syndicale"
+        "Des soldats soviétiques stationnés à Pékin",
+        "Des jeunes étudiants et lycéens chargés de mener la Révolution culturelle",
+        "Des entrepreneurs privés des zones côtières",
+        "Des diplomates chinois à l'ONU"
       ],
       "correctIndex": 1,
-      "explanation": "Les ZES sont des enclaves littorales dotees d'avantages fiscaux pour attirer les investissements etrangers."
+      "explanation": "Les Gardes rouges sont des groupes de jeunes mobilisés par Mao pour purger le Parti, détruire les « quatre vieilleries » et éliminer ses rivaux politiques."
     },
     {
-      "question": "Comment se solde le mouvement etudiant de la place Tiananmen en juin 1989 ?",
+      "question": "Quel événement diplomatique majeur survient le 25 octobre 1971 pour la République populaire de Chine ?",
       "options": [
-        "Par une reforme constitutionnelle democratique",
-        "Par la demission du Parti communiste",
-        "Par une repression militaire sanglante",
-        "Par l'exil des dirigeants du PCC"
+        "La signature du traité sino-soviétique",
+        "L'admission de la RPC à l'ONU à la place de Taïwan",
+        "La restitution de Hong Kong par le Royaume-Uni",
+        "La création de l'OTASE"
+      ],
+      "correctIndex": 1,
+      "explanation": "Par la résolution 2758 de l'Assemblée générale de l'ONU, la RPC devient le seul représentant légitime de la Chine et obtient le siège permanent au Conseil de sécurité."
+    },
+    {
+      "question": "Quel président américain effectue une visite historique à Pékin en février 1972 ?",
+      "options": [
+        "John F. Kennedy",
+        "Lyndon Johnson",
+        "Richard Nixon",
+        "Ronald Reagan"
       ],
       "correctIndex": 2,
-      "explanation": "Le mouvement de la place Tiananmen est maté par l'armee le 4 juin 1989, confirmant le refus de toute liberalisation politique par le regime."
+      "explanation": "Richard Nixon rencontre Mao Zedong et Zhou Enlai à Pékin en février 1972, scellant le rapprochement sino-américain par le communiqué de Shanghai."
+    },
+    {
+      "question": "Quels sont les quatre domaines concernés par les « Quatre Modernisations » lancées en 1978 ?",
+      "options": [
+        "Agriculture, industrie, défense nationale, sciences et technologies",
+        "Démocratie, presse libre, multipartisme, religion",
+        "Armée, police, censure, communes populaires",
+        "Transports, tourisme, sport, cinéma"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les Quatre Modernisations visent à moderniser l'agriculture, l'industrie, la défense nationale et les sciences et technologies."
+    },
+    {
+      "question": "Quelle ville côtière du sud de la Chine, située face à Hong Kong, est devenue le symbole mondial des Zones Économiques Spéciales (ZES) ?",
+      "options": [
+        "Pékin",
+        "Shenzhen",
+        "Harbin",
+        "Lhassa"
+      ],
+      "correctIndex": 1,
+      "explanation": "Simple bourgade de pêcheurs en 1980, Shenzhen est devenue grâce à son statut de ZES une métropole industrielle et technologique mondiale."
+    },
+    {
+      "question": "Comment qualifie-t-on le système économique hybride mis en place par Deng Xiaoping ?",
+      "options": [
+        "Le communisme de guerre",
+        "L'économie socialiste de marché",
+        "Le corporatisme agraire",
+        "L'autarcie planifiée"
+      ],
+      "correctIndex": 1,
+      "explanation": "L'économie socialiste de marché associe les mécanismes capitalistes (marché, entreprise privée, investissements étrangers) à la direction politique absolue du Parti communiste."
+    },
+    {
+      "question": "Que se passe-t-il dans la nuit du 3 au 4 juin 1989 sur la place Tiananmen à Pékin ?",
+      "options": [
+        "L'adoption d'une constitution multipartite",
+        "La répression armée par l'APL du mouvement étudiant prodémocratie",
+        "La signature du traité de réunification avec Taïwan",
+        "L'annonce de la mort de Mao Zedong"
+      ],
+      "correctIndex": 1,
+      "explanation": "L'Armée populaire de libération disperse dans le sang les manifestants prodémocratie de la place Tiananmen, confirmant le verrouillage politique du régime."
     }
   ],
   "fiche_memo": [
-    "1er octobre 1949 : Proclamation de la Republique populaire de Chine par Mao Zedong.",
-    "1958-1962 : Le Grand Bond en avant et son bilan humain dramatique (famine generalisee).",
-    "1966-1976 : La Revolution culturelle proletarienne et la domination des Gardes rouges.",
-    "Decembre 1978 : Tournant historique du IIIe Plenum du PCC sous l'impulsion de Deng Xiaoping.",
-    "1980 : Creation des premieres Zones economiques speciales (ZES) sur le littoral chinois.",
-    "4 juin 1989 : Repression sanglante du mouvement democratique de la place Tiananmen a Pekin."
+    "1er octobre 1949 : Proclamation de la République populaire de Chine (RPC) par Mao Zedong à Pékin ; repli de Tchang Kaï-chek à Taïwan.",
+    "1950-1957 : Traité sino-soviétique (1950), réforme agraire, loi sur le mariage, 1er plan quinquennal (1953-1957) et présence de Zhou Enlai à Bandoeng (1955).",
+    "1958-1961 : Grand Bond en avant et communes populaires -> échec économique et famine meurtrière (20 à 35 millions de morts).",
+    "1960-1964 : Rupture sino-soviétique (retrait des techniciens en 1960) et premier essai nucléaire chinois (16 octobre 1964).",
+    "1966-1976 : Révolution culturelle prolétarienne (Gardes rouges, Petit Livre rouge, purges politiques) ; mort de Mao le 9 septembre 1976.",
+    "1971-1972 : Retour diplomatique : entrée de la RPC à l'ONU à la place de Taïwan (25 oct. 1971) et visite de Richard Nixon à Pékin (fév. 1972).",
+    "Décembre 1978 : Tournant de Deng Xiaoping -> « Quatre Modernisations », décollectivisation, Zones Économiques Spéciales (ZES, 1980) et économie socialiste de marché.",
+    "4 juin 1989 : Répression de la place Tiananmen : ouverture économique assumée mais maintien inflexible de la dictature du Parti communiste."
   ],
   "lexique": [
     {
+      "terme": "Guomindang (Kuomintang)",
+      "definition": "Parti nationaliste chinois fondé par Sun Yat-sen puis dirigé par Tchang Kaï-chek, vaincu par les communistes en 1949 et replié à Taïwan."
+    },
+    {
       "terme": "Commune populaire",
-      "definition": "Unite administrative et de production agricole de base creee pendant le Grand Bond en avant en Chine, regroupant des dizaines de milliers de paysans sous regime collectivise."
+      "definition": "Grande unité collective rurale créée en 1958 lors du Grand Bond en avant, regroupant plusieurs milliers de familles et gérant à la fois l'agriculture, l'industrie locale et la vie sociale."
+    },
+    {
+      "terme": "Grand Bond en avant",
+      "definition": "Campagne volontariste lancée par Mao Zedong (1958-1961) pour accélérer brutalement l'industrialisation et la collectivisation, qui s'acheva par une famine catastrophique."
+    },
+    {
+      "terme": "Révolution culturelle",
+      "definition": "Campagne politique et idéologique déclenchée par Mao (1966-1976) pour éliminer ses rivaux du Parti et régénérer l'esprit révolutionnaire à l'aide des Gardes rouges."
     },
     {
       "terme": "Gardes rouges",
-      "definition": "Organisations de jeunes lyceens et etudiants radicalises charges par Mao Zedong de traquer les contre-revolutionnaires durant la Revolution culturelle."
+      "definition": "Organisations de jeunes étudiants et lycéens fanatisés mobilisés par Mao en 1966-1968 pour attaquer les « quatre vieilleries » et purger les cadres jugés « révisionnistes »."
+    },
+    {
+      "terme": "Schisme sino-soviétique",
+      "definition": "Rupture idéologique, économique et géopolitique entre la Chine de Mao et l'URSS de Khrouchtchev au tournant des années 1960."
     },
     {
       "terme": "Quatre Modernisations",
-      "definition": "Programme de reformes lance par Deng Xiaoping visant a moderniser l'agriculture, l'industrie, la science et la technologie ainsi que la defense nationale."
+      "definition": "Programme pragmatique lancé en décembre 1978 par Deng Xiaoping visant à moderniser l'agriculture, l'industrie, la défense nationale et les sciences et technologies."
     },
     {
-      "terme": "Socialisme de marche",
-      "definition": "Modele economique hybride associant des elements du capitalisme (marche libre, propriete privee, investissements etrangers) et la direction politique exclusive d'un etat communiste."
+      "terme": "Zone Économique Spéciale (ZES)",
+      "definition": "Territoire côtier chinois doté d'un statut fiscal et douanier privilégié (ex. Shenzhen dès 1980) pour attirer les capitaux et technologies étrangers."
     },
     {
-      "terme": "Zone economique speciale (ZES)",
-      "definition": "Territoire littoral dote d'un statut juridique et fiscal liberalise pour attirer les capitaux et les technologies des firmes multinationales etrangeres."
+      "terme": "Économie socialiste de marché",
+      "definition": "Modèle hybride mis en place par Deng Xiaoping combinant libéralisation économique, entreprises privées et ouverture commerciale sous le monopole politique du Parti communiste chinois."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "1949",
+      "front": "Pourquoi le PCC de Mao Zedong remporte-t-il la guerre civile face au Guomindang (1946-1949) ?",
+      "back": "Grâce à la réforme agraire qui rallie l'immense paysannerie pauvre, à la discipline de l'APL, et à l'effondrement moral et économique du Guomindang miné par la corruption et l'hyperinflation."
+    },
+    {
+      "tag": "Maoïsme",
+      "front": "Qu'est-ce que le Grand Bond en avant (1958-1961) et quel est son bilan ?",
+      "back": "Campagne de Mao visant à dépasser rapidement l'Occident via les communes populaires et les hauts-fourneaux ruraux. Bilan : désorganisation totale et famine causant 20 à 35 millions de morts."
+    },
+    {
+      "tag": "Politique",
+      "front": "Quel est le véritable objectif de Mao en lançant la Révolution culturelle en 1966 ?",
+      "back": "Reconquérir le pouvoir absolu au sein du Parti face aux pragmatiques (Liu Shaoqi, Deng Xiaoping) en mobilisant les Gardes rouges contre l'appareil du PCC."
+    },
+    {
+      "tag": "Diplomatie",
+      "front": "Quels sont les deux succès diplomatiques majeurs de la RPC en 1971-1972 ?",
+      "back": "Le 25 octobre 1971, la RPC entre à l'ONU (siège permanent au Conseil de sécurité à la place de Taïwan) ; en février 1972, le président américain Richard Nixon effectue une visite historique à Pékin."
+    },
+    {
+      "tag": "Deng Xiaoping",
+      "front": "Sur quels leviers repose la réussite économique des « Quatre Modernisations » (dès 1978) ?",
+      "back": "Décollectivisation agricole (responsabilité familiale), essor du secteur privé, et ouverture au monde via les Zones Économiques Spéciales côtières (ZES comme Shenzhen)."
+    },
+    {
+      "tag": "Tiananmen",
+      "front": "Que révèle la répression de la place Tiananmen (4 juin 1989) ?",
+      "back": "Elle montre que Deng Xiaoping accepte l'ouverture économique au capitalisme mondial, mais refuse catégoriquement la démocratisation politique (« cinquième modernisation ») afin de préserver le monopole du PCC."
     }
   ],
   "metadata_future": {
     "wolof_pret": false
-  },
-  "partie": "Programme officiel",
-  "resume_court": "Etude approfondie de la trajectoire de la Chine de 1945 aux annees 1990, de l'avenement du regime maoiste et de ses ruptures dramatiques jusqu'au virage du socialisme de marche initie par Deng Xiaoping."
+  }
 }

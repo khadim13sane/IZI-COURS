@@ -6,83 +6,140 @@
   "numero_chapitre": 5,
   "titre_chapitre": "Les formes de la décolonisation",
   "duree_heures": 4.5,
+  "partie": "Partie II — Décolonisation et affirmation du Tiers-Monde",
+  "resume_court": "Étude comparative des différentes modalités d'accession à l'indépendance entre 1945 et 1975 : décolonisation pacifique et négociée (modèle britannique du Commonwealth et Afrique noire française), décolonisation violente par guerres de libération nationale (Indochine, Algérie, colonies portugaises), formes hybrides ou bâclées (Congo belge), ainsi que les facteurs explicatifs et le bilan de ces transitions.",
   "objectifs_pedagogiques": [
-    "Comparer les processus de décolonisation pacifique et négociée par rapport aux voies violentes et armées.",
-    "Expliquer pourquoi certaines colonies obtiennent l'indépendance sans guerre et d'autres après de longs conflits.",
-    "Mesurer les conséquences politiques, économiques et institutionnelles de ces deux voies sur les nouveaux États souverains."
+    "Distinguer les caractéristiques de la décolonisation pacifique (négociée) et de la décolonisation violente (armée) à travers des exemples précis d'Asie et d'Afrique",
+    "Analyser les facteurs qui déterminent le choix d'une voie pacifique ou d'une lutte armée (politique métropolitaine, colonie de peuplement ou d'exploitation, profil des leaders, Guerre froide)",
+    "Étudier les cas particuliers des décolonisations précipitées ou tardives (Congo belge en 1960, empire portugais en 1974-1975, Afrique australe)",
+    "Évaluer les conséquences politiques, économiques et territoriales de chaque forme de décolonisation (frontières héritées, coopération ou néocolonialisme)",
+    "Maîtriser la démarche comparative dans une dissertation ou un commentaire de texte au Baccalauréat sénégalais"
   ],
   "prerequis": [
-    "La situation de l'Europe et du monde au lendemain de la Seconde Guerre mondiale (1945).",
-    "La Charte de l'ONU et le principe du droit des peuples à disposer d'eux-mêmes.",
-    "L'affaiblissement des puissances coloniales traditionnelles (France, Royaume-Uni)."
+    "Les causes internes et externes de la décolonisation après 1945",
+    "La distinction entre colonie d'exploitation (AOF, Gold Coast) et colonie de peuplement (Algérie, Kenya, Rhodésie)",
+    "La chronologie générale des grandes vagues de décolonisation (Asie 1945-1955, Afrique 1956-1975)"
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Quel pays d'Afrique noire accède le premier à l'indépendance de manière négociée le 6 mars 1957 sous la conduite de Kwame Nkrumah ?",
+      "options": [
+        "Le Sénégal",
+        "Le Ghana (ex-Gold Coast)",
+        "Le Congo belge",
+        "La Guinée"
+      ],
+      "correctIndex": 1,
+      "explanation": "La Gold Coast britannique devient indépendante le 6 mars 1957 sous le nom de Ghana, dirigée par Kwame Nkrumah, ouvrant la voie aux indépendances subsahariennes."
+    },
+    {
+      "question": "Quel territoire français d'Afrique noire choisit l'indépendance immédiate en votant « Non » au référendum de la Communauté le 28 septembre 1958 ?",
+      "options": [
+        "La Côte d'Ivoire",
+        "Le Sénégal",
+        "La Guinée",
+        "Le Mali"
+      ],
+      "correctIndex": 2,
+      "explanation": "Sous l'impulsion d'Ahmed Sékou Touré, la Guinée est le seul territoire africain à voter « Non » au référendum de 1958 et proclame son indépendance le 2 octobre 1958."
+    },
+    {
+      "question": "Quel événement métropolitain d'avril 1974 permet enfin la décolonisation rapide des colonies portugaises (Angola, Mozambique, Guinée-Bissau) ?",
+      "options": [
+        "La conférence de Bandoeng",
+        "La Révolution des Œillets à Lisbonne",
+        "Les accords d'Évian",
+        "La chute du Mur de Berlin"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le 25 avril 1974, la Révolution des Œillets renverse la dictature portugaise de Caetano (héritier de Salazar), ouvrant des négociations immédiates avec les mouvements de libération africains."
+    }
   ],
   "sections": [
     {
-      "titre": "1. Le contexte international et les facteurs généraux de la décolonisation",
+      "titre": "I. La décolonisation pacifique ou négociée : réformes progressives et transferts concertés",
       "explication_complete": [
-        "La Seconde Guerre mondiale constitue une rupture fondamentale dans l'histoire des empires coloniaux. L'affaiblissement des grandes puissances européennes, notamment la France et le Royaume-Uni, ruinées et physiquement éprouvées par le conflit, détruit le mythe de l'invincibilité de l'homme blanc et de la supériorité absolue de la métropole. Des territoires stratégiques occupés par le Japon en Asie ont fait l'expérience d'une souveraineté locale, rendant le retour à l'ordre ancien inacceptable pour les populations colonisées.",
-        "Par ailleurs, l'émergence de deux superpuissances nouvelles, les États-Unis et l'URSS, bien que pour des raisons géopolitiques et idéologiques différentes, affiche une opposition farouche au colonialisme classique. Les États-Unis défendent le principe du libre-échange et l'ouverture des marchés coloniaux, tandis que l'URSS soutient activement les mouvements de libération nationale au nom de l'anti-impérialisme marxiste-léniniste. Enfin, la création de l'Organisation des Nations Unies en 1945 consacre dans son texte fondateur la Charte, le droit imprescriptible des peuples à disposer d'eux-mêmes, transformant la cause anticolonialiste en un combat reconnu par le droit international."
+        "La décolonisation pacifique — ou négociée — consiste en un transfert progressif et concerté de la souveraineté par la voie constitutionnelle, électorale et diplomatique, sans guerre de libération nationale généralisée. Elle ne signifie pas pour autant l'absence de luttes : elle s'appuie sur la mobilisation politique des partis nationalistes, les grèves syndicales, les manifestations, les campagnes de désobéissance civile et parfois des émeutes ou des emprisonnements de leaders. Elle prédomine largement dans les colonies d'exploitation (où la présence de colons européens est faible) et lorsque la métropole choisit le réalisme politique afin de préserver ses intérêts économiques et culturels après l'indépendance.",
+        "Le Royaume-Uni incarne le modèle le plus pragmatique de cette approche. Fidèle à sa tradition d'administration indirecte (Indirect Rule) et à la notion de self-government (autonomie interne), Londres accepte dès 1947 l'indépendance de l'Inde et du Pakistan (grâce au combat non-violent du Mahatma Gandhi et de Jawaharlal Nehru), suivis par Ceylan et la Birmanie (1948). En Afrique noire britannique, la Gold Coast dirigée par Kwame Nkrumah (Convention People's Party) obtient son autonomie puis devient le 6 mars 1957 le Ghana, premier État indépendant d'Afrique subsaharienne décolonisée. Ce modèle négocié s'étend ensuite au Nigeria (1960), à la Sierra Leone et au Tanganyika (1961), puis à l'Ouganda (1962), la plupart de ces nouveaux États choisissant d'adhérer au Commonwealth, association souple qui maintient des liens économiques et diplomatiques avec Londres.",
+        "En Afrique noire française (AOF et AEF), la décolonisation suit également une trajectoire essentiellement pacifique et évolutive, rythmée par trois étapes institutionnelles majeures. D'abord, la Constitution de 1946 crée l'Union française : elle abolit le travail forcé (loi Houphouët-Boigny) et le Code de l'Indigénat, étend la citoyenneté (loi Lamine Guèye) et permet l'élection de députés africains au Parlement français (Léopold Sédar Senghor, Félix Houphouët-Boigny, Lamine Guèye). Ensuite, la Loi-cadre Defferre (23 juin 1956) accorde le suffrage universel et une large autonomie interne à chaque territoire, tout en « balkanisant » les anciennes fédérations d'AOF et d'AEF (au grand regret des fédéralistes comme Senghor).",
+        "Enfin, revenu au pouvoir en 1958, le général de Gaulle propose la Communauté franco-africaine par le référendum du 28 septembre 1958. Seule la Guinée d'Ahmed Sékou Touré vote « Non » (« Nous préférons la pauvreté dans la liberté à la richesse dans l'esclavage ») et accède brutalement à l'indépendance le 2 octobre 1958 dans un climat de rupture avec Paris. Les autres territoires votent « Oui », mais revendiquent aussitôt la pleine souveraineté. En 1960 — « l'année de l'Afrique » — la France négocie pacifiquement l'indépendance de 14 pays africains, dont la Fédération du Mali (Sénégal et Soudan français, proclamée indépendante le 20 juin 1960 après les accords du 4 avril 1960, avant l'éclatement d'août 1960 qui donne naissance à la République du Sénégal avec Léopold Sédar Senghor comme président et Mamadou Dia comme président du Conseil). Des accords de coopération économique, monétaire (franc CFA), culturelle et militaire maintiennent des liens étroits entre Paris et ses anciennes colonies."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "Principe fondamental du droit international",
-          "contenu": "La Charte des Nations Unies de 1945, dans son article 1er, érige en principe l'égalité des droits des peuples et leur droit à disposer d'eux-mêmes, fournissant ainsi la base juridique internationale de la décolonisation."
-        },
-        {
-          "type": "EXEMPLE_RESOLU",
-          "titre": "L'impact de la Conférence de Bandung (1955)",
-          "contenu": "La Conférence de Bandung en Indonésie rassemble pour la première fois 29 pays d'Afrique et d'Asie nouvellement indépendants. Elle condamne le colonialisme sous toutes ses formes et consacre l'émergence du Tiers-monde sur la scène internationale, accélérant la revendication d'émancipation."
-        }
-      ],
-      "formules": []
-    },
-    {
-      "titre": "2. La voie pacifique et négociée : le modèle britannique et les réformes françaises",
-      "explication_complete": [
-        "La voie pacifique ou négociée caractérise principalement la décolonisation de l'Empire britannique en Afrique et en Asie du Sud. Fort d'une tradition pragmatique d'administration indirecte (Indirect Rule), le Royaume-Uni a souvent privilégié un transfert progressif du pouvoir aux élites locales formées à l'occidentale, afin de préserver ses intérêts économiques, culturels et stratégiques au sein du futur Commonwealth.",
-        "Dans l'Empire colonial français, la transition s'opère d'abord par le biais de réformes institutionnelles successives, de la Constitution de la IVe République créant l'Union française jusqu'à la loi-cadre Defferre de 1956. Cette loi instaure le suffrage universel et des exécutifs locaux autonomes en Afrique noire, ouvrant la voie à la Communauté française de 1958, puis aux indépendances négociées de 1960. Cependant, cette voie pacifique n'est pas exempte de compromis politiques profonds et de tensions sur la nature de la souveraineté acquise, souvent qualifiée d'indépendance sous tutelle néocoloniale."
-      ],
-      "encadres": [
-        {
-          "type": "METHODE",
-          "titre": "Analyser une voie pacifique de décolonisation",
-          "contenu": "Pour étudier une décolonisation négociée, il convient de mettre en évidence : 1. Le rôle des partis politiques locaux et des leaders nationalistes (ex. : Kwame Nkrumah, Léopold Sédar Senghor). 2. Les concessions progressives de la métropole. 3. Le maintien de liens institutionnels et économiques post-indépendance."
+          "titre": "Les quatre jalons de la décolonisation pacifique en Afrique noire française",
+          "contenu": "1) 1946 : Union française (abolition du travail forcé et de l'Indigénat) ; 2) 1956 : Loi-cadre Defferre (autonomie interne territoriale et suffrage universel) ; 3) Septembre 1958 : Référendum sur la Communauté (« Non » de la Guinée de Sékou Touré) ; 4) 1960 : Indépendances négociées avec accords de coopération (Sénégal, Côte d'Ivoire, Mali, Cameroun, Madagascar, etc.)."
         },
         {
           "type": "ATTENTION",
-          "titre": "Piège fréquent en dissertation",
-          "contenu": "Ne pas confondre 'pacifique' et 'sans heurts'. Même négociée, la décolonisation s'accompagne souvent de violences politiques internes, de luttes de succession ou de répression de manifestations nationalistes (ex. : les événements de janvier 1959 à Dakar)."
+          "titre": "« Pacifique » ne signifie pas « octroyée gratuitement »",
+          "contenu": "Évitez l'erreur de présenter la décolonisation négociée comme un simple « cadeau » des métropoles : au Ghana, Nkrumah a été emprisonné et a mené la campagne d'Action positive ; en AOF, les grandes grèves (Dakar-Niger 1947-1948), l'action parlementaire de Senghor et la pression du RDA ont contraint Paris à réformer puis à céder."
         }
       ],
       "formules": []
     },
     {
-      "titre": "3. La voie violente et armée : ruptures et guerres de libération nationale",
+      "titre": "II. La décolonisation violente ou armée : les guerres de libération nationale",
       "explication_complete": [
-        "Lorsque la métropole refuse obstinément toute négociation ou considère la colonie comme une extension intégrale de son territoire national, le recours à la lutte armée devient la seule option pour les mouvements nationalistes. Cette voie violente concerne particulièrement les colonies de peuplement ou les territoires géostratégiques majeurs.",
-        "L'exemple le plus emblématique de cette confrontation armée est la guerre d'Algérie (1954-1962), où la France affronte le Front de Libération Nationale (FLN) dans un conflit d'une extrême dureté, marqué par la guérilla, le terrorisme urbain et une crise institutionnelle majeure en métropole. De même, en Indochine, le Vietminh mène une guerre de longue haleine couronnée par la défaite française de Diên Biên Phu en 1954. En Afrique subsaharienne, l'intransigeance du Portugal face à ses colonies (Angola, Mozambique, Guinée-Bissau) conduit à de longues guerres de libération qui ruinent l'économie métropolitaine et provoquent la chute du régime autoritaire à Lisbonne en 1974."
+        "À l'opposé de la voie négociée, la décolonisation violente se traduit par de longues et meurtrières guerres de libération nationale opposant une armée coloniale moderne à des mouvements politico-militaires pratiquant la guérilla rurale ou urbaine. Cette forme tragique s'impose lorsque la puissance coloniale refuse obstinément de reconnaître le droit à l'indépendance, souvent pour trois raisons majeures : l'existence d'une forte communauté de colons européens attachés à leurs terres (colonies de peuplement), le caractère autoritaire ou nationaliste du régime métropolitain, ou l'imbrication du conflit dans la Guerre froide.",
+        "L'Empire français connaît deux guerres coloniales dévastatrices. En Indochine (1946-1954), le refus de Paris de reconnaître pleinement la République démocratique du Vietnam proclamée par Hô Chi Minh le 2 septembre 1945 déclenche huit ans d'une guerre meurtrière qui s'internationalise dès 1950 (aide chinoise et soviétique au Vietminh, financement américain à la France). Elle s'achève par la défaite retentissante du corps expéditionnaire français dans la cuvette de Diên Biên Phu (7 mai 1954) et les accords de Genève (juillet 1954). À peine quelques mois plus tard éclate la guerre d'Algérie (1er novembre 1954 – 19 mars 1962), archétype de la guerre de décolonisation dans une colonie de peuplement comptant près d'un million d'Européens (« Pieds-Noirs ») et considérée juridiquement comme trois départements français. L'insurrection lancée par le Front de libération nationale (FLN) provoque une guerre totale marquée par la bataille d'Alger, la torture, les attentats de l'OAS et la chute de la IVe République en 1958, avant que le général de Gaulle ne signe les accords d'Évian (18 mars 1962) consacrant l'indépendance de l'Algérie (5 juillet 1962) au prix de centaines de milliers de morts.",
+        "L'Empire britannique lui-même n'échappe pas à la violence lorsqu'il est confronté à une colonie de peuplement. Au Kenya, où les colons blancs occupent les riches terres agricoles des Hauts Plateaux (White Highlands), l'insurrection anticoloniale des Mau-Mau (1952-1956), issue principalement du peuple Kikuyu, entraîne une répression britannique féroce (état d'urgence, camps de détention, arrestation de Jomo Kenyatta) faisant plus de 10 000 morts africains avant que Londres ne finisse par négocier l'indépendance en décembre 1963. De même, en Malaisie (1948-1960), les Britanniques mènent une longue guerre contre-insurrectionnelle contre la guérilla communiste avant d'accorder l'indépendance à des nationalistes modérés (1957).",
+        "Enfin, le dernier grand empire colonial européen — celui du Portugal — connaît l'une des décolonisations les plus longues et les plus sanglantes d'Afrique. La dictature conservatrice d'António Salazar puis de Marcelo Caetano considère ses colonies africaines comme des « provinces d'outre-mer » inaliénables et rejette toute négociation. Dès le début des années 1960, la lutte armée s'embrase simultanément sur trois fronts : en Angola (MPLA d'Agostinho Neto, FNLA, UNITA dès 1961), en Guinée-Bissau et au Cap-Vert (PAIGC dirigé par le brillant théoricien et stratège Amílcar Cabral, assassiné à Conakry en janvier 1973) et au Mozambique (FRELIMO de Samora Machel dès 1964). L'enlisement militaire épuise le Portugal et provoque le 25 avril 1974 la « Révolution des Œillets » à Lisbonne : les jeunes officiers renversent la dictature et reconnaissent l'indépendance de la Guinée-Bissau (septembre 1974), du Mozambique, du Cap-Vert et de l'Angola (1975)."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "Le caractère radical de la lutte armée",
-          "contenu": "La décolonisation par la voie violente se solde généralement par une rupture totale, politique, diplomatique et militaire avec l'ancienne métropole, entraînant la mise en place de régimes souverains souvent ancrés à gauche ou non-alignés."
+          "titre": "Les quatre grands théâtres de décolonisation armée",
+          "contenu": "1) Indochine (1946-1954) : France vs Vietminh (Hô Chi Minh) -> Diên Biên Phu & Genève ; 2) Algérie (1954-1962) : France vs FLN -> accords d'Évian ; 3) Kenya (1952-1956) : Royaume-Uni vs insurrection Mau-Mau -> indépendance en 1963 ; 4) Colonies portugaises (1961-1974) : Portugal vs PAIGC (Amílcar Cabral), MPLA et FRELIMO -> Révolution des Œillets (1974)."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Une figure proche du Sénégal : Amílcar Cabral et le PAIGC",
+          "contenu": "En Guinée-Bissau voisine du Sénégal (qui a accueilli de nombreux réfugiés en Casamance), Amílcar Cabral (1924-1973) a fondé le PAIGC et combiné guérilla armée, éducation dans les zones libérées et offensive diplomatique à l'ONU, réussissant à libérer les deux tiers du territoire avant même la chute de la dictature portugaise."
         }
       ],
       "formules": []
     },
     {
-      "titre": "4. Conséquences politiques et géopolitiques des voies de décolonisation",
+      "titre": "III. Les décolonisations hybrides, bâclées ou tardives : du chaos congolais à l'Afrique australe",
       "explication_complete": [
-        "Le choix de la voie d'émancipation laisse des empreintes durables sur les structures politiques des nouveaux États. Les pays issus d'une décolonisation pacifique héritent souvent d'institutions de type libéral inspirées du modèle occidental, mais se heurtent rapidement à des crises d'instabilité, à la persistance d'une forte influence extérieure (néocolonialisme) et à des tensions ethniques ou régionales exacerbées par le tracé arbitraire des frontières coloniales.",
-        "À l'inverse, les États nés d'une lutte armée prolongée se dotent généralement d'un État fort, centralisé, souvent dirigé par un parti unique issu du mouvement de libération. Cette militarisation de la vie politique procure une cohésion nationale initiale forgée dans la souffrance de la guerre, mais peut également déboucher sur des régimes autoritaires ou des dictatures militaires. Dans tous les cas, le défi majeur commun à l'ensemble de ces nations demeure la construction d'un État-nation unifié capable de surmonter les traumatismes de la domination coloniale."
+        "Entre le modèle négocié réussi et la guerre de libération prolongée existent des formes intermédiaires, hybrides ou dramatiquement bâclées. Le cas le plus emblématique est celui du Congo belge (actuelle République démocratique du Congo). Pendant des décennies, la Belgique pratique un paternalisme autoritaire strict qui développe certes les infrastructures minières (cuivre du Katanga, diamants du Kasaï) et l'enseignement primaire, mais interdit toute vie politique et bloque l'accès des Congolais à l'enseignement supérieur et aux postes d'encadrement : en 1960, le pays compte moins de trente diplômés universitaires et aucun officier africain dans la Force publique. Après les violentes émeutes de Léopoldville en janvier 1959, Bruxelles panique et, voulant éviter une guerre à l'algérienne, accorde brutalement une indépendance non préparée le 30 juin 1960 lors de la Table ronde de Bruxelles.",
+        "Les conséquences de cette décolonisation précipitée sont catastrophiques. Dès les premiers jours de juillet 1960, la Force publique se mutine, les ressortissants européens fuient, l'armée belge intervient unilatéralement et la riche province minière du Katanga (soutenue par des intérêts miniers occidentaux) proclame sa sécession sous la conduite de Moïse Tshombe. Le Premier ministre nationaliste Patrice Lumumba, qui avait prononcé le 30 juin 1960 un discours vibrant dénonçant les humiliations coloniales devant le roi Baudouin, appelle l'ONU puis l'URSS à l'aide. Pris dans les engrenages de la Guerre froide et des rivalités internes, Lumumba est destitué, arrêté puis assassiné au Katanga le 17 janvier 1961. La crise congolaise (1960-1965) débouche finalement sur la longue dictature pro-occidentale du général Mobutu Sese Seko.",
+        "Une autre forme mixte s'observe au Maghreb sous protectorat français : la Tunisie (dirigée par Habib Bourguiba et le Néo-Destour) et le Maroc (autour du sultan Mohammed V et du parti de l'Istiqlal) connaissent d'abord une phase de répression, d'exil et de guérilla urbaine et rurale (fellaghas, 1952-1955), avant que la France — désireuse de concentrer ses forces sur la guerre d'Algérie — ne choisisse la négociation rapide, accordant l'indépendance au Maroc (2 mars 1956) et à la Tunisie (20 mars 1956).",
+        "Enfin, l'Afrique australe connaît les décolonisations les plus tardives du continent, liées à la présence de minorités blanches déterminées à maintenir leur domination raciale. En Rhodésie du Sud, le Premier ministre blanc Ian Smith proclame unilatéralement l'indépendance en 1965 pour empêcher le gouvernement de la majorité noire ; il faut une longue guérilla (ZANU de Robert Mugabe et ZAPU de Joshua Nkomo) et les accords de Lancaster House pour que le pays devienne le Zimbabwe indépendant en avril 1980. Quant au Sud-Ouest africain (Namibie), occupé illégalement par l'Afrique du Sud, il n'accède à l'indépendance qu'en mars 1990 après la lutte de la SWAPO de Sam Nujoma, prélude à l'abolition définitive du régime d'Apartheid en Afrique du Sud et à l'élection de Nelson Mandela en 1994."
       ],
       "encadres": [
         {
+          "type": "ATTENTION",
+          "titre": "Ne pas confondre décolonisation rapide et décolonisation réussie",
+          "contenu": "L'exemple du Congo belge en 1960 démontre qu'une indépendance accordée sans guerre coloniale préalable peut néanmoins sombrer dans la violence extrême lorsqu'elle est improvisée sans formation de cadres nationaux et immédiatement instrumentalisée par les puissances étrangères (Guerre froide et intérêts miniers au Katanga)."
+        },
+        {
+          "type": "METHODE",
+          "titre": "Classer les cas hybrides dans une copie",
+          "contenu": "Si un sujet porte sur « les formes de la décolonisation », un plan en trois parties ou une sous-partie dédiée aux cas intermédiaires (Maroc/Tunisie mêlant pression armée et négociation ; Congo belge mêlant indépendance octroyée et guerre civile post-indépendance) valorise immédiatement votre copie par sa finesse d'analyse."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "IV. Facteurs explicatifs de la diversité des formes et bilans des indépendances",
+      "explication_complete": [
+        "Comment expliquer que la décolonisation ait été pacifique au Sénégal ou au Ghana, mais sanglante en Algérie, en Indochine ou en Angola ? Les historiens mettent en évidence quatre facteurs déterminants qui se combinent selon les territoires. Premièrement, la nature de la colonie : dans les colonies d'exploitation à faible peuplement européen (AOF, Gold Coast, Nigeria), la métropole n'a pas à affronter la résistance d'une puissante minorité de colons, ce qui facilite la négociation ; dans les colonies de peuplement (Algérie, Kenya, Rhodésie), les colons refusent de perdre leurs privilèges fonciers et politiques et poussent à l'épreuve de force.",
+        "Deuxièmement, la tradition politique et la nature du régime métropolitain jouent un rôle majeur. Le pragmatisme libéral britannique (préférence pour le self-government et la préservation commerciale via le Commonwealth) contraste avec la tradition centralisatrice et assimilationniste française (mythe de la « République une et indivisible » qui rend la séparation douloureuse en Indochine et en Algérie) et plus encore avec l'intransigeance idéologique d'une dictature fascisante comme le Portugal de Salazar. Troisièmement, l'orientation des leaders et partis nationalistes influe sur la méthode : les élites modérées ou adeptes de la non-violence (Gandhi, Senghor, Houphouët-Boigny, Nkrumah) privilégient l'action constitutionnelle et la négociation, tandis que les mouvements révolutionnaires ou acculés par la répression (Vietminh d'Hô Chi Minh, FLN algérien, PAIGC d'Amílcar Cabral) s'engagent dans la lutte armée.",
+        "Quatrièmement, l'interférence de la Guerre froide durcit considérablement certains conflits : dès qu'un mouvement indépendantiste est d'inspiration marxiste ou soutenu par l'URSS et la Chine (Indochine, Angola, Mozambique), le conflit colonial se transforme en front chaud de la rivalité Est-Ouest, prolongeant la violence. À l'inverse, lorsque les métropoles craignent que la poursuite d'une guerre ne radicalise les colonisés vers le communisme, elles accélèrent la négociation avec les dirigeants modérés.",
+        "Quel bilan tirer de ces différentes formes de décolonisation ? Quelle que soit la voie empruntée, la décolonisation représente une immense conquête de dignité et de souveraineté politique pour les peuples d'Asie et d'Afrique, qui deviennent majoritaires à l'ONU et créent leurs propres organisations régionales (comme l'Organisation de l'Unité africaine, OUA, fondée à Addis-Abeba le 25 mai 1963). Toutefois, les deux voies laissent des défis durables : les guerres de libération ont laissé des pays dévastés, meurtris par des centaines de milliers de morts et parfois enclins à des régimes militaires ou à parti unique ; quant aux décolonisations négociées, si elles ont préservé les vies humaines et les infrastructures, elles ont souvent débouché sur le maintien d'une forte dépendance économique, monétaire et culturelle envers l'ancienne métropole — ce que Kwame Nkrumah dénonce dès 1965 sous le nom de « néocolonialisme » — ainsi que sur la balkanisation de l'Afrique dans des frontières coloniales artificielles."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Les 4 facteurs déterminant la forme de la décolonisation",
+          "contenu": "1) Type de colonie : exploitation (souvent négociée) vs peuplement européen (souvent violente) ; 2) Régime et doctrine de la métropole : pragmatisme britannique vs assimilation française vs dictature portugaise ; 3) Stratégie des mouvements nationalistes : modérés/légalistes vs révolutionnaires ; 4) Poids de la Guerre froide (internationalisation des conflits)."
+        },
+        {
           "type": "EXEMPLE_RESOLU",
-          "titre": "La trajectoire contrastée du Sénégal et de l'Algérie",
-          "contenu": "Le Sénégal accède à l'indépendance en 1960 par la négociation au sein de la Communauté française, maintenant un multipartisme et des liens étroits avec Paris. L'Algérie, après une guerre d'indépendance totale (1954-1962), accède à la souveraineté par la force, instaurant un État centralisé dirigé par le FLN et un socialisme autogestionnaire."
+          "titre": "Définir le néocolonialisme selon Kwame Nkrumah (1965)",
+          "contenu": "Dans son ouvrage Le Néocolonialisme, dernier stade de l'impérialisme (1965), le président ghanéen Kwame Nkrumah définit le néocolonialisme comme la situation d'un État officiellement indépendant et souverain sur le plan politique, mais dont l'économie et la politique restent de fait dirigées de l'extérieur par l'ancienne métropole ou les firmes multinationales."
         }
       ],
       "formules": []
@@ -92,159 +149,298 @@
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Définition et distinction des concepts de décolonisation",
-      "enonce": "Définissez les notions de décolonisation pacifique et de décolonisation violente. Donnez pour chacune un exemple précis pris en Afrique de l'Ouest ou en Afrique du Nord.",
+      "titre": "Typologie des formes de décolonisation par pays",
+      "enonce": "Pour chacun des six pays suivants — Ghana, Algérie, Sénégal, Angola, Congo belge (RDC), Tunisie — indiquez la date d'indépendance, l'ancienne métropole, le leader ou mouvement principal et la forme de décolonisation (pacifique, violente ou hybride/bâclée).",
       "corrige_etapes": [
-        "Étape 1 : Définir la décolonisation pacifique comme un processus de transfert négocié de la souveraineté politique de la métropole vers les autorités locales par le biais de réformes et de traités.",
-        "Étape 2 : Donner l'exemple du Sénégal ou des territoires de l'AOF ayant transité par la loi-cadre de 1956 et les accords de transfert de compétences de 1960.",
-        "Étape 3 : Définir la décolonisation violente comme un processus d'émancipation arraché par la lutte armée, la guérilla et l'affrontement militaire direct contre la puissance coloniale.",
-        "Étape 4 : Donner l'exemple de l'Algérie face à la France ou de l'Angola face au Portugal."
+        "1. Ghana (ex-Gold Coast) : 6 mars 1957 | Royaume-Uni | Kwame Nkrumah (CPP) | Pacifique / négociée.",
+        "2. Algérie : 5 juillet 1962 (accords d'Évian le 18 mars 1962) | France | FLN | Violente (guerre de libération 1954-1962).",
+        "3. Sénégal : 20 juin 1960 (dans la Fédération du Mali, puis séparation le 20 août 1960 ; accords signés le 4 avril 1960) | France | Léopold Sédar Senghor & Mamadou Dia | Pacifique / négociée.",
+        "4. Angola : 11 novembre 1975 | Portugal | MPLA (Agostinho Neto), FNLA, UNITA | Violente (guerre de libération 1961-1974).",
+        "5. Congo belge (RDC) : 30 juin 1960 | Belgique | Patrice Lumumba (MNC) | Bâclée / précipitée, suivie d'une violente crise post-indépendance (sécession du Katanga).",
+        "6. Tunisie : 20 mars 1956 | France | Habib Bourguiba (Néo-Destour) | Hybride (tensions armées/fellaghas puis négociation rapide)."
       ],
       "necessite_schema": false
     },
     {
       "numero": 2,
-      "type": "Approfondissement",
-      "titre": "Les facteurs explicatifs des deux voies d'émancipation",
-      "enonce": "Pourquoi certaines colonies ont-elles pu accéder à l'indépendance par la voie des urnes et de la négociation tandis que d'autres ont dû mener une guerre de libération de longue haleine ? Analysez les causes structurelles de cette divergence.",
+      "type": "Application",
+      "titre": "Comparer la décolonisation britannique et française en Afrique noire",
+      "enonce": "Relevez deux similitudes et deux différences majeures entre la politique de décolonisation du Royaume-Uni et celle de la France en Afrique subsaharienne entre 1945 et 1960.",
       "corrige_etapes": [
-        "Étape 1 : Analyser la nature de la colonisation : la présence ou non de colonies de peuplement (forte minorité européenne attachée à ses privilèges) rendant le compromis impossible (cas de l'Algérie ou du Kenya).",
-        "Étape 2 : Examiner l'attitude de la puissance coloniale : le pragmatisme britannique face à l'intransigeance portugaise ou française (jusqu'en 1958).",
-        "Étape 3 : Souligner le niveau d'organisation et la radicalité des mouvements nationalistes locaux ainsi que l'influence du contexte géopolitique (guerre froide)."
+        "Similitude 1 : Dans les deux empires en Afrique noire (hors Kenya), l'indépendance s'est globalement effectuée par la voie négociée et constitutionnelle grâce à la pression des partis nationalistes.",
+        "Similitude 2 : Londres (Commonwealth) comme Paris (accords de coopération et zone franc) ont cherché à préserver leurs liens économiques, diplomatiques et culturels avec leurs anciennes colonies.",
+        "Différence 1 : Le Royaume-Uni applique l'Indirect Rule et accepte tôt l'idée de self-government puis d'indépendance (Ghana dès 1957), tandis que la France tente d'abord l'assimilation et l'intégration dans un ensemble unique (Union française 1946, Communauté 1958) avant d'accepter les indépendances en 1960.",
+        "Différence 2 : La France a accordé l'indépendance de manière groupée en 1960 (après la balkanisation de l'AOF et de l'AEF par la Loi-cadre de 1956), alors que le Royaume-Uni a échelonné les indépendances pays par pays de 1957 (Ghana) à 1964-1968 (et 1980 pour le Zimbabwe)."
       ],
       "necessite_schema": false
     },
     {
       "numero": 3,
-      "type": "Sujet_Examen",
-      "titre": "Dissertation historique : Les formes de la décolonisation",
-      "enonce": "Sujet : Dans quelle mesure les voies de la décolonisation ont-elles conditionné l'avenir politique des nouveaux États souverains d'Afrique et d'Asie ?",
+      "type": "Approfondissement",
+      "titre": "Pourquoi certaines colonies ont-elles dû recourir à la lutte armée ?",
+      "enonce": "En vous appuyant sur les exemples de l'Algérie, de l'Indochine et des colonies portugaises, expliquez les principaux facteurs qui ont empêché une décolonisation pacifique et imposé la guerre de libération nationale.",
       "corrige_etapes": [
-        "Étape 1 : Introduction comprenant une accroche historique sur la fin des empires, la définition des termes (décolonisation pacifique vs violente), la problématique (impact sur l'avenir politique) et l'annonce du plan.",
-        "Étape 2 : Premier axe : Les décolonisations négociées et leurs héritages institutionnels libéraux mais marqués par le néocolonialisme et l'instabilité politique.",
-        "Étape 3 : Second axe : Les décolonisations violentes et l'émergence d'États forts, militarisés ou autoritaires, fondés sur une légitimité de guerre.",
-        "Étape 4 : Bilan et conclusion synthétique rappelant que si la forme de l'accès à l'indépendance pèse lourdement, les défis du développement et de l'unité nationale restent universels."
+        "1. Le poids des colons européens dans les colonies de peuplement : en Algérie (près d'un million de Pieds-Noirs) comme au Kenya ou en Rhodésie, la minorité européenne bloque toute réforme égalitaire et refuse de céder le pouvoir à la majorité autochtone.",
+        "2. L'intransigeance politique ou idéologique de la métropole : la dictature portugaise de Salazar/Caetano refuse tout dialogue jusqu'en 1974 ; la IVe République française, instable, s'accroche au mythe de l'Algérie française et de l'Union française.",
+        "3. L'enjeu idéologique de la Guerre froide : en Indochine (Vietminh communiste d'Hô Chi Minh) ou en Angola (MPLA marxiste), l'opposition Est-Ouest transforme la lutte anticoloniale en guerre idéologique financée de l'extérieur."
       ],
       "necessite_schema": false
     },
     {
       "numero": 4,
-      "type": "Application",
-      "titre": "Étude de cas : Le rôle de la loi-cadre Defferre de 1956",
-      "enonce": "Expliquez comment la loi-cadre de 1956 a préparé l'Afrique noire francophone à l'indépendance en instaurant une voie pacifique et institutionnelle.",
+      "type": "Approfondissement",
+      "titre": "La crise congolaise de 1960 : un contre-modèle de décolonisation",
+      "enonce": "Analysez les raisons pour lesquelles l'indépendance du Congo belge (30 juin 1960), pourtant accordée sans guerre coloniale préalable, a immédiatement plongé le pays dans une tragédie politique et internationale.",
       "corrige_etapes": [
-        "Étape 1 : Présenter le contexte de 1956 : montée des revendications nationalistes et nécessité pour la France d'éviter un embrasement de type indochinois ou algérien en Afrique subsaharienne.",
-        "Étape 2 : Exposer les dispositions principales de la loi : instauration du suffrage universel, création de conseils de gouvernement locaux dotés d'une large autonomie.",
-        "Étape 3 : Montrer les conséquences : responsabilisation des élites politiques africaines locales (ex. : Léopold Sédar Senghor, Houphouët-Boigny) et transition inéluctable vers les indépendances de 1960."
+        "1. Une impréparation coloniale volontaire : le paternalisme belge a interdit les partis politiques jusqu'en 1958 et bloqué la formation de cadres supérieurs et d'officiers congolais.",
+        "2. Une précipitation brutale : après les émeutes de Léopoldville (janvier 1959), Bruxelles accorde l'indépendance en six mois (Table ronde de janvier 1960 -> 30 juin 1960) sans transition administrative.",
+        "3. Les ingérences étrangères et minières : dès juillet 1960, la sécession du Katanga (cuivre) soutenue par des intérêts occidentaux et la rivalité USA-URSS conduisent à l'élimination tragique du Premier ministre Patrice Lumumba (17 janvier 1961)."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "Dissertation type BAC Sénégal : Voie pacifique et voie violente dans la décolonisation",
+      "enonce": "Sujet de dissertation (BAC L/S Sénégal) : « Si la décolonisation a partout abouti à la souveraineté politique, elle a emprunté des voies très contrastées, de la négociation pacifique à la guerre de libération nationale. » Expliquez cette diversité des formes de la décolonisation et dégagez-en les conséquences.",
+      "corrige_etapes": [
+        "PROBLÉMATIQUE : Quels facteurs expliquent la coexistence de formes pacifiques, violentes et hybrides dans le processus de décolonisation entre 1945 et 1975, et quel héritage ces différentes transitions ont-elles laissé aux nouveaux États ?",
+        "INTRODUCTION RÉDIGÉE : Entre 1945 et 1975, la carte politique de l'Asie et de l'Afrique est entièrement redessinée par la disparition des grands empires coloniaux européens. Si l'aspiration à la liberté et à la dignité est commune à tous les peuples colonisés, les modalités concrètes d'accession à l'indépendance varient considérablement d'un territoire à l'autre : ici négociées autour d'une table comme au Ghana ou au Sénégal, là arrachées au prix de guerres sanglantes comme en Indochine, en Algérie ou en Guinée-Bissau, ailleurs encore précipitées dans le chaos comme au Congo belge. Dès lors, comment expliquer cette diversité des formes de la décolonisation et quelles en ont été les conséquences pour les jeunes nations ? Nous présenterons d'abord la typologie des formes de décolonisation, avant d'analyser les facteurs qui expliquent ces trajectoires divergentes, puis d'évaluer leur bilan politique et économique.",
+        "PLAN DÉTAILLÉ — I. Des modalités contrastées d'accession à l'indépendance. A) La voie pacifique et constitutionnelle : pragmatisme britannique (Inde 1947, Ghana de Nkrumah 1957, Nigeria 1960) et évolution progressive de l'Afrique noire française (Union française 1946, Loi-cadre 1956, Communauté 1958 et vague de 1960 avec le Sénégal). B) La voie violente et armée : guerres de libération nationale en Indochine (1946-1954), en Algérie (FLN, 1954-1962), au Kenya (Mau-Mau) et dans les colonies portugaises (PAIGC d'Amílcar Cabral, MPLA, FRELIMO jusqu'en 1974-1975). C) Les formes hybrides, bâclées ou tardives : Maroc et Tunisie (1956), indépendance précipitée du Congo belge (1960, drame Lumumba) et libérations tardives d'Afrique australe (Zimbabwe 1980, Namibie 1990).",
+        "PLAN DÉTAILLÉ — II. Les facteurs explicatifs de cette diversité. A) Le type de colonie : opposition entre colonies d'exploitation (peu de colons, négociation plus aisée) et colonies de peuplement (résistance farouche des colons en Algérie, au Kenya, en Rhodésie). B) L'attitude et le régime de la métropole : pragmatisme britannique (Indirect Rule) vs centralisme assimilationniste français vs dictature intransigeante de Salazar au Portugal. C) La nature des mouvements nationalistes et le poids de la Guerre froide : stratégies non-violentes ou légalistes (Gandhi, Senghor) face aux mouvements révolutionnaires marxistes ou radicalisés, souvent amplifiés par les ingérences Est-Ouest.",
+        "PLAN DÉTAILLÉ — III. Des conséquences contrastées mais des défis communs pour les nouveaux États. A) Les séquelles des décolonisations violentes ou bâclées : lourds bilans humains, économies détruites, guerres civiles post-indépendance (Congo, Angola). B) Les ambiguïtés des décolonisations négociées : stabilité initiale et infrastructures préservées, mais maintien de liens de dépendance économique et monétaire dénoncés comme « néocolonialisme » par Kwame Nkrumah (1965) et balkanisation dans des frontières coloniales artificielles. C) Une conquête commune majeure : souveraineté internationale, entrée à l'ONU et création de l'OUA (1963).",
+        "CONCLUSION RÉDIGÉE : En définitive, la diversité des formes de la décolonisation reflète la rencontre entre la nature de chaque territoire colonisé, la rigidité ou le réalisme de la métropole et les tensions de la Guerre froide. Qu'elles aient été obtenues par la négociation ou par les armes, les indépendances ont mis fin à la domination juridique coloniale et permis l'affirmation souveraine du Tiers-Monde. Toutefois, les fragilités économiques, les frontières héritées et les rapports de force internationaux inégaux ont ouvert, au lendemain des indépendances, le long combat pour le développement et la véritable souveraineté économique."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Commentaire de texte historique type BAC Sénégal : Le discours d'indépendance de Patrice Lumumba (30 juin 1960)",
+      "enonce": "Extrait : « Car cette indépendance du Congo, si elle est proclamée aujourd'hui dans l'entente avec la Belgique, pays ami avec qui nous traitons d'égal à égal, nul Congolais digne de ce nom ne pourra jamais oublier cependant que c'est par la lutte qu'elle a été conquise, une lutte de tous les jours, une lutte ardente et idéaliste, une lutte dans laquelle nous n'avons ménagé ni nos forces, ni nos privations, ni nos souffrances, ni notre sang. [...] Nous avons connu le travail harassant, exigé en échange de salaires qui ne nous permettaient ni de manger à notre faim, ni de nous vêtir [...]. Nous avons connu les ironies, les insultes, les coups que nous devions subir matin, midi et soir, parce que nous étions des nègres. » (Patrice Lumumba, Premier ministre du Congo, Discours prononcé à Léopoldville le 30 juin 1960 en présence du roi Baudouin de Belgique). Consigne : Présentez l'auteur et le contexte particulier de ce discours, analysez la manière dont Lumumba réfute l'idée d'une indépendance simplement « octroyée », puis expliquez les conséquences tragiques de la décolonisation bâclée du Congo.",
+      "corrige_etapes": [
+        "1. PRÉSENTATION ET CONTEXTE : Nature : discours politique officiel de proclamation d'indépendance. Auteur : Patrice Lumumba (1925-1961), leader nationaliste du Mouvement national congolais (MNC) et premier Premier ministre du Congo indépendant. Date et lieu : 30 juin 1960 à Léopoldville (Kinshasa). Contexte : juste avant Lumumba, le roi des Belges Baudouin venait de prononcer un discours paternaliste vantant l'« œuvre civilisatrice » de la Belgique ; la réponse improvisée et ferme de Lumumba provoque la stupeur des autorités belges.",
+        "2. ANALYSE DU CONTENU — RÉFUTATION DE L'INDÉPENDANCE OCTROYÉE : a) Tout en affirmant la volonté de traiter « d'égal à égal » avec la Belgique, Lumumba rejette le mythe d'un cadeau colonial : « c'est par la lutte qu'elle a été conquise » ; b) Dénonciation sans fard du bilan réel du système colonial belge : exploitation économique (« travail harassant », salaires de misère), violence physique et racisme quotidien (« coups », « parce que nous étions des nègres ») ; c) Affirmation de la dignité recouvrée : le discours exprime la fierté d'une indépendance véritablement souveraine, refusant toute tutelle néocoloniale.",
+        "3. PORTÉE ET CONSÉQUENCES TRAGIQUES : Ce discours fait de Patrice Lumumba l'une des figures les plus emblématiques du panafricanisme et de l'anticolonialisme. Mais dans un Congo totalement impréparé par le paternalisme belge (absence de cadres et d'officiers congolais), la rupture immédiate avec Bruxelles, la sécession minière du Katanga (juillet 1960) et les intrigues de la Guerre froide aboutissent au renversement puis à l'assassinat de Lumumba le 17 janvier 1961, illustrant les dangers tragiques d'une décolonisation précipitée."
       ],
       "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "Quel événement international de 1955 consacre la condamnation du colonialisme par les pays d'Asie et d'Afrique ?",
+      "question": "Quelle politique britannique facilite la décolonisation négociée dans de nombreuses colonies d'exploitation ?",
       "options": [
-        "La Conférence de San Francisco",
-        "La Conférence de Bandung",
-        "Les Accords de Genève",
-        "Le Congrès de Brazzaville"
+        "L'assimilation centralisée",
+        "L'Indirect Rule et le principe du self-government",
+        "La province d'outre-mer inaliénable",
+        "Le Code de l'Indigénat"
       ],
       "correctIndex": 1,
-      "explanation": "La Conférence de Bandung en Indonésie (1955) rassemble les pays du Tiers-monde nouvellement indépendants et pose les bases de l'anticolonialisme militant."
+      "explanation": "L'administration indirecte (Indirect Rule) et la tradition du self-government ont permis à Londres de négocier des transitions graduelles tout en préservant le Commonwealth."
     },
     {
-      "question": "Quelle loi française de 1956 a introduit l'autonomie interne et le suffrage universel dans les territoires d'Afrique noire ?",
+      "question": "Quelle loi française de juin 1956 accorde l'autonomie interne aux territoires d'Afrique noire tout en fragmentant les fédérations d'AOF et d'AEF ?",
       "options": [
         "La loi Lamine Guèye",
-        "La loi-cadre Defferre",
+        "La Loi-cadre Defferre",
         "Les accords d'Évian",
-        "La Constitution de la IVe République"
+        "La loi sur l'Union française"
       ],
       "correctIndex": 1,
-      "explanation": "La loi-cadre Defferre de juin 1956 a considérablement élargi l'autonomie des territoires d'outre-mer en Afrique."
+      "explanation": "La Loi-cadre Defferre (23 juin 1956) institue le suffrage universel et des conseils de gouvernement locaux dans chaque territoire, ce qui affaiblit les fédérations d'AOF et d'AEF."
     },
     {
-      "question": "Quel pays européen a mené de longues guerres coloniales en Angola et au Mozambique avant de céder l'indépendance en 1975 ?",
+      "question": "Quel dirigeant africain appelle à voter « Non » au référendum du 28 septembre 1958, conduisant la Guinée à l'indépendance immédiate ?",
       "options": [
-        "La Grande-Bretagne",
-        "La France",
-        "Le Portugal",
-        "La Belgique"
+        "Félix Houphouët-Boigny",
+        "Léopold Sédar Senghor",
+        "Ahmed Sékou Touré",
+        "Modibo Keïta"
       ],
       "correctIndex": 2,
-      "explanation": "Le Portugal de l'Estado Novo a refusé toute décolonisation jusqu'à la Révolution des Œillets de 1974, entraînant de longues guerres de libération."
+      "explanation": "Ahmed Sékou Touré fait campagne pour le « Non » en Guinée, qui devient indépendante dès le 2 octobre 1958."
     },
     {
-      "question": "Quel est le principal trait caractéristique d'une décolonisation par la voie armée ?",
+      "question": "Pourquoi appelle-t-on l'année 1960 « l'année de l'Afrique » ?",
       "options": [
-        "Le transfert pacifique du pouvoir par voie législative",
-        "La rupture totale et violente avec la métropole après un conflit prolongé",
-        "Le maintien systématique au sein du Commonwealth",
-        "L'absence totale de mouvements nationalistes"
+        "Parce que toute l'Afrique est entièrement décolonisée en 1960",
+        "Parce que 17 pays africains, dont 14 anciennes colonies françaises, accèdent à l'indépendance cette année-là",
+        "Parce que l'OUA est créée en 1960",
+        "Parce que la guerre d'Algérie s'achève en 1960"
       ],
       "correctIndex": 1,
-      "explanation": "La décolonisation violente se caractérise par la lutte armée menée par les nationalistes contre le refus de la métropole, menant à une rupture profonde."
+      "explanation": "En 1960, 17 États africains deviennent indépendants (dont le Sénégal, la Côte d'Ivoire, le Mali, le Cameroun, le Nigeria, le Congo belge), faisant basculer la majorité à l'ONU."
     },
     {
-      "question": "Quelle superpuissance a soutenu de manière constante les mouvements de libération nationale au nom de l'anti-impérialisme ?",
+      "question": "Quels accords signés le 18 mars 1962 mettent fin à la guerre d'Algérie ?",
       "options": [
-        "Les États-Unis",
-        "L'URSS",
-        "Le Royaume-Uni",
-        "La France"
+        "Les accords de Genève",
+        "Les accords d'Évian",
+        "Les accords de Lancaster House",
+        "Les accords de Brazzaville"
       ],
       "correctIndex": 1,
-      "explanation": "L'URSS a activement soutenu les luttes armées et les mouvements indépendantistes à travers le monde pour contrer l'influence des puissances capitalistes occidentales."
+      "explanation": "Signés entre le gouvernement français et le GPRA (FLN), les accords d'Évian instaurent le cessez-le-feu le 19 mars 1962 et ouvrent la voie à l'indépendance algérienne."
     },
     {
-      "question": "Quel fut le statut politique de l'Algérie pour la France, expliquant l'intensité de la guerre d'indépendance ?",
+      "question": "Quel mouvement insurrectionnel anticolonial affronte les Britanniques au Kenya entre 1952 et 1956 ?",
       "options": [
-        "Un protectorat simple",
-        "Un mandat de la Société des Nations",
-        "Une colonie de peuplement intégrée en départements français",
-        "Un territoire sous tutelle de l'ONU"
+        "Le Vietminh",
+        "Les Mau-Mau",
+        "Le PAIGC",
+        "La SWAPO"
+      ],
+      "correctIndex": 1,
+      "explanation": "L'insurrection des Mau-Mau, portée principalement par des paysans Kikuyu spoliés de leurs terres, fait face à une dure répression britannique avant l'indépendance du Kenya en 1963."
+    },
+    {
+      "question": "Quel leader révolutionnaire fonde et dirige le PAIGC dans la lutte armée contre le Portugal en Guinée-Bissau et au Cap-Vert ?",
+      "options": [
+        "Agostinho Neto",
+        "Amílcar Cabral",
+        "Samora Machel",
+        "Robert Mugabe"
+      ],
+      "correctIndex": 1,
+      "explanation": "Amílcar Cabral dirige le PAIGC (Parti africain pour l'indépendance de la Guinée et du Cap-Vert) jusqu'à son assassinat en janvier 1973."
+    },
+    {
+      "question": "Pourquoi la décolonisation du Congo belge (30 juin 1960) tourne-t-elle rapidement à la guerre civile ?",
+      "options": [
+        "Parce que la guerre contre la Belgique avait duré 15 ans",
+        "En raison d'une impréparation totale de la Belgique, de la sécession minière du Katanga et des ingérences de la Guerre froide",
+        "Parce que le Congo avait refusé d'entrer à l'ONU",
+        "Parce que le Portugal a envahi Léopoldville"
+      ],
+      "correctIndex": 1,
+      "explanation": "L'absence de cadres formés, la précipitation belge, la sécession du riche Katanga et l'hostilité occidentale envers Patrice Lumumba plongent le Congo dans une crise grave."
+    },
+    {
+      "question": "En quelle année le Maroc et la Tunisie obtiennent-ils leur indépendance de la France ?",
+      "options": [
+        "1954",
+        "1956",
+        "1960",
+        "1962"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le Maroc devient indépendant le 2 mars 1956 et la Tunisie le 20 mars 1956 après des négociations accélérées par la guerre d'Algérie."
+    },
+    {
+      "question": "Lequel de ces facteurs favorise le plus souvent une décolonisation violente ?",
+      "options": [
+        "L'absence de colons européens sur le territoire",
+        "La présence d'une importante minorité de colons européens (colonie de peuplement)",
+        "L'existence d'une tradition d'autonomie interne",
+        "L'adhésion au Commonwealth"
+      ],
+      "correctIndex": 1,
+      "explanation": "Dans les colonies de peuplement (Algérie, Kenya, Rhodésie), la résistance des colons attachés à leurs terres et privilèges bloque la négociation et conduit à la lutte armée."
+    },
+    {
+      "question": "Quel dirigeant africain théorise et dénonce le « néocolonialisme » dans un ouvrage célèbre paru en 1965 ?",
+      "options": [
+        "Félix Houphouët-Boigny",
+        "Kwame Nkrumah",
+        "Moïse Tshombe",
+        "Ian Smith"
+      ],
+      "correctIndex": 1,
+      "explanation": "Dans Le Néocolonialisme, dernier stade de l'impérialisme (1965), le président ghanéen Kwame Nkrumah dénonce la persistance de la domination économique après l'indépendance politique."
+    },
+    {
+      "question": "En quelle année est fondée l'Organisation de l'Unité africaine (OUA) à Addis-Abeba ?",
+      "options": [
+        "1955",
+        "1960",
+        "1963",
+        "1975"
       ],
       "correctIndex": 2,
-      "explanation": "L'Algérie était divisée en départements français et comptait plus d'un million de colons européens, ce qui rendait toute négociation d'indépendance extrêmement conflictuelle."
+      "explanation": "L'OUA est créée le 25 mai 1963 à Addis-Abeba (Éthiopie) par 32 États africains indépendants pour promouvoir l'unité continentale et achever la libération de l'Afrique."
     }
   ],
   "fiche_memo": [
-    "La décolonisation s'accélère après 1945 en raison de l'affaiblissement des puissances européennes, de l'action de l'ONU et de la montée des nationalismes.",
-    "La voie pacifique (modèle britannique et réformes françaises comme la loi-cadre de 1956) privilégie la négociation et le transfert progressif du pouvoir.",
-    "La voie violente (Algérie, Indochine, colonies portugaises) est le résultat de l'intransigeance des métropoles et du refus des colonies de peuplement de céder leurs privilèges.",
-    "La Conférence de Bandung (1955) marque l'affirmation politique du Tiers-monde sur la scène internationale contre le colonialisme.",
-    "Les conséquences politiques diffèrent : les indépendances négociées conservent souvent des liens étroits (néocolonialisme), tandis que les luttes armées forgent des États centralisés et autoritaires.",
-    "Le choix de la voie d'émancipation conditionne durablement la stabilité institutionnelle et géopolitique des jeunes nations souveraines."
+    "Voie pacifique / négociée : transfert progressif par réformes et accords (ex. Ghana 1957 avec Nkrumah, Afrique noire française 1946 -> Loi-cadre 1956 -> Communauté 1958 -> indépendances 1960 dont le Sénégal).",
+    "Cas guinéen (1958) : seul territoire votant « Non » au référendum du 28 septembre 1958 (Sékou Touré) -> indépendance immédiate le 2 octobre 1958 dans la rupture avec Paris.",
+    "Voie violente / armée : guerres de libération nationale face au refus métropolitain (Indochine 1946-1954, Algérie 1954-1962 / FLN / accords d'Évian, Kenya / Mau-Mau 1952-1956).",
+    "Empire portugais (1961-1975) : luttes armées prolongées (PAIGC d'Amílcar Cabral en Guinée-Bissau, MPLA en Angola, FRELIMO au Mozambique) débloquées par la Révolution des Œillets (25 avril 1974).",
+    "Voie hybride : Maroc et Tunisie (1956), mêlant luttes armées locales et négociations rapides avec la France.",
+    "Voie bâclée : Congo belge (30 juin 1960), impréparation paternaliste belge -> mutinerie, sécession du Katanga, crise de Guerre froide et assassinat de Patrice Lumumba (17 janvier 1961).",
+    "Facteurs explicatifs : nature de la colonie (peuplement vs exploitation), régime métropolitain, profil des mouvements nationalistes et interférence de la Guerre froide.",
+    "Bilans : souveraineté politique et création de l'OUA (25 mai 1963), mais défis du sous-développement, des frontières héritées et du néocolonialisme (Kwame Nkrumah, 1965)."
   ],
   "lexique": [
     {
-      "terme": "Décolonisation pacifique",
-      "definition": "Processus d'accession à l'indépendance politique obtenu par la voie de la négociation, des réformes institutionnelles et des accords bilatéraux."
-    },
-    {
-      "terme": "Lutte armée",
-      "definition": "Recours à la force militaire, à la guérilla et à la guerre de libération par les mouvements nationalistes pour chasser la puissance coloniale."
-    },
-    {
       "terme": "Colonie de peuplement",
-      "definition": "Territoire colonial caractérisé par l'installation durable d'une importante communauté européenne s'assimilant à la terre d'accueil (ex. : Algérie)."
+      "definition": "Territoire colonial ayant accueilli une forte communauté de colons européens installés durablement sur les meilleures terres (ex. Algérie, Kenya, Rhodésie), rendant la décolonisation généralement violente."
+    },
+    {
+      "terme": "Colonie d'exploitation",
+      "definition": "Territoire colonial comptant très peu de colons européens, administré pour ses ressources agricoles ou minières (ex. Sénégal, Ghana, Nigeria), où la décolonisation a été le plus souvent négociée."
+    },
+    {
+      "terme": "Commonwealth",
+      "definition": "Association libre regroupant le Royaume-Uni et la plupart de ses anciennes colonies devenues indépendantes, préservant des liens économiques, linguistiques et diplomatiques."
     },
     {
       "terme": "Loi-cadre Defferre",
-      "definition": "Loi française de 1956 accordant l'autonomie interne aux territoires d'Afrique noire et amorçant leur transition vers l'indépendance."
+      "definition": "Loi française du 23 juin 1956 instituant le suffrage universel et une autonomie interne territoriale en Afrique noire française, entraînant la balkanisation de l'AOF et de l'AEF."
+    },
+    {
+      "terme": "Accords d'Évian",
+      "definition": "Accords signés le 18 mars 1962 entre la France et le FLN mettant fin à la guerre d'Algérie et reconnaissant le droit à l'indépendance du peuple algérien."
+    },
+    {
+      "terme": "Révolution des Œillets",
+      "definition": "Soulèvement militaire et populaire pacifique du 25 avril 1974 à Lisbonne qui renverse la dictature portugaise et ouvre immédiatement la voie à l'indépendance de l'Angola, du Mozambique et de la Guinée-Bissau."
+    },
+    {
+      "terme": "PAIGC",
+      "definition": "Parti africain pour l'indépendance de la Guinée et du Cap-Vert, fondé et dirigé par Amílcar Cabral pour mener la lutte de libération nationale contre le Portugal."
     },
     {
       "terme": "Néocolonialisme",
-      "definition": "Forme de domination indirecte, principalement économique et culturelle, exercée par les anciennes métropoles sur les États nouvellement indépendants."
+      "definition": "Maintien d'une domination économique, financière, culturelle ou militaire de fait par l'ancienne métropole ou des puissances étrangères sur un État juridiquement indépendant."
     },
     {
-      "terme": "Tiers-monde",
-      "definition": "Ensemble des pays d'Asie, d'Afrique et d'Amérique latine issus de la décolonisation et cherchant à s'affirmer face aux deux blocs de la guerre froide."
+      "terme": "Balkanisation",
+      "definition": "Morcellement d'un vaste ensemble colonial (comme l'AOF ou l'AEF) en de nombreux petits États indépendants parfois économiquement vulnérables."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Typologie",
+      "front": "Quelle différence oppose une colonie d'exploitation et une colonie de peuplement face à la décolonisation ?",
+      "back": "Les colonies d'exploitation (peu de colons, ex. Sénégal, Ghana) connaissent généralement une décolonisation négociée, tandis que les colonies de peuplement (forte minorité blanche, ex. Algérie, Kenya) connaissent des guerres violentes."
+    },
+    {
+      "tag": "Afrique française",
+      "front": "Quel est l'effet politique majeur de la Loi-cadre Defferre (1956) ?",
+      "back": "Elle accorde le suffrage universel et l'autonomie interne à chaque territoire, mais disloque les grandes fédérations d'AOF et d'AEF (« balkanisation »)."
+    },
+    {
+      "tag": "Lutte armée",
+      "front": "Comment s'achève la domination coloniale portugaise en Afrique (Angola, Mozambique, Guinée-Bissau) ?",
+      "back": "Après plus de dix ans de guérillas menées par le PAIGC (Amílcar Cabral), le MPLA et le FRELIMO, la Révolution des Œillets (25 avril 1974) renverse la dictature à Lisbonne et conduit aux indépendances en 1974-1975."
+    },
+    {
+      "tag": "Congo 1960",
+      "front": "Pourquoi la décolonisation du Congo belge est-elle qualifiée de « bâclée » ?",
+      "back": "La Belgique n'a formé ni cadres ni officiers congolais et accorde l'indépendance en six mois (30 juin 1960), déclenchant aussitôt mutineries, sécession du Katanga, guerre froide et assassinat de Patrice Lumumba (1961)."
+    },
+    {
+      "tag": "Guinée 1958",
+      "front": "Que représente le « Non » de la Guinée au référendum du 28 septembre 1958 ?",
+      "back": "Sous la conduite d'Ahmed Sékou Touré, la Guinée rejette la Communauté franco-africaine et devient le premier territoire d'Afrique noire française indépendant (2 octobre 1958), au prix d'une rupture brutale avec Paris."
+    },
+    {
+      "tag": "Bilan",
+      "front": "Quel concept Kwame Nkrumah met-il en lumière en 1965 pour critiquer les limites des indépendances négociées ?",
+      "back": "Le néocolonialisme : indépendance politique formelle mais persistance de la dépendance économique, financière et stratégique envers l'ancienne métropole."
     }
   ],
   "metadata_future": {
     "wolof_pret": false
-  },
-  "partie": "Programme officiel",
-  "resume_court": "Étude approfondie des deux grandes voies d'émancipation des colonies (pacifique/négociée et violente/armée) dans le contexte international post-1945, ainsi que de leurs répercussions politiques sur les nouveaux États souverains."
+  }
 }

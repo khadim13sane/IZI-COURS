@@ -6,71 +6,140 @@
   "numero_chapitre": 14,
   "titre_chapitre": "L’évolution du monde négro-africain",
   "duree_heures": 4,
+  "partie": "Partie III — Étude des civilisations : le monde négro-africain",
+  "resume_court": "Ce chapitre analyse les grandes mutations historiques qui ont façonné le monde négro-africain du Moyen Âge à l’époque contemporaine : réception et appropriation de l’islam et du christianisme, traumatismes démographiques et économiques des traites négrières, bouleversements coloniaux et défis actuels liés à l’urbanisation, à la mondialisation et à la quête d’une modernité endogène.",
   "objectifs_pedagogiques": [
-    "Mesurer les traumatismes historiques des traites négrières transatlantique et orientale",
-    "Analyser le syncrétisme et l'appropriation africaine de l'islam et du christianisme",
-    "Identifier les défis contemporains liés à l'urbanisation, la mondialisation et l'identité"
+    "Analyser les modalités de pénétration et d’africanisation de l’islam et du christianisme en Afrique subsaharienne.",
+    "Évaluer les conséquences démographiques, économiques, politiques et psychologiques des traites négrières transsaharienne, orientale et transatlantique.",
+    "Expliquer les mécanismes de déstructuration coloniale ainsi que les formes plurielles de résistance et de résilience négro-africaines.",
+    "Identifier les mutations sociales contemporaines liées à l’urbanisation rapide, à la mondialisation culturelle et aux recompositions identitaires.",
+    "Mobiliser des repères historiques précis du Sénégal et d’Afrique noire dans une dissertation ou un commentaire de texte de niveau Baccalauréat."
   ],
   "prerequis": [
-    "Connaissance générale de la traite des noirs",
-    "Notions de base sur la colonisation en Afrique",
-    "Compréhension des mutations sociales post-indépendances"
+    "Connaissance des grands traits des civilisations négro-africaines traditionnelles (organisation sociale, religions traditionnelles, économie agraire).",
+    "Repères généraux sur la traite négrière et l’expansion coloniale européenne aux XIXe et XXe siècles.",
+    "Notions fondamentales sur la décolonisation et la construction des États africains indépendants."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Par quel vecteur principal l’islam a-t-il pénétré en Afrique de l’Ouest à partir du VIIIe-XIe siècle ?",
+      "options": [
+        "Les routes du commerce transsaharien et les lettrés musulmans",
+        "L’administration coloniale européenne au XIXe siècle",
+        "La traite transatlantique vers les Amériques",
+        "Les expéditions maritimes portugaises sur la côte atlantique"
+      ],
+      "correctIndex": 0,
+      "explanation": "L’islam s’est diffusé précocement en Afrique de l’Ouest grâce aux échanges commerciaux transsahariens (or, sel, manuscrits) reliant le Maghreb aux royaumes du Sahel comme le Tekrour, le Ghana, le Mali et le Songhaï."
+    },
+    {
+      "question": "Quelle conférence internationale a fixé les règles du partage colonial de l’Afrique entre puissances européennes ?",
+      "options": [
+        "La conférence de Bandung (1955)",
+        "La conférence de Berlin (1884-1885)",
+        "La conférence de Brazzaville (1944)",
+        "Le congrès de Vienne (1815)"
+      ],
+      "correctIndex": 1,
+      "explanation": "Réunie à l’initiative de Bismarck entre novembre 1884 et février 1885, la conférence de Berlin a consacré le principe de l’occupation effective et accéléré le dépeçage du continent africain."
+    },
+    {
+      "question": "Que désigne la notion d’« inculturation » dans l’histoire religieuse contemporaine de l’Afrique noire ?",
+      "options": [
+        "L’abandon total des langues africaines dans les villes",
+        "La suppression de toute pratique religieuse dans l’espace public",
+        "L’enracinement d’une religion universelle dans les valeurs, langues et expressions culturelles locales",
+        "Le retour strict à l’autarcie économique précoloniale"
+      ],
+      "correctIndex": 2,
+      "explanation": "L’inculturation désigne le processus par lequel des religions d’origine extérieure (notamment le christianisme et l’islam) sont réappropriées et exprimées à travers les langues, liturgies, musiques et valeurs communautaires africaines."
+    }
   ],
   "sections": [
     {
-      "titre": "1. Les chocs extérieurs majeurs : traites et colonisation",
+      "titre": "1. Contacts religieux et mutations spirituelles : islam et christianisme en Afrique noire",
       "explication_complete": [
-        "Le monde négro-africain a subi des ruptures historiques profondes à travers les traites négrières et la domination coloniale. La traite transatlantique, orientée vers les Amériques, et la traite orientale, dirigée vers le monde arabo-musulman, ont drainé des millions d'hommes et de femmes, déstructurant durablement les sociétés du continent.",
-        "Ces ponctions démographiques massives ont été accompagnées par la colonisation au XIXe siècle, qui a redessiné les frontières et imposé un système d'exploitation économique exogène. L'administration coloniale a brisé les structures politiques traditionnelles, transformant les économies locales pour les subordonner aux métropoles européennes.",
-        "Malgré la violence de ces chocs successifs, les populations négro-africaines n'ont jamais cessé de manifester une résilience multiforme, en préservant des pans entiers de leur patrimoine culturel et spirituel sous des formes dissimulées ou réinventées."
+        "Loin d’être un espace clos et immobile, le monde négro-africain a entretenu des échanges anciens avec le reste du monde, au premier rang desquels figure l’introduction des grandes religions révélées. Dès le VIIIe siècle, et plus nettement au XIe siècle, l’islam pénètre en Afrique soudano-sahélienne par les pistes du commerce transsaharien reliant le Maghreb aux cités marchandes du Sahel. Le royaume du Tekrour, dans la vallée du fleuve Sénégal, s’islamise sous le règne de War Diaby (mort en 1040), avant que les empires du Mali (Mansa Moussa, pèlerinage de 1324) et du Songhaï (Askia Mohammed) ne fassent de Tombouctou et Djenné des foyers rayonnants de savoir islamique. Longtemps religion de cour et de marchands, l’islam connaît une diffusion populaire massive aux XVIIIe et XIXe siècles à travers les mouvements réformateurs (révolutions torodo au Fouta-Toro avec Souleymane Baal et Abdoul Kader Kane, djihads d’Ousmane Dan Fodio, d’El Hadj Oumar Tall et de Maba Diakhou Bâ), puis grâce au dynamisme des confréries soufies.",
+        "L’implantation du christianisme en Afrique subsaharienne obéit à une chronologie différente, si l’on excepte les foyers anciens d’Éthiopie et de Nubie présents dès l’Antiquité tardive. Sur les côtes atlantiques, les premières missions catholiques accompagnent les navigateurs portugais dès la fin du XVe siècle (royaume du Kongo, Petite-Côte du Sénégal). Toutefois, c’est surtout au XIXe siècle, dans le sillage de l’exploration et de la conquête coloniale, que les missions catholiques (Pères du Saint-Esprit, Pères Blancs) et protestantes multiplient les écoles, les dispensaires et les postes missionnaires à l’intérieur du continent. Cette proximité avec l’appareil colonial suscite parfois la méfiance des populations, qui perçoivent le missionnaire comme un auxiliaire de la domination européenne.",
+        "Face à ces apports extérieurs, les sociétés négro-africaines ne se contentent pas d’une réception passive : elles opèrent un travail profond d’appropriation et de réinterprétation. L’islam noir développe une spiritualité originale portée par les confréries (Qadiriyya, Tidjaniyya, Mouridisme, Layènes au Sénégal), qui intègrent l’éthique du travail, la solidarité communautaire et la poésie en langues nationales (wolofal, pulaar). De son côté, le christianisme africain connaît un essor remarquable des Églises indépendantes africaines (kimbanguisme au Congo avec Simon Kimbangu, harrisme en Côte d’Ivoire) et un mouvement d’inculturation liturgique au sein même des Églises historiques, mêlant chants polyphoniques, tam-tams et langues locales.",
+        "Ces mutations religieuses n’ont pas effacé les religions traditionnelles africaines. Dans de nombreux terroirs, des pratiques de syncrétisme ou de coexistence persistent, articulant croyance au Dieu unique, respect des ancêtres et rites de protection communautaire. Ainsi, l’islamisation et la christianisation ont profondément recomposé les paysages spirituels et moraux du continent tout en donnant naissance à des synthèses spécifiquement négro-africaines."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "Impact démographique et social",
-          "contenu": "Les traites négrières ont provoqué un déficit démographique chronique et une insécurité permanente qui ont freiné l'essor technologique et institutionnel des États africains précoloniaux."
+          "titre": "Appropriation active plutôt qu’assimilation passive",
+          "contenu": "En histoire des civilisations, il faut éviter de présenter les sociétés négro-africaines comme de simples réceptacles passifs des religions extérieures. L’islam et le christianisme ont été africanisés par les populations locales qui les ont adaptés à leurs structures sociales, leurs langues et leurs aspirations spirituelles."
         },
         {
-          "type": "ATTENTION",
-          "titre": "Banalisation des chiffres",
-          "contenu": "Il convient d'éviter de réduire les traites uniquement à une comptabilité macabre ; l'impact psychologique et la perte de repères identitaires constituent le véritable traumatisme structurel."
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Le Sénégal, laboratoire d’appropriation religieuse",
+          "contenu": "Au Sénégal, la diffusion de l’islam s’est accompagnée de l’usage de l’écriture ajami (wolofal) pour transmettre l’enseignement religieux aux masses, tandis que l’Église catholique, portée par des figures comme Mgr Hyacinthe Thiandoum, a promu une liturgie inculturée et un dialogue islamo-chrétien exemplaire, fondé sur les valeurs communes de téranga et de paix sociale."
         }
       ],
       "formules": []
     },
     {
-      "titre": "2. Résilience culturelle et syncrétisme religieux",
+      "titre": "2. Les traites négrières : hémorragie démographique et déstructuration des sociétés",
       "explication_complete": [
-        "Face à l'imposition de cadres culturels et religieux étrangers, les sociétés négro-africaines ont développé des stratégies d'appropriation et de réinterprétation. L'islam, introduit précocement par les routes transsahariennes, a été profondément africanisé, donnant naissance à des confréries soufies originales, particulièrement dynamiques au Sénégal (Tidjania, Mouridisme, Qadriya).",
-        "Le christianisme, quant à lui, a souvent été perçu comme le bras spirituel de la colonisation. Cependant, les populations ont su le réinvestir à travers le phénomène des Églises indépendantes africaines ou par un syncrétisme intégrant les cosmologies ancestrales.",
-        "Cette capacité de métissage culturel démontre que l'identité négro-africaine ne s'est pas figée dans le repli identitaire, mais s'est nourrie de la confrontation avec l'altérité pour enfanter des expressions spirituelles et artistiques uniques."
+        "Entre le VIIe et le XIXe siècle, le monde négro-africain subit le choc prolongé de trois grands courants de traite négrière : la traite transsaharienne vers le Maghreb et le Moyen-Orient, la traite orientale (océan Indien) vers la péninsule Arabique et l’Asie, et surtout, du XVIe au XIXe siècle, la traite transatlantique organisée par les puissances européennes dans le cadre du commerce triangulaire. Si les traites arabo-musulmanes s’étalent sur plus d’un millénaire et concernent majoritairement des femmes et des enfants destinés au service domestique ou militaire, la traite atlantique atteint une intensité industrielle sans précédent : les historiens estiment entre 11 et 12,5 millions le nombre d’Africains embarqués de force vers les plantations des Amériques, sans compter les millions de victimes mortes lors des razzias, des marches vers la côte et de la traversée (le « Passage du Milieu »).",
+        "L’impact démographique est considérable et durable. En prélevant prioritairement les jeunes adultes valides (hommes et femmes en âge de travailler et de procréer), les traites provoquent une stagnation, voire un recul de la population africaine au moment même où l’Europe et l’Asie connaissent une forte croissance démographique. Alors que l’Afrique représentait environ 16 à 20 % de la population mondiale au XVIe siècle, sa part tombe à moins de 8 % vers 1900. Des comptoirs côtiers comme Gorée, Saint-Louis, Elmina (Ghana) ou Ouidah (Bénin) deviennent les symboles tragiques de cette ponction humaine.",
+        "Sur le plan politique et social, l’économie esclavagiste bouleverse les équilibres internes des royaumes négro-africains. La demande européenne en captifs, échangés contre des fusils, de la poudre, des tissus et de l’alcool (pacotille), alimente un climat d’insécurité chronique et de militarisation des États. Des aristocraties guerrières (comme les ceddo dans les royaumes wolofs du Cayor et du Baol, ou les souverains d’Abomey et d’Ashanti) se livrent à des guerres de capture qui ruinent les campagnes et détruisent la confiance entre communautés. Les structures traditionnelles de justice sont parfois détournées pour condamner les coupables à l’asservissement.",
+        "Sur le plan économique, la traite amorce l’extraversion du continent : les circuits d’échanges interrégionaux et l’artisanat local (métallurgie, tissage) reculent face à la concurrence des produits manufacturés européens. Lorsque les puissances européennes abolissent progressivement la traite (Danemark en 1792, Royaume-Uni en 1807, France en 1815 puis abolition définitive de l’esclavage en 1848), le passage au « commerce licite » (arachide au Sénégal, huile de palme au Golfe de Guinée) ne met pas fin à la dépendance : il prépare directement la pénétration coloniale."
+      ],
+      "encadres": [
+        {
+          "type": "ATTENTION",
+          "titre": "Ne pas confondre esclavage domestique africain et traite atlantique",
+          "contenu": "Avant l’arrivée des Européens, il existait en Afrique des formes de captivité domestique souvent intégrées aux lignages et assorties de droits coutumiers. La traite transatlantique introduit une rupture radicale : la marchandisation absolue de l’être humain (Code Noir de 1685 assimilant l’esclave à un « bien meuble ») à l’échelle intercontinentale."
+        },
+        {
+          "type": "METHODE",
+          "titre": "Hiérarchiser les conséquences des traites au Bac",
+          "contenu": "Dans un devoir sur les traites négrières, organisez toujours l’analyse selon quatre plans complémentaires : démographique (ponction des forces vives), politique (militarisation et conflits internes), économique (recul artisanal et extraversion) et culturel/psychologique (traumatisme et naissance des diasporas afro-américaines)."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "3. Le choc colonial : domination, bouleversements structurels et résistances",
+      "explication_complete": [
+        "À la fin du XIXe siècle, la conférence de Berlin (1884-1885) accélère le partage de l’Afrique noire entre puissances européennes (France, Royaume-Uni, Belgique, Allemagne, Portugal). Les frontières coloniales sont tracées à la règle en fonction des rapports de force diplomatiques européens, sans tenir compte des réalités ethniques, linguistiques ou historiques des royaumes africains : un même peuple, comme les Wolofs, les Peuls ou les Mandingues, se retrouve divisé entre plusieurs colonies. La conquête se heurte partout à d’héroïques résistances armées — Lat Dior Diop au Cayor, El Hadj Oumar Tall, Samory Touré, Béhanzin au Dahomey, ou plus tard la résistance spirituelle et civile d’Aline Sitoé Diatta en Casamance — mais la supériorité technologique européenne (fusils à répétition, mitrailleuses, canonnières) finit par imposer l’ordre colonial.",
+        "La mise en place de l’administration coloniale brise la souveraineté des États négro-africains. Qu’il s’agisse de l’administration directe française (regroupée dans l’AOF et l’AEF, appuyée sur des chefs de canton subordonnés) ou de l’Indirect Rule britannique (qui instrumentalisait les chefferies locales), l’autorité traditionnelle perd sa légitimité autonome. Le régime de l’indigénat soumet la majorité des Africains — à l’exception notable des originaires des Quatre Communes du Sénégal (Saint-Louis, Gorée, Dakar, Rufisque) reconnus citoyens français en 1916 grâce à Blaise Diagne — à des sanctions arbitraires, à l’impôt de capitation et au travail forcé (construction des chemins de fer comme le Dakar-Niger).",
+        "L’économie coloniale impose une spécialisation extravertie fondée sur l’économie de traite : les colonies doivent exporter des matières premières agricoles ou minières brutes (arachide au Sénégal, cacao en Côte d’Ivoire et Gold Coast, cuivre au Katanga) et importer des produits manufacturés de la métropole. L’obligation de payer l’impôt en monnaie coloniale contraint les paysans à délaisser les cultures vivrières (mil, sorgho) au profit des cultures de rente, fragilisant la sécurité alimentaire et monétarisant les rapports sociaux traditionnels.",
+        "Sur le plan culturel, l’école coloniale vise à former des auxiliaires subalternes (interprètes, instituteurs, commis, médecins africains de l’École William Ponty) et diffuse une idéologie assimilationniste qui dévalorise les langues et civilisations africaines. Paradoxalement, c’est au sein même de cette nouvelle élite instruite que naissent la conscience anticoloniale, le mouvement de la Négritude (Léopold Sédar Senghor, Aimé Césaire, Léon-Gontran Damas) et les revendications d’indépendance qui aboutiront autour de 1960."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Les trois piliers de l’économie de traite coloniale",
+          "contenu": "L’économie coloniale repose sur le pacte colonial : 1) spécialisation dans l’exportation de produits bruts (arachide, café, cacao, minerais) ; 2) monopole des grandes maisons de commerce européennes (CFAO, SCOA) ; 3) absence d’industrialisation locale et infrastructures (ports, voies ferrées) tournées exclusivement vers la côte."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Résistance armée et résistance culturelle",
+          "contenu": "La résistance à la colonisation ne s’est pas limitée aux batailles militaires du XIXe siècle. Elle s’est poursuivie au XXe siècle sous des formes pacifiques et culturelles : refus d’envoyer les enfants à l’école coloniale, préservation des daaras et des valeurs communautaires, grèves ouvrières (comme la grève des cheminots du Dakar-Niger en 1947-1948) et combats politiques."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "4. Mutations contemporaines : urbanisation, mondialisation et modernité africaine",
+      "explication_complete": [
+        "Depuis les indépendances des années 1960, le monde négro-africain connaît les transformations sociales les plus rapides de son histoire. Le phénomène majeur est l’explosion urbaine : alors que moins de 15 % des Africains vivaient en ville en 1960, la population urbaine approche aujourd’hui les 45 % et dépasse même 50 % dans des pays comme le Sénégal. Des métropoles tentaculaires telles que Lagos, Kinshasa, Abidjan ou Dakar attirent massivement les jeunes ruraux en quête d’emplois, d’éducation et de mobilité sociale. Cette urbanisation accélérée entraîne une crise du logement, l’extension des quartiers précaires et un essor considérable du secteur informel, qui amortit les chocs économiques.",
+        "La vie urbaine transforme profondément les structures familiales et les systèmes de valeurs. La grande famille élargie et les solidarités lignagères villageoises cèdent progressivement du terrain face à l’émergence de la famille nucléaire et à une individualisation des parcours. Le statut de la femme évolue nettement grâce à la scolarisation, à l’accès au salariat et à l’entrepreneuriat (commerçantes, associations de femmes, groupements d’intérêt économique), même si des inégalités persistent. Parallèlement, la jeunesse, qui constitue plus de 60 % de la population subsaharienne, aspire à une participation citoyenne plus forte et conteste les rapports d’autorité strictement gérontocratiques.",
+        "À cette mutation interne s’ajoute le défi de la mondialisation économique et culturelle. L’ouverture aux marchés mondiaux, les migrations internationales et la révolution numérique (téléphonie mobile, réseaux sociaux, chaînes satellitaires) exposent quotidiennement les sociétés négro-africaines aux modèles de consommation occidentaux et asiatiques. Ce phénomène alimente un débat récurrent sur le risque d’acculturation, de perte des langues nationales et d’uniformisation des modes de vie urbains.",
+        "Pourtant, loin d’une disparition de son identité, l’Afrique noire contemporaine fait preuve d’une créativité remarquable qui invente une modernité endogène. Dans la lignée des combats intellectuels de Cheikh Anta Diop pour la renaissance culturelle africaine, les artistes, cinéastes (Ousmane Sembène, Djibril Diop Mambéty), musiciens (mbalax, afrobeats, hip-hop engagé sénégalais), écrivains et innovateurs numériques (mobile money, tech hubs de Dakar, Nairobi ou Lagos) hybrident les héritages ancestraux et les outils contemporains. Le monde négro-africain affirme ainsi sa capacité à participer à la civilisation de l’universel sans renier son âme."
       ],
       "encadres": [
         {
           "type": "METHODE",
-          "titre": "Analyser un texte historique sur le syncrétisme",
-          "contenu": "Il faut identifier la source, le contexte d'énonciation, puis repérer les indices textuels montrant comment l'élément extérieur est réinterprété par la culture locale pour répondre à ses propres aspirations."
+          "titre": "Nuancer l’analyse de la mondialisation en Afrique",
+          "contenu": "Dans une dissertation sur les défis contemporains de l’Afrique noire, évitez le manichéisme : montrez à la fois les menaces réelles (acculturation, extraversion économique, fragilisation des solidarités traditionnelles) et les dynamiques positives de résilience et d’innovation (créativité culturelle, rôle de la diaspora, appropriation du numérique)."
         },
         {
           "type": "EXEMPLE_RESOLU",
-          "titre": "Le cas des confréries religieuses au Sénégal",
-          "contenu": "Le mouridisme fondé par Cheikh Amadou Bamba illustre une réponse originale au choc colonial : refusant la soumission militaire, le saint homme prône l'autonomie spirituelle par le travail (Xam-xam ak Ligueey), réadaptant les valeurs islamiques aux traditions agraires wolofs."
-        }
-      ],
-      "formules": []
-    },
-    {
-      "titre": "3. Défis contemporains : urbanisation, mondialisation et identité",
-      "explication_complete": [
-        "Aujourd'hui, le monde négro-africain fait face à des défis inédits inhérents à la mondialisation et à une urbanisation galopante. Des métropoles comme Dakar connaissent une croissance démographique rapide qui fragilise les solidarités traditionnelles fondées sur le village ou la famille élargie.",
-        "La mondialisation culturelle, portée par les technologies de l'information et de la communication, expose la jeunesse africaine à des flux culturels occidentaux ou asiatiques intenses. Cela suscite des craintes légitimes quant à une américanisation ou une uniformisation du monde.",
-        "Cependant, cette ouverture sur le monde s'accompagne d'un réveil identitaire remarquable. La jeunesse africaine réinvente ses traditions à travers la musique (hip-hop sénégalais engagé), le cinéma et la mode, affirmant une modernité endogène qui refuse l'assimilation pure et simple."
-      ],
-      "encadres": [
-        {
-          "type": "REGLE",
-          "titre": "La double exigence de la mondialisation",
-          "contenu": "Pour survivre et peser dans les relations internationales, le monde négro-africain doit réussir son intégration économique tout en protégeant son patrimoine culturel immatériel."
+          "titre": "La « téranga » et les tontines face à l’individualisme urbain",
+          "contenu": "À Dakar ou Thiès, malgré la cherté de la vie et la nucléarisation des ménages, les citadins réinventent les solidarités traditionnelles à travers les dahiras religieux, les associations de ressortissants de villages et les tontines (natt) féminines, qui financent l’entraide sociale et les petits commerces."
         }
       ],
       "formules": []
@@ -80,143 +149,305 @@
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Définition des concepts clés",
-      "enonce": "Définissez les termes suivants dans le contexte historique africain : traite transatlantique, syncrétisme religieux, résilience culturelle.",
+      "titre": "Maîtrise des notions historiques fondamentales",
+      "enonce": "Définissez avec précision les quatre notions suivantes en les replaçant dans l’évolution du monde négro-africain : 1) Commerce triangulaire ; 2) Économie de traite ; 3) Régime de l’indigénat ; 4) Inculturation.",
       "corrige_etapes": [
-        "Rappeler que la traite transatlantique désigne le commerce des esclaves africains vers les Amériques du XVIe au XIXe siècle.",
-        "Expliquer que le syncrétisme religieux correspond au mélange ou à la fusion de plusieurs croyances ou doctrines religieuses (ex : traditions africaines et islam/christianisme).",
-        "Préciser que la résilience culturelle est la capacité d'un groupe à maintenir son identité et ses valeurs face à des agressions extérieures destructrices."
+        "1) Commerce triangulaire : circuit maritime de la traite transatlantique (XVIe-XIXe siècle) reliant l’Europe (départ avec des produits manufacturés et armes), les côtes africaines (échange contre des captifs noirs) et les Amériques (vente des esclaves dans les plantations et retour vers l’Europe avec du sucre, du coton, du tabac ou du café).",
+        "2) Économie de traite : système économique colonial extraverti fondé sur l’exportation de matières premières agricoles ou minières brutes (arachide, cacao, minerais) et l’importation de biens manufacturés de la métropole, au détriment de l’industrialisation locale.",
+        "3) Régime de l’indigénat : statut juridique discriminatoire appliqué dans les colonies françaises à partir de la fin du XIXe siècle (aboli en 1946), soumettant les sujets coloniaux à des peines administratives sans jugement, au travail forcé et à des restrictions de circulation.",
+        "4) Inculturation : processus d’enracinement d’une religion universelle (christianisme, islam) dans les langues, symboles, rites et valeurs propres aux cultures négro-africaines, traduisant une appropriation active plutôt qu’une imitation passive."
       ],
       "necessite_schema": false
     },
     {
       "numero": 2,
-      "type": "Approfondissement",
-      "titre": "L'impact des traites sur les sociétés négro-africaines",
-      "enonce": "Dans une argumentation structurée, montrez comment les traites négrières ont altéré durablement l'organisation politique et économique des royaumes de l'Ouest africain.",
+      "type": "Application",
+      "titre": "Chronologie des ruptures du monde négro-africain",
+      "enonce": "Classez dans l’ordre chronologique les événements suivants et indiquez pour chacun sa portée dans l’évolution du monde négro-africain : Conférence de Berlin ; Islamisation du royaume du Tekrour ; Abolition définitive de l’esclavage dans les colonies françaises ; Pèlerinage de Mansa Moussa à La Mecque ; Loi Lamine Guèye et abolition du travail forcé (loi Houphouët-Boigny).",
       "corrige_etapes": [
-        "Introduction : Poser la problématique de la déstructuration des États côtiers et sahéliens sous la pression des marchés esclavagistes.",
-        "Premier axe : La militarisation excessive des sociétés et la prévalence des guerres de capture au détriment de l'économie agraire et artisanale.",
-        "Deuxième axe : La perte des forces vives de la jeunesse, privant le continent de ses capacités d'innovation et d'accumulation de capital humain.",
-        "Conclusion : Bilan global soulignant la fragilité institutionnelle léguée à la veille de la colonisation."
+        "1) XIe siècle (vers 1040) : Islamisation du royaume du Tekrour sous War Diaby — premier foyer d’enracinement durable de l’islam dans la vallée du fleuve Sénégal.",
+        "2) 1324 : Pèlerinage de Mansa Moussa (empereur du Mali) à La Mecque — consécration du rayonnement économique, politique et intellectuel de l’islam soudano-sahélien.",
+        "3) 1848 : Abolition définitive de l’esclavage dans les colonies françaises (décret Schoelcher) — fin officielle du système esclavagiste et transition vers le « commerce licite ».",
+        "4) 1884-1885 : Conférence de Berlin — codification du partage colonial de l’Afrique et tracé de frontières artificielles par les puissances européennes.",
+        "5) 1946 : Loi Houphouët-Boigny (abolition du travail forcé) et loi Lamine Guèye (citoyenneté dans l’Union française) — étapes majeures de l’émancipation politique vers les indépendances de 1960."
       ],
       "necessite_schema": false
     },
     {
       "numero": 3,
-      "type": "Sujet_Examen",
-      "titre": "Dissertation historique : Résilience et modernité en Afrique",
-      "enonce": "Sujet : \"Face aux chocs extérieurs, l'Afrique noire a su bâtir sa modernité sur le socle de sa résilience culturelle.\" Discutez cette affirmation à partir de l'histoire coloniale et post-coloniale.",
+      "type": "Approfondissement",
+      "titre": "Les conséquences multidimensionnelles des traites négrières",
+      "enonce": "En vous appuyant sur des exemples précis, expliquez pourquoi les historiens considèrent les traites négrières comme une rupture structurelle majeure ayant affaibli l’Afrique noire à la veille de la conquête coloniale.",
       "corrige_etapes": [
-        "Analyser les termes du sujet : chocs extérieurs (colonisation, mondialisation), résilience culturelle, modernité endogène.",
-        "Elaborer le plan : I. Les chocs extérieurs comme facteurs de rupture et de domination. II. La résilience culturelle et religieuse comme réponse endogène (confréries, arts). III. Les défis actuels de la mondialisation et la quête d'une modernité authentique.",
-        "Rédiger l'introduction en amenant le sujet, en posant la problématique et en annonçant le plan.",
-        "Développer chaque partie avec des exemples précis tirés de l'histoire sénégalaise et africaine (ex: résistance culturelle, rôle des confréries, créations artistiques)."
+        "Introduction : Rappeler la durée (VIIe-XIXe siècle) et la pluralité des traites (transsaharienne, orientale, transatlantique), puis poser le problème de leur rôle dans la fragilisation structurelle du continent.",
+        "1er axe — L’hémorragie démographique : ponction de millions de jeunes adultes (11 à 12,5 millions déportés rien que par l’Atlantique), chute de la part démographique de l’Afrique dans le monde, vieillissement relatif et dépeuplement de régions entières.",
+        "2e axe — La déstabilisation politique et sociale : militarisation des royaumes (guerriers ceddo au Sénégal, guerres de razzias au Dahomey et en Afrique centrale), insécurité permanente entravant la consolidation des États.",
+        "3e axe — L’extraversion économique : recul de l’artisanat local (forgerons, tisserands), dépendance vis-à-vis des produits importés et orientation des échanges vers les comptoirs côtiers (Gorée, Saint-Louis, Elmina), préparant la mainmise coloniale du XIXe siècle.",
+        "Conclusion : Synthétiser le lien de causalité entre l’épuisement provoqué par les traites et la vulnérabilité des royaumes africains face à l’impérialisme européen."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Urbanisation et recomposition des solidarités en Afrique contemporaine",
+      "enonce": "Montrez de manière nuancée comment l’urbanisation rapide et la mondialisation transforment les structures sociales traditionnelles en Afrique noire sans toutefois faire disparaître les solidarités communautaires.",
+      "corrige_etapes": [
+        "1) Les facteurs de rupture en milieu urbain : exode rural massif vers des métropoles comme Dakar, Abidjan ou Lagos ; monétarisation des rapports sociaux ; passage progressif de la famille élargie à la famille nucléaire ; remise en cause partielle de la gérontocratie par une jeunesse scolarisée et connectée.",
+        "2) Les risques liés à la mondialisation : diffusion de modèles de consommation individualistes par les médias et réseaux sociaux, recul de certaines langues locales et perte de repères identitaires.",
+        "3) La réinvention des solidarités africaines : maintien des liens ville-village (transferts d’argent, retours lors des fêtes religieuses comme le Magal, le Gamou ou la Tabaski), dynamisme des tontines (natt), des dahiras et des associations de ressortissants.",
+        "4) Synthèse : Les villes africaines ne sont pas de simples copies des métropoles occidentales, mais des laboratoires d’une modernité hybride combinant ouverture mondiale et valeurs communautaires."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "Dissertation type BAC Sénégal : Chocs extérieurs et résilience négro-africaine",
+      "enonce": "Sujet : « Des traites négrières à la mondialisation contemporaine, le monde négro-africain a subi de profonds chocs extérieurs, mais a su préserver son identité par sa capacité d’adaptation et de résilience. » Discutez cette affirmation à la lumière de l’évolution historique de l’Afrique noire.",
+      "corrige_etapes": [
+        "Introduction : 1) Amorce : L’histoire du monde négro-africain depuis le Moyen Âge est marquée par une ouverture croissante et des confrontations souvent violentes avec l’extérieur. 2) Problématique : Dans quelle mesure les agressions et influences extérieures ont-elles bouleversé les sociétés négro-africaines, et comment celles-ci ont-elles su répondre par une résilience créatrice pour bâtir leur propre modernité ? 3) Annonce du plan en trois parties.",
+        "I. Des chocs extérieurs profonds ayant déstructuré le monde négro-africain : A) Les traites négrières (hémorragie démographique, guerres de capture, extraversion économique). B) La domination coloniale (partage arbitraire de Berlin 1884-1885, destruction des souverainetés, économie de traite, indigénat et acculturation scolaire).",
+        "II. Une résilience historique fondée sur la résistance et l’appropriation culturelle : A) Les résistances armées et politiques (Lat Dior, Samory Touré, Aline Sitoé Diatta, luttes syndicales et indépendantistes). B) L’africanisation des religions révélées (confréries soufies sénégalaises comme le Mouridisme de Cheikh Ahmadou Bamba et la Tidjaniyya ; Églises indépendantes et inculturation chrétienne).",
+        "III. Les défis contemporains entre mondialisation et invention d’une modernité endogène : A) Les fragilités actuelles (urbanisation non maîtrisée, crise des solidarités lignagères, dépendance économique et flux culturels globalisés). B) Les ressorts d’une renaissance africaine (héritage de la Négritude et de Cheikh Anta Diop, vitalité des arts, du cinéma, des musiques urbaines et des innovations numériques africaines).",
+        "Conclusion : Bilan nuancé confirmant la capacité de résilience du monde négro-africain sans minimiser les traumatismes subis. Ouverture sur le rôle de la jeunesse africaine et de l’intégration régionale (CEDEAO, Union africaine) pour relever les défis du XXIe siècle."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Commentaire de texte historique type BAC Sénégal : Le choc colonial vu par Cheikh Hamidou Kane",
+      "enonce": "Texte : « L’école nouvelle participait de la nature du canon et de l’aimant à la fois. Du canon, elle tient son efficacité d’arme combattante. Mieux que le canon, elle pérennise la conquête. Le canon contraint les corps, l’école fascine les âmes. [...] Ceux qui avaient combattu et ceux qui s’étaient rendus, ceux qui avaient composé et ceux qui s’étaient obstinés se retrouvèrent le jour venu, recensés, répartis, classés, étiquetés, conscrits, administrés. » (Cheikh Hamidou Kane, L’Aventure ambiguë, 1961). Consigne : Commentez ce texte en présentant son auteur et son contexte historique, en expliquant le double visage de la conquête coloniale (« le canon » et « l’école »), puis en analysant le dilemme culturel et identitaire qu’il révèle pour les sociétés négro-africaines.",
+      "corrige_etapes": [
+        "Introduction : Présentation de l’auteur (Cheikh Hamidou Kane, écrivain et haut fonctionnaire sénégalais né en 1928 au Fouta-Toro) et de l’œuvre (L’Aventure ambiguë, publiée en 1961 au lendemain des indépendances). Nature : extrait de roman à forte portée historique et philosophique. Contexte : réflexion sur le traumatisme culturel laissé par la colonisation française en Afrique de l’Ouest. Problématique : Comment l’auteur montre-t-il que la domination coloniale, au-delà de la conquête militaire, s’est prolongée par une emprise culturelle et administrative durable ? Annonce du plan.",
+        "I. La violence militaire et l’encadrement administratif de la conquête (« le canon », « recensés, répartis, administrés ») : rappeler la conquête coloniale de la fin du XIXe siècle, l’écrasement des résistances armées grâce à la supériorité technologique, puis l’instauration de l’administration directe, du recensement fiscal (impôt de capitation), de la conscription (tirailleurs sénégalais) et du régime de l’indigénat.",
+        "II. L’école coloniale, instrument d’acculturation et de pérennisation de la domination (« elle fascine les âmes ») : expliquer la métaphore de l’aimant ; l’école française forme des auxiliaires administratifs et diffuse les valeurs de la métropole au détriment des daaras, des langues nationales et des savoirs traditionnels, créant un déchirement intérieur symbolisé par Samba Diallo.",
+        "III. Portée et limites : du dilemme identitaire à la réappropriation : nuancer en montrant que l’école coloniale a aussi fourni aux élites africaines (Senghor, Cheikh Anta Diop, Lamine Guèye) les armes intellectuelles et politiques pour combattre le colonialisme, réhabiliter les civilisations africaines et conquérir l’indépendance.",
+        "Conclusion : Intérêt historique majeur de ce témoignage sur la dimension psychologique et culturelle de la colonisation. Ouverture sur le défi actuel de l’école africaine : concilier ouverture scientifique internationale et enracinement dans les valeurs et langues nationales."
       ],
       "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "Quelle fut l'une des conséquences démographiques majeures de la traite transatlantique ?",
+      "question": "Quel royaume de la vallée du fleuve Sénégal fut l’un des premiers foyers d’islamisation en Afrique de l’Ouest dès le XIe siècle ?",
       "options": [
-        "Un boom démographique sans précédent",
-        "Un déficit chronique de la population active et jeune",
-        "Une stabilisation totale de la population",
-        "Un excédent de main-d'œuvre qualifiée"
-      ],
-      "correctIndex": 1,
-      "explanation": "La traite a drainé des millions de jeunes valides, provoquant un affaiblissement démographique et économique majeur."
-    },
-    {
-      "question": "Qu'illustre l'essor des confréries soufies au Sénégal face aux pressions extérieures ?",
-      "options": [
-        "Une assimilation culturelle totale par l'Occident",
-        "Un rejet absolu de toute forme de spiritualité",
-        "Une appropriation originale et une résilience face au choc colonial",
-        "Un retour strict aux pratiques animistes originelles"
-      ],
-      "correctIndex": 2,
-      "explanation": "Les confréries ont permis d'encadrer les populations et de structurer une résistance pacifique et spirituelle."
-    },
-    {
-      "question": "Quel défi contemporain menace particulièrement les solidarités traditionnelles en Afrique ?",
-      "options": [
-        "L'urbanisation galopante",
-        "Le retour massif à l'isolement rural",
-        "L'absence totale de technologies",
-        "La fermeture des frontières nationales"
+        "Le royaume du Tekrour",
+        "Le royaume du Kongo",
+        "Le royaume du Monomotapa",
+        "Le royaume du Bénin"
       ],
       "correctIndex": 0,
-      "explanation": "L'exode rural et la croissance des mégapoles redéfinissent les liens sociaux traditionnels."
+      "explanation": "Le royaume du Tekrour, situé dans la vallée du fleuve Sénégal, s’est islamisé dès le XIe siècle sous le souverain War Diaby."
     },
     {
-      "question": "Comment qualifie-t-on la fusion entre croyances africaines ancestrales et religions monothéistes ?",
+      "question": "Quel empereur du Mali a rendu célèbre l’islam soudano-sahélien par son pèlerinage fastueux à La Mecque en 1324 ?",
       "options": [
-        "L'ethnocentrisme",
-        "Le syncrétisme",
-        "L'acculturation passive",
-        "Le laïcisme"
+        "Soundiata Keïta",
+        "Mansa Moussa",
+        "Sonni Ali Ber",
+        "Askia Daoud"
       ],
       "correctIndex": 1,
-      "explanation": "Le syncrétisme désigne le mélange de doctrines ou de pratiques religieuses différentes."
+      "explanation": "Mansa Moussa (Kankou Moussa) effectua en 1324 un pèlerinage retentissant à La Mecque qui fit connaître la richesse et la vitalité intellectuelle de l’empire du Mali jusqu’en Europe et au Moyen-Orient."
     },
     {
-      "question": "Quel rôle a souvent joué le christianisme durant la période coloniale ?",
+      "question": "Quelle estimation les historiens retiennent-ils généralement pour le nombre d’Africains embarqués lors de la traite transatlantique ?",
       "options": [
-        "Un outil exclusif de libération politique",
-        "Un vecteur d'acculturation et parfois un accompagnement de l'entreprise coloniale",
-        "Un mouvement de résistance armée",
-        "Une doctrine rejetée par l'ensemble des missionnaires"
+        "Environ 500 000 personnes",
+        "Environ 2 millions de personnes",
+        "Entre 11 et 12,5 millions de personnes",
+        "Plus de 60 millions de personnes"
       ],
-      "correctIndex": 1,
-      "explanation": "Le christianisme a été introduit par les puissances coloniales, servant parfois à légitimer l'ordre établi."
+      "correctIndex": 2,
+      "explanation": "Les travaux historiques internationaux (notamment la base Trans-Atlantic Slave Trade Database) évaluent entre 11 et 12,5 millions le nombre d’Africains embarqués de force vers les Amériques, auxquels s’ajoutent les morts avant l’embarquement."
     },
     {
-      "question": "Quel est l'effet de la mondialisation culturelle sur la jeunesse négro-africaine ?",
+      "question": "Quelle île du Sénégal est devenue l’un des lieux de mémoire emblématiques de la traite transatlantique ?",
       "options": [
-        "Un isolement culturel total",
-        "Une exposition aux flux extérieurs doublée d'une réinvention identitaire",
-        "L'oubli définitif de toutes les langues nationales",
-        "La disparition de toute forme d'art local"
+        "L’île de Karabane",
+        "L’île de Gorée",
+        "L’île de Mar Lodj",
+        "L’île de Ngor"
       ],
       "correctIndex": 1,
-      "explanation": "La jeunesse utilise les outils globaux pour affirmer sa propre identité artistique et culturelle."
+      "explanation": "Inscrite au patrimoine mondial de l’UNESCO, l’île de Gorée (avec la Maison des Esclaves) symbolise la mémoire de la traite négrière sur la côte atlantique."
+    },
+    {
+      "question": "Quelle année marque l’abolition définitive de l’esclavage dans les colonies françaises ?",
+      "options": [
+        "1789",
+        "1815",
+        "1848",
+        "1885"
+      ],
+      "correctIndex": 2,
+      "explanation": "Le décret du 27 avril 1848, porté par Victor Schoelcher sous la Deuxième République, abolit définitivement l’esclavage dans toutes les colonies françaises."
+    },
+    {
+      "question": "Quel principe majeur a été établi par la conférence de Berlin (1884-1885) ?",
+      "options": [
+        "Le droit des peuples africains à l’autodétermination",
+        "Le principe de l’occupation effective pour revendiquer un territoire africain",
+        "La création de la Communauté économique des États de l’Afrique de l’Ouest",
+        "L’interdiction du commerce de l’arachide en Afrique"
+      ],
+      "correctIndex": 1,
+      "explanation": "La conférence de Berlin a exigé une occupation effective et une notification aux autres puissances pour légitimer les annexions, précipitant la conquête militaire de l’intérieur du continent."
+    },
+    {
+      "question": "Quelle héroïne de Casamance a incarné une résistance spirituelle et pacifique contre l’impôt et les réquisitions coloniales durant la Seconde Guerre mondiale ?",
+      "options": [
+        "Ndaté Yalla",
+        "Aline Sitoé Diatta",
+        "Yaa Asantewaa",
+        "Nzinga du Ndongo"
+      ],
+      "correctIndex": 1,
+      "explanation": "Aline Sitoé Diatta (1920-1944) a appelé les populations diolas à refuser la monoculture arachidière, l’impôt et les réquisitions de riz, avant d’être déportée par l’administration coloniale à Tombouctou."
+    },
+    {
+      "question": "Quelles étaient les « Quatre Communes » du Sénégal dont les habitants bénéficiaient d’un statut politique particulier sous la colonisation française ?",
+      "options": [
+        "Dakar, Thiès, Kaolack, Ziguinchor",
+        "Saint-Louis, Gorée, Dakar, Rufisque",
+        "Saint-Louis, Louga, Matam, Tambacounda",
+        "Dakar, Touba, Tivaouane, Mbour"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les originaires de Saint-Louis, Gorée, Dakar et Rufisque ont obtenu la reconnaissance pleine de la citoyenneté française par la loi Blaise Diagne de 1916."
+    },
+    {
+      "question": "En quoi consistait principalement l’« économie de traite » à l’époque coloniale ?",
+      "options": [
+        "À industrialiser rapidement les capitales africaines",
+        "À exporter des matières premières brutes et importer des produits manufacturés européens",
+        "À développer exclusivement les cultures vivrières locales",
+        "À instaurer une monnaie unique africaine indépendante"
+      ],
+      "correctIndex": 1,
+      "explanation": "L’économie de traite reposait sur l’échange inégal de matières premières agricoles ou minières contre des biens manufacturés de la métropole, verrouillant l’extraversion des économies africaines."
+    },
+    {
+      "question": "Quel mouvement littéraire et culturel fondé dans les années 1930 par Senghor, Césaire et Damas a réhabilité les valeurs des civilisations noires ?",
+      "options": [
+        "Le Surréalisme",
+        "La Négritude",
+        "Le Romantisme",
+        "Le Positivisme"
+      ],
+      "correctIndex": 1,
+      "explanation": "La Négritude affirme la dignité, l’originalité et l’apport universel des cultures négro-africaines face au discours assimilationniste colonial."
+    },
+    {
+      "question": "Quel historien et scientifique sénégalais a démontré l’antériorité et l’unité culturelle des civilisations négro-africaines dans Nations nègres et culture (1954) ?",
+      "options": [
+        "Cheikh Anta Diop",
+        "Ousmane Sembène",
+        "Birago Diop",
+        "Amadou Hampâté Bâ"
+      ],
+      "correctIndex": 0,
+      "explanation": "Cheikh Anta Diop a renouvelé l’historiographie africaine en défendant l’origine négro-africaine de l’Égypte pharaonique et la nécessité d’une renaissance culturelle fondée sur les langues africaines."
+    },
+    {
+      "question": "Quel phénomène caractérise le mieux les solidarités dans les grandes métropoles africaines contemporaines comme Dakar ?",
+      "options": [
+        "La disparition complète de toute forme d’entraide communautaire",
+        "La réinvention des solidarités à travers les tontines, les dahiras et les associations de ressortissants",
+        "L’interdiction légale des familles élargies",
+        "Le retour massif des citadins vers l’autarcie rurale"
+      ],
+      "correctIndex": 1,
+      "explanation": "Malgré la montée de la famille nucléaire en ville, les solidarités se recomposent activement via les tontines (natt), les associations religieuses (dahiras) et les réseaux de solidarité familiale et diasporique."
     }
   ],
   "fiche_memo": [
-    "Les traites négrières (orientale et transatlantique) ont profondément traumatisé et déstructuré les sociétés négro-africaines.",
-    "La colonisation a imposé un ordre politique et économique exogène, brisant les souverainetés locales.",
-    "La résilience culturelle s'est manifestée par la conservation des langues, des arts et des traditions sous des formes adaptées.",
-    "L'islam soufie s'est enraciné en Afrique de l'Ouest grâce à une appropriation locale réussie.",
-    "L'urbanisation rapide et la mondialisation posent le défi de la préservation de l'identité face à l'uniformisation.",
-    "La modernité africaine se construit aujourd'hui en articulant héritage traditionnel et ouverture internationale."
+    "XIe-XIXe siècle : islamisation progressive de l’Afrique de l’Ouest via le commerce transsaharien (Tekrour, Mali, Songhaï), les mouvements réformateurs et les confréries soufies.",
+    "XVe-XIXe siècle : implantation côtière puis intérieure du christianisme, suivie d’une appropriation africaine (Églises indépendantes, inculturation liturgique).",
+    "XVIe-XIXe siècle : traite transatlantique (11 à 12,5 millions de déportés) s’ajoutant aux traites transsaharienne et orientale — ponction démographique, guerres de capture et extraversion économique.",
+    "1848 : abolition définitive de l’esclavage dans les colonies françaises ; passage au « commerce licite » (arachide, huile de palme) qui prépare la colonisation.",
+    "1884-1885 : Conférence de Berlin et partage arbitraire de l’Afrique ; résistances armées et culturelles (Lat Dior, Samory Touré, Aline Sitoé Diatta).",
+    "Système colonial : administration directe ou Indirect Rule, régime de l’indigénat, travail forcé, économie de traite et école coloniale créant une élite anticoloniale.",
+    "Années 1930-1960 : réveil culturel et politique (Négritude, Cheikh Anta Diop, syndicats, partis politiques) conduisant aux indépendances.",
+    "Époque contemporaine : explosion urbaine, montée de la jeunesse et des femmes, défis de la mondialisation et invention d’une modernité africaine hybride."
   ],
   "lexique": [
     {
-      "terme": "Traite transatlantique",
-      "definition": "Commerce d'esclaves africains opéré par les Européens vers le continent américain du XVIe au XIXe siècle."
-    },
-    {
-      "terme": "Syncrétisme",
-      "definition": "Association ou mélange de éléments culturels ou religieux hétérogènes."
-    },
-    {
-      "terme": "Résilience",
-      "definition": "Capacité pour une société à surmonter les chocs traumatiques et à se reconstruire."
-    },
-    {
       "terme": "Acculturation",
-      "definition": "Processus par lequel un groupe adopte tout ou partie de la culture d'un autre groupe sous la contrainte ou l'influence."
+      "definition": "Processus de transformation culturelle résultant du contact prolongé entre deux cultures, souvent asymétrique dans le contexte colonial."
     },
     {
-      "terme": "Modernité endogène",
-      "definition": "Modernité qui prend racine dans les valeurs propres d'une société plutôt que d'être calquée sur un modèle extérieur."
+      "terme": "Commerce triangulaire",
+      "definition": "Circuit commercial de la traite transatlantique reliant l’Europe, l’Afrique et les Amériques du XVIe au XIXe siècle."
+    },
+    {
+      "terme": "Économie de traite",
+      "definition": "Système économique colonial extraverti reposant sur l’exportation de matières premières brutes et l’importation de produits manufacturés."
+    },
+    {
+      "terme": "Extraversion économique",
+      "definition": "Orientation d’une économie vers la satisfaction des besoins extérieurs plutôt que vers le développement de son marché intérieur."
+    },
+    {
+      "terme": "Inculturation",
+      "definition": "Adaptation et enracinement d’une religion universelle dans les langues, rites et valeurs propres d’une culture locale."
+    },
+    {
+      "terme": "Indirect Rule",
+      "definition": "Mode d’administration coloniale britannique s’appuyant sur les autorités traditionnelles locales tout en les subordonnant à la Couronne."
+    },
+    {
+      "terme": "Négritude",
+      "definition": "Mouvement littéraire, culturel et politique né dans les années 1930 (Senghor, Césaire, Damas) visant à réhabiliter les valeurs des civilisations noires."
+    },
+    {
+      "terme": "Régime de l’indigénat",
+      "definition": "Statut juridique d’exception imposé aux sujets coloniaux français (travail forcé, sanctions administratives sans procès), aboli en 1946."
+    },
+    {
+      "terme": "Syncrétisme religieux",
+      "definition": "Combinaison d’éléments issus de croyances et de pratiques religieuses différentes donnant naissance à des expressions spirituelles hybrides."
+    },
+    {
+      "terme": "Wolofal (Ajami)",
+      "definition": "Usage de l’alphabet arabe adapté pour transcrire des langues africaines comme le wolof ou le pulaar, vecteur majeur d’alphabétisation et de diffusion culturelle."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Religions",
+      "front": "Comment l’islam s’est-il diffusé en Afrique de l’Ouest avant la colonisation ?",
+      "back": "Par les routes du commerce transsaharien dès le VIIIe-XIe siècle (Tekrour, Mali, Songhaï), puis par les mouvements réformateurs des XVIIIe-XIXe siècles et les confréries soufies."
+    },
+    {
+      "tag": "Traites",
+      "front": "Quelles sont les quatre grandes conséquences des traites négrières en Afrique noire ?",
+      "back": "Hémorragie démographique (11 à 12,5 M par l’Atlantique), militarisation et insécurité politique, recul artisanal et extraversion économique, traumatisme identitaire et naissance des diasporas."
+    },
+    {
+      "tag": "Colonisation",
+      "front": "Quelle est la signification historique de la Conférence de Berlin (1884-1885) ?",
+      "back": "Elle fixe les règles du partage colonial entre puissances européennes (principe d’occupation effective), aboutissant à des frontières artificielles qui divisent les peuples africains."
+    },
+    {
+      "tag": "Résistances",
+      "front": "Quelles formes a prises la résistance négro-africaine face à l’ordre colonial ?",
+      "back": "Résistances armées (Lat Dior, Samory Touré, Béhanzin), résistances spirituelles et civiles (Aline Sitoé Diatta, confréries), luttes syndicales et combats intellectuels (Négritude, Cheikh Anta Diop)."
+    },
+    {
+      "tag": "Économie",
+      "front": "Qu’est-ce que l’économie de traite coloniale ?",
+      "back": "Un système extraverti spécialisant les colonies dans l’exportation de produits bruts (arachide, cacao, minerais) et l’importation de produits manufacturés européens."
+    },
+    {
+      "tag": "Contemporain",
+      "front": "Comment la ville africaine contemporaine concilie-t-elle modernité et tradition ?",
+      "back": "Malgré la montée de la famille nucléaire et de la mondialisation, les solidarités se réinventent via les tontines (natt), les dahiras, les associations de ressortissants et la créativité culturelle urbaine."
     }
   ],
   "metadata_future": {
     "wolof_pret": false
-  },
-  "partie": "Programme officiel",
-  "resume_court": "Etude approfondie des chocs historiques (traites et colonisation), de la résilience culturelle à travers le syncrétisme religieux, et des défis contemporains de l'Afrique face à la mondialisation."
+  }
 }
