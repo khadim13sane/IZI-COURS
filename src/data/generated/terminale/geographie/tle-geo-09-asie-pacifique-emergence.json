@@ -6,80 +6,141 @@
   "numero_chapitre": 9,
   "titre_chapitre": "L’Asie-Pacifique : facteurs d’émergence et limites",
   "duree_heures": 6,
+  "partie": "Partie IV — L’Asie-Pacifique",
+  "resume_court": "Devenue en un demi-siècle le centre de gravité de l’économie mondiale, l’Asie-Pacifique a connu une industrialisation fulgurante en vagues successives selon le modèle du « vol d’oies sauvages » (Japon, Quatre Dragons, Tigres de l’ASEAN, Chine). Portée par des États stratèges, l’ouverture maritime et l’investissement humain, cette région affronte toutefois de lourdes limites : inégalités, crise environnementale, vieillissement et vives tensions géopolitiques.",
   "objectifs_pedagogiques": [
-    "Identifier les vagues d’industrialisation d’Asie orientale (Japon, 4 Dragons, Nouveaux Pays Industrialisés, Chine)",
-    "Expliquer les facteurs communs d’émergence (État stratège, éducation, remontée de filière)",
-    "Analyser les limites (dépendance extérieure, inégalités, tensions géopolitiques, environnement)"
+    "Délimiter l’espace Asie-Pacifique et expliquer la diffusion de la croissance selon le modèle du « vol d’oies sauvages » (Japon, Dragons, Tigres de l’ASEAN, Chine, Vietnam).",
+    "Analyser les facteurs communs de l’émergence asiatique : rôle de l’État stratège, stratégie extravertie, éducation, épargne élevée et intégration régionale (ASEAN, RCEP).",
+    "Évaluer le poids économique, commercial et maritime de l’Asie-Pacifique dans la mondialisation contemporaine.",
+    "Identifier les limites et les vulnérabilités du modèle asiatique : dépendance extérieure, fractures sociales et spatiales, crise écologique, vieillissement démographique et rivalités géopolitiques."
   ],
   "prerequis": [
-    "Maitrise des notions de mondialisation et de centre/périphérie",
-    "Connaissance des dynamiques du commerce international",
-    "Notions de base sur les régimes politiques et économiques en Asie"
+    "Notions de mondialisation, de division internationale du travail (DIT), d’IDE et de firmes transnationales.",
+    "Repères géographiques de l’Asie orientale et du Sud-Est (océan Pacifique, mer de Chine méridionale, détroit de Malacca).",
+    "Connaissance des grands indicateurs de développement (PIB, IDH, taux de croissance, balance commerciale)."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Quels territoires forment les « Quatre Dragons » (ou NPI de première génération) d’Asie ?",
+      "options": [
+        "Japon, Chine, Inde, Vietnam",
+        "Corée du Sud, Taïwan, Hong Kong, Singapour",
+        "Thaïlande, Malaisie, Indonésie, Philippines",
+        "Australie, Nouvelle-Zélande, Japon, Corée du Sud"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les Quatre Dragons (Corée du Sud, Taïwan, Hong Kong et Singapour) ont connu une industrialisation rapide entre les années 1960 et 1980."
+    },
+    {
+      "question": "Quelle métaphore économique explique la diffusion par vagues successives de l’industrialisation en Asie orientale ?",
+      "options": [
+        "La théorie des pôles de croissance",
+        "Le modèle du « vol d’oies sauvages » (Kaname Akamatsu)",
+        "Le modèle centre-périphérie fermé",
+        "La stratégie de substitution pure aux importations"
+      ],
+      "correctIndex": 1,
+      "explanation": "Théorisé par l’économiste japonais Kaname Akamatsu, le vol d’oies sauvages décrit la remontée de filière du pays leader (Japon) qui délocalise ses industries matures vers les pays suiveurs à bas salaires."
+    },
+    {
+      "question": "Quelle organisation régionale regroupe dix pays d’Asie du Sud-Est (Indonésie, Vietnam, Thaïlande, Singapour, Malaisie, etc.) ?",
+      "options": [
+        "L’ALENA",
+        "L’ASEAN (ANASE)",
+        "La CEDEAO",
+        "Le Mercosur"
+      ],
+      "correctIndex": 1,
+      "explanation": "Fondée en 1967 à Bangkok, l’ASEAN (Association des nations de l’Asie du Sud-Est) regroupe 10 États membres et constitue un pôle majeur d’intégration régionale."
+    }
   ],
   "sections": [
     {
-      "titre": "1. Les vagues successives de l’émergence asiatique",
+      "titre": "1. Un espace en plein essor : les vagues successives du « vol d’oies sauvages »",
       "explication_complete": [
-        "L’Asie-Pacifique constitue aujourd’hui le cœur dynamique de l’économie mondiale, un statut acquis au terme d’un processus d’industrialisation séquentiel et rapide que l’on qualifie de modèle des oies sauvages. Cette métaphore illustre la transmission du leadership économique d’un pays pionnier vers des économies suiveuses, caractérisées par des coûts de main-d’œuvre de plus en plus bas.",
-        "La première vague est incarnée par le Japon, qui, ruiné au lendemain de la Seconde Guerre mondiale, a su opérer une reconstruction fulgurante. Grâce à une politique volontariste axée sur l’exportation de produits manufacturés à forte valeur ajoutée, l’archipel nippon est devenu la deuxième puissance économique mondiale dès la fin des années 1960, s’imposant comme le modèle incontesté de la modernisation en Asie.",
-        "La deuxième vague voit l’émergence des Nouveaux Pays Industrialisés (NPI) d’Asie, communément appelés les Quatre Dragons ou les Quatre Petits Dragons (Corée du Sud, Taïwan, Hong Kong, Singapour). Entre les années 1970 et 1990, ces territoires ont profité du transfert d’industries matures en provenance du Japon et des pays occidentaux pour bâtir des économies hautement industrialisées et intégrées à la mondialisation.",
-        "La troisième vague est portée par les Tigres ou Nouveaux Pays Industrialisés d’Asie du Sud-Est (Thaïlande, Malaisie, Indonésie, Philippines, Vietnam). À partir des années 1980 et 1990, ces pays deviennent à leur tour des ateliers du monde pour l’assemblage et la transformation, bénéficiant des délocalisations en provenance des Dragons et du Japon.",
-        "Enfin, la quatrième vague, la plus spectaculaire par son volume, est celle de la Chine. À partir des réformes d’ouverture initiées par Deng Xiaoping en 1978, la Chine s’est imposée comme l’usine du monde, combinant une main-d’œuvre abondante et bon marché avec des zones économiques spéciales attractives pour les capitaux étrangers, pour devenir aujourd'hui la deuxième puissance économique et le premier exportateur mondial."
+        "Au sens géographique et géoéconomique, l’Asie-Pacifique (ou Asie orientale et du Sud-Est ouverte sur le Pacifique) s’étend de la péninsule coréenne et de l’archipel japonais au nord jusqu’à l’Indonésie et Singapour au sud, englobant la Chine littorale, Taïwan et les pays de l’ASEAN. Dans une acception plus large, on y rattache parfois l’Australie et la Nouvelle-Zélande. Concentrant plus de 2,2 milliards d’habitants (près de 28 % de la population mondiale), cet espace a opéré en un demi-siècle le basculement du centre de gravité de l’économie mondiale de l’océan Atlantique vers le bassin Pacifique : il génère aujourd’hui près d’un tiers du PIB mondial et plus de 35 % des exportations mondiales de marchandises.",
+        "Cette ascension repose sur un processus d’industrialisation séquentiel théorisé par l’économiste japonais Kaname Akamatsu sous le nom de « vol d’oies sauvages ». Dans cette formation en V, un pays pionnier (l’oie de tête) développe d’abord des industries légères (textile, jouets) grâce à une main-d’œuvre bon marché. Lorsque ses salaires augmentent, il monte en gamme vers des secteurs plus technologiques (sidérurgie, automobile, électronique, robotique) et délocalise ses activités à faible valeur ajoutée vers des pays voisins moins coûteux, qui reproduisent à leur tour le même cycle de remontée de filière.",
+        "Quatre grandes vagues se sont ainsi succédé. La première vague est celle du Japon, qui réalise un « miracle économique » dès les années 1950-1970 et devient la deuxième économie mondiale en 1968. La deuxième vague, dans les années 1960-1980, est portée par les « Quatre Dragons » (Corée du Sud, Taïwan, Hong Kong, Singapour) : dépourvus de ressources naturelles, ils misent sur l’exportation industrielle puis les hautes technologies (Samsung, Hyundai, TSMC à Taïwan) et la finance internationale (Singapour, Hong Kong). La troisième vague, à partir des années 1980, concerne les « Tigres » ou « Bébés Tigres » d’Asie du Sud-Est (Thaïlande, Malaisie, Indonésie, Philippines), rejoints plus tard par le Vietnam, qui attirent les usines d’assemblage japonaises, coréennes et taïwanaises.",
+        "La quatrième vague, la plus spectaculaire par son échelle démographique et géographique, est celle de la Chine à partir des réformes de Deng Xiaoping en 1978. En combinant zones économiques spéciales littorales, main-d’œuvre abondante et investissements massifs de la diaspora chinoise (de Hong Kong, Taïwan et Singapour), la Chine est devenue l’« atelier du monde » puis la deuxième puissance économique mondiale, bouleversant à son tour la formation en V : aujourd’hui, la hausse des salaires chinois entraîne de nouvelles délocalisations vers le Vietnam, le Cambodge, le Bangladesh ou l’Indonésie."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "Le modèle des oies sauvages",
-          "contenu": "Le développement économique de l'Asie orientale se fait par vagues successives. Lorsqu'un pays pionnier monte en gamme technologique, il cède ses industries traditionnelles et intensives en main-d'œuvre aux pays suiveurs dont les salaires sont plus faibles."
+          "titre": "Les quatre vagues de l’émergence en Asie-Pacifique",
+          "contenu": "Vague 1 : Japon (années 1950-1970). Vague 2 : Quatre Dragons (Corée du Sud, Taïwan, Hong Kong, Singapour, années 1960-1980). Vague 3 : Tigres de l’ASEAN (Thaïlande, Malaisie, Indonésie, Philippines, puis Vietnam). Vague 4 : Chine (depuis 1978, devenue aujourd’hui moteur régional)."
         },
         {
           "type": "METHODE",
-          "titre": "Analyser une chronologie de l'industrialisation",
-          "contenu": "Pour disserter sur l'émergence asiatique, il est indispensable de structurer sa démonstration de manière diachronique en distinguant clairement le Japon, les Dragons, les Tigres et la Chine, tout en montrant les interdépendances entre ces vagues."
+          "titre": "Expliquer la remontée de filière",
+          "contenu": "Pour montrer que vous maîtrisez le programme de Terminale, illustrez concrètement la remontée de filière : la Corée du Sud est passée du textile dans les années 1960 à la sidérurgie (POSCO) et à la construction navale dans les années 1970, puis à l’automobile (Hyundai-Kia) et aux semi-conducteurs/smartphones (Samsung, SK Hynix) aujourd’hui."
         }
       ],
       "formules": []
     },
     {
-      "titre": "2. Les facteurs communs d’une réussite éclatante",
+      "titre": "2. Les facteurs communs de l’émergence : État stratège, capital humain et ouverture maritime",
       "explication_complete": [
-        "Si l’Asie-Pacifique a connu une telle trajectoire de croissance, ce n’est pas le fruit du seul hasard, mais la résultante de facteurs structurels endogènes et exogènes combinés. Le premier de ces facteurs réside dans l’omniprésence et l’efficacité de l’État stratège. Contrairement au dogme néolibéral du moindre État, les gouvernements asiatiques (Japon, Corée du Sud, Singapour, Chine) ont piloté l’économie d’une main de fer, protégeant les industries naissantes, subventionnant les secteurs clés et orientant l’épargne nationale vers l’investissement productif.",
-        "Le deuxième pilier de cette réussite est l’investissement massif dans le capital humain, en particulier l’éducation et la formation professionnelle. Inspirés par les traditions confucéennes qui valorisent l'effort, le mérite et le savoir, ces pays ont rapidement éradiqué l’analphabétisme et développé des systèmes éducatifs performants, orientés vers les sciences, les technologies, l'ingénierie et les mathématiques (STEM). Cette main-d’œuvre qualifiée et disciplinée a constitué un aimant puissant pour les investissements directs étrangers (IDE).",
-        "Le troisième facteur clé est la remontée de filière (ou upscaling). Les économies asiatiques ne se sont pas contentées de rester des ateliers d'assemblage sous-traitants. Grâce à des politiques de recherche et développement (R&D) agressives et à des transferts de technologie négociés avec les firmes multinationales, elles sont passées de la fabrication de bas de gamme à des productions à haute valeur ajoutée (électronique grand public, semi-conducteurs, automobile, intelligence artificielle, biotechnologies).",
-        "Enfin, l'insertion active dans la mondialisation par le biais des stratégies extraverties (Industrialisation par Substitution d'Importations rapidement dépassée au profit d'une Industrialisation orientée vers l'Exportation) a permis à ces pays de s'appuyer sur le marché mondial solvabilisé pour écouler leurs surplus de production, tout en attirant des flux massifs de capitaux et de technologies occidentaux."
+        "Au-delà des spécificités nationales, l’émergence de l’Asie-Pacifique s’explique par un faisceau de facteurs convergents. Le premier est le rôle central de l’« État développeur » (ou État stratège). Loin du modèle libéral pur, les gouvernements asiatiques (MITI au Japon, régimes planificateurs en Corée du Sud et à Taïwan, État-parti en Chine et au Vietnam) ont activement piloté l’industrialisation : protection temporaire des industries naissantes, orientation du crédit bancaire vers des secteurs prioritaires, construction d’infrastructures lourdes (ports, autoroutes, centrales électriques) et soutien à la création de champions nationaux tels que les chaebols coréens (Samsung, LG, Hyundai) ou les keiretsu japonais.",
+        "Le deuxième facteur décisif est l’adoption précoce d’une stratégie de développement extravertie fondée sur la promotion des exportations (Industrialisation par promotion des exportations, IPE) plutôt que sur le repli protectionniste durable. Cette ouverture s’est appuyée sur une interface maritime exceptionnelle : la façade maritime est-asiatique regroupe aujourd’hui 7 des 10 premiers ports à conteneurs du monde (Shanghai, Singapour, Ningbo-Zhoushan, Shenzhen, Qingdao, Guangzhou, Busan). Le détroit de Malacca, qui relie l’océan Indien à la mer de Chine méridionale, voit transiter près d’un tiers du commerce maritime mondial et l’essentiel des approvisionnements en hydrocarbures de la Chine, du Japon et de la Corée du Sud.",
+        "Le troisième pilier est la valorisation exceptionnelle du capital humain et financier. Les sociétés d’Asie orientale, souvent influencées par des valeurs confucéennes (sens de l’effort, discipline collective, respect de l’instruction), ont massivement investi dans l’éducation primaire, technique et scientifique, formant des bataillons d’ingénieurs et de techniciens hautement qualifiés. Parallèlement, la transition démographique rapide a offert un « dividende démographique » (forte proportion d’actifs par rapport aux dépendants) accompagné de taux d’épargne domestique très élevés (souvent entre 30 % et 45 % du PIB), permettant de financer des investissements productifs massifs sans tomber dans la spirale de la dette extérieure.",
+        "Enfin, le contexte géopolitique de la guerre froide et la dynamique d’intégration régionale ont joué un rôle d’accélérateur. Entre 1950 et 1980, les États-Unis ont soutenu financièrement, technologiquement et commercialement leurs alliés asiatiques (Japon, Corée du Sud, Taïwan) pour contenir le communisme, leur ouvrant largement le marché américain. Depuis les années 1990, la région s’auto-alimente grâce à une division régionale du travail très dense (plus de 55 % du commerce asiatique est désormais intrarégional), appuyée par l’ASEAN (1967), l’APEC (1989), la diaspora chinoise (réseaux d’affaires en Asie du Sud-Est) et l’entrée en vigueur en 2022 du RCEP (Partenariat économique régional global), plus vaste zone de libre-échange au monde regroupant 15 pays d’Asie-Pacifique."
       ],
       "encadres": [
         {
           "type": "EXEMPLE_RESOLU",
-          "titre": "Le cas des Chaebols en Corée du Sud",
-          "contenu": "Les Chaebols sont de gigantesques conglomérats industriels familiaux et diversifiés (comme Samsung, Hyundai, LG) soutenus et financés par l'État coréen durant les phases de décollage économique. Ils ont permis de concentrer les ressources pour rivaliser avec les multinationales occidentales."
+          "titre": "Le RCEP (2022) : symbole de l’intégration asiatique",
+          "contenu": "Le Partenariat économique régional global (RCEP) réunit les 10 pays de l’ASEAN plus 5 partenaires majeurs : la Chine, le Japon, la Corée du Sud, l’Australie et la Nouvelle-Zélande. Il couvre environ 30 % de la population et du PIB mondiaux.",
+          "conclusion": "L’Asie-Pacifique n’est plus seulement une zone d’exportation vers l’Occident : elle forme un méga-marché régional intégré."
         },
         {
-          "type": "ATTENTION",
-          "titre": "Ne pas confondre État stratège et économie administrée pure",
-          "contenu": "L'État stratège en Asie ne supprime pas l'économie de marché ; il l'encadre, la stimule et la protège par un interventionnisme ciblé, tout en laissant les entreprises s'affronter sur les marchés internationaux."
+          "type": "REGLE",
+          "titre": "Le rôle clé de la façade maritime pacifique",
+          "contenu": "La maritimisation de l’économie mondiale a profité avant tout à l’Asie-Pacifique : ses ports géants (Shanghai, Singapour, Busan) et ses zones franches littorales connectent directement les usines asiatiques aux marchés européens et nord-américains."
         }
       ],
       "formules": []
     },
     {
-      "titre": "3. Les limites et contradictions de l’émergence asiatique",
+      "titre": "3. Des déséquilibres internes : fractures socio-spatiales, dépendance et crise écologique",
       "explication_complete": [
-        "En dépit de performances macroéconomiques spectaculaires, le modèle de l'Asie-Pacifique présente des fragilités structurelles et des limites profondes qui hypothèquent sa durabilité. La première limite majeure réside dans la forte dépendance extérieure de ces économies. Fortement insérées dans les chaînes globales de valeur, elles restent vulnérables aux soubresauts de la conjoncture internationale, aux crises financières mondiales et aux barrières protectionnistes érigées par les pays occidentaux, notamment les États-Unis.",
-        "La deuxième limite concerne l'exacerbation des inégalités socio-spatiales. La croissance rapide a profité de manière inégale aux populations et aux territoires. On assiste à une fracture béante entre des littoraux ultradynamiques, modernes et connectés à la mondialisation (comme le delta de la Rivière des Perles en Chine ou la megalopolis japonaise), et des intérieurs continentaux ou ruraux enclavés et marginalisés. De plus, la pauvreté urbaine et la précarité du travail (absence de protection sociale robuste dans certains pays) demeurent des défis majeurs.",
-        "La troisième limite est d'ordre environnemental. L'industrialisation à marche forcée s'est traduite par une surexploitation des ressources naturelles, une pollution atmosphérique dramatique (particulièrement en Chine et en Inde), des émissions massives de gaz à effet de serre et une dégradation des écosystèmes marins et terrestres. L'Asie est devenue l'épicentre de la crise climatique mondiale, subissant de plein fouet les conséquences de ses propres excès productivistes.",
-        "Enfin, la région est le théâtre de tensions géopolitiques explosives. La rivalité hégémonique entre les États-Unis et la Chine, les tensions persistantes autour de Taïwan, les différends territoriaux en mer de Chine méridionale, ainsi que la menace nucléaire nord-coréenne font de l'espace Asie-Pacifique une zone de haute instabilité où une étincelle pourrait embraser l'économie mondiale."
+        "Le dynamisme spectaculaire de l’Asie-Pacifique ne doit pas masquer la persistance de profondes fractures territoriales et sociales. L’espace régional reste très hétérogène : à côté de pays très développés à l’IDH supérieur à 0,90 (Japon, Corée du Sud, Singapour, Hong Kong, Australie) et de géants émergents (Chine, Malaisie, Thaïlande), subsistent des pays encore pauvres ou enclavés (Laos, Cambodge, Birmanie/Myanmar, Timor-Leste) ainsi que la Corée du Nord, isolée et autarcique. À l’échelle nationale, la croissance extravertie a fortement accentué la littoralisation : les métropoles côtières (Tokyo, Séoul, Shanghai, Singapour, Bangkok, Jakarta) concentrent richesses, infrastructures modernes et emplois qualifiés, tandis que les campagnes intérieures accusent un retard persistant.",
+        "Sur le plan social, le miracle économique s’est souvent construit au prix de conditions de travail exigeantes, de faibles protections sociales dans les pays émergents et d’un creusement des inégalités de revenus. La rapidité de l’urbanisation a engendré des mégapoles gigantesques (Grand Tokyo, Delta de la rivière des Perles, Jakarta, Manille) confrontées à la congestion routière, au coût prohibitif du logement et, en Asie du Sud-Est, à l’extension de vastes quartiers précaires (bidonvilles à Manille ou Jakarta). De plus, le secteur informel reste massif dans les économies de l’ASEAN comme l’Indonésie ou les Philippines.",
+        "Sur le plan économique, le modèle extraverti expose fortement la région aux chocs extérieurs. La crise financière asiatique de 1997 (partie de la Thaïlande) avait déjà révélé la vulnérabilité des économies dépendantes des capitaux flottants étrangers. Aujourd’hui encore, la croissance des Dragons, des Tigres et de la Chine reste sensible aux ralentissements de la demande mondiale, aux droits de douane américains et européens, ainsi qu’aux ruptures des chaînes d’approvisionnement. Par ailleurs, plusieurs pays de l’ASEAN risquent le « piège du revenu intermédiaire » : leurs salaires deviennent trop élevés pour concurrencer les pays à très bas coûts, sans qu’ils disposent encore d’un niveau d’innovation suffisant pour rivaliser avec la Corée du Sud ou le Japon.",
+        "Enfin, le coût environnemental de l’émergence asiatique est considérable. L’industrialisation rapide, largement alimentée par le charbon, fait de l’Asie-Pacifique la première région émettrice de gaz à effet de serre de la planète (la Chine seule représente près de 30 % des émissions mondiales de CO2). La pollution atmosphérique affecte gravement la santé urbaine, tandis que la déforestation massive en Indonésie et en Malaisie (pour l’huile de palme et le bois) menace la biodiversité. Parallèlement, la région est l’une des plus vulnérables au changement climatique : montée des eaux menaçant les grands deltas peuplés (Mékong, Jakarta — au point que l’Indonésie construit une nouvelle capitale, Nusantara, à Bornéo), typhons dévastateurs et risques sismiques liés à la ceinture de feu du Pacifique."
+      ],
+      "encadres": [
+        {
+          "type": "ATTENTION",
+          "titre": "Éviter le mythe d’une Asie-Pacifique homogène",
+          "contenu": "Singapour affiche un PIB par habitant supérieur à 80 000 dollars, tandis que celui du Cambodge ou du Laos reste inférieur à 2 500 dollars. L’Asie-Pacifique juxtapose des centres hyper-technologiques, des ateliers industriels émergents et des périphéries rurales encore fragiles."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Le transfert de la capitale indonésienne : symbole du défi écologique",
+          "contenu": "Jakarta, mégapole de plus de 30 millions d’habitants dans son aire urbaine, s’enfonce de plusieurs centimètres par an en raison du pompage excessif des nappes phréatiques et de la montée du niveau marin. L’Indonésie a donc lancé la construction de Nusantara sur l’île de Bornéo.",
+          "conclusion": "Les limites environnementales constituent désormais une contrainte directe sur l’aménagement du territoire en Asie-Pacifique."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "4. Vieillissement démographique et poudrière géopolitique : les nouveaux défis du XXIe siècle",
+      "explication_complete": [
+        "L’un des retournements les plus profonds de l’Asie-Pacifique concerne sa démographie. Le « dividende démographique » qui avait propulsé la croissance pendant cinquante ans s’est épuisé dans toute l’Asie du Nord-Est. Le Japon est déjà engagé dans un déclin démographique prononcé, la Chine a vu sa population commencer à diminuer en 2022, et la Corée du Sud enregistre le taux de fécondité le plus bas du monde (environ 0,72 enfant par femme, suivi de près par Taïwan et Singapour autour de 0,9-1,0). Ce vieillissement ultrarapide menace le dynamisme économique et la soutenabilité des retraites, alors même que l’Asie du Sud-Est (Indonésie, Philippines, Vietnam) conserve une population plus jeune qui attire désormais les investisseurs.",
+        "Sur le plan politique et sécuritaire, l’Asie-Pacifique est devenue le principal théâtre des tensions géopolitiques mondiales, contrastant fortement avec la stabilité pacifiée de l’Union européenne. Contrairement à l’Europe, l’Asie orientale ne dispose pas d’organisation d’intégration politique supranationale ni de réconciliation historique complète : les mémoires de la Seconde Guerre mondiale et de l’impérialisme japonais nourrissent encore des tensions entre Tokyo, Pékin et Séoul. De plus, les régimes politiques y sont très hétérogènes, mêlant démocraties libérales (Japon, Corée du Sud, Taïwan, Australie), régimes communistes ou à parti unique (Chine, Vietnam, Laos, Corée du Nord) et régimes autoritaires ou hybrides.",
+        "Trois grands foyers de tension font peser un risque militaire permanent sur la région. Le détroit de Taïwan est le point le plus sensible : Pékin considère l’île démocratique — qui produit plus de 60 % des semi-conducteurs mondiaux et plus de 90 % des puces les plus avancées via TSMC — comme une province rebelle destinée à être réunifiée, tandis que les États-Unis en garantissent de facto la sécurité. En mer de Chine méridionale, la Chine revendique la quasi-totalité des eaux et des archipels (Spratleys, Paracels) face au Vietnam, aux Philippines, à la Malaisie et à Brunei, dans une zone vitale pour le commerce mondial et riche en ressources halieutiques et en hydrocarbures. Enfin, la péninsule coréenne reste divisée le long du 38e parallèle, sous la menace du programme nucléaire et balistique de la Corée du Nord.",
+        "Ces rivalités régionales s’inscrivent dans l’affrontement stratégique global entre les États-Unis et la Chine dans l’espace « Indo-Pacifique ». Washington renforce ses alliances militaires (AUKUS avec l’Australie et le Royaume-Uni, dialogue Quad avec le Japon, l’Inde et l’Australie) et restreint les exportations de technologies avancées vers Pékin, incitant les multinationales à adopter la stratégie « China + 1 » (diversifier la production vers le Vietnam, l’Indonésie ou l’Inde). Pour les pays de l’ASEAN, le défi majeur consiste à préserver leur neutralité et leur prospérité sans être contraints de choisir entre la puissance économique chinoise et le parapluie sécuritaire américain."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "Le paradoxe du développement asiatique",
-          "contenu": "La puissance économique de l'Asie-Pacifique ne se traduit pas automatiquement par une sécurité humaine homogène ni par une stabilité géopolitique apaisée, la région combinant hyper-modernité économique et archaïsmes sociaux ou risques belliqueux."
+          "titre": "Géant économique, mais espace géopolitiquement fragmenté",
+          "contenu": "Contrairement à l’Union européenne, l’intégration en Asie-Pacifique est essentiellement économique et commerciale (RCEP, ASEAN, firmes transnationales) et non politique : la région reste traversée par des rivalités nationalistes, maritimes et stratégiques majeures."
         },
         {
           "type": "METHODE",
-          "titre": "Traiter la nuance dans une dissertation de géographie",
-          "contenu": "Une copie de terminale de qualité doit obligatoirement nuancer le 'miracle asiatique' en consacrant une partie entière aux limites pour éviter l'apologie béate et montrer un esprit critique affûté."
+          "titre": "Mobiliser les points chauds géopolitiques au BAC",
+          "contenu": "Dans toute composition sur les limites de l’Asie-Pacifique, citez précisément les trois foyers de tension : le détroit de Taïwan (enjeu stratégique des semi-conducteurs), la mer de Chine méridionale (archipels Spratleys/Paracels et routes maritimes) et la péninsule coréenne (arme nucléaire nord-coréenne)."
         }
       ],
       "formules": []
@@ -89,159 +150,299 @@
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Identification des vagues d'industrialisation",
-      "enonce": "Classez les pays suivants selon leur vague d'intégration dans l'industrialisation en Asie orientale : Japon, Vietnam, Corée du Sud, Chine, Singapour, Thaïlande.",
+      "titre": "Identifier les acteurs et vagues du « vol d’oies sauvages »",
+      "enonce": "Classez les territoires suivants selon les quatre vagues d’industrialisation de l’Asie-Pacifique et indiquez pour chaque vague son rôle dans la division régionale du travail : Japon, Corée du Sud, Taïwan, Singapour, Hong Kong, Thaïlande, Malaisie, Indonésie, Vietnam, Chine.",
       "corrige_etapes": [
-        "Première vague (Pionnier) : Japon",
-        "Deuxième vague (Quatre Dragons) : Corée du Sud, Singapour",
-        "Troisième vague (Tigres d'Asie du Sud-Est) : Thaïlande, Vietnam",
-        "Quatrième vague (Géant émergent) : Chine"
+        "1re vague (années 1950-1970) — Le Japon : pays pionnier (« oie de tête »), qui s’est industrialisé en premier puis a délocalisé ses industries de main-d’œuvre vers ses voisins tout en montant en gamme vers la robotique et l’électronique.",
+        "2e vague (années 1960-1980) — Les Quatre Dragons (Corée du Sud, Taïwan, Singapour, Hong Kong) : NPI de première génération devenus des puissances technologiques (semi-conducteurs, automobile, électronique) et des hubs financiers et portuaires mondiaux.",
+        "3e vague (années 1980-2000) — Les Tigres de l’ASEAN (Thaïlande, Malaisie, Indonésie, puis Vietnam) : pôles d’assemblage industriel, d’exportation de composants et de produits manufacturés bénéficiant aujourd’hui des délocalisations depuis la Chine (« China + 1 »).",
+        "4e vague (depuis 1978) — La Chine : ouverture via les ZES, devenue l’« atelier du monde » puis une superpuissance industrielle et technologique capable à son tour d’investir et de délocaliser vers l’Asie du Sud-Est."
       ],
       "necessite_schema": false
     },
     {
       "numero": 2,
-      "type": "Approfondissement",
-      "titre": "Le rôle de l'État stratège",
-      "enonce": "Dans un paragraphe argumenté, expliquez en quoi l'interventionnisme de l'État a été déterminant dans l'émergence des Nouveaux Pays Industrialisés d'Asie, en prenant l'exemple de la Corée du Sud ou de Singapour.",
+      "type": "Application",
+      "titre": "Les facteurs communs de l’émergence asiatique",
+      "enonce": "Expliquez brièvement comment chacun des quatre facteurs suivants a contribué au décollage économique de l’Asie-Pacifique : l’État stratège, la stratégie extravertie, le capital humain, l’interface maritime.",
       "corrige_etapes": [
-        "Définir le concept d'État stratège (pilotage, protectionnisme éducateur, subventions).",
-        "Montrer l'allocation stratégique des ressources financières vers les secteurs prioritaires et l'exportation.",
-        "Illustrer avec les conglomérats (chaebols) ou la planification rigoureuse de Singapour.",
-        "Conclure sur le dépassement du modèle libéral classique."
+        "L’État stratège : il planifie le développement, oriente le crédit vers les secteurs clés, protège temporairement les industries naissantes, construit les infrastructures et favorise l’essor de champions nationaux (chaebols, keiretsu, grandes entreprises chinoises).",
+        "La stratégie extravertie (IPE) : au lieu de se replier sur un marché intérieur étroit, les pays asiatiques ont misé sur les exportations manufacturières pour gagner des devises, réaliser des économies d’échelle et remonter les filières technologiques.",
+        "Le capital humain : investissements massifs dans l’éducation et la formation d’ingénieurs, forte éthique de travail, dividende démographique initial et taux d’épargne élevés finançant l’investissement productif.",
+        "L’interface maritime : la concentration des plus grands ports à conteneurs du monde (Shanghai, Singapour, Ningbo, Busan) et le rôle du détroit de Malacca assurent une connexion rapide et peu coûteuse aux marchés mondiaux."
       ],
       "necessite_schema": false
     },
     {
       "numero": 3,
-      "type": "Sujet_Examen",
-      "titre": "Dissertation géographique : Les contrastes de l'émergence en Asie-Pacifique",
-      "enonce": "Sujet : 'L'Asie-Pacifique, atelier du monde et nouveau centre de gravité de la planète : facteurs de réussite et limites.' Rédigez l'introduction et le plan détaillé d'une dissertation portant sur ce sujet.",
+      "type": "Approfondissement",
+      "titre": "L’Asie-Pacifique face au piège démographique et aux défis écologiques",
+      "enonce": "Montrez que deux des principaux moteurs historiques de la croissance asiatique — la démographie et l’industrialisation rapide — se transforment aujourd’hui en contraintes majeures.",
       "corrige_etapes": [
-        "Amener le sujet : basculement du centre de gravité mondial de l'Atlantique vers le Pacifique.",
-        "Définir les termes : Asie-Pacifique, émergence, atelier du monde.",
-        "Poser la problématique : Comment l'Asie-Pacifique est-elle parvenue à devenir le moteur de l'économie mondiale, et quelles sont les limites et vulnérabilités qui menacent cette hégémonie ?",
-        "Annoncer le plan : I. Les vagues d'industrialisation et les facteurs du succès. II. Les limites internes et externes de ce modèle."
+        "Le retournement démographique : après avoir bénéficié d’une main-d’œuvre jeune et abondante (dividende démographique), l’Asie du Nord-Est connaît le vieillissement le plus rapide du monde (fécondité ~0,72 en Corée du Sud, ~1,0 en Chine et à Taïwan, déclin démographique au Japon et en Chine), ce qui réduit la population active et alourdit les charges sociales.",
+        "Les contrastes internes : seule l’Asie du Sud-Est (Indonésie, Philippines, Vietnam) conserve une démographie plus dynamique, déplaçant progressivement l’attractivité industrielle vers le sud.",
+        "L’impasse environnementale : la croissance fondée sur le charbon et l’industrie lourde a fait de l’Asie-Pacifique la première zone émettrice de CO2, générant une pollution urbaine grave et une déforestation intense en Asie du Sud-Est (huile de palme).",
+        "La vulnérabilité climatique : l’exposition aux typhons, aux séismes et à la montée des eaux menace les littoraux hyper-peuplés (deltas chinois et vietnamiens, Jakarta en Indonésie), imposant des investissements colossaux d’adaptation et de transition verte."
       ],
       "necessite_schema": false
     },
     {
       "numero": 4,
-      "type": "Application",
-      "titre": "Analyse d'une limite environnementale et spatiale",
-      "enonce": "À partir du cas de la Chine, citez deux manifestations concrètes des déséquilibres spatiaux et environnementaux engendrés par la croissance économique rapide.",
+      "type": "Approfondissement",
+      "titre": "Pourquoi dit-on que l’Asie-Pacifique est un géant économique mais un espace géopolitiquement fragile ?",
+      "enonce": "Analysez les principaux foyers de tension géopolitique en Asie-Pacifique et expliquez leurs risques pour l’économie mondiale.",
       "corrige_etapes": [
-        "Déséquilibre spatial : opposition entre le littoral ultradynamique et urbanisé et l'intérieur rural et enclavé.",
-        "Déséquilibre environnemental : pollution atmosphérique critique dans les mégapoles (smog, émissions massives de CO2) et dégradation des ressources en eau."
+        "Absence d’intégration politique : contrairement à l’UE, l’Asie-Pacifique rassemble des régimes politiques opposés (démocraties et régimes autoritaires/communistes) sans institution supranationale ni réconciliation historique achevée.",
+        "Le détroit de Taïwan : point le plus critique ; un conflit paralyserait l’approvisionnement mondial en semi-conducteurs avancés (TSMC produit plus de 90 % des puces les plus sophistiquées) et opposerait directement la Chine aux États-Unis.",
+        "La mer de Chine méridionale : revendications territoriales concurrentes (Chine vs Vietnam, Philippines, Malaisie) autour des archipels Spratleys et Paracels, sur une route maritime par laquelle transite près d’un tiers du commerce maritime mondial.",
+        "La péninsule coréenne et la rivalité sino-américaine : menace nucléaire nord-coréenne et formation de blocs rivaux (AUKUS, Quad côté américain vs montée en puissance navale chinoise), poussant les firmes à sécuriser leurs chaînes de valeur (stratégie « China + 1 »)."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "Dissertation type BAC Sénégal : L’Asie-Pacifique, centre de gravité mondial malgré ses limites ?",
+      "enonce": "Sujet de dissertation (BAC L/S Sénégal) : « L’Asie-Pacifique : une aire de puissance en plein essor, mais confrontée à de profondes limites. » Rédigez une dissertation complète (introduction rédigée, plan détaillé avec transitions, conclusion rédigée).",
+      "corrige_etapes": [
+        "PROBLÉMATIQUE : Comment l’Asie-Pacifique s’est-elle imposée en quelques décennies comme le nouveau centre de gravité de l’économie mondiale, et dans quelle mesure ses fragilités sociales, environnementales, démographiques et géopolitiques menacent-elles la pérennité de son modèle ?",
+        "INTRODUCTION RÉDIGÉE : Alors qu’au milieu du XXe siècle l’Asie orientale apparaissait encore largement rurale, pauvre et ravagée par les guerres, l’Asie-Pacifique s’est imposée en un demi-siècle comme le pôle le plus dynamique de l’économie mondiale. Regroupant plus de 2,2 milliards d’habitants, du Japon à l’Indonésie en passant par la Chine et les Quatre Dragons, cet espace réalise aujourd’hui près d’un tiers du PIB mondial et domine les échanges maritimes internationaux. Pourtant, cette ascension fulgurante s’accompagne de déséquilibres territoriaux profonds, d’une crise écologique aiguë, d’un vieillissement démographique brutal et de tensions géopolitiques majeures. Dès lors, comment expliquer l’émergence spectaculaire de l’Asie-Pacifique et quelles sont les limites qui pèsent aujourd’hui sur sa puissance ? Nous analyserons d’abord les étapes et les ressorts de ce décollage économique, avant d’étudier les fragilités socio-économiques et environnementales du modèle, puis les défis démographiques et géopolitiques qui menacent sa stabilité.",
+        "I. LES ÉTAPES ET LES FACTEURS D’UNE ÉMERGENCE ÉCONOMIQUE SPECTACULAIRE — A. Une industrialisation en vagues successives (« vol d’oies sauvages ») : Japon (vague 1), Quatre Dragons — Corée du Sud, Taïwan, Hong Kong, Singapour — (vague 2), Tigres de l’ASEAN — Thaïlande, Malaisie, Indonésie, Philippines, Vietnam — (vague 3), et Chine depuis 1978 (vague 4), avec une remontée constante des filières vers la haute technologie. B. Des facteurs structurels convergents : rôle de l’État stratège et des champions nationaux (chaebols, keiretsu), stratégie extravertie appuyée sur la première façade portuaire mondiale (Shanghai, Singapour, Busan, détroit de Malacca), investissement massif dans l’éducation et forte épargne, et intégration commerciale régionale (ASEAN, RCEP en 2022). Transition : Toutefois, ce succès économique remarquable génère de puissantes contradictions internes.",
+        "II. DES FRAGILITÉS SOCIO-SPATIALES, ÉCONOMIQUES ET ENVIRONNEMENTALES CROISSANTES — A. Une région très inégale et encore vulnérable : écarts abyssaux de développement entre Singapour/Japon et le Laos/Cambodge, littoralisation excessive et congestion des mégapoles (Jakarta, Manille), persistance des inégalités sociales, dépendance aux marchés extérieurs et risque du « piège du revenu intermédiaire » pour certains pays de l’ASEAN. B. Une crise écologique majeure : émissions massives de CO2 (charbon), pollution atmosphérique urbaine, déforestation en Asie du Sud-Est (huile de palme) et extrême vulnérabilité climatique et sismique (typhons, montée des eaux contraignant l’Indonésie à quitter Jakarta pour Nusantara). Transition : À ces limites socio-écologiques s’ajoutent désormais un basculement démographique et des périls géopolitiques majeurs.",
+        "III. LE DOUBLE DÉFI DU VIEILLISSEMENT ET DES TENSIONS GÉOPOLITIQUES — A. La fin du dividende démographique en Asie du Nord-Est : effondrement de la fécondité en Corée du Sud (~0,72), à Taïwan, en Chine et au Japon, créant des pénuries de main-d’œuvre et un défi financier pour les retraites, alors que la croissance se déplace vers une ASEAN plus jeune. B. Un espace géopolitiquement fragmenté et sous tension : absence d’intégration politique, rivalité sino-américaine (AUKUS, Quad, stratégie « China + 1 »), et trois points chauds majeurs — détroit de Taïwan (enjeu des semi-conducteurs TSMC), mer de Chine méridionale (Spratleys, routes maritimes) et péninsule coréenne (nucléaire nord-coréen).",
+        "CONCLUSION RÉDIGÉE : En définitive, l’Asie-Pacifique constitue incontestablement le cœur économique et maritime du XXIe siècle, fruit d’une combinaison originale entre État stratège, ouverture commerciale, investissement humain et intégration régionale. Néanmoins, l’ampleur de ses inégalités, la gravité de sa crise écologique, le vieillissement brutal de ses sociétés les plus avancées et surtout la montée des rivalités géopolitiques autour de Taïwan et de la mer de Chine méridionale fragilisent cet essor. Pour consolider durablement sa place, l’Asie-Pacifique devra réussir la transition vers une croissance plus verte, plus inclusive et diplomatiquement apaisée — une trajectoire suivie de près par les pays africains, dont le Sénégal, qui s’inspirent parfois de l’État développeur asiatique tout en renforçant leurs liens commerciaux avec ce pôle majeur."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Commentaire de tableau statistique type BAC Sénégal : Les visages contrastés de l’Asie-Pacifique",
+      "enonce": "Document : Indicateurs démographiques et économiques de six pays d’Asie-Pacifique (ordres de grandeur récents, Banque mondiale / PNUD / FMI).\n- Japon : Population 124 M | PIB/hab. nominal : 33 800 $ | IDH : 0,920 | Fécondité : 1,20\n- Corée du Sud : Population 51,7 M | PIB/hab. nominal : 33 100 $ | IDH : 0,929 | Fécondité : 0,72\n- Singapour : Population 6,0 M | PIB/hab. nominal : 84 700 $ | IDH : 0,949 | Fécondité : 0,97\n- Chine : Population 1 409 M | PIB/hab. nominal : 12 600 $ | IDH : 0,788 | Fécondité : 1,00\n- Vietnam : Population 100 M | PIB/hab. nominal : 4 300 $ | IDH : 0,726 | Fécondité : 1,91\n- Cambodge : Population 17 M | PIB/hab. nominal : 1 900 $ | IDH : 0,600 | Fécondité : 2,30\n\nConsignes : 1) Présentez le document et classez ces six pays en grands groupes de développement. 2) Calculez le rapport entre le PIB/hab. de Singapour et celui du Cambodge, puis commentez l’ampleur des contrastes régionaux. 3) Analysez la relation entre niveau de développement et fécondité visible dans le tableau et expliquez-en les conséquences pour l’avenir de l’Asie-Pacifique.",
+      "corrige_etapes": [
+        "1. Présentation et typologie : Tableau statistique (Banque mondiale, PNUD, FMI) comparant six États d’Asie-Pacifique selon leur population, leur PIB/hab., leur IDH et leur indice de fécondité. On distingue trois groupes : les pays très développés à IDH > 0,90 (Singapour, Corée du Sud, Japon, correspondant aux 1re et 2e vagues), les grands pays émergents à IDH élevé (Chine, 0,788, et Vietnam, 0,726, en forte industrialisation), et un pays moins avancé en rattrapage progressif (Cambodge, IDH 0,600).",
+        "2. Calcul et commentaire des écarts : Rapport Singapour / Cambodge = 84 700 / 1 900 ≈ 44,6. Un habitant de Singapour dispose en moyenne d’un PIB par habitant près de 45 fois supérieur à celui d’un habitant du Cambodge. Cet écart considérable illustre l’hétérogénéité extrême de l’Asie-Pacifique : Singapour est une cité-État hyper-connectée, hub financier et portuaire mondial, alors que le Cambodge reste largement agricole et dépendant d’industries légères (textile).",
+        "3. Relation développement / fécondité et enjeux futurs : Le tableau montre une corrélation inverse très nette entre niveau de développement et fécondité. Les pays les plus développés (Corée du Sud 0,72 ; Singapour 0,97 ; Japon 1,20) et déjà la Chine (1,00) affichent des taux très inférieurs au seuil de renouvellement des générations (2,1), annonçant un vieillissement rapide et une contraction de la main-d’œuvre. À l’inverse, le Vietnam (1,91) et le Cambodge (2,30) conservent une population plus jeune, ce qui explique pourquoi les usines et les investissements étrangers se déplacent progressivement de la Chine vers l’Asie du Sud-Est.",
+        "Conclusion : Ce document confirme à la fois la réussite remarquable de l’émergence asiatique (illustrée par la Corée du Sud et Singapour) et ses deux grandes limites structurelles : les inégalités de développement et l’hiver démographique de l’Asie du Nord-Est."
       ],
       "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "Quel pays incarne la première vague d'industrialisation en Asie orientale ?",
+      "question": "Qui a théorisé le modèle du « vol d’oies sauvages » pour expliquer l’industrialisation de l’Asie orientale ?",
       "options": [
-        "La Chine",
-        "Le Japon",
+        "Adam Smith",
+        "Kaname Akamatsu",
+        "John Maynard Keynes",
+        "Deng Xiaoping"
+      ],
+      "correctIndex": 1,
+      "explanation": "L’économiste japonais Kaname Akamatsu a formulé la théorie du vol d’oies sauvages pour décrire le rattrapage industriel par vagues successives."
+    },
+    {
+      "question": "Parmi ces pays, lequel appartient aux « Tigres » (NPI de deuxième génération d’Asie du Sud-Est) ?",
+      "options": [
         "La Corée du Sud",
+        "Le Japon",
+        "La Malaisie",
         "Singapour"
       ],
-      "correctIndex": 1,
-      "explanation": "Le Japon est le pionnier de l'industrialisation en Asie, ayant reconstruit son économie dès l'après-guerre pour devenir la deuxième puissance mondiale dans les années 1960."
+      "correctIndex": 2,
+      "explanation": "La Malaisie (avec la Thaïlande, l’Indonésie, les Philippines puis le Vietnam) appartient aux Tigres d’Asie du Sud-Est."
     },
     {
-      "question": "Quels sont les territoires regroupés sous l'appellation des 'Quatre Dragons' ?",
+      "question": "Comment appelle-t-on les grands conglomérats industriels familiaux sud-coréens (Samsung, Hyundai, LG) ?",
       "options": [
-        "Japon, Chine, Inde, Vietnam",
-        "Corée du Sud, Taïwan, Hong Kong, Singapour",
-        "Thaïlande, Malaisie, Indonésie, Philippines",
-        "Australie, Nouvelle-Zélande, Indonésie, Philippines"
+        "Les keiretsu",
+        "Les chaebols",
+        "Les Mittelstand",
+        "Les kolkhozes"
       ],
       "correctIndex": 1,
-      "explanation": "Les Quatre Dragons (ou Petits Dragons) désignent la Corée du Sud, Taïwan, Hong Kong et Singapour, qui ont émergé lors de la deuxième vague d'industrialisation."
+      "explanation": "Les chaebols sont de puissants conglomérats sud-coréens soutenus historiquement par l’État stratège pour conquérir les marchés mondiaux."
     },
     {
-      "question": "Quel concept qualifie le rôle primordial des gouvernements asiatiques dans l'économie ?",
+      "question": "Quel détroit stratégique relie l’océan Indien à la mer de Chine méridionale et concentre près d’un tiers du commerce maritime mondial ?",
       "options": [
-        "L'État-providence",
-        "L'État gendarme",
-        "L'État stratège",
-        "L'État failli"
+        "Le détroit de Gibraltar",
+        "Le détroit d’Ormuz",
+        "Le détroit de Malacca",
+        "Le détroit de Béring"
       ],
       "correctIndex": 2,
-      "explanation": "L'État stratège désigne l'interventionnisme fort et planifié des gouvernements asiatiques pour orienter l'économie, protéger les industries et stimuler l'exportation."
+      "explanation": "Situé entre la Malaisie, Singapour et l’Indonésie (Sumatra), le détroit de Malacca est l’artère maritime vitale de l’Asie-Pacifique."
     },
     {
-      "question": "Que signifie la 'remontée de filière' (upscaling) ?",
+      "question": "Quel accord commercial entré en vigueur en 2022 forme la plus vaste zone de libre-échange du monde en Asie-Pacifique ?",
       "options": [
-        "Le passage de l'agriculture de subsistance à l'agriculture de plantation",
-        "Le passage d'une production bas de gamme à des produits à haute valeur ajoutée",
-        "La délocalisation des usines vers les campagnes",
-        "L'augmentation des taxes douanières sur les importations"
+        "L’AEUMC",
+        "Le RCEP",
+        "Le Mercosur",
+        "La ZLECAf"
       ],
       "correctIndex": 1,
-      "explanation": "La remontée de filière consiste à monter en gamme technologique, en passant de simples tâches d'assemblage à la conception et la fabrication de produits complexes et technologiques."
+      "explanation": "Le RCEP (Partenariat économique régional global) réunit les 10 pays de l’ASEAN, la Chine, le Japon, la Corée du Sud, l’Australie et la Nouvelle-Zélande."
     },
     {
-      "question": "Quelle est l'une des principales limites environnementales de l'émergence asiatique ?",
+      "question": "Quelle part des exportations mondiales de marchandises est assurée par l’Asie-Pacifique ?",
       "options": [
-        "Le manque total de terres arables",
-        "La raréfaction absolue de l'énergie solaire",
-        "La pollution atmosphérique massive et les émissions de GES",
-        "L'absence totale de ressources en eau douce"
+        "Environ 10 %",
+        "Environ 20 %",
+        "Plus de 35 %",
+        "Environ 70 %"
       ],
       "correctIndex": 2,
-      "explanation": "L'industrialisation rapide et l'usage massif du charbon ont fait de l'Asie-Pacifique l'épicentre des pollutions atmosphériques et des émissions de gaz à effet de serre."
+      "explanation": "L’Asie-Pacifique réalise plus d’un tiers (environ 35 % et plus) des exportations mondiales de marchandises."
     },
     {
-      "question": "Comment qualifie-t-on la Chine dans la mondialisation actuelle en raison de son poids manufacturier ?",
+      "question": "Quel territoire d’Asie-Pacifique occupe une position stratégique mondiale dans la fabrication de semi-conducteurs de pointe (TSMC) ?",
       "options": [
-        "Le grenier du monde",
-        "L'atelier du monde",
-        "La banque du monde",
-        "Le phare du monde"
+        "Le Cambodge",
+        "Taïwan",
+        "Le Laos",
+        "Les Philippines"
       ],
       "correctIndex": 1,
-      "explanation": "La Chine est universellement qualifiée d'« atelier du monde » en raison de son rôle central dans la production et l'assemblage de produits industriels pour la planète."
+      "explanation": "Taïwan (notamment via l’entreprise TSMC) fabrique plus de 60 % des semi-conducteurs mondiaux et plus de 90 % des puces les plus avancées."
+    },
+    {
+      "question": "Quel pays d’Asie-Pacifique enregistre actuellement l’indice de fécondité le plus bas au monde (autour de 0,72 enfant/femme) ?",
+      "options": [
+        "L’Indonésie",
+        "Les Philippines",
+        "La Corée du Sud",
+        "Le Vietnam"
+      ],
+      "correctIndex": 2,
+      "explanation": "La Corée du Sud connaît un effondrement démographique historique avec un indice de fécondité tombé autour de 0,72 enfant par femme."
+    },
+    {
+      "question": "Pourquoi l’Indonésie a-t-elle lancé la construction d’une nouvelle capitale, Nusantara, sur l’île de Bornéo ?",
+      "options": [
+        "Parce que Jakarta est dépeuplée",
+        "Parce que Jakarta souffre de congestion extrême, d’affaissement des sols et de montée des eaux",
+        "Pour se rapprocher de l’Europe",
+        "Parce que Java manque d’accès à la mer"
+      ],
+      "correctIndex": 1,
+      "explanation": "Jakarta s’enfonce progressivement sous l’effet du pompage des nappes phréatiques et du changement climatique, illustrant les défis écologiques régionaux."
+    },
+    {
+      "question": "Que désigne la stratégie « China + 1 » adoptée par de nombreuses firmes transnationales ?",
+      "options": [
+        "Fermer toutes les usines en Asie",
+        "Maintenir une présence en Chine tout en diversifiant la production vers un autre pays (Vietnam, Indonésie, Inde) pour réduire les risques",
+        "Fusionner la Chine et le Japon",
+        "Limiter les exportations asiatiques à un seul produit"
+      ],
+      "correctIndex": 1,
+      "explanation": "Face à la hausse des salaires chinois et aux tensions sino-américaines, les entreprises diversifient leurs sites de production vers l’ASEAN ou l’Inde."
+    },
+    {
+      "question": "Quelle mer est le théâtre de vives revendications territoriales opposant la Chine au Vietnam, aux Philippines et à la Malaisie ?",
+      "options": [
+        "La mer Baltique",
+        "La mer de Chine méridionale",
+        "La mer Rouge",
+        "La mer Noire"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les archipels des Spratleys et des Paracels en mer de Chine méridionale concentrent des enjeux maritimes, halieutiques et énergétiques majeurs."
+    },
+    {
+      "question": "Qu’est-ce que le « piège du revenu intermédiaire » qui menace certains pays émergents d’Asie du Sud-Est ?",
+      "options": [
+        "Une situation où les salaires augmentent trop pour rester compétitif dans le bas de gamme, sans assez d’innovation pour rivaliser dans la haute technologie",
+        "L’interdiction d’exporter vers les pays riches",
+        "La baisse brutale des prix du pétrole",
+        "L’absence totale de ports maritimes"
+      ],
+      "correctIndex": 0,
+      "explanation": "Pour éviter ce piège, les économies émergentes doivent investir massivement dans la recherche, l’éducation supérieure et la montée en gamme."
     }
   ],
   "fiche_memo": [
-    "Modèle des oies sauvages : transmission séquentielle de l'industrialisation du Japon vers les suiveurs.",
-    "Quatre vagues successives : Japon, 4 Dragons, Tigres d'Asie du Sud-Est, Chine.",
-    "État stratège : interventionnisme étatique fort orienté vers l'exportation et le soutien aux industries clés.",
-    "Capital humain : investissement massif dans l'éducation, la formation technique et les valeurs confucéennes.",
-    "Remontée de filière : transition de la sous-traitance simple vers la haute technologie et la R&D.",
-    "Limites structurelles : dépendance extérieure, fortes inégalités spatiales et sociales, crises environnementales et tensions géopolitiques."
+    "Poids mondial : > 2,2 milliards d’habitants (~28 % du monde), près d’un tiers du PIB mondial, > 35 % des exportations mondiales, 7 des 10 premiers ports à conteneurs du monde.",
+    "Modèle du « vol d’oies sauvages » (Akamatsu) : industrialisation par vagues successives et remontée de filière : Japon -> 4 Dragons (Corée du Sud, Taïwan, Hong Kong, Singapour) -> Tigres de l’ASEAN (Thaïlande, Malaisie, Indonésie, Philippines, Vietnam) -> Chine.",
+    "Facteurs clés de l’émergence : État stratège (chaebols, keiretsu, infrastructures), stratégie extravertie (IPE), investissement massif dans l’éducation, forte épargne et ouverture maritime (détroit de Malacca).",
+    "Intégration régionale : ASEAN (10 pays, 1967), APEC, réseaux de la diaspora chinoise, commerce intrarégional > 55 %, et RCEP (2022, plus vaste zone de libre-échange au monde à 15 pays).",
+    "Limites socio-spatiales : forts écarts de richesse (Singapour ~84 700 $/hab. vs Cambodge ~1 900 $/hab.), littoralisation excessive, congestion des mégapoles et risque du piège du revenu intermédiaire.",
+    "Limites écologiques : 1re région émettrice de CO2 (charbon), pollution urbaine, déforestation en Asie du Sud-Est, vulnérabilité aux typhons et à la montée des eaux (transfert de Jakarta vers Nusantara).",
+    "Retournement démographique : vieillissement ultrarapide en Asie du Nord-Est (Corée du Sud ~0,72 enfant/femme, Japon et Chine en déclin démographique) face à une ASEAN plus jeune.",
+    "Tensions géopolitiques : absence d’intégration politique, rivalité Chine/USA (AUKUS, Quad, stratégie « China + 1 »), détroit de Taïwan (semi-conducteurs TSMC), mer de Chine méridionale et Corée du Nord."
   ],
   "lexique": [
     {
-      "terme": "État stratège",
-      "definition": "État qui intervient activement dans l'économie pour orienter la production, soutenir les entreprises nationales et conquérir des parts de marché extérieures."
+      "terme": "Vol d’oies sauvages",
+      "definition": "Modèle formulé par Kaname Akamatsu décrivant la diffusion par vagues de l’industrialisation en Asie orientale par délocalisation des industries matures du leader vers les pays suiveurs."
     },
     {
-      "terme": "Dragons (NPI)",
-      "definition": "Expression désignant la Corée du Sud, Taïwan, Hong Kong et Singapour, caractérisés par une croissance industrielle fulgurante dès les années 1970."
+      "terme": "Quatre Dragons",
+      "definition": "Nouveaux Pays Industrialisés (NPI) de première génération en Asie : Corée du Sud, Taïwan, Hong Kong et Singapour."
+    },
+    {
+      "terme": "Tigres (ou Bébés Tigres)",
+      "definition": "Pays émergents d’Asie du Sud-Est industrialisés à partir des années 1980 (Thaïlande, Malaisie, Indonésie, Philippines, rejoints par le Vietnam)."
+    },
+    {
+      "terme": "ASEAN (ANASE)",
+      "definition": "Association des nations de l’Asie du Sud-Est, fondée en 1967 et regroupant 10 pays dans une zone de coopération économique et diplomatique."
+    },
+    {
+      "terme": "RCEP",
+      "definition": "Partenariat économique régional global entré en vigueur en 2022 : plus grande zone de libre-échange du monde (10 pays de l’ASEAN + Chine, Japon, Corée du Sud, Australie, Nouvelle-Zélande)."
+    },
+    {
+      "terme": "État stratège (ou développeur)",
+      "definition": "État qui pilote activement l’industrialisation par la planification, le crédit orienté, les infrastructures et le soutien aux entreprises exportatrices."
     },
     {
       "terme": "Remontée de filière",
-      "definition": "Processus par lequel un pays évolue d'activités industrielles simples à faible valeur ajoutée vers des productions technologiques complexes."
+      "definition": "Passage progressif d’industries simples à faible valeur ajoutée (textile, assemblage) vers des secteurs technologiques complexes (automobile, électronique, semi-conducteurs)."
     },
     {
       "terme": "Chaebol",
-      "definition": "Grand conglomérat industriel sud-coréen diversifié, contrôlé par une famille et soutenu historiquement par l'État."
+      "definition": "Grand conglomérat industriel et financier sud-coréen, souvent familial, actif dans de multiples secteurs (ex. Samsung, Hyundai, LG)."
     },
     {
-      "terme": "Chaînes globales de valeur (CGV)",
-      "definition": "Fragmentation des étapes de production d'un bien à travers différents pays du monde, caractéristique de la mondialisation contemporaine."
+      "terme": "Détroit de Malacca",
+      "definition": "Passage maritime étroit entre la Malaisie, Singapour et Sumatra (Indonésie), par lequel transite près d’un tiers du commerce maritime mondial."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Vagues d’émergence",
+      "front": "Quelles sont les quatre vagues du « vol d’oies sauvages » en Asie-Pacifique ?",
+      "back": "1) Japon ; 2) Quatre Dragons (Corée du Sud, Taïwan, Hong Kong, Singapour) ; 3) Tigres de l’ASEAN (Thaïlande, Malaisie, Indonésie, Philippines, Vietnam) ; 4) Chine."
     },
     {
-      "terme": "Zone Économique Spéciale (ZES)",
-      "definition": "Territoire bénéficiant d'un régime fiscal et douanier très attractif pour attirer les investissements directs étrangers (IDE)."
+      "tag": "Facteurs",
+      "front": "Citez quatre facteurs communs expliquant l’émergence de l’Asie-Pacifique.",
+      "back": "L’État stratège, l’industrialisation tournée vers l’exportation (IPE), l’investissement massif dans l’éducation et l’épargne, et une façade maritime exceptionnelle."
+    },
+    {
+      "tag": "Intégration",
+      "front": "Qu’est-ce que le RCEP entré en vigueur en 2022 ?",
+      "back": "La plus vaste zone de libre-échange au monde, regroupant 15 pays d’Asie-Pacifique (ASEAN + Chine, Japon, Corée du Sud, Australie, Nouvelle-Zélande)."
+    },
+    {
+      "tag": "Limites",
+      "front": "Quelles sont les grandes limites environnementales de la croissance asiatique ?",
+      "back": "Forte dépendance au charbon (1re zone émettrice de CO2), pollution urbaine, déforestation en Asie du Sud-Est et vulnérabilité climatique (typhons, montée des eaux à Jakarta)."
+    },
+    {
+      "tag": "Démographie",
+      "front": "Quel paradoxe démographique traverse aujourd’hui l’Asie-Pacifique ?",
+      "back": "L’Asie du Nord-Est vieillit et décline très vite (Corée du Sud ~0,72 enfant/femme, Japon, Chine), tandis que l’Asie du Sud-Est (Indonésie, Vietnam, Philippines) reste plus jeune."
+    },
+    {
+      "tag": "Géopolitique",
+      "front": "Quels sont les trois principaux foyers de tension géopolitique en Asie-Pacifique ?",
+      "back": "Le détroit de Taïwan (enjeu des semi-conducteurs TSMC), la mer de Chine méridionale (archipels Spratleys/Paracels) et la péninsule coréenne (nucléaire nord-coréen)."
     }
   ],
   "metadata_future": {
     "wolof_pret": false
-  },
-  "partie": "Programme officiel",
-  "resume_court": "Analyse approfondie des vagues d'industrialisation en Asie-Pacifique, des facteurs communs de réussite (État stratège, éducation, remontée de filière) et des limites structurelles, environnementales et géopolitiques."
+  }
 }

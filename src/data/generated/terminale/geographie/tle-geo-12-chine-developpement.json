@@ -6,245 +6,443 @@
   "numero_chapitre": 12,
   "titre_chapitre": "La Chine : modèle de développement économique et social",
   "duree_heures": 4,
+  "partie": "Partie IV — L’Asie-Pacifique",
+  "resume_court": "Depuis les réformes d’ouverture de 1978, l’« économie socialiste de marché » a propulsé la Chine du statut de pays pauvre à celui de deuxième puissance économique mondiale, premier exportateur de marchandises et leader des technologies vertes et numériques. Toutefois, ce modèle original affronte aujourd’hui de redoutables défis : déséquilibres littoraux/intérieurs, crise immobilière, pollution, inégalités sociales et rivalité stratégique avec les États-Unis.",
   "objectifs_pedagogiques": [
-    "Expliquer la montée en puissance économique de la Chine depuis 1978 (2e PIB, 1er exportateur de biens)",
-    "Montrer le passage de l’industrie à bas coût vers la haute technologie (5G, IA, solaire, spatial)",
-    "Analyser les fractures territoriales et sociales (littoral riche vs intérieur, pollution, droits)"
+    "Expliquer les fondements et les étapes du modèle chinois de développement depuis 1978 (« économie socialiste de marché », décollectivisation, ZES, entrée à l’OMC en 2001).",
+    "Montrer la montée en gamme de l’économie chinoise, de l’« atelier du monde » à bas coûts vers une superpuissance technologique et industrielle (5G, IA, véhicules électriques, solaire, spatial).",
+    "Analyser le déploiement géopolitique et géoéconomique mondial de la Chine, notamment à travers les Nouvelles Routes de la Soie (BRI) et la coopération sino-africaine.",
+    "Évaluer les fractures territoriales, sociales, financières et environnementales ainsi que les tensions géopolitiques qui remettent en question le modèle chinois."
   ],
   "prerequis": [
-    "Maîtrise des concepts de mondialisation et de division internationale du travail (DIT)",
-    "Connaissance des grandes puissances traditionnelles (USA, UE)",
-    "Notions de base sur l'organisation de l'espace asiatique"
+    "Connaissance des problèmes démographiques chinois (vieillissement, ligne Hu, mingong, urbanisation).",
+    "Maîtrise des notions de mondialisation, de division internationale du travail (DIT), d’IDE et de puissance complète.",
+    "Repères sur la place de la Chine en Asie-Pacifique et dans la rivalité avec les États-Unis."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Comment qualifie-t-on le système économique mis en place par Deng Xiaoping à partir de 1978 ?",
+      "options": [
+        "Le libéralisme intégral sans État",
+        "L’économie socialiste de marché",
+        "Le collectivisme autarcique",
+        "Le mercantilisme féodal"
+      ],
+      "correctIndex": 1,
+      "explanation": "L’économie socialiste de marché associe les mécanismes capitalistes (marché, entreprises privées, IDE) au contrôle politique et stratégique du Parti communiste chinois."
+    },
+    {
+      "question": "En quelle année l’entrée de la Chine à l’Organisation mondiale du commerce (OMC) a-t-elle accéléré son statut d’« atelier du monde » ?",
+      "options": [
+        "1978",
+        "1989",
+        "2001",
+        "2013"
+      ],
+      "correctIndex": 2,
+      "explanation": "L’adhésion à l’OMC en décembre 2001 a ouvert les marchés mondiaux aux exportations chinoises et déclenché une vague massive d’IDE en Chine."
+    },
+    {
+      "question": "Quel mégaprojet d’infrastructures terrestres et maritimes lancé en 2013 par Xi Jinping vise à relier la Chine à l’Asie, l’Afrique et l’Europe ?",
+      "options": [
+        "Le plan Marshall",
+        "Les Nouvelles Routes de la Soie (Belt and Road Initiative — BRI)",
+        "Le pacte de Varsovie",
+        "Le traité de Rome"
+      ],
+      "correctIndex": 1,
+      "explanation": "L’initiative « la Ceinture et la Route » (Nouvelles Routes de la Soie, BRI) finance ports, voies ferrées, routes et centrales électriques dans plus de 140 pays."
+    }
   ],
   "sections": [
     {
-      "titre": "1. Les fondements et les étapes de l'émergence économique (depuis 1978)",
+      "titre": "1. L’économie socialiste de marché : de la rupture de 1978 au géant commercial mondial",
       "explication_complete": [
-        "L'histoire économique contemporaine de la Chine est marquée par la rupture de 1978, date à laquelle Deng Xiaoping initie la politique de réforme et d'ouverture (Gaige Kaifang). Cette transition s'éloigne du modèle collectiviste maoïste pour instaurer une économie socialiste de marché, combinant le pragmatisme capitaliste et le contrôle politique strict du Parti communiste chinois.",
-        "La première phase des réformes se concentre sur l'agriculture avec la dissolution des communes populaires et l'instauration du système de responsabilité familiale. Cette libéralisation libère une importante main-d'œuvre rurale et génère des excédents indispensables au financement de l'industrialisation. Progressivement, la décentralisation et l'autorisation de la propriété privée transforment le tissu productif.",
-        "La stratégie d'ouverture extérieure repose dans un premier temps sur la création des Zones Économiques Spéciales (ZES) à partir de 1980, localisées principalement sur le littoral oriental (Shenzhen, Zhuhai, Xiamen, Shantou). Ces enclaves bénéficient d'avantages fiscaux majeurs, d'infrastructures modernes et d'une flexibilité réglementaire pour attirer les Investissements Directs Étrangers (IDE) et acquérir des transferts de technologie."
+        "À la mort de Mao Zedong en 1976, la Chine est un pays majoritairement rural, très pauvre et isolé du commerce international. En 1978, Deng Xiaoping engage une rupture historique baptisée politique de « réforme et d’ouverture » (Gaige Kaifang). Ce modèle original, théorisé sous le nom d’« économie socialiste de marché », combine l’ouverture pragmatique aux mécanismes du capitalisme (initiative privée, profit, concurrence, investissements étrangers) et le maintien d’un État fort dirigé par le Parti communiste chinois (PCC), qui contrôle les secteurs stratégiques (banques publiques, énergie, télécommunications, infrastructures) et fixe la planification quinquennale.",
+        "Les réformes débutent dans les campagnes par la décollectivisation : les communes populaires sont dissoutes au profit du « système de responsabilité familiale », qui autorise les paysans à vendre leurs surplus sur le marché libre. La production agricole bondit, éradiquant la famine et libérant des centaines de millions de bras pour l’industrie. Simultanément, à partir de 1980, Pékin crée sur le littoral sud-est les premières Zones Économiques Spéciales (ZES : Shenzhen, Zhuhai, Shantou, Xiamen, puis Hainan). Dotées d’avantages fiscaux, de droits de douane réduits et d’infrastructures modernes, elles servent de laboratoires capitalistes attirant les capitaux de la diaspora chinoise (Hong Kong, Taïwan) puis des firmes occidentales et japonaises.",
+        "L’ouverture s’élargit progressivement aux grandes villes côtières (Shanghai-Pudong, Tianjin, Canton), puis connaît un coup d’accélérateur décisif avec l’entrée de la Chine à l’Organisation mondiale du commerce (OMC) en décembre 2001. Entre 1980 et 2010, le PIB chinois progresse à un rythme moyen proche de 9 à 10 % par an. En 2010, la Chine dépasse le Japon pour devenir la deuxième puissance économique mondiale (PIB nominal aujourd’hui autour de 18 000 milliards de dollars, et première économie mondiale en parité de pouvoir d’achat). Elle est devenue le premier exportateur mondial de marchandises (~14 % des exportations mondiales) et le premier producteur industriel de la planète (près de 30 % de la production manufacturière mondiale).",
+        "Ce succès économique s’est accompagné de la plus grande réduction de la pauvreté de l’histoire humaine : selon la Banque mondiale, près de 800 millions de Chinois sont sortis de l’extrême pauvreté en quarante ans. Une vaste classe moyenne urbaine de plus de 400 millions de consommateurs a émergé, faisant de la Chine un marché intérieur incontournable pour toutes les multinationales, tout en faisant du pays la première puissance agricole mondiale en volume (riz, blé, légumes, viande porcine, aquaculture) pour nourrir son milliard et demi d’habitants."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "L'économie socialiste de marché",
-          "contenu": "Concept théorique formulé par le PCC consistant à utiliser les mécanismes du marché capitaliste (recherche du profit, concurrence, investissement privé) sous la direction politique et stratégique de l'État central."
+          "titre": "Les quatre temps de l’émergence chinoise",
+          "contenu": "1) 1978 : décollectivisation agricole et début des réformes ; 2) 1980 : création des ZES littorales (Shenzhen) ; 3) 2001 : entrée à l’OMC et statut d’« atelier du monde » ; 4) depuis 2013-2015 : montée en gamme technologique (« Made in China 2025 ») et projection mondiale (Nouvelles Routes de la Soie)."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Le rôle décisif des Zones Économiques Spéciales (ZES)",
+          "contenu": "Localisées stratégiquement face à Hong Kong (Shenzhen), Macao (Zhuhai) et Taïwan (Xiamen), les ZES ont permis à la Chine de capter les capitaux et les savoir-faire technologiques étrangers tout en gardant le contrôle politique du reste du pays.",
+          "conclusion": "Les ZES ont servi de portes d’entrée de la mondialisation en Chine avant de se diffuser à toute la façade littorale."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "2. De l’« atelier du monde » à la superpuissance technologique et verte",
+      "explication_complete": [
+        "Longtemps cantonnée à l’assemblage de produits bas de gamme à forte intensité de main-d’œuvre (textile, jouets, chaussures), la Chine a opéré depuis les années 2010 une spectaculaire montée en gamme industrielle et technologique. Face à la hausse des salaires côtiers et à la volonté de ne plus dépendre des technologies étrangères, Pékin a lancé le plan stratégique « Made in China 2025 », soutenu par un effort massif de recherche et développement (plus de 2,6 % du PIB, 2e budget mondial de R&D derrière les États-Unis et 1er déposant mondial de brevets internationaux).",
+        "La Chine s’est ainsi imposée comme un leader mondial dans les technologies de la transition énergétique et de la mobilité électrique. Elle produit aujourd’hui plus de 80 % des panneaux solaires mondiaux, domine le raffinage des minerais critiques (lithium, cobalt, terres rares indispensables aux batteries et éoliennes) et contrôle plus de 60 % du marché mondial des batteries électriques (avec le géant CATL). Dans l’automobile, la Chine est devenue en 2023 le premier exportateur mondial de voitures, dépassant le Japon, portée par des champions des véhicules électriques tels que BYD, Geely ou NIO.",
+        "Dans le secteur numérique et les infrastructures de pointe, la Chine a bâti un écosystème autonome rivalisant avec la Silicon Valley américaine. Ses géants technologiques — les BATX (Baidu, Alibaba, Tencent, Xiaomi) auxquels s’ajoutent ByteDance (TikTok) et Huawei — dominent le commerce électronique, les paiements mobiles, les réseaux 5G et investissent massivement dans l’intelligence artificielle. Parallèlement, la Chine possède le plus vaste réseau de trains à grande vitesse du monde (plus de 45 000 km, soit plus des deux tiers du réseau mondial), des ports ultra-automatisés (Shanghai, Ningbo-Zhoushan, Shenzhen) et un programme spatial ambitieux (station spatiale Tiangong, sondes lunaires Chang’e et martiennes).",
+        "Toutefois, cette souveraineté technologique reste encore incomplète sur certains maillons critiques : malgré des investissements colossaux, la Chine dépend toujours en partie des équipements occidentaux (comme les machines de lithographie néerlandaises ASML) et taïwanais (TSMC) pour les semi-conducteurs les plus avancés, ce qui constitue le cœur de la guerre technologique actuelle avec les États-Unis."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Les « trois nouveaux piliers » des exportations chinoises",
+          "contenu": "Autrefois dominées par le textile et l’électronique assemblée, les exportations chinoises reposent désormais sur trois nouveaux moteurs verts : les véhicules électriques (BYD), les batteries lithium-ion (CATL) et les panneaux photovoltaïques."
         },
         {
           "type": "METHODE",
-          "titre": "Analyser une rupture géopolitique",
-          "contenu": "Pour traiter l'année 1978 en dissertation, il convient d'exposer la situation de départ (pauvreté endémique, isolement), de détailler les vecteurs du changement (ZES, décollectivisation) et d'évaluer les résultats quantitatifs et qualitatifs sur la longue durée."
+          "titre": "Actualiser ses exemples chinois au BAC",
+          "contenu": "Évitez de décrire la Chine uniquement comme une « usine à bas coût ». Montrez sa double nature actuelle : elle conserve une immense base manufacturière tout en étant devenue un champion mondial de la 5G (Huawei), de la voiture électrique (BYD), du solaire, du spatial et de la grande vitesse ferroviaire."
         }
       ],
-      "formules": [
-        "Taux de croissance annuel moyen du PIB > 9% sur la période 1980-2010"
-      ]
+      "formules": []
     },
     {
-      "titre": "2. De l'atelier du monde à la puissance technologique",
+      "titre": "3. La projection mondiale : Nouvelles Routes de la Soie et partenariat sino-africain",
       "explication_complete": [
-        "Pendant plus de trois décennies, la Chine s'est imposée comme l'atelier du monde en capitalisant sur une main-d'œuvre abondante, disciplinée et peu coûteuse. Le pays s'est spécialisé dans l'assemblage de produits à faible valeur ajoutée, inondant les marchés mondiaux de biens de consommation courante et s'affirmant comme le premier exportateur mondial de marchandises.",
-        "Cependant, face à la hausse des salaires, au vieillissement démographique et aux pressions environnementales, le modèle fondé sur le bas coût s'essouffle. La Chine opère alors une mutation structurelle profonde formalisée par les plans stratégiques nationaux, tels que Made in China 2025. L'objectif est de s'affranchir de la simple sous-traitance pour maîtriser les chaînes de valeur mondiales.",
-        "Aujourd'hui, la puissance chinoise s'illustre dans les technologies de pointe : déploiement des réseaux 5G, essor de l'intelligence artificielle, domination sur les énergies renouvelables (panneaux solaires, éoliennes, batteries au lithium) et affirmation d'un programme spatial ambitieux (station spatiale Tiangong, exploration lunaire et martienne)."
+        "Pour sécuriser ses approvisionnements en matières premières et en énergie, trouver de nouveaux débouchés à ses surcapacités industrielles (acier, ciment, BTP) et accroître son influence diplomatique, la Chine déploie depuis 2013 une stratégie mondiale d’envergure : les Nouvelles Routes de la Soie (Belt and Road Initiative — BRI, ou « la Ceinture et la Route »). Lancé par le président Xi Jinping, ce programme repose sur deux grands axes : une « Ceinture économique terrestre » reliant la Chine à l’Europe via l’Asie centrale et la Russie (corridors ferroviaires et oléoducs), et une « Route maritime de la Soie du XXIe siècle » reliant les ports chinois à l’Asie du Sud-Est, à l’océan Indien, à l’Afrique orientale et à la Méditerranée (prise de contrôle ou participation dans de grands ports comme Le Pirée en Grèce, Gwadar au Pakistan ou Djibouti).",
+        "Plus de 140 pays ont signé des accords dans le cadre de la BRI, financés par des banques publiques chinoises et la Banque asiatique d’investissement pour les infrastructures (AIIB). Ce réseau renforce la centralité de la Chine dans les échanges mondiaux : Pékin est devenu le premier partenaire commercial de plus de 120 pays, devant les États-Unis et l’Union européenne. Parallèlement, la Chine cherche à internationaliser sa monnaie (le yuan / renminbi) et à élargir son influence diplomatique au sein des pays du « Sud global », notamment via l’élargissement du groupe des BRICS+ en 2024.",
+        "L’Afrique occupe une place stratégique majeure dans cette projection. La Chine est depuis 2009 le premier partenaire commercial du continent africain et l’un de ses principaux bailleurs d’infrastructures (ports, autoroutes, chemins de fer, barrages, stades, réseaux 4G/5G), dans le cadre du Forum sur la coopération sino-africaine (FOCAC). Au Sénégal, cette coopération s’est concrétisée par des réalisations majeures telles que l’autoroute Ila Touba, le Grand Théâtre national, le Musée des Civilisations noires, l’arène nationale de lutte, des parcs industriels (Diamniadio) et des échanges commerciaux croissants (arachide, produits halieutiques, biens d’équipement).",
+        "Si cette présence chinoise comble un déficit criant d’infrastructures dans les pays en développement, elle suscite aussi des critiques et des rééquilibrages. Plusieurs pays partenaires s’inquiètent de l’asymétrie des échanges (exportation de matières premières brutes contre importation de produits manufacturés chinois), de l’endettement élevé envers les banques chinoises (débat autour de la « diplomatie du piège de la dette » au Sri Lanka ou en Zambie) et du faible transfert de main-d’œuvre locale sur certains chantiers. Pékin tend aujourd’hui à réorienter la BRI vers des projets plus ciblés, plus verts et financièrement plus soutenables (« petits mais beaux projets »)."
       ],
       "encadres": [
         {
           "type": "EXEMPLE_RESOLU",
-          "titre": "La transition des bas coûts vers la haute technologie",
-          "contenu": "Exemple de Shenzhen : autrefois simple village de pêcheurs et zone d'assemblage textile, la ville est devenue la Silicon Valley chinoise, abritant les sièges sociaux de géants mondiaux tels que Huawei, Tencent et DJI.",
-          "conclusion": "Cette mutation illustre le passage d'une économie de main-d'œuvre à une économie de l'innovation."
+          "titre": "La coopération Chine-Sénégal : un cas concret de la BRI en Afrique",
+          "contenu": "Premier pays d’Afrique de l’Ouest à signer un protocole sur les Nouvelles Routes de la Soie (2018), le Sénégal a bénéficié de financements chinois pour l’autoroute Ila Touba, le Musée des Civilisations noires et le parc industriel de Diamniadio, tout en cherchant à diversifier ses exportations agricoles vers le marché chinois.",
+          "conclusion": "Un exemple local précis (Sénégal / FOCAC) valorise fortement une copie de BAC."
         },
         {
           "type": "ATTENTION",
-          "titre": "Piège du revenu intermédiaire",
-          "contenu": "La transition technologique est une nécessité absolue pour la Chine afin d'éviter le piège du revenu intermédiaire, qui guette les pays dont les avantages comparatifs salariaux s'étiolent avant d'avoir atteint le niveau d'innovation des économies avancées."
+          "titre": "Présenter un bilan nuancé des Nouvelles Routes de la Soie",
+          "contenu": "Ne présentez la BRI ni comme une aide purement désintéressée ni uniquement comme un piège néocolonial : elle répond d’abord aux intérêts économiques et géopolitiques de la Chine, tout en répondant à un besoin réel d’infrastructures des pays du Sud qui négocient désormais plus fermement leurs conditions."
         }
       ],
-      "formules": [
-        "Dépenses en Recherche & Développement (R&D) > 2,4 % du PIB national"
-      ]
+      "formules": []
     },
     {
-      "titre": "3. Les contradictions du modèle : fractures spatiales et sociales",
+      "titre": "4. Limites internes et tensions externes : le modèle chinois à la croisée des chemins",
       "explication_complete": [
-        "Le miracle économique chinois s'accompagne d'inégalités territoriales colossales. La prospérité s'est concentrée sur le littoral oriental, tandis que l'intérieur des terres et les provinces occidentales (Xinjiang, Tibet, Qinghai) accusent un retard de développement manifeste, malgré les politiques de grand développement de l'Ouest (Xibu Daokaifa).",
-        "Sur le plan social, la libéralisation a fracturé la société entre une classe moyenne urbaine modernisée et une paysannerie souvent précaire. Le système du Hukou (enregistrement des ménages) institutionnalise cette division en privant les centaines de millions de travailleurs migrants (Mingong) installés en ville des services sociaux de base (éducation, santé).",
-        "Enfin, le coût environnemental de cette croissance fulgurante est considérable : pollution atmosphérique chronique des métropoles industrielles, raréfaction des ressources en eau, dégradation des sols et contribution majeure de la Chine aux émissions mondiales de gaz à effet de serre, même si le pays investit massivement dans la transition écologique."
+        "Malgré sa puissance impressionnante, le modèle de développement chinois montre aujourd’hui des signes d’essoufflement structurel. La croissance annuelle du PIB, autrefois proche de 10 %, a ralenti autour de 4,5 à 5 %. Le pays traverse une grave crise immobilière depuis 2021 (symbolisée par la faillite de géants comme Evergrande et Country Garden) : l’immobilier, qui pesait près de 25 à 30 % du PIB, a laissé des millions de logements invendus, fragilisant les finances des collectivités locales lourdement endettées et sapant la confiance des ménages. Parallèlement, la consommation intérieure demeure trop faible (autour de 38-40 % du PIB contre près de 68 % aux États-Unis), obligeant l’économie à dépendre encore fortement des exportations et des investissements publics.",
+        "Les fractures territoriales et sociales restent très marquées malgré les politiques de rééquilibrage (« développement du Grand Ouest »). Le PIB par habitant des métropoles littorales (Pékin, Shanghai, Shenzhen, dépassant 25 000 à 30 000 dollars) est trois à quatre fois supérieur à celui des provinces rurales intérieures (Gansu, Guizhou, Yunnan). Les inégalités de revenus (coefficient de Gini élevé, autour de 0,46) opposent une élite de milliardaires urbains à des centaines de millions de ruraux et de mingong disposant d’une protection sociale limitée. Par ailleurs, le chômage des jeunes diplômés urbains a fortement augmenté, révélant un décalage entre l’essor universitaire et les emplois qualifiés disponibles.",
+        "Sur le plan écologique, la facture de quarante ans de croissance hyper-industrielle est extrêmement lourde. Première émettrice mondiale de CO2 (environ 30 % des émissions planétaires), la Chine tire encore plus de la moitié de son électricité du charbon. La pollution de l’air, des sols (métaux lourds) et des grands fleuves (Yangzi, fleuve Jaune) constitue un enjeu sanitaire et politique majeur. Face à cette urgence, Pékin mène une politique paradoxale : tout en continuant d’ouvrir des centrales à charbon pour garantir sa sécurité énergétique, la Chine investit plus que tout autre pays au monde dans les énergies renouvelables (solaire, éolien, hydroélectricité) et vise un pic d’émissions avant 2030 et la neutralité carbone en 2060.",
+        "Enfin, la montée en puissance de la Chine se heurte à un durcissement géopolitique et commercial international. La rivalité stratégique avec les États-Unis se traduit par des guerres tarifaires (droits de douane élevés sur les véhicules électriques et panneaux solaires chinois, y compris côté européen face aux surcapacités chinoises), des sanctions technologiques sur les puces d’intelligence artificielle et la stratégie occidentale de « dérisquage » (de-risking) des chaînes d’approvisionnement. Conjuguées au vieillissement démographique et au durcissement autoritaire du contrôle politique intérieur, ces contraintes obligent la Chine à réinventer son modèle autour de la consommation domestique, de l’innovation et de la transition écologique."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "Le système du Hukou",
-          "contenu": "Héritage institutionnel liant les droits sociaux d'un citoyen à son lieu de naissance rural ou urbain. Sa réforme progressive vise à fluidifier le marché du travail tout en limitant l'hyper-urbanisation."
+          "titre": "Le paradoxe écologique chinois",
+          "contenu": "La Chine est simultanément le premier pollueur de la planète (~30 % du CO2 mondial, forte dépendance au charbon) et le premier investisseur mondial dans la transition verte (plus de la moitié des nouvelles capacités solaires et éoliennes installées chaque année dans le monde)."
         },
         {
-          "type": "METHODE",
-          "titre": "Traiter la contradiction du développement",
-          "contenu": "En géographie, toute puissance économique doit être analysée à travers son revers spatial et social. Il faut systématiquement opposer le 'rayonnement macroéconomique' aux 'fragilités internes'."
+          "type": "ATTENTION",
+          "titre": "Bien distinguer croissance ralentie et effondrement",
+          "contenu": "Si la Chine connaît une crise immobilière, un ralentissement autour de 5 % et un vieillissement rapide, son économie de 18 000 milliards de dollars conserve une puissance industrielle, technologique et commerciale sans équivalent : elle est en phase de maturation et de rééquilibrage plutôt que d’effondrement."
         }
       ],
-      "formules": [
-        "Coefficient de Gini persistant au-dessus du seuil d'alerte international (environ 0,46)"
-      ]
+      "formules": []
     }
   ],
   "exercices": [
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Définition et repérage des Zones Économiques Spéciales",
-      "enonce": "Définissez le concept de Zone Économique Spéciale (ZES) en Chine et expliquez pourquoi leur localisation initiale sur le littoral oriental a été décisive pour le succès de la politique d'ouverture de 1978.",
+      "titre": "Les jalons de l’économie socialiste de marché depuis 1978",
+      "enonce": "Expliquez le rôle de chacun des quatre jalons suivants dans la montée en puissance économique de la Chine : les réformes de 1978, les Zones Économiques Spéciales (1980), l’entrée à l’OMC (2001), le plan « Made in China 2025 » et les Nouvelles Routes de la Soie (2013).",
       "corrige_etapes": [
-        "1. Définir la ZES : territoire bénéficiant d'un statut fiscal et douanier dérogatoire pour attirer les investissements étrangers.",
-        "2. Expliquer le choix du littoral : proximité historique avec Hong Kong, Taïwan et les routes maritimes internationales.",
-        "3. Conclure sur l'effet d'entraînement de ces enclaves sur l'ensemble de l'économie chinoise."
+        "1978 — Réformes de Deng Xiaoping : décollectivisation agricole (responsabilité familiale) et adoption de l’« économie socialiste de marché », libérant l’initiative privée sous contrôle politique du PCC.",
+        "1980 — Zones Économiques Spéciales (ZES) : création d’enclaves littorales fiscalement attractives (Shenzhen, Zhuhai, Xiamen, Shantou) pour capter les IDE, les devises et les transferts de technologie.",
+        "2001 — Entrée à l’OMC : intégration complète dans le commerce mondial, propulsant la Chine au rang d’« atelier du monde » et de premier exportateur mondial de marchandises.",
+        "2013-2025 — Nouvelles Routes de la Soie (BRI) et « Made in China 2025 » : projection mondiale par les infrastructures (Asie, Afrique, Europe) et montée en gamme vers la haute technologie (5G, IA, batteries, voitures électriques, solaire, spatial)."
       ],
       "necessite_schema": false
     },
     {
       "numero": 2,
-      "type": "Approfondissement",
-      "titre": "Comparaison de l'industrialisation : Chine et Afrique subsaharienne (Sénégal)",
-      "enonce": "Dans le cadre des partenariats économiques internationaux, analysez les facteurs qui ont permis à la Chine de devenir l'atelier du monde, tout en discutant des leçons que des pays comme le Sénégal peuvent en tirer pour leur propre industrialisation (ex: zones industrielles intégrées de Diamniadio).",
+      "type": "Application",
+      "titre": "Identifier les atouts de la montée en gamme chinoise",
+      "enonce": "Citez quatre secteurs de haute technologie ou de transition énergétique dans lesquels la Chine occupe aujourd’hui une position de leader mondial, en donnant un exemple d’entreprise ou de réalisation pour chacun.",
       "corrige_etapes": [
-        "1. Présenter les piliers de l'atelier du monde chinois : main-d'œuvre bon marché, infrastructures portuaires massives, investissements étrangers.",
-        "2. Établir un parallèle avec le Sénégal : volonté d'attirer les investisseurs via le pôle urbain de Diamniadio et les infrastructures du Plan Sénégal Émergent (PSE).",
-        "3. Mettre en évidence les différences d'échelle démographique et de structuration étatique entre les deux modèles."
+        "Véhicules électriques : 1er exportateur automobile mondial depuis 2023, porté par le champion BYD.",
+        "Batteries et énergie solaire : plus de 80 % des panneaux photovoltaïques mondiaux et domination des batteries lithium-ion (CATL) ainsi que du raffinage des terres rares.",
+        "Numérique et télécommunications : géants BATX (Alibaba, Tencent, Baidu, Xiaomi), ByteDance (TikTok) et Huawei dans la 5G.",
+        "Infrastructures et spatial : plus de 45 000 km de lignes à grande vitesse (2/3 du réseau mondial) et station spatiale Tiangong / missions lunaires Chang’e."
       ],
-      "necessite_schema": true,
-      "description_schema": "Schéma comparatif montrant les flux d'IDE mondiaux vers les ZES chinoises d'une part, et les flux vers les pôles de compétitivité ouest-africains d'autre part."
+      "necessite_schema": false
     },
     {
       "numero": 3,
-      "type": "Sujet_Examen",
-      "titre": "Dissertation géographique : La puissance chinoise entre rayonnement mondial et fractures internes",
-      "enonce": "Sujet de type baccalauréat : 'La Chine : une puissance globale aux contrastes saisissants'. Rédigez l'introduction, le plan détaillé et la conclusion de cette composition.",
+      "type": "Approfondissement",
+      "titre": "Les Nouvelles Routes de la Soie (BRI) : stratégie, réalisations et limites",
+      "enonce": "Expliquez les objectifs poursuivis par la Chine avec les Nouvelles Routes de la Soie (BRI), donnez des exemples précis en Afrique (notamment au Sénégal), puis présentez les critiques qu’elles suscitent.",
       "corrige_etapes": [
-        "1. Introduction : Accroche sur la place de la Chine, définition des termes (puissance globale, contrastes), problématique sur le paradoxe entre émergence fulgurante et fragilités structurelles, annonce du plan.",
-        "2. Développement - Partie I : Une puissance économique et technologique mondiale (2e PIB, 1er exportateur, maîtrise de la 5G et de l'IA).",
-        "3. Développement - Partie II : Les fractures internes et spatiales (fracture littoral/intérieur, système du Hukou, crise environnementale).",
-        "4. Conclusion : Bilan synthétique de la trajectoire chinoise et ouverture sur son rôle géopolitique mondial (Nouvelles Routes de la Soie)."
+        "Objectifs stratégiques de Pékin : sécuriser l’approvisionnement en matières premières et hydrocarbures, écouler les surcapacités industrielles (acier, ciment, BTP), diversifier les routes commerciales (terrestres via l’Asie centrale et maritimes via l’océan Indien) et étendre l’influence diplomatique chinoise.",
+        "Réalisations en Afrique et au Sénégal : financement de ports (Djibouti), chemins de fer (Addis-Abeba-Djibouti, Mombasa-Nairobi), centrales et routes via le FOCAC. Au Sénégal : autoroute Ila Touba, Musée des Civilisations noires, Grand Théâtre national, parc industriel de Diamniadio.",
+        "Critiques et limites : asymétrie commerciale (matières premières africaines contre biens manufacturés chinois), risques de surendettement souverain dans certains pays partenaires (Zambie, Sri Lanka), dépendance technologique et recours fréquent à des entreprises et financements chinois.",
+        "Évolution récente : Pékin réoriente la BRI vers des projets plus sélectifs, plus verts et mieux encadrés financièrement."
       ],
       "necessite_schema": false
     },
     {
       "numero": 4,
-      "type": "Application",
-      "titre": "Étude de la transition énergétique chinoise",
-      "enonce": "Expliquez pourquoi la Chine, premier émetteur mondial de gaz à effet de serre, est devenue simultanément le premier producteur et utilisateur mondial d'énergies renouvelables (solaire et éolien).",
+      "type": "Approfondissement",
+      "titre": "Les grandes vulnérabilités internes et externes du modèle chinois",
+      "enonce": "Analysez quatre fragilités majeures qui pèsent aujourd’hui sur le modèle économique et social chinois.",
       "corrige_etapes": [
-        "1. Rappeler la dépendance historique de la Chine au charbon pour alimenter son industrialisation rapide.",
-        "2. Mettre en avant la volonté politique de sécuriser son approvisionnement énergétique et de lutter contre les pollutions urbaines étouffantes.",
-        "3. Montrer la stratégie industrielle : dominer le marché mondial des technologies vertes (panneaux solaires, batteries) pour maintenir sa compétitivité gé économique."
+        "Fragilité financière et économique : éclatement de la bulle immobilière depuis 2021 (Evergrande), dette élevée des collectivités locales, faiblesse persistante de la consommation intérieure (~38-40 % du PIB) et ralentissement de la croissance autour de 5 %.",
+        "Fractures territoriales et sociales : forts écarts de richesse entre le littoral (Pékin, Shanghai, Shenzhen) et les provinces rurales de l’Ouest/Intérieur, inégalités de revenus élevées (Gini ~0,46), statut précaire des mingong (hukou) et chômage des jeunes diplômés.",
+        "Crise écologique : 1er émetteur mondial de CO2 (~30 %), dépendance persistante au charbon pour plus de la moitié de l’électricité, pollution de l’air, des sols et des fleuves malgré des investissements records dans le solaire et l’éolien.",
+        "Tensions géopolitiques et démographiques : vieillissement et déclin démographique amorcé en 2022, rivalité technologique et commerciale avec les États-Unis et droits de douane occidentaux sur les voitures électriques et produits verts chinois."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "Dissertation type BAC Sénégal : Le modèle chinois de développement, succès éclatant ou modèle à bout de souffle ?",
+      "enonce": "Sujet de dissertation (BAC L/S Sénégal) : « Le modèle de développement économique et social de la Chine depuis 1978 : une réussite spectaculaire mais confrontée à de profondes limites. » Traitez ce sujet dans une dissertation structurée.",
+      "corrige_etapes": [
+        "PROBLÉMATIQUE : Comment l’« économie socialiste de marché » a-t-elle permis à la Chine de devenir en moins d’un demi-siècle une superpuissance économique et technologique mondiale, et dans quelle mesure ses déséquilibres internes et les tensions internationales remettent-ils aujourd’hui en cause ce modèle ?",
+        "INTRODUCTION RÉDIGÉE : En moins d’un demi-siècle, la Chine a opéré l’une des transformations économiques et sociales les plus foudroyantes de l’histoire mondiale. Pays rural et pauvre au sortir de l’ère maoïste en 1976, la République populaire s’est hissée au rang de deuxième économie mondiale, de premier exportateur de marchandises et de leader incontournable des technologies de la transition énergétique. Ce succès repose sur un modèle hybride original, l’« économie socialiste de marché », lancé par Deng Xiaoping en 1978. Pourtant, le ralentissement de la croissance, la crise immobilière, les fractures socio-spatiales, le coût environnemental, le déclin démographique et la rivalité sino-américaine révèlent aujourd’hui les limites de ce modèle. Dès lors, comment expliquer la réussite spectaculaire du développement chinois et quels défis majeurs menacent désormais sa poursuite ? Nous analyserons d’abord les ressorts et les acquis du modèle chinois depuis 1978, avant d’étudier sa montée en gamme technologique et sa projection mondiale, puis les fragilités internes et externes qui l’obligent à se réinventer.",
+        "I. L’ÉCONOMIE SOCIALISTE DE MARCHÉ : LES RESSORTS D’UN DÉCOLLAGE SPECTACULAIRE — A. Une stratégie progressive pilotée par l’État-parti : réformes de 1978 (décollectivisation agricole), création des ZES littorales (Shenzhen, 1980) pour capter les IDE, puis adhésion à l’OMC (2001) faisant de la Chine l’« atelier du monde ». B. Des résultats économiques et sociaux historiques : croissance proche de 9-10 %/an pendant trois décennies, 2e PIB nominal (~18 000 Md$, 1er en PPA), ~30 % de la production manufacturière mondiale, sortie de l’extrême pauvreté de près de 800 millions d’habitants et naissance d’une classe moyenne urbaine (> 400 millions). Transition : Loin de se limiter aux industries à bas coûts, la Chine a ensuite accéléré sa montée en gamme et son rayonnement mondial.",
+        "II. MONTÉE EN GAMME TECHNOLOGIQUE ET PROJECTION GÉOÉCONOMIQUE MONDIALE — A. Une nouvelle superpuissance technologique et verte : plan « Made in China 2025 », R&D > 2,6 % du PIB, domination des « trois nouveaux piliers » (véhicules électriques BYD, batteries CATL, > 80 % des panneaux solaires mondiaux), écosystème numérique (BATX, Huawei 5G, TikTok), > 45 000 km de trains à grande vitesse et programme spatial (Tiangong). B. Le déploiement mondial par les Nouvelles Routes de la Soie (BRI, 2013) : corridors terrestres et maritimes dans plus de 140 pays, 1er partenaire commercial de plus de 120 États et de l’Afrique (FOCAC), illustré au Sénégal par l’autoroute Ila Touba, le Musée des Civilisations noires et le parc industriel de Diamniadio. Transition : Néanmoins, cette ascension fulgurante s’accompagne de contradictions internes et externes de plus en plus aiguës.",
+        "III. DES LIMITES STRUCTURELLES INTERNES ET DES TENSIONS EXTÉRIEURES CROISSANTES — A. Essoufflement économique, fractures sociales et crise écologique : crise immobilière depuis 2021 (Evergrande), dette locale, consommation intérieure trop faible (~38-40 % du PIB), chômage des jeunes diplômés, fractures Est/Ouest (ligne Hu) et inégalités sociales (Gini ~0,46, hukou des mingong), coût écologique majeur (1er émetteur de CO2 ~30 %, charbon) malgré les investissements verts. B. Choc démographique et rivalité géopolitique : vieillissement rapide et déclin démographique dès 2022, dépendance résiduelle aux puces de pointe, guerre commerciale et technologique avec les États-Unis et droits de douane occidentaux (« dérisquage »).",
+        "CONCLUSION RÉDIGÉE : Au terme de cette étude, le modèle de développement chinois apparaît comme une réussite économique et sociale sans précédent par sa rapidité et son ampleur, ayant transformé un géant pauvre en une superpuissance industrielle, technologique et commerciale de premier plan. Toutefois, les ressorts anciens de cette croissance — main-d’œuvre abondante, immobilier, exportations massives et énergie bon marché au charbon — atteignent aujourd’hui leurs limites face au vieillissement démographique, aux inégalités socio-spatiales, à l’urgence climatique et à la rivalité occidentale. L’avenir du modèle chinois dépendra donc de sa capacité à rééquilibrer sa croissance vers la consommation intérieure, la protection sociale et la transition écologique — une évolution cruciale pour l’économie mondiale et pour ses partenaires africains, au premier rang desquels le Sénégal."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Commentaire de tableau statistique type BAC Sénégal : L’ascension économique de la Chine et ses paradoxes",
+      "enonce": "Document : Indicateurs économiques, sociaux et environnementaux de la Chine (1980-2024, ordres de grandeur Banque mondiale / FMI / AIE).\n- 1980 : PIB nominal 191 Md$ | Part des exportations mondiales de biens : 0,9 % | Extrême pauvreté : 88 % | Part dans les émissions mondiales de CO2 : 7,5 %\n- 2001 : PIB nominal 1 340 Md$ | Part des exportations mondiales de biens : 4,3 % | Extrême pauvreté : 32 % | Part dans les émissions mondiales de CO2 : 14,0 %\n- 2010 : PIB nominal 6 087 Md$ | Part des exportations mondiales de biens : 10,4 % | Extrême pauvreté : 11 % | Part dans les émissions mondiales de CO2 : 25,5 %\n- 2024 : PIB nominal 18 200 Md$ | Part des exportations mondiales de biens : 14,2 % | Extrême pauvreté : < 1 % | Part dans les émissions mondiales de CO2 : 30,5 %\n\nConsignes : 1) Présentez le document et dégagez-en l’idée directrice. 2) Calculez par combien le PIB nominal chinois a été multiplié entre 1980 et 2024, puis entre 2001 et 2024, et expliquez le rôle de l’année 2001. 3) Montrez le double visage (progrès social remarquable et coût écologique majeur) révélé par ce tableau, puis complétez par les limites contemporaines non visibles dans ces chiffres.",
+      "corrige_etapes": [
+        "1. Présentation et idée directrice : Tableau statistique chronologique (1980-2024) issu de la Banque mondiale, du FMI et de l’Agence internationale de l’énergie (AIE). Il met en évidence l’ascension économique et commerciale fulgurante de la Chine depuis les réformes d’ouverture, accompagnée d’un recul historique de l’extrême pauvreté mais aussi d’une explosion de son empreinte carbone.",
+        "2. Calculs et rôle de 2001 : Entre 1980 et 2024, le PIB nominal a été multiplié par 18 200 / 191 ≈ 95,3 (près de 95 fois en 44 ans !). Entre 2001 et 2024, il a été multiplié par 18 200 / 1 340 ≈ 13,6. L’année 2001 constitue une rupture majeure : c’est l’entrée de la Chine à l’OMC, qui fait bondir sa part dans les exportations mondiales de 4,3 % en 2001 à 10,4 % en 2010 puis 14,2 % en 2024, consacrant son rang de 1er exportateur mondial.",
+        "3. Double visage social et écologique : Sur le plan social, l’extrême pauvreté s’effondre de 88 % en 1980 à moins de 1 % en 2024 (~800 millions de personnes sorties de la misère), constituant le plus grand progrès quantitatif de l’histoire contemporaine. En contrepartie, l’industrialisation rapide alimentée par le charbon fait quadrupler la part chinoise dans les émissions mondiales de CO2 (de 7,5 % à 30,5 %), faisant de la Chine le 1er émetteur mondial — même si elle investit aujourd’hui massivement dans le solaire, l’éolien et les véhicules électriques.",
+        "4. Limites complémentaires (hors tableau) : Au-delà du CO2, nos connaissances permettent de nuancer cette réussite en rappelant la crise immobilière depuis 2021, les fortes inégalités sociales (Gini ~0,46) et territoriales (littoral vs Ouest), le déclin démographique amorcé en 2022 et les tensions commerciales avec les États-Unis et l’UE."
       ],
       "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "Quelle année marque le lancement officiel de la politique de réforme et d'ouverture en Chine ?",
+      "question": "Qui a lancé la politique de « réforme et d’ouverture » en Chine en 1978 ?",
       "options": [
-        "1949",
-        "1978",
-        "1989",
-        "2001"
+        "Mao Zedong",
+        "Deng Xiaoping",
+        "Sun Yat-sen",
+        "Hu Jintao"
       ],
       "correctIndex": 1,
-      "explanation": "L'année 1978 marque le IIIe plénum du XIe Comité central du Parti communiste chinois, sous la houlette de Deng Xiaoping, instaurant les réformes économiques."
+      "explanation": "Deng Xiaoping a initié en 1978 le passage progressif à l’économie socialiste de marché."
     },
     {
-      "question": "Qu'est-ce qu'une ZES en Chine ?",
+      "question": "Quelle ville est devenue le symbole mondial de la réussite des Zones Économiques Spéciales créées en 1980 ?",
       "options": [
-        "Une Zone d'Expansion Sociale réservée aux paysans",
-        "Une Zone Économique Spéciale bénéficiant d'avantages pour attirer les IDE",
-        "Une Zone d'Enseignement Supérieur",
-        "Une Zone Écologique Protégée"
+        "Lhassa",
+        "Shenzhen",
+        "Urumqi",
+        "Harbin"
       ],
       "correctIndex": 1,
-      "explanation": "Les ZES sont des enclaves territoriales dotées d'un régime fiscal et douanier libéral pour encourager l'implantation d'entreprises étrangères."
+      "explanation": "Située face à Hong Kong, Shenzhen est passée de 30 000 habitants en 1980 à près de 18 millions, devenant la « Silicon Valley » chinoise."
     },
     {
-      "question": "Quel système institutionnel limite la liberté de circulation interne et l'accès aux services sociaux pour les travailleurs migrants en Chine ?",
+      "question": "Quel est le rang économique mondial actuel de la Chine en PIB nominal ?",
       "options": [
-        "Le Hukou",
-        "Le Laogai",
-        "Le Danwei",
-        "Le Gaokao"
+        "1re économie mondiale devant les États-Unis",
+        "2e économie mondiale derrière les États-Unis",
+        "3e économie mondiale derrière l’Allemagne",
+        "5e économie mondiale"
       ],
-      "correctIndex": 0,
-      "explanation": "Le Hukou est le système d'enregistrement des ménages qui lie les droits sociaux à l'origine géographique rurale ou urbaine."
+      "correctIndex": 1,
+      "explanation": "Avec un PIB nominal autour de 18 000 Md$, la Chine est la 2e économie mondiale (et la 1re en parité de pouvoir d’achat)."
     },
     {
-      "question": "Quel secteur illustre le passage de la Chine de l'atelier du monde à la haute technologie ?",
+      "question": "Combien de Chinois environ sont sortis de l’extrême pauvreté depuis 1978 selon la Banque mondiale ?",
       "options": [
-        "L'assemblage textile traditionnel",
-        "L'extraction minière de charbon brut",
-        "Le développement de la 5G et de l'intelligence artificielle",
-        "L'agriculture extensive céréalière"
+        "Environ 50 millions",
+        "Environ 200 millions",
+        "Près de 800 millions",
+        "Environ 10 millions"
       ],
       "correctIndex": 2,
-      "explanation": "La Chine s'est imposée comme un leader mondial dans les technologies de pointe, notamment la 5G, l'IA et les équipements solaires."
+      "explanation": "La croissance chinoise a sorti près de 800 millions de personnes de l’extrême pauvreté en quatre décennies."
     },
     {
-      "question": "Quelle est la nature principale du déséquilibre spatial chinois ?",
+      "question": "Que désigne l’acronyme « BATX » en Chine ?",
       "options": [
-        "Opposition entre le Nord aride et le Sud montagneux",
-        "Opposition entre le littoral oriental dynamique et l'intérieur enclavé",
-        "Opposition entre les îles côtières et la plaine centrale",
-        "Opposition entre les mégapoles du Nord et les campagnes du Sud"
+        "Les quatre grandes banques agricoles",
+        "Les géants chinois du numérique (Baidu, Alibaba, Tencent, Xiaomi)",
+        "Les quatre premières Zones Économiques Spéciales",
+        "Les principales mines de charbon du Nord"
       ],
       "correctIndex": 1,
-      "explanation": "Le littoral oriental a concentré l'essentiel des investissements et de la croissance, créant un fossé de développement avec les provinces intérieures."
+      "explanation": "Les BATX constituent le pendant chinois des GAFAM américains dans l’économie numérique."
     },
     {
-      "question": "Quel est le principal objectif du plan stratégique 'Made in China 2025' ?",
+      "question": "Dans quel secteur industriel la Chine a-t-elle dépassé le Japon en 2023 pour devenir le premier exportateur mondial ?",
       "options": [
-        "Fermer les frontières aux capitaux étrangers",
-        "Augmenter la production de vêtements à bas coût",
-        "Faire de la Chine une superpuissance manufacturière innovante",
-        "Stopper totalement l'utilisation des énergies fossiles"
+        "L’aviation civile long-courrier",
+        "L’automobile (portée notamment par les véhicules électriques comme BYD)",
+        "L’horlogerie de luxe",
+        "La viticulture"
+      ],
+      "correctIndex": 1,
+      "explanation": "Grâce à son avance dans les véhicules électriques et les batteries, la Chine est devenue le 1er exportateur mondial d’automobiles."
+    },
+    {
+      "question": "Quelle part approximative de la production mondiale de panneaux photovoltaïques est assurée par la Chine ?",
+      "options": [
+        "Environ 15 %",
+        "Environ 35 %",
+        "Plus de 80 %",
+        "Environ 5 %"
       ],
       "correctIndex": 2,
-      "explanation": "Ce plan vise à moderniser l'appareil productif pour dominer les technologies de pointe et réduire la dépendance technologique extérieure."
+      "explanation": "La Chine domine largement la chaîne de valeur mondiale du solaire photovoltaïque (> 80 %) et des batteries électriques."
+    },
+    {
+      "question": "Quel secteur financier et économique chinois traverse une crise majeure depuis 2021 (faillite d’Evergrande) ?",
+      "options": [
+        "La riziculture",
+        "Le secteur immobilier et la construction",
+        "Le transport ferroviaire à grande vitesse",
+        "La pêche maritime"
+      ],
+      "correctIndex": 1,
+      "explanation": "L’immobilier, qui représentait 25 à 30 % du PIB, connaît une crise profonde de surendettement et de logements invendus."
+    },
+    {
+      "question": "Quelle part des émissions mondiales de CO2 la Chine représente-t-elle approximativement aujourd’hui ?",
+      "options": [
+        "Environ 5 %",
+        "Environ 12 %",
+        "Environ 30 %",
+        "Environ 60 %"
+      ],
+      "correctIndex": 2,
+      "explanation": "La Chine est le premier émetteur mondial de CO2 (~30 % du total planétaire), en raison notamment du poids du charbon dans sa production électrique."
+    },
+    {
+      "question": "Quelle infrastructure majeure au Sénégal illustre la coopération sino-africaine dans le cadre des Nouvelles Routes de la Soie ?",
+      "options": [
+        "Le canal de Suez",
+        "L’autoroute Ila Touba (ainsi que le Musée des Civilisations noires et le parc industriel de Diamniadio)",
+        "Le barrage d’Assouan",
+        "Le pont sur le détroit de Gibraltar"
+      ],
+      "correctIndex": 1,
+      "explanation": "La Chine a financé et construit plusieurs grandes infrastructures au Sénégal, notamment l’autoroute Ila Touba et le Musée des Civilisations noires."
+    },
+    {
+      "question": "Dans quel domaine technologique critique la Chine reste-t-elle encore partiellement dépendante de l’Occident et de Taïwan ?",
+      "options": [
+        "Les panneaux solaires",
+        "Les trains à grande vitesse",
+        "Les semi-conducteurs les plus avancés et leurs machines de lithographie",
+        "Les textiles synthétiques"
+      ],
+      "correctIndex": 2,
+      "explanation": "Les puces électroniques les plus avancées (gravure extrême ultraviolet) restent au cœur de la guerre technologique entre Washington et Pékin."
+    },
+    {
+      "question": "Quelle échéance la Chine s’est-elle officiellement fixée pour atteindre la neutralité carbone ?",
+      "options": [
+        "2030",
+        "2040",
+        "2060",
+        "2100"
+      ],
+      "correctIndex": 2,
+      "explanation": "Pékin s’est engagé à atteindre un pic d’émissions de CO2 avant 2030 et la neutralité carbone à l’horizon 2060."
     }
   ],
   "fiche_memo": [
-    "1978 : Tournant historique des réformes et de l'ouverture économique initié par Deng Xiaoping.",
-    "Économie socialiste de marché : Combinaison du libéralisme économique et du centralisme politique.",
-    "ZES (Zones Économiques Spéciales) : Enclaves littorales attractives pour les Investissements Directs Étrangers (IDE).",
-    "Atelier du monde : Spécialisation historique de la Chine dans l'assemblage industriel à bas coût.",
-    "Transition technologique : Montée en puissance dans la 5G, l'intelligence artificielle et les énergies renouvelables.",
-    "Fractures socio-spatiales : Inégalités marquées entre le littoral riche et l'intérieur, accentuées par le système du Hukou."
+    "Modèle original : « économie socialiste de marché » lancée en 1978 par Deng Xiaoping (capitalisme + contrôle politique et stratégique du PCC).",
+    "Étapes clés : décollectivisation agricole (1978) -> ZES littorales (Shenzhen, 1980) -> entrée à l’OMC (2001) -> montée en gamme (« Made in China 2025 ») et Nouvelles Routes de la Soie (2013).",
+    "Puissance économique et sociale : 2e PIB nominal (~18 000 Md$, 1er en PPA), 1er exportateur mondial (~14 % des biens), ~30 % de la production manufacturière mondiale, ~800 millions de personnes sorties de l’extrême pauvreté.",
+    "Superpuissance technologique et verte : leadership mondial dans le solaire (> 80 %), les batteries (CATL), les voitures électriques (BYD, 1er exportateur auto depuis 2023), la 5G (Huawei), les BATX, le TGV (> 45 000 km) et le spatial.",
+    "Projection mondiale : Nouvelles Routes de la Soie (BRI, > 140 pays, corridors terrestres et ports maritimes), 1er partenaire commercial de l’Afrique (FOCAC ; exemples au Sénégal : autoroute Ila Touba, Musée des Civilisations noires, Diamniadio).",
+    "Fragilités économiques et sociales : ralentissement (~5 %), crise immobilière depuis 2021 (Evergrande), consommation intérieure trop faible (~38-40 % du PIB), inégalités Est/Ouest et sociales (Gini ~0,46), chômage des jeunes diplômés.",
+    "Paradoxe écologique : 1er émetteur mondial de CO2 (~30 %, charbon > 50 % de l’électricité), mais aussi 1er investisseur mondial dans les renouvelables (neutralité carbone visée en 2060).",
+    "Défis stratégiques : vieillissement et déclin démographique dès 2022, guerre commerciale et technologique (semi-conducteurs) avec les États-Unis et droits de douane occidentaux."
   ],
   "lexique": [
     {
       "terme": "Économie socialiste de marché",
-      "definition": "Système économique combinant la liberté d'entreprise et les lois du marché avec le maintien du contrôle politique et stratégique de l'État."
+      "definition": "Système économique chinois instauré après 1978 combinant mécanismes capitalistes (marché, entreprise privée, ouverture aux IDE) et direction politique du Parti communiste chinois."
     },
     {
-      "terme": "ZES (Zone Économique Spéciale)",
-      "definition": "Territoire délimité bénéficiant d'exonérations fiscales et douanières pour stimuler l'exportation et attirer les capitaux étrangers."
+      "terme": "Zone Économique Spéciale (ZES)",
+      "definition": "Enclave territoriale littorale (ex. Shenzhen, Zhuhai, Xiamen) bénéficiant d’avantages fiscaux et douaniers pour attirer les capitaux étrangers et stimuler les exportations."
     },
     {
-      "terme": "Hukou",
-      "definition": "Système chinois d'enregistrement des ménages qui détermine l'accès aux services sociaux selon le lieu d'origine."
+      "terme": "Nouvelles Routes de la Soie (BRI)",
+      "definition": "Mégaprojet chinois d’infrastructures terrestres et maritimes lancé en 2013 pour relier la Chine à l’Asie, l’Afrique et l’Europe et renforcer son influence géoéconomique."
     },
     {
-      "terme": "IDE (Investissement Direct Étranger)",
-      "definition": "Capitaux investis par des entreprises d'un pays dans une entreprise située dans un autre pays."
+      "terme": "BATX",
+      "definition": "Acronyme désignant les géants chinois du numérique : Baidu, Alibaba, Tencent et Xiaomi (rejoints par ByteDance et Huawei)."
     },
     {
-      "terme": "Mingong",
-      "definition": "Terme désignant les travailleurs migrants d'origine rurale employés dans les chantiers et usines des grandes villes chinoises."
+      "terme": "Made in China 2025",
+      "definition": "Plan industriel stratégique visant à hisser la Chine au rang de leader mondial des hautes technologies (IA, robotique, véhicules électriques, aéronautique, semi-conducteurs)."
     },
     {
-      "terme": "Piège du revenu intermédiaire",
-      "definition": "Situation où un pays en développement stagne économiquement après avoir épuisé les avantages de sa main-d'œuvre bon marché sans accéder à l'innovation."
+      "terme": "FOCAC",
+      "definition": "Forum sur la coopération sino-africaine, créé en 2000, qui structure les échanges commerciaux, les prêts et les projets d’infrastructures entre la Chine et l’Afrique."
+    },
+    {
+      "terme": "Décollectivisation",
+      "definition": "Réforme agraire lancée en 1978 supprimant les communes populaires maoïstes au profit d’exploitations familiales autorisées à vendre leurs surplus."
+    },
+    {
+      "terme": "Dérisquage (de-risking)",
+      "definition": "Stratégie des États-Unis et de l’Union européenne visant à réduire leur dépendance stratégique envers la Chine dans les secteurs critiques (puces, batteries, minerais) sans rompre totalement les échanges."
+    },
+    {
+      "terme": "Coefficient de Gini",
+      "definition": "Indicateur mesurant les inégalités de revenus (de 0, égalité parfaite, à 1, inégalité maximale) ; élevé en Chine (~0,46) malgré le recul de la pauvreté extrême."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Modèle",
+      "front": "Qu’est-ce que l’« économie socialiste de marché » lancée en 1978 ?",
+      "back": "L’association pragmatique des mécanismes capitalistes (marché, entreprises privées, IDE, ZES) et du contrôle politique et stratégique du Parti communiste chinois."
+    },
+    {
+      "tag": "Étapes",
+      "front": "Pourquoi 1980 et 2001 sont-elles deux dates économiques majeures pour la Chine ?",
+      "back": "1980 : création des premières ZES littorales (Shenzhen) ; 2001 : entrée de la Chine à l’OMC, qui en fait l’« atelier du monde » et le 1er exportateur mondial."
+    },
+    {
+      "tag": "Haute technologie",
+      "front": "Quels sont les « trois nouveaux piliers » des exportations chinoises ?",
+      "back": "Les véhicules électriques (BYD), les batteries lithium-ion (CATL) et les panneaux solaires (> 80 % de la production mondiale)."
+    },
+    {
+      "tag": "Monde & Afrique",
+      "front": "Que sont les Nouvelles Routes de la Soie (BRI) et comment se traduisent-elles au Sénégal ?",
+      "back": "Un réseau mondial d’infrastructures terrestres et maritimes lancé en 2013 ; au Sénégal, la coopération chinoise a financé l’autoroute Ila Touba, le Musée des Civilisations noires et le parc de Diamniadio."
+    },
+    {
+      "tag": "Crises internes",
+      "front": "Citez trois fragilités internes majeures du modèle chinois actuel.",
+      "back": "La crise immobilière depuis 2021 (Evergrande), les fortes inégalités Est/Ouest et sociales (Gini ~0,46), et le vieillissement/déclin démographique amorcé en 2022."
+    },
+    {
+      "tag": "Écologie",
+      "front": "Quel est le paradoxe environnemental de la Chine ?",
+      "back": "Elle est le 1er émetteur mondial de CO2 (~30 %, dépendance au charbon) tout en étant le 1er investisseur et producteur mondial d’énergies renouvelables (neutralité carbone visée en 2060)."
     }
   ],
   "metadata_future": {
     "wolof_pret": false
-  },
-  "partie": "Programme officiel",
-  "resume_court": "Étude approfondie de la trajectoire économique de la Chine depuis 1978, analysant sa transition d'atelier du monde à puissance technologique mondiale ainsi que ses persistantes fractures territoriales et sociales."
+  }
 }

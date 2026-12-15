@@ -6,69 +6,140 @@
   "numero_chapitre": 2,
   "titre_chapitre": "L’espace nord-américain : atouts et handicaps naturels",
   "duree_heures": 4,
+  "partie": "Partie II — L’espace nord-américain",
+  "resume_court": "Étude du cadre naturel de l’espace nord-américain (États-Unis, Canada, Mexique) : un sous-continent immense à la disposition méridienne du relief, aux climats contrastés, doté de ressources agricoles, hydrographiques et énergétiques exceptionnelles mais exposé à des risques naturels majeurs et aux défis du changement climatique.",
   "objectifs_pedagogiques": [
-    "Décrire la disposition méridienne du relief nord-américain",
-    "Expliquer les contrastes climatiques et les risques naturels majeurs",
-    "Évaluer les ressources hydrographiques, agricoles et énergétiques du continent"
+    "Caractériser l’immensité territoriale et la disposition méridienne du relief nord-américain (Cordillère occidentale, Plaines centrales, Appalaches et Bouclier canadien).",
+    "Expliquer les conséquences de l’orientation nord-sud du relief sur la circulation des masses d’air et la diversité bioclimatique du sous-continent.",
+    "Évaluer la richesse des ressources naturelles (sols fertiles, réseaux hydrographiques, forêts, hydrocarbures et minerais) comme socle de la puissance économique.",
+    "Analyser la géographie des risques naturels majeurs (séismes, tornades, ouragans, blizzards, mégafeux) et les stratégies d’aménagement et de résilience.",
+    "Mobiliser des repères géographiques précis dans une dissertation ou un commentaire de document au Baccalauréat."
   ],
   "prerequis": [
-    "Notions de base sur la tectonique des plaques et la morphologie continentale",
-    "Compréhension des grands types de climats mondiaux",
-    "Connaissance générale de la répartition spatiale de la population en Amérique du Nord"
+    "Notions de tectonique des plaques (subduction, failles transformantes) et de grands types de reliefs.",
+    "Mécanismes généraux de la circulation atmosphérique et des grands domaines bioclimatiques.",
+    "Repères cartographiques de base sur les États-Unis, le Canada et le Mexique."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Quelle est la principale caractéristique géométrique de l’organisation du relief en Amérique du Nord ?",
+      "options": [
+        "Une disposition zonale est-ouest formant un rempart au nord",
+        "Une disposition méridienne nord-sud alignant montagnes à l’ouest, plaines au centre et reliefs anciens à l’est",
+        "Un vaste plateau uniforme sans chaîne montagneuse",
+        "Une succession d’archipels volcaniques isolés"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le relief nord-américain est organisé selon trois grands ensembles méridiens (nord-sud) : les chaînes occidentales (Rocheuses, Sierra Nevada), les Grandes Plaines centrales, et les reliefs anciens de l’Est (Appalaches, Bouclier canadien)."
+    },
+    {
+      "question": "Quel grand fleuve draine l’essentiel des plaines centrales des États-Unis jusqu’au golfe du Mexique ?",
+      "options": [
+        "Le Saint-Laurent",
+        "Le Colorado",
+        "Le Mississippi-Missouri",
+        "Le Mackenzie"
+      ],
+      "correctIndex": 2,
+      "explanation": "Le bassin du Mississippi-Missouri (plus de 3,2 millions de km² et 6 275 km de longueur cumulée) est l’artère hydrographique et fluviale majeure des plaines centrales américaines."
+    },
+    {
+      "question": "Quelle région des États-Unis est surnommée « Tornado Alley » en raison de la fréquence exceptionnelle des tornades ?",
+      "options": [
+        "La côte pacifique de l’Alaska",
+        "Les Grandes Plaines centrales (du Texas au Dakota)",
+        "Les montagnes des Appalaches",
+        "La péninsule du Labrador"
+      ],
+      "correctIndex": 1,
+      "explanation": "Dans les Grandes Plaines, la rencontre brutale entre l’air froid et sec venu du pôle Nord et l’air chaud et humide remontant du golfe du Mexique déclenche de violentes tornades."
+    }
   ],
   "sections": [
     {
-      "titre": "I. Une organisation morphologique méridienne structurante",
+      "titre": "I. Un sous-continent immense structuré par un relief méridien",
       "explication_complete": [
-        "L'espace nord-américain (États-Unis et Canada) se caractérise par une organisation du relief selon un axe nord-sud très marqué. Cette disposition méridienne oppose nettement les ensembles occidentaux, centraux et orientaux, influençant profondément la circulation atmosphérique et l'occupation humaine.",
-        "À l'ouest, la cordillère nord-américaine forme un puissant barrage montagneux dominé par les montagnes Rocheuses, issu de la tectonique des plaques récente. Ces reliefs élevés s'étendent de l'Alaska jusqu'au Mexique et constituent une barrière climatique majeure.",
-        "Au centre, les vastes plaines intérieures (Grandes Plaines et Bassin du Mississippi-Missouri) s'étirent de l'océan Arctique jusqu'au golfe du Mexique. Cette immensité plane favorise les circulations d'air froid polaire vers le sud et d'air chaud tropical vers le nord.",
-        "À l'est, les Appalaches constituent une chaîne de montagnes ancienne, fortement érodée et de basse altitude. Moins contraignantes que la cordillère occidentale, elles ont facilité la pénétration historique vers l'intérieur du continent depuis la façade atlantique."
+        "L’espace nord-américain, regroupant au sens économique de l’ACEUM le Canada (9,98 millions de km², 2e pays du monde), les États-Unis (9,83 millions de km², 3e/4e pays du monde) et le Mexique (1,96 million de km²), couvre près de 21,8 millions de km². Cette dimension quasi continentale s’étire sur plus de 65 degrés de latitude, du cercle polaire arctique canadien aux régions tropicales du sud mexicain, et sur près de 5 000 km d’est en ouest. Ouvert sur trois façades maritimes stratégiques — l’océan Atlantique à l’est, l’océan Pacifique à l’ouest et l’océan Arctique au nord, prolongés au sud par le golfe du Mexique —, cet espace dispose d’une position d’interface unique au cœur du système-monde.",
+        "La grande originalité morphologique de l’Amérique du Nord réside dans la disposition méridienne (nord-sud) de ses trois grands ensembles de relief. À l’ouest, la Cordillère nord-américaine constitue une barrière montagneuse jeune, haute et complexe, issue de la subduction de la plaque Pacifique sous la plaque nord-américaine. Elle se compose de chaînes côtières (Chaîne des Cascades, Sierra Nevada, Sierra Madre occidentale au Mexique), culminant au mont Denali en Alaska (6 190 m), séparées des Montagnes Rocheuses (culminant au mont Elbert à 4 401 m) par de vastes hauts plateaux arides et bassins intérieurs (Grand Bassin, plateau du Colorado, plateau central mexicain).",
+        "Au centre s’étendent les immenses Plaines centrales (Grandes Plaines et Plaines intérieures), qui courent sans obstacle notable de l’océan Arctique au golfe du Mexique sur plus de 3 000 km. Constituées de vastes bassins sédimentaires recouverts de sols très fertiles (tchernozioms et lœss dans le Midwest), ces terres planes ont facilité le tracé d’un maillage dense de voies ferrées, d’autoroutes et de pipelines, ainsi que la mécanisation agricole à très grande échelle.",
+        "À l’est et au nord-est dominent enfin des reliefs anciens, usés par l’érosion. Le Bouclier canadien, immense socle précambrien raboté par les glaciations quaternaires, couvre la moitié du Canada autour de la baie d’Hudson ; ses sols minces sont peu propices à l’agriculture mais recèlent d’immenses richesses minières et hydroélectriques. Au sud-est, les Appalaches forment une chaîne hercynienne ancienne d’altitude modeste (mont Mitchell, 2 037 m), aisément franchissable par des vallées (comme celle de l’Hudson), suivie d’une large plaine côtière atlantique et du golfe du Mexique où se sont implantés les premiers foyers urbains et portuaires."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "La disposition méridienne du relief",
-          "contenu": "L'absence de barrière orographique d'est en ouest dans la partie centrale de l'Amérique du Nord permet une pénétration libre des masses d'air polaires et tropicales, générant une forte instabilité climatique."
-        }
-      ],
-      "formules": [
-        "Cordillère occidentale -> Basses terres centrales -> Appalaches"
-      ]
-    },
-    {
-      "titre": "II. Des contrastes climatiques marqués et des risques naturels omniprésents",
-      "explication_complete": [
-        "Le climat nord-américain est caractérisé par une grande variété allant du polaire au subarctique, tempéré, continental et subtropical. Les influences maritimes sont limitées par les barrières montagneuses de l'ouest, ce qui accentue le caractère continental du climat dans les plaines intérieures.",
-        "Cette configuration géographique est le théâtre de risques climatiques majeurs. Les vagues de froid polaire (blizzards) touchent régulièrement le centre et l'est du continent en hiver. En été et au automne, les ouragans (cyclones tropicaux) frappent violemment les côtes du golfe du Mexique et l'Atlantique.",
-        "Dans la zone de contact entre les masses d'air chaud du golfe et les masses d'air froid venues du Canada, les Grandes Plaines connaissent la plus forte concentration mondiale de tornades (Tornado Alley), illustrant la vulnérabilité de l'espace face aux aléas naturels."
-      ],
-      "encadres": [
-        {
-          "type": "ATTENTION",
-          "titre": "La confusion entre ouragan et tornade",
-          "contenu": "Ne pas confondre l'ouragan (phénomène maritime de grande échelle qui touche les littoraux) et la tornade (tourbillon atmosphérique violent mais localisé, fréquent dans les Grandes Plaines)."
+          "titre": "Clé de lecture du relief nord-américain",
+          "contenu": "Contrairement à l’Europe où les Alpes et les Pyrénées forment une barrière est-ouest, le relief nord-américain est aligné nord-sud (disposition méridienne). Cette géométrie bloque les vents humides du Pacifique à l’ouest mais laisse un couloir grand ouvert aux masses d’air polaires et tropicales au centre du continent."
         },
         {
-          "type": "METHODE",
-          "titre": "Analyser une carte des risques naturels",
-          "contenu": "Pour une épreuve de cartographie ou de commentaire, il faut toujours lier la localisation des risques (séismes à l'ouest, tornades au centre, ouragans au sud) aux structures morphologiques et aux flux de masses d'air."
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Du handicap topographique à la maîtrise technique : les franchissements transcontinentaux",
+          "contenu": "Si les Rocheuses ont longtemps constitué un obstacle redoutable à la conquête de l’Ouest, l’ingénierie nord-américaine a surmonté cette contrainte dès le XIXe siècle grâce aux chemins de fer transcontinentaux (Union Pacific achevé en 1869, Canadien Pacifique en 1885), puis au réseau d’autoroutes fédérales (Interstate Highways) et au transport aérien intérieur dense."
         }
       ],
       "formules": []
     },
     {
-      "titre": "III. Des ressources généreuses : hydrographie, agriculture et énergie",
+      "titre": "II. Une mosaïque bioclimatique et des réseaux hydrographiques exceptionnels",
       "explication_complete": [
-        "L'Amérique du Nord dispose d'un potentiel hydrographique exceptionnel. Le réseau du Mississippi-Missouri draine le cœur agricole du continent, tandis que le système des Grands Lacs et le fleuve Saint-Laurent constituent une voie navigable et un réservoir d'eau douce d'une importance stratégique majeure.",
-        "Les sols des Grandes Plaines et du Midwest, particulièrement fertiles (notamment les chernozéms ou terres noires), font de cette région l'un des greniers à blé et à maïs de la planète. L'agriculture y est hautement capitaliste, mécanisée et intégrée à des agro-industries puissantes.",
-        "Sur le plan énergétique, le sous-sol nord-américain est riche en hydrocarbures (pétrole et gaz de schiste), en charbon et en minerais divers (fer, cuivre, uranium). L'exploitation de ces ressources, combinée à l'énergie hydraulique abondante, soutient la puissance industrielle du continent."
+        "L’extension latitudinale et la disposition méridienne du relief engendrent une gamme complète de climats et de milieux biogéographiques. Au nord du Canada et en Alaska règnent les climats polaire (toundra) et subarctique (forêt boréale ou taïga), marqués par des hivers glacials et le pergélisol (permafrost) qui couvre près de la moitié du territoire canadien, rendant les constructions coûteuses et limitant le peuplement. À l’opposé, le sud-est des États-Unis (Floride, Louisiane) bénéficie d’un climat subtropical humide, tandis que le Mexique bascule dans le domaine tropical, humide sur les côtes du Golfe et du Yucatán, mais semi-aride à désertique sur les plateaux du Nord (déserts de Sonora et de Chihuahua).",
+        "Entre ces extrêmes, les latitudes tempérées affichent de vigoureux contrastes ouest-est. La façade pacifique étroite bénéficie d’un climat océanique doux et pluvieux au nord (Vancouver, Seattle) et d’un climat méditerranéen ensoleillé en Californie. Mais la barrière des montagnes côtières et des Rocheuses crée un puissant « effet de foehn » (ombre pluviométrique) : l’intérieur occidental et les Hautes Plaines à l’ouest du 100e méridien connaissent une aridité marquée (déserts de Mojave, du Nevada et d’Arizona). À l’est du 100e méridien, le climat continental humide domine les Grands Lacs et le Nord-Est, avec des étés chauds et des hivers rigoureux accentués par le courant froid du Labrador, tandis que le courant chaud du Gulf Stream adoucit le sud-est.",
+        "L’Amérique du Nord dispose par ailleurs d’un réseau hydrographique exceptionnel, véritable colonne vertébrale de son développement économique. L’ensemble des Grands Lacs (Supérieur, Michigan, Huron, Érié, Ontario), partagé entre les États-Unis et le Canada, représente environ 20 % des réserves mondiales d’eau douce liquide de surface. Relié à l’océan Atlantique par la voie maritime du Saint-Laurent (inaugurée en 1959), il permet aux navires océaniques de pénétrer à plus de 3 700 km à l’intérieur des terres, jusqu’à Chicago et Duluth.",
+        "Au sud, le système fluvial du Mississippi-Missouri-Ohio draine l’essentiel du cœur agricole et industriel américain sur plus de 3,2 millions de km², offrant une artère de transport fluvial à très bas coût (péniches de céréales, de charbon et de produits pétrochimiques vers le port de La Nouvelle-Orléans). À l’ouest, des fleuves comme le Colorado et la Columbia ont été massivement aménagés par de grands barrages (barrage Hoover sur le Colorado, Grand Coulee sur la Columbia) pour irriguer les terres arides de Californie et d’Arizona et produire de l’hydroélectricité, bien que la surexploitation du Colorado provoque aujourd’hui un stress hydrique critique."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Le rôle structurant du 100e méridien ouest",
+          "contenu": "Aux États-Unis, le 100e méridien ouest constitue une limite climatique et agricole fondamentale : à l’est, les précipitations dépassent 500 mm/an et permettent une agriculture pluviale intensive (Corn Belt) ; à l’ouest, l’aridité impose l’élevage extensif ou le recours massif à l’irrigation (nappe fossile de l’Ogallala, eaux du Colorado)."
+        },
+        {
+          "type": "METHODE",
+          "titre": "Relier milieu naturel et mise en valeur économique",
+          "contenu": "En géographie de Terminale, un élément naturel n’est jamais un atout ou un handicap en soi : il le devient par la mise en valeur humaine. Exemple : l’hiver glacial du Québec est une contrainte, mais ses rivières puissantes et ses dénivelés du Bouclier canadien ont permis à Hydro-Québec de faire de la province un géant de l’hydroélectricité renouvelable."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "III. Un réservoir exceptionnel de ressources agricoles, énergétiques et minières",
+      "explication_complete": [
+        "La puissance nord-américaine s’appuie sur une dotation en ressources naturelles rarement égalée à l’échelle d’un même ensemble régional. Sur le plan agricole, l’immensité des plaines fertiles du Midwest américain et des Prairies canadiennes (Alberta, Saskatchewan, Manitoba) offre plus de 200 millions d’hectares de terres arables. La variété des climats autorise une spécialisation régionale très performante (les anciennes « Belts » aujourd’hui diversifiées) : maïs et soja dans le Midwest, blé dans les Grandes Plaines et les Prairies canadiennes, agrumes en Floride, fruits, légumes et vignobles irrigués dans la Vallée centrale de Californie, cultures tropicales et avocats au Mexique. Les forêts boréales et tempérées font en outre du Canada et des États-Unis des leaders mondiaux du bois et de la pâte à papier.",
+        "Sur le plan énergétique, l’espace nord-américain a accompli au cours des quinze dernières années une révolution géostratégique majeure : il est devenu globalement autosuffisant et même exportateur net d’hydrocarbures. Les États-Unis sont redevenus le premier producteur mondial de pétrole (plus de 13 millions de barils/jour en 2023-2024) et de gaz naturel, grâce à l’exploitation massive des pétroles et gaz de schiste par fracturation hydraulique (bassin Permien au Texas, Dakota du Nord, Pennsylvanie). Le Canada figure au 4e rang mondial des producteurs de pétrole grâce aux sables bitumineux de l’Alberta (3e réserve mondiale prouvée) et se classe parmi les tout premiers producteurs d’hydroélectricité et d’uranium.",
+        "Le Mexique complète cet arsenal énergétique grâce aux gisements offshore du golfe du Mexique (baie de Campeche) et dispose d’un potentiel solaire et éolien considérable. À ces hydrocarbures s’ajoutent d’immenses réserves de charbon (les États-Unis détiennent environ un quart des réserves mondiales, dans les Appalaches et le Wyoming) ainsi qu’un essor rapide des énergies renouvelables (éolien dans le couloir des Grandes Plaines du Texas à l’Iowa, solaire dans le Sud-Ouest désertique).",
+        "Enfin, le sous-sol nord-américain recèle d’importantes ressources minières stratégiques, notamment dans le Bouclier canadien, les Rocheuses et la Sierra Madre mexicaine : fer (région du lac Supérieur et Labrador), cuivre (Arizona, Sonora), or, argent (le Mexique est le premier producteur mondial d’argent), nickel, potasse (le Canada est le premier producteur mondial d’engrais potassiques) et zinc. Aujourd’hui, les États-Unis et le Canada investissent massivement dans l’exploration du lithium, du cobalt et des terres rares afin de réduire leur dépendance envers la Chine dans la transition énergétique."
       ],
       "encadres": [
         {
           "type": "EXEMPLE_RESOLU",
-          "titre": "Valorisation du bassin hydrographique",
-          "contenu": "Le couplage des Grands Lacs et du Saint-Laurent permet l'acheminement des matières premières depuis l'intérieur vers l'océan Atlantique, illustrant la symbiose entre atout naturel et aménagement humain."
+          "titre": "La révolution des hydrocarbures de schiste aux États-Unis",
+          "contenu": "Entre 2008 et 2024, la fracturation hydraulique (fracking) a fait passer les États-Unis de premier importateur mondial de pétrole à premier producteur mondial et premier exportateur de Gaz Naturel Liquéfié (GNL), notamment vers l’Europe depuis 2022. Toutefois, cette exploitation provoque une forte consommation d’eau, des risques de pollution des nappes phréatiques et des émissions de méthane."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Ne pas surestimer l’abondance sans voir les coûts écologiques",
+          "contenu": "Si les ressources naturelles sont un atout économique décisif, leur exploitation intensive (sables bitumineux de l’Alberta, gaz de schiste, pompage excessif de la nappe de l’Ogallala) génère une empreinte carbone très élevée : les États-Unis et le Canada figurent parmi les plus gros émetteurs de CO2 par habitant au monde (~14 tonnes/hab/an contre moins de 1 tonne en Afrique subsaharienne)."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "IV. Des risques naturels majeurs aggravés par le changement climatique",
+      "explication_complete": [
+        "L’envers de cette géographie spectaculaire réside dans l’exposition permanente de l’Amérique du Nord à des aléas naturels d’une rare violence. Sur le plan géologique, la façade pacifique appartient à la « Ceinture de feu du Pacifique ». Le coulissement de la plaque Pacifique contre la plaque nord-américaine le long de la faille de San Andreas menace directement les métropoles californiennes (San Francisco, Los Angeles) d’un séisme majeur redouté sous le nom de « Big One ». Plus au nord, la zone de subduction de Cascadia expose Seattle et Vancouver, tandis que le Mexique subit régulièrement des séismes destructeurs (Mexico en 1985 et 2017) et abrite des volcans actifs comme le Popocatépetl ; aux États-Unis, le mont Saint Helens (1980) et la caldeira de Yellowstone rappellent la vigueur du volcanisme occidental.",
+        "Sur le plan climatique, la disposition méridienne du relief transforme le centre et l’est du continent en un véritable champ de bataille atmosphérique. En hiver, les descentes d’air polaire arctique provoquent des vagues de froid extrêmes, des tempêtes de verglas et des blizzards paralysant le Québec, les Grands Lacs et parfois jusqu’au Texas (crise électrique majeure de février 2021). Au printemps et en été, le choc entre l’air froid canadien et l’air chaud et humide du golfe du Mexique engendre plus de 1 000 tornades par an aux États-Unis, concentrées dans la Tornado Alley et de plus en plus vers le Sud-Est (Dixie Alley).",
+        "De juin à novembre, les littoraux du golfe du Mexique, de la Floride, de la côte atlantique et du Mexique sont frappés par des ouragans (cyclones tropicaux) particulièrement dévastateurs, comme Katrina en 2005 (plus de 1 800 morts et 125 milliards de dollars de dégâts à La Nouvelle-Orléans), Harvey en 2017 (Houston), Ian en 2022 ou Otis à Acapulco en 2023. Or, le réchauffement climatique amplifie la fréquence et l’intensité de ces extrêmes : le réchauffement des eaux du golfe renforce les ouragans, tandis que l’Ouest nord-américain et la forêt boréale canadienne subissent des mégasécheresses prolongées et des mégafeux historiques (en 2023, les incendies au Canada ont brûlé plus de 18 millions d’hectares, obscurcissant le ciel jusqu’à New York).",
+        "Face à ces vulnérabilités, les sociétés nord-américaines déploient des moyens considérables de prévention, de surveillance satellitaire (NOAA, National Hurricane Center) et d’aménagement : normes parasismiques strictes en Californie et au Mexique, abris antitornades, digues renforcées autour de La Nouvelle-Orléans et plans d’évacuation massifs. Néanmoins, la vulnérabilité reste profondément inégale sur le plan social et territorial : lors de l’ouragan Katrina ou des canicules récentes, les quartiers pauvres, les populations marginalisées et les zones rurales mexicaines paient le plus lourd tribut, tandis que le coût annuel des catastrophes climatiques aux États-Unis dépasse désormais régulièrement les 100 milliards de dollars."
+      ],
+      "encadres": [
+        {
+          "type": "ATTENTION",
+          "titre": "Ne pas confondre aléa, vulnérabilité et risque",
+          "contenu": "En géographie des risques : Risque = Aléa (phénomène naturel comme un ouragan ou un séisme) × Vulnérabilité (exposition des populations, des infrastructures et capacité de réponse). Un même ouragan cause beaucoup moins de victimes mais plus de dégâts matériels en Floride que dans des zones moins équipées du Mexique ou des Caraïbes."
+        },
+        {
+          "type": "METHODE",
+          "titre": "Localiser précisément les risques nord-américains sur un croquis",
+          "contenu": "Retenez une géographie en trois grands secteurs : 1) Façade ouest (Californie, Alaska, Mexique) : séismes, volcanisme, sécheresses et mégafeux ; 2) Centre (Grandes Plaines) : tornades et blizzards ; 3) Sud et façade sud-est (Golfe du Mexique, Floride, côte atlantique) : ouragans et inondations littorales."
         }
       ],
       "formules": []
@@ -78,160 +149,299 @@
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Identification des grands ensembles morphologiques",
-      "enonce": "Citez les trois grands ensembles physiques qui structurent l'espace nord-américain d'ouest en est et expliquez brièvement leur orientation.",
+      "titre": "Localiser les grands ensembles morphologiques et hydrographiques",
+      "enonce": "Associez chaque repère géographique à son ensemble naturel et à sa fonction économique principale :\n1. Le Bouclier canadien\n2. Les Grandes Plaines (Midwest et Prairies)\n3. Les Grands Lacs et le Saint-Laurent\n4. Le bassin Permien (Texas) et les sables bitumineux de l’Alberta\n5. La faille de San Andreas",
       "corrige_etapes": [
-        "1. Identifier la Cordillère occidentale (Montagnes Rocheuses) à l'ouest.",
-        "2. Localiser les Plaines centrales au centre.",
-        "3. Nommer les Appalaches à l'est.",
-        "4. Préciser que leur orientation méridienne (nord-sud) conditionne la circulation des masses d'air."
+        "1. Bouclier canadien : socle ancien du nord-est du continent ; sols pauvres pour l’agriculture mais immense réservoir de minerais (fer, nickel, uranium), de forêts boréales et d’hydroélectricité.",
+        "2. Grandes Plaines : vaste bassin sédimentaire central aux sols fertiles ; grenier agricole mondial (maïs, soja, blé, élevage) facilité par la topographie plane propice à la mécanisation.",
+        "3. Grands Lacs et Saint-Laurent : ensemble hydrographique majeur (20 % de l’eau douce de surface mondiale) ; axe de navigation maritime pénétrant à 3 700 km à l’intérieur des terres, reliant le cœur industriel nord-américain à l’Atlantique.",
+        "4. Bassin Permien et Alberta : grands bassins d’hydrocarbures non conventionnels (pétrole/gaz de schiste aux États-Unis, sables bitumineux au Canada) assurant l’indépendance et la puissance énergétique du sous-continent.",
+        "5. Faille de San Andreas : limite transformante entre la plaque Pacifique et la plaque nord-américaine en Californie ; contrainte tectonique majeure exposant San Francisco et Los Angeles au risque sismique (« Big One »)."
       ],
       "necessite_schema": false
     },
     {
       "numero": 2,
       "type": "Application",
-      "titre": "Analyse des risques climatiques",
-      "enonce": "Pourquoi les Grandes Plaines constituent-elles une zone particulièrement exposée aux tornades ?",
+      "titre": "Expliquer le lien entre relief méridien et climat",
+      "enonce": "Expliquez en une quinzaine de lignes pourquoi la disposition méridienne du relief nord-américain provoque à la fois l’aridité de l’Ouest intérieur et la violence des tornades dans les Grandes Plaines.",
       "corrige_etapes": [
-        "1. Mettre en évidence l'absence de relief est-ouest bloquant les vents.",
-        "2. Expliquer la rencontre frontale entre l'air froid et sec du Canada et l'air chaud et humide du golfe du Mexique.",
-        "3. Conclure sur la genèse de l'instabilité convective propre au Tornado Alley."
+        "Étape 1 (Rappel de la structure) : Les chaînes de l’Ouest (Chaînes côtières, Sierra Nevada, Rocheuses) forment un mur continu orienté nord-sud face aux vents d’ouest venus de l’océan Pacifique.",
+        "Étape 2 (Conséquence à l’Ouest — effet d’ombre pluviométrique) : Les masses d’air humides océaniques se condensent et déversent leurs pluies sur le versant pacifique. En redescendant sur le versant oriental (effet de foehn), l’air est sec, créant les déserts et plateaux arides de l’Ouest intérieur (Mojave, Grand Bassin) et la sécheresse à l’ouest du 100e méridien.",
+        "Étape 3 (Conséquence au Centre — couloir atmosphérique) : Entre les Rocheuses et les Appalaches, les Grandes Plaines forment un couloir plat sans aucune barrière est-ouest. Rien n’arrête les descentes d’air glacial arctique venant du Canada ni les remontées d’air chaud et humide venant du golfe du Mexique.",
+        "Étape 4 (Synthèse) : La confrontation brutale de ces deux masses d’air aux propriétés thermiques opposées crée une forte instabilité atmosphérique génératrice de supercellules orageuses et de tornades dans la Tornado Alley."
       ],
       "necessite_schema": false
     },
     {
       "numero": 3,
       "type": "Approfondissement",
-      "titre": "Ressources et mise en valeur agricole",
-      "enonce": "En quoi l'hydrographie et les sols des Plaines centrales constituent-ils un atout majeur pour la puissance agricole nord-américaine ?",
+      "titre": "La crise du fleuve Colorado : limites de la maîtrise de la nature",
+      "enonce": "À partir de vos connaissances sur l’Ouest américain, montrez comment l’aménagement du fleuve Colorado illustre à la fois la capacité technique des États-Unis à surmonter un handicap naturel et les limites écologiques de ce modèle face au changement climatique.",
       "corrige_etapes": [
-        "1. Présenter le rôle du bassin du Mississippi et des Grands Lacs pour l'irrigation et le transport.",
-        "2. Caractériser la fertilité exceptionnelle des sols (terres noires).",
-        "3. Montrer l'impact de ces atouts sur la surproduction et l'exportation mondiale (Agribusiness)."
+        "Le handicap initial : Le Sud-Ouest américain (Arizona, Nevada, Californie du Sud) est dominé par un climat aride et semi-aride impropre sans aménagement à une forte urbanisation ou à une agriculture intensive.",
+        "La prouesse technique d’aménagement : Construction de grands barrages-réservoirs (barrage Hoover créant le lac Mead, barrage de Glen Canyon créant le lac Powell) et de centaines de kilomètres d’aqueducs pour alimenter plus de 40 millions d’habitants (Phoenix, Las Vegas, Los Angeles) et irriguer des vallées agricoles très productives (Imperial Valley).",
+        "Les limites contemporaines : Surexploitation chronique des eaux (le fleuve n’atteint presque plus son delta dans le golfe de Californie au Mexique) aggravée par une mégasécheresse de plus de vingt ans liée au changement climatique, faisant chuter les réservoirs à des niveaux historiquement bas.",
+        "Enjeu géopolitique et durable : Tensions croissantes entre les sept États américains riverains et le Mexique sur le partage de l’eau, imposant des restrictions d’usage et une transition vers des cultures moins gourmandes en eau."
       ],
-      "necessite_schema": true,
-      "description_schema": "Schéma simplifié de coupe transversale d'ouest en est de l'Amérique du Nord montrant les flux d'air chaud et froid se rencontrant dans les Plaines centrales."
+      "necessite_schema": false
     },
     {
       "numero": 4,
-      "type": "Sujet_Examen",
-      "titre": "Dissertation géographique : Atouts et contraintes du milieu naturel nord-américain",
-      "enonce": "Sujet : Dans quelle mesure les contrastes du milieu naturel nord-américain stimulent-ils la mise en valeur du territoire tout en imposant des risques majeurs aux populations ?",
+      "type": "Approfondissement",
+      "titre": "Ressources énergétiques nord-américaines : atout stratégique ou paradoxe climatique ?",
+      "enonce": "Expliquez en quoi l’abondance des hydrocarbures non conventionnels (gaz et pétrole de schiste aux États-Unis, sables bitumineux au Canada) constitue un atout géoéconomique majeur tout en représentant un défi environnemental critique.",
       "corrige_etapes": [
-        "Introduction : Définir l'espace nord-américain, poser la problématique liée au paradoxe entre richesses naturelles exceptionnelles et vulnérabilité face aux aléas.",
-        "Première partie : Les atouts majeurs (relief propice à la grande mise en valeur agricole, immenses ressources hydrographiques et énergétiques).",
-        "Deuxième partie : Les contraintes et risques (barrières montagneuses, climats extrêmes, tornades, ouragans, vagues de froid).",
-        "Conclusion : Bilan soulignant la maîtrise technique et l'aménagement du territoire par l'Homme pour surmonter ces contraintes."
+        "Atout économique et géopolitique : Grâce au fracking et aux sables bitumineux, l’Amérique du Nord a atteint l’indépendance énergétique, réduit ses coûts industriels (électricité et gaz bon marché attirant les usines) et accru son poids géopolitique (exportations de GNL américain vers l’Europe).",
+        "Impacts environnementaux locaux : La fracturation hydraulique consomme d’énormes volumes d’eau, utilise des fluides chimiques pouvant contaminer les nappes phréatiques et provoque une microsismicité ; l’extraction des sables bitumineux en Alberta détruit de vastes surfaces de forêt boréale.",
+        "Bilan carbone mondial : Ces hydrocarbures non conventionnels sont très énergivores à extraire et fortement émetteurs de CO2 et de méthane, maintenant les États-Unis et le Canada parmi les plus gros émetteurs par habitant au monde.",
+        "Transition en cours : L’Amérique du Nord tente de concilier puissance énergétique et transition via des investissements massifs dans l’éolien, le solaire, l’hydroélectricité canadienne et les subventions vertes (Inflation Reduction Act)."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "Dissertation type BAC Sénégal : Le milieu naturel nord-américain, fondement de la puissance ou espace à hauts risques ?",
+      "enonce": "Sujet de dissertation (Baccalauréat L/S Sénégal) : « La nature a comblé l’Amérique du Nord d’atouts exceptionnels, mais elle lui impose aussi des contraintes redoutables. » Discutez cette affirmation en analysant les potentialités du milieu naturel nord-américain, les handicaps et risques auxquels il est exposé, ainsi que la manière dont les sociétés les maîtrisent.",
+      "corrige_etapes": [
+        "PROBLÉMATIQUE : Dans quelle mesure le milieu naturel nord-américain constitue-t-il un socle décisif de la puissance économique du sous-continent malgré la sévérité des contraintes climatiques, tectoniques et environnementales qu’il impose ?",
+        "INTRODUCTION RÉDIGÉE : S’étendant sur près de 21,8 millions de km² entre trois océans, l’espace nord-américain (États-Unis, Canada, Mexique) impressionne par sa démesure géographique. Depuis la colonisation européenne jusqu’à l’affirmation de l’hyperpuissance américaine, la richesse de ses sols, de son sous-sol et de ses fleuves a largement alimenté son essor économique. Pourtant, des incendies géants du Canada aux ouragans du golfe du Mexique en passant par la menace sismique californienne, la nature nord-américaine se révèle également brutale et imprévisible. Dès lors, comment un milieu naturel aussi contrasté peut-il être à la fois le socle de la première puissance économique mondiale et un espace de vulnérabilités majeures ? Nous montrerons d’abord les atouts exceptionnels de ce cadre naturel, avant d’analyser ses contraintes et risques multiples, puis d’évaluer la maîtrise technique et les limites écologiques de sa mise en valeur.",
+        "PLAN DÉTAILLÉ — I. Des atouts naturels d’une ampleur exceptionnelle au service de la puissance : A. Une immensité territoriale ouverte sur trois façades maritimes (Atlantique, Pacifique, Arctique) et structurée par de vastes plaines centrales fertiles. B. Un réseau hydrographique remarquable (Grands Lacs-Saint-Laurent, Mississippi-Missouri) favorisant le transport, l’irrigation et l’hydroélectricité. C. Un réservoir agricole, forestier, minier et énergétique de premier rang (pétrole/gaz de schiste américains, sables bitumineux et potasse canadiens, argent et pétrole mexicains).",
+        "PLAN DÉTAILLÉ — II. Des contraintes sévères et des risques naturels majeurs : A. Des contraintes liées au relief méridien et aux latitudes extrêmes (barrière des Rocheuses, grand froid et pergélisol du Nord canadien, aridité à l’ouest du 100e méridien). B. Des risques géologiques permanents sur la façade pacifique (Ceinture de feu, faille de San Andreas, volcans mexicains). C. Des aléas climatiques violents amplifiés par le réchauffement (Tornado Alley, blizzards, ouragans comme Katrina ou Ian, mégasécheresses et mégafeux canadiens).",
+        "PLAN DÉTAILLÉ — III. Une maîtrise humaine remarquable mais confrontée à ses limites écologiques et sociales : A. Une longue tradition d’aménagement volontariste (voies transcontinentales, voie maritime du Saint-Laurent, grands barrages du Colorado, surveillance NOAA et normes parasismiques). B. Une surexploitation des ressources qui fragilise les équilibres (épuisement du Colorado et de la nappe de l’Ogallala, empreinte carbone très élevée). C. Des vulnérabilités socio-spatiales inégales face aux catastrophes (coûts dépassant 100 Mds $/an, populations modestes plus exposées) imposant une transition écologique urgente.",
+        "CONCLUSION RÉDIGÉE : Au terme de cette analyse, le milieu naturel nord-américain apparaît bien comme un espace de contrastes extrêmes, à la fois généreux et exigeant. Si ses plaines fertiles, ses grands axes fluviaux et ses immenses réserves énergétiques et minières ont fourni le socle matériel de la puissance nord-américaine, ses contraintes climatiques et ses risques géologiques demeurent redoutables. C’est en définitive la capacité d’aménagement, d’innovation et d’investissement des sociétés nord-américaines qui a transformé ces potentialités en puissance. Toutefois, face à l’intensification des catastrophes climatiques et au stress hydrique de l’Ouest, le défi du XXIe siècle n’est plus de dominer la nature par la technique, mais d’inventer un modèle de développement plus sobre et véritablement résilient."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Commentaire de tableau statistique type BAC : Potentiel territorial et ressources énergétiques en Amérique du Nord",
+      "enonce": "Document — Indicateurs naturels et énergétiques comparés des trois pays de l’ACEUM (estimations 2023-2024, Banque mondiale / EIA / Energy Institute) :\n- États-Unis : Superficie 9,83 M km² | Terres arables 16,6 % | Production pétrole 13,2 M barils/j | Émissions CO2/hab 14,2 t\n- Canada : Superficie 9,98 M km² | Terres arables 4,3 % | Production pétrole 5,1 M barils/j | Émissions CO2/hab 14,9 t\n- Mexique : Superficie 1,96 M km² | Terres arables 12,4 % | Production pétrole 1,9 M barils/j | Émissions CO2/hab 3,7 t\n\nConsignes :\n1. Calculez la superficie totale et la production pétrolière cumulée de l’espace nord-américain, puis la part respective des États-Unis dans cette production.\n2. Expliquez le fort contraste de la part des terres arables entre le Canada (4,3 %) et les États-Unis (16,6 %).\n3. Commentez l’écart d’émissions de CO2 par habitant entre les États-Unis/Canada et le Mexique, et dégagez-en un enjeu environnemental majeur.",
+      "corrige_etapes": [
+        "Étape 1 (Calculs) : Superficie totale = 9,83 + 9,98 + 1,96 = 21,77 millions de km². Production pétrolière cumulée = 13,2 + 5,1 + 1,9 = 20,2 millions de barils/jour (soit environ 20 % de la production mondiale). Part des États-Unis = (13,2 / 20,2) × 100 ≈ 65,3 % de la production nord-américaine.",
+        "Étape 2 (Analyse du contraste des terres arables) : Bien que le Canada soit légèrement plus vaste que les États-Unis (9,98 contre 9,83 M km²), seulement 4,3 % de son territoire est arable contre 16,6 % aux États-Unis. Cet écart s’explique par les contraintes naturelles canadiennes : climat polaire et subarctique dominant au nord, présence du pergélisol, immensité du Bouclier canadien aux sols minces et acides, et forêts boréales. L’agriculture canadienne est concentrée au sud (Prairies et vallée du Saint-Laurent), alors que les États-Unis bénéficient de latitudes tempérées et de vastes plaines centrales fertiles.",
+        "Étape 3 (Analyse énergétique et climatique) : Le bloc nord-américain est une superpuissance pétrolière grâce aux hydrocarbures de schiste américains, aux sables bitumineux canadiens et au pétrole du golfe du Mexique. Cependant, les émissions de CO2 par habitant des États-Unis (14,2 t) et du Canada (14,9 t) sont près de quatre fois supérieures à celles du Mexique (3,7 t) et environ trois fois la moyenne mondiale (~4,7 t). Cela reflète un mode de vie très énergivore (étalement urbain, tout-automobile, climatisation/chauffage, industries lourdes et extraction d’hydrocarbures non conventionnels).",
+        "Étape 4 (Enjeu environnemental) : Ce tableau révèle le paradoxe nord-américain : l’abondance énergétique est un levier de puissance économique mais pèse lourdement sur le réchauffement climatique, qui frappe en retour le sous-continent (mégafeux canadiens, ouragans, sécheresses de l’Ouest). La décarbonation du mix énergétique et la sobriété constituent donc un impératif majeur."
       ],
       "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "Quelle est l'orientation dominante du relief nord-américain ?",
+      "question": "Quelle est la superficie approximative cumulée des trois pays de l’espace nord-américain (Canada, États-Unis, Mexique) ?",
       "options": [
-        "Est-ouest",
-        "Nord-sud (méridienne)",
-        "Diagonal",
-        "Circulaire"
-      ],
-      "correctIndex": 1,
-      "explanation": "Le relief s'organise selon un axe nord-sud, des Rocheuses à l'ouest jusqu'aux Appalaches à l'est."
-    },
-    {
-      "question": "Quel ensemble montagneux forme la barrière occidentale du continent ?",
-      "options": [
-        "Les Alpes",
-        "L'Himalaya",
-        "Les Montagnes Rocheuses",
-        "L'Atlas"
+        "Environ 10 millions de km²",
+        "Environ 15 millions de km²",
+        "Environ 21,8 millions de km²",
+        "Environ 35 millions de km²"
       ],
       "correctIndex": 2,
-      "explanation": "Les Montagnes Rocheuses font partie de la grande cordillère occidentale nord-américaine."
+      "explanation": "Le Canada (9,98 M km²), les États-Unis (9,83 M km²) et le Mexique (1,96 M km²) totalisent environ 21,8 millions de km²."
     },
     {
-      "question": "Comment appelle-t-on la région des États-Unis particulièrement touchée par les tornades ?",
+      "question": "Quel est le point culminant de l’Amérique du Nord ?",
       "options": [
-        "Corn Belt",
-        "Tornado Alley",
-        "Sun Belt",
-        "Rust Belt"
+        "Le mont Mitchell (Appalaches)",
+        "Le mont Denali en Alaska (6 190 m)",
+        "Le pic d’Orizaba au Mexique",
+        "Le mont Elbert dans les Rocheuses"
       ],
       "correctIndex": 1,
-      "explanation": "Le Tornado Alley est la zone des Grandes Plaines caractérisée par une forte fréquence de tornades."
+      "explanation": "Le mont Denali (anciennement mont McKinley), situé en Alaska, culmine à 6 190 mètres d’altitude."
     },
     {
-      "question": "Quel fleuve draine le grand bassin agricole central des États-Unis ?",
+      "question": "Quelle chaîne de montagnes ancienne et érodée borde l’est des États-Unis ?",
+      "options": [
+        "Les Rocheuses",
+        "La Sierra Nevada",
+        "Les Appalaches",
+        "La Chaîne des Cascades"
+      ],
+      "correctIndex": 2,
+      "explanation": "Les Appalaches sont un massif ancien (hercynien) d’altitude modérée situé à l’est des États-Unis."
+    },
+    {
+      "question": "Quelle ligne géographique marque approximativement la transition entre les plaines humides à l’est et les Hautes Plaines arides à l’ouest aux États-Unis ?",
+      "options": [
+        "Le 100e méridien ouest",
+        "Le tropique du Cancer",
+        "Le 49e parallèle nord",
+        "Le méridien de Greenwich"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le 100e méridien ouest correspond sensiblement à l’isohyète des 500 mm de précipitations annuelles, séparant l’agriculture pluviale à l’est de l’agriculture irriguée et de l’élevage extensif à l’ouest."
+    },
+    {
+      "question": "Quelle part approximative de l’eau douce liquide de surface mondiale est contenue dans les cinq Grands Lacs nord-américains ?",
+      "options": [
+        "Environ 5 %",
+        "Environ 20 %",
+        "Environ 45 %",
+        "Environ 65 %"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les Grands Lacs (Supérieur, Michigan, Huron, Érié, Ontario) représentent environ un cinquième (20 %) de l’eau douce liquide de surface de la planète."
+    },
+    {
+      "question": "Quel phénomène naturel menace particulièrement les métropoles californiennes situées le long de la faille de San Andreas ?",
+      "options": [
+        "Les blizzards polaires",
+        "Les ouragans tropicaux",
+        "Un séisme majeur (« Big One »)",
+        "Les inondations du Saint-Laurent"
+      ],
+      "correctIndex": 2,
+      "explanation": "La faille transformante de San Andreas accumule des tensions tectoniques entre la plaque Pacifique et la plaque nord-américaine, faisant craindre un séisme majeur."
+    },
+    {
+      "question": "Quelle province canadienne concentre les immenses réserves de sables bitumineux ?",
+      "options": [
+        "Le Québec",
+        "L’Alberta",
+        "La Nouvelle-Écosse",
+        "Terre-Neuve"
+      ],
+      "correctIndex": 1,
+      "explanation": "L’Alberta (notamment autour de Fort McMurray) abrite les gisements de sables bitumineux qui placent le Canada parmi les plus grandes réserves mondiales de pétrole."
+    },
+    {
+      "question": "Quelle technique a permis aux États-Unis de redevenir le premier producteur mondial de pétrole et de gaz naturel ?",
+      "options": [
+        "La fracturation hydraulique (hydrocarbures de schiste)",
+        "L’exploitation du charbon des Appalaches",
+        "La construction de barrages sur le Mississippi",
+        "L’importation exclusive de pétrole du Moyen-Orient"
+      ],
+      "correctIndex": 0,
+      "explanation": "La fracturation hydraulique (fracking) combinée au forage horizontal a libéré d’immenses réserves de pétrole et de gaz de schiste (Texas, Dakota du Nord, Pennsylvanie)."
+    },
+    {
+      "question": "Quel grand fleuve de l’Ouest américain connaît aujourd’hui un stress hydrique critique menaçant l’approvisionnement de 40 millions de personnes ?",
       "options": [
         "Le fleuve Saint-Laurent",
-        "Le Colorado",
-        "Le Mississippi",
-        "Le Mackenzie"
-      ],
-      "correctIndex": 2,
-      "explanation": "Le Mississippi, associé au Missouri, draine les plaines centrales."
-    },
-    {
-      "question": "Les Appalaches se situent dans quelle partie de l'Amérique du Nord ?",
-      "options": [
-        "À l'ouest",
-        "Au centre",
-        "À l'est",
-        "Au nord absolu"
-      ],
-      "correctIndex": 2,
-      "explanation": "Les Appalaches constituent le relief ancien situé à l'est du continent."
-    },
-    {
-      "question": "Quel risque climatique menace principalement les côtes du golfe du Mexique en été ?",
-      "options": [
-        "Les séismes",
-        "Les ouragans",
-        "Les tsunamis",
-        "Les avalanches"
+        "Le fleuve Colorado",
+        "Le fleuve Yukon",
+        "Le fleuve Hudson"
       ],
       "correctIndex": 1,
-      "explanation": "Les ouragans tropicaux frappent régulièrement les littoraux du golfe du Mexique et de l'Atlantique."
+      "explanation": "Surexploité pour l’irrigation et l’alimentation de métropoles désertiques (Las Vegas, Phoenix, Los Angeles) et frappé par la mégasécheresse, le fleuve Colorado voit ses réservoirs (lacs Mead et Powell) décliner."
+    },
+    {
+      "question": "Comment s’appelle le sol gelé en permanence qui couvre une grande partie du Nord canadien et de l’Alaska ?",
+      "options": [
+        "Le tchernoziom",
+        "Le lœss",
+        "Le pergélisol (permafrost)",
+        "La latérite"
+      ],
+      "correctIndex": 2,
+      "explanation": "Le pergélisol (permafrost) est un sol gelé en profondeur durant au moins deux années consécutives ; son dégel progressif dû au réchauffement fragilise les infrastructures et libère du méthane."
+    },
+    {
+      "question": "Quel courant marin chaud contribue à adoucir le climat de la façade sud-est des États-Unis ?",
+      "options": [
+        "Le courant du Labrador",
+        "Le Gulf Stream",
+        "Le courant de Humboldt",
+        "Le courant des Canaries"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le Gulf Stream transporte des eaux chaudes du golfe du Mexique vers l’Atlantique Nord, adoucissant la côte sud-est américaine avant de se prolonger vers l’Europe."
+    },
+    {
+      "question": "Quel ouragan emblématique de 2005 a ravagé La Nouvelle-Orléans et révélé de profondes inégalités sociales face au risque ?",
+      "options": [
+        "L’ouragan Katrina",
+        "L’ouragan Mitch",
+        "Le cyclone Idai",
+        "Le typhon Haiyan"
+      ],
+      "correctIndex": 0,
+      "explanation": "En août 2005, l’ouragan Katrina a provoqué la rupture des digues de La Nouvelle-Orléans, causant plus de 1 800 morts et touchant de façon disproportionnée les quartiers populaires afro-américains."
     }
   ],
   "fiche_memo": [
-    "Disposition méridienne : Rocheuses (ouest), Plaines (centre), Appalaches (est).",
-    "Circulation atmosphérique libre favorisée par l'absence de barrière est-ouest au centre.",
-    "Risques majeurs : tornades (Grandes Plaines), ouragans (littoraux sud), blizzards (nord/centre).",
-    "Hydrographie puissante : système Mississippi-Missouri et Grands Lacs / Saint-Laurent.",
-    "Ressources du sous-sol : hydrocarbures, charbon, minerais divers soutenant la puissance industrielle.",
-    "Sols fertiles des Grandes Plaines propices à une agriculture hautement mécanisée (Agribusiness)."
+    "Immensité et interfaces : 21,8 millions de km² (Canada, États-Unis, Mexique), ouvert sur trois océans (Atlantique, Pacifique, Arctique) et le golfe du Mexique.",
+    "Relief méridien (nord-sud) : Cordillère occidentale jeune et élevée (Rocheuses, Sierra Nevada), vastes Plaines centrales fertiles, reliefs anciens à l’est (Appalaches, Bouclier canadien).",
+    "Contraste climatique majeur : le 100e méridien sépare l’Est humide (agriculture pluviale) de l’Ouest aride (ombre pluviométrique, irrigation obligatoire).",
+    "Hydrographie exceptionnelle : Grands Lacs (20 % de l’eau douce de surface mondiale) reliés à l’Atlantique par le Saint-Laurent ; bassin du Mississippi-Missouri comme artère fluviale du cœur agricole.",
+    "Superpuissance en ressources : greniers agricoles (Midwest, Prairies, Californie), 1er producteur mondial de pétrole et gaz (schiste américain, sables bitumineux canadiens), minerais stratégiques (fer, cuivre, argent, potasse).",
+    "Risques naturels majeurs : séismes et volcanisme sur la Ceinture de feu (faille de San Andreas, Mexique), tornades dans la Tornado Alley, ouragans sur le golfe du Mexique, blizzards et mégafeux canadiens.",
+    "Limites écologiques : stress hydrique du fleuve Colorado, empreinte carbone par habitant très élevée (~14 t CO2 aux États-Unis et au Canada) et vulnérabilités sociales inégales."
   ],
   "lexique": [
     {
-      "terme": "Cordillère",
-      "definition": "Ensemble de chaînes de montagnes hautes et jeunes disposées en parallèles."
+      "terme": "Disposition méridienne",
+      "definition": "Orientation nord-sud des grands ensembles de relief d’Amérique du Nord, facilitant la circulation des masses d’air polaires et tropicales au centre du continent."
     },
     {
-      "terme": "Méridien",
-      "definition": "Relatif aux axes nord-sud."
+      "terme": "Bouclier canadien",
+      "definition": "Vaste socle rocheux précambrien ancien couvrant près de la moitié du Canada, pauvre en terres agricoles mais très riche en minerais, forêts et potentiel hydroélectrique."
     },
     {
-      "terme": "Tornade",
-      "definition": "Violente colonne d'air en rotation au contact du sol et d'un cumulonimbus."
+      "terme": "Effet de foehn (ombre pluviométrique)",
+      "definition": "Assèchement d’une masse d’air océanique après qu’elle a déversé son humidité sur le versant au vent d’une chaîne montagneuse (comme les Rocheuses)."
     },
     {
-      "terme": "Ouragan",
-      "definition": "Cyclone tropical formé sur les océans chauds caractérisé par des vents destructeurs."
+      "terme": "Pergélisol (Permafrost)",
+      "definition": "Sol gelé en permanence dans les régions arctiques et subarctiques, dont le dégel actuel menace les infrastructures et libère des gaz à effet de serre."
     },
     {
-      "terme": "Bassin hydrographique",
-      "definition": "Territoire drainé par un fleuve principal et ses affluents."
+      "terme": "Tornado Alley",
+      "definition": "Couloir des Grandes Plaines centrales américaines où la rencontre d’air polaire froid et d’air tropical chaud du golfe du Mexique génère la plus forte fréquence de tornades au monde."
     },
     {
-      "terme": "Chernozém",
-      "definition": "Terre noire riche en humus, typique des régions de prairies et de grandes plaines fertiles."
+      "terme": "Faille de San Andreas",
+      "definition": "Grande faille géologique en Californie marquant le coulissement entre la plaque Pacifique et la plaque nord-américaine, à l’origine d’un risque sismique majeur."
+    },
+    {
+      "terme": "Fracturation hydraulique (Fracking)",
+      "definition": "Technique d’extraction du pétrole et du gaz de schiste consistant à injecter sous haute pression un mélange d’eau, de sable et de produits chimiques dans la roche mère."
+    },
+    {
+      "terme": "Sables bitumineux",
+      "definition": "Mélange de sable, d’argile, d’eau et de bitume lourd exploité massivement en Alberta (Canada) pour produire du pétrole synthétique, au prix d’un lourd bilan carbone."
+    },
+    {
+      "terme": "Vulnérabilité",
+      "definition": "Degré d’exposition d’une société, de ses habitants et de ses infrastructures face à un aléa naturel, qui dépend du niveau de développement et des capacités de prévention."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Relief",
+      "front": "Quels sont les trois grands ensembles méridiens du relief nord-américain d’ouest en est ?",
+      "back": "1) La Cordillère occidentale (chaînes côtières, Rocheuses) ; 2) Les Plaines centrales (Grandes Plaines, Mississippi) ; 3) Les reliefs anciens de l’Est (Appalaches, Bouclier canadien)."
+    },
+    {
+      "tag": "Climat",
+      "front": "Pourquoi le 100e méridien ouest est-il une frontière climatique décisive aux États-Unis ?",
+      "back": "Il sépare l’Est humide (> 500 mm/an, agriculture pluviale) de l’Ouest aride (ombre pluviométrique des Rocheuses, irrigation et élevage extensif)."
+    },
+    {
+      "tag": "Hydrographie",
+      "front": "Quel rôle jouent les Grands Lacs et la voie maritime du Saint-Laurent ?",
+      "back": "Ils contiennent 20 % de l’eau douce de surface mondiale et permettent aux navires océaniques d’accéder jusqu’au cœur industriel nord-américain (Chicago, 3 700 km à l’intérieur)."
+    },
+    {
+      "tag": "Énergie",
+      "front": "Comment les États-Unis sont-ils redevenus le 1er producteur mondial de pétrole et de gaz ?",
+      "back": "Grâce à la révolution des hydrocarbures de schiste extraits par fracturation hydraulique (bassin Permien au Texas, Dakota du Nord, Pennsylvanie)."
+    },
+    {
+      "tag": "Risques",
+      "front": "Associez chaque région nord-américaine à son risque naturel majeur : Californie, Grandes Plaines, Golfe du Mexique.",
+      "back": "Californie : séismes (San Andreas) et mégafeux ; Grandes Plaines : tornades (Tornado Alley) et blizzards ; Golfe du Mexique : ouragans tropicaux."
+    },
+    {
+      "tag": "Environnement",
+      "front": "Quelles sont les deux grandes limites écologiques de la mise en valeur nord-américaine ?",
+      "back": "Le stress hydrique aigu de l’Ouest (surexploitation du Colorado et de la nappe de l’Ogallala) et des émissions de CO2 par habitant très élevées (~14 t/hab/an aux États-Unis et au Canada)."
     }
   ],
   "metadata_future": {
     "wolof_pret": false
-  },
-  "partie": "Programme officiel",
-  "resume_court": "Étude de la structure physique de l'Amérique du Nord, caractérisée par une disposition méridienne du relief, des contrastes climatiques générateurs de risques, et d'immenses ressources naturelles et agricoles."
+  }
 }

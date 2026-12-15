@@ -6,90 +6,140 @@
   "numero_chapitre": 15,
   "titre_chapitre": "L’Afrique : problèmes et perspectives de développement",
   "duree_heures": 4,
+  "partie": "Partie VI — L’Afrique et le Sénégal",
+  "resume_court": "Bilan lucide et prospectif du continent africain (30,3 millions de km², ~1,5 milliard d’habitants) : analyse des contraintes structurelles (extraversion, dette, déficits d’infrastructures, crises sécuritaires et climatiques), des atouts stratégiques majeurs (jeunesse, minerais critiques, terres arables, renouvelables, numérique) et des leviers d’émergence (ZLECAf, CEDEAO/UEMOA, industrialisation locale, Agenda 2063).",
   "objectifs_pedagogiques": [
-    "Analyser les grands défis du continent africain (croissance démographique, dépendance brute, dette, climat)",
-    "Identifier les atouts majeurs (jeunesse, terres arables, minerais stratégiques, renouvelables, numérique)",
-    "Évaluer les stratégies d’avenir (ZLECAf, industrialisation locale, bonne gouvernance)"
+    "Diagnostiquer les obstacles structurels, économiques, démographiques et géopolitiques qui freinent le développement de l’Afrique.",
+    "Évaluer l’impact du changement climatique, des déficits d’infrastructures et du surendettement sur les trajectoires des États africains.",
+    "Identifier les atouts majeurs du continent : dividende démographique, ressources minières stratégiques, terres arables, énergies renouvelables et révolution numérique.",
+    "Analyser le rôle des organisations d’intégration régionale (ZLECAf, CEDEAO, UEMOA, UA) et des stratégies de transformation locale des matières premières.",
+    "Traiter avec rigueur une dissertation ou un commentaire de données statistiques sur l’émergence africaine au BAC."
   ],
   "prerequis": [
-    "Maîtrise des concepts de sous-développement et de dépendance économique",
-    "Connaissance des dynamiques démographiques mondiales et régionales",
-    "Notions de géopolitique continentale et régionale"
+    "Notions de sous-développement, d’extraversion économique, de détérioration des termes de l’échange et d’ajustement structurel.",
+    "Connaissance des grands indicateurs démographiques et économiques (PIB, IDH, taux de fécondité, balance commerciale).",
+    "Repères géographiques et historiques sur la décolonisation et les grands ensembles régionaux africains."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Que signifie l’acronyme ZLECAf, entrée en vigueur sur le continent africain pour stimuler le commerce intra-africain ?",
+      "options": [
+        "Zone de Libre-Échange Commerciale d’Afrique francophone",
+        "Zone de Libre-Échange Continentale Africaine",
+        "Zone Logistique d’Exportation des Matières Premières Africaines",
+        "Zone de Lutte Économique Contre l’Aridité en Afrique"
+      ],
+      "correctIndex": 1,
+      "explanation": "La ZLECAf (Zone de Libre-Échange Continentale Africaine), signée à Kigali en 2018 et opérationnelle depuis 2021, vise à créer un marché unique continental de 1,5 milliard de consommateurs."
+    },
+    {
+      "question": "Quelle part approximative du commerce mondial représente l’Afrique malgré ses 18 % de la population mondiale ?",
+      "options": [
+        "Environ 3 %",
+        "Environ 18 %",
+        "Environ 30 %",
+        "Environ 45 %"
+      ],
+      "correctIndex": 0,
+      "explanation": "L’Afrique pèse environ 3 % du commerce mondial et seulement 15 à 18 % de ses échanges s’effectuent entre pays africains (contre près de 60 % en Europe ou en Asie)."
+    },
+    {
+      "question": "Quel est l’âge médian approximatif de la population africaine en 2024 ?",
+      "options": [
+        "19 ans",
+        "32 ans",
+        "42 ans",
+        "48 ans"
+      ],
+      "correctIndex": 0,
+      "explanation": "Avec un âge médian d’environ 19 ans (contre 44 ans en Europe), l’Afrique est de loin le continent le plus jeune de la planète."
+    }
   ],
   "sections": [
     {
-      "titre": "I. Les contraintes structurelles et géo-économiques du continent",
+      "titre": "1. Des fragilités économiques héritées : extraversion, dette et déficit d’infrastructures",
       "explication_complete": [
-        "L'Afrique subsaharienne, malgré ses immenses richesses potentielles, demeure confrontée à un ensemble de contraintes structurelles qui freinent son émergence économique et sociale durable.",
-        "Parmi ces obstacles majeurs figure la dépendance vis-à-vis des marchés extérieurs, caractérisée par l'exportation de matières premières brutes à faible valeur ajoutée et l'importation de produits manufacturés onéreux.",
-        "Cette asymétrie commerciale engendre une vulnérabilité chronique face aux fluctuations des cours mondiaux et creuse les déficits de la balance des paiements.",
-        "À cela s'ajoute le poids écrasant de la dette extérieure, dont le service absorbe une part importante des budgets nationaux au détriment des investissements dans les secteurs sociaux de base tels que l'éducation, la santé et les infrastructures."
+        "Deuxième continent de la planète par sa superficie (30,3 millions de km²) et sa population (environ 1,5 milliard d’habitants en 2024, soit 18 % de l’humanité), l’Afrique présente le paradoxe saisissant d’un « scandale géologique » et d’une immense richesse naturelle qui coexistent avec un poids économique encore marginal : environ 3 % du PIB mondial et 3 % du commerce international. Ce décalage s’enracine dans une extraversion économique héritée de la colonisation, fondée sur l’exportation de matières premières brutes (pétrole, gaz, cacao, café, coton, or, bauxite, cobalt) et l’importation de produits manufacturés, de biens d’équipement et même de denrées alimentaires (riz, blé).",
+        "Cette spécialisation primaire expose les économies africaines à la volatilité des cours mondiaux et à la détérioration tendancielle des termes de l’échange : la Côte d’Ivoire et le Ghana produisent plus de 60 % du cacao mondial mais ne captent qu’une infime part (moins de 10 %) de la valeur ajoutée du marché mondial du chocolat. La faiblesse de l’industrie manufacturière (autour de 10 à 11 % du PIB africain en moyenne) freine la création d’emplois formels et maintient une économie informelle qui représente plus de 75 % des emplois en Afrique subsaharienne.",
+        "L’endettement extérieur constitue un second verrou majeur. Après les plans d’ajustement structurel (PAS) des années 1980-1990 et les initiatives d’allègement PPTE des années 2000, la dette publique africaine a fortement remonté depuis 2015 sous l’effet des investissements d’infrastructures, des chocs extérieurs (pandémie de Covid-19, guerre en Ukraine, hausse des taux d’intérêt mondiaux). Plusieurs pays (Zambie, Ghana, Éthiopie) ont dû restructurer leur dette ; en 2024, le service de la dette absorbe dans de nombreux États plus de ressources budgétaires que la santé ou l’éducation.",
+        "Enfin, le déficit d’infrastructures physiques et énergétiques alourdit considérablement les coûts de production et d’échange : près de 600 millions d’Africains n’ont toujours pas accès à l’électricité fiable, les réseaux routiers et ferroviaires restent souvent hérités des axes coloniaux orientés de l’intérieur vers les ports (extraversion spatiale), et les liaisons transversales inter-États demeurent insuffisantes. En conséquence, le commerce intra-africain plafonne autour de 15 à 18 % du commerce total du continent, contre environ 60 % en Europe et en Asie."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "Le piège de l'économie de traite et de rentes",
-          "contenu": "La spécialisation exclusive dans l'exportation de ressources primaires (hydrocarbures, minerais, produits agricoles de rente) prive l'économie locale des effets d'entraînement de l'aval industriel et expose les États à des chocs exogènes permanents."
+          "titre": "Les quatre verrous structurels de l’économie africaine",
+          "contenu": "1. Extraversion et spécialisation primaire (faible transformation locale) ; 2. Faible industrialisation (~11 % du PIB) et prédominance de l’informel ; 3. Poids croissant du service de la dette publique ; 4. Déficit d’infrastructures énergétiques (600 M sans électricité) et de transports transfrontaliers."
         },
         {
           "type": "ATTENTION",
-          "titre": "Piège à éviter lors des compositions",
-          "contenu": "Ne pas réduire les difficultés de l'Afrique uniquement à des causes externes (période coloniale, mondialisation inéquitable). Les facteurs internes, notamment la mauvaise gouvernance, la corruption et les faiblesses institutionnelles, jouent un rôle déterminant."
-        }
-      ],
-      "formules": [
-        "Termes de l'échange = (Prix des exportations / Prix des importations) * 100"
-      ]
-    },
-    {
-      "titre": "II. Les défis démographiques et environnementaux",
-      "explication_complete": [
-        "La transition démographique en Afrique se caractérise par une croissance rapide de la population, portée par des taux de fécondité encore élevés et une baisse de la mortalité infantile.",
-        "Si cette dynamique engendre une population jeune et potentiellement active, elle exerce également une forte pression sur les infrastructures publiques, le système éducatif et le marché du travail.",
-        "Parallèlement, le continent subit de plein fouet les effets du changement climatique. La désertification au Sahel, la récurrence des sécheresses, l'érosion côtière menaçant des métropoles comme Saint-Louis du Sénégal ou Lagos, ainsi que l'insécurité alimentaire chronique constituent des menaces existentielles.",
-        "Ces crises environnementales accentuent l'exode rural et alimentent des conflits liés à l'accès aux ressources naturelles raréfiées, telles que l'eau et les terres arables."
-      ],
-      "encadres": [
-        {
-          "type": "EXEMPLE_RESOLU",
-          "titre": "Cas d'étude : L'érosion côtière et ses impacts socio-économiques",
-          "contenu": "À Saint-Louis du Sénégal, la montée du niveau de la mer et l'action combinée de la houle détruisent les habitations et menacent les activités de pêche artisanale, illustrant la vulnérabilité des zones littorales africaines face aux bouleversements climatiques."
-        }
-      ],
-      "formules": [
-        "Solde migratoire = Nombre d'immigrants - Nombre d'émigrants"
-      ]
-    },
-    {
-      "titre": "III. Les atouts majeurs et les leviers d'un développement endogène",
-      "explication_complete": [
-        "En dépit de ces défis, l'Afrique dispose d'immenses atouts pour amorcer une transformation structurelle profonde. En premier lieu, sa jeunesse constitue un dividende démographique exceptionnel à condition d'investir massivement dans la formation qualifiante et l'emploi.",
-        "Ensuite, le continent recèle d'importantes réserves de minerais stratégiques indispensables à la transition énergétique mondiale (cobalt, lithium, coltan, bauxite, graphite).",
-        "L'Afrique possède également près de 60 % des terres arables non cultivées de la planète, ce qui en fait un grenier potentiel pour la sécurité alimentaire mondiale.",
-        "Enfin, le développement fulgurant du secteur numérique (Mobile Money, start-up technologiques à Dakar, Nairobi ou Lagos) et l'immense potentiel des énergies renouvelables (solaire, éolien, hydroélectrique) ouvrent la voie à un modèle de croissance décarboné et innovant."
-      ],
-      "encadres": [
-        {
-          "type": "METHODE",
-          "titre": "Valorisation des atouts dans une dissertation",
-          "contenu": "Pour chaque atout mentionné (ex: minerais ou terres), il faut impérativement l'associer à une condition de réussite : la transformation locale sur place pour éviter le simple pillage des ressources brutes."
+          "titre": "Rejeter l’afro-pessimisme homogénéisant",
+          "contenu": "Il n’existe pas « une » Afrique uniforme. Le continent juxtapose des économies diversifiées ou dynamiques (Maroc, Afrique du Sud, Kenya, Maurice, Rwanda, Sénégal, Côte d’Ivoire, Égypte) et des États fragilisés par des conflits (Soudan, Somalie, Sahel central). Toujours nuancer par des exemples précis."
         }
       ],
       "formules": []
     },
     {
-      "titre": "IV. Les stratégies d'avenir : intégration continentale et bonne gouvernance",
+      "titre": "2. Défis démographiques, sociaux, sécuritaires et climatiques",
       "explication_complete": [
-        "Pour surmonter sa balkanisation et s'imposer sur l'échiquier mondial, l'Afrique mise résolument sur l'intégration régionale et continentale. La Zone de Libre-Échange Continentale Africaine (ZLECAf) représente à cet égard un tournant historique majeur.",
-        "En éliminant les barrières tarifaires et non tarifaires, la ZLECAf vise à stimuler le commerce intra-africain, historiquement faible, et à créer un marché unique de plus de 1,3 milliard de consommateurs.",
-        "L'industrialisation locale, promue par l'Agenda 2063 de l'Union Africaine, doit permettre de rompre avec l'extraversion économique.",
-        "Enfin, la consolidation de l'État de droit, la transparence dans la gestion des deniers publics et la lutte contre les flux financiers illicites sont des préalables indispensables pour restaurer la confiance des investisseurs et mobiliser l'épargne intérieure."
+        "L’Afrique est le seul continent où la transition démographique reste pleinement en cours, avec un indice synthétique de fécondité moyen de 4,1 enfants par femme (jusqu’à plus de 5 au Niger, au Tchad ou en RDC) et une croissance démographique annuelle de 2,3 %. Selon les projections de l’ONU, la population africaine atteindra environ 2,5 milliards d’habitants en 2050 (un humain sur quatre). Cette vigueur démographique impose une pression colossale sur les États, qui doivent construire chaque année des millions de salles de classe, de logements, de centres de santé et créer environ 15 à 20 millions d’emplois nouveaux par an pour absorber les jeunes arrivant sur le marché du travail.",
+        "Parallèlement, l’Afrique connaît la croissance urbaine la plus rapide du monde : le taux d’urbanisation approche 45 % et dépassera 55 % en 2050. Des métropoles géantes comme Lagos (plus de 16 millions d’habitants), Kinshasa (17 millions), Le Caire (22 millions), Nairobi, Abidjan ou Dakar s’étendent à vive allure. Lorsque l’aménagement urbain ne suit pas ce rythme, les quartiers précaires (bidonvilles, inondations récurrentes, déficit d’assainissement et d’eau potable) se multiplient et alimentent la frustration sociale ainsi que l’émigration irrégulière vers l’Europe ou les pays du Golfe.",
+        "Sur le plan politique et sécuritaire, si la démocratie électorale et la société civile ont progressé depuis les années 1990, plusieurs régions restent minées par l’instabilité : conflits armés (Soudan, Est de la RDC, Corne de l’Afrique), terrorisme djihadiste au Sahel et dans le bassin du lac Tchad, coups d’État militaires récents (Mali, Burkina Faso, Niger, Guinée, Gabon) et faiblesses de gouvernance (corruption, flux financiers illicites estimés à près de 88 milliards de dollars par an par la CNUCED). Ces crises détournent les budgets publics vers la défense et dissuadent les investisseurs.",
+        "À ces défis s’ajoute une injustice climatique majeure : bien que l’Afrique n’émette que moins de 4 % des gaz à effet de serre mondiaux, elle est le continent le plus vulnérable au réchauffement climatique. L’avancée de la désertification au Sahel, les sécheresses prolongées dans la Corne de l’Afrique et en Afrique australe, les cyclones dévastateurs au Mozambique et à Madagascar, ainsi que l’érosion côtière en Afrique de l’Ouest (de Saint-Louis à Cotonou) menacent directement l’agriculture pluviale, qui emploie encore plus de la moitié des actifs africains."
+      ],
+      "encadres": [
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Illustrer l’injustice climatique africaine dans une copie",
+          "contenu": "Moins de 4 % des émissions mondiales de CO2, mais des pertes estimées entre 2 % et 5 % du PIB annuel africain liées aux sécheresses, inondations et baisse des rendements agricoles. D’où la revendication africaine lors des COP d’un financement accru de l’adaptation et du fonds « Pertes et dommages »."
+        },
+        {
+          "type": "METHODE",
+          "titre": "Relier démographie et développement sans simplisme",
+          "contenu": "La forte croissance démographique n’est ni une malédiction absolue ni un miracle automatique : elle devient un fardeau sans investissements dans l’éducation et l’emploi, mais se transforme en « dividende démographique » lorsque la fécondité baisse et que la jeunesse est formée et insérée."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "3. Des atouts stratégiques considérables au cœur du XXIe siècle",
+      "explication_complete": [
+        "Loin de l’image misérabiliste longtemps véhiculée, l’Afrique dispose d’atouts exceptionnels qui en font l’un des principaux pôles de croissance potentielle du XXIe siècle. Le premier est son capital humain : avec un âge médian de 19 ans et plus de 60 % de sa population âgée de moins de 25 ans, le continent abritera en 2050 plus d’un tiers de la jeunesse mondiale. Tandis que l’Europe, le Japon et la Chine vieillissent rapidement, l’Afrique possède la main-d’œuvre, la créativité entrepreneuriale et le marché de consommation de demain, à condition de capter le dividende démographique par l’éducation, la formation professionnelle et la santé.",
+        "Le deuxième atout réside dans ses ressources naturelles et agricoles stratégiques. L’Afrique détient environ 60 % des terres arables encore non cultivées de la planète (notamment dans les bassins du Congo, du Zambèze et en Afrique de l’Ouest), offrant un potentiel immense pour la souveraineté alimentaire continentale. Son sous-sol renferme environ 30 % des réserves mondiales de minerais, et surtout une part décisive des métaux critiques indispensables à la transition énergétique et numérique mondiale : plus de 70 % du cobalt mondial (RDC), du platine et du manganèse (Afrique du Sud, Gabon), du lithium (Zimbabwe, Mali, Namibie), de la bauxite (Guinée), des phosphates (Maroc, Sénégal) ainsi que d’importantes réserves de gaz naturel et de pétrole (Nigeria, Algérie, Angola, Sénégal, Mauritanie, Mozambique).",
+        "Troisièmement, l’Afrique est un géant potentiel des énergies renouvelables. Elle bénéficie d’environ 40 % à 60 % du meilleur potentiel solaire mondial (Sahara, Sahel, Afrique australe), d’un potentiel hydroélectrique colossal (fleuve Congo et projet Grand Inga, barrage de la Renaissance en Éthiopie, barrages de l’OMVS) et d’atouts majeurs en géothermie (Kenya, vallée du Rift) et en hydrogène vert (Maroc, Mauritanie, Namibie, Afrique du Sud). Cela offre au continent la possibilité d’un « saut technologique » énergétique directement vers des infrastructures propres et décentralisées.",
+        "Enfin, la révolution numérique transforme en profondeur les économies africaines. Grâce à la téléphonie mobile (plus de 80 % de pénétration) et à l’explosion du mobile money (M-Pesa au Kenya, Wave et Orange Money au Sénégal et en Afrique de l’Ouest), l’Afrique a contourné le manque d’agences bancaires traditionnelles pour devenir le leader mondial des paiements mobiles. Des écosystèmes de start-up dynamiques (« Silicon Savannah » à Nairobi, Lagos, Le Cap, Le Caire, Dakar, Kigali) innovent dans la fintech, l’agritech, l’e-santé et l’éducation, soutenus par une diaspora africaine qui transfère près de 100 milliards de dollars par an — soit davantage que l’aide publique au développement."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "Objectif de l'Agenda 2063",
-          "contenu": "Faire de l'Afrique une puissance mondiale du futur, intégrée, prospère et pacifique, dirigée par ses citoyens et représentant une force dynamique sur la scène internationale."
+          "titre": "Les cinq grands atouts de l’Afrique au XXIe siècle",
+          "contenu": "1. Jeunesse et dividende démographique (âge médian 19 ans) ; 2. 60 % des terres arables non cultivées du monde ; 3. Minerais critiques de la transition verte (cobalt, lithium, platine, manganèse, bauxite) ; 4. Potentiel solaire, hydroélectrique et géothermique exceptionnel ; 5. Saut numérique (mobile money, fintech, diaspora)."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Le mobile money, exemple de saut technologique africain",
+          "contenu": "Né au Kenya en 2007 avec M-Pesa et porté en Afrique de l’Ouest par Wave et Orange Money, le paiement par téléphone mobile permet à des centaines de millions d’Africains non bancarisés d’épargner, de transférer de l’argent et de financer des PME, faisant de l’Afrique le pionnier mondial de la finance mobile."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "4. Perspectives de développement : intégration régionale, industrialisation et gouvernance",
+      "explication_complete": [
+        "Pour transformer ses atouts en prospérité partagée, l’Afrique mise d’abord sur l’intégration régionale et continentale, portée par l’Agenda 2063 de l’Union africaine (« L’Afrique que nous voulons »). L’avancée la plus ambitieuse est la Zone de Libre-Échange Continentale Africaine (ZLECAf), dont le secrétariat est basé à Accra (Ghana). En éliminant progressivement 90 % des droits de douane intra-africains et en harmonisant les règles commerciales, la ZLECAf ambitionne de créer un marché unifié de 1,5 milliard d’habitants et plus de 3 400 milliards de dollars de PIB, capable de doubler le commerce intra-africain d’ici 2035 et de sortir des dizaines de millions de personnes de la pauvreté.",
+        "La ZLECAf s’appuie sur les communautés économiques régionales (CER) existantes : en Afrique de l’Ouest, la CEDEAO (libre circulation des personnes et tarif extérieur commun, malgré la crise politique liée au retrait annoncé en 2024-2025 des pays de l’Alliance des États du Sahel — Mali, Burkina Faso, Niger) et l’UEMOA (union monétaire autour du franc CFA et marché commun ouest-africain) ; en Afrique australe, la SADC ; en Afrique de l’Est, l’EAC ; en Afrique centrale, la CEMAC. Des infrastructures transfrontalières clés (corridors routiers Dakar-Bamako, Abidjan-Lagos, chemin de fer électrique Addis-Abeba–Djibouti, interconnexions électriques) sont indispensables pour concrétiser ce marché commun.",
+        "Le deuxième levier décisif est l’industrialisation locale et la remontée des chaînes de valeur. De plus en plus d’États africains refusent désormais d’exporter leurs ressources à l’état brut : le Maroc s’est hissé au rang de grand pôle automobile et aéronautique (Tanger Med), l’Éthiopie et le Rwanda développent des parcs industriels intégrés, la Côte d’Ivoire accroît sa capacité de broyage local du cacao, le Nigeria a inauguré la gigantesque raffinerie Dangote (650 000 barils/jour) pour cesser d’importer du carburant, et le Sénégal développe la Plateforme industrielle internationale de Diamniadio (P2ID). La transformation locale des minerais critiques (précurseurs de batteries en RDC et en Zambie) est au cœur de cette stratégie.",
+        "Enfin, l’émergence durable exige une gouvernance renouvelée et des partenariats internationaux diversifiés et équilibrés. L’Afrique ne dépend plus d’un seul partenaire : elle négocie aujourd’hui simultanément avec l’Union européenne, la Chine (Nouvelles Routes de la Soie / FOCAC), les États-Unis, la Turquie, l’Inde, les pays du Golfe et le Brésil. Sa pleine intégration comme membre permanent du G20 (Union africaine admise en 2023) renforce sa voix dans la réforme de l’architecture financière internationale (FMI, Banque mondiale). Mais la clé ultime reste interne : lutte contre la corruption, mobilisation fiscale domestique, paix sécuritaire et investissement massif dans l’école et l’université."
+      ],
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "Structurer une dissertation sur les perspectives de l’Afrique",
+          "contenu": "Toujours croiser les échelles : (1) Échelle nationale (gouvernance, éducation, transformation locale des ressources) ; (2) Échelle régionale et continentale (UEMOA, CEDEAO, ZLECAf, corridors d’infrastructures) ; (3) Échelle mondiale (partenariats diversifiés gagnant-gagnant, réforme de la dette et finance climatique)."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Actualiser les repères géopolitiques ouest-africains",
+          "contenu": "En évoquant l’intégration ouest-africaine, montrer que la CEDEAO et l’UEMOA ont permis des acquis majeurs (libre circulation, intégration bancaire, corridors commerciaux), tout en mentionnant les défis politiques contemporains tels que la création de l’AES (Mali, Burkina Faso, Niger) qui fragilise la cohésion régionale."
         }
       ],
       "formules": []
@@ -99,132 +149,297 @@
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Analyse de la balance commerciale d'un pays africain type",
-      "enonce": "Un État de l'UEMOA exporte pour 1 200 milliards de FCFA de produits bruts (arachide, phosphates, or) et importe pour 1 800 milliards de FCFA de produits finis et de produits énergétiques. Calculez le solde commercial et analysez la situation au regard des théories du développement.",
+      "titre": "Identifier les sigles et concepts clés du développement africain",
+      "enonce": "Définissez précisément les cinq sigles ou notions suivants et précisez leur rôle en Afrique : (1) ZLECAf ; (2) CEDEAO ; (3) UEMOA ; (4) Dividende démographique ; (5) Extraversion économique.",
       "corrige_etapes": [
-        "Étape 1 : Rappeler la formule du solde commercial (Exportations - Importations).",
-        "Étape 2 : Effectuer le calcul : 1200 - 1800 = -600 milliards de FCFA.",
-        "Étape 3 : Conclure sur le déficit chronique et la dépendance structurelle vis-à-vis des marchés extérieurs."
+        "1. ZLECAf : Zone de Libre-Échange Continentale Africaine, lancée par l’Union africaine pour supprimer progressivement les barrières douanières entre pays africains et stimuler le commerce intra-africain et l’industrialisation.",
+        "2. CEDEAO : Communauté Économique des États de l’Afrique de l’Ouest (créée en 1975), visant l’intégration économique, la libre circulation des biens et des personnes et la stabilité régionale.",
+        "3. UEMOA : Union Économique et Monétaire Ouest-Africaine (8 États partageant le franc CFA), assurant la convergence budgétaire, l’union douanière et l’intégration financière en Afrique de l’Ouest.",
+        "4. Dividende démographique : accélération de la croissance économique pouvant résulter d’une baisse de la fécondité lorsque la part de la population en âge de travailler (15-64 ans) devient supérieure à celle des personnes à charge, à condition d’investir dans l’éducation et l’emploi.",
+        "5. Extraversion économique : organisation d’une économie tournée principalement vers l’extérieur (exportation de matières premières brutes et importation de biens manufacturés), rendant le pays vulnérable aux marchés mondiaux."
       ],
       "necessite_schema": false
     },
     {
       "numero": 2,
-      "type": "Approfondissement",
-      "titre": "Le dividende démographique en Afrique subsaharienne",
-      "enonce": "Expliquez comment la pyramide des âges caractérisée par une large base de jeunes peut constituer soit un frein au développement, soit un levier puissant d'émergence économique.",
+      "type": "Application",
+      "titre": "Associer ressources stratégiques et pôles africains",
+      "enonce": "Pour chacun des cinq secteurs stratégiques suivants, citez deux pays ou exemples africains précis et expliquez leur importance : (a) minerais de la transition énergétique ; (b) transformation industrielle locale ; (c) énergies renouvelables ; (d) finance mobile ; (e) agriculture d’exportation.",
       "corrige_etapes": [
-        "Étape 1 : Définir le concept de dividende démographique et analyser la structure de la population africaine.",
-        "Étape 2 : Présenter le risque (pression sur les services sociaux, chômage massif, pauvreté si les investissements font défaut).",
-        "Étape 3 : Présenter la solution (investissement dans le capital humain : éducation, santé, formation professionnelle, création d'emplois par l'industrialisation)."
+        "(a) Minerais de la transition énergétique : RDC (plus de 70 % du cobalt mondial), Afrique du Sud et Gabon (platine, manganèse), Zimbabwe/Mali (lithium), indispensables aux batteries et voitures électriques.",
+        "(b) Transformation industrielle locale : Maroc (pôle automobile et aéronautique autour de Tanger Med), Nigeria (raffinerie Dangote), Côte d’Ivoire (broyage de cacao), Sénégal (P2ID de Diamniadio).",
+        "(c) Énergies renouvelables : Maroc (centrale solaire Noor), Kenya (géothermie dans la vallée du Rift), Éthiopie (barrage hydroélectrique de la Renaissance), Sénégal (éolien de Taïba Ndiaye et parcs solaires).",
+        "(d) Finance mobile : Kenya (pionnier avec M-Pesa), Sénégal et Côte d’Ivoire (essor massif de Wave et Orange Money pour l’inclusion financière).",
+        "(e) Agriculture d’exportation : Côte d’Ivoire et Ghana (plus de 60 % du cacao mondial), Éthiopie et Ouganda (café), Mali et Bénin (coton)."
       ],
-      "necessite_schema": true,
-      "description_schema": "Schéma d'une pyramide des âges à base très large avec un rétrécissement rapide au sommet, illustrant la forte proportion de la population dépendante."
+      "necessite_schema": false
     },
     {
       "numero": 3,
-      "type": "Sujet_Examen",
-      "titre": "Dissertation géographique : Les défis du développement en Afrique",
-      "enonce": "Traitez le sujet suivant : 'L'Afrique face à ses paradoxes : entre richesses immenses et persistance de la pauvreté, quelles perspectives pour le développement durable ?'",
+      "type": "Approfondissement",
+      "titre": "Pourquoi le commerce intra-africain reste-t-il faible et comment la ZLECAf peut-elle y remédier ?",
+      "enonce": "Analysez les raisons historiques, infrastructurelles et économiques qui expliquent que le commerce intra-africain ne dépasse pas 15 à 18 %, puis expliquez concrètement comment la ZLECAf entend lever ces obstacles.",
       "corrige_etapes": [
-        "Étape 1 : Introduction amenant le sujet, définissant les paradoxes africains, posant la problématique (comment transformer les potentialités en développement réel) et annonçant le plan (contraintes, atouts, stratégies).",
-        "Étape 2 : Première partie axée sur les contraintes structurelles, la dette, la mauvaise gouvernance et la vulnérabilité climatique.",
-        "Étape 3 : Deuxième partie mettant en valeur les atouts majeurs (jeunesse, minerais, terres, énergies renouvelables).",
-        "Étape 4 : Troisième partie évaluant les solutions à travers l'intégration régionale (ZLECAf) et la transformation locale.",
-        "Étape 5 : Conclusion résumant les apports et ouvrant sur la place de l'Afrique dans la gouvernance mondiale de demain."
+        "Étape 1 — Causes de la faiblesse du commerce intra-africain : (1) héritage colonial des réseaux routiers et ferroviaires reliant les zones minières ou agricoles aux ports maritimes plutôt qu’aux pays voisins ; (2) similitude des productions primaires peu transformées (peu de complémentarité industrielle) ; (3) barrières tarifaires élevées, tracasseries douanières et coûts logistiques prohibitifs ; (4) multiplicité des monnaies non convertibles.",
+        "Étape 2 — Leviers de la ZLECAf : démantèlement progressif de 90 % des droits de douane entre pays membres, harmonisation des normes sanitaires et douanières, création du système panafricain de paiement et de règlement (PAPSS) permettant de payer en monnaies locales sans passer par le dollar.",
+        "Étape 3 — Conditions de succès : la ZLECAf ne suffira pas sans investissements massifs dans les corridors de transport, l’électricité et le développement de chaînes de valeur régionales (produire des biens manufacturés africains pour des consommateurs africains)."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Expliquer le paradoxe des matières premières en Afrique",
+      "enonce": "Pourquoi parle-t-on parfois de « malédiction des ressources naturelles » pour certains pays africains, et comment passer d’une économie de rente à une économie de transformation ?",
+      "corrige_etapes": [
+        "Étape 1 — Le mécanisme de la rente : l’exportation de matières premières brutes (pétrole, minerais, cacao non transformé) expose les budgets nationaux aux chutes brutales des cours mondiaux, décourage la diversification industrielle (« syndrome hollandais ») et alimente parfois la corruption ou les conflits (Est de la RDC).",
+        "Étape 2 — La perte de valeur ajoutée : vendre un minerai ou une fève brute laisse 80 à 90 % de la richesse créée aux pays importateurs qui raffinent, transforment et commercialisent le produit fini.",
+        "Étape 3 — Sortir de la rente : imposer des politiques de contenu local, interdire progressivement l’exportation de minerais totalement bruts, construire des zones économiques spéciales dotées d’électricité fiable (ex. Maroc, raffinerie Dangote, fonds souverains bien gérés comme au Botswana avec le diamant) et investir la rente dans l’éducation et l’agriculture."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "Dissertation type BAC : L’Afrique, continent des défis ou continent d’avenir ?",
+      "enonce": "Sujet de dissertation (BAC Sénégal) : « Malgré la persistance de lourds obstacles structurels, l’Afrique dispose-t-elle aujourd’hui des atouts nécessaires pour réussir son émergence au XXIe siècle ? » Rédigez une introduction complète, un plan détaillé et une conclusion.",
+      "corrige_etapes": [
+        "Introduction rédigée : Longtemps décrite sous l’angle exclusif des crises et du sous-développement, l’Afrique connaît depuis le début du XXIe siècle de profondes mutations. Deuxième continent par sa superficie et sa population (1,5 milliard d’habitants), elle suscite aujourd’hui l’intérêt croissant de toutes les grandes puissances mondiales, attirées par ses ressources stratégiques et sa jeunesse. Pourtant, son poids dans le commerce mondial reste marginal (3 %) et des défis majeurs — dette, déficit énergétique, insécurité, changement climatique — pèsent sur ses États. Dès lors, l’Afrique parvient-elle à surmonter ses handicaps structurels pour devenir un véritable pôle d’émergence mondiale ? Nous dresserons d’abord le bilan des contraintes qui freinent encore le continent, avant d’examiner les atouts considérables dont il dispose, puis d’analyser les stratégies politiques et économiques susceptibles de concrétiser son décollage.",
+        "I. Des handicaps structurels et conjoncturels encore lourds : (A) Une insertion asymétrique dans la mondialisation (extraversion, dépendance aux exportations brutes, faible part manufacturière ~11 % du PIB, commerce intra-africain limité à 15-18 %). (B) Des déficits matériels et financiers majeurs (600 millions d’habitants sans électricité, enclavement, retour du surendettement public). (C) Des vulnérabilités démographiques, sécuritaires et climatiques (pression sur l’emploi des jeunes, urbanisation non maîtrisée, crises au Sahel/Soudan/RDC, exposition extrême au réchauffement climatique malgré < 4 % des émissions).",
+        "II. Des atouts exceptionnels qui placent l’Afrique au cœur du XXIe siècle : (A) Un capital humain unique au monde (âge médian de 19 ans, marché de 2,5 milliards d’habitants en 2050, potentiel du dividende démographique et dynamisme de la diaspora transférant ~100 Md USD/an). (B) Un réservoir stratégique de terres arables (60 % des réserves mondiales), de minerais critiques (cobalt, lithium, manganèse, phosphates) et d’énergies renouvelables (solaire, hydroélectricité, géothermie). (C) Une capacité d’innovation et de saut technologique (leadership mondial du mobile money avec M-Pesa/Wave, hubs tech de Nairobi, Lagos, Dakar, Kigali et Le Cap).",
+        "III. Les conditions et leviers d’une émergence durable et souveraine : (A) L’accélération de l’intégration continentale (opérationnalisation de la ZLECAf, système de paiement PAPSS, consolidation de la CEDEAO/UEMOA/EAC et corridors d’infrastructures). (B) L’industrialisation et la transformation locale des ressources (Maroc automobile, raffinerie Dangote au Nigeria, broyage du cacao en Côte d’Ivoire, zones industrielles au Sénégal et en Éthiopie). (C) L’impératif de bonne gouvernance, de paix et de partenariats diversifiés (lutte contre les flux financiers illicites, éducation/formation, entrée de l’UA au G20 et négociation équilibrée avec l’UE, la Chine, les États-Unis et les pays émergents).",
+        "Conclusion rédigée : L’Afrique n’est ni condamnée à la marginalisation ni assurée d’une émergence automatique. Si l’extraversion économique, le déficit d’infrastructures, la dette et l’urgence climatique constituent des freins réels, le continent possède des atouts uniques — sa jeunesse, ses minerais stratégiques, son potentiel énergétique vert et sa créativité numérique — dont le monde entier aura besoin au XXIe siècle. La réussite de cette promesse dépend avant tout des choix africains eux-mêmes : approfondir la ZLECAf, transformer localement les matières premières et investir massivement dans la paix, la gouvernance et le capital humain."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Commentaire de tableau statistique type BAC : L’Afrique dans le monde (indicateurs comparés)",
+      "enonce": "Document : Place de l’Afrique dans le monde et disparités internes (sources : ONU, Banque mondiale, CNUCED, 2024).\n- Part de la population mondiale : Afrique 18,5 % (projection 2050 : 25 %) | Europe 9,2 % | Asie 59,0 %\n- Part du PIB mondial : Afrique 3,0 % | Europe 21,5 % | Asie 37,5 %\n- Part du commerce intra-régional dans le commerce total : Afrique 16 % | Europe 68 % | Asie 58 %\n- Âge médian : Afrique 19 ans | Europe 44 ans | Asie 32 ans\n- Taux d’accès à l’électricité : Afrique subsaharienne 51 % | Afrique du Nord 99 % | Moyenne mondiale 91 %\n\nConsignes :\n1. Présentez le document et mettez en évidence le principal paradoxe qui caractérise la place de l’Afrique dans le monde.\n2. Comparez la part du commerce intra-régional en Afrique, en Europe et en Asie, puis expliquez les raisons de cet écart.\n3. En vous appuyant sur l’âge médian et le taux d’accès à l’électricité, montrez à la fois les contrastes internes au continent et les priorités d’action pour réussir son développement.",
+      "corrige_etapes": [
+        "1. Présentation et paradoxe central : Le document est un tableau statistique synthétique issu de sources internationales (ONU, Banque mondiale, CNUCED, 2024) comparant le poids démographique, économique, commercial et énergétique de l’Afrique à celui de l’Europe et de l’Asie. Le paradoxe majeur réside dans le contraste entre le poids démographique considérable et croissant de l’Afrique (18,5 % de l’humanité aujourd’hui, 25 % en 2050) et son poids économique très faible (seulement 3 % du PIB mondial, soit plus de 7 fois moins que l’Europe qui compte pourtant deux fois moins d’habitants).",
+        "2. Analyse du commerce intra-régional : L’Afrique n’échange avec elle-même que 16 % de son commerce total, contre 58 % en Asie et 68 % en Europe (plus de quatre fois plus). Cet écart s’explique par l’extraversion coloniale (exportation de produits bruts vers l’Europe, la Chine ou l’Amérique), la faible diversification industrielle, le manque d’infrastructures transfrontalières (routes, rails) et les barrières douanières que la ZLECAf vise précisément à démanteler.",
+        "3. Contrastes internes et priorités : Le tableau révèle d’abord une Afrique plurielle : l’Afrique du Nord affiche un accès quasi universel à l’électricité (99 %) tandis que l’Afrique subsaharienne plafonne à 51 %, freinant gravement son industrialisation. Ensuite, l’âge médian de 19 ans (contre 44 ans en Europe) représente un atout décisif (dividende démographique) à condition de lever en priorité le goulet d’étranglement énergétique (déploiement massif du solaire et de l’hydroélectricité) et d’investir dans la formation et la transformation industrielle locale pour créer des emplois."
       ],
       "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "Quel accord continental vise à stimuler le commerce intra-africain par la suppression des barrières douanières ?",
+      "question": "Quelle est la population approximative du continent africain en 2024 ?",
       "options": [
-        "L'ECOWAS",
-        "La ZLECAf",
-        "L'UEMOA",
-        "Le NEPAD"
+        "800 millions d’habitants",
+        "1,5 milliard d’habitants",
+        "2,5 milliards d’habitants",
+        "500 millions d’habitants"
       ],
       "correctIndex": 1,
-      "explanation": "La Zone de Libre-Échange Continentale Africaine (ZLECAf) est le principal instrument d'intégration commerciale du continent."
+      "explanation": "L’Afrique compte environ 1,5 milliard d’habitants en 2024 et devrait atteindre près de 2,5 milliards en 2050."
     },
     {
-      "question": "Quelle est la part approximative des terres arables non cultivées mondiales situées en Afrique ?",
+      "question": "Où siège le Secrétariat de la Zone de Libre-Échange Continentale Africaine (ZLECAf) ?",
+      "options": [
+        "Addis-Abeba (Éthiopie)",
+        "Accra (Ghana)",
+        "Dakar (Sénégal)",
+        "Johannesburg (Afrique du Sud)"
+      ],
+      "correctIndex": 1,
+      "explanation": "Alors que l’Union africaine siège à Addis-Abeba, le Secrétariat de la ZLECAf est établi à Accra au Ghana."
+    },
+    {
+      "question": "Quelle part approximative des émissions mondiales de gaz à effet de serre provient de l’Afrique ?",
+      "options": [
+        "Moins de 4 %",
+        "Environ 18 %",
+        "Environ 30 %",
+        "Plus de 40 %"
+      ],
+      "correctIndex": 0,
+      "explanation": "L’Afrique émet moins de 4 % des gaz à effet de serre mondiaux mais subit de plein fouet les conséquences du dérèglement climatique."
+    },
+    {
+      "question": "Quel pays africain détient plus de 70 % de la production mondiale de cobalt, métal essentiel aux batteries électriques ?",
+      "options": [
+        "Le Sénégal",
+        "La République démocratique du Congo (RDC)",
+        "Le Maroc",
+        "La Tunisie"
+      ],
+      "correctIndex": 1,
+      "explanation": "La RDC (notamment la région du Katanga) produit plus de 70 % du cobalt mondial."
+    },
+    {
+      "question": "Quelle part approximative des terres arables non encore cultivées de la planète se situe en Afrique ?",
       "options": [
         "10 %",
-        "30 %",
+        "25 %",
         "60 %",
         "90 %"
       ],
       "correctIndex": 2,
-      "explanation": "L'Afrique abrite près de 60 % des terres arables non cultivées de la planète, constituant un immense potentiel agricole."
+      "explanation": "L’Afrique abrite environ 60 % des terres arables non cultivées du monde, un atout considérable pour la sécurité alimentaire mondiale."
     },
     {
-      "question": "Quel terme qualifie la dépendance excessive d'un pays à l'exportation de matières premières brutes ?",
+      "question": "Environ combien d’Africains n’ont toujours pas accès à l’électricité en 2024 ?",
       "options": [
-        "L'économie de traite ou de rente",
-        "L'industrialisation par substitution",
-        "Le protectionnisme intégral",
-        "L'autarcie financière"
+        "50 millions",
+        "150 millions",
+        "600 millions",
+        "1,2 milliard"
+      ],
+      "correctIndex": 2,
+      "explanation": "Environ 600 millions d’habitants, majoritairement en Afrique subsaharienne rurale, restent privés d’électricité fiable."
+    },
+    {
+      "question": "Quel est l’ordre de grandeur annuel des transferts financiers de la diaspora africaine vers le continent ?",
+      "options": [
+        "Environ 5 milliards de dollars",
+        "Environ 20 milliards de dollars",
+        "Près de 100 milliards de dollars",
+        "500 milliards de dollars"
+      ],
+      "correctIndex": 2,
+      "explanation": "Les transferts de la diaspora approchent les 100 milliards de dollars par an, dépassant l’aide publique au développement."
+    },
+    {
+      "question": "Quel pays d’Afrique de l’Est a été le pionnier mondial du paiement mobile dès 2007 avec M-Pesa ?",
+      "options": [
+        "Le Kenya",
+        "L’Éthiopie",
+        "La Tanzanie",
+        "Le Mozambique"
       ],
       "correctIndex": 0,
-      "explanation": "L'économie de rente ou de traite repose sur l'exploitation et l'exportation de ressources brutes sans transformation locale."
+      "explanation": "Lancé au Kenya en 2007 par Safaricom, M-Pesa a révolutionné l’inclusion financière en Afrique."
     },
     {
-      "question": "Quel défi environnemental menace particulièrement les métropoles côtières comme Saint-Louis du Sénégal ?",
+      "question": "En quelle année l’Union africaine est-elle devenue membre permanent du G20 ?",
       "options": [
-        "L'aridité désertique",
-        "L'érosion côtière et la montée des eaux",
-        "La déforestation amazonienne",
-        "L'activité volcanique intense"
+        "2008",
+        "2015",
+        "2023",
+        "2019"
       ],
-      "correctIndex": 1,
-      "explanation": "Les zones côtières d'Afrique de l'Ouest subissent de plein fouet l'érosion côtière liée aux changements climatiques."
+      "correctIndex": 2,
+      "explanation": "Lors du sommet de New Delhi en septembre 2023, l’Union africaine a intégré le G20 en tant que membre permanent."
     },
     {
-      "question": "Quel est l'objectif principal de l'Agenda 2063 de l'Union Africaine ?",
+      "question": "Quelle organisation monétaire regroupe 8 États d’Afrique de l’Ouest partageant le franc CFA ?",
       "options": [
-        "La dissolution des frontières nationales",
-        "Faire de l'Afrique une puissance mondiale intégrée, prospère et pacifique",
-        "Le remboursement immédiat de la dette extérieure",
-        "L'alignement exclusif sur les politiques énergétiques asiatiques"
+        "La SADC",
+        "L’UEMOA",
+        "La COMESA",
+        "L’IGAD"
       ],
       "correctIndex": 1,
-      "explanation": "L'Agenda 2063 trace la feuille de route stratégique pour la transformation socio-économique et politique du continent."
+      "explanation": "L’UEMOA regroupe le Bénin, le Burkina Faso, la Côte d’Ivoire, la Guinée-Bissau, le Mali, le Niger, le Sénégal et le Togo."
+    },
+    {
+      "question": "Quel grand projet industriel nigérian inauguré récemment vise à mettre fin aux importations de carburants raffinés en Afrique de l’Ouest ?",
+      "options": [
+        "Le barrage Grand Inga",
+        "La raffinerie Dangote",
+        "Le port de Tanger Med",
+        "La zone franche de Kigali"
+      ],
+      "correctIndex": 1,
+      "explanation": "Avec une capacité de 650 000 barils par jour près de Lagos, la raffinerie Dangote est la plus grande d’Afrique et symbolise la transformation locale."
+    },
+    {
+      "question": "Quel document stratégique de l’Union africaine fixe la vision de développement du continent sur cinquante ans ?",
+      "options": [
+        "Le Plan Marshall africain",
+        "L’Agenda 2063",
+        "Le Traité de Lomé",
+        "La Charte de Bandoung"
+      ],
+      "correctIndex": 1,
+      "explanation": "Adopté en 2015, l’Agenda 2063 (« L’Afrique que nous voulons ») constitue le cadre stratégique continental de l’Union africaine."
     }
   ],
   "fiche_memo": [
-    "Contraintes majeures : dépendance aux matières premières, dette extérieure, vulnérabilité climatique et instabilité institutionnelle.",
-    "Atouts stratégiques : population jeune (dividende démographique), minerais critiques, terres arables et énergies renouvelables.",
-    "ZLECAf : levier clé de l'intégration économique continentale et de l'augmentation du commerce intra-africain.",
-    "Nécessité absolue : industrialisation locale et transformation sur place des ressources pour créer de la valeur ajoutée.",
-    "Gouvernance : transparence, lutte contre la corruption et renforcement de l'État de droit comme conditions sine qua non du développement."
+    "L’Afrique (30,3 M km², ~1,5 Md d’hab. en 2024, ~2,5 Md en 2050) ne pèse encore que ~3 % du PIB et du commerce mondiaux.",
+    "Quatre verrous structurels : extraversion (exportation de matières brutes), faible industrialisation (~11 % du PIB), poids croissant de la dette et déficit d’infrastructures (600 M sans électricité).",
+    "Commerce intra-africain très faible (15-18 % contre 68 % en Europe) en raison des réseaux extravertis et des barrières douanières.",
+    "Injustice climatique majeure : moins de 4 % des émissions mondiales de CO2 mais une extrême vulnérabilité (sécheresses, désertification, érosion côtière).",
+    "Atouts décisifs : jeunesse (âge médian 19 ans, potentiel de dividende démographique), 60 % des terres arables non cultivées, minerais critiques (cobalt, lithium, platine) et immense potentiel solaire/hydroélectrique.",
+    "Saut technologique numérique : leadership mondial du mobile money (M-Pesa, Wave, Orange Money), hubs de start-up et ~100 Md USD/an de transferts de la diaspora.",
+    "Intégration régionale et continentale : ZLECAf (marché unique de 1,5 Md de consommateurs, PAPSS), UEMOA, CEDEAO (malgré la crise AES), SADC, EAC et Agenda 2063.",
+    "Condition de l’émergence : transformation industrielle locale des ressources, bonne gouvernance, paix sécuritaire, éducation et partenariats internationaux équilibrés (entrée de l’UA au G20 en 2023)."
   ],
   "lexique": [
     {
-      "terme": "ZLECAf",
-      "definition": "Zone de Libre-Échange Continentale Africaine, marché unique regroupant les États membres de l'Union Africaine."
+      "terme": "Agenda 2063",
+      "definition": "Cadre stratégique de l’Union africaine adopté en 2015 visant une Afrique intégrée, prospère et pacifique à l’horizon du centenaire de l’OUA (2063)."
     },
     {
       "terme": "Dividende démographique",
-      "definition": "Accélération de la croissance économique permise par une modification de la structure par âges de la population, favorablement orientée vers les actifs."
-    },
-    {
-      "terme": "Économie de rente",
-      "definition": "Système économique dont les revenus principaux proviennent de l'exploitation de ressources naturelles exportées à l'état brut."
+      "definition": "Accélération de la croissance économique permise par la hausse de la part des actifs (15-64 ans) par rapport aux personnes à charge, lorsque la fécondité baisse et que la jeunesse est formée."
     },
     {
       "terme": "Extraversion économique",
-      "definition": "Orientation d'une économie vers la satisfaction des besoins des marchés extérieurs au détriment du marché intérieur."
+      "definition": "Structure économique héritée de la colonisation où le pays exporte des matières premières brutes et importe des biens manufacturés, dépendant fortement des marchés extérieurs."
     },
     {
-      "terme": "Agenda 2063",
-      "definition": "Cadre stratégique de transformation socio-économique à long terme de l'Union Africaine."
+      "terme": "Flux financiers illicites",
+      "definition": "Capitaux quittant illégalement le continent (évasion fiscale, surfacturation, corruption), estimés à près de 88 milliards de dollars par an par la CNUCED."
+    },
+    {
+      "terme": "Minerais critiques",
+      "definition": "Ressources minières stratégiques (cobalt, lithium, manganèse, platine, graphite) indispensables aux batteries, aux énergies renouvelables et au numérique."
+    },
+    {
+      "terme": "PAPSS",
+      "definition": "Système panafricain de paiement et de règlement permettant d’effectuer des transactions commerciales transfrontalières directement en monnaies africaines locales."
+    },
+    {
+      "terme": "Saut technologique (leapfrogging)",
+      "definition": "Passage direct d’un pays en développement à une technologie moderne (mobile money, solaire décentralisé) sans passer par les étapes intermédiaires classiques."
+    },
+    {
+      "terme": "Termes de l’échange",
+      "definition": "Rapport entre le prix moyen des exportations et celui des importations d’un pays ; leur détérioration pénalise les exportateurs de matières premières brutes."
+    },
+    {
+      "terme": "ZLECAf",
+      "definition": "Zone de Libre-Échange Continentale Africaine, accord entré en vigueur pour supprimer progressivement 90 % des tarifs douaniers entre États africains."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Paradoxe",
+      "front": "Quel est le principal paradoxe économique de l’Afrique dans le monde ?",
+      "back": "Elle regroupe 18,5 % de la population mondiale et d’immenses ressources naturelles, mais ne représente qu’environ 3 % du PIB et du commerce mondiaux."
+    },
+    {
+      "tag": "Intégration",
+      "front": "Quel est l’objectif principal de la ZLECAf et où se trouve son secrétariat ?",
+      "back": "Créer un marché unique continental de 1,5 milliard de consommateurs en supprimant 90 % des droits de douane intra-africains ; son secrétariat est à Accra (Ghana)."
+    },
+    {
+      "tag": "Atouts",
+      "front": "Citez quatre atouts majeurs de l’Afrique pour le XXIe siècle.",
+      "back": "1. Sa jeunesse (âge médian 19 ans) ; 2. 60 % des terres arables non cultivées ; 3. Ses minerais critiques (cobalt, lithium, platine) ; 4. Son potentiel renouvelable et son leadership dans le mobile money."
+    },
+    {
+      "tag": "Climat",
+      "front": "Pourquoi parle-t-on d’« injustice climatique » à propos de l’Afrique ?",
+      "back": "Parce que le continent émet moins de 4 % des gaz à effet de serre mondiaux mais subit les impacts les plus sévères du réchauffement (sécheresses, désertification, érosion côtière)."
+    },
+    {
+      "tag": "Énergie",
+      "front": "Quelle est l’ampleur du déficit électrique en Afrique et quelle solution s’impose ?",
+      "back": "Environ 600 millions d’Africains n’ont pas accès à l’électricité ; le déploiement massif du solaire, de l’hydroélectricité et de la géothermie permet un saut énergétique vert."
+    },
+    {
+      "tag": "Industrie",
+      "front": "Donnez trois exemples concrets d’industrialisation locale en Afrique.",
+      "back": "Le pôle automobile/aéronautique de Tanger Med (Maroc), la raffinerie Dangote (Nigeria), le broyage du cacao en Côte d’Ivoire et la plateforme P2ID de Diamniadio (Sénégal)."
     }
   ],
   "metadata_future": {
     "wolof_pret": false
-  },
-  "partie": "Programme officiel",
-  "resume_court": "Analyse approfondie des contraintes structurelles, démographiques et environnementales de l'Afrique, couplée à l'examen de ses atouts majeurs et des stratégies d'intégration et d'industrialisation pour un développement durable."
+  }
 }

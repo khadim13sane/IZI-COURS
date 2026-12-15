@@ -6,70 +6,141 @@
   "numero_chapitre": 7,
   "titre_chapitre": "La construction européenne : réalités et perspectives",
   "duree_heures": 4.5,
+  "partie": "Partie III — L’espace européen",
+  "resume_court": "Née en 1951 sur les ruines de la Seconde Guerre mondiale, l’Union européenne (27 États membres depuis le Brexit) constitue l’expérience d’intégration régionale la plus poussée au monde. Pôle majeur de la Triade doté d’un marché unique, de l’espace Schengen et de la zone euro, elle affronte toutefois des fractures internes, des défis géopolitiques et la quête d’une véritable souveraineté stratégique.",
   "objectifs_pedagogiques": [
-    "Retracer les grandes etapes d'approfondissement (CECA, CEE, Acte unique, Maastricht, Euro) et d'elargissement",
-    "Expliquer les principes du marche unique, de l'espace Schengen et de la zone euro",
-    "Analyser les crises et defis de l'UE (Brexit, inegalites Est/Ouest, souverainete)"
+    "Retracer la double dynamique de la construction européenne : approfondissement institutionnel (CECA, CEE, Acte unique, Maastricht, Lisbonne) et élargissements successifs jusqu’à l’UE à 27.",
+    "Expliquer les piliers de l’intégration économique et spatiale (marché unique, politique agricole commune, espace Schengen, zone euro) et leur géométrie variable.",
+    "Évaluer la puissance économique et commerciale de l’Union européenne dans la mondialisation ainsi que ses déséquilibres territoriaux (dorsale européenne, contraste Ouest/Est).",
+    "Analyser les crises contemporaines et les perspectives d’avenir de l’UE : Brexit, vieillissement démographique, transitions écologique et numérique, défense européenne et relations avec l’Afrique."
   ],
   "prerequis": [
-    "Connaissance generale de la situation geographique et economique de l'Europe",
-    "Notions de base sur la mondialisation et les zones d'integration regionale"
+    "Notions fondamentales sur la mondialisation, la Triade et les organisations d’intégration régionale (CEDEAO, UEMOA, ALENA/AEUMC).",
+    "Repères historiques sur la Seconde Guerre mondiale, la guerre froide et la chute du rideau de fer (1989-1991).",
+    "Connaissance des grands indicateurs socio-économiques (PIB, IDH, balance commerciale, IDE)."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Quel traité fonde la Communauté économique européenne (CEE) en 1957 ?",
+      "options": [
+        "Le traité de Paris",
+        "Le traité de Rome",
+        "Le traité de Maastricht",
+        "Le traité de Lisbonne"
+      ],
+      "correctIndex": 1,
+      "explanation": "Signé le 25 mars 1957 par les six pays fondateurs (France, RFA, Italie, Belgique, Pays-Bas, Luxembourg), le traité de Rome institue la CEE et Euratom."
+    },
+    {
+      "question": "Combien d’États membres compte l’Union européenne depuis le retrait effectif du Royaume-Uni (Brexit) en 2020 ?",
+      "options": [
+        "25 États membres",
+        "27 États membres",
+        "28 États membres",
+        "30 États membres"
+      ],
+      "correctIndex": 1,
+      "explanation": "Après avoir atteint 28 membres avec l’entrée de la Croatie en 2013, l’UE est revenue à 27 membres à la suite du Brexit effectif le 31 janvier 2020."
+    },
+    {
+      "question": "Comment appelle-t-on le cœur économique densément peuplé et urbanisé de l’Europe qui s’étend de Londres à Milan ?",
+      "options": [
+        "L’arc atlantique",
+        "La dorsale européenne (ou mégalopole européenne)",
+        "Le croissant périphérique",
+        "Le triangle de Weimar"
+      ],
+      "correctIndex": 1,
+      "explanation": "La dorsale européenne (souvent surnommée « banane bleue ») concentre les métropoles majeures, les sièges sociaux, les grands ports de la Northern Range et l’essentiel de la richesse européenne."
+    }
   ],
   "sections": [
     {
-      "titre": "1. La dynamique de l'integration : entre approfondissement et elargissements successifs",
+      "titre": "1. Une intégration originale : approfondissement institutionnel et élargissements successifs",
       "explication_complete": [
-        "La construction europeenne debute au lendemain de la Seconde Guerre mondiale par la volonte de pacifier un continent devaste et d'eviter de nouveaux conflits franco-allemands. En 1951, le traite de Paris cree la Communaute europeenne du charbon et de l'acier (CECA), associant six Etats : la France, la Republique federale d'Allemagne, l'Italie et les trois pays du Benelux. Cette approche sectorielle, theorisee par Jean Monnet et Robert Schuman, constitue le premier pas d'un engrenage federaliste.",
-        "En 1957, le traite de Rome institue la Communaute economique europeenne (CEE) et l'Euratom. L'objectif est d'etablir un marche commun fonde sur la libre circulation des marchandises, des services, des capitaux et des personnes. Progressivement, le champ de l'integration s'elargit. L'Acte unique europeen (1986) fixe l'echeance du grand marche interieur et renforce les pouvoirs du Parlement europeen. Le traite de Maastricht (1992) marque une rupture historique en transformant la CEE en Union europeenne (UE). Il installe l'union economique et monetaire (UEM), institue la citoyennete europeenne et fonde les bases d'une politique etrangere et de securite commune (PESC).",
-        "Parallelement a cet approfondissement institutionnel, l'UE connait des elargissements successifs qui transforment sa geographie. Passes de 6 membres fondateurs a 9 avec l'entree du Royaume-Uni, de l'Irlande et du Danemark (1973), puis de la Grece (1981), de l'Espagne et du Portugal (1986), l'UE integre l'Autriche, la Finlande et la Suede en 1995. Le tournant majeur intervient en 2004 avec l'elargissement a l'Est, qui accueille dix nouveaux pays ex-communistes, suivi par la Roumanie et la Bulgarie (2007), et la Croatie (2013). Aujourd'hui forte de 27 etats membres, l'Union fait face a des defis d'assimilation et de cohabitation territoriale accrus."
+        "La construction européenne trouve son origine dans la volonté politique d’éradiquer définitivement la guerre sur un continent ravagé par deux conflits mondiaux. Inspirée par Jean Monnet et portée par la déclaration de Robert Schuman du 9 mai 1950, la méthode retenue repose sur des « solidarités de fait » dans des secteurs stratégiques. Le traité de Paris (1951) fonde ainsi la Communauté européenne du charbon et de l’acier (CECA) entre six États : France, République fédérale d’Allemagne (RFA), Italie, Belgique, Pays-Bas et Luxembourg. En mutualisant les ressources indispensables à l’industrie d’armement, les six fondateurs rendent la guerre matériellement impossible et amorcent un processus inédit de partage de souveraineté.",
+        "L’approfondissement franchit une étape décisive le 25 mars 1957 avec la signature des traités de Rome créant la Communauté économique européenne (CEE) et la Communauté européenne de l’énergie atomique (Euratom). L’objectif est d’établir un marché commun garanti par une union douanière (supprimant les droits de douane internes et instaurant un tarif extérieur commun en 1968) et des politiques communes, dont la Politique agricole commune (PAC) lancée en 1962. L’Acte unique européen (1986) relance l’intégration en fixant l’achèvement du grand marché intérieur pour 1993. Le traité de Maastricht (1992) marque un saut qualitatif majeur : la CEE devient l’Union européenne (UE), instaure la citoyenneté européenne, planifie la monnaie unique (l’euro, mis en circulation fiduciaire en 2002) et esquisse une Politique étrangère et de sécurité commune (PESC). Enfin, le traité de Lisbonne (2007, entré en vigueur en 2009) adapte les institutions à une Union élargie en créant un président permanent du Conseil européen et un Haut Représentant pour les affaires étrangères.",
+        "Parallèlement à cet approfondissement, l’UE connaît sept vagues d’élargissement qui bouleversent sa géographie. En 1973, le Royaume-Uni, l’Irlande et le Danemark portent l’ensemble à neuf membres. L’élargissement méditerranéen intègre des démocraties fraîchement restaurées : la Grèce (1981), puis l’Espagne et le Portugal (1986). Après la fin de la guerre froide, trois pays neutres prospères adhèrent en 1995 : l’Autriche, la Finlande et la Suède (Europe des 15). Le grand élargissement vers l’Est de 2004 intègre dix pays (dont huit anciens États du bloc communiste comme la Pologne, la Hongrie, la République tchèque et les trois pays baltes, ainsi que Chypre et Malte), suivis par la Roumanie et la Bulgarie en 2007, puis la Croatie en 2013 (Europe des 28). Le 31 janvier 2020, pour la première fois de son histoire, l’Union se rétracte avec le Brexit, ramenant son effectif à 27 États membres.",
+        "Cette architecture repose sur un triangle institutionnel original qui combine supranationalité et intergouvernementalisme. La Commission européenne (siégeant à Bruxelles), gardienne des traités, détient le monopole de l’initiative législative et représente l’intérêt général de l’Union. Le Conseil de l’Union européenne (ministres nationaux) et le Conseil européen (chefs d’État et de gouvernement) incarnent la voix des États membres. Le Parlement européen (élu au suffrage universel direct depuis 1979 et siégeant à Strasbourg) partage désormais le pouvoir législatif et budgétaire dans la majorité des domaines. La Cour de justice de l’Union européenne (CJUE, à Luxembourg) veille à l’application uniforme du droit communautaire, tandis que la Banque centrale européenne (BCE, à Francfort) conduit la politique monétaire de la zone euro."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "La double dynamique de l'UE",
-          "contenu": "La construction europeenne repose sur un equilibre delicat et permanent entre l'elargissement (l'integration de nouveaux membres) et l'approfondissement (le renforcement des competences et des institutions supranationales)."
+          "titre": "Approfondissement vs Élargissement",
+          "contenu": "L’approfondissement désigne le transfert de nouvelles compétences des États vers l’UE et le renforcement des politiques communes (marché unique, euro, PESC). L’élargissement correspond à l’adhésion de nouveaux États membres soumis aux critères de Copenhague (1993) : démocratie stable, économie de marché viable et reprise de l’acquis communautaire."
         },
         {
-          "type": "EXEMPLE_RESOLU",
-          "titre": "Chronologie cle des traites fondateurs",
-          "contenu": "1951 : CECA (trait de Paris). 1957 : CEE (traite de Rome). 1992 : Union Europeenne (traite de Maastricht). 2002 : Mise en circulation des billets et pieces en Euro.",
-          "conclusion": "Chaque traite majeur a supprime des entraves aux souverainetes nationales au profit de politiques communes."
+          "type": "METHODE",
+          "titre": "Maîtriser la chronologie des traités au BAC",
+          "contenu": "Pour éviter toute confusion en dissertation, associez chaque traité à sa rupture clé : 1951 Paris (CECA, paix par l’économie), 1957 Rome (CEE, marché commun), 1986 Acte unique (marché intérieur), 1992 Maastricht (UE, citoyenneté, euro), 2007 Lisbonne (réforme institutionnelle à 27)."
         }
       ],
       "formules": []
     },
     {
-      "titre": "2. Realites et mecanismes du grand marche et des espaces de cooperation",
+      "titre": "2. Une intégration à géométrie variable : marché unique, Schengen et zone euro",
       "explication_complete": [
-        "Le marche unique europeen constitue l'ossature economique de l'Union. Il garantit les quatre libertes fondamentales : libre circulation des marchandises (absence de droits de douane interieurs et d'obstacles non tarifaires), libre circulation des personnes (renforcee par la citoyennete europeenne), libre prestation des services et libre circulation des capitaux. Pour soutenir ces echanges, la creation de la zone euro en 1999 (et l'introduction physique de la monnaie en 2002) dote une grande partie des Etats membres d'une monnaie unique geree par la Banque centrale europeenne (BCE). La suppression des frontieres interieures est quant a elle materialisee par l'espace Schengen, cree en 1985 et integre au cadre de l'UE, qui permet la libre circulation des personnes sans controle systematique aux frontieres interieures pour plus de 400 millions de citoyens.",
-        "Cependant, cette integration poussee n'est pas homogene. Des politiques de solidarite financiere et structurelle, appelees politiques de cohesion (fonds structurels comme le FEDER ou le FSE), sont deploiees pour reduire les disparites de developpement entre les regions riches et les regions peripheriques ou en reconversion industrielle. Malgre ces mecanismes correcteurs, la repartition inegale des richesses et des investissements accentue la fracture economique entre le Nord et l'Est, ou entre le centre dynamique (la « banane bleue ») et les peripheries mediterraneennes et orientales."
+        "Le socle commun à tous les États membres est le marché unique européen, achevé en 1993. Il regroupe environ 449 millions de consommateurs disposant d’un pouvoir d’achat élevé et garantit les « quatre libertés » de circulation : libre circulation des marchandises (sans droits de douane ni obstacles techniques), des services, des capitaux et des personnes. Ce vaste espace intégré stimule les échanges intracommunautaires, qui représentent plus de 60 % du commerce extérieur total des États membres, offrant ainsi un amortisseur précieux face aux chocs économiques mondiaux. Il s’accompagne d’une politique de concurrence stricte pilotée par la Commission européenne pour empêcher les abus de position dominante et les aides d’État déloyales.",
+        "L’Union européenne fonctionne toutefois selon une « intégration à géométrie variable » (ou Europe à plusieurs vitesses), car tous les États membres ne participent pas à tous les dispositifs les plus avancés. La zone euro rassemble 20 des 27 États membres (la Croatie étant devenue le 20e membre le 1er janvier 2023). Ces pays partagent une monnaie unique, l’euro, deuxième devise mondiale de réserve et de transaction après le dollar américain (environ 20 % des réserves mondiales de change). La politique monétaire y est unifiée sous l’autorité indépendante de la BCE, avec un objectif prioritaire de stabilité des prix (inflation proche de 2 %). En revanche, des pays comme la Suède, la Pologne, la Hongrie, la Tchéquie ou le Danemark (qui dispose d’une clause d’exemption) conservent leur monnaie nationale.",
+        "L’espace Schengen constitue un autre cercle d’intégration fondamental. Créé par les accords de 1985 et entré en vigueur en 1995, il supprime les contrôles systématiques aux frontières intérieures et reporte la surveillance sur les frontières extérieures communes, avec l’appui de l’agence Frontex. Il comprend 29 pays (25 membres de l’UE — dont la Roumanie et la Bulgarie intégrées progressivement à partir de 2024-2025 — ainsi que 4 États non membres de l’UE : la Suisse, la Norvège, l’Islande et le Liechtenstein). En revanche, l’Irlande et Chypre n’en font pas partie. Cette libre circulation facilite considérablement le travail transfrontalier (près de 2 millions de travailleurs frontaliers en Europe), le tourisme et les échanges universitaires tels que le programme Erasmus+.",
+        "Pour soutenir la solidarité territoriale et compenser les disparités de développement, l’UE déploie d’importantes politiques sectorielles et structurelles. Le budget européen (environ 1 % du revenu national brut de l’UE, soit autour de 180 milliards d’euros par an) finance principalement deux grands postes : la Politique agricole commune (PAC, près d’un tiers du budget), qui a assuré l’autosuffisance alimentaire et fait de l’UE une grande puissance agro-exportatrice, et la Politique de cohésion (fonds FEDER, FSE+ et Fonds de cohésion), destinée à financer les infrastructures de transport, la transition verte et la formation dans les régions en retard de développement (PIB par habitant inférieur à 75 % de la moyenne européenne)."
       ],
       "encadres": [
         {
-          "type": "METHODE",
-          "titre": "Analyser une carte geographique de l'UE",
-          "contenu": "Pour une dissertation ou un commentaire de carte en geographie, il faut toujours reperer le coeur economique (la dorsale europeenne ou 'banane bleue'), les pays de la zone euro vs hors zone euro, et les marges geographiques (pays baltes, Europe danubienne et balkanique)."
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Comparer UE, Zone euro et Espace Schengen",
+          "contenu": "Un pays peut appartenir à l’UE sans être dans la zone euro (Pologne, Suède), être dans l’espace Schengen sans être dans l’UE (Suisse, Norvège), ou être dans l’UE et la zone euro sans être dans Schengen (Irlande, Chypre).",
+          "conclusion": "L’intégration européenne n’est pas uniforme : elle est qualifiée d’intégration à géométrie variable."
         },
         {
           "type": "ATTENTION",
-          "titre": "Ne pas confondre Espace Schengen et Union Europeenne",
-          "contenu": "L'espace Schengen inclut des pays non membres de l'UE (comme la Suisse, la Norvege, l'Islande) et exclut des pays membres de l'UE (comme l'Irlande ou, par le passe, le Royaume-Uni).",
-          "conclusion": "Les limites territoriales de l'UE, de la zone euro et de l'espace Schengen se superposent partiellement sans se confondre."
+          "titre": "Ne pas confondre le budget de l’UE et un budget fédéral",
+          "contenu": "Contrairement au budget fédéral des États-Unis (plus de 20 % du PIB américain), le budget ordinaire de l’UE plafonne autour de 1 % du RNB européen. Le plan de relance post-Covid NextGenerationEU (750 milliards d’euros d’emprunt commun en 2020) a cependant ouvert une brèche historique vers une solidarité financière accrue."
         }
       ],
       "formules": []
     },
     {
-      "titre": "3. Crises et defis contemporains de l'Union europeenne",
+      "titre": "3. Une puissance économique et commerciale majeure mais un territoire contrasté",
       "explication_complete": [
-        "L'Union europeenne traverse depuis le debut du XXIe siecle une succession de crises structurelles et conjoncturelles qui interrogent sa perennite. La crise financiere de 2008, muable en crise des dettes souveraines (notamment en Grece et dans les pays du Sud), a mis en lumiere les limites d'une union monetaire deconnectee d'une veritable union budgetaire et fiscale. Par la suite, la crise migratoire de 2015 a exacerbe les tensions entre les Etats sur la gestion des frontieres exterieures et le principe de solidarite dans l'accueil des demandeurs d'asile.",
-        "L'evenement le plus disruptive reste toutefois le Brexit : formalise en 2020 apres le referendum britannique de 2016, il constitue le premier elargissement a l'envers de l'histoire communautaire, rappelant que l'appartenance a l'UE n'est pas irreversible. Sur le plan geopolitique, l'UE fait face a la montee des tentations nationalistes et eurosceptiques en son sein, ainsi qu'aux pressions exterieures (guerre en Ukraine, dependance energetique, rivalites entre les puissances americaine et chinoise). Le defi majeur de l'UE demeure sa capacite a affirmer une veritable souverainete europeenne, capable de defendre ses interesses strategiques dans un monde multipolaire marque par l'instabilite."
+        "Avec un PIB dépassant 18 000 milliards de dollars (environ 15 à 17 % du PIB mondial), l’Union européenne à 27 constitue l’un des trois grands pôles de la mondialisation aux côtés des États-Unis et de la Chine. Elle s’impose comme la première puissance commerciale mondiale pour les échanges de biens et de services cumulés, ainsi que l’un des principaux foyers d’émission et de réception d’Investissements Directs Étrangers (IDE). Sa puissance repose sur une main-d’œuvre hautement qualifiée, des infrastructures de transport denses (réseau ferroviaire à grande vitesse, autoroutes, aéroports internationaux comme Paris-CDG, Francfort et Amsterdam-Schiphol) et des firmes transnationales de premier plan dans l’aéronautique (Airbus), l’automobile (Volkswagen, Stellantis), la pharmacie (Sanofi, Novo Nordisk), le luxe (LVMH) et la chimie (BASF).",
+        "L’Union européenne exerce également un rôle normatif majeur dans la mondialisation, souvent appelé « l’effet Bruxelles ». Grâce à la taille de son marché unique, elle parvient à imposer ses standards environnementaux, sanitaires et numériques (comme le RGPD sur la protection des données personnelles ou le règlement sur l’intelligence artificielle) aux entreprises du monde entier souhaitant accéder aux consommateurs européens. Sur le plan agricole et agroalimentaire, l’UE figure parmi les premiers exportateurs mondiaux (céréales, produits laitiers, vins et spiritueux), tout en restant le premier bailleur mondial d’aide publique au développement, notamment en direction de l’Afrique via le partenariat UE-Afrique et l’initiative Global Gateway.",
+        "Cependant, cette prospérité est très inégalement répartie dans l’espace communautaire. Le cœur économique du continent correspond à la dorsale européenne (ou mégalopole européenne), un axe majeur s’étendant du bassin londonien (désormais hors UE) au nord de l’Italie (Milan, Turin), en passant par le Benelux, la vallée du Rhin, l’est de la France et le sud de l’Allemagne. Cet espace concentre de fortes densités de population, les grands ports de la façade maritime la plus active d’Europe — la Northern Range (Rotterdam, premier port européen, Anvers-Bruges, Hambourg) — ainsi que des centres financiers (Francfort, Paris, Amsterdam) et décisionnels majeurs.",
+        "Autour de ce centre hyper-intégré se dessinent plusieurs types de périphéries. Les périphéries dynamiques et bien intégrées (arc méditerranéen, région parisienne, sud de la Scandinavie, Irlande) bénéficient de pôles technologiques ou de la mondialisation maritime. En revanche, malgré un rattrapage économique réel depuis 2004 (Pologne, Tchéquie, pays baltes), un gradient Ouest-Est persiste : le PIB par habitant en parité de pouvoir d’achat reste nettement inférieur à la moyenne européenne en Bulgarie, en Grèce ou dans certaines régions rurales de Roumanie. Enfin, les régions ultrapériphériques (RUP comme la Guadeloupe, la Réunion ou les Canaries) et les espaces ruraux enclavés souffrent d’isolement et de vieillissement, accentuant le sentiment de déclassement territorial."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "L'euroscepticisme",
-          "contenu": "Courant politique et d'opinion qui critique le processus d'integration europeenne, denonce le deficit democratique des institutions communautaires et prone un retour accru aux souverainetes nationales."
+          "titre": "Organisation centre-périphérie de l’espace européen",
+          "contenu": "L’espace européen est fortement polarisé autour de la dorsale rhénane et des métropoles de rang mondial (Paris, Francfort, Amsterdam, Milan). Les politiques de cohésion visent à réduire les écarts de richesse, mais les effets de métropolisation continuent de concentrer les activités à haute valeur ajoutée dans les grands pôles urbains."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "La Northern Range, interface maritime de l’Europe",
+          "contenu": "Du Havre (France) à Hambourg (Allemagne) en passant par Anvers-Bruges (Belgique) et Rotterdam (Pays-Bas), la Northern Range concentre l’essentiel du trafic conteneurisé européen et relie l’hinterland rhénan au reste du monde.",
+          "conclusion": "L’ouverture maritime de l’UE explique largement son statut de géant commercial mondial."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "4. Crises, fragilités et perspectives : vers une Europe souveraine ?",
+      "explication_complete": [
+        "Depuis la fin des années 2000, l’Union européenne traverse une succession de crises qui mettent à l’épreuve sa cohésion. La crise financière et des dettes souveraines (2008-2012) a révélé les failles d’une zone euro dotée d’une monnaie unique mais dépourvue d’union budgétaire et fiscale, opposant les pays dits « frugaux » du Nord (Allemagne, Pays-Bas) aux pays du Sud (Grèce, Italie, Espagne). La crise migratoire de 2015 a mis en lumière les divisions profondes entre États de première entrée (Italie, Grèce) et pays d’Europe centrale (Hongrie, Pologne) refusant les quotas de répartition. Le Brexit, voté en juin 2016 et effectif en 2020, a constitué un choc politique majeur en privant l’UE de l’une de ses principales puissances économiques, financières (la City de Londres) et militaires.",
+        "Sur le plan structurel, l’UE fait face à un double défi démographique et technologique. L’Europe est le continent le plus âgé au monde : l’indice synthétique de fécondité y avoisine 1,4 à 1,5 enfant par femme, bien en deçà du seuil de renouvellement (2,1). Le vieillissement rapide menace le financement des retraites, alourdit les dépenses de santé et crée des pénuries de main-d’œuvre, rendant la question migratoire économiquement sensible et politiquement clivante. Sur le plan économique et technologique, l’UE accuse un retard préoccupant par rapport aux États-Unis et à la Chine dans les technologies critiques (intelligence artificielle, semi-conducteurs, cloud, batteries électriques), comme l’a souligné le rapport Draghi en 2024 appelant à un sursaut massif d’investissements.",
+        "Le retour de la guerre de haute intensité sur le continent européen avec l’invasion russe de l’Ukraine en février 2022 a agi comme un électrochoc géopolitique. Il a exposé la dépendance énergétique de l’UE vis-à-vis du gaz russe (qui représentait environ 40 % des importations européennes de gaz avant 2022) ainsi que sa dépendance sécuritaire envers les États-Unis et l’OTAN. En réponse, l’UE a accéléré la diversification de ses approvisionnements énergétiques (gaz naturel liquéfié, énergies renouvelables), relancé les débats sur une défense européenne commune et ouvert des négociations d’adhésion avec de nouveaux candidats (Ukraine, Moldavie, pays des Balkans occidentaux), reposant avec acuité la question des limites géographiques et de la réforme institutionnelle de l’Union.",
+        "Les perspectives d’avenir de l’UE s’articulent autour de la recherche d’une « autonomie stratégique ». Le Pacte vert pour l’Europe (Green Deal) vise la neutralité carbone à l’horizon 2050, accompagné d’outils novateurs comme le mécanisme d’ajustement carbone aux frontières (MACF). Parallèlement, l’UE cherche à sécuriser ses chaînes d’approvisionnement en minerais critiques et à renouveler ses partenariats internationaux, notamment avec le continent africain (accords de partenariat économique, co-investissements dans les infrastructures et les énergies vertes au Sénégal et en Afrique de l’Ouest). L’avenir du projet européen dépendra de sa capacité à surmonter la montée des courants eurosceptiques et à transformer un géant économique en un véritable acteur géopolitique uni."
+      ],
+      "encadres": [
+        {
+          "type": "ATTENTION",
+          "titre": "Géant économique, nain politique ?",
+          "contenu": "Cette formule classique des sujets de BAC doit être nuancée : si l’UE peine à parler d’une seule voix en politique étrangère (règle de l’unanimité) et dépend de l’OTAN pour sa défense, elle s’affirme comme une puissance normative mondiale et a su réagir de façon unie face à la pandémie de Covid-19 (emprunt commun) et à la guerre en Ukraine (sanctions, soutien financier)."
+        },
+        {
+          "type": "METHODE",
+          "titre": "Mobiliser les enjeux récents dans la conclusion",
+          "contenu": "Dans une dissertation sur l’UE, l’ouverture finale peut interroger le dilemme actuel : comment réussir simultanément le nouvel élargissement vers les Balkans et l’Ukraine, la transition écologique du Pacte vert et la réforme du vote à l’unanimité ?"
         }
       ],
       "formules": []
@@ -79,154 +150,302 @@
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Chronologie et etapes clefs de l'integration",
-      "enonce": "Classez par ordre chronologique les evenements suivants de la construction europeenne : Traite de Maastricht, Creation de la CECA, Elargissement a l'Est (10 nouveaux membres), Traite de Rome, Creation de l'espace Schengen.",
+      "titre": "Chronologie et jalons de la construction européenne",
+      "enonce": "Associez chacun des six repères suivants à son année exacte et à son apport majeur dans la construction européenne : Traité de Paris (CECA), Traités de Rome (CEE), Acte unique européen, Traité de Maastricht, Grand élargissement à l’Est, Entrée en vigueur effective du Brexit.",
       "corrige_etapes": [
-        "1. Creation de la CECA (1951)",
-        "2. Traite de Rome instituant la CEE (1957)",
-        "3. Signature de l'accord de Schengen (1985)",
-        "4. Traite de Maastricht fondant l'UE (1992)",
-        "5. Elargissement majeur a l'Est (2004)"
+        "1951 — Traité de Paris : création de la CECA entre 6 pays fondateurs (France, RFA, Italie, Benelux) pour placer le charbon et l’acier sous une Haute Autorité commune et garantir la paix.",
+        "1957 — Traités de Rome : création de la CEE (marché commun et union douanière) et d’Euratom, posant les bases de l’intégration économique.",
+        "1986 — Acte unique européen : relance de la construction communautaire en programmant l’achèvement du grand marché unique (quatre libertés) pour 1993.",
+        "1992 — Traité de Maastricht : naissance officielle de l’Union européenne, instauration de la citoyenneté européenne, planification de la monnaie unique (euro) et création de la PESC.",
+        "2004 — Grand élargissement à l’Est : adhésion simultanée de 10 nouveaux États (dont 8 anciens pays du bloc communiste comme la Pologne et la Hongrie), réunifiant le continent européen.",
+        "2020 — Brexit effectif (31 janvier 2020) : retrait du Royaume-Uni à la suite du référendum de 2016, ramenant l’Union européenne de 28 à 27 États membres."
       ],
       "necessite_schema": false
     },
     {
       "numero": 2,
-      "type": "Approfondissement",
-      "titre": "Les paradoxes de l'elargissement a l'Est",
-      "enonce": "Redigez un paragraphe argumente montrant comment l'integration des pays d'Europe centrale et orientale (PECO) en 2004 a a la fois renforce la puissance geopolitique de l'UE et accentue ses desequilibres internes.",
+      "type": "Application",
+      "titre": "Distinguer les cercles de l’Europe à géométrie variable",
+      "enonce": "Expliquez ce que signifie l’expression « Europe à géométrie variable » en précisant la différence entre l’Union européenne, la zone euro et l’espace Schengen. Illustrez votre réponse par trois exemples précis de pays européens.",
       "corrige_etapes": [
-        "Introduction : Definir l'elargissement de 2004 comme le plus vaste de l'histoire de l'UE.",
-        "Argument 1 : L'elargissement renforce le poids demographique et economique global de l'UE et elargit la zone de stabilite democratique face aux soubresauts post-sovietiques.",
-        "Argument 2 : Il revele des inegalites de developpement criantes (PIB par habitant inferieur a la moyenne europeenne) et pese lourdement sur les finances communautaires via les fonds structurels.",
-        "Conclusion : Resumer le dilemme entre elargissement geographique et approfondissement politique."
+        "Définition : l’Europe à géométrie variable désigne une intégration différenciée dans laquelle tous les États membres de l’UE ne participent pas au même degré aux politiques les plus poussées, tandis que certains pays non membres de l’UE participent à certains dispositifs.",
+        "Différence des trois cercles : l’UE (27 États) est l’organisation politique et économique générale ; la zone euro (20 États membres de l’UE) regroupe les pays ayant adopté la monnaie unique gérée par la BCE ; l’espace Schengen (29 pays) est l’espace de libre circulation sans contrôle systématique aux frontières intérieures.",
+        "Exemple 1 — La Pologne ou la Suède : membres de l’UE et de l’espace Schengen, mais hors zone euro (elles conservent le zloty et la couronne suédoise).",
+        "Exemple 2 — L’Irlande : membre de l’UE et de la zone euro, mais hors de l’espace Schengen.",
+        "Exemple 3 — La Suisse ou la Norvège : non membres de l’UE ni de la zone euro, mais membres de l’espace Schengen."
       ],
       "necessite_schema": false
     },
     {
       "numero": 3,
-      "type": "Sujet_Examen",
-      "titre": "Dissertation de geographie : L'Union europeenne face aux defis de la mondialisation",
-      "enonce": "Dans le cadre d'un sujet de type baccalaureat, traitez la problematique suivante : Dans quelle mesure l'Union europeenne parvient-elle a s'imposer comme un pole majeur de la puissance mondiale malgre ses crises internes et les defis exterieurs ?",
+      "type": "Approfondissement",
+      "titre": "Les déséquilibres territoriaux au sein de l’Union européenne",
+      "enonce": "Montrez que le territoire de l’Union européenne est structuré selon une logique centre-périphérie, puis expliquez comment la politique de cohésion tente d’atténuer ces inégalités.",
       "corrige_etapes": [
-        "1. Definition des termes du sujet : UE comme puissance commerciale et normative mondiale, confrontee a des crises internes (Brexit, inegalites) et externes (geopolitique).",
-        "2. Premier axe : L'UE, une superpuissance economique et commerciale incontestable grace au marche unique et a la monnaie unique.",
-        "3. Deuxieme axe : Les fragilites internes et les divisions politiques qui entravent l'emergence d'une veritable puissance politique et militaire (deficit de souverainete).",
-        "4. Troisieme axe : Les defis exterieurs contemporains (guerre en Ukraine, concurrence USA-Chine) comme catalyseurs d'une prise de conscience strategique europeenne.",
-        "5. Bilan synthetique et ouverture vers les perspectives d'avenir."
+        "Identifier le centre : la dorsale européenne (de la mer du Nord au nord de l’Italie en passant par le Benelux, l’axe rhénan et l’Île-de-France) concentre les densités humaines élevées, les sièges de firmes transnationales, la recherche-développement et les grands ports de la Northern Range (Rotterdam, Anvers-Bruges, Hambourg).",
+        "Caractériser les périphéries : on distingue des périphéries dynamiques et bien connectées (arc méditerranéen, Irlande, pays nordiques), des périphéries en rattrapage rapide à l’Est (Pologne, Tchéquie, pays baltes) qui conservent toutefois un PIB/hab. inférieur à la moyenne de l’UE, et des marges plus fragiles (zones rurales de Bulgarie/Roumanie, régions ultrapériphériques).",
+        "Analyser les outils de rééquilibrage : la politique de cohésion mobilise environ un tiers du budget européen (FEDER, FSE+, Fonds de cohésion) pour financer les infrastructures de transport (réseaux transeuropéens), la transition écologique et la formation dans les régions dont le PIB/hab. est inférieur à 75 % de la moyenne communautaire.",
+        "Nuancer les résultats : si ces fonds ont fortement accéléré la modernisation de l’Espagne, du Portugal, de l’Irlande puis de la Pologne, la métropolisation continue de creuser des écarts entre capitales dynamiques et campagnes en déclin."
       ],
-      "necessite_schema": true,
-      "description_schema": "Schema ou carte mentale illustrant les trois cercles concentriques de la puissance europeenne : le marche interieur (centre), l'espace Schengen et la zone euro (cercles intermediaires), et les accords de voisinage et defis exterieurs (peripherie)."
+      "necessite_schema": false
     },
     {
       "numero": 4,
-      "type": "Application",
-      "titre": "Distinction des zones de cooperation en Europe",
-      "enonce": "Un touriste voyageant de Paris a Varsovie en passant par Londres et Zurich traverse-t-il les memes espaces institutionnels et monetaires ? Justifiez la reponse pour chaque pays.",
+      "type": "Approfondissement",
+      "titre": "L’Union européenne face aux défis géopolitiques et démographiques du XXIe siècle",
+      "enonce": "En quoi le vieillissement démographique et le retour des tensions géopolitiques (guerre en Ukraine, rivalité sino-américaine) remettent-ils en question le modèle européen actuel ?",
       "corrige_etapes": [
-        "France (Paris) : Membre de l'UE, de la zone euro et de l'espace Schengen.",
-        "Royaume-Uni (Londres) : Hors UE (Brexit), hors zone euro (Livre sterling), hors espace Schengen (controles aux frontieres maintenus).",
-        "Pologne (Varsovie) : Membre de l'UE, hors zone euro (Zloty), membre de l'espace Schengen.",
-        "Suisse (Zurich) : Hors UE, hors zone euro (Franc suisse), membre de l'espace Schengen."
+        "Le choc démographique : avec une fécondité moyenne autour de 1,4-1,5 enfant par femme et une espérance de vie supérieure à 80 ans, la population active européenne diminue. Cela fragilise le financement des systèmes sociaux (retraites, santé), freine la croissance potentielle et accentue les débats politiques sur l’immigration de travail.",
+        "Le choc énergétique et sécuritaire : l’invasion de l’Ukraine par la Russie en 2022 a révélé la vulnérabilité énergétique de l’UE (dépendance au gaz russe) et son insuffisance militaire, obligeant les États européens à augmenter leurs budgets de défense et à diversifier leurs approvisionnements énergétiques.",
+        "La pression de la rivalité sino-américaine : prise entre le protectionnisme et les subventions massives des États-Unis (Inflation Reduction Act) et la puissance industrielle et technologique de la Chine (véhicules électriques, panneaux solaires, terres rares), l’UE risque le décrochage technologique.",
+        "La réponse envisagée : l’UE tente de bâtir une « autonomie stratégique » combinant transition verte (Pacte vert), politique industrielle commune (semi-conducteurs, batteries) et renforcement des partenariats internationaux, notamment avec l’Afrique."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "Dissertation type BAC Sénégal : L’Union européenne, une puissance complète ou inachevée ?",
+      "enonce": "Sujet de dissertation (BAC L/S Sénégal) : « L’Union européenne : une puissance économique mondiale face à ses défis internes et géopolitiques. » Analysez cette affirmation dans un devoir structuré (introduction rédigée, plan détaillé avec transitions, conclusion rédigée).",
+      "corrige_etapes": [
+        "PROBLÉMATIQUE : Comment l’Union européenne, devenue en sept décennies un géant économique et commercial incontournable de la mondialisation, peut-elle surmonter ses fractures internes et ses limites politiques pour s’affirmer comme une puissance complète au XXIe siècle ?",
+        "INTRODUCTION RÉDIGÉE : Née en 1951 avec la CECA pour garantir durablement la paix sur un continent dévasté par deux guerres mondiales, la construction européenne a abouti à l’organisation d’intégration régionale la plus poussée au monde. Forte aujourd’hui de 27 États membres et de près de 449 millions d’habitants depuis le Brexit, l’Union européenne (UE) s’impose comme l’un des trois pôles majeurs de la mondialisation. Pourtant, crises financières, fractures territoriales, vieillissement démographique et retour de la guerre à ses frontières révèlent la fragilité d’un édifice encore inachevé. Dès lors, dans quelle mesure l’UE parvient-elle à conjuguer sa remarquable puissance économique avec les défis internes et géopolitiques qui menacent sa cohésion ? Nous analyserons d’abord les fondements de la puissance économique et commerciale européenne, avant d’examiner les déséquilibres et crises internes qui la fragilisent, puis les enjeux stratégiques qui conditionnent son avenir.",
+        "I. L’UNION EUROPÉENNE, UN PÔLE ÉCONOMIQUE ET COMMERCIAL MAJEUR DE LA MONDIALISATION — A. Les acquis d’une intégration approfondie : marché unique des quatre libertés (60 % d’échanges intracommunautaires), zone euro (20 pays, 2e monnaie mondiale), espace Schengen (libre circulation) et politiques communes (PAC). B. Une puissance productive, commerciale et normative de premier plan : PIB supérieur à 18 000 milliards de dollars, 1er pôle commercial mondial (biens + services), firmes transnationales (Airbus, LVMH, Volkswagen, Sanofi), interface maritime de la Northern Range (Rotterdam, Anvers-Bruges) et « effet Bruxelles » (normes environnementales et numériques). Transition : Toutefois, cette réussite économique masque de profondes disparités internes et des failles politiques.",
+        "II. DES FRACTURES INTERNES ET DES LIMITES INSTITUTIONNELLES PERSISTANTES — A. Un espace fortement contrasté : opposition entre la dorsale européenne hyper-dynamique (Londres-Milan, axe rhénan) et des périphéries en rattrapage à l’Est ou enclavées, malgré les fonds de cohésion (FEDER, FSE+). B. Les fragilités politiques et démographiques : géométrie variable, lourdeur de la règle de l’unanimité en politique étrangère et fiscale, choc du Brexit (2020), montée des euroscepticismes et hiver démographique (fécondité ~1,45 enfant/femme) pesant sur les finances publiques et la main-d’œuvre. Transition : Ces vulnérabilités internes sont aujourd’hui amplifiées par un contexte international de plus en plus conflictuel.",
+        "III. LES DÉFIS GÉOPOLITIQUES ET LES PERSPECTIVES D’UNE EUROPE SOUVERAINE — A. Répondre aux chocs extérieurs : dépendance sécuritaire envers l’OTAN et énergétique révélée par la guerre en Ukraine (2022), risque de décrochage technologique face aux États-Unis et à la Chine (IA, semi-conducteurs, véhicules électriques). B. Vers l’autonomie stratégique et de nouveaux partenariats : Pacte vert pour la neutralité carbone en 2050, plan de relance par emprunt commun (NextGenerationEU), montée en puissance de la défense européenne, question des futurs élargissements (Ukraine, Balkans) et partenariat renouvelé avec l’Afrique (Global Gateway).",
+        "CONCLUSION RÉDIGÉE : Au terme de cette analyse, l’Union européenne apparaît bien comme une puissance économique, commerciale et normative de premier ordre, fruit d’une intégration originale sans équivalent dans le monde. Néanmoins, son statut de puissance demeure inachevé tant ses disparités territoriales, son vieillissement démographique, ses divisions politiques et sa dépendance stratégique limitent sa capacité d’action sur la scène internationale. L’avenir de l’UE au XXIe siècle dépendra donc de sa capacité à réformer ses institutions pour concilier solidarité interne, transition écologique et souveraineté stratégique — une question décisive aussi pour ses partenaires africains, dont le Sénégal, liés à l’Europe par d’intenses relations commerciales, financières et humaines."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Commentaire de document statistique type BAC Sénégal : Contrastes économiques dans l’UE à 27",
+      "enonce": "Document : Indicateurs socio-économiques de quelques États membres de l’Union européenne (ordres de grandeur récents, Eurostat / Banque mondiale).\n- Allemagne : Population 84,4 M | PIB/hab. (PPA, UE=100) : 115 | Zone euro : Oui | Schengen : Oui\n- France : Population 68,4 M | PIB/hab. (PPA, UE=100) : 101 | Zone euro : Oui | Schengen : Oui\n- Irlande : Population 5,3 M | PIB/hab. (PPA, UE=100) : 211 | Zone euro : Oui | Schengen : Non\n- Pologne : Population 36,6 M | PIB/hab. (PPA, UE=100) : 80 | Zone euro : Non | Schengen : Oui\n- Bulgarie : Population 6,4 M | PIB/hab. (PPA, UE=100) : 64 | Zone euro : Non | Schengen : Oui (partiel/progressif)\n\nConsignes : 1) Présentez le document et dégagez-en l’idée générale. 2) Calculez la part démographique cumulée de l’Allemagne et de la France dans l’UE à 27 (population totale UE = 449 M) et commentez le résultat. 3) Expliquez les écarts de PIB par habitant observés entre ces États ainsi que la notion d’intégration à géométrie variable illustrée par le tableau.",
+      "corrige_etapes": [
+        "1. Présentation et idée générale : Le document est un tableau statistique élaboré à partir de données d’Eurostat et de la Banque mondiale comparant cinq États membres de l’UE à 27 selon leur poids démographique, leur niveau de richesse relative (PIB/hab. en parité de pouvoir d’achat, base 100 pour la moyenne de l’UE) et leur appartenance à la zone euro et à l’espace Schengen. Il met en évidence la forte hétérogénéité démographique, économique et institutionnelle de l’Union européenne.",
+        "2. Calcul et commentaire démographique : Population cumulée Allemagne + France = 84,4 + 68,4 = 152,8 millions d’habitants. Part dans l’UE = (152,8 / 449) × 100 ≈ 34,0 %. À eux seuls, les deux pays du couple franco-allemand rassemblent plus d’un tiers de la population totale de l’Union, ce qui explique leur poids politique et économique déterminant au sein des institutions européennes.",
+        "3. Analyse des écarts de PIB/hab. (PPA) : L’Allemagne (indice 115) et la France (101) se situent au-dessus de la moyenne communautaire, reflétant le poids des économies anciennes de l’Europe occidentale. Le chiffre exceptionnel de l’Irlande (211) s’explique par une fiscalité très attractive pour les firmes transnationales américaines (GAFAM, pharmacie) qui y localisent leurs bénéfices, ce qui gonfle artificiellement le PIB par rapport au revenu réel des ménages. À l’opposé, la Pologne (80) et surtout la Bulgarie (64), entrées en 2004 et 2007, illustrent la persistance d’un gradient Ouest-Est, même si la Pologne a connu un rattrapage spectaculaire grâce aux fonds de cohésion et aux IDE.",
+        "4. Illustration de la géométrie variable et ouverture : Seules l’Allemagne et la France cumulent appartenance à l’UE, à la zone euro et à Schengen. L’Irlande utilise l’euro mais reste hors de Schengen, tandis que la Pologne et la Bulgarie conservent leur monnaie nationale tout en participant à la libre circulation. Ce tableau confirme donc que l’UE est un espace à la fois très intégré et profondément différencié, nécessitant des mécanismes de solidarité (politique de cohésion) pour préserver son unité."
       ],
       "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "Quel traite a fondu officiellement l'Union europeenne en 1992 ?",
+      "question": "En quelle année et par quel traité la CECA a-t-elle été fondée ?",
       "options": [
-        "Le traite de Rome",
-        "L'Acte unique europeen",
-        "Le traite de Maastricht",
-        "Le traite de Paris"
+        "1951 par le traité de Paris",
+        "1957 par le traité de Rome",
+        "1986 par l’Acte unique",
+        "1992 par le traité de Maastricht"
       ],
-      "correctIndex": 2,
-      "explanation": "Le traite de Maastricht, signe en 1992, donne naissance a l'Union europeenne et etablit les bases de l'union economique et monetaire."
+      "correctIndex": 0,
+      "explanation": "Le traité de Paris (18 avril 1951) institue la Communauté européenne du charbon et de l’acier (CECA) entre 6 États fondateurs."
     },
     {
-      "question": "Quel evenement majeur de l'elargissement a eu lieu en 2004 ?",
+      "question": "Quels sont les six pays fondateurs de la construction européenne ?",
       "options": [
-        "L'adhesion du Royaume-Uni",
-        "L'elargissement a dix pays d'Europe centrale et orientale",
-        "L'integration de la Suede et de la Finlande",
-        "Le Brexit"
+        "France, RFA, Italie, Belgique, Pays-Bas, Luxembourg",
+        "France, Royaume-Uni, Italie, Espagne, Belgique, Pays-Bas",
+        "France, RFA, Autriche, Suisse, Belgique, Luxembourg",
+        "France, RFA, Italie, Danemark, Irlande, Pays-Bas"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les six pays fondateurs sont la France, la République fédérale d’Allemagne (RFA), l’Italie et les trois pays du Benelux (Belgique, Pays-Bas, Luxembourg)."
+    },
+    {
+      "question": "Quelle institution européenne détient le monopole de l’initiative législative et siège à Bruxelles ?",
+      "options": [
+        "Le Parlement européen",
+        "La Commission européenne",
+        "La Banque centrale européenne",
+        "La Cour de justice de l’Union européenne"
       ],
       "correctIndex": 1,
-      "explanation": "L'elargissement de 2004 a integre dix nouveaux pays, principalement ex-communistes, marquant la reunification pacifique du continent."
+      "explanation": "La Commission européenne propose les lois européennes, veille au respect des traités et représente l’intérêt général de l’UE."
     },
     {
-      "question": "Qu'est-ce que l'espace Schengen ?",
+      "question": "Quel événement majeur a eu lieu en 2004 dans l’histoire de l’Union européenne ?",
       "options": [
-        "Une zone militaire commune",
-        "Un espace de libre circulation des personnes sans controles aux frontieres interieures",
-        "L'organisme de gestion de la monnaie unique",
-        "Le parlement elu de l'UE"
+        "La mise en circulation des billets en euro",
+        "La signature du traité de Lisbonne",
+        "L’élargissement à dix nouveaux États, majoritairement d’Europe centrale et orientale",
+        "L’adhésion du Royaume-Uni et de l’Irlande"
+      ],
+      "correctIndex": 2,
+      "explanation": "Le 1er mai 2004, l’UE est passée de 15 à 25 membres en intégrant dix nouveaux pays, dont huit issus de l’ancien bloc communiste."
+    },
+    {
+      "question": "Combien d’États membres de l’UE utilisent l’euro depuis l’entrée de la Croatie en 2023 ?",
+      "options": [
+        "15 États",
+        "19 États",
+        "20 États",
+        "27 États"
+      ],
+      "correctIndex": 2,
+      "explanation": "Depuis le 1er janvier 2023, la Croatie est devenue le 20e État membre de la zone euro."
+    },
+    {
+      "question": "Quelles sont les « quatre libertés » garanties par le marché unique européen ?",
+      "options": [
+        "Libre circulation des marchandises, des services, des capitaux et des personnes",
+        "Libre circulation des armées, des monnaies, des impôts et des lois",
+        "Liberté de la presse, de vote, de commerce et d’enseignement",
+        "Libre circulation des marchandises, des matières premières, de l’énergie et des brevets"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le marché unique (achevé en 1993) repose sur la libre circulation des marchandises, des services, des capitaux et des personnes."
+    },
+    {
+      "question": "Quel est le premier port maritime de l’Union européenne, situé sur la Northern Range ?",
+      "options": [
+        "Marseille",
+        "Rotterdam",
+        "Barcelone",
+        "Gênes"
       ],
       "correctIndex": 1,
-      "explanation": "L'espace Schengen garantit la libre circulation des citoyens et voyageurs sans verification systematique aux frontieres interieures des pays signataires."
+      "explanation": "Rotterdam (Pays-Bas) est le premier port européen et l’une des portes d’entrée majeures de la dorsale européenne."
     },
     {
-      "question": "Quelle institution gere la politique monetaire de la zone euro ?",
+      "question": "Parmi ces pays, lequel est membre de l’espace Schengen sans être membre de l’Union européenne ?",
       "options": [
-        "La Commission europeenne",
-        "Le Fonds monetaire international",
-        "La Banque centrale europeenne",
-        "Le Conseil europeen"
+        "L’Irlande",
+        "La Pologne",
+        "La Suisse",
+        "Chypre"
       ],
       "correctIndex": 2,
-      "explanation": "La Banque centrale europeenne (BCE), etablie a Francfort, a pour mission principale de maintenir la stabilite des prix dans la zone euro."
+      "explanation": "La Suisse (comme la Norvège, l’Islande et le Liechtenstein) appartient à l’espace Schengen sans être membre de l’UE."
     },
     {
-      "question": "Quel pays a quitte l'Union europeenne a la suite d'un referendum en 2016 ?",
+      "question": "Que désigne l’expression « effet Bruxelles » dans la mondialisation ?",
       "options": [
-        "La Grece",
-        "Le Danemark",
-        "Le Royaume-Uni",
-        "La Norvege"
+        "La délocalisation des usines belges vers l’Asie",
+        "La capacité de l’UE à imposer ses normes (sanitaires, numériques, écologiques) à l’échelle mondiale grâce à la taille de son marché",
+        "Le déficit budgétaire chronique des institutions européennes",
+        "La concentration des sièges de l’OTAN en Belgique"
       ],
-      "correctIndex": 2,
-      "explanation": "Le Royaume-Uni a vote en faveur du Brexit en juin 2016 et est sorti definitivement des structures de l'UE en janvier 2020."
+      "correctIndex": 1,
+      "explanation": "Par la taille et la solvabilité de son marché unique, l’UE exporte de fait ses standards réglementaires (comme le RGPD) aux entreprises étrangères."
+    },
+    {
+      "question": "Quel est l’objectif principal de la Politique de cohésion de l’Union européenne ?",
+      "options": [
+        "Financer exclusivement les armées nationales",
+        "Réduire les écarts de développement entre les régions européennes grâce à des fonds structurels (FEDER, FSE+)",
+        "Supprimer les langues nationales au profit d’une langue unique",
+        "Fixer un salaire minimum identique dans les 27 États"
+      ],
+      "correctIndex": 1,
+      "explanation": "La Politique de cohésion soutient les infrastructures, la transition écologique et l’emploi dans les régions en retard de développement."
+    },
+    {
+      "question": "Quelle fragilité démographique majeure touche l’ensemble de l’Union européenne ?",
+      "options": [
+        "Une explosion de la natalité supérieure à 4 enfants par femme",
+        "Un vieillissement prononcé lié à une faible fécondité (environ 1,4 à 1,5 enfant/femme)",
+        "Une baisse rapide de l’espérance de vie",
+        "Une population majoritairement âgée de moins de 20 ans"
+      ],
+      "correctIndex": 1,
+      "explanation": "L’Europe est le continent le plus âgé au monde, ce qui pose des défis pour les retraites, la santé et le renouvellement de la main-d’œuvre."
+    },
+    {
+      "question": "Quel objectif central fixe le Pacte vert pour l’Europe (Green Deal) ?",
+      "options": [
+        "Doubler la production de charbon d’ici 2035",
+        "Atteindre la neutralité carbone du continent européen à l’horizon 2050",
+        "Supprimer la Politique agricole commune en 2030",
+        "Remplacer l’euro par une monnaie numérique privée"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le Pacte vert européen vise à faire de l’UE le premier continent climatiquement neutre d’ici 2050."
     }
   ],
   "fiche_memo": [
-    "1951 : Traite de Paris (Creation de la CECA avec 6 pays fondateurs).",
-    "1957 : Traite de Rome (Creation de la CEE et du marche commun).",
-    "1992 : Traite de Maastricht (Acte fondateur de l'Union Europeenne et projet d'euro).",
-    "2004 : Plus grand elargissement de l'histoire de l'UE vers l'Europe de l'Est.",
-    "Marche unique : Fonde sur les quatre libertes (marchandises, services, capitaux, personnes).",
-    "Espace Schengen : Suppression des controles aux frontieres interieures pour plus de 400 millions de personnes.",
-    "Defis actuels : Inegalites territoriales Est/Ouest, montee de l'euroscepticisme et quete d'une souverainete geopolitique."
+    "Jalons institutionnels : 1951 CECA (Paris), 1957 CEE (Rome), 1986 Acte unique, 1992 UE et euro (Maastricht), 2007 traité de Lisbonne.",
+    "Élargissements : de 6 membres (1951) à 15 (1995), 25 (2004, grand élargissement à l’Est), 28 (2013), puis 27 depuis le Brexit effectif en 2020.",
+    "Géométrie variable : UE (27 États), zone euro (20 États membres de l’UE gérés par la BCE), espace Schengen (29 pays dont 4 hors UE).",
+    "Puissance économique : ~449 M d’habitants, PIB > 18 000 Md$, 1er pôle commercial mondial (biens + services), > 60 % d’échanges intracommunautaires, puissance normative (« effet Bruxelles »).",
+    "Organisation spatiale : polarisation autour de la dorsale européenne (Londres-Milan) et de la Northern Range (Rotterdam, Anvers-Bruges, Hambourg), face à des périphéries en rattrapage à l’Est et au Sud.",
+    "Solidarité financière : budget ordinaire ~1 % du RNB (PAC + Politique de cohésion FEDER/FSE+) complété par le plan d’emprunt commun NextGenerationEU (2020).",
+    "Défis majeurs : vieillissement démographique (ISF ~1,45), retard technologique face aux USA et à la Chine, guerre en Ukraine (énergie et défense), montée des euroscepticismes.",
+    "Perspectives : autonomie stratégique, Pacte vert (neutralité carbone 2050), futurs élargissements (Ukraine, Balkans) et partenariat stratégique UE-Afrique (Global Gateway)."
   ],
   "lexique": [
     {
-      "terme": "Approfondissement",
-      "definition": "Renforcement de l'integration politique, economique et monetaire entre les membres d'une organisation regionale."
+      "terme": "Marché unique",
+      "definition": "Espace économique intégré achevé en 1993 reposant sur les quatre libertés de circulation : marchandises, services, capitaux et personnes."
     },
     {
-      "terme": "Elargissement",
-      "definition": "Processus d'adhesion de nouveaux Etats membres a une organisation supranationale existante."
+      "terme": "Zone euro",
+      "definition": "Ensemble des 20 États membres de l’Union européenne ayant adopté l’euro comme monnaie unique, dont la politique monétaire est conduite par la BCE."
     },
     {
-      "terme": "Marche unique",
-      "definition": "Espace economique sans barrieres douanieres interieures ou reglementaires excessives garantissant les quatre libertes de circulation."
+      "terme": "Espace Schengen",
+      "definition": "Espace de libre circulation des personnes regroupant 29 pays européens ayant supprimé les contrôles systématiques à leurs frontières intérieures."
     },
     {
-      "terme": "Souverainete europeenne",
-      "definition": "Capacite de l'Union europeenne a agir de maniere autonome sur la scene internationale pour defendre ses valeurs et interets."
+      "terme": "Dorsale européenne",
+      "definition": "Cœur démographique, économique et urbain de l’Europe (souvent appelé mégalopole européenne ou « banane bleue »), s’étendant du bassin londonien au nord de l’Italie."
     },
     {
-      "terme": "Euroscepticisme",
-      "definition": "Courant d'opinion critique vis-a-vis de l'integration europeenne et du transfert de souverainete nationale vers Bruxelles."
+      "terme": "Northern Range",
+      "definition": "Façade maritime allant du Havre à Hambourg (incluant Rotterdam et Anvers-Bruges), première interface portuaire de l’Union européenne avec le monde."
     },
     {
-      "terme": "Fonds structurels",
-      "definition": "Instruments financiers de l'UE destines a reduire les ecarts de developpement economique et social entre les regions."
+      "terme": "Politique de cohésion",
+      "definition": "Politique européenne redistributive (FEDER, FSE+, Fonds de cohésion) visant à réduire les disparités économiques et sociales entre régions de l’UE."
+    },
+    {
+      "terme": "Brexit",
+      "definition": "Retrait du Royaume-Uni de l’Union européenne, décidé par référendum en juin 2016 et devenu effectif le 31 janvier 2020."
+    },
+    {
+      "terme": "Critères de Copenhague",
+      "definition": "Conditions politiques (démocratie, État de droit), économiques (économie de marché viable) et juridiques (reprise de l’acquis communautaire) exigées pour adhérer à l’UE."
+    },
+    {
+      "terme": "Autonomie stratégique",
+      "definition": "Capacité recherchée par l’UE à décider et agir de manière indépendante dans les domaines clés (défense, énergie, numérique, industrie, santé)."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Chronologie",
+      "front": "Quels sont les trois traités fondateurs majeurs de 1951, 1957 et 1992 ?",
+      "back": "1951 : Traité de Paris (CECA à 6) ; 1957 : Traités de Rome (CEE et Euratom) ; 1992 : Traité de Maastricht (création de l’UE, citoyenneté, projet de l’euro)."
+    },
+    {
+      "tag": "Institutions",
+      "front": "Quel est le rôle du triangle institutionnel de l’UE ?",
+      "back": "La Commission européenne propose les lois, le Parlement européen (citoyens) et le Conseil de l’UE (États) les votent et les amendent conjointement."
+    },
+    {
+      "tag": "Géométrie variable",
+      "front": "Quelle est la différence entre UE, zone euro et espace Schengen ?",
+      "back": "L’UE compte 27 États membres ; la zone euro rassemble 20 pays de l’UE utilisant l’euro ; Schengen regroupe 29 pays (dont 4 hors UE) sans frontières intérieures."
+    },
+    {
+      "tag": "Territoire",
+      "front": "Où se localise le cœur économique de l’UE et quelle est sa façade maritime ?",
+      "back": "Le cœur est la dorsale européenne (axe Londres-Rhin-Milan) ; sa principale interface maritime est la Northern Range (du Havre à Hambourg, dominée par Rotterdam)."
+    },
+    {
+      "tag": "Puissance",
+      "front": "Que signifie l’« effet Bruxelles » ?",
+      "back": "C’est le pouvoir normatif de l’UE : grâce à son vaste marché unique, ses règles (RGPD, normes vertes et sanitaires) s’imposent de fait aux entreprises mondiales."
+    },
+    {
+      "tag": "Défis",
+      "front": "Citez quatre grands défis contemporains de l’Union européenne.",
+      "back": "Le vieillissement démographique, les fractures Ouest/Est, le décrochage technologique face aux USA/Chine, et l’autonomie énergétique et militaire révélée par la guerre en Ukraine."
     }
   ],
   "metadata_future": {
     "wolof_pret": false
-  },
-  "partie": "Programme officiel",
-  "resume_court": "Etude approfondie de la construction europeenne a travers son double mouvement d'approfondissement institutionnel et d'elargissements successifs, l'analyse du marche unique et de la zone euro, ainsi que l'examen critique des crises contemporaines et des defis geostrategiques de l'UE."
+  }
 }

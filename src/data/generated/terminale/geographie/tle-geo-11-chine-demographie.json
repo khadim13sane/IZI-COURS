@@ -6,245 +6,443 @@
   "numero_chapitre": 11,
   "titre_chapitre": "La Chine : les problèmes démographiques",
   "duree_heures": 4,
+  "partie": "Partie IV — L’Asie-Pacifique",
+  "resume_court": "Avec environ 1,41 milliard d’habitants (récemment dépassée par l’Inde en 2023), la Chine présente une trajectoire démographique unique au monde. Passée du natalisme maoïste à la politique autoritaire de l’enfant unique (1979-2015), elle affronte aujourd’hui un basculement historique : déclin démographique amorcé en 2022, vieillissement accéléré, déséquilibre du sex-ratio et fortes disparités spatiales entre la Chine littorale et l’Ouest intérieur.",
   "objectifs_pedagogiques": [
-    "Retracer l'evolution demographique chinoise du natalisme maoiste a la politique de l'enfant unique et a ses assouplissements.",
-    "Expliquer les consequences sociales majeures de la politique de l'enfant unique, notamment le vieillissement rapide de la population et le deficit de filles.",
-    "Decrire la repartition inegale de la population chinoise entre le littoral dynamique et l'Ouest interieur.",
-    "Analyser les flux migratoires internes et le role des travailleurs migrants nommes mingong dans la modernisation du pays."
+    "Retracer les grandes étapes de la transition et des politiques démographiques chinoises : natalisme maoïste, politique de l’enfant unique (1979-2015) et assouplissements récents (deux puis trois enfants).",
+    "Expliquer les conséquences sociales et économiques de la politique antinataliste : vieillissement accéléré (« devenir vieux avant d’être riche »), problème « 4-2-1 » et déficit de filles (sex-ratio déséquilibré).",
+    "Décrire la répartition profondément inégale de la population chinoise de part et d’autre de la ligne Hu (Heihe-Tengchong) ainsi que le poids des minorités nationales.",
+    "Analyser l’urbanisation rapide, le système du hukou et le rôle crucial des travailleurs migrants ruraux (mingong) dans les métropoles littorales."
   ],
   "prerequis": [
-    "Connaissance generale de la transition demographique et de ses differentes phases.",
-    "Notions de geographie humaine sur la repartition de la population mondiale et les dynamiques spatiales.",
-    "Compréhension des politiques publiques de controle de la natalite."
+    "Maîtrise du modèle de la transition démographique (taux de natalité, mortalité, accroissement naturel, fécondité).",
+    "Notions de pyramide des âges, de vieillissement, de sex-ratio et de migrations internes (exode rural).",
+    "Repères géographiques de base sur le territoire chinois (littoral oriental, grandes vallées fluviales, plateaux de l’Ouest)."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "En quelle année la politique de l’enfant unique a-t-elle été officiellement instaurée en Chine ?",
+      "options": [
+        "1949",
+        "1962",
+        "1979",
+        "2001"
+      ],
+      "correctIndex": 2,
+      "explanation": "Lancée en 1979 sous Deng Xiaoping pour éviter que la croissance démographique ne bloque la modernisation économique, la politique de l’enfant unique a duré jusqu’en 2015."
+    },
+    {
+      "question": "Quel pays a dépassé la Chine en 2023 pour devenir le pays le plus peuplé du monde ?",
+      "options": [
+        "L’Indonésie",
+        "Les États-Unis",
+        "L’Inde",
+        "Le Nigeria"
+      ],
+      "correctIndex": 2,
+      "explanation": "Selon les Nations unies, l’Inde a dépassé la Chine en 2023 (plus de 1,43 milliard d’habitants contre ~1,41 milliard pour la Chine)."
+    },
+    {
+      "question": "Comment appelle-t-on les centaines de millions de travailleurs migrants venus des campagnes chinoises vers les villes côtières ?",
+      "options": [
+        "Les keiretsu",
+        "Les mingong",
+        "Les chaebols",
+        "Les akiya"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les mingong (environ 290 à 300 millions de travailleurs ruraux migrants) constituent la main-d’œuvre essentielle des usines et chantiers urbains chinois."
+    }
   ],
   "sections": [
     {
-      "titre": "1. L'evolution demographique chinoise : du natalisme maoiste au controle drastique",
+      "titre": "1. Du natalisme maoïste à la politique de l’enfant unique : une transition forcée",
       "explication_complete": [
-        "A l'avenement de la Republique populaire de Chine en 1949, les autorites dirigees par Mao Zedong adoptenet une politique ouvertement nataliste. Dans la pensee marxiste-leniniste de l'epoque, l'abondance de la main-d'œuvre est percue comme une force productive essentielle pour accelerer l'industrialisation et renforcer la puissance militaire du pays. La devise officielle proclame alors que 'chaque bouche nouvelle est accompagnee de deux mains'. Cette vision conduit a une explosion demographique spectaculaire, stimulee par l'amelioration relative des conditions sanitaires et de la securite alimentaire.",
-        "Cependant, cette croissance demographique effrenee se heurte rapidement aux limites de l'economie planifiee, culminant lors des crises alimentaires dramatiques du Grand Bond en avant entre 1958 et 1962. Face au risque de surpopulation chronique menacant la securite alimentaire et les efforts de developpement economique, le gouvernement commence a experimenter des campagnes de limitation des naissances des le debut des annees 1970 avec le slogan 'Un c'est bon, deux c'est assez, trois c'est trop'.",
-        "Le tournant radical intervient en 1979 avec l'instauration de la politique de l'enfant unique, mise en œuvre par Deng Xiaoping dans le cadre de sa politique de modernisation. Cette mesure autoritaire impose a la majorite des couples urbains et a une partie des ruraux de ne concevoir qu'un seul enfant, sous peine de lourdes sanctions financieres et administratives. Cette politique marque une rupture historique sans equivalent par son ampleur et son niveau de contrainte bureaucratique."
+        "À la proclamation de la République populaire de Chine en 1949, le pays compte environ 540 millions d’habitants. Mao Zedong adopte initialement une orientation nataliste, affirmant qu’« une bouche nouvelle s’accompagne de deux bras » et qu’une population nombreuse garantit la puissance productive et militaire du pays. Les progrès sanitaires (vaccination, recul des épidémies, accès aux soins primaires) font chuter rapidement la mortalité, provoquant une explosion démographique malgré la tragédie humaine du Grand Bond en avant (famine de 1958-1961 qui cause plusieurs dizaines de millions de morts). Entre 1949 et 1979, la population chinoise presque double, approchant le milliard d’habitants.",
+        "Face au risque de voir la croissance démographique absorber tous les gains agricoles et bloquer la modernisation lancée en 1978, Deng Xiaoping instaure en 1979 une politique antinataliste sans précédent par son caractère autoritaire : la politique de l’enfant unique (qui succède aux campagnes plus souples des années 1970, « tard, espacé, peu nombreux »). Appliquée strictement dans les villes (avec des dérogations dans les campagnes si le premier enfant était une fille, ainsi que pour les minorités ethniques), elle s’appuie sur un contrôle administratif serré : autorisations de naissance, amendes très lourdes pour les naissances hors quota, perte d’avantages sociaux, voire stérilisations et avortements forcés.",
+        "Cette intervention étatique a accéléré de manière fulgurante la transition démographique chinoise. L’indice synthétique de fécondité (ISF), supérieur à 6 enfants par femme dans les années 1960, passe sous le seuil de renouvellement des générations (2,1) dès le début des années 1990. Les autorités chinoises estiment que cette politique a « évité » environ 300 à 400 millions de naissances, permettant à la Chine de bénéficier pendant trois décennies d’un puissant « dividende démographique » (forte proportion d’actifs pour peu d’enfants à charge) qui a soutenu son décollage économique.",
+        "Cependant, la chute de la fécondité s’est poursuivie bien au-delà des prévisions officielles, sous l’effet combiné de l’urbanisation, de l’élévation du niveau d’éducation des femmes et du coût exorbitant du logement et de l’éducation dans les grandes villes. Conscient du danger, Pékin met officiellement fin à la politique de l’enfant unique en 2015 (autorisant deux enfants par couple à partir de 2016), puis autorise trois enfants en 2021. Ces assouplissements se révèlent toutefois insuffisants pour relancer durablement la natalité : l’ISF chinois est tombé autour de 1,0 enfant par femme, l’un des plus bas du monde."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "La transition demographique en Chine",
-          "contenu": "La Chine a effectue sa transition demographique a un rythme inedit dans l'histoire humaine, contrainte par une intervention etatique massive qui a accelere artificiellement la baisse de la fecondite.",
-          "conclusion": "L'indice synthetique de fecondite est passe de plus de 6 enfants par femme dans les annees 1960 a moins de 1,5 au XXIe siecle, bien en deçà du seuil de renouvellement des generations."
+          "titre": "Une transition démographique achevée en un temps record",
+          "contenu": "Alors qu’il a fallu plus d’un siècle à l’Europe pour achever sa transition démographique, la Chine l’a réalisée en une trentaine d’années sous l’impulsion conjuguée de la politique de l’enfant unique (1979-2015) et de la modernisation économique rapide."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Ne pas croire que la fin de l’enfant unique a relancé les naissances",
+          "contenu": "Malgré l’autorisation de deux enfants (2016) puis de trois enfants (2021), le nombre annuel de naissances en Chine a chuté de près de moitié en moins de dix ans (autour de 9 millions par an). Le coût de la vie urbaine et de la scolarité freine désormais les couples bien plus que la loi."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "2. Déclin démographique, vieillissement accéléré et déséquilibre hommes-femmes",
+      "explication_complete": [
+        "L’année 2022 marque un tournant historique majeur : pour la première fois depuis la famine de 1961, la population chinoise a diminué, le nombre de décès dépassant celui des naissances. En 2023, l’Inde a officiellement dépassé la Chine comme pays le plus peuplé de la planète. Avec environ 1,41 milliard d’habitants (soit ~17,5 % de l’humanité), la Chine entre dans une phase durable de décroissance démographique : selon les projections moyennes de l’ONU, sa population pourrait reculer autour de 1,25 milliard en 2050 et tomber sous le milliard d’ici la fin du XXIe siècle.",
+        "La conséquence la plus lourde de cette chute brutale de la natalité est un vieillissement ultrarapide de la population. L’espérance de vie ayant fortement progressé (environ 78 ans), les personnes âgées de 60 ans et plus dépassent déjà 20 % de la population (près de 300 millions de personnes) et pourraient approcher 35 % vers 2050. Contrairement au Japon ou à l’Europe occidentale, la Chine est menacée de « devenir vieille avant d’être riche » : son PIB par habitant (~12 600 dollars) reste très inférieur à celui des pays développés alors que son système public de retraites et de santé demeure encore incomplet, surtout dans les campagnes.",
+        "Sur le plan familial et social, la politique de l’enfant unique a engendré le problème dit du « 4-2-1 » : un seul enfant actif (souvent surnommé « petit empereur » durant son enfance) doit à l’âge adulte subvenir aux besoins de ses deux parents et de ses quatre grands-parents, dans une société où la solidarité familiale reste essentielle. Sur le plan économique, la population en âge de travailler diminue depuis le milieu des années 2010, ce qui fait grimper les salaires, réduit l’avantage de la main-d’œuvre bon marché et contraint la Chine à accélérer l’automatisation et la robotisation de ses usines.",
+        "L’autre séquelle profonde de la politique de l’enfant unique est le déséquilibre du rapport de masculinité (sex-ratio). En raison de la préférence culturelle traditionnelle pour les garçons (qui assurent la continuité du nom familial et le soutien matériel aux parents âgés dans les campagnes), la diffusion de l’échographie dans les années 1980-2000 a entraîné des avortements sélectifs massifs d’embryons féminins. Le sex-ratio à la naissance a longtemps dépassé 115 à 118 garçons pour 100 filles (contre une norme biologique de 105). Bien qu’il ait reculé récemment autour de 111, il laisse un déficit cumulé de plus de 30 millions de femmes (« femmes manquantes »), condamnant des dizaines de millions de jeunes hommes — surtout ruraux et modestes — au célibat forcé (« branches nues »)."
+      ],
+      "encadres": [
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Expliquer la formule « devenir vieux avant d’être riche »",
+          "contenu": "Lorsque le Japon a atteint 14 % de personnes âgées de 65 ans et plus (dans les années 1990), son PIB par habitant dépassait déjà 35 000 dollars. La Chine franchit ce même seuil au début des années 2020 avec un PIB par habitant d’environ 12 600 dollars.",
+          "conclusion": "La Chine dispose de moins de ressources financières par habitant pour financer les retraites et la dépendance de ses 300 millions de seniors."
+        },
+        {
+          "type": "REGLE",
+          "titre": "Le modèle familial « 4-2-1 »",
+          "contenu": "Héritage direct de la politique de l’enfant unique, le schéma « 4-2-1 » désigne la charge démographique et financière pesant sur un enfant unique devant soutenir deux parents et quatre grands-parents vieillissants."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "3. Une répartition spatiale très contrastée et une mosaïque de minorités",
+      "explication_complete": [
+        "Avec une superficie de 9,6 millions de km² (troisième ou quatrième plus vaste pays du monde), la Chine présente l’une des répartitions de population les plus déséquilibrées de la planète. Cette dissymétrie fondamentale est matérialisée depuis 1935 par la « ligne Hu » (ou ligne Heihe-Tengchong), une diagonale tracée du nord-est (Heihe, à la frontière russe) au sud-ouest (Tengchong, près de la Birmanie). À l’est de cette ligne, sur seulement 43 % du territoire national, vivent environ 94 % de la population chinoise ; à l’ouest, sur 57 % de la superficie, résident à peine 6 % des habitants.",
+        "Cette opposition s’explique d’abord par des contraintes physiques majeures. La Chine de l’Est bénéficie de vastes plaines alluviales fertiles (Grande Plaine du Nord, bassin du fleuve Jaune / Huang He, vallée et delta du fleuve Bleu / Yangzi Jiang, delta de la rivière des Perles) et d’un climat de mousson humide propice à la riziculture intensive et aux fortes densités humaines (souvent supérieures à 400-800 hab./km²). À l’inverse, la Chine de l’Ouest et du Nord-Ouest est dominée par des milieux hostiles : hauts plateaux glaciaires du Tibet (plus de 4 000 m d’altitude), chaînes himalayennes et déserts arides du Taklamakan et de Gobi (Xinjiang, Mongolie-Intérieure), où les densités tombent sous 10 hab./km².",
+        "À ces facteurs naturels s’ajoute le poids de l’histoire économique contemporaine : depuis 1978, l’ouverture sur la mer et la création des Zones Économiques Spéciales (ZES) ont concentré l’industrie, les emplois et les richesses sur la façade littorale orientale, renforçant encore le tropisme vers l’Est. Les trois grands pôles urbains côtiers — Jing-Jin-Ji (Pékin-Tianjin), le delta du Yangzi (Shanghai) et la Grande Baie (Shenzhen-Canton-Hong Kong) — forment des régions métropolitaines géantes parmi les plus peuplées au monde.",
+        "Sur le plan ethnique, la Chine est officiellement un État multinational composé de 56 nationalités, mais largement dominé par les Han qui représentent environ 91 % de la population totale et occupent surtout la Chine orientale. Les 55 minorités nationales (~9 % de la population, soit plus de 125 millions d’habitants : Zhuang, Ouïghours, Tibétains, Mongols, Hui, Mandchous...) vivent principalement dans les vastes régions autonomes périphériques de l’Ouest et du Nord (Xinjiang, Tibet, Mongolie-Intérieure, Guangxi). Pour sécuriser ces frontières stratégiques riches en hydrocarbures et en minerais, Pékin y encourage l’installation de populations Han et mène de grands projets d’infrastructures (train vers Lhassa, routes vers l’Asie centrale), ce qui nourrit des tensions identitaires et politiques."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "La ligne Hu (Heihe-Tengchong) : repère incontournable",
+          "contenu": "À l’Est de la ligne Hu : 43 % du territoire, 94 % de la population, plaines fertiles, climat de mousson, métropoles littorales et majorité Han. À l’Ouest : 57 % du territoire, 6 % de la population, montagnes et déserts, ressources minières et fortes minorités nationales."
         },
         {
           "type": "METHODE",
-          "titre": "Analyser une mesure demographique de grande ampleur",
-          "contenu": "Pour etudier une politique publique de population, il faut systematiquement analyser le contexte economique d'emergence, les modalites de coercition administrative, et les effets differes a court, moyen et long termes sur la structure par age."
+          "titre": "Expliquer une répartition de population en géographie",
+          "contenu": "Combinez toujours trois types de facteurs : 1) facteurs physiques (relief, climat, hydrographie) ; 2) facteurs historiques (anciens foyers rizicoles) ; 3) facteurs économiques récents (littoralisation et ZES depuis 1978)."
         }
       ],
-      "formules": [
-        "Indice synthetique de fecondite (ISF) < 2,1 (seuil de renouvellement des generations)"
-      ]
+      "formules": []
     },
     {
-      "titre": "2. Les consequences structurelles : vieillissement et desequilibre des genres",
+      "titre": "4. Urbanisation accélérée, système du hukou et défis des travailleurs migrants (mingong)",
       "explication_complete": [
-        "Si la politique de l'enfant unique a officiellement permis d'eviter la naissance de plusieurs centaines de millions de personnes, soulageant temporairement les ressources naturelles et les infrastructures, elle a engendre des desequilibres demographiques profonds et durables. Le premier effet majeur est le vieillissement rapide et anticipe de la population chinoise. La Chine risque de devenir 'vieux avant d'etre riche', c'est-a-dire d'affronter une crise de dependance des personnes agees alors que son niveau de developpement par habitant reste infer celui des pays occidentaux au moment de leur propre vieillissement.",
-        "Le second effet dramatique est le desequilibre structurel du ratio de masculinite a la naissance. En raison d'une tradition culturelle privilegiant la lignee patrilineaire et les garcons pour le soutien des parents ages, conjuguee a la limitation stricte a un seul enfant et a la generalisation des echographies medicales, la pratique des avortements selectifs et de la sous-declaration des filles a provoque un deficit chronique de femmes. Aujourd'hui, des millions de jeunes hommes, les 'garcons de cire', se trouvent dans l'incapacite de trouver une conjointe, creant des tensions sociales nouvelles.",
-        "Face a ces impasses, le gouvernement a procede a des assouplissements progressifs : autorisation d'un second enfant pour les couples dont les deux membres sont enfants uniques (2013), puis autorisation generalisee de deux enfants (2016), et enfin de trois enfants en 2021. Neanmoins, ces mesures incitatives rencontrent un succes mitige en raison du cout eleve de la vie urbaine, de l'education et de l'immobilier."
+        "Depuis 1978, la Chine a connu le plus vaste exode rural de l’histoire humaine. Alors que moins de 20 % des Chinois vivaient en ville en 1980, le taux d’urbanisation a dépassé 50 % en 2011 pour atteindre aujourd’hui environ 66 % (soit plus de 930 millions de citadins). Le pays compte aujourd’hui plus d’une centaine d’agglomérations dépassant le million d’habitants et des mégapoles de rang mondial comme Shanghai (~25 millions d’habitants), Pékin (~22 millions), Chongqing, Guangzhou (Canton) et Shenzhen, passée d’un village de pêcheurs de 30 000 habitants en 1980 à une métropole technologique de près de 18 millions d’habitants.",
+        "Cette ruée vers les villes côtières a été portée par les mingong (littéralement « paysans-ouvriers »), une population flottante estimée entre 290 et 300 millions de travailleurs migrants issus des provinces intérieures rurales (Sichuan, Henan, Anhui, Hunan). Ils ont constitué le carburant humain du miracle économique chinois, travaillant dans les usines d’exportation, les chantiers du bâtiment et les services urbains pour des salaires nettement supérieurs aux revenus agricoles, tout en envoyant des transferts d’argent vitaux à leurs villages d’origine.",
+        "La situation sociale des mingong est toutefois profondément marquée par le système du hukou (livret de résidence instauré en 1958). Ce passeport intérieur classe chaque citoyen selon son lieu d’origine (rural ou urbain). Un travailleur possédant un hukou rural qui s’installe dans une grande métropole comme Pékin ou Shanghai n’a longtemps pas eu accès aux mêmes droits sociaux que les résidents urbains : accès restreint aux écoles publiques urbaines pour ses enfants (conduisant à des dizaines de millions d’« enfants laissés-pour-compte » élevés au village par leurs grands-parents), couverture médicale moins favorable et difficultés d’accès au logement social.",
+        "Conscient que ces inégalités freinent la consommation intérieure et menacent la cohésion sociale, le gouvernement chinois a engagé une réforme progressive du hukou, en assouplissant son obtention dans les villes petites et moyennes (de moins de 3 à 5 millions d’habitants) tout en maintenant des filtres stricts dans les mégapoles saturées (Pékin, Shanghai). Parallèlement, Pékin promeut le développement des métropoles de l’intérieur (Chengdu, Chongqing, Wuhan, Xi’an) pour rééquilibrer le territoire et rapprocher les emplois des bassins ruraux."
       ],
       "encadres": [
-        {
-          "type": "ATTENTION",
-          "titre": "Le piege du vieillissement demographique",
-          "contenu": "Le vieillissement de la population chinoise se traduit par une diminution de la population active (le dividende demographique s'inverse) et une surcharge insoutenable pour les systemes de pensions et de sante publique.",
-          "conclusion": "La pyramide des ages chinoise presente un retrecissement massif de la base et un elargissement progressif des tranches agees superieures."
-        }
-      ],
-      "formules": [
-        "Ratio de masculinite = Nombre de garcons pour 100 filles a la naissance (superieur a 115 en Chine durant les annees 2000)"
-      ]
-    },
-    {
-      "titre": "3. Fractures spatiales : la repartition inegale et les migrations des mingong",
-      "explication_complete": [
-        "La population chinoise est caracterisee par une inegalite spatiale extreme, illustree de maniere classique par la ligne Heihe-Tengchong. Cette ligne imaginaire divise le pays en deux parties demographiquement opposees : a l'Est, les plaines littorales et les deltas concentrent plus de 90 pour cent de la population sur une fraction du territoire national, beneficiant d'un dynamisme economique exceptionnel lie a l'ouverture aux investissements etrangers depuis 1978. A l'Ouest, les hauts plateaux, les desert et les montagnes (Tibet, Xinjiang, Qinghai) sont des espaces de tres faible peuplement, malgre la presence de minorites ethniques importantes.",
-        "Cette fracture spatiale a stimule l'un des plus grands mouvements migratoires de l'histoire humaine : l'exode rural massif vers les metropoles cotieres et les zones industrielles de l'Est. Ces migrants interieurs, evalues a plus de 290 millions de personnes, sont appeles les mingong ('travailleurs paysans').",
-        "Issus des campagnes pauvres de l'interieur, les mingong constituent la main-d'œuvre bon marche qui a bâti le 'miracle economique' chinois dans les secteurs du batiment, du textile et de la sous-traitance industrielle. Cependant, en raison du systeme strict du *hukou* (enregistrement residentiel), ils ont longtemps ete prives des services sociaux de base (education, sante, logement subventionne) dans les villes ou ils travaillent, vivant souvent dans une precarite juridique et sociale denoncee par les sociologues."
-      ],
-      "encadres": [
-        {
-          "type": "REGLE",
-          "titre": "Le systeme du Hukou",
-          "contenu": "Institue dans les annees 1950, le hukou lie l'acces aux droits sociaux et au lieu de residence legal de chaque citoyen, limitant de facto la mobilite spatiale et creant un statut de citoyen de seconde zone pour les migrants ruraux dans les villes.",
-          "conclusion": "Les reformes recentes tentent d'assouplir ce systeme pour integrer les mingong dans les metropoles de taille moyenne."
-        },
         {
           "type": "EXEMPLE_RESOLU",
-          "titre": "Etude de cas : Le contraste littoral / interieur",
-          "contenu": "Comparez la densite de la province du Guangdong (superieure a 600 hab/km2) avec celle de la region autonome du Tibet (inferieure a 3 hab/km2) pour illustrer la dichotomie spatiale chinoise.",
-          "conclusion": "Ce contraste s'explique par des facteurs historiques, climatiques, topographiques et economiques."
+          "titre": "Shenzhen : symbole de l’urbanisation fulgurante chinoise",
+          "contenu": "Première Zone Économique Spéciale créée en 1980 face à Hong Kong, Shenzhen est passée en quarante ans de 30 000 habitants à près de 18 millions, attirant des millions de mingong puis d’ingénieurs de haute technologie (Huawei, Tencent, BYD).",
+          "conclusion": "Les migrations internes ont été le principal moteur spatial de la transformation économique de la Chine."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Distinguer urbanisation statistique et accès aux droits urbains",
+          "contenu": "Environ 66 % des Chinois vivent aujourd’hui en ville, mais moins de 50 % possèdent réellement un hukou urbain. Cette différence illustre la condition précaire d’une grande partie des travailleurs migrants (mingong)."
         }
       ],
-      "formules": [
-        "Densite de population = Population totale / Superficie en km2"
-      ]
+      "formules": []
     }
   ],
   "exercices": [
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Calcul et analyse de l'indice de fecondite",
-      "enonce": "Dans une region fictive simulant l'evolution chinoise, l'indice synthetique de fecondite est passe de 5,8 enfants par femme en 1970 a 1,2 en 2020. 1. Calculez le taux de variation global de cet indice. 2. Expliquez les consequences de ce taux sur le renouvellement des generations sachant que le seuil critique est de 2,1.",
+      "titre": "Chronologie des politiques démographiques chinoises",
+      "enonce": "Retracez en quatre étapes datées l’évolution de la politique démographique de la Chine de 1949 à nos jours, en précisant pour chaque période son objectif et son principal effet.",
       "corrige_etapes": [
-        "Etape 1 : Calcul du taux de variation : ((1,2 - 5,8) / 5,8) * 100 = -4,6 / 5,8 * 100 = -79,31 pour cent.",
-        "Etape 2 : Analyse par rapport au seuil : Un indice de 1,2 est largement inferieur au seuil de renouvellement des generations (2,1). Cela signifie que chaque generation est plus petite que la precedente, conduisant mecaniquement a une diminution a terme de la population totale et a un vieillissement accelere."
+        "1949-1970 — Natalisme maoïste : Mao considère la population nombreuse comme une richesse (« une bouche, deux bras »). La baisse de la mortalité entraîne une explosion démographique malgré la famine de 1958-1961.",
+        "1979-2015 — Politique de l’enfant unique (Deng Xiaoping) : contrôle autoritaire des naissances pour éviter la surpopulation et soutenir la modernisation. La fécondité chute sous 2,1 dès les années 1990 ; 300 à 400 millions de naissances « évitées ».",
+        "2015-2021 — Assouplissements progressifs : autorisation de deux enfants par couple (effective en 2016) puis de trois enfants (2021) pour enrayer le vieillissement.",
+        "Depuis 2022 — Entrée dans le déclin démographique : malgré les incitations, la fécondité tombe autour de 1,0 enfant/femme, la population diminue dès 2022 et l’Inde dépasse la Chine en 2023."
       ],
       "necessite_schema": false
     },
     {
       "numero": 2,
-      "type": "Approfondissement",
-      "titre": "La gestion des flux migratoires internes et le statut des mingong",
-      "enonce": "A partir de l'exemple des mingong a Shenzhen ou Shanghai, redigez un paragraphe argumente montrant comment la main-d'œuvre migrante a soutenu la croissance industrielle chinoise tout en subissant une marginalisation sociale liee au systeme du hukou.",
+      "type": "Application",
+      "titre": "Maîtriser le vocabulaire démographique de la Chine",
+      "enonce": "Définissez précisément les quatre termes suivants : ligne Hu (Heihe-Tengchong), mingong, hukou, schéma « 4-2-1 ».",
       "corrige_etapes": [
-        "Etape 1 : Definir le role economique des mingong : pilier de l'industrie manufacturiere d'exportation et des chantiers d'urbanisation massive.",
-        "Etape 2 : Analyser la contrainte administrative : le hukou bloque l'acces aux soins et a l'ecole pour les enfants de migrants dans les villes.",
-        "Etape 3 : Conclure sur les defis contemporains d'integration et d'attenuation des inegalites spatiales et sociales."
+        "Ligne Hu (Heihe-Tengchong) : diagonale géographique séparant la Chine orientale (43 % du territoire mais 94 % de la population) de la Chine occidentale (57 % du territoire mais seulement 6 % de la population).",
+        "Mingong : travailleurs migrants d’origine rurale (290 à 300 millions) venus travailler dans les usines, chantiers et services des villes côtières chinoises.",
+        "Hukou : livret de résidence instauré en 1958 distinguant statut rural et statut urbain, qui conditionne l’accès aux services publics (école, santé, logement) dans la ville d’installation.",
+        "Schéma « 4-2-1 » : structure familiale issue de la politique de l’enfant unique où un seul enfant actif doit prendre en charge deux parents et quatre grands-parents vieillissants."
       ],
       "necessite_schema": false
     },
     {
       "numero": 3,
-      "type": "Sujet_Examen",
-      "titre": "Dissertation de geographie : La Chine face au defi demographique",
-      "enonce": "Sujet : 'La politique de l'enfant unique en Chine : du triomphe apparente du controle demographique au piege structurel du vieillissement.' Vous traiterez ce sujet en montrant les motivations initiales, les consequences demographiques et sociales, ainsi que les reponses actuelles de l'Etat.",
+      "type": "Approfondissement",
+      "titre": "Pourquoi la Chine risque-t-elle de « devenir vieille avant d’être riche » ?",
+      "enonce": "Expliquez le sens de cette expression en analysant les causes du vieillissement chinois et ses conséquences économiques et sociales.",
       "corrige_etapes": [
-        "Introduction : Definir la Chine comme puissance demographique (plus de 1,4 milliard d'habitants), poser la problematique autour du paradoxe d'un controle excessif devenu un frein au developpement durable, et annoncer le plan en deux parties (le controle et ses succes apparentees, puis les defis structurels et les assouplissements).",
-        "Developpement - Partie 1 : L'instauration de la politique en 1979 pour freiner une croissance galopante jugee incompatible avec l'essor economique, et ses resultats en terme de baisse rapide de la fecondite.",
-        "Developpement - Partie 2 : Les effets pervers profonds : vieillissement accelere de la population, contraction de la population active, et desequilibre du ratio de masculinite.",
-        "Developpement - Partie 3 : Les politiques correctrices recentes (passage a deux puis trois enfants) et leurs limites face au coût de la vie urbaine.",
-        "Conclusion : Bilan nuance montrant que la Chine est passee d'une crise de surpopulation a une crise de sous-natalite, posant la question de sa soutenabilite geostrategique future."
+        "Causes du vieillissement accéléré : effet cumulé de 36 ans de politique de l’enfant unique (chute brutale de la natalité) et de l’allongement de l’espérance de vie (~78 ans), amplifié aujourd’hui par le coût élevé de la vie et de l’éducation qui maintient la fécondité autour de 1,0.",
+        "Sens de l’expression : la Chine compte déjà plus de 20 % de plus de 60 ans (~300 M de seniors) alors que son PIB par habitant (~12 600 $) reste celui d’un pays à revenu intermédiaire supérieur, bien inférieur à celui du Japon ou de l’Europe lorsqu’ils ont atteint le même stade de vieillissement.",
+        "Conséquences économiques : baisse de la population en âge de travailler, hausse des coûts salariaux réduisant la compétitivité dans les industries de main-d’œuvre, ralentissement de la consommation et nécessité d’investir massivement dans la robotisation.",
+        "Conséquences sociales : pression énorme sur des systèmes de retraite et de santé encore inégaux entre villes et campagnes, et charge familiale lourde du modèle « 4-2-1 »."
       ],
       "necessite_schema": false
     },
     {
       "numero": 4,
-      "type": "Application",
-      "titre": "Lecture de carte : La ligne Heihe-Tengchong",
-      "enonce": "Decrivez la repartition de la population chinoise en vous appuyant sur la ligne Heihe-Tengchong et expliquez les facteurs physiques et economiques de cette disymetrie spatiale.",
+      "type": "Approfondissement",
+      "titre": "Les déséquilibres territoriaux et humains de la population chinoise",
+      "enonce": "Expliquez les facteurs qui opposent la Chine de l’Est à la Chine de l’Ouest en matière de peuplement, puis montrez les enjeux liés aux migrations internes des mingong.",
       "corrige_etapes": [
-        "Etape 1 : Localisation de la ligne reliant Heihe au nord-est a Tengchong au sud-ouest.",
-        "Etape 2 : Description de l'oppOSITION entre l'Est littoral (fortes densites, grandes aglomerations, activites industrielles et portuaires) et l'Ouest interieur (faibles densites, reliefs montagneux, arides ou steppiques).",
-        "Etape 3 : Mise en perspective avec l'attractivite economique generee par les zones economiques speciales (ZES) sur le littoral depuis 1978."
+        "Facteurs physiques de l’opposition Est/Ouest : à l’Est, plaines alluviales fertiles (Huang He, Yangzi Jiang, rivière des Perles) et climat de mousson humide ; à l’Ouest, hauts plateaux froids du Tibet et déserts arides (Taklamakan, Gobi).",
+        "Facteurs économiques et ethniques : la stratégie d’ouverture depuis 1978 (ZES littorales) a renforcé la concentration de 94 % de la population à l’Est (majorité Han à 91 %), alors que l’Ouest (6 % de la population) concentre une grande part des 55 minorités nationales (Ouïghours, Tibétains, Mongols).",
+        "Enjeux des migrations des mingong : l’exode de près de 300 millions de ruraux vers l’Est a fourni la main-d’œuvre du miracle industriel et porté l’urbanisation à ~66 %.",
+        "Limites sociales et territoriales : le système du hukou crée une citoyenneté à deux vitesses dans les mégapoles et laisse des dizaines de millions d’enfants et de seniors isolés dans les campagnes intérieures, poussant Pékin à réformer le hukou et à développer les métropoles de l’intérieur (Chengdu, Chongqing, Wuhan)."
       ],
-      "necessite_schema": true,
-      "description_schema": "Schema cartographique simplifie de la Chine montrant la diagonale de Heihe-Tengchong separant l'Est dense et l'Ouest clairseme."
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "Dissertation type BAC Sénégal : La population chinoise, atout ou fardeau pour le développement ?",
+      "enonce": "Sujet de dissertation (BAC L/S Sénégal) : « La démographie chinoise : d’un atout majeur du décollage économique à un défi structurel pour le XXIe siècle. » Discutez cette affirmation dans un devoir structuré.",
+      "corrige_etapes": [
+        "PROBLÉMATIQUE : Comment la masse démographique de la Chine, après avoir constitué un puissant levier de sa montée en puissance économique depuis 1978, se transforme-t-elle aujourd’hui en un ensemble de défis majeurs menaçant la pérennité de son modèle de développement ?",
+        "INTRODUCTION RÉDIGÉE : Longtemps premier géant démographique de la planète avant d’être dépassée par l’Inde en 2023, la Chine rassemble encore environ 1,41 milliard d’habitants, soit près de 17,5 % de la population mondiale. Cette immense ressource humaine, mobilisée par les réformes de Deng Xiaoping à partir de 1978, a largement permis au pays de devenir l’« atelier du monde » et la deuxième puissance économique de la planète. Pourtant, depuis 2022, la Chine est entrée dans un déclin démographique historique, fruit d’une politique antinataliste drastique et de profondes mutations sociales. Dès lors, comment la démographie chinoise est-elle passée du statut de moteur de la croissance à celui de contrainte structurelle ? Nous montrerons d’abord comment la population a constitué un atout décisif du décollage chinois, avant d’analyser la crise démographique contemporaine (vieillissement, déclin, sex-ratio), puis les déséquilibres spatiaux et sociaux qui fracturent le territoire chinois.",
+        "I. LA MASSE DÉMOGRAPHIQUE, MOTEUR HISTORIQUE DU DÉCOLLAGE ÉCONOMIQUE CHINOIS — A. Le dividende démographique issu de la transition accélérée : après l’explosion démographique maoïste, la politique de l’enfant unique (1979-2015) a réduit la part des jeunes à charge tout en maintenant durant trois décennies une immense population en âge de travailler. B. Main-d’œuvre, marché intérieur et urbanisation : mobilisation de près de 300 millions de travailleurs migrants ruraux (mingong) alimentant les ZES littorales (Shenzhen, Shanghai), montée en qualification grâce à l’éducation (bataillons d’ingénieurs) et constitution progressive d’une vaste classe moyenne urbaine (urbanisation passée de < 20 % en 1980 à ~66 % aujourd’hui). Transition : Toutefois, la brutalité même du contrôle des naissances provoque aujourd’hui un retournement démographique sans précédent.",
+        "II. UN RETOURNEMENT DÉMOGRAPHIQUE BRUTAL : DÉCLIN, VIEILLISSEMENT ET SEX-RATIO — A. Vieillissement accéléré et entrée en décroissance : échec relatif des assouplissements (2 enfants en 2016, 3 en 2021), fécondité autour de 1,0 enfant/femme, baisse de la population dès 2022 ; près de 300 millions de plus de 60 ans (> 20 %), risque de « devenir vieux avant d’être riche », charge familiale du « 4-2-1 » et contraction de la main-d’œuvre poussant les salaires à la hausse. B. Le déséquilibre hommes-femmes : héritage des avortements sélectifs liés à la préférence pour les garçons, créant un déficit de plus de 30 millions de femmes et de profondes tensions sociales (célibat forcé dans les campagnes). Transition : À ces défis temporels s’ajoutent de profondes fractures géographiques et sociales dans la répartition des hommes.",
+        "III. DES FRACTURES SPATIALES ET SOCIALES PERSISTANTES À RÉÉQUILIBRER — A. Une répartition déséquilibrée de part et d’autre de la ligne Hu : 94 % de la population sur 43 % du territoire à l’Est (plaines fertiles, mousson, littoral industrialisé, majorité Han à 91 %) face à un Ouest vaste mais quasi vide (6 % de la population sur 57 % du territoire, montagnes/déserts, minorités ouïghoures et tibétaines). B. Les tensions de l’urbanisation et du hukou : citoyenneté à deux vitesses pour les mingong privés de droits urbains complets, « enfants laissés-pour-compte » dans les villages, congestion des mégapoles côtières, obligeant Pékin à réformer le hukou, développer les métropoles intérieures (Chengdu, Chongqing) et miser sur la robotisation.",
+        "CONCLUSION RÉDIGÉE : Ainsi, la démographie chinoise illustre un saisissant paradoxe : après avoir offert à la Chine le dividende humain qui a propulsé son miracle économique, elle constitue désormais l’un des principaux freins à sa croissance future. Entre déclin numérique, vieillissement accéléré, déficit de femmes et inégalités liées au hukou et à la ligne Hu, Pékin doit inventer en urgence un nouveau modèle fondé non plus sur l’abondance d’une main-d’œuvre bon marché, mais sur la productivité, l’innovation technologique, la robotique et le renforcement de la protection sociale. À l’heure où l’Afrique et notamment le Sénégal connaissent au contraire une très forte jeunesse démographique, l’exemple chinois rappelle qu’une transition démographique mal équilibrée peut transformer un atout d’hier en défi majeur de demain."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Commentaire de tableau statistique type BAC Sénégal : L’évolution démographique de la Chine (1950-2050)",
+      "enonce": "Document : Évolution et projections démographiques de la Chine (1950-2050, Nations unies / Bureau national des statistiques de Chine).\n- 1950 : Population 554 M | Indice de fécondité : 5,8 | Taux d’urbanisation : 12 % | Part des 60 ans et + : 7,5 %\n- 1980 : Population 982 M | Indice de fécondité : 2,7 | Taux d’urbanisation : 19 % | Part des 60 ans et + : 7,6 %\n- 2000 : Population 1 264 M | Indice de fécondité : 1,6 | Taux d’urbanisation : 36 % | Part des 60 ans et + : 10,0 %\n- 2023 : Population 1 410 M | Indice de fécondité : 1,0 | Taux d’urbanisation : 66 % | Part des 60 ans et + : 21,1 %\n- 2050 (proj.) : Population 1 260 M | Indice de fécondité : 1,2 | Taux d’urbanisation : 78 % | Part des 60 ans et + : 38,0 %\n\nConsignes : 1) Présentez le document et décrivez l’évolution générale de la population totale chinoise sur un siècle. 2) Calculez le taux d’accroissement de la population entre 1950 et 2023, puis la baisse prévue entre 2023 et 2050. 3) Expliquez les facteurs qui rendent compte simultanément de l’effondrement de la fécondité, de l’explosion urbaine et du vieillissement massif visibles dans le tableau.",
+      "corrige_etapes": [
+        "1. Présentation et évolution générale : Tableau statistique diachronique (1950-2050) issu des Nations unies et du Bureau national des statistiques de Chine, présentant quatre indicateurs clés. La population chinoise suit une courbe en cloche : forte croissance entre 1950 et 2020 (passage de 554 M à plus de 1,41 milliard), suivie d’un retournement historique et d’un déclin projeté vers 1,26 milliard en 2050.",
+        "2. Calculs précis : Croissance 1950-2023 = ((1 410 - 554) / 554) × 100 = (856 / 554) × 100 ≈ +154,5 % (la population a été multipliée par 2,55 en 73 ans). Baisse projetée 2023-2050 = ((1 260 - 1 410) / 1 410) × 100 = (-150 / 1 410) × 100 ≈ -10,6 % (perte attendue d’environ 150 millions d’habitants en 27 ans).",
+        "3. Explication des trois dynamiques croisées : L’effondrement de la fécondité (de 5,8 en 1950 à 1,0 en 2023) s’explique d’abord par le contrôle autoritaire des naissances (politique de l’enfant unique de 1979 à 2015), puis par la modernisation socio-économique (coût du logement et de l’éducation en ville) qui empêche tout rebond malgré l’autorisation de 2 puis 3 enfants. L’explosion urbaine (de 19 % en 1980 à 66 % en 2023) résulte de l’ouverture économique de 1978 et de l’exode rural massif des mingong vers les métropoles côtières. Enfin, la combinaison d’une fécondité très basse et d’une espérance de vie en hausse fait bondir la part des 60 ans et plus de 7,5 % en 1950 à 21,1 % en 2023 et 38 % prévus en 2050.",
+        "Conclusion : Le tableau met en lumière le défi majeur de la Chine au XXIe siècle : gérer simultanément une urbanisation encore inachevée (réforme du hukou) et un vieillissement ultrarapide menaçant son dynamisme économique."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "En quelle annee la politique de l'enfant unique a-t-elle ete officiellement instauree en Chine ?",
+      "question": "Quelle était la position de Mao Zedong vis-à-vis de la natalité dans les premières années de la République populaire de Chine (1949) ?",
       "options": [
-        "1949",
-        "1966",
-        "1979",
-        "2016"
+        "Il a instauré immédiatement la politique de l’enfant unique",
+        "Il adoptait une position nataliste considérant la population nombreuse comme une force productive et militaire",
+        "Il encourageait l’émigration vers l’Europe",
+        "Il interdisait le mariage avant 35 ans"
       ],
-      "correctIndex": 2,
-      "explanation": "La politique de l'enfant unique a ete mise en place en 1979 sous la direction de Deng Xiaoping pour freiner la croissance demographique."
+      "correctIndex": 1,
+      "explanation": "Mao affirmait qu’une bouche nouvelle s’accompagne de deux bras, favorisant une forte croissance démographique."
     },
     {
-      "question": "Quel est le nom donne aux travailleurs migrants interieurs en Chine ?",
+      "question": "En quelle année la Chine a-t-elle officiellement mis fin à la politique de l’enfant unique (remplacée par deux enfants) ?",
       "options": [
-        "Les mingong",
-        "Les hukou",
-        "Les mandarins",
-        "Les redguards"
+        "2000",
+        "2008",
+        "2015 (effective en 2016)",
+        "2023"
+      ],
+      "correctIndex": 2,
+      "explanation": "Annoncée fin 2015 et appliquée dès le 1er janvier 2016, la fin de l’enfant unique a été suivie par l’autorisation de trois enfants en 2021."
+    },
+    {
+      "question": "Quelle année marque le début officiel de la baisse de la population totale chinoise (décès supérieurs aux naissances) ?",
+      "options": [
+        "1995",
+        "2010",
+        "2022",
+        "2035"
+      ],
+      "correctIndex": 2,
+      "explanation": "En 2022, la population chinoise a diminué pour la première fois depuis 1961."
+    },
+    {
+      "question": "À quel niveau se situe approximativement l’indice synthétique de fécondité actuel de la Chine ?",
+      "options": [
+        "Environ 3,2 enfants par femme",
+        "Environ 2,1 enfants par femme",
+        "Environ 1,0 enfant par femme",
+        "Environ 4,5 enfants par femme"
+      ],
+      "correctIndex": 2,
+      "explanation": "Malgré les mesures d’assouplissement, la fécondité chinoise est tombée autour de 1,0 enfant par femme, très loin du seuil de renouvellement (2,1)."
+    },
+    {
+      "question": "Quelle est la signification géographique de la « ligne Hu » (Heihe-Tengchong) ?",
+      "options": [
+        "Elle sépare la Chine communiste de Taïwan",
+        "Elle sépare la Chine orientale (43 % du territoire, 94 % de la population) de la Chine occidentale (57 % du territoire, 6 % de la population)",
+        "Elle délimite le tracé de la Grande Muraille",
+        "Elle correspond à la frontière avec la Russie"
+      ],
+      "correctIndex": 1,
+      "explanation": "La ligne Hu illustre l’extrême concentration de la population chinoise dans la moitié orientale du pays."
+    },
+    {
+      "question": "Quelle ethnie majoritaire représente environ 91 % de la population chinoise ?",
+      "options": [
+        "Les Tibétains",
+        "Les Ouïghours",
+        "Les Han",
+        "Les Mongols"
+      ],
+      "correctIndex": 2,
+      "explanation": "Les Han forment environ 91 % de la population, face à 55 minorités nationales représentant environ 9 %."
+    },
+    {
+      "question": "Que désigne le problème familial dit du « 4-2-1 » en Chine ?",
+      "options": [
+        "Quatre régions riches, deux fleuves et une capitale",
+        "Un enfant unique actif devant subvenir aux besoins de deux parents et quatre grands-parents",
+        "Quatre garçons pour deux filles et un emploi",
+        "Quatre années d’école, deux d’université et une de service militaire"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le schéma 4-2-1 résume la lourde charge sociale du vieillissement sur les générations issues de la politique de l’enfant unique."
+    },
+    {
+      "question": "Quelle est la cause principale du déficit de plus de 30 millions de femmes (« femmes manquantes ») en Chine ?",
+      "options": [
+        "Une émigration exclusivement féminine vers les États-Unis",
+        "La combinaison de la politique de l’enfant unique, de la préférence traditionnelle pour les garçons et des avortements sélectifs",
+        "Une mortalité féminine plus élevée due au climat",
+        "L’interdiction de la scolarisation des filles"
+      ],
+      "correctIndex": 1,
+      "explanation": "La préférence culturelle pour les fils sous contrainte d’enfant unique a fortement déséquilibré le sex-ratio à la naissance."
+    },
+    {
+      "question": "Quel est aujourd’hui le taux d’urbanisation approximatif de la Chine ?",
+      "options": [
+        "Environ 25 %",
+        "Environ 40 %",
+        "Environ 66 %",
+        "Environ 95 %"
+      ],
+      "correctIndex": 2,
+      "explanation": "Passée de moins de 20 % en 1980 à environ 66 % aujourd’hui, la Chine compte plus de 930 millions de citadins."
+    },
+    {
+      "question": "Quel est le rôle du « hukou » dans la société chinoise ?",
+      "options": [
+        "C’est un impôt sur les exportations industrielles",
+        "C’est un livret de résidence (rural ou urbain) qui conditionne l’accès aux écoles, aux soins et aux aides sociales",
+        "C’est une taxe sur les naissances multiples",
+        "C’est le nom du train à grande vitesse chinois"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le hukou a longtemps privé les travailleurs migrants ruraux (mingong) des mêmes droits sociaux que les citadins de souche."
+    },
+    {
+      "question": "Dans quelles régions se concentrent principalement les minorités ouïghoure et tibétaine ?",
+      "options": [
+        "Dans les régions autonomes de l’Ouest chinois (Xinjiang et Tibet)",
+        "Dans le delta de la rivière des Perles",
+        "Autour de Shanghai et Pékin",
+        "Sur l’île de Hainan"
       ],
       "correctIndex": 0,
-      "explanation": "Les mingong designent ces millions de paysans venus des campagnes pour travailler dans les chantiers et les usines des villes cotieres."
+      "explanation": "Les minorités nationales vivent majoritairement dans les régions périphériques de l’Ouest et du Nord (Xinjiang, Tibet, Mongolie-Intérieure)."
     },
     {
-      "question": "Quel systeme administratif restreint la mobilite et l'acces aux services sociaux des migrants dans les villes chinoises ?",
+      "question": "Pourquoi dit-on que la Chine risque de « devenir vieille avant d’être riche » ?",
       "options": [
-        "Le ZES",
-        "Le Hukou",
-        "Le Maoisme",
-        "Le Dashijie"
+        "Parce que son espérance de vie diminue chaque année",
+        "Parce que sa population vieillit très vite (> 20 % de plus de 60 ans) alors que son PIB par habitant (~12 600 $) reste nettement inférieur à celui des pays développés",
+        "Parce qu’elle refuse toute industrie de haute technologie",
+        "Parce qu’elle n’a plus aucune ville dynamique"
       ],
       "correctIndex": 1,
-      "explanation": "Le hukou est le systeme d'enregistrement residentiel qui lie l'attribution des droits sociaux au lieu de naissance officiel."
-    },
-    {
-      "question": "Quelle ligne imaginaire separe la Chine orientale dense de la Chine occidentale peu peuplee ?",
-      "options": [
-        "La ligne de meridian de Greenwich",
-        "La ligne Heihe-Tengchong",
-        "La ligne de demarcation de Yan安",
-        "Le parallele 38 Nord"
-      ],
-      "correctIndex": 1,
-      "explanation": "La ligne Heihe-Tengchong est la frontiere demographique classique qui divise le pays en deux moities inegales."
-    },
-    {
-      "question": "Quelle est la consequence demographique majeure et anticipee de la politique de l'enfant unique aujourd'hui ?",
-      "options": [
-        "Un baby-boom incontrolable",
-        "Un vieillissement rapide de la population",
-        "Une egalite parfaite entre hommes et femmes",
-        "Un exode rural inverse vers les campagnes"
-      ],
-      "correctIndex": 1,
-      "explanation": "La diminution de la fecondite combinee a l'augmentation de l'esperance de vie provoque un vieillissement acceleree de la structure par age."
-    },
-    {
-      "question": "Jusqu'a combien d'enfants par couple l'autorite chinoise a-t-elle elargi la limite lors de la reforme de 2021 ?",
-      "options": [
-        "Un seul",
-        "Deux enfants",
-        "Trois enfants",
-        "Pas de limite"
-      ],
-      "correctIndex": 2,
-      "explanation": "En face de la baisse continue de la natalite, la politique a ete assouplie en 2021 pour permettre a chaque couple d'avoir jusqu'a trois enfants."
+      "explanation": "Le vieillissement frappe la Chine à un niveau de richesse par habitant bien plus bas que celui du Japon ou de l’Europe au même stade démographique."
     }
   ],
   "fiche_memo": [
-    "1949 : Avenement de la Republique populaire de Chine et politique nataliste initiale (Mao Zedong).",
-    "1979 : Instauration de la politique de l'enfant unique par Deng Xiaoping pour freiner la croissance demographique.",
-    "Ligne Heihe-Tengchong : Separation spatiale entre l'Est littoral peuple et l'Ouest interieur clairseme.",
-    "Mingong : Travailleurs migrants ruraux essentiels au miracle economique mais marginalises socialement.",
-    "Hukou : Systeme d'enregistrement residentiel controlant l'acces aux prestations sociales urbaines.",
-    "Vieillissement demographique : Defi structurel majeur de la Chine contemporaine avec l'inversion du dividende demographique.",
-    "Assouplissement recent : Passage progressif a deux puis trois enfants face au declin de l'indice de fecondite."
+    "Poids démographique : ~1,41 milliard d’habitants (~17,5 % de l’humanité) ; dépassée par l’Inde en 2023 ; entrée en déclin démographique officiel dès 2022.",
+    "Politiques de population : natalisme maoïste (1949-1970) -> politique autoritaire de l’enfant unique (1979-2015, 300-400 M de naissances « évitées ») -> autorisation de 2 enfants (2016) puis 3 enfants (2021), sans rebond durable (ISF ~1,0).",
+    "Vieillissement accéléré : > 20 % de 60 ans et + (~300 M de seniors), risque de « devenir vieux avant d’être riche », charge familiale du schéma « 4-2-1 » et contraction de la population active.",
+    "Déséquilibre du sex-ratio : préférence pour les garçons + avortements sélectifs sous l’enfant unique -> déficit cumulé de plus de 30 millions de femmes.",
+    "Dissymétrie spatiale (ligne Hu / Heihe-Tengchong) : 94 % de la population vit à l’Est sur 43 % du territoire (plaines fertiles, mousson, littoral) contre 6 % à l’Ouest sur 57 % du territoire (montagnes, déserts).",
+    "Mosaïque ethnique : ~91 % de Han (surtout à l’Est) et 55 minorités nationales (~9 %, Ouïghours au Xinjiang, Tibétains au Tibet, Mongols, Zhuang) concentrées dans les périphéries stratégiques.",
+    "Urbanisation fulgurante : de < 20 % en 1980 à ~66 % aujourd’hui (~930 M de citadins), portée par 290 à 300 millions de travailleurs migrants ruraux (mingong).",
+    "Système du hukou : livret de résidence créant une inégalité d’accès à l’école et aux soins pour les mingong dans les mégapoles, en cours d’assouplissement dans les villes petites et moyennes."
   ],
   "lexique": [
     {
+      "terme": "Politique de l’enfant unique",
+      "definition": "Politique antinataliste autoritaire appliquée en Chine de 1979 à 2015 limitant la majorité des couples urbains à un seul enfant."
+    },
+    {
+      "terme": "Dividende démographique",
+      "definition": "Période favorable où la baisse de la natalité accroît temporairement la part des actifs par rapport aux jeunes et aux personnes âgées à charge, stimulant la croissance économique."
+    },
+    {
+      "terme": "Schéma « 4-2-1 »",
+      "definition": "Situation familiale dans laquelle un enfant unique adulte doit soutenir ses deux parents et ses quatre grands-parents vieillissants."
+    },
+    {
+      "terme": "Sex-ratio (rapport de masculinité)",
+      "definition": "Nombre de garçons nés pour 100 filles ; fortement déséquilibré en Chine par les avortements sélectifs, créant un déficit de plus de 30 millions de femmes."
+    },
+    {
+      "terme": "Ligne Hu (Heihe-Tengchong)",
+      "definition": "Ligne géographique diagonale séparant la Chine orientale surpeuplée (94 % des habitants sur 43 % de la surface) de la Chine occidentale quasi vide (6 % sur 57 %)."
+    },
+    {
       "terme": "Mingong",
-      "definition": "Travailleurs migrants d'origine rurale constituant la principale main-d'œuvre des chantiers et des usines des metropoles cotieres chinoises."
+      "definition": "Travailleurs migrants d’origine rurale (environ 290 à 300 millions) employés dans les usines, la construction et les services des villes chinoises."
     },
     {
       "terme": "Hukou",
-      "definition": "Systeme d'enregistrement administratif des familles en Chine qui conditionne l'acces aux droits sociaux de base selon le lieu d'origine."
+      "definition": "Système chinois de permis de résidence (rural ou urbain) conditionnant l’accès aux services publics (éducation, santé, logement) dans les villes."
     },
     {
-      "terme": "Indice synthetique de fecondite (ISF)",
-      "definition": "Nombre moyen d'enfants qu'une femme en age de procreer aurait au cours de sa vie si les conditions de fecondite de l'annee demeuraient inchangees."
+      "terme": "Han",
+      "definition": "Groupe ethnique majoritaire en Chine représentant environ 91 % de la population totale, aux côtés de 55 minorités nationales officiellement reconnues."
     },
     {
-      "terme": "Ligne Heihe-Tengchong",
-      "definition": "Trace demographique diagonal divisant la Chine en deux parties d'inegale densite de peuplement."
+      "terme": "Transition démographique",
+      "definition": "Passage d’un régime de forte natalité et forte mortalité à un régime de faible natalité et faible mortalité, réalisé en un temps record en Chine."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Politiques",
+      "front": "Quelles sont les dates clés de la politique de contrôle des naissances en Chine ?",
+      "back": "1979 : instauration de l’enfant unique ; 2015-2016 : passage à deux enfants ; 2021 : autorisation de trois enfants ; 2022 : début du déclin démographique."
     },
     {
-      "terme": "Dividende demographique",
-      "definition": "Gain de croissance economique temporaire rendu possible par une structure par age favorable ou la population active est proportionnellement plus nombreuse que les personnes a charge."
+      "tag": "Vieillissement",
+      "front": "Que signifie « devenir vieux avant d’être riche » pour la Chine ?",
+      "back": "La Chine dépasse déjà 20 % de plus de 60 ans (~300 M de seniors) alors que son PIB/hab. (~12 600 $) reste bien inférieur à celui du Japon ou de l’Europe au même stade."
     },
     {
-      "terme": "Ratio de masculinite",
-      "definition": "Rapport entre le nombre de garcons et le nombre de filles nes vivants ou presents dans une tranche d'age donnee."
+      "tag": "Société",
+      "front": "Quelles sont les deux grandes séquelles sociales de la politique de l’enfant unique ?",
+      "back": "Le schéma familial « 4-2-1 » (lourde charge sur l’enfant unique) et un déficit cumulé de plus de 30 millions de femmes dû aux avortements sélectifs."
+    },
+    {
+      "tag": "Territoire",
+      "front": "Que montre la ligne Hu (Heihe-Tengchong) ?",
+      "back": "Que 94 % des Chinois vivent à l’Est sur 43 % du territoire (plaines, mousson, littoral) contre seulement 6 % à l’Ouest sur 57 % de la surface (montagnes, déserts)."
+    },
+    {
+      "tag": "Urbanisation",
+      "front": "Qui sont les mingong et quel obstacle social rencontrent-ils ?",
+      "back": "Ce sont ~300 millions de travailleurs migrants ruraux qui ont bâti les villes côtières mais dont le hukou rural limite l’accès aux écoles et soins publics urbains."
+    },
+    {
+      "tag": "Minorités",
+      "front": "Quelle est la composition ethnique de la Chine ?",
+      "back": "Environ 91 % de Han (majoritaires à l’Est) et 55 minorités nationales (~9 %, dont Ouïghours au Xinjiang et Tibétains au Tibet) vivant surtout dans les périphéries de l’Ouest."
     }
   ],
   "metadata_future": {
     "wolof_pret": false
-  },
-  "partie": "Programme officiel",
-  "resume_court": "Etude approfondie de la transition demographique de la Chine, de son passage d'un natalisme maoiste a la politique de l'enfant unique en 1979, des consequences sociales et spatiales (vieillissement, deficit de filles, fractures littorales) et du role des mingong."
+  }
 }

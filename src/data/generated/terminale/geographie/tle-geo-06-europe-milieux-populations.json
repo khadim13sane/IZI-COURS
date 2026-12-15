@@ -6,65 +6,140 @@
   "numero_chapitre": 6,
   "titre_chapitre": "L’espace européen : milieux naturels et populations",
   "duree_heures": 4.5,
+  "partie": "Partie III — L’espace européen",
+  "resume_court": "Étude des fondements naturels et humains de l’espace européen (Union européenne à 27 et continent européen) : un cap péninsulaire tempéré et très ouvert sur les mers mais pauvre en hydrocarbures, une population dense et urbanisée polarisée par la dorsale européenne, et un défi démographique majeur lié au vieillissement et aux débats migratoires.",
   "objectifs_pedagogiques": [
-    "Decrire la variete des milieux naturels europeens.",
-    "Analyser la repartition de la population et le concept de dorsale europeenne.",
-    "Comprendre les dynamiques demographiques et les defis du vieillissement et de l'immigration."
+    "Caractériser l’organisation des reliefs, des climats et des grands axes fluviaux de l’espace européen ainsi que ses atouts et limites en ressources naturelles.",
+    "Analyser la répartition inégale de la population européenne en expliquant le rôle moteur de la dorsale européenne (« Banane bleue ») et du réseau urbain polycentrique.",
+    "Expliquer les causes et les conséquences économiques et sociales du vieillissement démographique (« hiver démographique ») en Europe.",
+    "Évaluer le rôle complexe de l’immigration dans le renouvellement démographique et les tensions politiques autour du contrôle des frontières extérieures (Schengen, Frontex).",
+    "Mobiliser des repères cartographiques et des données démographiques actualisées dans une dissertation ou un commentaire de tableau statistique au Baccalauréat."
   ],
   "prerequis": [
-    "Notions de base sur la transition demographique.",
-    "Connaissance generale de la carte politique et physique de l'Europe."
+    "Notions de transition démographique, d’indice de fécondité, de solde naturel et de solde migratoire.",
+    "Repères géographiques généraux de l’Europe (États membres de l’UE, mers bordières, Alpes, Rhin, Danube).",
+    "Notions de métropolisation, de mégalopole et de développement durable."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Quel courant marin chaud adoucit durablement le climat des façades occidentales et septentrionales de l’Europe ?",
+      "options": [
+        "Le courant froid du Labrador",
+        "La dérive nord-atlantique (prolongement du Gulf Stream)",
+        "Le courant de Humboldt",
+        "Le courant de Benguela"
+      ],
+      "correctIndex": 1,
+      "explanation": "La dérive nord-atlantique, prolongement du Gulf Stream, apporte des eaux tièdes qui confèrent à l’Europe de l’Ouest des hivers beaucoup plus doux que ceux du Canada à la même latitude."
+    },
+    {
+      "question": "Quel géographe français a popularisé l’expression « Banane bleue » (dorsale européenne) en 1989 pour désigner le cœur économique et démographique de l’Europe ?",
+      "options": [
+        "Roger Brunet",
+        "Jean Gottmann",
+        "Fernand Braudel",
+        "Pierre Veltz"
+      ],
+      "correctIndex": 0,
+      "explanation": "Roger Brunet (GIP RECLUS) a mis en évidence la « dorsale européenne » (surnommée Banane bleue), vaste corridor urbanisé allant de Londres au nord de l’Italie via le Benelux et la vallée du Rhin."
+    },
+    {
+      "question": "Quelle est la population approximative de l’Union européenne à 27 États membres en 2024 ?",
+      "options": [
+        "Environ 210 millions d’habitants",
+        "Environ 450 millions d’habitants",
+        "Environ 750 millions d’habitants",
+        "Plus d’un milliard d’habitants"
+      ],
+      "correctIndex": 1,
+      "explanation": "L’Union européenne (27 pays depuis le Brexit en 2020) rassemble environ 449 à 450 millions d’habitants, tandis que le continent européen au sens géographique (incluant Royaume-Uni, Suisse, Norvège, Ukraine, Russie européenne) compte environ 745 millions d’habitants."
+    }
   ],
   "sections": [
     {
-      "titre": "1. Les milieux naturels europeens : une diversite structurelle",
+      "titre": "I. Un finistère tempéré, ouvert sur les mers mais limité en ressources énergétiques",
       "explication_complete": [
-        "L'espace europeen se caracterise par une grande variete de milieux naturels malgre une superficie relativement modeste. Cette diversite est le resultat d'une histoire geologique complexe et d'une position latitudinale favorable a l'influence oceanique et continentale.",
-        "Les zones climatiques s'etendent de la toundra nordique aux climats mediterraneens du sud, en passant par le climat oceanique a l'ouest et continental a l'est. Les reliefs alternent entre de vastes plaines sediementaires, telles que la Grande Plaine europeenne, et des chaines de montagnes jeunes ou anciennes.",
-        "Cette mosaique environnementale a influence l'occupation humaine au cours des siecles, offrant des potentialites variees pour l'agriculture, l'industrie et les communications."
+        "S’étendant sur environ 10,2 millions de km² au sens géographique (de l’Atlantique à l’Oural) et 4,2 millions de km² pour l’Union européenne à 27, l’Europe est un « petit cap de l’Asie » selon l’expression de Paul Valéry, mais doté d’un découpage littoral exceptionnel. Pénétrée profondément par de nombreuses mers bordières (mer du Nord, mer Baltique, Manche, mer Méditerranée, mer Adriatique, mer Noire), aucune région d’Europe occidentale ou centrale ne se situe à plus de 500 km de la mer. Cette configuration péninsulaire a favorisé très tôt la navigation, le commerce maritime et l’essor de grandes interfaces portuaires comme le Northern Range (de Le Havre à Hambourg, dominé par Rotterdam et Anvers-Bruges).",
+        "À la différence de la disposition méridienne nord-américaine, le relief européen s’organise globalement en trois grandes bandes orientées ouest-est. Au nord et au centre-ouest subsistent des massifs anciens érodés (Alpes scandinaves, Highlands écossais, Massif central, Massif schisteux rhénan, Vosges) riches historiquement en charbon et en fer mais d’altitude modeste. Du bassin aquitain et parisien jusqu’aux plaines de Pologne et de Russie s’étire la Grande Plaine européenne, recouverte de limons fertiles (lœss) propices aux grandes cultures céréalières et à la circulation rapide. Au sud, de hautes chaînes jeunes issues de la collision des plaques africaine et eurasiatique (Alpes culminant au mont Blanc à 4 808 m, Pyrénées, Apennins, Carpates, Balkans) forment un arc montagneux franchi aujourd’hui par de grands tunnels ferroviaires et routiers (tunnel de base du Saint-Gothard en Suisse, 57 km).",
+        "Presque entièrement située dans la zone tempérée, l’Europe bénéficie d’une remarquable clémence climatique, sans grand désert aride. La dérive nord-atlantique (prolongement du Gulf Stream) et les vents d’ouest océaniques adoucissent les hivers sur toute la façade atlantique (climat océanique de l’Irlande au Portugal), avant de céder progressivement la place à un climat continental aux amplitudes thermiques plus marquées en Europe centrale et orientale (Pologne, Hongrie, Ukraine). Au sud règne le climat méditerranéen (étés chauds et secs, hivers doux), tandis que l’extrême nord scandinave connaît un climat subarctique. Les fleuves navigables — en particulier le Rhin (premier axe fluvial européen reliant Bâle à Rotterdam) et le Danube (reliant 10 pays de l’Allemagne à la mer Noire, connecté au Rhin par le canal Rhin-Main-Danube) — constituent des artères économiques vitales.",
+        "Toutefois, ce milieu naturel hospitalier présente deux vulnérabilités majeures. Premièrement, l’Europe est structurellement déficitaire en matières premières énergétiques et en minerais critiques : hormis le pétrole et le gaz de la mer du Nord (surtout norvégiens et britanniques, en déclin), le continent dépend fortement des importations d’hydrocarbures, une fragilité brutalement exposée par la guerre en Ukraine en 2022 qui a contraint l’UE à se sevrer du gaz russe au profit du GNL américain, qatari, norvégien et africain (Algérie, Nigeria, et bientôt Sénégal/Mauritanie avec GTA). Deuxièmement, l’Europe se réchauffe deux fois plus vite que la moyenne mondiale : canicules extrêmes, sécheresses agricoles en Espagne et en Italie, mégafeux méditerranéens, fonte des glaciers alpins et inondations catastrophiques (Allemagne et Belgique en 2021, Valence en Espagne en 2024) multiplient les risques naturels."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "Facteurs de la diversite bioclimatique",
-          "contenu": "La temperance du climat europeen est principalement assuree par la derive nord-atlantique (prolongement du Gulf Stream) qui rechauffe les cotes occidentales, attenuant la rigueur des latitudes septentrionales."
+          "titre": "Atout majeur vs contrainte majeure du milieu européen",
+          "contenu": "Atout majeur : un milieu tempéré, fertile, pénétré par les mers et sans obstacle infranchissable, idéal pour le peuplement dense et l’agriculture intensive. Contrainte majeure : une très forte dépendance énergétique et minière vis-à-vis de l’extérieur, qui place la transition vers les énergies renouvelables et le nucléaire au cœur de la souveraineté européenne."
         },
         {
           "type": "ATTENTION",
-          "titre": "Ne pas confondre climat et relief",
-          "contenu": "Le relief europeen ne suit pas une simple logique nord-sud. Les chaines de montagnes comme les Alpes ou les Pyrenees creent des barrieres climatiques et humaines majeures qui modifient localement les influences zonales."
+          "titre": "Ne pas confondre Europe géographique et Union européenne (UE)",
+          "contenu": "Dans vos copies du Baccalauréat, précisez toujours l’échelle de vos chiffres : l’Union européenne compte 27 États membres (~450 M d’habitants, 4,2 M km²) depuis le retrait du Royaume-Uni (Brexit, 2020) ; le continent européen dans son ensemble compte ~45 États (~745 M d’habitants, 10,2 M km²)."
         }
       ],
       "formules": []
     },
     {
-      "titre": "2. La repartition de la population et la dorsale europeenne",
+      "titre": "II. Une population dense, très urbanisée et polarisée par la dorsale européenne",
       "explication_complete": [
-        "La population europeenne est inegalement repartie, marquee par un fort contraste entre des regions hyper-densifiees et des zones de desert humain, notamment dans le Grand Nord ou dans les hautes zones alpines.",
-        "Le coeur de la dynamique demographique et economique de l'Europe repose sur la 'dorsale europeenne' ou 'Blue Banana' (Banane bleue). Cet axe s'etend de l'Angleterre du Sud-Est jusqu'au nord de l'Italie en passant par le Benelux, la vallee du Rhin et l'Allemagne occidentale.",
-        "Cette concentration humaine est le fruit d'une longue histoire d'urbanisation precoce liee a la Revolution industrielle, aux axes fluviaux majeurs (Rhin, Danube) et a la concentration des activites tertiaires et industrielles."
+        "L’Europe constitue le troisième grand foyer de peuplement mondial derrière l’Asie orientale et l’Asie du Sud, avec environ 745 millions d’habitants sur le continent dont 450 millions dans l’Union européenne à 27 (Allemagne 84,5 M, France 68,4 M, Italie 59 M, Espagne 48,6 M, Pologne 36,6 M). La densité moyenne de l’UE est élevée (~109 hab./km², soit plus de trois fois celle des États-Unis), mais elle masque de vigoureux contrastes régionaux. Les plus fortes densités dépassent 350 à 500 hab./km² aux Pays-Bas, en Belgique, dans la vallée du Rhin (Ruhr allemande), en Angleterre du Sud-Est et en plaine du Pô (Italie du Nord), alors que les marges septentrionales (Finlande, Suède septentrionale, moins de 20 hab./km²), les hautes montagnes et certaines campagnes intérieures d’Espagne (« l’Espagne vidée ») ou de France (la « diagonale des faibles densités ») affichent un peuplement très clairsemé.",
+        "L’organisation humaine et économique du continent est structurée autour d’un axe central dominant identifié en 1989 par le géographe Roger Brunet : la « dorsale européenne », plus connue sous le nom de « Banane bleue » ou Mégalopole européenne. Cet arc densément peuplé et hyper-connecté s’étire sur environ 1 500 km de la région londonienne (Grand Londres) jusqu’à l’Italie du Nord (Milan, Turin, Gênes) en traversant le Benelux (Randstad hollandais, Bruxelles, Anvers), l’axe rhénan (Ruhr, Francfort, Stuttgart, Strasbourg) et la Suisse (Bâle, Zurich). Sur moins de 20 % du territoire européen, cette dorsale concentre près de 40 % de la population urbaine et près de la moitié de la richesse produite, appuyée sur la façade maritime du Northern Range.",
+        "Au-delà de cette dorsale historique, le réseau urbain européen se distingue du modèle américain par son polycentrisme dense et son héritage historique plurimillénaire. Avec un taux d’urbanisation d’environ 75 %, l’Europe ne possède que deux très grandes « villes mondiales » dépassant les 10 millions d’habitants — Londres (~14 M dans son aire urbaine) et Paris (~13 M, située légèrement à l’ouest de la dorsale mais reliée à elle par les TGV) —, complétées par une constellation équilibrée de métropoles dynamiques (Madrid, Barcelone, Berlin, Munich, Francfort, Milan, Amsterdam, Bruxelles, Varsovie, Stockholm). Contrairement aux métropoles américaines très étalées, la ville européenne s’organise autour d’un centre historique ancien, dense, piétonnier et patrimonial, irrigué par un réseau performant de transports collectifs et de trains à grande vitesse (TGV, ICE, Eurostar).",
+        "À l’échelle continentale, de nouveaux dynamismes territoriaux tendent aujourd’hui à rééquilibrer partiellement la prépondérance de la dorsale. On observe un essor des façades méridionales (l’« arc méditerranéen » de Barcelone à Milan via Montpellier et Nice, porté par l’héliotropisme et le tourisme) et de la façade atlantique (Bordeaux, Nantes, Dublin, Porto), ainsi qu’un rattrapage économique rapide des capitales d’Europe centrale et orientale (Varsovie, Prague, Budapest, Bucarest) soutenu par les fonds structurels européens et les investissements industriels."
       ],
       "encadres": [
         {
           "type": "EXEMPLE_RESOLU",
-          "titre": "Le cas de la dorsale europeenne",
-          "contenu": "La dorsale concentre pres de la moitie de la richesse economique de l'Union europeenne sur moins de 20 % de sa superficie, illustrant la polarisation spatiale du continent."
+          "titre": "La vallée du Rhin : colonne vertébrale de la dorsale européenne",
+          "contenu": "Long de 1 233 km de la Suisse à la mer du Nord, le Rhin traverse les régions les plus industrialisées et peuplées d’Europe (Bâle, Strasbourg, Francfort, la Ruhr) pour déboucher sur Rotterdam, premier port européen (> 430 millions de tonnes/an). Il concentre trafic fluvial, autoroutes, lignes ferroviaires à grande vitesse et sièges financiers (BCE à Francfort)."
+        },
+        {
+          "type": "METHODE",
+          "titre": "Comparer la ville européenne et la ville nord-américaine",
+          "contenu": "Un comparatif très apprécié au Baccalauréat oppose : 1) la ville américaine (récente, plan en damier, CBD à gratte-ciel, immense étalement pavillonnaire, tout-automobile) ; 2) la ville européenne (centre historique médiéval ou haussmannien dense, quartiers d’affaires souvent périphériques comme La Défense à Paris, mixité fonctionnelle et transports collectifs développés)."
         }
       ],
       "formules": []
     },
     {
-      "titre": "3. Les defis demographiques contemporains : vieillissement et immigration",
+      "titre": "III. L’« hiver démographique » européen : vieillissement et défis socio-économiques",
       "explication_complete": [
-        "L'Europe fait face a une transition demographique avancee, caracterisee par une fecondite inferieure au seuil de renouvellement des generations (2,1 enfants par femme) dans la quasi-totalite des pays.",
-        "Ce phenomene entraine un vieillissement demographique prononce, pose la question de la perennite des systemes de protection sociale et genere des desequilibres sur le marche du travail.",
-        "Pour pallier cette penurie de main-d'oeuvre et compenser le declin naturel, l'Europe demeure une terre d'immigration majeure, attirant des flux migratoires en provenance du Sud (Afrique, Moyen-Orient) et de l'Est, tout en suscitant de vive debats politiques."
+        "Le défi structurel le plus profond de l’espace européen au XXIe siècle est son vieillissement démographique accéléré, souvent qualifié d’« hiver démographique ». Ayant achevé sa transition démographique depuis longtemps, l’Europe combine aujourd’hui une fécondité très basse et une espérance de vie parmi les plus élevées du monde (81,4 ans en moyenne dans l’UE, dépassant 83 ans en Espagne, en Italie, en France et en Suisse). L’indice synthétique de fécondité de l’Union européenne est tombé à environ 1,46 enfant par femme en 2023-2024 — très loin du seuil de renouvellement des générations fixé à 2,1. Aucun État membre n’atteint ce seuil : la France, longtemps championne européenne de la natalité grâce à ses politiques familiales, est descendue autour de 1,66 enfant par femme, tandis que l’Italie (~1,20), l’Espagne (~1,16) et la Pologne (~1,16) enregistrent des niveaux historiquement bas.",
+        "Il en résulte un solde naturel négatif à l’échelle de l’Union européenne depuis 2012 : le nombre de décès dépasse désormais chaque année celui des naissances (environ 3,7 millions de naissances contre 4,8 millions de décès en 2023). La part des personnes âgées de 65 ans et plus atteint déjà 21,6 % de la population de l’UE (et près de 24 % en Italie et au Portugal), avec un âge médian de 44,7 ans (contre moins de 20 ans en Afrique subsaharienne). Selon les projections d’Eurostat, la population en âge de travailler (20-64 ans) pourrait diminuer de plus de 35 millions de personnes d’ici 2050 si les tendances actuelles se maintiennent.",
+        "Ce déclin démographique frappe avec une acuité particulière l’Europe centrale, orientale et balkanique (Bulgarie, Roumanie, Croatie, Pays baltes, Hongrie, Pologne, Ukraine). Ces pays subissent un « double ciseau » : une très faible natalité combinée à une émigration massive de leurs jeunes diplômés et travailleurs vers l’Europe de l’Ouest (Allemagne, Royaume-Uni, France, pays nordiques) depuis les élargissements de l’UE de 2004 et 2007. La Bulgarie, par exemple, a perdu près d’un quart de sa population depuis 1990, entraînant la désertification de régions rurales entières.",
+        "Les conséquences économiques et sociales de ce vieillissement sont considérables. Il menace l’équilibre financier des systèmes de protection sociale et de retraite par répartition (de moins en moins d’actifs cotisent pour de plus en plus de retraités, obligeant les États à repousser l’âge légal de départ à la retraite à 64, 65 voire 67 ans), alourdit les dépenses de santé et de dépendance (développement de la « silver economy ») et provoque des pénuries aiguës de main-d’œuvre dans des secteurs essentiels (santé, bâtiment, informatique, industrie, agriculture, hôtellerie). À long terme, le vieillissement risque aussi de freiner la croissance potentielle et le poids géopolitique de l’Europe face à l’Asie et à l’Afrique."
       ],
       "encadres": [
         {
+          "type": "REGLE",
+          "titre": "Comprendre le mécanisme du solde démographique européen",
+          "contenu": "Croissance démographique = Solde naturel (Naissances − Décès) + Solde migratoire (Entrées − Sorties). Dans l’UE, le solde naturel étant devenu structurellement négatif (environ −1,1 million/an), la légère croissance démographique récente repose exclusivement sur un solde migratoire positif."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Le contraste démographique Europe / Afrique : deux mondes voisins",
+          "contenu": "Séparées par les 14 km du détroit de Gibraltar, l’Europe (âge médian ~44,7 ans, fécondité ~1,46, population vieillissante) et l’Afrique (âge médian ~19 ans, fécondité ~4,1, population en forte croissance dépassant 1,5 milliard d’habitants) forment l’un des contrastes démographiques les plus saisissants du globe, créant une complémentarité potentielle mais aussi de fortes tensions migratoires."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "IV. L’immigration en Europe : nécessité démographique et crispations géopolitiques",
+      "explication_complete": [
+        "Terre d’émigration massive vers les Amériques au XIXe siècle, l’Europe occidentale est devenue depuis les années 1950-1960 un pôle majeur d’immigration internationale. Aujourd’hui, environ 42 millions de personnes nées hors de l’Union européenne résident dans l’UE (soit près de 9,5 % de la population totale), auxquelles s’ajoutent les citoyens européens mobiles au sein du marché unique. Ce solde migratoire positif est désormais le seul facteur empêchant la baisse immédiate de la population de l’UE : il soutient le marché du travail, comble les pénuries de main-d’œuvre qualifiée et non qualifiée (médecins, ingénieurs, aides-soignants, ouvriers du BTP) et ralentit le vieillissement.",
+        "Les flux migratoires vers l’Europe sont très diversifiés : migrations familiales, migrations étudiantes, migrations de travail (venues du Maghreb, d’Afrique subsaharienne — notamment du Sénégal vers la France, l’Italie et l’Espagne —, d’Amérique latine vers l’Espagne, d’Asie vers le Royaume-Uni et l’Allemagne) et flux de réfugiés fuyant les conflits armés (Syrie en 2015, puis plus de 4 millions de réfugiés ukrainiens accueillis sous protection temporaire dans l’UE depuis 2022). Ces diasporas tissent des liens économiques, culturels et financiers étroits entre l’Europe et les pays d’origine.",
+        "Pourtant, la question migratoire constitue l’un des sujets politiques les plus clivants au sein de l’Union européenne. L’espace Schengen (qui regroupe 29 pays européens ayant supprimé les contrôles aux frontières intérieures) impose en contrepartie un contrôle renforcé des frontières extérieures, coordonné par l’agence européenne Frontex. L’irrégularité de certains passages maritimes en Méditerranée centrale (depuis la Libye et la Tunisie vers Lampedusa en Italie) ou sur la route atlantique (depuis les côtes sénégalaises et mauritaniennes vers les îles Canaries en Espagne) provoque chaque année des milliers de drames humains en mer.",
+        "Face à la montée des partis populistes et souverainistes dans de nombreux États membres et aux désaccords persistants sur la répartition des demandeurs d’asile (les pays de première entrée comme l’Italie, la Grèce et l’Espagne réclamant davantage de solidarité aux pays d’Europe centrale réticents), l’UE a adopté en 2024 le Pacte sur la migration et l’asile. Ce texte durcit le filtrage aux frontières extérieures et accélère les procédures de retour, tout en multipliant les accords de coopération et d’externalisation avec les pays de transit et de départ (Tunisie, Égypte, Mauritanie). L’Europe se trouve ainsi prise dans un dilemme durable : comment concilier ses besoins économiques et démographiques en main-d’œuvre, ses valeurs humanitaires et la demande sécuritaire de ses opinions publiques ?"
+      ],
+      "encadres": [
+        {
+          "type": "ATTENTION",
+          "titre": "Ne pas confondre Union européenne et espace Schengen",
+          "contenu": "L’espace Schengen (libre circulation sans contrôle systématique aux frontières intérieures) ne coïncide pas exactement avec l’UE : des pays non membres de l’UE y participent (Suisse, Norvège, Islande, Liechtenstein), tandis que l’Irlande et Chypre (membres de l’UE) n’en font pas partie."
+        },
+        {
           "type": "METHODE",
-          "titre": "Analyser un document demographique",
-          "contenu": "Pour etudier une pyramide des ages ou un taux d'accroissement naturel, il faut systematiquement distinguer la structure par age (base retrecie ou elargie, sommet elargi) et en deduire les consequences socio-economiques a court et long termes."
+          "titre": "Traiter la question migratoire avec rigueur et neutralité au Baccalauréat",
+          "contenu": "Adoptez une posture purement géographique et analytique : montrez d’abord les facteurs structurels (besoins du marché du travail et vieillissement européen vs jeunesse et chômage au Sud), décrivez les routes et les dispositifs (Schengen, Frontex, Pacte 2024), puis analysez le dilemme entre ouverture économique et fermeté politique."
         }
       ],
       "formules": []
@@ -74,131 +149,296 @@
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Caracterisation des grands milieux",
-      "enonce": "Definissez les principales zones climatiques de l'espace europeen et expliquez l'influence de l'ocean Atlantique sur les temperatures de l'Europe de l'Ouest.",
+      "titre": "Identifier les grands repères physiques et humains de l’Europe",
+      "enonce": "Associez chaque repère européen à sa définition géographique et à son importance économique ou démographique :\n1. La Grande Plaine européenne\n2. La dérive nord-atlantique\n3. Le Rhin\n4. La dorsale européenne (Banane bleue)\n5. L’espace Schengen",
       "corrige_etapes": [
-        "Identifier les quatre grands types de climats : oceanique, continental, mediterraneen et polaire/montagnard.",
-        "Expliquer le role du Gulf Stream et des vents d'ouest dominants.",
-        "Conclure sur l'attenuation de la continentalite d'ouest en est."
+        "1. Grande Plaine européenne : vaste ensemble de plaines sédimentaires fertiles (lœss) s’étirant de la France à la Pologne et la Russie ; cœur agricole céréalier et grand couloir de circulation terrestre.",
+        "2. Dérive nord-atlantique : courant marin chaud prolongeant le Gulf Stream ; adoucit les hivers de l’Europe occidentale et septentrionale, rendant le continent hospitalier même à haute latitude.",
+        "3. Le Rhin : premier axe fluvial commercial d’Europe (1 233 km de la Suisse à Rotterdam) ; relie les grands foyers industriels rhénans au premier port maritime européen.",
+        "4. Dorsale européenne : mégalopole en arc de Londres à Milan via le Benelux et le Rhin ; concentre près de 40 % de la population urbaine et la moitié de la richesse européenne sur moins de 20 % du territoire.",
+        "5. Espace Schengen : espace de 29 pays européens ayant supprimé les contrôles aux frontières intérieures tout en coordonnant la surveillance de leurs frontières extérieures (agence Frontex)."
       ],
       "necessite_schema": false
     },
     {
       "numero": 2,
-      "type": "Approfondissement",
-      "titre": "La notion de dorsale europeenne",
-      "enonce": "A partir de vos connaissances, expliquez les facteurs historiques et economiques qui ont favorise l'emergence de la 'Banane bleue' comme centre de gravite de l'espace europeen.",
+      "type": "Application",
+      "titre": "Comprendre les indicateurs du vieillissement démographique européen",
+      "enonce": "Expliquez en vous appuyant sur des chiffres précis pourquoi on parle d’« hiver démographique » en Europe et quelle est la différence entre solde naturel et solde migratoire dans l’Union européenne aujourd’hui.",
       "corrige_etapes": [
-        "Definir le concept de dorsale europeenne (ou Banane bleue).",
-        "Mettre en avant les facteurs historiques : revolution industrielle, proximite des ressources en charbon et en fer.",
-        "Souligner les facteurs recents : concentration des infrastructures de transport, des sieges sociaux et des activites de haute technologie."
+        "Définition de l’hiver démographique : situation caractérisée par une fécondité très inférieure au seuil de renouvellement de 2,1 enfants/femme (~1,46 en moyenne dans l’UE, ~1,20 en Italie et ~1,16 en Espagne) et un vieillissement rapide (21,6 % de 65 ans et +, âge médian de 44,7 ans).",
+        "Solde naturel négatif : depuis 2012, les décès dépassent les naissances dans l’UE (~4,8 M de décès contre ~3,7 M de naissances en 2023, soit un solde naturel d’environ −1,1 million par an).",
+        "Rôle compensateur du solde migratoire : la légère progression démographique de l’UE (~450 M hab.) repose uniquement sur un solde migratoire positif (entrées d’immigrés et de réfugiés supérieures aux sorties)."
       ],
-      "necessite_schema": true,
-      "description_schema": "Schema cartographique simplifie de l'Europe montrant le trace courbe de la dorsale s'etendant de Londres a Milan."
+      "necessite_schema": false
     },
     {
       "numero": 3,
-      "type": "Sujet_Examen",
-      "titre": "Dissertation : Les defis demographiques de l'Europe",
-      "enonce": "Traitez le sujet suivant : 'Le vieillissement demographique et l'immigration en Europe : defis et perspectives pour le XXIe siecle'.",
+      "type": "Approfondissement",
+      "titre": "La dépendance énergétique européenne : origines naturelles et recomposition depuis 2022",
+      "enonce": "Expliquez pourquoi le milieu naturel européen engendre une vulnérabilité énergétique structurelle et comment l’Union européenne tente d’y répondre depuis la crise de 2022.",
       "corrige_etapes": [
-        "Rediger une introduction avec une accroche, la definition des termes (vieillissement, immigration), une problematique claire et l'annonce du plan.",
-        "Partie 1 : Analyser le vieillissement de la population et ses consequences sur les systemes de pensions et de sante.",
-        "Partie 2 : Examiner le role de l'immigration comme reponse economique et source de tensions geopolitiques et sociales.",
-        "Rediger une conclusion synthetique ouvrant sur la cooperation euro-africaine."
+        "Origine naturelle : Le sous-sol européen dispose de réserves très limitées en hydrocarbures (pétrole et gaz de la mer du Nord en déclin, charbon polluant en voie d’abandon), obligeant l’UE à importer la majorité de son pétrole et de son gaz naturel.",
+        "Choc géopolitique de 2022 : La guerre en Ukraine a brutalement mis fin à la dépendance au gaz russe par gazoducs (Nord Stream), provoquant une flambée des prix de l’énergie qui a pénalisé la compétitivité de l’industrie européenne (notamment allemande).",
+        "Stratégies de réponse : 1) Diversification des fournisseurs de Gaz Naturel Liquéfié (États-Unis, Norvège, Qatar, Algérie, et futurs projets ouest-africains) ; 2) Accélération massive des énergies renouvelables (éolien offshore en mer du Nord, solaire) et relance du nucléaire civil (France, Pologne, Suède) ; 3) Sobriété énergétique et plan REPowerEU."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Le dilemme migratoire de l’Union européenne face au vieillissement",
+      "enonce": "Montrez en une vingtaine de lignes en quoi l’immigration constitue à la fois une réponse partielle aux défis démographiques de l’Europe et une source de tensions politiques internes.",
+      "corrige_etapes": [
+        "Une nécessité économique et démographique : Avec la diminution prévue de plus de 35 millions d’actifs d’ici 2050, l’immigration apporte de la main-d’œuvre dans les secteurs en tension (santé, BTP, agriculture, numérique, industrie) et soutient le financement des retraites.",
+        "Des tensions politiques et sécuritaires : La hausse des arrivées irrégulières (Méditerranée centrale, route atlantique vers les Canaries) alimente la poussée des partis souverainistes, les désaccords entre pays de première entrée (Italie, Espagne, Grèce) et Europe centrale, et le renforcement des contrôles (Frontex, Pacte migration et asile 2024).",
+        "Synthèse : L’UE oscille entre politiques d’immigration choisie (attirer des travailleurs qualifiés) et durcissement des frontières extérieures, tout en cherchant des partenariats de codéveloppement avec les pays africains."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "Dissertation type BAC Sénégal : L’espace européen face à ses atouts naturels et à son défi démographique",
+      "enonce": "Sujet de dissertation (Baccalauréat L/S Sénégal) : « Si l’Europe bénéficie d’un milieu naturel remarquablement hospitalier et d’un réseau urbain puissant, son dynamisme futur est aujourd’hui mis à l’épreuve par le vieillissement démographique et la question migratoire. » Discutez cette affirmation.",
+      "corrige_etapes": [
+        "PROBLÉMATIQUE : Dans quelle mesure les atouts naturels et l’organisation territoriale dense de l’Europe suffisent-ils à compenser sa vulnérabilité énergétique et le défi majeur de son « hiver démographique » ?",
+        "INTRODUCTION RÉDIGÉE : Petit cap péninsulaire à l’extrémité occidentale de l’Eurasie, l’espace européen (environ 745 millions d’habitants dont 450 millions dans l’Union européenne à 27) s’est imposé au fil des siècles comme l’un des principaux foyers humains et économiques de la planète. Cette réussite s’est appuyée sur un milieu naturel tempéré, ouvert sur les mers et mis en valeur par un maillage urbain exceptionnellement dense. Pourtant, au XXIe siècle, ce vieux continent est confronté à des fragilités inédites : dépendance énergétique, accélération du réchauffement climatique, chute de la natalité et débats passionnés autour de l’immigration. Dès lors, comment l’Europe peut-elle préserver son dynamisme territorial et économique face aux limites de son milieu et au défi de son vieillissement démographique ? Nous étudierons d’abord les atouts et limites du cadre naturel européen, puis la puissance d’un peuplement polarisé par la dorsale européenne, avant d’analyser l’ampleur de l’hiver démographique et le dilemme migratoire contemporain.",
+        "PLAN DÉTAILLÉ — I. Un milieu naturel hospitalier mais vulnérable sur les plans énergétique et climatique : A. Des atouts physiques décisifs : climat tempéré adouci par la dérive nord-atlantique, absence de déserts, fertilité de la Grande Plaine européenne, découpage littoral ouvrant sur plusieurs mers et grands fleuves navigables (Rhin, Danube). B. Des obstacles franchis par l’aménagement (tunnels alpins comme le Saint-Gothard, canal Rhin-Main-Danube, Northern Range). C. Deux limites majeures : la dépendance structurelle aux hydrocarbures et minerais importés (crise de 2022) et un réchauffement climatique deux fois plus rapide que la moyenne mondiale (canicules, sécheresses, inondations).",
+        "PLAN DÉTAILLÉ — II. Un foyer de peuplement dense structuré par la dorsale européenne et un réseau urbain polycentrique : A. Une forte densité moyenne (~109 hab./km² dans l’UE) mais très contrastée entre le cœur rhénan/Benelux (> 350 hab./km²) et les marges nordiques ou rurales dépeuplées. B. La prépondérance de la dorsale européenne (« Banane bleue » de Londres à Milan) concentrant ~40 % de la population urbaine et ~50 % de la richesse. C. L’originalité d’un réseau urbain polycentrique dense (villes mondiales Paris et Londres, nombreuses métropoles régionales reliées par la grande vitesse) et les nouveaux dynamismes (arc méditerranéen, Europe centrale).",
+        "PLAN DÉTAILLÉ — III. L’« hiver démographique » et la question migratoire : un défi existentiel pour l’Europe : A. Un vieillissement généralisé : fécondité en chute (~1,46 dans l’UE, ~1,20 en Italie/Espagne), solde naturel négatif depuis 2012, 21,6 % de 65 ans et +, et exode des jeunes en Europe orientale. B. De lourdes conséquences socio-économiques : financement des retraites et de la santé, pénuries de main-d’œuvre, risque de perte d’influence mondiale face à l’Asie et à l’Afrique. C. L’immigration au cœur d’un dilemme : seul moteur actuel de la croissance démographique, mais source de crispations politiques et de durcissement des frontières (Schengen, Frontex, Pacte 2024).",
+        "CONCLUSION RÉDIGÉE : Au terme de cette analyse, l’espace européen apparaît comme un territoire intensément humanisé qui a su tirer un parti remarquable d’un milieu naturel clément et d’une armature urbaine polycentrique dominée par la dorsale européenne. Néanmoins, l’Europe ne peut plus se reposer sur ses acquis géographiques : sa dépendance énergétique et surtout son vieillissement démographique inédit menacent directement son modèle social et sa compétitivité. À l’heure où l’Afrique voisine connaît au contraire une croissance démographique vigoureuse, l’avenir de l’Europe dépendra de sa capacité à réussir sa transition énergétique, à soutenir la natalité et l’innovation, et à transformer la gestion des mobilités humaines en un partenariat équilibré et mutuellement bénéfique avec ses voisins du Sud."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Commentaire de tableau statistique type BAC : Contrastes démographiques au sein de l’Union européenne",
+      "enonce": "Document — Indicateurs démographiques comparés de cinq États membres de l’Union européenne et moyenne UE-27 (estimations Eurostat 2023-2024) :\n- Allemagne : Population 84,5 M | Fécondité 1,35 | Part des 65 ans et + : 22,2 % | Solde naturel : -330 000 | Solde migratoire : +660 000\n- France : Population 68,4 M | Fécondité 1,66 | Part des 65 ans et + : 21,5 % | Solde naturel : +47 000 | Solde migratoire : +180 000\n- Italie : Population 59,0 M | Fécondité 1,20 | Part des 65 ans et + : 24,3 % | Solde naturel : -280 000 | Solde migratoire : +270 000\n- Espagne : Population 48,6 M | Fécondité 1,16 | Part des 65 ans et + : 20,4 % | Solde naturel : -115 000 | Solde migratoire : +640 000\n- Bulgarie : Population 6,4 M | Fécondité 1,78 | Part des 65 ans et + : 23,8 % | Solde naturel : -44 000 | Solde migratoire : +41 000\n- Moyenne UE-27 : Population 449,2 M | Fécondité 1,46 | Part des 65 ans et + : 21,6 % | Solde naturel : -1 100 000 | Solde migratoire : +2 800 000\n\nConsignes :\n1. Calculez la croissance démographique totale (solde naturel + solde migratoire) de l’UE-27, de l’Allemagne et de l’Italie.\n2. Analysez les indicateurs de fécondité et de vieillissement : quels contrastes régionaux observez-vous au sein de l’UE ?\n3. Démontrez à l’aide des chiffres du tableau le rôle décisif du solde migratoire dans l’évolution démographique européenne et ses implications politiques.",
+      "corrige_etapes": [
+        "Étape 1 (Calculs) : Croissance totale = Solde naturel + Solde migratoire. UE-27 : -1 100 000 + 2 800 000 = +1 700 000 habitants. Allemagne : -330 000 + 660 000 = +330 000 habitants. Italie : -280 000 + 270 000 = -10 000 habitants (légère baisse démographique malgré l’immigration).",
+        "Étape 2 (Analyse de la fécondité et du vieillissement) : Aucun pays du tableau n’atteint le seuil de renouvellement des générations (2,1 enfants/femme), confirmant l’« hiver démographique » européen (moyenne UE à 1,46). Le vieillissement est partout très avancé (> 20 % de 65 ans et +), atteignant un sommet en Europe du Sud (Italie : 24,3 % de seniors et seulement 1,20 enfant/femme ; Espagne : 1,16) et en Europe de l’Est (Bulgarie : 23,8 % après des décennies d’émigration des jeunes). La France conserve un profil légèrement plus favorable grâce à ses politiques familiales : c’est le seul grand pays du tableau à garder un solde naturel positif (+47 000), bien que sa fécondité ait reculé à 1,66.",
+        "Étape 3 (Rôle décisif du solde migratoire) : Sans immigration, l’Union européenne perdrait 1,1 million d’habitants par an. C’est uniquement grâce au solde migratoire (+2,8 millions dans l’UE, dont +660 000 en Allemagne et +640 000 en Espagne) que la population européenne continue d’augmenter légèrement et que l’Allemagne ou l’Espagne évitent un recul démographique immédiat. En Italie, le solde migratoire (+270 000) ne suffit même plus tout à fait à compenser le déficit naturel (-280 000).",
+        "Étape 4 (Implications politiques et synthèse) : Ce tableau révèle le paradoxe européen : économiquement et démographiquement, l’Europe a besoin de l’immigration pour maintenir sa population active et financer ses retraites, mais cette dépendance nourrit de vifs débats politiques internes et conduit au durcissement des frontières extérieures (Frontex, Pacte sur la migration et l’asile de 2024)."
       ],
       "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "Quel courant marin rechauffe les cotes occidentales de l'Europe ?",
+      "question": "Quel est le point culminant des Alpes et de l’Union européenne ?",
       "options": [
-        "Le courant de Humboldt",
-        "La derive nord-atlantique",
-        "Le courant du Labrador",
-        "L'El Nino"
+        "Le mont Elbrouz",
+        "Le mont Blanc (4 808 m)",
+        "Le mont Etna",
+        "Le pic d’Aneto"
       ],
       "correctIndex": 1,
-      "explanation": "La derive nord-atlantique est le prolongement du Gulf Stream et joue un role majeur dans la moderation du climat en Europe occidentale."
+      "explanation": "Le mont Blanc, situé dans les Alpes à la frontière franco-italienne, culmine à 4 808 mètres (le mont Elbrouz dans le Caucase est plus haut mais hors UE)."
     },
     {
-      "question": "Comment appelle-t-on la megaregion qui concentre la puissance economique europeenne ?",
+      "question": "Quel fleuve constitue la première artère fluviale commerciale d’Europe, reliant la Suisse au port de Rotterdam ?",
       "options": [
-        "La dorsale africaine",
-        "La Banane bleue",
-        "L'arc latin",
-        "Le croissant fertile"
+        "La Seine",
+        "Le Rhin",
+        "Le Pô",
+        "La Tamise"
       ],
       "correctIndex": 1,
-      "explanation": "La Banane bleue (ou dorsale europeenne) designe le couloir d'urbanisation et de richesses allant de l'Angleterre au nord de l'Italie."
+      "explanation": "Le Rhin (1 233 km) est l’axe fluvial le plus fréquenté d’Europe et la colonne vertébrale de la dorsale européenne."
     },
     {
-      "question": "Quel est le principal defi demographique de l'Europe contemporaine ?",
+      "question": "Quel est le premier port maritime d’Europe en tonnage de marchandises ?",
       "options": [
-        "Une croissance demographique galopante",
-        "Un taux de fecondite excessivement eleve",
-        "Un vieillissement prononce de la population",
-        "Une sous-urbanisation chronique"
+        "Marseille",
+        "Rotterdam",
+        "Barcelone",
+        "Gênes"
+      ],
+      "correctIndex": 1,
+      "explanation": "Situé aux Pays-Bas à l’embouchure du Rhin et de la Meuse, Rotterdam (> 430 millions de tonnes/an) est la porte d’entrée maritime majeure du Northern Range."
+    },
+    {
+      "question": "Quelles sont les deux extrémités géographiques de la « dorsale européenne » (Banane bleue) ?",
+      "options": [
+        "De Lisbonne à Athènes",
+        "De Londres (Angleterre du Sud-Est) à Milan (Italie du Nord)",
+        "De Madrid à Varsovie",
+        "D’Oslo à Moscou"
+      ],
+      "correctIndex": 1,
+      "explanation": "La dorsale européenne s’étend de la région londonienne jusqu’à l’Italie du Nord (plaine du Pô) en passant par le Benelux, la vallée du Rhin et la Suisse."
+    },
+    {
+      "question": "Quel est le pays le plus peuplé de l’Union européenne à 27 (~84,5 millions d’habitants) ?",
+      "options": [
+        "La France",
+        "L’Italie",
+        "L’Allemagne",
+        "L’Espagne"
       ],
       "correctIndex": 2,
-      "explanation": "La baisse de la fecondite combinee a l'augmentation de l'esperance de vie conduit au vieillissement generalise de la population."
+      "explanation": "L’Allemagne est le pays le plus peuplé de l’UE (~84,5 M), devant la France (~68,4 M), l’Italie (~59 M) et l’Espagne (~48,6 M)."
     },
     {
-      "question": "Le climat mediterraneen se caracterise principalement par :",
+      "question": "Quel est l’indice synthétique de fécondité moyen dans l’Union européenne en 2023-2024 ?",
       "options": [
-        "Des hivers rigoureux et des etes tres humides",
-        "Des etes chauds et secs et des hivers doux",
-        "Une absence totale de precipitations toute l'annee",
-        "Des temperatures negatives permanentes"
+        "Environ 1,46 enfant par femme",
+        "Environ 2,15 enfants par femme",
+        "Environ 3,20 enfants par femme",
+        "Environ 0,70 enfant par femme"
       ],
-      "correctIndex": 1,
-      "explanation": "Le climat mediterraneen presente l'originalite d'un ete sec et chaud et d'un hiver doux."
+      "correctIndex": 0,
+      "explanation": "Avec environ 1,46 enfant par femme, l’UE est nettement sous le seuil de renouvellement des générations (2,1)."
     },
     {
-      "question": "Quel facteur n'explique pas la forte densite de la dorsale europeenne ?",
+      "question": "Quel âge médian caractérise aujourd’hui la population de l’Union européenne ?",
       "options": [
-        "L'anciennete de l'industrialisation",
-        "La presence de grands fleuves navigables",
-        "L'exode rural massif vers des zones desertiques",
-        "La concentration des activites tertiaires superieures"
+        "Environ 20 ans",
+        "Environ 31 ans",
+        "Environ 44,7 ans",
+        "Environ 62 ans"
       ],
       "correctIndex": 2,
-      "explanation": "La dorsale est une zone fortement urbanisee et non un espace desertique."
+      "explanation": "L’âge médian de l’UE atteint 44,7 ans (plus de la moitié des Européens ont plus de 44 ans), illustrant un vieillissement démographique profond."
+    },
+    {
+      "question": "Quelle grande région européenne souffre à la fois d’une très faible natalité et d’une forte émigration de ses jeunes travailleurs depuis 2004 ?",
+      "options": [
+        "L’Europe centrale et orientale (ex. Bulgarie, Roumanie)",
+        "Le Benelux",
+        "La Suisse et la Norvège",
+        "L’Irlande"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les pays d’Europe orientale et balkanique subissent un « double ciseau » démographique (faible fécondité + émigration vers l’Europe de l’Ouest)."
+    },
+    {
+      "question": "Quelle agence européenne est chargée de la surveillance et de la protection des frontières extérieures de l’espace Schengen ?",
+      "options": [
+        "Eurostat",
+        "Frontex",
+        "La BCE",
+        "L’OTAN"
+      ],
+      "correctIndex": 1,
+      "explanation": "Frontex (Agence européenne de garde-frontières et de garde-côtes) coordonne le contrôle des frontières extérieures terrestres et maritimes de l’UE/Schengen."
+    },
+    {
+      "question": "Lequel de ces pays est membre de l’espace Schengen sans être membre de l’Union européenne ?",
+      "options": [
+        "L’Irlande",
+        "La Suisse",
+        "Le Portugal",
+        "La Belgique"
+      ],
+      "correctIndex": 1,
+      "explanation": "La Suisse (ainsi que la Norvège, l’Islande et le Liechtenstein) fait partie de l’espace Schengen sans être membre de l’UE."
+    },
+    {
+      "question": "Quelle vulnérabilité naturelle majeure de l’Europe a été brutalement révélée par la guerre en Ukraine en 2022 ?",
+      "options": [
+        "Le manque de terres agricoles cultivables",
+        "La forte dépendance aux importations d’hydrocarbures (gaz et pétrole)",
+        "L’absence totale de ports maritimes",
+        "La présence de déserts arides couvrant le nord du continent"
+      ],
+      "correctIndex": 1,
+      "explanation": "Pauvre en réserves d’hydrocarbures, l’UE dépendait massivement du gaz russe avant 2022 et a dû diversifier en urgence ses approvisionnements en GNL et accélérer les renouvelables."
+    },
+    {
+      "question": "Quelle façade maritime européenne regroupe les grands ports du Havre, d’Anvers-Bruges, de Rotterdam et de Hambourg ?",
+      "options": [
+        "La Sun Belt",
+        "Le Northern Range",
+        "La Tornado Alley",
+        "La façade pacifique"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le Northern Range (de la Manche à la mer du Nord) est la principale façade maritime d’Europe et l’une des trois grandes façades portuaires du monde."
     }
   ],
   "fiche_memo": [
-    "L'Europe beneficie d'une grande diversite climatique grace a sa position latitudinale et a l'influence oceanique.",
-    "La dorsale europeenne (Banane bleue) concentre les populations, les activites et les richesses.",
-    "La transition demographique europeenne est achevee, marquee par un accroissement naturel faible ou negatif.",
-    "Le vieillissement demographique pose des defis economiques majeurs, notamment pour les retraites et la sante.",
-    "L'immigration constitue a la fois une reponse aux penuries de main-d'oeuvre et un sujet de debat politique sensible."
+    "Un milieu naturel clément et maritime : climat tempéré adouci par la dérive nord-atlantique, Grande Plaine européenne fertile, littoraux très découpés (Northern Range) et grands fleuves navigables (Rhin, Danube).",
+    "Deux limites majeures du milieu : forte dépendance énergétique et minière vis-à-vis de l’extérieur (révélée en 2022) et réchauffement climatique deux fois plus rapide que la moyenne mondiale (canicules, inondations).",
+    "Un foyer de peuplement dense : ~745 M d’habitants sur le continent dont ~450 M dans l’UE-27 (~109 hab./km²), mais fortement polarisé autour de la dorsale européenne (« Banane bleue » de Londres à Milan).",
+    "Un modèle urbain polycentrique : taux d’urbanisation ~75 %, deux villes mondiales (Londres, Paris) et un réseau équilibré de métropoles aux centres historiques denses reliés par la grande vitesse.",
+    "L’« hiver démographique » : fécondité très basse (~1,46 dans l’UE, < 1,25 en Italie/Espagne), solde naturel négatif depuis 2012 (−1,1 M/an), 21,6 % de 65 ans et +, âge médian 44,7 ans.",
+    "Conséquences du vieillissement : pression sur les systèmes de retraite et de santé, pénuries de main-d’œuvre et dépeuplement accéléré de l’Europe orientale (double ciseau faible natalité + émigration).",
+    "Dilemme migratoire : le solde migratoire positif (+2,8 M/an) est le seul moteur démographique actuel de l’UE, mais suscite de vives tensions politiques (Schengen, Frontex, Pacte migration et asile 2024)."
   ],
   "lexique": [
     {
-      "terme": "Dorsale europeenne",
-      "definition": "Axe economique et demographique majeur en Europe, souvent appele 'Banane bleue', s'etendant de Londres a Milan."
+      "terme": "Dérive nord-atlantique",
+      "definition": "Courant marin chaud, prolongement du Gulf Stream, qui adoucit durablement le climat de l’Europe occidentale et septentrionale."
     },
     {
-      "terme": "Transition demographique",
-      "definition": "Passage d'un regime demographique traditionnel (forte natalite et forte mortalite) a un regime moderne (faible natalite et faible mortalite)."
+      "terme": "Dorsale européenne (Banane bleue)",
+      "definition": "Grand corridor mégalopolitain en arc s’étirant de Londres à Milan via le Benelux et le Rhin, concentrant l’essentiel de la population urbaine et de la richesse européenne (Roger Brunet)."
     },
     {
-      "terme": "Vieillissement demographique",
-      "definition": "Augmentation de la proportion des personnes agees au sein d'une population, liee a la baisse de la fecondite et a la hausse de l'esperance de vie."
+      "terme": "Northern Range",
+      "definition": "Principale façade maritime européenne s’étendant du Havre à Hambourg (incluant Rotterdam et Anvers-Bruges), interface majeure entre l’Europe et le système-monde."
     },
     {
-      "terme": "Continentalite",
-      "definition": "Caractere d'un climat influence par l'eloignement des oceanes, se traduisant par des hivers rigoureux et des etes chauds."
+      "terme": "Réseau urbain polycentrique",
+      "definition": "Organisation urbaine équilibrée composée de nombreuses métropoles complémentaires de tailles variées, sans écrasement par une seule capitale continentale."
     },
     {
-      "terme": "Flux migratoire",
-      "definition": "Deplacement de populations d'un territoire vers un autre pour des raisons economiques, politiques ou environnementales."
+      "terme": "Hiver démographique",
+      "definition": "Situation caractérisée par une fécondité durablement très inférieure au seuil de renouvellement (2,1 enfants/femme), entraînant un solde naturel négatif et un vieillissement rapide."
+    },
+    {
+      "terme": "Solde naturel",
+      "definition": "Différence entre le nombre de naissances et le nombre de décès sur un territoire au cours d’une année ; il est négatif dans l’UE depuis 2012."
+    },
+    {
+      "terme": "Solde migratoire",
+      "definition": "Différence entre le nombre de personnes entrant sur un territoire (immigrants) et le nombre de personnes qui le quittent (émigrants)."
+    },
+    {
+      "terme": "Espace Schengen",
+      "definition": "Espace regroupant 29 pays européens ayant aboli les contrôles systématiques à leurs frontières intérieures et mutualisé la surveillance de leurs frontières extérieures."
+    },
+    {
+      "terme": "Frontex",
+      "definition": "Agence européenne de garde-frontières et de garde-côtes chargée d’appuyer les États membres dans le contrôle des frontières extérieures de l’espace Schengen."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Climat",
+      "front": "Pourquoi l’Europe de l’Ouest a-t-elle des hivers beaucoup plus doux que le Canada à la même latitude ?",
+      "back": "Grâce à la dérive nord-atlantique (prolongement du Gulf Stream) et aux vents d’ouest océaniques qui réchauffent et humidifient la façade atlantique européenne."
+    },
+    {
+      "tag": "Territoires",
+      "front": "Qu’est-ce que la dorsale européenne (« Banane bleue ») ?",
+      "back": "L’arc mégalopolitain allant de Londres à Milan via le Benelux et la vallée du Rhin, concentrant ~40 % de la population urbaine et ~50 % de la richesse européenne sur < 20 % du territoire."
+    },
+    {
+      "tag": "Chiffres UE",
+      "front": "Quels sont la population, la fécondité et l’âge médian de l’Union européenne (27) ?",
+      "back": "Population : ~450 millions d’habitants ; fécondité : ~1,46 enfant/femme ; âge médian : 44,7 ans (avec 21,6 % de 65 ans et +)."
+    },
+    {
+      "tag": "Démographie",
+      "front": "Pourquoi la population de l’UE continue-t-elle légèrement d’augmenter malgré un solde naturel négatif (−1,1 M/an) ?",
+      "back": "Uniquement grâce à un solde migratoire positif (~+2,8 M/an) qui compense l’excédent des décès sur les naissances."
+    },
+    {
+      "tag": "Énergie",
+      "front": "Quelle est la principale faiblesse du milieu naturel européen sur le plan économique ?",
+      "back": "Sa pauvreté en hydrocarbures et minerais critiques, qui crée une forte dépendance aux importations énergétiques (brutalement exposée lors de la crise de 2022)."
+    },
+    {
+      "tag": "Institutions",
+      "front": "Quelle est la différence entre l’Union européenne (27) et l’espace Schengen (29) ?",
+      "back": "L’UE est une union politique et économique de 27 États ; l’espace Schengen est une zone de libre circulation sans contrôle aux frontières intérieures incluant des pays hors UE (Suisse, Norvège) mais pas l’Irlande ni Chypre."
     }
   ],
   "metadata_future": {
     "wolof_pret": false
-  },
-  "partie": "Programme officiel",
-  "resume_court": "Etude approfondie de l'espace europeen a travers la diversite de ses milieux naturels, la polarisation de sa population autour de la dorsale europeenne et les defis poses par le vieillissement demographique et l'immigration."
+  }
 }

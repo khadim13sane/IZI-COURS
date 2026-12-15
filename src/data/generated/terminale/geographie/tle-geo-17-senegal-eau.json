@@ -6,77 +6,140 @@
   "numero_chapitre": 17,
   "titre_chapitre": "Le Sénégal : la question de l’eau",
   "duree_heures": 4,
+  "partie": "Partie VI — L’Afrique et le Sénégal",
+  "resume_court": "Analyse géographique et stratégique de la maîtrise de l’eau au Sénégal : inventaire des ressources de surface (fleuves Sénégal, Gambie, Casamance, lac de Guiers) et souterraines (Maestrichtien, Continental Terminal), rôle des grands aménagements transfrontaliers (OMVS : Diama, Manantali ; OMVG : Sambangalou), sécurisation de l’alimentation de Dakar (KMS3, usine de dessalement des Mamelles) et défis environnementaux (salinisation, fluor, inondations, changement climatique).",
   "objectifs_pedagogiques": [
-    "Inventorier les ressources en eau de surface et souterraines du Sénégal",
-    "Expliquer le rôle stratégique des grands aménagements hydrauliques (OMVS, OMVG)",
-    "Analyser les défis majeurs liés à la maîtrise de l'eau (alimentation de Dakar, irrigation, salinisation et inondations)"
+    "Inventorier et localiser les ressources en eau de surface et les grands systèmes aquifères souterrains du Sénégal.",
+    "Expliquer le rôle économique, agricole et énergétique des grands aménagements hydrauliques transfrontaliers (OMVS et OMVG).",
+    "Analyser les solutions techniques et institutionnelles déployées pour approvisionner en eau potable le triangle Dakar-Thiès-Mbour (KMS3, dessalement des Mamelles) et le monde rural (OFOR).",
+    "Évaluer les défis majeurs liés à l’eau au Sénégal : irrigation et souveraineté alimentaire, salinisation des terres, qualité physico-chimique (fluor, nitrates) et inondations urbaines récurrentes.",
+    "Traiter avec précision un sujet de dissertation ou de commentaire de document sur la maîtrise de l’eau au BAC Sénégal."
   ],
   "prerequis": [
-    "Connaissance du relief et du climat du Sénégal (saisons sèche et des pluies)",
-    "Notions de base sur le développement durable et la gestion des ressources naturelles"
+    "Connaissance des domaines climatiques et du relief plat du Sénégal (Chapitre 16).",
+    "Notions d’hydrologie de base (bassin versant, crue, étiage, nappe phréatique, aquifère captif).",
+    "Notions sur l’aménagement du territoire et le développement durable."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Quel est le principal réservoir d’eau douce de surface du Sénégal, alimenté par le fleuve Sénégal via le canal de la Taouey ?",
+      "options": [
+        "Le lac Rose (Retba)",
+        "Le lac de Guiers",
+        "Le lac Tamna",
+        "Le bolong du Saloum"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le lac de Guiers, au nord du pays, est la plus grande réserve d’eau douce de surface du Sénégal et fournit une part décisive de l’eau potable de Dakar et de l’irrigation agricole."
+    },
+    {
+      "question": "Quel barrage de l’OMVS, situé près de l’embouchure du fleuve Sénégal, a été construit principalement pour empêcher la remontée de la langue salée ?",
+      "options": [
+        "Le barrage de Manantali",
+        "Le barrage de Diama",
+        "Le barrage de Sambangalou",
+        "Le barrage de Félou"
+      ],
+      "correctIndex": 1,
+      "explanation": "Mis en service en 1986, le barrage anti-sel de Diama bloque la remontée des eaux marines dans la basse vallée du fleuve Sénégal et maintient le niveau du lac de Guiers."
+    },
+    {
+      "question": "Quelle immense nappe souterraine profonde couvre la majeure partie du sous-sol sénégalais et alimente de nombreux forages ruraux et urbains ?",
+      "options": [
+        "La nappe du Maestrichtien",
+        "La nappe de l’Atlas",
+        "La nappe du Hoggar",
+        "La nappe du Cerrado"
+      ],
+      "correctIndex": 0,
+      "explanation": "L’aquifère profond du Maestrichtien (entre 100 et 450 m de profondeur) constitue la principale réserve stratégique d’eau souterraine du Sénégal."
+    }
   ],
   "sections": [
     {
-      "titre": "1. Un potentiel hydrique contrasté entre surface et sous-sol",
+      "titre": "1. Un potentiel hydrique réel mais inégalement réparti entre surface et sous-sol",
       "explication_complete": [
-        "Le Sénégal dispose d'un réseau hydrographique relativement dense mais fortement marqué par l'aridité climatique dans la partie nord et par le rythme saisonnier des précipitations. Les fleuves principaux, à savoir le Sénégal, la Gambie et la Casamance, prennent leur source dans le massif du Fouta-Djalon en Guinée, château d'eau de l'Afrique de l'Ouest. Ces cours d'eau traversent le territoire national en orientant leurs flux vers l'océan Atlantique, jouant un rôle vital dans les écosystèmes et les activités socio-économiques.",
-        "Le fleuve Sénégal, long de plus de 1 700 kilomètres, constitue une artère fluviale majeure. Son régime naturel était autrefois caractérisé par des crues estivales et des étiages sévères en saison sèche. Le lac de Guiers, principal réservoir d'eau douce de surface du pays, est alimenté par ce fleuve à travers le canal de Taouey. En Casamance, le fleuve éponyme forme un estuaire profond soumis fortement à l'influence marine, ce qui favorise la remontée de la langue saline.",
-        "Parallèlement aux eaux de surface, le Sénégal possède d'importantes ressources en eau souterraine contenues dans des aquifères profonds. Le système aquifère du Maestrichtien, vaste nappe captive s'étendant sur une grande partie du territoire, représente la principale réserve stratégique pour l'alimentation en eau potable des zones rurales et de certaines agglomérations urbaines du bassin arachidier. Le Mio-Pliocène et le Continental Terminal complètent ce dispositif hydrogéologique, bien que ces nappes phréatiques soient vulnérables aux pollutions anthropiques."
+        "Contrairement à une idée reçue liée à sa position sahélienne, le Sénégal ne manque pas globalement d’eau : son potentiel renouvelable est estimé à plus de 38 milliards de m³ par an, dont une faible fraction seulement est mobilisée. Le problème fondamental est celui de la répartition spatiale et temporelle : les pluies se concentrent sur 2 à 5 mois d’hivernage selon un gradient Nord-Sud strict, tandis que la demande explose à l’Ouest (triangle Dakar-Thiès-Mbour et Touba) où les ressources locales sont les plus limitées.",
+        "Les eaux de surface s’organisent autour de trois grands bassins fluviaux pérennes qui prennent tous leur source dans le massif guinéen du Fouta-Djalon (« château d’eau de l’Afrique de l’Ouest ») ou en haute Casamance. Au nord, le fleuve Sénégal (1 750 km, formé par la confluence du Bafing et du Bakoye à Bafoulabé au Mali) sert de frontière avec la Mauritanie sur plus de 800 km et alimente, via le canal de la Taouey près de Richard-Toll, le lac de Guiers (environ 300 km², 600 millions de m³ de capacité), véritable château d’eau naturel du pays. À l’est et au sud-est, le fleuve Gambie (1 150 km) traverse Kédougou et Tambacounda avant d’entrer en Gambie. Au sud, le fleuve Casamance (350 km) et le système du Sine-Saloum forment de profonds estuaires envahis par les marées marines.",
+        "Le Sénégal dispose en outre d’un remarquable capital d’eaux souterraines logé dans le bassin sédimentaire sénégalo-mauritanien, structuré en quatre grands systèmes aquifères. En surface, les nappes phréatiques du Quaternaire (notamment la nappe des sables des Niayes et de Thiaroye) alimentent le maraîchage mais sont très vulnérables aux pollutions (nitrates) et à l’intrusion saline. À profondeur intermédiaire se trouvent les nappes du Continental Terminal et de l’Oligo-Miocène (en Casamance et au centre-est), ainsi que la nappe du Paléocène (surtout exploitée autour de Sébikotane et Pout pour Dakar et Thiès).",
+        "Enfin, en profondeur (entre 100 et 450 mètres), l’aquifère captif du Maestrichtien s’étend sur près des quatre cinquièmes du territoire national et renferme des centaines de milliards de m³ d’eau. Il alimente la grande majorité des forages ruraux du Ferlo et du Bassin arachidier ainsi que des villes comme Touba, Diourbel et Kaolack. Toutefois, dans le centre-ouest (bassin arachidier : Fatick, Kaolack, Diourbel), ses eaux présentent souvent une salinité élevée et des teneurs excessives en fluor (responsables de la fluorose dentaire et osseuse), nécessitant des unités de défluoruration ou des transferts d’eau douce de surface."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "La répartition inégale de la ressource",
-          "contenu": "La disponibilité en eau au Sénégal obéit à un gradient nord-sud strict. Les régions méridionales (Ziguinchor, Kolda, Sédhiou) bénéficient d'une pluviométrie abondante et de ressources de surface pérennes, tandis que le Nord (Matam, Saint-Louis) et le Centre (Bassin arachidier) souffrent d'un déficit hydrique chronique nécessitant le recours intensif aux forages profonds."
-        },
-        {
-          "type": "EXEMPLE_RESOLU",
-          "titre": "Calcul du volume utile du lac de Guiers",
-          "contenu": "Le lac de Guiers dispose d'une superficie moyenne de 300 kilomètres carrés et d'un volume utile exploitable estimé à environ 600 millions de mètres cubes d'eau douce. Ce réservoir naturel est indispensable pour sécuriser l'approvisionnement de la presqu'île du Cap-Vert via les usines de traitement de Keur Momar Sarr."
-        }
-      ],
-      "formules": [
-        "Bilan hydrique = Précipitations (P) - Évapotranspiration potentielle (ETP) ± Variation des stocks"
-      ]
-    },
-    {
-      "titre": "2. La géopolitique de l'eau : le rôle structurant de l'OMVS et de l'OMVG",
-      "explication_complete": [
-        "Face aux aléas climatiques et à la nécessité de valoriser le potentiel agricole et énergétique, les États riverains du bassin du fleuve Sénégal ont opté pour une gestion solidaire et intégrée. C'est dans cette perspective qu'a été créée en 1972 l'Organisation pour la Mise en Valeur du fleuve Sénégal (OMVS), regroupant le Mali, la Mauritanie, le Sénégal et, ultérieurement, la Guinée. L'OMVS repose sur un principe novateur : la propriété commune et indivise des ouvrages d'infrastructure par les États membres.",
-        "Les réalisations phares de l'OMVS comprennent le barrage de Diama, situé en aval près de l'embouchure, et le barrage de Manantali, érigé en amont sur le fleuve Bafing au Mali. Le barrage de Diama a pour fonction principale de stopper la remontée de la langue saline en saison sèche, de retenir l'eau douce pour l'irrigation et de permettre le remplissage du lac de Guiers et du delta. Le barrage de Manantali régularise les débits du fleuve, soutient les étiages, permet la production d'hydroélectricité et facilite la navigation fluviale.",
-        "Dans la même dynamique de coopération sous-régionale, l'Organisation pour la Mise en Valeur du fleuve Gambie (OMVG), qui associe le Sénégal, la Gambie, la Guinée et la Guinée-Bissau, vise à exploiter de manière rationnelle les bassins de la Gambie, du Koliba-Corubal et du Kayanga-Géba. Les projets hydroélectriques et d'interconnexion électrique portés par l'OMVG renforcent la sécurité énergétique et favorisent l'intégration économique régionale."
-      ],
-      "encadres": [
-        {
-          "type": "METHODE",
-          "titre": "Analyser un projet d'aménagement hydraulique",
-          "contenu": "Pour traiter un sujet portant sur l'OMVS ou l'OMVG, il convient de structurer l'analyse selon trois axes : les motivations géographiques et économiques (crise de la sécheresse des années 1970), les réalisations techniques (barrages, réseaux électriques) et les impacts socio-environnementaux (conflits d'usage, modification des écosystèmes deltaïques, prolifération de plantes aquatiques)."
+          "titre": "Les quatre grands aquifères souterrains du Sénégal",
+          "contenu": "1. Quaternaire (superficiel : Niayes, Thiaroye — vulnérable aux nitrates et au sel) ; 2. Continental Terminal / Mio-Pliocène (profondeur moyenne, Casamance et Est) ; 3. Paléocène / Éocène (calcaires de Sébikotane-Pout, approvisionnement de Dakar/Thiès) ; 4. Maestrichtien (nappe profonde géante, colonne vertébrale de l’hydraulique rurale)."
         },
         {
           "type": "ATTENTION",
-          "titre": "Les impacts écologiques des barrages",
-          "contenu": "Si les barrages de Diama et Manantali ont permis d'accroître les surfaces irriguées et de sécuriser l'eau potable, ils ont également entraîné des perturbations écologiques majeures : destruction des frayères traditionnelles de poissons, blocage des sédiments, et prolifération de plantes envahissantes comme la typha et la jacinthe d'eau."
+          "titre": "Distinguer disponibilité globale et stress hydrique local",
+          "contenu": "Le Sénégal dispose de ressources globales importantes (fleuves Sénégal et Gambie, Maestrichtien), mais subit un stress hydrique local aigu dans le triangle Dakar-Thiès-Mbour, à Touba et dans le Bassin arachidier en raison de la concentration démographique et de la salinisation."
         }
       ],
       "formules": []
     },
     {
-      "titre": "3. Les défis majeurs de la maîtrise de l'eau au Sénégal",
+      "titre": "2. Les grands aménagements hydrauliques transfrontaliers : OMVS et OMVG",
       "explication_complete": [
-        "La question de l'eau au Sénégal se pose aujourd'hui avec acuité en raison de la pression démographique, de l'urbanisation galopante et des mutations climatiques. Le premier défi réside dans l'alimentation en eau potable de la métropole dakaroise. Concentrant plus de vingt pour cent de la population nationale et l'essentiel des activités industrielles, la région de Dakar dépend des transferts d'eau massifs réalisés depuis le lac de Guiers (projets KMS 1, KMS 2 et KMS 3) et des champs captants du littoral (Ivol, Pout), exposant la capitale à des risques de rupture en cas de panne technique ou de pollution accidentelle.",
-        "Le deuxième défi concerne le secteur agricole et la souveraineté alimentaire. La mise en valeur des vallées fluviales par la maîtrise de l'eau a permis le développement de la riziculture dans la vallée du fleuve Sénégal. Cependant, la cherté des intrants, l'entretien des infrastructures hydro-agricoles et la concurrence pour l'accès à la terre entre agriculteurs et éleveurs constituent des sources de tensions permanentes. L'irrigation localisée et la petite irrigation villageoise s'avèrent indispensables pour optimiser la ressource.",
-        "Enfin, le Sénégal fait face à des fléaux environnementaux redoutables : la salinisation des terres dans les zones estuariennes (Saloum et Basse-Casamance), qui stérilise de vastes superficies arables, et les inondations récurrentes dans la banlieue dakaroise et dans certains centres urbains de l'intérieur (Kaolack, Saint-Louis). Ces inondations résultent de la conjonction d'une pluviométrie parfois intense, de l'urbanisation anarchique des zones humides et d'un drainage défaillant, posant avec force la question de l'aménagement durable du territoire."
+        "Face aux sécheresses dramatiques des années 1970-1980 au Sahel, les États riverains ont fait le choix exemplaire de la coopération hydro-diplomatique. Créée en 1972 par le Sénégal, le Mali et la Mauritanie (rejoints par la Guinée en 2006), l’Organisation pour la Mise en Valeur du fleuve Sénégal (OMVS) est reconnue dans le monde entier comme un modèle de gestion concertée d’un bassin transfrontalier : les grands ouvrages y sont la propriété commune et indivisible des États membres.",
+        "L’OMVS a réalisé deux ouvrages majeurs complémentaires. Le barrage de Diama (mis en service en 1986, à 27 km en amont de Saint-Louis) est un barrage anti-sel qui bloque définitivement la remontée des eaux marines en saison sèche, constitue une réserve d’eau douce pour l’irrigation de la basse vallée et du delta, et assure le remplissage optimal du lac de Guiers. Le barrage hydroélectrique et régulateur de Manantali (mis en service en 1988 sur le Bafing au Mali, centrale électrique inaugurée en 2002, puissance 200 MW) stocke plus de 11 milliards de m³ d’eau : il régularise le débit du fleuve toute l’année (permettant deux récoltes agricoles par an, notamment le riz et la canne à sucre à Richard-Toll via la CSS), produit une électricité décarbonée partagée entre les trois pays et rend potentiellement navigable le fleuve jusqu’au Mali.",
+        "L’OMVS a ensuite poursuivi son programme énergétique avec les centrales au fil de l’eau de Félou (60 MW, 2013) et de Gouina (140 MW, 2022) au Mali, tout en préparant de nouveaux aménagements en amont (Koukoutamba en Guinée). Côté agricole, la SAED (Société nationale d’Aménagement et d’Exploitation des terres du Delta du fleuve Sénégal) a permis d’étendre les périmètres irrigués dans la vallée (Podor, Dagana, Matam), faisant de cette région le fer de lance de la riziculture nationale, même si des effets secondaires écologiques sont apparus : prolifération d’une plante aquatique envahissante (le typha), développement de la bilharziose et réduction des crues naturelles de décrue.",
+        "Sur le modèle de l’OMVS, l’Organisation pour la Mise en Valeur du fleuve Gambie (OMVG, créée en 1978, regroupant Sénégal, Gambie, Guinée et Guinée-Bissau) développe un vaste programme énergétique et hydraulique. Elle a mis en service un réseau d’interconnexion électrique haute tension de 1 677 km reliant les quatre pays (alimenté notamment par le barrage de Kaléta en Guinée) et construit le barrage hydroélectrique et multifonctionnel de Sambangalou (128 MW, près de Kédougou), appelé à renforcer l’électrification du Sénégal oriental, sécuriser l’irrigation et limiter la salinisation dans le bassin de la Gambie."
+      ],
+      "encadres": [
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Complémentarité Diama / Manantali (OMVS)",
+          "contenu": "Diama (aval, Sénégal-Mauritanie) stoppe l’eau salée et relève le plan d’eau pour le lac de Guiers et le delta ; Manantali (amont, Mali) stocke l’eau de la crue, régularise le débit en saison sèche pour l’irrigation de la vallée et produit de l’électricité (200 MW) distribuée vers Dakar, Bamako et Nouakchott."
+        },
+        {
+          "type": "METHODE",
+          "titre": "Présenter un bilan nuancé des grands barrages au BAC",
+          "contenu": "Toujours équilibrer les acquis (double culture irriguée, eau potable pour Dakar via le lac de Guiers, hydroélectricité, paix hydro-diplomatique) et les effets induits à corriger (invasion du typha, maladies hydriques comme la bilharziose, recul de l’agriculture traditionnelle de décrue, coût élevé de l’entretien des périmètres)."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "3. Sécuriser l’eau potable de Dakar et du monde rural : KMS3, dessalement et transferts",
+      "explication_complete": [
+        "L’approvisionnement en eau potable de la région de Dakar et de la Petite Côte constitue l’un des défis techniques les plus stratégiques du Sénégal. Alors que les nappes locales de la presqu’île du Cap-Vert et de Sébikotane sont surexploitées et menacées par le biseau salé, Dakar dépend à plus de 65-70 % des transferts d’eau de surface provenant du lac de Guiers, situé à plus de 250 km au nord. Cette eau est traitée dans les usines de Ngnith et surtout de Keur Momar Sarr (KMS1, KMS2 et la grande usine KMS3).",
+        "Inaugurée en 2021, l’usine de traitement d’eau potable de Keur Momar Sarr 3 (KMS3) a représenté une avancée majeure : d’une capacité de 200 000 m³/jour (soit un apport supplémentaire massif pour plus de 2 millions d’habitants), elle a considérablement résorbé les pénuries chroniques dans la banlieue dakaroise (Pikine, Guédiawaye, Keur Massar), à Thiès et sur la Petite Côte (Mbour, Saly, Diamniadio). La gestion de l’hydraulique urbaine repose sur un partenariat public-privé entre la SONES (Société Nationale des Eaux du Sénégal, propriétaire du patrimoine et chargée des investissements) et SEN’EAU (fermier exploitant le réseau depuis 2020).",
+        "Pour diversifier les sources d’approvisionnement face à la croissance démographique de Dakar (4 millions d’habitants) et sécuriser le système en cas de panne sur les conduites du lac de Guiers, le Sénégal a lancé la construction de l’usine de dessalement d’eau de mer des Mamelles à Dakar (financée avec la coopération japonaise JICA), d’une capacité initiale de 50 000 m³/jour extensible à 100 000 m³/jour. En parallèle, des projets structurants d’autoroutes de l’eau — visant à transférer massivement l’eau douce du lac de Guiers vers Touba, le Bassin arachidier et Dakar — sont inscrits au cœur des priorités nationales.",
+        "En milieu rural, où vit encore la moitié de la population sénégalaise, la réforme de l’hydraulique rurale a conduit à la création de l’OFOR (Office des Forages Ruraux) et à la délégation de gestion à des opérateurs professionnels (en remplacement des anciens comités de gestion ASUFOR), ainsi qu’au programme PUDC (Programme d’Urgence de Développement Communautaire). Si le taux d’accès à l’eau potable atteint près de 98 % en milieu urbain et dépasse 85-90 % en milieu rural (grâce aux châteaux d’eau, forages motorisés et bornes-fontaines), des disparités subsistent en matière de continuité du service, de tarification rurale et de qualité de l’eau dans le Bassin arachidier."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "La salinisation des sols et des eaux",
-          "contenu": "La baisse chronique de la pluviométrie combinée aux prélèvements excessifs et à l'impact des barrages en amont favorise l'intrusion saline dans les nappes phréatiques côtières et les terres basses (tanneaux), rendant l'eau impropre à la consommation et à l'agriculture."
+          "titre": "Les acteurs institutionnels clés de l’eau au Sénégal",
+          "contenu": "SONES (patrimoine et investissements urbains) | SEN’EAU (exploitation et distribution urbaine) | ONAS (assainissement et gestion des eaux usées/pluviales) | OFOR (hydraulique rurale et forages) | SAED (aménagement hydro-agricole de la vallée du fleuve Sénégal) | DGPRE (planification et gestion globale des ressources en eau)."
         },
         {
           "type": "EXEMPLE_RESOLU",
-          "titre": "Le système des grands transferts d'eau vers Dakar",
-          "contenu": "Pour répondre à la demande croissante de la région de Dakar, l'État du Sénégal a réalisé l'usine de Keur Momar Sarr 3 (KMS 3), acheminant l'eau traitée du lac de Guiers sur plus de 200 kilomètres à travers de grands isoconduits, sécurisant ainsi l'approvisionnement de millions de citadins."
+          "titre": "Deux infrastructures emblématiques pour Dakar : KMS3 et Mamelles",
+          "contenu": "KMS3 (200 000 m³/jour depuis le lac de Guiers, 2021) a renforcé l’adduction vers Dakar, Diamniadio, Thiès et Mbour. L’usine de dessalement des Mamelles (50 000 à 100 000 m³/jour) diversifie l’alimentation en exploitant l’océan Atlantique, malgré un coût énergétique plus élevé à maîtriser par les renouvelables."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "4. Défis agricoles, environnementaux et urbains : vers une gestion intégrée de l’eau",
+      "explication_complete": [
+        "Au-delà de l’eau potable, la maîtrise de l’eau est la clé de la souveraineté alimentaire du Sénégal. Aujourd’hui encore, plus de 90 % des surfaces cultivées dépendent des pluies aléatoires de l’hivernage, exposant les paysans aux sécheresses et obligeant le pays à importer d’importantes quantités de riz, de blé et d’oignons. Le potentiel de terres irrigables est estimé à plus de 350 000 hectares (vallée du fleuve Sénégal, Anambé en Casamance, Niayes, vallée de la Gambie), dont moins de la moitié est effectivement aménagée. Le développement de la petite irrigation (goutte-à-goutte solaire dans les Niayes et les fermes communautaires), les bassins de rétention et les digues anti-sel en Casamance constituent des leviers essentiels.",
+        "Deuxième défi majeur : la dégradation de la qualité des eaux et des terres. En Basse-Casamance et dans le Sine-Saloum, la combinaison du déficit pluviométrique passé, de la topographie très plate et de la hausse du niveau marin provoque une remontée de la langue salée et l’extension des tannes, détruisant des milliers d’hectares de rizières traditionnelles. Dans les Niayes et à Thiaroye, les nappes peu profondes subissent la pollution par les nitrates (engrais agricoles et assainissement autonome défaillant) et la menace d’intrusion marine liée au pompage excessif. Dans la vallée du fleuve, la prolifération du typha obstrue les canaux d’irrigation, même si des projets innovants commencent à valoriser cette plante en biomasse énergétique (charbon écologique) et en matériau de construction.",
+        "Troisième défi paradoxal : les inondations urbaines récurrentes. Alors que le pays souffre de déficit hydrique une grande partie de l’année, les pluies intenses de l’hivernage provoquent chaque année des inondations catastrophiques dans la banlieue dakaroise (Pikine, Guédiawaye, Keur Massar, Rufisque), à Touba, Kaolack et Saint-Louis. Elles résultent de l’urbanisation anarchique dans d’anciennes zones humides et bas-fonds (les niayes urbaines) lors des années sèches 1970-1990, de la remontée de la nappe phréatique de Thiaroye et de l’insuffisance des réseaux de drainage pluvial gérés par l’ONAS. Malgré le Plan Décennal de Gestion des Inondations (PDGI) et la construction de bassins de rétention et de collecteurs, l’intensification des pluies extrêmes liées au changement climatique rend l’adaptation urgente.",
+        "Face à ces enjeux interdépendants, le Sénégal s’oriente vers une Gestion Intégrée des Ressources en Eau (GIRE). Cette approche vise à arbitrer durablement entre les usages concurrents (eau potable, agriculture irriguée, élevage, industrie/mines et préservation des écosystèmes comme le Parc national des oiseaux du Djoudj), à protéger les berges du lac de Guiers contre l’agriculture intensive polluante, à réutiliser les eaux usées traitées pour le maraîchage périurbain et à intégrer la contrainte climatique dans tous les plans d’urbanisme."
+      ],
+      "encadres": [
+        {
+          "type": "ATTENTION",
+          "titre": "Expliquer le paradoxe sécheresse / inondations au Sénégal",
+          "contenu": "Les inondations de Dakar (Keur Massar, Pikine) ou de Touba ne signifient pas qu’il pleut trop à l’échelle annuelle : elles traduisent l’installation d’habitats dans des cuvettes naturelles (anciennes zones inondables asséchées pendant les sécheresses des années 1970-80), la remontée des nappes et le déficit de drainage pluvial face à des pluies courtes mais très violentes."
+        },
+        {
+          "type": "METHODE",
+          "titre": "Penser la question de l’eau sous quatre angles au BAC",
+          "contenu": "1. Eau ressource (potentiel de surface et nappes) ; 2. Eau aménagée (OMVS, OMVG, KMS3, Mamelles, irrigation) ; 3. Eau menace (inondations urbaines, salinisation, maladies hydriques) ; 4. Eau gouvernée (GIRE, conflits d’usages, coopération régionale)."
         }
       ],
       "formules": []
@@ -86,160 +149,295 @@
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Inventaire et caractérisation des ressources hydriques",
-      "enonce": "Distinguez les eaux de surface des eaux souterraines au Sénégal en citant pour chacune deux exemples précis et en expliquant leur rôle respectif dans l'économie nationale.",
+      "titre": "Identifier les ouvrages et institutions de l’eau au Sénégal",
+      "enonce": "Précisez la localisation et le rôle exact de chacun des cinq éléments suivants : (1) Barrage de Diama ; (2) Usine de KMS3 ; (3) Nappe du Maestrichtien ; (4) Usine des Mamelles ; (5) ONAS.",
       "corrige_etapes": [
-        "Étape 1 : Définir les eaux de surface au Sénégal, en citant le fleuve Sénégal et le lac de Guiers.",
-        "Étape 2 : Expliquer leur rôle économique : irrigation agricole dans la vallée, alimentation en eau potable de Dakar via le canal de Taouey.",
-        "Étape 3 : Définir les eaux souterraines en mettant en avant le système aquifère du Maestrichtien.",
-        "Étape 4 : Préciser le rôle des eaux souterraines : alimentation des forages ruraux dans le Bassin arachidier et sécurité d'approvisionnement en période de sécheresse."
+        "1. Barrage de Diama : situé sur le bas fleuve Sénégal (27 km en amont de Saint-Louis, ouvrage OMVS), il empêche la remontée de l’eau salée marine, permet l’irrigation du delta et assure le remplissage du lac de Guiers.",
+        "2. Usine de KMS3 : station de traitement d’eau potable de Keur Momar Sarr 3 (bordure du lac de Guiers, capacité 200 000 m³/jour, inaugurée en 2021), sécurisant l’alimentation en eau de Dakar, Diamniadio, Thiès et Mbour.",
+        "3. Nappe du Maestrichtien : immense aquifère souterrain profond (100-450 m) couvrant près de 80 % du Sénégal, principale ressource pour les forages ruraux et les villes de l’intérieur (Touba, Diourbel, Kaolack).",
+        "4. Usine des Mamelles : station de dessalement d’eau de mer implantée à Dakar (50 000 à 100 000 m³/jour), destinée à diversifier et sécuriser l’approvisionnement en eau potable de la capitale.",
+        "5. ONAS : Office National de l’Assainissement du Sénégal, chargé de la collecte, du traitement des eaux usées et du drainage des eaux pluviales pour lutter contre les inondations urbaines."
       ],
       "necessite_schema": false
     },
     {
       "numero": 2,
-      "type": "Approfondissement",
-      "titre": "Le rôle géopolitique et socio-économique de l'OMVS",
-      "enonce": "Analysez l'impact des barrages de Diama et de Manantali sur l'économie du Sénégal, en mettant en balance les avantages acquis et les contraintes environnementales générées.",
+      "type": "Application",
+      "titre": "Comparer l’OMVS et l’OMVG",
+      "enonce": "Présentez les points communs et les spécificités de l’OMVS et de l’OMVG (États membres, principaux ouvrages, objectifs économiques et géopolitiques).",
       "corrige_etapes": [
-        "Étape 1 : Présenter l'OMVS (1972) et ses objectifs fondamentaux (souveraineté alimentaire, énergie, navigation).",
-        "Étape 2 : Analyser les avantages économiques : maîtrise de l'eau pour l'agriculture irriguée, production d'hydroélectricité, régulation des débits.",
-        "Étape 3 : Mettre en évidence les contraintes et impacts négatifs : prolifération des plantes aquatiques (typha), perturbation des écosystèmes deltaïques et risques sanitaires (bilharziose)."
+        "1. Points communs : deux organismes transfrontaliers ouest-africains de gestion concertée de bassins fluviaux nés dans le Fouta-Djalon, fondés sur la solidarité régionale, la copropriété des ouvrages et des objectifs multiples (hydroélectricité, irrigation, lutte anti-sel, intégration régionale).",
+        "2. Spécificités de l’OMVS (créée en 1972) : regroupe Sénégal, Mali, Mauritanie et Guinée autour du fleuve Sénégal ; ouvrages opérationnels majeurs déjà anciens et structurants (Diama, Manantali 200 MW, Félou 60 MW, Gouina 140 MW) ; rôle vital pour le lac de Guiers et l’eau potable de Dakar.",
+        "3. Spécificités de l’OMVG (créée en 1978) : regroupe Sénégal, Gambie, Guinée et Guinée-Bissau autour du fleuve Gambie (plus Kayanga-Géba et Koliba-Corubal) ; ouvrages plus récents axés sur l’interconnexion électrique régionale (1 677 km), Kaléta et le barrage de Sambangalou (128 MW) près de Kédougou."
       ],
       "necessite_schema": false
     },
     {
       "numero": 3,
-      "type": "Sujet_Examen",
-      "titre": "Dissertation géographique : Les défis de l'eau à Dakar et dans le bassin arachidier",
-      "enonce": "Traitez le sujet suivant : 'La maîtrise de l'eau au Sénégal : entre impératifs d'approvisionnement des grands centres urbains et défis de la durabilité agricole.' Rédigez une introduction complète, élaborez deux axes argumentés et proposez une conclusion synthétique.",
+      "type": "Approfondissement",
+      "titre": "Analyser la vulnérabilité hydrique de l’agglomération dakaroise",
+      "enonce": "Expliquez pourquoi l’alimentation en eau potable de la région de Dakar repose sur un système complexe et vulnérable, puis présentez les stratégies mises en place pour la sécuriser durablement.",
       "corrige_etapes": [
-        "Étape 1 : Rédiger l'introduction : amorce géographique sur la vulnérabilité climatique du Sénégal, définition des termes (maîtrise de l'eau, approvisionnement urbain, durabilité), problématique sur la conciliation entre besoins croissants et préservation de la ressource, et annonce du plan.",
-        "Étape 2 : Développer l'axe 1 (L'approvisionnement des métropoles et la valorisation agricole) : rôle de KMS 1, 2 et 3, exploitation du lac de Guiers, aménagement de la vallée du fleuve Sénégal.",
-        "Étape 3 : Développer l'axe 2 (Les défis de la durabilité et les menaces environnementales) : salinisation, inondations urbaines, surexploitation des nappes phréatiques, conflits d'usage.",
-        "Étape 4 : Rédiger la conclusion : bilan synthétique des enjeux et ouverture sur la coopération transfrontalière et la gestion intégrée des ressources en eau (GIRE)."
+        "Étape 1 — Vulnérabilité structurelle : Dakar concentre plus de 4 millions d’habitants sur une presqu’île exiguë (547 km²) dont les nappes locales sont surexploitées, polluées (Thiaroye) ou menacées par l’intrusion saline. La capitale dépend à ~70 % de l’eau du lac de Guiers acheminée sur plus de 250 km par de grandes conduites (risque de rupture technique, coût de pompage, pression écologique sur le lac).",
+        "Étape 2 — Diversification de l’offre : augmentation de la capacité de transfert et traitement (KMS3 : +200 000 m³/jour), construction de l’usine de dessalement d’eau de mer des Mamelles (source indépendante des pluies et du lac), renforcement des champs captants de Tassette et Pout.",
+        "Étape 3 — Gestion de la demande et protection : réduction des fuites sur le réseau urbain (rendement réseau SEN’EAU/SONES), protection du lac de Guiers contre l’eutrophisation agricole et tarification sociale progressive."
       ],
       "necessite_schema": false
     },
     {
       "numero": 4,
-      "type": "Application",
-      "titre": "Étude graphique de la répartition de la ressource",
-      "enonce": "À partir des données géographiques du pays, décrivez la répartition spatiale de la pluviométrie et des ressources en eau et expliquez les contraintes que cela impose aux politiques d'aménagement du territoire.",
+      "type": "Approfondissement",
+      "titre": "Les problèmes environnementaux liés à l’eau : salinisation, typha et inondations",
+      "enonce": "Expliquez l’origine et les conséquences socio-économiques de trois fléaux liés à l’eau au Sénégal : (a) la salinisation des terres en Casamance et au Saloum ; (b) la prolifération du typha dans la vallée du fleuve ; (c) les inondations dans la banlieue de Dakar.",
       "corrige_etapes": [
-        "Étape 1 : Caractériser le gradient pluviométrique décroissant du Sud vers le Nord.",
-        "Étape 2 : Montrer la concentration des cours d'eau pérennes au Sud et à l'Ouest contre la dépendance aux eaux souterraines au Centre et au Nord.",
-        "Étape 3 : Conclure sur la nécessité des grands transferts d'eau et des politiques de forages profonds."
+        "(a) Salinisation des terres (Casamance / Sine-Saloum) : causée par la faiblesse des pentes, les épisodes de déficit pluviométrique et la montée du niveau de la mer favorisant la remontée saline dans les estuaires ; elle transforme d’anciennes rizières fertiles en tannes stériles, menaçant la sécurité alimentaire locale (réponse : digues anti-sel et reboisement de mangroves).",
+        "(b) Prolifération du typha (vallée du fleuve Sénégal et lac de Guiers) : favorisée par la permanence de l’eau douce depuis le barrage de Diama et les rejets d’engrais agricoles ; le typha obstrue les canaux d’irrigation, gêne la pêche, accroît l’évapotranspiration et abrite les vecteurs de la bilharziose (réponse : faucardage mécanique et valorisation en charbon vert / isolant).",
+        "(c) Inondations en banlieue dakaroise (Pikine, Guédiawaye, Keur Massar) : causées par l’urbanisation spontanée des cuvettes des niayes, la remontée de la nappe de Thiaroye et des pluies extrêmes mal drainées ; elles entraînent destructions d’habitations, déplacements de familles, maladies hydriques et coûts publics élevés."
       ],
-      "necessite_schema": true,
-      "description_schema": "Schéma cartographique schématique du Sénégal montrant le gradient pluviométrique nord-sud, la position des fleuves Sénégal, Gambie, Casamance, ainsi que les grands axes de transfert d'eau vers la presqu'île du Cap-Vert."
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "Dissertation type BAC : La maîtrise de l’eau, enjeu vital pour le développement du Sénégal",
+      "enonce": "Sujet de dissertation (BAC Sénégal) : « La maîtrise de l’eau est-elle la clé principale du développement économique, social et environnemental du Sénégal ? » Rédigez une introduction, un plan détaillé et une conclusion.",
+      "corrige_etapes": [
+        "Introduction rédigée : Pays sahélien ouvert sur l’océan Atlantique et peuplé de 18,1 millions d’habitants (RGPH-5, 2023), le Sénégal entretient un rapport vital et paradoxal avec l’eau. Doté d’un potentiel hydrique important grâce aux fleuves Sénégal, Gambie et Casamance ainsi qu’à la grande nappe du Maestrichtien, il est pourtant confronté à de fortes disparités régionales, à la dépendance de son agriculture envers un hivernage aléatoire, aux défis d’approvisionnement de Dakar et à des inondations urbaines récurrentes. Dès lors, dans quelle mesure la maîtrise intégrée de l’eau constitue-t-elle un levier décisif du développement durable du Sénégal ? Nous analyserons d’abord les atouts et aménagements déjà réalisés autour de cette ressource, puis les contraintes techniques, sociales et environnementales qui subsistent, avant d’examiner les stratégies d’avenir pour une gestion souveraine et durable.",
+        "I. Un potentiel hydrique valorisé par des aménagements majeurs au service du développement : (A) Des ressources diversifiées (bassins fluviaux pérennes nés au Fouta-Djalon, lac de Guiers, nappes du Maestrichtien, du Paléocène et des Niayes). (B) La réussite de la coopération hydraulique régionale : l’OMVS (Diama anti-sel, Manantali 200 MW, Félou, Gouina) permettant la double culture irriguée dans la vallée du fleuve et l’hydroélectricité, prolongée par l’OMVG (Sambangalou, interconnexion électrique). (C) Les progrès notables dans l’accès à l’eau potable : usine KMS3 (200 000 m³/j) pour Dakar-Thiès-Mbour, projet de dessalement des Mamelles, forages ruraux de l’OFOR et du PUDC.",
+        "II. Des contraintes persistantes et des paradoxes hydriques qui freinent l’émergence : (A) Un déséquilibre géographique aigu entre l’Ouest surpeuplé (Dakar dépendant à ~70 % du lac de Guiers à 250 km) et les ressources du Nord et du Sud, doublé de problèmes de qualité (fluor et sel dans le Bassin arachidier, nitrates à Thiaroye). (B) Une agriculture encore trop dépendante des pluies (> 90 % des surfaces cultivées) malgré un potentiel de 350 000 ha irrigables, compromettant la souveraineté alimentaire. (C) Des menaces environnementales et urbaines aggravées par le changement climatique : salinisation des rizières de Casamance et du Saloum, invasion du typha et inondations chroniques de Dakar, Touba et Saint-Louis.",
+        "III. Vers une Gestion Intégrée des Ressources en Eau (GIRE) pour un développement durable : (A) Accélérer les grands transferts d’eau (« autoroutes de l’eau » du lac de Guiers vers Touba et le Bassin arachidier) et le dessalement adossé aux énergies renouvelables. (B) Généraliser l’irrigation efficiente (goutte-à-goutte solaire, aménagements SAED/Anambé, digues anti-sel en Casamance) pour atteindre l’autosuffisance alimentaire et fixer les jeunes ruraux. (C) Concilier urbanisme et hydrologie (assainissement pluvial ONAS, interdiction de bâtir dans les bas-fonds, réutilisation des eaux usées traitées et protection du lac de Guiers et du Djoudj).",
+        "Conclusion rédigée : Indispensable à la santé publique, à la souveraineté alimentaire, à l’énergie hydroélectrique et à l’équilibre des villes, la maîtrise de l’eau est bien une condition sine qua non du développement du Sénégal. Si le pays a déjà accompli des réalisations remarquables — de l’OMVS à KMS3 —, les défis de la croissance démographique, de la salinisation et des inondations imposent désormais de passer d’une logique d’urgence à une véritable gestion intégrée et sobre de la ressource. En articulant grands ouvrages régionaux, transferts internes et adaptation climatique, l’eau peut devenir le socle durable de la prospérité sénégalaise."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Commentaire de document statistique type BAC : L’alimentation en eau potable de la région de Dakar",
+      "enonce": "Document : Évolution schématique de la capacité de production d’eau potable pour l’axe Dakar – Thiès – Mbour (sources : SONES / Ministère de l’Hydraulique, données arrondies).\n- Année 2010 : Production totale ~310 000 m³/j (dont Lac de Guiers : 165 000 m³/j ; Nappes souterraines : 145 000 m³/j ; Dessalement : 0)\n- Année 2022 (après mise en service de KMS3) : Production totale ~560 000 m³/j (dont Lac de Guiers : 395 000 m³/j ; Nappes souterraines : 165 000 m³/j ; Dessalement : 0)\n- Horizon 2026-2027 (avec usine des Mamelles phase 1) : Production totale ~620 000 m³/j (dont Lac de Guiers : 395 000 m³/j ; Nappes souterraines : 175 000 m³/j ; Dessalement Mamelles : 50 000 m³/j)\n\nConsignes :\n1. Présentez le document et calculez le taux d’accroissement global (en %) de la capacité totale de production entre 2010 et l’horizon 2026-2027.\n2. Calculez la part (en %) du lac de Guiers dans la production totale en 2010, en 2022 et à l’horizon 2026-2027, puis commentez cette évolution.\n3. Expliquez l’intérêt stratégique du recours au dessalement d’eau de mer (Mamelles) tout en soulignant les limites ou précautions qu’il implique.",
+      "corrige_etapes": [
+        "1. Présentation et taux d’accroissement : Le document présente l’évolution de la capacité journalière de production d’eau potable (en m³/j) et de son mix de sources pour l’axe Dakar-Thiès-Mbour entre 2010 et 2026-2027 (sources SONES). Taux d’accroissement 2010 -> 2026-2027 = [(620 000 - 310 000) / 310 000] x 100 = +100 % (doublement exact de la capacité en une quinzaine d’années, pour répondre à la forte croissance urbaine de Dakar, Diamniadio, Thiès et Mbour).",
+        "2. Part du lac de Guiers : En 2010 = (165 000 / 310 000) x 100 = 53,2 %. En 2022 = (395 000 / 560 000) x 100 = 70,5 %. En 2026-2027 = (395 000 / 620 000) x 100 = 63,7 %. Commentaire : la mise en service de KMS3 en 2021 a fait bondir la dépendance de Dakar vis-à-vis du lac de Guiers (plus de 70 % en 2022), tandis que les nappes locales plafonnent faute de renouvellement suffisant. L’arrivée du dessalement ramène cette dépendance à 63,7 %.",
+        "3. Intérêt et limites du dessalement (Mamelles) : Intérêt stratégique majeur : il sécurise Dakar par une ressource inépuisable (océan Atlantique), indépendante des aléas pluviométriques sahéliens et des pannes éventuelles sur les conduites de 250 km venant du nord. Limites / précautions : technologie coûteuse en investissement et très énergivore (d’où l’intérêt d’un mix électrique moins cher/renouvelable), coût de revient du m³ plus élevé pouvant peser sur les tarifs, et gestion écologique rigoureuse des rejets de saumure en mer."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "Quel est le principal réservoir d'eau douce de surface situé dans le nord du Sénégal ?",
+      "question": "Dans quel massif montagneux les fleuves Sénégal et Gambie prennent-ils leur source ?",
       "options": [
-        "Le lac Rose",
-        "Le lac de Guiers",
-        "Le lac Retba",
-        "Le lac Tanganyika"
+        "Le massif du Hoggar",
+        "Le Fouta-Djalon en Guinée",
+        "Le massif de l’Aïr",
+        "Le plateau de Jos"
       ],
       "correctIndex": 1,
-      "explanation": "Le lac de Guiers, alimenté par le fleuve Sénégal via le canal de Taouey, constitue le principal réservoir naturel d'eau douce de surface du pays."
+      "explanation": "Le Fouta-Djalon (Guinée) est le « château d’eau de l’Afrique de l’Ouest », où naissent les fleuves Sénégal, Gambie et Niger."
     },
     {
-      "question": "En quelle année a été créée l'Organisation pour la Mise en Valeur du fleuve Sénégal (OMVS) ?",
+      "question": "Quel canal relie le fleuve Sénégal au lac de Guiers près de Richard-Toll ?",
       "options": [
-        "1960",
-        "1972",
-        "1985",
-        "1994"
+        "Le canal du Cayor",
+        "Le canal de la Taouey",
+        "Le canal de Suez",
+        "Le canal de Diama"
       ],
       "correctIndex": 1,
-      "explanation": "L'OMVS a été instituée le 11 mars 1972 par le Mali, la Mauritanie et le Sénégal, rejoints plus tard par la Guinée."
+      "explanation": "Le canal de la Taouey (aménagé et rectifié) assure le remplissage du lac de Guiers à partir du fleuve Sénégal."
     },
     {
-      "question": "Quelle est la fonction principale du barrage de Diama sur le fleuve Sénégal ?",
+      "question": "Quels sont les quatre États membres actuels de l’OMVS ?",
       "options": [
-        "Produire de l'électricité à grande échelle",
-        "Empêcher la remontée de la langue saline et stocker l'eau douce",
-        "Assurer la navigation maritime internationale",
-        "Traiter les eaux usées industrielles"
+        "Sénégal, Gambie, Guinée, Guinée-Bissau",
+        "Sénégal, Mali, Mauritanie, Guinée",
+        "Sénégal, Mali, Niger, Burkina Faso",
+        "Sénégal, Côte d’Ivoire, Ghana, Togo"
       ],
       "correctIndex": 1,
-      "explanation": "Le barrage de Diama, situé en aval, sert principalement de verrou anti-sel pour protéger les terres irriguées et faciliter le remplissage du lac de Guiers."
+      "explanation": "Fondée en 1972 par le Sénégal, le Mali et la Mauritanie, l’OMVS a accueilli la Guinée en 2006."
     },
     {
-      "question": "Quel système aquifère profond constitue la nappe captive la plus importante du Sénégal ?",
+      "question": "Dans quel pays se situe le grand barrage hydroélectrique et régulateur de Manantali (200 MW) ?",
       "options": [
-        "Le Continental Terminal",
-        "Le Maestrichtien",
-        "Le Mio-Pliocène",
-        "Le Quaternaire infrabasaltique"
+        "Au Sénégal",
+        "En Mauritanie",
+        "Au Mali",
+        "En Gambie"
       ],
-      "correctIndex": 1,
-      "explanation": "Le Maestrichtien est la principale nappe captive profonde du Sénégal, essentielle pour l'alimentation en eau de nombreux forages à travers le pays."
+      "correctIndex": 2,
+      "explanation": "Le barrage de Manantali est construit sur le Bafing (principal affluent du fleuve Sénégal) au Mali, mais est copropriété des États de l’OMVS."
     },
     {
-      "question": "Quel projet majeur d'adduction d'eau a permis d'acheminer l'eau du lac de Guiers vers Dakar sur plus de 200 km ?",
+      "question": "Quelle est la capacité journalière de production de l’usine d’eau potable de Keur Momar Sarr 3 (KMS3), inaugurée en 2021 ?",
       "options": [
-        "Le projet OMVS-Delta",
-        "Les projets Keur Momar Sarr (KMS 1, 2, 3)",
-        "Le plan décennal de lutte contre les inondations",
-        "Le canal de Cayor"
+        "20 000 m³/jour",
+        "50 000 m³/jour",
+        "200 000 m³/jour",
+        "1 000 000 m³/jour"
       ],
-      "correctIndex": 1,
-      "explanation": "Les usines de traitement et de pompage de Keur Momar Sarr (KMS), notamment KMS 3, constituent l'épine dorsale de l'alimentation en eau potable de Dakar."
+      "correctIndex": 2,
+      "explanation": "KMS3 produit 200 000 m³ d’eau potable par jour à partir du lac de Guiers pour l’axe Dakar-Thiès-Mbour."
     },
     {
-      "question": "Quel phénomène environnemental touche particulièrement les estuaires du Saloum et de la Casamance ?",
+      "question": "Quel ouvrage majeur de l’OMVG est construit près de Kédougou sur le fleuve Gambie ?",
       "options": [
-        "L'eutrophisation des sols",
-        "La salinisation des terres et des eaux",
-        "L'orpaillage clandestin",
-        "La désertification éolienne"
+        "Le barrage de Diama",
+        "Le barrage de Sambangalou",
+        "Le barrage de Gouina",
+        "Le barrage de Kandadji"
       ],
       "correctIndex": 1,
-      "explanation": "La salinisation liée au déficit pluviométrique et à la remontée marine stérilise de vastes superficies dans les estuaires sénégalais."
+      "explanation": "Le barrage de Sambangalou (128 MW) est le grand ouvrage hydroélectrique et agricole de l’OMVG sur le fleuve Gambie."
+    },
+    {
+      "question": "Quel problème sanitaire affecte certaines eaux souterraines du Maestrichtien dans le Bassin arachidier (Diourbel, Fatick, Kaolack) ?",
+      "options": [
+        "La présence excessive de fluor et de sel",
+        "Le gel hivernal des conduites",
+        "La pollution radioactive",
+        "L’absence totale de minéraux"
+      ],
+      "correctIndex": 0,
+      "explanation": "Dans le centre-ouest du Sénégal, la nappe du Maestrichtien présente souvent des teneurs élevées en fluor (cause de fluorose) et en sels dissous."
+    },
+    {
+      "question": "Quelle plante aquatique envahissante prolifère dans la vallée du fleuve Sénégal et le lac de Guiers depuis la construction du barrage de Diama ?",
+      "options": [
+        "Le baobab",
+        "Le typha",
+        "Le filao",
+        "Le palmier rônier"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le typha (Typha australis) prolifère dans les eaux douces permanentes et obstrue les canaux, mais commence à être valorisé en biomasse énergétique."
+    },
+    {
+      "question": "Quel organisme public sénégalais est chargé de la gestion du patrimoine de l’hydraulique rurale (forages) ?",
+      "options": [
+        "ONAS",
+        "OFOR",
+        "SAED",
+        "ANSD"
+      ],
+      "correctIndex": 1,
+      "explanation": "L’OFOR (Office des Forages Ruraux) supervise les infrastructures d’eau potable en milieu rural au Sénégal."
+    },
+    {
+      "question": "Quelle usine implantée à Dakar permet de produire de l’eau potable à partir de l’océan Atlantique ?",
+      "options": [
+        "L’usine de Ngnith",
+        "L’usine de dessalement des Mamelles",
+        "La centrale de Félou",
+        "La station de Richard-Toll"
+      ],
+      "correctIndex": 1,
+      "explanation": "L’usine de dessalement des Mamelles (50 000 à 100 000 m³/j) diversifie l’alimentation en eau potable de Dakar."
+    },
+    {
+      "question": "Quelle est la cause principale des inondations récurrentes dans la banlieue de Dakar (Pikine, Guédiawaye, Keur Massar) ?",
+      "options": [
+        "La fonte des glaciers",
+        "L’urbanisation des bas-fonds (niayes), la remontée de la nappe de Thiaroye et le déficit de drainage pluvial",
+        "La rupture du barrage de Manantali",
+        "Les tsunamis dans l’océan Atlantique"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les habitations construites dans d’anciennes cuvettes humides lors des sécheresses des années 1970-80 subissent la remontée de la nappe et des pluies intenses mal évacuées."
+    },
+    {
+      "question": "Que signifie le sigle GIRE dans les politiques modernes de l’eau ?",
+      "options": [
+        "Gestion Industrielle des Rivières Équatoriales",
+        "Gestion Intégrée des Ressources en Eau",
+        "Groupe International des Réseaux Électriques",
+        "Gestion Informatisée des Récoltes d’Été"
+      ],
+      "correctIndex": 1,
+      "explanation": "La GIRE coordonne durablement tous les usages de l’eau (potable, agriculture, industrie, écosystèmes) à l’échelle des bassins."
     }
   ],
   "fiche_memo": [
-    "Le potentiel hydrique du Sénégal combine des eaux de surface (fleuves Sénégal, Gambie, Casamance et lac de Guiers) et de vastes nappes souterraines (Maestrichtien).",
-    "L'OMVS (1972) regroupe le Mali, la Mauritanie, le Sénégal et la Guinée autour de la gestion solidaire des infrastructures (barrages de Diama et Manantali).",
-    "Le barrage de Diama bloque la langue saline et sécurise l'irrigation, tandis que Manantali régule les débits et produit de l'hydroélectricité.",
-    "L'alimentation en eau de Dakar repose massivement sur les transferts d'eau du lac de Guiers à travers les complexes de Keur Momar Sarr (KMS).",
-    "Les défis majeurs incluent la maîtrise de l'irrigation agricole, la lutte contre la salinisation des estuaires et la gestion des inondations urbaines.",
-    "La mise en œuvre de la Gestion Intégrée des Ressources en Eau (GIRE) est indispensable pour concilier développement socio-économique et durabilité environnementale."
+    "Potentiel hydrique global important (> 38 Md m³/an) mais très inégalement réparti dans le temps (hivernage court) et l’espace (gradient Nord-Sud vs forte demande à l’Ouest).",
+    "Eaux de surface : trois bassins principaux (fleuves Sénégal, Gambie, Casamance) et le lac de Guiers, réservoir stratégique alimenté via le canal de la Taouey.",
+    "Eaux souterraines : quatre aquifères majeurs, dont le Maestrichtien (nappe profonde couvrant ~80 % du pays) et les nappes superficielles des Niayes/Thiaroye.",
+    "OMVS (Sénégal, Mali, Mauritanie, Guinée) : modèle mondial de coopération ; barrage anti-sel de Diama (1986), barrage hydroélectrique/régulateur de Manantali (200 MW), centrales de Félou et Gouina.",
+    "OMVG (Sénégal, Gambie, Guinée, Guinée-Bissau) : réseau d’interconnexion électrique (1 677 km) et barrage multifonctionnel de Sambangalou (128 MW) près de Kédougou.",
+    "Alimentation de Dakar (~70 % venue du lac de Guiers à 250 km) : renforcée par KMS3 (200 000 m³/j, 2021) et diversifiée par l’usine de dessalement d’eau de mer des Mamelles.",
+    "Acteurs institutionnels : SONES et SEN’EAU (eau urbaine), OFOR (hydraulique rurale), ONAS (assainissement/pluvial), SAED (irrigation vallée du fleuve).",
+    "Défis majeurs : étendre l’irrigation (> 90 % d’agriculture encore pluviale), contrer la salinisation (Casamance/Saloum), traiter le fluor (Bassin arachidier), valoriser le typha et résoudre les inondations urbaines."
   ],
   "lexique": [
     {
-      "terme": "Aquifère",
-      "definition": "Formation géologique perméable comportant une zone saturée en eau souterraine, permettant l'écoulement et le captage de cette eau."
+      "terme": "Aquifère captif",
+      "definition": "Nappe d’eau souterraine profonde emprisonnée sous une couche géologique imperméable (exemple : la nappe du Maestrichtien au Sénégal)."
     },
     {
-      "terme": "Langue saline",
-      "definition": "Avancée d'eau de mer salée dans l'estuaire ou le lit d'un fleuve en période d'étiage ou de déficit de débit fluvial."
+      "terme": "Biseau salé",
+      "definition": "Infiltration souterraine d’eau de mer dans les nappes côtières d’eau douce, aggravée par le pompage excessif (menace sur Dakar et les Niayes)."
     },
     {
-      "terme": "Nappe captive",
-      "definition": "Nappe d'eau souterraine totalement isolée de la surface par une couche imperméable, l'eau y étant généralement sous pression."
-    },
-    {
-      "terme": "OMVS",
-      "definition": "Organisation pour la Mise en Valeur du fleuve Sénégal, cadre de coopération interétatique fondé en 1972."
+      "terme": "Dessalement",
+      "definition": "Procédé industriel (souvent par osmose inverse) transformant l’eau de mer en eau potable, appliqué à l’usine des Mamelles à Dakar."
     },
     {
       "terme": "Étiage",
-      "definition": "Période de l'année où le débit d'un cours d'eau ou le niveau d'une nappe atteint son niveau minimal."
+      "definition": "Niveau le plus bas atteint par un cours d’eau au cours de l’année (en fin de saison sèche au Sénégal avant la régularisation par les barrages)."
+    },
+    {
+      "terme": "GIRE",
+      "definition": "Gestion Intégrée des Ressources en Eau : approche durable coordonnant tous les usages humains et écologiques de l’eau à l’échelle des bassins."
+    },
+    {
+      "terme": "KMS3",
+      "definition": "Troisième usine de traitement d’eau potable de Keur Momar Sarr (200 000 m³/jour, lac de Guiers), inaugurée en 2021 pour approvisionner l’axe Dakar-Thiès-Mbour."
+    },
+    {
+      "terme": "Maestrichtien",
+      "definition": "Vaste nappe aquifère profonde (100 à 450 m) couvrant la majeure partie du Sénégal et alimentant la plupart des forages ruraux."
+    },
+    {
+      "terme": "OMVS / OMVG",
+      "definition": "Organisations interétatiques chargées de la mise en valeur concertée des bassins des fleuves Sénégal (OMVS) et Gambie (OMVG)."
     },
     {
       "terme": "Typha",
-      "definition": "Plante aquatique envahissante proliférant dans le delta du fleuve Sénégal à la suite de la régulation des débits par les barrages."
+      "definition": "Plante aquatique envahissante proliférant dans le fleuve Sénégal et le lac de Guiers depuis la stabilisation de l’eau douce, aujourd’hui partiellement valorisée en biomasse."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "OMVS",
+      "front": "Quels sont les deux barrages complémentaires historiques de l’OMVS et leurs rôles ?",
+      "back": "Diama (1986, Sénégal/Mauritanie) bloque la remontée saline et alimente le lac de Guiers ; Manantali (1988, Mali) régularise le débit du fleuve pour l’irrigation et produit 200 MW d’électricité."
+    },
+    {
+      "tag": "Dakar",
+      "front": "D’où provient l’essentiel de l’eau potable de Dakar et quelles sont les deux grandes infrastructures récentes ?",
+      "back": "Près de 65 à 70 % vient du lac de Guiers (à 250 km) via l’usine KMS3 (200 000 m³/j, 2021), complétée par l’usine de dessalement d’eau de mer des Mamelles (50 000 à 100 000 m³/j)."
+    },
+    {
+      "tag": "Aquifères",
+      "front": "Quelle est la plus grande nappe souterraine du Sénégal et quelle contrainte présente-t-elle au centre-ouest ?",
+      "back": "La nappe profonde du Maestrichtien (~80 % du territoire). Dans le Bassin arachidier (Diourbel, Fatick, Kaolack), elle présente souvent des teneurs excessives en fluor et en sel."
+    },
+    {
+      "tag": "OMVG",
+      "front": "Quelles sont les réalisations phares de l’OMVG pour le Sénégal et ses voisins ?",
+      "back": "Un réseau d’interconnexion électrique haute tension de 1 677 km reliant Sénégal, Gambie, Guinée et Guinée-Bissau, et le barrage de Sambangalou (128 MW) près de Kédougou."
+    },
+    {
+      "tag": "Environnement",
+      "front": "Citez trois défis environnementaux majeurs liés à l’eau au Sénégal.",
+      "back": "1. La salinisation des terres (tannes en Casamance et Saloum) ; 2. La prolifération du typha dans la vallée du fleuve ; 3. Les inondations urbaines (Pikine, Keur Massar, Touba, Saint-Louis)."
+    },
+    {
+      "tag": "Institutions",
+      "front": "Quel est le rôle respectif de SONES, SEN’EAU, OFOR et ONAS ?",
+      "back": "SONES (patrimoine eau urbaine), SEN’EAU (distribution eau urbaine), OFOR (forages et eau rurale) et ONAS (assainissement et drainage pluvial)."
     }
   ],
   "metadata_future": {
     "wolof_pret": false
-  },
-  "partie": "Programme officiel",
-  "resume_court": "Étude approfondie des ressources en eau du Sénégal, des grands aménagements hydrauliques régionaux (OMVS, OMVG) et des défis liés à l'alimentation de Dakar, à l'irrigation et à la préservation de l'environnement."
+  }
 }

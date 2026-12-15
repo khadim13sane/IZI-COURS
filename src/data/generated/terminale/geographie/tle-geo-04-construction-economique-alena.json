@@ -6,63 +6,140 @@
   "numero_chapitre": 4,
   "titre_chapitre": "La construction de l’espace économique nord-américain",
   "duree_heures": 4,
+  "partie": "Partie II — L’espace nord-américain",
+  "resume_court": "Analyse de l’intégration économique continentale en Amérique du Nord : passage de l’ALENA (1994) à l’ACEUM/USMCA (2020), complémentarités productives et chaînes de valeur transfrontalières (maquiladoras, nearshoring), profonde asymétrie en faveur des États-Unis et limites sociales, migratoires et géopolitiques d’une simple zone de libre-échange.",
   "objectifs_pedagogiques": [
-    "Présenter les objectifs et le fonctionnement de l’ALENA devenu AEUMC",
-    "Expliquer les complémentarités économiques entre les trois partenaires",
-    "Analyser les limites et les asymétries de cet espace régional"
+    "Retracer les étapes et les objectifs de la construction économique nord-américaine, de l’ALENA (1994) à l’ACEUM/USMCA (2020).",
+    "Distinguer rigoureusement la zone de libre-échange nord-américaine du modèle d’intégration approfondie de l’Union européenne.",
+    "Expliquer les complémentarités économiques, énergétiques et industrielles entre les États-Unis, le Canada et le Mexique (maquiladoras, chaînes de valeur, nearshoring).",
+    "Évaluer le bilan contrasté de l’intégration : essor des échanges et compétitivité continentale versus asymétries, dépendances et tensions frontalières.",
+    "Mobiliser des données statistiques et des exemples précis dans une dissertation ou un commentaire de document type Baccalauréat."
   ],
   "prerequis": [
-    "Notions de mondialisation et de régionalisation",
-    "Géo-économie des États-Unis, du Canada et du Mexique",
-    "Théories du libre-échange et du protectionnisme"
+    "Notions de libre-échange, de protectionnisme et de régionalisation dans la mondialisation.",
+    "Connaissance des atouts naturels et démographiques des États-Unis, du Canada et du Mexique.",
+    "Connaissance des degrés d’intégration économique (zone de libre-échange, union douanière, marché commun, union économique et monétaire)."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "En quelle année l’ALENA (Accord de Libre-Échange Nord-Américain) est-il entré en vigueur, puis par quel accord a-t-il été remplacé en 2020 ?",
+      "options": [
+        "1957, remplacé par le MERCOSUR",
+        "1994, remplacé par l’ACEUM (USMCA / AEUMC)",
+        "1989, remplacé par l’OMC",
+        "2001, remplacé par la ZLECAf"
+      ],
+      "correctIndex": 1,
+      "explanation": "Entré en vigueur le 1er janvier 1994, l’ALENA a été renégocié et remplacé le 1er juillet 2020 par l’ACEUM (Accord Canada–États-Unis–Mexique, ou USMCA en anglais / AEUMC)."
+    },
+    {
+      "question": "Quelle est la nature institutionnelle exacte de l’espace économique nord-américain (ACEUM) ?",
+      "options": [
+        "Une union économique et monétaire dotée d’une monnaie unique",
+        "Une union politique fédérale avec un parlement commun",
+        "Une zone de libre-échange sans tarif extérieur commun ni libre circulation des travailleurs",
+        "Une simple alliance militaire"
+      ],
+      "correctIndex": 2,
+      "explanation": "Contrairement à l’Union européenne, l’ACEUM est strictement une zone de libre-échange : pas de monnaie unique, pas de politique commerciale extérieure commune, pas de libre circulation des personnes."
+    },
+    {
+      "question": "Comment appelle-t-on les usines d’assemblage situées au nord du Mexique qui importent des pièces américaines sans droits de douane pour réexporter des produits finis vers les États-Unis ?",
+      "options": [
+        "Les technopôles",
+        "Les maquiladoras",
+        "Les kolkhozes",
+        "Les edge cities"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les maquiladoras (situées notamment à Tijuana, Ciudad Juárez, Reynosa ou Monterrey) sont au cœur de la division continentale du travail entre les États-Unis et le Mexique."
+    }
   ],
   "sections": [
     {
-      "titre": "1. De l'ALENA à l'AEUMC : genèse et cadre institutionnel d'un grand marché",
+      "titre": "I. De l’ALENA (1994) à l’ACEUM/USMCA (2020) : genèse et nature d’un bloc régional",
       "explication_complete": [
-        "La construction de l'espace économique nord-américain trouve son aboutissement institutionnel majeur dans la signature de l'Accord de Libre-Échange Nord-Américain entré en vigueur le 1er janvier 1994. Regroupant les États-Unis, le Canada et le Mexique, cet accord vise à éliminer progressivement les barrières douanières et non tarifaires sur les marchandises et les services entre les trois pays membres. L'objectif originel était de créer la plus grande zone de libre-échange au monde pour dynamiser la compétitivité globale du bloc face à l'Union européenne et aux économies asiatiques.",
-        "Face aux mutations géopolitiques et économiques du XXIe siècle, ainsi qu'aux critiques formulées à l'égard de ses impacts sociaux et industriels, l'ALENA a fait l'objet d'une renégociation majeure sous l'impulsion de l'administration américaine. Cela a conduit à la signature de l'Accord États-Unis-Mexique-Canada, entré en vigueur en juillet 2020. L'AEUMC renforce les exigences en matière de règles d'origine notamment pour l'industrie automobile, intègre des dispositions plus strictes sur le droit du travail et l'environnement, et modernise le cadre réglementaire pour englober l'économie numérique."
+        "La construction de l’espace économique nord-américain s’inscrit dans la grande vague de régionalisation des échanges de la fin du XXe siècle. Initiée dès 1965 par le Pacte automobile américano-canadien, puis élargie en 1989 par l’Accord de libre-échange entre les États-Unis et le Canada (ALE), l’intégration franchit une étape historique avec l’entrée en vigueur de l’Accord de Libre-Échange Nord-Américain (ALENA / NAFTA) le 1er janvier 1994, qui intègre le Mexique. Pour la première fois, un traité de libre-échange associait deux pays très développés du Nord (États-Unis et Canada) et un pays émergent du Sud (Mexique), formant un vaste marché d’aujourd’hui plus de 510 millions de consommateurs et pesant près de 30 % du PIB mondial (plus de 31 000 milliards de dollars en 2024).",
+        "L’objectif initial de l’ALENA était double : d’une part, supprimer progressivement les droits de douane et obstacles aux investissements sur les marchandises et les services afin de renforcer la compétitivité des firmes nord-américaines face au marché unique européen (1993) et à l’essor industriel asiatique ; d’autre part, stabiliser et moderniser l’économie mexicaine pour stimuler l’emploi local et freiner l’émigration vers les États-Unis. Contrairement à l’Union européenne, les trois États ont fait le choix d’une intégration strictement économique et intergouvernementale : pas d’institutions supranationales lourdes, pas de fonds structurels de solidarité, pas de tarif extérieur commun, pas de monnaie unique et surtout aucune libre circulation des travailleurs.",
+        "Après vingt-cinq ans de fonctionnement, l’ALENA a suscité de vives critiques politiques aux États-Unis, accusé d’avoir favorisé les délocalisations industrielles vers le Mexique et creusé le déficit commercial américain. Sous l’impulsion de l’administration Trump, l’accord a été renégocié entre 2017 et 2019 pour donner naissance à l’ACEUM (Accord Canada–États-Unis–Mexique, également désigné AEUMC en français ou USMCA en anglais), entré en vigueur le 1er juillet 2020. Ce nouvel accord ne détruit pas le libre-échange continental, mais le modernise et le durcit dans un sens plus protecteur pour l’industrie nord-américaine.",
+        "L’ACEUM introduit quatre évolutions majeures : 1) le durcissement des règles d’origine dans l’automobile (75 % des composants d’un véhicule doivent être produits en Amérique du Nord, contre 62,5 % sous l’ALENA, pour bénéficier de l’exemption douanière, et 40 à 45 % de la valeur doit être fabriquée par des ouvriers gagnant au moins 16 dollars de l’heure, ce qui revalorise les salaires) ; 2) de nouveaux chapitres sur le commerce numérique, la propriété intellectuelle et la lutte contre les manipulations monétaires ; 3) un mécanisme de réponse rapide sur les droits syndicaux au Mexique et des normes environnementales renforcées ; 4) une clause de révision obligatoire tous les six ans (dont la première échéance majeure est fixée à 2026), qui maintient une pression permanente sur les partenaires."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "Règle fondamentale du libre-échange nord-américain",
-          "contenu": "Contrairement à l'Union européenne, l'espace nord-américain ne constitue ni une union douanière (pas de tarif extérieur commun) ni un marché commun (pas de libre-circulation totale des travailleurs). Il s'agit strictement d'une zone de libre-échange dotée d'institutions supranationales minimales."
+          "titre": "Les degrés d’intégration : situer l’ACEUM par rapport à l’UE",
+          "contenu": "Selon la typologie de Béla Balassa, l’intégration économique compte 5 étapes : 1) Zone de libre-échange (ACEUM) ; 2) Union douanière (+ tarif extérieur commun) ; 3) Marché commun (+ libre circulation des capitaux et des travailleurs) ; 4) Union économique et monétaire (zone euro de l’UE) ; 5) Union politique. L’Amérique du Nord reste volontairement au stade 1."
         },
         {
           "type": "ATTENTION",
-          "titre": "Confusion fréquente sur la nature de l'intégration",
-          "contenu": "Il ne faut jamais qualifier l'AEUMC de communauté économique ou d'union politique. Chaque État conserve souverainement sa politique commerciale vis-à-vis des pays tiers et sa propre monnaie."
+          "titre": "Maîtriser les sigles actuels au Baccalauréat",
+          "contenu": "Ne parlez plus de l’ALENA au présent ! Précisez toujours « l’ALENA (1994), remplacé depuis juillet 2020 par l’ACEUM (ou USMCA / AEUMC) ». Mentionner la clause des 75 % de contenu nord-américain dans l’automobile et la révision de 2026 valorise immédiatement votre copie."
         }
       ],
       "formules": []
     },
     {
-      "titre": "2. Les complémentarités géo-économiques et les dynamiques sectorielles",
+      "titre": "II. Complémentarités productives, chaînes de valeur et dynamique du nearshoring",
       "explication_complete": [
-        "L'espace nord-américain repose sur une forte complémentarité entre ses économies, façonnée par les dotations factorielles inégales et la proximité géographique. Les États-Unis apportent la puissance financière, l'innovation technologique de pointe et un marché de consommation immense. Le Canada fournit des ressources naturelles abondantes (hydrocarbures, bois, minerais) et des produits agricoles tempérés. Le Mexique, quant à lui, offre une main-d'œuvre jeune, abondante et à bas coût, ainsi qu'une position stratégique de pont vers l'Amérique latine.",
-        "Cette complémentarité s'illustre de manière éclatante à travers le phénomène des maquiladoras le long de la frontière mexicaine. Ces usines d'assemblage sous-traitantes importent des composants en franchise de douane depuis les États-Unis, les assemblent à moindre coût grâce à la main-d'œuvre mexicaine, puis réexportent les produits finis vers le marché américain. Par ailleurs, l'intégration énergétique est totale, matelassée par des réseaux transfrontaliers de gazoducs et d'oléoducs reliant l'Alaska et le Canada au cœur industriel américain."
+        "La vitalité de l’espace économique nord-américain repose sur une complémentarité exceptionnelle des facteurs de production entre ses trois membres. Les États-Unis apportent leurs capitaux abondants, leur avance technologique et scientifique, leurs firmes multinationales, leur puissance financière (Wall Street) et un immense marché intérieur solvable. Le Canada fournit un vaste réservoir de matières premières (pétrole de l’Alberta, gaz, hydroélectricité du Québec, bois, minerais, potasse), une main-d’œuvre hautement qualifiée et un tissu industriel spécialisé (aéronautique à Montréal, automobile en Ontario). Le Mexique apporte une main-d’œuvre jeune, abondante et nettement moins coûteuse, un potentiel manufacturier performant et des productions agricoles complémentaires (fruits, légumes, avocats).",
+        "Cette division continentale du travail a produit une explosion des échanges intra-zone, qui dépassent aujourd’hui 1 500 milliards de dollars par an, faisant du Mexique et du Canada les deux premiers partenaires commerciaux des États-Unis (le Mexique ayant même dépassé la Chine en 2023 comme premier fournisseur de marchandises des États-Unis). Sur le plan industriel, les trois économies ne se contentent plus de commercer des produits finis : elles « fabriquent ensemble » au sein de chaînes de valeur intégrées. Ainsi, dans l’industrie automobile, une pièce détachée (moteur, siège, faisceau électrique) traverse en moyenne sept à huit fois les frontières entre le Michigan, l’Ontario et le nord du Mexique avant l’assemblage final du véhicule.",
+        "Sur le territoire mexicain, cette intégration s’est matérialisée par l’essor spectaculaire des « maquiladoras » (usines d’assemblage sous-traitantes) concentrées dans les villes jumelles de la frontière nord (Tijuana face à San Diego, Ciudad Juárez face à El Paso, Nuevo Laredo, Reynosa) et dans le corridor industriel du centre-nord (Monterrey, Saltillo, Bajío). Employant plus de 3 millions de travailleurs, ces usines ont évolué du simple textile bas de gamme vers l’automobile, l’électronique, l’aéronautique et les dispositifs médicaux. Parallèlement, l’intégration énergétique est devenue structurelle grâce à un dense réseau transfrontalier d’oléoducs, de gazoducs et de lignes électriques reliant le Canada et les États-Unis au Mexique.",
+        "Depuis la pandémie de Covid-19 et l’intensification de la rivalité commerciale entre Washington et Pékin, l’espace ACEUM connaît une nouvelle accélération appelée « nearshoring » (relocalisation de proximité). De nombreuses firmes américaines, européennes et même asiatiques (y compris chinoises) implantent des usines au Mexique (notamment dans le Nuevo León autour de Monterrey) afin de sécuriser leurs chaînes logistiques, réduire les délais de transport et bénéficier de l’accès libre de droits au marché américain garanti par l’ACEUM."
       ],
       "encadres": [
         {
           "type": "EXEMPLE_RESOLU",
-          "titre": "Le cas de l'industrie automobile",
-          "contenu": "Un véhicule assemblé au Mexique intègre des moteurs fabriqués aux États-Unis et de l'acier produit au Canada avant d'être vendu à Detroit. Les pièces traversent les frontières plusieurs fois avant l'assemblage final, illustrant la fragmentation de la chaîne de valeur continentale."
+          "titre": "Le Mexique, premier partenaire commercial des États-Unis grâce au nearshoring",
+          "contenu": "En 2023-2024, le Mexique est devenu le premier exportateur de biens vers les États-Unis (environ 475 milliards de dollars par an), devançant la Chine. L’implantation d’usines automobiles et électroniques autour de Monterrey illustre l’efficacité de la proximité géographique et du cadre ACEUM, même si Washington surveille étroitement les composants chinois transitant par le Mexique."
+        },
+        {
+          "type": "METHODE",
+          "titre": "Structurer l’analyse des complémentarités en 3 pôles",
+          "contenu": "Pour expliquer la complémentarité nord-américaine sans oublier aucun acteur, utilisez le triptyque : États-Unis = capitaux + technologie + marché de consommation ; Canada = énergie + matières premières + industrie qualifiée ; Mexique = main-d’œuvre compétitive + plateforme d’assemblage (maquiladoras / nearshoring)."
         }
       ],
       "formules": []
     },
     {
-      "titre": "3. Asymétries, limites et tensions géopolitiques de l'intégration",
+      "titre": "III. Une intégration profondément asymétrique et créatrice de dépendances",
       "explication_complete": [
-        "Malgré des flux commerciaux intenses, l'espace nord-américain est marqué par une profonde asymétrie de puissance. Les États-Unis dominent écrasement cet espace, pesant pour plus des trois quarts du PIB cumulé du bloc. Cette asymétrie génère des rapports de dépendance étroits, particulièrement pour le Mexique dont près de 80 % des exportations sont captées par le marché américain, le rendant extrêmement vulnérable aux soubresauts de la conjoncture de son voisin du Nord.",
-        "Les limites de cet espace se manifestent également à travers des tensions sociales et migratoires persistantes. Si les marchandises et les capitaux circulent librement, la frontière américano-mexicaine reste une zone de fracture socio-économique majeure, caractérisée par des contrôles stricts face aux flux migratoires clandestins fuyant la pauvreté et la violence en Amérique centrale et au Mexique. De surcroît, les relocalisations industrielles ont provoqué des pertes d'emplois manufacturiers dans la 'Rust Belt' américaine, alimentant des vagues de contestation protectionniste."
+        "L’espace économique nord-américain se distingue de l’Union européenne par une asymétrie de puissance écrasante au profit d’un seul État. Les États-Unis représentent à eux seuls environ 86 % du PIB cumulé de l’ACEUM (~28 000 milliards de dollars contre ~2 200 Mds pour le Canada et ~1 800 Mds pour le Mexique) et deux tiers de sa population. Cette hégémonie transforme l’intégration en un système fortement polarisé en « étoile » autour de l’économie américaine : les échanges entre le Canada et le Mexique demeurent très modestes (moins de 3 % du commerce intra-zone) comparés aux flux bilatéraux États-Unis–Canada et États-Unis–Mexique.",
+        "Il en résulte une dépendance commerciale et financière asymétrique très marquée pour les deux voisins des États-Unis. Près de 80 % des exportations mexicaines et environ 75 % des exportations canadiennes sont destinées au seul marché américain, tandis que les États-Unis n’envoient qu’environ 33 % de leurs exportations vers leurs deux partenaires de l’ACEUM. Toute récession américaine, tout durcissement protectionniste à Washington ou toute fermeture temporaire des postes-frontières provoque immédiatement un choc économique majeur au Canada et au Mexique.",
+        "Au Mexique, le bilan socio-territorial de trente ans de libre-échange s’avère profondément contrasté. L’intégration a incontestablement modernisé le tissu industriel, stimulé les exportations manufacturières et hissé le Nord et le Centre (Monterrey, Querétaro, Basse-Californie) vers des niveaux de développement élevés. En revanche, elle a creusé la fracture territoriale avec le Sud rural et indigène (Chiapas, Oaxaca, Guerrero), resté largement en marge des IDE et de l’industrialisation. De plus, la mise en concurrence brutale de la petite paysannerie mexicaine (ejidos) avec l’agrobusiness américain massivement subventionné (maïs) a fragilisé l’agriculture vivrière et alimenté l’exode rural ainsi que l’émigration vers le Nord.",
+        "Aux États-Unis et au Canada, l’intégration a également eu des effets socialement différenciés. Si les consommateurs ont bénéficié de prix plus bas et les grandes FMN de marges accrues, de nombreux bassins industriels de la Rust Belt américaine (Michigan, Ohio, Pennsylvanie) et de l’Ontario canadien ont souffert de la délocalisation d’usines vers le Mexique (puis vers la Chine après 2001), provoquant des pertes d’emplois ouvriers bien rémunérés et alimentant le ressentiment anti-libre-échange."
       ],
       "encadres": [
         {
+          "type": "REGLE",
+          "titre": "Comprendre l’asymétrie de l’espace nord-américain",
+          "contenu": "L’ACEUM est une intégration asymétrique : un géant mondial (les États-Unis, ~86 % du PIB du bloc) face à deux partenaires très dépendants de son marché (~75 % des exportations du Canada et ~80 % de celles du Mexique vont aux États-Unis). Cette structure diffère radicalement de l’UE, plus multipolaire (Allemagne, France, Italie, Espagne)."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Ne pas réduire le bilan mexicain à un échec ou un succès total",
+          "contenu": "Un bon devoir de Terminale nuance toujours le bilan de l’ALENA/ACEUM au Mexique : oui, le pays est devenu une grande puissance industrielle exportatrice (automobile, électronique), mais au prix d’une dépendance accrue envers les États-Unis, de salaires longtemps comprimés dans les maquiladoras et d’une fracture Nord/Sud aggravée."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "IV. Frontières, tensions migratoires et incertitudes géopolitiques",
+      "explication_complete": [
+        "La frontière entre les États-Unis et le Mexique — longue de 3 145 km entre San Diego/Tijuana et Brownsville/Matamoros — incarne le paradoxe fondamental de la construction nord-américaine : elle est à la fois la frontière la plus traversée au monde par les flux économiques (des dizaines de milliers de camions et plus d’un million de passages légaux quotidiens) et l’une des plus militarisées et des plus inégalitaires de la planète, séparant deux pays dont le PIB par habitant varie du simple au sextuple (~82 000 $ aux États-Unis contre ~14 000 $ au Mexique). Contrairement à l’espace Schengen européen, la libre circulation s’arrête strictement aux marchandises et aux capitaux : les personnes restent soumises à un contrôle sévère.",
+        "Cette « frontière-passoire » pour les biens mais « frontière-barrière » pour les hommes est matérialisée par des murs, des clôtures, des capteurs électroniques, des drones et des milliers d’agents de la Border Patrol. Malgré ce dispositif dissuasif, les flux migratoires irréguliers en provenance du Mexique, mais aujourd’hui majoritairement d’Amérique centrale (Guatemala, Honduras, Salvador), du Venezuela, d’Haïti et même d’Afrique et d’Asie, demeurent élevés et exposent les migrants aux dangers du désert de Sonora et à l’exploitation par les cartels criminels. Ces mêmes réseaux narcotrafiquants profitent de la densité du trafic commercial transfrontalier pour acheminer drogues (fentanyl) vers le nord et armes américaines vers le sud, nourrissant une insécurité chronique dans plusieurs régions mexicaines.",
+        "Sur le plan commercial et politique, l’espace nord-américain est régulièrement secoué par des différends bilatéraux. Entre les États-Unis et le Canada, les litiges portent sur le bois d’œuvre, la gestion de l’offre laitière canadienne, les subventions vertes américaines (Inflation Reduction Act) ou les projets d’oléoducs contestés pour des raisons écologiques (annulation de Keystone XL). Entre les États-Unis et le Mexique, les tensions concernent la politique énergétique nationaliste mexicaine (favorisant les entreprises publiques Pemex et CFE), le maïs génétiquement modifié, le partage des eaux du Rio Grande et du Colorado, ainsi que la crainte américaine de voir des constructeurs automobiles chinois contourner les droits de douane américains en assemblant leurs véhicules au Mexique.",
+        "À l’horizon de la révision obligatoire de l’ACEUM prévue en 2026 et face au retour d’un discours fortement protectionniste à Washington (menaces de droits de douane généralisés pour faire pression sur l’immigration et le déficit commercial), l’avenir de l’espace nord-américain est à la croisée des chemins. Néanmoins, le degré d’imbrication des chaînes productives, énergétiques et logistiques entre les trois pays est tel qu’une rupture brutale serait économiquement dévastatrice pour tous, y compris pour l’industrie et les consommateurs américains."
+      ],
+      "encadres": [
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Le doublet frontalier San Diego – Tijuana : une « Mexamérique » paradoxale",
+          "contenu": "San Diego (Californie) et Tijuana (Basse-Californie) forment une métropole transfrontalière fonctionnelle de plus de 5 millions d’habitants. Chaque jour, des milliers de travailleurs frontaliers traversent légalement à San Ysidro et des camions approvisionnent les usines d’électronique et de matériel médical, mais un double mur métallique plongeant jusque dans l’océan Pacifique matérialise la coupure migratoire et sécuritaire."
+        },
+        {
           "type": "METHODE",
-          "titre": "Méthode d'analyse d'une dissertation géographique",
-          "contenu": "Pour traiter un sujet sur l'espace nord-américain, il est impératif de nuancer le propos : montrer les succès incontestables de l'intégration commerciale (hausse des flux) tout en insistant sur la persistance des frontières humaines et l'hyper-puissance étasunienne."
+          "titre": "Comparer efficacement l’ACEUM et l’Union européenne en conclusion",
+          "contenu": "Si un sujet vous invite à évaluer le modèle nord-américain, terminez en soulignant son pragmatisme : souple et rapide à mettre en œuvre parce qu’il préserve la souveraineté nationale, il génère une forte puissance commerciale mais échoue à réduire les écarts de développement entre ses membres, faute de politiques de solidarité et de libre circulation humaine comparables à celles de l’UE."
         }
       ],
       "formules": []
@@ -72,143 +149,292 @@
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Définition et distinction institutionnelle",
-      "enonce": "Expliquez en quelques lignes pourquoi l'ALENA (puis l'AEUMC) ne peut pas être assimilée à une union douanière comme celle de l'Union européenne.",
+      "titre": "Comparer l’ALENA (1994) et l’ACEUM/USMCA (2020)",
+      "enonce": "Présentez sous forme structurée (points communs et différences majeures) le passage de l’ALENA (1994) à l’ACEUM/USMCA (2020) en insistant sur les règles d’origine automobile et la clause de révision.",
       "corrige_etapes": [
-        "Définir ce qu'est une zone de libre-échange (suppression des droits de douane internes, maintien de politiques externes autonomes).",
-        "Définir ce qu'est une union douanière (tarif extérieur commun).",
-        "Appliquer ces définitions au cas nord-américain : chaque pays conserve sa propre politique commerciale vis-à-vis des pays tiers."
+        "Points communs : Les deux accords réunissent les trois mêmes pays (États-Unis, Canada, Mexique), maintiennent le principe d’une zone de libre-échange sans tarif extérieur commun ni libre circulation des travailleurs, et préservent la quasi-totalité des exemptions douanières sur les marchandises intra-zone.",
+        "Différence 1 (Règles d’origine automobile) : L’ACEUM relève de 62,5 % à 75 % la part des composants d’un véhicule devant être produits en Amérique du Nord pour circuler sans droits de douane, et impose que 40 à 45 % de la valeur soit produite par des salariés payés au moins 16 $/heure (mesure visant à limiter les délocalisations bas coûts).",
+        "Différence 2 (Modernisation et normes sociales) : L’ACEUM ajoute un chapitre sur le commerce numérique, renforce la propriété intellectuelle et crée un mécanisme de contrôle rapide des libertés syndicales au Mexique.",
+        "Différence 3 (Durée et révision) : Contrairement à l’ALENA qui était sans échéance fixe, l’ACEUM est conclu pour 16 ans avec une clause de révision obligatoire tous les 6 ans (première révision en 2026)."
       ],
       "necessite_schema": false
     },
     {
       "numero": 2,
-      "type": "Approfondissement",
-      "titre": "Le rôle structurant des maquiladoras",
-      "enonce": "Analysez l'impact socio-spatial des maquiladoras le long de la frontière entre les États-Unis et le Mexique dans le cadre de la division internationale du travail.",
+      "type": "Application",
+      "titre": "Distinction entre zone de libre-échange (ACEUM) et Union européenne",
+      "enonce": "Relevez quatre critères précis montrant que l’intégration nord-américaine (ACEUM) est moins approfondie sur le plan institutionnel que l’Union européenne.",
       "corrige_etapes": [
-        "Présenter la localisation des maquiladoras (bande frontalière nord du Mexique).",
-        "Expliquer le mécanisme économique (importation de pièces, assemblage, réexportation).",
-        "Discuter les limites : création d'emplois précaires, pollutions environnementales et dépendance vis-à-vis de la conjoncture américaine."
+        "1. Politique commerciale extérieure : L’UE est une union douanière dotée d’un tarif extérieur commun négocié d’une seule voix ; dans l’ACEUM, chaque État fixe librement ses propres droits de douane vis-à-vis du reste du monde.",
+        "2. Circulation des personnes : L’UE garantit la libre circulation des citoyens et travailleurs (et l’espace Schengen) ; l’ACEUM exclut la libre circulation des travailleurs et la frontière américano-mexicaine est fortement militarisée.",
+        "3. Monnaie et institutions : 20 pays de l’UE partagent l’euro et disposent d’institutions supranationales fortes (Commission, Parlement européen, BCE) ; l’ACEUM conserve trois monnaies nationales (dollar US, dollar canadien, peso mexicain) et des institutions minimales.",
+        "4. Solidarité territoriale : L’UE finance des fonds structurels (FEDER, Fonds de cohésion) pour réduire les écarts entre régions riches et pauvres ; l’ACEUM ne prévoit aucun budget commun de redistribution vers le Sud mexicain."
       ],
-      "necessite_schema": true,
-      "description_schema": "Schéma cartographique localisant la frontière USA-Mexique avec les flux de pièces détachées vers le sud et de produits finis vers le nord, ainsi que les principales agglomérations frontalières (Tijuana, Ciudad Juárez)."
+      "necessite_schema": false
     },
     {
       "numero": 3,
-      "type": "Sujet_Examen",
-      "titre": "Dissertation : L'espace nord-américain entre interdépendance et asymétries",
-      "enonce": "Traitez le sujet suivant : Dans quelle mesure la construction de l'espace économique nord-américain consacre-t-elle l'hégémonie des États-Unis tout en créant des solidarités régionales incontestables ?",
+      "type": "Approfondissement",
+      "titre": "Les maquiladoras et le nearshoring : chance ou dépendance pour le Mexique ?",
+      "enonce": "En une vingtaine de lignes structurées, montrez les effets ambivalents des maquiladoras et du nearshoring actuel sur l’économie et le territoire mexicains.",
       "corrige_etapes": [
-        "Introduction : Accroche sur l'entrée en vigueur de l'ALENA en 1994, définition des termes, problématique sur la tension entre intégration solidaire et domination asymétrique, annonce du plan.",
-        "Première partie : Une intégration économique poussée et des complémentarités sectorielles évidentes (flux, chaînes de valeur, énergie).",
-        "Deuxième partie : Une asymétrie structurelle et un déséquilibre de puissance au profit des États-Unis.",
-        "Troisième partie : Les limites de l'intégration (tensions migratoires, fractures sociales, renégociation en AEUMC).",
-        "Conclusion : Bilan synthétique et ouverture sur l'élargissement des rivalités géopolitiques continentales."
+        "Effets positifs (chance industrielle) : Création de plus de 3 millions d’emplois industriels, montée en gamme progressive (automobile, aéronautique, matériel médical, électronique), afflux d’IDE grâce au nearshoring (Monterrey, Nord mexicain) faisant du Mexique le 1er fournisseur de marchandises des États-Unis.",
+        "Limites économiques (dépendance) : Forte vulnérabilité aux cycles économiques et aux décisions politiques de Washington (~80 % des exportations vont aux États-Unis), valeur ajoutée de conception et profits souvent captés par les sièges sociaux étrangers.",
+        "Limites sociales et territoriales : Aggravation de la fracture entre un Nord/Centre industrialisé et prospère et un Sud rural pauvre (Chiapas, Oaxaca), pression sur l’eau, l’électricité et les infrastructures dans les villes frontalières, et problèmes d’insécurité liés aux cartels."
       ],
       "necessite_schema": false
     },
     {
       "numero": 4,
-      "type": "Application",
-      "titre": "Étude de données chiffrées fictives ou réelles",
-      "enonce": "Calculez et commentez le poids relatif des États-Unis dans le PIB cumulé du bloc sachant que le PIB total est de 26 billions de dollars dont 21 billions pour les États-Unis.",
+      "type": "Approfondissement",
+      "titre": "La frontière américano-mexicaine : interface ou barrière ?",
+      "enonce": "Expliquez pourquoi les géographes qualifient la frontière américano-mexicaine de « synapse dissymétrique », à la fois très ouverte et très fermée.",
       "corrige_etapes": [
-        "Poser le calcul : (21 / 26) * 100.",
-        "Trouver le résultat : environ 80,7 %. rédiger le commentaire montrant l'écrasante domination économique américaine."
+        "Une interface hyper-ouverte (fonction de synapse) : Plus de 3 145 km animés par des villes jumelles (San Diego/Tijuana, El Paso/Ciudad Juárez), traversés quotidiennement par des dizaines de milliers de camions, des travailleurs frontaliers légaux et des flux commerciaux dépassant 800 milliards de dollars par an entre les deux pays.",
+        "Une barrière sécuritaire et migratoire (fonction de coupure) : L’une des discontinuités économiques les plus fortes du monde (PIB/hab. 6 fois supérieur au nord) ; présence de murs, drones et Border Patrol pour bloquer l’immigration irrégulière venue du Mexique et d’Amérique latine.",
+        "Synthèse : La frontière trie les flux en fonction de la logique de l’ACEUM : fluidité maximale pour les capitaux, les marchandises et les élites qualifiées ; filtrage strict et fermeture pour les migrants économiques peu qualifiés."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "Dissertation type BAC Sénégal : L’espace économique nord-américain (ALENA/ACEUM), succès de l’intégration ou espace d’asymétries ?",
+      "enonce": "Sujet de dissertation (Baccalauréat L/S Sénégal) : « De l’ALENA à l’ACEUM, la construction de l’espace économique nord-américain a créé l’un des plus puissants blocs commerciaux du monde sans parvenir à effacer ses asymétries et ses tensions. » Analysez cette affirmation.",
+      "corrige_etapes": [
+        "PROBLÉMATIQUE : Comment l’intégration économique nord-américaine, passée de l’ALENA à l’ACEUM, parvient-elle à bâtir un espace productif d’une redoutable compétitivité malgré une profonde asymétrie de puissance et des limites sociales et frontalières persistantes ?",
+        "INTRODUCTION RÉDIGÉE : Né officiellement le 1er janvier 1994 avec l’entrée en vigueur de l’ALENA, puis modernisé en juillet 2020 sous le nom d’ACEUM (USMCA), l’espace économique nord-américain rassemble les États-Unis, le Canada et le Mexique au sein d’un vaste marché de plus de 510 millions d’habitants générant près de 30 % du PIB mondial. Original par son association inédite entre deux pays développés du Nord et un pays émergent du Sud, cet espace a profondément transformé les échanges et les chaînes de production continentales. Pourtant, loin d’instaurer une intégration homogène, il demeure traversé par la domination écrasante de son pivot américain et par de vives crispations sociales et migratoires. Dès lors, comment ce bloc régional réussit-il à conjuguer une forte efficacité productive avec des asymétries structurelles aussi marquées ? Nous analyserons d’abord les fondements institutionnels et les complémentarités qui assurent le succès de cet espace, avant d’étudier les asymétries et dépendances qui le caractérisent, puis les tensions frontalières et géopolitiques qui interrogent son avenir.",
+        "PLAN DÉTAILLÉ — I. Un bloc commercial majeur fondé sur le libre-échange et la complémentarité productive : A. Une intégration pragmatique et souple, de l’ALENA (1994) à l’ACEUM (2020) : suppression des barrières douanières, règles d’origine renforcées (75 % dans l’automobile), commerce numérique. B. Des complémentarités factorielles remarquables (capitaux/tech américains, ressources naturelles canadiennes, main-d’œuvre compétitive mexicaine). C. L’essor des échanges intra-zone (> 1 500 Mds $), des chaînes de valeur transfrontalières (automobile, énergie), des maquiladoras et du nearshoring (Mexique devenu 1er fournisseur des États-Unis).",
+        "PLAN DÉTAILLÉ — II. Une intégration fortement asymétrique et créatrice de déséquilibres : A. L’hégémonie écrasante des États-Unis (~86 % du PIB du bloc) organisant un commerce en étoile et une dépendance vitale du Canada (~75 % des exportations) et du Mexique (~80 %). B. Un bilan socio-territorial contrasté au Mexique : essor industriel du Nord/Centre mais marginalisation du Sud rural et fragilisation de la petite paysannerie face à l’agrobusiness américain. C. Des pertes d’emplois industriels dans la Rust Belt américaine et l’Ontario, nourrissant la contestation du libre-échange.",
+        "PLAN DÉTAILLÉ — III. Les limites d’une simple zone de libre-échange face aux tensions frontalières et géopolitiques : A. Le paradoxe de la frontière américano-mexicaine (3 145 km) : hyper-ouverte aux marchandises mais militarisée contre les migrations humaines et marquée par les trafics. B. Des litiges commerciaux et politiques récurrents (bois, produits laitiers, énergie mexicaine, composants chinois) et l’absence de politiques de solidarité à la différence de l’UE. C. Les incertitudes liées à la montée du protectionnisme américain et à l’échéance de la révision de 2026.",
+        "CONCLUSION RÉDIGÉE : En définitive, la construction de l’espace économique nord-américain offre un bilan contrasté mais stratégiquement décisif. Par sa souplesse institutionnelle et la mise en synergie de trois économies complémentaires, le passage de l’ALENA à l’ACEUM a consolidé un pôle productif et énergétique de premier rang, encore renforcé aujourd’hui par le nearshoring. Toutefois, en choisissant de limiter l’intégration à une simple zone de libre-échange dépourvue de solidarité budgétaire et de libre circulation humaine, cet espace perpétue une asymétrie profonde au profit des États-Unis et cristallise de vives tensions le long du Rio Grande. Alors que se profile la révision de 2026 dans un contexte de rivalité mondiale accrue avec la Chine, la pérennité de l’ACEUM dépendra de la capacité de ses trois membres à équilibrer protection industrielle et coopération régionale, une leçon précieuse pour d’autres projets d’intégration comme la ZLECAf en Afrique."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Commentaire de tableau statistique type BAC : Poids économiques et dépendances au sein de l’ACEUM",
+      "enonce": "Document — Indicateurs économiques et commerciaux des pays de l’ACEUM (estimations 2023-2024, FMI / OMC / US Census Bureau) :\n- États-Unis : PIB 28 000 Mds $ | PIB/hab. 82 800 $ | Part des exportations vers l’ACEUM : 33 %\n- Canada : PIB 2 200 Mds $ | PIB/hab. 53 600 $ | Part des exportations vers l’ACEUM : 77 %\n- Mexique : PIB 1 800 Mds $ | PIB/hab. 13 800 $ | Part des exportations vers l’ACEUM : 82 %\n\nConsignes :\n1. Calculez le PIB total de l’espace ACEUM et la part (en %) de chacun des trois pays.\n2. Montrez à l’aide de deux indicateurs précis du tableau que l’espace nord-américain repose sur une profonde asymétrie.\n3. Expliquez les conséquences économiques et spatiales de l’écart de PIB par habitant entre les États-Unis et le Mexique.",
+      "corrige_etapes": [
+        "Étape 1 (Calculs) : PIB total de l’ACEUM = 28 000 + 2 200 + 1 800 = 32 000 milliards de dollars. Parts respectives : États-Unis = (28 000 / 32 000) × 100 = 87,5 % ; Canada = (2 200 / 32 000) × 100 ≈ 6,9 % ; Mexique = (1 800 / 32 000) × 100 ≈ 5,6 %.",
+        "Étape 2 (Démonstration de l’asymétrie) : Deux indicateurs majeurs prouvent cette asymétrie : 1) le poids du PIB, où les États-Unis concentrent à eux seuls 87,5 % de la richesse du bloc (près de 13 fois le Canada et 15 fois le Mexique) ; 2) la dépendance commerciale, car 82 % des exportations mexicaines et 77 % des exportations canadiennes partent vers le marché régional (essentiellement les États-Unis), alors que les États-Unis n’y destinent que 33 % de leurs exportations, disposant de débouchés mondiaux bien plus diversifiés.",
+        "Étape 3 (Conséquences de l’écart de PIB/habitant USA–Mexique) : Le PIB par habitant américain (82 800 $) est exactement 6 fois supérieur à celui du Mexique (13 800 $). Sur le plan économique, ce différentiel de coûts salariaux explique l’implantation des maquiladoras et le boom actuel du nearshoring au nord du Mexique (complémentarité productive). Sur le plan spatial et humain, cette discontinuité brutale alimente des flux migratoires persistants du Sud vers le Nord, entraînant en réponse la militarisation et la construction de murs le long des 3 145 km de frontière.",
+        "Étape 4 (Conclusion critique) : Le tableau confirme la spécificité de l’ACEUM : une zone de libre-échange d’une puissance mondiale exceptionnelle (32 000 Mds $), mais structurée autour d’un centre hégémonique et marquée par une fracture de développement Nord/Sud interne."
       ],
       "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "En quelle année l'ALENA est-elle entrée en vigueur ?",
+      "question": "À quelle date précise l’ALENA est-il entré en vigueur ?",
       "options": [
-        "1989",
-        "1994",
-        "2001",
-        "2020"
+        "1er janvier 1989",
+        "1er janvier 1994",
+        "1er juillet 2000",
+        "1er janvier 2010"
       ],
       "correctIndex": 1,
-      "explanation": "L'ALENA a été signé pour entrer en vigueur le 1er janvier 1994."
+      "explanation": "L’ALENA (Accord de Libre-Échange Nord-Américain) est entré en vigueur le 1er janvier 1994 entre les États-Unis, le Canada et le Mexique."
     },
     {
-      "question": "Quel accord a succédé à l'ALENA en 2020 ?",
+      "question": "Quel accord a remplacé l’ALENA le 1er juillet 2020 ?",
       "options": [
-        "L'AEUMC",
-        "Le MERCOSUR",
-        "L'APEC",
-        "Le CETA"
+        "L’ACEUM (USMCA / AEUMC)",
+        "Le Traité de Maastricht",
+        "Le Pacte transpacifique",
+        "Le MERCOSUR"
       ],
       "correctIndex": 0,
-      "explanation": "L'Accord États-Unis-Mexique-Canada (AEUMC) a remplacé l'ALENA à partir de juillet 2020."
+      "explanation": "Renégocié sous l’impulsion de Washington, l’ACEUM (Accord Canada–États-Unis–Mexique) a succédé à l’ALENA le 1er juillet 2020."
     },
     {
-      "question": "Qu'appelle-t-on les 'maquiladoras' ?",
+      "question": "Quelle part des composants d’une automobile doit être produite en Amérique du Nord sous l’ACEUM pour circuler sans droits de douane ?",
       "options": [
-        "Des zones franches financières au Canada",
-        "Des usines d'assemblage situées à la frontière mexicaine",
-        "Des exploitations agricoles texanes",
-        "Des institutions de régulation douanière"
+        "35 %",
+        "50 %",
+        "75 %",
+        "100 %"
+      ],
+      "correctIndex": 2,
+      "explanation": "L’ACEUM a durci la règle d’origine automobile de 62,5 % (sous l’ALENA) à 75 % de contenu régional."
+    },
+    {
+      "question": "Quelle part approximative du PIB cumulé de l’espace ACEUM les États-Unis représentent-ils à eux seuls ?",
+      "options": [
+        "Environ 40 %",
+        "Environ 60 %",
+        "Environ 86 à 87 %",
+        "Environ 98 %"
+      ],
+      "correctIndex": 2,
+      "explanation": "Les États-Unis dominent largement le bloc nord-américain en concentrant environ 86 à 87 % de son PIB total."
+    },
+    {
+      "question": "Quelle proportion approximative des exportations mexicaines est destinée au marché américain ?",
+      "options": [
+        "Environ 25 %",
+        "Environ 50 %",
+        "Environ 80 %",
+        "Moins de 15 %"
+      ],
+      "correctIndex": 2,
+      "explanation": "Près de 80 % des exportations du Mexique prennent la direction des États-Unis, illustrant sa très forte dépendance commerciale."
+    },
+    {
+      "question": "Que désigne le terme « nearshoring » dans le contexte nord-américain récent ?",
+      "options": [
+        "La délocalisation des usines américaines vers la Chine",
+        "La relocalisation d’usines dans un pays proche comme le Mexique pour sécuriser les chaînes d’approvisionnement",
+        "La fermeture de tous les ports maritimes",
+        "L’abandon du libre-échange entre le Canada et les États-Unis"
       ],
       "correctIndex": 1,
-      "explanation": "Les maquiladoras sont des usines implantées majoritairement au Mexique qui assemblent des produits pour le marché nord-américain."
+      "explanation": "Le nearshoring consiste à implanter des sites de production à proximité géographique du marché final (ex. au nord du Mexique pour approvisionner les États-Unis)."
     },
     {
-      "question": "Quel pays possède le poids économique dominant dans l'espace nord-américain ?",
+      "question": "Lequel de ces éléments est ABSENT de l’ACEUM, contrairement à l’Union européenne ?",
       "options": [
-        "Le Canada",
+        "La suppression des droits de douane sur la majorité des marchandises",
+        "Des échanges industriels intégrés dans l’automobile",
+        "La libre circulation des travailleurs et une monnaie unique",
+        "Des investissements directs entre pays membres"
+      ],
+      "correctIndex": 2,
+      "explanation": "L’ACEUM est une zone de libre-échange qui n’inclut ni libre circulation des travailleurs, ni monnaie unique, ni tarif extérieur commun."
+    },
+    {
+      "question": "Quelle ville mexicaine fait face à San Diego (Californie) et constitue l’un des principaux pôles de maquiladoras ?",
+      "options": [
+        "Cancún",
+        "Tijuana",
+        "Acapulco",
+        "Oaxaca"
+      ],
+      "correctIndex": 1,
+      "explanation": "Tijuana (Basse-Californie) forme avec San Diego une grande métropole transfrontalière et un pôle majeur de maquiladoras (électronique, matériel médical)."
+    },
+    {
+      "question": "Quel pays est devenu en 2023 le premier fournisseur de marchandises des États-Unis, devant la Chine ?",
+      "options": [
+        "Le Japon",
+        "L’Allemagne",
         "Le Mexique",
-        "Les États-Unis",
         "Le Brésil"
       ],
       "correctIndex": 2,
-      "explanation": "Les États-Unis représentent plus des trois quarts de la richesse produite dans cet espace."
+      "explanation": "Porté par l’ACEUM et le nearshoring, le Mexique a devancé la Chine en 2023 comme premier fournisseur de biens des États-Unis."
     },
     {
-      "question": "L'espace nord-américain se caractérise principalement par :",
+      "question": "Quelle est la longueur approximative de la frontière entre les États-Unis et le Mexique ?",
       "options": [
-        "Une union politique fédérale",
-        "Une monnaie unique",
-        "Une zone de libre-échange",
-        "Un marché commun avec libre circulation des personnes"
+        "Environ 800 km",
+        "Environ 1 500 km",
+        "Environ 3 145 km",
+        "Environ 8 900 km"
       ],
       "correctIndex": 2,
-      "explanation": "Il s'agit juridiquement et économiquement d'une zone de libre-échange et non d'une union monétaire ou politique."
+      "explanation": "La frontière américano-mexicaine s’étend sur 3 145 km de l’océan Pacifique au golfe du Mexique (environ 8 891 km pour la frontière américano-canadienne)."
+    },
+    {
+      "question": "En quelle année est prévue la première révision obligatoire de l’ACEUM inscrite dans le traité de 2020 ?",
+      "options": [
+        "2024",
+        "2026",
+        "2035",
+        "2050"
+      ],
+      "correctIndex": 1,
+      "explanation": "L’ACEUM comporte une clause de révision tous les six ans après son entrée en vigueur en 2020, fixant la première échéance décisive en 2026."
+    },
+    {
+      "question": "Quelle région du Mexique a été la plus marginalisée par trente ans d’intégration dans l’ALENA/ACEUM ?",
+      "options": [
+        "Les États du Nord frontalier (Nuevo León, Basse-Californie)",
+        "Les États ruraux et indigènes du Sud (Chiapas, Oaxaca)",
+        "L’aire métropolitaine de Monterrey",
+        "Le corridor industriel du Bajío"
+      ],
+      "correctIndex": 1,
+      "explanation": "Alors que le Nord et le Centre ont capté l’essentiel des IDE et des maquiladoras, les États du Sud (Chiapas, Oaxaca, Guerrero) sont restés largement en marge de l’industrialisation."
     }
   ],
   "fiche_memo": [
-    "ALENA (1994) transformé en AEUMC (2020) unifie les marchés des USA, du Canada et du Mexique.",
-    "Complémentarité : capitaux et technologies USA, ressources Canada, main-d'œuvre Mexique.",
-    "Maquiladoras : usines d'assemblage frontalières au Mexique dépendantes des flux étasuniens.",
-    "Asymétrie : hyper-puissance des États-Unis représentant plus de 80 % du PIB du bloc.",
-    "Limites : absence de libre circulation des personnes, tensions migratoires, asymétrie des balances commerciales."
+    "De l’ALENA (1er janvier 1994) à l’ACEUM/USMCA (1er juillet 2020) : création d’une vaste zone de libre-échange de ~510 millions d’habitants et ~30 % du PIB mondial (États-Unis, Canada, Mexique).",
+    "Nature institutionnelle : simple zone de libre-échange (pas de tarif extérieur commun, pas de monnaie unique, pas de libre circulation des travailleurs, pas de fonds de solidarité, à la différence de l’UE).",
+    "Apports de l’ACEUM (2020) : règles d’origine automobile durcies (75 % de contenu régional + seuil salarial de 16 $/h), commerce numérique, droits syndicaux au Mexique et clause de révision tous les 6 ans (2026).",
+    "Complémentarités productives : capitaux et technologie américains, ressources naturelles et énergie canadiennes, main-d’œuvre compétitive mexicaine ; échanges intra-zone > 1 500 milliards de dollars.",
+    "Chaînes de valeur et nearshoring : essor des maquiladoras au nord du Mexique (Tijuana, Ciudad Juárez, Monterrey) ; le Mexique a dépassé la Chine en 2023 comme 1er fournisseur des États-Unis.",
+    "Forte asymétrie : les États-Unis pèsent ~86-87 % du PIB du bloc ; ~80 % des exportations mexicaines et ~75 % des exportations canadiennes dépendent du marché américain.",
+    "Fractures et tensions : frontière américano-mexicaine (3 145 km) à la fois interface commerciale intense et barrière militarisée contre les migrations ; fracture Nord/Sud au Mexique ; litiges commerciaux et menace protectionniste américaine."
   ],
   "lexique": [
     {
-      "terme": "ALENA",
-      "definition": "Accord de Libre-Échange Nord-Américain unissant les USA, le Canada et le Mexique à partir de 1994."
+      "terme": "ALENA (NAFTA)",
+      "definition": "Accord de Libre-Échange Nord-Américain entré en vigueur le 1er janvier 1994 entre les États-Unis, le Canada et le Mexique, remplacé par l’ACEUM en 2020."
     },
     {
-      "terme": "AEUMC",
-      "definition": "Accord États-Unis-Mexique-Canada entré en vigueur en 2020 en remplacement de l'ALENA."
-    },
-    {
-      "terme": "Maquiladora",
-      "definition": "Établissement industriel mexicain bénéficiant d'un régime douanier spécial pour assembler des composants importés."
+      "terme": "ACEUM (USMCA / AEUMC)",
+      "definition": "Accord Canada–États-Unis–Mexique entré en vigueur le 1er juillet 2020, modernisant l’ALENA avec des règles d’origine plus strictes et une révision sexennale."
     },
     {
       "terme": "Zone de libre-échange",
-      "definition": "Espace géographique regroupant plusieurs États qui suppriment entre eux les droits de douane."
+      "definition": "Premier stade d’intégration économique supprimant les droits de douane entre pays membres, tout en laissant chacun libre de sa politique commerciale envers les pays tiers."
     },
     {
-      "terme": "Asymétrie",
-      "definition": "Déséquilibre structurel de puissance, de richesse et d'influence entre les partenaires d'un même accord."
+      "terme": "Maquiladora",
+      "definition": "Usine d’assemblage implantée au Mexique (surtout près de la frontière nord) bénéficiant d’avantages douaniers pour assembler des composants importés et réexporter vers les États-Unis."
+    },
+    {
+      "terme": "Nearshoring",
+      "definition": "Stratégie d’entreprise consistant à relocaliser des activités industrielles dans un pays géographiquement proche (ex. Mexique) afin de sécuriser l’approvisionnement d’un marché majeur (États-Unis)."
+    },
+    {
+      "terme": "Règles d’origine",
+      "definition": "Critères fixant le pourcentage minimal de fabrication régionale requis pour qu’un produit bénéficie de l’exemption de droits de douane au sein d’une zone de libre-échange (75 % pour l’automobile sous l’ACEUM)."
+    },
+    {
+      "terme": "Asymétrie économique",
+      "definition": "Déséquilibre structurel de puissance entre les partenaires d’un accord régional, comme la domination des États-Unis (~86 % du PIB) face au Canada et au Mexique."
+    },
+    {
+      "terme": "Synapse frontalière",
+      "definition": "Zone de contact frontalière fonctionnant à la fois comme un point de passage intense (échanges économiques) et un filtre sélectif (contrôles migratoires)."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Dates clés",
+      "front": "Quand l’ALENA est-il entré en vigueur et par quel accord a-t-il été remplacé en 2020 ?",
+      "back": "L’ALENA est entré en vigueur le 1er janvier 1994 et a été remplacé le 1er juillet 2020 par l’ACEUM (USMCA / AEUMC)."
+    },
+    {
+      "tag": "Institutions",
+      "front": "Pourquoi l’ACEUM n’est-il ni une union douanière ni un marché commun ?",
+      "back": "Il n’a pas de tarif extérieur commun envers les pays tiers, pas de libre circulation des travailleurs, pas de monnaie unique et pas de fonds structurels de solidarité."
+    },
+    {
+      "tag": "Industrie",
+      "front": "Quelles sont les deux grandes nouveautés de l’ACEUM dans le secteur automobile ?",
+      "back": "75 % des composants doivent être produits en Amérique du Nord (contre 62,5 % sous l’ALENA) et 40 à 45 % de la valeur doit être fabriquée par des ouvriers payés au moins 16 $/heure."
+    },
+    {
+      "tag": "Géographie",
+      "front": "Qu’est-ce que le nearshoring et quel pays en est le grand bénéficiaire en Amérique du Nord ?",
+      "back": "La relocalisation d’usines à proximité du marché américain : le Mexique en profite massivement (Monterrey, villes frontalières) et a dépassé la Chine en 2023 comme 1er fournisseur des États-Unis."
+    },
+    {
+      "tag": "Asymétrie",
+      "front": "Citez deux chiffres qui prouvent la domination américaine au sein de l’ACEUM.",
+      "back": "Les États-Unis représentent ~86-87 % du PIB du bloc, et absorbent ~80 % des exportations mexicaines et ~75 % des exportations canadiennes."
+    },
+    {
+      "tag": "Frontière",
+      "front": "Pourquoi dit-on que la frontière américano-mexicaine (3 145 km) est paradoxale ?",
+      "back": "Elle est hyper-ouverte aux camions, capitaux et marchandises (maquiladoras), mais fortement militarisée (murs, Border Patrol) pour bloquer les migrations humaines."
     }
   ],
   "metadata_future": {
     "wolof_pret": false
-  },
-  "partie": "Programme officiel",
-  "resume_court": "Analyse approfondie de la construction de l'espace économique nord-américain, de l'ALENA à l'AEUMC, en mettant en lumière les complémentarités sectorielles et les asymétries géopolitiques."
+  }
 }

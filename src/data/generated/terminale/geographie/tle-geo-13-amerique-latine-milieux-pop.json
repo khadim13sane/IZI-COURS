@@ -6,68 +6,140 @@
   "numero_chapitre": 13,
   "titre_chapitre": "L’Amérique latine : milieux naturels et populations",
   "duree_heures": 4,
+  "partie": "Partie V — L’Amérique latine",
+  "resume_court": "Étude géographique complète de l’Amérique latine : un sous-continent immense aux milieux naturels grandioses (Cordillère des Andes, bassin amazonien, plateaux anciens, climats étagés), peuplé de plus de 660 millions d’habitants issus d’un métissage tricontinental, confronté à une urbanisation macrocéphale et à de profondes inégalités sociales et spatiales.",
   "objectifs_pedagogiques": [
-    "Identifier les trois grands ensembles physiques : la cordillere des Andes, les grands bassins fluviaux et les plateaux anciens",
-    "Expliquer le processsus de metissage historique de la population entre apports amerindiens, europeens et africains",
-    "Analyser la forte urbanisation du continent et les problematiques liees aux inegalites foncieres et sociales"
+    "Localiser et caractériser les trois grands ensembles morphologiques de l’Amérique latine (Cordillère des Andes, bassins sédimentaires, boucliers anciens) et l’étagement bioclimatique.",
+    "Expliquer la diversité et le métissage historique de la population latino-américaine à partir des apports amérindiens, européens, africains et asiatiques.",
+    "Analyser la transition démographique achevée ou avancée du sous-continent et ses effets sur la structure par âge.",
+    "Décrire les formes et les défis de l’hyper-urbanisation latino-américaine (macrocéphalie, mégapoles, habitat informel et ségrégation socio-spatiale).",
+    "Rédiger une dissertation ou commenter un tableau statistique sur les contraintes naturelles et les dynamiques démographiques de l’Amérique latine au BAC."
   ],
   "prerequis": [
-    "Notions de base sur la tectonique des plaques et le relief",
-    "Comprendre les dynamiques de la transition demographique et de l'urbanisation mondiale",
-    "Notions generales sur les grands types de climats et de vegetations tropicaux"
+    "Notions de tectonique des plaques (subduction, volcanisme, sismicité) et de zonation climatique intertropicale et tempérée.",
+    "Maîtrise des indicateurs démographiques fondamentaux (taux de natalité, indice synthétique de fécondité, transition démographique, densité).",
+    "Connaissance des grandes phases de la colonisation européenne et de la traite atlantique (XVe-XIXe siècles)."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Quelle chaîne de montagnes longe toute la façade occidentale de l’Amérique du Sud sur plus de 7 000 km ?",
+      "options": [
+        "Les montagnes Rocheuses",
+        "La Cordillère des Andes",
+        "La Sierra Madre orientale",
+        "Le massif des Guyanes"
+      ],
+      "correctIndex": 1,
+      "explanation": "La Cordillère des Andes s’étire sur environ 7 200 km du Venezuela à la Terre de Feu et culmine à 6 962 m au mont Aconcagua."
+    },
+    {
+      "question": "Quelle est aujourd’hui la caractéristique majeure de la répartition de la population latino-américaine entre villes et campagnes ?",
+      "options": [
+        "Plus de 60 % des habitants vivent encore en milieu rural",
+        "Le taux d’urbanisation dépasse 81 %, le plus élevé des régions du Sud",
+        "L’urbanisation se limite uniquement au Mexique et au Brésil",
+        "Les populations désertent les littoraux pour s’installer au cœur de l’Amazonie"
+      ],
+      "correctIndex": 1,
+      "explanation": "Avec un taux d’urbanisation supérieur à 81 % (jusqu’à 92 % en Argentine et 95 % en Uruguay), l’Amérique latine est le sous-continent le plus urbanisé du monde en développement."
+    },
+    {
+      "question": "Comment appelle-t-on le niveau climatique frais des montagnes andines situé entre 2 000 et 3 000 m d’altitude, très favorable au peuplement ?",
+      "options": [
+        "Tierra caliente",
+        "Tierra templada",
+        "Tierra fría",
+        "Tierra helada"
+      ],
+      "correctIndex": 2,
+      "explanation": "La tierra fría (entre 2 000 et 3 000-3 500 m) offre des températures fraîches et saines qui ont favorisé l’essor de grandes capitales andines comme Bogotá (2 640 m) ou Quito (2 850 m)."
+    }
   ],
   "sections": [
     {
-      "titre": "1. Un cadre physique grandiose et fortement contraste",
+      "titre": "1. Un cadre physique grandiose et vigoureusement compartimenté",
       "explication_complete": [
-        "L'Amerique latine se caracterise par une immense diversite spatiale marquee par un compartimentage meridien strict. De l'ouest vers l'est, le sous-continent presente trois ensembles morphologiques majeurs qui conditionnent l'occupation humaine et l'exploitation des ressources.",
-        "A l'ouest, la cordillere des Andes constitue la plus longue chaine de montagnes du monde. Nee de la subduction de la plaque Nazca sous la plaque Sud-Americaine, elle est le siege d'une intense activite sismique et volcanique. Ses hauts plateaux, appeles altiplanos, abritent des foyers de peuplement anciens malgre la rarefaction de l'oxygene.",
-        "Au centre s'etendent les immenses bassins sedimentaires et les plaines alluviales, dores et redan par les fleuves geants que sont l'Amazone, l'Orenoque et le Parana. Le bassin amazonien forme la plus vaste etendue de foret dense tropicale de la planete, jouant un role crucial dans la regulation climatique mondiale.",
-        "A l'est et au sud se dressent les boucliers anciens, a savoir le plateau des Guyanes, le plateau du Bresil et la patagonie. Erosion poussee et sols anciens caracterisent ces regions riches en mineraux et en ressources energetiques."
+        "S’étendant sur environ 20,5 millions de km², du Rio Grande (frontière entre le Mexique et les États-Unis, 32° Nord) jusqu’au cap Horn (56° Sud), l’Amérique latine regroupe l’Amérique centrale, les Caraïbes et l’Amérique du Sud. Elle forme un ensemble méridien étiré sur près de 11 000 km, baigné à l’est par l’océan Atlantique et à l’ouest par l’océan Pacifique. L’architecture de son relief en Amérique du Sud repose sur trois grandes unités disposées parallèlement aux méridiens, de l’ouest vers l’est : une barrière montagneuse jeune et instable, d’immenses plaines sédimentaires drainées par des fleuves géants, et de vieux boucliers précambriens érodés.",
+        "À l’ouest, la Cordillère des Andes constitue la plus longue chaîne de montagnes du monde (plus de 7 200 km) et culmine à 6 962 m au mont Aconcagua (Argentine). Née de la subduction de la plaque océanique de Nazca sous la plaque sud-américaine, elle appartient à la ceinture de feu du Pacifique et connaît une activité sismique et volcanique permanente (séismes majeurs au Chili en 2010 ou en Équateur en 2016 ; volcans Cotopaxi, Popocatépetl au Mexique). Entre les cordillères occidentale et orientale s’intercalent de hauts plateaux d’altitude, les altiplanos (entre 3 500 et 4 200 m en Bolivie et au Pérou), berceaux des civilisations précolombiennes et réservoirs de minerais (cuivre du Chili, étain et lithium du triangle Bolivie-Chili-Argentine).",
+        "Au centre s’étalent de vastes plaines alluviales et bassins sédimentaires : les llanos de l’Orénoque au nord, l’immense cuvette amazonienne (près de 6 millions de km², traversée par l’Amazone, premier fleuve du monde par son débit moyen supérieur à 200 000 m³/s) et la plaine du Chaco-Pampa drainée par le système Paraná-Paraguay-Uruguay. À l’est et au nord-est se dressent des socles anciens très érodés : le bouclier des Guyanes, le plateau brésilien (avec ses reliefs en « pains de sucre » et ses sierras côtières) et le plateau steppique de Patagonie au sud, riches en fer, bauxite, or et potentiel hydroélectrique.",
+        "Cette immensité latitudinale et topographique engendre une mosaïque de climats et de formations végétales. Le domaine équatorial chaud et humide (plus de 2 000 mm de pluies par an) porte la selva amazonienne, premier poumon vert et réservoir de biodiversité mondiale. De part et d’autre s’étendent des climats tropicaux à saisons alternées (savanes du Cerrado et des Llanos), puis des zones arides et semi-arides spectaculaires : le désert d’Atacama au nord du Chili, le plus aride de la planète sous l’effet du courant froid de Humboldt et de l’abri andin, le Sertão du Nordeste brésilien et la Patagonie sèche. Au sud (Chili central, Argentine, Uruguay) dominent les climats subtropicaux et tempérés (Pampa fertile). Dans les Andes et au Mexique, l’altitude impose un étagement bioclimatique rigoureux : tierra caliente (0-1 000 m, plantations tropicales), tierra templada (1 000-2 000 m, café), tierra fría (2 000-3 500 m, céréales et capitales andines) et tierra helada ou páramo au-dessus de 3 500 m."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "La dissymetrie structurale de l'Amerique latine",
-          "contenu": "L'organisation spatiale de l'Amerique latine obedit a une structure occidentale montagneuse jeune et instable, opposee a des zones orientales anciennes, stables et d'altitude moderee."
+          "titre": "Les trois ensembles morphologiques de l’Amérique du Sud",
+          "contenu": "Retenir la coupe ouest-est : (1) À l’ouest, la Cordillère des Andes (chaîne jeune de subduction, sismicité, volcanisme, altiplanos riches en minerais) ; (2) Au centre, les grandes plaines sédimentaires (Orénoque, Amazonie, Chaco-Pampa) ; (3) À l’est, les boucliers anciens (Guyanes, plateau brésilien, Patagonie)."
         },
         {
           "type": "ATTENTION",
-          "titre": "Le mythe de l'uniformite amazonienne",
-          "contenu": "Il ne faut pas reduire le bassin amazonien a une simple jungle vierge homogene : c'est un ecosysteme complexe subissant de fortes pressions anthropiques liees a la deconnection et a l'agro-industrie."
+          "titre": "Ne pas confondre Amérique latine et Amérique du Sud",
+          "contenu": "L’Amérique latine est une aire culturelle et linguistique (langues latines : espagnol, portugais, français) qui regroupe l’Amérique du Sud, l’Amérique centrale, le Mexique et les Caraïbes (Cuba, Haïti, République dominicaine, etc.). L’Amérique du Sud n’est qu’un sous-ensemble géographique."
         }
       ],
       "formules": []
     },
     {
-      "titre": "2. Une societe issue d'un brassage historique complexe",
+      "titre": "2. Une population métissée, héritière d’une histoire tricontinentale",
       "explication_complete": [
-        "La population de l'Amerique latine est le produit d'un metissage biologique et culturel profond, forge par l'histoire coloniale iberique (Espagne et Portugal) a partir de la fin du XVe siecle.",
-        "Les populations amerindiennes originelles, qui avaient developpe des civilisations brillantes (Aztèques, Mayas, Incas), ont subi un choc microbien et demographique drastique lors de la Conquete. Les survivants se concentrent aujourd'hui principalement dans les zones de haute altitude des Andes et en Mesoamerique.",
-        "L'arrivee forcee des esclaves africains, massivement deportes pour travailler dans les plantations sucrieres et les mines, a profondement marque le peuplement des Caraibes et du littoral bresilien, creant une empreinte culturelle indeniable.",
-        "Enfin, les flux migratoires europeens (surtout espagnols et portugais, mais aussi italiens et allemands aux XIXe et XXe siecles) et plus recemment asiatiques (japonais, chinois, libanais) ont acheve de composer cette mosaique demographique unique."
-      ],
-      "encadres": [
-        {
-          "type": "METHODE",
-          "titre": "Analyser une structure demographique",
-          "contenu": "Pour etudier la population latino-americaine, il convient de croiser les donnees ethniques, linguistiques et socio-economiques, car le concept de metissage revet des realites nationales tres diverses (ex: le Bresil face aux pays andins)."
-        }
-      ],
-      "formules": []
-    },
-    {
-      "titre": "3. Une transition urbaine achevee et des inegalites socio-spatiales persistantes",
-      "explication_complete": [
-        "L'Amerique latine est l'une des regions les plus urbanisees du monde en voie de developpement, avec un taux d'urbanisation avoisinant les 80 %. Cette transition urbaine rapide, alimentee par un exode rural massif au cours du XXe siecle, a conduit a l'emergence de megalopoles et de metropoles mondiales telles que Sao Paulo, Mexico ou Buenos Aires.",
-        "Cependant, cette urbanisation s'accompagne d'une profonde fracturation spatiale. Les centres d'affaires modernises et les quartiers residentiels securises (gated communities) contrastent violemment avec les quartiers peripheriques informels, nommes favelas au Bresil, villas miseria en Argentine ou pueblos jovenes au Perou.",
-        "Ces inegalites urbaines se doublent d'une inegalite fonciere rurale historique, incarnee par le systeme du latifundio (immenses proprietes terriennes) face au minifundio (micro-exploitations de subsistence), source persistante de tensions sociales."
+        "Avec environ 665 millions d’habitants en 2024 (soit près de 8,2 % de la population mondiale), l’Amérique latine présente l’un des peuplements les plus métissés de la planète. Cette diversité est le produit direct de la rencontre, souvent violente, entre trois continents à partir de 1492 : l’Amérique autochtone, l’Europe ibérique et l’Afrique subsaharienne, auxquels se sont ajoutés aux XIXe et XXe siècles des flux migratoires européens non ibériques et asiatiques.",
+        "Avant l’arrivée de Christophe Colomb, le continent abritait plusieurs dizaines de millions d’Amérindiens organisés en empires brillants (Aztèques au Mexique, Mayas en Mésoamérique, Incas dans les Andes) ou en sociétés forestières. Le « choc microbien », les guerres de conquête et le travail forcé (mita, encomienda) ont provoqué un effondrement démographique dramatique au XVIe siècle. Aujourd’hui, les peuples autochtones représentent environ 8 à 10 % de la population régionale, mais restent majoritaires ou très nombreux dans les pays andins (Bolivie, Pérou, Équateur) et au Guatemala.",
+        "La colonisation espagnole et portugaise a introduit les populations européennes, leurs langues (l’espagnol dans 18 pays, le portugais au Brésil) et la religion catholique (même si le protestantisme évangélique progresse fortement depuis les années 1980). Entre le XVIe et le XIXe siècle, la traite transatlantique a déporté vers l’Amérique latine et les Caraïbes environ 6 à 7 millions d’Africains — notamment vers les plantations sucrières du Brésil (plus de 4 millions), de Cuba, d’Haïti et des côtes colombiennes — marquant durablement l’identité culturelle, musicale et religieuse du continent. Aux XIXe et XXe siècles, l’immigration massive d’Italiens, d’Espagnols, d’Allemands, puis de Japonais (São Paulo, Pérou) et de Libanais a renforcé la mosaïque humaine.",
+        "On distingue ainsi trois grandes aires ethnoculturelles en Amérique latine : l’Amérique indo-métisse (Mexique, Amérique centrale, pays andins) où prédominent Amérindiens et métis (mestizos) ; l’Amérique afro-latine (Caraïbes, nord-est du Brésil, côtes du Venezuela et de la Colombie) où l’apport africain et mulâtre est central ; et l’Amérique euro-latine du Cône Sud (Argentine, Uruguay, sud du Brésil, Chili) marquée par l’immigration européenne récente. Ce métissage culturel revendiqué n’efface cependant pas de profondes hiérarchies socio-raciales : les populations indigènes et afro-descendantes restent surreprésentées parmi les ménages pauvres."
       ],
       "encadres": [
         {
           "type": "EXEMPLE_RESOLU",
-          "titre": "La segregation socio-spatiale a Sao Paulo",
-          "contenu": "A Sao Paulo, la segregation se lit dans la distance au centre : les classes aisees occupent les axes dotes d'infrastructures de transport de qualite, tandis que les classes populaires sont rejetees dans des peripheries eloignees depourvues de services de base."
+          "titre": "Relier histoire et géographie humaine : trois pays témoins",
+          "contenu": "En Bolivie, plus de 40 % de la population se déclare autochtone (Quechuas, Aymaras) et l’État est officiellement « plurinational ». En Argentine, près de 85 % des habitants ont des ascendants européens (Italiens et Espagnols arrivés entre 1880 et 1930). Au Brésil, le recensement de 2022 montre que les personnes se déclarant métisses (pardos, 45,3 %) et noires (pretos, 10,2 %) représentent ensemble plus de 55 % de la population."
+        },
+        {
+          "type": "METHODE",
+          "titre": "Employer un vocabulaire précis au BAC",
+          "contenu": "Dans une copie de géographie, éviter les généralisations simplistes. Distinguer « Amérique indo-métisse », « Amérique afro-latine » et « Amérique euro-latine », et toujours articuler peuplement, héritage colonial et inégalités socio-économiques contemporaines."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "3. Une transition démographique avancée et une répartition très inégale",
+      "explication_complete": [
+        "Contrairement à l’Afrique subsaharienne, l’Amérique latine a presque achevé sa transition démographique. Après une phase d’explosion démographique entre 1950 et 1975 — lorsque la population est passée de 165 millions à plus de 320 millions grâce au recul rapide de la mortalité — la fécondité s’est effondrée en deux générations. L’indice synthétique de fécondité (ISF), qui dépassait 5,8 enfants par femme en 1960, est tombé autour de 1,8 enfant par femme en 2024, c’est-à-dire sous le seuil de renouvellement des générations (2,1). L’espérance de vie atteint désormais 75 à 76 ans en moyenne (plus de 80 ans au Chili et au Costa Rica).",
+        "Ce ralentissement démographique s’explique par l’urbanisation rapide, la scolarisation massive des filles, l’accès des femmes au marché du travail et la diffusion de la contraception. Il entraîne deux conséquences majeures : d’une part, l’Amérique latine profite encore d’une fenêtre de dividende démographique (forte proportion d’actifs de 15 à 64 ans) ; d’autre part, plusieurs pays comme Cuba, l’Uruguay, le Chili ou le Brésil entament déjà un vieillissement rapide de leur population, posant à terme le problème du financement des retraites et de la santé, tandis que des pays plus pauvres (Haïti, Guatemala, Bolivie, Honduras) conservent une croissance plus soutenue.",
+        "La répartition spatiale de la population est profondément déséquilibrée, avec une densité moyenne faible (environ 32 hab./km²) qui masque des contrastes extrêmes. Les densités se concentrent sur les façades littorales (héritage de la colonisation tournée vers l’exportation vers l’Europe), dans les bassins et hauts plateaux tempérés des Andes et du Mexique central, ainsi que dans les îles des Caraïbes (plus de 400 hab./km² à Haïti ou à Porto Rico). À l’inverse, le cœur du continent forme un immense « vide démographique » : le bassin amazonien, le Chaco, la Patagonie et le désert d’Atacama affichent souvent moins de 2 hab./km².",
+        "Ces déséquilibres internes et les crises économiques ou politiques alimentent d’importants flux migratoires. Historiquement terre d’immigration, l’Amérique latine est devenue depuis les années 1970 un foyer majeur d’émigration, principalement vers les États-Unis (Mexicains, Centraméricains, Cubains) et l’Espagne. Parallèlement, les migrations intra-régionales explosent : plus de 7,7 millions de Vénézuéliens ont quitté leur pays depuis 2015 vers la Colombie, le Pérou, l’Équateur et le Chili, tandis que les transferts de fonds des migrants (remesas) constituent une ressource vitale pour des économies comme le Salvador, le Honduras ou Haïti."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Les indicateurs clés de la transition démographique latino-américaine",
+          "contenu": "Population totale (2024) : ~665 millions d’hab. | Densité moyenne : ~32 hab./km² | ISF moyen : ~1,8 enfant/femme (contre 5,8 en 1960) | Espérance de vie : ~75,5 ans | Croissance démographique annuelle : ~0,7 % (en net ralentissement)."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Éviter l’erreur fréquente sur la croissance démographique",
+          "contenu": "Ne pas écrire que l’Amérique latine connaît aujourd’hui une « explosion démographique ». L’explosion a eu lieu entre 1950 et 1980 ; aujourd’hui, le sous-continent est en fin de transition démographique et se rapproche des rythmes européens ou est-asiatiques."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "4. Hyper-urbanisation, macrocéphalie et fractures socio-spatiales",
+      "explication_complete": [
+        "Avec un taux d’urbanisation dépassant 81 % (plus de 540 millions de citadins), l’Amérique latine est la région en développement la plus urbanisée au monde, devançant largement l’Asie et l’Afrique. Cette urbanisation fulgurante, amorcée dans les années 1950, résulte d’un exode rural massif provoqué par la concentration foncière — le système des latifundia (immenses propriétés agricoles mécanisées) face aux minifundia (micro-parcelles insuffisantes pour nourrir une famille) — ainsi que par l’industrialisation par substitution aux importations (ISI) concentrée dans les grandes métropoles.",
+        "Le réseau urbain latino-américain souffre d’une forte macrocéphalie urbaine : dans de nombreux pays, la capitale ou la première métropole concentre à elle seule une part écrasante de la population et du PIB national. Buenos Aires regroupe plus de 33 % de la population argentine, Lima près de 32 % des Péruviens, Santiago près de 40 % des Chiliens et Montevideo presque la moitié des Uruguayens. Le sous-continent abrite plusieurs mégapoles de rang mondial : São Paulo (plus de 22 millions d’habitants dans l’aire métropolitaine), Mexico (environ 22 millions), Buenos Aires (15,5 millions), Rio de Janeiro (13,5 millions), Bogotá (11,5 millions) et Lima (11 millions).",
+        "Cette croissance urbaine trop rapide par rapport aux capacités d’investissement public a engendré une fragmentation socio-spatiale extrême. Les métropoles présentent un visage dual : d’un côté, des centres d’affaires modernes (CBD comme l’avenue Paulista à São Paulo ou Santa Fe à Mexico) et des quartiers résidentiels fermés et sécurisés (barrios cerrados, condominios) réservés aux élites ; de l’autre, d’immenses quartiers d’habitat précaire et informel appelés favelas au Brésil, villas miseria en Argentine, pueblos jóvenes au Pérou, ranchos au Venezuela ou poblaciones au Chili, qui abritent près d’un citadin sur cinq.",
+        "Ces métropoles cumulent des défis majeurs : congestion chronique des transports, pollution atmosphérique aggravée par le relief (cuvette de Mexico et de Santiago), vulnérabilité aux glissements de terrain sur les pentes urbanisées, accès inégal à l’eau potable et à l’assainissement, et insécurité liée aux narcotrafics et aux gangs urbains. Face à ces crises, des politiques innovantes d’aménagement voient le jour : réseaux de bus à haut niveau de service (BRT comme le TransMilenio à Bogotá ou Curitiba au Brésil), téléphériques urbains reliant les quartiers précaires aux centres (Metrocable de Medellín, Mi Teleférico à La Paz) et programmes de régularisation foncière."
+      ],
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "Analyser une métropole latino-américaine en composition",
+          "contenu": "Organiser l’analyse autour de trois dynamiques : (1) la concentration démographique et économique (macrocéphalie, intégration à la mondialisation) ; (2) la ségrégation socio-spatiale (quartiers fermés vs habitat informel) ; (3) les défis de gouvernance et de durabilité (transports, environnement, sécurité)."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Innovations urbaines en Amérique latine : Bogotá et Medellín",
+          "contenu": "En Colombie, Bogotá a popularisé le modèle du Bus Rapid Transit (TransMilenio) en site propre, repris ensuite dans le monde entier (y compris à Dakar avec le BRT inauguré en 2024). À Medellín, le Metrocable (téléphérique intégré au métro) et les bibliothèques-parcs ont désenclavé les quartiers populaires des collines et réduit la violence urbaine."
         }
       ],
       "formules": []
@@ -77,135 +149,297 @@
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Identification des grands ensembles physiques",
-      "enonce": "A partir de vos connaissances, citez les trois grands ensembles morphologiques de l'Amerique du Sud et associez a chacun une contrainte majeure pour les activites humaines.",
+      "titre": "Identifier les grands ensembles physiques et bioclimatiques",
+      "enonce": "Complétez et justifiez les correspondances suivantes en rédigeant une phrase géographique précise pour chaque ensemble : (1) Cordillère des Andes ; (2) Cuvette amazonienne ; (3) Désert d’Atacama ; (4) Pampa ; (5) Altiplano.",
       "corrige_etapes": [
-        "Etape 1 : Identifier la cordillere des Andes a l'ouest et mentionner la contrainte liee a l'altitude et au risque sismique.",
-        "Etape 2 : Identifier les bassins fluviaux (Bassin amazonien) et designer la contrainte de l'humidite excessive et de la densite de la foret.",
-        "Etape 3 : Identifier les boucliers ou plateaux anciens (Plateau bresilien, Guyanes) et evoquer les contraintes de sols souvent alteres ou de relief tabulaire."
+        "1. Cordillère des Andes : chaîne de montagnes jeune de plus de 7 200 km longeant la façade pacifique de l’Amérique du Sud, issue de la subduction de la plaque Nazca sous la plaque sud-américaine, caractérisée par une forte sismicité et un volcanisme actif.",
+        "2. Cuvette amazonienne : vaste bassin sédimentaire central de près de 6 millions de km² au climat équatorial chaud et humide, couvert par la plus grande forêt dense tropicale du monde et drainé par l’Amazone.",
+        "3. Désert d’Atacama : désert côtier hyper-aride situé au nord du Chili, dont la sécheresse extrême s’explique par l’effet conjugué du courant océanique froid de Humboldt et de la barrière orographique des Andes.",
+        "4. Pampa : grande plaine fertile au climat tempéré située en Argentine et en Uruguay, vouée à l’élevage bovin extensif et à la grande céréaliculture (blé, soja, maïs).",
+        "5. Altiplano : haut plateau intra-andin situé entre 3 500 et 4 200 m d’altitude (Bolivie, Pérou), berceau de civilisations précolombiennes et riche en ressources minières (étain, argent, lithium)."
       ],
       "necessite_schema": false
     },
     {
       "numero": 2,
-      "type": "Approfondissement",
-      "titre": "Le metissage culturel et ses heritages",
-      "enonce": "Expliquez comment l'histoire coloniale de l'Amerique latine a forge une societe pluriethnique, en prenant l'exemple du Bresil ou des pays andins.",
+      "type": "Application",
+      "titre": "Maîtriser le vocabulaire du peuplement et de la ville",
+      "enonce": "Définissez précisément les cinq notions suivantes et illustrez chacune par un exemple localisé en Amérique latine : métissage, latifundium, macrocéphalie urbaine, tierra fría, habitat informel.",
       "corrige_etapes": [
-        "Etape 1 : Rappeler le contexte de la Decouverte et de la colonisation iberique a partir de 1492 et 1500.",
-        "Etape 2 : Analyser l'apport amerindien originel et sa persistance particuliere dans les zones de haute altitude (Andes).",
-        "Etape 3 : Integrer la traite negriere atlantique et son impact majeur sur la composante afro-descendante, notamment sur le littoral.",
-        "Etape 4 : Conclure sur le concept de societe metissee et ses defis contemporains en termes d'integration."
+        "1. Métissage : brassage biologique et culturel entre populations d’origines différentes (Amérindiens, Européens, Africains). Exemple : au Mexique et au Brésil, les populations métisses forment la composante majoritaire de la société.",
+        "2. Latifundium : immense domaine agricole appartenant à un grand propriétaire ou à une firme agro-industrielle, opposé au minifundium (micro-exploitation). Exemple : les grandes fazendas de soja du Mato Grosso au Brésil ou les estancias en Argentine.",
+        "3. Macrocéphalie urbaine : poids démographique, économique et politique écrasant d’une ville principale par rapport au reste du réseau urbain national. Exemple : Buenos Aires concentre plus d’un tiers de la population argentine.",
+        "4. Tierra fría : étage bioclimatique montagnard compris entre 2 000 et 3 500 m d’altitude aux températures fraîches, favorable aux cultures tempérées et au peuplement. Exemple : le bassin de Bogotá (2 640 m) en Colombie ou Quito (2 850 m) en Équateur.",
+        "5. Habitat informel : quartier autoconstruit sans titre foncier légal ni équipements publics complets. Exemple : les favelas de Rio de Janeiro ou les villas miseria de Buenos Aires."
       ],
       "necessite_schema": false
     },
     {
       "numero": 3,
-      "type": "Sujet_Examen",
-      "titre": "Dissertation : Urbanisation et inegalites en Amerique latine",
-      "enonce": "Traitez le sujet suivant : 'L'urbanisation de l'Amerique latine : entre dynamisme metropolitain et fractures spatiales'. Rédigez l'introduction, l'esquisse du plan detaille et la conclusion.",
+      "type": "Approfondissement",
+      "titre": "Expliquer l’inégale répartition de la population latino-américaine",
+      "enonce": "À l’aide de facteurs naturels, historiques et économiques, expliquez pourquoi l’Amérique latine juxtapose des littoraux et hauts plateaux densément peuplés et d’immenses espaces intérieurs presque vides.",
       "corrige_etapes": [
-        "Etape 1 : Rediger l'introduction en posant le contexte (taux d'urbanisation de 80%), la definition des termes et la problematique : dans quelle mesure l'urbanisation rapide de l'Amerique latine reflete-t-elle les inegalites economiques et sociales du continent ?",
-        "Etape 2 : Structurer la partie I sur la puissance des metropoles et leur role dans la mondialisation (megalopoles, commandement economique).",
-        "Etape 3 : Structurer la partie II sur la fracture socio-spatiale interne (favelas vs quartiers riches, informalite).",
-        "Etape 4 : Rediger la conclusion en faisant le bilan et une ouverture sur les defis du developpement durable urbain."
+        "Étape 1 — Facteurs historiques (héritage précolombien et colonial) : les civilisations incas et aztèques s’étaient établies sur les hauts plateaux salubres (tierra fría), tandis que la colonisation espagnole et portugaise, fondée sur l’exportation de métaux précieux et de produits tropicaux vers l’Europe, a implanté des ports majeurs sur les littoraux (Rio de Janeiro, Buenos Aires, Lima-Callao, Carthagène).",
+        "Étape 2 — Facteurs naturels (contraintes et aménités) : les hautes vallées andines et les plaines tempérées de la Pampa offrent des conditions climatiques favorables, alors que l’Amazonie (chaleur humide, forêt dense, sols lessivés), le désert d’Atacama (hyper-aridité) et la Patagonie (froid, vent) constituent des milieux contraignants.",
+        "Étape 3 — Facteurs économiques contemporains : l’industrialisation du XXe siècle et l’insertion dans la mondialisation ont renforcé la polarisation autour des métropoles côtières et des capitales, accentuant l’exode rural vers les façades littorales malgré quelques fronts pionniers récents vers l’intérieur (Brasília inaugurée en 1960, Amazonie)."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Analyser les défis de la transition démographique latino-américaine",
+      "enonce": "Pourquoi peut-on affirmer que la transition démographique de l’Amérique latine constitue à la fois une opportunité économique à court terme et un défi social à moyen terme ? Appuyez-vous sur des données chiffrées et des exemples de pays.",
+      "corrige_etapes": [
+        "Étape 1 — Constat chiffré : l’ISF est passé de 5,8 enfants par femme en 1960 à environ 1,8 en 2024, et l’espérance de vie dépasse 75 ans. La croissance démographique annuelle a ralenti à 0,7 %.",
+        "Étape 2 — Opportunité (le dividende démographique) : la baisse rapide de la natalité réduit la part des moins de 15 ans et gonfle la proportion d’adultes en âge de travailler (15-64 ans). Si l’éducation et l’emploi formel suivent, cela stimule l’épargne et la croissance.",
+        "Étape 3 — Défis à moyen terme : l’informalité du travail (plus de 50 % des actifs en Amérique latine) limite la captation de ce dividende, tandis que le vieillissement rapide en Uruguay, à Cuba, au Chili ou au Brésil met sous tension les systèmes de retraite et de santé dans des pays qui vieillissent avant d’avoir atteint le niveau de richesse de l’Europe."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "Dissertation type BAC : Milieux naturels et dynamiques humaines en Amérique latine",
+      "enonce": "Sujet de dissertation (BAC Sénégal) : « Les milieux naturels de l’Amérique latine sont-ils davantage un atout ou une contrainte pour le peuplement et la mise en valeur du sous-continent ? » Proposez une introduction rédigée, un plan détaillé argumenté et une conclusion rédigée.",
+      "corrige_etapes": [
+        "Introduction rédigée : Étirée sur près de 11 000 km du Rio Grande au cap Horn, l’Amérique latine fascine par la démesure de ses milieux naturels : Cordillère des Andes, bassin amazonien, plaines de la Pampa et désert d’Atacama. Pourtant, ses 665 millions d’habitants occupent cet espace de manière extrêmement inégale, privilégiant les littoraux et quelques hauts plateaux au détriment d’un intérieur largement vide. Dès lors, les milieux naturels latino-américains constituent-ils un levier décisif de richesse et de peuplement ou un obstacle majeur au développement ? Nous verrons d’abord que la diversité naturelle offre des potentialités exceptionnelles, avant d’analyser les lourdes contraintes physiques et risques qui pèsent sur les sociétés, pour enfin montrer que le facteur humain et historique reste déterminant dans l’occupation de l’espace.",
+        "I. Des milieux naturels riches offrant des atouts majeurs pour le peuplement et l’économie : (A) Une diversité climatique et des terres agricoles exceptionnelles (Pampa argentine, Cerrado brésilien, étagement andin permettant des cultures variées du cacao au blé). (B) Des ressources minières, énergétiques et hydrauliques colossales (cuivre du Chili, lithium des salars andins, pétrole du Venezuela et du Brésil, fleuves géants comme l’Amazone et le Paraná avec le barrage d’Itaipu). (C) Un capital forestier et écologique unique (Amazonie, biodiversité, écotourisme au Costa Rica et au Pérou).",
+        "II. Des contraintes physiques sévères et des risques naturels majeurs : (A) Des barrières topographiques et des risques géologiques permanents (pentes abruptes des Andes gênant les communications est-ouest, séismes au Chili et au Mexique, volcanisme actif). (B) Des milieux bioclimatiques répulsifs (hyper-aridité de l’Atacama et du Sertão, excès d’eau et fragilité des sols lessivés de l’Amazonie, cyclones dans les Caraïbes et en Amérique centrale). (C) Un changement climatique qui amplifie les vulnérabilités (fonte des glaciers andins menaçant l’eau de Lima et La Paz, épisodes El Niño plus intenses).",
+        "III. Une mise en valeur surtout commandée par l’histoire et les choix humains : (A) Le poids de l’héritage précolombien et colonial expliquant la concentration sur les hauts plateaux et les façades littorales. (B) La capacité technique des sociétés à surmonter les contraintes (irrigation des déserts côtiers péruviens, fronts pionniers agricoles, tunnels transandins, BRT et téléphériques urbains). (C) Des déséquilibres qui tiennent moins à la nature qu’aux inégalités sociales (latifundia, macrocéphalie urbaine, déforestation non maîtrisée).",
+        "Conclusion rédigée : En définitive, les milieux naturels de l’Amérique latine présentent une profonde ambivalence : ils fournissent des ressources agricoles, minières et énergétiques de premier plan, mais opposent aussi des reliefs cloisonnés, des climats extrêmes et des risques tectoniques redoutables. Toutefois, aucun déterminisme naturel n’explique à lui seul la carte du peuplement : l’histoire coloniale, les structures foncières et les dynamiques métropolitaines ont façonné des territoires profondément contrastés. Aujourd’hui, le véritable défi de l’Amérique latine consiste à concilier la valorisation de ses immenses ressources naturelles avec la protection de ses écosystèmes vitaux, à commencer par l’Amazonie."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Commentaire de tableau statistique type BAC : Démographie et urbanisation en Amérique latine",
+      "enonce": "Document : Indicateurs démographiques et urbains de quelques pays d’Amérique latine (estimations 2024, ONU / Banque mondiale).\n- Brésil : 212 M hab. | ISF : 1,6 | Taux d’urbanisation : 88 % | Densité : 25 hab./km²\n- Mexique : 130 M hab. | ISF : 1,8 | Taux d’urbanisation : 82 % | Densité : 66 hab./km²\n- Argentine : 46 M hab. | ISF : 1,5 | Taux d’urbanisation : 92 % | Densité : 17 hab./km²\n- Bolivie : 12,4 M hab. | ISF : 2,5 | Taux d’urbanisation : 71 % | Densité : 11 hab./km²\n- Haïti : 11,8 M hab. | ISF : 2,7 | Taux d’urbanisation : 60 % | Densité : 425 hab./km²\n\nConsignes :\n1. Présentez le document et calculez la part cumulée du Brésil et du Mexique dans la population totale de l’Amérique latine (~665 M hab.).\n2. Comparez les dynamiques démographiques (ISF) entre ces cinq pays et expliquez les écarts observés.\n3. Analysez le contraste entre faibles densités nationales et très forts taux d’urbanisation, en distinguant le cas particulier d’Haïti.",
+      "corrige_etapes": [
+        "1. Présentation et calcul : Le document est un tableau statistique comparatif issu des données 2024 de l’ONU et de la Banque mondiale, présentant quatre indicateurs démographiques et spatiaux pour cinq pays représentatifs des différentes sous-régions latino-américaines. Population cumulée Brésil + Mexique = 212 + 130 = 342 millions d’habitants. Part dans l’Amérique latine = (342 / 665) x 100 = 51,4 %. À eux seuls, ces deux géants démographiques regroupent plus de la moitié de la population latino-américaine.",
+        "2. Comparaison des dynamiques démographiques (ISF) : Deux groupes se distinguent nettement. D’une part, l’Argentine (1,5), le Brésil (1,6) et le Mexique (1,8) ont achevé leur transition démographique et se situent nettement sous le seuil de renouvellement (2,1 enfants/femme), en raison d’une urbanisation ancienne, de la scolarisation féminine et de l’accès à la contraception. D’autre part, la Bolivie (2,5) et Haïti (2,7) conservent une fécondité supérieure au seuil de renouvellement, reflet d’un poids rural plus élevé, d’un revenu par habitant plus faible et d’un accès plus inégal aux services de santé et d’éducation.",
+        "3. Analyse du paradoxe densité / urbanisation : En Argentine (17 hab./km² pour 92 % d’urbains), au Brésil (25 hab./km² pour 88 %) et en Bolivie (11 hab./km² pour 71 %), la très faible densité moyenne coexiste avec une hyper-urbanisation. Cela traduit un peuplement en archipel : les populations se concentrent dans quelques grandes métropoles littorales ou andines (Buenos Aires, São Paulo, Santa Cruz, La Paz), laissant d’immenses territoires intérieurs (Amazonie, Patagonie, Chaco) presque vides. À l’inverse, Haïti combine un territoire insulaire exigu (27 750 km²), une pression démographique élevée (425 hab./km²) et une urbanisation moins avancée (60 %), ce qui accroît la pression sur les terres agricoles et la vulnérabilité environnementale."
       ],
       "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "Quel est le taux approximatif d'urbanisation en Amerique latine ?",
+      "question": "Quelle est la superficie approximative de l’Amérique latine ?",
       "options": [
-        "50 %",
-        "65 %",
-        "80 %",
-        "95 %"
-      ],
-      "correctIndex": 2,
-      "explanation": "L'Amerique latine est l'une des regions les plus urbanisees du monde en developpement, avec environ 80 % de sa population vivant en milieu urbain."
-    },
-    {
-      "question": "Quelle chaine de montagnes longe la cote occidentale de l'Amerique du Sud ?",
-      "options": [
-        "Les Rocky Mountains",
-        "La cordillere des Andes",
-        "La chaine des Appalaches",
-        "La sierra Madre"
+        "8,5 millions de km²",
+        "20,5 millions de km²",
+        "30,3 millions de km²",
+        "44 millions de km²"
       ],
       "correctIndex": 1,
-      "explanation": "La cordillere des Andes est la plus longue chaine de montagnes du monde et longe toute la facade pacifique de l'Amerique du Sud."
+      "explanation": "L’Amérique latine couvre environ 20,5 millions de km², du Mexique à la Terre de Feu, Caraïbes comprises."
     },
     {
-      "question": "Comment appelle-t-on les quartiers informels et spontanes au Bresil ?",
+      "question": "Quel phénomène géologique explique la formation de la Cordillère des Andes ?",
       "options": [
-        "Villas miseria",
-        "Pueblos jovenes",
+        "L’écartement de deux plaques continentales",
+        "La subduction de la plaque océanique de Nazca sous la plaque sud-américaine",
+        "L’érosion glaciaire d’un vieux bouclier précambrien",
+        "L’accumulation d’alluvions fluviales"
+      ],
+      "correctIndex": 1,
+      "explanation": "La convergence et la subduction de la plaque Nazca sous la plaque sud-américaine expliquent le soulèvement andin, les séismes et le volcanisme."
+    },
+    {
+      "question": "Quel est le point culminant de la Cordillère des Andes et de tout le continent américain ?",
+      "options": [
+        "Le mont Chimborazo (6 263 m)",
+        "Le mont Aconcagua (6 962 m)",
+        "Le pic d’Orizaba (5 636 m)",
+        "Le mont Huascarán (6 768 m)"
+      ],
+      "correctIndex": 1,
+      "explanation": "Situé en Argentine près de la frontière chilienne, l’Aconcagua culmine à 6 962 m."
+    },
+    {
+      "question": "Quel courant océanique froid contribue à l’hyper-aridité du désert d’Atacama ?",
+      "options": [
+        "Le Gulf Stream",
+        "Le courant du Brésil",
+        "Le courant de Humboldt (ou du Pérou)",
+        "Le courant des Canaries"
+      ],
+      "correctIndex": 2,
+      "explanation": "Le courant froid de Humboldt refroidit les masses d’air côtières, empêchant la convection et les précipitations sur le littoral nord-chilien et péruvien."
+    },
+    {
+      "question": "À quel étage bioclimatique andin correspond la culture traditionnelle du café (1 000 à 2 000 m) ?",
+      "options": [
+        "Tierra caliente",
+        "Tierra templada",
+        "Tierra fría",
+        "Páramo"
+      ],
+      "correctIndex": 1,
+      "explanation": "La tierra templada (1 000-2 000 m, températures douces entre 17 et 23 °C) est l’étage privilégié de la caféiculture en Colombie et en Amérique centrale."
+    },
+    {
+      "question": "Quelle est la population approximative de l’Amérique latine en 2024 ?",
+      "options": [
+        "320 millions d’habitants",
+        "665 millions d’habitants",
+        "1,1 milliard d’habitants",
+        "450 millions d’habitants"
+      ],
+      "correctIndex": 1,
+      "explanation": "L’Amérique latine et les Caraïbes comptent environ 665 millions d’habitants, dont plus de la moitié au Brésil et au Mexique."
+    },
+    {
+      "question": "Quels pays composent principalement l’« Amérique euro-latine » du Cône Sud ?",
+      "options": [
+        "Bolivie, Pérou et Équateur",
+        "Argentine, Uruguay et Chili",
+        "Haïti, Jamaïque et Cuba",
+        "Guatemala, Honduras et Nicaragua"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le Cône Sud (Argentine, Uruguay, Chili et sud du Brésil) a reçu une immigration européenne massive aux XIXe et XXe siècles."
+    },
+    {
+      "question": "Quel est aujourd’hui l’ordre de grandeur de l’indice synthétique de fécondité (ISF) moyen en Amérique latine ?",
+      "options": [
+        "5,5 enfants par femme",
+        "3,8 enfants par femme",
+        "1,8 enfant par femme",
+        "0,9 enfant par femme"
+      ],
+      "correctIndex": 2,
+      "explanation": "L’ISF latino-américain est tombé autour de 1,8 enfant par femme, passant sous le seuil de renouvellement des générations (2,1)."
+    },
+    {
+      "question": "Quel pays latino-américain a connu depuis 2015 le plus important exode migratoire intra-régional (plus de 7,7 millions de départs) ?",
+      "options": [
+        "L’Uruguay",
+        "Le Venezuela",
+        "Le Costa Rica",
+        "Le Paraguay"
+      ],
+      "correctIndex": 1,
+      "explanation": "La crise économique et politique au Venezuela a entraîné le départ de plus de 7,7 millions de personnes, majoritairement accueillies en Colombie, au Pérou, en Équateur et au Chili."
+    },
+    {
+      "question": "Comment désigne-t-on les grands domaines agricoles hérités de la colonisation qui ont alimenté l’exode rural ?",
+      "options": [
+        "Les ejidos",
+        "Les latifundia",
+        "Les polders",
+        "Les kibboutz"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les latifundia (ou haciendas/fazendas) concentrent la terre entre peu de mains, poussant les paysans sans terre vers les villes."
+    },
+    {
+      "question": "Quelles sont les deux plus grandes mégapoles d’Amérique latine (plus de 20 millions d’habitants chacune) ?",
+      "options": [
+        "Lima et Santiago",
+        "São Paulo et Mexico",
+        "Bogotá et Caracas",
+        "Montevideo et Quito"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les aires métropolitaines de São Paulo et de Mexico dépassent chacune les 22 millions d’habitants."
+    },
+    {
+      "question": "Comment appelle-t-on les quartiers d’habitat précaire et informel en Argentine ?",
+      "options": [
         "Favelas",
+        "Villas miseria",
+        "Bidonvilles",
         "Townships"
       ],
-      "correctIndex": 2,
-      "explanation": "Les favelas sont les quartiers precaires et informels qui caracterisent les grandes metropoles bresiliennes comme Rio de Janeiro ou Sao Paulo."
-    },
-    {
-      "question": "Quel phenomene geologique explique la presence de la cordillere des Andes ?",
-      "options": [
-        "Une dorsale oceanique",
-        "Une subduction de plaques tectoniques",
-        "Un point chaud volcanique continental",
-        "Un rifting continental"
-      ],
       "correctIndex": 1,
-      "explanation": "Les Andes resultent de la subduction de la plaque oceanique de Nazca sous la plaque continentale Sud-Americaine."
-    },
-    {
-      "question": "Quel systeme foncier rural traditionnel caracterise les inegalites terriennes en Amerique latine ?",
-      "options": [
-        "Le kolkhoze",
-        "Le latifundio",
-        "Le hedgerow",
-        "Le openfield"
-      ],
-      "correctIndex": 1,
-      "explanation": "Le latifundio designe une immense propriete fonciere aux mains de grands proprietaires, s'opposant aux petites exploitations (minifundio)."
+      "explanation": "Les quartiers précaires portent des noms locaux variés : villas miseria en Argentine, favelas au Brésil, pueblos jóvenes au Pérou, ranchos au Venezuela."
     }
   ],
   "fiche_memo": [
-    "Un relief meridien structure en trois grands ensembles : Andes a l'ouest, bassins fluviaux au centre, boucliers anciens a l'est.",
-    "Une population marquee par un fort metissage historique entre Amerindiens, Europeens et Africains.",
-    "Une transition urbaine achevee avec pres de 80 % de la population vivant en ville.",
-    "Des metropoles puissantes mais caracterisees par de fortes fractures socio-spatiales (favelas, quartiers securises).",
-    "Des inegalites foncières rurales persistantes a travers l'opposition latifundio / minifundio."
+    "L’Amérique latine (20,5 millions de km², ~665 millions d’hab.) regroupe le Mexique, l’Amérique centrale, les Caraïbes et l’Amérique du Sud.",
+    "Relief sud-américain en trois bandes méridiennes : Cordillère des Andes à l’ouest (subduction, Aconcagua 6 962 m), plaines centrales (Amazone, Orénoque, Paraná) et boucliers anciens à l’est (Guyanes, Brésil, Patagonie).",
+    "Grande diversité climatique (équatorial en Amazonie, aride dans l’Atacama sous l’effet du courant de Humboldt, tempéré dans la Pampa) et étagement montagnard (tierra caliente, templada, fría, helada).",
+    "Peuplement tricontinental métissé (Amérindiens, Européens, Africains) structuré en trois aires : indo-métisse, afro-latine et euro-latine.",
+    "Transition démographique quasi achevée : l’ISF moyen (~1,8) est inférieur au seuil de renouvellement, annonçant un vieillissement rapide.",
+    "Répartition très inégale (~32 hab./km²) : fortes densités littorales et sur les hauts plateaux, immenses vides intérieurs (Amazonie, Patagonie).",
+    "Hyper-urbanisation (> 81 % de citadins), macrocéphalie urbaine et mégapoles géantes (São Paulo, Mexico, Buenos Aires) marquées par une forte ségrégation socio-spatiale (barrios cerrados vs favelas/villas miseria).",
+    "Des politiques urbaines innovantes émergent face aux crises métropolitaines : BRT (Bogotá, Curitiba) et téléphériques urbains (Medellín, La Paz)."
   ],
   "lexique": [
     {
-      "terme": "Cordillere",
-      "definition": "Ensemble de chaines de montagnes de haute altitude caracterisees par une structure jeune et plissees."
+      "terme": "Altiplano",
+      "definition": "Haut plateau intra-andin situé entre 3 500 et 4 200 m d’altitude, principalement en Bolivie et au Pérou, foyer de peuplement ancien et zone minière majeure."
     },
     {
-      "terme": "Metissage",
-      "definition": "Melange de populations d'origines ethniques et culturelles diffenrentes formant une nouvelle communaute."
+      "terme": "Courant de Humboldt",
+      "definition": "Courant marin froid longeant la côte pacifique du Chili et du Pérou, responsable de l’hyper-aridité du désert d’Atacama mais aussi de la richesse halieutique des eaux péruviennes."
     },
     {
-      "terme": "Favela",
-      "definition": "Quartier populeux et precaire de type slum ou bidonville developpe sur les collines ou les peripheries des villes bresiliennes."
+      "terme": "Étagement bioclimatique",
+      "definition": "Succession de milieux climatiques et végétaux en fonction de l’altitude dans les montagnes intertropicales (tierra caliente, templada, fría, helada)."
     },
     {
-      "terme": "Latifundio",
-      "definition": "Grande propriete agricole rurale caracteristique des structures agraires inegales de l'Amerique latine."
+      "terme": "Latifundium",
+      "definition": "Très grande exploitation agricole concentrée entre les mains d’un grand propriétaire ou d’une firme, contrastant avec le minifundium (micro-parcelle paysanne)."
     },
     {
-      "terme": "Altisurface",
-      "definition": "Plateau d'altitude elevee situe au sein d'une chaine de montagnes (ex: l'Altiplano andin)."
+      "terme": "Macrocéphalie urbaine",
+      "definition": "Hypertrophie démographique, économique et politique de la première ville d’un pays par rapport au reste de l’armature urbaine."
     },
     {
-      "terme": "Exode rural",
-      "definition": "Migration definitive des populations des campagnes vers les villes."
+      "terme": "Métissage",
+      "definition": "Processus biologique et culturel de croisement entre populations d’origines géographiques diverses (amérindienne, européenne, africaine, asiatique)."
+    },
+    {
+      "terme": "Remesas",
+      "definition": "Transferts d’argent envoyés vers leur pays d’origine par les migrants latino-américains installés à l’étranger, notamment aux États-Unis et en Espagne."
+    },
+    {
+      "terme": "Selva",
+      "definition": "Forêt dense équatoriale sempervirente du bassin amazonien, caractérisée par une biodiversité exceptionnelle et une forte humidité permanente."
+    },
+    {
+      "terme": "Ségrégation socio-spatiale",
+      "definition": "Séparation géographique des groupes sociaux dans la ville, visible entre quartiers fermés sécurisés (barrios cerrados) et quartiers d’habitat informel (favelas, villas miseria)."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Relief",
+      "front": "Quelles sont les trois grandes unités de relief de l’Amérique du Sud d’ouest en est ?",
+      "back": "1. La Cordillère des Andes à l’ouest (chaîne jeune de subduction) ; 2. Les grands bassins sédimentaires au centre (Orénoque, Amazonie, Chaco-Pampa) ; 3. Les boucliers anciens à l’est (Guyanes, plateau brésilien, Patagonie)."
+    },
+    {
+      "tag": "Climat",
+      "front": "Quels sont les quatre étages bioclimatiques des Andes tropicales ?",
+      "back": "Tierra caliente (0-1 000 m, cultures tropicales), Tierra templada (1 000-2 000 m, café), Tierra fría (2 000-3 500 m, céréales et capitales andines), Tierra helada / páramo (> 3 500 m, élevage de lamas et glaces)."
+    },
+    {
+      "tag": "Populations",
+      "front": "Quelles sont les trois grandes aires ethnoculturelles de l’Amérique latine ?",
+      "back": "L’Amérique indo-métisse (Mexique, Andes, Amérique centrale), l’Amérique afro-latine (Caraïbes, Nordeste brésilien, côtes vénézuélienne et colombienne) et l’Amérique euro-latine (Argentine, Uruguay, Chili, sud du Brésil)."
+    },
+    {
+      "tag": "Démographie",
+      "front": "Où en est la transition démographique de l’Amérique latine en 2024 ?",
+      "back": "Elle est presque achevée : l’ISF moyen est tombé à ~1,8 enfant/femme (sous le seuil de renouvellement de 2,1), l’espérance de vie atteint ~75,5 ans et le vieillissement s’accélère."
+    },
+    {
+      "tag": "Urbanisation",
+      "front": "Pourquoi parle-t-on d’hyper-urbanisation et de macrocéphalie en Amérique latine ?",
+      "back": "Plus de 81 % des Latino-Américains vivent en ville (plus fort taux du Sud) et une seule métropole concentre souvent 30 à 45 % de la population nationale (Buenos Aires, Santiago, Lima, Montevideo)."
+    },
+    {
+      "tag": "Villes",
+      "front": "Citez quatre noms locaux donnés à l’habitat précaire en Amérique latine.",
+      "back": "Favelas (Brésil), villas miseria (Argentine), pueblos jóvenes (Pérou), ranchos (Venezuela) ou poblaciones (Chili)."
     }
   ],
   "metadata_future": {
     "wolof_pret": false
-  },
-  "partie": "Programme officiel",
-  "resume_court": "Etude des milieux naturels contrastes de l'Amerique latine, de sa societe issue du metissage historique et de son urbanisation acceleree generee d'inegalites."
+  }
 }

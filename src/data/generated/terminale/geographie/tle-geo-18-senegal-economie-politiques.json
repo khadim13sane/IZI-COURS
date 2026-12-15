@@ -6,228 +6,443 @@
   "numero_chapitre": 18,
   "titre_chapitre": "Le Sénégal : problèmes économiques et politiques de développement",
   "duree_heures": 4,
+  "partie": "Partie VI — L’Afrique et le Sénégal",
+  "resume_court": "Synthèse complète de l’économie sénégalaise et des stratégies de développement depuis 1960 : bilan sectoriel (agriculture, pêche, tourisme, mines, hydrocarbures Sangomar et GTA, industrie, tertiaire), fragilités structurelles (déficit commercial, dette, chômage des jeunes, informalité) et évolution des politiques publiques jusqu’au bilan du PSE (2014-2023) et au nouveau référentiel « Vision Sénégal 2050 ».",
   "objectifs_pedagogiques": [
-    "Dresser le bilan sectoriel de l'economie senegalaise dans ses dimensions primaire, secondaire et tertiaire",
-    "Identifier avec precision les defis structurels majeurs tels que le deficit commercial, le chomage des jeunes et la dette",
-    "Analyser la portee et les limites des politiques de developpement successives jusqu'au PSE et la Vision Senegal 2050"
+    "Analyser la structure sectorielle de l’économie sénégalaise (primaire, secondaire, tertiaire) et ses mutations récentes (hydrocarbures, mines, numérique).",
+    "Diagnostiquer les problèmes structurels majeurs : déficit chronique de la balance commerciale, poids de la dette publique, sous-emploi des jeunes et prédominance du secteur informel.",
+    "Retracer l’évolution historique des politiques économiques du Sénégal (1960 à nos jours) : socialisme africain, plans d’ajustement structurel (PAS), DSRP/SCA et Plan Sénégal Émergent (PSE).",
+    "Présenter les grands axes et les défis de mise en œuvre du nouveau référentiel stratégique « Vision Sénégal 2050 » (souveraineté, transformation systémique, pôles territoires).",
+    "Maîtriser la dissertation et le commentaire de tableau macroéconomique sur le développement du Sénégal au BAC."
   ],
   "prerequis": [
-    "Connaissance generale de la geographie physique et humaine du Senegal",
-    "Notions de base sur le sous-developpement, la mondialisation et les politiques economiques en Afrique de l'Ouest"
+    "Connaissance des milieux naturels, de la démographie (RGPH-5) et de la question de l’eau au Sénégal (Chapitres 16 et 17).",
+    "Notions d’économie générale (PIB, secteurs primaire/secondaire/tertiaire, balance commerciale, dette publique, IDE).",
+    "Connaissance des organisations régionales ouest-africaines (UEMOA, CEDEAO)."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Quel secteur d’activité représente aujourd’hui plus de 50 % du PIB du Sénégal ?",
+      "options": [
+        "Le secteur primaire (agriculture et pêche)",
+        "Le secteur secondaire (industrie et mines)",
+        "Le secteur tertiaire (commerce, transports, télécoms, services)",
+        "Le secteur extractif uniquement"
+      ],
+      "correctIndex": 2,
+      "explanation": "Le secteur tertiaire génère plus de 52 à 55 % du PIB sénégalais (commerce, télécommunications, finances, transports, tourisme), alors que le primaire pèse ~16 % tout en employant encore près de la moitié des actifs."
+    },
+    {
+      "question": "Quels sont les deux grands projets pétrolier et gazier offshore entrés en production au Sénégal à partir de 2024-2025 ?",
+      "options": [
+        "Taïba et Sabodala",
+        "Sangomar (pétrole) et Grand Tortue Ahmeyim / GTA (gaz)",
+        "Diama et Manantali",
+        "Bargny et Sendou"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le champ pétrolier offshore de Sangomar (premier baril en juin 2024) et le champ gazier transfrontalier Sénégal-Mauritanie de Grand Tortue Ahmeyim (GTA) marquent l’entrée du Sénégal dans l’ère des hydrocarbures."
+    },
+    {
+      "question": "Quel nouveau référentiel stratégique de développement a été lancé par les autorités sénégalaises en 2024 pour succéder au PSE ?",
+      "options": [
+        "Le Plan d’Ajustement Structurel (PAS)",
+        "La Vision Sénégal 2050 (Agenda national de transformation)",
+        "Le Plan Marshall Ouest-Africain",
+        "La Stratégie de Croissance Accélérée (SCA)"
+      ],
+      "correctIndex": 1,
+      "explanation": "Lancée en octobre 2024, la Vision Sénégal 2050 vise une transformation systémique fondée sur la souveraineté économique, le capital humain, l’aménagement en pôles territoires et la bonne gouvernance."
+    }
   ],
   "sections": [
     {
-      "titre": "1. Structure sectorielle de l'economie senegalaise : entre fragilites et mutations",
+      "titre": "1. Structure sectorielle de l’économie sénégalaise : potentialités et mutations",
       "explication_complete": [
-        "L'economie du Senegal presente la physionomie classique d'un pays en development avec une transition structurelle lente. Le secteur primaire, longtemps dominant, regroupe l'agriculture, l'elevage, la peche et la sylviculture. L'agriculture demeure structurellement dependante de la pluviometrie, malgre les efforts d'intensification et d'irrigation dans la vallee du fleuve Senegal et les Niayes. L'arachide, culture de rente historique, connait des soubresauts lies aux difficultes de commercialisation et au vieillissement des vergers. La peche, pilier de la securite alimentaire et pourvoyeuse de devises, souffre de la surexploitation des ressources halieutiques et de la concurrence des navires-usines etrangers.",
-        "Le secteur secondaire englobe les industries manufacturieres, les industries extractives et le secteur du batiment et des travaux publics. Longtemps caracterise par une faible valeur ajoutee et une forte extraversion, il connait un dynamisme nouveau grace aux decouvertes recentes d'hydrocarbures offshore (champs de Grand Tortue Ahmeyim et Sangomar). Toutefois, la transformation locale des matieres premieres reste insuffisante pour inverser durablement la tendance de la balance commerciale.",
-        "Le secteur tertiaire constitue le veritable moteur de la croissance economique senegalaise, representant plus de la moitie du Produit Interieur Brut. Il est domine par le commerce, les transports (notamment le corridor Dakar-Bamako), les telecommunications et les services financiers. La position strategique de Dakar comme carrefour regional renforce ce profil tertiaire, bien que l'economie informelle y occupe une place preponderante, echappant en grande partie au systeme fiscal et statistique formel."
+        "Avec un PIB d’environ 32 à 34 milliards de dollars en 2024 (deuxième économie de l’UEMOA derrière la Côte d’Ivoire), le Sénégal présente une économie dominée par les services mais encore fortement marquée par la ruralité de son emploi. Le secteur primaire (environ 16 à 17 % du PIB) emploie près de 45 à 50 % de la population active. L’agriculture associe cultures vivrières (mil, riz dans la vallée du fleuve et en Casamance, maïs, manioc, niébé), horticulture dynamique dans les Niayes (oignons, mangues, tomates) et cultures de rente (arachide, coton, anacarde). Elle reste toutefois handicapée par sa dépendance à la pluviométrie, la faiblesse de la mécanisation et les difficultés de commercialisation. La pêche (artisanale et industrielle), pilier de la sécurité alimentaire (~70 % des apports en protéines animales) et source majeure de devises, traverse une crise grave liée à la surexploitation des stocks, à la concurrence des chalutiers étrangers et aux usines de farine de poisson.",
+        "Le secteur secondaire (environ 25 % du PIB) est en pleine mutation. L’industrie manufacturière, concentrée à plus de 80 % dans la région de Dakar et autour de Diamniadio (Plateforme industrielle internationale P2ID), repose sur l’agroalimentaire (huileries, sucrerie CSS, conserveries), les matériaux de construction (cimenteries Sococim, Dangote, Ciments du Sahel faisant du Sénégal un exportateur régional de ciment) et la chimie (ICS : phosphates et acide phosphorique). Les industries extractives connaissent un essor remarquable : l’or dans la région de Kédougou (Sabodala-Massawa, Mako — devenu le premier produit d’exportation du Sénégal), les sables minéralisés (zircon et ilménite à Diogo/Grande Côte), les phosphates et le fer de la Falémé en perspective.",
+        "Surtout, le Sénégal entre dans une ère énergétique nouvelle avec la mise en exploitation de ses gisements d’hydrocarbures offshore : le champ pétrolier de Sangomar (au large de Rufisque/Mbour, premier baril extrait en juin 2024, capacité ~100 000 barils/jour) et le méga-gisement gazier transfrontalier Sénégal-Mauritanie de Grand Tortue Ahmeyim (GTA, au large de Saint-Louis), sans oublier le gisement gazier de Yakaar-Teranga destiné au marché domestique (« Gas-to-Power »). Combiné à un mix renouvelable déjà avancé (parc éolien de Taïba Ndiaye de 158 MW et centrales solaires de Senergy, Bokhol, Malicounda représentant ~30 % de la puissance installée), le gaz domestique vise à abaisser durablement le coût de l’électricité pour les ménages et les usines.",
+        "Enfin, le secteur tertiaire constitue le principal moteur du PIB (plus de 52 à 55 %). Il s’appuie sur la position de hub régional de Dakar : le Port autonome de Dakar (porte d’entrée maritime du Mali via le corridor Dakar-Bamako, complété par le futur port en eau profonde de Ndayane), l’aéroport international Blaise Diagne (AIBD), les télécommunications et la fintech (Orange, Yas, Wave), les services bancaires de l’UEMOA et le tourisme (Petite Côte/Saly, Casamance/Cap Skirring, Saint-Louis, Sine-Saloum). Ce tertiaire est néanmoins hypertrophié par un vaste commerce de détail informel à faible productivité."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "Transition structurelle et croissance",
-          "contenu": "Une economie est consideree en transition structurelle reussie lorsque la part du secteur secondaire et des services a forte valeur ajoutee augmente durablement au detriment du secteur primaire de subsistance."
+          "titre": "Répartition sectorielle approximative du PIB sénégalais",
+          "contenu": "Secteur primaire : ~16-17 % du PIB (mais ~45-50 % des actifs) | Secteur secondaire : ~25-26 % du PIB (industrie, BTP, mines, hydrocarbures en hausse) | Secteur tertiaire : ~53-55 % du PIB (commerce, transports, télécoms, services, tourisme)."
         },
         {
-          "type": "ATTENTION",
-          "titre": "Le mirage de la tertiarisation sans industrialisation",
-          "contenu": "Au Senegal, le secteur tertiaire est souvent un refuge pour le sous-emploi urbain (commerce de rue, informalite) plutot qu'une economie de services avances, ce qui limite son impact sur la reduction durable de la pauvrete."
+          "type": "EXEMPLE_RESOLU",
+          "titre": "De l’arachide à l’or et aux hydrocarbures : la mutation des exportations",
+          "contenu": "Alors que l’arachide représentait plus de 70 % des exportations à l’indépendance, les exportations sénégalaises sont aujourd’hui dominées par l’or (Kédougou), les produits pétroliers/pétrole brut (Sangomar), l’acide phosphorique (ICS), les produits halieutiques, le ciment, le zircon et l’horticulture."
         }
       ],
-      "formules": [
-        "PIB = Valeur ajoutee (Primaire) + Valeur ajoutee (Secondaire) + Valeur ajoutee (Tertiaire) + Taxes sur les produits - Subventions"
-      ]
+      "formules": []
     },
     {
-      "titre": "2. Les defis structurels majeurs de l'economie senegalaise",
+      "titre": "2. Des problèmes structurels persistants : déficit extérieur, dette, emploi et informalité",
       "explication_complete": [
-        "Le developpement economique et social du Senegal se heurte a des defis structurels persistants. Le premier d'entre eux est le deficit commercial chronique. Le pays importe massivement des produits alimentaires (riz, ble, lait), des produits energetiques et des biens d'equipement, tandis que ses exportations reposent sur un nombre restreint de produits (produits halieutiques, or, arachide, acide phosphorique). Cette structure des echanges entraine une degradation continue des termes de l'echange.",
-        "Le deuxieme defi majeur concerne l'emploi et l'insertion socio-economique de la jeunesse. Avec une population tres jeune, le marche du travail formel est incapable d'absorber les flux massifs de diplomates et de non-diplomes arrivant chaque annee sur le marche. Cette situation alimente le sous-emploi, le chomage structurel et pousse une partie de la jeunesse a emprunter les chemins perillets de l'emigration clandestine.",
-        "Enfin, la question de la dette publique et de la dependance exterieure pese lourdement sur les marges de manœuvre budgetaires de l'Etat. Pour financer ses infrastructures d'envergure, le Senegal a accru son endettement, reduisant l'espace fiscal necessaire pour repondre aux urgences sociales en matiere de sante, d'education et de lutte contre la pauvrete rurale."
+        "Malgré une croissance économique soutenue durant la décennie 2014-2023 (autour de 5 à 6 % par an hors Covid-19) et les perspectives liées aux hydrocarbures, l’économie sénégalaise souffre de déséquilibres structurels profonds. Le premier est le déficit chronique de la balance commerciale : le Sénégal importe beaucoup plus qu’il n’exporte, notamment des produits alimentaires de base (riz, blé, lait, huiles), des produits pétroliers raffinés, des machines et des biens manufacturés. Ce déséquilibre traduit une faible transformation locale des productions agricoles et minières et une forte dépendance vis-à-vis des marchés extérieurs (Union européenne, Chine, Inde, Russie, pays du Golfe).",
+        "Le deuxième défi majeur concerne la soutenabilité des finances publiques et de la dette. Les investissements massifs dans les infrastructures, les subventions énergétiques et alimentaires destinées à contenir la vie chère, ainsi que les chocs internationaux (Covid-19, inflation mondiale) ont fortement alourdi le déficit budgétaire et la dette publique (réévaluée à la hausse lors de l’audit des finances publiques de 2024, dépassant le plafond communautaire de 70 % du PIB fixé par l’UEMOA). L’assainissement budgétaire, l’élargissement de l’assiette fiscale et la transparence dans la gestion des revenus pétroliers et gaziers (fonds intergénérationnel) sont devenus impératifs.",
+        "Le troisième verrou est l’ampleur du chômage, du sous-emploi et de l’économie informelle. Chaque année, plus de 300 000 jeunes arrivent sur le marché du travail alors que le secteur formel privé et public n’en absorbe qu’une minorité. L’économie informelle concentre plus de 85 % des emplois (petit commerce, artisanat, transport, agriculture familiale), offrant une soupape sociale indispensable mais échappant en grande partie à la fiscalité, à la protection sociale et au crédit bancaire. L’inadéquation entre les formations universitaires classiques et les besoins techniques des entreprises alimente la frustration des jeunes diplômés et pousse une partie de la jeunesse vers l’émigration irrégulière.",
+        "Enfin, des freins transversaux réduisent la compétitivité globale du pays : un coût de l’électricité encore élevé pour les PME industrielles, des inégalités territoriales aiguës entre Dakar et les régions intérieures, la vulnérabilité climatique de l’agriculture et de la pêche, ainsi que la cherté du coût de la vie (loyers, alimentation, transport) qui fragilise le pouvoir d’achat des ménages."
       ],
       "encadres": [
+        {
+          "type": "ATTENTION",
+          "titre": "Ne pas surestimer l’effet immédiat du pétrole et du gaz",
+          "contenu": "Les recettes des hydrocarbures (Sangomar, GTA) constituent une opportunité budgétaire et énergétique majeure, mais ne suffiront pas à elles seules à développer le Sénégal : elles doivent être gérées avec transparence pour éviter la « malédiction des ressources » et financer l’agriculture, l’industrie et l’éducation."
+        },
         {
           "type": "METHODE",
-          "titre": "Analyser une situation de deficit commercial en dissertation",
-          "contenu": "Pour traiter le deficit commercial du Senegal, il convient de structurer l'analyse autour de trois axes : 1) Identifier la structure des exportations et la vulnerabilite aux cours mondiaux ; 2) Expliquer la dependance aux importations alimentaires et energetiques ; 3) Proposer des solutions basees sur la substitution aux importations et la diversification."
+          "titre": "Articuler diagnostic économique et enjeux sociaux au BAC",
+          "contenu": "Une bonne copie sur l’économie sénégalaise montre toujours le lien entre les grands agrégats macroéconomiques (déficit commercial, dette, PIB) et le vécu concret des populations (cherté de la vie, emploi des jeunes, exode rural, émigration)."
         }
-      ]
+      ],
+      "formules": []
     },
     {
-      "titre": "3. Politiques de developpement : du PSE a la Vision Senegal 2050",
+      "titre": "3. Des indépendances au PSE (1960-2023) : bilan des politiques de développement",
       "explication_complete": [
-        "Face a ces defis, les pouvoirs publics senegalais ont initie plusieurs strategies de planification economique. Le Plan Senegal Emergent (PSE), lance en 2014, a constitue le cadre de reference de la politique economique et sociale. Axe sur trois piliers (la transformation structurelle de l'economie et croissance, le capital humain, la protection sociale et le developpement durable), le PSE a permis la realisation d'infrastructures structurantes majeures telles que l'Aeroport International Blaise Diagne (AIBD), le Train Express Regional (TER), les autoroutes a peage et des parcs industriels.",
-        "Malgré des taux de croissance soutenus avant la crise pandemique, le PSE a montre des limites dans sa capacite a redistribuer equitablement les fruits de la croissance et a resoudre la question de la cherte de la vie et des inegalites territoriales entre Dakar et les regions interieures.",
-        "Dans cette dynamique de refondation et de quete de souverainete, la Vision Senegal 2050 a ete introducee comme nouveau referentiel des politiques publiques. Elle ambitionne de batir un Senegal souverain, juste et prospere, en mettant l'accent sur la transformation locale des ressources, la bonne gouvernance, la transition energetique, l'autosuffisance alimentaire et l'industrialisation endogene."
+        "Depuis l’indépendance en 1960, le Sénégal a expérimenté plusieurs générations de politiques économiques reflétant l’évolution du contexte mondial. De 1960 à 1979, sous la présidence de Léopold Sédar Senghor (et l’impulsion initiale de Mamadou Dia), l’État adopte un « socialisme africain » planifié : nationalisation ou encadrement de la filière arachidière (ONCAD), création d’entreprises publiques et plans quadriennaux visant à diversifier l’économie. Mais les sécheresses sévères des années 1970, les chocs pétroliers et les déficits des sociétés parapubliques plongent le pays dans une grave crise financière.",
+        "Les années 1980 et 1990 sont marquées par les Plans d’Ajustement Structurel (PAS) imposés par le FMI et la Banque mondiale sous la présidence d’Abdou Diouf (Nouvelle Politique Agricole en 1984, Nouvelle Politique Industrielle en 1986). L’État se désengage des secteurs productifs, privatise des entreprises publiques et réduit les dépenses sociales ; la dévaluation de 50 % du franc CFA en janvier 1994 restaure partiellement la compétitivité des exportations mais provoque un choc social sévère et un essor de l’informel. Dans les années 2000, sous Abdoulaye Wade, le Sénégal bénéficie de l’initiative PPTE d’allègement de la dette et lance les Documents de Stratégie de Réduction de la Pauvreté (DSRP), la Stratégie de Croissance Accélérée (SCA) et de grands chantiers d’infrastructures (autoroute à péage, lancement de l’AIBD, GOANA pour l’agriculture).",
+        "De 2014 à 2023, sous la présidence de Macky Sall, le Plan Sénégal Émergent (PSE) sert de référentiel unique autour de trois axes : (1) Transformation structurelle de l’économie et croissance ; (2) Capital humain, protection sociale et développement durable ; (3) Gouvernance, institutions, paix et sécurité. Le PSE affiche des réalisations visibles et structurantes : modernisation des infrastructures de transport (achèvement de l’AIBD, autoroute Ila Touba, pont de la Sénégambie, Train Express Régional TER, Bus Rapid Transit BRT, désenclavement par le PUDC), création du pôle urbain de Diamniadio, essor des énergies renouvelables (~30 % du mix électrique), mise en service de KMS3 et extension des bourses de sécurité familiale et de la Couverture Maladie Universelle (CMU).",
+        "Toutefois, le bilan critique du PSE met en lumière d’importantes limites : la croissance économique est restée insuffisamment inclusive et trop tirée par le BTP financé par la dette extérieure ; l’industrialisation manufacturière et la souveraineté alimentaire n’ont pas atteint les objectifs escomptés ; le déficit commercial et l’endettement public se sont fortement creusés ; et le chômage massif des jeunes ainsi que les déséquilibres régionaux au profit de Dakar ont persisté, alimentant une forte demande de rupture économique et de gouvernance."
       ],
       "encadres": [
         {
-          "type": "EXEMPLE_RESOLU",
-          "titre": "Illustration des poles de developpement territoriaux",
-          "contenu": "La creation de poles regionaux de developpement (comme le pole Senegal Oriental ou le pole Nord) vise a corriger les desequilibres spatiaux herites de la colonisation, centras sur l'axe Dakar-Thies."
+          "type": "REGLE",
+          "titre": "Frise chronologique des politiques de développement du Sénégal",
+          "contenu": "1960-1979 : Planification et « socialisme africain » (ONCAD) | 1980-1999 : Plans d’Ajustement Structurel (PAS, NPA, NPI, dévaluation du FCFA 1994) | 2000-2013 : DSRP, SCA, grands travaux (AIBD, autoroute) | 2014-2023 : Plan Sénégal Émergent (PSE : TER, BRT, Diamniadio, Ila Touba, PUDC) | Depuis 2024 : Vision Sénégal 2050."
+        },
+        {
+          "type": "METHODE",
+          "titre": "Faire un bilan nuancé du PSE au BAC",
+          "contenu": "Éviter tout jugement partisan. Un bilan géographique rigoureux distingue les acquis indéniables (infrastructures modernes, énergie renouvelable, KMS3, désenclavement rural) et les limites structurelles (endettement accru, dépendance alimentaire et commerciale, emploi des jeunes insuffisant)."
         }
-      ]
+      ],
+      "formules": []
+    },
+    {
+      "titre": "4. La Vision Sénégal 2050 : vers une transformation systémique et souveraine",
+      "explication_complete": [
+        "À la suite de l’alternance démocratique de mars 2024 (présidence de Bassirou Diomaye Faye et gouvernement d’Ousmane Sonko), le Sénégal a adopté en octobre 2024 un nouveau référentiel stratégique de long terme : « Sénégal 2050 : Agenda national de transformation », accompagné d’une Stratégie Nationale de Développement (SND 2025-2029) et d’un plan quinquennal prioritaire. Cette vision ambitionne de bâtir « une nation souveraine, juste et prospère » en corrigeant le modèle extraverti et endetté hérité des décennies précédentes.",
+        "La Vision Sénégal 2050 repose sur quatre axes stratégiques complémentaires. Le premier axe, « Économie compétitive », mise sur une transformation endogène : atteinte de la souveraineté alimentaire (modernisation de l’agriculture, maîtrise de l’eau, coopératives agricoles communautaires, transformation locale de l’arachide, du riz, de l’anacarde et des produits halieutiques), industrialisation fondée sur le contenu local et la valorisation du pétrole et du gaz (« Gas-to-Power » et pétrochimie), soutien massif aux PME nationales et essor de l’économie numérique.",
+        "Le deuxième axe, « Aménagement et développement durable », rompt avec l’hypercentralisation dakaroise en structurant le territoire autour de huit « pôles territoires » viables et complémentaires (Dakar, Thiès, Diourbel-Louga, Nord/Saint-Louis-Matam, Centre/Kaolack-Fatick-Kaffrine, Est/Tambacounda-Kédougou, Sud/Casamance), chacun spécialisé selon ses avantages comparatifs (agro-industrie, mines, pêche, tourisme, logistique). Le troisième axe, « Capital humain et équité sociale », place au centre la réforme du système éducatif et de la formation professionnelle (sciences, métiers techniques, numérique), la santé universelle et la réduction du coût de la vie.",
+        "Enfin, le quatrième axe, « Bonne gouvernance et engagement africain », érige la transparence budgétaire, la lutte contre la corruption, la renégociation équilibrée des contrats miniers, pétroliers et de pêche, ainsi que la mobilisation fiscale interne en conditions préalables du développement. Sur le plan géopolitique, le Sénégal affirme une diplomatie de souveraineté ouverte : approfondissement de l’intégration ouest-africaine (UEMOA, CEDEAO, ZLECAf), promotion d’un dialogue apaisé dans la sous-région et partenariats économiques diversifiés et mutuellement bénéfiques avec l’ensemble du monde."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Les quatre axes de la Vision Sénégal 2050 (lancée en 2024)",
+          "contenu": "1. Économie compétitive et souveraine (transformation locale, souveraineté alimentaire et énergétique) ; 2. Aménagement durable en pôles territoires équilibrés ; 3. Capital humain et équité sociale (éducation, formation technique, santé) ; 4. Bonne gouvernance, souveraineté et intégration africaine."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Comment les pôles territoires répondent au défi géographique du Sénégal",
+          "contenu": "Au lieu de concentrer toutes les usines à Dakar, l’approche en pôles territoires vise à transformer l’or et les minerais à Kédougou-Tambacounda, développer l’agro-industrie rizicole et maraîchère dans la vallée du fleuve et les Niayes, valoriser les fruits et le riz en Casamance et renforcer la logistique autour de Kaolack et Thiès."
+        }
+      ],
+      "formules": []
     }
   ],
   "exercices": [
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Analyse de la balance commerciale du Senegal",
-      "enonce": "A partir de donnees statistiques fictives mais realistes, calculez le taux de couverture des importations par les exportations pour le Senegal sachant que les exportations s'levent a 2500 milliards de FCFA et les importations a 5000 milliards de FCFA. Commentez ce resultat au regard des defis economiques du pays.",
+      "titre": "Identifier les pôles et moteurs de l’économie sénégalaise",
+      "enonce": "Pour chacun des cinq éléments suivants, indiquez le secteur économique concerné, la localisation au Sénégal et l’importance pour l’économie nationale : (1) Sangomar ; (2) Sabodala-Massawa ; (3) Taïba Ndiaye ; (4) P2ID de Diamniadio ; (5) Port autonome de Dakar.",
       "corrige_etapes": [
-        "Etape 1 : Rappeler la formule du taux de couverture : (Exportations / Importations) * 100.",
-        "Etape 2 : Appliquer les valeurs numeriques : (2500 / 5000) * 100 = 50 pourcent.",
-        "Etape 3 : Conclure et commenter : Le taux de couverture est de 50 pourcent, ce qui signifie que le Senegal ne couvre que la moitie de ses achats a l'exterieur par ses ventes. Cela reflete un deficit commercial structurel profond necessitant une politique active de promotion des exportations et de substitution aux importations."
+        "1. Sangomar : secteur secondaire (hydrocarbures offshore), situé au large de Rufisque/Mbour ; premier champ pétrolier en production du Sénégal (juin 2024, ~100 000 barils/j), générateur de nouvelles recettes publiques et de croissance.",
+        "2. Sabodala-Massawa : secteur secondaire (mines), situé dans la région de Kédougou ; principale mine d’or industrielle faisant de l’or le premier produit d’exportation du Sénégal.",
+        "3. Taïba Ndiaye : secteur secondaire (énergie renouvelable), région de Thiès ; plus grand parc éolien d’Afrique de l’Ouest (158 MW), pilier de la transition énergétique sénégalaise.",
+        "4. P2ID de Diamniadio : secteur secondaire (industrie manufacturière), pôle urbain de Diamniadio ; parc industriel moderne visant à attirer les investissements, développer la transformation locale et créer des emplois hors du centre de Dakar.",
+        "5. Port autonome de Dakar : secteur tertiaire (transports et logistique), Dakar ; hub maritime majeur d’Afrique de l’Ouest assurant l’essentiel du commerce extérieur sénégalais et le transit vers le Mali."
       ],
       "necessite_schema": false
     },
     {
       "numero": 2,
-      "type": "Approfondissement",
-      "titre": "Le secteur informel : frein ou bouée de sauvetage ?",
-      "enonce": "Redigez un argumentaire structure montrant le paradoxe du secteur informel au Senegal. Vous montrerez d'une part son role d'amortisseur social face au chomage, et d'autre part son impact negatif sur les recettes fiscales de l'Etat.",
+      "type": "Application",
+      "titre": "Retracer l’évolution des politiques économiques du Sénégal",
+      "enonce": "Présentez en quatre étapes chronologiques (1960-1979, 1980-1999, 2014-2023, depuis 2024) l’évolution des stratégies de développement économique du Sénégal.",
       "corrige_etapes": [
-        "Etape 1 : Introduction definissant le secteur informel et son poids preponderant dans l'economie senegalaise.",
-        "Etape 2 : Developper l'argument de l'amortisseur social : creation d'emplois de subsistance, reponse immediate a la pauvrete urbaine et rurale, flexibilite.",
-        "Etape 3 : Developper l'argument du frein au developpement : manque a gagner fiscal majeur pour l'Etat, absence de protection sociale pour les travailleurs, concurrence deloyale envers le secteur formel.",
-        "Etape 4 : Conclusion ouvrant sur la necessite d'une transition progressive vers l'economie formelle par l'incitation et la formalisation."
+        "1. 1960-1979 (Planification et socialisme africain) : fort encadrement étatique de l’économie et de la filière arachidière (ONCAD), suivi d’une crise liée aux sécheresses et aux chocs pétroliers.",
+        "2. 1980-1999 (Plans d’Ajustement Structurel) : désengagement de l’État sous l’égide du FMI et de la Banque mondiale (NPA, NPI, privatisations) et dévaluation du franc CFA en 1994.",
+        "3. 2014-2023 (Plan Sénégal Émergent - PSE) : investissements massifs dans les infrastructures (TER, BRT, AIBD, Ila Touba, Diamniadio), énergies renouvelables et protection sociale, mais avec une hausse de la dette et des déficits.",
+        "4. Depuis 2024 (Vision Sénégal 2050) : nouvelle stratégie centrée sur la souveraineté alimentaire et énergétique, la transformation locale des ressources, les pôles territoires, le capital humain et la bonne gouvernance."
       ],
       "necessite_schema": false
     },
     {
       "numero": 3,
-      "type": "Sujet_Examen",
-      "titre": "Dissertation de geographie : Les defis de l'industrialisation au Senegal",
-      "enonce": "Le Senegal aspire a devenir un pays emerge grace a une industrialisation acceleree. Analysez les atouts dont dispose le pays ainsi que les obstacles majeurs qui entravent la transformation structurelle de son economie.",
+      "type": "Approfondissement",
+      "titre": "Pourquoi la pêche sénégalaise est-elle en crise malgré 700 km de côtes ?",
+      "enonce": "Expliquez l’importance socio-économique de la pêche au Sénégal, puis analysez les facteurs internes et externes qui menacent aujourd’hui sa durabilité.",
       "corrige_etapes": [
-        "Etape 1 : Poser la problematique : dans quelle mesure le Senegal parvient-il a valoriser ses potentialites pour s'industrialiser malgre les pesanteurs structurelles ?",
-        "Etape 2 : Analyser les atouts : position geographique strategique, decouvertes recentes d'hydrocarbures (energie), main-d'œuvre jeune, creation de parcs industriels (Diamniadio).",
-        "Etape 3 : Exposer les obstacles : cout eleve de l'energie, deficit d'infrastructures logistiques dans certaines regions, faiblesse du marche interieur solvable, concurrence internationale.",
-        "Etape 4 : Rediger une synthese ouvrant sur les orientations de la Vision Senegal 2050."
+        "Étape 1 — Importance stratégique : grâce au courant froid des Canaries et à l’upwelling, les eaux sénégalaises sont historiquement très poissonneuses. La pêche emploie directement et indirectement plus de 600 000 personnes (pêcheurs artisans, femmes transformatrices), fournit ~70 % des protéines animales des ménages et représente un poste majeur d’exportation.",
+        "Étape 2 — Facteurs de crise : surexploitation des stocks pélagiques (sardinelles), pêche illicite, non déclarée et non réglementée (INN), concurrence des chalutiers industriels étrangers (accords de pêche contestés), prolifération d’usines de farine et d’huile de poisson captant le poisson destiné à la consommation locale, et effets du réchauffement océanique.",
+        "Étape 3 — Pistes de sortie : repos biologiques respectés, surveillance maritime renforcée, renégociation souveraine des accords de pêche, régulation stricte des usines de farine de poisson et développement de l’aquaculture."
       ],
       "necessite_schema": false
     },
     {
       "numero": 4,
-      "type": "Application",
-      "titre": "Schema de la structure sectorielle du PIB",
-      "enonce": "Representez et commentez la repartition theorique du PIB senegalais entre les trois grands secteurs d'activite.",
+      "type": "Approfondissement",
+      "titre": "Hydrocarbures (Sangomar et GTA) : opportunité ou risque pour le Sénégal ?",
+      "enonce": "Montrez comment l’exploitation du pétrole de Sangomar et du gaz de Grand Tortue Ahmeyim (GTA) peut transformer l’économie sénégalaise, tout en identifiant les risques à éviter.",
       "corrige_etapes": [
-        "Etape 1 : Identifier les parts approximatives : Primaire (environ 15 a 17 pourcent), Secondaire (environ 24 a 25 pourcent), Tertiaire (plus de 50 pourcent).",
-        "Etape 2 : Dessiner un diagramme circulaire illustrant ces proportions.",
-        "Etape 3 : Analyser la predominance du tertiaire et la faiblesse relative du primaire."
+        "Étape 1 — Opportunités : hausse sensible de la croissance du PIB et des recettes fiscales, amélioration progressive de la balance commerciale, baisse du coût de l’électricité grâce à la stratégie « Gas-to-Power » (gaz domestique remplaçant le fioul importé), développement d’industries dérivées (engrais, pétrochimie) et emplois qualifiés via la loi sur le contenu local.",
+        "Étape 2 — Risques (« malédiction des ressources ») : dépendance budgétaire à des cours mondiaux volatils, délaissement de l’agriculture et de l’industrie (syndrome hollandais), risques environnementaux pour la pêche côtière (Saint-Louis, Petite Côte) et tensions sociales si les retombées ne profitent pas aux populations.",
+        "Étape 3 — Garde-fous : transparence totale (ITIE, publication des contrats), gestion rigoureuse du fonds intergénérationnel et réinvestissement prioritaire de la rente dans l’éducation, l’agriculture irriguée et l’industrialisation."
       ],
-      "necessite_schema": true,
-      "description_schema": "Diagramme circulaire representant la repartition sectorielle du PIB au Senegal avec le tertiaire en majorite absolue, suivi du secondaire et du primaire."
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "Dissertation type BAC : L’économie sénégalaise entre fragilités structurelles et perspectives de transformation",
+      "enonce": "Sujet de dissertation (BAC Sénégal) : « L’économie sénégalaise dispose-t-elle aujourd’hui des leviers nécessaires pour surmonter ses déséquilibres structurels et réussir sa transformation ? » Rédigez une introduction, un plan détaillé et une conclusion.",
+      "corrige_etapes": [
+        "Introduction rédigée : Deuxième puissance économique de l’UEMOA et carrefour atlantique stable de l’Afrique de l’Ouest, le Sénégal aborde une étape décisive de son histoire économique. Fort d’une population jeune de 18,1 millions d’habitants (RGPH-5, 2023), d’infrastructures modernisées et de l’entrée en production de ses hydrocarbures (Sangomar et GTA), le pays nourrit de fortes ambitions d’émergence. Pourtant, son économie reste grevée par un déficit commercial chronique, un endettement élevé, un secteur informel massif et un sous-emploi préoccupant des jeunes. Dès lors, dans quelle mesure le Sénégal possède-t-il les atouts et les stratégies capables de lever ses verrous structurels ? Nous dresserons d’abord le diagnostic des fragilités persistantes de l’économie sénégalaise, avant d’analyser ses nouveaux moteurs de croissance, puis d’évaluer la portée des politiques de développement jusqu’à la Vision Sénégal 2050.",
+        "I. Les fragilités structurelles persistantes de l’économie sénégalaise : (A) Un secteur primaire vulnérable (agriculture pluviale à > 90 %, dépendance aux importations alimentaires de riz et blé, crise de la pêche liée à la surexploitation). (B) Une extraversion commerciale et financière coûteuse (déficit structurel de la balance commerciale, faible transformation locale, poids élevé de la dette publique dépassant la norme UEMOA). (C) Des déséquilibres sociaux et territoriaux lourds (plus de 85 % d’emplois informels, > 300 000 jeunes arrivant chaque année sur le marché du travail, macrocéphalie de Dakar concentrant > 55 % du PIB).",
+        "II. Des atouts stratégiques et de nouveaux moteurs de croissance : (A) Une position géostratégique et logistique de premier plan (Port de Dakar, futur port de Ndayane, AIBD, corridor Dakar-Bamako, stabilité politique). (B) L’essor des ressources extractives et énergétiques : or de Kédougou, phosphates, zircon, pétrole de Sangomar, gaz de GTA et Yakaar-Teranga (« Gas-to-Power »), combinés à un mix renouvelable performant (~30 %, éolien de Taïba Ndiaye et parcs solaires). (C) Un capital humain jeune, connecté et soutenu par une diaspora dynamique (fintech/mobile money, transferts de la diaspora > 1 600 milliards FCFA/an, pôles agricoles des Niayes, de la vallée du fleuve et de la Casamance).",
+        "III. Des politiques publiques en quête de transformation systémique : (A) Les enseignements des politiques passées (limites du tout-État, coût social des PAS, bilan contrasté du PSE entre infrastructures modernes — TER, BRT, Diamniadio, KMS3 — et hausse de la dette). (B) Les ruptures portées par la Vision Sénégal 2050 : souveraineté alimentaire et énergétique, transformation industrielle locale, contenu local et rééquilibrage spatial autour de huit pôles territoires. (C) Les conditions incontournables du succès : assainissement budgétaire, bonne gouvernance des revenus pétroliers et gaziers, réforme de l’éducation/formation technique et approfondissement de l’intégration régionale (UEMOA, CEDEAO, ZLECAf).",
+        "Conclusion rédigée : L’économie sénégalaise se trouve à la croisée des chemins. Ses fragilités — dépendance alimentaire, déficit commercial, dette et chômage des jeunes — demeurent réelles et exigent des réformes courageuses. Néanmoins, la combinaison d’infrastructures modernes, d’une énergie moins chère grâce au gaz et aux renouvelables, d’une jeunesse entreprenante et d’une volonté renouvelée de souveraineté économique offre une fenêtre historique. C’est par la rigueur de la gouvernance, la transformation locale de ses richesses et l’essor équilibré des pôles territoires que le Sénégal concrétisera l’ambition de la Vision 2050."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Commentaire de tableau statistique type BAC : Structure du commerce extérieur et des secteurs au Sénégal",
+      "enonce": "Document : Principaux postes du commerce extérieur du Sénégal en 2023 (d’après ANSD, valeurs arrondies en milliards de FCFA).\n- Exportations totales : ~3 250 Md FCFA, dont Or non monétaire (620), Produits pétroliers (580), Acide phosphorique et engrais (310), Produits halieutiques (290), Ciment et matériaux (165), Arachide et huile (145), Zircon/titane (130), Horticulture (95).\n- Importations totales : ~6 650 Md FCFA, dont Produits pétroliers bruts et raffinés (1 780), Machines, appareils et véhicules (1 350), Produits alimentaires — riz, blé, lait, huiles (1 180), Produits chimiques et pharmaceutiques (560), Fer et acier (390).\n\nConsignes :\n1. Présentez le document, calculez le solde de la balance commerciale et le taux de couverture des importations par les exportations en 2023.\n2. Calculez la part cumulée (en %) des produits pétroliers et des produits alimentaires dans les importations totales, puis expliquez ce que révèle ce chiffre.\n3. Analysez la structure des exportations sénégalaises et proposez trois leviers concrets pour réduire durablement ce déficit commercial.",
+      "corrige_etapes": [
+        "1. Présentation et calculs macroéconomiques : Le document présente la structure par grands produits des exportations et importations du Sénégal en 2023 (source ANSD, en milliards de FCFA). Solde commercial = Exportations - Importations = 3 250 - 6 650 = -3 400 milliards de FCFA (déficit massif). Taux de couverture = (3 250 / 6 650) x 100 = 48,9 % : les exportations couvrent à peine la moitié des importations.",
+        "2. Poids de l’énergie et de l’alimentation dans les importations : Cumul produits pétroliers + produits alimentaires = 1 780 + 1 180 = 2 960 milliards de FCFA, soit (2 960 / 6 650) x 100 = 44,5 % des importations totales. Cela révèle une double dépendance structurelle : dépendance énergétique (achats coûteux d’hydrocarbures pour l’électricité et les transports) et dépendance alimentaire (achats massifs de riz, blé, lait et huiles malgré un fort potentiel agricole).",
+        "3. Analyse des exportations et leviers de rééquilibrage : Les exportations sont diversifiées par rapport à l’époque de la monoculture arachidière (l’or pèse 19,1 %, devant les produits pétroliers, les phosphates et la pêche), mais restent majoritairement composées de produits primaires ou semi-transformés. Trois leviers concrets : (a) souveraineté alimentaire (irrigation vallée du fleuve/Casamance, transformation locale du riz, des céréales locales et du lait) pour couper la facture alimentaire ; (b) souveraineté énergétique (pétrole de Sangomar, gaz de GTA/Yakaar-Teranga pour la production électrique, raffinage SAR et énergies renouvelables) pour réduire la facture pétrolière ; (c) industrialisation et transformation locale (agro-industrie, chimie, pôles territoires) pour exporter des biens à plus forte valeur ajoutée sur le marché de la ZLECAf."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "Quel secteur d'activite domine le plus le Produit Interieur Brut (PIB) du Senegal ?",
+      "question": "Quel rang économique occupe le Sénégal au sein de l’UEMOA ?",
       "options": [
-        "Le secteur primaire",
-        "Le secteur secondaire",
-        "Le secteur tertiaire",
-        "Le secteur quaternaire"
+        "1er rang",
+        "2e rang (derrière la Côte d’Ivoire)",
+        "5e rang",
+        "8e rang"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le Sénégal est la deuxième économie de l’UEMOA derrière la Côte d’Ivoire."
+    },
+    {
+      "question": "Quel est devenu le premier produit d’exportation du Sénégal en valeur au cours des dernières années ?",
+      "options": [
+        "L’arachide",
+        "L’or (région de Kédougou)",
+        "Le coton",
+        "Le sel"
+      ],
+      "correctIndex": 1,
+      "explanation": "Grâce aux mines industrielles de la région de Kédougou (Sabodala-Massawa, Mako), l’or s’est hissé au premier rang des exportations sénégalaises."
+    },
+    {
+      "question": "Quel champ pétrolier offshore a produit le premier baril de pétrole du Sénégal en juin 2024 ?",
+      "options": [
+        "Grand Tortue Ahmeyim",
+        "Sangomar",
+        "Yakaar-Teranga",
+        "Kayar"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le gisement offshore de Sangomar a démarré sa production en juin 2024 avec une capacité cible d’environ 100 000 barils par jour."
+    },
+    {
+      "question": "Avec quel pays voisin le Sénégal partage-t-il le gisement gazier offshore Grand Tortue Ahmeyim (GTA) ?",
+      "options": [
+        "La Gambie",
+        "La Mauritanie",
+        "La Guinée-Bissau",
+        "Le Mali"
+      ],
+      "correctIndex": 1,
+      "explanation": "GTA est un projet gazier transfrontalier développé conjointement par le Sénégal et la Mauritanie au large de leur frontière maritime."
+    },
+    {
+      "question": "Quel est le plus grand parc éolien d’Afrique de l’Ouest, situé au Sénégal (158 MW) ?",
+      "options": [
+        "Le parc de Taïba Ndiaye",
+        "Le parc de Podor",
+        "Le parc de Kédougou",
+        "Le parc de Ziguinchor"
+      ],
+      "correctIndex": 0,
+      "explanation": "Situé dans la région de Thiès, le parc éolien de Taïba Ndiaye (158 MW) contribue fortement au mix renouvelable (~30 % de la capacité installée)."
+    },
+    {
+      "question": "Quelle part approximative des emplois au Sénégal relève du secteur informel ?",
+      "options": [
+        "Environ 20 %",
+        "Environ 45 %",
+        "Plus de 85 %",
+        "Moins de 10 %"
       ],
       "correctIndex": 2,
-      "explanation": "Le secteur tertiaire, porte par le commerce, les services et les transports, represente plus de la moitie du PIB senegalais."
+      "explanation": "Plus de 85 % des actifs travaillent dans le secteur informel (agriculture familiale, petit commerce, artisanat, services)."
     },
     {
-      "question": "Quel est le principal facteur de vulnerabilite de l'agriculture senegalaise ?",
+      "question": "En quelle année a eu lieu la dévaluation de 50 % du franc CFA qui a marqué la période des Plans d’Ajustement Structurel ?",
       "options": [
-        "Le manque total de terres arables",
-        "La dependance extreme a la pluviometrie (agriculture pluviale)",
-        "L'absence totale de main-d'œuvre rurale",
-        "L'exclusivite de l'agriculture biologique"
-      ],
-      "correctIndex": 1,
-      "explanation": "L'agriculture senegalaise reste tres largement tributaire des aleas climatiques et de la pluviometrie saisonniere."
-    },
-    {
-      "question": "Quel plan a servi de referentiel economique majeur au Senegal de 2014 a recemment ?",
-      "options": [
-        "Le Plan Ajustement Structurel",
-        "Le Plan Senegal Emergent (PSE)",
-        "Le Programme de Developpement Rural",
-        "La Vision 2025"
-      ],
-      "correctIndex": 1,
-      "explanation": "Le Plan Senegal Emergent (PSE), lance en 2014, a structure la politique economique et les investissements d'infrastructures du pays."
-    },
-    {
-      "question": "Quel defi majeur caracterise la balance commerciale du Senegal ?",
-      "options": [
-        "Un excedent commercial chronique",
-        "Une absence totale d'echanges exterieurs",
-        "Un deficit commercial chronique lie aux fortes importations",
-        "Une balance strictement equilibree"
+        "1974",
+        "1984",
+        "1994",
+        "2004"
       ],
       "correctIndex": 2,
-      "explanation": "Le Senegal importe beaucoup plus de biens (produits alimentaires, energie) qu'il n'en exporte, creant un deficit commercial persistant."
+      "explanation": "La dévaluation du franc CFA a été décidée à Dakar en janvier 1994 pour restaurer la compétitivité des économies de la zone franc."
     },
     {
-      "question": "Quelle decouverte recente renforce le potentiel energetique et industriel du Senegal ?",
+      "question": "Quelle période a couvert le Plan Sénégal Émergent (PSE) ?",
       "options": [
-        "L'exploitation intensive du charbon de bois",
-        "Les gisements d'hydrocarbures offshore (petrole et gaz)",
-        "L'exploitation exclusive de l'energie nucleaire",
-        "Les vastes gisements d'uranium continental"
+        "1980-1995",
+        "2000-2012",
+        "2014-2023",
+        "2025-2050"
       ],
-      "correctIndex": 1,
-      "explanation": "Les decouvertes de petrole et de gaz offshore (Sangomar, Grand Tortue Ahmajem) ouvrent de nouvelles perspectives energetiques et industrielles."
+      "correctIndex": 2,
+      "explanation": "Lancé en 2014, le PSE a constitué le cadre de politique économique et sociale du Sénégal jusqu’en 2023."
     },
     {
-      "question": "Quel est l'un des impacts negatifs majeurs du secteur informel au Senegal ?",
+      "question": "Combien de « pôles territoires » la Vision Sénégal 2050 prévoit-elle pour rééquilibrer le développement du pays ?",
       "options": [
-        "Il cree trop d'emplois salaries",
-        "Il prive l'Etat de recettes fiscales importantes",
-        "Il surcharge systematiquement le budget de la fonction publique",
-        "Il elimine totalement la pauvrete urbaine"
+        "2 pôles",
+        "4 pôles",
+        "8 pôles territoires",
+        "20 pôles"
+      ],
+      "correctIndex": 2,
+      "explanation": "La Vision Sénégal 2050 structure l’aménagement autour de 8 pôles territoires complémentaires pour dépasser la macrocéphalie de Dakar."
+    },
+    {
+      "question": "Quelle part approximative des protéines animales consommées au Sénégal provient de la pêche ?",
+      "options": [
+        "Environ 15 %",
+        "Environ 35 %",
+        "Environ 70 %",
+        "Environ 95 %"
+      ],
+      "correctIndex": 2,
+      "explanation": "La pêche fournit environ 70 % des protéines animales de la population sénégalaise, rendant sa préservation vitale pour la sécurité alimentaire."
+    },
+    {
+      "question": "Que signifie la stratégie « Gas-to-Power » envisagée par le Sénégal avec ses ressources gazières ?",
+      "options": [
+        "Exporter 100 % du gaz brut vers l’Europe",
+        "Utiliser le gaz domestique pour produire une électricité moins chère et plus propre pour le pays",
+        "Remplacer totalement le solaire par le charbon",
+        "Fermer les centrales électriques existantes"
       ],
       "correctIndex": 1,
-      "explanation": "Le secteur informel echappe en grande partie aux impots, ce qui reduit les ressources budgetaires de l'Etat pour financer les services publics."
+      "explanation": "Le « Gas-to-Power » consiste à alimenter les centrales électriques nationales avec du gaz sénégalais (GTA, Yakaar-Teranga) afin de réduire les importations de fioul et le coût de l’électricité."
+    },
+    {
+      "question": "Quel plafond de dette publique par rapport au PIB est fixé par les critères de convergence de l’UEMOA ?",
+      "options": [
+        "30 % du PIB",
+        "50 % du PIB",
+        "70 % du PIB",
+        "120 % du PIB"
+      ],
+      "correctIndex": 2,
+      "explanation": "Le Pacte de convergence de l’UEMOA fixe le plafond de l’encours de la dette publique à 70 % du PIB."
     }
   ],
   "fiche_memo": [
-    "Le secteur tertiaire domine l'economie senegalaise (plus de 50 pourcent du PIB), tire par les services et le commerce.",
-    "Le deficit commercial est structurel en raison de la forte facture des importations alimentaires et energetiques.",
-    "L'agriculture souffre de sa dependance aux aleas climatiques et de la lenteur de sa modernisation.",
-    "Le Plan Senegal Emergent (PSE) a axe ses efforts sur les infrastructures structurantes et l'amelioration du capital humain.",
-    "La Vision Senegal 2050 ambitionne de batir une economie souveraine, inclusive et axee sur la transformation locale.",
-    "Le chomage des jeunes et le poids du secteur informel constituent des defis sociaux et economiques majeurs."
+    "Économie sénégalaise (~32-34 Md USD, 2e de l’UEMOA) dominée par le tertiaire (~53-55 % du PIB), devant le secondaire (~25 %) et le primaire (~16-17 % mais ~45-50 % des actifs).",
+    "Mutations productives majeures : essor de l’or (Kédougou, 1re exportation), cimenteries, phosphates (ICS), énergies renouvelables (~30 % de la capacité, Taïba Ndiaye) et entrée dans les hydrocarbures (pétrole Sangomar 2024, gaz GTA).",
+    "Secteur primaire fragilisé : agriculture encore pluviale à > 90 % et crise de la pêche (surexploitation, chalutiers étrangers, usines de farine de poisson).",
+    "Quatre défis structurels : déficit commercial chronique (taux de couverture ~49 %, facture énergétique et alimentaire lourde), poids élevé de la dette publique, informalité (> 85 % des emplois) et sous-emploi des jeunes (> 300 000 nouveaux entrants/an).",
+    "Trajectoire des politiques : planification et socialisme africain (1960-1979), Plans d’Ajustement Structurel et dévaluation du FCFA en 1994 (1980-1999), DSRP/SCA (2000-2013).",
+    "Bilan contrasté du PSE (2014-2023) : infrastructures modernes (TER, BRT, AIBD, Ila Touba, Diamniadio, KMS3), mais endettement accru et transformation industrielle/alimentaire insuffisante.",
+    "Vision Sénégal 2050 (lancée en 2024) : 4 axes (économie compétitive souveraine, aménagement en 8 pôles territoires, capital humain/équité sociale, bonne gouvernance et intégration africaine).",
+    "Enjeu clé : utiliser la rente gazière/pétrolière avec transparence (« Gas-to-Power », fonds intergénérationnel) pour financer la souveraineté alimentaire, l’industrialisation locale et l’emploi des jeunes."
   ],
   "lexique": [
     {
       "terme": "Balance commerciale",
-      "definition": "Difference en valeur entre les exportations et les importations de marchandises d'un pays."
+      "definition": "Différence entre la valeur des exportations et celle des importations de marchandises d’un pays ; elle est structurellement déficitaire au Sénégal."
+    },
+    {
+      "terme": "Contenu local",
+      "definition": "Ensemble des règles imposant aux compagnies minières et pétrolières d’employer de la main-d’œuvre nationale et de recourir aux entreprises et fournisseurs sénégalais."
+    },
+    {
+      "terme": "Gas-to-Power",
+      "definition": "Stratégie énergétique consistant à utiliser le gaz naturel produit localement pour alimenter les centrales électriques afin d’abaisser le coût de l’électricité."
+    },
+    {
+      "terme": "Grand Tortue Ahmeyim (GTA)",
+      "definition": "Méga-gisement de gaz naturel offshore partagé entre le Sénégal et la Mauritanie au large de Saint-Louis."
+    },
+    {
+      "terme": "Plan d’Ajustement Structurel (PAS)",
+      "definition": "Programme de réformes libérales (privatisations, rigueur budgétaire, ouverture commerciale) appliqué dans les années 1980-1990 sous l’égide du FMI et de la Banque mondiale."
+    },
+    {
+      "terme": "Pôles territoires",
+      "definition": "Huit grands ensembles régionaux intégrés promus par la Vision Sénégal 2050 pour décentraliser l’économie et réduire la macrocéphalie de Dakar."
+    },
+    {
+      "terme": "PSE (Plan Sénégal Émergent)",
+      "definition": "Référentiel de politique économique et sociale mis en œuvre entre 2014 et 2023 autour de la transformation structurelle, du capital humain et de la gouvernance."
+    },
+    {
+      "terme": "Sangomar",
+      "definition": "Premier champ pétrolier offshore du Sénégal, entré en production en juin 2024 au large de Rufisque et Mbour."
     },
     {
       "terme": "Secteur informel",
-      "definition": "Ensemble d'activites economiques qui echappent a la reglementation officielle, au controle fiscal et aux statistiques formelles."
+      "definition": "Activités économiques non enregistrées fiscalement et dépourvues de protection sociale formelle, qui concentrent plus de 85 % des emplois au Sénégal."
     },
     {
-      "terme": "Transition structurelle",
-      "definition": "Modification profonde de la structure d'une economie, caracterisee par le transfert des activites du secteur primaire vers les secteurs secondaire et tertiaire."
+      "terme": "Vision Sénégal 2050",
+      "definition": "Agenda national de transformation lancé en 2024 visant la souveraineté alimentaire et énergétique, l’industrialisation endogène, l’équité territoriale et la bonne gouvernance."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Secteurs",
+      "front": "Quelle est la part approximative de chaque secteur dans le PIB du Sénégal ?",
+      "back": "Tertiaire : ~53-55 % ; Secondaire : ~25-26 % ; Primaire : ~16-17 % (bien qu’il emploie encore près de 45 à 50 % des actifs)."
     },
     {
-      "terme": "Plan Senegal Emergent (PSE)",
-      "definition": "Referentiel de politique economique et sociale adopte en 2014 pour mener le Senegal sur la voie de l'emergence."
+      "tag": "Hydrocarbures",
+      "front": "Quels sont les deux projets phares qui font entrer le Sénégal dans l’ère pétrolière et gazière ?",
+      "back": "Sangomar (pétrole offshore, premier baril en juin 2024) et Grand Tortue Ahmeyim / GTA (gaz naturel partagé avec la Mauritanie), complétés par Yakaar-Teranga."
     },
     {
-      "terme": "Souverainete economique",
-      "definition": "Capacite d'un Etat a maitriser ses ressources strategiques, sa production et ses choix economiques sans dependance excessive exterieure."
+      "tag": "Déficit",
+      "front": "Quels deux grands postes représentent près de 45 % des importations du Sénégal ?",
+      "back": "Les produits pétroliers (énergie) et les produits alimentaires de base (riz, blé, lait, huiles), expliquant le déficit chronique de la balance commerciale."
     },
     {
-      "terme": "Valeur ajoutee",
-      "definition": "Richesse reelle creee par une entreprise ou un secteur d'activite au cours de son processus de production."
+      "tag": "PSE",
+      "front": "Citez trois réalisations majeures et deux limites principales du PSE (2014-2023).",
+      "back": "Réalisations : TER/BRT, autoroute Ila Touba, pôle de Diamniadio, KMS3, mix renouvelable (~30 %). Limites : forte hausse de la dette publique, déficit commercial et emploi des jeunes insuffisant."
+    },
+    {
+      "tag": "Sénégal 2050",
+      "front": "Quels sont les quatre axes stratégiques de la Vision Sénégal 2050 (2024) ?",
+      "back": "1. Économie compétitive et souveraine ; 2. Aménagement durable en 8 pôles territoires ; 3. Capital humain et équité sociale ; 4. Bonne gouvernance et engagement africain."
+    },
+    {
+      "tag": "Pêche",
+      "front": "Pourquoi la pêche est-elle un secteur vital mais en crise au Sénégal ?",
+      "back": "Elle fournit ~70 % des protéines animales et > 600 000 emplois, mais souffre de la surexploitation, de la pêche illicite, des chalutiers étrangers et des usines de farine de poisson."
     }
   ],
   "metadata_future": {
     "wolof_pret": false
-  },
-  "partie": "Programme officiel",
-  "resume_court": "Etude approfondie de la structure sectorielle de l'economie du Senegal, de ses defis structurels (deficit commercial, emploi, dette) et des politiques de developpement menees du PSE a la Vision Senegal 2050."
+  }
 }

@@ -6,77 +6,140 @@
   "numero_chapitre": 1,
   "titre_chapitre": "Le système-monde : des espaces interdépendants",
   "duree_heures": 6,
+  "partie": "Partie I — Le système-monde",
+  "resume_court": "Analyse du système-monde contemporain : intensification des flux matériels et immatériels, hiérarchisation inégale entre centres d’impulsion, périphéries intégrées et marges, jeu complexe des acteurs (FMN, États, organisations internationales, sociétés civiles) et défis d’une gouvernance mondiale multipolaire.",
   "objectifs_pedagogiques": [
-    "Définir le système-monde et la mondialisation à travers l'analyse des flux de biens, de capitaux, d'informations et d'hommes.",
-    "Identifier la pluralité et le rôle des acteurs majeurs de la mondialisation que sont les firmes multinationales, les États, les organisations internationales et les ONG.",
-    "Hiérarchiser et classer les différents territoires de la planète entre centres moteurs, périphéries intégrées et périphéries marginalisées.",
-    "Maîtriser la méthodologie de l'analyse cartographique et de la dissertation en géographie appliquée aux dynamiques mondiales."
+    "Définir les concepts de système-monde, de mondialisation et d’interdépendance spatiale à partir des flux mondiaux.",
+    "Identifier la nature, l’ampleur et la géographie des grands flux matériels (marchandises, énergie) et immatériels (capitaux, informations, données).",
+    "Expliquer le rôle, les stratégies et les interactions des principaux acteurs de la mondialisation (États, FMN, organisations internationales, ONG et diasporas).",
+    "Hiérarchiser les territoires de la planète selon le modèle centre-périphérie en intégrant la montée en puissance des pays émergents (BRICS+).",
+    "Maîtriser la dissertation et le commentaire de tableau statistique au format du Baccalauréat sénégalais."
   ],
   "prerequis": [
-    "Notions de base sur la colonisation et la décolonisation",
-    "Compréhension générale des divisions économiques internationales traditionnelles",
-    "Notions de flux et de réseaux en géographie"
+    "Notions de développement, d’IDH et d’inégalités Nord/Sud étudiées en Seconde et Première.",
+    "Connaissance des grandes phases de l’ouverture du monde depuis la révolution industrielle et la décolonisation.",
+    "Repères cartographiques fondamentaux des continents, océans, détroits et grandes métropoles mondiales."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Quel géographe ou historien-économiste est à l’origine de la théorisation de l’« économie-monde » reprise par la géographie du système-monde ?",
+      "options": [
+        "Fernand Braudel et Immanuel Wallerstein",
+        "Alfred Wegener et Charles Darwin",
+        "Thomas Malthus et David Ricardo",
+        "Élisée Reclus et Paul Vidal de La Blache"
+      ],
+      "correctIndex": 0,
+      "explanation": "Fernand Braudel a forgé la notion d’économie-monde (espace économiquement autonome et polarisé), tandis qu’Immanuel Wallerstein a systématisé l’analyse du système-monde moderne autour des rapports centre, semi-périphérie et périphérie."
+    },
+    {
+      "question": "Quelle part approximative du volume mondial des marchandises transite aujourd’hui par la voie maritime ?",
+      "options": [
+        "Environ 30 %",
+        "Environ 55 %",
+        "Plus de 80 %",
+        "Moins de 15 %"
+      ],
+      "correctIndex": 2,
+      "explanation": "La maritimisation est un pilier de la mondialisation : plus de 80 % du volume (et environ 70 % en valeur) du commerce mondial de marchandises circule par mer, porté par la conteneurisation."
+    },
+    {
+      "question": "Parmi les éléments suivants, lequel correspond à un flux immatériel ?",
+      "options": [
+        "L’exportation de phosphates sénégalais vers l’Inde",
+        "Les transferts financiers quotidiens sur le marché des changes (Forex)",
+        "Le transport de pétrole brut par supertanker dans le détroit d’Ormuz",
+        "L’acheminement de conteneurs entre Shanghai et Rotterdam"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les capitaux (IDE, transactions boursières, transferts de la diaspora) et les données numériques circulant par câbles sous-marins sont des flux immatériels, par opposition aux marchandises tangibles."
+    }
   ],
   "sections": [
     {
-      "titre": "1. Le système-monde et la mondialisation : conceptualisation et mise en réseau",
+      "titre": "I. Le système-monde et la mise en réseau par les flux",
       "explication_complete": [
-        "Le système-monde désigne l'ensemble des interactions économiques, politiques, sociales et culturelles qui unissent l'ensemble des territoires de la planète en un tout interdépendant. La mondialisation, quant à elle, s'impose comme le processus dynamique d'intensification de ces échanges à l'échelle planétaire, abolissant en grande partie les distances grâce aux progrès fulgurants des transports et des technologies de l'information et de la communication.",
-        "Cette mise en réseau généralisée repose sur la circulation permanente de flux multiformes. Les flux de marchandises, stimulés par la libéralisation des échanges et la baisse des coûts du fret maritime et aérien, traversent les mers et les continents. Parallèlement, les flux de capitaux, hautement dématérialisés, se jouent des frontières nationales en quelques millisecondes sur les marchés financiers internationaux de Londres, New York ou Tokyo.",
-        "Les flux d'informations, portés par le numérique et l'internet haut débit, constituent la colonne vertébrale de ce système en créant un temps réel mondial. Enfin, les flux humains, qu'ils relèvent du tourisme international de masse ou des migrations de travail et d'urgence, illustrent la complexité des mobilités contemporaines, révélant des contrastes saisissants entre des mobilités choisies et des mobilités subies."
+        "Forgé à partir des travaux de l’historien Fernand Braudel et du sociologue Immanuel Wallerstein, puis popularisé en géographie par Olivier Dollfus, le concept de système-monde désigne l’ensemble des interactions économiques, financières, politiques, démographiques et culturelles qui relient désormais tous les territoires de la planète en un espace fonctionnel unique. À la différence des « économies-mondes » anciennes qui restaient régionales (bassin méditerranéen au XVIe siècle, océan Indien), le système-monde contemporain englobe l’intégralité du globe. Il est animé par la mondialisation, processus géohistorique d’élargissement et d’intensification des échanges qui crée une interdépendance étroite : une crise financière à New York en 2008, un blocage du canal de Suez en 2021 ou une guerre en Ukraine en 2022 répercutent immédiatement leurs effets sur les prix des denrées et de l’énergie jusqu’à Dakar, Abidjan ou Tokyo.",
+        "Cette mise en réseau repose sur l’essor spectaculaire des flux matériels, au premier rang desquels figurent les échanges de marchandises, dont la valeur dépasse 24 000 milliards de dollars par an selon l’OMC (2023-2024). Plus de 80 % de ces volumes transitent par la voie maritime, portée par la révolution de la conteneurisation inventée dans les années 1950 et par le gigantisme naval : les plus grands porte-conteneurs dépassent désormais 24 000 EVP (Équivalents Vingt Pieds). Cette maritimisation privilégie les grandes façades maritimes (façade est-asiatique de Shanghai à Singapour, Northern Range européen du Havre à Hambourg, façade nord-américaine) et confère un rôle géostratégique vital aux passages obligés que sont les détroits de Malacca, d’Ormuz, de Bab el-Mandeb et les canaux de Suez et de Panama.",
+        "Parallèlement, les flux immatériels connaissent une croissance encore plus fulgurante et structurante. Les flux financiers, déréglementés depuis les années 1980, représentent plus de 7 500 milliards de dollars échangés chaque jour sur le seul marché des changes (Forex), tandis que les stocks d’Investissements Directs à l’Étranger (IDE) traduisent la stratégie de déploiement mondial des entreprises. Les flux d’informations et de données numériques circulent à la vitesse de la lumière via plus de 500 câbles sous-marins en fibre optique (qui assurent environ 98 % du trafic internet intercontinental, dont les câbles ACE, SAT-3 et 2Africa reliant l’Afrique de l’Ouest et le Sénégal à l’Europe et aux Amériques). Les flux de services (tourisme, ingénierie, finance, propriété intellectuelle) dépassent quant à eux 7 000 milliards de dollars annuels.",
+        "Enfin, les flux humains complètent cette architecture réticulaire, bien qu’ils demeurent bien plus encadrés que ceux des capitaux ou des marchandises. On compte environ 281 millions de migrants internationaux dans le monde (soit 3,6 % de la population mondiale selon l’ONU), auxquels s’ajoutent plus de 1,3 milliard d’arrivées touristiques internationales par an. Ces mobilités sont profondément polarisées : les travailleurs hautement qualifiés circulent aisément entre les métropoles du Nord (« fuite des cerveaux » ou brain drain), tandis que les migrations économiques Sud-Nord et Sud-Sud (les migrations intra-africaines représentent plus de la moitié des migrations africaines) se heurtent au durcissement des frontières. Ces diasporas génèrent en retour des transferts financiers décisifs : au Sénégal, les envois de fonds des migrants représentent environ 9 à 10 % du PIB national."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "Définition rigoureuse du système-monde",
-          "contenu": "Le système-monde n'est pas une simple juxtaposition d'États souverains, mais un espace structuré par une division internationale du travail et une hiérarchie stricte où chaque territoire occupe une fonction spécifique déterminée par sa puissance économique, technologique et politique."
+          "titre": "Distinction essentielle : mondialisation et système-monde",
+          "contenu": "La mondialisation est le processus dynamique (l’intensification des échanges et la mise en relation progressive des territoires). Le système-monde est le résultat spatial et structurel de ce processus : un espace planétaire unifié mais hiérarchisé, dans lequel les territoires sont interdépendants et spécialisés selon une division internationale du travail (DIT)."
         },
         {
           "type": "EXEMPLE_RESOLU",
-          "titre": "Analyse d'un flux complexe : la chaîne de valeur d'un smartphone",
-          "contenu": "Un téléphone portable conçu en Californie (États-Unis), assemblé à Shenzhen (Chine) avec des métaux rares extraits en République Démocratique du Congo et commercialisé à Dakar (Sénégal) illustre parfaitement l'interdépendance du système-monde et la fragmentation de l'espace productif."
+          "titre": "La chaîne de valeur mondialisée d’un smartphone",
+          "contenu": "Un smartphone illustre concrètement la Nouvelle Division Internationale du Travail (NDIT) : sa conception logicielle et son design sont réalisés en Californie (États-Unis), ses semi-conducteurs de pointe sont gravés à Taïwan (TSMC) ou en Corée du Sud (Samsung), ses minerais stratégiques (cobalt, coltan) sont extraits en RDC, son assemblage final s’effectue en Chine (Shenzhen) ou en Inde, avant d’être acheminé par fret aérien et maritime vers les marchés de consommation d’Europe, d’Amérique et d’Afrique."
         }
       ],
       "formules": []
     },
     {
-      "titre": "2. Les acteurs majeurs de la gouvernance et de l'animation de la mondialisation",
+      "titre": "II. Une pluralité d’acteurs aux logiques complémentaires et concurrentes",
       "explication_complete": [
-        "L'animation et la régulation du système-monde incombent à une pluralité d'acteurs aux intérêts parfois convergents, souvent concurrents. Au premier rang de ceux-ci figurent les Firmes Multinationales (FMN). Ces entreprises géantes, dont le chiffre d'affaires dépasse parfois le PIB de nombreux États en développement, planifient leur production à l'échelle planétaire en cherchant constamment à optimiser leurs coûts et à conquérir de nouveaux marchés.",
-        "Les États demeurent néanmoins des acteurs incontournables. Loin de disparaître face à la mondialisation, ils aménagent leurs territoires, lèvent l'impôt, négocient les traités internationaux et protègent leurs économies nationales par des politiques protectionnistes ou incitatives selon les contextes géopolitiques.",
-        "Les organisations internationales (OMC, FMI, Banque Mondiale, ONU) jouent un rôle crucial dans l'édiction des règles du jeu économique et géopolitique mondial. Enfin, les Organisations Non Gouvernementales (ONG), de même que les mouvements altermondialistes et les diasporas, constituent des forces de contestation, de plaidoyer et de solidarité transnationale qui humanisent ou critiquent les dérives du système."
+        "Les Firmes Multinationales (FMN ou FTN, firmes transnationales) constituent les principaux moteurs économiques du système-monde. On en recense plus de 100 000 contrôlant près d’un million de filiales à l’étranger ; elles réalisent environ un tiers de la production mondiale et plus des deux tiers du commerce international (dont un tiers sous forme de commerce intra-firme). Leur stratégie repose sur la décomposition internationale des processus productifs (DIPP) : elles localisent la recherche-développement et les sièges sociaux dans les métropoles des pays développés, la fabrication dans les pays à coûts salariaux compétitifs ou proches des ressources, et les sièges fiscaux dans des juridictions avantageuses. Les géants du numérique (Apple, Microsoft, Alphabet, Amazon, Tencent), de l’énergie (Saudi Aramco, TotalEnergies, ExxonMobil) ou du transport maritime (MSC, Maersk, CMA CGM) disposent d’une puissance financière qui dépasse le PIB de nombreux États.",
+        "Contrairement à une idée reçue, les États ne disparaissent pas dans la mondialisation : ils demeurent les seuls acteurs dotés de la souveraineté territoriale, du pouvoir législatif, fiscal et monétaire, ainsi que du monopole de la force armée. Ils aménagent leur territoire pour le rendre attractif aux capitaux étrangers (zones économiques spéciales comme Diamniadio au Sénégal, infrastructures portuaires comme le port de Ndayane ou Tanger-Med, fiscalité incitative). Ils négocient également des accords commerciaux régionaux (Union européenne, ACEUM, ZLECAf en Afrique) et réinvestissent aujourd’hui le champ économique à travers le retour de politiques industrielles et protectionnistes (Inflation Reduction Act aux États-Unis, subventions massives en Chine, souveraineté alimentaire et pharmaceutique en Afrique).",
+        "Les organisations internationales assurent une gouvernance multilatérale, mais leur légitimité est de plus en plus débattue. Sur le plan économique, le système de Bretton Woods (FMI et Banque mondiale, créés en 1944) et l’Organisation Mondiale du Commerce (OMC, créée en 1995 pour succéder au GATT) fixent les règles du libre-échange et soutiennent la stabilité financière. Sur le plan politique et social, l’ONU et ses agences spécialisées (OMS, FAO, UNESCO, HCR) tentent de coordonner les réponses aux crises mondiales, tandis que des forums informels comme le G7 (grandes puissances occidentales et Japon), le G20 (qui intègre les grands émergents et, depuis 2023, l’Union africaine) ou les BRICS+ redessinent les équilibres diplomatiques.",
+        "Enfin, la société civile mondiale et les acteurs illicites complètent le paysage. Les Organisations Non Gouvernementales (ONG comme Amnesty International, Greenpeace, Médecins Sans Frontières ou Oxfam), les syndicats internationaux et les mouvements altermondialistes (Forum Social Mondial) interpellent les États et les FMN sur la justice climatique, les droits humains et la dette des pays du Sud. Les diasporas, les villes mondiales et les universités tissent également des réseaux transnationaux majeurs. À l’inverse, la face sombre de la mondialisation est exploitée par des réseaux criminels transnationaux (trafics de stupéfiants, d’armes, d’êtres humains, cybercriminalité) qui profitent de l’ouverture des frontières et des paradis fiscaux pour blanchir des capitaux."
       ],
       "encadres": [
         {
           "type": "METHODE",
-          "titre": "Méthode d'analyse d'un acteur de la mondialisation en dissertation",
-          "contenu": "Pour analyser le rôle d'une FMN ou d'une organisation internationale dans une composition de géographie, il convient de structurer la démonstration en trois temps : 1. Présentation de sa nature et de ses ressources ; 2. Étude de son implantation spatiale et de son impact direct sur les territoires ; 3. Analyse de ses limites ou des contestations qu'elle suscite."
+          "titre": "Typologie des acteurs à mobiliser au Baccalauréat",
+          "contenu": "Dans toute dissertation sur les acteurs de la mondialisation, évitez une simple liste. Classez-les en quatre catégories analytiques : 1) les acteurs économiques privés (FMN, fonds d’investissement, banques) ; 2) les acteurs publics et institutionnels (États, organisations régionales, OMC/FMI/ONU) ; 3) la société civile transnationale (ONG, diasporas, médias, opinion publique) ; 4) les acteurs informels ou illicites (réseaux mafieux, piraterie)."
         },
         {
           "type": "ATTENTION",
-          "titre": "Piège à éviter sur le rôle de l'État",
-          "contenu": "Ne jamais affirmer que l'État a perdu toute souveraineté face aux firmes multinationales. Si la souveraineté économique est écornée, l'État conserve le monopole de la violence légitime, le contrôle des frontières et la capacité de régulation juridique des activités implantées sur son sol."
+          "titre": "Nuancer le « déclin de l’État »",
+          "contenu": "C’est une erreur classique au Baccalauréat d’affirmer que les FMN ont supprimé le rôle des États. Les crises récentes (pandémie de Covid-19, guerres commerciales sino-américaines, sanctions financières, renégociation des contrats miniers et pétroliers en Afrique de l’Ouest) démontrent au contraire le retour vigoureux de l’État-stratège et de la souveraineté."
         }
       ],
       "formules": []
     },
     {
-      "titre": "3. La tripartition de l'espace mondial : centres moteurs, périphéries intégrées et marginalisées",
+      "titre": "III. Une hiérarchisation inégale des territoires : centres, périphéries et marges",
       "explication_complete": [
-        "La mondialisation ne produit pas un espace homogène ; elle engendre une polarisation spatiale que l'on qualifie souvent de tripartition du système-monde. Les centres moteurs, ou la Triade élargie (Amérique du Nord, Union Européenne, Asie orientale développée), concentrent les commandements économiques, les bourses mondiales, les centres de recherche et développement (R&D) et les flux majeurs d'investissement.",
-        "Les périphéries intégrées, souvent qualifiées de pays émergents (pays des BRICS comme le Brésil, la Chine, l'Inde, ou des ateliers du monde d'Asie du Sud-Est), participent activement à la mondialisation. Elles constituent des bassins de main-d'œuvre qualifiée ou bon marché, des marchés de consommation en forte expansion et des espaces de production industrielle majeurs.",
-        "Enfin, les périphéries marginalisées, parmi lesquelles figurent de nombreux pays d'Afrique subsaharienne, des PMA (Pays Moins Avancés) ou des enclaves isolées, subissent la mondialisation plus qu'elles n'y participent. Enclavées sur le plan numérique, financier et commercial, elles fournissent essentiellement des matières premières brutes tout en restant largement exclues des retombées positives de la croissance globale."
+        "Loin d’uniformiser la planète, le système-monde organise une hiérarchisation rigoureuse des territoires selon le modèle centre-périphérie. Au sommet de cette pyramide figurent les centres d’impulsion traditionnels, longtemps regroupés sous le terme de « Triade » (Amérique du Nord, Europe occidentale et Japon/Asie orientale développée). Ces espaces concentrent encore près de la moitié du PIB mondial, la majorité des sièges sociaux des plus grandes FMN, les principales places boursières (Wall Street, Londres, Tokyo, Euronext), les capacités de recherche-développement les plus avancées et un pouvoir normatif considérable. À l’échelle fine, ces centres fonctionnent en archipel grâce aux « villes mondiales » (Global Cities définies par Saskia Sassen) telles que New York, Londres, Tokyo, Paris, Singapour ou Hong Kong, qui constituent ce que Pierre Veltz nomme l’« économie d’archipel ».",
+        "La grande mutation des trente dernières années réside dans l’émergence fulgurante de nouveaux pôles de puissance, au premier rang desquels la Chine, devenue la deuxième économie mondiale (environ 18 % du PIB mondial), le premier exportateur de marchandises et « l’atelier du monde » en pleine montée en gamme technologique (intelligence artificielle, véhicules électriques, 5G). Autour d’elle, l’Inde (désormais pays le plus peuplé du monde avec plus de 1,44 milliard d’habitants et cinquième économie mondiale), le Brésil, l’Afrique du Sud, la Turquie, le Mexique ou l’Indonésie forment des périphéries intégrées et dynamiques. L’élargissement du groupe des BRICS en 2024 (intégrant l’Égypte, l’Éthiopie, l’Iran et les Émirats arabes unis) témoigne de l’affirmation d’un « Sud global » qui conteste le monopole occidental sur les affaires mondiales.",
+        "En dessous de ces puissances émergentes se situent les périphéries intégrées mais dépendantes, dont l’insertion dans la mondialisation repose principalement sur l’exportation de matières premières agricoles, minières ou énergétiques (pays rentiers pétroliers du Golfe, économies minières d’Amérique latine et d’Afrique) ou sur la sous-traitance industrielle à bas coût (textile au Bangladesh ou au Vietnam). Leur croissance reste fortement exposée à la volatilité des cours mondiaux fixés sur les bourses du Nord (Chicago, Londres) et à la détérioration des termes de l’échange, même si plusieurs pays africains (Sénégal avec le pétrole/gaz de Sangomar et GTA, Maroc avec l’automobile et les phosphates, Côte d’Ivoire avec la transformation du cacao) cherchent à capter davantage de valeur ajoutée locale.",
+        "Enfin, les périphéries marginalisées regroupent principalement les Pays les Moins Avancés (PMA, au nombre de 45 selon l’ONU, dont une trentaine en Afrique subsaharienne) ainsi que les régions enclavées ou frappées par des conflits armés (Sahel central, Corne de l’Afrique, Yémen, Haïti). L’Afrique dans son ensemble ne représente encore qu’environ 3 % du commerce mondial de marchandises, malgré près de 18 % de la population planétaire. Toutefois, cette marginalisation doit être nuancée : aucun territoire n’est totalement coupé du système-monde (téléphonie mobile, mobile money, diasporas, convoitises sur les minerais critiques pour la transition énergétique), et des inégalités profondes existent aussi à l’intérieur même des pays riches (friches industrielles de la Rust Belt, quartiers paupérisés des métropoles)."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "Critères de distinction spatiale",
-          "contenu": "La hiérarchisation des territoires dans le système-monde se mesure à l'aune de quatre indicateurs fondamentaux : le PIB par habitant, le taux d'intégration aux réseaux de communication et de transport, le volume des investissements directs étrangers (IDE) reçus et émis, et l'indice de développement humain (IDH)."
+          "titre": "L’économie d’archipel (Pierre Veltz)",
+          "contenu": "La mondialisation ne connecte pas uniformément des pays entiers, mais relie prioritairement entre elles des métropoles hyper-connectées (les îles de l’archipel) par des flux rapides, laissant parfois en marge les arrière-pays ruraux ou les régions industrielles en reconversion situés à quelques dizaines de kilomètres."
         },
         {
           "type": "EXEMPLE_RESOLU",
-          "titre": "Le cas du Sénégal dans la tripartition mondiale",
-          "contenu": "Le Sénégal illustre la situation d'une périphérie intégrée à l'échelle régionale ouest-africaine (hub portuaire de Dakar, participation à la CEDEAO) mais présentant des vulnérabilités de périphérie marginalisée face aux grands centres de décision mondiaux, accentuant la nécessité d'une diversification de son économie et de politiques d'émergence."
+          "titre": "L’insertion différenciée de l’Afrique de l’Ouest dans le système-monde",
+          "contenu": "En Afrique de l’Ouest, les capitales littorales dotées de ports en eau profonde et d’aéroports internationaux (Dakar, Abidjan, Lagos, Tema) sont des interfaces actives connectées aux grandes routes maritimes et aux câbles numériques. En revanche, les espaces sahéliens enclavés (Mali, Niger, Burkina Faso) subissent des surcoûts logistiques élevés et une fragilité sécuritaire qui freinent leur intégration, d’où l’enjeu stratégique de la ZLECAf."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "IV. Tensions, contestations et défis contemporains du système-monde",
+      "explication_complete": [
+        "Loin d’aboutir à un « village planétaire » pacifié et homogène, le système-monde contemporain est traversé par de profondes fractures socio-économiques et géopolitiques. Si la mondialisation a permis de sortir des centaines de millions de personnes de l’extrême pauvreté — notamment en Asie orientale — et de réduire les écarts de richesse entre certains pays, elle s’est accompagnée d’un creusement marqué des inégalités internes au sein de la plupart des États. Selon le World Inequality Report, les 10 % les plus riches captent plus de 52 % du revenu mondial et détiennent environ 76 % du patrimoine mondial, nourrissant un sentiment de déclassement dans les classes moyennes occidentales et des tensions sociales dans les pays en développement.",
+        "Sur le plan géopolitique, le système-monde connaît depuis la fin des années 2010 un processus de fragmentation partielle souvent qualifié de « démondialisation » relative ou plutôt de « remondialisation » sous tension. La rivalité stratégique entre les États-Unis et la Chine se traduit par des hausses de droits de douane, des restrictions technologiques sur les semi-conducteurs et des stratégies de « friend-shoring » (relocalisation des chaînes d’approvisionnement vers des pays politiquement alliés). Parallèlement, la guerre en Ukraine et les tensions au Moyen-Orient (attaques en mer Rouge perturbant le passage par le canal de Suez) ont révélé la vulnérabilité extrême des chaînes logistiques mondiales en flux tendus.",
+        "Le défi environnemental et climatique constitue la limite la plus critique du système-monde productiviste. L’intensification des transports internationaux (le transport maritime et aérien représente environ 5 à 6 % des émissions mondiales de gaz à effet de serre), la surexploitation des ressources halieutiques, la déforestation tropicale et l’exportation de déchets électroniques vers les pays du Sud aggravent le réchauffement climatique. Or, une profonde injustice climatique caractérise ce système : le continent africain, responsable de moins de 4 % des émissions historiques de CO2, figure parmi les régions les plus vulnérables aux sécheresses, à l’érosion côtière (comme à Saint-Louis ou Rufisque au Sénégal) et aux pertes agricoles.",
+        "Enfin, la mondialisation culturelle oscille entre uniformisation (diffusion planétaire de modèles de consommation, de l’anglais comme lingua franca et des plateformes numériques américaines ou chinoises) et résistances identitaires ou métissages créatifs (glocalisation). Face à ces défis, l’enjeu majeur du XXIe siècle est la construction d’une gouvernance mondiale plus représentative et plus équitable : réforme du Conseil de sécurité de l’ONU et des institutions financières internationales (FMI, Banque mondiale) pour mieux intégrer l’Afrique et le Sud global, taxation minimale mondiale des FMN, financement de la transition écologique et renforcement des intégrations régionales comme la Zone de Libre-Échange Continentale Africaine (ZLECAf)."
+      ],
+      "encadres": [
+        {
+          "type": "ATTENTION",
+          "titre": "Démondialisation ou reconfiguration ?",
+          "contenu": "Évitez d’affirmer que la mondialisation est terminée. Malgré les tensions géopolitiques et les relocalisations partielles, les échanges mondiaux de marchandises, de services numériques et de capitaux atteignent toujours des niveaux historiquement records. On parle donc plutôt de reconfiguration, de régionalisation accrue et de sécurisation des chaînes de valeur."
+        },
+        {
+          "type": "METHODE",
+          "titre": "Conclure une dissertation sur le système-monde",
+          "contenu": "Une conclusion réussie au Baccalauréat comporte toujours deux temps : 1) un bilan clair et nuancé qui répond directement à la problématique (le système-monde unifie la planète tout en la hiérarchisant) ; 2) une ouverture pertinente sur un enjeu d’avenir (la réforme de la gouvernance mondiale, la transition énergétique ou le rôle de la ZLECAf pour repositionner l’Afrique)."
         }
       ],
       "formules": []
@@ -86,162 +149,298 @@
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Caractérisation des flux mondiaux",
-      "enonce": "Définissez les quatre grands types de flux qui parcourent le système-monde et donnez un exemple précis pour chacun d'eux en vous appuyant sur le contexte économique ouest-africain.",
+      "titre": "Identifier et classer les flux du système-monde",
+      "enonce": "Pour chacune des situations suivantes, identifiez la nature du flux (matériel, immatériel financier, immatériel informationnel ou humain), le pôle de départ, le pôle d’arrivée et l’acteur principal concerné :\n1. L’expédition de 50 000 tonnes de zircons et d’ilménite depuis le port de Dakar vers les usines chinoises.\n2. L’envoi mensuel de 200 euros par un travailleur sénégalais résidant à Milan vers sa famille à Touba via un opérateur de transfert.\n3. L’implantation d’un centre de données (data center) et le passage du câble sous-marin 2Africa sur le littoral ouest-africain.\n4. La délocalisation de l’assemblage d’ordinateurs d’une firme californienne vers le Vietnam.",
       "corrige_etapes": [
-        "Étape 1 : Définir les flux de marchandises (ex: exportation d'arachide ou de phosphates du Sénégal vers l'Europe).",
-        "Étape 2 : Définir les flux de capitaux (ex: IDE des entreprises françaises ou chinoises dans les infrastructures dakaroises).",
-        "Étape 3 : Définir les flux d'informations (ex: câbles sous-marins de fibre optique reliant Dakar aux réseaux mondiaux).",
-        "Étape 4 : Définir les flux humains (ex: migrations de travail entre le Sénégal et l'Europe ou le tourisme international sur la Petite Côte)."
+        "1. Flux matériel de matières premières minières (marchandises) ; départ : Sénégal (port de Dakar, périphérie pourvoyeuse de matières premières) ; arrivée : Chine (pôle industriel émergent) ; acteurs : entreprises minières (FMN) et armateurs maritimes.",
+        "2. Flux immatériel financier (transfert de fonds de la diaspora / remises migratoires) ; départ : Italie (centre européen) ; arrivée : Sénégal (pays d’origine) ; acteurs : diaspora (société civile) et opérateurs financiers internationaux.",
+        "3. Flux immatériel informationnel (données numériques) ; reliant l’Europe, l’Afrique et le Moyen-Orient ; acteurs : consortium de FMN numériques et de télécommunications (Meta, Orange, etc.) en partenariat avec les États.",
+        "4. Flux financier (IDE) et réorganisation productive (DIPP) ; départ : États-Unis (centre d’impulsion) ; arrivée : Vietnam (périphérie atelier intégrée) ; acteur : Firme Multinationale américaine."
       ],
       "necessite_schema": false
     },
     {
       "numero": 2,
       "type": "Application",
-      "titre": "Rôle des acteurs : FMN versus États",
-      "enonce": "Expliquez en quoi les firmes multinationales et les États entretiennent une relation à la fois de concurrence et de partenariat dans le système-monde contemporain.",
+      "titre": "Maîtriser le modèle centre-périphérie",
+      "enonce": "Classez les territoires suivants dans les quatre catégories du système-monde (Centres d’impulsion traditionnels, Puissances émergentes, Périphéries intégrées spécialisées, Périphéries marginalisées) en justifiant brièvement chaque choix : Japon, Niger, Brésil, Union européenne, Arabie saoudite, Chine, Haïti, États-Unis.",
       "corrige_etapes": [
-        "Étape 1 : Mettre en évidence le partenariat (l'État offre des avantages fiscaux et des infrastructures pour attirer la FMN).",
-        "Étape 2 : Mettre en évidence la concurrence/tension (la FMN cherche à échapper à l'impôt national via l'optimisation fiscale, obligeant l'État à légiférer).",
-        "Étape 3 : Conclure sur la complémentarité de ces deux acteurs majeurs de la mondialisation."
+        "Centres d’impulsion traditionnels : États-Unis, Union européenne, Japon. Ils concentrent les sièges des grandes FMN, la finance mondiale, la haute technologie et un IDH très élevé.",
+        "Puissances émergentes : Chine, Brésil. Elles affichent une forte croissance industrielle ou agricole, un poids démographique et géopolitique majeur (membres fondateurs des BRICS) et contestent l’hégémonie de la Triade.",
+        "Périphéries intégrées spécialisées : Arabie saoudite. Fortement intégrée au système-monde par ses exportations stratégiques d’hydrocarbures et ses fonds souverains, tout en cherchant à diversifier son économie.",
+        "Périphéries marginalisées : Niger, Haïti. Pays enclavé ou frappé par une instabilité politique et sécuritaire chronique, faible part dans le commerce mondial, faible niveau d’industrialisation et forte vulnérabilité socio-économique."
       ],
       "necessite_schema": false
     },
     {
       "numero": 3,
       "type": "Approfondissement",
-      "titre": "Hiérarchisation des espaces mondiaux",
-      "enonce": "À partir de l'analyse des centres moteurs et des périphéries, démontrez pourquoi la mondialisation est un processus créateur d'inégalités spatiales et socio-économiques.",
+      "titre": "FMN et États : rapports de force ou complémentarité ?",
+      "enonce": "À l’aide d’exemples précis pris dans le monde et en Afrique de l’Ouest, montrez en une vingtaine de lignes que les relations entre les Firmes Multinationales et les États ne se réduisent pas à une simple opposition, mais relèvent à la fois de la coopération et de la tension.",
       "corrige_etapes": [
-        "Étape 1 : Caractériser la concentration des richesses et du pouvoir décisionnel dans les centres moteurs (Triade).",
-        "Étape 2 : Analyser la situation des pays émergents (périphéries intégrées) qui connaissent une croissance rapide mais souvent inégale et génératrice de fractures socio-spatiales.",
-        "Étape 3 : Examiner la situation des périphéries marginalisées (PMA, Afrique subsaharienne) qui subissent une asymétrie d'échange défavorable.",
-        "Étape 4 : Conclure sur le concept d'inégal développement inhérent au système-monde."
+        "Idée 1 (Coopération et attractivité) : Les États ont besoin des FMN pour financer les infrastructures, créer des emplois et transférer des technologies. Exemple : la création de zones économiques spéciales (Diamniadio au Sénégal, zone franche de Tanger au Maroc) offrant des avantages fiscaux pour attirer des investisseurs industriels et logistiques.",
+        "Idée 2 (Interdépendance stratégique) : Les FMN ont besoin de la stabilité juridique, des infrastructures publiques (ports, routes, électricité) et de la main-d’œuvre formée par les États pour opérer durablement.",
+        "Idée 3 (Tensions et rapports de force) : Des conflits éclatent autour de la fiscalité (optimisation fiscale des géants du numérique), du partage de la rente extractive (renégociation des contrats pétroliers, gaziers et miniers en Afrique de l’Ouest) ou des normes environnementales et sociales.",
+        "Synthèse : Loin d’avoir disparu, l’État négocie, régule et impose parfois des restrictions stratégiques (droits de douane américains, lois sur la souveraineté numérique européenne), dessinant une gouvernance hybride."
       ],
-      "necessite_schema": true,
-      "description_schema": "Schéma conceptuel représentant le centre (Triade), les périphéries intégrées (pays émergents) et les périphéries marginalisées, reliés par des flèches d'intensité inégale symbolisant les flux économiques."
+      "necessite_schema": false
     },
     {
       "numero": 4,
-      "type": "Sujet_Examen",
-      "titre": "Dissertation de géographie : Centres et périphéries dans la mondialisation",
-      "enonce": "Sujet : Dans quelle mesure la hiérarchisation entre centres moteurs et périphéries structure-t-elle l'espace du système-monde actuel ?",
+      "type": "Approfondissement",
+      "titre": "L’Afrique dans le système-monde : entre marginalisation et convoitises",
+      "enonce": "Expliquez pourquoi on qualifie souvent l’insertion de l’Afrique dans le système-monde de « paradoxale ». Appuyez-vous sur des indicateurs chiffrés et sur des exemples régionaux.",
       "corrige_etapes": [
-        "Étape 1 : Problématisation (montrer que la mondialisation unifie la planète par les flux tout en la fragmentant par une hiérarchie spatiale rigide).",
-        "Étape 2 : Plan détaillé - I. Les centres moteurs, commandements de la mondialisation ; II. Les périphéries intégrées, nouvelles dynamiques de l'émergence ; III. Les périphéries marginalisées, angles morts du système-monde.",
-        "Étape 3 : Rédaction de l'introduction (accroche, définition des termes, problématique, annonce du plan).",
-        "Étape 4 : Rédaction de la conclusion (bilan synthétique et ouverture sur la multipolarité naissante)."
+        "Constat de marginalisation commerciale : Avec environ 18 % de la population mondiale, l’Afrique ne représente que près de 3 % du commerce mondial de marchandises et capte une faible part des IDE mondiaux (environ 3 à 4 %), en raison d’une industrialisation encore insuffisante et d’infrastructures incomplètes.",
+        "Intégration asymétrique (extraversion) : Les exportations africaines restent dominées par les matières premières brutes (pétrole, gaz, or, cobalt, cacao, phosphates) dont les prix sont dictés par les marchés extérieurs, tandis que le continent importe des produits manufacturés et alimentaires.",
+        "Mais une Afrique stratégique et convoitée : Le continent détient environ 30 % des réserves mondiales de minerais critiques (cobalt de RDC, lithium du Zimbabwe, bauxite de Guinée) indispensables à la transition énergétique mondiale, ainsi qu’une jeunesse dynamique (âge médian inférieur à 20 ans) constituant le grand marché de demain.",
+        "Perspectives de repositionnement : L’essor de la connectivité numérique, le développement de hubs portuaires (Tanger-Med, Dakar/Ndayane, Abidjan) et la mise en œuvre progressive de la ZLECAf visent à accroître le commerce intra-africain (actuellement autour de 15 %) et la transformation locale."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "Dissertation type BAC Sénégal : Le système-monde, facteur d’unification ou de fracture ?",
+      "enonce": "Sujet de dissertation (Baccalauréat L/S Sénégal) : « Le système-monde rapproche les territoires tout en creusant leurs inégalités. » Après avoir analysé les mécanismes qui assurent l’interdépendance planétaire, vous montrerez en quoi la mondialisation produit une hiérarchisation inégale et de nouvelles tensions.",
+      "corrige_etapes": [
+        "PROBLÉMATIQUE : Comment le système-monde parvient-il simultanément à unifier la planète par une mise en réseau sans précédent tout en renforçant la hiérarchisation des territoires et les fractures socio-économiques ?",
+        "INTRODUCTION RÉDIGÉE : Depuis la fin du XXe siècle, l’accélération de la mondialisation a transformé la planète en un véritable système-monde où aucun territoire n’évolue plus en vase clos. Porté par la révolution des transports, du numérique et de la libéralisation financière, cet espace réticulaire multiplie les interdépendances entre les continents. Pourtant, loin d’instaurer une prospérité homogène, cette intégration planétaire s’accompagne d’une vive concurrence territoriale et d’écarts de développement persistants. Dès lors, comment le système-monde parvient-il à unifier les espaces par l’intensification des flux tout en produisant des hiérarchies profondes et des tensions majeures ? Nous analyserons d’abord les moteurs et les flux qui fondent l’interdépendance planétaire, avant d’étudier la hiérarchisation inégale des territoires entre centres et périphéries, puis les contestations et défis géopolitiques qui redessinent aujourd’hui ce système.",
+        "PLAN DÉTAILLÉ — I. Un système-monde unifié par l’intensification des flux et le jeu des acteurs : A. La révolution des transports (maritimisation, conteneurisation, façades maritimes) et des TIC (câbles sous-marins, instantanéité). B. L’explosion des flux matériels (marchandises > 24 000 Mds $) et immatériels (capitaux, IDE, données, mobilités humaines). C. Des acteurs moteurs qui connectent les territoires (stratégies de DIPP des FMN, politiques d’attractivité des États, régulation de l’OMC/FMI).",
+        "PLAN DÉTAILLÉ — II. Une intégration sélective qui hiérarchise les territoires : A. La domination persistante des centres d’impulsion traditionnels (Triade, villes mondiales, économie d’archipel). B. La recomposition portée par les puissances émergentes (Chine, Inde, Brésil, BRICS+) qui bousculent l’ordre ancien. C. La vulnérabilité des périphéries extraverties et la marginalisation relative des PMA, notamment en Afrique subsaharienne (~3 % du commerce mondial).",
+        "PLAN DÉTAILLÉ — III. Des fractures et des contestations qui remettent en cause l’équilibre du système : A. Creusement des inégalités sociales internes et sentiment de déclassement. B. Retour des rivalités géopolitiques, protectionnisme et fragilité des chaînes logistiques (guerre commerciale sino-américaine, crises maritimes). C. Urgence climatique, injustice environnementale et quête d’une gouvernance mondiale plus équilibrée (réforme de l’ONU, intégrations régionales comme la ZLECAf).",
+        "CONCLUSION RÉDIGÉE : En définitive, le système-monde présente un visage fondamentalement ambivalent. S’il a incontestablement raccourci les distances et intégré l’ensemble des continents dans un vaste réseau d’échanges matériels, financiers et culturels, il demeure un espace profondément sélectif qui concentre la richesse dans les métropoles centrales et les pôles émergents tout en exposant les périphéries les plus fragiles. Face aux tensions géopolitiques et à l’urgence climatique, l’avenir de la mondialisation dépendra moins d’un repli illusoire que de la capacité des États et des organisations internationales à bâtir une gouvernance multipolaire plus juste, dans laquelle l’Afrique entend désormais peser par son intégration continentale et la valorisation locale de ses ressources."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Commentaire de document statistique type BAC : Répartition régionale du commerce mondial de marchandises",
+      "enonce": "Document — Part des grandes régions dans les exportations mondiales de marchandises (en %, estimations OMC 2023) :\n- Asie : 35,8 %\n- Europe : 36,2 %\n- Amérique du Nord : 13,6 %\n- Moyen-Orient : 5,9 %\n- Amérique du Sud et centrale : 3,4 %\n- Afrique : 2,8 %\n- CEI (Communauté des États Indépendants) : 2,3 %\n\nConsignes :\n1. Présentez la nature du document et calculez la part cumulée des trois grands pôles dominants (Europe, Asie, Amérique du Nord).\n2. Analysez la hiérarchie commerciale mise en évidence par ce tableau en expliquant les facteurs de domination de l’Europe et de l’Asie.\n3. Expliquez la faiblesse de la part africaine (2,8 %) et proposez deux leviers stratégiques permettant de la renforcer.",
+      "corrige_etapes": [
+        "Étape 1 (Présentation et calcul) : Il s’agit d’un tableau statistique issu des estimations de l’Organisation Mondiale du Commerce (OMC, 2023) mesurant la part relative de chaque grande région dans les exportations mondiales de marchandises (en %). Les trois pôles dominants cumulent : 36,2 % (Europe) + 35,8 % (Asie) + 13,6 % (Amérique du Nord) = 85,6 % des exportations mondiales de marchandises.",
+        "Étape 2 (Analyse de la hiérarchie et des pôles moteurs) : Le tableau confirme la très forte polarisation du système-monde autour de trois grands ensembles qui captent plus des quatre cinquièmes du commerce mondial. L’Europe (36,2 %) doit son premier rang à l’intensité des échanges intra-européens au sein du marché unique de l’UE et à la puissance exportatrice de l’Allemagne. L’Asie (35,8 %) talonne désormais l’Europe grâce au rôle d’« atelier du monde » de la Chine, aux puissances technologiques (Japon, Corée du Sud, Taïwan) et aux nouveaux pôles manufacturiers d’Asie du Sud-Est (Vietnam, ASEAN). L’Amérique du Nord (13,6 %) reste un pilier majeur grâce à l’ACEUM et à la puissance technologique et énergétique américaine.",
+        "Étape 3 (Analyse de la marginalisation africaine) : Avec seulement 2,8 % des exportations mondiales (un niveau inférieur à celui du Moyen-Orient ou de l’Amérique latine), l’Afrique souffre d’une insertion extravertie basée sur l’exportation de produits primaires bruts à faible valeur ajoutée, d’un déficit d’infrastructures logistiques et énergétiques, ainsi que d’un commerce intra-continental encore faible (~15 % contre plus de 60 % en Europe).",
+        "Étape 4 (Leviers stratégiques et ouverture) : Pour inverser cette tendance, deux leviers majeurs s’imposent : 1) l’industrialisation et la transformation locale des matières premières (agro-industrie, raffinage, filières des minerais critiques pour batteries) afin d’exporter des produits finis à forte valeur ajoutée ; 2) l’accélération de l’intégration régionale via la ZLECAf (suppression progressive des barrières douanières, interconnexion ferroviaire, portuaire et énergétique) pour créer un vaste marché continental attractif."
       ],
       "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "Qu'est-ce que le système-monde ?",
+      "question": "Quel auteur a introduit la notion d’« économie d’archipel » pour décrire la mise en réseau privilégiée des grandes métropoles mondiales ?",
       "options": [
-        "Une simple alliance militaire entre superpuissances",
-        "L'ensemble des interactions économiques, politiques et sociales unissant les territoires de la planète",
-        "Un organisme onusien de régulation financière",
-        "Le marché unique de l'Union Européenne"
+        "Pierre Veltz",
+        "Fernand Braudel",
+        "Paul Vidal de La Blache",
+        "Alfred Sauvy"
       ],
-      "correctIndex": 1,
-      "explanation": "Le système-monde englobe la totalité des relations et interdépendances qui structurent l'espace planétaire à travers la mondialisation."
+      "correctIndex": 0,
+      "explanation": "Pierre Veltz emploie l’expression « économie d’archipel » pour montrer que la mondialisation relie d’abord des pôles métropolitains dynamiques entre eux, parfois au détriment de leurs arrière-pays."
     },
     {
-      "question": "Lequel de ces acteurs n'est PAS un acteur majeur de la mondialisation ?",
+      "question": "En quelle année l’Organisation Mondiale du Commerce (OMC) a-t-elle été créée pour succéder au GATT ?",
       "options": [
-        "La Firme Multinationale (FMN)",
-        "L'État souverain",
-        "L'organisation clanique locale traditionnelle isolée",
-        "L'Organisation Mondiale du Commerce (OMC)"
+        "1945",
+        "1973",
+        "1995",
+        "2008"
       ],
       "correctIndex": 2,
-      "explanation": "Les organisations claniques locales isolées n'ont pas d'impact structurant sur la gouvernance ou l'animation de la mondialisation."
+      "explanation": "L’OMC a été instituée le 1er janvier 1995 à la suite des accords de Marrakech (1994) pour encadrer et libéraliser le commerce mondial."
     },
     {
-      "question": "Que qualifie-t-on de 'périphéries intégrées' dans le système-monde ?",
+      "question": "Que signifie l’acronyme DIPP dans la stratégie des Firmes Multinationales ?",
       "options": [
-        "Les pays de la Triade traditionnelle",
-        "Les pays émergents participant activement aux flux mondiaux",
-        "Les pays totalement enclavés et dépourvus de liaisons numériques",
-        "Les métropoles financières mondiales"
+        "Développement Industriel des Pays Pauvres",
+        "Décomposition Internationale des Processus Productifs",
+        "Direction Internationale des Ports et Péages",
+        "Dette Internationale des Pays Périphériques"
       ],
       "correctIndex": 1,
-      "explanation": "Les périphéries intégrées correspondent aux pays émergents (ex: BRICS) qui jouent un rôle croissant dans l'appareil productif mondial."
+      "explanation": "La DIPP consiste pour une FMN à fragmenter la fabrication d’un produit entre plusieurs pays selon leurs avantages comparatifs (coût du travail, qualification, fiscalité)."
     },
     {
-      "question": "Quel type de flux est caractérisé par la dématérialisation et la vitesse instantanée sur les bourses mondiales ?",
+      "question": "Environ quelle proportion du trafic internet intercontinental passe par les câbles sous-marins en fibre optique ?",
       "options": [
-        "Les flux de marchandises",
-        "Les flux humains",
-        "Les flux de capitaux",
-        "Les flux de matières premières agricoles"
+        "Environ 25 %",
+        "Environ 50 %",
+        "Environ 70 %",
+        "Environ 98 %"
       ],
-      "correctIndex": 2,
-      "explanation": "Les flux de capitaux financiers circulent de manière instantanée et dématérialisée via les réseaux informatiques mondiaux."
+      "correctIndex": 3,
+      "explanation": "Près de 98 % des communications numériques intercontinentales transitent par des câbles sous-marins en fibre optique, et non par satellites."
     },
     {
-      "question": "Quelle région du monde est majoritairement associée aux périphéries marginalisées ?",
+      "question": "Quelle part approximative des exportations mondiales de marchandises l’Afrique représente-t-elle aujourd’hui ?",
       "options": [
-        "L'Amérique du Nord",
-        "L'Europe occidentale",
-        "L'Afrique subsaharienne",
-        "L'Asie orientale développée"
+        "Environ 3 %",
+        "Environ 12 %",
+        "Environ 20 %",
+        "Environ 35 %"
       ],
-      "correctIndex": 2,
-      "explanation": "L'Afrique subsaharienne concentre une grande partie des Pays Moins Avancés (PMA) marginalisés par les grands flux de la mondialisation."
+      "correctIndex": 0,
+      "explanation": "Malgré près de 18 % de la population mondiale, l’Afrique ne représente qu’environ 2,8 à 3 % des exportations mondiales de marchandises."
     },
     {
-      "question": "Quel est le rôle principal d'une FMN (Firme Multinationale) ?",
+      "question": "Lequel de ces détroits est un passage maritime stratégique reliant l’océan Indien à la mer de Chine méridionale ?",
       "options": [
-        "Assurer la paix et la sécurité internationale",
-        "Planifier la production et l'investissement à l'échelle planétaire pour maximiser le profit",
-        "Légiférer sur les lois douanières des États",
-        "Gérer l'aide humanitaire d'urgence"
+        "Le détroit de Gibraltar",
+        "Le détroit de Malacca",
+        "Le détroit de Béring",
+        "Le détroit de Magellan"
       ],
       "correctIndex": 1,
-      "explanation": "La FMN cherche à optimiser sa chaîne de valeur et ses profits en implantant ses activités là où c'est le plus stratégique et rentable."
+      "explanation": "Le détroit de Malacca, entre la Malaisie et l’Indonésie (près de Singapour), est l’un des goulets d’étranglement majeurs du commerce maritime mondial."
+    },
+    {
+      "question": "Quel acronyme désigne la principale zone de libre-échange créée à l’échelle du continent africain ?",
+      "options": [
+        "ALENA",
+        "MERCOSUR",
+        "ZLECAf",
+        "ASEAN"
+      ],
+      "correctIndex": 2,
+      "explanation": "La Zone de Libre-Échange Continentale Africaine (ZLECAf), entrée en vigueur opérationnelle en 2021, vise à unifier le marché africain et stimuler le commerce intra-africain."
+    },
+    {
+      "question": "Parmi les pays suivants, lequel a rejoint le groupe des BRICS lors de son élargissement en 2024 ?",
+      "options": [
+        "Le Japon",
+        "L’Égypte",
+        "Le Canada",
+        "L’Australie"
+      ],
+      "correctIndex": 1,
+      "explanation": "En janvier 2024, le groupe des BRICS (Brésil, Russie, Inde, Chine, Afrique du Sud) s’est élargi à l’Égypte, l’Éthiopie, l’Iran et les Émirats arabes unis."
+    },
+    {
+      "question": "Au Sénégal, quelle part approximative du PIB les transferts financiers de la diaspora représentent-ils ?",
+      "options": [
+        "Moins de 1 %",
+        "Environ 3 %",
+        "Environ 9 à 10 %",
+        "Plus de 35 %"
+      ],
+      "correctIndex": 2,
+      "explanation": "Les envois de fonds de la diaspora sénégalaise représentent environ 9 à 10 % du PIB, constituant un apport financier supérieur à l’aide publique au développement."
+    },
+    {
+      "question": "Que désigne le terme « glocalisation » ?",
+      "options": [
+        "La suppression totale des cultures locales au profit d’une culture unique",
+        "L’adaptation de produits ou de modèles mondiaux aux spécificités culturelles locales",
+        "Le gel des échanges commerciaux pendant une crise sanitaire",
+        "La concentration des capitaux uniquement dans les pays du Nord"
+      ],
+      "correctIndex": 1,
+      "explanation": "La glocalisation (contraction de global et local) désigne la manière dont les firmes et les sociétés adaptent les flux mondiaux aux goûts, langues et réalités locales."
+    },
+    {
+      "question": "Quel pourcentage approximatif des émissions historiques mondiales de CO2 est imputable au continent africain ?",
+      "options": [
+        "Moins de 4 %",
+        "Environ 18 %",
+        "Environ 30 %",
+        "Plus de 45 %"
+      ],
+      "correctIndex": 0,
+      "explanation": "L’Afrique est responsable de moins de 4 % des émissions mondiales de gaz à effet de serre, tout en subissant de plein fouet les impacts du changement climatique."
+    },
+    {
+      "question": "Que signifie la stratégie de « friend-shoring » apparue récemment dans le commerce international ?",
+      "options": [
+        "L’interdiction totale du commerce maritime",
+        "La relocalisation des chaînes d’approvisionnement vers des pays politiquement alliés",
+        "La suppression de tous les droits de douane au niveau mondial",
+        "La privatisation des organisations internationales comme l’ONU"
+      ],
+      "correctIndex": 1,
+      "explanation": "Face aux tensions géopolitiques, certains États et FMN privilégient le friend-shoring, c’est-à-dire l’approvisionnement auprès de pays jugés sûrs et politiquement proches."
     }
   ],
   "fiche_memo": [
-    "Le système-monde est un espace global unifié par les flux mais fortement hiérarchisé.",
-    "La mondialisation repose sur quatre flux majeurs : marchandises, capitaux, informations et hommes.",
-    "Les acteurs de la mondialisation sont pluriels : FMN, États, organisations internationales (OMC, FMI) et ONG.",
-    "Les centres moteurs (Triade élargie) concentrent le commandement économique et financier mondial.",
-    "Les périphéries intégrées (pays émergents) modifient la géographie économique par leur dynamisme industriel.",
-    "Les périphéries marginalisées (PMA) subissent l'exclusion des grands réseaux de décision et d'échange.",
-    "L'inégalité spatiale et le développement asymétrique sont des conséquences structurelles de la mondialisation."
+    "Système-monde : espace planétaire unifié par des interdépendances économiques, politiques, financières et culturelles, mais fortement hiérarchisé.",
+    "Flux matériels : plus de 80 % du volume des marchandises circulent par mer (maritimisation, conteneurisation, façades maritimes, détroits stratégiques).",
+    "Flux immatériels : explosion de la finance (Forex > 7 500 Mds $/jour) et des données numériques (98 % via câbles sous-marins en fibre optique).",
+    "Acteurs majeurs : FMN (stratégie de DIPP, > 2/3 du commerce mondial), États (souveraineté, aménagement, retour des politiques industrielles), organisations internationales (OMC, FMI, ONU, G20, BRICS+) et société civile (ONG, diasporas).",
+    "Hiérarchisation spatiale : centres d’impulsion traditionnels (Triade, villes mondiales), puissances émergentes (Chine, Inde, Brésil), périphéries intégrées extraverties et périphéries marginalisées (PMA).",
+    "Insertion paradoxale de l’Afrique : seulement ~3 % du commerce mondial de marchandises, mais un poids démographique croissant (~18 %), des minerais critiques stratégiques et l’ambition de la ZLECAf.",
+    "Défis actuels : creusement des inégalités internes, tensions géopolitiques (rivalité États-Unis/Chine, friend-shoring), injustice climatique et exigence d’une gouvernance mondiale multipolaire."
   ],
   "lexique": [
     {
       "terme": "Système-monde",
-      "definition": "Ensemble des relations et interdépendances économiques, politiques et culturelles unissant l'ensemble des territoires de la planète."
+      "definition": "Ensemble des interactions économiques, politiques, sociales et culturelles qui relient et hiérarchisent tous les territoires de la planète au sein d’un espace interdépendant."
     },
     {
       "terme": "Mondialisation",
-      "definition": "Processus d'intensification et d'extension des flux de toutes natures à l'échelle de la planète, abolissant les distances relatives."
+      "definition": "Processus géohistorique d’ouverture, de libéralisation et d’intensification des échanges de marchandises, de capitaux, d’informations et d’hommes à l’échelle planétaire."
     },
     {
       "terme": "Firme Multinationale (FMN)",
-      "definition": "Entreprise géante possédant ou contrôlant des filiales dans plusieurs pays et réalisant sa stratégie de production à l'échelle mondiale."
+      "definition": "Grande entreprise disposant d’un siège social dans un pays d’origine et de filiales implantées dans plusieurs pays étrangers afin d’optimiser sa production et ses débouchés."
     },
     {
-      "terme": "Centre moteur",
-      "definition": "Territoire dominant de l'économie mondiale qui concentre les fonctions de commandement, les innovations technologiques et les capitaux."
+      "terme": "DIPP",
+      "definition": "Décomposition Internationale des Processus Productifs : fragmentation de la fabrication d’un même bien entre plusieurs pays selon leurs avantages comparatifs."
     },
     {
-      "terme": "Périphérie intégrée",
-      "definition": "Espace en développement (pays émergent) inséré dans les réseaux de la mondialisation mais subissant une dépendance vis-à-vis des centres."
+      "terme": "Maritimisation",
+      "definition": "Concentration croissante des échanges mondiaux, des populations et des activités économiques sur les littoraux et les grandes routes maritimes."
     },
     {
-      "terme": "Périphérie marginalisée",
-      "definition": "Territoire exclu ou très faiblement connecté aux flux majeurs de la mondialisation, souffrant de vulnérabilités économiques et sociales."
+      "terme": "IDE",
+      "definition": "Investissement Direct à l’Étranger : capitaux engagés par une entreprise pour créer, racheter ou prendre une participation durable (au moins 10 %) dans une entreprise à l’étranger."
+    },
+    {
+      "terme": "Ville mondiale",
+      "definition": "Métropole concentrant des fonctions de commandement politique, financier, économique et culturel à l’échelle planétaire (ex. New York, Londres, Tokyo, Paris)."
+    },
+    {
+      "terme": "Glocalisation",
+      "definition": "Combinaison de tendances mondiales et de spécificités locales, par laquelle un produit ou une pratique globale s’adapte à la culture d’un territoire."
+    },
+    {
+      "terme": "ZLECAf",
+      "definition": "Zone de Libre-Échange Continentale Africaine, projet phare de l’Union africaine visant à créer un marché unique continental pour stimuler le commerce intra-africain."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Concept clé",
+      "front": "Quelle est la différence entre mondialisation et système-monde ?",
+      "back": "La mondialisation est le processus d’intensification des échanges ; le système-monde est la structure spatiale hiérarchisée et interdépendantes qui en résulte."
+    },
+    {
+      "tag": "Chiffres clés",
+      "front": "Quelle part du commerce mondial de marchandises transite par mer et quelle part revient à l’Afrique ?",
+      "back": "Plus de 80 % du volume des marchandises circule par voie maritime ; l’Afrique ne représente qu’environ 2,8 à 3 % des exportations mondiales."
+    },
+    {
+      "tag": "Acteurs",
+      "front": "Quel rôle jouent les États face aux FMN dans la mondialisation ?",
+      "back": "Les États ne disparaissent pas : ils gardent la souveraineté juridique et fiscale, aménagent les territoires (ZES, ports), négocient les traités et mènent des politiques industrielles."
+    },
+    {
+      "tag": "Territoires",
+      "front": "Que signifie l’« économie d’archipel » selon Pierre Veltz ?",
+      "back": "La mise en réseau privilégiée des grandes métropoles mondiales entre elles, laissant parfois en marge les territoires ruraux ou industriels en déclin situés à proximité."
+    },
+    {
+      "tag": "Mutations",
+      "front": "Qu’illustre l’élargissement des BRICS en 2024 ?",
+      "back": "La montée en puissance du « Sud global » (Chine, Inde, Brésil, Égypte, Éthiopie, etc.) qui conteste la domination historique de la Triade sur la gouvernance mondiale."
+    },
+    {
+      "tag": "Enjeux",
+      "front": "Pourquoi parle-t-on d’injustice climatique dans le système-monde ?",
+      "back": "Parce que les régions les moins émettrices de gaz à effet de serre, comme l’Afrique (< 4 % des émissions), subissent le plus durement les conséquences du réchauffement climatique."
     }
   ],
   "metadata_future": {
     "wolof_pret": false
-  },
-  "partie": "Programme officiel",
-  "resume_court": "Ce chapitre analyse le système-monde et la mondialisation à travers l'étude des flux, de la pluralité des acteurs (FMN, États, organisations internationales) et de la hiérarchisation spatiale entre centres moteurs, périphéries intégrées et périphéries marginalisées."
+  }
 }

@@ -6,82 +6,140 @@
   "numero_chapitre": 14,
   "titre_chapitre": "Le Brésil : une puissance émergente du Tiers-Monde",
   "duree_heures": 4,
+  "partie": "Partie V — L’Amérique latine",
+  "resume_court": "Analyse approfondie du Brésil, cinquième pays du monde par sa superficie et première puissance d’Amérique latine : fondements de son émergence agricole, industrielle et diplomatique (BRICS, Mercosur), fractures territoriales (Sudeste vs Nordeste, Amazonie) et sociales (favelas, inégalités foncières), et défis écologiques mondiaux.",
   "objectifs_pedagogiques": [
-    "Analyser les atouts de la puissance brésilienne à travers son territoire, ses ressources et ses secteurs clés.",
-    "Expliquer les déséquilibres régionaux profonds et les fractures sociales persistantes.",
-    "Évaluer les tensions géopolitiques et environnementales liées à la mise en valeur et à la préservation de l'Amazonie."
+    "Identifier les atouts territoriaux, démographiques et sectoriels (agrobusiness, industrie, énergie) qui fondent la puissance émergente du Brésil.",
+    "Expliquer le rôle diplomatique et géopolitique du Brésil en Amérique latine (Mercosur) et dans le Sud global (BRICS+).",
+    "Analyser les profonds déséquilibres régionaux du territoire brésilien (opposition Sudeste/Sud, Nordeste, Centre-Ouest pionnier et Amazonie).",
+    "Évaluer les fractures sociales persistantes (inégalités de revenus, question agraire, favelas) et les tensions environnementales autour de la déforestation amazonienne.",
+    "Construire une argumentation nuancée au BAC montrant pourquoi le Brésil est une « puissance émergente incomplète »."
   ],
   "prerequis": [
-    "Notions de pays émergents et de mondialisation.",
-    "Maîtrise des contrastes de développement entre Nord et Sud.",
-    "Connaissance des dynamiques spatiales des grands ensembles continentaux."
+    "Notions de pays émergent, de mondialisation, de firme transnationale (FTN) et de division internationale du travail.",
+    "Connaissance générale de la géographie physique et humaine de l’Amérique latine (Chapitre 13).",
+    "Maîtrise des indicateurs de développement (PIB, IDH, coefficient de Gini)."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Quel surnom géopolitique désigne le groupe des grandes puissances émergentes dont le Brésil est membre fondateur ?",
+      "options": [
+        "Le G7",
+        "Les BRICS",
+        "L’OCDE",
+        "L’ALENA"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le Brésil est l’un des membres fondateurs des BRICS (Brésil, Russie, Inde, Chine, Afrique du Sud, élargi en 2024 en BRICS+)."
+    },
+    {
+      "question": "Quelle région brésilienne forme le cœur économique, financier et industriel du pays (triangle São Paulo - Rio de Janeiro - Belo Horizonte) ?",
+      "options": [
+        "Le Nordeste",
+        "Le Nord (Amazonie)",
+        "Le Sudeste",
+        "Le Centre-Ouest"
+      ],
+      "correctIndex": 2,
+      "explanation": "Le Sudeste concentre environ 42 % de la population brésilienne et plus de 52 % du PIB national autour du triangle industriel São Paulo - Rio de Janeiro - Belo Horizonte."
+    },
+    {
+      "question": "Quelle entreprise brésilienne figure parmi les trois premiers constructeurs mondiaux d’avions civils régionaux ?",
+      "options": [
+        "Petrobras",
+        "Vale",
+        "Embraer",
+        "JBS"
+      ],
+      "correctIndex": 2,
+      "explanation": "Embraer (Empresa Brasileira de Aeronáutica), implantée à São José dos Campos, symbolise la maîtrise technologique industrielle du Brésil."
+    }
   ],
   "sections": [
     {
-      "titre": "1. Les fondements territoriaux et les secteurs moteurs de l'émergence brésilienne",
+      "titre": "1. Les fondements d’un géant agricole, industriel et énergétique",
       "explication_complete": [
-        "Le Brésil s'impose aujourd'hui comme la première puissance économique d'Amérique latine et un géant incontournable de l'hémisphère Sud. Cette ascension fulgurante repose d'abord sur l'immensité de son territoire national, qui s'étend sur plus de 8,5 millions de kilomètres carrés, offrant une diversité climatique et des ressources naturelles colossales.",
-        "Sur le plan agricole, le pays est devenu un grenier pour la planète. L'agrobusiness, concentré principalement dans les savanes du Cerrado et les grandes exploitations du Centre-Ouest, s'appuie sur une productivité intensive et une mécanisation poussée. Le Brésil est ainsi l'un des premiers exportateurs mondiaux de soja, de viande bovine, de café et de sucre.",
-        "Parallèlement, l'industrie brésilienne a su se diversifier et se moderniser. Des secteurs traditionnels à forte intensité de main-d'œuvre aux industries de pointe, le pays démontre une capacité d'innovation remarquable, illustrée par son fleuron aéronautique, l'entreprise Embraer, troisième constructeur mondial d'avions civils."
+        "Avec 8,51 millions de km² (5e pays du monde par sa superficie, près de la moitié de l’Amérique du Sud) et environ 212 millions d’habitants (7e rang mondial), le Brésil dispose d’une masse territoriale et démographique continentale. Son PIB dépasse 2 170 milliards de dollars en 2024, le plaçant parmi les dix premières économies mondiales et au premier rang incontesté d’Amérique latine. Cette émergence s’appuie d’abord sur une agriculture d’exportation ultramoderne, l’agrobusiness, qui a fait du Brésil la « ferme du monde ».",
+        "Grâce aux recherches agronomiques de l’institut public Embrapa, les savanes acides du Cerrado (Centre-Ouest) ont été transformées en greniers ultra-productifs. Le Brésil est aujourd’hui le 1er producteur et exportateur mondial de soja, de café, de sucre de canne et de jus d’orange, ainsi que le 1er exportateur mondial de viande bovine et de volaille. Des firmes transnationales brésiliennes comme JBS (numéro 1 mondial de la viande) ou BRF dominent les chaînes agroalimentaires globales, approvisionnant massivement la Chine et l’Union européenne.",
+        "Loin de se limiter aux matières premières, le Brésil possède le tissu industriel le plus complet d’Amérique latine, hérité de la politique d’industrialisation par substitution aux importations (1930-1980) puis de l’ouverture aux investissements étrangers. Il dispose de champions nationaux de rang mondial : Embraer (aéronautique), Vale (1er producteur mondial de minerai de fer), Petrobras (exploitation pétrolière offshore très profonde dite « pré-sal »), Gerdau (sidérurgie) et Weg (équipements électriques). Le pays est aussi un géant de l’automobile et de la pétrochimie.",
+        "Enfin, le Brésil jouit d’une remarquable souveraineté énergétique et d’un mix parmi les plus renouvelables des grandes économies. Plus de 80 % de son électricité provient de sources renouvelables, dominées par l’hydroélectricité (barrages géants d’Itaipu sur le Paraná, de Belo Monte sur le Xingu et de Tucuruí), complétée par un essor spectaculaire de l’éolien dans le Nordeste et du solaire. Pionnier des biocarburants depuis le programme Proálcool (1975), le Brésil fait rouler une grande partie de son parc automobile au bioéthanol de canne à sucre (véhicules flex-fuel), tout en devenant exportateur net de pétrole grâce aux gisements offshore du bassin de Santos."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "Définition de l'émergence économique",
-          "contenu": "Un pays émergent se caractérise par une croissance économique forte, une industrialisation rapide, une intégration accrue dans la mondialisation et une amélioration progressive des indicateurs de développement humain, tout en conservant des disparités internes significatives."
+          "titre": "Les quatre piliers de la puissance économique brésilienne",
+          "contenu": "1. Agrobusiness mondial (1er exportateur de soja, café, sucre, viande bovine, jus d’orange) ; 2. Industrie diversifiée et FTN (« multilatinas » : Embraer, Vale, Petrobras, JBS) ; 3. Richesse minière et énergétique (fer, pétrole pré-sal, hydroélectricité, bioéthanol) ; 4. Marché intérieur de 212 millions de consommateurs."
         },
         {
-          "type": "METHODE",
-          "titre": "Méthode d'analyse d'une puissance territoriale",
-          "contenu": "Pour analyser la puissance d'un État en géographie, il convient de croiser systématiquement l'étude des ressources naturelles (amont), la transformation industrielle et productive (centre) et la capacité d'exportation sur les marchés mondiaux (aval)."
+          "type": "EXEMPLE_RESOLU",
+          "titre": "La Chine, premier partenaire commercial du Brésil",
+          "contenu": "Depuis 2009, la Chine a dépassé les États-Unis comme premier partenaire commercial du Brésil. Elle absorbe plus de 30 % des exportations brésiliennes (surtout soja, minerai de fer et pétrole brut) et fournit des produits manufacturés, illustrant toutefois un risque de « reprimarisation » de l’économie brésilienne."
         }
       ],
       "formules": []
     },
     {
-      "titre": "2. Les déséquilibres régionaux : l'opposition entre le Sudeste moteur et le Nordeste marginalisé",
+      "titre": "2. Une puissance diplomatique régionale et un leader du Sud global",
       "explication_complete": [
-        "L'espace brésilien est profondément marqué par des contrastes spatiaux saisissants qui héritent de l'histoire coloniale et des politiques de développement des XXe et XXIe siècles.",
-        "Le Sudeste, comprenant les métropoles mondiales de São Paulo et de Rio de Janeiro, concentre l'essentiel de la puissance financière, industrielle, technologique et décisionnelle du pays. C'est le cœur battant de l'économie brésilienne, qui attire les flux de capitaux et les migrations internes qualifiées.",
-        "À l'opposé, le Nordeste, région historique de la première colonisation sucrière, souffre d'un retard structurel persistant. Marqué par des conditions climatiques semi-arides (le Sertão) et une forte concentration foncière, le Nordeste demeure une zone de pauvreté chronique, alimentant traditionnellement l'exode rural vers le Sud."
+        "Au-delà de son poids économique, le Brésil s’est affirmé depuis le début du XXIe siècle comme un acteur géopolitique majeur, porté par la tradition diplomatique professionnelle du ministère des Affaires étrangères (l’Itamaraty). En Amérique du Sud, où il partage des frontières avec dix des douze États du sous-continent, le Brésil joue le rôle de puissance stabilisatrice et de moteur de l’intégration régionale. Il est le pilier du Mercosur (Marché commun du Sud, créé en 1991 avec l’Argentine, l’Uruguay et le Paraguay), qui constitue la première union douanière d’Amérique latine.",
+        "À l’échelle mondiale, le Brésil se positionne comme un porte-parole du Sud global et un promoteur du multilatéralisme. Membre fondateur des BRICS (2009) et de la Nouvelle Banque de Développement (basée à Shanghai et présidée par l’ancienne présidente brésilienne Dilma Rousseff), membre actif du G20 (dont il a assuré la présidence en 2024 à Rio de Janeiro), le pays revendique un siège de membre permanent au Conseil de sécurité de l’ONU afin de refléter les nouveaux équilibres mondiaux.",
+        "Le Brésil déploie également une diplomatie Sud-Sud active, en particulier vers l’Afrique — continent auquel le relient la langue portugaise (CPLP : Angola, Mozambique, Cap-Vert, Guinée-Bissau) et un profond héritage afro-brésilien. Des programmes de coopération agricole (Embrapa), sanitaire et universitaire, ainsi que des échanges commerciaux avec l’Afrique de l’Ouest (dont le Sénégal) et l’Afrique australe, traduisent cette ambition d’influence transatlantique.",
+        "Cette stature internationale s’appuie enfin sur un soft power mondialement reconnu : culture musicale (samba, bossa nova), cinéma, carnaval de Rio, football (pays cinq fois champion du monde), littérature et architecture moderniste (Oscar Niemeyer à Brasília). Néanmoins, la puissance brésilienne reste incomplète : son budget militaire demeure modeste (sans arme nucléaire), sa monnaie (le réal) n’a pas de statut international et ses alternances politiques polarisées fragilisent parfois la continuité de sa diplomatie."
+      ],
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "Nuancer le concept de « puissance émergente »",
+          "contenu": "Dans une dissertation sur le Brésil, toujours distinguer le hard power (économie, ressources, diplomatie, armée limitée) et le soft power (culture, sport, médiation climatique). Montrer que le Brésil est une puissance régionale incontestée et une puissance globale émergente, mais encore incomplète."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Ne pas confondre Mercosur et BRICS",
+          "contenu": "Le Mercosur est une organisation d’intégration économique régionale (Amérique du Sud, créée en 1991). Les BRICS (élargis en BRICS+ en 2024) sont un forum géopolitique et financier intercontinental de grands pays émergents (Brésil, Russie, Inde, Chine, Afrique du Sud, Égypte, Éthiopie, Iran, Émirats arabes unis)."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "3. Des déséquilibres régionaux profonds : un territoire à plusieurs vitesses",
+      "explication_complete": [
+        "L’immense territoire brésilien est traversé par des contrastes régionaux si marqués que les géographes parlent d’un pays « archipel » ou d’un « continent aux multiples visages ». La polarisation historique s’organise autour du Sudeste (États de São Paulo, Rio de Janeiro, Minas Gerais et Espírito Santo). Sur seulement 11 % du territoire national, cette région concentre environ 42 % de la population et plus de 52 % du PIB brésilien. Le triangle São Paulo (capitale économique, bourse B3, pôle industriel et technologique) – Rio de Janeiro (pôle pétrolier, culturel et touristique) – Belo Horizonte (mines et sidérurgie) constitue le centre d’impulsion du pays, prolongé au sud par les États prospères et industrialisés de la région Sud (Paraná, Santa Catarina, Rio Grande do Sul).",
+        "À l’opposé, le Nordeste (9 États, 27 % de la population pour environ 14 % du PIB) demeure la grande région en retard de développement. Si sa bande côtière humide (Zona da Mata : Recife, Salvador, Fortaleza) développe le tourisme, la pétrochimie et les énergies renouvelables, son arrière-pays semi-aride — le Sertão, ou « polygone de la sécheresse » — souffre d’une pluviométrie irrégulière, de structures foncières archaïques et d’une pauvreté persistante. Le Nordeste a longtemps alimenté un exode massif vers les métropoles du Sudeste et les fronts pionniers, même si les transferts sociaux et le projet de transposition des eaux du fleuve São Francisco ont amélioré les conditions de vie.",
+        "Le Centre-Ouest (Mato Grosso, Goiás, Mato Grosso do Sul, District fédéral) incarne la conquête réussie de l’intérieur. Longtemps marginal, il a été dynamisé par la fondation ex nihilo de la capitale fédérale Brasília en 1960 (pour rééquilibrer le pays vers l’intérieur) puis par l’essor spectaculaire de l’agrobusiness sur les terres du Cerrado. Ses métropoles agricoles (Goiânia, Cuiabá) affichent aujourd’hui une croissance économique supérieure à la moyenne nationale, mais au prix d’une artificialisation rapide des savanes.",
+        "Enfin, le Nord (l’Amazonie brésilienne, 45 % du territoire pour moins de 9 % de la population) forme la grande périphérie pionnière. Autrefois isolée, elle est intégrée au territoire national par des axes routiers (Transamazonienne, BR-163 reliant le Mato Grosso aux ports fluviaux), des barrages hydroélectriques, des mines géantes (fer de Carajás) et la zone franche industrielle de Manaus (électronique et motos au cœur de la forêt). Cette intégration accélérée place cependant l’Amazonie au centre d’une tension écologique mondiale."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Les quatre grands ensembles régionaux du Brésil",
+          "contenu": "1. Sudeste + Sud : cœur économique développé (~70 % du PIB). 2. Nordeste : périphérie historique pauvre et semi-aride (Sertão), en rattrapage partiel. 3. Centre-Ouest : région conquise autour de Brasília et de l’agrobusiness du Cerrado. 4. Nord (Amazonie) : immense périphérie forestière, minière et pionnière."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Brasília (1960) : un outil volontariste d’aménagement du territoire",
+          "contenu": "Inaugurée en 1960 par le président Juscelino Kubitschek, dessinée par Lúcio Costa et Oscar Niemeyer, Brasília visait à déplacer le centre de gravité politique loin du littoral (Rio de Janeiro) pour peupler et intégrer le Centre-Ouest et l’Amazonie. L’aire métropolitaine compte aujourd’hui plus de 4,5 millions d’habitants."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "4. Fractures sociales persistantes et défis environnementaux mondiaux",
+      "explication_complete": [
+        "En dépit de son statut de grande puissance économique, le Brésil conserve des traits caractéristiques d’un pays du Sud et demeure l’une des sociétés les plus inégalitaires au monde (indice de Gini autour de 0,52 en 2023-2024, contre ~0,30 en Europe). Les 10 % les plus riches captent plus de 40 % du revenu national. Cette fracture est visible dans le paysage urbain, où coexistent des quartiers aisés surprotégés (condomínios fechados) et plus de 12 000 favelas (comme Rocinha à Rio de Janeiro ou Paraisópolis à São Paulo) abritant environ 16 millions de Brésiliens, souvent confrontés à la précarité des services publics et à la violence des narcotrafiquants et des milices.",
+        "Les inégalités présentent aussi une dimension raciale et rurale profonde. Les Afro-Brésiliens et les métis (plus de 55 % de la population) ont un revenu moyen inférieur d’environ 40 % à celui des Blancs et subissent davantage le chômage et l’insécurité. Dans les campagnes, la concentration foncière reste extrême : moins de 1 % des propriétaires détiennent près de la moitié des terres agricoles, ce qui alimente le combat du Mouvement des travailleurs ruraux sans terre (MST) pour une réforme agraire. Des politiques sociales ambitieuses, comme le programme Bolsa Família (allocations familiales conditionnées à la scolarisation et à la vaccination), ont permis de sortir des millions de familles de l’extrême pauvreté dans les années 2000 et ont été relancées en 2023, mais la vulnérabilité reste forte.",
+        "Sur le plan environnemental, le Brésil porte une responsabilité planétaire majeure car il abrite environ 60 % de la forêt amazonienne, véritable puits de carbone et régulateur du cycle de l’eau sud-américain (« rivières volantes » alimentant même les pluies du Centre-Ouest et du Sudeste). Or, l’avancée de l’« arc de déforestation » au sud et à l’est de l’Amazonie — poussée par l’élevage bovin extensif, la culture du soja, l’exploitation forestière illégale et l’orpaillage clandestin (garimpeiros) sur les terres autochtones (Yanomami) — a déjà détruit près de 20 % du couvert forestier originel.",
+        "Le Brésil est donc tiraillé entre deux impératifs : poursuivre sa croissance agro-exportatrice pour financer son développement social, et préserver l’Amazonie et le Cerrado pour éviter un point de bascule climatique irréversible. Le renforcement de la surveillance satellitaire (INPE) et des contrôles de l’IBAMA a permis une baisse significative de la déforestation amazonienne en 2023-2024, et l’accueil de la COP30 à Belém (en pleine Amazonie) en 2025 place le Brésil au cœur de la diplomatie climatique mondiale."
       ],
       "encadres": [
         {
           "type": "ATTENTION",
-          "titre": "Piège fréquent dans les compositions",
-          "contenu": "Ne pas confondre le Sudeste (région urbanisée et industrialisée du Sud-Est) avec le Sud (région tempérée caractérisée par une forte colonisation européenne et une agriculture familiale prospère)."
-        }
-      ],
-      "formules": []
-    },
-    {
-      "titre": "3. Fractures sociales et défis urbains : la réalité des favelas",
-      "explication_complete": [
-        "Malgré les programmes de réduction de la pauvreté mis en place au cours des dernières décennies, le Brésil demeure l'un des pays les plus inégalitaires au monde en matière de distribution des revenus.",
-        "Dans les grandes métropoles, cette fracture sociale se matérialise par la ségrégation spatiale visible à travers les favelas. Ces quartiers d'habitat précaire, juchés sur les collines ou rejetés en périphérie, illustrent la difficulté de l'intégration urbaine des populations défavorisées.",
-        "L'accès insuffisant aux services de base (santé, éducation, assainissement) et la persistance d'une violence urbaine liée au trafic de drogue constituent des défis majeurs pour la cohésion nationale et la stabilité politique du pays."
-      ],
-      "encadres": [
+          "titre": "Éviter la caricature sur la déforestation",
+          "contenu": "La déforestation en Amazonie ne résulte pas uniquement du soja : la cause directe numéro 1 reste le défrichement pour les pâturages d’élevage bovin extensif, souvent suivi par l’accaparement foncier, l’exploitation du bois et l’extension des cultures mécanisées, y compris dans le Cerrado."
+        },
         {
-          "type": "EXEMPLE_RESOLU",
-          "titre": "Analyse de la ségrégation urbaine",
-          "contenu": "Exemple de São Paulo : juxtaposition immédiate de quartiers ultra-modernes sécurisés (condomínios fechados) et de bidonvilles denses, démontrant la fracture sociale extrême au sein d'une même aire métropolitaine."
-        }
-      ],
-      "formules": []
-    },
-    {
-      "titre": "4. L'Amazonie : entre mise en valeur économique et impératifs de préservation",
-      "explication_complete": [
-        "L'immense forêt amazonienne représente à la fois un formidable réservoir de ressources et un enjeu géopolitique mondial crucial. Souvent perçue par le passé comme un espace vide à conquérir (« une terre sans hommes pour des hommes sans terre »), elle fait l'objet d'une exploitation intense.",
-        "L'avancée du front pionnier agricole, l'exploitation minière illégale (garimpo) et la déforestation massive menacent la biodiversité unique de la région et contribuent aux émissions globales de gaz à effet de serre.",
-        "La gestion de l'Amazonie oppose ainsi la souveraineté nationale de l'État brésilien, jaloux de ses prérogatives de développement, aux exigences de la communauté internationale qui plaide pour son statut de « poumon de la planète » et de bien public mondial."
-      ],
-      "encadres": [
-        {
-          "type": "REGLE",
-          "titre": "La notion de développement durable en Amazonie",
-          "contenu": "Trouver l'équilibre entre la nécessaire croissance économique du pays et la préservation des écosystèmes forestiers ainsi que des droits des populations autochtones."
+          "type": "METHODE",
+          "titre": "Problématiser le statut de « puissance émergente du Tiers-Monde »",
+          "contenu": "Pour réussir une dissertation sur le Brésil, montrer le paradoxe central : un pays « géant aux pieds d’argile » (ou « Belindia » : une Belgique riche entourée d’une Inde pauvre), capable de fabriquer des avions (Embraer) et d’exporter des millions de tonnes de soja, tout en luttant contre la faim, les favelas et la déforestation."
         }
       ],
       "formules": []
@@ -91,159 +149,295 @@
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Identification des grands ensembles régionaux du Brésil",
-      "enonce": "À partir des connaissances du cours, citez les quatre grandes régions géographiques du Brésil et associez à chacune une caractéristique socio-économique majeure.",
+      "titre": "Identifier les acteurs et espaces clés de la puissance brésilienne",
+      "enonce": "Associez chacun des éléments suivants à son rôle géographique ou économique précis au Brésil : (1) Cerrado ; (2) Triangle São Paulo-Rio-Belo Horizonte ; (3) Embraer ; (4) Itaipu ; (5) Bolsa Família.",
       "corrige_etapes": [
-        "Identifier le Sudeste : pôle industriel, financier et décisionnel majeur (São Paulo, Rio de Janeiro).",
-        "Identifier le Nordeste : région historique marquée par la pauvreté rurale, le climat semi-aride et l'exode.",
-        "Identifier le Centre-Ouest : cœur de l'agrobusiness moderne et de l'élevage intensif.",
-        "Identifier le Nord : région amazonienne, riche en ressources forestières et minières, confrontée aux fronts pionniers."
+        "1. Cerrado : vaste région de savane tropicale du Centre-Ouest transformée grâce à la recherche agronomique (Embrapa) en premier front agricole de l’agrobusiness brésilien (soja, maïs, coton).",
+        "2. Triangle São Paulo-Rio-Belo Horizonte : cœur économique, financier et industriel du Sudeste qui concentre l’essentiel des sièges sociaux, des bourses et de la production industrielle du pays.",
+        "3. Embraer : firme transnationale brésilienne, 3e constructeur mondial d’avions civils, symbole de la haute technologie industrielle du Brésil.",
+        "4. Itaipu : barrage hydroélectrique géant sur le fleuve Paraná (partagé avec le Paraguay), pilier de l’indépendance énergétique et du mix électrique renouvelable brésilien.",
+        "5. Bolsa Família : programme fédéral d’allocations sociales conditionnées à la scolarisation et au suivi sanitaire des enfants, destiné à réduire l’extrême pauvreté et les inégalités."
       ],
       "necessite_schema": false
     },
     {
       "numero": 2,
-      "type": "Approfondissement",
-      "titre": "L'agrobusiness brésilien : atout économique et source de tensions spatiales",
-      "enonce": "Dans le cadre d'un échange économique comparé, un opérateur à Dakar s'intéresse à la concurrence des produits agricoles brésiliens sur les marchés internationaux. Expliquez en deux paragraphes comment l'agriculture intensive du Cerrado transforme l'économie brésilienne tout en générant des conflits fonciers.",
+      "type": "Application",
+      "titre": "Comparer le Sudeste et le Nordeste",
+      "enonce": "Présentez dans un développement structuré en trois points (poids économique, conditions naturelles et dynamiques migratoires) le contraste qui oppose le Sudeste et le Nordeste brésiliens.",
       "corrige_etapes": [
-        "Premier paragraphe : Analyser la productivité de l'agrobusiness (mécanisation, recherche agronomique, cultures d'exportation comme le soja) qui fait du Brésil une superpuissance agricole.",
-        "Second paragraphe : Mettre en évidence les tensions foncières, l'accaparement des terres au détriment de l'agriculture familiale et la pression exercée sur les écosystèmes."
+        "1. Poids économique : le Sudeste représente environ 42 % de la population et plus de 52 % du PIB (industrie diversifiée, finance, ports de Santos et Rio), tandis que le Nordeste compte 27 % de la population pour seulement ~14 % du PIB.",
+        "2. Conditions naturelles : le Sudeste bénéficie de climats tropicaux d’altitude et subtropicaux favorables ainsi que de gisements miniers (fer du Minas Gerais) et pétroliers offshore ; le Nordeste est handicapé dans son intérieur (le Sertão) par une semi-aridité sévère et des sécheresses récurrentes, malgré un fort potentiel solaire et éolien.",
+        "3. Dynamiques migratoires : le Nordeste a longtemps été une terre de départ massif (les nordestinos) vers les chantiers et usines du Sudeste et de Brasília, même si les aides sociales et les nouveaux investissements (énergies renouvelables, tourisme) freinent aujourd’hui cet exode."
       ],
       "necessite_schema": false
     },
     {
       "numero": 3,
-      "type": "Sujet_Examen",
-      "titre": "Dissertation de géographie : Le Brésil, une puissance aux contrastes saisissants",
-      "enonce": "Traitez le sujet suivant sous forme de dissertation : Dans quelle mesure le Brésil illustre-t-il le paradoxe d'une puissance émergente marquée par de fortes fractures internes et spatiales ?",
+      "type": "Approfondissement",
+      "titre": "Les ambiguïtés de l’agrobusiness brésilien",
+      "enonce": "En quoi l’agrobusiness est-il à la fois le principal moteur de l’insertion du Brésil dans la mondialisation et une source de tensions sociales et écologiques ?",
       "corrige_etapes": [
-        "Introduction : Poser la problématique de l'émergence brésilienne combinant des réussites économiques mondiales et des inégalités structurelles profondes. Annoncer le plan en deux parties (la puissance et les fractures).",
-        "Première partie : Exposer les fondements de la puissance (territoire, agrobusiness, industrie aéronautique, intégration dans les BRICS).",
-        "Seconde partie : Mettre en lumière les fractures spatiales (Sudeste vs Nordeste) et sociales (favelas, inégalités de revenus, question amazonienne).",
-        "Conclusion : Synthétiser les arguments et ouvrir sur les défis politiques et environnementaux du Brésil contemporain."
+        "Étape 1 — Un levier de puissance commerciale : l’agrobusiness assure près de 45 % des exportations brésiliennes en valeur et dégage un excédent commercial colossal (soja, viande, sucre, café, maïs), finançant les importations industrielles et renforçant l’influence du pays sur les marchés mondiaux (notamment vers la Chine).",
+        "Étape 2 — Des tensions sociales et foncières : ce modèle ultra-mécanisé repose sur de grandes exploitations (fazendas) qui emploient peu de main-d’œuvre, marginalisent la petite agriculture familiale (qui nourrit pourtant le marché intérieur) et attisent les conflits fonciers avec le MST et les communautés autochtones.",
+        "Étape 3 — Un coût environnemental élevé : l’extension des pâturages et du soja alimente la déforestation en Amazonie et la destruction du Cerrado, accroît l’usage des pesticides et menace les équilibres hydriques régionaux."
       ],
       "necessite_schema": false
     },
     {
       "numero": 4,
       "type": "Approfondissement",
-      "titre": "Schéma de synthèse des contrastes spatiaux brésiliens",
-      "enonce": "Réalisez l'analyse cartographique des déséquilibres spatiaux du Brésil en décrivant l'organisation des flux et des polarités.",
+      "titre": "Le Brésil et la « reprimarisation » de son économie",
+      "enonce": "Expliquez ce que signifie le risque de « reprimarisation » de l’économie brésilienne face à la montée en puissance de la Chine, et montrez quels atouts le pays possède pour y résister.",
       "corrige_etapes": [
-        "Etape 1 : Localiser le noyau dynamique principal (le triangle São Paulo - Rio de Janeiro - Belo Horizonte).",
-        "Etape 2 : Tracer les axes de diffusion de l'agrobusiness vers le Centre-Ouest et l'Amazonie (fronts pionniers).",
-        "Etape 3 : Indiquer les marges en difficulté (Nordeste) et les espaces périphériques enclavés (le Grand Nord)."
+        "Étape 1 — Définition du phénomène : la reprimarisation désigne le recul relatif de la part de l’industrie manufacturière dans le PIB et les exportations au profit des matières premières brutes (soja, minerai de fer, pétrole brut), très demandées par la Chine depuis les années 2000.",
+        "Étape 2 — Les risques : cette spécialisation expose le Brésil à la volatilité des cours mondiaux des matières premières, freine la création d’emplois qualifiés et le rend dépendant des importations de biens technologiques chinois ou occidentaux.",
+        "Étape 3 — Les atouts de résilience : le Brésil conserve une base industrielle solide (Embraer, automobile, chimie), une université et une recherche performantes (USP, Embrapa), un vaste marché intérieur (212 M d’habitants) et un avantage stratégique dans l’économie verte (énergies renouvelables, hydrogène vert, bioéconomie)."
       ],
-      "necessite_schema": true,
-      "description_schema": "Schéma cartographique représentant le Brésil divisé par une ligne diagonale séparant le littoral industrialisé et dynamique (Sudeste) de l'intérieur en cours de mise en valeur (Centre-Ouest et Amazonie), avec des flèches symbolisant l'exode rural depuis le Nordeste."
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "Dissertation type BAC : Le Brésil, une puissance émergente aux défis persistants",
+      "enonce": "Sujet de dissertation (BAC Sénégal) : « Le Brésil : une puissance émergente incontestable mais encore marquée par les fragilités du sous-développement. » Rédigez l’introduction, le plan détaillé et la conclusion.",
+      "corrige_etapes": [
+        "Introduction rédigée : Géant de 8,5 millions de km² et de 212 millions d’habitants, le Brésil s’est imposé au début du XXIe siècle comme la première puissance d’Amérique latine et un pilier des BRICS. Premier exportateur mondial de soja et de viande, constructeur d’avions civils avec Embraer, acteur diplomatique influent au G20, le pays incarne l’ascension du Sud global. Pourtant, ses métropoles restent ceinturées de favelas, ses inégalités sociales demeurent parmi les plus fortes de la planète et son territoire reste fracturé. Dans quelle mesure le Brésil conjugue-t-il les attributs d’une grande puissance émergente et les vulnérabilités structurelles d’un pays en développement ? Nous analyserons d’abord les fondements de son émergence économique et diplomatique, puis les fractures sociales et territoriales qui freinent son développement, avant d’examiner les défis environnementaux et stratégiques qui conditionnent son avenir.",
+        "I. Les piliers d’une puissance émergente de rang mondial : (A) Une superpuissance agricole et minière au cœur de la mondialisation (agrobusiness du Cerrado, 1er exportateur de soja/café/sucre/viande, fer de Vale, pétrole pré-sal de Petrobras). (B) Une industrie diversifiée et un mix énergétique décarboné (Embraer, automobile, plus de 80 % d’électricité renouvelable, bioéthanol). (C) Un rayonnement diplomatique et culturel affirmé (leader du Mercosur, membre fondateur des BRICS+, G20, coopération Sud-Sud vers l’Afrique, soft power culturel et sportif).",
+        "II. Les stigmates persistants d’un pays du Sud : (A) Des inégalités sociales et raciales criantes (coefficient de Gini ~0,52, 16 millions d’habitants dans les favelas, insécurité urbaine, écarts de revenus défavorables aux Afro-Brésiliens). (B) Une question agraire non résolue (concentration foncière extrême, mobilisation du MST, dépendance accrue aux exportations primaires vers la Chine). (C) Un territoire profondément déséquilibré entre le cœur riche du Sudeste/Sud (> 50 % du PIB) et les périphéries en retard (Nordeste semi-aride) ou enclavées (Amazonie).",
+        "III. Entre développement et durabilité : le tournant décisif du XXIe siècle : (A) Les politiques de réduction des fractures (programmes sociaux Bolsa Família, quotas universitaires, aménagement du territoire de Brasília à la transposition du São Francisco). (B) Le dilemme amazonien : concilier souveraineté nationale, fronts pionniers et lutte mondiale contre le changement climatique (baisse récente de la déforestation, COP30 à Belém). (C) Les conditions d’une puissance achevée : réindustrialisation verte, investissement dans l’éducation, infrastructures de transport et stabilité institutionnelle.",
+        "Conclusion rédigée : Le Brésil illustre parfaitement l’ambivalence des grandes puissances émergentes contemporaines : doté d’une agriculture conquérante, d’une base industrielle unique en Amérique latine et d’une voix diplomatique incontournable, il reste freiné par des inégalités sociales abyssales, des déséquilibres régionaux hérités et une forte pression sur ses écosystèmes. Plus qu’une simple croissance quantitative, l’enjeu des prochaines décennies pour le géant sud-américain est de bâtir un développement inclusif et écologique, capable de faire de sa biodiversité et de ses énergies renouvelables les moteurs d’une puissance pleinement accomplie."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Commentaire de tableau statistique type BAC : Les disparités régionales au Brésil",
+      "enonce": "Document : Poids territorial, démographique et économique des cinq grandes régions du Brésil (d’après IBGE, recensement 2022 et comptes régionaux).\n- Sudeste : 10,9 % de la superficie | 41,8 % de la population | 52,5 % du PIB\n- Sud : 6,8 % de la superficie | 14,7 % de la population | 17,2 % du PIB\n- Nordeste : 18,2 % de la superficie | 26,9 % de la population | 13,8 % du PIB\n- Centre-Ouest : 18,9 % de la superficie | 8,0 % de la population | 10,2 % du PIB\n- Nord (Amazonie) : 45,2 % de la superficie | 8,6 % de la population | 6,3 % du PIB\n\nConsignes :\n1. Présentez le document et calculez la part cumulée du Sudeste et du Sud dans la superficie, la population et le PIB du Brésil.\n2. Calculez un indice simple de richesse relative par habitant (part du PIB / part de la population) pour le Sudeste, le Centre-Ouest et le Nordeste, puis commentez les résultats.\n3. Expliquez les facteurs géographiques et historiques qui justifient le dynamisme du Centre-Ouest et le retard relatif du Nordeste et du Nord.",
+      "corrige_etapes": [
+        "1. Présentation et calculs cumulés : Le tableau, issu des données de l’Institut brésilien de géographie et de statistique (IBGE), compare la répartition spatiale de la superficie, de la population et de la richesse (PIB) entre les cinq grandes régions officielles du Brésil. Cumul Sudeste + Sud : 10,9 + 6,8 = 17,7 % de la superficie ; 41,8 + 14,7 = 56,5 % de la population ; 52,5 + 17,2 = 69,7 % du PIB. Moins d’un cinquième du territoire génère près de 70 % de la richesse nationale.",
+        "2. Indice de richesse relative par habitant (part du PIB / part de la population ; moyenne nationale = 1,00) : Sudeste = 52,5 / 41,8 = 1,26 ; Centre-Ouest = 10,2 / 8,0 = 1,28 ; Nordeste = 13,8 / 26,9 = 0,51. Le Centre-Ouest et le Sudeste affichent un PIB par habitant supérieur de plus de 25 % à la moyenne brésilienne, tandis que celui du Nordeste est deux fois inférieur à la moyenne nationale (et 2,5 fois inférieur à celui du Centre-Ouest).",
+        "3. Explications géographiques et historiques : Le dynamisme remarquable du Centre-Ouest s’explique par le poids administratif de Brasília (revenus publics élevés) et surtout par l’agrobusiness très productif du Cerrado (soja, viande, maïs) avec une population encore peu nombreuse. À l’inverse, le Nordeste cumule l’héritage d’une économie de plantation sucrière déclinante, une forte concentration foncière et l’aridité du Sertão. Quant au Nord (45,2 % du territoire pour 6,3 % du PIB), son immense couverture forestière amazonienne, son enclavement relatif et la faible densité de population expliquent son poids économique modeste malgré la zone franche de Manaus et les mines de Carajás."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "Quelle métropole constitue le principal cœur financier et industriel du Brésil ?",
+      "question": "Quel rang mondial occupe approximativement le Brésil par sa superficie (8,51 millions de km²) ?",
       "options": [
-        "Brasília",
-        "Salvador de Bahia",
-        "São Paulo",
-        "Manaus"
-      ],
-      "correctIndex": 2,
-      "explanation": "São Paulo est la capitale économique et financière incontestée du Brésil et de toute l'Amérique latine."
-    },
-    {
-      "question": "Quel secteur illustre la haute technicité de l'industrie brésilienne à l'échelle mondiale ?",
-      "options": [
-        "L'industrie textile",
-        "L'aéronautique avec Embraer",
-        "La construction navale traditionnelle",
-        "L'industrie horlogère"
+        "2e rang",
+        "5e rang",
+        "10e rang",
+        "15e rang"
       ],
       "correctIndex": 1,
-      "explanation": "L'entreprise Embraer est le troisième constructeur mondial d'avions civils, symbole de la diversification industrielle du pays."
+      "explanation": "Le Brésil est le 5e plus grand pays du monde après la Russie, le Canada, la Chine et les États-Unis."
     },
     {
-      "question": "Comment qualifie-t-on la région historiquement pauvre et marquée par la sécheresse au nord-est du Brésil ?",
+      "question": "Quelle région brésilienne génère à elle seule plus de la moitié du PIB national ?",
       "options": [
-        "Le Cerrado",
-        "Le Sudeste",
         "Le Nordeste",
-        "Le Pantanal"
+        "Le Nord",
+        "Le Sudeste",
+        "Le Centre-Ouest"
       ],
       "correctIndex": 2,
-      "explanation": "Le Nordeste est la région historique confrontée à des retards de développement et à des conditions climatiques difficiles."
+      "explanation": "Le Sudeste (São Paulo, Rio de Janeiro, Minas Gerais, Espírito Santo) produit environ 52,5 % du PIB brésilien."
     },
     {
-      "question": "Qu'appelle-t-on une 'favela' au Brésil ?",
+      "question": "Quel organisme public brésilien de recherche agronomique a permis la mise en valeur agricole du Cerrado ?",
       "options": [
-        "Un grand domaine agricole d'exportation",
-        "Un quartier d'habitat précaire et informel dans les métropoles",
-        "Une zone franche industrielle",
-        "Une réserve naturelle protégée"
+        "IBAMA",
+        "Embrapa",
+        "Petrobras",
+        "Mercosur"
       ],
       "correctIndex": 1,
-      "explanation": "Les favelas sont des quartiers populaires informels caractérisés par la précarité et une forte densité urbaine."
+      "explanation": "L’Embrapa a développé des variétés de soja adaptées aux sols acides tropicaux du Cerrado, faisant du Brésil un géant agricole."
     },
     {
-      "question": "Quel écosystème majeur fait l'objet de tensions intenses entre exploitation économique et préservation environnementale ?",
+      "question": "Quel pays est aujourd’hui le premier partenaire commercial du Brésil ?",
       "options": [
-        "La pampa argentine",
-        "La forêt amazonienne",
-        "Le désert d'Atacama",
-        "La cordillère des Andes"
+        "Les États-Unis",
+        "La Chine",
+        "L’Argentine",
+        "Le Portugal"
       ],
       "correctIndex": 1,
-      "explanation": "L'Amazonie est au cœur des débats géopolitiques et écologiques mondiaux concernant la déforestation et le climat."
+      "explanation": "La Chine est le premier client et fournisseur du Brésil depuis 2009, achetant massivement soja, fer et pétrole."
     },
     {
-      "question": "Quel espace géographique brésilien est devenu le fer de lance de l'agrobusiness moderne (soja, maïs) ?",
+      "question": "Quelle part approximative de l’électricité brésilienne provient de sources renouvelables (hydroélectricité, éolien, solaire) ?",
       "options": [
+        "Environ 20 %",
+        "Environ 45 %",
+        "Plus de 80 %",
+        "Moins de 10 %"
+      ],
+      "correctIndex": 2,
+      "explanation": "Grâce à ses grands barrages (Itaipu, Belo Monte) et à l’essor de l’éolien et du solaire, le Brésil produit plus de 80 % de son électricité de façon renouvelable."
+    },
+    {
+      "question": "En quelle année a été inaugurée Brasília pour rééquilibrer le peuplement vers l’intérieur du pays ?",
+      "options": [
+        "1930",
+        "1960",
+        "1985",
+        "2002"
+      ],
+      "correctIndex": 1,
+      "explanation": "Brasília a été inaugurée le 21 avril 1960 sous la présidence de Juscelino Kubitschek."
+    },
+    {
+      "question": "Comment appelle-t-on l’arrière-pays semi-aride du Nordeste brésilien, frappé par la sécheresse ?",
+      "options": [
+        "Le Pantanal",
         "Le Sertão",
-        "Le Cerrado",
-        "La Zona da Mata",
-        "L'État de Rio de Janeiro"
+        "La Pampa",
+        "L’Altiplano"
       ],
       "correctIndex": 1,
-      "explanation": "Le Cerrado (savane tropicale) a été transformé par la science agronomique en une immense région de production agricole intensive."
+      "explanation": "Le Sertão forme le « polygone de la sécheresse » à l’intérieur du Nordeste."
+    },
+    {
+      "question": "Quel programme social fédéral brésilien a permis de réduire l’extrême pauvreté par des allocations conditionnées ?",
+      "options": [
+        "Proálcool",
+        "Bolsa Família",
+        "Plan Real",
+        "Mercosur Social"
+      ],
+      "correctIndex": 1,
+      "explanation": "Lancé en 2003 et relancé en 2023, Bolsa Família verse une aide financière aux familles pauvres à condition que les enfants soient scolarisés et vaccinés."
+    },
+    {
+      "question": "Quelle est la première cause directe de déforestation en Amazonie brésilienne ?",
+      "options": [
+        "L’extension des villes côtières",
+        "Le défrichement pour les pâturages d’élevage bovin extensif",
+        "La construction de voies ferrées à grande vitesse",
+        "La culture de la vigne"
+      ],
+      "correctIndex": 1,
+      "explanation": "L’élevage bovin extensif représente environ 70 à 80 % des surfaces déboisées en Amazonie, souvent suivi par le soja ou la spéculation foncière."
+    },
+    {
+      "question": "Quelle ville amazonienne abrite une importante zone franche industrielle (électronique, motocycles) ?",
+      "options": [
+        "Salvador",
+        "Manaus",
+        "Porto Alegre",
+        "Curitiba"
+      ],
+      "correctIndex": 1,
+      "explanation": "Située à la confluence du Rio Negro et du Solimões, Manaus accueille depuis 1967 une zone franche industrielle destinée à fixer des emplois en Amazonie."
+    },
+    {
+      "question": "Que signifie le sigle MST dans les campagnes brésiliennes ?",
+      "options": [
+        "Ministère de la Santé Tropicale",
+        "Mouvement des travailleurs ruraux sans terre",
+        "Marché Sud-Américain des Transports",
+        "Mouvement Syndical des Télécommunications"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le MST lutte depuis 1984 pour une réforme agraire face à la concentration extrême des terres au profit des latifundia."
+    },
+    {
+      "question": "Quelle union douanière régionale d’Amérique du Sud le Brésil a-t-il cofondée en 1991 ?",
+      "options": [
+        "La CEDEAO",
+        "Le Mercosur",
+        "L’ASEAN",
+        "L’ALENA"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le Mercosur (Marché commun du Sud) a été créé en 1991 par le traité d’Asunción entre le Brésil, l’Argentine, l’Uruguay et le Paraguay."
     }
   ],
   "fiche_memo": [
-    "Le Brésil est la première puissance économique d'Amérique latine et un membre influent des BRICS.",
-    "L'agrobusiness fait du pays un géant mondial des exportations de soja, de viande et de café.",
-    "Le Sudeste (São Paulo, Rio de Janeiro) concentre le cœur décisionnel, financier et industriel du pays.",
-    "Le Nordeste souffre d'un retard structurel et d'un climat semi-aride, alimentant l'exode migratoire.",
-    "Les favelas symbolisent la forte ségrégation socio-spatiale et les inégalités de revenus au sein des métropoles.",
-    "L'Amazonie subit une déforestation liée aux fronts pionniers, posant le défi mondial du développement durable."
+    "Géant continental : 8,51 millions de km² (5e mondial), ~212 millions d’habitants, 1re puissance économique d’Amérique latine (PIB > 2 170 Md USD).",
+    "Superpuissance agricole : l’agrobusiness (Cerrado, Embrapa, JBS) place le Brésil au 1er rang mondial pour l’exportation de soja, café, sucre, jus d’orange et viande bovine.",
+    "Industrie diversifiée et énergie verte : champions mondiaux (Embraer, Vale, Petrobras), pétrole offshore pré-sal, bioéthanol et plus de 80 % d’électricité renouvelable.",
+    "Acteur géopolitique majeur : pilier du Mercosur, membre fondateur des BRICS+, présidence du G20 (2024), diplomatie Sud-Sud vers l’Afrique et fort soft power.",
+    "Déséquilibres régionaux aigus : le Sudeste et le Sud concentrent ~70 % du PIB sur 18 % du territoire, face au Nordeste pauvre (Sertão) et au Nord amazonien enclavé.",
+    "Centre-Ouest en plein essor : dynamisé par la capitale fédérale Brasília (1960) et le front agro-exportateur du Cerrado.",
+    "Fractures sociales persistantes : indice de Gini élevé (~0,52), 16 millions de citadins en favelas, inégalités raciales et concentration foncière (combat du MST) malgré Bolsa Família.",
+    "Enjeu écologique mondial : l’Amazonie (60 % au Brésil) subit la pression des fronts pionniers (élevage, bois, orpaillage), plaçant le pays au cœur de la gouvernance climatique (COP30 à Belém)."
   ],
   "lexique": [
     {
       "terme": "Agrobusiness",
-      "definition": "Ensemble des activités économiques liées à l'agriculture commerciale intensive, de la production en amont jusqu'à la commercialisation et l'exportation."
+      "definition": "Système agro-industriel capitaliste et mécanisé intégrant recherche agronomique, grande culture d’exportation, transformation industrielle et logistique mondiale."
     },
     {
-      "terme": "Favela",
-      "definition": "Quartier d'habitat précaire et informel, souvent construit sur les collines ou en périphérie des grandes villes brésiliennes."
+      "terme": "Arc de déforestation",
+      "definition": "Vaste croissant situé sur les marges sud et est de l’Amazonie brésilienne où se concentre l’avancée des fronts pionniers (élevage, soja, bois) au détriment de la forêt."
     },
     {
-      "terme": "Front pionnier",
-      "definition": "Zone de conquête et de mise en valeur économique située à la marge des espaces habités, souvent au détriment de la forêt."
+      "terme": "BRICS",
+      "definition": "Groupe géopolitique et économique réunissant initialement le Brésil, la Russie, l’Inde, la Chine et l’Afrique du Sud (élargi en 2024), visant à rééquilibrer la gouvernance mondiale."
     },
     {
       "terme": "Cerrado",
-      "definition": "Région de savane tropicale du centre du Brésil, aujourd'hui convertie en grande zone d'agriculture intensive."
+      "definition": "Immense biome de savane tropicale du Centre-Ouest brésilien, devenu le principal foyer de production de soja, de maïs et de coton du pays."
     },
     {
-      "terme": "Ségrégation spatiale",
-      "definition": "Séparation des populations dans l'espace urbain en fonction de leur niveau de richesse ou de leur origine sociale."
+      "terme": "Favela",
+      "definition": "Quartier populaire autoconstruit et informel des métropoles brésiliennes, souvent installé sur les collines ou en périphérie, marqué par la précarité et la ségrégation."
     },
     {
-      "terme": "Pays émergent",
-      "definition": "État dont le PIB par habitant est inférieur à celui des pays développés, mais qui connaît une forte croissance économique et une industrialisation rapide."
+      "terme": "Mercosur",
+      "definition": "Marché commun du Sud créé en 1991 (Brésil, Argentine, Uruguay, Paraguay) visant la libre circulation des marchandises et un tarif extérieur commun."
+    },
+    {
+      "terme": "Pré-sal",
+      "definition": "Immenses gisements de pétrole et de gaz situés sous une épaisse couche de sel en eaux très profondes au large du Sudeste brésilien, exploités par Petrobras."
+    },
+    {
+      "terme": "Reprimarisation",
+      "definition": "Tendance d’une économie industrialisée à voir augmenter la part des matières premières brutes dans ses exportations au détriment des produits manufacturés."
+    },
+    {
+      "terme": "Sertão",
+      "definition": "Arrière-pays semi-aride du Nordeste brésilien caractérisé par une végétation épineuse (caatinga), des sécheresses récurrentes et un retard de développement."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Économie",
+      "front": "Quels sont les quatre grands produits agricoles dont le Brésil est le 1er exportateur mondial ?",
+      "back": "Le soja, le café, le sucre de canne, le jus d’orange et la viande bovine (ainsi que la volaille)."
+    },
+    {
+      "tag": "Industrie",
+      "front": "Citez quatre firmes transnationales brésiliennes de rang mondial et leur secteur.",
+      "back": "Embraer (aéronautique), Vale (mines de fer), Petrobras (pétrole offshore pré-sal) et JBS (agroalimentaire/viande)."
+    },
+    {
+      "tag": "Régions",
+      "front": "Que représente le triangle São Paulo – Rio de Janeiro – Belo Horizonte ?",
+      "back": "Le cœur économique, financier et industriel du Sudeste, qui concentre plus de la moitié du PIB brésilien."
+    },
+    {
+      "tag": "Société",
+      "front": "Pourquoi qualifie-t-on parfois le Brésil de « géant aux pieds d’argile » ?",
+      "back": "Parce que sa puissance économique et diplomatique coexiste avec de profondes inégalités sociales (Gini ~0,52), 16 millions d’habitants en favelas, une forte insécurité et une extrême concentration foncière."
+    },
+    {
+      "tag": "Environnement",
+      "front": "Qu’est-ce que l’« arc de déforestation » au Brésil ?",
+      "back": "La bande située au sud et à l’est de l’Amazonie où progressent les fronts pionniers (élevage bovin extensif, soja, bois illégal, orpaillage) menaçant la forêt et le climat mondial."
+    },
+    {
+      "tag": "Géopolitique",
+      "front": "Quelles organisations illustrent le rayonnement diplomatique du Brésil ?",
+      "back": "Le Mercosur (intégration sud-américaine), les BRICS+ (Sud global), le G20 et la CPLP (coopération lusophone avec l’Afrique)."
     }
   ],
   "metadata_future": {
     "wolof_pret": false
-  },
-  "partie": "Programme officiel",
-  "resume_court": "Étude approfondie du Brésil en tant que puissance émergente, mettant en lumière ses atouts agricoles et industriels, ses profonds déséquilibres régionaux (Sudeste vs Nordeste), ses fractures sociales urbaines (favelas) et les enjeux géopolitiques autour de l'Amazonie."
+  }
 }

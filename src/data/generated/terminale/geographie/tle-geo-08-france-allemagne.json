@@ -6,90 +6,141 @@
   "numero_chapitre": 8,
   "titre_chapitre": "Étude économique comparée : France et Allemagne",
   "duree_heures": 4.5,
+  "partie": "Partie III — L’espace européen",
+  "resume_court": "Première et deuxième puissances économiques de la zone euro, l’Allemagne et la France forment le moteur politique et économique de l’Union européenne. Pourtant, leurs modèles divergent nettement : capitalisme rhénan polycentrique, industrie exportatrice et Mittelstand en Allemagne face à une économie française plus tertiarisée, centralisée autour de Paris, mais soutenue par le nucléaire, l’agriculture et une démographie plus favorable.",
   "objectifs_pedagogiques": [
-    "Comparer les structures économiques de la France et de l'Allemagne au sein de l'Union européenne.",
-    "Analyser le modèle industriel allemand, fondé sur le Mittelstand et l'exportation.",
-    "Identifier les forces et faiblesses de l'économie française (services, agriculture, industrie).",
-    "Comprendre la notion de complémentarité et de rivalité au sein du couple franco-allemand."
+    "Comparer les structures économiques, les performances macroéconomiques et les spécialisations sectorielles de la France et de l’Allemagne.",
+    "Expliquer les ressorts du modèle économique allemand (capitalisme rhénan, Mittelstand, fédéralisme polycentrique, excédent commercial) et ses fragilités récentes.",
+    "Analyser les atouts et les faiblesses de l’économie française (poids des services, filières d’excellence, agriculture, désindustrialisation et déficit commercial).",
+    "Évaluer les complémentarités, les divergences et le rôle moteur du couple franco-allemand dans la gouvernance de l’Union européenne."
   ],
   "prerequis": [
-    "Construction européenne et intégration communautaire",
-    "Mondialisation et pôles de la triade",
-    "Notions de balance commerciale et de PIB"
+    "Connaissance du fonctionnement de l’Union européenne, du marché unique et de la zone euro.",
+    "Maîtrise des notions de PIB, balance commerciale, valeur ajoutée, tertiarisation et désindustrialisation.",
+    "Repères géographiques sur l’Europe occidentale (axe rhénan, bassin parisien, métropoles européennes)."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Que désigne le « Mittelstand » dans l’économie allemande ?",
+      "options": [
+        "La banque centrale d’Allemagne",
+        "Un tissu dense de PME et ETI familiales très spécialisées et tournées vers l’exportation",
+        "L’ensemble des grandes entreprises publiques allemandes",
+        "Le principal bassin agricole du sud de l’Allemagne"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le Mittelstand regroupe des milliers de PME et d’entreprises de taille intermédiaire, souvent familiales et leaders mondiaux sur des niches industrielles de haute technologie."
+    },
+    {
+      "question": "Quel secteur distingue particulièrement l’organisation territoriale de la France par rapport à l’Allemagne ?",
+      "options": [
+        "Un fédéralisme polycentrique équilibré",
+        "Une forte macrocéphalie urbaine autour de Paris et de l’Île-de-France",
+        "L’absence de façade maritime ouverte sur l’Atlantique",
+        "Une prédominance de l’industrie lourde dans le PIB"
+      ],
+      "correctIndex": 1,
+      "explanation": "Contrairement à l’Allemagne fédérale et polycentrique, la France est un État unitaire fortement polarisé par Paris et l’Île-de-France (près d’un tiers du PIB national)."
+    },
+    {
+      "question": "Quel atout énergétique majeur distingue la France de l’Allemagne depuis la fermeture des dernières centrales nucléaires allemandes en 2023 ?",
+      "options": [
+        "D’immenses réserves nationales de pétrole",
+        "Un parc électronucléaire assurant environ 65 à 70 % de la production d’électricité décarbonée",
+        "L’exploitation massive du lignite dans le bassin parisien",
+        "L’importation exclusive de gaz naturel russe"
+      ],
+      "correctIndex": 1,
+      "explanation": "La France s’appuie sur un important parc nucléaire (électricité bas-carbone et pilotable), alors que l’Allemagne a choisi de sortir du nucléaire en 2023."
+    }
   ],
   "sections": [
     {
-      "titre": "1. Deux modèles économiques aux structures contrastées",
+      "titre": "1. Deux moteurs de l’UE aux structures économiques et territoriales contrastées",
       "explication_complete": [
-        "L'Allemagne et la France constituent les deux moteurs économiques de l'Union européenne et de la zone euro. Toutefois, leurs structures productives et leurs trajectoires économiques présentent des divergences profondes, héritées de leurs histoires institutionnelles et industrielles respectives.",
-        "D'un côté, l'Allemagne déploie un modèle à forte dominante industrielle et exportatrice. Axé sur la fabrication de biens d'équipement, d'automobiles et de produits chimiques, ce modèle tire sa force d'un tissu de PME performantes et innovantes, le Mittelstand. L'économie allemande se caractérise également par un fédéralisme polycentrique qui évite la centralisation excessive et favorise l'émergence de plusieurs métropoles régionales dynamiques.",
-        "De l'autre côté, la France privilégie une économie plus tertiarisée, marquée par le poids des services, de l'État stratège et de grands groupes multinationales. Si la France brille dans des secteurs à haute valeur ajoutée comme l'agroalimentaire, le luxe, l'aéronautique et l'énergie nucléaire, elle souffre d'un déficit commercial chronique et d'une base industrielle plus fragile, soumise à des vagues successives de désindustrialisation."
+        "L’Allemagne et la France constituent les deux piliers économiques de l’Union européenne : à elles seules, elles génèrent plus de 40 % du PIB de l’UE à 27 (environ 4 500 milliards de dollars pour l’Allemagne, 3e économie mondiale, et environ 3 100 milliards de dollars pour la France, 7e économie mondiale) et regroupent 34 % de sa population. Héritières d’une histoire industrielle ancienne, ces deux puissances disposent d’un niveau de vie élevé, d’infrastructures performantes et d’une forte intégration dans la mondialisation. Pourtant, leurs modèles économiques et territoriaux présentent des contrastes profonds qui remontent à leur construction politique et sociale.",
+        "L’Allemagne incarne un modèle industriel, fédéral et polycentrique. Ses 16 Länder disposent d’une large autonomie fiscale, éducative et économique, ce qui a favorisé l’émergence de plusieurs métropoles spécialisées et complémentaires plutôt qu’une capitale unique dominante : Berlin (capitale politique et start-up), Francfort (place financière et siège de la BCE), Munich (hautes technologies et automobile), Hambourg (grand port de la Northern Range), Stuttgart (industrie mécanique) et la conurbation Rhin-Ruhr. Sur le plan social, le « capitalisme rhénan » repose sur la cogestion (Mitbestimmung) associant syndicats et patronat dans les conseils de surveillance, ainsi que sur un système d’apprentissage dual performant qui limite le chômage des jeunes.",
+        "La France présente à l’inverse un modèle plus tertiarisé, fortement marqué par le rôle historique de l’État stratège (colbertisme, grands projets industriels publics ou mixtes comme le TGV, Airbus, le nucléaire) et par une organisation spatiale centralisée. L’Île-de-France concentre près de 19 % de la population et plus de 30 % du PIB national, faisant de Paris l’une des rares « villes mondiales » globales d’Europe continentale, dotée d’un rayonnement financier (La Défense), diplomatique, culturel et touristique sans équivalent en Allemagne. Toutefois, les métropoles régionales françaises (Lyon, Toulouse, Bordeaux, Nantes, Lille, Marseille) connaissent un réel dynamisme économique et technologique.",
+        "La répartition sectorielle de la richesse confirme cette divergence structurelle. En Allemagne, l’industrie manufacturière représente encore près de 20 % du PIB (contre environ 10 à 11 % en France), tandis que les services atteignent près de 80 % du PIB français (contre environ 70 % en Allemagne). Enfin, l’agriculture conserve un poids stratégique plus affirmé en France : première puissance agricole de l’Union européenne grâce à l’étendue de sa surface agricole utile (SAU) et à la diversité de ses climats, la France surpasse l’Allemagne dans les céréales, le vin et les produits laitiers de qualité."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "Définition du modèle dual et de la spécialisation",
-          "contenu": "L'analyse comparative de deux pays voisins repose sur l'étude de leurs avantages comparatifs : l'Allemagne se spécialise dans l'industrie manufacturière de haute qualité, tandis que la France capitalise sur l'agriculture intensive, les services et les industries de pointe."
+          "titre": "Polycentrisme allemand vs Macrocéphalie française",
+          "contenu": "L’Allemagne organise son économie autour d’un réseau équilibré de métropoles régionales (Francfort, Munich, Hambourg, Stuttgart, Berlin), alors que la France reste structurée autour d’une métropole mondiale dominante, Paris, même si des pôles régionaux (Toulouse, Lyon) jouent un rôle majeur dans la haute technologie."
         },
         {
           "type": "METHODE",
-          "titre": "Méthode de la dissertation de géographie économique",
-          "contenu": "Pour traiter un sujet comparatif, il convient d'éviter la juxtaposition de monographies. Chaque argument doit être mis en regard : opposer par exemple la rigueur budgétaire allemande et les politiques de relance par la demande en France."
+          "titre": "Réussir une étude comparée au BAC",
+          "contenu": "Dans un devoir comparant France et Allemagne, il ne faut jamais consacrer toute la première partie à la France et la deuxième à l’Allemagne (plan tiroir). Il faut comparer les deux pays thème par thème : structures productives, échanges extérieurs, énergie/démographie et défis communs."
         }
       ],
-      "formules": [
-        "Solde commercial = Exportations - Importations",
-        "Taux de couverture = (Exportations / Importations) * 100"
-      ]
+      "formules": []
     },
     {
-      "titre": "2. L'Allemagne : la puissance exportatrice du Mittelstand",
+      "titre": "2. Le modèle allemand : puissance industrielle, Mittelstand et excédents commerciaux",
       "explication_complete": [
-        "Le succès économique de l'Allemagne repose en grande partie sur son appareil productif dense et décentralisé. Le concept de Mittelstand désigne ces petites et moyennes entreprises familiales, souvent situées dans des villes moyennes, qui affichent un leadership mondial sur des niches technologiques précises.",
-        "Le fédéralisme allemand joue un rôle clé dans cette réussite en répartissant les centres de décision économique entre plusieurs Länder (Bade-Wurtemberg, Bavière, Rhénanie-du-Nord-Westphalie). Cette structure polycentrique favorise la spécialisation régionale et une synergie étroite entre universités, centres de recherche et entreprises.",
-        "Cependant, ce modèle fait face aujourd'hui à de nouveaux défis structurels : la transition énergétique (Energiewende) suite à la sortie du nucléaire et à la réduction de la dépendance au gaz russe, le vieillissement démographique prononcé qui pèse sur le marché du travail, ainsi que les retards pris dans la numérisation (Digitalisierung) de l'économie."
+        "La réputation de « locomotive économique » de l’Allemagne repose avant tout sur la robustesse de son appareil industriel, orienté vers des biens d’équipement et des produits à forte valeur ajoutée. L’industrie allemande excelle dans quatre piliers historiques : la construction automobile (Volkswagen, Mercedes-Benz, BMW), la mécanique et les machines-outils, la chimie-pharmacie (BASF, Bayer) et l’électrotechnique (Siemens). Ce positionnement sur le haut de gamme (« Made in Germany ») lui permet de vendre des produits peu sensibles aux variations de prix, ce qui a longtemps immunisé ses exportations contre la concurrence des pays à bas coûts.",
+        "L’un des secrets majeurs de la compétitivité allemande réside dans le Mittelstand : un réseau de plusieurs dizaines de milliers de PME et d’ETI (entreprises de taille intermédiaire), souvent familiales et ancrées dans les villes moyennes des Länder (Bade-Wurtemberg, Bavière, Rhénanie-du-Nord-Westphalie). Loin d’être des sous-traitants fragiles, nombre de ces entreprises sont des « champions cachés » (Hidden Champions), leaders mondiaux sur des niches industrielles très pointues (composants automobiles, optique, robotique, équipements médicaux). Elles investissent massivement en recherche et développement (la R&D dépasse 3 % du PIB allemand) et entretiennent des relations durables avec les banques régionales (Sparkassen) et les universités techniques.",
+        "Cette spécialisation explique la puissance commerciale exceptionnelle de l’Allemagne. Troisième exportateur mondial de marchandises derrière la Chine et les États-Unis, le pays dégage depuis des décennies un excédent commercial structurel massif (souvent supérieur à 200 milliards d’euros par an). Ses exportations sont également soutenues par les réformes du marché du travail engagées au début des années 2000 (lois Hartz), qui ont modéré la hausse des salaires et réduit le coût du travail, ainsi que par une gestion budgétaire rigoureuse encadrée par la règle constitutionnelle du « frein à l’endettement » (dette publique autour de 63 % du PIB, nettement inférieure à la moyenne européenne).",
+        "Pourtant, le modèle allemand traverse aujourd’hui une crise structurelle profonde qui remet en cause ses trois piliers historiques. Premièrement, la guerre en Ukraine en 2022 a mis fin à l’approvisionnement en gaz russe bon marché, faisant flamber les coûts de l’énergie pour l’industrie lourde (chimie, sidérurgie) alors que le pays a fermé ses dernières centrales nucléaires en 2023. Deuxièmement, la dépendance commerciale envers la Chine (marché clé pour l’automobile allemande) devient une vulnérabilité face à la montée en puissance des constructeurs chinois de véhicules électriques. Troisièmement, le vieillissement démographique sévère (fécondité ~1,4 enfant/femme) et le sous-investissement chronique dans les infrastructures publiques (réseau ferroviaire de la Deutsche Bahn, numérique) pèsent sur la croissance."
       ],
       "encadres": [
         {
           "type": "EXEMPLE_RESOLU",
-          "titre": "Le Mittelstand bado-wurtembergeois",
-          "contenu": "Dans la région de Stuttgart, des centaines d'entreprises non cotées en bourse produisent des machines-outils de précision exportées dans le monde entier, garantissant un excédent commercial structurel à l'Allemagne."
+          "titre": "Les trois chocs qui fragilisent le modèle allemand depuis 2022",
+          "contenu": "1) Choc énergétique : perte du gaz russe bon marché et sortie du nucléaire. 2) Choc industriel : retard dans la voiture électrique face à la Chine (BYD) et aux États-Unis (Tesla). 3) Choc démographique : départs massifs à la retraite de la génération du baby-boom.",
+          "conclusion": "Longtemps cité comme modèle absolu, l’Allemagne doit désormais réinventer son appareil productif et accroître ses investissements publics."
         },
         {
           "type": "ATTENTION",
-          "titre": "Piège à éviter sur l'économie allemande",
-          "contenu": "Ne pas réduire l'industrie allemande à ses seuls géants automobiles (Volkswagen, BMW, Daimler). Le cœur de la puissance réside dans la sous-traitance et l'équipement industriel."
+          "titre": "Ne pas idéaliser le modèle allemand",
+          "contenu": "La modération salariale des années 2000 a stimulé les exportations mais a aussi accru le nombre de travailleurs pauvres (« mini-jobs ») et freiné la demande intérieure. Un bon devoir de Terminale doit présenter à la fois les forces et les limites sociales et stratégiques du modèle rhénan."
         }
       ],
       "formules": []
     },
     {
-      "titre": "3. La France : atouts et défis d'une économie de services et de haute technologie",
+      "titre": "3. Le modèle français : filières d’excellence, services et fragilités industrielles",
       "explication_complete": [
-        "L'économie française se distingue par son haut degré de tertiarisation et par la productivité élevée de sa main-d'œuvre. Ses atouts majeurs résident dans sa puissance agricole (première productrice agricole de l'Union européenne), son industrie agroalimentaire, son secteur du luxe mondialement reconnu, ainsi que dans des filières d'excellence comme l'aéronautique (Airbus) et l'énergie (nucléaire avec EDF).",
-        "Néanmoins, la France subit une désindustrialisation marquée depuis les années 1980, entraînant une diminution de la part de l'industrie dans le PIB (autour de 10 %). Cette faiblesse productive se traduit par un déficit commercial récurrent, contrastant fortement avec les excédents allemands.",
-        "Sur le plan macroéconomique, la France affiche un niveau de prélèvements obligatoires et une dette publique parmi les plus élevés de l'OCDE, alimentant un débat récurrent entre les partisans d'une libéralisation accrue de l'économie et les défenseurs du modèle social français."
+        "Si l’économie française affiche une base industrielle plus réduite que sa voisine allemande, elle s’appuie sur des atouts majeurs et une grande diversification. La France dispose d’un secteur tertiaire très performant qui représente près de 80 % de sa richesse : elle est la première destination touristique mondiale (environ 100 millions de visiteurs internationaux par an), un leader mondial du luxe et des cosmétiques (LVMH, Kering, L’Oréal), et abrite de grandes banques et compagnies d’assurances internationales (BNP Paribas, AXA). L’attractivité de la France pour les Investissements Directs Étrangers (IDE) s’est nettement renforcée ces dernières années, plaçant le pays en tête en Europe par le nombre de projets accueillis.",
+        "Sur le plan industriel et agricole, la France brille dans des filières de très haute technologie souvent soutenues par une stratégie publique de long terme : l’aéronautique et le spatial (Airbus à Toulouse, Safran, ArianeGroup), le ferroviaire (Alstom), la pharmacie (Sanofi), la défense navale et aérienne (Dassault Aviation, Naval Group) et le nucléaire civil (EDF, Framatome). Ce parc nucléaire constitue un avantage stratégique majeur dans la transition énergétique : il fournit à la France une électricité abondante, pilotable et décarbonée, la rendant nettement moins dépendante du gaz naturel et du charbon que l’Allemagne. Parallèlement, la France reste le premier producteur agricole de l’UE, avec des filières agroalimentaires puissantes.",
+        "Néanmoins, l’économie française souffre de fragilités structurelles persistantes qui contrastent avec la situation allemande. Depuis les années 1980, le pays a connu une forte désindustrialisation (perte de plus de 2 millions d’emplois industriels), due à un coût du travail jugé élevé, à une fiscalité de production lourde et à un déficit de PME/ETI exportatrices comparables au Mittelstand allemand (la France compte environ deux fois moins d’ETI que l’Allemagne). En conséquence, la balance commerciale française des biens est chroniquement déficitaire (déficit de l’ordre de 80 à 100 milliards d’euros par an selon les prix de l’énergie), seulement partiellement compensé par un excédent dans les services (tourisme, transports, services financiers).",
+        "À cette faiblesse extérieure s’ajoute la dégradation des finances publiques. Le modèle social français, très protecteur et efficace pour amortir les crises et réduire les inégalités de revenus, s’accompagne d’un niveau élevé de dépenses publiques (environ 57 % du PIB) et de prélèvements obligatoires. Les déficits budgétaires répétés ont porté la dette publique française au-delà de 110 % du PIB, réduisant les marges de manœuvre de l’État pour financer la transition écologique, la recherche (2,2 % du PIB, en deçà de l’objectif européen de 3 %) et la réindustrialisation."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "L'exception agricole française",
-          "contenu": "La politique agricole commune (PAC) a longtemps profité à la France, lui assurant une souveraineté alimentaire et une place de premier exportateur mondial de produits agroalimentaires transformés."
+          "titre": "Les deux visages du commerce extérieur français",
+          "contenu": "La France enregistre de forts excédents dans quelques secteurs phares (aéronautique, luxe, cosmétiques, vins et spiritueux, services touristiques), mais un lourd déficit dans les biens de consommation courants, l’électronique, l’automobile et les machines industrielles."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Comparaison démographique : un atout relatif pour la France",
+          "contenu": "Bien que la natalité française ait baissé récemment (autour de 1,6-1,7 enfant par femme), elle reste supérieure à celle de l’Allemagne (~1,4). À moyen terme, la population active française diminue moins vite que celle de l’Allemagne.",
+          "conclusion": "La démographie constitue un facteur de résilience à long terme pour l’économie française."
         }
       ],
       "formules": []
     },
     {
-      "titre": "4. Le couple franco-allemand : moteur et contradictions de l'Union européenne",
+      "titre": "4. Complémentarités, divergences et rôle du couple franco-allemand en Europe",
       "explication_complete": [
-        "Souvent qualifié de 'moteur' de la construction européenne, le couple formé par la France et l'Allemagne illustre une relation complexe faite de convergences politiques et de divergences économiques. Leur entente est indispensable pour faire avancer l'intégration européenne, qu'il s'agisse de la politique monétaire de la zone euro ou des grands chantiers de transition écologique.",
-        "Cependant, des divergences persistent quant à la conduite des politiques économiques. L'Allemagne privilégie traditionnellement l'orthodoxie budgétaire, la stabilité des prix et la modération salariale, tandis que la France plaide plus volontiers pour une gouvernance économique active, des investissements publics massifs et une politique industrielle européenne commune pour faire face à la concurrence des États-Unis et de la Chine."
+        "Au-delà de leurs différences, la France et l’Allemagne sont unies par une interdépendance économique exceptionnelle. L’Allemagne est de loin le premier partenaire commercial de la France (premier fournisseur et premier client), tandis que la France figure parmi les tout premiers partenaires de l’Allemagne. Des milliers d’entreprises françaises et allemandes sont implantées de part et d’autre du Rhin, et les régions frontalières (Grand Est, Bade-Wurtemberg, Sarre) forment un véritable bassin de vie et d’emploi transfrontalier. Leurs coopérations industrielles emblématiques, comme Airbus dans l’aéronautique ou les projets d’usines de batteries électriques, montrent que leurs forces se complètent efficacement.",
+        "Sur le plan politique, le « couple franco-allemand », scellé par le traité de l’Élysée (1963) entre Charles de Gaulle et Konrad Adenauer et renouvelé par le traité d’Aix-la-Chapelle (2019), demeure le principal moteur de l’intégration européenne. Lorsqu’ils parviennent à un compromis, Paris et Berlin entraînent l’ensemble de l’Union : ce fut le cas pour la création du marché commun, de l’euro, et plus récemment lors de la pandémie de Covid-19 en 2020 avec l’initiative conjointe en faveur du plan de relance européen NextGenerationEU financé par un emprunt commun.",
+        "Toutefois, les divergences de doctrine économique et stratégique compliquent régulièrement l’entente entre les deux capitales. Sur le plan budgétaire, l’Allemagne défend traditionnellement l’ordolibéralisme (discipline fiscale stricte, refus de la mutualisation permanente des dettes, lutte prioritaire contre l’inflation), alors que la France privilégie davantage la relance par la demande, les investissements publics et une plus grande souplesse des règles budgétaires européennes. Sur le plan énergétique, Paris promeut le nucléaire comme énergie décarbonée stratégique, tandis que Berlin mise sur les énergies renouvelables et l’hydrogène vert.",
+        "Des frictions existent également en matière de politique commerciale et de défense : l’Allemagne, très exportatrice, défend des accords de libre-échange ambitieux (comme l’accord UE-Mercosur) et reste très attachée au parapluie militaire américain de l’OTAN, tandis que la France plaide pour une « préférence européenne », la protection de son agriculture et une autonomie de défense plus affirmée. Face aux défis géopolitiques actuels (guerre en Ukraine, concurrence américaine et chinoise, transition climatique), la capacité de Paris et Berlin à dépasser ces divergences conditionne directement l’avenir de la puissance européenne."
       ],
       "encadres": [
         {
-          "type": "METHODE",
-          "titre": "Argumentation en dissertation",
-          "contenu": "Toujours nuancer le rapport franco-allemand en montrant qu'il oscille entre 'couple fusionnel' et 'compétition sourde' sur les marchés internationaux."
+          "type": "REGLE",
+          "titre": "Le moteur franco-allemand : nécessaire mais non suffisant",
+          "contenu": "Dans une Union européenne élargie à 27 États, l’accord entre la France et l’Allemagne ne suffit plus à lui seul à imposer une décision, mais leur désaccord paralyse presque systématiquement toute avancée majeure de l’UE."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Relier les divergences économiques aux choix politiques",
+          "contenu": "Les désaccords sur le nucléaire, le budget européen ou le commerce international ne sont pas de simples querelles diplomatiques : ils reflètent directement la structure économique de chaque pays (industrie exportatrice en Allemagne ; agriculture, nucléaire et dette élevée en France)."
         }
       ],
       "formules": []
@@ -99,149 +150,299 @@
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Calcul et analyse du solde commercial",
-      "enonce": "Soit un pays A exportant pour 1400 milliards d'euros et important pour 1200 milliards d'euros, et un pays B exportant pour 600 milliards d'euros et important pour 750 milliards d'euros. Calculez le solde commercial de chaque pays et identifiez, par analogie, lequel correspond à la situation de l'Allemagne et lequel correspond à celle de la France.",
+      "titre": "Tableau comparatif des modèles français et allemand",
+      "enonce": "Complétez la comparaison entre la France et l’Allemagne selon cinq critères précis : organisation territoriale, poids de l’industrie dans le PIB, solde commercial des biens, mix énergétique (nucléaire) et niveau de dette publique.",
       "corrige_etapes": [
-        "Étape 1 : Calcul du solde du pays A : 1400 - 1200 = +200 milliards d'euros (excédent).",
-        "Étape 2 : Calcul du solde du pays B : 600 - 750 = -150 milliards d'euros (déficit).",
-        "Étape 3 : Identification : Le pays A présente un profil exportateur similaire à l'Allemagne, tandis que le pays B reflète la situation déficitaire chronique de la France."
+        "Organisation territoriale : l’Allemagne est un État fédéral polycentrique (16 Länder, plusieurs métropoles spécialisées : Francfort, Munich, Hambourg, Berlin), tandis que la France est un État unitaire centralisé marqué par la prépondérance de Paris et de l’Île-de-France.",
+        "Poids de l’industrie manufacturière : environ 20 % du PIB en Allemagne (modèle industriel), contre environ 10 à 11 % en France (économie fortement tertiarisée à près de 80 %).",
+        "Solde commercial des biens : excédent structurel important en Allemagne (souvent > 200 Md€/an), contre un déficit chronique en France (de l’ordre de 80 à 100 Md€/an).",
+        "Mix énergétique : la France s’appuie sur un puissant parc nucléaire (65 à 70 % de son électricité, bas-carbone), alors que l’Allemagne a fermé ses dernières centrales nucléaires en 2023 et combine renouvelables, gaz et charbon/lignite.",
+        "Dette publique : maîtrisée autour de 63 % du PIB en Allemagne (règle du frein à l’endettement), contre plus de 110 % du PIB en France."
       ],
       "necessite_schema": false
     },
     {
       "numero": 2,
-      "type": "Approfondissement",
-      "titre": "Les fondements du Mittelstand allemand",
-      "enonce": "Dans le cadre d'un échange économique à Dakar, un exportateur sénégalais souhaite comprendre pourquoi les PME allemandes réussissent mieux à s'imposer sur les marchés internationaux que les PME françaises. Rédigez une note explicative mettant en valeur le rôle du fédéralisme et de la formation professionnelle duale.",
+      "type": "Application",
+      "titre": "Définir les notions clés de l’étude comparée",
+      "enonce": "Définissez avec précision les quatre notions suivantes et associez chacune au pays correspondant : Mittelstand, capitalisme rhénan, colbertisme (État stratège), désindustrialisation.",
       "corrige_etapes": [
-        "Étape 1 : Définir le Mittelstand et sa structure décentralisée grâce au fédéralisme polycentrique.",
-        "Étape 2 : Expliquer le système de formation duale (alternance étroite entre école et entreprise) qui garantit une main-d'œuvre hautement qualifiée.",
-        "Étape 3 : Conclure sur la capacité de ces entreprises à se positionner sur des niches technologiques à forte valeur ajoutée."
+        "Mittelstand (Allemagne) : ensemble de PME et ETI, souvent familiales et implantées en région, spécialisées dans des niches industrielles de haute qualité et très tournées vers l’exportation.",
+        "Capitalisme rhénan (Allemagne) : modèle socio-économique associant économie de marché, cogestion (dialogue social entre syndicats et patronat dans les entreprises), apprentissage dual et financement bancaire de long terme.",
+        "Colbertisme / État stratège (France) : tradition d’intervention active de l’État dans l’économie pour orienter le développement industriel, financer de grandes infrastructures (TGV, nucléaire, spatial) et soutenir des champions nationaux.",
+        "Désindustrialisation (phénomène marqué en France) : recul durable de la part de l’industrie manufacturière dans le PIB et l’emploi total, lié aux gains de productivité, à la tertiarisation et aux délocalisations."
       ],
       "necessite_schema": false
     },
     {
       "numero": 3,
-      "type": "Sujet_Examen",
-      "titre": "Dissertation de géographie : France et Allemagne dans l'espace européen",
-      "enonce": "Traitez le sujet suivant : 'La France et l'Allemagne : complémentarités et rivalités au cœur de l'Union européenne'. Rédigez l'introduction complète comprenant l'accroche, la définition des termes, la problématique et l'annonce du plan.",
+      "type": "Approfondissement",
+      "titre": "Pourquoi le modèle économique allemand est-il aujourd’hui remis en question ?",
+      "enonce": "Après avoir rappelé les facteurs historiques du succès économique allemand, analysez les trois grands défis qui fragilisent aujourd’hui le modèle outre-Rhin.",
       "corrige_etapes": [
-        "Étape 1 : Accroche replaçant les deux pays comme les géants démographiques et économiques de l'UE.",
-        "Étape 2 : Définition des termes (complémentarité productive, rivalité géopolitique et commerciale).",
-        "Étape 3 : Problématique : En quoi la France et l'Allemagne, malgré des modèles économiques structurellement opposés, forment-elles un tandem incontournable mais traversé de tensions au sein de l'UE ?",
-        "Étape 4 : Annonce du plan en deux parties (I. Deux modèles contrastés mais complémentaires, II. Des divergences stratégiques face aux défis mondiaux)."
+        "Rappel des succès : spécialisation industrielle haut de gamme (automobile, machines-outils, chimie), dynamisme du Mittelstand, effort de R&D (> 3 % du PIB), modération salariale et discipline budgétaire ayant assuré de vastes excédents commerciaux.",
+        "Défi 1 — La crise énergétique : la rupture des livraisons de gaz russe bon marché depuis 2022, conjuguée à la sortie définitive du nucléaire en 2023, renchérit durablement le coût de l’électricité et du gaz pour les industries électro-intensives.",
+        "Défi 2 — Le tournant technologique et la concurrence chinoise : la Chine, autrefois simple client majeur de l’Allemagne, est devenue un concurrent redoutable dans l’automobile électrique, les batteries et les équipements industriels, menaçant le cœur de l’industrie allemande.",
+        "Défi 3 — Le vieillissement démographique et le déficit d’investissement public : le recul rapide de la population active crée des pénuries de main-d’œuvre qualifiée, tandis que la rigueur budgétaire a entraîné un retard dans les infrastructures (rail, numérique)."
       ],
       "necessite_schema": false
     },
     {
       "numero": 4,
-      "type": "Application",
-      "titre": "Étude comparative des structures industrielles",
-      "enonce": "Analysez graphiquement la part de l'industrie dans le PIB des deux pays à partir des données théoriques suivantes : Allemagne = 24%, France = 10%. Expliquez les conséquences de cet écart sur leurs balances commerciales respectives.",
+      "type": "Approfondissement",
+      "titre": "Atouts et limites de la spécialisation économique française",
+      "enonce": "Expliquez pourquoi la France reste une grande puissance économique mondiale malgré son déficit commercial et sa désindustrialisation.",
       "corrige_etapes": [
-        "Étape 1 : Observer l'écart net (plus du double pour l'Allemagne par rapport à la France).",
-        "Étape 2 : Relier la forte part industrielle allemande à sa capacité excédentaire à l'exportation.",
-        "Étape 3 : Expliquer que la tertiarisation avancée de la France génère moins de biens exportables manufacturés, d'où le déficit."
+        "Des filières d’excellence mondiale : la France domine dans l’aéronautique (Airbus, Safran), le luxe et les cosmétiques (LVMH, L’Oréal), la pharmacie (Sanofi), la défense et le tourisme (1re destination mondiale).",
+        "Une puissance agricole et énergétique : 1er producteur agricole de l’UE grâce à ses vastes plaines et sa diversité climatique ; électricité abondante et décarbonée grâce au parc nucléaire, atout décisif pour la transition écologique.",
+        "Attractivité et amortisseurs sociaux : forte attractivité pour les IDE en Europe, infrastructures modernes, démographie plus dynamique que la moyenne européenne et modèle social amortissant les chocs économiques.",
+        "Limites persistantes : déficit d’ETI exportatrices, perte de parts de marché dans les biens industriels courants, déficit commercial chronique et endettement public élevé (> 110 % du PIB) qui contraint la politique budgétaire."
       ],
-      "necessite_schema": true,
-      "description_schema": "Graphique en barres comparant la part de l'industrie dans le PIB en Allemagne (24 %) et en France (10 %)."
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "Dissertation type BAC Sénégal : France et Allemagne, deux modèles économiques rivaux ou complémentaires ?",
+      "enonce": "Sujet de dissertation (BAC L/S Sénégal) : « France et Allemagne au sein de l’Union européenne : deux modèles économiques divergents mais complémentaires. » Discutez cette affirmation dans une dissertation organisée.",
+      "corrige_etapes": [
+        "PROBLÉMATIQUE : En quoi les structures économiques et les choix stratégiques très différents de la France et de l’Allemagne constituent-ils à la fois une source de divergences politiques et le socle d’une complémentarité indispensable au dynamisme de l’Union européenne ?",
+        "INTRODUCTION RÉDIGÉE : Première et deuxième économies de la zone euro, l’Allemagne et la France représentent à elles seules plus de 40 % de la richesse produite au sein de l’Union européenne. Unis depuis la réconciliation d’après-guerre et le traité de l’Élysée (1963), les deux pays forment le couple moteur de la construction européenne. Pourtant, tout semble opposer leurs trajectoires productives : à la puissance industrielle, polycentrique et exportatrice de l’Allemagne répond une France plus tertiarisée, centralisée et agricole, mais confrontée à de lourds déficits commerciaux et budgétaires. Dès lors, comment expliquer que ces deux modèles si contrastés demeurent étroitement complémentaires au cœur de l’Europe ? Nous mettrons d’abord en évidence les divergences structurelles des deux économies, avant d’analyser leurs fragilités respectives face aux mutations actuelles, puis les ressorts de leur complémentarité au service du projet européen.",
+        "I. DEUX MODÈLES ÉCONOMIQUES ET TERRITORIAUX PROFONDÉMENT DIVERGENTS — A. Capitalisme rhénan et puissance industrielle en Allemagne : fédéralisme polycentrique (Francfort, Munich, Hambourg, Stuttgart), industrie à ~20 % du PIB, force du Mittelstand et des Hidden Champions, R&D > 3 % du PIB, excédents commerciaux massifs et rigueur budgétaire (dette ~63 %). B. État stratège, services et agriculture en France : polarisation parisienne (Île-de-France > 30 % du PIB), tertiarisation (~80 % du PIB), leadership dans le luxe, le tourisme, l’aéronautique et l’agriculture (1re puissance agricole de l’UE), électricité nucléaire bas-carbone. Transition : Si ces deux trajectoires ont forgé deux grandes puissances, chacune révèle aujourd’hui des vulnérabilités propres.",
+        "II. DES FRAGILITÉS SYMÉTRIQUES ET DES DIVERGENCES DE DOCTRINE — A. Les failles de chaque modèle : désindustrialisation, déficit commercial des biens et dette publique élevée (> 110 % du PIB) en France ; crise du modèle exportateur allemand depuis 2022 (fin du gaz russe bon marché, sortie du nucléaire, concurrence chinoise dans l’automobile électrique, vieillissement démographique sévère). B. Des désaccords politiques récurrents en Europe : opposition entre rigueur budgétaire allemande et relance/investissement français ; divergence sur le nucléaire vs renouvelables ; débats sur les accords de libre-échange (Mercosur) et la défense européenne. Transition : Malgré ces frictions, l’interdépendance des deux économies rend leur coopération incontournable.",
+        "III. UNE COMPLÉMENTARITÉ STRATÉGIQUE AU CŒUR DE LA PUISSANCE EUROPÉENNE — A. Une interdépendance commerciale et industrielle étroite : l’Allemagne est le 1er partenaire commercial de la France, coopérations industrielles de pointe (Airbus, spatial, batteries, échanges transfrontaliers le long du Rhin). B. Un moteur politique indispensable à l’UE : capacité de compromis décisive lors des crises majeures (euro, plan de relance NextGenerationEU en 2020, soutien à l’Ukraine) et combinaison des atouts (puissance industrielle allemande + puissance diplomatique, militaire, agricole et énergétique française).",
+        "CONCLUSION RÉDIGÉE : Ainsi, la France et l’Allemagne incarnent bien deux modèles économiques distincts, façonnés par des héritages territoriaux, sociaux et sectoriels différents. Loin d’être figée dans une opposition entre une « bonne élève » allemande et une France en difficulté, la comparaison actuelle révèle des vulnérabilités symétriques qui rendent leur complémentarité plus précieuse que jamais. Face au double défi de la transition énergétique et de la concurrence sino-américaine, la capacité du couple franco-allemand à conjuguer la force industrielle allemande et les atouts énergétiques, technologiques et diplomatiques français déterminera le poids de l’Union européenne dans le monde de demain."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Commentaire de tableau statistique type BAC Sénégal : France et Allemagne en chiffres",
+      "enonce": "Document : Indicateurs économiques comparés de l’Allemagne et de la France (ordres de grandeur récents, FMI / Eurostat / Banque mondiale).\n- PIB nominal : Allemagne 4 500 Md$ | France 3 100 Md$\n- Population : Allemagne 84,4 M | France 68,4 M\n- Part de l’industrie manufacturière dans le PIB : Allemagne 19,5 % | France 10,5 %\n- Solde commercial des biens : Allemagne +210 Md€ | France -90 Md€\n- Dette publique (% du PIB) : Allemagne 63 % | France 112 %\n- Dépenses de R&D (% du PIB) : Allemagne 3,1 % | France 2,2 %\n- Indice de fécondité (enfants/femme) : Allemagne 1,38 | France 1,66\n\nConsignes : 1) Présentez le document et calculez le PIB nominal par habitant approximatif de chaque pays. 2) Analysez les écarts industriels, commerciaux et budgétaires entre les deux pays. 3) En mobilisant le tableau et vos connaissances, nuancez l’idée d’une supériorité absolue du modèle allemand.",
+      "corrige_etapes": [
+        "1. Présentation et calculs : Tableau statistique comparatif (FMI, Eurostat, Banque mondiale) présentant sept indicateurs démographiques, économiques et financiers de l’Allemagne et de la France. PIB nominal par habitant approximatif : Allemagne = 4 500 000 M$ / 84,4 M ≈ 53 318 $/hab. ; France = 3 100 000 M$ / 68,4 M ≈ 45 322 $/hab. L’Allemagne devance la France tant en volume global de richesse qu’en PIB par habitant.",
+        "2. Analyse des écarts industriels, commerciaux et budgétaires : L’industrie manufacturière pèse presque deux fois plus dans le PIB allemand (19,5 %) que dans le PIB français (10,5 %), ce qui s’accompagne d’un effort de R&D nettement supérieur (3,1 % contre 2,2 %) et du dynamisme du Mittelstand. Cette spécialisation industrielle explique directement l’opposition des balances commerciales : +210 Md€ d’excédent pour l’Allemagne contre -90 Md€ de déficit pour la France. Sur le plan financier, l’Allemagne maintient une dette publique contenue (63 % du PIB, proche du critère de Maastricht de 60 %), alors que celle de la France atteint 112 % du PIB.",
+        "3. Nuances sur la supériorité allemande : Le tableau révèle d’abord un avantage démographique français (fécondité de 1,66 contre 1,38), gage d’un vieillissement moins brutal de la population active. De plus, nos connaissances montrent que le solde commercial des biens ne reflète pas les excédents français dans les services (tourisme, luxe, finance) ni l’atout énergétique décisif du nucléaire français face à la vulnérabilité gazière allemande depuis 2022. Enfin, la forte dépendance allemande aux exportations vers la Chine fragilise aujourd’hui son industrie automobile.",
+        "Conclusion : Le tableau confirme l’opposition entre un modèle industriel exportateur allemand et une économie tertiarisée française, tout en invitant à une lecture nuancée qui montre l’intérêt d’une convergence franco-allemande."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "Quel terme désigne le tissu de PME performantes en Allemagne ?",
+      "question": "Quelle part approximative du PIB de l’Union européenne à 27 est générée conjointement par l’Allemagne et la France ?",
       "options": [
-        "Keiretsu",
-        "Mittelstand",
-        "Chaebol",
-        "Silicon Valley"
-      ],
-      "correctIndex": 1,
-      "explanation": "Le Mittelstand regroupe les petites et moyennes entreprises familiales allemandes, pilier de l'exportation."
-    },
-    {
-      "question": "Quelle est la principale caractéristique de l'organisation territoriale de l'économie allemande ?",
-      "options": [
-        "Une hypercentralisation autour de Berlin",
-        "Un fédéralisme polycentrique",
-        "Une absence totale de régions administratives",
-        "Une concentration unique dans la Ruhr"
-      ],
-      "correctIndex": 1,
-      "explanation": "L'Allemagne fonctionne selon un modèle fédéral polycentrique où plusieurs métropoles régionales dynamisent l'économie."
-    },
-    {
-      "question": "Quel secteur constitue l'un des points forts traditionnels de l'économie française à l'international ?",
-      "options": [
-        "L'extraction de charbon",
-        "L'industrie navale lourde",
-        "L'agroalimentaire et le luxe",
-        "La production massive d'hydrocarbures"
+        "Environ 15 %",
+        "Environ 25 %",
+        "Plus de 40 %",
+        "Plus de 75 %"
       ],
       "correctIndex": 2,
-      "explanation": "La France est un leader mondial incontesté dans le secteur du luxe et se classe au premier rang agricole de l'UE."
+      "explanation": "L’Allemagne (1re économie de l’UE) et la France (2e économie) produisent ensemble plus de 40 % du PIB de l’UE à 27."
     },
     {
-      "question": "Quel indicateur commercial caractérise structurellement l'Allemagne ?",
+      "question": "Comment qualifie-t-on l’organisation urbaine et territoriale de l’Allemagne ?",
       "options": [
-        "Un déficit commercial chronique",
-        "Un excédent commercial important",
-        "Une balance strictement nulle",
-        "Une dépendance totale aux importations de services"
+        "Macrocéphale autour de Berlin",
+        "Fédérale et polycentrique",
+        "Centralisée autour de la Ruhr uniquement",
+        "Exclusivement littorale"
       ],
       "correctIndex": 1,
-      "explanation": "Grâce à sa puissance manufacturière, l'Allemagne dégage régulièrement d'importants excédents commerciaux."
+      "explanation": "L’Allemagne fédérale (16 Länder) s’appuie sur un réseau équilibré de métropoles spécialisées (Francfort, Munich, Hambourg, Stuttgart, Berlin)."
     },
     {
-      "question": "Quel modèle de formation caractérise l'excellence de la main-d'œuvre industrielle allemande ?",
+      "question": "Quelle est la part approximative de l’industrie manufacturière dans le PIB allemand contre le PIB français ?",
       "options": [
-        "La formation duale (alternance école-entreprise)",
-        "L'apprentissage exclusivement universitaire théorique",
-        "La formation sur le tas sans diplôme",
-        "L'enseignement à distance généralisé"
+        "Environ 20 % en Allemagne contre 10 à 11 % en France",
+        "Environ 5 % en Allemagne contre 25 % en France",
+        "Environ 35 % dans les deux pays",
+        "Environ 12 % dans les deux pays"
       ],
       "correctIndex": 0,
-      "explanation": "La formation duale associe théorie académique et pratique en entreprise, réduisant le chômage des jeunes."
+      "explanation": "L’industrie manufacturière reste près de deux fois plus importante en Allemagne (~20 % du PIB) qu’en France (~10-11 % du PIB)."
+    },
+    {
+      "question": "Qu’appelle-t-on la « Mitbestimmung » (cogestion) dans le capitalisme rhénan ?",
+      "options": [
+        "La nationalisation des banques régionales",
+        "L’association des représentants des salariés aux décisions stratégiques dans les conseils de surveillance des grandes entreprises",
+        "L’interdiction des syndicats dans l’industrie",
+        "La fixation des salaires par le gouvernement fédéral"
+      ],
+      "correctIndex": 1,
+      "explanation": "La cogestion favorise le dialogue social et la recherche de compromis durables entre patronat et syndicats en Allemagne."
+    },
+    {
+      "question": "Quel secteur agricole place la France au premier rang de l’Union européenne ?",
+      "options": [
+        "La production agricole globale (1re puissance agricole de l’UE)",
+        "La culture du cacao et du café",
+        "L’exploitation du bois boréal",
+        "La pêche dans l’océan Pacifique"
+      ],
+      "correctIndex": 0,
+      "explanation": "Grâce à sa vaste surface agricole utile et sa diversité climatique, la France est la première puissance agricole de l’UE."
+    },
+    {
+      "question": "Quelle métropole allemande accueille le siège de la Banque centrale européenne (BCE) ?",
+      "options": [
+        "Berlin",
+        "Munich",
+        "Francfort-sur-le-Main",
+        "Hambourg"
+      ],
+      "correctIndex": 2,
+      "explanation": "Francfort est la principale place financière d’Allemagne et abrite le siège de la Banque centrale européenne."
+    },
+    {
+      "question": "Dans quelle filière industrielle de pointe la coopération franco-allemande est-elle particulièrement emblématique ?",
+      "options": [
+        "L’extraction pétrolière offshore",
+        "L’aéronautique civile avec Airbus",
+        "La fabrication de smartphones grand public",
+        "La production de textile à bas coût"
+      ],
+      "correctIndex": 1,
+      "explanation": "Airbus (dont l’assemblage final majeur est à Toulouse et Hambourg) symbolise la réussite industrielle du couple franco-allemand et européen."
+    },
+    {
+      "question": "Quelle décision énergétique majeure l’Allemagne a-t-elle achevée en avril 2023 ?",
+      "options": [
+        "La construction de dix nouveaux réacteurs nucléaires",
+        "La fermeture définitive de ses dernières centrales nucléaires",
+        "L’arrêt total des énergies renouvelables",
+        "La mise en service d’un oléoduc vers l’Amérique"
+      ],
+      "correctIndex": 1,
+      "explanation": "Décidée après Fukushima (2011), la sortie du nucléaire allemand s’est achevée en avril 2023, accentuant le contraste avec le choix nucléaire français."
+    },
+    {
+      "question": "Quel traité a officiellement scellé la réconciliation et la coopération franco-allemande en 1963 ?",
+      "options": [
+        "Le traité de Versailles",
+        "Le traité de l’Élysée",
+        "Le traité de Schengen",
+        "Le traité d’Amsterdam"
+      ],
+      "correctIndex": 1,
+      "explanation": "Signé le 22 janvier 1963 par Charles de Gaulle et Konrad Adenauer, le traité de l’Élysée a été complété par le traité d’Aix-la-Chapelle en 2019."
+    },
+    {
+      "question": "Quelle est l’une des principales fragilités macroéconomiques de la France par rapport à l’Allemagne ?",
+      "options": [
+        "L’absence d’électricité décarbonée",
+        "Un déficit commercial chronique des biens et une dette publique supérieure à 110 % du PIB",
+        "Une fécondité inférieure à 1 enfant par femme",
+        "L’absence de grands groupes dans le secteur du luxe"
+      ],
+      "correctIndex": 1,
+      "explanation": "La France cumule un lourd déficit commercial sur les marchandises et une dette publique élevée, bien au-dessus du niveau allemand (~63 %)."
+    },
+    {
+      "question": "Pourquoi l’industrie automobile allemande traverse-t-elle une phase de turbulence ?",
+      "options": [
+        "Parce que les routes allemandes interdisent les voitures",
+        "En raison de la concurrence chinoise dans les véhicules électriques et de la hausse des coûts de l’énergie",
+        "À cause d’une pénurie d’acier en France",
+        "Parce que l’Allemagne a quitté le marché unique"
+      ],
+      "correctIndex": 1,
+      "explanation": "L’essor des constructeurs chinois de véhicules électriques (comme BYD) et le coût élevé de l’énergie pèsent sur les exportations automobiles allemandes."
+    },
+    {
+      "question": "Quelle part du PIB national français est concentrée dans la seule région Île-de-France ?",
+      "options": [
+        "Environ 8 %",
+        "Environ 15 %",
+        "Plus de 30 %",
+        "Environ 60 %"
+      ],
+      "correctIndex": 2,
+      "explanation": "L’Île-de-France concentre environ 19 % de la population française mais produit plus de 30 % du PIB national."
     }
   ],
   "fiche_memo": [
-    "L'Allemagne et la France sont les deux piliers économiques de la zone euro avec des profils très différenciés.",
-    "Modèle allemand : axé sur l'industrie manufacturière, les exportations, le Mittelstand et le fédéralisme polycentrique.",
-    "Modèle français : marqué par la tertiarisation, l'État stratège, l'agroalimentaire, le luxe et l'aéronautique.",
-    "Déficit commercial français vs excédent commercial allemand : le reflet d'une divergence de compétitivité industrielle.",
-    "Défis allemands : vieillissement démographique, transition énergétique (Energiewende) et numérisation.",
-    "Défis français : désindustrialisation, dette publique élevée et prélèvements obligatoires importants.",
-    "Le couple franco-allemand reste le moteur politique et économique indispensable de l'intégration européenne."
+    "Poids dans l’UE : Allemagne (~4 500 Md$, 84,4 M hab.) et France (~3 100 Md$, 68,4 M hab.) génèrent ensemble plus de 40 % du PIB de l’UE à 27.",
+    "Territoires : fédéralisme polycentrique en Allemagne (Francfort, Munich, Hambourg, Berlin, Stuttgart) vs centralisation autour de Paris en France (> 30 % du PIB).",
+    "Modèle allemand : capitalisme rhénan (cogestion, apprentissage dual), industrie manufacturière (~20 % du PIB), Mittelstand (PME/ETI familiales leaders de niches), R&D > 3 % du PIB, excédents commerciaux et dette contenue (~63 %).",
+    "Modèle français : économie tertiarisée (~80 % du PIB), État stratège, champions mondiaux (Airbus, LVMH, L’Oréal, Sanofi), 1re puissance agricole de l’UE, 1re destination touristique mondiale, parc nucléaire décarboné.",
+    "Fragilités françaises : désindustrialisation, manque d’ETI exportatrices, déficit commercial des biens (~80-100 Md€/an) et dette publique élevée (> 110 % du PIB).",
+    "Fragilités allemandes récentes : fin du gaz russe bon marché (2022), sortie du nucléaire (2023), dépendance à la Chine et concurrence dans l’électrique, vieillissement démographique et retard d’infrastructures publiques.",
+    "Couple franco-allemand : traité de l’Élysée (1963) et d’Aix-la-Chapelle (2019) ; premier partenaire commercial mutuel ; divergences (budget, nucléaire, libre-échange) mais complémentarité vitale pour l’UE."
   ],
   "lexique": [
     {
       "terme": "Mittelstand",
-      "definition": "Ensemble des PME et ETI allemandes, souvent familiales, caractérisées par leur forte spécialisation et leur orientation exportatrice."
+      "definition": "Tissu allemand de PME et d’ETI, souvent familiales, hautement spécialisées et fortement exportatrices, piliers de la compétitivité industrielle allemande."
     },
     {
-      "terme": "Fédéralisme polycentrique",
-      "definition": "Organisation territoriale caractérisée par l'existence de plusieurs pôles de décision et de développement économique autonomes."
+      "terme": "Capitalisme rhénan",
+      "definition": "Modèle économique allemand combinant économie de marché, cogestion sociale (Mitbestimmung), formation en apprentissage et financement industriel de long terme."
     },
     {
-      "terme": "Solde commercial",
-      "definition": "Différence en valeur entre les exportations et les importations de marchandises d'un pays."
+      "terme": "Ordolibéralisme",
+      "definition": "Doctrine économique allemande prônant la stabilité monétaire, la libre concurrence encadrée par des règles strictes et la rigueur budgétaire."
+    },
+    {
+      "terme": "Polycentrisme",
+      "definition": "Organisation territoriale équilibrée reposant sur plusieurs métropoles régionales complémentaires plutôt que sur une capitale unique dominante."
+    },
+    {
+      "terme": "Macrocéphalie urbaine",
+      "definition": "Domination écrasante d’une seule métropole (comme Paris en France) sur le reste du territoire national aux plans démographique, économique et décisionnel."
+    },
+    {
+      "terme": "État stratège (colbertisme)",
+      "definition": "Tradition française d’intervention publique dans l’économie pour orienter les filières jugées vitales (nucléaire, aéronautique, infrastructures)."
     },
     {
       "terme": "Désindustrialisation",
-      "definition": "Processus de recul de la part de l'industrie dans l'économie (PIB et emploi), particulièrement visible en France depuis les années 1980."
+      "definition": "Baisse durable de la part de l’industrie manufacturière dans le PIB et l’emploi total d’un pays."
     },
     {
-      "terme": "Formation duale",
-      "definition": "Système éducatif combinant formation théorique en établissement scolaire et formation pratique au sein d'une entreprise."
+      "terme": "Balance commerciale",
+      "definition": "Différence entre la valeur des exportations et celle des importations de biens d’un pays sur une année (excédentaire en Allemagne, déficitaire en France)."
     },
     {
-      "terme": "Avantage comparatif",
-      "definition": "Capacité pour un pays à produire un bien à un coût d'opportunité inférieur à celui de ses partenaires commerciaux."
+      "terme": "Traité de l’Élysée (1963)",
+      "definition": "Traité bilatéral signé par Charles de Gaulle et Konrad Adenauer scellant la réconciliation et la coopération étroite entre la France et la RFA."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Allemagne",
+      "front": "Quels sont les trois piliers historiques du succès industriel allemand ?",
+      "back": "La spécialisation haut de gamme (automobile, machines, chimie), le réseau de PME/ETI du Mittelstand (R&D > 3 % du PIB) et le capitalisme rhénan (cogestion et apprentissage)."
+    },
+    {
+      "tag": "France",
+      "front": "Quels sont les grands atouts sectoriels de l’économie française ?",
+      "back": "Les services (tourisme, luxe, finance), des industries de pointe (aéronautique Airbus, pharmacie, défense), la 1re agriculture de l’UE et une électricité nucléaire décarbonée."
+    },
+    {
+      "tag": "Comparaison",
+      "front": "Comment s’opposent les soldes commerciaux et les dettes publiques de la France et de l’Allemagne ?",
+      "back": "L’Allemagne affiche un fort excédent commercial des biens et une dette publique autour de 63 % du PIB ; la France connaît un déficit commercial chronique et une dette supérieure à 110 % du PIB."
+    },
+    {
+      "tag": "Territoire",
+      "front": "Quelle différence territoriale majeure distingue les deux pays ?",
+      "back": "L’Allemagne est polycentrique (Berlin, Francfort, Munich, Hambourg, Stuttgart) tandis que la France est polarisée par Paris et l’Île-de-France (> 30 % du PIB)."
+    },
+    {
+      "tag": "Crise allemande",
+      "front": "Pourquoi le modèle allemand traverse-t-il une crise depuis 2022 ?",
+      "back": "En raison de la fin du gaz russe bon marché (combinée à la sortie du nucléaire), de la concurrence chinoise dans la voiture électrique et du vieillissement démographique."
+    },
+    {
+      "tag": "Europe",
+      "front": "Sur quels sujets le couple franco-allemand diverge-t-il fréquemment ?",
+      "back": "Sur la discipline budgétaire (ordolibéralisme vs relance), le rôle du nucléaire, les accords de libre-échange (Mercosur) et l’autonomie de défense face à l’OTAN."
     }
   ],
   "metadata_future": {
     "wolof_pret": false
-  },
-  "partie": "Programme officiel",
-  "resume_court": "Étude comparative approfondie des économies française et allemande, mettant en lumière le modèle exportateur du Mittelstand d'un côté et la spécialisation tertiaire et technologique de la France de l'autre."
+  }
 }

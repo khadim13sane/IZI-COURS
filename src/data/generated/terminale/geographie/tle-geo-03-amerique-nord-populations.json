@@ -6,76 +6,140 @@
   "numero_chapitre": 3,
   "titre_chapitre": "L’espace nord-américain : populations, villes et sociétés",
   "duree_heures": 4,
+  "partie": "Partie II — L’espace nord-américain",
+  "resume_court": "Étude démographique, urbaine et sociale de l’espace nord-américain (~510 millions d’habitants) : sociétés multiculturelles façonnées par l’immigration, recomposition spatiale de la Mégalopolis et de la Rust Belt vers la Sun Belt, modèle original de la ville nord-américaine (CBD, suburbs, edge cities) et fractures socio-spatiales persistantes.",
   "objectifs_pedagogiques": [
-    "Expliquer la diversite demographique et culturelle nord-americaine",
-    "Localiser la repartition inegale de la population et les mouvements vers la Sun Belt",
-    "Analyser la structure des villes americaines et les inegalites sociales"
+    "Expliquer la formation historique et la diversité ethnoculturelle des sociétés nord-américaines (du melting-pot au salad bowl et au multiculturalisme).",
+    "Analyser les contrastes démographiques entre les États-Unis, le Canada et le Mexique ainsi que le rôle moteur de l’immigration.",
+    "Décrire la répartition inégale de la population et les dynamiques de mobilité interne (poids de la Mégalopolis, déclin relatif de la Rust Belt, essor de la Sun Belt).",
+    "Caractériser l’organisation interne et les mutations des métropoles nord-américaines (CBD, étalement urbain, edge cities, gentrification et ségrégation).",
+    "Évaluer les fractures sociales, ethniques et politiques qui traversent les sociétés nord-américaines contemporaines."
   ],
   "prerequis": [
-    "Notions de transition demographique",
-    "Caracteristiques generales des pays du Nord",
-    "Urbanisation et mondialisation"
+    "Notions de transition démographique, d’indice de fécondité et de solde migratoire.",
+    "Connaissance de la colonisation européenne des Amériques et de la traite négrière transatlantique.",
+    "Notions de base sur l’urbanisation, la métropolisation et la ségrégation socio-spatiale."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Quelle est la population totale approximative de l’espace nord-américain (États-Unis, Mexique, Canada réunis) ?",
+      "options": [
+        "Environ 250 millions d’habitants",
+        "Environ 510 millions d’habitants",
+        "Environ 850 millions d’habitants",
+        "Plus d’un milliard d’habitants"
+      ],
+      "correctIndex": 1,
+      "explanation": "L’espace nord-américain compte environ 510 millions d’habitants : ~338 millions aux États-Unis, ~130 millions au Mexique et ~41 millions au Canada."
+    },
+    {
+      "question": "Quel géographe a forgé le terme de « Mégalopolis » en 1961 pour désigner la conurbation géante de la côte nord-est américaine (de Boston à Washington) ?",
+      "options": [
+        "Jean Gottmann",
+        "Roger Brunet",
+        "Fernand Braudel",
+        "Yves Lacoste"
+      ],
+      "correctIndex": 0,
+      "explanation": "Jean Gottmann a inventé le concept de Mégalopolis (BosWash) en 1961 pour décrire l’immense corridor urbain de 800 km reliant Boston, New York, Philadelphie, Baltimore et Washington."
+    },
+    {
+      "question": "Vers quelle grande région des États-Unis se dirigent prioritairement les migrations internes depuis la seconde moitié du XXe siècle ?",
+      "options": [
+        "La Rust Belt",
+        "La Sun Belt",
+        "Les Appalaches",
+        "L’Alaska"
+      ],
+      "correctIndex": 1,
+      "explanation": "Portée par l’héliotropisme, la fiscalité attractive et les emplois technologiques et de services, la Sun Belt (du Sud-Est à la Californie en passant par le Texas) attire les populations aux dépens de la Rust Belt du Nord-Est."
+    }
   ],
   "sections": [
     {
-      "titre": "1. Une societe mosaique et pluriethnique",
+      "titre": "I. Des sociétés multiculturelles façonnées par l’immigration et les contrastes démographiques",
       "explication_complete": [
-        "La population nord-americaine se caracterise par une extraordinaire diversite ethno-raciale et culturelle, heritee de vagues migratoires successives. L'espace americain et canadien s'est construit sur le modele du peuplement immigrant, tout en marginalisant les populations autochtones.",
-        "Le peuplement originel est constitue des Amerindiens (ou Inuits), repousses dans des reserves. A partir du XVIe siecle, la colonisation europeenne (britannique, francaise, espagnole) impose une domination culturelle et linguistique. La traite negriere transatlantique ajoute une composante afro-americaine fondamentale.",
-        "Depuis la fin du XXe siecle, les flux migratoires proviennent principalement d'Asie et d'Amerique latine, modifiant profondement le visage de la societe et posant les bases d'une mosaique culturelle complexe, souvent qualifiee de melting-pot ou de salade bowl."
+        "Avec environ 510 millions d’habitants (338 millions aux États-Unis, 130 millions au Mexique et 41 millions au Canada en 2024), l’espace nord-américain forme l’un des grands foyers démographiques et le premier marché solvable de la planète. Son peuplement est le fruit d’une histoire migratoire exceptionnelle. Les populations autochtones (Amérindiens et Inuits), décimées par les chocs microbiens et les guerres de conquête puis cantonnées dans des réserves, représentent aujourd’hui environ 2 % de la population américaine, 5 % au Canada, tandis que le métissage indo-européen (Mestizos) forme la majorité de la société mexicaine. La colonisation européenne (britannique, française, espagnole) et la traite négrière transatlantique (à l’origine de la communauté afro-américaine, ~13,5 % de la population américaine) ont posé les bases d’une société plurielle.",
+        "Depuis la loi américaine sur l’immigration de 1965 et l’ouverture migratoire sélective du Canada, les origines géographiques des nouveaux arrivants se sont profondément diversifiées : l’immigration européenne a cédé la place aux flux venus d’Amérique latine et d’Asie, ainsi que d’Afrique (dont d’importantes communautés ouest-africaines et sénégalaises à New York, Washington ou Montréal). Aux États-Unis, la minorité hispanique dépasse désormais 19 % de la population (plus de 63 millions de personnes) et la communauté asiatique atteint 6,5 %, annonçant un basculement démographique où les Blancs non hispaniques (~58 %) deviendront minoritaires vers 2045. Ce constat a conduit les sociologues à remplacer le mythe assimilationniste du « melting-pot » (creuset où toutes les cultures fusionnent en une identité unique) par l’image du « salad bowl » (bol de salade) ou, au Canada, d’une politique officielle de multiculturalisme reconnaissant la coexistence d’identités distinctes (ainsi que le bilinguisme anglais-français et le fait québécois).",
+        "Sur le plan démographique, les trois pays présentent des profils nuancés mais une dynamique globale bien plus vigoureuse que celle de l’Europe ou du Japon. Si l’indice de fécondité est passé sous le seuil de renouvellement aux États-Unis (~1,62 enfant par femme), au Canada (~1,33) et plus récemment au Mexique (~1,82, achevant sa transition démographique), la croissance démographique reste positive aux États-Unis et particulièrement vive au Canada grâce à une immigration soutenue. Le Canada mène une politique d’immigration choisie ambitieuse (système à points ciblant les travailleurs qualifiés et les étudiants internationaux), qui explique plus de 90 % de sa croissance démographique récente.",
+        "Toutefois, cette ouverture migratoire suscite des tensions politiques majeures. Aux États-Unis, la question de l’immigration irrégulière à la frontière sud (Rio Grande / mur frontalier) est devenue un enjeu central de polarisation électorale, alors même que de nombreux secteurs économiques (agriculture, bâtiment, hôtellerie, services à la personne) dépendent étroitement de cette main-d’œuvre. Parallèlement, les États-Unis et le Canada captent massivement les talents scientifiques mondiaux (« brain drain »), alimentant les universités d’élite et la Silicon Valley."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "Le modele du peuplement nord-americain",
-          "contenu": "La formation de la population nord-americaine repose sur le triptyque : autochtonie marginalisee, immigration europeenne fondatrice et flux recents non europeens."
+          "titre": "Du Melting-Pot au Salad Bowl (multiculturalisme)",
+          "contenu": "Le « melting-pot » désigne un modèle d’assimilation culturelle où les immigrés abandonnent leurs spécificités d’origine pour se fondre dans un modèle anglo-saxon commun (WASP). Le « salad bowl » (États-Unis) ou la « mosaïque culturelle » (Canada) décrit au contraire une société plurielle où les communautés conservent leurs langues, religions et quartiers tout en partageant une citoyenneté commune."
         },
         {
           "type": "ATTENTION",
-          "titre": "Melting-pot vs Salade bowl",
-          "contenu": "Le concept de melting-pot (fusion des cultures) est aujourd'hui nuance par celui de salade bowl ou multiculturalisme, ou les communautes conservent leurs specificites culturelles."
+          "titre": "Ne pas confondre les dynamiques démographiques des trois pays",
+          "contenu": "Le Mexique n’est plus un pays à explosion démographique : sa fécondité est tombée sous les 2 enfants par femme et sa population vieillit progressivement. À l’inverse, le Canada connaît depuis 2022 une croissance démographique rapide portée quasi exclusivement par une immigration qualifiée très élevée."
         }
       ],
       "formules": []
     },
     {
-      "titre": "2. Dynamiques spatiales et mobilite : la puissance de la Sun Belt",
+      "titre": "II. Une répartition inégale et une bascule historique vers la Sun Belt",
       "explication_complete": [
-        "La repartition de la population nord-americaine est marquee par de forts desequilibres spatiaux. Les densites les plus fortes se concentrent sur la Facade atlantique (Megalopolis) et les Grands Lacs, berceaux historiques de l'industrialisation.",
-        "Cependant, on assiste a une recomposition territoriale majeure caracterisee par l'heliotropisme. Les populations et les activites economiques delaient les regions industrielles traditionnelles du Nord-Est (la Rust Belt) au profit des Etats du Sud et de l'Ouest, regroupes sous le terme de Sun Belt.",
-        "Cette mobilite interieure est motivee par la recherche d'un cadre de vie agreable, le climat ensoleille, le cout de la vie moins eleve et le dynamisme des secteurs de haute technologie et des services."
+        "À l’échelle du sous-continent, le peuplement nord-américain est caractérisé par une très forte dissymétrie spatiale. La densité moyenne est faible (environ 35 hab./km² aux États-Unis, 66 hab./km² au Mexique et seulement 4 hab./km² au Canada), mais les populations se concentrent en réalité sur quelques littoraux et corridors très densément peuplés. Au Canada, près de 90 % de la population vit dans une étroite bande de moins de 200 km au nord de la frontière américaine, le long de l’axe Québec-Windsor (corridor du Saint-Laurent et des Grands Lacs) et autour de Vancouver, laissant le Grand Nord quasi désert. Au Mexique, le peuplement se concentre sur les hauts plateaux centraux tempérés par l’altitude, autour de la mégapole de Mexico (plus de 22 millions d’habitants dans l’aire métropolitaine), ainsi que dans les villes frontalières du Nord.",
+        "Aux États-Unis, le foyer historique du peuplement demeure le Nord-Est et la région des Grands Lacs, héritiers de la colonisation européenne et de la révolution industrielle. La façade atlantique abrite la « Mégalopolis » (ou BosWash, de Boston à Washington en passant par New York, Philadelphie et Baltimore), qui rassemble plus de 50 millions d’habitants sur 800 km et concentre des fonctions mondiales de premier plan (finance à Wall Street, diplomatie à l’ONU et Washington, universités de l’Ivy League). Plus à l’ouest, le corridor des Grands Lacs (Chicago, Detroit, Cleveland, Toronto au Canada) constitue la « Main Street » industrielle historique.",
+        "Depuis les années 1960-1970, une recomposition géographique majeure redessine la carte humaine américaine : le glissement du centre de gravité démographique et économique du Nord-Est vers le Sud et l’Ouest. Les anciennes régions industrielles du Nord-Est et des Grands Lacs — frappées par la désindustrialisation sidérurgique et automobile et surnommées la « Rust Belt » (ceinture de la rouille, ex. Detroit qui a perdu plus de la moitié de sa population depuis 1950) — enregistrent un solde migratoire interne négatif, même si des métropoles comme Pittsburgh ou Chicago réussissent leur reconversion vers les services et les hautes technologies.",
+        "À l’inverse, la « Sun Belt » (ceinture du soleil), qui s’étend de la Floride et de la Caroline du Nord jusqu’à la Californie en passant par la Géorgie (Atlanta), le Texas (Dallas, Houston, Austin) et l’Arizona (Phoenix), capte l’essentiel de la croissance démographique. Ce dynamisme résulte de la combinaison de quatre facteurs : l’héliotropisme (attrait d’un climat ensoleillé pour les retraités et les actifs), une fiscalité et un coût du logement souvent plus bas (notamment au Texas et en Floride, qui attirent même aujourd’hui des Californiens), l’essor des industries de pointe (aérospatiale à Houston, numérique dans la Silicon Valley et à Austin), et enfin l’arrivée massive des immigrés latino-américains et asiatiques."
       ],
       "encadres": [
-        {
-          "type": "METHODE",
-          "titre": "Analyser une carte de migration aux examens",
-          "contenu": "Toujours identifier les foyers de depart (Rust Belt), les zones d'arrivee (Sun Belt) et expliquer les facteurs economiques et climatiques sous-jacents."
-        },
         {
           "type": "EXEMPLE_RESOLU",
-          "titre": "Le cas de la Californie et du Texas",
-          "contenu": "Ces deux Etats concentrent l'essentiel de la croissance demographique grace a l'arrivee de retraités, de cadres de la tech et d'immigres latino-americains."
+          "titre": "Le basculement démographique entre New York, la Californie et le Texas",
+          "contenu": "Selon le recensement américain (US Census Bureau), la Californie (~39 M d’habitants) et le Texas (~31 M) sont aujourd’hui les deux États les plus peuplés des États-Unis, devant la Floride (~23 M) qui a dépassé l’État de New York (~19,6 M). Entre 2010 et 2024, le Texas a gagné plus de 5 millions d’habitants, illustrant la vigueur persistante de la Sun Belt."
+        },
+        {
+          "type": "METHODE",
+          "titre": "Nuancer l’opposition Rust Belt / Sun Belt dans une copie de BAC",
+          "contenu": "Évitez la caricature d’un Nord-Est totalement mort face à un Sud totalement prospère. La Mégalopolis (New York, Boston, Washington) reste le cœur financier, politique et universitaire des États-Unis, tandis que certaines régions de la Sun Belt (comme la Californie confrontée à la cherté du logement et aux incendies, ou les zones rurales du Sud profond) connaissent de fortes tensions."
         }
       ],
       "formules": []
     },
     {
-      "titre": "3. L'organisation de l'espace urbain : metropolisation et segregation",
+      "titre": "III. Le modèle de la métropole nord-américaine : gigantisme, étalement et mutations",
       "explication_complete": [
-        "La ville nord-americaine presente un modele morphologique et social specifique, domine par la voiture et l'etalement urbain (sprawl).",
-        "Au centre, le CBD (Central Business District) concentre les grat-ciels, les fonctions de commandement economique et financier. Autour de ce centre d'affaires s'etendent des zones residentielles souvent degradees, les inner cities, abritant les populations precaires.",
-        "Les suburbs (banlieues residentielles pavillonnaires) accueillent les classes moyennes et aisees. Cette structure entraine une forte segregation socio-spatiale et ethnique, ou les minorites se concentrent dans des ghettos centraux ou peripheriques."
+        "L’Amérique du Nord est l’un des espaces les plus urbanisés de la planète : plus de 82 % des Américains, 81 % des Canadiens et 81 % des Mexicains vivent en ville. Ce fait urbain est dominé par la métropolisation, c’est-à-dire la concentration croissante des habitants, des emplois qualifiés et des fonctions de commandement dans de vastes aires métropolitaines : New York (~20 M d’habitants), Los Angeles (~13 M), Chicago (~9,5 M), Dallas-Fort Worth (~8 M), Houston (~7,5 M), Toronto (~6,5 M), Montréal (~4,4 M) et Mexico (~22 M). Aux États-Unis et au Canada, les villes présentent une morphologie originale largement structurée par le plan en damier (quadrillage géométrique) et par la civilisation de l’automobile.",
+        "Le centre historique et fonctionnel de la ville nord-américaine est le CBD (Central Business District), caractérisé par sa verticalité spectaculaire (gratte-ciel de Manhattan à New York, du Loop à Chicago ou de Downtown Toronto). Il concentre les sièges sociaux, les banques, les cabinets d’avocats et les équipements culturels. Autour du CBD s’étendent les « inner cities » (quartiers péricentraux anciens), longtemps marqués par la dégradation urbaine et la pauvreté dans les années 1960-1980, mais qui connaissent aujourd’hui dans de nombreuses métropoles (Brooklyn à New York, San Francisco, Washington) un puissant mouvement de « gentrification » : réhabilitation immobilière, arrivée de classes aisées et créatives, mais hausse brutale des loyers chassant les habitants modestes.",
+        "Au-delà de la ville-centre s’étend l’immense couronne des banlieues pavillonnaires, les « suburbs », qui symbolisent l’« American Way of Life » (maison individuelle avec jardin, pelouse, garage pour deux voitures, vastes centres commerciaux ou malls). Cet étalement urbain démesuré (« urban sprawl »), particulièrement spectaculaire à Los Angeles, Phoenix ou Houston où les agglomérations s’étirent sur plus de 100 km, repose sur un maillage dense d’autoroutes urbaines (freeways) et génère une très forte consommation d’espace agricole, d’énergie et d’émissions de CO2.",
+        "Depuis la fin du XXe siècle, cette organisation monocentrique a évolué vers une métropole polycentrique marquée par l’émergence des « Edge Cities » (villes-lisières théorisées par Joel Garreau). Situées aux nœuds autoroutiers périphériques (comme Tysons Corner près de Washington ou Century City à Los Angeles), elles regroupent bureaux, technopôles, hôtels et centres commerciaux, rendant la périphérie autonome vis-à-vis du centre-ville. Parallèlement, le repli sécuritaire des classes aisées s’est traduit par la multiplication des « gated communities » (résidences fermées et surveillées), particulièrement nombreuses en Floride, en Californie, au Texas ainsi qu’au Mexique."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "La structure type de la metropole americaine",
-          "contenu": "CBD (centre) -> Inner City (zones de transition et pauvrete) -> Suburbs (banlieues aisees) -> Exurbs (periurbain lointain)."
+          "titre": "Structure schématique d’une métropole nord-américaine",
+          "contenu": "Du centre vers la périphérie, on distingue quatre grands ensembles : 1) le CBD (gratte-ciel, affaires) ; 2) l’inner city (quartiers anciens, entre ghettos résiduels et gentrification) ; 3) les suburbs (immenses banlieues pavillonnaires dépendantes de l’automobile) ; 4) les edge cities (pôles secondaires d’emplois et de commerces en périphérie) et les gated communities."
         },
         {
           "type": "ATTENTION",
-          "titre": "Confusion des termes",
-          "contenu": "Ne pas confondre la banlieue americaine (suburb), synonyme de richesse et de classe moyenne, avec la banlieue europeenne ou francaise, souvent associee aux grands ensembles HLM."
+          "titre": "Ne pas confondre la ville canadienne et la ville américaine",
+          "contenu": "Si les villes canadiennes (Toronto, Montréal, Vancouver) partagent le plan en damier, le CBD vertical et l’étalement pavillonnaire avec les villes américaines, leurs centres-villes restent généralement plus denses, mieux desservis par les transports en commun, moins ségrégués sur le plan racial et dotés d’une criminalité nettement plus faible."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "IV. Fractures socio-spatiales, inégalités et défis des sociétés nord-américaines",
+      "explication_complete": [
+        "Malgré une richesse globale considérable, les sociétés nord-américaines — et tout particulièrement les États-Unis et le Mexique — sont traversées par de profondes inégalités socio-économiques. Aux États-Unis, le modèle économique libéral, caractérisé par une protection sociale plus limitée qu’en Europe et des coûts très élevés pour la santé et l’enseignement supérieur, a favorisé une concentration croissante des richesses : le coefficient de Gini américain (~0,41) est le plus élevé des pays du G7, les 1 % les plus riches détiennent plus de 30 % du patrimoine national, et près de 11 % de la population (environ 37 millions de personnes) vit sous le seuil de pauvreté, incluant de nombreux « working poors » (travailleurs pauvres cumulant plusieurs emplois précaires). Au Mexique, malgré les progrès sociaux récents, les inégalités restent encore plus vives entre le Nord industrialisé et les États ruraux et indigènes du Sud (Chiapas, Oaxaca).",
+        "Ces inégalités sociales recoupent fréquemment des fractures ethno-raciales et spatiales visibles au cœur des métropoles. Les quartiers ethniques (Chinatown, Little Italy, barrios hispaniques, quartiers afro-américains comme le South Side de Chicago ou Harlem) reflètent à la fois des logiques de solidarité communautaire et des mécanismes historiques de ségrégation résidentielle (héritage du « redlining » bancaire). Aux États-Unis, l’espérance de vie, le revenu médian des ménages, la qualité des écoles publiques (financées par les impôts fonciers locaux) et l’exposition aux violences policières ou à la crise des opioïdes révèlent des écarts persistants entre communautés. Des mouvements civiques comme « Black Lives Matter » ont remis au premier plan la lutte contre les discriminations systémiques.",
+        "La fracture est également géographique et politique entre les grandes métropoles cosmopolites, dynamiques et ouvertes sur la mondialisation (les côtes Est et Ouest, majoritairement démocrates) et l’Amérique périphérique rurale ou désindustrialisée (petites villes du Midwest, Appalaches, zones rurales du Sud, majoritairement républicaines). Cette polarisation culturelle et territoriale fragilise la cohésion nationale et alimente les débats sur le libre-échange, l’immigration, le port d’armes et les politiques environnementales.",
+        "Enfin, les sociétés nord-américaines font face à une crise aiguë du logement et à l’impératif de la ville durable. L’envolée des prix immobiliers dans les métropoles attractives (San Francisco, New York, Vancouver, Toronto) alimente le sans-abrisme (homelessness) et pousse les classes moyennes toujours plus loin en périphérie. Face aux limites écologiques de l’étalement urbain (congestion routière, pollution, vulnérabilité aux canicules), de nombreuses villes (Portland, Vancouver, Montréal, New York) investissent dans le « Smart Growth » (densification, transports collectifs, pistes cyclables, verdissement des quartiers) pour réinventer le modèle urbain nord-américain."
+      ],
+      "encadres": [
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Le paradoxe de San Francisco et de la Silicon Valley",
+          "contenu": "Cœur mondial de l’innovation technologique abritant des dizaines de milliardaires et des salaires moyens parmi les plus élevés de la planète, la baie de San Francisco connaît simultanément une crise du logement extrême, une gentrification brutale chassant les classes populaires et des milliers de personnes sans abri visibles en plein centre-ville."
+        },
+        {
+          "type": "METHODE",
+          "titre": "Articuler les échelles dans l’étude des inégalités nord-américaines",
+          "contenu": "Pour une analyse rigoureuse au Baccalauréat, croisez trois échelles : 1) l’échelle continentale (écart de niveau de vie entre États-Unis/Canada et Mexique) ; 2) l’échelle nationale/régionale (métropoles mondiales vs régions rurales ou Rust Belt) ; 3) l’échelle locale intra-urbaine (CBD gentrifié et gated communities vs quartiers relégués de l’inner city)."
         }
       ],
       "formules": []
@@ -85,133 +149,300 @@
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Etude de la repartition demographique",
-      "enonce": "Expliquez pourquoi les regions de la Rust Belt connaissent un declin relatif face a l'attractivite de la Sun Belt aux Etats-Unis.",
+      "titre": "Définir les notions clés de la géographie humaine nord-américaine",
+      "enonce": "Donnez une définition précise et un exemple nord-américain pour chacune des notions suivantes : 1) Mégalopolis ; 2) Sun Belt ; 3) CBD ; 4) Edge City ; 5) Gated Community.",
       "corrige_etapes": [
-        "Definir la Rust Belt et la Sun Belt.",
-        "Mettre en evidence la crise des industries traditionnelles (siderurgie, automobile) dans le Nord-Est.",
-        "Exposer les facteurs d'attractivite du Sud et de l'Ouest : climat, emplois dans le tertiaire superieur et la haute technologie."
+        "1. Mégalopolis : vaste région urbaine polycentrique réunissant plusieurs grandes métropoles reliées par des réseaux de transport très denses et concentrant des fonctions de commandement mondial. Exemple : BosWash (Boston, New York, Philadelphie, Baltimore, Washington, > 50 M hab.).",
+        "2. Sun Belt : croissant géographique du sud et de l’ouest des États-Unis (de la Floride à la Californie via le Texas) caractérisé par un fort dynamisme démographique et économique lié au climat, à la fiscalité et aux hautes technologies.",
+        "3. CBD (Central Business District) : quartier central des affaires d’une métropole nord-américaine, reconnaissable à ses gratte-ciel et concentrant banques, sièges sociaux et services supérieurs. Exemple : Midtown et Lower Manhattan à New York, ou le Loop à Chicago.",
+        "4. Edge City : pôle urbain périphérique (ville-lisière) situé à un carrefour autoroutier majeur, regroupant bureaux, commerces et loisirs de manière autonome vis-à-vis du centre-ville. Exemple : Tysons Corner près de Washington.",
+        "5. Gated Community : résidence pavillonnaire fermée par des murs ou des barrières, dotée d’un accès contrôlé et de gardiens privés, traduisant l’entre-soi des classes aisées. Très répandue en Floride, en Californie et au Mexique."
       ],
       "necessite_schema": false
     },
     {
       "numero": 2,
-      "type": "Approfondissement",
-      "titre": "La morphologie urbaine et la segregation",
-      "enonce": "A partir de l'exemple des metropoles des Etats-Unis, analysez comment l'organisation spatiale reflete les inegalites sociales et ethniques.",
+      "type": "Application",
+      "titre": "Comparer le peuplement du Canada, des États-Unis et du Mexique",
+      "enonce": "Expliquez en trois points structurés les grandes différences de répartition spatiale et de dynamique démographique entre le Canada, les États-Unis et le Mexique.",
       "corrige_etapes": [
-        "Presenter le modele du CBD et des inner cities.",
-        "Montrer la fuite des classes aisees vers les suburbs (white flight).",
-        "Analyser la concentration des minorites dans les ghettos urbains et les consequences de la gentrification."
+        "1. Répartition spatiale : Le Canada (41 M hab., densité ~4 hab./km²) concentre 90 % de sa population dans une étroite bande méridionale (corridor Québec-Windsor, Vancouver) à cause du froid arctique ; les États-Unis (338 M hab.) s’organisent autour de grands foyers littoraux (Mégalopolis, Californie, Golfe) et des Grands Lacs ; le Mexique (130 M hab.) privilégie les hauts plateaux centraux tempérés par l’altitude (Mexico) et les villes frontalières du Nord.",
+        "2. Dynamiques démographiques : Le Mexique achève sa transition démographique avec une population encore relativement jeune ; les États-Unis et le Canada affichent un vieillissement plus avancé compensé par un solde migratoire fortement positif.",
+        "3. Politiques migratoires : Le Canada mène une politique d’immigration choisie très active (système à points) qui assure > 90 % de sa croissance démographique, tandis que les États-Unis combinent attraction des élites mondiales et fortes tensions politiques sur l’immigration irrégulière à la frontière mexicaine."
       ],
-      "necessite_schema": true,
-      "description_schema": "Schema structurel d'une metropole americaine montrant le CBD, les zones residentielles degradees et l'etalement des banlieues pavillonnaires."
+      "necessite_schema": false
     },
     {
       "numero": 3,
-      "type": "Sujet_Examen",
-      "titre": "Dissertation de geographie",
-      "enonce": "Les espaces urbains nord-americains : entre dynamisme economique, etalement spatial et fractures sociales.",
+      "type": "Approfondissement",
+      "titre": "De la Rust Belt à la Sun Belt : expliquer le basculement spatial américain",
+      "enonce": "Expliquez les causes économiques, climatiques et sociales qui ont conduit au déclin relatif de la Rust Belt et à l’essor spectaculaire de la Sun Belt aux États-Unis, tout en nuançant cette opposition.",
       "corrige_etapes": [
-        "Introduction : poser la problematique de la metropolisation americaine et annoncer le plan (dynamisme, modeles spatiaux, fractures).",
-        "Developpement partie 1 : Le role moteur des metropoles dans la mondialisation et l'economie de la connaissance.",
-        "Developpement partie 2 : L'etalement urbain (sprawl) et l'omnipresence de l'automobile.",
-        "Developpement partie 3 : Les inegalites socio-spatiales, la segregation et la gentrification.",
-        "Conclusion : Bilan sur les defis de l'amenagement urbain durable en Amerique du Nord."
+        "Facteurs de déclin de la Rust Belt (Nord-Est et Grands Lacs) : crise des industries lourdes traditionnelles (sidérurgie, charbon, automobile à Detroit ou Cleveland) à partir des années 1970 face à la concurrence étrangère et aux délocalisations, hivers rigoureux et coûts salariaux plus élevés.",
+        "Facteurs d’attractivité de la Sun Belt (Sud et Ouest) : héliotropisme (climat chaud attirant retraités et actifs), fiscalité avantageuse et droit du travail plus souple (Texas, Floride), essor des industries de pointe (aérospatiale, défense, numérique en Californie et à Austin) et arrivée des flux migratoires latino-américains et asiatiques.",
+        "Nuances indispensables : La Mégalopolis du Nord-Est (New York, Boston, Washington) conserve sa suprématie financière, politique et universitaire ; certaines villes de la Rust Belt (Pittsburgh, Chicago) se sont reconverties dans la santé, la tech et les services ; inversement, la Californie subit aujourd’hui des départs d’habitants vers le Texas en raison de la cherté du logement et des risques climatiques."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "L’étalement urbain nord-américain face au défi de la ville durable",
+      "enonce": "Montrez pourquoi le modèle traditionnel de la ville nord-américaine (suburbs pavillonnaires et tout-automobile) est aujourd’hui remis en question, et citez des solutions mises en œuvre.",
+      "corrige_etapes": [
+        "Limites environnementales : L’urban sprawl détruit les terres agricoles et naturelles, multiplie les distances domicile-travail en voiture individuelle et alourdit considérablement les émissions de gaz à effet de serre et la pollution atmosphérique.",
+        "Limites économiques et sociales : Coût colossal des infrastructures (autoroutes, réseaux d’eau et d’électricité étirés sur des dizaines de kilomètres), congestion routière chronique (ex. Los Angeles) et renforcement de la ségrégation socio-spatiale.",
+        "Pistes de transformation (Smart Growth) : Densification autour des gares (Transit-Oriented Development), extension des réseaux de métro, tramways et pistes cyclables (Vancouver, Montréal, Portland, New York), reconversion de friches industrielles en écoquartiers et réinvestissement des centres-villes."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "Dissertation type BAC Sénégal : Populations et villes nord-américaines, entre dynamisme multiculturel et fractures socio-spatiales",
+      "enonce": "Sujet de dissertation (Baccalauréat L/S Sénégal) : « Terre d’immigration et de métropoles puissantes, l’espace nord-américain n’en demeure pas moins profondément marqué par des contrastes démographiques et des fractures socio-spatiales. » Analysez cette affirmation à travers l’étude des populations, des dynamiques spatiales et des villes nord-américaines.",
+      "corrige_etapes": [
+        "PROBLÉMATIQUE : Comment le dynamisme démographique multiculturel et la puissance métropolitaine de l’Amérique du Nord s’accompagnent-ils de recompositions territoriales rapides et de profondes fractures socio-spatiales ?",
+        "INTRODUCTION RÉDIGÉE : Rassemblant près de 510 millions d’habitants au sein des États-Unis, du Canada et du Mexique, l’espace nord-américain constitue l’un des principaux foyers de peuplement et de consommation de la planète. Bâties sur des vagues migratoires successives et structurées par des métropoles géantes de rang mondial, ses sociétés fascinent par leur capacité de renouvellement et de mobilité. Néanmoins, derrière l’image du « rêve américain » ou du multiculturalisme canadien se révèlent de puissants déséquilibres territoriaux et des inégalités sociales et urbaines criantes. Dès lors, comment expliquer que le dynamisme démographique et urbain de l’Amérique du Nord coexiste avec de telles fractures socio-spatiales ? Nous étudierons d’abord la diversité et la vitalité des populations nord-américaines, puis la recomposition spatiale de la Mégalopolis vers la Sun Belt et l’originalité du modèle urbain, avant d’analyser les fractures sociales, ethniques et écologiques qui traversent ces sociétés.",
+        "PLAN DÉTAILLÉ — I. Un peuplement multiculturel dynamisé par l’immigration : A. Une mosaïque ethnoculturelle issue de l’histoire (Autochtones, Européens, Afro-Américains, vagues récentes latino-américaines, asiatiques et africaines ; passage du melting-pot au salad bowl et au multiculturalisme canadien). B. Un dynamisme démographique supérieur à l’Europe grâce au solde migratoire (immigration choisie au Canada, attraction mondiale des talents aux États-Unis, fin de la transition démographique au Mexique). C. Des mobilités internes exceptionnelles qui traduisent la flexibilité des sociétés.",
+        "PLAN DÉTAILLÉ — II. Une répartition spatiale polarisée et un modèle métropolitain en mutation : A. Des densités très inégales (corridor Québec-Windsor, hauts plateaux de Mexico, littoraux américains) et la bascule historique de la Rust Belt vers la Sun Belt, sans effacer le poids de la Mégalopolis (BosWash). B. Une urbanisation massive (> 81 %) structurée par le triptyque CBD / inner city / suburbs pavillonnaires. C. L’évolution vers des métropoles polycentriques (edge cities) et la reconquête gentrifiée de certains centres-villes.",
+        "PLAN DÉTAILLÉ — III. De profondes fractures socio-spatiales et de nouveaux défis urbains : A. De fortes inégalités socio-économiques (coefficient de Gini américain ~0,41, working poors, pauvreté du Sud mexicain) recoupant souvent des clivages ethno-raciaux et territoriaux (métropoles cosmopolites vs Amérique périphérique). B. Une ségrégation urbaine visible (quartiers ethniques, gated communities, crise du logement et sans-abrisme à San Francisco ou Vancouver). C. L’urgence écologique face à l’étalement urbain et au tout-automobile, poussant vers le Smart Growth.",
+        "CONCLUSION RÉDIGÉE : En somme, l’espace nord-américain offre l’image d’une société en mouvement perpétuel, dont la vitalité démographique, la diversité culturelle et la puissance métropolitaine constituent des moteurs essentiels du rayonnement continental. Pourtant, cette réussite demeure profondément inégalitaire : qu’il s’agisse de l’écart entre les métropoles mondialisées et les marges rurales, de la ségrégation résidentielle entre gated communities et quartiers relégués, ou des tensions autour de l’immigration, les fractures socio-spatiales mettent à l’épreuve la cohésion nationale. À l’heure du réchauffement climatique et du vieillissement progressif, le défi majeur des sociétés nord-américaines consiste désormais à concilier attractivité économique, justice sociale et transition vers une ville plus sobre et durable."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Commentaire de tableau statistique type BAC : Dynamiques démographiques et urbaines en Amérique du Nord",
+      "enonce": "Document — Indicateurs démographiques et urbains des pays de l’espace nord-américain (estimations 2023-2024, ONU / Banque mondiale) :\n- États-Unis : Population 338 M | Fécondité 1,62 enf./femme | Taux d’urbanisation 83 % | Part des 65 ans et + : 17,6 % | Coefficient de Gini : 0,41\n- Canada : Population 41 M | Fécondité 1,33 enf./femme | Taux d’urbanisation 82 % | Part des 65 ans et + : 19,5 % | Coefficient de Gini : 0,32\n- Mexique : Population 130 M | Fécondité 1,82 enf./femme | Taux d’urbanisation 81 % | Part des 65 ans et + : 8,6 % | Coefficient de Gini : 0,45\n\nConsignes :\n1. Calculez la population totale de l’espace nord-américain et la part démographique (en %) de chacun des trois pays.\n2. Comparez les structures par âge et la fécondité des trois pays : quelle complémentarité démographique ce tableau révèle-t-il ?\n3. Analysez les taux d’urbanisation et les coefficients de Gini : que nous apprennent-ils sur les modèles sociaux nord-américains ?",
+      "corrige_etapes": [
+        "Étape 1 (Calculs) : Population totale = 338 + 41 + 130 = 509 millions d’habitants. Parts respectives : États-Unis = (338 / 509) × 100 ≈ 66,4 % ; Mexique = (130 / 509) × 100 ≈ 25,5 % ; Canada = (41 / 509) × 100 ≈ 8,1 %.",
+        "Étape 2 (Analyse démographique et complémentarité) : Les trois pays ont désormais une fécondité inférieure au seuil de renouvellement (2,1 enfants/femme), signe que même le Mexique (1,82) a achevé sa transition démographique. Toutefois, un fort contraste d’âge persiste : le Canada (19,5 % de 65 ans et +) et les États-Unis (17,6 %) connaissent un vieillissement avancé qui explique leur recours massif à l’immigration, tandis que le Mexique reste beaucoup plus jeune (seulement 8,6 % de 65 ans et +), fournissant une main-d’œuvre abondante au marché continental.",
+        "Étape 3 (Urbanisation et modèles sociaux) : Les trois pays présentent un niveau d’urbanisation quasi identique et très élevé (81 à 83 %), confirmant la domination du fait métropolitain sur l’ensemble du sous-continent (New York, Los Angeles, Toronto, Mexico). En revanche, le coefficient de Gini (qui mesure les inégalités de revenus de 0 à 1) oppose nettement le modèle social canadien plus redistributif (0,32, proche des standards européens) aux sociétés très inégalitaires des États-Unis (0,41, modèle libéral) et surtout du Mexique (0,45, pays émergent aux fortes fractures régionales).",
+        "Étape 4 (Synthèse) : Ce document illustre à la fois la convergence urbaine et démographique progressive de l’Amérique du Nord et la persistance de modèles sociaux contrastés qui alimentent les flux migratoires et les tensions politiques."
       ],
       "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "Quel terme designe la region industrielle en declin du Nord-Est des Etats-Unis ?",
+      "question": "Quel État américain est aujourd’hui le plus peuplé des États-Unis (~39 millions d’habitants) ?",
       "options": [
-        "Sun Belt",
-        "Rust Belt",
-        "Corn Belt",
-        "Megalopolis"
-      ],
-      "correctIndex": 1,
-      "explanation": "La Rust Belt (ceinture de la rouille) correspond aux anciennes regions industrielles du Nord-Est."
-    },
-    {
-      "question": "Que signifie le sigle CBD dans l'urbanisme nord-americain ?",
-      "options": [
-        "Central Business District",
-        "Commercial Building Zone",
-        "Community Based Development",
-        "Central Boulevard District"
-      ],
-      "correctIndex": 0,
-      "explanation": "Le CBD designe le centre d'affaires central d'une metropole."
-    },
-    {
-      "question": "Quel facteur explique principalement le mouvement vers la Sun Belt ?",
-      "options": [
-        "La proximite des mines de charbon",
-        "Le climat ensoleille et l'attractivite economique",
-        "La politique federale de depeuplement du Nord",
-        "La baisse generale des temperatures au Canada"
-      ],
-      "correctIndex": 1,
-      "explanation": "L'heliotropisme et le dynamisme des nouvelles technologies attirent vers la Sun Belt."
-    },
-    {
-      "question": "Comment appelle-t-on le phenomene de renovation des quartiers anciens par des populations aisees ?",
-      "options": [
-        "La suburbanisation",
-        "La ghettoisation",
-        "La gentrification",
-        "L'exode rural"
+        "L’État de New York",
+        "Le Texas",
+        "La Californie",
+        "La Floride"
       ],
       "correctIndex": 2,
-      "explanation": "La gentrification decrit l'arrivee de classes moyennes ou superieures dans des quartiers populaires renoves."
+      "explanation": "La Californie demeure l’État américain le plus peuplé (~39 M), suivie du Texas (~31 M) et de la Floride (~23 M)."
     },
     {
-      "question": "Quelle est la caracteristique principale des suburbs aux Etats-Unis ?",
+      "question": "Quelle proportion approximative de la population canadienne vit à moins de 200 km de la frontière américaine ?",
       "options": [
-        "Une forte concentration d'usines siderurgiques",
-        "Un habitat pavillonnaire et un mode de vie automobile",
-        "Une population exclusivement ouvriere",
-        "Une absence totale de commerces"
+        "Environ 30 %",
+        "Environ 55 %",
+        "Environ 90 %",
+        "Environ 15 %"
+      ],
+      "correctIndex": 2,
+      "explanation": "En raison de la rigueur du climat subarctique et polaire au nord, près de 90 % des Canadiens vivent dans la bande méridionale proche des États-Unis."
+    },
+    {
+      "question": "Que désigne l’expression « Rust Belt » aux États-Unis ?",
+      "options": [
+        "La région agricole du Midwest produisant du blé",
+        "L’ancienne ceinture industrielle du Nord-Est et des Grands Lacs touchée par la désindustrialisation",
+        "Les déserts arides du Sud-Ouest américain",
+        "La côte californienne spécialisée dans le numérique"
       ],
       "correctIndex": 1,
-      "explanation": "Les suburbs sont des zones residentielles peripheriques composees majoritairement de pavillons."
+      "explanation": "La « ceinture de la rouille » (Rust Belt) désigne les anciens bastions de la sidérurgie et de l’automobile (Detroit, Cleveland, Buffalo, Pittsburgh) frappés par la crise industrielle."
+    },
+    {
+      "question": "Quelle est aujourd’hui la première minorité ethnique aux États-Unis (~19 % de la population) ?",
+      "options": [
+        "La communauté asiatique",
+        "La communauté afro-américaine",
+        "La communauté hispanique (latino-américaine)",
+        "Les peuples autochtones"
+      ],
+      "correctIndex": 2,
+      "explanation": "Les Hispaniques (plus de 63 millions de personnes, soit plus de 19 % de la population) constituent la première minorité aux États-Unis, devant les Afro-Américains (~13,5 %)."
+    },
+    {
+      "question": "Quel acronyme désigne le quartier central des affaires caractérisé par ses gratte-ciel dans une ville nord-américaine ?",
+      "options": [
+        "ZES",
+        "CBD",
+        "PMA",
+        "IDH"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le CBD (Central Business District) est le cœur financier et tertiaire vertical des métropoles nord-américaines."
+    },
+    {
+      "question": "Que sont les « Edge Cities » dans les métropoles américaines ?",
+      "options": [
+        "Les quartiers pauvres du centre-ville",
+        "Des pôles secondaires d’emplois, de bureaux et de commerces situés aux nœuds autoroutiers périphériques",
+        "Des villes construites uniquement au bord de l’océan Pacifique",
+        "Des réserves naturelles protégées autour des villes"
+      ],
+      "correctIndex": 1,
+      "explanation": "Théorisées par Joel Garreau, les Edge Cities sont des polarités périphériques autonomes qui transforment la métropole en un espace polycentrique."
+    },
+    {
+      "question": "Quel phénomène décrit la réhabilitation d’anciens quartiers populaires centraux accompagnée de l’arrivée de populations aisées et de la hausse des loyers ?",
+      "options": [
+        "L’héliotropisme",
+        "La gentrification",
+        "La ruralisation",
+        "La délocalisation"
+      ],
+      "correctIndex": 1,
+      "explanation": "La gentrification transforme de nombreux quartiers d’inner cities (ex. Brooklyn à New York), améliorant le bâti mais évinçant les ménages modestes."
+    },
+    {
+      "question": "Quelle image les sociologues préfèrent-ils aujourd’hui au « melting-pot » pour décrire la coexistence des communautés aux États-Unis ?",
+      "options": [
+        "Le salad bowl (bol de salade)",
+        "La banane bleue",
+        "L’archipel mégalopolitain",
+        "Le village global"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le « salad bowl » (et le multiculturalisme au Canada) souligne que les groupes culturels conservent leur identité propre au sein de la société commune."
+    },
+    {
+      "question": "Quel pays d’Amérique du Nord possède le coefficient de Gini le plus bas (société la moins inégalitaire) ?",
+      "options": [
+        "Le Mexique",
+        "Les États-Unis",
+        "Le Canada",
+        "Ils ont tous exactement le même"
+      ],
+      "correctIndex": 2,
+      "explanation": "Avec un coefficient de Gini autour de 0,32 et un État-providence plus développé (santé publique universelle), le Canada est nettement moins inégalitaire que les États-Unis (~0,41) et le Mexique (~0,45)."
+    },
+    {
+      "question": "Quelle est la principale raison de la croissance démographique rapide du Canada au cours des dernières années ?",
+      "options": [
+        "Une natalité très élevée supérieure à 4 enfants par femme",
+        "Une politique active d’immigration choisie (travailleurs qualifiés et étudiants)",
+        "L’annexion de nouveaux territoires",
+        "Le retour des Canadiens vivant au Mexique"
+      ],
+      "correctIndex": 1,
+      "explanation": "Avec une fécondité très basse (~1,33), plus de 90 % de la croissance démographique canadienne provient de son immigration sélective."
+    },
+    {
+      "question": "Que sont les « gated communities » ?",
+      "options": [
+        "Des ports maritimes sécurisés sur la côte atlantique",
+        "Des quartiers résidentiels fermés et surveillés par des gardiens privés",
+        "Des zones industrielles frontalières au Mexique",
+        "Des universités publiques gratuites"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les gated communities illustrent la fragmentation urbaine et le repli sécuritaire des classes moyennes supérieures et aisées."
+    },
+    {
+      "question": "Quelle est la plus grande aire métropolitaine de l’espace nord-américain en nombre d’habitants (~22 millions) ?",
+      "options": [
+        "New York",
+        "Toronto",
+        "Mexico",
+        "Los Angeles"
+      ],
+      "correctIndex": 2,
+      "explanation": "L’aire métropolitaine de la vallée de Mexico rassemble environ 22 millions d’habitants, devant New York (~20 millions)."
     }
   ],
   "fiche_memo": [
-    "La population nord-americaine est le fruit d'une longue histoire d'immigration et de brassage culturel.",
-    "Le declin de la Rust Belt contraste avec le dynamisme economique et demographique de la Sun Belt.",
-    "La metropole americaine est structuree par le CBD, les inner cities et les suburbs.",
-    "L'etalement urbain (sprawl) genere une forte dependance a l'automobile.",
-    "La segregation socio-spatiale et ethnique reste une fracture majeure des villes americaines.",
-    "Le multiculturalisme evolue d'un melting-pot assimulateur vers un respect des diversites communautaires."
+    "Poids démographique : ~510 millions d’habitants (États-Unis 338 M, Mexique 130 M, Canada 41 M), avec une urbanisation très élevée (> 81 %).",
+    "Sociétés multiculturelles : héritage autochtone, européen, afro-américain et vagues récentes latino-américaines, asiatiques et africaines ; passage du « melting-pot » au « salad bowl » (USA) et au multiculturalisme (Canada).",
+    "Moteur migratoire : fécondité sous 2,1 dans les trois pays, compensée aux États-Unis et au Canada par une forte immigration (qualifiée et de travail), malgré de vives tensions politiques à la frontière sud.",
+    "Répartition spatiale : 90 % des Canadiens près de la frontière sud (Québec-Windsor) ; Mexique centré sur les hauts plateaux (Mexico) ; États-Unis polarisés sur la Mégalopolis (BosWash, > 50 M hab.), les Grands Lacs et la Californie.",
+    "Bascule interne : déclin relatif de la Rust Belt (Nord-Est industriel) au profit de la Sun Belt (Sud et Ouest : Texas, Floride, Californie) portée par l’héliotropisme, la fiscalité et les hautes technologies.",
+    "Modèle urbain nord-américain : plan en damier, CBD vertical, inner city (entre pauvreté et gentrification), suburbs pavillonnaires très étalées (urban sprawl), edge cities périphériques et gated communities.",
+    "Fractures majeures : fortes inégalités sociales (Gini ~0,41 aux USA, ~0,45 au Mexique, contre ~0,32 au Canada), ségrégation ethno-spatiale, crise du logement et défi écologique du tout-automobile (Smart Growth)."
   ],
   "lexique": [
     {
       "terme": "Melting-pot",
-      "definition": "Concept sociologique designant la fusion des differentes cultures et origines en une seule nation."
+      "definition": "Modèle traditionnel d’intégration américaine supposant la fusion des immigrés de diverses origines dans une culture nationale commune."
+    },
+    {
+      "terme": "Salad bowl (Multiculturalisme)",
+      "definition": "Modèle de société plurielle dans lequel les différentes communautés ethnoculturelles coexistent tout en préservant leurs identités propres."
+    },
+    {
+      "terme": "Mégalopolis",
+      "definition": "Vaste conurbation polycentrique de rang mondial, comme BosWash sur la côte nord-est américaine (de Boston à Washington, > 50 M hab.)."
     },
     {
       "terme": "Sun Belt",
-      "definition": "Ensemble des Etats du Sud et de l'Ouest americain caracterises par un climat ensoleille et une forte croissance demographique."
+      "definition": "Croissant dynamique du Sud et de l’Ouest des États-Unis (de la Floride à la Californie) attirant populations et emplois grâce au climat, à la fiscalité et aux hautes technologies."
     },
     {
       "terme": "Rust Belt",
-      "definition": "Region du Nord-Est des Etats-Unis marquee par la des industrialisation et le declin economique."
+      "definition": "Ancienne région industrielle du Nord-Est et des Grands Lacs américains frappée par la désindustrialisation à partir des années 1970."
     },
     {
-      "terme": "Ghetto",
-      "definition": "Quartier urbain ou se concentre une population marginalisee pour des raisons socio-economiques ou ethniques."
+      "terme": "CBD (Central Business District)",
+      "definition": "Quartier central des affaires des métropoles nord-américaines, caractérisé par sa forte concentration de gratte-ciel et de fonctions financières."
+    },
+    {
+      "terme": "Urban sprawl",
+      "definition": "Étalement urbain rapide et peu dense en banlieues pavillonnaires (suburbs), fortement dépendant de l’automobile individuelle."
+    },
+    {
+      "terme": "Edge City",
+      "definition": "Pôle urbain secondaire développé en périphérie des grandes métropoles autour d’un carrefour autoroutier, concentrant bureaux et commerces."
     },
     {
       "terme": "Gentrification",
-      "definition": "Transformation d'un quartier populaire en quartier residentiel pour couches aisees."
+      "definition": "Embourgeoisement d’un quartier populaire ancien par réhabilitation immobilière et arrivée de classes aisées, entraînant la hausse des loyers."
+    },
+    {
+      "terme": "Gated community",
+      "definition": "Lotissement résidentiel clôturé et sécurisé par une surveillance privée, symbole de la fragmentation socio-spatiale."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Société",
+      "front": "Quelle différence distingue le « melting-pot » du « salad bowl » ?",
+      "back": "Le melting-pot désigne la fusion/assimilation dans une culture unique ; le salad bowl (ou multiculturalisme) décrit la coexistence de communautés gardant leurs identités propres."
+    },
+    {
+      "tag": "Territoires",
+      "front": "Pourquoi parle-t-on de bascule de la Rust Belt vers la Sun Belt aux États-Unis ?",
+      "back": "Les anciens foyers industriels du Nord-Est (Rust Belt) perdent des habitants au profit du Sud et de l’Ouest (Sun Belt : Texas, Floride, Californie) grâce au climat, à la fiscalité et à la tech."
+    },
+    {
+      "tag": "Ville",
+      "front": "Quelles sont les quatre couronnes typiques d’une métropole nord-américaine ?",
+      "back": "1) CBD (gratte-ciel d’affaires) ; 2) Inner city (quartiers anciens, gentrifiés ou paupérisés) ; 3) Suburbs (banlieues pavillonnaires) ; 4) Edge cities et gated communities en périphérie."
+    },
+    {
+      "tag": "Canada",
+      "front": "Où vit 90 % de la population canadienne et quel est le moteur de sa croissance démographique ?",
+      "back": "À moins de 200 km de la frontière américaine (corridor Québec-Windsor, Vancouver). Plus de 90 % de sa croissance vient de l’immigration choisie."
+    },
+    {
+      "tag": "Inégalités",
+      "front": "Comparez le niveau d’inégalités (Gini) entre Canada, États-Unis et Mexique.",
+      "back": "Canada (~0,32, modèle social plus redistributif) < États-Unis (~0,41, modèle libéral très inégalitaire) < Mexique (~0,45, fortes fractures régionales et sociales)."
+    },
+    {
+      "tag": "Enjeu urbain",
+      "front": "Qu’est-ce que le « Smart Growth » dans les villes nord-américaines ?",
+      "back": "Une politique d’aménagement visant à limiter l’étalement urbain (urban sprawl) en densifiant autour des transports en commun et en verdissant les centres-villes."
     }
   ],
   "metadata_future": {
     "wolof_pret": false
-  },
-  "partie": "Programme officiel",
-  "resume_court": "Etude approfondie de la population, des dynamiques spatiales (Sun Belt) et de l'organisation urbaine en Amerique du Nord."
+  }
 }

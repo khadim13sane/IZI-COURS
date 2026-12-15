@@ -6,242 +6,442 @@
   "numero_chapitre": 5,
   "titre_chapitre": "Le modèle économique américain : puissance et fragilités",
   "duree_heures": 6,
+  "partie": "Partie II — L’espace nord-américain",
+  "resume_court": "Analyse approfondie de la première économie mondiale (~28 000 milliards de dollars) : fondements du capitalisme libéral et de l’hyperpuissance (dollar, innovation, GAFAM, énergie, soft power), performances sectorielles (agrobusiness, industries de pointe, finance), mais aussi fragilités structurelles (dette publique géante, déficits commerciaux, inégalités, rivalité chinoise).",
   "objectifs_pedagogiques": [
-    "Expliquer les fondements de l'hyperpuissance économique américaine par l'innovation, le dollar, les GAFAM et l'énergie",
-    "Décrire les trois grands secteurs de l'économie américaine : agrobusiness, industrie de pointe et services financiers",
-    "Analyser les faiblesses structurelles du modèle socio-économique américain, notamment les inégalités et la dette"
+    "Expliquer les fondements institutionnels, financiers, technologiques et culturels de la puissance économique américaine (capitalisme libéral, dollar, recherche-développement, GAFAM).",
+    "Analyser la performance et la complémentarité des trois grands secteurs économiques américains : agrobusiness, industrie de haute technologie et économie des services.",
+    "Identifier le rôle stratégique de l’État fédéral dans le modèle américain (complexe militaro-industriel, CHIPS Act, Inflation Reduction Act, extraterritorialité du droit).",
+    "Évaluer les fragilités internes (dette publique, déficits commerciaux, inégalités sociales, infrastructures) et les défis géopolitiques externes (rivalité avec la Chine, remise en cause du dollar).",
+    "Rédiger une dissertation nuancée et un commentaire de tableau statistique au format du Baccalauréat sénégalais."
   ],
   "prerequis": [
-    "Maitrise des notions de mondialisation et de centre d'impulsion",
-    "Connaissance des acteurs majeurs du commerce international",
-    "Notions de base sur le système monétaire international"
+    "Notions de PIB, balance commerciale, dette publique et système monétaire international.",
+    "Connaissance des atouts naturels et démographiques des États-Unis (chapitres 2 et 3).",
+    "Maîtrise des notions de Firme Multinationale (FMN), d’IDE et de centres d’impulsion."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Quel est l’ordre de grandeur du PIB des États-Unis en 2024 (première économie mondiale en dollars courants) ?",
+      "options": [
+        "Environ 8 000 milliards de dollars",
+        "Environ 15 000 milliards de dollars",
+        "Environ 28 000 à 29 000 milliards de dollars",
+        "Plus de 60 000 milliards de dollars"
+      ],
+      "correctIndex": 2,
+      "explanation": "Avec un PIB nominal d’environ 28 000 à 29 000 milliards de dollars (près de 26 % du PIB mondial), les États-Unis demeurent la première puissance économique de la planète."
+    },
+    {
+      "question": "Quelle expression célèbre qualifie l’avantage que tirent les États-Unis du statut du dollar comme principale monnaie de réserve mondiale ?",
+      "options": [
+        "Le privilège exorbitant",
+        "La loi de l’offre et de la demande",
+        "L’effet de foehn",
+        "La règle d’origine"
+      ],
+      "correctIndex": 0,
+      "explanation": "L’expression « privilège exorbitant » (popularisée par Valéry Giscard d’Estaing dans les années 1960) désigne la capacité des États-Unis à financer leurs déficits dans leur propre monnaie grâce à la demande mondiale de dollars."
+    },
+    {
+      "question": "Quel secteur économique emploie aujourd’hui environ 80 % de la population active américaine et génère plus des trois quarts du PIB ?",
+      "options": [
+        "Le secteur primaire (agriculture)",
+        "Le secteur secondaire (industrie)",
+        "Le secteur tertiaire (services, finance, numérique)",
+        "Le secteur extractif minier"
+      ],
+      "correctIndex": 2,
+      "explanation": "L’économie américaine est une économie post-industrielle très largement tertiarisée (~80 % des emplois et ~78 % du PIB)."
+    }
   ],
   "sections": [
     {
-      "titre": "1. Les piliers géopolitiques et géoéconomiques de l'hyperpuissance",
+      "titre": "I. Les fondements de l’hyperpuissance : capitalisme, innovation, dollar et État-stratège",
       "explication_complete": [
-        "Les États-Unis constituent le centre névralgique de l'économie mondiale depuis la fin de la Seconde Guerre mondiale. Cette position dominante repose sur un ensemble de piliers interconnectés qui assurent à la fois la résilience et le rayonnement de leur système économique.",
-        "Le premier pilier réside dans la primauté du dollar américain comme monnaie de facturation, de réserve et d'échange universelle. Ce privilège exorbitant permet aux États-Unis de s'endetter à moindre coût et d'imposer leurs sanctions financières à l'échelle planétaire.",
-        "Le second pilier est ancré dans la capacité d'innovation et le dynamisme technologique, incarné par la puissance des GAFAM (Google, Apple, Facebook, Amazon, Microsoft). Ces firmes multinationales captent une part considérable de la valeur ajoutée mondiale dans le secteur du numérique.",
-        "Enfin, l'autonomie énergétique récente, acquise grâce à l'exploitation des hydrocarbures de schiste (fracking), a redonné aux États-Unis un avantage comparatif majeur face à leurs concurrents européens et asiatiques, sécurisant leur approvisionnement industriel."
+        "Première puissance économique mondiale depuis la fin du XIXe siècle, les États-Unis génèrent aujourd’hui un PIB nominal d’environ 28 500 milliards de dollars (soit près de 26 % de la richesse mondiale avec seulement 4,2 % de la population de la planète). Leur modèle repose historiquement sur un capitalisme libéral dynamique, fondé sur l’esprit d’entreprise, la flexibilité du marché du travail, la profondeur des marchés financiers (capital-risque, bourses de Wall Street — NYSE et NASDAQ — qui concentrent plus de 45 % de la capitalisation boursière mondiale) et la puissance de firmes multinationales leaders dans presque tous les secteurs. En 2024, les géants technologiques américains (Apple, Microsoft, Alphabet/Google, Amazon, Meta, Nvidia, Tesla) affichent à eux seuls une capitalisation boursière cumulée supérieure au PIB de la plupart des continents.",
+        "La suprématie financière américaine est verrouillée par le statut hégémonique du dollar (USD). Hérité des accords de Bretton Woods (1944) et maintenu malgré la fin de sa convertibilité en or en 1971, le dollar représente encore environ 58 % des réserves de change des banques centrales mondiales, près de 88 % des transactions sur le marché des changes et la majorité de la facturation des matières premières (pétrole, céréales). Ce « privilège exorbitant » permet aux États-Unis d’emprunter massivement à des taux soutenables et de disposer d’une arme géopolitique redoutable : l’extraterritorialité du droit américain, qui autorise Washington à sanctionner financièrement toute banque ou entreprise étrangère utilisant le dollar en violation des embargos américains.",
+        "Le troisième pilier de ce modèle est la maîtrise inégalée de l’innovation scientifique et technologique. Les États-Unis consacrent environ 3,5 % de leur PIB à la recherche-développement (plus de 800 milliards de dollars par an, soit le premier budget mondial). Leur écosystème repose sur la synergie étroite entre des universités d’élite financées par de puissantes fondations privées et par l’État fédéral (MIT, Harvard, Stanford, Caltech, qui dominent le classement de Shanghai et les prix Nobel), des laboratoires de recherche, des fonds de capital-risque et des technopôles mythiques comme la Silicon Valley (Californie), la Route 128 (Boston) ou le Research Triangle (Caroline du Nord). L’attractivité migratoire permet en outre de capter les meilleurs cerveaux de la planète (près de la moitié des start-up valorisées à plus d’un milliard de dollars aux États-Unis ont au moins un fondateur né à l’étranger).",
+        "Contrairement à la caricature d’un État totalement absent, le gouvernement fédéral joue un rôle discret mais décisif d’État-stratège. Depuis la guerre froide, le complexe militaro-industriel et les agences fédérales (Pentagone, DARPA à l’origine d’Internet, NASA pour le spatial, NIH pour la santé) financent massivement la recherche fondamentale avant de la transférer au secteur privé. Plus récemment, face à la concurrence chinoise, Washington a assumé un retour spectaculaire de la politique industrielle protectionniste à travers le CHIPS and Science Act (2022, plus de 52 milliards de dollars pour relocaliser la fabrication de semi-conducteurs) et l’Inflation Reduction Act (IRA, 2022, environ 370 milliards de dollars de subventions pour les technologies vertes et les batteries produites sur le sol nord-américain)."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "Le 'Privilège exorbitant'",
-          "contenu": "Le dollar américain sert de monnaie de réserve mondiale, ce qui contraint les banques centrales étrangères à détenir des bons du Trésor américain, garantissant un financement permanent du déficit public des États-Unis."
+          "titre": "Les quatre piliers structurels de la puissance américaine",
+          "contenu": "Pour expliquer la résilience du modèle américain au Baccalauréat, articulez toujours quatre piliers : 1) la primauté monétaire et financière (dollar, Wall Street) ; 2) la supériorité technologique et universitaire (R&D, GAFAM, intelligence artificielle) ; 3) l’autonomie énergétique et agricole ; 4) le soutien de l’État-stratège (défense, lois industrielles, extraterritorialité) et du soft power."
         },
         {
-          "type": "METHODE",
-          "titre": "Analyser une puissance économique",
-          "contenu": "Pour disserter sur la puissance américaine, il faut toujours croiser les aspects financiers (Wall Street, dollar), technologiques (Silicon Valley) et énergétiques, sans se limiter au seul PIB brut."
+          "type": "ATTENTION",
+          "titre": "Ne pas caricaturer le libéralisme américain",
+          "contenu": "Le modèle américain n’est pas un « laisser-faire » pur sans intervention publique. L’État fédéral soutient massivement l’économie par les commandes militaires (premier budget de défense au monde, ~900 milliards $/an), les subventions agricoles (Farm Bill), les grands plans industriels (CHIPS Act, IRA) et les droits de douane ciblés."
         }
       ],
-      "formules": [
-        "PIB des USA > 25 000 milliards de dollars",
-        "Part du dollar dans les réserves mondiales > 58 %"
-      ]
+      "formules": []
     },
     {
-      "titre": "2. La triade sectorielle : de l'agrobusiness aux services avancés",
+      "titre": "II. Une puissance sectorielle complète : agrobusiness, industries de pointe et économie tertiaire",
       "explication_complete": [
-        "L'économie américaine se caractérise par la très haute performance de ses trois grands secteurs d'activité, qui bénéficient d'un marché intérieur vaste et unifié.",
-        "Dans le secteur primaire, l'agrobusiness est ultra-productif et intensif. Soutenu par de puissantes subventions et par l'utilisation massive de biotechnologies, il fait des États-Unis le premier exportateur mondial de produits agricoles, façonnant les marchés mondiaux des céréales.",
-        "Le secteur secondaire, bien que touché par la désindustrialisation au profit des pays émergents, conserve des bastions technologiques d'excellence dans l'aéronautique (Boeing), la défense, la pharmacie et les nanotechnologies.",
-        "Le secteur tertiaire, enfin, domine largement le modèle américain. Les services financiers (Wall Street) et les services immatériels irriguent l'ensemble de la planète, positionnant les États-Unis comme le maître d'œuvre de l'économie de la connaissance."
+        "L’une des forces singulières des États-Unis réside dans l’excellence simultanée de leurs trois secteurs économiques. Bien que le secteur primaire n’emploie plus qu’environ 1,5 % de la population active et ne pèse que ~1 % du PIB, l’agriculture américaine est la première puissance exportatrice mondiale de produits agroalimentaires (environ 175 milliards de dollars d’exportations par an). Il s’agit d’un véritable « agrobusiness » (ou complexe agro-industriel) ultra-mécanisé, hyper-productif et fortement intégré à la finance (Bourse de Chicago fixant les cours mondiaux des céréales), à l’agrochimie, aux biotechnologies (OGM, agriculture de précision par satellites et drones) et aux géants du négoce (Cargill, ADM, Bunge). Les États-Unis figurent au premier rang mondial pour le maïs, parmi les leaders pour le soja, le blé, le coton et la viande bovine, ce qui confère à Washington une véritable « arme verte » alimentaire.",
+        "Le secteur secondaire (~18 % du PIB et ~19 % des emplois) a certes connu une désindustrialisation relative depuis les années 1970 dans les filières traditionnelles (textile, sidérurgie courante, assemblage grand public délocalisés vers l’Asie et le Mexique). Toutefois, les États-Unis demeurent la deuxième puissance manufacturière mondiale derrière la Chine et dominent les secteurs à très haute valeur ajoutée : aéronautique et spatial (Boeing, Lockheed Martin, SpaceX qui révolutionne les lanceurs réutilisables), pharmacie et biotechnologies (Pfizer, Johnson & Johnson, Moderna), défense, conception de semi-conducteurs (Nvidia, Intel, AMD, Qualcomm) et transition énergétique (Tesla). De plus, la révolution du gaz et du pétrole de schiste (1er producteur mondial) fournit à l’industrie américaine une énergie nettement moins chère qu’en Europe, stimulant une réindustrialisation ciblée.",
+        "Le secteur tertiaire constitue le véritable cœur de la richesse américaine, générant près de 78 % du PIB et employant environ 80 % des actifs. Il est tiré par les services supérieurs à haute valeur ajoutée : finance et gestion d’actifs (BlackRock, JPMorgan Chase, Goldman Sachs), conseil et audit, services numériques et cloud computing (Amazon Web Services, Microsoft Azure, Google Cloud qui contrôlent les deux tiers du marché mondial du cloud), intelligence artificielle générative (OpenAI, Anthropic, Google DeepMind) et grande distribution mondialisée (Walmart, Amazon, Costco).",
+        "À cette puissance productive s’ajoute un rayonnement culturel et immatériel (« soft power » théorisé par Joseph Nye) qui soutient directement les exportations : industrie cinématographique et audiovisuelle (Hollywood, Netflix, Disney), musique, plateformes sociales, marques de consommation (Coca-Cola, Nike, McDonald’s) et universités accueillant plus d’un million d’étudiants internationaux. Ce « smart power » (combinaison du hard power militaire/économique et du soft power culturel) assure aux États-Unis une capacité unique à fixer les normes technologiques, linguistiques et culturelles du système-monde."
       ],
       "encadres": [
         {
           "type": "EXEMPLE_RESOLU",
-          "titre": "L'Agrobusiness américain et la sécurité alimentaire",
-          "contenu": "L'utilisation intensive des OGM et la concentration des terres entre les mains de firmes intégrées (Cargill, Monsanto-Bayer) permettent une productivité par actif agricole inégalée, influençant directement les prix mondiaux des denrées."
+          "titre": "Nvidia et la révolution de l’Intelligence Artificielle (2023-2025)",
+          "contenu": "L’ascension fulgurante de l’entreprise californienne Nvidia — conceptrice des processeurs graphiques (GPU) indispensables à l’entraînement des modèles d’intelligence artificielle et devenue l’une des premières capitalisations boursières mondiales (> 3 000 Mds $) — illustre la capacité unique du modèle américain à capter les grandes vagues d’innovation de rupture, tout en révélant sa dépendance envers Taïwan (TSMC) pour la gravure physique des puces."
         },
         {
-          "type": "ATTENTION",
-          "titre": "Piège classique de dissertation",
-          "contenu": "Ne pas affirmer que les États-Unis ne sont plus une puissance industrielle. S'ils ont perdu des emplois manufacturiers bas de gamme, ils conservent le monopole des industries à très haute intensité technologique."
+          "type": "METHODE",
+          "titre": "Valoriser les chiffres sectoriels au Baccalauréat",
+          "contenu": "Retenez un ordre de grandeur simple pour le PIB et l’emploi américains : Primaire ~1 % du PIB (mais 1er exportateur agricole mondial) ; Secondaire ~18 % du PIB (2e industrie mondiale, leaders en haute technologie) ; Tertiaire ~78-80 % du PIB et des emplois (finance, numérique, cloud, services supérieurs)."
         }
       ],
-      "formules": [
-        "Part des services dans le PIB américain > 80 %"
-      ]
+      "formules": []
     },
     {
-      "titre": "3. Les vulnérabilités structurelles d'un modèle contesté",
+      "titre": "III. Des fragilités internes structurelles : déficits, dette, inégalités et infrastructures",
       "explication_complete": [
-        "Malgré sa suprématie, le modèle économique américain fait face à des failles structurelles profondes qui menacent sa cohésion interne et sa pérennité géopolitique.",
-        "Sur le plan social, les inégalités de revenus et de patrimoine atteignent des sommets inédits pour un pays développé. La fracture spatiale et raciale se lit dans les métropoles à travers la gentrification et la paupérisation des classes moyennes.",
-        "Sur le plan macroéconomique, le 'double déficit' (déficit budgétaire abyssal et déficit commercial chronique) expose le pays à des crises de la dette publique et à une dépendance accrue vis-à-vis des capitaux extérieurs, notamment asiatiques.",
-        "Enfin, la montée en puissance de la Chine constitue un défi systémique majeur. La rivalité technologique et commerciale (guerre commerciale, restrictions sur les semi-conducteurs) remet en cause l'hégémonie unipolaire des États-Unis."
+        "Malgré sa vitalité impressionnante, le modèle économique américain présente des déséquilibres macroéconomiques profonds. Le plus spectaculaire concerne les « déficits jumeaux » : un déficit commercial chronique sur les marchandises (dépassant 1 000 milliards de dollars par an, largement creusé vis-à-vis de la Chine, du Mexique, du Vietnam et de l’Union européenne, même s’il est partiellement compensé par un excédent sur les services) et un déficit budgétaire fédéral massif (autour de 6 % du PIB en 2024). L’accumulation de ces déficits a porté la dette publique fédérale américaine à plus de 35 000 milliards de dollars (plus de 120 % du PIB), dont la charge annuelle des intérêts dépasse désormais le budget de la défense. Cette fuite en avant financière repose entièrement sur la confiance mondiale dans le dollar et expose le pays à des blocages politiques récurrents au Congrès autour du plafond de la dette.",
+        "Sur le plan social, la croissance américaine profite très inégalement à la population. L’absence de système universel d’assurance maladie gratuit (les dépenses de santé absorbent ~17 % du PIB américain mais laissent encore des dizaines de millions de personnes mal ou non assurées), le coût exorbitant des études universitaires (la dette étudiante dépasse 1 700 milliards de dollars) et la faiblesse relative des filets de sécurité sociale creusent les fractures. Les États-Unis affichent une espérance de vie (~77,5 ans) inférieure de 4 à 6 ans à celle de l’Europe occidentale ou du Japon, affectée par l’obésité, les violences par armes à feu et la crise sanitaire des opioïdes (fentanyl), qui cause des dizaines de milliers de décès par an, particulièrement dans les régions désindustrialisées.",
+        "Le territoire américain souffre également d’un vieillissement préoccupant de ses infrastructures physiques. Longtemps sous-investis, de nombreux ponts, routes, barrages, réseaux électriques et chemins de fer (réseau ferroviaire voyageurs très limité hors du corridor BosWash) présentent un état dégradé, régulièrement pointé par l’Association américaine des ingénieurs civils (ASCE). L’adoption de la grande loi bipartisane sur les infrastructures (Bipartisan Infrastructure Law, 1 200 milliards de dollars en 2021) tente de combler ce retard, mais les besoins restent colossaux face à l’intensification des catastrophes climatiques.",
+        "Enfin, le modèle américain reste très énergivore et fortement émetteur de gaz à effet de serre : deuxième émetteur mondial en volume derrière la Chine (~13 % des émissions annuelles) et premier émetteur cumulé historique, le pays oscille en permanence entre ambitions climatiques fédérales (retour dans l’Accord de Paris, investissements de l’IRA) et relance vigoureuse des énergies fossiles (« Drill, baby, drill ») au gré des alternances politiques à la Maison-Blanche."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "Le double déficit américain",
-          "contenu": "La propension des Américains à consommer plus qu'ils ne produisent se traduit par un déficit commercial structurel compensé par l'attractivité des placements financiers aux États-Unis."
+          "titre": "Comprendre les « déficits jumeaux » américains",
+          "contenu": "On appelle déficits jumeaux la coexistence structurelle aux États-Unis : 1) d’un déficit commercial massif (les Américains consomment et importent beaucoup plus de marchandises qu’ils n’en exportent) ; 2) d’un déficit budgétaire élevé (les dépenses fédérales dépassent les recettes fiscales), gonflant la dette publique au-delà de 35 000 milliards de dollars."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Nuancer la portée du déficit commercial américain",
+          "contenu": "Le déficit commercial américain sur les biens ne signifie pas que les entreprises américaines ne sont pas compétitives : une grande partie des importations provient des filiales étrangères de FMN américaines (ex. iPhone assemblés en Chine ou en Inde pour Apple), tandis que les profits et les services numériques restent largement excédentaires aux États-Unis."
         }
       ],
-      "formules": [
-        "Dette publique fédérale > 120 % du PIB"
-      ]
+      "formules": []
+    },
+    {
+      "titre": "IV. Une hyperpuissance contestée dans un monde multipolaire",
+      "explication_complete": [
+        "Sur la scène internationale, la suprématie économique américaine n’est plus sans partage. Le défi stratégique majeur du XXIe siècle est la montée en puissance de la Chine, deuxième économie mondiale en dollars courants (~18 000 milliards $) et première en parité de pouvoir d’achat (PPA). Pékin ne se contente plus d’être un atelier à bas coût : la Chine est devenue le premier exportateur mondial de marchandises, le leader mondial des véhicules électriques (BYD), des panneaux solaires, des batteries et des infrastructures 5G, et investit massivement dans l’intelligence artificielle et le spatial. Face à ce rival systémique, les États-Unis ont abandonné le dogme du libre-échange intégral pour engager une guerre commerciale et technologique durable : hausse brutale des droits de douane sur les produits chinois, restrictions d’exportation de puces électroniques avancées vers la Chine et politique de « de-risking » (réduction des dépendances stratégiques).",
+        "L’hégémonie du dollar fait également l’objet de tentatives progressives de contournement. L’utilisation intensive des sanctions financières américaines (gel des avoirs russes en 2022, embargos extraterritoriaux) a incité plusieurs puissances émergentes — notamment au sein des BRICS+ élargis (Chine, Russie, Inde, Brésil, Émirats arabes unis, etc.) — à accroître le règlement de leurs échanges bilatéraux en monnaies nationales (yuan, roupie, dirham) et à diversifier les réserves de leurs banques centrales vers l’or. Si aucune monnaie ne semble en mesure de remplacer le dollar à court terme (le yuan reste non pleinement convertible et l’euro manque d’un marché obligataire unifié comparable), cette érosion lente annonce un système monétaire plus multipolaire.",
+        "La concurrence commerciale s’exerce aussi vis-à-vis des alliés traditionnels (Union européenne, Japon, Corée du Sud), parfois irrités par le caractère unilatéral des subventions industrielles américaines (IRA) ou par les menaces de droits de douane généralisés. Par ailleurs, dans les pays du Sud global — et particulièrement en Afrique —, l’influence économique américaine est fortement concurrencée par les investissements massifs chinois (Nouvelles Routes de la Soie / BRI), européens, turcs et des pays du Golfe, poussant Washington à relancer sa diplomatie économique africaine (programme AGOA, partenariat pour le corridor ferroviaire de Lobito en Afrique australe).",
+        "En définitive, loin de connaître un déclin linéaire, le modèle économique américain démontre une capacité de rebond remarquable (croissance nettement supérieure à celle de la zone euro et du Japon après la pandémie de Covid-19, leadership sur l’IA et l’énergie). Son avenir dépendra de sa capacité à maîtriser sa trajectoire budgétaire, à réparer ses fractures sociales et politiques internes, et à s’adapter à un monde où les États-Unis demeurent la première puissance, mais ne sont plus la seule."
+      ],
+      "encadres": [
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "La bataille des semi-conducteurs entre les États-Unis et la Chine",
+          "contenu": "Les puces électroniques de pointe sont le « pétrole du XXIe siècle ». Les États-Unis conçoivent les architectures (Nvidia, Apple) et contrôlent les logiciels de conception, mais dépendent de Taïwan (TSMC) pour la fabrication. Pour freiner la Chine et sécuriser leur sol, Washington a voté le CHIPS Act (52 Mds $) afin d’attirer des usines de gravure en Arizona et en Ohio tout en interdisant l’exportation des puces les plus avancées vers Pékin."
+        },
+        {
+          "type": "METHODE",
+          "titre": "Éviter le piège du « déclinisme » dans une dissertation sur les États-Unis",
+          "contenu": "Ne concluez jamais que les États-Unis sont une puissance en déclin irréversible. Adoptez une formule équilibrée au Baccalauréat : les États-Unis connaissent un déclin relatif (leur part dans le PIB mondial a reculé face à la montée de l’Asie), mais conservent une avance absolue décisive dans la finance, l’innovation numérique, l’énergie et la puissance militaire."
+        }
+      ],
+      "formules": []
     }
   ],
   "exercices": [
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Analyse de la balance commerciale et du rôle du dollar",
-      "enonce": "Expliquez pourquoi un pays dont la monnaie est la monnaie de réserve internationale peut se permettre de maintenir un déficit commercial chronique sans faillir immédiatement.",
+      "titre": "Relier les piliers de la puissance américaine à des acteurs concrets",
+      "enonce": "Pour chacun des domaines suivants, citez deux acteurs ou lieux emblématiques américains et expliquez en une phrase leur rôle dans la puissance économique des États-Unis :\n1. Finance mondiale\n2. Numérique et Intelligence Artificielle\n3. Agrobusiness\n4. Aéronautique et spatial\n5. État-stratège et politique industrielle",
       "corrige_etapes": [
-        "Étape 1 : Définir le concept de monnaie de réserve internationale et le statut du dollar.",
-        "Étape 2 : Expliquer que les pays excédentaires (comme la Chine) réinvestissent leurs excédents en dollars dans des actifs américains (bons du Trésor).",
-        "Étape 3 : Conclure que ce mécanisme assure un flux de capitaux permanent qui finance le train de vie et l'économie américaine."
+        "1. Finance mondiale : Wall Street (NYSE/NASDAQ) et BlackRock / JPMorgan Chase — concentrent plus de 45 % de la capitalisation boursière mondiale et financent l’innovation et les FMN.",
+        "2. Numérique et IA : Silicon Valley et Nvidia / Microsoft / Apple / OpenAI — assurent le leadership mondial dans le cloud, les logiciels, les processeurs IA et les plateformes numériques.",
+        "3. Agrobusiness : Bourse de Chicago et Cargill / ADM — organisent une filière agro-industrielle ultra-productive faisant des États-Unis le 1er exportateur agricole mondial.",
+        "4. Aéronautique et spatial : Boeing et SpaceX / NASA — garantissent la domination technologique dans l’aviation civile, la défense et l’accès commercial à l’espace.",
+        "5. État-stratège : Pentagone (DARPA) et lois CHIPS Act / Inflation Reduction Act (IRA) — soutiennent massivement la R&D de pointe et la réindustrialisation stratégique."
       ],
       "necessite_schema": false
     },
     {
       "numero": 2,
-      "type": "Approfondissement",
-      "titre": "La Silicon Valley et la domination technologique",
-      "enonce": "À partir du cas des GAFAM, montrez en quoi l'innovation est devenue le principal vecteur de la puissance géopolitique des États-Unis.",
+      "type": "Application",
+      "titre": "Identifier les fragilités internes du modèle américain",
+      "enonce": "Citez et expliquez brièvement quatre fragilités internes majeures qui tempèrent l’image de l’hyperpuissance économique américaine.",
       "corrige_etapes": [
-        "Étape 1 : Présenter la localisation des clusters d'innovation (Silicon Valley, Route 128).",
-        "Étape 2 : Analyser la capitalisation boursière et le chiffre d'affaires des GAFAM, supérieurs au PIB de nombreux États.",
-        "Étape 3 : Montrer comment ces entreprises dictent les standards normatifs mondiaux du numérique et échappent en partie aux régulations étatiques."
+        "1. La dette publique et les déficits jumeaux : une dette fédérale dépassant 35 000 milliards de dollars (> 120 % du PIB) et un déficit commercial annuel sur les marchandises supérieur à 1 000 milliards de dollars.",
+        "2. Les inégalités sociales et la précarité : fort coefficient de Gini (~0,41), coût très élevé de la santé et des études supérieures (dette étudiante > 1 700 Mds $), working poors et crise des opioïdes pesant sur l’espérance de vie.",
+        "3. Le vieillissement des infrastructures : retard d’entretien des ponts, routes, réseaux électriques et ferroviaires, aggravé par le coût croissant des catastrophes climatiques.",
+        "4. La polarisation politique et le défi climatique : divisions profondes entre métropoles et Amérique périphérique, blocages au Congrès et empreinte carbone par habitant très élevée."
       ],
       "necessite_schema": false
     },
     {
       "numero": 3,
-      "type": "Sujet_Examen",
-      "titre": "Dissertation : Puissance et fragilités de l'économie américaine",
-      "enonce": "Traitez le sujet suivant : 'Les États-Unis : une hyperpuissance économique menacée de l'intérieur et de l'extérieur'. Rédigez l'introduction complète et le plan détaillé.",
+      "type": "Approfondissement",
+      "titre": "Le dollar : atout suprême ou vulnérabilité géopolitique ?",
+      "enonce": "Expliquez en une vingtaine de lignes pourquoi le statut international du dollar est à la fois le pilier le plus solide de la puissance américaine et la cible d’une contestation croissante dans le monde multipolaire.",
       "corrige_etapes": [
-        "Étape 1 : Accroche sur la centralité historique des États-Unis dans la mondialisation.",
-        "Étape 2 : Définition des termes (hyperpuissance, fragilités) et formulation de la problématique.",
-        "Étape 3 : Annonce du plan en deux ou trois parties (les fondements de la puissance, les limites internes, la concurrence géopolitique)."
+        "Atout économique (« privilège exorbitant ») : Représentant ~58 % des réserves mondiales et ~88 % des transactions de change, le dollar permet aux États-Unis de financer leurs déficits publics et commerciaux dans leur propre monnaie à des taux avantageux, les banques centrales étrangères achetant massivement des bons du Trésor américain.",
+        "Atout géopolitique (extraterritorialité) : La compensation en dollars donne à Washington le pouvoir d’imposer des sanctions financières unilatérales à l’échelle mondiale.",
+        "Contestation croissante : Cette « militarisation » du dollar pousse les BRICS+ (Chine, Russie, Inde, Brésil, etc.) à développer des paiements bilatéraux en monnaies locales et à accumuler de l’or pour réduire leur exposition aux sanctions.",
+        "Nuance : Malgré cette diversification progressive, aucune devise (ni le yuan non convertible, ni l’euro fragmenté) ne possède aujourd’hui la profondeur financière et la liquidité nécessaires pour détrôner le dollar à court ou moyen terme."
       ],
-      "necessite_schema": true,
-      "description_schema": "Schéma représentant les flux croisés entre les États-Unis (centre financier et technologique) et le reste du monde (flux de marchandises, retours de capitaux en bons du Trésor)."
+      "necessite_schema": false
     },
     {
       "numero": 4,
-      "type": "Application",
-      "titre": "Inégalités et fracture sociale aux États-Unis",
-      "enonce": "Dans le cadre d'un cas pratique inspiré de l'actualité dakaroise ou internationale, analysez comment la pauvreté cohabite avec la Silicon Valley en Californie.",
+      "type": "Approfondissement",
+      "titre": "Le retour de l’État-stratège et du protectionnisme aux États-Unis",
+      "enonce": "À partir des exemples du CHIPS Act (2022), de l’Inflation Reduction Act (2022) et des droits de douane face à la Chine, montrez comment le modèle économique américain s’est éloigné du libre-échange orthodoxe.",
       "corrige_etapes": [
-        "Étape 1 : Mettre en évidence le paradoxe de la 'Rust Belt' face à la 'Sun Belt' et aux métropoles technologiques.",
-        "Étape 2 : Citer les indicateurs de pauvreté et d'inégalité d'accès au système de santé.",
-        "Étape 3 : Expliquer les conséquences politiques (montée du populisme, polarisation électorale)."
+        "Constat de rupture : Longtemps champions du libre-échange mondialisé, les États-Unis assument désormais une politique industrielle volontariste et protectionniste pour contrer la Chine et réindustrialiser leur territoire.",
+        "Outils offensifs (subventions massives) : Le CHIPS Act (52 Mds $) subventionne la construction d’usines de semi-conducteurs sur le sol américain ; l’IRA (370 Mds $) conditionne ses crédits d’impôt verts (véhicules électriques, batteries) à une fabrication en Amérique du Nord.",
+        "Outils défensifs (droits de douane et restrictions) : Tarifs douaniers élevés sur l’acier, l’aluminium, les panneaux solaires et les véhicules électriques chinois, et embargo technologique sur les puces d’IA de pointe.",
+        "Conséquences : Relance des investissements industriels aux États-Unis et près de la frontière mexicaine (nearshoring), mais vives tensions avec Pékin et frictions avec les alliés européens."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "Dissertation type BAC Sénégal : Le modèle économique américain est-il menacé de déclin ?",
+      "enonce": "Sujet de dissertation (Baccalauréat L/S Sénégal) : « Première puissance économique mondiale, les États-Unis doivent aujourd’hui faire face à de profondes fragilités internes et à la montée de nouveaux concurrents. » Après avoir analysé les ressorts de la puissance du modèle américain, vous évaluerez la portée réelle de ses fragilités et de sa contestation internationale.",
+      "corrige_etapes": [
+        "PROBLÉMATIQUE : Comment le modèle économique américain parvient-il à maintenir son hégémonie mondiale malgré l’ampleur de ses déséquilibres internes et l’affirmation de concurrents redoutables comme la Chine ?",
+        "INTRODUCTION RÉDIGÉE : Avec un PIB d’environ 28 500 milliards de dollars, soit plus du quart de la richesse planétaire, les États-Unis demeurent au XXIe siècle le cœur battant du système-monde. Porté par le dollar, la puissance de Wall Street, l’innovation de la Silicon Valley et une autonomie énergétique retrouvée, le modèle économique américain fascine par sa capacité d’adaptation. Pourtant, l’explosion de la dette publique, la persistance de fractures sociales aiguës et l’essor fulgurant de la Chine et des BRICS+ alimentent régulièrement la thèse d’un déclin américain. Dès lors, les fragilités internes et les défis géopolitiques menacent-ils réellement la suprématie du modèle économique américain ? Nous étudierons d’abord les fondements structurels et sectoriels de cette hyperpuissance, puis ses vulnérabilités internes préoccupantes, avant d’analyser les défis d’un monde multipolaire et la résilience stratégique des États-Unis.",
+        "PLAN DÉTAILLÉ — I. Un modèle économique d’une puissance complète et profondément renouvelée : A. Les piliers systémiques : capitalisme libéral agile, primauté du dollar (~58 % des réserves mondiales), marchés financiers profonds (Wall Street) et soutien décisif de l’État-stratège (défense, DARPA, CHIPS Act, IRA). B. Le leadership mondial dans l’innovation et les services supérieurs : R&D (> 800 Mds $/an), universités d’élite, GAFAM, Nvidia, cloud et intelligence artificielle, renforcés par le soft power. C. Une base matérielle solide : premier exportateur mondial d’agrobusiness, 1er producteur mondial de pétrole et gaz (schiste) et industrie de pointe (aéronautique, spatial, pharmacie).",
+        "PLAN DÉTAILLÉ — II. Des fragilités internes structurelles qui pèsent sur le modèle : A. Des déséquilibres macroéconomiques massifs : déficits jumeaux, déficit commercial sur les marchandises (> 1 000 Mds $/an) et dette fédérale dépassant 35 000 milliards de dollars (> 120 % du PIB). B. Un modèle social très inégalitaire : coefficient de Gini élevé (~0,41), coût prohibitif de la santé et des études (dette étudiante), working poors, crise des opioïdes et espérance de vie en retrait par rapport à l’Europe. C. Des infrastructures physiques vieillissantes, une forte empreinte carbone et une polarisation politique qui freine parfois la gouvernance fédérale.",
+        "PLAN DÉTAILLÉ — III. Une hégémonie contestée dans un monde multipolaire, mais loin d’un déclin absolu : A. La rivalité frontale avec la Chine (1re industrie mondiale, leadership sur les véhicules électriques et le solaire) et l’affirmation du Sud global (BRICS+, tentatives de dédollarisation progressive). B. La riposte stratégique américaine : abandon du libre-échange naïf, guerre technologique sur les semi-conducteurs, protectionnisme douanier et réindustrialisation subventionnée. C. Un bilan nuancé : déclin relatif de la part américaine dans le PIB mondial, mais résilience supérieure à l’Europe et au Japon et maintien d’une avance décisive sur l’IA, la finance et la monnaie.",
+        "CONCLUSION RÉDIGÉE : En définitive, le modèle économique américain ne s’effondre pas ; il se transforme sous la pression de ses propres contradictions et de la compétition mondiale. Si la dette colossale, les fractures sociales et le défi industriel chinois constituent des fragilités indéniables, les États-Unis conservent des atouts qu’aucune autre puissance ne réunit simultanément : une monnaie universelle, un leadership technologique écrasant dans le numérique et l’intelligence artificielle, l’autosuffisance énergétique et agricole, ainsi qu’une remarquable capacité de rebond. Plutôt que d’un déclin, il convient donc de parler d’une recomposition vers un monde multipolaire où les États-Unis restent la première puissance, contraints désormais de concilier compétitivité, cohésion sociale interne et transition écologique."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Commentaire de tableau statistique type BAC : Les États-Unis face aux autres grands pôles économiques mondiaux",
+      "enonce": "Document — Indicateurs comparés de quatre grands pôles économiques (estimations 2024, FMI / Banque mondiale / OMC) :\n- États-Unis : PIB 28 700 Mds $ | PIB/hab. 85 000 $ | Dépenses R&D (% PIB) : 3,5 % | Dette publique (% PIB) : 122 % | Balance commerciale biens : -1 060 Mds $\n- Union européenne (27) : PIB 19 400 Mds $ | PIB/hab. 43 200 $ | Dépenses R&D (% PIB) : 2,2 % | Dette publique (% PIB) : 82 % | Balance commerciale biens : +40 Mds $\n- Chine : PIB 18 500 Mds $ | PIB/hab. 13 100 $ | Dépenses R&D (% PIB) : 2,6 % | Dette publique (% PIB) : 88 % | Balance commerciale biens : +820 Mds $\n- Japon : PIB 4 100 Mds $ | PIB/hab. 33 100 $ | Dépenses R&D (% PIB) : 3,4 % | Dette publique (% PIB) : 255 % | Balance commerciale biens : -45 Mds $\n\nConsignes :\n1. Calculez le rapport entre le PIB américain et celui de la Chine, puis entre le PIB par habitant américain et celui de l’Union européenne.\n2. Analysez les indicateurs qui démontrent la suprématie économique et technologique des États-Unis.\n3. À partir de la dette publique et de la balance commerciale, mettez en évidence les fragilités américaines et expliquez l’origine de la rivalité commerciale sino-américaine.",
+      "corrige_etapes": [
+        "Étape 1 (Calculs) : Rapport PIB USA / Chine = 28 700 / 18 500 ≈ 1,55 (le PIB nominal américain est 1,55 fois supérieur à celui de la Chine). Rapport PIB/hab. USA / UE = 85 000 / 43 200 ≈ 1,97 (le PIB par habitant américain est près du double de la moyenne européenne).",
+        "Étape 2 (Démonstration de la suprématie américaine) : Les États-Unis dominent nettement le classement par la taille de leur économie (28 700 Mds $, loin devant l’UE à 19 400 Mds $ et la Chine à 18 500 Mds $) et par le niveau de richesse par habitant (85 000 $). De plus, avec 3,5 % du PIB consacrés à la R&D (soit près de 1 000 milliards de dollars en valeur absolue), ils maintiennent une avance technologique massive sur l’UE (2,2 %) et conservent un fort avantage sur la Chine (2,6 %), ce qui explique leur domination sur les GAFAM et l’IA.",
+        "Étape 3 (Fragilités et rivalité sino-américaine) : Deux clignotants rouges ressortent pour les États-Unis : une dette publique très élevée (122 % du PIB, supérieure à l’UE et à la Chine, bien qu’inférieure au Japon à 255 %) et surtout un déficit commercial colossal sur les marchandises (-1 060 milliards de dollars). Ce déficit contraste directement avec l’immense excédent commercial chinois (+820 milliards de dollars). Cette asymétrie commerciale, couplée à la montée technologique rapide de Pékin (2,6 % en R&D), explique la guerre commerciale et technologique engagée par Washington (droits de douane, CHIPS Act, embargo sur les puces avancées).",
+        "Étape 4 (Conclusion) : Le tableau confirme que les États-Unis restent la première puissance économique et technologique mondiale, mais que leur modèle fondé sur une forte consommation financée à crédit et par le privilège du dollar est directement défié par la puissance industrielle et exportatrice chinoise."
       ],
       "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "Quel acronyme désigne les géants technologiques américains du numérique ?",
+      "question": "Quelle part approximative du PIB mondial les États-Unis représentent-ils aujourd’hui (en dollars courants) ?",
       "options": [
-        "BRICS",
-        "GAFAM",
-        "OPEP",
-        "ASEAN"
+        "Environ 10 %",
+        "Environ 25 à 26 %",
+        "Environ 45 %",
+        "Environ 60 %"
       ],
       "correctIndex": 1,
-      "explanation": "GAFAM regroupe Google, Apple, Facebook, Amazon et Microsoft."
+      "explanation": "Avec un PIB d’environ 28 500 milliards de dollars, les États-Unis génèrent près de 25 à 26 % du PIB mondial pour seulement 4,2 % de la population planétaire."
     },
     {
-      "question": "Quelle est la principale source de l'autonomie énergétique récente des États-Unis ?",
+      "question": "Quelle part approximative des réserves de change mondiales des banques centrales est détenue en dollars américains ?",
       "options": [
-        "L'énergie solaire géante du Sahara",
-        "Le charbon de la Ruhr",
-        "Les hydrocarbures de schiste",
-        "L'énergie marémotrice"
+        "Environ 20 %",
+        "Environ 40 %",
+        "Environ 58 %",
+        "Environ 90 %"
       ],
       "correctIndex": 2,
-      "explanation": "L'exploitation du gaz et du pétrole de schiste (fracking) a transformé les États-Unis en exportateurs nets d'énergie."
+      "explanation": "Le dollar représente encore environ 58 % des réserves mondiales de change (loin devant l’euro autour de 20 % et le yuan autour de 2-3 %)."
     },
     {
-      "question": "Que qualifie-t-on de 'privilège exorbitant' pour les États-Unis ?",
+      "question": "Quelle loi américaine adoptée en 2022 alloue plus de 52 milliards de dollars pour relocaliser la fabrication de semi-conducteurs aux États-Unis ?",
       "options": [
-        "Le droit de véto à l'ONU",
-        "L'utilisation du dollar comme monnaie de réserve mondiale",
-        "L'exemption de taxes douanières mondiales",
-        "La gratuité des brevets technologiques"
+        "Le Farm Bill",
+        "Le CHIPS and Science Act",
+        "Le Traité de l’ALENA",
+        "Le Plan Marshall"
       ],
       "correctIndex": 1,
-      "explanation": "Le statut du dollar permet aux États-Unis de s'endetter facilement dans leur propre monnaie."
+      "explanation": "Le CHIPS and Science Act (2022) vise à renforcer la souveraineté technologique américaine dans les puces électroniques face à la Chine et à la dépendance envers Taïwan."
     },
     {
-      "question": "Quel secteur représente plus de 80 % du PIB des États-Unis ?",
+      "question": "Que vise principalement l’Inflation Reduction Act (IRA) voté aux États-Unis en 2022 ?",
       "options": [
-        "L'agriculture intensive",
-        "L'industrie lourde",
-        "Les services",
-        "L'artisanat"
-      ],
-      "correctIndex": 2,
-      "explanation": "L'économie américaine est une économie post-industrielle ultra-dominée par le secteur tertiaire."
-    },
-    {
-      "question": "Quelle puissance émergeante conteste directement l'hégémonie économique américaine au XXIe siècle ?",
-      "options": [
-        "Le Japon",
-        "La Chine",
-        "Le Brésil",
-        "L'Allemagne"
+        "Supprimer toutes les subventions agricoles",
+        "Subventionner massivement la transition énergétique et l’industrie verte produites en Amérique du Nord",
+        "Remplacer le dollar par l’euro",
+        "Privatiser l’armée américaine"
       ],
       "correctIndex": 1,
-      "explanation": "La Chine est devenue la deuxième puissance économique mondiale et le principal rival technologique et commercial des États-Unis."
+      "explanation": "L’IRA prévoit environ 370 milliards de dollars d’incitations fiscales pour les énergies renouvelables, les batteries et les véhicules électriques produits en Amérique du Nord."
     },
     {
-      "question": "Qu'appelle-t-on le 'double déficit' américain ?",
+      "question": "Quelle place occupent les États-Unis dans les exportations mondiales de produits agroalimentaires ?",
       "options": [
-        "Déficit budgétaire et déficit commercial",
-        "Déficit agricole et déficit énergétique",
-        "Déficit migratoire et déficit technologique",
-        "Déficit de l'eau et déficit de l'air"
+        "1er rang mondial",
+        "5e rang mondial",
+        "10e rang mondial",
+        "Ils n’exportent aucun produit agricole"
       ],
       "correctIndex": 0,
-      "explanation": "Le double déficit associe le creusement de la dette publique et le déficit chronique de la balance commerciale."
+      "explanation": "Grâce à leur agrobusiness ultra-productif (maïs, soja, blé, viande), les États-Unis sont le premier exportateur mondial de produits agricoles et agroalimentaires."
+    },
+    {
+      "question": "Quelle bourse américaine joue un rôle déterminant dans la fixation des cours mondiaux des céréales (blé, maïs, soja) ?",
+      "options": [
+        "La Bourse de Miami",
+        "La Bourse de Chicago (CME / CBOT)",
+        "La Bourse de Seattle",
+        "La Bourse de Détroit"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le Chicago Board of Trade (CBOT, intégré au CME Group) est la place de référence mondiale pour les marchés à terme agricoles."
+    },
+    {
+      "question": "Quel est l’ordre de grandeur de la dette publique fédérale des États-Unis en 2024 ?",
+      "options": [
+        "Environ 5 000 milliards de dollars",
+        "Environ 15 000 milliards de dollars",
+        "Plus de 35 000 milliards de dollars (> 120 % du PIB)",
+        "Moins de 1 000 milliards de dollars"
+      ],
+      "correctIndex": 2,
+      "explanation": "La dette fédérale américaine a franchi les 35 000 milliards de dollars en 2024, dépassant 120 % du PIB."
+    },
+    {
+      "question": "Quel auteur a forgé le concept de « soft power » pour décrire la capacité d’influence culturelle et idéologique des États-Unis ?",
+      "options": [
+        "Joseph Nye",
+        "Fernand Braudel",
+        "Jean Gottmann",
+        "John Maynard Keynes"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le politologue américain Joseph Nye a défini le soft power comme la capacité d’un État à influencer les autres par l’attraction culturelle, universitaire et médiatique plutôt que par la coercition."
+    },
+    {
+      "question": "Quelle entreprise californienne est devenue le symbole du leadership américain dans les puces pour l’intelligence artificielle ?",
+      "options": [
+        "Boeing",
+        "Nvidia",
+        "Cargill",
+        "ExxonMobil"
+      ],
+      "correctIndex": 1,
+      "explanation": "Nvidia conçoit les processeurs graphiques (GPU) dominants sur le marché mondial de l’intelligence artificielle."
+    },
+    {
+      "question": "Que désigne l’expression « déficits jumeaux » appliquée aux États-Unis ?",
+      "options": [
+        "Le déficit démographique et le déficit agricole",
+        "La coexistence d’un déficit budgétaire et d’un déficit commercial chroniques",
+        "Les déficits du Canada et du Mexique réunis",
+        "La baisse simultanée du pétrole et du charbon"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les déficits jumeaux désignent l’accumulation simultanée d’un déficit des finances publiques (budget fédéral) et d’un déficit des échanges extérieurs de marchandises."
+    },
+    {
+      "question": "Quelle part approximative du PIB américain est consacrée à la Recherche et Développement (R&D) ?",
+      "options": [
+        "Environ 0,8 %",
+        "Environ 1,5 %",
+        "Environ 3,5 %",
+        "Environ 12 %"
+      ],
+      "correctIndex": 2,
+      "explanation": "Avec environ 3,5 % de leur PIB dédiés à la R&D (plus de 800 milliards de dollars par an), les États-Unis disposent du premier budget de recherche mondial."
+    },
+    {
+      "question": "Quel facteur sanitaire grave a contribué ces dernières années à freiner l’espérance de vie aux États-Unis (~77,5 ans) ?",
+      "options": [
+        "Le paludisme tropical",
+        "La crise des opioïdes (fentanyl) et le coût inégal d’accès aux soins",
+        "Le manque de production alimentaire",
+        "L’absence totale d’hôpitaux modernes"
+      ],
+      "correctIndex": 1,
+      "explanation": "La crise des overdoses aux opioïdes de synthèse (fentanyl), s’ajoutant aux inégalités d’accès aux soins et aux violences par armes à feu, pèse sur l’espérance de vie américaine."
     }
   ],
   "fiche_memo": [
-    "Les États-Unis forment une hyperpuissance globale reposant sur le dollar, l'innovation technologique et l'autonomie énergétique.",
-    "L'agrobusiness américain est le premier exportateur mondial grâce à une productivité intensive et un soutien étatique fort.",
-    "Les GAFAM incarnent la suprématie des firmes multinationales américaines dans l'économie de la connaissance.",
-    "Le modèle américain souffre de vulnérabilités internes majeures : creusement des inégalités sociales et paupérisation de classes moyennes.",
-    "Le double déficit (budgétaire et commercial) fragilise la stabilité macroéconomique à long terme.",
-    "La rivalité croissante avec la Chine redéfinit les équilibres de la mondialisation actuelle."
+    "Première économie mondiale : PIB ~28 500 milliards de dollars (~26 % du PIB mondial pour 4,2 % de la population), croissance résiliente et marché intérieur solvable.",
+    "Piliers financiers et monétaires : Wall Street (> 45 % de la capitalisation boursière mondiale), statut du dollar (~58 % des réserves mondiales, « privilège exorbitant ») et extraterritorialité du droit.",
+    "Leadership technologique et État-stratège : R&D (~3,5 % du PIB), universités d’élite, GAFAM, Nvidia et IA ; soutien fédéral massif via le complexe militaro-industriel, le CHIPS Act (2022) et l’IRA (2022).",
+    "Performance des trois secteurs : agrobusiness (1er exportateur mondial, Bourse de Chicago), industrie de pointe et 1er producteur d’hydrocarbures (schiste), tertiaire dominant (~78 % du PIB : finance, cloud, soft power).",
+    "Fragilités macroéconomiques : déficits jumeaux (déficit commercial biens > 1 000 Mds $/an et déficit budgétaire ~6 % du PIB) et dette publique fédérale dépassant 35 000 milliards de dollars (> 120 % du PIB).",
+    "Fractures internes : fortes inégalités sociales (Gini ~0,41), coût élevé de la santé et des universités, crise des opioïdes, vieillissement des infrastructures physiques et forte empreinte carbone.",
+    "Défi multipolaire : rivalité commerciale et technologique frontale avec la Chine, tentatives progressives de dédollarisation des BRICS+, retour du protectionnisme américain, mais maintien d’une avance absolue décisive."
   ],
   "lexique": [
     {
-      "terme": "Hyperpuissance",
-      "definition": "Puissance qui domine l'ensemble des dimensions de la puissance mondiale : militaire, économique, technologique et culturelle."
+      "terme": "Privilège exorbitant",
+      "definition": "Avantage monétaire et financier des États-Unis liés au statut du dollar comme principale monnaie internationale de réserve et d’échange, leur permettant de financer leurs déficits dans leur propre devise."
     },
     {
-      "terme": "Agrobusiness",
-      "definition": "Ensemble des activités industrielles et commerciales liées à l'agriculture productiviste et transformatrice."
+      "terme": "Extraterritorialité du droit",
+      "definition": "Pratique par laquelle les États-Unis appliquent leurs lois et sanctions financières hors de leur territoire à toute entreprise étrangère utilisant le dollar ou des technologies américaines."
     },
     {
       "terme": "GAFAM",
-      "definition": "Acronyme désignant les géants du numérique : Google, Apple, Facebook, Amazon et Microsoft."
+      "definition": "Acronyme désignant cinq géants américains du numérique (Google/Alphabet, Apple, Facebook/Meta, Amazon, Microsoft), rejoints aujourd’hui dans le peloton de tête par Nvidia et Tesla."
     },
     {
-      "terme": "Privilège exorbitant",
-      "definition": "Expression qualifiant les avantages économiques et financiers dont bénéficient les États-Unis grâce au statut international du dollar."
+      "terme": "Agrobusiness",
+      "definition": "Système agricole hautement capitalistique, mécanisé et intégré en amont (chimie, OGM, finance) et en aval (transformation, négoce mondial) assurant la puissance agroalimentaire américaine."
     },
     {
-      "terme": "Fracking",
-      "definition": "Technique de fracturation hydraulique utilisée pour extraire le gaz et le pétrole de schiste."
+      "terme": "Complexe militaro-industriel",
+      "definition": "Alliance étroite entre l’État fédéral (Pentagone), l’armée, les centres de recherche et les grandes entreprises d’armement et d’aéronautique, moteur majeur de l’innovation américaine."
     },
     {
-      "terme": "Double déficit",
-      "definition": "Situation macroéconomique combinant un déficit budgétaire de l'État et un déficit de la balance commerciale."
+      "terme": "Déficits jumeaux",
+      "definition": "Coexistence structurelle d’un déficit budgétaire public et d’un déficit de la balance commerciale extérieure."
+    },
+    {
+      "terme": "Soft power",
+      "definition": "Capacité d’un État à exercer une influence internationale par l’attractivité de sa culture, de son modèle économique, de ses médias et de ses universités (théorisé par Joseph Nye)."
+    },
+    {
+      "terme": "CHIPS and Science Act",
+      "definition": "Loi fédérale américaine de 2022 mobilisant plus de 52 milliards de dollars pour relocaliser la production de semi-conducteurs aux États-Unis et contrer la concurrence chinoise."
+    },
+    {
+      "terme": "Inflation Reduction Act (IRA)",
+      "definition": "Grand plan fédéral américain de 2022 (~370 milliards de dollars) subventionnant massivement les énergies propres, les batteries et les véhicules électriques fabriqués en Amérique du Nord."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Monnaie",
+      "front": "Qu’appelle-t-on le « privilège exorbitant » du dollar américain ?",
+      "back": "Le fait que le dollar soit la 1re monnaie de réserve mondiale (~58 %), permettant aux États-Unis de s’endetter dans leur propre devise et d’imposer l’extraterritorialité de leur droit."
+    },
+    {
+      "tag": "Industrie",
+      "front": "Que montrent les lois CHIPS Act et Inflation Reduction Act (2022) sur le modèle américain ?",
+      "back": "Elles prouvent le retour assumé d’un État-stratège protectionniste qui subventionne massivement les semi-conducteurs (52 Mds $) et les technologies vertes (370 Mds $) face à la Chine."
+    },
+    {
+      "tag": "Secteurs",
+      "front": "Comment se répartit schématiquement le PIB américain entre les trois secteurs économiques ?",
+      "back": "Primaire ~1 % (mais 1er exportateur mondial d’agrobusiness), Secondaire ~18 % (2e industrie mondiale, haute technologie et schiste), Tertiaire ~78-80 % (finance, numérique, cloud, services)."
+    },
+    {
+      "tag": "Fragilités",
+      "front": "Quels sont les deux chiffres majeurs qui illustrent les déséquilibres macroéconomiques des États-Unis ?",
+      "back": "Une dette publique fédérale supérieure à 35 000 milliards de dollars (> 120 % du PIB) et un déficit commercial sur les marchandises dépassant 1 000 milliards de dollars par an."
+    },
+    {
+      "tag": "Société",
+      "front": "Pourquoi l’espérance de vie aux États-Unis (~77,5 ans) est-elle inférieure à celle de l’Europe occidentale ?",
+      "back": "À cause des fortes inégalités d’accès aux soins malgré des dépenses de santé records (~17 % du PIB), de la crise des opioïdes (fentanyl), de l’obésité et des violences par armes à feu."
+    },
+    {
+      "tag": "Géopolitique",
+      "front": "Les États-Unis sont-ils en déclin absolu ou en déclin relatif face à la Chine ?",
+      "back": "En déclin relatif (leur part du PIB mondial recule face à l’Asie), mais ils gardent une avance absolue décisive sur le dollar, Wall Street, l’IA, le cloud, l’énergie et la puissance militaire."
     }
   ],
   "metadata_future": {
     "wolof_pret": false
-  },
-  "partie": "Programme officiel",
-  "resume_court": "Étude approfondie de la puissance multidimensionnelle des États-Unis et de ses fragilités structurelles face aux défis du XXIe siècle."
+  }
 }

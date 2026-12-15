@@ -6,66 +6,141 @@
   "numero_chapitre": 10,
   "titre_chapitre": "Le modèle économique japonais : puissance et défis",
   "duree_heures": 4,
+  "partie": "Partie IV — L’Asie-Pacifique",
+  "resume_court": "Archipel exigu, montagneux, dépourvu de matières premières et exposé aux séismes, le Japon a surmonté ses contraintes naturelles pour bâtir l’une des premières puissances industrielles, technologiques et financières de la planète autour de la mégalopole Tokyo-Osaka. Aujourd’hui quatrième économie mondiale, le modèle nippon affronte toutefois des défis majeurs : vieillissement démographique extrême, dette publique record, dépendance énergétique et concurrence chinoise et sud-coréenne.",
   "objectifs_pedagogiques": [
-    "Expliquer comment le Japon a surmonte l'exiguite montagnarde, les seismes et le manque de matieres premieres",
-    "Caracteriser le modele japonais (megalopole Tokyo-Osaka, keiretsu, robotique, kaizen)",
-    "Analyser les difficultes actuelles (vieillissement demographique, dette, concurrence chinoise et coreenne)"
+    "Expliquer comment la société japonaise a transformé de lourdes contraintes naturelles (insularité, relief montagneux, risques sismiques, pauvreté en matières premières) en moteurs d’organisation et d’innovation.",
+    "Caractériser les piliers du modèle économique japonais : État stratège, keiretsu, toyotisme (kaizen, juste-à-temps), haute technologie, robotique et soft power.",
+    "Décrire l’organisation spatiale dissymétrique de l’archipel dominée par la mégalopole japonaise (axe Tokyo-Nagoya-Osaka-Fukuoka) et ses interfaces maritimes (terre-pleins industriels).",
+    "Analyser les difficultés structurelles contemporaines du Japon (vieillissement et déclin démographique, dette publique > 250 % du PIB, concurrence régionale, enjeux énergétiques après Fukushima)."
   ],
   "prerequis": [
-    "Notions de base sur la puissance economique mondiale",
-    "Comprehension des mecanismes de l'industrialisation",
-    "Connaissance des dynamiques de la mondialisation"
+    "Connaissance de la place du Japon comme pays pionnier du « vol d’oies sauvages » en Asie-Pacifique.",
+    "Notions de mégalopole, de littoralisation, de dette publique et de vieillissement démographique.",
+    "Repères sur la mondialisation industrielle et financière."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Quelle proportion approximative du territoire japonais est occupée par des montagnes ?",
+      "options": [
+        "Environ 20 %",
+        "Environ 45 %",
+        "Plus de 70 %",
+        "Environ 95 %"
+      ],
+      "correctIndex": 2,
+      "explanation": "Plus de 70 % (près de 73 %) de l’archipel japonais est montagneux, ce qui concentre la population et les activités sur d’étroites plaines littorales."
+    },
+    {
+      "question": "Comment appelle-t-on la méthode japonaise d’amélioration continue et de production en flux tendus développée par Toyota ?",
+      "options": [
+        "Le fordisme",
+        "Le toyotisme (associé au kaizen)",
+        "Le taylorisme rigide",
+        "Le colbertisme"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le toyotisme (juste-à-temps, zéro stock, zéro défaut) et le kaizen (amélioration continue impliquant les salariés) ont révolutionné l’industrie mondiale."
+    },
+    {
+      "question": "Quel défi démographique majeur touche directement le Japon aujourd’hui ?",
+      "options": [
+        "Une explosion de la natalité",
+        "Un vieillissement extrême et une baisse continue de la population totale",
+        "Une immigration massive incontrôlée",
+        "Une espérance de vie inférieure à 65 ans"
+      ],
+      "correctIndex": 1,
+      "explanation": "Avec près de 30 % de personnes âgées de 65 ans et plus et une fécondité autour de 1,2 enfant/femme, le Japon perd plusieurs centaines de milliers d’habitants chaque année."
+    }
   ],
   "sections": [
     {
-      "titre": "1. Le triomphe de l'organisation sur les contraintes naturelles et geographiques",
+      "titre": "1. Surmonter des contraintes naturelles extrêmes par l’aménagement et l’ouverture maritime",
       "explication_complete": [
-        "Le territoire japonais presente des defis majeurs caracterises par l'insularite, l'exiguite et le relief montagneux. Avec pres de 70 pour cent de terres montagneuses, les surfaces cultivables et constructibles sont extremement limitees. De plus, l'archipel se situe sur la ceinture de feu du Pacifique, l'exposant en permanence aux seismes, tsunamis et eruptions volcaniques.",
-        "Malgré ces handicaps structurels majeurs, le Japon a developpe une organisation spatiale et economique hautement performante. La population et les activites se concentrent principalement sur d'etroites plaines littorales, formant la megalopole japonaise, notamment l'axe Tokyo-Osaka.",
-        "Le manque chronique de matieres premieres sur le sol national a pousse l'economie japonaise a adopter une strategie axée sur l'importation de matieres premieres brutes, leur transformation a haute valeur ajoutee et l'exportation de produits industriels et technologiques. Cette adaptation permanente illustre la capacite de resilience de la societe nippone."
+        "Le Japon présente l’un des milieux naturels les plus contraignants parmi les grandes puissances mondiales. Composé de plus de 6 800 îles — dont quatre principales : Hokkaido, Honshu, Shikoku et Kyushu — pour une superficie totale de 377 975 km², l’archipel est montagneux à plus de 70 %. Les plaines littorales (plaine du Kanto autour de Tokyo, plaine du Kansai autour d’Osaka, plaine de Nobi autour de Nagoya) sont étroites et surpeuplées, portant les densités utiles à des niveaux parmi les plus élevés du monde (plus de 1 000 habitants au km² habitable pour une population d’environ 124 millions d’habitants).",
+        "Situé à la convergence de quatre plaques tectoniques sur la « ceinture de feu du Pacifique », le Japon est constamment menacé par les séismes, les éruptions volcaniques, les tsunamis (comme la catastrophe de Tohoku et de la centrale nucléaire de Fukushima le 11 mars 2011) et les typhons. À ces aléas majeurs s’ajoute une quasi-absence de ressources naturelles et énergétiques : le Japon importe près de 90 % de son énergie primaire et la quasi-totalité de ses minerais métalliques (fer, cuivre, bauxite) et hydrocarbures, tout en ne produisant qu’environ 38 % de ses besoins alimentaires en calories.",
+        "Loin de subir ces handicaps, la société japonaise les a transformés en leviers d’ingéniosité et de discipline collective. Pour pallier le manque d’espace, les Japonais ont massivement gagné des terres sur la mer en construisant d’immenses terre-pleins industriels et portuaires (polders) dans les baies de Tokyo, d’Osaka et d’Ise, accueillant des complexes sidérurgiques, pétrochimiques, des terminaux à conteneurs et même des aéroports internationaux sur îles artificielles (aéroport du Kansai à Osaka). L’urbanisme vertical et souterrain ainsi que les normes parasismiques les plus avancées au monde témoignent de cette maîtrise technique remarquable.",
+        "L’absence de matières premières a conduit le Japon à bâtir une économie de transformation tournée vers la mer : importer des matières premières brutes par navires géants, les transformer dans des ports-usines (ZIP) en produits industriels à très haute valeur ajoutée, puis réexporter ces biens manufacturés vers le reste du monde. Cette stratégie a façonné une organisation territoriale profondément dissymétrique : d’un côté, le « Japon de l’endroit » (façade Pacifique), hyper-urbanisé et connecté au monde ; de l’autre, le « Japon de l’envers » (façade de la mer du Japon et île d’Hokkaido), plus rural, montagneux, enneigé et en déclin démographique."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "La contrainte geographique comme moteur d'innovation",
-          "contenu": "L'exiguite spatiale et l'insecurite sismique imposent une rigueur architecturale, une urbanisation verticale et souterraine ainsi qu'une optimisation extreme de chaque metre carre."
+          "titre": "La mégalopole japonaise (axe du Tokaido)",
+          "contenu": "S’étirant sur environ 1 200 km de Tokyo à Fukuoka en passant par Yokohama, Nagoya, Kyoto, Osaka et Kobe, la mégalopole japonaise concentre plus de 80 % de la population et près de 85 % du PIB du pays. Elle est soudée par le réseau de trains à grande vitesse Shinkansen (inauguré dès 1964)."
         },
         {
           "type": "METHODE",
-          "titre": "Analyser une contrainte naturelle en geographie",
-          "contenu": "Il convient de suivre une demarche en trois etapes : identifier la contrainte physique (relief, climat, risque), mesurer son impact direct sur les amenagements humains, et enfin demontrer la reponse technique ou economique apportee par la societe."
+          "titre": "Transformer une contrainte en atout : l’argumentaire BAC",
+          "contenu": "Au BAC, évitez le déterminisme géographique (« le Japon est riche malgré la nature »). Montrez plutôt comment chaque contrainte a suscité une réponse adaptée : manque de place -> polders et miniaturisation électronique ; absence de matières premières -> industrie de haute valeur ajoutée et économies d’énergie ; séismes -> génie parasismique."
         }
       ],
       "formules": []
     },
     {
-      "titre": "2. Les piliers du modele economique et industriel japonais",
+      "titre": "2. Les piliers historiques et contemporains du modèle économique japonais",
       "explication_complete": [
-        "Le modele economique du Japon repose sur des structures originales et des methodes de management uniques au monde. Les keiretsu, puissants conglomerats financiers et industriels successeurs des anciens zaibatsu, assurent une synergie etroite entre banques, societes de commerce et entreprises de production.",
-        "A l'echelle microeconomique, l'organisation du travail est marquee par le systeme du kaizen (amelioration continue) et la methode du juste-a-temps. Ces pratiques visent l'excellence operationnelle, la reduction drastique des gaspillages et une qualite totale reconnue a l'echelle mondiale.",
-        "L'industrie japonaise s'appuie egalement sur une avancee technologique considerable, particulierement dans la robotique industrielle, l'automobile et l'electronique de pointe, consolidant ainsi sa position de grande puissance economique."
+        "Le décollage fulgurant du Japon après 1945 (« miracle japonais ») et son maintien parmi les géants économiques reposent sur une alliance étroite entre l’État, les entreprises et le système financier. L’État stratège, incarné par le célèbre ministère de l’Industrie (le MITI, devenu METI en 2001), a orienté la reconstruction et les grandes mutations industrielles en ciblant des filières d’avenir, en soutenant la recherche publique-privée et en protégeant initialement le marché intérieur. Le tissu productif s’est structuré autour des keiretsu, vastes réseaux d’entreprises liées par des participations croisées autour d’une banque centrale et d’une maison de commerce international (sogo shosha), tels que Mitsubishi, Mitsui ou Sumitomo.",
+        "Le Japon a également inventé une nouvelle organisation du travail industriel, le toyotisme (ou ohnisme), qui a supplanté le fordisme dans de nombreux secteurs. Fondé sur le principe des « cinq zéros » (zéro stock, zéro délai, zéro défaut, zéro panne, zéro papier), la production en « juste-à-temps » (kanban) et la démarche d’amélioration continue (kaizen) impliquant les ouvriers, ce système a permis d’atteindre une qualité et une fiabilité mondialement reconnues. Longtemps complété par l’emploi à vie et le salaire à l’ancienneté dans les grandes firmes, il a favorisé la loyauté des salariés et l’accumulation rapide de savoir-faire.",
+        "Aujourd’hui encore, le Japon (4e économie mondiale avec un PIB nominal d’environ 4 000 à 4 200 milliards de dollars, récemment dépassé par l’Allemagne en raison de la dépréciation du yen) demeure une superpuissance technologique et industrielle incontournable. Il consacre environ 3,3 à 3,4 % de son PIB à la R&D (l’un des taux les plus élevés au monde) et figure dans le trio de tête mondial pour les dépôts de brevets. Ses firmes transnationales dominent des segments stratégiques : l’automobile (Toyota, premier constructeur mondial, Honda, Nissan), la robotique industrielle (Fanuc, Yaskawa, qui assurent près de la moitié de la production mondiale de robots industriels), l’optique (Canon, Nikon), l’électronique de précision, les matériaux avancés (fibre de carbone, composants essentiels pour les semi-conducteurs) et les consoles de jeux (Sony, Nintendo).",
+        "À cette puissance productive s’ajoutent une puissance financière colossale et un rayonnement culturel mondial (soft power). Grâce à des décennies d’excédents courants et à l’épargne abondante de ses ménages, le Japon est depuis plus de trente ans le premier créancier net de la planète : ses banques, fonds de pension et entreprises détiennent d’immenses actifs à l’étranger (bons du Trésor américain, usines en Asie du Sud-Est, en Amérique du Nord et en Europe). La Bourse de Tokyo compte parmi les plus importantes du monde et le yen reste une grande devise refuge. Enfin, la culture populaire japonaise (« Cool Japan » : mangas, animes, jeux vidéo, gastronomie, design) attire un tourisme international record (plus de 30 millions de visiteurs par an)."
       ],
       "encadres": [
         {
           "type": "EXEMPLE_RESOLU",
-          "titre": "Le fonctionnement du systeme kaizen",
-          "contenu": "Dans une usine automobile, chaque employe, de l'ouvrier au cadre, est incite a proposer de petites ameliorations quotidiennes pour fluidifier la chaine de montage, reduire les defauts et ameliorer la securite."
+          "titre": "Toyota et Fanuc : deux symboles de la puissance industrielle nippone",
+          "contenu": "Toyota demeure le premier constructeur automobile mondial en volume grâce à sa maîtrise des motorisations hybrides et à sa production mondiale délocalisée. Fanuc, leader mondial de la robotique industrielle, illustre la réponse technologique du Japon au manque de main-d’œuvre.",
+          "conclusion": "Même concurrencé dans l’électronique grand public, le Japon reste indispensable dans les biens d’équipement et composants de très haute précision."
+        },
+        {
+          "type": "REGLE",
+          "titre": "Une puissance de plus en plus « hors-sol » (investissements à l’étranger)",
+          "contenu": "Depuis les années 1980, les firmes japonaises produisent une grande partie de leurs biens hors de l’archipel (en ASEAN, en Chine, aux USA et en Europe). Le Japon tire ainsi des revenus considérables non seulement de ses exportations, mais surtout de ses investissements directs à l’étranger."
         }
       ],
       "formules": []
     },
     {
-      "titre": "3. Les defis contemporains et les incertitudes de la puissance nippone",
+      "titre": "3. Des fragilités internes préoccupantes : vieillissement, dette publique et stagnation",
       "explication_complete": [
-        "Aujourd'hui, le Japon fait face a des defis structurels sans precedent qui menacent sa perennite economique. Le vieillissement demographique rapide et la baisse de la fecondite entrainent une diminution de la population active et une hausse des depenses sociales liees a la dependance des personnes agees.",
-        "Sur le plan macroeconomique, l'archipel supporte une dette publique colossale, depassant deux cents pour cent de son produit interieur brut, bien que financee principalement par l'epargne interne.",
-        "Enfin, la concurrence regionale exercee par la Chine et la Coree du Sud dans les secteurs technologiques et industriels grignote les parts de marche historiques des entreprises japonaises, obligeant le pays a se reinventer."
+        "Malgré sa richesse et sa stabilité sociale, le Japon traverse depuis l’éclatement de sa bulle spéculative immobilière et boursière en 1990 une longue période de croissance molle et de déflation, souvent qualifiée de « décennies perdues ». Le produit intérieur brut nominal japonais en dollars a stagné tandis que la Chine le dépassait en 2010 pour la deuxième place mondiale, puis que l’Allemagne le devançait légèrement en 2023-2024 pour la troisième place, sous l’effet conjugué d’une faible croissance et de la chute du yen.",
+        "Le défi le plus existentiel du Japon est son vieillissement démographique sans précédent dans l’histoire humaine. L’archipel cumule l’une des espérances de vie les plus longues au monde (environ 84,5 ans) et une fécondité très basse (environ 1,20 enfant par femme). Près de 30 % de la population a déjà 65 ans ou plus, et la population totale, passée sous les 124 millions d’habitants, diminue de 700 000 à 800 000 personnes chaque année. Ce déclin vide les campagnes et les petites villes (phénomène des millions de maisons abandonnées, les akiya), provoque des pénuries aiguës de main-d’œuvre dans la construction, le commerce, les transports et les soins aux personnes âgées, et pèse sur la consommation intérieure.",
+        "Face à cette contraction démographique, la société japonaise a longtemps résisté à l’immigration de masse par attachement à son homogénéité culturelle, préférant miser sur la robotisation, le maintien au travail des seniors (un quart des plus de 65 ans travaillent encore) et une plus forte participation des femmes à l’emploi. Toutefois, devant l’ampleur des pénuries, Tokyo assouplit progressivement ses visas de travail pour attirer des travailleurs étrangers (notamment d’Asie du Sud-Est : Vietnam, Indonésie, Philippines).",
+        "Sur le plan financier, le Japon affiche la dette publique la plus élevée de tous les pays développés : elle dépasse 250 % du PIB. Accumulée par des plans de relance budgétaire successifs et par la hausse inexorable des dépenses de retraites et de santé, cette dette reste soutenable uniquement parce qu’elle est détenue à plus de 85 % par des investisseurs japonais (banques, ménages et la Banque du Japon) à des taux d’intérêt historiquement très bas. Cependant, la remontée récente de l’inflation et la faiblesse du yen compliquent la normalisation de la politique monétaire."
       ],
       "encadres": [
         {
           "type": "ATTENTION",
-          "titre": "Ne pas confondre dette exterieure et dette publique japonaise",
-          "contenu": "Bien que la dette publique du Japon soit la plus elevee des pays industrialises en proportion du PIB, elle est detenue a plus de quatre-vingt-dix pour cent par les epargnants et les institutions japonaises elles-memes, ce qui evite un risque immediat de faillite souveraine."
+          "titre": "Comprendre la spécificité de la dette publique japonaise",
+          "contenu": "Avec plus de 250 % du PIB, la dette du Japon ferait craindre une faillite dans un autre pays. Si le Japon évite la crise souveraine, c’est parce que sa dette est libellée en yen et financée majoritairement par l’épargne intérieure japonaise et la Banque du Japon, et non par des créanciers étrangers."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Les conséquences spatiales du déclin démographique",
+          "contenu": "Alors que le Grand Tokyo (environ 37 millions d’habitants) continue de concentrer les jeunes actifs et les sièges sociaux, des centaines de municipalités rurales du « Japon de l’envers » risquent de disparaître d’ici 2050.",
+          "conclusion": "Le vieillissement aggrave la fracture territoriale entre la mégalopole pacifique et les régions périphériques."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "4. Défis énergétiques, concurrence asiatique et repositionnement géopolitique",
+      "explication_complete": [
+        "La catastrophe de Fukushima en mars 2011 a constitué un choc énergétique et économique majeur. Avant 2011, le nucléaire fournissait environ 30 % de l’électricité japonaise. L’arrêt temporaire de l’ensemble du parc nucléaire a contraint le Japon à importer massivement du gaz naturel liquéfié (GNL), du pétrole et du charbon, faisant basculer sa balance commerciale dans le déficit à plusieurs reprises et alourdissant sa facture énergétique. Aujourd’hui, le gouvernement mise sur un redémarrage progressif et sécurisé d’une partie des réacteurs nucléaires, couplé au développement des énergies renouvelables (solaire, éolien offshore) et de l’hydrogène, pour atteindre la neutralité carbone en 2050.",
+        "Sur le terrain industriel et technologique, le Japon subit une concurrence frontale de ses voisins asiatiques qu’il avait autrefois contribué à industrialiser. Dans l’électronique grand public (téléviseurs, smartphones, écrans), les groupes japonais (Sony, Panasonic, Toshiba) ont perdu des parts de marché face aux géants sud-coréens (Samsung, LG) et chinois (Huawei, Xiaomi). Dans l’automobile, bien que Toyota domine le marché hybride, les constructeurs japonais accusent un retard relatif dans la voiture 100 % électrique face à la Chine (BYD) et aux États-Unis (Tesla). De même, le Japon souffre d’un retard dans le numérique grand public (plateformes cloud, intelligence artificielle générative) comparé aux GAFAM américains et aux BATX chinois.",
+        "Enfin, le Japon redéfinit profondément son rôle géopolitique en Asie-Pacifique. Longtemps qualifié de « géant économique et nain politique » en raison de sa Constitution pacifiste de 1947 (article 9 renonçant à la guerre) et de sa dépendance au parapluie militaire américain, Tokyo fait face à la montée en puissance militaire de la Chine (tensions autour des îles Senkaku/Diaoyu et de Taïwan) et aux tirs de missiles nord-coréens. Le Japon a donc décidé de doubler son budget de défense pour atteindre 2 % du PIB d’ici 2027 et renforce ses alliances stratégiques avec les États-Unis, l’Australie et l’Inde (dialogue Quad).",
+        "Parallèlement, le Japon déploie une diplomatie économique active pour sécuriser ses approvisionnements et contrer l’influence des Nouvelles Routes de la Soie chinoises : investissements massifs dans les infrastructures de qualité en Asie du Sud-Est et en Inde, leadership dans les accords commerciaux (CPTPP, RCEP) et partenariat de coopération avec l’Afrique à travers la TICAD (Conférence internationale de Tokyo sur le développement de l’Afrique), dont bénéficie notamment le Sénégal dans les infrastructures portuaires, la formation professionnelle et la santé."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "De l’effacement diplomatique au réarmement stratégique",
+          "contenu": "Face aux tensions en mer de Chine orientale, autour de Taïwan et en Corée du Nord, le Japon sort progressivement de son strict pacifisme d’après-guerre en renforçant ses capacités de défense tout en consolidant son alliance avec les États-Unis."
+        },
+        {
+          "type": "METHODE",
+          "titre": "Nuancer le « déclin » du Japon en conclusion de BAC",
+          "contenu": "Évitez la caricature d’un Japon en déclin irréversible : malgré son recul au 4e rang mondial du PIB et son vieillissement, il reste le 1er créancier net mondial, un leader absolu de la robotique, de l’automobile et des composants de précision, avec un IDH très élevé (0,920) et une remarquable cohésion sociale."
         }
       ],
       "formules": []
@@ -75,147 +150,298 @@
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Caracterisation de l'espace industriel japonais",
-      "enonce": "Definissez le terme de megalopole applique au cas japonais et expliquez son role dans la centralisation economique du pays.",
+      "titre": "Contraintes naturelles et réponses humaines au Japon",
+      "enonce": "Complétez la mise en relation entre les quatre contraintes naturelles majeures du Japon et les solutions techniques ou économiques mises en œuvre par la société japonaise : relief montagneux (> 70 %), risques sismiques et tsunamis, absence de matières premières et d’énergie, exiguïté des plaines littorales.",
       "corrige_etapes": [
-        "Etape 1 : Donner la definition geographique d'une megalopole (vaste region urbanisee regroupant plusieurs grandes metropoles interconnectees).",
-        "Etape 2 : Localiser l'axe majeur au Japon (Tokyo-Kawasaki-Yokohama-Nagoya-Kyoto-Osaka-Kobe).",
-        "Etape 3 : Expliquer l'impact economique de cette concentration spatiale en termes d'infrastructures, d'emplois et de richesse produite."
+        "Relief montagneux (> 70 %) : concentration des populations et des activités sur d’étroites plaines littorales reliées par le Shinkansen et des tunnels/ponts géants ; valorisation forestière des montagnes.",
+        "Risques sismiques et tsunamis : normes de construction parasismiques parmi les plus strictes au monde, systèmes d’alerte précoce, digues anti-tsunami et culture de la prévention dès l’école.",
+        "Absence de matières premières et d’énergie : stratégie d’importation par ports géants, transformation à très haute valeur ajoutée (électronique, robotique, automobile), forte efficacité énergétique et relance prudente du nucléaire et des renouvelables.",
+        "Exiguïté des plaines littorales : poldérisation massive (terre-pleins industriels et portuaires, aéroport du Kansai sur île artificielle), urbanisme vertical et souterrain dans la mégalopole Tokyo-Osaka."
       ],
       "necessite_schema": false
     },
     {
       "numero": 2,
-      "type": "Approfondissement",
-      "titre": "Les defis demographiques et leurs consequences economiques",
-      "enonce": "A partir de l'exemple du Japon, analysez les consequences du vieillissement de la population sur la croissance economique et proposez des pistes de solution que l'Etat pourrait envisager.",
+      "type": "Application",
+      "titre": "Expliquer les notions clés du modèle japonais",
+      "enonce": "Définissez avec précision les quatre notions suivantes : mégalopole japonaise (axe du Tokaido), keiretsu, toyotisme / kaizen, soft power japonais (« Cool Japan »).",
       "corrige_etapes": [
-        "Etape 1 : Presenter la situation demographique du Japon (baisse de la natalite, augmentation de l'esperance de vie, contraction de la population active).",
-        "Etape 2 : Analyser les consequences economiques (penurie de main-d'œuvre, baisse potentielle du PIB, pression fiscale accrue pour financer les retraites et la sante).",
-        "Etape 3 : Discuter des solutions envisageables (recours a la robotisation intensive, ouverture controversee a l'immigration de travail, politique active de soutien a la natalite)."
+        "Mégalopole japonaise (axe du Tokaido) : vaste conurbation urbaine et industrielle de 1 200 km allant de Tokyo à Fukuoka (via Nagoya, Osaka, Kobe), concentrant plus de 80 % de la population et près de 85 % du PIB nippon.",
+        "Keiretsu : grand conglomérat japonais regroupant autour d’une banque et d’une maison de commerce (sogo shosha) un réseau d’entreprises industrielles liées par des participations croisées (ex. Mitsubishi, Mitsui).",
+        "Toyotisme et kaizen : modèle d’organisation industrielle basé sur la production en juste-à-temps (« 5 zéros » : zéro stock, zéro délai, zéro défaut, zéro panne, zéro papier) et l’amélioration continue (kaizen) impliquant les salariés.",
+        "Soft power japonais (« Cool Japan ») : influence culturelle et attractive du Japon dans le monde à travers les mangas, l’animation, les jeux vidéo (Nintendo, Sony), la gastronomie, le design et le tourisme."
       ],
       "necessite_schema": false
     },
     {
       "numero": 3,
-      "type": "Sujet_Examen",
-      "titre": "Dissertation de geographie : Le modele japonais face aux mutations mondiales",
-      "enonce": "Dans une dissertation structuree, vous montrerez comment le Japon a su batir une puissance economique redoutable malgre ses contraintes initiales, avant d'examiner les fragilites qui menacent desormais son statut.",
+      "type": "Approfondissement",
+      "titre": "Pourquoi le vieillissement démographique est-il le défi majeur du Japon ?",
+      "enonce": "Exposez les caractéristiques du vieillissement démographique japonais, ses conséquences économiques et territoriales, puis les solutions expérimentées par Tokyo.",
       "corrige_etapes": [
-        "Etape 1 : Rediger une introduction comprenant l'accroche, la definition des termes du sujet, la problematique centree sur la dualite entre puissance batie sur l'organisation et vulnerabilites actuelles, ainsi que l'annonce du plan.",
-        "Etape 2 : Developper la premiere partie sur la construction de la puissance (maitrise des contraintes naturelles, strategies industrielles des keiretsu, innovation technologique et kaizen).",
-        "Etape 3 : Rediger la seconde partie sur les defis contemporains (vieillissement demographique, dette publique, concurrence asiatique accrue).",
-        "Etape 4 : Conclure en resumant les arguments cles et en ouvrant sur la capacite d'adaptation du Japon dans le contexte geopolitique asiatique actuel."
+        "Caractéristiques : espérance de vie record (~84,5 ans) combinée à une très faible fécondité (~1,20 enfant/femme) ; près de 30 % de la population a 65 ans ou plus et le pays perd 700 000 à 800 000 habitants par an.",
+        "Conséquences économiques : pénuries graves de main-d’œuvre, contraction du marché intérieur, explosion des dépenses de retraites et de santé contribuant à une dette publique supérieure à 250 % du PIB.",
+        "Conséquences territoriales : désertification rapide des campagnes et du « Japon de l’envers » (millions de logements vacants, les akiya), accentuant la polarisation autour du Grand Tokyo.",
+        "Solutions mises en œuvre : investissement massif dans la robotique industrielle et les robots d’assistance, maintien en activité des seniors, amélioration de l’emploi féminin et ouverture progressive et ciblée à l’immigration de travail asiatique."
       ],
       "necessite_schema": false
     },
     {
       "numero": 4,
-      "type": "Application",
-      "titre": "Comparaison economique regionale",
-      "enonce": "Comparez succinctement la strategie d'insertion dans la mondialisation du Japon avec celle d'un pays emergent d'Afrique de l'Ouest comme le Senegal.",
+      "type": "Approfondissement",
+      "titre": "Le Japon face à la montée en puissance de la Chine et de la Corée du Sud",
+      "enonce": "Montrez comment la concurrence de ses voisins d’Asie orientale transforme les spécialisations économiques et les choix géopolitiques du Japon.",
       "corrige_etapes": [
-        "Etape 1 : Identifier la nature de l'economie japonaise (economie de produits manufactures a haute valeur ajoutee, forte exportation technologique).",
-        "Etape 2 : Rappeler les caracteristiques de l'economie senegalaise (economie en transition, importance du secteur primaire, developpement des services et des infrastructures dans le cadre du Plan Senegal Emergent).",
-        "Etape 3 : Mettre en evidence la difference de niveau de developpement industriel et technologique tout en soulignant les defis communs de l'insertion internationale."
+        "Concurrence industrielle et commerciale : la Corée du Sud (Samsung, Hyundai) et la Chine (Huawei, BYD) ont ravi au Japon de larges parts de marché dans l’électronique grand public, la construction navale et désormais la voiture électrique.",
+        "Stratégie de repositionnement industriel : le Japon se concentre sur des maillons irremplaçables en amont des chaînes de valeur (robotique industrielle avec Fanuc, machines-outils de précision, matériaux et équipements pour la fabrication des semi-conducteurs, hybrides chez Toyota) et sur ses revenus d’investissements à l’étranger.",
+        "Repositionnement géopolitique : face à l’affirmation militaire chinoise (îles Senkaku, Taïwan) et à la menace nord-coréenne, le Japon augmente son budget de défense (objectif 2 % du PIB) et renforce le dialogue Quad (USA, Japon, Inde, Australie).",
+        "Diplomatie économique : Tokyo diversifie ses chaînes de production hors de Chine vers l’ASEAN et l’Inde et promeut des partenariats de développement (TICAD en Afrique)."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "Dissertation type BAC Sénégal : Le modèle économique japonais est-il en déclin ou en mutation ?",
+      "enonce": "Sujet de dissertation (BAC L/S Sénégal) : « Le Japon : une grande puissance économique mondiale confrontée à de redoutables défis. » Traitez ce sujet dans une dissertation structurée.",
+      "corrige_etapes": [
+        "PROBLÉMATIQUE : Comment le Japon, après avoir bâti l’un des modèles économiques les plus performants du monde malgré des contraintes naturelles extrêmes, parvient-il à maintenir son rang de grande puissance face au vieillissement démographique, à l’endettement et à la concurrence asiatique ?",
+        "INTRODUCTION RÉDIGÉE : Archipel montagneux, dépourvu de ressources naturelles et exposé aux séismes et aux tsunamis, le Japon a réalisé au lendemain de 1945 l’un des redressements économiques les plus spectaculaires de l’histoire contemporaine. Pays pionnier de l’émergence asiatique, il demeure aujourd’hui la quatrième puissance économique mondiale, un géant technologique et le premier créancier net de la planète. Pourtant, depuis les années 1990, la croissance molle, le vieillissement démographique extrême, la dette publique record, la crise énergétique post-Fukushima et l’essor fulgurant de la Chine interrogent la pérennité du modèle nippon. Dès lors, le Japon est-il une puissance en déclin ou un modèle en cours d’adaptation ? Nous rappellerons d’abord les fondements de la puissance économique japonaise et sa maîtrise spatiale, avant d’analyser ses fragilités internes majeures, puis les défis extérieurs et les stratégies de rebond du pays.",
+        "I. UN MODÈLE ÉCONOMIQUE ET SPATIAL D’UNE PUISSANCE REMARQUABLE — A. La maîtrise d’un milieu contraignant : réponse aux 70 % de montagnes et au manque de matières premières par la poldérisation, les ports-usines et la mégalopole Tokyo-Osaka (80 % de la population, 85 % du PIB, Shinkansen). B. Des piliers productifs, financiers et culturels toujours solides : héritage de l’État stratège (METI), des keiretsu et du toyotisme (kaizen), effort de R&D ~3,3 % du PIB, leadership dans l’automobile (Toyota), la robotique (Fanuc) et les composants de précision, 1er créancier net mondial et rayonnement du soft power (« Cool Japan »). Transition : Toutefois, ce modèle performant est aujourd’hui miné par de profonds blocages internes.",
+        "II. DE LOURDES FRAGILITÉS INTERNES : DÉMOGRAPHIE, DETTE ET ÉNERGIE — A. Le choc démographique et territorial : fécondité (~1,20) et espérance de vie record (~84,5 ans) entraînant près de 30 % de plus de 65 ans, une baisse de 700 000 à 800 000 habitants/an, des pénuries de main-d’œuvre et la désertification du « Japon de l’envers » (akiya). B. Les vulnérabilités financières et énergétiques : croissance faible depuis 1990, dette publique > 250 % du PIB (soutenue par l’épargne nationale mais contraignante), chute du yen et dépendance accrue aux importations d’hydrocarbures depuis l’arrêt nucléaire consécutif à Fukushima (2011). Transition : Ces fragilités domestiques sont aggravées par un environnement régional profondément transformé.",
+        "III. CONCURRENCE ASIATIQUE, MUTATIONS GÉOPOLITIQUES ET STRATÉGIES D’ADAPTATION — A. Une concurrence régionale accrue : recul dans l’électronique grand public face à la Corée du Sud et à la Chine, retard relatif dans la voiture 100 % électrique et le numérique grand public. B. Les réponses nippones pour rester une puissance clé : hyper-spécialisation dans les technologies critiques (robotique, équipements de semi-conducteurs), internationalisation productive (revenus des IDE), ouverture ciblée à l’immigration asiatique, relance énergétique (nucléaire + renouvelables + hydrogène) et affirmation géopolitique (budget défense à 2 % du PIB, Quad, diplomatie économique TICAD en Afrique).",
+        "CONCLUSION RÉDIGÉE : En somme, le Japon incarne moins une puissance en déclin qu’une puissance mature confrontée avant les autres aux défis du XXIe siècle, au premier rang desquels le vieillissement démographique et la transition énergétique. Si la concurrence chinoise et sud-coréenne ainsi que la dette publique réduisent ses marges de manœuvre, le Japon conserve des atouts structurels exceptionnels : capital financier mondial, excellence technologique dans la robotique et les composants critiques, cohésion sociale et rayonnement culturel. Par ses réponses — robotisation, sobriété énergétique, investissements mondiaux —, l’archipel fait figure de laboratoire pour l’ensemble des pays développés, notamment européens, confrontés aux mêmes mutations démographiques."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Commentaire de document statistique type BAC Sénégal : Le défi démographique et économique du Japon",
+      "enonce": "Document : Évolution de quelques indicateurs démographiques et économiques du Japon (1990-2024, ordres de grandeur Banque mondiale / FMI / Bureau des statistiques du Japon).\n- 1990 : Population 123,5 M | Part des 65 ans et + : 12,1 % | PIB nominal : 3 130 Md$ | Dette publique (% PIB) : 67 %\n- 2005 : Population 127,8 M | Part des 65 ans et + : 20,2 % | PIB nominal : 4 760 Md$ | Dette publique (% PIB) : 175 %\n- 2015 : Population 127,1 M | Part des 65 ans et + : 26,6 % | PIB nominal : 4 445 Md$ | Dette publique (% PIB) : 228 %\n- 2024 : Population 123,8 M | Part des 65 ans et + : 29,3 % | PIB nominal : 4 070 Md$ | Dette publique (% PIB) : 255 %\n\nConsignes : 1) Présentez le document et dégagez les deux grandes tendances qui s’en dégagent. 2) Calculez l’évolution en pourcentage de la population japonaise entre 2005 et 2024, ainsi que l’augmentation en points de pourcentage de la part des 65 ans et plus entre 1990 et 2024. 3) Expliquez les liens entre le vieillissement démographique, la stagnation du PIB nominal et l’envolée de la dette publique, puis indiquez comment le Japon tente d’y répondre.",
+      "corrige_etapes": [
+        "1. Présentation et tendances générales : Tableau chronologique (1990-2024) issu des données de la Banque mondiale, du FMI et du Bureau des statistiques du Japon. Deux grandes tendances ressortent : d’une part, un retournement et un vieillissement démographique spectaculaires après le pic de population de 2005-2010 ; d’autre part, une stagnation du PIB nominal en dollars accompagnée d’une explosion de la dette publique.",
+        "2. Calculs précis : Évolution de la population entre 2005 et 2024 = ((123,8 - 127,8) / 127,8) × 100 = (-4,0 / 127,8) × 100 ≈ -3,13 % (perte de 4 millions d’habitants en moins de vingt ans). Hausse de la part des 65 ans et plus entre 1990 et 2024 = 29,3 - 12,1 = +17,2 points de pourcentage (elle a plus que doublé en 34 ans pour approcher un tiers de la population).",
+        "3. Explication des liens structurels : Le vieillissement rapide contracte la population en âge de travailler et freine la consommation intérieure, expliquant en partie la faiblesse de la croissance du PIB (aggravée en dollars par la dépréciation du yen). Parallèlement, la multiplication des retraités fait bondir les dépenses de pensions et de santé, tandis que l’État multiplie les plans de relance pour lutter contre la déflation : la dette publique passe ainsi de 67 % du PIB en 1990 à 255 % en 2024.",
+        "4. Réponses japonaises et nuances : Malgré cette dette record (soutenue par l’épargne intérieure), le Japon réagit par la robotisation massive, le travail prolongé des seniors, l’ouverture progressive à des travailleurs étrangers asiatiques et la valorisation de ses investissements à l’étranger qui en font le 1er créancier net mondial."
       ],
       "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "Quel terme designe les puissants conglomerats financiers et industriels japonais ?",
+      "question": "Quelles sont les quatre îles principales qui composent l’archipel japonais ?",
       "options": [
-        "Chaebol",
-        "Keiretsu",
-        "Zaibatsu moderne",
-        "Trust"
+        "Honshu, Hokkaido, Kyushu, Shikoku",
+        "Honshu, Java, Sumatra, Kyushu",
+        "Hokkaido, Taïwan, Luzon, Shikoku",
+        "Honshu, Okinawa, Bornéo, Hokkaido"
       ],
-      "correctIndex": 1,
-      "explanation": "Les keiretsu sont les conglomerats d'entreprises et de banques qui structurent l'economie japonaise contemporaine."
+      "correctIndex": 0,
+      "explanation": "L’archipel japonais s’articule autour de quatre grandes îles : Honshu (la plus vaste et la plus peuplée), Hokkaido au nord, Kyushu et Shikoku au sud."
     },
     {
-      "question": "Que signifie le concept de kaizen dans l'industrie japonaise ?",
+      "question": "Quelle part du PIB japonais est concentrée dans la mégalopole Tokyo-Osaka-Fukuoka ?",
       "options": [
-        "La production de masse",
-        "L'amelioration continue",
-        "Le zero stock",
-        "La robotisation totale"
-      ],
-      "correctIndex": 1,
-      "explanation": "Kaizen est une philosophie de management fondee sur des ameliorations quotidiennes et continues portees par l'ensemble du personnel."
-    },
-    {
-      "question": "Quelle contrainte naturelle majeure le Japon affronte-t-il regulierement en raison de sa position geographique ?",
-      "options": [
-        "La secheresse prolongee",
-        "Les seismes et tsunamis",
-        "Les cyclones tropicaux permanents",
-        "L'aridite des sols"
-      ],
-      "correctIndex": 1,
-      "explanation": "Situe sur la ceinture de feu du Pacifique, le Japon est soumis a une forte activite sismique et volcanique."
-    },
-    {
-      "question": "Quel est le principal defi demographique du Japon moderne ?",
-      "options": [
-        "Une croissance demographique galopante",
-        "Un exode rural massif vers l'etranger",
-        "Un vieillissement rapide de la population et une baisse de la natalite",
-        "Une surpopulation insoutenable sur l'ensemble du territoire"
+        "Environ 25 %",
+        "Environ 50 %",
+        "Près de 85 %",
+        "Environ 10 %"
       ],
       "correctIndex": 2,
-      "explanation": "Le Japon connait un declin demographique marque par le vieillissement accelere de sa population et un taux de fecondite tres bas."
+      "explanation": "La mégalopole pacifique concentre plus de 80 % de la population et près de 85 % du PIB du Japon."
     },
     {
-      "question": "Comment qualifie-t-on la grande concentration urbaine et industrielle s'étendant de Tokyo a Osaka ?",
+      "question": "Comment nomme-t-on le réseau de trains à grande vitesse japonais inauguré dès 1964 ?",
       "options": [
-        "Une conurbation mineure",
-        "La megalopole japonaise",
-        "Un desert blanc",
-        "Une megalopole transfrontaliere"
+        "Le TGV",
+        "Le Shinkansen",
+        "L’ICE",
+        "Le Maglev européen"
       ],
       "correctIndex": 1,
-      "explanation": "L'axe Tokyo-Osaka constitue la megalopole japonaise, foyer majeur de concentration humaine et economique."
+      "explanation": "Inauguré pour les Jeux olympiques de Tokyo en 1964 entre Tokyo et Osaka, le Shinkansen est la colonne vertébrale de la mégalopole japonaise."
+    },
+    {
+      "question": "Que désigne l’expression « Japon de l’envers » en géographie ?",
+      "options": [
+        "La baie de Tokyo",
+        "La façade donnant sur la mer du Japon et le nord, moins urbanisés, plus ruraux et en déclin démographique",
+        "Les îles artificielles d’Osaka",
+        "Les usines japonaises implantées aux États-Unis"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le « Japon de l’envers » (côté mer du Japon) s’oppose au « Japon de l’endroit » (façade Pacifique hyper-dynamique)."
+    },
+    {
+      "question": "Quel rôle jouait historiquement le MITI (devenu METI) dans le modèle économique japonais ?",
+      "options": [
+        "C’était la banque privée de Toyota",
+        "C’était le ministère de l’Industrie et du Commerce extérieur pilotant la stratégie industrielle nationale",
+        "C’était le syndicat unique des agriculteurs",
+        "C’était l’organisme chargé de l’immigration"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le MITI a incarné l’État stratège japonais en orientant les investissements et la recherche vers les secteurs porteurs."
+    },
+    {
+      "question": "Dans quel secteur industriel de pointe le Japon (Fanuc, Yaskawa) détient-il près de la moitié de la production mondiale ?",
+      "options": [
+        "Les avions longs-courriers",
+        "La robotique industrielle",
+        "L’extraction pétrolière",
+        "Le textile coton"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le Japon est le leader mondial incontesté de la robotique industrielle, un atout majeur face au manque de main-d’œuvre."
+    },
+    {
+      "question": "Quel est le rang financier particulier occupé par le Japon dans le monde depuis plus de trente ans ?",
+      "options": [
+        "Premier pays endetté envers le FMI",
+        "Premier créancier net mondial (actifs détenus à l’étranger supérieurs aux dettes extérieures)",
+        "Seul pays sans banque centrale",
+        "Premier producteur mondial d’or"
+      ],
+      "correctIndex": 1,
+      "explanation": "Grâce à l’épargne accumulée et aux investissements à l’étranger, le Japon reste le premier créancier net de la planète."
+    },
+    {
+      "question": "À quel niveau se situe approximativement la dette publique du Japon rapportée à son PIB ?",
+      "options": [
+        "Environ 60 % du PIB",
+        "Environ 110 % du PIB",
+        "Plus de 250 % du PIB",
+        "Moins de 30 % du PIB"
+      ],
+      "correctIndex": 2,
+      "explanation": "La dette publique japonaise dépasse 250 % du PIB, record parmi les économies développées, mais elle est détenue en grande majorité par des acteurs nationaux."
+    },
+    {
+      "question": "Quelle catastrophe majeure survenue le 11 mars 2011 a bouleversé la politique énergétique du Japon ?",
+      "options": [
+        "Le séisme de Kobe",
+        "Le séisme, le tsunami de Tohoku et l’accident nucléaire de Fukushima",
+        "L’éruption du mont Fuji",
+        "La crise financière asiatique"
+      ],
+      "correctIndex": 1,
+      "explanation": "L’accident de Fukushima a entraîné l’arrêt du parc nucléaire et une hausse coûteuse des importations de gaz, de pétrole et de charbon."
+    },
+    {
+      "question": "Que signifie le terme « akiya » dans le contexte démographique japonais ?",
+      "options": [
+        "Les robots humanoïdes d’usine",
+        "Les millions de maisons vacantes et abandonnées liées au vieillissement et à la dépopulation rurale",
+        "Les polders industriels de la baie de Tokyo",
+        "Les petites entreprises familiales exportatrices"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le déclin démographique laisse des millions de logements vacants (akiya), particulièrement dans les campagnes et petites villes."
+    },
+    {
+      "question": "Quelle conférence internationale traduit le partenariat stratégique du Japon avec le continent africain ?",
+      "options": [
+        "Le G20",
+        "La TICAD",
+        "L’OTAN",
+        "Le RCEP"
+      ],
+      "correctIndex": 1,
+      "explanation": "Lancée en 1993 par le Japon, la TICAD (Conférence internationale de Tokyo sur le développement de l’Afrique) soutient les infrastructures, la santé et la formation en Afrique."
+    },
+    {
+      "question": "Pourquoi le Japon a-t-il décidé de porter son budget de défense vers 2 % du PIB d’ici 2027 ?",
+      "options": [
+        "Pour conquérir de nouvelles îles dans le Pacifique",
+        "En réponse à la montée en puissance militaire de la Chine, aux tensions autour de Taïwan et aux tirs de missiles nord-coréens",
+        "Pour remplacer l’Union européenne",
+        "Parce que les États-Unis ont rompu leur alliance"
+      ],
+      "correctIndex": 1,
+      "explanation": "L’environnement sécuritaire tendu en Asie orientale conduit Tokyo à renforcer ses capacités militaires tout en consolidant son alliance avec Washington."
     }
   ],
   "fiche_memo": [
-    "Le Japon possede un territoire insulaire exigus et montagneux, expose aux risques sismiques majeurs.",
-    "L'economie repose sur l'importation de matieres premieres et l'exportation de produits technologiques a haute valeur ajoutee.",
-    "Les keiretsu sont les conglomerats qui organisent la puissance productive et financiere du pays.",
-    "Le kaizen et le juste-a-temps symbolisent la rigueur et l'efficacite du management japonais.",
-    "Le vieillissement demographique et la dette publique representent les deux menaces majeures pour l'avenir de l'economie nippone.",
-    "La concurrence de la Chine et de la Coree du Sud redessine la hierarchie economique en Asie orientale."
+    "Milieu très contraignant : archipel de 377 975 km² montagneux à > 70 %, ceinture de feu du Pacifique (séismes, tsunamis, typhons), quasi-absence de matières premières et d’énergie fossile (~90 % d’énergie importée).",
+    "Organisation spatiale dissymétrique : mégalopole Tokyo-Nagoya-Osaka-Fukuoka (1 200 km, > 80 % de la population, ~85 % du PIB, Shinkansen, terre-pleins/polders) vs « Japon de l’envers » rural et vieillissant.",
+    "Piliers du modèle nippon : État stratège (MITI/METI), keiretsu (Mitsubishi, Mitsui), toyotisme et kaizen (« 5 zéros », juste-à-temps), effort de R&D élevé (~3,3 % du PIB).",
+    "Secteurs de puissance : 4e PIB mondial (~4 000-4 200 Md$), automobile (Toyota), robotique industrielle (Fanuc, ~50 % du marché mondial), composants de précision, 1er créancier net mondial et soft power (« Cool Japan »).",
+    "Choc démographique : ~124 M d’habitants, espérance de vie ~84,5 ans, fécondité ~1,20, près de 30 % de 65 ans et +, perte de 700 000 à 800 000 hab./an, pénuries de main-d’œuvre et maisons abandonnées (akiya).",
+    "Fragilités financières et énergétiques : croissance faible depuis 1990, dette publique > 250 % du PIB (détenue surtout en interne), dépendance énergétique accrue depuis Fukushima (2011).",
+    "Concurrence et géopolitique : pression sud-coréenne et chinoise (électronique, voiture électrique), réarmement défensif (objectif 2 % du PIB), alliance américaine/Quad et diplomatie économique (TICAD en Afrique)."
   ],
   "lexique": [
     {
+      "terme": "Mégalopole japonaise",
+      "definition": "Vaste région urbaine quasi continue de 1 200 km le long de la façade Pacifique (Tokyo-Nagoya-Osaka-Fukuoka), cœur démographique et économique du Japon."
+    },
+    {
       "terme": "Keiretsu",
-      "definition": "Ensemble d'entreprises liees entre elles par des participations croissantes et des relations bancaires et commerciales etroites."
+      "definition": "Conglomérat d’entreprises japonaises liées par des participations croisées autour d’une banque et d’une maison de commerce (sogo shosha)."
+    },
+    {
+      "terme": "Toyotisme",
+      "definition": "Système de production industrielle flexible inventé chez Toyota, fondé sur le juste-à-temps, la suppression des stocks et le contrôle qualité continu."
     },
     {
       "terme": "Kaizen",
-      "definition": "Methode de gestion japonaise fondee sur l'amelioration continue et quotidienne des processus de production."
+      "definition": "Démarche japonaise d’amélioration continue et progressive des procédés de production impliquant l’ensemble des salariés."
     },
     {
-      "terme": "Megalopole",
-      "definition": "Vaste region urbanisee regroupant plusieurs grandes metropoles et leurs zones d'influence contigues."
+      "terme": "Polder / Terre-plein industriel",
+      "definition": "Terrain artificiel gagné sur la mer (notamment dans les baies de Tokyo et d’Osaka) pour installer des ports, des usines lourdes ou des aéroports."
     },
     {
-      "terme": "Insularite",
-      "definition": "Condition d'un territoire entoure par la mer, influencant son isolement relatif et ses echanges exterieurs."
+      "terme": "Shinkansen",
+      "definition": "Réseau japonais de trains à grande vitesse mis en service dès 1964, assurant la cohésion et la rapidité des échanges le long de l’archipel."
     },
     {
-      "terme": "Juste-a-temps",
-      "definition": "Methode de gestion de production visant a minimiser les stocks en produisant uniquement a la demande."
+      "terme": "Akiya",
+      "definition": "Maisons vacantes ou abandonnées au Japon, dont le nombre explose sous l’effet du vieillissement et de la dépopulation rurale."
     },
     {
-      "terme": "Vieillissement demographique",
-      "definition": "Augmentation de la proportion des personnes agees au sein d'une population totale due a la baisse de la fecondite et a la hausse de l'esperance de vie."
+      "terme": "Soft power (« Cool Japan »)",
+      "definition": "Capacité d’influence culturelle et d’attraction du Japon à travers les mangas, les animes, les jeux vidéo, la gastronomie et le tourisme."
+    },
+    {
+      "terme": "TICAD",
+      "definition": "Conférence internationale de Tokyo sur le développement de l’Afrique, cadre majeur de la coopération économique nippo-africaine."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Contraintes",
+      "front": "Comment le Japon compense-t-il ses 70 % de montagnes et son manque de matières premières ?",
+      "back": "Par la construction de terre-pleins maritimes (polders), des ports-usines transformant les matières importées en produits à haute valeur ajoutée et des normes parasismiques avancées."
+    },
+    {
+      "tag": "Espace",
+      "front": "Qu’est-ce qui caractérise la mégalopole japonaise ?",
+      "back": "Elle s’étend sur 1 200 km de Tokyo à Fukuoka, concentre > 80 % de la population et ~85 % du PIB, et est reliée par le Shinkansen."
+    },
+    {
+      "tag": "Industrie",
+      "front": "Qu’est-ce que le toyotisme et le kaizen ?",
+      "back": "Le toyotisme est la production flexible en juste-à-temps (« 5 zéros ») ; le kaizen est l’amélioration continue impliquant les salariés."
+    },
+    {
+      "tag": "Finance",
+      "front": "Pourquoi la dette publique japonaise (> 250 % du PIB) ne provoque-t-elle pas de faillite ?",
+      "back": "Parce qu’elle est libellée en yen et détenue à plus de 85 % par des créanciers nationaux (banques, ménages, Banque du Japon), alors que le pays est le 1er créancier net mondial."
+    },
+    {
+      "tag": "Démographie",
+      "front": "Quels chiffres résument le vieillissement démographique japonais ?",
+      "back": "Près de 30 % de 65 ans et plus, espérance de vie de ~84,5 ans, fécondité de ~1,20 enfant/femme et perte de 700 000 à 800 000 habitants par an."
+    },
+    {
+      "tag": "Énergie & Géopolitique",
+      "front": "Quels deux grands défis extérieurs et stratégiques le Japon affronte-t-il aujourd’hui ?",
+      "back": "La dépendance énergétique accrue depuis Fukushima (2011) et la montée en puissance économique et militaire de la Chine (concurrence industrielle, tensions autour de Taïwan et des îles Senkaku)."
     }
   ],
   "metadata_future": {
     "wolof_pret": false
-  },
-  "partie": "Programme officiel",
-  "resume_court": "Etude approfondie du modele economique japonais, de sa capacite a surmonter les contraintes naturelles et structurelles jusqu'aux defis contemporains du vieillissement et de la concurrence asiatique."
+  }
 }

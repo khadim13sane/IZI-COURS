@@ -6,227 +6,438 @@
   "numero_chapitre": 16,
   "titre_chapitre": "Le Sénégal : milieux naturels et populations",
   "duree_heures": 4,
+  "partie": "Partie VI — L’Afrique et le Sénégal",
+  "resume_court": "Étude géographique complète du Sénégal (196 722 km², 18,1 millions d’habitants selon le RGPH-5 de 2023) : un relief plat ouvert sur l’Atlantique, une zonation climatique et végétale Nord-Sud rigoureuse (sahélien, soudanien, subguinéen et microclimat des Niayes), une population très jeune en croissance rapide et une répartition spatiale fortement polarisée autour de Dakar et de l’axe ouest.",
   "objectifs_pedagogiques": [
-    "Decrire la zonation climatique et vegetale Nord-Sud du Senegal.",
-    "Analyser la structure demographique et la forte croissance de la population.",
-    "Expliquer les causes et les consequences de la repartition inegale de la population."
+    "Caractériser la situation géographique, le relief plat, les sols et les trois grands domaines bioclimatiques du Sénégal (sahélien, soudanien, subguinéen) ainsi que la spécificité des Niayes.",
+    "Expliquer le mécanisme des masses d’air (alizé maritime, harmattan, mousson) qui commande l’alternance saison sèche / hivernage.",
+    "Analyser les structures et dynamiques démographiques actuelles du Sénégal à partir des données du RGPH-5 (2023) : effectif, jeunesse, fécondité et transition démographique.",
+    "Expliquer les profonds déséquilibres de répartition spatiale de la population (macrocéphalie de Dakar, poids du bassin arachidier, faibles densités du Sénégal oriental) et les flux migratoires.",
+    "Rédiger une dissertation ou commenter un tableau statistique régional du RGPH-5 au BAC Sénégal."
   ],
   "prerequis": [
-    "Notions de base sur les climats tropicaux et le regime des alizes et de la mousson",
-    "Concepts de demographie generale (natalite, mortalite, accroissement naturel, densite)"
+    "Connaissance des grands mécanismes climatiques en Afrique de l’Ouest (FIT, alizés, mousson, harmattan).",
+    "Maîtrise des indicateurs démographiques (densité, taux d’accroissement naturel, ISF, taux d’urbanisation, pyramide des âges).",
+    "Repères administratifs des 14 régions du Sénégal."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Selon les résultats du 5e Recensement Général de la Population et de l’Habitat (RGPH-5 de 2023), quelle est approximativement la population du Sénégal ?",
+      "options": [
+        "12,5 millions d’habitants",
+        "15,2 millions d’habitants",
+        "18,1 millions d’habitants",
+        "23,8 millions d’habitants"
+      ],
+      "correctIndex": 2,
+      "explanation": "Le RGPH-5 réalisé par l’ANSD en 2023 a dénombré 18 126 390 habitants au Sénégal, contre 13,5 millions en 2013."
+    },
+    {
+      "question": "Quelle région du Sénégal ne couvre que 0,3 % du territoire national mais concentre plus de 21 % de la population totale ?",
+      "options": [
+        "Thiès",
+        "Dakar",
+        "Diourbel",
+        "Saint-Louis"
+      ],
+      "correctIndex": 1,
+      "explanation": "La région de Dakar (547 km², soit 0,28 % du pays) concentre près de 4 millions d’habitants (plus de 21 % de la population nationale), avec une densité supérieure à 7 200 hab./km²."
+    },
+    {
+      "question": "Quel vent chaud et sec venu du Sahara souffle sur le Sénégal durant la saison sèche ?",
+      "options": [
+        "La mousson",
+        "L’harmattan",
+        "Le mistral",
+        "Le courant de Humboldt"
+      ],
+      "correctIndex": 1,
+      "explanation": "L’harmattan est un alizé continental chaud, sec et souvent chargé de poussières sahariennes qui souffle du nord-est vers le sud-ouest en saison sèche."
+    }
   ],
   "sections": [
     {
-      "titre": "1. La diversite des milieux naturels : une zonation Nord-Sud marquee",
+      "titre": "1. Un pays plat, finistère ouest-africain au relief peu contrasté",
       "explication_complete": [
-        "Le Senegal presente une organisation spatiale de ses milieux naturels fortement conditionnee par la latitude et le regime des precipitations. Du Nord au Sud, les contrastes bioclimatiques determinent des paysages vegetaux et des potentialites economiques tres differencies.",
-        "Le domaine sahelien, au nord du pays, se caracterise par une aridite marquee, des temperatures elevees et une pluviose faible et tres irreguliere (inferieure a 400 mm par an). La vegetation y est de type steppe epineuse, dominee par des acacias et des graminees annuelles.",
-        "Le domaine soudanien, plus vaste, couvre la majeure partie du centre et du sud du bassin arachidier ainsi que les plateaux de l'Est. Les precipitations y oscillent entre 400 et 1000 mm par an, permettant le developpement d'une savane arbustive puis arboree.",
-        "Enfin, le domaine subguineen, confine dans la region de Casamance et le pays basari, beneficie d'une pluviosite superieure a 1000 mm par an sur plus de cinq mois. La vegetation y prend l'allure d'une foret claire ou dense dressee sur des sols ferralihtiques."
+        "Situé à l’extrême ouest du continent africain, entre 12° 18’ et 16° 41’ de latitude Nord et entre 11° 21’ et 17° 32’ de longitude Ouest, le Sénégal couvre une superficie de 196 722 km². Il occupe une position géostratégique de carrefour entre l’Afrique noire, le Maghreb (Mauritanie au nord), l’intérieur sahélien enclavé (Mali à l’est), la Guinée et la Guinée-Bissau au sud, tout en englobant la Gambie sur près de 300 km le long du fleuve Gambie. Sa large ouverture maritime sur l’océan Atlantique s’étire sur environ 700 km de côtes, alternant côtes sableuses basses (Grande Côte de Saint-Louis à Dakar, Petite Côte de Rufisque à Joal) et côtes à rias et mangroves au sud (Saloum, Casamance).",
+        "Sur le plan géologique et topographique, le Sénégal est un pays remarquablement plat : plus de 75 % du territoire se situe à moins de 50 mètres d’altitude. L’essentiel du pays appartient au vaste bassin sédimentaire sénégalo-mauritanien (sables, grès, calcaires, argiles), formé au Secondaire et au Tertiaire. Ce relief monotone facilite la construction d’infrastructures routières mais rend les plaines littorales et les cuvettes urbaines (Dakar, Saint-Louis, Kaolack) vulnérables aux inondations et à la montée du niveau marin.",
+        "Les seuls reliefs notables se localisent en périphérie. À l’extrême sud-est, dans la région de Kédougou, affleure le socle précambrien ancien, prolongement du massif du Fouta-Djalon, où se situe le point culminant du Sénégal : le mont Assirik / collines de Népen Diakha (581 m), riche en or, fer (Falémé) et marbre. À l’ouest émergent quelques reliefs modestes : le plateau de Thiès (128 m), le massif de Ndiass (90 m) et les collines volcaniques des Mamelles (105 m) sur la presqu’île du Cap-Vert. Entre Dakar et Saint-Louis s’étire la zone dépressionnaire des Niayes, formée de dunes fixées et de cuvettes humides très fertiles.",
+        "Les sols reflètent la géologie et le climat : sols sableux ferrugineux tropicaux (« sols dior ») dans le Bassin arachidier, faciles à travailler mais très sensibles à l’érosion éolienne et à l’appauvrissement ; sols argileux fertiles (« sols deck » et « walo ») dans les bas-fonds et la vallée du fleuve Sénégal ; sols hydromorphes riches en matière organique dans les Niayes et les rizières de Casamance ; sols salés (« tannes ») dans le Sine-Saloum et les estuaires ; et cuirasses latéritiques ou sols ferrallitiques au sud-est."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "La loi climatique au Senegal",
-          "contenu": "La zonation bioclimatique est directement regie par le deplacement saisonnier du Front Intertropical (FIT), qui determine l'alternance d'une saison seche et d'une saison des pluies (hivernage) dont la duree decroit du Sud vers le Nord."
+          "titre": "Les quatre repères physiques essentiels du Sénégal",
+          "contenu": "Superficie : 196 722 km² | Littoral atlantique : ~700 km | Relief : très plat (> 75 % sous 50 m), point culminant au sud-est (collines de Népen Diakha, 581 m, région de Kédougou) | Grands types de sols : dior (sableux), deck/walo (argileux fertiles), Niayes (maraîchage), tannes (salés)."
         },
         {
           "type": "ATTENTION",
-          "titre": "Le piege de la confusion climatique",
-          "contenu": "Il ne faut pas confondre le climat tropical sahelien du Senegal avec un climat desertique pur. Bien que la secheresse y soit prononcee, la presence d'une saison des pluies distingue nettement le Senegal des zones sahariennes."
+          "titre": "Bien localiser le point culminant du Sénégal",
+          "contenu": "Le point culminant du Sénégal ne se trouve pas aux Mamelles (105 m) ni au plateau de Thiès (128 m), mais dans les contreforts du Fouta-Djalon au sud-est (région de Kédougou), culminant à 581 m près de Népen Diakha."
         }
       ],
-      "formules": [
-        "Indice d'aridite = Precipitation / Temperature moyenne"
-      ]
+      "formules": []
     },
     {
-      "titre": "2. Dynamique demographique : une population jeune et en forte croissance",
+      "titre": "2. Une zonation climatique et végétale Nord-Sud commandée par trois masses d’air",
       "explication_complete": [
-        "La population senegalaise est caracterisee par une dynamique de forte croissance soutenue par un taux de fecondite eleve et une baisse progressive de la mortalite, notamment infantile.",
-        "Avec une population estimee a environ 18 millions d'habitants, le Senegal affiche une structure par age extremement jeune, ou pres de la moitie de la population a moins de 20 ans. Cette jeunesse de la population constitue a la fois un defi majeur en termes d'education, de sante et d'emploi, et un potentiel demographique considerable pour le developpement economique.",
-        "La transition demographique est en cours mais s'effectue a un rythme inegal selon les milieux urbains et ruraux. La mortalite globale a recule grace aux progres de la medecine preventive et des campagnes de vaccination, tandis que la natalite reste elevee malgre l'amorce d'une baisse dans la region de Dakar."
+        "Le climat du Sénégal est de type tropical soudano-sahélien, rythmé par l’alternance stricte de deux saisons : une longue saison sèche (de novembre à mai-juin) et une saison des pluies ou « hivernage » (de juin-juillet à octobre), dont la durée varie de 2 mois au nord à 5 mois au sud. Cette dynamique est gouvernée par le déplacement saisonnier du Front Intertropical (FIT) et l’action de trois grandes masses d’air : l’alizé maritime (frais et humide, venu de l’anticyclone des Açores, qui adoucit les températures sur le littoral de Saint-Louis à Dakar), l’harmattan (alizé continental chaud, sec et poussiéreux venu du Sahara en saison sèche) et la mousson (vent chaud et chargé d’humidité venu de l’anticyclone de Sainte-Hélène dans l’Atlantique Sud, seul véritable pourvoyeur de pluies durant l’hivernage).",
+        "Du nord au sud, le gradient pluviométrique (de moins de 300 mm à Saint-Louis et Podor à plus de 1 200-1 500 mm à Ziguinchor et Oussouye) dessine trois grands domaines bioclimatiques. Au nord, le domaine sahélien (vallée du fleuve, Ferlo, Louga) reçoit moins de 400 mm de pluies par an, très irrégulières. Les amplitudes thermiques y dépassent 40 °C en saison sèche. La végétation est une steppe arbustive épineuse dominée par les acacias (gommier), le balanites et un tapis herbacé saisonnier propice à l’élevage pastoral extensif.",
+        "Au centre et à l’est, le domaine soudanien (Bassin arachidier : Thiès, Diourbel, Kaolack, Fatick, Kaffrine, Tambacounda) reçoit entre 400 et 1 000 mm de précipitations. Il porte une savane arborée et parc (baobabs, kad ou Faidherbia albida, nérés, rôniers) au nord-soudanien, passant à une savane boisée et une forêt claire dans le sud-soudanien (Tambacounda, Kolda, Kédougou), domaine par excellence de l’arachide, du mil, du maïs et du coton. Au sud-ouest, le domaine subguinéen (Basse et Moyenne Casamance : Ziguinchor, Sédhiou) bénéficie de plus de 1 000 à 1 500 mm de pluie. Il abrite une forêt dense sèche à semi-humide (fromagers, caïlcédrats, palmiers à huile) et d’immenses mangroves à palétuviers le long des bolongs.",
+        "Enfin, la bande littorale des Niayes (de Dakar à Saint-Louis) forme un microclimat subcanarien original : rafraîchie toute l’année par l’alizé maritime et le courant froid des Canaries (températures modérées autour de 22-27 °C), et dotée d’une nappe phréatique affleurante, elle fournit près de 70 à 80 % de la production horticole et maraîchère du Sénégal (oignons, pommes de terre, choux, tomates). Toutefois, l’ensemble de ces milieux subit aujourd’hui la pression du changement climatique : péjoration pluviométrique irrégulière, déforestation, salinisation des terres dans le Saloum et en Casamance, et avancée spectaculaire de l’érosion côtière (Langue de Barbarie à Saint-Louis, Rufisque, Bargny, Saly)."
       ],
       "encadres": [
         {
-          "type": "METHODE",
-          "titre": "Comment analyser une pyramide des ages",
-          "contenu": "Pour l'analyse de la structure demographique du Senegal, il convient de decrire d'abord la base large (temoignant d'une forte natalite), puis le retrecissement rapide vers le sommet (esperance de vie encore limitee), et enfin de mettre en evidence la proportion importante de la population active potentielle."
+          "type": "REGLE",
+          "titre": "Tableau synthétique des domaines bioclimatiques du Sénégal",
+          "contenu": "Domaine sahélien (Nord, < 400 mm) : steppe épineuse, élevage pastoral, irrigation dans la vallée. | Domaine soudanien (Centre/Est, 400-1 000 mm) : savane parc/boisée, arachide, mil, coton. | Domaine subguinéen (Casamance, > 1 000 mm) : forêt dense/claire, mangrove, riziculture et arboriculture. | Microclimat des Niayes : alizé maritime, maraîchage."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Relier climat et activités économiques au Sénégal",
+          "contenu": "Alors que le Ferlo sahélien est voué au pastoralisme transhumant et la vallée du fleuve à la riziculture irriguée (grâce aux eaux pérennes du fleuve Sénégal), les Niayes approvisionnent les marchés urbains en légumes toute l’année, et la Casamance subguinéenne associe riziculture pluviale, mangues, anacarde et pêche en mangrove."
         }
       ],
-      "formules": [
-        "Accroissement naturel = Taux de natalite - Taux de mortalite"
-      ]
+      "formules": []
     },
     {
-      "titre": "3. Les contrastes spatiaux du peuplement : littoralisation et desequilibres territoriaux",
+      "titre": "3. Une population jeune, diverse et en forte croissance (RGPH-5 de 2023)",
       "explication_complete": [
-        "La repartition de la population au Senegal est caracterisee par de fortes disparites spatiales. Le phenomene le plus saillant est la forte littoralisation du peuplement, materialisee par l'axe Dakar-Thies qui concentre une part disproportionnee de la population totale et des activites economiques du pays.",
-        "La region de Dakar, malgre sa superficie exigue, abrite une densite de population extremement elevee, s'expliquant par l'exode rural historique, l'attractivite economique et la concentration des infrastructures administratives et portuaires.",
-        "A l'oppose, l'Est du pays (regions de Tambacounda et Kuedougou) et le Nord (vallee du fleuve Senegal) connaissent de faibles densites. Ces espaces sont marques par des contraintes naturelles severes, un enclavement persistant et un exode rural soutenu au profit des grands centres urbains de l'ouest."
+        "Selon les résultats définitifs du 5e Recensement Général de la Population et de l’Habitat (RGPH-5) publiés par l’ANSD en 2023-2024, le Sénégal compte 18 126 390 habitants (soit une densité moyenne de 92 hab./km²), contre 13,5 millions en 2013 et seulement 3 millions à l’indépendance en 1960. La population a donc été multipliée par six en un peu plus de soixante ans. Le taux d’accroissement annuel moyen reste soutenu, autour de 2,9 % par an entre 2013 et 2023, ce qui correspond à un doublement de la population tous les 24 ans environ si le rythme se maintenait.",
+        "Le Sénégal se situe dans la deuxième phase de sa transition démographique : la mortalité a fortement reculé grâce aux progrès médicaux, à la vaccination et à l’accès accru à l’eau potable (l’espérance de vie atteint désormais environ 68-69 ans), tandis que la fécondité diminue plus lentement. L’indice synthétique de fécondité (ISF) est passé de plus de 7 enfants par femme dans les années 1970 à environ 3,8-4,0 enfants par femme aujourd’hui, avec un net contraste entre Dakar (autour de 2,8) et les régions rurales comme Kolda, Sédhiou ou Matam (plus de 5 enfants par femme).",
+        "Cette dynamique produit une pyramide des âges à base très large, caractéristique d’une population extrêmement jeune : plus de 50 % des Sénégalais ont moins de 20 ans (âge médian autour de 19 ans) et près de 75 % ont moins de 35 ans, alors que les 65 ans et plus représentent moins de 4 %. Cette jeunesse constitue un formidable levier potentiel (dividende démographique) mais impose des défis immédiats considérables : scolarisation de qualité, formation professionnelle adaptée au marché, couverture sanitaire et création de plus de 300 000 emplois nouveaux chaque année.",
+        "Sur le plan socioculturel, la population sénégalaise se distingue par une grande diversité ethnolinguistique vivant dans une remarquable cohésion nationale, renforcée par le cousinage à plaisanterie (kal) et la large diffusion du wolof comme langue véhiculaire. Les principaux groupes sont les Wolofs (~40 %), les Peuls / Halpulaar (~27 %), les Sérères (~15 %), les Diolas (~4 %), les Mandingues/Sossés (~4 %), les Soninkés et les minorités bassari, bédik et manjak. La société est majoritairement musulmane (~95 %, structurée autour des grandes confréries tidjane, mouride, qadir et layène), aux côtés d’une communauté chrétienne (~4-5 %, principalement catholique) qui participe pleinement à la tolérance et au dialogue interreligieux sénégalais."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Chiffres clés du RGPH-5 (ANSD, 2023) à connaître pour le BAC",
+          "contenu": "Population totale : 18 126 390 habitants (~18,1 M) | Densité moyenne : 92 hab./km² | Croissance annuelle : ~2,9 % | Âge médian : ~19 ans (> 50 % ont moins de 20 ans) | Taux d’urbanisation : ~49 % (quasi-parité urbain/rural) | Espérance de vie : ~68,5 ans."
+        },
+        {
+          "type": "METHODE",
+          "titre": "Toujours actualiser les données avec le RGPH-5 (2023)",
+          "contenu": "De nombreux anciens manuels citent encore le RGPHAE de 2013 (13,5 M hab.). Au BAC, citer explicitement le RGPH-5 de 2023 (18,1 M hab., Dakar ~4 M, Thiès ~2,4 M, Diourbel ~2,1 M) valorise immédiatement votre copie."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "4. Une répartition spatiale très déséquilibrée : macrocéphalie de Dakar et dynamiques migratoires",
+      "explication_complete": [
+        "La densité moyenne nationale de 92 hab./km² masque un profond déséquilibre spatial entre l’Ouest surpeuplé et l’Est sous-peuplé. La région de Dakar, qui ne couvre que 0,28 % du territoire (547 km²), regroupe 4 004 427 habitants au RGPH-5 (soit 22,1 % de la population sénégalaise), avec une densité record dépassant 7 200 hab./km². Elle concentre également plus de 55 % du PIB national, l’essentiel des industries, le Port autonome de Dakar, les universités et les administrations centrales. Cette macrocéphalie urbaine, prolongée par le triangle Dakar – Thiès – Mbour et le pôle urbain de Diamniadio, engendre saturation foncière, congestion routière (en partie soulagée par le TER et le BRT), cherté du logement et inondations dans la banlieue (Pikine, Guédiawaye, Keur Massar).",
+        "Autour de Dakar s’étend l’axe dense du centre-ouest (ancien Bassin arachidier) : les régions de Thiès (2,46 M hab., 374 hab./km²), Diourbel (2,08 M hab., 428 hab./km², portée par l’essor fulgurant de la ville sainte de Touba, deuxième agglomération du Sénégal avec plus d’un million d’habitants) et Kaolack (1,34 M hab., 250 hab./km²). À elles seules, les régions de Dakar, Thiès et Diourbel rassemblent près de la moitié de la population sénégalaise sur moins de 7 % du territoire.",
+        "À l’inverse, le Sénégal oriental et le Ferlo intérieur forment de vastes espaces faiblement peuplés : Kédougou (245 000 hab., ~15 hab./km²), Tambacounda (987 000 hab., ~23 hab./km²), Matam (831 000 hab., ~28 hab./km²) et Louga (1,12 M hab., ~45 hab./km²). Ce contraste s’explique à la fois par les conditions naturelles (aridité du Ferlo, enclavement du Sud-Est), l’héritage colonial (mise en valeur ferroviaire et arachidière centrée sur l’axe Dakar-Thiès-Kaolack) et la concentration postcoloniale des investissements sur la presqu’île du Cap-Vert.",
+        "Le taux d’urbanisation atteint désormais près de 49 % (RGPH-5), reflétant un exode rural continu des campagnes du Bassin arachidier, du Fouta et de la Casamance vers Dakar, Touba, Mbour et Thiès. Parallèlement, le Sénégal est un grand pays d’émigration internationale (Europe : France, Italie, Espagne ; Amérique du Nord ; Afrique centrale et de l’Ouest) : la diaspora sénégalaise joue un rôle économique et social vital, transférant plus de 1 600 milliards de FCFA par an (environ 9 à 10 % du PIB). Mais le phénomène préoccupant de l’émigration irrégulière par pirogue vers les îles Canaries rappelle l’urgence de créer des emplois décents dans les pôles régionaux (pôles territoires) pour rééquilibrer le pays."
       ],
       "encadres": [
         {
           "type": "EXEMPLE_RESOLU",
-          "titre": "L'exemple de la zone de concentration dakaroise",
-          "contenu": "La peninsule du Cap-Vert represente moins de 0,3 pourcent du territoire national mais concentre plus du quart de la population et pres de 80 pourcent des industries manufacturieres, illustrant le desequilibre macrocephalique du reseau urbain."
+          "titre": "Les pôles urbains et l’aménagement pour décongestionner Dakar",
+          "contenu": "Pour lutter contre la macrocéphalie de Dakar, l’État a créé le pôle urbain de Diamniadio (ministères, Dakar Arena, CICAD, P2ID), l’aéroport AIBD à Diass, le Train Express Régional (TER Dakar-Diamniadio-AIBD) et le BRT, et promeut la décentralisation en pôles territoires équilibrés à l’échelle des régions."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Bien distinguer Dakar-Ville et la région de Dakar",
+          "contenu": "La région de Dakar regroupe 5 départements : Dakar, Pikine, Guédiawaye, Rufisque et Keur Massar (créé en 2021). Les plus fortes croissances démographiques récentes se situent précisément dans la grande banlieue (Keur Massar, Rufisque) et vers la région de Thiès (Mbour, Diamniadio)."
         }
       ],
-      "formules": [
-        "Densite de population = Population totale / Superficie en km2"
-      ]
+      "formules": []
     }
   ],
   "exercices": [
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Calcul et analyse des densites regionales",
-      "enonce": "La region de Dakar possede une population d'environ 4 millions d'habitants pour une superficie de 550 km2. La region de Tambacounda compte environ 900 000 habitants pour une superficie de 42 364 km2. Calculez la densite de chaque region et commentez les resultats.",
+      "titre": "Localiser et caractériser les milieux naturels du Sénégal",
+      "enonce": "Complétez le tableau analytique suivant sous forme de phrases rédigées pour chaque zone : (1) Le Ferlo ; (2) Les Niayes ; (3) Le Bassin arachidier ; (4) La Basse-Casamance ; (5) Le Sénégal oriental (Kédougou). Précisez pour chaque zone le climat/pluviométrie, la végétation ou le sol dominant et l’activité principale.",
       "corrige_etapes": [
-        "Calcul pour Dakar : 4 000 000 / 550 = environ 7 272 hab/km2.",
-        "Calcul pour Tambacounda : 900 000 / 42 364 = environ 21 hab/km2.",
-        "Commentaire : Le resultat met en evidence l'extreme disparite de peuplement entre l'ouest ultra-dense et l'est faiblement peuple."
+        "1. Le Ferlo : climat sahélien (< 400 mm/an), steppe arbustive épineuse (acacias) sur sols sableux ; domaine privilégié de l’élevage pastoral extensif transhumant.",
+        "2. Les Niayes : microclimat subcanarien adouci par l’alizé maritime, cuvettes interdunaires à nappe phréatique affleurante et sols humifères ; principale zone horticole et maraîchère du Sénégal (70-80 % des légumes).",
+        "3. Le Bassin arachidier : climat soudanien (400-800 mm/an), savane parc à baobabs et kad sur sols sableux dior ; agriculture pluviale (arachide, mil, niébé, sorgho).",
+        "4. La Basse-Casamance : climat subguinéen (> 1 000-1 500 mm/an), forêt dense/claire et mangroves à palétuviers ; riziculture, arboriculture (mangues, anacarde), pêche et tourisme.",
+        "5. Le Sénégal oriental (Kédougou) : climat soudano-guinéen (900-1 200 mm/an), savane boisée et forêt claire sur socle ancien accidenté (point culminant 581 m) ; extraction minière (or, fer), coton et élevage."
       ],
       "necessite_schema": false
     },
     {
       "numero": 2,
-      "type": "Approfondissement",
-      "titre": "La zonation climatique et son impact agricole",
-      "enonce": "A partir de vos connaissances sur les milieux naturels du Senegal, expliquez comment la diminution des precipitations du Sud vers le Nord oriente les systemes de production agricole.",
+      "type": "Application",
+      "titre": "Expliquer le mécanisme des saisons au Sénégal",
+      "enonce": "Expliquez le rôle respectif des trois masses d’air (alizé maritime, harmattan, mousson) dans le rythme climatique annuel du Sénégal.",
       "corrige_etapes": [
-        "Identifier les trois grandes zones climatiques (subguineene, soudanienne, saheliene).",
-        "Mettre en relation la pluviosite avec les cultures pratiquees (riz et cultures perennes au Sud, arachide et mils au Centre, pastoralisme au Nord).",
-        "Conclure sur la vulnerabilite de l'agriculture face aux aleas climatiques."
+        "1. L’alizé maritime (issu de l’anticyclone des Açores) souffle du nord-ouest en saison sèche sur la façade atlantique (de Saint-Louis à Dakar) : frais et humide mais peu pluvieux, il crée un climat doux très favorable au maraîchage des Niayes.",
+        "2. L’harmattan (alizé continental issu du Sahara) souffle du nord-est vers le sud-ouest en saison sèche (novembre-mai) : très chaud, sec et poussiéreux, il assèche les sols et fait grimper les températures à l’intérieur (plus de 42 °C à Matam ou Tambacounda).",
+        "3. La mousson (issue de l’anticyclone de Sainte-Hélène dans l’Atlantique Sud) envahit le pays du sud vers le nord entre juin et octobre avec la remontée du Front Intertropical (FIT) : chaude et gorgée d’humidité, elle déclenche les pluies de l’hivernage, plus abondantes et plus longues au sud qu’au nord."
       ],
       "necessite_schema": false
     },
     {
       "numero": 3,
-      "type": "Sujet_Examen",
-      "titre": "Dissertation : Les defis de la croissance demographique au Senegal",
-      "enonce": "Redigez l'introduction et le plan detaille d'une composition portant sur les defis poses par la forte croissance et la repartition inegale de la population au Senegal.",
+      "type": "Approfondissement",
+      "titre": "Analyser les causes et conséquences de la macrocéphalie de Dakar",
+      "enonce": "Pourquoi la région de Dakar concentre-t-elle plus de 22 % de la population sénégalaise sur 0,3 % du territoire, et quels problèmes d’aménagement cette concentration pose-t-elle ?",
       "corrige_etapes": [
-        "Rediger l'amorce evoquant la transition demographique, poser la problematique sur les desequilibres spatiaux et socio-economiques, annoncer le plan.",
-        "Plan sugere : I. Une dynamique demographique rapide et une jeunesse triomphante. II. Une repartition spatiale marquee par la littoralisation et le desequilibre regional. III. Les defis majeurs pour l'amenagement du territoire et l'emploi."
+        "Étape 1 — Les causes : héritage historique (ancienne capitale de l’AOF dès 1902, port en eau profonde et tête de ligne du chemin de fer Dakar-Niger), position de finistère atlantique et climat doux, puis concentration postcoloniale des ministères, universités, hôpitaux, usines et emplois tertiaires, attirant un exode rural continu.",
+        "Étape 2 — Les problèmes posés : explosion des densités (> 7 200 hab./km²), congestion routière coûteuse, spéculation foncière et crise du logement, étalement urbain anarchique dans la banlieue (Pikine, Guédiawaye, Keur Massar) exposée aux inondations, pression sur l’eau potable et l’assainissement.",
+        "Étape 3 — Les réponses publiques : décongestionnement vers Diamniadio et le triangle Dakar-Thiès-Mbour, transports de masse (TER, BRT), et politique de pôles territoires pour fixer les populations dans les régions intérieures."
       ],
       "necessite_schema": false
     },
     {
       "numero": 4,
-      "type": "Application",
-      "titre": "Etude de la repartition spatiale",
-      "enonce": "Analysez les facteurs explicatifs de la forte concentration humaine sur l'axe Dakar-Thies.",
+      "type": "Approfondissement",
+      "titre": "Jeunesse démographique du Sénégal : atout ou défi ?",
+      "enonce": "En vous appuyant sur les données du RGPH-5 (2023), montrez que la jeunesse de la population sénégalaise représente à la fois une opportunité majeure et une contrainte immédiate pour les politiques publiques.",
       "corrige_etapes": [
-        "Facteurs historiques : role colonial et creation des infrastructures de transport.",
-        "Facteurs economiques : concentration des emplois, des services et des industries.",
-        "Facteurs geographiques : situation littorale ouverte sur l'Atlantique."
+        "Étape 1 — Constat démographique : sur 18,1 millions d’habitants, plus de 50 % ont moins de 20 ans et près de 75 % moins de 35 ans, avec une croissance de ~2,9 %/an.",
+        "Étape 2 — L’opportunité (dividende démographique) : abondance de main-d’œuvre dynamique, créativité entrepreneuriale et numérique, marché intérieur en expansion et soutien intergénérationnel.",
+        "Étape 3 — La contrainte immédiate : forte demande sociale en écoles, universités, centres de santé et emplois décents (> 300 000 nouveaux entrants/an). Sans adéquation formation-emploi et industrialisation, le chômage et le sous-emploi alimentent le secteur informel et l’émigration irrégulière."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "Dissertation type BAC : Les dynamiques démographiques et spatiales du Sénégal",
+      "enonce": "Sujet de dissertation (BAC Sénégal) : « La forte croissance démographique et l’inégale répartition de la population constituent-elles un frein ou un levier pour le développement du Sénégal ? » Rédigez l’introduction, le plan détaillé et la conclusion.",
+      "corrige_etapes": [
+        "Introduction rédigée : Selon le 5e Recensement Général de la Population et de l’Habitat (RGPH-5) de 2023, le Sénégal compte désormais 18,1 millions d’habitants, soit six fois plus qu’à son indépendance en 1960. Cette population remarquablement jeune — plus de la moitié a moins de 20 ans — se répartit de manière très contrastée entre un Ouest densément peuplé autour de Dakar et un Est largement sous-peuplé. Dès lors, ces dynamiques démographiques et spatiales représentent-elles un obstacle majeur au décollage économique ou un atout stratégique pour le pays ? Nous analyserons d’abord les défis lourds qu’imposent la croissance rapide et la macrocéphalie dakaroise, puis nous mettrons en évidence les potentialités considérables du capital humain sénégalais, avant d’étudier les politiques d’aménagement et de formation capables de transformer cette démographie en dividende.",
+        "I. Des dynamiques démographiques et spatiales porteuses de fortes contraintes : (A) Une croissance rapide (~2,9 %/an, ISF ~3,8-4,0) qui exerce une pression constante sur les budgets sociaux (classes surchargées, santé, logement, emploi des jeunes). (B) Une macrocéphalie urbaine asphyxiante : Dakar (0,3 % du territoire, 22,1 % de la population, > 7 200 hab./km²) souffre d’embouteillages, d’inondations en banlieue et de cherté de la vie. (C) Un déséquilibre territorial profond qui vide les campagnes par l’exode rural et laisse sous-exploités des espaces riches à l’est (Tambacounda, Kédougou) et au sud (Casamance).",
+        "II. Une population jeune et mobile qui constitue aussi un atout majeur : (A) Un marché intérieur en croissance rapide (18,1 millions de consommateurs) stimulant le commerce, le BTP, les télécommunications et l’agroalimentaire. (B) Une jeunesse créative et connectée, moteur de l’économie numérique, de l’entrepreneuriat et de la transition vers les services modernes. (C) Une diaspora dynamique et solidaire transférant plus de 1 600 milliards de FCFA par an (~9-10 % du PIB), qui finance l’habitat, la consommation des ménages et des projets locaux.",
+        "III. Les conditions pour capter le dividende démographique et rééquilibrer le territoire : (A) Investir massivement dans le capital humain : éducation de base, maintien des filles à l’école (accélérant la baisse de la fécondité), formation professionnelle et technique alignée sur les besoins de l’économie. (B) Aménager le territoire de façon polycentrique : décongestionner Dakar (Diamniadio, TER, BRT) et surtout renforcer les pôles territoires régionaux (Saint-Louis, Touba, Kaolack, Ziguinchor, Tambacounda, Kédougou) par des infrastructures et des zones industrielles locales. (C) Moderniser l’agriculture et les filières rurales (vallée du fleuve, Niayes, Casamance) pour fixer les jeunes et endiguer l’émigration irrégulière.",
+        "Conclusion rédigée : La vigueur démographique et la concentration spatiale du Sénégal ne sont ni une fatalité ni une garantie de prospérité. Si la croissance rapide et l’hypertrophie dakaroise créent aujourd’hui des tensions sociales et urbaines aiguës, la jeunesse sénégalaise constitue la première richesse du pays à l’heure où d’autres continents vieillissent. C’est par une politique volontariste d’éducation, de création d’emplois productifs et d’aménagement équilibré autour de véritables pôles régionaux que le Sénégal transformera son dynamisme démographique en moteur durable d’émergence."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Commentaire de tableau statistique type BAC : Répartition régionale de la population du Sénégal (RGPH-5, 2023)",
+      "enonce": "Document : Population et densité de quelques régions du Sénégal selon le RGPH-5 (ANSD, 2023 ; population totale nationale : 18 126 390 hab. ; superficie : 196 722 km²).\n- Dakar : 4 004 427 hab. | Superficie : 547 km²\n- Thiès : 2 463 678 hab. | Superficie : 6 670 km²\n- Diourbel : 2 080 335 hab. | Superficie : 4 824 km²\n- Saint-Louis : 1 202 442 hab. | Superficie : 19 241 km²\n- Tambacounda : 987 151 hab. | Superficie : 42 364 km²\n- Kédougou : 245 146 hab. | Superficie : 16 800 km²\n\nConsignes :\n1. Présentez le document, calculez la densité de population (hab./km²) de chaque région citée et comparez-la à la moyenne nationale (92 hab./km²).\n2. Calculez la part cumulée (en %) des trois régions Dakar, Thiès et Diourbel dans la population nationale et dans la superficie totale du Sénégal.\n3. Expliquez les facteurs historiques, économiques et naturels qui rendent compte de ce contraste entre l’Ouest et l’Est du Sénégal.",
+      "corrige_etapes": [
+        "1. Présentation et calcul des densités : Le tableau, issu du 5e Recensement Général de la Population et de l’Habitat (RGPH-5, ANSD, 2023), présente la population et la superficie de six régions contrastées du Sénégal. Densités (Population / Superficie) : Dakar = 7 321 hab./km² ; Diourbel = 431 hab./km² ; Thiès = 369 hab./km² ; Saint-Louis = 62 hab./km² ; Tambacounda = 23 hab./km² ; Kédougou = 15 hab./km². Par rapport à la moyenne nationale (92 hab./km²), Dakar est près de 80 fois plus dense, Diourbel 4,7 fois et Thiès 4 fois, tandis que Tambacounda et Kédougou sont 4 à 6 fois moins denses.",
+        "2. Poids cumulé de l’axe Dakar-Thiès-Diourbel : Population cumulée = 4 004 427 + 2 463 678 + 2 080 335 = 8 548 440 habitants, soit (8 548 440 / 18 126 390) x 100 = 47,2 % de la population nationale. Superficie cumulée = 547 + 6 670 + 4 824 = 12 041 km², soit (12 041 / 196 722) x 100 = 6,1 % du territoire. Près d’un Sénégalais sur deux vit sur seulement 6 % du territoire !",
+        "3. Explications du contraste Ouest / Est : La concentration à l’Ouest s’explique par l’héritage colonial (Dakar capitale de l’AOF, port, voies ferrées), le dynamisme économique et industriel de Dakar et de la Petite Côte (Thiès-Mbour), la fertilité maraîchère des Niayes, ainsi que l’attraction religieuse et commerciale de Touba dans la région de Diourbel. À l’opposé, Tambacounda et Kédougou (qui représentent à elles deux 30 % du territoire) souffrent d’un enclavement historique, d’un climat chaud à l’intérieur et d’un sous-équipement en infrastructures malgré leurs immenses potentialités minières (or, fer), forestières et agricoles."
       ],
       "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "Quel domaine climatique couvre l'extreme sud du Senegal ?",
+      "question": "Quelle est la superficie officielle du Sénégal ?",
       "options": [
-        "Le domaine sahelien",
-        "Le domaine soudanien",
-        "Le domaine subguineen",
-        "Le domaine desertique"
+        "96 722 km²",
+        "196 722 km²",
+        "296 722 km²",
+        "547 000 km²"
       ],
-      "correctIndex": 2,
-      "explanation": "Le domaine subguineen se situe en Casamance et beneficie de plus de 1000 mm de pluie par an."
+      "correctIndex": 1,
+      "explanation": "Le Sénégal s’étend sur une superficie de 196 722 km² à l’extrême ouest de l’Afrique."
     },
     {
-      "question": "Quel vent souffle pendant la saison seche au Senegal ?",
+      "question": "Où se situe le point culminant du Sénégal (581 m) ?",
       "options": [
+        "Les Mamelles à Dakar",
+        "Le plateau de Thiès",
+        "Les collines de Népen Diakha dans la région de Kédougou",
+        "Les dunes de Lompoul"
+      ],
+      "correctIndex": 2,
+      "explanation": "Le point culminant du Sénégal (581 m) se trouve dans le sud-est (région de Kédougou), sur les contreforts du Fouta-Djalon."
+    },
+    {
+      "question": "Quelle masse d’air apporte les pluies de l’hivernage au Sénégal ?",
+      "options": [
+        "L’harmattan",
+        "L’alizé maritime",
         "La mousson",
-        "L'alize maritime",
-        "L'alize continental (harmattan)",
-        "Le jet-stream"
+        "Le courant des Canaries"
       ],
       "correctIndex": 2,
-      "explanation": "L'harmattan est l'alize continental chaud et sec qui souffle du Sahara pendant la saison seche."
+      "explanation": "La mousson, vent chaud et humide venu de l’anticyclone de Sainte-Hélène dans l’Atlantique Sud, provoque les précipitations de l’hivernage."
     },
     {
-      "question": "Quelle est la tendance majeure de la repartition de la population senegalaise ?",
+      "question": "Dans quel domaine climatique se situe la Basse-Casamance (Ziguinchor, Oussouye) ?",
       "options": [
-        "Une concentration a l'est du pays",
-        "Une repartition parfaitement equilibree",
-        "Une littoralisation marquee avec l'axe Dakar-Thies",
-        "Un depeuplement total des villes"
+        "Domaine sahélien",
+        "Domaine soudanien",
+        "Domaine subguinéen",
+        "Domaine désertique"
       ],
       "correctIndex": 2,
-      "explanation": "La population est fortement concentree sur la bande littorale occidentale autour de l'axe Dakar-Thies."
+      "explanation": "Avec plus de 1 000 à 1 500 mm de pluies par an, la Casamance appartient au domaine subguinéen, caractérisé par des forêts et des mangroves."
     },
     {
-      "question": "Quel phenomene caracterise la structure par age de la population senegalaise ?",
+      "question": "Quelle zone géographique fournit environ 70 à 80 % de la production maraîchère du Sénégal grâce à son microclimat frais ?",
       "options": [
-        "Une population tres agee",
-        "Une forte proportion de jeunes de moins de 20 ans",
-        "Une absence totale d'enfants",
-        "Une stabilite parfaite entre toutes les tranches d'age"
+        "Le Ferlo",
+        "Les Niayes",
+        "Le Sine-Saloum",
+        "Le Boundou"
       ],
       "correctIndex": 1,
-      "explanation": "La fecondite elevee entraine une structure par age jeune."
+      "explanation": "La bande côtière des Niayes (entre Dakar et Saint-Louis) bénéficie de l’alizé maritime et d’une nappe phréatique peu profonde idéale pour le maraîchage."
     },
     {
-      "question": "Quel est le principal facteur de l'exode rural au Senegal ?",
+      "question": "Quelle est la population du Sénégal d’après le RGPH-5 de 2023 ?",
       "options": [
-        "La recherche de terres agricoles fertiles en ville",
-        "L'attrait des emplois et des services urbains face aux difficultes rurales",
-        "Les politiques gouvernementales de deportation",
-        "L'augmentation des temperatures en zone rurale"
+        "13,5 millions",
+        "16,0 millions",
+        "18,1 millions",
+        "21,5 millions"
       ],
-      "correctIndex": 1,
-      "explanation": "L'exode rural est motive par la recherche de meilleures conditions de vie et d'emploi dans les villes."
+      "correctIndex": 2,
+      "explanation": "Le RGPH-5 (ANSD, 2023) a recensé 18 126 390 habitants au Sénégal."
     },
     {
-      "question": "Quelle region administrative est la plus peuplee du Senegal ?",
+      "question": "Quelle est la densité moyenne nationale du Sénégal au RGPH-5 (2023) ?",
       "options": [
-        "Tambacounda",
+        "42 hab./km²",
+        "69 hab./km²",
+        "92 hab./km²",
+        "180 hab./km²"
+      ],
+      "correctIndex": 2,
+      "explanation": "18 126 390 habitants répartis sur 196 722 km² donnent une densité moyenne d’environ 92 hab./km²."
+    },
+    {
+      "question": "Quelle région du Sénégal est la moins densément peuplée (~15 hab./km²) ?",
+      "options": [
+        "Kédougou",
+        "Diourbel",
+        "Kaolack",
+        "Fatick"
+      ],
+      "correctIndex": 0,
+      "explanation": "La région de Kédougou (245 000 hab. pour 16 800 km²) affiche la plus faible densité du pays (~15 hab./km²)."
+    },
+    {
+      "question": "Quelle est la deuxième plus grande agglomération du Sénégal après Dakar ?",
+      "options": [
         "Saint-Louis",
-        "Dakar",
-        "Ziguinchor"
+        "Touba",
+        "Ziguinchor",
+        "Tambacounda"
+      ],
+      "correctIndex": 1,
+      "explanation": "La ville religieuse de Touba (région de Diourbel) dépasse le million d’habitants et constitue la deuxième agglomération du pays."
+    },
+    {
+      "question": "Quelle part approximative de la population sénégalaise a moins de 20 ans ?",
+      "options": [
+        "Environ 20 %",
+        "Environ 35 %",
+        "Plus de 50 %",
+        "Environ 75 %"
       ],
       "correctIndex": 2,
-      "explanation": "La region de Dakar abrite la plus forte concentration de population du pays."
+      "explanation": "Avec un âge médian d’environ 19 ans, plus de la moitié des Sénégalais ont moins de 20 ans."
+    },
+    {
+      "question": "Comment appelle-t-on les sols sableux légers dominants dans le Bassin arachidier ?",
+      "options": [
+        "Les sols walo",
+        "Les sols dior",
+        "Les tannes",
+        "Les polders"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les sols dior sont des sols ferrugineux tropicaux sableux, propices à l’arachide et au mil mais vulnérables à l’érosion et à l’appauvrissement."
+    },
+    {
+      "question": "Quel est l’ordre de grandeur des transferts financiers annuels de la diaspora sénégalaise ?",
+      "options": [
+        "Environ 100 milliards de FCFA",
+        "Plus de 1 600 milliards de FCFA (9 à 10 % du PIB)",
+        "Environ 50 milliards de FCFA",
+        "Moins de 1 % du PIB"
+      ],
+      "correctIndex": 1,
+      "explanation": "La diaspora sénégalaise envoie plus de 1 600 milliards de FCFA par an, constituant un pilier essentiel de la stabilité sociale et de la balance des paiements."
     }
   ],
   "fiche_memo": [
-    "Zonation Nord-Sud : Sahelien (steppe), Soudanien (savane), Subguineen (foret claire).",
-    "Le climat est rythme par l'alternance de la saison des pluies (mousson) et de la saison seche (harmattan).",
-    "Population estimee a environ 18 millions d'habitants avec une forte croissance demographique.",
-    "Structure par age jeune : pres de la moitie de la population a moins de 20 ans.",
-    "Forte littoralisation du peuplement et des activites sur l'axe Dakar-Thies.",
-    "Desequilibres spatiaux profonds entre un Ouest surpeuple et un Est faiblement peuple."
+    "Position et relief : 196 722 km², 700 km de côtes atlantiques, pays très plat (> 75 % sous 50 m), point culminant à 581 m au sud-est (Kédougou).",
+    "Trois masses d’air : alizé maritime (frais sur le littoral), harmattan (chaud et sec du Sahara), mousson (pluies d’hivernage venues de l’Atlantique Sud).",
+    "Zonation bioclimatique Nord-Sud : sahélien (< 400 mm, steppe du Ferlo), soudanien (400-1 000 mm, savane du Bassin arachidier), subguinéen (> 1 000 mm, forêt et mangrove de Casamance), plus le microclimat maraîcher des Niayes.",
+    "Population au RGPH-5 (2023) : 18,1 millions d’habitants (densité 92 hab./km²), croissance rapide (~2,9 %/an), taux d’urbanisation ~49 %.",
+    "Population très jeune : âge médian ~19 ans (> 50 % ont moins de 20 ans), transition démographique en cours (ISF ~3,8-4,0, espérance de vie ~68,5 ans).",
+    "Macrocéphalie de Dakar : 0,3 % du territoire, 22,1 % de la population (~4 M hab., > 7 200 hab./km²) et plus de 55 % du PIB.",
+    "Contraste Ouest/Est : Dakar + Thiès + Diourbel (Touba) regroupent ~47 % des Sénégalais sur 6 % du territoire, face aux faibles densités de Kédougou (15 hab./km²) et Tambacounda (23 hab./km²).",
+    "Enjeux d’aménagement : décongestionner Dakar (Diamniadio, TER, BRT), développer les pôles territoires régionaux, former la jeunesse et valoriser les apports de la diaspora (> 1 600 Md FCFA/an)."
   ],
   "lexique": [
     {
-      "terme": "Front Intertropical",
-      "definition": "Surface de discontinuiteseparant les masses d'air humide de la mousson et les masses d'air sec de l'harmattan."
+      "terme": "Alizé maritime",
+      "definition": "Vent frais et humide issu de l’anticyclone des Açores qui souffle sur la façade atlantique du Sénégal en saison sèche, adoucissant le climat de Saint-Louis à Dakar."
     },
     {
-      "terme": "Littoralisation",
-      "definition": "Concentration des hommes et des activites economiques le long des cotes."
+      "terme": "FIT (Front Intertropical)",
+      "definition": "Zone de convergence entre l’air sec continental (harmattan) et l’air humide océanique (mousson) dont le déplacement vers le nord déclenche la saison des pluies."
     },
     {
-      "terme": "Transition demographique",
-      "definition": "Passage d'un regime demographique traditionnel (forte natalite et forte mortalite) a un regime moderne (faible natalite et faible mortalite)."
+      "terme": "Harmattan",
+      "definition": "Alizé continental chaud, sec et chargé de poussières sahariennes soufflant du nord-est sur le Sénégal durant la saison sèche."
     },
     {
-      "terme": "Exode rural",
-      "definition": "Migration definitive des populations des campagnes vers les villes."
+      "terme": "Hivernage",
+      "definition": "Saison des pluies en Afrique de l’Ouest sahélienne et soudanienne, s’étendant généralement de juin-juillet à octobre sous l’effet de la mousson."
     },
     {
-      "terme": "Macrocephalie urbaine",
-      "definition": "Developpement disproportionne de la plus grande ville d'un pays par rapport aux autres agglomerations."
+      "terme": "Mousson",
+      "definition": "Masse d’air chaude et humide issue de l’anticyclone de Sainte-Hélène (Atlantique Sud), responsable des précipitations estivales au Sénégal."
+    },
+    {
+      "terme": "Niayes",
+      "definition": "Bande côtière dépressionnaire entre Dakar et Saint-Louis caractérisée par un microclimat frais, des nappes phréatiques affleurantes et une intense production maraîchère."
+    },
+    {
+      "terme": "RGPH-5",
+      "definition": "Cinquième Recensement Général de la Population et de l’Habitat réalisé par l’ANSD en 2023, ayant dénombré 18 126 390 habitants au Sénégal."
+    },
+    {
+      "terme": "Sols dior",
+      "definition": "Sols sableux ferrugineux tropicaux dominants dans le Bassin arachidier, faciles à cultiver mais exposés à l’érosion et à la baisse de fertilité."
+    },
+    {
+      "terme": "Tannes",
+      "definition": "Étendues planes sursalées et dénudées situées en arrière des mangroves (Sine-Saloum, Casamance), impropres aux cultures en raison de la salinisation."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "RGPH-5",
+      "front": "Quels sont les trois chiffres clés du RGPH-5 (2023) au Sénégal ?",
+      "back": "18,1 millions d’habitants (18 126 390), une densité moyenne de 92 hab./km² et un taux d’accroissement annuel d’environ 2,9 % (taux d’urbanisation ~49 %)."
+    },
+    {
+      "tag": "Climat",
+      "front": "Quels sont les trois domaines bioclimatiques du Sénégal du Nord au Sud ?",
+      "back": "1. Sahélien (< 400 mm, steppe épineuse du Ferlo) ; 2. Soudanien (400-1 000 mm, savane du Bassin arachidier) ; 3. Subguinéen (> 1 000 mm, forêt et mangrove de Casamance)."
+    },
+    {
+      "tag": "Niayes",
+      "front": "Pourquoi les Niayes sont-elles le « grenier maraîcher » du Sénégal ?",
+      "back": "Grâce au microclimat frais entretenu par l’alizé maritime, aux sols humifères des cuvettes interdunaires et à une nappe phréatique peu profonde (70-80 % des légumes du pays)."
+    },
+    {
+      "tag": "Macrocéphalie",
+      "front": "Quels chiffres illustrent la macrocéphalie de la région de Dakar ?",
+      "back": "0,28 % du territoire national (547 km²), mais 22,1 % de la population (4 millions d’hab., > 7 200 hab./km²) et plus de 55 % du PIB."
+    },
+    {
+      "tag": "Déséquilibre",
+      "front": "Quel contraste oppose l’axe Dakar-Thiès-Diourbel au Sénégal oriental ?",
+      "back": "Dakar, Thiès et Diourbel concentrent ~47 % de la population sur 6 % du territoire, tandis que Kédougou (15 hab./km²) et Tambacounda (23 hab./km²) sont très peu peuplées."
+    },
+    {
+      "tag": "Relief",
+      "front": "Où se trouve le point culminant du Sénégal et quelle est son altitude ?",
+      "back": "Dans les collines de Népen Diakha (contreforts du Fouta-Djalon, région de Kédougou au sud-est), à 581 mètres d’altitude."
     }
   ],
   "metadata_future": {
     "wolof_pret": false
-  },
-  "partie": "Programme officiel",
-  "resume_court": "Etude des milieux naturels du Senegal selon une zonation Nord-Sud et analyse des dynamiques demographiques marquees par la jeunesse et la forte littoralisation du peuplement."
+  }
 }
