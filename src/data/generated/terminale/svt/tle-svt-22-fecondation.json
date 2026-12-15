@@ -1,274 +1,525 @@
 {
   "id": "tle-svt-22-fecondation",
+  "template": "svt_manuel",
   "niveau": "terminale",
   "serie": "L2, S1, S2",
   "matiere": "svt",
+  "partie": "Partie IV — Reproduction des Mammifères et Génétique",
   "numero_chapitre": 22,
   "titre_chapitre": "La fécondation et les aides médicales à la procréation",
+  "resume_court": "Rencontre des gamètes dans le tiers supérieur de la trompe de Fallope, capacitation, réaction acrosomique, blocage de la polyspermie (réaction corticale), achèvement de la méiose II, caryogamie diploïde et principales techniques de Procréation Médicalement Assistée (FIVETE, ICSI, insémination artificielle).",
+  "accroche": "Parmi des centaines de millions de spermatozoïdes déposés dans les voies génitales féminines, un seul réussira à franchir les enveloppes de l’ovocyte II et à fusionner son noyau avec celui de la femme. En quelques heures, cette rencontre restaure la diploïdie et inaugure une nouvelle vie humaine.",
   "duree_heures": 4,
   "objectifs_pedagogiques": [
-    "Localiser le lieu normal de la fécondation dans l'appareil reproducteur féminin",
-    "Décrire avec précision les étapes cytologiques et moléculaires de la fécondation",
-    "Expliquer les mécanismes de la amphimixie et du rétablissement de la diploidie",
-    "Identifier les principales causes physiologiques et pathologiques de la stérilité humaine",
-    "Exposer les principes fondamentaux de la procréation médicalement assistée notamment la FIVETE"
+    "Localiser le lieu physiologique normal de la fécondation (tiers supérieur de la trompe de Fallope) et préciser les conditions de rencontre des gamètes (glaire cervicale, capacitation).",
+    "Décrire dans l’ordre chronologique les étapes cytologiques et moléculaires de la fécondation : réaction acrosomique, fusion membranaire, réaction corticale, achèvement de la méiose II et caryogamie.",
+    "Expliquer comment la fécondation assure la monospermie et rétablit la diploïdie (2n = 46) tout en déterminant le sexe génétique de l’embryon.",
+    "Identifier les principales causes féminines et masculines de stérilité et exposer le principe des aides médicales à la procréation (IA, FIVETE, ICSI)."
   ],
   "prerequis": [
-    "Gamétogenèse et structure des gamètes (spermatozoïde et ovocyte II bloqué en métaphase II)",
-    "Hormonologie de la reproduction humaine et cycle sexuel de la femme",
-    "Notions de mitose, de méiose et de brassage génétique"
+    "Structure du spermatozoïde (acrosome, noyau haploïde, pièce intermédiaire, flagelle) et de l’ovocyte II bloqué en métaphase II (Leçon 21).",
+    "Méiose et maintien du caryotype de l’espèce (n = 23 chez les gamètes humains, 2n = 46 chez la cellule somatique)."
+  ],
+  "introduction": [
+    "La **fécondation** est la fusion d’un gamète mâle haploïde (le **spermatozoïde**, $n = 23$) et d’un gamète femelle haploïde (l’**ovocyte II**, $n = 23$) aboutissant à une cellule unique diploïde : la **cellule-œuf** ou **zygote** ($2n = 46$). Chez l’espèce humaine, la fécondation est **interne** et se déroule dans le **tiers supérieur de la trompe de Fallope** (ampoule tubaire), dans les 24 heures qui suivent l’ovulation.",
+    "Cette rencontre n’est pas un simple hasard : elle exige une préparation biochimique des spermatozoïdes (la **capacitation**), une fenêtre de fertilité précise liée à la perméabilité de la glaire cervicale, et un enchaînement moléculaire rigoureux garantissant qu’un seul spermatozoïde pénètre dans l’ovocyte (**monospermie**). Lorsque l’une de ces étapes échoue, le couple peut faire face à une **infertilité**, aujourd’hui prise en charge par les techniques de **Procréation Médicalement Assistée (PMA)**."
+  ],
+  "problematique": "Par quels mécanismes cellulaires et moléculaires la rencontre de deux gamètes haploïdes assure-t-elle la monospermie et le rétablissement de la diploïdie, et comment la médecine moderne peut-elle pallier les obstacles à la fécondation ?",
+  "schemas": [
+    {
+      "id": "svt-22-fecondation-etapes",
+      "titre": "Les étapes cytologiques de la fécondation humaine",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 760 360\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Étapes de la fécondation humaine\">\n  <rect width=\"760\" height=\"360\" fill=\"#ffffff\"/>\n  <text x=\"380\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e3a5f\">Chronologie de la fécondation (ampoule tubaire)</text>\n\n  <!-- Panel 1: Réaction acrosomique & fusion -->\n  <rect x=\"16\" y=\"38\" width=\"230\" height=\"270\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.2\"/>\n  <text x=\"131\" y=\"58\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#9a6b24\">A. Pénétration &amp; blocage</text>\n  <!-- Ovocyte arc -->\n  <circle cx=\"155\" cy=\"182\" r=\"76\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"2\" stroke-dasharray=\"4 3\"/>\n  <circle cx=\"155\" cy=\"182\" r=\"64\" fill=\"#fde68a\" stroke=\"#b45309\" stroke-width=\"2\"/>\n  <circle cx=\"155\" cy=\"182\" r=\"56\" fill=\"#fffbeb\" stroke=\"#92400e\" stroke-width=\"1.5\"/>\n  <!-- Granules corticaux -->\n  <circle cx=\"110\" cy=\"154\" r=\"3.5\" fill=\"#dc2626\"/>\n  <circle cx=\"105\" cy=\"172\" r=\"3.5\" fill=\"#dc2626\"/>\n  <circle cx=\"106\" cy=\"192\" r=\"3.5\" fill=\"#dc2626\"/>\n  <circle cx=\"114\" cy=\"210\" r=\"3.5\" fill=\"#dc2626\"/>\n  <!-- Spermatozoide 1 penetrant -->\n  <ellipse cx=\"95\" cy=\"182\" rx=\"11\" ry=\"6\" fill=\"#1e3a5f\"/>\n  <path d=\"M84 182 Q60 174 42 184 Q30 190 22 182\" fill=\"none\" stroke=\"#1e3a5f\" stroke-width=\"2\"/>\n  <!-- Acrosome enzymes -->\n  <circle cx=\"108\" cy=\"179\" r=\"2\" fill=\"#0f766e\"/>\n  <circle cx=\"111\" cy=\"184\" r=\"2\" fill=\"#0f766e\"/>\n  <circle cx=\"107\" cy=\"187\" r=\"2\" fill=\"#0f766e\"/>\n  <!-- Spermatozoide 2 bloque -->\n  <ellipse cx=\"78\" cy=\"126\" rx=\"9\" ry=\"5\" fill=\"#64748b\" transform=\"rotate(28 78 126)\"/>\n  <path d=\"M70 122 Q52 110 38 112\" fill=\"none\" stroke=\"#64748b\" stroke-width=\"1.6\"/>\n  <!-- 1er globule polaire -->\n  <circle cx=\"155\" cy=\"119\" r=\"7\" fill=\"#e2e8f0\" stroke=\"#475569\" stroke-width=\"1.2\"/>\n  <!-- Callouts Panel A -->\n  <circle cx=\"52\" cy=\"88\" r=\"10\" fill=\"#1e3a5f\"/><text x=\"52\" y=\"92\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#fff\">1</text>\n  <line x1=\"62\" y1=\"88\" x2=\"108\" y2=\"112\" stroke=\"#1e3a5f\" stroke-width=\"1\"/>\n  <text x=\"68\" y=\"83\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#1e293b\">Corona radiata</text>\n\n  <circle cx=\"52\" cy=\"252\" r=\"10\" fill=\"#1e3a5f\"/><text x=\"52\" y=\"256\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#fff\">2</text>\n  <line x1=\"62\" y1=\"248\" x2=\"96\" y2=\"218\" stroke=\"#1e3a5f\" stroke-width=\"1\"/>\n  <text x=\"68\" y=\"256\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#1e293b\">Zone pellucide</text>\n\n  <circle cx=\"52\" cy=\"284\" r=\"10\" fill=\"#0f766e\"/><text x=\"52\" y=\"288\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#fff\">3</text>\n  <line x1=\"60\" y1=\"276\" x2=\"104\" y2=\"196\" stroke=\"#0f766e\" stroke-width=\"1\"/>\n  <text x=\"68\" y=\"288\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#1e293b\">Réaction acrosomique</text>\n\n  <circle cx=\"198\" cy=\"284\" r=\"10\" fill=\"#dc2626\"/><text x=\"198\" y=\"288\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#fff\">4</text>\n  <line x1=\"190\" y1=\"276\" x2=\"116\" y2=\"212\" stroke=\"#dc2626\" stroke-width=\"1\"/>\n  <text x=\"198\" y=\"302\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#1e293b\">Granules corticaux</text>\n\n  <!-- Arrow A -> B -->\n  <path d=\"M250 175 L264 175\" stroke=\"#1e3a5f\" stroke-width=\"2.2\" marker-end=\"url(#arr22)\"/>\n\n  <!-- Panel 2: Activation & Pronuclei -->\n  <rect x=\"268\" y=\"38\" width=\"224\" height=\"270\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.2\"/>\n  <text x=\"380\" y=\"58\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#9a6b24\">B. Méiose II &amp; pronucléi</text>\n  <!-- Ovotide -->\n  <circle cx=\"380\" cy=\"176\" r=\"66\" fill=\"#fef3c7\" stroke=\"#92400e\" stroke-width=\"2.5\"/>\n  <circle cx=\"380\" cy=\"176\" r=\"56\" fill=\"#fffbeb\" stroke=\"#b45309\" stroke-width=\"1.4\"/>\n  <!-- 1er et 2e globules polaires -->\n  <circle cx=\"368\" cy=\"116\" r=\"7\" fill=\"#e2e8f0\" stroke=\"#475569\" stroke-width=\"1.2\"/>\n  <circle cx=\"392\" cy=\"116\" r=\"7\" fill=\"#cbd5e1\" stroke=\"#1e3a5f\" stroke-width=\"1.4\"/>\n  <!-- Pronucleus male -->\n  <circle cx=\"356\" cy=\"180\" r=\"18\" fill=\"#dbeafe\" stroke=\"#1d4ed8\" stroke-width=\"1.6\"/>\n  <text x=\"356\" y=\"184\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#1d4ed8\">n = 23</text>\n  <!-- Pronucleus femelle -->\n  <circle cx=\"404\" cy=\"180\" r=\"18\" fill=\"#fce7f3\" stroke=\"#be185d\" stroke-width=\"1.6\"/>\n  <text x=\"404\" y=\"184\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#be185d\">n = 23</text>\n  <!-- Callouts Panel B -->\n  <circle cx=\"445\" cy=\"86\" r=\"10\" fill=\"#1e3a5f\"/><text x=\"445\" y=\"90\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#fff\">5</text>\n  <line x1=\"435\" y1=\"90\" x2=\"398\" y2=\"113\" stroke=\"#1e3a5f\" stroke-width=\"1\"/>\n  <text x=\"380\" y=\"84\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#1e293b\">2e globule polaire</text>\n\n  <circle cx=\"315\" cy=\"272\" r=\"10\" fill=\"#1d4ed8\"/><text x=\"315\" y=\"276\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#fff\">6</text>\n  <line x1=\"322\" y1=\"264\" x2=\"350\" y2=\"198\" stroke=\"#1d4ed8\" stroke-width=\"1\"/>\n  <text x=\"380\" y=\"276\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#1e293b\">Pronucléi mâle et femelle</text>\n  <text x=\"380\" y=\"294\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9\" fill=\"#475569\">(membrane de fécondation imperméable)</text>\n\n  <!-- Arrow B -> C -->\n  <path d=\"M496 175 L510 175\" stroke=\"#1e3a5f\" stroke-width=\"2.2\" marker-end=\"url(#arr22)\"/>\n\n  <!-- Panel 3: Caryogamie & Zygote -->\n  <rect x=\"514\" y=\"38\" width=\"230\" height=\"270\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.2\"/>\n  <text x=\"629\" y=\"58\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#9a6b24\">C. Caryogamie &amp; zygote</text>\n  <!-- Cellule-oeuf -->\n  <circle cx=\"629\" cy=\"176\" r=\"66\" fill=\"#fef3c7\" stroke=\"#92400e\" stroke-width=\"2.5\"/>\n  <circle cx=\"629\" cy=\"176\" r=\"56\" fill=\"#ecfdf5\" stroke=\"#0f766e\" stroke-width=\"1.6\"/>\n  <!-- Noyau diploide / fuseau -->\n  <ellipse cx=\"629\" cy=\"176\" rx=\"30\" ry=\"22\" fill=\"#e0e7ff\" stroke=\"#3730a3\" stroke-width=\"1.8\"/>\n  <text x=\"629\" y=\"173\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#312e81\">2n = 46</text>\n  <text x=\"629\" y=\"187\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9\" fill=\"#3730a3\">XX ou XY</text>\n  <!-- Callouts Panel C -->\n  <circle cx=\"556\" cy=\"272\" r=\"10\" fill=\"#3730a3\"/><text x=\"556\" y=\"276\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#fff\">7</text>\n  <line x1=\"564\" y1=\"264\" x2=\"610\" y2=\"196\" stroke=\"#3730a3\" stroke-width=\"1\"/>\n  <text x=\"636\" y=\"275\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#1e293b\">Caryogamie (amphimixie)</text>\n\n  <circle cx=\"705\" cy=\"96\" r=\"10\" fill=\"#0f766e\"/><text x=\"705\" y=\"100\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#fff\">8</text>\n  <line x1=\"696\" y1=\"103\" x2=\"672\" y2=\"132\" stroke=\"#0f766e\" stroke-width=\"1\"/>\n  <text x=\"629\" y=\"94\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#1e293b\">Zygote diploïde (cellule-œuf)</text>\n\n  <defs>\n    <marker id=\"arr22\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#1e3a5f\"/>\n    </marker>\n  </defs>\n  <text x=\"380\" y=\"344\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" fill=\"#475569\">La fécondation rétablit la diploïdie (2n = 46), assure la monospermie et déclenche la 1re division embryonnaire.</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Corona radiata (cellules folliculaires entourant l’ovocyte)"
+        },
+        {
+          "num": 2,
+          "label": "Zone pellucide (enveloppe glycoprotéique spécifique de l’espèce)"
+        },
+        {
+          "num": 3,
+          "label": "Réaction acrosomique (libération d’enzymes lytiques)"
+        },
+        {
+          "num": 4,
+          "label": "Granules corticaux (exocytose bloquant la polyspermie)"
+        },
+        {
+          "num": 5,
+          "label": "Expulsion du 2e globule polaire (achèvement de la méiose II)"
+        },
+        {
+          "num": 6,
+          "label": "Pronucléi mâle et femelle (chacun à n = 23 chromosomes)"
+        },
+        {
+          "num": 7,
+          "label": "Caryogamie ou amphimixie (fusion des lots chromosomiques)"
+        },
+        {
+          "num": 8,
+          "label": "Zygote ou cellule-œuf diploïde (2n = 46 chromosomes)"
+        }
+      ]
+    },
+    {
+      "id": "svt-22-fivete",
+      "titre": "Principe et étapes clés de la FIVETE (Procréation Médicalement Assistée)",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 760 220\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Étapes de la FIVETE\">\n  <rect width=\"760\" height=\"220\" fill=\"#ffffff\"/>\n  <text x=\"380\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e3a5f\">Les 5 étapes de la FIVETE (Fécondation In Vitro et Transfert d’Embryon)</text>\n\n  <!-- 5 boxes -->\n  <rect x=\"18\" y=\"48\" width=\"130\" height=\"122\" rx=\"10\" fill=\"#eff6ff\" stroke=\"#1d4ed8\" stroke-width=\"1.5\"/>\n  <circle cx=\"83\" cy=\"68\" r=\"12\" fill=\"#1d4ed8\"/><text x=\"83\" y=\"72\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#fff\">1</text>\n  <text x=\"83\" y=\"98\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#1e3a5f\">Stimulation</text>\n  <text x=\"83\" y=\"114\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#334155\">ovarienne</text>\n  <text x=\"83\" y=\"136\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9\" fill=\"#475569\">(FSH exogène pour</text>\n  <text x=\"83\" y=\"149\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9\" fill=\"#475569\">plusieurs ovocytes)</text>\n\n  <path d=\"M150 109 L164 109\" stroke=\"#1e3a5f\" stroke-width=\"2\" marker-end=\"url(#arrFiv)\"/>\n\n  <rect x=\"168\" y=\"48\" width=\"130\" height=\"122\" rx=\"10\" fill=\"#f0fdf4\" stroke=\"#0f766e\" stroke-width=\"1.5\"/>\n  <circle cx=\"233\" cy=\"68\" r=\"12\" fill=\"#0f766e\"/><text x=\"233\" y=\"72\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#fff\">2</text>\n  <text x=\"233\" y=\"98\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0f766e\">Ponction &amp;</text>\n  <text x=\"233\" y=\"114\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#334155\">recueil gamètes</text>\n  <text x=\"233\" y=\"136\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9\" fill=\"#475569\">(ovocytes + sperme</text>\n  <text x=\"233\" y=\"149\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9\" fill=\"#475569\">capacité in vitro)</text>\n\n  <path d=\"M300 109 L314 109\" stroke=\"#1e3a5f\" stroke-width=\"2\" marker-end=\"url(#arrFiv)\"/>\n\n  <rect x=\"318\" y=\"48\" width=\"130\" height=\"122\" rx=\"10\" fill=\"#fefce8\" stroke=\"#ca8a04\" stroke-width=\"1.5\"/>\n  <circle cx=\"383\" cy=\"68\" r=\"12\" fill=\"#ca8a04\"/><text x=\"383\" y=\"72\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#fff\">3</text>\n  <text x=\"383\" y=\"98\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#92400e\">Fécondation</text>\n  <text x=\"383\" y=\"114\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#334155\">in vitro (37 °C)</text>\n  <text x=\"383\" y=\"136\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9\" fill=\"#475569\">(en boîte de culture</text>\n  <text x=\"383\" y=\"149\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9\" fill=\"#475569\">ou micro-injection ICSI)</text>\n\n  <path d=\"M450 109 L464 109\" stroke=\"#1e3a5f\" stroke-width=\"2\" marker-end=\"url(#arrFiv)\"/>\n\n  <rect x=\"468\" y=\"48\" width=\"130\" height=\"122\" rx=\"10\" fill=\"#fdf2f8\" stroke=\"#be185d\" stroke-width=\"1.5\"/>\n  <circle cx=\"533\" cy=\"68\" r=\"12\" fill=\"#be185d\"/><text x=\"533\" y=\"72\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#fff\">4</text>\n  <text x=\"533\" y=\"98\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#9d174d\">Culture</text>\n  <text x=\"533\" y=\"114\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#334155\">embryonnaire</text>\n  <text x=\"533\" y=\"136\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9\" fill=\"#475569\">(stade 4-8 cellules</text>\n  <text x=\"533\" y=\"149\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9\" fill=\"#475569\">ou blastocyste J5)</text>\n\n  <path d=\"M600 109 L614 109\" stroke=\"#1e3a5f\" stroke-width=\"2\" marker-end=\"url(#arrFiv)\"/>\n\n  <rect x=\"618\" y=\"48\" width=\"124\" height=\"122\" rx=\"10\" fill=\"#eef2ff\" stroke=\"#4338ca\" stroke-width=\"1.5\"/>\n  <circle cx=\"680\" cy=\"68\" r=\"12\" fill=\"#4338ca\"/><text x=\"680\" y=\"72\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#fff\">5</text>\n  <text x=\"680\" y=\"98\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#3730a3\">Transfert</text>\n  <text x=\"680\" y=\"114\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#334155\">in utero</text>\n  <text x=\"680\" y=\"136\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9\" fill=\"#475569\">(dépôt dans l’utérus</text>\n  <text x=\"680\" y=\"149\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9\" fill=\"#475569\">pour nidation)</text>\n\n  <defs>\n    <marker id=\"arrFiv\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\">\n      <path d=\"M 0 1 L 10 5 L 0 9 z\" fill=\"#1e3a5f\"/>\n    </marker>\n  </defs>\n  <text x=\"380\" y=\"198\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" fill=\"#475569\">La FIVETE contourne notamment les trompes obstruées ; l’ICSI pallie les infertilités masculines sévères.</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Stimulation ovarienne contrôlée (induction de la maturation de plusieurs follicules)"
+        },
+        {
+          "num": 2,
+          "label": "Ponction folliculaire échoguidée et préparation (capacitation) du sperme"
+        },
+        {
+          "num": 3,
+          "label": "Mise en contact des gamètes en laboratoire (FIV classique ou micro-injection ICSI)"
+        },
+        {
+          "num": 4,
+          "label": "Culture des embryons en étuve à 37 °C pendant 2 à 5 jours"
+        },
+        {
+          "num": 5,
+          "label": "Transfert d’un ou deux embryons dans la cavité utérine préparée par la progestérone"
+        }
+      ]
+    }
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Où se déroule normalement la fécondation chez la femme ?",
+      "options": [
+        "Dans la cavité utérine",
+        "Dans le tiers supérieur de la trompe de Fallope (ampoule tubaire)",
+        "Dans le vagin juste après le rapport sexuel",
+        "Directement à l’intérieur de l’ovaire"
+      ],
+      "correctIndex": 1,
+      "explanation": "L’ovocyte II expulsé par l’ovaire est capté par le pavillon de la trompe et rencontre les spermatozoïdes dans le tiers supérieur de la trompe."
+    },
+    {
+      "question": "Quel mécanisme empêche l’entrée d’un deuxième spermatozoïde dans l’ovocyte ?",
+      "options": [
+        "La réaction acrosomique",
+        "La capacitation",
+        "La réaction corticale (exocytose des granules corticaux)",
+        "L’expulsion du 1er globule polaire"
+      ],
+      "correctIndex": 2,
+      "explanation": "L’exocytose des granules corticaux durcit la zone pellucide et détruit les récepteurs aux spermatozoïdes : c’est le blocage de la polyspermie."
+    },
+    {
+      "question": "Quel est l’état nucléaire de l’ovocyte au moment exact où le spermatozoïde le pénètre ?",
+      "options": [
+        "Ovogonie diploïde en mitose",
+        "Ovocyte I bloqué en prophase I",
+        "Ovocyte II bloqué en métaphase II",
+        "Ovule mûr ayant déjà achevé sa méiose"
+      ],
+      "correctIndex": 2,
+      "explanation": "Chez la femme, l’ovocyte II est bloqué en métaphase II lors de l’ovulation ; c’est l’entrée du spermatozoïde qui déclenche l’achèvement de la méiose II."
+    }
   ],
   "sections": [
     {
-      "titre": "1. Le déroulement de la fécondation naturelle chez l'espèce humaine",
-      "explication_complete": [
-        "La fécondation naturelle correspond à la fusion d'un gamète mâle (le spermatozoïde) et d'un gamète femelle (l'ovocyte II) pour donner naissance à une cellule unique nommée zygote ou cellule-œuf. Cet événement biologique majeur se déroule généralement dans le tiers supérieur de la trompe de Fallope, précisément dans l'ampoule tubaire, quelques heures après un rapport sexuel fécondant.",
-        "Le parcours des spermatozoïdes du vagin jusqu'à l'ampoule tubaire est un véritable parcours du combattant semé d'obstacles anatomiques et biochimiques. Sur les millions de spermatozoïdes déposés lors de l'éjaculation, seule une centaine parvient au site de la fécondation. Durant leur ascension dans les voies génitales femelles, les spermatozoïdes subissent un ensemble de modifications physiologiques indispensables à leur pouvoir fécondant, regroupées sous le terme de capacitation.",
-        "La capacitation s'accompagne d'une modification de la membrane plasmique du spermatozoïde, caractérisée par une diminution de sa teneur en cholestérol et une augmentation de sa perméabilité aux ions calcium $\\text{Ca}^{2+}$. Cela confère au gamète mâle une hyper-mobilité (mouvements flagellaires amples et fouettés) essentielle pour traverser les enveloppes protectrices de l'ovocyte II."
-      ],
-      "encadres": [
+      "chiffre": "I",
+      "titre": "Conditions et lieu de rencontre des gamètes",
+      "chapeau": "La fécondation n’est possible que si les gamètes mâles et femelles se rejoignent dans un lieu précis, au cours d’une fenêtre temporelle étroite, après une maturation fonctionnelle indispensable.",
+      "sous_sections": [
         {
-          "type": "REGLE",
-          "titre": "Lieu et condition de la rencontre",
-          "contenu": "La fécondation humaine est interne et a lieu dans l'ampoule tubaire (tiers supérieur de la trompe de Fallope). Elle n'est possible que si l'ovulation a eu lieu et que l'ovocyte II (bloqué en métaphase II) est viable, sachant que sa durée de vie n'excède pas 24 heures après l'ovulation."
+          "lettre": "A",
+          "titre": "Migration des spermatozoïdes et rôle de la glaire cervicale",
+          "paragraphes": [
+            "Lors d’un rapport sexuel, 200 à 400 millions de spermatozoïdes sont déposés dans le vagin. Pour franchir le col de l’utérus, ils doivent traverser la **glaire cervicale**, un mucus sécrété par les glandes du col. En dehors de la période ovulatoire, son maillage glycoprotéique est serré et imperméable ; en période pré-ovulatoire (sous l’effet des œstrogènes), le maillage se relâche et forme des canaux parallèles qui filtrent et guident les spermatozoïdes normaux.",
+            "L’ascension dans l’utérus et les trompes est assurée par la mobilité flagellaire et les contractions de la paroi utéro-tubaire. Moins de quelques centaines de spermatozoïdes atteignent finalement le **tiers supérieur de la trompe de Fallope** (ampoule tubaire), lieu normal de la fécondation."
+          ]
         },
         {
-          "type": "METHODE",
-          "titre": "Chronologie des étapes de la fécondation",
-          "contenu": "L'analyse d'un sujet portant sur la fécondation doit suivre rigoureusement l'ordre chronologique : 1) La capacitation spermatique, 2) La traversée de la corona radiata et la réaction acrosomique au contact de la zone pellucide, 3) La fusion des membranes gamétiques, 4) La réaction corticale et le blocage de la polyspermie, 5) L'achèvement de la méiose de l'ovocyte II et l'amphimixie."
+          "lettre": "B",
+          "titre": "La capacitation et la période de fécondité",
+          "paragraphes": [
+            "Au moment de l’éjaculation, les spermatozoïdes sont mobiles mais incapables de féconder l’ovocyte. Durant leur traversée des voies génitales féminines (environ 5 à 7 heures), ils subissent la **capacitation** : élimination de glycoprotéines inhibitrices de leur membrane plasmique, déstabilisation de la membrane recouvrant l’acrosome et hyperactivation du flagelle.",
+            "La durée de vie de l’ovocyte II après ovulation est courte (**12 à 24 heures**), tandis que les spermatozoïdes survivent **3 à 5 jours** dans les voies génitales féminines. La **période de fécondité** s’étend donc d’environ 4 jours avant l’ovulation jusqu’à 1 jour après."
+          ]
         }
       ],
-      "formules": [
-        "n = 23 \\text{ chromosomes (gamète haploïde)}",
-        "2n = 46 \\text{ chromosomes (cellule-œuf diploïde)}"
+      "encadres_svt": [
+        {
+          "type": "definition",
+          "titre": "CAPACITATION",
+          "contenu": "Maturation biochimique finale que subissent les spermatozoïdes dans les voies génitales femelles (ou en milieu de culture approprié in vitro), indispensable pour qu’ils puissent réaliser la réaction acrosomique et féconder l’ovocyte II."
+        }
       ]
     },
     {
-      "titre": "2. Les étapes clés de la pénétration du spermatozoïde et la réaction corticale",
-      "explication_complete": [
-        "Au contact de l'ovocyte II entouré de sa corona radiata (cellules folliculaires) et de la zone pellucide (matrice extracellulaire riche en glycoprotéines dont la protéine ZP3), le spermatozoïde capacité déclenche sa réaction acrosomique. Cette réaction consiste en l'exocytose du contenu de l'acrosome, une vésicule située à l'apex de la tête du spermatozoïde.",
-        "L'acrosome libère des enzymes hydrolytiques puissantes telles que la hyaluronidase et l'acrosine. Ces enzymes creusent un tunnel dans la zone pellucide, permettant au spermatozoïde de progresser jusqu'à la membrane plasmique de l'ovocyte II. La fixation spécifique du spermatozoïde sur les récepteurs ZP3 de la zone pellucide déclenche la fusion des membranes plasmiques des deux gamètes.",
-        "Immédiatement après la fusion, l'ovocyte II subit la réaction corticale. Des granules corticaux situés sous la membrane plasmique ovocytaire libèrent leur contenu par exocytose dans l'espace perivitellin. Il s'ensuit une modification physico-chimique de la zone pellucide (réaction zonale) qui devient imperméable aux autres spermatozoïdes, garantissant ainsi le blocage rapide et définitif de la polyspermie."
+      "chiffre": "II",
+      "titre": "Les étapes cytologiques et moléculaires de la fécondation",
+      "chapeau": "Au contact de l’ovocyte II entouré de sa corona radiata et de sa zone pellucide, la fécondation se déroule selon une séquence précise garantissant la spécificité d’espèce et la monospermie.",
+      "schema_ids": [
+        "svt-22-fecondation-etapes"
       ],
-      "encadres": [
+      "sous_sections": [
         {
-          "type": "ATTENTION",
-          "titre": "Le statut chromosomique de l'ovocyte",
-          "contenu": "Ne pas confondre ovule et ovocyte II. Au moment de la fécondation, le gamète femelle n'est pas un ovule mûr, mais bien un ovocyte II bloqué en métaphase II. C'est l'entrée du spermatozoïde qui constitue le signal déclencheur de la reprise et de l'achèvement de la seconde division de méiose."
+          "lettre": "A",
+          "titre": "Reconnaissance, réaction acrosomique et fusion membranaire",
+          "paragraphes": [
+            "1. **Traversée de la corona radiata** : les spermatozoïdes capacités se fraient un passage entre les cellules folliculaires grâce aux mouvements hyperactifs de leur flagelle et à des enzymes membranaires (hyaluronidase).",
+            "2. **Reconnaissance spécifique et réaction acrosomique** : le spermatozoïde se lie à des récepteurs glycoprotéiques de la **zone pellucide** (notamment ZP3), propres à l’espèce humaine. Cette liaison déclenche la **réaction acrosomique** : fusion de la membrane de l’acrosome avec la membrane plasmique et libération d’enzymes lytiques (acrosine, hyaluronidase) qui digèrent localement un tunnel à travers la zone pellucide.",
+            "3. **Fusion des membranes plasmiques** : le premier spermatozoïde qui atteint l’espace périvitellin accole sa membrane plasmique à celle de l’ovocyte II. Les membranes fusionnent et le **noyau haploïde** ainsi que le **centriole proximal** du spermatozoïde pénètrent dans le cytoplasme ovocytaire (le flagelle et les mitochondries paternelles dégénèrent : l’ADN mitochondrial de l’enfant est donc exclusivement d’origine maternelle)."
+          ]
         },
         {
-          "type": "EXEMPLE_RESOLU",
-          "titre": "Conséquence d'un défaut de la réaction corticale",
-          "contenu": "Si la réaction corticale fait défaut, plusieurs spermatozoïdes peuvent pénétrer dans l'ovocyte (polyspermie). Le zygote obtenu possède alors un stock chromosomique anormal (triploïde $3n$ ou tétraploïde $4n$), ce qui entraîne invariablement un arrêt précoce du développement embryonnaire et une fausse couche spontanée."
+          "lettre": "B",
+          "titre": "Activation de l’ovocyte : blocage de la polyspermie et fin de la méiose II",
+          "paragraphes": [
+            "L’entrée du spermatozoïde provoque une vague d’ions $\\text{Ca}^{2+}$ dans le cytoplasme de l’ovocyte, déclenchant deux événements immédiats :",
+            "- **La réaction corticale (blocage de la polyspermie)** : les **granules corticaux** situés sous la membrane plasmique libèrent leur contenu par exocytose dans l’espace périvitellin. Leurs enzymes modifient chimiquement la zone pellucide (elle durcit et perd ses récepteurs ZP3), formant une **membrane de fécondation** imperméable à tout autre spermatozoïde. Ainsi, la **monospermie** est garantie.",
+            "- **L’achèvement de la méiose II** : l’ovocyte II, jusque-là bloqué en métaphase II, termine sa deuxième division méiotique et expulse le **2e globule polaire** dans l’espace périvitellin. Son noyau devient le **pronucléus femelle** ($n = 23$)."
+          ]
+        },
+        {
+          "lettre": "C",
+          "titre": "Formation des pronucléi, caryogamie et rétablissement de la diploïdie",
+          "paragraphes": [
+            "Dans le cytoplasme de l’ovotide, le noyau du spermatozoïde se décondense et gonfle pour former le **pronucléus mâle** ($n = 23$). Parallèlement, chaque pronucléus réplique son ADN (phase S) afin que chaque chromosome passe de 1 à 2 chromatides.",
+            "Guidés par les microtubules issus du centriole paternel, les deux pronucléi migrent l’un vers l’autre. Leurs enveloppes nucléaires disparaissent et leurs lots chromosomiques se mêlent sur le plan équatorial du premier fuseau mitotique : c’est la **caryogamie** (ou **amphimixie**). La diploïdie ($2n = 46$ chromosomes) est rétablie dans une cellule unique, le **zygote** (ou cellule-œuf), qui entre aussitôt dans sa première mitose (stade 2 cellules)."
+          ]
         }
       ],
-      "formules": [
-        "\\text{Ovocyte II } (n \\text{ chromosomes à 2 chromatides}) + \\text{ Spermatozoïde } (n \\text{ chromosomes à 1 chromatide}) \\rightarrow \\text{ Zygote } (2n \\text{ chromosomes})"
+      "encadres_svt": [
+        {
+          "type": "synthese",
+          "titre": "LES 3 CONSÉQUENCES FONDAMENTALES DE LA FÉCONDATION",
+          "contenu": "1) Rétablissement de la diploïdie ($n + n = 2n = 46$) ; 2) Détermination génétique du sexe par le spermatozoïde ($22 + X$ donne une fille $XX$, $22 + Y$ donne un garçon $XY$) ; 3) Brassage génétique (réunion aléatoire de deux gamètes uniques) et activation du développement embryonnaire."
+        }
       ]
     },
     {
-      "titre": "3. L'amphimixie et le rétablissement de la diploïdie",
-      "explication_complete": [
-        "Une fois à l'intérieur du cytoplasme ovocytaire, le noyau du spermatozoïde se décondense pour former le pronucléus mâle. Parallèlement, l'entrée du gamète mâle provoque l'achèvement de la seconde division de méiose de l'ovocyte II, avec l'expulsion du second globule polaire et la formation du pronucléus femelle.",
-        "Les deux pronucléus (mâle et femelle), haploïdes ($n = 23$), se rapprochent au centre de la cellule-œuf. Leurs enveloppes nucléaires respectives se dissolvent, et les chromosomes maternels et paternels se mélangent sur la plaque métastatique de la première division mitotique du zygote. C'est le phénomène de l'amphimixie.",
-        "L'amphimixie marque la fin de la fécondation et le début de l'embryogenèse. Elle permet le rétablissement du stock chromosomique diploïde caractéristique de l'espèce humaine ($2n = 46$ chromosomes), tout en assurant un brassage génétique interchromosomique et intrachromosomique garantissant la diversité génétique de la descendance."
+      "chiffre": "III",
+      "titre": "Infertilité humaine et Procréation Médicalement Assistée (PMA)",
+      "chapeau": "Environ 10 à 15 % des couples rencontrent des difficultés à concevoir naturellement. L’identification précise de la cause oriente vers une aide médicale adaptée.",
+      "schema_ids": [
+        "svt-22-fivete"
       ],
-      "encadres": [
+      "sous_sections": [
         {
-          "type": "REGLE",
-          "titre": "Définition de l'Amphimixie",
-          "contenu": "L'amphimixie est la fusion des matériels génétiques (les pronucléus) d'origine paternelle et maternelle. Elle rétablit la formule chromosomique diploïde $2n$ et initie la première mitose du développement embryonnaire."
-        }
-      ],
-      "formules": [
-        "n_{\\text{mâle}} (23) + n_{\\text{femelle}} (23) = 2n_{\\text{zygote}} (46)"
-      ]
-    },
-    {
-      "titre": "4. Stérilité humaine et techniques d'aide médicale à la procréation (PMA / FIVETE)",
-      "explication_complete": [
-        "La stérilité se définit par l'incapacité pour un couple d'obtenir une grossesse après une période d'au moins douze à vingt-quatre mois de rapports sexuels réguliers non protégés. Les causes de la stérilité peuvent être d'origine masculine (troubles de la spermatogenèse, azoospermie, asthénospermie, obstructions des canaux déférents) ou d'origine féminine (troubles de l'ovulation, obstructions des trompes de Fallope suite à des infections comme les salpingites, endométriose).",
-        "Face à ces pathologies de la fertilité, la médecine moderne propose des techniques d'aide médicale à la procréation (AMP ou PMA). La plus célèbre et la plus pratiquée est la Fécondation In Vitro et Transfert d'Embryon (FIVETE).",
-        "Le protocole de la FIVETE comporte plusieurs étapes rigoureuses : 1) La stimulation ovarienne contrôlée par des hormones (gonadotrophines) pour obtenir la maturation de plusieurs follicules ovariens ; 2) La ponction ovocytaire par voie transvaginale sous contrôle échographique ; 3) Le recueil du sperme et sa préparation en laboratoire ; 4) La mise en co-culture des gamètes dans un milieu nutritif adapté pour permettre la fécondation in vitro ; 5) Le suivi du développement embryonnaire in vitro jusqu'au stade de clivage (2 à 5 jours) ; 6) Le transfert d'un ou deux embryons de bonne qualité dans la cavité utérine de la patiente."
-      ],
-      "encadres": [
-        {
-          "type": "METHODE",
-          "titre": "Étapes clés de la FIVETE à retenir",
-          "contenu": "Pour rédiger une synthèse sur la FIVETE, l'ordre logique est impératif : Stimulation ovarienne $\\rightarrow$ Ponction ovocytaire $\\rightarrow$ Recueil du sperme $\\rightarrow$ Fécondation in vitro en laboratoire $\\rightarrow$ Culture embryonnaire $\\rightarrow$ Transfert embryonnaire dans l'utérus."
+          "lettre": "A",
+          "titre": "Les principales causes d’infertilité féminine et masculine",
+          "paragraphes": [
+            "**Causes féminines** : obstruction ou altération des trompes de Fallope (souvent séquelle d’infections sexuellement transmissibles non traitées comme *Chlamydia trachomatis* ou le gonocoque), troubles de l’ovulation (anovulation, syndrome des ovaires polykystiques), anomalie de la glaire cervicale ou de la cavité utérine (fibromes, endométriose).",
+            "**Causes masculines** : mises en évidence par le **spermogramme** : **oligospermie** (concentration insuffisante, $< 15$ millions/mL), **azoospermie** (absence totale de spermatozoïdes), **asthénospermie** (mobilité réduite) ou **tératospermie** (taux élevé de formes anormales)."
+          ]
         },
         {
-          "type": "ATTENTION",
-          "titre": "Différence entre FIV classique et ICSI",
-          "contenu": "En FIV classique, les spermatozoïdes sont déposés aux côtés de l'ovocyte dans une boîte de culture et la fécondation est spontanée. En cas d'oligo-asthéno-tératospermie sévère, on recourt à l'ICSI (Intra-Cytoplasmic Sperm Injection), qui consiste à micro-injecter un seul spermatozoïde directement dans le cytoplasme de l'ovocyte."
+          "lettre": "B",
+          "titre": "Les techniques de Procréation Médicalement Assistée (PMA)",
+          "paragraphes": [
+            "- **Insémination Artificielle (IA)** : dépôt direct de spermatozoïdes préparés dans la cavité utérine au moment de l’ovulation. Elle est indiquée en cas d’anomalie de la glaire cervicale ou d’oligospermie modérée.",
+            "- **FIVETE (Fécondation In Vitro et Transfert d’Embryon)** : conçue à l’origine pour les obstructions tubaires bilatérales, elle comporte 5 étapes : stimulation ovarienne contrôlée (injections d’hormones mimant FSH/LH), ponction folliculaire échoguidée, recueil et capacitation du sperme, fécondation in vitro en boîte de culture à 37 °C, puis transfert de 1 à 2 embryons dans l’utérus préparé par la progestérone.",
+            "- **ICSI (Intra-Cytoplasmic Sperm Injection)** : variante de la FIVETE indiquée dans les infertilités masculines sévères (oligo-asthéno-tératospermie extrême), consistant à micro-injecter directement un seul spermatozoïde sélectionné dans le cytoplasme de l’ovocyte II."
+          ]
         }
       ],
-      "formules": [
-        "\\text{Taux de succès global} = \\frac{\\text{Nombre de grossesses cliniques}}{\\text{Nombre de transferts embryonnaires}} \\times 100"
+      "encadres_svt": [
+        {
+          "type": "attention",
+          "titre": "SANTÉ PUBLIQUE AU SÉNÉGAL : PRÉVENTION DES IST ET INFERTILITÉ",
+          "contenu": "En Afrique de l’Ouest, une part majeure des infertilités féminines est d’origine tubaire (trompes bouchées à la suite d’infections génitales hautes mal soignées). Le dépistage et le traitement antibiotique précoce des IST chez les deux partenaires constituent la première prévention de la stérilité. Des centres de PMA existent aujourd’hui à Dakar, mais leur coût reste élevé."
+        }
       ]
+    }
+  ],
+  "conclusion": "La fécondation réalise une chorégraphie cellulaire de haute précision : capacitation, réaction acrosomique, blocage cortical de la polyspermie, fin de la méiose II et caryogamie rétablissent le caryotype diploïde $2n = 46$ et fondent un individu génétiquement unique. Pour comprendre comment l’organisme synchronise la production des gamètes et la réceptivité de l’utérus, il faut maintenant étudier la régulation neuro-hormonale des appareils reproducteurs (Leçon 23).",
+  "vocabulaire": [
+    {
+      "mot": "Capacitation",
+      "sens": "Maturation fonctionnelle des spermatozoïdes dans les voies génitales femelles, indispensable à la fécondation."
+    },
+    {
+      "mot": "Réaction acrosomique",
+      "sens": "Exocytose des enzymes de l’acrosome permettant au spermatozoïde de traverser la zone pellucide."
+    },
+    {
+      "mot": "Réaction corticale",
+      "sens": "Libération du contenu des granules corticaux rendant la zone pellucide imperméable (blocage de la polyspermie)."
+    },
+    {
+      "mot": "Monospermie",
+      "sens": "Pénétration d’un seul spermatozoïde dans l’ovocyte, condition indispensable à la viabilité de l’embryon."
+    },
+    {
+      "mot": "Pronucléus",
+      "sens": "Noyau haploïde ($n = 23$) d’origine mâle ou femelle présent dans l’ovotide avant la caryogamie."
+    },
+    {
+      "mot": "Caryogamie (amphimixie)",
+      "sens": "Fusion des lots chromosomiques des pronucléi mâle et femelle rétablissant la diploïdie ($2n = 46$)."
+    },
+    {
+      "mot": "FIVETE",
+      "sens": "Fécondation In Vitro et Transfert d’Embryon : technique de PMA réalisant la rencontre des gamètes hors du corps maternel."
+    },
+    {
+      "mot": "Spermogramme",
+      "sens": "Analyse biologique du sperme évaluant le nombre, la mobilité et la morphologie des spermatozoïdes."
     }
   ],
   "exercices": [
     {
       "numero": 1,
-      "type": "Application",
-      "titre": "Calcul du nombre de spermatozoïdes au site de fécondation",
-      "enonce": "Lors d'un rapport sexuel à Dakar, un homme éjacule un volume de $3\\text{ mL}$ de sperme contenant une concentration de $60 \\times 10^6$ spermatozoïdes par millilitre. Sachant que seulement $0{,}001\\%$\\ de ces spermatozoïdes parviennent vivants et capacités dans l'ampoule tubaire de la conjointe, calculez le nombre exact de spermatozoïdes atteignant le site de la fécondation.",
-      "corrige_etapes": [
-        "Étape 1 : Calculer le nombre total de spermatozoïdes dans l'éjaculat. Nombre total = Volume $\\times$ Concentration = $3\\text{ mL} \\times 60 \\times 10^6 \\text{ spermatozoïdes/mL} = 180 \\times 10^6$ spermatozoïdes.",
-        "Étape 2 : Appliquer le pourcentage de réussite du parcours tubaire ($0{,}001\\% = 10^{-5}$).",
-        "Étape 3 : Effectuer le calcul numérique : $180 \\times 10^6 \\times 10^{-5} = 1800$ spermatozoïdes.",
-        "Conclusion : Exactement $1800$ spermatozoïdes atteignent l'ampoule tubaire."
-      ],
+      "niveau": "Application",
+      "titre": "Chronologie des événements de la fécondation",
+      "enonce": "Remettez dans l’ordre chronologique exact les événements suivants de la fécondation humaine : (a) Caryogamie ; (b) Réaction acrosomique ; (c) Capacitation ; (d) Réaction corticale ; (e) Expulsion du 2e globule polaire ; (f) Fusion des membranes plasmiques des gamètes.",
+      "corrige": "Ordre chronologique exact : **(c) Capacitation** → **(b) Réaction acrosomique** → **(f) Fusion des membranes plasmiques** → **(d) Réaction corticale** (immédiate, empêchant la polyspermie) → **(e) Expulsion du 2e globule polaire** (achèvement de la méiose II) → **(a) Caryogamie** (rétablissement de la diploïdie $2n = 46$).",
       "necessite_schema": false
     },
     {
       "numero": 2,
-      "type": "Approfondissement",
-      "titre": "Analyse d'une anomalie de la zone pellucide",
-      "enonce": "Dans un laboratoire de recherche médicale à Saint-Louis, on étudie le cas d'une patiente stérile dont les ovocytes présentent une mutation sur le gène codant pour la glycoprotéine ZP3 de la zone pellucide. Décrivez les conséquences de cette anomalie sur la réaction acrosomique et expliquez pourquoi cette patiente ne peut concevoir naturellement.",
-      "corrige_etapes": [
-        "Étape 1 : Rappeler le rôle physiologique de la protéine ZP3. ZP3 est le récepteur membranaire spécifique des spermatozoïdes sur la zone pellucide de l'ovocyte.",
-        "Étape 2 : Analyser l'impact de la mutation. En l'absence de ZP3 fonctionnelle, les spermatozoïdes capacites ne peuvent pas se fixer à la surface de l'ovocyte.",
-        "Étape 3 : Expliquer la conséquence sur la réaction acrosomique. La fixation sur ZP3 étant le signal indispensable pour déclencher l'exocytose de l'acrosome, la réaction acrosomique ne se produit pas.",
-        "Conclusion : La pénétration du spermatozoïde est impossible, ce qui bloque la fécondation en amont et explique la stérilité de la patiente."
-      ],
+      "niveau": "Application",
+      "titre": "Rôle de la zone pellucide et polyspermie",
+      "enonce": "1. Pourquoi un spermatozoïde de mouton ne peut-il pas féconder un ovocyte de femme in vitro ?\n2. Que se passerait-il sur le plan chromosomique si deux spermatozoïdes fécondaient un même ovocyte II ? Quel mécanisme l’empêche normalement ?",
+      "corrige": "1. La zone pellucide porte des récepteurs glycoprotéiques (ZP3) **spécifiques de l’espèce** : la reconnaissance entre les protéines membranaires du spermatozoïde de mouton et la zone pellucide humaine est impossible.\n2. Deux spermatozoïdes apporteraient $23 + 23 = 46$ chromosomes aux $23$ de l’ovocyte, formant un zygote **triploïde** ($3n = 69$), non viable. Ce risque est empêché par la **réaction corticale** (exocytose des granules corticaux durcissant la zone pellucide et détruisant les récepteurs).",
       "necessite_schema": false
     },
     {
       "numero": 3,
-      "type": "Sujet_Examen",
-      "titre": "Protocole de FIVETE et choix thérapeutique au Sénégal",
-      "enonce": "Une femme de 32 ans résidant à Thiès consulte pour infertilité secondaire depuis 4 ans. L'hystérosalpingographie révèle une obstruction bilatérale irréversible des trompes de Fallope. Son conjoint présente un spermogramme normal. Le médecin propose une FIVETE. 1) Justifiez le choix de la FIVETE face à cette pathologie tubaire. 2) Décrivez les 4 grandes phases cliniques et biologiques de cette technique.",
-      "corrige_etapes": [
-        "Étape 1 : Justification médicale. L'obstruction bilatérale des trompes empêche la rencontre naturelle entre l'ovocyte et le spermatozoïde dans l'ampoule tubaire. La FIVETE contourne cet obstacle anatomique en réalisant la fécondation en dehors de l'organisme.",
-        "Étape 2 : Phase 1 (Stimulation ovarienne). Administration d'hormones pour stimuler le développement de plusieurs follicules ovariens matures.",
-        "Étape 3 : Phase 2 (Ponction et recueil). Ponction des ovocytes par voie transvaginale et recueil du sperme préparé en laboratoire.",
-        "Étape 4 : Phase 3 (Fécondation in vitro et culture). Mise en contact des gamètes dans une boîte de culture pour obtenir des embryons.",
-        "Étape 5 : Phase 4 (Transfert embryonnaire). Introduction d'un embryon directement dans la cavité utérine de la patiente."
-      ],
-      "necessite_schema": true,
-      "description_schema": "Schéma annoté comparant les voies génitales naturelles bloquées au niveau des trompes et le circuit extracorporel de la FIVETE (de la ponction ovarienne au transfert utérin)."
+      "niveau": "Approfondissement",
+      "titre": "Interprétation d’un spermogramme",
+      "enonce": "Un couple consulte à Dakar pour infertilité après 2 ans d’essai. Le bilan féminin (échographie, hystérosalpingographie, dosages hormonaux) est strictement normal. Le spermogramme de l’époux indique : volume = 3,2 mL ; concentration = $2 \\times 10^6$ spermatozoïdes/mL (normale $\\ge 15 \\times 10^6$/mL) ; mobilité progressive = 8 % (normale $\\ge 32$ %) ; formes typiques = 2 % (normale $\\ge 4$ %).\n1. Qualifiez précisément les trois anomalies observées sur ce spermogramme.\n2. Quelle technique de PMA est la plus adaptée à ce couple ? Justifiez.",
+      "corrige": "1. Les trois anomalies sont : une **oligospermie** sévère (concentration très faible), une **asthénospermie** (mobilité très réduite) et une **tératospermie** (faible proportion de formes normales) : on parle d’oligo-asthéno-tératospermie (OATS) sévère.\n2. L’**ICSI** (micro-injection intracytoplasmique d’un spermatozoïde dans l’ovocyte II) est la technique la plus adaptée, car les spermatozoïdes sont trop peu nombreux et trop peu mobiles pour réussir une insémination artificielle ou une FIV classique.",
+      "necessite_schema": false
     },
     {
       "numero": 4,
-      "type": "Application",
-      "titre": "Étude cytologique du réveil de l'ovocyte",
-      "enonce": "Un sujet d'examen d'SVT propose d'analyser l'évolution de la quantité d'ADN par cellule au cours de la fécondation chez une espèce animale dont le nombre haploïde est $n = 10$. Tracez par les mots l'évolution de la quantité d'ADN dans l'ovocyte II depuis l'entrée du spermatozoïde jusqu'à l'amphimixie.",
-      "corrige_etapes": [
-        "Étape 1 : État initial de l'ovocyte II bloqué en métaphase II (quantité d'ADN $Q$ avec 10 chromosomes à 2 chromatides).",
-        "Étape 2 : Entrée du spermatozoïde (contenant $0{,}5Q$ d'ADN, soit 10 chromosomes à 1 chromatide).",
-        "Étape 3 : Reprise et achèvement de la méiose ovocytaire avec expulsion du second globule polaire (perte de $0{,}5Q$). L'ovocyte devient un ovule mûr avec $0{,}5Q$ d'ADN.",
-        "Étape 4 : Amphimixie (fusion du pronucléus mâle $0{,}5Q$ et femelle $0{,}5Q$). La cellule-œuf reconstitue une quantité d'ADN totale de $1Q$ correspondant à $2n = 20$ chromosomes à 1 chromatide prêts à se répliquer pour la première mitose."
-      ],
+      "niveau": "Approfondissement",
+      "titre": "Évolution de la quantité d’ADN lors de la fécondation",
+      "enonce": "Soit $q$ la quantité d’ADN contenue dans un gamète haploïde à chromosomes simples (1 chromatide par chromosome).\n1. Quelle est la quantité d’ADN du spermatozoïde et de l’ovocyte II juste avant la fécondation ?\n2. Quelle est la quantité d’ADN dans le zygote juste après l’expulsion du 2e globule polaire, puis juste avant la première métaphase mitotique ?",
+      "corrige": "1. Le spermatozoïde a achevé sa méiose : ses 23 chromosomes sont à 1 chromatide, soit une quantité d’ADN égale à **$q$**. L’ovocyte II est bloqué en métaphase II : ses 23 chromosomes sont encore à 2 chromatides, soit une quantité d’ADN égale à **$2q$**.\n2. Après expulsion du 2e globule polaire (qui emporte $q$), le pronucléus femelle a $q$ et le pronucléus mâle a $q$ (total **$2q$** dans la cellule). Avant la 1re métaphase mitotique, chaque pronucléus réplique son ADN (phase S) : la quantité totale passe à **$4q$** (46 chromosomes à 2 chromatides), puis est partagée équitablement ($2q$ dans chacune des 2 cellules-filles).",
       "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "niveau": "Sujet_Examen",
+      "titre": "Type BAC S2 — Expériences sur la capacitation et la réaction acrosomique",
+      "enonce": "On réalise trois cultures in vitro d’ovocytes II de mammifère en présence de spermatozoïdes de la même espèce :\n- Expérience 1 : spermatozoïdes fraîchement éjaculés + ovocytes II intacts → 0 % de fécondation.\n- Expérience 2 : spermatozoïdes préalablement incubés 6 h dans du liquide utéro-tubaire + ovocytes II intacts → 82 % de fécondation.\n- Expérience 3 : spermatozoïdes de l’expérience 2 + ovocytes II traités par des anticorps anti-ZP3 → 0 % de fécondation.\nAnalysez chaque expérience et déduisez deux conditions indispensables à la fécondation.",
+      "corrige": "- **Expériences 1 et 2** : les spermatozoïdes fraîchement éjaculés ne peuvent pas féconder l’ovocyte, alors qu’après 6 h d’incubation dans le liquide utéro-tubaire, 82 % des ovocytes sont fécondés. **Déduction 1** : la **capacitation** (maturation biochimique dans les voies génitales femelles) est une condition indispensable à la fécondation.\n- **Expérience 3** : le blocage des récepteurs glycoprotéiques ZP3 de la zone pellucide par des anticorps empêche totalement la fécondation malgré des spermatozoïdes capacités. **Déduction 2** : la reconnaissance spécifique entre le spermatozoïde et les récepteurs **ZP3** de la zone pellucide est indispensable pour déclencher la réaction acrosomique et la pénétration.",
+      "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "niveau": "Sujet_Examen",
+      "titre": "Type BAC S2 — Indication et étapes de la FIVETE",
+      "enonce": "Madame D., 32 ans, présente une obstruction bilatérale des trompes de Fallope diagnostiquée par hystérosalpingographie. Son cycle ovarien et le spermogramme de son mari sont normaux.\n1. Expliquez pourquoi une grossesse naturelle est impossible chez ce couple.\n2. Expliquez pourquoi une simple insémination artificielle serait inefficace.\n3. Présentez dans l’ordre les grandes étapes de la FIVETE qui permettront de contourner cet obstacle.",
+      "corrige": "1. Les trompes étant obstruées des deux côtés, l’ovocyte II expulsé par l’ovaire et les spermatozoïdes venus de l’utérus **ne peuvent pas se rencontrer** dans l’ampoule tubaire.\n2. L’insémination artificielle dépose les spermatozoïdes dans l’utérus, mais ils restent bloqués avant les trompes bouchées : la rencontre des gamètes demeure impossible.\n3. La **FIVETE** contourne totalement les trompes : (1) stimulation ovarienne hormonale ; (2) ponction des ovocytes directement dans les ovaires ; (3) recueil et capacitation du sperme ; (4) fécondation in vitro en laboratoire puis culture embryonnaire 2 à 5 jours ; (5) transfert de l’embryon directement dans la cavité utérine pour la nidation.",
+      "necessite_schema": true
     }
   ],
   "quiz": [
     {
-      "question": "Quel est le lieu anatomique normal de la fécondation chez la femme ?",
+      "question": "Dans quelle partie de l’appareil génital féminin a lieu la fécondation ?",
       "options": [
-        "L'utérus",
-        "Le tiers supérieur de la trompe de Fallope (ampoule tubaire)",
         "Le vagin",
-        "L'ovire"
-      ],
-      "correctIndex": 1,
-      "explanation": "La fécondation se déroule normalement dans l'ampoule tubaire, située dans le tiers supérieur de la trompe de Fallope."
-    },
-    {
-      "question": "Quel est l'état nucléaire exact de l'ovocyte au moment où le spermatozoïde y pénètre ?",
-      "options": [
-        "Ovocyte I diploïde (2n)",
-        "Ovocyte II bloqué en métaphase II (n)",
-        "Ovule fécondé",
-        "Globule polaire"
-      ],
-      "correctIndex": 1,
-      "explanation": "Chez la femme, l'ovocyte est bloqué en métaphase de la seconde division de méiose au moment de l'ovulation et de la fécondation."
-    },
-    {
-      "question": "Quel est le rôle principal de la réaction acrosomique ?",
-      "options": [
-        "Empêcher la polyspermie",
-        "Permettre au spermatozoïde de traverser la zone pellucide grâce à des enzymes",
-        "Nourrir l'embryon",
-        "Activer la capacitation dans le vagin"
-      ],
-      "correctIndex": 1,
-      "explanation": "La réaction acrosomique libère des enzymes hydrolytiques (hyaluronidase, acrosine) qui digèrent la zone pellucide."
-    },
-    {
-      "question": "Qu'est-ce que la réaction corticale ?",
-      "options": [
-        "Une division cellulaire de l'embryon",
-        "Un mécanisme chimique bloquant la polyspermie en modifiant la zone pellucide",
-        "La formation du placenta",
-        "L'implantation utérine"
-      ],
-      "correctIndex": 1,
-      "explanation": "La réaction corticale modifie l'enveloppe de l'ovocyte pour empêcher l'entrée d'autres spermatozoïdes après la première fusion."
-    },
-    {
-      "question": "Comment appelle-t-on la fusion des pronucléus mâle et femelle ?",
-      "options": [
-        "La mitose",
-        "La capacitation",
-        "L'amphimixie",
-        "La cytodiérèse"
+        "Le col de l’utérus",
+        "Le tiers supérieur de la trompe de Fallope",
+        "Le corps de l’utérus"
       ],
       "correctIndex": 2,
-      "explanation": "L'amphimixie désigne la fusion des deux pronucléus pour rétablir la diploïdie (2n)."
+      "explanation": "L’ampoule tubaire (tiers supérieur de la trompe) est le lieu normal de rencontre des gamètes."
     },
     {
-      "question": "Quelle technique de PMA est indiquée en cas d'obstruction bilatérale des trompes de Fallope ?",
+      "question": "Qu’est-ce que la capacitation ?",
       "options": [
-        "L'insémination artificielle simple",
-        "La FIVETE (Fécondation In Vitro Et Transfert d'Embryon)",
-        "La contraception orale",
-        "La ligature des trompes"
+        "La fusion des deux pronucléi",
+        "La maturation fonctionnelle des spermatozoïdes dans les voies génitales femelles",
+        "La division du zygote en deux cellules",
+        "L’épaississement de la muqueuse utérine"
       ],
       "correctIndex": 1,
-      "explanation": "La FIVETE permet de contourner des trompes obstruées en réalisant la fécondation au laboratoire."
+      "explanation": "La capacitation rend les spermatozoïdes aptes à réaliser la réaction acrosomique."
+    },
+    {
+      "question": "Quelle structure du spermatozoïde libère les enzymes digérant la zone pellucide ?",
+      "options": [
+        "Le flagelle",
+        "La pièce intermédiaire",
+        "L’acrosome",
+        "Le centriole"
+      ],
+      "correctIndex": 2,
+      "explanation": "L’acrosome contient des enzymes lytiques (acrosine, hyaluronidase) libérées lors de la réaction acrosomique."
+    },
+    {
+      "question": "Quel événement empêche la polyspermie ?",
+      "options": [
+        "La réaction corticale",
+        "L’ovulation",
+        "La capacitation",
+        "La mitose"
+      ],
+      "correctIndex": 0,
+      "explanation": "L’exocytose des granules corticaux durcit la zone pellucide et bloque l’entrée d’autres spermatozoïdes."
+    },
+    {
+      "question": "Que déclenche l’entrée du spermatozoïde sur le noyau de l’ovocyte II ?",
+      "options": [
+        "Le début de la prophase I",
+        "L’achèvement de la méiose II et l’expulsion du 2e globule polaire",
+        "La destruction du 1er globule polaire",
+        "L’arrêt des divisions cellulaires"
+      ],
+      "correctIndex": 1,
+      "explanation": "L’ovocyte II bloqué en métaphase II achève sa méiose II et expulse le 2e globule polaire."
+    },
+    {
+      "question": "Combien de chromosomes possède chaque pronucléus chez l’Homme ?",
+      "options": [
+        "46 chromosomes",
+        "23 chromosomes",
+        "92 chromosomes",
+        "12 chromosomes"
+      ],
+      "correctIndex": 1,
+      "explanation": "Chaque pronucléus est haploïde (n = 23 chromosomes)."
+    },
+    {
+      "question": "Comment nomme-t-on la fusion des lots chromosomiques des deux pronucléi ?",
+      "options": [
+        "La caryogamie (ou amphimixie)",
+        "La nidation",
+        "La spermiogenèse",
+        "La gastrulation"
+      ],
+      "correctIndex": 0,
+      "explanation": "La caryogamie rétablit la diploïdie (2n = 46) dans la cellule-œuf."
+    },
+    {
+      "question": "Quel gamète détermine le sexe génétique du futur enfant ?",
+      "options": [
+        "L’ovocyte II",
+        "Le spermatozoïde (porteur de X ou de Y)",
+        "Le 2e globule polaire",
+        "Les cellules de la corona radiata"
+      ],
+      "correctIndex": 1,
+      "explanation": "L’ovocyte apporte toujours un chromosome X ; le spermatozoïde apporte X (fille XX) ou Y (garçon XY)."
+    },
+    {
+      "question": "Quelle est la durée de vie approximative de l’ovocyte II après l’ovulation ?",
+      "options": [
+        "12 à 24 heures",
+        "5 à 7 jours",
+        "14 jours",
+        "1 mois"
+      ],
+      "correctIndex": 0,
+      "explanation": "L’ovocyte II reste fécondable pendant environ 24 heures seulement."
+    },
+    {
+      "question": "En période ovulatoire, comment est le maillage de la glaire cervicale ?",
+      "options": [
+        "Serré et imperméable",
+        "Lâche et filant, favorable au passage des spermatozoïdes",
+        "Totalement absent",
+        "Acide et spermicide"
+      ],
+      "correctIndex": 1,
+      "explanation": "Sous l’action des œstrogènes, la glaire cervicale devient abondante, filante et perméable."
+    },
+    {
+      "question": "Pour quelle cause d’infertilité la FIVETE est-elle particulièrement indiquée ?",
+      "options": [
+        "Une obstruction bilatérale des trompes de Fallope",
+        "Une simple carence en fer",
+        "Une hyperglycémie",
+        "Une infection cutanée"
+      ],
+      "correctIndex": 0,
+      "explanation": "La FIVETE court-circuite les trompes obstruées en réalisant la fécondation en laboratoire."
+    },
+    {
+      "question": "En quoi consiste l’ICSI ?",
+      "options": [
+        "Une échographie des ovaires",
+        "L’injection directe d’un spermatozoïde dans le cytoplasme de l’ovocyte",
+        "Un traitement antibiotique",
+        "Un dosage hormonal sanguin"
+      ],
+      "correctIndex": 1,
+      "explanation": "L’ICSI (micro-injection intracytoplasmique) est utilisée en cas d’infertilité masculine sévère."
     }
   ],
   "fiche_memo": [
-    "Lieu de la fécondation : Tiers supérieur de la trompe de Fallope (ampoule tubaire).",
-    "Capacitation : Acquisition du pouvoir fécondant par le spermatozoïde dans les voies génitales femelles.",
-    "Réaction acrosomique : Exocytose de l'acrosome permettant le franchissement de la zone pellucide.",
-    "Réaction corticale : Mécanisme cellulaire rapide empêchant la polyspermie.",
-    "Amphimixie : Fusion des pronucléus mâle et femelle rétablissant la diploïdie (2n = 46).",
-    "FIVETE : Technique de PMA contournant les obstacles tubaires par une fécondation extracorporelle."
+    "Lieu normal de la fécondation : tiers supérieur de la trompe de Fallope (ampoule tubaire).",
+    "Durée de vie : ovocyte II ≈ 24 h ; spermatozoïdes ≈ 3 à 5 jours dans les voies génitales féminines.",
+    "Séquence clé : Capacitation → Traversée corona radiata → Réaction acrosomique (ZP3) → Fusion membranaire → Réaction corticale (monospermie) → Fin de méiose II (2e GP) → Pronucléi → Caryogamie ($2n = 46$).",
+    "Conséquences : rétablissement de la diploïdie, détermination du sexe ($XX$ ou $XY$), unicité génétique et début du développement embryonnaire.",
+    "PMA : Insémination artificielle (glaire/oligospermie modérée), FIVETE (trompes obstruées), ICSI (infertilité masculine sévère)."
   ],
   "lexique": [
     {
-      "terme": "Amphimixie",
-      "definition": "Fusion des noyaux (pronucléus) du spermatozoïde et de l'ovocyte donnant naissance au zygote."
+      "terme": "Ampoule tubaire",
+      "definition": "Tiers supérieur élargi de la trompe de Fallope où a lieu la fécondation."
     },
     {
-      "terme": "Capacitation",
-      "definition": "Ensemble des modifications physiologiques subies par les spermatozoïdes dans l'appareil génital femelle."
+      "terme": "Zone pellucide",
+      "definition": "Enveloppe glycoprotéique entourant l’ovocyte, responsable de la spécificité d’espèce."
     },
     {
-      "terme": "FIVETE",
-      "definition": "Fécondation In Vitro Et Transfert d'Embryon, technique d'aide médicale à la procréation."
-    },
-    {
-      "terme": "Pronucléus",
-      "definition": "Noyau haploïde d'un gamète après la fécondation et avant leur fusion définitive."
-    },
-    {
-      "terme": "Zona pellucide",
-      "definition": "Enveloppe glycoprotéique entourant l'ovocyte II et jouant un rôle clé dans la reconnaissance spermatique."
+      "terme": "Polyspermie",
+      "definition": "Pénétration anormale de plusieurs spermatozoïdes dans un même ovocyte, létale chez l’Homme."
     },
     {
       "terme": "Zygote",
-      "definition": "Cellule-œuf issue de la fusion des gamètes, première étape du développement embryonnaire."
+      "definition": "Cellule-œuf diploïde ($2n = 46$) issue de la fécondation."
+    },
+    {
+      "terme": "ICSI",
+      "definition": "Micro-injection intracytoplasmique d’un seul spermatozoïde directement dans l’ovocyte II."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Localisation",
+      "front": "Où se déroule la fécondation humaine ?",
+      "back": "Dans le tiers supérieur de la trompe de Fallope (ampoule tubaire)."
+    },
+    {
+      "tag": "Préparation",
+      "front": "Qu’est-ce que la capacitation ?",
+      "back": "Maturation biochimique des spermatozoïdes dans les voies génitales femelles, indispensable à la réaction acrosomique."
+    },
+    {
+      "tag": "Monospermie",
+      "front": "Comment l’ovocyte empêche-t-il l’entrée d’un 2e spermatozoïde ?",
+      "back": "Par la réaction corticale : exocytose des granules corticaux qui durcit la zone pellucide et détruit les récepteurs ZP3."
+    },
+    {
+      "tag": "Méiose",
+      "front": "Que provoque l’entrée du spermatozoïde sur l’ovocyte II ?",
+      "back": "L’achèvement de la méiose II et l’expulsion du 2e globule polaire."
+    },
+    {
+      "tag": "Génétique",
+      "front": "Qu’est-ce que la caryogamie (amphimixie) ?",
+      "back": "La fusion des lots chromosomiques des pronucléi mâle ($n=23$) et femelle ($n=23$), rétablissant la diploïdie ($2n=46$)."
+    },
+    {
+      "tag": "PMA",
+      "front": "Différence entre FIVETE et ICSI ?",
+      "back": "Dans la FIVETE, les gamètes sont mis en contact en boîte de culture ; dans l’ICSI, un seul spermatozoïde est micro-injecté dans l’ovocyte."
     }
   ],
   "metadata_future": {
     "wolof_pret": false
-  },
-  "partie": "Programme officiel",
-  "resume_court": "Étude approfondie de la fécondation naturelle (capacitation, réaction acrosomique, réaction corticale, amphimixie) et des techniques de PMA comme la FIVETE pour traiter la stérilité."
+  }
 }

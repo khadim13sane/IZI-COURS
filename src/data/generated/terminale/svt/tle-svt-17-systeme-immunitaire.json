@@ -1,208 +1,436 @@
 {
   "id": "tle-svt-17-systeme-immunitaire",
+  "template": "svt_manuel",
   "niveau": "terminale",
   "serie": "L2, S1, S2",
   "matiere": "svt",
+  "partie": "Partie III — Immunologie",
   "numero_chapitre": 17,
   "titre_chapitre": "Le système immunitaire : soi, non-soi, organes et cellules",
+  "resume_court": "Définition biologique du soi (CMH / HLA, groupes sanguins ABO et Rhésus), non-soi et soi modifié (antigènes), organes lymphoïdes centraux (moelle osseuse, thymus) et périphériques (ganglions, rate), origine et maturation des cellules immunitaires (phagocytes, lymphocytes B et T).",
+  "accroche": "Chaque jour, notre organisme est exposé à des milliards de bactéries, virus et parasites, tout en abritant nos propres cellules. Pour nous défendre sans nous attaquer nous-mêmes, le système immunitaire sait distinguer avec une précision moléculaire ce qui nous appartient (le soi) de tout élément étranger ou altéré (le non-soi).",
   "duree_heures": 4.5,
   "objectifs_pedagogiques": [
-    "Expliquer la reconnaissance du soi et du non-soi a travers les marqueurs du CMH et les antigenes",
-    "Distinguer les organes lymphoïdes centraux et peripheriques dans l'anatomie fonctionnelle du systeme immunitaire",
-    "Identifier l'origine, la differenciation et le role des principales cellules immunitaires",
-    "Comprendre les mecanismes cellulaires de la reponse immunitaire innee et adaptee"
+    "Définir les notions de soi (marqueurs du CMH/HLA et groupes sanguins ABO/Rh), de non-soi et de soi modifié.",
+    "Distinguer les organes lymphoïdes centraux (moelle osseuse rouge, thymus) et périphériques (ganglions lymphatiques, rate).",
+    "Identifier l’origine, le lieu de maturation (immunocompétence) et le rôle des principales cellules immunitaires (phagocytes, lymphocytes B, LT4, LT8)."
   ],
   "prerequis": [
-    "Notions de base sur la cellule eucaryote et la membrane plasmique",
-    "Connaissance generale de la circulation sanguine et lymphatique",
-    "Notions de proteines et d'acides amines"
+    "Structure de la membrane plasmique (glycoprotéines) et expression génétique.",
+    "Composition du sang et de la lymphe (Leçon 14)."
+  ],
+  "introduction": [
+    "L'**immunologie** étudie les mécanismes permettant à l'organisme de maintenir son intégrité biologique face aux agents pathogènes (bactéries, virus, parasites) et aux cellules anormales (cellules cancéreuses ou infectées).",
+    "Cette défense repose sur la reconnaissance moléculaire du **soi** et du **non-soi**, assurée par un réseau d'**organes lymphoïdes** et de **cellules immunitaires** (leucocytes) issus de la moelle osseuse rouge."
+  ],
+  "problematique": "Sur quels marqueurs moléculaires repose la distinction entre le soi et le non-soi, et comment naissent et mûrissent les cellules du système immunitaire ?",
+  "schemas": [
+    {
+      "id": "schema-organes-lymphoides-maturation",
+      "titre": "Organes lymphoïdes centraux et périphériques : naissance et maturation des lymphocytes",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 740 245\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Naissance, maturation dans les organes lymphoïdes centraux et stockage dans les organes périphériques\">\n  <rect x=\"0\" y=\"0\" width=\"740\" height=\"245\" fill=\"#ffffff\"/>\n  <!-- 1. Moelle osseuse rouge -->\n  <rect x=\"20\" y=\"76\" width=\"166\" height=\"92\" rx=\"10\" fill=\"#fdf0ed\" stroke=\"#b83b2a\" stroke-width=\"2\"/>\n  <text x=\"103\" y=\"102\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"11.5\" font-weight=\"800\" fill=\"#b83b2a\">1. MOELLE OSSEUSE</text>\n  <text x=\"103\" y=\"122\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"10.5\" fill=\"#1e293b\" class=\"svt-label-text\">Cellules souches</text>\n  <text x=\"103\" y=\"138\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"10.5\" fill=\"#1e293b\" class=\"svt-label-text\">Naissance de tous</text>\n  <text x=\"103\" y=\"154\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"10.5\" fill=\"#1e293b\" class=\"svt-label-text\">les leucocytes</text>\n\n  <!-- Flèche haute -> Maturation LB dans moelle -->\n  <path d=\"M 186 96 L 258 58\" fill=\"none\" stroke=\"#1e3a6e\" stroke-width=\"2.2\"/>\n  <polygon points=\"254,54 265,54 259,63\" fill=\"#1e3a6e\"/>\n  <rect x=\"266\" y=\"22\" width=\"194\" height=\"68\" rx=\"9\" fill=\"#edf2f8\" stroke=\"#1e3a6e\" stroke-width=\"1.8\"/>\n  <text x=\"363\" y=\"44\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"11.5\" font-weight=\"800\" fill=\"#1e3a6e\">2. MATURATION LB</text>\n  <text x=\"363\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"10.5\" fill=\"#1e293b\" class=\"svt-label-text\">Dans la moelle osseuse</text>\n  <text x=\"363\" y=\"78\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#1e3a6e\">(récepteurs BCR)</text>\n\n  <!-- Flèche basse -> Thymus (maturation LT) -->\n  <path d=\"M 186 148 L 258 184\" fill=\"none\" stroke=\"#0f766e\" stroke-width=\"2.2\"/>\n  <polygon points=\"259,179 265,188 254,188\" fill=\"#0f766e\"/>\n  <rect x=\"266\" y=\"154\" width=\"194\" height=\"68\" rx=\"9\" fill=\"#d1fae5\" stroke=\"#0f766e\" stroke-width=\"1.8\"/>\n  <text x=\"363\" y=\"176\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"11.5\" font-weight=\"800\" fill=\"#0f766e\">3. THYMUS (LT)</text>\n  <text x=\"363\" y=\"194\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"10.5\" fill=\"#1e293b\" class=\"svt-label-text\">Maturation des LT4 et LT8</text>\n  <text x=\"363\" y=\"210\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0f766e\">(récepteurs TCR)</text>\n\n  <!-- Convergence vers 4. Organes lymphoïdes périphériques -->\n  <path d=\"M 460 56 L 522 104 M 460 188 L 522 140\" fill=\"none\" stroke=\"#b07c22\" stroke-width=\"2.2\"/>\n  <rect x=\"524\" y=\"68\" width=\"196\" height=\"108\" rx=\"10\" fill=\"#f9f4e7\" stroke=\"#b07c22\" stroke-width=\"2\"/>\n  <text x=\"622\" y=\"94\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"11.5\" font-weight=\"800\" fill=\"#9a6b19\">4. ORGANES PÉRIPHÉRIQUES</text>\n  <text x=\"622\" y=\"116\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"10.5\" fill=\"#1e293b\" class=\"svt-label-text\">Ganglions lymphatiques,</text>\n  <text x=\"622\" y=\"132\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"10.5\" fill=\"#1e293b\" class=\"svt-label-text\">Rate, Amygdales</text>\n  <text x=\"622\" y=\"156\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0f766e\">→ Rencontre avec l’antigène</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "moelle osseuse rouge (organe central) : production de toutes les cellules sanguines et immunitaires"
+        },
+        {
+          "num": 2,
+          "label": "maturation des lymphocytes B dans la moelle (acquisition du récepteur BCR / anticorps membranaire)"
+        },
+        {
+          "num": 3,
+          "label": "thymus (organe central) : maturation des lymphocytes T4 et T8 (récepteur TCR + sélection)"
+        },
+        {
+          "num": 4,
+          "label": "organes lymphoïdes périphériques (ganglions, rate) : stockage et lieu de la réponse immunitaire"
+        }
+      ]
+    }
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Quels sont les deux organes lymphoïdes CENTRAUX (primaires) chez l’Homme ?",
+      "options": [
+        "La rate et les ganglions",
+        "La moelle osseuse rouge et le thymus",
+        "Le foie et les reins",
+        "Les poumons et le cœur"
+      ],
+      "correctIndex": 1,
+      "explanation": "La moelle osseuse rouge et le thymus assurent la naissance et la maturation (immunocompétence) des lymphocytes."
+    },
+    {
+      "question": "Que représentent les molécules du CMH (ou HLA chez l’Homme) portées par nos cellules nucléées ?",
+      "options": [
+        "Des antigènes bactériens",
+        "La carte d’identité moléculaire génétique du soi",
+        "Des anticorps circulants",
+        "Des hormones digestives"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le CMH/HLA est propre à chaque individu (sauf vrais jumeaux) et définit le soi biologique."
+    },
+    {
+      "question": "Où les lymphocytes T acquièrent-ils leur immunocompétence ?",
+      "options": [
+        "Dans la rate",
+        "Dans le thymus",
+        "Dans le pancréas",
+        "Dans les ganglions"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les pré-LT nés dans la moelle migrent dans le thymus pour y devenir des LT4 et LT8 immunocompétents."
+    }
   ],
   "sections": [
     {
-      "titre": "1. Le concept du Soi et du Non-soi : Les marqueurs biologiques",
-      "explication_complete": [
-        "L'integrite de l'organisme pluricellulaire depend de sa capacite a distinguer ses propres constituants, designes par le terme de Soi, des elements etrangers ou alteres, designes par le Non-soi. Cette discrimination repose sur l'existence de molecules exprimees a la surface des cellules : les marqueurs du Complexe Majeur d'Histocompatibilite (CMH), appeles systeme HLA (Human Leukocyte Antigen) chez l'Homme.",
-        "Le systeme HLA est code par un ensemble de genes situes sur le bras court du chromosome 6. Ce polymorphisme extremement eleve fait que la probabilite pour deux individus (hors vrais jumeaux) de posseder le meme profil HLA est quasi nulle. On distingue deux classes principales de molecules du CMH : les molecules de classe I, exprimees a la surface de toutes les cellules nuclees de l'organisme et qui presentent des antigenes endogenes aux lymphocytes T $CD8^+$, et les molecules de classe II, restreintes aux cellules presentatrices d'antigenes (CPA) professionnelles (macrophages, cellules dendritiques, lymphocytes B) et qui presentent des antigenes exogenes aux lymphocytes T $CD4^+$.",
-        "Tout element ne portant pas ces signatures moleculaires propres a l'individu est reconnu comme etant du Non-soi. Cela inclut les agents pathogenes microbiens (bacteries, virus, champignons, parasites), les cellules tumorales presentant des modifications de surface, ainsi que les greffons d'organes issus d'un donneur incompatible. La reconnaissance de ces antigenes declenche la reponse immunitaire."
-      ],
-      "encadres": [
+      "titre": "I. Le soi, le non-soi et le soi modifié",
+      "sous_sections": [
         {
-          "type": "REGLE",
-          "titre": "Definition du Soi moleculaire",
-          "contenu": "Le Soi correspond a l'ensemble des molecules codees par le genome de l'individu et presentes sur ses cellules. Il est constitue du Soi moleculaire strict (molecules du CMH) et du Soi modifie (molecules alterees par un virus ou une mutation cancereuse)."
-        },
-        {
-          "type": "ATTENTION",
-          "titre": "Exception des hematies",
-          "contenu": "Les hematies (globules rouges) chez l'Homme ne possedent pas de noyau et, par consequent, n'expriment pas de molecules du CMH de classe I ou II. Leur appartenance au Soi est determinee par d'autres systemes de groupes sanguins, notamment le systeme ABO et le systeme Rhesus."
+          "numero": "A",
+          "titre": "Marqueurs du soi (CMH/HLA, groupes sanguins) et notion d’antigène",
+          "contenu": [
+            "Le **soi** d'un individu correspond à l'ensemble des molécules résultant de l'expression de son génome, principalement les glycoprotéines membranaires du **CMH** (**Complexe Majeur d'Histocompatibilité**, appelé **HLA** chez l'Homme), présentes sur toutes les cellules nucléées (CMH-I) et sur les cellules présentatrices d'antigène (CMH-II). Le polymorphisme extrême des gènes HLA rend chaque individu unique (sauf vrais jumeaux) et explique le **rejet d'allogreffe**.",
+            "Sur les hématies (sans noyau), les marqueurs de surface définissent les **groupes sanguins ABO** (agglutinogènes A, B) et **Rhésus** ($Rh^+/Rh^-$). Tout élément étranger à l'organisme (**non-soi** : bactéries, virus, greffon étranger) ou cellule du soi altérée (**soi modifié** : cellule cancéreuse ou infectée) capable de déclencher une réponse immunitaire est appelé **antigène**."
+          ],
+          "encadres_svt": [
+            {
+              "type": "definition",
+              "titre": "COMPATIBILITÉ TRANSFUSIONNELLE ABO",
+              "contenu": "Un individu de groupe **O** (aucun antigène A/B sur ses hématies) est **donneur universel** de globules rouges ; un individu de groupe **AB** (aucun anticorps anti-A/anti-B dans son plasma) est **receveur universel**."
+            }
+          ]
         }
-      ],
-      "formules": [
-        "\\text{CMH I} \\rightarrow \\text{T CD8}^+",
-        "\\text{CMH II} \\rightarrow \\text{T CD4}^+"
       ]
     },
     {
-      "titre": "2. Architecture anatomique : Les organes lymphoïdes",
-      "explication_complete": [
-        "L'ensemble des structures anatomiques impliquees dans la defense immunitaire est appele systeme lymphoïde. On le divise fonctionnellement en deux categories : les organes lymphoïdes centraux (ou primaires) et les organes lymphoïdes peripheriques (ou secondaires).",
-        "Les organes lymphoïdes centraux sont le siege de la lymphopoiese, c'est-a-dire la production et la maturation des lymphocytes a partir de cellules souches hematopoietiques pluripotentes. La moelle osseuse rouge est le lieu de formation de toutes les cellules sanguines et de maturation des lymphocytes B (LB). Le thymus, situe dans le mediastin, est le lieu de maturation des lymphocytes T (LT). C'est dans ces organes que les lymphocytes acquierent leur immunocompetence et leur tolerance au Soi.",
-        "Les organes lymphoïdes peripheriques comprennent les ganglions lymphatiques, la rate, ainsi que les tissus lymphoïdes associes aux muqueuses (MALT, GALT dans le tube digestif). Ils constituent les sites ou les lymphocytes naifs rencontrent les antigenes apportés par les liquides biologiques et initient la reponse immunitaire adaptative. La rate filtre le sang et reagit aux antigenes sanguins, tandis que les ganglions filtrent la lymphe drainee des tissus."
-      ],
-      "encadres": [
+      "titre": "II. Organes lymphoïdes et cellules immunitaires",
+      "sous_sections": [
         {
-          "type": "METHODE",
-          "titre": "Distinction fonctionnelle des organes lymphoïdes",
-          "contenu": "Pour ne pas confondre primaire et secondaire, retiendrez la regle suivante : les organes primaires (moelle et thymus) fabriquent et eduquent les cellules sans necessiter d'antigene. Les organes secondaires (rate, ganglions) stockent ces cellules pretes a combatre et les mettent en contact direct avec les antigenes."
+          "numero": "A",
+          "titre": "Organes centraux vs périphériques et familles de leucocytes",
+          "contenu": [
+            "Toutes les cellules immunitaires naissent dans la **moelle osseuse rouge**. Les **organes lymphoïdes centraux** (**moelle osseuse** pour les **LB** ; **thymus** pour les **LT4** et **LT8**) assurent leur maturation (**immunocompétence** : acquisition des récepteurs **BCR** ou **TCR** et élimination des clones auto-réactifs). Les cellules matures rejoignent ensuite les **organes lymphoïdes périphériques** (**ganglions lymphatiques**, **rate**, amygdales), véritables lieux de rencontre avec les antigènes.",
+            "Deux grandes lignées coopèrent : (1) les **phagocytes** (granulocytes / polynucléaires et monocytes → **macrophages** et cellules dendritiques), acteurs de l'immunité innée et de la présentation d'antigènes ; (2) les **lymphocytes** (**LB** producteurs d'anticorps, **LT4** pivots coordonnateurs, **LT8** futurs tueurs cytotoxiques), acteurs de l'immunité spécifique."
+          ],
+          "schema_ids": [
+            "schema-organes-lymphoides-maturation"
+          ],
+          "encadres_svt": [
+            {
+              "type": "attention",
+              "titre": "EXPÉRIENCE DE THYMECTOMIE CHEZ LA SOURIS",
+              "contenu": "Une souris privée de thymus à la naissance (ou souris mutante « nude » sans thymus) ne produit **aucun lymphocyte T** et ne rejette plus les greffes de peau étrangères, prouvant le rôle indispensable du thymus dans la maturation des LT."
+            }
+          ]
         }
-      ],
-      "formules": []
+      ]
+    }
+  ],
+  "conclusion": [
+    "La reconnaissance moléculaire du soi (CMH/HLA) et la maturation rigoureuse des lymphocytes B et T dans les organes centraux préparent l'organisme à réagir de façon ciblée contre tout antigène.",
+    "La Leçon 18 détaille le déroulement complet de la **réponse immunitaire** (innée puis adaptative humorale et cellulaire)."
+  ],
+  "vocabulaire": [
+    {
+      "mot": "Soi / Non-soi",
+      "sens": "ensemble des molécules propres à l’individu (CMH/HLA) / éléments étrangers déclenchant une défense"
     },
     {
-      "titre": "3. Les cellules de l'immunite : Origine et diversite",
-      "explication_complete": [
-        "Toutes les cellules du systeme immunitaire deriveent d'une cellule souche commune dans la moelle osseuse : la cellule souche hematopoietique (CSH). Celle-ci s'engage soit dans la lignee myeloide, soit dans la lignee lymphoïde.",
-        "La lignee myeloide donne naissance aux erythrocytes, aux plaquettes, ainsi qu'aux leucocytes de l'immunite innee : les phagocytes (macrophages, polynucléaires neutrophiles, eosinophiles, basophiles) et les cellules dendritiques. Ces cellules interviennent rapidement de maniere non specifique lors de l'agression.",
-        "La lignee lymphoïde produit les lymphocytes B, les lymphocytes T et les cellules NK (Natural Killer). Les lymphocytes B se differencient en plasmocytes secreteurs d'anticorps (immunoglobulines). Les lymphocytes T se divisent en lymphocytes $CD4^+$ (auxiliaires ou helpers) et $CD8^+$ (cytotoxiques). Les cellules NK detruisent les cellules infectees ou tumorales de maniere non restreinte par le CMH."
-      ],
-      "encadres": [
-        {
-          "type": "EXEMPLE_RESOLU",
-          "titre": "Analyse d'une formule sanguine",
-          "contenu": "Un examen cytologique montre une hyperleucocytose a predominance de lymphocytes chez un patient atteint d'une infection virale a Dakar. Interpretation : la proliferation lymphocytaire temoigne de l'activation de la reponse adaptative specifique dirigée contre le virus."
-        }
-      ],
-      "formules": []
+      "mot": "CMH (HLA)",
+      "sens": "glycoprotéines membranaires codées par des gènes très polymorphes définissant l’identité biologique"
+    },
+    {
+      "mot": "Antigène",
+      "sens": "molécule étrangère ou modifiée reconnue par les récepteurs immunitaires et déclenchant une réponse"
+    },
+    {
+      "mot": "Organes lymphoïdes centraux",
+      "sens": "moelle osseuse rouge et thymus, lieux de naissance et de maturation des lymphocytes"
+    },
+    {
+      "mot": "Immunocompétence",
+      "sens": "capacité acquise par un lymphocyte à reconnaître un antigène spécifique sans attaquer le soi"
+    },
+    {
+      "mot": "Phagocytes",
+      "sens": "leucocytes (macrophages, granulocytes, cellules dendritiques) capables d’ingérer et détruire les microbes"
     }
   ],
   "exercices": [
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Identification des marqueurs du CMH",
-      "enonce": "Dans un hopital de Saint-Louis, un patient subit un test de compatibilite tissulaire avant une greffe renale. Expliquez pourquoi un donneur possedant un profil HLA different de celui du receveur entraine le rejet du greffon.",
+      "titre": "Compatibilité de greffes de peau (autogreffe, isogreffe, allogreffe)",
+      "enonce": "Chez des souris de souches A et B : une greffe A → A est acceptée ; une greffe A → jumeau vrai de A est acceptée ; une greffe B → A est rejetée en 12 jours. Nommer chaque greffe et expliquer à l’aide du CMH.",
       "corrige_etapes": [
-        "1. Rappeler que le systeme HLA represente le CMH chez l'Homme, constituant la carte d'identite biologique de chaque individu.",
-        "2. Indiquer que les molecules du CMH du donneur sont etrangeres (Non-soi) pour le systeme immunitaire du receveur.",
-        "3. Conclure que les lymphocytes T du receveur reconnaissent ces molecules etrangeres et declenchent une reponse immunitaire cytotoxique entrainant la destruction du greffon."
+        "A → A = autogreffe (acceptée : même CMH). A → vrai jumeau = isogreffe (acceptée : même génome donc même CMH).",
+        "B → A = allogreffe (rejetée : les molécules du CMH de B sont reconnues comme du non-soi par les LT de A)."
       ],
       "necessite_schema": false
     },
     {
       "numero": 2,
-      "type": "Approfondissement",
-      "titre": "Rolle compare des organes lymphoïdes",
-      "enonce": "A l'aide de vos connaissances, etablissez un tableau comparatif precis entre la moelle osseuse et les ganglions lymphatiques en precisant leur type, leur localisation et leur role fonctionnel.",
+      "type": "Application",
+      "titre": "Détermination d’un groupe sanguin ABO et Rhésus",
+      "enonce": "On mélange des gouttes de sang d’un patient avec trois sérums-tests : Anti-A → agglutination ; Anti-B → pas d’agglutination ; Anti-Rh → agglutination. Quel est le groupe sanguin du patient ? Quels groupes peut-il recevoir ?",
       "corrige_etapes": [
-        "1. Caracteriser la moelle osseuse : organe lymphoïde primaire, situe dans les cavites osseuses, lieu de production de toutes les cellules sanguines et de maturation des LB.",
-        "2. Caracteriser les ganglions lymphatiques : organes lymphoïdes secondaires, repartis le long des vaisseaux lymphatiques, lieux de filtration de la lymphe et d'activation des lymphocytes par les antigenes.",
-        "3. Synthetiser sous forme de tableau ou de paragraphes structures mettant en evidence la complementarite entre production/maturation (primaire) et stockage/activation (secondaire)."
+        "Agglutination avec Anti-A et Anti-Rh, aucune avec Anti-B → présence d’antigènes A et Rhésus, absence de B : groupe A+.",
+        "Il peut recevoir du sang des groupes A+, A−, O+ et O−."
       ],
       "necessite_schema": false
     },
     {
       "numero": 3,
-      "type": "Sujet_Examen",
-      "titre": "Analyse de populations cellulaires immunitaires",
-      "enonce": "Au cours d'une fievre palustre observee dans un centre de sante a Thies, une analyse sanguine revele une augmentation marquee des monocytes et des lymphocytes. Decrivez le role de ces deux types cellulaires dans la defense immunitaire.",
+      "type": "Approfondissement",
+      "titre": "Rôle du thymus et de la moelle osseuse (expérience d’irradiation)",
+      "enonce": "On irradie une souris (destruction de la moelle osseuse) puis on la thymectomise. Si on lui greffe uniquement de la moelle osseuse, elle produit des LB mais aucun LT. Si on lui greffe moelle + thymus, elle retrouve LB et LT. Interpréter.",
       "corrige_etapes": [
-        "1. Identifier les monocytes comme des precurseurs circulants des macrophages, acteurs majeurs de l'immunite innee par phagocytose et presentation antigenique.",
-        "2. Identifier les lymphocytes (B et T) comme les acteurs de l'immunite adaptative specifique (production d'anticorps et destruction cellulaire ciblee).",
-        "3. Expliquer la cooperation cellulaire : les macrophages phagocytent le parasite (Plasmodium) et presentent ses antigenes aux lymphocytes pour amorcer la reponse adaptative."
+        "La moelle osseuse contient les cellules souches et assure seule la maturation des LB.",
+        "La maturation des LT exige obligatoirement le passage des pré-LT dans le thymus."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Distinction récepteur BCR (LB) vs récepteur TCR (LT)",
+      "enonce": "Pourquoi un lymphocyte B peut-il reconnaître directement un antigène libre dans le sang, alors qu’un lymphocyte T exige la présentation d’un peptide par une molécule du CMH ?",
+      "corrige_etapes": [
+        "Le BCR des LB est un anticorps membranaire capable de fixer directement un antigène libre en solution.",
+        "Le TCR des LT ne reconnaît que le complexe « peptide antigénique + CMH » présenté à la surface d’une cellule présentatrice d’antigène (double reconnaissance)."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "Type BAC S2 — Maîtrise des connaissances : soi, organes et cellules immunitaires",
+      "enonce": "Partie I — Maîtrise des connaissances (Type BAC S2, 6 points). Présenter les bases moléculaires de la reconnaissance du soi et du non-soi, puis expliquer à l’aide d’un schéma la naissance et la maturation des cellules immunitaires.",
+      "corrige_etapes": [
+        "Introduction : Définir l’intégrité de l’organisme et annoncer le plan.",
+        "I. Soi et non-soi : CMH/HLA (carte d’identité génétique, rejet d’allogreffe), groupes sanguins ABO/Rh, antigènes (non-soi et soi modifié).",
+        "II. Organes et cellules : schéma moelle osseuse → LB (BCR) et thymus → LT4/LT8 (TCR) → ganglions/rate. Rôles des phagocytes (macrophages) et des lymphocytes.",
+        "Conclusion : Cette organisation prépare une réponse immunitaire spécifique et efficace."
+      ],
+      "necessite_schema": true,
+      "description_schema": "Schéma des organes lymphoïdes centraux et périphériques."
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Type BAC S2 — Exploitation de document : maladie hémolytique du nouveau-né (Rhésus)",
+      "enonce": "Partie II — Compétences méthodologiques (Type BAC S2). Une mère Rh− porte un premier enfant Rh+ sans problème, mais lors d’une seconde grossesse avec un fœtus Rh+, des anticorps maternels anti-Rh traversent le placenta et détruisent les hématies fœtales. Expliquer et indiquer la prévention médicale.",
+      "corrige_etapes": [
+        "Lors du 1er accouchement, des hématies fœtales Rh+ passent dans le sang maternel et immunisent la mère (production de lymphocytes mémoires anti-Rh).",
+        "Lors de la 2e grossesse Rh+, la réponse secondaire rapide produit des anticorps anti-Rh qui traversent le placenta. Prévention : injection d’immunoglobulines anti-Rh à la mère dans les 72 h après le 1er accouchement pour détruire les hématies fœtales avant immunisation."
       ],
       "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "Quel est le principal role des organes lymphoïdes primaires ?",
+      "question": "Quelles cellules portent les molécules du CMH de classe I ?",
       "options": [
-        "Filtrer la lymphe",
-        "Produire et maturer les lymphocytes",
-        "Stocker les anticorps circulants",
-        "Detruire les hematies vieillissantes"
+        "Uniquement les hématies",
+        "Toutes les cellules nucléées de l’organisme",
+        "Uniquement les bactéries",
+        "Uniquement les plaquettes"
       ],
       "correctIndex": 1,
-      "explanation": "Les organes lymphoïdes primaires (moelle osseuse et thymus) assurent la production et la maturation des lymphocytes."
+      "explanation": "Toutes les cellules nucléées expriment le CMH-I (les hématies sans noyau n’en ont pas)."
     },
     {
-      "question": "Où s'effectue la maturation des lymphocytes T ?",
+      "question": "Dans quel cas une greffe entre deux individus est-elle acceptée sans traitement immunosuppresseur ?",
       "options": [
-        "Dans la rate",
-        "Dans la moelle osseuse",
+        "Entre deux inconnus",
+        "Entre deux vrais jumeaux (isogreffe)",
+        "Entre deux espèces différentes",
+        "Jamais"
+      ],
+      "correctIndex": 1,
+      "explanation": "Deux vrais jumeaux possèdent exactement les mêmes allèles du CMH."
+    },
+    {
+      "question": "Un donneur de groupe O− possède sur ses hématies :",
+      "options": [
+        "Antigènes A et B",
+        "Aucun antigène A, B ni Rhésus",
+        "Antigène Rhésus uniquement",
+        "Anticorps A"
+      ],
+      "correctIndex": 1,
+      "explanation": "L’absence d’antigènes A, B et Rh fait du groupe O− le donneur universel de globules rouges."
+    },
+    {
+      "question": "Où naissent TOUS les leucocytes (phagocytes, LB et LT) ?",
+      "options": [
         "Dans le thymus",
-        "Dans les ganglions lymphatiques"
+        "Dans la moelle osseuse rouge",
+        "Dans la rate",
+        "Dans le foie adulte"
       ],
-      "correctIndex": 2,
-      "explanation": "Le thymus est l'organe lymphoïde central specialise dans la maturation des lymphocytes T."
+      "correctIndex": 1,
+      "explanation": "L’hématopoïèse a lieu dans la moelle osseuse rouge des os plats et épiphyses."
     },
     {
-      "question": "Que signifient les initiales HLA ?",
+      "question": "Où les lymphocytes B acquièrent-ils leur immunocompétence ?",
       "options": [
-        "Human Leukocyte Antigen",
-        "Hormone Lymphocytic Action",
-        "Human Lymphatic Association",
-        "Histocompatibility Lymphocyte Antibody"
+        "Dans le thymus",
+        "Dans la moelle osseuse rouge",
+        "Dans l’estomac",
+        "Dans les reins"
       ],
-      "correctIndex": 0,
-      "explanation": "HLA designe les antigenes leucocytaires humains, equivalents des molecules du CMH."
+      "correctIndex": 1,
+      "explanation": "B comme Bone marrow (moelle osseuse)."
     },
     {
-      "question": "Quelle cellule exprime des molecules du CMH de classe II ?",
+      "question": "Où se déroule la rencontre entre lymphocytes matures et antigènes ?",
       "options": [
-        "Les hematies",
-        "Toutes les cellules nuclees",
-        "Uniquement les cellules presentatrices d'antigenes",
-        "Les plaquettes sanguines"
+        "Dans le thymus",
+        "Dans les organes lymphoïdes périphériques (ganglions, rate)",
+        "Dans le cœur",
+        "Dans la moelle épinière"
       ],
-      "correctIndex": 2,
-      "explanation": "Les molecules du CMH II sont exclusives aux cellules presentatrices d'antigenes (CPA)."
+      "correctIndex": 1,
+      "explanation": "Ganglions lymphatiques et rate sont les lieux de déclenchement de la réponse adaptative."
     },
     {
-      "question": "Quelle est la cellule source de toutes les cellules sanguines ?",
+      "question": "Comment appelle-t-on le récepteur antigénique membranaire d’un lymphocyte B ?",
+      "options": [
+        "TCR",
+        "BCR (anticorps membranaire)",
+        "CMH",
+        "ATPase"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le BCR reconnaît directement un antigène libre."
+    },
+    {
+      "question": "Quelle propriété particulière caractérise la reconnaissance antigénique par le TCR des lymphocytes T ?",
+      "options": [
+        "Il reconnaît l’antigène libre",
+        "Il exige une double reconnaissance : peptide antigénique associé au CMH",
+        "Il ne reconnaît que l’eau",
+        "Il détruit les hématies"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les LT reconnaissent un peptide présenté par une molécule du CMH."
+    },
+    {
+      "question": "Qu’est-ce que le « soi modifié » ?",
+      "options": [
+        "Un virus libre",
+        "Une cellule de l’organisme altérée (cancéreuse ou infectée par un virus)",
+        "Un globule rouge normal",
+        "Un vaccin"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les cellules infectées ou tumorales présentent des peptides anormaux sur leur CMH-I."
+    },
+    {
+      "question": "Quel type de cellule dérive du monocyte sanguin en migrant dans les tissus ?",
       "options": [
         "Le lymphocyte B",
-        "La cellule souche hematopoietique",
         "Le macrophage",
-        "Le thymocyte"
+        "L’hématie",
+        "La plaquette"
       ],
       "correctIndex": 1,
-      "explanation": "La cellule souche hematopoietique pluripotente situee dans la moelle osseuse donne naissance a toutes les lignees sanguines."
+      "explanation": "Les monocytes se différencient en macrophages phagocytaires dans les tissus."
+    },
+    {
+      "question": "Pourquoi les ganglions du cou gonflent-ils lors d’une angine ?",
+      "options": [
+        "Parce qu’ils se détruisent",
+        "À cause de la multiplication intense des lymphocytes activés par l’antigène",
+        "À cause d’un excès de globules rouges",
+        "À cause du manque d’eau"
+      ],
+      "correctIndex": 1,
+      "explanation": "La prolifération clonale dans les ganglions provoque une adénopathie."
+    },
+    {
+      "question": "Quelle sélection subissent les lymphocytes immatures dans les organes centraux ?",
+      "options": [
+        "Sélection de ceux qui attaquent le soi",
+        "Élimination des clones auto-réactifs (tolérance au soi)",
+        "Destruction de tous les LB",
+        "Aucune sélection"
+      ],
+      "correctIndex": 1,
+      "explanation": "La sélection négative élimine les lymphocytes dangereux dirigés contre le soi."
     }
   ],
   "fiche_memo": [
-    "Le Soi moleculaire est defini par les glycoproteines du CMH (systeme HLA chez l'Homme).",
-    "Les molecules CMH I sont exprimees sur toutes les cellules nuclees ; les CMH II le sont sur les CPA.",
-    "Les organes lymphoïdes primaires (moelle osseuse, thymus) assurent la genese et la maturation des lymphocytes.",
-    "Les organes lymphoïdes secondaires (rate, ganglions, MALT) abritent la rencontre entre antigenes et lymphocytes.",
-    "La lignee myeloide produit les phagocytes et cellules dendritiques (immunite innee).",
-    "La lignee lymphoïde produit les lymphocytes B, T et cellules NK (immunite adaptative)."
+    "Soi = marqueurs génétiques du CMH (HLA chez l’Homme, sur toutes les cellules nucléées) + groupes sanguins ABO et Rhésus sur les hématies.",
+    "Non-soi = éléments étrangers (bactéries, virus, greffon étranger) ; Soi modifié = cellules cancéreuses ou infectées → antigènes.",
+    "Organes lymphoïdes centraux : Moelle osseuse rouge (naissance de tous les leucocytes + maturation LB/BCR) et Thymus (maturation LT4 et LT8 / TCR + sélection).",
+    "Organes lymphoïdes périphériques : Ganglions lymphatiques, rate, amygdales (stockage et rencontre avec l’antigène).",
+    "Cellules immunitaires : Phagocytes (granulocytes, macrophages, cellules dendritiques = immunité innée + CPA) et Lymphocytes (LB, LT4, LT8 = immunité adaptative)."
   ],
   "lexique": [
     {
-      "terme": "CMH",
-      "definition": "Complexe Majeur d'Histocompatibilite, ensemble de genes codant pour les glycoproteines de reconnaissance du Soi."
+      "terme": "CMH / HLA",
+      "definition": "Complexe Majeur d’Histocompatibilité (Human Leukocyte Antigen), marqueur moléculaire du soi."
     },
     {
-      "terme": "HLA",
-      "definition": "Human Leukocyte Antigen, designation des molecules du CMH chez l'espece humaine."
+      "terme": "Antigène",
+      "definition": "Toute molécule reconnue comme étrangère ou anormale déclenchant une réponse immunitaire."
     },
     {
-      "terme": "Antigene",
-      "definition": "Substance etrangere capable de declencher une reponse immunitaire specifique."
+      "terme": "Organes lymphoïdes centraux",
+      "definition": "Moelle osseuse rouge et thymus où se fait la maturation des lymphocytes."
     },
     {
-      "terme": "Immunocompetence",
-      "definition": "Capacite d'un lymphocyte a reconnaitre un antigene specifique et a repondre."
+      "terme": "Immunocompétence",
+      "definition": "Aptitude d’un lymphocyte mature à reconnaître un antigène précis tout en tolérant le soi."
     },
     {
-      "terme": "Phagocytose",
-      "definition": "Processus par lequel une cellule ingere et detruit des particules etrangeres ou des debris."
+      "terme": "BCR / TCR",
+      "definition": "Récepteurs antigéniques membranaires respectifs des lymphocytes B et des lymphocytes T."
+    },
+    {
+      "terme": "Allogreffe",
+      "definition": "Greffe entre deux individus génétiquement différents de la même espèce, sujette au rejet."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Soi",
+      "front": "Quels marqueurs définissent le soi biologique sur les cellules nucléées et sur les hématies ?",
+      "back": "Cellules nucléées : molécules du CMH (HLA). Hématies : antigènes des groupes sanguins ABO et Rhésus."
+    },
+    {
+      "tag": "Organes",
+      "front": "Distinguer organes lymphoïdes centraux et périphériques.",
+      "back": "Centraux (moelle osseuse rouge, thymus) : naissance et maturation (immunocompétence). Périphériques (ganglions, rate) : stockage et rencontre avec l’antigène."
+    },
+    {
+      "tag": "Maturation",
+      "front": "Où naissent et où mûrissent les LB et les LT ?",
+      "back": "Tous naissent dans la moelle osseuse rouge. Les LB mûrissent dans la moelle (BCR) ; les LT migrent dans le thymus pour mûrir (TCR)."
+    },
+    {
+      "tag": "Reconnaissance",
+      "front": "Différence entre la reconnaissance antigénique d’un LB et d’un LT ?",
+      "back": "Le LB (BCR) reconnaît un antigène libre ; le LT (TCR) exige un peptide présenté par le CMH d’une cellule (double reconnaissance)."
+    },
+    {
+      "tag": "Transfusion",
+      "front": "Pourquoi O− est-il donneur universel et AB+ receveur universel de globules rouges ?",
+      "back": "O− n’a aucun antigène A, B ni Rh sur ses hématies ; AB+ n’a aucun anticorps anti-A, anti-B ni anti-Rh dans son plasma."
+    },
+    {
+      "tag": "Greffe",
+      "front": "Pourquoi une allogreffe est-elle rejetée contrairement à une isogreffe ?",
+      "back": "Dans une allogreffe, le CMH du donneur est différent et reconnu comme non-soi ; dans une isogreffe (vrais jumeaux), le CMH est strictement identique."
     }
   ],
   "metadata_future": {
     "wolof_pret": false
-  },
-  "partie": "Programme officiel",
-  "resume_court": "Etude approfondie du systeme immunitaire focalisee sur la reconnaissance du soi et du non-soi via le CMH, l'organisation anatomique des organes lymphoïdes centraux et peripheriques, et la diversite des cellules immunitaires."
+  }
 }

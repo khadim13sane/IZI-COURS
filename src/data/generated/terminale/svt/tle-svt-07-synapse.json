@@ -3,7 +3,7 @@
   "niveau": "terminale",
   "serie": "S1, S2",
   "matiere": "svt",
-  "partie": "Partie 1 · Relations avec le milieu extérieur et Neurophysiologie",
+  "partie": "Partie I — Relations de l’organisme avec le milieu extérieur",
   "numero_chapitre": 7,
   "titre_chapitre": "Notion de synapse et transmission synaptique",
   "resume_court": "Ultrastructure de la synapse chimique (bouton présynaptique, vésicules, fente, récepteurs postsynaptiques), mécanisme complet de transmission (rôle du Ca2+, exocytose, codage chimique), synapses excitatrices (PPSE) et inhibitrices (PPSI), intégration neuronale (sommation spatiale et temporelle) et effets des drogues/poisons.",
@@ -23,408 +23,94 @@
   "diagnostic_quiz": [
     {
       "question": "Quel ion extracellulaire doit obligatoirement entrer dans le bouton présynaptique pour déclencher l'exocytose des vésicules de neurotransmetteurs ?",
-      "choices": [
+      "options": [
         "L'ion chlorure Cl-",
         "L'ion calcium Ca2+",
         "L'ion potassium K+",
         "L'ion fer Fe2+"
       ],
-      "answerIndex": 1,
+      "correctIndex": 1,
       "explanation": "L'arrivée du PA ouvre les canaux $Ca^{2+}$ voltage-dépendants présynaptiques : l'entrée de $Ca^{2+}$ déclenche la migration et la fusion (exocytose) des vésicules synaptiques."
     },
     {
       "question": "Qu'est-ce qu'un PPSE (Potentiel Post-Synaptique Excitateur) ?",
-      "choices": [
+      "options": [
         "Une hyperpolarisation qui éloigne du seuil",
         "Une dépolarisation locale de la membrane postsynaptique qui la rapproche du potentiel seuil (-55 mV)",
         "Un blocage de la pompe Na+/K+",
         "La destruction des vésicules synaptiques"
       ],
-      "answerIndex": 1,
+      "correctIndex": 1,
       "explanation": "Un PPSE est une dépolarisation (souvent due à une entrée de $Na^+$) qui augmente la probabilité de déclencher un PA au cône d'émergence."
     },
     {
       "question": "Quelle est la conséquence de l'ouverture de canaux Cl- chimio-dépendants (par le GABA) sur la membrane postsynaptique ?",
-      "choices": [
+      "options": [
         "Une entrée de Cl- provoquant une hyperpolarisation (PPSI)",
         "Une entrée de Na+ provoquant un PPSE",
         "Un PA immédiat",
         "Aucun effet électrique"
       ],
-      "answerIndex": 0,
+      "correctIndex": 0,
       "explanation": "L'entrée d'ions négatifs $Cl^-$ rend l'intérieur encore plus négatif (hyperpolarisation = PPSI), ce qui inhibe le neurone postsynaptique."
     }
   ],
   "sections": [
     {
-      "titre": "1. Ultrastructure de la synapse chimique et étapes de la transmission",
+      "titre": "I. Ultrastructure et fonctionnement de la synapse chimique",
       "sous_sections": [
         {
-          "numero": "1.1",
-          "titre": "Ultrastructure d'une synapse chimique et justification de sa polarisation",
-          "explication_complete": [
-            "Une synapse est une zone de jonction fonctionnelle spécialisée entre un neurone (élément présynaptique) et une autre cellule excitable (élément postsynaptique) : soit un autre neurone (synapse neuro-neuronique : axo-dendritique, axo-somatique ou axo-axonique), soit une fibre musculaire (synapse neuromusculaire ou plaque motrice), soit une cellule glandulaire.",
-            "L'observation au microscope électronique à transmission (MET) montre que dans une synapse chimique, les deux cellules ne sont pas en contact physique : elles sont séparées par un espace extracellulaire étroit ($20$ à $50\\text{ nm}$) appelé fente synaptique. Cette organisation présente une asymétrie structurale totale :",
-            "1. L'élément présynaptique (bouton synaptique terminal de l'axone) contient de nombreuses mitochondries (fournissant l'ATP indispensable à la synthèse et au recyclage des vésicules) et de très nombreuses vésicules synaptiques remplies d'un messager chimique appelé neurotransmetteur (ou neuromédiateur : acétylcholine, glutamate, GABA, dopamine, sérotonine, noradrénaline...). Sa membrane possède des canaux $Ca^{2+}$ voltage-dépendants.",
-            "2. L'élément postsynaptique (membrane d'une dendrite, d'un soma ou d'un muscle) est dépourvu de vésicules synaptiques, mais sa membrane présente un épaississement dense riche en protéines réceptrices spécifiques (canaux ioniques chimio-dépendants complémentaires du neurotransmetteur).",
-            "Conséquence capitale : cette asymétrie structurale (vésicules uniquement du côté présynaptique, récepteurs uniquement du côté postsynaptique) impose une transmission STRICTEMENT UNIDIRECTIONNELLE (polarisée) du message nerveux, et introduit un bref délai de transmission appelé délai synaptique (environ $0{,}5$ à $1\\text{ ms}$ par synapse franchie)."
+          "numero": "A",
+          "titre": "Les 6 étapes de la transmission synaptique",
+          "contenu": [
+            "Une **synapse chimique** comprend un bouton présynaptique (mitochondries, **vésicules synaptiques**, canaux $Ca^{2+}$ voltage-dépendants), une **fente synaptique** ($20$ à $50\\text{ nm}$) et une membrane postsynaptique portant des **récepteurs-canaux chimio-dépendants**. Cette asymétrie garantit une conduction strictement **unidirectionnelle**.",
+            "Chronologie : (1) arrivée du PA → (2) ouverture des canaux $Ca^{2+}$ et entrée de **$Ca^{2+}$** → (3) **exocytose** du neurotransmetteur (codage chimique en concentration) → (4) diffusion et fixation sur les récepteurs postsynaptiques → (5) ouverture des canaux ioniques postsynaptiques (**PPSE** ou **PPSI**) → (6) inactivation rapide par dégradation enzymatique (ex. **acétylcholinestérase**) ou **recapture** présynaptique."
           ],
-          "formules": [
-            "\\text{Délai synaptique} \\approx 0{,}5\\text{ à } 1\\text{ ms par synapse} \\quad | \\quad \\text{Fente synaptique} \\approx 20\\text{ à } 50\\text{ nm}"
-          ],
-          "tableau": {
-            "titre": "Éléments ultrastructuraux d'une synapse chimique et leurs fonctions",
-            "colonnes": ["Élément ultrastructural", "Localisation", "Rôle dans la transmission"],
-            "lignes": [
-              ["Mitochondries", "Bouton présynaptique", "Production d'ATP (synthèse du neurotransmetteur, exocytose, recyclage)"],
-              ["Vésicules synaptiques", "Bouton présynaptique", "Stockage et libération par exocytose du neurotransmetteur"],
-              ["Canaux Ca2+ voltage-dépendants", "Membrane présynaptique", "Entrée de Ca2+ déclenchant l'exocytose à l'arrivée du PA"],
-              ["Fente synaptique (20–50 nm)", "Entre les deux membranes", "Espace de diffusion du neurotransmetteur"],
-              ["Récepteurs-canaux chimio-dépendants", "Membrane postsynaptique", "Fixation spécifique du neurotransmetteur → ouverture ionique (PPS)"]
-            ]
-          },
-          "methode": {
-            "titre": "Reconnaître immédiatement le sens de transmission sur une électronographie de synapse",
-            "etapes": [
-              "Localiser les petites sphères regroupées d'un seul côté de la fente : ce sont les vésicules synaptiques, qui désignent obligatoirement le neurone PRÉSYNAPTIQUE.",
-              "Le côté opposé, sans vésicules et présentant une membrane épaissie (densité postsynaptique), est l'élément POSTSYNAPTIQUE.",
-              "Tracer la flèche du sens de transmission du côté à vésicules vers le côté sans vésicules."
-            ]
-          },
-          "exemple_resolu": {
-            "titre": "Calcul du nombre de synapses dans une chaîne neuronale par le délai synaptique",
-            "enonce": "Un message nerveux parcourt une chaîne de neurones de longueur totale $L = 60\\text{ cm}$ à la vitesse moyenne $v = 60\\text{ m/s}$. Le temps total mesuré entre la stimulation initiale et la réponse finale est $t_{\\text{total}} = 12{,}1\\text{ ms}$. Sachant que chaque synapse introduit un délai synaptique d'environ $0{,}7\\text{ ms}$, estimer le nombre de synapses présentes sur ce trajet.",
-            "etapes": [
-              "Temps de conduction le long des axones seuls : $t_{\\text{conduction}} = \\frac{L}{v} = \\frac{0{,}60}{60} = 0{,}010\\text{ s} = 10{,}0\\text{ ms}$.",
-              "Retard total dû aux synapses : $t_{\\text{synapses}} = t_{\\text{total}} - t_{\\text{conduction}} = 12{,}1 - 10{,}0 = 2{,}1\\text{ ms}$.",
-              "Nombre de synapses : $n = \\frac{2{,}1}{0{,}7} = 3\\text{ synapses}$."
-            ],
-            "conclusion": "La mesure du délai supplémentaire par rapport au temps de conduction pur révèle l'existence de $3$ synapses sur ce circuit."
-          },
-          "attention": {
-            "titre": "Existence de synapses électriques (rares mais à connaître)",
-            "contenu": "Dans certains tissus (cœur, quelques neurones), il existe des synapses électriques (jonctions communicantes / gap) sans fente large ni neurotransmetteur, où la transmission est quasi instantanée et parfois bidirectionnelle. Mais au BAC SVT, « synapse » désigne par défaut la synapse chimique."
-          }
-        },
-        {
-          "numero": "1.2",
-          "titre": "Mécanisme chronologique de la transmission synaptique chimique",
-          "explication_complete": [
-            "Au niveau d'une synapse chimique, le message nerveux change temporairement de nature : il passe d'un codage électrique (fréquence de PA) à un codage chimique (quantité de neurotransmetteurs libérés), puis de nouveau à un signal électrique (PPS puis PA). Ce processus se déroule en 6 étapes rigoureusement ordonnées :",
-            "Étape 1 : Arrivée d'un train de potentiels d'action au niveau du bouton présynaptique, provoquant sa dépolarisation.",
-            "Étape 2 : Ouverture des canaux $Ca^{2+}$ voltage-dépendants de la membrane présynaptique et entrée massive d'ions $Ca^{2+}$ dans le bouton synaptique (en l'absence de $Ca^{2+}$ extracellulaire, aucune transmission n'a lieu).",
-            "Étape 3 : Sous l'effet de l'augmentation intracellulaire de $Ca^{2+}$, les vésicules synaptiques migrent, fusionnent avec la membrane présynaptique et libèrent leur neurotransmetteur dans la fente synaptique par EXOCYTOSE. Plus la fréquence des PA présynaptiques est élevée, plus l'entrée de $Ca^{2+}$ est grande et plus le nombre de vésicules exocytées (donc la concentration de neurotransmetteur) est élevé.",
-            "Étape 4 : Diffusion rapide du neurotransmetteur à travers la fente synaptique et fixation spécifique sur ses récepteurs-canaux chimio-dépendants de la membrane postsynaptique (complémentarité de forme clé-serrure).",
-            "Étape 5 : Ouverture des canaux ioniques postsynaptiques chimio-dépendants, provoquant des flux d'ions qui modifient le potentiel de la membrane postsynaptique (naissance d'un PPSE ou d'un PPSI).",
-            "Étape 6 : Arrêt rapide du signal (indispensable pour permettre une nouvelle transmission) par élimination du neurotransmetteur de la fente synaptique selon deux mécanismes : (a) dégradation enzymatique dans la fente (exemple : l'acétylcholinestérase hydrolyse l'acétylcholine en acétate + choline, qui est recapturée) ; ou (b) recapture active par des transporteurs du bouton présynaptique (cas de la dopamine, sérotonine, GABA, noradrénaline)."
-          ],
-          "formules": [
-            "\\text{PA présynaptique} \\xrightarrow{\\text{Entrée } \\text{Ca}^{2+}} \\text{Exocytose (NT)} \\xrightarrow{\\text{Fixation récepteur}} \\text{Ouverture canal chimio-dépendant} \\longrightarrow \\text{PPS}"
-          ],
-          "tableau": {
-            "titre": "Changement de codage au franchissement d'une synapse chimique",
-            "colonnes": ["Compartiment", "Nature du message", "Paramètre codant l'intensité"],
-            "lignes": [
-              ["Axone présynaptique", "Électrique (PA)", "Fréquence des PA"],
-              ["Fente synaptique", "Chimique (neurotransmetteur)", "Concentration de neurotransmetteur libéré par exocytose"],
-              ["Membrane postsynaptique", "Électrique local (PPS)", "Amplitude du PPSE ou du PPSI"],
-              ["Axone postsynaptique", "Électrique (PA)", "Fréquence des PA (si seuil atteint au cône d'émergence)"]
-            ]
-          },
-          "demonstration": {
-            "titre": "Preuve expérimentale du rôle indispensable du Ca2+ dans la transmission",
-            "etapes": [
-              "Si l'on place une synapse dans un milieu dépourvu de $Ca^{2+}$ et que l'on stimule le neurone présynaptique, le PA arrive normalement au bouton présynaptique mais aucun neurotransmetteur n'est libéré et aucun PPS n'apparaît.",
-              "Si l'on injecte directement des ions $Ca^{2+}$ dans le bouton présynaptique (même sans PA !), on observe immédiatement une exocytose de vésicules et l'apparition d'un PPS dans le neurone postsynaptique."
-            ],
-            "conclusion": "L'entrée d'ions $Ca^{2+}$ dans le bouton présynaptique est le signal déclencheur indispensable et suffisant de l'exocytose des neurotransmetteurs."
-          },
-          "exemple_resolu": {
-            "titre": "Effet de l'ésérine (inhibiteur de l'acétylcholinestérase) sur une synapse cholinergique",
-            "enonce": "L'ésérine est une molécule qui inhibe spécifiquement l'acétylcholinestérase (enzyme de la fente synaptique). Prévoir son effet sur l'activité d'une synapse neuromusculaire (plaque motrice) stimulée une seule fois.",
-            "etapes": [
-              "Normalement, l'acétylcholine libérée dans la fente se fixe sur ses récepteurs (contraction musculaire), puis est immédiatement hydrolysée par l'acétylcholinestérase, ce qui permet le relâchement.",
-              "En présence d'ésérine, l'acétylcholine n'est plus dégradée : elle reste accumulée dans la fente et continue de stimuler en permanence les récepteurs postsynaptiques.",
-              "Il en résulte des dépolarisations répétées et prolongées du muscle (contraction soutenue / tétanisation, voire blocage par désensibilisation)."
-            ],
-            "conclusion": "L'inactivation rapide du neurotransmetteur est indispensable au fonctionnement normal et précis de la synapse."
-          },
-          "attention": {
-            "titre": "Un neurotransmetteur n'entre PAS dans le neurone postsynaptique !",
-            "contenu": "Le neurotransmetteur ne traverse jamais la membrane postsynaptique : il se fixe temporairement sur la face EXTERNE de son récepteur-canal pour l'ouvrir, puis se détache pour être dégradé ou recapturé."
-          }
+          "schema_ids": [
+            "schema-synapse-chimique"
+          ]
         }
       ]
     },
     {
-      "titre": "2. Synapses excitatrices (PPSE) et synapses inhibitrices (PPSI)",
+      "titre": "II. PPSE, PPSI et intégration neuronale",
       "sous_sections": [
         {
-          "numero": "2.1",
-          "titre": "Synapse excitatrice : naissance d'un PPSE",
-          "explication_complete": [
-            "Dans une synapse excitatrice (par exemple à acétylcholine sur le muscle squelettique, ou à glutamate dans le cerveau), la fixation du neurotransmetteur sur les récepteurs-canaux postsynaptiques provoque l'ouverture de canaux chimio-dépendants perméables aux ions $Na^+$ (et faiblement aux $K^+$).",
-            "L'entrée passive d'ions $Na^+$ selon leur gradient électrochimique apporte des charges positives à l'intérieur du neurone postsynaptique : le potentiel membranaire passe par exemple de $-70\\text{ mV}$ à $-60\\text{ mV}$ (dépolarisation locale de $+10\\text{ mV}$). Cette dépolarisation locale, graduée en amplitude (proportionnelle à la quantité de neurotransmetteur fixée) et s'amortissant avec la distance, est appelée Potentiel Post-Synaptique Excitateur (PPSE).",
-            "Un PPSE rapproche le potentiel membranaire du potentiel seuil ($-55\\text{ mV}$) et augmente donc la probabilité qu'un potentiel d'action naisse au cône d'émergence du neurone postsynaptique. Dans le système nerveux central, un seul PPSE isolé (souvent $+2$ à $+5\\text{ mV}$) est généralement insuffisant (infraliminaire) pour atteindre $-55\\text{ mV}$ ; en revanche, au niveau de la synapse neuromusculaire (plaque motrice), un seul PA moteur libère suffisamment d'acétylcholine pour créer un énorme PPSE (potentiel de plaque motrice) qui dépasse systématiquement le seuil et déclenche un PA musculaire."
+          "numero": "A",
+          "titre": "Synapses excitatrices, inhibitrices et sommations",
+          "contenu": [
+            "Une synapse **excitatrice** (acétylcholine sur muscle, glutamate) ouvre des canaux $Na^+$ → dépolarisation locale (**PPSE**). Une synapse **inhibitrice** (GABA, glycine) ouvre des canaux $Cl^-$ et/ou $K^+$ → hyperpolarisation locale (**PPSI**).",
+            "Le neurone postsynaptique réalise au niveau de son **cône d'émergence** la somme algébrique des signaux reçus : par **sommation spatiale** (plusieurs synapses activées simultanément) et par **sommation temporelle** (salve de PA rapprochés sur une même synapse). Si $V_{\\text{cône}} \\ge -55\\text{ mV}$, un PA naît et se propage."
           ],
-          "formules": [
-            "\\text{Synapse excitatrice (Glutamate, ACh)} \\implies \\text{Entrée } \\text{Na}^+ \\implies \\text{Dépolarisation (PPSE : ex. } -70 \\to -60\\text{ mV)}"
+          "schema_ids": [
+            "schema-sommation-neuronale"
           ],
-          "tableau": {
-            "titre": "Comparaison entre synapse excitatrice (PPSE) et synapse inhibitrice (PPSI)",
-            "colonnes": ["Caractéristique", "Synapse excitatrice", "Synapse inhibitrice"],
-            "lignes": [
-              ["Neurotransmetteurs typiques", "Acétylcholine (muscle), Glutamate", "GABA, Glycine"],
-              ["Ions impliqués", "Entrée de Na+ (canaux cationiques)", "Entrée de Cl- et/ou sortie de K+"],
-              ["Variation du potentiel", "Dépolarisation (ex. -70 → -62 mV) = PPSE", "Hyperpolarisation (ex. -70 → -78 mV) = PPSI"],
-              ["Effet sur le neurone postsynaptique", "Rapproche du seuil (-55 mV) → facilite le PA", "Éloigne du seuil (-55 mV) → freine / empêche le PA"]
-            ]
-          },
-          "methode": {
-            "titre": "Reconnaître un PPSE et un PPSI sur un oscillogramme au BAC",
-            "etapes": [
-              "Repérer la ligne de base au repos ($-70\\text{ mV}$).",
-              "Si la courbe MONTE légèrement au-dessus de $-70\\text{ mV}$ (ex. $-63\\text{ mV}$, moins négatif) sans atteindre $+30\\text{ mV}$ : c'est une dépolarisation locale = PPSE (synapse excitatrice).",
-              "Si la courbe DESCEND en dessous de $-70\\text{ mV}$ (ex. $-76\\text{ mV}$, plus négatif) : c'est une hyperpolarisation locale = PPSI (synapse inhibitrice)."
-            ]
-          },
-          "exemple_resolu": {
-            "titre": "Identification de la nature de deux synapses reliées à un même motoneurone",
-            "enonce": "Un motoneurone $M$ au repos ($-70\\text{ mV}$) reçoit deux afférences $A$ et $B$. Une stimulation isolée de $A$ amène le potentiel de $M$ à $-64\\text{ mV}$. Une stimulation isolée de $B$ amène le potentiel de $M$ à $-75\\text{ mV}$. Identifier la nature de chaque synapse.",
-            "etapes": [
-              "La stimulation de $A$ provoque une dépolarisation de $+6\\text{ mV}$ ($-70 \\to -64\\text{ mV}$) : il s'agit d'un PPSE, donc la synapse $A-M$ est EXCITATRICE.",
-              "La stimulation de $B$ provoque une hyperpolarisation de $-5\\text{ mV}$ ($-70 \\to -75\\text{ mV}$) : il s'agit d'un PPSI, donc la synapse $B-M$ est INHIBITRICE."
-            ],
-            "conclusion": "La synapse $A-M$ est excitatrice (PPSE) et la synapse $B-M$ est inhibitrice (PPSI)."
-          },
-          "attention": {
-            "titre": "C'est le RÉCEPTEUR postsynaptique qui décide si une synapse est excitatrice ou inhibitrice !",
-            "contenu": "Un même neurotransmetteur comme l'acétylcholine est EXCITATEUR sur le muscle squelettique (ouverture de canaux $Na^+$ → PPSE) mais INHIBITEUR sur le cœur (ouverture de canaux $K^+$ → PPSI ralentissant le cœur) car les récepteurs postsynaptiques sont différents."
-          }
-        },
-        {
-          "numero": "2.2",
-          "titre": "Synapse inhibitrice : naissance d'un PPSI",
-          "explication_complete": [
-            "Dans une synapse inhibitrice (utilisant notamment le GABA dans l'encéphale ou la glycine dans la moelle épinière), la fixation du neurotransmetteur sur les récepteurs postsynaptiques ouvre des canaux chimio-dépendants sélectifs aux ions chlorure ($Cl^-$) et/ou aux ions potassium ($K^+$).",
-            "Selon leurs gradients électrochimiques, les ions négatifs $Cl^-$ entrent dans le neurone postsynaptique (et/ou les ions positifs $K^+$ en sortent), ce qui rend la face interne de la membrane ENCORE PLUS NÉGATIVE : le potentiel passe par exemple de $-70\\text{ mV}$ à $-78\\text{ mV}$ (hyperpolarisation locale de $-8\\text{ mV}$). Ce signal est appelé Potentiel Post-Synaptique Inhibiteur (PPSI).",
-            "Un PPSI éloigne la membrane postsynaptique du seuil d'excitation ($-55\\text{ mV}$), rendant beaucoup plus difficile (voire impossible) la naissance d'un potentiel d'action. Les synapses inhibitrices jouent un rôle fondamental dans la précision des mouvements (par exemple l'inhibition du muscle antagoniste lors du réflexe myotatique) et dans le contrôle de l'excitabilité cérébrale (un défaut d'inhibition GABAergique favorise les crises d'épilepsie)."
-          ],
-          "formules": [
-            "\\text{Synapse inhibitrice (GABA, Glycine)} \\implies \\text{Entrée } \\text{Cl}^- \\text{ (ou sortie } \\text{K}^+\\text{)} \\implies \\text{Hyperpolarisation (PPSI : ex. } -70 \\to -78\\text{ mV)}"
-          ],
-          "tableau": {
-            "titre": "Rôles physiologiques majeurs des synapses inhibitrices",
-            "colonnes": ["Contexte physiologique", "Neurotransmetteur", "Effet obtenu"],
-            "lignes": [
-              ["Réflexe myotatique (innervation réciproque)", "Glycine / GABA (interneurone inhibiteur)", "Relâchement du muscle antagoniste pendant la contraction de l'agoniste"],
-              ["Régulation cardiaque (nerf vague X)", "Acétylcholine (récepteurs muscariniques)", "Hyperpolarisation → ralentissement du rythme cardiaque"],
-              ["Contrôle de l'anxiété et du sommeil", "GABA (encéphale)", "Freinage de la surexcitation neuronale"]
-            ]
-          },
-          "methode": {
-            "titre": "Justifier le signe d'un PPSI par les mouvements ioniques",
-            "etapes": [
-              "Vérifier le gradient de $Cl^-$ : $[Cl^-]_{\\text{ext}} \\gg [Cl^-]_{\\text{int}}$, donc l'ouverture des canaux $Cl^-$ provoque une ENTRÉE de charges négatives.",
-              "Conclure que l'intérieur devient plus négatif ($-70\\text{ mV} \\to -78\\text{ mV}$) : c'est une hyperpolarisation (PPSI)."
-            ]
-          },
-          "exemple_resolu": {
-            "titre": "Action de la strychnine (poison bloquant les récepteurs à glycine)",
-            "enonce": "La strychnine bloque spécifiquement les récepteurs à la glycine des synapses inhibitrices de la moelle épinière. Expliquer pourquoi une intoxication à la strychnine provoque de violentes convulsions musculaires généralisées.",
-            "etapes": [
-              "Dans la moelle épinière, les interneurones inhibiteurs à glycine génèrent des PPSI qui freinent en permanence l'activité des motoneurones.",
-              "En bloquant les récepteurs à glycine, la strychnine supprime tous ces PPSI : les PPSE ne sont plus contrecarrés et les motoneurones déchargent de façon incontrôlée, déclenchant des contractions tétaniques généralisées."
-            ],
-            "conclusion": "L'inhibition synaptique est aussi indispensable que l'excitation à l'équilibre du système nerveux."
-          },
-          "attention": {
-            "titre": "Ne pas confondre hyperpolarisation du PA et PPSI",
-            "contenu": "L'hyperpolarisation qui suit un PA sur un axone est due à la fermeture lente des canaux $K^+$ VOLTAGE-dépendants ; un PPSI sur une dendrite ou un soma est dû à l'ouverture de canaux $Cl^-$ (ou $K^+$) CHIMIO-dépendants par un neurotransmetteur inhibiteur."
-          }
+          "encadres_svt": [
+            {
+              "type": "definition",
+              "titre": "INTÉGRATION NEURONALE",
+              "contenu": "Un neurone intègre à chaque instant des milliers de PPSE (+) et de PPSI (−) : $V_{\\text{cône}} = PR + \\sum \\text{PPSE} + \\sum \\text{PPSI}$. C'est le récepteur postsynaptique qui détermine si une synapse est excitatrice ou inhibitrice."
+            }
+          ]
         }
       ]
     },
     {
-      "titre": "3. Propriétés intégratrices du neurone : sommation spatiale et temporelle",
+      "titre": "III. Action des poisons, venins et drogues sur la synapse",
       "sous_sections": [
         {
-          "numero": "3.1",
-          "titre": "Sommation spatiale et sommation temporelle",
-          "explication_complete": [
-            "Dans le système nerveux central, un même neurone postsynaptique (par exemple un motoneurone de la moelle épinière) reçoit simultanément des milliers de synapses (certaines excitatrices, d'autres inhibitrices) sur ses dendrites et son corps cellulaire. Chacune produit un petit PPS (PPSE ou PPSI) qui se propage passivement jusqu'au cône d'émergence de l'axone (seule zone riche en canaux $Na^+$ voltage-dépendants où peut naître un PA).",
-            "Le neurone postsynaptique réalise en permanence la somme algébrique de tous ces signaux reçus : c'est l'intégration neuronale. Elle s'effectue selon deux modalités complémentaires :",
-            "1. La sommation SPATIALE : c'est l'addition des PPS (PPSE et/ou PPSI) arrivant SIMULTANÉMENT au niveau de PLUSIEURS synapses différentes situées sur le même neurone. Par exemple, si la synapse excitatrice $E_1$ donne $+9\\text{ mV}$ (insuffisant) et la synapse excitatrice $E_2$ donne $+9\\text{ mV}$ (insuffisant), leur activation simultanée produit $+18\\text{ mV}$ ($-70 + 18 = -52\\text{ mV} > -55\\text{ mV}$) → naissance d'un PA ! En revanche, si une synapse inhibitrice $I_1$ ($-8\\text{ mV}$) s'active en même temps que $E_1$ et $E_2$, la somme vaut $+9 + 9 - 8 = +10\\text{ mV}$ ($-60\\text{ mV} < -55\\text{ mV}$) → aucun PA !",
-            "2. La sommation TEMPORELLE : c'est l'addition de plusieurs PPSE (ou PPSI) générés au niveau d'UNE MÊME synapse par une salve de PA présynaptiques très rapprochés dans le temps (le second PPSE arrive avant que le premier ne soit retombé à $-70\\text{ mV}$, de sorte que leurs amplitudes s'additionnent jusqu'à franchir le seuil de $-55\\text{ mV}$)."
+          "numero": "A",
+          "titre": "Agonistes, antagonistes et circuit de la récompense",
+          "contenu": [
+            "De nombreuses molécules perturbent la synapse : le **curare** et le **venin de cobra/mamba** bloquent les récepteurs à acétylcholine de la plaque motrice (antagonistes → paralysie flasque) ; la **toxine botulique** bloque l'exocytose d'ACh (paralysie flasque) alors que la **toxine tétanique** bloque l'exocytose de glycine inhibitrice (contractures permanentes) ; la **cocaïne** bloque la recapture de la **dopamine** dans le circuit de la récompense, induisant tolérance et dépendance."
           ],
-          "formules": [
-            "V_{\\text{cône}} = PR + \\sum \\text{PPSE} + \\sum \\text{PPSI} \\quad \\Longrightarrow \\quad \\text{PA si et seulement si } V_{\\text{cône}} \\ge V_{\\text{seuil}} (-55\\text{ mV})"
-          ],
-          "tableau": {
-            "titre": "Comparaison entre sommation spatiale et sommation temporelle",
-            "colonnes": ["Type de sommation", "Condition de déclenchement", "Mécanisme"],
-            "lignes": [
-              ["Sommation spatiale", "Plusieurs synapses différentes activées simultanément", "Addition algébrique des PPSE et PPSI provenant de différents points du soma/dendrites"],
-              ["Sommation temporelle", "Une même synapse activée par plusieurs PA très rapprochés", "Cumul des PPS successifs avant le retour au potentiel de repos"]
-            ]
-          },
-          "methode": {
-            "titre": "Résoudre un calcul d'intégration neuronale au BAC",
-            "etapes": [
-              "Relever le potentiel de repos ($PR$, ex. $-70\\text{ mV}$) et le potentiel seuil ($V_{\\text{seuil}}$, ex. $-55\\text{ mV}$, soit un écart minimal de $+15\\text{ mV}$).",
-              "Faire la somme algébrique des variations : compter positivement chaque PPSE et négativement chaque PPSI.",
-              "Comparer $V_{\\text{résultant}} = PR + \\sum \\Delta V$ à $V_{\\text{seuil}}$ : si $V_{\\text{résultant}} \\ge V_{\\text{seuil}}$, un PA naît au cône d'émergence et se propage sur l'axone ; sinon, aucun PA."
-            ]
-          },
-          "exemple_resolu": {
-            "titre": "Intégration sur un motoneurone recevant trois afférences (E1, E2 et I)",
-            "enonce": "Un motoneurone $M$ ($PR = -70\\text{ mV}$, seuil $= -55\\text{ mV}$) reçoit trois synapses : $E_1$ ($+10\\text{ mV}$), $E_2$ ($+8\\text{ mV}$) et $I$ ($-6\\text{ mV}$). Prévoir s'il y a naissance d'un PA dans les trois cas : (a) $E_1$ seule ; (b) $E_1 + E_2$ simultanément ; (c) $E_1 + E_2 + I$ simultanément.",
-            "etapes": [
-              "(a) $E_1$ seule : $V = -70 + 10 = -60\\text{ mV} < -55\\text{ mV}$ → aucun PA.",
-              "(b) $E_1 + E_2$ : $V = -70 + 10 + 8 = -52\\text{ mV} \\ge -55\\text{ mV}$ → naissance d'un PA par sommation spatiale.",
-              "(c) $E_1 + E_2 + I$ : $V = -70 + 10 + 8 - 6 = -58\\text{ mV} < -55\\text{ mV}$ → le PPSI neutralise l'excitation : aucun PA."
-            ],
-            "conclusion": "Le motoneurone agit comme un véritable calculateur analogique qui intègre en permanence excitations et inhibitions."
-          },
-          "attention": {
-            "titre": "Les PA ne s'additionnent pas, seuls les PPS se somment !",
-            "contenu": "Seuls les potentiels locaux (PPSE et PPSI) peuvent s'additionner par sommation spatiale et temporelle ; une fois le PA déclenché au cône d'émergence, il est tout ou rien."
-          }
-        },
-        {
-          "numero": "3.2",
-          "titre": "Rôle du cône d'émergence et codage en sortie",
-          "explication_complete": [
-            "Pourquoi la décision finale (naissance ou non d'un PA) se prend-elle précisément au niveau du cône d'émergence (segment initial de l'axone) ? Parce que la membrane des dendrites et du corps cellulaire est riche en canaux CHIMIO-dépendants (récepteurs aux neurotransmetteurs) mais pauvre en canaux $Na^+$ voltage-dépendants, tandis que le cône d'émergence possède la plus forte densité de canaux $Na^+$ voltage-dépendants de tout le neurone (seuil le plus bas, vers $-55\\text{ mV}$).",
-            "De plus, si la dépolarisation résultante au cône d'émergence dépasse largement le seuil (par exemple $-40\\text{ mV}$ au lieu de $-54\\text{ mV}$), elle ne produit pas un PA plus grand, mais elle déclenche un TRAIN de potentiels d'action dont la fréquence est d'autant plus élevée que la dépolarisation résultante est forte. Le neurone postsynaptique convertit ainsi une somme complexe de PPSE et PPSI en une nouvelle fréquence de PA envoyée sur son axone."
-          ],
-          "formules": [
-            "\\text{Cône d'émergence} : \\text{Intégration (PPSE + PPSI)} \\longrightarrow \\text{Nouvelle fréquence de PA sur l'axone}"
-          ],
-          "tableau": {
-            "titre": "Répartition des canaux ioniques le long d'un neurone",
-            "colonnes": ["Région du neurone", "Canaux dominants", "Signal électrique généré"],
-            "lignes": [
-              ["Dendrites et corps cellulaire", "Canaux chimio-dépendants (récepteurs)", "PPSE et PPSI (sommables)"],
-              ["Cône d'émergence (segment initial)", "Très forte densité de CVD Na+", "Décision tout ou rien : naissance des PA"],
-              ["Axone (nœuds de Ranvier)", "CVD Na+ et CVD K+", "Propagation des PA sans décrément"],
-              ["Bouton synaptique", "Canaux Ca2+ voltage-dépendants", "Entrée de Ca2+ → exocytose du neurotransmetteur"]
-            ]
-          },
-          "methode": {
-            "titre": "Expliquer le rôle intégrateur du neurone en conclusion de devoir",
-            "etapes": [
-              "Rappeler la convergence synaptique (milliers de synapses excitatrices et inhibitrices sur un même neurone).",
-              "Préciser que le cône d'émergence réalise la sommation spatiale et temporelle des PPSE/PPSI et décide de l'émission (et de la fréquence) des PA sortants."
-            ]
-          },
-          "exemple_resolu": {
-            "titre": "Influence de la distance d'une synapse au cône d'émergence",
-            "enonce": "Sur un même motoneurone, une synapse inhibitrice $I$ située directement sur le corps cellulaire près du cône d'émergence est beaucoup plus efficace qu'une synapse excitatrice $E$ située au bout d'une longue dendrite. Pourquoi ?",
-            "etapes": [
-              "Les PPSE et PPSI sont des potentiels locaux qui s'amortissent avec la distance (conduction passive avec décrément).",
-              "Le PPSE né loin sur une dendrite arrive très affaibli au cône d'émergence, alors que le PPSI né juste à côté du cône d'émergence conserve presque toute son amplitude."
-            ],
-            "conclusion": "La position anatomique d'une synapse sur le neurone module fortement son poids dans l'intégration finale."
-          },
-          "attention": {
-            "titre": "Ne pas confondre sommation temporelle et tétanos musculaire",
-            "contenu": "La sommation temporelle synaptique additionne des PPSE sur un neurone avant la naissance du PA ; elle se situe au niveau du soma/cône d'émergence, pas dans le sarcomère musculaire."
-          }
-        }
-      ]
-    },
-    {
-      "titre": "4. Pharmacologie synaptique : drogues, poisons et médicaments",
-      "sous_sections": [
-        {
-          "numero": "4.1",
-          "titre": "Modes d'action des substances agonistes et antagonistes sur la synapse",
-          "explication_complete": [
-            "La synapse chimique est le point le plus vulnérable — et la cible privilégiée — des médicaments neurologiques, des venins animaux et des drogues psychoactives. Toute molécule extérieure capable de modifier le fonctionnement synaptique agit sur l'une des étapes précises de la transmission :",
-            "1. Agonistes (miment le neurotransmetteur) : possèdent une structure spatiale proche du neurotransmetteur naturel, se fixent sur ses récepteurs postsynaptiques et les activent (exemple : la nicotine imite l'acétylcholine ; la morphine et l'héroïne imitent les endorphines naturelles antidouleur ; les benzodiazépines amplifient l'effet inhibiteur du GABA).",
-            "2. Antagonistes (bloquent le récepteur sans l'activer) : se fixent sur le récepteur postsynaptique à la place du neurotransmetteur et empêchent son ouverture (exemple : le curare et le venin de cobra/mamba bloquent les récepteurs à acétylcholine de la plaque motrice → paralysie flasque pouvant entraîner l'asphyxie).",
-            "3. Modificateurs de la libération présynaptique : la toxine botulique (botulisme) bloque l'exocytose de l'acétylcholine → paralysie flasque ; à l'inverse, la toxine tétanique bloque l'exocytose de la glycine dans les synapses inhibitrices de la moelle → contractures musculaires permanentes (tétanos).",
-            "4. Inhibiteurs de la recapture ou de la dégradation : la cocaïne et les amphétamines bloquent la recapture de la dopamine dans le circuit de la récompense (euphorie artificielle puis dépendance sévère) ; certains insecticides organophosphorés et gaz neurotoxiques inhibent l'acétylcholinestérase (accumulation toxique d'acétylcholine)."
-          ],
-          "formules": [
-            "\\text{Agoniste} \\implies \\text{Active le récepteur (mime le NT)} \\quad | \\quad \\text{Antagoniste} \\implies \\text{Bloque le récepteur (empêche le NT d'agir)}"
-          ],
-          "tableau": {
-            "titre": "Cibles synaptiques de substances classiques étudiées au BAC SVT",
-            "colonnes": ["Substance", "Synapse / Cible", "Mécanisme précis", "Effet physiologique"],
-            "lignes": [
-              ["Curare / Venin de cobra", "Plaque motrice (récepteur ACh)", "Antagoniste : bloque le récepteur ACh", "Paralysie musculaire flasque"],
-              ["Toxine botulique", "Bouton présynaptique (ACh)", "Empêche l'exocytose des vésicules", "Paralysie flasque"],
-              ["Toxine tétanique", "Synapse inhibitrice (glycine)", "Empêche l'exocytose de glycine", "Contractions spasmodiques (tétanos)"],
-              ["Morphine / Endorphines", "Synapses de la douleur", "Agoniste des récepteurs opioïdes (inhibe la transmission douloureuse)", "Analgésie (suppression de la douleur)"],
-              ["Cocaïne", "Synapses dopaminergiques", "Bloque la recapture de dopamine", "Stimulation excessive du circuit de récompense → dépendance"]
-            ]
-          },
-          "methode": {
-            "titre": "Exploiter un document sur une drogue ou un venin au BAC",
-            "etapes": [
-              "Identifier sur le schéma ou le texte à quelle étape exacte (1 à 6) agit la molécule : exocytose, fixation sur le récepteur, dégradation enzymatique ou recapture.",
-              "Déterminer si elle AUGMENTE ou BLOQUE l'activité d'une synapse EXCITATRICE ou INHIBITRICE (attention aux doubles négations : bloquer une synapse inhibitrice = surexciter le neurone postsynaptique !).",
-              "En déduire logiquement le symptôme clinique (paralysie, convulsion, analgésie, dépendance)."
-            ]
-          },
-          "exemple_resolu": {
-            "titre": "Mécanisme d'action du venin de mamba ou de cobra (alpha-bungarotoxine)",
-            "enonce": "Lors d'une morsure de serpent élapidé (cobra) en zone rurale au Sénégal, la neurotoxine du venin provoque rapidement une faiblesse des paupières puis une paralysie respiratoire alors que les nerfs moteurs conduisent toujours des PA normaux et que les muscles répondent encore à une stimulation électrique directe. Localiser le site d'action du venin et expliquer son mécanisme.",
-            "etapes": [
-              "Les nerfs moteurs conduisent normalement et les muscles se contractent s'ils sont stimulés directement : le blocage siège donc obligatoirement à la jonction neuromusculaire (plaque motrice).",
-              "La neurotoxine est un antagoniste compétitif qui se fixe irréversiblement sur les récepteurs postsynaptiques à acétylcholine sans ouvrir le canal $Na^+$.",
-              "L'acétylcholine libérée par le motoneurone ne peut plus déclencher de PPSE ni de contraction du diaphragme → paralysie flasque nécessitant d'urgence un sérum antivenimeux."
-            ],
-            "conclusion": "Le venin bloque les récepteurs postsynaptiques à acétylcholine de la plaque motrice (effet curarisant)."
-          },
-          "attention": {
-            "titre": "Double négation : bloquer une inhibition = exciter !",
-            "contenu": "Si une toxine (tétanos, strychnine) bloque une synapse INHIBITRICE, le neurone postsynaptique n'est plus freiné : il devient hyperactif (convulsions / contractures), et non paralysé !"
-          }
-        },
-        {
-          "numero": "4.2",
-          "titre": "Circuit de la récompense, tolérance et dépendance aux drogues",
-          "explication_complete": [
-            "Dans le cerveau humain, le circuit de la récompense (reliant l'aire tegmentale ventrale au noyau accumbens et au cortex préfrontal) utilise la dopamine comme neurotransmetteur principal. Naturellement, ce circuit procure une sensation de plaisir lors d'activités essentielles à la survie (manger, apprendre, réussir un examen).",
-            "Toutes les drogues addictives (nicotine, cannabis, cocaïne, alcool, amphétamines, opiacés) perturbent ce circuit en provoquant une libération ou une accumulation excessive et artificielle de dopamine dans les fentes synaptiques (soit en bloquant sa recapture comme la cocaïne, soit en levant l'inhibition GABAergique sur les neurones dopaminergiques comme la morphine et le THC du cannabis).",
-            "Face à cet excès répété, le cerveau s'adapte en réduisant le nombre ou la sensibilité de ses récepteurs à la dopamine : c'est le phénomène de tolérance (il faut des doses de plus en plus fortes pour obtenir le même effet). Lorsque la consommation s'arrête, le déficit brutal en dopamine provoque un état de souffrance physique et psychique intense (syndrome de sevrage) qui enferme le consommateur dans la dépendance."
-          ],
-          "formules": [
-            "\\text{Drogues} \\implies \\uparrow\\uparrow [\\text{Dopamine}]_{\\text{fente}} \\implies \\downarrow \\text{Récepteurs} \\implies \\text{Tolérance et Dépendance}"
-          ],
-          "tableau": {
-            "titre": "Effet de trois drogues sur les synapses dopaminergiques",
-            "colonnes": ["Substance", "Cible synaptique directe", "Conséquence sur la dopamine"],
-            "lignes": [
-              ["Cocaïne", "Transporteurs de recapture de la dopamine", "Accumulation prolongée de dopamine dans la fente"],
-              ["Nicotine", "Récepteurs nicotiniques des neurones dopaminergiques", "Activation directe et libération accrue de dopamine"],
-              ["Morphine / Cannabis (THC)", "Interneurones inhibiteurs à GABA", "Inhibition de l'inhibiteur → libération massive de dopamine"]
-            ]
-          },
-          "methode": {
-            "titre": "Expliquer la dépendance en éducation à la santé / BAC SVT",
-            "etapes": [
-              "Citer le circuit de la récompense et le rôle central de la dopamine.",
-              "Montrer comment la substance détourne la transmission synaptique (blocage de recapture ou levée d'inhibition).",
-              "Relier l'adaptation postsynaptique (baisse des récepteurs) à la tolérance et au syndrome de sevrage."
-            ]
-          },
-          "exemple_resolu": {
-            "titre": "Mécanisme indirect de la morphine sur les neurones dopaminergiques",
-            "enonce": "Des interneurones à GABA inhibent en permanence les neurones dopaminergiques du circuit de la récompense. La morphine se fixe sur des récepteurs inhibiteurs portés par ces interneurones à GABA. Quel est l'effet final de la morphine sur la libération de dopamine ?",
-            "etapes": [
-              "La morphine inhibe les interneurones à GABA, qui libèrent donc moins de GABA.",
-              "Les neurones dopaminergiques ne sont plus inhibés (levée d'inhibition) : leur activité augmente fortement et ils libèrent une grande quantité de dopamine dans le noyau accumbens."
-            ],
-            "conclusion": "Par double inhibition (inhiber un inhibiteur), la morphine provoque une hyperactivation dopaminergique à l'origine de son fort potentiel addictif."
-          },
-          "attention": {
-            "titre": "Distinguer usage médical contrôlé et toxicomanie",
-            "contenu": "La morphine prescrite à l'hôpital est un antalgique précieux contre les douleurs intenses, mais son usage détourné entraîne rapidement tolérance, dépendance et risque d'overdose respiratoire."
-          }
+          "encadres_svt": [
+            {
+              "type": "attention",
+              "titre": "DOUBLE NÉGATION AU BAC : BLOQUER UNE INHIBITION = EXCITER",
+              "contenu": "Si une toxine (tétanos, strychnine) bloque une synapse **inhibitrice**, les motoneurones ne sont plus freinés et provoquent des convulsions ou contractures violentes, et non une paralysie flasque."
+            }
+          ]
         }
       ]
     }
@@ -508,124 +194,134 @@
   "quiz": [
     {
       "question": "Quelle est la largeur moyenne de la fente synaptique d'une synapse chimique ?",
-      "choices": ["20 à 50 nanomètres", "20 à 50 millimètres", "1 centimètre", "0 nm (contact direct)"],
-      "answerIndex": 0,
+      "options": [
+        "20 à 50 nanomètres",
+        "20 à 50 millimètres",
+        "1 centimètre",
+        "0 nm (contact direct)"
+      ],
+      "correctIndex": 0,
       "explanation": "La fente synaptique est un espace microscopique de $20$ à $50\\text{ nm}$, visible uniquement au microscope électronique."
     },
     {
       "question": "Qu'est-ce qui impose le sens unique de transmission dans une synapse chimique ?",
-      "choices": [
+      "options": [
         "La gravité",
         "La présence de vésicules uniquement en présynaptique et de récepteurs uniquement en postsynaptique",
         "La gaine de myéline dans la fente",
         "La taille du noyau"
       ],
-      "answerIndex": 1,
+      "correctIndex": 1,
       "explanation": "L'asymétrie ultrastructurale de la synapse chimique garantit sa polarisation fonctionnelle."
     },
     {
       "question": "Quel phénomène déclenche l'entrée d'ions Ca2+ dans le bouton présynaptique ?",
-      "choices": [
+      "options": [
         "La destruction des mitochondries",
         "La migration et l'exocytose des vésicules de neurotransmetteurs",
         "La fermeture de la fente synaptique",
         "L'entrée de Na+ dans le noyau"
       ],
-      "answerIndex": 1,
+      "correctIndex": 1,
       "explanation": "Les ions $Ca^{2+}$ provoquent la fusion des vésicules synaptiques avec la membrane présynaptique (exocytose)."
     },
     {
       "question": "Comment est codée l'intensité du message nerveux au niveau de la fente synaptique ?",
-      "choices": [
+      "options": [
         "En fréquence de PA",
         "En concentration (quantité) de neurotransmetteurs libérés",
         "En vitesse de conduction",
         "En épaisseur de myéline"
       ],
-      "answerIndex": 1,
+      "correctIndex": 1,
       "explanation": "Plus la fréquence des PA présynaptiques est élevée, plus la quantité de neurotransmetteur exocytée est grande."
     },
     {
       "question": "L'ouverture de canaux Na+ chimio-dépendants sur la membrane postsynaptique provoque :",
-      "choices": [
+      "options": [
         "Un PPSI (hyperpolarisation)",
         "Un PPSE (dépolarisation)",
         "Une inactivation définitive",
         "Une recapture du neurotransmetteur"
       ],
-      "answerIndex": 1,
+      "correctIndex": 1,
       "explanation": "L'entrée d'ions $Na^+$ dépolarise la membrane postsynaptique, générant un PPSE."
     },
     {
       "question": "Quel neurotransmetteur est le principal médiateur INHIBITEUR de l'encéphale ?",
-      "choices": ["Le glutamate", "Le GABA", "L'adrénaline", "L'insuline"],
-      "answerIndex": 1,
+      "options": [
+        "Le glutamate",
+        "Le GABA",
+        "L'adrénaline",
+        "L'insuline"
+      ],
+      "correctIndex": 1,
       "explanation": "Le GABA (acide gamma-aminobutyrique) ouvre des canaux $Cl^-$ et génère des PPSI."
     },
     {
       "question": "Quelle est l'action de l'acétylcholinestérase dans la fente synaptique ?",
-      "choices": [
+      "options": [
         "Synthétiser l'acétylcholine",
         "Hydrolyser rapidement l'acétylcholine pour interrompre la stimulation",
         "Ouvrir les canaux Ca2+",
         "Bloquer les récepteurs au GABA"
       ],
-      "answerIndex": 1,
+      "correctIndex": 1,
       "explanation": "Elle dégrade l'acétylcholine en acétate et choline afin que la synapse puisse répondre à de nouveaux messages."
     },
     {
       "question": "Qu'appelle-t-on sommation SPATIALE ?",
-      "choices": [
+      "options": [
         "L'addition de PPS issus de plusieurs synapses différentes activées simultanément",
         "L'addition de PPS successifs sur une même synapse",
         "La multiplication des neurones",
         "La conduction saltatoire"
       ],
-      "answerIndex": 0,
+      "correctIndex": 0,
       "explanation": "La sommation spatiale additionne algébriquement les PPSE et PPSI arrivant en même temps depuis plusieurs synapses distinctes."
     },
     {
       "question": "Un neurone (PR = -70 mV, seuil = -55 mV) reçoit simultanément deux PPSE de +10 mV chacun et un PPSI de -8 mV. Que se passe-t-il ?",
-      "choices": [
+      "options": [
         "Un PA naît car V = -52 mV",
         "Aucun PA ne naît car V = -58 mV < -55 mV",
         "Le neurone meurt",
         "Le PR devient +30 mV"
       ],
-      "answerIndex": 1,
+      "correctIndex": 1,
       "explanation": "$V = -70 + 10 + 10 - 8 = -58\\text{ mV}$, inférieur au seuil de $-55\\text{ mV}$ : aucun PA."
     },
     {
       "question": "Où naît le potentiel d'action sur le neurone postsynaptique lorsque la sommation dépasse le seuil ?",
-      "choices": [
+      "options": [
         "Dans la fente synaptique",
         "Au niveau du cône d'émergence (segment initial de l'axone)",
         "Dans les vésicules synaptiques",
         "Dans les mitochondries"
       ],
-      "answerIndex": 1,
+      "correctIndex": 1,
       "explanation": "Le cône d'émergence possède la plus forte densité de canaux $Na^+$ voltage-dépendants."
     },
     {
       "question": "Comment agit le curare au niveau de la plaque motrice ?",
-      "choices": [
+      "options": [
         "Il bloque les récepteurs postsynaptiques à acétylcholine (antagoniste) → paralysie flasque",
         "Il stimule l'exocytose de dopamine",
         "Il détruit l'acétylcholinestérase",
         "Il ouvre les canaux Ca2+"
       ],
-      "answerIndex": 0,
+      "correctIndex": 0,
       "explanation": "Le curare empêche l'acétylcholine de se fixer sur ses récepteurs, bloquant la transmission neuromusculaire."
     },
     {
       "question": "Comment agit la cocaïne dans les synapses du circuit de la récompense ?",
-      "choices": [
+      "options": [
         "Elle détruit la dopamine",
         "Elle bloque la recapture présynaptique de la dopamine, prolongeant son action",
         "Elle bloque les récepteurs à acétylcholine du muscle",
         "Elle empêche l'entrée de Ca2+"
       ],
-      "answerIndex": 1,
+      "correctIndex": 1,
       "explanation": "En bloquant les transporteurs de recapture, la cocaïne provoque une accumulation excessive de dopamine dans la fente."
     }
   ],
@@ -697,5 +393,96 @@
   ],
   "metadata_future": {
     "wolof_pret": false
-  }
+  },
+  "template": "svt_manuel",
+  "accroche": "Entre deux neurones, le message nerveux ne passe pas directement comme dans un fil continu : il doit franchir un espace microscopique de 20 à 50 nanomètres, la fente synaptique, en se convertissant brièvement en messager chimique. C'est aussi à ce carrefour que chaque neurone additionne excitations et inhibitions.",
+  "introduction": [
+    "Les neurones communiquent entre eux (ou avec les muscles) au niveau de jonctions spécialisées appelées **synapses**. Chez les Mammifères, la grande majorité sont des **synapses chimiques**, caractérisées par une asymétrie structurale qui impose un sens unique de transmission et un bref **délai synaptique** ($0{,}5$ à $1\\text{ ms}$).",
+    "Loin d'être un simple relais passif, la synapse est le siège de l'**intégration neuronale** (PPSE, PPSI, sommations spatiale et temporelle) et constitue la cible privilégiée de nombreux médicaments, venins et drogues."
+  ],
+  "problematique": "Comment le message nerveux franchit-il une synapse chimique, comment le neurone postsynaptique intègre-t-il les signaux excitateurs et inhibiteurs, et comment les drogues ou poisons perturbent-ils ce mécanisme ?",
+  "schemas": [
+    {
+      "id": "schema-synapse-chimique",
+      "titre": "Ultrastructure et étapes de la transmission dans une synapse chimique",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 740 275\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma ultrastructural et fonctionnement d'une synapse chimique\">\n  <rect x=\"0\" y=\"0\" width=\"740\" height=\"275\" fill=\"#ffffff\"/>\n  <!-- Bouton présynaptique -->\n  <path d=\"M 275 18 L 275 72 C 275 110 220 132 220 156 C 220 170 250 174 335 174 C 420 174 450 170 450 156 C 450 132 395 110 395 72 L 395 18\" fill=\"#edf2f8\" stroke=\"#1e3a6e\" stroke-width=\"2.2\"/>\n  <!-- Flèche PA arrivant (1) -->\n  <line x1=\"335\" y1=\"22\" x2=\"335\" y2=\"66\" stroke=\"#b83b2a\" stroke-width=\"2.5\"/>\n  <polygon points=\"329,64 335,76 341,64\" fill=\"#b83b2a\"/>\n  <!-- Mitochondrie (2) -->\n  <ellipse cx=\"288\" cy=\"112\" rx=\"22\" ry=\"11\" fill=\"#f7e3b5\" stroke=\"#b07c22\" stroke-width=\"1.5\"/>\n  <path d=\"M 272 112 Q 280 105 288 112 Q 296 119 304 112\" fill=\"none\" stroke=\"#b07c22\" stroke-width=\"1.2\"/>\n  <!-- Canal Ca2+ (3) -->\n  <rect x=\"424\" y=\"138\" width=\"16\" height=\"10\" rx=\"2\" fill=\"#0f766e\"/>\n  <path d=\"M 468 143 L 408 143\" stroke=\"#0f766e\" stroke-width=\"2\"/>\n  <polygon points=\"410,139 400,143 410,147\" fill=\"#0f766e\"/>\n  <!-- Vésicules synaptiques (4) + exocytose -->\n  <g fill=\"#ffffff\" stroke=\"#1e3a6e\" stroke-width=\"1.4\">\n    <circle cx=\"336\" cy=\"126\" r=\"11\"/><circle cx=\"366\" cy=\"138\" r=\"11\"/><circle cx=\"306\" cy=\"146\" r=\"11\"/>\n  </g>\n  <g fill=\"#b83b2a\">\n    <circle cx=\"333\" cy=\"124\" r=\"2.2\"/><circle cx=\"339\" cy=\"128\" r=\"2.2\"/>\n    <circle cx=\"364\" cy=\"136\" r=\"2.2\"/><circle cx=\"369\" cy=\"140\" r=\"2.2\"/>\n    <circle cx=\"304\" cy=\"145\" r=\"2.2\"/><circle cx=\"309\" cy=\"148\" r=\"2.2\"/>\n    <!-- Molécules de neurotransmetteur dans la fente (5) -->\n    <circle cx=\"326\" cy=\"184\" r=\"2.6\"/><circle cx=\"342\" cy=\"188\" r=\"2.6\"/><circle cx=\"358\" cy=\"183\" r=\"2.6\"/><circle cx=\"312\" cy=\"189\" r=\"2.6\"/>\n  </g>\n  <!-- Membrane postsynaptique + Récepteurs chimio-dépendants (6) -->\n  <path d=\"M 200 202 L 470 202 L 470 256 L 200 256 Z\" fill=\"#f9f4e7\" stroke=\"#b07c22\" stroke-width=\"2\"/>\n  <g fill=\"#1e3a6e\">\n    <rect x=\"276\" y=\"196\" width=\"16\" height=\"14\" rx=\"3\"/>\n    <rect x=\"328\" y=\"196\" width=\"16\" height=\"14\" rx=\"3\"/>\n    <rect x=\"380\" y=\"196\" width=\"16\" height=\"14\" rx=\"3\"/>\n  </g>\n  <!-- Entrée d'ions Na+ / Cl- (7) -->\n  <line x1=\"336\" y1=\"212\" x2=\"336\" y2=\"240\" stroke=\"#0f766e\" stroke-width=\"2.2\"/>\n  <polygon points=\"331,238 336,248 341,238\" fill=\"#0f766e\"/>\n\n  <!-- Pastilles 1 à 7 -->\n  <g font-family=\"system-ui, sans-serif\" font-size=\"11.5\" fill=\"#1e293b\">\n    <line x1=\"322\" y1=\"44\" x2=\"180\" y2=\"44\" stroke=\"#475569\" stroke-width=\"1\"/>\n    <circle cx=\"168\" cy=\"44\" r=\"9.5\" fill=\"#ffffff\" stroke=\"#1e3a6e\" stroke-width=\"1.4\"/>\n    <text x=\"168\" y=\"48\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1e3a6e\">1</text>\n    <text x=\"152\" y=\"48\" text-anchor=\"end\" class=\"svt-label-text\">Arrivée du PA</text>\n\n    <line x1=\"266\" y1=\"112\" x2=\"180\" y2=\"104\" stroke=\"#475569\" stroke-width=\"1\"/>\n    <circle cx=\"168\" cy=\"104\" r=\"9.5\" fill=\"#ffffff\" stroke=\"#1e3a6e\" stroke-width=\"1.4\"/>\n    <text x=\"168\" y=\"108\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1e3a6e\">2</text>\n    <text x=\"152\" y=\"108\" text-anchor=\"end\" class=\"svt-label-text\">Mitochondrie (ATP)</text>\n\n    <line x1=\"295\" y1=\"146\" x2=\"180\" y2=\"156\" stroke=\"#475569\" stroke-width=\"1\"/>\n    <circle cx=\"168\" cy=\"156\" r=\"9.5\" fill=\"#ffffff\" stroke=\"#1e3a6e\" stroke-width=\"1.4\"/>\n    <text x=\"168\" y=\"160\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1e3a6e\">3</text>\n    <text x=\"152\" y=\"160\" text-anchor=\"end\" class=\"svt-label-text\">Vésicules synaptiques</text>\n\n    <line x1=\"468\" y1=\"143\" x2=\"522\" y2=\"112\" stroke=\"#475569\" stroke-width=\"1\"/>\n    <circle cx=\"534\" cy=\"112\" r=\"9.5\" fill=\"#ffffff\" stroke=\"#0f766e\" stroke-width=\"1.4\"/>\n    <text x=\"534\" y=\"116\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#0f766e\">4</text>\n    <text x=\"550\" y=\"116\" class=\"svt-label-text\">Entrée Ca2+ (exocytose)</text>\n\n    <line x1=\"366\" y1=\"186\" x2=\"522\" y2=\"162\" stroke=\"#475569\" stroke-width=\"1\"/>\n    <circle cx=\"534\" cy=\"162\" r=\"9.5\" fill=\"#ffffff\" stroke=\"#1e3a6e\" stroke-width=\"1.4\"/>\n    <text x=\"534\" y=\"166\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1e3a6e\">5</text>\n    <text x=\"550\" y=\"166\" class=\"svt-label-text\">Fente synaptique (NT)</text>\n\n    <line x1=\"398\" y1=\"202\" x2=\"522\" y2=\"206\" stroke=\"#475569\" stroke-width=\"1\"/>\n    <circle cx=\"534\" cy=\"206\" r=\"9.5\" fill=\"#ffffff\" stroke=\"#1e3a6e\" stroke-width=\"1.4\"/>\n    <text x=\"534\" y=\"210\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1e3a6e\">6</text>\n    <text x=\"550\" y=\"210\" class=\"svt-label-text\">Récepteurs postsynaptiques</text>\n\n    <line x1=\"342\" y1=\"234\" x2=\"522\" y2=\"246\" stroke=\"#475569\" stroke-width=\"1\"/>\n    <circle cx=\"534\" cy=\"246\" r=\"9.5\" fill=\"#ffffff\" stroke=\"#1e3a6e\" stroke-width=\"1.4\"/>\n    <text x=\"534\" y=\"250\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1e3a6e\">7</text>\n    <text x=\"550\" y=\"250\" class=\"svt-label-text\">Flux ionique → PPSE / PPSI</text>\n  </g>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "arrivée du PA au bouton présynaptique"
+        },
+        {
+          "num": 2,
+          "label": "mitochondrie fournissant l’ATP"
+        },
+        {
+          "num": 3,
+          "label": "vésicules synaptiques riches en neurotransmetteurs"
+        },
+        {
+          "num": 4,
+          "label": "entrée indispensable de Ca2+ déclenchant l’exocytose"
+        },
+        {
+          "num": 5,
+          "label": "fente synaptique (20 à 50 nm) et diffusion du neurotransmetteur"
+        },
+        {
+          "num": 6,
+          "label": "récepteurs-canaux chimio-dépendants postsynaptiques"
+        },
+        {
+          "num": 7,
+          "label": "flux ionique (Na+ pour PPSE ; Cl-/K+ pour PPSI)"
+        }
+      ]
+    },
+    {
+      "id": "schema-sommation-neuronale",
+      "titre": "Intégration neuronale : PPSE, PPSI et sommations spatiale et temporelle",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 740 215\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"PPSE, PPSI et sommation neuronale\">\n  <rect x=\"0\" y=\"0\" width=\"740\" height=\"215\" fill=\"#ffffff\"/>\n  <!-- 1. PPSE vs PPSI -->\n  <g transform=\"translate(22, 22)\">\n    <text x=\"155\" y=\"10\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"11.5\" font-weight=\"800\" fill=\"#1e3a6e\">1. PPSE ET PPSI ISOLÉS</text>\n    <line x1=\"36\" y1=\"108\" x2=\"310\" y2=\"108\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/>\n    <line x1=\"36\" y1=\"68\" x2=\"310\" y2=\"68\" stroke=\"#b07c22\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/>\n    <text x=\"30\" y=\"112\" text-anchor=\"end\" font-family=\"system-ui, sans-serif\" font-size=\"10.5\" fill=\"#475569\">-70</text>\n    <text x=\"30\" y=\"72\" text-anchor=\"end\" font-family=\"system-ui, sans-serif\" font-size=\"10.5\" fill=\"#b07c22\">-55</text>\n    <!-- PPSE -->\n    <path d=\"M 40 108 L 70 108 Q 92 78 118 92 Q 138 106 160 108\" fill=\"none\" stroke=\"#0f766e\" stroke-width=\"2.6\"/>\n    <text x=\"102\" y=\"54\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0f766e\" class=\"svt-label-text\">PPSE (Na+)</text>\n    <!-- PPSI -->\n    <path d=\"M 176 108 L 198 108 Q 222 142 252 124 Q 272 110 296 108\" fill=\"none\" stroke=\"#b83b2a\" stroke-width=\"2.6\"/>\n    <text x=\"236\" y=\"160\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#b83b2a\" class=\"svt-label-text\">PPSI (Cl- / K+)</text>\n  </g>\n  <line x1=\"364\" y1=\"18\" x2=\"364\" y2=\"195\" stroke=\"#e2e8f0\" stroke-width=\"1.2\" stroke-dasharray=\"4 4\"/>\n  <!-- 2. Sommation atteignant le seuil -> PA -->\n  <g transform=\"translate(388, 22)\">\n    <text x=\"165\" y=\"10\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"11.5\" font-weight=\"800\" fill=\"#1e3a6e\">2. SOMMATION (PPSE + PPSE ≥ -55 mV → PA)</text>\n    <line x1=\"36\" y1=\"146\" x2=\"322\" y2=\"146\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/>\n    <line x1=\"36\" y1=\"106\" x2=\"322\" y2=\"106\" stroke=\"#b07c22\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/>\n    <text x=\"30\" y=\"150\" text-anchor=\"end\" font-family=\"system-ui, sans-serif\" font-size=\"10.5\" fill=\"#475569\">-70</text>\n    <text x=\"30\" y=\"110\" text-anchor=\"end\" font-family=\"system-ui, sans-serif\" font-size=\"10.5\" fill=\"#b07c22\">-55</text>\n    <path d=\"M 40 146 L 80 146 Q 100 120 120 126 Q 138 110 154 106 L 172 30 L 194 146 Q 204 162 220 152 L 312 146\" fill=\"none\" stroke=\"#1e3a6e\" stroke-width=\"2.8\"/>\n    <text x=\"234\" y=\"48\" font-family=\"system-ui, sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e3a6e\" class=\"svt-label-text\">PA déclenché (+30 mV)</text>\n  </g>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "PPSE isolé (dépolarisation infraliminaire) et PPSI (hyperpolarisation)"
+        },
+        {
+          "num": 2,
+          "label": "sommation spatiale ou temporelle dépassant le seuil (-55 mV) et générant un PA au cône d’émergence"
+        }
+      ]
+    }
+  ],
+  "conclusion": [
+    "La synapse chimique assure une transmission unidirectionnelle modulable et permet au système nerveux de calculer en permanence des réponses adaptées grâce à l'intégration des PPSE et PPSI.",
+    "La Leçon 8 applique directement ces mécanismes synaptiques à l'étude des **mouvements réflexes** (réflexe myotatique, innervation réciproque et réflexes conditionnels)."
+  ],
+  "vocabulaire": [
+    {
+      "mot": "Synapse chimique",
+      "sens": "jonction polarisée séparée par une fente de 20–50 nm où la transmission utilise un neurotransmetteur"
+    },
+    {
+      "mot": "Neurotransmetteur",
+      "sens": "messager chimique (ACh, glutamate, GABA, dopamine…) libéré par exocytose sous l’effet du Ca2+"
+    },
+    {
+      "mot": "PPSE",
+      "sens": "Potentiel Post-Synaptique Excitateur : dépolarisation locale (entrée de Na+) rapprochant du seuil"
+    },
+    {
+      "mot": "PPSI",
+      "sens": "Potentiel Post-Synaptique Inhibiteur : hyperpolarisation locale (entrée de Cl- / sortie de K+)"
+    },
+    {
+      "mot": "Sommation spatiale / temporelle",
+      "sens": "addition algébrique de PPS issus de plusieurs synapses simultanées ou d’une même synapse"
+    },
+    {
+      "mot": "Agoniste / Antagoniste",
+      "sens": "substance imitant un neurotransmetteur (agoniste) ou bloquant son récepteur (antagoniste)"
+    }
+  ]
 }

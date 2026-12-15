@@ -1,250 +1,258 @@
 {
   "id": "tle-svt-11-fonctionnement-muscle",
+  "template": "svt_manuel",
   "niveau": "terminale",
   "serie": "S1, S2",
   "matiere": "svt",
+  "partie": "Partie I — Relations de l’organisme avec le milieu extérieur",
   "numero_chapitre": 11,
   "titre_chapitre": "Fonctionnement du muscle squelettique",
+  "resume_court": "Aspects mécaniques de la contraction (myogramme : secousse isolée, sommation, tétanos imparfait et parfait, fatigue), couplage excitation-contraction (glissement des myofilaments, rôle du Ca2+ et de l'ATP), aspects thermiques et les trois voies métaboliques de régénération de l'ATP.",
+  "accroche": "D'un sprint explosif de 100 mètres à un marathon de deux heures, nos muscles squelettiques adaptent en permanence leur force mécanique et leur source d'énergie. Comprendre comment l'influx nerveux déclenche le glissement de l'actine sur la myosine et comment l'ATP est régénéré est un thème phare du BAC S1/S2.",
   "duree_heures": 6,
   "objectifs_pedagogiques": [
-    "Analyser un myogramme (secousse isolée, sommation, tétanos imparfait et parfait, fatigue)",
-    "Expliquer le mécanisme moléculaire de la contraction (rôle du Ca^{2+} et de l'ATP)",
-    "Comparer les trois voies de régénération de l'ATP (phosphocréatine, fermentation lactique, respiration)"
+    "Analyser et interpréter un myogramme : secousse isolée, sommation, tétanos imparfait, tétanos parfait et fatigue musculaire.",
+    "Expliquer le mécanisme moléculaire de la contraction musculaire (glissement des filaments fins sur les filaments épais, rôle indispensable du Ca2+ et de l'ATP).",
+    "Comparer les trois voies métaboliques de régénération de l'ATP (phosphocréatine, fermentation lactique, respiration cellulaire) ainsi que les phénomènes thermiques associés."
   ],
   "prerequis": [
-    "Structure de la cellule musculaire striée squelettique",
-    "Notions de bioénergétique cellulaire (glycolyse, cycle de Krebs, phosphorylation oxydative)",
-    "Transmission synaptique au niveau de la plaque motrice"
+    "Ultrastructure du sarcomère, actine, myosine et réticulum sarcoplasmique (Leçon 10).",
+    "Transmission synaptique à la plaque motrice (Leçon 7).",
+    "Notions de glycolyse, fermentation lactique et respiration cellulaire."
+  ],
+  "introduction": [
+    "Excitée par un motoneurone, la fibre musculaire striée répond par un raccourcissement actif générateur de force : la **contraction musculaire**. En laboratoire, son étude mécanique s'effectue grâce au **myographe**, qui enregistre les variations de longueur ou de tension du muscle (**myogramme**).",
+    "À l'échelle moléculaire, la contraction résulte du **glissement des filaments d'actine entre les filaments de myosine**, un processus qui consomme massivement de l'**ATP** et dégage de la chaleur."
+  ],
+  "problematique": "Quels sont les mécanismes mécaniques, moléculaires et énergétiques qui permettent la contraction soutenue du muscle strié squelettique ?",
+  "schemas": [
+    {
+      "id": "schema-myogrammes",
+      "titre": "Enregistrements mécaniques (myogrammes) : secousse isolée et tétanos",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 740 235\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Myogrammes secousse isolée, tétanos imparfait et tétanos parfait\">\n  <rect x=\"0\" y=\"0\" width=\"740\" height=\"235\" fill=\"#ffffff\"/>\n  <!-- 1. Secousse isolée -->\n  <g transform=\"translate(18, 22)\">\n    <text x=\"108\" y=\"12\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"11.5\" font-weight=\"800\" fill=\"#1e3a6e\">1. SECOUSSE ISOLÉE</text>\n    <line x1=\"24\" y1=\"162\" x2=\"206\" y2=\"162\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <line x1=\"24\" y1=\"162\" x2=\"24\" y2=\"34\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <!-- Stimulation -->\n    <line x1=\"46\" y1=\"162\" x2=\"46\" y2=\"174\" stroke=\"#b83b2a\" stroke-width=\"2\"/>\n    <!-- Courbe secousse -->\n    <path d=\"M 24 162 L 62 162 C 74 162 84 62 100 62 C 118 62 142 160 184 162 L 200 162\" fill=\"none\" stroke=\"#1e3a6e\" stroke-width=\"2.6\"/>\n    <line x1=\"62\" y1=\"162\" x2=\"62\" y2=\"174\" stroke=\"#64748b\" stroke-dasharray=\"2 2\"/>\n    <line x1=\"100\" y1=\"62\" x2=\"100\" y2=\"162\" stroke=\"#94a3b8\" stroke-dasharray=\"3 3\"/>\n    <g font-family=\"system-ui, sans-serif\" font-size=\"10\" font-weight=\"700\" text-anchor=\"middle\">\n      <text x=\"54\" y=\"188\" fill=\"#b83b2a\">L</text>\n      <text x=\"82\" y=\"188\" fill=\"#0f766e\" class=\"svt-label-text\">Contr.</text>\n      <text x=\"142\" y=\"188\" fill=\"#475569\" class=\"svt-label-text\">Relâch.</text>\n    </g>\n  </g>\n  <!-- 2. Tétanos imparfait -->\n  <g transform=\"translate(254, 22)\">\n    <text x=\"112\" y=\"12\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"11.5\" font-weight=\"800\" fill=\"#b07c22\">2. TÉTANOS IMPARFAIT</text>\n    <line x1=\"16\" y1=\"162\" x2=\"212\" y2=\"162\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <path d=\"M 16 162 L 32 162 C 42 162 46 78 58 78 C 66 78 70 98 78 98 C 86 98 92 64 102 64 C 110 64 114 84 122 84 C 130 84 136 58 146 58 C 154 58 158 78 166 78 C 176 78 186 158 206 162\" fill=\"none\" stroke=\"#b07c22\" stroke-width=\"2.6\"/>\n    <text x=\"112\" y=\"188\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"10.5\" fill=\"#9a6b19\" class=\"svt-label-text\">Plateau ondulé (fréquence moyenne)</text>\n  </g>\n  <!-- 3. Tétanos parfait -->\n  <g transform=\"translate(496, 22)\">\n    <text x=\"112\" y=\"12\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"11.5\" font-weight=\"800\" fill=\"#b83b2a\">3. TÉTANOS PARFAIT</text>\n    <line x1=\"16\" y1=\"162\" x2=\"212\" y2=\"162\" stroke=\"#1e293b\" stroke-width=\"1.6\"/>\n    <path d=\"M 16 162 L 32 162 C 42 162 50 48 68 48 L 164 48 C 178 48 188 158 206 162\" fill=\"none\" stroke=\"#b83b2a\" stroke-width=\"2.8\"/>\n    <text x=\"112\" y=\"188\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"10.5\" fill=\"#b83b2a\" class=\"svt-label-text\">Plateau rectiligne (haute fréquence)</text>\n  </g>\n</svg>",
+      "legende": [
+        { "num": 1, "label": "secousse isolée : phase de latence (L), contraction rapide puis relâchement plus lent" },
+        { "num": 2, "label": "tétanos imparfait : fusion incomplète (stimulations pendant la phase de relâchement)" },
+        { "num": 3, "label": "tétanos parfait : fusion complète rectiligne (stimulations pendant la phase de contraction)" }
+      ]
+    },
+    {
+      "id": "schema-glissement-sarcomere",
+      "titre": "Mécanisme du glissement des myofilaments : sarcomère au repos vs contracté",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 740 245\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Comparaison sarcomère au repos et sarcomère contracté\">\n  <rect x=\"0\" y=\"0\" width=\"740\" height=\"245\" fill=\"#ffffff\"/>\n  <!-- HAUT : SARCOMÈRE AU REPOS -->\n  <text x=\"28\" y=\"24\" font-family=\"system-ui, sans-serif\" font-size=\"11.5\" font-weight=\"800\" fill=\"#1e3a6e\">1. SARCOMÈRE AU REPOS (bande I et zone H larges)</text>\n  <rect x=\"180\" y=\"36\" width=\"340\" height=\"66\" fill=\"#edf2f8\"/>\n  <rect x=\"308\" y=\"36\" width=\"84\" height=\"66\" fill=\"#ffffff\"/>\n  <line x1=\"90\" y1=\"34\" x2=\"90\" y2=\"104\" stroke=\"#1e293b\" stroke-width=\"4\"/>\n  <line x1=\"610\" y1=\"34\" x2=\"610\" y2=\"104\" stroke=\"#1e293b\" stroke-width=\"4\"/>\n  <g stroke=\"#1e3a6e\" stroke-width=\"2.2\">\n    <line x1=\"92\" y1=\"48\" x2=\"308\" y2=\"48\"/><line x1=\"392\" y1=\"48\" x2=\"608\" y2=\"48\"/>\n    <line x1=\"92\" y1=\"70\" x2=\"308\" y2=\"70\"/><line x1=\"392\" y1=\"70\" x2=\"608\" y2=\"70\"/>\n    <line x1=\"92\" y1=\"92\" x2=\"308\" y2=\"92\"/><line x1=\"392\" y1=\"92\" x2=\"608\" y2=\"92\"/>\n  </g>\n  <g stroke=\"#b83b2a\" stroke-width=\"5\" stroke-linecap=\"round\">\n    <line x1=\"184\" y1=\"59\" x2=\"516\" y2=\"59\"/><line x1=\"184\" y1=\"81\" x2=\"516\" y2=\"81\"/>\n  </g>\n  <text x=\"635\" y=\"74\" font-family=\"system-ui, sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#475569\" class=\"svt-label-text\">L = 2,5 µm</text>\n\n  <!-- Flèche Ca2+ + ATP -->\n  <text x=\"350\" y=\"128\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"11.5\" font-weight=\"800\" fill=\"#0f766e\">↓ Libération de Ca2+ + Hydrolyse d’ATP → Glissement de l’actine vers le centre ↓</text>\n\n  <!-- BAS : SARCOMÈRE CONTRACTÉ -->\n  <text x=\"28\" y=\"152\" font-family=\"system-ui, sans-serif\" font-size=\"11.5\" font-weight=\"800\" fill=\"#b83b2a\">2. SARCOMÈRE CONTRACTÉ (bande A constante ; bande I et zone H raccourcies)</text>\n  <rect x=\"180\" y=\"164\" width=\"340\" height=\"66\" fill=\"#edf2f8\"/>\n  <line x1=\"150\" y1=\"162\" x2=\"150\" y2=\"232\" stroke=\"#1e293b\" stroke-width=\"4\"/>\n  <line x1=\"550\" y1=\"162\" x2=\"550\" y2=\"232\" stroke=\"#1e293b\" stroke-width=\"4\"/>\n  <g stroke=\"#1e3a6e\" stroke-width=\"2.2\">\n    <line x1=\"152\" y1=\"176\" x2=\"344\" y2=\"176\"/><line x1=\"356\" y1=\"176\" x2=\"548\" y2=\"176\"/>\n    <line x1=\"152\" y1=\"198\" x2=\"344\" y2=\"198\"/><line x1=\"356\" y1=\"198\" x2=\"548\" y2=\"198\"/>\n    <line x1=\"152\" y1=\"220\" x2=\"344\" y2=\"220\"/><line x1=\"356\" y1=\"220\" x2=\"548\" y2=\"220\"/>\n  </g>\n  <g stroke=\"#b83b2a\" stroke-width=\"5\" stroke-linecap=\"round\">\n    <line x1=\"184\" y1=\"187\" x2=\"516\" y2=\"187\"/><line x1=\"184\" y1=\"209\" x2=\"516\" y2=\"209\"/>\n  </g>\n  <text x=\"635\" y=\"202\" font-family=\"system-ui, sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#b83b2a\" class=\"svt-label-text\">L = 2,0 µm</text>\n</svg>",
+      "legende": [
+        { "num": 1, "label": "sarcomère au repos : bande I et zone H larges, stries Z écartées" },
+        { "num": 2, "label": "sarcomère contracté : les stries Z se rapprochent, bande I et zone H raccourcissent, bande A reste strictement constante" }
+      ]
+    }
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Lors de la contraction d'un sarcomère, comment évolue la longueur de la bande sombre A ?",
+      "options": ["Elle raccourcit de moitié", "Elle reste strictement constante", "Elle double de longueur", "Elle disparaît"],
+      "correctIndex": 1,
+      "explanation": "Les filaments d'actine et de myosine ne changent pas de longueur : ils glissent l'un sur l'autre, donc la bande A (longueur de la myosine) reste constante."
+    },
+    {
+      "question": "Quel type de contraction obtient-on quand les stimulations arrivent à haute fréquence pendant la phase de contraction précédente ?",
+      "options": ["Une secousse isolée", "Un tétanos parfait (plateau rectiligne)", "Une fatigue immédiate", "Un relâchement total"],
+      "correctIndex": 1,
+      "explanation": "La fusion complète des secousses élémentaires donne un tétanos parfait."
+    },
+    {
+      "question": "Quelle est la source directe et immédiate d'énergie utilisée par les têtes de myosine ?",
+      "options": ["Le glucose brut", "L'ATP", "Le dioxyde de carbone", "L'acide lactique"],
+      "correctIndex": 1,
+      "explanation": "Seule l'hydrolyse de l'ATP par la myosine fournit directement l'énergie mécanique du cycle de contraction."
+    }
   ],
   "sections": [
     {
-      "titre": "1. Étude mécanique de la contraction musculaire : le myogramme",
-      "explication_complete": [
-        "Le muscle squelettique est un effecteur du mouvement qui répond à une stimulation efficace par une réponse mécanique observable et enregistrable : le myogramme. L'enregistrement de la réponse d'un muscle suite à une excitation électrique unique et brève met en évidence une secousse musculaire isolée.",
-        "Cette secousse isolée se décompose chronologiquement en trois phases distinctes : une phase de temps de latence (durée d'environ $1\\text{ ms}$ à $2\\text{ ms}$) qui correspond au temps nécessaire pour que la stimulation se propage le long du sarcolemme et déclenche les couplages électromécaniques ; une phase de contraction caractérisée par un raccourcissement des fibres musculaires et une élévation de la tension ; et enfin une phase de décontraction (ou relaxation) où le muscle retrouve progressivement sa longueur initiale.",
-        "Lorsque l'on applique non plus une seule stimulation, mais deux stimulations successives et rapprochées, on observe un phénomène de sommation mécanique. Si la deuxième stimulation intervient pendant la phase de contraction de la première secousse, la tension développée est supérieure à celle d'une secousse isolée. En augmentant la fréquence des stimulations, la fusion des secousses musculaires devient de plus en plus importante, conduisant à un tétanos imparfait (où l'on distingue encore de légères variations de relaxation) puis à un tétanos parfait (où la courbe de tension forme un plateau continu, traduisant une contraction maximale et soutenue appelée tétanisation)."
-      ],
-      "encadres": [
+      "titre": "I. Étude mécanique : analyse des myogrammes",
+      "sous_sections": [
         {
-          "type": "REGLE",
-          "titre": "Loi du tout ou rien et sommation",
-          "contenu": "Pris isolément, une fibre musculaire obéit à la loi du tout ou rien : en dessous d'un seuil d'excitabilité, elle ne répond pas ; au-dessus, elle répond par une secousse maximale. Cependant, au niveau du muscle entier (qui est un organe pluri-cellulaire), la sommation spatiale (recrutement d'un nombre croissant d'unités motrices) et la sommation temporelle (augmentation de la fréquence des stimulations) permettent une gradation fine de la force musculaire."
-        },
-        {
-          "type": "METHODE",
-          "titre": "Analyse méthodique d'un myogramme",
-          "contenu": "Pour analyser tout myogramme d'examen, il faut systématiquement : 1. Identifier l'axe des abscisses (temps en millisecondes ou secondes) et l'axe des ordonnées (tension en newtons ou amplitude en millimètres). 2. Repérer le moment précis de l'application du stimulus (artéfact de stimulation). 3. Mesurer la durée du temps de latence, du temps de contraction et du temps de relaxation. 4. Conclure sur la nature de la réponse (secousse isolée, sommation, tétanos)."
+          "numero": "A",
+          "titre": "Secousse isolée, sommation, tétanos et fatigue musculaire",
+          "contenu": [
+            "Une stimulation efficace unique provoque une **secousse musculaire isolée** en trois phases : **temps de latence** (transmission + libération de $Ca^{2+}$), **phase de contraction** (raccourcissement rapide) et **phase de relâchement** (retour plus lent). Comme un nerf entier, un muscle entier obéit à la **loi du recrutement** d'unités motrices lorsque l'intensité augmente.",
+            "En augmentant la fréquence des stimulations : si le 2e choc tombe pendant le relâchement, on obtient une **fusion incomplète (tétanos imparfait** à plateau ondulé) ; s'il tombe pendant la contraction, la fusion est complète (**tétanos parfait** à plateau rectiligne, qui correspond au mode naturel des contractions volontaires). Si l'effort se prolonge, l'amplitude diminue et le relâchement s'allonge : c'est la **fatigue musculaire**."
+          ],
+          "schema_ids": ["schema-myogrammes"]
         }
-      ],
-      "formules": [
-        "v = \\frac{d}{t}",
-        "F_{\\text{totale}} = \\sum_{i=1}^{n} f_i"
       ]
     },
     {
-      "titre": "2. Mécanisme moléculaire de la contraction : glissement des myofilaments",
-      "explication_complete": [
-        "Au niveau ultrastructural, la fibre musculaire est constituée de myofibrilles elles-mêmes divisées en unités fonctionnelles répétées : les sarcomères. Un sarcomère est délimité par deux stries Z et comprend des myofilaments épais de myosine et des myofilaments fins d'actine.",
-        "Le raccourcissement du sarcomère lors de la contraction s'explique par la théorie des filaments glissants proposée par Huxley. Les filaments d'actine glissent le long des filaments de myosine vers le centre du sarcomère (strie M), ce qui entraîne un raccourcissement de la bande I et de la zone H, tandis que la longueur de la bande A reste rigoureusement constante.",
-        "Ce glissement est initié par une augmentation de la concentration intracellulaire en ions calcium ($Ca^{2+}$). Au repos, les sites de liaison de l'actine pour la myosine sont masqués par le complexe troponine-tropomyosine. L'arrivée du potentiel d'action musculaire libère massivement les ions $Ca^{2+}$ stockés dans le réticulum sarcoplasmique (ou sarcotubulaire). En se fixant sur la troponine, les ions $Ca^{2+}$ provoquent un changement conformationnel qui déplace la tropomyosine et libère les sites de liaison sur l'actine.",
-        "La tête de myosine, préalablement activée par l'hydrolyse d'une molécule d'ATP en ADP et $P_i$, se lie à l'actine pour former un pont transversal. Le rejet du groupement phosphate ($P_i$) déclenche le pivotement de la tête de myosine (coup de force), faisant glisser le filament d'actine. La fixation d'une nouvelle molécule d'ATP sur la tête de myosine est impérative pour rompre la liaison actine-myosine (phase de détachement). En l'absence d'ATP, les ponts restent fixés, ce qui conduit à la rigidité cadavérique (rigor mortis)."
-      ],
-      "encadres": [
+      "titre": "II. Mécanisme moléculaire de la contraction (Ca2+ et ATP)",
+      "sous_sections": [
         {
-          "type": "ATTENTION",
-          "titre": "Le rôle paradoxal de l'ATP",
-          "contenu": "L'hydrolyse de l'ATP fournit l'énergie nécessaire au redressement de la tête de myosine, mais c'est la fixation d'une nouvelle molécule d'ATP (et non son hydrolyse directe) qui permet le détachement de la myosine de l'actine. Une carence drastique en ATP bloque donc le muscle en position contracturée."
-        },
-        {
-          "type": "EXEMPLE_RESOLU",
-          "titre": "Variation des structures du sarcomère",
-          "contenu": "Question : Comment évoluent la longueur de la bande A et celle de la bande I lors d'une contraction musculaire isotonique ? Réponse : La bande A (qui correspond aux filaments de myosine) garde une longueur constante. En revanche, la bande I (composée uniquement de filaments d'actine non chevauchés) diminue de longueur car les filaments d'actine pénètrent plus profondément dans la zone centrale."
+          "numero": "A",
+          "titre": "Couplage excitation-contraction et cycle des ponts actomyosine",
+          "contenu": [
+            "Le PA musculaire se propage par les **tubules T** et déclenche la libération massive de **$Ca^{2+}$** par le réticulum sarcoplasmique. Le $Ca^{2+}$ se fixe sur la **troponine**, déplace la **tropomyosine** et démasque les sites de l'actine.",
+            "Les **têtes de myosine** (chargées d'ADP + $P_i$) se fixent sur l'actine (**pont actomyosine**), libèrent ADP + $P_i$ et pivotent, faisant **glisser les filaments fins d'actine vers le centre du sarcomère** : les **stries Z se rapprochent**, la **bande I** et la **zone H** raccourcissent, mais la **bande A reste constante**. La fixation d'une **nouvelle molécule d'ATP** est indispensable pour **détacher** la tête de myosine (sans ATP, le muscle reste bloqué : **rigidité cadavérique**). Le relâchement survient quand le $Ca^{2+}$ est repompé activement dans le réticulum sarcoplasmique."
+          ],
+          "schema_ids": ["schema-glissement-sarcomere"],
+          "encadres_svt": [
+            {
+              "type": "definition",
+              "titre": "DOUBLE RÔLE DE L’ATP DANS LA CONTRACTION",
+              "contenu": "1. **Hydrolyse de l'ATP** : fournit l'énergie du pivotement des têtes de myosine (raccourcissement). 2. **Fixation d'un nouvel ATP** : permet le **détachement** des ponts actomyosine (et le pompage actif du $Ca^{2+}$ pour le relâchement)."
+            }
+          ]
         }
-      ],
-      "formules": [
-        "\\text{Actine} + \\text{Myosine-ADP-P}_i \\rightleftharpoons \\text{Complexe actomyosine} \\xrightarrow{ADP + P_i} \\text{Coup de force}",
-        "\\text{Myosine} + \\text{ATP} \\longrightarrow \\text{Myosine-ATP} \\longrightarrow \\text{Détachement}"
       ]
     },
     {
-      "titre": "3. Bioénergétique musculaire : les voies de régénération de l'ATP",
-      "explication_complete": [
-        "Les stocks intracellulaires d'ATP dans la fibre musculaire sont extrêmement faibles et s'épuisent en moins d'une seconde lors d'un effort intense. Pour subvenir aux besoins énergétiques permanents de la contraction et de la relaxation (fonctionnement de la $Ca^{2+}$-ATPase du réticulum sarcoplasmique), le muscle doit régénérer en permanence l'ATP à partir de trois voies métaboliques complémentaires.",
-        "La première voie, anaérobie alactique, repose sur l'utilisation de la phosphocréatine ($PC$). Cette molécule stockée dans le sarcoplasme cède directement son groupement phosphate à l'ADP grâce à une enzyme, la créatine kinase : $\\text{Phosphocréatine} + \\text{ADP} \\rightleftharpoons \\text{Créatine} + \\text{ATP}$. Cette voie est extrêmement rapide mais possède une capacité très limitée (épuisée en quelques secondes lors d'un sprint ou d'un effort explosif).",
-        "La deuxième voie, anaérobie lactique, fait intervenir la glycolyse cytoplasmique en absence d'oxygène. Le glucose issu du glycogène musculaire est dégradé en acide lactique avec un rendement net de $2\\text{ moles d'ATP}$ par mole de glucose. Bien que plus lente que la voie phosphocréatine, elle permet de soutenir un effort intense pendant quelques minutes. L'accumulation d'acide lactique provoque une baisse du pH cellulaire responsable de la fatigue musculaire et des crampes.",
-        "La troisième voie, aérobie (respiration cellulaire), se déroule dans les mitochondries. Elle oxygrène complètement le glucose ou les acides gras en présence de dioxygène ($O_2$), générant un rendement élevé de $36$ à $38\\text{ moles d'ATP}$ par mole de glucose. Cette voie assure le métabolisme de repos et des efforts d'endurance de longue durée, mais son délai d'activation est le plus long."
-      ],
-      "encadres": [
+      "titre": "III. Bioénergétique musculaire : régénération de l’ATP et chaleur",
+      "sous_sections": [
         {
-          "type": "REGLE",
-          "titre": "Complémentarité des filières énergétiques",
-          "contenu": "Il n'y a pas de commutation brutale entre les filières énergétiques, mais une participation simultanée avec une prépondérance qui dépend de la durée et de l'intensité de l'effort physique. Au début de tout effort, la voie anaérobie alactique fournit l'énergie immédiate, relayée par la voie anaérobie lactique, puis par la voie aérobie si l'effort se prolonge."
+          "numero": "A",
+          "titre": "Les trois voies de régénération de l’ATP et les chaleurs musculaires",
+          "contenu": [
+            "Les réserves d'ATP de la fibre musculaire ne suffisent que pour 1 à 2 secondes d'effort. Trois voies métaboliques prennent le relais pour régénérer l'ATP :",
+            "1. **Voie anaérobie alactique (phosphocréatine)** : instantanée ($\\text{PC} + \\text{ADP} \\to \\text{Créatine} + \\text{ATP}$), puissante, durée $5$ à $10\\text{ s}$ (sprint court, lancer).",
+            "2. **Voie anaérobie lactique (fermentation lactique)** : rapide, dégrade le glucose/glycogène sans $\\text{O}_2$ en produisant **2 ATP** par glucose et de l'**acide lactique** (responsable de l'acidification et de la fatigue lors d'efforts intenses de 20 s à 2 min).",
+            "3. **Voie aérobie (respiration cellulaire mitochondriale)** : plus lente à s'installer mais à très haut rendement (**36 à 38 ATP** par glucose, en présence d'$\\text{O}_2$, sans acide lactique), indispensable aux efforts d'endurance.",
+            "Sur le plan thermique, le muscle dégage une **chaleur initiale** (contraction + maintien + relâchement, même sans $\\text{O}_2$) suivie d'une **chaleur retardée** durable (liée à la respiration aérobie qui régénère les réserves)."
+          ],
+          "encadres_svt": [
+            {
+              "type": "synthese",
+              "titre": "CHOIX MÉTABOLIQUE SELON L’EFFORT SPORTIF",
+              "contenu": "Sprint 100 m → **Phosphocréatine + Fermentation lactique** · Course 400–800 m → **Fermentation lactique** dominante · Marathon / Match de football (90 min) → **Respiration aérobie** dominante."
+            }
+          ]
         }
-      ],
-      "formules": [
-        "\\text{Phosphocréatine} + \\text{ADP} \\xrightarrow{\\text{Créatine kinase}} \\text{Créatine} + \\text{ATP}",
-        "\\text{C}_6\\text{H}_{12}\\text{O}_6 + 2\\text{ADP} + 2\\text{P}_i \\longrightarrow 2\\text{ \\text{Acide lactique}} + 2\\text{ATP} + 2\\text{H}_2\\text{O}",
-        "\\text{C}_6\\text{H}_{12}\\text{O}_6 + 6\\text{O}_2 + 38\\text{ADP} + 38\\text{P}_i \\longrightarrow 6\\text{CO}_2 + 6\\text{H}_2\\text{O} + 38\\text{ATP}"
       ]
     }
+  ],
+  "conclusion": [
+    "La contraction musculaire convertit l'énergie chimique de l'ATP en énergie mécanique par glissement des filaments d'actine sur la myosine sous contrôle du $Ca^{2+}$, avec une adaptation remarquable des filières énergétiques à la durée de l'effort.",
+    "La Leçon 12 aborde un autre muscle strié vital aux propriétés uniques : le **muscle cardiaque** et son **automatisme**."
+  ],
+  "vocabulaire": [
+    { "mot": "Secousse musculaire", "sens": "réponse mécanique élémentaire d'un muscle à une stimulation unique (latence, contraction, relâchement)" },
+    { "mot": "Tétanos parfait", "sens": "contraction soutenue à plateau rectiligne par fusion complète de secousses à haute fréquence" },
+    { "mot": "Pont actomyosine", "sens": "liaison temporaire entre une tête de myosine et un site de l'actine assurant le glissement" },
+    { "mot": "Phosphocréatine", "sens": "molécule riche en énergie régénérant instantanément l'ATP en anaérobiose sans acide lactique" },
+    { "mot": "Fermentation lactique", "sens": "dégradation incomplète du glucose sans O2 (2 ATP/glucose + acide lactique)" },
+    { "mot": "Chaleur initiale / retardée", "sens": "dégagement thermique pendant la secousse (initiale) puis durant la récupération aérobie (retardée)" }
   ],
   "exercices": [
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Analyse d'un myogramme de sommation",
-      "enonce": "Dans un laboratoire de physiologie à Dakar, on stimule un muscle gastrocnémien de grenouille. Une première stimulation électrique produit une secousse d'amplitude $15\\text{ mm}$. Une seconde stimulation identique appliquée exactement au sommet de la première secousse produit une secousse fusionnée d'amplitude $22\\text{ mm}$. Calculez le pourcentage d'augmentation de l'amplitude et expliquez l'origine physiologique de cette sommation mécanique.",
+      "titre": "Interprétation d'un myogramme (secousse et tétanos)",
+      "enonce": "On stimule un muscle gastrocnémien à trois fréquences : $f_1 = 2\\text{ Hz}$ (secousses séparées), $f_2 = 12\\text{ Hz}$ (plateau ondulé) et $f_3 = 40\\text{ Hz}$ (plateau rectiligne).\n1. Nommer la réponse obtenue pour chaque fréquence.\n2. Calculer la période $T$ entre deux chocs pour $f_2$ et $f_3$, et expliquer pourquoi la fusion est complète à $40\\text{ Hz}$ si la phase de contraction dure $40\\text{ ms}$.",
       "corrige_etapes": [
-        "Étape 1 : Calcul de l'augmentation absolue de l'amplitude : $\\Delta A = 22\\text{ mm} - 15\\text{ mm} = 7\\text{ mm}$.",
-        "Étape 2 : Calcul du pourcentage d'augmentation : $\\frac{7}{15} \\times 100 = 46{,}67\\%$.",
-        "Étape 3 : Explication physiologique : La seconde stimulation intervient alors que le muscle n'a pas eu le temps de se détendre. Les ions calcium libérés lors de la première stimulation n'ont pas été totalement recapturés par le réticulum sarcoplasmique. La concentration résiduelle en $Ca^{2+}$ augmente l'efficacité du couplage et recrute des ponts actomyosine supplémentaires, d'où une tension supérieure."
+        "1. $f_1$ : secousses isolées ; $f_2$ : tétanos imparfait ; $f_3$ : tétanos parfait.",
+        "2. $T_2 = 1/12 \\approx 83\\text{ ms}$ (tombe pendant le relâchement → fusion incomplète). $T_3 = 1/40 = 25\\text{ ms} < 40\\text{ ms}$ (chaque choc arrive pendant la phase de contraction précédente → fusion complète)."
       ],
-      "necessite_schema": false
+      "necessite_schema": true,
+      "description_schema": "Myogrammes comparés à 2 Hz, 12 Hz et 40 Hz."
     },
     {
       "numero": 2,
       "type": "Application",
-      "titre": "Bilan molaire de l'ATP lors d'un exercice",
-      "enonce": "Un athlète sénégalais participant à un meeting d'athlétisme à Saint-Louis consomme $5\\text{ moles}$ de glucose lors d'une épreuve d'endurance par voie aérobie stricte. Calculez le nombre total de moles d'ATP produites par cette oxydation complète, sachant qu'une mole de glucose fournit $38\\text{ moles d'ATP}$.",
+      "titre": "Modification des bandes du sarcomère lors de la contraction",
+      "enonce": "Au cours de la contraction d'un sarcomère de $2{,}5\\,\\mu\\text{m}$ à $1{,}9\\,\\mu\\text{m}$, indiquer comment évoluent : (a) la bande sombre A ; (b) la bande claire I ; (c) la zone H ; (d) la longueur des filaments d'actine et de myosine.",
       "corrige_etapes": [
-        "Étape 1 : Rappel de la stœchiométrie de la respiration cellulaire : $1\\text{ mole de glucose} \\longrightarrow 38\\text{ moles d'ATP}$.",
-        "Étape 2 : Application numérique pour $5\\text{ moles}$ de glucose : $\\text{ATP total} = 5 \\times 38 = 190\\text{ moles}$.",
-        "Étape 3 : Conclusion : La respiration cellulaire assure une production énergétique massive et durable adaptée aux efforts d'endurance."
+        "(a) La bande sombre A reste STRICTEMENT CONSTANTE ($1{,}5\\,\\mu\\text{m}$).",
+        "(b) La bande claire I raccourcit nettement.",
+        "(c) La zone H raccourcit (et peut presque disparaître).",
+        "(d) Les filaments d'actine et de myosine ne changent PAS de longueur : ils coulissent l'un sur l'autre."
       ],
       "necessite_schema": false
     },
     {
       "numero": 3,
       "type": "Approfondissement",
-      "titre": "Étude ultrastructurale du sarcomère en contraction",
-      "enonce": "Au cours d'une contraction musculaire isotonique enregistrée sur un myographe, la longueur d'un sarcomère passe de $2{,}4\\,\\mu\\text{m}$ à $1{,}8\\,\\mu\\text{m}$. La longueur des filaments de myosine est mesurée à $1{,}6\\,\\mu\\text{m}$. Déterminez la longueur de la bande H et de la bande I dans l'état contracté, sachant que la bande A mesure toujours $1{,}6\\,\\mu\\text{m}$.",
+      "titre": "Expériences de blocage des voies métaboliques (IAA et créatine kinase)",
+      "enonce": "On fait contracter un muscle isolé en anaérobiose en présence d'acide iodoacétique (IAA, qui bloque la glycolyse). On constate que le muscle se contracte normalement pendant quelques secondes, que sa concentration en ATP reste constante, que la phosphocréatine chute à zéro, puis que le muscle s'arrête. Interpréter.",
       "corrige_etapes": [
-        "Étape 1 : Définition des bandes : La bande A correspond à la longueur des filaments de myosine ($1{,}6\\,\\mu\\text{m}$) et reste constante.",
-        "Étape 2 : Calcul de la bande I : La longueur du sarcomère est égale à la somme de la bande A et des deux demi-bandes I. Longueur totale du sarcomère = $1{,}8\\,\\mu\\text{m}$. Bande I = (Longueur sarcomère - Longueur bande A) / 2 = $(1{,}8 - 1{,}6) / 2 = 0{,}1\\,\\mu\\text{m}$.",
-        "Étape 3 : Calcul de la bande H : La bande H correspond à la portion centrale de la myosine non recouverte par l'actine. Par déduction géométrique, si le sarcomère se raccourcit de $0{,}6\\,\\mu\\text{m}$ au total ($2{,}4$ à $1{,}8$), la zone de chevauchement augmente et la bande H s'annule complètement ($0\\,\\mu\\text{m}$)."
+        "L'IAA bloque la glycolyse (fermentation lactique) et l'absence d'$\\text{O}_2$ empêche la respiration.",
+        "Seule la voie de la phosphocréatine ($\text{PC} + \text{ADP} \to \text{Créatine} + \text{ATP}$) maintient le taux d'ATP constant durant les premières secondes.",
+        "Une fois le stock de phosphocréatine épuisé, l'ATP ne peut plus être régénéré et la contraction s'arrête net."
       ],
-      "necessite_schema": true,
-      "description_schema": "Schéma annoté comparant l'état relâché et l'état contracté d'un sarcomère, mettant en évidence les stries Z, la bande A, la bande I et la zone H."
+      "necessite_schema": false
     },
     {
       "numero": 4,
-      "type": "Sujet_Examen",
-      "titre": "Expériences de mise en évidence du rôle du calcium et de l'ATP",
-      "enonce": "Dans le cadre d'un TP de biologie moléculaire, des chercheurs prélèvent des myofibrilles isolées de muscle squelettique. On réalise les trois milieux suivants : Milieu 1 : Myofibrilles + Solution saline tamponnée sans ATP ni $Ca^{2+}$ (pas de contraction). Milieu 2 : Myofibrilles + ATP seul (pas de contraction significative). Milieu 3 : Myofibrilles + ATP + ions $Ca^{2+}$ (contraction immédiate et raccourcissement des sarcomères). Interprétez ces résultats expérimentaux et déduisez-en les conditions indispensables à la contraction musculaire.",
+      "type": "Approfondissement",
+      "titre": "Rôle du Ca2+ et de l'ATP sur des myofibrilles isolées",
+      "enonce": "On place des myofibrilles isolées dans un milieu contenant de l'ATP et du $Ca^{2+}$ → contraction immédiate. Si l'on ajoute un chélateur du $Ca^{2+}$ (EGTA) → relâchement. Si l'on retire l'ATP en présence de $Ca^{2+}$ → blocage rigide. Expliquer ces trois résultats.",
       "corrige_etapes": [
-        "Étape 1 : Analyse du Milieu 1 : En l'absence d'ATP et de $Ca^{2+}$, le muscle est totalement inerte, les sites de l'actine sont masqués et l'énergie fait défaut.",
-        "Étape 2 : Analyse du Milieu 2 : L'ajout d'ATP seul ne suffit pas car les ions calcium manquent pour libérer les sites de fixation sur l'actine (la troponine bloque la liaison).",
-        "Étape 3 : Analyse du Milieu 3 : La présence simultanée d'ATP et d'ions $Ca^{2+}$ permet la fixation du calcium sur la troponine, le masquage des sites est levé et l'ATP fournit l'énergie nécessaire au pivotement des têtes de myosine.",
-        "Étape 4 : Conclusion générale : La contraction musculaire requiert la co-présence impérative des ions $Ca^{2+}$ (rôle déclencheur et régulateur) et de l'ATP (rôle énergétique et mécanique)."
+        "1. ATP + $Ca^{2+}$ réunissent les deux conditions moléculaires indispensables au glissement actine-myosine.",
+        "2. L'EGTA capte le $Ca^{2+}$ : la troponine libère le $Ca^{2+}$, la tropomyosine remasque l'actine → relâchement.",
+        "3. Sans ATP, les têtes de myosine ne peuvent plus se détacher de l'actine → blocage rigide (modèle de la rigidité cadavérique)."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "Type BAC S2 — Maîtrise des connaissances : couplage excitation-contraction et voies de l'ATP",
+      "enonce": "Partie I — Maîtrise des connaissances (Type BAC S2, 6 points).\nDans un exposé structuré illustré par le schéma comparatif d'un sarcomère au repos et contracté :\n1. Expliquer le mécanisme moléculaire de la contraction musculaire (rôle du $Ca^{2+}$ et de l'ATP).\n2. Comparer les trois voies métaboliques de régénération de l'ATP selon le type d'effort.",
+      "corrige_etapes": [
+        "Introduction : Rappeler que le muscle convertit l'énergie chimique en énergie mécanique et annoncer le plan.",
+        "I. Mécanisme moléculaire : PA musculaire → tubules T → libération de $Ca^{2+}$ par le réticulum sarcoplasmique → fixation sur troponine → déplacement tropomyosine → fixation têtes de myosine sur actine → hydrolyse d'ATP et pivotement → glissement des filaments fins (schéma repos vs contracté : bande A constante, bande I et zone H raccourcies). Fixation nouvel ATP → détachement ; repompage actif de $Ca^{2+}$ → relâchement.",
+        "II. Trois voies de régénération de l'ATP : (1) Phosphocréatine (anaérobie alactique, immédiate, 5–10 s) ; (2) Fermentation lactique (anaérobie, rapide, 2 ATP/glucose + acide lactique, efforts intenses courts) ; (3) Respiration cellulaire mitochondriale (aérobie, 36–38 ATP/glucose, endurance).",
+        "Conclusion : La synergie entre signal électrique, calcium et métabolisme énergétique assure la performance musculaire."
+      ],
+      "necessite_schema": true,
+      "description_schema": "Schéma comparatif sarcomère au repos vs sarcomère contracté."
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Type BAC S2 — Exploitation de documents : chaleur musculaire et métabolisme",
+      "enonce": "Partie II — Compétences méthodologiques (Type BAC S2).\nOn mesure la chaleur dégagée par un muscle isolé lors d'une secousse en présence d'$\\text{O}_2$ (milieu 1) puis en absence d'$\\text{O}_2$ (milieu 2) :\n- Milieu 1 (aérobie) : pic de chaleur initiale pendant la secousse ($0{,}1\\text{ s}$), suivi d'une chaleur retardée prolongée ($60\\text{ s}$).\n- Milieu 2 (anaérobie) : pic de chaleur initiale identique, mais disparition presque totale de la chaleur retardée et accumulation d'acide lactique.\nExpliquer l'origine métabolique de la chaleur initiale et de la chaleur retardée.",
+      "corrige_etapes": [
+        "La chaleur initiale persiste à l'identique sans $\\text{O}_2$ : elle provient des réactions anaérobies immédiates pendant la secousse (hydrolyse d'ATP et régénération par la phosphocréatine).",
+        "La chaleur retardée disparaît sans $\\text{O}_2$ : elle est donc produite par la respiration cellulaire aérobie mitochondriale qui oxyde le glucose (et l'acide lactique) après l'effort pour reconstituer les stocks de phosphocréatine et de glycogène."
       ],
       "necessite_schema": false
     }
   ],
   "quiz": [
-    {
-      "question": "Quelle est la durée moyenne d'une secousse musculaire isolée standard ?",
-      "options": [
-        "1 milliseconde",
-        "100 millisecondes",
-        "10 secondes",
-        "5 minutes"
-      ],
-      "correctIndex": 1,
-      "explanation": "Une secousse musculaire isolée dure typiquement environ 0,1 seconde soit 100 millisecondes, décomposée en temps de latence, contraction et relaxation."
-    },
-    {
-      "question": "Quel est le rôle précis des ions calcium (Ca²⁺) lors de la contraction ?",
-      "options": [
-        "Fournir directement l'énergie chimique de la contraction",
-        "Se fixer sur la myosine pour détruire l'ATP",
-        "Se fixer sur la troponine pour libérer les sites de liaison de l'actine",
-        "Provoquer la repolarisation de la membrane plasmique"
-      ],
-      "correctIndex": 2,
-      "explanation": "Les ions Ca²⁺ se fixent sur la troponine, entraînant un changement conformationnel de la tropomyosine qui découvre les sites de fixation de l'actine."
-    },
-    {
-      "question": "Quelle voie de régénération de l'ATP est la plus rapide mais s'épuise en quelques secondes ?",
-      "options": [
-        "La respiration aérobie",
-        "La fermentation lactique",
-        "La voie de la phosphocréatine",
-        "La glycolyse hépatique"
-      ],
-      "correctIndex": 2,
-      "explanation": "La phosphocréatine permet une resynthèse immédiate d'ATP par don direct de groupement phosphate, mais ses stocks s'épuisent très rapidement."
-    },
-    {
-      "question": "Que se passe-t-il au niveau de la bande A d'un sarcomère lors de la contraction ?",
-      "options": [
-        "Elle diminue fortement",
-        "Elle augmente de taille",
-        "Elle reste rigoureusement constante",
-        "Elle disparaît totalement"
-      ],
-      "correctIndex": 2,
-      "explanation": "La bande A correspond à la longueur des filaments épais de myosine, qui ne varient pas en longueur lors du glissement."
-    },
-    {
-      "question": "Quel phénomène caractérise un tétanos parfait sur un myogramme ?",
-      "options": [
-        "Une alternance de secousses distinctes avec phases de relaxation",
-        "Un plateau de tension continu sans aucune relaxation apparente",
-        "Une diminution progressive de l'amplitude par fatigue",
-        "Un allongement infini du temps de latence"
-      ],
-      "correctIndex": 1,
-      "explanation": "Le tétanos parfait est obtenu par une fréquence élevée de stimulations provoquant une fusion complète des secousses en un plateau de tension continu."
-    },
-    {
-      "question": "Quel sous-produit métabolique est principalement responsable de la fatigue musculaire et des crampes lors d'un effort anaérobie intense ?",
-      "options": [
-        "Le dioxyde de carbone",
-        "L'acide lactique",
-        "L'urée",
-        "La créatinine"
-      ],
-      "correctIndex": 1,
-      "explanation": "L'accumulation d'acide lactique acidifie le milieu intracellulaire, ce qui perturbe le fonctionnement enzymatique et la contraction."
-    }
+    { "question": "Quelles sont les trois phases chronologiques d'une secousse musculaire isolée ?", "options": ["Contraction, latence, relâchement", "Latence, contraction, relâchement", "Relâchement, tétanos, fatigue", "Dépolarisation, repolarisation, hyperpolarisation"], "correctIndex": 1, "explanation": "Une secousse comprend le temps de latence, la contraction rapide et le relâchement plus lent." },
+    { "question": "Que traduit un plateau rectiligne sur un myogramme ?", "options": ["Une secousse isolée", "Un tétanos parfait", "Un tétanos imparfait", "Un muscle mort"], "correctIndex": 1, "explanation": "Le tétanos parfait résulte d'une fusion complète des secousses à haute fréquence." },
+    { "question": "Lors de la contraction du sarcomère, quelle zone garde une longueur rigoureusement constante ?", "options": ["La bande claire I", "La zone H", "La bande sombre A", "La distance entre deux stries Z"], "correctIndex": 2, "explanation": "La bande A correspond à la longueur des filaments épais de myosine, qui ne raccourcissent pas." },
+    { "question": "Quel ion déclenche directement la formation des ponts actomyosine ?", "options": ["Na+", "Ca2+", "Cl-", "Fe2+"], "correctIndex": 1, "explanation": "Le Ca2+ se fixe sur la troponine et démasque les sites de l'actine." },
+    { "question": "Pourquoi la rigidité cadavérique apparaît-elle après la mort ?", "options": ["Par excès d'ATP", "Par manque d'ATP empêchant le détachement des ponts actomyosine", "Par destruction de la myosine", "Par excès d'O2"], "correctIndex": 1, "explanation": "La fixation d'un nouvel ATP est indispensable pour rompre la liaison actine-myosine." },
+    { "question": "Quelle voie régénère l'ATP le plus rapidement au tout début d'un sprint ?", "options": ["La respiration cellulaire", "L'hydrolyse de la phosphocréatine", "La photosynthèse", "La digestion"], "correctIndex": 1, "explanation": "PC + ADP → Créatine + ATP est une réaction directe quasi instantanée." },
+    { "question": "Quel est le rendement énergétique de la fermentation lactique par molécule de glucose ?", "options": ["2 ATP", "36 à 38 ATP", "100 ATP", "0 ATP"], "correctIndex": 0, "explanation": "La fermentation lactique ne produit que 2 ATP par glucose (et de l'acide lactique)." },
+    { "question": "Quel est le rendement énergétique de la respiration cellulaire aérobie par molécule de glucose ?", "options": ["2 ATP", "8 ATP", "36 à 38 ATP", "200 ATP"], "correctIndex": 2, "explanation": "L'oxydation complète en mitochondries produit 36 à 38 ATP par glucose." },
+    { "question": "Quelle filière énergétique domine lors d'un marathon ?", "options": ["Phosphocréatine", "Fermentation lactique", "Respiration aérobie", "Aucune"], "correctIndex": 2, "explanation": "Les efforts d'endurance prolongés reposent sur la respiration mitochondriale aérobie." },
+    { "question": "De quelle réaction provient principalement la chaleur retardée après une secousse ?", "options": ["De la respiration aérobie de récupération", "De la phosphocréatine", "Du froid ambiant", "De l'influx nerveux"], "correctIndex": 0, "explanation": "La chaleur retardée disparaît en absence d'O2, prouvant son origine respiratoire aérobie." },
+    { "question": "Comment s'effectue le relâchement musculaire à la fin de la stimulation ?", "options": ["Par pompage actif du Ca2+ vers le réticulum sarcoplasmique", "Par entrée massive de Ca2+", "Par arrêt de l'ATP", "Par rupture des stries Z"], "correctIndex": 0, "explanation": "Les pompes Ca2+-ATPase ramènent le calcium dans le réticulum, permettant à la tropomyosine de remasquer l'actine." },
+    { "question": "Sur un myogramme, à quoi reconnaît-on la fatigue musculaire ?", "options": ["Amplitude accrue et relâchement plus court", "Diminution de l'amplitude et allongement du relâchement", "Disparition de la latence", "Plateau infini"], "correctIndex": 1, "explanation": "La fatigue diminue la force développée et ralentit le relâchement." }
   ],
   "fiche_memo": [
-    "Le myogramme d'une secousse isolée comprend trois phases : temps de latence, phase de contraction et phase de relaxation.",
-    "La sommation mécanique et le tétanos résultent d'une augmentation de la fréquence des stimulations électriques du muscle.",
-    "La théorie des filaments glissants implique le glissement de l'actine le long de la myosine sans modification de la longueur des filaments.",
-    "Les ions Ca²⁺ libérés par le réticulum sarcoplasmique déclenchent la contraction en se fixant sur le complexe troponine-tropomyosine.",
-    "L'ATP est indispensable à la fois pour le pivotement des têtes de myosine et pour la dissociation des ponts actomyosine.",
-    "Trois voies régénèrent l'ATP : phosphocréatine (anaérobie alactique), fermentation lactique (anaérobie lactique) et respiration (aérobie)."
+    "Myogramme : secousse isolée (latence + contraction + relâchement) ; haute fréquence → tétanos imparfait (ondulé) puis tétanos parfait (plateau rectiligne).",
+    "Contraction du sarcomère : glissement des filaments fins d'actine sur les filaments épais de myosine → bande A constante, bande I et zone H raccourcies, stries Z rapprochées.",
+    "Couplage excitation-contraction : PA → tubules T → libération Ca2+ (réticulum) → troponine → déplacement tropomyosine → ponts actomyosine + hydrolyse d'ATP.",
+    "Double rôle de l'ATP : hydrolyse = pivotement moteur ; fixation d'un nouvel ATP = détachement des ponts (sans ATP = rigidité cadavérique) + repompage Ca2+.",
+    "3 voies de régénération de l'ATP : Phosphocréatine (immédiate, 5–10 s), Fermentation lactique (2 ATP + acide lactique, 20 s–2 min), Respiration aérobie (36–38 ATP, endurance).",
+    "Chaleurs musculaires : chaleur initiale (anaérobie, pendant la secousse) + chaleur retardée (aérobie, récupération respiratoire)."
   ],
   "lexique": [
-    {
-      "terme": "Sarcomère",
-      "definition": "Unité structurale et fonctionnelle de la myofibrille, délimitée par deux stries Z successives."
-    },
-    {
-      "terme": "Myogramme",
-      "definition": "Tracé graphique représentant la réponse mécanique d'un muscle en fonction du temps suite à une ou plusieurs stimulations."
-    },
-    {
-      "terme": "Tétanos parfait",
-      "definition": "État de contraction maximale et soutenue d'un muscle soumis à des stimulations à haute fréquence sans relaxation intermédiaire."
-    },
-    {
-      "terme": "Réticulum sarcoplasmique",
-      "definition": "Réseau endomembranaire spécialisé des cellules musculaires qui stocke et libère massivement les ions calcium."
-    },
-    {
-      "terme": "Phosphocréatine",
-      "definition": "Composé phosphoré riche en énergie présent dans le muscle, assurant la régénération immédiate de l'ATP."
-    },
-    {
-      "terme": "Plaque motrice",
-      "definition": "Synapse neuro-musculaire assurant la transmission de l'influx nerveux du neurone moteur à la fibre musculaire."
-    }
+    { "terme": "Tétanos parfait", "definition": "Contraction musculaire soutenue à plateau rectiligne obtenue par fusion complète de secousses à haute fréquence." },
+    { "terme": "Couplage excitation-contraction", "definition": "Ensemble des étapes reliant le PA musculaire à la libération de Ca2+ et au glissement des myofilaments." },
+    { "terme": "Phosphocréatine", "definition": "Composé phosphorylé musculaire régénérant instantanément l'ATP en anaérobiose." },
+    { "terme": "Fermentation lactique", "definition": "Voie anaérobie rapide produisant 2 ATP et de l'acide lactique à partir d'un glucose." },
+    { "terme": "Respiration cellulaire", "definition": "Oxydation complète du glucose en présence d'O2 dans les mitochondries (36 à 38 ATP)." },
+    { "terme": "Rigidité cadavérique", "definition": "Blocage rigide des ponts actomyosine après la mort par épuisement total de l'ATP." }
   ],
-  "metadata_future": {
-    "wolof_pret": false
-  },
-  "partie": "Programme officiel",
-  "resume_court": "Étude approfondie de la mécanique musculaire (myogramme, sommation, tétanos), des mécanismes moléculaires de la contraction (rôle du calcium et de l'ATP, théorie des filaments glissants) et des voies bioénergétiques de régénération de l'ATP."
+  "flashcards": [
+    { "tag": "Myogramme", "front": "Quelle est la différence entre tétanos imparfait et tétanos parfait ?", "back": "Tétanos imparfait : chocs pendant le relâchement (plateau ondulé). Tétanos parfait : chocs pendant la contraction (fusion complète, plateau rectiligne)." },
+    { "tag": "Sarcomère", "front": "Comment évoluent les bandes A, I et H lors de la contraction ?", "back": "Bande A = strictement constante. Bande I et zone H = raccourcissent (glissement de l'actine sur la myosine)." },
+    { "tag": "ATP", "front": "Quels sont les deux rôles indispensables de l'ATP dans le cycle actomyosine ?", "back": "1. Son hydrolyse fournit l'énergie du pivotement de la myosine. 2. La fixation d'un nouvel ATP permet le détachement de la tête de myosine (et le repompage du Ca2+)." },
+    { "tag": "Métabolisme", "front": "Comparer les 3 voies de régénération de l'ATP (délai, O2, rendement).", "back": "1. Phosphocréatine : immédiate, sans O2, 5–10 s. 2. Fermentation lactique : rapide, sans O2, 2 ATP + acide lactique. 3. Respiration : lente, avec O2, 36–38 ATP, endurance." },
+    { "tag": "Chaleur", "front": "Quelle différence entre chaleur initiale et chaleur retardée ?", "back": "Chaleur initiale : brève pendant la secousse (même sans O2). Chaleur retardée : longue après la secousse, disparaît sans O2 (respiration de récupération)." },
+    { "tag": "Relâchement", "front": "Comment la fibre musculaire se relâche-t-elle à la fin de la stimulation ?", "back": "Le Ca2+ est repompé activement (avec ATP) dans le réticulum sarcoplasmique : la tropomyosine remasque les sites de l'actine et les ponts se rompent." }
+  ],
+  "metadata_future": { "wolof_pret": false }
 }

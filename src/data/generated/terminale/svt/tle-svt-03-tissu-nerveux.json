@@ -3,7 +3,7 @@
   "niveau": "terminale",
   "serie": "S1, S2",
   "matiere": "svt",
-  "partie": "Partie 1 · Relations avec le milieu extérieur et Neurophysiologie",
+  "partie": "Partie I — Relations de l’organisme avec le milieu extérieur",
   "numero_chapitre": 3,
   "titre_chapitre": "Structure du tissu nerveux",
   "resume_court": "Organisation cytologique et ultrastructurale du neurone (corps cellulaire, dendrites, axone, gaine de myéline, cellules de Schwann et oligodendrocytes), cellules gliales, structure d'un nerf, expérience de mérotomie, dégénérescence wallérienne et régénération nerveuse.",
@@ -23,419 +23,101 @@
   "diagnostic_quiz": [
     {
       "question": "Quelle est l'unité structurale, fonctionnelle et trophique fondamentale du tissu nerveux ?",
-      "choices": [
+      "options": [
         "La fibre de collagène",
         "Le neurone (cellule nerveuse)",
         "L'hématie",
         "Le sarcomère"
       ],
-      "answerIndex": 1,
+      "correctIndex": 1,
       "explanation": "Le tissu nerveux est constitué de neurones (cellules excitables et conductrices) accompagnés de cellules gliales de soutien (névroglie)."
     },
     {
       "question": "Quelles cellules fabriquent la gaine de myéline autour des axones dans un nerf périphérique ?",
-      "choices": [
+      "options": [
         "Les astrocytes",
         "Les cellules de Schwann",
         "Les globules blancs",
         "Les cellules épithéliales"
       ],
-      "answerIndex": 1,
+      "correctIndex": 1,
       "explanation": "Dans le système nerveux périphérique (nerfs), la gaine de myéline est formée par l'enroulement de la membrane des cellules de Schwann ; dans le SNC, elle est formée par les oligodendrocytes."
     },
     {
       "question": "Dans une fibre nerveuse myélinisée, comment appelle-t-on les étranglements réguliers où l'axone est nu entre deux manchons de myéline ?",
-      "choices": [
+      "options": [
         "Les corps de Nissl",
         "Les nœuds de Ranvier",
         "Les boutons synaptiques",
         "Les scissures de Rolando"
       ],
-      "answerIndex": 1,
+      "correctIndex": 1,
       "explanation": "Les nœuds (ou étranglements) de Ranvier interrompent régulièrement la gaine de myéline et permettent la conduction saltatoire rapide de l'influx nerveux."
     }
   ],
   "sections": [
     {
-      "titre": "1. Organisation cytologique et diversité des neurones",
+      "titre": "I. Le neurone et les cellules gliales",
       "sous_sections": [
         {
-          "numero": "1.1",
-          "titre": "Structure et ultrastructure d'un neurone multipolaire",
-          "explication_complete": [
-            "Le neurone (ou cellule nerveuse) est une cellule hautement différenciée et spécialisée dans la réception, l'intégration, la conduction et la transmission des messages nerveux. Il possède deux propriétés physiologiques caractéristiques : l'excitabilité et la conductibilité. Un neurone adulte typique ne se divise plus (cellule post-mitotique dépourvue de centrosome fonctionnel), mais il peut vivre toute la vie d'un individu.",
-            "Un neurone multipolaire (tel un motoneurone de la corne antérieure de la moelle épinière) comprend trois grandes régions :",
-            "1. Le corps cellulaire (ou péricaryon / soma) : de forme étoilée, mesurant de $10$ à $100\\,\\mu\\text{m}$, il renferme un gros noyau sphérique clair pourvu d'un nucléole bien visible. Son cytoplasme contient tous les organites d'une cellule eucaryote très active : de nombreuses mitochondries (production d'ATP), un appareil de Golgi développé, un cytosquelette dense de neurofibrilles (neurofilaments et microtubules assurant le transport axonal), et surtout des amas basophiles caractéristiques appelés corps de Nissl, qui correspondent au réticulum endoplasmique rugueux (RER) riche en ribosomes, siège d'une intense synthèse protéique.",
-            "2. Les dendrites : prolongements cytoplasmiques généralement courts, nombreux, ramifiés et de diamètre décroissant. Elles constituent le pôle récepteur du neurone, recevant les messages issus d'autres neurones au niveau de milliers de synapses et les conduisant vers le corps cellulaire (conduction cellulipète).",
-            "3. L'axone (ou cylindraxe) : prolongement unique, de calibre constant, pouvant atteindre plus d'un mètre de longueur (par exemple de la moelle lombaire jusqu'aux muscles du pied). Il naît d'une zone conique dépourvue de corps de Nissl appelée cône d'émergence (ou segment initial, lieu de naissance des potentiels d'action). Il conduit le message nerveux du corps cellulaire vers son extrémité (conduction cellulifuge) où il se ramifie en une arborisation terminale dont chaque branche se termine par un renflement appelé bouton synaptique (riche en vésicules synaptiques et mitochondries)."
+          "numero": "A",
+          "titre": "Organisation cytologique du neurone multipolaire",
+          "contenu": [
+            "Le **neurone** est l'unité structurale, fonctionnelle et trophique du tissu nerveux. Un neurone multipolaire comprend un **corps cellulaire** (noyau clair à nucléole, mitochondries, neurofibrilles et amas de réticulum endoplasmique rugueux appelés **corps de Nissl**), des **dendrites** ramifiées (conduction cellulipète vers le soma) et un **axone** unique (conduction cellulifuge du cône d'émergence vers l'**arborisation terminale** et les **boutons synaptiques**).",
+            "Dans les fibres myélinisées, l'axone est isolé par des manchons lipidiques de **myéline** interrompus régulièrement par les **nœuds de Ranvier**, ce qui accélère considérablement la propagation de l'influx nerveux."
           ],
-          "formules": [
-            "\\text{Polarisation du neurone} : \\text{Dendrites (réception)} \\longrightarrow \\text{Corps cellulaire (intégration)} \\longrightarrow \\text{Axone (conduction)} \\longrightarrow \\text{Boutons synaptiques (transmission)}"
+          "schema_ids": [
+            "schema-neurone-multipolaire"
           ],
-          "tableau": {
-            "titre": "Comparaison structurale et fonctionnelle entre dendrites et axone",
-            "colonnes": ["Critère", "Dendrites", "Axone (cylindraxe)"],
-            "lignes": [
-              ["Nombre par neurone", "Généralement plusieurs (ramifiées)", "Toujours unique"],
-              ["Longueur et calibre", "Courtes, diamètre décroissant", "Long (jusqu'à > 1 m), diamètre constant"],
-              ["Corps de Nissl", "Présents à la base", "Absents"],
-              ["Gaine de myéline", "Généralement absente (sauf neurone en T)", "Souvent présent (fibre myélinisée)"],
-              ["Sens de conduction", "Cellulipète (vers le corps cellulaire)", "Cellulifuge (du corps cellulaire vers la synapse)"]
-            ]
-          },
-          "methode": {
-            "titre": "Annoter parfaitement un schéma de neurone multipolaire au BAC",
-            "etapes": [
-              "Dessiner le corps cellulaire étoilé avec son noyau, son nucléole et ses corps de Nissl (petits amas ponctués), entouré de dendrites ramifiées.",
-              "Faire partir du cône d'émergence un axone long et rectiligne entouré de manchons de myéline séparés par des nœuds de Ranvier, et enveloppé par la gaine de Schwann (avec noyau aplati).",
-              "Terminer par l'arborisation terminale et les boutons synaptiques, et ajouter une flèche indiquant le sens de propagation de l'influx nerveux."
-            ]
-          },
-          "exemple_resolu": {
-            "titre": "Rôle des corps de Nissl et du transport axonal",
-            "enonce": "L'observation au microscope électronique d'un motoneurone montre une abondance exceptionnelle de corps de Nissl (RER) et d'appareils de Golgi dans le corps cellulaire, mais leur absence totale dans l'axone et les boutons synaptiques. Expliquer comment les boutons synaptiques, parfois situés à $1\\text{ m}$ du noyau, disposent néanmoins des enzymes et protéines membranaires nécessaires à leur fonctionnement.",
-            "etapes": [
-              "Les protéines (canaux ioniques, enzymes de synthèse des neurotransmetteurs, protéines vésiculaires) sont synthétisées dans le corps cellulaire au niveau des corps de Nissl puis maturées dans l'appareil de Golgi.",
-              "Elles sont ensuite acheminées tout au long de l'axone jusqu'aux boutons synaptiques grâce au transport axonal antérograde, le long des microtubules du cytosquelette (neurofibrilles), en consommant de l'ATP."
-            ],
-            "conclusion": "Le corps cellulaire est le véritable centre métabolique et trophique dont dépend toute la longueur de l'axone."
-          },
-          "attention": {
-            "titre": "Ne pas confondre neurone et fibre nerveuse",
-            "contenu": "Un neurone est la cellule entière (corps cellulaire + dendrites + axone). Une fibre nerveuse désigne uniquement un prolongement long (axone ou longue dendrite) entouré de ses gaines (myéline et/ou Schwann)."
-          }
-        },
-        {
-          "numero": "1.2",
-          "titre": "Diversité morphologique des neurones et rôle des cellules gliales (névroglie)",
-          "explication_complete": [
-            "Selon le nombre et la disposition de leurs prolongements, on distingue trois grands types morphologiques de neurones dans l'organisme humain :",
-            "- Les neurones multipolaires : possèdent de nombreuses dendrites et un axone unique. Ce sont les plus abondants (motoneurones de la corne antérieure de la moelle, neurones pyramidaux du cortex cérébral, cellules de Purkinje du cervelet).",
-            "- Les neurones bipolaires : possèdent deux prolongements opposés (une dendrite et un axone). On les rencontre dans les organes des sens (rétine de l'œil, muqueuse olfactive, oreille interne).",
-            "- Les neurones unipolaires (ou pseudo-unipolaires en T) : un prolongement unique quitte le corps cellulaire puis se divise en T en une longue branche périphérique (dendrite myélinisée) et une branche centrale (axone). C'est la forme des neurones sensitifs des ganglions spinaux.",
-            "Autour des neurones se trouvent des cellules non excitables beaucoup plus nombreuses (jusqu'à 5 à 10 fois plus nombreuses que les neurones dans certaines régions) formant la névroglie ou cellules gliales. Elles assurent la survie, la protection et l'efficacité des neurones :",
-            "- Les oligodendrocytes (dans le SNC) et les cellules de Schwann (dans le SNP) fabriquent la gaine de myéline isolante.",
-            "- Les astrocytes (cellules étoilées du SNC) forment un lien entre les capillaires sanguins et les neurones : ils participent à la barrière hémato-encéphalique, nourrissent les neurones (glucose/lactate) et régulent la concentration extracellulaire d'ions $K^+$ et de neurotransmetteurs.",
-            "- Les cellules microgliales (microglie) sont les macrophages résidents du SNC qui assurent la défense immunitaire et l'élimination des débris cellulaires."
-          ],
-          "formules": [
-            "\\text{Tissu nerveux} = \\text{Neurones (excitables, conducteurs)} + \\text{Cellules gliales / Névroglie (soutien, myéline, nutrition, défense)}"
-          ],
-          "tableau": {
-            "titre": "Les principales catégories de cellules gliales et leurs fonctions",
-            "colonnes": ["Cellule gliale", "Localisation", "Fonctions principales"],
-            "lignes": [
-              ["Cellule de Schwann", "Système nerveux périphérique (nerfs)", "Synthèse de la gaine de myéline (1 cellule par segment), guide la régénération axonale"],
-              ["Oligodendrocyte", "Système nerveux central (cerveau, moelle)", "Synthèse de la gaine de myéline (1 cellule myélinise plusieurs axones simultanément)"],
-              ["Astrocyte", "Système nerveux central", "Soutien mécanique, barrière hémato-encéphalique, nutrition et homéostasie ionique"],
-              ["Microglie", "Système nerveux central", "Défense immunitaire et phagocytose des débris cellulaires"]
-            ]
-          },
-          "methode": {
-            "titre": "Distinguer cellule de Schwann et oligodendrocyte",
-            "etapes": [
-              "Localisation : cellule de Schwann = nerfs périphériques (SNP) ; oligodendrocyte = encéphale et moelle épinière (SNC).",
-              "Rapport cellulaire : une cellule de Schwann s'enroule autour d'un seul segment d'un seul axone ; un oligodendrocyte émet plusieurs bras qui myélinisent simultanément plusieurs axones voisins.",
-              "Conséquence sur la réparation : la gaine de Schwann permet la régénération d'un nerf périphérique sectionné, alors que les lésions du SNC ne régénèrent pratiquement pas."
-            ]
-          },
-          "exemple_resolu": {
-            "titre": "Identifier un type de neurone d'après sa localisation",
-            "enonce": "Au cours d'un examen histologique, on prélève trois échantillons : (1) corne antérieure de la moelle épinière ; (2) ganglion spinal ; (3) rétine. Associer à chaque échantillon la forme morphologique du neurone dominant.",
-            "etapes": [
-              "(1) Corne antérieure de la moelle : présence de motoneurones à corps cellulaire étoilé et nombreuses dendrites → neurones multipolaires.",
-              "(2) Ganglion spinal : présence de neurones sensitifs dont le prolongement unique se bifurque en T → neurones unipolaires (en T).",
-              "(3) Rétine : présence de neurones intermédiaires possédant une dendrite d'un côté et un axone de l'autre → neurones bipolaires."
-            ],
-            "conclusion": "La morphologie d'un neurone est étroitement adaptée à sa fonction et à sa position dans les circuits nerveux."
-          },
-          "attention": {
-            "titre": "Les cellules gliales ne conduisent pas de potentiels d'action",
-            "contenu": "Contrairement aux neurones, les cellules gliales ne sont ni excitables ni conductrices d'influx nerveux, mais elles peuvent se diviser (mitose) tout au long de la vie."
-          }
+          "encadres_svt": [
+            {
+              "type": "definition",
+              "titre": "CELLULES GLIALES (NÉVROGLIE)",
+              "contenu": "Autour des neurones, les **cellules gliales** (non excitables) assurent la myélinisation (**cellules de Schwann** dans les nerfs périphériques ; **oligodendrocytes** dans le SNC), la nutrition et la barrière hémato-encéphalique (**astrocytes**) ainsi que la défense immunitaire (**microglie**)."
+            }
+          ]
         }
       ]
     },
     {
-      "titre": "2. Structure des fibres nerveuses, d'un nerf et des substances grise et blanche",
+      "titre": "II. Structure des fibres nerveuses et du nerf périphérique",
       "sous_sections": [
         {
-          "numero": "2.1",
-          "titre": "Fibres nerveuses myélinisées et fibres amyéliniques",
-          "explication_complete": [
-            "L'observation d'un nerf dilacéré au microscope optique (coloré au bleu de méthylène ou à l'acide osmique) et au microscope électronique montre que les fibres nerveuses se classent en deux grandes catégories selon la présence ou l'absence de gaine de myéline :",
-            "1. Les fibres myélinisées (les plus nombreuses dans les nerfs rachidiens et la substance blanche) : l'axone central est entouré d'un manchon discontinu de myéline, substance blanchâtre riche en lipides (phospholipides, cholestérol) qui joue le rôle d'isolant électrique. Dans un nerf périphérique, la myéline résulte de l'enroulement serré en spirale de la membrane plasmique d'une cellule de Schwann autour de l'axone (jusqu'à 50 à 100 tours). La couche externe contenant le cytoplasme et le noyau aplati de la cellule forme la gaine de Schwann (ou neurilemme). Entre deux cellules de Schwann successives, la myéline s'interrompt : ces zones dénudées régulièrement espacées (tous les $0{,}5$ à $2\\text{ mm}$) sont les nœuds de Ranvier. Grâce à cette isolation discontinue, la conduction de l'influx y est rapide (conduction saltatoire, jusqu'à $120\\text{ m/s}$).",
-            "2. Les fibres amyéliniques (ou sans myéline) : de plus faible diamètre (fréquentes dans le système nerveux végétatif et certaines voies de la douleur lente), elles sont dépourvues de gaine de myéline. Dans les nerfs périphériques, plusieurs axones amyéliniques sont simplement logés dans des replis d'une même cellule de Schwann (fibres de Remak). La conduction de l'influx y est continue et beaucoup plus lente ($0{,}5$ à $2\\text{ m/s}$)."
+          "numero": "A",
+          "titre": "Fibres myélinisées, fibres amyéliniques et coupe de nerf",
+          "contenu": [
+            "Un **nerf périphérique** n'est pas un seul neurone : c'est un câble regroupant des milliers de fibres nerveuses myélinisées ($10$ à $120\\text{ m/s}$) et amyéliniques ($0{,}5$ à $2\\text{ m/s}$) réunies en faisceaux par trois enveloppes conjonctives vascularisées : l'**épinèvre** (externe), le **périnèvre** (autour de chaque faisceau) et l'**endonèvre** (autour de chaque fibre)."
           ],
-          "formules": [
-            "v_{\\text{myélinisée}} \\approx 10\\text{ à } 120\\text{ m}\\cdot\\text{s}^{-1} \\quad \\gg \\quad v_{\\text{amyélinique}} \\approx 0{,}5\\text{ à } 2\\text{ m}\\cdot\\text{s}^{-1}"
+          "schema_ids": [
+            "schema-coupe-nerf"
           ],
-          "tableau": {
-            "titre": "Comparaison des fibres nerveuses myélinisées et amyéliniques",
-            "colonnes": ["Caractéristique", "Fibre myélinisée", "Fibre amyélinique"],
-            "lignes": [
-              ["Gaine de myéline", "Présente (enroulement lipidique isolant)", "Absente"],
-              ["Nœuds de Ranvier", "Présents (tous les 0,5 à 2 mm)", "Absents"],
-              ["Diamètre", "Généralement moyen à gros (2 à 20 µm)", "Fin (< 2 µm)"],
-              ["Mode et vitesse de conduction", "Saltatoire et rapide (10 à 120 m/s)", "Continue et lente (0,5 à 2 m/s)"]
-            ]
-          },
-          "demonstration": {
-            "titre": "Mise en évidence histologique des deux gaines dans un nerf dilacéré",
-            "etapes": [
-              "Sur un fragment de nerf sciatique de grenouille dilacéré dans du liquide physiologique (Ringer), on observe au microscope des tubes cylindriques parallèles.",
-              "L'acide osmique (tétroxyde d'osmium) colore spécifiquement les lipides en noir : il révèle des manchons noirs discontinus interrompus aux nœuds de Ranvier (c'est la gaine de myéline).",
-              "Le bleu de méthylène met en évidence l'axone central et les noyaux allongés des cellules de Schwann plaqués à la surface externe de chaque segment internodal."
-            ],
-            "conclusion": "Une fibre nerveuse périphérique myélinisée comporte trois éléments concentriques : axone central, gaine de myéline lipidique et gaine de Schwann externe."
-          },
-          "exemple_resolu": {
-            "titre": "Délai de perception entre une piqûre vive et une brûlure sourde",
-            "enonce": "Lorsqu'un élève se pique le pied (distance jusqu'à la moelle lombaire $d = 1{,}0\\text{ m}$), il ressent d'abord une douleur aiguë immédiate conduite par des fibres myélinisées fines ($v_1 = 20\\text{ m/s}$), puis une douleur sourde et diffuse conduite par des fibres amyéliniques ($v_2 = 1{,}0\\text{ m/s}$). Calculer le temps d'arrivée de chaque message à la moelle épinière.",
-            "etapes": [
-              "Pour les fibres myélinisées : $t_1 = \\frac{d}{v_1} = \\frac{1{,}0}{20} = 0{,}05\\text{ s} = 50\\text{ ms}$.",
-              "Pour les fibres amyéliniques : $t_2 = \\frac{d}{v_2} = \\frac{1{,}0}{1{,}0} = 1{,}0\\text{ s} = 1000\\text{ ms}$.",
-              "L'écart entre les deux perceptions est $\\Delta t = t_2 - t_1 = 0{,}95\\text{ s}$."
-            ],
-            "conclusion": "La présence de la gaine de myéline multiplie considérablement la vitesse de conduction du message nerveux."
-          },
-          "attention": {
-            "titre": "Les fibres de la substance blanche du SNC n'ont pas de gaine de Schwann",
-            "contenu": "Dans le cerveau et la moelle épinière (substance blanche), les fibres myélinisées possèdent une gaine de myéline (produite par les oligodendrocytes) mais PAS de gaine de Schwann."
-          }
-        },
-        {
-          "numero": "2.2",
-          "titre": "Structure d'une coupe transversale de nerf et relation avec la substance grise/blanche",
-          "explication_complete": [
-            "Un nerf périphérique (comme le nerf sciatique ou un nerf rachidien) n'est pas une cellule unique : c'est un organe comparable à un câble électrique multipolaire regroupant des milliers de fibres nerveuses (axones moteurs et dendrites sensitives) réunies en faisceaux par du tissu conjonctif vascularisé.",
-            "Sur une coupe transversale de nerf observée au microscope, on distingue de l'extérieur vers l'intérieur trois enveloppes conjonctives protectrices :",
-            "- L'épinèvre : gaine conjonctive externe épaisse et résistante qui entoure l'ensemble du nerf et contient des vaisseaux sanguins nourriciers et du tissu adipeux.",
-            "- Le périnèvre : enveloppe conjonctive qui regroupe les fibres nerveuses en plusieurs paquets ou faisceaux distincts.",
-            "- L'endonèvre : tissu conjonctif très fin qui entoure individuellement chaque fibre nerveuse à l'intérieur d'un faisceau.",
-            "En comparant les coupes microscopiques de trois structures du système nerveux, on établit une continuité cellulaire fondamentale : (1) la substance grise (cortex, cornes de la moelle) renferme les corps cellulaires des neurones, leurs dendrites et des cellules gliales ; (2) la substance blanche (centre du cerveau, périphérie de la moelle) renferme des fibres myélinisées sans gaine de Schwann ; (3) le nerf périphérique renferme des fibres myélinisées (avec gaine de Schwann) et amyéliniques groupées en faisceaux dans du tissu conjonctif. Il s'agit donc des différentes parties des MÊMES cellules : les neurones."
-          ],
-          "formules": [
-            "\\text{Nerf} = \\text{Épinèvre} + \\sum (\\text{Faisceaux entourés de périnèvre}) + \\text{Endonèvre} + \\text{Milliers de fibres nerveuses}"
-          ],
-          "tableau": {
-            "titre": "Comparaison histologique : substance grise, substance blanche et nerf",
-            "colonnes": ["Structure", "Corps cellulaires", "Fibres myélinisées", "Gaine de Schwann", "Tissu conjonctif (épinèvre/périnèvre)"],
-            "lignes": [
-              ["Substance grise (SNC)", "Très nombreux", "Rares", "Absente", "Absent"],
-              ["Substance blanche (SNC)", "Absents", "Très nombreuses (oligodendrocytes)", "Absente", "Absent"],
-              ["Nerf périphérique (SNP)", "Absents (sauf ganglions)", "Très nombreuses + amyéliniques", "Présente", "Présent et abondant"]
-            ]
-          },
-          "methode": {
-            "titre": "Reconnaître immédiatement une coupe transversale de nerf au microscope",
-            "etapes": [
-              "Observer la présence de plusieurs faisceaux arrondis séparés par des cloisons conjonctives (périnèvre) et entourés d'une enveloppe externe (épinèvre).",
-              "À fort grossissement, chaque fibre myélinisée apparaît comme un petit cercle : un point central (l'axone) entouré d'un anneau clair ou noirci (la myéline, dissoute par les solvants histologiques classiques) et cerné d'une fine bordure (gaine de Schwann)."
-            ]
-          },
-          "exemple_resolu": {
-            "titre": "Unité cellulaire entre corne antérieure et nerf sciatique",
-            "enonce": "Pourquoi ne trouve-t-on jamais de corps cellulaires neuronaux sur une coupe transversale du nerf sciatique, alors qu'il contient des milliers d'axones vivants ?",
-            "etapes": [
-              "Un nerf périphérique est constitué exclusivement des prolongements cytoplasmiques (fibres nerveuses) de neurones, entourés de cellules de Schwann et de tissu conjonctif.",
-              "Les corps cellulaires correspondants sont localisés à distance : dans la corne antérieure de la moelle épinière (pour les fibres motrices) et dans les ganglions spinaux (pour les fibres sensitives)."
-            ],
-            "conclusion": "La substance grise (corps cellulaires) et le nerf (fibres nerveuses) représentent deux territoires anatomiques appartenant aux mêmes cellules neuronales."
-          },
-          "attention": {
-            "titre": "Ne pas confondre « fibre nerveuse » et « nerf »",
-            "contenu": "Un nerf est un organe macroscopique formé de milliers de fibres nerveuses regroupées en faisceaux ; une fibre nerveuse est un prolongement microscopique d'un seul neurone."
-          }
+          "encadres_svt": [
+            {
+              "type": "synthese",
+              "titre": "SUBSTANCE GRISE, SUBSTANCE BLANCHE ET NERF",
+              "contenu": "Substance grise = **corps cellulaires** + dendrites + synapses. Substance blanche (SNC) = **fibres myélinisées par oligodendrocytes** (sans gaine de Schwann). Nerf (SNP) = **faisceaux de fibres avec gaine de Schwann** dans du tissu conjonctif."
+            }
+          ]
         }
       ]
     },
     {
-      "titre": "3. Preuves expérimentales de l'unité cellulaire du neurone",
+      "titre": "III. Preuves de l’unité cellulaire et régénération nerveuse",
       "sous_sections": [
         {
-          "numero": "3.1",
-          "titre": "L'expérience de mérotomie et le rôle trophique du noyau",
-          "explication_complete": [
-            "Pendant longtemps, les biologistes ont débattu pour savoir si le corps cellulaire (dans la substance grise) et la fibre nerveuse (dans le nerf) appartenaient à la même cellule (théorie du neurone, Santiago Ramón y Cajal, 1888) ou constituaient des éléments séparés. Trois grands arguments expérimentaux ont définitivement prouvé l'unité cellulaire du neurone.",
-            "1. L'expérience de mérotomie sur une amibe (cellule unicellulaire géante) : à l'aide d'une micro-aiguille, on sectionne une amibe en deux fragments : un fragment nucléé (contenant le noyau) et un fragment anucléé (dépourvu de noyau). Observation : le fragment anucléé perd rapidement ses pseudopodes, s'arrondit, dégénère et meurt en quelques jours ; le fragment nucléé survit, régénère sa portion manquante et retrouve une activité normale (y compris la division). Conclusion : le noyau est indispensable à la survie et à la régénération du cytoplasme (rôle trophique du noyau).",
-            "2. L'analogie avec la dégénérescence wallérienne : lorsqu'on sectionne un nerf périphérique, le bout périphérique (séparé des corps cellulaires) dégénère exactement comme le fragment anucléé de l'amibe, tandis que le bout central (relié aux corps cellulaires contenant les noyaux) survit et peut régénérer.",
-            "3. Les observations embryologiques et la culture de tissus (Harrison, 1907) : chez l'embryon, on observe directement au microscope l'axone bourgeonner et s'allonger à partir du corps cellulaire d'un neuroblaste (cellule embryonnaire nerveuse), prouvant sans équivoque que corps cellulaire et fibre forment une unique cellule."
+          "numero": "A",
+          "titre": "Mérotomie de l’amibe, dégénérescence wallérienne et régénération",
+          "contenu": [
+            "L'expérience de **mérotomie** sur une amibe montre que le fragment anucléé dégénère et meurt alors que le fragment nucléé survit et régénère : le noyau exerce un **rôle trophique indispensable**. Par analogie, lors de la **dégénérescence wallérienne** d'un nerf sectionné, le bout périphérique dégénère tandis que le bout central (relié aux corps cellulaires) survit : corps cellulaire et axone forment donc bien une **même cellule**.",
+            "Dans un nerf périphérique suturé, les **cellules de Schwann** survivent et forment un tube guide dans lequel l'axone du bout central repousse à environ **$1$ à $2\\text{ mm/jour}$** avant d'être remyélinisé."
           ],
-          "formules": [
-            "\\text{Mérotomie (Amibe)} \\Longleftrightarrow \\text{Dégénérescence wallérienne (Neurone)} \\Longrightarrow \\text{Unité cellulaire du neurone}"
-          ],
-          "tableau": {
-            "titre": "Parallèle entre la mérotomie de l'amibe et la section d'une fibre nerveuse",
-            "colonnes": ["Élément comparé", "Amibe (mérotomie)", "Neurone (section d'axone / Waller)"],
-            "lignes": [
-              ["Fragment contenant le noyau", "Fragment nucléé → survit et régénère", "Bout central (relié au corps cellulaire) → survit et peut régénérer"],
-              ["Fragment dépourvu de noyau", "Fragment anucléé → dégénère et meurt", "Bout périphérique (séparé du corps cellulaire) → dégénère (Waller)"],
-              ["Conclusion biologique", "Le noyau a un rôle trophique indispensable", "La fibre nerveuse est le prolongement cytoplasmique du corps cellulaire"]
-            ]
-          },
-          "demonstration": {
-            "titre": "Enchaînement logique démontrant que substance grise + nerf = même cellule",
-            "etapes": [
-              "Prémisse 1 (Mérotomie) : toute portion de cytoplasme privée de son noyau dégénère et meurt.",
-              "Prémisse 2 (Waller) : après section d'un nerf rachidien, le bout périphérique dégénère alors que le bout central relié à la moelle/ganglion survit.",
-              "Déduction : les fibres du nerf ne possèdent pas de noyau propre ; leur noyau se trouve dans le corps cellulaire situé dans la corne ventrale ou le ganglion spinal. Le corps cellulaire et la fibre nerveuse constituent donc une seule et même cellule : le neurone."
-            ],
-            "conclusion": "La théorie du neurone (Ramón y Cajal) est validée par la convergence de la mérotomie, de la dégénérescence wallérienne et de l'embryologie."
-          },
-          "exemple_resolu": {
-            "titre": "Expérience de greffe de noyau chez l'amibe",
-            "enonce": "Si, quelques heures après avoir sectionné une amibe, on greffe un noyau d'une autre amibe dans le fragment anucléé, celui-ci cesse de dégénérer et reprend une vie normale. Quelle confirmation supplémentaire cette expérience apporte-t-elle ?",
-            "etapes": [
-              "Le traumatisme de la coupure seule n'est pas la cause de la mort du fragment anucléé, puisque la simple réintroduction d'un noyau le sauve.",
-              "C'est donc bien la présence de l'information génétique nucléaire (synthèse d'ARNm et de protéines indispensables au renouvellement cellulaire) qui conditionne la survie du cytoplasme."
-            ],
-            "conclusion": "Le noyau exerce un contrôle trophique permanent et irremplaçable sur l'ensemble du cytoplasme cellulaire."
-          },
-          "attention": {
-            "titre": "Les noyaux des cellules de Schwann ne sauvent pas l'axone !",
-            "contenu": "Dans le bout périphérique d'un nerf sectionné, les cellules de Schwann possèdent leurs propres noyaux et survivent, mais elles sont des cellules distinctes : elles ne peuvent pas empêcher la dégénérescence de l'axone séparé de son propre corps cellulaire."
-          }
-        },
-        {
-          "numero": "3.2",
-          "titre": "Étapes détaillées de la dégénérescence wallérienne et de la régénération nerveuse",
-          "explication_complete": [
-            "Lorsqu'un nerf périphérique est sectionné (par exemple lors d'une coupure profonde au poignet), une succession précise de phénomènes cellulaires se déroule dans le bout périphérique puis dans le bout central :",
-            "Phase 1 — Dégénérescence wallérienne du bout périphérique (jours 1 à 15) : privé du transport axonal venu du corps cellulaire, l'axone du bout périphérique se fragmente en tronçons puis se désintègre. Sa gaine de myéline se fragmente en gouttelettes lipidiques. Des macrophages (et les cellules de Schwann elles-mêmes) phagocytent et nettoient tous ces débris. En revanche, les cellules de Schwann survivent, se multiplient par mitose et s'alignent en un cordon cellulaire creux (bandes de Büngner) à l'intérieur de l'endonèvre intact.",
-            "Phase 2 — Réaction du corps cellulaire (chromatolyse) : le corps cellulaire du neurone lésé gonfle, son noyau se déplace en périphérie et les corps de Nissl semblent se disperser temporairement, traduisant une intense réorientation de la synthèse protéique vers la réparation.",
-            "Phase 3 — Régénération axonale (semaines 2 à plusieurs mois) : l'extrémité du bout central de l'axone émet un bourgeon de croissance (cône de croissance) qui s'engage dans le tube guide formé par les cellules de Schwann du bout périphérique. L'axone repousse à une vitesse moyenne de $1$ à $2\\text{ mm/jour}$ (soit environ $3$ à $6\\text{ cm/mois}$). Au fur et à mesure de sa progression, les cellules de Schwann s'enroulent à nouveau autour de lui pour reconstituer la gaine de myéline, jusqu'à ce que l'axone réinnerve son organe cible (muscle ou récepteur cutané).",
-            "Limite majeure : si les deux bouts du nerf sont trop éloignés (non suturés par microchirurgie), les bourgeons axonaux forment une pelote désordonnée douloureuse (névrome) et la récupération échoue. De plus, dans le SNC (cerveau, moelle épinière), l'absence de gaine de Schwann et la formation d'une cicatrice gliale empêchent la régénération fonctionnelle."
-          ],
-          "formules": [
-            "v_{\\text{régénération périphérique}} \\approx 1\\text{ à } 2\\text{ mm}\\cdot\\text{j}^{-1} \\quad \\Longrightarrow \\quad t = \\frac{d}{v}"
-          ],
-          "tableau": {
-            "titre": "Chronologie de la dégénérescence et de la régénération d'un nerf périphérique suturé",
-            "colonnes": ["Étape", "Délai approximatif", "Phénomènes cellulaires clés"],
-            "lignes": [
-              ["Dégénérescence wallérienne", "2 à 15 jours", "Fragmentation de l'axone et de la myéline dans le bout périphérique ; phagocytose des débris"],
-              ["Prolifération de Schwann", "1 à 3 semaines", "Multiplication des cellules de Schwann formant un tube guide"],
-              ["Repousse axonale", "Plusieurs semaines à mois", "Allongement du bout central dans le tube guide à 1–2 mm/jour"],
-              ["Remyélinisation et réinnervation", "Fin de repousse", "Nouvelle gaine de myéline + rétablissement des synapses motrices/sensitives"]
-            ]
-          },
-          "methode": {
-            "titre": "Calculer le temps estimé de récupération motrice après suture d'un nerf",
-            "etapes": [
-              "Relever la distance $d$ (en mm) séparant le lieu de la section du nerf de l'organe cible (muscle ou peau).",
-              "Utiliser la vitesse moyenne de régénération $v$ donnée dans l'énoncé (en général $1$ à $2\\text{ mm/jour}$).",
-              "Calculer $t = \\frac{d}{v}$ en jours (puis convertir en mois en divisant par 30), en ajoutant éventuellement les ~10 jours de latence initiale."
-            ]
-          },
-          "exemple_resolu": {
-            "titre": "Récupération après suture microchirurgicale d'un nerf du bras",
-            "enonce": "Un menuisier de Kaolack se blesse au coude et subit une section complète du nerf ulnaire (cubital), immédiatement suturé par microchirurgie. La distance entre le coude et les muscles des doigts innervés par ce nerf est de $36\\text{ cm}$. Sachant que les axones régénèrent à la vitesse moyenne de $1{,}5\\text{ mm/jour}$, estimer le délai minimal avant le retour des mouvements des doigts.",
-            "etapes": [
-              "Conversion de la distance en millimètres : $d = 36\\text{ cm} = 360\\text{ mm}$.",
-              "Calcul de la durée de repousse : $t = \\frac{d}{v} = \\frac{360}{1{,}5} = 240\\text{ jours}$.",
-              "Conversion en mois : $\\frac{240}{30} = 8\\text{ mois}$."
-            ],
-            "conclusion": "Le patient devra suivre une rééducation pendant au moins $8\\text{ mois}$ avant de retrouver progressivement la motricité fine de ses doigts."
-          },
-          "attention": {
-            "titre": "Régénération possible dans le SNP, quasi impossible dans le SNC",
-            "contenu": "Un nerf périphérique suturé peut régénérer grâce à la gaine de Schwann, mais une section de la moelle épinière (SNC) entraîne une paralysie définitive en l'absence de gaine de Schwann et à cause de la cicatrice gliale inhibitrice."
-          }
-        }
-      ]
-    },
-    {
-      "titre": "4. Pathologies du tissu nerveux et méthodes d'observation histologique",
-      "sous_sections": [
-        {
-          "numero": "4.1",
-          "titre": "Maladies démyélinisantes et neurodégénératives",
-          "explication_complete": [
-            "L'étude structurale du tissu nerveux permet de comprendre les mécanismes biologiques de grandes maladies neurologiques qui touchent soit les gaines de myéline, soit les corps cellulaires neuronaux eux-mêmes.",
-            "1. Maladies démyélinisantes : dans la sclérose en plaques (SNC), le système immunitaire détruit par erreur la myéline produite par les oligodendrocytes ; dans le syndrome de Guillain-Barré (SNP), c'est la myéline des cellules de Schwann qui est attaquée. Privés de leur isolant, les axones conduisent l'influx beaucoup plus lentement ou subissent un blocage de conduction, provoquant faiblesses musculaires, troubles visuels ou fourmillements.",
-            "2. Maladies neurodégénératives : elles résultent de la mort progressive et irréversible de populations spécifiques de neurones (qui ne peuvent être remplacés). Dans la maladie de Parkinson, la dégénérescence touche les neurones dopaminergiques d'un noyau gris profond (substance noire), provoquant tremblements de repos et rigidité. Dans la maladie d'Alzheimer, la mort massive des neurones du cortex et de l'hippocampe entraîne une perte progressive de la mémoire et des fonctions cognitives.",
-            "3. Neuropathies périphériques métaboliques ou carentielles : un diabète mal équilibré ou une carence sévère en vitamine B12 peuvent endommager les fibres nerveuses périphériques (fourmillements, perte de sensibilité des pieds)."
-          ],
-          "formules": [
-            "\\text{Démyélinisation} \\Longrightarrow \\downarrow v_{\\text{conduction}} \\quad | \\quad \\text{Mort neuronale (SNC)} \\Longrightarrow \\text{Déficit irréversible}"
-          ],
-          "tableau": {
-            "titre": "Classification de quelques pathologies selon la structure nerveuse atteinte",
-            "colonnes": ["Pathologie", "Structure nerveuse lésée", "Conséquence physiologique principale"],
-            "lignes": [
-              ["Sclérose en plaques", "Myéline du SNC (oligodendrocytes)", "Ralentissement/blocage de l'influx : troubles moteurs et visuels"],
-              ["Syndrome de Guillain-Barré", "Myéline du SNP (cellules de Schwann)", "Paralysie ascendante souvent réversible après remyélinisation"],
-              ["Maladie de Parkinson", "Neurones dopaminergiques (noyaux gris)", "Tremblements de repos, lenteur et rigidité motrice"],
-              ["Maladie d'Alzheimer", "Neurones du cortex et de l'hippocampe", "Perte progressive de mémoire et déclin cognitif"]
-            ]
-          },
-          "methode": {
-            "titre": "Relier une anomalie histologique à un symptôme clinique",
-            "etapes": [
-              "Identifier quelle composante du tissu nerveux est touchée : myéline (conduction), corps cellulaire (intégration/survie) ou synapse (transmission).",
-              "Préciser s'il s'agit du SNC (réparation très limitée) ou du SNP (régénération/remyélinisation possible grâce aux cellules de Schwann).",
-              "Expliquer le symptôme observé en s'appuyant sur la fonction normale de la structure atteinte."
-            ]
-          },
-          "exemple_resolu": {
-            "titre": "Comparaison de récupération : Guillain-Barré vs sclérose en plaques",
-            "enonce": "Expliquer pourquoi la majorité des patients atteints du syndrome de Guillain-Barré récupèrent une marche normale en quelques mois, alors que la sclérose en plaques laisse souvent des séquelles durables.",
-            "etapes": [
-              "Dans le syndrome de Guillain-Barré, l'atteinte concerne la myéline des nerfs périphériques (SNP) : une fois l'épisode immunitaire passé, les cellules de Schwann peuvent proliférer et reconstituer efficacement la gaine de myéline autour des axones.",
-              "Dans la sclérose en plaques, l'atteinte est chronique (poussées répétées) et touche les oligodendrocytes du SNC, dont la capacité de remyélinisation est limitée et s'accompagne à terme d'une dégénérescence axonale."
-            ],
-            "conclusion": "La capacité réparatrice supérieure des cellules de Schwann dans le SNP explique le meilleur pronostic de récupération du Guillain-Barré."
-          },
-          "attention": {
-            "titre": "Ne pas confondre démyélinisation et section axonale",
-            "contenu": "Dans une démyélinisation pure, l'axone est toujours continu (pas de dégénérescence wallérienne immédiate), mais la conduction saltatoire est perdue et fortement ralentie."
-          }
-        },
-        {
-          "numero": "4.2",
-          "titre": "Méthodes d'observation du tissu nerveux : frottis, coupes et microscopie électronique",
-          "explication_complete": [
-            "L'étude du tissu nerveux en SVT s'appuie sur trois techniques complémentaires d'observation microscopique :",
-            "1. Le frottis de substance grise de moelle épinière (coloré au bleu de méthylène) : permet d'observer des corps cellulaires entiers de motoneurones multipolaires, étoilés, avec leur gros noyau clair, leurs corps de Nissl et le départ de leurs dendrites et de leur axone, entourés de nombreux petits noyaux sombres appartenant aux cellules gliales.",
-            "2. La dilacération d'un nerf frais (ex. nerf sciatique) dans du liquide physiologique (Ringer) : permet d'isoler des fibres nerveuses myélinisées intactes et d'observer l'axone central, la gaine de myéline réfringente, les étranglements de Ranvier et les noyaux des cellules de Schwann.",
-            "3. La microscopie électronique à transmission (MET) : grâce à son très fort pouvoir séparateur, elle révèle l'ultrastructure invisible en microscopie optique : l'enroulement lamellaire en spirale de la membrane de la cellule de Schwann formant la myéline, les neurotubules dans l'axone, les ribosomes des corps de Nissl et les vésicules synaptiques dans les boutons terminaux."
-          ],
-          "formules": [
-            "G = \\frac{\\text{Taille sur le cliché}}{\\text{Taille réelle}} \\quad \\Longrightarrow \\quad \\text{Taille réelle} = \\frac{\\text{Taille mesurée}}{G}"
-          ],
-          "tableau": {
-            "titre": "Choix de la technique microscopique selon la structure à observer",
-            "colonnes": ["Structure recherchée", "Technique adaptée", "Éléments visibles"],
-            "lignes": [
-              ["Corps cellulaire de motoneurone", "Frottis de substance grise (bleu de méthylène)", "Soma étoilé, noyau, corps de Nissl, cellules gliales"],
-              ["Fibre myélinisée et nœuds de Ranvier", "Dilacération de nerf frais (Ringer / acide osmique)", "Axone, manchons de myéline, nœuds de Ranvier, gaine de Schwann"],
-              ["Organisation des faisceaux d'un nerf", "Coupe transversale de nerf (microscope optique)", "Épinèvre, périnèvre, endonèvre, milliers de fibres en coupe"],
-              ["Enroulement de myéline et vésicules", "Microscopie électronique (MET)", "Lamelles membranaires de myéline, mitochondries, vésicules synaptiques"]
-            ]
-          },
-          "methode": {
-            "titre": "Calculer le diamètre réel d'une fibre nerveuse sur une électronographie",
-            "etapes": [
-              "Mesurer à la règle le diamètre apparent $D_{\\text{image}}$ de la fibre sur le document (en mm) et convertir en micromètres ($1\\text{ mm} = 1000\\,\\mu\\text{m}$).",
-              "Diviser par le grossissement $G$ indiqué sous le cliché (ou utiliser la barre d'échelle par règle de trois).",
-              "Vérifier la cohérence biologique : le diamètre d'une fibre myélinisée est généralement compris entre $2$ et $20\\,\\mu\\text{m}$."
-            ]
-          },
-          "exemple_resolu": {
-            "titre": "Calcul du diamètre réel d'un axone myélinisé",
-            "enonce": "Sur une électronographie au grossissement $G = \\times 5000$, une fibre nerveuse myélinisée mesure $40\\text{ mm}$ de diamètre total (avec sa gaine de myéline), dont $25\\text{ mm}$ pour l'axone seul. Calculer en $\\mu\\text{m}$ le diamètre réel de la fibre, celui de l'axone et l'épaisseur de la gaine de myéline.",
-            "etapes": [
-              "Diamètre réel total de la fibre : $D_{\\text{fibre}} = \\frac{40\\,000\\,\\mu\\text{m}}{5000} = 8{,}0\\,\\mu\\text{m}$.",
-              "Diamètre réel de l'axone : $D_{\\text{axone}} = \\frac{25\\,000\\,\\mu\\text{m}}{5000} = 5{,}0\\,\\mu\\text{m}$.",
-              "La gaine entoure l'axone des deux côtés, donc son épaisseur d'un côté vaut : $e = \\frac{D_{\\text{fibre}} - D_{\\text{axone}}}{2} = \\frac{8{,}0 - 5{,}0}{2} = 1{,}5\\,\\mu\\text{m}$."
-            ],
-            "conclusion": "La fibre mesure $8{,}0\\,\\mu\\text{m}$ de diamètre, l'axone $5{,}0\\,\\mu\\text{m}$ et la gaine de myéline a une épaisseur de $1{,}5\\,\\mu\\text{m}$."
-          },
-          "attention": {
-            "titre": "Ne pas oublier de diviser par 2 pour l'épaisseur de la gaine",
-            "contenu": "Sur une coupe transversale, la différence $D_{\\text{total}} - D_{\\text{axone}}$ correspond à DEUX fois l'épaisseur de la gaine de myéline (un côté gauche + un côté droit)."
-          }
+          "encadres_svt": [
+            {
+              "type": "attention",
+              "titre": "POURQUOI LE SNC NE RÉGÉNÈRE-T-IL PAS COMME UN NERF ?",
+              "contenu": "Dans le cerveau et la moelle épinière (SNC), l'absence de **gaine de Schwann** et la formation d'une cicatrice gliale empêchent la repousse axonale : toute section de la moelle épinière reste donc irréversible, à la différence d'un nerf périphérique suturé."
+            }
+          ]
         }
       ]
     }
@@ -519,134 +201,134 @@
   "quiz": [
     {
       "question": "À quel organite cellulaire correspondent les corps de Nissl présents dans le corps cellulaire du neurone ?",
-      "choices": [
+      "options": [
         "Aux mitochondries",
         "Au réticulum endoplasmique rugueux (RER) riche en ribosomes",
         "Aux lysosomes",
         "Aux vacuoles lipidiques"
       ],
-      "answerIndex": 1,
+      "correctIndex": 1,
       "explanation": "Les corps de Nissl sont des amas de réticulum endoplasmique granulaire (RER), siège d'une intense synthèse protéique dans le soma du neurone."
     },
     {
       "question": "Dans quel sens l'influx nerveux circule-t-il normalement dans un neurone ?",
-      "choices": [
+      "options": [
         "Des boutons synaptiques vers les dendrites",
         "Des dendrites vers le corps cellulaire, puis le long de l'axone vers les boutons synaptiques",
         "Uniquement dans le noyau",
         "De la gaine de myéline vers les corps de Nissl"
       ],
-      "answerIndex": 1,
+      "correctIndex": 1,
       "explanation": "Le neurone est polarisé fonctionnellement : réception par les dendrites, intégration dans le corps cellulaire, conduction cellulifuge le long de l'axone."
     },
     {
       "question": "Quelle cellule gliale synthétise la gaine de myéline dans le système nerveux central (cerveau et moelle épinière) ?",
-      "choices": [
+      "options": [
         "La cellule de Schwann",
         "L'oligodendrocyte",
         "Le macrophage",
         "Le neurone bipolaire"
       ],
-      "answerIndex": 1,
+      "correctIndex": 1,
       "explanation": "Les oligodendrocytes myélinisent les axones dans le SNC, tandis que les cellules de Schwann myélinisent les axones dans les nerfs périphériques (SNP)."
     },
     {
       "question": "Quelle est la nature chimique principale de la gaine de myéline qui lui confère son rôle d'isolant électrique ?",
-      "choices": [
+      "options": [
         "Glucidique (amidon)",
         "Lipidique (phospholipides et cholestérol membranaires)",
         "Minérale (calcium)",
         "Nucléique (ADN)"
       ],
-      "answerIndex": 1,
+      "correctIndex": 1,
       "explanation": "La myéline résulte de l'enroulement de dizaines de couches de membrane plasmique, très riches en lipides isolants."
     },
     {
       "question": "Quelle enveloppe conjonctive entoure l'ensemble d'un nerf périphérique ?",
-      "choices": [
+      "options": [
         "L'endonèvre",
         "Le périnèvre",
         "L'épinèvre",
         "La pie-mère"
       ],
-      "answerIndex": 2,
+      "correctIndex": 2,
       "explanation": "De l'extérieur vers l'intérieur d'un nerf : épinèvre (tout le nerf) → périnèvre (chaque faisceau) → endonèvre (chaque fibre)."
     },
     {
       "question": "Quel type morphologique de neurone trouve-t-on dans les ganglions spinaux ?",
-      "choices": [
+      "options": [
         "Neurone multipolaire",
         "Neurone unipolaire (en T)",
         "Neurone pyramidal",
         "Cellule de Purkinje"
       ],
-      "answerIndex": 1,
+      "correctIndex": 1,
       "explanation": "Les neurones sensitifs des ganglions spinaux sont des neurones pseudo-unipolaires en T."
     },
     {
       "question": "Quel est le rôle principal des astrocytes dans le système nerveux central ?",
-      "choices": [
+      "options": [
         "Produire les potentiels d'action",
         "Assurer le soutien, la nutrition des neurones et participer à la barrière hémato-encéphalique",
         "Former la gaine de Schwann des nerfs",
         "Contracter les muscles squelettiques"
       ],
-      "answerIndex": 1,
+      "correctIndex": 1,
       "explanation": "Les astrocytes relient les capillaires sanguins aux neurones, régulent le milieu extracellulaire et participent à la barrière hémato-encéphalique."
     },
     {
       "question": "Que démontre l'expérience de mérotomie réalisée sur une amibe ?",
-      "choices": [
+      "options": [
         "Que le cytoplasme peut vivre indéfiniment sans noyau",
         "Que le noyau a un rôle trophique indispensable à la survie et à la régénération cellulaire",
         "Que les neurones se divisent rapidement par mitose",
         "Que la myéline est produite par l'amibe"
       ],
-      "answerIndex": 1,
+      "correctIndex": 1,
       "explanation": "Le fragment anucléé dégénère et meurt tandis que le fragment nucléé survit et régénère."
     },
     {
       "question": "Lors de la régénération d'un nerf périphérique suturé, à partir de quelle partie l'axone repousse-t-il ?",
-      "choices": [
+      "options": [
         "Du bout périphérique vers la moelle",
         "Du bout central (relié au corps cellulaire) vers la périphérie, guidé par les cellules de Schwann",
         "Des macrophages",
         "De l'épinèvre"
       ],
-      "answerIndex": 1,
+      "correctIndex": 1,
       "explanation": "Le bout central émet un cône de croissance qui s'allonge à 1–2 mm/jour dans le tube formé par les cellules de Schwann."
     },
     {
       "question": "Pourquoi une section complète de la moelle épinière (SNC) ne régénère-t-elle pas comme un nerf périphérique ?",
-      "choices": [
+      "options": [
         "Parce que les neurones de la moelle n'ont pas de noyau",
         "En raison de l'absence de gaine de Schwann et de la formation d'une cicatrice gliale inhibitrice",
         "Parce qu'il n'y a pas d'axones dans la moelle",
         "Parce que le LCR détruit les axones"
       ],
-      "answerIndex": 1,
+      "correctIndex": 1,
       "explanation": "Dans le SNC, les oligodendrocytes ne forment pas de tubes guides de régénération et la cicatrice gliale bloque la repousse axonale."
     },
     {
       "question": "Quelle est la vitesse approximative de régénération d'un axone dans un nerf périphérique humain ?",
-      "choices": [
+      "options": [
         "10 cm par jour",
         "1 à 2 mm par jour",
         "1 mètre par heure",
         "0,001 mm par an"
       ],
-      "answerIndex": 1,
+      "correctIndex": 1,
       "explanation": "Un axone périphérique repousse lentement, à environ 1 à 2 mm par jour (3 à 6 cm par mois)."
     },
     {
       "question": "Quelle maladie est due à une destruction auto-immune de la gaine de myéline dans le système nerveux central ?",
-      "choices": [
+      "options": [
         "La sclérose en plaques",
         "Le paludisme",
         "La drépanocytose",
         "Le diabète de type 2"
       ],
-      "answerIndex": 0,
+      "correctIndex": 0,
       "explanation": "La sclérose en plaques détruit la myéline des oligodendrocytes dans le SNC, ralentissant ou bloquant la conduction nerveuse."
     }
   ],
@@ -718,5 +400,116 @@
   ],
   "metadata_future": {
     "wolof_pret": false
-  }
+  },
+  "template": "svt_manuel",
+  "accroche": "L'observation macroscopique de l'encéphale et de la moelle épinière a mis en évidence la substance grise, la substance blanche et les nerfs périphériques. L'étude microscopique révèle que ces trois territoires appartiennent en réalité aux mêmes cellules hautement spécialisées : les neurones, entourés de cellules gliales protectrices.",
+  "introduction": [
+    "Le **tissu nerveux** est constitué de deux populations cellulaires complémentaires : les **neurones** (unités structurales et fonctionnelles excitables et conductrices) et les **cellules gliales** (ou névroglie), qui assurent le soutien, la nutrition, la défense et la myélinisation.",
+    "Comment relier la structure cytologique d'un neurone à l'organisation d'un nerf périphérique, et par quelles expériences prouve-t-on que le corps cellulaire et la fibre nerveuse forment une seule et même cellule ?"
+  ],
+  "problematique": "Quelle est l'organisation microscopique du neurone et du nerf, et quelles preuves expérimentales établissent l'unité cellulaire du tissu nerveux ?",
+  "schemas": [
+    {
+      "id": "schema-neurone-multipolaire",
+      "titre": "Structure d’un neurone multipolaire myélinisé",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 750 235\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma d'un neurone multipolaire myélinisé\">\n  <rect x=\"0\" y=\"0\" width=\"750\" height=\"235\" fill=\"#ffffff\"/>\n  <!-- Dendrites (1) -->\n  <g stroke=\"#7c5c94\" stroke-width=\"2.4\" fill=\"none\" stroke-linecap=\"round\">\n    <path d=\"M 118 110 C 90 88 74 66 56 54 M 84 82 L 62 84\"/>\n    <path d=\"M 110 124 C 78 122 58 112 42 104 M 72 118 L 52 132\"/>\n    <path d=\"M 118 140 C 92 158 76 178 58 192 M 88 162 L 66 164\"/>\n    <path d=\"M 136 96 C 132 72 122 54 114 42\"/>\n    <path d=\"M 136 154 C 130 176 122 194 112 204\"/>\n  </g>\n  <!-- Corps cellulaire / soma (2) -->\n  <path d=\"M 114 110 C 122 92 152 88 172 104 C 186 114 198 118 214 120 L 214 130 C 198 132 186 136 172 146 C 152 162 122 158 114 140 C 108 130 108 120 114 110 Z\" fill=\"#e6d7f2\" stroke=\"#7c5c94\" stroke-width=\"2\"/>\n  <!-- Noyau (3) + nucléole -->\n  <circle cx=\"144\" cy=\"125\" r=\"14\" fill=\"#c7a8e0\" stroke=\"#5b3d73\" stroke-width=\"1.6\"/>\n  <circle cx=\"144\" cy=\"125\" r=\"4.5\" fill=\"#4a2e63\"/>\n  <!-- Corps de Nissl (4) -->\n  <g fill=\"#6d4c91\" opacity=\"0.8\">\n    <ellipse cx=\"126\" cy=\"114\" rx=\"4\" ry=\"2.2\"/><ellipse cx=\"164\" cy=\"116\" rx=\"4.5\" ry=\"2.2\"/>\n    <ellipse cx=\"128\" cy=\"138\" rx=\"4\" ry=\"2.2\"/><ellipse cx=\"164\" cy=\"136\" rx=\"4.2\" ry=\"2.2\"/>\n  </g>\n  <!-- Axone central (5) -->\n  <line x1=\"214\" y1=\"125\" x2=\"606\" y2=\"125\" stroke=\"#7c5c94\" stroke-width=\"5\"/>\n  <!-- Manchons de myéline (6) + Gaine de Schwann (7) séparés par Nœuds de Ranvier (8) -->\n  <g>\n    <rect x=\"230\" y=\"111\" width=\"84\" height=\"28\" rx=\"12\" fill=\"#f7e3b5\" stroke=\"#b07c22\" stroke-width=\"1.8\"/>\n    <ellipse cx=\"272\" cy=\"115\" rx=\"9\" ry=\"3.2\" fill=\"#8c6220\"/>\n    <rect x=\"328\" y=\"111\" width=\"84\" height=\"28\" rx=\"12\" fill=\"#f7e3b5\" stroke=\"#b07c22\" stroke-width=\"1.8\"/>\n    <ellipse cx=\"370\" cy=\"115\" rx=\"9\" ry=\"3.2\" fill=\"#8c6220\"/>\n    <rect x=\"426\" y=\"111\" width=\"84\" height=\"28\" rx=\"12\" fill=\"#f7e3b5\" stroke=\"#b07c22\" stroke-width=\"1.8\"/>\n    <ellipse cx=\"468\" cy=\"115\" rx=\"9\" ry=\"3.2\" fill=\"#8c6220\"/>\n    <rect x=\"524\" y=\"111\" width=\"76\" height=\"28\" rx=\"12\" fill=\"#f7e3b5\" stroke=\"#b07c22\" stroke-width=\"1.8\"/>\n    <ellipse cx=\"562\" cy=\"115\" rx=\"9\" ry=\"3.2\" fill=\"#8c6220\"/>\n  </g>\n  <!-- Arborisation terminale & boutons synaptiques (9) -->\n  <g stroke=\"#7c5c94\" stroke-width=\"2.2\" fill=\"none\">\n    <path d=\"M 606 125 C 632 125 648 92 678 78\"/>\n    <path d=\"M 606 125 C 636 125 654 114 684 112\"/>\n    <path d=\"M 606 125 C 636 125 654 142 684 146\"/>\n    <path d=\"M 606 125 C 632 125 648 162 678 176\"/>\n  </g>\n  <g fill=\"#b83b2a\">\n    <circle cx=\"681\" cy=\"77\" r=\"5\"/><circle cx=\"687\" cy=\"112\" r=\"5\"/>\n    <circle cx=\"687\" cy=\"146\" r=\"5\"/><circle cx=\"681\" cy=\"177\" r=\"5\"/>\n  </g>\n  <!-- Flèche sens de l'influx -->\n  <line x1=\"250\" y1=\"214\" x2=\"540\" y2=\"214\" stroke=\"#0f766e\" stroke-width=\"2\"/>\n  <polygon points=\"540,209 552,214 540,219\" fill=\"#0f766e\"/>\n  <text x=\"395\" y=\"207\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0f766e\">Sens de propagation de l'influx nerveux</text>\n\n  <!-- Pastilles 1 à 9 -->\n  <g font-family=\"system-ui, sans-serif\" font-size=\"11\" fill=\"#1e293b\">\n    <line x1=\"78\" y1=\"68\" x2=\"78\" y2=\"30\" stroke=\"#475569\" stroke-width=\"1\"/>\n    <circle cx=\"78\" cy=\"24\" r=\"9.5\" fill=\"#ffffff\" stroke=\"#1e3a6e\" stroke-width=\"1.4\"/>\n    <text x=\"78\" y=\"28\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1e3a6e\">1</text>\n    <text x=\"92\" y=\"28\" class=\"svt-label-text\">Dendrites</text>\n\n    <line x1=\"150\" y1=\"96\" x2=\"178\" y2=\"48\" stroke=\"#475569\" stroke-width=\"1\"/>\n    <circle cx=\"188\" cy=\"48\" r=\"9.5\" fill=\"#ffffff\" stroke=\"#1e3a6e\" stroke-width=\"1.4\"/>\n    <text x=\"188\" y=\"52\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1e3a6e\">2</text>\n    <text x=\"202\" y=\"52\" class=\"svt-label-text\">Corps cellulaire</text>\n\n    <line x1=\"144\" y1=\"139\" x2=\"144\" y2=\"188\" stroke=\"#475569\" stroke-width=\"1\"/>\n    <circle cx=\"144\" cy=\"194\" r=\"9.5\" fill=\"#ffffff\" stroke=\"#1e3a6e\" stroke-width=\"1.4\"/>\n    <text x=\"144\" y=\"198\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1e3a6e\">3</text>\n    <text x=\"130\" y=\"198\" text-anchor=\"end\" class=\"svt-label-text\">Noyau</text>\n\n    <line x1=\"164\" y1=\"138\" x2=\"210\" y2=\"184\" stroke=\"#475569\" stroke-width=\"1\"/>\n    <circle cx=\"218\" cy=\"184\" r=\"9.5\" fill=\"#ffffff\" stroke=\"#1e3a6e\" stroke-width=\"1.4\"/>\n    <text x=\"218\" y=\"188\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1e3a6e\">4</text>\n    <text x=\"232\" y=\"188\" class=\"svt-label-text\">Corps de Nissl</text>\n\n    <line x1=\"272\" y1=\"139\" x2=\"272\" y2=\"164\" stroke=\"#475569\" stroke-width=\"1\"/>\n    <circle cx=\"272\" cy=\"172\" r=\"9.5\" fill=\"#ffffff\" stroke=\"#1e3a6e\" stroke-width=\"1.4\"/>\n    <text x=\"272\" y=\"176\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1e3a6e\">5</text>\n    <text x=\"286\" y=\"176\" class=\"svt-label-text\">Gaine de myéline</text>\n\n    <line x1=\"370\" y1=\"111\" x2=\"370\" y2=\"66\" stroke=\"#475569\" stroke-width=\"1\"/>\n    <circle cx=\"370\" cy=\"58\" r=\"9.5\" fill=\"#ffffff\" stroke=\"#1e3a6e\" stroke-width=\"1.4\"/>\n    <text x=\"370\" y=\"62\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1e3a6e\">6</text>\n    <text x=\"384\" y=\"62\" class=\"svt-label-text\">Cellule de Schwann</text>\n\n    <line x1=\"419\" y1=\"125\" x2=\"419\" y2=\"164\" stroke=\"#475569\" stroke-width=\"1\"/>\n    <circle cx=\"419\" cy=\"172\" r=\"9.5\" fill=\"#ffffff\" stroke=\"#1e3a6e\" stroke-width=\"1.4\"/>\n    <text x=\"419\" y=\"176\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1e3a6e\">7</text>\n    <text x=\"433\" y=\"176\" class=\"svt-label-text\">Nœud de Ranvier</text>\n\n    <line x1=\"517\" y1=\"125\" x2=\"517\" y2=\"66\" stroke=\"#475569\" stroke-width=\"1\"/>\n    <circle cx=\"517\" cy=\"58\" r=\"9.5\" fill=\"#ffffff\" stroke=\"#1e3a6e\" stroke-width=\"1.4\"/>\n    <text x=\"517\" y=\"62\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1e3a6e\">8</text>\n    <text x=\"531\" y=\"62\" class=\"svt-label-text\">Axone</text>\n\n    <line x1=\"681\" y1=\"72\" x2=\"650\" y2=\"34\" stroke=\"#475569\" stroke-width=\"1\"/>\n    <circle cx=\"642\" cy=\"30\" r=\"9.5\" fill=\"#ffffff\" stroke=\"#1e3a6e\" stroke-width=\"1.4\"/>\n    <text x=\"642\" y=\"34\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1e3a6e\">9</text>\n    <text x=\"628\" y=\"34\" text-anchor=\"end\" class=\"svt-label-text\">Boutons synaptiques</text>\n  </g>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "dendrites (réception)"
+        },
+        {
+          "num": 2,
+          "label": "corps cellulaire (soma)"
+        },
+        {
+          "num": 3,
+          "label": "noyau avec nucléole"
+        },
+        {
+          "num": 4,
+          "label": "corps de Nissl (RER)"
+        },
+        {
+          "num": 5,
+          "label": "gaine de myéline (isolant lipidique)"
+        },
+        {
+          "num": 6,
+          "label": "cellule de Schwann (noyau aplati)"
+        },
+        {
+          "num": 7,
+          "label": "nœud de Ranvier"
+        },
+        {
+          "num": 8,
+          "label": "axone (cylindraxe)"
+        },
+        {
+          "num": 9,
+          "label": "arborisation terminale et boutons synaptiques"
+        }
+      ]
+    },
+    {
+      "id": "schema-coupe-nerf",
+      "titre": "Coupe transversale d’un nerf périphérique",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 700 225\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Coupe transversale d'un nerf périphérique\">\n  <rect x=\"0\" y=\"0\" width=\"700\" height=\"225\" fill=\"#ffffff\"/>\n  <!-- Épinèvre (1) -->\n  <circle cx=\"250\" cy=\"114\" r=\"94\" fill=\"#f5eadc\" stroke=\"#9c7a54\" stroke-width=\"3\"/>\n  <!-- Faisceaux entourés de périnèvre (2) -->\n  <circle cx=\"212\" cy=\"84\" r=\"36\" fill=\"#ffffff\" stroke=\"#64748b\" stroke-width=\"2\"/>\n  <circle cx=\"288\" cy=\"88\" r=\"34\" fill=\"#ffffff\" stroke=\"#64748b\" stroke-width=\"2\"/>\n  <circle cx=\"248\" cy=\"154\" r=\"38\" fill=\"#ffffff\" stroke=\"#64748b\" stroke-width=\"2\"/>\n  <!-- Fibres myélinisées (3 & 4) dans les faisceaux -->\n  <g stroke=\"#b07c22\" stroke-width=\"2.2\" fill=\"#f7e3b5\">\n    <circle cx=\"198\" cy=\"74\" r=\"8\"/><circle cx=\"222\" cy=\"72\" r=\"7\"/><circle cx=\"212\" cy=\"96\" r=\"9\"/><circle cx=\"194\" cy=\"96\" r=\"6\"/>\n    <circle cx=\"276\" cy=\"78\" r=\"8\"/><circle cx=\"300\" cy=\"80\" r=\"7\"/><circle cx=\"288\" cy=\"102\" r=\"8\"/>\n    <circle cx=\"234\" cy=\"144\" r=\"9\"/><circle cx=\"262\" cy=\"146\" r=\"8\"/><circle cx=\"248\" cy=\"168\" r=\"8\"/><circle cx=\"226\" cy=\"166\" r=\"6\"/>\n  </g>\n  <g fill=\"#1e3a6e\">\n    <circle cx=\"198\" cy=\"74\" r=\"2.6\"/><circle cx=\"222\" cy=\"72\" r=\"2.3\"/><circle cx=\"212\" cy=\"96\" r=\"3\"/><circle cx=\"194\" cy=\"96\" r=\"2\"/>\n    <circle cx=\"276\" cy=\"78\" r=\"2.6\"/><circle cx=\"300\" cy=\"80\" r=\"2.3\"/><circle cx=\"288\" cy=\"102\" r=\"2.6\"/>\n    <circle cx=\"234\" cy=\"144\" r=\"3\"/><circle cx=\"262\" cy=\"146\" r=\"2.6\"/><circle cx=\"248\" cy=\"168\" r=\"2.6\"/><circle cx=\"226\" cy=\"166\" r=\"2\"/>\n  </g>\n  <!-- Vaisseau sanguin (5) -->\n  <ellipse cx=\"250\" cy=\"112\" rx=\"10\" ry=\"7\" fill=\"#f6c4c0\" stroke=\"#b83b2a\" stroke-width=\"1.6\"/>\n  <!-- Légendes 1 à 5 -->\n  <g font-family=\"system-ui, sans-serif\" font-size=\"12\" fill=\"#1e293b\">\n    <line x1=\"336\" y1=\"68\" x2=\"430\" y2=\"42\" stroke=\"#475569\" stroke-width=\"1\"/>\n    <circle cx=\"442\" cy=\"42\" r=\"10\" fill=\"#ffffff\" stroke=\"#1e3a6e\" stroke-width=\"1.4\"/>\n    <text x=\"442\" y=\"46\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1e3a6e\">1</text>\n    <text x=\"460\" y=\"46\" class=\"svt-label-text\">Épinèvre (enveloppe externe)</text>\n\n    <line x1=\"316\" y1=\"98\" x2=\"430\" y2=\"82\" stroke=\"#475569\" stroke-width=\"1\"/>\n    <circle cx=\"442\" cy=\"82\" r=\"10\" fill=\"#ffffff\" stroke=\"#1e3a6e\" stroke-width=\"1.4\"/>\n    <text x=\"442\" y=\"86\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1e3a6e\">2</text>\n    <text x=\"460\" y=\"86\" class=\"svt-label-text\">Périnèvre (faisceau de fibres)</text>\n\n    <line x1=\"258\" y1=\"112\" x2=\"430\" y2=\"122\" stroke=\"#475569\" stroke-width=\"1\"/>\n    <circle cx=\"442\" cy=\"122\" r=\"10\" fill=\"#ffffff\" stroke=\"#1e3a6e\" stroke-width=\"1.4\"/>\n    <text x=\"442\" y=\"126\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1e3a6e\">3</text>\n    <text x=\"460\" y=\"126\" class=\"svt-label-text\">Vaisseau sanguin nourricier</text>\n\n    <line x1=\"268\" y1=\"146\" x2=\"430\" y2=\"162\" stroke=\"#475569\" stroke-width=\"1\"/>\n    <circle cx=\"442\" cy=\"162\" r=\"10\" fill=\"#ffffff\" stroke=\"#1e3a6e\" stroke-width=\"1.4\"/>\n    <text x=\"442\" y=\"166\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1e3a6e\">4</text>\n    <text x=\"460\" y=\"166\" class=\"svt-label-text\">Fibre nerveuse myélinisée</text>\n\n    <line x1=\"248\" y1=\"168\" x2=\"430\" y2=\"200\" stroke=\"#475569\" stroke-width=\"1\"/>\n    <circle cx=\"442\" cy=\"200\" r=\"10\" fill=\"#ffffff\" stroke=\"#1e3a6e\" stroke-width=\"1.4\"/>\n    <text x=\"442\" y=\"204\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1e3a6e\">5</text>\n    <text x=\"460\" y=\"204\" class=\"svt-label-text\">Axone central + endonèvre</text>\n  </g>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "épinèvre (tissu conjonctif externe)"
+        },
+        {
+          "num": 2,
+          "label": "périnèvre délimitant un faisceau de fibres"
+        },
+        {
+          "num": 3,
+          "label": "vaisseau sanguin nourricier"
+        },
+        {
+          "num": 4,
+          "label": "fibre nerveuse myélinisée (anneau de myéline)"
+        },
+        {
+          "num": 5,
+          "label": "axone central entouré d’endonèvre"
+        }
+      ]
+    }
+  ],
+  "conclusion": [
+    "Le tissu nerveux repose sur une unité cellulaire polarisée — le neurone — soutenue par la névroglie et organisée en faisceaux myélinisés dans la substance blanche et les nerfs.",
+    "Connaissant désormais son anatomie et son histologie, nous pouvons étudier dans la Leçon 4 les deux propriétés physiologiques fondamentales du tissu nerveux : l'**excitabilité** et la **conductibilité**."
+  ],
+  "vocabulaire": [
+    {
+      "mot": "Neurone",
+      "sens": "cellule nerveuse excitable et conductrice constituée d’un corps cellulaire, de dendrites et d’un axone"
+    },
+    {
+      "mot": "Corps de Nissl",
+      "sens": "amas de réticulum endoplasmique rugueux dans le soma, siège d’une intense synthèse protéique"
+    },
+    {
+      "mot": "Gaine de myéline",
+      "sens": "manchon lipidique isolant enroulé autour de certains axones, interrompu aux nœuds de Ranvier"
+    },
+    {
+      "mot": "Cellule de Schwann",
+      "sens": "cellule gliale du SNP qui forme la myéline des nerfs périphériques et guide leur régénération"
+    },
+    {
+      "mot": "Mérotomie",
+      "sens": "section expérimentale d’une cellule (amibe) démontrant le rôle trophique indispensable du noyau"
+    },
+    {
+      "mot": "Épinèvre / Périnèvre",
+      "sens": "enveloppes de tissu conjonctif protégeant l’ensemble d’un nerf et chacun de ses faisceaux"
+    }
+  ]
 }

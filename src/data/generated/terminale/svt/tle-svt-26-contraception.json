@@ -1,241 +1,443 @@
 {
   "id": "tle-svt-26-contraception",
+  "template": "svt_manuel",
   "niveau": "terminale",
   "serie": "S2",
   "matiere": "svt",
+  "partie": "Partie IV — Reproduction des Mammifères et Génétique",
   "numero_chapitre": 26,
   "titre_chapitre": "Quelques méthodes contraceptives",
+  "resume_court": "Classification des méthodes contraceptives (mécaniques, hormonales, chimiques, chirurgicales, naturelles), mode d’action précis de la pilule œstroprogestative combinée (blocage du pic de LH par rétrocontrôle négatif, glaire imperméable, endomètre atrophié), distinction contraception / contragestion et double protection contre les IST.",
+  "accroche": "Maîtriser sa fécondité repose directement sur la connaissance fine de la physiologie de la reproduction : empêcher la rencontre des gamètes, bloquer le pic de LH qui déclenche l’ovulation ou rendre l’utérus impropre à la nidation. Encore faut-il choisir une méthode efficace, réversible et adaptée à la protection contre les IST.",
   "duree_heures": 4,
   "objectifs_pedagogiques": [
-    "Classer les methodes contraceptives en categories distinctes : mecaniques, hormonales, chirurgicales et naturelles.",
-    "Expliquer le mode d'action de la pilule oestroprogestative en mettant en evidence le blocage du pic de LH.",
-    "Distinguer la contraception preventive de la contragestion et de la prevention des infections sexuellement transmissibles (IST)."
+    "Classer les principales méthodes contraceptives (mécaniques, hormonales, chimiques, chirurgicales, naturelles) en précisant leur mécanisme d’action et leur niveau d’efficacité.",
+    "Expliquer le mode d’action à trois niveaux de la pilule œstroprogestative combinée (blocage du pic de LH, glaire cervicale, endomètre).",
+    "Distinguer rigoureusement la contraception (empêche la fécondation), la contragestion (empêche la nidation ou interrompt une grossesse débutante) et la contraception d’urgence.",
+    "Justifier le rôle irremplaçable du préservatif dans la prévention simultanée des grossesses non désirées et des IST (dont le VIH)."
   ],
   "prerequis": [
-    "Regulation hormonale de l'activite testiculaire et ovarienne chez l'homme et la femme.",
-    "Axes hypothalamo-hypophysaires et retrocontrôles.",
-    "Fécondation et nidation chez l'espece humaine."
+    "Régulation neuro-hormonale du cycle sexuel féminin : GnRH, FSH, LH, œstrogènes, progestérone et rétrocontrôles (Leçon 23).",
+    "Fécondation et nidation du blastocyste (Leçons 22 et 24)."
+  ],
+  "introduction": [
+    "La **contraception** regroupe l’ensemble des méthodes réversibles (ou définitives) permettant d’éviter temporairement ou durablement une grossesse lors de rapports sexuels fécondants. En santé publique, la planification familiale (espacement des naissances) joue un rôle essentiel dans la réduction de la mortalité maternelle et infantile.",
+    "Pour agir efficacement, une méthode contraceptive cible une étape précise de la physiologie de la reproduction : soit en empêchant mécaniquement la rencontre des gamètes, soit en modifiant l’équilibre hormonal du complexe hypothalamo-hypophysaire pour supprimer l’ovulation, soit en empêchant l’implantation de l’embryon (**contragestion**)."
+  ],
+  "problematique": "Sur quels mécanismes physiologiques reposent les différentes méthodes contraceptives, et comment la pilule hormonale parvient-elle à bloquer le cycle ovarien tout en conservant des saignements réguliers ?",
+  "schemas": [
+    {
+      "id": "svt-26-pilule-action",
+      "titre": "Mode d’action de la pilule œstroprogestative combinée sur l’axe hypothalamo-hypophysaire",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 760 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Mode d'action de la pilule oestroprogestative\">\n  <rect width=\"760\" height=\"330\" fill=\"#ffffff\"/>\n  <text x=\"380\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e3a5f\">Triple verrou de la pilule œstroprogestative combinée</text>\n\n  <!-- Pill box -->\n  <rect x=\"26\" y=\"54\" width=\"186\" height=\"72\" rx=\"10\" fill=\"#eff6ff\" stroke=\"#1d4ed8\" stroke-width=\"1.8\"/>\n  <circle cx=\"46\" cy=\"76\" r=\"10\" fill=\"#1d4ed8\"/><text x=\"46\" y=\"80\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#fff\">1</text>\n  <text x=\"126\" y=\"79\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e3a5f\">Pilule combinée</text>\n  <text x=\"119\" y=\"97\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#334155\">Œstrogènes + Progestatif</text>\n  <text x=\"119\" y=\"112\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9\" fill=\"#475569\">de synthèse (21 jours)</text>\n\n  <!-- Arrow to Axe HH -->\n  <path d=\"M212 90 L282 90\" stroke=\"#dc2626\" stroke-width=\"2.2\" stroke-dasharray=\"6 3\" marker-end=\"url(#arr26r)\"/>\n  <text x=\"247\" y=\"80\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9\" font-weight=\"700\" fill=\"#dc2626\">RC négatif (−)</text>\n\n  <!-- Axe HH -->\n  <rect x=\"288\" y=\"52\" width=\"212\" height=\"76\" rx=\"10\" fill=\"#fef2f2\" stroke=\"#b91c1c\" stroke-width=\"1.8\"/>\n  <circle cx=\"308\" cy=\"74\" r=\"10\" fill=\"#b91c1c\"/><text x=\"308\" y=\"78\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#fff\">2</text>\n  <text x=\"404\" y=\"77\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#991b1b\">Complexe H-H freiné</text>\n  <text x=\"394\" y=\"96\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#475569\">Taux bas et constants de FSH/LH</text>\n  <text x=\"394\" y=\"112\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" font-weight=\"700\" fill=\"#b91c1c\">Suppression du pic de LH</text>\n\n  <!-- Arrow to Ovaire -->\n  <path d=\"M500 90 L548 90\" stroke=\"#991b1b\" stroke-width=\"2\" marker-end=\"url(#arr26r)\"/>\n\n  <!-- Ovaire -->\n  <rect x=\"554\" y=\"54\" width=\"182\" height=\"72\" rx=\"10\" fill=\"#fefce8\" stroke=\"#ca8a04\" stroke-width=\"1.8\"/>\n  <circle cx=\"574\" cy=\"76\" r=\"10\" fill=\"#ca8a04\"/><text x=\"574\" y=\"80\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#fff\">3</text>\n  <text x=\"652\" y=\"79\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#854d0e\">Ovaire au repos</text>\n  <text x=\"645\" y=\"98\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" font-weight=\"700\" fill=\"#b45309\">Absence d’ovulation</text>\n  <text x=\"645\" y=\"113\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9\" fill=\"#475569\">(verrou n° 1 : principal)</text>\n\n  <!-- Direct actions of progestatif on Cervix & Endometrium -->\n  <path d=\"M119 126 L119 224 L208 224\" fill=\"none\" stroke=\"#0f766e\" stroke-width=\"2\" marker-end=\"url(#arr26g)\"/>\n  <path d=\"M119 196 L119 286 L468 286 L468 262\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"2\" marker-end=\"url(#arr26p)\"/>\n\n  <!-- Verrou 2: Glaire cervicale -->\n  <rect x=\"214\" y=\"176\" width=\"224\" height=\"82\" rx=\"10\" fill=\"#f0fdf4\" stroke=\"#0f766e\" stroke-width=\"1.8\"/>\n  <circle cx=\"234\" cy=\"198\" r=\"10\" fill=\"#0f766e\"/><text x=\"234\" y=\"202\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#fff\">4</text>\n  <text x=\"334\" y=\"201\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0f766e\">Col de l’utérus (Verrou 2)</text>\n  <text x=\"326\" y=\"220\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#334155\">Glaire cervicale épaisse et serrée</text>\n  <text x=\"326\" y=\"236\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9\" fill=\"#475569\">→ Blocage des spermatozoïdes</text>\n\n  <!-- Verrou 3: Endometre -->\n  <rect x=\"462\" y=\"176\" width=\"274\" height=\"82\" rx=\"10\" fill=\"#f5f3ff\" stroke=\"#7c3aed\" stroke-width=\"1.8\"/>\n  <circle cx=\"482\" cy=\"198\" r=\"10\" fill=\"#7c3aed\"/><text x=\"482\" y=\"202\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#fff\">5</text>\n  <text x=\"606\" y=\"201\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#5b21b6\">Endomètre atrophié (Verrou 3)</text>\n  <text x=\"599\" y=\"220\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#334155\">Muqueuse utérine fine, peu vascularisée</text>\n  <text x=\"599\" y=\"236\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9\" fill=\"#475569\">→ Impropre à la nidation</text>\n\n  <text x=\"380\" y=\"314\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#475569\">Pendant les 7 jours d’arrêt de la plaquette, la chute hormonale provoque des hémorragies de privation (fausses règles).</text>\n\n  <defs>\n    <marker id=\"arr26r\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#dc2626\"/></marker>\n    <marker id=\"arr26g\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#0f766e\"/></marker>\n    <marker id=\"arr26p\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#7c3aed\"/></marker>\n  </defs>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Apport quotidien d’œstrogènes et de progestatif de synthèse (21 jours)"
+        },
+        {
+          "num": 2,
+          "label": "Rétrocontrôle négatif constant sur l’axe hypothalamo-hypophysaire (disparition du pic de LH)"
+        },
+        {
+          "num": 3,
+          "label": "Mise au repos de l’ovaire : blocage de la maturation folliculaire et de l’ovulation"
+        },
+        {
+          "num": 4,
+          "label": "Épaississement de la glaire cervicale formant un bouchon imperméable aux spermatozoïdes"
+        },
+        {
+          "num": 5,
+          "label": "Atrophie de l’endomètre rendant la muqueuse utérine impropre à toute nidation"
+        }
+      ]
+    }
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Quelle est la seule méthode contraceptive qui protège également contre les IST (dont le VIH) ?",
+      "options": [
+        "La pilule œstroprogestative",
+        "Le stérilet au cuivre",
+        "Le préservatif (masculin ou féminin)",
+        "L’implant sous-cutané"
+      ],
+      "correctIndex": 2,
+      "explanation": "Seul le préservatif crée une barrière physique étanche empêchant les échanges de sécrétions et la transmission des IST."
+    },
+    {
+      "question": "Comment la pilule œstroprogestative combinée empêche-t-elle l’ovulation ?",
+      "options": [
+        "En détruisant les ovaires",
+        "En exerçant un rétrocontrôle négatif constant qui supprime le pic de LH",
+        "En stimulant massivement la FSH",
+        "En bloquant les trompes de Fallope"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les hormones de synthèse maintiennent un rétrocontrôle négatif constant sur le complexe hypothalamo-hypophysaire : FSH et LH restent bas et sans pic."
+    },
+    {
+      "question": "Quelle est la différence entre contraception et contragestion ?",
+      "options": [
+        "Aucune différence",
+        "La contraception empêche la fécondation ; la contragestion empêche la nidation ou interrompt la gestation",
+        "La contragestion empêche la spermatogenèse",
+        "La contraception est toujours chirurgicale"
+      ],
+      "correctIndex": 1,
+      "explanation": "Contraception = avant la fécondation ; contragestion = après la fécondation (empêche l’implantation ou le maintien de l’embryon)."
+    }
   ],
   "sections": [
     {
-      "titre": "1. Panorama et classification des methodes contraceptives",
-      "explication_complete": [
-        "La maitrise de la fecondite humaine repose sur l'utilisation de diverses methodes visant a empecher la fecondite de maniere reversible ou irreversible. On distingue classiquement quatre grands groupes de methodes contraceptives selon leur mode d'action principal.",
-        "Les methodes mecaniques ou barrieres empechent physiquement la rencontre des spermatozoïdes et de l'ovocyte II. Le preservatif masculin, confectionne en latex, constitue la seule methode assurant a la fois une efficacite contraceptive et une protection efficace contre les infections sexuellement transmissibles (IST) telles que le VIH/sida.",
-        "Les methodes hormonales agissent par le biais de molecules de synthese s'apparentant aux hormones ovariennes. Elles modifient l'environnement hormonal de la femme pour inhiber l'ovulation ou rendre la glaire cervicale impermeable aux spermatozoïdes. Enfin, les methodes chirurgicales ou sterilisation definitive (ligature des trompes chez la femme et vasectomie chez l'homme) interrompent definitivement les voies genitales."
-      ],
-      "encadres": [
+      "chiffre": "I",
+      "titre": "Panorama et classification des méthodes contraceptives",
+      "chapeau": "Les méthodes contraceptives se distinguent par leur mode d’action (mécanique, hormonal, chimique, chirurgical ou naturel), leur réversibilité et leur efficacité pratique (mesurée par l’indice de Pearl).",
+      "sous_sections": [
         {
-          "type": "REGLE",
-          "titre": "Definition de la contraception",
-          "contenu": "La contraception designe l'ensemble des methodes, procedes ou dispositifs utilises de maniere reversible ou irreversible pour empecher qu'un rapport sexuel n'aboutisse a une fecondite."
+          "lettre": "A",
+          "titre": "Méthodes mécaniques (barrières) et dispositif intra-utérin (DIU)",
+          "paragraphes": [
+            "- **Préservatif masculin et préservatif féminin** : étuis en latex ou polyuréthane retenant le sperme et empêchant la rencontre des gamètes. Ce sont les **seules méthodes assurant une double protection** (contraception + prévention des IST et du VIH).",
+            "- **Dispositif Intra-Utérin (DIU ou stérilet)** : petit objet en forme de T placé dans l’utérus pour 3 à 10 ans. Le **DIU au cuivre** libère des ions $\\text{Cu}^{2+}$ spermicides et provoque une réaction inflammatoire locale empêchant la nidation ; le **DIU hormonal** libère un progestatif qui épaissit la glaire cervicale et atrophie l’endomètre."
+          ]
         },
         {
-          "type": "ATTENTION",
-          "titre": "Confusion frequente",
-          "contenu": "Il ne faut pas confondre contraception et prevention des IST. Seul le preservatif (masculin ou feminin) constitue une barriere physique capable de reduire significativement le risque de transmission des agents pathogenes sexuellement transmissibles."
+          "lettre": "B",
+          "titre": "Méthodes hormonales, chirurgicales et naturelles",
+          "paragraphes": [
+            "- **Méthodes hormonales réversibles** : pilules œstroprogestatives ou microprogestatives, **implant sous-cutané** (bâtonnet placé sous la peau du bras pour 3 ans), **injections trimestrielles** de progestatif (très utilisées dans les postes de santé au Sénégal). Très efficaces (> 99 % en usage correct), elles ne protègent pas contre les IST.",
+            "- **Méthodes chirurgicales (définitives)** : **ligature des trompes** chez la femme et **vasectomie** (section des canaux déférents) chez l’homme. Elles empêchent définitivement la rencontre des gamètes sans modifier les hormones sexuelles.",
+            "- **Méthodes naturelles (abstinence périodique, température, retrait)** : reposent sur l’estimation de la période féconde. Leur taux d’échec est élevé (15 à 25 %) en raison de l’irrégularité fréquente des cycles et de la survie de 3 à 5 jours des spermatozoïdes."
+          ]
         }
       ],
-      "formules": []
-    },
-    {
-      "titre": "2. Mode d'action de la pilule oestroprogestative et des contraceptifs hormonaux",
-      "explication_complete": [
-        "La pilule oestroprogestative combine un oestrogène de synthese (l'ethinylestradiol) et un progestatif. Son efficacite repose sur une triple action pharmacologique simulant un etat hormonal semblable a celui de la grossesse.",
-        "Premièrement, l'apport continu ou sÃ©quentiel de ces hormones exerce un puissant rétrocontrôle negatif sur le complexe hypothalamo-hypophysaire. Il en resulte une inhibition de la secretion pulsatile de la GnRH, ainsi qu'une suppression des secretons de FSH et de LH. L'absence du pic de LH au milieu du cycle ovarien empeche l'expulsion de l'ovocyte II : c'est l'inhibition de l'ovulation.",
-        "Deuxièmement, le progestatif modifie la nature de la glaire cervicale au niveau du col de l'uterus, la rendant visqueuse, epaisse et imperméable au franchissement par les spermatozoïdes (effet anti-glaire). Troisièmement, la muqueuse uterine (l'endometre) subit des modifications histologiques défavorables a la nidation d'un eventuel embryon."
-      ],
-      "encadres": [
+      "encadres_svt": [
         {
-          "type": "REGLE",
-          "titre": "Blocage du pic de LH",
-          "contenu": "L'administration exogene d'oestroprogestatifs maintient un taux plasmatique d'hormones ovariennes constant et eleve qui bloque par retrocontrôle negatif l'hypophyse anterieure. Le pic de LH preovulatoire ne peut donc pas se produire."
-        },
-        {
-          "type": "EXEMPLE_RESOLU",
-          "titre": "Analyse d'une courbe de secretion hormonale sous pilule",
-          "contenu": "En observant le profil des concentrations sanguines de LH et de FSH chez une femme sous pilule oestroprogestative, on constate l'absence totale de pics cycliques. Les taux bas et stables temoignent de la mise au repos de l'axe gonadotrope."
+          "type": "definition",
+          "titre": "INDICE DE PEARL",
+          "contenu": "Nombre de grossesses observées sur 100 femmes utilisant une méthode contraceptive donnée pendant 1 an. Plus l’indice de Pearl est proche de 0, plus la méthode est efficace (ex. implant < 0,1 % ; pilule parfaite 0,3 % ; méthodes naturelles 15–25 %)."
         }
-      ],
-      "formules": [
-        "\\text{Hypothalamus} \\xrightarrow{--} \\text{GnRH} \\downarrow",
-        "\\text{Hypophyse} \\xrightarrow{--} \\text{FSH} \\downarrow \\text{ et } \\text{LH} \\downarrow \\implies \\text{Pas de pic ovulatoire}"
       ]
     },
     {
-      "titre": "3. Contraception preventive versus contragestion",
-      "explication_complete": [
-        "Il est fondamental sur le plan biologique de differencier la contraception preventive de la contragestion. La contraception preventive intervient en amont de la fecondite en bloquant l'ovulation, en empechant la rencontre des gamètes ou en bloquant la fecondite.",
-        "La contragestion, quant a elle, englobe les methodes agissant apres la fecondite mais avant l'implantation reussie de l'embryon dans la paroi uterine (nidation). La pilule du lendemain (ou contraception d'urgence hormonale a base de levonorgestrel ou d'acétate d'ulipristal) illustre parfaitement ce concept : elle retarde ou inhibe l'ovulation si elle survient avant le pic, mais peut egalement perturber le transport tubaire ou modifier l'endometre pour empecher la nidation.",
-        "Les dispositifs intra-uterins (DIU ou stérilets), qu'ils soient au cuivre ou hormonal, possedent egalement une double action contraceptive et contragestive locale par la reaction inflammatoire sterile qu'ils provoquent dans la cavite uterine."
+      "chiffre": "II",
+      "titre": "Mode d’action de la pilule œstroprogestative combinée",
+      "chapeau": "La pilule combinée (prise 21 jours suivis de 7 jours d’arrêt ou de comprimés placebo) exploite directement le mécanisme du rétrocontrôle négatif sur l’axe hypothalamo-hypophysaire.",
+      "schema_ids": [
+        "svt-26-pilule-action"
       ],
-      "encadres": [
+      "sous_sections": [
         {
-          "type": "METHODE",
-          "titre": "Protocole d'utilisation de la contraception d'urgence",
-          "contenu": "La prise de la contraception d'urgence doit s'effectuer le plus tot possible apres un rapport sexuel non protege ou mal protege, idealement dans les 72 heures (levonorgestrel) ou 120 heures (acetate d'ulipristal) pour garantir son efficacite maximale."
+          "lettre": "A",
+          "titre": "Un triple verrou physiologique",
+          "paragraphes": [
+            "1. **Verrou hypothalamo-hypophysaire (principal)** : l’apport quotidien d’œstrogènes et de progestatif de synthèse maintient un **rétrocontrôle négatif permanent** sur l’hypothalamus et l’antéhypophyse. Les taux de FSH et de LH restent bas et plats : **aucun pic de LH ne se produit**, les follicules ne mûrissent pas et **l’ovulation est bloquée**.",
+            "2. **Verrou cervical** : le progestatif rend la **glaire cervicale** épaisse, rare et à maillage serré, empêchant l’ascension des spermatozoïdes.",
+            "3. **Verrou utérin** : l’**endomètre** reste fin et peu vascularisé, impropre à la nidation d’un éventuel embryon."
+          ]
+        },
+        {
+          "lettre": "B",
+          "titre": "Origine des « fausses règles » (hémorragies de privation)",
+          "paragraphes": [
+            "Durant les 7 jours d’arrêt entre deux plaquettes, la chute artificielle des hormones de synthèse déclenche la desquamation de la fine muqueuse utérine : ce sont des **hémorragies de privation**, et non de vraies menstruations (puisqu’il n’y a eu ni ovulation ni corps jaune)."
+          ]
         }
       ],
-      "formules": []
+      "encadres_svt": [
+        {
+          "type": "synthese",
+          "titre": "EFFET D’UN OUBLI DE PILULE",
+          "contenu": "Un oubli supérieur à 12 heures lève temporairement le rétrocontrôle négatif : la FSH peut remonter, relancer la maturation d’un follicule et déclencher une ovulation imprévue. D’où la nécessité d’une prise régulière à heure fixe ou d’une contraception d’urgence en cas de rapport à risque."
+        }
+      ]
+    },
+    {
+      "chiffre": "III",
+      "titre": "Contraception d’urgence, contragestion et santé sexuelle",
+      "chapeau": "Il convient de distinguer la contraception préventive régulière des méthodes de rattrapage post-coïtales et de la contragestion.",
+      "sous_sections": [
+        {
+          "lettre": "A",
+          "titre": "Contraception d’urgence et contragestion",
+          "paragraphes": [
+            "- **Contraception d’urgence (« pilule du lendemain », lévonorgestrel ou ulipristal)** : à prendre le plus tôt possible après un rapport non protégé ou un accident de préservatif (dans les 72 h à 120 h). Elle retarde ou bloque le pic de LH et donc l’ovulation. Elle est inefficace si la grossesse est déjà installée et ne doit pas remplacer une contraception régulière.",
+            "- **Contragestion** : méthode agissant **après** la fécondation pour empêcher la nidation (effet secondaire du DIU au cuivre) ou interrompre une grossesse débutante par blocage des récepteurs à la progestérone (mifépristone / RU 486)."
+          ]
+        }
+      ],
+      "encadres_svt": [
+        {
+          "type": "attention",
+          "titre": "DOUBLE PROTECTION ET SANTÉ DE LA REPRODUCTION AU SÉNÉGAL",
+          "contenu": "Seul le préservatif protège contre le VIH, l’hépatite B, la syphilis, la gonococcie et *Chlamydia*. Dans le cadre de la planification familiale au Sénégal (centres de santé et postes de santé), les méthodes de longue durée (implant, DIU, injectables) accompagnées du préservatif en cas de risque d’IST constituent la stratégie la plus sûre pour espacer les naissances."
+        }
+      ]
+    }
+  ],
+  "conclusion": "La contraception illustre l’application directe des connaissances sur le cycle sexuel et l’axe hypothalamo-hypophysaire. Qu’elle soit mécanique, hormonale ou chirurgicale, chaque méthode cible un verrou précis de la reproduction, seul le préservatif offrant une protection contre les IST. Après avoir achevé l’étude de la reproduction humaine, nous abordons celle des plantes à fleurs ou Spermaphytes (Leçon 27).",
+  "vocabulaire": [
+    {
+      "mot": "Contraception",
+      "sens": "Ensemble des méthodes visant à empêcher la fécondation lors de rapports sexuels."
+    },
+    {
+      "mot": "Contragestion",
+      "sens": "Méthode agissant après la fécondation pour empêcher la nidation ou le maintien de l’embryon."
+    },
+    {
+      "mot": "Hémorragie de privation",
+      "sens": "Saignement artificiel provoqué par l’arrêt de 7 jours de la pilule combinée (« fausses règles »)."
+    },
+    {
+      "mot": "DIU (stérilet)",
+      "sens": "Dispositif intra-utérin (au cuivre ou hormonal) assurant une contraception de longue durée."
+    },
+    {
+      "mot": "Vasectomie",
+      "sens": "Méthode chirurgicale masculine consistant à sectionner ou ligaturer les canaux déférents."
     }
   ],
   "exercices": [
     {
       "numero": 1,
-      "type": "Application",
-      "titre": "Modes d'action des differentes classes contraceptives",
-      "enonce": "A Dakar, une infirmiere de sante de la reproduction recoit une jeune femme desireuse d'utiliser une methode contraceptive adaptee. Elle lui presente un tableau reprenant quatre methodes : la pilule oestroprogestative, le preservatif masculin, le DIU au cuivre et la ligature des trompes. Classez ces quatre methodes dans leurs categories respectives et precisez pour chacune le mecanisme principal qui empeche la grossesse.",
-      "corrige_etapes": [
-        "Etape 1 : Identifier la categorie de la pilule oestroprogestative : il s'agit d'une methode hormonale dont le mode d'action principal est l'inhibition de l'ovulation par blocage du pic de LH.",
-        "Etape 2 : Identifier la categorie du preservatif masculin : c'est une methode mecanique (ou barriere) qui s'oppose physiquement a la rencontre des spermatozoïdes et de l'ovocyte II.",
-        "Etape 3 : Identifier le DIU au cuivre : c'est un dispositif intra-uterin mecanique (hormonal ou inerte) qui provoque une reaction locale empechant la fecondite et la nidation.",
-        "Etape 4 : Identifier la ligature des trompes : c'est une methode chirurgicale (sterilisation definitive) qui bloque definitivement le passage des gametes dans les trompes de Fallope."
-      ],
+      "niveau": "Application",
+      "titre": "Classement des méthodes contraceptives",
+      "enonce": "Classez les méthodes suivantes en (a) mécaniques, (b) hormonales, (c) chirurgicales, (d) naturelles : implant sous-cutané, préservatif masculin, ligature des trompes, pilule combinée, méthode des températures, vasectomie, préservatif féminin.",
+      "corrige": "- **Mécaniques** : préservatif masculin, préservatif féminin.\n- **Hormonales** : implant sous-cutané, pilule combinée.\n- **Chirurgicales** : ligature des trompes, vasectomie.\n- **Naturelles** : méthode des températures.",
       "necessite_schema": false
     },
     {
       "numero": 2,
-      "type": "Approfondissement",
-      "titre": "Interpretation d'un profil hormonal sous contraception orale",
-      "enonce": "Dans un laboratoire d'analyses medicales a Saint-Louis, on realise des dosages hormonaux seriques chez deux patientes (Patiente A et Patiente B) au cours d'un cycle menstruel normal de 28 jours. La patiente A presente des concentrations de LH montrant un pic net a J14, alors que la patiente B presente des taux de LH bas, constants et sans aucun pic. Sachant que l'une prend une pilule oestroprogestative et que l'autre a un cycle naturel, attribuez a chaque patiente sa situation et expliquez le mecanisme physiologique en jeu.",
-      "corrige_etapes": [
-        "Etape 1 : Analyser les donnees de la patiente A : la presence du pic de LH a J14 caracterise un cycle menstruel naturel regulier avec ovulation.",
-        "Etape 2 : Analyser les donnees de la patiente B : l'absence de pic de LH et des taux bas permanents traduisent un etat de mise au repos de l'axe gonadotrope lie a l'administration de la pilule oestroprogestative.",
-        "Etape 3 : Conclure en associant la patiente A au cycle naturel et la patiente B a la contraception hormonale orale."
-      ],
-      "necessite_schema": true,
-      "description_schema": "Graphe comparatif montrant d'une part la variation cyclique de la LH avec un pic prononce a J14 (cycle naturel), et d'autre part une courbe plate et horizontale (patiente sous pilule oestroprogestative)."
+      "niveau": "Application",
+      "titre": "Pourquoi les « règles » sous pilule sont-elles artificielles ?",
+      "enonce": "Une jeune femme prenant une pilule œstroprogestative combinée observe des saignements réguliers tous les 28 jours. Expliquez pourquoi il ne s’agit pas de vraies menstruations.",
+      "corrige": "Sous pilule combinée, l’ovulation est bloquée : il n’y a donc ni follicule mûr ni corps jaune. Les saignements qui surviennent durant les 7 jours d’arrêt sont des **hémorragies de privation** dues à la chute brutale des hormones de synthèse de la pilule.",
+      "necessite_schema": false
     },
     {
       "numero": 3,
-      "type": "Sujet_Examen",
-      "titre": "Analyse d'experiences sur le controle de l'ovulation",
-      "enonce": "Afin de comprendre le mecanisme de la pilule contraceptive, des experiences sont realisees sur des rates puberes. Chez un lot temoin, l'ablation des ovaires provoque une elevation immediate des taux plasmatiques de FSH et de LH. Chez un lot traite par injection quotidienne d'oestradiol et de progesterone de synthese, les taux plasmatiques de FSH et de LH restent tres bas et l'ovulation est supprimee. Interpretez ces resultats et deduisez-en le mecanisme d'action de la pilule chez la femme.",
-      "corrige_etapes": [
-        "Etape 1 : Analyser le lot temoin ovariectomise : la chute des hormones ovariennes supprime le retrocontrôle negatif sur l'hypophyse, entrainant une augmentation des gonadostimulines (FSH et LH).",
-        "Etape 2 : Analyser le lot traite : l'apport d'hormones de synthese simule un retrocontrôle negatif permanent et puissant, ce qui bloque la secretion de FSH et de LH.",
-        "Etape 3 : Deduire le mecanisme chez la femme : la pilule oestroprogestative reproduit cet etat en bloquant la production des hormones hypophysaires necessaires au declenchement de l'ovulation."
-      ],
+      "niveau": "Approfondissement",
+      "titre": "Vasectomie et caractères sexuels secondaires",
+      "enonce": "Un homme ayant subi une vasectomie (ligature des canaux déférents) conserve-t-il une production normale de testostérone, sa libido et ses caractères sexuels secondaires ? Justifiez anatomiquement.",
+      "corrige": "Oui, totalement. La vasectomie bloque uniquement le passage des spermatozoïdes dans les voies génitales (voie exocrine). Les **cellules de Leydig** des testicules restent intactes et continuent de libérer la **testostérone** directement dans le sang (voie endocrine).",
       "necessite_schema": false
     },
     {
       "numero": 4,
-      "type": "Application",
-      "titre": "Calculs de couts et choix strategiques de prevention au Senegal",
-      "enonce": "Dans le cadre d'un programme de sante communautaire a Thies, une structure sanitaire evalue l'impact economique de deux methodes de prevention : le paquet de 10 preservatifs coute 500 FCFA, tandis qu'une plaquette de pilules oestroprogestatives coute 300 FCFA par mois. Calculez la depense annuelle pour chaque methode sachant qu'un couple utilise en moyenne 3 boites de preservatifs par mois ou une plaquette de pilule par mois. Discutez de l'interêt sanitaire de coupler l'usage de ces methodes.",
-      "corrige_etapes": [
-        "Etape 1 : Calculer le cout annuel des preservatifs : 3 boites/mois * 12 mois = 36 boites. Coût total = 36 * 500 FCFA = 18 000 FCFA par an.",
-        "Etape 2 : Calculer le cout annuel de la pilule : 1 plaquette/mois * 12 mois = 12 plaquettes. Coût total = 12 * 300 FCFA = 3 600 FCFA par an.",
-        "Etape 3 : Discuter l'interêt sanitaire : la pilule assure une excellente protection contraceptive mais n'offre aucune protection contre les IST. Le preservatif offre une double protection (contraception et IST). Le couplage (strategie du double protection) est donc la solution ideale sur le plan de la sante publique."
-      ],
+      "niveau": "Approfondissement",
+      "titre": "Comparaison pilule combinée vs pilule microprogestative",
+      "enonce": "Certaines pilules microprogestatives ne bloquent pas systématiquement l’ovulation, pourtant elles assurent une contraception efficace si elles sont prises à heure fixe. Expliquez sur quels deux autres verrous elles agissent principalement.",
+      "corrige": "Elles agissent principalement en **épaississant la glaire cervicale** (qui devient imperméable aux spermatozoïdes) et en **atrophiant l’endomètre** (rendant la nidation impossible). Comme cet effet sur la glaire dure environ 24 h, un retard de plus de 3 h peut compromettre la protection.",
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "niveau": "Sujet_Examen",
+      "titre": "Type BAC S2 — Comparaison des dosages hormonaux avec et sans pilule",
+      "enonce": "On compare chez une même femme les dosages sanguins de LH, FSH, œstradiol et progestérone au cours d’un cycle témoin (sans pilule) puis d’un cycle sous pilule œstroprogestative combinée :\n- Cycle témoin : pic d’œstradiol à J12, pic de LH (60 UI/L) à J13–J14, progestérone élevée de J15 à J26.\n- Cycle sous pilule : LH et FSH restent constants autour de 4 UI/L, œstradiol et progestérone endogènes restent très bas toute la durée du cycle.\n1. Interprétez la disparition du pic de LH sous pilule.\n2. Déduisez-en l’état des ovaires sous pilule.\n3. Expliquez l’intérêt de la prise quotidienne sans oubli.",
+      "corrige": "1. Les hormones de synthèse de la pilule exercent un **rétrocontrôle négatif permanent** sur le complexe hypothalamo-hypophysaire, maintenant LH et FSH à un taux basal faible et empêchant tout pic de LH.\n2. En l’absence de stimulation par FSH et de pic de LH, les follicules ne mûrissent pas, **il n’y a pas d’ovulation** et aucun corps jaune ne se forme (d’où l’absence de progestérone endogène) : l’ovaire est au repos.\n3. Un oubli lève le rétrocontrôle négatif, autorisant une reprise de FSH/LH et une ovulation imprévue.",
+      "necessite_schema": true
+    },
+    {
+      "numero": 6,
+      "niveau": "Sujet_Examen",
+      "titre": "Type BAC S2 — Conseil en santé de la reproduction",
+      "enonce": "Un jeune couple non marié souhaite une protection fiable à la fois contre une grossesse non désirée et contre les IST (dont le VIH). Ils envisagent d’utiliser uniquement la méthode du calendrier (Ogino) ou la pilule.\nÉvaluez ces deux propositions de manière argumentée et proposez la solution scientifiquement adaptée.",
+      "corrige": "- **Méthode du calendrier** : taux d’échec élevé (cycles variables, survie des spermatozoïdes 3–5 jours) et **aucune protection contre les IST**.\n- **Pilule seule** : excellente efficacité contraceptive en prise rigoureuse, mais **aucune protection contre les IST/VIH**.\n- **Solution adaptée** : utilisation systématique du **préservatif** (seule barrière contre les IST et le VIH), éventuellement associée à une contraception hormonale (**double protection**).",
       "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "Quel est le mode d'action principal de la pilule oestroprogestative ?",
+      "question": "Quel est le verrou principal de la pilule œstroprogestative combinée ?",
       "options": [
-        "Detruire les spermatozoïdes dans le vagin",
-        "Bloquer le pic de LH et inhiber l'ovulation",
-        "Provoquer immediatement la menaupause",
-        "Empecher la secretion de progesterone par les surrenales"
-      ],
-      "correctIndex": 1,
-      "explanation": "La pilule oestroprogestative exerce un retrocontrôle negatif sur l'axe hypothalamo-hypophysaire, ce qui empeche le pic de LH indispensable a l'ovulation."
-    },
-    {
-      "question": "Quelle methode contraceptive assure egalement une protection efficace contre les IST ?",
-      "options": [
-        "La pilule oestroprogestative",
-        "L'implant sous-cutane",
-        "Le preservatif masculin",
-        "Le dispositif intra-uterin (stérilet au cuivre)"
-      ],
-      "correctIndex": 2,
-      "explanation": "Le preservatif constitue une barriere physique infranchissable pour les agents pathogenes responsables des infections sexuellement transmissibles."
-    },
-    {
-      "question": "Comment qualifie-t-on une methode chirurgicale de contraception definitive chez l'homme ?",
-      "options": [
-        "La ligature des trompes",
-        "La vasectomie",
-        "La castration chimique",
-        "L'orchidectomie"
-      ],
-      "correctIndex": 1,
-      "explanation": "La vasectomie consiste a sectionner ou ligaturer les canaux deferents, empechant ainsi la presence de spermatozoïdes dans le sperme."
-    },
-    {
-      "question": "Que designe le terme de contragestion ?",
-      "options": [
-        "Une methode agissant avant la fecondite uniquement",
-        "Une methode agissant apres la fecondite mais avant la nidation",
-        "Une methode de sterilisation irreversible",
-        "Un examen medical de depistage des IST"
-      ],
-      "correctIndex": 1,
-      "explanation": "La contragestion regroupe les methodes intervenant entre la fecondite et la nidation (ex: contraception d'urgence, certains DIU)."
-    },
-    {
-      "question": "Quel est l'effet des progestatifs de synthese sur la glaire cervicale ?",
-      "options": [
-        "Ils la rendent fluide et abondante pour faciliter le passage des spermatozoïdes",
-        "Ils la suppriment totalement",
-        "Ils la rendent epaisse et visqueuse, imperméable aux spermatozoïdes",
-        "Ils augmentent son pH de facon drastique"
-      ],
-      "correctIndex": 2,
-      "explanation": "Sous l'effet du progestatif, la glaire cervicale devient hostile au franchissement par les gamètes mâles (effet anti-glaire)."
-    },
-    {
-      "question": "Laquelle de ces propositions constitue une methode naturelle de contraception ?",
-      "options": [
-        "La methode des temperatures ou d'Ogino-Knaus",
-        "Le patch transdermique",
-        "L'anneau vaginal hormonal",
-        "Le diaphragme en silicone"
+        "Blocage du pic de LH (suppression de l’ovulation)",
+        "Destruction de l’utérus",
+        "Blocage des trompes",
+        "Augmentation de la FSH"
       ],
       "correctIndex": 0,
-      "explanation": "Les methodes naturelles reposent sur l'identification de la periode fertile du cycle sans adjonction de produits chimiques ou de dispositifs artificiels."
+      "explanation": "Le rétrocontrôle négatif constant bloque le pic de LH et l’ovulation."
+    },
+    {
+      "question": "Quelle méthode protège à la fois des grossesses et des IST ?",
+      "options": [
+        "Le stérilet",
+        "La pilule",
+        "Le préservatif",
+        "L’implant"
+      ],
+      "correctIndex": 2,
+      "explanation": "Seul le préservatif (masculin ou féminin) protège contre les IST."
+    },
+    {
+      "question": "Comment agit la pilule sur la glaire cervicale ?",
+      "options": [
+        "Elle la rend filante",
+        "Elle l’épaissit pour bloquer les spermatozoïdes",
+        "Elle la supprime",
+        "Elle la rend basique"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le progestatif épaissit le maillage de la glaire cervicale."
+    },
+    {
+      "question": "Que signifie un indice de Pearl égal à 0,3 % ?",
+      "options": [
+        "30 grossesses sur 100 femmes",
+        "0,3 grossesse pour 100 femmes utilisant la méthode pendant 1 an",
+        "0,3 % d’efficacité",
+        "3 % d’échec par mois"
+      ],
+      "correctIndex": 1,
+      "explanation": "L’indice de Pearl mesure le taux d’échec annuel pour 100 femmes."
+    },
+    {
+      "question": "La pilule du lendemain (contraception d’urgence) agit principalement en :",
+      "options": [
+        "Provoquant un avortement au 3e mois",
+        "Retardant ou bloquant l’ovulation avant qu’elle n’ait lieu",
+        "Protégeant contre le VIH",
+        "Remplaçant la pilule quotidienne"
+      ],
+      "correctIndex": 1,
+      "explanation": "Elle bloque ou décale le pic de LH."
+    },
+    {
+      "question": "La vasectomie empêche-t-elle la production de testostérone ?",
+      "options": [
+        "Oui",
+        "Non, la sécrétion hormonale des cellules de Leydig reste intacte",
+        "Uniquement pendant 1 an",
+        "Elle augmente la FSH"
+      ],
+      "correctIndex": 1,
+      "explanation": "La testostérone passe dans le sang, pas par les canaux déférents."
+    },
+    {
+      "question": "Quelle est la différence entre un DIU au cuivre et un DIU hormonal ?",
+      "options": [
+        "Le DIU au cuivre libère des ions Cu²⁺ spermicides ; le DIU hormonal libère un progestatif",
+        "Ils s’avalent par la bouche",
+        "Le DIU protège contre le VIH",
+        "Aucun ne se place dans l’utérus"
+      ],
+      "correctIndex": 0,
+      "explanation": "Tous deux sont placés dans l’utérus pour plusieurs années."
+    },
+    {
+      "question": "Pourquoi les méthodes naturelles (calendrier, retrait) ont-elles un taux d’échec élevé ?",
+      "options": [
+        "Elles détruisent l’endomètre",
+        "Date d’ovulation variable et survie des spermatozoïdes 3 à 5 jours",
+        "Elles bloquent la LH",
+        "Elles sont chirurgicales"
+      ],
+      "correctIndex": 1,
+      "explanation": "La période féconde est difficile à prévoir avec certitude."
+    },
+    {
+      "question": "Comment appelle-t-on les saignements lors des 7 jours d’arrêt de la pilule combinée ?",
+      "options": [
+        "Des ovulations",
+        "Des hémorragies de privation",
+        "Des nidations",
+        "Des délivrances"
+      ],
+      "correctIndex": 1,
+      "explanation": "Ce sont des saignements artificiels dus à la chute des hormones de synthèse."
+    },
+    {
+      "question": "Le RU 486 (mifépristone) est une méthode de :",
+      "options": [
+        "Contraception mécanique",
+        "Contragestion (antagoniste de la progestérone)",
+        "Vaccination",
+        "Méthode naturelle"
+      ],
+      "correctIndex": 1,
+      "explanation": "Il agit après la fécondation en bloquant les récepteurs à la progestérone."
+    },
+    {
+      "question": "Quelle est la durée d’efficacité typique d’un implant contraceptif sous-cutané ?",
+      "options": [
+        "72 heures",
+        "1 mois",
+        "3 ans",
+        "20 ans"
+      ],
+      "correctIndex": 2,
+      "explanation": "L’implant libère un progestatif en continu pendant 3 ans."
+    },
+    {
+      "question": "Quel effet a la pilule combinée sur les taux sanguins de LH et FSH ?",
+      "options": [
+        "Ils augmentent fortement",
+        "Ils restent bas et constants, sans pic",
+        "Ils doublent à J14",
+        "Seule la FSH augmente"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le rétrocontrôle négatif supprime les pics gonadotropes."
     }
   ],
   "fiche_memo": [
-    "La contraception regroupe les methodes visant a empecher la fecondite de maniere reversible ou irreversible.",
-    "Les categories principales sont : mecaniques (barriere), hormonales, chirurgicales (sterilisation) et naturelles.",
-    "La pilule oestroprogestative bloque l'ovulation en inhibant la secretion pulsatile de GnRH et le pic de LH.",
-    "Le preservatif est la seule methode contraceptive assurant une protection efficace contre les IST.",
-    "La contragestion intervient apres la fecondite et avant la nidation (ex: contraception d'urgence).",
-    "L'efficacite d'une methode contraceptive se mesure par l'indice de Pearl (nombre de grossesses pour 100 femmes par an)."
+    "Contraception = empêche la fécondation ; Contragestion = agit après la fécondation (nidation/gestation).",
+    "Pilule œstroprogestative combinée = 3 verrous : (1) RC négatif constant → pas de pic de LH → pas d’ovulation ; (2) glaire épaisse ; (3) endomètre atrophié.",
+    "Préservatif (masculin/féminin) = SEULE méthode assurant la double protection (grossesses + IST/VIH).",
+    "Méthodes longue durée très efficaces : implant (3 ans), DIU cuivre ou hormonal (3–10 ans), injectables (3 mois). Chirurgicales (définitives) : ligature des trompes, vasectomie."
   ],
   "lexique": [
     {
-      "terme": "Contraception",
-      "definition": "Ensemble des methodes destinees a empecher qu'un rapport sexuel ne feconde un ovocyte."
+      "terme": "Progestatif de synthèse",
+      "definition": "Molécule artificielle mimant l’action de la progestérone dans les contraceptifs hormonaux."
     },
     {
-      "terme": "Contragestion",
-      "definition": "Ensemble des methodes agissant apres la fecondite et avant la nidation de l'embryon."
+      "terme": "Double protection",
+      "definition": "Association d’une méthode contraceptive efficace et du préservatif pour éviter grossesses et IST."
     },
     {
-      "terme": "Pic de LH",
-      "definition": "Decharge brutale de l'hormone luteinisante par l'hypophyse anterieure declenchant l'ovulation."
+      "terme": "Ligature des trompes",
+      "definition": "Intervention chirurgicale définitive obturant les trompes de Fallope."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Pilule",
+      "front": "Quels sont les 3 verrous de la pilule œstroprogestative ?",
+      "back": "1) Blocage du pic de LH (pas d’ovulation) ; 2) Glaire cervicale épaisse ; 3) Endomètre atrophié."
     },
     {
-      "terme": "Glaire cervicale",
-      "definition": "Secretions du col de l'uterus dont la consistance varie sous l'influence hormonale."
+      "tag": "IST",
+      "front": "Quelle est la seule méthode contraceptive qui protège contre le VIH ?",
+      "back": "Le préservatif (masculin ou féminin)."
     },
     {
-      "terme": "Vasectomie",
-      "definition": "Methode de sterilisation masculine consistant a sectionner les canaux deferents."
+      "tag": "Distinction",
+      "front": "Différence entre contraception et contragestion ?",
+      "back": "La contraception empêche la fécondation ; la contragestion empêche la nidation ou le maintien de la grossesse."
     },
     {
-      "terme": "Indice de Pearl",
-      "definition": "Indice statistique mesurant l'efficacite d'une methode contraceptive."
+      "tag": "Règles",
+      "front": "Pourquoi parle-t-on de « fausses règles » sous pilule combinée ?",
+      "back": "Il n’y a pas eu d’ovulation ; ce sont des hémorragies de privation lors des 7 jours d’arrêt."
+    },
+    {
+      "tag": "Urgence",
+      "front": "Comment agit la contraception d’urgence (pilule du lendemain) ?",
+      "back": "Elle retarde ou bloque le pic de LH pour empêcher l’ovulation (à prendre dans les 72–120 h)."
+    },
+    {
+      "tag": "Chirurgie",
+      "front": "La vasectomie modifie-t-elle la testostérone ?",
+      "back": "Non, elle bloque uniquement le trajet des spermatozoïdes ; les cellules de Leydig continuent de sécréter dans le sang."
     }
   ],
   "metadata_future": {
     "wolof_pret": false
-  },
-  "partie": "Programme officiel",
-  "resume_court": "Etude approfondie des methodes contraceptives (mecaniques, hormonales, chirurgicales et naturelles), de leurs modes d'action physiologiques et de la distinction entre contraception et contragestion."
+  }
 }

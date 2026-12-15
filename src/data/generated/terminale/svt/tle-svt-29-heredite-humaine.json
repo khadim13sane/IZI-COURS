@@ -1,237 +1,439 @@
 {
   "id": "tle-svt-29-heredite-humaine",
+  "template": "svt_manuel",
   "niveau": "terminale",
   "serie": "L2, S1, S2",
   "matiere": "svt",
+  "partie": "Partie IV — Reproduction des Mammifères et Génétique",
   "numero_chapitre": 29,
   "titre_chapitre": "Hérédité chez l’espèce humaine",
+  "resume_court": "Analyse des arbres généalogiques (pedigrees) : détermination de la dominance ou récessivité d’un allèle morbide, distinction entre transmission autosomique et gonosomale (liée à X ou Y), études d’exemples majeurs (drépanocytose, albinisme, hémophilie, daltonisme, maladie de Huntington) et calcul de risque en conseil génétique et diagnostic prénatal.",
+  "accroche": "Chez l’Homme, impossible de réaliser des croisements expérimentaux : les généticiens mènent l’enquête à partir des arbres généalogiques familiaux et de l’analyse de l’ADN. Ces outils permettent aujourd’hui d’évaluer le risque de transmission de maladies comme la drépanocytose et d’accompagner les familles en conseil génétique.",
   "duree_heures": 4,
   "objectifs_pedagogiques": [
-    "Determiner sur un arbre genealogique si un allele morbide est recessif ou dominant.",
-    "Distinguer une transmission autosomique d'une transmission liee au chromosome X ou Y.",
-    "Calculer la probabilite qu'un couple ait un enfant atteint dans le cadre du conseil genetique."
+    "Lire et interpréter les symboles conventionnels d’un arbre généalogique (pedigree).",
+    "Déterminer de façon rigoureuse si l’allèle responsable d’une maladie héréditaire est récessif ou dominant.",
+    "Distinguer une transmission autosomique d’une transmission liée aux chromosomes sexuels (X ou Y) en réfutant méthodiquement les hypothèses impossibles.",
+    "Calculer la probabilité qu’un couple ait un enfant atteint dans le cadre du conseil génétique (ex. drépanocytose, hémophilie) et citer les techniques de diagnostic prénatal."
   ],
   "prerequis": [
-    "Notions de base de la genetique mendelienne et des lois de la segregation.",
-    "Structure des chromosomes et caryotype humain normal et anormal.",
-    "Notions de phenotype, de genotype, d'allele dominant et d'allele recessif."
+    "Lois statistiques de la génétique mendélienne et hérédité liée au sexe (Leçon 28).",
+    "Caryotype humain ($2n = 46$ : 22 paires d’autosomes + XX ou XY) et méiose."
+  ],
+  "introduction": [
+    "L’étude de la génétique humaine se heurte à des contraintes particulières : faible nombre d’enfants par famille, longue durée entre générations et impossibilité éthique de pratiquer des croisements dirigés. Les généticiens utilisent donc des **arbres généalogiques** (ou **pedigrees**) reconstituant l’apparition d’un caractère ou d’une maladie sur plusieurs générations.",
+    "Grâce à une démarche déductive rigoureuse (par élimination d’hypothèses), complétée par l’électrophorèse de l’ADN (Southern blot / PCR) et le caryotype, il est possible d’identifier le mode de transmission d’une affection héréditaire et de calculer le risque pour la descendance (**conseil génétique**)."
+  ],
+  "problematique": "Comment déduire d’un arbre généalogique le mode de transmission d’une maladie héréditaire humaine et évaluer le risque pour un couple d’avoir un enfant atteint ?",
+  "schemas": [
+    {
+      "id": "svt-29-pedigree-types",
+      "titre": "Lecture d’un arbre généalogique (pedigree) : exemple de transmission autosomique récessive",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 760 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Arbre généalogique autosomique récessif\">\n  <rect width=\"760\" height=\"330\" fill=\"#ffffff\"/>\n  <text x=\"380\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e3a5f\">Analyse d’un arbre généalogique type (ex. drépanocytose — autosomique récessive)</text>\n\n  <!-- Generation labels -->\n  <text x=\"42\" y=\"88\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#9a6b24\">I</text>\n  <text x=\"42\" y=\"172\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#9a6b24\">II</text>\n  <text x=\"42\" y=\"258\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#9a6b24\">III</text>\n\n  <!-- Gen I: I1 (male sain) x I2 (femme saine) -->\n  <rect x=\"148\" y=\"68\" width=\"28\" height=\"28\" fill=\"#ffffff\" stroke=\"#1e3a5f\" stroke-width=\"2\"/>\n  <text x=\"162\" y=\"60\" text-anchor=\"middle\" font-size=\"10\" fill=\"#334155\">I1</text>\n  <text x=\"162\" y=\"110\" text-anchor=\"middle\" class=\"svt-label-text\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1d4ed8\">A//S</text>\n\n  <line x1=\"176\" y1=\"82\" x2=\"254\" y2=\"82\" stroke=\"#1e3a5f\" stroke-width=\"1.8\"/>\n\n  <circle cx=\"268\" cy=\"82\" r=\"14\" fill=\"#ffffff\" stroke=\"#1e3a5f\" stroke-width=\"2\"/>\n  <text x=\"268\" y=\"60\" text-anchor=\"middle\" font-size=\"10\" fill=\"#334155\">I2</text>\n  <text x=\"268\" y=\"110\" text-anchor=\"middle\" class=\"svt-label-text\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1d4ed8\">A//S</text>\n\n  <!-- Descent I -> II -->\n  <line x1=\"215\" y1=\"82\" x2=\"215\" y2=\"132\" stroke=\"#1e3a5f\" stroke-width=\"1.8\"/>\n  <line x1=\"126\" y1=\"132\" x2=\"306\" y2=\"132\" stroke=\"#1e3a5f\" stroke-width=\"1.8\"/>\n  <line x1=\"126\" y1=\"132\" x2=\"126\" y2=\"154\" stroke=\"#1e3a5f\" stroke-width=\"1.8\"/>\n  <line x1=\"215\" y1=\"132\" x2=\"215\" y2=\"154\" stroke=\"#1e3a5f\" stroke-width=\"1.8\"/>\n  <line x1=\"306\" y1=\"132\" x2=\"306\" y2=\"154\" stroke=\"#1e3a5f\" stroke-width=\"1.8\"/>\n\n  <!-- II1: fille malade (preuve autosomique recessif!) -->\n  <circle cx=\"126\" cy=\"168\" r=\"14\" fill=\"#1e3a5f\" stroke=\"#1e3a5f\" stroke-width=\"2\"/>\n  <text x=\"100\" y=\"172\" font-size=\"10\" fill=\"#334155\">II1</text>\n  <text x=\"126\" y=\"196\" text-anchor=\"middle\" class=\"svt-label-text\" font-size=\"9.5\" font-weight=\"700\" fill=\"#b91c1c\">S//S</text>\n\n  <!-- II2: garcon sain -->\n  <rect x=\"201\" y=\"154\" width=\"28\" height=\"28\" fill=\"#ffffff\" stroke=\"#1e3a5f\" stroke-width=\"2\"/>\n  <text x=\"215\" y=\"196\" text-anchor=\"middle\" font-size=\"10\" fill=\"#334155\">II2</text>\n\n  <!-- II3: garcon sain qui epouse II4 (femme saine porteuse) -->\n  <rect x=\"292\" y=\"154\" width=\"28\" height=\"28\" fill=\"#ffffff\" stroke=\"#1e3a5f\" stroke-width=\"2\"/>\n  <text x=\"306\" y=\"196\" text-anchor=\"middle\" class=\"svt-label-text\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1d4ed8\">A//S</text>\n  <line x1=\"320\" y1=\"168\" x2=\"386\" y2=\"168\" stroke=\"#1e3a5f\" stroke-width=\"1.8\"/>\n  <circle cx=\"400\" cy=\"168\" r=\"14\" fill=\"#ffffff\" stroke=\"#1e3a5f\" stroke-width=\"2\"/>\n  <text x=\"400\" y=\"196\" text-anchor=\"middle\" class=\"svt-label-text\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1d4ed8\">A//S</text>\n\n  <!-- Descent II3 x II4 -> III1 (garcon malade) & III2 (foetus ?) -->\n  <line x1=\"353\" y1=\"168\" x2=\"353\" y2=\"216\" stroke=\"#1e3a5f\" stroke-width=\"1.8\"/>\n  <line x1=\"312\" y1=\"216\" x2=\"396\" y2=\"216\" stroke=\"#1e3a5f\" stroke-width=\"1.8\"/>\n  <line x1=\"312\" y1=\"216\" x2=\"312\" y2=\"238\" stroke=\"#1e3a5f\" stroke-width=\"1.8\"/>\n  <line x1=\"396\" y1=\"216\" x2=\"396\" y2=\"238\" stroke=\"#1e3a5f\" stroke-width=\"1.8\"/>\n\n  <rect x=\"298\" y=\"238\" width=\"28\" height=\"28\" fill=\"#1e3a5f\" stroke=\"#1e3a5f\" stroke-width=\"2\"/>\n  <text x=\"312\" y=\"282\" text-anchor=\"middle\" class=\"svt-label-text\" font-size=\"9.5\" font-weight=\"700\" fill=\"#b91c1c\">III1 (S//S)</text>\n\n  <!-- Foetus losange -->\n  <polygon points=\"396,238 410,252 396,266 382,252\" fill=\"#fef3c7\" stroke=\"#b45309\" stroke-width=\"2\"/>\n  <text x=\"396\" y=\"256\" text-anchor=\"middle\" font-size=\"11\" font-weight=\"700\" fill=\"#92400e\">?</text>\n  <text x=\"396\" y=\"282\" text-anchor=\"middle\" class=\"svt-label-text\" font-size=\"9.5\" font-weight=\"700\" fill=\"#92400e\">III2 (risque 1/4)</text>\n\n  <!-- Right panel: Clés de lecture & Convention -->\n  <rect x=\"466\" y=\"46\" width=\"272\" height=\"256\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\"/>\n  <text x=\"602\" y=\"68\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e3a5f\">Clés de démonstration au BAC</text>\n\n  <circle cx=\"486\" cy=\"96\" r=\"9.5\" fill=\"#1e3a5f\"/><text x=\"486\" y=\"100\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"700\" fill=\"#fff\">1</text>\n  <text x=\"502\" y=\"94\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e293b\">Récessivité prouvée :</text>\n  <text x=\"502\" y=\"108\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9\" fill=\"#475569\">I1 et I2 sains ont une fille II1 atteinte.</text>\n\n  <circle cx=\"486\" cy=\"140\" r=\"9.5\" fill=\"#b91c1c\"/><text x=\"486\" y=\"144\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"700\" fill=\"#fff\">2</text>\n  <text x=\"502\" y=\"138\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" font-weight=\"700\" fill=\"#991b1b\">Autosome prouvé (non lié à X) :</text>\n  <text x=\"502\" y=\"152\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9\" fill=\"#475569\">Si lié à X, II1 (XˢXˢ) aurait un père I1</text>\n  <text x=\"502\" y=\"164\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9\" fill=\"#475569\">forcément malade (XˢY). Or I1 est sain !</text>\n\n  <circle cx=\"486\" cy=\"196\" r=\"9.5\" fill=\"#0f766e\"/><text x=\"486\" y=\"200\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"700\" fill=\"#fff\">3</text>\n  <text x=\"502\" y=\"194\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" font-weight=\"700\" fill=\"#0f766e\">Conventions :</text>\n  <rect x=\"504\" y=\"204\" width=\"14\" height=\"14\" fill=\"#fff\" stroke=\"#1e3a5f\" stroke-width=\"1.6\"/>\n  <text x=\"524\" y=\"215\" class=\"svt-label-text\" font-size=\"9\" fill=\"#334155\">Homme sain</text>\n  <circle cx=\"614\" cy=\"211\" r=\"7\" fill=\"#fff\" stroke=\"#1e3a5f\" stroke-width=\"1.6\"/>\n  <text x=\"626\" y=\"215\" class=\"svt-label-text\" font-size=\"9\" fill=\"#334155\">Femme saine</text>\n\n  <rect x=\"504\" y=\"226\" width=\"14\" height=\"14\" fill=\"#1e3a5f\"/>\n  <text x=\"524\" y=\"237\" class=\"svt-label-text\" font-size=\"9\" fill=\"#334155\">Homme atteint</text>\n  <circle cx=\"614\" cy=\"233\" r=\"7\" fill=\"#1e3a5f\"/>\n  <text x=\"626\" y=\"237\" class=\"svt-label-text\" font-size=\"9\" fill=\"#334155\">Femme atteinte</text>\n\n  <circle cx=\"486\" cy=\"272\" r=\"9.5\" fill=\"#b45309\"/><text x=\"486\" y=\"276\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"700\" fill=\"#fff\">4</text>\n  <text x=\"502\" y=\"270\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" font-weight=\"700\" fill=\"#92400e\">Conseil génétique :</text>\n  <text x=\"502\" y=\"284\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9\" fill=\"#475569\">Couple A//S × A//S → risque 1/4 (25 %).</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Critère de récessivité : deux parents phénotypiquement sains donnant un enfant atteint"
+        },
+        {
+          "num": 2,
+          "label": "Critère autosomique : fille atteinte née d’un père sain (exclut le chromosome X récessif)"
+        },
+        {
+          "num": 3,
+          "label": "Symboles normalisés d’un arbre généalogique (carré = homme, rond = femme, noir = atteint)"
+        },
+        {
+          "num": 4,
+          "label": "Risque génétique de 1/4 pour chaque grossesse d’un couple de porteurs sains hétérozygotes"
+        }
+      ]
+    }
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Deux parents sains ont un enfant atteint d’une maladie héréditaire. Que peut-on affirmer avec certitude ?",
+      "options": [
+        "L’allèle morbide est dominant",
+        "L’allèle morbide est récessif et les deux parents sont hétérozygotes (porteurs sains)",
+        "La maladie est liée au chromosome Y",
+        "Tous les autres enfants seront malades"
+      ],
+      "correctIndex": 1,
+      "explanation": "L’allèle morbide était masqué chez les deux parents sains : il est donc obligatoirement récessif."
+    },
+    {
+      "question": "Un père sain a une fille atteinte d’une maladie récessive. Quelle hypothèse est immédiatement éliminée ?",
+      "options": [
+        "Transmission autosomique récessive",
+        "Transmission récessive liée au chromosome X",
+        "Transmission récessive",
+        "Portage sain de la mère"
+      ],
+      "correctIndex": 1,
+      "explanation": "Si le gène était récessif lié à X, la fille atteinte ($X^m//X^m$) devrait recevoir un $X^m$ de son père, qui serait donc malade ($X^m//Y$). Or le père est sain."
+    },
+    {
+      "question": "Quel est le mode de transmission de la drépanocytose ?",
+      "options": [
+        "Dominant lié à X",
+        "Autosomique récessif (codominance au niveau moléculaire)",
+        "Lié au chromosome Y",
+        "Autosomique dominant"
+      ],
+      "correctIndex": 1,
+      "explanation": "La drépanocytose est une maladie autosomique récessive (portée par le chromosome 11) : seuls les homozygotes $S//S$ sont malades."
+    }
   ],
   "sections": [
     {
-      "titre": "1. Methode d'analyse d'un arbre genealogique ou pedigree",
-      "explication_complete": [
-        "L'etude de l'heredite chez l'espece humaine ne peut pas faire l'objet de croisements diriges comme chez les organismes modeles. L'geneticien utilise donc l'arbre genealogique, appele aussi pedigree, qui retrace l'historique d'une caracteristique ou d'une affection particuliere au sein d'une ou plusieurs familles sur plusieurs generations.",
-        "L'analyse rigoureuse d'un pedigree repose sur l'application de methodes logiques permettant de repondre a deux questions fondamentales : l'allele responsable du caractere est-il dominant ou recessif ? Le gene supportant cet allele est-il situe sur un autosome ou sur un chromosome sexuel (gonosome) ?",
-        "Pour mener a bien cette analyse, il convient d'observer les caracteristiques de transmission du phenotype affecte d'une generation a l'autre en tenant compte des regles strictes de la transmission hereditaire classique."
+      "chiffre": "I",
+      "titre": "Méthode d’analyse d’un arbre généalogique (pedigree)",
+      "chapeau": "L’analyse d’un pedigree suit toujours un ordre logique strict en deux étapes : d’abord dominance/récessivité, ensuite localisation chromosomique (autosome, X ou Y).",
+      "schema_ids": [
+        "svt-29-pedigree-types"
       ],
-      "encadres": [
+      "sous_sections": [
         {
-          "type": "REGLE",
-          "titre": "Criteres de dominance et de recessivite",
-          "contenu": "Un allele est dit recessif si un individu heterozygote ne manifeste pas le phenotype morbide. Par consequent, deux parents sains (phenotype normal) peuvent avoir un enfant atteint. Un allele est dit dominant si l'heterozygote manifeste le phenotype. Dans ce cas, tout individu atteint possede au moins un parent atteint."
+          "lettre": "A",
+          "titre": "Étape 1 : Déterminer si l’allèle morbide est récessif ou dominant",
+          "paragraphes": [
+            "- **Preuve absolue de récessivité** : **deux parents sains** ont au moins **un enfant malade**. L’allèle morbide était présent chez les parents sans s’exprimer : il est donc **récessif** (et la maladie peut sauter des générations).",
+            "- **Preuve absolue de dominance** : **deux parents malades** ont au moins **un enfant sain** (ou bien tout individu malade a au moins un parent malade, sans saut de génération)."
+          ]
         },
         {
-          "type": "METHODE",
-          "titre": "Demarche pour identifier la localisation chromosomique",
-          "contenu": "1. Rechercher si le caractere saute des generations (indice fort de recessivite). 2. Verifier si les filles atteintes ont necessairement un pere atteint (indice d'une maladie liee au chromosome X dominant) ou si les meres atteintes ont tous leurs fils atteints (X recessif). 3. Verifier si seuls les hommes sont atteints et si le caractere est transmis de pere en fils (indice d'une maladie liee au chromosome Y). 4. En l'absence de biais lie au sexe, privilegier l'hypothese autosomique."
+          "lettre": "B",
+          "titre": "Étape 2 : Déterminer la localisation chromosomique (autosome, X ou Y)",
+          "paragraphes": [
+            "- **Chromosome Y (hérédité holandrique)** : seuls les hommes sont atteints et **tout père malade transmet la maladie à 100 % de ses fils**. Dès qu’une femme est atteinte ou qu’un fils d’homme malade est sain, Y est exclu.",
+            "- **Récessif lié à X** (ex. hémophilie, daltonisme, myopathie de Duchenne) : touche majoritairement les garçons. **Exclusion clé** : si une **fille est malade** alors que son **père est sain**, l’hypothèse X récessif est **impossible** → le gène est **autosomique**.",
+            "- **Dominant lié à X** : tout **père malade** ($X^M//Y$) transmet $X^M$ à **100 % de ses filles** (toutes malades) et $Y$ à ses fils (sains si la mère est saine). **Exclusion clé** : si un père malade a une **fille saine**, X dominant est **impossible** → le gène est **autosomique**."
+          ]
         }
       ],
-      "formules": [
-        "P(A|B) = \\frac{P(A \\cap B)}{P(B)}"
+      "encadres_svt": [
+        {
+          "type": "synthese",
+          "titre": "LES 2 RÈGLES D’OR POUR EXCLURE LE CHROMOSOME X",
+          "contenu": "1) **Maladie récessive** : Fille malade + Père sain → **X exclu** (forcément autosomique). 2) **Maladie dominante** : Père malade + Fille saine → **X exclu** (forcément autosomique)."
+        }
       ]
     },
     {
-      "titre": "2. Distinction entre transmission autosomique et gonosomique",
-      "explication_complete": [
-        "La transmission autosomique concerne les genes portes par les paires de chromosomes non sexuels (les autosomes 1 a 22 chez l'humain). Les frequences d'atteinte des individus sont generalement independantes du sexe, sauf si le caractere presente une penetrance liee au sexe.",
-        "La transmission gonosomique, ou liee au sexe, concerne les genes portes par les chromosomes $X$ ou $Y$. Le chromosome $X$ etant grand et portant de nombreux genes non liees a la sexualite, les anomalies liees a l'chromosome $X$ presentent des profils de transmission particuliers dus a l'hemizygotie chez l'homme ($XY$) et a la compensation de dosage chez la femme ($XX$).",
-        "L'examen statistique de la repartition des phenotypes selon le sexe dans le pedigree est l'outil cle pour trancher entre ces differentes modalites de transmission."
-      ],
-      "encadres": [
+      "chiffre": "II",
+      "titre": "Grands exemples de maladies héréditaires humaines",
+      "chapeau": "Quatre maladies emblématiques reviennent régulièrement aux épreuves du Baccalauréat au Sénégal.",
+      "sous_sections": [
         {
-          "type": "ATTENTION",
-          "titre": "Cas particulier du chromosome Y",
-          "contenu": "Les genes portes exclusivement par le chromosome Y ne se transmettent que de pere en fils. Toutes les filles d'un homme atteint seront indemnes, et tous ses fils seront atteints. Ce mode de transmission, appele holandrique, est extremement rare."
+          "lettre": "A",
+          "titre": "Maladies autosomiques (drépanocytose, albinisme, Huntington)",
+          "paragraphes": [
+            "- **La drépanocytose (anémie falciforme)** : maladie **autosomique récessive** (chromosome 11, mutation du gène de la $\\beta$-globine remplaçant l’acide glutamique par la valine). Les sujets $A//A$ sont sains, les sujets $A//S$ sont porteurs sains (trait drépanocytaire : hémoglobines HbA + HbS visibles à l’électrophorèse), et les sujets $S//S$ souffrent de crises vaso-occlusives et d’anémie hémolytique.",
+            "- **L’albinisme** : maladie autosomique récessive (absence de mélanine).",
+            "- **La chorée de Huntington** : maladie neurodégénérative **autosomique dominante** (se déclarant tardivement vers 40 ans)."
+          ]
         },
         {
-          "type": "EXEMPLE_RESOLU",
-          "titre": "Etude de l'hemophilie A",
-          "contenu": "L'hemophilie A est une maladie de la coagulation due a un deficit en facteur VIII. Elle est determinee par un allele recessif porteur sur le chromosome X ($X^h$). Une femme de genotype $X^H X^h$ est saine mais porteur saine. Un homme de genotype $X^h Y$ est malade. Leurs fils ont 50% de chance d'etre malades et leurs filles 50% d'etre porteuses saines.",
-          "conclusion": "La transmission est gonosomique recessive liee au chromosome X."
+          "lettre": "B",
+          "titre": "Maladies gonosomales liées à X (hémophilie, daltonisme)",
+          "paragraphes": [
+            "- **L’hémophilie** (défaut de coagulation sanguine) et le **daltonisme** (confusion rouge/vert) sont des affections **récessives liées au chromosome X**. Les femmes hétérozygotes ($X^N//X^m$) sont **conductrices** (saines mais transmettent l’allèle $X^m$ à la moitié de leurs fils, qui seront malades $X^m//Y$)."
+          ]
         }
       ],
-      "formules": [
-        "X^H : \\text{allele normal}, \\quad X^h : \\text{allele morbide}"
+      "encadres_svt": [
+        {
+          "type": "attention",
+          "titre": "SANTÉ PUBLIQUE AU SÉNÉGAL : DÉPISTAGE DE LA DRÉPANOCYTOSE",
+          "contenu": "Au Sénégal, environ 10 à 11 % de la population est porteuse saine du trait drépanocytaire ($A//S$). L’**électrophorèse de l’hémoglobine** (examen prénuptial simple) permet aux couples de connaître leur statut avant le mariage : si les deux conjoints sont $A//S$, chaque grossesse présente un risque de **1/4 (25 %)** d’enfant drépanocytaire $S//S$."
+        }
       ]
     },
     {
-      "titre": "3. Application au conseil genetique et calculs de probabilites",
-      "explication_complete": [
-        "Le conseil genetique est une demarche medicale et scientifique destinee a informer les familles sur le risque de transmettre une affection hereditaire grave, telle que la drepanocytose ou l'hemophilie, tres repandues en Afrique de l'Ouest.",
-        "A partir de l'etude d'un arbre genealogique et des tests biologiques complementaires (electrophorese de l'hemoglobine pour la drepanocytose), le geneticien determine les genotypes probables des ascendants et calcule la probabilite mathematique pour un couple donne de donner naissance a un enfant atteint.",
-        "Ces calculs font appel aux lois des probabilites conditionnelles et des evenements independants, constituant un outil fondamental pour la prevention medicale."
-      ],
-      "encadres": [
+      "chiffre": "III",
+      "titre": "Conseil génétique, calcul de risque et diagnostic prénatal",
+      "chapeau": "Le conseil génétique informe les couples à risque sur la probabilité de transmettre une maladie et sur les examens permettant de poser un diagnostic avant la naissance.",
+      "sous_sections": [
         {
-          "type": "METHODE",
-          "titre": "Calcul de probabilite d'un enfant atteint",
-          "contenu": "1. Determiner les genotypes exacts ou probabilistes des parents d'apres le pedigree. 2. Construire un echiquier de croisement (grille de Punnett) pour identifier toutes les combinaisons gametiques possibles. 3. Calculer la probabilite globale en multipliant la probabilite que les parents soient porteurs par la probabilite de transmission de la tare a la descendance."
+          "lettre": "A",
+          "titre": "Calcul de probabilité et outils du diagnostic prénatal",
+          "paragraphes": [
+            "Lorsque le génotype d’un parent sain n’est pas connu avec certitude, on calcule la **probabilité composée** : $P(\\text{enfant atteint}) = P(\\text{parent 1 porteur}) \\times P(\\text{parent 2 porteur}) \\times P(\\text{transmission des 2 allèles morbides})$. Par exemple, le frère sain ($II_2$) d’un enfant malade issu de deux parents $A//S$ a une probabilité de **$2/3$** d’être hétérozygote $A//S$ (car le génotype $S//S$ est exclu par son phénotype sain).",
+            "Les techniques de **diagnostic prénatal** reposent sur le prélèvement de cellules fœtales par **amniocentèse** (liquide amniotique vers 15–17 semaines) ou **biopsie de villosités choriales** (choriocentèse vers 10–12 semaines), suivi d’un **caryotype** (pour les anomalies chromosomiques comme la trisomie 21) ou d’une **analyse de l’ADN** (électrophorèse / sondes moléculaires pour la drépanocytose)."
+          ]
         }
       ],
-      "formules": [
-        "P(\\text{Enfant malade}) = P(\\text{Parent 1 porteur}) \\times P(\\text{Parent 2 porteur}) \\times P(\\text{Transmission de l'allele malade})"
+      "encadres_svt": [
+        {
+          "type": "definition",
+          "titre": "AMNIOCENTÈSE",
+          "contenu": "Prélèvement échoguidé d’une petite quantité de liquide amniotique contenant des cellules fœtales, permettant de réaliser un caryotype ou une analyse génétique de l’ADN fœtal."
+        }
       ]
+    }
+  ],
+  "conclusion": "La génétique humaine combine la logique rigoureuse des arbres généalogiques et la puissance de la biologie moléculaire pour prévenir et diagnostiquer les maladies héréditaires. Ces mêmes outils moléculaires permettent aujourd’hui d’isoler, de modifier et de transférer des gènes d’un organisme à un autre : c’est le domaine des biotechnologies et du génie génétique (Leçon 30).",
+  "vocabulaire": [
+    {
+      "mot": "Pedigree",
+      "sens": "Arbre généalogique représentant la transmission d’un caractère sur plusieurs générations."
+    },
+    {
+      "mot": "Porteur sain (conductrice)",
+      "sens": "Individu hétérozygote sain possédant un allèle morbide récessif qu’il peut transmettre."
+    },
+    {
+      "mot": "Électrophorèse",
+      "sens": "Technique séparant des protéines (ex. HbA/HbS) ou fragments d’ADN selon leur taille et leur charge électrique."
+    },
+    {
+      "mot": "Amniocentèse",
+      "sens": "Prélèvement de liquide amniotique contenant des cellules fœtales pour le diagnostic prénatal."
+    },
+    {
+      "mot": "Conseil génétique",
+      "sens": "Consultation médicale évaluant le risque de transmission d’une maladie héréditaire pour un couple."
     }
   ],
   "exercices": [
     {
       "numero": 1,
-      "type": "Application",
-      "titre": "Analyse d'un pedigree de drepanocytose a Dakar",
-      "enonce": "Dans une famille dakaroise, un couple sain a un enfant atteint de drepanocytose (maladie autosomique recessive due a l'allele $s$, l'allele normal etant $S$). Sachant que les grands-parents des deux cotes ne manifestaient pas la maladie, determinez le genotype des parents et la probabilite pour ce couple d'avoir un second enfant atteint.",
-      "corrige_etapes": [
-        "Etape 1 : La maladie est autosomique recessive. L'enfant atteint a pour genotype $ss$.",
-        "Etape 2 : L'enfant a recu un allele $s$ de son pere et un allele $s$ de sa mere. Les parents etant sains, ils possedent necessairement le genotype $Ss$. Ce sont des porteurs sains.",
-        "Etape 3 : Realisons l'echiquier de croisement pour le couple $Ss \\times Ss$. Les gametes sont $S$ ($1/2$) et $s$ ($1/2$) pour chaque parent.",
-        "Etape 4 : La probabilite d'obtenir un enfant atteint $ss$ est de $1/4$ soit $25\\%$."
-      ],
-      "necessite_schema": false,
-      "description_schema": ""
+      "niveau": "Application",
+      "titre": "Risque pour un couple de porteurs sains de drépanocytose",
+      "enonce": "Un homme et une femme ont tous deux le trait drépanocytaire ($A//S$). Calculez la probabilité que leur prochain enfant soit : (1) drépanocytaire ($S//S$) ; (2) porteur sain ($A//S$) ; (3) non porteur ($A//A$).",
+      "corrige": "Échiquier $A//S \\times A//S$ : (1) **$1/4$ (25 %) $S//S$** (malade) ; (2) **$2/4 = 1/2$ (50 %) $A//S$** (porteur sain) ; (3) **$1/4$ (25 %) $A//A$** (sain non porteur).",
+      "necessite_schema": false
     },
     {
       "numero": 2,
-      "type": "Approfondissement",
-      "titre": "Transmission d'une anomalie liee au chromosome X a Saint-Louis",
-      "enonce": "Un arbre genealogique etabli a Saint-Louis montre une myopathie de Duchenne (maladie recessive liee a l'X). Une femme saine dont le frere est atteint consulte. Quel est le risque pour qu'elle soit porteuse saine et qu'elle transmette la maladie a son futur fils ?",
-      "corrige_etapes": [
-        "Etape 1 : Le frere atteint a pour genotype $X^m Y$. Il a recu son chromosome $X^m$ de sa mere.",
-        "Etape 2 : La mere est donc necessairement porteuse saine de genotype $X^M X^m$.",
-        "Etape 3 : La cliente de la consultation est une femme saine issue de cette mere. Elle a une chance sur deux d'avoir herite du chromosome sain $X^M$ et une chance sur deux d'avoir herite du chromosome morbide $X^m$. Sa probabilite d'etre porteuse est donc de $1/2$.",
-        "Etape 4 : Si elle est porteuse ($X^M X^m$), la probabilite d'avoir un fils atteint ($X^m Y$) avec un homme sain ($X^M Y$) est de $1/2$. Le risque global est donc $1/2 \\times 1/2 = 1/4$ ($25\\%$)."
-      ],
-      "necessite_schema": false,
-      "description_schema": ""
+      "niveau": "Application",
+      "titre": "Transmission de l’hémophilie",
+      "enonce": "Une femme conductrice pour l’hémophilie ($X^H//X^h$) épouse un homme sain ($X^H//Y$).\nCalculez la probabilité qu’un enfant à naître (de sexe inconnu) soit hémophile, puis la probabilité si l’échographie révèle que c’est un garçon.",
+      "corrige": "Croisement $X^H//X^h \\times X^H//Y$ → $1/4\\,X^H//X^H$ (fille saine), $1/4\\,X^H//X^h$ (fille conductrice), $1/4\\,X^H//Y$ (garçon sain), $1/4\\,X^h//Y$ (garçon hémophile).\n- Sexe inconnu : risque = **$1/4$ (25 %)**.\n- Si c’est un garçon : risque = **$1/2$ (50 %)**.",
+      "necessite_schema": false
     },
     {
       "numero": 3,
-      "type": "Sujet_Examen",
-      "titre": "Conseil genetique et evaluation du risque global",
-      "enonce": "Un homme dont la sœur est decedee d'une maladie monogenique rare souhaite savoir s'il est porteur. La maladie est autosomique recessive. Ses parents sont indemnes. Il epouse une femme saine sans antecedents familiaux connus dans sa propre famille. Calculez la probabilite que leur premier enfant soit atteint.",
-      "corrige_etapes": [
-        "Etape 1 : Les parents du consultant sont sains et ont eu un enfant atteint ($aa$), ils sont donc tous deux heterozygotes $Aa$.",
-        "Etape 2 : Le consultant est sain. Parmi les enfants sains d'un couple $Aa \\times Aa$ (qui ont statistiquement $1/4$ de AA, $1/2$ de Aa et $1/4$ de aa), la repartition des survivants sains est de $1/3$ de $AA$ et $2/3$ de $Aa$. La probabilite que le consultant soit porteur $Aa$ est donc de $2/3$.",
-        "Etape 3 : L'epouse est saine sans antecedents. Dans la population generale, la frequence des porteurs pour cette maladie rare estnegligeable, mais posons que le risque est faible ou nul sauf indication contraire. Supposons la femme saine homozygote $AA$.",
-        "Etape 4 : Probabilite de l'enfant atteint = $P(\\text{pere porteur}) \\times P(\\text{mere porteuse}) \\times 1/4 = (2/3) \\times 0 \\times (1/4) = 0$ (si l'epouse n'est pas porteuse)."
-      ],
-      "necessite_schema": false,
-      "description_schema": ""
+      "niveau": "Approfondissement",
+      "titre": "Probabilité d’être hétérozygote (règle du 2/3)",
+      "enonce": "Deux parents sains $I_1$ et $I_2$ ont une fille atteinte d’albinisme (maladie autosomique récessive) et un fils sain $II_2$.\n1. Quelle est la probabilité que $II_2$ soit porteur sain ($A//a$) ?\n2. Si $II_2$ épouse une femme conductrice connue ($A//a$), quel est le risque que leur premier enfant soit albinos ?",
+      "corrige": "1. Les parents sont $A//a \\times A//a$, produisant $1/4\\,A//A$, $2/4\\,A//a$, $1/4\\,a//a$. Comme $II_2$ est sain, $a//a$ est exclu : parmi les 3 cas possibles restants, 2 sont hétérozygotes, soit **$P(II_2 = A//a) = 2/3$**.\n2. Risque pour l’enfant = $P(II_2\\text{ porteur}) \\times P(a\\text{ transmis par }II_2) \\times P(a\\text{ transmis par mère}) = \\frac{2}{3} \\times \\frac{1}{2} \\times \\frac{1}{2} = \\mathbf{\\frac{1}{6}}$ (environ 16,7 %).",
+      "necessite_schema": false
+    },
+    {
+      "numero": 4,
+      "niveau": "Approfondissement",
+      "titre": "Élimination d’hypothèses sur une maladie dominante",
+      "enonce": "Dans une famille, un père atteint d’une maladie héréditaire rare a 3 enfants avec une femme saine : un garçon malade, une fille malade et une fille saine.\nSachant que l’allèle morbide est dominant, déterminez s’il est porté par un autosome ou par le chromosome X.",
+      "corrige": "Si l’allèle dominant était porté par le chromosome **X**, le père malade ($X^M//Y$) transmettrait obligatoirement $X^M$ à **toutes** ses filles, qui seraient toutes malades. Or il a une **fille saine** : l’hypothèse X dominant est réfutée. Le gène est donc **autosomique dominant** (père $M//n$, mère $n//n$).",
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "niveau": "Sujet_Examen",
+      "titre": "Type BAC S2 — Diagnostic prénatal de la drépanocytose par électrophorèse",
+      "enonce": "Un couple sain dont le premier enfant est drépanocytaire ($S//S$) attend un deuxième enfant (fœtus F). On réalise une analyse par électrophorèse de l’ADN du gène de la $\\beta$-globine pour le père, la mère, l’enfant malade et le fœtus :\n- Père : 2 bandes (allèle A et allèle S).\n- Mère : 2 bandes (allèle A et allèle S).\n- Enfant 1 malade : 1 seule bande (allèle S).\n- Fœtus F : 2 bandes (allèle A et allèle S).\n1. Indiquez le génotype de chaque individu.\n2. Le fœtus F sera-t-il atteint de drépanocytose ? Expliquez.\n3. Précisez comment les cellules du fœtus ont pu être obtenues.",
+      "corrige": "1. Père : **$A//S$** ; Mère : **$A//S$** ; Enfant 1 : **$S//S$** ; Fœtus F : **$A//S$**.\n2. Le fœtus F possède un allèle normal A et un allèle muté S : comme l’allèle S est récessif au niveau clinique, le fœtus sera **phénotypiquement sain (porteur sain du trait drépanocytaire)**.\n3. Les cellules fœtales ont été prélevées par **amniocentèse** ou par **biopsie de villosités choriales**.",
+      "necessite_schema": true
+    },
+    {
+      "numero": 6,
+      "niveau": "Sujet_Examen",
+      "titre": "Type BAC S2 — Mariages consanguins et maladies récessives",
+      "enonce": "Expliquez biologiquement pourquoi les mariages consanguins (entre cousins germains) augmentent significativement le risque d’apparition de maladies autosomiques récessives rares dans la descendance.",
+      "corrige": "Un allèle morbide récessif rare présent chez un ancêtre commun (grand-parent) a une forte probabilité d’être hérité simultanément par les deux cousins germains. Leur union accroît fortement la probabilité de réunir deux allèles identiques par descendance chez l’enfant (**homozygotie $m//m$**), faisant apparaître la maladie récessive.",
+      "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "Quel est le mode de transmission d'un caractere lorsque deux parents sains ont un enfant atteint ?",
+      "question": "Dans un pedigree, que représente un carré noir ?",
       "options": [
-        "Autosomique dominant",
-        "Autosomique recessif",
-        "Lie a l'Y",
-        "Lie a l'X dominant"
+        "Une femme saine",
+        "Un homme atteint",
+        "Une femme atteinte",
+        "Un fœtus"
       ],
       "correctIndex": 1,
-      "explanation": "Des parents sains qui ont un enfant atteint portent necessairement l'allele a l'etat heteresygote, ce qui caracterise un allele recessif."
+      "explanation": "Carré = homme, rond = femme, plein/noir = atteint."
     },
     {
-      "question": "Dans une maladie liee au chromosome X recessif, un homme atteint recoit son allele morbide de :",
+      "question": "Deux parents sains ont un enfant malade : l’allèle morbide est :",
       "options": [
-        "Son pere uniquement",
-        "Sa mere uniquement",
-        "De l'un ou l'autre des parents",
-        "De ses grands-parents paternels"
+        "Dominant",
+        "Récessif",
+        "Lié à Y",
+        "Létal"
       ],
       "correctIndex": 1,
-      "explanation": "L'homme possede un seul chromosome X qu'il recoit obligatoirement de sa mere."
+      "explanation": "Les parents sains cachent l’allèle morbide : il est récessif."
     },
     {
-      "question": "Quelle est la caracteristique principale d'une transmission dominante liee au chromosome X sur un pedigree ?",
+      "question": "Pour une maladie récessive, quelle observation exclut le chromosome X ?",
       "options": [
-        "Seuls les garcons sont malades",
-        "Un pere atteint transmet obligatoirement la maladie a toutes ses filles",
-        "Les meres atteintes ont uniquement des fils sains",
-        "Il y a un saut de generation systematique"
+        "Un garçon malade de parents sains",
+        "Une fille malade dont le père est sain",
+        "Un père malade avec un fils sain",
+        "Deux parents malades"
       ],
       "correctIndex": 1,
-      "explanation": "Le pere atteint transmet son unique chromosome X marque a toutes ses filles."
+      "explanation": "Une fille $X^mX^m$ aurait forcément un père malade $X^mY$."
     },
     {
-      "question": "Que traduit la presence d'un caractere transmis exclusivement de pere en fils dans un pedigree ?",
+      "question": "Pour une maladie dominante, quelle observation exclut le chromosome X ?",
       "options": [
-        "Une maladie autosomique",
-        "Une maladie liee au chromosome X",
-        "Une maladie liee au chromosome Y",
-        "Une mutation mitochondriale"
-      ],
-      "correctIndex": 2,
-      "explanation": "Le chromosome Y etant exclusif aux hommes, la transmission de pere en fils temoigne d'une heredite holandrique."
-    },
-    {
-      "question": "Quelle methode biologique permet de confirmer le statut de porteur sain de la drepanocytose au Senegal ?",
-      "options": [
-        "L'electrophorese de l'hemoglobine",
-        "La radiographie pulmonaire",
-        "L'echographie cardiaque",
-        "La numeration formule sanguine simple"
+        "Un père malade ayant une fille saine",
+        "Une mère malade ayant un fils sain",
+        "Deux parents malades",
+        "Une fille malade"
       ],
       "correctIndex": 0,
-      "explanation": "L'electrophorese de l'hemoglobine separe les hemoglobines A et S et permet d'identifier les heterozytes AS."
+      "explanation": "Un père $X^MY$ transmettrait $X^M$ à 100 % de ses filles."
     },
     {
-      "question": "Si deux parents porteurs sains d'une affection autosomique recessive ont deja trois enfants sains, quel est le risque pour le quatrieme enfant d'etre malade ?",
+      "question": "Quel est le mode de transmission de l’hémophilie ?",
       "options": [
-        "0 pour cent",
-        "25 pour cent",
-        "50 pour cent",
-        "100 pour cent"
+        "Autosomique dominant",
+        "Récessif lié au chromosome X",
+        "Lié au chromosome Y",
+        "Autosomique récessif"
       ],
       "correctIndex": 1,
-      "explanation": "Les evenements de fecondation sont independants. Le risque demeure a 25 pour cent a chaque grossesse."
+      "explanation": "L’hémophilie est récessive liée à X."
+    },
+    {
+      "question": "Un couple $A//S \\times A//S$ a quel risque d’avoir un enfant drépanocytaire $S//S$ à chaque grossesse ?",
+      "options": [
+        "1/2 (50 %)",
+        "1/4 (25 %)",
+        "1/8 (12,5 %)",
+        "100 %"
+      ],
+      "correctIndex": 1,
+      "explanation": "1/4 S//S, 2/4 A//S, 1/4 A//A."
+    },
+    {
+      "question": "Quel examen sanguin simple dépiste le statut drépanocytaire ($A//A$, $A//S$, $S//S$) ?",
+      "options": [
+        "La glycémie",
+        "L’électrophorèse de l’hémoglobine",
+        "La radiographie",
+        "L’audiogramme"
+      ],
+      "correctIndex": 1,
+      "explanation": "L’électrophorèse sépare les hémoglobines HbA et HbS."
+    },
+    {
+      "question": "Qu’est-ce qu’une femme « conductrice » pour une maladie récessive liée à X ?",
+      "options": [
+        "Une femme malade $X^mX^m$",
+        "Une femme saine hétérozygote $X^NX^m$ pouvant transmettre $X^m$",
+        "Une femme $X^NX^N$",
+        "Une femme sans chromosome X"
+      ],
+      "correctIndex": 1,
+      "explanation": "Elle est phénotypiquement saine mais peut transmettre $X^m$ à ses enfants."
+    },
+    {
+      "question": "Si un caractère est porté par le chromosome Y (hors zone homologue), qui est atteint ?",
+      "options": [
+        "Uniquement les femmes",
+        "Uniquement les hommes, transmis de père en fils à 100 %",
+        "Les deux sexes également",
+        "Personne"
+      ],
+      "correctIndex": 1,
+      "explanation": "Seuls les garçons reçoivent le chromosome Y de leur père."
+    },
+    {
+      "question": "Quelle technique prélève du liquide amniotique pour réaliser un caryotype fœtal ?",
+      "options": [
+        "La vaccination",
+        "L’amniocentèse",
+        "La dialyse",
+        "La spirométrie"
+      ],
+      "correctIndex": 1,
+      "explanation": "L’amniocentèse prélève des cellules fœtales en suspension dans le liquide amniotique."
+    },
+    {
+      "question": "Le frère sain d’un enfant atteint d’une maladie autosomique récessive (parents sains) a quelle probabilité d’être hétérozygote ?",
+      "options": [
+        "1/4",
+        "1/2",
+        "2/3",
+        "3/4"
+      ],
+      "correctIndex": 2,
+      "explanation": "Parmi les 3 génotypes sains possibles (AA, Aa, aA), 2 sont hétérozygotes → 2/3."
+    },
+    {
+      "question": "Pourquoi la consanguinité augmente-t-elle le risque de maladies autosomiques récessives ?",
+      "options": [
+        "Elle crée des mutations sur Y",
+        "Elle augmente la probabilité d’homozygotie pour un allèle récessif hérité d’un ancêtre commun",
+        "Elle bloque la méiose",
+        "Elle supprime les autosomes"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les deux parents apparentés peuvent porter le même allèle récessif rare."
     }
   ],
   "fiche_memo": [
-    "Un arbre genealogique (pedigree) permet de suivre la transmission d'un caractere hereditaire dans une famille.",
-    "Allele recessif : se manifeste uniquement a l'etat homozygote ; saute des generations.",
-    "Allele dominant : se manifeste chez l'heterozygote et l'homozygote ; pas de saut de generation.",
-    "Heredite autosomique : touche les hommes et les femmes dans des proportions similaires.",
-    "Heredite liee a l'X recessive : touche principalement les garcons; les filles atteintes ont un pere atteint.",
-    "Conseil genetique : evalue les risques de recurrence d'une maladie par le calcul des probabilites mendeliennes."
+    "Étape 1 : Parents sains → enfant malade = **récessif** ; Parents malades → enfant sain = **dominant**.",
+    "Étape 2 : Fille malade + père sain (récessif) → **autosomique** (X exclu) ; Père malade + fille saine (dominant) → **autosomique** (X exclu) ; Seuls les hommes de père en fils (100 %) → **Y**.",
+    "Exemples clés : Drépanocytose & Albinisme (autosomique récessif) ; Huntington (autosomique dominant) ; Hémophilie & Daltonisme (récessif lié à X).",
+    "Conseil génétique : couple $A//S \\times A//S$ → risque $1/4$ ; frère/sœur sain(e) d’un malade → probabilité $2/3$ d’être porteur sain."
   ],
   "lexique": [
     {
-      "terme": "Arbre genealogique",
-      "definition": "Representation schematique des liens de parente et de la transmission de caracteres au sein d'une famille sur plusieurs generations."
+      "terme": "Hérédité holandrique",
+      "definition": "Transmission d’un gène porté uniquement par le chromosome Y (de père en fils)."
     },
     {
-      "terme": "Autosome",
-      "definition": "Chromosome non sexuel, identique chez les males et les femelles d'une meme espece."
+      "terme": "Choriocentèse",
+      "definition": "Prélèvement précoce de villosités choriales du placenta pour diagnostic prénatal."
     },
     {
-      "terme": "Gonosome",
-      "definition": "Chromosome sexuel (X ou Y chez l'espece humaine) determinant le sexe biologique."
+      "terme": "Consanguinité",
+      "definition": "Union entre individus apparentés partageant un ancêtre commun récent."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Récessivité",
+      "front": "Comment prouver qu’un allèle morbide est récessif sur un pedigree ?",
+      "back": "Deux parents sains donnent naissance à au moins un enfant atteint."
     },
     {
-      "terme": "Hemizygotie",
-      "definition": "Etat d'un organisme qui ne possede qu'un seul exemplaire d'un chromosome ou d'un segment chromosomique pour un gene donne (cas du chromosome X chez l'homme)."
+      "tag": "Exclusion X",
+      "front": "Comment exclure X récessif sur un arbre généalogique ?",
+      "back": "Une fille atteinte née d’un père sain prouve que le gène est autosomique."
     },
     {
-      "terme": "Porteur sain",
-      "definition": "Individu heterozygote possedant un allele morbide recessif sans exprimer la maladie."
+      "tag": "Exclusion X dom.",
+      "front": "Comment exclure X dominant sur un arbre généalogique ?",
+      "back": "Un père atteint ayant une fille saine prouve que le gène est autosomique."
     },
     {
-      "terme": "Conseil genetique",
-      "definition": "Demarche medicale consistant a informer une famille sur les risques de transmission d'une affection genetique."
+      "tag": "Drépanocytose",
+      "front": "Mode de transmission et génotype d’un porteur sain ?",
+      "back": "Autosomique récessif (chromosome 11) ; porteur sain = hétérozygote $A//S$."
+    },
+    {
+      "tag": "Probabilité",
+      "front": "Probabilité qu’un enfant sain de parents $A//S \\times A//S$ soit porteur sain ?",
+      "back": "$2/3$ (car $S//S$ est exclu par le phénotype sain)."
+    },
+    {
+      "tag": "Diagnostic",
+      "front": "Deux techniques de prélèvement pour le diagnostic prénatal ?",
+      "back": "Amniocentèse (liquide amniotique) et biopsie de villosités choriales (choriocentèse)."
     }
   ],
   "metadata_future": {
     "wolof_pret": false
-  },
-  "partie": "Programme officiel",
-  "resume_court": "Etude approfondie de l'heredite humaine basee sur l'analyse des arbres genealogiques, la distinction des modes de transmission autosomiques et gonosomiques, et l'application au conseil genetique."
+  }
 }

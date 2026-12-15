@@ -1,255 +1,458 @@
 {
   "id": "tle-svt-16-regulation-glycemie",
+  "template": "svt_manuel",
   "niveau": "terminale",
   "serie": "L2, S1, S2",
   "matiere": "svt",
+  "partie": "Partie II — Milieu intérieur et Homéostasie",
   "numero_chapitre": 16,
   "titre_chapitre": "La régulation de la glycémie",
+  "resume_court": "Constance de la glycémie (~1 g/L), rôle du foie (expérience du foie lavé de Claude Bernard, glycogénogenèse et glycogénolyse), pancréas endocrine (îlots de Langerhans : cellules β → insuline hypoglycémiante ; cellules α → glucagon hyperglycémiant), et diabètes de type 1 et de type 2.",
+  "accroche": "Bien que nous mangions par repas espacés et que nos muscles consomment brutalement du glucose à l'effort, le taux de sucre dans notre sang — la glycémie — reste remarquablement voisin de 1 g/L. Cette prouesse repose sur le dialogue hormonal permanent entre le pancréas et le foie.",
   "duree_heures": 4,
   "objectifs_pedagogiques": [
-    "Définir la glycémie et ses valeurs physiologiques chez l'Homme.",
-    "Identifier les organes effecteurs et les organes de stockage des glucides.",
-    "Expliquer l'action antagoniste des hormones pancréatiques dans le maintien de l'homéostasie glycémique.",
-    "Distinguer les mécanismes physiopathologiques du diabète de type 1 et du diabète de type 2."
+    "Définir la glycémie, ses valeurs physiologiques et démontrer le rôle central du foie (expérience du foie lavé).",
+    "Expliquer l’action antagoniste des deux hormones pancréatiques (insuline et glucagon) sur les organes effecteurs.",
+    "Distinguer les causes, mécanismes et traitements du diabète de type 1 (DID) et du diabète de type 2 (DNID)."
   ],
   "prerequis": [
-    "Notions de digestion et d'absorption intestinale des glucides.",
-    "Structure et rôle général des hormones dans l'organisme.",
-    "Notion de milieu intérieur et d'homéostasie."
+    "Digestion et absorption intestinale du glucose.",
+    "Notion d’homéostasie et de rétrocontrôle négatif (Leçon 15)."
+  ],
+  "introduction": [
+    "La **glycémie** est la concentration massique de glucose dans le plasma sanguin. À jeun, elle est maintenue autour de **$1\\text{ g/L}$** (entre $0{,}8$ et $1{,}1\\text{ g/L}$) car certains organes comme le **cerveau** dépendent presque exclusivement du glucose sanguin (glucodépendants).",
+    "Ce paramètre vital est régulé par un système hormonal autonome piloté par les **îlots de Langerhans** du **pancréas**, qui commandent le stockage ou la libération de glucose par le **foie**, les **muscles** et le **tissu adipeux**."
+  ],
+  "problematique": "Comment le foie et le pancréas endocrine maintiennent-ils la glycémie constante face à un repas riche en glucides ou à un jeûne, et quels dérèglements conduisent aux diabètes ?",
+  "schemas": [
+    {
+      "id": "schema-regulation-glycemie",
+      "titre": "Boucle hormonale de régulation de la glycémie (insuline et glucagon)",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 740 265\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Boucle hormonale de régulation de la glycémie par l'insuline et le glucagon\">\n  <rect x=\"0\" y=\"0\" width=\"740\" height=\"265\" fill=\"#ffffff\"/>\n  <!-- Valeur consigne centrale -->\n  <rect x=\"280\" y=\"106\" width=\"180\" height=\"52\" rx=\"10\" fill=\"#d1fae5\" stroke=\"#0f766e\" stroke-width=\"2.2\"/>\n  <text x=\"370\" y=\"128\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"12\" font-weight=\"800\" fill=\"#0f766e\">GLYCÉMIE NORMALE</text>\n  <text x=\"370\" y=\"146\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e293b\">≈ 1,0 g/L</text>\n\n  <!-- BOUCLE HAUTE : HYPERGLYCÉMIE (repas) -->\n  <rect x=\"22\" y=\"18\" width=\"166\" height=\"54\" rx=\"8\" fill=\"#fdf0ed\" stroke=\"#b83b2a\" stroke-width=\"1.8\"/>\n  <text x=\"105\" y=\"40\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"11\" font-weight=\"800\" fill=\"#b83b2a\">1. HYPERGLYCÉMIE</text>\n  <text x=\"105\" y=\"58\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"10.5\" fill=\"#334155\">(après un repas)</text>\n\n  <line x1=\"188\" y1=\"45\" x2=\"246\" y2=\"45\" stroke=\"#1e3a6e\" stroke-width=\"2\"/>\n  <polygon points=\"244,40 254,45 244,50\" fill=\"#1e3a6e\"/>\n\n  <rect x=\"256\" y=\"16\" width=\"212\" height=\"58\" rx=\"8\" fill=\"#edf2f8\" stroke=\"#1e3a6e\" stroke-width=\"1.8\"/>\n  <text x=\"362\" y=\"38\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"11\" font-weight=\"800\" fill=\"#1e3a6e\">2. Cellules β (pancréas)</text>\n  <text x=\"362\" y=\"56\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"10.5\" fill=\"#1e293b\" class=\"svt-label-text\">Sécrétion d’INSULINE</text>\n\n  <line x1=\"468\" y1=\"45\" x2=\"520\" y2=\"45\" stroke=\"#1e3a6e\" stroke-width=\"2\"/>\n  <polygon points=\"518,40 528,45 518,50\" fill=\"#1e3a6e\"/>\n\n  <rect x=\"530\" y=\"14\" width=\"192\" height=\"62\" rx=\"8\" fill=\"#f9f4e7\" stroke=\"#b07c22\" stroke-width=\"1.8\"/>\n  <text x=\"626\" y=\"34\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"11\" font-weight=\"800\" fill=\"#9a6b19\">3. Foie, Muscles, Adipeux</text>\n  <text x=\"626\" y=\"50\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"10\" fill=\"#1e293b\" class=\"svt-label-text\">↑ Glycogénogenèse &amp; lipogenèse</text>\n  <text x=\"626\" y=\"65\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#0f766e\">→ Baisse de glycémie</text>\n\n  <!-- Retour vers consigne -->\n  <path d=\"M 626 76 L 626 122 L 464 122\" fill=\"none\" stroke=\"#0f766e\" stroke-width=\"1.8\"/>\n\n  <!-- BOUCLE BASSE : HYPOGLYCÉMIE (jeûne / effort) -->\n  <rect x=\"22\" y=\"190\" width=\"166\" height=\"54\" rx=\"8\" fill=\"#fdf0ed\" stroke=\"#b07c22\" stroke-width=\"1.8\"/>\n  <text x=\"105\" y=\"212\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"11\" font-weight=\"800\" fill=\"#9a6b19\">4. HYPOGLYCÉMIE</text>\n  <text x=\"105\" y=\"230\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"10.5\" fill=\"#334155\">(jeûne ou effort)</text>\n\n  <line x1=\"188\" y1=\"217\" x2=\"246\" y2=\"217\" stroke=\"#b83b2a\" stroke-width=\"2\"/>\n  <polygon points=\"244,212 254,217 244,222\" fill=\"#b83b2a\"/>\n\n  <rect x=\"256\" y=\"188\" width=\"212\" height=\"58\" rx=\"8\" fill=\"#edf2f8\" stroke=\"#b83b2a\" stroke-width=\"1.8\"/>\n  <text x=\"362\" y=\"210\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"11\" font-weight=\"800\" fill=\"#b83b2a\">5. Cellules α (pancréas)</text>\n  <text x=\"362\" y=\"228\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"10.5\" fill=\"#1e293b\" class=\"svt-label-text\">Sécrétion de GLUCAGON</text>\n\n  <line x1=\"468\" y1=\"217\" x2=\"520\" y2=\"217\" stroke=\"#b83b2a\" stroke-width=\"2\"/>\n  <polygon points=\"518,212 528,217 518,222\" fill=\"#b83b2a\"/>\n\n  <rect x=\"530\" y=\"186\" width=\"192\" height=\"62\" rx=\"8\" fill=\"#f9f4e7\" stroke=\"#b83b2a\" stroke-width=\"1.8\"/>\n  <text x=\"626\" y=\"206\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"11\" font-weight=\"800\" fill=\"#b83b2a\">6. Foie uniquement</text>\n  <text x=\"626\" y=\"222\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"10\" fill=\"#1e293b\" class=\"svt-label-text\">↑ Glycogénolyse (libère glucose)</text>\n  <text x=\"626\" y=\"237\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#0f766e\">→ Hausse de glycémie</text>\n\n  <path d=\"M 626 186 L 626 142 L 464 142\" fill=\"none\" stroke=\"#0f766e\" stroke-width=\"1.8\"/>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "hyperglycémie post-prandiale détectée par le pancréas"
+        },
+        {
+          "num": 2,
+          "label": "cellules β des îlots de Langerhans sécrétant l’insuline (seule hormone hypoglycémiante)"
+        },
+        {
+          "num": 3,
+          "label": "stockage du glucose dans le foie, les muscles (glycogène) et le tissu adipeux (triglycérides)"
+        },
+        {
+          "num": 4,
+          "label": "hypoglycémie (jeûne, effort) stimulant les cellules α"
+        },
+        {
+          "num": 5,
+          "label": "sécrétion de glucagon (hormone hyperglycémiante)"
+        },
+        {
+          "num": 6,
+          "label": "hydrolyse du glycogène hépatique (glycogénolyse) libérant du glucose dans le sang"
+        }
+      ]
+    }
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Quelles cellules du pancréas sécrètent l’insuline ?",
+      "options": [
+        "Les acini exocrines",
+        "Les cellules β des îlots de Langerhans",
+        "Les cellules α des îlots de Langerhans",
+        "Les hépatocytes"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les cellules β (au centre des îlots de Langerhans) sécrètent l’insuline hypoglycémiante."
+    },
+    {
+      "question": "Quel organe est le SEUL capable de libérer du glucose dans le sang à partir de ses réserves de glycogène ?",
+      "options": [
+        "Le muscle squelettique",
+        "Le foie",
+        "Le tissu adipeux",
+        "Le rein seul"
+      ],
+      "correctIndex": 1,
+      "explanation": "Seul le foie possède l’enzyme (glucose-6-phosphatase) permettant de restituer du glucose libre dans le sang."
+    },
+    {
+      "question": "Quelle est la cause du diabète de type 1 (DID) ?",
+      "options": [
+        "Un excès d’insuline",
+        "La destruction auto-immune des cellules β pancréatiques (carence absolue en insuline)",
+        "Un manque de glucagon",
+        "Un manque d’ADH"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le diabète de type 1 (souvent jeune) est une maladie auto-immune détruisant les cellules β."
+    }
   ],
   "sections": [
     {
-      "titre": "1. Constance de la glycémie et mise en évidence des organes effecteurs",
-      "explication_complete": [
-        "Chez l'être humain sain, la concentration de glucose dans le sang, appelée glycémie, est maintenue à une valeur moyenne remarquable autour de $1\\text{ g/L}$ (soit $5{,}5\\text{ mmol/L}$) à l'état de jeûne. Cette constance relative, ou homéostasie, est indispensable au bon fonctionnement des cellules de l'organisme, en particulier des neurones et des globules rouges qui consomment du glucose en permanence sans pouvoir le stocker.",
-        "Après un repas riche en glucides (un ndogou ou un repas de thiéboudienne par exemple), la glycémie augmente transitoirement pour atteindre $1{,}3\\text{ g/L}$ ou $1{,}4\\text{ g/L}$, avant de revenir à sa valeur basale en moins de deux heures chez un sujet sain. En période de jeûne prolongé ou lors d'un effort physique intense, la glycémie diminue légèrement mais ne chute jamais en dessous de $0{,}6\\text{ g/L}$, évitant ainsi l'hypoglycémie mortelle.",
-        "Le foie joue le rôle central de plaque tournante métabolique. Il stocke le glucose excédentaire sous forme de glycogène lors de l'hyperglycémie (glycogénogenèse) et libère du glucose dans le sang lors de l'hypoglycémie par hydrolyse du glycogène (glycogénolyse) ou par synthèse à partir de précurseurs non glucidiques (néoglucogenèse). Les muscles squelettiques constituent également une importante réserve de glycogène, mais ils ne peuvent l'utiliser que pour leur propre consommation car ils sont dépourvus de l'enzyme glucose-6-phosphatase."
-      ],
-      "encadres": [
+      "titre": "I. Le foie, organe central de stockage et de libération du glucose",
+      "sous_sections": [
         {
-          "type": "REGLE",
-          "titre": "Valeurs de référence de la glycémie",
-          "contenu": "À jeun, la glycémie normale chez l'humain est comprise entre $0{,}8\\text{ g/L}$ et $1{,}1\\text{ g/L}$ ($4{,}4$ à $6{,}1\\text{ mmol/L}$). Au-delà de $1{,}26\\text{ g/L}$ à jeun lors de deux contrôles distincts, on pose le diagnostic biologique d'une hyperglycémie chronique."
-        },
-        {
-          "type": "ATTENTION",
-          "titre": "Piège classique sur le muscle",
-          "contenu": "Le glycogène musculaire ne contribue pas directement au maintien de la glycémie globale. Seul le foie possède l'enzyme nécessaire (glucose-6-phosphatase) pour transformer le glucose-6-phosphate en glucose libre exportable dans le sang."
+          "numero": "A",
+          "titre": "L’expérience du foie lavé (Claude Bernard) et les réserves glucidiques",
+          "contenu": [
+            "En lavant un foie frais par un courant d'eau jusqu'à disparition complète du glucose dans l'eau de sortie, puis en le laissant reposer 24 h, **Claude Bernard (1855)** constate qu'un nouveau lavage contient à nouveau beaucoup de glucose : le foie est capable de stocker le glucose sous forme d'un polymère insoluble, le **glycogène** (**glycogénogenèse**), puis de l'hydrolyser en glucose libre pour le libérer dans le sang (**glycogénolyse**).",
+            "Les **muscles** stockent aussi du glycogène (mais pour leur usage propre uniquement) et le **tissu adipeux** convertit l'excès de glucose en triglycérides (**lipogenèse**)."
+          ]
         }
-      ],
-      "formules": [
-        "\\text{Glycémie normale à jeun} \\approx 1\\text{ g/L} \\quad (5{,}5\\text{ mmol/L})"
       ]
     },
     {
-      "titre": "2. Le pancréas, glande endocrine clé de la régulation glycémique",
-      "explication_complete": [
-        "Le pancréas est une glande amphocrine : il possède une fonction exocrine (sécrétion du suc pancréatique riche en enzymes digestives) et une fonction endocrine assurée par des amas de cellules spécialisées disséminés dans le tissu exocrine, appelés îlots de Langerhans.",
-        "Les îlots de Langerhans renferment principalement deux types cellulaires sécréteurs d'hormones aux effets opposés : les cellules $\\beta$ (bêta), situées au centre de l'îlot, qui sécrètent l'insuline, et les cellules $\\alpha$ (alpha), situées en périphérie, qui sécrètent le glucagon. L'insuline est la seule hormone hypoglycémiante de l'organisme, tandis que le glucagon est une hormone hyperglycémiante.",
-        "La libération de ces hormones s'effectue directement dans le sang en réponse à une variation de la glycémie. Le pancréas joue ainsi à la fois le rôle de capteur (détecteur du stimulus glycémique) et de centre intégrateur-effecteur hormonal pour rétablir la valeur de consigne."
-      ],
-      "encadres": [
+      "titre": "II. Le pancréas endocrine : insuline et glucagon",
+      "sous_sections": [
         {
-          "type": "METHODE",
-          "titre": "Identifier le rôle d'une hormone pancréatique",
-          "contenu": "Pour démontrer l'action d'une hormone, on réalise des expériences de pancréatectomie (ablation du pancréas) qui provoquent un diabète grave, suivies de greffes de pancréas ou d'injections d'extraits pancréatiques qui normalisent la glycémie."
-        },
-        {
-          "type": "EXEMPLE_RESOLU",
-          "titre": "Analyse d'une perfusion de glucose",
-          "contenu": "Une perfusion intraveineuse de glucose chez un animal entraîne une augmentation immédiate de la sécrétion d'insuline par les cellules $\\beta$ des îlots de Langerhans, concomitante à une chute de la sécrétion de glucagon par les cellules $\\alpha$.",
-          "conclusion": "Le pancréas ajuste en temps réel le ratio insuline/glucagon en fonction de la glycémie."
+          "numero": "A",
+          "titre": "Action antagoniste des cellules β (insuline) et α (glucagon)",
+          "contenu": [
+            "Le pancréas est une **glande mixte** : ses acini sécrètent le suc pancréatique digestif (fonction exocrine), tandis que ses **îlots de Langerhans** (fonction endocrine) contiennent deux types de cellules capteurs-sécréteurs :",
+            "- Les **cellules $\\beta$** (au centre) détectent l'**hyperglycémie** et sécrètent l'**insuline** (unique hormone **hypoglycémiante** de l'organisme) : elle favorise l'entrée du glucose dans les cellules (transporteurs GLUT4), la glycogénogenèse (foie + muscles) et la lipogenèse (tissu adipeux).",
+            "- Les **cellules $\\alpha$** (en périphérie) détectent l'**hypoglycémie** et sécrètent le **glucagon** (hormone **hyperglycémiante**) : il agit sur le **foie** en stimulant la **glycogénolyse** (et la néoglucogenèse) pour relever la glycémie."
+          ],
+          "schema_ids": [
+            "schema-regulation-glycemie"
+          ],
+          "encadres_svt": [
+            {
+              "type": "synthese",
+              "titre": "PREUVES EXPÉRIMENTALES DU RÔLE DU PANCRÉAS",
+              "contenu": "Pancréatectomie → hyperglycémie mortelle + glycosurie. Greffe d'un pancréas au cou (branché uniquement sur les vaisseaux sanguins) → normalisation de la glycémie, prouvant une **action hormonale par voie sanguine**."
+            }
+          ]
         }
-      ],
-      "formules": [
-        "\\text{Stimulus Hyperglycémie} \\implies \\text{Sécrétion d'insuline} \\implies \\text{Baisse de la glycémie}",
-        "\\text{Stimulus Hypoglycémie} \\implies \\text{Sécrétion de glucagon} \\implies \\text{Hausse de la glycémie}"
       ]
     },
     {
-      "titre": "3. Mécanismes d'action hormonale et physiopathologie du diabète",
-      "explication_complete": [
-        "L'insuline se lie à des récepteurs spécifiques membranaires (récepteurs à activité tyrosine kinase) situés sur ses cellules cibles (foie, muscles, tissu adipeux). Cette fixation déclenche une cascade de phosphorylations intracellulaires qui stimule la translocation des transporteurs de glucose de type GLUT4 vers la membrane plasmique, favorisant l'entrée massive du glucose dans les cellules et son stockage sous forme de glycogène ou de triglycérides.",
-        "À l'inverse, le glucagon se fixe sur des récepteurs membranaires couplés aux protéines G des hépatocytes, activant l'adénylate cyclase et l'AMP cyclique, ce qui conduit à l'activation des enzymes de la glycogénolyse et de la néoglucogenèse.",
-        "Le dysfonctionnement de ce système de régulation conduit au diabète sucré. Le diabète de type 1 (DT1), ou diabète insulino-dépendant, résulte d'une destruction auto-immune des cellules $\\beta$ du pancréas, conduisant à une carence totale en insuline. Le diabète de type 2 (DT2), ou diabète non insulino-dépendant, associe une insulinorésistance des cellules cibles et un déficit progressif de l'insulinosécrétion, souvent favorisé par la sédentarité et la surcharge pondérale."
-      ],
-      "encadres": [
+      "titre": "III. Les diabètes sucrés : type 1 et type 2",
+      "sous_sections": [
         {
-          "type": "REGLE",
-          "titre": "Comparaison DT1 et DT2",
-          "contenu": "Le DT1 apparaît généralement chez le sujet jeune, s'accompagne d'une isémie pancréatique et nécessite des injections quotidiennes d'insuline. Le DT2 survient plutôt chez l'adulte de plus de 40 ans, est lié à l'hygiène de vie et se traite d'abord par des mesures hygiéno-diététiques et des antidiabétiques oraux."
-        },
-        {
-          "type": "ATTENTION",
-          "titre": "Signes cliniques cardinaux du diabète non contrôlé",
-          "contenu": "La triade classique du diabète comprend la polyurie (urines abondantes), la polydipsie (soif intense) et la polyphagie (faim excessive) associée à un amaigrissement rapide en cas de DT1."
+          "numero": "A",
+          "titre": "Mécanismes comparés et prévention au Sénégal",
+          "contenu": [
+            "Le **diabète sucré** est défini par une glycémie à jeun durablement **$\\ge 1{,}26\\text{ g/L}$** (mesurée à deux reprises). On distingue : (1) le **diabète de type 1 (DID)**, survenant surtout chez le sujet jeune, dû à une destruction auto-immune des cellules $\\beta$ (absence totale d'insuline → traitement vital par **injections quotidiennes d'insuline**) ; (2) le **diabète de type 2 (DNID, 90 % des cas)**, lié à une **insulinorésistance** des cellules cibles (favorisée par le surpoids, la sédentarité et l'hérédité), puis à un épuisement progressif du pancréas."
+          ],
+          "encadres_svt": [
+            {
+              "type": "attention",
+              "titre": "PRÉVENTION DU DIABÈTE DE TYPE 2 AU SÉNÉGAL",
+              "contenu": "En forte progression dans les villes sénégalaises, le diabète de type 2 expose à des complications graves (cécité, insuffisance rénale, plaies du pied, AVC). Sa prévention repose sur une alimentation équilibrée (réduction des boissons sucrées et excès de riz/graisses), au moins 30 min d'activité physique par jour et le dépistage régulier."
+            }
+          ]
         }
-      ],
-      "formules": [
-        "\\text{Glycosurie} > 0 \\implies \\text{Dépassement du seuil rénal de réabsorption du glucose } (\\approx 1{,}8\\text{ g/L})"
       ]
+    }
+  ],
+  "conclusion": [
+    "La régulation de la glycémie illustre un système autorégulé purement hormonal fondé sur l'antagonisme insuline/glucagon et le rôle tampon du foie.",
+    "La partie suivante du programme aborde l'une des grandes fonctions de défense de l'organisme : le **système immunitaire** (Leçons 17 à 20)."
+  ],
+  "vocabulaire": [
+    {
+      "mot": "Glycémie",
+      "sens": "taux de glucose dans le plasma sanguin (normale à jeun ≈ 0,8 à 1,1 g/L)"
+    },
+    {
+      "mot": "Glycogénogenèse / Glycogénolyse",
+      "sens": "synthèse de glycogène à partir du glucose / hydrolyse du glycogène en glucose libre"
+    },
+    {
+      "mot": "Îlots de Langerhans",
+      "sens": "amas de cellules endocrines du pancréas comprenant les cellules β (insuline) et α (glucagon)"
+    },
+    {
+      "mot": "Insuline",
+      "sens": "seule hormone hypoglycémiante de l’organisme, sécrétée par les cellules β"
+    },
+    {
+      "mot": "Glucagon",
+      "sens": "hormone hyperglycémiante sécrétée par les cellules α et agissant sur le foie"
+    },
+    {
+      "mot": "Insulinorésistance",
+      "sens": "perte de sensibilité des cellules cibles à l’insuline, mécanisme initial du diabète de type 2"
     }
   ],
   "exercices": [
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Analyse d'une courbe de glycémie après ingestion de glucose",
-      "enonce": "Un patient subit un test hyperglycémie provoquée par voie orale (HGPO) à Dakar. On mesure sa glycémie à intervalles réguliers : à t = 0 min (1,0 g/L), t = 30 min (1,6 g/L), t = 60 min (1,3 g/L), t = 90 min (1,1 g/L) et t = 120 min (1,0 g/L). Tracez l'allure de la courbe et expliquez l'évolution des taux hormonaux entre t = 0 et t = 30 min.",
+      "titre": "Interprétation d’une pancréatectomie suivie d’une greffe",
+      "enonce": "On retire le pancréas d’un chien : sa glycémie monte à 3,5 g/L. On greffe ensuite un pancréas au niveau du cou relié uniquement à la circulation sanguine : la glycémie redescend à 1 g/L. Que prouve cette expérience ?",
       "corrige_etapes": [
-        "Entre t = 0 et t = 30 min, l'ingestion massive de glucose provoque une augmentation rapide de la glycémie dans le sang veineux, passant de 1,0 g/L à 1,6 g/L.",
-        "Cette hyperglycémie transitoire est détectée par les cellules bêta des îlots de Langerhans du pancréas.",
-        "En réponse, le pancréas sécrète massivement de l'insuline dans le sang tandis que la sécrétion de glucagon est inhibée.",
-        "L'insuline favorise l'entrée du glucose dans les cellules musculaires, hépatiques et adipeuses, amorçant ainsi le retour à la valeur de consigne."
+        "La pancréatectomie prouve que le pancréas est indispensable pour empêcher l’hyperglycémie.",
+        "La greffe au cou (sans connexion nerveuse ni canal digestif) rétablit la glycémie : le pancréas agit donc par voie sanguine via une hormone hypoglycémiante (l’insuline)."
       ],
-      "necessite_schema": true,
-      "description_schema": "Courbe montrant l'évolution de la glycémie en fonction du temps avec un pic à 30 minutes suivi d'un retour à la normale à 120 minutes."
+      "necessite_schema": false
     },
     {
       "numero": 2,
       "type": "Application",
-      "titre": "Rôle du foie dans le stockage du glucose",
-      "enonce": "Dans un laboratoire de physiologie à Saint-Louis, on perfuse du glucose radioactif à un chien. On observe que quelques minutes plus tard, le glycogène hépatique présente une forte radioactivité. Déduisez la transformation chimique subie par le glucose dans le foie et nommez la voie métabolique correspondante.",
+      "titre": "Comparaison diabète de type 1 vs diabète de type 2",
+      "enonce": "Comparer dans un tableau le diabète de type 1 et le diabète de type 2 selon : l’âge habituel, l’état des cellules β, le taux d’insuline initial et le traitement principal.",
       "corrige_etapes": [
-        "Le glucose absorbé par les hépatocytes est phosphorylé en glucose-6-phosphate.",
-        "Il subit ensuite une polymérisation pour former du glycogène.",
-        "Cette voie métabolique de mise en réserve est la glycogénogenèse.",
-        "Elle est stimulée directement par l'insuline sécrétée lors de l'hyperglycémie."
+        "Type 1 (DID) : sujet jeune, destruction auto-immune des cellules β, insuline nulle, traitement par injections d’insuline.",
+        "Type 2 (DNID) : souvent adulte/surpoids, cellules β initialement présentes mais insulinorésistance des cibles, traitement par hygiène de vie + antidiabétiques oraux (puis insuline si besoin)."
       ],
-      "necessite_schema": false,
-      "description_schema": ""
+      "necessite_schema": false
     },
     {
       "numero": 3,
       "type": "Approfondissement",
-      "titre": "Expérience historique de pancréatectomie chez le chien",
-      "enonce": "À Thiès, un élève étudie les résultats d'expériences historiques. On pratique l'ablation totale du pancréas chez un chien nourri normalement. Résultat : on constate une hyperglycémie permanente (2,8 g/L) et la présence de glucose dans les urines (glycosurie). Si on greffe un fragment de pancréas sous la peau du même animal, la glycémie revient à la normale. Interprétez ces résultats.",
+      "titre": "Dosage comparé veine porte vs veine sus-hépatique",
+      "enonce": "On mesure la glycémie à l’entrée du foie (veine porte) et à la sortie (veine sus-hépatique) : (a) après un repas : entrée 2,1 g/L, sortie 1,1 g/L ; (b) après 24 h de jeûne : entrée 0,7 g/L, sortie 1,0 g/L. Interpréter.",
       "corrige_etapes": [
-        "L'ablation totale du pancréas entraîne un diabète grave caractérisé par une hyperglycémie et une glycosurie, ce qui prouve que le pancréas exerce normalement un contrôle hypoglycémiant.",
-        "Le fait que la greffe sous-cutanée (donc sans connexion canalaire avec le tube digestif) rétablisse la glycémie normale démontre que cette action s'exerce par voie hormonale (endocrine) et non par voie digestive (exocrine).",
-        "Le pancréas libère ses hormones régulatrices directement dans le milieu intérieur (le sang)."
+        "(a) Après repas : le foie retient l’excès de glucose par glycogénogenèse sous l’effet de l’insuline.",
+        "(b) À jeun : le foie libère du glucose par glycogénolyse sous l’effet du glucagon pour maintenir la sortie à 1,0 g/L."
       ],
-      "necessite_schema": false,
-      "description_schema": ""
+      "necessite_schema": false
     },
     {
       "numero": 4,
-      "type": "Sujet_Examen",
-      "titre": "Diagnostic différentiel du diabète de type 1 et de type 2",
-      "enonce": "Deux patients se présentent dans un centre de santé à Ziguinchor. Le patient A, âgé de 14 ans, présente un amaigrissement rapide, une polydipsie et une glycémie à jeun de 2,5 g/L avec présence de corps cétoniques dans les urines. Le patient B, âgé de 55 ans, présente une obésité modérée, une fatigue chronique et une glycémie à jeun de 1,5 g/L sans cétonurie. Identifiez pour chaque patient le type de diabète en justifiant à partir des critères cliniques et biologiques.",
+      "type": "Approfondissement",
+      "titre": "Test d’hyperglycémie provoquée par voie orale (HGPO)",
+      "enonce": "Après ingestion de 75 g de glucose, la glycémie d’un sujet A passe de 0,9 à 1,4 g/L puis revient à 0,95 g/L en 2 h ; celle d’un sujet B passe de 1,4 à 2,6 g/L et reste à 2,3 g/L après 2 h avec glycosurie. Analyser.",
       "corrige_etapes": [
-        "Patient A : Sujet jeune, amaigrissement rapide, cétonurie et hyperglycémie marquée. Il s'agit d'un diabète de type 1 (insulinodépendant) dû à une destruction auto-immune des cellules bêta entraînant une carence totale en insuline et un catabolisme des graisses (corps cétoniques).",
-        "Patient B : Adulte d'âge mûr, surpoids, absence de cétonurie et hyperglycémie modérée. Il s'agit d'un diabète de type 2 (non insulinodépendant) lié à une insulinorésistance des cellules cibles associée à un épuisement relatif de l'insulinosécrétion."
+        "Sujet A : régulation normale (pic modéré corrigé en 2 h par l’insuline).",
+        "Sujet B : hyperglycémie à jeun (> 1,26 g/L), pic excessif dépassant le seuil rénal (1,8 g/L → glycosurie) et absence de retour à la normale : sujet diabétique."
       ],
-      "necessite_schema": false,
-      "description_schema": ""
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "Type BAC S2 — Maîtrise des connaissances : système hormonal de régulation glycémique",
+      "enonce": "Partie I — Maîtrise des connaissances (Type BAC S2, 6 points). À l’aide d’un schéma fonctionnel de la boucle de régulation, expliquer comment le pancréas et ses organes cibles maintiennent la glycémie autour de 1 g/L après un repas puis durant un jeûne.",
+      "corrige_etapes": [
+        "Introduction : Définir la glycémie (~1 g/L) et son importance pour les organes glucodépendants.",
+        "I. Correction d’une hyperglycémie (repas) : cellules β → insuline → foie/muscles (glycogénogenèse) + tissu adipeux (lipogenèse) → baisse de glycémie.",
+        "II. Correction d’une hypoglycémie (jeûne) : cellules α → glucagon → foie uniquement (glycogénolyse) → libération de glucose → hausse de glycémie.",
+        "Conclusion : Schéma bilan complet de ce double rétrocontrôle négatif."
+      ],
+      "necessite_schema": true,
+      "description_schema": "Schéma bilan de la régulation de la glycémie."
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Type BAC S2 — Exploitation de documents : identification d’un type de diabète",
+      "enonce": "Partie II — Compétences méthodologiques (Type BAC S2). Un patient de 52 ans en surpoids a une glycémie à jeun de 1,85 g/L et une insulinémie à jeun élevée (2 fois la normale). Expliquer pourquoi sa glycémie reste élevée malgré un excès d’insuline et nommer son diabète.",
+      "corrige_etapes": [
+        "L’insulinémie élevée prouve que ses cellules β pancréatiques sont encore actives (ce n’est pas un type 1).",
+        "Malgré l’insuline abondante, le glucose n’entre pas efficacement dans les cellules cibles (foie, muscles, tissu adipeux) : c’est une insulinorésistance caractéristique du diabète de type 2."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "Quelle est la valeur moyenne de la glycémie normale à jeun chez l'être humain ?",
+      "question": "Quelle est la valeur normale de la glycémie à jeun chez l’Homme ?",
       "options": [
         "0,2 g/L",
-        "1,0 g/L",
+        "0,8 à 1,1 g/L",
         "2,5 g/L",
-        "5,0 g/L"
+        "5 g/L"
       ],
       "correctIndex": 1,
-      "explanation": "La valeur de référence de la glycémie à jeun est d'environ 1 g/L (soit 5,5 mmol/L)."
+      "explanation": "La glycémie à jeun est étroitement régulée autour de 1 g/L."
     },
     {
-      "question": "Où sont sécrétées l'insuline et le glucagon ?",
+      "question": "Quelle est la SEULE hormone hypoglycémiante de l’organisme ?",
       "options": [
-        "Dans les acini pancréatiques",
-        "Dans le canal de Wirsung",
-        "Dans les îlots de Langerhans",
-        "Dans la veine porte hépatique"
-      ],
-      "correctIndex": 2,
-      "explanation": "Les cellules endocrines du pancréas sont regroupées au sein des îlots de Langerhans."
-    },
-    {
-      "question": "Quel est le rôle principal de l'insuline ?",
-      "options": [
-        "Augmenter la glycémie par glycogénolyse",
-        "Diminiger la glycémie en favorisant le stockage du glucose",
-        "Stimuler la néoglucogenèse hépatique",
-        "Détruire le glucose dans le sang"
-      ],
-      "correctIndex": 1,
-      "explanation": "L'insuline est la seule hormone hypoglycémiante de l'organisme, elle stimule l'entrée du glucose dans les cellules et sa mise en réserve."
-    },
-    {
-      "question": "Quelle hormone est sécrétée par les cellules alpha du pancréas ?",
-      "options": [
-        "L'insuline",
         "Le glucagon",
-        "L'adrénaline",
+        "L’insuline",
+        "L’adrénaline",
         "Le cortisol"
       ],
       "correctIndex": 1,
-      "explanation": "Les cellules alpha sécrètent le glucagon, hormone hyperglycémiante."
+      "explanation": "L’insuline (cellules β) est l’unique hormone capable d’abaisser la glycémie."
     },
     {
-      "question": "Qu'appelle-t-on glycogénolyse ?",
+      "question": "Quelles cellules sécrètent le glucagon ?",
       "options": [
-        "La synthèse du glycogène à partir du glucose",
-        "L'hydrolyse du glycogène en glucose",
-        "La synthèse du glucose à partir des lipides",
-        "La destruction du glucose dans les muscles"
+        "Les cellules α des îlots de Langerhans",
+        "Les cellules β des îlots de Langerhans",
+        "Les hépatocytes",
+        "Les neurones"
       ],
-      "correctIndex": 1,
-      "explanation": "La glycogénolyse est la libération de glucose par hydrolyse des réserves de glycogène hépatique."
+      "correctIndex": 0,
+      "explanation": "Les cellules α (périphérie des îlots) sécrètent le glucagon hyperglycémiant."
     },
     {
-      "question": "Quel critère distingue principalement le diabète de type 1 du diabète de type 2 ?",
+      "question": "Sous quelle forme le foie stocke-t-il l’excès de glucose ?",
       "options": [
-        "La présence de glucose dans le sang",
-        "L'origine auto-immune et la carence totale en insuline pour le type 1",
-        "L'âge d'apparition toujours supérieur à 80 ans pour le type 2",
-        "L'absence totale de traitement pour le type 1"
+        "Amidon",
+        "Glycogène",
+        "Cellulose",
+        "Urée"
       ],
       "correctIndex": 1,
-      "explanation": "Le DT1 est une maladie auto-immune avec destruction des cellules bêta, contrairement au DT2 caractérisé par l'insulinorésistance."
+      "explanation": "Le glycogène est le polymère animal de réserve du glucose."
+    },
+    {
+      "question": "Que démontre l’expérience du foie lavé de Claude Bernard ?",
+      "options": [
+        "Le foie détruit le sang",
+        "Le foie stocke le glucose en glycogène et peut le libérer sous forme de glucose",
+        "Le foie produit l’insuline",
+        "Le foie ne contient jamais de sucre"
+      ],
+      "correctIndex": 1,
+      "explanation": "Après lavage complet, le foie libère à nouveau du glucose par glycogénolyse."
+    },
+    {
+      "question": "Sur quel organe agit principalement le glucagon ?",
+      "options": [
+        "Les muscles squelettiques",
+        "Le foie (glycogénolyse)",
+        "Les poumons",
+        "Les os"
+      ],
+      "correctIndex": 1,
+      "explanation": "Seul le foie répond au glucagon en libérant du glucose dans le sang."
+    },
+    {
+      "question": "Pourquoi le pancréas est-il qualifié de glande mixte ?",
+      "options": [
+        "Il est à la fois muscle et os",
+        "Il a une fonction exocrine (suc digestif) et endocrine (insuline, glucagon)",
+        "Il sécrète uniquement de la bile",
+        "Il filtre l’urine"
+      ],
+      "correctIndex": 1,
+      "explanation": "Acini exocrines + îlots de Langerhans endocrines."
+    },
+    {
+      "question": "À partir de quelle glycémie à jeun (confirmée 2 fois) diagnostique-t-on un diabète ?",
+      "options": [
+        "0,90 g/L",
+        "1,00 g/L",
+        "1,26 g/L",
+        "0,50 g/L"
+      ],
+      "correctIndex": 2,
+      "explanation": "Le seuil diagnostique OMS du diabète est ≥ 1,26 g/L à jeun."
+    },
+    {
+      "question": "Quel mécanisme caractérise le diabète de type 1 ?",
+      "options": [
+        "Insulinorésistance liée au surpoids",
+        "Destruction auto-immune des cellules β pancréatiques",
+        "Excès de glucagon seul",
+        "Manque de foie"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le type 1 (DID) entraîne une carence absolue en insuline."
+    },
+    {
+      "question": "Quel mécanisme caractérise le début du diabète de type 2 ?",
+      "options": [
+        "Absence totale de pancréas",
+        "Insulinorésistance des cellules cibles",
+        "Manque de globules rouges",
+        "Carence en ADH"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les cellules cibles deviennent résistantes à l’action de l’insuline."
+    },
+    {
+      "question": "Que signifie « glycogénogenèse » ?",
+      "options": [
+        "Destruction du glycogène",
+        "Synthèse de glycogène à partir du glucose",
+        "Formation d’urine",
+        "Fabrication d’insuline"
+      ],
+      "correctIndex": 1,
+      "explanation": "Stimulée par l’insuline en cas d’hyperglycémie."
+    },
+    {
+      "question": "Quel organe est particulièrement sensible à une hypoglycémie sévère ?",
+      "options": [
+        "Le cerveau (organe glucodépendant)",
+        "Les ongles",
+        "Les os",
+        "Les tendons"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les neurones dépendent quasi exclusivement du glucose sanguin."
     }
   ],
   "fiche_memo": [
-    "La glycémie normale à jeun est maintenue autour de 1 g/L chez le sujet sain.",
-    "Le pancréas est une glande amphocrine dont la partie endocrine (îlots de Langerhans) régule la glycémie.",
-    "L'insuline (cellules bêta) est l'unique hormone hypoglycémiante de l'organisme.",
-    "Le glucagon (cellules alpha) est une hormone hyperglycémiante agissant principalement sur le foie.",
-    "Le foie est l'organe régulateur central : il stocke le glucose sous forme de glycogène et le libère en cas de besoin.",
-    "Le diabète de type 1 est insulino-dépendant (carence en insuline), tandis que le diabète de type 2 est lié à une insulinorésistance."
+    "Glycémie normale à jeun ≈ 1 g/L (0,8 à 1,1 g/L) ; diabète si ≥ 1,26 g/L à jeun (2 mesures).",
+    "Foie (expérience du foie lavé) : seul organe capable à la fois de stocker (glycogénogenèse) et de libérer du glucose dans le sang (glycogénolyse).",
+    "Pancréas endocrine (îlots de Langerhans) : cellules β → Insuline (seule hormone hypoglycémiante) ; cellules α → Glucagon (hormone hyperglycémiante).",
+    "Hyperglycémie → ↑ insuline → glycogénogenèse (foie, muscles) + lipogenèse (adipeux) → retour à 1 g/L.",
+    "Hypoglycémie → ↑ glucagon → glycogénolyse hépatique → retour à 1 g/L.",
+    "Diabète type 1 (auto-immun, cellules β détruites → insuline vitale) vs type 2 (90 %, insulinorésistance → hygiène de vie + médicaments)."
   ],
   "lexique": [
     {
       "terme": "Glycémie",
-      "definition": "Taux de glucose contenu dans le sang, exprimé en g/L ou en mmol/L."
+      "definition": "Concentration de glucose dans le plasma sanguin (~1 g/L à jeun)."
+    },
+    {
+      "terme": "Glycogène",
+      "definition": "Polymère ramifié de glucose servant de réserve glucidique dans le foie et les muscles."
     },
     {
       "terme": "Insuline",
-      "definition": "Hormone hypoglycémiante sécrétée par les cellules bêta des îlots de Langerhans du pancréas."
+      "definition": "Hormone hypoglycémiante sécrétée par les cellules β des îlots de Langerhans."
     },
     {
       "terme": "Glucagon",
-      "definition": "Hormone hyperglycémiante sécrétée par les cellules alpha des îlots de Langerhans."
+      "definition": "Hormone hyperglycémiante sécrétée par les cellules α et stimulant la glycogénolyse hépatique."
     },
     {
-      "terme": "Glycogénogenèse",
-      "definition": "Processus de synthèse et de stockage du glycogène à partir du glucose dans le foie et les muscles."
+      "terme": "Diabète de type 1 (DID)",
+      "definition": "Diabète auto-immun dû à la destruction des cellules β pancréatiques, traité par insuline."
     },
     {
-      "terme": "Glycogénolyse",
-      "definition": "Réaction d'hydrolyse du glycogène libérant des molécules de glucose dans le sang."
+      "terme": "Diabète de type 2 (DNID)",
+      "definition": "Diabète lié à une insulinorésistance des tissus cibles, favorisé par le surpoids et la sédentarité."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Pancréas",
+      "front": "Quelles hormones sécrètent les cellules β et les cellules α des îlots de Langerhans ?",
+      "back": "Cellules β → Insuline (hypoglycémiante). Cellules α → Glucagon (hyperglycémiante)."
     },
     {
-      "terme": "Insulinorésistance",
-      "definition": "Diminution de la sensibilité des cellules cibles à l'action biologique de l'insuline, caractéristique du diabète de type 2."
+      "tag": "Foie",
+      "front": "Que démontre l’expérience du foie lavé de Claude Bernard ?",
+      "back": "Le foie stocke le glucose sous forme de glycogène insoluble et le libère ensuite en glucose libre dans le sang (glycogénolyse)."
+    },
+    {
+      "tag": "Hyperglycémie",
+      "front": "Comment l’insuline abaisse-t-elle la glycémie après un repas ?",
+      "back": "Elle stimule l’entrée du glucose dans les cellules, la glycogénogenèse (foie + muscles) et la lipogenèse (tissu adipeux)."
+    },
+    {
+      "tag": "Hypoglycémie",
+      "front": "Comment le glucagon corrige-t-il une hypoglycémie ?",
+      "back": "Il agit sur le foie en stimulant la glycogénolyse (hydrolyse du glycogène) pour libérer du glucose dans le sang."
+    },
+    {
+      "tag": "Diabètes",
+      "front": "Différence fondamentale entre diabète de type 1 et diabète de type 2 ?",
+      "back": "Type 1 : destruction auto-immune des cellules β (manque total d’insuline). Type 2 : insulinorésistance des cellules cibles (surpoids/sédentarité)."
+    },
+    {
+      "tag": "Seuils",
+      "front": "Quels sont les seuils de diagnostic du diabète (à jeun) et de la glycosurie ?",
+      "back": "Diabète : glycémie à jeun ≥ 1,26 g/L. Glycosurie (seuil rénal) : glycémie ≥ 1,8 g/L."
     }
   ],
   "metadata_future": {
     "wolof_pret": false
-  },
-  "partie": "Programme officiel",
-  "resume_court": "Ce chapitre aborde les mécanismes physiologiques du maintien de la constance de la glycémie autour de 1 g/L, le rôle central du foie et du pancréas endocrine (insuline et glucagon), ainsi que l'étude comparative des diabètes de type 1 et 2."
+  }
 }

@@ -1,220 +1,288 @@
 {
   "id": "tle-svt-10-structure-muscle",
+  "template": "svt_manuel",
   "niveau": "terminale",
   "serie": "S1, S2",
   "matiere": "svt",
+  "partie": "Partie I — Relations de l’organisme avec le milieu extérieur",
   "numero_chapitre": 10,
   "titre_chapitre": "Structure du muscle strié squelettique",
+  "resume_court": "Échelles d'organisation du muscle strié squelettique (organe, faisceau, fibre musculaire plurinucléée, myofibrille), ultrastructure du sarcomère (stries Z, bande sombre A, bande claire I, zone H), structure moléculaire de l'actine et de la myosine et plaque motrice.",
+  "accroche": "Près de 40 % de la masse de notre corps est constituée de muscles striés squelettiques, véritables moteurs biologiques capables de convertir l'énergie chimique de l'ATP en force mécanique. Leur striation transversale visible au microscope reflète un assemblage moléculaire d'une précision géométrique remarquable : le sarcomère.",
   "duree_heures": 4,
   "objectifs_pedagogiques": [
-    "Décrire les échelles d’organisation du muscle strié squelettique depuis l'organe jusqu'au myofilament.",
-    "Annoter avec précision un sarcomère en identifiant les stries Z, les bandes sombres A, les bandes claires I et la zone H.",
-    "Distinguer la structure moléculaire et biochimique des myofilaments fins d’actine et des myofilaments épais de myosine."
+    "Décrire les différents niveaux d'organisation du muscle strié squelettique, de l'organe macroscopique jusqu'aux myofilaments.",
+    "Annoter l'ultrastructure d'un sarcomère (stries Z, bande sombre A, bande claire I, zone H, ligne M).",
+    "Distinguer la structure moléculaire des filaments fins (actine, tropomyosine, troponine) et des filaments épais (myosine) ainsi que la jonction neuromusculaire."
   ],
   "prerequis": [
-    "Notions de base sur la cellule eucaryote et le cytosquelette.",
-    "Connaissance des tissus excitables et de la membrane plasmique.",
-    "Notions de biochimie moléculaire (protéines, ATP)."
+    "Organisation d'une cellule eucaryote animale et notion de cytosquelette.",
+    "Structure et fonctionnement de la synapse chimique (Leçon 7).",
+    "Notion de protéines contractiles et d'ATP."
   ],
-  "sections": [
+  "introduction": [
+    "Les **muscles striés squelettiques** (comme le biceps, le quadriceps ou le gastrocnémien) sont rattachés aux os par des **tendons** conjonctifs résistants et assurent les mouvements volontaires ainsi que les réflexes posturaux. Ils se distinguent du **muscle cardiaque** (strié mais involontaire) et des **muscles lisses** des viscères (non striés et involontaires).",
+    "L'observation en microscopie optique puis électronique révèle que chaque muscle est une structure emboîtée à plusieurs échelles, dont l'unité contractile élémentaire est le **sarcomère**."
+  ],
+  "problematique": "Quelle est l'organisation structurale et ultrastructurale du muscle strié squelettique qui explique son aspect strié et sa capacité à se contracter ?",
+  "schemas": [
     {
-      "titre": "1. Organisation macroscopique et microscopique du muscle strié squelettique",
-      "explication_complete": [
-        "Le muscle strié squelettique est un organe effecteur du mouvement, relié aux os par l'intermédiaire de tendons. À l'échelle macroscopique, un muscle entier est entouré d'une enveloppe conjonctive externe appelée épimysium. En coupe transversale, il apparaît constitué de faisceaux musculaires délimités par le périmysium.",
-        "Chaque faisceau musculaire est un ensemble de cellules géantes plurinucléées appelées fibres musculaires ou myocytes. Chaque fibre musculaire est elle-même enveloppée d'une fine couche conjonctive, l'endomysium, et possède une membrane plasmique spécifique nommée sarcolemme. Le cytoplasme de la fibre musculaire, le sarcoplasme, contient de nombreux noyaux rejetés en périphérie ainsi qu'un organite contractile spécialisé : la myofibrille.",
-        "Les myofibrilles occupent la quasi-totalité du volume intracellulaire. Observées en microscopie photonique et électronique, elles présentent une alternance régulière de bandes claires et de bandes sombres, conférant au muscle son aspect strié caractéristique."
-      ],
-      "encadres": [
-        {
-          "type": "REGLE",
-          "titre": "Hiérarchie structurelle du muscle",
-          "contenu": "Le muscle strié squelettique suit une organisation emboîtée rigoureuse : Muscle entier -> Faisceaux musculaires -> Fibres musculaires (cellules) -> Myofibrilles -> Myofilaments (actine et myosine)."
-        }
-      ],
-      "formules": []
-    },
-    {
-      "titre": "2. Ultrastructure du sarcomère et cartographie des bandes",
-      "explication_complete": [
-        "L'unité fonctionnelle et anatomique de la contraction musculaire est le sarcomère, segment de myofibrille compris entre deux stries Z successives. L'observation en microscopie électronique à transmission permet de détailler la zonation précise du sarcomère.",
-        "Au centre du sarcomère se trouve la bande sombre, dite bande A (anisotrope en lumière polarisée). Elle est traversée en son milieu par une zone plus claire, la zone H, elle-même recoupée en son centre par la ligne M. De part et d'autre de la bande A, on trouve les bandes claires (isotropes), ou bandes I, chacune étant coupée en son milieu par une strie Z dense et sombre.",
-        "Cette alternance architecturale est directement corrélée à l'interpénétration de deux types de myofilaments protéiques : les myofilaments épais de myosine ancrés au niveau de la ligne M et s'étendant dans toute la bande A, et les myofilaments fins d'actine ancrés au niveau de la strie Z et s'étendant dans la bande I et une partie de la bande A."
-      ],
-      "encadres": [
-        {
-          "type": "METHODE",
-          "titre": "Comment annoter un sarcomère au baccalauréat",
-          "contenu": "Pour représenter ou annoter un sarcomère : 1. Tracer deux lignes verticales sombres et parallèles pour matérialiser les stries Z. 2. Entre ces stries Z, dessiner la bande I (clair), la bande A (sombre), et matérialiser la zone H au centre de la bande A. 3. Placer les filaments fins rattachés aux stries Z et les filaments épais centrés sur la ligne M."
-        }
-      ],
-      "formules": [
-        "\\text{Longueur du sarcomère } (L) = \\text{Bande I} + \\text{Bande A}"
+      "id": "schema-echelles-muscle",
+      "titre": "Échelles d’organisation du muscle strié squelettique",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 740 220\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Échelles d'organisation du muscle squelettique\">\n  <rect x=\"0\" y=\"0\" width=\"740\" height=\"220\" fill=\"#ffffff\"/>\n  <!-- 1. Muscle entier -->\n  <path d=\"M 22 106 L 62 96 C 92 60 158 60 186 96 L 186 124 C 158 160 92 160 62 124 L 22 114 Z\" fill=\"#e89ca8\" stroke=\"#9c4252\" stroke-width=\"2\"/>\n  <rect x=\"18\" y=\"100\" width=\"34\" height=\"20\" rx=\"6\" fill=\"#f1f5f9\" stroke=\"#94a3b8\" stroke-width=\"1.5\"/>\n  <!-- 2. Faisceau qui sort -->\n  <ellipse cx=\"186\" cy=\"110\" rx=\"14\" ry=\"28\" fill=\"#d97e8d\" stroke=\"#8c3847\" stroke-width=\"1.6\"/>\n  <rect x=\"186\" y=\"88\" width=\"122\" height=\"44\" fill=\"#f2b3be\" stroke=\"#9c4252\" stroke-width=\"1.6\"/>\n  <ellipse cx=\"308\" cy=\"110\" rx=\"10\" ry=\"22\" fill=\"#e08a98\" stroke=\"#8c3847\" stroke-width=\"1.5\"/>\n  <!-- 3. Fibre musculaire (cellule plurinucléée) -->\n  <rect x=\"308\" y=\"94\" width=\"140\" height=\"32\" fill=\"#f8cdd4\" stroke=\"#9c4252\" stroke-width=\"1.5\"/>\n  <ellipse cx=\"352\" cy=\"98\" rx=\"8\" ry=\"3\" fill=\"#1e3a6e\"/>\n  <ellipse cx=\"404\" cy=\"122\" rx=\"8\" ry=\"3\" fill=\"#1e3a6e\"/>\n  <ellipse cx=\"448\" cy=\"110\" rx=\"8\" ry=\"16\" fill=\"#e89ca8\" stroke=\"#8c3847\" stroke-width=\"1.4\"/>\n  <!-- 4. Myofibrille striée -->\n  <rect x=\"448\" y=\"100\" width=\"145\" height=\"20\" fill=\"#ffffff\" stroke=\"#64748b\" stroke-width=\"1.5\"/>\n  <g fill=\"#8c4a58\">\n    <rect x=\"460\" y=\"101\" width=\"18\" height=\"18\"/><rect x=\"492\" y=\"101\" width=\"18\" height=\"18\"/>\n    <rect x=\"524\" y=\"101\" width=\"18\" height=\"18\"/><rect x=\"556\" y=\"101\" width=\"18\" height=\"18\"/>\n  </g>\n  <!-- 5. Myofilaments (actine/myosine) -->\n  <g stroke=\"#b83b2a\" stroke-width=\"2.6\">\n    <line x1=\"604\" y1=\"104\" x2=\"698\" y2=\"104\"/><line x1=\"604\" y1=\"116\" x2=\"698\" y2=\"116\"/>\n  </g>\n  <g stroke=\"#1e3a6e\" stroke-width=\"1.5\">\n    <line x1=\"596\" y1=\"100\" x2=\"646\" y2=\"100\"/><line x1=\"654\" y1=\"100\" x2=\"704\" y2=\"100\"/>\n    <line x1=\"596\" y1=\"110\" x2=\"646\" y2=\"110\"/><line x1=\"654\" y1=\"110\" x2=\"704\" y2=\"110\"/>\n    <line x1=\"596\" y1=\"120\" x2=\"646\" y2=\"120\"/><line x1=\"654\" y1=\"120\" x2=\"704\" y2=\"120\"/>\n  </g>\n  <!-- Pastilles 1 à 5 -->\n  <g font-family=\"system-ui, sans-serif\" font-size=\"11\" fill=\"#1e293b\" text-anchor=\"middle\">\n    <line x1=\"116\" y1=\"66\" x2=\"116\" y2=\"38\" stroke=\"#475569\" stroke-width=\"1\"/>\n    <circle cx=\"116\" cy=\"30\" r=\"9.5\" fill=\"#ffffff\" stroke=\"#1e3a6e\" stroke-width=\"1.4\"/>\n    <text x=\"116\" y=\"34\" font-weight=\"700\" fill=\"#1e3a6e\">1</text>\n    <text x=\"116\" y=\"178\" class=\"svt-label-text\">Muscle + tendon</text>\n\n    <line x1=\"248\" y1=\"88\" x2=\"248\" y2=\"38\" stroke=\"#475569\" stroke-width=\"1\"/>\n    <circle cx=\"248\" cy=\"30\" r=\"9.5\" fill=\"#ffffff\" stroke=\"#1e3a6e\" stroke-width=\"1.4\"/>\n    <text x=\"248\" y=\"34\" font-weight=\"700\" fill=\"#1e3a6e\">2</text>\n    <text x=\"248\" y=\"178\" class=\"svt-label-text\">Faisceau</text>\n\n    <line x1=\"378\" y1=\"94\" x2=\"378\" y2=\"38\" stroke=\"#475569\" stroke-width=\"1\"/>\n    <circle cx=\"378\" cy=\"30\" r=\"9.5\" fill=\"#ffffff\" stroke=\"#1e3a6e\" stroke-width=\"1.4\"/>\n    <text x=\"378\" y=\"34\" font-weight=\"700\" fill=\"#1e3a6e\">3</text>\n    <text x=\"378\" y=\"178\" class=\"svt-label-text\">Fibre musculaire</text>\n\n    <line x1=\"518\" y1=\"100\" x2=\"518\" y2=\"38\" stroke=\"#475569\" stroke-width=\"1\"/>\n    <circle cx=\"518\" cy=\"30\" r=\"9.5\" fill=\"#ffffff\" stroke=\"#1e3a6e\" stroke-width=\"1.4\"/>\n    <text x=\"518\" y=\"34\" font-weight=\"700\" fill=\"#1e3a6e\">4</text>\n    <text x=\"518\" y=\"178\" class=\"svt-label-text\">Myofibrille striée</text>\n\n    <line x1=\"650\" y1=\"96\" x2=\"650\" y2=\"38\" stroke=\"#475569\" stroke-width=\"1\"/>\n    <circle cx=\"650\" cy=\"30\" r=\"9.5\" fill=\"#ffffff\" stroke=\"#1e3a6e\" stroke-width=\"1.4\"/>\n    <text x=\"650\" y=\"34\" font-weight=\"700\" fill=\"#1e3a6e\">5</text>\n    <text x=\"650\" y=\"178\" class=\"svt-label-text\">Myofilaments</text>\n  </g>\n</svg>",
+      "legende": [
+        { "num": 1, "label": "muscle strié squelettique relié à l'os par un tendon" },
+        { "num": 2, "label": "faisceau de fibres musculaires entouré de tissu conjonctif" },
+        { "num": 3, "label": "fibre musculaire (cellule géante plurinucléée)" },
+        { "num": 4, "label": "myofibrille cylindrique à striation transversale" },
+        { "num": 5, "label": "myofilaments d'actine (fins) et de myosine (épais)" }
       ]
     },
     {
-      "titre": "3. Nature moléculaire des myofilaments : actine et myosine",
-      "explication_complete": [
-        "Les myofilaments fins d'actine sont constitués principalement de trois protéines : l'actine globulaire (actine G polymérisée en actine F), la tropomyosine (longue molécule filamenteuse logée dans le sillon de l'hélice d'actine) et la troponine (complexe protéique globulaire fixé à intervalles réguliers sur la tropomyosine).",
-        "Les myofilaments épais de myosine sont formés par l'assemblage de nombreuses molécules de myosine. Chaque molécule de myosine possède une queue fibreuse et deux têtes globulaires dotées d'une activité ATPasique et d'un site de liaison spécifique pour l'actine. Ces têtes font saillie à la surface du filament épais et jouent un rôle moteur fondamental dans le mécanisme contractile."
-      ],
-      "encadres": [
-        {
-          "type": "ATTENTION",
-          "titre": "Confusion fréquente sur les bandes",
-          "contenu": "Ne pas confondre la bande A (anisotrope, qui contient l'ensemble des filaments épais de myosine et la zone de chevauchement avec l'actine) et la bande I (isotrope, qui ne contient que des filaments fins d'actine)."
-        }
-      ],
-      "formules": []
+      "id": "schema-sarcomere",
+      "titre": "Ultrastructure d’un sarcomère au repos (unité contractile de la myofibrille)",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 740 245\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Ultrastructure d'un sarcomère au repos\">\n  <rect x=\"0\" y=\"0\" width=\"740\" height=\"245\" fill=\"#ffffff\"/>\n  <!-- Fonds zones I, A, H -->\n  <rect x=\"92\" y=\"64\" width=\"96\" height=\"118\" fill=\"#f8fafc\"/>\n  <rect x=\"188\" y=\"64\" width=\"364\" height=\"118\" fill=\"#edf2f8\"/>\n  <rect x=\"320\" y=\"64\" width=\"100\" height=\"118\" fill=\"#ffffff\" opacity=\"0.85\"/>\n  <rect x=\"552\" y=\"64\" width=\"96\" height=\"118\" fill=\"#f8fafc\"/>\n  <!-- Stries Z (1) -->\n  <line x1=\"92\" y1=\"58\" x2=\"92\" y2=\"188\" stroke=\"#1e293b\" stroke-width=\"4.5\"/>\n  <line x1=\"648\" y1=\"58\" x2=\"648\" y2=\"188\" stroke=\"#1e293b\" stroke-width=\"4.5\"/>\n  <!-- Ligne M centrale (5) -->\n  <line x1=\"370\" y1=\"64\" x2=\"370\" y2=\"182\" stroke=\"#94a3b8\" stroke-width=\"2\" stroke-dasharray=\"4 3\"/>\n  <!-- Filaments fins d'actine (bleu, 6) -->\n  <g stroke=\"#1e3a6e\" stroke-width=\"2.4\">\n    <line x1=\"94\" y1=\"80\" x2=\"320\" y2=\"80\"/><line x1=\"420\" y1=\"80\" x2=\"646\" y2=\"80\"/>\n    <line x1=\"94\" y1=\"112\" x2=\"320\" y2=\"112\"/><line x1=\"420\" y1=\"112\" x2=\"646\" y2=\"112\"/>\n    <line x1=\"94\" y1=\"144\" x2=\"320\" y2=\"144\"/><line x1=\"420\" y1=\"144\" x2=\"646\" y2=\"144\"/>\n    <line x1=\"94\" y1=\"172\" x2=\"320\" y2=\"172\"/><line x1=\"420\" y1=\"172\" x2=\"646\" y2=\"172\"/>\n  </g>\n  <!-- Filaments épais de myosine (rouge, 7) -->\n  <g stroke=\"#b83b2a\" stroke-width=\"5.5\" stroke-linecap=\"round\">\n    <line x1=\"192\" y1=\"96\" x2=\"548\" y2=\"96\"/>\n    <line x1=\"192\" y1=\"128\" x2=\"548\" y2=\"128\"/>\n    <line x1=\"192\" y1=\"158\" x2=\"548\" y2=\"158\"/>\n  </g>\n  <!-- Accolades supérieures : 1/2 I, A, H, 1/2 I -->\n  <g stroke=\"#475569\" stroke-width=\"1.3\" fill=\"none\">\n    <path d=\"M 92 48 L 186 48\"/><path d=\"M 190 48 L 550 48\"/><path d=\"M 554 48 L 648 48\"/>\n    <path d=\"M 320 202 L 420 202\"/>\n    <path d=\"M 92 224 L 648 224\"/>\n  </g>\n  <g font-family=\"system-ui, sans-serif\" font-size=\"11\" font-weight=\"700\" text-anchor=\"middle\">\n    <circle cx=\"92\" cy=\"24\" r=\"9.5\" fill=\"#ffffff\" stroke=\"#1e3a6e\" stroke-width=\"1.4\"/><text x=\"92\" y=\"28\" fill=\"#1e3a6e\">1</text>\n    <circle cx=\"140\" cy=\"32\" r=\"9.5\" fill=\"#ffffff\" stroke=\"#1e3a6e\" stroke-width=\"1.4\"/><text x=\"140\" y=\"36\" fill=\"#1e3a6e\">2</text>\n    <circle cx=\"370\" cy=\"32\" r=\"9.5\" fill=\"#ffffff\" stroke=\"#1e3a6e\" stroke-width=\"1.4\"/><text x=\"370\" y=\"36\" fill=\"#1e3a6e\">3</text>\n    <circle cx=\"370\" cy=\"202\" r=\"9.5\" fill=\"#ffffff\" stroke=\"#1e3a6e\" stroke-width=\"1.4\"/><text x=\"370\" y=\"206\" fill=\"#1e3a6e\">4</text>\n    <text x=\"370\" y=\"240\" fill=\"#1e3a6e\" class=\"svt-label-text\">1 SARCOMÈRE (≈ 2,5 µm au repos)</text>\n    <text x=\"255\" y=\"212\" fill=\"#1e3a6e\" class=\"svt-label-text\">5 : Actine (fin)</text>\n    <text x=\"505\" y=\"212\" fill=\"#b83b2a\" class=\"svt-label-text\">6 : Myosine (épais)</text>\n  </g>\n</svg>",
+      "legende": [
+        { "num": 1, "label": "strie Z (limite du sarcomère où s'ancrent les filaments fins)" },
+        { "num": 2, "label": "demi-bande claire I (uniquement filaments fins d'actine)" },
+        { "num": 3, "label": "bande sombre A (toute la longueur des filaments épais de myosine)" },
+        { "num": 4, "label": "zone claire H au centre de A (uniquement filaments épais de myosine)" },
+        { "num": 5, "label": "myofilament fin d'actine (+ tropomyosine et troponine)" },
+        { "num": 6, "label": "myofilament épais de myosine (avec têtes globulaires ATPasiques)" }
+      ]
     }
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Quelle est la particularité nucléaire d'une fibre musculaire striée squelettique ?",
+      "options": [
+        "Elle est dépourvue de noyau",
+        "Elle possède un seul noyau central",
+        "C'est une cellule géante plurinucléée à noyaux refoulés en périphérie",
+        "Elle se divise par mitose toutes les heures"
+      ],
+      "correctIndex": 2,
+      "explanation": "Issue de la fusion de nombreux myoblastes, la fibre musculaire squelettique est un syncytium plurinucléé."
+    },
+    {
+      "question": "Qu'est-ce qui délimite exactement un sarcomère le long d'une myofibrille ?",
+      "options": [
+        "Deux bandes A successives",
+        "Deux stries Z consécutives",
+        "Deux zones H consécutives",
+        "Deux noyaux voisins"
+      ],
+      "correctIndex": 1,
+      "explanation": "Un sarcomère est le segment de myofibrille compris entre deux stries Z successives."
+    },
+    {
+      "question": "Quels myofilaments trouve-t-on dans la bande claire I d'un sarcomère ?",
+      "options": [
+        "Uniquement des filaments épais de myosine",
+        "Uniquement des filaments fins d'actine",
+        "Des filaments d'actine et de myosine superposés",
+        "Aucun filament protéique"
+      ],
+      "correctIndex": 1,
+      "explanation": "La bande claire I contient exclusivement des filaments fins d'actine ancrés sur la strie Z."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "I. Échelles d’organisation du muscle strié squelettique",
+      "sous_sections": [
+        {
+          "numero": "A",
+          "titre": "Du muscle entier à la fibre musculaire plurinucléée",
+          "contenu": [
+            "Un muscle strié squelettique est enveloppé d'une gaine conjonctive (épimysium) et découpé en **faisceaux** (entourés de périmysium) contenant chacun des centaines de **fibres musculaires** (ou rhabdomyocytes). Chaque fibre musculaire est une cellule géante cylindrique pouvant atteindre plusieurs centimètres de long, limitée par une membrane plasmique excitable appelée **sarcolemme**.",
+            "Son cytoplasme (**sarcoplasme**) contient de nombreux **noyaux** refoulés en périphérie, d'innombrables **mitochondries** (production d'ATP), des réserves de **glycogène** et de **myoglobine** (pigment rouge fixant l'$\\text{O}_2$), un **réticulum sarcoplasmique** très développé stockant les ions **$Ca^{2+}$**, ainsi que des faisceaux parallèles de **myofibrilles** contractiles."
+          ],
+          "schema_ids": ["schema-echelles-muscle"],
+          "encadres_svt": [
+            {
+              "type": "definition",
+              "titre": "TRIADE : TUBULES T ET RÉTICULUM SARCOPLASMIQUE",
+              "contenu": "Le sarcolemme s'invagine en profondeur pour former les **tubules transverses (tubules T)** qui conduisent le potentiel d'action au contact des citernes du **réticulum sarcoplasmique** riches en $Ca^{2+}$."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "II. Ultrastructure du sarcomère et biochimie des myofilaments",
+      "sous_sections": [
+        {
+          "numero": "A",
+          "titre": "Organisation du sarcomère et origine de la striation",
+          "contenu": [
+            "Chaque myofibrille est formée de la répétition en série d'unités contractiles identiques de $2{,}5\\,\\mu\\text{m}$ de long : les **sarcomères**, compris entre deux **stries Z**. L'alignement parfait des sarcomères de toutes les myofibrilles donne à la fibre son aspect strié transversal : une alternance de **bandes sombres A** (anisotropes, contenant toute la longueur des filaments épais de myosine et les extrémités des filaments fins d'actine) et de **bandes claires I** (isotropes, contenant uniquement des filaments fins d'actine). Au centre de chaque bande A se trouve une région plus claire, la **zone H** (uniquement de la myosine), traversée par la **ligne M**."
+          ],
+          "schema_ids": ["schema-sarcomere"]
+        },
+        {
+          "numero": "B",
+          "titre": "Structure moléculaire de l’actine et de la myosine",
+          "contenu": [
+            "Les **filaments fins** ($5$–$7\\text{ nm}$) sont formés d'une double hélice d'**actine** associée à deux protéines régulatrices : la **tropomyosine** (qui masque au repos les sites de fixation de la myosine sur l'actine) et la **troponine** (qui possède des sites de fixation pour les ions **$Ca^{2+}$**).",
+            "Les **filaments épais** ($15\\text{ nm}$) sont des faisceaux de molécules de **myosine** possédant chacune une queue fibreuse et deux **têtes globulaires** mobiles douées d'une activité **ATPasique** (capables d'hydrolyser l'ATP et de se lier à l'actine pour former des ponts actomyosine)."
+          ],
+          "encadres_svt": [
+            {
+              "type": "synthese",
+              "titre": "CORRESPONDANCE ENTRE BANDES ET MYOFILAMENTS",
+              "contenu": "**Bande I** = Actine seule · **Zone H** = Myosine seule · **Zones sombres latérales de la bande A** = Superposition Actine + Myosine (où se forment les ponts contractiles)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titre": "III. La jonction neuromusculaire (plaque motrice) et l’unité motrice",
+      "sous_sections": [
+        {
+          "numero": "A",
+          "titre": "Innervation des fibres musculaires squelettiques",
+          "contenu": [
+            "Chaque fibre musculaire squelettique est commandée par la ramification terminale d'un **motoneurone $\\alpha$** au niveau d'une synapse chimique excitatrice géante à **acétylcholine** appelée **plaque motrice** (ou jonction neuromusculaire). L'ensemble formé par un motoneurone et toutes les fibres musculaires qu'il innerve constitue une **unité motrice** : petite (5 à 10 fibres) pour les mouvements fins (œil, doigts), grande (plus de 500 fibres) pour les muscles puissants (quadriceps)."
+          ],
+          "encadres_svt": [
+            {
+              "type": "attention",
+              "titre": "MYASTHÉNIE ET CURARE AU NIVEAU DE LA PLAQUE MOTRICE",
+              "contenu": "Tout blocage des récepteurs à acétylcholine sur le sarcolemme (par le **curare**, un venin neurotoxique ou des auto-anticorps dans la **myasthénie**) empêche la transmission du PA moteur et provoque une faiblesse ou paralysie musculaire flasque."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "conclusion": [
+    "L'architecture emboîtée du muscle strié squelettique, jusqu'au sarcomère et à ses myofilaments d'actine et de myosine entourés du réticulum sarcoplasmique riche en $Ca^{2+}$, explique parfaitement sa striation et son aptitude à la contraction.",
+    "La Leçon 11 étudie les aspects mécaniques, moléculaires et énergétiques du **fonctionnement du muscle squelettique**."
+  ],
+  "vocabulaire": [
+    { "mot": "Fibre musculaire", "sens": "cellule musculaire striée géante, cylindrique et plurinucléée, riche en myofibrilles" },
+    { "mot": "Sarcolemme", "sens": "membrane plasmique excitable de la fibre musculaire, formant des tubules T" },
+    { "mot": "Réticulum sarcoplasmique", "sens": "réseau membranaire interne stockant les ions Ca2+ indispensables à la contraction" },
+    { "mot": "Sarcomère", "sens": "unité structurale et fonctionnelle contractile de la myofibrille comprise entre deux stries Z" },
+    { "mot": "Actine / Myosine", "sens": "protéines contractiles formant respectivement les filaments fins et les filaments épais" },
+    { "mot": "Plaque motrice", "sens": "synapse neuromusculaire excitatrice à acétylcholine entre un motoneurone α et une fibre musculaire" }
   ],
   "exercices": [
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Analyse dimensionnelle d'un sarcomère au repos",
-      "enonce": "Dans un muscle squelettique de athlète sénégalais au repos, mesuré en microscopie électronique, un sarcomère présente une longueur totale de $2,2 \\mu\\text{m}$. La bande A mesure $1,5 \\mu\\text{m}$ de long et la zone H mesure $0,4 \\mu\\text{m}$. Calculez la longueur de la bande I et la longueur d'un filament fin d'actine.",
+      "titre": "Échelles d'organisation et annotation du sarcomère",
+      "enonce": "1. Classer du plus grand au plus petit : myofilament, muscle, myofibrille, faisceau, fibre musculaire, sarcomère.\n2. Indiquer quels myofilaments sont présents dans la bande I, la zone H et les parties latérales de la bande A.\n3. Quel est le rôle du réticulum sarcoplasmique ?",
       "corrige_etapes": [
-        "1. Rappeler la relation entre la longueur du sarcomère et ses composants : $L_{\\text{sarcomère}} = \\text{Bande A} + 2 \\times \\text{Bande I/2}$ ou directement déduire la bande I sachant que $L_{\\text{sarcomère}} = \\text{Bande A} + 2 \\times \\text{demi-bande I}$.",
-        "2. Calculer la longueur totale des deux bandes I : $2 \\times \\text{Bande I} = L_{\\text{sarcomère}} - \\text{Bande A} = 2,2 - 1,5 = 0,7 \\mu\\text{m}$.",
-        "3. En déduire la longueur d'une bande I : $\\text{Bande I} = \\frac{0,7}{2} = 0,35 \\mu\\text{m}$.",
-        "4. Pour calculer la longueur du filament fin, noter qu'il s'étend de la strie Z jusqu'au bord externe de la zone H. La portion de filament fin dans la bande I est égale à la moitié de la bande I ($0,35 \\mu\\text{m}$), et la portion dans la bande A (hors zone H) est $(\\text{Bande A} - \\text{Zone H}) / 2 = (1,5 - 0,4) / 2 = 1,1 / 2 = 0,55 \\mu\\text{m}$.",
-        "5. Sommer ces deux portions : $L_{\\text{filament fin}} = 0,35 + 0,55 = 0,90 \\mu\\text{m}$."
+        "1. Muscle > Faisceau > Fibre musculaire > Myofibrille > Sarcomère > Myofilament.",
+        "2. Bande I = actine seule ; zone H = myosine seule ; bords sombres de la bande A = superposition actine + myosine.",
+        "3. Le réticulum sarcoplasmique stocke les ions $Ca^{2+}$ au repos et les libère dans le sarcoplasme à l'arrivée d'un PA musculaire."
       ],
-      "necessite_schema": false
+      "necessite_schema": true,
+      "description_schema": "Schéma annoté d'un sarcomère."
     },
     {
       "numero": 2,
-      "type": "Approfondissement",
-      "titre": "Organisation ultrastructurale et biochimique",
-      "enonce": "Un technicien de laboratoire analyse un échantillon de tissu musculaire prélevé sur un sprinter de l'ufa à Dakar. Par des techniques d'immunofluorescence, il met en évidence la répartition de la troponine et de la myosine. Expliquez le rôle biochimique de ces deux protéines dans l'architecture et le fonctionnement du myofilament.",
+      "type": "Application",
+      "titre": "Rôles moléculaires de la troponine, de la tropomyosine et de la myosine",
+      "enonce": "Associer à chacune des quatre protéines musculaires (actine, myosine, tropomyosine, troponine) son filament d'appartenance et sa fonction précise.",
       "corrige_etapes": [
-        "1. Définir la myosine : protéine constitutive des filaments épais, caractérisée par une queue et des têtes globulaires capables de lier l'actine et de hydrolyser l'ATP.",
-        "2. Définir la troponine : protéine associée au filament fin (avec l'actine et la tropomyosine), possédant un site de fixation pour les ions calcium $\\text{Ca}^{2+}$.",
-        "3. Expliquer l'interaction : au repos, la tropomyosine masque les sites de liaison actine-myosine. La fixation des ions $\\text{Ca}^{2+}$ sur la troponine induit un changement conformationnel qui déplace la tropomyosine et libère l'accès aux têtes de myosine."
+        "Actine : filament fin, porte les sites d'ancrage pour les têtes de myosine.",
+        "Tropomyosine : filament fin, masque au repos les sites de fixation de la myosine sur l'actine.",
+        "Troponine : filament fin, fixe les ions $Ca^{2+}$ et déplace la tropomyosine pour démasquer l'actine.",
+        "Myosine : filament épais, possède des têtes globulaires ATPasiques qui forment les ponts actomyosine et tirent l'actine."
       ],
       "necessite_schema": false
     },
     {
       "numero": 3,
-      "type": "Sujet_Examen",
-      "titre": "Restitution des connaissances sur le sarcomère (S1-S2)",
-      "enonce": "À l'aide d'un texte scientifique structuré, décrivez l'ultrastructure d'un sarcomère en précisant la nature chimique et la disposition spatiale des myofilaments qui le composent.",
+      "type": "Approfondissement",
+      "titre": "Calcul du nombre de sarcomères le long d'une fibre musculaire",
+      "enonce": "Une fibre musculaire au repos mesure $5\\text{ cm}$ de long et chaque sarcomère mesure $2{,}5\\,\\mu\\text{m}$.\n1. Calculer le nombre de sarcomères disposés en série le long d'une myofibrille de cette fibre.\n2. Lors d'une contraction maximale, chaque sarcomère raccourcit de $20\\,\\%$. Calculer la nouvelle longueur d'un sarcomère et le raccourcissement total de la fibre.",
       "corrige_etapes": [
-        "1. Introduction définissant le sarcomère comme l'unité structurale et fonctionnelle de la myofibrille, délimitée par deux stries Z.",
-        "2. Description de la zonation (bandes claires I, bandes sombres A, zone H, ligne M).",
-        "3. Description des myofilaments fins (actine, troponine, tropomyosine) ancrés aux stries Z.",
-        "4. Description des myofilaments épais (myosine) localisés dans la bande A et centrés sur la ligne M.",
-        "5. Conclusion synthétique soulignant la complémentarité entre organisation géométrique et fonction contractile."
+        "1. $L = 5\\text{ cm} = 50\\,000\\,\\mu\\text{m}$. Nombre de sarcomères : $N = \\frac{50\\,000}{2{,}5} = 20\\,000$ sarcomères en série.",
+        "2. Nouvelle longueur d'un sarcomère : $2{,}5 \\times 0{,}80 = 2{,}0\\,\\mu\\text{m}$. Raccourcissement total de la fibre : $20\\,000 \\times 0{,}5\\,\\mu\\text{m} = 10\\,000\\,\\mu\\text{m} = 1{,}0\\text{ cm}$."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Comparaison de deux unités motrices (œil vs quadriceps)",
+      "enonce": "Un muscle moteur de l'œil possède des unités motrices de 8 fibres par motoneurone, alors que le quadriceps possède des unités motrices de 800 fibres par motoneurone. Expliquer l'intérêt fonctionnel de cette différence structurale.",
+      "corrige_etapes": [
+        "Dans l'œil, de petites unités motrices permettent de graduer très finement la force et d'effectuer des mouvements oculaires d'une extrême précision.",
+        "Dans le quadriceps, de grandes unités motrices permettent de recruter rapidement un grand nombre de fibres pour développer une force importante (course, saut, posture)."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "Type BAC S2 — Maîtrise des connaissances : organisation ultrastructurale du muscle strié",
+      "enonce": "Partie I — Maîtrise des connaissances (Type BAC S2, 6 points).\nDans un exposé clair et structuré illustré par le schéma annoté d'un sarcomère au repos, présenter les différentes échelles d'organisation du muscle strié squelettique, l'origine de sa striation transversale et les caractéristiques moléculaires de ses myofilaments.",
+      "corrige_etapes": [
+        "Introduction : Rôle moteur du muscle strié squelettique et annonce du plan.",
+        "I. Organisation hiérarchique : muscle → faisceau → fibre plurinucléée (sarcolemme, tubules T, réticulum sarcoplasmique, mitochondries, glycogène, myoglobine) → myofibrilles.",
+        "II. Ultrastructure du sarcomère et myofilaments : schéma annoté complet (stries Z, bande A, bande I, zone H, ligne M). Composition moléculaire des filaments fins (actine + tropomyosine + troponine) et épais (myosine à têtes ATPasiques). Expliquer la striation par l'alignement des bandes A et I.",
+        "Conclusion : Cette organisation ultra-précise prépare le glissement des myofilaments lors de la contraction."
       ],
       "necessite_schema": true,
-      "description_schema": "Schéma annoté d'un sarcomère montrant les stries Z, la bande I, la bande A, la zone H, la ligne M, ainsi que les myofilaments d'actine (fins) et de myosine (épais)."
+      "description_schema": "Schéma annoté d'un sarcomère au repos."
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Type BAC S2 — Exploitation de coupes transversales de sarcomère au MET",
+      "enonce": "Partie II — Compétences méthodologiques (Type BAC S2).\nAu microscope électronique, trois coupes transversales (C1, C2, C3) réalisées à différents niveaux d'un même sarcomère montrent :\n- C1 : uniquement des points fins (6 nm) régulièrement espacés.\n- C2 : uniquement des gros points (15 nm) en réseau hexagonal.\n- C3 : chaque gros point (15 nm) est entouré par 6 points fins (6 nm).\nIdentifier précisément la région du sarcomère traversée par chaque coupe C1, C2 et C3, et justifier.",
+      "corrige_etapes": [
+        "C1 (filaments fins d'actine seuls) correspond à la BANDE CLAIRE I.",
+        "C2 (filaments épais de myosine seuls) correspond à la ZONE CLAIRE H (au centre de la bande A).",
+        "C3 (superposition myosine entourée de 6 filaments d'actine) correspond aux ZONES SOMBRES LATÉRALES DE LA BANDE A (zone de chevauchement contractile)."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [
-    {
-      "question": "Quelle est l'unité structurale et fonctionnelle du muscle strié squelettique comprise entre deux stries Z ?",
-      "options": [
-        "La fibre musculaire",
-        "Le sarcomère",
-        "La myofibrille",
-        "Le fascicule"
-      ],
-      "correctIndex": 1,
-      "explanation": "Le sarcomère est le segment de myofibrille situé entre deux stries Z successives, constituant l'unité contractile de base."
-    },
-    {
-      "question": "De quoi est principalement constituée la bande claire (bande I) d'un sarcomère ?",
-      "options": [
-        "Uniquement de myofilaments épais de myosine",
-        "De myofilaments fins d'actine uniquement",
-        "De la zone H et de la ligne M",
-        "D'un chevauchement d'actine et de myosine"
-      ],
-      "correctIndex": 1,
-      "explanation": "La bande I est isotrope et ne contient que des myofilaments fins d'actine ancrés à la strie Z."
-    },
-    {
-      "question": "Où sont ancrés les myofilaments épais de myosine au sein du sarcomère ?",
-      "options": [
-        "Sur la strie Z",
-        "Sur le sarcolemme",
-        "Au niveau de la ligne M",
-        "Directement sur la tropomyosine"
-      ],
-      "correctIndex": 2,
-      "explanation": "Les myofilaments épais de myosine sont maintenus au centre de la bande A au niveau de la ligne M."
-    },
-    {
-      "question": "Quelle protéine fixe les ions calcium lors de l'initiation de la contraction musculaire ?",
-      "options": [
-        "L'actine G",
-        "La myosine",
-        "La troponine",
-        "La dystrophine"
-      ],
-      "correctIndex": 2,
-      "explanation": "Le complexe de la troponine possède des sites récepteurs spécifiques pour les ions calcium libérés par le réticulum sarcoplasmique."
-    },
-    {
-      "question": "Comment appelle-t-on la membrane plasmique qui enveloppe une fibre musculaire ? Joue un rôle clé dans la propagation du potentiel d'action.",
-      "options": [
-        "Le sarcolemme",
-        "Le sarcoplasme",
-        "L'épimysium",
-        "Le périmysium"
-      ],
-      "correctIndex": 0,
-      "explanation": "Le sarcolemme est la membrane plasmique de la fibre musculaire squelettique."
-    },
-    {
-      "question": "Quelle est la caractéristique morphologique majeure d'une fibre musculaire squelettique en microscopie ? C'est une cellule...",
-      "options": [
-        "Anuclée",
-        "Mononucléée centrale",
-        "Multinucléée périphérique",
-        "Binucléée"
-      ],
-      "correctIndex": 2,
-      "explanation": "La fibre musculaire est un syncytium cellulaire plurinucléée (multinucléée) dont les noyaux sont rejetés en périphérie sous le sarcolemme."
-    }
+    { "question": "Comment appelle-t-on la membrane plasmique d'une fibre musculaire ?", "options": ["Sarcoplasme", "Sarcolemme", "Épinèvre", "Myofibrille"], "correctIndex": 1, "explanation": "Le sarcolemme est la membrane plasmique excitable qui s'invagine en tubules T." },
+    { "question": "Quel organite intracellulaire stocke les ions Ca2+ dans la fibre musculaire ?", "options": ["Le noyau", "Le réticulum sarcoplasmique", "Le ribosome", "La vacuole"], "correctIndex": 1, "explanation": "Les citernes du réticulum sarcoplasmique libèrent le Ca2+ à l'arrivée du PA." },
+    { "question": "Entre quelles structures se situe exactement un sarcomère ?", "options": ["Deux zones H", "Deux stries Z consécutives", "Deux bandes A", "Deux plaques motrices"], "correctIndex": 1, "explanation": "Un sarcomère s'étend d'une strie Z à la strie Z suivante." },
+    { "question": "Quels filaments composent la zone claire H au centre de la bande A ?", "options": ["Actine seule", "Myosine seule", "Actine + myosine", "Collagène"], "correctIndex": 1, "explanation": "Au repos, les filaments d'actine n'atteignent pas le centre de la bande A : la zone H ne contient que de la myosine." },
+    { "question": "Quelle protéine du filament fin masque au repos les sites d'ancrage sur l'actine ?", "options": ["La myoglobine", "La tropomyosine", "L'hémoglobine", "L'insuline"], "correctIndex": 1, "explanation": "La tropomyosine recouvre les sites actifs de l'actine en l'absence de Ca2+." },
+    { "question": "Quelle protéine du filament fin fixe directement les ions Ca2+ ?", "options": ["La troponine", "La myosine", "Le glycogène", "Le collagène"], "correctIndex": 0, "explanation": "La fixation du Ca2+ sur la troponine déplace la tropomyosine et libère les sites de l'actine." },
+    { "question": "Quelle protéine musculaire possède une activité enzymatique ATPasique ?", "options": ["L'actine", "Les têtes globulaires de la myosine", "La tropomyosine", "La strie Z"], "correctIndex": 1, "explanation": "Les têtes de myosine hydrolysent l'ATP pour fournir l'énergie du pivotement contractile." },
+    { "question": "Quel pigment rouge stocke le dioxygène dans le sarcoplasme ?", "options": ["La chlorophylle", "La myoglobine", "La mélanine", "La bilirubine"], "correctIndex": 1, "explanation": "La myoglobine constitue une réserve locale d'O2 pour la respiration mitochondriale." },
+    { "question": "Quel est le neurotransmetteur libéré au niveau de la plaque motrice ?", "options": ["Le GABA", "L'acétylcholine", "La sérotonine", "La glycine"], "correctIndex": 1, "explanation": "Toutes les jonctions neuromusculaires squelettiques fonctionnent à l'acétylcholine (synapse excitatrice)." },
+    { "question": "Qu'est-ce qu'une unité motrice ?", "options": ["Un seul sarcomère", "Un motoneurone α et l'ensemble des fibres musculaires qu'il innerve", "Un tendon et un os", "Deux muscles antagonistes"], "correctIndex": 1, "explanation": "Toutes les fibres d'une même unité motrice se contractent simultanément quand leur motoneurone décharge." },
+    { "question": "Sur une coupe transversale de la zone de chevauchement de la bande A, chaque filament épais de myosine est entouré de :", "options": ["2 filaments fins", "6 filaments fins d'actine", "12 noyaux", "Aucun filament"], "correctIndex": 1, "explanation": "L'organisation géométrique hexagonale place 6 filaments d'actine autour de chaque filament de myosine." },
+    { "question": "Pourquoi les muscles striés squelettiques apparaissent-ils striés au microscope ?", "options": ["À cause des os", "À cause de l'alignement régulier des bandes sombres A et claires I des myofibrilles", "À cause des vaisseaux sanguins", "À cause de la myéline"], "correctIndex": 1, "explanation": "Les sarcomères de toutes les myofibrilles voisines sont en registre, créant les bandes transversales." }
   ],
   "fiche_memo": [
-    "Le muscle squelettique est constitué de faisceaux de fibres musculaires multinucléées.",
-    "L'unité contractile est le sarcomère, délimité par deux stries Z.",
-    "La bande A est sombre (contient la myosine et l'actine chevauchante) ; la bande I est claire (contient uniquement l'actine).",
-    "La zone H est la partie centrale de la bande A ne comportant que des filaments de myosine.",
-    "Les myofilaments fins sont composés d'actine, de troponine et de tropomyosine.",
-    "Les myofilaments épais sont formés de molécules de myosine pourvues de têtes globulaires ATPasiques."
+    "Échelles du muscle : Muscle → Faisceau → Fibre musculaire (cellule géante plurinucléée) → Myofibrilles → Sarcomères → Myofilaments (actine et myosine).",
+    "Fibre musculaire : sarcolemme (tubules T), sarcoplasme riche en mitochondries, glycogène, myoglobine et réticulum sarcoplasmique (réserve de Ca2+).",
+    "Sarcomère (entre 2 stries Z, ~2,5 µm) : Bande claire I (actine seule), Bande sombre A (myosine + chevauchement actine), Zone claire H (myosine seule), Ligne M.",
+    "Filaments fins : actine + tropomyosine (masque les sites) + troponine (fixe Ca2+). Filaments épais : myosine à têtes globulaires ATPasiques.",
+    "Plaque motrice : synapse neuromusculaire excitatrice à acétylcholine ; unité motrice = 1 motoneurone α + ses fibres musculaires."
   ],
   "lexique": [
-    {
-      "terme": "Sarcomère",
-      "definition": "Unité structurale et fonctionnelle de la myofibrille, délimitée par deux stries Z."
-    },
-    {
-      "terme": "Sarcolemme",
-      "definition": "Membrane plasmique entourant une fibre musculaire squelettique."
-    },
-    {
-      "terme": "Myofibrille",
-      "definition": "Organite cylindrique contractile présent en grand nombre dans le sarcoplasme de la fibre musculaire."
-    },
-    {
-      "terme": "Actine",
-      "definition": "Protéine globulaire polymérisée formant les myofilaments fins du sarcomère."
-    },
-    {
-      "terme": "Myosine",
-      "definition": "Protéine motrice fibreuse constituant les myofilaments épais du sarcomère."
-    },
-    {
-      "terme": "Troponine",
-      "definition": "Protéine régulatrice fixatrice de calcium associée au myofilament fin."
-    }
+    { "terme": "Sarcolemme", "definition": "Membrane plasmique excitable de la fibre musculaire striée, invaginée en tubules T." },
+    { "terme": "Sarcomère", "definition": "Unité contractile de base de la myofibrille délimitée par deux stries Z successives." },
+    { "terme": "Actine / Tropomyosine / Troponine", "definition": "Les trois protéines constitutives des myofilaments fins du sarcomère." },
+    { "terme": "Myosine", "definition": "Protéine des myofilaments épais dotée de têtes globulaires ATPasiques formant les ponts contractiles." },
+    { "terme": "Réticulum sarcoplasmique", "definition": "Réseau membranaire intracellulaire stockant et libérant les ions Ca2+ dans la fibre musculaire." },
+    { "terme": "Unité motrice", "definition": "Ensemble constitué par un motoneurone α et toutes les fibres musculaires squelettiques qu'il innerve." }
   ],
-  "metadata_future": {
-    "wolof_pret": false
-  },
-  "partie": "Programme officiel",
-  "resume_court": "Etude approfondie de l'organisation ultrastructurale du muscle strié squelettique, depuis l'architecture macroscopique des faisceaux jusqu'à la zonation précise du sarcomère et la biochimie des myofilaments d'actine et de myosine."
+  "flashcards": [
+    { "tag": "Échelles", "front": "Classer les 6 niveaux d'organisation du muscle strié du plus grand au plus petit.", "back": "Muscle → Faisceau → Fibre musculaire (cellule plurinucléée) → Myofibrille → Sarcomère → Myofilaments (actine/myosine)." },
+    { "tag": "Sarcomère", "front": "Quels myofilaments trouve-t-on dans la bande I, la bande A et la zone H ?", "back": "Bande I = actine seule. Zone H = myosine seule. Bords sombres de la bande A = actine + myosine superposées." },
+    { "tag": "Protéines", "front": "Quels sont les rôles respectifs de la tropomyosine et de la troponine ?", "back": "Au repos, la tropomyosine masque les sites de fixation sur l'actine ; la troponine fixe le Ca2+ et déplace la tropomyosine pour autoriser la liaison actine-myosine." },
+    { "tag": "Myosine", "front": "Quelle double propriété possèdent les têtes globulaires de la myosine ?", "back": "1. Fixation sur l'actine (formation des ponts actomyosine). 2. Activité ATPasique (hydrolyse de l'ATP en ADP + Pi)." },
+    { "tag": "Organites", "front": "Citer 3 spécialisations du sarcoplasme adaptées à l'effort musculaire.", "back": "Nombreuses mitochondries (ATP), réserves de glycogène et myoglobine (O2), réticulum sarcoplasmique très développé (Ca2+)." },
+    { "tag": "Innervation", "front": "Qu'est-ce qu'une plaque motrice et quel neurotransmetteur utilise-t-elle ?", "back": "C'est la synapse neuromusculaire excitatrice entre un motoneurone α et une fibre musculaire ; elle utilise exclusivement l'acétylcholine." }
+  ],
+  "metadata_future": { "wolof_pret": false }
 }

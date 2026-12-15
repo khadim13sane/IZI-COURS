@@ -1,259 +1,424 @@
 {
   "id": "tle-svt-19-vih-sida",
+  "template": "svt_manuel",
   "niveau": "terminale",
   "serie": "L2, S1, S2",
   "matiere": "svt",
+  "partie": "Partie III — Immunologie",
   "numero_chapitre": 19,
   "titre_chapitre": "Dysfonctionnement du système immunitaire : l’infection au VIH/sida",
+  "resume_court": "Structure du VIH (rétrovirus à ARN, transcriptase inverse, gp120), cycle de réplication dans les lymphocytes T4 (récepteur CD4), évolution en 3 phases (primo-infection, phase asymptomatique, sida déclaré et maladies opportunistes), dépistage (ELISA / Western Blot), prévention et traitements antirétroviraux (ARV).",
+  "accroche": "Le Virus de l'Immunodéficience Humaine (VIH) paralyse nos défenses avec une redoutable efficacité : il infecte et détruit précisément le chef d'orchestre du système immunitaire, le lymphocyte T4. Connaître son cycle biologique permet de comprendre les tests de dépistage, la prévention et l'efficacité remarquable des trithérapies ARV.",
   "duree_heures": 4,
   "objectifs_pedagogiques": [
-    "Décrire la structure du VIH (rétrovirus à ARN et transcriptase inverse) et son cycle dans le LT4",
-    "Expliquer les trois phases de l'infection (primo-infection, phase asymptomatique, phase sida déclaré)",
-    "Connaître les modes de transmission, le dépistage (ELISA / Western Blot) et les traitements (ARV)"
+    "Décrire la structure du VIH (rétrovirus à ARN et transcriptase inverse) et les étapes de son cycle infectieux dans un lymphocyte T4.",
+    "Analyser les courbes d’évolution des LT4, de la charge virale et des anticorps anti-VIH au cours des trois phases de l’infection.",
+    "Connaître les modes de transmission, les tests de dépistage (ELISA / Western Blot), la prévention et le principe des traitements antirétroviraux (ARV)."
   ],
   "prerequis": [
-    "Notions de base sur la réponse immunitaire adaptative (rôle des lymphocytes T4 et des anticorps)",
-    "Structure générale de la cellule eucaryote et des virus"
+    "Rôle pivot des lymphocytes T4 dans la coopération immunitaire (Leçon 18).",
+    "Notions de transcription et de traduction génétique."
+  ],
+  "introduction": [
+    "Le **sida** (Syndrome d'Immunodéficience Acquise) est le stade ultime d'une infection chronique par un rétrovirus : le **VIH** (Virus de l'Immunodéficience Humaine). Sa cible principale est le **lymphocyte T4** (porteur du récepteur membranaire **CD4**), ainsi que certains macrophages.",
+    "Sans traitement, la destruction progressive des LT4 finit par effondrer à la fois la RIMH et la RIMC, ouvrant la voie à des **maladies opportunistes** graves."
+  ],
+  "problematique": "Comment le VIH se multiplie-t-il dans les lymphocytes T4, comment évolue l'infection sans traitement, et comment le dépistage, la prévention et les ARV permettent-ils de lutter contre le VIH/sida ?",
+  "schemas": [
+    {
+      "id": "schema-vih-phases",
+      "titre": "Évolution biologique des trois phases de l’infection au VIH (sans traitement)",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 740 245\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Évolution des LT4 et de la charge virale au cours des 3 phases du VIH\">\n  <rect x=\"0\" y=\"0\" width=\"740\" height=\"245\" fill=\"#ffffff\"/>\n  <!-- 3 zones verticales -->\n  <rect x=\"78\" y=\"30\" width=\"130\" height=\"174\" fill=\"#fdf0ed\" opacity=\"0.55\"/>\n  <rect x=\"208\" y=\"30\" width=\"312\" height=\"174\" fill=\"#edf2f8\" opacity=\"0.55\"/>\n  <rect x=\"520\" y=\"30\" width=\"174\" height=\"174\" fill=\"#fce8e6\" opacity=\"0.7\"/>\n  <!-- Axes -->\n  <line x1=\"78\" y1=\"204\" x2=\"704\" y2=\"204\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n  <line x1=\"78\" y1=\"204\" x2=\"78\" y2=\"22\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n  <!-- Seuil 200 LT4/mm3 -->\n  <line x1=\"78\" y1=\"164\" x2=\"694\" y2=\"164\" stroke=\"#b83b2a\" stroke-width=\"1.2\" stroke-dasharray=\"5 4\"/>\n  <text x=\"72\" y=\"168\" text-anchor=\"end\" font-family=\"system-ui, sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#b83b2a\">200</text>\n  <text x=\"72\" y=\"64\" text-anchor=\"end\" font-family=\"system-ui, sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#1e3a6e\">1000</text>\n  <!-- Courbe LT4 (bleu) -->\n  <path d=\"M 78 60 C 110 64 134 118 164 110 C 188 104 202 82 224 84 C 310 92 430 124 520 164 C 580 184 640 194 690 198\" fill=\"none\" stroke=\"#1e3a6e\" stroke-width=\"3\"/>\n  <!-- Courbe Charge virale VIH (rouge) -->\n  <path d=\"M 78 198 C 110 180 132 48 156 54 C 178 60 196 156 226 160 C 316 164 440 156 520 134 C 580 102 640 60 690 44\" fill=\"none\" stroke=\"#b83b2a\" stroke-width=\"2.8\"/>\n  <!-- Courbe Anticorps anti-VIH (vert) -->\n  <path d=\"M 118 202 C 148 196 184 114 234 108 L 530 108 C 590 112 640 144 690 164\" fill=\"none\" stroke=\"#0f766e\" stroke-width=\"2.2\" stroke-dasharray=\"6 3\"/>\n  <!-- Titres des 3 phases -->\n  <g font-family=\"system-ui, sans-serif\" font-size=\"11\" font-weight=\"800\" text-anchor=\"middle\">\n    <text x=\"143\" y=\"46\" fill=\"#b83b2a\">1. Primo-infection</text>\n    <text x=\"364\" y=\"46\" fill=\"#1e3a6e\">2. Phase asymptomatique (années)</text>\n    <text x=\"607\" y=\"46\" fill=\"#b83b2a\">3. Sida déclaré</text>\n    <text x=\"143\" y=\"224\" font-size=\"10\" fill=\"#475569\">Semaines</text>\n    <text x=\"364\" y=\"224\" font-size=\"10\" fill=\"#475569\">Années (2 à 10 ans)</text>\n    <text x=\"607\" y=\"224\" font-size=\"10\" fill=\"#b83b2a\" class=\"svt-label-text\">Maladies opportunistes</text>\n  </g>\n  <!-- Légende interne des 3 courbes -->\n  <g font-family=\"system-ui, sans-serif\" font-size=\"10.5\" font-weight=\"700\">\n    <text x=\"242\" y=\"76\" fill=\"#1e3a6e\" class=\"svt-label-text\">LT4 / mm³</text>\n    <text x=\"242\" y=\"102\" fill=\"#0f766e\" class=\"svt-label-text\">Anticorps anti-VIH</text>\n    <text x=\"242\" y=\"152\" fill=\"#b83b2a\" class=\"svt-label-text\">Charge virale (VIH)</text>\n  </g>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "primo-infection (semaines) : pic viral, chute transitoire des LT4, apparition des anticorps (séroconversion)"
+        },
+        {
+          "num": 2,
+          "label": "phase asymptomatique (années) : lutte permanente, baisse lente mais continue des LT4"
+        },
+        {
+          "num": 3,
+          "label": "phase sida déclaré (LT4 < 200/mm³) : effondrement immunitaire, explosion virale et maladies opportunistes"
+        }
+      ]
+    }
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Quelle enzyme spécifique du VIH permet de copier son ARN viral en ADN double brin ?",
+      "options": [
+        "L’amylase",
+        "La transcriptase inverse (rétrotranscriptase)",
+        "L’ATPase",
+        "L’acétylcholinestérase"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le VIH est un rétrovirus : la transcriptase inverse rétrotranscrit son ARN en ADN proviral."
+    },
+    {
+      "question": "En dessous de quel seuil de lymphocytes T4 parle-t-on généralement de passage au stade sida déclaré ?",
+      "options": [
+        "1000 LT4/mm³",
+        "500 LT4/mm³",
+        "200 LT4/mm³",
+        "5000 LT4/mm³"
+      ],
+      "correctIndex": 2,
+      "explanation": "Sous 200 LT4/mm³, l’immunodéficience devient sévère et les maladies opportunistes surviennent."
+    },
+    {
+      "question": "Que signifie être « séropositif » au VIH ?",
+      "options": [
+        "Être guéri du sida",
+        "Posséder des anticorps anti-VIH dans son sérum (infection par le VIH)",
+        "Ne pas pouvoir transmettre le virus",
+        "Être vacciné"
+      ],
+      "correctIndex": 1,
+      "explanation": "La séropositivité traduit la présence d’anticorps anti-VIH détectés par le test ELISA (confirmé par Western Blot)."
+    }
   ],
   "sections": [
     {
-      "titre": "1. Structure et organisation moléculaire du VIH",
-      "explication_complete": [
-        "Le Virus de l'Immunodéficience Humaine (VIH) est un rétrovirus, plus précisément un lentivirus, caractérisé par une cinétique d'évolution lente mais destructrice pour le système immunitaire. Observé en microscopie électronique, le virion se présente sous une forme sphérique d'un diamètre d'environ $100$ à $120$ nanomètres.",
-        "L'enveloppe externe du virus est constituée d'une double couche phospholipidique issue de la cellule hôte bourgeonnante, dans laquelle sont ancrées des glycoprotéines virales transmembranaires essentielles : la glycoprotéine de surface $gp120$ et la glycoprotéine transmembranaire $gp41$. Ces protéines jouent un rôle primordial dans la reconnaissance et la fixation spécifique du virus sur ses cellules cibles, principalement les lymphocytes $T_4$ (porteurs du récepteur $CD4$) et les macrophages.",
-        "Sous l'enveloppe, la matrice protéique (constituée de la protéine $p17$) tapisse la face interne. Au centre du virion se trouve la capside protéique (protéine $p24$), de forme conique, qui renferme le matériel génétique viral et les enzymes indispensables à sa réplication. Le génome viral est constitué de deux molécules identiques d'ARN simple brin linéaire, associées à des molécules de transcriptase inverse (ou rétrotranscriptase), d'intégrase et de protéase."
-      ],
-      "encadres": [
+      "titre": "I. Structure du VIH et cycle infectieux dans le lymphocyte T4",
+      "sous_sections": [
         {
-          "type": "REGLE",
-          "titre": "Définition d'un rétrovirus",
-          "contenu": "Un rétrovirus est un virus dont le matériel génétique est de l'ARN et qui possède une enzyme spécifique, la transcriptase inverse, capable de transcrire l'ARN viral en ADN proviral avant son intégration dans le génome de la cellule hôte."
-        },
-        {
-          "type": "ATTENTION",
-          "titre": "Spécificité cellulaire",
-          "contenu": "Le tropisme du VIH s'explique par l'affinité chimique très forte entre la glycoprotéine $gp120$ du virus et le récepteur membranaire $CD4$ présent à la surface des lymphocytes $T_4$ et des macrophages."
-        }
-      ],
-      "formules": [
-        "\\text{ARN viral} \\xrightarrow[\\text{inverse}]{\\text{Transcriptase}} \\text{ADN double brin} \\xrightarrow{\\text{Intégrase}} \\text{ADN proviral}"
-      ]
-    },
-    {
-      "titre": "2. Cycle de réplication virale dans le lymphocyte $T_4$",
-      "explication_complete": [
-        "Le cycle lytique du VIH au sein du lymphocyte $T_4$ se déroule en plusieurs étapes séquentielles hautement coordonnées. La première étape est la fixation (ou attachement) : la glycoprotéine $gp120$ du VIH se lie spécifiquement au récepteur $CD4$ du lymphocyte $T_4$, ainsi qu'à un corécepteur membranaire (les protéines $CCR5$ ou $CXCR4$).",
-        "La deuxième étape est la pénétration (ou fusion) : l'enveloppe virale fusionne avec la membrane plasmique de la cellule hôte, permettant ainsi la libération de la capside dans le cytoplasme. La décapsidation libère l'ARN viral et les enzymes associées.",
-        "La troisième étape est la rétrotranscription : grâce à la transcriptase inverse, l'ARN simple brin viral est converti en un ADN double brin. Cet ADN migre ensuite vers le noyau cellulaire où la quatrième étape se produit : l'intégration. L'intégrase insère l'ADN viral dans l'ADN chromosomique de la cellule hôte, formant ainsi le provirus.",
-        "La cinquième étape correspond à l'expression génique et à l'assemblage : le provirus utilise la machinerie cellulaire pour transcrire ses gènes en ARNm viraux et synthétiser les protéines virales. Enfin, la sixième étape est le bourgeonnement : les nouveaux virions assemblés quittent la cellule hôte en emportant un fragment de la membrane plasmique, ce qui entraîne à terme la lyse et la mort du lymphocyte $T_4$."
-      ],
-      "encadres": [
-        {
-          "type": "METHODE",
-          "titre": "Étapes clés du cycle viral à retenir",
-          "contenu": "1. Fixation ($gp120$ - $CD4$). 2. Fusion et pénétration. 3. Rétrotranscription (ARN $\\rightarrow$ ADN). 4. Intégration dans l'ADN hôte. 5. Traduction et assemblage. 6. Bourgeonnement et destruction de la cellule."
+          "numero": "A",
+          "titre": "Un rétrovirus ciblant le récepteur CD4",
+          "contenu": [
+            "Le **VIH** est un **rétrovirus** enveloppé contenant deux molécules d'**ARN viral** et trois enzymes clés (**transcriptase inverse**, **intégrase**, **protéase**) à l'intérieur d'une capside protéique, entourée d'une enveloppe lipidique portant les glycoprotéines **gp120**.",
+            "Étapes du cycle dans le LT4 : (1) fixation de **gp120** sur le récepteur **CD4** du LT4 et fusion ; (2) **rétrotranscription** de l'ARN viral en ADN double brin grâce à la **transcriptase inverse** ; (3) intégration dans l'ADN du LT4 (provirus) par l'**intégrase** ; (4) transcription et traduction en nouvelles protéines virales, assemblage et **bourgeonnement** de milliers de nouveaux virions entraînant la mort du LT4."
+          ]
         }
       ]
     },
     {
-      "titre": "3. Évolution clinique de l'infection et immunodépression",
-      "explication_complete": [
-        "L'histoire naturelle de l'infection par le VIH non traitée évolue schématiquement en trois phases distinctes sur une période moyenne de 8 à 10 ans.",
-        "La première phase est la primo-infection. Elle survient dans les semaines suivant la contamination. Elle se caractérise par une multiplication intense du virus (virémie élevée) et une chute transitoire de la population des lymphocytes $T_4$. Cliniquement, elle peut être asymptomatique ou se manifester par un syndrome pseudo-grippal (fièvre, adénopathies, fatigue). Le système immunitaire réagit en produisant des anticorps anti-VIH (séroconversion) et des lymphocytes $T$ cytotoxiques, ce qui permet de faire baisser la charge virale.",
-        "La deuxième phase est la phase asymptomatique (ou latence clinique). Cette période peut durer plusieurs années. La charge virale reste relativement stable à un niveau bas, tandis que le taux de lymphocytes $T_4$ diminue lentement mais régulièrement. Aucun symptôme clinique majeur n'est visible, bien que la destruction immunitaire se poursuive en arrière-plan.",
-        "La troisième phase est la phase de sida déclaré (Syndrome d'ImmunoDéficience Acquise). Elle survient lorsque le taux de lymphocytes $T_4$ chute en deçà du seuil critique de $200\\text{ cellules}/\\mu\\text{L}$ de sang (ou lorsque surviennent des infections opportunistes). Le système immunitaire, profondément effondré, ne peut plus assurer la défense de l'organisme. Le patient développe alors des infections opportunistes graves (candidoses, pneumocystoses, tuberculose) et/ou des cancers spécifiques (sarcome de Kaposi)."
-      ],
-      "encadres": [
+      "titre": "II. Les trois phases de l’infection, dépistage et traitements (ARV)",
+      "sous_sections": [
         {
-          "type": "REGLE",
-          "titre": "Seuil critique du sida",
-          "contenu": "On définit le passage au stade sida déclaré lorsque la charge en lymphocytes $T_4$ devient inférieure à $200\\text{ cellules}/\\mu\\text{L}$ de sang ou en présence d'affections opportunistes indicatrices."
-        },
-        {
-          "type": "EXEMPLE_RESOLU",
-          "titre": "Interprétation d'une courbe cinétique",
-          "contenu": "Énoncé : Analysez l'évolution croisée de la charge virale et du taux de $T_4$ entre la 2e et la 8e année.\nCorrection : On observe une diminution progressive et continue du taux de lymphocytes $T_4$ (passant de $800$ à $150\\text{ cellules}/\\mu\\text{L}$), corrélée à une augmentation lente de la charge virale plasmatique. Cette cinétique traduit l'épuisement progressif des capacités de renouvellement lymphocytaire par la moelle osseuse face à la destruction virale."
+          "numero": "A",
+          "titre": "Évolution clinique, dépistage et trithérapies au Sénégal",
+          "contenu": [
+            "Sans traitement, l'infection évolue en trois phases : (1) **primo-infection** (quelques semaines, pic de charge virale puis apparition des anticorps anti-VIH = **séroconversion**) ; (2) **phase asymptomatique** (plusieurs années, absence de symptômes mais destruction continue des LT4) ; (3) **phase sida déclaré** ($\\text{LT4} < 200/\\text{mm}^3$, effondrement de la RIMH et RIMC, apparition de **maladies opportunistes** comme la tuberculose ou les candidoses).",
+            "Le dépistage repose sur le test **ELISA** (recherche d'anticorps anti-VIH) confirmé par **Western Blot**. Les traitements **antirétroviraux (ARV / trithérapie)** — gratuits dans les structures publiques au Sénégal — bloquent plusieurs étapes du cycle (transcriptase inverse, intégrase, protéase), rendent la charge virale indétectable, restaurent les LT4 et empêchent la transmission."
+          ],
+          "schema_ids": [
+            "schema-vih-phases"
+          ],
+          "encadres_svt": [
+            {
+              "type": "attention",
+              "titre": "MODES DE TRANSMISSION ET PRÉVENTION",
+              "contenu": "Le VIH se transmet uniquement par **voie sexuelle** (rapports non protégés), **voie sanguine** (matériel contaminé, transfusion non contrôlée) et **mère-enfant** (grossesse, accouchement, allaitement sans suivi ARV). Il ne se transmet PAS par les moustiques, le partage de repas ou la poignée de main. Prévention : dépistage volontaire, préservatif, matériel stérile et traitement ARV précoce."
+            }
+          ]
         }
       ]
+    }
+  ],
+  "conclusion": [
+    "En ciblant les lymphocytes T4, le VIH désorganise l'ensemble de l'immunité adaptative, mais le dépistage précoce et les trithérapies ARV permettent aujourd'hui de bloquer durablement le virus et de mener une vie normale.",
+    "La Leçon 20 présente l'ensemble des **aides médicales à la réponse immunitaire** : asepsie, antisepsie, antibiotiques, sérothérapie et vaccination."
+  ],
+  "vocabulaire": [
+    {
+      "mot": "Rétrovirus",
+      "sens": "virus à ARN (comme le VIH) capable de copier son ARN en ADN grâce à la transcriptase inverse"
     },
     {
-      "titre": "4. Transmission, diagnostic et stratégies thérapeutiques",
-      "explication_complete": [
-        "Les modes de transmission du VIH sont bien identifiés : la voie sexuelle (rapports non protégés), la voie sanguine (partage de seringues, transfusions de produits sanguins non testés) et la voie materno-fœtale (transmission pendant la grossesse, l'accouchement ou l'allaitement).",
-        "Le diagnostic biologique repose principalement sur des tests séologiques. Le test $ELISA$ (Enzyme-Linked ImmunoSorbent Assay) est utilisé en première intention comme test de dépistage pour détecter la présence d'anticorps anti-VIH. En cas de positivité, un test de confirmation plus spécifique, le $Western\\ Blot$, est systématiquement réalisé pour identifier les anticorps dirigés contre des protéines virales spécifiques ($p24$, $gp120$, $gp41$).",
-        "Concernant la prise en charge thérapeutique, il n'existe pas encore de vaccin préventif ni de traitement curatif permettant d'éliminer définitivement le provirus. Toutefois, la thérapie antirétrovirale ($ART$ ou $ARV$), combinant plusieurs molécules (inhibiteurs de la transcriptase inverse, inhibiteurs de protéase, inhibiteurs d'intégrase), permet de bloquer la réplication virale. Cette trithérapie réduit la charge virale à des niveaux indétectables, restaure partiellement le taux de $T_4$ et améliore considérablement l'espérance et la qualité de vie des patients."
-      ],
-      "encadres": [
-        {
-          "type": "METHODE",
-          "titre": "Démarche diagnostique officielle",
-          "contenu": "1. Réalisation d'un test de dépistage $ELISA$. 2. Si le test est négatif, le patient est séronégatif (hors période de fenêtre). 3. Si le test est positif, réalisation obligatoire d'un test $Western\\ Blot$ de confirmation avant toute annonce définitive."
-        },
-        {
-          "type": "ATTENTION",
-          "titre": "La période de fenêtre sérologique",
-          "contenu": "Il existe un délai de 3 semaines à 3 mois entre la contamination et l'apparition des anticorps détectables par le test $ELISA$. Un test réalisé trop tôt pendant cette période peut s'avérer faussement négatif."
-        }
-      ]
+      "mot": "Transcriptase inverse",
+      "sens": "enzyme du VIH qui synthétise un ADN proviral à partir de l’ARN viral"
+    },
+    {
+      "mot": "Séropositivité",
+      "sens": "présence dans le sérum d’anticorps spécifiques dirigés contre un virus (ex. anti-VIH)"
+    },
+    {
+      "mot": "Maladie opportuniste",
+      "sens": "infection grave (tuberculose, mycoses…) profitant de l’effondrement des LT4 au stade sida"
+    },
+    {
+      "mot": "Test ELISA / Western Blot",
+      "sens": "tests immunologiques de dépistage et de confirmation de la présence d’anticorps anti-VIH"
+    },
+    {
+      "mot": "Antirétroviraux (ARV)",
+      "sens": "médicaments (trithérapie) bloquant la multiplication du VIH et protégeant les LT4"
     }
   ],
   "exercices": [
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Analyse de la structure du virion",
-      "enonce": "Dans un laboratoire de biologie médicale à Dakar, une équipe étudie un échantillon viral. Précisez le rôle exact des glycoprotéines de surface $gp120$ et de l'enzyme transcriptase inverse dans le processus infectieux du VIH.",
+      "titre": "Cible du VIH et cycle viral",
+      "enonce": "1. Pourquoi le VIH infecte-t-il préférentiellement les lymphocytes T4 et non les lymphocytes B ou les hématies ?\n2. Citer le rôle de la transcriptase inverse et de l’intégrase.",
       "corrige_etapes": [
-        "1. Identifier la nature et la localisation de la glycoprotéine $gp120$ : elle est ancrée sur l'enveloppe externe du virus.",
-        "2. Préciser son rôle : elle se fixe spécifiquement sur le récepteur membranaire $CD4$ des lymphocytes $T_4$, permettant l'arrimage et la pénétration du virus.",
-        "3. Définir la transcriptase inverse : c'est une enzyme virale portée dans la capside.",
-        "4. Préciser son rôle : elle catalyse la transcription de l'ARN simple brin viral en ADN double brin, étape indispensable avant l'intégration chromosomique."
+        "1. La protéine d’enveloppe gp120 du VIH se fixe spécifiquement sur le récepteur membranaire CD4 porté par les LT4.",
+        "2. La transcriptase inverse copie l’ARN viral en ADN double brin ; l’intégrase insère cet ADN viral dans le génome du LT4."
       ],
       "necessite_schema": false
     },
     {
       "numero": 2,
-      "type": "Approfondissement",
-      "titre": "Interprétation d'un profil sérologique $Western\\ Blot$",
-      "enonce": "Un patient se rend dans un centre de santé à Thiès pour un dépistage du VIH. Le test $ELISA$ est positif. Un test $Western\\ Blot$ est réalisé et montre la présence de bandes correspondant aux protéines virales $p24$, $gp41$ et $gp120$. Interprétez ce résultat et concluez sur le statut sérologique du patient.",
+      "type": "Application",
+      "titre": "Interprétation de la fenêtre sérologique",
+      "enonce": "Un patient ayant eu un rapport à risque fait un test ELISA 10 jours plus tard : le test est négatif. Peut-il être certain de ne pas être infecté ? Justifier.",
       "corrige_etapes": [
-        "1. Rappeler que le test $ELISA$ est un test de dépistage sensible mais nécessitant une confirmation.",
-        "2. Analyser le résultat du $Western\\ Blot$ : la présence simultanée de bandes caractéristiques de protéines internes ($p24$) et d'enveloppe ($gp41, gp120$) valide la présence d'anticorps spécifiques dirigés contre le VIH.",
-        "3. Conclure : le patient est déclaré séropositif pour le VIH. Il convient de l'orienter vers une structure de prise en charge médicale pour un bilan immunologique (comptage des $T_4$ et charge virale)."
+        "Non : la séroconversion (apparition d’anticorps anti-VIH détectables par ELISA) prend généralement 3 à 6 semaines (fenêtre sérologique). Il doit refaire un test de contrôle à 6 semaines."
       ],
       "necessite_schema": false
     },
     {
       "numero": 3,
-      "type": "Sujet_Examen",
-      "titre": "Suivi clinique et immunologique d'un patient sous trithérapie à Saint-Louis",
-      "enonce": "Monsieur Diop, suivi dans un hôpital à Saint-Louis, présente les résultats biologiques suivants sur 3 ans : à $T_0$ (début du traitement ARV), taux de $T_4 = 180\\text{ cellules}/\\mu\\text{L}$ et charge virale élevée ($100 000\\text{ copies}/\\text{mL}$). À $T_3$ (après 3 ans de trithérapie régulière), taux de $T_4 = 520\\text{ cellules}/\\mu\\text{L}$ et charge virale indétectable ($< 40\\text{ copies}/\\text{mL}$). 1. À quel stade clinique de l'infection se trouvait M. Diop à $T_0$ ? Justifiez. 2. Expliquez l'évolution observée à $T_3$ grâce à l'action des antirétroviraux.",
+      "type": "Approfondissement",
+      "titre": "Pourquoi le sida détruit-il aussi la production d’anticorps ?",
+      "enonce": "Bien que le VIH n’infecte pas directement les lymphocytes B, les patients au stade sida ne parviennent plus à produire efficacement d’anticorps contre de nouveaux microbes. Expliquer.",
       "corrige_etapes": [
-        "1. À $T_0$, le taux de $T_4$ est de $180\\text{ cellules}/\\mu\\text{L}$, ce qui est inférieur au seuil critique de $200\\text{ cellules}/\\mu\\text{L}$. M. Diop se trouvait donc au stade de sida déclaré (stade 3 de l'infection).",
-        "2. À $T_3$, la trithérapie antirétrovirale a bloqué efficacement la réplication virale (d'où la charge virale indétectable).",
-        "3. En stoppant la destruction des lymphocytes $T_4$ par le virus, l'organisme a pu régénérer progressivement sa population lymphocytaire, ramenant le taux de $T_4$ à $520\\text{ cellules}/\\mu\\text{L}$, ce qui éloigne le risque d'infections opportunistes."
+        "Les LT4 auxiliaires (cibles détruites par le VIH) sont les cellules pivots qui sécrètent l’interleukine-2 indispensable à la multiplication et à la différenciation des LB en plasmocytes.",
+        "Lorsque les LT4 chutent sous 200/mm³, la RIMH s’effondre indirectement faute d’IL-2."
       ],
-      "necessite_schema": true,
-      "description_schema": "Graphique semi-logarithmique représentant l'évolution de la charge virale (courbe descendante) et de la concentration en lymphocytes T4 (courbe ascendante) en fonction du temps après l'instauration d'un traitement antirétroviral."
+      "necessite_schema": false
     },
     {
       "numero": 4,
-      "type": "Application",
-      "titre": "Compréhension de la période de fenêtre",
-      "enonce": "Un individu ayant eu un comportement à risque il y a 10 jours effectue un test $ELISA$ qui s'avère négatif. Il conclut qu'il n'est pas infecté. Expliquez pourquoi cette conclusion est prématurée sur le plan immunologique.",
+      "type": "Approfondissement",
+      "titre": "Intérêt d’associer 3 molécules (trithérapie ARV)",
+      "enonce": "Pourquoi traite-t-on l’infection au VIH par une association de trois antirétroviraux agissant sur des enzymes différentes plutôt que par un seul médicament ?",
       "corrige_etapes": [
-        "1. Définir la période de fenêtre sérologique : intervalle de temps entre la contamination et l'apparition d'une quantité détectable d'anticorps dans le sang (généralement 3 semaines à 3 mois).",
-        "2. Analyser la situation : le test a été réalisé seulement 10 jours après l'exposition, soit en plein cœur de la période de fenêtre.",
-        "3. Conclure : le résultat négatif est un faux négatif. Le test doit être répété après un délai minimal de 6 semaines pour écarter tout risque avec certitude."
+        "La transcriptase inverse commet de nombreuses erreurs de copie, provoquant un taux très élevé de mutations du VIH.",
+        "Avec un seul médicament, des souches résistantes apparaissent vite ; bloquer simultanément 2 ou 3 étapes du cycle viral empêche quasi totalement la réplication et l’apparition de résistances."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "Type BAC S2 — Maîtrise des connaissances : VIH et effondrement immunitaire",
+      "enonce": "Partie I — Maîtrise des connaissances (Type BAC S2, 6 points). Expliquer comment le cycle du VIH dans le lymphocyte T4 conduit progressivement de la primo-infection au stade sida déclaré, et préciser le principe d’action des antirétroviraux.",
+      "corrige_etapes": [
+        "Introduction : Présenter le VIH comme un rétrovirus ciblant les LT4.",
+        "I. Structure et cycle viral dans le LT4 : gp120/CD4 → rétrotranscription → intégration → bourgeonnement et mort du LT4.",
+        "II. Évolution en 3 phases et conséquences : primo-infection (séroconversion), phase asymptomatique (baisse lente des LT4), phase sida (< 200 LT4/mm³, perte de l’IL-2 → effondrement RIMH et RIMC → maladies opportunistes).",
+        "III. Prévention et ARV : dépistage ELISA/Western Blot, trithérapie bloquant les enzymes virales."
+      ],
+      "necessite_schema": true,
+      "description_schema": "Courbes des 3 phases du VIH."
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Type BAC S2 — Exploitation de données cliniques sous trithérapie",
+      "enonce": "Partie II — Compétences méthodologiques (Type BAC S2). Avant ARV, un patient a 240 LT4/mm³ et 150 000 copies ARN/mL. Après 6 mois de trithérapie, il a 580 LT4/mm³ et < 20 copies/mL (indétectable). Analyser et conclure.",
+      "corrige_etapes": [
+        "La charge virale devient indétectable (réplication du VIH bloquée par les ARV), permettant la remontée spectaculaire des LT4 de 240 à 580/mm³.",
+        "Le patient évite le stade sida, retrouve une immunité fonctionnelle et ne transmet plus le virus par voie sexuelle tant que le traitement est pris régulièrement."
       ],
       "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "Quel est le matériel génétique contenu dans la capside du VIH ?",
+      "question": "Quel est le matériel génétique contenu dans une particule libre de VIH ?",
       "options": [
-        "Un ADN double brin circulaire",
-        "Deux molécules d'ARN simple brin",
-        "Un ADN simple brin linéaire",
-        "Deux molécules d'ADN double brin"
+        "ADN double brin",
+        "ARN viral (+ transcriptase inverse)",
+        "Glycogène",
+        "Protéines seules"
       ],
       "correctIndex": 1,
-      "explanation": "Le VIH est un rétrovirus dont le génome est constitué de deux molécules identiques d'ARN simple brin."
+      "explanation": "Le VIH est un rétrovirus contenant deux brins d’ARN."
     },
     {
-      "question": "Quelle enzyme virale permet de synthétiser de l'ADN à partir de l'ARN viral ?",
+      "question": "Quelle protéine de surface du VIH se fixe sur le récepteur CD4 du LT4 ?",
       "options": [
-        "L'ADN polymérase",
-        "L'ARN polymérase",
-        "La transcriptase inverse",
-        "L'intégrase"
-      ],
-      "correctIndex": 2,
-      "explanation": "La transcriptase inverse (ou rétrotranscriptase) est l'enzyme spécifique des rétrovirus qui catalyse la rétrotranscription de l'ARN en ADN."
-    },
-    {
-      "question": "Quelle est la principale cellule cible du VIH dans l'organisme humain ?",
-      "options": [
-        "Le lymphocyte $B$",
-        "Le globule rouge",
-        "Le lymphocyte $T_4$",
-        "La plaquette sanguine"
-      ],
-      "correctIndex": 2,
-      "explanation": "Le VIH cible principalement les lymphocytes $T_4$ en raison de la présence du récepteur $CD4$ à leur surface."
-    },
-    {
-      "question": "Quel test de confirmation est réalisé en laboratoire après un test $ELISA$ positif ?",
-      "options": [
-        "La numération formule sanguine",
-        "Le Western Blot",
-        "La glycémie à jeun",
-        "Le test d'Emmel"
+        "L’actine",
+        "La glycoprotéine gp120",
+        "L’insuline",
+        "La myosine"
       ],
       "correctIndex": 1,
-      "explanation": "Le Western Blot est le test de confirmation standard qui permet de détecter les anticorps dirigés contre des protéines virales spécifiques."
+      "explanation": "La complémentarité gp120–CD4 détermine la spécificité cellulaire du VIH."
     },
     {
-      "question": "À partir de quel seuil de lymphocytes $T_4$ parle-t-on généralement de sida déclaré ?",
+      "question": "Que signifie « phase asymptomatique » du VIH ?",
       "options": [
-        "Moins de $1000\\text{ cellules}/\\mu\\text{L}$",
-        "Moins de $500\\text{ cellules}/\\mu\\text{L}$",
-        "Moins de $200\\text{ cellules}/\\mu\\text{L}$",
-        "Moins de $50\\text{ cellules}/\\mu\\text{L}$"
-      ],
-      "correctIndex": 2,
-      "explanation": "Le seuil critique définissant le stade sida déclaré est de $200\\text{ cellules}/\\mu\\text{L}$ de sang."
-    },
-    {
-      "question": "Qu'appelle-t-on période de fenêtre sérologique ?",
-      "options": [
-        "La durée d'efficacité d'un médicament antirétroviral",
-        "Le délai entre la contamination et l'apparition d'anticorps détectables",
-        "La phase durant laquelle le malade présente des symptômes aigus",
-        "Le temps de survie du virus hors du corps humain"
+        "Le virus a disparu",
+        "Aucun symptôme apparent mais le virus continue de détruire lentement les LT4",
+        "Guérison définitive",
+        "Absence de contagiosité sans traitement"
       ],
       "correctIndex": 1,
-      "explanation": "La période de fenêtre correspond au délai nécessaire au système immunitaire pour produire assez d'anticorps pour être détectés par les tests séologiques."
+      "explanation": "Sans traitement, cette phase silencieuse dure plusieurs années."
+    },
+    {
+      "question": "Quel test confirme un test de dépistage ELISA positif ?",
+      "options": [
+        "Une radiographie",
+        "Le test Western Blot",
+        "Un électrocardiogramme",
+        "Un test à l’éther"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le Western Blot identifie spécifiquement les différentes protéines virales reconnues."
+    },
+    {
+      "question": "Qu’est-ce qu’une maladie opportuniste au stade sida ?",
+      "options": [
+        "Une maladie génétique",
+        "Une infection grave (ex. tuberculose) profitant de l’effondrement immunitaire",
+        "Une fracture osseuse",
+        "Un rhume bénin"
+      ],
+      "correctIndex": 1,
+      "explanation": "Des germes habituellement contrôlés deviennent mortels sous 200 LT4/mm³."
+    },
+    {
+      "question": "Parmi les situations suivantes, laquelle NE transmet PAS le VIH ?",
+      "options": [
+        "Rapport sexuel non protégé",
+        "Piqûre de moustique ou partage d’un repas",
+        "Partage de seringues souillées",
+        "Accouchement sans suivi ARV"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le VIH ne se transmet jamais par les moustiques ni par les gestes de la vie courante."
+    },
+    {
+      "question": "Pourquoi est-il difficile de mettre au point un vaccin efficace contre le VIH ?",
+      "options": [
+        "Parce qu’il est trop gros",
+        "À cause de son très fort taux de mutations (variabilité de gp120)",
+        "Parce qu’il ne possède pas de protéines",
+        "Parce qu’il vit dans l’eau"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les erreurs de la transcriptase inverse font muter sans cesse ses antigènes de surface."
+    },
+    {
+      "question": "Quel est l’effet principal d’une trithérapie ARV bien suivie ?",
+      "options": [
+        "Elle détruit les LT4",
+        "Elle bloque la réplication du VIH, rend la charge virale indétectable et restaure les LT4",
+        "Elle vaccine définitivement en 1 jour",
+        "Elle n’a aucun effet"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les ARV contrôlent durablement l’infection."
+    },
+    {
+      "question": "Que mesure la « charge virale » chez un patient vivant avec le VIH ?",
+      "options": [
+        "Le nombre de globules rouges",
+        "La quantité de copies d’ARN du VIH par mL de sang",
+        "La glycémie",
+        "La tension artérielle"
+      ],
+      "correctIndex": 1,
+      "explanation": "Elle reflète l’intensité de la multiplication du virus."
+    },
+    {
+      "question": "À quel moment apparaissent les anticorps anti-VIH dans le sang ?",
+      "options": [
+        "Dans l’heure qui suit la contamination",
+        "Lors de la séroconversion (quelques semaines après la contamination)",
+        "Seulement au bout de 10 ans",
+        "Jamais"
+      ],
+      "correctIndex": 1,
+      "explanation": "La séroconversion survient 3 à 6 semaines après la contamination."
+    },
+    {
+      "question": "Comment prévient-on la transmission du VIH de la mère séropositive à son enfant ?",
+      "options": [
+        "En interdisant tout suivi médical",
+        "Par le traitement ARV de la mère pendant la grossesse et le suivi néonatal",
+        "Par des antibiotiques seuls",
+        "C’est impossible"
+      ],
+      "correctIndex": 1,
+      "explanation": "La PTME (Prévention de la Transmission Mère-Enfant) par ARV réduit le risque à moins de 1 %."
+    },
+    {
+      "question": "Pourquoi les LT4 détruits par le VIH entraînent-ils l’effondrement de TOUTE l’immunité adaptative ?",
+      "options": [
+        "Parce que les LT4 fabriquent l’O2",
+        "Parce que les LT4 sont les pivots sécrétant l’IL-2 indispensable aux LB et aux LT8",
+        "Parce que les LT4 remplacent la peau",
+        "Parce qu’ils filtrent l’urine"
+      ],
+      "correctIndex": 1,
+      "explanation": "Sans LT4, ni la RIMH ni la RIMC ne peuvent s’amplifier."
     }
   ],
   "fiche_memo": [
-    "Le VIH est un rétrovirus à ARN muni d'une enveloppe hérissée de glycoprotéines $gp120$.",
-    "La fixation du virus se fait par liaison spécifique entre la glycoprotéine $gp120$ et le récepteur $CD4$ des lymphocytes $T_4$.",
-    "La transcriptase inverse transcrit l'ARN viral en ADN proviral qui s'intègre dans le génome de la cellule hôte.",
-    "L'infection évolue en trois phases : primo-infection, phase asymptomatique et sida déclaré.",
-    "Le stade sida est atteint lorsque le taux de $T_4$ descend sous le seuil critique de $200\\text{ cellules}/\\mu\\text{L}$ ou lors d'infections opportunistes.",
-    "Le dépistage associe un test de présomption ($ELISA$) et un test de confirmation ($Western\\ Blot$).",
-    "La thérapie antirétrovirale ($ARV$) bloque la réplication virale mais n'élimine pas le provirus intégré."
+    "VIH = rétrovirus à ARN + transcriptase inverse, intégrase, protéase + glycoprotéine gp120 ciblant les récepteurs CD4 des lymphocytes T4.",
+    "3 phases sans traitement : 1. Primo-infection (pic viral + séroconversion) → 2. Phase asymptomatique (années, baisse lente des LT4) → 3. Sida déclaré (< 200 LT4/mm³, effondrement RIMH/RIMC, maladies opportunistes).",
+    "Dépistage : test ELISA confirmé par Western Blot (tenir compte de la fenêtre sérologique de 3–6 semaines).",
+    "3 voies de transmission : sexuelle, sanguine, mère-enfant (jamais par moustiques ni contacts quotidiens).",
+    "Traitement : trithérapie ARV (gratuite au Sénégal) bloquant plusieurs enzymes virales → charge virale indétectable + remontée des LT4."
   ],
   "lexique": [
     {
-      "terme": "Rétrovirus",
-      "definition": "Virus à ARN dont le génome est rétrotranscrit en ADN grâce à la transcriptase inverse avant de s'intégrer dans la cellule hôte."
+      "terme": "VIH / Sida",
+      "definition": "Virus de l’Immunodéficience Humaine / Syndrome d’Immunodéficience Acquise (stade terminal)."
     },
     {
       "terme": "Transcriptase inverse",
-      "definition": "Enzyme virale capable de synthétiser une molécule d'ADN double brin à partir d'une matrice d'ARN simple brin."
-    },
-    {
-      "terme": "Provirus",
-      "definition": "Forme sous laquelle l'ADN viral est intégré dans l'ADN chromosomique de la cellule hôte."
+      "definition": "Enzyme rétrovirale synthétisant l’ADN proviral à partir de l’ARN du VIH."
     },
     {
       "terme": "Séroconversion",
-      "definition": "Passage d'un statut séronégatif à un statut séropositif caractérisé par l'apparition d'anticorps spécifiques dans le sang."
+      "definition": "Apparition des anticorps anti-VIH détectables dans le sang après la contamination."
     },
     {
-      "terme": "Infection opportuniste",
-      "definition": "Infection provoquée par des agents pathogènes normalement inoffensifs ou maîtrisés, mais qui se développent en cas de déficit immunitaire."
+      "terme": "Maladie opportuniste",
+      "definition": "Infection sévère survenant lorsque le taux de LT4 chute sous 200/mm³."
     },
     {
-      "terme": "Trithérapie antirétrovirale",
-      "definition": "Association de trois molécules antirétrovirales destinées à bloquer la multiplication du VIH et à freiner l'évolution de la maladie."
+      "terme": "Trithérapie ARV",
+      "definition": "Association de trois antirétroviraux bloquant durablement la multiplication du VIH."
+    },
+    {
+      "terme": "ELISA / Western Blot",
+      "definition": "Tests sérologiques de dépistage et de confirmation de l’infection par le VIH."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Virus",
+      "front": "Pourquoi le VIH cible-t-il spécifiquement les lymphocytes T4 ?",
+      "back": "Sa glycoprotéine d’enveloppe gp120 reconnaît spécifiquement le récepteur membranaire CD4 porté par les LT4."
+    },
+    {
+      "tag": "Cycle",
+      "front": "Citer les 4 grandes étapes du cycle du VIH dans un LT4.",
+      "back": "1. Fixation gp120/CD4 et entrée. 2. Rétrotranscription (ARN → ADN par transcriptase inverse). 3. Intégration dans l’ADN du LT4. 4. Production et bourgeonnement de nouveaux virus."
+    },
+    {
+      "tag": "Phases",
+      "front": "Quelles sont les 3 phases de l’infection au VIH sans traitement ?",
+      "back": "1. Primo-infection (pic viral + séroconversion). 2. Phase asymptomatique (baisse lente des LT4). 3. Sida déclaré (LT4 < 200/mm³ + maladies opportunistes)."
+    },
+    {
+      "tag": "Dépistage",
+      "front": "Quels tests utilise-t-on pour diagnostiquer la séropositivité au VIH ?",
+      "back": "Un test de dépistage ELISA (recherche d’anticorps anti-VIH), toujours confirmé par un Western Blot."
+    },
+    {
+      "tag": "Traitement",
+      "front": "Quel est l’objectif d’une trithérapie antirétrovirale (ARV) ?",
+      "back": "Bloquer plusieurs étapes du cycle viral pour empêcher les résistances, rendre la charge virale indétectable et restaurer les LT4."
+    },
+    {
+      "tag": "Prévention",
+      "front": "Quelles sont les 3 seules voies de transmission du VIH ?",
+      "back": "1. Voie sexuelle. 2. Voie sanguine. 3. Voie mère-enfant (grossesse, accouchement, allaitement sans ARV)."
     }
   ],
   "metadata_future": {
     "wolof_pret": false
-  },
-  "partie": "Programme officiel"
+  }
 }

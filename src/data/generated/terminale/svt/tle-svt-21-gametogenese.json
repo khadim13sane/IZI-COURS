@@ -1,252 +1,452 @@
 {
   "id": "tle-svt-21-gametogenese",
+  "template": "svt_manuel",
   "niveau": "terminale",
   "serie": "S1, S2",
   "matiere": "svt",
+  "partie": "Partie IV — Reproduction des Mammifères et Génétique",
   "numero_chapitre": 21,
   "titre_chapitre": "Organes reproducteurs, gamètes et gamétogenèse",
+  "resume_court": "Organisation des gonades (tubes séminifères et cellules de Leydig/Sertoli chez l'homme ; ovaire et folliculogenèse chez la femme), comparaison détaillée des 4 phases de la spermatogenèse et de l'ovogenèse (méiose, blocages), et structure spécialisée du spermatozoïde et de l'ovocyte II.",
+  "accroche": "À partir de cellules souches diploïdes à 46 chromosomes, les testicules et les ovaires fabriquent par méiose des cellules reproductrices haploïdes à 23 chromosomes hautement spécialisées : un spermatozoïde mobile et léger face à un ovocyte volumineux riche en réserves.",
   "duree_heures": 6,
   "objectifs_pedagogiques": [
-    "Annoter les appareils génitaux masculin (tubes séminifères) et féminin (ovaire, follicules)",
-    "Comparer les étapes de la spermatogenèse et de l'ovogenèse",
-    "Décrire la structure adaptée du spermatozoïde et de l'ovocyte II bloqué en métaphase II"
+    "Décrire l’organisation histologique du testicule (tubes séminifères, cellules de Sertoli et de Leydig) et de l’ovaire (folliculogenèse jusqu’au follicule mûr de De Graaf).",
+    "Comparer les étapes et la chronologie de la spermatogenèse (continue dès la puberté) et de l’ovogenèse (discontinue, débutant avant la naissance).",
+    "Annoter la structure adaptée du spermatozoïde et de l’ovocyte II bloqué en métaphase II."
   ],
   "prerequis": [
-    "Mitose et méiose",
-    "Organisation générale des appareils reproducteurs",
-    "Régulation hormonale de base"
+    "Mitose et méiose (réduction chromatique de 2n à n chromosomes).",
+    "Structure générale d’une cellule eucaryote."
+  ],
+  "introduction": [
+    "Chez les Mammifères, la **gamétogenèse** est le processus de formation des **gamètes haploïdes** ($n = 23$ chromosomes chez l'Homme) à partir de cellules germinales souches diploïdes ($2n = 46$) au sein des **gonades** (testicules chez l'homme, ovaires chez la femme).",
+    "Bien que la **spermatogenèse** et l'**ovogenèse** reposent toutes deux sur la **méiose**, elles présentent des différences majeures de chronologie, de rendement cellulaire et de morphologie des gamètes produits."
+  ],
+  "problematique": "Comment sont organisées les gonades masculine et féminine, quelles différences caractérisent la spermatogenèse et l'ovogenèse, et en quoi la structure des gamètes est-elle adaptée à la fécondation ?",
+  "schemas": [
+    {
+      "id": "schema-gametes-humains",
+      "titre": "Structure comparée des gamètes humains : spermatozoïde et ovocyte II",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 740 245\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Structure comparée du spermatozoïde et de l'ovocyte II\">\n  <rect x=\"0\" y=\"0\" width=\"740\" height=\"245\" fill=\"#ffffff\"/>\n  <!-- GAUCHE : SPERMATOZOÏDE (très grossi) -->\n  <text x=\"180\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"12\" font-weight=\"800\" fill=\"#1e3a6e\">A. SPERMATOZOÏDE (mobile, ~60 µm)</text>\n  <!-- Flagelle (4) -->\n  <path d=\"M 190 124 C 228 104 256 144 294 124 C 318 112 334 134 352 124\" fill=\"none\" stroke=\"#1e3a6e\" stroke-width=\"3.2\" stroke-linecap=\"round\"/>\n  <!-- Pièce intermédiaire + mitochondries (3) -->\n  <rect x=\"134\" y=\"114\" width=\"56\" height=\"20\" rx=\"8\" fill=\"#f9f4e7\" stroke=\"#b07c22\" stroke-width=\"1.8\"/>\n  <g stroke=\"#b07c22\" stroke-width=\"1.6\"><line x1=\"146\" y1=\"115\" x2=\"146\" y2=\"133\"/><line x1=\"158\" y1=\"115\" x2=\"158\" y2=\"133\"/><line x1=\"170\" y1=\"115\" x2=\"170\" y2=\"133\"/><line x1=\"180\" y1=\"115\" x2=\"180\" y2=\"133\"/></g>\n  <!-- Tête : Noyau (2) + Acrosome (1) -->\n  <ellipse cx=\"96\" cy=\"124\" rx=\"38\" ry=\"20\" fill=\"#edf2f8\" stroke=\"#1e3a6e\" stroke-width=\"2\"/>\n  <path d=\"M 58 124 C 58 108 76 104 90 105 C 76 116 76 132 90 143 C 76 144 58 140 58 124 Z\" fill=\"#f6c9d2\" stroke=\"#b83b2a\" stroke-width=\"1.6\"/>\n  <ellipse cx=\"104\" cy=\"124\" rx=\"20\" ry=\"12\" fill=\"#c7d9f1\" stroke=\"#1e3a6e\" stroke-width=\"1.5\"/>\n  <!-- Pastilles 1 à 4 -->\n  <g font-family=\"system-ui, sans-serif\" font-size=\"11\" fill=\"#1e293b\">\n    <line x1=\"68\" y1=\"108\" x2=\"54\" y2=\"66\" stroke=\"#475569\" stroke-width=\"1\"/>\n    <circle cx=\"50\" cy=\"58\" r=\"9.5\" fill=\"#ffffff\" stroke=\"#b83b2a\" stroke-width=\"1.4\"/><text x=\"50\" y=\"62\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#b83b2a\">1</text>\n    <text x=\"64\" y=\"62\" class=\"svt-label-text\">Acrosome (enzymes)</text>\n\n    <line x1=\"106\" y1=\"138\" x2=\"86\" y2=\"184\" stroke=\"#475569\" stroke-width=\"1\"/>\n    <circle cx=\"82\" cy=\"194\" r=\"9.5\" fill=\"#ffffff\" stroke=\"#1e3a6e\" stroke-width=\"1.4\"/><text x=\"82\" y=\"198\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1e3a6e\">2</text>\n    <text x=\"96\" y=\"198\" class=\"svt-label-text\">Noyau haploïde (n=23)</text>\n\n    <line x1=\"162\" y1=\"112\" x2=\"178\" y2=\"82\" stroke=\"#475569\" stroke-width=\"1\"/>\n    <circle cx=\"186\" cy=\"76\" r=\"9.5\" fill=\"#ffffff\" stroke=\"#b07c22\" stroke-width=\"1.4\"/><text x=\"186\" y=\"80\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#b07c22\">3</text>\n    <text x=\"200\" y=\"80\" class=\"svt-label-text\">Mitochondries (ATP)</text>\n\n    <line x1=\"286\" y1=\"132\" x2=\"286\" y2=\"176\" stroke=\"#475569\" stroke-width=\"1\"/>\n    <circle cx=\"286\" cy=\"186\" r=\"9.5\" fill=\"#ffffff\" stroke=\"#1e3a6e\" stroke-width=\"1.4\"/><text x=\"286\" y=\"190\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1e3a6e\">4</text>\n    <text x=\"272\" y=\"190\" text-anchor=\"end\" class=\"svt-label-text\">Flagelle</text>\n  </g>\n\n  <line x1=\"378\" y1=\"22\" x2=\"378\" y2=\"225\" stroke=\"#e2e8f0\" stroke-width=\"1.2\" stroke-dasharray=\"4 4\"/>\n\n  <!-- DROITE : OVOCYTE II -->\n  <text x=\"560\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"12\" font-weight=\"800\" fill=\"#b83b2a\">B. OVOCYTE II (immobile, ~120 µm)</text>\n  <!-- Corona radiata (5) -->\n  <circle cx=\"510\" cy=\"128\" r=\"76\" fill=\"#f9f4e7\" stroke=\"#b07c22\" stroke-width=\"1.6\" stroke-dasharray=\"6 4\"/>\n  <!-- Zone pellucide (6) -->\n  <circle cx=\"510\" cy=\"128\" r=\"58\" fill=\"#edf2f8\" stroke=\"#1e3a6e\" stroke-width=\"3.5\"/>\n  <!-- Cytoplasme riche en réserves -->\n  <circle cx=\"510\" cy=\"128\" r=\"46\" fill=\"#fde8ec\" stroke=\"#b83b2a\" stroke-width=\"1.6\"/>\n  <!-- 1er globule polaire (7) -->\n  <circle cx=\"546\" cy=\"96\" r=\"8\" fill=\"#ffffff\" stroke=\"#0f766e\" stroke-width=\"1.5\"/>\n  <!-- Matériel nucléaire en métaphase II (8) -->\n  <ellipse cx=\"496\" cy=\"126\" rx=\"14\" ry=\"8\" fill=\"#ffffff\" stroke=\"#1e3a6e\" stroke-width=\"1.4\"/>\n  <g stroke=\"#1e3a6e\" stroke-width=\"2\"><line x1=\"490\" y1=\"122\" x2=\"490\" y2=\"130\"/><line x1=\"496\" y1=\"122\" x2=\"496\" y2=\"130\"/><line x1=\"502\" y1=\"122\" x2=\"502\" y2=\"130\"/></g>\n  <!-- Pastilles 5 à 8 -->\n  <g font-family=\"system-ui, sans-serif\" font-size=\"11\" fill=\"#1e293b\">\n    <line x1=\"566\" y1=\"74\" x2=\"600\" y2=\"56\" stroke=\"#475569\" stroke-width=\"1\"/>\n    <circle cx=\"610\" cy=\"56\" r=\"9.5\" fill=\"#ffffff\" stroke=\"#b07c22\" stroke-width=\"1.4\"/><text x=\"610\" y=\"60\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#b07c22\">5</text>\n    <text x=\"624\" y=\"60\" class=\"svt-label-text\">Corona radiata</text>\n\n    <line x1=\"568\" y1=\"122\" x2=\"600\" y2=\"102\" stroke=\"#475569\" stroke-width=\"1\"/>\n    <circle cx=\"610\" cy=\"102\" r=\"9.5\" fill=\"#ffffff\" stroke=\"#1e3a6e\" stroke-width=\"1.4\"/><text x=\"610\" y=\"106\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1e3a6e\">6</text>\n    <text x=\"624\" y=\"106\" class=\"svt-label-text\">Zone pellucide</text>\n\n    <line x1=\"554\" y1=\"98\" x2=\"600\" y2=\"148\" stroke=\"#475569\" stroke-width=\"1\"/>\n    <circle cx=\"610\" cy=\"148\" r=\"9.5\" fill=\"#ffffff\" stroke=\"#0f766e\" stroke-width=\"1.4\"/><text x=\"610\" y=\"152\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#0f766e\">7</text>\n    <text x=\"624\" y=\"152\" class=\"svt-label-text\">1er globule polaire</text>\n\n    <line x1=\"508\" y1=\"134\" x2=\"600\" y2=\"194\" stroke=\"#475569\" stroke-width=\"1\"/>\n    <circle cx=\"610\" cy=\"194\" r=\"9.5\" fill=\"#ffffff\" stroke=\"#b83b2a\" stroke-width=\"1.4\"/><text x=\"610\" y=\"198\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#b83b2a\">8</text>\n    <text x=\"624\" y=\"198\" class=\"svt-label-text\">Métaphase II (n=23)</text>\n  </g>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "group": "Spermatozoïde",
+          "label": "acrosome riche en enzymes lytiques"
+        },
+        {
+          "num": 2,
+          "group": "Spermatozoïde",
+          "label": "noyau haploïde compact (n = 23)"
+        },
+        {
+          "num": 3,
+          "group": "Spermatozoïde",
+          "label": "pièce intermédiaire riche en mitochondries (ATP)"
+        },
+        {
+          "num": 4,
+          "group": "Spermatozoïde",
+          "label": "flagelle assurant la propulsion"
+        },
+        {
+          "num": 5,
+          "group": "Ovocyte II",
+          "label": "corona radiata (cellules folliculaires)"
+        },
+        {
+          "num": 6,
+          "group": "Ovocyte II",
+          "label": "zone pellucide glycoprotéique"
+        },
+        {
+          "num": 7,
+          "group": "Ovocyte II",
+          "label": "1er globule polaire (issu de la 1re division de méiose)"
+        },
+        {
+          "num": 8,
+          "group": "Ovocyte II",
+          "label": "chromosomes bloqués en métaphase II (n = 23)"
+        }
+      ]
+    }
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Quelles cellules du testicule sécrètent la testostérone ?",
+      "options": [
+        "Les cellules de Sertoli",
+        "Les cellules interstitielles de Leydig",
+        "Les spermatozoïdes",
+        "Les cellules folliculaires"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les cellules de Leydig, situées entre les tubes séminifères, assurent la fonction endocrine (testostérone)."
+    },
+    {
+      "question": "À quel stade de la méiose est bloqué l’ovocyte II au moment de l’ovulation chez la femme ?",
+      "options": [
+        "Prophase I",
+        "Métaphase II",
+        "Télophase II",
+        "Interphase"
+      ],
+      "correctIndex": 1,
+      "explanation": "La 2e division de méiose ne s’achève que s’il y a fécondation."
+    },
+    {
+      "question": "Combien de gamètes fonctionnels produit une spermatogonie entrée en méiose contre une ovogonie ?",
+      "options": [
+        "1 spermatozoïde et 4 ovules",
+        "4 spermatozoïdes et 1 seul ovocyte fonctionnel (+ globules polaires)",
+        "2 de chaque",
+        "100 de chaque"
+      ],
+      "correctIndex": 1,
+      "explanation": "L’ovogenèse a des divisions cytoplasmiques inégales pour conserver toutes les réserves dans une seule cellule."
+    }
   ],
   "sections": [
     {
-      "titre": "1. Organisation structurale des appareils reproducteurs",
-      "explication_complete": [
-        "L'appareil reproducteur mâle chez l'homme est caractérisé par la production continue de spermatozoïdes au niveau des testicules. Plus précisément, les testicules renferment des centaines de tubes séminifères pelotonnés, véritables usines cellulaires où se déroule la formation des gamètes mâles.",
-        "La paroi d'un tube séminifère, observée en coupe transversale, présente une organisation pluristratifiée allant de la périphérie (membrane basale) vers la lumière. On y distingue les spermatogonies, les spermatocytes I et II, les spermatides et enfin les spermatozoïdes libres dans la lumière. Les cellules de Sertoli, intercalées entre les cellules germinales, assurent un rôle trophique et de soutien mécanique.",
-        "L'appareil reproducteur femelle, quant à lui, est caractérisé par une stock limité de gamètes fixés dès la vie embryonnaire. L'ovaire présente une zone corticale externe riche en follicules ovariques à différents stades de développement (primordial, primaire, secondaire, tertiaire ou antral, et mûr ou de De Graaf) et une zone médullaire interne riche en vaisseaux sanguins.",
-        "Le follicule mûr abrite l'ovocyte II bloqué en métaphase de la deuxième division de méiose, entouré de la zone pellucide et de la corona radiata. Cette structure complexe est hautement spécialisée pour la protection du gamète et sa libération lors de l'ovulation."
-      ],
-      "encadres": [
+      "titre": "I. Organisation fonctionnelle des gonades",
+      "sous_sections": [
         {
-          "type": "REGLE",
-          "titre": "Polarité des tubes séminifères",
-          "contenu": "La différenciation cellulaire dans les tubes séminifères s'effectue de manière centripète : les cellules souches (spermatogonies) se situent contre la basale (périphérie) et les gamètes mûrs (spermatozoïdes) sont libérés dans la lumière du tube."
-        },
-        {
-          "type": "ATTENTION",
-          "titre": "Statut méiotique de l'ovocyte",
-          "contenu": "Chez la femme, l'ovocyte expulsé lors de l'ovulation n'est pas un gamète mûr au sens strict, mais un ovocyte II bloqué en métaphase II. La fin de la méiose (achèvement de l'anaphase II et de la télophase II) n'intervient qu'en cas de fécondation."
+          "numero": "A",
+          "titre": "Testicule (tubes séminifères, Sertoli, Leydig) et ovaire (folliculogenèse)",
+          "contenu": [
+            "Le **testicule** est une glande mixte contenant de longs **tubes séminifères** (où se déroule la spermatogenèse de la paroi vers la lumière, soutenue et nourrie par les **cellules de Sertoli**) et, entre les tubes, les **cellules interstitielles de Leydig** qui sécrètent la **testostérone**.",
+            "L'**ovaire** contient dans sa zone corticale des **follicules** à différents stades de croissance (**folliculogenèse** : primordial → primaire → secondaire → cavitaire/tertiaire → **follicule mûr de De Graaf** qui libère l'ovocyte II lors de l'ovulation puis se transforme en **corps jaune** sécréteur de progestérone)."
+          ]
         }
-      ],
-      "formules": []
-    },
-    {
-      "titre": "2. Les gamétogenèses : Spermatogenèse et Ovogenèse",
-      "explication_complete": [
-        "La gamétogenèse regroupe l'ensemble des mécanismes cellulaires permettant la transformation de cellules souches diploïdes ($2n$) en gamètes haploïdes ($n$). Bien que les finalités soient similaires, les modalités cinétiques et quantitatives diffèrent profondément entre les sexes.",
-        "La spermatogenèse se déroule de manière continue de la puberté jusqu'à un âge avancé. Elle comporte quatre phases successives : la phase de multiplication (mitoses des spermatogonies), la phase d'accroissement (transformation en spermatocytes I), la phase de maturation (les deux divisions de la méiose donnant des spermatides $n$) et la phase de différenciation ou spermiogenèse (métamorphose de la spermatide en spermatozoïde fonctionnel).",
-        "L'ovogenèse présente des spécificités chronologiques remarquables. Elle débute dès la vie embryonnaire et s'interrompt (blocage en prophase I, au stade dictyoté). À la puberté, chaque cycle ovarien s'accompagne de la reprise de la méiose pour un ovocyte, qui s'achève par l'expulsion d'un ovocyte II bloqué en métaphase II. Le processus est discontinu et s'achève à la ménopause.",
-        "Sur le plan quantitatif, une spermatogonie génère quatre spermatozoïdes viables et mobiles, tandis qu'une ovogonie ne produit qu'un seul ovocyte II fonctionnel et des globules polaires voués à la dégénérescence, illustrant une économie cellulaire orientée vers la taille et les réserves cytoplasmiques."
-      ],
-      "encadres": [
-        {
-          "type": "METHODE",
-          "titre": "Analyse comparative des cycles cellulaires",
-          "contenu": "Pour comparer spermatogenèse et ovogenèse, structurez votre réponse selon quatre axes : la chronologie (continue vs discontinue), le nombre de gamètes produits par cellule mère (4 vs 1), la présence ou non d'une phase de différenciation (spermiogenèse), et l'état final du gamète (haploïde mobile vs haploïde volumineux bloqué en MII)."
-        },
-        {
-          "type": "EXEMPLE_RESOLU",
-          "titre": "Bilan chromosomique au cours de la méiose",
-          "contenu": "Soit une cellule germinale humaine à $2n = 46$ chromosomes. \n1. Spermatocyte I : $2n = 46$ chromosomes dupliqués ($2C$ en ADN dupliqué soit $4Q$).\n2. Spermatocyte II : $n = 23$ chromosomes dupliqués.\n3. Spermatide : $n = 23$ chromosomes simples ($Q$ en quantité d'ADN).",
-          "conclusion": "La réduction chromatique s'opère rigoureusement lors de la première division méiotique (anaphase I)."
-        }
-      ],
-      "formules": [
-        "\\text{Spermatogonie } (2n) \\xrightarrow{\\text{Mitose}} \\text{Spermatocyte I } (2n) \\xrightarrow{\\text{Méiose I}} \\text{Spermatocyte II } (n) \\xrightarrow{\\text{Méiose II}} \\text{Spermatide } (n) \\xrightarrow{\\text{Spermiogenèse}} \\text{Spermatozoïde } (n)"
       ]
     },
     {
-      "titre": "3. Structure adaptée des gamètes",
-      "explication_complete": [
-        "Le spermatozoïde est une cellule hautement spécialisée, optimisée pour le transport rapide et unidirectionnel du matériel génétique paternel jusqu'à l'ovocyte. Sa structure se divise en trois parties : la tête, la pièce intermédiaire et le flagelle.",
-        "La tête abrite un noyau haploïde très condensé (faible volume, absence de transcription) surmonté de l'acrosome, une vésicule golgienne riche en enzymes hydrolytiques (hyaluronidase, acrosine) indispensables à la traversée des enveloppes ovulaires. La pièce intermédiaire contient une gaine mitochondriale spiralée fournissant l'ATP nécessaire aux battements du flagelle.",
-        "L'ovocyte II est une cellule volumineuse sphérique, immobile, riche en réserves cytoplasmiques nutritives (vitellus) indispensables au développement embryonnaire précoce. Il est entouré de la zone pellucide (glycoprotéique) et de la corona radiata (couche de cellules folliculaires).",
-        "Cette dualité morphologique illustre le concept d'ajustement structure-fonction : le gamète mâle mise sur la mobilité et la légèreté, tandis que le gamète femelle mise sur le volume, les réserves métaboliques et la réceptivité."
-      ],
-      "encadres": [
+      "titre": "II. Comparaison spermatogenèse / ovogenèse et structure des gamètes",
+      "sous_sections": [
         {
-          "type": "REGLE",
-          "titre": "Spécialisation cellulaire",
-          "contenu": "La morphologie du spermatozoïde (hydrodynamisme, mitochondries groupées, acrosome enzymatique) répond parfaitement à sa fonction de vecteur mobile de l'information génétique."
+          "numero": "A",
+          "titre": "Les 4 phases de la gamétogenèse et adaptation des gamètes",
+          "contenu": [
+            "La **spermatogenèse** débute à la puberté et est **continue** toute la vie (durée $\\approx 74\\text{ jours}$) : multiplication des spermatogonies ($2n$) → accroissement en spermatocytes I ($2n$) → maturation (méiose donnant 2 spermatocytes II puis 4 spermatides à $n$) → différenciation (**spermiogenèse** en 4 **spermatozoïdes** mobiles : acrosome, noyau condensé, mitochondries, flagelle).",
+            "L'**ovogenèse** est **discontinue** : elle débute avant la naissance (stock limité d'ovocytes I bloqués en **prophase I**), reprend à la puberté à chaque cycle (achèvement de la 1re division avant l'ovulation → 1 **ovocyte II** bloqué en **métaphase II** + 1er globule polaire), s'arrête à la ménopause et ne s'achève que lors de la **fécondation**."
+          ],
+          "schema_ids": [
+            "schema-gametes-humains"
+          ],
+          "encadres_svt": [
+            {
+              "type": "synthese",
+              "titre": "ADAPTATION STRUCTURE-FONCTION DES GAMÈTES",
+              "contenu": "**Spermatozoïde** : petit, sans réserves, hydrodynamique, flagelle + mitochondries (mobilité) + acrosome (percer les enveloppes). **Ovocyte II** : gros ($120\\,\\mu\\text{m}$), immobile, cytoplasme riche en réserves pour les premières divisions de l'embryon."
+            }
+          ]
         }
-      ],
-      "formules": []
+      ]
+    }
+  ],
+  "conclusion": [
+    "La spermatogenèse continue et l'ovogenèse cyclique produisent deux gamètes complémentaires parfaitement adaptés à leur rencontre.",
+    "La Leçon 22 étudie les étapes cytologiques et génétiques de cette rencontre : la **fécondation**."
+  ],
+  "vocabulaire": [
+    {
+      "mot": "Tubes séminifères",
+      "sens": "structures testiculaires où se déroule la spermatogenèse de la périphérie vers la lumière"
+    },
+    {
+      "mot": "Cellules de Leydig / Sertoli",
+      "sens": "cellules sécrétant la testostérone (Leydig) / nourrissant les cellules germinales (Sertoli)"
+    },
+    {
+      "mot": "Follicule de De Graaf",
+      "sens": "follicule ovarien mûr à grande cavité qui rompt sa paroi lors de l’ovulation"
+    },
+    {
+      "mot": "Spermiogenèse",
+      "sens": "différenciation morphologique des spermatides rondes en spermatozoïdes mobiles"
+    },
+    {
+      "mot": "Acrosome",
+      "sens": "vésicule coiffant le noyau du spermatozoïde, riche en enzymes digestives de la zone pellucide"
+    },
+    {
+      "mot": "Globule polaire",
+      "sens": "petite cellule non fonctionnelle issue de la division inégale de la méiose femelle"
     }
   ],
   "exercices": [
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Analyse schématique d'un tube séminifère",
-      "enonce": "Dans un laboratoire de biologie à Dakar, des lycéens observent une coupe transversale de testicule de rat au microscope optique. On leur demande d'identifier les différentes assises cellulaires de la périphérie vers la lumière d'un tube séminifère.",
+      "titre": "Comparaison spermatogenèse vs ovogenèse",
+      "enonce": "Comparer dans un tableau la spermatogenèse et l’ovogenèse selon : période de début, continuité/fin, nombre de gamètes fonctionnels par cellule mère et existence d’une différenciation finale.",
       "corrige_etapes": [
-        "1. Localiser la membrane basale à l'extérieur du tube.",
-        "2. Identifier les cellules les plus externes : les spermatogonies (petites cellules rondes à noyau sombre).",
-        "3. Observer les cellules plus volumineuses situées plus en dedans : les spermatocytes I.",
-        "4. Repérer les spermatides et les spermatozoïdes groupés en faisceaux vers la lumière centrale."
+        "Spermatogenèse : début à la puberté, continue jusqu’à la mort, 4 spermatozoïdes par spermatocyte I, spermiogenèse marquée.",
+        "Ovogenèse : début dès la vie fœtale, discontinue avec blocages (prophase I, métaphase II) jusqu’à la ménopause, 1 seul ovocyte II (+ globules polaires), pas de phase de différenciation comparable."
       ],
-      "necessite_schema": true,
-      "description_schema": "Schéma annoté d'une coupe transversale de tube séminifère montrant la progression de la spermatogenèse de la périphérie vers la lumière."
+      "necessite_schema": false
     },
     {
       "numero": 2,
-      "type": "Approfondissement",
-      "titre": "Cinétique de la spermatogenèse et quantité d'ADN",
-      "enonce": "Un chercheur étudie la quantité d'ADN par cellule au cours de la spermatogenèse chez un mammifère dont le nombre diploïde est $2n = 40$. Établissez l'évolution de la quantité d'ADN (exprimée en unités arbitraires $q$, avec $q$ représentant la quantité d'ADN d'un gamète) pour chaque étape clé.",
+      "type": "Application",
+      "titre": "Ploïdie des cellules de la lignée germinale",
+      "enonce": "Indiquer le nombre de chromosomes ($2n = 46$ ou $n = 23$) et le nombre de chromatides par chromosome pour : spermatogonie, spermatocyte I, spermatocyte II, spermatide, ovocyte II en métaphase II.",
       "corrige_etapes": [
-        "1. Rappeler que pour $n = 20$, un gamète possède une quantité d'ADN égale à $1q$.",
-        "2. Spermatogonie en phase $G1$ : $2n$ chromosomes simples $\\rightarrow 2q$.",
-        "3. Spermatocyte I en phase $G2$ : $2n$ chromosomes dupliqués $\\rightarrow 4q$.",
-        "4. Spermatocyte II après méiose I : $n$ chromosomes dupliqués $\\rightarrow 2q$.",
-        "5. Spermatide et spermatozoïde après méiose II : $n$ chromosomes simples $\\rightarrow 1q$."
+        "Spermatogonie : $2n = 46$ (1 ou 2 chromatides). Spermatocyte I : $2n = 46$ (2 chromatides).",
+        "Spermatocyte II et ovocyte II en métaphase II : $n = 23$ chromosomes à 2 chromatides. Spermatide : $n = 23$ chromosomes à 1 chromatide."
       ],
-      "necessite_schema": false,
-      "description_schema": ""
+      "necessite_schema": false
     },
     {
       "numero": 3,
-      "type": "Sujet_Examen",
-      "titre": "Comparaison rigoureuse des gamétogenèses humaine",
-      "enonce": "Lors d'une composition de SVT à Thiès, un sujet propose l'étude comparative de la gamétogenèse mâle et femelle. À l'aide de vos connaissances, comparez ces deux processus selon quatre critères fondamentaux : chronologie, phases cellulaires, quantité de gamètes formés et devenir du gamète.",
+      "type": "Approfondissement",
+      "titre": "Rôle des cellules de Leydig et de Sertoli (cryptorchidie)",
+      "enonce": "Chez un homme dont les testicules ne sont pas descendus dans les bourses (cryptorchidie : température à 37 °C au lieu de 35 °C), on observe une stérilité (tubes séminifères sans spermatozoïdes) mais des caractères sexuels secondaires normaux. Interpréter.",
       "corrige_etapes": [
-        "1. Introduction définissant brièvement spermatogenèse et ovogenèse.",
-        "2. Critère chronologique : continue de la puberté à la sénescence pour le mâle ; discontinue, débutant in utero et s'achevant à la ménopause pour la femelle.",
-        "3. Critère qualitatif des phases : présence de la spermiogenèse (différenciation) chez le mâle, absente chez la femelle.",
-        "4. Critère quantitatif : 1 spermatogonie donne 4 spermatozoïdes viables ; 1 ovogonie donne 1 ovocyte II et des globules polaires.",
-        "5. Conclusion synthétique soulignant la complémentarité biologique."
+        "La spermatogenèse exige une température inférieure à 37 °C (~35 °C dans les bourses) : à 37 °C, les tubes séminifères sont stériles.",
+        "En revanche, les cellules interstitielles de Leydig supportent 37 °C et sécrètent normalement la testostérone responsable des caractères sexuels secondaires."
       ],
-      "necessite_schema": false,
-      "description_schema": ""
+      "necessite_schema": false
     },
     {
       "numero": 4,
-      "type": "Application",
-      "titre": "Calculs de populations cellulaires testiculaires",
-      "enonce": "Un éleveur de zébus à Saint-Louis souhaite comprendre le rendement de la spermatogenèse. Si un tissu testiculaire subit la division de 1000 spermatogonies primaires, déduisez le nombre théorique de spermatozoïdes matures obtenus.",
+      "type": "Approfondissement",
+      "titre": "Évolution de la quantité d’ADN au cours de la spermatogenèse",
+      "enonce": "Une spermatogonie en phase G1 contient une quantité $Q$ d’ADN. Indiquer la quantité d’ADN présente dans : un spermatocyte I en prophase I, un spermatocyte II, une spermatide et un spermatozoïde.",
       "corrige_etapes": [
-        "1. Chaque spermatogonie subit la mitose et donne un spermatocyte I.",
-        "2. Chaque spermatocyte I subit la méiose (2 divisions) pour donner 4 spermatides.",
-        "3. Chaque spermatide subit la spermiogenèse pour donner 1 spermatozoïde.",
-        "4. Calcul final : $1000 \\times 4 = 4000$ spermatozoïdes produits."
+        "Phase S (réplication) → spermatocyte I = $2Q$. Après division réductionnelle (méiose I) → spermatocyte II = $Q$.",
+        "Après division équationnelle (méiose II) → spermatide et spermatozoïde = $Q/2$."
       ],
-      "necessite_schema": false,
-      "description_schema": ""
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "Type BAC S2 — Maîtrise des connaissances : gamétogenèse et gamètes",
+      "enonce": "Partie I — Maîtrise des connaissances (Type BAC S2, 6 points). Comparer la spermatogenèse et l’ovogenèse chez l’Homme, puis montrer à l’aide de schémas annotés comment la structure du spermatozoïde et de l’ovocyte II est adaptée à leur rôle.",
+      "corrige_etapes": [
+        "Introduction : Définir la gamétogenèse et le passage de 2n à n chromosomes.",
+        "I. Spermatogenèse vs Ovogenèse : 4 phases, chronologie, blocages femelles (prophase I, métaphase II), rendement (4 vs 1).",
+        "II. Adaptation des gamètes : schémas annotés complets du spermatozoïde (acrosome, noyau, mitochondries, flagelle) et de l’ovocyte II (corona radiata, zone pellucide, réserves, 1er globule polaire, métaphase II).",
+        "Conclusion : Deux cellules haploïdes complémentaires prêtes pour la fécondation."
+      ],
+      "necessite_schema": true,
+      "description_schema": "Schémas annotés du spermatozoïde et de l’ovocyte II."
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Type BAC S2 — Exploitation d’un spermogramme clinique",
+      "enonce": "Partie II — Compétences méthodologiques (Type BAC S2). Un couple consulte pour infertilité. Le spermogramme de l’homme indique : concentration = 4 millions/mL (norme > 15 millions/mL), mobilité = 10 % (norme > 40 %), anomalies de l’acrosome = 85 %. Expliquer pourquoi la fécondation naturelle est très difficile.",
+      "corrige_etapes": [
+        "Oligospermie (concentration trop faible), asthénospermie (mobilité réduite empêchant d’atteindre les trompes) et tératozoospermie (absence d’acrosome fonctionnel empêchant de digérer la zone pellucide)."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "Où se déroule principalement la spermatogenèse chez l'homme ?",
+      "question": "Où se déroule précisément la spermatogenèse ?",
       "options": [
-        "Dans l'épididyme",
-        "Dans les tubes séminifères",
         "Dans la prostate",
-        "Dans les vésicules séminales"
+        "Dans la paroi des tubes séminifères des testicules",
+        "Dans les cellules de Leydig",
+        "Dans l’épididyme"
       ],
       "correctIndex": 1,
-      "explanation": "Les tubes séminifères constituent le site exclusif de la production des spermatozoïdes."
+      "explanation": "De la périphérie vers la lumière des tubes séminifères."
     },
     {
-      "question": "Quel est l'état chromosomique d'un spermatocyte I chez l'humain ?",
+      "question": "Quel est le rôle des cellules de Sertoli ?",
       "options": [
-        "n = 23 chromosomes simples",
-        "n = 23 chromosomes dupliqués",
-        "2n = 46 chromosomes dupliqués",
-        "2n = 46 chromosomes simples"
-      ],
-      "correctIndex": 2,
-      "explanation": "Le spermatocyte I dérive d'une spermatogonie par réplication de l'ADN, il possède donc 46 chromosomes en chromatides sœurs (dupliqués)."
-    },
-    {
-      "question": "Comment qualifie-t-on la phase de transformation de la spermatide en spermatozoïde ?",
-      "options": [
-        "La mitose",
-        "La méiose",
-        "La spermiogenèse",
-        "L'ovulation"
-      ],
-      "correctIndex": 2,
-      "explanation": "La spermiogenèse est la métamorphose morphologique et fonctionnelle transformant la spermatide ronde en spermatozoïde flagellé."
-    },
-    {
-      "question": "À quel stade précis la méiose de l'ovocyte humain est-elle bloquée avant l'ovulation ?",
-      "options": [
-        "Prophase I",
-        "Métaphase II",
-        "Anaphase I",
-        "Télophase II"
+        "Sécréter la testostérone",
+        "Soutenir et nourrir les cellules germinales dans les tubes séminifères",
+        "Produire l’ovocyte",
+        "Sécréter la progestérone"
       ],
       "correctIndex": 1,
-      "explanation": "L'ovocyte expulsé lors de l'ovulation est bloqué en métaphase de la deuxième division de méiose."
+      "explanation": "Les cellules de Sertoli accompagnent toute la maturation des spermatozoïdes."
     },
     {
-      "question": "Quelle est la principale fonction de l'acrosome du spermatozoïde ?",
+      "question": "Comment appelle-t-on le follicule ovarien mûr prêt à ovuler ?",
       "options": [
-        "Fournir de l'énergie pour le mouvement",
-        "Transmettre l'information génétique",
-        "Permettre la traversée des enveloppes ovulaires grâce à des enzymes",
-        "Assurer la mobilité du flagelle"
+        "Follicule primordial",
+        "Follicule de De Graaf",
+        "Corps jaune",
+        "Tube séminifère"
       ],
-      "correctIndex": 2,
-      "explanation": "L'acrosome contient des enzymes hydrolytiques permettant la lyse de la zone pellucide lors de la fécondation."
+      "correctIndex": 1,
+      "explanation": "Le follicule mûr de De Graaf fait saillie à la surface de l’ovaire avant l’ovulation."
     },
     {
-      "question": "Quel est le résultat quantitatif d'une cellule mère germinale entrée en ovogenèse ?",
+      "question": "En quoi se transforme le follicule de De Graaf après l’ovulation ?",
       "options": [
-        "Quatre ovocytes fonctionnels",
-        "Deux ovocytes et deux globules polaires",
-        "Un seul ovocyte fonctionnel et des globules polaires",
-        "Quatre globules polaires"
+        "En tube séminifère",
+        "En corps jaune sécréteur de progestérone et d’œstrogènes",
+        "En spermatide",
+        "En ovaire"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les cellules folliculaires restantes forment le corps jaune."
+    },
+    {
+      "question": "Quelle est la quantité d’ADN dans un spermatozoïde par rapport à une cellule somatique diploïde en G1 (Q) ?",
+      "options": [
+        "2Q",
+        "Q",
+        "Q/2",
+        "4Q"
       ],
       "correctIndex": 2,
-      "explanation": "L'inégalité des divisions cytoplasmiques de l'ovogenèse n'engendre qu'un seul gamète fonctionnel riche en réserves."
+      "explanation": "La méiose réduit le nombre de chromosomes et la quantité d’ADN de moitié (Q/2)."
+    },
+    {
+      "question": "Quel est le rôle de la pièce intermédiaire du spermatozoïde ?",
+      "options": [
+        "Contenir l’ADN",
+        "Fournir l’ATP au flagelle grâce à ses nombreuses mitochondries",
+        "Digérer la zone pellucide",
+        "Stocker le glycogène embryonnaire"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les mitochondries en hélice alimentent les battements du flagelle."
+    },
+    {
+      "question": "Quel est le rôle de l’acrosome ?",
+      "options": [
+        "Assurer la nage",
+        "Libérer des enzymes pour traverser la zone pellucide de l’ovocyte",
+        "Contenir les chromosomes",
+        "Sécréter la testostérone"
+      ],
+      "correctIndex": 1,
+      "explanation": "L’acrosome est une vésicule issue de l’appareil de Golgi riche en enzymes."
+    },
+    {
+      "question": "À quel moment débute l’ovogenèse chez la femme ?",
+      "options": [
+        "À la puberté",
+        "Dès la vie embryonnaire/fœtale",
+        "À 20 ans",
+        "À la ménopause"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le stock d’ovocytes I bloqués en prophase I est constitué avant la naissance."
+    },
+    {
+      "question": "À quel stade la méiose femelle s’achève-t-elle définitivement ?",
+      "options": [
+        "Avant la naissance",
+        "Uniquement lors de la fécondation par un spermatozoïde",
+        "À chaque ovulation même sans fécondation",
+        "À la ménopause"
+      ],
+      "correctIndex": 1,
+      "explanation": "L’entrée du spermatozoïde débloque la métaphase II et provoque l’expulsion du 2e globule polaire."
+    },
+    {
+      "question": "Combien de chromosomes contient un ovocyte II humain ?",
+      "options": [
+        "46 chromosomes à 2 chromatides",
+        "23 chromosomes à 2 chromatides",
+        "23 chromosomes à 1 chromatide",
+        "92 chromosomes"
+      ],
+      "correctIndex": 1,
+      "explanation": "Après la 1re division (réductionnelle), l’ovocyte II a n = 23 chromosomes encore dupliqués."
+    },
+    {
+      "question": "Qu’est-ce que la spermiogenèse ?",
+      "options": [
+        "La multiplication des spermatogonies",
+        "La transformation morphologique des spermatides en spermatozoïdes",
+        "La sécrétion de testostérone",
+        "La fécondation"
+      ],
+      "correctIndex": 1,
+      "explanation": "Formation de l’acrosome, du flagelle et élimination du cytoplasme excédentaire."
+    },
+    {
+      "question": "Pourquoi les testicules sont-ils logés à l’extérieur de l’abdomen dans les bourses ?",
+      "options": [
+        "Par hasard",
+        "Parce que la spermatogenèse exige une température d’environ 35 °C (< 37 °C)",
+        "Pour produire plus de globules rouges",
+        "Pour éviter les hormones"
+      ],
+      "correctIndex": 1,
+      "explanation": "Une température de 37 °C bloque la spermatogenèse."
     }
   ],
   "fiche_memo": [
-    "Les tubes séminifères sont le siège de la spermatogenèse organisée de façon centripète.",
-    "La spermatogenèse est continue, produit 4 gamètes par cellule mère et comporte une phase de différenciation (spermiogenèse).",
-    "L'ovogenèse est discontinue, débute in utero et produit un seul ovocyte fonctionnel par cellule mère.",
-    "Le spermatozoïde est un gamète mobile spécialisé doté d'un acrosome et d'une pièce intermédiaire riche en mitochondries.",
-    "L'ovocyte II libéré lors de l'ovulation est bloqué en métaphase II.",
-    "La réduction chromosomique (passage de $2n$ à $n$) s'effectue rigoureusement au cours de la première division de méiose (anaphase I)."
+    "Testicule : tubes séminifères (spermatogenèse + cellules nourricières de Sertoli) + cellules de Leydig (testostérone).",
+    "Ovaire : folliculogenèse (primordial → primaire → secondaire → cavitaire → follicule de De Graaf → ovulation → corps jaune).",
+    "Spermatogenèse : continue de la puberté à la mort (~74 j), 1 spermatocyte I → 4 spermatozoïdes (n=23, Q/2).",
+    "Ovogenèse : discontinue (vie fœtale → blocage prophase I → puberté → ovulation en métaphase II → achèvement seulement si fécondation), 1 ovocyte I → 1 ovocyte II + globules polaires.",
+    "Gamètes adaptés : spermatozoïde mobile (acrosome + noyau + mitochondries + flagelle) vs ovocyte II gros, immobile et riche en réserves."
   ],
   "lexique": [
     {
       "terme": "Spermatogenèse",
-      "definition": "Ensemble des processus cellulaires testiculaires conduisant à la formation des spermatozoïdes à partir des spermatogonies."
+      "definition": "Processus continu de formation des spermatozoïdes haploïdes dans les tubes séminifères."
     },
     {
       "terme": "Ovogenèse",
-      "definition": "Processus de formation et de maturation des gamètes femelles au niveau de l'ovaire."
+      "definition": "Processus discontinu et cyclique de formation de l’ovocyte II dans les ovaires."
     },
     {
-      "terme": "Spermiogenèse",
-      "definition": "Dernière étape de la spermatogenèse caractérisée par la métamorphose de la spermatide en spermatozoïde."
+      "terme": "Cellules de Leydig",
+      "definition": "Cellules endocrines interstitielles du testicule sécrétant la testostérone."
+    },
+    {
+      "terme": "Follicule de De Graaf",
+      "definition": "Follicule ovarien mûr libérant l’ovocyte II lors de l’ovulation."
     },
     {
       "terme": "Acrosome",
-      "definition": "Vésicule apicale située sur la tête du spermatozoïde contenant des enzymes lytiques."
+      "definition": "Coiffe enzymatique de la tête du spermatozoïde permettant de franchir la zone pellucide."
     },
     {
       "terme": "Zone pellucide",
-      "definition": "Enveloppe glycoprotéique entourant l'ovocyte II et jouant un rôle clé dans la reconnaissance spécifique des gamètes."
+      "definition": "Enveloppe glycoprotéique protectrice entourant l’ovocyte II."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Testicule",
+      "front": "Rôles respectifs des cellules de Sertoli et des cellules de Leydig ?",
+      "back": "Sertoli (dans les tubes séminifères) : soutien et nutrition des cellules germinales. Leydig (entre les tubes) : sécrétion de testostérone."
     },
     {
-      "terme": "Cellules de Sertoli",
-      "definition": "Cellules somatiques des tubes séminifères assurant un rôle de soutien et de nutrition des cellules germinales."
+      "tag": "Ovaire",
+      "front": "Citer les stades de la folliculogenèse jusqu’après l’ovulation.",
+      "back": "Follicule primordial → primaire → secondaire → cavitaire → mûr de De Graaf → ovulation → corps jaune."
+    },
+    {
+      "tag": "Comparaison",
+      "front": "3 grandes différences entre spermatogenèse et ovogenèse ?",
+      "back": "1. Puberté-vie entière vs vie fœtale-ménopause. 2. Continue vs discontinue (blocages prophase I et métaphase II). 3. 4 gamètes vs 1 seul ovocyte fonctionnel."
+    },
+    {
+      "tag": "Spermatozoïde",
+      "front": "Citer les 4 parties fonctionnelles clés d’un spermatozoïde.",
+      "back": "1. Acrosome (enzymes). 2. Noyau haploïde (n=23). 3. Pièce intermédiaire (mitochondries → ATP). 4. Flagelle (propulsion)."
+    },
+    {
+      "tag": "Ovocyte II",
+      "front": "À quel stade de méiose est l’ovocyte II expulsé lors de l’ovulation ?",
+      "back": "Bloqué en métaphase II (n = 23 chromosomes à 2 chromatides), accompagné du 1er globule polaire."
+    },
+    {
+      "tag": "ADN",
+      "front": "Évolution de la quantité d’ADN : spermatogonie G1 → spermatocyte I → spermatocyte II → spermatozoïde ?",
+      "back": "Q → 2Q (après phase S) → Q (après méiose I) → Q/2 (après méiose II)."
     }
   ],
   "metadata_future": {
     "wolof_pret": false
-  },
-  "partie": "Programme officiel",
-  "resume_court": "Étude approfondie de l'organisation structurale des testicules et des ovaires, comparaison rigoureuse des étapes de la spermatogenèse et de l'ovogenèse, et analyse de l'adaptation structurale des gamètes."
+  }
 }

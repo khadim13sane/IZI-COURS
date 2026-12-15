@@ -3,7 +3,7 @@
   "niveau": "terminale",
   "serie": "S1, S2",
   "matiere": "svt",
-  "partie": "Partie 1 · Relations avec le milieu extérieur et Neurophysiologie",
+  "partie": "Partie I — Relations de l’organisme avec le milieu extérieur",
   "numero_chapitre": 4,
   "titre_chapitre": "Propriétés du tissu nerveux : excitabilité et conductibilité",
   "resume_court": "Excitabilité du nerf et de la fibre isolée (stimuli, courbe seuil intensité-durée de Lapicque, rhéobase, temps utile, chronaxie, période réfractaire), loi du tout ou rien d'une fibre vs loi du recrutement d'un nerf entier, et conditions de la conductibilité nerveuse.",
@@ -23,397 +23,108 @@
   "diagnostic_quiz": [
     {
       "question": "Comment définit-on la rhéobase sur la courbe intensité-durée (courbe de Lapicque) ?",
-      "choices": [
+      "options": [
         "La durée minimale pour exciter un nerf",
         "L'intensité minimale (seuil) capable de déclencher une réponse quelle que soit la durée de stimulation",
         "Le double de l'intensité maximale",
         "La vitesse de conduction de l'influx nerveux"
       ],
-      "answerIndex": 1,
+      "correctIndex": 1,
       "explanation": "La rhéobase (Rh) est l'intensité seuil minimale permettant d'obtenir une réponse pour une durée suffisante (asymptote horizontale de la courbe de Lapicque)."
     },
     {
       "question": "Comment évolue l'amplitude de la réponse d'une fibre nerveuse ISOLÉE lorsque l'intensité de stimulation dépasse le seuil ?",
-      "choices": [
+      "options": [
         "Elle augmente proportionnellement à l'intensité",
         "Elle reste constante et maximale d'emblée : c'est la loi du tout ou rien",
         "Elle diminue progressivement",
         "Elle disparaît totalement"
       ],
-      "answerIndex": 1,
+      "correctIndex": 1,
       "explanation": "Une fibre nerveuse isolée obéit à la loi du tout ou rien : en dessous du seuil, aucune réponse ; dès que le seuil est atteint ou dépassé, la réponse est d'emblée maximale et d'amplitude constante."
     },
     {
       "question": "Comment évolue l'amplitude de la réponse globale d'un NERF ENTIER lorsque l'intensité de stimulation augmente au-delà du seuil ?",
-      "choices": [
+      "options": [
         "Elle reste toujours constante",
         "Elle augmente progressivement jusqu'à un plateau maximal (loi du recrutement des fibres)",
         "Elle reste nulle",
         "Elle devient négative"
       ],
-      "answerIndex": 1,
+      "correctIndex": 1,
       "explanation": "Un nerf entier renferme des milliers de fibres ayant des seuils d'excitabilité différents : plus l'intensité augmente, plus on recrute de fibres, jusqu'à ce que toutes les fibres du nerf soient excitées (plateau)."
     }
   ],
   "sections": [
     {
-      "titre": "1. L'excitabilité nerveuse et les conditions d'efficacité d'un stimulus",
+      "titre": "I. L’excitabilité nerveuse et la courbe de Lapicque",
       "sous_sections": [
         {
-          "numero": "1.1",
-          "titre": "Définition de l'excitabilité et types de stimuli",
-          "explication_complete": [
-            "L'excitabilité est l'aptitude d'une cellule nerveuse (ou d'un nerf) à réagir à une variation de son environnement (appelée stimulus ou excitant) en donnant naissance à un message nerveux (potentiel d'action). Elle se met en évidence classiquement sur une préparation nerf sciatique – muscle gastrocnémien de grenouille : une stimulation efficace portée sur le nerf provoque la contraction immédiate du muscle.",
-            "Un nerf peut répondre à plusieurs natures d'excitants artificiels : mécaniques (pincement, choc), thermiques (chaleur ou froid brutal), chimiques (acide dilué, solution salée concentrée) ou électriques (courant continu ou décharge de condensateur). En physiologie expérimentale, on privilégie toujours le stimulus électrique car il est facilement dosable (en intensité et en durée), répétable avec précision et non destructeur pour le tissu nerveux tant qu'il reste modéré.",
-            "Pour qu'une stimulation électrique soit efficace, trois conditions doivent être réunies simultanément : (1) une intensité suffisante (supérieure ou égale au seuil) ; (2) une durée d'application suffisante ; (3) une variation suffisamment brusque de l'intensité (un courant qui augmente très lentement n'excite pas le nerf : c'est le phénomène d'accommodation). De plus, avec un courant continu, le nerf ne réagit qu'à la fermeture et à l'ouverture du circuit (variation brutale du courant), jamais pendant le passage d'un courant constant."
+          "numero": "A",
+          "titre": "Conditions d’efficacité d’un stimulus et courbe intensité-durée",
+          "contenu": [
+            "L'**excitabilité** est la capacité du tissu nerveux à répondre à une stimulation efficace (en laboratoire, on utilise le **stimulus électrique**, dosable, reproductible et non destructeur). Pour être efficace, un stimulus doit posséder une intensité suffisante, une durée suffisante et un établissement brusque (sinon le nerf s'adapte sans répondre : c'est le phénomène d'**accommodation**).",
+            "En traçant l'intensité seuil en fonction de la durée, on obtient la **courbe de Lapicque** qui définit la **rhéobase** ($Rh$, seuil absolu), le **temps utile** ($Tu$) et surtout la **chronaxie** ($Ch$, durée minimale pour $2\\,Rh$). Plus la chronaxie est petite, plus le nerf est excitable."
           ],
-          "formules": [
-            "\\text{Stimulation efficace} \\Longleftrightarrow I \\ge I_{\\text{seuil}} \\;\\; \\text{ET} \\;\\; t \\ge t_{\\text{seuil}} \\;\\; \\text{ET} \\;\\; \\text{établissement brusque}"
+          "schema_ids": [
+            "schema-courbe-lapicque"
           ],
-          "tableau": {
-            "titre": "Comparaison des différents types d'excitants du nerf en laboratoire",
-            "colonnes": ["Nature du stimulus", "Exemple", "Avantages / Limites en expérimentation"],
-            "lignes": [
-              ["Mécanique", "Pincement du nerf", "Simple, mais non quantifiable et lèse rapidement les fibres"],
-              ["Chimique", "Goutte d'acide ou de NaCl", "Difficile à doser précisément et altère la membrane"],
-              ["Thermique", "Contact d'une tige chaude", "Peu précis et risque de brûlure irréversible"],
-              ["Électrique", "Impulsion rectangulaire calibrée", "Idéal : intensité et durée réglables, reproductible, non destructeur"]
-            ]
-          },
-          "methode": {
-            "titre": "Justifier le choix du stimulus électrique au BAC",
-            "etapes": [
-              "Citer trois qualités précises : (1) facilement mesurable et réglable (intensité en mA ou mV, durée en ms) ; (2) répétable à l'identique ; (3) respectueux de l'intégrité du nerf (non lésionnel aux intensités physiologiques)."
-            ]
-          },
-          "exemple_resolu": {
-            "titre": "Mise en évidence du phénomène d'accommodation",
-            "enonce": "Sur un nerf sciatique de grenouille, une impulsion rectangulaire brusque de $3\\text{ mV}$ déclenche immédiatement la contraction du muscle gastrocnémien. En revanche, si on fait monter lentement la tension de $0$ à $10\\text{ mV}$ en $5\\text{ secondes}$, le muscle ne se contracte pas. Expliquer cette différence.",
-            "etapes": [
-              "La montée brusque à $3\\text{ mV}$ provoque une dépolarisation rapide qui ouvre simultanément les canaux sodium voltage-dépendants et déclenche un potentiel d'action.",
-              "Lors d'une montée très lente (pente trop faible), les canaux sodium s'inactivent progressivement avant que le seuil ne soit franchi : le nerf s'adapte sans répondre. C'est la loi d'accommodation."
-            ],
-            "conclusion": "L'efficacité d'un stimulus électrique dépend non seulement de son intensité et de sa durée, mais aussi de la brusquerie de son établissement."
-          },
-          "attention": {
-            "titre": "Ne pas confondre excitant naturel et excitant artificiel",
-            "contenu": "Dans l'organisme vivant, un nerf n'est pas excité par des électrodes mais par des récepteurs sensoriels (lumière, son, pression, étirement) ou par d'autres neurones au niveau des synapses."
-          }
-        },
-        {
-          "numero": "1.2",
-          "titre": "Courbe seuil intensité-durée (courbe de Lapicque) : rhéobase, temps utile et chronaxie",
-          "explication_complete": [
-            "Pour étudier quantitativement la relation entre l'intensité $I$ et la durée $t$ d'une stimulation électrique, on cherche pour différentes durées d'impulsion la plus petite intensité $I$ capable de déclencher une réponse (intensité liminaire ou seuil). En portant $I$ en ordonnée et $t$ en abscisse, on obtient une courbe hyperbolique décroissante appelée courbe seuil intensité-durée ou courbe de Lapicque.",
-            "Cette courbe partage le plan en deux zones : tout couple $(t, I)$ situé AU-DESSUS ou SUR la courbe est efficace (stimulation supraliminaire ou liminaire) ; tout couple situé EN DESSOUS de la courbe est inefficace (stimulation infraliminaire).",
-            "Elle permet de définir trois paramètres caractéristiques fondamentaux :",
-            "1. La rhéobase ($Rh$) : c'est l'intensité minimale (seuil absolu) en dessous de laquelle aucune excitation n'est possible, quelle que soit la durée de passage du courant. Graphiquement, c'est l'ordonnée de l'asymptote horizontale de la courbe.",
-            "2. Le temps utile ($Tu$) : c'est la durée minimale d'application nécessaire pour qu'une stimulation d'intensité exactement égale à la rhéobase ($I = Rh$) soit efficace. En pratique, il est imprécis à lire car la courbe approche lentement de son asymptote.",
-            "3. La chronaxie ($Ch$ ou $\\tau$) : introduite par Louis Lapicque pour pallier l'imprécision du temps utile, c'est la durée minimale d'application nécessaire pour déclencher une réponse avec une intensité égale au DOUBLE de la rhéobase ($I = 2\\,Rh$). La chronaxie se lit dans la partie pentue de la courbe (donc avec une grande précision) et constitue l'indice de référence de l'excitabilité : plus la chronaxie est petite, plus le tissu est excitable (un nerf myélinisé a une chronaxie très courte, de $0{,}1$ à $0{,}5\\text{ ms}$, alors qu'un muscle lisse a une chronaxie beaucoup plus longue)."
-          ],
-          "formules": [
-            "I = Rh \\Longrightarrow t_{\\min} = Tu \\text{ (temps utile)}",
-            "I = 2\\,Rh \\Longrightarrow t_{\\min} = Ch \\text{ (chronaxie)}",
-            "Ch_A < Ch_B \\Longrightarrow \\text{le nerf } A \\text{ est plus excitable que le nerf } B"
-          ],
-          "tableau": {
-            "titre": "Paramètres caractéristiques de la courbe de Lapicque",
-            "colonnes": ["Paramètre", "Définition exacte", "Lecture graphique", "Intérêt physiologique"],
-            "lignes": [
-              ["Rhéobase (Rh)", "Intensité seuil minimale pour une durée longue", "Ordonnée du plateau horizontal", "Donne le seuil absolu d'intensité"],
-              ["Temps utile (Tu)", "Durée minimale pour I = Rh", "Abscisse du début du plateau horizontal", "Imprécis à mesurer graphiquement"],
-              ["Chronaxie (Ch)", "Durée minimale pour I = 2 × Rh", "Abscisse correspondant à 2 Rh (zone pentue)", "Mesure précise de l'excitabilité (plus Ch est petit, plus c'est excitable)"]
-            ]
-          },
-          "methode": {
-            "titre": "Déterminer Rh, Tu et Ch sur un tableau de mesures ou un graphique au BAC",
-            "etapes": [
-              "Tracer la courbe $I = f(t)$ avec des échelles soignées et une courbe lissée (jamais en segments brisés).",
-              "Repérer le palier horizontal final : sa valeur en ordonnée est la rhéobase $Rh$, et la première abscisse qui atteint ce palier est le temps utile $Tu$.",
-              "Calculer $2\\,Rh$, repérer cette valeur sur l'axe des ordonnées, projeter horizontalement jusqu'à la courbe puis verticalement sur l'axe des abscisses : la valeur lue est la chronaxie $Ch$."
-            ]
-          },
-          "exemple_resolu": {
-            "titre": "Exploitation d'un tableau de mesures de Lapicque (type BAC)",
-            "enonce": "Sur un nerf sciatique de grenouille, on mesure les intensités seuils $I$ (en mV) pour différentes durées $t$ (en ms) : $(t=0{,}1\\text{ ms} ; I=120\\text{ mV})$, $(0{,}2 ; 70)$, $(0{,}3 ; 50)$, $(0{,}5 ; 38)$, $(0{,}8 ; 30)$, $(1{,}2 ; 26)$, $(1{,}6 ; 25)$, $(2{,}0 ; 25)$, $(2{,}5 ; 25)$.\n1. Déterminer la rhéobase $Rh$, le temps utile $Tu$ et la chronaxie $Ch$.\n2. Une stimulation de $I = 40\\text{ mV}$ pendant $t = 0{,}2\\text{ ms}$ est-elle efficace ?",
-            "etapes": [
-              "1. À partir de $t = 1{,}6\\text{ ms}$, l'intensité seuil reste constante à $25\\text{ mV}$ : donc $Rh = 25\\text{ mV}$ et $Tu = 1{,}6\\text{ ms}$.",
-              "Calcul du double de la rhéobase : $2\\,Rh = 2 \\times 25 = 50\\text{ mV}$. Dans le tableau, $I = 50\\text{ mV}$ correspond exactement à $t = 0{,}3\\text{ ms}$ : donc $Ch = 0{,}3\\text{ ms}$.",
-              "2. Pour $t = 0{,}2\\text{ ms}$, le seuil d'excitation est $I_{\\text{seuil}} = 70\\text{ mV}$. Comme $40\\text{ mV} < 70\\text{ mV}$, le point $(0{,}2 ; 40)$ est situé EN DESSOUS de la courbe : la stimulation est infraliminaire, donc inefficace."
-            ],
-            "conclusion": "$Rh = 25\\text{ mV}$, $Tu = 1{,}6\\text{ ms}$, $Ch = 0{,}3\\text{ ms}$, et la stimulation $(0{,}2\\text{ ms} ; 40\\text{ mV})$ est inefficace."
-          },
-          "attention": {
-            "titre": "Chronaxie petite = grande excitabilité !",
-            "contenu": "Ne pas inverser le sens de comparaison : un nerf dont la chronaxie est $0{,}2\\text{ ms}$ est PLUS excitable qu'un nerf dont la chronaxie est $0{,}8\\text{ ms}$, car il a besoin de moins de temps pour répondre à $2\\,Rh$."
-          }
+          "encadres_svt": [
+            {
+              "type": "definition",
+              "titre": "RHÉOBASE ET CHRONAXIE",
+              "contenu": "La **rhéobase ($Rh$)** est l'intensité seuil minimale absolue. La **chronaxie ($Ch$)** est la durée minimale d'excitation pour une intensité égale à **$2\\,Rh$** : c'est l'indice de référence de l'excitabilité."
+            }
+          ]
         }
       ]
     },
     {
-      "titre": "2. Réponses à des intensités croissantes : fibre isolée vs nerf entier",
+      "titre": "II. Fibre nerveuse isolée vs nerf entier et période réfractaire",
       "sous_sections": [
         {
-          "numero": "2.1",
-          "titre": "La loi du tout ou rien sur une fibre nerveuse isolée",
-          "explication_complete": [
-            "Lorsqu'on stimule une fibre nerveuse isolée (par exemple un axone géant de calmar ou une fibre isolée de nerf sciatique) avec des chocs électriques d'intensité progressivement croissante ($I_1 < I_2 < I_3 < I_4 < I_5$) et qu'on enregistre sa réponse électrique à l'oscilloscope, on observe un comportement binaire remarquable :",
-            "- Pour toute intensité inférieure au seuil d'excitation ($I < I_{\\text{seuil}}$, stimulations infraliminaires), la fibre ne produit aucun potentiel d'action (aucune réponse propagée).",
-            "- Dès que l'intensité atteint le seuil ($I = I_{\\text{seuil}}$, stimulation liminaire), la fibre produit un potentiel d'action dont l'amplitude est d'emblée MAXIMALE (environ $100\\text{ mV}$, de $-70\\text{ mV}$ à $+30\\text{ mV}$).",
-            "- Si l'on continue d'augmenter l'intensité ($I > I_{\\text{seuil}}$, stimulations supraliminaires), l'amplitude du potentiel d'action n'augmente plus : elle demeure rigoureusement constante.",
-            "C'est la loi du tout ou rien : une fibre nerveuse isolée soit ne répond pas du tout, soit répond d'emblée au maximum de son amplitude. Conséquence capitale : sur une fibre nerveuse isolée, l'intensité d'un stimulus ne peut PAS être codée en amplitude ; elle est codée en FRÉQUENCE de potentiels d'action (plus le stimulus est intense, plus le nombre de potentiels d'action par seconde est élevé)."
+          "numero": "A",
+          "titre": "Loi du tout ou rien et loi du recrutement",
+          "contenu": [
+            "Soumise à des intensités croissantes, une **fibre nerveuse isolée** obéit à la **loi du tout ou rien** : aucune réponse sous le seuil, puis réponse d'emblée maximale et constante ($\\approx 100\\text{ mV}$) dès le seuil atteint (l'intensité est donc codée en **fréquence** de PA). À l'inverse, un **nerf entier** présente une réponse globale graduée par **recrutement progressif** de fibres de seuils différents, jusqu'à un plateau saturant lorsque 100 % des fibres sont excitées."
           ],
-          "formules": [
-            "\\text{Fibre isolée} : \\begin{cases} I < I_{\\text{seuil}} \\implies A = 0 \\\\ I \\ge I_{\\text{seuil}} \\implies A = A_{\\max} = \\text{constante} \\end{cases}",
-            "\\text{Codage sur une fibre} : I \\uparrow \\implies \\text{Fréquence des PA } \\uparrow \\quad (\\text{amplitude constante})"
-          ],
-          "tableau": {
-            "titre": "Comparaison de la réponse d'une fibre isolée et d'un nerf entier",
-            "colonnes": ["Critère", "Fibre nerveuse isolée", "Nerf entier (milliers de fibres)"],
-            "lignes": [
-              ["Pour I < seuil", "Aucune réponse (0)", "Aucune réponse (0)"],
-              ["Pour I ≥ seuil (croissant)", "Amplitude d'emblée maximale et constante", "Amplitude croissante par paliers jusqu'à un maximum"],
-              ["Loi physiologique", "Loi du tout ou rien", "Loi du recrutement (réponse graduée)"],
-              ["Mode de codage de l'intensité", "En fréquence de PA", "En nombre de fibres recrutées (et en fréquence)"]
-            ]
-          },
-          "methode": {
-            "titre": "Reconnaître immédiatement un enregistrement de fibre isolée vs nerf entier",
-            "etapes": [
-              "Observer la courbe d'amplitude $A = f(I)$ : si elle présente un saut brutal vertical de $0$ à $A_{\\max}$ suivi d'un plateau horizontal plat, il s'agit d'une FIBRE ISOLÉE (loi du tout ou rien).",
-              "Si l'amplitude augmente progressivement avec $I$ avant d'atteindre un plateau maximal, il s'agit d'un NERF ENTIER (loi du recrutement)."
-            ]
-          },
-          "exemple_resolu": {
-            "titre": "Codage de la pression cutanée sur une fibre sensitive isolée",
-            "enonce": "On appuie sur un récepteur tactile de la peau (corpuscule de Pacini) avec des masses croissantes ($2\\text{ g}$, $10\\text{ g}$, $40\\text{ g}$) et on enregistre l'activité de la fibre nerveuse sensitive unique qui en part. Pour $2\\text{ g}$, on enregistre $5\\text{ PA/s}$ d'amplitude $100\\text{ mV}$ ; pour $10\\text{ g}$, $25\\text{ PA/s}$ de $100\\text{ mV}$ ; pour $40\\text{ g}$, $80\\text{ PA/s}$ de $100\\text{ mV}$. Quelle double conclusion tirer ?",
-            "etapes": [
-              "1. L'amplitude reste rigoureusement égale à $100\\text{ mV}$ quelle que soit la masse : la fibre isolée obéit bien à la loi du tout ou rien.",
-              "2. La fréquence des potentiels d'action passe de $5$ à $25$ puis $80\\text{ PA/s}$ lorsque la pression augmente : le message nerveux est codé en modulation de fréquence de potentiels d'action."
-            ],
-            "conclusion": "Le système nerveux code l'intensité d'une stimulation sur une fibre unique par la fréquence (nombre par seconde) de PA d'amplitude invariable."
-          },
-          "attention": {
-            "titre": "Ne pas appliquer la loi du tout ou rien à un nerf entier",
-            "contenu": "La loi du tout ou rien est valable UNIQUEMENT pour une fibre nerveuse isolée (un neurone), jamais pour un nerf entier qui est un faisceau de milliers de fibres."
-          }
+          "schema_ids": [
+            "schema-fibre-vs-nerf"
+          ]
         },
         {
-          "numero": "2.2",
-          "titre": "La loi du recrutement sur un nerf entier (réponse globale graduée)",
-          "explication_complete": [
-            "Si l'on réalise la même expérience de stimulations d'intensités croissantes ($I_1 < I_2 < \\dots < I_7$) sur un nerf entier (tel le nerf sciatique de grenouille), l'oscilloscope enregistre un potentiel global (ou potentiel d'action composé) dont l'amplitude varie différemment :",
-            "- Pour $I_1$ (infraliminaire), aucune fibre n'est excitée : réponse nulle.",
-            "- Pour $I_2$ (seuil du nerf), seules les fibres les plus excitables (souvent les plus grosses et les plus proches des électrodes) répondent : on obtient une réponse de faible amplitude.",
-            "- De $I_2$ à $I_5$, à mesure que l'intensité augmente, de nouvelles fibres de moins en moins excitables (seuils plus élevés) atteignent leur propre seuil et entrent en jeu : l'amplitude globale du potentiel composé augmente progressivement. C'est le phénomène de recrutement (ou sommation spatiale des réponses individuelles des fibres).",
-            "- À partir de $I_6$ (intensité maximale ou saturante), toutes les fibres constituant le nerf sont excitées : même si l'on augmente encore l'intensité ($I_7 > I_6$), l'amplitude de la réponse globale n'augmente plus et reste bloquée sur un plateau maximal ($A_{\\max}$).",
-            "Ce comportement ne contredit absolument pas la loi du tout ou rien : chaque fibre individuelle du nerf obéit strictement à la loi du tout ou rien, mais comme les milliers de fibres d'un nerf ont des diamètres, des positions et des seuils d'excitabilité différents, la somme de leurs réponses produit une réponse globale graduée."
+          "numero": "B",
+          "titre": "Période réfractaire absolue et relative",
+          "contenu": [
+            "Immédiatement après un potentiel d'action, la fibre reste totalement inexcitable pendant $1$ à $2\\text{ ms}$ (**période réfractaire absolue**, PRA, due à l'inactivation des canaux $Na^+$), puis faiblement excitable pendant $2$ à $4\\text{ ms}$ (**période réfractaire relative**, PRR). La PRA limite la fréquence maximale ($f_{\\max} = 1/\\text{PRA}$) et empêche le PA de revenir en arrière."
           ],
-          "formules": [
-            "A_{\\text{nerf}}(I) = \\sum_{k=1}^{N_{\\text{recrutées}}(I)} a_k \\quad \\xrightarrow{I \\ge I_{\\text{sat}}} \\quad A_{\\max} \\text{ (100 \\% des fibres excitées)}"
-          ],
-          "demonstration": {
-            "titre": "Comment concilier loi du tout ou rien et réponse graduée du nerf ?",
-            "etapes": [
-              "Considérer un nerf contenant $N$ fibres de seuils croissants $s_1 < s_2 < \\dots < s_N$, chacune répondant en tout ou rien.",
-              "Quand $I$ augmente de $s_1$ à $s_N$, le nombre de fibres dont le seuil est dépassé augmente progressivement : la somme des potentiels élémentaires enregistrés par l'électrode externe croît donc avec $I$.",
-              "Dès que $I \\ge s_N$, les $N$ fibres répondent toutes simultanément à leur maximum : l'amplitude globale atteint un plateau constant $A_{\\max}$."
-            ],
-            "conclusion": "La réponse graduée d'un nerf entier est la conséquence directe de sa structure multifibrillaire et de l'hétérogénéité des seuils de ses fibres."
-          },
-          "exemple_resolu": {
-            "titre": "Interprétation d'une série de stimulations sur le nerf sciatique",
-            "enonce": "On stimule un nerf sciatique de grenouille avec 6 intensités croissantes : $I_1 = 0{,}2\\text{ V}$ (amplitude $0\\text{ mV}$), $I_2 = 0{,}5\\text{ V}$ ($2\\text{ mV}$), $I_3 = 1{,}0\\text{ V}$ ($6\\text{ mV}$), $I_4 = 1{,}5\\text{ V}$ ($11\\text{ mV}$), $I_5 = 2{,}0\\text{ V}$ ($14\\text{ mV}$), $I_6 = 2{,}5\\text{ V}$ ($14\\text{ mV}$). Interpréter chaque phase.",
-            "etapes": [
-              "Pour $I_1 = 0{,}2\\text{ V}$, l'intensité est infraliminaire pour toutes les fibres du nerf → réponse nulle.",
-              "De $I_2 = 0{,}5\\text{ V}$ (seuil du nerf) à $I_5 = 2{,}0\\text{ V}$, l'amplitude passe de $2\\text{ mV}$ à $14\\text{ mV}$ par recrutement progressif d'un nombre croissant de fibres nerveuses de seuils de plus en plus élevés.",
-              "Entre $I_5 = 2{,}0\\text{ V}$ et $I_6 = 2{,}5\\text{ V}$, l'amplitude stagne à $14\\text{ mV}$ : toutes les fibres du nerf sont déjà excitées dès $2{,}0\\text{ V}$ (intensité saturante)."
-            ],
-            "conclusion": "Ce nerf présente un seuil d'excitation de $0{,}5\\text{ V}$ et une saturation complète à $2{,}0\\text{ V}$."
-          },
-          "attention": {
-            "titre": "Le potentiel global d'un nerf peut présenter plusieurs pics",
-            "contenu": "À grande distance des électrodes stimulatrices, le potentiel composé d'un nerf entier se dédouble souvent en plusieurs sommets (fibres rapides de gros diamètre arrivant d'abord, puis fibres plus fines plus lentes)."
-          }
+          "encadres_svt": [
+            {
+              "type": "synthese",
+              "titre": "INFATIGABILITÉ DE L’AXONE",
+              "contenu": "En présence de dioxygène, un nerf isolé est pratiquement **infatigable** grâce à la pompe $Na^+/K^+$ ; lors d'un effort prolongé, la fatigue siège au niveau des **synapses** et du **muscle**."
+            }
+          ]
         }
       ]
     },
     {
-      "titre": "3. La période réfractaire et la limite de fréquence",
+      "titre": "III. La conductibilité nerveuse : conditions et polarisation",
       "sous_sections": [
         {
-          "numero": "3.1",
-          "titre": "Période réfractaire absolue (PRA) et période réfractaire relative (PRR)",
-          "explication_complete": [
-            "Pour étudier comment une fibre nerveuse réagit à deux stimulations successives très rapprochées, on applique un premier choc supraliminaire $S_1$, puis un second choc $S_2$ séparé de $S_1$ par un intervalle de temps $\\Delta t$ décroissant.",
-            "1. Si $\\Delta t$ est suffisamment grand (ex. $> 5\\text{ ms}$), $S_2$ déclenche un second potentiel d'action identique au premier : la fibre a retrouvé son excitabilité normale.",
-            "2. Si $\\Delta t$ est très court (de $0$ à environ $1$–$2\\text{ ms}$, pendant la phase de dépolarisation et le début de la repolarisation du premier PA), $S_2$ ne déclenche AUCUNE réponse, quelle que soit son intensité (même énorme) : la fibre est totalement inexcitable. Cet intervalle est appelé période réfractaire absolue (PRA). Elle s'explique au niveau moléculaire par l'inactivation des canaux $Na^+$ voltage-dépendants.",
-            "3. Si $\\Delta t$ est intermédiaire (environ $2$ à $4\\text{ ms}$, durant la fin de la repolarisation et l'hyperpolarisation), $S_2$ ne déclenche pas de réponse si son intensité est égale au seuil habituel, mais peut déclencher un nouveau PA si l'on augmente fortement son intensité (stimulus très supraliminaire). Cet intervalle est appelé période réfractaire relative (PRR)."
+          "numero": "A",
+          "titre": "Conditions physiologiques et conductibilité indifférente",
+          "contenu": [
+            "La **conductibilité** propage le potentiel d'action sans diminution d'amplitude (**conduction sans décrément**). Elle exige l'intégrité anatomique du nerf, une température physiologique, du dioxygène et l'absence d'anesthésiques locaux (comme la **lidocaïne** ou l'**éther** qui bloquent réversiblement les canaux $Na^+$).",
+            "Sur une fibre isolée stimulée en son milieu, la conduction est **bidirectionnelle (indifférente)** ; dans l'organisme vivant, elle devient strictement **unidirectionnelle** grâce à la naissance du PA à une extrémité, à la période réfractaire et à la polarisation des synapses chimiques."
           ],
-          "formules": [
-            "f_{\\max} = \\frac{1}{\\text{PRA}} \\quad (\\text{ex. si } \\text{PRA} = 2\\text{ ms} = 2\\times 10^{-3}\\text{ s}, \\; f_{\\max} = 500\\text{ Hz})"
-          ],
-          "tableau": {
-            "titre": "Comparaison entre période réfractaire absolue et relative",
-            "colonnes": ["Phase", "Durée typique", "Excitabilité par un 2e choc S2", "Mécanisme ionique"],
-            "lignes": [
-              ["Période réfractaire absolue (PRA)", "1 à 2 ms", "Nulle (inexcitable même pour I très forte)", "Canaux Na+ voltage-dépendants ouverts puis inactivés"],
-              ["Période réfractaire relative (PRR)", "2 à 4 ms", "Diminuée (réponse possible seulement si I >> seuil)", "Canaux K+ encore ouverts (hyperpolarisation) + reprise progressive des canaux Na+"]
-            ]
-          },
-          "methode": {
-            "titre": "Calculer la fréquence maximale de décharge d'une fibre nerveuse",
-            "etapes": [
-              "Lire la durée de la période réfractaire absolue (PRA) en millisecondes et la convertir en secondes ($1\\text{ ms} = 10^{-3}\\text{ s}$).",
-              "Appliquer $f_{\\max} = \\frac{1}{\\text{PRA}}$ pour obtenir le nombre maximal de potentiels d'action par seconde (en Hz)."
-            ]
-          },
-          "exemple_resolu": {
-            "titre": "Calcul de la fréquence maximale d'un axone",
-            "enonce": "Sur une fibre nerveuse isolée, un second choc $S_2$ d'intensité $5$ fois supérieure au seuil ne produit aucune réponse tant que $\\Delta t \\le 1{,}6\\text{ ms}$, mais produit un PA dès $\\Delta t = 1{,}7\\text{ ms}$. Quelle est la durée de la PRA et la fréquence maximale théorique des PA sur cette fibre ?",
-            "etapes": [
-              "La durée de la période réfractaire absolue est $\\text{PRA} = 1{,}6\\text{ ms} = 1{,}6 \\times 10^{-3}\\text{ s}$.",
-              "Fréquence maximale : $f_{\\max} = \\frac{1}{1{,}6 \\times 10^{-3}} = 625\\text{ PA/s}$ (soit $625\\text{ Hz}$)."
-            ],
-            "conclusion": "La période réfractaire absolue impose une limite supérieure à la fréquence des potentiels d'action ($625\\text{ Hz}$ ici) et empêche les PA de fusionner."
-          },
-          "attention": {
-            "titre": "Rôle double de la période réfractaire",
-            "contenu": "La période réfractaire absolue joue deux rôles cruciaux : (1) elle limite la fréquence maximale des PA (les PA restent séparés, jamais fusionnés) ; (2) elle impose la propagation UNIDIRECTIONNELLE du PA (le PA ne peut pas revenir en arrière sur la zone qui vient juste d'être excitée)."
-          }
-        },
-        {
-          "numero": "3.2",
-          "titre": "Effet de la période réfractaire sur la propagation et la fatigabilité",
-          "explication_complete": [
-            "Grâce à la période réfractaire absolue, un potentiel d'action qui se propage le long d'un axone ne peut jamais rebrousser chemin : la zone membranaire immédiatement derrière lui se trouve en période réfractaire absolue et ne peut donc pas être réexcitée par les courants locaux.",
-            "De plus, contrairement au muscle squelettique qui se fatigue rapidement lors de contractions répétées, une fibre nerveuse isolée est pratiquement INFATIGABLE dans les conditions physiologiques normales (oxygénation et température adéquates). En effet, la quantité d'ions qui traverse la membrane lors d'un potentiel d'action est infime par rapport aux réserves ioniques de part et d'autre, et la pompe $Na^+/K^+$ restaure continuellement les gradients grâce à l'ATP produit par les mitochondries. La fatigue apparente observée lors d'un effort prolongé siège en réalité au niveau des synapses (épuisement des vésicules de neurotransmetteurs) et du muscle, et non dans l'axone lui-même."
-          ],
-          "formules": [
-            "\\text{Fatigabilité} : \\text{Axone (quasi infatigable)} \\ll \\text{Synapse et Muscle (fatigables)}"
-          ],
-          "tableau": {
-            "titre": "Conséquences physiologiques de la période réfractaire",
-            "colonnes": ["Conséquence", "Explication biologique"],
-            "lignes": [
-              ["Séparation des PA", "Impossible de déclencher un 2e PA avant la fin de la PRA → train d'impulsions distinctes"],
-              ["Propagation à sens unique", "La zone juste traversée par le PA est réfractaire → pas de retour en arrière"],
-              ["Saturation du codage", "La fréquence maximale est plafonnée par 1 / PRA"]
-            ]
-          },
-          "methode": {
-            "titre": "Expliquer pourquoi le nerf ne se fatigue presque pas",
-            "etapes": [
-              "Rappeler la faible consommation énergétique d'un PA isolé par rapport au travail mécanique d'un muscle.",
-              "Citer le rôle de la pompe $Na^+/K^+$ alimentée par la respiration cellulaire (mitochondries de l'axone) et préciser que la fatigue nerveuse est surtout synaptique."
-            ]
-          },
-          "exemple_resolu": {
-            "titre": "Localisation de la fatigue dans une préparation nerf-muscle",
-            "enonce": "On stimule de façon répétée le nerf sciatique d'une grenouille jusqu'à ce que le muscle gastrocnémien ne se contracte plus. On enregistre alors l'activité électrique sur le nerf lui-même : des potentiels d'action normaux y circulent toujours. Où siège la fatigue ?",
-            "etapes": [
-              "Puisque le nerf continue de générer et conduire des PA normaux, la fibre nerveuse n'est pas fatiguée.",
-              "La fatigue siège en aval : au niveau de la synapse neuromusculaire (plaque motrice, par épuisement des vésicules d'acétylcholine) et/ou dans le muscle lui-même."
-            ],
-            "conclusion": "Le nerf est pratiquement infatigable ; la fatigue se manifeste au niveau de la jonction neuromusculaire et de la fibre musculaire."
-          },
-          "attention": {
-            "titre": "Infatigabilité uniquement en présence de dioxygène",
-            "contenu": "Si l'on prive totalement un nerf de dioxygène (anoxie) ou si l'on bloque sa respiration cellulaire (cyanure), la pompe $Na^+/K^+$ s'arrête faute d'ATP et le nerf finit par perdre son excitabilité."
-          }
-        }
-      ]
-    },
-    {
-      "titre": "4. La conductibilité nerveuse : conditions et lois",
-      "sous_sections": [
-        {
-          "numero": "4.1",
-          "titre": "Conditions physiologiques de la conductibilité",
-          "explication_complete": [
-            "La conductibilité est la propriété qu'a une fibre nerveuse de propager le potentiel d'action né au point d'excitation tout au long de son axone, sans diminution d'amplitude (conduction sans décrément). Cette conduction exige des conditions anatomiques et physiologiques strictes :",
-            "1. Intégrité anatomique de la fibre : toute section, ligature serrée ou écrasement du nerf interrompt immédiatement la conduction (même si les deux extrémités sectionnées sont remises bout à bout, le message ne passe plus, ce qui prouve que l'influx nerveux n'est pas un simple courant électrique métallique).",
-            "2. Température physiologique convenable : le froid intense (refroidissement local autour de $0\\,^\\circ\\text{C}$) ralentit puis bloque réversiblement la conduction en inhibant l'activité des protéines membranaires ; une chaleur excessive ($> 45\\text{ à } 50\\,^\\circ\\text{C}$) dénature irréversiblement les protéines et détruit la conductibilité.",
-            "3. Oxygénation et métabolisme intacts : l'absence de dioxygène ($\\text{O}_2$) ou les poisons métaboliques bloquent la production d'ATP nécessaire à la pompe $Na^+/K^+$ et abolissent progressivement la conduction.",
-            "4. Absence d'anesthésiques locaux : des substances comme la lidocaïne, la novocaïne, le chloroforme ou l'éther bloquent réversiblement les canaux $Na^+$ voltage-dépendants, interrompant temporairement la conduction des messages (principe de l'anesthésie locale chez le dentiste ou en chirurgie)."
-          ],
-          "formules": [
-            "\\text{Conduction nerveuse} \\neq \\text{Courant électrique métallique} \\quad (\\text{phénomène biologique actif, dépendant d'ATP et de } T)"
-          ],
-          "tableau": {
-            "titre": "Agents modifiant ou bloquant la conductibilité d'un nerf",
-            "colonnes": ["Agent / Condition", "Effet sur la conduction", "Réversibilité"],
-            "lignes": [
-              ["Section ou ligature serrée", "Arrêt immédiat de la conduction", "Irréversible (sans régénération)"],
-              ["Refroidissement local (~0 °C)", "Ralentissement puis blocage complet", "Réversible au réchauffement"],
-              ["Chaleur excessive (> 50 °C)", "Destruction par dénaturation protéique", "Irréversible"],
-              ["Anesthésique local (lidocaïne, éther)", "Blocage des canaux Na+ → arrêt de la conduction", "Réversible après élimination du produit"]
-            ]
-          },
-          "methode": {
-            "titre": "Démontrer que l'influx nerveux est un phénomène biologique et non un simple courant électrique",
-            "etapes": [
-              "Argument 1 (vitesse) : l'influx nerveux se déplace à $1$–$120\\text{ m/s}$, bien plus lentement que le courant électrique dans un fil de cuivre (~$3\\times 10^8\\text{ m/s}$).",
-              "Argument 2 (ligature / section remise bout à bout) : un fil électrique dont on met les bouts en contact conduit toujours, alors qu'un nerf coupé et recollé ne conduit plus.",
-              "Argument 3 (anesthésiques et froid) : l'éther ou le froid bloquent la conduction nerveuse sans empêcher le passage d'un courant électrique ordinaire."
-            ]
-          },
-          "exemple_resolu": {
-            "titre": "Principe de l'anesthésie locale à la lidocaïne",
-            "enonce": "Avant d'extraire une dent cariée dans une clinique de Saint-Louis, le dentiste injecte de la lidocaïne à proximité du nerf dentaire. Le patient ne ressent aucune douleur pendant l'intervention, mais retrouve toute sa sensibilité deux heures plus tard. Expliquer le mécanisme d'action de la lidocaïne.",
-            "etapes": [
-              "La lidocaïne diffuse dans la membrane des fibres nerveuses sensitives du nerf dentaire et bloque temporairement les canaux $Na^+$ voltage-dépendants.",
-              "Les potentiels d'action douloureux nés dans la dent ne peuvent plus se propager le long du nerf jusqu'au système nerveux central → suppression temporaire de la douleur.",
-              "Après environ deux heures, la lidocaïne est éliminée par la circulation sanguine : les canaux $Na^+$ se débloquent et la conductibilité redevient normale."
-            ],
-            "conclusion": "Les anesthésiques locaux bloquent de façon réversible la conductibilité nerveuse en inhibant l'ouverture des canaux $Na^+$."
-          },
-          "attention": {
-            "titre": "Ne pas confondre anesthésie locale et destruction nerveuse",
-            "contenu": "Un anesthésique local comme la lidocaïne ou l'éther suspend temporairement la conductibilité sans détruire la fibre nerveuse : l'effet est entièrement réversible."
-          }
-        },
-        {
-          "numero": "4.2",
-          "titre": "Conductibilité indifférente d'une fibre isolée vs polarisation dans l'organisme",
-          "explication_complete": [
-            "Expérience sur une fibre nerveuse isolée : si l'on stimule électriquement une fibre nerveuse isolée en son milieu et que l'on place deux électrodes réceptrices $R_1$ (à gauche) et $R_2$ (à droite) à égale distance du point de stimulation, on enregistre simultanément deux potentiels d'action identiques partant dans les deux sens opposés ! Une fibre nerveuse isolée possède donc une conductibilité indifférente (bidirectionnelle) : elle est capable de conduire un influx aussi bien dans un sens que dans l'autre.",
-            "Pourtant, dans l'organisme vivant (in vivo), le message nerveux circule toujours dans un SEUL sens : des dendrites vers les boutons synaptiques (polarisation fonctionnelle). Cette apparente contradiction s'explique par deux raisons majeures :",
-            "1. En conditions naturelles, le potentiel d'action naît toujours à une extrémité précise du neurone (au niveau du récepteur sensoriel ou du cône d'émergence de l'axone) et ne peut donc se propager que vers l'autre extrémité (la période réfractaire empêchant tout retour en arrière).",
-            "2. Les synapses chimiques entre deux neurones sont strictement unidirectionnelles (elles ne libèrent les neurotransmetteurs que du côté présynaptique vers le côté postsynaptique) : elles jouent le rôle de « valves » ou de « clapets anti-retour » qui imposent une conduction à sens unique dans tout le système nerveux."
-          ],
-          "formules": [
-            "\\text{Fibre isolée (in vitro)} : \\text{conduction bidirectionnelle} \\quad | \\quad \\text{Chaîne de neurones (in vivo)} : \\text{conduction unidirectionnelle (synapses)}"
-          ],
-          "tableau": {
-            "titre": "Comparaison de la conduction in vitro (fibre isolée) et in vivo (organisme)",
-            "colonnes": ["Contexte", "Sens de conduction", "Cause explicative"],
-            "lignes": [
-              ["Fibre isolée stimulée en son milieu (in vitro)", "Bidirectionnelle (indifférente)", "La membrane axonale est homogène des deux côtés du point excité"],
-              ["Chaîne neuronale dans l'organisme (in vivo)", "Unidirectionnelle (polarisée)", "Naissance à une extrémité + période réfractaire + synapses chimiques unidirectionnelles"]
-            ]
-          },
-          "methode": {
-            "titre": "Répondre à la question classique : « Pourquoi un nerf conduit-il dans un seul sens in vivo ? »",
-            "etapes": [
-              "Rappeler d'abord que la fibre isolée est capable de conduire dans les deux sens (conductibilité indifférente).",
-              "Expliquer ensuite que dans l'organisme, deux verrous imposent un sens unique : (1) l'excitation naturelle naît à une extrémité et la période réfractaire interdit le retour ; (2) les synapses chimiques sont polarisées (vésicules d'un seul côté, récepteurs de l'autre)."
-            ]
-          },
-          "exemple_resolu": {
-            "titre": "Enregistrement bilatéral sur un axone géant stimulé en son milieu",
-            "enonce": "On stimule en son milieu $S$ un axone géant isolé de $10\\text{ cm}$ de long. Une électrode $R_1$ est placée à $2\\text{ cm}$ à gauche de $S$ et une électrode $R_2$ à $4\\text{ cm}$ à droite de $S$. Sachant que la vitesse de conduction de cet axone est $v = 20\\text{ m/s}$, déterminer les instants d'arrivée $t_1$ et $t_2$ des potentiels d'action en $R_1$ et $R_2$.",
-            "etapes": [
-              "La fibre isolée ayant une conductibilité indifférente, le PA né en $S$ part simultanément vers la gauche (vers $R_1$) et vers la droite (vers $R_2$) à la même vitesse $v = 20\\text{ m/s}$.",
-              "Temps d'arrivée en $R_1$ ($d_1 = 2\\text{ cm} = 0{,}02\\text{ m}$) : $t_1 = \\frac{0{,}02}{20} = 10^{-3}\\text{ s} = 1{,}0\\text{ ms}$.",
-              "Temps d'arrivée en $R_2$ ($d_2 = 4\\text{ cm} = 0{,}04\\text{ m}$) : $t_2 = \\frac{0{,}04}{20} = 2\\times 10^{-3}\\text{ s} = 2{,}0\\text{ ms}$."
-            ],
-            "conclusion": "Deux PA identiques sont enregistrés : le premier en $R_1$ à $1{,}0\\text{ ms}$ et le second en $R_2$ à $2{,}0\\text{ ms}$."
-          },
-          "attention": {
-            "titre": "La loi de conduction sans décrément",
-            "contenu": "Contrairement à un signal passif qui s'affaiblit avec la distance, le potentiel d'action se régénère activement de proche en proche (ou de nœud en nœud) : son amplitude reste rigoureusement identique du début jusqu'à la fin de l'axone."
-          }
+          "encadres_svt": [
+            {
+              "type": "attention",
+              "titre": "ANESTHÉSIE LOCALE ET CONDUCTION",
+              "contenu": "L'éther ou la lidocaïne bloquent temporairement les canaux $Na^+$ sans détruire l'axone (effet réversible), tandis qu'une chaleur supérieure à $50\\,^\\circ\\text{C}$ dénature irréversiblement les protéines membranaires."
+            }
+          ]
         }
       ]
     }
@@ -496,129 +207,134 @@
   "quiz": [
     {
       "question": "Quelles sont les deux propriétés physiologiques fondamentales du tissu nerveux ?",
-      "choices": [
+      "options": [
         "Contractilité et élasticité",
         "Excitabilité et conductibilité",
         "Sécrétion et digestion",
         "Division rapide et phagocytose"
       ],
-      "answerIndex": 1,
+      "correctIndex": 1,
       "explanation": "Le neurone est spécialisé dans l'excitabilité (réagir à un stimulus) et la conductibilité (propager le message nerveux)."
     },
     {
       "question": "Pourquoi utilise-t-on préférentiellement un excitant électrique en laboratoire de neurophysiologie ?",
-      "choices": [
+      "options": [
         "Parce qu'il détruit immédiatement le nerf",
         "Parce qu'il est mesurable, réglable en intensité et durée, reproductible et non destructeur",
         "Parce que le nerf ne répond à aucun autre excitant",
         "Parce qu'il ne nécessite aucun appareil"
       ],
-      "answerIndex": 1,
+      "correctIndex": 1,
       "explanation": "L'excitant électrique permet de contrôler exactement l'intensité et la durée sans léser la fibre nerveuse."
     },
     {
       "question": "Quelle intensité utilise-t-on pour mesurer la chronaxie d'un nerf ?",
-      "choices": [
+      "options": [
         "La moitié de la rhéobase",
         "Exactement la rhéobase",
         "Le double de la rhéobase (2 Rh)",
         "Dix fois la rhéobase"
       ],
-      "answerIndex": 2,
+      "correctIndex": 2,
       "explanation": "La chronaxie est la durée minimale d'excitation pour une intensité égale à $2\\,Rh$."
     },
     {
       "question": "Un nerf X a une chronaxie de 0,25 ms et un nerf Y une chronaxie de 1,1 ms. Lequel est le plus excitable ?",
-      "choices": [
+      "options": [
         "Le nerf Y",
         "Le nerf X",
         "Ils ont exactement la même excitabilité",
         "On ne peut pas les comparer"
       ],
-      "answerIndex": 1,
+      "correctIndex": 1,
       "explanation": "Plus la chronaxie est petite, plus le nerf est excitable : $0{,}25\\text{ ms} < 1{,}1\\text{ ms}$ donc X est plus excitable."
     },
     {
       "question": "Qu'est-ce que le phénomène d'accommodation d'un nerf ?",
-      "choices": [
+      "options": [
         "La mise au point de l'œil",
         "L'absence de réponse lorsque l'intensité électrique augmente trop lentement",
         "L'augmentation d'amplitude du PA",
         "La réparation d'un nerf sectionné"
       ],
-      "answerIndex": 1,
+      "correctIndex": 1,
       "explanation": "Si la montée du courant est trop lente, les canaux $Na^+$ s'inactivent progressivement et le nerf ne réagit pas."
     },
     {
       "question": "À quelle loi obéit une fibre nerveuse isolée soumise à des intensités croissantes ?",
-      "choices": [
+      "options": [
         "La loi du recrutement",
         "La loi du tout ou rien",
         "La loi de la gravitation",
         "La loi de fatigue immédiate"
       ],
-      "answerIndex": 1,
+      "correctIndex": 1,
       "explanation": "Une fibre isolée ne répond pas sous le seuil, et répond d'emblée au maximum (amplitude constante) dès que le seuil est atteint."
     },
     {
       "question": "Comment l'intensité d'un stimulus est-elle codée sur une fibre nerveuse isolée ?",
-      "choices": [
+      "options": [
         "Par l'amplitude croissante des potentiels d'action",
         "Par la fréquence (nombre par seconde) des potentiels d'action",
         "Par la couleur de la myéline",
         "Par la disparition des nœuds de Ranvier"
       ],
-      "answerIndex": 1,
+      "correctIndex": 1,
       "explanation": "L'amplitude étant constante (loi du tout ou rien), l'intensité est codée en modulation de fréquence de PA."
     },
     {
       "question": "Pourquoi l'amplitude de la réponse d'un nerf entier atteint-elle un plateau maximal à forte intensité ?",
-      "choices": [
+      "options": [
         "Parce que le nerf est mort",
         "Parce que toutes les fibres constituant le nerf sont déjà excitées",
         "Parce que la myéline a fondu",
         "Parce que le courant s'est inversé"
       ],
-      "answerIndex": 1,
+      "correctIndex": 1,
       "explanation": "Lorsque l'intensité saturante est atteinte, 100 % des fibres du nerf sont recrutées."
     },
     {
       "question": "Que se passe-t-il pendant la période réfractaire absolue (PRA) d'une fibre nerveuse ?",
-      "choices": [
+      "options": [
         "La fibre est hyperexcitable",
         "La fibre est totalement inexcitable quelle que soit l'intensité de la seconde stimulation",
         "L'amplitude du PA double",
         "La conduction s'inverse"
       ],
-      "answerIndex": 1,
+      "correctIndex": 1,
       "explanation": "Durant la PRA, les canaux $Na^+$ voltage-dépendants sont inactivés et aucun nouveau PA ne peut naître."
     },
     {
       "question": "Si la période réfractaire absolue d'un axone vaut 2 ms, quelle est sa fréquence maximale théorique de PA ?",
-      "choices": ["50 Hz", "200 Hz", "500 Hz", "2000 Hz"],
-      "answerIndex": 2,
+      "options": [
+        "50 Hz",
+        "200 Hz",
+        "500 Hz",
+        "2000 Hz"
+      ],
+      "correctIndex": 2,
       "explanation": "$f_{\\max} = 1 / (2 \\times 10^{-3}\\text{ s}) = 500\\text{ Hz}$."
     },
     {
       "question": "Quel est l'effet d'un anesthésique local (comme l'éther ou la lidocaïne) sur un nerf ?",
-      "choices": [
+      "options": [
         "Une destruction irréversible de l'axone",
         "Un blocage réversible de la conductibilité nerveuse",
         "Une accélération de l'influx nerveux",
         "Une multiplication des cellules de Schwann"
       ],
-      "answerIndex": 1,
+      "correctIndex": 1,
       "explanation": "Les anesthésiques locaux bloquent temporairement les canaux $Na^+$ et interrompent de façon réversible la conduction."
     },
     {
       "question": "Pourquoi la conduction est-elle unidirectionnelle dans l'organisme alors qu'elle est bidirectionnelle sur une fibre isolée ?",
-      "choices": [
+      "options": [
         "À cause de la gravité terrestre",
         "À cause de la polarisation des synapses chimiques et de la période réfractaire",
         "Parce que les fibres in vivo n'ont pas de myéline",
         "Parce que les muscles bloquent le retour"
       ],
-      "answerIndex": 1,
+      "correctIndex": 1,
       "explanation": "In vivo, le PA naît à une extrémité, la PRA empêche le retour en arrière, et les synapses chimiques ne transmettent que dans un seul sens."
     }
   ],
@@ -690,5 +406,84 @@
   ],
   "metadata_future": {
     "wolof_pret": false
-  }
+  },
+  "template": "svt_manuel",
+  "accroche": "Pour remplir son rôle de réseau de communication ultra-rapide, le tissu nerveux dispose de deux propriétés physiologiques remarquables : l'excitabilité (réagir à un stimulus) et la conductibilité (propager le message sans affaiblissement). Leur étude quantitative repose sur des courbes et des lois fondamentales incontournables au BAC.",
+  "introduction": [
+    "Lorsqu'on porte une stimulation électrique calibrée sur un nerf sciatique relié au muscle gastrocnémien d'une grenouille, le muscle se contracte aussitôt : le nerf a été excité (**excitabilité**) et a propagé le message jusqu'au muscle (**conductibilité**).",
+    "Toutefois, un nerf entier (formé de milliers de fibres) et une fibre nerveuse isolée ne réagissent pas de la même façon à une augmentation d'intensité. De même, l'excitabilité dépend étroitement de la durée du stimulus et de la période réfractaire."
+  ],
+  "problematique": "Comment mesurer et comparer l'excitabilité d'un nerf, quelles lois régissent la réponse d'une fibre isolée et d'un nerf entier, et quelles sont les conditions de la conductibilité ?",
+  "schemas": [
+    {
+      "id": "schema-courbe-lapicque",
+      "titre": "Courbe seuil intensité-durée (courbe de Lapicque)",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 720 265\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Courbe seuil intensité-durée de Lapicque\">\n  <rect x=\"0\" y=\"0\" width=\"720\" height=\"265\" fill=\"#ffffff\"/>\n  <!-- Axes -->\n  <line x1=\"88\" y1=\"224\" x2=\"660\" y2=\"224\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n  <polygon points=\"660,219 672,224 660,229\" fill=\"#1e293b\"/>\n  <line x1=\"88\" y1=\"224\" x2=\"88\" y2=\"26\" stroke=\"#1e293b\" stroke-width=\"2\"/>\n  <polygon points=\"83,26 88,14 93,26\" fill=\"#1e293b\"/>\n  <text x=\"662\" y=\"246\" text-anchor=\"end\" font-family=\"system-ui, sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">Durée t (ms)</text>\n  <text x=\"98\" y=\"28\" font-family=\"system-ui, sans-serif\" font-size=\"12\" font-weight=\"700\" fill=\"#1e293b\">Intensité seuil I (mV)</text>\n  <!-- Zone efficace colorée très douce -->\n  <path d=\"M 142 38 C 154 115 215 162 340 174 L 630 174 L 630 38 Z\" fill=\"#edf2f8\" opacity=\"0.72\"/>\n  <!-- Courbe hyperbolique -->\n  <path d=\"M 142 38 C 154 115 215 162 340 174 L 630 174\" fill=\"none\" stroke=\"#1e3a6e\" stroke-width=\"3\"/>\n  <!-- Pointillés Rh, 2Rh, Ch, Tu -->\n  <g stroke=\"#b07c22\" stroke-width=\"1.5\" stroke-dasharray=\"5 4\">\n    <line x1=\"88\" y1=\"174\" x2=\"340\" y2=\"174\"/>\n    <line x1=\"340\" y1=\"174\" x2=\"340\" y2=\"224\"/>\n  </g>\n  <g stroke=\"#0f766e\" stroke-width=\"1.6\" stroke-dasharray=\"5 4\">\n    <line x1=\"88\" y1=\"124\" x2=\"188\" y2=\"124\"/>\n    <line x1=\"188\" y1=\"124\" x2=\"188\" y2=\"224\"/>\n  </g>\n  <!-- Points clés -->\n  <circle cx=\"188\" cy=\"124\" r=\"5\" fill=\"#0f766e\"/>\n  <circle cx=\"340\" cy=\"174\" r=\"5\" fill=\"#b07c22\"/>\n  <!-- Labels axes -->\n  <g font-family=\"system-ui, sans-serif\" font-size=\"12\" font-weight=\"700\">\n    <text x=\"80\" y=\"178\" text-anchor=\"end\" fill=\"#b07c22\">Rh</text>\n    <text x=\"80\" y=\"128\" text-anchor=\"end\" fill=\"#0f766e\">2 Rh</text>\n    <text x=\"188\" y=\"242\" text-anchor=\"middle\" fill=\"#0f766e\">Ch</text>\n    <text x=\"340\" y=\"242\" text-anchor=\"middle\" fill=\"#b07c22\">Tu</text>\n  </g>\n  <!-- Zones -->\n  <text x=\"415\" y=\"96\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"12.5\" font-weight=\"700\" fill=\"#1e3a6e\" class=\"svt-label-text\">ZONE EFFICACE (stimulations supraliminaires)</text>\n  <text x=\"470\" y=\"204\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"11.5\" font-weight=\"600\" fill=\"#b83b2a\" class=\"svt-label-text\">ZONE INEFFICACE (infraliminaires)</text>\n  <!-- Pastilles 1 à 4 -->\n  <g font-family=\"system-ui, sans-serif\" font-size=\"11.5\" fill=\"#1e293b\">\n    <circle cx=\"46\" cy=\"174\" r=\"9.5\" fill=\"#ffffff\" stroke=\"#1e3a6e\" stroke-width=\"1.4\"/>\n    <text x=\"46\" y=\"178\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1e3a6e\">1</text>\n\n    <circle cx=\"46\" cy=\"124\" r=\"9.5\" fill=\"#ffffff\" stroke=\"#1e3a6e\" stroke-width=\"1.4\"/>\n    <text x=\"46\" y=\"128\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1e3a6e\">2</text>\n\n    <circle cx=\"188\" cy=\"202\" r=\"9.5\" fill=\"#ffffff\" stroke=\"#1e3a6e\" stroke-width=\"1.4\"/>\n    <text x=\"188\" y=\"206\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1e3a6e\">3</text>\n\n    <circle cx=\"340\" cy=\"202\" r=\"9.5\" fill=\"#ffffff\" stroke=\"#1e3a6e\" stroke-width=\"1.4\"/>\n    <text x=\"340\" y=\"206\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1e3a6e\">4</text>\n  </g>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "rhéobase (Rh) : intensité seuil minimale absolue"
+        },
+        {
+          "num": 2,
+          "label": "double de la rhéobase (2 Rh)"
+        },
+        {
+          "num": 3,
+          "label": "chronaxie (Ch) : durée minimale pour 2 Rh (indice précis d’excitabilité)"
+        },
+        {
+          "num": 4,
+          "label": "temps utile (Tu) : durée minimale pour Rh"
+        }
+      ]
+    },
+    {
+      "id": "schema-fibre-vs-nerf",
+      "titre": "Amplitude de réponse en fonction de l’intensité : fibre isolée vs nerf entier",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 740 235\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Comparaison fibre isolée et nerf entier\">\n  <rect x=\"0\" y=\"0\" width=\"740\" height=\"235\" fill=\"#ffffff\"/>\n  <!-- Graphe gauche : Fibre isolée -->\n  <g transform=\"translate(26, 20)\">\n    <text x=\"155\" y=\"12\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"12.5\" font-weight=\"800\" fill=\"#1e3a6e\" class=\"svt-label-text\">1. FIBRE ISOLÉE (Loi du tout ou rien)</text>\n    <line x1=\"42\" y1=\"180\" x2=\"300\" y2=\"180\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <line x1=\"42\" y1=\"180\" x2=\"42\" y2=\"34\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <text x=\"302\" y=\"198\" text-anchor=\"end\" font-family=\"system-ui, sans-serif\" font-size=\"11\" fill=\"#475569\">Intensité I</text>\n    <text x=\"48\" y=\"42\" font-family=\"system-ui, sans-serif\" font-size=\"11\" fill=\"#475569\">Amplitude A</text>\n    <!-- Saut brutal -->\n    <polyline points=\"42,180 124,180 124,72 284,72\" fill=\"none\" stroke=\"#0f766e\" stroke-width=\"3\"/>\n    <circle cx=\"124\" cy=\"180\" r=\"4\" fill=\"#b83b2a\"/>\n    <text x=\"124\" y=\"197\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#b83b2a\">I seuil</text>\n    <text x=\"206\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0f766e\" class=\"svt-label-text\">A max = constante (100 mV)</text>\n  </g>\n  <line x1=\"370\" y1=\"20\" x2=\"370\" y2=\"215\" stroke=\"#e2e8f0\" stroke-width=\"1.2\" stroke-dasharray=\"4 4\"/>\n  <!-- Graphe droit : Nerf entier -->\n  <g transform=\"translate(396, 20)\">\n    <text x=\"155\" y=\"12\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"12.5\" font-weight=\"800\" fill=\"#1e3a6e\" class=\"svt-label-text\">2. NERF ENTIER (Loi du recrutement)</text>\n    <line x1=\"42\" y1=\"180\" x2=\"300\" y2=\"180\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <line x1=\"42\" y1=\"180\" x2=\"42\" y2=\"34\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n    <text x=\"302\" y=\"198\" text-anchor=\"end\" font-family=\"system-ui, sans-serif\" font-size=\"11\" fill=\"#475569\">Intensité I</text>\n    <text x=\"48\" y=\"42\" font-family=\"system-ui, sans-serif\" font-size=\"11\" fill=\"#475569\">Amplitude globale</text>\n    <!-- Courbe croissante puis plateau -->\n    <path d=\"M 42 180 L 106 180 C 138 165 178 96 220 72 L 286 72\" fill=\"none\" stroke=\"#b07c22\" stroke-width=\"3\"/>\n    <line x1=\"220\" y1=\"72\" x2=\"220\" y2=\"180\" stroke=\"#b07c22\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/>\n    <text x=\"106\" y=\"197\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#b83b2a\">I seuil</text>\n    <text x=\"220\" y=\"197\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#b07c22\">I sat</text>\n    <text x=\"164\" y=\"114\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#9a6b19\" class=\"svt-label-text\">Recrutement</text>\n    <text x=\"255\" y=\"62\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#b07c22\" class=\"svt-label-text\">Plateau (100 %)</text>\n  </g>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "fibre isolée : loi du tout ou rien (amplitude constante dès le seuil)"
+        },
+        {
+          "num": 2,
+          "label": "nerf entier : loi du recrutement progressif jusqu’à saturation (I sat)"
+        }
+      ]
+    }
+  ],
+  "conclusion": [
+    "L'excitabilité (caractérisée par la chronaxie, la loi du tout ou rien et la période réfractaire) et la conductibilité sans décrément constituent les bases fonctionnelles du message nerveux.",
+    "La Leçon 5 va maintenant analyser les **phénomènes électriques et ioniques** précis qui engendrent le potentiel de repos et le potentiel d'action."
+  ],
+  "vocabulaire": [
+    {
+      "mot": "Rhéobase (Rh)",
+      "sens": "intensité minimale absolue permettant de déclencher une réponse nerveuse"
+    },
+    {
+      "mot": "Chronaxie (Ch)",
+      "sens": "durée minimale d’application nécessaire pour une intensité égale à 2 Rh ; mesure de l’excitabilité"
+    },
+    {
+      "mot": "Loi du tout ou rien",
+      "sens": "réponse maximale et constante d’une fibre isolée dès que le seuil est atteint"
+    },
+    {
+      "mot": "Loi du recrutement",
+      "sens": "augmentation graduée de la réponse d’un nerf entier par mise en jeu progressive de ses fibres"
+    },
+    {
+      "mot": "Période réfractaire absolue",
+      "sens": "bref intervalle (1–2 ms) durant lequel la fibre est totalement inexcitable"
+    },
+    {
+      "mot": "Conductibilité indifférente",
+      "sens": "propagation bidirectionnelle du PA sur une fibre isolée stimulée en son milieu"
+    }
+  ]
 }

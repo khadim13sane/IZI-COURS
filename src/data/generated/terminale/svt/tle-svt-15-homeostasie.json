@@ -1,254 +1,441 @@
 {
   "id": "tle-svt-15-homeostasie",
+  "template": "svt_manuel",
   "niveau": "terminale",
   "serie": "S1, S2",
   "matiere": "svt",
+  "partie": "Partie II — Milieu intérieur et Homéostasie",
   "numero_chapitre": 15,
   "titre_chapitre": "Régulation de la constance du milieu intérieur : homéostasie",
+  "resume_court": "Définition de l'homéostasie et du rétrocontrôle négatif, organisation du néphron et les 3 étapes de formation de l'urine (filtration glomérulaire, réabsorption tubulaire, sécrétion), régulation hydrominérale par l'ADH et l'aldostérone.",
+  "accroche": "Qu'il fasse 40 °C à Matam ou que nous buvions trois litres d'eau, la pression osmotique, le pH et la concentration en sodium de notre sang restent remarquablement constants. Cette stabilité dynamique — l'homéostasie — repose sur le travail infatigable des deux millions de néphrons de nos reins.",
   "duree_heures": 4.5,
   "objectifs_pedagogiques": [
-    "Définir l’homéostasie et le principe de rétrocontrôle négatif",
-    "Expliquer les étapes de formation de l’urine dans le néphron (filtration, réabsorption, sécrétion)",
-    "Décrire la régulation de la teneur en eau (ADH) et en Na⁺ (aldostérone)"
+    "Définir l’homéostasie et expliquer le principe général d’une boucle de rétrocontrôle négatif.",
+    "Décrire la structure d’un néphron et les trois étapes de formation de l’urine (filtration, réabsorption, sécrétion).",
+    "Expliquer la régulation hormonale de l’équilibre hydrique (ADH) et sodique (aldostérone) ainsi que le maintien du pH."
   ],
   "prerequis": [
-    "Notions de physiologie cellulaire et d'échanges membranaires",
-    "Organisation générale de l'appareil excréteur humain",
-    "Notions de communication hormonale et nerveuse"
+    "Composition du milieu intérieur (Leçon 14).",
+    "Régulation hormonale de la pression artérielle : SRAA et ADH (Leçon 13)."
+  ],
+  "introduction": [
+    "L'**homéostasie** (Walter Cannon, 1929) est la capacité d'un organisme vivant à maintenir constantes les caractéristiques physico-chimiques de son milieu intérieur (pH, pression osmotique, volémie, glycémie, température) malgré les fluctuations du milieu extérieur.",
+    "Les **reins**, composés chacun d'environ un million d'unités fonctionnelles appelées **néphrons**, jouent un rôle central dans cette homéostasie en ajustant à chaque minute la composition et le volume de l'**urine**."
+  ],
+  "problematique": "Comment le néphron élabore-t-il l'urine à partir du plasma sanguin, et comment l'ADH et l'aldostérone ajustent-elles l'équilibre en eau et en sodium ?",
+  "schemas": [
+    {
+      "id": "schema-nephron-urine",
+      "titre": "Structure du néphron et les trois étapes de formation de l’urine",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 740 255\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Schéma fonctionnel du néphron et étapes de formation de l'urine\">\n  <rect x=\"0\" y=\"0\" width=\"740\" height=\"255\" fill=\"#ffffff\"/>\n  <!-- 1. Capsule de Bowman + Glomérule -->\n  <circle cx=\"132\" cy=\"86\" r=\"36\" fill=\"#edf2f8\" stroke=\"#1e3a6e\" stroke-width=\"2\"/>\n  <circle cx=\"132\" cy=\"86\" r=\"20\" fill=\"#f6c9d2\" stroke=\"#b83b2a\" stroke-width=\"2\"/>\n  <path d=\"M 46 72 L 112 78 M 112 96 L 46 106\" stroke=\"#b83b2a\" stroke-width=\"3.2\" fill=\"none\"/>\n  <!-- 2. Tube contourné proximal -->\n  <path d=\"M 168 86 C 210 66 240 106 276 86 C 304 72 318 92 318 118 L 318 202 C 318 228 366 228 366 202 L 366 108 C 366 84 402 68 438 86 C 470 102 496 86 530 86\" fill=\"none\" stroke=\"#b07c22\" stroke-width=\"14\" stroke-linecap=\"round\"/>\n  <path d=\"M 168 86 C 210 66 240 106 276 86 C 304 72 318 92 318 118 L 318 202 C 318 228 366 228 366 202 L 366 108 C 366 84 402 68 438 86 C 470 102 496 86 530 86\" fill=\"none\" stroke=\"#f9f4e7\" stroke-width=\"9\" stroke-linecap=\"round\"/>\n  <!-- 5. Tube collecteur de Bellini -->\n  <rect x=\"526\" y=\"42\" width=\"24\" height=\"196\" rx=\"8\" fill=\"#f9f4e7\" stroke=\"#0f766e\" stroke-width=\"2.2\"/>\n  <text x=\"538\" y=\"250\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"11\" font-weight=\"800\" fill=\"#0f766e\">Urine définitive ↓</text>\n  <!-- Flèches des 3 étapes -->\n  <g font-family=\"system-ui, sans-serif\" font-size=\"11\" font-weight=\"700\">\n    <!-- Filtration -->\n    <circle cx=\"132\" cy=\"30\" r=\"9.5\" fill=\"#ffffff\" stroke=\"#b83b2a\" stroke-width=\"1.5\"/>\n    <text x=\"132\" y=\"34\" text-anchor=\"middle\" fill=\"#b83b2a\">1</text>\n    <text x=\"148\" y=\"34\" fill=\"#b83b2a\" class=\"svt-label-text\">Filtration glomérulaire (urine primitive)</text>\n    <!-- Réabsorption -->\n    <line x1=\"242\" y1=\"100\" x2=\"242\" y2=\"144\" stroke=\"#0f766e\" stroke-width=\"2.2\"/>\n    <polygon points=\"237,140 242,150 247,140\" fill=\"#0f766e\"/>\n    <circle cx=\"242\" cy=\"166\" r=\"9.5\" fill=\"#ffffff\" stroke=\"#0f766e\" stroke-width=\"1.5\"/>\n    <text x=\"242\" y=\"170\" text-anchor=\"middle\" fill=\"#0f766e\">2</text>\n    <text x=\"242\" y=\"188\" text-anchor=\"middle\" fill=\"#0f766e\" class=\"svt-label-text\">Réabsorption (100 % glucose, eau, Na+)</text>\n    <!-- Anse de Henlé -->\n    <circle cx=\"342\" cy=\"236\" r=\"9.5\" fill=\"#ffffff\" stroke=\"#1e3a6e\" stroke-width=\"1.4\"/>\n    <text x=\"342\" y=\"240\" text-anchor=\"middle\" fill=\"#1e3a6e\">3</text>\n    <text x=\"392\" y=\"240\" fill=\"#475569\" class=\"svt-label-text\">Anse de Henlé</text>\n    <!-- Sécrétion -->\n    <line x1=\"444\" y1=\"138\" x2=\"444\" y2=\"100\" stroke=\"#b07c22\" stroke-width=\"2.2\"/>\n    <polygon points=\"439,104 444,94 449,104\" fill=\"#b07c22\"/>\n    <circle cx=\"444\" cy=\"154\" r=\"9.5\" fill=\"#ffffff\" stroke=\"#b07c22\" stroke-width=\"1.5\"/>\n    <text x=\"444\" y=\"158\" text-anchor=\"middle\" fill=\"#b07c22\">4</text>\n    <text x=\"444\" y=\"176\" text-anchor=\"middle\" fill=\"#9a6b19\" class=\"svt-label-text\">Sécrétion (H+, NH4+)</text>\n    <!-- ADH / Aldostérone sur tube collecteur -->\n    <circle cx=\"584\" cy=\"126\" r=\"9.5\" fill=\"#ffffff\" stroke=\"#0f766e\" stroke-width=\"1.5\"/>\n    <text x=\"584\" y=\"130\" text-anchor=\"middle\" fill=\"#0f766e\">5</text>\n    <text x=\"600\" y=\"124\" fill=\"#0f766e\" class=\"svt-label-text\">Tube collecteur</text>\n    <text x=\"600\" y=\"140\" fill=\"#475569\" class=\"svt-label-text\">(cible ADH &amp; Aldostérone)</text>\n  </g>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "filtration glomérulaire dans la capsule de Bowman (≈ 180 L/jour d’urine primitive sans protéines)"
+        },
+        {
+          "num": 2,
+          "label": "réabsorption tubulaire vers le sang (100 % du glucose, ~99 % de l’eau et du Na+)"
+        },
+        {
+          "num": 3,
+          "label": "anse de Henlé (concentration de l’urine)"
+        },
+        {
+          "num": 4,
+          "label": "sécrétion tubulaire active (H+, NH4+, médicaments → régulation du pH)"
+        },
+        {
+          "num": 5,
+          "label": "tube collecteur ajustant l’eau (ADH) et le Na+ (aldostérone) pour donner ~1,5 L/jour d’urine définitive"
+        }
+      ]
+    }
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Quel est le volume approximatif d’urine primitive filtrée par les reins en 24 h chez l’adulte ?",
+      "options": [
+        "1,5 L",
+        "18 L",
+        "180 L",
+        "1800 L"
+      ],
+      "correctIndex": 2,
+      "explanation": "Environ 180 L/jour sont filtrés, dont 99 % sont réabsorbés pour ne donner que ~1,5 L d’urine définitive."
+    },
+    {
+      "question": "Quelle substance filtrée dans le glomérule est normalement réabsorbée à 100 % chez un sujet sain ?",
+      "options": [
+        "L’urée",
+        "Le glucose",
+        "L’acide urique",
+        "La créatinine"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le glucose est totalement réabsorbé tant que la glycémie reste inférieure au seuil rénal (~1,8 g/L)."
+    },
+    {
+      "question": "Quelle hormone augmente directement la réabsorption d’eau dans le tube collecteur rénal ?",
+      "options": [
+        "L’insuline",
+        "L’ADH (vasopressine)",
+        "Le glucagon",
+        "L’adrénaline"
+      ],
+      "correctIndex": 1,
+      "explanation": "L’ADH rend la paroi du tube collecteur perméable à l’eau (aquaporines)."
+    }
   ],
   "sections": [
     {
-      "titre": "1. Le milieu intérieur et le concept d'homéostasie",
-      "explication_complete": [
-        "Le milieu intérieur correspond à l'ensemble des liquides extracellulaires baignant les cellules de l'organisme, à savoir le plasma sanguin, la lymphe et le liquide interstitiel. Pour qu'une cellule vivante puisse fonctionner de manière optimale, les paramètres physico-chimiques de ce milieu (température, pH, pression osmotique, concentration en ions et en nutriments) doivent être maintenus dans des limites très étroites.",
-        "Claude Bernard a été le premier à formuler le concept fondamental de la fixité du milieu intérieur, repris et développé plus tard par Walter Cannon sous le terme d'homéostasie. L'homéostasie désigne l'état d'équilibre dynamique par lequel l'organisme parvient à maintenir la constance de son milieu intérieur en dépit des variations incessantes du milieu extérieur.",
-        "Le mécanisme fondamental assurant cette régulation est le rétrocontrôle négatif (ou feedback négatif). Il met en jeu une boucle de régulation comprenant un capteur ou récepteur (qui décèle l'écart par rapport à la valeur de référence), un centre intégrateur (qui analyse l'information et élabore une réponse) et un effecteur (qui corrige la variation initiale pour ramener le paramètre à sa valeur normale)."
-      ],
-      "encadres": [
+      "titre": "I. Principe de l’homéostasie et formation de l’urine dans le néphron",
+      "sous_sections": [
         {
-          "type": "REGLE",
-          "titre": "Principe du rétrocontrôle négatif",
-          "contenu": "Toute variation d'un paramètre du milieu intérieur par rapport à sa valeur de consigne déclenche une réponse des effecteurs qui s'oppose à cette variation, tendant ainsi à rétablir l'état initial."
-        },
-        {
-          "type": "ATTENTION",
-          "titre": "Homéostasie et équilibre statique",
-          "contenu": "L'homéostasie ne signifie pas l'immobilité des paramètres, mais un équilibre dynamique entretenu par des dépenses énergétiques constantes. Une rupture prolongée de cet équilibre conduit à la pathologie, voire à la mort."
+          "numero": "A",
+          "titre": "Boucle de rétrocontrôle négatif et les 3 étapes rénales",
+          "contenu": [
+            "Toute régulation homéostasique fonctionne par **rétrocontrôle négatif** : un **capteur** détecte un écart par rapport à la valeur consigne, un **centre intégrateur** émet un message nerveux ou hormonal vers des **effecteurs** qui corrigent l'écart en sens inverse.",
+            "Dans chaque **néphron**, l'urine définitive ($\\approx 1{,}5\\text{ L/jour}$) résulte de trois processus : (1) **filtration glomérulaire** passive du plasma ($180\\text{ L/jour}$ d'urine primitive sans protéines ni cellules) ; (2) **réabsorption tubulaire** massive vers le sang (**100 % du glucose** tant que la glycémie $< 1{,}8\\text{ g/L}$, $99\\,\\%$ de l'eau et des ions $Na^+$) ; (3) **sécrétion tubulaire** active d'ions $H^+$ et $NH_4^+$ (régulation du pH sanguin)."
+          ],
+          "schema_ids": [
+            "schema-nephron-urine"
+          ],
+          "encadres_svt": [
+            {
+              "type": "definition",
+              "titre": "SEUIL RÉNAL DU GLUCOSE (GLYCOSURIE)",
+              "contenu": "Chez un sujet sain, l'urine ne contient **aucun glucose**. Lorsque la glycémie dépasse **$1{,}8\\text{ g/L}$** (diabète), les transporteurs tubulaires sont saturés et le glucose apparaît dans les urines (**glycosurie**)."
+            }
+          ]
         }
-      ],
-      "formules": [
-        "\\Delta V = V_{\\text{actuel}} - V_{\\text{consigne}}"
       ]
     },
     {
-      "titre": "2. Structure du néphron et formation de l'urine",
-      "explication_complete": [
-        "Le néphron est l'unité structurale et fonctionnelle du rein. On en dénombre environ un million par rein humain. Il est constitué d'un corpuscule rénal (composé du glomérule, réseau de capillaires sanguins, et de la capsule de Bowman) prolongé par un tubule rénal subdivisé en plusieur segments : le tube contourné proximal (TCP), l'anse de Henle (branches descendante et ascendante), le tube contourné distal (TCD) et le tube collecteur (ou tube de Bellini).",
-        "La formation de l'urine définitive à partir du plasma sanguin met en jeu trois grands processus physiologiques successifs : la filtration glomérulaire, la réabsorption tubulaire et la sécrétion tubulaire.",
-        "La filtration glomérulaire est un processus passif et non sélectif qui s'effectue à travers la membrane glomérulaire sous l'effet de la pression artérielle. Elle permet le passage de l'eau et des petites molécules du plasma vers la capsule de Bowman, formant ainsi l'urine primitive (ou ultrafiltrat glomérulaire). Les macromolécules (protéines) et les cellules sanguines sont retenues.",
-        "La réabsorption tubulaire est un processus hautement sélectif qui se déroule tout au long du tubule rénal, particulièrement au niveau du TCP et de l'anse de Henle. Elle permet de récupérer dans le sang les substances utiles à l'organisme (eau, glucose, ions indispensables comme $\\text{Na}^+$ et $\\text{Cl}^-$).",
-        "La sécrétion tubulaire consiste au transfert direct de certaines substances du sang des capillaires péritubulaires vers la lumière du tubule (notamment au niveau du TCD), telles que les ions $\\text{H}^+$ et $\\text{K}^+$ ainsi que certains médicaments ou toxines, contribuant ainsi à l'ajustement du pH sanguin et à l'élimination des déchets."
-      ],
-      "encadres": [
+      "titre": "II. Régulation hormonale de l’eau (ADH) et du sodium (aldostérone)",
+      "sous_sections": [
         {
-          "type": "METHODE",
-          "titre": "Bilan rénal d'une substance",
-          "contenu": "Quantité excrétée = Quantité filtrée - Quantité réabsorbée + Quantité sécrétée."
-        },
-        {
-          "type": "EXEMPLE_RESOLU",
-          "titre": "Cas du glucose",
-          "contenu": "Chez un sujet sain, la totalité du glucose présent dans l'urine primitive est réabsorbée au niveau du tube contourné proximal. Le glucose ne se retrouve donc pas dans l'urine définitive, sauf en cas de diabète sucré où le seuil de réabsorption rénale est dépassé."
+          "numero": "A",
+          "titre": "Osmodétection hypothalamique et équilibre hydrominéral",
+          "contenu": [
+            "En cas de **déshydratation** ou d'ingestion d'aliments très salés, la pression osmotique du plasma augmente : des **osmorécepteurs hypothalamiques** stimulent la libération d'**ADH** par la post-hypophyse. L'ADH insère des canaux à eau (**aquaporines**) dans le tube collecteur → forte réabsorption d'eau → urine peu abondante et concentrée (et sensation de soif).",
+            "Parallèlement, en cas de baisse de natrémie ($[Na^+]$) ou de volémie, le système rénine-angiotensine stimule l'**aldostérone** corticosurrénalienne, qui active la réabsorption de $Na^+$ (et l'excrétion de $K^+$) dans le tube distal."
+          ],
+          "encadres_svt": [
+            {
+              "type": "attention",
+              "titre": "DIABÈTE INSIPIDE vs DIABÈTE SUCRÉ",
+              "contenu": "Un déficit en **ADH** provoque un **diabète insipide** (émission massive d'urine très diluée SANS glucose, jusqu'à 10 L/jour), à ne jamais confondre avec le **diabète sucré** (hyperglycémie + glycosurie par défaut d'insuline)."
+            }
+          ]
         }
-      ],
-      "formules": [
-        "Q_{\\text{excrétée}} = Q_{\\text{filtrée}} - Q_{\\text{réabsorbée}} + Q_{\\text{sécrétée}}"
       ]
+    }
+  ],
+  "conclusion": [
+    "Grâce à la filtration, la réabsorption sélective et le contrôle fin par l'ADH et l'aldostérone, les reins sont les garants majeurs de l'homéostasie hydrominérale et acido-basique.",
+    "La Leçon 16 approfondit un autre modèle classique d'homéostasie au BAC : la **régulation hormonale de la glycémie**."
+  ],
+  "vocabulaire": [
+    {
+      "mot": "Homéostasie",
+      "sens": "maintien dynamique de la constance des paramètres du milieu intérieur"
     },
     {
-      "titre": "3. Régulation hormonale de l'eau et du sodium ($\\text{Na}^+$)",
-      "explication_complete": [
-        "La constance du volume hydrique et de la pression artérielle dépend étroitement de la régulation de l'eau et du sodium. Cette régulation est assurée par deux grands systèmes hormonaux : l'hormone antidiurétique (ADH ou vasopressine) et le système rénine-angiotensine-aldostérone.",
-        "L'ADH est synthétisée par l'hypothalamus et stockée dans la neurohypophyse. En cas de déshydratation ou d'augmentation de l'osmolarité sanguine (détectée par des osmorécepteurs hypothalamiques), la libération d'ADH dans le sang augmente. L'ADH agit sur les cellules du tube collecteur et du TCD en augmentant leur perméabilité à l'eau. Il s'ensuit une réabsorption accrue de l'eau vers le milieu intérieur, ce qui produit un volume d'urine réduit et fortement concentré.",
-        "L'aldostérone est une hormone minéralocorticoïde sécrétée par le cortex surrénal. Sa libération est stimulée par une baisse de la volémie, de la pression artérielle ou par une hyponatrémie (baisse de la concentration en $\\text{Na}^+$), via l'activation de la rénine produite par l'appareil juxtaglomérulaire rénal. L'aldostérone stimule la réabsorption active des ions sodium $\\text{Na}^+$ (et par conséquent de l'eau) au niveau du TCD et du tube collecteur, tout en favorisant l'excrétion des ions potassium $\\text{K}^+$ et $\\text{H}^+$."
-      ],
-      "encadres": [
-        {
-          "type": "REGLE",
-          "titre": "Action combinée ADH et Aldostérone",
-          "contenu": "L'ADH régule principalement l'osmolarité et le volume de l'eau libre, tandis que l'aldostérone régule la quantité globale de sodium et le volume extracellulaire global."
-        },
-        {
-          "type": "ATTENTION",
-          "titre": "Erreur classique sur l'ADH",
-          "contenu": "L'ADH ne sécrète pas l'eau, elle augmente uniquement la perméabilité à l'eau des cellules tubulaires, permettant sa réabsorption par simple osmose lorsque le gradient médullaire le permet."
-        }
-      ],
-      "formules": [
-        "\\text{Osmolarité plasmatique} \\approx 2 \\times [\\text{Na}^+] + \\frac{\\text{Glycémie}}{18} + \\frac{\\text{Urée}}{6}"
-      ]
+      "mot": "Rétrocontrôle négatif",
+      "sens": "mécanisme correcteur s’opposant à toute variation pour ramener le paramètre à sa valeur consigne"
+    },
+    {
+      "mot": "Néphron",
+      "sens": "unité structurale et fonctionnelle du rein assurant la formation de l’urine"
+    },
+    {
+      "mot": "Filtration glomérulaire",
+      "sens": "passage passif de l’eau et des petits solutés du plasma dans la capsule de Bowman"
+    },
+    {
+      "mot": "Réabsorption tubulaire",
+      "sens": "retour sélectif vers le sang du glucose (100 %), de l’eau et des ions filtrés"
+    },
+    {
+      "mot": "ADH / Aldostérone",
+      "sens": "hormones réglant respectivement la réabsorption rénale d’eau et celle de sodium"
     }
   ],
   "exercices": [
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Analyse du bilan hydrique à Dakar",
-      "enonce": "Lors d'une journée très chaude à Dakar, un étudiant transpire abondamment sans boire d'eau pendant 6 heures. Décrivez la séquence des événements physiologiques conduisant à la modification de l'excrétion urinaire.",
+      "titre": "Comparaison plasma, urine primitive et urine définitive",
+      "enonce": "On mesure (en g/L) : Protéines (Plasma 70 / Primitive 0 / Définitive 0) ; Glucose (1 / 1 / 0) ; Urée (0,3 / 0,3 / 20). Identifier le rôle du glomérule et celui des tubules pour chaque substance.",
       "corrige_etapes": [
-        "1. La forte sudation entraîne une perte d'eau supérieure à la perte de sel, provoquant une augmentation de l'osmolarité du plasma sanguin (hémoconcentration).",
-        "2. Les osmorécepteurs de l'hypothalamus détectent cette élévation de l'osmolarité.",
-        "3. L'hypothalamus stimule la libération accrue d'ADH par la post-hypophyse.",
-        "4. L'ADH arrive par voie sanguine au niveau des reins et se fixe sur les récepteurs des cellules des tubes collecteurs.",
-        "5. Il en résulte une réabsorption maximale de l'eau, conduisant à un volume d'urine très réduit et fortement concentré (urines sombres)."
+        "Protéines : retenues par le filtre glomérulaire (grosses molécules).",
+        "Glucose : filtré puis réabsorbé à 100 % dans le tube proximal.",
+        "Urée : filtrée puis très concentrée (×66) par réabsorption massive d’eau."
       ],
       "necessite_schema": false
     },
     {
       "numero": 2,
-      "type": "Approfondissement",
-      "titre": "Expériences de ligature et étude du néphron",
-      "enonce": "On mesure chez un mammifère les concentrations de différentes substances dans le plasma, dans l'urine primitive et dans l'urine définitive. Les résultats montrent que la concentration d'urée passe de $0,3\\text{ g/L}$ dans le plasma à $20\\text{ g/L}$ dans l'urine définitive, tandis que le glucose passe de $1\\text{ g/L}$ à $0\\text{ g/L}$. Expliquez ces variations en relation avec le fonctionnement du néphron.",
+      "type": "Application",
+      "titre": "Effet d’une ingestion rapide de 1,5 L d’eau pure",
+      "enonce": "Un élève boit rapidement 1,5 L d’eau. Prévoir l’évolution de sa pression osmotique plasmatique, de sa sécrétion d’ADH et de sa diurèse.",
       "corrige_etapes": [
-        "1. Pour le glucose, la concentration passe à zéro car il est filtré au niveau du glomérule puis totalement réabsorbé par transport actif dans le tube contourné proximal.",
-        "2. Pour l'urée, sa concentration est multipliée par près de 67 car l'eau est massivement réabsorbée tout au long du tubule rénal alors que l'urée ne diffuse que très peu à travers les parois tubulaires, ce qui la concentre fortement dans le volume d'urine réduit.",
-        "3. Cette analyse illustre la sélectivité et l'efficacité des mécanismes de réabsorption tubulaire."
+        "L’absorption d’eau abaisse légèrement la pression osmotique du plasma.",
+        "Les osmorécepteurs hypothalamiques freinent la sécrétion d’ADH → baisse de réabsorption d’eau dans le tube collecteur → augmentation importante du volume d’urine diluée (polyurie transitoire)."
       ],
-      "necessite_schema": true,
-      "description_schema": "Schéma fonctionnel d'un néphron mettant en évidence les flux d'eau, de glucose et d'urée entre les capillaires et le tubule rénal."
+      "necessite_schema": false
     },
     {
       "numero": 3,
-      "type": "Sujet_Examen",
-      "titre": "Régulation de la pression artérielle et système RAA",
-      "enonce": "Suite à une hémorragie légère lors d'un accident de la circulation à Thiès, un patient subit une baisse de sa pression artérielle. Décrivez la mise en route du système rénine-angiotensine-aldostérone et son impact sur la volémie.",
+      "type": "Approfondissement",
+      "titre": "Expérience de Verney : injection de NaCl hypertonique dans la carotide",
+      "enonce": "Verney injecte une petite quantité de NaCl concentré dans l’artère carotide irriguant l’encéphale d’un chien hydraté : la diurèse chute brutalement en quelques minutes, sauf si l’hypophyse a été détruite. Interpréter.",
       "corrige_etapes": [
-        "1. La baisse de la pression artérielle est détectée par l'appareil juxtaglomérulaire du rein qui libère de la rénine dans le sang.",
-        "2. La rénine transforme l'angiotensinogène (produit par le foie) en angiotensine I.",
-        "3. L'angiotensine I est convertie en angiotensine II (puissant vasoconstricteur) par l'enzyme de conversion (ECA).",
-        "4. L'angiotensine II stimule le cortex surrénal pour sécréter l'aldostérone.",
-        "5. L'aldostérone provoque la réabsorption rénale accrue des ions $\\text{Na}^+$ et de l'eau, ce qui restaure la volémie et la pression artérielle."
+        "Le NaCl hypertonique stimule les osmorécepteurs de l’hypothalamus, qui déclenchent la libération d’ADH par la post-hypophyse → réabsorption rénale d’eau → baisse de diurèse.",
+        "Sans hypophyse, l’ADH ne peut plus être libérée, confirmant la voie hypothalamo-post-hypophysaire."
       ],
       "necessite_schema": false
     },
     {
       "numero": 4,
-      "type": "Application",
-      "titre": "Effet d'un diurétique osmotique",
-      "enonce": "Un patient hypertendu reçoit un traitement à base d'une substance non réabsorbable qui augmente la pression osmotique dans la lumière du tubule rénal. Prédisez l'effet de ce médicament sur le volume urinaire et justifiez votre réponse.",
+      "type": "Approfondissement",
+      "titre": "Calcul du taux de réabsorption hydrique",
+      "enonce": "Un adulte filtre $180\\text{ L/jour}$ d’urine primitive et émet $1{,}8\\text{ L/jour}$ d’urine définitive. Calculer le volume d’eau réabsorbé et le pourcentage de réabsorption.",
       "corrige_etapes": [
-        "1. La présence de la substance non réabsorbable augmente la pression osmotique (et diminue le gradient osmotique) dans le tubule rénal.",
-        "2. L'eau tend à rester dans la lumière tubulaire par appel osmotique, s'opposant à sa réabsorption passive.",
-        "3. Le volume d'urine émis augmente de façon importante (effet diurétique), ce qui contribue à éliminer l'excès d'eau et de sodium et à baisser la pression artérielle."
+        "Volume réabsorbé = $180 - 1{,}8 = 178{,}2\\text{ L/jour}$.",
+        "Pourcentage = $(178{,}2 / 180) \\times 100 = 99{,}0\\,\\%$."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "Type BAC S2 — Maîtrise des connaissances : rein et homéostasie hydrominérale",
+      "enonce": "Partie I — Maîtrise des connaissances (Type BAC S2, 6 points). À l’aide d’un schéma annoté du néphron, expliquer les étapes de formation de l’urine et le contrôle hormonal de l’équilibre en eau et en sodium.",
+      "corrige_etapes": [
+        "Introduction : Définir l’homéostasie et le rôle du néphron.",
+        "I. Formation de l’urine : schéma du néphron + filtration (180 L/j), réabsorption sélective (100 % glucose, 99 % eau/Na+), sécrétion (H+/NH4+).",
+        "II. Régulation hormonale : ADH (osmorécepteurs → post-hypophyse → aquaporines du tube collecteur) et Aldostérone (SRAA → corticosurrénale → réabsorption Na+).",
+        "Conclusion : Le néphron ajuste finement la diurèse pour préserver le milieu intérieur."
+      ],
+      "necessite_schema": true,
+      "description_schema": "Schéma annoté du néphron."
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Type BAC S2 — Exploitation de document : diabète insipide",
+      "enonce": "Partie II — Compétences méthodologiques (Type BAC S2). Un patient urine 9 L/jour d’urine très pâle (glucose = 0 g/L). L’injection d’un analogue de l’ADH ramène la diurèse à 1,5 L/jour. Diagnostiquer et expliquer.",
+      "corrige_etapes": [
+        "Absence de glucose dans les urines → ce n’est pas un diabète sucré.",
+        "La normalisation immédiate par l’ADH prouve qu’il s’agit d’un diabète insipide central (déficit de sécrétion d’ADH par la post-hypophyse, les reins répondant normalement à l’hormone)."
       ],
       "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "Qu'est-ce que l'homéostasie ?",
+      "question": "Quel est le principe fondamental d’une régulation homéostasique ?",
       "options": [
-        "L'augmentation permanente de la température corporelle",
-        "L'état d'équilibre dynamique maintenant la constance du milieu intérieur",
-        "La destruction des globules rouges dans la rate",
-        "Le mécanisme d'élimination exclusive des déchets azotés"
+        "Rétrocontrôle positif",
+        "Rétrocontrôle négatif",
+        "Absence de capteurs",
+        "Élimination totale de l’eau"
       ],
       "correctIndex": 1,
-      "explanation": "L'homéostasie désigne l'ensemble des mécanismes permettant de maintenir la constance des paramètres du milieu intérieur."
+      "explanation": "Le rétrocontrôle négatif corrige toute déviation en sens inverse."
     },
     {
-      "question": "Quel processus se déroule au niveau de la capsule de Bowman ?",
+      "question": "Où se déroule la filtration glomérulaire ?",
       "options": [
-        "La sécrétion active d'ions potassium",
-        "La réabsorption complète du glucose",
-        "La filtration glomérulaire du plasma sanguin",
-        "La synthèse de l'hormone antidiurétique"
+        "Dans la vessie",
+        "Dans le glomérule et la capsule de Bowman",
+        "Dans l’uretère",
+        "Dans le foie"
+      ],
+      "correctIndex": 1,
+      "explanation": "La pression sanguine filtre le plasma à travers le glomérule vers la capsule de Bowman."
+    },
+    {
+      "question": "À partir de quelle glycémie le glucose apparaît-il dans l’urine (seuil rénal) ?",
+      "options": [
+        "0,5 g/L",
+        "1,0 g/L",
+        "Environ 1,8 g/L",
+        "5,0 g/L"
       ],
       "correctIndex": 2,
-      "explanation": "La filtration glomérulaire s'effectue du glomérule vers la capsule de Bowman pour former l'urine primitive."
+      "explanation": "Au-delà de 1,8 g/L, les transporteurs de réabsorption du glucose sont saturés."
     },
     {
-      "question": "Où est synthétisée l'hormone antidiurétique (ADH) ?",
+      "question": "Quelle hormone est libérée par la post-hypophyse en cas de déshydratation ?",
       "options": [
-        "Dans la post-hypophyse",
-        "Dans le cortex surrénal",
-        "Dans l'hypothalamus",
-        "Dans l'appareil juxtaglomérulaire"
+        "Insuline",
+        "ADH (vasopressine)",
+        "Aldostérone",
+        "Testostérone"
       ],
-      "correctIndex": 2,
-      "explanation": "L'ADH est synthétisée par les neurones de l'hypothalamus et stockée dans la neurohypophyse avant d'être libérée."
+      "correctIndex": 1,
+      "explanation": "L’ADH augmente la réabsorption rénale d’eau."
     },
     {
-      "question": "Quel est le rôle principal de l'aldostérone ?",
+      "question": "Quel organe détecte les variations de pression osmotique du plasma ?",
       "options": [
-        "Augmenter la réabsorption des ions sodium et de l'eau",
-        "Détruire les cellules du tube contourné proximal",
-        "Diminuer la pression artérielle en éliminant tout le sodium",
-        "Transformer l'angiotensinogène en angiotensine I"
+        "L’hypothalamus (osmorécepteurs)",
+        "Le cervelet",
+        "Les poumons",
+        "La peau"
       ],
       "correctIndex": 0,
-      "explanation": "L'aldostérone stimule la réabsorption active du $\\text{Na}^+$ et l'excrétion du $\\text{K}^+$, favorisant la rétention d'eau."
+      "explanation": "Les osmorécepteurs hypothalamiques commandent la libération d’ADH et la soif."
     },
     {
-      "question": "Quel est l'effet d'une forte augmentation de l'ADH circulante sur l'urine définitive ?",
+      "question": "Que fait l’aldostérone au niveau du néphron ?",
       "options": [
-        "Un volume urinaire abondant et dilué",
-        "Un volume urinaire réduit et concentré",
-        "Une absence totale d'urine (anurie définitive permanente)",
-        "Une forte augmentation du taux de glucose urinaire"
+        "Réabsorption de glucose",
+        "Réabsorption de Na+ (et excrétion de K+)",
+        "Blocage de la filtration",
+        "Sécrétion d’insuline"
       ],
       "correctIndex": 1,
-      "explanation": "L'ADH augmente la perméabilité à l'eau des tubes collecteurs, ce qui entraîne une réabsorption maximale de l'eau et des urines concentrées."
+      "explanation": "L’aldostérone règle la natrémie et la volémie."
     },
     {
-      "question": "Quel système hormonale est activé en cas de baisse importante de la pression artérielle rénale ?",
+      "question": "Quel est le volume moyen d’urine définitive émis par jour chez un adulte ?",
       "options": [
-        "Le système insuline-glucagon",
-        "Le système sympathique exclusif",
-        "Le système rénine-angiotensine-aldostérone",
-        "L'axe corticotrope surrénalien"
+        "0,1 L",
+        "1 à 1,5 L",
+        "18 L",
+        "180 L"
+      ],
+      "correctIndex": 1,
+      "explanation": "99 % des 180 L filtrés sont réabsorbés."
+    },
+    {
+      "question": "Comment les reins participent-ils à la régulation du pH sanguin ?",
+      "options": [
+        "En éliminant les globules rouges",
+        "Par sécrétion tubulaire d’ions H+ et réabsorption de bicarbonates",
+        "En produisant de l’O2",
+        "En stockant du glycogène"
+      ],
+      "correctIndex": 1,
+      "explanation": "L’excrétion d’ions H+ (et NH4+) corrige l’acidose."
+    },
+    {
+      "question": "Quelle est la caractéristique majeure du diabète insipide ?",
+      "options": [
+        "Urine sucrée",
+        "Polyurie massive d’urine très diluée sans glucose",
+        "Absence totale d’urine",
+        "Excès d’albumine"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le manque d’ADH empêche la réabsorption d’eau dans le tube collecteur."
+    },
+    {
+      "question": "Pourquoi les protéines plasmatiques sont-elles absentes de l’urine primitive ?",
+      "options": [
+        "Elles sont détruites dans le rein",
+        "Leur taille est trop grande pour traverser le filtre glomérulaire",
+        "Elles sont réabsorbées en 1 seconde",
+        "Elles n’existent pas dans le sang"
+      ],
+      "correctIndex": 1,
+      "explanation": "La barrière de filtration glomérulaire bloque cellules et macromolécules."
+    },
+    {
+      "question": "Quel effet a l’alcool sur la sécrétion d’ADH ?",
+      "options": [
+        "Il la stimule fortement",
+        "Il l’inhibe, provoquant une augmentation du volume urinaire et une déshydratation",
+        "Il la transforme en insuline",
+        "Aucun effet"
+      ],
+      "correctIndex": 1,
+      "explanation": "L’alcool inhibe l’ADH (effet diurétique)."
+    },
+    {
+      "question": "Combien de néphrons contient approximativement un seul rein humain ?",
+      "options": [
+        "100",
+        "10 000",
+        "Environ 1 million",
+        "1 milliard"
       ],
       "correctIndex": 2,
-      "explanation": "La baisse de pression artérielle active l'appareil juxtaglomérulaire qui libère la rénine, enclenchant le système RAA."
+      "explanation": "Les deux reins regroupent environ 2 millions de néphrons."
     }
   ],
   "fiche_memo": [
-    "L'homéostasie assure le maintien de la constance du milieu intérieur grâce au principe de rétrocontrôle négatif (feedback négatif).",
-    "Le néphron est l'unité fonctionnelle du rein : il réalise la filtration, la réabsorption et la sécrétion.",
-    "L'urine primitive est le résultat de la filtration non sélective du plasma dans la capsule de Bowman.",
-    "La réabsorption du glucose est totale chez le sujet sain au niveau du tube contourné proximal.",
-    "L'ADH est l'hormone de la rétention d'eau : elle est sécrétée en cas de déshydratation ou d'hyperosmolarité.",
-    "L'aldostérone régule le bilan du sodium en favorisant sa réabsorption active et l'excrétion du potassium."
+    "Homéostasie = maintien constant des paramètres du milieu intérieur par rétrocontrôle négatif (capteur → centre → effecteur).",
+    "Néphron (1 million/rein) : 1. Filtration glomérulaire (180 L/j, sans protéines) → 2. Réabsorption tubulaire (100 % glucose si glycémie < 1,8 g/L, 99 % eau/Na+) → 3. Sécrétion (H+, NH4+) → 1,5 L/j d’urine définitive.",
+    "Régulation de l’eau : ↑ pression osmotique → osmorécepteurs hypothalamiques → post-hypophyse → ADH → aquaporines du tube collecteur → ↑ réabsorption d’eau.",
+    "Régulation du sodium : ↓ Na+ / volémie → SRAA → aldostérone (corticosurrénale) → ↑ réabsorption de Na+.",
+    "Diabète insipide (déficit ADH, urine sans glucose) ≠ Diabète sucré (hyperglycémie + glycosurie)."
   ],
   "lexique": [
     {
       "terme": "Homéostasie",
-      "definition": "Capacité d'un organisme à maintenir l'équilibre et la constance de son milieu intérieur malgré les variations extérieures."
+      "definition": "Maintien dynamique de la constance du milieu intérieur malgré les variations externes."
     },
     {
       "terme": "Néphron",
-      "definition": "Unité structurale et fonctionnelle du rein constituée d'un corpuscule rénal et d'un tubule."
+      "definition": "Unité microscopique du rein élaborant l’urine par filtration, réabsorption et sécrétion."
     },
     {
-      "terme": "Ultrafiltrat",
-      "definition": "Liquide recueilli dans la capsule de Bowman issu de la filtration glomérulaire du plasma sans les protéines."
+      "terme": "Osmorécepteurs",
+      "definition": "Cellules de l’hypothalamus sensibles aux variations de la pression osmotique plasmatique."
     },
     {
-      "terme": "ADH",
-      "definition": "Hormone antidiurétique (vasopressine) qui augmente la réabsorption facultative de l'eau au niveau du tube collecteur."
+      "terme": "Glycosurie",
+      "definition": "Présence anormale de glucose dans les urines lorsque la glycémie dépasse 1,8 g/L."
     },
     {
-      "terme": "Aldostérone",
-      "definition": "Hormone minéralocorticoïde sécrétée par le cortex surrénal favorisant la réabsorption rénale du sodium."
+      "terme": "Diurèse",
+      "definition": "Volume d’urine éliminé par l’organisme en un temps donné (généralement 24 h)."
     },
     {
-      "terme": "Rétrocontrôle négatif",
-      "definition": "Mécanisme régulateur par lequel une variation d'un paramètre déclenche une réponse qui s'oppose à cette variation."
+      "terme": "Diabète insipide",
+      "definition": "Pathologie liée à un déficit en ADH entraînant une émission massive d’urine très diluée sans glucose."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Néphron",
+      "front": "Citer les 3 étapes de formation de l’urine dans le néphron.",
+      "back": "1. Filtration glomérulaire (180 L/j sans protéines). 2. Réabsorption tubulaire (100 % glucose, 99 % eau/Na+). 3. Sécrétion tubulaire (H+, NH4+)."
+    },
+    {
+      "tag": "Eau",
+      "front": "Comment l’organisme réagit-il à une déshydratation ?",
+      "back": "↑ pression osmotique → osmorécepteurs hypothalamiques → libération d’ADH (post-hypophyse) → réabsorption d’eau dans le tube collecteur → urine concentrée + soif."
+    },
+    {
+      "tag": "Sodium",
+      "front": "Quelle hormone règle la réabsorption de Na+ et quelle glande la sécrète ?",
+      "back": "L’aldostérone, sécrétée par la corticosurrénale sous contrôle du système rénine-angiotensine."
+    },
+    {
+      "tag": "Seuil",
+      "front": "Pourquoi n’y a-t-il pas de glucose dans l’urine d’un sujet sain ?",
+      "back": "Parce que 100 % du glucose filtré est réabsorbé dans le tube proximal tant que la glycémie reste inférieure à 1,8 g/L."
+    },
+    {
+      "tag": "Clinique",
+      "front": "Différence entre diabète insipide et diabète sucré ?",
+      "back": "Diabète insipide : déficit en ADH, urine abondante SANS glucose. Diabète sucré : hyperglycémie chronique avec présence de glucose dans l’urine (glycosurie)."
+    },
+    {
+      "tag": "Principe",
+      "front": "Qu’est-ce qu’un rétrocontrôle négatif en physiologie ?",
+      "back": "Un mécanisme autorégulé où toute déviation d’un paramètre déclenche une réponse qui ramène ce paramètre vers sa valeur consigne."
     }
   ],
   "metadata_future": {
     "wolof_pret": false
-  },
-  "partie": "Programme officiel",
-  "resume_court": "Étude approfondie de l'homéostasie, de l'organisation du néphron et des régulations hormonales (ADH et aldostérone) impliquées dans l'équilibre hydro-minéral."
+  }
 }

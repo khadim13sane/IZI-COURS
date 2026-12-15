@@ -3,7 +3,7 @@
   "niveau": "terminale",
   "serie": "S1, S2",
   "matiere": "svt",
-  "partie": "Partie 1 · Relations avec le milieu extérieur et Neurophysiologie",
+  "partie": "Partie I — Relations de l’organisme avec le milieu extérieur",
   "numero_chapitre": 8,
   "titre_chapitre": "Les mouvements involontaires ou réflexes",
   "resume_court": "Définition et caractères des réflexes innés, étude approfondie du réflexe myotatique (rotulien et achilléen : arc monosynaptique, fuseau neuromusculaire, innervation réciproque par interneurone inhibiteur), réflexes de flexion polysynaptiques et réflexes acquis conditionnels (Pavlov et Skinner).",
@@ -23,399 +23,93 @@
   "diagnostic_quiz": [
     {
       "question": "Quel est le stimulus naturel qui déclenche un réflexe myotatique (comme le réflexe rotulien ou achilléen) ?",
-      "choices": [
+      "options": [
         "Une brûlure de la peau",
         "L'étirement brusque du muscle (capté par les fuseaux neuromusculaires)",
         "Un son fort",
         "Une décision volontaire du cortex frontal"
       ],
-      "answerIndex": 1,
+      "correctIndex": 1,
       "explanation": "Le réflexe myotatique est la contraction involontaire d'un muscle en réponse à son propre étirement."
     },
     {
       "question": "Combien de synapses relient directement le neurone sensitif (Ia) au motoneurone (α) du muscle étiré dans le réflexe myotatique ?",
-      "choices": [
+      "options": [
         "Aucune synapse",
         "Une seule synapse (circuit monosynaptique)",
         "Cinq synapses",
         "Dix synapses"
       ],
-      "answerIndex": 1,
+      "correctIndex": 1,
       "explanation": "La fibre sensitive Ia entre par la racine dorsale et forme directement une synapse excitatrice avec le motoneurone α dans la corne ventrale : c'est un réflexe monosynaptique."
     },
     {
       "question": "Dans l'expérience de Pavlov, que devient la salivation du chien si l'on fait sonner la cloche de nombreuses fois SANS jamais donner de viande ensuite ?",
-      "choices": [
+      "options": [
         "Elle devient définitive et héréditaire",
         "Elle diminue progressivement puis disparaît (extinction du réflexe conditionnel)",
         "Elle se transforme en réflexe inné",
         "Elle augmente indéfiniment"
       ],
-      "answerIndex": 1,
+      "correctIndex": 1,
       "explanation": "Un réflexe conditionnel est acquis, individuel et réversible : sans renforcement périodique par le stimulus absolu, il finit par s'éteindre."
     }
   ],
   "sections": [
     {
-      "titre": "1. Caractères généraux des réflexes innés et du réflexe myotatique",
+      "titre": "I. Le réflexe myotatique et l’innervation réciproque",
       "sous_sections": [
         {
-          "numero": "1.1",
-          "titre": "Définition, caractères des réflexes innés et rôle du fuseau neuromusculaire",
-          "explication_complete": [
-            "Un mouvement réflexe inné (ou absolu) est une réponse motrice (ou sécrétoire) involontaire, rapide, prévisible et stéréotypée à un stimulus précis. Il présente quatre caractères fondamentaux : il est inné (présent dès la naissance sans apprentissage), spécifique (commun à tous les individus d'une même espèce), invariable (même stimulus → même réponse) et immuable (ne disparaît pas, tant que l'arc réflexe est intact).",
-            "Parmi les réflexes médullaires, le réflexe myotatique (du grec myos = muscle, tasis = tension) occupe une place centrale en physiologie et au BAC S1/S2 : c'est la contraction réflexe d'un muscle squelettique en réponse à son propre étirement. Il assure en permanence le maintien de la posture debout (lutte contre la gravité) et le tonus musculaire. En médecine, le médecin teste facilement deux réflexes myotatiques au marteau à réflexes : le réflexe rotulien (percussion du tendon rotulien → étirement du quadriceps → extension de la jambe) et le réflexe achilléen (percussion du tendon d'Achille → étirement du triceps sural / mollet → extension du pied).",
-            "Particularité remarquable du réflexe myotatique : le muscle est à la fois le RÉCEPTEUR et l'EFFECTEUR ! En effet, à l'intérieur du muscle strié se trouvent de minuscules récepteurs sensoriels encapsulés disposés en parallèle des fibres musculaires ordinaires : les fuseaux neuromusculaires. Lorsqu'un coup de marteau étire brutalement le muscle, les fuseaux neuromusculaires sont étirés, ce qui augmente immédiatement la fréquence des potentiels d'action émis sur les fibres sensitives myélinisées très rapides (fibres Ia, $80$ à $120\\text{ m/s}$) enroulées autour d'eux."
+          "numero": "A",
+          "titre": "Arc réflexe monosynaptique et coordination des muscles antagonistes",
+          "contenu": [
+            "Le **réflexe myotatique** (rotulien, achilléen) est la contraction involontaire d'un muscle en réponse à son propre étirement, détecté par les **fuseaux neuromusculaires** : le muscle est à la fois récepteur et effecteur. Il assure le maintien automatique de la posture debout et du tonus musculaire.",
+            "Dans la substance grise médullaire, la fibre sensitive rapide **Ia** se bifurque : une branche fait une **synapse excitatrice directe (+)** sur le motoneurone $\\alpha_1$ du muscle étiré (**circuit monosynaptique**, contraction) ; l'autre active un **interneurone inhibiteur (−)** qui libère de la glycine (PPSI) sur le motoneurone $\\alpha_2$ du muscle opposé (**circuit disynaptique**, relâchement). C'est l'**innervation réciproque**."
           ],
-          "formules": [
-            "\\text{Réflexe myotatique} : \\text{Étirement du muscle} \\xrightarrow{\\text{Fuseau neuromusculaire}} \\text{Contraction du MÊME muscle}"
+          "schema_ids": [
+            "schema-reflexe-myotatique"
           ],
-          "tableau": {
-            "titre": "Les deux réflexes myotatiques classiques testés en examen neurologique",
-            "colonnes": ["Réflexe", "Tendon percuté", "Muscle étiré et contracté (agoniste)", "Muscle relâché (antagoniste)", "Centre médullaire"],
-            "lignes": [
-              ["Réflexe rotulien", "Tendon rotulien (sous la rotule)", "Quadriceps (extenseur de la jambe)", "Ischio-jambiers (fléchisseurs)", "Moelle lombaire (L2–L4)"],
-              ["Réflexe achilléen", "Tendon d'Achille (au-dessus du talon)", "Triceps sural / mollet (extenseur du pied)", "Jambier antérieur (fléchisseur du pied)", "Moelle sacrée (S1–S2)"]
-            ]
-          },
-          "methode": {
-            "titre": "Expliquer pourquoi le réflexe myotatique est le plus rapide de tous les réflexes",
-            "etapes": [
-              "Argument 1 : les fibres nerveuses impliquées (sensitives Ia et motrices α) sont des fibres myélinisées de gros calibre conduisant très vite ($80$ à $120\\text{ m/s}$).",
-              "Argument 2 : le circuit excitateur est MONOSYNAPTIQUE (une seule synapse centrale dans la moelle épinière, soit un seul délai synaptique d'environ $0{,}5$ à $1\\text{ ms}$)."
-            ]
-          },
-          "exemple_resolu": {
-            "titre": "Vérification du caractère monosynaptique du réflexe achilléen par le temps de latence",
-            "enonce": "Lors d'un réflexe achilléen chez un homme adulte, la distance aller-retour entre le mollet et la moelle sacrée est de $1{,}8\\text{ m}$ ($0{,}9\\text{ m}$ aller + $0{,}9\\text{ m}$ retour). La vitesse moyenne des fibres Ia et α est de $90\\text{ m/s}$, le délai à la plaque motrice vaut $0{,}5\\text{ ms}$, et le temps total mesuré entre la percussion et le début du potentiel musculaire est de $21{,}3\\text{ ms}$. Combien de synapses centrales sont franchies dans la moelle ?",
-            "etapes": [
-              "Temps de conduction nerveuse aller-retour : $t_{\\text{cond}} = \\frac{1{,}8}{90} = 0{,}020\\text{ s} = 20{,}0\\text{ ms}$.",
-              "Temps restant après soustraction de la plaque motrice : $t_{\\text{central}} = 21{,}3 - 20{,}0 - 0{,}5 = 0{,}8\\text{ ms}$.",
-              "Sachant qu'une synapse chimique introduit un délai d'environ $0{,}7$ à $1{,}0\\text{ ms}$, un délai central de $0{,}8\\text{ ms}$ correspond exactement à UNE SEULE synapse centrale (circuit monosynaptique)."
-            ],
-            "conclusion": "Le calcul chronométrique prouve que le réflexe achilléen est un réflexe monosynaptique."
-          },
-          "attention": {
-            "titre": "Ne pas oublier la synapse neuromusculaire dans le bilan total",
-            "contenu": "Dire que le réflexe myotatique est « monosynaptique » signifie qu'il ne comporte qu'UNE SEULE synapse dans le CENTRE NERVEUX (moelle épinière), en plus de la plaque motrice sur le muscle."
-          }
-        },
-        {
-          "numero": "1.2",
-          "titre": "Circuit nerveux complet du réflexe myotatique et innervation réciproque",
-          "explication_complete": [
-            "Pour que le mouvement réflexe (par exemple l'extension du pied dans le réflexe achilléen ou de la jambe dans le réflexe rotulien) soit fluide et efficace, la contraction du muscle étiré (muscle agoniste, ex. quadriceps) doit obligatoirement s'accompagner du RELÂCHEMENT simultané du muscle opposé (muscle antagoniste, ex. ischio-jambiers). Cette coordination automatique porte le nom d'innervation réciproque (loi de Sherrington).",
-            "Dans la substance grise de la moelle épinière, l'axone du neurone sensitif Ia (issu du fuseau neuromusculaire du muscle étiré, entré par la racine dorsale) se divise en deux branches collatérales :",
-            "1. Voie excitatrice monosynaptique (vers le muscle agoniste) : la première branche fait synapse DIRECTEMENT (synapse excitatrice à glutamate → PPSE) avec le motoneurone α commandant le muscle étiré. Celui-ci envoie un train de PA par la racine ventrale → contraction réflexe du muscle étiré.",
-            "2. Voie inhibitrice disynaptique (vers le muscle antagoniste) : la seconde branche fait synapse excitatrice avec un INTERNEURONE INHIBITEUR situé dans la substance grise médullaire. Cet interneurone libère de la glycine (ou du GABA) sur le motoneurone α du muscle antagoniste → naissance de PPSI (hyperpolarisation) → arrêt des PA vers le muscle antagoniste → relâchement simultané du muscle antagoniste.",
-            "Ce circuit élégant montre que le même message sensitif issu du muscle étiré produit deux effets opposés et coordonnés grâce à l'interposition d'un seul interneurone inhibiteur."
-          ],
-          "formules": [
-            "\\text{Voie agoniste (monosynaptique)} : \\text{Ia} \\xrightarrow{(+)} \\text{Motoneurone } \\alpha_1 \\implies \\text{Contraction}",
-            "\\text{Voie antagoniste (disynaptique)} : \\text{Ia} \\xrightarrow{(+)} \\text{Interneurone inhibiteur} \\xrightarrow{(-)} \\text{Motoneurone } \\alpha_2 \\implies \\text{Relâchement}"
-          ],
-          "tableau": {
-            "titre": "Comparaison des deux branches du circuit d'innervation réciproque",
-            "colonnes": ["Branche du circuit", "Nombre de synapses centrales", "Type de PPS sur le motoneurone", "État du muscle"],
-            "lignes": [
-              ["Vers le muscle étiré (agoniste)", "1 synapse (monosynaptique)", "PPSE (dépolarisation)", "Contraction réflexe"],
-              ["Vers le muscle opposé (antagoniste)", "2 synapses (avec 1 interneurone inhibiteur)", "PPSI (hyperpolarisation)", "Relâchement simultané"]
-            ]
-          },
-          "methode": {
-            "titre": "Réussir le schéma du circuit du réflexe myotatique (très demandé au BAC)",
-            "etapes": [
-              "Dessiner la coupe transversale de la moelle épinière (substance grise en H, racine dorsale avec ganglion spinal, racine ventrale) et les deux muscles antagonistes (ex. triceps sural et jambier antérieur).",
-              "Tracer le neurone sensitif Ia depuis le fuseau neuromusculaire → ganglion spinal → corne dorsale → bifurcation en 2 branches.",
-              "Relier la branche 1 directement (+) au motoneurone α du muscle étiré ; relier la branche 2 (+) à un interneurone inhibiteur qui fait synapse (−) sur le motoneurone α du muscle antagoniste."
-            ]
-          },
-          "exemple_resolu": {
-            "titre": "Analyse d'enregistrements EMG simultanés sur les deux muscles antagonistes",
-            "enonce": "Lors d'une percussion du tendon d'Achille, on enregistre simultanément l'électromyogramme (EMG) du muscle extenseur du pied (triceps sural) et du muscle fléchisseur antagoniste (jambier antérieur) : le triceps sural présente une bouffée intense de PA musculaires à $t = 25\\text{ ms}$, tandis que l'activité électrique de base du jambier antérieur chute à zéro à $t = 26\\text{ ms}$. Expliquer le léger retard ($1\\text{ ms}$) de l'inhibition du jambier antérieur.",
-            "etapes": [
-              "L'activation du triceps sural passe par une voie monosynaptique (1 seule synapse centrale).",
-              "L'inhibition du jambier antérieur nécessite une synapse supplémentaire (celle de l'interneurone inhibiteur dans la substance grise).",
-              "Cette synapse supplémentaire introduit un délai synaptique additionnel d'environ $0{,}7$ à $1\\text{ ms}$, ce qui explique exactement le décalage observé ($26\\text{ ms}$ vs $25\\text{ ms}$)."
-            ],
-            "conclusion": "Le retard de $1\\text{ ms}$ du relâchement de l'antagoniste est la signature expérimentale de la présence de l'interneurone inhibiteur."
-          },
-          "attention": {
-            "titre": "L'interneurone est inhibiteur, PAS le neurone sensitif Ia !",
-            "contenu": "Le neurone sensitif Ia est TOUJOURS excitateur (ses deux branches libèrent du glutamate). C'est l'interneurone intercalé sur la voie antagoniste qui inverse le signe du signal en libérant de la glycine (PPSI)."
-          }
+          "encadres_svt": [
+            {
+              "type": "definition",
+              "titre": "PREUVE CHRONOMÉTRIQUE DU CIRCUIT MONOSYNAPTIQUE",
+              "contenu": "En soustrayant au temps de latence total le temps de conduction aller-retour et le délai de la plaque motrice, le délai central vaut **$0{,}5$ à $1{,}0\\text{ ms}$**, ce qui correspond exactement à **une seule synapse centrale**."
+            }
+          ]
         }
       ]
     },
     {
-      "titre": "2. Diversité des réflexes innés : réflexes polysynaptiques de protection",
+      "titre": "II. Réflexes polysynaptiques de protection",
       "sous_sections": [
         {
-          "numero": "2.1",
-          "titre": "Le réflexe de retrait (flexion) face à un stimulus douloureux",
-          "explication_complete": [
-            "Si vous posez par inadvertance la main sur une marmite brûlante ou le pied nu sur une épine, votre membre se retire brusquement AVANT même que vous n'ayez pleinement pris conscience de la douleur : il s'agit d'un réflexe de flexion (ou réflexe nociceptif de retrait), dont la fonction est de protéger l'organisme contre une agression.",
-            "Contrairement au réflexe myotatique (monosynaptique, récepteur dans le muscle), le réflexe de flexion possède trois caractéristiques propres :",
-            "1. Ses récepteurs sont des nocicepteurs (terminaisons nerveuses libres sensibles à la douleur, à la chaleur intense ou à la piqûre) situés dans la peau.",
-            "2. Son circuit médullaire est POLYSYNAPTIQUE : le neurone sensitif fait synapse dans la corne dorsale avec PLUSIEURS interneurones (excitateurs vers les motoneurones des muscles fléchisseurs du membre agressé, et inhibiteurs vers les muscles extenseurs antagonistes).",
-            "3. Il s'accompagne souvent, au niveau des membres inférieurs, d'un réflexe d'extension croisée : si le pied droit marche sur une épine, des interneurones traversent la commissure grise vers le côté gauche pour contracter les muscles EXTENSEURS de la jambe gauche afin de supporter tout le poids du corps et éviter la chute pendant que la jambe droite se fléchit !"
-          ],
-          "formules": [
-            "\\text{Réflexe de flexion} : \\text{Nocicepteur cutané} \\longrightarrow \\text{Plusieurs interneurones (polysynaptique)} \\longrightarrow \\text{Flexion homolatérale + Extension croisée}"
-          ],
-          "tableau": {
-            "titre": "Comparaison entre réflexe myotatique et réflexe de flexion",
-            "colonnes": ["Critère", "Réflexe myotatique", "Réflexe de flexion (retrait)"],
-            "lignes": [
-              ["Stimulus", "Étirement du muscle", "Stimulus douloureux (piqûre, brûlure)"],
-              ["Récepteur", "Fuseau neuromusculaire (dans le muscle)", "Nocicepteur cutané (dans la peau)"],
-              ["Circuit excitateur", "Monosynaptique (1 synapse centrale)", "Polysynaptique (plusieurs interneurones)"],
-              ["Rôle biologique", "Maintien de la posture et du tonus", "Protection contre les agressions"]
-            ]
-          },
-          "methode": {
-            "titre": "Distinguer réflexe myotatique et réflexe de flexion dans un sujet",
-            "etapes": [
-              "Regarder le récepteur : dans le muscle (fuseau neuromusculaire) → myotatique ; dans la peau (nocicepteur, acide, brûlure) → réflexe de flexion.",
-              "Regarder le nombre de synapses sur la voie activatrice : 1 synapse directe → myotatique ; plusieurs interneurones → flexion."
-            ]
-          },
-          "exemple_resolu": {
-            "titre": "Rôle du réflexe d'extension croisée",
-            "enonce": "Un enfant marchant pieds nus sur la plage de Saly pose le pied droit sur un morceau de verre. Décrire la coordination des muscles des deux jambes commandée par la moelle épinière.",
-            "etapes": [
-              "Côté droit (agressé) : les interneurones excitateurs contractent les fléchisseurs de la jambe droite, tandis que les interneurones inhibiteurs relâchent les extenseurs droits → retrait rapide du pied droit.",
-              "Côté gauche (opposé) : des interneurones traversant la commissure grise contractent les extenseurs de la jambe gauche et relâchent les fléchisseurs gauches → raidissement de la jambe gauche pour maintenir l'équilibre debout."
-            ],
-            "conclusion": "La richesse en interneurones de la substance grise permet des réponses réflexes bilatérales parfaitement coordonnées."
-          },
-          "attention": {
-            "titre": "Douleur consciente = voie parallèle ascendante",
-            "contenu": "Lors d'une brûlure, la moelle déclenche le retrait en ~40 ms, et en parallèle une collatérale du message monte par la substance blanche jusqu'au cortex pariétal (la sensation consciente de douleur arrive légèrement après le début du mouvement)."
-          }
-        },
-        {
-          "numero": "2.2",
-          "titre": "Contrôle encéphalique des réflexes médullaires",
-          "explication_complete": [
-            "Bien que le centre nerveux des réflexes médullaires soit la moelle épinière, ces réflexes ne sont pas isolés du reste du système nerveux chez un individu normal : les centres supérieurs de l'encéphale exercent en permanence un contrôle modulateur (souvent inhibiteur/modérateur) sur les motoneurones médullaires via les voies descendantes.",
-            "Ainsi, un être humain peut parfois freiner volontairement un réflexe de retrait (par exemple retenir un plat très chaud le temps de le poser sur la table au lieu de le lâcher par terre), car le cortex frontal envoie des influx inhibiteurs sur les motoneurones concernés. À l'inverse, si les voies descendantes sont interrompues (lésion haute de la moelle ou AVC ancien), cette inhibition cérébrale disparaît et les réflexes myotatiques deviennent exagérés (hyperréflexie / spasticité)."
-          ],
-          "formules": [
-            "\\text{Motoneurone médullaire} = \\text{Intégration de (Voies réflexes locales + Voies descendantes encéphaliques)}"
-          ],
-          "tableau": {
-            "titre": "Effet de l'intégrité des voies descendantes sur les réflexes médullaires",
-            "colonnes": ["État clinique", "Réflexe myotatique", "Explication"],
-            "lignes": [
-              ["Sujet sain", "Normal et modéré", "Équilibre entre arc réflexe médullaire et freinage encéphalique"],
-              ["Section du nerf sciatique", "Aboli (aréflexie)", "Interruption de l'arc réflexe périphérique"],
-              ["Lésion médullaire haute ancienne", "Exagéré (hyperréflexie)", "Arc réflexe intact mais perte du freinage descendant encéphalique"]
-            ]
-          },
-          "methode": {
-            "titre": "Interpréter l'intérêt clinique du test au marteau à réflexes",
-            "etapes": [
-              "Un réflexe aboli signe une atteinte de l'arc réflexe lui-même (nerf périphérique, racine ou moelle au niveau concerné).",
-              "Un réflexe exagéré signe une atteinte des voies descendantes encéphaliques (au-dessus du centre réflexe)."
-            ]
-          },
-          "exemple_resolu": {
-            "titre": "Retenir un plat brûlant : intégration au niveau du motoneurone",
-            "enonce": "Expliquer en termes de PPSE et PPSI comment un cuisinier réussit à tenir une casserole brûlante pendant 2 secondes sans la lâcher malgré l'activation des nocicepteurs de ses doigts.",
-            "etapes": [
-              "Les nocicepteurs cutanés envoient via la moelle des messages déclenchant normalement le réflexe d'ouverture de la main (PPSE sur les extenseurs des doigts, PPSI sur les fléchisseurs).",
-              "Simultanément, la décision volontaire du cortex moteur envoie par la voie pyramidale descendante de puissants PPSE sur les fléchisseurs des doigts et des PPSI sur les extenseurs.",
-              "Au niveau des motoneurones médullaires, la sommation spatiale penche temporairement en faveur de la commande volontaire : la main reste fermée."
-            ],
-            "conclusion": "Le motoneurone médullaire est la « voie finale commune » qui intègre commandes réflexes et commandes volontaires."
-          },
-          "attention": {
-            "titre": "Le réflexe rotulien reste involontaire même s'il est modulable",
-            "contenu": "Le contrôle encéphalique module l'amplitude des réflexes, mais ne change pas la localisation de leur centre nerveux qui reste la moelle épinière."
-          }
+          "numero": "A",
+          "titre": "Réflexe de flexion (retrait) et extension croisée",
+          "contenu": [
+            "Face à une brûlure ou une piqûre cutanée (nocicepteurs), la moelle épinière déclenche un **réflexe de flexion** protecteur via plusieurs **interneurones** (**réflexe polysynaptique**), accompagné aux membres inférieurs d'un **réflexe d'extension croisée** qui raidit la jambe opposée pour éviter la chute."
+          ]
         }
       ]
     },
     {
-      "titre": "3. Les réflexes acquis ou conditionnels (Pavlov et Skinner)",
+      "titre": "III. Les réflexes acquis ou conditionnels (Pavlov et Skinner)",
       "sous_sections": [
         {
-          "numero": "3.1",
-          "titre": "Le conditionnement classique (répondant) d'Ivan Pavlov",
-          "explication_complete": [
-            "À côté des réflexes innés, les Mammifères (et l'Homme en particulier) sont capables d'acquérir au cours de leur vie de nouveaux réflexes par apprentissage : ce sont les réflexes acquis ou conditionnels, mis en évidence par le physiologiste russe Ivan Pavlov (prix Nobel 1904) grâce à ses célèbres expériences sur la salivation du chien.",
-            "Protocole expérimental de Pavlov en 4 étapes :",
-            "1. Avant conditionnement : la présentation de poudre de viande dans la gueule du chien (stimulus absolu ou inconditionnel, SA) déclenche immédiatement la salivation (réflexe inné ou absolu). À l'inverse, le son d'un métronome ou d'une cloche seul (stimulus neutre, SN) ne provoque aucune salivation (simple réflexe d'orientation).",
-            "2. Phase d'acquisition (conditionnement) : on associe de façon répétée le son de la cloche (SN) suivi immédiatement ($1$ à $2\\text{ secondes}$ après) de la présentation de viande (SA). Cette association est répétée plusieurs dizaines de fois.",
-            "3. Résultat (réflexe conditionnel établi) : le son de la cloche présenté SEUL suffit désormais à déclencher une abondante salivation ! Le stimulus neutre (cloche) est devenu un stimulus conditionnel (SC) et la salivation obtenue est un réflexe conditionnel.",
-            "4. Phase d'extinction : si l'on fait ensuite sonner la cloche de nombreuses fois sans jamais la faire suivre de viande (absence de renforcement), la salivation diminue progressivement puis disparaît complètement. Le réflexe conditionnel est donc temporaire et réversible."
+          "numero": "A",
+          "titre": "Conditionnement répondant (Pavlov) et opérant (Skinner)",
+          "contenu": [
+            "Dans le conditionnement classique de **Pavlov**, l'association répétée d'un **stimulus neutre** (cloche) précédant de peu un **stimulus absolu** (viande) crée une **nouvelle liaison synaptique corticale** : la cloche seule devient **stimulus conditionnel** et déclenche la salivation. Dans le conditionnement opérant de **Skinner**, le sujet agit activement (ex. appuyer sur un levier) pour obtenir une récompense (renforcement positif)."
           ],
-          "formules": [
-            "\\text{Avant} : \\text{SN (cloche)} \\to 0 \\quad ; \\quad \\text{SA (viande)} \\to \\text{Salivation (inné)}",
-            "\\text{Conditionnement} : (\\text{SN} \\text{ suivi de } \\text{SA}) \\times n \\implies \\text{SC (cloche seule)} \\to \\text{Salivation (conditionnel)}"
+          "schema_ids": [
+            "schema-pavlov"
           ],
-          "tableau": {
-            "titre": "Comparaison rigoureuse entre réflexe inné et réflexe acquis (conditionnel)",
-            "colonnes": ["Critère", "Réflexe inné (absolu)", "Réflexe acquis (conditionnel)"],
-            "lignes": [
-              ["Origine", "Héréditaire, présent dès la naissance", "Acquis individuellement par apprentissage"],
-              ["Distribution", "Commun à toute l'espèce", "Propre à chaque individu entraîné"],
-              ["Stabilité", "Immuable, permanent toute la vie", "Temporaire, s'éteint sans renforcement"],
-              ["Centre nerveux principal", "Moelle épinière ou tronc cérébral", "Nécessite l'intégrité du cortex cérébral"],
-              ["Exemples", "Réflexe rotulien, salivation à la viande, retrait à la brûlure", "Salivation à la cloche, freinage au feu rouge, lecture"]
-            ]
-          },
-          "methode": {
-            "titre": "Citer les 4 conditions indispensables à l'établissement d'un réflexe conditionnel de Pavlov",
-            "etapes": [
-              "1. Ordre chronologique strict : le stimulus neutre (SN) doit TOUJOURS précéder le stimulus absolu (SA) (jamais l'inverse).",
-              "2. Répétition suffisante de l'association (SN + SA).",
-              "3. Absence de stimuli parasites perturbateurs et état de vigilance/motivation (chien à jeun).",
-              "4. Intégrité du cortex cérébral (un animal décérébré ne peut plus former de réflexes conditionnels)."
-            ]
-          },
-          "exemple_resolu": {
-            "titre": "Établissement d'une nouvelle liaison nerveuse corticale",
-            "enonce": "Expliquer schématiquement comment, dans le cerveau du chien de Pavlov, le son de la cloche finit par activer la glande salivaire alors qu'aucune connexion directe n'existait au départ entre l'oreille et les glandes salivaires.",
-            "etapes": [
-              "Voie innée initiale : papilles gustatives (viande) → nerf sensitif → centre salivaire du bulbe rachidien → nerf moteur sécrétoire → glande salivaire (et en parallèle projection vers l'aire gustative corticale).",
-              "Voie auditive : oreille (cloche) → nerf auditif → aire auditive du cortex temporal.",
-              "Lors des associations répétées (cloche puis viande), l'activation quasi simultanée de l'aire auditive et de l'aire gustative crée par plasticité synaptique une nouvelle liaison fonctionnelle corticale entre l'aire auditive et le centre gustatif/salivaire. Dès lors, la cloche seule active l'aire auditive → liaison nouvelle → centre salivaire bulbaire → salivation."
-            ],
-            "conclusion": "Le conditionnement repose sur la création de nouvelles connexions synaptiques au niveau du cortex cérébral."
-          },
-          "attention": {
-            "titre": "Si on donne la viande AVANT la cloche, le conditionnement échoue !",
-            "contenu": "L'ordre chronologique est impératif : le stimulus neutre (signal annonciateur) doit obligatoirement PRÉCÉDER de peu le stimulus absolu."
-          }
-        },
-        {
-          "numero": "3.2",
-          "titre": "Conditionnement opérant (Skinner) et importance des réflexes acquis chez l'Homme",
-          "explication_complete": [
-            "En complément du conditionnement répondant de Pavlov (où l'animal est passif face à deux stimuli), le psychologue Burrhus Frederic Skinner a décrit le conditionnement opérant (ou instrumental), où l'animal agit activement sur son environnement.",
-            "Expérience de la boîte de Skinner : un rat affamé est placé dans une cage munie d'un levier. En explorant la cage au hasard, il appuie accidentellement sur le levier, ce qui libère immédiatement une boulette de nourriture (renforcement positif). Très vite, le rat associe l'action « appuyer sur le levier » à la récompense alimentaire et appuie volontairement et fréquemment sur le levier. À l'inverse, si une action entraîne un choc électrique désagréable (renforcement négatif / punition), l'animal apprend à l'éviter.",
-            "Chez l'être humain, les réflexes conditionnels jouent un rôle fondamental dans la vie quotidienne et les apprentissages : la conduite automobile (freiner instantanément au feu rouge), la pratique sportive (gestes techniques du football ou de la lutte sénégalaise), l'apprentissage du langage, de l'écriture et de la lecture libèrent le cortex conscient en automatisant des comportements complexes."
-          ],
-          "formules": [
-            "\\text{Pavlov (répondant)} : \\text{Stimulus} \\to \\text{Réponse passive} \\quad | \\quad \\text{Skinner (opérant)} : \\text{Action active} \\to \\text{Récompense (renforcement)}"
-          ],
-          "tableau": {
-            "titre": "Comparaison entre conditionnement de Pavlov et conditionnement de Skinner",
-            "colonnes": ["Critère", "Conditionnement de Pavlov (répondant)", "Conditionnement de Skinner (opérant)"],
-            "lignes": [
-              ["Rôle du sujet", "Passif (reçoit les stimuli)", "Actif (agit sur son milieu par essais-erreurs)"],
-              ["Mécanisme", "Association de 2 stimuli (SN avant SA)", "Association d'un comportement et de sa conséquence (récompense/punition)"],
-              ["Exemple", "Chien salivant au son de la cloche", "Rat appuyant sur un levier pour obtenir de la nourriture"]
-            ]
-          },
-          "methode": {
-            "titre": "Identifier le type de réflexe dans une situation de la vie courante",
-            "etapes": [
-              "Est-il présent dès la naissance sans apprentissage (clignement des yeux, retrait d'une brûlure, rotulien) ? → Réflexe INNE.",
-              "A-t-il été appris par association de signaux (saliver en voyant un plat de thiéboudienne, freiner au feu rouge) ou par récompense/entraînement ? → Réflexe ACQUIS (conditionnel)."
-            ]
-          },
-          "exemple_resolu": {
-            "titre": "Analyse du freinage d'urgence au feu rouge",
-            "enonce": "Un conducteur expérimenté voit un feu passer au rouge et son pied droit se déplace instantanément sur la pédale de frein sans réflexion consciente. S'agit-il d'un réflexe inné ou acquis ? Justifier et préciser le rôle du cortex cérébral.",
-            "etapes": [
-              "Personne ne naît en sachant qu'une lumière rouge signifie « freiner » : ce comportement a été appris à l'auto-école par répétition et renforcement → c'est un réflexe ACQUIS (conditionnel).",
-              "Il repose sur une liaison corticale nouvelle établie entre l'aire visuelle (lobe occipital) et l'aire motrice (lobe frontal), automatisée par l'entraînement."
-            ],
-            "conclusion": "La conduite automobile repose sur de nombreux réflexes conditionnels acquis qui réduisent considérablement le temps de réaction."
-          },
-          "attention": {
-            "titre": "Le conditionnement n'est pas transmis génétiquement",
-            "contenu": "Les chiots d'un chien conditionné par Pavlov ne naissent PAS conditionnés au son de la cloche : un réflexe conditionnel est strictement individuel et non héréditaire."
-          }
-        }
-      ]
-    },
-    {
-      "titre": "4. Synthèse et méthodologie des sujets de réflexes au BAC",
-      "sous_sections": [
-        {
-          "numero": "4.1",
-          "titre": "Exploitation des tracés électromyographiques et chronométrie réflexe",
-          "explication_complete": [
-            "Au BAC S1/S2, l'étude du réflexe myotatique s'appuie fréquemment sur l'analyse quantitative de la latence du réflexe et de l'électromyogramme (EMG). Pour démontrer qu'un réflexe est monosynaptique, on procède toujours en 3 temps : (1) mesurer la distance totale $D = d_{\\text{aller}} + d_{\\text{retour}}$ entre le muscle et la moelle ; (2) calculer le temps de conduction pure $t_{\\text{cond}} = D / v$ ; (3) calculer le délai central $t_{\\text{central}} = t_{\\text{total}} - t_{\\text{cond}} - t_{\\text{plaque motrice}}$.",
-            "Si $t_{\\text{central}} \\approx 0{,}5$ à $1{,}0\\text{ ms}$, cela prouve qu'il n'y a qu'une SEULE synapse centrale (monosynaptique). Si $t_{\\text{central}} \\approx 2$ à $5\\text{ ms}$, cela prouve l'existence de PLUSIEURS synapses centrales en série (réflexe polysynaptique avec interneurones)."
-          ],
-          "formules": [
-            "t_{\\text{central}} = t_{\\text{total}} - \\frac{d_{\\text{aller}}}{v_{\\text{sens}}} - \\frac{d_{\\text{retour}}}{v_{\\text{mot}}} - t_{\\text{NM}} \\implies n_{\\text{synapses}} \\approx \\frac{t_{\\text{central}}}{0{,}7\\text{ ms}}"
-          ],
-          "tableau": {
-            "titre": "Interprétation du délai central dans un exercice de chronométrie",
-            "colonnes": ["Délai central calculé", "Nombre estimé de synapses centrales", "Type de réflexe"],
-            "lignes": [
-              ["0,5 à 1,0 ms", "1 synapse", "Monosynaptique (réflexe myotatique agoniste)"],
-              ["1,4 à 2,0 ms", "2 synapses", "Disynaptique (inhibition de l'antagoniste)"],
-              ["> 2,5 ms", "3 synapses ou plus", "Polysynaptique (réflexe de flexion / retrait)"]
-            ]
-          },
-          "methode": {
-            "titre": "Ne rien oublier dans un calcul de délai réflexe",
-            "etapes": [
-              "Vérifier si la distance donnée est la distance SIMPLE (muscle → moelle) ou ALLER-RETOUR (muscle → moelle → muscle) !",
-              "Vérifier si les vitesses aller ($v_{\\text{sens}}$) et retour ($v_{\\text{mot}}$) sont identiques ou différentes.",
-              "Soustraire le délai de la plaque motrice (et du récepteur) s'ils sont fournis dans l'énoncé avant de conclure sur le nombre de synapses centrales."
-            ]
-          },
-          "exemple_resolu": {
-            "titre": "Calcul de latence d'un réflexe rotulien",
-            "enonce": "La distance entre le quadriceps et la moelle lombaire est de $0{,}60\\text{ m}$. Les fibres sensitives Ia conduisent à $100\\text{ m/s}$ et les fibres motrices α à $75\\text{ m/s}$. Le délai de chaque synapse (centrale ou neuromusculaire) est de $0{,}8\\text{ ms}$. Calculer le temps de latence théorique du réflexe rotulien.",
-            "etapes": [
-              "Temps aller (sensitif) : $t_1 = \\frac{0{,}60}{100} = 0{,}0060\\text{ s} = 6{,}0\\text{ ms}$.",
-              "Temps retour (moteur) : $t_2 = \\frac{0{,}60}{75} = 0{,}0080\\text{ s} = 8{,}0\\text{ ms}$.",
-              "Délais synaptiques (1 synapse centrale + 1 synapse neuromusculaire = 2 synapses) : $t_{\\text{syn}} = 2 \\times 0{,}8 = 1{,}6\\text{ ms}$.",
-              "Temps total : $t_{\\text{total}} = 6{,}0 + 8{,}0 + 1{,}6 = 15{,}6\\text{ ms}$."
-            ],
-            "conclusion": "La contraction réflexe du quadriceps débute environ $15{,}6\\text{ ms}$ après la percussion du tendon rotulien."
-          },
-          "attention": {
-            "titre": "Attention à la distance simple vs aller-retour !",
-            "contenu": "C'est l'erreur de calcul n°1 au BAC : si l'énoncé dit « la distance entre le muscle et la moelle est de $0{,}8\\text{ m}$ », le trajet total du message nerveux (aller + retour) est bien de $2 \\times 0{,}8 = 1{,}6\\text{ m}$."
-          }
-        },
-        {
-          "numero": "4.2",
-          "titre": "Rôle des réflexes myotatiques dans le maintien de la posture debout",
-          "explication_complete": [
-            "La station debout chez l'Homme est un équilibre instable soumis en permanence à la pesanteur qui tend à faire fléchir les genoux, les chevilles et le dos. Le maintien automatique de cette posture ne demande aucun effort volontaire conscient grâce au jeu permanent des réflexes myotatiques des muscles extenseurs (dits muscles antigravitaires : triceps sural, quadriceps, muscles fessiers et dorsaux).",
-            "Dès que le corps oscille légèrement vers l'avant, le triceps sural (mollet) est légèrement étiré ; ses fuseaux neuromusculaires augmentent leur fréquence de PA → contraction réflexe immédiate du mollet + relâchement du jambier antérieur → le corps est ramené à la verticale. Ce mécanisme constitue une véritable boucle de rétroaction négative (régulation automatique de la longueur musculaire)."
-          ],
-          "formules": [
-            "\\text{Oscillation (gravité)} \\implies \\text{Étirement du muscle antigravitaire} \\implies \\text{Réflexe myotatique} \\implies \\text{Correction posturale}"
-          ],
-          "tableau": {
-            "titre": "Rôle du réflexe myotatique comme boucle de régulation posturale",
-            "colonnes": ["Perturbation", "Détecteur", "Centre intégrateur", "Effecteur et correction"],
-            "lignes": [
-              ["Fléchissement du genou sous le poids du corps", "Fuseaux neuromusculaires du quadriceps", "Moelle lombaire (L2–L4)", "Contraction du quadriceps + relâchement ischio-jambiers → redressement"]
-            ]
-          },
-          "methode": {
-            "titre": "Conclure un sujet sur le réflexe myotatique par son intérêt fonctionnel",
-            "etapes": [
-              "Rappeler que le test au marteau à réflexes n'est qu'une mise en évidence médicale pratique.",
-              "Souligner sa vraie fonction quotidienne : maintien permanent du tonus musculaire et de la station debout contre la gravité sans mobiliser la conscience."
-            ]
-          },
-          "exemple_resolu": {
-            "titre": "Pourquoi s'effondre-t-on en cas de syncope (perte de connaissance) ?",
-            "enonce": "Lors d'un malaise vagal, la personne perd brutalement son tonus musculaire et s'effondre. Quel rôle joue le contrôle encéphalique sur le tonus postural ?",
-            "etapes": [
-              "Les réflexes myotatiques médullaires sont en permanence ajustés et entretenus par des influx toniques descendants issus du tronc cérébral (formation réticulée, noyaux vestibulaires).",
-              "Lors d'une syncope (hypoperfusion cérébrale transitoire), ces commandes toniques cessent brutalement : le tonus antigravitaire chute et le corps s'effondre."
-            ],
-            "conclusion": "La posture debout résulte de la synergie entre les arcs réflexes myotatiques médullaires et le contrôle tonique de l'encéphale."
-          },
-          "attention": {
-            "titre": "Le tonus musculaire existe même au repos apparent",
-            "contenu": "Même immobile debout, nos muscles antigravitaires maintiennent un léger état de contraction permanente (le tonus musculaire) entretenu par l'activité continue des fuseaux neuromusculaires."
-          }
+          "encadres_svt": [
+            {
+              "type": "attention",
+              "titre": "RÉFLEXE INNÉ vs RÉFLEXE CONDITIONNEL",
+              "contenu": "Un réflexe inné est héréditaire, commun à l'espèce, permanent et sous-cortical. Un réflexe conditionnel est **acquis, individuel, non héréditaire, exige le cortex cérébral** et **s'éteint** sans renforcement périodique."
+            }
+          ]
         }
       ]
     }
@@ -499,134 +193,134 @@
   "quiz": [
     {
       "question": "Quel est le récepteur sensoriel du réflexe myotatique ?",
-      "choices": [
+      "options": [
         "Le corpuscule de Pacini de la peau",
         "Le fuseau neuromusculaire situé dans le muscle lui-même",
         "La rétine de l'œil",
         "La cochlée de l'oreille"
       ],
-      "answerIndex": 1,
+      "correctIndex": 1,
       "explanation": "Les fuseaux neuromusculaires détectent l'étirement du muscle et génèrent les PA sur les fibres sensitives Ia."
     },
     {
       "question": "Lors du réflexe rotulien, quel muscle est l'agoniste (qui se contracte) ?",
-      "choices": [
+      "options": [
         "Le biceps brachial",
         "Le quadriceps (extenseur de la jambe)",
         "Les ischio-jambiers",
         "Le jambier antérieur"
       ],
-      "answerIndex": 1,
+      "correctIndex": 1,
       "explanation": "La percussion du tendon rotulien étire le quadriceps, qui se contracte par réflexe et provoque l'extension de la jambe."
     },
     {
       "question": "Quel élément nerveux permet le relâchement simultané du muscle antagoniste lors d'un réflexe myotatique ?",
-      "choices": [
+      "options": [
         "Un interneurone inhibiteur dans la substance grise médullaire",
         "La gaine de myéline",
         "Le corps calleux",
         "Le ganglion spinal"
       ],
-      "answerIndex": 0,
+      "correctIndex": 0,
       "explanation": "Une collatérale de la fibre Ia active un interneurone inhibiteur qui génère un PPSI sur le motoneurone du muscle antagoniste."
     },
     {
       "question": "Comment qualifie-t-on la coordination simultanée contraction de l'agoniste / relâchement de l'antagoniste ?",
-      "choices": [
+      "options": [
         "L'innervation réciproque",
         "La conduction saltatoire",
         "La dégénérescence wallérienne",
         "L'accommodation"
       ],
-      "answerIndex": 0,
+      "correctIndex": 0,
       "explanation": "C'est le principe d'innervation réciproque (loi de Sherrington)."
     },
     {
       "question": "Quelle est la principale différence entre un réflexe myotatique et un réflexe de flexion (retrait) ?",
-      "choices": [
+      "options": [
         "Le réflexe myotatique est volontaire",
         "Le réflexe myotatique est monosynaptique (posture) alors que le réflexe de flexion est polysynaptique (protection)",
         "Le réflexe de flexion n'utilise pas la moelle épinière",
         "Le réflexe myotatique est acquis par apprentissage"
       ],
-      "answerIndex": 1,
+      "correctIndex": 1,
       "explanation": "Le réflexe myotatique ne compte qu'une synapse centrale excitatrice ; le réflexe de flexion fait intervenir plusieurs interneurones."
     },
     {
       "question": "Dans un réflexe d'extension croisée (marche sur une épine du pied droit), que fait la jambe gauche ?",
-      "choices": [
+      "options": [
         "Elle se fléchit aussi",
         "Elle s'étend (contraction des extenseurs) pour supporter le poids du corps",
         "Elle se paralyse",
         "Elle ne fait rien"
       ],
-      "answerIndex": 1,
+      "correctIndex": 1,
       "explanation": "Des interneurones traversent la commissure grise pour activer les extenseurs de la jambe opposée et maintenir l'équilibre."
     },
     {
       "question": "Lequel des caractères suivants s'applique à un réflexe INNE (absolu) ?",
-      "choices": [
+      "options": [
         "Individuel et temporaire",
         "Héréditaire, commun à toute l'espèce et immuable",
         "Disparaît sans renforcement",
         "Nécessite un apprentissage"
       ],
-      "answerIndex": 1,
+      "correctIndex": 1,
       "explanation": "Un réflexe inné est inscrit dans le patrimoine génétique, présent dès la naissance et stable toute la vie."
     },
     {
       "question": "Dans l'expérience de Pavlov, quel est le rôle initial du son de la cloche avant le conditionnement ?",
-      "choices": [
+      "options": [
         "Stimulus absolu",
         "Stimulus neutre",
         "Réflexe inné",
         "Effecteur"
       ],
-      "answerIndex": 1,
+      "correctIndex": 1,
       "explanation": "Avant association avec la viande, le son de la cloche ne déclenche aucune salivation : c'est un stimulus neutre."
     },
     {
       "question": "Quel ordre chronologique est indispensable pour réussir le conditionnement de Pavlov ?",
-      "choices": [
+      "options": [
         "Stimulus absolu (viande) AVANT stimulus neutre (cloche)",
         "Stimulus neutre (cloche) juste AVANT stimulus absolu (viande)",
         "Cloche le matin et viande le soir",
         "L'ordre n'a aucune importance"
       ],
-      "answerIndex": 1,
+      "correctIndex": 1,
       "explanation": "Le stimulus neutre doit toujours annoncer (précéder de 1 à 2 s) le stimulus absolu."
     },
     {
       "question": "Quelle structure nerveuse est indispensable à l'établissement d'un réflexe conditionnel ?",
-      "choices": [
+      "options": [
         "Uniquement la moelle épinière",
         "Le cortex cérébral (création de nouvelles liaisons synaptiques)",
         "Le ganglion spinal seul",
         "Le cervelet seul"
       ],
-      "answerIndex": 1,
+      "correctIndex": 1,
       "explanation": "Les réflexes conditionnels exigent l'intégrité du cortex cérébral."
     },
     {
       "question": "Quelle différence distingue le conditionnement de Skinner (opérant) de celui de Pavlov (répondant) ?",
-      "choices": [
+      "options": [
         "Chez Skinner, l'animal agit activement sur son milieu (ex. appuie sur un levier) pour obtenir une récompense",
         "Chez Skinner, l'animal est endormi",
         "Chez Pavlov, le réflexe est héréditaire",
         "Il n'y a aucune différence"
       ],
-      "answerIndex": 0,
+      "correctIndex": 0,
       "explanation": "Le conditionnement opérant associe un comportement actif du sujet à sa conséquence (renforcement positif ou négatif)."
     },
     {
       "question": "Lors d'un réflexe myotatique, le délai central mesuré est de 0,8 ms. Que prouve cette valeur ?",
-      "choices": [
+      "options": [
         "Qu'il n'y a aucune synapse",
         "Que le circuit excitateur est monosynaptique (1 seule synapse centrale)",
         "Qu'il y a 10 interneurones",
         "Que le nerf est amyélinique"
       ],
-      "answerIndex": 1,
+      "correctIndex": 1,
       "explanation": "Un délai synaptique valant environ $0{,}7$–$1\\text{ ms}$, un délai central de $0{,}8\\text{ ms}$ prouve l'existence d'une unique synapse centrale."
     }
   ],
@@ -698,5 +392,92 @@
   ],
   "metadata_future": {
     "wolof_pret": false
-  }
+  },
+  "template": "svt_manuel",
+  "accroche": "Tenir debout sans y penser, retirer instantanément sa main d'une marmite brûlante ou freiner au feu rouge : nos comportements reposent en grande partie sur des réflexes innés et des réflexes acquis, dont le modèle de référence au BAC est le réflexe myotatique.",
+  "introduction": [
+    "Un **réflexe inné** est une réponse involontaire, rapide et stéréotypée à un stimulus précis, commandée par la moelle épinière ou le tronc cérébral grâce aux cinq maillons de l'**arc réflexe**. Parmi eux, le **réflexe myotatique** (rotulien ou achilléen) maintient notre posture debout contre la gravité.",
+    "À côté de ces réflexes héréditaires, les Mammifères acquièrent par apprentissage des **réflexes conditionnels** (mis en évidence par **Pavlov** et **Skinner**) qui exigent l'intégrité du cortex cérébral."
+  ],
+  "problematique": "Comment le circuit du réflexe myotatique assure-t-il l'innervation réciproque de deux muscles antagonistes, et comment s'établissent les réflexes conditionnels ?",
+  "schemas": [
+    {
+      "id": "schema-reflexe-myotatique",
+      "titre": "Circuit complet du réflexe myotatique et innervation réciproque",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 750 285\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Circuit du réflexe myotatique avec innervation réciproque\">\n  <rect x=\"0\" y=\"0\" width=\"750\" height=\"285\" fill=\"#ffffff\"/>\n  <!-- Moelle épinière à droite -->\n  <rect x=\"470\" y=\"34\" width=\"236\" height=\"218\" rx=\"34\" fill=\"#f8fafc\" stroke=\"#64748b\" stroke-width=\"2\"/>\n  <path d=\"M 556 64 L 580 64 L 586 124 L 614 124 L 620 64 L 644 64 L 634 140 L 656 188 L 622 214 L 606 164 L 594 164 L 578 214 L 544 188 L 566 140 Z\" fill=\"#d8b4be\" stroke=\"#8c5464\" stroke-width=\"1.6\"/>\n  <text x=\"588\" y=\"268\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#475569\">Moelle épinière (substance grise)</text>\n\n  <!-- Muscle agoniste (haut gauche) + Fuseau neuromusculaire (1) -->\n  <ellipse cx=\"140\" cy=\"84\" rx=\"92\" ry=\"34\" fill=\"#f6c9d2\" stroke=\"#b83b2a\" stroke-width=\"2\"/>\n  <ellipse cx=\"140\" cy=\"84\" rx=\"34\" ry=\"11\" fill=\"#ffffff\" stroke=\"#1e3a6e\" stroke-width=\"1.6\"/>\n  <text x=\"140\" y=\"136\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#b83b2a\" class=\"svt-label-text\">Muscle étiré (agoniste → contraction)</text>\n\n  <!-- Muscle antagoniste (bas gauche) -->\n  <ellipse cx=\"140\" cy=\"212\" rx=\"92\" ry=\"30\" fill=\"#edf2f8\" stroke=\"#64748b\" stroke-width=\"2\"/>\n  <text x=\"140\" y=\"260\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#475569\" class=\"svt-label-text\">Muscle antagoniste (→ relâchement)</text>\n\n  <!-- Neurone sensitif Ia (bleu) + Ganglion spinal (2) -->\n  <path d=\"M 174 84 L 368 84 L 568 84 L 568 176\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"2.6\"/>\n  <ellipse cx=\"368\" cy=\"84\" rx=\"22\" ry=\"13\" fill=\"#dbeafe\" stroke=\"#1d4ed8\" stroke-width=\"1.6\"/>\n  <circle cx=\"368\" cy=\"84\" r=\"4.5\" fill=\"#1d4ed8\"/>\n  <!-- Collatérale vers interneurone inhibiteur (4) -->\n  <path d=\"M 568 118 L 610 138\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"2.2\"/>\n  <circle cx=\"614\" cy=\"142\" r=\"7\" fill=\"#b83b2a\"/>\n  <path d=\"M 614 149 L 622 192\" fill=\"none\" stroke=\"#b83b2a\" stroke-width=\"2.2\"/>\n  <!-- Signes (+) et (-) -->\n  <text x=\"556\" y=\"176\" font-family=\"system-ui, sans-serif\" font-size=\"14\" font-weight=\"800\" fill=\"#0f766e\">+</text>\n  <text x=\"630\" y=\"186\" font-family=\"system-ui, sans-serif\" font-size=\"16\" font-weight=\"800\" fill=\"#b83b2a\">−</text>\n\n  <!-- Motoneurone α1 (agoniste, vert) -->\n  <circle cx=\"566\" cy=\"186\" r=\"6\" fill=\"#0f766e\"/>\n  <path d=\"M 560 186 L 348 158 L 222 96\" fill=\"none\" stroke=\"#0f766e\" stroke-width=\"2.6\"/>\n  <!-- Motoneurone α2 (antagoniste, gris-rouge) -->\n  <circle cx=\"622\" cy=\"198\" r=\"6\" fill=\"#64748b\"/>\n  <path d=\"M 616 198 L 232 212\" fill=\"none\" stroke=\"#64748b\" stroke-width=\"2.4\" stroke-dasharray=\"6 3\"/>\n\n  <!-- Pastilles 1 à 5 -->\n  <g font-family=\"system-ui, sans-serif\" font-size=\"11\" fill=\"#1e293b\">\n    <circle cx=\"140\" cy=\"30\" r=\"9.5\" fill=\"#ffffff\" stroke=\"#1e3a6e\" stroke-width=\"1.4\"/>\n    <text x=\"140\" y=\"34\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1e3a6e\">1</text>\n    <line x1=\"140\" y1=\"40\" x2=\"140\" y2=\"73\" stroke=\"#475569\" stroke-width=\"1\"/>\n    <text x=\"154\" y=\"34\" class=\"svt-label-text\">Fuseau neuromusculaire</text>\n\n    <circle cx=\"368\" cy=\"46\" r=\"9.5\" fill=\"#ffffff\" stroke=\"#1e3a6e\" stroke-width=\"1.4\"/>\n    <text x=\"368\" y=\"50\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1e3a6e\">2</text>\n    <text x=\"382\" y=\"50\" class=\"svt-label-text\">Fibre Ia &amp; ganglion spinal</text>\n\n    <circle cx=\"510\" cy=\"186\" r=\"9.5\" fill=\"#ffffff\" stroke=\"#0f766e\" stroke-width=\"1.4\"/>\n    <text x=\"510\" y=\"190\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#0f766e\">3</text>\n\n    <circle cx=\"654\" cy=\"138\" r=\"9.5\" fill=\"#ffffff\" stroke=\"#b83b2a\" stroke-width=\"1.4\"/>\n    <text x=\"654\" y=\"142\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#b83b2a\">4</text>\n\n    <circle cx=\"386\" cy=\"226\" r=\"9.5\" fill=\"#ffffff\" stroke=\"#1e3a6e\" stroke-width=\"1.4\"/>\n    <text x=\"386\" y=\"230\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1e3a6e\">5</text>\n  </g>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "fuseau neuromusculaire (récepteur d’étirement dans le muscle)"
+        },
+        {
+          "num": 2,
+          "label": "neurone sensitif Ia (corps cellulaire dans le ganglion spinal)"
+        },
+        {
+          "num": 3,
+          "label": "synapse excitatrice directe (+) sur le motoneurone α1 (monosynaptique)"
+        },
+        {
+          "num": 4,
+          "label": "interneurone inhibiteur (−) dans la substance grise"
+        },
+        {
+          "num": 5,
+          "label": "motoneurone α2 inhibé (PPSI) → relâchement du muscle antagoniste"
+        }
+      ]
+    },
+    {
+      "id": "schema-pavlov",
+      "titre": "Établissement d’un réflexe conditionnel de salivation (Pavlov)",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 740 175\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Étapes du conditionnement de Pavlov\">\n  <rect x=\"0\" y=\"0\" width=\"740\" height=\"175\" fill=\"#ffffff\"/>\n  <g font-family=\"system-ui, sans-serif\" font-size=\"11.5\">\n    <!-- Étape 1 -->\n    <rect x=\"20\" y=\"22\" width=\"214\" height=\"130\" rx=\"8\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.5\"/>\n    <text x=\"127\" y=\"44\" text-anchor=\"middle\" font-weight=\"800\" fill=\"#1e3a6e\">1. AVANT CONDITIONNEMENT</text>\n    <text x=\"127\" y=\"76\" text-anchor=\"middle\" fill=\"#334155\">Cloche (SN) → Pas de salive</text>\n    <text x=\"127\" y=\"108\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#0f766e\">Viande (SA) → Salivation (inné)</text>\n    <!-- Flèche -->\n    <line x1=\"238\" y1=\"88\" x2=\"262\" y2=\"88\" stroke=\"#b07c22\" stroke-width=\"2.2\"/>\n    <polygon points=\"260,83 270,88 260,93\" fill=\"#b07c22\"/>\n    <!-- Étape 2 -->\n    <rect x=\"272\" y=\"22\" width=\"204\" height=\"130\" rx=\"8\" fill=\"#f9f4e7\" stroke=\"#b07c22\" stroke-width=\"1.5\"/>\n    <text x=\"374\" y=\"44\" text-anchor=\"middle\" font-weight=\"800\" fill=\"#9a6b19\">2. ACQUISITION (× n fois)</text>\n    <text x=\"374\" y=\"78\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1e293b\">Cloche (SN) AVANT Viande (SA)</text>\n    <text x=\"374\" y=\"108\" text-anchor=\"middle\" fill=\"#475569\" class=\"svt-label-text\">Nouvelle liaison corticale</text>\n    <text x=\"374\" y=\"132\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#0f766e\">→ Salivation</text>\n    <!-- Flèche -->\n    <line x1=\"480\" y1=\"88\" x2=\"504\" y2=\"88\" stroke=\"#b07c22\" stroke-width=\"2.2\"/>\n    <polygon points=\"502,83 512,88 502,93\" fill=\"#b07c22\"/>\n    <!-- Étape 3 -->\n    <rect x=\"514\" y=\"22\" width=\"206\" height=\"130\" rx=\"8\" fill=\"#edf2f8\" stroke=\"#1e3a6e\" stroke-width=\"1.5\"/>\n    <text x=\"617\" y=\"44\" text-anchor=\"middle\" font-weight=\"800\" fill=\"#1e3a6e\">3. RÉFLEXE CONDITIONNEL</text>\n    <text x=\"617\" y=\"82\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#b83b2a\">Cloche seule (SC)</text>\n    <text x=\"617\" y=\"110\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#0f766e\">→ Salivation acquise</text>\n    <text x=\"617\" y=\"134\" text-anchor=\"middle\" font-size=\"10.5\" fill=\"#64748b\" class=\"svt-label-text\">(s’éteint sans renforcement)</text>\n  </g>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "avant conditionnement : stimulus neutre (SN) inefficace, stimulus absolu (SA) déclenche le réflexe inné"
+        },
+        {
+          "num": 2,
+          "label": "acquisition par associations répétées (SN juste avant SA) créant une liaison corticale"
+        },
+        {
+          "num": 3,
+          "label": "réflexe conditionnel acquis (temporaire, s’éteint sans renforcement)"
+        }
+      ]
+    }
+  ],
+  "conclusion": [
+    "Qu'ils soient innés (posture et protection) ou acquis (apprentissages quotidiens), les réflexes libèrent la conscience et garantissent la rapidité de nos adaptations au milieu.",
+    "La Leçon 9 complète l'étude de la motricité en analysant les **mouvements volontaires** commandés par le cortex frontal."
+  ],
+  "vocabulaire": [
+    {
+      "mot": "Réflexe myotatique",
+      "sens": "contraction involontaire d’un muscle en réponse à son propre étirement (posture)"
+    },
+    {
+      "mot": "Fuseau neuromusculaire",
+      "sens": "récepteur sensoriel logé dans le muscle, sensible à l’étirement"
+    },
+    {
+      "mot": "Innervation réciproque",
+      "sens": "contraction de l’agoniste couplée au relâchement simultané de l’antagoniste via un interneurone inhibiteur"
+    },
+    {
+      "mot": "Réflexe polysynaptique",
+      "sens": "réflexe (ex. retrait à la douleur) impliquant plusieurs interneurones en série"
+    },
+    {
+      "mot": "Réflexe conditionnel",
+      "sens": "réflexe acquis par apprentissage (Pavlov), individuel, cortical et réversible"
+    },
+    {
+      "mot": "Extinction",
+      "sens": "disparition progressive d’un réflexe conditionnel en l’absence de renforcement"
+    }
+  ]
 }

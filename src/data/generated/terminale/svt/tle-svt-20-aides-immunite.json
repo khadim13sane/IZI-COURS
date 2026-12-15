@@ -1,267 +1,423 @@
 {
   "id": "tle-svt-20-aides-immunite",
+  "template": "svt_manuel",
   "niveau": "terminale",
   "serie": "L2, S1, S2",
   "matiere": "svt",
+  "partie": "Partie III — Immunologie",
   "numero_chapitre": 20,
   "titre_chapitre": "Aides à la réponse immunitaire",
+  "resume_court": "Moyens préventifs et curatifs d'aide à l'immunité : asepsie, antisepsie, antibiothérapie (antibiogramme et lutte contre l'antibiorésistance), comparaison rigoureuse entre vaccination (immunité active durable) et sérothérapie (immunité passive immédiate), et enjeux du Programme Élargi de Vaccination (PEV) au Sénégal.",
+  "accroche": "Grâce à la découverte de l'asepsie, des vaccins (Pasteur) et des antibiotiques (Fleming), l'espérance de vie humaine a doublé en un siècle. Savoir distinguer prévention et traitement — et comprendre comment chaque outil complète nos défenses naturelles — est essentiel tant au BAC qu'en santé publique.",
   "duree_heures": 4,
   "objectifs_pedagogiques": [
-    "Distinguer asepsie, antisepsie et antibiothérapie",
-    "Comparer vaccination et sérothérapie selon leurs modes d'action et cinétiques",
-    "Expliquer l'intérêt des rappels vaccinaux et de la couverture vaccinale dans la santé publique au Sénégal"
+    "Distinguer clairement asepsie (préventive), antisepsie (locale) et antibiothérapie (curative contre les bactéries uniquement).",
+    "Comparer vaccination (immunité active, préventive, lente mais durable) et sérothérapie (immunité passive, curative, immédiate mais brève).",
+    "Expliquer l’intérêt des rappels vaccinaux, de la sérovaccination et de la couverture vaccinale (PEV au Sénégal)."
   ],
   "prerequis": [
-    "Notions de base sur la réponse immunitaire spécifique et non spécifique",
-    "Rôle des lymphocytes B et T, production d'anticorps",
-    "Mémoire immunitaire"
+    "Mémoire immunitaire : réponse primaire vs réponse secondaire (Leçon 18)."
+  ],
+  "introduction": [
+    "Même lorsque le système immunitaire fonctionne normalement, certains agents infectieux très virulents (tétanos, méningite, rougeole, diphtérie) peuvent submerger nos défenses avant que la réponse adaptative primaire n'ait le temps d'agir.",
+    "La médecine moderne dispose alors de deux grands types d'**aides à l'immunité** : des moyens non spécifiques (**asepsie**, **antisepsie**, **antibiotiques**) et des moyens spécifiques (**vaccination** et **sérothérapie**)."
+  ],
+  "problematique": "Comment l'asepsie, les antibiotiques, la sérothérapie et la vaccination renforcent-ils ou complètent-ils efficacement nos défenses immunitaires ?",
+  "schemas": [
+    {
+      "id": "schema-vaccin-vs-serum",
+      "titre": "Cinétique comparée des anticorps : sérothérapie vs vaccination (avec rappels)",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 740 235\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Cinétique des anticorps en sérothérapie et en vaccination\">\n  <rect x=\"0\" y=\"0\" width=\"740\" height=\"235\" fill=\"#ffffff\"/>\n  <!-- Axes -->\n  <line x1=\"78\" y1=\"194\" x2=\"696\" y2=\"194\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n  <polygon points=\"694,189 706,194 694,199\" fill=\"#1e293b\"/>\n  <line x1=\"78\" y1=\"194\" x2=\"78\" y2=\"24\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n  <polygon points=\"73,26 78,14 83,26\" fill=\"#1e293b\"/>\n  <text x=\"698\" y=\"216\" text-anchor=\"end\" font-family=\"system-ui, sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e293b\">Temps (semaines / mois)</text>\n  <text x=\"86\" y=\"26\" font-family=\"system-ui, sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e293b\">Taux d’anticorps</text>\n  <!-- Seuil de protection -->\n  <line x1=\"78\" y1=\"138\" x2=\"684\" y2=\"138\" stroke=\"#0f766e\" stroke-width=\"1.4\" stroke-dasharray=\"5 4\"/>\n  <text x=\"684\" y=\"132\" text-anchor=\"end\" font-family=\"system-ui, sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0f766e\" class=\"svt-label-text\">Seuil de protection</text>\n  <!-- Courbe 1 : Sérothérapie (rouge, immédiate mais brève) -->\n  <path d=\"M 104 194 L 112 72 C 138 78 176 146 230 192\" fill=\"none\" stroke=\"#b83b2a\" stroke-width=\"2.8\"/>\n  <!-- Courbe 2 : Vaccination (bleu, lente puis rappels très hauts et durables) -->\n  <path d=\"M 104 194 L 144 194 C 166 190 184 152 206 152 C 228 152 246 172 276 178 C 296 168 318 82 346 82 C 378 82 406 112 458 118 C 482 104 504 38 538 38 C 584 38 628 58 682 68\" fill=\"none\" stroke=\"#1e3a6e\" stroke-width=\"3\"/>\n  <!-- Repères injections -->\n  <g font-family=\"system-ui, sans-serif\" font-size=\"10.5\" font-weight=\"700\" text-anchor=\"middle\">\n    <text x=\"108\" y=\"212\" fill=\"#b83b2a\">Inj. 1</text>\n    <text x=\"276\" y=\"212\" fill=\"#1e3a6e\">Rappel 1</text>\n    <text x=\"458\" y=\"212\" fill=\"#1e3a6e\">Rappel 2</text>\n  </g>\n  <!-- Pastilles 1 et 2 -->\n  <g font-family=\"system-ui, sans-serif\" font-size=\"11\" font-weight=\"700\">\n    <circle cx=\"152\" cy=\"72\" r=\"9.5\" fill=\"#ffffff\" stroke=\"#b83b2a\" stroke-width=\"1.4\"/>\n    <text x=\"152\" y=\"76\" text-anchor=\"middle\" fill=\"#b83b2a\">1</text>\n    <text x=\"168\" y=\"76\" fill=\"#b83b2a\" class=\"svt-label-text\">Sérothérapie (immédiate, 2–3 sem.)</text>\n\n    <circle cx=\"538\" cy=\"64\" r=\"9.5\" fill=\"#ffffff\" stroke=\"#1e3a6e\" stroke-width=\"1.4\"/>\n    <text x=\"538\" y=\"68\" text-anchor=\"middle\" fill=\"#1e3a6e\">2</text>\n    <text x=\"554\" y=\"68\" fill=\"#1e3a6e\" class=\"svt-label-text\">Vaccination (durable, mémoire)</text>\n  </g>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "sérothérapie : apport immédiat d’anticorps prêts à agir (immunité passive, curative, durée 2–3 semaines)"
+        },
+        {
+          "num": 2,
+          "label": "vaccination : réponse primaire lente puis réponses secondaires rapides, massives et durables grâce aux rappels"
+        }
+      ]
+    }
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Contre quels micro-organismes les antibiotiques sont-ils efficaces ?",
+      "options": [
+        "Contre les virus (grippe, VIH)",
+        "Uniquement contre les bactéries",
+        "Contre tous les microbes",
+        "Uniquement contre les champignons"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les antibiotiques agissent uniquement sur les bactéries, jamais sur les virus."
+    },
+    {
+      "question": "Quelle différence oppose la vaccination à la sérothérapie ?",
+      "options": [
+        "La vaccination est curative et brève",
+        "La vaccination est préventive, active et durable ; la sérothérapie est curative, passive, immédiate mais brève",
+        "Elles ont exactement la même durée",
+        "La sérothérapie crée des cellules mémoires"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le vaccin stimule la mémoire immunitaire ; le sérum apporte des anticorps déjà prêts."
+    },
+    {
+      "question": "Pourquoi effectue-t-on des rappels vaccinaux ?",
+      "options": [
+        "Parce que le premier vaccin était périmé",
+        "Pour déclencher une réponse secondaire massive qui maintient le taux d’anticorps au-dessus du seuil de protection",
+        "Pour remplacer les globules rouges",
+        "Pour détruire les lymphocytes"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les rappels amplifient le pool de lymphocytes mémoires et prolongent la protection."
+    }
   ],
   "sections": [
     {
-      "titre": "1. Prophylaxie et lutte contre l'infection : asepsie, antisepsie et antibiothérapie",
-      "explication_complete": [
-        "Avant de recourir aux aides immunitaires spécifiques de l'organisme, la médecine préventive et curative met en œuvre des méthodes d'hygiène et de traitement chimique ou biologique pour empêcher la pénétration ou la prolifération des agents pathogènes.",
-        "L'asepsie regroupe l'ensemble des mesures préventives destinées à empêcher tout apport microbien extérieur dans un milieu stérile, comme lors d'une intervention chirurgicale ou d'un soin infirmier. Elle repose sur la stérilisation du matériel, le port de masques, de gants et l'usage de champs stériles.",
-        "L'antisepsie consiste à détruire ou à inhiber les micro-organismes présents sur les tissus vivants (peau saine, plaies, muqueuses) à l'aide d'agents chimiques appelés antiseptiques (ex. polyvidone iodée, eau oxygénée).",
-        "L'antibiothérapie est une méthode curative qui utilise des substances chimiques naturelles ou de synthèse, les antibiotiques, capables de détruire sélectivement les bactéries (bactéricides) ou d'arrêter leur multiplication (bactériostatiques) sans léser l'organisme hôte. Elle est strictement inefficace contre les virus."
-      ],
-      "encadres": [
+      "titre": "I. Asepsie, antisepsie et antibiothérapie",
+      "sous_sections": [
         {
-          "type": "REGLE",
-          "titre": "Spécificité d'action des antibiotiques",
-          "contenu": "Les antibiotiques ciblent spécifiquement les structures ou le métabolisme bactérien (paroi peptidoglycane, ribosomes 70S, réplication de l'ADN). Ils n'ont aucun effet sur les virus, les champignons microscopiques ou les parasites."
-        },
-        {
-          "type": "ATTENTION",
-          "titre": "Risque de l'antibiorésistance",
-          "contenu": "L'utilisation abusive ou incorrecte des antibiotiques (posologie non respectée, arrêt prématuré, automédication fréquente) favorise l'émergence de souches bactériennes résistantes, constituant un enjeu de santé publique majeur au Sénégal et dans le monde."
+          "numero": "A",
+          "titre": "Prévenir la contamination et traiter les infections bactériennes",
+          "contenu": [
+            "L'**asepsie** regroupe les méthodes préventives visant à empêcher tout contact avec les microbes (stérilisation du matériel chirurgical, lavage des mains, gants). L'**antisepsie** vise à détruire les microbes déjà présents sur une plaie ou la peau (alcool, bétadine, eau oxygénée).",
+            "Les **antibiotiques** (pénicilline, amoxicilline…) sont des médicaments **curatifs** agissant exclusivement contre les **bactéries** (bactéricides ou bactériostatiques) ; ils sont totalement inefficaces contre les virus. Le choix du meilleur antibiotique repose sur l'**antibiogramme** (mesure des zones d'inhibition autour de disques d'antibiotiques)."
+          ],
+          "encadres_svt": [
+            {
+              "type": "attention",
+              "titre": "LUTTE CONTRE L’ANTIBIORÉSISTANCE",
+              "contenu": "L'automédication ou l'arrêt prématuré d'un traitement antibiotique sélectionne des **bactéries multirésistantes**, devenues un problème majeur de santé publique : un antibiotique ne se prend que sur prescription médicale et jusqu'à la fin de la durée prévue."
+            }
+          ]
         }
-      ],
-      "formules": []
-    },
-    {
-      "titre": "2. La vaccination : stimulation active de l'immunité adaptative",
-      "explication_complete": [
-        "La vaccination est une méthode prophylactique (préventive) qui consiste à introduire dans l'organisme un antigène inoffensif (toxoïde, microbe tué ou atténué, ou plus récemment matériel génétique codant pour un antigène) afin de stimuler le système immunitaire adaptatif sans déclencher la maladie.",
-        "L'injection de ce vaccin provoque une réponse primaire lente et de faible amplitude, caractérisée par la prolifération et la différenciation des lymphocytes B et T spécifiques, conduisant à la formation de plasmocytes producteurs d'anticorps et surtout de cellules mémoire (lymphocytes B mémoire et lymphocytes T mémoire).",
-        "Lors d'un contact ultérieur avec le véritable agent pathogène, la réponse secondaire est immédiaite, intense et de longue durée grâce à la présence de ces cellules mémoire. C'est l'immunité active durable."
-      ],
-      "encadres": [
-        {
-          "type": "METHODE",
-          "titre": "Analyse d'une cinétique de production d'anticorps",
-          "contenu": "Pour analyser une courbe de taux d'anticorps suite à des injections vaccinales, il faut repérer le temps de latence, l'amplitude maximale et la vitesse de production. Une injection de rappel provoque une réponse secondaire caractérisée par un taux d'anticorps très élevé et persistant."
-        },
-        {
-          "type": "EXEMPLE_RESOLU",
-          "titre": "Le Programme Elargi de Vaccination (PEV) au Sénégal",
-          "contenu": "Le PEV sénégalais protège les nourrissons contre des affections redoutables telles que la tuberculose (BCG), la poliomyélite, la diphtérie, le tétanos, la coqueluche et les infections à Haemophilus influenzae de type b (vaccin pentavalent). Les rappels permettent de maintenir le taux d'anticorps protecteur au-dessus du seuil d'efficacité."
-        }
-      ],
-      "formules": [
-        "\\text{Taux d'Ac sériques} = f(\\text{temps}) \\quad \\text{avec réponse secondaire} > 10 \\times \\text{réponse primaire}"
       ]
     },
     {
-      "titre": "3. La sérothérapie : apport exogène d'anticorps protecteurs",
-      "explication_complete": [
-        "La sérothérapie est une méthode curative d'urgence qui consiste à injecter à un patient un sérum thérapeutique contenant des anticorps spécifiques dirigés contre une toxine ou un agent pathogène particulier (ex. sérum antitétanique, antivenimeux).",
-        "Ces anticorps sont généralement produits chez un animal donneur (cheval) immunisé au préalable. Le sérum purifié apporte une immunité passive : le malade ne fabrique pas lui-même ses anticorps, il les reçoit prêts à agir.",
-        "L'action de la sérothérapie est immédiate mais éphémère (quelques semaines au maximum), car les anticorps hétérologues sont progressivement éliminés par l'organisme du patient considéré comme des corps étrangers. De plus, elle ne confère aucune mémoire immunitaire."
-      ],
-      "encadres": [
+      "titre": "II. Vaccination, sérothérapie et sérovaccination",
+      "sous_sections": [
         {
-          "type": "REGLE",
-          "titre": "Comparaison Cinétique et Durée",
-          "contenu": "La sérothérapie offre une protection immédiate mais temporaire (passive). La vaccination offre une protection différée mais durable (active)."
-        },
-        {
-          "type": "ATTENTION",
-          "titre": "Risques d'hypersensibilité",
-          "contenu": "L'utilisation de sérums d'origine animale (hétérologues) comporte un risque de réaction allergique grave, telle que la maladie sérique ou le choc anaphylactique, en raison de la reconnaissance des protéines animales par le système immunitaire humain."
+          "numero": "A",
+          "titre": "Immunité active durable vs immunité passive immédiate",
+          "contenu": [
+            "La **vaccination** consiste à injecter un antigène rendu inoffensif (**anatoxine**, microbe tué/atténué ou fragment d'ARN/protéine) pour déclencher une **immunité active** et créer des **lymphocytes mémoires** : l'action est lente (1 à 2 semaines) mais **préventive et durable** (renforcée par les **rappels**).",
+            "La **sérothérapie** injecte directement un **sérum riche en anticorps** spécifiques (ex. sérum antitétanique ou antivenimeux après morsure de serpent) : l'action est **immédiate** mais **passive et temporaire** (2 à 3 semaines, sans mémoire). En cas de blessure souillée chez une personne non vaccinée contre le tétanos, on associe les deux (**sérovaccination**) : le sérum protège tout de suite, le vaccin prend le relais durablement."
+          ],
+          "schema_ids": [
+            "schema-vaccin-vs-serum"
+          ],
+          "encadres_svt": [
+            {
+              "type": "synthese",
+              "titre": "PEV AU SÉNÉGAL ET IMMUNITÉ COLLECTIVE",
+              "contenu": "Le **Programme Élargi de Vaccination (PEV)** du Sénégal protège gratuitement les nourrissons contre la tuberculose (BCG), la poliomyélite, la diphtérie, le tétanos, la coqueluche, l'hépatite B, la rougeole, la fièvre jaune et les méningites. Une forte **couverture vaccinale** bloque la circulation des agents pathogènes (**immunité de groupe**)."
+            }
+          ]
         }
-      ],
-      "formules": []
+      ]
+    }
+  ],
+  "conclusion": [
+    "Asepsie, antisepsie, antibiotiques, sérothérapie et vaccination forment un arsenal complémentaire qui sauve des millions de vies chaque année.",
+    "La partie suivante du programme aborde la **reproduction humaine et la génétique** (Leçons 21 à 30), en commençant par les **organes reproducteurs et la gamétogenèse**."
+  ],
+  "vocabulaire": [
+    {
+      "mot": "Asepsie / Antisepsie",
+      "sens": "prévention de toute contamination microbienne / destruction locale des microbes sur une plaie"
     },
     {
-      "titre": "4. Couverture vaccinale et immunité de groupe",
-      "explication_complete": [
-        "La couverture vaccinale représente le pourcentage d'individus vaccinés au sein d'une population donnée. Atteindre un seuil critique de couverture vaccinale (souvent supérieur à 85-95 % selon les maladies) permet d'établir une immunité de groupe ou immunité collective.",
-        "Lorsqu'une proportion suffisante de la population est immunisée, la circulation du pathogène est entravée, ce qui protège indirectement les individus non vaccinés, immunodéprimés ou trop jeunes pour être vaccinés.",
-        "Les campagnes de vaccination menées par le Ministère de la Santé et de l'Action Sociale du Sénégal dans des régions comme Matam, Tambacounda ou dans la banlieue dakaroise illustrent l'importance stratégique de maintenir un taux de couverture élevé pour prévenir l'émergence d'épidémies (rougeole, poliomyélite)."
-      ],
-      "encadres": [
-        {
-          "type": "REGLE",
-          "titre": "Seuil d'immunité collective",
-          "contenu": "Plus le taux de reproduction de base ($R_0$) d'un agent infectieux est élevé, plus le seuil de couverture vaccinale requis pour l'éradication de la maladie est important."
-        }
-      ],
-      "formules": [
-        "\\text{Seuil critique} = 1 - \\frac{1}{R_0}"
-      ]
+      "mot": "Antibiotique",
+      "sens": "médicament curatif agissant spécifiquement contre les bactéries (inefficace contre les virus)"
+    },
+    {
+      "mot": "Antibiogramme",
+      "sens": "test de laboratoire mesurant la sensibilité d’une bactérie à différents antibiotiques"
+    },
+    {
+      "mot": "Vaccination",
+      "sens": "injection préventive d’un antigène inoffensif induisant une immunité active durable (mémoire)"
+    },
+    {
+      "mot": "Sérothérapie",
+      "sens": "injection curative d’anticorps prêts à agir conférant une immunité passive immédiate mais brève"
+    },
+    {
+      "mot": "Sérovaccination",
+      "sens": "association simultanée d’un sérum (protection immédiate) et d’un vaccin (protection durable)"
     }
   ],
   "exercices": [
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Distinction des modes d'action prophylactique et curatif",
-      "enonce": "Dans un centre de santé à Thiès, un patient se présente avec une plaie souillée par de la terre rouillée suite à un chantier de construction. Il n'a jamais été vacciné contre le tétanos. Le médecin décide de lui administrer simultanément une injection de sérum antitétanique dans une cuisse et une première dose de vaccin antitétanique dans l'autre bras. Expliquez la justification immunologique de cette double administration.",
+      "titre": "Choix de l’aide immunitaire adaptée à 4 situations",
+      "enonce": "Indiquer le moyen le plus adapté (asepsie, antisepsie, antibiotique, vaccination ou sérovaccination) pour : (a) stériliser un bistouri ; (b) nettoyer une égratignure ; (c) traiter une angine bactérienne ; (d) prendre en charge une plaie souillée chez un patient non vacciné contre le tétanos.",
       "corrige_etapes": [
-        "Étape 1 : Analyser la situation d'urgence. Le patient présente un risque immédiat d'infection par la toxine tétanique. Le sérum apporte immédiatement des anticorps neutralisants (immunité passive curative).",
-        "Étape 2 : Analyser le risque à moyen et long terme. Le sérum étant éliminé rapidement, le patient ne sera plus protégé après quelques semaines. Le vaccin administré simultanément (mais en un site anatomique distinct pour éviter les interférences) va stimuler à terme la production endogène d'anticorps et l'établissement de la mémoire immunitaire (immunité active durable).",
-        "Étape 3 : Conclure sur la complémentarité des deux méthodes pour assurer une protection immédiate et prolongée."
+        "(a) Asepsie ; (b) Antisepsie ; (c) Antibiotique prescrit ; (d) Sérovaccination antitétanique (sérum immédiat + vaccin pour l’avenir)."
       ],
       "necessite_schema": false
     },
     {
       "numero": 2,
-      "type": "Approfondissement",
-      "titre": "Analyse de la cinétique des anticorps après vaccination",
-      "enonce": "Un suivi sérologique est réalisé chez un volontaire sénégalais participant à l'essai d'un nouveau vaccin contre une fièvre hémorragique. Le graphique montre la concentration d'anticorps spécifiques en unités arbitraires (UA/mL) en fonction du temps (en jours). À $J=0$, première injection ; à $J=28$, deuxième injection (rappel) ; à $J=180$, contact accidentel avec l'antigène naturel.",
+      "type": "Application",
+      "titre": "Lecture d’un antibiogramme",
+      "enonce": "Autour de 4 disques d’antibiotiques posés sur une culture bactérienne, on mesure les diamètres des auréoles d’inhibition : A = 0 mm ; B = 8 mm ; C = 24 mm ; D = 14 mm. Quel antibiotique choisir et pourquoi ?",
       "corrige_etapes": [
-        "Étape 1 : Décrire la réponse primaire (entre $J_0$ et $J_{28}$). On observe un temps de latence d'environ 7 jours suivi d'une production faible d'anticorps atteignant un pic modéré (~50 UA/mL) avant de décroître.",
-        "Étape 2 : Analyser l'effet du rappel à $J_{28}$ et du contact à $J_{180}$. La deuxième injection déclenche une réponse secondaire rapide (temps de latence très court, < 3 jours), avec une amplitude maximale très élevée (~1000 UA/mL) traduisant l'efficacité de la mémoire immunitaire.",
-        "Étape 3 : Expliquer l'intérêt biologique de cette cinétique : le rappel garantit un taux d'anticorps protecteur permanent et une réactivité immédiate en cas d'infection réelle."
+        "La bactérie est résistante à A (0 mm) et très sensible à C (plus grande zone d’inhibition = 24 mm) : on prescrit l’antibiotique C."
       ],
-      "necessite_schema": true,
-      "description_schema": "Graphique semi-logarithmique représentant la concentration d'anticorps en fonction du temps en jours, montrant les pics de concentration après la primovaccination, le rappel et le contact ultérieur."
+      "necessite_schema": false
     },
     {
       "numero": 3,
-      "type": "Sujet_Examen",
-      "titre": "Épidémiologie et couverture vaccinale au Sénégal",
-      "enonce": "Lors d'une épidémie de rougeole déclarée dans une commune rurale du Sénégal, les autorités sanitaires constatent que les foyers de contamination se concentrent dans les zones où la couverture vaccinale est tombée à 60 %. Le taux de reproduction de base de la rougeole est évalué à $R_0 = 15$. 1. Calculez le seuil théorique de couverture vaccinale nécessaire pour stopper l'épidémie. 2. Discutez de l'impact de l'immunité de groupe dans cette situation.",
+      "type": "Approfondissement",
+      "titre": "Expérience de Pasteur sur le choléra des poules (1880)",
+      "enonce": "Pasteur injecte à des poules une culture vieillie (atténuée) du microbe du choléra des poules : elles survivent. Quelques semaines plus tard, il leur injecte une culture fraîche virulente : elles survivent toutes, alors que les poules témoins meurent. Interpréter.",
       "corrige_etapes": [
-        "Étape 1 : Application de la formule du seuil critique d'immunité collective : $\\text{Seuil} = 1 - \\frac{1}{R_0}$.",
-        "Étape 2 : Calcul numérique : $1 - \\frac{1}{15} = \\frac{14}{15} \\approx 0.933$, soit $93.3\\%$.",
-        "Étape 3 : Discussion : Avec une couverture actuelle de $60\\%$, le seuil de $93.3\\%$ est loin d'être atteint, ce qui explique la persistance et la propagation rapide de l'épidémie. Seule une campagne de vaccination de masse permettra de rétablir l'immunité de groupe."
+        "La culture atténuée a joué le rôle d’un vaccin : elle a déclenché une réponse primaire sans provoquer la maladie et créé des lymphocytes mémoires.",
+        "Lors de l’injection virulente, la réponse secondaire rapide et intense a éliminé le microbe avant qu’il ne tue les poules."
       ],
       "necessite_schema": false
     },
     {
       "numero": 4,
-      "type": "Application",
-      "titre": "Diffrenciation asepsie et antisepsie en milieu hospitalier",
-      "enonce": "Au bloc opératoire d'un hôpital régional à Saint-Louis, l'infirmier chef de salle prépare le champ opératoire d'un patient devant subir une appendicectomie. Il applique de la polyvidone iodée dermique sur la peau, porte des gants stériles et utilise des instruments autoclaves. Classez ces actions en asepsie ou en antisepsie en justifiant.",
+      "type": "Approfondissement",
+      "titre": "Spécificité de la vaccination",
+      "enonce": "Une souris vaccinée contre le tétanos (anatoxine tétanique) reçoit de la toxine diphtérique : elle meurt. Que démontre cette expérience ?",
       "corrige_etapes": [
-        "Étape 1 : Application de la polyvidone iodée sur la peau vivante du patient $\\rightarrow$ Antisepsie (destruction des germes sur les tissus vivants).",
-        "Étape 2 : Utilisation de gants stériles et d'instruments passés à l'autoclave $\\rightarrow$ Asepsie (prévention de l'introduction de germes extérieurs dans un milieu stérile).",
-        "Étape 3 : Synthèse sur la complémentarité de ces pratiques pour éviter les infections nosocomiales."
+        "L’immunité acquise par vaccination est strictement SPÉCIFIQUE de l’antigène injecté : les anticorps et cellules mémoires antitétaniques ne reconnaissent pas la toxine diphtérique."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "Type BAC S2 — Maîtrise des connaissances : vaccination vs sérothérapie",
+      "enonce": "Partie I — Maîtrise des connaissances (Type BAC S2, 6 points). Comparer de manière structurée et illustrée par un graphe cinétique la vaccination et la sérothérapie, puis expliquer l’intérêt de la sérovaccination et des rappels vaccinaux.",
+      "corrige_etapes": [
+        "Introduction : Présenter ces deux aides spécifiques à l’immunité.",
+        "I. Comparaison vaccination vs sérothérapie : tableau + graphe cinétique (nature active/passive, rôle préventif/curatif, délai lent/immédiat, durée longue/brève, mémoire oui/non).",
+        "II. Rappels et sérovaccination : les rappels stimulent la réponse secondaire ; la sérovaccination combine protection immédiate et relais durable.",
+        "Conclusion : Intérêt majeur en santé publique (PEV au Sénégal)."
+      ],
+      "necessite_schema": true,
+      "description_schema": "Graphe cinétique comparatif sérothérapie vs vaccination."
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Type BAC S2 — Exploitation de document : antibiorésistance",
+      "enonce": "Partie II — Compétences méthodologiques (Type BAC S2). Entre 2005 et 2025, la proportion de souches bactériennes résistantes à un antibiotique très utilisé sans ordonnance est passée de 4 % à 52 %. Expliquer ce mécanisme évolutif.",
+      "corrige_etapes": [
+        "L’usage abusif ou incomplet d’antibiotiques élimine les bactéries sensibles mais laisse survivre et se multiplier les rares mutants résistants (sélection naturelle par l’antibiotique)."
       ],
       "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "Quel est le mode d'action principal de la sérothérapie ?",
+      "question": "Qu’est-ce que l’asepsie ?",
       "options": [
-        "Stimuler durablement la production d'anticorps par l'organisme",
-        "Apporter des anticorps exogènes spécifiques pour une action immédiate et temporaire",
-        "Détruire directement les bactéries par un antibiotique à large spectre",
-        "Créer des lymphocytes mémoire pour prévenir les infections futures"
+        "L’injection d’anticorps",
+        "Une méthode préventive empêchant la contamination par les microbes",
+        "Un traitement curatif par antibiotique",
+        "La destruction d’un virus dans le sang"
       ],
       "correctIndex": 1,
-      "explanation": "La sérothérapie est un traitement curatif passif qui apporte des anticorps prêts à agir immédiatement mais pour une durée brève."
+      "explanation": "L’asepsie prévient l’arrivée des microbes (stérilisation, hygiène)."
     },
     {
-      "question": "Parmi les propositions suivantes, laquelle caractérise la vaccination ?",
+      "question": "Un antibiotique est-il efficace contre la grippe ou le VIH ?",
       "options": [
-        "Immunité passive et curative",
-        "Immunité active et préventive",
-        "Action bactéricide immédiate",
-        "Utilisation de sérum d'origine équine"
+        "Oui",
+        "Non, ce sont des virus et les antibiotiques n’agissent que sur les bactéries",
+        "Seulement à forte dose",
+        "Uniquement en piqûre"
       ],
       "correctIndex": 1,
-      "explanation": "La vaccination est une méthode préventive qui stimule activement le système immunitaire de l'individu pour induire une protection durable."
+      "explanation": "Les antibiotiques ciblent uniquement des structures bactériennes."
     },
     {
-      "question": "Quel est l'objectif principal des rappels vaccinaux ?",
+      "question": "Que contient un vaccin antitétanique ?",
       "options": [
-        "Détruire les globules blancs défectueux",
-        "Maintenir un taux d'anticorps protecteur et réactiver les cellules mémoire",
-        "Provoquer une réaction allergique contrôlée",
-        "Remplacer la sérothérapie d'urgence"
+        "Des anticorps antitétaniques",
+        "Une anatoxine tétanique (toxine rendue inoffensive mais encore antigénique)",
+        "Un antibiotique",
+        "Des hématies"
       ],
       "correctIndex": 1,
-      "explanation": "Les rappels permettent d'entretenir la mémoire immunitaire et d'élever durablement la concentration d'anticorps dans le sang."
+      "explanation": "L’anatoxine induit la production de mémoire immunitaire sans toxicité."
     },
     {
-      "question": "Que qualifie-t-on d'antisepsie ?",
+      "question": "Quel type d’immunité confère une sérothérapie ?",
       "options": [
-        "La destruction des microbes sur des tissus vivants à l'aide de produits chimiques",
-        "L'utilisation d'antibiotiques par voie orale contre les virus",
-        "La stérilisation du matériel chirurgical à la chaleur sèche",
-        "L'injection d'un vaccin atténué"
-      ],
-      "correctIndex": 0,
-      "explanation": "L'antisepsie s'applique aux tissus vivants (peau, plaies) pour éliminer ou inhiber les agents infectieux."
-    },
-    {
-      "question": "Quel est l'effet d'un antibiotique sur un virus de la grippe ?",
-      "options": [
-        "Il détruit la capside virale",
-        "Il bloque la réplication de l'ARN viral",
-        "Il n'a aucun effet",
-        "Il stimule la production d'interférons"
-      ],
-      "correctIndex": 2,
-      "explanation": "Les antibiotiques ciblent exclusivement les structures bactériennes et sont inefficaces contre les virus."
-    },
-    {
-      "question": "Qu'appelle-t-on immunité de groupe ?",
-      "options": [
-        "La protection de tous les individus d'une même famille suite à une sérothérapie",
-        "La protection indirecte des individus non immunisés lorsque la couverture vaccinale de la population est suffisamment élevée",
-        "L'immunité acquise uniquement par les adultes",
-        "La résistance des bactéries aux antibiotiques de groupe B"
+        "Active et durable",
+        "Passive, immédiate mais temporaire (2–3 semaines)",
+        "Lente et définitive",
+        "Non spécifique"
       ],
       "correctIndex": 1,
-      "explanation": "L'immunité collective protège les franges vulnérables de la population en réduisant la circulation globale du pathogène."
+      "explanation": "Les anticorps injectés sont éliminés progressivement sans créer de mémoire."
+    },
+    {
+      "question": "Dans quelle situation pratique-t-on une sérovaccination ?",
+      "options": [
+        "Pour un simple rhume",
+        "Plaie souillée à risque tétanique chez un sujet non vacciné",
+        "Pour une carie dentaire",
+        "En prévention routinière chez un nourrisson sain"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le sérum protège immédiatement et le vaccin installe la mémoire durable."
+    },
+    {
+      "question": "À quoi sert un antibiogramme ?",
+      "options": [
+        "À compter les globules blancs",
+        "À identifier l’antibiotique le plus efficace contre une bactérie donnée",
+        "À dépister le VIH",
+        "À mesurer la tension"
+      ],
+      "correctIndex": 1,
+      "explanation": "Plus la zone d’inhibition autour du disque est large, plus la bactérie est sensible."
+    },
+    {
+      "question": "Pourquoi une couverture vaccinale élevée protège-t-elle aussi les personnes fragiles non vaccinables ?",
+      "options": [
+        "Par hasard",
+        "Parce qu’elle bloque la circulation du microbe (immunité collective / de groupe)",
+        "Parce que le vaccin passe par l’air",
+        "C’est faux"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le pathogène ne trouve plus assez d’hôtes réceptifs pour se propager."
+    },
+    {
+      "question": "Que contient un sérum antivenimeux utilisé après une morsure de serpent ?",
+      "options": [
+        "Du venin pur",
+        "Des anticorps spécifiques neutralisant le venin",
+        "Des antibiotiques",
+        "Du glucose"
+      ],
+      "correctIndex": 1,
+      "explanation": "C’est une sérothérapie d’urgence."
+    },
+    {
+      "question": "Quelle est la principale cause de la montée de l’antibiorésistance ?",
+      "options": [
+        "La vaccination",
+        "L’usage abusif ou mal suivi des antibiotiques",
+        "L’asepsie",
+        "Le lavage des mains"
+      ],
+      "correctIndex": 1,
+      "explanation": "Elle favorise la sélection de souches bactériennes résistantes."
+    },
+    {
+      "question": "Qu’est-ce qu’un antiseptique ?",
+      "options": [
+        "Un vaccin",
+        "Une substance (alcool, bétadine) détruisant localement les microbes sur la peau ou une plaie",
+        "Un anticorps",
+        "Une hormone"
+      ],
+      "correctIndex": 1,
+      "explanation": "L’antisepsie désinfecte un tissu vivant déjà contaminé."
+    },
+    {
+      "question": "Qui a découvert le principe de la vaccination atténuée (choléra des poules, rage) ?",
+      "options": [
+        "Claude Bernard",
+        "Louis Pasteur",
+        "Gregor Mendel",
+        "Charles Darwin"
+      ],
+      "correctIndex": 1,
+      "explanation": "Louis Pasteur a fondé la vaccination scientifique moderne."
+    },
+    {
+      "question": "La vaccination déclenche-t-elle une immunité active ou passive ?",
+      "options": [
+        "Passive",
+        "Active (l’organisme fabrique lui-même ses anticorps et ses cellules mémoires)",
+        "Aucune",
+        "Uniquement innée"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le système immunitaire du vacciné travaille activement."
     }
   ],
   "fiche_memo": [
-    "Asepsie : Ensemble de mesures préventives pour empêcher l'apport de micro-organismes extérieurs.",
-    "Antisepsie : Destruction des micro-organismes sur les tissus vivants par des antiseptiques.",
-    "Antibiothérapie : Traitement curatif ciblant spécifiquement les infections bactériennes.",
-    "Vaccination : Immunité active, préventive, durable, basée sur la mémoire immunitaire.",
-    "Sérothérapie : Immunité passive, curative, immédiate, éphémère par apport d'anticorps exogènes.",
-    "Immunité de groupe : Protection collective obtenue lorsque le seuil critique de couverture vaccinale est atteint."
+    "Asepsie = préventive (stérilisation, hygiène) ; Antisepsie = locale sur tissu vivant (bétadine, alcool).",
+    "Antibiotiques = curatifs, efficaces UNIQUEMENT sur les bactéries (choisis par antibiogramme ; éviter l’automédication contre l’antibiorésistance).",
+    "Vaccination = préventive, immunité ACTIVE, lente à s’installer mais DURABLE grâce aux lymphocytes mémoires et aux rappels.",
+    "Sérothérapie = curative (urgence), immunité PASSIVE (anticorps prêts), IMMÉDIATE mais BRÈVE (2–3 semaines, sans mémoire).",
+    "Sérovaccination = sérum + vaccin simultanés (urgence + relais durable) ; PEV au Sénégal = protection individuelle et immunité collective."
   ],
   "lexique": [
     {
       "terme": "Asepsie",
-      "definition": "Méthode préventive visant à écarter tout germe infectieux des milieux ou objets stériles."
+      "definition": "Ensemble des mesures préventives empêchant toute introduction de microbes."
     },
     {
       "terme": "Antisepsie",
-      "definition": "Action de détruire ou d'inhiber les micro-organismes sur les tissus vivants."
+      "definition": "Destruction locale des microbes présents sur une plaie ou la peau."
     },
     {
-      "terme": "Antibiothérapie",
-      "definition": "Utilisation raisonnée de substances médicamenteuses pour traiter les infections bactériennes."
-    },
-    {
-      "terme": "Vaccination",
-      "definition": "Administration d'un antigène inoffensif pour induire une réponse immunitaire adaptative protectrice."
+      "terme": "Anatoxine",
+      "definition": "Toxine microbienne ayant perdu son pouvoir toxique mais conservé son pouvoir antigénique (vaccin)."
     },
     {
       "terme": "Sérothérapie",
-      "definition": "Injection de sérum contenant des anticorps spécifiques pour neutraliser d'urgence une toxine ou un agent pathogène."
+      "definition": "Injection d’anticorps spécifiques conférant une protection immédiate mais temporaire."
     },
     {
-      "terme": "Couverture vaccinale",
-      "definition": "Proportion de la population vaccinée contre une maladie déterminée."
+      "terme": "Antibiogramme",
+      "definition": "Test mesurant la sensibilité d’une souche bactérienne à divers antibiotiques."
     },
     {
       "terme": "Immunité collective",
-      "definition": "Protection indirecte d'une population contre une infection lorsque le taux d'immunisation est suffisant."
+      "definition": "Protection indirecte de la population lorsque le taux de vaccination bloque la transmission."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Comparaison",
+      "front": "Comparer vaccination et sérothérapie sur 4 critères.",
+      "back": "Vaccination : préventive, active, lente (1–2 sem.), durable (mémoire). Sérothérapie : curative, passive, immédiate, brève (2–3 sem., sans mémoire)."
+    },
+    {
+      "tag": "Antibiotiques",
+      "front": "Pourquoi les antibiotiques ne soignent-ils pas les infections virales ?",
+      "back": "Ils ciblent des structures propres aux bactéries (paroi, ribosomes bactériens) absentes chez les virus."
+    },
+    {
+      "tag": "Rappels",
+      "front": "Quel est le rôle immunologique des rappels vaccinaux ?",
+      "back": "Déclencher une réponse secondaire rapide et intense qui maintient un fort taux d’anticorps et de cellules mémoires."
+    },
+    {
+      "tag": "Urgence",
+      "front": "Qu’est-ce que la sérovaccination et quand l’utilise-t-on ?",
+      "back": "Injection simultanée de sérum (protection immédiate) et de vaccin (protection durable), ex. plaie souillée chez un non-vacciné contre le tétanos."
+    },
+    {
+      "tag": "Hygiène",
+      "front": "Différence entre asepsie et antisepsie ?",
+      "back": "Asepsie = empêcher la contamination avant (matériel stérile). Antisepsie = détruire les microbes déjà présents sur une plaie (bétadine)."
+    },
+    {
+      "tag": "Santé publique",
+      "front": "Comment limiter le développement de l’antibiorésistance ?",
+      "back": "Prendre un antibiotique uniquement sur ordonnance (ciblé si possible par antibiogramme) et respecter scrupuleusement la dose et la durée."
     }
   ],
   "metadata_future": {
     "wolof_pret": false
-  },
-  "partie": "Programme officiel",
-  "resume_court": "Étude approfondie des méthodes d'aide à la réponse immunitaire : distinction rigoureuse entre asepsie, antisepsie et antibiothérapie, comparaison cinétique et fonctionnelle entre vaccination (immunité active durable) et sérothérapie (immunité passive immédiate), et analyse de l'impact de la couverture vaccinale sur l'immunité de groupe."
+  }
 }

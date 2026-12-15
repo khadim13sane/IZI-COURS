@@ -1,254 +1,458 @@
 {
   "id": "tle-svt-24-gestation-accouchement",
+  "template": "svt_manuel",
   "niveau": "terminale",
   "serie": "S2",
   "matiere": "svt",
+  "partie": "Partie IV — Reproduction des Mammifères et Génétique",
   "numero_chapitre": 24,
   "titre_chapitre": "Gestation (grossesse) et accouchement",
+  "resume_court": "Segmentation, migration tubaire et nidation du blastocyste, maintien du corps jaune gravidique par l’hormone HCG, relais placentaire (rôles nourricier, respiratoire, protecteur et endocrine du placenta), et mécanisme neuro-hormonal du déclenchement de l’accouchement (chute de progestérone, prostaglandines, ocytocine).",
+  "accroche": "Pendant neuf mois, le corps maternel abrite, nourrit et protège un nouvel organisme pourtant génétiquement étranger pour moitié. Du signal précoce de l’hormone HCG qui bloque les règles jusqu’au pic d’ocytocine qui déclenche les contractions de la naissance, la grossesse est un chef-d’œuvre de régulation hormonale.",
   "duree_heures": 4,
   "objectifs_pedagogiques": [
-    "Expliquer le maintien du corps jaune en début de grossesse grâce à la HCG",
-    "Décrire les rôles nourricier, respiratoire, protecteur et endocrine du placenta",
-    "Expliquer le déclenchement hormonal de l'accouchement (chute progestérone, ocytocine)"
+    "Décrire les premières étapes du développement embryonnaire (segmentation, morula, blastocyste) jusqu’à la nidation dans l’endomètre (J7).",
+    "Expliquer le maintien du corps jaune gravidique en début de grossesse grâce à l’HCG et le principe biologique du test de grossesse.",
+    "Exposer les quatre fonctions essentielles du placenta : échanges nutritifs et respiratoires, fonction endocrine (relais placentaire) et barrière sélective.",
+    "Expliquer le déterminisme neuro-hormonal de l’accouchement (chute de la progestérone, montée des œstrogènes/prostaglandines et boucle positive de l’ocytocine)."
   ],
   "prerequis": [
-    "Cycle sexuel de la femme et régulation hormonale (FSH, LH, œstrogènes, progestérone)",
-    "Fécondation et nidation de l'œuf dans la muqueuse utérine",
-    "Structure et ultrastructure de l'utérus et des ovaires"
+    "Fécondation et formation du zygote diploïde (Leçon 22).",
+    "Cycle ovarien, corps jaune et préparation de la dentelle utérine par la progestérone (Leçon 23)."
+  ],
+  "introduction": [
+    "Dès la fécondation dans l’ampoule tubaire, le zygote commence à se diviser tout en migrant vers l’utérus où il s’implante vers le **7e jour** : c’est la **nidation**. À partir de ce moment, le cycle sexuel s’interrompt pour une durée d’environ **9 mois** (39 semaines de grossesse) : c’est la **gestation**.",
+    "Le maintien de la grossesse exige que la muqueuse utérine ne se détache pas — donc que le taux de **progestérone** reste élevé —, puis qu’un organe transitoire remarquable, le **placenta**, assure la vie du fœtus. Enfin, au terme, un basculement hormonal brutal met fin au silence utérin et déclenche l’**accouchement** (ou parturition)."
+  ],
+  "problematique": "Comment l’embryon assure-t-il le maintien de la grossesse dès ses premiers jours, quels sont les rôles vitaux du placenta, et quels signaux hormonaux déclenchent l’accouchement au terme ?",
+  "schemas": [
+    {
+      "id": "svt-24-hormones-grossesse",
+      "titre": "Évolution hormonale au cours de la grossesse et déclenchement de l’accouchement",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 760 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Courbes hormonales de la grossesse\">\n  <rect width=\"760\" height=\"330\" fill=\"#ffffff\"/>\n  <text x=\"380\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e3a5f\">Évolution des taux hormonaux pendant la gestation (0 à 9 mois)</text>\n\n  <!-- Plot area -->\n  <rect x=\"70\" y=\"42\" width=\"640\" height=\"218\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.2\"/>\n  <!-- Relais placentaire vertical band -->\n  <rect x=\"200\" y=\"42\" width=\"60\" height=\"218\" fill=\"#fef3c7\" opacity=\"0.65\"/>\n  <line x1=\"230\" y1=\"42\" x2=\"230\" y2=\"260\" stroke=\"#b45309\" stroke-width=\"1.4\" stroke-dasharray=\"5 4\"/>\n  <text x=\"230\" y=\"56\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" font-weight=\"700\" fill=\"#92400e\">Relais placentaire</text>\n  <text x=\"230\" y=\"68\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"8.5\" fill=\"#92400e\">(2e–3e mois)</text>\n\n  <!-- Accouchement line -->\n  <line x1=\"650\" y1=\"42\" x2=\"650\" y2=\"260\" stroke=\"#dc2626\" stroke-width=\"1.8\" stroke-dasharray=\"5 3\"/>\n  <text x=\"650\" y=\"56\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" font-weight=\"700\" fill=\"#b91c1c\">Accouchement</text>\n\n  <!-- HCG curve (teal) -->\n  <path d=\"M72 256 Q105 248 135 160 Q168 70 190 74 Q225 84 265 186 Q340 226 650 232 L680 256\" fill=\"none\" stroke=\"#0f766e\" stroke-width=\"2.4\"/>\n  <!-- Progesterone curve (purple) -->\n  <path d=\"M72 238 Q160 226 230 210 Q380 170 560 98 Q625 84 644 108 L658 244 L700 254\" fill=\"none\" stroke=\"#7c3aed\" stroke-width=\"2.4\"/>\n  <!-- Oestrogenes curve (blue) -->\n  <path d=\"M72 246 Q200 234 320 202 Q480 156 620 74 L650 72 L666 246 L700 255\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"2.2\" stroke-dasharray=\"6 3\"/>\n  <!-- Ocytocine spike at term (red) -->\n  <path d=\"M72 258 L620 256 Q638 252 650 132 Q662 248 682 254\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2.2\"/>\n\n  <!-- Callouts -->\n  <circle cx=\"176\" cy=\"96\" r=\"10\" fill=\"#0f766e\"/><text x=\"176\" y=\"100\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#fff\">1</text>\n  <text x=\"160\" y=\"96\" text-anchor=\"end\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#0f766e\">Pic d’HCG</text>\n  <text x=\"160\" y=\"109\" text-anchor=\"end\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"8.5\" fill=\"#475569\">(maintient corps jaune)</text>\n\n  <circle cx=\"460\" cy=\"128\" r=\"10\" fill=\"#7c3aed\"/><text x=\"460\" y=\"132\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#fff\">2</text>\n  <text x=\"444\" y=\"126\" text-anchor=\"end\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#7c3aed\">Progestérone</text>\n  <text x=\"444\" y=\"139\" text-anchor=\"end\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"8.5\" fill=\"#475569\">(silence utérin)</text>\n\n  <circle cx=\"520\" cy=\"166\" r=\"10\" fill=\"#1d4ed8\"/><text x=\"520\" y=\"170\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#fff\">3</text>\n  <text x=\"536\" y=\"170\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#1d4ed8\">Œstrogènes</text>\n\n  <circle cx=\"676\" cy=\"140\" r=\"10\" fill=\"#dc2626\"/><text x=\"676\" y=\"144\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#fff\">4</text>\n  <text x=\"688\" y=\"156\" text-anchor=\"end\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" font-weight=\"700\" fill=\"#dc2626\">Pic d’ocytocine</text>\n\n  <circle cx=\"634\" cy=\"186\" r=\"10\" fill=\"#92400e\"/><text x=\"634\" y=\"190\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#fff\">5</text>\n  <text x=\"618\" y=\"190\" text-anchor=\"end\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9\" font-weight=\"700\" fill=\"#92400e\">Chute progestérone</text>\n\n  <!-- X axis labels (months) -->\n  <text x=\"72\" y=\"278\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#334155\">0</text>\n  <text x=\"136\" y=\"278\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#334155\">1</text>\n  <text x=\"200\" y=\"278\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#334155\">2</text>\n  <text x=\"265\" y=\"278\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#334155\">3</text>\n  <text x=\"329\" y=\"278\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#334155\">4</text>\n  <text x=\"393\" y=\"278\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#334155\">5</text>\n  <text x=\"458\" y=\"278\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#334155\">6</text>\n  <text x=\"522\" y=\"278\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#334155\">7</text>\n  <text x=\"586\" y=\"278\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#334155\">8</text>\n  <text x=\"650\" y=\"278\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#b91c1c\">9 mois</text>\n\n  <!-- Source bars -->\n  <rect x=\"72\" y=\"292\" width=\"158\" height=\"22\" rx=\"4\" fill=\"#fef3c7\" stroke=\"#d97706\"/>\n  <text x=\"151\" y=\"307\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" font-weight=\"700\" fill=\"#92400e\">Corps jaune gravidique</text>\n  <rect x=\"234\" y=\"292\" width=\"416\" height=\"22\" rx=\"4\" fill=\"#e0e7ff\" stroke=\"#4338ca\"/>\n  <text x=\"442\" y=\"307\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" font-weight=\"700\" fill=\"#3730a3\">Placenta (glande endocrine autonome)</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "HCG (Hormone Chorionique Gonadotrope) sécrétée par le trophoblaste dès la nidation"
+        },
+        {
+          "num": 2,
+          "label": "Progestérone (maintient la muqueuse utérine et le silence utérin)"
+        },
+        {
+          "num": 3,
+          "label": "Œstrogènes (croissance utérine puis sensibilisation du myomètre à l’ocytocine)"
+        },
+        {
+          "num": 4,
+          "label": "Pic d’ocytocine (neurohormone posthypophysaire stimulant les contractions utérines)"
+        },
+        {
+          "num": 5,
+          "label": "Chute brutale de la progestérone à terme levant le silence utérin"
+        }
+      ]
+    }
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Quelle hormone détecte-t-on dans les urines pour réaliser un test de grossesse ?",
+      "options": [
+        "La FSH",
+        "La progestérone",
+        "L’HCG (hormone chorionique gonadotrope)",
+        "L’ocytocine"
+      ],
+      "correctIndex": 2,
+      "explanation": "L’HCG est sécrétée exclusivement par le trophoblaste du jeune embryon dès la nidation et passe dans les urines maternelles."
+    },
+    {
+      "question": "Vers quel mois le placenta prend-il le relais du corps jaune pour produire la progestérone ?",
+      "options": [
+        "Dès le 1er jour",
+        "Vers le 2e–3e mois (8e à 10e semaine)",
+        "Au 8e mois seulement",
+        "Après l’accouchement"
+      ],
+      "correctIndex": 1,
+      "explanation": "Avant le 3e mois, le corps jaune est indispensable ; ensuite, le placenta produit seul assez de progestérone et d’œstrogènes."
+    },
+    {
+      "question": "Quelle hormone provoque les contractions rythmiques du myomètre lors de l’accouchement ?",
+      "options": [
+        "La prolactine",
+        "L’ocytocine",
+        "L’insuline",
+        "La FSH"
+      ],
+      "correctIndex": 1,
+      "explanation": "L’ocytocine (sécrétée par la posthypophyse), associée aux prostaglandines, déclenche et amplifie les contractions utérines."
+    }
   ],
   "sections": [
     {
-      "titre": "1. Maintien de la grossesse : de la nidation au rôle de la HCG",
-      "explication_complete": [
-        "Au terme de la fécondation qui se déroule généralement dans le tiers externe de la trompe de Fallope, l'œuf zygote subit des divisions cellulaires successives (segmentation) pour devenir un blastocyste au bout de cinq à six jours. Ce blastocyste migre ensuite vers la cavité utérine où il s'implante dans la muqueuse utérine richement vascularisée : c'est la nidation.",
-        "Dès le stade pré-implantatoire et surtout après la nidation, les cellules trophoblastiques du blastocyste commencent à sécréter une hormone glycoprotéique spécifique appelée gonadotrophine chorionique humaine (hCG). Cette hormone possède des propriétés biologiques très proches de la LH hypophysaire.",
-        "En l'absence de fécondation, le corps jaune cyclique dégénère au bout de quatorze jours, entraînant une chute brutale des taux plasmatiques d'œstrogènes et de progestérone, ce qui provoque les règles. En cas de grossesse, la sécrétion précoce de hCG par le trophoblaste va stimuler directement le corps jaune gravidique. Ce dernier persiste et continue de sécréter massivement de la progestérone et des œstrogènes, maintenant ainsi l'intégrité de la muqueuse utérine et inhibant l'apparition de nouvelles règles."
-      ],
-      "encadres": [
+      "chiffre": "I",
+      "titre": "De la fécondation à la nidation et maintien de la grossesse",
+      "chapeau": "Entre la fécondation et l’implantation, l’embryon migre vers l’utérus tout en se divisant, puis envoie immédiatement un signal hormonal vital à l’ovaire maternel.",
+      "sous_sections": [
         {
-          "type": "REGLE",
-          "titre": "Rôle salvateur de la hCG",
-          "contenu": "La persistance du corps jaune gravidique est indispensable au cours des deux premiers mois de la grossesse. Elle est assurée par la production placentaire précoce de hCG qui mime l'action de la LH."
+          "lettre": "A",
+          "titre": "Segmentation, migration tubaire et nidation",
+          "paragraphes": [
+            "Dès les 24 heures suivant la fécondation, le zygote subit des mitoses successives sans augmentation de volume global (**segmentation** : stades 2, 4, 8 cellules, puis **morula** à J4). Propulsé par les cils et les contractions de la trompe, il atteint la cavité utérine au stade **blastocyste** (J5–J6), composé d’une couronne externe — le **trophoblaste** (futur placenta) — et d’un amas interne — le **bouton embryonnaire** (futur embryon).",
+            "Vers le **7e jour**, le blastocyste s’enfonce dans la dentelle utérine riche en glycogène : c’est la **nidation** (ou implantation)."
+          ]
         },
         {
-          "type": "ATTENTION",
-          "titre": "Piège classique sur le relais endocrine",
-          "contenu": "Ne pas confondre le corps jaune cyclique et le corps jaune gravidique. Le premier dégénère spontanément, tandis que le second est sauvé de la dégénérescence par la hCG embryonnaire avant que le placenta ne devienne totalement autonome sur le plan hormonal."
+          "lettre": "B",
+          "titre": "Rôle de l’HCG et maintien du corps jaune gravidique",
+          "paragraphes": [
+            "Dès le début de la nidation, les cellules du **trophoblaste** sécrètent une hormone spécifique de la grossesse : l’**HCG** (*Human Chorionic Gonadotropin*). De structure très proche de la LH, l’HCG agit sur l’ovaire et **empêche la régression du corps jaune**, qui devient un **corps jaune gravidique**.",
+            "Maintenu actif pendant les 2 à 3 premiers mois, le corps jaune gravidique continue de sécréter d’importantes quantités de **progestérone** et d’**œstrogènes**. L’endomètre reste intact (d’où l’absence de règles : **aménorrhée**), le myomètre demeure au repos et le rétrocontrôle négatif bloque tout nouveau cycle ovarien. L’HCG éliminée dans les urines maternelles est la molécule recherchée par les **tests de grossesse**."
+          ]
         }
       ],
-      "formules": [
-        "\\text{Embryon (trophoblaste)} \\xrightarrow{\\text{Sécrétion}} \\text{hCG} \\xrightarrow{\\text{Maintien}} \\text{Corps jaune gravidique} \\xrightarrow{\\text{Sécrétion}} \\text{Progestérone / Œstrogènes}"
+      "encadres_svt": [
+        {
+          "type": "definition",
+          "titre": "HCG (HORMONE CHORIONIQUE GONADOTROPE)",
+          "contenu": "Hormone glycoprotéique sécrétée par le trophoblaste embryonnaire dès J7–J8. En mimant l’action de la LH, elle maintient le corps jaune gravidique et la sécrétion de progestérone durant le premier trimestre."
+        }
       ]
     },
     {
-      "titre": "2. Structure et rôles physiologiques pluriels du placenta",
-      "explication_complete": [
-        "Le placenta est un organe mixte, à la fois fœtal (formé par le chorion chevelu) et maternel (formé par la decidua basalis de l'endomètre). Sur le plan ultrastructural, il est constitué de villosités choriales baignant dans des chambres intervilleuses où circule le sang maternel. Cette organisation anatomique garantit une surface d'échange considérable (environ $12\\text{ m}^2$ à terme) tout en évitant tout mélange direct entre le sang fœtal et le sang maternel grâce à la barrière placentaire.",
-        "Le rôle nourricier et respiratoire du placenta s'effectue par des transferts passifs (diffusion simple pour l'oxygène $O_2$ et le dioxyde de carbone $CO_2$, l'eau, les électrolytes) et des transferts actifs (glucose, acides aminés, vitamines) du sang maternel vers le fœtus. Les déchets azotés du fœtus (urée, créatinine) traversent le placenta en sens inverse pour être éliminés par les reins maternels.",
-        "Le rôle protecteur du placenta s'exprime à travers la barrière placentaire qui filtre de nombreuses substances toxiques et des agents pathogènes. Cependant, cette barrière n'est pas absolue : certains virus (rubéole, VIH), des molécules médicamenteuses et l'alcool peuvent la franchir et causer des tératogénèses ou des infections fœtales.",
-        "Enfin, le rôle endocrine du placenta est prépondérant à partir du troisième mois. Il prend le relais du corps jaune en sécrétant de grandes quantités de progestérone et d'œstrogènes, mais aussi des hormones peptidiques spécifiques telles que l'hormone somatotrophique chorionique (hCS ou lactogène placentaire) qui modifie le métabolisme maternel pour privilégier l'apport en glucose au fœtus."
+      "chiffre": "II",
+      "titre": "Le placenta : organe vital d’échanges, de protection et glande endocrine",
+      "chapeau": "Formé à partir du trophoblaste fœtal et de la muqueuse utérine maternelle, le placenta relie la mère et le fœtus par le cordon ombilical sans que leurs sangs ne se mélangent jamais.",
+      "schema_ids": [
+        "svt-24-hormones-grossesse"
       ],
-      "encadres": [
+      "sous_sections": [
         {
-          "type": "METHODE",
-          "titre": "Analyser les échanges fœto-maternels",
-          "contenu": "Pour tout exercice portant sur les flux à travers le placenta, rappelez toujours que le sang fœtal et le sang maternel ne se mélangent jamais. Les échanges se font par simple diffusion selon les gradients de concentration ou par transport actif nécessitant de l'énergie."
+          "lettre": "A",
+          "titre": "Une vaste surface d’échanges nutritifs, respiratoires et excréteurs",
+          "paragraphes": [
+            "Les **villosités choriales** riches en capillaires fœtaux baignent dans les lacunes de sang maternel (surface totale d’échange de 10 à 14 m²). Les sangs maternel et fœtal restent séparés par une fine **barrière placentaire** qui autorise des échanges sélectifs :",
+            "- **De la mère vers le fœtus** : dioxygène ($\\text{O}_2$), nutriments (glucose, acides aminés, acides gras, eau, sels minéraux, vitamines) et **anticorps maternels IgG** (immunité passive protégeant le nouveau-né les premiers mois).",
+            "- **Du fœtus vers la mère** : dioxyde de carbone ($\\text{CO}_2$) et déchets azotés (urée, acide urique), éliminés ensuite par les poumons et les reins maternels."
+          ]
         },
         {
-          "type": "EXEMPLE_RESOLU",
-          "titre": "Exemple d'évaluation de la barrière placentaire",
-          "contenu": "Une substance $X$ de faible poids moléculaire administrée à une patiente à Dakar traverse rapidement le placenta et se retrouve dans le cordon ombilical. Conclusion : La substance $X$ franchit la barrière placentaire par diffusion simple, ce qui démontre que la barrière n'est pas étanche aux petites molécules lipophiles ou hydrosolubles."
+          "lettre": "B",
+          "titre": "Relais placentaire (rôle endocrine) et limites de la barrière protectrice",
+          "paragraphes": [
+            "**Rôle endocrine (relais placentaire)** : à partir de la **8e–10e semaine** (fin du 2e mois), le placenta devient une puissante glande endocrine autonome. Il produit en quantités croissantes **progestérone** et **œstrogènes**, prenant le relais du corps jaune qui régresse alors (tandis que le taux d’HCG baisse). Une ovariectomie après le 3e mois ne provoque donc plus d’avortement.",
+            "**Barrière protectrice sélective mais imparfaite** : le placenta bloque la plupart des bactéries, mais laisse passer de nombreux **virus** (VIH, rubéole, hépatite B), certains parasites (*Plasmodium* du paludisme, *Toxoplasma*), ainsi que l’**alcool**, la **nicotine** et de nombreux **médicaments** tératogènes."
+          ]
         }
       ],
-      "formules": [
-        "\\text{Gradient de pression partielle en } O_2: P_{O_2\\text{ (sang maternel)}} > P_{O_2\\text{ (sang fœtal)}} \\implies \\text{Diffusion nette de } O_2 \\text{ vers le fœtus}"
+      "encadres_svt": [
+        {
+          "type": "attention",
+          "titre": "SUIVI PRÉNATAL AU SÉNÉGAL : PALUDISME ET PRÉVENTION",
+          "contenu": "Au Sénégal, le Programme National de Lutte contre le Paludisme recommande le Traitement Préventif Intermittent (TPI à la sulfadoxine-pyriméthamine) dès le 2e trimestre, l’usage de moustiquaires imprégnées et les consultations prénatales (CPN) régulières : le paludisme placentaire expose en effet au faible poids de naissance et à l’anémie maternelle."
+        }
       ]
     },
     {
-      "titre": "3. Déclenchement hormonal et mécanismes physiologiques de l'accouchement",
-      "explication_complete": [
-        "L'accouchement (parturition) survient au terme d'une gestation d'environ 38 semaines de développement (ou 40 semaines d'aménorrhée). Tout au long de la grossesse, la progestérone sécrétée massivement par le placenta exerce un effet inhibiteur puissant sur le myomètre (muscle utérin), en maintenant son repos et en bloquant l'expression des récepteurs à l'ocytocine.",
-        "À l'approche du terme, on assiste à un vieillissement fonctionnel du placenta couplé à une maturation de l'axe hypothalamo-hypophyso-surrénalien fœtal. Il en résulte une chute brutale de la production de progestérone placentaire et une augmentation concomitante du rapport \\(\\frac{\\text{Œstrogènes}}{\\text{Progestérone}}\\).",
-        "Cette modification hormonale lève l'inhibition du myomètre et stimule la synthèse locale de prostaglandines par l'amnios et le chorion. Les œstrogènes augmentent également le nombre de récepteurs membranaires aux oxytocines au niveau des cellules musculaires utérines.",
-        "L'ocytocine, hormone polypeptidique sécrétée par la post-hypophyse maternelle (et secondairement par le fœtus), se fixe sur ses récepteurs nouvellement exprimés et déclenche des contractions utérines rythmées, intenses et involontaires. Ces contractions reprennent la tête du fœtus contre le col utérin, ce qui déclenche par voie réflexe (réflexe de Ferguson) une libération accrue d'ocytocine, instaurant une boucle de rétroaction positive qui s'amplifie jusqu'à l'expulsion complète du fœtus et de ses annexes (délivrance)."
-      ],
-      "encadres": [
+      "chiffre": "III",
+      "titre": "Le déclenchement neuro-hormonal de l’accouchement",
+      "chapeau": "Vers la fin du 9e mois, un signal parti du fœtus renverse l’équilibre hormonal de la grossesse et met en route le travail d’expulsion.",
+      "sous_sections": [
         {
-          "type": "REGLE",
-          "titre": "Le basculement hormonal de la parturition",
-          "contenu": "La diminution du taux de progestérone conjuguée à l'augmentation des taux d'œstrogènes et d'ocytocine constitue le signal biochimique et endocrinien incontournable du déclenchement du travail obstétrical."
+          "lettre": "A",
+          "titre": "Le basculement hormonal de fin de grossesse",
+          "paragraphes": [
+            "À terme, la glande surrénale du fœtus sécrète du **cortisol** qui agit sur le placenta et provoque une **chute brutale de la sécrétion de progestérone** tandis que le taux d’**œstrogènes** reste élevé. Cette levée du « frein progestéronique » met fin au silence utérin : le myomètre redevient excitable, synthétise massivement des **récepteurs à l’ocytocine** et produit des **prostaglandines** qui ramollissent le col et amorcent les premières contractions."
+          ]
         },
         {
-          "type": "ATTENTION",
-          "titre": "Attention au mécanisme de régulation",
-          "contenu": "Le réflexe de l'accouchement impliquant l'ocytocine est un rare exemple de boucle de rétroaction positive (feed-back positif) dans l'organisme humain, contrairement à la grande majorité des régulations hormonales qui fonctionnent en feed-back négatif."
+          "lettre": "B",
+          "titre": "La boucle de rétrocontrôle positif de l’ocytocine et les trois phases",
+          "paragraphes": [
+            "La poussée de la tête fœtale sur le col de l’utérus stimule des mécanorécepteurs qui envoient des messages nerveux à l’hypothalamus. En réponse, la **posthypophyse** libère de l’**ocytocine**, qui intensifie les contractions du myomètre, ce qui dilate davantage le col et stimule encore plus la sécrétion d’ocytocine (**rétrocontrôle positif** ou réflexe de Ferguson).",
+            "L’accouchement se déroule en trois étapes : (1) **Dilatation du col** (jusqu’à 10 cm) et rupture de la poche des eaux ; (2) **Expulsion du nouveau-né** ; (3) **Délivrance** (expulsion du placenta et des membranes 15 à 30 minutes après la naissance)."
+          ]
         }
       ],
-      "formules": [
-        "\\text{Distension du col utérin} \\xrightarrow{\\text{Voie nerveuse}} \\text{Hypothalamus / Post-hypophyse} \\xrightarrow{\\text{Sécrétion}} \\text{Ocytocine sanguine} \\xrightarrow{\\text{Effet}} \\text{Contraction utérines puissantes}"
+      "encadres_svt": [
+        {
+          "type": "synthese",
+          "titre": "MÉCANISME DU DÉCLENCHEMENT DE L’ACCOUCHEMENT",
+          "contenu": "Cortisol fœtal → Chute de la progestérone (levée du silence utérin) + Rapport Œstrogènes/Progestérone élevé → Prostaglandines + Récepteurs à l’ocytocine → Contractions utérines amplifiées par la boucle positive de l’ocytocine."
+        }
       ]
+    }
+  ],
+  "conclusion": "De la sécrétion précoce d’HCG au relais hormonal du placenta, puis au réflexe positif de l’ocytocine, chaque étape de la gestation et de l’accouchement obéit à une coordination précise entre le fœtus et l’organisme maternel. L’expulsion du placenta lors de la délivrance provoque une chute brutale des stéroïdes sexuels qui va aussitôt déclencher la montée laiteuse : c’est l’objet de la Leçon 25.",
+  "vocabulaire": [
+    {
+      "mot": "Blastocyste",
+      "sens": "Stade embryonnaire (J5–J7) formé du trophoblaste et du bouton embryonnaire qui s’implante dans l’utérus."
+    },
+    {
+      "mot": "Nidation",
+      "sens": "Implantation du blastocyste dans la muqueuse utérine (endomètre) vers le 7e jour après la fécondation."
+    },
+    {
+      "mot": "Corps jaune gravidique",
+      "sens": "Corps jaune maintenu actif pendant le 1er trimestre de grossesse grâce à l’HCG."
+    },
+    {
+      "mot": "Relais placentaire",
+      "sens": "Prise en charge autonome de la sécrétion de progestérone et d’œstrogènes par le placenta dès le 3e mois."
+    },
+    {
+      "mot": "Ocytocine",
+      "sens": "Neurohormone libérée par la posthypophyse qui stimule les contractions du myomètre (et l’éjection du lait)."
+    },
+    {
+      "mot": "Délivrance",
+      "sens": "Troisième étape de l’accouchement correspondant à l’expulsion du placenta et des annexes."
     }
   ],
   "exercices": [
     {
       "numero": 1,
-      "type": "Application",
-      "titre": "Évolution hormonale en début de grossesse",
-      "enonce": "Dans une structure de santé à Thiès, on suit l'évolution des taux plasmatiques de hCG, d'œstrogènes et de progestérone chez une jeune femme depuis l'ovulation jusqu'à la huitième semaine de grossesse. Expliquez l'origine cellulaire de la hCG et son rôle indispensable sur le maintien du corps jaune gravidique.",
-      "corrige_etapes": [
-        "1. Rappeler que la hCG est synthétisée et sécrétée par le trophoblaste du blastocyste dès les premiers stades de la nidation.",
-        "2. Indiquer que la hCG possède une action biologique semblable à la LH hypophysaire.",
-        "3. Expliquer que cette hormone se fixe sur les récepteurs du corps jaune cyclique, l'empêchant de dégénérer et le transformant en corps jaune gravidique.",
-        "4. Conclure que ce maintien garantit la production continue de progestérone indispensable pour conserver l'endomètre intact et bloquer un nouveau cycle."
-      ],
+      "niveau": "Application",
+      "titre": "Principe du test de grossesse",
+      "enonce": "Expliquez pourquoi un test de grossesse urinaire ne peut pas être positif 2 jours après un rapport fécondant, mais le devient dès le premier jour de retard de règles (vers J14 post-fécondation).",
+      "corrige": "À J2 post-fécondation, l’embryon est encore dans la trompe et n’est pas implanté : il ne sécrète pas encore d’**HCG**. La sécrétion d’HCG par le trophoblaste débute lors de la **nidation** (vers J7) et atteint un taux détectable dans le sang et les urines vers J10–J14 (date présumée des règles).",
       "necessite_schema": false
     },
     {
       "numero": 2,
-      "type": "Application",
-      "titre": "Analyse d'un profil d'échange placentaire",
-      "enonce": "À l'hôpital Aristide Le Dantec de Dakar, une étude comparative des gaz du sang montre que la pression partielle en dioxygène est de $100\\text{ mmHg}$ dans le sang maternel au niveau de la chambre intervilleuse, tandis qu'elle est de $30\\text{ mmHg}$ dans le sang capillaire fœtal. Décrivez le mode de transfert du dioxygène et justifiez l'absence de mélange sanguin.",
-      "corrige_etapes": [
-        "1. Constater l'existence d'un gradient de pression partielle en dioxygène favorable au passage du sang maternel vers le sang fœtal ($100\\text{ mmHg} > 30\\text{ mmHg}$).",
-        "2. Conclure que le dioxygène traverse la barrière placentaire par simple diffusion passive.",
-        "3. Préciser que la barrière placentaire est constituée par les couches tissulaires séparant les capillaires fœtaux du sang maternel, empêchant tout contact direct entre les érythrocytes maternels et fœtaux."
-      ],
-      "necessite_schema": true,
-      "description_schema": "Schéma annoté d'une villosité choriale montrant la circulation du sang maternel dans la chambre intervilleuse et du sang fœtal dans le capillaire, avec matérialisation de la barrière placentaire."
+      "niveau": "Application",
+      "titre": "Conséquences d’une ovariectomie pendant la grossesse",
+      "enonce": "Chez une femme enceinte, l’ablation accidentelle des deux ovaires au 1er mois entraîne un avortement spontané, alors que la même opération pratiquée au 4e mois permet la poursuite normale de la grossesse jusqu’au terme. Expliquez cette différence.",
+      "corrige": "Au **1er mois**, seul le **corps jaune gravidique** ovarien produit la progestérone indispensable au maintien de l’endomètre : son ablation provoque une chute de progestérone et l’expulsion de l’embryon.\nAu **4e mois**, le **relais placentaire** a déjà eu lieu : le placenta sécrète lui-même toute la progestérone et les œstrogènes nécessaires, rendant les ovaires dispensables.",
+      "necessite_schema": false
     },
     {
       "numero": 3,
-      "type": "Approfondissement",
-      "titre": "Rôle de la progestérone et de l'ocytocine lors de la parturition",
-      "enonce": "Une parturiente admise dans une clinique à Saint-Louis présente des contractions utérines inefficaces. Le médecin décide d'administrer une perfusion d'une substance analogue à une hormone naturelle pour stimuler le travail. Sachant que le taux de progestérone plasmatique a chuté de manière drastique, identifiez l'hormone administrée et expliquez son mode d'action biochimique.",
-      "corrige_etapes": [
-        "1. Identifier l'hormone administrée : il s'agit de l'ocytocine de synthèse.",
-        "2. Expliquer que la chute préalable de la progestérone a levé l'inhibition du myomètre et permis l'expression des récepteurs membranaires à l'ocytocine.",
-        "3. Décrire l'effet de l'ocytocine : fixation sur ses récepteurs membranaires, entraînant l'entrée massive d'ions calcium \\(Ca^{2+}\\) dans les fibres musculaires lisses utérines et déclenchant des contractions puissantes et synchronisées.",
-        "4. Mentionner la mise en place du mécanisme de rétroaction positive (réflexe de Ferguson) qui amplifie la contraction."
-      ],
+      "niveau": "Approfondissement",
+      "titre": "Échanges placentaires et immunité du nouveau-né",
+      "enonce": "1. Pourquoi les sangs maternel et fœtal ne doivent-ils pas se mélanger au niveau du placenta ?\n2. Citez deux catégories d’éléments bénéfiques et deux catégories d’agents dangereux capables de traverser la barrière placentaire.",
+      "corrige": "1. La mère et le fœtus peuvent avoir des **groupes sanguins différents** (système ABO ou Rhésus) : un mélange déclencherait une réaction immunitaire d’agglutination ou d’hémolyse grave.\n2. Éléments bénéfiques : **dioxygène / nutriments (glucose)** et **anticorps IgG maternels**. Agents dangereux : **virus (VIH, rubéole)** et **substances toxiques (alcool, nicotine, médicaments tératogènes)**.",
       "necessite_schema": false
     },
     {
       "numero": 4,
-      "type": "Sujet_Examen",
-      "titre": "Synthèse sur les fonctions endocrines de la grossesse à l'accouchement",
-      "enonce": "Au Sénégal, la surveillance de la grossesse (consultations prénatales) repose sur la compréhension des grands équilibres endocriniens. À partir de vos connaissances et d'un raisonnement rigoureux, rédigez un texte structuré expliquant comment le placenta devient le pivot endocrinien de la gestation et comment sa sénescence relative conduit au déclenchement de l'accouchement.",
-      "corrige_etapes": [
-        "1. Introduction : Poser le problème de la transition endocrine entre le corps jaune initial et le placenta mature, puis annoncer le plan (rôle du placenta en cours de grossesse et basculement hormonal menant à l'accouchement).",
-        "2. Première partie : En début de grossesse, maintien par la hCG, puis prise de relais totale par le placenta qui sécrète de façon autonome de grandes quantités de progestérone et d'œstrogènes assurant l'immobilité utérine.",
-        "3. Seconde partie : À terme, vieillissement placentaire, chute de la progestérone, élévation du rapport œstrogènes/progestérone et sensibilisation du myomètre.",
-        "4. Troisième partie : Rôle clé de l'ocytocine et des prostaglandines dans le déclenchement des contractions et l'expulsion du fœtus (rétroaction positive).",
-        "5. Conclusion : Résumé synthétique montrant l'harmonie des régulations hormonales dans la réussite de la gestation et de l'accouchement."
-      ],
+      "niveau": "Approfondissement",
+      "titre": "Mode d’action du RU 486 (mifépristone)",
+      "enonce": "La mifépristone (RU 486) est une molécule de synthèse dont la structure spatiale est très proche de celle de la progestérone. Elle se fixe sur les récepteurs utérins à la progestérone sans les activer.\nExpliquez ses effets sur l’endomètre et le myomètre en début de grossesse.",
+      "corrige": "En occupant les récepteurs utérins sans les activer (antagoniste compétitif), le RU 486 bloque l’action de la progestérone. L’endomètre n’est plus maintenu et se détache, tandis que le silence utérin est levé, permettant les contractions du myomètre et l’expulsion de l’embryon.",
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "niveau": "Sujet_Examen",
+      "titre": "Type BAC S2 — Analyse des courbes hormonales de grossesse",
+      "enonce": "En vous appuyant sur l’évolution comparée de l’HCG, de la progestérone et des œstrogènes du 1er au 9e mois :\n1. Expliquez la corrélation entre le pic d’HCG au 2e mois et le maintien de la progestérone.\n2. Expliquez pourquoi la progestérone continue d’augmenter du 4e au 9e mois alors que l’HCG a fortement chuté.\n3. Indiquez l’événement hormonal majeur qui survient juste avant l’accouchement et sa conséquence sur le myomètre.",
+      "corrige": "1. Au 1er trimestre, le pic d’**HCG** stimule le **corps jaune gravidique** et assure le maintien de sa sécrétion de progestérone.\n2. À partir du 3e mois, le **placenta** prend le relais (relais placentaire) et sécrète de manière autonome des doses croissantes de progestérone et d’œstrogènes, indépendamment de l’HCG.\n3. Juste avant le terme, le taux de **progestérone chute brutalement** tandis que les œstrogènes restent élevés : le silence utérin est levé, le myomètre devient sensible à l’**ocytocine** et aux prostaglandines, déclenchant les contractions de l’accouchement.",
+      "necessite_schema": true
+    },
+    {
+      "numero": 6,
+      "niveau": "Sujet_Examen",
+      "titre": "Type BAC S2 — Rôle du fœtus dans le déclenchement de la parturition",
+      "enonce": "Chez la brebis, la destruction de l’hypophyse ou des glandes surrénales du fœtus prolonge anormalement la gestation bien au-delà du terme. Inversement, l’injection de cortisol au fœtus déclenche un accouchement prématuré en quelques jours.\nDéduisez le rôle du fœtus dans le déclenchement de l’accouchement et résumez la cascade hormonale qui s’ensuit.",
+      "corrige": "Ces expériences montrent que le **signal déclencheur de l’accouchement provient du fœtus lui-même** (axe hypophyso-surrénalien fœtal → sécrétion de **cortisol**). Le cortisol fœtal agit sur le placenta pour faire chuter la **progestérone** et augmenter le rapport œstrogènes/progestérone, ce qui stimule les **prostaglandines**, multiplie les récepteurs à l’**ocytocine** sur le myomètre et enclenche le réflexe positif de l’ocytocine.",
       "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "Quelle est l'origine cellulaire précise de l'hormone hCG sécrétée en début de grossesse ?",
+      "question": "Vers quel jour après la fécondation a lieu la nidation ?",
       "options": [
-        "L'ovaire",
-        "Le trophoblaste de l'embryon",
-        "La post-hypophyse",
-        "L'endomètre maternel"
+        "J1",
+        "J7",
+        "J14",
+        "J28"
       ],
       "correctIndex": 1,
-      "explanation": "La hCG est sécrétée par les cellules du trophoblaste du blastocyste dès l'implantation pour sauver le corps jaune de la dégénérescence."
+      "explanation": "Le blastocyste s’implante dans l’endomètre vers le 7e jour."
     },
     {
-      "question": "Quel est le rôle principal du corps jaune gravidique au cours des deux premiers mois de la grossesse ?",
+      "question": "Quelle structure embryonnaire sécrète l’HCG ?",
       "options": [
-        "Sécréter de la FSH pour stimuler la folliculogenèse",
-        "Sécréter de la progestérone et des œstrogènes pour maintenir l'endomètre",
-        "Produire de l'ocytocine pour déclencher l'accouchement",
-        "Assurer les échanges nutritifs directs avec le fœtus"
+        "Le trophoblaste",
+        "Le corps jaune",
+        "L’hypophyse",
+        "Le myomètre"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le trophoblaste (futur placenta) sécrète l’HCG dès la nidation."
+    },
+    {
+      "question": "Quel est le rôle principal de l’HCG ?",
+      "options": [
+        "Déclencher l’accouchement",
+        "Maintenir le corps jaune gravidique en début de grossesse",
+        "Provoquer les règles",
+        "Stimuler la lactation"
       ],
       "correctIndex": 1,
-      "explanation": "Le corps jaune gravidique produit des taux élevés de progestérone et d'œstrogènes qui maintiennent la muqueuse utérine et empêchent les menstruations."
+      "explanation": "L’HCG empêche la régression du corps jaune durant le 1er trimestre."
     },
     {
-      "question": "Comment s'effectuent les échanges de dioxygène à travers la barrière placentaire ?",
+      "question": "Que signifie le « relais placentaire » ?",
       "options": [
-        "Par transport actif avec consommation d'ATP",
-        "Par pinocytose",
-        "Par diffusion simple selon le gradient de pression partielle",
-        "Par mélange direct du sang maternel et fœtal"
-      ],
-      "correctIndex": 2,
-      "explanation": "Le dioxygène diffuse passivement du sang maternel vers le sang fœtal grâce à un gradient de pression partielle favorable."
-    },
-    {
-      "question": "Quel est l'effet principal de la progestérone sur le myomètre tout au long de la gestation ?",
-      "options": [
-        "Une stimulation permanente des contractions",
-        "Un relâchement et un maintien du repos utérin",
-        "La destruction des récepteurs à l'œstrogène",
-        "La sécrétion d'ocytocine"
+        "Le mélange des sangs mère/fœtus",
+        "La prise en charge de la sécrétion de progestérone/œstrogènes par le placenta",
+        "L’expulsion du placenta",
+        "La coupure du cordon ombilical"
       ],
       "correctIndex": 1,
-      "explanation": "La progestérone exerce une action tocolytique puissante, inhibant les contractions utérines pour protéger la grossesse contre une expulsion prématurée."
+      "explanation": "Dès le 2e–3e mois, le placenta assure seul la production des hormones de grossesse."
     },
     {
-      "question": "Quel événement hormonal caractérise directement le déclenchement de l'accouchement chez la femme ?",
+      "question": "Les sangs maternel et fœtal se mélangent-ils dans le placenta ?",
       "options": [
-        "Une augmentation massive de la progestérone",
-        "Une chute brutale de la progestérone placentaire",
-        "Un arrêt total de la sécrétion de hCG",
-        "Une disparition des récepteurs à l'ocytocine"
+        "Oui, totalement",
+        "Non, ils sont séparés par la barrière placentaire",
+        "Seulement au 9e mois",
+        "Uniquement pour les globules rouges"
       ],
       "correctIndex": 1,
-      "explanation": "La baisse de la progestérone lève l'inhibition du myomètre et permet l'action contracturante de l'ocytocine."
+      "explanation": "Les échanges se font par diffusion et transport à travers la barrière placentaire sans mélange sanguin."
     },
     {
-      "question": "Quel type de régulation hormonale illustre l'action de l'ocytocine lors de la phase d'expulsion de l'accouchement ?",
+      "question": "Quels anticorps maternels traversent le placenta pour protéger le fœtus ?",
       "options": [
-        "Une rétroaction négative (feed-back négatif)",
-        "Une rétroaction positive (feed-back positif)",
-        "Une régulation strictement nerveuse sans hormone",
-        "Une inhibition par rétro-inhibition"
+        "Les IgM",
+        "Les IgG",
+        "Les IgE",
+        "Aucun anticorps"
       ],
       "correctIndex": 1,
-      "explanation": "L'ocytocine stimule les contractions qui étirent le col, ce qui entraîne une libération supplémentaire d'ocytocine (rétroaction positive)."
+      "explanation": "Les IgG maternelles traversent le placenta et confèrent une immunité passive au nouveau-né."
+    },
+    {
+      "question": "Quelle hormone maintient le silence utérin pendant la grossesse ?",
+      "options": [
+        "La progestérone",
+        "L’ocytocine",
+        "La LH",
+        "L’adrénaline"
+      ],
+      "correctIndex": 0,
+      "explanation": "La progestérone inhibe les contractions du myomètre."
+    },
+    {
+      "question": "Quelle hormone posthypophysaire amplifie les contractions utérines à l’accouchement ?",
+      "options": [
+        "La prolactine",
+        "L’ocytocine",
+        "La FSH",
+        "L’HCG"
+      ],
+      "correctIndex": 1,
+      "explanation": "L’ocytocine agit par boucle de rétrocontrôle positif (réflexe de Ferguson)."
+    },
+    {
+      "question": "Quel signal fœtal contribue au déclenchement de l’accouchement ?",
+      "options": [
+        "Le cortisol surrénalien fœtal",
+        "L’insuline",
+        "La testostérone",
+        "La bile"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le cortisol fœtal induit la chute placentaire de progestérone à terme."
+    },
+    {
+      "question": "Comment nomme-t-on la 3e phase de l’accouchement (expulsion du placenta) ?",
+      "options": [
+        "La nidation",
+        "La délivrance",
+        "La segmentation",
+        "L’aménorrhée"
+      ],
+      "correctIndex": 1,
+      "explanation": "La délivrance suit la naissance de 15 à 30 minutes."
+    },
+    {
+      "question": "Pourquoi les règles s’arrêtent-elles pendant la grossesse ?",
+      "options": [
+        "Parce que le taux de progestérone reste élevé",
+        "Parce que l’utérus disparaît",
+        "Parce que la FSH est trop forte",
+        "Parce que le sang coagule"
+      ],
+      "correctIndex": 0,
+      "explanation": "La persistance de taux élevés de progestérone et d’œstrogènes empêche la desquamation de l’endomètre."
+    },
+    {
+      "question": "La barrière placentaire bloque-t-elle l’alcool et le VIH ?",
+      "options": [
+        "Oui, totalement",
+        "Non, l’alcool et certains virus comme le VIH peuvent la traverser",
+        "Elle bloque l’alcool mais pas l’eau",
+        "Elle ne laisse passer que le glucose"
+      ],
+      "correctIndex": 1,
+      "explanation": "L’alcool, la nicotine et certains virus (VIH, rubéole) franchissent la barrière placentaire."
     }
   ],
   "fiche_memo": [
-    "Le blastocyste sécrète la hCG dès la nidation, ce qui maintient le corps jaune gravidique actif en début de grossesse.",
-    "Le placenta assure un rôle multiple : nourricier, respiratoire, protecteur et endocrine majeur.",
-    "La barrière placentaire permet les échanges par diffusion et transport actif sans aucun mélange des sangs fœtal et maternel.",
-    "La progestérone placentaire maintient le myomètre au repos (effet inhibiteur sur les contractions) tout au long de la gestation.",
-    "Le déclenchement du travail est provoqué par la chute de la progestérone, l'élévation des œstrogènes et la libération d'ocytocine.",
-    "Le réflexe de Ferguson repose sur une boucle de rétroaction positive amplifiant les contractions utérines jusqu'à l'expulsion."
+    "J1–J7 : segmentation (morula → blastocyste) et nidation dans l’endomètre.",
+    "1er trimestre : le trophoblaste sécrète l’HCG (base du test de grossesse) qui maintient le corps jaune gravidique (progestérone + œstrogènes).",
+    "Relais placentaire (2e–3e mois) : le placenta assure les échanges (O₂, nutriments, IgG ↔ CO₂, urée), la sécrétion autonome de progestérone/œstrogènes et une barrière protectrice sélective (mais perméable à alcool, nicotine, VIH, rubéole).",
+    "Accouchement : cortisol fœtal → chute de progestérone → prostaglandines + récepteurs à l’ocytocine → boucle positive de l’ocytocine → Dilatation, Expulsion, Délivrance."
   ],
   "lexique": [
     {
-      "terme": "HCG",
-      "definition": "Gonadotrophine chorionique humaine, hormone glycoprotéique sécrétée par le trophoblaste embryonnaire qui maintient le corps jaune au début de la grossesse."
+      "terme": "Trophoblaste",
+      "definition": "Couche cellulaire périphérique du blastocyste à l’origine du placenta et de l’HCG."
     },
     {
-      "terme": "Placenta",
-      "definition": "Organe mixte fœto-maternel assurant les fonctions d'échanges métaboliques, respiratoires et de sécrétion hormonale entre la mère et le fœtus."
+      "terme": "Villosités choriales",
+      "definition": "Repliements très vascularisés du placenta maximisant la surface d’échange mère-fœtus."
     },
     {
-      "terme": "Barrière placentaire",
-      "definition": "Ensemble des structures histologiques séparant le sang maternel du sang fœtal dans les villosités choriales."
+      "terme": "Prostaglandines",
+      "definition": "Médiateurs lipidiques locaux stimulant la maturation du col et les contractions utérines."
     },
     {
-      "terme": "Myomètre",
-      "definition": "Tissu musculaire lisse de la paroi utérine, cible principale des hormones régulant la contraction lors de l'accouchement."
+      "terme": "Tératogène",
+      "definition": "Se dit d’une substance ou d’un agent capable de provoquer des malformations embryonnaires."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Nidation",
+      "front": "À quel stade et quel jour l’embryon s’implante-t-il ?",
+      "back": "Au stade blastocyste, vers le 7e jour après la fécondation."
     },
     {
-      "terme": "Ocytocine",
-      "definition": "Hormone polypeptidique neurohypophysaire qui stimule puissamment la contraction des fibres musculaires lisses du myomètre au moment de l'accouchement."
+      "tag": "HCG",
+      "front": "Quel est le rôle biologique de l’HCG ?",
+      "back": "Sécrétée par le trophoblaste, elle maintient le corps jaune gravidique et sa sécrétion de progestérone durant le 1er trimestre."
     },
     {
-      "terme": "Parturition",
-      "definition": "Ensemble des mécanismes physiologiques conduisant à l'expulsion du fœtus et du placenta hors de l'utérus (accouchement)."
+      "tag": "Placenta",
+      "front": "Quelles sont les 4 fonctions du placenta ?",
+      "back": "1) Échanges nutritifs/respiratoires/excréteurs ; 2) Rôle endocrine (relais placentaire) ; 3) Transfert d’IgG ; 4) Barrière sélective."
+    },
+    {
+      "tag": "Relais",
+      "front": "Pourquoi une ovariectomie au 4e mois n’interrompt-elle pas la grossesse ?",
+      "back": "Car dès le 2e–3e mois, le placenta produit seul assez de progestérone et d’œstrogènes (relais placentaire)."
+    },
+    {
+      "tag": "Terme",
+      "front": "Quel événement hormonal lève le silence utérin à l’accouchement ?",
+      "back": "La chute brutale de la progestérone (induite par le cortisol fœtal), face à des œstrogènes élevés."
+    },
+    {
+      "tag": "Réflexe",
+      "front": "Comment agit l’ocytocine pendant le travail ?",
+      "back": "Par rétrocontrôle positif (réflexe de Ferguson) : dilatation du col → sécrétion d’ocytocine → contractions plus fortes."
     }
   ],
   "metadata_future": {
     "wolof_pret": false
-  },
-  "partie": "Programme officiel",
-  "resume_court": "Ce chapitre détaille le maintien de la gestation par la hCG et le corps jaune, l'anatomie et les fonctions physiologiques du placenta, ainsi que les mécanismes endocriniens du déclenchement de l'accouchement."
+  }
 }

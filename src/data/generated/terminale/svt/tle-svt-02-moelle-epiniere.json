@@ -3,7 +3,7 @@
   "niveau": "terminale",
   "serie": "S1, S2",
   "matiere": "svt",
-  "partie": "Partie 1 · Relations avec le milieu extérieur et Neurophysiologie",
+  "partie": "Partie I — Relations de l’organisme avec le milieu extérieur",
   "numero_chapitre": 2,
   "titre_chapitre": "Organisation de la moelle épinière",
   "resume_court": "Anatomie macroscopique et coupe transversale de la moelle épinière, nerfs rachidiens et racines (postérieure à ganglion spinal, antérieure), expériences historiques de Bell et Magendie, dégénérescence wallérienne et rôle de centre réflexe et de conducteur.",
@@ -23,415 +23,123 @@
   "diagnostic_quiz": [
     {
       "question": "Comment est disposée la substance grise sur une coupe transversale de la moelle épinière ?",
-      "choices": [
+      "options": [
         "En périphérie sous forme d'un cortex plissé",
         "Au centre, en forme de papillon ou de lettre H, entourée par la substance blanche",
         "Uniquement dans les racines postérieures",
         "Exclusivement autour de la dure-mère"
       ],
-      "answerIndex": 1,
+      "correctIndex": 1,
       "explanation": "Contrairement au cerveau, la moelle épinière possède une substance grise centrale en forme de H (ou papillon) et une substance blanche périphérique."
     },
     {
       "question": "Quelle structure anatomique permet de reconnaître immédiatement la racine postérieure (dorsale) d'un nerf rachidien ?",
-      "choices": [
+      "options": [
         "L'absence totale de fibres nerveuses",
         "La présence d'un renflement appelé ganglion spinal",
         "Sa fusion directe avec le cervelet",
         "Sa couleur exclusivement verte"
       ],
-      "answerIndex": 1,
+      "correctIndex": 1,
       "explanation": "La racine dorsale (postérieure) porte un renflement caractéristique, le ganglion spinal, qui renferme les corps cellulaires des neurones sensitifs en T."
     },
     {
       "question": "Selon les expériences de Bell et Magendie, la section de la racine antérieure (ventrale) d'un nerf rachidien provoque :",
-      "choices": [
+      "options": [
         "Une perte de sensibilité sans paralysie",
         "Une paralysie des muscles innervés sans perte de sensibilité",
         "Une perte simultanée de la sensibilité et de la motricité",
         "Aucun trouble particulier"
       ],
-      "answerIndex": 1,
+      "correctIndex": 1,
       "explanation": "La racine ventrale contient uniquement des fibres motrices (efférentes) : sa section entraîne une paralysie motrice tandis que la sensibilité (véhiculée par la racine dorsale) reste intacte."
     }
   ],
   "sections": [
     {
-      "titre": "1. Topographie, protection et anatomie externe de la moelle épinière",
+      "titre": "I. Organisation anatomique de la moelle épinière",
       "sous_sections": [
         {
-          "numero": "1.1",
+          "numero": "A",
           "titre": "Situation dans le canal rachidien et moyens de protection",
-          "explication_complete": [
-            "La moelle épinière est un long cordon nerveux blanchâtre, cylindrique et légèrement aplati d'avant en arrière, qui prolonge le bulbe rachidien à partir du trou occipital. Chez l'adulte humain, elle mesure environ $42$ à $45\\text{ cm}$ de long pour un diamètre moyen de $1\\text{ cm}$ et une masse d'environ $30\\text{ g}$. Elle présente deux renflements correspondant aux zones d'émergence des nerfs destinés aux membres : le renflement cervical (membres supérieurs) et le renflement lombaire (membres inférieurs).",
-            "Elle ne descend pas jusqu'au bas de la colonne vertébrale : elle s'arrête au niveau du disque intervertébral entre la 1re et la 2e vertèbre lombaire (L1–L2), en formant le cône médullaire, prolongé par un filament conjonctif non nerveux (le filum terminal) entouré d'un faisceau de racines nerveuses descendantes appelé la queue de cheval.",
-            "Tout comme l'encéphale, la moelle épinière bénéficie d'un triple système de protection : (1) une protection osseuse rigide mais articulée assurée par le canal rachidien formé par l'empilement des vertèbres (colonne vertébrale) ; (2) une protection membraneuse assurée par les trois méninges rachidiennes (de l'extérieur vers l'intérieur : dure-mère, arachnoïde et pie-mère), séparées de l'os vertébral par un espace épidural riche en graisse et en veines (site de l'anesthésie péridurale) ; (3) une protection hydraulique assurée par le liquide céphalo-rachidien (LCR) circulant dans l'espace sous-arachnoïdien et dans le fin canal central de l'épendyme."
-          ],
-          "formules": [
-            "L_{\\text{moelle}} \\approx 45\\text{ cm} \\quad | \\quad \\text{Arrêt anatomique : } L_1 - L_2 \\quad | \\quad \\text{Nerfs rachidiens} = 31\\text{ paires}"
-          ],
-          "tableau": {
-            "titre": "Répartition des 31 paires de nerfs rachidiens (spinaux) chez l'Homme",
-            "colonnes": ["Région vertébrale", "Nombre de paires", "Territoires principalement innervés"],
-            "lignes": [
-              ["Cervicale (C1–C8)", "8 paires", "Cou, diaphragme (nerf phrénique), membres supérieurs"],
-              ["Thoracique / Dorsale (T1–T12)", "12 paires", "Cage thoracique, muscles intercostaux, paroi abdominale"],
-              ["Lombaire (L1–L5)", "5 paires", "Bassin, face antérieure et interne des membres inférieurs"],
-              ["Sacrée (S1–S5)", "5 paires", "Face postérieure des membres inférieurs (nerf sciatique), périnée"],
-              ["Coccygienne (Co1)", "1 paire", "Région coccygienne"]
-            ]
-          },
-          "methode": {
-            "titre": "Comparer la protection de l'encéphale et de la moelle épinière",
-            "etapes": [
-              "Identifier les points communs : triple protection (os + 3 méninges Dure-mère / Arachnoïde / Pie-mère + LCR dans l'espace sous-arachnoïdien).",
-              "Noter les deux différences majeures : (a) l'os est immobile pour l'encéphale (crâne) mais articulé pour la moelle (vertèbres) ; (b) la dure-mère rachidienne n'est pas accolée à l'os (présence de l'espace épidural graisseux amortisseur)."
-            ]
-          },
-          "exemple_resolu": {
-            "titre": "Conséquences du niveau d'une fracture vertébrale",
-            "enonce": "Lors d'un accident de la circulation sur la route de Mbour, un patient subit une section complète de la moelle épinière au niveau thoracique T10, tandis qu'un second patient subit une section au niveau cervical C5. Comparer les déficits moteurs attendus chez ces deux patients.",
-            "etapes": [
-              "Les commandes motrices volontaires descendent de l'encéphale par la moelle épinière pour rejoindre les nerfs rachidiens situés en dessous.",
-              "En cas de section en T10 (sous le renflement cervical), les membres supérieurs (commandés par C5–T1) restent intacts, mais les membres inférieurs sont paralysés : c'est une paraplégie.",
-              "En cas de section en C5 (au-dessus ou au début du renflement cervical), les quatre membres sont privés des commandes descendantes : c'est une tétraplégie."
-            ],
-            "conclusion": "Plus la lésion médullaire est haute (proche de l'encéphale), plus l'étendue des territoires paralysés et insensibles sous la lésion est importante."
-          },
-          "attention": {
-            "titre": "31 paires de nerfs rachidiens vs 12 paires de nerfs crâniens",
-            "contenu": "Ne pas confondre les 12 paires de nerfs crâniens (reliés à l'encéphale) et les 31 paires de nerfs rachidiens ou spinaux (reliés symétriquement à la moelle épinière)."
-          }
+          "contenu": [
+            "La **moelle épinière** est un cordon nerveux blanchâtre d'environ $45\\text{ cm}$ de long et $1\\text{ cm}$ de diamètre, logé dans le **canal rachidien** formé par l'empilement des vertèbres. Chez l'adulte, elle s'arrête au niveau des vertèbres lombaires **L1–L2** (cône médullaire) et se prolonge par la **queue de cheval**. De part et d'autre émergent symétriquement **31 paires de nerfs rachidiens**.",
+            "Elle bénéficie d'une triple protection comparable à celle de l'encéphale : les **vertèbres** (os articulés), les **trois méninges rachidiennes** (dure-mère séparée de l'os par un espace épidural graisseux, arachnoïde et pie-mère nourricière) et le **liquide céphalo-rachidien (LCR)** présent dans l'espace sous-arachnoïdien et dans le canal de l'épendyme."
+          ]
         },
         {
-          "numero": "1.2",
-          "titre": "Structure d'une coupe transversale de la moelle épinière",
-          "explication_complete": [
-            "L'observation à la loupe binoculaire et au microscope optique d'une coupe transversale colorée de moelle épinière révèle une symétrie bilatérale remarquable divisée en deux moitiés (gauche et droite) par deux sillons médians :",
-            "- Le sillon médian postérieur (ou dorsal) : étroit, profond et fin, qui atteint presque la substance grise.",
-            "- Le sillon médian antérieur (ou ventral) : plus large, plus ouvert et moins profond.",
-            "Au centre se trouve la substance grise, dessinant une forme caractéristique en papillon ou en lettre H. Elle présente de chaque côté deux prolongements : la corne postérieure (dorsale), fine et effilée, qui se prolonge presque jusqu'à la périphérie ; et la corne antérieure (ventrale), plus large, massive et arrondie. Dans la région thoracique existe aussi une petite corne latérale (système végétatif). La barre horizontale du H (commissure grise) est percée en son centre par un très fin conduit contenant du LCR : le canal de l'épendyme.",
-            "À la périphérie, tout autour de la substance grise, s'étend la substance blanche, organisée en trois paires de cordons (cordons postérieurs, latéraux et antérieurs) formés de faisceaux d'axones myélinisés ascendants (voies sensitives vers l'encéphale) et descendants (voies motrices venant de l'encéphale).",
-            "De chaque côté de la moelle épinière se détachent deux racines qui se rejoignent rapidement au niveau du trou de conjugaison pour former un nerf rachidien unique : la racine postérieure (dorsale), reconnaissable à son renflement appelé ganglion spinal, et la racine antérieure (ventrale), dépourvue de ganglion."
+          "numero": "B",
+          "titre": "Coupe transversale : substances grise et blanche, racines rachidiennes",
+          "contenu": [
+            "En coupe transversale, la moelle épinière présente une symétrie bilatérale marquée par deux sillons médians : le **sillon médian dorsal** (étroit et profond) et le **sillon médian ventral** (large et peu profond). La **substance blanche** est périphérique (organisée en cordons conducteurs), tandis que la **substance grise** est centrale, en forme de **H** ou de papillon, avec deux **cornes dorsales** fines, deux **cornes ventrales** massives et un conduit central rempli de LCR, le **canal de l'épendyme**.",
+            "Chaque nerf rachidien se rattache à la moelle par deux racines : la **racine dorsale** (postérieure), reconnaissable à son renflement appelé **ganglion spinal**, et la **racine ventrale** (antérieure), dépourvue de ganglion."
           ],
-          "formules": [
-            "\\text{Nerf rachidien (mixte)} = \\text{Racine dorsale (avec ganglion spinal)} + \\text{Racine ventrale (sans ganglion)}"
+          "schema_ids": [
+            "schema-coupe-moelle"
           ],
-          "tableau": {
-            "titre": "Critères permettant d'orienter une coupe transversale de moelle épinière",
-            "colonnes": ["Repère anatomique", "Face dorsale (postérieure)", "Face ventrale (antérieure)"],
-            "lignes": [
-              ["Sillon médian", "Étroit et profond", "Large et peu profond"],
-              ["Corne de substance grise", "Fine et effilée (corne postérieure)", "Large et massive (corne antérieure)"],
-              ["Racine nerveuse associée", "Racine postérieure portant le ganglion spinal", "Racine antérieure sans ganglion"]
-            ]
-          },
-          "methode": {
-            "titre": "Orientier et annoter sans erreur une coupe de moelle épinière au BAC",
-            "etapes": [
-              "Repérer d'abord le ganglion spinal sur une racine : il indique immédiatement la face DORSALE (postérieure).",
-              "Vérifier la cohérence avec les trois autres repères : sillon dorsal fin et profond + corne dorsale fine ; en face, sillon ventral large + corne ventrale massive.",
-              "Placer toujours les 10 légendes indispensables : sillon postérieur, sillon antérieur, substance blanche, substance grise, corne postérieure, corne antérieure, canal de l'épendyme, racine postérieure avec ganglion spinal, racine antérieure, nerf rachidien."
-            ]
-          },
-          "exemple_resolu": {
-            "titre": "Orientation d'une coupe microscopique sans racines visibles",
-            "enonce": "Sur une microphotographie de coupe transversale de moelle épinière de lapin, les racines ont été arrachées lors de la préparation. En haut du cliché, le sillon est étroit et profond et les cornes de substance grise sont effilées. En bas, le sillon est large et les cornes sont massives et riches en gros corps cellulaires étoilés. Orienter la coupe et identifier les gros corps cellulaires observés en bas.",
-            "etapes": [
-              "Le sillon étroit et profond et les cornes effilées caractérisent la face dorsale (postérieure), donc le haut du cliché est dorsal.",
-              "Le sillon large et les cornes massives caractérisent la face ventrale (antérieure), donc le bas du cliché est ventral.",
-              "Les gros corps cellulaires multipolaires étoilés situés dans la corne antérieure sont les corps cellulaires des motoneurones (neurones moteurs) dont les axones quittent la moelle par la racine antérieure."
-            ],
-            "conclusion": "La coupe est orientée face dorsale en haut, face ventrale en bas, et les gros neurones de la corne ventrale sont des motoneurones."
-          },
-          "attention": {
-            "titre": "Ne jamais inverser face dorsale et face ventrale",
-            "contenu": "Sur certains sujets d'examen, la coupe est présentée face ventrale en haut ! Ne jamais se fier à une position mémorisée par cœur : vérifier systématiquement le ganglion spinal, la forme des cornes et la largeur des sillons."
-          }
+          "encadres_svt": [
+            {
+              "type": "definition",
+              "titre": "ORIENTER UNE COUPE DE MOELLE ÉPINIÈRE",
+              "contenu": "Trois repères identifient la face **dorsale** : sillon médian **étroit et profond**, corne grise **fine et effilée**, et présence du **ganglion spinal** sur la racine dorsale."
+            }
+          ]
         }
       ]
     },
     {
-      "titre": "2. Rôles des racines et du nerf rachidien : expériences de Bell et Magendie",
+      "titre": "II. Rôles des racines rachidiennes : Bell-Magendie et Waller",
       "sous_sections": [
         {
-          "numero": "2.1",
-          "titre": "Les expériences de section de Bell et Magendie (1822)",
-          "explication_complete": [
-            "Au début du XIXe siècle, Charles Bell (1811) puis François Magendie (1822) réalisèrent sur de jeunes chiens une série célèbre d'expériences de section puis d'excitation électrique des racines rachidiennes et du nerf rachidien afin de déterminer le rôle exact de chaque voie nerveuse.",
-            "Expérience 1 — Section du nerf rachidien (tronc commun) : la région du corps innervée par ce nerf perd immédiatement à la fois toute sensibilité (elle ne réagit plus au pincement) et toute motricité (les muscles correspondants sont paralysés). Conclusion : le nerf rachidien est un nerf mixte, contenant à la fois des fibres nerveuses sensitives et des fibres nerveuses motrices.",
-            "Expérience 2 — Section de la racine antérieure (ventrale) seule : les muscles innervés par le nerf rachidien sont totalement paralysés, mais la région cutanée correspondante conserve intacte sa sensibilité (l'animal réagit à la douleur par des cris ou des mouvements d'autres parties du corps). Conclusion : la racine antérieure est exclusivement motrice (elle ne véhicule que des messages moteurs).",
-            "Expérience 3 — Section de la racine postérieure (dorsale) seule (de part ou d'autre du ganglion spinal) : la région innervée devient totalement insensible (anesthésie), mais les muscles conservent leur motricité volontaire et réflexe (si l'animal est stimulé ailleurs). Conclusion : la racine postérieure est exclusivement sensitive (elle ne véhicule que des messages sensitifs)."
-          ],
-          "formules": [
-            "\\text{Loi de Bell-Magendie} : \\text{Racine dorsale} = \\text{Sensitive (afférente)} \\quad | \\quad \\text{Racine ventrale} = \\text{Motrice (efférente)}"
-          ],
-          "tableau": {
-            "titre": "Bilan des expériences de section de Bell et Magendie",
-            "colonnes": ["Structure sectionnée", "Sensibilité du territoire", "Motricité des muscles", "Conclusion fonctionnelle"],
-            "lignes": [
-              ["Nerf rachidien", "Abolie", "Abolie (paralysie)", "Le nerf rachidien est un nerf mixte (sensitif + moteur)"],
-              ["Racine antérieure (ventrale)", "Conservée", "Abolie (paralysie)", "La racine antérieure contient uniquement des fibres motrices"],
-              ["Racine postérieure (dorsale)", "Abolie", "Conservée", "La racine postérieure contient uniquement des fibres sensitives"]
-            ]
-          },
-          "methode": {
-            "titre": "Rédiger une analyse rigoureuse des expériences de Bell et Magendie",
-            "etapes": [
-              "Pour chaque expérience, séparer clairement : (1) le geste expérimental (section de telle racine), (2) l'observation précise (perte de sensibilité ou paralysie), (3) la déduction logique.",
-              "Toujours utiliser le vocabulaire exact : « fibres sensitives (afférentes) » pour la racine dorsale, « fibres motrices (efférentes) » pour la racine ventrale, et « nerf mixte » pour le nerf rachidien."
-            ]
-          },
-          "exemple_resolu": {
-            "titre": "Interprétation d'une double section controlatérale",
-            "enonce": "Chez un animal de laboratoire, on sectionne la racine postérieure droite et la racine antérieure gauche correspondant aux deux pattes postérieures. Décrire les réactions observées lorsqu'on pince : (a) la patte droite ; (b) la patte gauche.",
-            "etapes": [
-              "(a) Pincement de la patte droite : la racine postérieure droite (sensitive) étant coupée, aucun message nerveux sensitif ne parvient à la moelle épinière. L'animal ne ressent rien et ne fait aucun mouvement.",
-              "(b) Pincement de la patte gauche : la racine postérieure gauche est intacte, donc le message sensitif atteint la moelle épinière et monte jusqu'à l'encéphale (l'animal ressent la douleur). En revanche, la racine antérieure gauche (motrice) étant coupée, la patte gauche est paralysée et ne peut pas se retirer ; seule la patte droite (dont la racine motrice est intacte) peut bouger par réflexe croisé."
-            ],
-            "conclusion": "Cet exercice démontre que la sensibilité dépend de la racine dorsale et l'exécution motrice de la racine ventrale."
-          },
-          "attention": {
-            "titre": "Sens de conduction : afférent vs efférent",
-            "contenu": "Un message sensitif est AFFÉRENT (il arrive vers le centre nerveux par la racine dorsale). Un message moteur est EFFÉRENT (il sort du centre nerveux vers le muscle par la racine ventrale)."
-          }
+          "numero": "A",
+          "titre": "Expériences de section et de stimulation de Bell et Magendie",
+          "contenu": [
+            "Les expériences de section puis d'excitation électrique menées par **Bell et Magendie (1822)** démontrent que : la section du **nerf rachidien** abolit à la fois sensibilité et motricité (c'est un **nerf mixte**) ; la section de la **racine ventrale** entraîne une paralysie sans perte de sensibilité, et l'excitation de son bout périphérique déclenche une contraction musculaire (elle est exclusivement **motrice**, conduction centrifuge) ; la section de la **racine dorsale** supprime la sensibilité sans paralysie, et l'excitation de son bout central provoque douleur et réflexe (elle est exclusivement **sensitive**, conduction centripète)."
+          ]
         },
         {
-          "numero": "2.2",
-          "titre": "Expériences d'excitation des bouts centraux et périphériques",
-          "explication_complete": [
-            "Pour préciser non seulement la nature des fibres mais aussi le sens de propagation de l'influx nerveux dans chaque racine, Magendie a complété les sections par des stimulations électriques sur les deux extrémités sectionnées : le bout central (encore relié à la moelle épinière) et le bout périphérique (relié au nerf rachidien et aux organes).",
-            "1. Après section de la racine antérieure (ventrale) :",
-            "- Stimulation du bout périphérique : provoque immédiatement une contraction vigoureuse des muscles innervés. L'influx nerveux moteur circule donc de la moelle vers le muscle (sens centrifuge / efférent).",
-            "- Stimulation du bout central : ne provoque aucun effet (ni contraction, ni sensation de douleur). L'influx ne remonte pas vers la moelle par cette racine.",
-            "2. Après section de la racine postérieure (dorsale) :",
-            "- Stimulation du bout périphérique : ne produit aucun effet (ni mouvement, ni sensation), car l'influx ne peut pas se propager vers les muscles par cette racine.",
-            "- Stimulation du bout central : provoque une vive réaction de douleur (cris, agitation) et éventuellement un mouvement réflexe des muscles dont la racine ventrale est intacte. L'influx nerveux sensitif circule donc de la périphérie vers la moelle épinière (sens centripète / afférent)."
+          "numero": "B",
+          "titre": "Dégénérescence wallérienne et localisation des corps cellulaires",
+          "contenu": [
+            "D'après le principe de la **dégénérescence wallérienne** (Waller, 1850), tout segment de fibre nerveuse séparé de son corps cellulaire nucléé dégénère en quelques jours. Après section de la racine ventrale ($S_1$), seul le bout périphérique dégénère : les corps cellulaires des **motoneurones** siègent donc dans la **corne ventrale** de la moelle.",
+            "Après section de la racine dorsale entre la moelle et le ganglion spinal ($S_2$), c'est le bout central (côté moelle) qui dégénère ; après section en aval du ganglion ($S_3$), c'est le bout périphérique qui dégénère : les corps cellulaires des **neurones sensitifs** (neurones unipolaires en T) siègent donc dans le **ganglion spinal**."
           ],
-          "formules": [
-            "\\text{Sens du message} : \\text{Récepteur} \\xrightarrow{\\text{Racine dorsale (centripète)}} \\text{Moelle} \\xrightarrow{\\text{Racine ventrale (centrifuge)}} \\text{Muscle}"
+          "schema_ids": [
+            "schema-bell-magendie-waller"
           ],
-          "tableau": {
-            "titre": "Résultats des stimulations des bouts centraux et périphériques (Bell et Magendie)",
-            "colonnes": ["Racine sectionnée", "Stimulation du bout périphérique", "Stimulation du bout central", "Sens de conduction démontré"],
-            "lignes": [
-              ["Racine antérieure (ventrale)", "Contraction musculaire", "Aucun effet", "Centrifuge (efférent) : moelle → muscle"],
-              ["Racine postérieure (dorsale)", "Aucun effet", "Douleur + réaction réflexe", "Centripète (afférent) : récepteur → moelle"]
-            ]
-          },
-          "demonstration": {
-            "titre": "Pourquoi la stimulation du bout central de la racine dorsale déclenche-t-elle aussi un mouvement ?",
-            "etapes": [
-              "La stimulation électrique du bout central de la racine dorsale fait naître des potentiels d'action qui pénètrent dans la corne dorsale de la moelle épinière.",
-              "Dans la substance grise, ces messages activent à la fois des voies ascendantes vers l'encéphale (d'où la perception de douleur) et, via des synapses, les motoneurones de la corne ventrale.",
-              "La racine ventrale étant intacte, les motoneurones envoient un message moteur efférent au muscle, produisant une contraction réflexe."
-            ],
-            "conclusion": "Un tel mouvement ne prouve pas que la racine dorsale est motrice : il résulte d'un arc réflexe passant par la racine ventrale intacte."
-          },
-          "exemple_resolu": {
-            "titre": "Expérience d'excitation sur un nerf rachidien sectionné",
-            "enonce": "On sectionne un nerf rachidien entier, puis on stimule successivement son bout périphérique et son bout central. Prévoir et expliquer les résultats observés.",
-            "etapes": [
-              "Le nerf rachidien est un nerf mixte contenant à la fois des fibres motrices et des fibres sensitives.",
-              "La stimulation du bout périphérique excite les fibres motrices reliées aux muscles → contraction musculaire immédiate.",
-              "La stimulation du bout central excite les fibres sensitives reliées à la moelle via la racine dorsale → sensation de douleur (et éventuels mouvements réflexes dans d'autres territoires)."
-            ],
-            "conclusion": "Contrairement aux racines qui ne répondent chacune que d'un seul côté, le nerf rachidien répond aux deux stimulations car il est mixte."
-          },
-          "attention": {
-            "titre": "Bout central vs bout périphérique",
-            "contenu": "Toujours définir les deux termes dans la tête avant de répondre : bout CENTRAL = côté relié au centre nerveux (la moelle épinière) ; bout PÉRIPHÉRIQUE = côté relié aux organes périphériques (peau, muscles)."
-          }
+          "encadres_svt": [
+            {
+              "type": "synthese",
+              "titre": "LOI DE BELL-MAGENDIE & LOCALISATION CELLULAIRE",
+              "contenu": "Racine dorsale = **sensitive afférente** (corps cellulaires en T dans le **ganglion spinal**). Racine ventrale = **motrice efférente** (corps cellulaires étoilés dans la **corne ventrale**). Nerf rachidien = **nerf mixte**."
+            }
+          ]
         }
       ]
     },
     {
-      "titre": "3. Localisation des corps cellulaires : expériences de dégénérescence wallérienne",
+      "titre": "III. Double fonction physiologique de la moelle épinière",
       "sous_sections": [
         {
-          "numero": "3.1",
-          "titre": "Principe de la dégénérescence wallérienne (Waller, 1850)",
-          "explication_complete": [
-            "Les expériences de Bell et Magendie ont établi la nature sensitive ou motrice des racines, mais elles n'indiquaient pas où se situent les corps cellulaires (noyaux) des neurones dont les fibres constituent ces racines. Ce sont les travaux d'Augustus Waller (1850) sur la dégénérescence nerveuse qui ont résolu ce problème.",
-            "Principe biologique (confirmé par la mérotomie cellulaire) : le noyau contenu dans le corps cellulaire d'un neurone est indispensable à la synthèse des protéines et à la survie de toute la fibre nerveuse (rôle trophique du noyau). Lorsqu'un axone est sectionné, le fragment de fibre séparé de son corps cellulaire dégénère et meurt en quelques jours (fragmentation de l'axone et de la gaine de myéline, phagocytose par les macrophages) : c'est la dégénérescence wallérienne.",
-            "À l'inverse, le fragment qui reste relié au corps cellulaire survit et peut même régénérer lentement (dans le système nerveux périphérique, au rythme de $1$ à $2\\text{ mm/jour}$) grâce à la gaine de Schwann qui sert de guide."
-          ],
-          "formules": [
-            "\\text{Fragment relié au corps cellulaire} \\Longrightarrow \\text{Survie} \\quad | \\quad \\text{Fragment séparé du corps cellulaire} \\Longrightarrow \\text{Dégénérescence wallérienne}"
-          ],
-          "tableau": {
-            "titre": "Résultats des sections de Waller sur les racines rachidiennes",
-            "colonnes": ["Lieu de la section", "Zone qui dégénère", "Zone qui survit", "Localisation déduite des corps cellulaires"],
-            "lignes": [
-              ["Racine antérieure (ventrale)", "Bout périphérique (vers le nerf rachidien et le muscle)", "Bout central (côté moelle)", "Dans la substance grise (corne antérieure) de la moelle"],
-              ["Racine postérieure en aval du ganglion (côté nerf)", "Bout périphérique (dans le nerf rachidien)", "Racine côté ganglion et côté moelle", "Dans le ganglion spinal"],
-              ["Racine postérieure en amont du ganglion (côté moelle)", "Bout central (vers la corne dorsale de la moelle)", "Racine côté ganglion et nerf", "Dans le ganglion spinal (neurones unipolaires en T)"]
-            ]
-          },
-          "demonstration": {
-            "titre": "Démonstration complète de la position des corps cellulaires sensitifs dans le ganglion spinal",
-            "etapes": [
-              "Si on sectionne la racine postérieure entre le ganglion spinal et le nerf rachidien, seule la partie périphérique (côté nerf) dégénère : le corps cellulaire se trouve donc du côté du ganglion ou de la moelle.",
-              "Si on sectionne la racine postérieure entre la moelle épinière et le ganglion spinal, seule la partie centrale (côté moelle) dégénère, tandis que la partie reliée au ganglion survit : le corps cellulaire ne se trouve donc PAS dans la moelle, mais bien dans le ganglion spinal.",
-              "Puisque la fibre se prolonge à la fois vers la périphérie (dendrite) et vers la moelle (axone) à partir d'un corps cellulaire situé dans le ganglion spinal, le neurone sensitif est un neurone unipolaire (en T)."
-            ],
-            "conclusion": "Les corps cellulaires des neurones moteurs siègent dans la corne antérieure de la moelle épinière ; ceux des neurones sensitifs siègent dans le ganglion spinal."
-          },
-          "exemple_resolu": {
-            "titre": "Prévoir les zones de dégénérescence après une section du nerf rachidien",
-            "enonce": "On sectionne un nerf rachidien en aval de la réunion des deux racines. Au bout de deux semaines, on examine au microscope le bout central et le bout périphérique. Qu'observe-t-on et pourquoi ?",
-            "etapes": [
-              "Le nerf rachidien renferme des fibres motrices (corps cellulaire dans la corne antérieure de la moelle) et des fibres sensitives (corps cellulaire dans le ganglion spinal).",
-              "Les deux types de corps cellulaires sont situés du côté CENTRAL par rapport à la section du nerf rachidien.",
-              "Par conséquent, TOUTES les fibres (sensitives et motrices) du bout périphérique sont séparées de leur corps cellulaire et subissent la dégénérescence wallérienne, tandis que toutes les fibres du bout central survivent."
-            ],
-            "conclusion": "Après section d'un nerf rachidien, tout le bout périphérique dégénère, alors que le bout central reste intact."
-          },
-          "attention": {
-            "titre": "Erreur fréquente sur la section en amont du ganglion spinal",
-            "contenu": "Beaucoup d'élèves pensent à tort que c'est toujours le bout périphérique qui dégénère. FAUX ! Lorsqu'on coupe la racine dorsale entre le ganglion spinal et la moelle, c'est le bout CENTRAL (côté moelle) qui dégénère, car le corps cellulaire est dans le ganglion spinal."
-          }
+          "numero": "A",
+          "titre": "Centre nerveux réflexe autonome (grenouille spinale)",
+          "contenu": [
+            "Une **grenouille spinale** (encéphale détruit, moelle intacte) retire immédiatement sa patte plongée dans de l'acide dilué : la moelle épinière est donc un **centre nerveux réflexe autonome**. La destruction de la moelle, l'anesthésie cutanée à l'éther ou la section du nerf sciatique abolissent la réponse, prouvant la nécessité des 5 maillons de l'**arc réflexe** : Récepteur → Voie sensitive → Moelle épinière → Voie motrice → Effecteur."
+          ]
         },
         {
-          "numero": "3.2",
-          "titre": "Trajet des neurones dans la moelle épinière et diversité neuronale",
-          "explication_complete": [
-            "Les expériences de Bell-Magendie et de Waller permettent de reconstituer avec précision le câblage cellulaire de la moelle épinière et de ses nerfs rachidiens. Trois grands types de neurones interviennent dans l'organisation médullaire :",
-            "1. Les neurones sensitifs (afférents, en T) : leur corps cellulaire est logé dans le ganglion spinal. Leur prolongement périphérique (dendrite myélinisée) chemine dans le nerf rachidien depuis les récepteurs sensoriels (peau, muscles, tendons) jusqu'au ganglion ; leur prolongement central (axone) entre dans la moelle par la racine dorsale et pénètre dans la corne postérieure ou monte dans les cordons postérieurs vers l'encéphale.",
-            "2. Les neurones moteurs ou motoneurones (efférents, multipolaires) : leur volumineux corps cellulaire étoilé siège dans la corne antérieure (ventrale) de la substance grise. Leur long axone myélinisé quitte la moelle par la racine antérieure, emprunte le nerf rachidien et se termine sur les fibres musculaires squelettiques (plaque motrice).",
-            "3. Les interneurones (neurones d'association) : entièrement situés dans la substance grise médullaire, ils relient les neurones sensitifs aux motoneurones (du même côté ou du côté opposé via la commissure grise) et assurent une intégration locale (excitation ou inhibition des muscles antagonistes)."
+          "numero": "B",
+          "titre": "Organe conducteur bidirectionnel entre encéphale et périphérie",
+          "contenu": [
+            "Grâce aux faisceaux myélinisés de sa **substance blanche périphérique**, la moelle conduit les messages sensitifs ascendants vers le cortex pariétal (sensibilité consciente) et les commandes motrices descendantes (voie pyramidale) depuis le cortex frontal vers les motoneurones."
           ],
-          "formules": [
-            "\\text{Arc réflexe polysynaptique} : \\text{Neurone sensitif (ganglion spinal)} \\longrightarrow \\text{Interneurone (substance grise)} \\longrightarrow \\text{Motoneurone (corne ventrale)}"
-          ],
-          "tableau": {
-            "titre": "Les trois types de neurones de la moelle épinière",
-            "colonnes": ["Type de neurone", "Forme", "Position du corps cellulaire", "Rôle"],
-            "lignes": [
-              ["Neurone sensitif", "Unipolaire (en T)", "Ganglion spinal (racine dorsale)", "Conduit le message afférent des récepteurs vers la moelle"],
-              ["Interneurone", "Multipolaire court", "Substance grise médullaire", "Relie et module (excitation/inhibition) les messages dans la moelle"],
-              ["Motoneurone", "Multipolaire géant", "Corne antérieure de la substance grise", "Conduit le message efférent vers les fibres musculaires"]
-            ]
-          },
-          "methode": {
-            "titre": "Tracer un arc réflexe complet sur une coupe de moelle épinière",
-            "etapes": [
-              "Tracer en bleu (ou trait plein fléché entrant) le neurone sensitif depuis le récepteur → nerf rachidien → ganglion spinal (dessiner le corps cellulaire rond avec prolongement en T) → racine dorsale → corne postérieure.",
-              "Dans la substance grise, ajouter soit une synapse directe (réflexe myotatique monosynaptique), soit un interneurone en vert (réflexe de flexion polysynaptique).",
-              "Tracer en rouge le motoneurone depuis son corps cellulaire étoilé dans la corne antérieure → racine ventrale → nerf rachidien → muscle effecteur."
-            ]
-          },
-          "exemple_resolu": {
-            "titre": "Conséquence de la poliomyélite sur la corne antérieure",
-            "enonce": "Le poliovirus détruit sélectivement les corps cellulaires situés dans la corne antérieure de la moelle épinière. Prédire les conséquences sur la sensibilité, la motricité et l'état des fibres de la racine antérieure.",
-            "etapes": [
-              "La corne antérieure renferme les corps cellulaires des motoneurones.",
-              "Leur destruction supprime toute commande motrice vers les muscles innervés → paralysie flasque et fonte musculaire (amyotrophie), avec dégénérescence des axones moteurs dans la racine antérieure et le nerf rachidien.",
-              "Les neurones sensitifs (corps cellulaires dans le ganglion spinal) et la corne postérieure étant épargnés, la sensibilité cutanée reste parfaitement conservée."
-            ],
-            "conclusion": "La poliomyélite confirme cliniquement que la corne antérieure est le siège exclusif des corps cellulaires moteurs."
-          },
-          "attention": {
-            "titre": "Où se trouve la synapse entre neurone sensitif et motoneurone ?",
-            "contenu": "Les synapses ne se forment JAMAIS dans le ganglion spinal ni dans le nerf rachidien : elles ont toujours lieu dans la SUBSTANCE GRISE de la moelle épinière."
-          }
-        }
-      ]
-    },
-    {
-      "titre": "4. Double fonction physiologique de la moelle épinière",
-      "sous_sections": [
-        {
-          "numero": "4.1",
-          "titre": "La moelle épinière, centre nerveux réflexe (mise en évidence sur la grenouille spinale)",
-          "explication_complete": [
-            "Pour démontrer que la moelle épinière est capable d'élaborer seule des réponses motrices involontaires sans l'intervention de l'encéphale, on utilise classiquement une grenouille spinale (ou médullaire), c'est-à-dire une grenouille dont l'encéphale a été détruit mais dont la moelle épinière reste intacte.",
-            "Expérience 1 (réflexe de retrait) : on trempe l'extrémité de la patte postérieure d'une grenouille spinale dans une solution d'acide dilué. Immédiatement, la patte se fléchit et se retire de la solution acide. L'animal réalise donc un mouvement coordonné et adapté en l'absence totale d'encéphale : c'est un réflexe médullaire inné.",
-            "Expérience 2 (rôle indispensable de la moelle) : on détruit ensuite la moelle épinière en introduisant une aiguille dans le canal rachidien (grenouille démédullée). La même stimulation à l'acide ne déclenche plus aucune réaction : la moelle épinière est donc bien le centre nerveux indispensable à ce réflexe.",
-            "Expérience 3 (rôle des autres éléments de l'arc réflexe) : l'anesthésie locale de la peau à l'éther (blocage des récepteurs), la section du nerf sciatique (conducteur mixte) ou la section du tendon musculaire (effecteur) abolissent également la réponse. Un réflexe médullaire exige donc l'intégrité des cinq éléments de l'arc réflexe : Récepteur sensoriel → Voie sensitive (afférente) → Centre nerveux (moelle épinière) → Voie motrice (efférente) → Organe effecteur (muscle)."
-          ],
-          "formules": [
-            "\\text{Arc réflexe} : \\text{Récepteur} \\xrightarrow{\\text{Afférente}} \\text{Moelle épinière} \\xrightarrow{\\text{Efférente}} \\text{Effecteur}"
-          ],
-          "tableau": {
-            "titre": "Mise en évidence expérimentale des 5 éléments de l'arc réflexe (grenouille spinale)",
-            "colonnes": ["Manipulation expérimentale", "Résultat après stimulation à l'acide", "Élément indispensable démontré"],
-            "lignes": [
-              ["Grenouille spinale témoin", "Flexion immédiate de la patte", "L'encéphale n'est pas nécessaire au réflexe"],
-              ["Anesthésie cutanée à l'éther", "Aucune flexion", "Les récepteurs sensoriels cutanés"],
-              ["Section du nerf sciatique", "Aucune flexion", "Les voies conductrices (nerf mixte)"],
-              ["Destruction de la moelle épinière", "Aucune flexion", "Le centre nerveux réflexe (moelle épinière)"],
-              ["Section du tendon du muscle gastrocnémien", "Aucune flexion du pied", "L'organe effecteur (muscle)"]
-            ]
-          },
-          "methode": {
-            "titre": "Décrire les lois de Pflüger (extension des réflexes selon l'intensité)",
-            "etapes": [
-              "Intensité très faible (infraliminaire) : aucune réponse.",
-              "Intensité seuil (liminaire) : réponse localisée (uniquement les orteils de la patte excitée — loi de localisation).",
-              "Intensité moyenne : flexion de toute la patte excitée (loi d'unilatéralité), puis des deux pattes postérieures (loi de symétrie).",
-              "Intensité forte : contraction des quatre membres (loi d'irradiation et de généralisation), prouvant l'existence d'interneurones reliant les différents étages de la moelle."
-            ]
-          },
-          "exemple_resolu": {
-            "titre": "Analyse d'une série de manipulations sur une grenouille spinale",
-            "enonce": "Sur une grenouille spinale, on anesthésie la patte postérieure gauche à l'éther, puis on plonge successivement la patte gauche et la patte droite dans de l'acide acétique à $1\\,\\%$. Expliquer les résultats attendus, puis ce qui se passe si l'on stimule directement le nerf sciatique gauche.",
-            "etapes": [
-              "En plongeant la patte gauche (anesthésiée), les récepteurs cutanés sont temporairement inactivés : aucun message sensitif ne naît → aucune réponse.",
-              "En plongeant la patte droite (témoin), les récepteurs intacts génèrent des potentiels d'action qui atteignent la moelle → flexion normale de la patte droite.",
-              "En stimulant directement le nerf sciatique gauche (mixte), on court-circuite les récepteurs anesthésiés : la stimulation excite les fibres motrices (contraction directe de la patte gauche) et les fibres sensitives (réflexe possible)."
-            ],
-            "conclusion": "L'anesthésie à l'éther bloque exclusivement les récepteurs cutanés sans altérer le nerf, la moelle ni les muscles."
-          },
-          "attention": {
-            "titre": "Effet temporaire de l'éther",
-            "contenu": "L'éther est un anesthésique local réversible : après rinçage à l'eau et quelques minutes d'attente, les récepteurs cutanés retrouvent leur excitabilité et le réflexe réapparaît."
-          }
-        },
-        {
-          "numero": "4.2",
-          "titre": "La moelle épinière, organe conducteur entre l'encéphale et le reste du corps",
-          "explication_complete": [
-            "Outre son rôle de centre réflexe autonome (réflexe myotatique, réflexe de flexion), la moelle épinière joue un rôle fondamental d'organe conducteur bidirectionnel grâce aux faisceaux d'axones myélinisés de sa substance blanche périphérique.",
-            "1. Voies ascendantes (sensitives) : elles acheminent vers l'encéphale (thalamus puis cortex somesthésique pariétal) les messages nerveux issus des récepteurs de la peau, des muscles et des viscères. On distingue notamment la voie lemniscale (cordons postérieurs : toucher fin et proprioception) et la voie extra-lemniscale ou spino-thalamique (cordons antéro-latéraux : douleur et température). C'est grâce à ces voies ascendantes que nous prenons conscience d'une brûlure ou d'un contact.",
-            "2. Voies descendantes (motrices) : elles transmettent vers les motoneurones de la corne antérieure les ordres élaborés dans l'encéphale. La principale est la voie pyramidale (ou cortico-spinale), issue de l'aire motrice primaire du lobe frontal, dont environ $80\\,\\%$ des fibres croisent la ligne médiane dans le bulbe rachidien (décussation pyramidale) avant de descendre dans le cordon latéral de la moelle épinière. Elle assure la motricité volontaire fine. Les voies extrapyramidales (issues du tronc cérébral et des noyaux gris) contrôlent la posture, le tonus musculaire et les mouvements automatiques.",
-            "Ainsi, en cas de section transversale complète de la moelle épinière (traumatisme vertébral grave), les communications avec l'encéphale sont interrompues : sous la lésion, la sensibilité consciente et la motricité volontaire disparaissent définitivement, mais les réflexes médullaires (comme le réflexe rotulien) persistent car l'arc réflexe sous-jacent reste intact."
-          ],
-          "formules": [
-            "\\text{Voies ascendantes} : \\text{Périphérie} \\longrightarrow \\text{Substance blanche} \\longrightarrow \\text{Cortex pariétal (sensibilité consciente)}",
-            "\\text{Voies descendantes} : \\text{Cortex frontal} \\longrightarrow \\text{Décussation bulbaire} \\longrightarrow \\text{Motoneurones (motricité volontaire)}"
-          ],
-          "tableau": {
-            "titre": "Double rôle de la moelle épinière : synthèse fonctionnelle",
-            "colonnes": ["Fonction", "Structure médullaire impliquée", "Effet d'une section haute de la moelle (ex. T8)"],
-            "lignes": [
-              ["Centre nerveux réflexe", "Substance grise centrale (synapses + interneurones + motoneurones)", "Réflexes sous-jacents conservés (et parfois exagérés car non freinés par le cerveau)"],
-              ["Organe conducteur ascendant", "Substance blanche périphérique (faisceaux sensitifs)", "Perte totale de la sensibilité consciente sous la lésion"],
-              ["Organe conducteur descendant", "Substance blanche périphérique (faisceaux moteurs pyramidaux)", "Paralysie volontaire complète (paraplégie) sous la lésion"]
-            ]
-          },
-          "methode": {
-            "titre": "Expliquer le paradoxe clinique d'un patient paraplégique ayant un réflexe rotulien normal",
-            "etapes": [
-              "Préciser que la section médullaire (ex. niveau thoracique T10) interrompt les faisceaux descendants (substance blanche) venant du cortex moteur : d'où la paralysie volontaire des jambes.",
-              "Montrer que le réflexe rotulien a son centre dans la moelle lombaire (L2–L4), située EN DESSOUS de la lésion.",
-              "Conclure que l'arc réflexe lombaire (récepteur → nerf → substance grise L2–L4 → muscle quadriceps) est intact : le réflexe persiste même sans conscience ni contrôle volontaire."
-            ]
-          },
-          "exemple_resolu": {
-            "titre": "Dissociation sensibilité consciente / réflexe médullaire",
-            "enonce": "Un patient victime d'une section complète de la moelle épinière en T6 ne sent absolument pas la piqûre d'une aiguille sous son pied, mais sa jambe se retire brusquement par flexion lors de cette piqûre. Expliquer ce phénomène.",
-            "etapes": [
-              "La piqûre excite les nocicepteurs plantaires qui envoient un message sensitif vers la moelle sacro-lombaire par la racine dorsale.",
-              "Ce message ne peut pas remonter jusqu'au cortex pariétal car les voies ascendantes de la substance blanche sont sectionnées en T6 : le patient ne ressent aucune douleur consciente.",
-              "En revanche, localement dans la substance grise sacro-lombaire intacte, le message sensitif active des interneurones puis les motoneurones des muscles fléchisseurs de la jambe, déclenchant le réflexe involontaire de retrait."
-            ],
-            "conclusion": "Cet exemple clinique illustre parfaitement l'autonomie de la moelle comme centre réflexe et son rôle indispensable de conducteur vers l'encéphale."
-          },
-          "attention": {
-            "titre": "Ne pas confondre réflexe et mouvement volontaire",
-            "contenu": "Un réflexe médullaire est involontaire, stéréotypé, rapide et a son centre dans la moelle épinière ; un mouvement volontaire est conscient, intentionnel et prend naissance dans l'aire motrice du cortex cérébral."
-          }
+          "encadres_svt": [
+            {
+              "type": "attention",
+              "titre": "SECTION MÉDULLAIRE ET CONSÉQUENCES CLINIQUES",
+              "contenu": "Une section complète de la moelle au niveau thoracique provoque une **paraplégie** (perte de motricité volontaire et de sensibilité consciente des deux jambes), mais les **réflexes médullaires** sous-jacents (ex. réflexe rotulien) persistent car leur arc réflexe lombaire reste intact. Au niveau cervical, la section provoque une **tétraplégie**."
+            }
+          ]
         }
       ]
     }
@@ -517,129 +225,134 @@
   "quiz": [
     {
       "question": "Jusqu'à quel niveau vertébral descend approximativement la moelle épinière chez l'adulte humain ?",
-      "choices": [
+      "options": [
         "Jusqu'au coccyx",
         "Jusqu'aux vertèbres lombaires L1–L2",
         "Jusqu'à la 7e vertèbre cervicale (C7)",
         "Jusqu'à la 5e vertèbre sacrée (S5)"
       ],
-      "answerIndex": 1,
+      "correctIndex": 1,
       "explanation": "La moelle épinière se termine au niveau de L1–L2 (cône médullaire), ce qui permet de pratiquer une ponction lombaire sans danger entre L4 et L5."
     },
     {
       "question": "Combien de paires de nerfs rachidiens (spinaux) sont rattachées à la moelle épinière chez l'Homme ?",
-      "choices": ["12 paires", "24 paires", "31 paires", "42 paires"],
-      "answerIndex": 2,
+      "options": [
+        "12 paires",
+        "24 paires",
+        "31 paires",
+        "42 paires"
+      ],
+      "correctIndex": 2,
       "explanation": "Il existe 31 paires de nerfs rachidiens (8 cervicales, 12 thoraciques, 5 lombaires, 5 sacrées, 1 coccygienne), contre 12 paires de nerfs crâniens."
     },
     {
       "question": "Sur une coupe transversale de moelle épinière, la corne antérieure (ventrale) de substance grise se reconnaît car elle est :",
-      "choices": [
+      "options": [
         "Fine et effilée",
         "Large et massive, contenant les corps cellulaires des motoneurones",
         "Située à l'extérieur de la substance blanche",
         "Reliée au ganglion spinal"
       ],
-      "answerIndex": 1,
+      "correctIndex": 1,
       "explanation": "La corne ventrale est large et arrondie ; elle abrite les gros corps cellulaires multipolaires des motoneurones."
     },
     {
       "question": "Que contient le canal de l'épendyme au centre de la moelle épinière ?",
-      "choices": [
+      "options": [
         "Du sang artériel",
         "De la myéline",
         "Du liquide céphalo-rachidien (LCR)",
         "Les corps cellulaires sensitifs"
       ],
-      "answerIndex": 2,
+      "correctIndex": 2,
       "explanation": "Le canal de l'épendyme prolonge le 4e ventricule et contient du liquide céphalo-rachidien."
     },
     {
       "question": "Quelle est la conséquence de la section de la racine postérieure (dorsale) d'un nerf rachidien ?",
-      "choices": [
+      "options": [
         "Paralysie des muscles sans perte de sensibilité",
         "Perte de sensibilité du territoire sans paralysie musculaire",
         "Perte simultanée de la sensibilité et de la motricité",
         "Exagération de la sensibilité cutanée"
       ],
-      "answerIndex": 1,
+      "correctIndex": 1,
       "explanation": "La racine dorsale est exclusivement sensitive : sa section entraîne une anesthésie du territoire innervé tout en préservant la motricité."
     },
     {
       "question": "Dans les expériences de Bell et Magendie, la stimulation du bout périphérique de la racine antérieure sectionnée provoque :",
-      "choices": [
+      "options": [
         "Aucun effet",
         "Une vive douleur sans mouvement",
         "Une contraction des muscles innervés",
         "Une dégénérescence immédiate de la moelle"
       ],
-      "answerIndex": 2,
+      "correctIndex": 2,
       "explanation": "La racine antérieure contient des fibres motrices efférentes (centrifuges) : exciter son bout périphérique déclenche directement la contraction musculaire."
     },
     {
       "question": "Où sont situés les corps cellulaires des neurones sensitifs des nerfs rachidiens ?",
-      "choices": [
+      "options": [
         "Dans la corne antérieure de la moelle épinière",
         "Dans le ganglion spinal de la racine postérieure",
         "Dans la substance blanche périphérique",
         "Dans les fibres musculaires"
       ],
-      "answerIndex": 1,
+      "correctIndex": 1,
       "explanation": "Les expériences de dégénérescence wallérienne montrent que les corps cellulaires des neurones sensitifs (en T) sont logés dans le ganglion spinal."
     },
     {
       "question": "Si on sectionne la racine postérieure entre la moelle épinière et le ganglion spinal, quelle partie subit la dégénérescence wallérienne ?",
-      "choices": [
+      "options": [
         "Le bout périphérique (côté nerf rachidien)",
         "Le bout central (côté moelle épinière)",
         "Les deux côtés simultanément",
         "Aucun côté ne dégénère"
       ],
-      "answerIndex": 1,
+      "correctIndex": 1,
       "explanation": "Le corps cellulaire étant dans le ganglion spinal, c'est le segment séparé du ganglion (le bout central allant vers la moelle) qui dégénère."
     },
     {
       "question": "Pourquoi le nerf rachidien est-il qualifié de nerf mixte ?",
-      "choices": [
+      "options": [
         "Parce qu'il contient à la fois de la substance grise et de la substance blanche",
         "Parce qu'il réunit des fibres sensitives (racine dorsale) et des fibres motrices (racine ventrale)",
         "Parce qu'il relie le cerveau au cervelet",
         "Parce qu'il contient du LCR"
       ],
-      "answerIndex": 1,
+      "correctIndex": 1,
       "explanation": "Un nerf mixte renferme à la fois des fibres sensitives afférentes et des fibres motrices efférentes."
     },
     {
       "question": "Qu'est-ce qu'une grenouille spinale (ou médullaire) ?",
-      "choices": [
+      "options": [
         "Une grenouille dont la moelle épinière est détruite",
         "Une grenouille dont l'encéphale est détruit mais dont la moelle épinière est intacte",
         "Une grenouille dont tous les nerfs sciatiques sont coupés",
         "Une grenouille anesthésiée à l'éther"
       ],
-      "answerIndex": 1,
+      "correctIndex": 1,
       "explanation": "La destruction de l'encéphale seul permet d'étudier les réflexes commandés exclusivement par la moelle épinière."
     },
     {
       "question": "Quel est l'ordre exact des cinq éléments d'un arc réflexe médullaire ?",
-      "choices": [
+      "options": [
         "Effecteur → Voie motrice → Moelle → Voie sensitive → Récepteur",
         "Récepteur → Voie sensitive → Moelle épinière → Voie motrice → Effecteur",
         "Récepteur → Voie motrice → Encéphale → Voie sensitive → Effecteur",
         "Moelle épinière → Récepteur → Nerf → Muscle"
       ],
-      "answerIndex": 1,
+      "correctIndex": 1,
       "explanation": "Le message part du récepteur, emprunte la voie sensitive (racine dorsale), est intégré par la moelle épinière, repart par la voie motrice (racine ventrale) jusqu'à l'effecteur."
     },
     {
       "question": "Chez un patient ayant subi une section complète de la moelle épinière au niveau thoracique T6, que deviennent les réflexes rotuliens (centre lombaire L2–L4) ?",
-      "choices": [
+      "options": [
         "Ils disparaissent définitivement",
         "Ils persistent car l'arc réflexe lombaire sous-jacent est intact",
         "Ils deviennent volontaires",
         "Ils se déplacent vers les membres supérieurs"
       ],
-      "answerIndex": 1,
+      "correctIndex": 1,
       "explanation": "La section en T6 supprime la motricité volontaire et la sensibilité consciente des jambes, mais laisse intact l'arc réflexe lombaire en dessous de la lésion."
     }
   ],
@@ -711,5 +424,116 @@
   ],
   "metadata_future": {
     "wolof_pret": false
-  }
+  },
+  "template": "svt_manuel",
+  "accroche": "Prolongement direct de l'encéphale dans le canal rachidien, la moelle épinière est un cordon nerveux de $45\\text{ cm}$ indispensable à la vie de relation. Elle commande nos réflexes protecteurs en quelques millisecondes et achemine en permanence les messages sensitifs et moteurs entre l'encéphale et le reste du corps.",
+  "introduction": [
+    "Avec l'encéphale, la **moelle épinière** forme le **système nerveux central (SNC)** des Mammifères. Logée et protégée à l'intérieur de la colonne vertébrale (canal rachidien), elle s'étend du trou occipital jusqu'aux vertèbres lombaires **L1–L2** et donne naissance à **31 paires de nerfs rachidiens** symétriques.",
+    "L'observation d'une coupe transversale de la moelle épinière révèle une architecture inverse de celle du cerveau, tandis que les expériences historiques de **Bell et Magendie** et de **Waller** ont permis d'élucider avec précision le rôle de chaque racine rachidienne."
+  ],
+  "problematique": "Quelle est l'organisation anatomique de la moelle épinière et de ses nerfs rachidiens, et comment démontrer son double rôle de centre réflexe et d'organe conducteur ?",
+  "schemas": [
+    {
+      "id": "schema-coupe-moelle",
+      "titre": "Coupe transversale de la moelle épinière et de ses racines rachidiennes",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 760 295\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Coupe transversale de la moelle épinière\">\n  <rect x=\"0\" y=\"0\" width=\"760\" height=\"295\" fill=\"#ffffff\"/>\n  <g font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#64748b\">\n    <text x=\"380\" y=\"20\" text-anchor=\"middle\">FACE DORSALE (POSTÉRIEURE)</text>\n    <text x=\"380\" y=\"284\" text-anchor=\"middle\">FACE VENTRALE (ANTÉRIEURE)</text>\n  </g>\n  <!-- Racines et nerf droit -->\n  <path d=\"M 432 95 C 470 72 520 70 562 96 L 615 132 L 665 132\" fill=\"none\" stroke=\"#c89d7c\" stroke-width=\"11\" stroke-linecap=\"round\"/>\n  <path d=\"M 432 200 C 475 218 532 214 574 180 L 615 148 L 665 148\" fill=\"none\" stroke=\"#c89d7c\" stroke-width=\"11\" stroke-linecap=\"round\"/>\n  <!-- Ganglion spinal droit (8) -->\n  <ellipse cx=\"526\" cy=\"80\" rx=\"26\" ry=\"15\" fill=\"#f3d6b8\" stroke=\"#9c6b3e\" stroke-width=\"1.8\"/>\n  <!-- Racines et nerf gauche -->\n  <path d=\"M 328 95 C 290 72 240 70 198 96 L 145 132 L 95 132\" fill=\"none\" stroke=\"#c89d7c\" stroke-width=\"11\" stroke-linecap=\"round\"/>\n  <path d=\"M 328 200 C 285 218 228 214 186 180 L 145 148 L 95 148\" fill=\"none\" stroke=\"#c89d7c\" stroke-width=\"11\" stroke-linecap=\"round\"/>\n  <ellipse cx=\"234\" cy=\"80\" rx=\"26\" ry=\"15\" fill=\"#f3d6b8\" stroke=\"#9c6b3e\" stroke-width=\"1.8\"/>\n  <!-- Contour substance blanche (2) -->\n  <path d=\"M 380 46 C 448 46 490 92 490 148 C 490 204 448 248 390 248 L 385 212 L 380 212 L 375 212 L 370 248 C 312 248 270 204 270 148 C 270 92 312 46 380 46 Z\" fill=\"#f8fafc\" stroke=\"#64748b\" stroke-width=\"2\"/>\n  <!-- Sillon dorsal fin et profond (1) -->\n  <line x1=\"380\" y1=\"46\" x2=\"380\" y2=\"128\" stroke=\"#475569\" stroke-width=\"2\"/>\n  <!-- Substance grise en H / papillon (3) -->\n  <path d=\"M 342 82 C 350 78 358 106 364 128 L 396 128 C 402 106 410 78 418 82 C 426 88 414 122 414 146 C 414 166 436 184 426 204 C 416 220 392 204 388 172 L 372 172 C 368 204 344 220 334 204 C 324 184 346 166 346 146 C 346 122 334 88 342 82 Z\" fill=\"#d8b4be\" stroke=\"#8c5464\" stroke-width=\"1.8\"/>\n  <!-- Canal de l'épendyme (6) -->\n  <circle cx=\"380\" cy=\"148\" r=\"5\" fill=\"#cbe5f6\" stroke=\"#1e3a6e\" stroke-width=\"1.4\"/>\n  <!-- Neurone sensitif en T (bleu) & Motoneurone (rouge) à droite -->\n  <path d=\"M 655 132 L 552 86 M 526 80 L 412 100\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"1.8\"/>\n  <circle cx=\"526\" cy=\"80\" r=\"4.5\" fill=\"#1d4ed8\"/>\n  <circle cx=\"408\" cy=\"192\" r=\"5\" fill=\"#b83b2a\"/>\n  <path d=\"M 412 194 C 460 212 528 210 574 178 L 655 148\" fill=\"none\" stroke=\"#b83b2a\" stroke-width=\"1.8\"/>\n\n  <!-- Légendes numérotées 1 à 10 -->\n  <g font-family=\"system-ui, -apple-system, sans-serif\" font-size=\"11.5\" fill=\"#1e293b\">\n    <!-- Gauche 1 à 5 -->\n    <line x1=\"380\" y1=\"62\" x2=\"180\" y2=\"38\" stroke=\"#475569\" stroke-width=\"1\"/>\n    <circle cx=\"168\" cy=\"38\" r=\"10\" fill=\"#ffffff\" stroke=\"#1e3a6e\" stroke-width=\"1.4\"/>\n    <text x=\"168\" y=\"42\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1e3a6e\">1</text>\n    <text x=\"152\" y=\"42\" text-anchor=\"end\" class=\"svt-label-text\">Sillon médian dorsal</text>\n\n    <line x1=\"292\" y1=\"126\" x2=\"180\" y2=\"96\" stroke=\"#475569\" stroke-width=\"1\"/>\n    <circle cx=\"168\" cy=\"96\" r=\"10\" fill=\"#ffffff\" stroke=\"#1e3a6e\" stroke-width=\"1.4\"/>\n    <text x=\"168\" y=\"100\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1e3a6e\">2</text>\n    <text x=\"152\" y=\"100\" text-anchor=\"end\" class=\"svt-label-text\">Substance blanche</text>\n\n    <line x1=\"354\" y1=\"146\" x2=\"180\" y2=\"152\" stroke=\"#475569\" stroke-width=\"1\"/>\n    <circle cx=\"168\" cy=\"152\" r=\"10\" fill=\"#ffffff\" stroke=\"#1e3a6e\" stroke-width=\"1.4\"/>\n    <text x=\"168\" y=\"156\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1e3a6e\">3</text>\n    <text x=\"152\" y=\"156\" text-anchor=\"end\" class=\"svt-label-text\">Substance grise</text>\n\n    <line x1=\"344\" y1=\"198\" x2=\"180\" y2=\"206\" stroke=\"#475569\" stroke-width=\"1\"/>\n    <circle cx=\"168\" cy=\"206\" r=\"10\" fill=\"#ffffff\" stroke=\"#1e3a6e\" stroke-width=\"1.4\"/>\n    <text x=\"168\" y=\"210\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1e3a6e\">4</text>\n    <text x=\"152\" y=\"210\" text-anchor=\"end\" class=\"svt-label-text\">Corne ventrale</text>\n\n    <line x1=\"380\" y1=\"226\" x2=\"180\" y2=\"254\" stroke=\"#475569\" stroke-width=\"1\"/>\n    <circle cx=\"168\" cy=\"254\" r=\"10\" fill=\"#ffffff\" stroke=\"#1e3a6e\" stroke-width=\"1.4\"/>\n    <text x=\"168\" y=\"258\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1e3a6e\">5</text>\n    <text x=\"152\" y=\"258\" text-anchor=\"end\" class=\"svt-label-text\">Sillon médian ventral</text>\n\n    <!-- Droite 6 à 10 -->\n    <line x1=\"385\" y1=\"146\" x2=\"574\" y2=\"42\" stroke=\"#475569\" stroke-width=\"1\"/>\n    <circle cx=\"586\" cy=\"42\" r=\"10\" fill=\"#ffffff\" stroke=\"#1e3a6e\" stroke-width=\"1.4\"/>\n    <text x=\"586\" y=\"46\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1e3a6e\">6</text>\n    <text x=\"602\" y=\"46\" class=\"svt-label-text\">Canal de l'épendyme</text>\n\n    <line x1=\"414\" y1=\"92\" x2=\"574\" y2=\"80\" stroke=\"#475569\" stroke-width=\"1\"/>\n    <circle cx=\"586\" cy=\"80\" r=\"10\" fill=\"#ffffff\" stroke=\"#1e3a6e\" stroke-width=\"1.4\"/>\n    <text x=\"586\" y=\"84\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1e3a6e\">7</text>\n    <text x=\"602\" y=\"84\" class=\"svt-label-text\">Corne dorsale</text>\n\n    <line x1=\"538\" y1=\"88\" x2=\"574\" y2=\"114\" stroke=\"#475569\" stroke-width=\"1\"/>\n    <circle cx=\"586\" cy=\"114\" r=\"10\" fill=\"#ffffff\" stroke=\"#1e3a6e\" stroke-width=\"1.4\"/>\n    <text x=\"586\" y=\"118\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1e3a6e\">8</text>\n    <text x=\"602\" y=\"118\" class=\"svt-label-text\">Ganglion spinal</text>\n\n    <line x1=\"636\" y1=\"142\" x2=\"636\" y2=\"176\" stroke=\"#475569\" stroke-width=\"1\"/>\n    <circle cx=\"636\" cy=\"186\" r=\"10\" fill=\"#ffffff\" stroke=\"#1e3a6e\" stroke-width=\"1.4\"/>\n    <text x=\"636\" y=\"190\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1e3a6e\">9</text>\n    <text x=\"652\" y=\"190\" class=\"svt-label-text\">Nerf rachidien</text>\n\n    <line x1=\"518\" y1=\"205\" x2=\"574\" y2=\"236\" stroke=\"#475569\" stroke-width=\"1\"/>\n    <circle cx=\"586\" cy=\"236\" r=\"10\" fill=\"#ffffff\" stroke=\"#1e3a6e\" stroke-width=\"1.4\"/>\n    <text x=\"586\" y=\"240\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1e3a6e\">10</text>\n    <text x=\"602\" y=\"240\" class=\"svt-label-text\">Racine ventrale</text>\n  </g>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "sillon médian dorsal (étroit et profond)"
+        },
+        {
+          "num": 2,
+          "label": "substance blanche périphérique"
+        },
+        {
+          "num": 3,
+          "label": "substance grise centrale (en H)"
+        },
+        {
+          "num": 4,
+          "label": "corne ventrale (massive, motoneurones)"
+        },
+        {
+          "num": 5,
+          "label": "sillon médian ventral (large)"
+        },
+        {
+          "num": 6,
+          "label": "canal de l'épendyme (LCR)"
+        },
+        {
+          "num": 7,
+          "label": "corne dorsale (fine)"
+        },
+        {
+          "num": 8,
+          "label": "ganglion spinal sur la racine dorsale"
+        },
+        {
+          "num": 9,
+          "label": "nerf rachidien (mixte)"
+        },
+        {
+          "num": 10,
+          "label": "racine ventrale (motrice)"
+        }
+      ]
+    },
+    {
+      "id": "schema-bell-magendie-waller",
+      "titre": "Expériences de dégénérescence wallérienne : localisation des corps cellulaires",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 740 220\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Expériences de sections S1, S2, S3 de Waller\">\n  <rect x=\"0\" y=\"0\" width=\"740\" height=\"220\" fill=\"#ffffff\"/>\n  <!-- Moelle simplifiée à gauche -->\n  <rect x=\"34\" y=\"34\" width=\"120\" height=\"152\" rx=\"18\" fill=\"#f8fafc\" stroke=\"#64748b\" stroke-width=\"1.8\"/>\n  <path d=\"M 80 56 L 106 56 L 106 96 L 130 96 L 130 124 L 106 124 L 106 164 L 80 164 L 80 124 L 58 124 L 58 96 L 80 96 Z\" fill=\"#d8b4be\" stroke=\"#8c5464\" stroke-width=\"1.3\"/>\n  <text x=\"94\" y=\"198\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#475569\">Moelle épinière</text>\n  <!-- Racine dorsale avec ganglion spinal -->\n  <path d=\"M 154 74 L 380 74 L 465 110 L 620 110\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"2.5\"/>\n  <ellipse cx=\"290\" cy=\"74\" rx=\"28\" ry=\"16\" fill=\"#e0ebff\" stroke=\"#1d4ed8\" stroke-width=\"1.8\"/>\n  <circle cx=\"290\" cy=\"74\" r=\"5\" fill=\"#1d4ed8\"/>\n  <!-- Racine ventrale -->\n  <circle cx=\"112\" cy=\"144\" r=\"5.5\" fill=\"#b83b2a\"/>\n  <path d=\"M 118 144 L 380 144 L 465 122 L 620 122\" fill=\"none\" stroke=\"#b83b2a\" stroke-width=\"2.5\"/>\n  <!-- Sections S1, S2, S3 -->\n  <g stroke=\"#b07c22\" stroke-width=\"2.2\" stroke-dasharray=\"4 3\">\n    <line x1=\"215\" y1=\"50\" x2=\"215\" y2=\"96\"/>\n    <line x1=\"360\" y1=\"50\" x2=\"360\" y2=\"96\"/>\n    <line x1=\"290\" y1=\"122\" x2=\"290\" y2=\"168\"/>\n  </g>\n  <g font-family=\"system-ui, sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#9a6b19\">\n    <text x=\"215\" y=\"42\" text-anchor=\"middle\">S2</text>\n    <text x=\"360\" y=\"42\" text-anchor=\"middle\">S3</text>\n    <text x=\"290\" y=\"184\" text-anchor=\"middle\">S1</text>\n  </g>\n  <!-- Pastilles 1 à 4 -->\n  <g font-family=\"system-ui, sans-serif\" font-size=\"11.5\" fill=\"#1e293b\">\n    <circle cx=\"290\" cy=\"36\" r=\"10\" fill=\"#ffffff\" stroke=\"#1e3a6e\" stroke-width=\"1.4\"/>\n    <text x=\"290\" y=\"40\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1e3a6e\">1</text>\n    <text x=\"415\" y=\"40\" class=\"svt-label-text\">Corps cellulaire sensitif (ganglion spinal)</text>\n    <line x1=\"300\" y1=\"36\" x2=\"408\" y2=\"36\" stroke=\"#475569\" stroke-width=\"1\"/>\n\n    <circle cx=\"482\" cy=\"76\" r=\"10\" fill=\"#ffffff\" stroke=\"#1e3a6e\" stroke-width=\"1.4\"/>\n    <text x=\"482\" y=\"80\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1e3a6e\">2</text>\n    <text x=\"498\" y=\"80\" class=\"svt-label-text\">Fibre sensitive (afférente)</text>\n\n    <circle cx=\"482\" cy=\"156\" r=\"10\" fill=\"#ffffff\" stroke=\"#1e3a6e\" stroke-width=\"1.4\"/>\n    <text x=\"482\" y=\"160\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1e3a6e\">3</text>\n    <text x=\"498\" y=\"160\" class=\"svt-label-text\">Fibre motrice (efférente)</text>\n\n    <circle cx=\"112\" cy=\"192\" r=\"10\" fill=\"#ffffff\" stroke=\"#1e3a6e\" stroke-width=\"1.4\"/>\n    <text x=\"112\" y=\"196\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1e3a6e\">4</text>\n    <line x1=\"112\" y1=\"150\" x2=\"112\" y2=\"182\" stroke=\"#475569\" stroke-width=\"1\"/>\n    <text x=\"180\" y=\"206\" class=\"svt-label-text\">Corps cellulaire moteur (corne ventrale)</text>\n  </g>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "corps cellulaire du neurone sensitif en T dans le ganglion spinal"
+        },
+        {
+          "num": 2,
+          "label": "fibre sensitive afférente (racine dorsale)"
+        },
+        {
+          "num": 3,
+          "label": "fibre motrice efférente (racine ventrale)"
+        },
+        {
+          "num": 4,
+          "label": "corps cellulaire du motoneurone dans la corne ventrale"
+        }
+      ]
+    }
+  ],
+  "conclusion": [
+    "La moelle épinière associe une substance grise centrale (siège des synapses réflexes et des motoneurones) et une substance blanche périphérique (voies conductrices vers et depuis l'encéphale), reliées à la périphérie par les 31 paires de nerfs rachidiens mixtes.",
+    "Pour comprendre l'unité cellulaire entre substance grise, substance blanche et nerfs, la leçon suivante étudie la **structure microscopique du tissu nerveux** (Leçon 3)."
+  ],
+  "vocabulaire": [
+    {
+      "mot": "Moelle épinière",
+      "sens": "cordon du système nerveux central logé dans le canal rachidien, centre réflexe et organe conducteur"
+    },
+    {
+      "mot": "Ganglion spinal",
+      "sens": "renflement porté par la racine dorsale, contenant les corps cellulaires des neurones sensitifs en T"
+    },
+    {
+      "mot": "Nerf mixte",
+      "sens": "nerf rachidien réunissant des fibres sensitives (racine dorsale) et des fibres motrices (racine ventrale)"
+    },
+    {
+      "mot": "Dégénérescence wallérienne",
+      "sens": "désintégration de la portion d'une fibre nerveuse séparée de son corps cellulaire nucléé"
+    },
+    {
+      "mot": "Canal de l'épendyme",
+      "sens": "fin conduit central de la substance grise médullaire rempli de liquide céphalo-rachidien"
+    },
+    {
+      "mot": "Grenouille spinale",
+      "sens": "grenouille dont seul l’encéphale est détruit, utilisée pour étudier les réflexes médullaires"
+    }
+  ]
 }

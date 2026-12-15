@@ -1,254 +1,437 @@
 {
   "id": "tle-svt-14-milieu-interieur",
+  "template": "svt_manuel",
   "niveau": "terminale",
   "serie": "S1, S2",
   "matiere": "svt",
+  "partie": "Partie II — Milieu intérieur et Homéostasie",
   "numero_chapitre": 14,
   "titre_chapitre": "Composition et rôles du milieu intérieur",
+  "resume_court": "Définition du milieu intérieur selon Claude Bernard, comparaison des trois compartiments (sang/plasma, lymphe interstitielle, lymphe canalaire), rôle d'interface entre milieu extérieur et cellules, et équilibre hydro-électrolytique.",
+  "accroche": "Chaque cellule de notre corps ne peut vivre qu'immergée dans un liquide aqueux de composition stable, véritable « mer intérieure » qui lui apporte dioxygène et nutriments tout en évacuant ses déchets : c'est le milieu intérieur, concept fondateur de la physiologie moderne formulé par Claude Bernard.",
   "duree_heures": 4,
   "objectifs_pedagogiques": [
-    "Definir la notion de milieu interieur selon Claude Bernard et identifier ses trois grands compartiments.",
-    "Comparer la composition chimique et cellulaire du plasma sanguin, de la lymphe interstitielle et de la lymphe canalaire.",
-    "Expliquer le role fondamental d'interface assure par le milieu interieur entre le milieu exterieur et les cellules de l'organisme.",
-    "Decrire les echanges permanents et la regulation des flux hydriques et ioniques entre les differents compartiments liquidiens."
+    "Définir le milieu intérieur et identifier ses trois compartiments (plasma sanguin, lymphe interstitielle, lymphe canalaire).",
+    "Comparer la composition chimique et cellulaire du sang, de la lymphe interstitielle et de la lymphe canalaire.",
+    "Expliquer le rôle d'interface et de transport du milieu intérieur ainsi que les échanges capillaires permanents."
   ],
   "prerequis": [
-    "Notions de base sur la structure de la cellule animale et les echanges transmembranaires.",
-    "Connaissance generale de l'appareil circulatoire sanguin et lymphatique acquise en classes anterieures.",
-    "Notions de pression osmotique et d'equilibre hydro-electrolytique."
+    "Structure de la cellule animale et échanges transmembranaires (diffusion, osmose).",
+    "Organisation générale des appareils circulatoire, respiratoire et digestif."
+  ],
+  "introduction": [
+    "Contrairement à un organisme unicellulaire vivant directement dans l'eau, les milliards de cellules d'un Mammifère sont isolées du milieu extérieur. Elles baignent dans un ensemble de liquides extracellulaires appelé **milieu intérieur** (Claude Bernard, 1865).",
+    "Ce milieu intérieur regroupe le **sang** (plasma), la **lymphe interstitielle** au contact direct des cellules et la **lymphe canalaire** circulant dans les vaisseaux lymphatiques."
+  ],
+  "problematique": "Quelle est la composition des différents compartiments du milieu intérieur, et comment assurent-ils les échanges vitaux entre le milieu extérieur et les cellules ?",
+  "schemas": [
+    {
+      "id": "schema-compartiments-milieu-interieur",
+      "titre": "Les trois compartiments du milieu intérieur et leurs échanges avec les cellules",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 740 245\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Échanges entre capillaire sanguin, lymphe interstitielle, cellules et capillaire lymphatique\">\n  <rect x=\"0\" y=\"0\" width=\"740\" height=\"245\" fill=\"#ffffff\"/>\n  <!-- 1. Capillaire sanguin (haut) -->\n  <rect x=\"44\" y=\"28\" width=\"652\" height=\"44\" rx=\"18\" fill=\"#fde8ec\" stroke=\"#b83b2a\" stroke-width=\"2\"/>\n  <ellipse cx=\"140\" cy=\"50\" rx=\"14\" ry=\"8\" fill=\"#d94646\"/>\n  <ellipse cx=\"290\" cy=\"50\" rx=\"14\" ry=\"8\" fill=\"#d94646\"/>\n  <ellipse cx=\"470\" cy=\"50\" rx=\"14\" ry=\"8\" fill=\"#d94646\"/>\n  <text x=\"615\" y=\"54\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#8c3123\" class=\"svt-label-text\">Sang (plasma + hématies)</text>\n  <!-- 2. Lymphe interstitielle (milieu) -->\n  <rect x=\"44\" y=\"84\" width=\"652\" height=\"92\" rx=\"10\" fill=\"#edf2f8\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-dasharray=\"5 3\"/>\n  <!-- Cellules tissulaires (3) -->\n  <g fill=\"#f9f4e7\" stroke=\"#b07c22\" stroke-width=\"1.8\">\n    <rect x=\"112\" y=\"102\" width=\"110\" height=\"56\" rx=\"12\"/>\n    <rect x=\"278\" y=\"102\" width=\"110\" height=\"56\" rx=\"12\"/>\n    <rect x=\"444\" y=\"102\" width=\"110\" height=\"56\" rx=\"12\"/>\n  </g>\n  <g fill=\"#b07c22\">\n    <circle cx=\"167\" cy=\"130\" r=\"8\"/><circle cx=\"333\" cy=\"130\" r=\"8\"/><circle cx=\"499\" cy=\"130\" r=\"8\"/>\n  </g>\n  <!-- Flèches d'échanges O2/nutriments vs CO2/déchets -->\n  <g stroke=\"#0f766e\" stroke-width=\"2\">\n    <line x1=\"167\" y1=\"72\" x2=\"167\" y2=\"98\"/><polygon points=\"163,94 167,102 171,94\" fill=\"#0f766e\"/>\n  </g>\n  <g stroke=\"#b83b2a\" stroke-width=\"2\">\n    <line x1=\"333\" y1=\"100\" x2=\"333\" y2=\"76\"/><polygon points=\"329,80 333,72 337,80\" fill=\"#b83b2a\"/>\n  </g>\n  <!-- 4. Capillaire lymphatique (bas) -->\n  <path d=\"M 190 218 L 690 218 L 690 190 L 190 190 C 170 190 170 218 190 218 Z\" fill=\"#d1fae5\" stroke=\"#0f766e\" stroke-width=\"2\"/>\n  <line x1=\"499\" y1=\"164\" x2=\"499\" y2=\"188\" stroke=\"#0f766e\" stroke-width=\"2\"/>\n  <polygon points=\"495,184 499,192 503,184\" fill=\"#0f766e\"/>\n  <text x=\"580\" y=\"208\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0f766e\" class=\"svt-label-text\">Lymphe canalaire</text>\n  <!-- Pastilles 1 à 4 -->\n  <g font-family=\"system-ui, sans-serif\" font-size=\"11\" font-weight=\"700\" text-anchor=\"middle\">\n    <circle cx=\"72\" cy=\"50\" r=\"9.5\" fill=\"#ffffff\" stroke=\"#b83b2a\" stroke-width=\"1.4\"/><text x=\"72\" y=\"54\" fill=\"#b83b2a\">1</text>\n    <circle cx=\"72\" cy=\"130\" r=\"9.5\" fill=\"#ffffff\" stroke=\"#1e3a6e\" stroke-width=\"1.4\"/><text x=\"72\" y=\"134\" fill=\"#1e3a6e\">2</text>\n    <circle cx=\"248\" cy=\"130\" r=\"9.5\" fill=\"#ffffff\" stroke=\"#b07c22\" stroke-width=\"1.4\"/><text x=\"248\" y=\"134\" fill=\"#b07c22\">3</text>\n    <circle cx=\"212\" cy=\"204\" r=\"9.5\" fill=\"#ffffff\" stroke=\"#0f766e\" stroke-width=\"1.4\"/><text x=\"212\" y=\"208\" fill=\"#0f766e\">4</text>\n  </g>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "capillaire sanguin (plasma + hématies, leucocytes, plaquettes)"
+        },
+        {
+          "num": 2,
+          "label": "lymphe interstitielle (filtrat du plasma pauvre en grosses protéines, sans hématies)"
+        },
+        {
+          "num": 3,
+          "label": "cellules tissulaires recevant O2/nutriments et rejetant CO2/urée"
+        },
+        {
+          "num": 4,
+          "label": "capillaire lymphatique drainant l’excès de liquide (lymphe canalaire, riche en lymphocytes)"
+        }
+      ]
+    }
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Quels sont les trois compartiments constitutifs du milieu intérieur ?",
+      "options": [
+        "L’urine, la sueur et la salive",
+        "Le plasma sanguin, la lymphe interstitielle et la lymphe canalaire",
+        "Le cytoplasme, le noyau et les mitochondries",
+        "L’air alvéolaire, le sang et le suc gastrique"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le milieu intérieur regroupe les trois liquides extracellulaires : sang (plasma), lymphe interstitielle et lymphe canalaire."
+    },
+    {
+      "question": "Quelle cellule sanguine est normalement ABSENTE de la lymphe interstitielle et de la lymphe canalaire ?",
+      "options": [
+        "Le lymphocyte",
+        "L’hématie (globule rouge)",
+        "Le macrophage",
+        "Aucun élément"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les hématies ne traversent pas la paroi des capillaires sanguins : la lymphe est un liquide clair sans globules rouges."
+    },
+    {
+      "question": "Quel physiologiste a formulé la notion fondamentale de milieu intérieur ?",
+      "options": [
+        "Ivan Pavlov",
+        "Claude Bernard",
+        "Gregor Mendel",
+        "Louis Pasteur"
+      ],
+      "correctIndex": 1,
+      "explanation": "Claude Bernard (1865) a montré que la fixité du milieu intérieur est la condition de la vie libre et indépendante."
+    }
   ],
   "sections": [
     {
-      "titre": "1. Definition et compartiments du milieu interieur",
-      "explication_complete": [
-        "Le concept de milieu interieur a ete introduit au XIXe siecle par le physiologiste francais Claude Bernard. Contrairement aux organismes unicellulaires baignant directement dans leur milieu exterieur, les organismes pluricellulaires complexes possedent un systeme de transport et de communication liquide qui entoure toutes leurs cellules. Ce liquide extracellulaire constitue le milieu interieur.",
-        "Le milieu interieur est un veritable bain de vie permanent pour les cellules, leur assurant des conditions de temperature, de pH, de pression osmotique et de concentration en nutriments strictement regulees malgre les variations incessantes du milieu exterieur. C'est la stabilite de ce milieu interieur que Walter Cannon nommera plus tard l'homeostasie.",
-        "Anantomiquement et physiologiquement, le milieu interieur se subdivise en trois grands compartiments liquidiens interconnectes : le plasma sanguin, la lymphe interstitielle (ou liquide interstitiel) et la lymphe canalisee (ou lymphe circulant dans les vaisseaux lymphatiques)."
-      ],
-      "encadres": [
+      "titre": "I. Les trois compartiments du milieu intérieur",
+      "sous_sections": [
         {
-          "type": "REGLE",
-          "titre": "Les trois compartiments du milieu interieur",
-          "contenu": "Le volume hydrique total d'un individu represente environ $60\\%$ de sa masse corporelle. Il se repartit entre le secteur intracellulaire ($40\\%$) et le secteur extracellulaire ou milieu interieur ($20\\%$). Ce dernier comprend le plasma sanguin ($5\\%$ de la masse corporelle), la lymphe interstitielle baignant les cellules ($15\\%$) et la lymphe canalisee."
-        },
-        {
-          "type": "EXEMPLE_RESOLU",
-          "titre": "Calcul du volume du milieu interieur",
-          "contenu": "Chez un adulte sain de sexe masculin d'une masse de $70\\text{ kg}$, le volume hydrique total est de $70 \\times 0,60 = 42\\text{ litres}$. Le volume du milieu interieur (liquide extracellulaire) est de $70 \\times 0,20 = 14\\text{ litres}$. Parmi ces $14\\text{ litres}$, le plasma represente $70 \\times 0,05 = 3,5\\text{ litres}$ et le liquide interstitiel environ $10,5\\text{ litres}$."
+          "numero": "A",
+          "titre": "Composition comparée du sang, de la lymphe interstitielle et de la lymphe canalaire",
+          "contenu": [
+            "Le **sang** ($\\approx 5\\text{ L}$ chez l'adulte) est composé de **plasma** (55 %, eau à 90 %, ions $Na^+, K^+, Cl^-$, glucose $\\approx 1\\text{ g/L}$, protéines plasmatiques $\\approx 70\\text{ g/L}$, urée) et de cellules (hématies, leucocytes, plaquettes). La **lymphe interstitielle** ($\\approx 10$ à $12\\text{ L}$) naît par filtration du plasma à travers la paroi des capillaires : elle a la même composition en eau, ions et glucose, mais est **très pauvre en grosses protéines** et **dépourvue d'hématies**.",
+            "La **lymphe canalaire** draine l'excès de lymphe interstitielle vers les ganglions lymphatiques (où elle s'enrichit en **lymphocytes**) puis retourne dans la circulation sanguine veineuse (veine sous-clavière)."
+          ],
+          "schema_ids": [
+            "schema-compartiments-milieu-interieur"
+          ],
+          "encadres_svt": [
+            {
+              "type": "definition",
+              "titre": "MILIEU INTÉRIEUR (CLAUDE BERNARD)",
+              "contenu": "Le **milieu intérieur** est l'ensemble des liquides extracellulaires (plasma, lymphe interstitielle, lymphe canalaire) dans lesquels baignent les cellules et qui assurent l'interface permanente avec le milieu extérieur."
+            }
+          ]
         }
-      ],
-      "formules": [
-        "V_{\\text{extracellulaire}} = V_{\\text{plasma}} + V_{\\text{interstitiel}} + V_{\\text{lymphe canalisee}}",
-        "V_{\\text{extracellulaire}} \\approx 0,20 \\times \\text{Masse corporelle}"
       ]
     },
     {
-      "titre": "2. Composition comparee des compartiments du milieu interieur",
-      "explication_complete": [
-        "Le plasma sanguin est la fraction liquide du sang. Il contient de l'eau ($90\\%$), des substances dissoutes (nutriments, dechets metaboliques, hormones, ions mineraux comme $Na^+$, $Cl^-$, $HCO_3^-$) et des proteines plasmatiques nommees proteines seriques (albumine, globulines, fibrinogene).",
-        "La lymphe interstitielle derive directement du plasma par filtration a travers la paroi des capillaires sanguins au niveau des lit capillaires artriels. Sa composition est donc extremement proche de celle du plasma, a une difference majeure pres : elle est pratiquement depourvue de grosses proteines plasmatiques en raison de l'etancheite relative de la paroi capillaire aux macromolecules.",
-        "La lymphe canalisee est recueilli par le systeme lymphatique a partir des espaces interstitiels. Elle possede une composition ionique et proteique similaire a celle de la lymphe interstitielle, mais s'enrichit en lipides sous forme de chylomicrons lors de son passage au niveau des vaisseaux lymphatiques intestinaux (chyliferes), prenant alors un aspect laiteux."
-      ],
-      "encadres": [
+      "titre": "II. Rôles physiologiques et échanges capillaires",
+      "sous_sections": [
         {
-          "type": "ATTENTION",
-          "titre": "Absence de proteines dans la lymphe interstitielle",
-          "contenu": "La pression oncotique exercee par les proteines plasmatiques (surtout l'albumine) est indispensable pour retenir l'eau dans les capillaires sanguins et eviter l'oedeme generalise. La lymphe interstitielle contient tres peu de proteines car la barriere endotheliale est semi-permeable."
-        },
-        {
-          "type": "METHODE",
-          "titre": "Analyse comparative des concentrations ioniques",
-          "contenu": "Pour comparer les compartiments, on utilise des methodes de chromatographie ou de dosages spectrophotometriques. On observe que les concentrations en electrolytes ($Na^+$, $K^+$, $Ca^{2+}$) sont quasi identiques dans le plasma et le liquide interstitiel, traduisant un equilibre de Gibbs-Donnan lie a la presence des proteines dans le plasma."
+          "numero": "A",
+          "titre": "Transport, interface, défense et équilibre hydrique",
+          "contenu": [
+            "Le milieu intérieur assure quatre grandes fonctions vitales : (1) **transport** du dioxygène (par l'hémoglobine des hématies), des nutriments (glucose, acides aminés, lipides) et des hormones ; (2) **épuration** des déchets métaboliques ($\\text{CO}_2$ vers les poumons, urée et acide urique vers les reins) ; (3) **défense immunitaire** (leucocytes, anticorps) ; (4) **thermorégulation** et maintien du pH ($7{,}38$–$7{,}42$).",
+            "Au niveau des capillaires, la pression hydrostatique du sang pousse l'eau et les petits solutés vers le liquide interstitiel (filtration), tandis que la pression oncotique des protéines plasmatiques rappelle l'eau vers le sang (réabsorption) ; le surplus est repris par les capillaires lymphatiques."
+          ],
+          "encadres_svt": [
+            {
+              "type": "attention",
+              "titre": "ŒDÈMES ET DÉSÉQUILIBRE PROTIDIQUE (KWASHIORKOR)",
+              "contenu": "Une chute importante des protéines plasmatiques (malnutrition sévère de type **kwashiorkor**, syndrome néphrotique) ou une obstruction des vaisseaux lymphatiques empêche le retour de l'eau dans les capillaires et provoque une accumulation de lymphe interstitielle : ce sont les **œdèmes**."
+            }
+          ]
         }
-      ],
-      "formules": [
-        "P_{\\text{effective}} = (P_{\\text{hydrostatique sanguinaire}} - P_{\\text{hydrostatique interstitielle}}) - (\\pi_{\\text{plasma}} - \\pi_{\\text{interstitiel}})"
       ]
+    }
+  ],
+  "conclusion": [
+    "Le sang, la lymphe interstitielle et la lymphe canalaire forment un système liquidien en renouvellement constant, interface indispensable à la survie cellulaire.",
+    "La Leçon 15 explique comment l'organisme — et tout particulièrement le **rein** — maintient la **constance physico-chimique** de ce milieu intérieur (**homéostasie**)."
+  ],
+  "vocabulaire": [
+    {
+      "mot": "Milieu intérieur",
+      "sens": "ensemble des liquides extracellulaires (plasma, lymphe interstitielle, lymphe canalaire)"
     },
     {
-      "titre": "3. Role d'interface et mecanismes des echanges tissulaires",
-      "explication_complete": [
-        "Le milieu interieur joue un role crucial d'intermediaire fonctionnel entre le milieu exterieur (poumons, tube digestif, reins, peau) et le milieu intracellulaire. Aucune cellule de l'organisme n'est en contact direct avec l'air atmospherique ou les aliments ingeres.",
-        "Au niveau des surfaces d'echanges avec le milieu exterieur (alveoles pulmonaires, enterocytes intestinaux, nephrons renaux), les substances entrent ou sortent du plasma. Le sang circulant distribue ensuite ces elements a la lymphe interstitielle qui les cede directement aux cellules.",
-        "Inversement, les dechets cellulaires (dioxyde de carbone $CO_2$, uree, acide urique) regagnent la lymphe interstitielle, puis le plasma, pour etre elimines par les organes excruteurs. Ce flux continu assure l'homeostasie thermique, ionique et metabolique necessaire a la survie cellulaire."
-      ],
-      "encadres": [
-        {
-          "type": "REGLE",
-          "titre": "La loi des echanges capillaires de Starling",
-          "contenu": "Le sens et l'intensite des mouvements d'eau et de solutes entre le capilaire sanguin et le tissu interstitiel dependent de la competition entre la pression hydrostatique (qui pousse l'eau hors du vaisseau) et la pression oncotique ou osmotique (qui attire l'eau vers l'interieur du vaisseau)."
-        },
-        {
-          "type": "EXEMPLE_RESOLU",
-          "titre": "Echanges au niveau d'un tissu actif a Dakar",
-          "contenu": "Lors d'un effort musculaire intense realise par un athlete a Dakar, la production accrue d'acide lactique et de $CO_2$ dans les cellules musculaires diminue le pH local de la lymphe interstitielle et augmente la pression osmotique locale, provoquant un appel d'eau et une vasodilatation locale pour optimiser l'approvisionnement en dioxygene."
-        }
-      ],
-      "formules": [
-        "Flux = \\text{Permeabilite} \\times S \\times [(P_c - P_i) - \\sigma (\\pi_c - \\pi_i)]"
-      ]
+      "mot": "Plasma",
+      "sens": "fraction liquide du sang (55 %), riche en eau, ions, nutriments et protéines plasmatiques"
+    },
+    {
+      "mot": "Lymphe interstitielle",
+      "sens": "liquide issu de la filtration du plasma qui baigne directement les cellules, sans hématies"
+    },
+    {
+      "mot": "Lymphe canalaire",
+      "sens": "lymphe circulant dans les vaisseaux lymphatiques, riche en lymphocytes"
+    },
+    {
+      "mot": "Œdème",
+      "sens": "accumulation anormale de liquide dans l’espace interstitiel entraînant un gonflement tissulaire"
+    },
+    {
+      "mot": "pH sanguin",
+      "sens": "paramètre très stable du milieu intérieur maintenu entre 7,38 et 7,42"
     }
   ],
   "exercices": [
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Calculs des volumes des compartiments liquidiens",
-      "enonce": "Un jeune lyceen de la region de Thies possede une masse corporelle totale de $50\\text{ kg}$. En considerant les pourcentages physiologiques standards (eau totale $60\\%$ de la masse, plasma $5\\%$ de la masse, liquide extracellulaire total $20\\%$ de la masse), calculez le volume d'eau totale, le volume du liquide extracellulaire (milieu interieur), le volume du plasma et deduisez-en le volume de la lymphe interstitielle.",
+      "titre": "Comparaison plasma sanguin vs lymphe interstitielle",
+      "enonce": "On compare les concentrations suivantes : Plasma ($\\text{Protéines} = 72\\text{ g/L}$, $\\text{Glucose} = 1{,}0\\text{ g/L}$, $Na^+ = 142\\text{ mmol/L}$, Hématies $= 5\\times 10^6/\\text{mm}^3$) ; Lymphe interstitielle ($\\text{Protéines} = 2\\text{ g/L}$, $\\text{Glucose} = 1{,}0\\text{ g/L}$, $Na^+ = 142\\text{ mmol/L}$, Hématies $= 0$). Expliquer les ressemblances et les différences.",
       "corrige_etapes": [
-        "Etape 1 : Calcul du volume hydrique total : $V_{\\text{eau}} = 50 \\times 0,60 = 30\\text{ litres}$.",
-        "Etape 2 : Calcul du volume du milieu interieur (liquide extracellulaire) : $V_{\\text{extracellulaire}} = 50 \\times 0,20 = 10\\text{ litres}$.",
-        "Etape 3 : Calcul du volume du plasma sanguin : $V_{\\text{plasma}} = 50 \\times 0,05 = 2,5\\text{ litres}$.",
-        "Etape 4 : Deduction du volume de la lymphe interstitielle : $V_{\\text{interstitiel}} = V_{\\text{extracellulaire}} - V_{\\text{plasma}} = 10 - 2,5 = 7,5\\text{ litres}$."
+        "Ressemblances (glucose et $Na^+$ identiques) : ces petites molécules traversent librement par diffusion/filtration la paroi fine des capillaires sanguins.",
+        "Différences (absence d’hématies et quasi-absence de protéines dans la lymphe) : la paroi capillaire retient les cellules sanguines et les grosses macromolécules protéiques."
       ],
       "necessite_schema": false
     },
     {
       "numero": 2,
-      "type": "Approfondissement",
-      "titre": "Analyse comparative de la composition biochimique",
-      "enonce": "Le tableau suivant presente les concentrations en ions et en proteines de trois liquides biologiques d'un patient : le Liquide A, le Liquide B et le Liquide C. \n- Liquide A : $Na^+\\, 142\\text{ mmol/L}$, $K^+\\, 4\\text{ mmol/L}$, Proteines totales : $70\\text{ g/L}$.\n- Liquide B : $Na^+\\, 142\\text{ mmol/L}$, $K^+\\, 4\\text{ mmol/L}$, Proteines totales : $2\\text{ g/L}$.\n- Liquide C : $Na^+\\, 140\\text{ mmol/L}$, $K^+\\, 140\\text{ mmol/L}$, Proteines totales : $150\\text{ g/L}$.\nIdentifiez precisement a quel compartiment (plasma, lymphe interstitielle, liquide intracellulaire) correspond chaque liquide en justifiant par vos connaissances.",
+      "type": "Application",
+      "titre": "Rôle de drainage du système lymphatique",
+      "enonce": "Sur 20 L de liquide filtrés chaque jour hors des capillaires sanguins, 17 L sont réabsorbés directement dans le sang veineux. Que deviennent les 3 L restants ? Que se passe-t-il si les vaisseaux lymphatiques sont obstrués ?",
       "corrige_etapes": [
-        "Etape 1 : Analyse du Liquide A. Il possede une forte concentration en proteines ($70\\text{ g/L}$), ce qui caracterise specifiquement le plasma sanguin en raison des proteines seriques (albumine). Il s'agit donc du plasma.",
-        "Etape 2 : Analyse du Liquide B. Ses concentrations ioniques sont identiques au plasma ($142\\text{ mmol/L}$ de $Na^+$), mais sa concentration proteique est extremement faible ($2\\text{ g/L}$). C'est la signature de la lymphe interstitielle filtrée a travers l'endothelium capillaire.",
-        "Etape 3 : Analyse du Liquide C. Il presente une forte concentration en potassium ($140\\text{ mmol/L}$ de $K^+$), ion majoritaire a l'interieur des cellules, et une forte teneur en proteines intracellulaires. Il s'agit du liquide intracellulaire."
+        "Les 3 L excédentaires sont drainés quotidiennement par les capillaires lymphatiques (lymphe canalaire) et réinjectés dans la circulation sanguine au niveau des veines sous-clavières.",
+        "En cas d’obstruction lymphatique (ex. filariose lymphatique), ces 3 L s’accumulent dans les tissus et provoquent un œdème important (lymphœdème)."
       ],
       "necessite_schema": false
     },
     {
       "numero": 3,
-      "type": "Sujet_Examen",
-      "titre": "Etude des echanges au niveau d'un lit capillaire",
-      "enonce": "Au cours d'une seance de travaux pratiques au lycee a Saint-Louis, on etudie les variations de pression au sein d'un capillaire sanguin standard. A l'extremite arterielle du capillaire, la pression hydrostatique sanguine est de $35\\text{ mmHg}$ et la pression oncotique du plasma est de $25\\text{ mmHg}$ (la pression hydrostatique interstitielle et la pression oncotique interstitielle etant negligeables ou nulles pour simplifier). Calculez la pression nette de filtration et indiquez le sens des mouvements d'eau. A l'extremite veineuse, la pression hydrostatique sanguine chute a $15\\text{ mmHg}$. Recalculez la pression nette et concluez sur le devenir du liquide.",
+      "type": "Approfondissement",
+      "titre": "Échanges entre sang, lymphe interstitielle et cellule musculaire",
+      "enonce": "Expliquer pourquoi les cellules musculaires ne sont jamais en contact direct avec les globules rouges et retracer le trajet d’une molécule de dioxygène depuis l’alvéole pulmonaire jusqu’aux mitochondries d’une fibre musculaire.",
       "corrige_etapes": [
-        "Etape 1 : A l'extremite arterielle, calcul de la pression nette de filtration : $\\Delta P_{\\text{art}} = P_{\\text{hydrostatique}} - \\pi_{\\text{plasma}} = 35 - 25 = +10\\text{ mmHg}$.",
-        "Etape 2 : Interpretation : La pression etant positive, il y a filtration nette du plasma vers la lymphe interstitielle (sortie d'eau et de nutriments vers les cellules).",
-        "Etape 3 : A l'extremite veineuse, calcul de la pression nette : $\\Delta P_{\\text{ven}} = 15 - 25 = -10\\text{ mmHg}$.",
-        "Etape 4 : Interpretation : La pression nette etant negative, il y a reabsorption nette du liquide interstitiel vers le capillaire sanguin (recuperation des dechets et retour de l'eau)."
+        "Le sang circule en circuit fermé dans les capillaires ; les hématies restent dans le capillaire et l’$\\text{O}_2$ dissous traverse la paroi capillaire puis la lymphe interstitielle.",
+        "Trajet : Air alvéolaire → plasma → hémoglobine des hématies → capillaire tissulaire → plasma → paroi capillaire → lymphe interstitielle → sarcolemme → myoglobine → mitochondrie."
       ],
       "necessite_schema": true,
-      "description_schema": "Schema annote d'un lit capillaire montrant l'arteriole, les cellules environnantes, le lit capillaire avec les fleches de filtration du cote arteriel (P hydrostatique elevee) et de reabsorption du cote veineux (P oncotique predominante), ainsi que le vaisseau lymphatique collecteur."
+      "description_schema": "Échanges gazeux entre capillaire, lymphe interstitielle et cellule."
     },
     {
       "numero": 4,
       "type": "Approfondissement",
-      "titre": "Role d'interface et regulation homeostasique",
-      "enonce": "Expliquez comment le milieu interieur assure la constance des conditions physico-chimiques cellulaires malgre la variation des apports exterieurs (par exemple lors d'un repas riche en glucose a Dakar).",
+      "titre": "Conséquence d’une déshydratation sévère sur les compartiments",
+      "enonce": "Lors d’une diarrhée aiguë non réhydratée, l’organisme perd beaucoup d’eau et de sels minéraux. Quelle conséquence cela a-t-il sur la volémie et sur la pression artérielle ? Quel traitement simple d’urgence applique-t-on ?",
       "corrige_etapes": [
-        "Etape 1 : Integration des nutriments (glucose) dans le tube digestif suite a l'alimentation.",
-        "Etape 2 : Passage du glucose dans le plasma sanguin, entrainant une hyperglycemie passagere dans le milieu interieur.",
-        "Etape 3 : Intervention des organes regulateurs (foie, pancreas endocrine par l'insuline) pour stocker le surplus et ramener la glycemie dans les normes physiologiques ($0,8$ a $1,2\\text{ g/L}$).",
-        "Etape 4 : Diffusion de ce glucose regule depuis le plasma vers la lymphe interstitielle, garantissant un approvisionnement stable et non toxique pour les cellules."
+        "La perte d’eau et d’ions diminue le volume du plasma (hypovolémie), ce qui fait chuter la pression artérielle et menace l’irrigation des organes.",
+        "Le traitement d’urgence repose sur les sels de réhydratation orale (SRO : eau + glucose + NaCl) ou une perfusion intraveineuse isotonique."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "Type BAC S2 — Maîtrise des connaissances : le milieu intérieur, interface vitale",
+      "enonce": "Partie I — Maîtrise des connaissances (Type BAC S2, 6 points). À l’aide d’un exposé structuré illustré d’un schéma annoté des échanges cellulaires, présenter les trois compartiments du milieu intérieur, comparer leur composition et expliquer leurs rôles physiologiques.",
+      "corrige_etapes": [
+        "Introduction : Définition du milieu intérieur selon Claude Bernard et annonce du plan.",
+        "I. Les trois compartiments et leur composition : Sang (plasma + cellules), lymphe interstitielle (filtrat sans hématies, pauvre en protéines), lymphe canalaire (drainage + lymphocytes).",
+        "II. Rôles et échanges : Schéma annoté capillaire–lymphe interstitielle–cellules–capillaire lymphatique. Rôles de nutrition, respiration, épuration, défense et maintien des constantes.",
+        "Conclusion : La constance du milieu intérieur est la condition indispensable à la vie cellulaire."
+      ],
+      "necessite_schema": true,
+      "description_schema": "Schéma des trois compartiments du milieu intérieur."
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Type BAC S2 — Exploitation de documents : origine des œdèmes de malnutrition",
+      "enonce": "Partie II — Compétences méthodologiques (Type BAC S2). Chez un enfant atteint de malnutrition protéique sévère (kwashiorkor), la concentration en albumine plasmatique chute de $42\\text{ g/L}$ à $16\\text{ g/L}$ et des œdèmes importants apparaissent au niveau des pieds et de l’abdomen. Expliquer le mécanisme biophysique de ces œdèmes.",
+      "corrige_etapes": [
+        "L’albumine plasmatique assure l’essentiel de la pression oncotique qui retient l’eau à l’intérieur des capillaires sanguins.",
+        "Lorsque l’albumine chute à $16\\text{ g/L}$, la force de rappel de l’eau vers le sang diminue fortement : l’eau filtrée reste dans l’espace interstitiel, provoquant les œdèmes."
       ],
       "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "Qui a introduit la notion scientifique de milieu interieur ?",
+      "question": "Quel liquide du milieu intérieur est au contact direct des cellules tissulaires ?",
       "options": [
-        "Louis Pasteur",
-        "Claude Bernard",
-        "Walter Cannon",
-        "Charles Darwin"
+        "Le sang total",
+        "La lymphe interstitielle",
+        "L’urine",
+        "La bile"
       ],
       "correctIndex": 1,
-      "explanation": "Claude Bernard est le pionnier qui a defini le concept de milieu interieur au XIXe siecle."
+      "explanation": "Les cellules baignent directement dans la lymphe interstitielle."
     },
     {
-      "question": "Quel pourcentage de la masse corporelle represente environ le milieu interieur (liquide extracellulaire) chez l'humain ?",
+      "question": "Quelle est la principale différence chimique entre le plasma sanguin et la lymphe interstitielle ?",
       "options": [
-        "5 %",
-        "20 %",
-        "40 %",
-        "60 %"
+        "Le glucose",
+        "Les grosses protéines plasmatiques, quasi absentes de la lymphe",
+        "Les ions Na+",
+        "L’eau"
       ],
       "correctIndex": 1,
-      "explanation": "Le milieu interieur (extracellulaire) represente environ 20% de la masse corporelle, tandis que l'eau totale en represente 60%."
+      "explanation": "Les grosses protéines (albumine, fibrinogène) ne traversent pas la paroi capillaire."
     },
     {
-      "question": "Quelle est la difference majeure de composition entre le plasma et la lymphe interstitielle ?",
+      "question": "Quel organe enrichit la lymphe canalaire en lymphocytes ?",
       "options": [
-        "La lymphe interstitielle est riche en globules rouges",
-        "Le plasma est depourvu d'eau",
-        "La lymphe interstitielle est pratiquement depourvue de grosses proteines plasmatiques",
-        "Le plasma ne contient aucun ion"
-      ],
-      "correctIndex": 2,
-      "explanation": "La paroi des capillaires sanguins etant peu permeable aux macromolecules, la lymphe interstitielle contient tres peu de proteines comparee au plasma."
-    },
-    {
-      "question": "Quel ion est le principal cation du milieu intracellulaire contrairement au milieu exterieur ?",
-      "options": [
-        "Le sodium (Na+)",
-        "Le potassium (K+)",
-        "Le chlore (Cl-)",
-        "Le calcium (Ca2+)"
+        "Les poumons",
+        "Les ganglions lymphatiques",
+        "L’estomac",
+        "Les os plats"
       ],
       "correctIndex": 1,
-      "explanation": "Le potassium (K+) est le cation majeur intracellulaire, alors que le sodium (Na+) domine dans le milieu interieur extracellulaire."
+      "explanation": "La lymphe traverse les ganglions lymphatiques où siègent de nombreux lymphocytes."
     },
     {
-      "question": "Quel mecanisme physique est preponderant dans la filtration au niveau de l'extremite arterielle du capillaire ?",
+      "question": "Où la lymphe canalaire rejoint-elle finalement la circulation sanguine ?",
       "options": [
-        "La pression hydrostatique sanguine",
-        "La pression oncotique des proteines",
-        "Le transport actif membranaire",
-        "L'osmose inverse"
-      ],
-      "correctIndex": 0,
-      "explanation": "C'est la pression hydrostatique du sang, generee par la contraction cardiaque, qui force le liquide a traverser la paroi capillaire."
-    },
-    {
-      "question": "Que qualifie le terme d'homeostasie ?",
-      "options": [
-        "La destruction rapide des cellules",
-        "La constance et la regulation des parametres du milieu interieur",
-        "L'augmentation du volume sanguin lors d'un effort",
-        "La coagulation du sang"
+        "Dans l’aorte",
+        "Dans les veines sous-clavières (près du cœur)",
+        "Dans les reins",
+        "Dans l’intestin"
       ],
       "correctIndex": 1,
-      "explanation": "L'homeostasie designe la capacite de l'organisme a maintenir la stabilite de son milieu interieur malgre les perturbations externes."
+      "explanation": "Le canal thoracique déverse la lymphe dans la circulation veineuse."
+    },
+    {
+      "question": "Quelle est la valeur physiologique normale du pH du sang artériel ?",
+      "options": [
+        "5,5",
+        "7,38 à 7,42",
+        "8,5",
+        "6,2"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le pH sanguin est très étroitement tamponné autour de 7,40."
+    },
+    {
+      "question": "Quel est le volume approximatif de sang chez un adulte de 70 kg ?",
+      "options": [
+        "1 L",
+        "5 L",
+        "15 L",
+        "30 L"
+      ],
+      "correctIndex": 1,
+      "explanation": "La volémie moyenne d’un adulte est d’environ 5 litres."
+    },
+    {
+      "question": "Quel élément assure principalement le transport du dioxygène dans le sang ?",
+      "options": [
+        "Les plaquettes",
+        "L’hémoglobine des hématies",
+        "L’urée",
+        "Les lymphocytes"
+      ],
+      "correctIndex": 1,
+      "explanation": "L’hémoglobine fixe réversiblement O2 pour former l’oxyhémoglobine."
+    },
+    {
+      "question": "Qu’est-ce qu’un œdème ?",
+      "options": [
+        "Un manque de globules rouges",
+        "Une accumulation anormale de lymphe interstitielle dans les tissus",
+        "Une hausse de glycémie",
+        "Un caillot sanguin"
+      ],
+      "correctIndex": 1,
+      "explanation": "L’œdème résulte d’un excès de liquide dans le compartiment interstitiel."
+    },
+    {
+      "question": "Quelle protéine plasmatique joue un rôle majeur dans le maintien de l’eau dans les capillaires ?",
+      "options": [
+        "L’actine",
+        "L’albumine",
+        "La kératine",
+        "L’insuline"
+      ],
+      "correctIndex": 1,
+      "explanation": "L’albumine crée la pression oncotique qui rappelle l’eau dans le capillaire."
+    },
+    {
+      "question": "Le milieu intérieur constitue-t-il un système statique ou dynamique ?",
+      "options": [
+        "Statique et figé",
+        "Dynamique, renouvelé en permanence par des échanges avec les organes",
+        "Uniquement gazeux",
+        "Présent seulement chez les plantes"
+      ],
+      "correctIndex": 1,
+      "explanation": "Ses constituants sont constamment renouvelés par les poumons, l’intestin, le foie et les reins."
+    },
+    {
+      "question": "Quel déchet azoté est transporté par le plasma jusqu’aux reins pour être éliminé ?",
+      "options": [
+        "Le glucose",
+        "L’urée",
+        "L’oxygène",
+        "L’albumine"
+      ],
+      "correctIndex": 1,
+      "explanation": "L’urée, issue du catabolisme des acides aminés, est excrétée par les reins."
+    },
+    {
+      "question": "Quelle solution simple permet de corriger rapidement une déshydratation par diarrhée ?",
+      "options": [
+        "De l’huile",
+        "Les sels de réhydratation orale (SRO)",
+        "Du sucre pur sans eau",
+        "Un antibiotique seul"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les SRO apportent eau, sodium et glucose pour restaurer rapidement le milieu intérieur."
     }
   ],
   "fiche_memo": [
-    "Le milieu interieur englobe l'ensemble des liquides extracellulaires : plasma, lymphe interstitielle et lymphe canalisee.",
-    "Il represente environ 20% de la masse corporelle totale (contre 40% pour le milieu intracellulaire).",
-    "Claude Bernard a mis en evidence que la stabilite du milieu interieur est la condition d'une vie libre et independente.",
-    "La lymphe interstitielle derive du plasma par filtration capillaire et baigne directement toutes les cellules vivantes.",
-    "La loi de Starling regit les echanges hydriques grace a l'equilibre entre pression hydrostatique et pression oncotique.",
-    "Le milieu interieur joue un role d'interface indispensable entre le milieu exterieur et le milieu intracellulaire.",
-    "L'homeostasie maintient des concentrations ioniques precises ($Na^+$, $K^+$, $Ca^{2+}$) et un pH stable (environ $7,4$). "
+    "Milieu intérieur (Claude Bernard) = 3 compartiments liquidiens extracellulaires : Sang (plasma ~5 L), Lymphe interstitielle (~10–12 L), Lymphe canalaire.",
+    "Composition : eau, ions et glucose identiques ; mais la lymphe n’a PAS d’hématies et est très pauvre en grosses protéines plasmatiques.",
+    "Rôles : transport (O2, nutriments, hormones), épuration (CO2, urée), défense immunitaire, thermorégulation et constance du pH (~7,40).",
+    "Échanges capillaires : filtration (pression sanguine) vs réabsorption (pression oncotique de l’albumine) + drainage de l’excès par les capillaires lymphatiques.",
+    "Déséquilibre (baisse d’albumine ou blocage lymphatique) → œdèmes."
   ],
   "lexique": [
     {
-      "terme": "Milieu interieur",
-      "definition": "Ensemble des liquides extracellulaires (plasma, lymphe interstitielle, lymphe canalisee) qui entourent et baignent les cellules de l'organisme."
-    },
-    {
-      "terme": "Homeostasie",
-      "definition": "Capacite d'un organisme a maintenir l'equilibre et la stabilite de ses parametres physiologiques internes malgre les variations de l'environnement."
+      "terme": "Milieu intérieur",
+      "definition": "Ensemble des liquides extracellulaires (plasma, lymphe interstitielle, lymphe canalaire) baignant les cellules."
     },
     {
       "terme": "Plasma",
-      "definition": "Fraction liquide du sang, non figuree, contenant de l'eau, des ions dissous, des nutriments, des dechets et des proteines plasmatiques."
+      "definition": "Partie liquide du sang (55 %) assurant le transport des solutés, protéines et déchets."
     },
     {
       "terme": "Lymphe interstitielle",
-      "definition": "Liquide extracellulaire derive du plasma sanguin qui remplit les espaces intercellulaires et assure les echanges directs avec les cellules."
+      "definition": "Filtrat plasmatique sans hématies ni grosses protéines au contact direct des cellules."
+    },
+    {
+      "terme": "Lymphe canalaire",
+      "definition": "Lymphe drainée par les vaisseaux lymphatiques et enrichie en lymphocytes dans les ganglions."
     },
     {
       "terme": "Pression oncotique",
-      "definition": "Pression osmotique exercee par les macromolecules proteiques du plasma (notamment l'albumine) qui retient l'eau dans le secteur vasculaire."
+      "definition": "Force osmotique exercée par les protéines plasmatiques (albumine) retenant l’eau dans les capillaires."
     },
     {
-      "terme": "Pression hydrostatique",
-      "definition": "Pression exercee par un liquide en mouvement ou au repos sur les parois des vaisseaux qui le contiennent."
+      "terme": "Œdème",
+      "definition": "Gonflement tissulaire dû à une accumulation excessive de liquide interstitiel."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Compartiments",
+      "front": "Quels sont les 3 compartiments du milieu intérieur ?",
+      "back": "1. Sang (plasma). 2. Lymphe interstitielle (au contact des cellules). 3. Lymphe canalaire (dans les vaisseaux lymphatiques)."
+    },
+    {
+      "tag": "Comparaison",
+      "front": "Deux différences majeures entre plasma sanguin et lymphe interstitielle ?",
+      "back": "La lymphe interstitielle ne contient pas d’hématies et est très pauvre en grosses protéines plasmatiques (albumine)."
+    },
+    {
+      "tag": "Rôles",
+      "front": "Citer 4 grands rôles physiologiques du milieu intérieur.",
+      "back": "1. Transport O2/nutriments/hormones. 2. Épuration des déchets (CO2, urée). 3. Défense immunitaire. 4. Maintien du pH et de la température."
+    },
+    {
+      "tag": "Drainage",
+      "front": "Quel est le rôle des vaisseaux lymphatiques dans l’équilibre hydrique ?",
+      "back": "Ils drainent l’excès de lymphe interstitielle non réabsorbée par les capillaires sanguins et la ramènent dans la circulation veineuse."
+    },
+    {
+      "tag": "Pathologie",
+      "front": "Pourquoi une carence sévère en protéines (kwashiorkor) provoque-t-elle des œdèmes ?",
+      "back": "La baisse de l’albumine plasmatique réduit la pression oncotique : l’eau n’est plus rappelée dans les capillaires et s’accumule dans les tissus."
+    },
+    {
+      "tag": "Constantes",
+      "front": "Quelle est la valeur normale du pH sanguin et de la glycémie à jeun ?",
+      "back": "pH sanguin = 7,38 à 7,42 ; glycémie à jeun ≈ 1 g/L (0,8 à 1,1 g/L)."
     }
   ],
   "metadata_future": {
     "wolof_pret": false
-  },
-  "partie": "Programme officiel",
-  "resume_court": "Etude approfondie du milieu interieur, de ses trois compartiments (plasma, lymphe interstitielle, lymphe canalisee), de leur composition comparee et de leur role fondamental d'interface homeostasique entre le milieu exterieur et les cellules."
+  }
 }

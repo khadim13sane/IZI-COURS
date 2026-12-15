@@ -1,274 +1,451 @@
 {
   "id": "tle-svt-18-reponse-immunitaire",
+  "template": "svt_manuel",
   "niveau": "terminale",
   "serie": "L2, S1, S2",
   "matiere": "svt",
+  "partie": "Partie III — Immunologie",
   "numero_chapitre": 18,
   "titre_chapitre": "La réponse immunitaire : innée et adaptative",
+  "resume_court": "Réponse immunitaire innée (barrières, inflammation, phagocytose), réponse adaptative à médiation humorale (RIMH : LB → plasmocytes → anticorps → complexes immuns), réponse à médiation cellulaire (RIMC : LT8 → LTc → cytolyse), rôle pivot des LT4 (interleukine-2) et mémoire immunitaire.",
+  "accroche": "Lorsqu'un microbe franchit la peau ou les muqueuses, deux lignes de défense coordonnées entrent immédiatement en action : une riposte innée rapide assurée par les phagocytes, puis une contre-attaque adaptative d'une précision chirurgicale orchestrée par les lymphocytes T4.",
   "duree_heures": 6,
   "objectifs_pedagogiques": [
-    "Décrire la réponse immunitaire non spécifique (barrières, inflammation, phagocytose)",
-    "Expliquer les étapes de la réponse spécifique humorale (LB -> plasmocytes -> anticorps -> complexe immun)",
-    "Expliquer la réponse spécifique cellulaire (LT8 -> LTc) et le rôle pivot des LT4 et de la mémoire"
+    "Décrire la réponse immunitaire innée (barrières naturelles, réaction inflammatoire aiguë, 4 étapes de la phagocytose).",
+    "Expliquer les étapes de la réponse adaptative humorale (RIMH : LB, plasmocytes, structure et rôle des anticorps) et cellulaire (RIMC : LT8, LTc, perforine).",
+    "Démontrer le rôle pivot des lymphocytes T4 (interleukine-2) dans la coopération cellulaire et expliquer la mémoire immunitaire."
   ],
   "prerequis": [
-    "Structure et rôle de la membrane plasmique",
-    "Notion de soi et de non-soi",
-    "Organisation générale du système lymphatique"
+    "Soi, non-soi, CMH/HLA, organes lymphoïdes et cellules immunitaires (Leçon 17)."
   ],
-  "sections": [
+  "introduction": [
+    "Face à une infection bactérienne ou virale, l'organisme mobilise d'abord une **réponse immunitaire innée** (non spécifique, immédiate, présente dès la naissance) grâce aux barrières cutanéo-muqueuses, à l'**inflammation** et à la **phagocytose**.",
+    "Si l'agent pathogène résiste, les **cellules présentatrices d'antigène (CPA)** déclenchent une **réponse immunitaire adaptative** (spécifique, plus lente lors du premier contact, mais douée de **mémoire**), articulée en deux voies complémentaires : humorale (**RIMH**) et cellulaire (**RIMC**)."
+  ],
+  "problematique": "Comment les réponses innée et adaptative (humorale et cellulaire) coopèrent-elles pour éliminer un antigène et protéger durablement l'organisme ?",
+  "schemas": [
     {
-      "titre": "1. Les mécanismes de la réponse immunitaire innée",
-      "explication_complete": [
-        "L'organisme humain est constamment exposé à des agents pathogènes présents dans son environnement, qu'il s'agisse de bactéries, de virus, de champignons ou de parasites. Face à ces agressions, la première ligne de défense mise en place est la réponse immunitaire innée. Cette réponse est immédiate, stéréotypée, ne s'améliore pas au cours des contacts répétés avec le même agent et est présente dès la naissance.",
-        "La première barrière contre l'infection est constituée par les téguments et les muqueuses. Les épithéliums cutanés et muqueux forment une barrière physique étanche, renforcée par des sécrétions chimiques telles que le lysozyme présent dans les larmes et la sueur, ou encore l'acidité gastrique qui détruit de nombreux micro-organismes ingérés.",
-        "Si ces barrières physiques et chimiques sont franchies, les agents pathogènes rencontrent les mécanismes cellulaires et humoraux de l'immunité innée. La réaction inflammatoire aiguë est la réponse locale caractéristique à une agression tissulaire. Elle se manifeste par quatre signes cardinaux : la rougeur, la chaleur, l'œdème et la douleur.",
-        "Sur le plan cellulaire, l'inflammation et la pénétration du non-soi entraînent le recrutement de phagocytes, principalement les polynucléaires neutrophiles et les macrophages. Ces cellules reconnaissent les motifs moléculaires associés aux pathogènes (PAMP) grâce à leurs récepteurs PRR (Pattern Recognition Receptors). S'ensuit la phagocytose, processus en quatre étapes : l'adhésion, l'ingestion, la digestion enzymatique et le rejet des débris cellulaires."
-      ],
-      "encadres": [
+      "id": "schema-cooperation-immunitaire",
+      "titre": "Coopération cellulaire de la réponse immunitaire adaptative (rôle pivot des LT4)",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 740 265\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Coopération immunitaire entre CPA, LT4, LB et LT8\">\n  <rect x=\"0\" y=\"0\" width=\"740\" height=\"265\" fill=\"#ffffff\"/>\n  <!-- 1. CPA -->\n  <rect x=\"18\" y=\"96\" width=\"128\" height=\"72\" rx=\"10\" fill=\"#f9f4e7\" stroke=\"#b07c22\" stroke-width=\"1.8\"/>\n  <text x=\"82\" y=\"122\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"11.5\" font-weight=\"800\" fill=\"#9a6b19\">1. CPA</text>\n  <text x=\"82\" y=\"140\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"10\" fill=\"#1e293b\" class=\"svt-label-text\">Macrophage /</text>\n  <text x=\"82\" y=\"154\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"10\" fill=\"#1e293b\" class=\"svt-label-text\">Cellule dendritique</text>\n\n  <!-- Flèche vers LT4 -->\n  <line x1=\"146\" y1=\"132\" x2=\"196\" y2=\"132\" stroke=\"#1e3a6e\" stroke-width=\"2.2\"/>\n  <polygon points=\"194,127 204,132 194,137\" fill=\"#1e3a6e\"/>\n\n  <!-- 2. LT4 Pivot -->\n  <rect x=\"206\" y=\"88\" width=\"142\" height=\"88\" rx=\"10\" fill=\"#edf2f8\" stroke=\"#1e3a6e\" stroke-width=\"2.2\"/>\n  <text x=\"277\" y=\"114\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"12\" font-weight=\"800\" fill=\"#1e3a6e\">2. LT4 → LT aux</text>\n  <text x=\"277\" y=\"134\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0f766e\" class=\"svt-label-text\">Sécrétion d’IL-2</text>\n  <text x=\"277\" y=\"152\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"10\" fill=\"#475569\" class=\"svt-label-text\">(cellule pivot)</text>\n\n  <!-- Flèche IL-2 vers RIMH (haut) et RIMC (bas) -->\n  <path d=\"M 348 112 L 408 58\" fill=\"none\" stroke=\"#1e3a6e\" stroke-width=\"2.2\"/>\n  <polygon points=\"403,55 414,52 409,62\" fill=\"#1e3a6e\"/>\n  <path d=\"M 348 152 L 408 206\" fill=\"none\" stroke=\"#b83b2a\" stroke-width=\"2.2\"/>\n  <polygon points=\"409,202 414,212 403,209\" fill=\"#b83b2a\"/>\n\n  <!-- 3. Voie RIMH (haut) -->\n  <rect x=\"416\" y=\"18\" width=\"136\" height=\"68\" rx=\"8\" fill=\"#edf2f8\" stroke=\"#1e3a6e\" stroke-width=\"1.8\"/>\n  <text x=\"484\" y=\"40\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"11\" font-weight=\"800\" fill=\"#1e3a6e\">3. RIMH : LB</text>\n  <text x=\"484\" y=\"58\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"10\" fill=\"#1e293b\" class=\"svt-label-text\">→ Plasmocytes</text>\n  <text x=\"484\" y=\"74\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"10\" fill=\"#475569\" class=\"svt-label-text\">(+ LB mémoires)</text>\n\n  <line x1=\"552\" y1=\"52\" x2=\"584\" y2=\"52\" stroke=\"#1e3a6e\" stroke-width=\"2\"/>\n  <rect x=\"586\" y=\"20\" width=\"138\" height=\"64\" rx=\"8\" fill=\"#d1fae5\" stroke=\"#0f766e\" stroke-width=\"1.8\"/>\n  <text x=\"655\" y=\"42\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"11\" font-weight=\"800\" fill=\"#0f766e\">Anticorps</text>\n  <text x=\"655\" y=\"58\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"10\" fill=\"#1e293b\" class=\"svt-label-text\">Complexes immuns</text>\n  <text x=\"655\" y=\"72\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"10\" fill=\"#1e293b\" class=\"svt-label-text\">→ Phagocytose</text>\n\n  <!-- 4. Voie RIMC (bas) -->\n  <rect x=\"416\" y=\"176\" width=\"136\" height=\"68\" rx=\"8\" fill=\"#fdf0ed\" stroke=\"#b83b2a\" stroke-width=\"1.8\"/>\n  <text x=\"484\" y=\"198\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"11\" font-weight=\"800\" fill=\"#b83b2a\">4. RIMC : LT8</text>\n  <text x=\"484\" y=\"216\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"10\" fill=\"#1e293b\" class=\"svt-label-text\">→ LTc (cytotoxiques)</text>\n  <text x=\"484\" y=\"232\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"10\" fill=\"#475569\" class=\"svt-label-text\">(+ LT8 mémoires)</text>\n\n  <line x1=\"552\" y1=\"210\" x2=\"584\" y2=\"210\" stroke=\"#b83b2a\" stroke-width=\"2\"/>\n  <rect x=\"586\" y=\"178\" width=\"138\" height=\"64\" rx=\"8\" fill=\"#fdf0ed\" stroke=\"#b83b2a\" stroke-width=\"1.8\"/>\n  <text x=\"655\" y=\"200\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"11\" font-weight=\"800\" fill=\"#b83b2a\">Cytolyse</text>\n  <text x=\"655\" y=\"216\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"10\" fill=\"#1e293b\" class=\"svt-label-text\">Perforine / Granzymes</text>\n  <text x=\"655\" y=\"230\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"10\" fill=\"#1e293b\" class=\"svt-label-text\">→ Lyse cellules infectées</text>\n</svg>",
+      "legende": [
         {
-          "type": "REGLE",
-          "titre": "Les signes cardinaux de l'inflammation",
-          "contenu": "La vasodilatation locale provoque la rougeur et la chaleur. L'augmentation de la perméabilité capillaire entraîne la fuite de plasma dans les tissus, provoquant l'œdème. Enfin, la compression des terminologies nerveuses sensitives engendre la douleur."
+          "num": 1,
+          "label": "cellule présentatrice d’antigène (CPA) présentant le peptide sur son CMH-II"
         },
         {
-          "type": "METHODE",
-          "titre": "Étapes de la phagocytose",
-          "contenu": "1. Chimiotactisme et adhésion du phagocyte au pathogène. \n 2. Emission de pseudopodes englobant la particule (ingestion). \n 3. Fusion des lysosomes avec le phagosome pour former le phagolysosome. \n 4. Digestion par les enzymes hydrolytiques et expulsion des déchets par exocytose."
-        }
-      ],
-      "formules": []
-    },
-    {
-      "titre": "2. La réponse immunitaire adaptative : la voie humorale",
-      "explication_complete": [
-        "Lorsque la réponse innée ne suffit pas à éliminer le pathogène, l'organisme active la réponse immunitaire adaptative (ou spécifique). Cette réponse est spécifique d'un antigène donné, possède une mémoire immunitaire et se développe plus lentement que l'immunité innée.",
-        "La réponse humorale est sous la dépendance des lymphocytes B (LB), qui maturent dans la moelle osseuse. Elle aboutit à la production de molécules solubles appelées anticorps ou immunoglobulines, capables de neutraliser spécifiquement les antigènes circulants.",
-        "La phase d'induction repose sur la sélection clonale : un antigène libre se fixe sur les récepteurs membranaires (Ig de surface) d'un clone de LB spécifique. Stimulé par des signaux chimiques provenant des lymphocytes T auxiliaires (LT4), ce LB prolifère (amplification clonale) puis se différencie en plasmocytes, cellules sécrétrices d'anticorps à forte cadence, et en lymphocytes B mémoire.",
-        "Les anticorps ainsi libérés dans le sang et la lymphe se lient spécifiquement à l'antigène pour former un complexe immun. Ce complexe inactive le pathogène par neutralisation, opsonisation ou activation du système du complément, facilitant son élimination ultérieure par les macrophages."
-      ],
-      "encadres": [
-        {
-          "type": "EXEMPLE_RESOLU",
-          "titre": "Formation du complexe immun",
-          "contenu": "Un anticorps possède au moins deux sites de fixation aux antigènes (fragments Fab). En se liant à plusieurs molécules antigéniques, il forme un réseau macromoléculaire insoluble appelé complexe immun, qui précipite et est rapidement détruit par phagocytose."
+          "num": 2,
+          "label": "LT4 activés se différenciant en LT auxiliaires sécrétant l’interleukine-2 (IL-2)"
         },
         {
-          "type": "ATTENTION",
-          "titre": "Spécificité des anticorps",
-          "contenu": "Un anticorps donné ne reconnaît qu'un seul épitope (déterminant antigénique). La structure tridimensionnelle du site anticorps doit être rigoureusement complémentaire de celle de l'épitope."
+          "num": 3,
+          "label": "voie humorale (RIMH) : LB → plasmocytes sécréteurs d’anticorps neutralisant les antigènes libres"
+        },
+        {
+          "num": 4,
+          "label": "voie cellulaire (RIMC) : LT8 → LTc détruisant par cytolyse les cellules infectées ou cancéreuses"
         }
-      ],
-      "formules": [
-        "\\text{Antigène} + \\text{Anticorps} \\rightleftharpoons \\text{Complexe immun}"
       ]
     },
     {
-      "titre": "3. La réponse immunitaire adaptative : la voie cellulaire et coopération",
-      "explication_complete": [
-        "La réponse immunitaire à médiation cellulaire (RIMC) est dirigée contre les cellules infectées par des virus, les cellules tumorales ou les greffons. Elle met en jeu les lymphocytes T cytotoxiques (LTC), issus de la différenciation des lymphocytes T8 (LT8).",
-        "L'activation des LT8 requiert une double reconnaissance : la liaison de leur récepteur TCR avec l'antigène présenté par une molécule du Complexe Majeur d'Histocompatibilité de classe I (CMH-I) à la surface d'une cellule infectée, et la co-stimulation par des interleukines sécrétées par les lymphocytes T auxiliaires ou LT4 (CD4+).",
-        "Les LT4 jouent un rôle pivot central dans l'ensemble de la réponse adaptative. En reconnaissant les antigènes présentés par les molécules du CMH de classe II des cellules dendritiques, les LT4 s'activent et libèrent des cytokines indispensables à la prolifération et à la différenciation tant des LB (voie humorale) que des LT8 (voie cellulaire).",
-        "Une fois activés, les LTc se fixent sur la cellule cible et libèrent des perforines et des granzymes qui induisent la lyse cellulaire ou l'apoptose de la cellule infectée, empêchant ainsi la dissémination du pathogène."
-      ],
-      "encadres": [
+      "id": "schema-anticorps-ig",
+      "titre": "Structure d’une molécule d’anticorps (immunoglobuline en Y)",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 680 220\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Structure d'un anticorps en Y\">\n  <rect x=\"0\" y=\"0\" width=\"680\" height=\"220\" fill=\"#ffffff\"/>\n  <!-- Chaînes lourdes (bleu marine, 1) -->\n  <path d=\"M 278 198 L 278 118 L 222 54\" fill=\"none\" stroke=\"#1e3a6e\" stroke-width=\"10\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n  <path d=\"M 302 198 L 302 118 L 358 54\" fill=\"none\" stroke=\"#1e3a6e\" stroke-width=\"10\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\n  <!-- Chaînes légères (sarcelle, 2) -->\n  <line x1=\"252\" y1=\"104\" x2=\"204\" y2=\"50\" stroke=\"#0f766e\" stroke-width=\"8\" stroke-linecap=\"round\"/>\n  <line x1=\"328\" y1=\"104\" x2=\"376\" y2=\"50\" stroke=\"#0f766e\" stroke-width=\"8\" stroke-linecap=\"round\"/>\n  <!-- Ponts disulfure -->\n  <g stroke=\"#b07c22\" stroke-width=\"2.2\">\n    <line x1=\"283\" y1=\"126\" x2=\"297\" y2=\"126\"/><line x1=\"283\" y1=\"138\" x2=\"297\" y2=\"138\"/>\n  </g>\n  <!-- Sites de fixation antigène (3) -->\n  <circle cx=\"212\" cy=\"48\" r=\"14\" fill=\"none\" stroke=\"#b83b2a\" stroke-width=\"2\" stroke-dasharray=\"4 2\"/>\n  <circle cx=\"368\" cy=\"48\" r=\"14\" fill=\"none\" stroke=\"#b83b2a\" stroke-width=\"2\" stroke-dasharray=\"4 2\"/>\n  <!-- Légendes 1 à 4 -->\n  <g font-family=\"system-ui, sans-serif\" font-size=\"11.5\" fill=\"#1e293b\">\n    <line x1=\"382\" y1=\"48\" x2=\"440\" y2=\"44\" stroke=\"#475569\" stroke-width=\"1\"/>\n    <circle cx=\"452\" cy=\"44\" r=\"9.5\" fill=\"#ffffff\" stroke=\"#b83b2a\" stroke-width=\"1.4\"/>\n    <text x=\"452\" y=\"48\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#b83b2a\">1</text>\n    <text x=\"468\" y=\"48\" class=\"svt-label-text\">Site de fixation de l’antigène (variable)</text>\n\n    <line x1=\"358\" y1=\"84\" x2=\"440\" y2=\"92\" stroke=\"#475569\" stroke-width=\"1\"/>\n    <circle cx=\"452\" cy=\"92\" r=\"9.5\" fill=\"#ffffff\" stroke=\"#0f766e\" stroke-width=\"1.4\"/>\n    <text x=\"452\" y=\"96\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#0f766e\">2</text>\n    <text x=\"468\" y=\"96\" class=\"svt-label-text\">Chaîne légère (L)</text>\n\n    <line x1=\"308\" y1=\"146\" x2=\"440\" y2=\"142\" stroke=\"#475569\" stroke-width=\"1\"/>\n    <circle cx=\"452\" cy=\"142\" r=\"9.5\" fill=\"#ffffff\" stroke=\"#1e3a6e\" stroke-width=\"1.4\"/>\n    <text x=\"452\" y=\"146\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1e3a6e\">3</text>\n    <text x=\"468\" y=\"146\" class=\"svt-label-text\">Chaîne lourde (H) + ponts S-S</text>\n\n    <line x1=\"308\" y1=\"186\" x2=\"440\" y2=\"190\" stroke=\"#475569\" stroke-width=\"1\"/>\n    <circle cx=\"452\" cy=\"190\" r=\"9.5\" fill=\"#ffffff\" stroke=\"#1e3a6e\" stroke-width=\"1.4\"/>\n    <text x=\"452\" y=\"194\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1e3a6e\">4</text>\n    <text x=\"468\" y=\"194\" class=\"svt-label-text\">Région constante (fixation phagocyte)</text>\n  </g>\n</svg>",
+      "legende": [
         {
-          "type": "REGLE",
-          "titre": "Règle de restriction du CMH",
-          "contenu": "Les lymphocytes T CD8+ ne reconnaissent l'antigène que s'il est présenté par une molécule du CMH-I (présente sur toutes les cellules nuclées). Les lymphocytes T CD4+ ne reconnaissent l'antigène que s'il est associé au CMH-II (porté par les cellules présentatrices d'antigènes ou CPA)."
+          "num": 1,
+          "label": "deux sites de fixation spécifiques de l’antigène (régions variables)"
         },
         {
-          "type": "METHODE",
-          "titre": "Coopération cellulaire",
-          "contenu": "Cellule dendritique (CPA) -> Présentation de l'antigène -> Activation du LT4 -> Sécrétion d'interleukines -> Stimulation des LB et des LT8 -> Réponse adaptative efficace et coordonnée."
+          "num": 2,
+          "label": "deux chaînes légères identiques (L)"
+        },
+        {
+          "num": 3,
+          "label": "deux chaînes lourdes identiques (H) reliées par des ponts disulfure"
+        },
+        {
+          "num": 4,
+          "label": "région constante Fc reconnue par les récepteurs des phagocytes (opsonisation)"
         }
+      ]
+    }
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Quelles sont les 4 étapes chronologiques de la phagocytose ?",
+      "options": [
+        "Digestion, rejet, adhésion, absorption",
+        "Adhésion, absorption (endocytose), digestion enzymatique, rejet des débris",
+        "Sécrétion d’anticorps puis cytolyse",
+        "Mitose, méiose, fécondation"
       ],
-      "formules": []
+      "correctIndex": 1,
+      "explanation": "Le phagocyte adhère au microbe, l’englobe dans une vacuole, le digère par ses lysosomes et rejette les débris."
     },
     {
-      "titre": "4. La mémoire immunitaire et ses applications médicales",
-      "explication_complete": [
-        "À l'issue de la phase effectrice de la réponse adaptative, la majorité des lymphocytes effecteurs meurent par apoptose, mais un petit nombre persiste sous forme de lymphocytes mémoire (LB mémoire et LT mémoire). Ces cellules vivent longtemps et possèdent une sensibilité accrue à l'antigène.",
-        "Lors d'un second contact avec le même antigène (réponse secondaire), la réponse immunitaire est beaucoup plus rapide, quantitativement plus importante et qualitativement plus efficace que lors du premier contact (réponse primaire). C'est le fondement biologique de la vaccination.",
-        "La vaccination consiste à introduire dans l'organisme un agent pathogène atténué ou inactivé (ou l'un de ses toxines neutralisées) afin de stimuler la création de clones cellulaires mémoires sans déclencher la maladie. La sérothérapie, quant à elle, apporte des anticorps prêts à l'emploi de manière curative et immédiate, mais confère une immunité passive et temporaire."
+      "question": "Quelles cellules sécrètent les anticorps circulants lors d’une RIMH ?",
+      "options": [
+        "Les lymphocytes T8",
+        "Les plasmocytes (issus de la différenciation des LB)",
+        "Les hématies",
+        "Les macrophages"
       ],
-      "encadres": [
+      "correctIndex": 1,
+      "explanation": "Les LB activés se différencient en plasmocytes, véritables usines à anticorps."
+    },
+    {
+      "question": "Quelle molécule sécrétée par les LT4 auxiliaires stimule la multiplication des LB et des LT8 ?",
+      "options": [
+        "La perforine",
+        "L’interleukine-2 (IL-2)",
+        "L’insuline",
+        "L’histamine"
+      ],
+      "correctIndex": 1,
+      "explanation": "L’IL-2 est le messager chimique clé de la coopération immunitaire."
+    }
+  ],
+  "sections": [
+    {
+      "titre": "I. La réponse immunitaire innée (non spécifique)",
+      "sous_sections": [
         {
-          "type": "EXEMPLE_RESOLU",
-          "titre": "Comparaison cinétique primaire vs secondaire",
-          "contenu": "Lors d'une injection de vaccin antirabique à Dakar, la première injection (primaire) produit un taux d'anticorps faible après un temps de latence de 10 jours. Le rappel (secondaire) entraîne une production massive et immédiate d'anticorps en 2 à 3 jours, protégeant définitivement l'individu."
-        },
-        {
-          "type": "ATTENTION",
-          "titre": "Vaccination vs Sérothérapie",
-          "contenu": "La vaccination est préventive et induit une mémoire immunitaire à long terme. La sérothérapie est curative, passive et à action immédiate mais transitoire (durée de vie limitée des anticorps injectés)."
+          "numero": "A",
+          "titre": "Barrières naturelles, réaction inflammatoire aiguë et phagocytose",
+          "contenu": [
+            "La peau et les muqueuses (acidité, mucus, lysozyme) forment la première ligne de défense. En cas de brèche (plaie), des médiateurs chimiques (**histamine**, prostaglandines) déclenchent la **réaction inflammatoire aiguë** (rougeur, chaleur, gonflement/œdème, douleur) qui dilate les capillaires et attire par chimiotactisme les **phagocytes** (granulocytes et macrophages). Ceux-ci détruisent les microbes en 4 étapes : **adhésion**, **absorption (endocytose)**, **digestion** par les enzymes lysosomales et **rejet des débris**."
+          ]
         }
-      ],
-      "formules": []
+      ]
+    },
+    {
+      "titre": "II. La réponse immunitaire adaptative (RIMH, RIMC et rôle pivot des LT4)",
+      "sous_sections": [
+        {
+          "numero": "A",
+          "titre": "Sélection clonale, amplification, différenciation et phase effectrice",
+          "contenu": [
+            "Toutes les réponses adaptatives comportent 3 grandes phases : (1) **induction / sélection clonale** du seul clone de LB, LT4 ou LT8 spécifique de l'antigène ; (2) **amplification clonale** (mitoses) et **différenciation** sous le contrôle de l'**interleukine-2 (IL-2)** sécrétée par les **LT4 auxiliaires** (véritables chefs d'orchestre) ; (3) **phase effectrice**.",
+            "- Dans la **RIMH** (contre bactéries extracellulaires, toxines et virus libres), les **LB** se différencient en **plasmocytes** sécrétant des **anticorps** en Y qui forment des **complexes immuns** neutralisant l'antigène et facilitant sa phagocytose.",
+            "- Dans la **RIMC** (contre cellules infectées par un virus, cellules cancéreuses ou greffons), les **LT8** se différencient en **LT cytotoxiques (LTc)** qui détruisent la cellule cible par **cytolyse** (libération de **perforine** creusant des pores et de **granzymes** déclenchant l'apoptose)."
+          ],
+          "schema_ids": [
+            "schema-cooperation-immunitaire",
+            "schema-anticorps-ig"
+          ],
+          "encadres_svt": [
+            {
+              "type": "synthese",
+              "titre": "MÉMOIRE IMMUNITAIRE (RÉPONSE PRIMAIRE vs SECONDAIRE)",
+              "contenu": "Lors de la différenciation se forment des **LB et LT mémoires** à très longue durée de vie : lors d'un 2e contact avec le même antigène, la **réponse secondaire** est beaucoup plus **rapide**, plus **intense** et plus **durable** (principe de la vaccination)."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "conclusion": [
+    "La coopération étroite entre phagocytes, LT4 pivots, plasmocytes sécréteurs d'anticorps et LTc cytotoxiques permet d'éliminer tout type d'agresseur tout en gardant une mémoire protectrice.",
+    "La Leçon 19 montre ce qui se produit lorsque le virus du **VIH** détruit précisément la cellule pivot de tout ce système : le **lymphocyte T4**."
+  ],
+  "vocabulaire": [
+    {
+      "mot": "Phagocytose",
+      "sens": "ingestion et digestion d’un microbe par un phagocyte (adhésion, absorption, digestion, rejet)"
+    },
+    {
+      "mot": "RIMH",
+      "sens": "Réponse Immunitaire à Médiation Humorale : LB → plasmocytes → anticorps → complexes immuns"
+    },
+    {
+      "mot": "RIMC",
+      "sens": "Réponse Immunitaire à Médiation Cellulaire : LT8 → LTc détruisant par cytolyse les cellules infectées"
+    },
+    {
+      "mot": "Interleukine-2 (IL-2)",
+      "sens": "messager chimique sécrété par les LT4 auxiliaires stimulant la prolifération des LB et LT8"
+    },
+    {
+      "mot": "Complexe immun",
+      "sens": "association spécifique anticorps-antigène neutralisant l’antigène et facilitant sa phagocytose"
+    },
+    {
+      "mot": "Perforine",
+      "sens": "protéine libérée par les LTc créant des pores dans la membrane de la cellule cible (cytolyse)"
     }
   ],
   "exercices": [
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Analyse d'une coupe histologique de tissu enflammé",
-      "enonce": "Lors d'une blessure par une épine de manguier à Thiès, un patient présente un œdémie localisé et une rougeur. L'analyse sanguine montre une modification de la formule leucocytaire. Expliquez les mécanismes cellulaires à l'origine de cette réaction.",
+      "titre": "Preuve expérimentale du transfert de RIMH vs RIMC",
+      "enonce": "On immunise une souris S1 contre la toxine tétanique et une souris S2 contre le bacille tuberculeux (bactérie intracellulaire). On transfère le sérum de S1 à une souris neuve → protégée contre le tétanos. On transfère le sérum de S2 à une souris neuve → non protégée, mais le transfert de LT de S2 la protège. Interpréter.",
       "corrige_etapes": [
-        "1. Rupture des barrières tégumentaires et pénétration de bactéries.",
-        "2. Libération de médiateurs chimiques inflammatoires (histamine, cytokines) par les mastocytes résidents.",
-        "3. Vasodilatation et augmentation de la perméabilité capillaire provoquant l'œdémie (flux plasmatique) et la rougeur (afflux sanguin).",
-        "4. Diapédèse : sortie des polynucléaires neutrophiles et des macrophages hors des capillaires vers le site infecté.",
-        "5. Phagocytose des agents pathogènes par ces leucocytes pour circonscrire l'infection."
+        "La protection contre la toxine tétanique est transférable par le sérum (anticorps) : c’est une RIMH.",
+        "La protection contre la tuberculose est transférable uniquement par les lymphocytes T vivants (LTc) : c’est une RIMC."
       ],
       "necessite_schema": false
     },
     {
       "numero": 2,
-      "type": "Approfondissement",
-      "titre": "Cinétique de production des anticorps",
-      "enonce": "Un sujet subit une première injection d'anatoxine tétanique au temps t = 0 jours, puis un rappel au temps t = 30 jours. Le dosage des anticorps spécifiques dans le sérum montre un pic faible à J14 (titre 10 unités) et un pic très élevé à J35 (titre 1000 unités). Interprétez ces résultats en relation avec les propriétés de la réponse adaptative.",
+      "type": "Application",
+      "titre": "Expérience de la chambre de Marbrook (rôle des LT4)",
+      "enonce": "Dans une chambre de culture séparée par une membrane perméable aux molécules mais imperméable aux cellules : on met des LB + antigène en bas (très peu d’anticorps), puis on ajoute des LT4 activés en haut → production massive d’anticorps en bas. Que démontre cette expérience ?",
       "corrige_etapes": [
-        "1. Analyser la phase primaire : entre J0 et J14, le temps de latence correspond à la reconnaissance de l'antigène, la sélection clonale et la différenciation des LB en plasmocytes.",
-        "2. Noter la faiblesse du pic primaire : quantité modérée d'anticorps produits lentement.",
-        "3. Analyser la phase secondaire (rappel à J30) : le pic est immédiat, intense (100 fois supérieur) et prolongé.",
-        "4. Conclure sur l'existence d'une mémoire immunitaire constituée lors du premier contact grâce aux lymphocytes B mémoire persistants."
+        "Les LT4 ne touchent pas les LB mais déclenchent leur différenciation massive en plasmocytes à distance : ils agissent donc par un messager chimique soluble traversant la membrane (l’interleukine-2)."
       ],
-      "necessite_schema": true,
-      "description_schema": "Courbe représentant la concentration d'anticorps en fonction du temps (en jours), montrant deux pics successifs suite à une injection initiale et un rappel."
+      "necessite_schema": false
     },
     {
       "numero": 3,
-      "type": "Sujet_Examen",
-      "titre": "Expériences de transferts cellulaires chez la souris",
-      "enonce": "Des expériences historiques sont réalisées sur des souches de souris. Souris A infectée par le virus de la chorioméningite lymphocytaire (VCM). On prélève la rate de la souris A. Si on injecte ces splénocytes (contenant des lymphocytes) à une souris B saine et irradiée infectée par le même virus, la souris B guérit. Si on injecte uniquement le sérum de la souris A à une souris C infectée, la souris C ne guérit pas. Analysez ces résultats pour identifier le type de réponse immunitaire en jeu.",
+      "type": "Approfondissement",
+      "titre": "Spécificité des anticorps (test d’Ouchterlony)",
+      "enonce": "Sur une boîte de gélose, un puits central contenant des anticorps anti-A forme un arc de précipitation avec le puits contenant l’antigène A, mais aucun arc avec les puits contenant B ou C. Expliquer.",
       "corrige_etapes": [
-        "1. Identifier l'agent pathogène : un virus intracellulaire (VCM).",
-        "2. Analyser le cas de la souris B : la guérison suite au transfert de cellules spléniques démontre que l'immunité est portée par des cellules immunocompétentes (lymphocytes T cytotoxiques).",
-        "3. Analyser le cas de la souris C : l'inefficacité du sérum prouve que les anticorps (voie humorale) ne suffisent pas à éliminer ce virus intracellulaire.",
-        "4. Conclure qu'il s'agit d'une réponse immunitaire adaptative à médiation cellulaire."
+        "Les anticorps anti-A se lient exclusivement à l’antigène A grâce à la complémentarité spatiale de leurs sites variables, formant un réseau insoluble (complexes immuns = arc de précipitation)."
       ],
       "necessite_schema": false
     },
     {
       "numero": 4,
-      "type": "Application",
-      "titre": "Le rôle pivot des lymphocytes T auxiliaires (LT4)",
-      "enonce": "Le virus du SIDA (VIH) cible spécifiquement et détruit progressivement les lymphocytes T CD4+. Expliquez pourquoi cette déplétion cellulaire entraîne un effondrement global de la réponse immunitaire adaptative chez le patient atteint.",
+      "type": "Approfondissement",
+      "titre": "Mécanisme de lyse d’une cellule infectée par un virus",
+      "enonce": "Une cellule hépatique est infectée par le virus de l’hépatite B. Expliquer pourquoi les anticorps seuls ne peuvent pas la détruire et comment interviennent les LTc.",
       "corrige_etapes": [
-        "1. Rappeler que les LT4 (CD4+) expriment des récepteurs reconnus par la glycoprotéine virale gp120 du VIH.",
-        "2. Expliquer le rôle des LT4 comme 'chefs d'orchestre' de l'immunité adaptative.",
-        "3. Montrer que sans interleukines produites par les LT4, l'activation, la prolifération et la différenciation des lymphocytes B (voie humorale) sont compromises.",
-        "4. Montrer de même que l'activation des lymphocytes T8 en LT cytotoxiques (voie cellulaire) est bloquée.",
-        "5. Conclure à l'immunodépression généralisée caractérisant le stade SIDA."
+        "Les anticorps ne pénètrent pas dans les cellules : ils neutralisent uniquement les virus libres.",
+        "Les LTc reconnaissent les peptides viraux présentés sur le CMH-I de la cellule infectée et libèrent perforine et granzymes, détruisant la cellule avant qu’elle ne libère de nouveaux virus."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "Type BAC S2 — Maîtrise des connaissances : coopération cellulaire et rôle des LT4",
+      "enonce": "Partie I — Maîtrise des connaissances (Type BAC S2, 6 points). À l’aide d’un schéma bilan annoté, expliquer comment les LT4 coordonnent les voies humorale (RIMH) et cellulaire (RIMC) pour éliminer un virus.",
+      "corrige_etapes": [
+        "Introduction : Présenter l’immunité adaptative et le rôle central des LT4.",
+        "I. Phase d’induction et activation des LT4 : CPA → activation des LT4 en LT auxiliaires sécrétant l’IL-2.",
+        "II. Voie humorale (RIMH) et voie cellulaire (RIMC) : schéma bilan complet. IL-2 stimule LB → plasmocytes → anticorps (neutralisation des virus libres) ET LT8 → LTc (cytolyse des cellules infectées) + formation de cellules mémoires.",
+        "Conclusion : Sans LT4, aucune des deux voies adaptatives ne peut être pleinement amplifiée."
+      ],
+      "necessite_schema": true,
+      "description_schema": "Schéma bilan de la coopération immunitaire."
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Type BAC S2 — Exploitation de courbes : réponse primaire vs réponse secondaire",
+      "enonce": "Partie II — Compétences méthodologiques (Type BAC S2). Après une 1re injection d’anatoxine X (jour 0), les anticorps apparaissent au jour 7 et plafonnent à 10 u.a. Après une 2e injection de X (jour 40), ils apparaissent en 2 jours et atteignent 1000 u.a. pendant plusieurs mois. Comparer et expliquer.",
+      "corrige_etapes": [
+        "La réponse secondaire est plus rapide (2 j vs 7 j), 100 fois plus intense (1000 vs 10 u.a.) et beaucoup plus durable.",
+        "Explication : la 1re injection a laissé un stock important de LB et LT4 mémoires spécifiques prêts à réagir immédiatement au 2e contact."
       ],
       "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "Quel est le principal rôle des polynucléaires neutrophiles lors de l'immunité innée ?",
+      "question": "Quels sont les 4 signes classiques de la réaction inflammatoire aiguë ?",
       "options": [
-        "Sécréter des anticorps spécifiques",
-        "Réaliser la phagocytose des agents pathogènes",
-        "Présenter l'antigène aux lymphocytes T8",
-        "Produire des molécules de complément"
+        "Fièvre, toux, fatigue, pâleur",
+        "Rougeur, chaleur, gonflement (œdème), douleur",
+        "Froid, paralysie, cécité, sueur",
+        "Aucun signe"
       ],
       "correctIndex": 1,
-      "explanation": "Les polynucléaires neutrophiles sont des phagocytes professionnels qui interviennent dès les premières heures de l'inflammation pour ingérer et détruire les agents pathogènes."
+      "explanation": "Liés à la vasodilatation, l’afflux plasmatique et la stimulation des terminaisons nerveuses."
     },
     {
-      "question": "Où se produit la maturation des lymphocytes B chez l'être humain ?",
+      "question": "Quel est le rôle principal des anticorps circulants ?",
       "options": [
-        "Dans le thymus",
-        "Dans la rate",
-        "Dans la moelle osseuse",
-        "Dans les ganglions lymphatiques"
+        "Détruire directement les cellules par perforine",
+        "Former des complexes immuns neutralisant l’antigène et facilitant la phagocytose",
+        "Fabriquer des globules rouges",
+        "Transporter l’O2"
       ],
-      "correctIndex": 2,
-      "explanation": "Les lymphocytes B achèvent leur différenciation et leur maturation phénotypique et fonctionnelle au sein de la moelle osseuse (bone marrow)."
+      "correctIndex": 1,
+      "explanation": "Les anticorps neutralisent les antigènes libres (toxines, bactéries, virus) et favorisent leur phagocytose."
     },
     {
-      "question": "Quelle est la caractéristique principale d'une réponse immunitaire adaptative secondaire ?",
+      "question": "Combien de chaînes polypeptidiques composent une molécule d’anticorps (IgG) ?",
       "options": [
-        "Elle est plus lente et moins intense",
-        "Elle ne dépend pas des lymphocytes mémoire",
-        "Elle est plus rapide, plus intense et de plus longue durée",
-        "Elle est assurée exclusivement par les macrophages"
+        "2 chaînes",
+        "4 chaînes (2 lourdes + 2 légères)",
+        "8 chaînes",
+        "1 seule chaîne"
       ],
-      "correctIndex": 2,
-      "explanation": "Grâce aux cellules mémoires formées lors du premier contact, la réponse secondaire se déclenche plus vite et produit une quantité d'effecteurs bien supérieure."
+      "correctIndex": 1,
+      "explanation": "Un anticorps en Y est formé de 2 chaînes lourdes et 2 chaînes légères identiques deux à deux."
     },
     {
-      "question": "Quelle cellule est la cible directe du virus du SIDA (VIH) ?",
+      "question": "Quelles cellules deviennent des LT cytotoxiques (LTc) ?",
       "options": [
-        "Les lymphocytes T8",
-        "Les lymphocytes T4 (CD4+)",
-        "Les plasmocytes",
+        "Les LB",
+        "Les LT8 activés",
+        "Les macrophages",
         "Les hématies"
       ],
       "correctIndex": 1,
-      "explanation": "Le VIH infecte prioritairement les cellules exprimant la molécule CD4 à leur surface, principalement les lymphocytes T auxiliaires (LT4)."
+      "explanation": "Les LT8 différenciés sous l’effet de l’IL-2 deviennent des LTc."
     },
     {
-      "question": "Qu'est-ce qu'un complexe immun ?",
+      "question": "Comment un LTc détruit-il une cellule infectée par un virus ?",
       "options": [
-        "L'association d'un antigène et d'un anticorps spécifique",
-        "Une liaison entre un lymphocyte T et une cellule dendritique",
-        "Un récepteur membranaire d'un macrophage",
-        "Une toxine bactérienne neutralisée"
+        "Par phagocytose complète",
+        "Par cytolyse (libération de perforine et granzymes)",
+        "Par sécrétion d’insuline",
+        "Par production de myéline"
       ],
-      "correctIndex": 0,
-      "explanation": "Le complexe immun résulte de la liaison spécifique entre les sites Fab d'un anticorps et les épitopes d'un antigène soluble."
+      "correctIndex": 1,
+      "explanation": "La perforine perce la membrane de la cible et les granzymes induisent son apoptose."
     },
     {
-      "question": "Quel type de lymphocyte se différencie en lymphocytes T cytotoxiques (LTc) ?",
+      "question": "Pourquoi appelle-t-on les LT4 les « pivots » de la réponse immunitaire ?",
       "options": [
-        "Les lymphocytes B",
-        "Les lymphocytes T4",
-        "Les lymphocytes T8",
-        "Les cellules NK"
+        "Parce qu’ils produisent des anticorps",
+        "Parce que leur sécrétion d’IL-2 est indispensable à l’amplification des LB (RIMH) et des LT8 (RIMC)",
+        "Parce qu’ils digèrent les bactéries",
+        "Parce qu’ils forment la peau"
       ],
-      "correctIndex": 2,
-      "explanation": "Sous l'effet des cytokines des LT4 et de la reconnaissance du CMH-I, les lymphocytes T CD8+ se différencient en LT cilicides ou cytotoxiques."
+      "correctIndex": 1,
+      "explanation": "Sans l’IL-2 des LT4 auxiliaires, ni la RIMH ni la RIMC ne sont efficaces."
+    },
+    {
+      "question": "Quelle propriété caractérise la réponse immunitaire secondaire par rapport à la primaire ?",
+      "options": [
+        "Plus lente et plus faible",
+        "Plus rapide, beaucoup plus intense et plus durable",
+        "Non spécifique",
+        "Sans anticorps"
+      ],
+      "correctIndex": 1,
+      "explanation": "Grâce aux lymphocytes B et T mémoires."
+    },
+    {
+      "question": "Que démontre le transfert de sérum d’un animal immunisé contre le tétanos ?",
+      "options": [
+        "Une RIMC",
+        "Une RIMH (les anticorps du sérum protègent immédiatement)",
+        "Une phagocytose seule",
+        "Une allergie"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le sérum contient des anticorps spécifiques mais pas de cellules."
+    },
+    {
+      "question": "Quelle partie de l’anticorps fixe spécifiquement l’antigène ?",
+      "options": [
+        "La région constante Fc",
+        "Les extrémités variables (Fab) des chaînes lourde et légère",
+        "Les ponts disulfure",
+        "Le noyau"
+      ],
+      "correctIndex": 1,
+      "explanation": "Chaque anticorps possède deux sites variables complémentaires d’un épitope précis."
+    },
+    {
+      "question": "Qu’est-ce que l’opsonisation ?",
+      "options": [
+        "La destruction des LT4",
+        "La facilitation de la phagocytose grâce aux anticorps fixés sur l’antigène",
+        "La synthèse d’ADN",
+        "La division des hématies"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les phagocytes possèdent des récepteurs pour la partie constante Fc des anticorps."
+    },
+    {
+      "question": "Quelle cellule fait le lien entre l’immunité innée et l’immunité adaptative ?",
+      "options": [
+        "L’hématie",
+        "La cellule présentatrice d’antigène (macrophage / cellule dendritique)",
+        "La plaquette",
+        "Le neurone"
+      ],
+      "correctIndex": 1,
+      "explanation": "Après phagocytose, la CPA migre vers le ganglion pour présenter l’antigène aux LT4."
+    },
+    {
+      "question": "La réponse immunitaire innée est-elle spécifique d’un antigène donné ?",
+      "options": [
+        "Oui, toujours",
+        "Non, elle est non spécifique et immédiate",
+        "Seulement contre les virus",
+        "Uniquement après vaccination"
+      ],
+      "correctIndex": 1,
+      "explanation": "L’immunité innée réagit immédiatement contre tout microbe sans apprentissage préalable."
     }
   ],
   "fiche_memo": [
-    "L'immunité innée est immédiate, non spécifique et sans mémoire ; elle comprend barrières, inflammation et phagocytose.",
-    "L'immunité adaptative est spécifique, lente à s'établir lors du premier contact et dotée d'une mémoire.",
-    "La réponse humorale implique les LB transformés en plasmocytes sécréteurs d'anticorps formant des complexes immuns.",
-    "La réponse cellulaire met en jeu les LT8 devenant des LT cytotoxiques détruisant les cellules infectées par lyse.",
-    "Les LT4 (CD4+) jouent un rôle pivot de co-stimulation indispensable pour activer les LB et les LT8.",
-    "La vaccination stimule la production de cellules mémoires conférant une protection durable, contrairement à la sérothérapie qui est passive."
+    "Immunité innée (immédiate, non spécifique) : barrières naturelles → inflammation aiguë (rougeur, chaleur, œdème, douleur) → phagocytose (4 étapes : adhésion, absorption, digestion, rejet).",
+    "Immunité adaptative (spécifique, mémoire) : 1. Sélection clonale → 2. Amplification + différenciation (grâce à l’IL-2 des LT4 pivots) → 3. Phase effectrice.",
+    "RIMH (antigènes extracellulaires) : LB → plasmocytes → anticorps en Y (2 H + 2 L) → complexes immuns → phagocytose.",
+    "RIMC (cellules infectées / cancéreuses) : LT8 → LTc → cytolyse par perforine et granzymes.",
+    "Mémoire immunitaire (LBm, LTm) : réponse secondaire plus rapide, plus intense et plus durable."
   ],
   "lexique": [
     {
-      "terme": "Antigène",
-      "definition": "Molécule étrangère capable de déclencher une réponse immunitaire adaptative."
-    },
-    {
-      "terme": "Anticorps",
-      "definition": "Protéine glycanique soluble (immunoglobuline) produite par les plasmocytes et spécifique d'un antigène."
-    },
-    {
       "terme": "Phagocytose",
-      "definition": "Processus cellulaire par lequel une cellule ingère et détruit des particules étrangères."
+      "definition": "Mécanisme inné d’ingestion et de digestion des microbes par les macrophages et granulocytes."
     },
     {
-      "terme": "CMH",
-      "definition": "Complexe Majeur d'Histocompatibilité, ensemble de protéines membranaires assurant la reconnaissance du soi."
+      "terme": "Plasmocyte",
+      "definition": "Cellule issue de la différenciation d’un LB, spécialisée dans la sécrétion massive d’anticorps."
     },
     {
-      "terme": "Inflammation",
-      "definition": "Réaction tissulaire locale stéréotypée consécutive à une agression, marquée par la rougeur, la chaleur, l'œdème et la douleur."
+      "terme": "Anticorps (Immunoglobuline)",
+      "definition": "Protéine en Y (2 chaînes lourdes + 2 légères) neutralisant spécifiquement un antigène."
+    },
+    {
+      "terme": "Interleukine-2 (IL-2)",
+      "definition": "Cytokine produite par les LT4 auxiliaires stimulant la prolifération des LB et LT8."
+    },
+    {
+      "terme": "LT cytotoxique (LTc)",
+      "definition": "Lymphocyte issu d’un LT8 détruisant par cytolyse (perforine) les cellules infectées ou tumorales."
     },
     {
       "terme": "Mémoire immunitaire",
-      "definition": "Capacité du système adaptatif à réagir plus rapidement et intensément lors d'un contact ultérieur avec le même antigène."
+      "definition": "Persistance de lymphocytes mémoires assurant une réponse secondaire rapide et intense."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Innée",
+      "front": "Quelles sont les 4 étapes de la phagocytose ?",
+      "back": "1. Adhésion au microbe. 2. Absorption (endocytose). 3. Digestion par enzymes lysosomales. 4. Rejet des débris."
+    },
+    {
+      "tag": "RIMH",
+      "front": "Décrire la chaîne cellulaire et moléculaire de la RIMH.",
+      "back": "LB activé (+ IL-2 des LT4) → multiplication → différenciation en plasmocytes → sécrétion d’anticorps → complexes immuns → phagocytose."
+    },
+    {
+      "tag": "RIMC",
+      "front": "Comment les LTc détruisent-ils une cellule infectée par un virus ?",
+      "back": "Reconnaissance peptide viral + CMH-I → libération de perforine (pores membranaires) et granzymes → cytolyse / apoptose."
+    },
+    {
+      "tag": "Pivot",
+      "front": "Pourquoi les LT4 sont-ils indispensables à la fois à la RIMH et à la RIMC ?",
+      "back": "Parce que les LT4 auxiliaires sécrètent l’interleukine-2 (IL-2) nécessaire à l’amplification et à la différenciation des LB et des LT8."
+    },
+    {
+      "tag": "Anticorps",
+      "front": "Quelle est la structure générale d’un anticorps (IgG) ?",
+      "back": "Forme en Y : 2 chaînes lourdes + 2 chaînes légères reliées par des ponts disulfure, avec 2 sites variables (fixation antigène) et 1 région constante Fc."
+    },
+    {
+      "tag": "Mémoire",
+      "front": "Comment diffère une réponse secondaire d’une réponse primaire ?",
+      "back": "Beaucoup plus rapide, nettement plus intense (taux d’anticorps élevé) et plus durable grâce aux LB et LT mémoires."
     }
   ],
   "metadata_future": {
     "wolof_pret": false
-  },
-  "partie": "Programme officiel",
-  "resume_court": "Ce chapitre détaille les mécanismes de défense de l'organisme, depuis la réponse innée rapide et non spécifique jusqu'à la réponse adaptative hautement spécialisée, humorale et cellulaire, coordonnée par les LT4 et pérennisée par la mémoire immunitaire."
+  }
 }

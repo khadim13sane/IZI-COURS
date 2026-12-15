@@ -3,7 +3,7 @@
   "niveau": "terminale",
   "serie": "S1, S2",
   "matiere": "svt",
-  "partie": "Partie 1 · Relations avec le milieu extérieur et Neurophysiologie",
+  "partie": "Partie I — Relations de l’organisme avec le milieu extérieur",
   "numero_chapitre": 5,
   "titre_chapitre": "Phénomènes électriques de l’influx nerveux",
   "resume_court": "Enregistrement à l'oscilloscope du potentiel de repos (-70 mV) et son origine ionique (gradients Na+/K+, canaux de fuite, pompe Na+/K+ ATPase), phases et mécanismes ioniques du potentiel d'action monophasique (dépolarisation, repolarisation, hyperpolarisation) et interprétation des tracés diphasiques.",
@@ -23,419 +23,101 @@
   "diagnostic_quiz": [
     {
       "question": "Quelle est la valeur moyenne du potentiel de repos (PR) d'une fibre nerveuse de Mammifère ?",
-      "choices": [
+      "options": [
         "+30 mV",
         "0 mV",
         "-70 mV (intérieur négatif par rapport à l'extérieur)",
         "+70 mV"
       ],
-      "answerIndex": 2,
+      "correctIndex": 2,
       "explanation": "Au repos, la face interne de la membrane axonale est chargée négativement par rapport à la face externe : $V_i - V_e \\approx -70\\text{ mV}$."
     },
     {
       "question": "Quel mouvement ionique déclenche la phase ascendante (dépolarisation rapide) du potentiel d'action ?",
-      "choices": [
+      "options": [
         "Une sortie massive d'ions K+",
         "Une entrée massive et brusque d'ions Na+ par les canaux Na+ voltage-dépendants",
         "Une sortie d'ions Ca2+",
         "Un arrêt définitif de la respiration cellulaire"
       ],
-      "answerIndex": 1,
+      "correctIndex": 1,
       "explanation": "Dès que le potentiel seuil (~ -55 mV) est atteint, les canaux $Na^+$ voltage-dépendants s'ouvrent brusquement et provoquent une entrée massive de $Na^+$ selon leur gradient électrochimique."
     },
     {
       "question": "Quel type de potentiel d'action enregistre-t-on lorsque les DEUX électrodes réceptrices R1 et R2 sont posées à la surface externe de l'axone ?",
-      "choices": [
+      "options": [
         "Un potentiel d'action monophasique",
         "Un potentiel d'action diphasique (deux ondes inversées)",
         "Un potentiel de repos de -70 mV",
         "Aucun signal"
       ],
-      "answerIndex": 1,
+      "correctIndex": 1,
       "explanation": "Avec deux électrodes externes $R_1$ et $R_2$, l'onde de négativité passe d'abord sous $R_1$ puis sous $R_2$, produisant un tracé diphasique (une onde positive suivie d'une onde négative, ou inversement)."
     }
   ],
   "sections": [
     {
-      "titre": "1. Le potentiel de repos (PR) : mise en évidence et origine ionique",
+      "titre": "I. Le potentiel de repos (-70 mV) et son origine ionique",
       "sous_sections": [
         {
-          "numero": "1.1",
-          "titre": "Mise en évidence à l'oscilloscope cathodique",
-          "explication_complete": [
-            "L'étude précise des phénomènes électriques ultra-rapides (de l'ordre de la milliseconde) et de faible amplitude (quelques millivolts) sur une fibre nerveuse exige un appareil sans inertie : l'oscilloscope cathodique (ou un système d'acquisition informatisé ExAO) relié à des microélectrodes très fines (pointe $< 1\\,\\mu\\text{m}$).",
-            "Expérience d'enregistrement du potentiel de repos : on place un axone géant de calmar (diamètre $\\approx 500\\,\\mu\\text{m}$, très pratique en laboratoire) dans une cuve contenant de l'eau de mer (milieu extracellulaire).",
-            "- Temps 1 : les deux électrodes réceptrices $R_1$ et $R_2$ (référence) sont toutes deux posées à la surface externe de l'axone. L'oscilloscope indique une différence de potentiel (ddp) égale à $0\\text{ mV}$ : toute la surface externe de la membrane au repos est au même potentiel électrique (équipotentielle).",
-            "- Temps 2 : on enfonce délicatement la microélectrode $R_1$ à l'intérieur de l'axone (dans l'axoplasme), tandis que $R_2$ reste à l'extérieur. Instantanément, le spot de l'oscilloscope dévie brusquement et se stabilise à $-70\\text{ mV}$ (entre $-60$ et $-80\\text{ mV}$ selon les fibres).",
-            "Conclusion : au repos, la membrane plasmique de tout neurone vivant est POLARISÉE ; elle maintient une différence de potentiel transmembranaire permanente appelée potentiel de repos ($PR = V_{\\text{int}} - V_{\\text{ext}} \\approx -70\\text{ mV}$), la face interne étant électriquement négative et la face externe électriquement positive."
+          "numero": "A",
+          "titre": "Asymétrie ionique, canaux de fuite et pompe Na+/K+ ATPase",
+          "contenu": [
+            "En enfonçant une microélectrode à l'intérieur d'un axone au repos, l'oscilloscope enregistre une différence de potentiel permanente de **$-70\\text{ mV}$** (face interne négative) : c'est le **potentiel de repos (PR)**.",
+            "Il résulte de l'asymétrie ionique ($K^+$ 30 fois plus concentré à l'intérieur, $Na^+$ 10 fois plus concentré à l'extérieur) couplée à deux mécanismes : (1) une sortie passive continue de $K^+$ par les **canaux de fuite** (bien plus perméables à $K^+$ qu'à $Na^+$), qui crée la négativité interne ; (2) le transport actif de la **pompe $Na^+/K^+$ ATPase**, qui expulse **$3\\,Na^+$** et fait entrer **$2\\,K^+$** en consommant de l'ATP pour maintenir durablement les gradients."
           ],
-          "formules": [
-            "PR = V_{\\text{intérieur}} - V_{\\text{extérieur}} \\approx -70\\text{ mV}"
-          ],
-          "tableau": {
-            "titre": "Concentrations ioniques typiques de part et d'autre de la membrane d'un axone au repos",
-            "colonnes": ["Ion", "Milieu intracellulaire (mmol/L)", "Milieu extracellulaire (mmol/L)", "Sens du gradient de concentration"],
-            "lignes": [
-              ["Sodium (Na+)", "15 (très faible)", "145 (très élevé)", "Entrant (de l'extérieur vers l'intérieur)"],
-              ["Potassium (K+)", "150 (très élevé)", "5 (très faible)", "Sortant (de l'intérieur vers l'extérieur)"],
-              ["Chlorure (Cl-)", "10", "120", "Entrant"],
-              ["Anions protéiques (A-)", "155 (élevé)", "0 (absent)", "Imperméants (bloqués à l'intérieur)"]
-            ]
-          },
-          "methode": {
-            "titre": "Interpréter le décrochement brutal de 0 mV à -70 mV sur un tracé",
-            "etapes": [
-              "Repérer l'instant exact où la courbe chute verticalement de $0\\text{ mV}$ à $-70\\text{ mV}$ : c'est le moment où la microélectrode $R_1$ pénètre à l'intérieur de l'axone.",
-              "En déduire la polarité de la membrane au repos : face interne négative ($-$), face externe positive ($+$)."
-            ]
-          },
-          "exemple_resolu": {
-            "titre": "Mesure du potentiel de repos avec inversion des branchements",
-            "enonce": "Un étudiant place $R_1$ à l'intérieur d'un axone et $R_2$ à l'extérieur, et lit $-70\\text{ mV}$. Que lirait-il s'il enfonçait également $R_2$ à l'intérieur de l'axone ?",
-            "etapes": [
-              "Lorsque $R_1$ et $R_2$ sont toutes les deux dans l'axoplasme, elles mesurent le même potentiel interne ($V_i$).",
-              "La différence de potentiel mesurée vaut alors $V_i - V_i = 0\\text{ mV}$."
-            ],
-            "conclusion": "Pour mesurer le potentiel de repos, il faut obligatoirement une électrode intracellulaire et une électrode extracellulaire de référence."
-          },
-          "attention": {
-            "titre": "Une membrane morte n'a plus de potentiel de repos",
-            "contenu": "Le potentiel de repos est une propriété d'une cellule vivante : sur une fibre nerveuse morte, les ions s'équilibrent par diffusion et la différence de potentiel tombe définitivement à $0\\text{ mV}$."
-          }
-        },
-        {
-          "numero": "1.2",
-          "titre": "Origine ionique du potentiel de repos et rôle de la pompe Na+/K+ ATPase",
-          "explication_complete": [
-            "L'analyse chimique des milieux intracellulaire et extracellulaire révèle une asymétrie ionique considérable : l'intérieur de l'axone est environ 30 fois plus riche en ions potassium ($K^+$) que l'extérieur (et contient de gros anions organiques protéiques $A^-$ incapables de traverser la membrane), tandis que l'extérieur est environ 10 fois plus riche en ions sodium ($Na^+$) que l'intérieur.",
-            "Cette asymétrie engendre le potentiel de repos par l'action conjuguée de deux mécanismes membranaires permanents :",
-            "1. Une perméabilité sélective passive (canaux de fuite toujours ouverts) : au repos, la membrane plasmique est environ 20 à 50 fois plus perméable aux ions $K^+$ qu'aux ions $Na^+$. Les ions $K^+$ diffusent donc continuellement vers l'extérieur selon leur gradient de concentration, emportant des charges positives et laissant derrière eux les gros anions protéiques $A^-$ négatifs, ce qui crée la négativité interne ($-70\\text{ mV}$). En parallèle, une faible fuite passive d'ions $Na^+$ entre lentement dans l'axone.",
-            "2. Un transport actif compensateur : la pompe $Na^+/K^+$ ATPase. Si seules les fuites passives existaient, les concentrations finiraient par s'égaliser et le potentiel de repos disparaîtrait. Pour maintenir indéfiniment les gradients ioniques, la pompe $Na^+/K^+$ (une protéine transmembranaire consommant de l'ATP) expulse activement 3 ions $Na^+$ hors de la cellule pour chaque entrée de 2 ions $K^+$ (contre leurs gradients de concentration). Comme elle fait sortir plus de charges positives (3) qu'elle n'en fait rentrer (2), la pompe est dite électrogène et contribue aussi directement à la négativité interne.",
-            "Preuves expérimentales : si l'on bloque la production d'ATP (par du cyanure ou du DNP) ou si l'on inhibe directement la pompe par l'ouabaïne, les fuites passives ne sont plus compensées et le potentiel de repos diminue progressivement vers $0\\text{ mV}$ ; l'injection directe d'ATP dans l'axone empoisonné au cyanure restaure aussitôt le potentiel de repos."
-          ],
-          "formules": [
-            "\\text{Pompe } \\text{Na}^+/\\text{K}^+\\text{ ATPase} : 3\\,\\text{Na}^+_{\\text{int}} + 2\\,\\text{K}^+_{\\text{ext}} + \\text{ATP} \\longrightarrow 3\\,\\text{Na}^+_{\\text{ext}} + 2\\,\\text{K}^+_{\\text{int}} + \\text{ADP} + \\text{P}_i"
-          ],
-          "tableau": {
-            "titre": "Rôles comparés des canaux de fuite et de la pompe Na+/K+ au repos",
-            "colonnes": ["Protéine membranaire", "Type de transport", "Flux ionique", "Rôle dans le potentiel de repos"],
-            "lignes": [
-              ["Canaux de fuite K+ (nombreux)", "Passif (sans ATP)", "Sortie continue de K+", "Génère la polarisation négative interne (~ -70 mV)"],
-              ["Canaux de fuite Na+ (rares)", "Passif (sans ATP)", "Faible entrée de Na+", "Tend à dépolariser légèrement la membrane"],
-              ["Pompe Na+/K+ ATPase", "Actif (consomme ATP)", "Expulse 3 Na+ / fait entrer 2 K+", "Maintient les gradients ioniques constants et renforce la négativité"]
-            ]
-          },
-          "demonstration": {
-            "titre": "Preuve expérimentale du rôle actif (ATP-dépendant) de la pompe Na+/K+",
-            "etapes": [
-              "On place un axone géant dans un milieu contenant du $^{24}\\text{Na}^+$ radioactif, puis on mesure le flux sortant de $Na^+$ au cours du temps.",
-              "L'ajout de cyanure (ou de DNP, inhibiteur de la synthèse mitochondriale d'ATP) fait chuter brutalement la sortie de $Na^+$ presque à zéro.",
-              "L'injection directe d'ATP dans l'axone empoisonné rétablit immédiatement le flux sortant de $Na^+$ : l'expulsion de $Na^+$ contre son gradient est donc un transport actif directement alimenté par l'hydrolyse de l'ATP."
-            ],
-            "conclusion": "Le maintien durable du potentiel de repos exige une dépense permanente d'énergie sous forme d'ATP par la pompe $Na^+/K^+$."
-          },
-          "exemple_resolu": {
-            "titre": "Effet de l'augmentation de la concentration extracellulaire de K+",
-            "enonce": "On augmente artificiellement la concentration extracellulaire de potassium $[K^+]_{\\text{ext}}$ de $5\\text{ mmol/L}$ à $50\\text{ mmol/L}$ autour d'un axone au repos. Comment varie le potentiel de repos et pourquoi ?",
-            "etapes": [
-              "L'augmentation de $[K^+]_{\\text{ext}}$ réduit fortement le gradient de concentration des ions $K^+$ entre l'intérieur ($150\\text{ mmol/L}$) et l'extérieur ($50\\text{ mmol/L}$).",
-              "La sortie passive de $K^+$ par les canaux de fuite diminue donc fortement : moins de charges positives quittent l'axone.",
-              "La face interne devient moins négative : le potentiel de repos passe par exemple de $-70\\text{ mV}$ à $-30\\text{ mV}$ (dépolarisation membranaire)."
-            ],
-            "conclusion": "Le potentiel de repos dépend très fortement du gradient de potassium $[K^+]_{\\text{int}} / [K^+]_{\\text{ext}}$."
-          },
-          "attention": {
-            "titre": "Rôle exact de la pompe Na+/K+ : 3 Na+ dehors, 2 K+ dedans",
-            "contenu": "Ne jamais inverser la stœchiométrie de la pompe : elle expulse 3 ions $Na^+$ vers l'extérieur et fait entrer 2 ions $K^+$ vers l'intérieur pour chaque molécule d'ATP hydrolysée."
-          }
+          "encadres_svt": [
+            {
+              "type": "definition",
+              "titre": "POMPE Na+/K+ ATPase",
+              "contenu": "Protéine membranaire électrogène qui consomme de l'ATP pour maintenir le potentiel de repos en compensant les fuites passives ($3\\,Na^+$ expulsés / $2\\,K^+$ importés). Elle est bloquée par l'**ouabaïne** ou par le manque d'ATP (**cyanure**)."
+            }
+          ]
         }
       ]
     },
     {
-      "titre": "2. Le potentiel d'action (PA) monophasique : phases et mécanismes ioniques",
+      "titre": "II. Le potentiel d’action monophasique et ses mécanismes ioniques",
       "sous_sections": [
         {
-          "numero": "2.1",
-          "titre": "Analyse des phases d'un potentiel d'action monophasique",
-          "explication_complete": [
-            "Lorsqu'on porte une stimulation électrique efficace (supraliminaire) sur un axone dont une microélectrode $R_1$ est intracellulaire et $R_2$ extracellulaire, on enregistre sur l'oscilloscope une variation brusque, brève (durée totale $\\approx 1$ à $2\\text{ ms}$) et stéréotypée du potentiel membranaire : c'est le potentiel d'action (PA) monophasique, qui constitue le signal élémentaire de l'influx nerveux.",
-            "L'oscillogramme d'un PA monophasique comporte une succession précise de 5 événements chronologiques :",
-            "1. L'artefact de stimulation (A) : très bref décrochement vertical qui marque l'instant exact $t_0$ de la stimulation électrique (dû à la diffusion instantanée d'une fraction du courant excitateur dans le liquide conducteur).",
-            "2. Le temps de latence (L) : intervalle de temps $\\Delta t$ séparant l'artefact de stimulation du début du PA. Il correspond exactement au temps mis par l'influx nerveux pour parcourir la distance $d$ entre l'électrode stimulatrice et l'électrode réceptrice $R_1$ ($v = d / \\Delta t$).",
-            "3. La phase de dépolarisation (BC) : montée extrêmement rapide du potentiel membranaire de $-70\\text{ mV}$ jusqu'à $0\\text{ mV}$, suivie d'une inversion de polarité jusqu'à $+30\\text{ mV}$ (pic du PA, soit une amplitude totale d'environ $100\\text{ mV}$). L'intérieur devient brièvement positif par rapport à l'extérieur.",
-            "4. La phase de repolarisation (CD) : descente rapide du potentiel membranaire de $+30\\text{ mV}$ jusqu'à $-70\\text{ mV}$ (retour à la polarité initiale).",
-            "5. La phase d'hyperpolarisation (ou post-hyperpolarisation, DE) : le potentiel descend brièvement en dessous du potentiel de repos (jusqu'à environ $-80\\text{ mV}$), avant de remonter lentement à sa valeur stable de $-70\\text{ mV}$."
+          "numero": "A",
+          "titre": "Phases du PA et canaux voltage-dépendants (Na+ et K+)",
+          "contenu": [
+            "Dès qu'une stimulation amène la membrane au **potentiel seuil ($-55\\text{ mV}$)**, l'oscilloscope enregistre un **potentiel d'action (PA) monophasique** de $100\\text{ mV}$ d'amplitude totale ($-70\\text{ mV} \\to +30\\text{ mV}$) en $1$ à $2\\text{ ms}$ : **artefact**, **temps de latence**, **dépolarisation** (ouverture brusque des **canaux $Na^+$ voltage-dépendants** → entrée massive passive de $Na^+$), **repolarisation** (inactivation des canaux $Na^+$ + ouverture des **canaux $K^+$ voltage-dépendants** → sortie massive passive de $K^+$), puis brève **hyperpolarisation** ($-80\\text{ mV}$) avant le retour à $-70\\text{ mV}$."
           ],
-          "formules": [
-            "\\text{Amplitude du PA} = V_{\\text{pic}} - PR = (+30) - (-70) = 100\\text{ mV}",
-            "v = \\frac{d}{\\Delta t_{\\text{latence}}}"
+          "schema_ids": [
+            "schema-pa-monophasique"
           ],
-          "tableau": {
-            "titre": "Les étapes chronologiques d'un potentiel d'action monophasique",
-            "colonnes": ["Phase", "Évolution du potentiel", "Durée approximative", "Signification"],
-            "lignes": [
-              ["Artefact de stimulation", "Pic bref à t0", "< 0,1 ms", "Repère l'instant précis de l'excitation"],
-              ["Temps de latence", "Constant à -70 mV", "Dépend de la distance d", "Temps de trajet du PA jusqu'à R1 (permet de calculer v)"],
-              ["Dépolarisation", "De -70 mV à +30 mV", "~ 0,5 ms", "Inversion de polarité de la membrane"],
-              ["Repolarisation", "De +30 mV à -70 mV", "~ 0,8 ms", "Retour à la polarité négative interne"],
-              ["Hyperpolarisation", "De -70 mV à -80 mV puis -70 mV", "~ 1 à 2 ms", "Excès temporaire de charges négatives internes"]
-            ]
-          },
-          "methode": {
-            "titre": "Lire correctement les grandeurs d'un oscillogramme de PA au BAC",
-            "etapes": [
-              "Relever d'abord les sensibilités de l'oscilloscope : sensibilité verticale (en mV/div) et balayage horizontal (en ms/div).",
-              "Calculer l'amplitude totale en comptant les divisions de $-70\\text{ mV}$ au pic $+30\\text{ mV}$ (ex. $5\\text{ div} \\times 20\\text{ mV/div} = 100\\text{ mV}$).",
-              "Mesurer le temps de latence $\\Delta t$ entre l'artefact et le pied du PA (en divisions $\\times$ ms/div) pour calculer $v = d / \\Delta t$ en m/s (ne pas oublier de convertir $d$ en mètres et $\\Delta t$ en secondes !)."
-            ]
-          },
-          "exemple_resolu": {
-            "titre": "Calcul de la vitesse de conduction à partir d'un oscillogramme",
-            "enonce": "L'électrode réceptrice $R_1$ est placée à $d = 4{,}5\\text{ cm}$ des électrodes stimulatrices. Sur l'oscilloscope réglé sur un balayage horizontal de $0{,}5\\text{ ms/div}$, on mesure $3$ divisions entre l'artefact de stimulation et le début de la dépolarisation. Calculer la vitesse de conduction de cette fibre.",
-            "etapes": [
-              "Conversion de la distance : $d = 4{,}5\\text{ cm} = 0{,}045\\text{ m}$.",
-              "Temps de latence : $\\Delta t = 3\\text{ div} \\times 0{,}5\\text{ ms/div} = 1{,}5\\text{ ms} = 1{,}5 \\times 10^{-3}\\text{ s}$.",
-              "Vitesse de conduction : $v = \\frac{d}{\\Delta t} = \\frac{0{,}045}{1{,}5 \\times 10^{-3}} = 30\\text{ m/s}$."
-            ],
-            "conclusion": "L'influx nerveux se propage le long de cette fibre myélinisée à la vitesse de $30\\text{ m/s}$."
-          },
-          "attention": {
-            "titre": "L'artefact de stimulation n'est PAS une réponse biologique",
-            "contenu": "L'artefact apparaît même sur un nerf mort ou pour une stimulation infraliminaire : il sert uniquement de repère de temps $t_0$ sur le graphique."
-          }
-        },
-        {
-          "numero": "2.2",
-          "titre": "Mécanismes ioniques du potentiel d'action : canaux Na+ et K+ voltage-dépendants",
-          "explication_complete": [
-            "Les travaux de Hodgkin et Huxley (prix Nobel 1963) ont démontré que le potentiel d'action résulte de l'ouverture séquentielle et transitoire de deux catégories de protéines canaux sensibles au voltage : les canaux $Na^+$ voltage-dépendants (CVD $Na^+$) et les canaux $K^+$ voltage-dépendants (CVD $K^+$).",
-            "1. Déclenchement et dépolarisation (entrée massive de $Na^+$) : une stimulation efficace dépolarise localement la membrane jusqu'à un potentiel seuil critique (environ $-55\\text{ mV}$). Ce seuil déclenche l'ouverture brusque et massive des canaux $Na^+$ voltage-dépendants. Les ions $Na^+$ (très concentrés à l'extérieur) se précipitent massivement dans l'axone selon leur gradient électrochimique, apportant des charges positives qui font monter le potentiel jusqu'à $+30\\text{ mV}$ (inversion de polarité).",
-            "2. Repolarisation (inactivation des canaux $Na^+$ + sortie de $K^+$) : au bout d'environ $0{,}5\\text{ ms}$ (au voisinage de $+30\\text{ mV}$), les canaux $Na^+$ voltage-dépendants se ferment spontanément et passent dans un état inactivé (ce qui stoppe l'entrée de $Na^+$ et explique la période réfractaire absolue). Simultanément, les canaux $K^+$ voltage-dépendants (à ouverture plus lente) s'ouvrent largement : les ions $K^+$ sortent massivement de l'axone selon leur gradient de concentration, évacuant des charges positives et ramenant rapidement le potentiel vers $-70\\text{ mV}$.",
-            "3. Hyperpolarisation et retour au repos : les canaux $K^+$ voltage-dépendants se ferment lentement. Cette fermeture retardée laisse sortir un léger excès d'ions $K^+$, faisant descendre brièvement le potentiel à $-80\\text{ mV}$ (hyperpolarisation, correspondant à la période réfractaire relative). Enfin, les canaux $K^+$ se ferment complètement et la pompe $Na^+/K^+$ ATPase rétablit les concentrations initiales exactes (retour à $-70\\text{ mV}$).",
-            "Preuves pharmacologiques classiques (très fréquentes au BAC) : la tétrodotoxine (TTX, toxine du poisson-globe fugu) bloque spécifiquement les canaux $Na^+$ voltage-dépendants → suppression totale de la dépolarisation (aucun PA). Le tétraéthylammonium (TEA) bloque spécifiquement les canaux $K^+$ voltage-dépendants → la dépolarisation a lieu normalement, mais la repolarisation devient extrêmement lente et l'hyperpolarisation disparaît."
-          ],
-          "formules": [
-            "\\text{Dépolarisation} : \\text{Ouverture CVD } \\text{Na}^+ \\implies \\text{Entrée passive massive de } \\text{Na}^+",
-            "\\text{Repolarisation} : \\text{Inactivation CVD } \\text{Na}^+ + \\text{Ouverture CVD } \\text{K}^+ \\implies \\text{Sortie passive massive de } \\text{K}^+"
-          ],
-          "tableau": {
-            "titre": "État des canaux voltage-dépendants et flux ioniques au cours du PA",
-            "colonnes": ["Phase du PA", "Canaux Na+ voltage-dépendants", "Canaux K+ voltage-dépendants", "Flux ionique dominant"],
-            "lignes": [
-              ["Repos (-70 mV)", "Fermés", "Fermés", "Fuites passives équilibrées par la pompe Na+/K+"],
-              ["Dépolarisation (-55 à +30 mV)", "Ouverts (rapides)", "Fermés", "Entrée massive et passive de Na+"],
-              ["Repolarisation (+30 à -70 mV)", "Inactivés (fermés)", "Ouverts (retardés)", "Sortie massive et passive de K+"],
-              ["Hyperpolarisation (-70 à -80 mV)", "Retour à l'état fermé", "Encore partiellement ouverts", "Sortie prolongée de K+"]
-            ]
-          },
-          "methode": {
-            "titre": "Interpréter une expérience utilisant TTX, TEA ou ouabaïne au BAC",
-            "etapes": [
-              "TTX (tétrodotoxine) bloque les CVD $Na^+$ → abolit la phase de dépolarisation du PA (mais ne modifie pas le PR).",
-              "TEA (tétraéthylammonium) bloque les CVD $K^+$ → allonge fortement la repolarisation et supprime l'hyperpolarisation.",
-              "Ouabaïne (ou cyanure) bloque la pompe $Na^+/K^+$ → n'empêche pas immédiatement un PA isolé, mais fait disparaître progressivement le potentiel de repos à long terme."
-            ]
-          },
-          "exemple_resolu": {
-            "titre": "Analyse d'une expérience pharmacologique au TTX et au TEA",
-            "enonce": "On enregistre le PA d'un axone géant dans trois milieux : (1) eau de mer normale ; (2) eau de mer + TTX ; (3) eau de mer + TEA. Décrire et expliquer le tracé obtenu dans les milieux (2) et (3).",
-            "etapes": [
-              "Dans le milieu (2) avec TTX : le potentiel de repos reste à $-70\\text{ mV}$, mais la stimulation ne déclenche aucun PA car la TTX bloque les canaux $Na^+$ voltage-dépendants indispensables à la dépolarisation.",
-              "Dans le milieu (3) avec TEA : la phase ascendante (dépolarisation due aux $Na^+$) est normale jusqu'à $+30\\text{ mV}$, mais la phase descendante (repolarisation) est très prolongée et sans hyperpolarisation car les canaux $K^+$ voltage-dépendants sont bloqués."
-            ],
-            "conclusion": "La TTX et le TEA prouvent que la dépolarisation dépend spécifiquement des canaux $Na^+$ et la repolarisation rapide des canaux $K^+$."
-          },
-          "attention": {
-            "titre": "Les flux du PA sont PASSIFS (sans consommation directe d'ATP)",
-            "contenu": "Pendant le potentiel d'action lui-même, les ions $Na^+$ entrent et les ions $K^+$ sortent PASSIVEMENT selon leurs gradients de concentration par les canaux voltage-dépendants. L'ATP n'est consommé qu'ensuite (et en permanence) par la pompe $Na^+/K^+$ pour restaurer les gradients."
-          }
+          "encadres_svt": [
+            {
+              "type": "attention",
+              "titre": "PREUVES PHARMACOLOGIQUES AU BAC (TTX & TEA)",
+              "contenu": "La **tétrodotoxine (TTX)** bloque les canaux $Na^+$ voltage-dépendants et supprime la dépolarisation (plus de PA). Le **TEA** bloque les canaux $K^+$ voltage-dépendants, allonge fortement la repolarisation et supprime l'hyperpolarisation."
+            }
+          ]
         }
       ]
     },
     {
-      "titre": "3. Enregistrement diphasique et interprétation des oscillogrammes",
+      "titre": "III. Enregistrement diphasique et mesure de vitesse",
       "sous_sections": [
         {
-          "numero": "3.1",
-          "titre": "Principe et construction d'un potentiel d'action diphasique",
-          "explication_complete": [
-            "Sur un nerf entier (ou sur une fibre nerveuse où l'on ne peut pas introduire de microélectrode), on place les DEUX électrodes réceptrices $R_1$ et $R_2$ à la surface externe du nerf, séparées par une distance $d$. Au repos, les deux électrodes étant sur la même surface externe positive, la différence de potentiel mesurée vaut $V(R_1) - V(R_2) = 0\\text{ mV}$.",
-            "Lorsqu'on stimule le nerf en $S$ (en amont de $R_1$), l'onde de dépolarisation — qui se manifeste à l'extérieur de la membrane comme une onde de NÉGATIVITÉ (car la face externe devient négative par rapport à la face interne lors du passage du PA) — se propage de $S$ vers $R_1$ puis vers $R_2$ :",
-            "- Étape 1 (avant $R_1$) : $R_1$ et $R_2$ sont toutes deux sur une zone au repos (+) → ddp $= 0\\text{ mV}$ (temps de latence).",
-            "- Étape 2 (passage sous $R_1$) : la zone sous $R_1$ devient négative ($-$) tandis que $R_2$ est encore positive ($+$) → une différence de potentiel apparaît, provoquant une première onde (déviation vers le haut ou vers le bas selon le branchement des plaques de l'oscilloscope).",
-            "- Étape 3 (entre $R_1$ et $R_2$, si $R_1$ et $R_2$ sont assez éloignées) : $R_1$ s'est déjà repolarisée (+) et l'onde n'a pas encore atteint $R_2$ (+) → la ddp repasse temporairement par $0\\text{ mV}$ (retour à la ligne isoélectrique).",
-            "- Étape 4 (passage sous $R_2$) : $R_1$ est positive (+) et $R_2$ devient négative ($-$) → la ddp s'inverse exactement, produisant une seconde onde de sens OPPOSÉ à la première.",
-            "- Étape 5 (après $R_2$) : $R_1$ et $R_2$ sont de nouveau positives (+) → retour définitif à $0\\text{ mV}$.",
-            "L'enregistrement obtenu est appelé potentiel d'action DIPHASIQUE (symétrique si le nerf est intact entre $R_1$ et $R_2$)."
+          "numero": "A",
+          "titre": "Interprétation du PA diphasique et méthode des deux distances",
+          "contenu": [
+            "Lorsque les deux électrodes réceptrices $R_1$ et $R_2$ sont posées à la surface externe d'un nerf intact, le tracé part de $0\\text{ mV}$ et présente deux ondes inversées (**PA diphasique**), correspondant au passage successif de l'onde de négativité sous $R_1$ puis sous $R_2$. Si l'on écrase le nerf entre $R_1$ et $R_2$, la seconde onde disparaît (tracé monophasique).",
+            "La vitesse de conduction se calcule avec précision par la méthode différentielle : $v = \\frac{d_2 - d_1}{t_2 - t_1}$ (en $\\text{m/s}$, avec $d$ en mètres et $t$ en secondes)."
           ],
-          "formules": [
-            "\\text{PA diphasique} : \\Delta V = V(R_1) - V(R_2) \\quad (\\text{onde 1 sous } R_1, \\text{ puis onde 2 inversée sous } R_2)"
+          "schema_ids": [
+            "schema-pa-diphasique"
           ],
-          "tableau": {
-            "titre": "Comparaison entre PA monophasique et PA diphasique",
-            "colonnes": ["Critère", "PA monophasique", "PA diphasique"],
-            "lignes": [
-              ["Position des électrodes", "R1 intracellulaire (ou R2 sur zone lésée), R2 référence", "R1 et R2 toutes deux à la surface externe intacte"],
-              ["Ligne de base au repos", "-70 mV (avec microélectrode interne)", "0 mV (ligne isoélectrique)"],
-              ["Forme du tracé", "Une seule onde (dépolarisation + repolarisation)", "Deux ondes successives de sens opposés"],
-              ["Effet si on écrase le nerf sous R2", "Inchangé si R1 interne", "Devient monophasique (l'onde n'atteint plus R2)"]
-            ]
-          },
-          "methode": {
-            "titre": "Expliquer le passage d'un PA diphasique à un PA monophasique par écrasement sous R2",
-            "etapes": [
-              "Si l'on écrase (ou anesthésie) le nerf juste avant ou sous l'électrode $R_2$, l'onde de dépolarisation passe normalement sous $R_1$ (créant la 1re onde) mais est bloquée avant d'atteindre $R_2$.",
-              "La 2e onde inversée disparaît donc : le tracé diphasique se transforme en un tracé MONOPHASIQUE."
-            ]
-          },
-          "exemple_resolu": {
-            "titre": "Calcul de la vitesse de conduction à partir d'un PA diphasique",
-            "enonce": "Deux électrodes externes $R_1$ et $R_2$ sont placées à $d = 3{,}0\\text{ cm}$ l'une de l'autre sur un nerf. Sur l'oscillogramme diphasique, le délai séparant le sommet de la première onde (passage sous $R_1$) et le sommet de la seconde onde inversée (passage sous $R_2$) est $\\Delta t = 1{,}2\\text{ ms}$. Calculer la vitesse de conduction.",
-            "etapes": [
-              "Distance entre $R_1$ et $R_2$ : $d = 3{,}0\\text{ cm} = 0{,}030\\text{ m}$.",
-              "Temps mis par l'onde pour aller de $R_1$ à $R_2$ : $\\Delta t = 1{,}2\\text{ ms} = 1{,}2 \\times 10^{-3}\\text{ s}$.",
-              "Vitesse de conduction : $v = \\frac{d}{\\Delta t} = \\frac{0{,}030}{1{,}2 \\times 10^{-3}} = 25\\text{ m/s}$."
-            ],
-            "conclusion": "La vitesse de conduction du nerf mesurée par la méthode diphasique est de $25\\text{ m/s}$."
-          },
-          "attention": {
-            "titre": "Effet de la distance entre R1 et R2 sur la forme du PA diphasique",
-            "contenu": "Si $R_1$ et $R_2$ sont très proches, l'onde arrive sous $R_2$ avant d'avoir quitté $R_1$ : les deux ondes se chevauchent (diphasique asymétrique ou sans retour à 0 entre les deux). Si elles sont éloignées, le tracé revient à $0\\text{ mV}$ entre les deux pics."
-          }
-        },
-        {
-          "numero": "3.2",
-          "titre": "Détermination précise de la vitesse par la méthode des deux distances",
-          "explication_complete": [
-            "Dans une mesure de vitesse à partir d'un seul temps de latence (entre l'artefact $S$ et une électrode $R_1$), une petite erreur peut survenir à cause du temps de naissance du PA sous l'électrode stimulatrice (temps de latence local). Pour éliminer totalement cette imprécision au BAC, on utilise la méthode différentielle des deux distances.",
-            "On enregistre le PA pour deux positions successives de l'électrode réceptrice : d'abord à la distance $d_1$ de $S$ (temps de latence $t_1$), puis à la distance $d_2 > d_1$ de $S$ (temps de latence $t_2$).",
-            "La vitesse de conduction exacte est alors donnée par : $v = \\frac{d_2 - d_1}{t_2 - t_1} = \\frac{\\Delta d}{\\Delta t}$. Cette formule élimine le temps de naissance du PA au point de stimulation et donne la vitesse réelle de propagation."
-          ],
-          "formules": [
-            "v = \\frac{d_2 - d_1}{t_2 - t_1} = \\frac{\\Delta d}{\\Delta t} \\quad (\\text{avec } \\Delta d \\text{ en m et } \\Delta t \\text{ en s})"
-          ],
-          "tableau": {
-            "titre": "Ordres de grandeur des vitesses de conduction chez les Mammifères",
-            "colonnes": ["Type de fibre nerveuse", "Diamètre moyen", "Vitesse de conduction"],
-            "lignes": [
-              ["Fibres myélinisées motrices et proprioceptives (Aα)", "12 à 20 µm", "70 à 120 m/s"],
-              ["Fibres myélinisées tactiles (Aβ)", "6 à 12 µm", "30 à 70 m/s"],
-              ["Fibres myélinisées fines douleur aiguë (Aδ)", "2 à 5 µm", "10 à 30 m/s"],
-              ["Fibres amyéliniques douleur lente / végétatives (C)", "0,5 à 2 µm", "0,5 à 2 m/s"]
-            ]
-          },
-          "methode": {
-            "titre": "Vérifier ses unités dans tout calcul de vitesse en neurophysiologie",
-            "etapes": [
-              "Toujours convertir les distances données en cm ou mm en MÈTRES ($1\\text{ cm} = 10^{-2}\\text{ m}$).",
-              "Toujours convertir les temps donnés en ms en SECONDES ($1\\text{ ms} = 10^{-3}\\text{ s}$).",
-              "Astuce rapide : $\\frac{\\text{mm}}{\\text{ms}} = \\frac{\\text{m}}{\\text{s}}$ (car les facteurs $10^{-3}$ se simplifient) !"
-            ]
-          },
-          "exemple_resolu": {
-            "titre": "Calcul par la méthode des deux distances (type BAC)",
-            "enonce": "Sur un nerf sciatique, on enregistre un premier PA à $d_1 = 2{,}0\\text{ cm}$ de la stimulation avec un temps de latence $t_1 = 1{,}0\\text{ ms}$, puis un second PA à $d_2 = 6{,}0\\text{ cm}$ avec un temps de latence $t_2 = 2{,}0\\text{ ms}$. Calculer la vitesse de conduction du nerf.",
-            "etapes": [
-              "Différence de distance : $\\Delta d = d_2 - d_1 = 6{,}0 - 2{,}0 = 4{,}0\\text{ cm} = 0{,}040\\text{ m}$.",
-              "Différence de temps : $\\Delta t = t_2 - t_1 = 2{,}0 - 1{,}0 = 1{,}0\\text{ ms} = 1{,}0 \\times 10^{-3}\\text{ s}$.",
-              "Vitesse : $v = \\frac{0{,}040}{1{,}0 \\times 10^{-3}} = 40\\text{ m/s}$."
-            ],
-            "conclusion": "La vitesse de conduction exacte de ces fibres est $40\\text{ m/s}$ (on remarque que le délai local à la stimulation était de $0{,}5\\text{ ms}$, que la méthode différentielle a éliminé)."
-          },
-          "attention": {
-            "titre": "Ne pas confondre la durée du PA avec le temps de latence",
-            "contenu": "Pour calculer la vitesse de conduction, on mesure le temps de LATENCE (entre l'artefact et le début du PA, ou entre deux débuts de PA), jamais la largeur (durée) du PA lui-même !"
-          }
-        }
-      ]
-    },
-    {
-      "titre": "4. Synthèse : du potentiel gradué au potentiel d'action tout ou rien",
-      "sous_sections": [
-        {
-          "numero": "4.1",
-          "titre": "Potentiel local (potentiel de récepteur) vs potentiel d'action propagé",
-          "explication_complete": [
-            "Avant qu'un potentiel d'action ne naisse, une stimulation faible (infraliminaire) provoque néanmoins une petite dépolarisation locale et transitoire de la membrane (par exemple de $-70\\text{ mV}$ à $-62\\text{ mV}$). Ce signal, appelé potentiel local (ou potentiel de récepteur dans un récepteur sensoriel, ou PPS dans une synapse), possède des propriétés radicalement opposées à celles du potentiel d'action :",
-            "- Il est GRADUÉ en amplitude (plus la stimulation est forte, plus la dépolarisation locale est grande).",
-            "- Il s'amortit rapidement avec la distance (conduction passive avec décrément, sur quelques millimètres seulement).",
-            "- Dès que la somme des dépolarisations locales atteint ou dépasse le potentiel seuil ($-55\\text{ mV}$) au niveau du premier nœud de Ranvier ou du cône d'émergence de l'axone, les canaux $Na^+$ voltage-dépendants s'ouvrent en avalanche et déclenchent un potentiel d'action tout ou rien qui se propage sans décrément sur toute la longueur de l'axone."
-          ],
-          "formules": [
-            "V_m < -55\\text{ mV} \\implies \\text{Potentiel local (gradué, amorti)} \\quad | \\quad V_m \\ge -55\\text{ mV} \\implies \\text{PA (tout ou rien, propagé)}"
-          ],
-          "tableau": {
-            "titre": "Comparaison entre potentiel local et potentiel d'action",
-            "colonnes": ["Propriété", "Potentiel local (récepteur / PPS)", "Potentiel d'action (PA)"],
-            "lignes": [
-              ["Amplitude", "Variable (proportionnelle au stimulus)", "Constante (~100 mV, loi du tout ou rien)"],
-              ["Propagation", "Locale et passive (avec décrément)", "Active sur longue distance (sans décrément)"],
-              ["Seuil de déclenchement", "Aucun seuil", "Oui (~ -55 mV)"],
-              ["Période réfractaire", "Absente (sommable)", "Présente (non sommable)"]
-            ]
-          },
-          "methode": {
-            "titre": "Expliquer la naissance du PA au niveau d'un corpuscule de Pacini",
-            "etapes": [
-              "Une pression mécanique déforme la terminaison nerveuse → ouverture de canaux $Na^+$ mécanosensibles → naissance d'un potentiel de récepteur gradué.",
-              "Si ce potentiel de récepteur dépasse le seuil ($-55\\text{ mV}$) au premier nœud de Ranvier, il déclenche un train de potentiels d'action dont la fréquence est proportionnelle à l'amplitude du potentiel de récepteur."
-            ]
-          },
-          "exemple_resolu": {
-            "titre": "Stimulations infraliminaires et seuil de dépolarisation",
-            "enonce": "Sur un axone au repos ($-70\\text{ mV}$, seuil à $-55\\text{ mV}$), on injecte trois courants dépolarisants brefs qui amènent successivement la membrane à $-65\\text{ mV}$, $-58\\text{ mV}$ et $-52\\text{ mV}$. Prédire la réponse enregistrée à $2\\text{ cm}$ du point de stimulation dans chaque cas.",
-            "etapes": [
-              "À $-65\\text{ mV}$ et $-58\\text{ mV}$, le seuil de $-55\\text{ mV}$ n'est pas atteint : il naît uniquement un potentiel local qui s'amortit sur quelques millimètres → rien n'est enregistré à $2\\text{ cm}$ ($-70\\text{ mV}$ constant).",
-              "À $-52\\text{ mV}$ ($> -55\\text{ mV}$), le seuil est dépassé : un PA complet de $100\\text{ mV}$ (pic à $+30\\text{ mV}$) naît et se propage sans décrément jusqu'à l'électrode située à $2\\text{ cm}$."
-            ],
-            "conclusion": "Le franchissement du seuil de $-55\\text{ mV}$ est le véritable « déclencheur » tout ou rien du potentiel d'action."
-          },
-          "attention": {
-            "titre": "Ne pas confondre dépolarisation locale et PA",
-            "contenu": "Une petite dépolarisation de $-70\\text{ mV}$ à $-60\\text{ mV}$ n'est PAS un « petit potentiel d'action » : c'est un potentiel local non propagé."
-          }
-        },
-        {
-          "numero": "4.2",
-          "titre": "Électroneurogramme (ENG) et applications médicales",
-          "explication_complete": [
-            "En médecine neurologique (par exemple au CHU de Fann à Dakar), l'enregistrement des phénomènes électriques des nerfs périphériques chez le patient s'appelle l'électroneurogramme (ENG) ou étude des vitesses de conduction nerveuse (VCN). On utilise des électrodes de surface (non invasives) posées sur la peau au-dessus du trajet d'un nerf (nerf médian au poignet/coude, nerf sciatique poplité) : on obtient donc des enregistrements globaux de nerf entier.",
-            "L'ENG permet de diagnostiquer avec précision deux grands types d'atteintes nerveuses :",
-            "- Une baisse marquée de la vitesse de conduction (ex. passage de $55\\text{ m/s}$ à $22\\text{ m/s}$) signe une atteinte de la gaine de myéline (neuropathie démyélinisante, comme le syndrome de Guillain-Barré ou un syndrome du canal carpien).",
-            "- Une diminution importante de l'amplitude du potentiel global (avec vitesse presque normale) signe une perte d'un grand nombre d'axones (neuropathie axonale, par exemple dans le diabète ou après un traumatisme)."
-          ],
-          "formules": [
-            "\\downarrow v_{\\text{conduction}} \\implies \\text{Démyélinisation} \\quad | \\quad \\downarrow A_{\\text{globale}} \\implies \\text{Perte axonale}"
-          ],
-          "tableau": {
-            "titre": "Interprétation clinique d'un électroneurogramme (ENG)",
-            "colonnes": ["Anomalie de l'ENG", "Mécanisme structural sous-jacent", "Exemple clinique"],
-            "lignes": [
-              ["Vitesse fortement diminuée", "Perte de la gaine de myéline (conduction saltatoire altérée)", "Syndrome de Guillain-Barré, canal carpien"],
-              ["Amplitude globale fortement diminuée", "Dégénérescence d'une partie des axones du nerf", "Neuropathie diabétique, section partielle"]
-            ]
-          },
-          "methode": {
-            "titre": "Exploiter un électroneurogramme clinique en exercice",
-            "etapes": [
-              "Calculer la vitesse de conduction du patient par $v = \\frac{\\Delta d}{\\Delta t}$ et la comparer à la norme ($> 50\\text{ m/s}$ pour le nerf médian).",
-              "Comparer l'amplitude du potentiel global à la valeur témoin pour distinguer démyélinisation et perte axonale."
-            ]
-          },
-          "exemple_resolu": {
-            "titre": "Diagnostic par mesure de vitesse de conduction sur le nerf médian",
-            "enonce": "Lors d'un ENG du nerf médian chez un patient, on stimule au poignet ($t_1 = 3{,}2\\text{ ms}$) puis au coude, situé $25\\text{ cm}$ plus haut ($t_2 = 13{,}2\\text{ ms}$). Sachant que la vitesse normale du nerf médian est de $55\\text{ m/s}$, calculer la vitesse du patient et formuler une hypothèse diagnostique.",
-            "etapes": [
-              "Différence de distance : $\\Delta d = 25\\text{ cm} = 0{,}25\\text{ m}$.",
-              "Différence de temps : $\\Delta t = 13{,}2 - 3{,}2 = 10{,}0\\text{ ms} = 0{,}010\\text{ s}$.",
-              "Vitesse mesurée : $v = \\frac{0{,}25}{0{,}010} = 25\\text{ m/s}$ (moins de la moitié de la vitesse normale de $55\\text{ m/s}$)."
-            ],
-            "conclusion": "Ce ralentissement sévère de la conduction ($25\\text{ m/s}$ vs $55\\text{ m/s}$) oriente fortement vers une neuropathie démyélinisante du nerf médian."
-          },
-          "attention": {
-            "titre": "Rappel : la température cutanée influence l'ENG",
-            "contenu": "En clinique, on réchauffe toujours la main ou le pied du patient avant un ENG, car un membre froid ralentit artificiellement la vitesse de conduction nerveuse."
-          }
+          "encadres_svt": [
+            {
+              "type": "synthese",
+              "titre": "FLUX PASSIFS DU PA vs TRANSPORT ACTIF DU PR",
+              "contenu": "Pendant le potentiel d'action, l'entrée de $Na^+$ et la sortie de $K^+$ sont **passives** (selon les gradients, sans ATP direct) ; l'ATP est consommé ensuite par la pompe $Na^+/K^+$ pour restaurer l'équilibre ionique."
+            }
+          ]
         }
       ]
     }
@@ -521,114 +203,134 @@
   "quiz": [
     {
       "question": "Quel est le signe de la face interne de la membrane d'un axone au repos par rapport à sa face externe ?",
-      "choices": [
+      "options": [
         "Positif (+70 mV)",
         "Négatif (-70 mV)",
         "Nul (0 mV)",
         "Alternativement positif et négatif"
       ],
-      "answerIndex": 1,
+      "correctIndex": 1,
       "explanation": "Au repos, la membrane est polarisée avec l'intérieur négatif ($-70\\text{ mV}$) et l'extérieur positif."
     },
     {
       "question": "Quel ion est environ 30 fois plus concentré à l'INTÉRIEUR de l'axone qu'à l'extérieur ?",
-      "choices": ["Na+", "K+", "Ca2+", "Cl-"],
-      "answerIndex": 1,
+      "options": [
+        "Na+",
+        "K+",
+        "Ca2+",
+        "Cl-"
+      ],
+      "correctIndex": 1,
       "explanation": "L'axoplasme est très riche en $K^+$ (~150 mmol/L) et pauvre en $Na^+$ (~15 mmol/L)."
     },
     {
       "question": "Comment fonctionne la pompe Na+/K+ ATPase à chaque cycle ?",
-      "choices": [
+      "options": [
         "Elle fait entrer 3 Na+ et sortir 2 K+ sans ATP",
         "Elle expulse 3 Na+ et fait entrer 2 K+ en consommant 1 ATP",
         "Elle expulse 2 Na+ et fait entrer 3 K+ en consommant 1 ATP",
         "Elle laisse diffuser librement tous les ions"
       ],
-      "answerIndex": 1,
+      "correctIndex": 1,
       "explanation": "La pompe $Na^+/K^+$ assure un transport actif électrogène : 3 $Na^+$ expulsés contre 2 $K^+$ importés par molécule d'ATP."
     },
     {
       "question": "Quel est le potentiel seuil approximatif à atteindre pour déclencher un potentiel d'action ?",
-      "choices": ["-90 mV", "-55 mV", "+30 mV", "+100 mV"],
-      "answerIndex": 1,
+      "options": [
+        "-90 mV",
+        "-55 mV",
+        "+30 mV",
+        "+100 mV"
+      ],
+      "correctIndex": 1,
       "explanation": "Autour de $-55\\text{ mV}$, les canaux $Na^+$ voltage-dépendants s'ouvrent massivement et déclenchent le PA."
     },
     {
       "question": "Quelle est l'amplitude totale habituelle d'un potentiel d'action (de -70 mV à +30 mV) ?",
-      "choices": ["30 mV", "70 mV", "100 mV", "140 mV"],
-      "answerIndex": 2,
+      "options": [
+        "30 mV",
+        "70 mV",
+        "100 mV",
+        "140 mV"
+      ],
+      "correctIndex": 2,
       "explanation": "Amplitude = $(+30) - (-70) = 100\\text{ mV}$."
     },
     {
       "question": "À quel événement ionique correspond la phase de repolarisation (descente de +30 mV à -70 mV) ?",
-      "choices": [
+      "options": [
         "Entrée massive de Na+",
         "Inactivation des canaux Na+ et sortie massive de K+ par les canaux K+ voltage-dépendants",
         "Entrée massive d'anions protéiques",
         "Arrêt de tous les canaux ioniques"
       ],
-      "answerIndex": 1,
+      "correctIndex": 1,
       "explanation": "Les canaux $Na^+$ s'inactivent et les canaux $K^+$ voltage-dépendants s'ouvrent, provoquant une sortie rapide de $K^+$."
     },
     {
       "question": "Pourquoi observe-t-on une brève hyperpolarisation (jusqu'à -80 mV) à la fin du potentiel d'action ?",
-      "choices": [
+      "options": [
         "Parce que les canaux Na+ restent ouverts trop longtemps",
         "Parce que les canaux K+ voltage-dépendants se ferment lentement, laissant sortir un léger excès de K+",
         "Parce que la pompe Na+/K+ s'arrête",
         "Parce que l'électrode s'est déplacée"
       ],
-      "answerIndex": 1,
+      "correctIndex": 1,
       "explanation": "La fermeture retardée des canaux $K^+$ voltage-dépendants entraîne une sortie prolongée de charges positives $K^+$."
     },
     {
       "question": "Quel est l'effet de la tétrodotoxine (TTX) sur un axone stimulé ?",
-      "choices": [
+      "options": [
         "Elle double l'amplitude du PA",
         "Elle bloque les canaux Na+ voltage-dépendants et supprime le PA",
         "Elle bloque uniquement la pompe Na+/K+",
         "Elle accélère la repolarisation"
       ],
-      "answerIndex": 1,
+      "correctIndex": 1,
       "explanation": "La TTX est un inhibiteur spécifique des canaux $Na^+$ voltage-dépendants, empêchant toute dépolarisation."
     },
     {
       "question": "Que signifie l'artefact de stimulation sur un oscillogramme ?",
-      "choices": [
+      "options": [
         "La mort de la fibre",
         "L'instant précis t0 auquel la stimulation électrique a été portée",
         "L'hyperpolarisation",
         "La contraction du muscle"
       ],
-      "answerIndex": 1,
+      "correctIndex": 1,
       "explanation": "L'artefact sert de repère chronologique exact du début de l'excitation (pour mesurer le temps de latence)."
     },
     {
       "question": "Si l'on place les deux électrodes réceptrices R1 et R2 à la surface externe d'un nerf intact, on enregistre :",
-      "choices": [
+      "options": [
         "Un PA monophasique",
         "Un PA diphasique",
         "Un potentiel de repos de -70 mV",
         "Un potentiel local"
       ],
-      "answerIndex": 1,
+      "correctIndex": 1,
       "explanation": "Le passage de l'onde de négativité d'abord sous $R_1$ puis sous $R_2$ produit deux ondes de sens opposés (PA diphasique)."
     },
     {
       "question": "Un PA parcourt 6 cm entre deux électrodes en 2 ms. Quelle est sa vitesse de conduction ?",
-      "choices": ["3 m/s", "12 m/s", "30 m/s", "120 m/s"],
-      "answerIndex": 2,
+      "options": [
+        "3 m/s",
+        "12 m/s",
+        "30 m/s",
+        "120 m/s"
+      ],
+      "correctIndex": 2,
       "explanation": "$v = 0{,}06\\text{ m} / (2 \\times 10^{-3}\\text{ s}) = 30\\text{ m/s}$."
     },
     {
       "question": "Que se passe-t-il sur un enregistrement diphasique si l'on écrase le nerf entre R1 et R2 ?",
-      "choices": [
+      "options": [
         "Le tracé disparaît totalement",
         "La seconde onde disparaît et le tracé devient monophasique",
         "L'amplitude double",
         "Les deux ondes s'inversent"
       ],
-      "answerIndex": 1,
+      "correctIndex": 1,
       "explanation": "L'influx passe sous $R_1$ (1re onde) puis est bloqué par l'écrasement avant d'atteindre $R_2$."
     }
   ],
@@ -700,5 +402,92 @@
   ],
   "metadata_future": {
     "wolof_pret": false
-  }
+  },
+  "template": "svt_manuel",
+  "accroche": "Le message nerveux qui parcourt nos axones à plus de $100\\text{ m/s}$ est de nature électrochimique : il repose sur une inversion fulgurante de la polarité membranaire, passant de $-70\\text{ mV}$ à $+30\\text{ mV}$ en moins d'une milliseconde grâce à l'ouverture coordonnée des canaux sodium et potassium.",
+  "introduction": [
+    "Grâce à l'oscilloscope cathodique et aux microélectrodes intracellulaires, les neurophysiologistes ont révélé qu'au repos la membrane de tout neurone vivant est polarisée à **$-70\\text{ mV}$** (**potentiel de repos**), et qu'une stimulation efficace y déclenche une inversion brusque et stéréotypée : le **potentiel d'action (PA)**.",
+    "Comprendre l'origine ionique de ces deux signaux et savoir interpréter un enregistrement monophasique ou diphasique est une compétence majeure du programme de Terminale S1/S2."
+  ],
+  "problematique": "Quelle est l'origine ionique du potentiel de repos et des différentes phases du potentiel d'action, et comment interpréter les tracés monophasiques et diphasiques à l'oscilloscope ?",
+  "schemas": [
+    {
+      "id": "schema-pa-monophasique",
+      "titre": "Potentiel d’action monophasique et mécanismes ioniques",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 740 265\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Oscillogramme d'un potentiel d'action monophasique\">\n  <rect x=\"0\" y=\"0\" width=\"740\" height=\"265\" fill=\"#ffffff\"/>\n  <!-- Axes -->\n  <line x1=\"86\" y1=\"234\" x2=\"672\" y2=\"234\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n  <polygon points=\"672,229 684,234 672,239\" fill=\"#1e293b\"/>\n  <line x1=\"86\" y1=\"234\" x2=\"86\" y2=\"24\" stroke=\"#1e293b\" stroke-width=\"1.8\"/>\n  <polygon points=\"81,24 86,12 91,24\" fill=\"#1e293b\"/>\n  <text x=\"676\" y=\"253\" text-anchor=\"end\" font-family=\"system-ui, sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e293b\">Temps (ms)</text>\n  <text x=\"94\" y=\"26\" font-family=\"system-ui, sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e293b\">ddp Vm (mV)</text>\n  <!-- Repères horizontaux -->\n  <g stroke=\"#cbd5e1\" stroke-width=\"1\" stroke-dasharray=\"4 4\">\n    <line x1=\"86\" y1=\"54\" x2=\"640\" y2=\"54\"/>\n    <line x1=\"86\" y1=\"96\" x2=\"640\" y2=\"96\"/>\n    <line x1=\"86\" y1=\"168\" x2=\"640\" y2=\"168\"/>\n    <line x1=\"86\" y1=\"190\" x2=\"640\" y2=\"190\"/>\n  </g>\n  <g font-family=\"system-ui, sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#475569\" text-anchor=\"end\">\n    <text x=\"78\" y=\"58\">+30</text>\n    <text x=\"78\" y=\"100\">0</text>\n    <text x=\"78\" y=\"172\" fill=\"#b07c22\">-55</text>\n    <text x=\"78\" y=\"194\">-70</text>\n    <text x=\"78\" y=\"216\">-80</text>\n  </g>\n  <!-- Courbe PA monophasique -->\n  <path d=\"M 86 190 L 142 190 L 146 174 L 150 190 L 236 190 C 254 188 264 176 270 168 L 314 54 C 318 46 326 46 330 54 L 386 190 C 402 212 430 218 462 204 C 492 192 528 190 638 190\" fill=\"none\" stroke=\"#1e3a6e\" stroke-width=\"3\"/>\n  <!-- Annotations numérotées 1 à 6 -->\n  <g font-family=\"system-ui, sans-serif\" font-size=\"11.5\" fill=\"#1e293b\">\n    <!-- 1 Artefact -->\n    <line x1=\"146\" y1=\"170\" x2=\"146\" y2=\"128\" stroke=\"#475569\" stroke-width=\"1\"/>\n    <circle cx=\"146\" cy=\"118\" r=\"9.5\" fill=\"#ffffff\" stroke=\"#1e3a6e\" stroke-width=\"1.4\"/>\n    <text x=\"146\" y=\"122\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1e3a6e\">1</text>\n    <text x=\"146\" y=\"102\" text-anchor=\"middle\" class=\"svt-label-text\">Artefact</text>\n    <!-- 2 Latence -->\n    <line x1=\"150\" y1=\"208\" x2=\"236\" y2=\"208\" stroke=\"#64748b\" stroke-width=\"1.4\"/>\n    <circle cx=\"193\" cy=\"222\" r=\"9.5\" fill=\"#ffffff\" stroke=\"#1e3a6e\" stroke-width=\"1.4\"/>\n    <text x=\"193\" y=\"226\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1e3a6e\">2</text>\n    <!-- 3 Dépolarisation (Na+) -->\n    <line x1=\"292\" y1=\"114\" x2=\"236\" y2=\"76\" stroke=\"#b83b2a\" stroke-width=\"1.2\"/>\n    <circle cx=\"226\" cy=\"70\" r=\"9.5\" fill=\"#ffffff\" stroke=\"#b83b2a\" stroke-width=\"1.5\"/>\n    <text x=\"226\" y=\"74\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#b83b2a\">3</text>\n    <text x=\"212\" y=\"74\" text-anchor=\"end\" fill=\"#b83b2a\" font-weight=\"700\" class=\"svt-label-text\">Dépolarisation (Na+)</text>\n    <!-- 4 Pic +30 mV -->\n    <circle cx=\"322\" cy=\"34\" r=\"9.5\" fill=\"#ffffff\" stroke=\"#1e3a6e\" stroke-width=\"1.4\"/>\n    <text x=\"322\" y=\"38\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1e3a6e\">4</text>\n    <text x=\"338\" y=\"38\" class=\"svt-label-text\">Pic (+30 mV, A = 100 mV)</text>\n    <!-- 5 Repolarisation (K+) -->\n    <line x1=\"364\" y1=\"126\" x2=\"446\" y2=\"114\" stroke=\"#0f766e\" stroke-width=\"1.2\"/>\n    <circle cx=\"458\" cy=\"114\" r=\"9.5\" fill=\"#ffffff\" stroke=\"#0f766e\" stroke-width=\"1.5\"/>\n    <text x=\"458\" y=\"118\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#0f766e\">5</text>\n    <text x=\"474\" y=\"118\" fill=\"#0f766e\" font-weight=\"700\" class=\"svt-label-text\">Repolarisation (sortie K+)</text>\n    <!-- 6 Hyperpolarisation -->\n    <line x1=\"426\" y1=\"212\" x2=\"486\" y2=\"164\" stroke=\"#475569\" stroke-width=\"1\"/>\n    <circle cx=\"498\" cy=\"160\" r=\"9.5\" fill=\"#ffffff\" stroke=\"#1e3a6e\" stroke-width=\"1.4\"/>\n    <text x=\"498\" y=\"164\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#1e3a6e\">6</text>\n    <text x=\"514\" y=\"164\" class=\"svt-label-text\">Hyperpolarisation (-80 mV)</text>\n  </g>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "artefact de stimulation (instant t0)"
+        },
+        {
+          "num": 2,
+          "label": "temps de latence (trajet du PA jusqu’à R1)"
+        },
+        {
+          "num": 3,
+          "label": "dépolarisation rapide (entrée massive passive de Na+)"
+        },
+        {
+          "num": 4,
+          "label": "inversion de polarité (+30 mV ; amplitude totale 100 mV)"
+        },
+        {
+          "num": 5,
+          "label": "repolarisation (inactivation Na+ + sortie massive de K+)"
+        },
+        {
+          "num": 6,
+          "label": "hyperpolarisation (-80 mV, fermeture lente des canaux K+)"
+        }
+      ]
+    },
+    {
+      "id": "schema-pa-diphasique",
+      "titre": "Enregistrement d’un potentiel d’action diphasique (deux électrodes externes R1 et R2)",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 740 215\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Montage et tracé d'un potentiel d'action diphasique\">\n  <rect x=\"0\" y=\"0\" width=\"740\" height=\"215\" fill=\"#ffffff\"/>\n  <!-- Montage gauche -->\n  <g transform=\"translate(20, 24)\">\n    <text x=\"155\" y=\"12\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"11.5\" font-weight=\"800\" fill=\"#1e3a6e\">MONTAGE (R1 et R2 EXTERNES)</text>\n    <rect x=\"20\" y=\"96\" width=\"280\" height=\"32\" rx=\"14\" fill=\"#f7e3b5\" stroke=\"#b07c22\" stroke-width=\"1.8\"/>\n    <text x=\"160\" y=\"116\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#7c5620\">Nerf ou fibre intacte</text>\n    <!-- Stimulation S -->\n    <line x1=\"56\" y1=\"62\" x2=\"56\" y2=\"96\" stroke=\"#b83b2a\" stroke-width=\"2\"/>\n    <text x=\"56\" y=\"54\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"11.5\" font-weight=\"800\" fill=\"#b83b2a\">S</text>\n    <!-- R1 et R2 -->\n    <line x1=\"150\" y1=\"54\" x2=\"150\" y2=\"96\" stroke=\"#1e3a6e\" stroke-width=\"2\"/>\n    <line x1=\"246\" y1=\"54\" x2=\"246\" y2=\"96\" stroke=\"#1e3a6e\" stroke-width=\"2\"/>\n    <text x=\"150\" y=\"46\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"11.5\" font-weight=\"800\" fill=\"#1e3a6e\">R1</text>\n    <text x=\"246\" y=\"46\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"11.5\" font-weight=\"800\" fill=\"#1e3a6e\">R2</text>\n    <line x1=\"150\" y1=\"146\" x2=\"246\" y2=\"146\" stroke=\"#475569\" stroke-width=\"1.4\"/>\n    <text x=\"198\" y=\"164\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#475569\">distance d</text>\n  </g>\n  <line x1=\"354\" y1=\"20\" x2=\"354\" y2=\"195\" stroke=\"#e2e8f0\" stroke-width=\"1.2\" stroke-dasharray=\"4 4\"/>\n  <!-- Oscillogramme diphasique droit -->\n  <g transform=\"translate(382, 24)\">\n    <text x=\"165\" y=\"12\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"11.5\" font-weight=\"800\" fill=\"#1e3a6e\">TRACÉ DIPHASIQUE (0 mV AU REPOS)</text>\n    <line x1=\"24\" y1=\"104\" x2=\"325\" y2=\"104\" stroke=\"#94a3b8\" stroke-width=\"1.2\" stroke-dasharray=\"4 3\"/>\n    <text x=\"18\" y=\"108\" text-anchor=\"end\" font-family=\"system-ui, sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#64748b\">0</text>\n    <!-- Tracé -->\n    <path d=\"M 24 104 L 54 104 L 58 92 L 62 104 L 106 104 C 118 104 128 38 140 38 C 152 38 162 104 176 104 L 204 104 C 218 104 228 170 240 170 C 252 170 262 104 274 104 L 320 104\" fill=\"none\" stroke=\"#1e3a6e\" stroke-width=\"2.8\"/>\n    <!-- Pastilles 1, 2, 3 -->\n    <circle cx=\"140\" cy=\"28\" r=\"9.5\" fill=\"#ffffff\" stroke=\"#1e3a6e\" stroke-width=\"1.4\"/>\n    <text x=\"140\" y=\"32\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e3a6e\">1</text>\n    <text x=\"155\" y=\"32\" font-family=\"system-ui, sans-serif\" font-size=\"11\" class=\"svt-label-text\">Passage sous R1</text>\n\n    <circle cx=\"240\" cy=\"180\" r=\"9.5\" fill=\"#ffffff\" stroke=\"#1e3a6e\" stroke-width=\"1.4\"/>\n    <text x=\"240\" y=\"184\" text-anchor=\"middle\" font-family=\"system-ui, sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#1e3a6e\">2</text>\n    <text x=\"255\" y=\"184\" font-family=\"system-ui, sans-serif\" font-size=\"11\" class=\"svt-label-text\">Passage sous R2</text>\n  </g>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "première onde (onde de négativité passant sous R1)"
+        },
+        {
+          "num": 2,
+          "label": "seconde onde inversée (passage sous R2 ; disparaît si nerf écrasé entre R1 et R2)"
+        }
+      ]
+    }
+  ],
+  "conclusion": [
+    "Le potentiel de repos ($-70\\text{ mV}$) et le potentiel d'action ($+30\\text{ mV}$) traduisent la perméabilité sélective et dynamique de la membrane axonale aux ions $Na^+$ et $K^+$.",
+    "La Leçon 6 montre comment ce signal électrique se propage le long des fibres amyéliniques et myélinisées (**conduction continue et saltatoire**) et comment il code les informations sensorielles."
+  ],
+  "vocabulaire": [
+    {
+      "mot": "Potentiel de repos (PR)",
+      "sens": "polarisation permanente de la membrane au repos (~ -70 mV, face interne négative)"
+    },
+    {
+      "mot": "Pompe Na+/K+ ATPase",
+      "sens": "transporteur actif expulsant 3 Na+ et important 2 K+ par ATP hydrolysé pour maintenir le PR"
+    },
+    {
+      "mot": "Potentiel d’action (PA)",
+      "sens": "inversion brève (1–2 ms) et propagée du potentiel membranaire jusqu’à +30 mV"
+    },
+    {
+      "mot": "Canaux voltage-dépendants",
+      "sens": "protéines canaux (Na+ ou K+) dont l’ouverture est déclenchée par le potentiel membranaire"
+    },
+    {
+      "mot": "Artefact de stimulation",
+      "sens": "bref signal marquant l’instant exact t0 de la stimulation électrique sur l’oscillogramme"
+    },
+    {
+      "mot": "PA diphasique",
+      "sens": "tracé à deux ondes inversées obtenu avec deux électrodes externes R1 et R2"
+    }
+  ]
 }

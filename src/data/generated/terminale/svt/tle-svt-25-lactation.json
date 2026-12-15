@@ -1,272 +1,465 @@
 {
   "id": "tle-svt-25-lactation",
+  "template": "svt_manuel",
   "niveau": "terminale",
   "serie": "S2",
   "matiere": "svt",
+  "partie": "Partie IV — Reproduction des Mammifères et Génétique",
   "numero_chapitre": 25,
   "titre_chapitre": "La lactation : montée laiteuse et entretien",
+  "resume_court": "Développement de la glande mammaire pendant la grossesse, déclenchement de la montée laiteuse après l’accouchement par levée d’inhibition placentaire, double réflexe neuro-hormonal de la tétée (prolactine pour la synthèse du lait, ocytocine pour son éjection) et valeur nutritionnelle et immunitaire du colostrum et du lait maternel.",
+  "accroche": "Bien que les glandes mammaires se préparent dès le début de la grossesse, la production abondante de lait ne démarre qu’après la naissance. Ensuite, chaque tétée du nourrisson agit comme un véritable interrupteur neuro-hormonal qui commande à la fois la fabrication du lait suivant et son éjection immédiate.",
   "duree_heures": 3,
   "objectifs_pedagogiques": [
-    "Distinguer les rôles complémentaires de la prolactine et de l'ocytocine",
-    "Expliquer pourquoi la montée laiteuse survient après l'accouchement suite à la levée d'inhibition placentaire",
-    "Souligner les avantages nutritionnels et immunitaires du colostrum et du lait maternel"
+    "Expliquer la préparation anatomique de la glande mammaire pendant la grossesse et pourquoi la sécrétion lactée reste inhibée avant l’accouchement.",
+    "Expliquer le déclenchement de la montée laiteuse (48 à 72 h après la délivrance) par levée d’inhibition des stéroïdes placentaires.",
+    "Distinguer les rôles complémentaires de la prolactine (synthèse du lait) et de l’ocytocine (éjection du lait) dans le double réflexe neuro-hormonal de la tétée.",
+    "Argumenter les avantages nutritionnels, immunitaires et de santé publique du colostrum et de l’allaitement maternel exclusif jusqu’à 6 mois."
   ],
   "prerequis": [
-    "Anatomie et physiologie de l'appareil reproducteur femelle",
-    "Notions de régulation neuro-hormonale et d'axe hypothalamo-hypophysaire",
-    "Hormones stéroïdes ovariennes et placentaires"
+    "Relais placentaire et expulsion du placenta lors de la délivrance (Leçon 24).",
+    "Organisation du complexe hypothalamo-hypophysaire (antéhypophyse et posthypophyse) et notion de réflexe."
+  ],
+  "introduction": [
+    "La **lactation** est la fonction physiologique propre aux Mammifères qui assure la production et la sécrétion du lait par les **glandes mammaires** pour nourrir le nouveau-né. Elle se déroule en trois étapes successives : la préparation de la glande pendant la grossesse (**mammogenèse**), le déclenchement de la production après la naissance (**montée laiteuse** ou lactogenèse), puis le maintien de la sécrétion tant que l’enfant tète (**entretien de la lactation**).",
+    "Ce processus illustre une remarquable coopération entre le système nerveux et le système endocrinien : les stimuli mécaniques exercés par le nourrisson sur le mamelon activent simultanément deux voies hypothalamo-hypophysaires distinctes, mobilisant la **prolactine** et l’**ocytocine**."
+  ],
+  "problematique": "Pourquoi la montée laiteuse ne survient-elle qu’après l’accouchement, et comment la tétée entretient-elle à la fois la synthèse et l’éjection du lait maternel ?",
+  "schemas": [
+    {
+      "id": "svt-25-reflexe-lactation",
+      "titre": "Le double réflexe neuro-hormonal de la tétée (prolactine et ocytocine)",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 760 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Double réflexe neuro-hormonal de la tétée\">\n  <rect width=\"760\" height=\"330\" fill=\"#ffffff\"/>\n  <text x=\"380\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e3a5f\">Le double réflexe neuro-hormonal déclenché par la tétée</text>\n\n  <!-- Left: Stimulation mamelon -->\n  <rect x=\"20\" y=\"130\" width=\"160\" height=\"72\" rx=\"10\" fill=\"#fef3c7\" stroke=\"#d97706\" stroke-width=\"1.8\"/>\n  <circle cx=\"38\" cy=\"150\" r=\"10\" fill=\"#d97706\"/><text x=\"38\" y=\"154\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#fff\">1</text>\n  <text x=\"108\" y=\"154\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#92400e\">Tétée</text>\n  <text x=\"100\" y=\"172\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#475569\">Stimulation des</text>\n  <text x=\"100\" y=\"186\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#475569\">mécanorécepteurs</text>\n\n  <!-- Nerve pathway to Hypothalamus -->\n  <path d=\"M180 156 Q225 110 280 90\" fill=\"none\" stroke=\"#1e3a5f\" stroke-width=\"2.2\" marker-end=\"url(#arr25n)\"/>\n  <circle cx=\"216\" cy=\"108\" r=\"9.5\" fill=\"#1e3a5f\"/><text x=\"216\" y=\"112\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"700\" fill=\"#fff\">2</text>\n  <text x=\"202\" y=\"92\" text-anchor=\"end\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" font-weight=\"700\" fill=\"#1e3a5f\">Voie nerveuse</text>\n  <text x=\"202\" y=\"104\" text-anchor=\"end\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"8.5\" fill=\"#475569\">(afférences sensitives)</text>\n\n  <!-- Hypothalamus -->\n  <rect x=\"284\" y=\"54\" width=\"192\" height=\"48\" rx=\"10\" fill=\"#eff6ff\" stroke=\"#1d4ed8\" stroke-width=\"1.8\"/>\n  <circle cx=\"304\" cy=\"78\" r=\"10\" fill=\"#1d4ed8\"/><text x=\"304\" y=\"82\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#fff\">3</text>\n  <text x=\"392\" y=\"82\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"11.5\" font-weight=\"700\" fill=\"#1e3a5f\">Hypothalamus</text>\n\n  <!-- Split to Antehypophyse (top right) and Posthypophyse (bottom right) -->\n  <path d=\"M476 68 L536 68\" stroke=\"#0f766e\" stroke-width=\"2\" marker-end=\"url(#arr25g)\"/>\n  <text x=\"506\" y=\"60\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"8.5\" font-weight=\"700\" fill=\"#0f766e\">Levée frein</text>\n\n  <path d=\"M440 102 L536 186\" stroke=\"#b91c1c\" stroke-width=\"2\" marker-end=\"url(#arr25r)\"/>\n  <text x=\"466\" y=\"160\" text-anchor=\"end\" font-family=\"system-ui,sans-serif\" font-size=\"8.5\" font-weight=\"700\" fill=\"#b91c1c\">Influx nerveux</text>\n\n  <!-- Antehypophyse -->\n  <rect x=\"542\" y=\"42\" width=\"198\" height=\"54\" rx=\"10\" fill=\"#f0fdf4\" stroke=\"#0f766e\" stroke-width=\"1.8\"/>\n  <circle cx=\"562\" cy=\"69\" r=\"10\" fill=\"#0f766e\"/><text x=\"562\" y=\"73\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#fff\">4</text>\n  <text x=\"650\" y=\"65\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#0f766e\">Antéhypophyse</text>\n  <text x=\"650\" y=\"82\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#115e59\">→ PROLACTINE</text>\n\n  <!-- Posthypophyse -->\n  <rect x=\"542\" y=\"166\" width=\"198\" height=\"54\" rx=\"10\" fill=\"#fef2f2\" stroke=\"#b91c1c\" stroke-width=\"1.8\"/>\n  <circle cx=\"562\" cy=\"193\" r=\"10\" fill=\"#b91c1c\"/><text x=\"562\" y=\"197\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#fff\">5</text>\n  <text x=\"650\" y=\"189\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#991b1b\">Posthypophyse</text>\n  <text x=\"650\" y=\"206\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#b91c1c\">→ OCYTOCINE</text>\n\n  <!-- Target 1: Acini secretion -->\n  <path d=\"M641 96 L641 124 L375 124 L375 234\" fill=\"none\" stroke=\"#0f766e\" stroke-width=\"2\" marker-end=\"url(#arr25g)\"/>\n  <rect x=\"240\" y=\"240\" width=\"235\" height=\"66\" rx=\"10\" fill=\"#ecfdf5\" stroke=\"#0f766e\" stroke-width=\"1.6\"/>\n  <circle cx=\"260\" cy=\"262\" r=\"10\" fill=\"#0f766e\"/><text x=\"260\" y=\"266\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#fff\">6</text>\n  <text x=\"366\" y=\"263\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#0f766e\">Cellules sécrétrices des acini</text>\n  <text x=\"366\" y=\"280\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#334155\">SYNTHÈSE du lait</text>\n  <text x=\"366\" y=\"294\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"8.5\" fill=\"#64748b\">(prépare la tétée suivante)</text>\n\n  <!-- Target 2: Myoepithelial ejection -->\n  <path d=\"M641 220 L641 234\" fill=\"none\" stroke=\"#b91c1c\" stroke-width=\"2\" marker-end=\"url(#arr25r)\"/>\n  <rect x=\"505\" y=\"240\" width=\"235\" height=\"66\" rx=\"10\" fill=\"#fff1f2\" stroke=\"#b91c1c\" stroke-width=\"1.6\"/>\n  <circle cx=\"525\" cy=\"262\" r=\"10\" fill=\"#b91c1c\"/><text x=\"525\" y=\"266\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#fff\">7</text>\n  <text x=\"632\" y=\"263\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#991b1b\">Cellules myoépithéliales</text>\n  <text x=\"632\" y=\"280\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#334155\">Contraction → ÉJECTION du lait</text>\n  <text x=\"632\" y=\"294\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"8.5\" fill=\"#64748b\">(disponible immédiatement)</text>\n\n  <!-- Return arrow to mamelon -->\n  <path d=\"M240 274 L100 274 L100 208\" fill=\"none\" stroke=\"#ca8a04\" stroke-width=\"1.8\" stroke-dasharray=\"5 3\" marker-end=\"url(#arr25o)\"/>\n  <text x=\"170\" y=\"266\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"9\" font-weight=\"700\" fill=\"#92400e\">Lait vers le mamelon</text>\n\n  <defs>\n    <marker id=\"arr25n\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#1e3a5f\"/></marker>\n    <marker id=\"arr25g\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#0f766e\"/></marker>\n    <marker id=\"arr25r\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#b91c1c\"/></marker>\n    <marker id=\"arr25o\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#ca8a04\"/></marker>\n  </defs>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Stimulation mécanique des récepteurs sensitifs du mamelon lors de la tétée"
+        },
+        {
+          "num": 2,
+          "label": "Voie nerveuse afférente (nerfs sensitifs → moelle épinière → hypothalamus)"
+        },
+        {
+          "num": 3,
+          "label": "Hypothalamus (centre intégrateur du double réflexe neuro-hormonal)"
+        },
+        {
+          "num": 4,
+          "label": "Antéhypophyse libérant la prolactine dans le sang"
+        },
+        {
+          "num": 5,
+          "label": "Posthypophyse libérant l’ocytocine dans le sang"
+        },
+        {
+          "num": 6,
+          "label": "Cellules sécrétrices des acini (synthèse des constituants du lait sous prolactine)"
+        },
+        {
+          "num": 7,
+          "label": "Cellules myoépithéliales contractiles (éjection du lait dans les canaux galactophores sous ocytocine)"
+        }
+      ]
+    }
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Pourquoi la sécrétion abondante de lait ne démarre-t-elle qu’après l’accouchement ?",
+      "options": [
+        "Parce que la prolactine n’existe pas pendant la grossesse",
+        "Parce que l’expulsion du placenta fait chuter les œstrogènes et la progestérone qui inhibaient l’action de la prolactine",
+        "Parce que les glandes mammaires se forment après la naissance",
+        "Parce que l’ocytocine bloque la fabrication du lait"
+      ],
+      "correctIndex": 1,
+      "explanation": "Pendant la grossesse, les taux très élevés d’œstrogènes et de progestérone placentaires empêchent la prolactine d’activer la sécrétion lactée."
+    },
+    {
+      "question": "Quelle hormone stimule la synthèse (fabrication) du lait par les cellules des acini ?",
+      "options": [
+        "L’ocytocine",
+        "La prolactine",
+        "La LH",
+        "La testostérone"
+      ],
+      "correctIndex": 1,
+      "explanation": "La prolactine (antéhypophyse) commande la synthèse du lait ; l’ocytocine (posthypophyse) commande son éjection."
+    },
+    {
+      "question": "Comment appelle-t-on le premier lait jaunâtre, très riche en anticorps, produit les 2 à 3 premiers jours ?",
+      "options": [
+        "Le sérum",
+        "Le colostrum",
+        "Le plasma",
+        "La caséine"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le colostrum est un concentré d’anticorps (IgA), de protéines et de facteurs immunitaires protégeant le nouveau-né."
+    }
   ],
   "sections": [
     {
-      "titre": "1. Structure de la glande mammaire et préparation hormonale au cours de la gestation",
-      "explication_complete": [
-        "La glande mammaire est une glande sudoripare modifiée, tubulo-alvéolaire, dont le développement subit des modifications majeures au cours de la vie de la femme, et plus particulièrement pendant la grossesse.",
-        "Durant la vie foetale et l'enfance, la glande mammaire reste rudimentaire. À la puberté, sous l'action combinée des estrogènes et de la progestérone, les canaux galactophores se ramifient et les bourgeons conjonctivo-adipeux se développent.",
-        "Cependant, c'est au cours de la gestation que la glande mammaire acquiert sa pleine maturité fonctionnelle. Les estrogènes stimulent la prolifération des canaux galactophores, tandis que la progestérone induit le développement des acini glandulaires (les unités sécrétrices) à l'extrémité des canaux.",
-        "Bien que les taux sanguins de prolactine, hormone hypophysaire lactogène, augmentent considérablement tout au long de la grossesse (atteignant des valeurs dix fois supérieures à la normale), la lactation ne s'établit pas pendant cette période. Cette inhibition est due à l'action antagoniste des hormones placentaires massives : les estrogènes et la progestérone sécrétés par le placenta bloquent l'action de la prolactine au niveau des récepteurs des cellules alvéolaires mammaires."
-      ],
-      "encadres": [
+      "chiffre": "I",
+      "titre": "Préparation de la glande mammaire et déclenchement de la montée laiteuse",
+      "chapeau": "La glande mammaire se construit durant toute la grossesse mais reste « verrouillée » sur le plan sécrétoire jusqu’à la délivrance.",
+      "sous_sections": [
         {
-          "type": "REGLE",
-          "titre": "Inhibition placentaire de la lactation",
-          "contenu": "Pendant toute la durée de la grossesse, les fortes concentrations d'estrogènes et de progestérone d'origine placentaire exercent un effet inhibiteur direct sur la synthèse du lait en bloquant l'expression des récepteurs à la prolactine et l'activation des gènes des protéines du lait."
+          "lettre": "A",
+          "titre": "Développement de la glande mammaire pendant la grossesse",
+          "paragraphes": [
+            "Chaque sein renferme une **glande mammaire** organisée en lobes divisés en lobules contenant des milliers de petits sacs sécréteurs, les **acini** (ou alvéoles), entourés de **cellules myoépithéliales** contractiles et reliés au mamelon par des **canaux galactophores**.",
+            "Pendant la grossesse, les **œstrogènes** placentaires stimulent la ramification des canaux galactophores, tandis que la **progestérone** provoque le développement massif des acini. Bien que la **prolactine** hypophysaire augmente déjà durant la grossesse, la production de lait reste bloquée par les taux très élevés de stéroïdes placentaires (œstrogènes et progestérone)."
+          ]
         },
         {
-          "type": "ATTENTION",
-          "titre": "Confusion fréquente sur la prolactine",
-          "contenu": "Il ne faut pas confondre la présence de prolactine dans le sang et son action effectrice. La prolactine est sécrétée en grande quantité dès le premier trimestre de la grossesse, mais son action lactogène est strictement réprimée par le placenta jusqu'à son expulsion."
+          "lettre": "B",
+          "titre": "La montée laiteuse après la délivrance",
+          "paragraphes": [
+            "L’expulsion du placenta lors de la **délivrance** entraîne en quelques heures une **chute brutale des taux sanguins d’œstrogènes et de progestérone**. Cette levée d’inhibition libère l’action de la **prolactine** sur les cellules des acini : 48 à 72 heures après l’accouchement survient la **montée laiteuse**, qui remplace le colostrum par un lait abondant."
+          ]
         }
       ],
-      "formules": [
-        "\\text{Concentration de prolactine} \\uparrow \\text{ pendant la grossesse mais action inhibée par } \\text{Estrogènes/Progestérone (Placenta)}"
+      "encadres_svt": [
+        {
+          "type": "definition",
+          "titre": "LEVÉE D’INHIBITION PLACENTAIRE",
+          "contenu": "Mécanisme déclenchant la montée laiteuse : la disparition du placenta lors de la délivrance supprime l’effet inhibiteur des œstrogènes et de la progestérone sur les acini mammaires, permettant à la prolactine d’activer la synthèse du lait."
+        }
       ]
     },
     {
-      "titre": "2. Déclenchement de la lactation : la montée laiteuse post-partum",
-      "explication_complete": [
-        "L'accouchement marque une rupture physiologique majeure caractérisée par l'expulsion du placenta (délivrance). Cette expulsion entraîne une chute brutale et drastique des taux sanguins d'estrogènes et de progestérone maternels.",
-        "Cette levée soudaine de l'inhibition hormonale placentaire permet à la prolactine, dont la sécrétion par l'adénohypophyse reste élevée, d'exercer pleinement son action sur les cellules alvéolaires de la glande mammaire. Entre le deuxième et le quatrième jour suivant l'accouchement, on assiste à la montée laiteuse.",
-        "La sécrétion du lait (ou lactogenèse) est donc un processus endocrinien continu dépendant de l'axe hypothalamo-hypophysaire. La prolactine stimule activement la synthèse des constituants du lait : le lactose (glucide), la caséine et les lactalbumines (protéines), ainsi que les lipides spécifiques.",
-        "Pour que cette production se maintienne et ne s'interrompe pas, elle nécessite un entretien permanent assuré par la stimulation mécanique de la tétée ou de l'expression manuelle."
+      "chiffre": "II",
+      "titre": "Entretien de la lactation : le double réflexe neuro-hormonal de la tétée",
+      "chapeau": "Une fois amorcée, la production de lait ne se maintient que si le nourrisson tète régulièrement : chaque tétée met en jeu deux réflexes neuro-hormonaux complémentaires.",
+      "schema_ids": [
+        "svt-25-reflexe-lactation"
       ],
-      "encadres": [
+      "sous_sections": [
         {
-          "type": "METHODE",
-          "titre": "Analyse d'une chronologie hormonale en post-partum",
-          "contenu": "Face à un exercice étudiant les variations hormonales, identifier d'abord l'événement clé : la délivrance (expulsion du placenta). Noter ensuite la chute conjointe de la progestérone et des estrogènes, puis corréler cette chute avec l'augmentation de la production de lait stimulée par la prolactine libre."
+          "lettre": "A",
+          "titre": "Réflexe de synthèse du lait (voie de la prolactine)",
+          "paragraphes": [
+            "La succion du mamelon excite des mécanorécepteurs cutanés qui envoient des influx nerveux sensitifs vers l’**hypothalamus**. Celui-ci lève son frein (dopamine) sur l’**antéhypophyse**, qui libère un pic de **prolactine** dans le sang.",
+            "La prolactine agit sur les **cellules sécrétrices des acini** et stimule la **synthèse du lait** (eau, lactose, lipides, caséine) pour la tétée suivante. Plus le bébé tète fréquemment, plus la production s’adapte à ses besoins (loi de l’offre et de la demande). À l’inverse, l’arrêt des tétées (sevrage) fait chuter la prolactine et tarit la lactation."
+          ]
         },
         {
-          "type": "EXEMPLE_RESOLU",
-          "titre": "Cas clinique de la montée laiteuse",
-          "contenu": "Une accouchée présente une absence de montée laiteuse à J+4. Les examens dosent des taux normaux de prolactine mais révèlent la rétention d'un fragment placentaire. Expliquer le phénomène. Correction : Le fragment placentaire résiduel continue de sécréter des estrogènes et de la progestérone, maintenant l'inhibition au niveau des récepteurs mammaires. L'ablation du résidu lève l'obstacle et déclenche la lactation."
+          "lettre": "B",
+          "titre": "Réflexe d’éjection du lait (voie de l’ocytocine)",
+          "paragraphes": [
+            "Simultanément, les influx nerveux venus du mamelon stimulent les neurones hypothalamiques reliés à la **posthypophyse**, qui libère de l’**ocytocine** dans le sang.",
+            "L’ocytocine provoque la contraction des **cellules myoépithéliales** entourant les acini, chassant le lait déjà fabriqué dans les canaux galactophores vers le mamelon : c’est le **réflexe d’éjection**. Ce réflexe peut être conditionné (les pleurs du bébé suffisent parfois à déclencher l’éjection) mais aussi bloqué temporairement par le stress ou la fatigue."
+          ]
         }
       ],
-      "formules": [
-        "\\text{Délivrance} \\implies [E_2] \\downarrow \\text{ et } [P] \\downarrow \\implies \\text{Levée d'inhibition} \\implies \\text{Action de la prolactine} \\implies \\text{Montée laiteuse}"
+      "encadres_svt": [
+        {
+          "type": "synthese",
+          "titre": "NE PAS CONFONDRE PROLACTINE ET OCYTOCINE",
+          "contenu": "**Prolactine** (antéhypophyse) → cellules sécrétrices des acini → **SYNTHÈSE** du lait (pour la tétée suivante). **Ocytocine** (posthypophyse) → cellules myoépithéliales → **ÉJECTION** immédiate du lait (et involution de l’utérus après l’accouchement)."
+        }
       ]
     },
     {
-      "titre": "3. Entretien de la lactation et réflexe neuro-hormonal de la tétée",
-      "explication_complete": [
-        "Une fois la lactation déclenchée, sa pérennité dépend d'un mécanisme neuro-endocrinien complexe appelé le réflexe de la tétée. Chaque succion du nouveau-né sur le mamelon constitue un stimulus sensoriel puissant.",
-        "Des mécanorécepteurs tactiles situés au niveau du mamelon et de l'aréole captent cette information. L'influx nerveux afférent est conduit par les nerfs somatiques intercostaux jusqu'à la moelle épinière, puis relayé vers le tronc cérébral et l'hypothalamus.",
-        "Au niveau de l'hypothalamus, cette stimulation provoque deux réponses majeures : d'une part, l'inhibition du PIF (Prolactin Inhibiting Factor ou dopamine), ce qui entraîne une libération massive de prolactine par l'adénohypophyse pour assurer la synthèse du lait de la tétée suivante ; d'autre part, la stimulation des neurones paraventriculaires et supra-optiques sécréteurs d'ocytocine.",
-        "L'ocytocine, stockée et libérée par la neurohypophyse (post-hypophyse) dans la circulation sanguine générale, atteint la glande mammaire où elle provoque la contraction des cellules myoépithéliales qui entourent les alvéoles et les canaux galactophores. Ce phénomène, appelé réflexe d'éjection du lait ou réflexe d'excrétion, permet l'expulsion du lait vers les sinus lactifères et le mamelon, le rendant accessible au nourrisson."
-      ],
-      "encadres": [
+      "chiffre": "III",
+      "titre": "Intérêt nutritionnel, immunitaire et de santé publique du lait maternel",
+      "chapeau": "Le lait humain évolue en composition au fil des jours et même au cours d’une même tétée pour répondre exactement aux besoins du nourrisson.",
+      "sous_sections": [
         {
-          "type": "REGLE",
-          "titre": "Dualité hormonale de la lactation",
-          "contenu": "La prolactine (adénohypophyse) est responsable de la SYNTHÈSE du lait (lactogenèse), tandis que l'ocytocine (neurohypophyse) est responsable de l'ÉJECTION du lait (contraction myoépithéliale)."
+          "lettre": "A",
+          "titre": "Du colostrum au lait mature : un aliment vivant et complet",
+          "paragraphes": [
+            "- **Le colostrum** (jours 1 à 3) : liquide jaunâtre épais, très riche en **anticorps (IgA sécrétoires)**, en leucocytes, en protéines et en vitamine A. Il constitue le « premier vaccin » naturel du nouveau-né et tapisse sa muqueuse intestinale contre les infections.",
+            "- **Le lait mature** (à partir de 2 semaines) : composé d’environ 87 % d’eau, de lactose, de lipides riches en acides gras essentiels (indispensables à la myélinisation du cerveau), de protéines parfaitement digestes, de vitamines et de sels minéraux. Il est stérile, toujours à 37 °C et gratuit."
+          ]
         },
         {
-          "type": "ATTENTION",
-          "titre": "Facteurs psychologiques et ocytocine",
-          "contenu": "Le réflexe d'éjection du lait est sous la dépendance directe du système nerveux central. Le stress, l'anxiété ou la fatigue peuvent inhiber la sécrétion d'ocytocine par libération d'adrénaline (vasoconstriction et blocage de la contraction myoépithéliale), entraînant une difficulté d'éjection du lait malgré une production normale."
+          "lettre": "B",
+          "titre": "Effet contraceptif relatif (MAMA) et précautions",
+          "paragraphes": [
+            "L’allaitement maternel exclusif et fréquent (jour et nuit) maintient un taux élevé de prolactine qui freine la sécrétion pulsatile de GnRH et retarde le retour de l’ovulation (**aménorrhée de lactation** ou méthode MAMA, efficace surtout durant les 6 premiers mois si les règles ne sont pas revenues).",
+            "En revanche, certains médicaments, l’alcool et certains virus (dont le **VIH**) peuvent passer dans le lait maternel : en cas de séropositivité maternelle au VIH, un suivi médical strict sous trithérapie antirétrovirale permet aujourd’hui de réduire à moins de 1 % le risque de transmission mère-enfant."
+          ]
         }
       ],
-      "formules": [
-        "\\text{Succion} \\xrightarrow{\text{Voie nerveuse}} \\text{Hypothalamus} \\begin{cases} \\text{Ado-hypophyse} \\to \\text{Prolactine} \\to \\text{Synthèse} \\\\ \\text{Neuro-hypophyse} \\to \\text{Ocytocine} \\to \\text{Éjection} \\end{cases}"
+      "encadres_svt": [
+        {
+          "type": "attention",
+          "titre": "RECOMMANDATION OMS & MINISTÈRE DE LA SANTÉ DU SÉNÉGAL",
+          "contenu": "L’OMS et le Ministère de la Santé du Sénégal recommandent la mise au sein dès la première heure après la naissance (pour le colostrum) et l’**allaitement maternel exclusif** (sans eau ni tisane) jusqu’à l’âge de **6 mois**, puis la poursuite avec alimentation complémentaire jusqu’à 2 ans. Cela réduit drastiquement la mortalité infantile liée aux diarrhées et aux infections respiratoires."
+        }
       ]
+    }
+  ],
+  "conclusion": "La lactation prolonge naturellement la gestation : préparée par les hormones placentaires, déclenchée par leur chute après la délivrance, puis entretenue par le double réflexe neuro-hormonal prolactine/ocytocine lors de chaque tétée, elle offre au nouveau-né une nutrition et une protection immunitaire inégalées. La maîtrise des mécanismes hormonaux de la reproduction permet également de comprendre les méthodes de contraception (Leçon 26).",
+  "vocabulaire": [
+    {
+      "mot": "Acinus (pl. acini)",
+      "sens": "Petite cavité sécrétrice de la glande mammaire où les cellules fabriquent le lait."
     },
     {
-      "titre": "4. Composition biologique, avantages nutritionnels et immunitaires du lait maternel",
-      "explication_complete": [
-        "Le premier lait sécrété par la mère, du dernier trimestre de la grossesse aux premiers jours post-partum, est le colostrum. Plus épais, de couleur jaunâtre, il est extrêmement riche en protéines, en sels minéraux et surtout en anticorps protecteurs (notamment les immunoglobulines sécrétoires $\\text{IgA}$).",
-        "Après quelques jours, le colostrum se transforme en lait de transition, puis en lait mature. Le lait maternel est un aliment vivant et parfaitement adapté aux besoins nutritionnels du nourrisson : il contient du lactose pour le développement du système nerveux, des lipides complexes (acides gras essentiels), et des protéines hautement digestibles.",
-        "Sur le plan immunologique, le lait maternel confère une immunité passive essentielle au nouveau-né dont le système immunitaire est immature. Les $\\text{IgA}$ secrétées tapissent la muqueuse intestinale et empêchent la fixation des agents pathogènes.",
-        "De plus, il contient des facteurs de croissance, des lysozymes bactéricides et des leucocytes maternels vivants qui protègent l'enfant contre les infections gastro-intestinales et respiratoires, particulièrement fréquentes dans les contextes tropicaux."
-      ],
-      "encadres": [
-        {
-          "type": "EXEMPLE_RESOLU",
-          "titre": "Analyse comparative du colostrum et du lait mature",
-          "contenu": "Enondu : Expliquer pourquoi le colostrum est indispensable dès la naissance malgré son faible volume. Correction : Le colostrum présente une concentration très élevée en immunoglobulines $\\text{IgA}$ et en protéines par rapport au lait mature. Son faible volume correspond à la capacité gastrique restreinte du nouveau-né (environ 5 à 7 mL par repas à J1), tout en lui assurant un premier bouclier immunitaire décisif contre les germes de l'environnement."
-        }
-      ],
-      "formules": [
-        "\\text{Colostrum} \\implies \\text{Riche en } \\text{IgA} + \\text{Protéines} + \\text{Facteurs immunitaires}"
-      ]
+      "mot": "Cellules myoépithéliales",
+      "sens": "Cellules contractiles entourant les acini, sensibles à l’ocytocine, qui assurent l’éjection du lait."
+    },
+    {
+      "mot": "Prolactine",
+      "sens": "Hormone de l’antéhypophyse qui stimule la synthèse du lait par les cellules des acini."
+    },
+    {
+      "mot": "Montée laiteuse",
+      "sens": "Déclenchement abondant de la sécrétion lactée 48 à 72 h après la délivrance."
+    },
+    {
+      "mot": "Colostrum",
+      "sens": "Premier lait jaunâtre sécrété les 2 à 3 premiers jours, très riche en anticorps IgA et en protéines."
+    },
+    {
+      "mot": "Canaux galactophores",
+      "sens": "Conduits acheminant le lait depuis les acini jusqu’au mamelon."
     }
   ],
   "exercices": [
     {
       "numero": 1,
-      "type": "Application",
-      "titre": "Rôles respectifs de la prolactine et de l'ocytocine",
-      "enonce": "Au cours d'une consultation prénatale et postnatale à l'hopital regional de Saint-Louis, une sage-femme explique à une jeune mère les mécanismes hormonaux régissant l'allaitement. Attribuez à chacune des hormones suivantes (Prolactine et Ocytocine) son origine glandulaire précise, sa cible anatomique et son effet physiologique principal sous forme de tableau ou de texte structuré.",
-      "corrige_etapes": [
-        "1. Identifier la Prolactine : Origine : adénohypophyse (antéhypophyse). Cible : cellules alvéolaires de la glande mammaire. Effet : stimulation de la synthèse du lait (lactogenèse).",
-        "2. Identifier l'Ocytocine : Origine : neurohypophyse (synthétisée par l'hypothalamus et stockée/libérée par la post-hypophyse). Cible : cellules myoépithéliales entourant les alvéoles mammaires. Effet : contraction de ces cellules provoquant l'éjection du lait."
-      ],
+      "niveau": "Application",
+      "titre": "Distinguer prolactine et ocytocine",
+      "enonce": "Complétez la comparaison entre la prolactine et l’ocytocine selon 4 critères : glande sécrétrice, nature du stimulus déclencheur, cellules cibles dans le sein, effet physiologique.",
+      "corrige": "- **Prolactine** : antéhypophyse ; stimulation mécanique du mamelon (tétée) ; cellules sécrétrices des acini ; **synthèse du lait**.\n- **Ocytocine** : posthypophyse ; stimulation du mamelon (ou réflexe conditionné : pleurs du bébé) ; cellules myoépithéliales ; contraction et **éjection du lait**.",
       "necessite_schema": false
     },
     {
       "numero": 2,
-      "type": "Approfondissement",
-      "titre": "Exploitation d'une courbe de concentration hormonale en fin de grossesse et post-partum",
-      "enonce": "Le document ci-joint représente l'évolution des taux plasmatiques d'estrogènes, de progestérone et de prolactine chez une femme du 7e mois de grossesse jusqu'à 10 jours après l'accouchement à Dakar. 1. Analysez l'évolution de la prolactine pendant la grossesse alors que le lait n'est pas encore sécrété. 2. Expliquez la modification observée au moment de la délivrance et son impact direct sur la montée laiteuse.",
-      "corrige_etapes": [
-        "1. Analyse de la prolactine pendant la gestation : Sa concentration sanguine augmente régulièrement et atteint des valeurs élevées. Cependant, la sécrétion lactée est inhibée par la présence simultanée de fortes concentrations d'estrogènes et de progestérone sécrétées par le placenta.",
-        "2. Impact de la délivrance : L'expulsion du placenta provoque une chute brutale et simultanée des taux d'estrogènes et de progestérone. Cette levée d'inhibition permet à la prolactine d'agir sur les cellules glandulaires, déclenchant la montée laiteuse entre J2 et J4."
-      ],
-      "necessite_schema": true,
-      "description_schema": "Graphique comportant un axe des abscisses représentant le temps en semaines (de la 28e semaine à J+10) et un axe des ordonnées représentant les concentrations hormonales arbitraires. On observe des courbes d'estrogènes et progestérone chutant verticalement à l'accouchement (semaine 39), tandis que la courbe de prolactine reste élevée."
+      "niveau": "Application",
+      "titre": "Pourquoi la montée laiteuse est-elle retardée si des débris placentaires persistent ?",
+      "enonce": "Lors d’une rétention partielle de placenta après l’accouchement, la sage-femme observe que la montée laiteuse tarde à apparaître. Expliquez ce phénomène physiologique.",
+      "corrige": "Les fragments de placenta restés dans l’utérus continuent de sécréter de la **progestérone** et des **œstrogènes**. Ces hormones maintiennent l’inhibition sur les acini mammaires et empêchent la **prolactine** de déclencher la montée laiteuse tant que le placenta n’est pas totalement évacué.",
+      "necessite_schema": false
     },
     {
       "numero": 3,
-      "type": "Sujet_Examen",
-      "titre": "Étude expérimentale du réflexe neuro-hormonal de la tétée chez le mammifère",
-      "enonce": "Afin de comprendre le déterminisme de l'éjection du lait, on réalise des expériences sur des rates allaitantes. Expérience 1 : Si l'on sectionne les nerfs sensitifs innervant le mamelon, la lactation s'arrête rapidement et le lait stagne dans les canaux malgré une hypophyse fonctionnelle. Expérience 2 : Chez une rate dont les connexions nerveuses sont sectionnées, l'injection intraveineuse d'un extrait de neurohypophyse provoque immédiatement l'écoulement du lait. Interprétez ces expériences pour valider la nature neuro-hormonale de l'entretien de la lactation.",
-      "corrige_etapes": [
-        "1. Interprétation de l'Expérience 1 : La section des nerfs sensitifs empêche la transmission de l'influx nerveux né de la succion vers le système nerveux central. L'absence de signal entraîne l'arrêt de la libération d'ocytocine, prouvant que la voie afférente du réflexe d'éjection est de nature nerveuse.",
-        "2. Interprétation de l'Expérience 2 : L'injection d'extraits post-hypophysaires (contenant de l'ocytocine) rétablit l'écoulement du lait en l'absence de système nerveux intact. Cela prouve que l'efférence est hormonale (transport par le sang de la neurohypophyse vers la glande mammaire).",
-        "3. Conclusion générale : L'entretien de l'éjection du lait met en jeu un arc réflexe neuro-hormonal (réfèrence sensitive, centre hypothalamo-hypophysaire, voie sanguine hormonale et effet effecteur myoépithélial)."
-      ],
+      "niveau": "Approfondissement",
+      "titre": "Interprétation d’expériences de section nerveuse et d’injection",
+      "enonce": "Chez une lapine allaitante, on réalise les expériences suivantes :\n- Expérience A : section des nerfs sensitifs du mamelon → la tétée n’entraîne plus ni synthèse ni éjection de lait.\n- Expérience B : sur la même lapine, injection intraveineuse d’ocytocine → le lait s’écoule immédiatement au mamelon.\nExpliquez ces deux résultats.",
+      "corrige": "- **Expérience A** : la section des nerfs sensitifs interrompt la **voie nerveuse afférente** du double réflexe neuro-hormonal ; l’hypothalamus n’est plus informé de la tétée et ne commande plus ni la prolactine ni l’ocytocine.\n- **Expérience B** : l’ocytocine injectée agit directement par voie sanguine sur les **cellules myoépithéliales** des acini (voie efférente hormonale intacte), provoquant l’éjection immédiate du lait déjà présent.",
       "necessite_schema": false
     },
     {
       "numero": 4,
-      "type": "Application",
-      "titre": "Avantages comparés et composition du colostrum",
-      "enonce": "Dans le cadre d'une campagne de sensibilisation nutritionnelle menée à Thiès, un médecin pédiatre insiste sur l'importance capitale de donner le colostrum au nouveau-né dès la première heure de vie et de proscrire l'eau ou les tisanes. Justifiez scientifiquement cette recommandation en vous basant sur la composition spécifique du colostrum et les risques liés à l'alimentation précoce par d'autres liquides.",
-      "corrige_etapes": [
-        "1. Rôle du colostrum : Très riche en immunoglobulines A ($\\text{IgA}$), il offre une protection immunitaire passive indispensable contre les infections intestinales et respiratoires.",
-        "2. Adaptation digestive : Sa richesse en protéines et sa faible teneur en graisses correspondent exactement aux capacités enzymatiques et au petit volume de l'estomac du nouveau-né.",
-        "3. Danger des autres liquides : Donner de l'eau ou des tisanes sature l'estomac du bébé, réduit sa motivation à téter (diminuant ainsi la stimulation nécessaire à l'entretien de la prolactine et de l'ocytocine) et introduit des risques de contamination microbienne (gastro-entérites)."
-      ],
+      "niveau": "Approfondissement",
+      "titre": "Contractions utérines pendant la tétée (« tranchées »)",
+      "enonce": "Dans les jours suivant l’accouchement, de nombreuses mères ressentent de légères contractions utérines au moment où leur bébé tète. Expliquez l’origine hormonale de ce phénomène et son utilité.",
+      "corrige": "La tétée déclenche la libération d’**ocytocine** par la posthypophyse. Outre son action sur les cellules myoépithéliales du sein, l’ocytocine agit sur le **myomètre utérin**, provoquant des contractions qui accélèrent le retour de l’utérus à sa taille normale (**involution utérine**) et limitent les saignements post-partum.",
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "niveau": "Sujet_Examen",
+      "titre": "Type BAC S2 — Double régulation de la lactation",
+      "enonce": "On mesure chez une femme allaitante les taux plasmatiques de prolactine et d’ocytocine avant, pendant et après une tétée de 20 minutes :\n- L’ocytocine augmente dès les premières secondes (parfois même lorsque le bébé pleure avant la mise au sein) et provoque un écoulement rapide du lait.\n- La prolactine atteint un pic 30 à 45 minutes après le début de la tétée.\n1. Quelle est la nature (nerveuse, hormonale ou neuro-hormonale) de ces deux réflexes ? Justifiez.\n2. Pourquoi le pic de prolactine est-il plus tardif que celui d’ocytocine et à quoi sert-il ?\n3. Expliquez pourquoi l’arrêt des tétées entraîne l’arrêt de la lactation.",
+      "corrige": "1. Ce sont des réflexes **neuro-hormonaux** : la voie afférente est **nerveuse** (récepteurs du mamelon → hypothalamus) et la voie efférente est **hormonale** (ocytocine et prolactine transportées par le sang).\n2. L’ocytocine agit immédiatement pour **éjecter** le lait déjà stocké, tandis que le pic plus tardif de **prolactine** stimule la **synthèse** d’une nouvelle réserve de lait dans les acini pour la tétée suivante.\n3. Sans stimulation du mamelon, la prolactine n’est plus sécrétée : la synthèse lactée cesse et les acini régressent progressivement.",
+      "necessite_schema": true
+    },
+    {
+      "numero": 6,
+      "niveau": "Sujet_Examen",
+      "titre": "Type BAC S2 — Avantages du colostrum et allaitement exclusif",
+      "enonce": "Dans certaines pratiques traditionnelles, on hésite parfois à donner le colostrum au nouveau-né ou on lui donne de l’eau dès les premiers jours.\n1. À partir de la composition du colostrum, montrez pourquoi il est indispensable de le donner dès la première heure.\n2. Donnez deux arguments scientifiques justifiant l’allaitement maternel exclusif jusqu’à 6 mois.",
+      "corrige": "1. Le **colostrum** est extrêmement riche en **anticorps IgA**, en globules blancs, en protéines et en vitamine A : il protège immédiatement le tube digestif du nouveau-né contre les microbes (véritable premier vaccin) et facilite l’expulsion du méconium.\n2. Deux arguments : (a) le lait maternel contient **87 % d’eau**, ce qui hydrate totalement le nourrisson sans risque de contamination hydrique (diarrhées) même par forte chaleur ; (b) il apporte tous les nutriments (acides gras essentiels, lactose, anticorps) dans des proportions parfaitement adaptées à la croissance cérébrale et immunitaire jusqu’à 6 mois.",
       "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "Quel est l'effet des hormones placentaires (estrogènes et progestérone) sur la lactation pendant la grossesse ?",
+      "question": "Quelles cellules de la glande mammaire fabriquent le lait ?",
       "options": [
-        "Elles stimulent directement la production de lait maternel.",
-        "Elles inhibent l'action de la prolactine sur la glande mammaire.",
-        "Elles provoquent l'éjection du colostrum avant terme.",
-        "Elles détruisent les récepteurs de l'ocytocine dans l'hypophyse."
+        "Les cellules myoépithéliales",
+        "Les cellules sécrétrices des acini",
+        "Les cellules de Leydig",
+        "Les globules rouges"
       ],
       "correctIndex": 1,
-      "explanation": "Pendant toute la gestation, les taux élevés d'estrogènes et de progestérone sécrétés par le placenta s'opposent à l'action de la prolactine, empêchant toute lactation prématurée."
+      "explanation": "Les cellules épithéliales des acini synthétisent les composants du lait."
     },
     {
-      "question": "Quel événement physiologique déclenche directement la montée laiteuse post-partum ?",
+      "question": "Quelles hormones développent la glande mammaire pendant la grossesse ?",
       "options": [
-        "La première tétée du nouveau-né",
-        "La chute brutale des taux d'estrogènes et de progestérone suite à la délivrance",
-        "L'augmentation de la sécrétion d'ocytocine par la neurohypophyse",
-        "La fermeture du canal ombilical"
+        "Œstrogènes et progestérone",
+        "Testostérone et LH",
+        "Insuline et glucagon",
+        "Adrénaline et cortisol"
+      ],
+      "correctIndex": 0,
+      "explanation": "Œstrogènes (canaux galactophores) et progestérone (acini) préparent le sein."
+    },
+    {
+      "question": "Quel événement déclenche la montée laiteuse 48 à 72 h après la naissance ?",
+      "options": [
+        "L’augmentation de la progestérone",
+        "La chute brutale des œstrogènes et de la progestérone après la délivrance",
+        "Le pic de LH",
+        "La fin de l’ocytocine"
       ],
       "correctIndex": 1,
-      "explanation": "L'expulsion du placenta (délivrance) supprime la source massive d'estrogènes et de progestérone, levant l'inhibition et permettant à la prolactine d'induire la montée laiteuse."
+      "explanation": "L’expulsion du placenta lève l’inhibition sur les acini mammaires."
     },
     {
-      "question": "Quelle glande endocrine synthétise et libère la prolactine ?",
+      "question": "Quelle glande sécrète la prolactine ?",
       "options": [
-        "La neurohypophyse",
-        "Le placenta",
-        "L'adénohypophyse (antéhypophyse)",
-        "Les ovaires"
+        "La posthypophyse",
+        "L’antéhypophyse",
+        "L’ovaire",
+        "Le placenta"
+      ],
+      "correctIndex": 1,
+      "explanation": "La prolactine est une hormone de l’hypophyse antérieure."
+    },
+    {
+      "question": "Quel est le rôle exact de la prolactine ?",
+      "options": [
+        "L’éjection du lait",
+        "La synthèse (fabrication) du lait",
+        "La contraction de l’utérus",
+        "L’ovulation"
+      ],
+      "correctIndex": 1,
+      "explanation": "La prolactine commande la synthèse du lait dans les acini."
+    },
+    {
+      "question": "Quel est le rôle exact de l’ocytocine dans la lactation ?",
+      "options": [
+        "La synthèse du lactose",
+        "La contraction des cellules myoépithéliales pour éjecter le lait",
+        "Le blocage de la prolactine",
+        "La fabrication des IgA"
+      ],
+      "correctIndex": 1,
+      "explanation": "L’ocytocine provoque l’éjection du lait dans les canaux galactophores."
+    },
+    {
+      "question": "Quelle est la nature du réflexe de la tétée ?",
+      "options": [
+        "Purement nerveux",
+        "Purement hormonal",
+        "Neuro-hormonal",
+        "Purement musculaire"
       ],
       "correctIndex": 2,
-      "explanation": "La prolactine est une hormone polypeptidique sécrétée par les cellules lactotropes de l'adénohypophyse (antéhypophyse)."
+      "explanation": "Voie afférente nerveuse (mamelon → hypothalamus) et voie efférente hormonale (prolactine et ocytocine)."
     },
     {
-      "question": "Quel est le rôle physiologique principal de l'ocytocine au cours de l'allaitement ?",
+      "question": "Qu’est-ce que le colostrum ?",
       "options": [
-        "Assurer la synthèse chimique du lactose et de la caséine",
-        "Protéger le nouveau-né contre les infections microbiennes",
-        "Provoquer la contraction des cellules myoépithéliales pour l'éjection du lait",
-        "Inhiber le réflexe de succion en cas de fatigue"
+        "Un lait artificiel",
+        "Le premier lait jaunâtre très riche en anticorps (IgA) des 2–3 premiers jours",
+        "Un médicament",
+        "Un déchet placentaire"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le colostrum offre une protection immunitaire essentielle au nouveau-né."
+    },
+    {
+      "question": "Jusqu’à quel âge l’OMS recommande-t-elle l’allaitement maternel exclusif ?",
+      "options": [
+        "1 mois",
+        "3 mois",
+        "6 mois",
+        "18 mois"
       ],
       "correctIndex": 2,
-      "explanation": "L'ocytocine stimule la contraction des cellules myoépithéliales qui entourent les alvéoles mammaires, provoquant l'éjection du lait vers les canaux galactophores."
+      "explanation": "L’allaitement exclusif (sans eau ni autre aliment) est recommandé jusqu’à 6 mois."
     },
     {
-      "question": "Comment qualifie-t-on le premier lait sécrété par la mère dans les premiers jours suivant l'accouchement ?",
+      "question": "Quel facteur peut inhiber temporairement le réflexe d’éjection du lait ?",
       "options": [
-        "Le lait de transition",
-        "Le colostrum",
-        "Le lait mature",
-        "Le sérum lacté"
+        "La succion fréquente",
+        "Le stress ou la douleur maternelle",
+        "Les pleurs du bébé",
+        "L’hydratation"
       ],
       "correctIndex": 1,
-      "explanation": "Le colostrum est le premier liquide sécrété par la glande mammaire, particulièrement riche en protéines, en anticorps et en agents immunitaires."
+      "explanation": "Le stress inhibe la libération hypothalamo-posthypophysaire d’ocytocine."
     },
     {
-      "question": "Quelle est la nature de la voie afférente dans le réflexe neuro-hormonal de la tétée ?",
+      "question": "Quel effet secondaire bénéfique a l’ocytocine libérée pendant la tétée ?",
       "options": [
-        "Une voie sanguine hormonale par la prolactine",
-        "Une voie nerveuse sensitive partant des mécanorécepteurs du mamelon",
-        "Une voie lymphatique traversant les ganglions axillaires",
-        "Une voie purement psychologique liée au regard de l'enfant"
+        "Elle favorise l’involution utérine après l’accouchement",
+        "Elle déclenche les règles",
+        "Elle augmente la glycémie",
+        "Elle empêche la croissance osseuse"
+      ],
+      "correctIndex": 0,
+      "explanation": "L’ocytocine aide l’utérus à retrouver sa taille normale et limite les hémorragies."
+    },
+    {
+      "question": "Que provoque l’arrêt prolongé des tétées (sevrage) ?",
+      "options": [
+        "Une hausse de la prolactine",
+        "La chute de la prolactine et l’arrêt de la production de lait",
+        "Une reprise du placenta",
+        "Une montée laiteuse permanente"
       ],
       "correctIndex": 1,
-      "explanation": "La succion excite les récepteurs tactiles du mamelon, générant un influx nerveux sensitif conduit par les nerfs spinaux vers la moelle et l'hypothalamus."
+      "explanation": "Sans stimulation mécanique du mamelon, la prolactine chute et la sécrétion lactée tarit."
     }
   ],
   "fiche_memo": [
-    "La glande mammaire se développe sous l'action des estrogènes (canaux) et de la progestérone (acini) au cours de la grossesse.",
-    "L'inhibition de la lactation pendant la gestation est assurée par les hormones placentaires (estrogènes et progestérone).",
-    "La délivrance (expulsion du placenta) lève l'inhibition hormonale, permettant la montée laiteuse sous l'effet de la prolactine.",
-    "La prolactine (adénohypophyse) est l'hormone de la synthèse (lactogenèse).",
-    "L'ocytocine (neurohypophyse) est l'hormone de l'éjection du lait par contraction des cellules myoépithéliales.",
-    "Le réflexe de la tétée est un arc neuro-endocrinien : stimulus tactile sensitif -> hypothalamo-hypophyse -> réponse hormonale double.",
-    "Le colostrum assure une immunité passive essentielle grâce à sa richesse en immunoglobulines A ($\\text{IgA}$)."
+    "Grossesse : œstrogènes (canaux) + progestérone (acini) développent le sein mais bloquent l’action sécrétrice de la prolactine.",
+    "Montée laiteuse (48–72 h post-partum) : expulsion du placenta → chute brutale œstrogènes/progestérone → levée d’inhibition → synthèse lactée sous prolactine.",
+    "Double réflexe neuro-hormonal de la tétée : Mamelon (nerfs) → Hypothalamus → (1) Antéhypophyse → Prolactine → Synthèse du lait (acini) ; (2) Posthypophyse → Ocytocine → Éjection du lait (cellules myoépithéliales).",
+    "Colostrum (J1–J3) riche en IgA (« premier vaccin ») ; allaitement maternel exclusif recommandé jusqu’à 6 mois."
   ],
   "lexique": [
     {
-      "terme": "Acini mammaires",
-      "definition": "Unités sécrétrices terminales de la glande mammaire responsables de la production du lait."
-    },
-    {
-      "terme": "Colostrum",
-      "definition": "Premier lait sécrété par la mère en fin de gestation et dans les premiers jours post-partum, très riche en protéines et en anticorps."
-    },
-    {
-      "terme": "Délivrance",
-      "definition": "Étape de l'accouchement correspondant à l'expulsion du placenta et des annexes embryonnaires."
-    },
-    {
-      "terme": "Cellules myoépithéliales",
-      "definition": "Cellules musculaires lisses étoilées entourant les alvéoles mammaires et dont la contraction sous l'effet de l'ocytocine permet l'éjection du lait."
+      "terme": "Mammogenèse",
+      "definition": "Développement anatomique de la glande mammaire sous l’effet des hormones de grossesse."
     },
     {
       "terme": "Lactogenèse",
-      "definition": "Ensemble des processus physiologiques conduisant à la synthèse et à la sécrétion du lait par les cellules glandulaires."
+      "definition": "Déclenchement de la sécrétion lactée (montée laiteuse) après la délivrance."
     },
     {
-      "terme": "Prolactine",
-      "definition": "Hormone hypophysaire polypeptidique qui stimule la synthèse et la sécrétion du lait maternel."
+      "terme": "Involution utérine",
+      "definition": "Retour progressif de l’utérus à sa taille initiale après l’accouchement, favorisé par l’ocytocine."
     },
     {
-      "terme": "Ocytocine",
-      "definition": "Hormone neurohypophysaire responsable de la contraction des cellules myoépithéliales mammaires et de l'éjection du lait."
+      "terme": "Aménorrhée de lactation",
+      "definition": "Absence temporaire de règles et d’ovulation liée aux taux élevés de prolactine lors d’un allaitement exclusif."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Montée laiteuse",
+      "front": "Pourquoi le lait ne coule-t-il pas abondamment avant l’accouchement ?",
+      "back": "Les taux élevés d’œstrogènes et de progestérone placentaires inhibent l’action de la prolactine sur les acini."
+    },
+    {
+      "tag": "Prolactine",
+      "front": "Origine et rôle de la prolactine ?",
+      "back": "Sécrétée par l’antéhypophyse, elle stimule la synthèse du lait par les cellules des acini."
+    },
+    {
+      "tag": "Ocytocine",
+      "front": "Origine et rôle de l’ocytocine dans la lactation ?",
+      "back": "Libérée par la posthypophyse, elle contracte les cellules myoépithéliales et provoque l’éjection du lait."
+    },
+    {
+      "tag": "Réflexe",
+      "front": "Pourquoi parle-t-on de réflexe neuro-hormonal pour la tétée ?",
+      "back": "Parce que la voie afférente est nerveuse (mamelon → hypothalamus) et la voie efférente est hormonale (prolactine et ocytocine)."
+    },
+    {
+      "tag": "Colostrum",
+      "front": "Quel est l’intérêt majeur du colostrum ?",
+      "back": "Très riche en anticorps IgA et en leucocytes, il protège le nouveau-né contre les infections dès les premiers jours."
+    },
+    {
+      "tag": "Santé publique",
+      "front": "Durée recommandée de l’allaitement maternel exclusif ?",
+      "back": "6 mois (sans eau ni autre aliment), puis poursuite avec diversification jusqu’à 2 ans."
     }
   ],
   "metadata_future": {
     "wolof_pret": false
-  },
-  "partie": "Programme officiel"
+  }
 }

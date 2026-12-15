@@ -1,270 +1,504 @@
 {
   "id": "tle-svt-27-spermaphytes",
+  "template": "svt_manuel",
   "niveau": "terminale",
   "serie": "S2",
   "matiere": "svt",
+  "partie": "Partie IV — Reproduction des Mammifères et Génétique",
   "numero_chapitre": 27,
   "titre_chapitre": "Reproduction des spermaphytes (plantes à fleurs)",
+  "resume_court": "Organisation de la fleur d’Angiosperme (pièces stériles et fertiles), formation du grain de pollen (gamétophyte mâle) dans l’anthère et du sac embryonnaire (gamétophyte femelle) dans l’ovule, pollinisation, double fécondation caractéristique (œuf principal 2n + œuf albumen 3n) et transformation de l’ovule en graine et de l’ovaire en fruit.",
+  "accroche": "De l’arachide au manguier en passant par le mil et le baobab, les plantes à fleurs (Angiospermes) dominent les paysages du Sénégal grâce à une innovation évolutive décisive : la fleur, la double fécondation et la graine protégée dans un fruit.",
   "duree_heures": 4,
   "objectifs_pedagogiques": [
-    "Annoter les pieces florales de l'angiosperme",
-    "Expliquer la formation du grain de pollen et du sac embryonnaire",
-    "Decrire la pollinisation et le phenomene de la double fecondation",
-    "Analyser le devenir de l'ovule en graine et de l'ovaire en fruit"
+    "Annoter les pièces florales d’une fleur complète d’Angiosperme (pièces stériles et pièces fertiles).",
+    "Décrire les étapes de la formation du grain de pollen (microsporogenèse) et du sac embryonnaire (macrosporogenèse).",
+    "Expliquer la pollinisation, la germination du tube pollinique et le mécanisme de la double fécondation.",
+    "Expliquer le devenir de chaque structure florale après fécondation : ovule → graine, ovaire → fruit."
   ],
   "prerequis": [
-    "Notions de mitose et de meiose",
-    "Organisation generale d'une plante cormophyte",
-    "Modes de reproduction chez les thallophytes et bryophytes"
+    "Méiose et mitose : passage de la phase diploïde (2n) à la phase haploïde (n).",
+    "Notion générale de fécondation et de gamètes."
+  ],
+  "introduction": [
+    "Les **Spermaphytes** (plantes à graines) comprennent les Gymnospermes (ovules nus) et surtout les **Angiospermes** (plantes à fleurs dont les ovules sont enfermés dans un ovaire). Chez les Angiospermes, la **fleur** est l’appareil reproducteur qui réunit des pièces protectrices (sépales, pétales) et des organes reproducteurs mâles (**étamines**) et femelles (**pistil**).",
+    "Contrairement aux Mammifères, la méiose chez la plante à fleurs ne forme pas directement des gamètes mais des **spores haploïdes** qui subissent des mitoses pour édifier des micro-organismes haploïdes — le **grain de pollen** et le **sac embryonnaire** — avant une **double fécondation** unique dans le monde vivant."
+  ],
+  "problematique": "Comment se forment les gamètes dans la fleur d’Angiosperme, et comment la double fécondation aboutit-elle à la formation d’une graine enfermée dans un fruit ?",
+  "schemas": [
+    {
+      "id": "svt-27-fleur-angiosperme",
+      "titre": "Coupe longitudinale schématique d’une fleur complète d’Angiosperme",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 760 330\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Coupe longitudinale d'une fleur d'Angiosperme\">\n  <rect width=\"760\" height=\"330\" fill=\"#ffffff\"/>\n  <text x=\"380\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e3a5f\">Organisation d’une fleur complète hermaphrodite d’Angiosperme</text>\n\n  <!-- Pedoncule & Receptacle -->\n  <rect x=\"368\" y=\"254\" width=\"24\" height=\"58\" fill=\"#15803d\"/>\n  <ellipse cx=\"380\" cy=\"252\" rx=\"46\" ry=\"16\" fill=\"#22c55e\" stroke=\"#15803d\" stroke-width=\"1.5\"/>\n\n  <!-- Sepales (calice) -->\n  <path d=\"M338 250 Q275 268 252 238 Q295 232 342 242 Z\" fill=\"#4ade80\" stroke=\"#15803d\" stroke-width=\"1.5\"/>\n  <path d=\"M422 250 Q485 268 508 238 Q465 232 418 242 Z\" fill=\"#4ade80\" stroke=\"#15803d\" stroke-width=\"1.5\"/>\n\n  <!-- Petales (corolle) -->\n  <path d=\"M342 240 Q235 190 250 96 Q315 112 346 218 Z\" fill=\"#fbcfe8\" stroke=\"#be185d\" stroke-width=\"1.6\"/>\n  <path d=\"M418 240 Q525 190 510 96 Q445 112 414 218 Z\" fill=\"#fbcfe8\" stroke=\"#be185d\" stroke-width=\"1.6\"/>\n\n  <!-- Etamines (left & right) -->\n  <path d=\"M352 240 Q314 176 312 118\" fill=\"none\" stroke=\"#92400e\" stroke-width=\"3\"/>\n  <ellipse cx=\"312\" cy=\"110\" rx=\"14\" ry=\"8\" fill=\"#facc15\" stroke=\"#a16207\" stroke-width=\"1.5\"/>\n  <path d=\"M408 240 Q446 176 448 118\" fill=\"none\" stroke=\"#92400e\" stroke-width=\"3\"/>\n  <ellipse cx=\"448\" cy=\"110\" rx=\"14\" ry=\"8\" fill=\"#facc15\" stroke=\"#a16207\" stroke-width=\"1.5\"/>\n\n  <!-- Pistil (Ovaire + Style + Stigmate) -->\n  <path d=\"M366 102 L366 168 Q340 194 344 224 Q354 246 380 246 Q406 246 416 224 Q420 194 394 168 L394 102 Z\" fill=\"#dcfce7\" stroke=\"#0f766e\" stroke-width=\"2\"/>\n  <ellipse cx=\"380\" cy=\"96\" rx=\"22\" ry=\"9\" fill=\"#86efac\" stroke=\"#0f766e\" stroke-width=\"1.8\"/>\n  <!-- Ovule inside ovary -->\n  <ellipse cx=\"380\" cy=\"212\" rx=\"18\" ry=\"22\" fill=\"#fef3c7\" stroke=\"#b45309\" stroke-width=\"1.5\"/>\n  <ellipse cx=\"380\" cy=\"212\" rx=\"9\" ry=\"13\" fill=\"#fde68a\" stroke=\"#92400e\" stroke-width=\"1\"/>\n\n  <!-- Callouts Left -->\n  <circle cx=\"170\" cy=\"88\" r=\"10\" fill=\"#be185d\"/><text x=\"170\" y=\"92\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#fff\">1</text>\n  <line x1=\"180\" y1=\"92\" x2=\"262\" y2=\"124\" stroke=\"#be185d\" stroke-width=\"1.1\"/>\n  <text x=\"154\" y=\"92\" text-anchor=\"end\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#9d174d\">Pétale (corolle)</text>\n\n  <circle cx=\"170\" cy=\"134\" r=\"10\" fill=\"#a16207\"/><text x=\"170\" y=\"138\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#fff\">2</text>\n  <line x1=\"180\" y1=\"132\" x2=\"298\" y2=\"112\" stroke=\"#a16207\" stroke-width=\"1.1\"/>\n  <text x=\"154\" y=\"138\" text-anchor=\"end\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#854d0e\">Anthère (pollen)</text>\n\n  <circle cx=\"170\" cy=\"182\" r=\"10\" fill=\"#92400e\"/><text x=\"170\" y=\"186\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#fff\">3</text>\n  <line x1=\"180\" y1=\"182\" x2=\"320\" y2=\"178\" stroke=\"#92400e\" stroke-width=\"1.1\"/>\n  <text x=\"154\" y=\"186\" text-anchor=\"end\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#78350f\">Filet (étamine)</text>\n\n  <circle cx=\"170\" cy=\"242\" r=\"10\" fill=\"#15803d\"/><text x=\"170\" y=\"246\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#fff\">4</text>\n  <line x1=\"180\" y1=\"242\" x2=\"268\" y2=\"246\" stroke=\"#15803d\" stroke-width=\"1.1\"/>\n  <text x=\"154\" y=\"246\" text-anchor=\"end\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#166534\">Sépale (calice)</text>\n\n  <!-- Callouts Right (Pistil) -->\n  <circle cx=\"585\" cy=\"92\" r=\"10\" fill=\"#0f766e\"/><text x=\"585\" y=\"96\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#fff\">5</text>\n  <line x1=\"575\" y1=\"92\" x2=\"402\" y2=\"95\" stroke=\"#0f766e\" stroke-width=\"1.1\"/>\n  <text x=\"602\" y=\"96\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#0f766e\">Stigmate</text>\n\n  <circle cx=\"585\" cy=\"138\" r=\"10\" fill=\"#0f766e\"/><text x=\"585\" y=\"142\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#fff\">6</text>\n  <line x1=\"575\" y1=\"138\" x2=\"394\" y2=\"138\" stroke=\"#0f766e\" stroke-width=\"1.1\"/>\n  <text x=\"602\" y=\"142\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#0f766e\">Style</text>\n\n  <circle cx=\"585\" cy=\"196\" r=\"10\" fill=\"#1e3a5f\"/><text x=\"585\" y=\"200\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#fff\">7</text>\n  <line x1=\"575\" y1=\"196\" x2=\"412\" y2=\"206\" stroke=\"#1e3a5f\" stroke-width=\"1.1\"/>\n  <text x=\"602\" y=\"200\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#1e3a5f\">Ovaire (futur fruit)</text>\n\n  <circle cx=\"585\" cy=\"242\" r=\"10\" fill=\"#b45309\"/><text x=\"585\" y=\"246\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#fff\">8</text>\n  <line x1=\"575\" y1=\"242\" x2=\"398\" y2=\"218\" stroke=\"#b45309\" stroke-width=\"1.1\"/>\n  <text x=\"602\" y=\"246\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#92400e\">Ovule (future graine)</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Pétale (ensemble = corolle, attire les pollinisateurs)"
+        },
+        {
+          "num": 2,
+          "label": "Anthère (sacs polliniques produisant les grains de pollen)"
+        },
+        {
+          "num": 3,
+          "label": "Filet (avec l’anthère, forme l’étamine ou androcée)"
+        },
+        {
+          "num": 4,
+          "label": "Sépale (ensemble = calice, protège le bouton floral)"
+        },
+        {
+          "num": 5,
+          "label": "Stigmate (sommet du pistil captant les grains de pollen)"
+        },
+        {
+          "num": 6,
+          "label": "Style (colonne traversée par le tube pollinique)"
+        },
+        {
+          "num": 7,
+          "label": "Ovaire (partie basale renflée du pistil, futur fruit)"
+        },
+        {
+          "num": 8,
+          "label": "Ovule contenant le sac embryonnaire (future graine)"
+        }
+      ]
+    },
+    {
+      "id": "svt-27-double-fecondation",
+      "titre": "La double fécondation caractéristique des Angiospermes",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 760 310\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Double fécondation chez les Angiospermes\">\n  <rect width=\"760\" height=\"310\" fill=\"#ffffff\"/>\n  <text x=\"380\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e3a5f\">Germination du tube pollinique et double fécondation</text>\n\n  <!-- Left: Sac embryonnaire & tube pollinique -->\n  <rect x=\"24\" y=\"42\" width=\"320\" height=\"242\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\"/>\n  <!-- Grain de pollen en haut -->\n  <circle cx=\"110\" cy=\"70\" r=\"14\" fill=\"#facc15\" stroke=\"#a16207\" stroke-width=\"1.8\"/>\n  <!-- Tube pollinique descendant vers le micropyle -->\n  <path d=\"M110 84 L110 232 Q110 256 154 256 L196 256 Q226 256 226 232\" fill=\"none\" stroke=\"#ca8a04\" stroke-width=\"6\" stroke-linecap=\"round\"/>\n  <path d=\"M110 84 L110 232 Q110 256 154 256 L196 256 Q226 256 226 232\" fill=\"none\" stroke=\"#fef9c3\" stroke-width=\"2.5\" stroke-linecap=\"round\"/>\n  <!-- 2 Antherozoides dans le tube -->\n  <circle cx=\"156\" cy=\"256\" r=\"5\" fill=\"#1d4ed8\"/>\n  <circle cx=\"182\" cy=\"256\" r=\"5\" fill=\"#1d4ed8\"/>\n\n  <!-- Ovule & Sac embryonnaire -->\n  <ellipse cx=\"226\" cy=\"156\" rx=\"74\" ry=\"86\" fill=\"#fef3c7\" stroke=\"#b45309\" stroke-width=\"1.8\"/>\n  <ellipse cx=\"226\" cy=\"156\" rx=\"48\" ry=\"64\" fill=\"#fffbeb\" stroke=\"#0f766e\" stroke-width=\"1.8\"/>\n  <!-- 3 antipodes -->\n  <circle cx=\"212\" cy=\"108\" r=\"5\" fill=\"#cbd5e1\" stroke=\"#475569\"/>\n  <circle cx=\"226\" cy=\"104\" r=\"5\" fill=\"#cbd5e1\" stroke=\"#475569\"/>\n  <circle cx=\"240\" cy=\"108\" r=\"5\" fill=\"#cbd5e1\" stroke=\"#475569\"/>\n  <!-- 2 noyaux polaires (centraux) -->\n  <circle cx=\"220\" cy=\"154\" r=\"7\" fill=\"#ddd6fe\" stroke=\"#6d28d9\" stroke-width=\"1.4\"/>\n  <circle cx=\"234\" cy=\"154\" r=\"7\" fill=\"#ddd6fe\" stroke=\"#6d28d9\" stroke-width=\"1.4\"/>\n  <!-- Oosphere + 2 synergides -->\n  <circle cx=\"226\" cy=\"200\" r=\"8\" fill=\"#fce7f3\" stroke=\"#be185d\" stroke-width=\"1.6\"/>\n  <circle cx=\"210\" cy=\"206\" r=\"5\" fill=\"#e2e8f0\" stroke=\"#64748b\"/>\n  <circle cx=\"242\" cy=\"206\" r=\"5\" fill=\"#e2e8f0\" stroke=\"#64748b\"/>\n\n  <!-- Callouts left -->\n  <circle cx=\"56\" cy=\"70\" r=\"9.5\" fill=\"#a16207\"/><text x=\"56\" y=\"74\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"700\" fill=\"#fff\">1</text>\n  <text x=\"38\" y=\"96\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9\" font-weight=\"700\" fill=\"#854d0e\">Pollen</text>\n\n  <circle cx=\"56\" cy=\"170\" r=\"9.5\" fill=\"#ca8a04\"/><text x=\"56\" y=\"174\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"700\" fill=\"#fff\">2</text>\n  <line x1=\"66\" y1=\"170\" x2=\"106\" y2=\"170\" stroke=\"#ca8a04\" stroke-width=\"1\"/>\n  <text x=\"34\" y=\"192\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9\" fill=\"#475569\">Tube pollinique</text>\n\n  <circle cx=\"156\" cy=\"230\" r=\"9.5\" fill=\"#1d4ed8\"/><text x=\"156\" y=\"234\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"700\" fill=\"#fff\">3</text>\n  <text x=\"156\" y=\"276\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9\" font-weight=\"700\" fill=\"#1d4ed8\">2 anthérozoïdes (n)</text>\n\n  <circle cx=\"316\" cy=\"154\" r=\"9.5\" fill=\"#6d28d9\"/><text x=\"316\" y=\"158\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"700\" fill=\"#fff\">4</text>\n  <line x1=\"306\" y1=\"154\" x2=\"242\" y2=\"154\" stroke=\"#6d28d9\" stroke-width=\"1\"/>\n\n  <circle cx=\"316\" cy=\"200\" r=\"9.5\" fill=\"#be185d\"/><text x=\"316\" y=\"204\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"700\" fill=\"#fff\">5</text>\n  <line x1=\"306\" y1=\"200\" x2=\"235\" y2=\"200\" stroke=\"#be185d\" stroke-width=\"1\"/>\n\n  <!-- Right: Equations de la double fecondation -->\n  <rect x=\"366\" y=\"42\" width=\"370\" height=\"110\" rx=\"10\" fill=\"#fdf2f8\" stroke=\"#be185d\" stroke-width=\"1.6\"/>\n  <circle cx=\"386\" cy=\"64\" r=\"10\" fill=\"#be185d\"/><text x=\"386\" y=\"68\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#fff\">6</text>\n  <text x=\"404\" y=\"68\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#9d174d\">1re fécondation → Œuf principal (2n)</text>\n  <text x=\"384\" y=\"96\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" fill=\"#1e293b\">Anthérozoïde 1 (n) + Oosphère (n)</text>\n  <text x=\"384\" y=\"118\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#be185d\">→ Zygote diploïde (2n) = futur EMBRYON</text>\n  <text x=\"384\" y=\"138\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#475569\">(donnera la future plantule lors de la germination)</text>\n\n  <rect x=\"366\" y=\"172\" width=\"370\" height=\"112\" rx=\"10\" fill=\"#f5f3ff\" stroke=\"#6d28d9\" stroke-width=\"1.6\"/>\n  <circle cx=\"386\" cy=\"194\" r=\"10\" fill=\"#6d28d9\"/><text x=\"386\" y=\"198\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#fff\">7</text>\n  <text x=\"404\" y=\"198\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"11\" font-weight=\"700\" fill=\"#5b21b6\">2e fécondation → Œuf albumen (3n)</text>\n  <text x=\"384\" y=\"226\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" fill=\"#1e293b\">Anthérozoïde 2 (n) + 2 noyaux polaires (n + n)</text>\n  <text x=\"384\" y=\"248\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"10.5\" font-weight=\"700\" fill=\"#6d28d9\">→ Zygote triploïde (3n) = futur ALBUMEN</text>\n  <text x=\"384\" y=\"268\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#475569\">(tissu de réserves nutritives de la graine)</text>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Grain de pollen déposé sur le stigmate (pollinisation)"
+        },
+        {
+          "num": 2,
+          "label": "Tube pollinique s’allongeant jusqu’au micropyle de l’ovule"
+        },
+        {
+          "num": 3,
+          "label": "Deux anthérozoïdes (gamètes mâles haploïdes à n chromosomes)"
+        },
+        {
+          "num": 4,
+          "label": "Cellule centrale à deux noyaux polaires (n + n)"
+        },
+        {
+          "num": 5,
+          "label": "Oosphère (gamète femelle haploïde à n chromosomes)"
+        },
+        {
+          "num": 6,
+          "label": "Œuf principal diploïde (2n) à l’origine de l’embryon"
+        },
+        {
+          "num": 7,
+          "label": "Œuf accessoire triploïde (3n) à l’origine de l’albumen nourricier"
+        }
+      ]
+    }
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Quelles sont les pièces reproductrices mâles d’une fleur d’Angiosperme ?",
+      "options": [
+        "Les sépales",
+        "Les pétales",
+        "Les étamines (filet + anthère)",
+        "Les carpelles"
+      ],
+      "correctIndex": 2,
+      "explanation": "L’ensemble des étamines forme l’androcée (appareil reproducteur mâle)."
+    },
+    {
+      "question": "Combien de chromosomes (ploïdie) possède l’œuf albumen issu de la double fécondation ?",
+      "options": [
+        "n (haploïde)",
+        "2n (diploïde)",
+        "3n (triploïde)",
+        "4n (tétraploïde)"
+      ],
+      "correctIndex": 2,
+      "explanation": "L’œuf albumen résulte de la fusion d’un anthérozoïde (n) avec les deux noyaux polaires (n + n) : il est triploïde (3n)."
+    },
+    {
+      "question": "Après la fécondation, que deviennent respectivement l’ovule et l’ovaire ?",
+      "options": [
+        "Ovule → fruit ; ovaire → graine",
+        "Ovule → graine ; ovaire → fruit",
+        "Ovule → pétale ; ovaire → sépale",
+        "Tous deux dégénèrent"
+      ],
+      "correctIndex": 1,
+      "explanation": "L’ovule fécondé se transforme en graine et la paroi de l’ovaire se transforme en fruit."
+    }
   ],
   "sections": [
     {
-      "titre": "1. Structure de l'appareil reproducteur : la fleur d'angiosperme",
-      "explication_complete": [
-        "La fleur des angiospermes est l'organe reproducteur complexe qui assure la protection des gametes et la realisation de la fecondation. Elle est portee par un pedoncule floral qui s'elargit a son extremite superieure en un receptacle floral. Sur ce receptacle s'inserent les pieces florales disposees generalement en quatre verticilles concentriques, de l'exterieur vers l'interieur.",
-        "Le premier verticille externe est le calice, compose de sepales (generalement verts), dont le role est de proteger la fleur en bouton. Le deuxieme verticille est la corolle, formee de petales colores qui attirent les insectes pollinisateurs par leurs pigments et leurs nectares. Ensemble, calice et corolle constituent le perianthe, ensemble des pieces steriles.",
-        "Le troisieme verticille est l'androcée, l'organe reproducteur male de la fleur. Il est constitue d'etamines. Chaque etamine se compose d'un filet et d'une antere renflee portant generalement quatre sacs polliniques ou se forment les grains de pollen. Le quatrieme verticille, situe au centre, est le gynécée ou pistil, organe reproducteur femelle. Il est forme d'un ou plusieurs carpelles soudes, comprenant une partie basale renflee (l'ovaire), un col (le style) et une extremite receptive (le stigmate).",
-        "A l'interieur de l'ovaire se trouvent un ou plusieurs ovules, rattaches a la paroi par un funicule. L'ovule est constitue d'un nucelle enveloppe par une ou deux teguments, menageant a son sommet une ouverture minuscule appelee le micropyle."
+      "chiffre": "I",
+      "titre": "Organisation de la fleur et formation des gamétophytes",
+      "chapeau": "La fleur réunit quatre verticilles concentriques portés par le réceptacle floral ; les anthères et les ovules sont le siège de la méiose suivie de mitoses.",
+      "schema_ids": [
+        "svt-27-fleur-angiosperme"
       ],
-      "encadres": [
+      "sous_sections": [
         {
-          "type": "REGLE",
-          "titre": "Organisation florale des dicotylédones et monocotylédones",
-          "contenu": "Chez les dicotylédones, les pièces florales sont généralement disposées par 4 ou 5 (fleurs tétramères ou pentamères). Chez les monocotylédones, elles sont disposées par 3 (fleurs trimères)."
+          "lettre": "A",
+          "titre": "Pièces stériles et pièces fertiles",
+          "paragraphes": [
+            "- **Pièces stériles (périanthe)** : les **sépales** (calice, verts, protecteurs) et les **pétales** (corolle, souvent colorés et odorants pour attirer les insectes pollinisateurs).",
+            "- **Pièces fertiles** : les **étamines** (androcée = filet + anthère à 4 sacs polliniques) et le **pistil** (gynécée, formé d’un ou plusieurs carpelles : stigmate, style et **ovaire** renfermant un ou plusieurs **ovules**)."
+          ]
         },
         {
-          "type": "ATTENTION",
-          "titre": "Confusion fréquente sur le pistil",
-          "contenu": "Le pistil et le carpelle ne sont pas toujours synonymes stricts. Un pistil peut être formé d'un seul carpelle (carpelle unique) ou de plusieurs carpelles soudés entre eux."
+          "lettre": "B",
+          "titre": "Formation du grain de pollen et du sac embryonnaire",
+          "paragraphes": [
+            "- **Formation du grain de pollen (dans l’anthère)** : chaque cellule mère diploïde ($2n$) subit une **méiose** donnant 4 microspores haploïdes ($n$). Chaque microspore subit ensuite **une mitose** donnant un **grain de pollen** bicellulaire (gamétophyte mâle) protégé par une paroi résistante (exine + intine) : il contient une **cellule végétative** et une **cellule reproductrice** (générative).",
+            "- **Formation du sac embryonnaire (dans l’ovule)** : une cellule mère diploïde ($2n$) du nucelle subit une **méiose** formant 4 macrospores ($n$), dont 3 dégénèrent. La macrospore survivante subit **3 mitoses successives** donnant le **sac embryonnaire** (gamétophyte femelle) à **7 cellules et 8 noyaux** : au pôle micropylaire l’**oosphère** ($n$) flanquée de 2 synergides, au centre la **cellule centrale à 2 noyaux polaires** ($n + n$), et au pôle opposé 3 antipodes."
+          ]
         }
       ],
-      "formules": []
-    },
-    {
-      "titre": "2. Genèse des gamétophytes : gamétogenèse mâle et femelle",
-      "explication_complete": [
-        "La formation des gamètes chez les spermaphytes passe par un stade intermédiaire pluricellulaire appelé gamétophyte. Chez les plantes à fleurs, le gamétophyte mâle est réduit au grain de pollen mûr, tandis que le gamétophyte femelle est le sac embryonnaire logé dans l'ovule.",
-        "La microsporogenèse (formation du pollen) débute dans les sacs polliniques par des cellules mères de pollen (diploïdes $2n$). Chacune d'elles subit la méiose pour donner quatre microspores haploïdes ($n$). Chaque microspore subit ensuite une mitose sans division cytoplasmique immédiate pour former un grain de pollen jeune contenant deux cellules : une cellule végétative (grosse) et une cellule générative (plus petite).",
-        "La mégasporogenèse (formation du sac embryonnaire) se déroule dans le nucelle de l'ovule. Une cellule mère de mégaspore ($2n$) subit la méiose et produit quatre mégaspores haploïdes ($n$), dont trois dégénèrent. La mégaspore restante subit trois mitoses successives sans cytokinèse, aboutissant à une cellule unique géante contenant huit noyaux haploïdes.",
-        "Ces huit noyaux se disposent de façon précise : trois aux pôles opposés (trois antipodes du côté chalazien, un othespore et deux synergides du côté du micropyle) et deux noyaux au centre (noyaux polaires). Cette structure à sept cellules et huit noyaux constitue le sac embryonnaire mûr."
-      ],
-      "encadres": [
+      "encadres_svt": [
         {
-          "type": "METHODE",
-          "titre": "Suivi chromosomique de la méiose à la fécondation",
-          "contenu": "Pour bien comprendre la génétique des plantes à fleurs, gardez en mémoire que la plante feuillée est le sporophyte ($2n$). La méiose réduit la ploïdie à $n$ pour produire les spores, et la double fécondation rétablit $2n$ pour l'embryon et crée $3n$ pour l'albumen."
+          "type": "definition",
+          "titre": "SAC EMBRYONNAIRE",
+          "contenu": "Gamétophyte femelle haploïde logé dans l’ovule des Angiospermes, composé typiquement de 7 cellules (8 noyaux) dont l’oosphère ($n$) et la cellule centrale binucléée ($n + n$)."
         }
-      ],
-      "formules": [
-        "\\text{Cellule mère } (2n) \\xrightarrow{\\text{méiose}} 4 \\text{ microspores } (n)",
-        "\\text{Cellule mère de mégaspore } (2n) \\xrightarrow{\\text{méiose}} 1 \\text{ mégaspore fonctionnelle } (n) \\xrightarrow{3 \\text{ mitoses}} \\text{ Sac embryonnaire } (8 \\text{ noyaux } n)"
       ]
     },
     {
-      "titre": "3. Pollinisation, germination du pollen et double fécondation",
-      "explication_complete": [
-        "La pollinisation est le transport des grains de pollen de l'antere vers le stigmate d'une fleur de la meme espece. Elle peut etre anemophile (par le vent), entomophile (par les insectes) ou ornithophile. Une fois depose sur le stigmate, le grain de pollen germe sous l'effet de secretions sucrees.",
-        "La cellule vegetative du grain de pollen s'allonge pour donner le tube pollinique qui progresse a travers le style du pistil. La cellule generative se divise pendant ce trajet pour donner deux gametes males haploides ($n$) ou spermatozoides vegetaux non flagelles.",
-        "Le tube pollinique atteint l'ovule en penetrant par le micropyle et deverse son contenu dans le sac embryonnaire. Il se produit alors un phenomene unique aux angiospermes : la double fecondation.",
-        "Premier evenement de la double fecondation : un gamete male ($n$) fusionne avec l'oosphere ($n$) pour donner un zygote principal diploide ($2n$), qui sera a l'origine de l'embryon de la future plante. Deuxieme evenement : le second gamete male ($n$) fusionne avec les deux noyaux polaires ($2n$) du sac embryonnaire pour donner un zygote accessoire triploide ($3n$), qui se multipliera pour former l'albumen, tissu de reserve nourrissier."
+      "chiffre": "II",
+      "titre": "Pollinisation et double fécondation",
+      "chapeau": "Immobilisées dans le sol, les plantes à fleurs dépendent d’agents de transport pour rapprocher le pollen du stigmate, avant qu’un tube pollinique ne conduise deux gamètes mâles vers le sac embryonnaire.",
+      "schema_ids": [
+        "svt-27-double-fecondation"
       ],
-      "encadres": [
+      "sous_sections": [
         {
-          "type": "REGLE",
-          "titre": "La spécificité de la double fécondation",
-          "contenu": "La double fécondation est la signature biologique exclusive des angiospermes. Elle garantit que la formation des tissus de réserve (albumen) ne se fait que si la fécondation de l'oosphere a effectivement eu lieu, évitant ainsi un gaspillage métabolique de la plante."
+          "lettre": "A",
+          "titre": "Pollinisation et germination du grain de pollen",
+          "paragraphes": [
+            "La **pollinisation** est le transport du grain de pollen de l’anthère vers le stigmate, soit sur la même fleur (**autopollinisation**, ex. arachide), soit d’une fleur à une autre (**pollinisation croisée**, favorisant le brassage génétique) grâce au vent (**anémogamie**, ex. mil, maïs) ou aux insectes (**entomogamie**, ex. manguier, bissap).",
+            "Sur un stigmate compatible, le grain de pollen s’hydrate et germe : la cellule végétative édifie le **tube pollinique** qui s’allonge dans le style jusqu’au micropyle de l’ovule. Pendant cette croissance, la cellule reproductrice se divise par mitose en **deux anthérozoïdes** (gamètes mâles haploïdes à $n$ chromosomes)."
+          ]
         },
         {
-          "type": "EXEMPLE_RESOLU",
-          "titre": "Bilan chromosomique d'une cellule d'albumen de maïs ($2n = 20$)",
-          "contenu": "Si le sporophyte de maïs a $2n = 20$, alors $n = 10$. Les noyaux polaires apportent chacun $n$ (soit $2 \\times 10 = 20$). Le gamète mâle apporte $n = 10$. L'albumen formé par fusion triple a donc une formule chromosomique de $3n = 30$ chromosomes."
+          "lettre": "B",
+          "titre": "Le mécanisme de la double fécondation",
+          "paragraphes": [
+            "Lorsque le tube pollinique pénètre dans le sac embryonnaire, il libère ses deux anthérozoïdes :",
+            "- **1re fécondation** : un anthérozoïde ($n$) fusionne avec l’**oosphère** ($n$) → **œuf principal diploïde ($2n$)** qui donnera l’**embryon** (future plantule).",
+            "- **2e fécondation** : le second anthérozoïde ($n$) fusionne avec les **deux noyaux polaires** ($n + n$) de la cellule centrale → **œuf albumen triploïde ($3n$)** qui donnera l’**albumen** (tissu nourricier riche en amidon, lipides ou protéines)."
+          ]
         }
       ],
-      "formules": [
-        "\\text{Gamète mâle } (n) + \\text{ Oosphère } (n) \\rightarrow \\text{ Zygote principal } (2n) \\text{ (Embryon)}",
-        "\\text{Gamète mâle } (n) + 2 \\text{ Noyaux polaires } (2n) \\rightarrow \\text{ Zygote accessoire } (3n) \\text{ (Albumen)}"
+      "encadres_svt": [
+        {
+          "type": "synthese",
+          "titre": "DEVENIR DES PIÈCES FLORALES APRÈS LA DOUBLE FÉCONDATION",
+          "contenu": "Œuf principal ($2n$) → **Embryon** ; Œuf albumen ($3n$) → **Albumen** (réserves) ; Téguments de l’ovule → **Téguments de la graine** ; **Ovule entier → Graine** ; **Ovaire → Fruit** ; Sépales, pétales, étamines → fanent et tombent généralement."
+        }
       ]
     },
     {
-      "titre": "4. Devenir de la fleur : formation de la graine et du fruit",
-      "explication_complete": [
-        "A la suite de la double fecondation, des modifications biochimiques et hormonales profondes transforment l'appareil reproducteur de la plante. L'ovule feconde se transforme en graine et l'ovaire qui l'abrite se transforme en fruit.",
-        "Le zygote principal ($2n$) se divise par mitoses successives pour donner l'embryon, constitue d'une tigelle, d'une radicule et d'un ou deux cotyledons. Le zygote accessoire ($3n$) engendre l'albumen, riche en reserves energetiques (amidon, lipides, proteines). Les teguments de l'ovule se dehydratent et durcissent pour former la testan, enveloppe protectrice de la graine.",
-        "Parallelement, la paroi de l'ovaire (le péricarpe) se developpe et peut devenir charnue (comme chez la mangue ou l'orange tres repandues dans les vergers de la Casamance ou du Sine Saloum) ou seche (comme chez l'arachide). Les autres pieces florales (sepales, petales, etamines) se trichent, se fletrissent et tombent generalement.",
-        "La graine ainsi formee entre en vie latente ou dormance, attendant des conditions favorables d'humidite, de temperature et d'oxygene pour realiser sa germination et donner un nouveau sporophyte."
-      ],
-      "encadres": [
+      "chiffre": "III",
+      "titre": "Formation de la graine, du fruit et germination",
+      "chapeau": "La graine permet à l’embryon de résister à la saison sèche en état de vie ralentie, tandis que le fruit assure la protection et la dissémination des graines.",
+      "sous_sections": [
         {
-          "type": "ATTENTION",
-          "titre": "Graines albuminées vs exalbuminées",
-          "contenu": "Chez certaines espèces (exalbuminées comme le haricot), l'embryon absorbe l'intégralité de l'albumen au cours de son développement intra-séminal ; les réserves sont alors stockées dans les cotylédons."
+          "lettre": "A",
+          "titre": "Graines à albumen vs graines exalbuminées",
+          "paragraphes": [
+            "- **Graines albuminées** (ex. mil, maïs, riz, ricin) : l’albumen persiste et stocke les réserves autour de l’embryon.",
+            "- **Graines exalbuminées** (ex. arachide, niébé/haricot) : l’albumen est digéré pendant la maturation et les réserves sont accumulées dans les **cotylédons** de l’embryon.",
+            "À maturité, la graine se déshydrate (teneur en eau $< 15\\,\\%$) et entre en **vie ralentie**. Lorsque les conditions redeviennent favorables (eau, dioxygène, température adaptée), elle **germe** en mobilisant ses réserves grâce à des enzymes (ex. amylase transformant l’amidon en glucose)."
+          ]
         }
       ],
-      "formules": []
+      "encadres_svt": [
+        {
+          "type": "attention",
+          "titre": "AGRICULTURE AU SÉNÉGAL : POLLINISATION ET SEMENCES",
+          "contenu": "La production agricole sénégalaise (arachide, niébé, mangues des Niayes et de Casamance, mil) dépend directement de la réussite de la pollinisation et de la qualité germinative des semences. La préservation des abeilles et autres pollinisateurs est essentielle aux rendements fruitiers."
+        }
+      ]
+    }
+  ],
+  "conclusion": "La reproduction des Angiospermes associe une alternance de générations (sporophyte $2n$ et gamétophytes microscopiques $n$) à une double fécondation qui produit simultanément l’embryon diploïde et ses réserves nutritives triploïdes au sein d’une graine protégée par un fruit. L’étude des croisements entre variétés de plantes (comme les pois de Mendel) ouvre maintenant le grand chapitre de la génétique mendélienne (Leçon 28).",
+  "vocabulaire": [
+    {
+      "mot": "Androcée",
+      "sens": "Ensemble des étamines (organes reproducteurs mâles) d’une fleur."
+    },
+    {
+      "mot": "Gynécée (pistil)",
+      "sens": "Ensemble des carpelles (stigmate, style, ovaire) constituant l’organe femelle de la fleur."
+    },
+    {
+      "mot": "Grain de pollen",
+      "sens": "Gamétophyte mâle haploïde formé d’une cellule végétative et d’une cellule reproductrice."
+    },
+    {
+      "mot": "Sac embryonnaire",
+      "sens": "Gamétophyte femelle haploïde à 7 cellules (8 noyaux) contenu dans l’ovule."
+    },
+    {
+      "mot": "Double fécondation",
+      "sens": "Union de deux anthérozoïdes avec l’oosphère (œuf 2n) et la cellule centrale (œuf albumen 3n)."
+    },
+    {
+      "mot": "Albumen",
+      "sens": "Tissu nourricier triploïde ($3n$) issu de la seconde fécondation."
     }
   ],
   "exercices": [
     {
       "numero": 1,
-      "type": "Application",
-      "titre": "Analyse de la garniture chromosomique des tissus floraux",
-      "enonce": "Dans une exploitation maraîchère de la Niayes, un agronome étudie une variété de courge dont le nombre haploïde est $n = 12$. Calculez le nombre de chromosomes par cellule pour les structures suivantes : une cellule du sépale, une cellule du grain de pollen mûr (cellule végétative), l'oosphère, un noyau de l'albumen, et une cellule de la paroi de l'ovaire.",
-      "corrige_etapes": [
-        "Rappel : Le nombre haploïde est $n = 12$, donc le nombre diploïde du sporophyte est $2n = 24$.",
-        "1. Cellule du sépale : c'est un tissu végétatif du sporophyte, donc sa formule est $2n = 24$ chromosomes.",
-        "2. Cellule du grain de pollen (cellule végétative) : c'est une cellule du gamétophyte mâle, sa formule est $n = 12$ chromosomes.",
-        "3. Oosphère : c'est le gamète femelle haploïde, sa formule est $n = 12$ chromosomes.",
-        "4. Noyau de l'albumen : issu de la fusion triple (un gamète mâle $n$ et deux noyaux polaires $n+n$), sa formule est $3n = 3 \\times 12 = 36$ chromosomes.",
-        "5. Cellule de la paroi de l'ovaire (péricarpe) : tissu maternel du sporophyte, sa formule est $2n = 24$ chromosomes."
-      ],
+      "niveau": "Application",
+      "titre": "Ploïdie des cellules de la fleur",
+      "enonce": "Pour une plante à fleurs dont le caryotype est $2n = 20$ chromosomes (ex. le maïs), indiquez le nombre de chromosomes dans : (a) une cellule de pétale ; (b) une microspore ; (c) un anthérozoïde ; (d) l’oosphère ; (e) une cellule de l’embryon ; (f) une cellule de l’albumen.",
+      "corrige": "(a) Pétale ($2n$) = **20** ; (b) Microspore ($n$) = **10** ; (c) Anthérozoïde ($n$) = **10** ; (d) Oosphère ($n$) = **10** ; (e) Embryon ($2n$) = **20** ; (f) Albumen ($3n$) = **30 chromosomes**.",
       "necessite_schema": false
     },
     {
       "numero": 2,
-      "type": "Approfondissement",
-      "titre": "Étude cinétique de la germination du pollen",
-      "enonce": "Au laboratoire de biologie végétale de l'Université Cheikh Anta Diop de Dakar, on cultive in vitro des grains de pollen de flamboyant sur un milieu gélosé enrichi en saccharose à 10 %. On mesure la longueur du tube pollinique en fonction du temps. À $t = 0$ min, longueur nulle ; à $t = 30$ min, $120 \\mu\\text{m}$ ; à $t = 60$ min, $240 \\mu\\text{m}$. Calculez la vitesse de croissance du tube pollinique et expliquez l'importance biologique de cette croissance rapide pour la double fécondation.",
-      "corrige_etapes": [
-        "1. Calcul de la vitesse de croissance entre $t = 0$ et $t = 60$ min : $V = \\frac{240 - 0}{60 - 0} = 4 \\mu\\text{m/min}$.",
-        "2. Interprétation biologique : Le tube pollinique doit traverser l'ensemble du style du pistil pour atteindre l'ovule logé dans l'ovaire. Une croissance rapide est indispensable pour acheminer les gamètes mâles avant que le pistil ne se fane ou que l'ovule ne dégénère.",
-        "3. Rôle du milieu sucré : Le saccharose simule les sécrétions du stigmate qui fournissent l'énergie osmotique et métabolique nécessaire à l'élongation de la membrane plasmique du tube pollinique."
-      ],
+      "niveau": "Application",
+      "titre": "Origine des parties de la graine et du fruit",
+      "enonce": "Reliez chaque structure après fécondation à son origine florale : Graine, Fruit, Embryon, Albumen, Tégument de la graine.",
+      "corrige": "Graine ← **Ovule** ; Fruit ← **Ovaire** ; Embryon ← **Œuf principal ($2n$)** ; Albumen ← **Œuf accessoire ($3n$)** ; Tégument de la graine ← **Téguments de l’ovule**.",
       "necessite_schema": false
     },
     {
       "numero": 3,
-      "type": "Sujet_Examen",
-      "titre": "Dysfonctionnement de la méiose et stérilité florale",
-      "enonce": "Dans le cadre d'un programme d'amélioration de la production d'arachide à Kaolack, des chercheurs analysent des plants stériles présentant des anomalies florales. L'observation microscopique des étamines d'une fleur anormale montre que les cellules mères du pollen subissent une mitose au lieu d'une méiose, produisant des microspores diploïdes ($2n$). Indiquez les conséquences de cette anomalie sur la formation des grains de pollen et précisez si la double fécondation normale peut aboutir à des graines viables.",
-      "corrige_etapes": [
-        "1. Analyse de l'anomalie : Remplacement de la méiose par une mitose dans les sacs polliniques.",
-        "2. Conséquence sur le pollen : Les microspores et les gamètes mâles produits seront diploïdes ($2n$) au lieu d'être haploïdes ($n$).",
-        "3. Impact sur la double fécondation : Le gamète mâle ($2n$) fécondant l'oosphère ($n$) donnerait un zygote triploïde ($3n$). Le gamète mâle ($2n$) s'unissant aux noyaux polaires ($2n + 2n$) donnerait un albumen tétraploïde ($4n$).",
-        "4. Conclusion sur la viabilité : Cette modification du nombre chromosomique perturbe l'équilibre génétique de l'embryon et de l'albumen, entraînant généralement des avortements de graines et une stérilité de la plante."
-      ],
-      "necessite_schema": true,
-      "description_schema": "Schéma annoté comparant la production normale de gamètes haploïdes par méiose et la production anormale de gamètes diploïdes par mitose chez l'arachide."
+      "niveau": "Approfondissement",
+      "titre": "Nombre de divisions dans l’anthère et dans l’ovule",
+      "enonce": "1. Combien de grains de pollen obtient-on à partir de 100 cellules mères diploïdes dans une anthère ?\n2. Combien de sacs embryonnaires obtient-on à partir de 100 cellules mères diploïdes dans des ovules ? Expliquez la différence.",
+      "corrige": "1. Chaque cellule mère ($2n$) donne 4 microspores viables par méiose, puis chaque microspore donne 1 grain de pollen par mitose : soit **$100 \\times 4 = 400$ grains de pollen**.\n2. Dans l’ovule, sur les 4 macrospores issues de la méiose, **3 dégénèrent** : une seule survit et forme 1 sac embryonnaire après 3 mitoses, soit **100 sacs embryonnaires**.",
+      "necessite_schema": false
     },
     {
       "numero": 4,
-      "type": "Application",
-      "titre": "Bilan quantitatif de la descendance d'une fleur de cotonnier",
-      "enonce": "Une fleur de cotonnier possède un ovaire contenant 25 ovules. Lors de la pollinisation, tous les ovules sont fécondés de manière optimale. Calculez le nombre total de gamètes mâles nécessaires pour assurer cette fécondation complète et déterminez le nombre de graines et de fruits produits par cette fleur.",
-      "corrige_etapes": [
-        "1. Chaque ovule d'une angiosperme nécessite une double fécondation (un gamète mâle pour l'oosphère et un gamète mâle pour les noyaux polaires).",
-        "2. Pour un ovule, il faut donc 2 gamètes mâles.",
-        "3. Pour 25 ovules, le nombre total de gamètes mâles nécessaires est : $25 \\times 2 = 50$ gamètes mâles.",
-        "4. Chaque ovule fécondé se transforme en graine. La fleur produira donc 25 graines.",
-        "5. L'ovaire unique de la fleur se transformant en fruit, la fleur produira 1 seul fruit contenant 25 graines."
-      ],
+      "niveau": "Approfondissement",
+      "titre": "Expérience de pollinisation croisée vs autopollinisation",
+      "enonce": "On entoure d’une gaze fine (imperméable aux insectes) des fleurs de manguier avant leur ouverture : aucune ne donne de fruit. Sur un autre lot, on dépose au pinceau du pollen d’un autre manguier sur les stigmates : 75 % des fleurs donnent des mangues.\nInterprétez cette expérience.",
+      "corrige": "L’absence de fruits sous gaze montre que le manguier ne réalise pas d’autopollinisation spontanée efficace et dépend des **insectes pollinisateurs** (pollinisation croisée entomogame) pour transporter le pollen sur le stigmate et permettre la double fécondation, indispensable à la transformation de l’ovaire en fruit.",
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "niveau": "Sujet_Examen",
+      "titre": "Type BAC S2 — Double fécondation et cycle de développement",
+      "enonce": "L’arachide (*Arachis hypogaea*), culture majeure du Sénégal, possède $2n = 40$ chromosomes.\n1. Décrivez brièvement les étapes permettant de passer de la cellule mère du sac embryonnaire ($2n$) au sac embryonnaire mûr.\n2. Schématisez et expliquez les deux fécondations qui se déroulent dans l’ovule après l’arrivée du tube pollinique.\n3. Précisez le nombre de chromosomes de l’embryon et de l’albumen chez l’arachide, puis expliquez pourquoi la graine mûre d’arachide est dite exalbuminée.",
+      "corrige": "1. La cellule mère ($2n = 40$) subit une **méiose** donnant 4 macrospores ($n = 20$), dont 3 dégénèrent. La macrospore restante subit **3 mitoses successives** donnant un sac embryonnaire à 7 cellules et 8 noyaux haploïdes ($n = 20$).\n2. Le tube pollinique libère 2 anthérozoïdes ($n = 20$) : l’un féconde l’oosphère ($n = 20$) → **œuf principal ($2n = 40$)** = embryon ; l’autre féconde les 2 noyaux polaires ($20 + 20$) → **œuf albumen ($3n = 60$)** = albumen.\n3. Chez l’arachide, l’albumen est entièrement digéré au cours du développement embryonnaire et ses réserves (lipides, protéines) sont stockées dans les deux gros **cotylédons** : la graine est donc **exalbuminée**.",
+      "necessite_schema": true
+    },
+    {
+      "numero": 6,
+      "niveau": "Sujet_Examen",
+      "titre": "Type BAC S2 — Conditions de germination d’une graine de mil",
+      "enonce": "On place des graines de mil dans 4 tubes : Tube 1 (coton humide, 28 °C, air) → germination 95 % ; Tube 2 (coton sec, 28 °C, air) → 0 % ; Tube 3 (coton humide, 4 °C, air) → 0 % ; Tube 4 (coton humide, 28 °C, sous vide d’air) → 0 %.\nDéduisez de ces résultats les trois facteurs externes indispensables à la germination et expliquez le rôle de chacun.",
+      "corrige": "Les trois facteurs externes indispensables sont : (1) **l’eau** (Tubes 1 vs 2) pour réhydrater l’embryon et activer les enzymes digestives des réserves ; (2) **une température optimale** (Tubes 1 vs 3) permettant l’activité enzymatique ; (3) **le dioxygène de l’air** (Tubes 1 vs 4) nécessaire à la respiration cellulaire qui fournit l’ATP à la croissance de la plantule.",
       "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "Quel est le nom du gamétophyte mâle chez les angiospermes ?",
+      "question": "Quel ensemble forme le calice de la fleur ?",
       "options": [
-        "Le sac embryonnaire",
-        "Le grain de pollen mûr",
-        "L'étamine",
-        "Le microspore"
+        "Les pétales",
+        "Les sépales",
+        "Les étamines",
+        "Les carpelles"
       ],
       "correctIndex": 1,
-      "explanation": "Le grain de pollen mûr, comportant une cellule végétative et une cellule générative, constitue le gamétophyte mâle réduit."
+      "explanation": "Le calice est l’ensemble des sépales."
     },
     {
-      "question": "Quelle est la ploïdie du zygote principal (embryon) après la double fécondation ?",
+      "question": "Combien de cellules et de noyaux contient un sac embryonnaire mûr ?",
       "options": [
-        "n",
-        "2n",
-        "3n",
-        "4n"
-      ],
-      "correctIndex": 1,
-      "explanation": "Le zygote principal résulte de la fusion d'un gamète mâle (n) et de l'oosphère (n), ce qui donne une cellule diploïde 2n."
-    },
-    {
-      "question": "Que devient le tégument de l'ovule après la double fécondation ?",
-      "options": [
-        "Le péricarpe du fruit",
-        "L'albumen",
-        "La testa de la graine",
-        "Le cotylédon"
+        "2 cellules, 2 noyaux",
+        "4 cellules, 4 noyaux",
+        "7 cellules, 8 noyaux",
+        "8 cellules, 7 noyaux"
       ],
       "correctIndex": 2,
-      "explanation": "Les téguments de l'ovule se dessèchent et se durcissent pour former la testa, qui protège la graine."
+      "explanation": "3 antipodes + 2 synergides + 1 oosphère + 1 cellule centrale à 2 noyaux polaires = 7 cellules, 8 noyaux."
     },
     {
-      "question": "Quel est le résultat de la fusion du second gamète mâle avec les deux noyaux polaires ?",
+      "question": "Combien de mitoses subit la macrospore survivante pour former le sac embryonnaire ?",
       "options": [
-        "L'embryon (2n)",
-        "L'albumen (3n)",
-        "Le péricarpe (2n)",
-        "Le suspenseur (n)"
+        "1 mitose",
+        "2 mitoses",
+        "3 mitoses",
+        "4 mitoses"
       ],
-      "correctIndex": 1,
-      "explanation": "La fusion entre un gamète mâle (n) et les deux noyaux polaires (2n au total) engendre le zygote accessoire triploïde (3n) qui forme l'albumen."
+      "correctIndex": 2,
+      "explanation": "3 mitoses successives donnent $2^3 = 8$ noyaux."
     },
     {
-      "question": "Par quelle structure le tube pollinique pénètre-t-il dans l'ovule ?",
+      "question": "Quelle cellule du grain de pollen édifie le tube pollinique ?",
       "options": [
-        "Le chalaze",
-        "Le micropyle",
-        "Le funicule",
+        "La cellule végétative",
+        "La cellule reproductrice",
+        "L’oosphère",
+        "Une synergide"
+      ],
+      "correctIndex": 0,
+      "explanation": "La cellule végétative allonge le tube pollinique ; la cellule reproductrice forme les 2 anthérozoïdes."
+    },
+    {
+      "question": "Quel est le résultat de la fusion d’un anthérozoïde (n) avec l’oosphère (n) ?",
+      "options": [
+        "L’œuf albumen (3n)",
+        "L’œuf principal diploïde (2n), futur embryon",
+        "Le fruit",
         "Le stigmate"
       ],
       "correctIndex": 1,
-      "explanation": "Le tube pollinique chemine à travers le style et pénètre dans l'ovule par le micropyle, petite ouverture ménagée dans les téguments."
+      "explanation": "Cette première fécondation donne l’embryon diploïde (2n)."
     },
     {
-      "question": "Quelle structure florale forme le perianthe en s'associant au calice ?",
+      "question": "Quel est le résultat de la fusion du 2e anthérozoïde (n) avec les 2 noyaux polaires (n + n) ?",
       "options": [
-        "L'androcée",
-        "Le gynécée",
-        "La corolle",
-        "Le réceptacle"
+        "L’œuf albumen triploïde (3n)",
+        "L’embryon (2n)",
+        "Le calice",
+        "Le grain de pollen"
+      ],
+      "correctIndex": 0,
+      "explanation": "L’œuf accessoire (3n) donne l’albumen nourricier."
+    },
+    {
+      "question": "Que devient l’ovaire après la fécondation ?",
+      "options": [
+        "La graine",
+        "Le fruit",
+        "Le pollen",
+        "La racine"
+      ],
+      "correctIndex": 1,
+      "explanation": "L’ovaire se transforme en fruit ; l’ovule se transforme en graine."
+    },
+    {
+      "question": "L’arachide est une graine :",
+      "options": [
+        "Albuminée",
+        "Exalbuminée (réserves dans les cotylédons)",
+        "Sans embryon",
+        "Triploïde dans l’embryon"
+      ],
+      "correctIndex": 1,
+      "explanation": "Chez l’arachide et le haricot, les réserves sont stockées dans les deux cotylédons."
+    },
+    {
+      "question": "Comment appelle-t-on la pollinisation assurée par les insectes ?",
+      "options": [
+        "Anémogamie",
+        "Entomogamie",
+        "Hydrogamie",
+        "Autogamie"
+      ],
+      "correctIndex": 1,
+      "explanation": "Entomogamie = par les insectes ; anémogamie = par le vent."
+    },
+    {
+      "question": "Si une plante a $2n = 14$ chromosomes, combien en a son albumen ?",
+      "options": [
+        "7",
+        "14",
+        "21",
+        "28"
       ],
       "correctIndex": 2,
-      "explanation": "Le périanthe est constitué de l'ensemble des pièces stériles de la fleur, c'est-à-dire le calice (sépales) et la corolle (pétales)."
+      "explanation": "L’albumen est triploïde : $3n = 3 \\times 7 = 21$."
+    },
+    {
+      "question": "Dans quelle structure de l’étamine se forme le grain de pollen ?",
+      "options": [
+        "Le filet",
+        "Les sacs polliniques de l’anthère",
+        "Le stigmate",
+        "Le réceptacle"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les cellules mères subissent la méiose dans les sacs polliniques de l’anthère."
+    },
+    {
+      "question": "Quel gaz est indispensable à la germination de la graine ?",
+      "options": [
+        "Le dioxygène (O₂)",
+        "Le diazote (N₂)",
+        "Le méthane",
+        "Le monoxyde de carbone"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le dioxygène est indispensable à la respiration cellulaire de l’embryon en germination."
     }
   ],
   "fiche_memo": [
-    "Le sporophyte ($2n$) est la plante feuillée visible ; il produit les spores par méiose.",
-    "Le gamétophyte mâle est le grain de pollen ; le gamétophyte femelle est le sac embryonnaire.",
-    "La double fécondation est exclusive aux Angiospermes : 1 gamète mâle + oosphère donne l'embryon ($2n$) ; 1 gamète mâle + noyaux polaires donne l'albumen ($3n$).",
-    "L'ovule fécondé se transforme en graine, tandis que l'ovaire se transforme en fruit.",
-    "Le tube pollinique conduit les gamètes mâles non flagellés du stigmate jusqu'au sac embryonnaire à travers le style.",
-    "Le nombre chromosomique des structures végétatives de la plante est toujours $2n$, celui des gamètes est $n$, et celui de l'albumen est $3n$."
+    "Fleur complète = Périanthe (calice = sépales + corolle = pétales) + Androcée (étamines = filet + anthère) + Gynécée (pistil = stigmate + style + ovaire/ovules).",
+    "Grain de pollen (gamétophyte mâle) : méiose → 4 microspores → 1 mitose → cellule végétative (tube pollinique) + cellule reproductrice (→ 2 anthérozoïdes $n$).",
+    "Sac embryonnaire (gamétophyte femelle) : méiose → 1 macrospore survivante → 3 mitoses → 7 cellules, 8 noyaux (dont oosphère $n$ + cellule centrale $n+n$).",
+    "Double fécondation : Anthérozoïde 1 ($n$) + Oosphère ($n$) → Embryon ($2n$) ; Anthérozoïde 2 ($n$) + 2 noyaux polaires ($n+n$) → Albumen ($3n$).",
+    "Devenir : Ovule → Graine ; Ovaire → Fruit."
   ],
   "lexique": [
     {
-      "terme": "Androcée",
-      "definition": "Ensemble des étamines d'une fleur, constituant l'appareil reproducteur mâle."
-    },
-    {
-      "terme": "Gynécée",
-      "definition": "Ensemble des carpelles ou pistil d'une fleur, constituant l'appareil reproducteur femelle."
-    },
-    {
-      "terme": "Double fécondation",
-      "definition": "Processus biologique propre aux angiospermes impliquant deux fusions distinctes entre les gamètes mâles et les cellules du sac embryonnaire."
-    },
-    {
-      "terme": "Albumen",
-      "definition": "Tissu de réserve triploïde ($3n$) nourrissant l'embryon au cours de son développement chez les graines albuminées."
-    },
-    {
       "terme": "Micropyle",
-      "definition": "Orifice ménagé dans les téguments de l'ovule par lequel le tube pollinique effectue sa pénétration."
+      "definition": "Petit orifice des téguments de l’ovule par lequel pénètre le tube pollinique."
     },
     {
-      "terme": "Sac embryonnaire",
-      "definition": "Gamétophyte femelle des angiospermes, logé dans le nucelle de l'ovule et contenant généralement 7 cellules et 8 noyaux."
+      "terme": "Anthérozoïde",
+      "definition": "Gamète mâle haploïde ($n$) formé dans le tube pollinique."
+    },
+    {
+      "terme": "Oosphère",
+      "definition": "Gamète femelle haploïde ($n$) situé dans le sac embryonnaire."
+    },
+    {
+      "terme": "Cotylédon",
+      "definition": "Feuille embryonnaire de la graine stockant souvent les réserves nutritives."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Fleur",
+      "front": "Quelles sont les deux catégories de pièces florales ?",
+      "back": "Pièces stériles (sépales, pétales) et pièces fertiles (étamines mâles, pistil femelle)."
+    },
+    {
+      "tag": "Pollen",
+      "front": "Que contient un grain de pollen mûr ?",
+      "back": "Une cellule végétative (tube pollinique) et une cellule reproductrice (qui donne 2 anthérozoïdes haploïdes)."
+    },
+    {
+      "tag": "Sac embryonnaire",
+      "front": "Composition du sac embryonnaire mûr ?",
+      "back": "7 cellules et 8 noyaux : 1 oosphère ($n$), 2 synergides, 1 cellule centrale à 2 noyaux polaires ($n+n$), 3 antipodes."
+    },
+    {
+      "tag": "Double fécondation",
+      "front": "Quels sont les deux œufs issus de la double fécondation ?",
+      "back": "Œuf principal diploïde ($2n$, futur embryon) et œuf albumen triploïde ($3n$, tissu nourricier)."
+    },
+    {
+      "tag": "Devenir",
+      "front": "Que deviennent l’ovule et l’ovaire après fécondation ?",
+      "back": "L’ovule devient la graine ; l’ovaire devient le fruit."
+    },
+    {
+      "tag": "Graine",
+      "front": "Différence entre graine albuminée et exalbuminée ?",
+      "back": "Albuminée (mil, maïs) : réserves dans l’albumen ; Exalbuminée (arachide, haricot) : réserves transférées dans les cotylédons."
     }
   ],
   "metadata_future": {
     "wolof_pret": false
-  },
-  "partie": "Programme officiel",
-  "resume_court": "Etude detaillee de la reproduction chez les spermaphytes : organisation florale, gametogenese, pollinisation et double fecondation caracteristique menant a la formation de la graine et du fruit."
+  }
 }

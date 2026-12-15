@@ -1,273 +1,448 @@
 {
   "id": "tle-svt-30-biotechnologies",
+  "template": "svt_manuel",
   "niveau": "terminale",
   "serie": "S2",
   "matiere": "svt",
+  "partie": "Partie IV — Reproduction des Mammifères et Génétique",
   "numero_chapitre": 30,
   "titre_chapitre": "Les biotechnologies et le génie génétique",
+  "resume_court": "Outils moléculaires du génie génétique (enzymes de restriction, ADN ligase, plasmide vecteur), étapes de la transgenèse bactérienne (production d’insuline humaine recombinante) et végétale, applications médicales (thérapie génique, vaccins recombinants), agronomiques (OGM) et judiciaires (empreintes génétiques PCR), et débats bioéthiques et écologiques.",
+  "accroche": "Aujourd’hui, des bactéries cultivées en fermenteur fabriquent de l’insuline strictement humaine pour soigner des millions de diabétiques dans le monde. Cette prouesse repose sur l’universalité du code génétique et sur les ciseaux et colles moléculaires du génie génétique.",
   "duree_heures": 4,
   "objectifs_pedagogiques": [
-    "Expliquer les étapes d'une transgenèse bactérienne ou végétale",
-    "Maitriser le rôle des enzymes de restriction, des ligases et des plasmides",
-    "Comprendre les applications médicales, agronomiques et judiciaires",
-    "Discuter les enjeux écologiques, sanitaires et bioéthiques des OGM"
+    "Expliquer le rôle des outils moléculaires clés de la transgenèse : enzymes de restriction, ADN ligase et vecteur (plasmide ou virus).",
+    "Décrire dans l’ordre les étapes de la transgenèse bactérienne conduisant à la production d’une protéine humaine (ex. insuline recombinante).",
+    "Présenter les grandes applications des biotechnologies : médecine (protéines thérapeutiques, thérapie génique), agriculture (OGM) et justice (empreintes génétiques).",
+    "Discuter de manière équilibrée et scientifique les enjeux sanitaires, écologiques, économiques et bioéthiques des OGM et du génie génétique."
   ],
   "prerequis": [
-    "Structure et réplication de l'ADN",
-    "Transcription et traduction de l'information génétique",
-    "Notions de microbiologie et de plasmides bactériens"
+    "Structure de l’ADN, transcription, traduction et universalité du code génétique (1re S).",
+    "Notion de bactérie, de plasmide et de mutation génétique."
+  ],
+  "introduction": [
+    "Les **biotechnologies** désignent l’utilisation d’organismes vivants (bactéries, levures, cellules animales ou végétales) ou de leurs composants pour produire des biens ou des services utiles à l’Homme. Si les biotechnologies traditionnelles (fermentation du lait caillé *sow*, du pain ou du vinaigre) existent depuis des millénaires, les **biotechnologies modernes** reposent sur le **génie génétique**.",
+    "Le **génie génétique** permet d’isoler un gène précis d’une espèce donneuse et de le transférer dans le génome d’une autre espèce receveuse (**transgenèse**) pour créer un **Organisme Génétiquement Modifié (OGM)** capable d’exprimer une nouvelle protéine grâce à l’**universalité du code génétique**."
+  ],
+  "problematique": "Comment les outils du génie génétique permettent-ils de transférer et de faire exprimer un gène d’une espèce à une autre, et quels sont les bénéfices et les limites des biotechnologies modernes ?",
+  "schemas": [
+    {
+      "id": "svt-30-transgenese-insuline",
+      "titre": "Étapes de la transgenèse bactérienne : production d’insuline humaine recombinante",
+      "type": "svg",
+      "svgCode": "<svg viewBox=\"0 0 760 320\" xmlns=\"http://www.w3.org/2000/svg\" role=\"img\" aria-label=\"Transgenèse bactérienne pour produire l'insuline\">\n  <rect width=\"760\" height=\"320\" fill=\"#ffffff\"/>\n  <text x=\"380\" y=\"24\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"13\" font-weight=\"700\" fill=\"#1e3a5f\">Production d’insuline humaine par transgenèse bactérienne (E. coli)</text>\n\n  <!-- Step 1: Gene d'interet humain -->\n  <rect x=\"20\" y=\"46\" width=\"150\" height=\"92\" rx=\"10\" fill=\"#fdf2f8\" stroke=\"#be185d\" stroke-width=\"1.6\"/>\n  <circle cx=\"38\" cy=\"66\" r=\"10\" fill=\"#be185d\"/><text x=\"38\" y=\"70\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#fff\">1</text>\n  <text x=\"104\" y=\"69\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#9d174d\">Cellule humaine</text>\n  <line x1=\"42\" y1=\"98\" x2=\"148\" y2=\"98\" stroke=\"#be185d\" stroke-width=\"4\" stroke-linecap=\"round\"/>\n  <text x=\"95\" y=\"122\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" fill=\"#334155\">Gène de l’insuline</text>\n\n  <!-- Step 2: Plasmide bacterien -->\n  <rect x=\"20\" y=\"166\" width=\"150\" height=\"104\" rx=\"10\" fill=\"#eff6ff\" stroke=\"#1d4ed8\" stroke-width=\"1.6\"/>\n  <circle cx=\"38\" cy=\"186\" r=\"10\" fill=\"#1d4ed8\"/><text x=\"38\" y=\"190\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#fff\">2</text>\n  <text x=\"104\" y=\"189\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#1e3a5f\">Plasmide (vecteur)</text>\n  <circle cx=\"95\" cy=\"226\" r=\"20\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"3.5\" stroke-dasharray=\"105 22\"/>\n  <text x=\"95\" y=\"260\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9\" fill=\"#475569\">Ouvert par enzyme de restriction</text>\n\n  <!-- Arrows to Step 3 -->\n  <path d=\"M170 92 L238 142\" stroke=\"#be185d\" stroke-width=\"2\" marker-end=\"url(#arr30m)\"/>\n  <path d=\"M170 218 L238 168\" stroke=\"#1d4ed8\" stroke-width=\"2\" marker-end=\"url(#arr30b)\"/>\n\n  <!-- Step 3: Plasmide recombinant (ADN ligase) -->\n  <rect x=\"244\" y=\"102\" width=\"156\" height=\"114\" rx=\"10\" fill=\"#f5f3ff\" stroke=\"#7c3aed\" stroke-width=\"1.8\"/>\n  <circle cx=\"264\" cy=\"122\" r=\"10\" fill=\"#7c3aed\"/><text x=\"264\" y=\"126\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#fff\">3</text>\n  <text x=\"330\" y=\"125\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#5b21b6\">Plasmide recombinant</text>\n  <circle cx=\"322\" cy=\"166\" r=\"24\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"3.5\"/>\n  <path d=\"M322 142 A24 24 0 0 1 346 166\" fill=\"none\" stroke=\"#be185d\" stroke-width=\"5\"/>\n  <text x=\"322\" y=\"206\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9\" fill=\"#475569\">Collé par l’ADN ligase</text>\n\n  <!-- Arrow to Step 4 -->\n  <path d=\"M400 159 L436 159\" stroke=\"#1e3a5f\" stroke-width=\"2\" marker-end=\"url(#arr30n)\"/>\n\n  <!-- Step 4: Transformation bacterienne -->\n  <rect x=\"442\" y=\"102\" width=\"138\" height=\"114\" rx=\"10\" fill=\"#f0fdf4\" stroke=\"#0f766e\" stroke-width=\"1.8\"/>\n  <circle cx=\"462\" cy=\"122\" r=\"10\" fill=\"#0f766e\"/><text x=\"462\" y=\"126\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#fff\">4</text>\n  <text x=\"520\" y=\"125\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#0f766e\">Bactérie OGM</text>\n  <!-- E. coli shape -->\n  <rect x=\"470\" y=\"144\" width=\"82\" height=\"40\" rx=\"20\" fill=\"#dcfce7\" stroke=\"#0f766e\" stroke-width=\"2\"/>\n  <circle cx=\"511\" cy=\"164\" r=\"11\" fill=\"none\" stroke=\"#1d4ed8\" stroke-width=\"2.2\"/>\n  <path d=\"M511 153 A11 11 0 0 1 522 164\" fill=\"none\" stroke=\"#be185d\" stroke-width=\"3.2\"/>\n  <text x=\"511\" y=\"206\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9\" fill=\"#475569\">Transformation (E. coli)</text>\n\n  <!-- Arrow to Step 5 -->\n  <path d=\"M580 159 L608 159\" stroke=\"#1e3a5f\" stroke-width=\"2\" marker-end=\"url(#arr30n)\"/>\n\n  <!-- Step 5: Fermenteur & Insuline -->\n  <rect x=\"614\" y=\"82\" width=\"128\" height=\"154\" rx=\"10\" fill=\"#fefce8\" stroke=\"#ca8a04\" stroke-width=\"1.8\"/>\n  <circle cx=\"634\" cy=\"102\" r=\"10\" fill=\"#ca8a04\"/><text x=\"634\" y=\"106\" text-anchor=\"middle\" font-size=\"10\" font-weight=\"700\" fill=\"#fff\">5</text>\n  <text x=\"688\" y=\"105\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"10\" font-weight=\"700\" fill=\"#92400e\">Fermenteur</text>\n  <rect x=\"646\" y=\"120\" width=\"64\" height=\"62\" rx=\"8\" fill=\"#fef08a\" stroke=\"#a16207\" stroke-width=\"1.5\"/>\n  <text x=\"678\" y=\"146\" text-anchor=\"middle\" font-size=\"9.5\" font-weight=\"700\" fill=\"#854d0e\">Clonage</text>\n  <text x=\"678\" y=\"162\" text-anchor=\"middle\" font-size=\"9\" fill=\"#854d0e\">+ Synthèse</text>\n  <text x=\"678\" y=\"204\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9.5\" font-weight=\"700\" fill=\"#b91c1c\">Insuline humaine</text>\n  <text x=\"678\" y=\"219\" text-anchor=\"middle\" class=\"svt-label-text\" font-family=\"system-ui,sans-serif\" font-size=\"9\" fill=\"#475569\">purifiée (médicament)</text>\n\n  <text x=\"380\" y=\"300\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"10\" fill=\"#475569\">La transgenèse fonctionne car le code génétique est UNIVERSEL : une bactérie sait lire un gène humain.</text>\n\n  <defs>\n    <marker id=\"arr30m\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#be185d\"/></marker>\n    <marker id=\"arr30b\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#1d4ed8\"/></marker>\n    <marker id=\"arr30n\" viewBox=\"0 0 10 10\" refX=\"8\" refY=\"5\" markerWidth=\"6\" markerHeight=\"6\" orient=\"auto-start-reverse\"><path d=\"M0 1 L10 5 L0 9 z\" fill=\"#1e3a5f\"/></marker>\n  </defs>\n</svg>",
+      "legende": [
+        {
+          "num": 1,
+          "label": "Isolement du gène d’intérêt (gène de l’insuline humaine, sans introns via ADNc)"
+        },
+        {
+          "num": 2,
+          "label": "Ouverture d’un plasmide bactérien par la même enzyme de restriction (ciseaux moléculaires)"
+        },
+        {
+          "num": 3,
+          "label": "Insertion du gène dans le plasmide grâce à l’ADN ligase (colle moléculaire) → plasmide recombinant"
+        },
+        {
+          "num": 4,
+          "label": "Introduction du plasmide recombinant dans la bactérie hôte E. coli (transformation)"
+        },
+        {
+          "num": 5,
+          "label": "Multiplication en fermenteur, expression du transgène et purification de l’insuline humaine"
+        }
+      ]
+    }
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Quel est le rôle d’une enzyme de restriction en génie génétique ?",
+      "options": [
+        "Coller deux fragments d’ADN",
+        "Couper l’ADN au niveau d’une séquence précise (ciseaux moléculaires)",
+        "Traduire l’ARNm en protéine",
+        "Détruire les bactéries"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les enzymes de restriction reconnaissent des séquences palindromiques spécifiques et coupent l’ADN à cet endroit."
+    },
+    {
+      "question": "Quelle propriété fondamentale du vivant permet à une bactérie de fabriquer une protéine humaine ?",
+      "options": [
+        "La méiose",
+        "L’universalité du code génétique",
+        "La photosynthèse",
+        "La respiration anaérobie"
+      ],
+      "correctIndex": 1,
+      "explanation": "Un même codon d’ARNm code pour le même acide aminé chez presque tous les êtres vivants."
+    },
+    {
+      "question": "Quelle enzyme soude le gène d’intérêt dans le plasmide ouvert ?",
+      "options": [
+        "L’amylase",
+        "L’ADN ligase",
+        "La pepsine",
+        "La trypsine"
+      ],
+      "correctIndex": 1,
+      "explanation": "L’ADN ligase établit les liaisons covalentes entre les extrémités du gène et celles du plasmide."
+    }
   ],
   "sections": [
     {
-      "titre": "1. Les outils fondamentaux du génie génétique",
-      "explication_complete": [
-        "Le génie génétique, ou technologie de l'ADN recombinant, regroupe l'ensemble des méthodes permettant d'isoler, de modifier, de multiplier et de transférer un gène d'un organisme à un autre. Pour manipuler le matériel génétique avec une précision microscopique, les biologistes utilisent des enzymes spécifiques et des vecteurs moléculaires.",
-        "Les enzymes de restriction, découvertes chez les bactéries, agissent comme des ciseaux moléculaires. Ce sont des endonucléases capables de reconnaître des séquences nucléotidiques spécifiques de l'ADN double brin, souvent constituées de 4 à 8 paires de bases et présentant une symétrie de type palindrome. En coupant les liaisons phosphodiester, ces enzymes génèrent soit des bouts francs, soit des bouts cohésifs (ou 'sticky ends') qui facilitent grandement l'insertion ultérieure d'un gène étranger.",
-        "Une fois le fragment d'intérêt isolé, il doit être soudé à une molécule d'ADN vecteur, généralement un plasmide circulaire extrait de bactéries. L'enzyme ADN ligase joue alors le rôle de colle moléculaire en catalysant la formation de liaisons phosphodiester entre les extrémités compatibles du gène étranger et du plasmide ouvert. Ce processus génère une molécule d'ADN recombinant prête à être introduite dans une cellule hôte par transformation."
+      "chiffre": "I",
+      "titre": "Les outils moléculaires et les étapes de la transgenèse",
+      "chapeau": "Transférer un gène d’un être vivant à un autre requiert des outils enzymatiques de précision et un véhicule capable de pénétrer dans la cellule receveuse.",
+      "schema_ids": [
+        "svt-30-transgenese-insuline"
       ],
-      "encadres": [
+      "sous_sections": [
         {
-          "type": "REGLE",
-          "titre": "Spécificité des enzymes de restriction",
-          "contenu": "Une enzyme de restriction coupe toujours l'ADN au niveau de sa séquence cible spécifique, appelée site de restriction. Par exemple, l'enzyme EcoRI reconnait et coupe la séquence palindromique 5'-GAATTC-3' entre la guanine et l'adénine."
+          "lettre": "A",
+          "titre": "Les trois outils indispensables du génie génétique",
+          "paragraphes": [
+            "1. **Les enzymes de restriction (« ciseaux moléculaires »)** : enzymes bactériennes capables de couper l’ADN double brin au niveau de séquences précises appelées **sites de restriction**, laissant souvent des extrémités cohésives complémentaires.",
+            "2. **L’ADN ligase (« colle moléculaire »)** : enzyme qui soude de façon covalente le gène d’intérêt dans le vecteur ouvert par la même enzyme de restriction.",
+            "3. **Le vecteur de transfert** : molécule d’ADN capable de transporter le gène d’intérêt dans la cellule hôte et de s’y répliquer — le plus souvent un **plasmide** (petit ADN circulaire bactérien) ou un **virus rendu inoffensif**."
+          ]
         },
         {
-          "type": "METHODE",
-          "titre": "Choix d'un vecteur plasmidique",
-          "contenu": "Un bon vecteur de clonage doit posséder un origen de réplication, un site de clonage multiple (polylinker) contenant des sites de restriction uniques, et un gène de sélection (comme la résistance à un antibiotique) permettant d'identifier les cellules transformées."
+          "lettre": "B",
+          "titre": "Les 5 étapes de la transgenèse bactérienne (exemple de l’insuline)",
+          "paragraphes": [
+            "1. **Isolement du gène d’intérêt** (gène de l’insuline humaine, obtenu par transcription inverse de l’ARNm en ADNc pour éliminer les introns que les bactéries ne savent pas épisser).\n2. **Ouverture du plasmide** bactérien à l’aide de la même enzyme de restriction.\n3. **Recombinaison** : insertion du gène dans le plasmide par l’**ADN ligase** → **plasmide recombinant**.\n4. **Transformation** : introduction du plasmide recombinant dans des bactéries *Escherichia coli* et sélection des bactéries transformées (grâce à un gène marqueur de résistance).\n5. **Production en fermenteur** : les bactéries se multiplient massivement et traduisent le gène humain en **insuline humaine purifiée**, identique à l’insuline pancréatique et sans risque allergique."
+          ]
         }
       ],
-      "formules": [
-        "\\text{ADN}_{\text{cible}} + \\text{ADN}_{\text{vecteur}} \\xrightarrow{\\text{Ligase}} \\text{ADN recombinant}"
+      "encadres_svt": [
+        {
+          "type": "definition",
+          "titre": "OGM (ORGANISME GÉNÉTIQUEMENT MODIFIÉ)",
+          "contenu": "Organisme vivant (bactérie, plante ou animal) dont le patrimoine génétique a été modifié par l’Homme par génie génétique (insertion, suppression ou modification précise d’un gène)."
+        }
       ]
     },
     {
-      "titre": "2. Les étapes de la transgenèse et expression protéique",
-      "explication_complete": [
-        "La transgenèse est le transfert d'un gène (le transgène) provenant d'un organisme donateur vers un organisme receveur, qui acquiert ainsi de nouvelles propriétés phénotypiques. Le processus se déroule en plusieurs étapes rigoureusement planifiées : l'isolement du gène d'intérêt, son insertion dans un vecteur, l'introduction de ce vecteur dans la cellule hôte, et enfin la sélection et la culture des cellules génétiquement modifiées.",
-        "Dans le cas de la production d'insuline humaine par la bactérie Escherichia coli, le gène codant pour l'insuline est isolé et inséré dans un plasmide bactérien sous le contrôle d'un promoteur puissant. Les bactéries sont ensuite rendues perméables (rendues compétentes par un choc thermique ou chimique) afin d'assimiler le plasmide recombinant. Cultivées en fermenteurs géants, ces bactéries se multiplient rapidement et synthétisent l'insuline humaine en grande quantité.",
-        "Pour les plantes, comme le cotonnier ou le mil transgénique, la bactérie Agrobacterium tumefaciens est souvent utilisée comme vecteur naturel pour transférer le gène d'intérêt (par exemple le gène Bt conférant une résistance aux insectes ravageurs) dans le génome des cellules végétales cultivées in vitro, lesquelles redonneront des plantes entières par totipotence."
-      ],
-      "encadres": [
+      "chiffre": "II",
+      "titre": "Applications majeures des biotechnologies modernes",
+      "chapeau": "De la médecine de pointe à l’agronomie et à la police scientifique, le génie génétique transforme de nombreux secteurs.",
+      "sous_sections": [
         {
-          "type": "EXEMPLE_RESOLU",
-          "titre": "Production industrielle d'insuline",
-          "contenu": "Le gène humain de l'insuline est cloné dans un plasmide d'E. coli. Grâce au code génétique universel, la machinerie ribosomique de la bactérie transcrit et traduit le gène humain en insuline bioactive, identique à celle produite par le pancréas humain."
+          "lettre": "A",
+          "titre": "Applications médicales et pharmaceutiques",
+          "paragraphes": [
+            "- **Protéines thérapeutiques recombinantes** : insuline humaine (diabète), hormone de croissance, facteur VIII (hémophilie), érythropoïétine (EPO).",
+            "- **Vaccins recombinants et à ARNm** : ex. vaccin contre l’hépatite B produit par des levures transgéniques exprimant un antigène viral de surface (sans virus entier), vaccins à ARNm.",
+            "- **Thérapie génique** : introduction d’un allèle sain dans les cellules d’un patient atteint d’une maladie génétique (ex. essais sur la drépanocytose ou les déficits immunitaires sévères)."
+          ]
         },
         {
-          "type": "ATTENTION",
-          "titre": "Le code génétique universel",
-          "contenu": "La transgenèse repose sur l'universalité du code génétique : un même codon code pour le même acide aminé chez la quasi-totalité des êtres vivants, ce qui permet à une bactérie de lire un gène humain ou animal."
+          "lettre": "B",
+          "titre": "Applications agronomiques et empreintes génétiques (PCR)",
+          "paragraphes": [
+            "- **Plantes transgéniques (OGM agricoles)** : transfert de gènes (souvent via la bactérie *Agrobacterium tumefaciens*) conférant une résistance à des insectes ravageurs (maïs ou coton Bt produisant une protéine insecticide de *Bacillus thuringiensis*), une tolérance à la sécheresse ou un enrichissement nutritionnel (riz doré riche en provitamine A).",
+            "- **Empreintes génétiques et PCR** : l’amplification d’ADN par **PCR** (*Polymerase Chain Reaction*) suivie d’une électrophorèse permet d’identifier un individu avec une quasi-certitude (recherche de paternité, médecine légale, diagnostic rapide d’agents infectieux)."
+          ]
         }
       ],
-      "formules": [
-        "\\text{ADN} \\xrightarrow{\\text{Transcription}} \\text{ARNm} \\xrightarrow{\\\text{Traduction}} \\text{Protéine recombinante}"
+      "encadres_svt": [
+        {
+          "type": "synthese",
+          "titre": "POURQUOI UTILISER L’ADNc CHEZ LES BACTÉRIES ?",
+          "contenu": "Les gènes eucaryotes (humains) contiennent des **introns** (séquences non codantes) que les bactéries ne savent pas exciser. On synthétise donc une copie ADN sans introns (**ADNc**) à partir de l’ARNm mûr grâce à la **transcriptase inverse** avant de l’insérer dans le plasmide."
+        }
       ]
     },
     {
-      "titre": "3. Applications médicales, agronomiques et judiciaires",
-      "explication_complete": [
-        "Les biotechnologies modernes révolutionnent la médecine à travers la pharmacogénétique et la thérapie génique. Outre l'insuline, le génie génétique permet de produire des hormones de croissance, des interférons, des vaccins recombinants (comme celui contre l'hépatite B) et des anticorps monoclonaux utilisés en oncologie. La PCR (Polymerase Chain Reaction ou réaction de polymérisation en chaîne) permet d'amplifier de manière exponentielle de minuscules quantités d'ADN.",
-        "Dans le domaine agronomique, les organismes génétiquement modifiés (OGM) sont développés pour faire face aux défis climatiques et alimentaires mondiaux, notamment en Afrique sub-saharienne. On cherche à obtenir des variétés résistantes à la sécheresse, aux sols salins ou aux ravageurs comme la pyrale du maïs, réduisant ainsi l'utilisation de pesticides chimiques nocifs pour l'environnement.",
-        "Sur le plan médico-légal et judiciaire, l'analyse des empreintes génétiques (profils ADN par électrophorèse des fragments de restriction ou analyse des STR) est devenue un outil incontournable pour l'identification des individus, la recherche de paternité et la résolution d'enquêtes criminelles."
-      ],
-      "encadres": [
+      "chiffre": "III",
+      "titre": "Enjeux écologiques, sanitaires et bioéthiques",
+      "chapeau": "Si les biotechnologies offrent des progrès considérables, leur déploiement soulève des questions légitimes encadrées par le principe de précaution et des lois de bioéthique.",
+      "sous_sections": [
         {
-          "type": "REGLE",
-          "titre": "Principe de la PCR",
-          "contenu": "La PCR imite la réplication cellulaire in vitro en cycles thermiques successifs : dénaturation de l'ADN à $95^{\\circ}\\text{C}$, hybridation des amorces à environ $55-60^{\\circ}\\text{C}$, et élongation par une ADN polymérase thermostable à $72^{\\circ}\\text{C}$."
-        },
-        {
-          "type": "METHODE",
-          "titre": "Lecture d'une empreinte ADN",
-          "contenu": "Les fragments d'ADN digérés par des enzymes de restriction sont séparés par électrophorèse sur gel d'agarose selon leur taille. Les fragments les plus petits migrent plus rapidement vers le pôle positif, formant un profil de bandes unique pour chaque individu."
+          "lettre": "A",
+          "titre": "Débats autour des OGM agricoles et de la bioéthique",
+          "paragraphes": [
+            "- **Enjeux écologiques et agronomiques** : risque de dissémination de transgènes vers des espèces sauvages apparentées (flux de gènes), apparition d’insectes résistants aux toxines Bt, dépendance économique des agriculteurs vis-à-vis des semences brevetées.",
+            "- **Enjeux bioéthiques en médecine** : interdiction du clonage reproductif humain et de la modification génétique héréditaire (eugénisme) ; protection de la confidentialité des données génétiques individuelles."
+          ]
         }
       ],
-      "formules": [
-        "N = N_0 \\times 2^n"
+      "encadres_svt": [
+        {
+          "type": "attention",
+          "titre": "RECHERCHE EN BIOTECHNOLOGIES AU SÉNÉGAL",
+          "contenu": "Au Sénégal, l’ISRA (Institut Sénégalais de Recherches Agricoles) et l’Institut Pasteur de Dakar (production de vaccins et diagnostic moléculaire par PCR) mobilisent les biotechnologies pour la sécurité alimentaire (sélection de variétés de mil et d’arachide résistantes à la sécheresse) et la souveraineté sanitaire en Afrique de l’Ouest."
+        }
       ]
+    }
+  ],
+  "conclusion": "Grâce aux enzymes de restriction, aux ligases, aux vecteurs et à l’universalité du code génétique, les biotechnologies permettent de produire des médicaments sûrs, d’améliorer certaines cultures et d’affiner le diagnostic médical. Leur développement doit toutefois rester guidé par la rigueur scientifique, la souveraineté économique et le respect strict de la bioéthique. Vous venez ainsi d’achever l’ensemble des 30 chapitres du programme officiel de SVT de Terminale !",
+  "vocabulaire": [
+    {
+      "mot": "Transgenèse",
+      "sens": "Transfert d’un gène d’une espèce donneuse dans le génome d’une espèce receveuse."
     },
     {
-      "titre": "4. Enjeux écologiques, sanitaires et bioéthiques",
-      "explication_complete": [
-        "Malgré leurs immenses promesses, les biotechnologies et le génie génétique soulèvent des débats éthiques et écologiques profonds. L'introduction d'espèces végétales génétiquement modifiées dans les écosystèmes naturels pose la question du flux de gènes vers les espèces sauvages apparentées, ce qui pourrait engendrer l'apparition de 'super-mauvaises herbes' résistantes aux herbicides.",
-        "Sur le plan sanitaire, le risque d'allergénicité ou de résistance aux antibiotiques (liée à l'utilisation de gènes marqueurs de résistance lors de la sélection des OGM) fait l'objet d'une surveillance stricte par les agences sanitaires internationales et nationales, comme l'ANRSA au Sénégal.",
-        "Sur le plan bioéthique, les limites de la manipulation du vivant, la brevetabilité du vivant par des firmes multinationales, et les dérives potentielles de la thérapie génique germinale humaine exigent l'établissement de réglementations internationales rigoureuses pour protéger la dignité humaine et la biodiversité."
-      ],
-      "encadres": [
-        {
-          "type": "ATTENTION",
-          "titre": "Contamination des cultures conventionnelles",
-          "contenu": "Le pollen des plantes OGM disséminé par le vent ou les insectes peut féconder des champs de cultures traditionnelles ou biologiques, posant un défi majeur pour la souveraineté des semences paysannes."
-        }
-      ],
-      "formules": []
+      "mot": "Enzyme de restriction",
+      "sens": "Enzyme coupant l’ADN au niveau d’une séquence nucléotidique spécifique."
+    },
+    {
+      "mot": "ADN ligase",
+      "sens": "Enzyme soudant deux fragments d’ADN par des liaisons covalentes."
+    },
+    {
+      "mot": "Plasmide",
+      "sens": "Petite molécule d’ADN circulaire extrachromosomique présente chez les bactéries, utilisée comme vecteur."
+    },
+    {
+      "mot": "PCR",
+      "sens": "Réaction de polymérisation en chaîne permettant d’amplifier des millions de copies d’un fragment d’ADN."
+    },
+    {
+      "mot": "Thérapie génique",
+      "sens": "Introduction d’un gène médicament (allèle sain) dans les cellules d’un patient pour traiter une maladie."
     }
   ],
   "exercices": [
     {
       "numero": 1,
-      "type": "Application",
-      "titre": "Action d'une enzyme de restriction",
-      "enonce": "Un laboratoire de biotechnologie à Dakar étudie un plasmide circulaire contenant la séquence palindromique 5'-GAATTC-3'. L'enzyme EcoRI est ajoutée au milieu réactionnel. Sachant que cette séquence apparait exactement 2 fois sur le plasmide, calculez le nombre de fragments d'ADN obtenus après action de l'enzyme.",
-      "corrige_etapes": [
-        "1. Identifier la nature du vecteur : le plasmide est une molécule d'ADN circulaire.",
-        "2. Compter les sites de coupure : l'enzyme EcoRI effectue 2 coupures sur le cercle.",
-        "3. Appliquer la règle topologique : couper un cercle en 2 points distincts génère 2 fragments distincts.",
-        "Conclusion : Le milieu contient 2 fragments d'ADN linéaire."
-      ],
-      "necessite_schema": false,
-      "description_schema": ""
+      "niveau": "Application",
+      "titre": "Associer chaque outil du génie génétique à sa fonction",
+      "enonce": "Associez chaque élément à son rôle : (1) Enzyme de restriction ; (2) ADN ligase ; (3) Plasmide ; (4) Transcriptase inverse.",
+      "corrige": "(1) **Enzyme de restriction** : coupe l’ADN à des sites précis (« ciseaux ») ; (2) **ADN ligase** : colle le transgène dans le vecteur (« colle ») ; (3) **Plasmide** : transporte le transgène dans la bactérie (vecteur) ; (4) **Transcriptase inverse** : synthétise l’ADNc sans introns à partir de l’ARNm mûr.",
+      "necessite_schema": false
     },
     {
       "numero": 2,
-      "type": "Application",
-      "titre": "Amplification par PCR dans un laboratoire de Thiès",
-      "enonce": "Un technicien réalise une analyse PCR pour détecter un agent pathogène. Au départ, le tube contient une seule molécule d'ADN cible ($N_0 = 1$). Si la réaction subit 30 cycles complets d'amplification thermique, déterminez le nombre total de copies d'ADN obtenues.",
-      "corrige_etapes": [
-        "1. Rappeler la formule de l'amplification exponentielle par PCR : $N = N_0 \\times 2^n$.",
-        "2. Remplacer par les valeurs numériques : $N_0 = 1$ et $n = 30$.",
-        "3. Calculer la puissance : $2^{30} = 1073741824$.",
-        "Conclusion : On obtient environ $1,07 \\times 10^9$ copies de la molécule d'ADN après 30 cycles."
-      ],
-      "necessite_schema": false,
-      "description_schema": ""
+      "niveau": "Application",
+      "titre": "Pourquoi couper le gène et le plasmide avec la même enzyme de restriction ?",
+      "enonce": "Lors de la construction d’un plasmide recombinant, pourquoi utilise-t-on obligatoirement la **même** enzyme de restriction pour isoler le gène d’intérêt et pour ouvrir le plasmide ?",
+      "corrige": "La même enzyme de restriction génère des **extrémités cohésives complémentaires** (mêmes bases appariables) sur le gène et sur le plasmide, permettant leur appariement précis avant soudure par l’ADN ligase.",
+      "necessite_schema": false
     },
     {
       "numero": 3,
-      "type": "Approfondissement",
-      "titre": "Conception d'un plasmide recombinant",
-      "enonce": "Pour produire une protéine vaccinale, on souhaite insérer un gène d'intérêt mesurant 1500 paires de bases (pb) dans un plasmide de 3500 pb. Le plasmide possède un site unique pour l'enzyme BamHI. Décrivez les étapes expérimentales de l'insertion et calculez la taille finale du plasmide recombinant.",
-      "corrige_etapes": [
-        "1. Digestion du plasmide par BamHI pour l'ouvrir à son site unique.",
-        "2. Digestion du fragment d'ADN contenant le gène d'intérêt par la même enzyme BamHI pour générer des bouts cohésifs compatibles.",
-        "3. Action de l'ADN ligase pour souder le gène au plasmide ouvert.",
-        "4. Calcul de la taille : \\text{Taille finale} = \\text{Taille du plasmide} + \\text{Taille du gène} = 3500 + 1500 = 5000\\text{ pb}.",
-        "Conclusion : Le plasmide recombinant mesure 5000 paires de bases."
-      ],
-      "necessite_schema": true,
-      "description_schema": "Schéma annoté montrant le plasmide circulaire ouvert par BamHI, l'insertion du gène d'intérêt et le nouveau plasmide recombinant circulaire."
+      "niveau": "Approfondissement",
+      "titre": "Intérêt de l’insuline recombinante face à l’insuline animale",
+      "enonce": "Avant 1982, les diabétiques étaient traités avec de l’insuline extraite du pancréas de porc ou de bœuf. Citez deux avantages majeurs de l’insuline humaine produite par transgenèse bactérienne.",
+      "corrige": "1. **Tolérance immunitaire parfaite** : la séquence d’acides aminés est 100 % humaine, évitant les réactions allergiques ou anticorps anti-insuline animale.\n2. **Production illimitée, pure et sans risque de transmission d’agents infectieux animaux** grâce à la culture rapide de bactéries en fermenteurs.",
+      "necessite_schema": false
     },
     {
       "numero": 4,
-      "type": "Sujet_Examen",
-      "titre": "Analyse d'une empreinte génétique et recherche médico-légale à Saint-Louis",
-      "enonce": "Dans le cadre d'une enquête judiciaire à Saint-Louis, un échantillon d'ADN prélevé sur une scène de crime est comparé à l'ADN de trois suspects par électrophorèse sur gel d'agarose après action d'enzymes de restriction. Le profil de migration montre que les bandes de l'échantillon du crime coïncident parfaitement avec celles du suspect B. Expliquez le principe de l'électrophorèse et concluez quant à l'identification du coupable.",
-      "corrige_etapes": [
-        "1. Principe de l'électrophorèse : sous l'effet d'un champ électrique, les fragments d'ADN chargés négativement migrent vers l'anode à travers un gel. Les plus petits fragments cheminent plus vite.",
-        "2. Analyse comparative : chaque individu possède un profil de restriction unique en raison du polymorphisme de l'ADN.",
-        "3. Confrontation des résultats : l'identité parfaite des profils migratoires entre la scène de crime et le suspect B indique une correspondance génétique totale.",
-        "Conclusion : Le suspect B est formellement relié à la scène de crime par son empreinte génétique."
-      ],
-      "necessite_schema": true,
-      "description_schema": "Schéma d'une cuve d'électrophorèse avec les puits de dépôt, le sens de migration vers le pôle positif et les profils de bandes comparatifs des trois suspects et de l'échantillon."
+      "niveau": "Approfondissement",
+      "titre": "Rôle d’un gène marqueur sur un plasmide recombinant",
+      "enonce": "Lors de la transformation bactérienne, seule une faible proportion des bactéries intègre réellement le plasmide recombinant. Comment sélectionne-t-on ces bactéries transformées ?",
+      "corrige": "Le plasmide porte un **gène marqueur** (souvent un gène de résistance à un antibiotique précis, ex. ampicilline). En cultivant les bactéries sur un milieu contenant cet antibiotique, seules les bactéries ayant intégré le plasmide recombinant survivent et forment des colonies.",
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "niveau": "Sujet_Examen",
+      "titre": "Type BAC S2 — Maïs Bt et enjeux écologiques",
+      "enonce": "Pour protéger le maïs contre un insecte ravageur (la pyrale), on a introduit dans son génome le gène *cry* issu de la bactérie du sol *Bacillus thuringiensis*, qui code une protéine toxique uniquement pour les larves de cet insecte.\n1. Nommez la technique utilisée et expliquez pourquoi le maïs est capable de produire une protéine bactérienne.\n2. Citez deux avantages agronomiques et deux risques écologiques ou économiques associés à cette culture OGM.",
+      "corrige": "1. Il s’agit d’une **transgenèse** (création d’un OGM). Le maïs sait lire le gène bactérien grâce à l’**universalité du code génétique**.\n2. **Avantages** : réduction de l’épandage d’insecticides chimiques et diminution des pertes de récoltes. **Risques** : apparition progressive d’insectes résistants à la toxine Bt, toxicité éventuelle sur des insectes non cibles ou flux de gènes vers des variétés locales, et dépendance économique des agriculteurs aux semences brevetées.",
+      "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "niveau": "Sujet_Examen",
+      "titre": "Type BAC S2 — Identification par empreinte génétique (PCR)",
+      "enonce": "Lors d’une enquête médico-légale, une trace infime de sang est retrouvée. On amplifie des séquences polymorphes de l’ADN par PCR puis on compare le profil électrophorétique à celui de 3 suspects A, B et C : toutes les bandes de la trace coïncident exactement avec celles du suspect B.\n1. Quel est le rôle de la PCR dans cette analyse ?\n2. Quelle conclusion peut-on tirer concernant le suspect B et pourquoi cette méthode est-elle fiable ?",
+      "corrige": "1. La **PCR** permet de copier des millions de fois les fragments d’ADN présents en quantité infime dans la trace de sang afin de les rendre détectables par électrophorèse.\n2. Le profil du suspect B correspond exactement à la trace biologique (forte présomption que le sang provient de B). Cette méthode est extrêmement fiable car la combinaison des régions hypervariables de l’ADN est **propre à chaque individu** (à l’exception des vrais jumeaux).",
+      "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "Quel est le rôle principal des enzymes de restriction en génie génétique ?",
+      "question": "Que signifie le sigle OGM ?",
       "options": [
-        "Synthétiser de l'ARN à partir d'ADN",
-        "Couper l'ADN en des sites de séquences spécifiques",
-        "Relier deux fragments d'ADN entre eux",
-        "Dupliquer l'ADN à haute température"
+        "Organe Génétiquement Mûr",
+        "Organisme Génétiquement Modifié",
+        "Outil Génétique Moléculaire",
+        "Ovule à Gène Muté"
       ],
       "correctIndex": 1,
-      "explanation": "Les enzymes de restriction agissent comme des ciseaux moléculaires coupant l'ADN au niveau de palindromes spécifiques."
+      "explanation": "OGM = Organisme Génétiquement Modifié par génie génétique."
     },
     {
-      "question": "Quelle enzyme est utilisée pour souder un gène d'intérêt dans un plasmide ?",
+      "question": "Quels outils servent de « ciseaux moléculaires » en transgenèse ?",
       "options": [
-        "L'ADN polymérase",
-        "L'ARN polymérase",
-        "L'ADN ligase",
-        "La transcriptase inverse"
-      ],
-      "correctIndex": 2,
-      "explanation": "L'ADN ligase catalyse la formation de liaisons phosphodiester pour souder les brins d'ADN."
-    },
-    {
-      "question": "Qu'appelle-t-on un plasmide en biologie moléculaire ?",
-      "options": [
-        "Une protéine de défense immunitaire",
-        "Une molécule d'ADN circulaire extrachromosomique bactérienne",
-        "Un organite cellulaire impliqué dans la respiration",
-        "Un fragment d'ARN messager viral"
+        "Les ligases",
+        "Les enzymes de restriction",
+        "Les plasmides",
+        "Les ribosomes"
       ],
       "correctIndex": 1,
-      "explanation": "Les plasmides sont des molécules d'ADN circulaire double brin naturellement présentes chez les bactéries et très utilisées comme vecteurs."
+      "explanation": "Les enzymes de restriction coupent l’ADN à des sites spécifiques."
     },
     {
-      "question": "Sur quelle propriété repose l'efficacité de la transgenèse entre espèces différentes ?",
+      "question": "Quel outil sert de « colle moléculaire » ?",
       "options": [
-        "L'universalité du code génétique",
-        "La ressemblance morphologique des espèces",
-        "La taille identique des génomes",
-        "La présence obligatoire de noyaux"
+        "L’ADN ligase",
+        "L’enzyme de restriction",
+        "L’ARN polymérase",
+        "L’amylase"
       ],
       "correctIndex": 0,
-      "explanation": "Le code génétique est universel : les codons codent pour les mêmes acides aminés chez presque tous les êtres vivants."
+      "explanation": "L’ADN ligase soude le transgène au vecteur."
     },
     {
-      "question": "Quel est le rôle de la PCR en biotechnologie ?",
+      "question": "Qu’est-ce qu’un plasmide ?",
       "options": [
-        "Détruire l'ADN indésirable",
-        "Amplifier de façon exponentielle une séquence d'ADN",
-        "Séparer les protéines selon leur masse",
-        "Mesurer la pression artérielle"
+        "Une protéine membranaire",
+        "Un petit ADN circulaire bactérien utilisé comme vecteur",
+        "Un virus humain",
+        "Une enzyme digestive"
       ],
       "correctIndex": 1,
-      "explanation": "La PCR permet de produire des millions de copies d'un segment d'ADN à partir d'une quantité infime."
+      "explanation": "Les plasmides bactériens sont les vecteurs les plus utilisés en transgenèse."
     },
     {
-      "question": "Quelle application illustre la production thérapeutique par génie génétique ?",
+      "question": "Pourquoi une bactérie peut-elle fabriquer de l’insuline humaine ?",
       "options": [
-        "La synthèse d'insuline humaine par des bactéries",
-        "La fabrication de ciment armé",
-        "La culture de riz sans eau",
-        "L'extraction du pétrole brut"
+        "Parce que le code génétique est universel",
+        "Parce que la bactérie possède un pancréas",
+        "Parce que l’ADN bactérien est identique à l’ADN humain",
+        "Parce que la méiose est rapide"
       ],
       "correctIndex": 0,
-      "explanation": "La production d'insuline recombinante par E. coli est l'une des applications médicales majeures des biotechnologies."
+      "explanation": "Le code génétique est universel : les mêmes codons désignent les mêmes acides aminés."
+    },
+    {
+      "question": "Pourquoi utilise-t-on de l’ADNc (sans introns) pour transformer une bactérie ?",
+      "options": [
+        "Les bactéries ne savent pas épisser les introns des gènes eucaryotes",
+        "L’ADNc est plus coloré",
+        "Les bactéries n’ont pas de ribosomes",
+        "Les introns sont toxiques"
+      ],
+      "correctIndex": 0,
+      "explanation": "L’ADNc issu de l’ARNm mûr ne contient que la séquence codante (exons)."
+    },
+    {
+      "question": "Quel est le rôle de la PCR ?",
+      "options": [
+        "Couper les protéines",
+        "Amplifier en millions de copies un fragment d’ADN ciblé",
+        "Tuer les bactéries",
+        "Fabriquer des anticorps"
+      ],
+      "correctIndex": 1,
+      "explanation": "La PCR multiplie exponentiellement une séquence d’ADN."
+    },
+    {
+      "question": "En quoi consiste la thérapie génique ?",
+      "options": [
+        "Prendre des antibiotiques",
+        "Introduire un allèle sain dans les cellules d’un patient pour corriger une maladie génétique",
+        "Faire une transfusion simple",
+        "Cultiver du maïs Bt"
+      ],
+      "correctIndex": 1,
+      "explanation": "La thérapie génique vise à compenser un gène défectueux par un gène fonctionnel."
+    },
+    {
+      "question": "Quelle bactérie du sol est utilisée comme vecteur naturel pour créer des plantes transgéniques ?",
+      "options": [
+        "Agrobacterium tumefaciens",
+        "Vibrio cholerae",
+        "Mycobacterium tuberculosis",
+        "Plasmodium falciparum"
+      ],
+      "correctIndex": 0,
+      "explanation": "Agrobacterium tumefaciens transfère naturellement une partie de son plasmide Ti dans les cellules végétales."
+    },
+    {
+      "question": "Quel est l’avantage du maïs Bt ?",
+      "options": [
+        "Il produit sa propre protéine insecticide contre certains ravageurs",
+        "Il pousse sans eau ni lumière",
+        "Il guérit le paludisme",
+        "Il n’a pas d’ADN"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le gène cry de Bacillus thuringiensis protège la plante contre la pyrale."
+    },
+    {
+      "question": "Deux individus ont-ils la même empreinte génétique (sauf exception) ?",
+      "options": [
+        "Oui, tous les humains",
+        "Non, chaque individu a une empreinte unique sauf les vrais jumeaux",
+        "Oui, tous les membres d’une même famille",
+        "Oui, tous les hommes"
+      ],
+      "correctIndex": 1,
+      "explanation": "Seuls les jumeaux monozygotes partagent exactement le même génome."
+    },
+    {
+      "question": "Quel enjeu majeur est associé aux OGM agricoles ?",
+      "options": [
+        "Risque de flux de gènes et dépendance aux semences brevetées",
+        "Disparition de la photosynthèse",
+        "Absence totale de rendement",
+        "Impossibilité de germer"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les débats portent sur la biodiversité, la résistance des ravageurs et l’indépendance économique des paysans."
     }
   ],
   "fiche_memo": [
-    "Le génie génétique modifie le génome des organismes par l'introduction d'ADN recombinant.",
-    "Les enzymes de restriction coupent l'ADN en des sites précis reconnaissant des séquences palindromiques.",
-    "L'ADN ligase soude les fragments d'ADN en recréant les liaisons phosphodiester.",
-    "Les plasmides servent de vecteurs pour transporter les gènes d'intérêt dans les cellules hôtes.",
-    "La PCR permet l'amplification thermique in vitro d'une séquence d'ADN ciblée.",
-    "L'universalité du code génétique garantit l'expression d'un transgène dans une cellule hétérologue."
+    "Principe fondamental : la transgenèse fonctionne grâce à l’**universalité du code génétique**.",
+    "Outils clés : **Enzyme de restriction** (coupe), **ADN ligase** (colle), **Plasmide / virus** (vecteur), **Transcriptase inverse** (ADNc sans introns).",
+    "5 étapes (ex. insuline) : Isolement du gène (ADNc) → Ouverture du plasmide → Plasmide recombinant (ligase) → Transformation d’*E. coli* → Culture en fermenteur & purification.",
+    "Applications : médicaments recombinants (insuline, vaccins), thérapie génique, OGM agricoles (maïs Bt, riz doré), empreintes génétiques (PCR).",
+    "Enjeux : bénéfices médicaux/agronomiques vs risques écologiques (flux de gènes, résistances), dépendance économique et limites bioéthiques."
   ],
   "lexique": [
     {
-      "terme": "ADN recombinant",
-      "definition": "Molécule d'ADN artificiellement créée en combinant des séquences provenant d'organismes différents."
+      "terme": "ADNc (ADN complémentaire)",
+      "definition": "ADN synthétisé à partir d’un ARNm mûr par la transcriptase inverse, dépourvu d’introns."
     },
     {
-      "terme": "Enzyme de restriction",
-      "definition": "Protéine endonucléase capable de couper l'ADN double brin au niveau de séquences nucléotidiques spécifiques."
+      "terme": "Site de restriction",
+      "definition": "Courte séquence palindromique d’ADN reconnue et coupée par une enzyme de restriction."
     },
     {
-      "terme": "Plasmide",
-      "definition": "Petite molécule d'ADN circulaire extrachromosomique autonome présente chez les bactéries."
+      "terme": "Bioéthique",
+      "definition": "Ensemble des règles morales et juridiques encadrant les applications des sciences du vivant à l’Homme."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Principe",
+      "front": "Pourquoi une bactérie sait-elle exprimer un gène humain ?",
+      "back": "Parce que le code génétique est universel."
     },
     {
-      "terme": "Transgenèse",
-      "definition": "Technique consistant à introduire un gène étranger dans le génome d'un organisme receveur."
+      "tag": "Outils",
+      "front": "Rôle respectif d’une enzyme de restriction et d’une ADN ligase ?",
+      "back": "Enzyme de restriction = coupe l’ADN à un site précis ; ADN ligase = soude le transgène au vecteur."
     },
     {
-      "terme": "PCR",
-      "definition": "Technique de biologie moléculaire permettant l'amplification génétique in vitro par cycles thermiques."
+      "tag": "ADNc",
+      "front": "Pourquoi utiliser l’ADNc plutôt que le gène génomique humain chez E. coli ?",
+      "back": "Parce que l’ADNc est dépourvu d’introns, que les bactéries sont incapables d’épisser."
     },
     {
-      "terme": "Vecteur",
-      "definition": "Molécule d'ADN (comme un plasmide ou un virus) utilisée pour transporter un gène étranger dans une cellule hôte."
+      "tag": "Vecteur",
+      "front": "Quel vecteur est utilisé en transgenèse bactérienne ?",
+      "back": "Un plasmide bactérien (petit ADN circulaire autoréplicatif)."
+    },
+    {
+      "tag": "PCR",
+      "front": "À quoi sert la PCR en génétique et médecine légale ?",
+      "back": "À amplifier exponentiellement une séquence précise d’ADN à partir d’une trace infime."
+    },
+    {
+      "tag": "Bioéthique",
+      "front": "Citez deux enjeux majeurs des OGM agricoles.",
+      "back": "Risques écologiques (flux de gènes, insectes résistants) et dépendance économique aux semences brevetées."
     }
   ],
   "metadata_future": {
     "wolof_pret": false
-  },
-  "partie": "Programme officiel",
-  "resume_court": "Étude approfondie des outils du génie génétique (enzymes de restriction, ligases, plasmides), des étapes de la transgenèse, de leurs applications médicales et agronomiques, ainsi que des enjeux bioéthiques."
+  }
 }
