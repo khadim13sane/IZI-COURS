@@ -1,255 +1,467 @@
 {
   "id": "3eme-ang-02-past-tenses",
   "niveau": "3eme",
-  "serie": "Tronc Commun",
+  "serie": "Collège — BFEM",
   "matiere": "anglais",
   "numero_chapitre": 2,
   "titre_chapitre": "Les temps du passé (The Past Tenses)",
   "duree_heures": 4,
+  "partie": "Partie 1 : Les temps et les modes",
+  "resume_court": "Maîtriser le Past Simple, le Past Continuous et le Past Perfect, leurs marqueurs (ago, yesterday, while, when, before, after, by the time) et leur combinaison dans un récit, pour réussir les exercices de grammaire et la rédaction narrative du BFEM.",
   "objectifs_pedagogiques": [
-    "Conjuguer les verbes reguliers et irreguliers au Past Simple avec did et didn't",
-    "Combiner Past Continuous et Past Simple avec when et while",
-    "Employer le Past Perfect pour marquer l'anteriorite d'une action passee"
+    "Employer le Past Simple (verbes réguliers et irréguliers) pour un événement daté et terminé.",
+    "Employer le Past Continuous pour une action en cours dans le passé ou une scène de fond.",
+    "Combiner Past Continuous et Past Simple avec while et when pour raconter une interruption.",
+    "Employer le Past Perfect pour marquer l'antériorité (le passé du passé) avec before, after, by the time, already.",
+    "Former correctement les négations et questions au passé (did + base verbale, wasn't / weren't, hadn't)."
   ],
   "prerequis": [
-    "Connaissance des verbes de base au present",
-    "Notion generale de chronologie",
-    "Maitrise des auxiliaires do et be au present"
+    "Conjugaison de be et have au passé (was / were, had).",
+    "Formes du prétérit et du participe passé des verbes irréguliers courants (go - went - gone, buy - bought - bought).",
+    "Présent simple et Present Perfect (chapitre 1)."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Last Sunday, Fatou ______ her grandmother in Kaolack.",
+      "options": [
+        "visits",
+        "visited",
+        "has visited",
+        "was visiting yesterday"
+      ],
+      "correctIndex": 1,
+      "explanation": "Last Sunday est un moment révolu précis : Past Simple (visited)."
+    },
+    {
+      "question": "I ______ my homework when the lights went out.",
+      "options": [
+        "did",
+        "was doing",
+        "had done",
+        "do"
+      ],
+      "correctIndex": 1,
+      "explanation": "Action en cours interrompue par une autre : Past Continuous (was doing)."
+    },
+    {
+      "question": "When we arrived at the station, the train ______.",
+      "options": [
+        "left",
+        "was leaving",
+        "had left",
+        "has left"
+      ],
+      "correctIndex": 2,
+      "explanation": "Le départ du train est antérieur à notre arrivée : Past Perfect (had left)."
+    }
   ],
   "sections": [
     {
-      "titre": "1. Past Simple : l'evenement date et termine",
+      "titre": "1. Past Simple : l'événement daté et terminé",
       "explication_complete": [
-        "Le Past Simple est le temps fondamental de la narration au passe en anglais. Il est utilise pour exprimer des actions ou des evenements termines et dates dans le passe, sans lien direct avec le present. La structure de la phrase affirmative depend de la nature du verbe : qu'il soit regulier ou irregulier.",
-        "Pour les verbes reguliers, on ajoute la terminaison -ed (ou simplement -d si le verbe se termine par un e muet) a la base verbale pour toutes les personnes. En revanche, les verbes irreguliers possedent leur propre forme preterit qu'il est imperatif d'apprendre par coeur.",
-        "A la forme negative et interrogative, le recours a l'auxiliaire do au preterit, soit did, est obligatoire. L'auxiliaire porte alors la marque du passe, et le verbe principal revient immediatement a sa base verbale."
+        "Le Past Simple (prétérit) exprime une action ou un état entièrement terminés, situés à un moment précis du passé, que ce moment soit mentionné ou non. Il s'emploie avec yesterday, last week, last year, in 2019, two days ago, when I was ten, the other day. Exemple : « Mamadou travelled to Ziguinchor last month ». Il sert aussi à raconter une succession d'événements dans un récit : She opened the door, looked around and called her brother.",
+        "Les verbes réguliers prennent -ed (work - worked). Attention à l'orthographe : on double la consonne finale après une voyelle brève accentuée (stop - stopped, plan - planned), on ajoute seulement -d après un -e muet (live - lived) et on transforme -y après consonne en -ied (study - studied, mais play - played). Les verbes irréguliers ont une forme propre à apprendre par cœur : go - went, see - saw, buy - bought, eat - ate, write - wrote, take - took, speak - spoke, know - knew, come - came, give - gave.",
+        "Pour la négation et la question, on utilise l'auxiliaire did, qui porte seul la marque du passé ; le verbe lexical revient à la base verbale. On dit « Did you go to the market? » (et non « Did you went ») et « She didn't buy any bread » (et non « didn't bought »). Le verbe be fait exception : il possède les formes was / were et construit lui-même sa négation (wasn't, weren't) et sa question (Were you at home?). De même, can devient could, et will devient would.",
+        "Le Past Simple s'oppose au Present Perfect : si un moment révolu est précisé (yesterday, ago, in 2020, last night), on emploie obligatoirement le Past Simple. On le reconnaît aussi dans les questions When...? et What time...? qui demandent un moment précis du passé : « When did you arrive? »."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "Conjugaison au Past Simple",
-          "contenu": "Forme affirmative : Sujet + verbe-ED (regulier) ou forme du preterit (irregulier).\nForme negative : Sujet + did not (didn't) + base verbale.\nForme interrogative : Did + sujet + base verbale ?",
-          "conclusion": "L'auxiliaire did neutralise le preterit du verbe principal aux formes negative et interrogative."
+          "titre": "Formation du Past Simple",
+          "contenu": "Affirmatif : sujet + verbe en -ed ou forme irrégulière (She visited / She went).\nNégatif : sujet + did not (didn't) + base verbale (She didn't go).\nQuestion : Did + sujet + base verbale ? (Did she go?)\nVerbe BE : was (I, he, she, it) / were (you, we, they) ; négation wasn't / weren't ; question Was he ... ?\n\nMarqueurs : yesterday, last night / week / year, ago, in + année, when + passé, the other day.",
+          "conclusion": "Après did / didn't, le verbe reste toujours à la base verbale."
         },
         {
           "type": "ATTENTION",
-          "titre": "Erreurs frequentes avec l'auxiliaire",
-          "contenu": "Il ne faut jamais associer l'auxiliaire did avec un verbe au preterit. Ecrire 'He didn't went' est une faute grossiere. La forme correcte est 'He didn't go'."
-        },
-        {
-          "type": "EXEMPLE_RESOLU",
-          "titre": "Utilisation des marqueurs temporels",
-          "contenu": "Les marqueurs temporels les plus courants associes au Past Simple sont yesterday, last week, in 2010, ou encore two days ago.\nExemple : Aminata visited her grandmother in Saint-Louis last weekend."
+          "titre": "Did + base verbale : l'erreur la plus fréquente",
+          "contenu": "FAUX : Did you went to school? / He didn't liked the film.\nJUSTE : Did you go to school? / He didn't like the film.\nFAUX : She was not understood the lesson.\nJUSTE : She didn't understand the lesson.",
+          "conclusion": "Un seul verbe porte la marque du passé : did dans la négation et la question, le verbe lexical dans l'affirmatif."
         }
       ],
-      "formules": [
-        "Sujet + Verbe(preterit) + Complement",
-        "Sujet + didn't + Base Verbale + Complement",
-        "Did + Sujet + Base Verbale + Complement ?"
-      ]
+      "formules": []
     },
     {
-      "titre": "2. Past Continuous + Past Simple (while / when)",
+      "titre": "2. Past Continuous : la scène de fond et l'interruption (while / when)",
       "explication_complete": [
-        "Le Past Continuous (ou preterit en -ing) sert a decrire une action en cours de deroulement a un moment precis du passe. Il se forme avec l'auxiliaire be au preterit (was/were) suivi du participe present du verbe principal (base verbale + -ing).",
-        "Dans la pratique narrative, on associe tres souvent le Past Continuous et le Past Simple pour exprimer une action longue interrompue par une action courte. L'action longue, qui constitue l'arriere-plan, se met au Past Continuous. L'action courte, ponctuelle, qui vient perturber ou interrompre la premiere, se met au Past Simple.",
-        "Les conjonctions de subordination while et when jouent un role pivot dans ces constructions. While est generalement suivi du Past Continuous pour introduire l'action longue, tandis que when est le plus souvent suivi du Past Simple pour introduire l'action courte."
+        "Le Past Continuous (ou Past Progressive) se forme avec was / were + verbe en -ing. Il décrit une action en cours de déroulement à un moment précis du passé (At eight o'clock last night, I was reading), une scène de fond qui plante le décor d'un récit (The sun was shining and the children were playing on the beach), ou deux actions parallèles et simultanées (While Awa was cooking, her brother was watching TV).",
+        "Son emploi le plus classique au BFEM est de combiner le Past Continuous et le Past Simple. L'action longue, qui était en cours, se met au Past Continuous ; l'action brève qui l'interrompt se met au Past Simple. « I was walking to school when I met my teacher ». L'action brève peut aussi venir en premier : « When the phone rang, I was taking a shower ».",
+        "While (pendant que) est suivi du Past Continuous, car il introduit une action qui dure : « While I was walking, it started to rain ». When (quand, lorsque) introduit en général l'action brève au Past Simple : « I was walking when it started to rain ». Deux actions parallèles de même durée se relient avec while + Past Continuous aux deux propositions.",
+        "Comme au présent, les verbes d'état (know, like, want, believe, understand) se mettent au Past Simple et non au Past Continuous : « I didn't know the answer », et non « I wasn't knowing ». La négation et la question se forment avec wasn't / weren't et en inversant : What were you doing at 9 p.m.? On évite aussi le Past Continuous pour une suite d'actions successives, qui exige le Past Simple."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "Structure des conjonctions while et when",
-          "contenu": "While + Past Continuous (action longue) -> Past Simple (action courte).\nWhen + Past Simple (action courte) -> Past Continuous (action longue).",
-          "conclusion": "Ces deux temps se completent pour restituer la dynamique temporelle d'un recit."
+          "titre": "Past Continuous et interruption",
+          "contenu": "Formation : sujet + was / were + verbe-ing.\nNégatif : wasn't / weren't + verbe-ing. Question : Was / Were + sujet + verbe-ing ?\n\nAction longue (Past Continuous) + when + action brève (Past Simple) : I was sleeping when the phone rang.\nWhile + Past Continuous, Past Simple : While I was sleeping, the phone rang.\nActions simultanées : While she was cooking, he was washing the car.",
+          "conclusion": "Longue = Past Continuous ; brève qui interrompt = Past Simple."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Raconter une interruption",
+          "contenu": "Données : Modou / walk to the mosque / see an accident.\nEtape 1 : identifier l'action longue (walk) -> was walking.\nEtape 2 : identifier l'action brève (see) -> saw.\nEtape 3 : relier avec when ou while.\nRéponse : Modou was walking to the mosque when he saw an accident. / While Modou was walking to the mosque, he saw an accident.",
+          "conclusion": "Une seule proposition au Past Continuous, l'autre au Past Simple."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "3. Past Perfect : le passé du passé",
+      "explication_complete": [
+        "Le Past Perfect se forme avec had + participe passé à toutes les personnes (I had finished, she had left, they had arrived). Sa négation est hadn't + participe passé et sa question inverse had : Had you eaten before the match? Il exprime une action accomplie avant une autre action passée, ou avant un moment du passé. C'est donc le temps de l'antériorité dans un récit, que l'on peut visualiser sur une ligne du temps : action la plus ancienne (Past Perfect) puis action plus récente (Past Simple).",
+        "Il s'emploie fréquemment avec before, after, when, by the time, already, just, never... before, as soon as : « When I arrived at the stadium, the match had already started ». Avec after, la proposition introduite par after contient l'action la plus ancienne : « After she had finished her homework, she went out ». Avec before, c'est l'inverse : « She had finished her homework before she went out ».",
+        "Il est indispensable pour le discours rapporté et pour les phrases conditionnelles de type 3 (chapitres suivants). On l'emploie aussi pour expliquer la cause d'une situation passée : « Awa was sad because she had lost her phone ». Si l'ordre des événements est clair grâce à before ou after et que les actions se suivent simplement, le Past Simple est parfois toléré, mais l'exercice du BFEM demande le plus souvent le Past Perfect pour l'action antérieure.",
+        "Ne confondez pas le Past Perfect avec le Present Perfect : le Present Perfect (have / has + participe passé) relie le passé au présent ; le Past Perfect (had + participe passé) reste entièrement dans le passé et suppose un autre repère passé. De même, le Past Perfect Continuous (had been + -ing) insiste sur la durée d'une action avant un moment passé : « He was exhausted because he had been running for an hour »."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Structure et emplois du Past Perfect",
+          "contenu": "Affirmatif : sujet + had + participe passé.\nNégatif : sujet + hadn't + participe passé.\nQuestion : Had + sujet + participe passé ?\n\nAction 1 (antérieure) : Past Perfect. Action 2 (plus récente) : Past Simple.\nConnecteurs : before, after, when, by the time, as soon as, already, never ... before.",
+          "conclusion": "Past Perfect = l'action qui s'est passée en premier."
         },
         {
           "type": "METHODE",
-          "titre": "Comment choisir entre Past Simple et Past Continuous ?",
-          "contenu": "1. Identifiez s'il s'agit d'une action ponctuelle (Past Simple) ou d'une action en cours (Past Continuous).\n2. Reperez le mot de liaison (when ou while).\n3. Verifiez la logique de l'interruption dans le recit."
+          "titre": "Placer les deux actions sur une ligne du temps",
+          "contenu": "1. Repérer les deux verbes du passé.\n2. Se demander : laquelle s'est produite en premier ?\n3. La plus ancienne -> had + participe passé.\n4. La plus récente -> Past Simple.\n\nExemple : (1) The teacher / start the lesson. (2) We / arrive.\n-> When we arrived, the teacher had already started the lesson.",
+          "conclusion": "Une ligne du temps évite toute hésitation entre Past Simple et Past Perfect."
         }
       ],
-      "formules": [
-        "Sujet + was/were + Verbe-ing",
-        "While + Past Continuous, Past Simple",
-        "When + Past Simple, Past Continuous"
-      ]
+      "formules": []
     },
     {
-      "titre": "3. Le Past Perfect : le passe du passe",
+      "titre": "4. Raconter au passé : combiner les trois temps",
       "explication_complete": [
-        "Le Past Perfect (ou preterit antant) est utilise pour exprimer une action qui s'est produite avant une autre action deja passee. C'est en quelque sorte le passe du passe. Il permet d'etablir une hierarchie claire entre deux evenements situes dans le passe.",
-        "Il se forme a l'aide de l'auxiliaire have au preterit (had) suivi du participe passe du verbe principal (verbe-ed pour les reguliers ou 3e colonne pour les irreguliers).",
-        "On le rencontre tres frequemment dans les recits complexes ou les subordonnees de temps introduites par des mots comme before, after, by the time ou already."
+        "Un récit complet au passé mélange souvent les trois temps. Le Past Continuous plante le décor et décrit les actions en cours (It was raining and the streets of Dakar were empty). Le Past Simple fait avancer l'histoire en énumérant les événements successifs (Suddenly, a car stopped and a man got out). Le Past Perfect revient en arrière pour expliquer un événement ou une cause (He had forgotten his umbrella).",
+        "Les connecteurs de narration facilitent la lecture : first, then, after that, later, suddenly, at that moment, meanwhile, finally, in the end. Ils se combinent avec les temps du passé. En rédaction, le correcteur du BFEM apprécie un récit cohérent où le choix du temps suit la logique : fond de scène, événements, antériorité.",
+        "Pour éviter les erreurs, relisez toujours votre texte en vérifiant quatre points : la forme irrégulière correcte, did + base verbale, la présence de was / were avec -ing (jamais de -ing seul), et had + participe passé pour l'antériorité. Pensez enfin à bien ancrer le récit dans votre vécu (a trip to Saint-Louis, a day at the market in Thiès) pour trouver plus facilement vocabulaire et idées."
       ],
       "encadres": [
         {
-          "type": "REGLE",
-          "titre": "Formation du Past Perfect",
-          "contenu": "Forme affirmative : Sujet + had + participe passe.\nForme negative : Sujet + hadn't + participe passe.\nForme interrogative : Had + sujet + participe passe ?",
-          "conclusion": "L'auxiliaire had est invariable quelles que soient les personnes."
+          "type": "METHODE",
+          "titre": "Tableau de décision : quel temps du passé ?",
+          "contenu": "1. Événement daté et terminé, succession d'actions, yesterday / ago / last... -> PAST SIMPLE.\n2. Décor, action en cours à un moment passé, interrompue (while / when) -> PAST CONTINUOUS.\n3. Action antérieure à une autre action passée (before, after, by the time, already) -> PAST PERFECT.\n4. Verbe d'état (know, like, want, believe) -> Past Simple, jamais de -ing.",
+          "conclusion": "Identifiez le rôle de l'action dans le récit avant de conjuguer."
         },
         {
           "type": "EXEMPLE_RESOLU",
-          "titre": "Hierarchie des actions passees",
-          "contenu": "Exemple : When Ousmane arrived at the station, the train had already left.\n- Action la plus ancienne (Past Perfect) : Le train est parti.\n- Action posterieure (Past Simple) : Ousmane est arrive a la gare."
+          "titre": "Un mini-récit en trois temps",
+          "contenu": "Last Saturday, I (go) to the market in Thiès. It (rain) and the streets (be) crowded. When I (arrive), the vendor (already / sell) all the mangoes.\n-> Last Saturday, I went to the market in Thiès. It was raining and the streets were crowded. When I arrived, the vendor had already sold all the mangoes.",
+          "conclusion": "Past Simple pour l'événement, Past Continuous pour le décor, Past Perfect pour l'antériorité."
         }
       ],
-      "formules": [
-        "Sujet + had + Participe Passe",
-        "Sujet + hadn't + Participe Passe"
-      ]
+      "formules": []
     }
   ],
   "exercices": [
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Conjugaison des verbes au Past Simple",
-      "enonce": "Mettez les verbes entre parentheses au Past Simple pour raconter une journee a Dakar. 1. Yesterday, Fatou (go) to Sandaga market. 2. She (buy) a new dress for 5000 FCFA. 3. The merchants (be) very welcoming. 4. She (not / stay) there for a long time because it (start) to rain.",
+      "titre": "Récit au passé : conjuguer les verbes",
+      "enonce": "Put the verbs in brackets into the Past Simple.\nLast summer, my family (1. travel) ______ to Saint-Louis. We (2. leave) ______ Dakar at six in the morning and we (3. arrive) ______ at nine. My cousins (4. wait) ______ for us at the bus station. We (5. not / stay) ______ at a hotel; we (6. sleep) ______ at my aunt's house. In the evening, we (7. eat) ______ fish and (8. visit) ______ the old bridge.",
       "corrige_etapes": [
-        "1. went (verbe irregulier de go)",
-        "2. bought (verbe irregulier de buy)",
-        "3. were (verbe be au preterit pluriel pour the merchants)",
-        "4. didn't stay / started (auxiliaire did avec la base verbale, puis verbe regulier en -ed)"
+        "1. travelled — verbe régulier + événement daté (last summer).",
+        "2. left — verbe irrégulier : leave - left.",
+        "3. arrived — verbe régulier en -e : ajout de -d.",
+        "4. waited — verbe régulier.",
+        "5. didn't stay — négation : didn't + base verbale.",
+        "6. slept — verbe irrégulier : sleep - slept.",
+        "7. ate — verbe irrégulier : eat - ate.",
+        "8. visited — verbe régulier."
       ],
       "necessite_schema": false
     },
     {
       "numero": 2,
       "type": "Application",
-      "titre": "Associer Past Continuous et Past Simple",
-      "enonce": "Completez les phrases en utilisant la forme correcte entre le Past Simple et le Past Continuous. 1. While the students (study) English, the bell (ring). 2. Modou (watch) a football match on television when his mother (call) him.",
+      "titre": "While, when et l'interruption",
+      "enonce": "Join the sentences with while or when and put the verbs in the right tense.\n1. I (walk) ______ to school. I (meet) ______ my teacher.\n2. The phone (ring) ______ . Fatou (cook) ______ dinner.\n3. While the students (write) ______ , the headmaster (come) ______ in.\n4. Ousmane (listen) ______ to the radio while his sister (do) ______ her homework.\n5. When the bell (ring) ______ , we (have) ______ a maths lesson.",
       "corrige_etapes": [
-        "1. were studying / rang (action longue en cours avec while, interrompue par une action courte)",
-        "2. was watching / called (action longue en cours, interrompue par l'appel de la mere)"
+        "1. I was walking to school when I met my teacher — action longue / action brève.",
+        "2. The phone rang while Fatou was cooking dinner — l'action brève (rang) interrompt l'action longue.",
+        "3. While the students were writing, the headmaster came in — while + Past Continuous, puis Past Simple.",
+        "4. Ousmane was listening to the radio while his sister was doing her homework — deux actions parallèles.",
+        "5. When the bell rang, we were having a maths lesson — rang (brève) / were having (en cours)."
       ],
       "necessite_schema": false
     },
     {
       "numero": 3,
       "type": "Approfondissement",
-      "titre": "Maitriser le Past Perfect dans un recit",
-      "enonce": "Reliez les elements de phrases en employant le Past Perfect pour exprimer l'anteriorite. 1. When I reached the exam room, the invigilators (already / distribute) the papers. 2. Aissatou could not buy the textbook because she (lose) her pocket money.",
+      "titre": "Marquer l'antériorité (Past Simple ou Past Perfect)",
+      "enonce": "Put the verbs in the correct tense (Past Simple or Past Perfect).\n1. When I arrived at the station, the train already (leave) ______ .\n2. After Awa (finish) ______ her homework, she (watch) ______ TV.\n3. Moussa was sad because he (lose) ______ his phone.\n4. By the time the teacher came in, the students (stop) ______ talking.\n5. She (never / see) ______ the sea before she (visit) ______ Saly.",
       "corrige_etapes": [
-        "1. had already distributed (action anterieure a l'arrivee dans la salle)",
-        "2. had lost (action anterieure au moment ou elle n'a pas pu acheter le livre)"
+        "1. had already left — le départ est antérieur à mon arrivée.",
+        "2. had finished / watched — after + Past Perfect pour l'action la plus ancienne.",
+        "3. had lost — cause antérieure à la tristesse.",
+        "4. had stopped — by the time + Past Perfect pour l'action déjà accomplie.",
+        "5. had never seen / visited — never ... before impose le Past Perfect."
       ],
       "necessite_schema": false
     },
     {
       "numero": 4,
-      "type": "Sujet_Examen",
-      "titre": "Synthese des temps du passe en contexte",
-      "enonce": "Redigez un court paragraphe de cinq lignes au passe en integrant un evenement vecu a Thies. Vous devez utiliser au moins un verbe au Past Simple, un au Past Continuous et un au Past Perfect.",
+      "type": "Approfondissement",
+      "titre": "Corriger les erreurs fréquentes des copies",
+      "enonce": "Find and correct the mistake.\n1. Did you went to the market yesterday?\n2. She didn't bought any bread.\n3. I was knowing the answer yesterday.\n4. When we arrived, the match already started.\n5. They was playing football when it began to rain.\n6. He have finished before I came.",
       "corrige_etapes": [
-        "1. Poser le decor avec le Past Continuous : 'While the sun was shining over Thies...'",
-        "2. Introduire l'action du passe avec le Past Simple : '...a sudden wind blew away the mangoes.'",
-        "3. Exprimer l'anteriorite avec le Past Perfect : 'Before the storm started, the children had gathered all the tools.'"
+        "1. Did you go — après did, base verbale.",
+        "2. didn't buy — négation : didn't + base verbale.",
+        "3. I knew — verbe d'état : pas de -ing.",
+        "4. had already started — action antérieure : Past Perfect.",
+        "5. were playing — they + were.",
+        "6. had finished — le Past Perfect utilise had à toutes les personnes."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "Sujet BFEM — Linguistic Competence (Past Tenses)",
+      "enonce": "Put the verbs into the correct past tense.\nLast Friday, Awa (1. get up) ______ late because she (2. forget) ______ to set her alarm. When she (3. arrive) ______ at school, the first lesson (4. already / begin) ______ . Her classmates (5. write) ______ an English test, so she (6. sit) ______ quietly at the back. After the teacher (7. give) ______ her a paper, she (8. start) ______ working.\n\nThen make questions: (a) Awa got up late. (b) She sat at the back.",
+      "corrige_etapes": [
+        "1. got up — événement daté, verbe irrégulier.",
+        "2. had forgotten — cause antérieure (elle avait oublié avant de se lever).",
+        "3. arrived — événement ponctuel.",
+        "4. had already begun — antériorité marquée par already.",
+        "5. were writing — action en cours à l'arrivée d'Awa.",
+        "6. sat — événement ponctuel, verbe irrégulier.",
+        "7. had given — after + Past Perfect pour l'action la plus ancienne.",
+        "8. started — suite du récit.",
+        "(a) Did Awa get up late? / When did Awa get up? (b) Where did she sit?"
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Sujet BFEM — Reading and Writing (A memorable day)",
+      "enonce": "Write a short narrative (8 to 10 lines) entitled « A day I will never forget ». Say where you were, what the weather was like, what you were doing when something unexpected happened, and what had happened before. Use the Past Simple, the Past Continuous and the Past Perfect.",
+      "corrige_etapes": [
+        "Étape 1 : situer le récit (Last year, during the holidays, I was in Saint-Louis with my family).",
+        "Étape 2 : décrire le décor au Past Continuous (The sun was shining, people were walking along the river).",
+        "Étape 3 : raconter l'événement au Past Simple avec when (I was buying fruit when I heard a loud noise).",
+        "Étape 4 : ajouter l'antériorité au Past Perfect (A truck had stopped in the middle of the street).",
+        "Étape 5 : enchaîner avec first, then, after that, suddenly, finally.",
+        "Étape 6 : conclure et relire : did + base verbale, was / were + -ing, had + participe passé."
       ],
       "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "Quel est le preterit du verbe irregular 'go' ?",
-      "options": [
-        "goed",
-        "gone",
-        "went",
-        "going"
-      ],
-      "correctIndex": 2,
-      "explanation": "Le verbe go est irregulier et sa forme au preterit simple est went."
-    },
-    {
-      "question": "Quelle est la forme negative correcte du verbe 'to play' au Past Simple ?",
-      "options": [
-        "didn't played",
-        "didn't play",
-        "wasn't play",
-        "haven't played"
-      ],
-      "correctIndex": 1,
-      "explanation": "A la forme negative du Past Simple, on utilise l'auxiliaire didn't suivi de la base verbale play."
-    },
-    {
-      "question": "Completez : 'While I ________ my breakfast, the telephone rang.'",
-      "options": [
-        "ate",
-        "was eating",
-        "had eaten",
-        "eat"
-      ],
-      "correctIndex": 1,
-      "explanation": "La conjonction while est suivie du Past Continuous (was eating) pour exprimer une action longue en cours."
-    },
-    {
-      "question": "Quel temps exprime l'anteriorite d'une action par rapport a une autre dans le passe ?",
+      "question": "Quel temps utilise-t-on avec yesterday ?",
       "options": [
         "Present Perfect",
         "Past Simple",
         "Past Perfect",
-        "Future Simple"
+        "Present Simple"
+      ],
+      "correctIndex": 1,
+      "explanation": "Yesterday est un moment révolu : Past Simple."
+    },
+    {
+      "question": "Passé irrégulier de buy :",
+      "options": [
+        "buyed",
+        "bought",
+        "boughted",
+        "buys"
+      ],
+      "correctIndex": 1,
+      "explanation": "Buy - bought - bought."
+    },
+    {
+      "question": "Complétez : « Did she ______ the answer ? »",
+      "options": [
+        "knew",
+        "know",
+        "known",
+        "knows"
+      ],
+      "correctIndex": 1,
+      "explanation": "Après did, base verbale : know."
+    },
+    {
+      "question": "Quelle phrase est correcte ?",
+      "options": [
+        "I was walking when I meet him.",
+        "I was walking when I met him.",
+        "I walked when I was meeting him.",
+        "I am walking when I met him."
+      ],
+      "correctIndex": 1,
+      "explanation": "Action longue au Past Continuous, action brève au Past Simple."
+    },
+    {
+      "question": "Complétez : « ______ he was cooking, she was cleaning. »",
+      "options": [
+        "When",
+        "While",
+        "After",
+        "Before"
+      ],
+      "correctIndex": 1,
+      "explanation": "While introduit une action qui dure parallèlement à une autre."
+    },
+    {
+      "question": "Formation du Past Perfect :",
+      "options": [
+        "was + participe passé",
+        "had + participe passé",
+        "have + participe passé",
+        "did + base verbale"
+      ],
+      "correctIndex": 1,
+      "explanation": "Past Perfect = had + participe passé."
+    },
+    {
+      "question": "« When we arrived, the film ______. »",
+      "options": [
+        "began",
+        "had already begun",
+        "was begin",
+        "has begun"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le film avait déjà commencé : action antérieure."
+    },
+    {
+      "question": "Forme correcte de la négation :",
+      "options": [
+        "She didn't went.",
+        "She didn't go.",
+        "She not went.",
+        "She wasn't go."
+      ],
+      "correctIndex": 1,
+      "explanation": "Didn't + base verbale."
+    },
+    {
+      "question": "Quel verbe est irrégulier ?",
+      "options": [
+        "visit",
+        "play",
+        "write",
+        "walk"
       ],
       "correctIndex": 2,
-      "explanation": "Le Past Perfect (had + participe passe) est le temps du passe du passe."
+      "explanation": "Write - wrote - written."
     },
     {
-      "question": "Comment se forme l'auxiliaire du preterit continu pour un sujet pluriel (ex: the children) ?",
+      "question": "« Awa was late because she ______ her alarm. »",
       "options": [
-        "was",
-        "were",
-        "did",
-        "had"
+        "didn't hear",
+        "hadn't heard",
+        "wasn't hearing",
+        "hasn't heard"
       ],
       "correctIndex": 1,
-      "explanation": "L'auxiliaire be au preterit prend la forme were pour les sujets pluriels."
+      "explanation": "Cause antérieure à l'événement : Past Perfect négatif."
     },
     {
-      "question": "Dans la phrase 'When he arrived, she had already cooked diner', quelle action s'est produite en premier ?",
+      "question": "Quel temps décrit le décor d'un récit ?",
       "options": [
-        "Il est arrive",
-        "Elle a cuisine le diner",
-        "Les deux actions sont simultanees",
-        "Impossible de savoir"
+        "Past Perfect",
+        "Past Continuous",
+        "Future Simple",
+        "Present Perfect"
       ],
       "correctIndex": 1,
-      "explanation": "Le verbe au Past Perfect (had cooked) indique l'action la plus ancienne."
+      "explanation": "Le Past Continuous plante le décor."
+    },
+    {
+      "question": "Complétez : « By the time I got home, my parents ______. »",
+      "options": [
+        "already ate",
+        "had already eaten",
+        "were already eat",
+        "have already eaten"
+      ],
+      "correctIndex": 1,
+      "explanation": "By the time + antériorité : Past Perfect."
     }
   ],
   "fiche_memo": [
-    "Past Simple : actions terminees et dates (Verbe-ed ou irregulier).",
-    "Auxiliaire did / didn't obligatoire pour les questions et negatives au Past Simple.",
-    "Past Continuous : was / were + verbe-ing pour une action longue en cours.",
-    "While introduit generalement le Past Continuous.",
-    "When introduit generalement le Past Simple.",
-    "Past Perfect : had + participe passe pour exprimer le passe du passe."
+    "Past Simple : événement daté et terminé (yesterday, ago, last, in + année) ; verbes réguliers en -ed, irréguliers à apprendre.",
+    "Négation et question au passé : did / didn't + base verbale (jamais de -ed ni de forme irrégulière après did).",
+    "Be au passé : was / were ; négation wasn't / weren't ; question Was / Were + sujet ?",
+    "Past Continuous : was / were + verbe-ing ; action en cours, décor, actions simultanées.",
+    "While + Past Continuous ; when + action brève au Past Simple.",
+    "Past Perfect : had + participe passé ; action antérieure à une autre action passée.",
+    "Marqueurs du Past Perfect : before, after, by the time, already, never ... before.",
+    "Verbes d'état (know, like, want) : pas de forme en -ing, même au passé."
   ],
   "lexique": [
     {
       "terme": "Past Simple",
-      "definition": "Temps du passe utilise pour des evenements termines et dater dans le passe."
+      "definition": "Temps du passé exprimant une action datée et terminée."
     },
     {
       "terme": "Past Continuous",
-      "definition": "Temps du passe exprime par was ou were suivi d'un verbe en -ing pour une action en cours."
+      "definition": "Temps exprimant une action en cours à un moment du passé (was / were + -ing)."
     },
     {
       "terme": "Past Perfect",
-      "definition": "Temps compose forme avec had et le participe passe pour marquer l'anteriorite."
+      "definition": "Temps de l'antériorité : had + participe passé."
     },
     {
       "terme": "Irregular verb",
-      "definition": "Verbe dont le preterit ne se forme pas en ajoutant la terminaison -ed."
+      "definition": "Verbe dont le prétérit et le participe passé ne se forment pas avec -ed."
     },
     {
       "terme": "Interruption",
-      "definition": "Action courte au Past Simple qui vient couper une action longue au Past Continuous."
+      "definition": "Action brève (Past Simple) qui coupe une action longue (Past Continuous)."
+    },
+    {
+      "terme": "Background",
+      "definition": "Décor ou arrière-plan d'un récit, décrit au Past Continuous."
+    },
+    {
+      "terme": "Ago",
+      "definition": "Il y a : s'emploie avec le Past Simple (two days ago)."
+    },
+    {
+      "terme": "By the time",
+      "definition": "Quand, à ce moment-là : introduit une action déjà accomplie (Past Perfect)."
+    },
+    {
+      "terme": "Narrative",
+      "definition": "Récit de faits passés, qui combine plusieurs temps."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Past Simple",
+      "front": "Quand emploie-t-on le Past Simple ?",
+      "back": "Pour une action datée et terminée (yesterday, last year, two days ago) ou une succession d'actions dans un récit."
+    },
+    {
+      "tag": "Did",
+      "front": "Que devient le verbe après did / didn't ?",
+      "back": "Il reste à la base verbale (Did you go? She didn't buy)."
+    },
+    {
+      "tag": "Interruption",
+      "front": "Comment exprimer une action interrompue ?",
+      "back": "Action longue au Past Continuous + when + action brève au Past Simple (I was reading when he came)."
+    },
+    {
+      "tag": "Piège BFEM",
+      "front": "Quelle différence entre while et when ?",
+      "back": "While + action qui dure (Past Continuous) ; when + action brève (Past Simple)."
+    },
+    {
+      "tag": "Antériorité",
+      "front": "Quel temps pour l'action la plus ancienne ?",
+      "back": "Le Past Perfect : had + participe passé."
+    },
+    {
+      "tag": "Verbes d'état",
+      "front": "Peut-on dire « I was knowing » ?",
+      "back": "Non : know est un verbe d'état, on dit I knew."
     }
   ],
   "metadata_future": {
     "wolof_pret": false
-  },
-  "partie": "Programme officiel",
-  "resume_court": "Etude approfondie des trois temps du passe en anglais : le Past Simple pour les actions terminees, le Past Continuous combine au Past Simple pour les actions simultanees ou interrompues, et le Past Perfect pour l'anteriorite."
+  }
 }

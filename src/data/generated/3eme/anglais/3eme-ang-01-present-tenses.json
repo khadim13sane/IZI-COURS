@@ -1,155 +1,252 @@
 {
   "id": "3eme-ang-01-present-tenses",
   "niveau": "3eme",
-  "serie": "Tronc Commun",
+  "serie": "Collège — BFEM",
   "matiere": "anglais",
   "numero_chapitre": 1,
   "titre_chapitre": "Les temps du présent (The Present Tenses)",
   "duree_heures": 4,
+  "partie": "Partie 1 : Les temps et les modes",
+  "resume_court": "Distinguer et employer avec précision le Present Simple, le Present Continuous, le Present Perfect (avec for, since, already, yet, just) et le Present Perfect Continuous pour réussir les exercices de Linguistic Competence et la rédaction du BFEM.",
   "objectifs_pedagogiques": [
-    "Choisir entre Present Simple et Present Continuous selon le contexte.",
-    "Employer le Present Perfect pour relier un fait passé au présent.",
-    "Utiliser for, since, already, yet et just avec exactitude au BFEM.",
-    "Comprendre et manier le Present Perfect Continuous."
+    "Choisir entre Present Simple et Present Continuous selon qu'il s'agit d'une habitude, d'une vérité générale ou d'une action en cours.",
+    "Former et employer le Present Perfect pour relier un fait passé à ses conséquences dans le présent.",
+    "Utiliser for, since, already, yet, just, ever et never avec exactitude (sens et place dans la phrase).",
+    "Former et employer le Present Perfect Continuous pour insister sur la durée d'une action encore en cours ou qui vient de s'arrêter.",
+    "Repérer et corriger les erreurs classiques : verbes d'état au continuous, since + durée, Past Simple avec un marqueur de Present Perfect."
   ],
   "prerequis": [
-    "Conjugaison des auxiliaires be et have au présent simple.",
-    "Connaissance des pronoms personnels sujets.",
-    "Notion basique d'action en cours ou d'habitude."
+    "Conjugaison des auxiliaires be et have au présent (am / is / are, have / has).",
+    "Pronoms personnels sujets et règle du -s / -es à la 3e personne du singulier.",
+    "Participes passés des verbes irréguliers courants (go - gone, see - seen, write - written, do - done)."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Look! Awa ______ to the market with her mother.",
+      "options": [
+        "goes",
+        "is going",
+        "has gone since",
+        "went"
+      ],
+      "correctIndex": 1,
+      "explanation": "« Look! » signale une action qui se déroule sous nos yeux : Present Continuous (is going)."
+    },
+    {
+      "question": "Moussa ______ in Dakar since 2018.",
+      "options": [
+        "lives",
+        "is living for",
+        "has lived",
+        "lived"
+      ],
+      "correctIndex": 2,
+      "explanation": "Since + point de départ dans le passé avec une situation toujours vraie : Present Perfect (has lived)."
+    },
+    {
+      "question": "My sister is tired because she ______ for three hours.",
+      "options": [
+        "is studying",
+        "has been studying",
+        "studies",
+        "studied"
+      ],
+      "correctIndex": 1,
+      "explanation": "Action commencée dans le passé, durée exprimée (for three hours) et résultat visible : Present Perfect Continuous."
+    }
   ],
   "sections": [
     {
-      "titre": "Present Simple vs Present Continuous",
+      "titre": "1. Present Simple et Present Continuous : habitude ou action en cours ?",
       "explication_complete": [
-        "L'opposition entre le Present Simple et le Present Continuous constitue l'une des pierres angulaires de la grammaire anglaise au niveau de la classe de troisième. Ces deux temps permettent d'exprimer des réalités temporelles fondamentalement différentes qu'il convient de ne pas confondre lors des épreuves du BFEM.",
-        "Le Present Simple s'emploie principalement pour décrire des actions habituelles, des routines, des vérités générales ou des faits permanents. Sa structure nécessite une attention particulière à la troisième personne du singulier (he, she, it) où l'on ajoute un -s ou -es au radical verbal.",
-        "À l'inverse, le Present Continuous (ou Present Progressive) se focalise sur une action qui se déroule au moment exact où l'on parle, ou sur une situation temporaire. Il se construit systématiquement avec l'auxiliaire be conjugué au présent, suivi d'un verbe en -ing."
+        "Le Present Simple exprime ce qui est vrai de façon habituelle ou permanente : une routine (Fatou goes to school at 7 a.m. every day), une vérité générale (Water boils at 100 degrees) ou un fait permanent (Dakar is the capital of Senegal). Il se forme avec la base verbale ; à la 3e personne du singulier (he, she, it), on ajoute -s (works), -es après -s, -sh, -ch, -x, -o (goes, watches) et on transforme -y précédé d'une consonne en -ies (study - studies). Les négations et questions se construisent avec do / does + base verbale (Does she live in Thiès ?).",
+        "Le Present Continuous décrit une action qui se déroule au moment où l'on parle (Listen! The students are singing) ou une situation temporaire (This week, my cousin is staying with us in Kaolack). Il se forme avec am / is / are + verbe en -ing. Il sert aussi à exprimer un projet arrangé pour un futur proche (I am visiting my grandmother in Saint-Louis tomorrow), et, avec always, une habitude agaçante (He is always losing his pen!).",
+        "Pour choisir, on cherche d'abord les indices de temps. Les adverbes de fréquence (always, usually, often, sometimes, never, every day, on Sundays) appellent le Present Simple. Les indications du moment (now, at the moment, right now, today, this week, Look!, Listen!) appellent le Present Continuous. Les adverbes de fréquence se placent avant le verbe lexical mais après be : « She usually walks to school » mais « She is usually late ».",
+        "Attention aux verbes d'état (stative verbs), qui expriment un état, un sentiment ou une opinion et ne s'emploient normalement pas au continuous : know, understand, believe, remember, forget, like, love, hate, want, need, prefer, belong, own, seem, have (= posséder). On dit « I know the answer » et non « I am knowing the answer ». Certains verbes changent de sens : « I have a bicycle » (possession, Present Simple) mais « I am having lunch » (action, continuous)."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "Formation et emploi",
-          "contenu": "Present Simple: Sujet + BV (ou BV+s à la 3e personne du singulier). Emploi: habitude, vérité générale. Present Continuous: Sujet + Be (am/is/are) + Verbe-ing. Emploi: action en cours, situation temporaire.",
-          "conclusion": "Ne jamais utiliser le Present Simple pour une action se produisant sous nos yeux."
+          "titre": "Formation et emploi des deux temps",
+          "contenu": "Present Simple : sujet + base verbale (+ s / es à he, she, it).\nNégation : do / does + not + base verbale. Question : Do / Does + sujet + base verbale ?\nEmploi : habitude, vérité générale, fait permanent.\n\nPresent Continuous : sujet + am / is / are + verbe-ing.\nNégation : am / is / are + not + verbe-ing.\nEmploi : action en cours, situation temporaire, projet arrangé.",
+          "conclusion": "Habitude = Present Simple ; en ce moment même = Present Continuous."
         },
         {
           "type": "ATTENTION",
-          "titre": "Les verbes d'état (Stative Verbs)",
-          "contenu": "Certains verbes n'ont généralement pas de forme en -ing car ils expriment un état et non une action: want, like, love, know, understand, believe, remember. On dit 'I want a mango', et non 'I am wanting a mango'.",
-          "conclusion": "Interdiction absolue d'employer ces verbes au Present Continuous dans un contexte standard."
+          "titre": "Les verbes d'état n'ont pas de forme en -ing",
+          "contenu": "FAUX : I am wanting a new notebook. / She is knowing the answer.\nJUSTE : I want a new notebook. / She knows the answer.\nExceptions de sens : I am thinking about my future (= je réfléchis) ; We are having a good time (= nous passons un bon moment).",
+          "conclusion": "Devant want, know, like, love, need, understand, believe : Present Simple, même si l'action est « en ce moment »."
         }
       ],
-      "formules": [
-        "Present Simple: Subject + Base Verb (+ s/es)",
-        "Present Continuous: Subject + Be (am/is/are) + Verb-ing"
-      ]
+      "formules": []
     },
     {
-      "titre": "Le Present Perfect et ses marqueurs",
+      "titre": "2. Le Present Perfect : relier le passé au présent",
       "explication_complete": [
-        "Le Present Perfect est un temps charnière qui jette un pont entre le passé et le présent. Il est formé de l'auxiliaire have (ou has à la troisième personne du singulier) suivi du participe passé du verbe lexical (verb-en ou verbe régulier en -ed).",
-        "Au BFEM, l'utilisation correcte du Present Perfect dépend largement de la maîtrise de ses marqueurs temporels spécifiques: for, since, already, yet et just. Chacun de ces mots apporte une nuance précise sur la durée ou l'accomplissement de l'action par rapport au moment présent.",
-        "Le terme 'for' introduit une durée (for two hours, for five years), tandis que 'since' indique un point de départ précis dans le temps (since 2015, since last Monday). 'Already' s'utilise dans les phrases affirmatives pour signifier que l'action est accomplie plus tôt que prévu. 'Yet' s'emploie dans les phrases interrogatives et négatives pour exprimer l'attente d'un événement. Enfin, 'just' traduit l'action qui vient de s'achever à l'instant."
+        "Le Present Perfect se forme avec have / has + participe passé (régulier en -ed, ou irrégulier à apprendre : be - been, go - gone, see - seen, write - written, eat - eaten, take - taken). Sa forme négative est haven't / hasn't + participe passé, et la question inverse l'auxiliaire : Have you finished your homework? C'est un temps de bilan : l'action est passée, mais elle a une conséquence ou un lien avec le moment présent. « Ousmane has broken his pen » signifie que son stylo est cassé maintenant.",
+        "On emploie le Present Perfect dans trois grandes situations. D'abord pour une expérience de vie sans date précise (I have visited Gorée Island twice ; Have you ever eaten thieboudienne ?). Ensuite pour une action récemment terminée dont le résultat est visible (She has just cleaned the classroom). Enfin pour une situation commencée dans le passé et qui continue (They have lived in Ziguinchor for ten years : ils y habitent encore).",
+        "Les marqueurs temporels précisent le sens. For introduit une durée (for two hours, for five years, for a long time). Since introduit un point de départ précis : une date (since 2015), un jour (since Monday), un événement (since I was a child) ou une proposition au Past Simple (since she moved to Thiès). Already (déjà) s'emploie à l'affirmatif, entre have / has et le participe passé, ou en fin de phrase pour insister. Yet (déjà dans une question, pas encore dans une négation) se place en fin de phrase. Just (à l'instant) se place entre l'auxiliaire et le participe passé. Ever (déjà, un jour) et never (jamais) servent pour les expériences.",
+        "Règle capitale du BFEM : on n'emploie jamais le Present Perfect avec un complément de temps révolu (yesterday, last week, in 2019, two days ago, when I was ten). Dans ce cas, on utilise le Past Simple : « I saw him yesterday », et non « I have seen him yesterday ». De même, on distingue have been to (être allé et revenu : She has been to Dakar) de have gone to (être parti et ne pas être encore revenu : She has gone to Dakar)."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "Structure du Present Perfect",
-          "contenu": "Sujet + Have/Has + Participe Passé (V-ed ou 3e colonne des verbes irréguliers).",
-          "conclusion": "L'action est passée, mais son résultat ou sa conséquence importe dans le présent."
+          "titre": "Structure et marqueurs du Present Perfect",
+          "contenu": "Affirmatif : sujet + have / has + participe passé.\nNégatif : sujet + haven't / hasn't + participe passé.\nQuestion : Have / Has + sujet + participe passé ?\n\nFOR + durée : for three years, for ages.\nSINCE + point de départ : since 2010, since Tuesday.\nALREADY (affirmatif) / YET (négatif et question) / JUST (à l'instant).",
+          "conclusion": "Le Present Perfect est incompatible avec un moment précis du passé (yesterday, last year, ago)."
         },
         {
           "type": "METHODE",
-          "titre": "Choix entre For et Since",
-          "contenu": "Posez-vous la question: s'agit-il d'une durée globale ou d'un point de départ ? Si c'est une durée (quantité de temps), utilisez FOR. Si c'est une date ou un moment précis, utilisez SINCE.",
-          "conclusion": "Méthode infaillible pour réussir les exercices à trous du BFEM."
+          "titre": "Choisir entre FOR et SINCE en 5 secondes",
+          "contenu": "1. Lisez le complément de temps.\n2. Est-ce une quantité de temps (two hours, three weeks, ten years) ? -> FOR.\n3. Est-ce un repère sur le calendrier ou un événement (2015, Monday, last June, I was born) ? -> SINCE.\n\nExemples : She has been ill for three days. / She has been ill since Sunday.",
+          "conclusion": "Durée = for ; départ = since."
         }
       ],
-      "formules": [
-        "Subject + have/has + past participle",
-        "Subject + have/has + just/already + past participle",
-        "Subject + have/has + past participle + ... + yet"
-      ]
+      "formules": []
     },
     {
-      "titre": "Le Present Perfect Continuous",
+      "titre": "3. Le Present Perfect Continuous : insister sur la durée",
       "explication_complete": [
-        "Le Present Perfect Continuous (ou Progressive) combine l'aspect du Present Perfect (le lien entre passé et présent insistant sur le bilan) et celui du Present Continuous (l'idée de durée, de procès en train de se dérouler).",
-        "Sa structure syntaxique associe l'auxiliaire have/has, l'élément been, et le verbe principal se terminant par -ing. On le traduit souvent en français par un présent de l'indicatif avec 'depuis', mais sa portée en anglais met l'accent sur l'activité elle-même et sa persistance.",
-        "Il est particulièrement utile pour exprimer une action qui a débuté dans le passé, qui s'est poursuivie sur une période, et qui vient tout juste de s'arrêter ou se poursuit encore au moment où l'on parle."
+        "Le Present Perfect Continuous se forme avec have / has + been + verbe en -ing (I have been studying, she has been waiting). Il met l'accent sur la durée ou la répétition d'une action commencée dans le passé et qui se poursuit jusqu'à maintenant, ou qui vient tout juste de s'arrêter en laissant une trace visible. On le traduit souvent par un présent en français : « Je travaille depuis deux heures » se dit « I have been working for two hours ».",
+        "Il est fréquent avec for, since, all day, all morning, how long et lately / recently. La question How long...? appelle presque toujours ce temps ou le Present Perfect simple : How long have you been learning English ? Il explique aussi une situation présente : « Her eyes are red because she has been crying » (le résultat est visible, l'action est à peine terminée).",
+        "La différence avec le Present Perfect simple tient à l'attention portée : le simple insiste sur le résultat ou la quantité (She has written three letters), le continuous sur la durée ou l'activité elle-même (She has been writing letters all morning). Les verbes d'état ne se mettent pas au continuous : on dit « I have known him for years » et non « I have been knowing him »."
       ],
       "encadres": [
         {
+          "type": "REGLE",
+          "titre": "Formation du Present Perfect Continuous",
+          "contenu": "Affirmatif : sujet + have / has + been + verbe-ing.\nNégatif : sujet + haven't / hasn't + been + verbe-ing.\nQuestion : Have / Has + sujet + been + verbe-ing ?\n\nEmplois : durée d'une action qui continue (for / since), action qui vient de s'arrêter avec un résultat visible, répétition récente (lately).",
+          "conclusion": "Insistez sur la durée : Present Perfect Continuous ; insistez sur le résultat : Present Perfect simple."
+        },
+        {
           "type": "EXEMPLE_RESOLU",
-          "titre": "Illustration concrète",
-          "contenu": "Enoncé: 'Fatou is tired because she (work) all day.' Correction: 'Fatou is tired because she has been working all day.' L'accent est mis sur l'effort prolongé qui explique l'état de fatigue présent.",
-          "conclusion": "Le Present Perfect Continuous met l'accent sur l'activité continue et ses répercussions actuelles."
+          "titre": "Comparer deux phrases proches",
+          "contenu": "A. Ndeye has read three English novels this year. (résultat : trois romans lus)\nB. Ndeye has been reading an English novel since lunch. (activité longue, encore en cours)\n\nC. How long have they been waiting for the bus? -> They have been waiting for forty minutes.",
+          "conclusion": "Nombre ou résultat : simple ; durée ou activité en cours : continuous."
         }
       ],
-      "formules": [
-        "Subject + have/has + been + Verb-ing"
-      ]
+      "formules": []
+    },
+    {
+      "titre": "4. Choisir le bon temps du présent au BFEM",
+      "explication_complete": [
+        "Dans l'épreuve de Linguistic Competence, un même exercice peut mêler les quatre temps. La méthode la plus sûre consiste à lire la phrase entière avant de conjuguer et à repérer l'indice de temps. Un adverbe de fréquence mène au Present Simple ; Now, at the moment ou Look! au Present Continuous ; for, since, yet, already, just, ever, never au Present Perfect ; for / since avec une activité longue ou how long au Present Perfect Continuous.",
+        "Les erreurs les plus pénalisées sont toujours les mêmes : oublier le -s à la 3e personne (She go), employer le continuous avec un verbe d'état (I am liking), mettre since devant une durée (since three years), confondre for et since, et utiliser le Past Simple ou le Present Perfect au mauvais moment. Une relecture ciblée sur ces cinq pièges permet de gagner des points faciles.",
+        "En rédaction (Writing), ces temps servent à se présenter et à décrire sa vie : « My name is Mamadou. I live in Pikine and I go to Lycée... I have studied English for four years and I have been preparing the BFEM since October. At the moment, I am writing to you because... ». Alterner les temps avec justesse montre la maîtrise de la langue et valorise la copie."
+      ],
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "Tableau de décision : quel temps du présent ?",
+          "contenu": "1. every day / usually / often / never / vérité générale -> PRESENT SIMPLE.\n2. now / at the moment / Look! / Listen! / this week -> PRESENT CONTINUOUS.\n3. for / since / already / yet / just / ever / never + bilan -> PRESENT PERFECT.\n4. for / since / how long / all day + activité qui dure -> PRESENT PERFECT CONTINUOUS.\n5. verbe d'état (know, want, like, need) -> jamais de forme en -ing.",
+          "conclusion": "Repérez l'indice de temps avant de conjuguer."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Corriger trois erreurs types",
+          "contenu": "A. She go to school by bus. -> She goes to school by bus. (-es à la 3e personne)\nB. I am knowing the answer. -> I know the answer. (verbe d'état)\nC. He has lived here since ten years. -> He has lived here for ten years. (durée = for)",
+          "conclusion": "Cherchez toujours : le -s, le verbe d'état, for / since."
+        }
+      ],
+      "formules": []
     }
   ],
   "exercices": [
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Choix du temps simple ou continu",
-      "enonce": "Mettez les verbes entre parenthèses au Present Simple ou au Present Continuous: 1. Listen! The teacher (speak) English. 2. Every morning, Aminata (take) a taxi to go to school in Dakar. 3. Water (boil) at 100 degrees Celsius. 4. Look at those boys! They (play) football in the street.",
+      "titre": "Choisir le bon temps du présent",
+      "enonce": "Put the verbs in brackets into the correct present tense.\n1. Awa usually (walk) ______ to school, but today she (take) ______ the bus because it is raining.\n2. Listen! The students (sing) ______ the national anthem.\n3. My father (work) ______ in a bank. He (not / work) ______ on Sundays.\n4. Look! Ousmane (run) ______ after the bus.\n5. Water (freeze) ______ at 0 degrees.\n6. I (not / understand) ______ this exercise. Can you help me?",
       "corrige_etapes": [
-        "Analyser les indices temporels de chaque phrase.",
-        "Phrase 1: 'Listen!' indique une action en cours -> is speaking.",
-        "Phrase 2: 'Every morning' indique une habitude -> takes.",
-        "Phrase 3: Vérité générale -> boils.",
-        "Phrase 4: 'Look at those boys!' indique une action en train de se produire -> are playing."
+        "1. walks / is taking — usually = habitude (Present Simple, 3e pers. -s) ; today = situation temporaire (Present Continuous).",
+        "2. are singing — Listen! = action en cours.",
+        "3. works / doesn't work — fait habituel ; négation avec doesn't + base verbale.",
+        "4. is running — Look! = action sous nos yeux.",
+        "5. freezes — vérité générale : Present Simple.",
+        "6. don't understand — understand est un verbe d'état : jamais au continuous."
       ],
       "necessite_schema": false
     },
     {
       "numero": 2,
       "type": "Application",
-      "titre": "Utilisation de For et Since",
-      "enonce": "Complétez les phrases suivantes avec 'for' ou 'since': 1. Moussa has lived in Thiès ________ five years. 2. We have studied English ________ 2021. 3. The students have been in the classroom ________ 8 o'clock. 4. My mother has worked at the hospital ________ a long time.",
+      "titre": "For ou Since ? Already, yet ou just ?",
+      "enonce": "Complete with for, since, already, yet or just.\n1. Fatou has lived in Thiès ______ 2016.\n2. We have waited for the bus ______ forty minutes.\n3. Have you finished your homework ______ ?\n4. I'm not hungry. I have ______ eaten a sandwich.\n5. Mamadou has ______ left; you can still see him at the corner.\n6. They have known each other ______ they were children.",
       "corrige_etapes": [
-        "Identifier si l'élément qui suit est une durée ou un point de départ.",
-        "1. 'five years' est une durée globale -> for.",
-        "2. '2021' est un point de départ précis -> since.",
-        "3. '8 o'clock' est une heure précise (point de départ) -> since.",
-        "4. 'a long time' représente une période, une durée -> for."
+        "1. since — 2016 est une date, donc un point de départ.",
+        "2. for — forty minutes est une durée.",
+        "3. yet — question au Present Perfect : yet en fin de phrase.",
+        "4. already — fait accompli à l'affirmatif (déjà), entre have et le participe passé.",
+        "5. just — action qui vient de s'achever (à l'instant).",
+        "6. since — suivi d'une proposition (they were children) : point de départ."
       ],
       "necessite_schema": false
     },
     {
       "numero": 3,
       "type": "Approfondissement",
-      "titre": "Le Present Perfect et ses marqueurs (already, yet, just)",
-      "enonce": "Réécrivez les phrases en plaçant le mot entre parenthèses au bon endroit ou en conjuguant correctement: 1. I (finish / already) my homework. 2. (you / see / yet) the new cinema in Saint-Louis? 3. The train from Kaolack (arrive / just).",
+      "titre": "Present Perfect simple ou continuous ?",
+      "enonce": "Choose the correct form and justify it.\n1. Her hands are dirty. She (paint / has painted / has been painting) the fence all morning.\n2. How many pages (have you written / have you been writing) so far?\n3. I (have known / have been knowing) Moussa since primary school.\n4. They (have lived / have been living) in Dakar for ten years and they love it.\n5. We (have visited / have been visiting) Gorée Island three times.",
       "corrige_etapes": [
-        "Identifier le temps requis : Present Perfect.",
-        "1. I have already finished my homework.",
-        "2. Have you seen the new cinema in Saint-Louis yet?",
-        "3. The train from Kaolack has just arrived."
+        "1. has been painting — durée (all morning) et trace visible : continuous.",
+        "2. have you written — on demande une quantité (how many) : simple.",
+        "3. have known — know est un verbe d'état : jamais de forme en -ing.",
+        "4. have lived (ou have been living) — situation qui continue ; les deux sont acceptés avec for.",
+        "5. have visited — nombre de fois (three times) : simple."
       ],
       "necessite_schema": false
     },
     {
       "numero": 4,
-      "type": "Sujet_Examen",
-      "titre": "Exercice type BFEM - Mixte",
-      "enonce": "Complétez le texte avec la forme correcte des verbes entre parenthèses: Ousmane is a very dynamic student. Right now, he (read) a book about African history. Usually, he (spend) his weekends helping his father in the shop. They (run) this business ________ ten years. Ousmane says he (not / finish) his reading ________, but he loves it.",
+      "type": "Approfondissement",
+      "titre": "Corriger les erreurs fréquentes des copies",
+      "enonce": "Find and correct the mistake in each sentence.\n1. He have been to Saint-Louis twice.\n2. I am liking mangoes very much.\n3. She has lived in Kaolack since five years.\n4. They have seen the film yesterday.\n5. My brother doesn't goes to school on Saturdays.\n6. How long do you learn English?",
       "corrige_etapes": [
-        "Analyser la première phrase: 'Right now' impose le Present Continuous -> is reading.",
-        "Analyser la deuxième phrase: 'Usually' impose le Present Simple -> spends.",
-        "Analyser la troisième phrase: présence de 'ten years' (durée) avec verbe d'état ou d'action continue -> have run (ou have been running).",
-        "Analyser la quatrième phrase: présence de 'yet' en fin de phrase négative -> has not finished ... yet."
+        "1. has been — he prend has à la 3e personne.",
+        "2. like — verbe d'état : I like mangoes.",
+        "3. for five years — durée : for et non since.",
+        "4. saw — yesterday impose le Past Simple.",
+        "5. doesn't go — après doesn't, base verbale sans -es.",
+        "6. have you been learning — how long appelle le Present Perfect (Continuous)."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "Sujet BFEM — Linguistic Competence (Present Tenses)",
+      "enonce": "Put the verbs into the correct tense (present simple, present continuous, present perfect or present perfect continuous).\nMoussa is a 3ème student in Pikine. He usually (1. get up) ______ at 6 a.m. and (2. go) ______ to school on foot. At the moment, he (3. prepare) ______ for the BFEM and he (4. study) ______ English for three hours. He (5. already / finish) ______ his grammar exercises, but he (6. not / write) ______ his essay yet. His teacher (7. teach) ______ at this school since 2012.\n\nThen make questions about the underlined words: (a) Moussa has studied English for three hours. (b) His teacher has taught at this school since 2012.",
+      "corrige_etapes": [
+        "1. gets up — usually : Present Simple, 3e pers.",
+        "2. goes — habitude : Present Simple.",
+        "3. is preparing — at the moment : Present Continuous.",
+        "4. has been studying — for three hours, activité qui dure : Present Perfect Continuous.",
+        "5. has already finished — already entre has et le participe passé.",
+        "6. hasn't written — yet en fin de phrase négative : Present Perfect négatif.",
+        "7. has taught — since 2012 : Present Perfect (verbe lexical avec point de départ).",
+        "(a) How long has Moussa studied (been studying) English? (b) Since when has his teacher taught at this school? / How long has his teacher taught at this school?"
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Sujet BFEM — Reading and Writing (Presenting yourself)",
+      "enonce": "Write a short letter (8 to 10 lines) to an English-speaking pen friend. Introduce yourself (name, town, school), describe your daily routine, say what you are doing now, and say how long you have been learning English. Use at least one example of each present tense.",
+      "corrige_etapes": [
+        "Étape 1 : formule d'appel et d'ouverture (Dear Sarah, Thank you for your letter...).",
+        "Étape 2 : se présenter au Present Simple (My name is Awa. I live in Thiès and I go to the CEM Demba Diop).",
+        "Étape 3 : décrire sa routine au Present Simple avec adverbes de fréquence (I usually get up at six).",
+        "Étape 4 : dire l'action du moment au Present Continuous (Right now, I am writing to you in my room).",
+        "Étape 5 : durée et bilan au Present Perfect (Continuous) : I have been learning English for four years ; I have already visited Gorée.",
+        "Étape 6 : conclure (Please write back soon. Best wishes, Awa) et relire : -s de la 3e personne, for / since, verbes d'état."
       ],
       "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "Quel temps utilise-t-on pour une habitude ?",
+      "question": "Quel temps exprime une habitude ?",
       "options": [
         "Present Continuous",
         "Present Simple",
@@ -157,10 +254,10 @@
         "Past Simple"
       ],
       "correctIndex": 1,
-      "explanation": "Le Present Simple exprime les routines, les habitudes et les vérités générales."
+      "explanation": "Le Present Simple exprime routines, habitudes et vérités générales."
     },
     {
-      "question": "Complétez: 'Look! The baby ...'",
+      "question": "Complétez : « Look! The baby ______. »",
       "options": [
         "sleeps",
         "is sleeping",
@@ -168,10 +265,10 @@
         "slept"
       ],
       "correctIndex": 1,
-      "explanation": "L'indice 'Look!' montre que l'action se déroule au moment où l'on parle, d'où l'emploi du Present Continuous."
+      "explanation": "« Look! » indique une action en cours : Present Continuous."
     },
     {
-      "question": "Quel marqueur associe-t-on à un point de départ précis ?",
+      "question": "Quel marqueur introduit un point de départ précis ?",
       "options": [
         "for",
         "since",
@@ -179,21 +276,21 @@
         "just"
       ],
       "correctIndex": 1,
-      "explanation": "'Since' s'emploie pour indiquer le point de départ d'une action dans le passé."
+      "explanation": "Since + date ou événement ; for + durée."
     },
     {
-      "question": "Où place-t-on généralement 'already' dans une phrase au Present Perfect ?",
+      "question": "Où place-t-on already à l'affirmatif ?",
       "options": [
-        "En fin de phrase",
-        "Entre have/has et le participe passé",
-        "Au tout début de la phrase",
-        "Après le participe passé"
+        "En début de phrase",
+        "Entre have / has et le participe passé",
+        "Après le participe passé uniquement",
+        "Avant le sujet"
       ],
       "correctIndex": 1,
-      "explanation": "Dans les phrases affirmatives, 'already' se place entre l'auxiliaire have/has et le verbe au participe passé."
+      "explanation": "Already se place entre l'auxiliaire et le participe passé."
     },
     {
-      "question": "Quelle est la forme correcte de la troisième personne du singulier au Present Simple pour le verbe 'go' ?",
+      "question": "3e personne du singulier du verbe go au Present Simple :",
       "options": [
         "gos",
         "goes",
@@ -201,10 +298,10 @@
         "going"
       ],
       "correctIndex": 1,
-      "explanation": "Les verbes se terminant par -o prennent -es à la troisième personne du singulier au Present Simple."
+      "explanation": "Les verbes en -o prennent -es."
     },
     {
-      "question": "Quel temps exprime un bilan entre le passé et le présent ?",
+      "question": "Quel temps établit un bilan entre le passé et le présent ?",
       "options": [
         "Present Simple",
         "Present Continuous",
@@ -212,47 +309,156 @@
         "Future Simple"
       ],
       "correctIndex": 2,
-      "explanation": "Le Present Perfect relie un événement passé à ses conséquences dans le présent."
+      "explanation": "Le Present Perfect relie un fait passé à ses conséquences présentes."
+    },
+    {
+      "question": "« I ______ the answer. » (savoir)",
+      "options": [
+        "am knowing",
+        "know",
+        "have been knowing",
+        "was knowing"
+      ],
+      "correctIndex": 1,
+      "explanation": "Know est un verbe d'état : Present Simple."
+    },
+    {
+      "question": "Complétez : « She has lived here ______ ten years. »",
+      "options": [
+        "since",
+        "for",
+        "ago",
+        "from"
+      ],
+      "correctIndex": 1,
+      "explanation": "Ten years est une durée : for."
+    },
+    {
+      "question": "Quelle phrase est correcte ?",
+      "options": [
+        "I have seen him yesterday.",
+        "I saw him yesterday.",
+        "I have saw him yesterday.",
+        "I am seeing him yesterday."
+      ],
+      "correctIndex": 1,
+      "explanation": "Yesterday est un moment révolu : Past Simple."
+    },
+    {
+      "question": "Forme correcte du Present Perfect Continuous :",
+      "options": [
+        "has been work",
+        "has working",
+        "has been working",
+        "have been working (pour she)"
+      ],
+      "correctIndex": 2,
+      "explanation": "have / has + been + verbe-ing : she has been working."
+    },
+    {
+      "question": "« How long ______ you ______ English ? »",
+      "options": [
+        "do / learn",
+        "are / learning",
+        "have / been learning",
+        "did / learned"
+      ],
+      "correctIndex": 2,
+      "explanation": "How long appelle le Present Perfect (Continuous)."
+    },
+    {
+      "question": "Quelle phrase signifie qu'Awa est partie et n'est pas encore revenue ?",
+      "options": [
+        "Awa has been to Dakar.",
+        "Awa has gone to Dakar.",
+        "Awa went in Dakar.",
+        "Awa is going from Dakar."
+      ],
+      "correctIndex": 1,
+      "explanation": "Have gone to = parti (absent) ; have been to = allé et revenu."
     }
   ],
   "fiche_memo": [
-    "Present Simple : BV ou BV+s (habitude, vérité générale).",
-    "Present Continuous : Be + V-ing (action en cours, moment présent).",
-    "Present Perfect : Have/Has + Participe Passé (lien passé/présent).",
-    "For + durée (ex: for 3 years) / Since + point de départ (ex: since 2010).",
-    "Already (déjà) s'emploie à l'affirmatif entre have/has et le participe passé.",
-    "Yet (déjà/pas encore) s'emploie en fin de phrase interrogative ou négative.",
-    "Just (juste / à l'instant) exprime une action venant de s'achever."
+    "Present Simple : habitude, vérité générale ; -s / -es à he, she, it ; do / does pour la négation et la question.",
+    "Present Continuous : am / is / are + verbe-ing ; action en cours (now, Look!, Listen!) ou situation temporaire.",
+    "Verbes d'état (know, like, want, need, understand, believe) : jamais de forme en -ing.",
+    "Present Perfect : have / has + participe passé ; bilan, expérience, action récente avec résultat visible.",
+    "For + durée (for three years) ; since + point de départ (since 2015, since Monday).",
+    "Already (affirmatif), yet (négatif / question, en fin de phrase), just (à l'instant), ever / never (expérience).",
+    "Jamais de Present Perfect avec yesterday, last week, ago, in 2019 : utiliser le Past Simple.",
+    "Present Perfect Continuous : have / has + been + verbe-ing ; insiste sur la durée (how long, all day)."
   ],
   "lexique": [
     {
       "terme": "Habit",
-      "definition": "Manière d'agir coutumière ou répétée, exprimée en anglais par le Present Simple."
+      "definition": "Manière d'agir répétée, exprimée par le Present Simple."
     },
     {
       "terme": "Stative verb",
-      "definition": "Verbe exprimant un état (ex: want, know, love) qui ne s'emploie généralement pas aux temps continus."
+      "definition": "Verbe exprimant un état ou une opinion (know, like, want) qui n'a pas de forme en -ing."
     },
     {
       "terme": "Past participle",
-      "definition": "Forme verbale utilisée avec l'auxiliaire have pour former les temps composés comme le Present Perfect."
+      "definition": "Forme verbale utilisée avec have / has pour former les temps composés."
     },
     {
       "terme": "Duration",
-      "definition": "Intervalle de temps mesuré, introduit en anglais par la préposition 'for'."
+      "definition": "Intervalle de temps mesuré, introduit par for."
     },
     {
-      "terme": "Marker",
-      "definition": "Mot ou indicateur temporel (since, yet, already) permettant de repérer l'emploi d'un temps grammatical."
+      "terme": "Starting point",
+      "definition": "Moment précis où commence une situation, introduit par since."
+    },
+    {
+      "terme": "Time marker",
+      "definition": "Mot indicateur de temps (since, yet, already, just) qui guide le choix du temps."
     },
     {
       "terme": "Action in progress",
-      "definition": "Action en train de s'accomplir au moment de l'énonciation, nécessitant le Present Continuous."
+      "definition": "Action qui se déroule au moment où l'on parle : Present Continuous."
+    },
+    {
+      "terme": "Present result",
+      "definition": "Conséquence visible dans le présent d'une action passée."
+    },
+    {
+      "terme": "How long",
+      "definition": "Expression interrogative qui demande la durée."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Present Simple",
+      "front": "Quand emploie-t-on le Present Simple ?",
+      "back": "Pour une habitude, une routine, une vérité générale (She goes to school every day ; Water boils at 100 degrees)."
+    },
+    {
+      "tag": "Continuous",
+      "front": "Comment forme-t-on le Present Continuous ?",
+      "back": "am / is / are + verbe en -ing (They are singing now)."
+    },
+    {
+      "tag": "Marqueurs",
+      "front": "Quelle différence entre for et since ?",
+      "back": "For + durée (for two hours) ; since + point de départ (since 2015)."
+    },
+    {
+      "tag": "Piège BFEM",
+      "front": "Peut-on dire « I have seen him yesterday » ?",
+      "back": "Non : yesterday impose le Past Simple (I saw him yesterday)."
+    },
+    {
+      "tag": "Verbes d'état",
+      "front": "Peut-on dire « I am wanting » ?",
+      "back": "Non : want est un verbe d'état, on dit I want."
+    },
+    {
+      "tag": "Perfect Continuous",
+      "front": "Quand emploie-t-on have / has been + -ing ?",
+      "back": "Pour insister sur la durée d'une action qui continue ou vient de s'arrêter (She has been studying for two hours)."
     }
   ],
   "metadata_future": {
     "wolof_pret": false
-  },
-  "partie": "Programme officiel",
-  "resume_court": "Etude approfondie des temps du present en anglais, incluant le Present Simple, le Present Continuous, le Present Perfect avec ses marqueurs cles (for, since, already, yet, just) et le Present Perfect Continuous."
+  }
 }

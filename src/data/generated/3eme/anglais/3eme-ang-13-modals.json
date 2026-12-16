@@ -1,247 +1,453 @@
 {
   "id": "3eme-ang-13-modals",
   "niveau": "3eme",
-  "serie": "Tronc Commun",
+  "serie": "Collège — BFEM",
   "matiere": "anglais",
   "numero_chapitre": 13,
   "titre_chapitre": "Les modaux (Defectives and Semi-Defectives)",
   "duree_heures": 4,
+  "partie": "Partie 2 : Transformations de la phrase",
+  "resume_court": "Maîtrise complète des auxiliaires modaux et de leurs équivalents au niveau BFEM : règles syntaxiques des verbes défectifs, capacité et permission (can/could/be able to, may/might/be allowed to), obligation et interdiction (must/have to/mustn't/don't have to/needn't), conseil (should/ought to) et déduction au présent et au passé.",
   "objectifs_pedagogiques": [
-    "Connaitre les regles grammaticales des modaux (invariables, sans to, sans do)",
-    "Utiliser les equivalents aux temps manquants (be able to, have to, be allowed to)",
-    "Distinguer must not (interdiction) de do not have to / need not (absence d'obligation)",
-    "Exprimer la deduction dans le present et le passe"
+    "Appliquer les 4 règles syntaxiques des modaux purs (invariabilité, base verbale sans to, négation directe, inversion sans do).",
+    "Utiliser correctement les équivalents (be able to, have to, be allowed to) aux temps où les modaux défectifs n'existent pas (futur, passé, infinitif).",
+    "Distinguer sans confusion l'interdiction formelle (mustn't) de l'absence d'obligation (don't have to / needn't).",
+    "Exprimer la permission, la probabilité et le conseil nuancé avec may, might, should, ought to et had better.",
+    "Formuler une déduction logique dans le présent (must/might/can't + BV) et dans le passé (must/might/can't have + participe passé)."
   ],
   "prerequis": [
-    "Connaissance des verbes de base au present simple et au preterit",
-    "Notions de base sur l'obligation et la capacite"
+    "Connaître la conjugaison des auxiliaires be, have et do au présent simple, au prétérit et au futur.",
+    "Maîtriser les participes passés des verbes réguliers et irréguliers courants.",
+    "Distinguer une base verbale (BV) d'un infinitif complet (to + BV)."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Laquelle de ces phrases est grammaticalement correcte ?",
+      "options": [
+        "Fatou cans speak three languages.",
+        "You must to revise your lessons.",
+        "Do you can swim in the sea?",
+        "He must not cheat during the exam."
+      ],
+      "correctIndex": 3,
+      "explanation": "Un modal pur est invariable, suivi d’une base verbale sans « to » et forme sa négation directement avec « not »."
+    },
+    {
+      "question": "Complétez : « Tomorrow is a public holiday, so we ... go to school. »",
+      "options": [
+        "mustn't",
+        "don't have to",
+        "can't",
+        "shouldn't"
+      ],
+      "correctIndex": 1,
+      "explanation": "Il s’agit d’une absence d’obligation (« nous ne sommes pas obligés »), jamais d’une interdiction -> « don't have to »."
+    },
+    {
+      "question": "Comment exprimer l’obligation au futur dans « Next year, I ... work harder » ?",
+      "options": [
+        "will must",
+        "must will",
+        "will have to",
+        "had to"
+      ],
+      "correctIndex": 2,
+      "explanation": "« Must » est défectif et n’a pas de futur ; on utilise son équivalent « will have to »."
+    }
   ],
   "sections": [
     {
-      "titre": "1. Regles et valeurs fondamentales des modaux",
+      "titre": "1. Règles des modaux défectifs et capacité : can, could, be able to",
       "explication_complete": [
-        "Les auxiliaires modaux, egalement appeles verbes defectifs, constituent une categorie particuliere de verbes en anglais. Contrairement aux verbes ordinaires, ils possedent des proprietes morphologiques et syntactiques bien definies qu'il convient de maitriser pour eviter les erreurs frequentes au BFEM.",
-        "Sur le plan morphologique, les modaux sont invariables : ils ne prennent jamais de -s a la troisieme personne du singulier du present simple (on dit 'He can swim' et non 'He cans'). De plus, ils n'ont pas de forme en -ing et ne possedent pas de participe passe.",
-        "Sur le plan syntactique, les modaux sont suivis directement d'une base verbale sans la particule 'to' (a l'exception notable de quelques semi-modaux ou expressions comme 'ought to'). Pour former la negation, il suffit d'ajouter 'not' directement apres le modal (ex: 'must not', 'cannot'). Pour former l'interrogation, on procede par inversion sujet-verbe sans l'auxiliaire 'do' (ex: 'Can you help me?')."
+        "Les auxiliaires modaux anglais (can, could, must, may, might, should, will, would) sont appelés « verbes défectifs » (defective verbs) car leur conjugaison est incomplète : ils n'ont ni infinitif en to, ni forme en -ing, ni participe passé, ni futur propre. En contrepartie, ils obéissent à quatre règles syntaxiques absolues qu'il faut appliquer mécaniquement : 1) ils sont invariables (jamais de -s à la 3e personne du singulier : « She can swim ») ; 2) ils sont suivis directement de la base verbale sans to (« He must go ») ; 3) leur négation se forme en ajoutant not juste après le modal (« cannot / can't », « mustn't »), sans jamais utiliser do/does/did ; 4) leur forme interrogative se construit par simple inversion Modal + Sujet (« Can you help me? »).",
+        "Le modal CAN exprime d'abord la capacité physique ou intellectuelle dans le présent (« Moussa can solve quadratic equations easily »), mais aussi la permission informelle (« Can I borrow your ruler? ») et une demande polie. Son prétérit COULD exprime une capacité générale dans le passé (« When I was ten, I could run very fast ») ou une demande plus polie au présent (« Could you repeat the question, please? »).",
+        "Parce que can est défectif, il est impossible de dire *will can* au futur, *have canned* au Present Perfect ou *to can* à l'infinitif. Pour combler ces temps manquants, l'anglais utilise l'équivalent semi-modal BE ABLE TO (être capable de), où seul le verbe « be » se conjugue : au futur (« After this course, you will be able to write better essays »), au Present Perfect (« She has been able to improve her marks ») ou après un autre modal (« You should be able to finish in ten minutes »).",
+        "Une nuance très appréciée au BFEM oppose could à was/were able to dans le passé. Pour une capacité générale durable dans le passé, on emploie could (« My grandfather could speak four languages »). En revanche, pour une réussite ponctuelle sur une difficulté précise à un moment donné du passé (« réussir à »), on emploie was/were able to (ou managed to) à la forme affirmative : « The exam was tough, but Amina was able to finish all the exercises on time. » À la forme négative, couldn't et wasn't/weren't able to sont tous deux possibles."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "Proprietes syntactiques des modaux",
-          "contenu": "1. Pas de -s a la 3eme personne du singulier. 2. Suivis d'une base verbale sans 'to'. 3. Negation directe avec 'not' (pas de 'don't'). 4. Interrogation par inversion sujet-modal (pas de 'do')."
+          "titre": "Les 4 lois des modaux purs et l’équivalent be able to",
+          "contenu": "1) Pas de -s avec he/she/it. 2) Suivi de la Base Verbale SANS « to ». 3) Négation directe (modal + not), sans « don't ». 4) Question par inversion (Modal + Sujet), sans « do ». Équivalent de « can » aux temps manquants : will be able to (futur), has/have been able to (Present Perfect), was/were able to (réussite ponctuelle au passé).",
+          "conclusion": "Jamais deux modaux côte à côte : on remplace *will can* par « will be able to »."
         },
         {
           "type": "EXEMPLE_RESOLU",
-          "titre": "Application des regles de base",
-          "contenu": "Corriger la phrase suivante : 'She can to speak English fluently.'",
-          "conclusion": "Correction : 'She can speak English fluently.' (Suppression de la particule 'to' apres le modal 'can')."
+          "titre": "Mettre une phrase avec « can » au futur et au passé ponctuel",
+          "contenu": "Présent : « Ibrahima can repair bicycles. » -> Futur : « Next year, Ibrahima will be able to repair motorbikes too. » -> Réussite ponctuelle hier : « Yesterday, his chain broke, but he was able to fix it quickly. »",
+          "conclusion": "Conjuguez uniquement l’auxiliaire « be » dans « be able to » selon le temps demandé."
         }
       ],
-      "formules": [
-        "Sujet + Modal + Base verbale",
-        "Sujet + Modal + not + Base verbale",
-        "Modal + Sujet + Base verbale ?"
-      ]
+      "formules": []
     },
     {
-      "titre": "2. Mustn't versus Don't have to / Needn't",
+      "titre": "2. Obligation, interdiction et absence d'obligation : must, have to, mustn't, don't have to, needn't",
       "explication_complete": [
-        "L'un des pieges les plus courants lors des evaluations nationales concerne l'expression de l'obligation et de son absence. Les eleves confondent souvent l'interdiction formelle et la simple absence d'obligation.",
-        "L'interdiction est exprimee par 'must not' (souvent contracte en 'mustn't'). Il indique qu'une action est strictement interdite par le reglement, la loi ou une autorite. Par exemple, a l'ecole ou dans un lieu public a Dakar, le respect de certaines consignes est imperatif.",
-        "A l'inverse, l'absence d'obligation est exprimee par 'don't have to' (ou 'doesn't have to' au present) et 'needn't'. Ces formes signifient que l'action n'est pas necessaire : la personne est libre de la faire ou non, il n'y a aucune contrainte."
+        "Pour exprimer l'obligation au présent, l'anglais dispose de deux outils principaux : le modal pur MUST et le semi-modal HAVE TO. Tous deux signifient « devoir / être obligé de », mais avec une nuance utile : must exprime souvent une obligation personnelle, morale ou un règlement affiché (« I must revise tonight if I want to pass » / « Students must wear their uniform »), tandis que have to insiste sur une contrainte extérieure imposée par les circonstances ou la loi (« We have to be at the exam centre at 7:30 a.m. »). Sur le plan grammatical, have to se comporte comme un verbe ordinaire : il prend has to avec he/she/it et utilise do/does/did aux formes négative et interrogative.",
+        "Comme must est défectif et n'existe qu'au présent, il faut impérativement passer par son équivalent HAVE TO à tous les autres temps : au prétérit (had to : « Yesterday, I had to walk to school because the bus broke down »), au futur (will have to : « Candidates will have to show their ID card ») et au Present Perfect (have/has had to).",
+        "Le piège le plus célèbre du BFEM réside dans la négation : la forme négative de must (must not / mustn't) n'a PAS le même sens que la forme négative de have to (don't/doesn't have to). MUSTN'T exprime une INTERDICTION stricte (« il est interdit de ») : « You mustn't use a mobile phone in the examination room. » À l'opposé, DON'T / DOESN'T HAVE TO (ainsi que NEEDN'T + BV ou DON'T NEED TO) exprime l'ABSENCE D'OBLIGATION (« tu n'es pas obligé de, ce n'est pas nécessaire ») : « Today is Saturday, so we don't have to wake up at 6 a.m. »",
+        "Notez bien la différence de construction entre needn't (qui fonctionne comme un modal suivi de la base verbale sans to : « You needn't buy a new book, I can lend you mine ») et don't need to (qui fonctionne comme un verbe ordinaire suivi de to + BV : « You don't need to buy a new book »). Au passé, l'absence d'obligation se rend par didn't have to (« We didn't have to pay for the museum ticket; it was free »)."
       ],
       "encadres": [
         {
           "type": "ATTENTION",
-          "titre": "Piège classique du BFEM",
-          "contenu": "'Mustn't' ne signifie pas 'ne doit pas' au sens de l'absence d'obligation, mais bien 'interdiction formelle' (Tu ne dois pas / Il est interdit de). Pour dire 'tu n'es pas oblige de', il faut imperativement utiliser 'don't have to' ou 'needn't'."
+          "titre": "Piège n°1 du BFEM : mustn't vs don't have to / needn't",
+          "contenu": "MUSTN'T = Interdiction formelle (danger, loi, règlement) : « You mustn't cross when the light is red. » DON'T / DOESN'T HAVE TO = NEEDN'T = Absence d'obligation (choix libre, pas nécessaire) : « You don't have to bring food; lunch is provided. »",
+          "conclusion": "Avant de répondre, demandez-vous toujours : est-ce INTERDIT (mustn't) ou FACULTATIF (don't have to / needn't) ?"
         },
         {
-          "type": "METHODE",
-          "titre": "Comment choisir entre Mustn't et Don't have to",
-          "contenu": "Posez-vous la question : Est-ce une loi/un interdit absolu ? Si oui -> mustn't. Est-ce un choix facultatif, une perte de temps inutile d'agir ? Si oui -> don't have to ou needn't."
+          "type": "REGLE",
+          "titre": "Conjugaison de l’obligation selon le temps",
+          "contenu": "Présent : must + BV ou have/has to + BV. Passé (prétérit) : had to + BV (jamais *musted*). Futur : will have to + BV (jamais *will must*). Interrogation au présent avec have to : Do you have to...? / Does she have to...?",
+          "conclusion": "Dès qu'un marqueur de passé (yesterday, last week) ou de futur (tomorrow, next year) apparaît, remplacez « must » par « had to » ou « will have to »."
         }
-      ]
+      ],
+      "formules": []
     },
     {
-      "titre": "3. Deduction dans le present et le passe",
+      "titre": "3. Permission, probabilité et conseil : may, might, be allowed to, should, ought to",
       "explication_complete": [
-        "Les modaux permettent egalement d'exprimer le degre de certitude ou la deduction logique d'un locuteur face a une situation donnee. On distingue la deduction dans le present de celle concernant le passe.",
-        "Pour exprimer une certitude positive dans le present (on est sur a pres de 100%), on utilise 'must'. Pour une possibilite (environ 50% de chance), on utilise 'may', 'might' ou 'could'. Pour une certitude negative (l'impossibilite logique), on emploie 'can't'.",
-        "Dans le passe, la structure change. Pour exprimer une certitude passee, on associe le modal au participe passe ('must have + participe passe'). Pour exprimer une impossibilite dans le passe, on utilise 'can't have + participe passe' ou 'couldn't have + participe passe'."
+        "Les modaux MAY et MIGHT remplissent deux fonctions majeures en 3ème. Premièrement, may exprime la permission dans un registre poli et scolaire : « May I go to the board, sir? » / « You may leave the room once you have finished. » Comme may est défectif, son équivalent pour exprimer la permission au passé, au futur ou au présent passif est BE ALLOWED TO (être autorisé à) : « Last year, students were not allowed to bring calculators » / « Next term, we will be allowed to use the computer lab. »",
+        "Deuxièmement, may et might expriment l'éventualité ou la probabilité incertaine (« il se peut que »). En général, may indique une possibilité assez réelle (« Take an umbrella, it may rain this afternoon in Ziguinchor »), tandis que might suggère une probabilité plus faible ou plus prudente (« He might come to the match, but he has a lot of homework »). À la forme négative, may not et might not signifient « il se peut que ... ne ... pas » (à ne pas confondre avec can't qui indique une impossibilité totale).",
+        "Pour donner un conseil, formuler une recommandation ou exprimer un devoir moral moins contraignant que must, on utilise SHOULD ou OUGHT TO. Tous deux traduisent « tu devrais / il faudrait ». Attention à la différence de syntaxe : should est suivi directement de la base verbale (« You should revise a little every day »), alors que ought to comporte obligatoirement la particule « to » (« You ought to respect your elders »). À la forme négative et interrogative, should (shouldn't / Should I...?) est de loin le plus employé.",
+        "Dans les sujets d'examen, on rencontre aussi l'expression semi-modale HAD BETTER (+ base verbale sans to, souvent contractée en 'd better), qui sert à donner un conseil ferme ou un avertissement urgent (« tu ferais mieux de ») : « It is already 7:45; you'd better hurry up or you'll miss the bus! » Sa négation est had better not (« You had better not forget your convocation on exam day »). Enfin, pour exprimer un regret ou un reproche portant sur le passé (« tu aurais dû / tu n'aurais pas dû »), on emploie should have + participe passé : « You should have checked your spelling before handing in your paper. »"
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "Tableau de deduction",
-          "contenu": "Certitude (+) : Must + BV (present) / Must have + PP (passe)\nPossibilite : May / Might / Could + BV (present)\nCertitude (-) / Impossibilite : Can't + BV (present) / Can't have + PP (passe)"
+          "titre": "Permission, probabilité et conseil en un coup d’œil",
+          "contenu": "Permission polie : May I + BV ? | Équivalent passé/futur : was/were allowed to, will be allowed to. Probabilité : may / might + BV. Conseil : should + BV = ought to + BV. Conseil pressant / mise en garde : had better (not) + BV. Regret passé : should (not) have + Participe Passé.",
+          "conclusion": "Retenez la seule exception avec « to » parmi ces formes : « ought TO + BV », alors que « should » et « had better » prennent la BV sans « to »."
         },
         {
           "type": "EXEMPLE_RESOLU",
-          "titre": "Exercice de deduction",
-          "contenu": "Moustapha is not in his classroom. He is definitely at the football field. Traduction / formulation en anglais.",
-          "conclusion": "Moustapha is not in his classroom. He must be at the football field."
+          "titre": "Exprimer un conseil et un reproche sur le passé",
+          "contenu": "Conseil présent : « Modou is tired because he sleeps late. » -> « Modou should go to bed earlier » / « Modou ought to go to bed earlier. » Reproche passé : « Modou didn't revise, so he failed the test. » -> « Modou should have revised before the test. »",
+          "conclusion": "« Should + BV » concerne le présent ou le futur ; « should have + PP » porte toujours sur une action passée."
         }
-      ]
+      ],
+      "formules": []
+    },
+    {
+      "titre": "4. La déduction logique dans le présent et dans le passé",
+      "explication_complete": [
+        "Les auxiliaires modaux servent également à formuler une déduction logique à partir d'indices observables. En fonction de son degré de certitude, le locuteur choisit un modal précis sur une échelle qui va de la certitude positive presque absolue (environ 95–100 %) à l'impossibilité logique (0 %), en passant par l'hypothèse incertaine (environ 50 %).",
+        "Pour une déduction dans le PRÉSENT, on combine le modal avec la base verbale (ou be + V-ing pour une action en cours). Lorsque les indices rendent une conclusion évidente (certitude positive), on utilise MUST : « Aminata has been studying since 6 a.m.; she must be very tired. » Lorsque la situation est simplement possible (hypothèse), on utilise MAY, MIGHT ou COULD : « The lights are on in the library; some students might be revising inside. » Lorsque les indices prouvent qu'une chose est logiquement impossible (certitude négative), on utilise CAN'T — et JAMAIS mustn't : « He can't be at home; I just saw him at the market in Thiès! »",
+        "Pour une déduction portant sur un fait PASSÉ, on garde exactement les mêmes modaux selon le degré de certitude, mais on fait suivre le modal de HAVE + PARTICIPE PASSÉ (modal + have + PP). Ainsi : certitude positive passée -> must have + PP (« The streets are completely wet; it must have rained heavily last night ») ; possibilité passée -> may/might/could have + PP (« Moussa is late; he might have missed the bus ») ; impossibilité passée -> can't have + PP ou couldn't have + PP (« Fatou can't have failed the exam; she is the best student in the school! »).",
+        "Dans les exercices de transformation du BFEM, certains mots-clés de l'énoncé déclenchent immédiatement le bon modal de déduction : « I am sure / certainly / definitely » annoncent must (positif) ou can't (négatif) ; « Perhaps / maybe / it is possible » annoncent may, might ou could. Attention à bien vérifier le temps de la phrase d'origine (présent -> modal + BV ; passé -> modal + have + PP) avant de réécrire."
+      ],
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "Choisir le bon modal de déduction en 2 étapes",
+          "contenu": "Étape 1 (Degré de certitude) : Sûr que OUI -> must | Possible (perhaps/maybe) -> may / might / could | Sûr que NON (impossible) -> can't (jamais mustn't !). Étape 2 (Temps du fait) : Présent -> Modal + BV (ou be + V-ing). Passé -> Modal + have + Participe Passé.",
+          "conclusion": "Le contraire logique de « He must be rich » en déduction est « He can't be rich », jamais *He mustn't be rich*."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Ne pas confondre les deux sens de « must » et « can't »",
+          "contenu": "« You must study » (obligation) vs « You must be tired » (déduction logique). De même, « She can't swim » (incapacité) vs « She can't be in Dakar, she is in Paris » (impossibilité logique). C'est toujours le contexte qui indique la valeur du modal.",
+          "conclusion": "Repérez les indices logiques dans la phrase pour savoir s'il s'agit d'une déduction."
+        }
+      ],
+      "formules": []
     }
   ],
   "exercices": [
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Correction d'erreurs syntaxiques",
-      "enonce": "Corrigez les phrases suivantes en respectant les regles des modaux etudiees en classe : 1. Fatou cans speak Wolof and French. 2. You must to finish your homework before watching television. 3. He can plays the guitar very well.",
+      "titre": "Corriger les erreurs de syntaxe des modaux",
+      "enonce": "Each sentence contains a grammatical error. Rewrite each sentence correctly:\n1. Ousmane cans play the kora very well.\n2. Candidates must to arrive fifteen minutes before the test.\n3. Do you must wear a uniform at your CEM?\n4. Next year, my sister will can speak English fluently.\n5. You ought revise your irregular verbs.",
       "corrige_etapes": [
-        "Etape 1 : Identifier le modal dans chaque phrase (cans, must, can).",
-        "Etape 2 : Appliquer la regle d'invariabilité (supprimer le -s a can -> can).",
-        "Etape 3 : Verifier la presence de la base verbale sans 'to' (supprimer 'to' apres must -> must finish).",
-        "Etape 4 : Rediger les phrases corrigees : 1. Fatou can speak Wolof and French. 2. You must finish your homework before watching television. 3. He can play the guitar very well."
+        "1. Modal invariable (pas de -s) : Ousmane can play the kora very well.",
+        "2. Base verbale sans « to » après « must » : Candidates must arrive fifteen minutes before the test.",
+        "3. Pas d’auxiliaire « do » avec « must » (ou utiliser « have to ») : Must you wear a uniform at your CEM? (ou : Do you have to wear a uniform at your CEM?).",
+        "4. « Can » n’a pas de futur -> « will be able to » : Next year, my sister will be able to speak English fluently.",
+        "5. « Ought » prend obligatoirement « to » : You ought to revise your irregular verbs."
       ],
       "necessite_schema": false
     },
     {
       "numero": 2,
       "type": "Application",
-      "titre": "Choix entre Mustn't et Don't have to",
-      "enonce": "Completez les phrases avec 'mustn't' ou 'don't have to' (ou 'doesn't have to') selon le contexte : 1. Today is Sunday, so I ... wake up early. 2. You ... park your car in front of the hospital entrance; it is strictly forbidden. 3. Amina ... cook tonight because her mother prepared ceebu jën.",
+      "titre": "Interdiction (mustn't) ou absence d'obligation (don't have to / needn't) ?",
+      "enonce": "Complete each sentence with mustn't, don't have to, doesn't have to or needn't:\n1. You ............ talk during the BFEM written exam; it is strictly forbidden.\n2. Today is Sunday, so Aminata ............ wake up early.\n3. We ............ buy water; there is plenty of cold water in the fridge.\n4. Drivers ............ drive too fast near a school.\n5. You ............ copy the whole text; just write the answers.",
       "corrige_etapes": [
-        "Etape 1 : Analyser le contexte de la phrase 1 (dimanche, pas d'obligation de se lever tot) -> don't have to.",
-        "Etape 2 : Analyser le contexte de la phrase 2 (stationnement interdit devant l'hopital) -> mustn't.",
-        "Etape 3 : Analyser le contexte de la phrase 3 (la maman a prepare le repas, ce n'est pas necessaire de cuisiner) -> doesn't have to.",
-        "Etape 4 : Verification finale des formes verbales."
+        "1. Interdiction stricte (« strictly forbidden ») -> mustn't.",
+        "2. Dimanche = pas d'obligation (3e pers. sing. Aminata) -> doesn't have to (ou needn't).",
+        "3. Ce n'est pas nécessaire -> don't have to ou needn't.",
+        "4. Règle de sécurité / interdiction -> mustn't.",
+        "5. Absence d'obligation -> don't have to ou needn't."
       ],
       "necessite_schema": false
     },
     {
       "numero": 3,
       "type": "Approfondissement",
-      "titre": "Utilisation des equivalents des modaux",
-      "enonce": "Reécrivez les phrases en utilisant les formes equivalentes ('be able to', 'have to', 'be allowed to') au temps indique entre parentheses : 1. I can swim across the river. (Preterit) 2. She must wear a uniform at school. (Future) 3. They can enter the examination room now. (Present continuous / Be allowed to)",
+      "titre": "Utiliser les équivalents aux temps manquants",
+      "enonce": "Rewrite each sentence in the tense indicated in brackets, using be able to, have to or be allowed to:\n1. Students must show their school card at the gate. (Past simple)\n2. I can solve this problem without a calculator. (Future)\n3. Pupils may use the library on Wednesday afternoons. (Past simple)\n4. She must help her mother at the market. (Present Perfect)\n5. Can you finish the essay before noon? (Future)",
       "corrige_etapes": [
-        "Etape 1 : Pour 'can' au preterit, utiliser 'was/were able to'. Reponse : I was able to swim across the river.",
-        "Etape 2 : Pour 'must' au futur, utiliser 'will have to'. Reponse : She will have to wear a uniform at school.",
-        "Etape 3 : Pour 'can' (permission) avec 'be allowed to', adapter au present. Reponse : They are allowed to enter the examination room now."
+        "1. Passé de « must » -> had to : Students had to show their school card at the gate.",
+        "2. Futur de « can » -> will be able to : I will be able to solve this problem without a calculator.",
+        "3. Passé de « may » (permission) -> were allowed to : Pupils were allowed to use the library on Wednesday afternoons.",
+        "4. Present Perfect de « must » -> has had to : She has had to help her mother at the market.",
+        "5. Futur interrogatif de « can » -> Will you be able to : Will you be able to finish the essay before noon?"
       ],
       "necessite_schema": false
     },
     {
       "numero": 4,
-      "type": "Sujet_Examen",
-      "titre": "Deduction et contexte d'examen (Style BFEM)",
-      "enonce": "Exprimez la deduction logique pour les situations suivantes en utilisant 'must', 'might' ou 'can't' : 1. Ousmane got the best grade in English at the mock exam. (Certitude positive) 2. The lights are off in the classroom, but I hear voices inside. (Possibilite) 3. Modou speaks French fluently after only one week in Paris. (Impossibilite - il est ne la bas ou a vecu des annees)",
+      "type": "Approfondissement",
+      "titre": "Déduction logique dans le présent et le passé",
+      "enonce": "Rewrite each sentence using must, might or can’t (present or past deduction):\n1. I am sure Modou is at school; his bicycle is not in the yard.\n2. Perhaps Fatou forgot her English notebook at home.\n3. It is impossible that Aliou wrote this essay; he was absent all week.\n4. I am certain it rained last night because the football pitch is muddy.\n5. It is impossible that this phone is cheap; it is the latest model.",
       "corrige_etapes": [
-        "Etape 1 : Pour la certitude positive, utiliser 'must' + base verbale. Reponse : He must study hard / He must be very smart.",
-        "Etape 2 : Pour la possibilite, utiliser 'might' ou 'could'. Reponse : They might be working on a project.",
-        "Etape 3 : Pour l'impossibilite, utiliser 'can't'. Reponse : He can't be a complete beginner."
+        "1. Certitude positive au présent -> must + BV : Modou must be at school; his bicycle is not in the yard.",
+        "2. Possibilité au passé (« forgot ») -> might have + PP : Fatou might have forgotten her English notebook at home.",
+        "3. Impossibilité au passé (« wrote ») -> can’t have + PP : Aliou can’t have written this essay; he was absent all week.",
+        "4. Certitude positive au passé (« rained ») -> must have + PP : It must have rained last night because the football pitch is muddy.",
+        "5. Impossibilité au présent -> can’t + BV : This phone can’t be cheap; it is the latest model."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "Type BFEM — Linguistic Competence (Modals & Semi-Modals)",
+      "enonce": "Task A (2.5 pts): Choose the correct modal or equivalent from the box: mustn’t — had to — should — can’t — will be able to.\n1. Yesterday, there was a power cut, so we ............ study by candlelight.\n2. You ............ throw plastic bottles in the schoolyard.\n3. If you revise regularly, you ............ pass the BFEM with high marks.\n4. Look at his smile! He ............ be disappointed with his results.\n5. You look exhausted; you ............ take a short rest.\n\nTask B (2.5 pts): Rewrite the sentences without changing their meaning.\n1. It is not necessary for you to bring a dictionary.\n-> You needn’t ...........................................................\n2. I advise you to check your answers carefully.\n-> You ought .............................................................\n3. I am sure Awa passed her exam because she is celebrating.\n-> Awa must ..............................................................",
+      "corrige_etapes": [
+        "Task A : (1) had to (obligation au passé : Yesterday) ; (2) mustn’t (interdiction) ; (3) will be able to (capacité au futur) ; (4) can’t (impossibilité logique au présent) ; (5) should (conseil).",
+        "Task B.1 : You needn’t bring a dictionary. (Attention : pas de « to » après « needn’t »).",
+        "Task B.2 : You ought to check your answers carefully. (Attention : « to » obligatoire après « ought »).",
+        "Task B.3 : Awa must have passed her exam because she is celebrating. (Déduction positive sur un fait passé : must have + PP)."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Type BFEM — Reading & Writing (School rules and advice for BFEM candidates)",
+      "enonce": "Read the notice posted in a Senegalese CEM and complete the tasks.\nText: « Notice to 3ème students: During the mock BFEM, candidates must arrive at 7:30 a.m. and mustn’t bring mobile phones into the rooms. Students who forget their pens may borrow one from the supervisor, and they don’t have to wear sports clothes on exam days. Remember: you should read every question twice before answering! »\n\nReading:\n1. Mention one obligation and one prohibition from the notice.\n2. Are students obliged to wear sports clothes on exam days? Quote the sentence that justifies your answer.\n\nWriting (80–100 words): Your younger cousin in 4ème asks you for advice on how to succeed at school and stay disciplined. Write a short letter using at least five different modal forms (must, mustn’t, should/ought to, don’t have to, will be able to).",
+      "corrige_etapes": [
+        "Reading Q1 : Obligation : candidates must arrive at 7:30 a.m. Prohibition : they mustn’t bring mobile phones into the rooms.",
+        "Reading Q2 : No, they aren’t. Justification : « they don’t have to wear sports clothes on exam days. »",
+        "Writing — Proposition de corrigé modèle (~96 mots) : « Dear Moussa, I am happy to share some advice for your school year. First, you must attend all your classes and listen carefully to your teachers. You mustn’t wait until the last week before exams to start revising. In addition, you should organize a daily timetable and you ought to ask questions whenever you do not understand a lesson. You don’t have to study all night long, because sleep is also very important for your memory. If you follow these simple rules, you will be able to get excellent marks next year. Best wishes, your cousin. »",
+        "Vérification des consignes : 6 formes modales variées et exactes (must, mustn’t, should, ought to, don’t have to, will be able to), syntaxe irréprochable."
       ],
       "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "Quel est le point commun grammatical de tous les auxiliaires modaux ?",
+      "question": "Quelle phrase respecte les règles syntaxiques des modaux ?",
       "options": [
-        "Ils prennent un -s a la troisieme personne du singulier.",
-        "Ils sont invariables et suivis d'une base verbale sans 'to'.",
-        "Ils necessitent l'auxiliaire 'do' pour la negation.",
-        "Ils possedent tous un participe passe."
+        "She musts finish her homework.",
+        "She must to finish her homework.",
+        "She must finish her homework.",
+        "She does must finish her homework."
       ],
-      "correctIndex": 1,
-      "explanation": "Les modaux sont invariables et se construisent directement avec une base verbale sans la particule 'to'."
+      "correctIndex": 2,
+      "explanation": "Un modal est invariable et suivi directement de la base verbale sans « to »."
     },
     {
-      "question": "Quelle est la traduction exacte de 'You mustn't smoke here' ?",
+      "question": "Que signifie « You mustn’t enter this laboratory » ?",
       "options": [
-        "Tu n'es pas oblige de fumer ici.",
-        "Il est interdit de fumer ici.",
-        "Tu ne peux pas fumer si tu veux.",
-        "Tu n'as pas le temps de fumer ici."
+        "Tu n’es pas obligé d’entrer.",
+        "Il est interdit d’entrer.",
+        "Tu peux entrer si tu veux.",
+        "Tu n’as pas besoin d’entrer."
       ],
       "correctIndex": 1,
-      "explanation": "Mustn't exprime l'interdiction formelle."
+      "explanation": "« Mustn't » exprime toujours une interdiction formelle."
     },
     {
-      "question": "Quel est l'equivalent de 'can' au preterit ?",
+      "question": "Complétez : « We have plenty of time; we ... hurry. »",
       "options": [
-        "must",
-        "could / was able to",
+        "mustn't",
+        "can't",
+        "needn't",
+        "should"
+      ],
+      "correctIndex": 2,
+      "explanation": "Il n’y a pas d’obligation de se presser -> « needn't » (ou « don't have to »)."
+    },
+    {
+      "question": "Quel est le prétérit de l’obligation « must » ?",
+      "options": [
+        "musted",
+        "had to",
+        "has to",
+        "could"
+      ],
+      "correctIndex": 1,
+      "explanation": "« Must » étant défectif au passé, on emploie « had to »."
+    },
+    {
+      "question": "Quel est l’équivalent de « can » au futur ?",
+      "options": [
+        "will can",
+        "can will",
         "will be able to",
-        "should"
-      ],
-      "correctIndex": 1,
-      "explanation": "Le preterit de 'can' s'exprime par 'could' ou l'equivalent 'was/were able to'."
-    },
-    {
-      "question": "Comment exprime-t-on l'obligation au futur ?",
-      "options": [
-        "must",
-        "will must",
-        "will have to",
-        "had to"
+        "would able to"
       ],
       "correctIndex": 2,
-      "explanation": "Le modal 'must' n'ayant pas de forme au futur, on utilise son equivalent 'will have to'."
+      "explanation": "On ne combine jamais deux modaux : le futur de « can » est « will be able to »."
     },
     {
-      "question": "Quelle phrase exprime une certitude negative (impossibilite) dans le present ?",
+      "question": "Complétez : « Last year, students ... use their phones in class. » (interdiction / permission)",
       "options": [
-        "He must be rich.",
-        "He can't be at home, I just saw him outside.",
-        "He might come tomorrow.",
-        "He should study more."
+        "were not allowed to",
+        "may not to",
+        "did not may",
+        "cannot"
+      ],
+      "correctIndex": 0,
+      "explanation": "Au passé, la permission s’exprime avec « was/were (not) allowed to »."
+    },
+    {
+      "question": "Complétez : « You ... respect your teachers. »",
+      "options": [
+        "ought",
+        "ought to",
+        "should to",
+        "must to"
       ],
       "correctIndex": 1,
-      "explanation": "'Can't' exprime l'impossibilite logique ou la certitude negative dans le present."
+      "explanation": "« Ought to » comporte obligatoirement « to », contrairement à « should » et « must »."
     },
     {
-      "question": "Lequel de ces verbes n'est PAS un modal pur ?",
+      "question": "Complétez le conseil pressant : « It is getting dark; we ... go home now. »",
       "options": [
-        "can",
-        "must",
-        "have to",
-        "should"
+        "had better to",
+        "had better",
+        "have better",
+        "better to"
       ],
-      "correctIndex": 2,
-      "explanation": "'Have to' est un semi-modal qui se conjugue avec 'do' au present et au preterit."
+      "correctIndex": 1,
+      "explanation": "La structure exacte est « had better + base verbale sans to »."
+    },
+    {
+      "question": "Quelle phrase exprime une impossibilité logique au présent ?",
+      "options": [
+        "He mustn’t be the thief.",
+        "He can’t be the thief; he was with us.",
+        "He needn’t be the thief.",
+        "He shouldn’t be the thief."
+      ],
+      "correctIndex": 1,
+      "explanation": "En déduction logique, la certitude négative s’exprime avec « can't », jamais « mustn't »."
+    },
+    {
+      "question": "Complétez la déduction passée : « The ground is dry; it ... last night. »",
+      "options": [
+        "can't rain",
+        "can't have rained",
+        "mustn't have rained",
+        "didn't must rain"
+      ],
+      "correctIndex": 1,
+      "explanation": "Une impossibilité logique portant sur le passé se forme avec « can't have + participe passé »."
+    },
+    {
+      "question": "Complétez le regret passé : « I failed the test; I ... harder. »",
+      "options": [
+        "should study",
+        "should have studied",
+        "must study",
+        "ought study"
+      ],
+      "correctIndex": 1,
+      "explanation": "Un regret ou un reproche sur le passé se construit avec « should have + participe passé »."
+    },
+    {
+      "question": "Pour une réussite ponctuelle difficile hier (« il a réussi à nager jusqu’à la rive »), on préfère :",
+      "options": [
+        "He can swim to the shore.",
+        "He was able to swim to the shore.",
+        "He will be able to swim to the shore.",
+        "He must swim to the shore."
+      ],
+      "correctIndex": 1,
+      "explanation": "À l’affirmatif, pour une réussite précise et ponctuelle dans le passé, on emploie « was/were able to » plutôt que « could »."
     }
   ],
   "fiche_memo": [
-    "Les modaux sont invariables : pas de -s a la 3eme personne du singulier.",
-    "Ils sont suivis d'une base verbale (BV) sans la particule 'to'.",
-    "Mustn't = Interdiction formelle / Don't have to = Absence d'obligation.",
-    "Pour les temps manquants, utiliser les equivalents : be able to (can), have to (must), be allowed to (may).",
-    "Deduction presente : Must (certitude +), May/Might (possibilite), Can't (certitude -).",
-    "Deduction passee : Must have + participe passe / Can't have + participe passe."
+    "Modaux purs (can, could, must, may, might, should) : invariables, suivis de BV sans « to », négation directe (+ not), inversion sans « do ».",
+    "Équivalents aux temps manquants : can -> be able to ; must -> have to ; may (permission) -> be allowed to.",
+    "Mustn’t = interdiction stricte ; don’t / doesn’t have to = needn’t (+ BV) = absence d’obligation.",
+    "Capacité passée : could (générale) vs was/were able to (réussite ponctuelle précise).",
+    "Conseil : should + BV = ought to + BV ; conseil pressant : had better (not) + BV.",
+    "Regret / reproche sur le passé : should (not) have + participe passé.",
+    "Déduction présente : must (sûr +), may/might/could (possible), can’t (sûr -) + BV.",
+    "Déduction passée : must / might / can’t + have + participe passé."
   ],
   "lexique": [
     {
       "terme": "Modal auxiliary",
-      "definition": "Auxiliaire modal exprimant la modalite (capacite, obligation, permission, etc.)."
+      "definition": "Auxiliaire exprimant le point de vue du locuteur (capacité, obligation, permission, conseil, déduction)."
     },
     {
       "terme": "Defective verb",
-      "definition": "Verbe qui ne possede pas toutes les formes de la conjugaison classique (pas de -s, pas d'infinitif en to)."
+      "definition": "Verbe dont la conjugaison est incomplète (pas de -s, pas d’infinitif en to, pas de futur propre)."
+    },
+    {
+      "terme": "Semi-modal",
+      "definition": "Expression équivalente qui se conjugue comme un verbe ordinaire (have to, be able to, be allowed to)."
     },
     {
       "terme": "Prohibition",
-      "definition": "Action d'interdire formellement quelque chose (exprimee par mustn't)."
+      "definition": "Interdiction formelle exprimée par « mustn’t » ou « not be allowed to »."
     },
     {
-      "terme": "Obligation",
-      "definition": "Necessite absolue d'accomplir une action (exprimee par must ou have to)."
+      "terme": "Absence of obligation",
+      "definition": "Fait qu’une action ne soit pas nécessaire, exprimé par « don’t have to » ou « needn’t »."
     },
     {
-      "terme": "Deduction",
-      "definition": "Conclusion tiree logiquement a partir d'indices presents ou passes."
+      "terme": "Logical deduction",
+      "definition": "Conclusion tirée d’indices présents ou passés à l’aide de must, may/might/could ou can’t."
     },
     {
-      "terme": "Base verbale",
-      "definition": "Forme de base d'un verbe sans aucune conjugaison ni particule."
+      "terme": "Bare infinitive",
+      "definition": "Base verbale nue sans la particule « to », obligatoire après les modaux purs."
+    },
+    {
+      "terme": "Past participle",
+      "definition": "Troisième forme du verbe utilisée après « modal + have » pour la déduction ou le regret passé."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Syntaxe",
+      "front": "Quelles sont les 4 règles syntaxiques des modaux purs ?",
+      "back": "1) Pas de -s avec he/she/it. 2) Suivis de BV sans « to ». 3) Négation directe (+ not, sans do). 4) Question par inversion (sans do)."
+    },
+    {
+      "tag": "Équivalents",
+      "front": "Quels sont les équivalents de can, must et may aux temps manquants ?",
+      "back": "can -> be able to ; must -> have to ; may (permission) -> be allowed to."
+    },
+    {
+      "tag": "Piège BFEM",
+      "front": "Quelle est la différence entre « You mustn’t come » et « You don’t have to come » ?",
+      "back": "« Mustn’t » = il est interdit de venir. « Don’t have to » = tu n’es pas obligé de venir."
+    },
+    {
+      "tag": "Conseil",
+      "front": "Quelle est la différence de construction entre should, ought to et had better ?",
+      "back": "should + BV (sans to) ; ought TO + BV ; had better (not) + BV (sans to)."
+    },
+    {
+      "tag": "Déduction présente",
+      "front": "Comment exprimer certitude (+), possibilité et impossibilité au présent ?",
+      "back": "Certitude (+) : must + BV ; Possibilité : may / might / could + BV ; Impossibilité : can’t + BV (jamais mustn’t)."
+    },
+    {
+      "tag": "Déduction passée",
+      "front": "Traduisez : « Il a dû pleuvoir hier soir » et « Elle n’a pas pu oublier ».",
+      "back": "« It must have rained last night » ; « She can’t have forgotten. » (Modal + have + participe passé)."
     }
   ],
   "metadata_future": {
     "wolof_pret": false
-  },
-  "partie": "Grammaire anglaise",
-  "resume_court": "Etude complete des auxiliaires modaux et semi-modaux en classe de troisieme : regles syntactiques, distinction entre interdiction et absence d'obligation, et expression de la deduction logique."
+  }
 }

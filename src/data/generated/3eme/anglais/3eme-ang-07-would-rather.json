@@ -1,270 +1,455 @@
 {
   "id": "3eme-ang-07-would-rather",
   "niveau": "3eme",
-  "serie": "Tronc Commun",
+  "serie": "Collège — BFEM",
   "matiere": "anglais",
   "numero_chapitre": 7,
   "titre_chapitre": "Exprimer une préférence (Would rather)",
   "duree_heures": 3,
+  "partie": "Partie 1 : Les temps et les modes",
+  "resume_court": "Savoir exprimer une préférence personnelle (would rather + base verbale) ou une préférence concernant l'action d'une autre personne (would rather + sujet + Past Simple / Past Perfect), et distinguer would rather de prefer et had better.",
   "objectifs_pedagogiques": [
-    "Utiliser would rather + BV sans to quand le sujet ne change pas",
-    "Employer would rather + sujet + Past Simple ou Past Perfect quand on souhaite qu un autre agisse",
-    "Comparer would rather, had better et prefer dans des contextes varies"
+    "Construire correctement des phrases affirmatives, négatives et interrogatives avec would rather + base verbale sans to (même sujet).",
+    "Exprimer une comparaison entre deux choix avec would rather ... than ....",
+    "Employer would rather + sujet différent + Past Simple (présent/futur) ou Past Perfect (passé).",
+    "Distinguer clairement would rather, prefer et had better dans les exercices de Linguistic Competence du BFEM."
   ],
   "prerequis": [
-    "Connaissance des verbes modaux de base",
-    "Maitrise du preterit simple et du preterit modal",
-    "Notion de choix et de preference simple avec prefer"
+    "Maîtrise de la base verbale sans to après les auxiliaires modaux (would, should, must).",
+    "Conjugaison du Past Simple et du Past Perfect (affirmatif et négatif).",
+    "Connaissance des structures simples avec le verbe prefer."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Complétez : « It is very hot today. I would rather ______ at home. »",
+      "options": [
+        "to stay",
+        "staying",
+        "stay",
+        "stayed"
+      ],
+      "correctIndex": 2,
+      "explanation": "Quand le sujet est le même (I), would rather est toujours suivi de la base verbale sans to : stay."
+    },
+    {
+      "question": "Quelle est la forme négative correcte de « I'd rather go out tonight » ?",
+      "options": [
+        "I wouldn't rather go out tonight.",
+        "I'd rather not go out tonight.",
+        "I'd rather don't go out tonight.",
+        "I'd rather not to go out tonight."
+      ],
+      "correctIndex": 1,
+      "explanation": "La négation se place toujours entre rather et la base verbale : would rather not + BV."
+    },
+    {
+      "question": "Complétez : « I would rather you ______ your homework before watching TV. »",
+      "options": [
+        "do",
+        "did",
+        "to do",
+        "doing"
+      ],
+      "correctIndex": 1,
+      "explanation": "Quand il y a un second sujet différent (I / you), on utilise le Past Simple pour une préférence présente ou future : did."
+    }
   ],
   "sections": [
     {
-      "titre": "1. Meme sujet : Would rather + base verbale",
+      "titre": "1. Même sujet : Would rather + base verbale (et comparaison avec than)",
       "explication_complete": [
-        "L expression would rather est extremement frequente en anglais pour exprimer une preference personnelle de maniere directe et nuancee. Lorsque le locuteur et la personne qui accomplit l action sont la meme personne, la structure grammaticale exige l emploi de l auxiliaire modal would suivi de rather et d un verbe a la base verbale sans la particule to.",
-        "A la forme affirmative, la structure est Sujet + would rather + base verbale + complement. A l ecrit comme a l oral, on utilise tres souvent la contraction 'd rather pour alleger la phrase, notamment apres les pronoms personnels. Cette structure permet de traduire l equivalent francais preferer faire quelque chose.",
-        "A la forme negative, la particule de negation not se place directement apres rather et avant la base verbale. La formule devient donc Sujet + would rather + not + base verbale. Il convient de faire preuve de vigilance pour ne pas placer la negation au mauvais endroit, par exemple avant rather, ce qui constituerait une erreur grammaticale majeure."
+        "En anglais, la locution would rather (souvent contractée en 'd rather après un pronom personnel sujet : I'd rather, she'd rather, we'd rather) sert à exprimer une préférence précise dans une situation donnée. Elle se traduit en français par « préférer » ou « aimer mieux ». Lorsque c'est la même personne qui exprime la préférence et qui réalise l'action, la règle est d'une grande simplicité : would rather est suivi directement de la base verbale, JAMAIS précédée de to et JAMAIS terminée par -ing.",
+        "Par exemple, un collégien de Dakar qui choisit son programme du samedi après-midi dira : « I'd rather revise my English lessons today » (Je préfère réviser mes leçons d'anglais aujourd'hui). Si l'on souhaite opposer deux activités possibles, on relie les deux verbes par la conjonction than, et le second verbe est lui aussi à la base verbale sans to : « Moussa would rather play football than watch television » ou « Awa would rather drink bissap than drink soda » (on peut d'ailleurs éviter de répéter le second verbe si c'est le même : « Awa would rather drink bissap than soda »).",
+        "À la forme négative, le piège le plus fréquent au BFEM concerne la place de not. On ne met jamais la négation sur would (on ne dit pas « I wouldn't rather... »). Le mot not se place immédiatement après rather et juste avant la base verbale : Sujet + would rather + not + base verbale. Ainsi, « I'd rather not go to the market in this heat » signifie « Je préfère ne pas aller au marché sous cette chaleur ».",
+        "À la forme interrogative, on inverse simplement would et le sujet : « Would you rather walk to school or take the bus? » (Préférerais-tu aller à l'école à pied ou prendre le bus ?). Dans les réponses courtes, on garde would rather sans répéter le verbe : « Would you like to go to the beach? — Actually, I'd rather not. »"
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "Structure avec un seul sujet",
-          "contenu": "Affirmative : Sujet + would rather ('d rather) + Base Verbale. Negative : Sujet + would rather + not + Base Verbale. Aucun to ne doit jamais figurer entre rather et le verbe d action.",
-          "conclusion": "Cette regle est invariable quel que soit le sujet de la phrase (I, you, he, she, we, they)."
+          "titre": "Formules avec un seul sujet",
+          "contenu": "Affirmatif : Sujet + would rather ('d rather) + Base Verbale\nComparaison : Sujet + would rather + BV 1 + than + BV 2\nNégatif : Sujet + would rather + not + Base Verbale\nInterrogatif : Would + sujet + rather + Base Verbale ... ?",
+          "conclusion": "Jamais de « to » après would rather, et jamais de « -ing ». La négation est toujours « would rather not »."
         },
         {
           "type": "EXEMPLE_RESOLU",
-          "titre": "Application directe dans le contexte dakarois",
-          "contenu": "Traduisez la phrase suivante : Moussa prefere rester a la maison plutot que d aller au stade ce soir.",
-          "conclusion": "Moussa would rather stay at home than go to the stadium tonight."
-        },
-        {
-          "type": "ATTENTION",
-          "titre": "Erreur classique a eviter",
-          "contenu": "Ne dites jamais : Moussa would rather to stay. Le modal would est suivi directement de la base verbale sans prepositions.",
-          "conclusion": "Retenez bien l absence systematique de la particule to apres rather."
+          "titre": "Construire des préférences au collège",
+          "contenu": "1. Affirmatif : Fatou prefers to read a novel this evening.\n-> Fatou would rather read a novel this evening.\n\n2. Comparaison : I prefer walking to school to taking a taxi.\n-> I would rather walk to school than take a taxi.\n\n3. Négatif : Cheikh prefers not to eat spicy food tonight.\n-> Cheikh would rather not eat spicy food tonight.",
+          "conclusion": "Remarquez la disparition de « to » et de « -ing » lorsqu'on passe de prefer à would rather."
         }
       ],
-      "formules": [
-        "Sujet + 'd rather + BV (+ than + BV)",
-        "Sujet + 'd rather + not + BV"
-      ]
+      "formules": []
     },
     {
-      "titre": "2. Sujet different : Would rather + sujet + Past Simple / Past Perfect",
+      "titre": "2. Deux sujets différents (présent / futur) : Would rather + sujet + Past Simple",
       "explication_complete": [
-        "Lorsque le locuteur souhaite exprimer une preference concernant l action d une autre personne, la regle grammaticale change radicalement. Dans ce cas de figure, would rather est suivi d un nouveau sujet et d un verbe conjugue.",
-        "Si la preference concerne le moment present ou le futur, le verbe de la proposition secondaire doit imperativement etre au Preterit Simple (Past Simple). Ce preterit a une valeur modale et non temporelle, il indique une distance par rapport a la realite. Par exemple, dire I would rather you came early signifie je prefere que tu viennes tot, meme si le verbe came est au passe.",
-        "Si la preference concerne une situation passee ou un regret lie a un evenement anterieur, on utilise le Past Perfect (had + participe passe). Cette structure permet de formuler des souhaits retroactifs avec un degre d exigence ou de critique subtil mais bien reel."
+        "Tout change lorsque le locuteur exprime une préférence concernant l'action d'une AUTRE personne. Par exemple, un père de famille à Saint-Louis veut que son fils reste à la maison ce soir pour réviser. Il y a ici deux sujets distincts : le sujet qui exprime la préférence (I / My father) et le sujet qui doit accomplir l'action (you / his son). Dans ce cas précis, l'anglais n'utilise plus la base verbale, mais le Past Simple (prétérit modal), exactement comme après I wish !",
+        "La structure devient donc : Sujet 1 + would rather + Sujet 2 + Past Simple. Même si l'action souhaitée se situe dans le présent ou dans le futur (tonight, tomorrow, now), le verbe prend la forme du passé. Par exemple : « My father would rather I stayed at home tonight » (Mon père préférerait que je reste à la maison ce soir), ou encore « The teacher would rather we spoke English during the entire class » (Le professeur préférerait que nous parlions anglais pendant tout le cours).",
+        "À la forme négative avec deux sujets différents, on utilise l'auxiliaire négatif du Past Simple : didn't + base verbale. Par exemple, si votre mère ne veut pas que vous sortiez tard le soir, elle dira : « I would rather you didn't go out late at night » (Je préférerais que tu ne sortes pas tard le soir). Attention à ne pas mélanger les deux structures : « I'd rather not go out » (c'est moi qui ne sors pas) contre « I'd rather you didn't go out » (c'est toi qui ne sors pas).",
+        "Dans les copies de 3ème, cette structure est l'une des plus rentables à maîtriser car elle tombe très régulièrement dans les QCM et les exercices de reformulation du BFEM. Le réflexe est simple : dès que vous voyez un pronom ou un nom entre rather et le verbe (would rather you..., would rather my friend..., would rather the students...), vous devez automatiquement conjuguer le verbe au Past Simple (ou au Past Perfect si le contexte est passé)."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "Changement de sujet et decalage temporel",
-          "contenu": "Present/Futur : Sujet 1 + would rather + Sujet 2 + Past Simple. Passe : Sujet 1 + would rather + Sujet 2 + Past Perfect.",
-          "conclusion": "Le temps du second verbe recule d un cran par rapport au temps logique de l action souhaitee."
+          "titre": "Structure avec deux sujets (présent ou futur)",
+          "contenu": "Affirmatif : Sujet 1 + would rather + Sujet 2 + Past Simple\nNégatif : Sujet 1 + would rather + Sujet 2 + didn't + Base Verbale\nExemples :\n- I'd rather you came tomorrow morning. (Futur -> Past Simple came)\n- Aminata would rather her brother didn't borrow her pen without asking.",
+          "conclusion": "La présence d'un deuxième sujet après rather déclenche le Past Simple (irréel / souhait poli) même pour une action future."
         },
+        {
+          "type": "ATTENTION",
+          "titre": "Comparer même sujet vs deux sujets",
+          "contenu": "Même sujet : I would rather GO to Thiès tomorrow. (BV)\nDeux sujets : I would rather YOU WENT to Thiès tomorrow. (Past Simple)\n\nMême sujet (négatif) : I would rather NOT TELL him. (not + BV)\nDeux sujets (négatif) : I would rather YOU DIDN'T TELL him. (didn't + BV)",
+          "conclusion": "Comptez toujours le nombre de sujets dans la phrase avant de choisir la forme du verbe."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "3. Exprimer une préférence sur le passé : would rather have + PP / Past Perfect",
+      "explication_complete": [
+        "Il arrive aussi que l'on exprime une préférence rétrospective, c'est-à-dire que l'on dise ce que l'on aurait préféré faire (ou que quelqu'un d'autre fasse) dans le passé. Comme pour le présent, la construction dépend du nombre de sujets dans la phrase. Cette nuance permet d'exprimer un regret nuancé et se rencontre dans les exercices d'approfondissement de 3ème.",
+        "Lorsque le sujet est le même, on emploie would rather + have + participe passé (infinitif passé). Par exemple, si vous avez pris le car rapide hier et que vous êtes arrivé en retard au CEM, vous pouvez dire : « I would rather have taken the BRT yesterday » (J'aurais préféré prendre le BRT hier). À la forme négative : « I'd rather not have spent all my money at the fair » (J'aurais préféré ne pas avoir dépensé tout mon argent à la foire).",
+        "Lorsque les deux sujets sont différents et que la situation est passée (avec un indice comme yesterday, last week, earlier), on recule encore d'un cran et on emploie le Past Perfect (had / hadn't + participe passé). Par exemple : « I would rather you had told me the truth yesterday » (J'aurais préféré que tu me dises la vérité hier) ou « My mother would rather I hadn't come home so late last night » (Ma mère aurait préféré que je ne rentre pas si tard hier soir).",
+        "Observez la symétrie parfaite entre les chapitres 6 et 7 : pour le présent/futur avec un autre sujet, I wish et would rather utilisent tous les deux le Past Simple ; pour le passé avec un autre sujet, ils utilisent tous les deux le Past Perfect. Cette logique commune rend la révision beaucoup plus facile pour le BFEM."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Would rather dans le passé",
+          "contenu": "Même sujet (passé) : Sujet + would rather (not) + have + participe passé.\nEx. We would rather have stayed in Kaolack last weekend.\n\nDeux sujets différents (passé) : Sujet 1 + would rather + Sujet 2 + had / hadn't + participe passé.\nEx. I'd rather she hadn't left without saying goodbye.",
+          "conclusion": "Dès qu'un repère passé apparaît (yesterday, last...), basculez vers have + PP (1 sujet) ou Past Perfect (2 sujets)."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Identifier le bon temps selon le contexte",
+          "contenu": "Phrase A : I'd rather you (pay) ______ attention now.\nAnalyse : 2 sujets (I / you) + présent (now) -> Past Simple : paid.\n\nPhrase B : I'd rather you (call) ______ me before coming yesterday.\nAnalyse : 2 sujets (I / you) + passé (yesterday) -> Past Perfect : had called.\n\nPhrase C : I'd rather (stay) ______ at home last night, the match was boring.\nAnalyse : 1 sujet (I) + passé (last night) -> have + participe passé : have stayed.",
+          "conclusion": "Posez-vous deux questions dans l'ordre : 1) Un ou deux sujets ? 2) Présent/futur ou passé ?"
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "4. Ne pas confondre Would rather, Prefer et Had better",
+      "explication_complete": [
+        "L'une des questions classiques du BFEM consiste à tester votre maîtrise des différences entre trois expressions souvent confondues par les élèves : would rather, prefer (ou would prefer) et had better. Si les deux premières expriment la préférence, leurs constructions grammaticales diffèrent totalement. Quant à had better, elle n'exprime pas une préférence mais un conseil fort ou un avertissement.",
+        "Avec le verbe prefer (préférence générale et habituelle), on utilise soit un nom, soit un verbe en -ing, et la comparaison se fait avec la préposition TO (et jamais than) : « I prefer thiéboudienne to yassa » ou « I prefer reading to watching TV ». Avec would prefer (préférence ponctuelle, synonyme de would rather), on utilise l'infinitif complet AVEC to, et la comparaison se fait avec rather than : « I would prefer to stay at home rather than go out ». Retenez bien l'opposition : would rather + BV sans to / would prefer + to + BV.",
+        "Enfin, l'expression had better (contractée en 'd better, exactement comme would rather se contracte en 'd rather !) signifie « ferait mieux de ». Elle sert à donner un conseil urgent ou une mise en garde en sous-entendant qu'il y aura une conséquence négative si on ne le suit pas : « You'd better revise your lessons, or you will fail the test » (Tu ferais mieux de réviser tes leçons, sinon tu vas rater le devoir). Elle se construit aussi avec la base verbale sans to, et sa forme négative est had better not + BV (« You'd better not be late for the BFEM »).",
+        "Prenez donc grand soin de lire le mot qui suit la contraction 'd ! Dans « She'd rather stay », le 'd représente would (préférence). Dans « She'd better stay », le 'd représente had (conseil fort / avertissement). Cette distinction fine évite bien des pièges en compréhension écrite et en QCM."
+      ],
+      "encadres": [
         {
           "type": "METHODE",
-          "titre": "Identifier le nombre de sujets",
-          "contenu": "Etape 1 : Reperez s il y a un ou deux sujets dans la phrase. Etape 2 : S il y a deux sujets differents, appliquez immediatement le preterit simple pour une situation presente. Etape 3 : Verifiez la coherence du verbe conjugue.",
-          "conclusion": "Cette methode systematique evite les confusions entre base verbale et preterit."
-        },
-        {
-          "type": "EXEMPLE_RESOLU",
-          "titre": "Exemple d application au lycee",
-          "contenu": "Le professeur prefere que ses eleves fassent leurs exercices de mathématiques maintenant. Traduction : The teacher would rather his students did their math exercises now.",
-          "conclusion": "Remarquez l emploi du preterit did apres his students."
-        }
-      ],
-      "formules": [
-        "Sujet 1 + would rather + Sujet 2 + Preterit Simple",
-        "Sujet 1 + would rather + Sujet 2 + had + participe passe"
-      ]
-    },
-    {
-      "titre": "3. Comparer Would rather, Prefer et Had better",
-      "explication_complete": [
-        "Il est fondamental pour un eleve de troisieme de bien distinguer would rather, prefer et had better, car ces structures expriment des nuances proches en apparence mais strictement differentes sur le plan grammatical et pragmatique.",
-        "Le verbe prefer exprime un gout general ou une preference structurelle. Il s emploie soit suivi d un nom (I prefer tea to coffee), soit suivi d un verbe en -ing (I prefer reading novels). En revanche, would rather exprime un choix ponctuel, une situation specifique a un moment donne.",
-        "Quant a l expression had better, malgre la presence de would ou had, elle n exprime pas du tout une preference. Had better signifie il vaudrait mieux que / il est ferable que, et sert a donner un conseil pressant ou un avertissement assorti d une consequence negative eventuelle si le conseil n est pas suivi."
-      ],
-      "encadres": [
-        {
-          "type": "REGLE",
-          "titre": "Comparaison synthetique des trois structures",
-          "contenu": "Prefer + nom ou verbe en -ing (gout general). Would rather + base verbale (choix ponctuel). Had better + base verbale (conseil urgent avec menace implicite).",
-          "conclusion": "Le choix de l expression depend entierement de l intention de communication du locuteur."
+          "titre": "Tableau comparatif : Would rather / Prefer / Would prefer / Had better",
+          "contenu": "- prefer + nom / V-ing + TO + nom / V-ing (préférence générale) : I prefer tea to coffee.\n- would prefer + TO + BV + rather than + BV (préférence ponctuelle) : I'd prefer to walk rather than run.\n- would rather + BV + THAN + BV (préférence ponctuelle) : I'd rather walk than run.\n- had better + BV (conseil fort / urgence) : You'd better hurry up!",
+          "conclusion": "Comparez toujours la particule exigée : prefer... to / would prefer to... / would rather... than / had better + BV."
         },
         {
           "type": "ATTENTION",
-          "titre": "Confusion frequente au BFEM",
-          "contenu": "Ne confondez pas would rather (choix) et had better (conseil urgent). You had better study hard or you will fail the exam n est pas equivalent a You would rather study hard.",
-          "conclusion": "Analysez toujours le contexte de la phrase avant de decider quelle structure utiliser."
+          "titre": "Le piège de la contraction 'd",
+          "contenu": "- I'd rather = I WOULD rather (préférence).\n- I'd better = I HAD better (conseil pressant).\nAttention : dans une question tag, on retrouve l'auxiliaire d'origine :\n- You'd rather stay here, wouldn't you?\n- You'd better leave now, hadn't you?",
+          "conclusion": "Ne confondez jamais would ('d rather) et had ('d better), notamment dans les question tags."
         }
       ],
-      "formules": [
-        "Prefer + noun / V-ing",
-        "Had better + BV"
-      ]
+      "formules": []
     }
   ],
   "exercices": [
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Choix de la forme verbale correcte",
-      "enonce": "Completez les phrases suivantes avec la forme correcte du verbe entre parentheses : 1. Fatou would rather (drink) bissap juice than soda. 2. Ousmane would rather not (go) out in this heavy rain in Ziguinchor. 3. We would rather (stay) at the beach this afternoon.",
+      "titre": "Compléter avec la bonne forme verbale (1 sujet vs 2 sujets)",
+      "enonce": "Put the verbs in brackets into the correct form.\n1. I would rather (study) ______ English than watch cartoons.\n2. My mother would rather I (clean) ______ my room before going to the football pitch.\n3. It is raining heavily; we'd rather not (walk) ______ to the market.\n4. The headmaster would rather the students (not / use) ______ mobile phones in class.\n5. Would you rather (drink) ______ ginger juice or bissap?\n6. Awa would rather her cousin (arrive) ______ on time for the ceremony tomorrow.",
       "corrige_etapes": [
-        "Etape 1 : Analyser chaque phrase pour identifier le sujet unique (meme sujet pour le locuteur et l action).",
-        "Etape 2 : Appliquer la regle de would rather suivi directement de la base verbale sans to.",
-        "Etape 3 : Rediger les reponses finales : 1. drink, 2. go, 3. stay."
+        "1. study — Même sujet (I) -> base verbale sans to.",
+        "2. cleaned — Deux sujets différents (My mother / I) + présent/futur -> Past Simple (cleaned).",
+        "3. walk — Même sujet (we) à la forme négative (would rather not) -> base verbale sans to.",
+        "4. didn't use — Deux sujets différents (The headmaster / the students) à la forme négative -> didn't + BV.",
+        "5. drink — Forme interrogative avec un seul sujet (you) -> base verbale sans to.",
+        "6. arrived — Deux sujets différents (Awa / her cousin) même avec tomorrow -> Past Simple (arrived)."
       ],
       "necessite_schema": false
     },
     {
       "numero": 2,
       "type": "Application",
-      "titre": "Changement de sujet",
-      "enonce": "Mettez les verbes entre parentheses au temps qui convient : 1. I would rather you (come) to my house tomorrow. 2. The headmaster would rather the students (wear) their uniforms properly. 3. She would rather her brother (not watch) television too late.",
+      "titre": "Choisir entre prefer, would prefer, would rather et had better",
+      "enonce": "Choose the correct option in each sentence.\n1. I prefer (play / playing / to play) basketball to volleyball.\n2. Modou would rather (to go / going / go) to Saint-Louis by bus than by car.\n3. Look at those dark clouds! You (would rather / had better / prefer) take your umbrella.\n4. Fatou would prefer (read / to read / reading) a book rather than listen to the radio.\n5. You'd better (not to forget / not forget / didn't forget) your identity card on the exam day.",
       "corrige_etapes": [
-        "Etape 1 : Identifier la presence de deux sujets differents dans chaque phrase (I / you, the headmaster / the students, she / her brother).",
-        "Etape 2 : Conclure qu il faut utiliser le preterit simple apres le second sujet pour exprimer une preference dans le present.",
-        "Etape 3 : Formuler les reponses : 1. came, 2. wore, 3. did not watch."
+        "1. playing — Préférence générale avec prefer ... to ... -> V-ing (playing).",
+        "2. go — Would rather + base verbale sans to.",
+        "3. had better — Conseil pressant face à un danger imminent (la pluie) -> had better.",
+        "4. to read — Would prefer est toujours suivi de to + base verbale.",
+        "5. not forget — Forme négative de had better : had better not + base verbale."
       ],
       "necessite_schema": false
     },
     {
       "numero": 3,
       "type": "Approfondissement",
-      "titre": "Arbitrage entre Would rather, Prefer et Had better",
-      "enonce": "Completez les blancs par would rather, prefer ou had better selon le contexte propose : 1. It is starting to rain heavily; you ........ take your raincoat. 2. I ........ travelling by train than by bus because it is more comfortable. 3. Amina ........ work in silence when she is preparing her BFEM revision.",
+      "titre": "Reformuler avec would rather (présent et passé)",
+      "enonce": "Rewrite each sentence using 'would rather' without changing its meaning.\n1. I prefer staying in Dakar to travelling this weekend.\n2. Please don't tell anyone my secret.\n3. Ousmane prefers not to go to the stadium tonight.\n4. I wanted you to call me yesterday, not today.\n5. My parents prefer me to become an engineer.",
       "corrige_etapes": [
-        "Etape 1 : Analyser la premiere phrase. Il y a une urgence meteorologique, c est un conseil fort -> had better.",
-        "Etape 2 : Analyser la seconde phrase. Il s agit d un gout general exprime avec le gerondif travelling -> prefer.",
-        "Etape 3 : Analyser la troisieme phrase. Il s agit d un choix ponctuel suivi d une base verbale -> would rather.",
-        "Etape 4 : Assembler les reponses : 1. had better, 2. prefer, 3. would rather."
+        "1. I would rather stay in Dakar than travel this weekend. (1 sujet -> BV + than + BV).",
+        "2. I would rather you didn't tell anyone my secret. (2 sujets + négatif présent/futur -> didn't + BV).",
+        "3. Ousmane would rather not go to the stadium tonight. (1 sujet négatif -> would rather not + BV).",
+        "4. I would rather you had called me yesterday. (2 sujets + passé yesterday -> Past Perfect had called).",
+        "5. My parents would rather I became an engineer. (2 sujets + futur -> Past Simple became)."
       ],
       "necessite_schema": false
     },
     {
       "numero": 4,
-      "type": "Sujet_Examen",
-      "titre": "Traduction et reformulation contextuelle",
-      "enonce": "Dans le cadre d une discussion entre eleves a Thies, reformulez les enonces suivants en anglais en utilisant les structures apprise : 1. Modou prefere manger du ceebu jen plutot que du riz blanc. 2. Le professeur d anglais prefere que nous lisions ce roman avant vendredi. 3. Tu ferais mieux de reviser tes lecons si tu veux reussir ton BFEM.",
+      "type": "Approfondissement",
+      "titre": "Passé : distinguer 1 sujet (have + PP) et 2 sujets (Past Perfect)",
+      "enonce": "Put the verbs in brackets into the correct past form after would rather.\n1. The film was terrible; I would rather (stay) ______ at home last night.\n2. My sister bought a red dress, but I would rather she (buy) ______ the blue one.\n3. We got lost in the traffic jam; we'd rather (take) ______ the train.\n4. I'd rather you (not / spend) ______ all your savings on that old phone last week.\n5. She'd rather not (say) ______ those harsh words to her friend yesterday.",
       "corrige_etapes": [
-        "Etape 1 : Pour la premiere phrase, choix ponctuel meme sujet -> Modou would rather eat ceebu jen than white rice.",
-        "Etape 2 : Pour la seconde phrase, deux sujets differents (the teacher / we) au present -> The English teacher would rather we read this novel before Friday.",
-        "Etape 3 : Pour la troisieme phrase, conseil urgent -> You had better revise your lessons if you want to pass your BFEM.",
-        "Etape 4 : Verification finale de la conformite grammaticale et orthographique."
+        "1. have stayed — 1 sujet (I) + passé (last night) -> would rather have + participe passé.",
+        "2. had bought — 2 sujets (I / she) + passé (bought) -> Past Perfect (had bought).",
+        "3. have taken — 1 sujet (we) + passé (got lost) -> have + participe passé (taken).",
+        "4. hadn't spent — 2 sujets (I / you) + passé négatif (last week) -> Past Perfect négatif (hadn't spent).",
+        "5. have said — 1 sujet (she) + passé négatif (yesterday) -> would rather not have + participe passé (said)."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "Sujet BFEM — Linguistic Competence (Preferences and Advice)",
+      "enonce": "A. Fill in the blanks with the correct form of the verbs in brackets (3 pts).\n1. I'd rather (live) ______ in a quiet village than in a crowded city.\n2. Our English teacher would rather we (not / speak) ______ French during the lesson.\n3. It's already 7:45 a.m.! You'd better (hurry) ______ or you'll miss the first class.\n4. I didn't enjoy the party yesterday; I'd rather (visit) ______ my grandmother.\n\nB. Rewrite the sentences using the prompts given (2 pts).\n5. Saliou prefers playing football to playing basketball.\n-> Saliou would rather _____________________________________.\n6. Please come to the revision group with us this afternoon.\n-> We would rather you _____________________________________.",
+      "corrige_etapes": [
+        "1. live — Même sujet (I) après would rather -> base verbale sans to.",
+        "2. didn't speak — Deux sujets différents (teacher / we) au présent -> Past Simple négatif (didn't speak).",
+        "3. hurry — Après had better -> base verbale sans to.",
+        "4. have visited — Même sujet (I) dans le passé (yesterday) -> have + participe passé (have visited).",
+        "5. Saliou would rather play football than play basketball. (ou : ... than basketball).",
+        "6. We would rather you came to the revision group with us this afternoon. (2 sujets -> Past Simple came)."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Sujet BFEM — Reading & Writing (Choosing a High School Stream)",
+      "enonce": "TEXT:\nNext year, after the BFEM, 3ème students must choose between a scientific stream (Seconde S) and a literary stream (Seconde L). In Dakar, Abdoulaye and his parents are discussing his future. Abdoulaye loves languages, history and writing essays. He says: « I prefer reading African novels to solving physics equations. I would rather study in Seconde L than go to Seconde S. » However, his father is a pharmacist and says: « I would rather you chose Seconde S because scientific jobs are very useful. » His mother smiles and gives wise advice: « You'd better talk with your teachers and look at your marks carefully. I would rather you succeeded in a stream you love than failed in a stream you dislike! »\n\nQUESTIONS:\nA. Reading Comprehension:\n1. Which stream does Abdoulaye want to choose next year, and why?\n2. What would Abdoulaye's father prefer him to do?\n3. What advice does Abdoulaye's mother give him?\n\nB. Guided Writing (80 to 100 words):\nWrite a short paragraph explaining your own preferences for next year (after the BFEM) and for your holidays. Use:\n- would rather ... than ... (1 sujet),\n- would rather not + BV,\n- would rather + sujet + Past Simple,\n- had better + BV.",
+      "corrige_etapes": [
+        "A.1. Abdoulaye wants to choose Seconde L (literary stream) because he loves languages, history and writing essays, and he prefers reading African novels to solving physics equations.",
+        "A.2. His father would rather he chose Seconde S because he thinks scientific jobs are very useful.",
+        "A.3. His mother advises him to talk with his teachers and look at his marks carefully, and she wants him to succeed in a stream he loves.",
+        "B. Exemple de rédaction modèle (environ 90 mots) :\nAfter the BFEM, I would rather enter Seconde S than choose Seconde L because I love mathematics and biology. During the long holidays, I would rather visit my grandparents in Ziguinchor than stay in Dakar all summer. However, I would rather not waste all my holiday time doing nothing, so I will read English books too. My parents would rather I rested for two weeks first. Right now, I'd better focus on my revision so that I can pass the exam with flying colours!"
       ],
       "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "Quelle est la structure correcte apres would rather lorsque le sujet ne change pas ?",
+      "question": "Quelle forme verbale suit « would rather » lorsque le sujet est le même ?",
       "options": [
-        "Would rather + to + base verbale",
-        "Would rather + base verbale sans to",
-        "Would rather + verbe en -ing",
-        "Would rather + preterit simple"
+        "to + base verbale",
+        "base verbale sans to",
+        "verbe en -ing",
+        "Past Simple"
       ],
       "correctIndex": 1,
-      "explanation": "Quand le sujet est identique, would rather est suivi immediatement de la base verbale sans la particule to."
+      "explanation": "Avec un seul sujet, on emploie toujours la base verbale sans to : I'd rather stay."
     },
     {
-      "question": "Traduisez : Je prefere ne pas sortir ce soir.",
+      "question": "Complétez : « I would rather read a book ______ watch TV. »",
       "options": [
-        "I would not rather go out tonight.",
-        "I would rather not go out tonight.",
-        "I prefer not going out tonight.",
-        "I would rather to not go out tonight."
-      ],
-      "correctIndex": 1,
-      "explanation": "La negation se place directement apres rather : would rather not + base verbale."
-    },
-    {
-      "question": "Quel temps utilise-t-on apres would rather lorsqu il y a un changement de sujet dans le present ?",
-      "options": [
-        "Le present simple",
-        "Le preterit modal (Past Simple)",
-        "Le futur simple",
-        "Le present continuous"
-      ],
-      "correctIndex": 1,
-      "explanation": "Un changement de sujet impose l emploi du preterit simple pour exprimer une preference actuelle."
-    },
-    {
-      "question": "Quelle expression utilise-t-on pour donner un conseil urgent ou un avertissement ?",
-      "options": [
-        "Would rather",
-        "Prefer",
-        "Had better",
-        "Would prefer"
+        "to",
+        "that",
+        "than",
+        "from"
       ],
       "correctIndex": 2,
-      "explanation": "Had better exprime un conseil pressant assorti d une consequence negative potentielle."
+      "explanation": "La comparaison avec would rather utilise toujours than (contrairement à prefer ... to)."
     },
     {
-      "question": "Comment exprime-t-on un gout general en anglais ?",
+      "question": "Quelle est la forme négative correcte de « She'd rather go by taxi » ?",
       "options": [
-        "Avec would rather",
-        "Avec had better",
-        "Avec prefer suivi d un nom ou d un verbe en -ing",
-        "Avec would prefer uniquement au preterit"
+        "She wouldn't rather go by taxi.",
+        "She'd rather not go by taxi.",
+        "She'd rather didn't go by taxi.",
+        "She'd not rather go by taxi."
+      ],
+      "correctIndex": 1,
+      "explanation": "Avec un seul sujet, la négation est toujours would rather not + base verbale."
+    },
+    {
+      "question": "Complétez : « I would rather you ______ here on time tomorrow. »",
+      "options": [
+        "are",
+        "be",
+        "were",
+        "will be"
       ],
       "correctIndex": 2,
-      "explanation": "Le verbe prefer est dedie aux preferences generales et structurelles."
+      "explanation": "Avec deux sujets différents (I / you) au présent ou futur, on emploie le Past Simple : were."
     },
     {
-      "question": "Identifiez la phrase correcte parmi les suivantes :",
+      "question": "Complétez : « My teacher would rather we ______ during the exam. »",
       "options": [
-        "She would rather her son studied harder.",
-        "She would rather her son study harder.",
-        "She would rather her son studies harder.",
-        "She would rather her son to study harder."
+        "not talk",
+        "don't talk",
+        "didn't talk",
+        "wouldn't talk"
       ],
-      "correctIndex": 0,
-      "explanation": "Apres deux sujets differents au present, on utilise le preterit simple (studied)."
+      "correctIndex": 2,
+      "explanation": "Deux sujets différents + négation au présent/futur -> didn't + base verbale."
+    },
+    {
+      "question": "Que signifie la contraction « 'd » dans la phrase « You'd better leave now » ?",
+      "options": [
+        "would",
+        "had",
+        "did",
+        "should"
+      ],
+      "correctIndex": 1,
+      "explanation": "'d better est la contraction de had better (conseil pressant)."
+    },
+    {
+      "question": "Que signifie la contraction « 'd » dans « They'd rather stay in Thiès » ?",
+      "options": [
+        "had",
+        "did",
+        "would",
+        "could"
+      ],
+      "correctIndex": 2,
+      "explanation": "'d rather est la contraction de would rather (préférence)."
+    },
+    {
+      "question": "Complétez : « Aminata prefers ______ bissap to soda. »",
+      "options": [
+        "drink",
+        "to drink",
+        "drinking",
+        "drank"
+      ],
+      "correctIndex": 2,
+      "explanation": "Avec prefer ... to ..., on utilise la forme en -ing (ou un nom) : drinking."
+    },
+    {
+      "question": "Complétez : « I'd prefer ______ at home rather than go out tonight. »",
+      "options": [
+        "stay",
+        "to stay",
+        "staying",
+        "stayed"
+      ],
+      "correctIndex": 1,
+      "explanation": "Contrairement à would rather, would prefer est suivi de to + base verbale."
+    },
+    {
+      "question": "Complétez : « I'd rather you ______ me the truth yesterday. »",
+      "options": [
+        "tell",
+        "told",
+        "had told",
+        "have told"
+      ],
+      "correctIndex": 2,
+      "explanation": "Deux sujets différents + contexte passé (yesterday) -> Past Perfect : had told."
+    },
+    {
+      "question": "Complétez : « The concert was boring. I'd rather ______ at home last night. »",
+      "options": [
+        "stay",
+        "stayed",
+        "have stayed",
+        "had stayed"
+      ],
+      "correctIndex": 2,
+      "explanation": "Un seul sujet (I) + contexte passé (last night) -> would rather have + participe passé."
+    },
+    {
+      "question": "Quelle phrase exprime un conseil urgent ou un avertissement ?",
+      "options": [
+        "You would rather study tonight.",
+        "You prefer studying tonight.",
+        "You'd better study tonight, or you'll fail.",
+        "You would prefer to study tonight."
+      ],
+      "correctIndex": 2,
+      "explanation": "Had better ('d better) exprime un conseil fort ou une mise en garde."
     }
   ],
   "fiche_memo": [
-    "Meme sujet : Sujet + would rather ('d rather) + Base Verbale sans to.",
-    "Negation meme sujet : Sujet + would rather + not + Base Verbale.",
-    "Sujet different (Present) : Sujet 1 + would rather + Sujet 2 + Preterit Simple.",
-    "Sujet different (Passe) : Sujet 1 + would rather + Sujet 2 + Past Perfect.",
-    "Preference generale : Utilisation de prefer + nom ou verbe en -ing.",
-    "Conseil urgent : Utilisation de had better + Base Verbale."
+    "Même sujet (présent/futur) : would rather ('d rather) + base verbale SANS to.",
+    "Comparaison avec would rather : would rather + BV 1 + THAN + BV 2.",
+    "Forme négative (même sujet) : would rather NOT + BV (jamais « wouldn't rather »).",
+    "Deux sujets différents (présent/futur) : Sujet 1 + would rather + Sujet 2 + Past Simple (négatif : didn't + BV).",
+    "Passé avec 1 sujet : would rather (not) + have + participe passé.",
+    "Passé avec 2 sujets : Sujet 1 + would rather + Sujet 2 + Past Perfect (had / hadn't + PP).",
+    "Distinguer : prefer + V-ing + to + V-ing / would prefer + to + BV / would rather + BV.",
+    "Ne pas confondre 'd rather (would rather = préférence) et 'd better (had better = conseil pressant)."
   ],
   "lexique": [
     {
       "terme": "Would rather",
-      "definition": "Expression modale servant a exprimer une preference personnelle."
+      "definition": "Locution modale exprimant une préférence ponctuelle (« préférer / aimer mieux »)."
     },
     {
-      "terme": "Base verbale",
-      "definition": "Forme nue du verbe sans aucune conjugaison ni prepositions."
+      "terme": "Base verbale (BV)",
+      "definition": "Infinitif sans to utilisé directement après would rather (même sujet) et had better."
     },
     {
-      "terme": "Preterit modal",
-      "definition": "Temps du passe utilise pour exprimer une situation hypothetique ou une preference avec un nouveau sujet."
-    },
-    {
-      "terme": "Prefer",
-      "definition": "Verbe lexical qu on utilise pour exprimer des gouts generaux et permanents."
+      "terme": "Than",
+      "definition": "Conjonction de comparaison obligatoire après would rather pour opposer deux choix."
     },
     {
       "terme": "Had better",
-      "definition": "Structure semi-modale utilisee pour donner un conseil pressant."
+      "definition": "Locution modale exprimant un conseil pressant ou un avertissement (« ferait mieux de »)."
     },
     {
-      "terme": "Choice",
-      "definition": "Action de choisir entre plusieurs options ou alternatives."
+      "terme": "Prefer",
+      "definition": "Verbe exprimant une préférence générale, construit avec V-ing / nom + to + V-ing / nom."
+    },
+    {
+      "terme": "Would prefer",
+      "definition": "Forme polie de préférence ponctuelle, toujours suivie de to + base verbale."
+    },
+    {
+      "terme": "Contraction ('d)",
+      "definition": "Forme réduite représentant would devant rather, et had devant better."
+    },
+    {
+      "terme": "Prétérit modal",
+      "definition": "Emploi du Past Simple après would rather + 2e sujet pour exprimer un souhait présent ou futur."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "1 Sujet",
+      "front": "Quelle est la structure de would rather à la forme affirmative et négative avec un seul sujet ?",
+      "back": "Affirmatif : would rather + BV sans to. Négatif : would rather not + BV."
+    },
+    {
+      "tag": "2 Sujets",
+      "front": "Quel temps emploie-t-on après « I would rather you... » pour parler d'aujourd'hui ou de demain ?",
+      "back": "Le Past Simple (ex. I would rather you came tomorrow / didn't go out tonight)."
+    },
+    {
+      "tag": "Comparaison",
+      "front": "Complétez : « I prefer tea ___ coffee » vs « I'd rather drink tea ___ coffee ».",
+      "back": "prefer ... TO ... / would rather ... THAN ..."
+    },
+    {
+      "tag": "Piège",
+      "front": "Quelle est la différence de sens entre « You'd rather stay » et « You'd better stay » ?",
+      "back": "'d rather = would rather (tu préfères rester) ; 'd better = had better (tu ferais mieux de rester — conseil urgent)."
+    },
+    {
+      "tag": "Passé (2 sujets)",
+      "front": "Complétez : « I'd rather you ______ (not / tell) him yesterday. »",
+      "back": "hadn't told (2 sujets + passé -> Past Perfect)."
+    },
+    {
+      "tag": "Would prefer",
+      "front": "Transformez « I'd rather stay at home » en utilisant « would prefer ».",
+      "back": "I'd prefer to stay at home. (Would prefer exige la particule to)."
     }
   ],
   "metadata_future": {
     "wolof_pret": false
-  },
-  "partie": "Programme officiel",
-  "resume_court": "Etude approfondie de l expression de la preference en anglais avec would rather, incluant la distinction selon le sujet et la comparaison avec prefer et had better."
+  }
 }

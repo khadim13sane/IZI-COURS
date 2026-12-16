@@ -1,250 +1,460 @@
 {
   "id": "3eme-ang-08-reported-speech",
   "niveau": "3eme",
-  "serie": "Tronc Commun",
+  "serie": "Collège — BFEM",
   "matiere": "anglais",
   "numero_chapitre": 8,
   "titre_chapitre": "Discours direct et discours rapporté (Reported Speech)",
   "duree_heures": 4,
+  "partie": "Partie 2 : Transformations de la phrase",
+  "resume_court": "Passer rigoureusement du discours direct au discours rapporté (Reported Speech) : concordance des temps (backshift), adaptation des pronoms et des marqueurs de temps/lieu, et transformation des déclarations, questions (if / wh-) et ordres (told + to / not to + BV).",
   "objectifs_pedagogiques": [
-    "Appliquer la concordance des temps (backshift) lorsque le verbe introducteur est au passe",
-    "Adapter les pronoms, les adjectifs possessifs et les reperes de temps et de lieu",
-    "Rapporter des declarations, des questions (if / wh-) et des ordres (told + to + BV)"
+    "Appliquer avec exactitude la concordance des temps (backshift) lorsque le verbe introducteur est au passé (said, told, asked).",
+    "Adapter correctement les pronoms personnels, les adjectifs possessifs et les repères de temps et de lieu (today -> that day, here -> there, etc.).",
+    "Rapporter des déclarations en distinguant correctement say et tell.",
+    "Rapporter des questions fermées (if / whether) et des questions ouvertes (wh-words) en rétablissant l'ordre sujet + verbe.",
+    "Rapporter des ordres, des conseils et des demandes (told / asked / advised + complément + to / not to + base verbale)."
   ],
   "prerequis": [
-    "Maitrise des temps du passe et du present en anglais",
-    "Connaissance des pronoms personnels et possessifs",
-    "Utilisation des reperes temporels et spatiaux de base"
+    "Maîtrise de tous les temps du programme de 3ème (Present Simple, Present Continuous, Past Simple, Present Perfect, Future, Modaux).",
+    "Connaissance précise des pronoms sujets, compléments et adjectifs possessifs (I/me/my, he/him/his, she/her/her, we/us/our, they/them/their).",
+    "Distinction entre phrase déclarative, question fermée (Yes/No), question ouverte (Wh-) et phrase impérative."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Transformez au discours rapporté : Fatou said, « I am revising my lessons now. »",
+      "options": [
+        "Fatou said that she is revising her lessons now.",
+        "Fatou said that she was revising her lessons then.",
+        "Fatou said that I was revising my lessons then.",
+        "Fatou told that she was revising her lessons then."
+      ],
+      "correctIndex": 1,
+      "explanation": "Avec said (passé), am revising recule au Past Continuous (was revising), I/my deviennent she/her et now devient then."
+    },
+    {
+      "question": "Transformez : The teacher asked Moussa, « Where do you live? »",
+      "options": [
+        "The teacher asked Moussa where did he live.",
+        "The teacher asked Moussa where does he live.",
+        "The teacher asked Moussa where he lived.",
+        "The teacher asked Moussa if where he lived."
+      ],
+      "correctIndex": 2,
+      "explanation": "Dans une question rapportée, on supprime l'auxiliaire do/does/did et on rétablit l'ordre affirmatif (sujet + verbe au passé) : where he lived."
+    },
+    {
+      "question": "Transformez : My mother told me, « Don't go out late! »",
+      "options": [
+        "My mother told me don't go out late.",
+        "My mother told me to not go out late.",
+        "My mother told me not to go out late.",
+        "My mother said me not to go out late."
+      ],
+      "correctIndex": 2,
+      "explanation": "Un ordre négatif à l'impératif se rapporte avec told + personne + not to + base verbale."
+    }
   ],
   "sections": [
     {
-      "titre": "1. La concordance des temps et des reperes",
+      "titre": "1. La concordance des temps (Backshift) et la différence entre say et tell",
       "explication_complete": [
-        "Le passage du discours direct au discours rapporte (Reported Speech) en anglais necessite des transformations structurelles et morphologiques rigoureuses lorsque le verbe introducteur (say, tell, ask, etc.) est au passe. Ce phenomene, appele backshift (recul des temps), consiste a decaler le verbe d'un cran vers le passe.",
-        "Outre le verbe, les elements contextuels tels que les pronoms personnels et possessifs doivent etre adaptes en fonction du locuteur et de l'interlocuteur. De meme, les indicateurs de temps et de lieu subissent une modification systematique pour refleter le decalage spatiotemporel entre l'enonciation initiale et le moment ou elle est rapportee."
+        "Le discours direct (Direct Speech) rapporte mot pour mot les paroles prononcées entre guillemets : Modou said, « I live in Kaolack. » Le discours rapporté (Reported Speech ou Indirect Speech) intègre ces paroles dans la phrase du narrateur sans guillemets : Modou said (that) he lived in Kaolack. En anglais, lorsque le verbe introducteur est au passé (said, told, explained, answered, asked), une règle centrale s'applique : le backshift, c'est-à-dire le recul d'un cran du temps verbal vers le passé.",
+        "Voici les correspondances incontournables pour le BFEM : le Present Simple devient Past Simple (work -> worked) ; le Present Continuous devient Past Continuous (am working -> was working) ; le Past Simple ET le Present Perfect deviennent tous les deux Past Perfect (worked / have worked -> had worked). Du côté des auxiliaires modaux, will devient would, can devient could, may devient might, et must (obligation) devient had to. Les formes déjà au Past Perfect ainsi que would, could, should et might ne changent plus.",
+        "Il existe toutefois deux cas où l'on ne fait PAS de backshift. Premièrement, lorsque le verbe introducteur est au présent ou au Present Perfect (says, tells, has said) : « Fatou says, 'I love English' » devient simplement « Fatou says that she loves English » (on change les pronoms, pas le temps). Deuxièmement, lorsque la phrase exprime une vérité générale ou scientifique toujours vraie : « The teacher said, 'The Earth revolves around the Sun' » peut garder le présent (« ...that the Earth revolves around the Sun »).",
+        "Enfin, ne confondez jamais les deux verbes introducteurs les plus utilisés : say et tell. Le verbe tell est TOUJOURS suivi directement d'une personne complément sans préposition (tell someone that...) : « He told me that he was ready » (JAMAIS « He told that... » ni « He told to me... »). À l'inverse, say s'emploie sans personne (He said that...) ou avec la préposition to devant la personne (He said to me that...)."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "Regle generale du backshift",
-          "contenu": "Present simple -> Past simple. Present continuous -> Past continuous. Past simple / Present perfect -> Past perfect. Will -> Would. Can -> Could. Must -> Had to."
-        },
-        {
-          "type": "EXEMPLE_RESOLU",
-          "titre": "Transformation d'une declaration au passe",
-          "contenu": "Discours direct : Fatou said, \"I live in Dakar.\"\nDiscours rapporte : Fatou said that she lived in Dakar.",
-          "conclusion": "Le present simple 'live' devient le past simple 'lived', et le pronom 'I' devient 'she'."
+          "titre": "Tableau complet du Backshift (verbe introducteur au passé)",
+          "contenu": "- Present Simple -> Past Simple (go -> went)\n- Present Continuous -> Past Continuous (is going -> was going)\n- Past Simple -> Past Perfect (went -> had gone)\n- Present Perfect -> Past Perfect (have gone -> had gone)\n- Future (will) -> Conditional (would)\n- Can -> Could | May -> Might | Must -> Had to\n- Invariables : Past Perfect, would, could, should, might.",
+          "conclusion": "Vérifiez toujours le temps du verbe introducteur : s'il est au passé (said / told), appliquez le backshift."
         },
         {
           "type": "ATTENTION",
-          "titre": "Absence de modification du temps",
-          "contenu": "Si le verbe introducteur est au present (ex: he says) ou si l'enonce exprime une verite generale intemporelle, il n'y a pas de recul des temps."
+          "titre": "Say vs Tell : le piège classique du BFEM",
+          "contenu": "JUSTE : Awa said (that) she was tired.\nJUSTE : Awa said to me (that) she was tired.\nJUSTE : Awa told me (that) she was tired.\n\nFAUX : Awa told that she was tired. (manque la personne)\nFAUX : Awa said me that she was tired. (say ne prend pas de complément direct de personne)",
+          "conclusion": "Règle mnémotechnique : TELL + PERSONNE (sans to) ; SAY + (that) ou SAY + to + personne."
         }
       ],
-      "formules": [
-        "Present Simple -> Past Simple",
-        "Present Continuous -> Past Continuous",
-        "Past Simple -> Past Perfect",
-        "Will -> Would"
-      ]
+      "formules": []
     },
     {
-      "titre": "2. Rapporter des questions",
+      "titre": "2. Adaptation des pronoms et des marqueurs de temps et de lieu",
       "explication_complete": [
-        "Pour rapporter une question en anglais, la structure interrogative directe (inversion sujet-auxiliaire) disparait au profit d'une structure affirmative classique (Sujet + Verbe). Le point d'interrogation est supprime.",
-        "On distingue deux types de questions : les questions fermees (yes/no questions), qui necessitent l'utilisation de 'if' ou 'whether', et les questions ouvertes (wh- questions), qui conservent le mot interrogatif d'origine (what, where, when, who, how)."
-      ],
-      "encadres": [
-        {
-          "type": "METHODE",
-          "titre": "Methode pour rapporter une Yes/No question",
-          "contenu": "1. Utiliser un verbe introducteur adapte (asked, wanted to know). 2. Introduire la proposition avec 'if'. 3. Appliquer le backshift et modifier les pronoms. 4. Mettre le sujet avant le verbe."
-        },
-        {
-          "type": "EXEMPLE_RESOLU",
-          "titre": "Exemple de Yes/No question",
-          "contenu": "Discours direct : The teacher asked, \"Do you understand the lesson?\"\nDiscours rapporte : The teacher asked if I understood the lesson.",
-          "conclusion": "L'auxiliaire 'do' disparait, 'you' devient 'I', et 'understand' devient 'understood'."
-        }
-      ],
-      "formules": [
-        "Verbe introducteur + if / whether + Sujet + Verbe (modifie)"
-      ]
-    },
-    {
-      "titre": "3. Rapporter des ordres et des demandes",
-      "explication_complete": [
-        "Les ordres, les requetes et les conseils en discours direct se rapportent generalement a l'aide de la structure infinitive : verbe introducteur (tell, order, ask, advise) suivi d'un complement d'objet (la personne a qui l'on s'adresse) et de l'infinitif precede de 'to' (to + base verbale).",
-        "Pour les ordres negatifs (interdictions), on utilise la structure 'not to' suivie de la base verbale."
+        "Lorsqu'on rapporte les paroles de quelqu'un, le point de vue change : on ne parle plus à la place de la personne dans la scène d'origine, mais on raconte ce qu'elle a dit à un autre moment et souvent dans un autre lieu. Par conséquent, les pronoms personnels (I, we, you), les pronoms compléments (me, us, you) et les adjectifs possessifs (my, our, your) doivent être adaptés avec logique en fonction de qui parle à qui.",
+        "Prenons un exemple concret au collège : Aminata dit à Cheikh : « I will lend you my French book tomorrow. » Si nous rapportons cette phrase, Aminata est une fille (she / her) et Cheikh est un garçon (he / him). La phrase devient : « Aminata told Cheikh that she would lend him her French book the next day. » Si c'est Cheikh lui-même qui rapporte la phrase, « you » devient « me » : « Aminata told me that she would lend me her French book the next day. » Il ne faut jamais transformer mécaniquement les pronoms sans comprendre la situation de communication.",
+        "En parallèle des pronoms, les repères de temps et de lieu doivent être décalés pour refléter la distance temporelle et spatiale. Ainsi, now devient then (ou at that moment), today devient that day, tonight devient that night, yesterday devient the day before (ou the previous day), tomorrow devient the next day (ou the following day), et last week / next week deviennent the previous week / the following week. L'adverbe ago devient before (two days ago -> two days before).",
+        "Pour les démonstratifs et les repères de lieu, la règle est tout aussi claire : here devient there, this devient that, et these devient those. Par exemple : « The headmaster said, 'We are organizing a ceremony here this Friday' » se transforme intégralement en « The headmaster said that they were organizing a ceremony there that Friday. » Au BFEM, chaque élément oublié (un pronom, un possessif ou un marqueur de temps) fait perdre des fractions de point : passez la phrase au peigne fin mot par mot !"
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "Structure des ordres et interdictions",
-          "contenu": "Ordre positif : Subject + told + object + to + BV.\nOrdre negatif : Subject + told + object + not to + BV."
+          "titre": "Tableau des transformations Temps & Lieu",
+          "contenu": "- now -> then\n- today -> that day | tonight -> that night\n- yesterday -> the day before / the previous day\n- tomorrow -> the next day / the following day\n- last week -> the previous week / the week before\n- next month -> the following month\n- ... ago -> ... before\n- here -> there | this -> that | these -> those",
+          "conclusion": "Apprenez ce tableau par cœur : presque chaque phrase du BFEM contient au moins un marqueur à transformer."
         },
         {
           "type": "EXEMPLE_RESOLU",
-          "titre": "Exemple d'ordre rapporte",
-          "contenu": "Discours direct : The police officer said to the driver, \"Show me your license.\"\nDiscours rapporte : The police officer told the driver to show him his license.",
-          "conclusion": "L'imperatif 'show' devient l'infinitif 'to show'."
+          "titre": "Transformation complète étape par étape",
+          "contenu": "Direct : Moussa said to Fatou, « I saw your brother here yesterday. »\n1. Verbe introducteur : Moussa told Fatou that...\n2. Pronoms : I -> he (Moussa) ; your -> her (Fatou).\n3. Temps : saw (Past Simple) -> had seen (Past Perfect).\n4. Lieu et temps : here -> there ; yesterday -> the day before.\nRésultat : Moussa told Fatou that he had seen her brother there the day before.",
+          "conclusion": "Cochez mentalement les 4 vérifications : verbe introducteur, pronoms, temps verbal, marqueurs temps/lieu."
         }
       ],
-      "formules": [
-        "told + complement + to + BV",
-        "told + complement + not to + BV"
-      ]
+      "formules": []
+    },
+    {
+      "titre": "3. Rapporter des questions : Yes/No questions (if / whether) et Wh-questions",
+      "explication_complete": [
+        "Rapporter une question est l'exercice préféré des concepteurs de sujets du BFEM, car il demande de maîtriser une transformation syntaxique capitale : dans le discours rapporté, la question n'est PLUS une question directe ! Cela entraîne trois conséquences immédiates : on supprime le point d'interrogation final (on met un point simple), on supprime les auxiliaires interrogatifs do, does et did, et surtout on rétablit l'ordre normal d'une phrase affirmative : Sujet + Verbe (jamais d'inversion auxiliaire-sujet).",
+        "Pour une question fermée (Yes/No question, qui commence par un auxiliaire comme Do, Did, Are, Is, Have, Can, Will), on introduit la proposition rapportée avec if ou whether (« si »). On utilise un verbe introducteur comme asked, wanted to know ou wondered. Par exemple : « The teacher asked me, 'Do you understand the lesson?' » devient « The teacher asked me if I understood the lesson. » Observez bien : « Do » a disparu et « understand » est passé directement au Past Simple « understood ». Avec be ou un modal, on supprime simplement l'inversion : « 'Are you ready?' she asked » devient « She asked if I was ready. »",
+        "Pour une question ouverte (Wh-question, qui commence par What, Where, When, Why, Who, How, How long, etc.), on ne met SURTOUT PAS if ni that : on conserve directement le mot interrogatif comme mot de liaison, suivi de l'ordre Sujet + Verbe avec backshift. Par exemple : « Ousmane asked his friend, 'Where did you buy this dictionary?' » devient « Ousmane asked his friend where he had bought that dictionary. » Notez que did disparaît et que buy passe au Past Perfect (had bought), car la question directe était au Past Simple.",
+        "Faites particulièrement attention aux questions avec l'auxiliaire be ou have/can : « 'What is your name?' the examiner asked » devient « The examiner asked what my name was » (et JAMAIS « what was my name »). De même, « 'When will the bus arrive?' they asked » devient « They asked when the bus would arrive » (et JAMAIS « when would the bus arrive »). Gardez toujours en tête la formule magique : Mot de liaison + SUJET + VERBE."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Formules des questions rapportées",
+          "contenu": "1. Question fermée (Yes/No) :\nSujet + asked (+ personne) + IF / WHETHER + SUJET + VERBE (backshift).\nEx. « Can you swim? » -> He asked me if I could swim.\n\n2. Question ouverte (Wh-) :\nSujet + asked (+ personne) + WH-WORD + SUJET + VERBE (backshift).\nEx. « Why are you late? » -> She asked me why I was late.",
+          "conclusion": "Dans une question rapportée : ZÉRO point d'interrogation, ZÉRO do/does/did, et TOUJOURS Sujet avant le Verbe."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Éviter l'erreur de l'inversion dans les questions rapportées",
+          "contenu": "Direct : « Where do you live? »\nFAUX : He asked me where did I live?\nJUSTE : He asked me where I lived.\n\nDirect : « When will the exam start? »\nFAUX : She asked when would the exam start.\nJUSTE : She asked when the exam would start.",
+          "conclusion": "Relisez votre phrase rapportée : le sujet doit toujours se trouver juste après if ou le Wh-word."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "4. Rapporter des ordres, des demandes et des conseils (Impératif -> to / not to + BV)",
+      "explication_complete": [
+        "Contrairement aux déclarations et aux questions, les phrases à l'impératif (ordres, consignes, demandes polies, interdictions, conseils) ne subissent PAS de backshift verbal avec that. Elles se rapportent de manière beaucoup plus directe grâce à une structure à l'infinitif : Verbe introducteur + Personne + to + Base Verbale (pour un ordre affirmatif) ou Verbe introducteur + Personne + not to + Base Verbale (pour un ordre négatif).",
+        "Le choix du verbe introducteur dépend du ton de la phrase directe. Pour un ordre direct ou une consigne ferme (par exemple un professeur ou un parent), on emploie told ou ordered : « The teacher said to the class, 'Open your books on page 42!' » devient « The teacher told the class to open their books on page 42. » Pour une demande polie contenant souvent please, on utilise asked (et on supprime le mot please dans la phrase rapportée) : « 'Please help me carry this bag,' my grandmother said » devient « My grandmother asked me to help her carry that bag. »",
+        "Pour un conseil ou une mise en garde, on utilise volontiers advised (conseiller) ou warned (avertir) : « 'Revise your irregular verbs every day,' the teacher said to us » peut se rapporter par « The teacher advised us to revise our irregular verbs every day. » Lorsque l'impératif est négatif (Don't + BV), le mot Don't disparaît complètement et est remplacé par not to juste avant la base verbale : « The doctor told the patient, 'Don't drink cold water!' » devient « The doctor told the patient not to drink cold water. »",
+        "Enfin, prenez garde à bien adapter les pronoms et les marqueurs de lieu/temps même dans les ordres rapportés ! Par exemple : « 'Give me your exercise book now,' Mr Diallo said to Ibrahima » devient « Mr Diallo told Ibrahima to give him his exercise book then. » Attention aussi à l'ordre des mots dans la négation : c'est toujours NOT TO + BV, et jamais « to not + BV »."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Rapporter l'impératif (ordres, demandes, conseils)",
+          "contenu": "Impératif affirmatif : Sujet + told / asked / ordered / advised + PERSONNE + TO + Base Verbale.\nEx. « Sit down! » -> He told us to sit down.\n\nImpératif négatif (Don't...) : Sujet + told / asked / warned + PERSONNE + NOT TO + Base Verbale.\nEx. « Don't touch that wire! » -> She warned him not to touch that wire.",
+          "conclusion": "Don't devient toujours « not to » ; please disparaît lorsque le verbe introducteur est asked."
+        },
+        {
+          "type": "METHODE",
+          "titre": "Récapitulatif des 3 types de phrases au BFEM",
+          "contenu": "1. Déclaration (point) -> said / told + personne + (that) + Sujet + Verbe (backshift).\n2. Question (?) -> asked (+ personne) + if / Wh-word + Sujet + Verbe (backshift, pas de do/does/did).\n3. Impératif (! / please) -> told / asked / advised + personne + (not) to + Base Verbale.",
+          "conclusion": "Identifiez d'abord le type de phrase entre guillemets (déclaration, question ou ordre) avant de commencer la transformation."
+        }
+      ],
+      "formules": []
     }
   ],
   "exercices": [
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Transformation de declarations simples",
-      "enonce": "Mettez les phrases suivantes au discours rapporte en commencant par les mots suggeres.\n1. Ousmane said, \"I bought a new car in Thies yesterday.\"\n2. Aminata said, \"We are studying English now.\"",
+      "titre": "Rapporter des déclarations simples (Backshift et repères)",
+      "enonce": "Turn the following statements into Reported Speech.\n1. Aminata said, « I like reading English stories. »\n2. Moussa said, « We are preparing for the BFEM this year. »\n3. Fatou told me, « I visited Gorée Island last Sunday. »\n4. Cheikh said, « I have finished my mathematics homework. »\n5. The students said, « We will work harder tomorrow. »\n6. Awa said to her brother, « You must clean your room now. »",
       "corrige_etapes": [
-        "1. Identifier le verbe introducteur (said) et appliquer le backshift.",
-        "2. Transformer 'I' en 'he', 'bought' (past simple) en 'had bought' (past perfect), et 'yesterday' en 'the day before'. Phrase : Ousmane said that he had bought a new car in Thies the day before.",
-        "3. Transformer 'We' en 'they', 'are studying' en 'were studying', et 'now' en 'then'. Phrase : Aminata said that they were studying English then."
+        "1. Aminata said (that) she liked reading English stories. (Present Simple -> Past Simple ; I -> she).",
+        "2. Moussa said (that) they were preparing for the BFEM that year. (Present Continuous -> Past Continuous ; we -> they ; this year -> that year).",
+        "3. Fatou told me (that) she had visited Gorée Island the previous Sunday. (Past Simple -> Past Perfect ; last Sunday -> the previous Sunday).",
+        "4. Cheikh said (that) he had finished his mathematics homework. (Present Perfect -> Past Perfect ; my -> his).",
+        "5. The students said (that) they would work harder the next day / the following day. (will -> would ; tomorrow -> the next day).",
+        "6. Awa told her brother (that) he had to clean his room then. (must -> had to ; you/your -> he/his ; now -> then)."
       ],
       "necessite_schema": false
     },
     {
       "numero": 2,
       "type": "Application",
-      "titre": "Rapporter des questions ouvertes et fermees",
-      "enonce": "Transformez les questions directes en discours rapporte.\n1. The tourist asked, \"Where is the railway station in Dakar?\"\n2. Mother asked, \"Did you eat the last piece of mbakhalou saloum?\"",
+      "titre": "Rapporter des questions (Yes/No et Wh-) et des ordres",
+      "enonce": "Turn the following questions and commands into Reported Speech.\n1. The teacher asked us, « Do you understand this grammar rule? »\n2. My friend asked me, « Where did you buy your new school bag? »\n3. Mariama asked her mother, « Can I go to the library today? »\n4. The invigilator told the candidates, « Write your name clearly on the sheet! »\n5. My father told me, « Don't forget to switch off the light! »\n6. Khady asked Ousmane, « Please lend me your pen. »",
       "corrige_etapes": [
-        "1. Pour la question en Wh-, conserver 'where', placer le sujet 'the railway station' avant le verbe 'was'. Phrase : The tourist asked where the railway station was in Dakar.",
-        "2. Pour la question fermee, utiliser 'if', transformer 'you' en 'I', et le past simple 'did eat' en past perfect 'had eaten'. Phrase : Mother asked if I had eaten the last piece of mbakhalou saloum."
+        "1. The teacher asked us if / whether we understood that grammar rule. (Suppression de Do, backshift -> understood, this -> that).",
+        "2. My friend asked me where I had bought my new school bag. (Suppression de did, Past Simple -> Past Perfect had bought).",
+        "3. Mariama asked her mother if / whether she could go to the library that day. (Can -> could, today -> that day, ordre Sujet + Verbe).",
+        "4. The invigilator told the candidates to write their names clearly on the sheet. (Impératif affirmatif -> to + BV).",
+        "5. My father told me not to forget to switch off the light. (Impératif négatif Don't -> not to + BV).",
+        "6. Khady asked Ousmane to lend her his pen. (Demande polie : suppression de please -> asked + personne + to + BV)."
       ],
       "necessite_schema": false
     },
     {
       "numero": 3,
       "type": "Approfondissement",
-      "titre": "Rapporter des ordres au marche de Tilene",
-      "enonce": "Convertissez les enonces suivants en discours rapporte en utilisant 'told' ou 'asked'.\n1. The vendor said to the customer, \"Don't touch these mangoes!\"\n2. The coach said to the players, \"Train hard for the final match at Demba Diop stadium.\"",
+      "titre": "Repasser du discours rapporté au discours direct",
+      "enonce": "Turn the following reported sentences back into Direct Speech (pay attention to punctuation and quotation marks).\n1. Ibrahima said that he was living in Thiès then.\n2. The nurse told the boy not to eat too many sweets.\n3. Saliou asked Awa if she had seen the headmaster the day before.\n4. The teacher asked the students why they hadn't done their exercises.\n5. My mother told me that she would cook thiéboudienne the next day.",
       "corrige_etapes": [
-        "1. Ordre negatif : utiliser 'told + customer + not to touch'. Transformer 'these' en 'those'. Phrase : The vendor told the customer not to touch those mangoes.",
-        "2. Ordre positif : utiliser 'told + players + to train'. Phrase : The coach told the players to train hard for the final match at Demba Diop stadium."
+        "1. Ibrahima said, « I am living in Thiès now. » (was living -> am living ; then -> now).",
+        "2. The nurse told the boy, « Don't eat too many sweets! » (not to + BV -> Don't + BV).",
+        "3. Saliou asked Awa, « Did you see the headmaster yesterday? » (if + had seen + the day before -> Did you see ... yesterday?).",
+        "4. The teacher asked the students, « Why didn't you do your exercises? » (ou : « Why haven't you done your exercises? »).",
+        "5. My mother told me, « I will cook thiéboudienne tomorrow. » (would -> will ; the next day -> tomorrow)."
       ],
       "necessite_schema": false
     },
     {
       "numero": 4,
-      "type": "Sujet_Examen",
-      "titre": "Exercice type BFEM - Dialogue mixte",
-      "enonce": "Rapportez les dialogues suivants en un paragraphe coherent :\nIdrissa said to his friend, \"I will travel to Saint-Louis tomorrow. Will you come with me?\"\nHis friend replied, \"Yes, I will.\"",
+      "type": "Approfondissement",
+      "titre": "Détecter et corriger les pièges classiques du Reported Speech",
+      "enonce": "Each sentence contains ONE or TWO mistakes. Rewrite each sentence correctly.\n1. Fatou told that she will travel to Ziguinchor next week.\n2. The teacher asked me where did I live.\n3. Moussa said me that he can solve the equation.\n4. My aunt warned me to not cross the road without looking.\n5. She asked me if I have finished my homework yesterday.",
       "corrige_etapes": [
-        "1. Rapporter la declaration d'Idrissa : Idrissa told his friend that he would travel to Saint-Louis the next day.",
-        "2. Rapporter sa question : He asked if his friend would go with him.",
-        "3. Rapporter la reponse de l'ami : His friend replied that he would."
+        "1. Fatou said that she would travel to Ziguinchor the following week. (ou : Fatou told me that... ; will -> would ; next week -> the following week).",
+        "2. The teacher asked me where I lived. (Pas de did ni d'inversion dans une question rapportée).",
+        "3. Moussa told me that he could solve the equation. (said me -> told me ; can -> could).",
+        "4. My aunt warned me not to cross the road without looking. (not to + BV, jamais to not).",
+        "5. She asked me if I had finished my homework the day before. (have finished -> had finished ; yesterday -> the day before)."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "Sujet BFEM — Linguistic Competence (Reporting a School Interview)",
+      "enonce": "During a school radio interview in Saint-Louis, a journalist asked the best 3ème student, Seydou, some questions. Rewrite the sentences in Reported Speech using the beginnings provided.\n1. Journalist: « How do you prepare for the BFEM? »\n-> The journalist asked Seydou ________________________________.\n2. Seydou: « I revise my lessons every evening and I work with my friends. »\n-> Seydou replied that ________________________________________.\n3. Journalist: « Did you win a prize last year? »\n-> The journalist asked him ___________________________________.\n4. Seydou: « Yes, I won the first prize in English, and I will try to win it again this year. »\n-> Seydou answered that _______________________________________.\n5. Seydou: « Work hard and never give up! » (advice to other students)\n-> Finally, Seydou advised other students _____________________.",
+      "corrige_etapes": [
+        "1. The journalist asked Seydou how he prepared for the BFEM. (Question ouverte : suppression de do, Present Simple -> Past Simple).",
+        "2. Seydou replied that he revised his lessons every evening and worked with his friends. (I -> he ; my -> his ; revise/work -> revised/worked).",
+        "3. The journalist asked him if / whether he had won a prize the previous year / the year before. (Yes/No question au Past Simple -> if + Past Perfect had won ; last year -> the previous year).",
+        "4. Seydou answered that he had won the first prize in English and would try to win it again that year. (won -> had won ; will -> would ; this year -> that year).",
+        "5. Finally, Seydou advised other students to work hard and never to give up (ou : not to give up). (Impératif -> advised + personne + to + BV)."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Sujet BFEM — Reading & Writing (Reporting a Conversation)",
+      "enonce": "TEXT:\nYesterday morning, our headmaster, Mr Ndiaye, came to our 3ème classroom in Kaolack. He looked serious and said to us: « The mock BFEM exam will start next Monday at 8 a.m. You must arrive thirty minutes before the exam. » Then Awa raised her hand and asked: « Can we bring our dictionaries into the exam room? » Mr Ndiaye smiled and answered: « No, dictionaries are not allowed, so revise your vocabulary well this weekend! » Before leaving, he told us: « Don't stress too much and get enough sleep tonight. »\n\nQUESTIONS:\nA. Reading Comprehension:\n1. When will the mock BFEM exam begin?\n2. Why did Awa raise her hand?\n3. What two pieces of advice did Mr Ndiaye give before leaving?\n\nB. Guided Writing (80 to 100 words):\nImagine you are a student from this class. Write a short report to your friend who was absent yesterday to tell him/her everything Mr Ndiaye and Awa said. Use Reported Speech throughout your paragraph (no quotation marks).",
+      "corrige_etapes": [
+        "A.1. The mock BFEM exam will begin next Monday at 8 a.m.",
+        "A.2. Awa raised her hand to ask if they could bring their dictionaries into the exam room.",
+        "A.3. Before leaving, Mr Ndiaye told them not to stress too much and to get enough sleep that night.",
+        "B. Exemple de rédaction modèle au discours rapporté (environ 90 mots) :\nDear friend,\nSince you were absent yesterday morning, I am writing to tell you what Mr Ndiaye said when he visited our classroom. He told us that the mock BFEM exam would start the following Monday at 8 a.m. and that we had to arrive thirty minutes before the exam. Awa asked him if we could bring our dictionaries into the exam room. Mr Ndiaye answered that dictionaries were not allowed and advised us to revise our vocabulary well that weekend. Finally, he told us not to stress too much and to get enough sleep that night.\nSee you tomorrow!"
       ],
       "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "Quel temps remplace le present simple (Present Simple) dans le discours rapporte ?",
+      "question": "Dans le discours rapporté avec un verbe introducteur au passé, que devient le Present Simple ?",
       "options": [
-        "Past Simple",
         "Present Continuous",
+        "Past Simple",
         "Past Perfect",
-        "Future Simple"
+        "Future"
       ],
-      "correctIndex": 0,
-      "explanation": "Lors du backshift, le present simple devient systematiquement le past simple."
+      "correctIndex": 1,
+      "explanation": "Selon la règle du backshift, le Present Simple recule au Past Simple."
     },
     {
-      "question": "Comment traduit-on l'indicateur de temps 'tomorrow' dans le discours rapporte ?",
+      "question": "Que devient le Past Simple au discours rapporté quand le verbe introducteur est au passé ?",
+      "options": [
+        "Present Simple",
+        "Past Continuous",
+        "Past Perfect",
+        "Would + BV"
+      ],
+      "correctIndex": 2,
+      "explanation": "Le Past Simple (tout comme le Present Perfect) recule au Past Perfect (had + participe passé)."
+    },
+    {
+      "question": "Laquelle de ces phrases utilise correctement « tell » ?",
+      "options": [
+        "He told that he was sick.",
+        "He told to me that he was sick.",
+        "He told me that he was sick.",
+        "He said me that he was sick."
+      ],
+      "correctIndex": 2,
+      "explanation": "Tell est toujours suivi directement d'une personne sans la préposition to : told me."
+    },
+    {
+      "question": "Que devient le marqueur « yesterday » au discours rapporté ?",
+      "options": [
+        "that day",
+        "the next day",
+        "the day before",
+        "then"
+      ],
+      "correctIndex": 2,
+      "explanation": "Yesterday devient the day before ou the previous day."
+    },
+    {
+      "question": "Que devient « tomorrow » au discours rapporté ?",
       "options": [
         "the day before",
         "the next day",
         "that day",
-        "yesterday"
+        "now"
       ],
       "correctIndex": 1,
-      "explanation": "'Tomorrow' se transforme en 'the next day' ou 'the following day'."
+      "explanation": "Tomorrow devient the next day ou the following day."
     },
     {
-      "question": "Quel mot introducteur utilise-t-on pour rapporter une question fermee (Yes/No question) ?",
+      "question": "Transformez : « I can speak Wolof and English, » he said.",
       "options": [
-        "what",
-        "that",
-        "if",
-        "to"
-      ],
-      "correctIndex": 2,
-      "explanation": "On utilise 'if' ou 'whether' pour introduire une question fermee."
-    },
-    {
-      "question": "Quelle structure utilise-t-on pour rapporter un ordre positif ?",
-      "options": [
-        "told + object + that + BV",
-        "told + object + to + BV",
-        "said + to + BV",
-        "asked + that + object"
+        "He said that he can speak Wolof and English.",
+        "He said that he could speak Wolof and English.",
+        "He said that he would speak Wolof and English.",
+        "He said that I could speak Wolof and English."
       ],
       "correctIndex": 1,
-      "explanation": "La structure standard pour un ordre est 'told' suivi d'un complement et de l'infinitif en 'to'."
+      "explanation": "Le modal can devient could, et I devient he."
     },
     {
-      "question": "Que devient 'now' dans le discours rapporte ?",
+      "question": "Transformez : « I must study tonight, » Fatou said.",
       "options": [
-        "then",
-        "there",
-        "that",
-        "ago"
+        "Fatou said that she had to study that night.",
+        "Fatou said that she musted study that night.",
+        "Fatou said that she had to study tonight.",
+        "Fatou said that she would study that night."
       ],
       "correctIndex": 0,
-      "explanation": "L'adverbe de temps 'now' devient 'then'."
+      "explanation": "Must (obligation) devient had to, et tonight devient that night."
     },
     {
-      "question": "Dans quel cas n'effectue-t-on PAS de backshift ?",
+      "question": "Transformez : « Are you ready? » the teacher asked me.",
       "options": [
-        "Quand le verbe introducteur est au passe",
-        "Quand le verbe introducteur est au present",
-        "Quand il s'agit d'une question",
-        "Quand il s'agit d'un ordre"
+        "The teacher asked me was I ready.",
+        "The teacher asked me if was I ready.",
+        "The teacher asked me if I was ready.",
+        "The teacher asked me that I was ready."
+      ],
+      "correctIndex": 2,
+      "explanation": "Question fermée -> if / whether + Sujet + Verbe (backshift) : if I was ready."
+    },
+    {
+      "question": "Transformez : « Where does Aminata live? » he asked.",
+      "options": [
+        "He asked where did Aminata live.",
+        "He asked where Aminata lived.",
+        "He asked if where Aminata lived.",
+        "He asked where does Aminata live."
       ],
       "correctIndex": 1,
-      "explanation": "Si le verbe introducteur est au present (ex: he says), les temps ne changent pas."
+      "explanation": "Question ouverte -> on garde where, on supprime does et on rétablit Sujet + Verbe au Past Simple."
+    },
+    {
+      "question": "Transformez : « Open the window, please! » she said to Moussa.",
+      "options": [
+        "She asked Moussa open the window.",
+        "She asked Moussa to open the window.",
+        "She said Moussa to open the window.",
+        "She asked Moussa that he opened the window."
+      ],
+      "correctIndex": 1,
+      "explanation": "Demande polie avec please -> asked + personne + to + base verbale."
+    },
+    {
+      "question": "Transformez : « Don't be late! » my mother told me.",
+      "options": [
+        "My mother told me don't be late.",
+        "My mother told me to not be late.",
+        "My mother told me not to be late.",
+        "My mother told me didn't be late."
+      ],
+      "correctIndex": 2,
+      "explanation": "Un ordre négatif à l'impératif se rapporte toujours avec not to + base verbale."
+    },
+    {
+      "question": "Dans quel cas NE fait-on PAS de backshift (recul des temps) ?",
+      "options": [
+        "Quand le verbe introducteur est said.",
+        "Quand le verbe introducteur est au présent (says / tells).",
+        "Quand il y a une question avec Where.",
+        "Quand la phrase contient tomorrow."
+      ],
+      "correctIndex": 1,
+      "explanation": "Lorsque le verbe introducteur est au présent (says, tells), le temps du verbe rapporté ne recule pas."
     }
   ],
   "fiche_memo": [
-    "Le discours rapporte (Reported Speech) transmet des paroles sans utiliser les guillemets.",
-    "Le backshift consiste a reculer le verbe d'un cran vers le passe quand le verbe introducteur est au passe.",
-    "Les pronoms et adjectifs possessifs s'ajustent logiquement selon le locuteur.",
-    "Les repères temporels changent : yesterday -> the day before, tomorrow -> the next day.",
-    "Pour les questions fermees, on utilise 'if' et l'ordre des mots devient sujet + verbe.",
-    "Pour les ordres, on utilise la structure 'told + complement + to + BV'."
+    "Backshift (si verbe introducteur au passé) : Present Simple -> Past Simple ; Present Continuous -> Past Continuous ; Past Simple / Present Perfect -> Past Perfect.",
+    "Modaux au discours rapporté : will -> would ; can -> could ; may -> might ; must -> had to.",
+    "Say vs Tell : TELL + personne + (that) ; SAY + (that) ou SAY + to + personne.",
+    "Repères de temps : now -> then ; today -> that day ; yesterday -> the day before ; tomorrow -> the next day ; ago -> before.",
+    "Repères de lieu et démonstratifs : here -> there ; this -> that ; these -> those.",
+    "Question fermée (Yes/No) : asked (+ personne) + if / whether + SUJET + VERBE (sans do/does/did et sans '?').",
+    "Question ouverte (Wh-) : asked (+ personne) + Wh-word + SUJET + VERBE (jamais d'inversion).",
+    "Impératif : told / asked / advised + personne + TO + BV (affirmatif) ou NOT TO + BV (négatif)."
   ],
   "lexique": [
     {
+      "terme": "Direct Speech",
+      "definition": "Discours direct : paroles rapportées mot pour mot entre guillemets."
+    },
+    {
+      "terme": "Reported Speech",
+      "definition": "Discours rapporté (ou indirect) : paroles intégrées dans une phrase sans guillemets."
+    },
+    {
       "terme": "Backshift",
-      "definition": "Recul des temps verbaux lors du passage du discours direct au discours rapporte."
+      "definition": "Recul d'un cran du temps verbal vers le passé lorsque le verbe introducteur est au passé."
     },
     {
-      "terme": "Direct speech",
-      "definition": "Discours direct rapportant les paroles exactes prononcees, encadrees par des guillemets."
-    },
-    {
-      "terme": "Reported speech",
-      "definition": "Discours indirect ou rapporte qui resume ou transmet des propos anterieurs."
-    },
-    {
-      "terme": "Introductory verb",
-      "definition": "Verbe introducteur (say, tell, ask) qui introduit le discours rapporte."
+      "terme": "Reporting verb",
+      "definition": "Verbe introducteur du discours rapporté (said, told, asked, replied, advised, warned)."
     },
     {
       "terme": "Yes/No question",
-      "definition": "Question fermee a laquelle on repond par oui ou par non."
+      "definition": "Question fermée à laquelle on répond par oui ou non, rapportée avec if ou whether."
+    },
+    {
+      "terme": "Wh-question",
+      "definition": "Question ouverte introduite par un mot interrogatif (what, where, when, why, who, how)."
+    },
+    {
+      "terme": "Time markers",
+      "definition": "Indicateurs de temps (now, today, yesterday, tomorrow) qui changent au discours rapporté."
+    },
+    {
+      "terme": "Imperative",
+      "definition": "Mode utilisé pour donner un ordre, une consigne ou un conseil, rapporté avec (not) to + BV."
+    },
+    {
+      "terme": "Quotation marks",
+      "definition": "Guillemets encadrant les paroles exactes au discours direct, supprimés au discours rapporté."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Backshift",
+      "front": "Comment évoluent Present Simple, Past Simple, Present Perfect et will au discours rapporté (passé) ?",
+      "back": "Present Simple -> Past Simple ; Past Simple & Present Perfect -> Past Perfect ; will -> would."
+    },
+    {
+      "tag": "Say vs Tell",
+      "front": "Quelle est la règle qui distingue say et tell ?",
+      "back": "TELL est toujours suivi directement d'une personne (told me) ; SAY ne prend pas de complément direct de personne (said that / said to me)."
+    },
+    {
+      "tag": "Temps / Lieu",
+      "front": "Que deviennent now, yesterday, tomorrow, here et this au discours rapporté ?",
+      "back": "now -> then ; yesterday -> the day before ; tomorrow -> the next day ; here -> there ; this -> that."
+    },
+    {
+      "tag": "Questions",
+      "front": "Transformez : « Where did you go? » he asked me.",
+      "back": "He asked me where I had gone. (Suppression de did, ordre Sujet + Verbe, Past Simple -> Past Perfect)."
+    },
+    {
+      "tag": "Yes/No",
+      "front": "Transformez : « Do you speak English? » she asked him.",
+      "back": "She asked him if / whether he spoke English."
+    },
+    {
+      "tag": "Ordres",
+      "front": "Comment rapporte-t-on « Don't make noise! » avec The teacher told us... ?",
+      "back": "The teacher told us not to make noise. (Don't -> not to + BV)."
     }
   ],
   "metadata_future": {
     "wolof_pret": false
-  },
-  "partie": "Programme officiel",
-  "resume_court": "Etude complete du discours rapporte en anglais, couvrant la concordance des temps, la transformation des questions et des ordres pour les eleves de troisieme."
+  }
 }

@@ -1,279 +1,461 @@
 {
   "id": "3eme-ang-19-question-tags",
   "niveau": "3eme",
-  "serie": "Tronc Commun",
+  "serie": "Collège — BFEM",
   "matiere": "anglais",
   "numero_chapitre": 19,
   "titre_chapitre": "Les question tags",
   "duree_heures": 3,
+  "partie": "Partie 3 : Syntaxe et cohésion",
+  "resume_court": "Règles complètes des question tags pour le BFEM : polarité inversée (affirmatif -> négatif, négatif -> affirmatif), choix de l’auxiliaire et du pronom sujet, cas particuliers incontournables (I am -> aren’t I, Let’s -> shall we, impératif -> will you, nobody/never -> tag affirmatif) et décryptage des contractions ’s et ’d.",
   "objectifs_pedagogiques": [
-    "Appliquer la regle de base : phrase affirmative -> tag negatif ; phrase negative -> tag affirmatif",
-    "Reprendre le bon auxiliaire et le bon pronom personnel sujet",
-    "Connaitre les exceptions majeures telles que I am, Let's, imperatif, nobody/nothing et never/seldom",
-    "Distinguer l'origine des contractions 'd et 's pour determiner le bon auxiliaire dans le tag"
+    "Appliquer la règle de polarité inversée pour former un question tag à tous les temps du programme de 3ème",
+    "Choisir le bon auxiliaire (be, have, do/does/did, modaux) et le bon pronom personnel sujet dans le tag",
+    "Maîtriser les cas particuliers très testés au BFEM : I am -> aren’t I, Let’s -> shall we, impératif -> will you, There is -> isn’t there",
+    "Identifier les mots à sens négatif caché (nobody, nothing, never, seldom, hardly) et les sujets indéfinis (everybody/nobody -> they)",
+    "Distinguer les contractions ambiguës ’s (is / has) et ’d (would / had) avant de construire le tag"
   ],
   "prerequis": [
-    "Maîtrise des auxiliaires en anglais (be, do, have, modals)",
-    "Connaissance des pronoms personnels sujets",
-    "Identification des formes affirmatives et negatives au present, passe et futur"
+    "Maîtrise des auxiliaires anglais (be, have, do/does/did) et des modaux (can, will, must, should, would)",
+    "Connaissance des formes contractées négatives (isn’t, aren’t, doesn’t, didn’t, won’t, can’t, haven’t)",
+    "Remplacement d’un groupe nominal sujet par le pronom personnel correspondant (he, she, it, we, they)"
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Complétez avec le bon question tag : \"I am late for the English class, ____?\"",
+      "options": [
+        "am not I",
+        "amn’t I",
+        "aren’t I",
+        "don’t I"
+      ],
+      "correctIndex": 2,
+      "explanation": "Exception absolue à connaître par cœur : avec \"I am\" à la forme affirmative, le tag est toujours \"aren’t I?\"."
+    },
+    {
+      "question": "Complétez : \"Nobody failed the test in our class, ____?\"",
+      "options": [
+        "didn’t they",
+        "did they",
+        "didn’t he",
+        "did he"
+      ],
+      "correctIndex": 1,
+      "explanation": "\"Nobody\" est négatif (donc tag affirmatif : \"did\") et renvoie à des personnes indéfinies (pronom \"they\") -> \"did they?\"."
+    },
+    {
+      "question": "Complétez : \"Let’s revise our lessons together, ____?\"",
+      "options": [
+        "will we",
+        "do we",
+        "shall we",
+        "aren’t we"
+      ],
+      "correctIndex": 2,
+      "explanation": "Après une suggestion introduite par \"Let’s\", le question tag est toujours \"shall we?\"."
+    }
   ],
   "sections": [
     {
-      "titre": "1. La regle generale des question tags",
+      "titre": "1. La règle fondamentale : polarité inversée, auxiliaire et pronom",
       "explication_complete": [
-        "Un question tag est une courte question ajoutee a la fin d'une declaration pour demander l'approbation de l'interlocuteur, exprimer le doute ou verifier une information. En anglais, sa construction obeit a une logique binaire stricte fondee sur la polarite de la phrase principale.",
-        "La regle fondamentale stipule que si la phrase principale est a la forme affirmative, le question tag doit etre a la forme negative. Inversement, si la phrase principale est a la forme negative, le question tag doit etre a la forme affirmative. Le tag est toujours compose d'un auxiliaire et d'un pronom personnel sujet.",
-        "L'auxiliaire utilise dans le tag doit imperativement correspondre au temps et a l'auxiliaire de la phrase principale. Si la phrase ne contient pas d'auxiliaire (au Present Simple ou au Past Simple), on fait appel aux formes de l'auxiliaire do (do/does/did)."
+        "Un question tag est une petite question placée à la fin d’une phrase déclarative (après une virgule) pour demander confirmation, vérifier une information ou solliciter l’accord de son interlocuteur — l’équivalent français de « n’est-ce pas ? », « non ? » ou « tu ne crois pas ? ».",
+        "Sa construction repose sur une règle binaire stricte appelée polarité inversée : si la phrase principale est AFFIRMATIVE, le question tag est NÉGATIF (et obligatoirement contracté : isn’t, doesn’t, didn’t, won’t, can’t...). Inversement, si la phrase principale est NÉGATIVE, le question tag est AFFIRMATIF (is, does, did, will, can...). Par exemple : \"Fatou is from Dakar, isn’t she?\" / \"Fatou isn’t from Kaolack, is she?\".",
+        "Pour choisir l’auxiliaire du tag, observez le verbe de la phrase principale. Si la phrase contient déjà un auxiliaire (be, have au present/past perfect, ou un modal comme can, will, must, should), on reprend simplement cet auxiliaire : \"They can speak English, can’t they?\", \"Moussa will pass the BFEM, won’t he?\" (attention : will + not = won’t). En revanche, si le verbe est un verbe ordinaire au Present Simple ou au Past Simple sans auxiliaire, on introduit DO / DOES (présent) ou DID (passé) : \"Aminata lives in Thiès, doesn’t she?\", \"We visited Gorée yesterday, didn’t we?\".",
+        "Enfin, le sujet du question tag est TOUJOURS un pronom personnel (I, you, he, she, it, we, they) ou \"there\", jamais un nom propre ni un groupe nominal. On écrit \"The students are ready, aren’t they?\" (et non \"aren’t the students?\"), \"This book is useful, isn’t it?\" (pour \"this / that\", on reprend par \"it\" ; pour \"these / those\", par \"they\")."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "Polarite et construction du question tag",
-          "contenu": "Phrase affirmative + Auxiliaire en contraction negative + Pronom sujet ? / Phrase negative + Auxiliaire affirmatif + Pronom sujet ?",
-          "conclusion": "Le verbe de la phrase principale determine l'auxiliaire du tag."
+          "titre": "Formule générale des Question Tags",
+          "contenu": "Phrase AFFIRMATIVE, auxiliaire négatif contracté + pronom ?\nPhrase NÉGATIVE, auxiliaire affirmatif + pronom ?\nAttention aux contractions irrégulières : will not -> won’t ; can not -> can’t ; shall not -> shan’t.",
+          "conclusion": "Jamais de nom propre dans un tag : remplacez toujours le sujet par un pronom."
         },
         {
           "type": "EXEMPLE_RESOLU",
-          "titre": "Application de la regle de base",
-          "contenu": "Exemple 1 : Fatou lives in Dakar, doesn't she? (Present simple, verbe lexical, phrase affirmative). Exemple 2 : The students didn't visit Goree Island, did they? (Past simple, phrase negative)."
+          "titre": "Reprendre le bon auxiliaire selon le temps",
+          "contenu": "1. Be : You are in 3ème, aren’t you?\n2. Modal : Ibrahima will succeed, won’t he?\n3. Present Simple : Ousmane plays football, doesn’t he?\n4. Past Simple : They didn’t come late, did they?\n5. Present Perfect : She has finished her homework, hasn’t she?",
+          "conclusion": "Posez-vous deux questions : y a-t-il déjà un auxiliaire ? La phrase est-elle affirmative ou négative ?"
         }
       ],
-      "formules": [
-        "Affirmatif -> Negatif : She is smart, isn't she?",
-        "Negatif -> Affirmatif : You aren't tired, are you?"
-      ]
+      "formules": []
     },
     {
-      "titre": "2. Attention aux sujets indefinis et mots negatifs",
+      "titre": "2. Les exceptions incontournables du BFEM (I am, Let’s, Impératif, There)",
       "explication_complete": [
-        "Certaines particularites grammaticales touchent le choix du pronom sujet dans le question tag ou la polarite globale de la phrase. Lorsqu'un sujet indefini designe des personnes telles que nobody, no one, somebody, someone, everyone ou everybody, le pronom personnel utilise dans le tag est systematiquement le pronom pluriel 'they'.",
-        "De surcroit, des mots comme nobody, nothing, never, seldom, hardly ou barely conferent un sens negatif a la phrase principale, meme en l'absence de la particule 'not'. Par consequent, le question tag doit se mettre a la forme affirmative.",
-        "Il convient d'etre extremement vigilant face a ces adverbes de frequence ou de quantite restrictive qui pieguent frequemment les eleves lors des examens du BFEM."
+        "Les examinateurs du BFEM apprécient particulièrement les cas particuliers des question tags, car ils permettent de vérifier si l’élève connaît réellement les règles au-delà des phrases simples. Quatre exceptions majeures doivent être sues sur le bout des doigts.",
+        "Première exception : avec \"I am\" à la forme affirmative, on ne dit JAMAIS \"amn’t I\" ni \"am not I\". Le tag obligatoire est \"aren’t I?\" (\"I am your best friend, aren’t I?\"). En revanche, à la forme négative (\"I am not\"), la règle normale s’applique : \"I am not late, am I?\".",
+        "Deuxième exception : avec \"Let’s\" (qui exprime une suggestion incluant celui qui parle = Let us), le question tag est toujours \"shall we?\" : \"Let’s go to the library, shall we?\", \"Let’s not waste time, shall we?\". Attention à ne pas confondre avec \"Let us\" au sens de « laisse-nous / permets-nous » (impératif), qui prend \"will you?\".",
+        "Troisième et quatrième exceptions : après un impératif (ordre, conseil ou demande polie, affirmatif ou négatif), on utilise \"will you?\" (et parfois \"won’t you?\" pour une invitation polie) : \"Open your copybooks, will you?\", \"Don’t make noise in class, will you?\". Enfin, dans les phrases commençant par \"There is / There are / There was / There were\", le mot \"there\" joue le rôle de pronom dans le tag : \"There is a market near the CEM, isn’t there?\", \"There weren’t many people, were there?\"."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Les 4 exceptions d’or à mémoriser",
+          "contenu": "1. I am ... -> aren’t I? (mais I am not ... -> am I?)\n2. Let’s ... -> shall we?\n3. Impératif (Come here / Don’t shout) -> will you?\n4. There is / There are ... -> isn’t there? / aren’t there?",
+          "conclusion": "Ces quatre cas représentent à eux seuls une grande partie des questions de tags au BFEM."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Piège sur \"have\" verbe lexical vs \"have\" auxiliaire",
+          "contenu": "Quand \"have\" est auxiliaire (suivi d’un participe passé ou de \"got\"), on le reprend : \"She has finished, hasn’t she?\" / \"He has got a bike, hasn’t he?\".\nQuand \"have\" est un verbe ordinaire (posséder, prendre un repas), on utilise DO / DOES / DID : \"They have lunch at 2 p.m., don’t they?\" / \"She had a good mark, didn’t she?\".",
+          "conclusion": "Regardez toujours le mot qui suit \"have / has / had\" !"
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "3. Mots à sens négatif caché et sujets indéfinis",
+      "explication_complete": [
+        "Un autre piège très fréquent au BFEM consiste à proposer une phrase qui ne contient pas le mot \"not\", mais qui est pourtant négative par le sens. Comme la polarité doit s’inverser, le question tag d’une telle phrase doit obligatoirement être AFFIRMATIF.",
+        "Apprenez la liste complète de ces mots à valeur négative ou semi-négative : les adverbes \"never\" (jamais), \"seldom\" / \"rarely\" (rarement), \"hardly\" / \"scarcely\" / \"barely\" (à peine), les déterminants \"no\", \"little\" (peu, sans \"a\"), \"few\" (peu, sans \"a\"), ainsi que les pronoms \"nobody\", \"no one\", \"nothing\" et \"neither\". Par exemple : \"Moussa never arrives late, does he?\", \"She can hardly hear you, can she?\", \"There is little water left, is there?\".",
+        "En parallèle, les pronoms sujets indéfinis obéissent à une règle stricte de reprise pronominale. Tous les pronoms indéfinis désignant des PERSONNES (\"everyone\", \"everybody\", \"someone\", \"somebody\", \"anyone\", \"anybody\", \"no one\", \"nobody\") sont repris par le pronom pluriel \"THEY\" dans le tag, même si le verbe de la phrase principale est au singulier ! On écrit donc : \"Everybody knows Dakar, don’t they?\" (et non \"doesn’t he?\"), \"Nobody called yesterday, did they?\".",
+        "En revanche, les pronoms indéfinis désignant des CHOSES (\"everything\", \"something\", \"anything\", \"nothing\") sont toujours repris par le pronom singulier \"IT\" : \"Everything is ready for the exam, isn’t it?\", \"Nothing went wrong, did it?\"."
       ],
       "encadres": [
         {
           "type": "ATTENTION",
-          "titre": "Mots a valeur negative cachee",
-          "contenu": "Des mots comme 'never', 'seldom', 'hardly', 'scarcely' ou 'nobody' rendent la phrase negative. Le tag doit donc etre affirmatif.",
-          "conclusion": "Ne regardez pas seulement la presence de 'not', analysez le sens global."
+          "titre": "Négation cachée = Tag AFFIRMATIF",
+          "contenu": "never, seldom, rarely, hardly, barely, nobody, no one, nothing, few, little -> TAG AFFIRMATIF.\nExemples : \"She rarely watches TV, does she?\" ; \"Nothing is impossible, is it?\" ; \"Few students missed the class, did they?\".",
+          "conclusion": "Ne cherchez pas uniquement \"not\" : vérifiez toujours s’il y a un mot à sens négatif."
         },
         {
-          "type": "EXEMPLE_RESOLU",
-          "titre": "Gestion des sujets indefinis et negations implicites",
-          "contenu": "Exemple 1 : Nobody came to the meeting, did they? (Nobody est negatif, donc 'did' est affirmatif, et le sujet devient 'they'). Exemple 2 : Moussa rarely eats thiakry, does he? ('rarely' est semi-negatif, le tag est affirmatif)."
+          "type": "REGLE",
+          "titre": "Reprise des sujets indéfinis (THEY vs IT)",
+          "contenu": "Personnes (everybody, someone, nobody, no one...) -> THEY (+ auxiliaire au pluriel : don’t they / aren’t they / did they).\nChoses (everything, something, nothing...) -> IT (+ auxiliaire au singulier : isn’t it / did it).",
+          "conclusion": "Accordez bien l’auxiliaire du tag avec \"they\" : \"Everyone is happy, aren’t they?\" (pas \"isn’t they\")."
         }
       ],
-      "formules": [
-        "Nobody / Everyone -> Pronom 'they'",
-        "Phrase avec 'never' -> Tag affirmatif"
-      ]
+      "formules": []
     },
     {
-      "titre": "3. L'apostrophe 'd et 's : ne pas se tromper d'auxiliaire",
+      "titre": "4. Décrypter les contractions ambiguës ’s et ’d",
       "explication_complete": [
-        "En anglais, l'abbreviation 's et 'd peuvent representer plusieurs auxiliaries ou verbes differents selon le contexte de la phrase. Cette ambiguite constitue un piege classique qu'il faut savoir dejouer avant de rediger son question tag.",
-        "L'apostrophe 's peut signifier 'is' (auxiliaire du present en be + V-ing ou attribut) ou 'has' (auxiliaire du present perfect 'has + participe passe'). Pour identifier la vraie nature de 's, il faut analyser le mot qui suit immediatement.",
-        "De meme, l'apostrophe 'd peut representer soit le modal 'would' (suivi d'une base verbale), soit l'auxiliaire 'had' (suivi d'un participe passe au past perfect). L'identification correcte est indispensable pour choisir le bon auxiliaire dans le tag."
+        "À l’oral comme à l’écrit, l’anglais utilise constamment les formes contractées \"’s\" et \"’d\". Or chacune de ces deux contractions peut cacher deux auxiliaires totalement différents. Se tromper sur la nature de la contraction entraîne automatiquement un mauvais question tag.",
+        "La contraction \"’s\" peut représenter soit \"IS\" (verbe être ou auxiliaire du présent continu), soit \"HAS\" (auxiliaire du Present Perfect ou \"has got\"). Pour ne jamais vous tromper, observez le mot qui suit immédiatement \"’s\" : s’il est suivi d’un adjectif, d’un nom ou d’un verbe en \"-ing\", c’est \"IS\" (\"He’s revising -> isn’t he?\"). S’il est suivi d’un participe passé (V-ed ou 3e colonne) ou de \"got\", c’est \"HAS\" (\"He’s finished -> hasn’t he?\", \"She’s got a dictionary -> hasn’t she?\"). Attention au piège de la voix passive : \"The room’s cleaned every day\" = \"is cleaned\" -> \"isn’t it?\".",
+        "La contraction \"’d\" peut représenter soit \"WOULD\" (conditionnel ou \"would rather / would like\"), soit \"HAD\" (auxiliaire du Past Perfect ou \"had better\"). Là encore, le mot qui suit donne la réponse : \"’d\" + base verbale (ou \"rather / like\") = \"WOULD\" (\"She’d like some water -> wouldn’t she?\", \"You’d rather stay -> wouldn’t you?\"). En revanche, \"’d\" + participe passé ou \"better\" = \"HAD\" (\"They’d already left -> hadn’t they?\", \"We’d better hurry -> hadn’t we?\").",
+        "Grâce à cette analyse rapide en deux secondes (regarder le mot juste après ’s ou ’d), vous éviterez le piège le plus redoutable des épreuves de Linguistic Competence au BFEM."
       ],
       "encadres": [
         {
           "type": "METHODE",
-          "titre": "Identifier 's et 'd",
-          "contenu": "1. Observer le mot situe apres 's ou 'd. 2. S'il s'agit d'un verbe en -ing ou d'un adjectif, 's = is. S'il s'agit d'un participe passe, 's = has. 3. Si 'd est suivi d'une base verbale, c'est would. S'il est suivi d'un participe passe, c'est had.",
-          "conclusion": "L'analyse syntaxique du complement evite toute confusion."
+          "titre": "Démasquer ’s et ’d en 2 secondes",
+          "contenu": "’s + adjectif / nom / V-ing = IS -> isn’t...?\n’s + participe passé (actif) / got = HAS -> hasn’t...?\n’d + base verbale / rather / like = WOULD -> wouldn’t...?\n’d + participe passé / better = HAD -> hadn’t...?",
+          "conclusion": "Le mot qui suit la contraction révèle toujours quel auxiliaire se cache derrière."
         },
         {
           "type": "EXEMPLE_RESOLU",
-          "titre": "Trancher entre is, has, would et had",
-          "contenu": "Exemple 1 : He's working hard, isn't he? ('s est suivi de working, donc is). Exemple 2 : He's finished his homework, hasn't he? ('s est suivi de finished, donc has). Exemple 3 : You'd like some water, wouldn't you? ('d est suivi de like, donc would)."
+          "titre": "Applications rapides sur ’s et ’d",
+          "contenu": "1. Fatou’s writing an essay, isn’t she? (’s + V-ing = is)\n2. Fatou’s written an essay, hasn’t she? (’s + participe passé = has)\n3. Moussa’d like to visit Saint-Louis, wouldn’t he? (’d + like = would)\n4. Moussa’d better revise tonight, hadn’t he? (’d + better = had)",
+          "conclusion": "Retenez surtout le duo \"’d rather -> wouldn’t\" et \"’d better -> hadn’t\"."
         }
       ],
-      "formules": [
-        "'s + V-ing -> is",
-        "'s + V-en -> has",
-        "'d + Base Verbale -> would",
-        "'d + V-en -> had"
-      ]
-    },
-    {
-      "titre": "4. Cas particuliers et exceptions majeures",
-      "explication_complete": [
-        "Certaines structures figees echappent a la regle generale et necessitent un apprentissage par cœur rigoureux en classe de troisieme.",
-        "Premier cas majeur : la premiere personne du singulier 'I am'. Son question tag negatif n'est pas 'amn't I' (qui est incorrect en anglais standard), mais bien 'aren't I'. En revanche, a la forme negative ('I am not'), le tag redevient regulier : 'am I'.",
-        "Deuxieme cas : les propositions commencant par 'Let's' (suggestion). Leur question tag est toujours 'shall we?'. Troisieme cas : l'imperatif (ordre ou interdiction). Pour un ordre simple ('Open the door'), le tag est generalement 'will you?' ou 'won't you?'. Pour une interdiction ('Don't touch that'), le tag est obligatoirement 'will you?'."
-      ],
-      "encadres": [
-        {
-          "type": "REGLE",
-          "titre": "Tableau des exceptions indispensables",
-          "contenu": "I am -> aren't I? / Let's go -> shall we? / Open the door -> will you? / Don't speak -> will you?"
-        }
-      ],
-      "formules": [
-        "I am ... -> aren't I?",
-        "Let's ... -> shall we?",
-        "Imperatif -> will you?"
-      ]
+      "formules": []
     }
   ],
   "exercices": [
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Ajout de question tags basiques",
-      "enonce": "Ajoutez le question tag approprie a chacune des phrases suivantes : a) Aminata speaks English fluently, ... ? b) The boys are playing football in the yard, ... ? c) You don't live in Saint-Louis, ... ? d) We went to the market yesterday, ... ?",
+      "titre": "Former des question tags simples (règle générale)",
+      "enonce": "Ajoutez le question tag correct à chacune des phrases suivantes :\n1. Aminata lives in Ziguinchor, ______________?\n2. The students aren’t noisy today, ______________?\n3. You visited Gorée Island last year, ______________?\n4. Ibrahima can speak English fluently, ______________?\n5. We will pass the BFEM exam, ______________?\n6. They haven’t finished the exercise yet, ______________?",
       "corrige_etapes": [
-        "Etape 1 : Identifier le temps et l'auxiliaire de la phrase. a) 'speaks' est au present simple, verbe lexical -> does.",
-        "Etape 2 : Appliquer la polarite. La phrase a est affirmative, le tag sera donc negatif -> doesn't she.",
-        "Etape 3 : Traiter la phrase b. 'are playing' -> aren't they.",
-        "Etape 4 : Traiter la phrase c. 'don't live' (negatif) -> do you.",
-        "Etape 5 : Traiter la phrase d. 'went' est au past simple -> didn't we."
+        "1. Present Simple affirmatif (3e pers. sing. \"Aminata\" -> \"she\") : doesn’t she?",
+        "2. Auxiliaire \"be\" négatif (\"the students\" -> \"they\") : are they?",
+        "3. Past Simple affirmatif (verbe lexical \"visited\") : didn’t you?",
+        "4. Modal \"can\" affirmatif (\"Ibrahima\" -> \"he\") : can’t he?",
+        "5. Modal \"will\" affirmatif (contraction négative : won’t) : won’t we?",
+        "6. Present Perfect négatif (\"haven’t\") : have they?"
       ],
       "necessite_schema": false
     },
     {
       "numero": 2,
       "type": "Application",
-      "titre": "Gestion des exceptions (I am et Let's)",
-      "enonce": "completez ces enonces par le bon question tag : a) I am older than my brother, ... ? b) Let's buy some mangoes at Tilene market, ... ? c) Open your notebook, please, ... ?",
+      "titre": "Maîtriser les exceptions (I am, Let’s, Impératif, There)",
+      "enonce": "Complétez avec le question tag qui convient :\n1. I am right about this answer, ______________?\n2. I am not disturbing you, ______________?\n3. Let’s clean the classroom before the teacher arrives, ______________?\n4. Close the window please, ______________?\n5. Don’t forget your ID card on exam day, ______________?\n6. There are thirty pupils in this room, ______________?",
       "corrige_etapes": [
-        "Etape 1 : Pour 'I am', l'exception exige 'aren't I'.",
-        "Etape 2 : Pour une phrase commencant par 'Let's', l'exception exige 'shall we'.",
-        "Etape 3 : Pour une phrase a l'imperatif ('Open your notebook'), on utilise 'will you'."
+        "1. Exception \"I am\" affirmatif : aren’t I?",
+        "2. Forme négative \"I am not\" (règle normale) : am I?",
+        "3. Suggestion \"Let’s\" : shall we?",
+        "4. Impératif affirmatif : will you?",
+        "5. Impératif négatif : will you?",
+        "6. Structure \"There are\" : aren’t there?"
       ],
       "necessite_schema": false
     },
     {
       "numero": 3,
       "type": "Approfondissement",
-      "titre": "Mots negatifs et sujets indefinis au Senegal",
-      "enonce": "Inserez le question tag correct dans ces phrases contextuelles : a) Nobody knows the answer to this difficult math problem, ... ? b) You have never travelled to Ziguinchor, ... ? c) Someone left their bag on the bus, ... ?",
+      "titre": "Sujets indéfinis et mots à sens négatif caché",
+      "enonce": "Ajoutez le question tag correct en faisant très attention au sens négatif caché et au pronom sujet :\n1. Nobody came to school on Sunday, ______________?\n2. Everybody likes Senegalese thiéboudienne, ______________?\n3. Moussa never forgets his English homework, ______________?\n4. Everything is clear in this lesson, ______________?\n5. She can hardly see the blackboard from the back, ______________?\n6. Nothing was stolen during the night, ______________?",
       "corrige_etapes": [
-        "Etape 1 : Analyser 'Nobody'. C'est un sujet indefini negatif, le pronom du tag devient 'they' et l'auxiliaire est positif ('do').",
-        "Etape 2 : Analyser 'never'. La phrase est negative en sens, donc le tag est positif ('have you').",
-        "Etape 3 : Analyser 'Someone'. Le sujet indefini 'someone' devient 'they' au pluriel dans le tag, et l'auxiliaire 'left' (past simple) donne 'didn't they'."
+        "1. \"Nobody\" = négatif + personne indéfinie (\"they\"), Past Simple -> did they?",
+        "2. \"Everybody\" = affirmatif + personne indéfinie (\"they\"), Present Simple -> don’t they? (auxiliaire au pluriel avec \"they\").",
+        "3. \"never\" = négation cachée -> tag affirmatif, Present Simple (\"Moussa\" -> \"he\") : does he?",
+        "4. \"Everything\" = affirmatif + chose (\"it\"), verbe \"is\" -> isn’t it?",
+        "5. \"hardly\" = négation cachée -> tag affirmatif, modal \"can\" : can she?",
+        "6. \"Nothing\" = négatif + chose (\"it\"), verbe \"was\" -> was it?"
       ],
       "necessite_schema": false
     },
     {
       "numero": 4,
-      "type": "Sujet_Examen",
-      "titre": "Maitrise avancee des contractions 's et 'd",
-      "enonce": "Dans le cadre d'un controle de type BFEM, choisissez le question tag correct pour les enonces suivants : a) He's visiting his grandmother in Louga, ... ? b) She's already finished her project, ... ? c) They'd better study hard for the exam, ... ?",
+      "type": "Approfondissement",
+      "titre": "Décrypter les contractions ’s et ’d",
+      "enonce": "Identifiez l’auxiliaire caché derrière ’s ou ’d, puis ajoutez le bon question tag :\n1. Fatou’s very good at Mathematics, ______________?\n2. Fatou’s already revised Chapter 19, ______________?\n3. You’d like to succeed at the BFEM, ______________?\n4. They’d already left Dakar when it started to rain, ______________?\n5. We’d better hurry up or we’ll miss the bus, ______________?\n6. He’d rather stay at home tonight, ______________?",
       "corrige_etapes": [
-        "Etape 1 : Analyser ' He's visiting'. Le verbe en -ing indique que 's equivaut a 'is'. Le tag est donc 'isn't he'.",
-        "Etape 2 : Analyser 'She's already finished'. Suivi d'un participe passe, 's equivaut a 'has'. Le tag est 'hasn't she'.",
-        "Etape 3 : Analyser 'They'd better'. L'expression idiomatique 'had better' utilise l'auxiliaire 'had'. Le tag est donc 'hadn't they'."
+        "1. ’s + adjectif (\"very good\") = IS -> isn’t she?",
+        "2. ’s + participe passé (\"revised\") = HAS -> hasn’t she?",
+        "3. ’d + \"like\" = WOULD -> wouldn’t you?",
+        "4. ’d + participe passé (\"left\") = HAD -> hadn’t they?",
+        "5. ’d + \"better\" = HAD -> hadn’t we?",
+        "6. ’d + \"rather\" = WOULD -> wouldn’t he?"
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "Type BFEM — Linguistic Competence (Dialogue & Correction)",
+      "enonce": "PART A : Complete this dialogue between two 3ème pupils in Thiès with the appropriate question tags.\nSamba : You’ve finished your English revision, (1) ______________?\nAwa : Almost! I’m a bit stressed about the oral questions, (2) ______________?\nSamba : Don’t worry, (3) ______________? Everybody feels nervous before an exam, (4) ______________?\nAwa : You’re right. Let’s practise together for twenty minutes, (5) ______________?\nSamba : Great idea! We’d better start with phrasal verbs, (6) ______________?\n\nPART B : Correct the mistake in each question tag.\n7. Moussa seldom eats fast food, doesn’t he?\n8. Nobody knew the answer, didn’t he?",
+      "corrige_etapes": [
+        "1. \"You’ve finished\" (Present Perfect affirmatif) -> haven’t you?",
+        "2. \"I’m\" (I am affirmatif) -> aren’t I?",
+        "3. \"Don’t worry\" (impératif négatif) -> will you?",
+        "4. \"Everybody feels\" (affirmatif, sujet indéfini personne -> \"they\") -> don’t they?",
+        "5. \"Let’s practise\" (suggestion) -> shall we?",
+        "6. \"We’d better\" (’d = had) -> hadn’t we?",
+        "7. \"seldom\" est négatif -> tag affirmatif : \"Moussa seldom eats fast food, does he?\".",
+        "8. \"Nobody\" est négatif et se reprend par \"they\" -> \"Nobody knew the answer, did they?\"."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Type BFEM — Reading Comprehension & Writing",
+      "enonce": "TEXT : \"At CEM Parc Lambaye, the English teacher, Mr Diop, loves starting his lessons with quick conversations. Yesterday, he said to the class: ‘Today is Monday, isn’t it? Nobody forgot their copybook, did they? Good! Now, open your books to page 42, will you? You’d all like to get at least 15 out of 20 at the BFEM, wouldn’t you? Then let’s work seriously, shall we?’ The whole class laughed and answered loudly: ‘Yes, Sir!’\"\n\nQUESTIONS :\n1. Explain why Mr Diop used: (a) \"did they?\" after \"Nobody forgot...\" ; (b) \"wouldn’t you?\" after \"You’d all like...\".\n2. True or False? Justify: \"Mr Diop’s students were bored during the introduction of the lesson.\"\n3. Writing (60–80 words): Write a short dialogue between two friends preparing for the BFEM exam. Include at least FOUR different question tags (for example: a normal tag, \"aren’t I?\", \"shall we?\", \"will you?\", or a tag with \"never/everybody\").",
+      "corrige_etapes": [
+        "1. (a) \"Nobody\" a un sens négatif (donc tag affirmatif \"did\") et désigne des personnes indéfinies (pronom \"they\"). (b) Dans \"You’d all like\", la contraction \"’d\" devant \"like\" signifie \"would\", donc le tag négatif est \"wouldn’t you?\".",
+        "2. FALSE. Justification : \"The whole class laughed and answered loudly: ‘Yes, Sir!’\"",
+        "3. Exemple de dialogue niveau BFEM (76 mots) :\n\"Khadija : The BFEM exam is next month, isn’t it?\nModou : Yes! I am a little bit nervous, aren’t I?\nKhadija : Don’t panic, will you? You never miss a single class, do you?\nModou : No, I always revise at home. Everybody wants to succeed this year, don’t they?\nKhadija : Of course! Let’s review our English grammar notes together after school, shall we?\nModou : That’s a great idea! See you at 4 p.m.\"",
+        "Vérification : 5 question tags variés et exacts (isn’t it, aren’t I, will you, do you, don’t they, shall we)."
       ],
       "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "Quel est le question tag correct pour la phrase : 'You like thiéboudienne, ... ?'",
+      "question": "Complétez : \"She speaks Wolof and English, ____?\"",
       "options": [
-        "don't you?",
-        "do you?",
-        "aren't you?",
-        "is it?"
-      ],
-      "correctIndex": 0,
-      "explanation": "La phrase est au present simple, affirmative (You like), donc le tag doit etre a la forme negative avec l'auxiliaire do : don't you."
-    },
-    {
-      "question": "Quel est le question tag correct pour la phrase : 'I am late for class, ... ?'",
-      "options": [
-        "am I not?",
-        "amn't I?",
-        "aren't I?",
-        "don't I?"
-      ],
-      "correctIndex": 2,
-      "explanation": "C'est l'exception fondamentale pour 'I am' dont le question tag contracte et officiel est 'aren't I'."
-    },
-    {
-      "question": "Quel est le question tag pour une phrase commencant par 'Let's' ?",
-      "options": [
-        "will you?",
-        "shall we?",
-        "do we?",
-        "let us?"
+        "does she",
+        "doesn’t she",
+        "isn’t she",
+        "don’t she"
       ],
       "correctIndex": 1,
-      "explanation": "Les propositions en 'Let's' expriment une suggestion et prennent toujours le question tag 'shall we?'."
+      "explanation": "Present Simple affirmatif à la 3e personne du singulier -> \"doesn’t she?\"."
     },
     {
-      "question": "Quel est le tag approprie pour : 'Nobody called you yesterday, ... ?'",
+      "question": "Complétez : \"I am on the right list, ____?\"",
       "options": [
-        "did they?",
-        "didn't they?",
-        "did he?",
-        "wasn't it?"
-      ],
-      "correctIndex": 0,
-      "explanation": "'Nobody' est un sujet negatif, le tag est donc affirmatif ('did'), et le pronom correspondant aux sujets indefinis est 'they'."
-    },
-    {
-      "question": "Dans la phrase 'She's tall and clever', que represente 's et quel est le tag ?",
-      "options": [
-        "has / hasn't she?",
-        "is / isn't she?",
-        "was / wasn't she?",
-        "did / didn't she?"
-      ],
-      "correctIndex": 1,
-      "explanation": "Ici 's est suivi d'un adjectif (tall), il s'agit donc du verbe be au present ('is'), d'ou le tag 'isn't she?'."
-    },
-    {
-      "question": "Quel est le question tag pour l'ordre imperatif : 'Close the window, ... ?'",
-      "options": [
-        "do you?",
-        "don't you?",
-        "will you?",
-        "shall we?"
+        "am not I",
+        "amn’t I",
+        "aren’t I",
+        "isn’t I"
       ],
       "correctIndex": 2,
-      "explanation": "Les phrases a l'imperatif prennent generalement 'will you?' ou 'won't you?' dans le question tag."
+      "explanation": "Exception obligatoire : \"I am\" affirmatif -> \"aren’t I?\"."
+    },
+    {
+      "question": "Complétez : \"Let’s take a short break, ____?\"",
+      "options": [
+        "will we",
+        "shall we",
+        "do we",
+        "don’t we"
+      ],
+      "correctIndex": 1,
+      "explanation": "Après \"Let’s\", le question tag est toujours \"shall we?\"."
+    },
+    {
+      "question": "Complétez : \"Close the door quietly, ____?\"",
+      "options": [
+        "do you",
+        "shall you",
+        "will you",
+        "aren’t you"
+      ],
+      "correctIndex": 2,
+      "explanation": "Après un impératif, on utilise \"will you?\"."
+    },
+    {
+      "question": "Complétez : \"Nobody answered the phone, ____?\"",
+      "options": [
+        "didn’t they",
+        "did they",
+        "did he",
+        "didn’t he"
+      ],
+      "correctIndex": 1,
+      "explanation": "\"Nobody\" est négatif (-> tag affirmatif \"did\") et se reprend par \"they\" -> \"did they?\"."
+    },
+    {
+      "question": "Complétez : \"He never drinks coffee at night, ____?\"",
+      "options": [
+        "doesn’t he",
+        "does he",
+        "did he",
+        "isn’t he"
+      ],
+      "correctIndex": 1,
+      "explanation": "\"Never\" rend la phrase négative -> tag affirmatif au Present Simple : \"does he?\"."
+    },
+    {
+      "question": "Complétez : \"Everyone in 3ème wants to pass, ____?\"",
+      "options": [
+        "doesn’t he",
+        "don’t they",
+        "aren’t they",
+        "do they"
+      ],
+      "correctIndex": 1,
+      "explanation": "\"Everyone\" est affirmatif et se reprend par \"they\", avec l’auxiliaire pluriel \"don’t\" -> \"don’t they?\"."
+    },
+    {
+      "question": "Complétez : \"Fatou’s already done her homework, ____?\"",
+      "options": [
+        "isn’t she",
+        "hasn’t she",
+        "doesn’t she",
+        "wasn’t she"
+      ],
+      "correctIndex": 1,
+      "explanation": "’s + participe passé (\"done\") = \"has\" -> \"hasn’t she?\"."
+    },
+    {
+      "question": "Complétez : \"You’d better listen to the teacher, ____?\"",
+      "options": [
+        "wouldn’t you",
+        "hadn’t you",
+        "didn’t you",
+        "don’t you"
+      ],
+      "correctIndex": 1,
+      "explanation": "\"’d better\" = \"had better\" -> tag \"hadn’t you?\"."
+    },
+    {
+      "question": "Complétez : \"There wasn’t any chalk in the box, ____?\"",
+      "options": [
+        "was it",
+        "wasn’t there",
+        "was there",
+        "were there"
+      ],
+      "correctIndex": 2,
+      "explanation": "Phrase négative avec \"There wasn’t\" -> tag affirmatif \"was there?\"."
+    },
+    {
+      "question": "Complétez : \"Nothing can stop a motivated student, ____?\"",
+      "options": [
+        "can’t it",
+        "can it",
+        "can they",
+        "can’t they"
+      ],
+      "correctIndex": 1,
+      "explanation": "\"Nothing\" est négatif (-> tag affirmatif \"can\") et désigne une chose (-> \"it\") : \"can it?\"."
+    },
+    {
+      "question": "Complétez : \"They will arrive in Saint-Louis before noon, ____?\"",
+      "options": [
+        "willn’t they",
+        "won’t they",
+        "don’t they",
+        "wouldn’t they"
+      ],
+      "correctIndex": 1,
+      "explanation": "La contraction négative de \"will\" est \"won’t\" -> \"won’t they?\"."
     }
   ],
   "fiche_memo": [
-    "Regle de base : Phrase affirmative donne un tag negatif ; phrase negative donne un tag affirmatif.",
-    "Temps et auxiliaire : Utiliser l'auxiliaire exact de la phrase (do, be, have, modals).",
-    "Exception I am : 'I am ...' devient toujours 'aren't I?' au tag.",
-    "Suggestion : Les phrases en 'Let's ...' prennent systematiquement 'shall we?'.",
-    "Imperatif : Les ordres ou interdictions prennent 'will you?'.",
-    "Sujets indefinis : Nobody, someone, everyone deviennent le pronom 'they' dans le tag.",
-    "Negations cachees : Des mots comme never, seldom ou hardly entrainent un tag affirmatif."
+    "Polarité inversée : phrase affirmative -> tag négatif contracté ; phrase négative -> tag affirmatif.",
+    "Sans auxiliaire au Present Simple / Past Simple, on utilise do / does / did dans le tag (et toujours un pronom sujet).",
+    "Contractions irrégulières : will not -> won’t ; can not -> can’t.",
+    "Exceptions d’or : I am -> aren’t I? (mais I am not -> am I?) ; Let’s -> shall we? ; Impératif -> will you? ; There is -> isn’t there?.",
+    "Mots à négation cachée (never, seldom, rarely, hardly, nobody, nothing, few, little) -> tag AFFIRMATIF.",
+    "Sujets indéfinis : personnes (everybody, someone, nobody...) -> THEY ; choses (everything, something, nothing...) -> IT.",
+    "Décrypter ’s : ’s + adj/nom/V-ing = IS (isn’t) ; ’s + participe passé / got = HAS (hasn’t).",
+    "Décrypter ’d : ’d + BV / rather / like = WOULD (wouldn’t) ; ’d + participe passé / better = HAD (hadn’t)."
   ],
   "lexique": [
     {
       "terme": "Question tag",
-      "definition": "Courte question ajoutee a la fin d'une affirmation pour verifier une information ou obtenir l'adhesion de l'interlocuteur."
+      "definition": "Courte question ajoutée après une virgule en fin de phrase pour demander confirmation (« n’est-ce pas ? »)."
     },
     {
-      "terme": "Polarite",
-      "definition": "Caractere affirmatif ou negatif d'une phrase ou d'un element grammatical."
+      "terme": "Polarité inversée",
+      "definition": "Principe selon lequel une phrase affirmative prend un tag négatif et une phrase négative prend un tag affirmatif."
     },
     {
       "terme": "Auxiliaire",
-      "definition": "Verbe aide (be, do, have ou modal) utilise pour construire les temps, les formes negatives et interrogatives."
+      "definition": "Verbe outil (be, have, do, can, will, must...) repris obligatoirement dans le question tag."
     },
     {
-      "terme": "Sujet indefini",
-      "definition": "Pronom ou mot designant une personne ou une chose de maniere non precisee (somebody, nobody, everyone)."
+      "terme": "Contraction négative",
+      "definition": "Forme abrégée obligatoire dans un tag négatif (isn’t, doesn’t, didn’t, won’t, haven’t)."
     },
     {
-      "terme": "Imperatif",
-      "definition": "Mode grammatical utilise pour exprimer un ordre, un conseil ou une interdiction."
+      "terme": "Négation implicite",
+      "definition": "Sens négatif porté par un mot sans \"not\" (never, seldom, hardly, nobody, nothing), imposant un tag affirmatif."
     },
     {
-      "terme": "Contraction",
-      "definition": "FUSION de deux mots a l'aide d'une apostrophe, frequente avec les auxiliaires et la negation not."
+      "terme": "Sujet indéfini",
+      "definition": "Pronom comme everybody, nobody (repris par \"they\") ou everything, nothing (repris par \"it\")."
+    },
+    {
+      "terme": "Had better (’d better)",
+      "definition": "Expression de conseil fort (\"ferait mieux de\") dont le question tag se forme avec \"hadn’t\"."
+    },
+    {
+      "terme": "Would rather (’d rather)",
+      "definition": "Expression de préférence (\"préférerait\") dont le question tag se forme avec \"wouldn’t\"."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Exceptions",
+      "front": "Donne les question tags de : \"I am...\", \"Let’s...\", \"Open the door...\" et \"There is...\".",
+      "back": "I am -> aren’t I? | Let’s -> shall we? | Impératif -> will you? | There is -> isn’t there?"
+    },
+    {
+      "tag": "Négation cachée",
+      "front": "Pourquoi écrit-on \"He rarely misses class, does he?\" avec un tag affirmatif ?",
+      "back": "Parce que \"rarely\" (comme never, seldom, hardly, nobody, nothing) a un sens négatif : la polarité s’inverse donc en tag affirmatif."
+    },
+    {
+      "tag": "Sujets indéfinis",
+      "front": "Quel pronom utilise-t-on dans le tag pour \"Everybody / Nobody\" et pour \"Everything / Nothing\" ?",
+      "back": "Personnes (everybody, nobody...) -> THEY. Choses (everything, nothing...) -> IT."
+    },
+    {
+      "tag": "Contraction ’s",
+      "front": "Comment distinguer \"She’s working\" et \"She’s worked\" pour former le tag ?",
+      "back": "’s + V-ing = IS (\"isn’t she?\"). ’s + participe passé = HAS (\"hasn’t she?\")."
+    },
+    {
+      "tag": "Contraction ’d",
+      "front": "Quels sont les question tags de \"You’d rather stay\" et \"You’d better stay\" ?",
+      "back": "You’d rather (= would) -> wouldn’t you? | You’d better (= had) -> hadn’t you?"
+    },
+    {
+      "tag": "Have lexical",
+      "front": "Quel est le tag de \"They have lunch at school\" ?",
+      "back": "\"don’t they?\" (Ici \"have\" est un verbe ordinaire signifiant \"prendre un repas\", pas un auxiliaire.)"
     }
   ],
   "metadata_future": {
     "wolof_pret": false
-  },
-  "partie": "Grammaire anglaise",
-  "resume_court": "Etude approfondie des question tags en anglais : regles de polarite, concordance des auxiliaires, gestion des sujets indefinis, des mots a valeur negative et des exceptions majeures (I am, Let's, imperatif)."
+  }
 }

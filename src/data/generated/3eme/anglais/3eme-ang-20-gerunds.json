@@ -1,245 +1,467 @@
 {
   "id": "3eme-ang-20-gerunds",
   "niveau": "3eme",
-  "serie": "Tronc Commun",
+  "serie": "Collège — BFEM",
   "matiere": "anglais",
   "numero_chapitre": 20,
   "titre_chapitre": "Le gérondif (The Gerunds)",
   "duree_heures": 3,
+  "partie": "Partie 3 : Syntaxe et cohésion",
+  "resume_court": "Emploi complet du gérondif (V-ing) au niveau BFEM : fonction nominale (sujet et complément), règle absolue après toute préposition (y compris look forward to, be used to, object to), liste des verbes suivis du gérondif (enjoy, avoid, finish, stop, mind, suggest) et différences de sens entre gérondif et infinitif.",
   "objectifs_pedagogiques": [
-    "Employer le gérondif (V-ing) en position de sujet ou de complement nominal",
-    "Appliquer la règle absolue : toute préposition est suivie de V-ing",
-    "Distinguer les verbes suivis du gérondif des verbes suivis de to + BV"
+    "Utiliser le gérondif (V-ing) comme sujet au singulier ou comme complément d’objet dans une phrase anglaise",
+    "Appliquer la règle absolue : toute préposition est immédiatement suivie d’un verbe en -ing",
+    "Déjouer le piège de \"to\" prépositionnel dans \"look forward to\", \"be used to\", \"get used to\" et \"object to\"",
+    "Distinguer les verbes suivis du gérondif (enjoy, avoid, stop, mind, keep, suggest) des verbes suivis de to + BV (want, decide, hope, refuse)",
+    "Maîtriser le changement de sens entre V-ing et to + BV après stop, remember et forget pour réussir le BFEM"
   ],
   "prerequis": [
-    "Connaissance des categories grammaticales de base en anglais",
-    "Maitrise des verbes d'action au present simple et progressif",
-    "Notion de base sur l'infinitif avec et sans to"
+    "Formation orthographique des verbes en -ing (take -> taking, run -> running, study -> studying)",
+    "Connaissance des prépositions courantes (in, on, at, of, for, before, after, without, by, about)",
+    "Distinction entre base verbale (BV), infinitif avec to (to + BV) et forme en -ing (V-ing)"
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Complétez : \"I am looking forward to ____ my grandparents in Saint-Louis next week.\"",
+      "options": [
+        "visit",
+        "visiting",
+        "visited",
+        "to visit"
+      ],
+      "correctIndex": 1,
+      "explanation": "Dans \"look forward to\", \"to\" est une préposition : il est donc obligatoirement suivi du gérondif (\"visiting\")."
+    },
+    {
+      "question": "Complétez : \"Fatou enjoys ____ English songs after finishing her homework.\"",
+      "options": [
+        "listen to",
+        "to listen to",
+        "listening to",
+        "listened to"
+      ],
+      "correctIndex": 2,
+      "explanation": "Le verbe \"enjoy\" est toujours suivi du gérondif (V-ing) : \"enjoys listening to\"."
+    },
+    {
+      "question": "Complétez : \"Before ____ the classroom, turn off the lights.\"",
+      "options": [
+        "leave",
+        "to leave",
+        "leaving",
+        "left"
+      ],
+      "correctIndex": 2,
+      "explanation": "\"Before\" est une préposition : tout verbe qui la suit immédiatement prend la terminaison -ing (\"Before leaving\")."
+    }
   ],
   "sections": [
     {
       "titre": "1. Le gérondif : un verbe qui fonctionne comme un nom",
       "explication_complete": [
-        "En grammaire anglaise, le gerondif (the gerund) est forme a partir d'une base verbale a laquelle on ajoute la terminaison -ing (V-ing). Bien qu'il conserve une nature verbale dans la mesure ou il peut prendre un complement ou etre modifie par un adverbe, il possede la fonction syntaxique d'un nom (substantif). Il peut ainsi occuper toutes les positions qu'occuperait un nom ordinaire dans la phrase.",
-        "La premiere position fondamentale est celle de sujet du verbe principal. Dans ce cas, l'action exprimee par le verbe en -ing est envisagee comme un concept global ou une activite generale. Le verbe principal qui s'accorde avec ce sujet est systematiquement mis au singulier, peu importe la longueur du groupe du gerondif.",
-        "La seconde position majeure est celle de complement d'objet direct ou d'attribut du sujet. Apres certains verbes specifiques exprimant le gout, l'aversion ou l'evaluation d'une activite, le gerondif vient completer le sens de la phrase sans qu'il soit besoin d'introduire un infinitif."
+        "En anglais, le gérondif (the gerund) se forme en ajoutant la terminaison \"-ing\" à la base verbale (read -> reading, write -> writing, swim -> swimming). Même s’il provient d’un verbe, le gérondif fonctionne grammaticalement comme un NOM : il désigne une activité, une habitude ou un concept général.",
+        "La première grande fonction du gérondif est celle de SUJET en début de phrase. Là où le français utilise l’infinitif (« Lire des livres améliore le vocabulaire »), l’anglais emploie le gérondif : \"Reading books improves your vocabulary.\" Attention à l’accord : un gérondif sujet est toujours considéré comme singulier, même s’il est suivi d’un complément au pluriel ! On écrit donc \"Learning foreign languages IS (et non ARE) very useful in Senegal.\"",
+        "Pour former un gérondif négatif, on place simplement \"not\" juste devant la forme en -ing : \"Not revising regularly can lead to failure at the BFEM\" (Ne pas réviser régulièrement peut mener à l’échec).",
+        "Rappelez-vous les trois règles d’orthographe essentielles pour ajouter \"-ing\" : on supprime le \"-e\" final muet (\"write -> writing\", \"make -> making\"), on double la consonne finale d’un verbe court terminé par consonne-voyelle-consonne (\"run -> running\", \"stop -> stopping\", \"swim -> swimming\"), et on garde le \"-y\" (\"study -> studying\", \"play -> playing\")."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "Le gerondif en position de sujet",
-          "contenu": "Un verbe en -ing place au debut de la phrase sert de sujet nominal. Le verbe conjugue qui suit est toujours au singulier.",
-          "conclusion": "Exemple : Learning English is very important for your future career at Dakar Port."
+          "titre": "Le gérondif sujet = verbe au SINGULIER",
+          "contenu": "V-ing (+ complément) + Verbe au SINGULIER.\nExemples : \"Swimming in the ocean is fun.\" | \"Eating too many sweets is bad for your teeth.\"",
+          "conclusion": "Ne vous laissez pas tromper par un nom pluriel (\"sweets\", \"books\") placé juste avant le verbe : le vrai sujet est le gérondif !"
         },
         {
           "type": "EXEMPLE_RESOLU",
-          "titre": "Identification du gerondif sujet",
-          "contenu": "Analysez la phrase suivante : 'Traveling across Senegal during the rainy season requires robust vehicles.'",
-          "conclusion": "Le groupe 'Traveling across Senegal during the rainy season' est le sujet du verbe 'requires'. Le noyau de ce sujet est le gerondif 'Traveling'."
+          "titre": "Traduire un infinitif sujet français en anglais",
+          "contenu": "Français : \"Aider ses parents est un devoir.\"\nAnglais : \"Helping one’s parents is a duty.\"\nFrançais : \"Fumer détruit la santé.\"\nAnglais : \"Smoking destroys health.\"",
+          "conclusion": "Quand un verbe en début de phrase française est sujet, traduisez-le par V-ing en anglais."
         }
       ],
-      "formules": [
-        "V-ing + Verbe conjugue (au singulier) + Complement"
-      ]
+      "formules": []
     },
     {
-      "titre": "2. Apres toute préposition et certaines expressions",
+      "titre": "2. La règle absolue : Préposition + V-ing (et le piège de \"to\")",
       "explication_complete": [
-        "L'une des regles les plus absolues et les plus fecondes de la syntaxe anglaise concerne l'utilisation obligatoire du gerondif apres une preposition. Qu'il s'agisse de prepositions de lieu, de temps, de maniere ou de cause (such as in, on, at, about, without, before, after, by, for), le verbe qui les succede doit imperativement porter la terminaison -ing.",
-        "Cette regle s'applique egalement aux locutions prepositives et aux expressions idiomatiques comportant une preposition, y compris la particule to lorsqu'elle fonctionne veritablement comme une preposition (par exemple dans 'look forward to', 'be used to', 'object to').",
-        "Cette structure permet de traduire en anglais des tournures francaises variees telles que 'avant de partir', 'apres avoir mange' ou 'sans dire un mot', en respectant scrupuleusement la cohésion de la phrase anglaise."
+        "Voici l’une des règles les plus fiables de toute la grammaire anglaise, qui ne souffre aucune exception : tout verbe placé immédiatement après une PRÉPOSITION (in, on, at, of, for, about, from, by, without, before, after, instead of, in spite of) se met obligatoirement au gérondif (V-ing).",
+        "Cette règle permet d’exprimer des liens logiques très utiles dans les rédactions du BFEM : le moyen avec \"by + V-ing\" (\"You can improve your English by reading every day\"), l’absence avec \"without + V-ing\" (\"He left without saying goodbye\"), la succession avec \"before / after + V-ing\" (\"Wash your hands before eating\"), le remplacement avec \"instead of + V-ing\" (\"Revise your lessons instead of playing video games\"), et les adjectifs suivis d’une préposition (\"good at drawing\", \"interested in learning\", \"afraid of failing\", \"tired of waiting\", \"proud of succeeding\").",
+        "Le piège numéro un au BFEM concerne le mot \"to\". La plupart du temps, \"to\" introduit un infinitif (\"I want to pass\", \"She decided to study\"). Mais dans certaines expressions fixes, \"to\" est une véritable PRÉPOSITION et exige donc le gérondif (V-ing) !",
+        "Les quatre expressions avec \"to\" prépositionnel à connaître par cœur en 3ème sont : \"look forward to + V-ing\" (avoir hâte de), \"be used to + V-ing\" (avoir l’habitude de), \"get used to + V-ing\" (s’habituer à) et \"object to + V-ing\" (s’opposer à). Exemples : \"We look forward to seeing you in Dakar\", \"Aminata is used to waking up at 6 a.m.\" (ne pas confondre avec \"used to + BV\" qui exprime une habitude passée révolue : \"She used to live in Louga\")."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "La regle absolue de la preposition",
-          "contenu": "Preposition (before, after, without, in, on, for, etc.) + Verbe en -ing.",
-          "conclusion": "Il n'existe aucune exception : l'infinitif (to + BV) est strictement proscrit immediatement apres une preposition en anglais."
+          "titre": "Préposition + V-ing (zéro exception)",
+          "contenu": "after / before / without / by / instead of / good at / interested in / tired of / succeed in / apologize for + V-ing.\nEx : \"Thank you for helping me.\" | \"She succeeded in passing the exam.\"",
+          "conclusion": "Dès que vous voyez une préposition devant un blanc au BFEM, mettez le verbe en -ing."
         },
         {
           "type": "ATTENTION",
-          "titre": "Le cas particulier de la particule to",
-          "contenu": "Certaines expressions se terminent par 'to' considere comme une preposition et non comme la marque de l'infinitif. On y trouve notamment 'look forward to' et 'be used to'.",
-          "conclusion": "Exemple correct : I am looking forward to visiting Saint-Louis next weekend."
+          "titre": "Le piège de \"be used to + V-ing\" vs \"used to + BV\"",
+          "contenu": "1. \"I am used to walking to school.\" (BE + used to + V-ing = j’ai l’habitude de marcher).\n2. \"I used to walk to school.\" (used to + BV sans BE = avant, je marchais, mais plus maintenant).\n3. \"I look forward to hearing from you.\" (toujours V-ing après \"look forward to\").",
+          "conclusion": "Vérifiez toujours s’il y a \"be\" ou \"get\" devant \"used to\" !"
         }
       ],
-      "formules": [
-        "Preposition + V-ing + Complement"
-      ]
+      "formules": []
     },
     {
-      "titre": "3. Gérondif vs Infinitif (Stop, Remember, Forget)",
+      "titre": "3. Verbes et expressions suivis du gérondif vs suivis de l’infinitif",
       "explication_complete": [
-        "Le choix entre le gerondif (V-ing) et l'infinitif avec to (to + BV) depend souvent du verbe principal de la phrase. Des verbes comme 'enjoy', 'avoid', 'finish', 'mind' ou 'suggest' exigent systematiquement un gerondif. A l'inverse, des verbes comme 'want', 'decide', 'hope', 'refuse' ou 'promise' sont suivis de l'infinitif.",
-        "Cependant, une categorie particuliere de verbes permet d'utiliser les deux formes mais avec un changement radical de sens. Parmi ces verbes figurent 'stop', 'remember' et 'forget'.",
-        "Maîtriser ces nuances est indispensable pour reussir les epreuves d'anglais au BFEM, car elles permettent de mesurer la precision lexicale et syntaxique de l'eleve."
+        "En anglais, lorsqu’un verbe est immédiatement suivi d’un second verbe, le choix entre le gérondif (V-ing) et l’infinitif (to + BV) dépend entièrement du premier verbe. Au niveau 3ème, il faut connaître les deux grandes familles de verbes les plus testées au BFEM.",
+        "Famille 1 — Verbes TOUJOURS suivis du gérondif (V-ing) : \"enjoy\" (aimer/apprécier), \"avoid\" (éviter), \"finish\" (finir), \"mind\" (voir un inconvénient à), \"suggest\" (suggérer), \"keep / keep on\" (continuer), \"give up\" (abandonner), \"practise\" (s’entraîner à), \"miss\" (regretter l’absence de), \"deny\" (nier), \"imagine\" (imaginer) et \"admit\" (admettre). On y ajoute les expressions fixes : \"it’s worth + V-ing\" (ça vaut la peine de), \"it’s no use + V-ing\" (ça ne sert à rien de), \"can’t help + V-ing\" (ne pas pouvoir s’empêcher de) et \"feel like + V-ing\" (avoir envie de).",
+        "Famille 2 — Verbes suivis de l’infinitif (to + BV) : \"want\" (vouloir), \"decide\" (décider), \"hope\" (espérer), \"promise\" (promettre), \"refuse\" (refuser), \"agree\" (accepter), \"plan\" (prévoir), \"learn\" (apprendre), \"manage\" (réussir à), \"would like / would love\" (aimerait). Exemple : \"Moussa decided to revise early, while his brother avoided doing his homework.\"",
+        "Enfin, les verbes de goût généraux (\"like\", \"love\", \"hate\", \"prefer\") sont le plus souvent suivis de V-ing lorsqu’on parle d’une activité habituelle (\"I love playing football in Thiès\"), mais dès qu’ils sont précédés de \"would\" (\"would like\", \"would love\", \"would prefer\"), ils exigent obligatoirement \"to + BV\" (\"I would love to visit Gorée Island\")."
       ],
       "encadres": [
         {
           "type": "METHODE",
-          "titre": "Distinguer les verbes a double sens",
-          "contenu": "Stop + V-ing signifie cesser une action en cours. Stop + to + BV signifie s'arreter dans un but precis. Remember + V-ing renvoie a un souvenir du passe, tandis que remember + to + BV indique une action future qu'il ne faut pas oublier d'accomplir.",
-          "conclusion": "Toujours analyser le contexte chronologique de l'action pour choisir la bonne structure."
+          "titre": "Liste express BFEM : V-ing obligatoire",
+          "contenu": "Verbes : enjoy, avoid, finish, mind, suggest, keep, give up, practise, admit, deny.\nExpressions : look forward to, be used to, it’s worth, it’s no use, can’t help, feel like.",
+          "conclusion": "Exemple : \"Would you mind opening the window?\" / \"This book is worth reading.\""
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Opposer V-ing et to + BV en contexte",
+          "contenu": "1. Fatou enjoys reading (enjoy + V-ing), so she decided to join (decide + to BV) the school library.\n2. Avoid making (avoid + V-ing) careless mistakes if you hope to pass (hope + to BV) the BFEM.\n3. I like swimming (goût général), but today I would like to rest (would like + to BV).",
+          "conclusion": "Regardez toujours le verbe qui précède immédiatement le blanc."
         }
       ],
-      "formules": [
-        "Verb (enjoy/avoid) + V-ing",
-        "Verb (want/decide) + to + BV"
-      ]
+      "formules": []
+    },
+    {
+      "titre": "4. Changement de sens : Stop, Remember et Forget (+ V-ing vs + to BV)",
+      "explication_complete": [
+        "Trois verbes très courants — \"stop\", \"remember\" et \"forget\" — peuvent être suivis soit du gérondif (V-ing), soit de l’infinitif (to + BV), mais le sens de la phrase change complètement ! Comprendre cette nuance est un vrai atout pour les exercices d’approfondissement et de compréhension au BFEM.",
+        "Avec \"STOP\" : \"stop + V-ing\" signifie arrêter définitivement ou interrompre une activité que l’on était en train de faire (\"He stopped smoking two years ago\" = Il a arrêté de fumer ; \"Stop talking!\" = Arrêtez de parler !). En revanche, \"stop + to BV\" signifie s’arrêter de marcher ou de travailler DANS LE BUT DE faire autre chose (\"On his way to school, Ousmane stopped to buy a pen\" = Il s’est arrêté pour acheter un stylo).",
+        "Avec \"REMEMBER\" : \"remember + V-ing\" renvoie à un souvenir du PASSÉ (se souvenir d’avoir fait quelque chose : \"I remember visiting Saint-Louis when I was ten\" = Je me souviens d’avoir visité Saint-Louis). Au contraire, \"remember + to BV\" renvoie à une obligation à venir (penser à faire quelque chose, ne pas oublier : \"Remember to bring your ID card tomorrow\" = Pense à apporter ta carte demain).",
+        "La même logique temporelle s’applique à \"FORGET\" : \"forget + to BV\" signifie oublier de faire une tâche prévue (\"I forgot to lock the door\" = J’ai oublié de fermer la porte à clé), tandis que \"forget + V-ing\" (souvent à la forme négative) signifie oublier un souvenir passé (\"I will never forget meeting the headmaster\" = Je n’oublierai jamais avoir rencontré le principal)."
+      ],
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "Clé de compréhension : Stop / Remember / Forget",
+          "contenu": "STOP + V-ing = cesser une action (\"Stop making noise\").\nSTOP + to BV = s’arrêter POUR faire autre chose (\"Stop to drink water\").\nREMEMBER / FORGET + V-ing = souvenir du PASSÉ.\nREMEMBER / FORGET + to BV = tâche / devoir à faire.",
+          "conclusion": "Demandez-vous : s’agit-il d’arrêter une activité / d’un souvenir passé (V-ing), ou d’un but / d’une tâche à accomplir (to + BV) ?"
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Ne pas confondre les deux phrases au BFEM",
+          "contenu": "Phrase A : \"Moussa stopped talking to Aminata.\" (Moussa a cessé de parler à Aminata — ils sont peut-être fâchés.)\nPhrase B : \"Moussa stopped to talk to Aminata.\" (Moussa s’est arrêté en chemin pour parler à Aminata.)",
+          "conclusion": "Un seul mot (\"talking\" vs \"to talk\") inverse totalement le sens de la situation !"
+        }
+      ],
+      "formules": []
     }
   ],
   "exercices": [
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Le gerondif apres les prepositions",
-      "enonce": "Completez les phrases suivantes en mettant le verbe entre parentheses a la forme correcte (gerondif ou infinitif selon le cas exige par la preposition). 1. Fatou is afraid of (fail) her BFEM examination. 2. Aminata thanked me for (help) her with her mathematics homework. 3. Before (leave) the house, Moussa checked his school bag.",
+      "titre": "Mettre les verbes au gérondif (sujet et après préposition)",
+      "enonce": "Mettez les verbes entre parenthèses à la forme correcte (attention à l’orthographe du -ing et à l’accord du verbe) :\n1. ________ (read) English stories every evening helps you improve.\n2. Wash your hands thoroughly before ________ (eat) lunch.\n3. You can pass the BFEM by ________ (revise) regularly.\n4. Aminata is very good at ________ (solve) Maths equations.\n5. He left the classroom without ________ (turn) off the fan.\n6. ________ (swim) in the river during the rainy season is dangerous.",
       "corrige_etapes": [
-        "Identifier la presence d'une preposition dans chaque phrase (of, for, before).",
-        "Appliquer la regle absolue selon laquelle toute preposition est suivie d'un verbe en -ing.",
-        "Rediger les reponses : 1. failing, 2. helping, 3. leaving."
+        "1. Reading (gérondif sujet -> le verbe \"helps\" est bien au singulier).",
+        "2. eating (après la préposition \"before\").",
+        "3. revising (après \"by\" ; on supprime le -e final de \"revise\").",
+        "4. solving (après \"good at\" ; on supprime le -e final de \"solve\").",
+        "5. turning (après la préposition \"without\").",
+        "6. Swimming (gérondif sujet ; on double le \"m\" final de \"swim\")."
       ],
       "necessite_schema": false
     },
     {
       "numero": 2,
       "type": "Application",
-      "titre": "Sujet de la phrase et verbes d'appreciation",
-      "enonce": "Traduisez les idees suivantes en anglais en utilisant le gerondif approprie : 1. Voyager en bus a travers le Senegal est une experience merveilleuse. 2. Mon frere aime jouer au football sur le terrain de quartier le soir. 3. Eviter de gaspiller l'eau est un devoir citoyen.",
+      "titre": "Choisir entre gérondif (V-ing) et infinitif (to + BV)",
+      "enonce": "Mettez le verbe entre parenthèses au gérondif (V-ing) ou à l’infinitif (to + BV) :\n1. Fatou enjoys ________ (write) letters to her penfriend in Banjul.\n2. Moussa decided ________ (join) the school English Club.\n3. Would you mind ________ (close) the door? It is noisy outside.\n4. Avoid ________ (make) spelling mistakes in your essay.\n5. We hope ________ (get) good grades at the BFEM.\n6. I am looking forward to ________ (meet) my new classmates.",
       "corrige_etapes": [
-        "Repérer le sujet de la phrase 1 ('Voyager en bus...') et le traduire par un gerondif en position initiale : 'Traveling by bus across Senegal is a wonderful experience.'",
-        "Traiter la phrase 2 avec le verbe 'enjoy' suivi d'un gerondif : 'My brother enjoys playing football on the neighborhood pitch in the evening.'",
-        "Traiter la phrase 3 avec le gerondif sujet : 'Avoiding wasting water is a civic duty.'"
+        "1. writing (\"enjoy\" + V-ing ; suppression du -e final).",
+        "2. to join (\"decide\" + to + BV).",
+        "3. closing (\"mind\" + V-ing).",
+        "4. making (\"avoid\" + V-ing).",
+        "5. to get (\"hope\" + to + BV).",
+        "6. meeting (\"look forward to\" + V-ing car \"to\" est une préposition)."
       ],
       "necessite_schema": false
     },
     {
       "numero": 3,
       "type": "Approfondissement",
-      "titre": "Choix entre gerondif et infinitif avec to",
-      "enonce": "Choisissez la bonne forme entre parentheses pour completer ces phrases liees a la vie quotidienne a Thies : 1. I stopped (buying / to buy) some mangoes at the market on my way home. 2. Do you mind (closing / to close) the classroom window? The wind is blowing dust. 3. We decided (organize / to organize) a study group for the upcoming exams.",
+      "titre": "Maîtriser le piège de \"be used to\", \"used to\", \"stop\" et \"remember\"",
+      "enonce": "Choisissez la forme correcte (V-ing, to + BV ou BV) et justifiez brièvement votre choix :\n1. My grandmother is used to ________ (wake / waking) up at 5 a.m.\n2. When I was in primary school, I used to ________ (walk / walking) with my sister.\n3. Stop ________ (to shout / shouting)! The 3ème students are taking a test.\n4. On his way to Kaolack, the driver stopped ________ (to buy / buying) some fuel.\n5. Remember ________ (to bring / bringing) your ruler and pen tomorrow morning.\n6. I will never forget ________ (to visit / visiting) Gorée Island with my class.",
       "corrige_etapes": [
-        "Analyser la phrase 1 : il s'agit d'une interruption d'action pour realiser un autre but -> 'to buy'.",
-        "Analyser la phrase 2 : l'expression 'Do you mind' est toujours suivie d'un gerondif -> 'closing'.",
-        "Analyser la phrase 3 : le verbe 'decide' est systematiquement suivi de l'infinitif avec 'to' -> 'to organize'."
+        "1. waking (\"be used to\" = avoir l’habitude de -> préposition \"to\" + V-ing).",
+        "2. walk (\"used to\" sans \"be\" = habitude passée révolue -> base verbale).",
+        "3. shouting (\"stop + V-ing\" = cesser de crier).",
+        "4. to buy (\"stop + to BV\" = s’arrêter dans le but d’acheter du carburant).",
+        "5. to bring (\"remember + to BV\" = penser à faire une tâche future).",
+        "6. visiting (\"forget + V-ing\" = souvenir d’un événement passé)."
       ],
       "necessite_schema": false
     },
     {
       "numero": 4,
-      "type": "Sujet_Examen",
-      "titre": "Controle de grammaire type BFEM",
-      "enonce": "Reformulez ou completez le texte court suivant en respectant les regles du gerondif. Dans un marche a Kaolack, un jeune homme discute de ses projets : 'I look forward to (discover) new business opportunities. Instead of (spend) all my savings, I prefer (invest) in local agriculture.' Corrigez les erreurs et justifiez chaque choix.",
+      "type": "Approfondissement",
+      "titre": "Reformulation avec le gérondif",
+      "enonce": "Réécrivez les phrases suivantes en commençant par les mots proposés sans changer le sens :\n1. It is forbidden to use mobile phones during the exam.\n   -> Using ______________________________________________________.\n2. I really want to see my cousins in Ziguinchor next holiday.\n   -> I am looking forward ________________________________________.\n3. Instead of watching TV all evening, you should revise.\n   -> You should revise instead of ________________________________.\n4. He succeeded; he solved the difficult problem.\n   -> He succeeded in _____________________________________________.\n5. It is useless to complain about the heat.\n   -> It is no use ________________________________________________.\n6. She cannot help it: she laughs whenever Moussa tells a joke.\n   -> She can’t help ______________________________________________.",
       "corrige_etapes": [
-        "Identifier la structure 'look forward to' ou 'to' est une preposition -> 'discovering'.",
-        "Identifier la preposition 'instead of' -> 'spending'.",
-        "Identifier le verbe 'prefer' suivi d'une action generale -> 'investing' ou 'to invest' (les deux sont possibles pour 'prefer', mais 'investing' s'inscrit dans la continuite des gerondifs du texte)."
+        "1. Using mobile phones during the exam is forbidden. (Gérondif sujet + verbe au singulier \"is\".)",
+        "2. I am looking forward to seeing my cousins in Ziguinchor next holiday.",
+        "3. You should revise instead of watching TV all evening.",
+        "4. He succeeded in solving the difficult problem.",
+        "5. It is no use complaining about the heat.",
+        "6. She can’t help laughing whenever Moussa tells a joke."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "Type BFEM — Linguistic Competence (Gap-Filling)",
+      "enonce": "Put the verbs in brackets into the correct form (gerund V-ing, infinitive to + BV, or bare infinitive BV).\n\"Preparing for the BFEM requires good habits. First, (1. organize) ________ your study schedule is essential. Many pupils enjoy (2. revise) ________ in small groups because it helps them avoid (3. feel) ________ stressed. Before (4. start) ________ an exercise, remember (5. read) ________ the instructions carefully. At first, Ousmane was not used to (6. wake) ________ up early, but now he does not mind (7. study) ________ at dawn. He hopes (8. pass) ________ his exam with honours and looks forward to (9. enter) ________ high school next October. Do not stop (10. try) ________ until you reach your goal!\"",
+      "corrige_etapes": [
+        "1. Organizing (gérondif sujet en début de phrase).",
+        "2. revising (après \"enjoy\" -> V-ing).",
+        "3. feeling (après \"avoid\" -> V-ing).",
+        "4. starting (après la préposition \"before\" -> V-ing).",
+        "5. to read (\"remember + to BV\" = penser à lire les consignes avant de commencer).",
+        "6. waking (\"be used to\" -> V-ing).",
+        "7. studying (\"mind\" -> V-ing).",
+        "8. to pass (\"hope\" -> to + BV).",
+        "9. entering (\"look forward to\" -> V-ing).",
+        "10. trying (\"stop + V-ing\" = ne pas cesser d’essayer)."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Type BFEM — Reading Comprehension & Writing",
+      "enonce": "TEXT : \"Living in a clean neighbourhood is everyone’s responsibility. In Thiès, a group of 3ème students decided to stop complaining about plastic waste and take action. Instead of throwing rubbish in the street, they started collecting bottles and sensitizing families. Some neighbours were not used to sorting their waste, but after seeing the teenagers’ motivation, they agreed to help. Today, the pupils are proud of keeping their district clean and look forward to planting fifty trees before the rainy season.\"\n\nQUESTIONS :\n1. Pick out from the text: (a) one gerund used as a subject ; (b) two gerunds used after a preposition ; (c) one verb followed by \"to + infinitive\".\n2. How did the neighbours react after seeing the teenagers’ work?\n3. Writing (60–80 words): Write a short paragraph explaining what you do to prepare well for the BFEM exam. Use at least FOUR gerunds (as subject, after prepositions like before/by/instead of, or after verbs like enjoy/avoid/look forward to).",
+      "corrige_etapes": [
+        "1. (a) Subject : \"Living\" (\"Living in a clean neighbourhood is...\"). (b) After a preposition : \"throwing\" (instead of), \"sorting\" (be used to), \"seeing\" (after), \"keeping\" (proud of), \"planting\" (look forward to) — 2 au choix. (c) Verb + to-infinitive : \"decided to stop\" ou \"agreed to help\".",
+        "2. After seeing the teenagers’ motivation, the neighbours agreed to help them.",
+        "3. Exemple de production écrite niveau BFEM (76 mots) : \"Preparing for the BFEM exam is my main priority this year. Every afternoon, instead of wasting time on my phone, I revise my lessons with my friends in Dakar. I really enjoy practising English grammar and solving Maths exercises together. We avoid leaving our homework for the last minute. By working seriously every day, we feel more confident. I am really looking forward to passing the BFEM and making my parents proud!\"",
+        "Vérification : 6 gérondifs bien employés (Preparing, wasting, practising, solving, leaving, working, passing)."
       ],
       "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "Quelle est la regle fondamentale concernant une preposition en anglais ?",
+      "question": "Complétez : \"____ too fast on wet roads is very dangerous.\"",
       "options": [
-        "Elle est suivie d'un verbe a l'infinitif sans to",
-        "Elle est suivie d'un verbe en -ing (gerondif)",
-        "Elle est suivie d'un verbe au participe passe",
-        "Elle n'est jamais suivie d'un verbe"
+        "Drive",
+        "Driving",
+        "Driven",
+        "To driving"
       ],
       "correctIndex": 1,
-      "explanation": "Toute preposition en anglais (before, after, without, in, etc.) est systematiquement suivie d'un verbe en -ing."
+      "explanation": "En position de sujet, on emploie le gérondif : \"Driving\"."
     },
     {
-      "question": "Quel verbe parmi les suivants est suivi d'un gerondif ?",
+      "question": "Complétez : \"Learning English and Maths ____ important for the BFEM.\"",
       "options": [
-        "want",
-        "decide",
-        "enjoy",
-        "hope"
-      ],
-      "correctIndex": 2,
-      "explanation": "Le verbe 'enjoy' exprime le plaisir et s'associe directement a un gerondif (ex: enjoying reading)."
-    },
-    {
-      "question": "Traduisez : 'Il a reussi son examen sans travailler dur.'",
-      "options": [
-        "He passed his exam without work hard.",
-        "He passed his exam without to work hard.",
-        "He passed his exam without working hard.",
-        "He passed his exam without worked hard."
-      ],
-      "correctIndex": 2,
-      "explanation": "La preposition 'without' doit etre suivie du gerondif 'working'."
-    },
-    {
-      "question": "Que signifie la phrase 'I stopped smoking' ?",
-      "options": [
-        "Je me suis arrete pour fumer.",
-        "J'ai arrete de fumer definitivement.",
-        "Je ne peux plus fumer.",
-        "Je refuse de fumer."
+        "are",
+        "is",
+        "were",
+        "be"
       ],
       "correctIndex": 1,
-      "explanation": "Stop + V-ing signifie cesser completement une activite."
+      "explanation": "Le sujet est le gérondif singulier \"Learning\" -> verbe au singulier : \"is\"."
     },
     {
-      "question": "Quelle forme est correcte apres l'expression 'I am looking forward to' ?",
+      "question": "Complétez : \"Thank you for ____ me with my English homework.\"",
       "options": [
-        "see you",
-        "to see you",
-        "seeing you",
-        "saw you"
+        "help",
+        "to help",
+        "helping",
+        "helped"
       ],
       "correctIndex": 2,
-      "explanation": "Dans l'expression 'look forward to', le mot 'to' est une preposition, d'ou l'utilisation de 'seeing'."
+      "explanation": "Après la préposition \"for\", le verbe est obligatoirement au gérondif : \"helping\"."
     },
     {
-      "question": "Quel est le statut grammatical du gerondif dans la phrase 'Reading books expands your mind' ?",
+      "question": "Complétez : \"Ibrahima is used to ____ long distances every day.\"",
       "options": [
-        "Un adjectif qualificatif",
-        "Un nom / un sujet",
-        "Un verbe conjugue au present",
-        "Un adverbe de temps"
+        "walk",
+        "walking",
+        "walked",
+        "to walk"
       ],
       "correctIndex": 1,
-      "explanation": "Le gerondif 'Reading' fonctionne ici comme un nom et occupe la fonction de sujet de la phrase."
+      "explanation": "\"Be used to\" (avoir l’habitude de) est suivi de V-ing : \"walking\"."
+    },
+    {
+      "question": "Complétez : \"We look forward to ____ good news from you soon.\"",
+      "options": [
+        "hear",
+        "to hear",
+        "hearing",
+        "heard"
+      ],
+      "correctIndex": 2,
+      "explanation": "\"Look forward to\" est toujours suivi du gérondif : \"hearing\"."
+    },
+    {
+      "question": "Complétez : \"She avoided ____ the teacher’s eyes because she hadn’t done her exercise.\"",
+      "options": [
+        "meet",
+        "to meet",
+        "meeting",
+        "met"
+      ],
+      "correctIndex": 2,
+      "explanation": "Le verbe \"avoid\" exige le gérondif : \"avoided meeting\"."
+    },
+    {
+      "question": "Complétez : \"Would you mind ____ the blackboard, please?\"",
+      "options": [
+        "clean",
+        "to clean",
+        "cleaning",
+        "cleaned"
+      ],
+      "correctIndex": 2,
+      "explanation": "Le verbe \"mind\" est toujours suivi du gérondif : \"cleaning\"."
+    },
+    {
+      "question": "Complétez : \"They decided ____ to Gorée Island on Saturday.\"",
+      "options": [
+        "going",
+        "to go",
+        "go",
+        "went"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le verbe \"decide\" est suivi de l’infinitif avec \"to\" : \"decided to go\"."
+    },
+    {
+      "question": "Quelle phrase signifie \"Il a arrêté de fumer\" ?",
+      "options": [
+        "He stopped to smoke.",
+        "He stopped smoking.",
+        "He stopped smoke.",
+        "He stops to smoke."
+      ],
+      "correctIndex": 1,
+      "explanation": "\"Stop + V-ing\" signifie cesser une activité (\"stopped smoking\")."
+    },
+    {
+      "question": "Complétez : \"Remember ____ your copybook before leaving the room.\"",
+      "options": [
+        "taking",
+        "to take",
+        "take",
+        "took"
+      ],
+      "correctIndex": 1,
+      "explanation": "Il s’agit de penser à accomplir une tâche future -> \"Remember to take\"."
+    },
+    {
+      "question": "Complétez : \"This novel by Mariama Bâ is really worth ____.\"",
+      "options": [
+        "read",
+        "to read",
+        "reading",
+        "reads"
+      ],
+      "correctIndex": 2,
+      "explanation": "L’expression \"be worth\" est toujours suivie du gérondif : \"worth reading\"."
+    },
+    {
+      "question": "Complétez : \"She left the house without ____ breakfast.\"",
+      "options": [
+        "eat",
+        "to eat",
+        "eating",
+        "ate"
+      ],
+      "correctIndex": 2,
+      "explanation": "Après la préposition \"without\", on emploie obligatoirement V-ing : \"eating\"."
     }
   ],
   "fiche_memo": [
-    "Le gerondif se forme en ajoutant -ing a la base verbale (V-ing).",
-    "En position de sujet, il entraine un accord du verbe au singulier.",
-    "Regle absolue : toute preposition est suivie de V-ing sans exception.",
-    "Les verbes d'appreciation (enjoy, avoid, finish) prennent un gerondif.",
-    "Les verbes d'intention (want, decide, hope) prennent l'infinitif (to + BV).",
-    "Stop + V-ing (cesser une action) differe de stop + to + BV (s'arreter pour faire autre chose).",
-    "L'expression 'look forward to' exige un gerondif car 'to' y est une preposition."
+    "Le gérondif (V-ing) fonctionne comme un nom : sujet de la phrase (\"Reading is useful\") ou complément.",
+    "Un gérondif sujet commande TOUJOURS un verbe au singulier (\"Learning languages IS important\").",
+    "Règle absolue : toute préposition (in, on, at, of, for, before, after, without, by, instead of) est suivie de V-ing.",
+    "Piège de \"to\" prépositionnel : look forward to + V-ing, be used to + V-ing, get used to + V-ing, object to + V-ing.",
+    "Ne pas confondre : \"be used to + V-ing\" (avoir l’habitude de) et \"used to + BV\" (habitude passée révolue).",
+    "Verbes suivis de V-ing : enjoy, avoid, finish, mind, suggest, keep, give up, practise, admit, deny (+ be worth, it’s no use, can’t help).",
+    "Verbes suivis de to + BV : want, decide, hope, promise, refuse, agree, plan, would like / would love.",
+    "Double sens : stop + V-ing (cesser) vs stop + to BV (s’arrêter pour) ; remember/forget + V-ing (souvenir passé) vs + to BV (tâche à faire)."
   ],
   "lexique": [
     {
-      "terme": "Gerund",
-      "definition": "Forme verbale en -ing qui fonctionne syntaxiquement comme un nom."
+      "terme": "Gerund (gérondif)",
+      "definition": "Forme verbale en -ing utilisée avec la valeur grammaticale d’un nom (sujet ou complément)."
     },
     {
-      "terme": "Preposition",
-      "definition": "Mot invariable qui introduit un complement et qui exige imperativement un gerondif en anglais."
+      "terme": "Preposition + V-ing",
+      "definition": "Règle absolue imposant le gérondif après toute préposition anglaise."
     },
     {
-      "terme": "Infinitive",
-      "definition": "Forme de base d'un verbe, souvent precedee de la particule 'to'."
+      "terme": "Look forward to + V-ing",
+      "definition": "Locution verbale signifiant \"avoir hâte de\", toujours suivie du gérondif."
     },
     {
-      "terme": "Subject",
-      "definition": "Element de la phrase qui accomplit l'action du verbe, pouvant etre un nom ou un gerondif."
+      "terme": "Be used to + V-ing",
+      "definition": "Avoir l’habitude de faire quelque chose (à distinguer de \"used to + BV\")."
     },
     {
-      "terme": "Base verb",
-      "definition": "Forme primitive d'un verbe sans aucune terminaison ni marque de conjugaison."
+      "terme": "Bare infinitive (BV)",
+      "definition": "Base verbale sans \"to\" (ex : go, read, speak)."
+    },
+    {
+      "terme": "To-infinitive (to + BV)",
+      "definition": "Infinitif complet avec \"to\" employé après des verbes comme want, decide, hope, refuse."
+    },
+    {
+      "terme": "Stop + V-ing",
+      "definition": "Cesser définitivement ou interrompre une action en cours."
+    },
+    {
+      "terme": "Stop + to BV",
+      "definition": "S’arrêter en chemin dans le but d’accomplir une autre action."
+    },
+    {
+      "terme": "Worth + V-ing",
+      "definition": "Expression signifiant \"valoir la peine de\", obligatoirement suivie du gérondif."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Règle absolue",
+      "front": "Quelle forme verbale emploie-t-on après une préposition (before, after, without, by, good at, proud of) ?",
+      "back": "TOUJOURS le gérondif (V-ing) : \"before leaving\", \"without speaking\", \"good at drawing\"."
+    },
+    {
+      "tag": "Piège de TO",
+      "front": "Cite 3 expressions contenant \"to\" qui sont pourtant suivies du gérondif (V-ing).",
+      "back": "look forward to + V-ing, be used to + V-ing, get used to + V-ing (et object to + V-ing)."
+    },
+    {
+      "tag": "Gérondif sujet",
+      "front": "Corrige : \"Eating fresh fruits and vegetables are good for health.\"",
+      "back": "\"Eating fresh fruits and vegetables IS good for health.\" (Le sujet est le gérondif singulier \"Eating\".)"
+    },
+    {
+      "tag": "Verbes clés",
+      "front": "Choisis V-ing ou to + BV après : enjoy, avoid, decide, mind, hope, finish.",
+      "back": "V-ing : enjoy, avoid, mind, finish. | to + BV : decide, hope."
+    },
+    {
+      "tag": "Double sens",
+      "front": "Quelle est la différence entre \"He stopped smoking\" et \"He stopped to smoke\" ?",
+      "back": "\"stopped smoking\" = il a arrêté de fumer. \"stopped to smoke\" = il s’est arrêté (en marchant/travaillant) pour fumer."
+    },
+    {
+      "tag": "Used to",
+      "front": "Quelle est la différence entre \"I used to live in Dakar\" et \"I am used to living in Dakar\" ?",
+      "back": "\"used to + BV\" = autrefois j’habitais à Dakar (fini). \"am used to + V-ing\" = j’ai l’habitude d’habiter à Dakar (actuel)."
     }
   ],
   "metadata_future": {
     "wolof_pret": false
-  },
-  "partie": "Programme officiel",
-  "resume_court": "Etude approfondie du gerondif (V-ing) en classe de troisieme : fonction nominale, regle absolue apres toute preposition, et distinction rigoureuse avec l'infinitif."
+  }
 }

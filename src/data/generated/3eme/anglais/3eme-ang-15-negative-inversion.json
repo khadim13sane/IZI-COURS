@@ -1,261 +1,451 @@
 {
   "id": "3eme-ang-15-negative-inversion",
   "niveau": "3eme",
-  "serie": "Tronc Commun",
+  "serie": "Collège — BFEM",
   "matiere": "anglais",
   "numero_chapitre": 15,
   "titre_chapitre": "L’inversion après un adverbe négatif (Fronting)",
   "duree_heures": 3,
+  "partie": "Partie 3 : Syntaxe et cohésion",
+  "resume_court": "Maîtrise complète de l'inversion sujet-auxiliaire après un adverbe négatif ou restrictif placé en tête de phrase (fronting) au niveau BFEM : Never, Rarely, Seldom, Little, Hardly...when, No sooner...than, Not only...but also, Only when/after et Not until.",
   "objectifs_pedagogiques": [
-    "Comprendre l’effet d’emphase du fronting avec un adverbe négatif ou restrictif",
-    "Appliquer la règle : Adverbe négatif + auxiliaire + sujet + verbe",
-    "Maîtriser les couples No sooner ... than et Hardly ... when, ainsi que Not only ... but also"
+    "Comprendre l'effet stylistique d'emphase produit par le déplacement d'un adverbe négatif ou restrictif en tête de phrase (fronting).",
+    "Appliquer rigoureusement la structure : Adverbe négatif + Auxiliaire + Sujet + Verbe principal (avec recours à do/does/did si nécessaire).",
+    "Maîtriser les couples de succession immédiate « Hardly / Scarcely ... when » et « No sooner ... than » au Past Perfect.",
+    "Construire correctement l'inversion avec « Not only ... but also » et les expressions de restriction différée (« Only when / Only after / Not until »).",
+    "Réussir les exercices de réécriture (Sentence Transformation) de l'épreuve d'anglais du BFEM sans erreur d'auxiliaire ni de temps."
   ],
   "prerequis": [
-    "Maîtrise de l'ordre des mots dans une phrase déclarative simple en anglais (Sujet + Verbe + Complément)",
-    "Connaissance des auxiliaires modaux et temporels (do, be, have, will, can, etc.)",
-    "Distinction entre adverbes de négation (never, seldom) et adverbes affirmatifs"
+    "Savoir former une phrase interrogative en anglais à tous les temps (présent simple, prétérit, Present Perfect, Past Perfect, modaux).",
+    "Maîtriser la formation du Past Perfect (had + participe passé) et des verbes irréguliers courants.",
+    "Distinguer une proposition subordonnée temporelle d'une proposition principale."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Quelle phrase applique correctement l’inversion après « Never » ?",
+      "options": [
+        "Never I have seen such a tall baobab tree.",
+        "Never have I seen such a tall baobab tree.",
+        "Never did I seen such a tall baobab tree.",
+        "Never I seen such a tall baobab tree."
+      ],
+      "correctIndex": 1,
+      "explanation": "Avec un temps composé (have seen), on inverse directement l’auxiliaire « have » et le sujet « I » : Never have I seen..."
+    },
+    {
+      "question": "Complétez : « No sooner had the bell rung ... the students rushed out. »",
+      "options": [
+        "when",
+        "then",
+        "than",
+        "that"
+      ],
+      "correctIndex": 2,
+      "explanation": "« No sooner » (comparatif) s’associe obligatoirement à la conjonction « than » (jamais « when » ni « then »)."
+    },
+    {
+      "question": "Transformez en commençant par « Rarely » : « Moussa arrives late at school. »",
+      "options": [
+        "Rarely Moussa arrives late at school.",
+        "Rarely does Moussa arrives late at school.",
+        "Rarely does Moussa arrive late at school.",
+        "Rarely arrives Moussa late at school."
+      ],
+      "correctIndex": 2,
+      "explanation": "Au présent simple sans auxiliaire, on introduit « does » devant le sujet et le verbe principal revient à la base verbale (« arrive »)."
+    }
   ],
   "sections": [
     {
-      "titre": "1. Principe de l’inversion négative",
+      "titre": "1. Principe du fronting : adverbes négatifs et restrictifs simples",
       "explication_complete": [
-        "En anglais standard, la structure canonique d'une phrase suit l'ordre Sujet-Verbe-Objet. Cependant, pour des raisons stylistiques, littéraires ou rhétoriques d'insistance, il est possible de déplacer un élément en tête de phrase. C'est le phénomène du fronting.",
-        "Lorsque cet élément placé en tête est un adverbe de sens négatif ou restrictif (tel que never, seldom, rarely, little, nowhere), la phrase subit une modification syntaxique majeure : l'inversion du sujet et de l'auxiliaire, simulant la structure d'une question sans le point d'interrogation.",
-        "Cette structure confère au discours une solennité et une force persuasive particulièrement recherchées à l'écrit comme à l'oral formel."
+        "Dans une phrase déclarative ordinaire en anglais, l'ordre canonique est Sujet + Verbe + Complément : « I have never visited the Djoudj Bird Sanctuary. » Cependant, pour donner de la force, de la solennité ou un fort effet d'emphase à son propos, on peut déplacer un adverbe négatif ou restrictif tout au début de la phrase. Ce procédé s'appelle le « fronting » (mise en tête). Dès que cet adverbe négatif ou restrictif est placé en première position, la grammaire anglaise impose une inversion entre l'auxiliaire et le sujet — exactement comme dans une question, mais avec un point final.",
+        "La formule fondamentale est invariable : ADVERBE NÉGATIF/RESTRICTIF + AUXILIAIRE + SUJET + VERBE PRINCIPAL. Les adverbes les plus fréquents au BFEM dans cette catégorie sont : Never (jamais), Rarely (rarement), Seldom (rarement), Hardly ever (presque jamais), Little (peu / loin de se douter) et Nowhere (nulle part). Si la phrase d'origine comporte déjà un auxiliaire (have, has, had, am/is/are, was/were, will, can, could, must, should), il suffit de le placer devant le sujet : « Never have we seen such heavy rains in Dakar. » / « Nowhere can you find a warmer welcome than in Senegal. »",
+        "En revanche, si le verbe de la phrase d'origine est un verbe lexical au présent simple ou au prétérit simple (sans auxiliaire apparent), on doit obligatoirement introduire l'auxiliaire DO, DOES (3e personne du singulier au présent) ou DID (prétérit), et ramener le verbe principal à sa BASE VERBALE (sans -s et sans -ed). Par exemple : « She seldom complains about her homework » devient « Seldom does she complain about her homework. » De même : « He knew little about the history of Saint-Louis » devient « Little did he know about the history of Saint-Louis. »",
+        "Attention au seul verbe lexical qui s'inverse tout seul sans do/does/did : le verbe BE au présent simple (am/is/are) et au prétérit (was/were). Ainsi : « He is rarely absent from class » devient « Rarely is he absent from class. » Enfin, n'oubliez pas que si l'adverbe négatif reste à sa place normale au milieu de la phrase, il n'y a aucune inversion (« She rarely misses a lesson »)."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "Structure de base de l'inversion négative",
-          "contenu": "Adverbe négatif/restrictif + Auxiliaire + Sujet + Verbe lexical. Si le verbe principal est au présent simple ou prétérit sans auxiliaire explicite, on utilise do/does ou did.",
-          "conclusion": "L'ordre sujet-verbe est inversé immédiatement après l'adverbe en tête de phrase."
-        },
-        {
-          "type": "EXEMPLE_RESOLU",
-          "titre": "Transformation d'une phrase simple",
-          "contenu": "Phrase normale : 'He rarely visits his family in Tambacounda.' Avec inversion : 'Rarely does he visit his family in Tambacounda.'",
-          "conclusion": "L'auxiliaire 'does' est introduit car le verbe est au présent simple (visits)."
+          "titre": "Formule universelle de l’inversion négative",
+          "contenu": "Adverbe négatif/restrictif (Never, Rarely, Seldom, Little, Nowhere, Hardly ever) + Auxiliaire (have/had/be/modal OU do/does/did) + Sujet + Verbe principal (à la base verbale après do/does/did).",
+          "conclusion": "Pensez à l'ordre d'une QUESTION juste après l'adverbe négatif, mais terminez par un point."
         },
         {
           "type": "ATTENTION",
-          "titre": "Piège fréquent sur le temps des verbes",
-          "contenu": "Ne pas oublier de ramoncer le verbe principal à sa base verbale lorsque l'auxiliaire 'do', 'does' ou 'did' est placé devant le sujet.",
-          "conclusion": "On écrit 'Rarely did he go' et non 'Rarely did he went'."
+          "titre": "Double piège : auxiliaire manquant et verbe non remis à la BV",
+          "contenu": "Erreur 1 : *Rarely goes he to the beach* -> FAUX (un verbe lexical ne s'inverse jamais seul). Correct : « Rarely does he go to the beach. » Erreur 2 : *Little did she knew* -> FAUX. Correct : « Little did she know. »",
+          "conclusion": "Après « does » ou « did », supprimez toujours le -s ou la marque du passé sur le verbe lexical."
         }
       ],
-      "formules": [
-        "Never + do/does/did + Sujet + Base verbale",
-        "Seldom / Rarely + Auxiliaire + Sujet + Verbe"
-      ]
+      "formules": []
     },
     {
-      "titre": "2. Hardly ... when et No sooner ... than",
+      "titre": "2. Succession immédiate : Hardly / Scarcely ... when et No sooner ... than",
       "explication_complete": [
-        "L'expression de la succession immédiate de deux événements passés se fait souvent à l'aide de structures complexes introduites par des adverbes restrictifs marquant l'instant précis.",
-        "Les couples 'Hardly ... when' et 'Scarcely ... when' signifient 'À peine ... que'. La clause principale contenant l'adverbe négatif exige obligatoirement une inversion du sujet et de l'auxiliaire au pluperfect (had + participe passé).",
-        "De même, la structure 'No sooner ... than' signifie 'Aussitôt que ... que' ou 'Plus tôt ... que'. Elle obéit à la même règle d'inversion au pluperfect dans la première partie, introduite par 'No sooner', suivie de la conjonction 'than' pour la seconde action."
+        "En anglais, deux structures corrélatives très élégantes permettent d'exprimer que deux événements passés se sont succédé presque instantanément (« À peine ... que »). Elles sont un incontournable des sujets de BFEM car elles testent simultanément le fronting, le Past Perfect et le choix exact de la conjonction.",
+        "La première paire est HARDLY ... WHEN (ou son synonyme plus littéraire SCARCELY ... WHEN). Lorsque « Hardly » est placé en tête de phrase, la première proposition — qui décrit l'action qui vient juste de s'achever — se met au Past Perfect inversé (had + sujet + participe passé), tandis que la seconde proposition — l'événement qui survient aussitôt après — est introduite par WHEN et se conjugue au prétérit simple. Exemple : « Hardly had the teacher entered the classroom when the students stood up. »",
+        "La seconde paire est NO SOONER ... THAN (« Pas plus tôt ... que / À peine ... que »). Elle obéit exactement au même schéma temporel (Past Perfect inversé dans la première proposition, prétérit simple dans la seconde), mais la conjonction obligatoire est THAN (car « sooner » est un comparatif !). Exemple : « No sooner had we arrived at the stadium than the referee blew the whistle. »",
+        "Les élèves confondent très souvent les deux conjonctions en écrivant *No sooner ... when* ou *Hardly ... than*, ou encore en confondant « than » (comparaison) avec « then » (ensuite). Retenez un moyen mnémotechnique infaillible : « sooner » finit en -er comme un comparatif -> il appelle donc « THAN » ; « hardly / scarcely » n'ont pas de marque comparative -> ils appellent « WHEN ». Notez enfin que dans un style un peu moins formel, on peut aussi rencontrer le prétérit avec did (No sooner did he leave than...), mais au BFEM, le Past Perfect (had + Sujet + PP) est la norme attendue."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "Emploi de Hardly et No sooner",
-          "contenu": "Hardly / Scarcely + Had + Sujet + Participe passé ... WHEN + Sujet + Prétérit. No sooner + Had + Sujet + Participe passé ... THAN + Sujet + Prétérit.",
-          "conclusion": "Respecter scrupuleusement l'association des conjonctions (when pour hardly, than pour no sooner)."
+          "titre": "Les deux couples de succession immédiate",
+          "contenu": "1) Hardly / Scarcely + had + Sujet + Participe Passé ... WHEN + Sujet + Prétérit simple. 2) No sooner + had + Sujet + Participe Passé ... THAN + Sujet + Prétérit simple.",
+          "conclusion": "Hardly / Scarcely -> WHEN | No sooner -> THAN (jamais « then »)."
         },
         {
           "type": "EXEMPLE_RESOLU",
-          "titre": "Illustration pratique au Sénégal",
-          "contenu": "Phrase avec No sooner : 'No sooner had the students entered the classroom than the bell rang.' (À peine les élèves étaient-ils entrés dans la classe que la cloche a sonné.)",
-          "conclusion": "Le premier événement (l'entrée) emploie had + participe passé avec inversion, le second (la sonnerie) est au prétérit simple."
+          "titre": "Transformer « As soon as » en « No sooner...than » et « Hardly...when »",
+          "contenu": "Phrase initiale : « As soon as the rain stopped, the children ran outside. » -> Avec No sooner : « No sooner had the rain stopped than the children ran outside. » -> Avec Hardly : « Hardly had the rain stopped when the children ran outside. »",
+          "conclusion": "La première action (chronologiquement) passe au Past Perfect inversé ; la seconde reste au prétérit simple."
         }
       ],
-      "formules": [
-        "Hardly had + Sujet + Participe passé ... when + Sujet + Prétérit",
-        "No sooner had + Sujet + Participe passé ... than + Sujet + Prétérit"
-      ]
+      "formules": []
     },
     {
-      "titre": "3. Only after / Only when / Not until",
+      "titre": "3. Cumul et restriction différée : Not only ... but also, Only when/after et Not until",
       "explication_complete": [
-        "Les locutions introduites par 'Only' (Only after, Only when, Only if) ainsi que 'Not until' limitent la validité d'une action à une condition temporelle ou circonstancielle précise.",
-        "Lorsque ces expressions sont placées en début de phrase (fronting), l'inversion ne se produit pas dans la clause introductive elle-même, mais dans la clause principale qui suit immédiatement.",
-        "Cette distinction est fondamentale pour les élèves de troisième se préparant au BFEM, car elle teste leur capacité à identifier quelle partie de la phrase subit l'inversion."
+        "L'expression corrélative NOT ONLY ... BUT ALSO (« non seulement ... mais aussi ») permet d'insister sur deux qualités ou deux actions cumulées. Lorsqu'on place « Not only » en début de phrase, l'inversion sujet-auxiliaire s'applique immédiatement dans la PREMIÈRE proposition (celle qui commence par Not only), tandis que la seconde proposition (introduite par but ... also) conserve l'ordre normal Sujet + Verbe. Exemple : « Not only did Fatou pass her BFEM with distinction, but she also won the English prize. » Avec le verbe « be » : « Not only is Dakar the capital of Senegal, but it is also a major cultural hub. »",
+        "Un second groupe très testé au BFEM rassemble les expressions de restriction temporelle ou conditionnelle placées en tête de phrase : ONLY AFTER (seulement après), ONLY WHEN (seulement quand), ONLY IF (seulement si), ONLY BY + V-ing (seulement en ...) et NOT UNTIL (pas avant que / ce n'est que lorsque). Toutes ces expressions partagent une règle d'or que les candidats doivent connaître sur le bout des doigts.",
+        "Avec Only when, Only after, Only if et Not until suivis d'une subordonnée, l'inversion NE SE FAIT JAMAIS dans la subordonnée introductive ! Elle est reportée dans la PROPOSITION PRINCIPALE qui suit. Observez attentivement : dans « Only when the bell rang did the candidates stop writing », la subordonnée « Only when the bell rang » garde l'ordre normal (sujet « the bell » + verbe « rang »), et c'est la principale « did the candidates stop writing » qui subit l'inversion.",
+        "Il en va exactement de même avec « Not until » et « Only by + V-ing » : « Not until he arrived in Ziguinchor did he realize how green Casamance is. » / « Only by working regularly can you succeed at the BFEM. » / « Not until yesterday did I hear the good news. » Identifier clairement où s'arrête le groupe introductif et où commence la proposition principale est donc la clé absolue de ces transformations."
       ],
       "encadres": [
         {
           "type": "METHODE",
-          "titre": "Comment appliquer l'inversion avec Only et Not until",
-          "contenu": "1. Identifier le groupe introductif (ex: Only when he arrived in Dakar). 2. Laisser ce groupe dans l'ordre normal. 3. Appliquer l'inversion (Auxiliaire + Sujet + Verbe) dans la proposition principale qui suit.",
-          "conclusion": "Ne jamais inverser le sujet à l'intérieur de la proposition en 'Only when'."
+          "titre": "Où placer l’inversion avec Only when / Only after / Not until ?",
+          "contenu": "Étape 1 : Placez tout le bloc introductif en tête SANS l'inverser (ex. : « Only after she read the question twice » ou « Not until the rain stopped »). Étape 2 : Juste après ce bloc, inversez la proposition PRINCIPALE (Auxiliaire + Sujet + Verbe) : « ... did she start writing. » / « ... did we leave the school. »",
+          "conclusion": "Inversion différée = bloc introductif normal + principale inversée (sans virgule obligatoire, ou avec une légère pause à l'oral)."
         },
         {
           "type": "EXEMPLE_RESOLU",
-          "titre": "Exemple d'application de Not until",
-          "contenu": "Phrase normale : 'He understood the lesson not until the teacher explained it twice.' Avec fronting : 'Not until the teacher explained it twice did he understand the lesson.'",
-          "conclusion": "La subordonnée reste standard, c'est la principale 'did he understand' qui subit l'inversion."
+          "titre": "Maîtriser « Not only ... but also » avec verbe lexical et avec « be »",
+          "contenu": "Phrase 1 : « Moussa plays football and he also plays basketball. » -> « Not only does Moussa play football, but he also plays basketball. » Phrase 2 : « This book is cheap and useful. » -> « Not only is this book cheap, but it is also useful. »",
+          "conclusion": "L'inversion porte uniquement sur la proposition introduite par « Not only » ; la partie « but ... also » reste à l'ordre normal."
         }
       ],
-      "formules": [
-        "Only when / Only after + Sujet + Verbe (ordre normal), + Auxiliaire + Sujet + Verbe (principale inversée)",
-        "Not until + [Élément temporel] + Auxiliaire + Sujet + Verbe principal"
-      ]
+      "formules": []
+    },
+    {
+      "titre": "4. Locutions négatives formelles et méthode complète de réécriture au BFEM",
+      "explication_complete": [
+        "Pour compléter votre maîtrise du fronting en classe de 3ème, il est utile de reconnaître quelques locutions prépositionnelles de sens fortement négatif qui déclenchent exactement la même inversion immédiate lorsqu'elles ouvrent la phrase : UNDER NO CIRCUMSTANCES (en aucune circonstance), ON NO ACCOUNT (sous aucun prétexte), AT NO TIME (à aucun moment) et IN NO WAY (en aucune manière). Elles s'emploient souvent avec des modaux comme must, should ou can pour formuler une règle stricte ou un avertissement solennel.",
+        "Exemples authentiques : « Under no circumstances must candidates open the exam booklet before the signal. » / « On no account should you leave your seat without permission. » / « At no time did the witness change his story. » Remarquez qu'une fois la locution négative placée en tête, on ne remet PAS « not » dans le reste de la phrase ! Écrire *Under no circumstances mustn't you cheat* créerait une double négation fautive : on écrit « Under no circumstances must you cheat. »",
+        "C'est une règle générale qui vaut pour tout le chapitre : l'adverbe en tête (Never, Rarely, Seldom, Little, Hardly, No sooner, Under no circumstances, Not until) porte déjà la négation ou la restriction. Il faut donc supprimer « not » ou « never » du verbe principal lors de la transformation. Par exemple, « You must never give up » devient « Never must you give up » ; « He didn't know anything about the surprise » devient « Little did he know about the surprise. »",
+        "Lors de l'épreuve du BFEM, l'exercice d'inversion négative se présente presque toujours sous forme de réécriture guidée (« Rewrite the sentence starting with the given words »). En appliquant une démarche méthodique en quatre étapes — (1) repérer si l'inversion est immédiate ou différée, (2) supprimer toute négation devenue redondante, (3) identifier ou introduire l'auxiliaire au bon temps, (4) remettre le verbe principal à sa forme correcte (BV après do/does/did ou modal, PP après have/had) — vous sécurisez intégralement ces points de grammaire."
+      ],
+      "encadres": [
+        {
+          "type": "ATTENTION",
+          "titre": "Interdiction de la double négation après fronting",
+          "contenu": "Phrase initiale : « You must not talk during the test under any circumstances. » -> En mettant « Under no circumstances » en tête, on supprime « not » : « Under no circumstances must you talk during the test. » (Jamais *mustn't you talk*).",
+          "conclusion": "Une seule marque de négation par proposition : l'expression en tête suffit."
+        },
+        {
+          "type": "METHODE",
+          "titre": "Check-list BFEM en 4 étapes pour toute inversion négative",
+          "contenu": "1) Inversion immédiate (Never, Rarely, Hardly, No sooner, Not only, Under no circumstances) ou différée dans la principale (Only when/after/if, Not until) ? 2) Auxiliaire déjà présent (have/had/be/modal) ou à créer (do/does/did) ? 3) Verbe principal remis à la BV après do/does/did ? 4) Bonne conjonction associée (Hardly...when / No sooner...than) et zéro double négation ?",
+          "conclusion": "Ces quatre contrôles garantissent 100 % de réussite en Sentence Transformation."
+        }
+      ],
+      "formules": []
     }
   ],
   "exercices": [
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Transformation d'adverbes simples",
-      "enonce": "Réécrivez les phrases suivantes en commençant par l'adverbe négatif suggéré entre parenthèses, en effectuant l'inversion requise. 1. Fatou plays football in the street very rarely. (Rarely) 2. The tourists knew nothing about the history of Gorée Island. (Little)",
+      "titre": "Inversion avec des adverbes négatifs simples",
+      "enonce": "Rewrite each sentence starting with the word in brackets:\n1. I have never tasted such delicious ceebu jën. (Never)\n2. Aminata rarely watches television on school days. (Rarely)\n3. Moussa knew little about the history of Gorée Island. (Little)\n4. Our English teacher is seldom late for class. (Seldom)",
       "corrige_etapes": [
-        "1. Identifier l'adverbe et le placer en tête : Rarely.",
-        "2. Analyser le verbe de la phrase 1 ('plays' = présent simple) : introduire l'auxiliaire 'does'.",
-        "3. Phrase 1 corrigée : 'Rarely does Fatou play football in the street.'",
-        "4. Analyser la phrase 2 ('knew' = prétérit) avec 'Little' : introduire l'auxiliaire 'did'.",
-        "5. Phrase 2 corrigée : 'Little did the tourists know about the history of Gorée Island.'"
+        "1. Auxiliaire « have » déjà présent -> Never have I tasted such delicious ceebu jën.",
+        "2. Présent simple (watches) -> introduire « does » + BV « watch » : Rarely does Aminata watch television on school days.",
+        "3. Prétérit simple (knew) -> introduire « did » + BV « know » : Little did Moussa know about the history of Gorée Island.",
+        "4. Verbe « be » s’inverse directement -> Seldom is our English teacher late for class."
       ],
       "necessite_schema": false
     },
     {
       "numero": 2,
       "type": "Application",
-      "titre": "Utilisation des couples Hardly et No sooner",
-      "enonce": "Complétez les phrases suivantes en utilisant les structures 'Hardly ... when' ou 'No sooner ... than' selon les indications. 1. The bus left the station. The passengers started to shout. (Utiliser No sooner). 2. The rain stopped. The farmers went back to their fields in the Sine Saloum. (Utiliser Hardly)",
+      "titre": "Hardly ... when et No sooner ... than",
+      "enonce": "Combine each pair of sentences using the prompt in brackets:\n1. The bus left the station in Thiès. It started to rain heavily. (No sooner ... than)\n2. The students opened their exam papers. The electricity went off. (Hardly ... when)\n3. Fatou finished her essay. The supervisor asked everyone to stop writing. (No sooner ... than)\n4. The goalkeeper caught the ball. The crowd began to cheer. (Hardly ... when)",
       "corrige_etapes": [
-        "1. Pour la phrase 1 avec No sooner : 'No sooner had the bus left the station than the passengers started to shout.'",
-        "2. Pour la phrase 2 avec Hardly : 'Hardly had the rain stopped when the farmers went back to their fields in the Sine Saloum.'"
+        "1. Past Perfect inversé + than + prétérit : No sooner had the bus left the station in Thiès than it started to rain heavily.",
+        "2. Past Perfect inversé + when + prétérit : Hardly had the students opened their exam papers when the electricity went off.",
+        "3. No sooner had Fatou finished her essay than the supervisor asked everyone to stop writing.",
+        "4. Hardly had the goalkeeper caught the ball when the crowd began to cheer."
       ],
       "necessite_schema": false
     },
     {
       "numero": 3,
       "type": "Approfondissement",
-      "titre": "Maniement de Not until et Only after",
-      "enonce": "Mettez en valeur la notion temporelle en plaçant les expressions en gras en début de phrase avec la structure appropriée. 1. The minister signed the contract **only after** he read all the clauses. 2. The young boy realized his mistake **not until** his mother scolded him.",
+      "titre": "Not only ... but also, Only when et Not until",
+      "enonce": "Rewrite each sentence beginning with the words given:\n1. Khady speaks French fluently and she also writes poems in English.\n-> Not only ................................................................\n2. Ousmane understood the grammar rule only after the teacher gave an example.\n-> Only after ..............................................................\n3. The pupils did not leave the yard until the headmaster spoke.\n-> Not until ...............................................................\n4. You can pass the BFEM only by revising regularly.\n-> Only by .................................................................",
       "corrige_etapes": [
-        "1. Placer 'Only after he read all the clauses' en tête sans inversion. Inverser la principale : 'Only after he read all the clauses did the minister sign the contract.'",
-        "2. Placer 'Not until his mother scolded him' en tête. Ici, l'inversion peut porter directement sur la principale : 'Not until his mother scolded him did the young boy realize his mistake.'"
+        "1. Inversion dans la 1re proposition (speaks -> does Khady speak) : Not only does Khady speak French fluently, but she also writes poems in English.",
+        "2. Subordonnée normale + principale inversée (understood -> did Ousmane understand) : Only after the teacher gave an example did Ousmane understand the grammar rule.",
+        "3. Supprimer « not » dans la principale et inverser (did the pupils leave) : Not until the headmaster spoke did the pupils leave the yard.",
+        "4. Bloc « Only by revising regularly » + inversion du modal « can » : Only by revising regularly can you pass the BFEM."
       ],
       "necessite_schema": false
     },
     {
       "numero": 4,
-      "type": "Sujet_Examen",
-      "titre": "Réécriture complète style BFEM",
-      "enonce": "Dans le cadre d'un contrôle de grammaire, réécrivez les phrases ci-dessous sans changer leur sens initial, en utilisant une inversion négative. 1. We have never seen such a beautiful view of the Atlantic Ocean from the Mamelles lighthouse. 2. She not only passed her BFEM exam with honours, but she also won a special prize.",
+      "type": "Approfondissement",
+      "titre": "Détecter et corriger les fautes d’inversion",
+      "enonce": "Each sentence below contains a mistake. Rewrite each sentence correctly:\n1. Never I will forget my years at the CEM.\n2. No sooner had the match started when our team scored a goal.\n3. Little did he realized that he had lost his pen.\n4. Only when did he arrive in Dakar he called his mother.\n5. Under no circumstances mustn’t candidates cheat.",
       "corrige_etapes": [
-        "1. Repérer l'adverbe 'never'. Le placer en tête : 'Never have we seen such a beautiful view of the Atlantic Ocean from the Mamelles lighthouse.'",
-        "2. Repérer la structure corrélative 'not only ... but also'. Placer 'Not only' en tête de la première proposition avec inversion : 'Not only did she pass her BFEM exam with honours, but she also won a special prize.'"
+        "1. Inverser « will » et « I » : Never will I forget my years at the CEM.",
+        "2. « No sooner » appelle « than » (pas « when ») : No sooner had the match started than our team scored a goal.",
+        "3. Base verbale après « did » (realize, sans -d) : Little did he realize that he had lost his pen.",
+        "4. Ne pas inverser la subordonnée en « Only when » ; inverser la principale : Only when he arrived in Dakar did he call his mother.",
+        "5. Supprimer la double négation (« must », pas « mustn’t ») : Under no circumstances must candidates cheat."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "Type BFEM — Linguistic Competence (Negative Inversion)",
+      "enonce": "Rewrite the following sentences without changing their original meaning (5 pts):\n1. We have never seen such a crowded stadium in Diamniadio.\n-> Never ...................................................................\n2. As soon as the teacher entered the room, silence fell.\n-> Hardly ..................................................................\n3. She not only won the spelling bee, but she also received a laptop.\n-> Not only ................................................................\n4. Students must not open their books during the test under any circumstances.\n-> Under no circumstances ..................................................\n5. Ibrahima did not realize his mistake until he checked his paper.\n-> Not until ...............................................................",
+      "corrige_etapes": [
+        "1. Never have we seen such a crowded stadium in Diamniadio.",
+        "2. Hardly had the teacher entered the room when silence fell.",
+        "3. Not only did she win the spelling bee, but she also received a laptop. (Prétérit « won » -> did she win).",
+        "4. Under no circumstances must students open their books during the test. (Suppression de « not » pour éviter la double négation).",
+        "5. Not until he checked his paper did Ibrahima realize his mistake. (Subordonnée normale + principale inversée sans « not »)."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Type BFEM — Reading & Writing (An unforgettable exam day)",
+      "enonce": "Read the short narrative and complete the tasks.\nText: « Last July was the most stressful day of my school life. Never had I felt so nervous before entering an examination room. No sooner had the supervisor distributed the English papers than I recognized all the grammar topics we had revised. Not only were the reading questions clear, but the writing topic was also very inspiring. Only when I handed in my paper did I finally breathe a sigh of relief. »\n\nReading:\n1. Why did the narrator feel relieved after reading the English paper?\n2. Pick out two sentences with negative inversion from the text and identify the auxiliary used in each.\n\nWriting (80–100 words): Tell the story of an unforgettable school event or competition (sport, cultural day, or mock exam). Include at least three sentences using negative inversion (choose from: Never, No sooner...than, Hardly...when, Not only...but also, Only when).",
+      "corrige_etapes": [
+        "Reading Q1 : Because he/she recognized all the grammar topics they had revised, the reading questions were clear, and the writing topic was inspiring.",
+        "Reading Q2 : Exemples acceptés : « Never had I felt... » (auxiliaire : had) ; « No sooner had the supervisor distributed... » (auxiliaire : had) ; « Not only were the reading questions... » (auxiliaire/verbe : were) ; « Only when I handed in my paper did I finally breathe... » (auxiliaire : did).",
+        "Writing — Proposition de corrigé modèle (~95 mots) : « Last month, our CEM organized an inter-class football tournament in Thiès. Never had our schoolyard been so full of enthusiastic supporters! No sooner had the referee blown the starting whistle than our captain scored the first goal. The match was intense from beginning to end. Not only did our team play with great discipline, but our goalkeeper also saved two difficult penalties. Only when the final whistle sounded did we realize that we had won the trophy. It was truly an unforgettable day for all the students in 3ème A. »",
+        "Vérification des consignes : 4 inversions variées et exactes (Never had..., No sooner had...than, Not only did..., Only when...did we realize), récit vivant et cohérent."
       ],
       "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "Quelle est la structure correcte après l'adverbe 'Rarely' en début de phrase ?",
+      "question": "Quelle est la structure générale de l’inversion après un adverbe négatif en tête ?",
       "options": [
-        "Rarely he goes to the market.",
-        "Rarely does he go to the market.",
-        "Rarely he does go to the market.",
-        "Rarely went he to the market."
+        "Adverbe + Sujet + Auxiliaire + Verbe",
+        "Adverbe + Auxiliaire + Sujet + Verbe",
+        "Adverbe + Verbe + Sujet + Auxiliaire",
+        "Sujet + Adverbe + Auxiliaire + Verbe"
       ],
       "correctIndex": 1,
-      "explanation": "L'inversion négative exige l'auxiliaire (does) avant le sujet (he) suivi de la base verbale (go)."
+      "explanation": "Le fronting négatif impose l’ordre interrogatif : Adverbe + Auxiliaire + Sujet + Verbe."
     },
     {
-      "question": "Quel mot de liaison complète correctement la structure : 'No sooner had they arrived ...' ?",
+      "question": "Transformez : « He rarely misses an English lesson. »",
+      "options": [
+        "Rarely he misses an English lesson.",
+        "Rarely misses he an English lesson.",
+        "Rarely does he miss an English lesson.",
+        "Rarely does he misses an English lesson."
+      ],
+      "correctIndex": 2,
+      "explanation": "Au présent simple, on introduit « does » et le verbe principal revient à la base verbale (« miss »)."
+    },
+    {
+      "question": "Quelle conjonction complète toujours « No sooner had we arrived ... » ?",
       "options": [
         "when",
         "than",
         "then",
+        "as"
+      ],
+      "correctIndex": 1,
+      "explanation": "« No sooner » (comparatif) est toujours suivi de « than »."
+    },
+    {
+      "question": "Quelle conjonction complète toujours « Hardly had the rain stopped ... » ?",
+      "options": [
+        "than",
+        "then",
+        "when",
         "that"
       ],
-      "correctIndex": 1,
-      "explanation": "La structure 'No sooner' est toujours suivie de la conjonction 'than'."
+      "correctIndex": 2,
+      "explanation": "« Hardly » et « Scarcely » s’associent obligatoirement à « when »."
     },
     {
-      "question": "Dans la phrase 'Hardly had the match started ...', quel temps emploie-t-on dans la seconde proposition introduite par 'when' ?",
+      "question": "Quel temps emploie-t-on dans la seconde proposition après « Hardly had he left when... » ?",
       "options": [
-        "Present simple",
-        "Present perfect",
-        "Preterit simple",
-        "Past continuous"
+        "Past Perfect",
+        "Present Simple",
+        "Prétérit simple",
+        "Present Perfect"
       ],
       "correctIndex": 2,
-      "explanation": "La seconde action qui interrompt ou suit immédiatement s'exprime au prétérit simple."
+      "explanation": "La première action est au Past Perfect inversé, la seconde au prétérit simple."
     },
     {
-      "question": "Transformez : 'He understands little about quantum physics.' avec inversion.",
+      "question": "Complétez : « Little ... that she had won the first prize! »",
       "options": [
-        "Little does he understand about quantum physics.",
-        "Little he understands about quantum physics.",
-        "Little understand he about quantum physics.",
-        "Little did he understands about quantum physics."
+        "she knew",
+        "did she knew",
+        "did she know",
+        "knew she"
       ],
-      "correctIndex": 0,
-      "explanation": "Le verbe 'understands' est au présent simple, l'auxiliaire 'does' est requis et le verbe revient à la base verbale."
+      "correctIndex": 2,
+      "explanation": "Au prétérit simple, on emploie « did + sujet + base verbale » (« did she know »)."
     },
     {
-      "question": "Où se fait l'inversion dans une phrase commençant par 'Only when' ?",
+      "question": "Où se place l’inversion dans une phrase commençant par « Only after » ?",
       "options": [
-        "Dans la proposition subordonnée introduite par Only when.",
+        "Dans la subordonnée introduite par Only after.",
         "Dans la proposition principale qui suit.",
-        "Dans les deux propositions simultanément.",
-        "Il n'y a jamais d'inversion avec Only when."
+        "Dans les deux propositions.",
+        "Il n’y a pas d’inversion."
       ],
       "correctIndex": 1,
-      "explanation": "La subordonnée avec 'Only when' garde l'ordre normal, l'inversion s'applique dans la proposition principale."
+      "explanation": "Avec « Only after / Only when / Not until », la subordonnée garde l’ordre normal et seule la principale est inversée."
     },
     {
-      "question": "Quelle phrase utilise correctement 'Not only' ?",
+      "question": "Choisissez la phrase correcte avec « Not only » :",
       "options": [
-        "Not only she is intelligent, but she is also hardworking.",
-        "Not only is she intelligent, but she is also hardworking.",
-        "She is not only intelligent, but also she is hardworking.",
-        "Not only does she is intelligent, but also hardworking."
+        "Not only she is smart, but she is also kind.",
+        "Not only is she smart, but she is also kind.",
+        "Not only does she is smart, but she is also kind.",
+        "Not only is she smart, but is she also kind."
       ],
       "correctIndex": 1,
-      "explanation": "Avec 'Not only' en tête, le verbe 'be' s'inverse directement avec le sujet sans auxiliaire 'do'."
+      "explanation": "« Be » s’inverse directement dans la première proposition (« is she »), et la seconde reste à l’ordre normal."
+    },
+    {
+      "question": "Complétez : « Under no circumstances ... open the exam booklet early. »",
+      "options": [
+        "you must",
+        "must you",
+        "mustn't you",
+        "do you must"
+      ],
+      "correctIndex": 1,
+      "explanation": "Inversion du modal « must » et suppression de « not » pour éviter une double négation."
+    },
+    {
+      "question": "Choisissez la phrase correcte avec « Not until » :",
+      "options": [
+        "Not until did he read the text he understood.",
+        "Not until he read the text he understood.",
+        "Not until he read the text did he understand.",
+        "Not until he read the text did he understood."
+      ],
+      "correctIndex": 2,
+      "explanation": "Subordonnée normale (« he read the text ») + principale inversée avec base verbale (« did he understand »)."
+    },
+    {
+      "question": "Complétez : « Nowhere in Senegal ... find a more historic island than Gorée. »",
+      "options": [
+        "you can",
+        "can you",
+        "do you can",
+        "you could"
+      ],
+      "correctIndex": 1,
+      "explanation": "Après « Nowhere » en tête, le modal « can » s’inverse directement avec le sujet « you »."
+    },
+    {
+      "question": "Dans quelle phrase n’y a-t-il PAS besoin d’inversion ?",
+      "options": [
+        "Never have I been to Casamance.",
+        "I have never been to Casamance.",
+        "Seldom does he complain.",
+        "Rarely is she absent."
+      ],
+      "correctIndex": 1,
+      "explanation": "Lorsque « never » reste à sa place normale au milieu de la phrase, il n’y a aucune inversion."
     }
   ],
   "fiche_memo": [
-    "L'inversion négative consiste à placer un adverbe de sens négatif ou restrictif en tête de phrase, suivi de l'auxiliaire et du sujet.",
-    "Formule générale : Adverbe négatif + Auxiliaire + Sujet + Verbe principal.",
-    "Hardly / Scarcely s'emploient avec le pluperfect (had + participe passé) et sont suivis de la conjonction WHEN.",
-    "No sooner s'emploie également avec le pluperfect et est suivi de la conjonction THAN.",
-    "Avec les expressions en 'Only' ou 'Not until', l'inversion se produit dans la proposition principale, jamais dans la subordonnée introductive.",
-    "Les verbes d'état comme 'to be' s'inversent directement sans l'aide des auxiliaires do, does ou did."
+    "Formule générale : Adverbe négatif/restrictif en tête + Auxiliaire + Sujet + Verbe principal.",
+    "Adverbes à inversion immédiate : Never, Rarely, Seldom, Hardly ever, Little, Nowhere.",
+    "Présent simple / prétérit sans auxiliaire : introduire do / does / did + Base Verbale (sauf « be » qui s’inverse seul).",
+    "Hardly / Scarcely + had + Sujet + PP ... WHEN + Sujet + Prétérit simple.",
+    "No sooner + had + Sujet + PP ... THAN + Sujet + Prétérit simple (jamais « when » ni « then »).",
+    "Not only + Auxiliaire + Sujet + Verbe, but + Sujet + also + Verbe (ordre normal dans la 2e partie).",
+    "Inversion différée : Only when / Only after / Only if / Not until + subordonnée normale + PRINCIPALE INVERSÉE.",
+    "Jamais de double négation : « Under no circumstances must you cheat » (et non *mustn’t you*)."
   ],
   "lexique": [
     {
       "terme": "Fronting",
-      "definition": "Procédé stylistique consistant à placer un élément en tête de phrase pour lui donner une emphase particulière."
+      "definition": "Déplacement d’un mot ou groupe de mots en début de phrase pour produire un effet d’emphase."
     },
     {
-      "terme": "Inversion",
-      "definition": "Modification de l'ordre syntaxique usuel où l'auxiliaire précède le sujet."
+      "terme": "Negative inversion",
+      "definition": "Inversion sujet-auxiliaire déclenchée par un adverbe négatif ou restrictif placé en tête de phrase."
     },
     {
-      "terme": "Adverbe restrictif",
-      "definition": "Mot qui limite la portée d'une action ou exprime une quasi-négation (seldom, rarely, little, only)."
+      "terme": "Restrictive adverb",
+      "definition": "Adverbe limitant fortement un fait (rarely, seldom, little, hardly, only)."
     },
     {
-      "terme": "Pluperfect",
-      "definition": "Temps du passé composé antérieur en anglais, formé de 'had' et du participe passé du verbe."
+      "terme": "Emphasis",
+      "definition": "Mise en relief stylistique d’une idée pour attirer l’attention du lecteur."
     },
     {
-      "terme": "Emphase",
-      "definition": "Mise en valeur d'un mot ou d'un groupe de mots pour attirer l'attention de l'interlocuteur ou du lecteur."
+      "terme": "Past Perfect (Pluperfect)",
+      "definition": "Temps formé de « had + participe passé », utilisé avec Hardly...when et No sooner...than."
     },
     {
-      "terme": "Base verbale",
-      "definition": "Forme nue du verbe sans aucune marque de conjugaison ou de temps."
+      "terme": "Delayed inversion",
+      "definition": "Inversion reportée dans la proposition principale après Only when, Only after ou Not until."
+    },
+    {
+      "terme": "Dummy auxiliary",
+      "definition": "Auxiliaire « do / does / did » introduit pour inverser un verbe lexical au présent simple ou au prétérit."
+    },
+    {
+      "terme": "Double negation",
+      "definition": "Faute consistant à garder « not » après une expression déjà négative en tête de phrase."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Formule clé",
+      "front": "Quel est l’ordre des mots après « Never », « Rarely » ou « Seldom » en tête de phrase ?",
+      "back": "Adverbe négatif + Auxiliaire (have/be/modal ou do/does/did) + Sujet + Verbe principal."
+    },
+    {
+      "tag": "Couple 1",
+      "front": "Quelle est la structure complète de « Hardly ... when » ?",
+      "back": "Hardly + had + Sujet + Participe Passé ... WHEN + Sujet + Prétérit simple."
+    },
+    {
+      "tag": "Couple 2",
+      "front": "Quelle est la structure complète de « No sooner ... than » ?",
+      "back": "No sooner + had + Sujet + Participe Passé ... THAN + Sujet + Prétérit simple."
+    },
+    {
+      "tag": "Not only",
+      "front": "Transformez avec « Not only » en tête : « He sings well and he also plays the guitar. »",
+      "back": "Not only does he sing well, but he also plays the guitar."
+    },
+    {
+      "tag": "Inversion différée",
+      "front": "Où se fait l’inversion après « Only when » ou « Not until » ?",
+      "back": "Dans la proposition PRINCIPALE qui suit, jamais dans la subordonnée introductive. Ex. : Only when he arrived did we start."
+    },
+    {
+      "tag": "Piège BFEM",
+      "front": "Corrigez : « Under no circumstances mustn’t you leave the room. »",
+      "back": "Under no circumstances must you leave the room. (Zéro double négation.)"
     }
   ],
   "metadata_future": {
     "wolof_pret": false
-  },
-  "partie": "Programme officiel",
-  "resume_court": "Etude approfondie de l'inversion négative (fronting) en anglais, couvrant les règles d'utilisation des adverbes négatifs, les structures complexes Hardly...when, No sooner...than, ainsi que l'emploi de Only et Not until."
+  }
 }

@@ -1,248 +1,459 @@
 {
   "id": "3eme-ang-18-no-matter",
   "niveau": "3eme",
-  "serie": "Tronc Commun",
+  "serie": "Collège — BFEM",
   "matiere": "anglais",
   "numero_chapitre": 18,
   "titre_chapitre": "La concession avec No matter",
   "duree_heures": 2,
+  "partie": "Partie 3 : Syntaxe et cohésion",
+  "resume_court": "Expression de la concession en anglais au niveau BFEM avec \"No matter + wh- word\" (what, who, where, when, how), équivalence exacte avec les mots en -ever (whatever, whoever, wherever, whenever, however), place obligatoire de l’adjectif ou de l’adverbe après \"No matter how / However\" et réécritures d’examen.",
   "objectifs_pedagogiques": [
-    "Construire des phrases concessives avec no matter + mot interrogatif",
-    "Passer de no matter + wh- à whatever, whoever, wherever, whenever, however",
-    "Respecter la place de l’adjectif après no matter how / however"
+    "Construire des propositions concessives avec No matter + what / who / where / when / which",
+    "Respecter la place obligatoire de l’adjectif ou de l’adverbe immédiatement après No matter how et However",
+    "Passer avec aisance de No matter + wh- à son équivalent en -ever (whatever, whoever, wherever, whenever, however)",
+    "Employer le temps correct dans la subordonnée concessive (présent simple pour une idée future, jamais will)",
+    "Réussir les exercices de transformation de phrases (Sentence Transformation) et de rédaction du BFEM"
   ],
   "prerequis": [
-    "Maitrise des mots interrogatifs en anglais (wh- words)",
-    "Connaissance des bases de la subordonnée de concession (though, although, even though)",
-    "Accord et place des adjectifs et adverbes"
+    "Maîtrise des mots interrogatifs anglais (what, who, where, when, which, how)",
+    "Connaissance des connecteurs de concession simples (although, though, even though, despite)",
+    "Distinction entre adjectif (hard, expensive, tired) et adverbe (hard, fast, carefully)"
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Complétez correctement : \"____ hard the exam is, Fatou will do her best.\"",
+      "options": [
+        "No matter what",
+        "No matter who",
+        "No matter how",
+        "No matter where"
+      ],
+      "correctIndex": 2,
+      "explanation": "Devant un adjectif ou un adverbe (\"hard\"), on emploie obligatoirement \"No matter how\" (= However)."
+    },
+    {
+      "question": "Quel mot en -ever remplace exactement \"No matter where\" ?",
+      "options": [
+        "Whenever",
+        "Whatever",
+        "Wherever",
+        "Whoever"
+      ],
+      "correctIndex": 2,
+      "explanation": "\"No matter where\" (où que / peu importe où) équivaut à \"Wherever\"."
+    },
+    {
+      "question": "Choisissez la phrase grammaticalement correcte :",
+      "options": [
+        "However the road is long, we will reach Kaolack.",
+        "However long is the road, we will reach Kaolack.",
+        "However long the road is, we will reach Kaolack.",
+        "No matter how the road is long, we will reach Kaolack."
+      ],
+      "correctIndex": 2,
+      "explanation": "L’adjectif (\"long\") se place immédiatement après \"However\" / \"No matter how\", suivi de l’ordre déclaratif Sujet + Verbe (\"the road is\")."
+    }
   ],
   "sections": [
     {
-      "titre": "1. Structure : No matter + Wh- word",
+      "titre": "1. Structure générale : No matter + mot en wh-",
       "explication_complete": [
-        "La proposition subordonnée concessive exprime une opposition, une restriction ou une concession par rapport à l'action de la proposition principale. En anglais, l'expression 'no matter' associée à un mot en wh- (who, what, where, when, why) permet de traduire l'idée de 'peu importe que', 'quel que soit', 'où que', etc.",
-        "La structure de base s'établit selon le schéma suivant : No matter + wh- word + sujet + verbe, suivi d'une virgule et de la proposition principale. Cette construction met en relief l'indifférence de la circonstance face au résultat exprimé dans la principale. Par exemple, dans un contexte sénégalais, on peut vouloir exprimer la détermination d'un élève de Dakar à réussir son BFEM malgré les difficultés de transport ou de métorage.",
-        "Il est fondamental de bien identifier le mot en wh- approprié selon le sens que l'on souhaite donner à la concession : 'what' pour une chose, 'who' pour une personne, 'where' pour un lieu, 'when' pour un moment, et 'how' pour la manière ou le degré."
+        "En anglais, une proposition concessive sert à montrer qu’un fait ou une décision reste valable malgré un obstacle, une difficulté ou une circonstance imprévue. Pour exprimer l’idée française de « peu importe ce que / qui / où / quand », on emploie la locution \"No matter\" suivie d’un mot interrogatif (wh- word) : what, who, where, when, which ou how.",
+        "La construction de base obéit à un ordre strict et régulier : \"No matter + wh- word + Sujet + Verbe, + Proposition principale\". Remarquez qu’il n’y a PAS d’inversion sujet-verbe : bien que la subordonnée commence par un mot interrogatif, il ne s’agit pas d’une question mais d’une affirmation concessive. On place une virgule à la fin de la subordonnée quand celle-ci ouvre la phrase.",
+        "Chaque mot en wh- correspond à une idée précise : \"No matter what\" porte sur une chose ou un événement (\"No matter what happens, we will revise together\"), \"No matter who\" porte sur une personne (\"No matter who knocks at the door, do not open\"), \"No matter where\" porte sur un lieu (\"No matter where you live in Senegal, you can succeed\") et \"No matter when\" porte sur le moment (\"No matter when you call me, I will help you\").",
+        "La subordonnée en \"No matter\" peut aussi se placer en seconde position, après la proposition principale. Dans ce cas, la virgule n’est généralement pas nécessaire : \"I will always respect my teachers, no matter where I go\" ou \"She never complains no matter what happens.\""
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "Structure générale de la concession avec No matter",
-          "contenu": "No matter + [wh- word] + sujet + verbe (au présent ou au prétérit), + proposition principale."
+          "titre": "Ordre des mots après No matter + wh-",
+          "contenu": "No matter + what / who / where / when + SUJET + VERBE, + Proposition principale.\nAucune inversion auxiliaire-sujet (on ne dit pas \"No matter where do you go\", mais \"No matter where you go\").",
+          "conclusion": "C’est une subordonnée déclarative, jamais une question directe."
         },
         {
           "type": "EXEMPLE_RESOLU",
-          "titre": "Illustration pratique",
-          "contenu": "No matter what happens, we will pass the BFEM exam in Thiès.",
-          "conclusion": "Traduction : Peu importe ce qui arrive, nous réussirons l'examen du BFEM à Thiès."
+          "titre": "Choisir le bon mot en wh- selon le contexte",
+          "contenu": "1. Chose : No matter what he says, I do not believe him. (Peu importe ce qu’il dit...)\n2. Personne : No matter who wins the match, we will celebrate. (Peu importe qui gagne...)\n3. Lieu : No matter where Aminata travels, she misses Dakar. (Où qu’Aminata voyage...)\n4. Temps : No matter when the bus arrives, we will wait. (Peu importe quand le bus arrive...)",
+          "conclusion": "Identifiez d’abord si la concession porte sur une chose, une personne, un lieu ou un moment."
         }
       ],
-      "formules": [
-        "No matter + who / what / where / when / how + S + V"
-      ]
+      "formules": []
     },
     {
-      "titre": "2. Le cas particulier de No matter how / However",
+      "titre": "2. Le cas incontournable : No matter how + Adjectif / Adverbe",
       "explication_complete": [
-        "Lorsque la concession porte sur une intensité, une quantité ou une qualité, on utilise l'expression 'no matter how'. Sa particularité grammaticale majeure réside dans le fait qu'elle est immédiatement suivie d'un adjectif ou d'un adverbe, avant le sujet et le verbe de la subordonnée.",
-        "Cette structure est extrêmement fréquente à l'écrit comme à l'oral pour exprimer l'idée de 'si ... que' ou 'aussi ... que'. Par exemple, si l'on souhaite exprimer le fait que peu importe le prix d'un billet de car de Dakar à Ziguinchor, le voyage aura lieu, on placera l'adjectif 'expensive' directement après 'how'.",
-        "L'adverbe 'however' est l'équivalent direct en un seul mot de 'no matter how'. Il obéit exactement à la même règle syntaxique : however + adjectif / adverbe + sujet + verbe."
+        "Parmi toutes les tournures avec \"No matter\", celle qui tombe le plus souvent au BFEM est \"No matter how\". Elle exprime le degré ou l’intensité et traduit les tournures françaises « si ... que », « aussi ... que » ou « quel que soit le degré de ... ».",
+        "Sa règle de construction comporte un point crucial qu’il faut absolument maîtriser : l’adjectif ou l’adverbe doit être extrait de sa position habituelle et placé IMMÉDIATEMENT après \"No matter how\", avant le sujet et le verbe. Ainsi, à partir de l’idée \"The exercise is very difficult\", on ne dit JAMAIS \"No matter how the exercise is difficult\", mais obligatoirement \"No matter how difficult the exercise is, I will solve it\".",
+        "La même règle s’applique avec un adverbe de manière ou de quantité (hard, fast, carefully, much, many). Par exemple : \"No matter how fast Moussa runs, he cannot catch the car rapide\" ; \"No matter how hard you work, you must also sleep well\" ; \"No matter how much money he has, he stays humble\".",
+        "Notez également que dans une phrase au présent à valeur de futur, on n’utilise PAS l’auxiliaire \"will\" dans la subordonnée introduite par \"No matter\". On met le présent simple dans la subordonnée et \"will\" (ou un modal) dans la proposition principale : \"No matter how late the train arrives (et non will arrive), my uncle will pick us up at the station.\""
       ],
       "encadres": [
         {
           "type": "ATTENTION",
-          "titre": "Place de l'adjectif",
-          "contenu": "L'adjectif ou l'adverbe se place TOUJOURS immédiatement après 'how', et non après le sujet."
+          "titre": "Piège n°1 du BFEM : la place de l’adjectif et de l’adverbe",
+          "contenu": "FAUX : No matter how the weather is hot, we play football.\nFAUX : No matter how hot is the weather, we play football.\nJUSTE : No matter how hot the weather is, we play football.",
+          "conclusion": "Retenez le bloc soudé : No matter how + ADJECTIF/ADVERBE + SUJET + VERBE."
         },
         {
           "type": "METHODE",
-          "titre": "Transformer une phrase avec No matter how",
-          "contenu": "1. Repérer l'adjectif ou l'adverbe dans la proposition d'origine. 2. Le placer directement après 'No matter how' ou 'However'. 3. Ajouter le sujet puis le verbe. 4. Introduire la principale après la virgule."
+          "titre": "Transformer \"Although / Even though...\" en \"No matter how...\"",
+          "contenu": "Phrase de départ : \"Although the sun is very hot, the farmers keep working.\"\n1. Supprimer \"Although\" et \"very\".\n2. Écrire \"No matter how\" + l’adjectif (\"hot\").\n3. Recopier Sujet + Verbe (\"the sun is\").\n4. Recopier la principale : \"No matter how hot the sun is, the farmers keep working.\"",
+          "conclusion": "Ne laissez jamais \"very\" ou \"so\" devant l’adjectif après \"No matter how\" !"
         }
       ],
-      "formules": [
-        "No matter how + adjective / adverb + subject + verb",
-        "However + adjective / adverb + subject + verb"
-      ]
+      "formules": []
     },
     {
-      "titre": "3. Équivalence avec Whatever / Whoever",
+      "titre": "3. Équivalence avec les mots en -ever (Whatever, Whoever, However...)",
       "explication_complete": [
-        "Les expressions composées avec un suffixe en -ever (whatever, whoever, wherever, whenever, whichever) constituent des équivalents parfaits et souvent plus élégants des tournures en 'no matter'.",
-        "Ainsi, 'whatever' remplace 'no matter what', 'whoever' remplace 'no matter who', 'wherever' remplace 'no matter where', et 'whenever' remplace 'no matter when'. Ces mots en -ever peuvent s'employer au début de la phrase suivis du sujet et du verbe, ou parfois même sans verbe explicite lorsqu'ils fonctionnent comme des pronoms autonomes.",
-        "Dans les épreuves du BFEM, l'utilisation correcte de ces synonymes démontre une excellente maîtrise de la nuance lexicale et syntaxique en anglais, évitant les répétitions dans un paragraphe argumenté."
+        "Chaque expression en \"No matter + wh-\" possède un équivalent direct en un seul mot terminé par le suffixe \"-ever\". Maîtriser cette correspondance est essentiel au BFEM, car les consignes de \"Sentence Transformation\" demandent très souvent de réécrire une phrase en remplaçant \"No matter + wh-\" par le mot en \"-ever\" correspondant, ou inversement.",
+        "Voici les cinq équivalences exactes à connaître par cœur : \"No matter what = Whatever\", \"No matter who = Whoever\", \"No matter where = Wherever\", \"No matter when = Whenever\" et \"No matter how = However\". Pour un choix limité entre plusieurs éléments, on emploie aussi \"No matter which = Whichever\".",
+        "La règle syntaxique reste strictement identique lors du passage à \"-ever\". En particulier, \"However\" utilisé dans un sens concessif (équivalent de \"No matter how\") doit lui aussi être immédiatement suivi de l’adjectif ou de l’adverbe, puis du sujet et du verbe : \"However tired she is, Aminata always does her homework.\" Ne confondez pas cet emploi concessif avec l’adverbe de liaison \"However,\" suivi d’une virgule qui signifie « Cependant ».",
+        "Attention aussi au cas de \"Whatever\" suivi d’un nom : \"Whatever problems you face, stay calm\" (= No matter what problems you face, stay calm). Ici, \"whatever\" joue le rôle de déterminant devant le nom \"problems\" (quels que soient les problèmes)."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "Tableau d'équivalence",
-          "contenu": "No matter what = Whatever\nNo matter who = Whoever\nNo matter where = Wherever\nNo matter when = Whenever\nNo matter how = However"
+          "titre": "Tableau des équivalences exactes",
+          "contenu": "No matter what = Whatever\nNo matter who = Whoever\nNo matter where = Wherever\nNo matter when = Whenever\nNo matter how (+ adj/adv) = However (+ adj/adv)\nNo matter which = Whichever",
+          "conclusion": "Le sens et l’ordre des mots qui suivent sont strictement les mêmes."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Deux emplois de \"However\" à ne pas confondre",
+          "contenu": "1. Concession (= No matter how) : \"However rich he is, he is not happy.\" (Aussi riche soit-il... — pas de virgule après \"However\", adjectif collé derrière).\n2. Connecteur d’opposition (= Cependant) : \"He is rich. However, he is not happy.\" (virgule juste après \"However\").",
+          "conclusion": "La ponctuation et la présence immédiate d’un adjectif permettent de les distinguer instantanément."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "4. Concordance des temps et nuances avec Although / Despite",
+      "explication_complete": [
+        "Dans les phrases concessives en \"No matter\" ou en \"-ever\", le choix du temps verbal dépend du moment de l’action principale. Pour une vérité générale ou une situation présente/future, on utilise le présent simple dans la subordonnée (même si la principale est au futur avec \"will\" ou à l’impératif) : \"Whatever happens tomorrow, stay confident.\"",
+        "Pour un fait situé dans le passé, on emploie le prétérit (Past Simple) dans la subordonnée, en accord avec la principale au passé : \"No matter how hard Ibrahima tried yesterday, he could not repair the old bicycle.\" Il est également possible d’employer le modal \"may\" (présent) ou \"might\" (passé) pour insister sur l’incertitude : \"Whatever you may say, I will not change my mind.\"",
+        "Au BFEM, les exercices de reformulation mettent souvent en relation trois façons d’exprimer la concession : \"Although / Even though + Sujet + Verbe\", \"Despite / In spite of + Nom ou V-ing\", et \"No matter how / However + Adjectif + Sujet + Verbe\". Savoir passer de l’une à l’autre garantit un sans-faute en Linguistic Competence.",
+        "Comparez ces trois formulations d’une même idée : \"Although the test was very difficult, Fatou passed it\" ; \"Despite the difficulty of the test, Fatou passed it\" ; \"No matter how difficult the test was, Fatou passed it\" (ou \"However difficult the test was, Fatou passed it\"). Chaque structure a sa propre grammaire, mais toutes expriment la victoire de l’action principale sur l’obstacle."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Pas de WILL dans la subordonnée en No matter",
+          "contenu": "FAUX : No matter what will happen, we will succeed.\nJUSTE : No matter what happens, we will succeed.\nPassé : No matter how hard they worked, they did not give up.",
+          "conclusion": "Comme après \"if\" et \"when\", on utilise le présent simple pour renvoyer au futur dans la subordonnée."
         },
         {
           "type": "EXEMPLE_RESOLU",
-          "titre": "Passage de No matter à Whatever",
-          "contenu": "Phrase 1 : No matter what you say, I will travel to Saint-Louis.\nPhrase 2 : Whatever you say, I will travel to Saint-Louis.",
-          "conclusion": "Les deux phrases sont rigoureusement synonymes et correctes."
+          "titre": "Passer d’une structure concessive à une autre",
+          "contenu": "Départ : Even though the ticket from Dakar to Ziguinchor is very expensive, Modou will travel.\nAvec No matter how : No matter how expensive the ticket from Dakar to Ziguinchor is, Modou will travel.\nAvec However : However expensive the ticket from Dakar to Ziguinchor is, Modou will travel.",
+          "conclusion": "Supprimez \"Even though\" et \"very\", puis placez \"expensive\" juste après \"how / However\"."
         }
       ],
-      "formules": [
-        "Whatever / Whoever / Wherever / Whenever + S + V"
-      ]
+      "formules": []
     }
   ],
   "exercices": [
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Associer No matter et les mots interrogatifs",
-      "enonce": "Complétez les phrases suivantes en utilisant le mot en wh- qui convient parmi : who, what, where, when.",
+      "titre": "Choisir le bon mot en wh- après No matter",
+      "enonce": "Complétez chaque phrase avec : what, who, where, when ou how.\n1. No matter ____ you go in Senegal, you will experience Teranga.\n2. No matter ____ difficult the English lesson is, our teacher explains it clearly.\n3. No matter ____ calls me tonight, tell them I am revising for the BFEM.\n4. No matter ____ happens, never lose hope.\n5. No matter ____ the bus arrives, we must wait patiently.\n6. No matter ____ fast he walks, he always arrives late.",
       "corrige_etapes": [
-        "1. Analyser le sens de la phrase pour déterminer si l'on parle d'une personne, d'une chose, d'un lieu ou d'un moment.",
-        "2. Ajouter 'No matter' devant le mot choisi.",
-        "3. Exemple corrigé : No matter where you go in Senegal, you will find Teranga."
+        "1. \"where\" (lieu : aller quelque part au Sénégal) -> No matter where you go...",
+        "2. \"how\" (suivi de l’adjectif \"difficult\") -> No matter how difficult...",
+        "3. \"who\" (personne qui appelle) -> No matter who calls me...",
+        "4. \"what\" (événement qui arrive) -> No matter what happens...",
+        "5. \"when\" (moment d’arrivée du bus) -> No matter when the bus arrives...",
+        "6. \"how\" (suivi de l’adverbe \"fast\") -> No matter how fast he walks..."
       ],
       "necessite_schema": false
     },
     {
       "numero": 2,
       "type": "Application",
-      "titre": "La place de l'adjectif avec No matter how",
-      "enonce": "Réécrivez la phrase suivante en utilisant la structure 'No matter how' : 'The problem is difficult, but the students of Kaolack solve it.'",
+      "titre": "Remplacer No matter + wh- par un mot en -ever",
+      "enonce": "Réécrivez chaque phrase en remplaçant \"No matter + wh-\" par l’équivalent exact en -ever.\n1. No matter what you do, do it with passion.\n2. No matter who wins the race, our school will be proud.\n3. No matter where Aminata lives, she calls her parents every Sunday.\n4. No matter how tired Moussa is, he helps his mother.\n5. No matter when you visit Saint-Louis, the city is charming.\n6. No matter which bus you take, it stops near the market.",
       "corrige_etapes": [
-        "1. Identifier l'adjectif dans la proposition initiale : 'difficult'.",
-        "2. Placer l'adjectif immédiatement après 'how'.",
-        "3. Ajouter le sujet 'the problem' et le verbe 'is'.",
-        "4. Rédiger la phrase finale : 'No matter how difficult the problem is, the students of Kaolack solve it.'"
+        "1. Whatever you do, do it with passion.",
+        "2. Whoever wins the race, our school will be proud.",
+        "3. Wherever Aminata lives, she calls her parents every Sunday.",
+        "4. However tired Moussa is, he helps his mother.",
+        "5. Whenever you visit Saint-Louis, the city is charming.",
+        "6. Whichever bus you take, it stops near the market."
       ],
       "necessite_schema": false
     },
     {
       "numero": 3,
       "type": "Approfondissement",
-      "titre": "Substitution par les mots en -ever",
-      "enonce": "Transformez les phrases ci-dessous en remplaçant la structure 'No matter + wh-' par le mot en '-ever' équivalent.\na) No matter what the teacher explains, Fatou understands quickly.\nb) No matter who calls me during my study hours at the cybercafé, I will not answer.",
+      "titre": "Transformer Although / Even though en No matter how / However",
+      "enonce": "Réécrivez chaque phrase en commençant par les mots indiqués entre parenthèses, sans changer le sens.\n1. Although the Maths problem is very complex, Ibrahima can solve it. (No matter how...)\n2. Even though the weather was very hot in Kaolack, the students finished the match. (However...)\n3. Although she runs very fast, she cannot beat Fatou. (No matter how...)\n4. Even though the books are very expensive, my father buys them for us. (However...)\n5. Although he speaks very softly, everybody listens to him. (No matter how...)\n6. Even though they tried very hard, they could not open the door. (However...)",
       "corrige_etapes": [
-        "a) Identifier 'No matter what' et le remplacer par 'Whatever'. Phrase : 'Whatever the teacher explains, Fatou understands quickly.'",
-        "b) Identifier 'No matter who' et le remplacer par 'Whoever'. Phrase : 'Whoever calls me during my study hours at the cybercafé, I will not answer.'"
+        "1. No matter how complex the Maths problem is, Ibrahima can solve it. (\"very\" est supprimé, \"complex\" va juste après \"how\".)",
+        "2. However hot the weather was in Kaolack, the students finished the match.",
+        "3. No matter how fast she runs, she cannot beat Fatou.",
+        "4. However expensive the books are, my father buys them for us.",
+        "5. No matter how softly he speaks, everybody listens to him.",
+        "6. However hard they tried, they could not open the door."
       ],
       "necessite_schema": false
     },
     {
       "numero": 4,
-      "type": "Sujet_Examen",
-      "titre": "Réécriture style BFEM",
-      "enonce": "Réécrivez la phrase suivante en commençant par le mot suggéré entre parenthèses sans modifier le sens global :\n'Even if the rain is heavy, the farmers in Ziguinchor go to the fields.' (Utiliser : No matter)",
+      "type": "Approfondissement",
+      "titre": "Corriger les erreurs fréquentes au BFEM",
+      "enonce": "Chaque phrase comporte une erreur de grammaire. Identifiez-la et réécrivez la phrase correctement.\n1. No matter how the exam is hard, we will pass it.\n2. Whatever will happen tomorrow, stay calm.\n3. However rich is he, he never helps his neighbours.\n4. No matter how very tired she was, she revised her lessons.\n5. No matter where do you go, take your umbrella.\n6. No matter what expensive the phone is, he wants to buy it.",
       "corrige_etapes": [
-        "1. Repérer l'expression de concession initiale ('Even if').",
-        "2. Transformer la proposition en utilisant 'No matter how' puisque l'on exprime l'intensité de la pluie avec l'adjectif 'heavy'.",
-        "3. Appliquer la règle de l'adjectif : 'No matter how heavy the rain is'.",
-        "4. Ajouter la proposition principale : 'the farmers in Ziguinchor go to the fields.'"
+        "1. L’adjectif \"hard\" doit suivre directement \"how\" -> No matter how hard the exam is, we will pass it.",
+        "2. Pas de \"will\" dans la subordonnée -> Whatever happens tomorrow, stay calm.",
+        "3. Pas d’inversion sujet-verbe -> However rich he is, he never helps his neighbours.",
+        "4. On supprime \"very\" après \"No matter how\" -> No matter how tired she was, she revised her lessons.",
+        "5. Pas d’auxiliaire interrogatif \"do\" -> No matter where you go, take your umbrella.",
+        "6. Devant un adjectif (\"expensive\"), on emploie \"how\", pas \"what\" -> No matter how expensive the phone is, he wants to buy it."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "Type BFEM — Linguistic Competence (Sentence Transformation)",
+      "enonce": "Rewrite the following sentences starting as indicated without changing their meaning.\n1. Although the journey from Dakar to Tambacounda is very long, many families travel for Tabaski.\n   -> No matter how ________________________________________________.\n2. No matter what difficulties young people meet, they must stay ambitious.\n   -> Whatever _____________________________________________________.\n3. Even though Ousmane worked very hard, he did not finish the exercise on time.\n   -> However ______________________________________________________.\n4. Whoever knocks at the gate, ask for their name first.\n   -> No matter ____________________________________________________.\n5. Complete with the right tense: No matter when the headmaster ________ (arrive), we will be ready.\n6. Choose the correct option: (No matter how / No matter what) busy my mother is, she checks my copybooks.",
+      "corrige_etapes": [
+        "1. No matter how long the journey from Dakar to Tambacounda is, many families travel for Tabaski.",
+        "2. Whatever difficulties young people meet, they must stay ambitious.",
+        "3. However hard Ousmane worked, he did not finish the exercise on time.",
+        "4. No matter who knocks at the gate, ask for their name first.",
+        "5. \"arrives\" (présent simple à valeur de futur dans la subordonnée concessive).",
+        "6. \"No matter how\" (car suivi de l’adjectif \"busy\")."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Type BFEM — Reading Comprehension & Writing",
+      "enonce": "TEXT : \"Mariama lives in a small village near Fatick. Her middle school is four kilometres away, and there is no bus. However hot the sun is or however heavy the rain falls, she walks to school every morning with her friends. Her parents always tell her: ‘No matter what obstacles you face, education is your best weapon. Wherever you go in the future, never forget your roots.’ Thanks to her courage, Mariama is now top of her 3ème class.\"\n\nQUESTIONS :\n1. Rewrite the sentence \"However hot the sun is, she walks to school\" using \"No matter\".\n2. Rewrite \"No matter what obstacles you face\" using one single word ending in -ever.\n3. Why is Mariama admired in her village?\n4. Writing (60–80 words): Write a short paragraph giving advice to a friend who is worried about the BFEM exam. Use at least THREE concessive structures (No matter what, No matter how, Whatever, However, Wherever).",
+      "corrige_etapes": [
+        "1. No matter how hot the sun is, she walks to school.",
+        "2. Whatever obstacles you face.",
+        "3. She is admired because she walks four kilometres to school in all weather conditions and is top of her 3ème class.",
+        "4. Exemple de production écrite niveau BFEM (75 mots) : \"Dear Modou, do not panic about the BFEM exam! No matter how difficult the subjects seem today, regular revision will make them easier. Make a clear timetable and follow it every day. Whatever problems you meet in English or Maths, ask your teachers for help immediately. However tired you feel in the evening, take a short rest and never give up. No matter what happens, believe in yourself and you will succeed!\"",
+        "Critères BFEM : 4 structures concessives correctes (No matter how difficult..., Whatever problems..., However tired..., No matter what happens), ton adapté et orthographe soignée."
       ],
       "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "Quelle est la structure correcte pour exprimer 'peu importe ce que tu fais' ?",
+      "question": "Complétez : \"____ you go, I will follow you.\"",
       "options": [
-        "No matter what you do",
-        "No matter you do what",
-        "Whatever do you",
-        "What matter no you do"
+        "No matter what",
+        "No matter where",
+        "No matter how",
+        "No matter who"
       ],
-      "correctIndex": 0,
-      "explanation": "La structure exige 'No matter' suivi du mot interrogatif ('what'), puis du sujet ('you') et du verbe ('do')."
+      "correctIndex": 1,
+      "explanation": "Le verbe \"go\" renvoie à un lieu, donc \"No matter where\" (= Wherever)."
     },
     {
-      "question": "Quel mot en -ever est l'exact équivalent de 'No matter where' ?",
+      "question": "Quelle phrase est correcte ?",
+      "options": [
+        "No matter how the bag is heavy, I can carry it.",
+        "No matter how heavy is the bag, I can carry it.",
+        "No matter how heavy the bag is, I can carry it.",
+        "No matter what heavy the bag is, I can carry it."
+      ],
+      "correctIndex": 2,
+      "explanation": "Structure obligatoire : No matter how + adjectif (\"heavy\") + sujet (\"the bag\") + verbe (\"is\")."
+    },
+    {
+      "question": "Quel est l’équivalent exact de \"No matter who\" ?",
       "options": [
         "Whatever",
+        "Whenever",
         "Whoever",
+        "However"
+      ],
+      "correctIndex": 2,
+      "explanation": "\"No matter who\" = \"Whoever\"."
+    },
+    {
+      "question": "Complétez : \"____ hard he studies, he always finds time to help his sister.\"",
+      "options": [
+        "Whatever",
+        "However",
         "Wherever",
         "Whenever"
       ],
-      "correctIndex": 2,
-      "explanation": "'Wherever' exprime l'idée de lieu, tout comme 'no matter where'."
+      "correctIndex": 1,
+      "explanation": "Devant l’adverbe \"hard\", on utilise \"However\" (= No matter how)."
     },
     {
-      "question": "Où se place l'adjectif dans la structure 'no matter how' ?",
+      "question": "Complétez avec le temps correct : \"No matter what ____ tomorrow, we will attend class.\"",
       "options": [
-        "À la fin de la phrase",
-        "Juste après le verbe",
-        "Juste après 'how'",
-        "Avant le pronom no matter"
-      ],
-      "correctIndex": 2,
-      "explanation": "La règle impose de placer l'adjectif ou l'adverbe immédiatement après 'how'."
-    },
-    {
-      "question": "Choisissez la phrase correcte :",
-      "options": [
-        "No matter how rich is he, he cannot buy happiness.",
-        "No matter how rich he is, he cannot buy happiness.",
-        "However he is rich, he cannot buy happiness.",
-        "No matter rich how he is, he cannot buy happiness."
+        "will happen",
+        "happens",
+        "happened",
+        "would happen"
       ],
       "correctIndex": 1,
-      "explanation": "L'ordre correct est 'No matter how' + adjectif ('rich') + sujet ('he') + verbe ('is')."
+      "explanation": "On utilise le présent simple (\"happens\"), jamais \"will\", dans la subordonnée en \"No matter\"."
     },
     {
-      "question": "Quel est l'équivalent en un seul mot de 'No matter how' ?",
+      "question": "Complétez : \"____ calls during the exam, do not answer the phone.\"",
       "options": [
         "Whatever",
         "Whoever",
         "However",
         "Wherever"
       ],
-      "correctIndex": 2,
-      "explanation": "'However' est l'adverbe concessif qui équivaut à 'no matter how'."
+      "correctIndex": 1,
+      "explanation": "Il s’agit d’une personne qui téléphone : \"Whoever\" (= No matter who)."
     },
     {
-      "question": "Dans quel cas utilise-t-on 'Whoever' ?",
+      "question": "Que signifie \"However expensive the shoes are, I will buy them\" ?",
       "options": [
-        "Pour une personne",
-        "Pour un lieu",
-        "Pour un moment",
-        "Pour une quantité"
+        "Parce que les chaussures sont chères, je vais les acheter.",
+        "Aussi chères que soient les chaussures, je vais les acheter.",
+        "Les chaussures ne sont pas chères.",
+        "Si les chaussures sont chères, je ne les achèterai pas."
+      ],
+      "correctIndex": 1,
+      "explanation": "\"However + adjectif + S + V\" exprime la concession (\"aussi chères que soient...\")."
+    },
+    {
+      "question": "Repérez la phrase INCORRECTE :",
+      "options": [
+        "Whatever you say, I trust you.",
+        "No matter when he arrives, welcome him.",
+        "No matter how very fast he runs, he loses.",
+        "Wherever she goes, she makes friends."
+      ],
+      "correctIndex": 2,
+      "explanation": "On ne met jamais \"very\" entre \"No matter how\" et l’adverbe/adjectif."
+    },
+    {
+      "question": "Complétez : \"____ time you finish your homework, call me.\"",
+      "options": [
+        "No matter what",
+        "No matter who",
+        "No matter where",
+        "No matter how"
       ],
       "correctIndex": 0,
-      "explanation": "'Who' et ses dérivés ('whoever', 'no matter who') s'appliquent exclusivement aux personnes."
+      "explanation": "Devant le nom \"time\", on emploie \"No matter what time\" (= Whatever time)."
+    },
+    {
+      "question": "Quel est l’équivalent de \"Whenever you need advice, ask your teacher\" ?",
+      "options": [
+        "No matter where you need advice, ask your teacher.",
+        "No matter when you need advice, ask your teacher.",
+        "No matter how you need advice, ask your teacher.",
+        "No matter who you need advice, ask your teacher."
+      ],
+      "correctIndex": 1,
+      "explanation": "\"Whenever\" équivaut exactement à \"No matter when\"."
+    },
+    {
+      "question": "Complétez : \"No matter ____ many mistakes you make, keep practising English.\"",
+      "options": [
+        "what",
+        "which",
+        "how",
+        "who"
+      ],
+      "correctIndex": 2,
+      "explanation": "Devant \"many\" ou \"much\", on utilise \"No matter how\" : \"No matter how many mistakes...\"."
+    },
+    {
+      "question": "Dans \"She is tired. However, she continues revising.\", quelle est la fonction de \"However\" ?",
+      "options": [
+        "Un mot interrogatif",
+        "Un connecteur d’opposition signifiant \"Cependant\"",
+        "Un adjectif composé",
+        "Un pronom relatif"
+      ],
+      "correctIndex": 1,
+      "explanation": "Suivi immédiatement d’une virgule (et sans adjectif collé derrière), \"However,\" signifie « Cependant »."
     }
   ],
   "fiche_memo": [
-    "No matter + wh- word (who, what, where, when) + sujet + verbe exprime la concession.",
-    "No matter how + adjectif / adverbe + sujet + verbe s'utilise pour l'intensité.",
-    "However est le synonyme en un seul mot de No matter how.",
-    "Whatever remplace No matter what.",
-    "Whoever remplace No matter who.",
-    "Wherever remplace No matter where.",
-    "L'adjectif se place toujours immédiatement après how dans ces structures."
+    "Structure de base : No matter + wh- word (what, who, where, when, which) + Sujet + Verbe, + Principale.",
+    "Pas d’inversion sujet-verbe dans la subordonnée (ex : \"No matter where you live\", jamais \"No matter where do you live\").",
+    "Règle d’or : No matter how + ADJECTIF / ADVERBE + Sujet + Verbe (ex : \"No matter how hard the exam is\").",
+    "Ne jamais laisser \"very\" ou \"so\" devant l’adjectif après \"No matter how\" ou \"However\".",
+    "Équivalences en -ever : No matter what = Whatever ; No matter who = Whoever ; No matter where = Wherever ; No matter when = Whenever ; No matter how = However.",
+    "Concordance des temps : pas de \"will\" après \"No matter\" / \"-ever\" ; on met le présent simple pour une idée future.",
+    "Ne pas confondre \"However + adj + S + V\" (aussi ... que) et \"However,\" + virgule (cependant)."
   ],
   "lexique": [
     {
       "terme": "Concession",
-      "definition": "Figure ou structure grammaticale exprimant une opposition ou une restriction qui n'empêche pas l'action principale."
+      "definition": "Rapport logique exprimant qu’un fait se réalise malgré un obstacle ou une circonstance contraire."
     },
     {
-      "terme": "Wh- word",
-      "definition": "Terme désignant les mots interrogatifs commençant par wh- (who, what, where, when, why, how)."
+      "terme": "No matter + wh-",
+      "definition": "Locution concessive signifiant \"peu importe...\" suivie de what, who, where, when, which ou how."
     },
     {
-      "terme": "Intensité",
-      "definition": "Degré ou force d'une qualité exprimée par un adjectif ou un adverbe."
+      "terme": "No matter how",
+      "definition": "Tournure concessive obligatoirement suivie immédiatement d’un adjectif ou d’un adverbe."
     },
     {
-      "terme": "Subordonnée",
-      "definition": "Proposition dépendante rattachée à une proposition principale par un subordonnant."
+      "terme": "Whatever",
+      "definition": "Équivalent en un mot de \"No matter what\" (quoi que / quel que soit)."
     },
     {
-      "terme": "Équivalence",
-      "definition": "Caractère de deux expressions ayant exactement la même valeur sémantique et grammaticale."
+      "terme": "Whoever",
+      "definition": "Équivalent en un mot de \"No matter who\" (qui que / peu importe qui)."
+    },
+    {
+      "terme": "Wherever",
+      "definition": "Équivalent en un mot de \"No matter where\" (où que / partout où)."
+    },
+    {
+      "terme": "Whenever",
+      "definition": "Équivalent en un mot de \"No matter when\" (chaque fois que / peu importe quand)."
+    },
+    {
+      "terme": "However (+ adj/adv)",
+      "definition": "Équivalent en un mot de \"No matter how\" (aussi ... que / si ... que)."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Piège BFEM",
+      "front": "Où se place l’adjectif dans une phrase avec \"No matter how\" ou \"However\" ?",
+      "back": "Immédiatement après \"how\" / \"However\", AVANT le sujet et le verbe : \"No matter how difficult the test is\" (et sans \"very\")."
+    },
+    {
+      "tag": "Équivalences",
+      "front": "Donne les équivalents en -ever de : No matter what, No matter who, No matter where, No matter when, No matter how.",
+      "back": "Whatever, Whoever, Wherever, Whenever, However."
+    },
+    {
+      "tag": "Temps verbal",
+      "front": "Corrige : \"No matter what will happen, I will stay with you.\"",
+      "back": "\"No matter what happens, I will stay with you.\" (Présent simple dans la subordonnée, jamais \"will\".)"
+    },
+    {
+      "tag": "Transformation",
+      "front": "Transforme \"Although the sun is very hot, they play football\" avec \"However\".",
+      "back": "\"However hot the sun is, they play football.\""
+    },
+    {
+      "tag": "Ordre des mots",
+      "front": "Corrige : \"No matter where do you go, respect people.\"",
+      "back": "\"No matter where you go, respect people.\" (Ordre déclaratif Sujet + Verbe, pas d’auxiliaire interrogatif \"do\".)"
+    },
+    {
+      "tag": "Nuance",
+      "front": "Quelle est la différence entre \"However hard he works, ...\" et \"He is tired. However, he works.\" ?",
+      "back": "Avec un adjectif/adverbe collé derrière, \"However\" = \"No matter how\" (aussi dur qu’il travaille). Avec une virgule, \"However,\" = \"Cependant\"."
     }
   ],
   "metadata_future": {
     "wolof_pret": false
-  },
-  "partie": "Programme officiel",
-  "resume_court": "Etude approfondie de la concession en anglais avec l'utilisation de No matter et de ses équivalents en -ever, incluant la règle spécifique de placement de l'adjectif après how."
+  }
 }

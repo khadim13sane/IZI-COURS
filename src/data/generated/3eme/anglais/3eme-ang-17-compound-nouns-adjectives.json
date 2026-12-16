@@ -1,253 +1,463 @@
 {
   "id": "3eme-ang-17-compound-nouns-adjectives",
   "niveau": "3eme",
-  "serie": "Tronc Commun",
+  "serie": "Collège — BFEM",
   "matiere": "anglais",
   "numero_chapitre": 17,
   "titre_chapitre": "Noms et adjectifs composés",
   "duree_heures": 3,
+  "partie": "Partie 3 : Syntaxe et cohésion",
+  "resume_court": "Construction, orthographe et accord des noms composés (compound nouns) et des adjectifs composés (compound adjectives) en anglais : règle du noyau en fin de groupe, invariabilité des adjectifs composés à trait d’union (a ten-year-old boy, hard-working, well-known) et formation du pluriel au BFEM.",
   "objectifs_pedagogiques": [
-    "Comprendre l'ordre des mots dans un nom composé anglais",
-    "Former des adjectifs composés invariables avec trait d'union",
-    "Accorder correctement le pluriel des noms composés"
+    "Comprendre et appliquer l’ordre anglais Modifieur + Noyau pour former et traduire un nom composé",
+    "Former correctement le pluriel des noms composés standards et des cas particuliers (mother-in-law, passer-by)",
+    "Construire des adjectifs composés invariables avec trait d’union (Nombre + nom singulier, adverbe + participe passé, nom + participe présent)",
+    "Éviter le piège du pluriel interne dans les expressions d’âge, de durée et de mesure (a two-hour exam, a ten-year-old boy)",
+    "Réinvestir les noms et adjectifs composés dans les exercices de reformulation et de rédaction du BFEM"
   ],
   "prerequis": [
-    "Maîtrise des classes grammaticales de base en anglais",
-    "Connaissance des règles générales du pluriel des noms simples",
-    "Utilisation des adjectifs qualificatifs simples"
+    "Connaissance des classes grammaticales de base (nom, adjectif, adverbe, participe présent et participe passé)",
+    "Maîtrise des règles du pluriel des noms simples en anglais (-s, -es, pluriels irréguliers)",
+    "Place de l’adjectif épithète en anglais (toujours avant le nom et invariable)"
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Comment traduit-on correctement \"un garçon de dix ans\" en anglais ?",
+      "options": [
+        "a ten-years-old boy",
+        "a ten-year-old boy",
+        "a boy of ten-year-old",
+        "a ten-years-olds boy"
+      ],
+      "correctIndex": 1,
+      "explanation": "Dans un adjectif composé épithète placé avant le nom, le nom interne reste toujours au singulier : \"a ten-year-old boy\"."
+    },
+    {
+      "question": "Quel est le pluriel correct de \"mother-in-law\" (belle-mère) ?",
+      "options": [
+        "mother-in-laws",
+        "mothers-in-laws",
+        "mothers-in-law",
+        "mother-ins-law"
+      ],
+      "correctIndex": 2,
+      "explanation": "Dans un nom composé avec préposition (\"in\"), c’est le nom principal (le premier élément) qui prend le pluriel : \"mothers-in-law\"."
+    },
+    {
+      "question": "Complétez : \"Sembène Ousmane is a ____ Senegalese writer and film director.\"",
+      "options": [
+        "well-knowing",
+        "well-known",
+        "good-known",
+        "well-knew"
+      ],
+      "correctIndex": 1,
+      "explanation": "L’adjectif composé signifiant \"bien connu / célèbre\" se forme avec l’adverbe \"well\" + participe passé \"known\" : \"well-known\"."
+    }
   ],
   "sections": [
     {
-      "titre": "1. Les noms composés (Compound Nouns)",
+      "titre": "1. Les noms composés (Compound Nouns) : ordre et formation",
       "explication_complete": [
-        "Un nom composé en anglais est un nom formé par l'association de deux ou plusieurs mots pour exprimer un concept unique. L'élément le plus important, appelé noyau (head), se trouve toujours en position finale. C'est lui qui détermine le sens global et qui porte les marques grammaticales comme le pluriel.",
-        "Le mot placé avant le noyau fonctionne comme un modifieur. Il précise la nature, l'usage ou l'origine du noyau. Contrairement au français où le nom principal précède souvent le complément, l'anglais adopte l'ordre inverse : Modifieur + Noyau. Par exemple, 'bus stop' désigne un arrêt de bus, où 'bus' qualifie le type d'arrêt ('stop').",
-        "Sur le plan orthographique, les noms composés anglais présentent une grande variabilité : certains s'écrivent en deux mots séparés (open compounds), d'autres avec un trait d'union (hyphenated compounds), et d'autres encore en un seul mot (solid compounds). La consultation d'un dictionnaire reste la méthode la plus sûre pour maîtriser leur graphie."
+        "Un nom composé (compound noun) résulte de l’association de deux ou plusieurs mots pour désigner une seule réalité. En anglais, la règle fondamentale est inverse à celle du français : le mot le plus important, appelé le noyau (head), se place TOUJOURS en dernier. Le mot qui le précède joue le rôle de modifieur : il précise la fonction, la matière, le lieu ou la destination du noyau.",
+        "Ainsi, \"a bus stop\" désigne un arrêt (\"stop\") réservé aux bus (\"bus\"), et non un bus. De même, \"a football match\" est un match de football, \"a schoolbag\" est un sac d’école, \"a peanut farm\" est un champ d’arachides et \"a train station\" est une gare ferroviaire. Si l’on inverse les deux mots, le sens change complètement : \"a race horse\" est un cheval de course, alors que \"a horse race\" est une course de chevaux.",
+        "Les noms composés peuvent se former selon plusieurs combinaisons grammaticales : Nom + Nom (\"classroom\", \"headmaster\", \"traffic jam\"), Adjectif + Nom (\"blackboard\", \"greenhouse\"), Verbe en -ing + Nom (\"swimming pool\", \"washing machine\", \"waiting room\") ou Nom + Verbe en -ing (\"handwriting\", \"sightseeing\").",
+        "Sur le plan orthographique, il existe trois façons d’écrire les noms composés anglais : en un seul mot soudé (\"football\", \"textbook\", \"classmate\"), en deux mots séparés (\"bus station\", \"ice cream\", \"high school\") ou avec un trait d’union (\"mother-in-law\", \"check-in\", \"six-pack\"). Comme il n’existe pas de règle absolue pour l’espace ou le trait d’union, il convient de mémoriser l’orthographe des noms composés les plus fréquents."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "Structure fondamentale du nom composé",
-          "contenu": "Modifieur + Noyau (Head). Le modifieur est généralement un nom ou un adjectif. Le noyau est toujours placé en dernier et porte le sens principal.",
-          "conclusion": "Exemple : football (foot + ball) -> un ballon de football."
+          "titre": "L’ordre Modifieur + Noyau (règle du dernier mot)",
+          "contenu": "En anglais, le nom principal (le noyau) vient toujours EN DERNIER. Le premier mot précise de quel type de chose il s’agit et reste au singulier.",
+          "conclusion": "Exemple : \"a shoe shop\" (un magasin de chaussures, et non \"a shoes shop\")."
         },
         {
           "type": "METHODE",
-          "titre": "Analyser un nom composé anglais",
-          "contenu": "1. Identifier le dernier mot (le noyau) qui donne la catégorie générale. 2. Identifier le ou les mots précédents (le modifieur) qui restreignent le sens. 3. Traduire en français en inversant l'ordre des termes (le noyau anglais devient le nom principal en français)."
+          "titre": "Traduire un nom composé du français vers l’anglais",
+          "contenu": "1. Repérez le nom principal en français (ex : \"une salle de classe\").\n2. Placez-le en dernier en anglais (\"room\").\n3. Supprimez la préposition \"de\" et placez le complément devant au singulier (\"class\").\n4. Résultat : \"a classroom\".",
+          "conclusion": "Même logique pour \"un billet de train\" -> \"a train ticket\", \"une bouteille d’eau\" -> \"a water bottle\"."
         }
       ],
-      "formules": [
-        "Modifieur (Nom/Adjectif) + Noyau (Nom) = Nom composé"
-      ]
+      "formules": []
     },
     {
-      "titre": "2. Les adjectifs composés (Compound Adjectives)",
+      "titre": "2. Le pluriel des noms composés",
       "explication_complete": [
-        "Les adjectifs composés sont des unités lexicales formées de deux éléments ou plus, reliés par un trait d'union, qui qualifient un nom. Ils permettent de condenser une description complexe en une seule expression percutante placée avant le nom.",
-        "Il existe plusieurs structures courantes pour former ces adjectifs. La structure 'Nombre + Nom au singulier + Adjectif' ou 'Nombre + Nom au singulier' est particulièrement fréquente pour exprimer l'âge, la durée ou la mesure. Par exemple, l'expression française 'un garçon de dix ans' se traduit en anglais par 'a ten-year-old boy'.",
-        "Règle fondamentale à retenir : les adjectifs composés sont invariables lorsqu'ils sont placés avant le nom. Le nom intégré dans la structure reste strictement au singulier, même si le nombre qui le précède est supérieur à un (ex: a five-star hotel, et non a five-stars hotel)."
+        "Pour mettre un nom composé au pluriel, il faut d’abord repérer son noyau (le mot qui porte le sens principal). Dans la très grande majorité des cas, comme le noyau se trouve à la fin du nom composé, on ajoute simplement la marque du pluriel (-s, -es ou pluriel irrégulier) au dernier élément : \"classroom -> classrooms\", \"toothbrush -> toothbrushes\", \"bus stop -> bus stops\", \"policeman -> policemen\".",
+        "Attention : le premier mot (le modifieur) reste presque toujours invariable au singulier, même si le sens paraît pluriel en français. On écrit donc \"two shoe shops\" (deux magasins de chaussures), \"three toothbrushes\" (trois brosses à dents) et \"five bookshops\" (cinq librairies).",
+        "Il existe cependant une exception très appréciée dans les sujets du BFEM : lorsque le nom composé contient une préposition (in, of, by) ou une particule adverbiale, le noyau se trouve au début. C’est donc le premier élément qui prend la marque du pluriel : \"mother-in-law -> mothers-in-law\", \"brother-in-law -> brothers-in-law\", \"passer-by -> passers-by\" (passants), \"editor-in-chief -> editors-in-chief\".",
+        "Enfin, quelques noms composés comportant \"man\" ou \"woman\" comme premier élément pour indiquer le métier ou le genre prennent la marque du pluriel sur les DEUX mots : \"a woman doctor -> women doctors\", \"a man teacher -> men teachers\"."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "Invariabilité des adjectifs composés",
-          "contenu": "Lorsqu'un adjectif composé est placé avant un nom, il ne prend jamais la marque du pluriel, même s'il contient un nombre pluriel.",
-          "conclusion": "Exemple : A twenty-minute break (Une pause de vingt minutes)."
-        },
-        {
-          "type": "ATTENTION",
-          "titre": "Piège fréquent sur le pluriel interne",
-          "contenu": "Ne mettez jamais de 's' au nom qui compose l'adjectif composé épithète. On écrit 'a three-hour exam' et non 'a three-hours exam'."
-        }
-      ],
-      "formules": [
-        "Chiffre + Nom (singulier) + Adjectif / Participe = Adjectif composé"
-      ]
-    },
-    {
-      "titre": "3. Le pluriel des noms composés",
-      "explication_complete": [
-        "La formation du pluriel des noms composés obéit à une règle logique mais qui nécessite de l'attention. En règle générale, c'est le noyau (le dernier mot de la structure) qui prend la marque du pluriel. Par exemple, 'toothbrush' (brosse à dents) devient 'toothbrushes'.",
-        "Cependant, il existe des exceptions notables. Lorsque le nom composé est formé d'un nom suivi d'une préposition ou d'un complément introduit par une préposition, c'est le premier élément (le nom principal) qui prend le pluriel. Par exemple, 'mother-in-law' (belle-mère) devient 'mothers-in-law'.",
-        "De même, si le nom composé ne contient pas de nom explicite comme noyau, la marque du pluriel se place généralement à la fin de l'unité lexicale (ex: 'forget-me-not' devient 'forget-me-nots')."
-      ],
-      "encadres": [
-        {
-          "type": "REGLE",
-          "titre": "Pluriel standard des noms composés",
-          "contenu": "On met la marque du pluriel (s/es) sur le noyau, c'est-à-dire le dernier élément du nom composé.",
-          "conclusion": "Exemple : police officer -> police officers."
+          "titre": "Les 3 cas du pluriel des noms composés",
+          "contenu": "1. Cas général : pluriel sur le dernier mot (textbooks, bus stops, headmasters).\n2. Nom + préposition : pluriel sur le premier mot (mothers-in-law, passers-by).\n3. Man / Woman + métier : pluriel sur les deux mots (women doctors, men teachers).",
+          "conclusion": "Repérez toujours la présence éventuelle d’une préposition (in, of, by) avant d’ajouter le -s."
         },
         {
           "type": "EXEMPLE_RESOLU",
-          "titre": "Cas particulier des composés avec préposition",
-          "contenu": "Enoncé : Mettre au pluriel 'passer-by' (un passant).",
-          "conclusion": "Résolution : Le noyau est le premier élément sémantique ou le mot principal. Ici, c'est 'passer'. Pluriel : passers-by."
+          "titre": "Transformer au pluriel",
+          "contenu": "a. One sister-in-law -> Two sisters-in-law.\nb. A football player -> Eleven football players.\nc. A policeman -> Several policemen.\nd. A woman teacher -> Three women teachers.",
+          "conclusion": "N’oubliez pas les pluriels irréguliers : man -> men, woman -> women, foot -> feet, tooth -> teeth."
         }
       ],
-      "formules": [
-        "Modifieur + Noyau[pluriel] = Nom composé au pluriel"
-      ]
+      "formules": []
+    },
+    {
+      "titre": "3. Les adjectifs composés avec nombres (âge, durée, mesure)",
+      "explication_complete": [
+        "Les adjectifs composés (compound adjectives) permettent de résumer une proposition relative ou un complément en une expression compacte placée devant un nom. Les plus fréquents au BFEM sont ceux qui contiennent un nombre pour exprimer un âge, une durée, une distance, un prix ou une capacité.",
+        "Ils se construisent selon le modèle : Nombre + trait d’union + Nom au SINGULIER (+ trait d’union + adjectif) + Nom qualifié. Par exemple : \"a boy who is ten years old\" devient \"a ten-year-old boy\" ; \"an exam that lasts two hours\" devient \"a two-hour exam\" ; \"a walk of five kilometres\" devient \"a five-kilometre walk\" ; \"a note of ten thousand francs\" devient \"a ten-thousand-franc note\".",
+        "La règle absolue à retenir est que l’adjectif composé placé devant un nom est totalement INVARIABLE. Même si le nombre est supérieur à un (two, five, ten, twenty), le nom inclus dans l’adjectif composé ne prend JAMAIS de \"-s\". En revanche, si l’expression est placée après le verbe \"be\" (en position d’attribut), on ne met plus de traits d’union et le nom reprend son pluriel normal : \"This boy is ten years old\" mais \"He is a ten-year-old boy\".",
+        "Cette transformation d’une phrase longue en groupe nominal avec adjectif composé est un exercice classique de \"Sentence Transformation\" au BFEM. Pensez à bien placer l’article indéfini \"a\" ou \"an\" selon le son initial du nombre : \"a ten-year-old girl\", mais \"an eight-hour journey\" (car \"eight\" commence par un son voyelle)."
+      ],
+      "encadres": [
+        {
+          "type": "ATTENTION",
+          "titre": "Le piège numéro 1 au BFEM : le -s interdit",
+          "contenu": "FAUX : a three-hours journey / a fifteen-years-old student / a five-stars hotel.\nJUSTE : a three-hour journey / a fifteen-year-old student / a five-star hotel.",
+          "conclusion": "Devant un nom : traits d’union obligatoires + JAMAIS de -s à l’intérieur de l’adjectif composé."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Réécriture type BFEM (âge, durée, distance)",
+          "contenu": "1. This journey from Dakar to Saint-Louis takes four hours. -> It is a four-hour journey.\n2. Fatou is a girl who is fourteen years old. -> Fatou is a fourteen-year-old girl.\n3. We had a break of fifteen minutes. -> We had a fifteen-minute break.",
+          "conclusion": "Vérifiez l’article (a / an), les traits d’union et l’absence de -s dans l’adjectif."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "4. Adjectifs composés descriptifs (caractère, apparence, qualité)",
+      "explication_complete": [
+        "Au-delà des mesures chiffrées, l’anglais utilise de très nombreux adjectifs composés pour décrire la personnalité, l’apparence physique ou la qualité d’une personne ou d’un objet. Ils enrichissent considérablement une rédaction (Writing) de niveau BFEM et figurent souvent dans les textes de compréhension.",
+        "Un premier modèle très productif associe un adverbe ou un nom à un participe présent (V-ing) pour exprimer une action active : \"hard-working\" (travailleur), \"good-looking\" (beau / belle), \"easy-going\" (facile à vivre), \"English-speaking\" (anglophone), \"French-speaking\" (francophone), \"time-saving\" (qui fait gagner du temps). Exemple : \"Aminata is a hard-working student at CEM Malick Sy in Thiès.\"",
+        "Un deuxième modèle associe un adverbe, un adjectif ou un nom à un participe passé (V-ed ou 3e colonne) pour exprimer un état ou un sens passif : \"well-known\" (bien connu / célèbre), \"well-dressed\" (bien habillé), \"well-educated\" (bien éduqué), \"badly-written\" (mal écrit), \"hand-made\" (fait à la main), \"home-made\" (fait maison), \"sun-dried\" (séché au soleil). Exemple : \"We ate delicious home-made thiakry after the ceremony.\"",
+        "Un troisième modèle très utile pour les portraits associe un adjectif à un nom suivi de \"-ed\" pour décrire une partie du corps ou un trait de caractère : \"kind-hearted\" (au bon cœur), \"open-minded\" (ouvert d’esprit), \"short-sighted\" (myope), \"left-handed\" (gaucher), \"dark-haired\" (aux cheveux noirs), \"blue-eyed\" (aux yeux bleus). Retenez bien cette terminaison \"-ed\" qui ne désigne pas un temps du passé mais signifie \"pourvu de\"."
+      ],
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "Choisir entre participe présent (-ing) et participe passé (-ed / V3)",
+          "contenu": "Sens ACTIF (la personne ou la chose FAIT l’action) -> V-ing : a hard-working pupil (un élève qui travaille dur), an English-speaking country (un pays qui parle anglais).\nSens PASSIF (la chose SUBIT l’action) -> V3 / -ed : a well-known writer (un écrivain qui est bien connu), a hand-made basket (un panier qui est fait à la main).",
+          "conclusion": "Posez-vous la question : le nom fait-il l’action (-ing) ou la subit-il (-ed / V3) ?"
+        },
+        {
+          "type": "REGLE",
+          "titre": "Adjectifs composés avec Nom + -ed (portraits)",
+          "contenu": "Adjectif + Nom-ed = \"qui a...\". Exemples : kind-hearted (qui a bon cœur), open-minded (qui a l’esprit ouvert), left-handed (gaucher), short-sleeved (à manches courtes).",
+          "conclusion": "Ces adjectifs sont très valorisés pour décrire un personnage dans la partie Writing du BFEM."
+        }
+      ],
+      "formules": []
     }
   ],
   "exercices": [
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Identification de l'ordre des mots",
-      "enonce": "Traduisez les groupes de mots français suivants en noms composés anglais en respectant l'ordre Modifieur + Noyau : 1. Une tasse de café. 2. Un accident de voiture. 3. Une école de filles.",
+      "titre": "Former des noms composés en anglais",
+      "enonce": "Traduisez les expressions suivantes en formant des noms composés anglais (Modifieur + Noyau) :\n1. Un arrêt de bus\n2. Une brosse à dents\n3. Un sac d’école\n4. Un magasin de chaussures\n5. Un billet de train\n6. Un terrain de football",
       "corrige_etapes": [
-        "1. Identifier le noyau (tasse, accident, école) et le modifieur (café, voiture, filles).",
-        "2. Inverser l'ordre en anglais : café = coffee, tasse = cup -> coffee cup.",
-        "3. Voiture = car, accident = accident -> car accident.",
-        "4. Filles = girls (utilisé au singulier comme modifieur), école = school -> girls' school ou girl school."
+        "1. arrêt (stop) + bus -> a bus stop.",
+        "2. brosse (brush) + dent (tooth au singulier) -> a toothbrush.",
+        "3. sac (bag) + école (school) -> a schoolbag.",
+        "4. magasin (shop) + chaussure (shoe au singulier) -> a shoe shop.",
+        "5. billet (ticket) + train (train) -> a train ticket.",
+        "6. terrain (field ou pitch) + football -> a football field (ou a football pitch)."
       ],
       "necessite_schema": false
     },
     {
       "numero": 2,
       "type": "Application",
-      "titre": "Formation d'adjectifs composés",
-      "enonce": "Complétez les phrases suivantes en transformant l'information entre parenthèses en un adjectif composé correct : 1. Fatou bought a ... car (a car that costs five million FCFA). 2. We had a ... journey from Dakar to Saint-Louis (a journey that lasts four hours).",
+      "titre": "Mettre les noms composés au pluriel",
+      "enonce": "Écrivez la forme plurielle correcte de chacun des noms composés suivants :\n1. a classroom\n2. a mother-in-law\n3. a passer-by\n4. a policeman\n5. a toothbrush\n6. a woman doctor",
       "corrige_etapes": [
-        "1. Analyser l'expression entre parenthèses : 'five million FCFA'.",
-        "2. Appliquer la structure adjectif composé : nombre + nom au singulier + adjectif/participe. Ici : five-million-FCFA.",
-        "3. Pour la seconde phrase : 'four hours' devient l'adjectif composé four-hour.",
-        "4. Phrases finales : 1. Fatou bought a five-million-FCFA car. 2. We had a four-hour journey from Dakar to Saint-Louis."
+        "1. classrooms (pluriel standard sur le noyau final).",
+        "2. mothers-in-law (nom avec préposition \"in\" : pluriel sur le premier mot).",
+        "3. passers-by (nom avec particule \"by\" : pluriel sur le premier mot).",
+        "4. policemen (pluriel irrégulier sur le noyau \"man -> men\").",
+        "5. toothbrushes (pluriel en -es sur \"brush\", le modifieur \"tooth\" reste au singulier).",
+        "6. women doctors (cas particulier \"woman + métier\" : les deux éléments prennent le pluriel)."
       ],
       "necessite_schema": false
     },
     {
       "numero": 3,
       "type": "Approfondissement",
-      "titre": "Mise au pluriel des noms composés",
-      "enonce": "Mettez les noms composés suivants au pluriel en justifiant votre choix : 1. Textbook. 2. Son-in-law. 3. Policeman.",
+      "titre": "Transformer en adjectifs composés chiffrés",
+      "enonce": "Reformulez chaque phrase en utilisant un adjectif composé placé devant le nom souligné.\n1. Moussa is a boy who is fifteen years old.\n2. We took a bus trip that lasted six hours from Dakar to Ziguinchor.\n3. The English test has three pages.\n4. They stayed in a hotel with five stars in Saly.\n5. My father gave me a bank note of five thousand francs.\n6. The teacher gave us a break of twenty minutes.",
       "corrige_etapes": [
-        "1. 'Textbook' : Le noyau est 'book'. Pluriel régulier sur le dernier élément -> Textbooks.",
-        "2. 'Son-in-law' : Composé avec préposition. Le noyau principal est 'son'. Pluriel sur le premier élément -> Sons-in-law.",
-        "3. 'Policeman' : Nom composé avec un radical irrégulier au pluriel (man -> men). Pluriel -> Policemen."
+        "1. Moussa is a fifteen-year-old boy. (Pas de -s à \"year\", traits d’union obligatoires.)",
+        "2. We took a six-hour bus trip from Dakar to Ziguinchor. (Pas de -s à \"hour\".)",
+        "3. It is a three-page English test. (Pas de -s à \"page\".)",
+        "4. They stayed in a five-star hotel in Saly. (Pas de -s à \"star\".)",
+        "5. My father gave me a five-thousand-franc bank note. (Pas de -s à \"franc\".)",
+        "6. The teacher gave us a twenty-minute break. (Pas de -s à \"minute\".)"
       ],
       "necessite_schema": false
     },
     {
       "numero": 4,
-      "type": "Sujet_Examen",
-      "titre": "Réécriture et correction (Style BFEM)",
-      "enonce": "Corrigez les erreurs dans les phrases suivantes tirées d'une composition d'élèves à Thiès : 1. Aminata is a ten-years-old girl living in Pikine. 2. The students missed two bus stops during their trip.",
+      "type": "Approfondissement",
+      "titre": "Choisir le bon adjectif composé descriptif",
+      "enonce": "Complétez chaque phrase avec l’adjectif composé qui convient dans la liste : hard-working, well-known, hand-made, kind-hearted, French-speaking, left-handed.\n1. Senegal is a ____ country in West Africa.\n2. Birago Diop is a ____ Senegalese writer and poet.\n3. Grandmother buys ____ baskets from the artisans of Thiès.\n4. Fatou always helps poor people in her neighbourhood; she is very ____.\n5. Ibrahima writes with his left hand; he is ____.\n6. If you want to pass the BFEM with honours, you must be a ____ student.",
       "corrige_etapes": [
-        "1. Analyser la phrase 1 : 'ten-years-old' est un adjectif composé épithète. L'adjectif composé est invariable, donc 'years' doit être au singulier 'year'. Correction : ten-year-old.",
-        "2. Analyser la phrase 2 : 'bus stops'. Le nom composé 'bus stop' a son noyau 'stop' en position finale. Le pluriel porte bien sur le noyau ('stops'). La phrase 2 est donc correcte.",
-        "3. Rédiger la correction définitive pour la phrase 1."
+        "1. French-speaking (pays francophone : sens actif -> V-ing).",
+        "2. well-known (écrivain bien connu / célèbre : sens passif -> participe passé).",
+        "3. hand-made (paniers faits à la main : sens passif -> participe passé \"made\").",
+        "4. kind-hearted (qui a bon cœur : adjectif + nom-ed).",
+        "5. left-handed (gaucher : adjectif + nom-ed).",
+        "6. hard-working (travailleur : sens actif -> V-ing)."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "Type BFEM — Linguistic Competence (Transformation & Correction)",
+      "enonce": "PART A : Rewrite the following sentences using compound adjectives without changing their meaning.\n1. Aminata is a girl who is fourteen years old. -> Aminata is ________________.\n2. The pupils of 3ème took an exam that lasted two hours. -> The pupils of 3ème took ________________.\n3. Mariama Bâ is a writer whom everybody knows well. -> Mariama Bâ is a ________________.\n4. This bag was made by hand in Saint-Louis. -> This is a ________________.\n\nPART B : Spot and correct the mistake in each sentence.\n5. My uncle has two brother-in-laws living in Touba.\n6. We walked for a ten-kilometres distance yesterday.",
+      "corrige_etapes": [
+        "1. Aminata is a fourteen-year-old girl.",
+        "2. The pupils of 3ème took a two-hour exam.",
+        "3. Mariama Bâ is a well-known writer.",
+        "4. This is a hand-made bag from Saint-Louis.",
+        "5. Erreur : \"brother-in-laws\". Correction : \"My uncle has two brothers-in-law living in Touba.\" (pluriel sur le noyau \"brother\").",
+        "6. Erreur : \"ten-kilometres\". Correction : \"We walked a ten-kilometre distance yesterday.\" (adjectif composé invariable devant \"distance\")."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Type BFEM — Reading Comprehension & Writing",
+      "enonce": "TEXT : \"Khadija is a fifteen-year-old student at a public middle school in Kaolack. Every morning, she walks a two-kilometre road to reach her schoolyard before 8 a.m. Her classmates say she is a hard-working, kind-hearted and open-minded girl. After school, she helps her mother sell home-made bissap juice near the bus station. Khadija dreams of becoming a well-known woman doctor to help her community.\"\n\nQUESTIONS :\n1. Pick out from the text: (a) two compound nouns ; (b) two compound adjectives with numbers ; (c) two compound adjectives describing Khadija’s personality.\n2. Why does Khadija want to become a doctor?\n3. Writing (60–80 words): Describe a person you admire in your family or at school. Use at least THREE compound adjectives (age, appearance or personality) and TWO compound nouns.",
+      "corrige_etapes": [
+        "1. (a) Compound nouns : schoolyard, classmates, bus station, woman doctor (2 au choix). (b) Compound adjectives with numbers : fifteen-year-old, two-kilometre. (c) Personality : hard-working, kind-hearted, open-minded (2 au choix).",
+        "2. She wants to become a doctor to help her community.",
+        "3. Exemple de production écrite niveau BFEM (74 mots) : \"The person I admire most is my cousin Ousmane. He is a sixteen-year-old student in my middle school in Dakar. Every morning, he takes his schoolbag and walks to the bus stop with me. Ousmane is a very hard-working and kind-hearted boy. He is also a well-known football player in our neighbourhood. Even when he is tired, he helps me revise in our classroom because he is very open-minded and generous.\"",
+        "Vérification des consignes : 4 adjectifs composés (sixteen-year-old, hard-working, kind-hearted, well-known, open-minded) et 4 noms composés (middle school, schoolbag, bus stop, football player, classroom)."
       ],
       "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "Où se place le noyau (head) dans un nom composé anglais ?",
+      "question": "Dans le nom composé anglais \"a football match\", quel mot est le noyau (head) ?",
       "options": [
-        "Au début du mot",
-        "Au milieu du mot",
-        "À la fin du mot",
-        "Cela dépend du contexte"
+        "a",
+        "football",
+        "match",
+        "les deux mots"
       ],
       "correctIndex": 2,
-      "explanation": "Le noyau (head) est toujours le dernier élément du nom composé, c'est lui qui porte le sens principal."
+      "explanation": "En anglais, le noyau d’un nom composé est toujours le dernier mot (\"match\")."
     },
     {
-      "question": "Comment traduit-on 'une chaise de bureau' en respectant la règle du nom composé ?",
+      "question": "Choisissez la forme correcte :",
       "options": [
-        "Chair office",
-        "Office chair",
-        "Office's chair",
-        "Chair of office"
+        "a five-stars hotel",
+        "a five-star hotel",
+        "a five-star hotels",
+        "a five-stars hotels"
       ],
       "correctIndex": 1,
-      "explanation": "L'ordre en anglais est Modifieur + Noyau. Bureau = office, chaise = chair. Donc office chair."
+      "explanation": "L’adjectif composé épithète est invariable : jamais de \"-s\" à \"star\"."
     },
     {
-      "question": "Quelle est la forme correcte pour un voyage de trois jours ?",
+      "question": "Quel est le pluriel correct de \"passer-by\" ?",
       "options": [
-        "A three-days trip",
-        "A three-day trip",
-        "A three day's trip",
-        "A trip of three day"
+        "passer-bys",
+        "passers-bys",
+        "passers-by",
+        "passer-bies"
+      ],
+      "correctIndex": 2,
+      "explanation": "Avec une particule (\"by\"), le pluriel porte sur le premier élément : \"passers-by\"."
+    },
+    {
+      "question": "Complétez : \"This English lesson is a ____ session.\"",
+      "options": [
+        "two-hours",
+        "two-hour",
+        "two hours",
+        "second-hours"
       ],
       "correctIndex": 1,
-      "explanation": "Les adjectifs composés formés avec un nombre sont invariables et prennent un nom au singulier : three-day."
+      "explanation": "Devant le nom \"session\", on utilise l’adjectif composé invariable avec trait d’union : \"two-hour\"."
     },
     {
-      "question": "Quel est le pluriel correct de 'toothbrush' (brosse à dents) ?",
+      "question": "Que signifie \"kind-hearted\" ?",
       "options": [
-        "Teethbrush",
-        "Toothbrushes",
-        "Teethbrushes",
-        "Toothbrushs"
+        "Qui a mauvais caractère",
+        "Qui a bon cœur / bienveillant",
+        "Qui est fatigué",
+        "Qui est célèbre"
       ],
       "correctIndex": 1,
-      "explanation": "Le pluriel s'applique sur le noyau final 'brush' qui devient 'brushes'."
+      "explanation": "\"Kind-hearted\" signifie bienveillant, qui a bon cœur."
     },
     {
-      "question": "Quel est le pluriel correct de 'brother-in-law' (beau-frère) ?",
+      "question": "Comment traduit-on \"un magasin de chaussures\" ?",
       "options": [
-        "Brothers-in-law",
-        "Brother-in-laws",
-        "Brothers-in-laws",
-        "Brotherse-in-law"
+        "a shoes shop",
+        "a shop shoe",
+        "a shoe shop",
+        "a shop of shoes"
       ],
-      "correctIndex": 0,
-      "explanation": "Pour les noms composés avec une préposition, le pluriel se met sur le premier nom : brothers-in-law."
+      "correctIndex": 2,
+      "explanation": "Modifieur au singulier (\"shoe\") + Noyau (\"shop\") = \"a shoe shop\"."
     },
     {
-      "question": "Dans l'adjectif composé 'brand-new', quelle est la structure grammaticale ?",
+      "question": "Complétez : \"Fatou is a very ____ student; she revises every evening.\"",
       "options": [
-        "Nom + Nom",
-        "Adjectif + Adjectif",
-        "Nom + Adjectif",
-        "Verbe + Préposition"
+        "hard-worked",
+        "hard-working",
+        "hardly-working",
+        "work-hard"
       ],
       "correctIndex": 1,
-      "explanation": "'Brand' (neuf de marque) et 'new' (neuf) sont deux adjectifs formant un adjectif composé."
+      "explanation": "Sens actif (elle travaille dur) -> participe présent : \"hard-working\"."
+    },
+    {
+      "question": "Quel est le pluriel correct de \"toothbrush\" ?",
+      "options": [
+        "teethbrush",
+        "teethbrushes",
+        "toothbrushes",
+        "toothbrushs"
+      ],
+      "correctIndex": 2,
+      "explanation": "Le modifieur \"tooth\" reste au singulier et le noyau \"brush\" prend \"-es\" : \"toothbrushes\"."
+    },
+    {
+      "question": "Complétez : \"We drank delicious ____ ginger juice at Grandma’s house.\"",
+      "options": [
+        "home-making",
+        "home-made",
+        "house-making",
+        "home-maked"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le jus est fait maison (sens passif -> participe passé irrégulier \"made\") : \"home-made\"."
+    },
+    {
+      "question": "Choisissez la phrase correcte :",
+      "options": [
+        "She is a twelve-years-old girl.",
+        "She is twelve-year-old.",
+        "She is a twelve-year-old girl.",
+        "She is a girl twelve-year-old."
+      ],
+      "correctIndex": 2,
+      "explanation": "Devant le nom \"girl\", on écrit \"a twelve-year-old girl\". (Sans nom derrière, on dirait \"She is twelve years old.\")"
+    },
+    {
+      "question": "Quel est le pluriel de \"woman teacher\" ?",
+      "options": [
+        "woman teachers",
+        "women teacher",
+        "women teachers",
+        "womans teachers"
+      ],
+      "correctIndex": 2,
+      "explanation": "Avec \"man\" ou \"woman\" suivi d’un métier, les deux éléments se mettent au pluriel : \"women teachers\"."
+    },
+    {
+      "question": "Que signifie \"an English-speaking country\" ?",
+      "options": [
+        "Un pays où l’on n’enseigne pas l’anglais",
+        "Un pays anglophone",
+        "Un livre d’anglais",
+        "Un professeur d’anglais"
+      ],
+      "correctIndex": 1,
+      "explanation": "\"English-speaking\" (Nom + V-ing) signifie anglophone (qui parle anglais)."
     }
   ],
   "fiche_memo": [
-    "Un nom composé anglais suit l'ordre Modifieur + Noyau (le noyau étant à la fin).",
-    "Le noyau d'un nom composé reçoit la marque du pluriel (ex: classroom -> classrooms).",
-    "Pour les composés avec préposition, le pluriel se place sur le premier élément (ex: passer-by -> passers-by).",
-    "Les adjectifs composés sont invariables lorsqu'ils sont placés avant le nom.",
-    "Dans un adjectif composé exprimant la mesure ou l'âge, le nom intermédiaire reste au singulier (ex: a ten-year-old).",
-    "L'utilisation d'un trait d'union (hyphen) est fréquente dans les adjectifs composés et certains noms composés."
+    "Nom composé anglais : Modifieur (au singulier) + Noyau (en dernier). Ex : a shoe shop, a bus stop, a train ticket.",
+    "Pluriel standard des noms composés : on met le -s / -es sur le dernier mot (classrooms, toothbrushes, policemen).",
+    "Pluriel des noms composés avec préposition : le -s va sur le PREMIER mot (mothers-in-law, brothers-in-law, passers-by).",
+    "Cas particulier : \"woman doctor -> women doctors\", \"man teacher -> men teachers\" (les deux mots au pluriel).",
+    "Adjectif composé avec nombre devant un nom : traits d’union + JAMAIS de -s interne (a ten-year-old boy, a two-hour exam, a five-star hotel).",
+    "Après le verbe \"be\" (sans nom derrière) : pas de traits d’union et pluriel normal (The boy is ten years old).",
+    "Adjectif composé actif -> V-ing (hard-working, English-speaking, good-looking) ; sens passif -> participe passé (well-known, hand-made, home-made).",
+    "Portraits physiques et moraux : Adjectif + Nom-ed (kind-hearted, open-minded, left-handed, dark-haired)."
   ],
   "lexique": [
     {
-      "terme": "Compound Noun",
-      "definition": "Nom formé de deux mots ou plus agissant comme une seule unité lexicale."
+      "terme": "Compound noun",
+      "definition": "Nom formé de deux ou plusieurs mots fonctionnant comme une unité unique (ex : classroom, bus stop)."
     },
     {
-      "terme": "Compound Adjective",
-      "definition": "Adjectif formé de plusieurs mots reliés par un trait d'union pour qualifier un nom."
+      "terme": "Head (noyau)",
+      "definition": "Mot principal du nom composé, placé en dernier en anglais, qui détermine le sens et porte généralement le pluriel."
     },
     {
-      "terme": "Head",
-      "definition": "Noyau, élément principal situé en fin de nom composé qui détermine sa nature."
+      "terme": "Modifier (modifieur)",
+      "definition": "Mot placé avant le noyau pour en préciser la nature ou la fonction ; il reste au singulier."
     },
     {
-      "terme": "Modifier",
-      "definition": "Élément placé avant le noyau pour en préciser le sens ou l'usage."
+      "terme": "Compound adjective",
+      "definition": "Adjectif formé de plusieurs mots reliés par un trait d’union, invariable devant le nom."
     },
     {
-      "terme": "Hyphen",
-      "definition": "Trait d'union utilisé pour lier les éléments d'un adjectif composé."
+      "terme": "Hyphen (trait d’union)",
+      "definition": "Signe \"-\" qui relie les éléments d’un adjectif composé épithète (ex : ten-year-old)."
     },
     {
-      "terme": "Invariable",
-      "definition": "Qui ne change pas de forme au pluriel ou selon le genre."
+      "terme": "Hard-working",
+      "definition": "Travailleur, sérieux et appliqué dans son travail."
+    },
+    {
+      "terme": "Well-known",
+      "definition": "Bien connu, célèbre, réputé."
+    },
+    {
+      "terme": "Kind-hearted",
+      "definition": "Qui a bon cœur, généreux et bienveillant."
+    },
+    {
+      "terme": "Home-made",
+      "definition": "Fait maison, préparé artisanalement à la maison."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Ordre des mots",
+      "front": "Dans un nom composé anglais, où se place le mot principal (le noyau) ?",
+      "back": "Toujours EN DERNIER : Modifieur + Noyau (ex : a bus stop = un arrêt de bus ; a shoe shop = un magasin de chaussures)."
+    },
+    {
+      "tag": "Piège BFEM",
+      "front": "Corrige la phrase : \"Ibrahima is a fourteen-years-old boy who took a two-hours exam.\"",
+      "back": "\"Ibrahima is a fourteen-year-old boy who took a two-hour exam.\" (Jamais de -s dans un adjectif composé devant un nom.)"
+    },
+    {
+      "tag": "Pluriel",
+      "front": "Quel est le pluriel de : mother-in-law, toothbrush, woman doctor ?",
+      "back": "mothers-in-law (pluriel sur le 1er mot), toothbrushes (pluriel sur le noyau final), women doctors (pluriel sur les 2 mots)."
+    },
+    {
+      "tag": "Actif vs Passif",
+      "front": "Comment former \"un élève travailleur\" et \"un écrivain célèbre\" ?",
+      "back": "Actif (-ing) : a hard-working student. Passif (participe passé) : a well-known writer."
+    },
+    {
+      "tag": "Portraits",
+      "front": "Que signifient \"kind-hearted\", \"open-minded\" et \"left-handed\" ?",
+      "back": "kind-hearted = qui a bon cœur ; open-minded = ouvert d’esprit ; left-handed = gaucher."
+    },
+    {
+      "tag": "Épithète vs Attribut",
+      "front": "Quelle différence entre \"a ten-year-old girl\" et \"The girl is ten years old\" ?",
+      "back": "Devant le nom (épithète) : traits d’union + singulier (\"ten-year-old\"). Après \"be\" (attribut) : pas de traits d’union + pluriel (\"ten years old\")."
     }
   ],
   "metadata_future": {
     "wolof_pret": false
-  },
-  "partie": "Programme officiel",
-  "resume_court": "Etude approfondie des noms et adjectifs composes en anglais : ordre des mots, regles d'invariabilite des adjectifs composes et formation du pluriel des noms composes."
+  }
 }

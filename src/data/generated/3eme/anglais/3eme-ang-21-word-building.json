@@ -1,254 +1,465 @@
 {
   "id": "3eme-ang-21-word-building",
   "niveau": "3eme",
-  "serie": "Tronc Commun",
+  "serie": "Collège — BFEM",
   "matiere": "anglais",
   "numero_chapitre": 21,
   "titre_chapitre": "La formation des mots (Word Building)",
   "duree_heures": 3,
+  "partie": "Partie 3 : Syntaxe et cohésion",
+  "resume_court": "Maîtrise de la dérivation lexicale (Word Building) pour le BFEM : préfixes négatifs et de répétition (un-, in-, im-, il-, ir-, dis-, mis-, re-), suffixes de noms (-tion, -ment, -ness, -ity, -er/-or), d’adjectifs (-ful, -less, -able, -ous) et d’adverbes (-ly), transformations orthographiques et méthode d’analyse syntaxique dans les exercices de Word Forms.",
   "objectifs_pedagogiques": [
-    "Former des contraires avec les préfixes négatifs (un-, in-, im-, il-, ir-, dis-, mis-)",
-    "Identifier la nature grammaticale attendue dans une phrase (nom, verbe, adjectif, adverbe)",
-    "Utiliser les suffixes courants pour dériver des noms (-tion, -ment, -ness, -ity), adjectifs (-ful, -less, -able) et adverbes (-ly)",
-    "Maîtriser les modifications orthographiques lors de l'ajout d'affixes"
+    "Former des contraires et exprimer la répétition ou l’erreur grâce aux préfixes un-, in-, im-, il-, ir-, dis-, mis- et re-",
+    "Dériver des noms, des adjectifs et des adverbes à l’aide des suffixes les plus fréquents du programme (-tion, -ment, -ness, -ful, -less, -able, -ly)",
+    "Identifier par le contexte grammatical la nature exacte du mot manquant (nom, verbe, adjectif ou adverbe)",
+    "Appliquer correctement les règles d’orthographe lors de l’ajout d’un suffixe (changement du -y en -i, chute du -e muet, doublement de consonne)",
+    "Réussir les exercices de Word Formation (Word Forms) de l’épreuve de Linguistic Competence du BFEM"
   ],
   "prerequis": [
-    "Connaissance des parties du discours de base en anglais (noun, verb, adjective, adverb)",
-    "Maîtrise des structures de phrases simples et complexes au BFEM",
-    "Vocabulaire fondamental acquis lors des classes de 6eme en 4eme"
+    "Identification des quatre grandes classes grammaticales en anglais (noun, verb, adjective, adverb)",
+    "Connaissance de la place des mots dans la phrase anglaise (déterminant + adjectif + nom ; verbe + adverbe)",
+    "Vocabulaire de base acquis de la 6ème à la 4ème"
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Complétez avec la forme correcte du mot entre parenthèses : \"Education is essential for the ____ (develop) of Senegal.\"",
+      "options": [
+        "developing",
+        "developed",
+        "development",
+        "developer"
+      ],
+      "correctIndex": 2,
+      "explanation": "Après l’article \"the\" et devant \"of\", il faut un nom abstrait : \"develop\" + \"-ment\" = \"development\"."
+    },
+    {
+      "question": "Quel préfixe négatif forme le contraire de \"possible\" et de \"regular\" ?",
+      "options": [
+        "inpossible / inregular",
+        "unpossible / unregular",
+        "impossible / irregular",
+        "dispossible / disregular"
+      ],
+      "correctIndex": 2,
+      "explanation": "Devant \"p/b/m\" on utilise \"im-\" (\"impossible\") ; devant \"r\" on utilise \"ir-\" (\"irregular\")."
+    },
+    {
+      "question": "Complétez : \"Moussa wrote his essay very ____ (careful).\"",
+      "options": [
+        "careful",
+        "careless",
+        "carefully",
+        "carefulness"
+      ],
+      "correctIndex": 2,
+      "explanation": "Pour préciser comment Moussa a écrit (modifier le verbe \"wrote\"), il faut un adverbe : \"careful\" + \"-ly\" = \"carefully\"."
+    }
   ],
   "sections": [
     {
-      "titre": "1. Les préfixes : modifier le sens sans changer la classe",
+      "titre": "1. Les préfixes : changer le sens sans changer la classe grammaticale",
       "explication_complete": [
-        "En anglais, la dérivation par préfixation consiste à placer un morphème lié au début d'un mot de base (radical) afin d'en modifier la signification. Contrairement aux suffixes, les préfixes modifient rarement la nature grammaticale du mot : un adjectif préfixé reste un adjectif, un verbe reste un verbe. L'objectif principal au niveau 3eme est de savoir exprimer la négation, l'opposé ou une action erronée.",
-        "Les préfixes négatifs ou privatifs les plus courants incluent 'un-', 'in-', 'im-', 'il-', 'ir-', 'dis-' et 'mis-'. Chacun obéit à des règles phonétiques et orthographiques strictes qu'il convient d'assimiler pour réussir les épreuves du BFEM.",
-        "Par exemple, le préfixe 'un-' s'applique largement aux adjectifs et parfois aux verbes ('happy' devient 'unhappy', 'lock' devient 'unlock'). Le préfixe 'dis-' exprime souvent l'opposition ou la privation ('agree' devient 'disagree', 'honest' devient 'dishonest')."
+        "En anglais, un préfixe (prefix) est un élément placé au DÉBUT d’un mot de base (appelé radical ou root) pour en modifier le sens. Contrairement aux suffixes, les préfixes ne changent généralement PAS la classe grammaticale du mot : un adjectif reste un adjectif (\"happy -> unhappy\"), un verbe reste un verbe (\"agree -> disagree\"), un nom reste un nom (\"honesty -> dishonesty\").",
+        "Au BFEM, les préfixes les plus évalués expriment la négation ou le contraire. Le préfixe le plus fréquent est \"un-\" (\"unhappy\", \"unfair\", \"uncomfortable\", \"unbelievable\", \"unable\", \"unemployment\"). Le préfixe \"dis-\" s’ajoute souvent à des verbes et à quelques adjectifs (\"disagree\", \"disappear\", \"disobey\", \"dishonest\", \"disadvantage\").",
+        "La famille \"in- / im- / il- / ir-\" suit une règle phonétique très simple à retenir : on emploie \"im-\" devant un mot commençant par p, b ou m (\"impossible\", \"impolite\", \"impatient\", \"immoral\") ; \"il-\" devant un mot commençant par l (\"illegal\", \"illiterate\") ; \"ir-\" devant un mot commençant par r (\"irregular\", \"irresponsible\") ; et \"in-\" dans les autres cas (\"incorrect\", \"incomplete\", \"independent\", \"invisible\").",
+        "Enfin, deux autres préfixes reviennent très régulièrement dans les textes et exercices de 3ème : \"mis-\" qui indique une erreur ou une mauvaise manière de faire (\"misunderstand\" = mal comprendre, \"misspell\" = mal orthographier, \"misbehave\" = mal se comporter), et \"re-\" qui indique la répétition (\"rewrite\" = réécrire, \"rebuild\" = reconstruire, \"reorganize\" = réorganiser, \"recycle\" = recycler)."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "Règles d'utilisation des préfixes négatifs",
-          "contenu": "On utilise 'im-' devant les mots commençant par p, b ou m (possible -> impossible). On utilise 'il-' devant l legal (legal -> illegal). On utilise 'ir-' devant r (regular -> irregular). 'In-' s'emploie pour les autres cas généraux (correct -> incorrect)."
-        },
-        {
-          "type": "METHODE",
-          "titre": "Comment identifier le bon préfixe pour un test de vocabulaire",
-          "contenu": "1. Analyser la première lettre du mot de base. 2. Appliquer la règle des consonnes doubles (l, r, p). 3. Vérifier si le mot dérivé existe dans l'usage courant en lisant la phrase dans son contexte."
+          "titre": "Règle phonétique des préfixes im-, il-, ir-, in-",
+          "contenu": "im- + p / m / b -> impossible, impolite, impatient.\nil- + l -> illegal, illiterate.\nir- + r -> irregular, irresponsible.\nin- (autres lettres) -> incorrect, independent, inactive.",
+          "conclusion": "Regardez toujours la première lettre du radical avant de choisir entre in-, im-, il- et ir-."
         },
         {
           "type": "EXEMPLE_RESOLU",
-          "titre": "Application du préfixe 'mis-'",
-          "contenu": "Le verbe 'understand' (comprendre) devient 'misunderstand' (mal comprendre). Le nom 'behavior' (comportement) devient 'misbehavior' (mauvaise conduite). Le préfixe 'mis-' indique toujours une action accomplie de manière incorrecte ou fautive."
+          "titre": "Distinguer dis-, mis- et re-",
+          "contenu": "1. Opposite / negation (dis-) : obey -> disobey (désobéir) ; honest -> dishonest (malhonnête).\n2. Wrongly / badly (mis-) : understand -> misunderstand (mal comprendre) ; behave -> misbehave (mal se conduire).\n3. Again (re-) : write -> rewrite (réécrire) ; read -> reread (relire).",
+          "conclusion": "Un élève qui \"misunderstands\" a mal compris ; un élève qui \"rewrites\" réécrit son texte."
         }
       ],
-      "formules": [
-        "Prefix + Base Word = Derived Word with opposite meaning (ex: un + happy = unhappy)"
-      ]
+      "formules": []
     },
     {
-      "titre": "2. Les suffixes : changer la nature grammaticale",
+      "titre": "2. Les suffixes nominaux : former des noms (-tion, -ment, -ness, -ity, -er/-or)",
       "explication_complete": [
-        "Les suffixes sont des affixes ajoutés à la fin d'un radical. Leur rôle fondamental en anglais est de transformer la classe grammaticale d'un mot. Par exemple, transformer un verbe en nom, ou un adjectif en adverbe. Cette transformation est essentielle pour réussir les exercices de 'word forms' au BFEM.",
-        "Pour former des noms (nouns), on utilise fréquemment les suffixes '-tion' ou '-sion' (souvent ajoutés à des verbes comme 'educate' qui devient 'education'), '-ment' ('develop' -> 'development'), '-ness' (ajouté aux adjectifs pour exprimer l'état, comme 'happy' -> 'happiness'), et '-ity' ('active' -> 'activity').",
-        "Pour former des adjectifs (adjectives), on emploie '-ful' (plein de, comme 'care' -> 'careful'), '-less' (privé de, comme 'care' -> 'careless'), et '-able' ou '-ible' (capable de, comme 'read' -> 'readable'). Enfin, le suffixe '-ly' transforme presque systématiquement un adjectif en adverbe de manière (quick -> quickly)."
+        "Contrairement au préfixe, un suffixe (suffix) se place à la FIN du radical et sert le plus souvent à CHANGER LA CLASSE GRAMMATICALE du mot : transformer un verbe en nom, un adjectif en nom, un nom en adjectif ou un adjectif en adverbe. C’est le cœur des exercices de \"Word Building\" au BFEM.",
+        "Pour transformer un VERBE en NOM d’action ou de résultat, les suffixes les plus productifs sont \"-tion / -ation / -sion\" et \"-ment\". Exemples : \"educate -> education\", \"pollute -> pollution\", \"protect -> protection\", \"inform -> information\", \"decide -> decision\", \"develop -> development\", \"improve -> improvement\", \"govern -> government\", \"punish -> punishment\", \"encourage -> encouragement\".",
+        "Pour transformer un ADJECTIF en NOM abstrait (exprimant un état ou une qualité), on emploie surtout \"-ness\" et \"-ity\". Exemples avec \"-ness\" : \"happy -> happiness\", \"kind -> kindness\", \"weak -> weakness\", \"ill -> illness\", \"sad -> sadness\", \"dark -> darkness\". Exemples avec \"-ity\" : \"possible -> possibility\", \"active -> activity\", \"equal -> equality\", \"responsible -> responsibility\". Retenez aussi \"-ance / -ence\" (\"important -> importance\", \"different -> difference\", \"silent -> silence\", \"patient -> patience\").",
+        "Pour désigner la PERSONNE qui fait l’action (nom d’agent ou métier), on ajoute \"-er\", \"-or\" ou \"-ist\" : \"teach -> teacher\", \"farm -> farmer\", \"write -> writer\", \"visit -> visitor\", \"act -> actor\", \"direct -> director\", \"science -> scientist\", \"journal -> journalist\"."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "Le suffixe d'adverbe -ly",
-          "contenu": "Pour former un adverbe de manière, on ajoute généralement '-ly' à l'adjectif. Si l'adjectif se termine par '-y' précédé d'une consonne, le 'y' se transforme en 'i' (happy -> happily)."
+          "titre": "Les suffixes pour former un NOM (Noun)",
+          "contenu": "Verbe -> Nom : -tion/-sion (education, decision), -ment (development, improvement), -er/-or (teacher, visitor).\nAdjectif -> Nom : -ness (happiness, illness), -ity (equality, responsibility), -ance/-ence (importance, patience).",
+          "conclusion": "En 3ème, si le mot entre parenthèses est un verbe ou un adjectif placé après \"the / a / my / of\", cherchez le suffixe nominal adapté."
         },
         {
-          "type": "ATTENTION",
-          "titre": "Pièges fréquents avec -ful et -less",
-          "contenu": "Les suffixes '-ful' et '-less' sont souvent des antonymes directs. 'Careful' (prudent) s'oppose à 'careless' (imprudent/négligent). Ne pas confondre la nature adjectivale de ces mots avec des adverbes."
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Familles de mots fréquentes au BFEM Sénégal",
+          "contenu": "educate (V) -> education (N)\ndevelop (V) -> development (N)\npollute (V) -> pollution (N)\nhappy (Adj) -> happiness (N)\nimportant (Adj) -> importance (N)\nprotect (V) -> protection (N)",
+          "conclusion": "Ces six familles apparaissent dans une très grande majorité des sujets sur l’école et l’environnement."
         }
       ],
-      "formules": [
-        "Verb + -tion/-ment = Noun",
-        "Adjective + -ness = Noun",
-        "Adjective + -ly = Adverb"
-      ]
+      "formules": []
     },
     {
-      "titre": "3. Pièges d’orthographe lors de la dérivation",
+      "titre": "3. Les suffixes adjectivaux et adverbiaux (-ful, -less, -able, -ous, -ly)",
       "explication_complete": [
-        "L'ajout d'un préfixe ou d'un suffixe entraîne parfois des modifications orthographiques qu'il ne faut pas négliger sous peine de perdre des points précieux lors de l'évaluation certificative.",
-        "La règle du 'y' final : lorsqu'un radical se termine par un 'y' précédé d'une consonne, ce 'y' change généralement en 'i' avant l'ajout d'un suffixe (sauf si le suffixe commence par 'i', comme '-ing'). Exemple : 'beauty' + 'ful' = 'beautiful'.",
-        "La règle du redoublement de la consonne finale : pour les mots d'une seule syllabe se terminant par une voyelle suivie d'une consonne, on double la consonne avant d'ajouter un suffixe commençant par une voyelle (ex: 'run' -> 'runner', 'big' -> 'bigger'). Pour les mots polysyllabiques, on double la consonne si l'accent tonique est sur la dernière syllabe."
+        "Pour former un ADJECTIF à partir d’un nom ou d’un verbe, les suffixes incontournables du programme de 3ème sont \"-ful\", \"-less\", \"-able / -ible\", \"-ous\", \"-al\" et \"-y\".",
+        "Le duo \"-ful\" et \"-less\" est particulièrement utile car il crée souvent des paires de contraires : \"-ful\" signifie « plein de / qui possède » et \"-less\" signifie « sans / privé de ». Par exemple : \"care -> careful (prudent) / careless (négligent)\", \"use -> useful (utile) / useless (inutile)\", \"help -> helpful (serviable) / helpless (impuissant)\", \"hope -> hopeful (plein d’espoir) / hopeless (désespéré)\", \"harm -> harmful (nocif) / harmless (inoffensif)\". Attention à l’orthographe : le suffixe \"-ful\" ne prend qu’UN SEUL \"l\" !",
+        "Le suffixe \"-able / -ible\" ajouté à un verbe signifie « qui peut être... » : \"drink -> drinkable\" (potable), \"comfort -> comfortable\", \"believe -> believable\", \"enjoy -> enjoyable\", \"understand -> understandable\". Les suffixes \"-ous\" (\"danger -> dangerous\", \"fame -> famous\", \"courage -> courageous\"), \"-al\" (\"nation -> national\", \"tradition -> traditional\", \"environment -> environmental\") et \"-y\" (\"rain -> rainy\", \"sun -> sunny\", \"health -> healthy\", \"noise -> noisy\") complètent la panoplie essentielle.",
+        "Enfin, pour former un ADVERBE de manière (répondant à la question « comment ? »), on ajoute le suffixe \"-ly\" à un adjectif : \"quick -> quickly\", \"slow -> slowly\", \"careful -> carefully\", \"quiet -> quietly\", \"serious -> seriously\". Attention aux rares adverbes irréguliers à connaître au BFEM : \"good -> well\", \"fast -> fast\", \"hard -> hard\" (car \"hardly\" signifie « à peine » et non « durement » !)."
       ],
       "encadres": [
         {
           "type": "ATTENTION",
-          "titre": "La chute du 'e' final",
-          "contenu": "Un radical se terminant par un 'e' muet perd généralement ce 'e' devant un suffixe commençant par une voyelle (-able, -ed, -ing). Exemple : 'write' + 'able' = 'readable' (le e disparaît)."
+          "titre": "Pièges d’orthographe avec -ful et -ly",
+          "contenu": "1. \"-ful\" ne prend qu’un seul L : \"useful\", \"careful\", \"beautiful\" (jamais \"beautifull\").\n2. Quand on ajoute \"-ly\" à un adjectif en \"-l\", il y a DEUX L : \"careful + ly = carefully\", \"beautiful + ly = beautifully\".\n3. Adverbe de \"good\" = \"well\" ; adverbe de \"fast\" = \"fast\" ; \"hard\" = dur / durement (≠ hardly = à peine).",
+          "conclusion": "Relisez toujours l’orthographe des \"l\" doubles dans les adverbes en -ly."
+        },
+        {
+          "type": "REGLE",
+          "titre": "Modifications orthographiques lors de la suffixation",
+          "contenu": "1. Consonne + Y -> I avant un suffixe : happy -> happiness / happily ; beauty -> beautiful ; easy -> easily.\n2. Chute du -e muet devant une voyelle : fame -> famous ; create -> creative ; educate -> education.\n3. Doublement de consonne (mot court CVC) : sun -> sunny ; run -> runner ; big -> bigger.",
+          "conclusion": "Appliquez systématiquement la règle du Y -> I (happy -> happily, easy -> easily)."
         }
       ],
-      "formules": [
-        "Consonant + y + suffix -> i + suffix (ex: beauty -> beautiful)"
-      ]
+      "formules": []
+    },
+    {
+      "titre": "4. Méthode infaillible pour réussir les exercices de Word Forms au BFEM",
+      "explication_complete": [
+        "Dans l’épreuve de Linguistic Competence du BFEM, l’exercice de Word Formation (ou Word Forms) présente un texte ou des phrases à trous avec un mot racine entre parenthèses à la fin de la ligne ou dans le blanc. Pour trouver la bonne réponse sans deviner au hasard, il suffit d’appliquer une méthode rigoureuse en trois étapes.",
+        "Étape 1 — Analyser la position syntaxique du trou pour déterminer la CLASSE GRAMMATICALE attendue. Si le trou est précédé d’un article ou déterminant (\"a, an, the, this, my, their, much, many\") ou d’une préposition (\"of, for, in, about\") et non suivi d’un nom, il faut un NOM (\"the ____ of Senegal\" -> development). Si le trou est placé juste avant un nom ou après le verbe \"be / become / feel / seem\", il faut un ADJECTIF (\"a ____ student\" -> careful ; \"she is ____\" -> happy). Si le trou modifie un verbe, un adjectif ou toute la phrase, il faut un ADVERBE (\"he spoke ____\" -> politely).",
+        "Étape 2 — Vérifier le SENS de la phrase (positif ou négatif ?). C’est le piège classique du BFEM : la classe grammaticale ne suffit pas, il faut aussi lire le contexte pour savoir si un préfixe négatif (\"un-, im-, dis-, il-\") ou le suffixe \"-less\" est nécessaire. Comparez : \"Thanks to his ____ (care), he avoided the accident\" (-> carefulness) et \"Because of his ____ (care) driving, he caused an accident\" (-> careless).",
+        "Étape 3 — Vérifier le singulier/pluriel (pour un nom) et l’orthographe finale (règle du -y -> -i, un seul \"l\" dans -ful, deux \"l\" dans -fully). En suivant ces trois étapes, l’exercice de Word Building devient une source de points très faciles le jour du BFEM."
+      ],
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "Grille de repérage rapide de la classe grammaticale",
+          "contenu": "Déterminant (a/the/my) + ____ (+ of / verbe) -> NOM.\nDéterminant + ____ + Nom OU be/seem/feel + ____ -> ADJECTIF.\nVerbe + ____ OU ____ + Adjectif -> ADVERBE (-ly).\nSujet + ____ + Complément -> VERBE.",
+          "conclusion": "Regardez toujours le mot juste AVANT et le mot juste APRÈS le blanc."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Résoudre un item de BFEM pas à pas",
+          "contenu": "Phrase : \"It is ____ (possible) to succeed at the BFEM without revising.\"\n1. Après \"It is\" -> il faut un ADJECTIF.\n2. Sens de la phrase : \"without revising\" indique une impossibilité -> sens NÉGATIF.\n3. \"possible\" commence par \"p\" -> préfixe \"im-\".\nRéponse : \"impossible\".",
+          "conclusion": "Classe grammaticale + Sens (positif/négatif) + Orthographe = 100 % de réussite."
+        }
+      ],
+      "formules": []
     }
   ],
   "exercices": [
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Formation de contraires",
-      "enonce": "Complete the sentences by forming the opposite of the adjectives in parentheses using the correct negative prefix (un-, in-, im-, il-, ir-, dis-). 1. Modou was (patient) when the bus from Pikine was delayed. 2. It is (legal) to throw household waste in the streets of Dakar. 3. Fatou felt (happy) because she missed her history test.",
+      "titre": "Former des contraires avec les préfixes négatifs",
+      "enonce": "Ajoutez le préfixe négatif approprié (un-, in-, im-, il-, ir-, dis-, mis-) pour former le contraire ou le sens erroné de chaque mot :\n1. happy -> ________\n2. possible -> ________\n3. honest -> ________\n4. legal -> ________\n5. regular -> ________\n6. correct -> ________\n7. understand (mal comprendre) -> ________\n8. polite -> ________",
       "corrige_etapes": [
-        "Identifier la nature et la première lettre du mot entre parenthèses.",
-        "Pour 'patient' (commençant par p), utiliser le préfixe 'im-' -> impatient.",
-        "Pour 'legal' (commençant par l), utiliser le préfixe 'il-' -> illegal.",
-        "Pour 'happy' (adjectif courant), utiliser le préfixe 'un-' -> unhappy."
+        "1. unhappy (préfixe général \"un-\").",
+        "2. impossible (commence par \"p\" -> \"im-\").",
+        "3. dishonest (préfixe \"dis-\").",
+        "4. illegal (commence par \"l\" -> \"il-\").",
+        "5. irregular (commence par \"r\" -> \"ir-\").",
+        "6. incorrect (préfixe \"in-\").",
+        "7. misunderstand (\"mis-\" = de manière erronée).",
+        "8. impolite (commence par \"p\" -> \"im-\")."
       ],
       "necessite_schema": false
     },
     {
       "numero": 2,
       "type": "Application",
-      "titre": "Transformation des classes grammaticales",
-      "enonce": "Derive a noun from the verb or adjective in brackets to fill in the blank. 1. The (develop) of Saint-Louis requires active youth participation. 2. Education brings great (happy) to families in rural areas. 3. The teacher was impressed by the student's (create) in drawing.",
+      "titre": "Dériver des noms, adjectifs et adverbes avec les suffixes",
+      "enonce": "Transformez chaque mot selon la classe grammaticale demandée entre parenthèses :\n1. educate -> ________ (Nom)\n2. develop -> ________ (Nom)\n3. happy -> ________ (Nom)\n4. beauty -> ________ (Adjectif)\n5. danger -> ________ (Adjectif)\n6. quick -> ________ (Adverbe)\n7. easy -> ________ (Adverbe)\n8. care -> ________ (Adjectif négatif = négligent)",
       "corrige_etapes": [
-        "Analyser la fonction dans la phrase : après 'The', on attend un nom.",
-        "1. 'develop' + '-ment' donne 'development'.",
-        "2. 'happy' + '-ness' donne 'happiness' (le y devient i).",
-        "3. 'create' + '-ion' donne 'creation'."
+        "1. education (chute du -e final + -ion).",
+        "2. development (verbe + -ment).",
+        "3. happiness (y -> i + -ness).",
+        "4. beautiful (y -> i + -ful, avec un seul \"l\").",
+        "5. dangerous (nom + -ous).",
+        "6. quickly (adjectif + -ly).",
+        "7. easily (y -> i + -ly).",
+        "8. careless (nom + -less)."
       ],
       "necessite_schema": false
     },
     {
       "numero": 3,
       "type": "Approfondissement",
-      "titre": "Choix du suffixe adjectival",
-      "enonce": "Complete the gaps with an adjective formed from the root word in capitals. 1. Driving on the national road during the rainy season can be very [DANGER]. 2. Aminata lost her phone because she was [CARE]. 3. This novel about the history of the Sine Saloum kingdom is very [INTEREST].",
+      "titre": "Compléter des phrases avec la bonne forme dérivée",
+      "enonce": "Mettez le mot entre parenthèses à la forme grammaticale qui convient au contexte :\n1. The ________ (protect) of forests is vital in Senegal.\n2. Fatou answered all the questions ________ (correct).\n3. Throwing plastic bags in the sea is very ________ (harm) to fish.\n4. Never be ________ (respect) towards your teachers and parents.\n5. Saint-Louis is a ________ (fame) historical city.\n6. Regular revision brings great ________ (improve) in English.",
       "corrige_etapes": [
-        "1. Le mot 'DANGER' doit devenir un adjectif exprimant une qualité : 'dangerous' (suffixe -ous).",
-        "2. Le contexte indique une absence d'attention : 'careless' (suffixe -less).",
-        "3. Le participe présent employé comme adjectif ou suffixe adjectival : 'interesting'."
+        "1. protection (après \"The\" et devant \"of\" -> nom).",
+        "2. correctly (modifie le verbe \"answered\" -> adverbe en -ly).",
+        "3. harmful (après \"is very\" -> adjectif signifiant \"nocif\").",
+        "4. disrespectful (après \"Never be\" -> adjectif négatif : \"dis-\" + \"respect\" + \"-ful\").",
+        "5. famous (devant \"historical city\" -> adjectif ; chute du -e final de \"fame\").",
+        "6. improvement (après l’adjectif \"great\" -> nom en -ment)."
       ],
       "necessite_schema": false
     },
     {
       "numero": 4,
-      "type": "Sujet_Examen",
-      "titre": "Texte à trous complet (BFEM style)",
-      "enonce": "Read the passage and transform the words in brackets to complete the text correctly. Last week, a major conference was held in Diamniadio concerning economic (1. GROW). Many international delegates attended the meeting. They discussed the importance of (2. RELIABLE) energy sources in West Africa. Despite some minor (3. AGREE) between experts, the summit concluded (4. SUCCESS) with new funding agreements worth 50 billion FCFA.",
+      "type": "Approfondissement",
+      "titre": "Distinguer sens positif et sens négatif en contexte",
+      "enonce": "Complétez chaque paire de phrases en dérivant correctement le mot entre parenthèses :\n1. (care) Always be ________ when crossing the road in Dakar ; ________ drivers cause accidents.\n2. (use) A bilingual dictionary is very ________ for 3ème pupils, but a broken pen is ________.\n3. (agree) We all ________ that education is important, so nobody can ________ with that idea.\n4. (write) My essay had too many mistakes, so Mr Ndiaye asked me to ________ it ________ (neat).",
       "corrige_etapes": [
-        "1. 'GROW' (verbe) transformé en nom après 'economic' -> 'growth'.",
-        "2. 'RELIABLE' transformé en nom d'état -> 'reliability' (suffixe -ity).",
-        "3. 'AGREE' transformé en nom exprimant le désaccord -> 'disagreement'.",
-        "4. 'SUCCESS' transformé en adverbe pour qualifier la conclusion -> 'successfully'."
+        "1. careful (prudent) / careless (négligents, imprudents).",
+        "2. useful (utile) / useless (inutile).",
+        "3. agree (sommes d’accord) / disagree (être en désaccord).",
+        "4. rewrite (réécrire : préfixe \"re-\") / neatly (proprement : adverbe en -ly)."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "Type BFEM — Linguistic Competence (Word Forms in Context)",
+      "enonce": "Complete the following passage by putting the words in brackets into the right form (add a prefix, a suffix, or both).\n\"In Senegal, youth (1. educate) ________ is a top priority for the (2. govern) ________. However, some pupils still think it is (3. possible) ________ to learn English (4. easy) ________. That is completely (5. correct) ________! With daily practice and (6. determine) ________, every student can make rapid progress. Teachers are always (7. help) ________ and encourage pupils to speak (8. confident) ________ in class. Remember: being (9. care) ________ during the exam can cost you valuable points, whereas serious preparation leads to (10. happy) ________ and success.\"",
+      "corrige_etapes": [
+        "1. education (nom : sujet de \"is\").",
+        "2. government (nom après \"the\").",
+        "3. impossible (adjectif négatif : le contexte \"However... That is completely incorrect\" indique un préjugé négatif).",
+        "4. easily (adverbe modifiant \"learn\" ; y -> i + ly).",
+        "5. incorrect (adjectif négatif après \"completely\").",
+        "6. determination (nom coordonné à \"daily practice\").",
+        "7. helpful (adjectif après \"are always\").",
+        "8. confidently (adverbe modifiant \"speak\").",
+        "9. careless (adjectif négatif : \"can cost you valuable points\").",
+        "10. happiness (nom coordonné à \"success\" ; y -> i + ness)."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Type BFEM — Reading Comprehension & Writing",
+      "enonce": "TEXT : \"Air and plastic pollution are becoming serious environmental problems in big African cities. Careless behaviour, such as throwing rubbish in the streets, makes neighbourhoods dirty and unhealthy. Fortunately, many young Senegalese volunteers are acting responsibly. They organize awareness campaigns to explain the importance of recycling and tree planting. Their determination shows that it is not impossible to build cleaner, more comfortable cities for future generations.\"\n\nQUESTIONS :\n1. Find in the text: (a) a word with a negative prefix ; (b) an adjective ending in \"-less\" ; (c) a noun ending in \"-tion\" ; (d) an adverb ending in \"-ly\".\n2. According to the text, what makes neighbourhoods dirty and unhealthy?\n3. Writing (60–80 words): Write a short paragraph explaining how students can protect the environment in their school. Use at least FIVE derived words (for example: pollution, protection, environmental, careless, helpful, responsibly, recycle, unhealthy).",
+      "corrige_etapes": [
+        "1. (a) unhealthy ou impossible ; (b) Careless ; (c) pollution ou determination ; (d) Fortunately ou responsibly.",
+        "2. Careless behaviour, such as throwing rubbish in the streets, makes neighbourhoods dirty and unhealthy.",
+        "3. Exemple de production écrite niveau BFEM (75 mots) : \"The protection of our school environment is everyone’s responsibility. First, students must avoid careless behaviour like throwing plastic bags in the schoolyard, because pollution makes our CEM dirty and unhealthy. Instead, we should act responsibly by putting rubbish in dustbins and recycling paper. Organizing tree-planting days is also very helpful and enjoyable. If pupils work together seriously, it is not impossible to create a clean, beautiful and comfortable school for all.\"",
+        "Vérification : 11 mots dérivés bien orthographiés (protection, responsibility, careless, pollution, unhealthy, responsibly, recycling, helpful, enjoyable, seriously, impossible, beautiful, comfortable)."
       ],
       "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "Which negative prefix is correctly added to the adjective 'regular'?",
+      "question": "Quel préfixe forme le contraire de \"polite\" ?",
       "options": [
-        "unregular",
-        "inregular",
-        "irregular",
-        "disregular"
+        "unpolite",
+        "inpolite",
+        "impolite",
+        "dispolite"
       ],
       "correctIndex": 2,
-      "explanation": "Le préfixe 'ir-' s'emploie devant les mots commençant par la lettre 'r'."
+      "explanation": "Devant la lettre \"p\", on utilise le préfixe \"im-\" : \"impolite\"."
     },
     {
-      "question": "What is the correct noun form of the verb 'educate'?",
+      "question": "Quel préfixe forme le contraire de \"legal\" ?",
       "options": [
-        "educatement",
-        "education",
-        "educatity",
-        "educatness"
-      ],
-      "correctIndex": 1,
-      "explanation": "Le suffixe nominal standard pour le verbe 'educate' est '-tion'."
-    },
-    {
-      "question": "Which suffix forms an adjective meaning 'without danger' or 'free from danger'?",
-      "options": [
-        "-ful",
-        "-able",
-        "-less",
-        "-ly"
+        "unlegal",
+        "inlegal",
+        "illegal",
+        "irlegal"
       ],
       "correctIndex": 2,
-      "explanation": "Le suffixe '-less' exprime l'absence ou la privation (ex: harmless)."
+      "explanation": "Devant la lettre \"l\", on utilise \"il-\" : \"illegal\"."
     },
     {
-      "question": "How do you form the adverb from the adjective 'quick'?",
+      "question": "Que signifie le préfixe \"re-\" dans \"rewrite\" et \"rebuild\" ?",
       "options": [
-        "quicken",
-        "quickness",
-        "quickly",
-        "quick"
+        "Le contraire",
+        "Faire mal",
+        "Faire à nouveau",
+        "Sans"
       ],
       "correctIndex": 2,
-      "explanation": "On ajoute simplement '-ly' à l'adjectif qualificatif pour obtenir l'adverbe de manière."
+      "explanation": "Le préfixe \"re-\" indique la répétition (écrire à nouveau, reconstruire)."
     },
     {
-      "question": "Which prefix should be placed before 'possible' to form its antonym?",
+      "question": "Quelle est l’orthographe correcte du nom dérivé de \"happy\" ?",
       "options": [
-        "unpossible",
-        "impossible",
-        "inpossible",
-        "mispossible"
+        "happyness",
+        "happiness",
+        "happiment",
+        "happition"
       ],
       "correctIndex": 1,
-      "explanation": "Devant la consonne 'p', on utilise le préfixe négatif 'im-'."
+      "explanation": "Le \"-y\" précédé d’une consonne devient \"-i\" avant \"-ness\" : \"happiness\"."
     },
     {
-      "question": "What happens to the 'y' at the end of 'happy' when adding '-ness'?",
+      "question": "Complétez : \"This exercise is very ____ (use) for preparing the BFEM.\"",
       "options": [
-        "It stays unchanged.",
-        "It changes into an 'i' (happiness).",
-        "It drops completely without replacement.",
-        "It doubles."
+        "usefull",
+        "useful",
+        "using",
+        "usefulness"
       ],
       "correctIndex": 1,
-      "explanation": "Le 'y' précédé d'une consonne se transforme en 'i' avant l'ajout de suffixes comme '-ness'."
+      "explanation": "Adjectif signifiant \"utile\" : \"useful\" (un seul \"l\" !)."
+    },
+    {
+      "question": "Complétez : \"She listened to the instructions very ____ (careful).\"",
+      "options": [
+        "careful",
+        "carefuly",
+        "carefully",
+        "careless"
+      ],
+      "correctIndex": 2,
+      "explanation": "Adverbe modifiant \"listened\" : \"careful\" + \"-ly\" = \"carefully\" (deux \"l\")."
+    },
+    {
+      "question": "Quel est le contraire de \"agree\" ?",
+      "options": [
+        "unagree",
+        "inagree",
+        "disagree",
+        "misagree"
+      ],
+      "correctIndex": 2,
+      "explanation": "Le contraire de \"agree\" est \"disagree\"."
+    },
+    {
+      "question": "Complétez : \"The ____ (pollute) of the ocean threatens marine life.\"",
+      "options": [
+        "pollute",
+        "polluted",
+        "pollution",
+        "polluting"
+      ],
+      "correctIndex": 2,
+      "explanation": "Après \"The\" et devant \"of\", il faut un nom : \"pollution\"."
+    },
+    {
+      "question": "Que signifie \"misunderstand\" ?",
+      "options": [
+        "Comprendre parfaitement",
+        "Mal comprendre",
+        "Comprendre à nouveau",
+        "Refuser de comprendre"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le préfixe \"mis-\" exprime l’erreur : \"misunderstand\" = mal comprendre."
+    },
+    {
+      "question": "Complétez : \"Is the water in this well ____ (drink)?\"",
+      "options": [
+        "drinkful",
+        "drinkable",
+        "drinkment",
+        "drinkly"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le suffixe \"-able\" signifie \"qui peut être bu\" : \"drinkable\" (potable)."
+    },
+    {
+      "question": "Quel est l’adverbe correspondant à l’adjectif \"good\" ?",
+      "options": [
+        "goodly",
+        "goodness",
+        "well",
+        "better"
+      ],
+      "correctIndex": 2,
+      "explanation": "L’adverbe de manière correspondant à \"good\" est irrégulier : \"well\" (\"She speaks English well\")."
+    },
+    {
+      "question": "Complétez : \"Leaving the tap open all day is very ____ (responsible).\"",
+      "options": [
+        "unresponsible",
+        "inresponsible",
+        "irresponsible",
+        "disresponsible"
+      ],
+      "correctIndex": 2,
+      "explanation": "Devant un mot commençant par \"r\", on emploie le préfixe \"ir-\" : \"irresponsible\"."
     }
   ],
   "fiche_memo": [
-    "Un préfixe se place au début du mot et modifie le sens général sans changer sa classe grammaticale.",
-    "Les préfixes négatifs courants incluent un-, in-, im-, il-, ir-, dis- et mis-.",
-    "Le préfixe 'im-' s'utilise devant p, b, m ; 'il-' devant l ; 'ir-' devant r.",
-    "Un suffixe se place à la fin du radical et modifie la nature grammaticale du mot (nom, adjectif, verbe, adverbe).",
-    "Les suffixes '-tion', '-ment', '-ness' et '-ity' permettent de former des noms.",
-    "Les suffixes '-ful', '-less' et '-able' permettent de former des adjectifs.",
-    "Le suffixe '-ly' permet de former des adverbes de manière à partir d'adjectifs."
+    "Préfixe (au début du mot) = change le SENS (souvent contraire, erreur ou répétition) sans changer la classe grammaticale.",
+    "Préfixes négatifs : im- (+ p/m/b : impossible), il- (+ l : illegal), ir- (+ r : irregular), in- (incorrect), un- (unhappy), dis- (disagree, dishonest).",
+    "Préfixes d’action : mis- = mal faire (misunderstand, misspell) ; re- = refaire (rewrite, recycle).",
+    "Suffixes de NOMS : -tion/-sion (education, decision), -ment (development, government), -ness (happiness, illness), -ity (responsibility), -er/-or (teacher, visitor).",
+    "Suffixes d’ADJECTIFS : -ful (plein de : careful, useful — 1 seul L), -less (sans : careless, useless), -able (drinkable, comfortable), -ous (famous, dangerous), -al (national).",
+    "Suffixe d’ADVERBE : -ly (quickly, carefully — 2 L si l’adjectif finit par -l). Irréguliers : good -> well, fast -> fast, hard -> hard.",
+    "Orthographe : consonne + y -> i devant suffixe (happy -> happiness / happily ; beauty -> beautiful) ; chute du -e muet devant voyelle (fame -> famous).",
+    "Méthode BFEM en 3 étapes : 1) Classe grammaticale selon la place ; 2) Sens positif ou négatif selon le contexte ; 3) Vérification orthographique."
   ],
   "lexique": [
     {
-      "terme": "Affix",
-      "definition": "Morphème (préfixe ou suffixe) ajouté à un radical pour former un nouveau mot."
+      "terme": "Root / Base word",
+      "definition": "Mot de base (radical) auquel on ajoute un préfixe et/ou un suffixe pour former un nouveau mot."
     },
     {
-      "terme": "Prefix",
-      "definition": "Affixe placé au début d'un mot de base pour modifier son sens ou exprimer la négation."
+      "terme": "Prefix (préfixe)",
+      "definition": "Élément placé avant le radical pour modifier le sens (un-, im-, dis-, mis-, re-)."
     },
     {
-      "terme": "Suffix",
-      "definition": "Affixe placé à la fin d'un mot de base qui modifie souvent sa nature grammaticale."
+      "terme": "Suffix (suffixe)",
+      "definition": "Élément placé après le radical qui change généralement la classe grammaticale (-tion, -ment, -ness, -ful, -ly)."
     },
     {
-      "terme": "Root word / Radical",
-      "definition": "Mot de base originel auquel on ajoute des affixes."
+      "terme": "Word building / Word forms",
+      "definition": "Procédé de formation de mots dérivés et exercice classique du BFEM consistant à adapter un mot au contexte."
     },
     {
-      "terme": "Derivation",
-      "definition": "Processus de création de nouveaux mots par l'ajout de préfixes ou de suffixes."
+      "terme": "Noun suffix",
+      "definition": "Suffixe servant à former un nom (-tion, -ment, -ness, -ity, -ance/-ence, -er/-or)."
     },
     {
-      "terme": "Part of speech",
-      "definition": "Catégorie grammaticale d'un mot (nom, verbe, adjectif, adverbe, etc.)."
+      "terme": "Adjective suffix",
+      "definition": "Suffixe servant à former un adjectif (-ful, -less, -able, -ous, -al, -y)."
+    },
+    {
+      "terme": "Adverb of manner",
+      "definition": "Adverbe indiquant comment une action est accomplie, formé le plus souvent avec -ly (carefully, easily)."
+    },
+    {
+      "terme": "Antonym (contraire)",
+      "definition": "Mot de sens opposé, souvent formé à l’aide d’un préfixe négatif ou du suffixe -less."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Préfixes",
+      "front": "Quelle est la règle des préfixes im-, il-, ir- et in- ?",
+      "back": "im- devant p/m/b (impossible), il- devant l (illegal), ir- devant r (irregular), in- pour les autres cas (incorrect)."
+    },
+    {
+      "tag": "Sens",
+      "front": "Que signifient les préfixes \"mis-\" et \"re-\" ?",
+      "back": "\"mis-\" = faire mal / par erreur (misunderstand, misbehave). \"re-\" = faire à nouveau (rewrite, rebuild)."
+    },
+    {
+      "tag": "Noms",
+      "front": "Donne les noms dérivés de : educate, develop, happy, important, pollute.",
+      "back": "education, development, happiness, importance, pollution."
+    },
+    {
+      "tag": "Adjectifs",
+      "front": "Quelle différence entre \"-ful\" et \"-less\" ? Donne deux paires d’exemples.",
+      "back": "\"-ful\" = plein de (1 seul L) ; \"-less\" = sans. Ex : careful / careless ; useful / useless ; helpful / helpless."
+    },
+    {
+      "tag": "Orthographe",
+      "front": "Forme les adverbes de : quick, easy, careful, good.",
+      "back": "quickly, easily (y -> i), carefully (2 L), well (irrégulier)."
+    },
+    {
+      "tag": "Méthode BFEM",
+      "front": "Comment savoir s’il faut un nom, un adjectif ou un adverbe dans un trou ?",
+      "back": "Après \"the/a/my\" (+ of) -> NOM. Devant un nom ou après \"be\" -> ADJECTIF. Pour modifier un verbe (\"speak ____\") -> ADVERBE."
     }
   ],
   "metadata_future": {
     "wolof_pret": false
-  },
-  "partie": "Programme officiel",
-  "resume_court": "Etude approfondie de la formation des mots en anglais (Word Building) ciblant l'usage des préfixes négatifs et des suffixes grammaticaux pour le BFEM."
+  }
 }

@@ -1,260 +1,451 @@
 {
   "id": "3eme-ang-11-comparatives-superlatives",
   "niveau": "3eme",
-  "serie": "Tronc Commun",
+  "serie": "Collège — BFEM",
   "matiere": "anglais",
   "numero_chapitre": 11,
   "titre_chapitre": "Comparatifs et superlatifs",
   "duree_heures": 4,
+  "partie": "Partie 2 : Transformations de la phrase",
+  "resume_court": "Maîtrise complète des comparatifs et superlatifs en anglais au niveau BFEM : adjectifs courts, longs et irréguliers, égalité et infériorité, doubles comparatifs de progression et de proportion, ainsi que les nuances d'intensité et la comparaison des adverbes.",
   "objectifs_pedagogiques": [
-    "Former les comparatifs et superlatifs des adjectifs courts, longs et irréguliers",
-    "Exprimer l egalite et l inferiorite",
-    "Utiliser les doubles comparatifs pour exprimer la progression et la proportion"
+    "Former sans erreur les comparatifs et superlatifs des adjectifs courts, longs et irréguliers en respectant les règles orthographiques.",
+    "Exprimer l'égalité (as...as), la non-égalité (not as/so...as) et l'infériorité (less...than, the least) dans des phrases complexes.",
+    "Construire les doubles comparatifs de progression (-er and -er / more and more) et de proportion (the + comparatif..., the + comparatif...).",
+    "Nuancer une comparaison avec des modifieurs (much, far, a bit, by far) et choisir correctement entre in et of après un superlatif.",
+    "Réussir les exercices de réécriture (Sentence Transformation) et de production écrite de l'épreuve d'anglais du BFEM."
   ],
   "prerequis": [
-    "Connaissance de la structure de base de la phrase en anglais",
-    "Identification des adjectifs et de leurs fonctions elementaires",
-    "Maitrise des notions de quantite et de qualite au niveau du cycle moyen"
+    "Connaître la place et le rôle de l'adjectif qualificatif et de l'adverbe dans une phrase simple en anglais.",
+    "Savoir identifier les syllabes prononcées dans un mot anglais courant (monosyllabique vs polysyllabique).",
+    "Maîtriser les temps usuels (présent simple, prétérit, futur) pour rédiger des comparaisons cohérentes."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Quelle est la forme correcte du comparatif de supériorité de l'adjectif « busy » ?",
+      "options": [
+        "more busy than",
+        "busyer than",
+        "busier than",
+        "the busiest than"
+      ],
+      "correctIndex": 2,
+      "explanation": "Un adjectif de deux syllabes terminé par -y précédé d'une consonne est traité comme un adjectif court : le -y devient -i avant -er (busier than)."
+    },
+    {
+      "question": "Complétez : « Saint-Louis is ... peaceful ... Dakar. » (supériorité)",
+      "options": [
+        "peacefuler / than",
+        "more / than",
+        "most / than",
+        "as / than"
+      ],
+      "correctIndex": 1,
+      "explanation": "« Peaceful » est un adjectif long (2 syllabes sans terminaison -y/-le/-ow/-er) : on emploie « more + adjectif + than »."
+    },
+    {
+      "question": "Quelle phrase traduit correctement « Plus tu révises, meilleures sont tes notes » ?",
+      "options": [
+        "More you revise, better your marks are.",
+        "The more you revise, the better your marks are.",
+        "The most you revise, the best your marks are.",
+        "As more you revise, as better your marks are."
+      ],
+      "correctIndex": 1,
+      "explanation": "La proportion se construit obligatoirement avec « The + comparatif..., the + comparatif... »."
+    }
   ],
   "sections": [
     {
-      "titre": "1. Adjectifs courts, longs et irreguliers",
+      "titre": "1. Adjectifs courts, longs et irréguliers : formation et orthographe",
       "explication_complete": [
-        "L expression de la comparaison en anglais depend fondamentalement de la structure syllabique de l adjectif qualifiant. On distingue ainsi les adjectifs dits courts de ceux dits longs, auxquels s ajoutent des cas irreguliers incontournables.",
-        "Pour les adjectifs courts, c est-a-dire composes d une seule syllabe ou de deux syllabes se terminant par -y, -le, -ow ou -er, le comparatif de superiorite se forme en ajoutant le suffixe -er suivi de la conjonction than. Le superlatif se construit quant a lui en faisant preceder l adjectif modifie par l article defini the et en lui apposant le suffixe -est.",
-        "Pour les adjectifs longs, comprenant deux syllabes ou plus et ne respectant pas les criteres des adjectifs courts, l operation morphologique change. On utilise l adverbe more pour le comparatif de superiorite et the most pour le superlatif, places immediatement avant l adjectif qui demeure inchange.",
-        "Enfin, certains adjectifs courants possedent des formes irregulieres qu il convient d memoriser strictement, telles que good, bad ou far, dont les derivations en comparatif et superlatif echappent aux regles generales de suffixation ou de prefixation."
+        "En anglais, la manière de former le comparatif de supériorité (pour comparer deux éléments) et le superlatif de supériorité (pour situer un élément au sommet d'un groupe d'au moins trois éléments) dépend avant tout du nombre de syllabes prononcées de l'adjectif. On classe les adjectifs en trois catégories : les adjectifs courts, les adjectifs longs et les adjectifs irréguliers. Comprendre ce classement évite la faute la plus fréquente au BFEM, qui consiste à mélanger les deux systèmes (par exemple *more taller* ou *the most biggest*).",
+        "Les adjectifs courts regroupent tous les adjectifs d'une seule syllabe (tall, fast, hot, large, cheap) ainsi que les adjectifs de deux syllabes se terminant par -y (happy, busy, easy, heavy), et certains adjectifs courants en -er, -le ou -ow (clever, simple, narrow). Au comparatif de supériorité, on ajoute le suffixe -er suivi de la conjonction than : « Thiès is smaller than Dakar. » Au superlatif, on place l'article défini the devant l'adjectif muni du suffixe -est : « Dakar is the biggest city in Senegal. » Attention aux modifications orthographiques : un adjectif déjà terminé par -e ne prend que -r ou -st (large -> larger -> the largest) ; un adjectif court terminé par consonne + voyelle brève + consonne double sa consonne finale (big -> bigger -> the biggest ; hot -> hotter -> the hottest) ; un adjectif terminé par consonne + y change le -y en -i (easy -> easier -> the easiest).",
+        "Les adjectifs longs comprennent tous les autres adjectifs de deux syllabes (modern, famous, careful, useful, crowded) et tous les adjectifs de trois syllabes ou plus (expensive, intelligent, interesting, comfortable, difficult). Ils restent totalement invariables : on place simplement more devant eux pour le comparatif de supériorité (more ... than) et the most pour le superlatif (the most ...). Par exemple : « A tablet is more expensive than a notebook, but a laptop is the most expensive device in the shop. » Les participes employés comme adjectifs (tired, bored, interesting, exciting) suivent toujours la règle des adjectifs longs, même lorsqu'ils semblent courts à l'oreille (more tired than).",
+        "Enfin, un petit groupe d'adjectifs très fréquents possède des formes entièrement irrégulières à mémoriser sans hésitation : good -> better -> the best ; bad -> worse -> the worst ; far -> farther/further -> the farthest/the furthest ; little (quantité) -> less -> the least ; many / much -> more -> the most. Notons une nuance utile : farther s'utilise surtout pour une distance physique (Tambacounda is farther from Dakar than Kaolack), tandis que further s'emploie aussi au sens figuré de « supplémentaire » (For further information, ask the principal). De même, old donne older / the oldest en général, mais elder / the eldest uniquement pour comparer l'âge de membres d'une même famille devant un nom (my elder sister)."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "Formation generale des comparatifs et superlatifs",
-          "contenu": "Adjectifs courts (1 syllabe) : Adjectif + -er + than (comparatif) / the + Adjectif + -est (superlatif). Exemple : tall - taller than - the tallest. Adjectifs longs (2 syllabes ou plus) : more + Adjectif + than (comparatif) / the most + Adjectif (superlatif). Exemple : beautiful - more beautiful than - the most beautiful.",
-          "conclusion": "Il faut toujours compter les syllabes prononcees de l adjectif avant d appliquer la regle."
+          "titre": "Tableau récapitulatif : courts, longs et irréguliers",
+          "contenu": "Adjectifs courts : Adj + -er + than (comparatif) / the + Adj + -est (superlatif). Ex. : hot -> hotter than -> the hottest ; easy -> easier than -> the easiest. Adjectifs longs : more + Adj + than / the most + Adj. Ex. : important -> more important than -> the most important. Irréguliers : good -> better -> the best ; bad -> worse -> the worst ; far -> farther/further -> the farthest/furthest.",
+          "conclusion": "Ne jamais combiner « more » avec « -er » ni « the most » avec « -est » sur un même adjectif."
         },
         {
           "type": "ATTENTION",
-          "titre": "Cas particuliers orthographiques",
-          "contenu": "1. Consonne + voyelle + consonne : on double la consonne finale (big - bigger - the biggest). 2. Adjectif se terminant par un -y precede d une consonne : le -y se transforme en -i avant l ajout du suffixe (happy - happier - the happiest).",
-          "conclusion": "Ne jamais omettre le redoublement de la consonne finale sur les adjectifs courts monosyllabiques."
+          "titre": "Les trois pièges orthographiques au BFEM",
+          "contenu": "1) Redoublement CVC (Consonne-Voyelle-Consonne) : big -> bigger, thin -> thinner, wet -> wetter, sad -> sadder (mais pas si la finale est -w ou -y : slow -> slower). 2) Changement du -y après consonne : dry -> drier, busy -> busier (mais voyelle + y reste intact : grey -> greyer). 3) Confusion « than » (comparaison) vs « then » (ensuite) : on écrit toujours « taller than », jamais « taller then ».",
+          "conclusion": "Relisez systématiquement la fin de l'adjectif et l'orthographe de « than » avant de rendre votre copie."
         }
       ],
-      "formules": [
-        "Adjectif court + -er + than",
-        "the + Adjectif court + -est",
-        "more + Adjectif long + than",
-        "the most + Adjectif long"
-      ]
+      "formules": []
     },
     {
-      "titre": "2. Egalite et inferiorite",
+      "titre": "2. Égalité, non-égalité et infériorité (as...as, less...than, the least)",
       "explication_complete": [
-        "La comparaison ne sert pas uniquement a etablir une superiorite, elle permet egalement de souligner la similitude ou, a l inverse, un niveau inferieur de qualite entre deux entites ou personnes.",
-        "L egalite s exprime au moyen de la structure correlative as ... as, placee de part et d autre de l adjectif qui reste dans sa forme de base. A la forme negative, on utilise generalement not as ... as ou, de maniere plus litteraire, not so ... as.",
-        "L inferiorite se manifeste principalement a l aide de l expression less ... than pour le comparatif d inferiorite, ou par la structure negative de l egalite not as ... as. Le superlatif d inferiorite s exprime quant a lui par the least suivi de l adjectif."
+        "Comparer ne consiste pas seulement à établir qu'un élément dépasse un autre : il faut aussi savoir exprimer que deux éléments sont au même niveau (égalité) ou qu'un élément possède une qualité à un degré moindre (infériorité). Ces structures sont très prisées dans les exercices de transformation du BFEM, où l'on demande de réécrire une phrase contenant un comparatif de supériorité en phrase de sens équivalent sans changer le sens global.",
+        "L'égalité se construit avec la structure corrélative as + adjectif (ou adverbe) + as. L'adjectif reste toujours à sa forme de base, qu'il soit court, long ou irrégulier : « Fatou is as tall as Aminata. » / « Physics is as interesting as English. » Pour nier cette égalité (non-égalité), on utilise not as + adjectif + as, ou, dans un registre légèrement plus soutenu, not so + adjectif + as : « Kaolack is not as crowded as Dakar. » Cette tournure négative est particulièrement naturelle avec les adjectifs courts, car les anglophones préfèrent souvent dire « Thiès is not as big as Dakar » plutôt que « Thiès is less big than Dakar ».",
+        "L'infériorité explicite s'exprime au comparatif par less + adjectif + than et au superlatif par the least + adjectif. Cette structure fonctionne surtout avec les adjectifs longs : « Travelling by coach is less expensive than travelling by plane. » / « This exercise is the least difficult in the whole test. » Pour les quantités (devant un nom), on veille à distinguer les noms indénombrables (less + nom singulier : less water, less time, less money) des noms dénombrables au pluriel (fewer + nom pluriel : fewer students, fewer mistakes), et à l'égalité on emploie as much + indénombrable + as ou as many + pluriel + as.",
+        "En épreuve de Linguistic Competence au BFEM, la maîtrise des équivalences de sens est décisive. Si l'énoncé donne « Dakar is bigger than Saint-Louis » et impose de commencer par « Saint-Louis... », trois reformulations exactes existent : « Saint-Louis is smaller than Dakar » (antonyme), « Saint-Louis is not as big as Dakar » (non-égalité) ou « Saint-Louis is less big than Dakar » (infériorité, grammaticalement juste mais moins idiomatique que not as big as pour un adjectif court). Vérifier l'inversion des deux termes comparés est donc le premier réflexe à acquérir."
       ],
       "encadres": [
         {
           "type": "METHODE",
-          "titre": "Comment exprimer l egalite et l inferiorite",
-          "contenu": "Pour l egalite : sujet + verbe + as + adjectif (forme de base) + as + complement. Exemple : Dakar is as big as Thiès. Pour l inferiorite : sujet + verbe + less + adjectif + than + complement. Exemple : This exercise is less difficult than the previous one.",
-          "conclusion": "L adjectif conserve toujours sa forme non modifiee entre les elements de la structure d egalite."
+          "titre": "Réussir les transformations d’équivalence au BFEM",
+          "contenu": "Pour passer de « A is + comparatif de supériorité + than B » à « B... » : 1) Inversez les sujets A et B. 2) Utilisez « is not as + adjectif de base + as + A » (valable pour tous les adjectifs, courts comme longs). Exemple : « English is easier than Maths » -> « Maths is not as easy as English. » Ou utilisez « less + adjectif long + than » : « A car is more expensive than a bicycle » -> « A bicycle is less expensive than a car. »",
+          "conclusion": "La structure « not as + adjectif de base + as » est l'outil le plus sûr et le plus polyvalent en examen."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Comparer des quantités avec as much / as many / less / fewer",
+          "contenu": "Phrase 1 (indénombrable : money) : Moussa has 2,000 FCFA. Ibrahima has 5,000 FCFA. -> Moussa has less money than Ibrahima. / Moussa doesn't have as much money as Ibrahima. Phrase 2 (dénombrable pluriel : books) : Class 3A has 35 books. Class 3B has 35 books. -> Class 3A has as many books as Class 3B.",
+          "conclusion": "Identifiez toujours si le nom est dénombrable pluriel (many / fewer) ou indénombrable (much / less)."
         }
       ],
-      "formules": [
-        "as + Adjectif + as",
-        "not as / so + Adjectif + as",
-        "less + Adjectif + than",
-        "the least + Adjectif"
-      ]
+      "formules": []
     },
     {
-      "titre": "3. Doubles comparatifs (progression et proportion)",
+      "titre": "3. Doubles comparatifs : progression continue et proportion",
       "explication_complete": [
-        "Les structures avancees de la comparaison permettent de traduire des evolutions dynamiques ou des relations de cause a effet proportionnelles, tres frequentes dans l argumentation et l expression ecrite de niveau BFEM.",
-        "Pour exprimer une evolution continue ou une progression constante (plus en plus), on double l adjectif court relie par la conjonction and, ou l on associe more and more a un adjectif long.",
-        "Pour exprimer la proportion directe (plus ..., plus ...), on emploie la structure correlative the + comparatif, the + comparatif. Cette tournure exige une attention particuliere sur l ordre des propositions et l inversion eventuelle du sujet selon les registres de langue."
+        "Les doubles comparatifs permettent d'exprimer deux idées dynamiques essentielles dans l'argumentation et la description : une évolution continue dans le temps (« de plus en plus » ou « de moins en moins ») et une relation de proportionnalité entre deux phénomènes (« plus..., plus... » ou « moins..., moins... »). Ces deux tournures reviennent très régulièrement dans les sujets de BFEM, aussi bien en grammaire qu'en expression écrite.",
+        "Le double comparatif de progression traduit une augmentation ou une diminution graduelle. Avec un adjectif court, on répète la forme comparative reliée par and : comparatif + and + comparatif. Par exemple : « In April, the weather in Matam gets hotter and hotter. » / « As the BFEM approaches, our timetable is getting busier and busier. » Avec un adjectif long, on ne répète jamais l'adjectif lui-même ; on répète uniquement l'adverbe more : more and more + adjectif long. Par exemple : « Mobile phones are becoming more and more useful for students. » Pour exprimer « de moins en moins », on utilise invariablement less and less devant tout adjectif ou nom indénombrable : « Plastic bags are becoming less and less common in our neighbourhood. »",
+        "Le double comparatif de proportion relie deux propositions parallèles pour montrer que la variation de l'une entraîne la variation de l'autre. Sa structure est strictement symétrique : The + comparatif 1 (+ sujet + verbe), the + comparatif 2 (+ sujet + verbe). Il faut obligatoirement placer l'article défini the devant chaque comparatif et séparer les deux propositions par une virgule. Par exemple : « The harder you work, the better your results will be. » / « The more you practise speaking English, the more confident you become. »",
+        "Une erreur classique chez les élèves de 3ème consiste à omettre l'article the ou à employer un superlatif à la place du comparatif (*The hardest you work, the best you succeed*). Il faut retenir que, malgré la présence de the, c'est bien la forme COMPARATIVE (-er, more, less, better, worse) qui est exigée. Notez également que dans des expressions très courantes, le verbe être peut être sous-entendu pour plus de concision : « The sooner, the better » (Le plus tôt sera le mieux)."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "Double comparatif de progression et de proportion",
-          "contenu": "Progression (de plus en plus) : adjectif court + -er and + adjectif court + -er (ex: colder and colder) ou more and more + adjectif long (ex: more and more difficult). Proportion (plus..., plus...) : The + comparatif + sujet + verbe, the + comparatif + sujet + verbe (ex: The harder you work, the more successful you will be).",
-          "conclusion": "La structure en the ... the ... necessite la presence de l article the devant chaque comparatif."
+          "titre": "Formules des deux doubles comparatifs",
+          "contenu": "1) Progression (« de plus en plus ») : Adjectif court -> Adj-er and Adj-er (bigger and bigger, better and better). Adjectif long -> more and more + Adj (more and more expensive). Diminution (« de moins en moins ») -> less and less + Adj. 2) Proportion (« plus..., plus... ») : The + comparatif (+ sujet + verbe), the + comparatif (+ sujet + verbe).",
+          "conclusion": "Devant un adjectif long en progression, seul « more » est doublé : jamais *more difficult and more difficult*."
         },
         {
           "type": "EXEMPLE_RESOLU",
-          "titre": "Traduction d un enonce proportionnel",
-          "contenu": "Enonce : Plus il fait chaud a Saint-Louis, plus les habitants cherchent de l ombre. Traduction : The hotter it is in Saint-Louis, the more the inhabitants look for shade.",
-          "conclusion": "Respecter rigoureusement la structure parallele des deux propositions."
+          "titre": "Transformer une phrase en double comparatif de proportion",
+          "contenu": "Énoncé : If you wake up early, you will arrive at school fast. -> Étape 1 : repérer les deux adverbes/adjectifs (early -> earlier ; fast -> faster). Étape 2 : placer « The + comparatif » en tête de chaque proposition. Résultat : « The earlier you wake up, the faster you will arrive at school. »",
+          "conclusion": "Supprimez « if » ou « when » lors de la transformation : « The ..., the ... » porte déjà le lien logique."
         }
       ],
-      "formules": [
-        "Adjectif court + -er and + Adjectif court + -er",
-        "more and more + Adjectif long",
-        "The + comparatif + ..., the + comparatif + ..."
-      ]
+      "formules": []
+    },
+    {
+      "titre": "4. Nuances de niveau BFEM : modifieurs, adverbes et prépositions in / of",
+      "explication_complete": [
+        "Pour atteindre un niveau d'excellence au BFEM et enrichir une rédaction, il ne suffit pas de former un comparatif basique : il faut savoir nuancer l'écart entre deux éléments. En anglais, on ne place jamais « very » devant un comparatif (*very taller* est une faute grave). Pour marquer une grande différence, on emploie much, far ou a lot devant le comparatif : « Dakar is much larger than Louga. » / « This second mock exam was far more difficult than the first one. » Pour une petite différence, on utilise a bit, a little ou slightly : « Today is slightly cooler than yesterday. »",
+        "De la même manière, devant un superlatif, on renforce l'idée avec by far (« de loin ») : « Youssou Ndour is by far the most famous Senegalese singer in the world. » On utilise aussi très fréquemment le Present Perfect accompagné de ever pour souligner une expérience unique : « This is the best ceebu jën I have ever eaten. » / « Gorée Island is the most moving historical place we have ever visited. »",
+        "Le choix de la préposition après un superlatif obéit à une règle claire que les correcteurs vérifient attentivement. On utilise IN devant un nom de lieu, d'espace géographique, de groupe ou d'institution au singulier : « She is the best student in the class / in our school / in Senegal / in the world. » On utilise OF devant un nom au pluriel ou une période de temps : « He is the tallest of the three brothers. » / « August is the rainiest month of the year. »",
+        "Enfin, les adverbes de manière (souvent formés en -ly, comme carefully, fluently, quickly) forment leur comparatif avec more et leur superlatif avec (the) most : « Awa speaks English more fluently than her cousin. » Quelques adverbes courts qui ont la même forme que l'adjectif (fast, hard, early, late) prennent -er et -est : « Modou ran faster than everyone else. » Les irréguliers correspondants sont well -> better -> the best et badly -> worse -> the worst : « Our team played better in the second half. »"
+      ],
+      "encadres": [
+        {
+          "type": "ATTENTION",
+          "titre": "Interdiction de « very » devant un comparatif + règle in / of",
+          "contenu": "Ne dites jamais *very bigger* ni *very more interesting* : utilisez « much / far / a lot » (grand écart) ou « a bit / slightly » (petit écart). Après un superlatif : « in » + lieu ou groupe singulier (in the class, in Africa), « of » + pluriel ou période (of all the students, of the year).",
+          "conclusion": "« Much better », « far more useful », « the best in the school », « the youngest of the five children »."
+        },
+        {
+          "type": "METHODE",
+          "titre": "Vérifier une phrase comparative en 4 contrôles rapides",
+          "contenu": "1) Nombre de syllabes ou forme irrégulière ? 2) Deux éléments (comparatif + than) ou trois et plus (the + superlatif) ? 3) Orthographe (CVC, -y -> -ier) et préposition (in vs of) ? 4) Pas de double marque (*more easier*) ni de « very » devant un comparatif.",
+          "conclusion": "Ces quatre vérifications éliminent plus de 90 % des erreurs de comparaison au BFEM."
+        }
+      ],
+      "formules": []
     }
   ],
   "exercices": [
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Formes de base des comparatifs et superlatifs",
-      "enonce": "Complete the sentences with the correct comparative or superlative form of the adjectives in brackets: 1. Fatou is (tall) than Amina. 2. Mount Touba is (holy) city for Mourides. 3. Travelling by plane is (expensive) than travelling by bus in Senegal.",
+      "titre": "Former des comparatifs et superlatifs variés",
+      "enonce": "Complete the following sentences with the correct comparative or superlative form of the adjectives in brackets:\n1. The library in our CEM is (quiet) ............ than the schoolyard.\n2. Lac Rose is one of (famous) ............ tourist sites in Senegal.\n3. This year, the rainy season was (wet) ............ than last year.\n4. Fatou got 18/20 in English; it is (good) ............ mark in the class.\n5. Travelling by TER from Diamniadio to Dakar is (fast) ............ and (comfortable) ............ than taking a crowded bus.",
       "corrige_etapes": [
-        "Etape 1 : Identifier l adjectif et son type (tall = court, holy = court en -y, expensive = long).",
-        "Etape 2 : Appliquer la regle du comparatif de superiorite pour la phrase 1 -> taller than.",
-        "Etape 3 : Appliquer la regle du superlatif pour la phrase 2 -> the holiest.",
-        "Etape 4 : Appliquer la regle du comparatif de superiorite pour l adjectif long de la phrase 3 -> more expensive than."
+        "1. « quiet » est un adjectif court (2 syllabes, terminaison courante) suivi de « than » -> quieter.",
+        "2. « famous » est un adjectif long dans un superlatif (« one of... in Senegal ») -> the most famous.",
+        "3. « wet » est un adjectif court CVC (w-e-t) : on double la consonne finale -> wetter.",
+        "4. « good » est un adjectif irrégulier au superlatif (« in the class ») -> the best.",
+        "5. « fast » est court -> faster ; « comfortable » est long (3 syllabes) -> more comfortable."
       ],
       "necessite_schema": false
     },
     {
       "numero": 2,
       "type": "Application",
-      "titre": "Egalite et inferiorite dans un contexte local",
-      "enonce": "Rewrite the sentences using equality (as ... as) or inferiority (less ... than): 1. The peanut harvest is abundant this year. The millet harvest is equally abundant. (Use as ... as). 2. Casamance is green. The Sahara desert is not green. (Use as ... as in negative form).",
+      "titre": "Égalité, non-égalité et infériorité",
+      "enonce": "Rewrite each sentence using the prompt in brackets without changing the original meaning:\n1. Dakar is hotter than Saint-Louis in October. (not as...as)\n2. Both Moussa and Ibrahima are 1.72 m tall. (as...as)\n3. A smartphone is more expensive than a pocket dictionary. (less...than)\n4. No other river in Senegal is longer than the Senegal River. (superlative)",
       "corrige_etapes": [
-        "Etape 1 : Analyser la premiere phrase. Les deux recoltes sont equivalentes en abondance. Structure : as abundant as.",
-        "Etape 2 : Rediger la phrase 1 : The peanut harvest is as abundant as the millet harvest.",
-        "Etape 3 : Analyser la seconde phrase. Le Sahara n a pas la verdure de la Casamance.",
-        "Etape 4 : Rediger la phrase 2 : The Sahara desert is not as green as Casamance."
+        "1. Inverser les deux villes et utiliser « not as + adjectif de base + as » : Saint-Louis is not as hot as Dakar in October.",
+        "2. Exprimer l’égalité stricte : Moussa is as tall as Ibrahima.",
+        "3. Inverser les deux objets et employer « less + adjectif long + than » : A pocket dictionary is less expensive than a smartphone.",
+        "4. Passer au superlatif de supériorité : The Senegal River is the longest river in Senegal."
       ],
       "necessite_schema": false
     },
     {
       "numero": 3,
       "type": "Approfondissement",
-      "titre": "Adjectifs irreguliers et contextes varies",
-      "enonce": "Fill in the blanks with the correct form of good, bad, or far: 1. Traffic in Dakar is (bad) during the rainy season than during the dry season. 2. For me, mathematics is (good) than history. 3. Tambacounda is (far) from Dakar than Thiès.",
+      "titre": "Doubles comparatifs de progression et de proportion",
+      "enonce": "Transform the following ideas using double comparatives (progression or proportion):\n1. Every year, the population of Dakar increases. (Use: big)\n2. Using solar energy in rural villages is becoming increasingly popular. (Use: popular)\n3. If students read a lot of English books, their vocabulary becomes rich. (Use: The..., the...)\n4. When the sun gets high in the sky, the air becomes warm. (Use: The..., the...)",
       "corrige_etapes": [
-        "Etape 1 : Reconnaitre les adjectifs irreguliers (bad -> worse, good -> better, far -> farther/further).",
-        "Etape 2 : Appliquer le comparatif pour la phrase 1 : worse than.",
-        "Etape 3 : Appliquer le comparatif pour la phrase 2 : better than.",
-        "Etape 4 : Appliquer le comparatif pour la phrase 3 : farther than or further than."
+        "1. Progression avec un adjectif court CVC (« big ») : Every year, the population of Dakar is getting bigger and bigger.",
+        "2. Progression avec un adjectif long (« popular ») : Using solar energy in rural villages is becoming more and more popular.",
+        "3. Proportion (« a lot » -> more ; « rich » -> richer) : The more English books students read, the richer their vocabulary becomes.",
+        "4. Proportion (« high » -> higher ; « warm » -> warmer) : The higher the sun gets in the sky, the warmer the air becomes."
       ],
       "necessite_schema": false
     },
     {
       "numero": 4,
-      "type": "Sujet_Examen",
-      "titre": "Maintien de la progression et de la proportion (Style BFEM)",
-      "enonce": "Transform the following sentences using double comparatives (progression or proportion): 1. The temperature rises every day. (Use: hot). 2. Students study hard. They get good marks. (Use: The ..., the ...).",
+      "type": "Approfondissement",
+      "titre": "Corriger les fautes fréquentes (modifieurs, adverbes, in/of)",
+      "enonce": "Find and correct the single grammatical mistake in each sentence:\n1. My brother runs more fastly than I do.\n2. Ziguinchor is very greener than Louga during the dry season.\n3. Awa is the most intelligent student of our CEM.\n4. This math problem is more easier than the one we did yesterday.\n5. He is the youngest in the four brothers.",
       "corrige_etapes": [
-        "Etape 1 : Pour la premiere phrase, exprimer la progression continue avec un adjectif court : It is getting hotter and hotter.",
-        "Etape 2 : Pour la seconde phrase, construire la structure proportionnelle en utilisant le comparatif de hard et de good (better).",
-        "Etape 3 : Appliquer l article the aux deux propositions : The harder students study, the better marks they get."
+        "1. « fast » est un adverbe irrégulier qui ne prend jamais -ly : My brother runs faster than I do.",
+        "2. On n’emploie jamais « very » devant un comparatif : Ziguinchor is much greener (ou far greener) than Louga during the dry season.",
+        "3. Devant un nom de lieu/groupe singulier (« our CEM »), on emploie « in » : Awa is the most intelligent student in our CEM.",
+        "4. Double marque de comparatif interdite (« more » + « -er ») : This math problem is easier than the one we did yesterday.",
+        "5. Devant un groupe pluriel (« the four brothers »), on emploie « of » : He is the youngest of the four brothers."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "Type BFEM — Linguistic Competence (Comparaisons et réécriture)",
+      "enonce": "Task A (2.5 pts): Fill in the gaps with the appropriate comparative or superlative form of the words in brackets.\nLast holiday, our family visited two regions of Senegal: Casamance and the Sine-Saloum. The journey to Ziguinchor was (1. long) ............ than the trip to Foundiougne, but the landscapes in Casamance were (2. green) ............ I have ever seen. For my little sister, the boat ride was (3. exciting) ............ moment of the whole trip. On our way back, the traffic near Dakar became (4. bad) ............ and (5. bad) ............ because of the evening rush hour.\n\nTask B (2.5 pts): Rewrite the sentences without changing their meaning.\n1. No student in 3ème A writes more neatly than Khady.\n-> Khady writes ........................................................\n2. If you practise listening every day, you will understand English easily.\n-> The more ..............................................................\n3. Travelling by taxi is much more expensive than taking a Tata bus.\n-> Taking a Tata bus is not .............................................",
+      "corrige_etapes": [
+        "Task A : (1) longer (adjectif court + than) ; (2) the greenest (superlatif + Present Perfect « I have ever seen ») ; (3) the most exciting (adjectif long au superlatif + « of the whole trip ») ; (4) worse ; (5) worse (progression avec l’irrégulier « bad » -> worse and worse).",
+        "Task B.1 : Khady writes the most neatly in 3ème A. (Superlatif d’adverbe en -ly + « in » devant le groupe singulier 3ème A).",
+        "Task B.2 : The more you practise listening every day, the more easily you will understand English. (Double comparatif de proportion avec l’adverbe long « easily » -> more easily).",
+        "Task B.3 : Taking a Tata bus is not as expensive as travelling by taxi. (Équivalence en non-égalité après inversion des deux sujets)."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Type BFEM — Reading & Writing (City life vs Village life in Senegal)",
+      "enonce": "Read the short passage and complete the writing task.\nText: « Many young Senegalese dream of living in Dakar because it offers better universities, bigger hospitals and more job opportunities than small villages. However, life in the capital is much noisier, more stressful and far more expensive than in rural areas. In a village, the air is cleaner, people are often friendlier, and food is fresher and cheaper. »\n\nQuestions (Reading):\n1. Give two advantages of living in Dakar mentioned in the text.\n2. Why can life in a village be healthier than life in Dakar?\n\nWriting (80–100 words): Compare studying in a big city like Dakar and studying in a quiet town like Saint-Louis or Fatick. Use at least one short comparative, one long comparative, one equality structure (as...as), one superlative and one double comparative.",
+      "corrige_etapes": [
+        "Reading Q1 : Dakar offers better universities, bigger hospitals and more job opportunities than small villages (citer deux éléments au choix).",
+        "Reading Q2 : Because in a village the air is cleaner and the food is fresher (and life is less stressful and less noisy).",
+        "Writing — Proposition de corrigé modèle (~95 mots) : « Studying in Dakar is very different from studying in a quiet town like Fatick. Dakar has bigger libraries and more modern schools than Fatick, so students can find resources more easily. However, Fatick is much quieter and less stressful than the capital. Life there is not as expensive as in Dakar, and the commute to school is shorter. Nowadays, internet access is becoming more and more available everywhere in Senegal. In my opinion, the quieter the environment is, the better students can concentrate. For me, Fatick is the best place to prepare calmly for the BFEM. »",
+        "Vérification des consignes : comparatifs courts (bigger, quieter, shorter), comparatifs longs (more modern, less stressful, more easily), égalité/non-égalité (not as expensive as), double comparatif de progression (more and more available) et de proportion (the quieter..., the better...), superlatif (the best place)."
       ],
       "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "What is the correct comparative form of the short adjective 'big'?",
+      "question": "Quelle est la forme correcte du comparatif de « hot » ?",
       "options": [
-        "more big than",
-        "bigger than",
-        "biggest than",
-        "as big as"
-      ],
-      "correctIndex": 1,
-      "explanation": "Les adjectifs courts doublent leur consonne finale et prennent le suffixe -er suivi de than."
-    },
-    {
-      "question": "How do you form the superlative of the long adjective 'expensive'?",
-      "options": [
-        "the expensivest",
-        "more expensive",
-        "the most expensive",
-        "most expensive than"
+        "more hot than",
+        "hoter than",
+        "hotter than",
+        "hottest than"
       ],
       "correctIndex": 2,
-      "explanation": "Les adjectifs longs forment leur superlatif en placant 'the most' devant l adjectif."
+      "explanation": "« Hot » est un adjectif court de structure CVC : on double la consonne finale « t » avant -er."
     },
     {
-      "question": "Which sentence correctly expresses equality?",
+      "question": "Choisissez la phrase correcte :",
       "options": [
-        "Moussa is tall as his brother.",
-        "Moussa is as tall as his brother.",
-        "Moussa is so tall than his brother.",
-        "Moussa is more tall as his brother."
+        "This exercise is more easy than the last one.",
+        "This exercise is easier than the last one.",
+        "This exercise is easyer than the last one.",
+        "This exercise is more easier than the last one."
       ],
       "correctIndex": 1,
-      "explanation": "L egalite s exprime strictement par la structure correlative 'as + adjectif + as'."
+      "explanation": "Un adjectif de deux syllabes en consonne + y remplace -y par -ier (easier)."
     },
     {
-      "question": "What is the irregular comparative form of the adjective 'bad'?",
+      "question": "Quel est le superlatif de supériorité de « bad » ?",
       "options": [
-        "badder than",
-        "more bad than",
-        "worse than",
+        "the baddest",
+        "the most bad",
+        "the worse",
         "the worst"
       ],
-      "correctIndex": 2,
-      "explanation": "L adjectif 'bad' est irregulier et son comparatif de superiorite est 'worse than'."
+      "correctIndex": 3,
+      "explanation": "« Bad » est irrégulier : bad -> worse -> the worst."
     },
     {
-      "question": "Which structure translates 'plus tu lis, plus tu apprends'?",
+      "question": "Complétez : « Dakar is ... crowded ... Fatick. »",
       "options": [
-        "More you read, more you learn",
-        "The more you read, the more you learn",
-        "The most you read, the most you learn",
-        "Better you read, better you learn"
-      ],
-      "correctIndex": 1,
-      "explanation": "La proportion s exprime par la structure 'The + comparatif ..., the + comparatif ...'."
-    },
-    {
-      "question": "Choose the correct progression form for the adjective 'cold':",
-      "options": [
-        "colder and colder",
-        "more and more cold",
-        "coldest and coldest",
-        "the colder and colder"
+        "more / than",
+        "crowdeder / than",
+        "most / than",
+        "more / then"
       ],
       "correctIndex": 0,
-      "explanation": "La progression avec un adjectif court se fait en doublant la forme en -er reliee par 'and'."
+      "explanation": "« Crowded » est un participe-adjectif long : on emploie « more + adjectif + than » (attention : than, pas then)."
+    },
+    {
+      "question": "Quelle phrase exprime correctement une non-égalité ?",
+      "options": [
+        "My bag is not as heavy than yours.",
+        "My bag is not as heavier as yours.",
+        "My bag is not as heavy as yours.",
+        "My bag is no as heavy as yours."
+      ],
+      "correctIndex": 2,
+      "explanation": "La structure exacte est « not as + adjectif de base + as »."
+    },
+    {
+      "question": "Complétez avec la bonne préposition : « Mount Assirik is the highest point ... Niokolo-Koba Park. »",
+      "options": [
+        "of",
+        "in",
+        "than",
+        "at"
+      ],
+      "correctIndex": 1,
+      "explanation": "Après un superlatif, on emploie « in » devant un nom de lieu ou de groupe au singulier."
+    },
+    {
+      "question": "Complétez : « August is the rainiest month ... the year in Senegal. »",
+      "options": [
+        "in",
+        "than",
+        "of",
+        "from"
+      ],
+      "correctIndex": 2,
+      "explanation": "Devant une période (« the year ») ou un groupe au pluriel, on emploie « of » après le superlatif."
+    },
+    {
+      "question": "Quel modifieur peut-on placer devant « bigger » pour renforcer la comparaison ?",
+      "options": [
+        "very",
+        "much",
+        "most",
+        "so"
+      ],
+      "correctIndex": 1,
+      "explanation": "On ne met jamais « very » devant un comparatif ; on emploie « much », « far » ou « a lot »."
+    },
+    {
+      "question": "Comment traduire « Les examens deviennent de plus en plus difficiles » ?",
+      "options": [
+        "Exams are becoming difficulter and difficulter.",
+        "Exams are becoming more difficult and more difficult.",
+        "Exams are becoming more and more difficult.",
+        "Exams are becoming the most and most difficult."
+      ],
+      "correctIndex": 2,
+      "explanation": "Avec un adjectif long, la progression se forme avec « more and more + adjectif »."
+    },
+    {
+      "question": "Complétez : « The ... you train, the ... you play. »",
+      "options": [
+        "more / better",
+        "most / best",
+        "more / good",
+        "much / well"
+      ],
+      "correctIndex": 0,
+      "explanation": "La proportion exige deux comparatifs précédés de « the » : « The more..., the better... »."
+    },
+    {
+      "question": "Complétez avec un nom dénombrable pluriel : « This year there are ... absent students than last year. »",
+      "options": [
+        "less",
+        "least",
+        "fewer",
+        "little"
+      ],
+      "correctIndex": 2,
+      "explanation": "Devant un nom dénombrable au pluriel (« students »), on emploie « fewer » (et « less » devant un indénombrable)."
+    },
+    {
+      "question": "Quelle phrase est grammaticalement correcte ?",
+      "options": [
+        "She speaks English more fluent than me.",
+        "She speaks English more fluently than me.",
+        "She speaks English fluentlier than me.",
+        "She speaks English very more fluently than me."
+      ],
+      "correctIndex": 1,
+      "explanation": "Pour qualifier le verbe « speaks », on utilise l’adverbe en -ly (« fluently »), dont le comparatif est « more fluently »."
     }
   ],
   "fiche_memo": [
-    "Adjectif court (1 syllabe) + -er + than pour le comparatif de superiorite.",
-    "The + Adjectif court + -est pour le superlatif de superiorite.",
-    "More + Adjectif long + than (comparatif) et the most + Adjectif long (superlatif).",
-    "Egalite : as + adjectif + as. Inferiorite : less + adjectif + than ou not as + adjectif + as.",
-    "Cas irreguliers fondamentaux : good -> better -> the best / bad -> worse -> the worst / far -> farther -> the farthest.",
-    "Progression continue : adjectif court en -er and -er ou more and more + adjectif long.",
-    "Proportionnalite : The + comparatif ..., the + comparatif ..."
+    "Adjectif court (1 syllabe ou 2 syllabes en -y) : Adj + -er + than / the + Adj + -est.",
+    "Orthographe : CVC double la consonne (big -> bigger) ; consonne + y devient -ier / -iest (happy -> happier).",
+    "Adjectif long (2+ syllabes) et participes (tired, crowded) : more + Adj + than / the most + Adj.",
+    "Irréguliers clés : good -> better -> the best ; bad -> worse -> the worst ; far -> farther/further -> the farthest/furthest.",
+    "Égalité : as + Adj + as. Non-égalité : not as/so + Adj + as. Infériorité : less + Adj + than / the least + Adj.",
+    "Progression : Adj-er and Adj-er (courts) / more and more + Adj (longs) / less and less + Adj.",
+    "Proportion : The + comparatif (+ S + V), the + comparatif (+ S + V). Jamais de superlatif dans cette structure.",
+    "Modifieurs & prépositions : much / far / a bit + comparatif (jamais « very ») ; in + lieu singulier / of + pluriel ou période."
   ],
   "lexique": [
     {
       "terme": "Comparative",
-      "definition": "Forme grammaticale utilisee pour comparer deux elements entre eux."
+      "definition": "Forme servant à comparer deux personnes, objets, lieux ou actions."
     },
     {
       "terme": "Superlative",
-      "definition": "Forme grammaticale qui exprime le degre le plus eleve d une qualite au sein d un groupe."
+      "definition": "Forme qui place un élément au degré extrême au sein d'un groupe d'au moins trois éléments."
     },
     {
       "terme": "Syllable",
-      "definition": "Unite de prononciation rythmique qui compose un mot et determine la regle de l adjectif."
+      "definition": "Unité sonore d'un mot permettant de distinguer un adjectif court d'un adjectif long."
     },
     {
       "terme": "Irregular adjective",
-      "definition": "Adjectif dont les formes de comparatif et de superlatif ne suivent pas les regles generales de suffixation."
+      "definition": "Adjectif dont le comparatif et le superlatif changent complètement de radical (good, bad, far)."
     },
     {
-      "terme": "Equality",
-      "definition": "Rapport de similitude exprime entre deux elements possedant la meme qualite au meme degre."
+      "terme": "Equality / Inequality",
+      "definition": "Structures corrélatives « as...as » et « not as/so...as » comparant deux degrés égaux ou inégaux."
     },
     {
-      "terme": "Proportion",
-      "definition": "Relation de variation simultanee entre deux faits introduite par la structure 'the ... the ...'."
+      "terme": "Double comparative",
+      "definition": "Structure exprimant soit une progression continue (-er and -er / more and more), soit une proportion (the..., the...)."
+    },
+    {
+      "terme": "Modifier (intensifier)",
+      "definition": "Adverbe placé devant un comparatif pour nuancer l'écart (much, far, a lot, slightly, a bit)."
+    },
+    {
+      "terme": "Countable / Uncountable",
+      "definition": "Distinction déterminant le choix entre fewer/many (pluriel dénombrable) et less/much (indénombrable)."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Règle clé",
+      "front": "Comment former le comparatif et le superlatif de « busy », « hot » et « expensive » ?",
+      "back": "busy -> busier than / the busiest (-y -> -i) ; hot -> hotter than / the hottest (CVC) ; expensive -> more expensive than / the most expensive (long)."
+    },
+    {
+      "tag": "Irréguliers",
+      "front": "Quels sont les comparatifs et superlatifs de good, bad et far ?",
+      "back": "good -> better -> the best ; bad -> worse -> the worst ; far -> farther/further -> the farthest/furthest."
+    },
+    {
+      "tag": "Transformation BFEM",
+      "front": "Réécrivez avec « not as...as » : « Dakar is bigger than Kaolack. »",
+      "back": "Kaolack is not as big as Dakar. (On inverse les deux sujets et on garde l’adjectif de base.)"
+    },
+    {
+      "tag": "Double comparatif",
+      "front": "Comment traduire « de plus en plus chaud » et « de plus en plus intéressant » ?",
+      "back": "hotter and hotter (adjectif court) ; more and more interesting (adjectif long)."
+    },
+    {
+      "tag": "Proportion",
+      "front": "Quelle est la formule de « Plus..., plus... » en anglais ?",
+      "back": "The + comparatif (+ sujet + verbe), the + comparatif (+ sujet + verbe). Ex. : The harder you work, the better you succeed."
+    },
+    {
+      "tag": "Piège BFEM",
+      "front": "Pourquoi « very taller » et « the best of the class » sont-ils incorrects ?",
+      "back": "On utilise « much / far taller » (jamais « very » devant un comparatif) et « the best in the class » (« in » devant un groupe singulier)."
     }
   ],
   "metadata_future": {
     "wolof_pret": false
-  },
-  "partie": "Programme officiel",
-  "resume_court": "Etude approfondie des comparatifs et superlatifs en anglais : adjectifs courts, longs, irreguliers, structures d egalite, d inferiorite et doubles comparatifs de progression et de proportion."
+  }
 }

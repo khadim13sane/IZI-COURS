@@ -1,259 +1,469 @@
 {
   "id": "3eme-ang-16-phrasal-verbs",
   "niveau": "3eme",
-  "serie": "Tronc Commun",
+  "serie": "Collège — BFEM",
   "matiere": "anglais",
   "numero_chapitre": 16,
   "titre_chapitre": "Prépositions et verbes à particule (Phrasal Verbs)",
   "duree_heures": 3,
+  "partie": "Partie 3 : Syntaxe et cohésion",
+  "resume_court": "Maîtrise complète des prépositions courantes et des verbes à particule (phrasal verbs) indispensables au BFEM : sens idiomatique, distinction entre verbes séparables et inséparables, placement obligatoire du pronom complément et stratégies de réussite aux exercices de Linguistic Competence.",
   "objectifs_pedagogiques": [
-    "Comprendre que la particule modifie le sens du verbe de base",
-    "Memoriser les verbes a particule les plus frequents aux examens",
-    "Placer correctement le pronom complement avec un phrasal verb separable"
+    "Comprendre comment une particule adverbiale ou prépositionnelle transforme le sens d’un verbe de base",
+    "Mémoriser et employer en contexte les phrasal verbs incontournables du programme de 3ème (give up, look after, put off, turn down, carry on, get on with...)",
+    "Distinguer les phrasal verbs séparables des phrasal verbs inséparables et placer correctement le pronom complément",
+    "Choisir la bonne préposition ou particule dans les exercices à trous et de reformulation du BFEM",
+    "Réinvestir les phrasal verbs dans un texte de compréhension et une production écrite authentique"
   ],
   "prerequis": [
-    "Connaissance des verbes d'action de base en anglais",
-    "Maitrise des pronoms objets (me, you, him, her, it, us, them)",
-    "Notion de construction de phrase sujet-verbe-complement"
+    "Connaissance des verbes d’action courants et de leur conjugaison au présent, au prétérit et au présent perfect",
+    "Maîtrise des pronoms personnels compléments (me, you, him, her, it, us, them)",
+    "Notions de base sur les prépositions simples de lieu et de temps (in, on, at, for, after, off)"
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Complétez : \"The lights are still on in the classroom. Please turn ____ before leaving.\"",
+      "options": [
+        "off them",
+        "them off",
+        "up them",
+        "them up"
+      ],
+      "correctIndex": 1,
+      "explanation": "Avec un phrasal verb séparable comme \"turn off\", le pronom complément (\"them\") se place obligatoirement entre le verbe et la particule : \"turn them off\"."
+    },
+    {
+      "question": "Que signifie le phrasal verb \"put off\" dans la phrase \"The headmaster put off the football match because of the rain\" ?",
+      "options": [
+        "Annuler définitivement",
+        "Reporter à plus tard",
+        "Organiser",
+        "Gagner facilement"
+      ],
+      "correctIndex": 1,
+      "explanation": "\"Put off\" signifie reporter ou remettre à plus tard (= postpone). Pour annuler définitivement, on utilise \"call off\"."
+    },
+    {
+      "question": "Choisissez la bonne particule : \"Fatou always looks ____ her little brother when her mother goes to the market in Thiès.\"",
+      "options": [
+        "for",
+        "up",
+        "after",
+        "at"
+      ],
+      "correctIndex": 2,
+      "explanation": "\"Look after\" signifie s’occuper de / prendre soin de quelqu’un (= take care of)."
+    }
   ],
   "sections": [
     {
-      "titre": "Qu'est-ce qu'un phrasal verb ?",
+      "titre": "1. Définition, structure et valeur des phrasal verbs",
       "explication_complete": [
-        "Un verbe a particule, appele en anglais phrasal verb, est une unite lexicale formee de l'association d'un verbe de base et d'une ou deux particules (qui sont le plus souvent des adverbes ou des prepositions).",
-        "L'element fondamental a retenir est que la particule modifie radicalement le sens du verbe initial. Ainsi, le sens global du phrasal verb ne peut pas toujours etre devine en traduisant mot a mot chacun des elements qui le composent.",
-        "Par exemple, le verbe 'look' signifie regarder. Cependant, associe a la particule 'after', il devient 'look after', ce qui signifie s'occuper de ou prendre soin de. De meme, associe a 'for', il devient 'look for', ce qui signifie chercher.",
-        "Dans le cadre de l'eprepreuve d'anglais du BFEM au Senegal, la maitrise de ces verbes est indispensable car ils sont systematiquement evalues dans les exercices de vocabulaire, de grammaire et de comprehension de texte."
+        "Un verbe à particule (en anglais phrasal verb) est une unité lexicale composée d’un verbe de base suivi d’une ou de deux particules, qui sont des adverbes (up, down, off, out, away, on) ou des prépositions (after, for, into, with). Contrairement au français qui utilise souvent un verbe unique d’origine latine (abandonner, reporter, tolérer), l’anglais privilégie ces combinaisons très vivantes aussi bien à l’oral qu’à l’écrit.",
+        "La caractéristique essentielle d’un phrasal verb est que la particule modifie profondément, voire totalement, le sens du verbe d’origine. Il est donc dangereux de traduire mot à mot. Par exemple, le verbe \"give\" signifie donner, mais \"give up\" signifie abandonner ou arrêter une habitude (\"Never give up before the BFEM exam\"). De même, \"put\" signifie poser, mais \"put off\" signifie reporter, \"put out\" éteindre un feu et \"put on\" mettre un vêtement.",
+        "Un même verbe de base peut ainsi générer toute une famille de sens selon la particule qui l’accompagne. Prenons le verbe \"look\" (regarder) : \"look for\" signifie chercher un objet ou une personne, \"look after\" signifie prendre soin de, \"look up\" signifie chercher une information dans un dictionnaire ou sur un tableau, et \"look forward to\" signifie avoir hâte de. Chaque particule apporte une nuance précise qu’il faut apprendre en contexte.",
+        "Enfin, n’oubliez jamais qu’un phrasal verb se conjugue exactement comme le verbe de base qui le compose, y compris s’il s’agit d’un verbe irrégulier. La particule, elle, reste toujours invariable. Par exemple : \"Yesterday, Moussa gave up smoking\" (prétérit de give), \"She has looked after her cousins all week\" (present perfect), ou \"The match was put off\" (voix passive)."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "Definition et composition du Phrasal Verb",
-          "contenu": "Verbe de base + Particule (adverbe ou preposition) = Nouveau sens independant.",
-          "conclusion": "La particule change totalement la signification du verbe simple."
+          "titre": "Conjugaison des verbes à particule",
+          "contenu": "Seul le verbe de base porte les marques de temps, de personne ou de voix (gives up, gave up, has given up). La particule (up, off, after, on...) ne change jamais.",
+          "conclusion": "Vérifiez toujours si le verbe de base est irrégulier (give/gave/given, put/put/put, take/took/taken, get/got/got)."
         },
         {
           "type": "EXEMPLE_RESOLU",
-          "titre": "Illustration avec le verbe 'get'",
-          "contenu": "Get (obtenir) + up (haut) = Get up (se lever). Get (obtenir) + on (sur) = Get on (monter dans un vehicule ou s'entendre avec quelqu'un).",
-          "conclusion": "Un meme verbe de base combine a des particules differees donne des resultats totalement distincts."
+          "titre": "Famille du verbe LOOK dans la vie quotidienne au CEM",
+          "contenu": "1. I am looking for my English copybook. (Je cherche mon cahier d’anglais.)\n2. Aminata looks after her baby sister after school. (Aminata s’occupe de sa petite sœur après les cours.)\n3. Look up this difficult word in your dictionary. (Cherche ce mot difficile dans ton dictionnaire.)\n4. We look forward to passing the BFEM. (Nous avons hâte de réussir le BFEM.)",
+          "conclusion": "Un seul verbe de base + quatre particules différentes = quatre sens distincts."
         }
       ],
-      "formules": [
-        "Verbe + Adverbe/Preposition = Phrasal Verb"
-      ]
+      "formules": []
     },
     {
-      "titre": "Verbes separables et pronoms complements",
+      "titre": "2. Les phrasal verbs incontournables au BFEM (par thèmes)",
       "explication_complete": [
-        "Parmi les phrasal verbs, certains sont dits separables (separable phrasal verbs) et d'autres inseparables (inseparable phrasal verbs). La distinction est cruciale lorsque le complement d'objet est un pronom.",
-        "Avec un phrasal verb separable, le complement d'objet direct peut se placer soit apres la particule, soit entre le verbe et la particule. Cependant, il existe une regle absolue et imperative lorsqu'il s'agit d'un pronom complement (me, you, him, her, it, us, them).",
-        "Si le complement est un pronom, celui-ci doit obligatoirement se placer au milieu, c'est-a-dire entre le verbe de base et la particule. Il est strictement interdit de placer le pronom a la fin de la phrase apres la particule.",
-        "Par exemple, avec le verbe 'turn off' (eteindre), on dira 'Turn off the light' ou 'Turn the light off'. Mais si l'on remplace 'the light' par le pronom 'it', la seule structure correcte est 'Turn it off' et non 'Turn off it'."
-      ],
-      "encadres": [
-        {
-          "type": "REGLE",
-          "titre": "Placement du pronom avec un verbe separable",
-          "contenu": "Verbe + Pronom (me, you, him, her, it, us, them) + Particule.",
-          "conclusion": "Le pronom s'intercale toujours entre le verbe et la particule."
-        },
-        {
-          "type": "ATTENTION",
-          "titre": "Erreur classique au BFEM",
-          "contenu": "Ecrire 'pick up him' ou 'turn off it' est une faute de grammaire eliminatoire dans la section de reecriture ou de construction de phrases.",
-          "conclusion": "Retenez la formule : le pronom est pris en sandwich entre le verbe et la particule."
-        }
-      ],
-      "formules": [
-        "Verbe + Nom + Particule (Possible)",
-        "Verbe + Particule + Nom (Possible)",
-        "Verbe + Pronom + Particule (OBLIGATOIRE)"
-      ]
-    },
-    {
-      "titre": "Reussir les exercices a trous du BFEM",
-      "explication_complete": [
-        "Les epreuves du BFEM comportent tres souvent des exercices de type 'fill in the blanks' (remplir les espaces vides) ou l'eleve doit completer une phrase avec la bonne particule ou le bon verbe a particule.",
-        "Pour reussir ces exercices avec succes, la methode repose sur l'analyse contextuelle de la phrase. Il ne faut pas se precipiter, mais lire l'integralite de la phrase afin de reperer les indices lexicaux et grammaticaux environnants.",
-        "Par exemple, si le contexte de la phrase evoque l'ecole, un examen ou l'arret d'une activite, des verbes comme 'give up' (abandonner), 'hand in' (rendre un devoir) ou 'look up' (chercher dans un dictionnaire) sont des candidats probables.",
-        "Il est egalement recommande d'apprendre par coeur les listes de phrasal verbs les plus frequents dans les manuels officiels du Senegal, en les classant par themes : l'education, l'environnement, la sante et les relations sociales."
+        "Pour réussir l’épreuve d’anglais du BFEM, il est inutile de mémoriser des centaines de verbes rares : mieux vaut maîtriser parfaitement les trente phrasal verbs qui reviennent régulièrement dans les sujets de la DEXCO. On peut les regrouper en quatre grands thèmes proches de la vie d’un collégien sénégalais : les études, la vie quotidienne, les relations sociales et la citoyenneté.",
+        "Dans le domaine scolaire et de l’effort personnel, retenez en priorité : \"give up\" (abandonner), \"carry on\" ou \"go on\" (continuer), \"hand in\" (rendre un devoir au professeur), \"find out\" (découvrir une information), \"look up\" (chercher dans un dictionnaire), \"write down\" (noter par écrit) et \"put off\" (reporter un devoir ou un examen). Par exemple : \"Even when Maths is hard, Ibrahima carries on working and never gives up.\"",
+        "Dans la vie de tous les jours et à la maison, les verbes essentiels sont : \"get up\" (se lever), \"wake up\" (se réveiller), \"put on\" (mettre un vêtement), \"take off\" (enlever un vêtement, ou décoller pour un avion), \"turn on / switch on\" (allumer), \"turn off / switch off\" (éteindre), \"turn up\" (augmenter le volume) et \"turn down\" (baisser le volume, mais aussi refuser une offre ou une invitation).",
+        "Dans les relations sociales, la santé et l’environnement, apprenez absolument : \"look after\" (prendre soin de), \"get on with\" ou \"get along with\" (bien s’entendre avec), \"bring up\" (élever un enfant), \"grow up\" (grandir), \"run out of\" (tomber en panne de / manquer de), \"cut down\" (abattre des arbres / réduire), \"pick up\" (ramasser / venir chercher quelqu’un) et \"call off\" (annuler)."
       ],
       "encadres": [
         {
           "type": "METHODE",
-          "titre": "Demarche pour les exercices a trous",
-          "contenu": "1. Lire toute la phrase pour comprendre le sens general. 2. Identifier la nature du mot manquant (verbe ou particule). 3. Analyser le contexte (ex: ecole, maison, hopital). 4. Verifier la concordance.",
-          "conclusion": "Une lecture attentive evite les confusions entre particules proches comme 'up', 'down', 'out' ou 'off'."
+          "titre": "Équivalences synonymiques fréquentes au BFEM",
+          "contenu": "give up = stop trying / quit | put off = postpone | call off = cancel | carry on = continue | turn down = refuse | look after = take care of | find out = discover | put up with = tolerate.",
+          "conclusion": "Au BFEM, l’exercice consiste souvent à remplacer un verbe simple (postpone, cancel, continue) par le phrasal verb correspondant."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Ne pas confondre les paires proches",
+          "contenu": "\"Put off\" signifie reporter (l’événement aura lieu plus tard), alors que \"call off\" signifie annuler définitivement. De même, \"turn down\" a deux sens : baisser le son (\"Turn down the radio\") et refuser une proposition (\"She turned down the job\").",
+          "conclusion": "Appuyez-vous toujours sur le contexte complet de la phrase avant de choisir."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "3. Phrasal verbs séparables vs inséparables : la règle du pronom",
+      "explication_complete": [
+        "Tous les phrasal verbs transitifs (qui prennent un complément d’objet) ne se comportent pas de la même manière. On distingue les phrasal verbs séparables (separable), dont le verbe et la particule peuvent être écartés par le complément, et les phrasal verbs inséparables (inseparable), dont les deux éléments restent toujours soudés.",
+        "Avec un phrasal verb séparable (comme turn off, turn on, put on, take off, pick up, give up, put off, hand in, fill in, turn down), lorsque le complément est un groupe nominal, deux constructions sont correctes : \"Turn off the radio\" ou \"Turn the radio off\". En revanche, lorsque ce complément est remplacé par un pronom personnel (me, you, him, her, it, us, them), une règle absolue s’impose : le pronom DOIT se placer entre le verbe et la particule. On dit obligatoirement \"Turn it off\" et jamais \"Turn off it\".",
+        "Avec un phrasal verb inséparable (comme look after, look for, run into, come across, deal with, depend on, insist on), le verbe et la préposition forment un bloc indivisible. Que le complément soit un nom ou un pronom, il se place toujours après la particule. On dira donc \"She looks after her grandmother\" et \"She looks after her\", jamais \"She looks her after\".",
+        "Enfin, les phrasal verbs à deux particules (appelés three-word phrasal verbs ou phrasal-prepositional verbs), tels que \"get on with\", \"run out of\", \"look forward to\" ou \"put up with\", sont systématiquement inséparables. Le complément, même pronominal, vient toujours en dernière position : \"We ran out of water -> We ran out of it\", \"I get on well with him\"."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Placement du pronom complément (règle d’or du BFEM)",
+          "contenu": "1. Verbe séparable + Nom : \"Pick up the paper\" OU \"Pick the paper up\".\n2. Verbe séparable + Pronom : \"Pick it up\" (OBLIGATOIRE ; \"Pick up it\" est FAUX).\n3. Verbe inséparable + Nom/Pronom : \"Look for the keys\" / \"Look for them\" (jamais séparés).",
+          "conclusion": "Avec un verbe séparable, le pronom est pris en sandwich entre le verbe et la particule."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Faute éliminatoire en réécriture",
+          "contenu": "Les phrases \"He put off it\", \"She turned down him\" ou \"Hand in them now\" sont grammaticalement incorrectes. Il faut écrire : \"He put it off\", \"She turned him down\", \"Hand them in now\".",
+          "conclusion": "Repérez immédiatement tout pronom (it, them, him, her) à côté d’un phrasal verb."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "4. Prépositions fixes et stratégie de résolution au BFEM",
+      "explication_complete": [
+        "En plus des phrasal verbs proprement dits, les sujets du BFEM évaluent les verbes et adjectifs suivis d’une préposition fixe (prepositional verbs et adjectives + prepositions). Il est fréquent que la préposition anglaise ne corresponde pas à la préposition française, ce qui provoque des calques erronés si l’on traduit littéralement.",
+        "Parmi les constructions les plus testées en 3ème figurent : \"listen to\" (écouter — jamais sans \"to\"), \"wait for\" (attendre), \"depend on\" (dépendre de), \"believe in\" (croire en), \"laugh at\" (se moquer de), \"apologize for\" (s’excuser de), \"succeed in\" (réussir à), \"consist of\" (consister en), \"suffer from\" (souffrir de) et \"insist on\" (insister sur). Côté adjectifs, retenez \"good at / bad at\" (bon/mauvais en), \"interested in\" (intéressé par), \"proud of\" (fier de), \"afraid of\" (effrayé par), \"famous for\" (célèbre pour) et \"responsible for\" (responsable de).",
+        "Rappelez-vous aussi que certains verbes français suivis d’une préposition sont directement transitifs en anglais, sans aucune préposition : \"enter a room\" (entrer dans une pièce), \"answer a question\" (répondre à une question), \"marry someone\" (se marier avec quelqu’un), \"obey one’s parents\" (obéir à ses parents) et \"discuss a problem\" (discuter d’un problème).",
+        "Pour réussir un exercice de Linguistic Competence au BFEM, appliquez toujours une démarche en trois temps : lisez d’abord la phrase entière pour comprendre le contexte (école, famille, santé, météo) ; observez ensuite le mot placé juste avant et juste après le blanc (verbe, adjectif, nom, pronom ou verbe en -ing) ; enfin, vérifiez le temps verbal si vous devez conjuguer le phrasal verb."
+      ],
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "Méthode en 3 étapes pour un exercice à trous (Cloze Test)",
+          "contenu": "Étape 1 : Lire toute la phrase pour saisir le sens global.\nÉtape 2 : Identifier si le mot manquant est un verbe (vérifier le temps : présent, prétérit, -ing) ou une particule/préposition.\nÉtape 3 : Relire la phrase complétée pour vérifier la cohérence du sens et la place éventuelle du pronom.",
+          "conclusion": "Ne choisissez jamais une préposition en traduisant mot à mot depuis le français."
         },
         {
           "type": "EXEMPLE_RESOLU",
-          "titre": "Exercice type BFEM",
-          "contenu": "Enonce : The teacher asked us to hand ... our homework. Resolution : Le contexte est l'ecole et les devoirs. Le verbe associe pour remettre une copie est 'hand in'. Reponse : in.",
-          "conclusion": "Hand in signifie remettre ou rendre un travail."
+          "titre": "Déjouer les faux amis prépositionnels",
+          "contenu": "Faux : \"Moussa is good in English and listens the teacher.\"\nJuste : \"Moussa is good at English and listens to the teacher.\"\nFaux : \"They discussed about the BFEM.\"\nJuste : \"They discussed the BFEM.\"",
+          "conclusion": "Mémorisez les blocs complets : \"good at\", \"listen to\", \"interested in\", \"proud of\", \"depend on\"."
         }
       ],
-      "formules": [
-        "Contexte + Indice grammatical = Choix de la particule"
-      ]
+      "formules": []
     }
   ],
   "exercices": [
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Identification des particules",
-      "enonce": "Complete each sentence with the correct particle chosen from the list: up, down, off, on. 1. Put ... your uniform, we are going to school. 2. Turn ... the radio, the baby is sleeping. 3. Stand ... when the principal enters the classroom. 4rought. Sit ..., please.",
+      "titre": "Compléter avec la bonne particule",
+      "enonce": "Complétez chaque phrase avec la particule appropriée choisie dans la liste : up, after, off, down, on, for.\n1. Please turn ____ the fan, it is very hot in our classroom in Kaolack.\n2. Never give ____, even if the Maths exercise looks difficult.\n3. Who will look ____ the baby while Aunt Ndeye is at the market?\n4. The referee had to put ____ the match until Sunday because of heavy rain.\n5. I am looking ____ my school ID card; I cannot find it anywhere.\n6. Please turn ____ the music; your sister is revising for her BFEM.",
       "corrige_etapes": [
-        "1. 'Put on' signifie porter ou mettre un vetement. Reponse : on.",
-        "2. 'Turn off' signifie eteindre (en raison du bebe qui dort). Reponse : off.",
-        "3. 'Stand up' signifie se lever. Reponse : up.",
-        "4. 'Sit down' signifie s'asseoir. Reponse : down."
+        "1. \"turn on\" : il fait très chaud, il faut donc allumer le ventilateur -> Please turn on the fan.",
+        "2. \"give up\" : le contexte encourage à ne pas abandonner malgré la difficulté -> Never give up.",
+        "3. \"look after\" : s’occuper du bébé pendant l’absence de la tante -> Who will look after the baby.",
+        "4. \"put off\" : le match est reporté jusqu’à dimanche (\"until Sunday\") -> put off the match.",
+        "5. \"looking for\" : \"cannot find it\" indique qu’on cherche la carte -> I am looking for my school ID card.",
+        "6. \"turn down\" : la sœur révise, il faut baisser le volume de la musique -> turn down the music."
       ],
       "necessite_schema": false
     },
     {
       "numero": 2,
       "type": "Application",
-      "titre": "Placement du pronom complement",
-      "enonce": "Rewrite the following sentences by replacing the underlined noun with the correct pronoun (it / them). 1. Fatou turned off the television. 2. The pupils picked up the papers in the courtyard of the school in Saint-Louis. 3. Please, switch on the light.",
+      "titre": "Remplacer le nom par un pronom complément",
+      "enonce": "Réécrivez chaque phrase en remplaçant le groupe nominal entre parenthèses par le pronom personnel qui convient (him, her, it, them). Attention aux verbes séparables et inséparables !\n1. Switch off (the lights) before leaving the room.\n2. Aminata looks after (her little cousins) every Saturday.\n3. The students handed in (their essays) on time.\n4. She turned down (the invitation) politely.\n5. We are looking for (our English teacher).\n6. Put on (your uniform) quickly!",
       "corrige_etapes": [
-        "1. Television est un nom singulier inanime, son pronom est 'it'. Le phrasal verb est separable. Reponse : Fatou turned it off.",
-        "2. 'The papers' est un nom pluriel, son pronom est 'them'. Reponse : The pupils picked them up in the courtyard of the school in Saint-Louis.",
-        "3. 'The light' est singulier, son pronom est 'it'. Reponse : Please, switch it on."
+        "1. \"switch off\" est séparable et \"the lights\" -> \"them\" : Switch them off before leaving the room.",
+        "2. \"look after\" est inséparable et \"her little cousins\" -> \"them\" : Aminata looks after them every Saturday.",
+        "3. \"hand in\" est séparable et \"their essays\" -> \"them\" : The students handed them in on time.",
+        "4. \"turn down\" est séparable et \"the invitation\" -> \"it\" : She turned it down politely.",
+        "5. \"look for\" est inséparable et \"our English teacher\" -> \"him/her\" : We are looking for him (ou her).",
+        "6. \"put on\" est séparable et \"your uniform\" -> \"it\" : Put it on quickly!"
       ],
       "necessite_schema": false
     },
     {
       "numero": 3,
       "type": "Approfondissement",
-      "titre": "Contexte scolaire et social",
-      "enonce": "Choose the appropriate phrasal verb from the box to complete the dialogue between two students in Dakar: (give up, look up, take off, grow up). - Moussa : I do not know this English word. I should ... it ... in the dictionary. - Amina : Do not ..., learning English requires time. You will succeed if you work hard.",
+      "titre": "Reformulation avec des phrasal verbs (Synonymes)",
+      "enonce": "Réécrivez les phrases suivantes en remplaçant le verbe en majuscules par le phrasal verb approprié (conjugué au bon temps) : call off, carry on, find out, run out of, get on with, bring up.\n1. The headmaster CANCELLED the excursion to Gorée Island.\n2. Despite the noise, Ousmane CONTINUED reading his lesson.\n3. We HAVE NO MORE chalk in the classroom.\n4. My grandparents RAISED me in Saint-Louis.\n5. Ibrahima HAS A GOOD RELATIONSHIP WITH all his classmates.\n6. The police DISCOVERED who stole the bicycle.",
       "corrige_etapes": [
-        "1. Pour un dictionnaire, l'action est de chercher un mot. Le phrasal verb separable est 'look ... up'. Comme 'it' est un pronom implicite ou le mot 'word' est direct, on applique la structure : look it up ou look the word up. Reponse : look ... up.",
-        "2. Pour encourager quelqu'un a ne pas ceder au decouragement, l'expression consacree est 'give up' (abandonner). Reponse : give up."
+        "1. CANCELLED (prétérit) = called off -> The headmaster called off the excursion to Gorée Island.",
+        "2. CONTINUED (prétérit) = carried on -> Despite the noise, Ousmane carried on reading his lesson.",
+        "3. HAVE NO MORE (présent / résultat présent) = have run out of -> We have run out of chalk in the classroom.",
+        "4. RAISED (prétérit) = brought up (verbe irrégulier bring/brought/brought) -> My grandparents brought me up in Saint-Louis (pronom \"me\" au milieu).",
+        "5. HAS A GOOD RELATIONSHIP WITH (présent simple 3e pers. sing.) = gets on well with -> Ibrahima gets on well with all his classmates.",
+        "6. DISCOVERED (prétérit) = found out (verbe irrégulier find/found/found) -> The police found out who stole the bicycle."
       ],
       "necessite_schema": false
     },
     {
       "numero": 4,
-      "type": "Sujet_Examen",
-      "titre": "Preparation type BFEM - Transformation et vocabulaire",
-      "enonce": "A. Fill in the blanks with the correct particle: 1. The match was called ... because of the heavy rainy season in Ziguinchor. 2. My mother looks ... my younger brother while I am at school. B. Rewrite the following sentence using the pronoun 'them': 'Mamadou threw away his old shoes.'",
+      "type": "Approfondissement",
+      "titre": "Corriger les erreurs de prépositions et de phrasal verbs",
+      "enonce": "Chaque phrase ci-dessous contient une erreur liée à une préposition ou à un verbe à particule. Repérez-la et écrivez la phrase correcte.\n1. Moussa is very good in Mathematics and proud for his results.\n2. The teacher gave us homework and we must hand in it tomorrow.\n3. In Ziguinchor, students always listen the radio programme in English.\n4. We discussed about the protection of trees in our neighbourhood.\n5. She looks her grandmother after when she is sick.\n6. Our success at the BFEM depends of our daily work.",
       "corrige_etapes": [
-        "A1. Une मैच ou un evenement annule se dit 'call off'. Reponse : off.",
-        "A2. S'occuper de quelqu'un se dit 'look after'. Reponse : after.",
-        "B. Le nom 'his old shoes' est pluriel. Le pronom correspondant est 'them'. Le verbe 'throw away' est separable. Le pronom doit s'intercaler entre 'threw' et 'away'. Reponse : Mamadou threw them away."
+        "1. \"good at\" et \"proud of\" -> Moussa is very good at Mathematics and proud of his results.",
+        "2. \"hand in\" est séparable, le pronom \"it\" va au milieu -> The teacher gave us homework and we must hand it in tomorrow.",
+        "3. Le verbe \"listen\" exige la préposition \"to\" -> In Ziguinchor, students always listen to the radio programme in English.",
+        "4. Le verbe \"discuss\" est transitif direct (pas de \"about\") -> We discussed the protection of trees in our neighbourhood.",
+        "5. \"look after\" est inséparable -> She looks after her grandmother when she is sick.",
+        "6. \"depend\" se construit avec \"on\" -> Our success at the BFEM depends on our daily work."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "Type BFEM — Linguistic Competence (Cloze Test & Reformulation)",
+      "enonce": "PART A : Complétez le dialogue suivant avec le phrasal verb ou la préposition qui convient (get up, give up, look forward to, at, in, put off) conjugué au temps correct.\nAwa : Are you ready for the mock exam tomorrow?\nModou : Not really! I wanted the teacher to (1) ____ it ____ until next week, but he refused.\nAwa : Don’t (2) ____! You are very good (3) ____ English and you always succeed (4) ____ writing good essays.\nModou : Thank you. I will (5) ____ early tomorrow morning to revise my grammar notes. I really (6) ____ passing the BFEM this year!\n\nPART B : Choisissez la bonne option.\n7. When you finish your test, please (hand it in / hand in it) to the invigilator.\n8. People must stop (cutting off / cutting down) trees in the forest.",
+      "corrige_etapes": [
+        "1. \"put it off\" : reporter à la semaine prochaine ; \"it\" (pronom) se place obligatoirement entre \"put\" et \"off\".",
+        "2. \"give up\" : impératif négatif (\"Don’t give up!\" = N’abandonne pas !).",
+        "3. \"at\" : l’adjectif \"good\" est toujours suivi de la préposition \"at\" (\"good at English\").",
+        "4. \"in\" : \"succeed in + V-ing\" (réussir à faire quelque chose).",
+        "5. \"get up\" : après \"will\", base verbale (\"get up early\" = se lever tôt).",
+        "6. \"look forward to\" : suivi du gérondif \"passing\" (\"I really look forward to passing the BFEM\").",
+        "7. \"hand it in\" : \"hand in\" est séparable, donc le pronom \"it\" s’intercale.",
+        "8. \"cutting down\" : \"cut down trees\" signifie abattre des arbres."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Type BFEM — Reading Comprehension & Writing",
+      "enonce": "TEXT : \"Last Saturday, the English Club of CEM Liberté in Dakar organized a clean-up day. All the members got up at 7 a.m. and met at the school gate. First, they put on their gloves and picked up plastic bags around the schoolyard. At 10 a.m., they ran out of rubbish bags, so the president went to buy more. Although it was very hot, nobody gave up. They carried on working until noon. The headmaster was very proud of them and said that protecting the environment depends on young citizens.\"\n\nQUESTIONS :\n1. Find in the text the phrasal verb that means: (a) woke up and left bed ; (b) continued ; (c) had no more.\n2. True or False? Justify from the text: \"The students stopped working because of the heat.\"\n3. Writing (60–80 words): Write a short paragraph about a school activity or a difficult challenge you faced. Use at least FOUR phrasal verbs from this lesson (for example: get up, look after, carry on, give up, pick up, look forward to).",
+      "corrige_etapes": [
+        "1. (a) got up (se sont levés) ; (b) carried on (ont continué) ; (c) ran out of (ont manqué de).",
+        "2. FALSE. Justification : \"Although it was very hot, nobody gave up. They carried on working until noon.\"",
+        "3. Exemple de production écrite niveau BFEM (76 mots) : \"Last month, my class prepared for our mock BFEM exam in Thiès. Every day, I got up at 6 a.m. to revise my lessons before going to school. Sometimes, Maths exercises were very hard, but my best friend Moussa told me never to give up. We carried on practising together every afternoon and looked up difficult English words in our dictionary. I am really looking forward to passing the official exam with good marks.\"",
+        "Critères d’évaluation BFEM : respect de la consigne (4 phrasal verbs bien conjugués : got up, give up, carried on, looked up, looking forward to), cohérence narrative, correction grammaticale et orthographe."
       ],
       "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "What is a phrasal verb in English grammar ?",
+      "question": "Complétez : \"It is dark in here. Please ____ the light.\"",
       "options": [
-        "A verb followed by a noun only",
-        "A verb combined with a particle that creates a new meaning",
-        "An adjective used as a verb",
-        "A verb written in the past tense"
+        "turn off",
+        "turn on",
+        "turn down",
+        "put off"
       ],
       "correctIndex": 1,
-      "explanation": "Un phrasal verb est l'association d'un verbe et d'une particule dont la combinaison genere un sens nouveau."
+      "explanation": "Il fait sombre (\"dark\"), donc il faut allumer la lumière : \"turn on\"."
     },
     {
-      "question": "Where must the pronoun be placed in a separable phrasal verb like 'turn off' ?",
+      "question": "Quelle phrase est grammaticalement correcte ?",
       "options": [
-        "After the particle",
-        "Before the verb",
-        "Between the verb and the particle",
-        "At the very beginning of the sentence"
-      ],
-      "correctIndex": 2,
-      "explanation": "Avec un verbe separable, le pronom complement se place toujours obligatoirement entre le verbe et la particule."
-    },
-    {
-      "question": "Which sentence is grammatically correct ?",
-      "options": [
-        "She turned off it",
-        "She turned it off",
-        "She turned off television",
-        "She it turned off"
+        "Take off it!",
+        "Take it off!",
+        "Look it after!",
+        "Look him for!"
       ],
       "correctIndex": 1,
-      "explanation": "Le pronom 'it' doit s'intercaler entre 'turned' et 'off'."
+      "explanation": "\"Take off\" est séparable : le pronom \"it\" doit être au milieu (\"Take it off!\"). \"Look after\" et \"look for\" sont inséparables."
     },
     {
-      "question": "What does the phrasal verb 'give up' mean ?",
+      "question": "Que signifie \"carry on\" ?",
       "options": [
-        "To start a new activity",
-        "To continue working",
-        "To stop trying or surrender",
-        "To wake up early"
+        "Annuler",
+        "Abandonner",
+        "Continuer",
+        "Refuser"
       ],
       "correctIndex": 2,
-      "explanation": "Give up signifie abandonner ou cesser de lutter."
+      "explanation": "\"Carry on\" est synonyme de \"continue\" (continuer)."
     },
     {
-      "question": "Choose the correct particle: 'Please, switch ... the television, I want to watch the news.'",
+      "question": "Complétez : \"The wedding was ____ because of the heavy storm.\"",
       "options": [
-        "off",
-        "on",
+        "put off",
+        "put on",
+        "looked up",
+        "got up"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"Put off\" signifie reporter à plus tard."
+    },
+    {
+      "question": "Choisissez la bonne particule : \"I get ____ very well with my classmates.\"",
+      "options": [
         "up",
-        "down"
+        "on",
+        "off",
+        "after"
       ],
       "correctIndex": 1,
-      "explanation": "Pour regarder les informations, il faut allumer la television, donc 'switch on'."
+      "explanation": "\"Get on well with someone\" signifie bien s’entendre avec quelqu’un."
     },
     {
-      "question": "What does 'look after' mean ?",
+      "question": "Complétez : \"We have ____ sugar; go and buy a kilo at the corner shop.\"",
       "options": [
-        "To search for an object",
-        "To take care of someone",
-        "To look into the sky",
-        "To read a book"
+        "run out of",
+        "given up",
+        "turned down",
+        "brought up"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"Run out of\" signifie ne plus avoir / tomber à court de."
+    },
+    {
+      "question": "Que signifie \"turn down\" dans \"He turned down the job offer\" ?",
+      "options": [
+        "Il a accepté",
+        "Il a refusé",
+        "Il a créé",
+        "Il a reporté"
       ],
       "correctIndex": 1,
-      "explanation": "Look after signifie prendre soin de ou s'occuper de quelqu'un."
+      "explanation": "Devant une offre ou une invitation, \"turn down\" signifie refuser (= refuse / reject)."
+    },
+    {
+      "question": "Choisissez la préposition correcte : \"My parents are very proud ____ my progress.\"",
+      "options": [
+        "for",
+        "at",
+        "of",
+        "with"
+      ],
+      "correctIndex": 2,
+      "explanation": "L’adjectif \"proud\" est toujours suivi de la préposition \"of\" (\"proud of\")."
+    },
+    {
+      "question": "Complétez : \"If you don’t know the meaning of a word, ____ in a dictionary.\"",
+      "options": [
+        "look up it",
+        "look it up",
+        "look after it",
+        "look it for"
+      ],
+      "correctIndex": 1,
+      "explanation": "\"Look up\" (chercher dans un dictionnaire) est séparable : avec le pronom \"it\", on écrit \"look it up\"."
+    },
+    {
+      "question": "Quelle phrase est correcte ?",
+      "options": [
+        "She listens the teacher carefully.",
+        "She listens at the teacher carefully.",
+        "She listens to the teacher carefully.",
+        "She listens on the teacher carefully."
+      ],
+      "correctIndex": 2,
+      "explanation": "Le verbe \"listen\" est toujours suivi de la préposition \"to\" devant un complément."
+    },
+    {
+      "question": "Que signifie \"call off\" ?",
+      "options": [
+        "Téléphoner à quelqu’un",
+        "Annuler",
+        "Reporter",
+        "Se réveiller"
+      ],
+      "correctIndex": 1,
+      "explanation": "\"Call off\" signifie annuler (= cancel)."
+    },
+    {
+      "question": "Complétez : \"Every morning, pupils ____ the plastic waste in the schoolyard.\"",
+      "options": [
+        "pick up",
+        "give up",
+        "put off",
+        "bring up"
+      ],
+      "correctIndex": 0,
+      "explanation": "\"Pick up\" signifie ramasser."
     }
   ],
   "fiche_memo": [
-    "Un phrasal verb est un verbe de base suivi d'une ou deux particules.",
-    "La particule modifie totalement le sens du verbe initial.",
-    "Verbe separable + Nom : le nom peut etre apres la particule ou entre le verbe et la particule.",
-    "Verbe separable + Pronom (me, you, him, her, it, us, them) : le pronom OBLIGATOIREMENT au milieu.",
-    "Look after = prendre soin de / Look for = chercher / Look up = chercher dans un livre.",
-    "Turn on = allumer / Turn off = eteindre.",
-    "Give up = abandonner / Hand in = rendre un devoir."
+    "Un phrasal verb = Verbe de base + Particule (adverbe ou préposition) -> sens nouveau et souvent idiomatique.",
+    "Seul le verbe de base se conjugue (gave up, has put off, was called off) ; la particule reste toujours invariable.",
+    "Règle d’or du pronom : avec un phrasal verb séparable, le pronom complément (me, him, her, it, them) va OBLIGATOIREMENT au milieu (Turn it off, Hand them in).",
+    "Les phrasal verbs inséparables (look after, look for) et à deux particules (get on with, run out of, look forward to) gardent toujours le complément à la fin.",
+    "Synonymes clés BFEM : give up = quit ; put off = postpone ; call off = cancel ; carry on = continue ; turn down = refuse ; look after = take care of.",
+    "Famille LOOK : look for (chercher), look after (s’occuper de), look up (chercher dans un livre), look forward to + V-ing (avoir hâte de).",
+    "Prépositions fixes à ne pas calquer sur le français : good at, interested in, proud of, depend on, listen to, wait for, succeed in.",
+    "Verbes sans préposition en anglais : enter, answer, discuss, obey, marry."
   ],
   "lexique": [
     {
-      "terme": "Phrasal Verb",
-      "definition": "Verbe compose d'un verbe de base et d'une particule adverbiale ou prepositionnelle."
+      "terme": "Phrasal verb",
+      "definition": "Verbe composé d’un verbe de base et d’une ou deux particules qui modifient son sens initial."
     },
     {
       "terme": "Particle",
-      "definition": "Mot (preposition ou adverbe) qui accompagne le verbe dans un phrasal verb."
+      "definition": "Adverbe ou préposition (up, off, on, down, after, for...) associé au verbe de base."
     },
     {
-      "terme": "Separable",
-      "definition": "Qualifie un phrasal verb dont les elements peuvent etre disloques par un complement."
+      "terme": "Separable phrasal verb",
+      "definition": "Verbe à particule dont le verbe et la particule peuvent être séparés par le complément (obligatoire avec un pronom)."
     },
     {
-      "terme": "Inseparable",
-      "definition": "Qualifie un phrasal verb dont le verbe et la particule ne peuvent jamais etre separes."
+      "terme": "Inseparable phrasal verb",
+      "definition": "Verbe à particule dont les éléments ne peuvent jamais être séparés par le complément."
     },
     {
-      "terme": "Pronoun object",
-      "definition": "Pronom complement (me, you, him, her, it, us, them) subissant l'action."
+      "terme": "Three-word phrasal verb",
+      "definition": "Verbe suivi de deux particules (ex : get on with, run out of, look forward to), toujours inséparable."
     },
     {
-      "terme": "Context",
-      "definition": "Environnement textuel permettant de determiner le sens ou la particule adaptee."
+      "terme": "Give up",
+      "definition": "Abandonner, renoncer ou arrêter une habitude."
+    },
+    {
+      "terme": "Put off",
+      "definition": "Reporter ou remettre un événement à une date ultérieure (= postpone)."
+    },
+    {
+      "terme": "Call off",
+      "definition": "Annuler définitivement un événement (= cancel)."
+    },
+    {
+      "terme": "Look after",
+      "definition": "Prendre soin de ou s’occuper de quelqu’un ou de quelque chose (= take care of)."
+    },
+    {
+      "terme": "Turn down",
+      "definition": "Baisser le volume d’un appareil ou refuser une offre / une invitation."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Règle clé",
+      "front": "Où place-t-on un pronom complément (it, them, him...) avec un phrasal verb séparable comme \"turn off\" ?",
+      "back": "Obligatoirement ENTRE le verbe et la particule : \"Turn it off\" (jamais \"Turn off it\")."
+    },
+    {
+      "tag": "Sens",
+      "front": "Quelle est la différence entre \"put off\" et \"call off\" ?",
+      "back": "\"Put off\" = reporter à plus tard (postpone). \"Call off\" = annuler définitivement (cancel)."
+    },
+    {
+      "tag": "Famille LOOK",
+      "front": "Donne le sens de : look for / look after / look up / look forward to.",
+      "back": "look for = chercher ; look after = s’occuper de ; look up = chercher dans un dictionnaire ; look forward to = avoir hâte de."
+    },
+    {
+      "tag": "Synonymes BFEM",
+      "front": "Quel phrasal verb remplace \"continue\" et lequel remplace \"refuse\" ?",
+      "back": "continue = carry on (ou go on) ; refuse = turn down."
+    },
+    {
+      "tag": "Inséparable",
+      "front": "Comment dire \"Elle s’occupe d’eux\" avec \"look after\" ?",
+      "back": "\"She looks after them.\" (\"Look after\" est inséparable : le pronom reste après la particule.)"
+    },
+    {
+      "tag": "Prépositions fixes",
+      "front": "Quelles prépositions suivent : good ____, proud ____, depend ____, listen ____ ?",
+      "back": "good AT, proud OF, depend ON, listen TO."
     }
   ],
   "metadata_future": {
     "wolof_pret": false
-  },
-  "partie": "Programme officiel",
-  "resume_court": "Etude approfondie des verbes a particule (phrasal verbs) en anglais, incluant leur definition, la distinction entre verbes separables et inseparables, la regle imperatif du placement du pronom complement et les methodes de resolution pour les epreuves du BFEM."
+  }
 }
