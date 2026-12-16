@@ -1,262 +1,444 @@
 {
   "id": "3eme-fr-07-dissertation",
   "niveau": "3eme",
-  "serie": "Tronc commun (BFEM)",
+  "serie": "Collège — BFEM",
   "matiere": "francais",
   "numero_chapitre": 7,
   "titre_chapitre": "La dissertation",
   "duree_heures": 4,
+  "partie": "Partie 3 : Expression écrite",
+  "resume_court": "Apprendre à réussir la dissertation au niveau 3ème BFEM : analyser le sujet sans hors-sujet, choisir entre plan dialectique et plan thématique, rédiger une introduction en trois temps, bâtir des paragraphes argumentés avec exemples et soigner transitions et conclusion.",
   "objectifs_pedagogiques": [
-    "Distinguer un sujet appelant un plan dialectique d’un sujet thématique ou analytique.",
-    "Formuler une problématique pertinente et bâtir un plan équilibré.",
-    "Rédiger une introduction et une conclusion conformes aux exigences du BFEM.",
-    "Argumenter avec rigueur en mobilisant des exemples culturels et sociaux précis."
+    "Analyser un sujet de dissertation au brouillon en repérant les mots-clés et en évitant le hors-sujet.",
+    "Choisir le plan adapté à la consigne : plan dialectique (discussion) ou plan thématique/analytique (explication).",
+    "Rédiger une introduction en trois temps (amorce, problématique, annonce du plan) et une conclusion (bilan et ouverture).",
+    "Construire des paragraphes argumentés solides (Argument + Explication + Exemple) reliés par des transitions fluides.",
+    "Mobiliser des exemples variés issus de la société sénégalaise et des œuvres étudiées au collège."
   ],
   "prerequis": [
-    "Maîtrise de l'argumentation et des types d'arguments",
-    "Capacité à analyser un sujet et à identifier les mots-clés",
-    "Connaissance des connecteurs logiques et des liens d'articulation"
+    "Savoir distinguer thème, thèse, argument et exemple.",
+    "Utiliser avec précision les connecteurs logiques courants.",
+    "Maîtriser la structure d'un paragraphe simple et les règles essentielles d'orthographe."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Quelle consigne appelle généralement un plan dialectique (thèse / antithèse ou limites) ?",
+      "options": [
+        "« Racontez une journée de rentrée scolaire. »",
+        "« Partagez-vous ce point de vue ? »",
+        "« Décrivez le marché de votre quartier. »",
+        "« Citez trois causes de la pollution. »"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les questions ouvertes au débat (« Partagez-vous ce point de vue ? », « Qu'en pensez-vous ? ») invitent à examiner le pour et le contre dans un plan dialectique."
+    },
+    {
+      "question": "Quelles sont les trois étapes classiques d'une introduction de dissertation en 3ème ?",
+      "options": [
+        "Exemple, résumé, conclusion",
+        "Amorce, présentation du sujet et problématique, annonce du plan",
+        "Thèse, antithèse, synthèse",
+        "Définition du dictionnaire, liste d'arguments, signature"
+      ],
+      "correctIndex": 1,
+      "explanation": "Une introduction complète amène le sujet (amorce), pose le problème (problématique) et annonce les grandes parties du développement (annonce du plan)."
+    },
+    {
+      "question": "Dans le développement, pourquoi un argument doit-il toujours être suivi d'un exemple ?",
+      "options": [
+        "Uniquement pour remplir plus de lignes sur la copie",
+        "Pour prouver concrètement l'argument et le rendre convaincant",
+        "Pour remplacer les connecteurs logiques",
+        "Pour éviter d'écrire une conclusion"
+      ],
+      "correctIndex": 1,
+      "explanation": "Sans exemple concret, un argument reste trop abstrait ; l'exemple ancre la réflexion dans la réalité et convainc le lecteur."
+    }
   ],
   "sections": [
     {
-      "titre": "1. Choisir le bon plan selon la consigne",
+      "titre": "1. Analyser un sujet de dissertation et choisir le bon plan",
       "explication_complete": [
-        "La dissertation littéraire ou sociologique au BFEM n'est pas une récitation de cours, mais un exercice de réflexion personnelle guidée par une rigueur méthodologique absolue. La première étape cruciale consiste à analyser minutieusement la consigne afin d'identifier la structure logique attendue par le correcteur. On distingue principalement deux grands types de plans : le plan dialectique et le plan analytique ou thématique.",
-        "Le plan dialectique s'impose lorsque le sujet invite à la discussion, c'est-à-dire lorsqu'il présente une affirmation tranchée ou une citation sujette à controverse. Face à une telle interrogation, l'élève doit examiner la question sous plusieurs angles. La structure classique se compose de trois mouvements : la thèse, qui admet le point de vue exprimé ou suggéré par l'énoncé ; l'antithèse, qui nuance, contredit ou complète la première approche en apportant un contre-point argumenté ; et enfin la synthèse, qui dépasse la contradiction initiale en proposant une ouverture ou un dépassement de la problématique.",
-        "À l'inverse, le plan thématique ou analytique est requis lorsque le sujet demande d'analyser un phénomène, d'expliquer une notion ou de démontrer une vérité qui ne prête pas à controverse frontale. Il ne s'agit plus alors d'opposer deux thèses contraires, mais de procéder par gradation. Le devoir examine le problème en allant du plus simple au plus complexe, ou en étudiant successivement plusieurs aspects complémentaires du sujet, tels que les causes, les manifestations et les conséquences."
+        "La dissertation en classe de 3ème (souvent appelée « sujet de réflexion » dans l'épreuve de Composition française du BFEM) consiste à répondre de manière organisée et personnelle à une question portant sur un thème de société, d'éducation, de culture ou de littérature. Avant de rédiger, il est essentiel de passer 15 à 20 minutes au brouillon pour comprendre exactement ce que le sujet demande : c'est la meilleure garantie contre le hors-sujet.",
+        "L'analyse du sujet commence par la lecture attentive de chaque mot. On souligne les mots-clés (les notions principales) et l'on observe attentivement la consigne finale. Un sujet comprend généralement deux éléments : une affirmation ou une citation qui présente une idée, suivie d'une question ou d'un verbe de consigne qui indique le travail attendu. Reformuler le sujet dans ses propres mots au brouillon permet de vérifier qu'on en a bien saisi le sens profond.",
+        "La consigne détermine le choix du plan. Le plan dialectique s'impose lorsque le sujet invite à discuter une opinion tranchée, avec des formules comme « Qu'en pensez-vous ? », « Partagez-vous ce point de vue ? » ou « Pensez-vous que... ? ». En 3ème, ce plan comporte le plus souvent deux grandes parties équilibrées (Partie I : la part de vérité de l'affirmation ; Partie II : ses limites ou le point de vue opposé), suivies d'une conclusion qui exprime une synthèse nuancée.",
+        "Le plan thématique (ou analytique) convient lorsque le sujet ne demande pas de débattre pour ou contre, mais d'expliquer, de montrer ou d'analyser un phénomène sous plusieurs aspects complémentaires. Par exemple, face à une consigne comme « Montrez les causes de la dégradation de l'environnement et proposez des solutions à la portée des jeunes », la Partie I traitera les causes et la Partie II présentera les solutions concrètes. Choisir le bon plan dès le brouillon rend la rédaction beaucoup plus claire et naturelle."
       ],
       "encadres": [
         {
-          "type": "REGLE",
-          "titre": "La règle d'or de l'analyse du sujet",
-          "contenu": "Ne jamais recopier ou paraphraser le sujet en guise d'introduction sans l'avoir préalablement analysé mot à mot. Chaque terme (nom, verbe, adjectif, adverbe) possède une fonction logique et sémantique précise qui délimite le cadre du devoir."
-        },
-        {
           "type": "METHODE",
-          "titre": "Comment identifier le type de plan ?",
-          "contenu": "Repérer les indicateurs de consigne : 'Qu'en pensez-vous ?', 'Partagez-vous ce point de vue ?', 'Dans quelle mesure...' annoncent généralement un plan dialectique. Les formules de type 'Analysez...', 'Expliquez...', 'Quels sont les rôles de...' orientent vers un plan analytique ou thématique."
+          "titre": "Reconnaître le plan grâce à la consigne",
+          "contenu": "- Plan dialectique (débat nuancé) : « Qu'en pensez-vous ? », « Partagez-vous cet avis ? », « Dans quelle mesure... ? », « Est-il vrai que... ? ».\n- Plan thématique / analytique (explication par aspects) : « Expliquez... », « Montrez pourquoi... », « Quels sont les avantages et les dangers de... ? », « Analysez les causes et les solutions... »."
         },
         {
           "type": "ATTENTION",
-          "titre": "Piège fréquent de la dissertation",
-          "contenu": "Évitez le piège du 'oui et non' superficiel dans le plan dialectique. L'antithèse ne doit pas être un simple refus de la thèse, mais une réfutation argumentée et appuyée par de nouveaux exemples pertinents."
+          "titre": "Éviter le piège du hors-sujet",
+          "contenu": "Ne vous contentez pas de repérer un seul mot du sujet pour réciter tout ce que vous savez dessus. Si le sujet porte sur « le rôle du sport dans la fraternité entre jeunes », ne parlez pas uniquement de la santé physique ou des salaires des footballeurs : chaque paragraphe doit répondre directement à la question précise posée."
         }
       ],
-      "formules": [
-        "Thèse -> Antithèse -> Synthèse",
-        "Analyse des causes -> Manifestations -> Conséquences"
-      ]
+      "formules": []
     },
     {
-      "titre": "2. L’introduction et la conclusion",
+      "titre": "2. Réussir l'introduction en trois temps et la conclusion",
       "explication_complete": [
-        "L'introduction et la conclusion sont les deux vitrines de la copie. Lues avec une attention particulière par le correcteur, elles doivent faire l'objet d'un soin rédactionnel irréprochable et être rédigées au brouillon avant d'être recopiées proprement.",
-        "L'introduction se compose de trois étapes indissociables : l'amener, le poser et le diviser. L'amener consiste à introduire le sujet à partir d'une considération générale, historique, littéraire ou sociologique en évitant les généralités creuses. Le poser amène la citation ou la formulation exacte du sujet, replacée dans son contexte. Enfin, le diviser énonce la problématique sous forme de question claire et annonce le plan retenu pour y répondre.",
-        "La conclusion, quant à elle, opère le mouvement inverse. Elle dresse d'abord le bilan synthétique des grandes étapes du développement en rappelant la réponse apportée à la problématique. Dans un second temps, elle propose une ouverture, c'est-à-dire une perspective de réflexion plus large, un élargissement du débat vers une autre question connexe sans pour autant introduire un nouveau développement."
-      ],
-      "encadres": [
-        {
-          "type": "METHODE",
-          "titre": "Structure type de l'introduction",
-          "contenu": "1. Amorce (citation d'auteur, fait de société, contexte culturel).\n2. Citation ou présentation du sujet.\n3. Problématique (question centrale).\n4. Annonce du plan (I, II, III)."
-        },
-        {
-          "type": "EXEMPLE_RESOLU",
-          "titre": "Exemple d'amorce pour un sujet sur la lecture",
-          "contenu": "Sujet : 'La lecture est une fenêtre ouverte sur le monde.' Amorce possible : 'Longtemps considéré comme le privilège d'une élite lettrée, le livre demeure à l'ère du numérique un outil irremplaçable d'évasion et de construction intellectuelle.'",
-          "conclusion": "Cette amorce ancre immédiatement le devoir dans une réflexion de fond."
-        }
-      ],
-      "formules": [
-        "Introduction = Amorce + Sujet + Problématique + Annonce du plan",
-        "Conclusion = Bilan + Réponse à la problématique + Ouverture"
-      ]
-    },
-    {
-      "titre": "3. Soigner le développement et les transitions",
-      "explication_complete": [
-        "Le développement constitue le cœur de la dissertation. Il est structuré en parties, elles-mêmes subdivisées en paragraphes argumentatifs. Chaque partie doit défendre une grande idée directrice clairement énoncée dès l'introduction de la partie.",
-        "Un paragraphe argumentatif standard respecte la structure tripartite : l'affirmation de l'argument (l'idée directrice), l'explication ou l'illustration de cet argument (par le raisonnement ou la théorie), et l'exemple précis et authentique qui vient ancrer la théorie dans la réalité littéraire ou sociale.",
-        "Les transitions jouent un rôle fondamental pour assurer la fluidité du devoir. Placées à la fin de chaque grande partie, elles dressent un bilan rapide de ce qui vient d'être démontré et introduisent, sous forme de question ou d'affirmation, la nécessité d'aborder la partie suivante."
+        "L'introduction et la conclusion sont les deux parties les plus décisives d'une dissertation, car elles encadrent votre réflexion et donnent au correcteur sa première et sa dernière impression. Elles doivent toujours être intégralement rédigées au brouillon avant d'être recopiées au propre, afin d'éviter les maladresses et les ratures.",
+        "Une bonne introduction suit la règle des trois temps. Premier temps : l'amorce (ou entrée en matière). Elle part d'un constat général, d'un fait d'actualité ou d'une observation concrète liée au thème, sans formule banale comme « Depuis la nuit des temps... ». Deuxième temps : la présentation du sujet et la problématique. On reprend l'idée du sujet (en la reformulant ou en citant brièvement une phrase courte) et on la transforme en une question centrale claire qui guidera tout le devoir. Troisième temps : l'annonce du plan, qui indique sobrement en une ou deux phrases les grandes étapes du développement.",
+        "La conclusion réalise le mouvement inverse de l'introduction et comporte deux étapes indispensables. D'abord, le bilan : il résume en quelques phrases claires les principaux enseignements de vos parties et apporte une réponse nette et nuancée à la problématique posée au début. Attention : on n'introduit jamais un nouvel argument dans la conclusion.",
+        "Ensuite vient l'ouverture. Il s'agit d'une dernière phrase qui élargit la réflexion vers une question voisine ou une perspective d'avenir, afin de laisser le lecteur sur une pensée stimulante. Par exemple, à la fin d'une dissertation sur le rôle de l'école dans la formation du citoyen, on peut ouvrir sur le rôle complémentaire de la famille et des associations de quartier dans l'éducation des jeunes."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "La règle de l'exemple probant",
-          "contenu": "Un argument sans exemple est une affirmation gratuite ; un exemple sans argument est une simple illustration sans portée démonstrative. L'exemple doit être précis (titre d'œuvre, auteur, situation vécue, fait historique ou social vérifiable)."
+          "titre": "Formule de l'introduction et de la conclusion",
+          "contenu": "Introduction (1 seul paragraphe, 6 à 10 lignes) = Amorce concrète + Présentation du sujet et Problématique + Annonce du plan.\nConclusion (1 seul paragraphe, 5 à 7 lignes) = Bilan synthétique + Réponse claire à la problématique + Ouverture."
         },
         {
-          "type": "METHODE",
-          "titre": "Construire une transition efficace",
-          "contenu": "Formule type : 'Si nous avons vu dans une première étape que [bilan de la partie précédente], il convient désormais de nous demander si [annonce de la partie suivante].'"
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Introduction modèle (Thème : Tradition et modernité)",
+          "contenu": "Sujet : « La tradition est-elle un obstacle au progrès ? »\nIntroduction : « Dans les sociétés africaines contemporaines, les jeunes grandissent entre les valeurs héritées de leurs ancêtres et les innovations rapides du monde moderne. Certains estiment alors que l'attachement aux traditions freinerait le développement. Dès lors, faut-il considérer la tradition comme un obstacle au progrès ou comme un socle utile pour avancer ? Nous verrons dans un premier temps que certaines pratiques figées peuvent effectivement ralentir l'évolution, avant de montrer dans un second temps que les valeurs traditionnelles positives constituent une force pour le progrès. »"
         }
       ],
-      "formules": [
-        "Paragraphe = Idée directrice + Explication + Exemple précis"
-      ]
+      "formules": []
+    },
+    {
+      "titre": "3. Construire le développement : paragraphes argumentés et transitions",
+      "explication_complete": [
+        "Le développement est le cœur de la dissertation. Il s'organise en deux ou trois grandes parties clairement séparées par un saut de ligne, et chaque partie comprend généralement deux paragraphes argumentés (un paragraphe par idée importante). Ne rédigez jamais un développement d'un seul bloc compact : un paragraphe correspond toujours à un argument précis, signalé par un alinéa et introduit par un connecteur logique.",
+        "Chaque paragraphe argumenté suit une construction simple et très efficace en trois étapes, appelée méthode A-E-E : Argument, Explication, Exemple. On commence par énoncer clairement l'argument (l'idée directrice du paragraphe). On développe ensuite cet argument en expliquant pourquoi il est vrai et quelles en sont les conséquences. Enfin, on l'illustre par un exemple concret, précis et convaincant qui prouve la justesse de l'idée.",
+        "Entre deux grandes parties (par exemple entre la Partie I et la Partie II d'un plan dialectique), il est indispensable de rédiger une phrase de transition. Placée à la fin de la première partie ou au début de la seconde, la transition accomplit deux tâches : elle résume en quelques mots ce qui vient d'être démontré, puis elle annonce l'idée nouvelle qui va suivre grâce à un connecteur d'opposition ou de progression (cependant, toutefois, par ailleurs).",
+        "Veillez également à l'équilibre entre vos parties : si votre première partie compte vingt lignes et votre seconde seulement cinq lignes, le devoir paraît bancal. Au brouillon, assurez-vous d'avoir trouvé au moins deux arguments et deux exemples solides pour chaque grande partie avant de commencer à rédiger au propre."
+      ],
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "La charpente d’un paragraphe argumenté (A-E-E)",
+          "contenu": "1. Connecteur + Argument : « Tout d'abord, la lecture développe l'esprit critique et l'empathie... »\n2. Explication : « En effet, suivre le parcours d'un personnage permet de comprendre des situations humaines différentes de la nôtre... »\n3. Exemple précis : « Ainsi, dans Une si longue lettre de Mariama Bâ, le témoignage de Ramatoulaye amène le lecteur à réfléchir avec sensibilité à la dignité et aux droits des femmes. »"
+        },
+        {
+          "type": "REGLE",
+          "titre": "L’utilité des transitions",
+          "contenu": "Une transition réussie évite l'effet « catalogue » où les parties semblent collées sans lien. Modèle simple : « S'il est vrai que [bilan de la Partie I], il convient toutefois de remarquer que [annonce de la Partie II]. »"
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "4. Mobiliser des exemples variés et soigner la langue au BFEM",
+      "explication_complete": [
+        "La richesse d'une dissertation de 3ème se mesure en grande partie à la qualité et à la variété de ses exemples. Un bon élève ne se contente pas d'exemples vagues du type « parfois des gens font cela ». Il cite des situations concrètes tirées de la vie au Sénégal (l'école, les navétanes, les campagnes de reboisement, la solidarité dans les quartiers, les transports, les marchés), de l'actualité ou encore de ses lectures scolaires.",
+        "Les œuvres littéraires étudiées au collège constituent un réservoir précieux d'exemples valorisés par les correcteurs du BFEM. Vous pouvez par exemple évoquer la sagesse et la transmission orale dans Les Contes d'Amadou Koumba de Birago Diop, le dialogue difficile entre tradition et modernité dans Sous l'orage de Seydou Badian, le souvenir de l'enfance et du travail artisanal dans L'Enfant noir de Camara Laye, ou encore la condition féminine et l'amitié dans Une si longue lettre de Mariama Bâ.",
+        "Pour que vos idées soient pleinement appréciées, la qualité de la langue reste primordiale. Adoptez un niveau de langue courant ou soutenu : bannissez les expressions familières, les abréviations de SMS et les tournures orales (« genre », « truc », « y a »). Variez vos verbes et vos connecteurs logiques afin d'éviter la répétition monotone de « faire », « être », « mais » ou « donc ».",
+        "Enfin, utilisez le pronom « nous » (ou des tournures impersonnelles comme « il convient de », « on constate que ») plutôt que le « je » trop familier, sauf lorsque le sujet demande explicitement votre témoignage personnel. Relisez toujours votre copie phrase par phrase pour corriger l'orthographe, les accords et la ponctuation."
+      ],
+      "encadres": [
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Banque d’œuvres utiles au niveau 3ème BFEM",
+          "contenu": "- Tradition, ruse et sagesse orale : Birago Diop, Les Contes d'Amadou Koumba.\n- Conflit de générations (tradition et modernité) : Seydou Badian, Sous l'orage.\n- Enfance, famille et respect du travail : Camara Laye, L'Enfant noir.\n- Éducation, dignité et amitié : Mariama Bâ, Une si longue lettre."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Ne jamais écrire les titres de parties dans la copie",
+          "contenu": "Dans une dissertation de français, on n'écrit pas « Introduction », « I. Thèse », « II. Antithèse » ni « Conclusion » comme dans un cours. C'est la mise en page (sauts de lignes, alinéas) et vos phrases d'annonce et de transition qui font apparaître la structure du devoir."
+        }
+      ],
+      "formules": []
     }
   ],
   "exercices": [
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Analyse de consignes et choix du plan",
-      "enonce": "Pour chacun des sujets suivants proposés au BFEM, indiquez s'il relève d'un plan dialectique ou d'un plan thématique, et justifiez votre choix en une phrase.\n1. 'Certains affirment que la tradition est un frein au développement. Qu'en pensez-vous ?'\n2. 'Analysez les causes et les conséquences de l'exode rural au Sénégal.'\n3. 'La littérature africaine doit-elle nécessairement être engagée ?'",
+      "titre": "Choisir le bon plan selon la consigne",
+      "enonce": "Pour chacun des 4 sujets suivants, indiquez s'il appelle un plan dialectique ou un plan thématique (analytique) et justifiez votre réponse en une phrase :\n1. « Certains pensent que la télévision et Internet rendent les jeunes moins cultivés. Partagez-vous cet avis ? »\n2. « Montrez quelles sont les causes de l'abandon scolaire et proposez des moyens de le réduire. »\n3. « L'argent fait-il à lui seul le bonheur ? »\n4. « Expliquez quels bienfaits la pratique régulière du sport apporte aux adolescents. »",
       "corrige_etapes": [
-        "Sujet 1 : Plan dialectique. La présence de la formule 'Qu'en pensez-vous ?' et d'une affirmation sujette à débat invite à confronter la valeur protectrice de la tradition et ses éventuelles limites face à la modernité.",
-        "Sujet 2 : Plan thématique (ou analytique). Le verbe 'Analysez' associé à la recherche des 'causes et conséquences' indique qu'il s'agit d'expliquer un phénomène sociologique sans opposition frontale de thèses.",
-        "Sujet 3 : Plan dialectique. La question 'Doit-elle nécessairement...' interroge le rôle de l'écrivain entre esthétique pure et engagement militant, nécessitant une thèse et une antithèse."
+        "1. Plan dialectique : la formule « Partagez-vous cet avis ? » invite à examiner d'abord les risques des écrans (part de vérité), puis leurs apports culturels et éducatifs (nuance).",
+        "2. Plan thématique (analytique) : le sujet demande d'expliquer deux aspects complémentaires (Partie I : les causes de l'abandon scolaire ; Partie II : les solutions pour le réduire).",
+        "3. Plan dialectique : la question fermée « fait-il à lui seul... ? » appelle un débat nuancé entre l'utilité matérielle de l'argent (Partie I) et les valeurs non matérielles essentielles au bonheur comme la santé, la famille ou l'amitié (Partie II).",
+        "4. Plan thématique (analytique) : le verbe « Expliquez » oriente vers l'étude de plusieurs bienfaits complémentaires du sport (ex. : bienfaits sur la santé physique, puis bienfaits sur le mental et la vie sociale)."
       ],
       "necessite_schema": false
     },
     {
       "numero": 2,
       "type": "Application",
-      "titre": "Rédaction d'une introduction type BFEM",
-      "enonce": "Rédigez l'introduction complète (amorce, problématique et annonce du plan) pour le sujet suivant : 'Pensez-vous que les nouvelles technologies de l'information et de la communication (NTIC) éloignent les jeunes de la lecture traditionnelle ?'",
+      "titre": "Rédiger une introduction complète en trois temps",
+      "enonce": "Rédigez une introduction complète (amorce, présentation du sujet et problématique, annonce du plan) pour le sujet suivant : « Pensez-vous que les écrans (téléphones, tablettes, ordinateurs) détournent définitivement les jeunes de la lecture ? »",
       "corrige_etapes": [
-        "Amorce : Évoquer l'omniprésence des smartphones et d'Internet dans le quotidien de la jeunesse sénégalaise.",
-        "Présentation du sujet : Poser la question de l'impact des NTIC sur le rapport des jeunes au livre imprimé.",
-        "Problématique : Dans quelle mesure les écrans constituent-ils une menace pour la lecture-plaisir tout en pouvant parfois stimuler de nouvelles formes d'accès au savoir ?",
-        "Annonce du plan : Nous verrons dans un premier temps en quoi les NTIC détournent une partie de la jeunesse de la lecture, avant d'analyser comment elles peuvent paradoxalement encourager de nouvelles pratiques lettrées."
+        "Étape 1 — Amorce : Partir de la place grandissante des smartphones et d'Internet dans le quotidien des collégiens sénégalais.",
+        "Étape 2 — Sujet et problématique : Poser la question du rapport entre les écrans et le livre papier sans recopier mécaniquement l'énoncé.",
+        "Étape 3 — Annonce du plan : Annoncer deux parties équilibrées (dangers pour la lecture traditionnelle, puis nouvelles possibilités de lecture offertes par le numérique).",
+        "Rédaction modèle : « À l'heure où les smartphones et les réseaux sociaux occupent une place centrale dans les loisirs des adolescents, de nombreux parents et enseignants s'inquiètent de voir les bibliothèques se vider. Les écrans éloignent-ils véritablement et définitivement la jeunesse du plaisir de lire ? Nous verrons dans un premier temps en quoi le numérique concurrence fortement le livre imprimé, avant de montrer dans un second temps qu'il peut aussi ouvrir de nouvelles portes vers la lecture et le savoir. »"
       ],
       "necessite_schema": false
     },
     {
       "numero": 3,
       "type": "Approfondissement",
-      "titre": "Construction d'un paragraphe argumentatif",
-      "enonce": "Rédigez un paragraphe argumentatif complet pour défendre l'idée selon laquelle la lecture de romans permet de développer l'empathie et la compréhension d'autrui. Utilisez un exemple littéraire précis.",
+      "titre": "Rédiger un paragraphe argumenté (Méthode A-E-E)",
+      "enonce": "Rédigez un paragraphe argumenté complet de 8 à 10 lignes défendant l'idée suivante : « La lecture d'œuvres littéraires africaines aide les collégiens à mieux comprendre leur société et ses valeurs. » Respectez strictement la structure Argument + Explication + Exemple précis.",
       "corrige_etapes": [
-        "Idée directrice : La fréquentation des œuvres littéraires permet au lecteur de s'immerger dans la conscience d'autrui et d'aiguiser sa sensibilité humaine.",
-        "Explication : En vivant par procuration les épreuves des personnages, le lecteur dépasse son ego pour expérimenter des réalités sociales ou psychologiques différentes.",
-        "Exemple : Dans 'Une Si Longue Lettre' de Mariama Bâ, le lecteur partage la douleur mais aussi la dignité de Ramatoulaye face à l'épreuve du widou, ce qui suscite une profonde réflexion sur la condition des femmes."
+        "Étape 1 — Argument : Énoncer l'idée directrice avec un connecteur logique (« Tout d'abord... »).",
+        "Étape 2 — Explication : Montrer comment les récits mettent en scène des réalités sociales, des dilemmes moraux et des valeurs culturelles.",
+        "Étape 3 — Exemple précis : S'appuyer sur une œuvre connue au collège (par exemple Sous l'orage de Seydou Badian ou Les Contes d'Amadou Koumba de Birago Diop).",
+        "Paragraphe modèle : « Tout d'abord, la lecture des œuvres littéraires africaines constitue un véritable miroir qui permet aux collégiens de mieux comprendre les réalités et les valeurs de leur société. En effet, à travers le destin des personnages, les écrivains mettent en lumière aussi bien la richesse de nos traditions que les défis posés par les changements modernes, invitant le jeune lecteur à réfléchir avec recul. Ainsi, dans Sous l'orage de Seydou Badian, le conflit entre le père Benfa, attaché au mariage arrangé, et sa fille Kany, qui aspire à choisir librement son avenir, aide les élèves à comprendre l'importance du dialogue entre les générations. Lire ces textes forme donc des jeunes à la fois lucides et enracinés dans leur culture. »"
       ],
       "necessite_schema": false
     },
     {
       "numero": 4,
-      "type": "Sujet_Examen",
-      "titre": "Dissertation complète - Sujet type BFEM",
-      "enonce": "Sujet : 'On dit souvent que l'école a pour unique mission de transmettre des savoirs techniques et scientifiques. Partagez-vous ce point de vue ?' Rédigez le plan détaillé (parties et sous-parties) ainsi que la conclusion.",
+      "type": "Approfondissement",
+      "titre": "Construire une transition et une conclusion complètes",
+      "enonce": "Vous traitez le sujet : « La solidarité traditionnelle disparaît-elle dans les grandes villes modernes ? »\nVous venez de terminer votre Partie I (qui montre que le rythme de vie urbain et l'individualisme affaiblissent parfois l'entraide) et vous allez rédiger votre Partie II (qui montre que de nouvelles formes de solidarité existent toujours en ville).\n1. Rédigez une phrase de transition entre la Partie I et la Partie II.\n2. Rédigez la conclusion complète du devoir (bilan + réponse à la problématique + ouverture).",
       "corrige_etapes": [
-        "I. Thèse : L'école transmet effectivement des compétences techniques indispensables au développement économique (sciences, mathématiques, insertion professionnelle).",
-        "II. Antithèse : Mais l'école ne saurait se limiter à cela ; elle a une mission fondamentale d'éducation civique, morale et d'éveil artistique (formation du citoyen, humanités).",
-        "III. Synthèse : La véritable mission de l'école réside dans l'alliance harmonieuse du savoir technique et de l'humanisme, formant ainsi un citoyen à la fois compétent et éclairé.",
-        "Conclusion (bilan et ouverture) : Bilan récapitulant les deux dimensions de l'enseignement ; ouverture sur le rôle de l'éducation informelle (famille, société) en complément de l'école."
+        "1. Transition modèle : « S'il est vrai que la vie rapide des grandes villes pousse parfois certains habitants au repli sur soi, il serait toutefois exagéré d'affirmer que l'esprit d'entraide a disparu, car la solidarité se manifeste encore sous des formes anciennes et nouvelles. »",
+        "2. Conclusion — Bilan et réponse : « En conclusion, l'urbanisation et les contraintes quotidiennes modifient incontestablement les relations de voisinage, mais elles ne font pas disparaître la solidarité. Qu'elle s'exprime à travers l'accueil chaleureux de la teranga, les tontines de quartier ou les cagnottes solidaires organisées par les jeunes, l'entraide demeure une valeur vivante dans nos villes. »",
+        "3. Ouverture ajoutée à la conclusion : « À l'ère des réseaux sociaux, on peut même se demander comment le numérique peut renforcer davantage ces élans de générosité au service des plus vulnérables. »"
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "Composition française BFEM (Plan dialectique) : La mission de l’école",
+      "enonce": "Sujet : « On entend souvent dire que l'école sert uniquement à obtenir un diplôme et à trouver un métier bien payé. Partagez-vous ce point de vue ? »\nRédigez une dissertation complète (introduction, deux parties argumentées avec exemples, transition et conclusion).",
+      "corrige_etapes": [
+        "Introduction modèle : Dans un contexte où les familles consentent de lourds sacrifices pour la scolarité de leurs enfants, la réussite professionnelle apparaît souvent comme le but principal des études. Beaucoup affirment ainsi que l'école aurait pour seule fonction d'offrir un diplôme et un emploi rémunérateur. Cette vision utilitaire suffit-elle à définir la véritable mission de l'école ? Nous verrons d'abord pourquoi la préparation à un métier constitue effectivement un objectif essentiel, puis nous montrerons que l'école a aussi un rôle irremplaçable dans la formation humaine et citoyenne.",
+        "Partie I — L'école prépare au métier et à l'autonomie : D'une part, il est légitime d'attendre de l'école qu'elle donne aux jeunes les compétences nécessaires pour exercer une profession et subvenir à leurs besoins. En effet, les savoirs scientifiques, techniques et linguistiques acquis du primaire au lycée ouvrent l'accès aux métiers qualifiés indispensables au développement du Sénégal. Par exemple, un élève qui travaille sérieusement en mathématiques, en sciences et en français pourra devenir médecin, ingénieur agronome, informaticien ou enseignant, assurant ainsi son indépendance financière et aidant sa famille. De plus, le diplôme sanctionne un effort régulier et rassure les employeurs sur les aptitudes du candidat.",
+        "Transition et Partie II — L'école forme avant tout un esprit libre et un citoyen : Cependant, réduire l'école à une simple usine à diplômes serait oublier sa dimension la plus noble. D'autre part, l'institution scolaire a pour mission fondamentale d'éveiller l'esprit critique, d'enrichir la culture générale et d'apprendre à vivre ensemble. En étudiant l'histoire, la géographie, l'éducation civique et la littérature, le collégien apprend à respecter les lois, à tolérer les différences et à défendre l'intérêt général. Ainsi, la lecture d'auteurs comme Mariama Bâ ou Léopold Sédar Senghor nourrit la sensibilité et le sens moral, bien au-delà de toute recherche de salaire. En outre, la vie quotidienne au collège — travail en groupe, clubs scolaires, respect du règlement — prépare les jeunes à devenir des citoyens responsables.",
+        "Conclusion modèle : En définitive, si l'école joue un rôle majeur dans l'insertion professionnelle et la réussite matérielle, sa vocation ne saurait s'y limiter. Elle est à la fois un tremplin vers le métier et un lieu d'épanouissement intellectuel, moral et civique. Former des travailleurs compétents mais aussi des citoyens honnêtes et éclairés : tel est le véritable défi de l'école d'aujourd'hui, un défi qu'elle ne peut relever pleinement qu'avec le soutien actif des familles."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Composition française BFEM (Plan thématique) : Les jeunes et l’environnement",
+      "enonce": "Sujet : « La protection de l'environnement est l'affaire de tous, et particulièrement des jeunes. Montrez pourquoi il est urgent de protéger notre cadre de vie, puis expliquez comment les collégiens peuvent agir concrètement au Sénégal. »\nRédigez une dissertation complète structurée selon un plan thématique en deux parties.",
+      "corrige_etapes": [
+        "Introduction modèle : Inondations pendant l'hivernage, accumulation de sachets plastiques dans les rues, recul des arbres et avancée de la mer sur nos côtes : les atteintes à l'environnement touchent directement notre quotidien au Sénégal. Face à cette situation préoccupante, la mobilisation de la jeunesse devient indispensable. Pourquoi est-il urgent de protéger notre cadre de vie, et quelles actions concrètes les collégiens peuvent-ils mener dès aujourd'hui ? Nous analyserons d'abord les raisons de cette urgence écologique, avant de présenter les gestes et initiatives à la portée des élèves.",
+        "Partie I — Pourquoi l'action écologique est urgente : Tout d'abord, la dégradation de l'environnement menace directement la santé des populations. En effet, les eaux stagnantes et les dépôts sauvages d'ordures favorisent la prolifération des moustiques responsables du paludisme ainsi que des maladies respiratoires ou digestives. Dans plusieurs quartiers urbains, l'obstruction des caniveaux par les déchets plastiques aggrave également les inondations lors des fortes pluies. Ensuite, la destruction de la nature compromet l'avenir économique du pays. La coupe abusive des arbres accélère la désertification dans le nord et le centre du Sénégal, appauvrissant les sols agricoles dont dépendent des milliers de familles. Protéger la nature, c'est donc protéger notre santé et nos ressources.",
+        "Transition et Partie II — Comment les collégiens peuvent agir concrètement : Face à ces dangers bien réels, les jeunes ne doivent pas attendre passivement que les adultes agissent seuls ; ils disposent de nombreux moyens d'action efficaces. En premier lieu, chaque collégien peut adopter des écogestes simples au quotidien : jeter ses déchets dans les poubelles, éviter de gaspiller l'eau et l'électricité à la maison comme à l'école, et réduire l'utilisation des sachets plastiques à usage unique. En second lieu, les élèves peuvent s'engager collectivement au sein de leur établissement et de leur quartier. Par exemple, créer un club environnement au collège permet d'organiser des campagnes de reboisement dans la cour scolaire pendant l'hivernage, de participer à des journées de nettoyage citoyen (« Set Setal ») et de sensibiliser les plus jeunes par des affiches ou des sketches.",
+        "Conclusion modèle : En somme, la préservation de l'environnement est une urgence vitale pour la santé, l'agriculture et l'avenir du Sénégal. Loin d'être impuissants, les collégiens peuvent devenir de véritables ambassadeurs de l'écologie grâce à leurs gestes quotidiens et à leur engagement collectif. C'est en unissant l'éducation des jeunes, la responsabilité des citoyens et le soutien des autorités locales que nous léguerons aux générations futures un pays plus vert et plus sain."
       ],
       "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "Quel type de plan convient le mieux à un sujet formulé ainsi : 'Qu'en pensez-vous ?'",
+      "question": "Quelle est la première étape indispensable avant de rédiger une dissertation au BFEM ?",
       "options": [
-        "Un plan thématique",
+        "Commencer directement à écrire l'introduction au propre",
+        "Analyser attentivement les mots-clés et la consigne du sujet au brouillon",
+        "Recopier une dissertation apprise par cœur",
+        "Écrire la conclusion avant de lire le sujet"
+      ],
+      "correctIndex": 1,
+      "explanation": "Analyser le sujet et ses mots-clés au brouillon permet de comprendre exactement la question posée et d'éviter le hors-sujet."
+    },
+    {
+      "question": "Quel type de plan choisit-on pour le sujet : « Pensez-vous que l'école doive interdire totalement les téléphones portables ? »",
+      "options": [
+        "Un plan narratif",
         "Un plan dialectique",
-        "Un plan chronologique",
-        "Un plan géographique"
+        "Un plan descriptif",
+        "Un plan chronologique"
       ],
       "correctIndex": 1,
-      "explanation": "La formule 'Qu'en pensez-vous ?' invite à la discussion et à l'examen de pour et de contre, ce qui caractérise le plan dialectique."
+      "explanation": "La question « Pensez-vous que... ? » appelle un examen nuancé du pour et du contre, donc un plan dialectique."
     },
     {
-      "question": "Quelles sont les trois étapes fondamentales de l'introduction d'une dissertation ?",
+      "question": "Quel type de plan convient au sujet : « Analysez les causes de l'exode rural et ses conséquences sur les villes » ?",
       "options": [
-        "Résumé, critique, conclusion",
-        "Thèse, antithèse, synthèse",
-        "Amorce, problématique, annonce du plan",
-        "Exemple, explication, conclusion"
+        "Un plan thématique (ou analytique)",
+        "Un plan dialectique (oui / non)",
+        "Un plan poétique",
+        "Un plan dialogué"
       ],
-      "correctIndex": 2,
-      "explanation": "L'introduction classique comprend l'amorce (mise en contexte), la problématique (question posée) et l'annonce du plan."
+      "correctIndex": 0,
+      "explanation": "Le sujet propose déjà deux aspects complémentaires (causes puis conséquences) sans opposition de thèses : c'est un plan thématique/analytique."
     },
     {
-      "question": "Que doit contenir principalement l'antithèse dans un plan dialectique ?",
+      "question": "Dans l'introduction, quel est le rôle de l'amorce ?",
       "options": [
-        "Une simple répétition de la thèse",
-        "Des insultes envers les auteurs cités",
-        "Un point de vue nuancé ou contradictoire argumenté",
-        "Un résumé complet du roman étudié"
-      ],
-      "correctIndex": 2,
-      "explanation": "L'antithèse apporte un contre-point argumenté et étayé par des exemples pour battre en brèche ou nuancer la thèse initiale."
-    },
-    {
-      "question": "Quel est le rôle de la transition dans le développement ?",
-      "options": [
-        "Remplir des lignes pour atteindre la longueur exigée",
-        "Faire le bilan d'une partie et introduire la suivante",
-        "Donner la solution définitive au sujet dès le premier paragraphe",
-        "Remplacer l'introduction"
+        "Donner directement la conclusion du devoir",
+        "Amener le thème à partir d'un constat général ou d'un fait concret",
+        "Lister tous les exemples du développement",
+        "Donner une note au sujet"
       ],
       "correctIndex": 1,
-      "explanation": "La transition assure la liaison logique entre les grandes parties du devoir en résumant l'acquis et en posant la nouvelle étape."
+      "explanation": "L'amorce introduit progressivement le thème de manière pertinente avant de poser le sujet et la problématique."
     },
     {
-      "question": "Dans un paragraphe argumentatif, à quoi sert l'exemple ?",
+      "question": "Quelle formule d'amorce faut-il éviter dans une dissertation ?",
       "options": [
-        "À décorer la copie",
-        "À remplacer la rédaction de l'argument",
-        "À illustrer et à prouver la validité de l'argument théorique",
-        "À fatiguer le correcteur"
-      ],
-      "correctIndex": 2,
-      "explanation": "L'exemple est une preuve concrète (littéraire, historique ou sociale) qui donne corps et crédibilité à l'argument avancé."
-    },
-    {
-      "question": "Comment doit se terminer la conclusion d'une dissertation ?",
-      "options": [
-        "Par un point d'interrogation brutal sans réponse",
-        "Par une ouverture élargissant le débat",
-        "Par une récitation intégrale du poème étudié",
-        "Par la mention 'Fin du devoir'"
+        "« Aujourd'hui, le numérique transforme les habitudes des collégiens. »",
+        "« Depuis la nuit des temps, l'homme a toujours existé. »",
+        "« Au Sénégal, la question de la propreté urbaine mobilise de nombreux citoyens. »",
+        "« Dans de nombreux romans africains, le dialogue entre générations occupe une place centrale. »"
       ],
       "correctIndex": 1,
-      "explanation": "L'ouverture est la dernière étape de la conclusion ; elle élargit la perspective de réflexion vers un horizon plus vaste."
+      "explanation": "« Depuis la nuit des temps... » est un cliché vague et creux que les correcteurs déconseillent fortement."
+    },
+    {
+      "question": "Quels sont les trois éléments d'un paragraphe argumenté (méthode A-E-E) ?",
+      "options": [
+        "Auteur, Époque, Épilogue",
+        "Argument, Explication, Exemple",
+        "Amorce, Énumération, Excuse",
+        "Antithèse, Erreur, Évaluation"
+      ],
+      "correctIndex": 1,
+      "explanation": "Chaque paragraphe du développement énonce un argument, l'explique clairement puis l'illustre par un exemple concret."
+    },
+    {
+      "question": "Où place-t-on une phrase de transition dans une dissertation ?",
+      "options": [
+        "Avant le titre du devoir",
+        "Entre deux grandes parties du développement",
+        "Après la dernière phrase de la conclusion",
+        "Uniquement au brouillon"
+      ],
+      "correctIndex": 1,
+      "explanation": "La transition fait le pont entre la partie qui s'achève et la partie suivante."
+    },
+    {
+      "question": "Doit-on écrire les titres « Introduction », « I. Thèse », « II. Antithèse », « Conclusion » sur sa copie de dissertation ?",
+      "options": [
+        "Oui, en grosses lettres rouges",
+        "Non, on montre la structure par des sauts de lignes, des alinéas et des transitions",
+        "Uniquement pour l'introduction",
+        "Oui, suivis de numéros de page"
+      ],
+      "correctIndex": 1,
+      "explanation": "Une dissertation est un texte rédigé continu : sa structure apparaît grâce à la mise en page (alinéas, lignes sautées) et aux articulations rédigées."
+    },
+    {
+      "question": "Que doit contenir la conclusion d'une dissertation ?",
+      "options": [
+        "Un nouvel argument oublié dans le développement",
+        "Un bilan synthétique répondant à la problématique, suivi d'une ouverture",
+        "La recopie intégrale de l'introduction",
+        "Une liste de mots de vocabulaire"
+      ],
+      "correctIndex": 1,
+      "explanation": "La conclusion clôt la réflexion en dressant le bilan des parties, en répondant à la problématique et en ouvrant vers une perspective élargie."
+    },
+    {
+      "question": "Quelle œuvre étudiée au collège illustre particulièrement bien le conflit entre tradition et modernité ?",
+      "options": [
+        "Sous l'orage de Seydou Badian",
+        "Le dictionnaire Larousse",
+        "Un manuel de géométrie",
+        "Une notice de téléphone"
+      ],
+      "correctIndex": 0,
+      "explanation": "Sous l'orage de Seydou Badian met en scène le conflit de générations autour du mariage entre le père Benfa et sa fille Kany."
+    },
+    {
+      "question": "Que signifie l'expression « faire un hors-sujet » ?",
+      "options": [
+        "Écrire une introduction trop courte",
+        "Traiter un thème différent ou ne pas répondre à la question précise posée par le sujet",
+        "Utiliser des exemples sénégalais",
+        "Sauter une ligne entre les parties"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le hors-sujet survient lorsqu'on s'éloigne de la consigne précise et qu'on répond à une autre question."
+    },
+    {
+      "question": "Quel pronom est généralement recommandé dans une dissertation pour exprimer une réflexion structurée ?",
+      "options": [
+        "Le « tu » familier",
+        "Le « nous » de modestie ou les tournures impersonnelles (« on constate », « il convient »)",
+        "Aucun pronom",
+        "Uniquement des abréviations"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le « nous » (ou les tournures impersonnelles) donne un ton posé, rigoureux et adapté à l'examen du BFEM."
     }
   ],
   "fiche_memo": [
-    "La dissertation évalue la capacité à réfléchir et à argumenter avec méthode, et non à restituer passivement un cours.",
-    "Le plan dialectique comporte trois mouvements obligatoires : Thèse, Antithèse, Synthèse.",
-    "L'introduction suit l'ordre logique : Amorce, Problématique, Annonce du plan.",
-    "Un paragraphe argumentatif s'articule autour d'une idée directrice, d'une explication et d'un exemple précis.",
-    "La conclusion dresse un bilan des parties et s'achève par une ouverture pertinente.",
-    "L'utilisation d'exemples littéraires ou sociologiques précis est indispensable pour valider chaque argument."
+    "Toujours analyser le sujet au brouillon (mots-clés, reformulation, consigne) avant de rédiger pour éviter le hors-sujet.",
+    "Choisir le plan dialectique pour les sujets qui invitent au débat (« Qu'en pensez-vous ? », « Partagez-vous cet avis ? »).",
+    "Choisir le plan thématique/analytique pour les sujets qui demandent d'expliquer des aspects complémentaires (causes/solutions, rôles, avantages).",
+    "Rédiger l'introduction en 3 temps : amorce concrète, présentation du sujet et problématique, annonce du plan.",
+    "Bâtir chaque paragraphe du développement selon la méthode A-E-E : Argument + Explication + Exemple précis.",
+    "Relier les grandes parties par une phrase de transition qui résume la partie achevée et annonce la suivante.",
+    "Terminer par une conclusion en 2 temps : bilan répondant à la problématique + ouverture pertinente (sans nouvel argument).",
+    "Soigner la présentation : sauts de lignes, alinéas, zéro titre apparent (« I. », « Conclusion ») et 10 minutes de relecture."
   ],
   "lexique": [
     {
       "terme": "Dissertation",
-      "definition": "Exercice écrit consistant à traiter de manière méthodique et argumentée un sujet d'ordre littéraire, philosophique ou social."
+      "definition": "Devoir écrit organisé dans lequel on répond de façon personnelle et argumentée à une question de réflexion."
     },
     {
       "terme": "Problématique",
-      "definition": "Ensemble des questions posées par un sujet et qui orientent toute la réflexion du devoir."
+      "definition": "Question centrale formulée à partir du sujet, qui oriente l'ensemble du développement."
     },
     {
-      "terme": "Thèse",
-      "definition": "Première position ou point de vue défendu dans le cadre d'un plan dialectique."
+      "terme": "Amorce",
+      "definition": "Première phrase de l'introduction qui amène naturellement le thème du sujet."
     },
     {
-      "terme": "Antithèse",
-      "definition": "Point de vue opposé ou nuancé venant contredire ou compléter la thèse initiale."
+      "terme": "Plan dialectique",
+      "definition": "Plan de discussion confrontant deux points de vue complémentaires (part de vérité puis limites/antithèse) avant un bilan nuancé."
     },
     {
-      "terme": "Synthèse",
-      "definition": "Dépassement de la contradiction entre thèse et antithèse offrant une conclusion nuancée au problème posé."
+      "terme": "Plan thématique",
+      "definition": "Plan explicatif qui étudie successivement plusieurs aspects d'un même sujet (par exemple causes puis solutions)."
+    },
+    {
+      "terme": "Hors-sujet",
+      "definition": "Erreur grave consistant à développer des idées qui ne répondent pas à la question exacte posée par le sujet."
+    },
+    {
+      "terme": "Alinéa",
+      "definition": "Retrait de quelques carreaux en début de ligne qui signale visuellement le commencement d'un nouveau paragraphe."
     },
     {
       "terme": "Transition",
-      "definition": "Phrase ou paragraphe de liaison assurant la continuité logique entre deux grandes parties du devoir."
+      "definition": "Phrase reliant deux grandes parties en résumant la première et en introduisant la seconde."
     },
     {
       "terme": "Ouverture",
-      "definition": "Dernière phrase de la conclusion qui élargit la réflexion sur un nouveau questionnement connexe."
+      "definition": "Dernière phrase de la conclusion élargissant la réflexion vers une question voisine ou une perspective d'avenir."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Plans",
+      "front": "Quand utilise-t-on un plan dialectique plutôt qu'un plan thématique ?",
+      "back": "On utilise le plan dialectique quand le sujet invite à débattre (« Qu'en pensez-vous ? », « Partagez-vous cet avis ? »), et le plan thématique quand il demande d'expliquer plusieurs aspects (causes, conséquences, solutions)."
+    },
+    {
+      "tag": "Introduction",
+      "front": "Quelles sont les 3 étapes d'une introduction réussie au BFEM ?",
+      "back": "1. L'amorce (constat général). 2. La présentation du sujet et la problématique (question centrale). 3. L'annonce du plan."
+    },
+    {
+      "tag": "Paragraphe",
+      "front": "Que signifie la méthode A-E-E dans le développement ?",
+      "back": "Argument (idée principale) + Explication (pourquoi c'est vrai) + Exemple précis (fait concret ou référence littéraire)."
+    },
+    {
+      "tag": "Conclusion",
+      "front": "Que doit contenir la conclusion, et que doit-on éviter d'y mettre ?",
+      "back": "Elle contient un bilan répondant à la problématique suivi d'une ouverture. Il ne faut jamais y ajouter un nouvel argument."
+    },
+    {
+      "tag": "Présentation",
+      "front": "Faut-il écrire « I. Thèse » ou « Conclusion » dans sa copie de dissertation ?",
+      "back": "Non ! On ne met pas de titres apparents : on utilise des sauts de lignes, des alinéas et des phrases de transition."
+    },
+    {
+      "tag": "Exemples",
+      "front": "Citez deux œuvres étudiées au collège utiles pour illustrer une dissertation sur la société africaine.",
+      "back": "Sous l'orage de Seydou Badian (tradition et modernité) et Les Contes d'Amadou Koumba de Birago Diop (sagesse et transmission orale), ou Une si longue lettre de Mariama Bâ."
     }
   ],
   "metadata_future": {
     "wolof_pret": false
-  },
-  "partie": "Partie 3 : Expression écrite",
-  "resume_court": "Chapitre méthodologique complet sur la dissertation au BFEM : analyse de sujet, choix du plan (dialectique ou thématique), rédaction de l'introduction, des transitions, du développement et de la conclusion."
+  }
 }

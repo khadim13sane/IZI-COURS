@@ -1,262 +1,448 @@
 {
   "id": "3eme-fr-04-lexique",
   "niveau": "3eme",
-  "serie": "Tronc commun (BFEM)",
+  "serie": "Collège — BFEM",
   "matiere": "francais",
   "numero_chapitre": 4,
   "titre_chapitre": "Le lexique",
   "duree_heures": 4,
+  "partie": "Partie 1 : Étude de la langue",
+  "resume_court": "Enrichir son vocabulaire et réussir les questions de lexique au BFEM : formation des mots (dérivation et composition), polysémie, champ lexical et champ sémantique, niveaux de langue et figures de style au programme de 3ème.",
   "objectifs_pedagogiques": [
-    "Analyser un mot en contexte à travers la polysémie et le champ sémantique",
-    "Maîtriser la formation des mots et la notion de famille de mots",
-    "Identifier et manier les figures de style exigées au BFEM (oxymore, métonymie, périphrase, ironie)",
-    "Enrichir son expression écrite pour le commentaire et l'argumentation"
+    "Analyser la formation d’un mot par dérivation (radical, préfixe, suffixe) ou par composition et reconstituer une famille de mots.",
+    "Distinguer le sens propre et le sens figuré d’un mot polysémique, ainsi que le champ lexical et le champ sémantique.",
+    "Maîtriser les relations de sens (synonymie, antonymie, homonymie, paronymie) et adapter son registre de langue au contexte.",
+    "Identifier, nommer et interpréter les principales figures de style au programme du BFEM (comparaison, métaphore, personnification, hyperbole, antithèse, oxymore, métonymie, périphrase, anaphore, gradation, ironie).",
+    "Expliquer avec précision le sens d’un mot en contexte dans une épreuve de Texte Suivi de Questions."
   ],
   "prerequis": [
-    "Notions de radical, préfixe et suffixe",
-    "Reconnaissance des classes grammaticales",
-    "Premières approches des figures d'analogie (comparaison, métaphore)"
+    "Savoir utiliser le contexte d’une phrase pour deviner le sens d’un mot inconnu.",
+    "Reconnaître les classes grammaticales (nom, verbe, adjectif, adverbe).",
+    "Connaître les notions élémentaires de comparaison et de métaphore étudiées en 5ème et 4ème."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Dans le mot « inoubliable », quels sont les trois éléments qui composent sa formation ?",
+      "options": [
+        "Préfixe « in- » + radical « oubli » + suffixe « -able »",
+        "Préfixe « inou- » + radical « bli » + suffixe « -able »",
+        "Radical « inoubli » + suffixe « -able »",
+        "Deux mots composés sans préfixe"
+      ],
+      "correctIndex": 0,
+      "explanation": "« inoubliable » est formé par dérivation parasynthétique autour du radical « oubli » : préfixe négatif « in- » (« qui ne peut pas ») + radical « oubli » + suffixe « -able » (« qui peut être »)."
+    },
+    {
+      "question": "Quelle est la différence entre un champ lexical et un champ sémantique ?",
+      "options": [
+        "Le champ lexical regroupe plusieurs mots autour d’un même thème ; le champ sémantique regroupe les différents sens d’un même mot.",
+        "Le champ sémantique regroupe plusieurs mots d’un même thème ; le champ lexical regroupe les sens d’un seul mot.",
+        "Ce sont deux expressions strictement synonymes.",
+        "Le champ lexical ne contient que des noms communs."
+      ],
+      "correctIndex": 0,
+      "explanation": "Le champ lexical réunit différents mots liés à un thème dans un texte (ex. : la mer → vague, pirogue, écume, naviguer) ; le champ sémantique réunit toutes les significations d’un même mot (ex. : « feuille » d’arbre, de papier, de route)."
+    },
+    {
+      "question": "Quelle figure de style reconnaît-on dans l’expression « un silence assourdissant » ?",
+      "options": [
+        "Une comparaison",
+        "Un oxymore",
+        "Une périphrase",
+        "Une métonymie"
+      ],
+      "correctIndex": 1,
+      "explanation": "L’oxymore réunit côte à côte, dans un même groupe grammatical, deux mots de sens contraires (« silence » et « assourdissant ») pour créer une image saisissante."
+    }
   ],
   "sections": [
     {
-      "titre": "1. Polysémie et champs sémantiques",
+      "titre": "1. La formation des mots : dérivation, composition et familles de mots",
       "explication_complete": [
-        "La langue française se caractérise par sa richesse et sa complexité, où un même signe linguistique peut revêtir plusieurs acceptions selon le contexte dans lequel il est employé. C'est le phénomène de la polysémie. Comprendre la polysémie est indispensable pour éviter les contresens en lecture et pour affiner son style en écriture. Un mot polysémique possède un sens premier (ou propre) et des sens seconds (ou figurés) qui s'articulent autour d'un noyau de signification commun.",
-        "Parallèlement à la polysémie, l'étude du lexique nécessite de distinguer le champ lexical du champ sémantique. Le champ lexical regroupe l'ensemble des mots qui, dans un texte, se rapportent à un même thème (par exemple, le champ lexical de la mer : navire, vague, écume, marin). En revanche, le champ sémantique concerne un mot unique et l'ensemble de ses significations et de ses emplois possibles en contexte. Maîtriser ces notions permet non seulement de décoder les intentions d'un auteur, mais aussi d'éviter les répétitions dans les rédactions et les dissertations."
+        "Comprendre comment les mots du français sont construits est un atout précieux pour l’épreuve de BFEM : cela permet à la fois d’expliquer un mot difficile rencontré dans un texte sans dictionnaire et d’éviter des fautes d’orthographe. La plupart des mots français se forment selon deux grands procédés : la dérivation et la composition. À la base d’un mot dérivé se trouve le radical (ou racine), qui porte le sens principal et reste commun à tous les mots d’une même famille (par exemple, autour du radical « terr- » : terre, terrain, enterrer, atterrir, souterrain, extraterrestre).",
+        "La dérivation consiste à ajouter au radical un préfixe (placé devant) et/ou un suffixe (placé derrière). Le préfixe modifie le sens du mot sans changer sa classe grammaticale : « faire » (verbe) devient « refaire » (répétition) ou « défaire » (action contraire) ; « légal » (adjectif) devient « illégal » (négation). À l’inverse, le suffixe change très souvent la classe grammaticale du mot : « courage » (nom) devient « courageux » (adjectif) ou « courageusement » (adverbe) ; « libre » (adjectif) devient « liberté » (nom) ou « libérer » (verbe). Lorsqu’on ajoute simultanément un préfixe et un suffixe à un radical pour créer un mot nouveau, on parle de dérivation parasynthétique (ex. : « en-courage-ment », « im-pardon-nable »).",
+        "La composition consiste à assembler au moins deux mots existants (composition populaire : « porte-monnaie », « grand-mère », « arc-en-ciel », « pomme de terre ») ou deux racines savantes issues du grec ou du latin (composition savante). Au collège, connaître quelques racines grecques et latines très fréquentes permet de déchiffrer immédiatement de nombreux termes scolaires et scientifiques : « bio- » (vie), « chrono- » (temps), « graph- » (écrire), « phon- » (voix, son), « télé- » (loin), « auto- » (soi-même), « hydro- » (eau), « -logie » (étude, science). Ainsi, « chronologie » signifie littéralement « étude du temps » et « autobiographie » désigne « l’écriture de sa propre vie ».",
+        "Attention enfin aux faux amis de famille : deux mots qui se ressemblent par leur orthographe n’appartiennent pas forcément à la même famille s’ils n’ont pas la même origine ni le même sens de base. Par exemple, « terreur » (qui vient du latin « terror », peur) n’appartient pas à la famille de « terre » (sol), tout comme « laitue » n’appartient pas à la famille de « lait ». En question de vocabulaire au BFEM, vérifiez toujours le lien de sens avant de regrouper deux mots dans une même famille."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "Polysémie vs Monosémie",
-          "contenu": "Un mot polysémique a plusieurs sens. Un mot monosémique n'en a qu'un seul. Le sens d'un mot polysémique est toujours déterminé par son contexte immédiat (la phrase, le paragraphe, la situation d'énonciation)."
+          "titre": "Préfixe vs Suffixe",
+          "contenu": "Le préfixe se place AVANT le radical et modifie le sens sans changer la nature du mot (« heureux » → « malheureux », deux adjectifs). Le suffixe se place APRÈS le radical et change souvent la nature du mot (« lire » verbe → « lecture » nom, « lisible » adjectif)."
         },
         {
           "type": "METHODE",
-          "titre": "Comment analyser la polysémie d'un mot en épreuve",
-          "contenu": "1. Relever le mot dans le texte. 2. Identifier sa classe grammaticale. 3. Observer les mots qui l'entourent (le voisinage syntaxique et sémantique). 4. Déterminer s'il s'agit du sens propre ou d'un sens figuré. 5. Expliquer l'effet produit par cet emploi."
+          "titre": "Expliquer un mot inconnu par sa formation au BFEM",
+          "contenu": "1. Découper le mot en préfixe + radical + suffixe (ex. : « dé-boise-ment »). 2. Identifier le sens du radical (« bois / forêt »), du préfixe (« dé- » = suppression) et du suffixe (« -ment » = action). 3. Formuler une définition claire adaptée au contexte : « action de détruire ou de couper les arbres d’une forêt »."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "2. Polysémie, sens propre, sens figuré, champ lexical et champ sémantique",
+      "explication_complete": [
+        "Un mot qui ne possède qu’un seul sens est dit monosémique (souvent des termes techniques précis comme « stéthoscope » ou « baobab »). Cependant, l’immense majorité des mots courants du français sont polysémiques : ils possèdent plusieurs significations qui s’actualisent selon le contexte de la phrase. Par exemple, le mot « cœur » désigne tour à tour l’organe vital (« son cœur bat vite »), le centre d’un lieu (« au cœur de Dakar »), le courage (« avoir du cœur à l’ouvrage ») ou les sentiments (« un homme au grand cœur »).",
+        "Pour analyser un mot polysémique, on distingue son sens propre (le sens premier, concret, le plus direct) de son sens figuré (un sens second, imagé ou abstrait). Ainsi, dans « Le pêcheur dévore son thiéboudienne après une longue journée en mer », « dévorer » est employé au sens propre (manger avidement) ; dans « Aminata dévore un roman de Mariama Bâ », « dévorer » est employé au sens figuré (lire avec une grande passion). Lors d’une épreuve de TSQ, il faut toujours relire la phrase entière du texte pour donner le sens exact en contexte et non la première définition qui vient à l’esprit.",
+        "Il est indispensable en 3ème de ne jamais confondre le champ lexical et le champ sémantique. Le champ lexical est l’ensemble des mots (noms, verbes, adjectifs, adverbes) qui, dans un texte donné, se rapportent à un même thème ou à une même idée. Par exemple, dans un récit sur l’hivernage au Sénégal, le champ lexical de la pluie peut réunir : « nuages, orage, gouttes, ruisseler, humide, inonder, tonnerre ». Relever un champ lexical dans une question de lecture permet de prouver quel est le thème dominant ou l’atmosphère d’un passage.",
+        "Le champ sémantique, quant à lui, concerne un seul mot : c’est l’ensemble de tous les sens et emplois que peut prendre ce mot selon les contextes. On peut donc dire que le champ lexical rassemble « plusieurs mots pour une seule idée », tandis que le champ sémantique rassemble « plusieurs sens pour un seul mot ». On peut également enrichir l’analyse d’un mot en observant sa dénotation (son sens objectif de dictionnaire) et sa connotation (les impressions positives, péjoratives, affectives ou culturelles qu’il évoque)."
+      ],
+      "encadres": [
+        {
+          "type": "ATTENTION",
+          "titre": "Ne jamais confondre champ lexical et champ sémantique",
+          "contenu": "Champ lexical = PLUSIEURS MOTS liés à un même thème dans un texte (ex. : thème de l’école → cahier, tableau, étudier, professeur, studieux). Champ sémantique = PLUSIEURS SENS d’un SEUL MOT selon les contextes (ex. : « pièce » = salle d’une maison, monnaie, œuvre de théâtre, morceau)."
         },
         {
           "type": "EXEMPLE_RESOLU",
-          "titre": "Étude du mot 'courant' dans un texte littéraire",
-          "contenu": "Exemple : 'Il nageait à contre-courant dans le fleuve Sénégal.' vs 'Il a des idées qui vont à contre-courant de la société.' Dans la première phrase, 'courant' a un sens physique (mouvement d'eau). Dans la seconde, il a un sens abstrait et figuré (tendance d'esprit)."
+          "titre": "Répondre à une question de champ lexical au BFEM",
+          "contenu": "Question : « Relevez quatre mots appartenant au champ lexical de la peur dans le paragraphe 2. » Réponse attendue : citer exactement entre guillemets des mots de classes variées tirés du texte (ex. : « tremblement », « effrayé », « frissonner », « angoisse ») et préciser l’effet produit (créer une atmosphère de tension et montrer l’inquiétude du personnage)."
         }
       ],
-      "formules": [
-        "Champ lexical = Ensemble de mots de thèmes proches",
-        "Champ sémantique = Ensemble des sens d'un même mot"
-      ]
+      "formules": []
     },
     {
-      "titre": "2. Figures de style de troisième",
+      "titre": "3. Relations de sens et niveaux de langue : synonymes, antonymes, registres",
       "explication_complete": [
-        "Les figures de style sont des procédés d'expression qui s'écartent de l'usage ordinaire de la langue pour frapper l'imagination, émouvoir ou argumenter plus efficacement. Au niveau de la classe de troisième et pour la préparation du BFEM, quatre figures méritent une attention toute particulière : l'oxymore, la métonymie, la périphrase et l'ironie.",
-        "L'oxymore associe dans un même syntagme deux mots aux sens opposés (ex. : un silence assourdissant). La métonymie remplace un terme par un autre qui lui est lié par un rapport logique (le contenant pour le contenu, la cause pour l'effet). La périphrase remplace un mot par une expression descriptive qui le définit (ex. : la ville aux deux mers pour désigner une cité portuaire). Enfin, l'ironie consiste à dire le contraire de ce que l'on pense pour faire rire, critiquer ou faire réfléchir."
+        "Pour éviter les répétitions en rédaction et nuancer sa pensée, l’élève de 3ème doit maîtriser les grandes relations sémantiques entre les mots. Les synonymes sont des mots de même classe grammaticale ayant un sens proche (« maison / demeure / habitation » ; « parler / s’exprimer / discourir »). Attention : il n’existe presque pas de synonymes parfaits ; ils diffèrent par leur nuance d’intensité (« content / ravi / comblé ») ou par leur niveau de langue. Les antonymes sont des mots de même classe grammaticale et de sens contraires (« généreux / avare », « avancer / reculer », « légal / illégal »).",
+        "Deux autres notions sont souvent sources de confusion en orthographe et en vocabulaire : les homonymes et les paronymes. Les homonymes se prononcent (homophones) ou s’écrivent (homographes) de la même façon mais ont des sens totalement différents : « mer / mère / maire », « verre / vert / ver / vers ». Les paronymes sont des mots dont la prononciation et l’orthographe sont très proches, mais dont le sens diffère nettement : « éruption » (volcan) et « irruption » (entrée brusque), « collision » (choc) et « collusion » (entente secrète), « conjoncture » (situation) et « conjecture » (hypothèse), « attention » et « intention ». Les confondre provoque des impropriétés graves en rédaction.",
+        "L’emploi juste du vocabulaire repose aussi sur la maîtrise des trois niveaux (ou registres) de langue. Le niveau familier s’emploie à l’oral entre amis proches ; il se caractérise par un lexique relâché, des abréviations et des tournures syntaxiques abrégées (« un bouquin », « bosser », « j’ai pas le temps »). Le niveau courant est la langue correcte et neutre utilisée à l’école, dans la presse et dans la vie quotidienne (« un livre », « travailler », « je n’ai pas le temps »).",
+        "Le niveau soutenu se rencontre dans la littérature, les discours officiels et les écrits soignés ; il recherche la précision lexicale, la variété syntaxique et l’élégance (« un ouvrage », « œuvrer / labeur », « je ne dispose guère de temps »). À l’examen du BFEM, la rédaction doit être écrite en niveau courant soigné ou soutenu : le niveau familier y est proscrit, sauf s’il est volontairement placé dans la bouche d’un personnage à l’intérieur d’un dialogue réaliste."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "Reconnaissance de l'oxymore",
-          "contenu": "L'oxymore rapproche deux mots de sens contraires (souvent un nom et un adjectif) pour créer une réalité nouvelle et saisissante. Attention à ne pas le confondre avec l'antithèse, qui oppose deux idées dans des propositions distinctes."
+          "titre": "Même classe grammaticale pour synonymes et antonymes",
+          "contenu": "Le synonyme ou l’antonyme d’un nom doit être un nom (« courage » / « lâcheté »), celui d’un adjectif un adjectif (« courageux » / « lâche »), celui d’un verbe un verbe (« construire » / « détruire »). Vérifiez toujours cette correspondance au BFEM !"
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Tableau comparatif des trois niveaux de langue",
+          "contenu": "Familier → Courant → Soutenu : « un pote » → « un ami » → « un compagnon » ; « avoir la trouille » → « avoir peur » → « éprouver de l’effroi » ; « se planter » → « se tromper » → « commettre une méprise » ; « une bagnole » → « une voiture » → « un véhicule / une automobile »."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "4. Les figures de style au programme du BFEM : identifier et interpréter",
+      "explication_complete": [
+        "Une figure de style est un procédé d’écriture qui s’écarte de l’usage ordinaire de la langue pour rendre une idée plus expressive, plus imagée ou plus persuasive. En classe de 3ème, il ne suffit pas de réciter les définitions : au BFEM, il faut savoir repérer une figure dans un texte, la nommer exactement et expliquer l’effet qu’elle produit. On regroupe traditionnellement les figures de style en quatre grandes familles.",
+        "1. Les figures d’analogie rapprochent deux réalités pour créer une image. La comparaison rapproche un comparé et un comparant à l’aide d’un outil comparatif (comme, tel, semblable à, pareil à, ressembler à) : « Le baobab se dresse comme un géant protecteur. » La métaphore opère le même rapprochement SANS outil comparatif : « Ce vieillard est une bibliothèque vivante. » La personnification attribue des qualités ou des comportements humains à un objet, un animal ou une idée : « L’harmattan gémit dans les ruelles désertes. »",
+        "2. Les figures d’insistance et d’amplification soulignent une émotion ou une idée. L’anaphore répète le même mot ou groupe de mots en début de phrase ou de vers (« Pour les enfants, pour l’école, pour l’avenir de la nation »). La gradation ordonne des termes de façon croissante (ou décroissante) en intensité (« Il marche, il court, il vole vers la ligne d’arrivée »). L’hyperbole exagère volontairement la réalité pour frapper l’esprit (« Mourir de soif », « verser un torrent de larmes »). À l’inverse, l’euphémisme atténue une réalité pénible (« il nous a quittés » pour « il est mort »).",
+        "3. Les figures d’opposition créent un contraste saisissant : l’antithèse oppose deux termes ou deux idées dans une même phrase ou un même paragraphe (« Les uns vivent dans l’opulence tandis que les autres souffrent de la misère ») ; l’oxymore colle directement deux mots contradictoires dans le même groupe grammatical (« une obscure clarté », « une douce violence »). 4. Les figures de substitution remplacent un mot par un autre : la métonymie désigne un objet par un élément qui lui est lié (le contenant pour le contenu : « boire un verre » ; le lieu pour les personnes : « toute la classe applaudit ») ; la périphrase remplace un mot par une expression descriptive (« la capitale de la Teranga » pour Dakar, « l’astre du jour » pour le soleil). Enfin, l’ironie (ou antiphrase) consiste à dire le contraire de ce que l’on pense pour se moquer ou critiquer (« Quel génie ! » devant une grosse maladresse)."
+      ],
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "Comment analyser une figure de style en 3 étapes au BFEM",
+          "contenu": "1. Citer précisément l’expression du texte entre guillemets. 2. Nommer la figure de style exacte (ex. : métaphore, hyperbole, personnification). 3. Expliquer l’effet produit sur le lecteur (ex. : « Cette personnification rend la nature vivante et accentue l’impression de menace »)."
         },
         {
           "type": "ATTENTION",
-          "titre": "Piège classique au BFEM sur l'ironie",
-          "contenu": "L'ironie repose sur l'implicite et le contexte. Un énoncé ironique ne peut pas être compris hors de sa situation d'énonciation. Il faut toujours chercher l'indice textuel (guillemets, exagération, ton) qui trahit la distance de l'auteur."
-        },
-        {
-          "type": "EXEMPLE_RESOLU",
-          "titre": "Analyse d'une périphrase et d'une métonymie",
-          "contenu": "Périphrase : 'Le dromafTèbe du désert' ou 'L'astre du jour' (le soleil). Métonymie : 'Boire un verre' (le contenant pour le contenu) ou 'Lire un Sembène Ousmane' (l'auteur pour son œuvre)."
+          "titre": "Ne pas confondre antithèse et oxymore",
+          "contenu": "Dans l’antithèse, les deux mots contraires sont séparés dans la phrase (« Le jour succède à la nuit » ; « Je vis, je meurs »). Dans l’oxymore, ils sont collés ensemble dans le même groupe nominal ou verbal (« un soleil noir », « un silence assourdissant »)."
         }
       ],
-      "formules": [
-        "Oxymore = Adjectif + Nom antithétiques",
-        "Métonymie = Substitution par contiguïté"
-      ]
-    },
-    {
-      "titre": "3. Enrichir son expression écrite",
-      "explication_complete": [
-        "Pour réussir les épreuves de français au BFEM, qu'il s'agisse de la rédaction, de la dictée ou du commentaire de texte, l'élève doit faire preuve de rigueur lexicale. L'utilisation d'un vocabulaire précis, varié et nuancé témoigne d'une maîtrise de la langue française.",
-        "L'enrichissement de l'expression passe par la connaissance de la formation des mots (dérivation par préfixation et suffixation, composition) et par l'évitement des termes passe-partout comme 'chose', 'faire', 'dire' ou 'beau'. En argumentation, le choix des verbes introducteurs d'opinion (soutenir, affirmer, contester, nuancer) et des connecteurs logiques structure solidement la pensée et convainc le lecteur."
-      ],
-      "encadres": [
-        {
-          "type": "METHODE",
-          "titre": "Bannir les mots faibles",
-          "contenu": "Remplacez 'il y a' par des verbes d'état ou de localisation précis (se dresse, abonde, subsiste). Remplacez 'faire' par accomplir, concevoir, façonner, exécuter selon le contexte."
-        },
-        {
-          "type": "REGLE",
-          "titre": "Famille de mots et dérivation",
-          "contenu": "Une famille de mots regroupe tous les mots formés sur un même radical. L'ajout d'un préfixe modifie le sens (souvent par opposition ou répétition), tandis que l'ajout d'un suffixe modifie généralement la classe grammaticale."
-        }
-      ],
-      "formules": [
-        "Radical + Préfixe = Mot dérivé à sens modifié",
-        "Radical + Suffixe = Mot dérivé à classe modifiée"
-      ]
+      "formules": []
     }
   ],
   "exercices": [
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Identification de la polysémie",
-      "enonce": "Soit le mot 'compte' dans les phrases suivantes : 1. Il a vérifié son compte bancaire à la fin du mois. 2. L'enfant a appris à compter jusqu'à cent. 3. Le conteur captivait son auditoire par son compte merveilleux. 4. Elle a perdu le compte de ses amis à Dakar. Donnez le sens précis du mot 'compte' ou de son radical verbal dans chaque phrase.",
+      "titre": "Décomposer des mots dérivés et identifier leur formation",
+      "enonce": "Pour chacun des mots suivants, identifiez le radical, le préfixe et/ou le suffixe, indiquez la classe grammaticale du mot obtenu et proposez un autre mot de la même famille.\n1. déracinement\n2. illisible\n3. courageusement\n4. préhistoire",
       "corrige_etapes": [
-        "Étape 1 : Analyser la phrase 1. 'Compte' désigne ici un solde financier, une somme d'argent.",
-        "Étape 2 : Analyser la phrase 2. 'Compter' est un verbe qui signifie énumérer des nombres dans l'ordre.",
-        "Étape 3 : Analyser la phrase 3. 'Compte' (ou conte) désigne un récit traditionnel, une histoire.",
-        "Étape 4 : Analyser la phrase 4. 'Le compte' signifie la quantité exacte, le calcul des unités."
+        "1. « dé-racine-ment » : préfixe « dé- » + radical « racine » + suffixe « -ment » (dérivation parasynthétique). Nom commun. Même famille : enraciner, racine, déraciner.",
+        "2. « il-lis-ible » : préfixe négatif « il- » + radical « lis- » (lire) + suffixe « -ible ». Adjectif qualificatif. Même famille : lire, lecture, lecteur, relecture.",
+        "3. « courage-use-ment » : radical « courage » + suffixe adjectival « -euse » + suffixe adverbial « -ment ». Adverbe. Même famille : encourager, découragement, courageux.",
+        "4. « pré-histoire » : préfixe « pré- » (avant) + radical « histoire ». Nom commun. Même famille : historique, historien, préhistorique."
       ],
       "necessite_schema": false
     },
     {
       "numero": 2,
       "type": "Application",
-      "titre": "Reconnaissance des figures de style",
-      "enonce": "Identifiez la figure de style présente dans chacune de ces phrases inspirées de la littérature sénégalaise : a) 'Cette obscure clarté qui tombe des étoiles.' b) 'Il a bu la mort dans cette coupe empoisonnée.' c) 'La perle de l'Atlantique s'endort sous le soleil de minuit.' d) 'Quel magnifique travail! Tu as obtenu zéro sur vingt.'",
+      "titre": "Distinguer sens propre et sens figuré",
+      "enonce": "Indiquez si le mot entre guillemets est employé au sens propre ou au sens figuré, puis donnez un synonyme adapté au contexte.\n1. L’ouvrier porte un « lourd » sac de ciment sur son épaule.\n2. Le directeur porte une « lourde » responsabilité devant les parents.\n3. La « flamme » de la bougie éclaire la chambre.\n4. La « flamme » de l’espoir brille toujours dans le regard des jeunes.",
       "corrige_etapes": [
-        "Phrase a : 'obscure clarté' associe deux termes opposés -> Oxymore.",
-        "Phrase b : 'boire la mort' remplace le poison par sa conséquence fatale -> Métonymie.",
-        "Phrase c : 'La perle de l'Atlantique' désigne une ville côtière par une périphrase.",
-        "Phrase d : Dire qu'un zéro est un magnifique travail pour signifier l'échec -> Ironie."
+        "1. « lourd » = sens propre (qui a un poids élevé). Synonyme : pesant.",
+        "2. « lourde » = sens figuré (difficile à assumer, importante). Synonyme : grande, exigeante, pesante.",
+        "3. « flamme » = sens propre (gaz incandescent produit par un feu). Synonyme : lueur, feu.",
+        "4. « flamme » = sens figuré (ardeur, force intérieure, enthousiasme). Synonyme : ardeur, vivacité, élan."
       ],
       "necessite_schema": false
     },
     {
       "numero": 3,
       "type": "Approfondissement",
-      "titre": "Création d'un champ lexical contextualisé",
-      "enonce": "Rédigez un paragraphe argumentatif de 8 à 10 lignes sur l'importance du civisme à l'école, dans lequel vous intégrerez obligatoirement six mots appartenant au champ lexical de la justice et des lois.",
+      "titre": "Identifier et interpréter des figures de style",
+      "enonce": "Nommez la figure de style présente dans chaque phrase et expliquez en une phrase l’effet qu’elle produit.\n1. « Le fleuve Sénégal déroule son ruban argenté jusqu’à l’océan. »\n2. « Les vagues furieuses giflaient la coque de la pirogue. »\n3. « J’ai attendu mille ans devant le portail du collège ! »\n4. « La cité tricentenaire accueille chaque année le festival de jazz. »",
       "corrige_etapes": [
-        "Étape 1 : Sélectionner six mots du champ lexical de la justice (ex. : règle, sanction, devoir, équité, droit, respect).",
-        "Étape 2 : Rédiger l'introduction du paragraphe en posant le problème du civisme.",
-        "Étape 3 : Insérer harmonieusement les termes sélectionnés au sein de l'argumentation.",
-        "Étape 4 : Conclure en soulignant l'harmonie nécessaire au sein de la communauté scolaire."
+        "1. Métaphore (« son ruban argenté » désigne le fleuve sans outil de comparaison) : elle met en valeur la beauté sinueuse et lumineuse du cours d’eau.",
+        "2. Personnification (« furieuses », « giflaient » prêtent des sentiments et des gestes humains aux vagues) : elle dramatise la scène et rend la mer menaçante.",
+        "3. Hyperbole (« mille ans » exagère fortement la durée réelle de l’attente) : elle traduit avec force l’impatience du locuteur.",
+        "4. Périphrase (« La cité tricentenaire » remplace le nom propre « Saint-Louis ») : elle évite la répétition et rappelle la richesse historique de la ville."
       ],
       "necessite_schema": false
     },
     {
       "numero": 4,
-      "type": "Sujet_Examen",
-      "titre": "Analyse lexicale et stylistique (Type BFEM)",
-      "enonce": "Dans un texte littéraire décrivant le marché de Tilène à Thiès, l'auteur écrit : 'C'était une fourmilière humaine où le vacarme assourdissant des charrettes et des klaxons composait une douce mélodie urbaine.' 1. Relevez l'oxymore présent dans cet extrait et expliquez son effet. 2. Analysez la métaphore filée ou la comparaison contenue dans 'fourmilière humaine'.",
+      "type": "Approfondissement",
+      "titre": "Déjouer les paronymes et adapter le niveau de langue",
+      "enonce": "A. Choisissez le paronyme qui convient dans chaque phrase :\n1. Un bruit soudain a fait (éruption / irruption) dans le silence de la salle.\n2. Le professeur loue l’(attention / intention) soutenue de ses élèves.\nB. Réécrivez les deux phrases familières suivantes en niveau courant, puis en niveau soutenu :\n3. « Ce bouquin est super, je l’ai fini en deux jours. »\n4. « Il s’est gouré de chemin en allant à la gare. »",
       "corrige_etapes": [
-        "Étape 1 : Relever l'oxymore : 'vacarme assourdissant' associé à 'douce mélodie'.",
-        "Étape 2 : Expliquer l'oxymore : Il met en valeur le contraste saisissant entre le bruit chaotique du marché et la poésie que l'auteur trouve dans cette animation populaire.",
-        "Étape 3 : Analyser 'fourmilière humaine' : C'est une métaphore qui compare l'agitation des habitants du marché au travail incessant des fourmis, soulignant le mouvement et la densité de la foule."
+        "1. « irruption » (entrée brusque et soudaine ; « éruption » s’emploie pour un volcan ou la peau).",
+        "2. « attention » (concentration de l’esprit ; « intention » signifie but ou projet).",
+        "3. Niveau courant : « Ce livre est très intéressant, je l’ai terminé en deux jours. » Niveau soutenu : « Cet ouvrage est remarquable ; je l’ai achevé en l’espace de deux journées. »",
+        "4. Niveau courant : « Il s’est trompé de chemin en allant à la gare. » Niveau soutenu : « Il s’est égaré en se rendant à la gare. »"
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "Type BFEM (TSQ) : Étude lexicale complète d’un extrait littéraire",
+      "enonce": "Lisez l’extrait suivant : « Sous le soleil de plomb de midi, les ruelles de la médina s’assoupissent. Seul un vent brûlant murmure encore entre les murs ocres. Tout le quartier retient son souffle, prisonnier d’une chaleur étouffante qui fige les pas, alourdit les paupières et paralyse la ville entière. »\n1. Relevez quatre mots appartenant au champ lexical de la chaleur.\n2. Relevez et nommez trois figures de style différentes présentes dans ce passage, en citant le texte.\n3. Expliquez le sens en contexte du verbe « fige » et proposez un synonyme de même classe grammaticale.",
+      "corrige_etapes": [
+        "1. Champ lexical de la chaleur (4 mots) : « soleil », « midi », « brûlant », « chaleur » (ou « étouffante »).",
+        "2. Trois figures de style distinctes : (a) Métaphore : « soleil de plomb » (rend la chaleur écrasante et lourde). (b) Personnification : « les ruelles [...] s’assoupissent » ou « un vent brûlant murmure » (présente la ville comme un être vivant fatigué). (c) Métonymie : « Tout le quartier retient son souffle » (le lieu désigne les habitants) ; on peut aussi relever la gradation croissante : « fige les pas, alourdit les paupières et paralyse la ville entière ».",
+        "3. Dans ce contexte, « fige » (verbe) signifie « immobilise brusquement, arrête tout mouvement » sous l’effet de la chaleur accablante. Synonyme de même classe grammaticale (verbe) : « immobilise » ou « pétrifie »."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Type BFEM (Composition) : Enrichir un paragraphe par le lexique et les figures",
+      "enonce": "Voici un paragraphe trop pauvre et répétitif rédigé par un élève : « Le matin au marché, il y a beaucoup de bruit. Il y a beaucoup de gens qui parlent fort. Il y a des vendeuses qui crient. Il y a aussi beaucoup de couleurs partout. »\nRéécrivez ce paragraphe en 4 à 5 lignes en niveau courant soigné en supprimant toutes les répétitions de « il y a », en mobilisant un champ lexical précis de l’animation sonore et visuelle, et en intégrant au moins une comparaison (ou métaphore) et une gradation.",
+      "corrige_etapes": [
+        "Étape 1 — Remplacer les verbes ternes (« il y a ») par des verbes précis : s’éveiller, résonner, interpeller, chatoyer, déborder.",
+        "Étape 2 — Enrichir le champ lexical sonore (brouhaha, clameur, marchandages, rires) et visuel (tissus multicolores, étals chatoyants, pyramides de mangues).",
+        "Étape 3 — Intégrer une comparaison ou métaphore (« tel un immense orchestre matinal ») et une gradation (« murmure, s’anime, puis explose en une symphonie joyeuse »).",
+        "Proposition de réécriture modèle : « Dès les premières lueurs du jour, le marché de Tilène s’éveille tel un immense orchestre matinal. La foule murmure, s’anime, puis explose en une symphonie joyeuse où se mêlent rires, clameurs et marchandages animés. Entre les étals chatoyants de tissus multicolores et les pyramides de fruits frais, les voix chaleureuses des vendeuses interpellent les passants dans une effervescence ininterrompue. »"
       ],
       "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "Qu'est-ce qu'un mot polysémique ?",
+      "question": "Quel élément d’un mot dérivé change très souvent sa classe grammaticale ?",
       "options": [
-        "Un mot qui n'a qu'un seul sens",
-        "Un mot qui possède plusieurs sens selon le contexte",
-        "Un mot formé à partir de plusieurs radicaux",
-        "Un mot qui a la même prononciation qu'un autre"
+        "Le radical",
+        "Le préfixe",
+        "Le suffixe",
+        "Le trait d’union"
       ],
-      "correctIndex": 1,
-      "explanation": "La polysémie désigne la propriété d'un mot qui a plusieurs acceptions ou significations."
+      "correctIndex": 2,
+      "explanation": "Le suffixe permet souvent de passer d’une classe grammaticale à une autre (ex. : « lent » adjectif → « lenteur » nom, « lentement » adverbe)."
     },
     {
-      "question": "Quelle figure de style associe deux mots aux sens opposés dans un même groupe ?",
+      "question": "Que signifie la racine grecque « chrono- » dans « chronologie » et « chronomètre » ?",
       "options": [
-        "La métaphore",
-        "L'oxymore",
-        "La métonymie",
-        "L'hyperbole"
+        "La couleur",
+        "Le temps",
+        "La terre",
+        "L’écriture"
       ],
       "correctIndex": 1,
-      "explanation": "L'oxymore rapproche deux termes contradictoires (ex. : un silence assourdissant)."
+      "explanation": "La racine grecque « chronos » signifie « le temps » (chronologie = ordre des événements dans le temps ; chronomètre = instrument qui mesure le temps)."
     },
     {
-      "question": "Comment appelle-t-on le remplacement d'un mot par une expression descriptive ?",
+      "question": "Lequel de ces mots N’APPARTIENT PAS à la famille du mot « terre » ?",
       "options": [
-        "Une périphrase",
-        "Une litote",
-        "Une ellipse",
-        "Un euphémisme"
+        "Souterrain",
+        "Atterrir",
+        "Terreur",
+        "Terrain"
+      ],
+      "correctIndex": 2,
+      "explanation": "« Terreur » vient du latin « terror » (grande peur) et n’a aucun lien de sens ni d’origine avec « terre » (le sol)."
+    },
+    {
+      "question": "Dans « Le soleil se lève sur la baie de Dakar » et « L’élève se lève pour répondre », quel phénomène lexical observe-t-on pour le verbe « se lever » ?",
+      "options": [
+        "La monosémie",
+        "La polysémie",
+        "L’antonymie",
+        "La paronymie"
+      ],
+      "correctIndex": 1,
+      "explanation": "Un même mot (« se lever ») prend plusieurs sens selon le contexte : c’est la polysémie."
+    },
+    {
+      "question": "Quelle liste constitue un champ lexical de la justice ?",
+      "options": [
+        "Tribunal, juger, équitable, avocat, verdict",
+        "Juste, justement, justesse, ajuster, injuste",
+        "Vert, verre, vers, ver",
+        "Grand, immense, gigantesque, colossal"
       ],
       "correctIndex": 0,
-      "explanation": "La périphrase sert à dire en plusieurs mots ce que l'on pourrait exprimer par un seul."
+      "explanation": "« Tribunal, juger, équitable, avocat, verdict » regroupe des mots de familles et de classes différentes liés au même thème : c’est un champ lexical. (La liste 2 est une famille de mots)."
     },
     {
-      "question": "Dans l'expression 'boire un verre', de quelle figure s'agit-il ?",
+      "question": "Quel mot est l’antonyme de l’adjectif « éphémère » ?",
       "options": [
-        "Une personnification",
+        "Rapide",
+        "Durable",
+        "Durée",
+        "Fragile"
+      ],
+      "correctIndex": 1,
+      "explanation": "« Éphémère » signifie « qui dure très peu de temps » ; son antonyme de même classe grammaticale (adjectif) est « durable » (ou « éternel »)."
+    },
+    {
+      "question": "Comment appelle-t-on deux mots presque identiques par leur son mais de sens différent, comme « accident » et « incident » ?",
+      "options": [
+        "Des synonymes",
+        "Des paronymes",
+        "Des antonymes",
+        "Des homographes"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les paronymes sont des mots très proches par la prononciation et l’orthographe mais de sens distinct (accident/incident, éruption/irruption)."
+    },
+    {
+      "question": "À quel niveau de langue appartient la phrase : « Cet élève fait preuve d’une assiduité exemplaire » ?",
+      "options": [
+        "Niveau familier",
+        "Niveau populaire",
+        "Niveau soutenu",
+        "Niveau argotique"
+      ],
+      "correctIndex": 2,
+      "explanation": "Le vocabulaire précis et recherché (« faire preuve de », « assiduité », « exemplaire ») caractérise le niveau soutenu."
+    },
+    {
+      "question": "Quelle figure de style reconnaît-on dans : « Toute la salle a applaudi la chorale » ?",
+      "options": [
+        "Une hyperbole",
         "Une métonymie",
-        "Une antithèse",
+        "Un oxymore",
+        "Une anaphore"
+      ],
+      "correctIndex": 1,
+      "explanation": "La métonymie désigne ici le contenu (les spectateurs) par le contenant (la salle)."
+    },
+    {
+      "question": "Quelle figure de style est employée dans : « Je ne vous félicite pas pour ce retard ! » ou « Bravo, tu as encore oublié ton cahier ! » ?",
+      "options": [
+        "La comparaison",
+        "La périphrase",
+        "L’ironie (antiphrase)",
+        "La personnification"
+      ],
+      "correctIndex": 2,
+      "explanation": "L’ironie (ou antiphrase) consiste à dire le contraire de ce que l’on pense pour critiquer ou railler."
+    },
+    {
+      "question": "Quelle est la différence entre une comparaison et une métaphore ?",
+      "options": [
+        "La comparaison utilise un outil comparatif (comme, tel, semblable à) ; la métaphore n’en utilise pas.",
+        "La métaphore n’existe qu’en poésie.",
+        "La comparaison exagère toujours la réalité.",
+        "Il n’y a aucune différence entre les deux."
+      ],
+      "correctIndex": 0,
+      "explanation": "Toutes deux rapprochent un comparé et un comparant, mais seule la comparaison emploie un mot outil explicite."
+    },
+    {
+      "question": "Quelle figure de style reconnaît-on dans : « Il a hésité, puis il a tremblé, puis il s’est effondré en larmes » ?",
+      "options": [
+        "Une périphrase",
+        "Une gradation croissante",
+        "Un euphémisme",
         "Un oxymore"
       ],
       "correctIndex": 1,
-      "explanation": "Il s'agit d'une métonymie car on utilise le contenant (le verre) pour désigner le contenu (la boisson)."
-    },
-    {
-      "question": "Qu'est-ce que l'ironie en littérature ?",
-      "options": [
-        "L'art de raconter des histoires vraies",
-        "Le fait de dire le contraire de ce que l'on pense pour critiquer",
-        "L'exagération excessive d'un sentiment",
-        "La répétition d'une même consonne"
-      ],
-      "correctIndex": 1,
-      "explanation": "L'ironie consiste à manier l'antiphrase pour exprimer une moquerie ou un désaccord."
-    },
-    {
-      "question": "Quelle est la différence principale entre champ lexical et champ sémantique ?",
-      "options": [
-        "Il n'y a aucune différence.",
-        "Le champ lexical concerne un thème à travers plusieurs mots, le champ sémantique concerne les sens multiples d'un seul mot.",
-        "Le champ sémantique s'applique uniquement aux verbes.",
-        "Le champ lexical est propre à la poésie."
-      ],
-      "correctIndex": 1,
-      "explanation": "Le champ lexical rassemble divers mots d'un même thème, tandis que le champ sémantique explore la polysémie d'un terme unique."
+      "explanation": "Les verbes se succèdent selon une intensité émotionnelle de plus en plus forte : c’est une gradation croissante."
     }
   ],
   "fiche_memo": [
-    "La polysémie : un mot possède plusieurs sens définis par le contexte.",
-    "Champ lexical : ensemble de mots liés à un même thème dans un texte.",
-    "Champ sémantique : ensemble des significations d'un mot unique.",
-    "Oxymore : alliance de mots de sens opposés (ex. : clarté obscure).",
-    "Métonymie : remplacement par un rapport logique (contenant/contenu, auteur/œuvre).",
-    "Périphrase : expression qui remplace un mot par sa définition imagée.",
-    "Ironie : dire le contraire de ce que l'on pense pour faire réfléchir ou critiquer."
+    "Formation des mots : dérivation (préfixe + radical + suffixe) et composition (mots assemblés ou racines grecques/latines comme bio-, chrono-, graph-, télé-).",
+    "Un préfixe modifie le sens sans changer la classe grammaticale ; un suffixe change très souvent la classe grammaticale.",
+    "Polysémie : un même mot possède un sens propre (concret, premier) et un ou plusieurs sens figurés (imagés, abstraits) déterminés par le contexte.",
+    "Champ lexical = plusieurs mots autour d’un même thème dans un texte. Champ sémantique = plusieurs sens d’un même mot.",
+    "Synonymes et antonymes doivent toujours appartenir à la même classe grammaticale que le mot de départ.",
+    "Trois niveaux de langue : familier (oral relâché), courant (neutre et correct), soutenu (recherché et élégant). Au BFEM : courant soigné ou soutenu.",
+    "Figures d’analogie : comparaison (avec outil), métaphore (sans outil), personnification (traits humains donnés à un objet/élément naturel).",
+    "Figures clés BFEM : anaphore (répétition en début), gradation (intensité progressive), hyperbole (exagération), antithèse (opposition séparée), oxymore (opposition collée), métonymie (contenant/contenu), périphrase (expression descriptive), ironie (dire le contraire)."
   ],
   "lexique": [
     {
+      "terme": "Radical",
+      "definition": "Élément de base d’un mot qui porte son sens essentiel et se retrouve dans tous les mots d’une même famille."
+    },
+    {
+      "terme": "Dérivation",
+      "definition": "Procédé de formation des mots consistant à ajouter un préfixe et/ou un suffixe à un radical."
+    },
+    {
       "terme": "Polysémie",
-      "definition": "Caractère d'un mot qui présente plusieurs sens."
+      "definition": "Propriété d’un mot de posséder plusieurs sens différents selon le contexte dans lequel il est employé."
     },
     {
       "terme": "Champ lexical",
-      "definition": "Ensemble de mots se rapportant à une même idée ou un même thème."
+      "definition": "Ensemble des mots qui, dans un texte, se rapportent à un même thème ou à une même notion."
+    },
+    {
+      "terme": "Champ sémantique",
+      "definition": "Ensemble des différentes significations et emplois que peut revêtir un même mot."
+    },
+    {
+      "terme": "Paronyme",
+      "definition": "Mot très proche d’un autre par sa prononciation et son orthographe, mais de sens différent (ex. : éruption / irruption)."
+    },
+    {
+      "terme": "Niveau de langue",
+      "definition": "Degré de soin et de correction du langage choisi selon la situation de communication (familier, courant, soutenu)."
+    },
+    {
+      "terme": "Métaphore",
+      "definition": "Figure d’analogie qui rapproche deux réalités sans utiliser d’outil de comparaison."
     },
     {
       "terme": "Oxymore",
-      "definition": "Figure de style qui unit deux termes de sens contraires dans un même groupe de mots."
+      "definition": "Figure d’opposition qui réunit directement, dans le même groupe grammatical, deux termes de sens contraires."
     },
     {
       "terme": "Métonymie",
-      "definition": "Figure de style remplaçant un mot par un autre qui lui est lié par un rapport de contiguïté."
+      "definition": "Figure de substitution qui remplace un mot par un autre qui lui est logiquement lié (le contenant pour le contenu, le lieu pour les habitants)."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Distinction clé",
+      "front": "Quelle est la différence entre champ lexical et champ sémantique ?",
+      "back": "Champ lexical = plusieurs mots différents se rapportant à un même thème dans un texte. Champ sémantique = tous les sens possibles d’un seul et même mot."
     },
     {
-      "terme": "Périphrase",
-      "definition": "Figure consistant à remplacer un terme par une formule explicative ou descriptive."
+      "tag": "Formation des mots",
+      "front": "Quelle est la différence de rôle entre un préfixe et un suffixe ?",
+      "back": "Le préfixe (avant le radical) change le sens sans changer la classe grammaticale ; le suffixe (après le radical) change le plus souvent la classe grammaticale."
     },
     {
-      "terme": "Ironie",
-      "definition": "Procédé consistant à affirmer le contraire de la vérité pour exprimer un jugement critique."
+      "tag": "Figures d’opposition",
+      "front": "Comment distinguer une antithèse d’un oxymore ?",
+      "back": "Dans l’antithèse, deux mots ou idées contraires sont séparés dans la phrase (« le jour et la nuit »). Dans l’oxymore, ils sont collés ensemble (« une obscure clarté »)."
+    },
+    {
+      "tag": "Figures de substitution",
+      "front": "Quelle différence y a-t-il entre une métonymie et une périphrase ?",
+      "back": "La métonymie remplace un mot par un mot lié (ex. : « boire un verre »). La périphrase remplace un mot par une expression descriptive plus longue (ex. : « le roi des animaux » pour le lion)."
+    },
+    {
+      "tag": "Piège vocabulaire",
+      "front": "Donnez deux paires de paronymes à ne pas confondre en rédaction.",
+      "back": "« Éruption » (volcan) / « irruption » (entrée brusque) ; « attention » (concentration) / « intention » (projet, volonté)."
+    },
+    {
+      "tag": "Méthode BFEM",
+      "front": "Quelles sont les 3 étapes pour réussir une question sur une figure de style au BFEM ?",
+      "back": "1. Citer l’expression exacte entre guillemets. 2. Nommer la figure avec précision. 3. Expliquer l’effet produit sur le sens ou l’émotion du passage."
     }
   ],
   "metadata_future": {
     "wolof_pret": false
-  },
-  "partie": "Partie 1 : Étude de la langue",
-  "resume_court": "Chapitre consacré à l'étude approfondie du lexique : maîtrise de la polysémie, des champs lexicaux et sémantiques, des figures de style du BFEM (oxymore, métonymie, périphrase, ironie) et techniques d'enrichissement de l'expression écrite."
+  }
 }

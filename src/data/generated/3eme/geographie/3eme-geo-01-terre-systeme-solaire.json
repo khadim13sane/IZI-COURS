@@ -1,252 +1,449 @@
 {
   "id": "3eme-geo-01-terre-systeme-solaire",
   "niveau": "3eme",
-  "serie": "Tronc Commun",
+  "serie": "Collège — BFEM",
   "matiere": "geographie",
   "numero_chapitre": 1,
   "titre_chapitre": "Étude de situation : place de la Terre dans le système solaire, influence du Soleil, caractéristiques de la Terre",
   "duree_heures": 4,
+  "partie": "Partie 1 : La Terre, une planète du système solaire",
+  "resume_court": "Troisième planète du système solaire, située à 150 millions de kilomètres du Soleil, la Terre bénéficie d'une position privilégiée dans la zone habitable. Ses deux mouvements (rotation et révolution), l'énergie solaire et ses enveloppes physiques (atmosphère, hydrosphère, lithosphère) expliquent l'alternance des jours, des saisons, les fuseaux horaires et la présence exceptionnelle de la vie.",
   "objectifs_pedagogiques": [
-    "Situer la Terre dans le système solaire en précisant sa position, sa distance au Soleil et ses planètes voisines.",
-    "Expliquer l'influence vitale du Soleil sur la Terre à travers la lumière, la chaleur, le cycle de l'eau, les saisons et les climats.",
-    "Identifier les caractéristiques physiques propres à la Terre notamment son atmosphère, son hydrosphère, sa gravité et son champ magnétique."
+    "Situer avec précision la Terre dans le système solaire (rang, distance au Soleil, planètes voisines et famille planétaire).",
+    "Expliquer les mouvements de rotation et de révolution de la Terre et leurs conséquences géographiques (jour/nuit, fuseaux horaires, saisons).",
+    "Analyser l'influence vitale du Soleil sur les températures, les grands climats mondiaux, le cycle de l'eau et les saisons au Sénégal.",
+    "Décrire les caractéristiques physiques de la Terre (atmosphère, hydrosphère, lithosphère, gravité et champ magnétique) qui rendent la vie possible.",
+    "Calculer une heure légale à partir des fuseaux horaires et commenter un tableau comparatif des planètes au BFEM."
   ],
   "prerequis": [
-    "Notions de base sur les planètes du système solaire acquises en classe de sixième.",
-    "Compréhension élémentaire des mouvements de la Terre (rotation et révolution)."
+    "Connaître les grandes lignes de repère sur le globe terrestre (équateur, tropiques, parallèles et méridiens).",
+    "Savoir distinguer une étoile, une planète et un satellite naturel.",
+    "Maîtriser les notions de base sur les grands types de climats et les saisons au Sénégal."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Quel rang occupe la Terre dans le système solaire en partant du Soleil ?",
+      "options": [
+        "Deuxième planète",
+        "Troisième planète",
+        "Quatrième planète",
+        "Cinquième planète"
+      ],
+      "correctIndex": 1,
+      "explanation": "En partant du Soleil, on trouve Mercure (1re), Vénus (2e), la Terre (3e) et Mars (4e). La Terre est donc située entre Vénus et Mars."
+    },
+    {
+      "question": "Quel mouvement de la Terre est directement responsable de la succession des jours et des nuits ?",
+      "options": [
+        "La révolution autour du Soleil",
+        "La rotation sur elle-même",
+        "La dérive des continents",
+        "Le mouvement des marées"
+      ],
+      "correctIndex": 1,
+      "explanation": "La Terre tourne sur elle-même d'Ouest en Est en environ 24 heures : la face tournée vers le Soleil connaît le jour, l'autre la nuit."
+    },
+    {
+      "question": "Quelle est la part approximative de la surface terrestre recouverte par les eaux (océans, mers, cours d'eau) ?",
+      "options": [
+        "Environ 29 %",
+        "Environ 50 %",
+        "Environ 71 %",
+        "Environ 90 %"
+      ],
+      "correctIndex": 2,
+      "explanation": "L'hydrosphère couvre environ 71 % de la surface du globe, ce qui vaut à la Terre son surnom de « planète bleue »."
+    }
   ],
   "sections": [
     {
-      "titre": "1. Place de la Terre dans la vaste architecture du système solaire",
+      "titre": "1. La place de la Terre dans le système solaire",
       "explication_complete": [
-        "Le système solaire constitue un ensemble dynamique dominé par une étoile centrale, le Soleil, autour de laquelle gravitent huit planètes principales, des planètes naines, des astéroïdes, des comètes et des poussières interplanétaires. La Terre y occupe une place singulière qui a longtemps fait l'objet de débats philosophiques et scientifiques majeurs avant d'être rigoureusement cartographiée par l'astronomie moderne.",
-        "Située à la troisième position en partant du Soleil, la Terre évolue à une distance moyenne d'environ 150 millions de kilomètres, une distance que l'on nomme une unité astronomique (UA). Cette orbite, presque circulaire, se trouve entre celle de Vénus, la planète voisine intérieure, et celle de Mars, la planète voisine extérieure. Cette position intermédiaire lui confère des conditions thermiques particulièrement stables.",
-        "Sur le plan structurel, le système solaire se divise en deux grands groupes planétaires : les planètes telluriques, rocheuses et denses, dont la Terre est le plus grand représentant, et les planètes géantes gazeuses, situées plus loin. La Terre se distingue donc par sa nature minérale solide en surface, recouverte en majeure partie par de l'eau à l'état liquide, ce qui la différencie radicalement de ses homologues immédiates."
+        "Le système solaire est un ensemble astronomique organisé autour d'une étoile centrale, le Soleil, qui concentre à lui seul plus de 99,8 % de la masse totale du système. Autour du Soleil gravitent huit planètes principales, des satellites naturels comme la Lune, des planètes naines (telles que Pluton), des astéroïdes et des comètes. Le système solaire appartient lui-même à une immense galaxie appelée la Voie lactée, qui compte des centaines de milliards d'étoiles.",
+        "Les huit planètes se répartissent en deux grandes familles selon leur composition et leur distance au Soleil. Les quatre planètes les plus proches — Mercure, Vénus, la Terre et Mars — sont des planètes telluriques : elles sont relativement petites, denses et constituées de roches et de métaux. Au-delà de la ceinture d'astéroïdes se trouvent les quatre planètes géantes gazeuses et glacées — Jupiter, Saturne, Uranus et Neptune — beaucoup plus volumineuses mais moins denses, dépourvues de surface solide.",
+        "Dans cette architecture, la Terre occupe la troisième position en partant du Soleil, entre Vénus (planète intérieure) et Mars (planète extérieure). Elle évolue sur une orbite quasi circulaire à une distance moyenne d'environ 150 millions de kilomètres du Soleil, distance qui sert d'étalon astronomique sous le nom d'Unité Astronomique (1 UA). La lumière émise par le Soleil, qui voyage à environ 300 000 km/s, met ainsi près de 8 minutes et 20 secondes pour atteindre le sol sénégalais.",
+        "Cette position médiane place la Terre au cœur de la « zone habitable » du système solaire : elle n'est ni trop proche du Soleil comme Mercure ou Vénus (où la chaleur extrême vaporise toute eau liquide), ni trop éloignée comme Mars ou les géantes gazeuses (où le froid gèle l'eau en permanence). C'est la première condition fondamentale qui fait de la Terre une planète singulière, capable d'abriter la vie."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "La notion d'Unité Astronomique (UA)",
-          "contenu": "L'Unité Astronomique correspond à la distance moyenne séparant la Terre du Soleil, soit environ 149 597 870 kilomètres. Elle sert d'étalon de mesure fondamental pour exprimer les distances au sein du système solaire."
+          "titre": "Ordre des huit planètes du système solaire",
+          "contenu": "De la plus proche à la plus éloignée du Soleil : Mercure, Vénus, Terre, Mars (les 4 planètes telluriques), puis Jupiter, Saturne, Uranus, Neptune (les 4 planètes géantes). Distance Soleil-Terre = 150 millions de km = 1 Unité Astronomique (1 UA)."
         },
         {
           "type": "METHODE",
-          "titre": "Comment situer une planète dans le système solaire",
-          "contenu": "Pour situer correctement un corps céleste comme la Terre lors d'une étude géographique ou astronomique, il faut préciser son rang par rapport au centre du système, nommer ses deux planètes voisines directes et indiquer la nature de sa composition (tellurique ou gazeuse)."
+          "titre": "Présenter la situation de la Terre dans un devoir de BFEM",
+          "contenu": "Pour réussir une question de localisation, citez toujours quatre éléments précis : l'étoile centrale (le Soleil), le rang de la Terre (3e planète), ses voisines immédiates (entre Vénus et Mars) et sa distance moyenne (150 millions de km, dans la zone habitable)."
         }
       ],
-      "formules": [
-        "1 UA = environ 150 000 000 km",
-        "Vitesse de la lumière = environ 300 000 km/s (met environ 8 minutes et 20 secondes pour parcourir la distance Soleil-Terre)"
-      ]
+      "formules": []
     },
     {
-      "titre": "2. L’influence déterminante et vitale du Soleil",
+      "titre": "2. Les mouvements de la Terre : rotation, fuseaux horaires et révolution",
       "explication_complete": [
-        "Le Soleil n'est pas seulement le centre gravitationnel autour duquel s'organise l'orbite terrestre, il est surtout le moteur énergétique absolu de notre planète. Sans l'apport constant et régulier de l'énergie solaire, la Terre serait un astre mort, figé dans une obscurité glaciale avoisinant le zéro absolu.",
-        "L'influence lumineuse et thermique du Soleil régule l'ensemble des grands systèmes terrestres. La quantité d'énergie reçue, appelée insolation, varie selon la latitude et les saisons en raison de l'inclinaison de l'axe de rotation de la Terre. Au Sénégal, cette position tropicale garantit un ensoleillement généreux tout au long de l'année, rythmé par l'alternance entre la saison des pluies, liée à la mousson, et la saison sèche, dominée par l'alizé continental.",
-        "De plus, le rayonnement solaire est le moteur thermodynamique du cycle de l'eau et des vents. En chauffant les océans, il provoque l'évaporation de l'eau, alimentant la formation des nuages et des précipitations indispensables à l'agriculture sahélienne. Les différences de température créent également la circulation atmosphérique globale, influençant directement les climats."
+        "La Terre n'est jamais immobile : elle effectue simultanément deux mouvements majeurs qui rythment toute la vie sur la planète. Le premier est la rotation : la Terre tourne sur elle-même autour de son axe des pôles, d'Ouest en Est, en 23 heures 56 minutes et 4 secondes (arrondies à 24 heures pour le jour solaire). C'est ce sens de rotation qui donne l'impression que le Soleil se lève à l'Est et se couche à l'Ouest. La conséquence immédiate de la rotation est l'alternance régulière du jour et de la nuit, évitant qu'une face ne surchauffe indéfiniment pendant que l'autre gèlerait.",
+        "La rotation terrestre explique également le découpage du globe en 24 fuseaux horaires. Comme la Terre est une sphère de 360 degrés de longitude qui effectue un tour complet en 24 heures, elle tourne de 15 degrés de longitude chaque heure (360 divisé par 24). Chaque fuseau horaire couvre théoriquement 15 degrés de longitude à partir du méridien d'origine, le méridien de Greenwich (0 degré, temps universel UTC ou GMT). On ajoute une heure par fuseau en se déplaçant vers l'Est, et on retranche une heure par fuseau vers l'Ouest. Le Sénégal, situé autour de 14 à 17 degrés de longitude Ouest, applique l'heure du méridien de Greenwich (UTC+0) toute l'année.",
+        "Le second mouvement est la révolution : la Terre décrit une orbite elliptique autour du Soleil en 365 jours et 6 heures environ. Pour compenser ces 6 heures excédentaires, on ajoute un jour supplémentaire (le 29 février) tous les quatre ans : c'est l'année bissextile de 366 jours. Surtout, l'axe de rotation de la Terre n'est pas vertical par rapport au plan de son orbite : il est incliné d'un angle constant de 23 degrés 27 minutes (environ 23,5 degrés).",
+        "La combinaison de la révolution et de l'inclinaison de l'axe terrestre produit deux effets géographiques majeurs : l'inégale durée du jour et de la nuit selon les latitudes et les périodes de l'année, et la succession des saisons. Aux équinoxes (21 mars et 23 septembre), les rayons solaires tombent à la verticale de l'équateur et le jour dure 12 heures partout sur Terre. Au solstice du 21 juin, l'hémisphère Nord est incliné vers le Soleil (été boréal, jours plus longs), tandis qu'au solstice du 21 décembre, c'est l'hémisphère Sud qui reçoit le maximum d'ensoleillement (hiver boréal au Nord, été austral au Sud)."
       ],
       "encadres": [
         {
           "type": "EXEMPLE_RESOLU",
-          "titre": "L'impact de l'inclinaison terrestre sur le climat sénégalais",
-          "contenu": "En raison de l'inclinaison de l'axe de la Terre de 23,5 degrés, les rayons du Soleil frappent différemment la surface au cours de l'année. Au Sénégal, cela se traduit par une variation de la hauteur du Soleil dans le ciel, influençant directement les températures et le déplacement du front intertropical (FIT), qui détermine l'hivernage."
+          "titre": "Calculer un décalage horaire depuis Dakar (UTC+0)",
+          "contenu": "Lorsqu'il est 12 h 00 à Dakar (UTC+0), quelle heure est-il à Tokyo (situé à 135° Est, soit UTC+9) et à New York (75° Ouest, soit UTC-5 en hiver) ? Vers l'Est, on ajoute : 12 h + 9 h = 21 h 00 à Tokyo. Vers l'Ouest, on retranche : 12 h - 5 h = 7 h 00 à New York."
         },
         {
           "type": "ATTENTION",
-          "titre": "Confusion fréquente entre révolution et rotation",
-          "contenu": "Ne pas confondre la rotation de la Terre sur elle-même (qui dure 24 heures et cause l'alternance des jours et des nuits) et la révolution de la Terre autour du Soleil (qui dure 365 jours et un quart et détermine, avec l'inclinaison de l'axe, les saisons)."
+          "titre": "Ne pas confondre cause des saisons et distance au Soleil",
+          "contenu": "Les saisons ne s'expliquent pas par le fait que la Terre serait plus proche du Soleil en été. En réalité, la Terre est légèrement plus proche du Soleil début janvier (en plein hiver de l'hémisphère Nord). Les saisons résultent uniquement de la révolution combinée à l'inclinaison de l'axe terrestre (23°27')."
         }
       ],
-      "formules": [
-        "Angle d'inclinaison de l'axe terrestre = 23,5°",
-        "Durée d'une révolution = 365,25 jours"
-      ]
+      "formules": []
     },
     {
-      "titre": "3. Des caractéristiques physiques exceptionnelles propices à la vie",
+      "titre": "3. L'influence vitale du Soleil sur la Terre et les climats",
       "explication_complete": [
-        "La Terre se distingue des autres planètes du système solaire par un ensemble de conditions physiques uniques qui ont permis l'émergence et le maintien de la vie. Ces caractéristiques forment un système complexe où interagissent la lithosphère, l'hydrosphère, l'atmosphère et la biosphère.",
-        "L'atmosphère terrestre, enveloppe gazeuse composée majoritairement d'azote (78 %) et d'oxygène (21 %), joue un double rôle protecteur et régulateur. Elle filtre les rayonnements solaires mortels, tels que les ultraviolet, grâce à la couche d'ozone, et retient une partie de la chaleur par l'effet de serre naturel, maintenant une température moyenne propice à l'eau liquide.",
-        "L'hydrosphère recouvre environ 71 % de la surface terrestre. L'eau y est présente sous ses trois états, constituant les océans, les mers, les fleuves comme le fleuve Sénégal ou la Casamance, ainsi que les calottes glaciaires. Enfin, la gravité terrestre, liée à la masse de la planète, retient cette atmosphère et cette eau, tandis que le champ magnétique généré par les mouvements du noyau métallique protège la surface des vents solaires destructeurs."
+        "Le Soleil est le véritable moteur énergétique de la Terre. Par les réactions thermonucléaires qui se déroulent en son cœur, il rayonne en permanence de la lumière et de la chaleur dans l'espace. Sans cet apport solaire continu, la surface terrestre serait plongée dans une obscurité totale et une température proche du zéro absolu, rendant toute forme de vie impossible. Grâce à la lumière solaire, les végétaux chlorophylliens réalisent la photosynthèse : ils absorbent le dioxyde de carbone, produisent la matière organique qui nourrit les chaînes alimentaires et libèrent l'oxygène que nous respirons.",
+        "En raison de la forme sphérique de la Terre et de l'inclinaison de son axe, la quantité d'énergie solaire reçue par unité de surface (l'insolation) varie fortement selon la latitude. Près de l'équateur et des tropiques, les rayons solaires arrivent presque à la verticale et chauffent intensément une petite surface. Vers les pôles, les rayons arrivent de manière très oblique, traversent une plus grande épaisseur d'atmosphère et s'étalent sur une vaste surface, produisant un faible réchauffement. Cette inégale répartition thermique détermine trois grandes zones climatiques : la zone chaude ou intertropicale (entre le tropique du Cancer et le tropique du Capricorne), les deux zones tempérées et les deux zones froides ou polaires.",
+        "L'énergie solaire est aussi le moteur du cycle de l'eau et de la circulation atmosphérique. En chauffant les océans et les surfaces continentales, le Soleil provoque l'évaporation de l'eau ; la vapeur s'élève, se refroidit en altitude, se condense en nuages et retombe sous forme de pluies ou de neige qui alimentent les fleuves et les nappes phréatiques. De même, les contrastes de température entre zones chaudes et zones froides créent des différences de pression atmosphérique qui mettent l'air en mouvement : ce sont les vents (alizés, mousson, vents d'Ouest).",
+        "Au Sénégal, situé dans la zone intertropicale de l'hémisphère Nord (entre 12° et 16° de latitude Nord), l'influence du Soleil se traduit par des températures élevées toute l'année et un fort potentiel d'énergie solaire (plus de 3 000 heures d'ensoleillement par an). Le balancement saisonnier du Soleil entraîne le déplacement du Front Intertropical (FIT) : de novembre à mai, les alizés (maritime sur la côte de Dakar, continental ou harmattan à l'intérieur) imposent la saison sèche ; de juin à octobre, la mousson humide venue de l'océan Atlantique apporte l'hivernage, vital pour l'agriculture sénégalaise."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "Composition de l'atmosphère terrestre",
-          "contenu": "L'air sec au niveau du sol est composé de 78 % d'azote, de 21 % d'oxygène et de 1 % de gaz rares (dont l'argon et le dioxyde de carbone). Cette composition chimique est le fruit d'une longue évolution géologique."
+          "titre": "Les quatre rôles vitaux du Soleil",
+          "contenu": "Le Soleil assure quatre fonctions essentielles : 1) il éclaire et réchauffe la planète ; 2) il permet la photosynthèse des plantes ; 3) il actionne le cycle de l'eau (évaporation et précipitations) ; 4) il met en mouvement les vents et façonne les grandes zones climatiques."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Pourquoi fait-il chaud toute l’année au Sénégal ?",
+          "contenu": "Situé entre l'équateur et le tropique du Cancer, le Sénégal reçoit des rayons solaires peu inclinés toute l'année. Ainsi, on n'y distingue pas quatre saisons thermiques comme en Europe, mais deux saisons rythmées par les pluies : la saison sèche et la saison des pluies (hivernage)."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "4. Les caractéristiques physiques de la Terre : atmosphère, hydrosphère et lithosphère",
+      "explication_complete": [
+        "La Terre possède une forme presque sphérique légèrement aplatie aux pôles et renflée à l'équateur : on parle d'un géoïde. Son rayon moyen est d'environ 6 371 km, sa circonférence à l'équateur atteint 40 075 km et sa superficie totale est d'environ 510 millions de kilomètres carrés. Sa masse relativement importante crée une force de gravité suffisante pour retenir durablement son atmosphère et son eau, contrairement à la Lune ou à Mars.",
+        "La planète s'organise autour de trois grandes enveloppes physiques en interaction constante, au sein desquelles se développe la biosphère (l'ensemble des êtres vivants). La première est l'atmosphère, une fine couche gazeuse composée d'environ 78 % de diazote, 21 % de dioxygène et 1 % d'autres gaz (argon, vapeur d'eau, dioxyde de carbone). Elle joue un rôle de bouclier vital : elle fournit l'oxygène nécessaire à la respiration, protège la surface des rayonnements ultraviolets mortels grâce à la couche d'ozone stratosphérique, brûle la majorité des météorites et maintient une température moyenne clémente de +15 °C grâce à l'effet de serre naturel.",
+        "La deuxième enveloppe est l'hydrosphère, qui regroupe toutes les eaux de la planète sous leurs trois états (liquide, solide et gazeux). Elle recouvre 71 % de la surface terrestre, donnant à la Terre son aspect bleu depuis l'espace. Cependant, 97,5 % de cette eau est salée (océans et mers) et seulement 2,5 % est de l'eau douce, dont la majeure partie est piégée dans les glaciers et les nappes souterraines. L'eau liquide des fleuves (comme le Sénégal, la Gambie ou la Casamance), des lacs et des pluies reste donc une richesse précieuse indispensable à la vie.",
+        "La troisième enveloppe est la lithosphère, l'écorce rocheuse rigide qui forme les continents (29 % de la surface) et le fond des océans. Découpée en plaques tectoniques mobiles, elle porte les reliefs (montagnes, plateaux, plaines) et les sols arables qui nourrissent l'humanité. Enfin, les mouvements du noyau métallique liquide au centre de la Terre génèrent un champ magnétique (la magnétosphère) qui dévie les particules nocives du vent solaire, complétant ainsi l'ensemble unique de protections qui font de la Terre une planète vivante."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Les quatre sphères de la planète Terre",
+          "contenu": "Atmosphère (enveloppe gazeuse : 78 % azote, 21 % oxygène, 1 % autres gaz) + Hydrosphère (eaux : 71 % de la surface) + Lithosphère (roches et continents : 29 % de la surface) = cadre physique de la Biosphère (ensemble des êtres vivants)."
         },
         {
           "type": "METHODE",
-          "titre": "Analyser les facteurs de habitabilité d'une planète",
-          "contenu": "Pour expliquer pourquoi la Terre abrite la vie, il faut analyser quatre piliers fondamentaux : la distance au Soleil (zone habitable), la présence d'une atmosphère protectrice, l'existence d'eau liquide en abondance et la présence d'un champ magnétique."
+          "titre": "Démontrer pourquoi la Terre abrite la vie",
+          "contenu": "Appuyez toujours votre démonstration sur cinq facteurs complémentaires : la bonne distance au Soleil (eau liquide), l'atmosphère riche en oxygène et dotée d'ozone, l'effet de serre naturel (+15 °C), la gravité et le champ magnétique protecteur."
         }
       ],
-      "formules": [
-        "Azote (N2) = 78%",
-        "Oxygène (O2) = 21%",
-        "Autres gaz (CO2, Ar, etc.) = 1%"
-      ]
+      "formules": []
     }
   ],
   "exercices": [
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Localisation de la Terre dans le système solaire",
-      "enonce": "Dans le cadre d'un exposé de géographie au collège à Dakar, un élève affirme que la Terre est la deuxième planète du système solaire et qu'elle se trouve entre Mercure et Mars. Corrige cette affirmation en rédigeant un paragraphe scientifique rigoureux.",
+      "titre": "Identifier les erreurs sur la place de la Terre",
+      "enonce": "Lors d'une révision en classe de 3ème à Thiès, un camarade affirme : « La Terre est la deuxième planète du système solaire, elle appartient aux planètes gazeuses et se situe entre Mercure et Mars, à 15 millions de kilomètres du Soleil. » Relève les quatre erreurs contenues dans cette phrase et rédige une version scientifiquement exacte.",
       "corrige_etapes": [
-        "Identifier l'erreur : La Terre n'est pas la deuxième mais la troisième planète.",
-        "Préciser le rang exact : La Terre occupe la troisième position en partant du Soleil.",
-        "Identifier les voisins corrects : Vénus est la planète intérieure (deuxième) et Mars est la planète extérieure (quatrième).",
-        "Conclure en rappelant que la Terre est une planète tellurique."
+        "Erreur 1 : Le rang. La Terre n'est pas la deuxième planète mais la troisième en partant du Soleil.",
+        "Erreur 2 : La famille planétaire. La Terre n'est pas une planète gazeuse, mais une planète tellurique (rocheuse et solide).",
+        "Erreur 3 : Les voisines. Elle ne se situe pas entre Mercure et Mars, mais entre Vénus et Mars.",
+        "Erreur 4 : La distance. Elle n'est pas à 15 millions de km du Soleil, mais à environ 150 millions de km (1 Unité Astronomique).",
+        "Phrase corrigée : « La Terre est la troisième planète du système solaire, elle appartient à la famille des planètes telluriques et se situe entre Vénus et Mars, à environ 150 millions de kilomètres du Soleil. »"
       ],
       "necessite_schema": false
     },
     {
       "numero": 2,
       "type": "Application",
-      "titre": "Calcul de distance en unités astronomiques",
-      "enonce": "La planète Mars se trouve à une distance moyenne de 228 millions de kilomètres du Soleil. Exprime cette distance en unités astronomiques (UA), sachant qu'une UA vaut environ 150 millions de kilomètres. Compare cette distance à celle de la Terre.",
+      "titre": "Calculer des heures avec les fuseaux horaires",
+      "enonce": "Un match international de l'équipe du Sénégal est diffusé en direct depuis Dakar (UTC+0) à 19 h 00. Calcule l'heure locale de diffusion pour des supporters sénégalais résidant dans les villes suivantes : 1) Paris (UTC+1 en hiver) ; 2) Dubaï (UTC+4) ; 3) New York (UTC-5 en hiver) ; 4) Tokyo (UTC+9). Justifie brièvement la règle utilisée.",
       "corrige_etapes": [
-        "Rapper la valeur d'une UA : 1 UA = 150 000 000 km.",
-        "Poser le calcul pour Mars : 228 000 000 / 150 000 000.",
-        "Effectuer la division : 1,52 UA.",
-        "Comparer avec la Terre : La Terre est à 1 UA, donc Mars est plus éloignée du Soleil que la Terre."
+        "Rappel de la règle : la Terre tourne d'Ouest en Est de 15 degrés par heure. On ajoute 1 heure par fuseau vers l'Est et on retranche 1 heure par fuseau vers l'Ouest à partir de UTC+0 (Dakar).",
+        "1) Paris (UTC+1) : 19 h 00 + 1 h = 20 h 00 le même jour.",
+        "2) Dubaï (UTC+4) : 19 h 00 + 4 h = 23 h 00 le même jour.",
+        "3) New York (UTC-5) : 19 h 00 - 5 h = 14 h 00 le même jour.",
+        "4) Tokyo (UTC+9) : 19 h 00 + 9 h = 28 h 00, soit 04 h 00 du matin le lendemain."
       ],
       "necessite_schema": false
     },
     {
       "numero": 3,
       "type": "Approfondissement",
-      "titre": "L'influence du Soleil sur les activités agricoles au Sénégal",
-      "enonce": "Explique en deux arguments précis comment l'énergie solaire influence directement l'économie agricole dans une région du bassin arachidier au Sénégal comme la zone de Thiès ou de Kaolack.",
+      "titre": "Comparer rotation et révolution de la Terre",
+      "enonce": "Construis dans ta copie une comparaison structurée entre les deux grands mouvements de la Terre (rotation et révolution) en précisant pour chacun : la définition, la durée exacte, le repère géométrique concerné et au moins deux conséquences géographiques concrètes.",
       "corrige_etapes": [
-        "Premier argument : Le rayonnement solaire fournit la chaleur nécessaire à la croissance des cultures et active le cycle de l'eau par l'évaporation des océans, provoquant les pluies de l'hivernage.",
-        "Second argument : L'alternance des saisons, régie par la position apparente du Soleil et l'inclinaison terrestre, détermine le calendrier agricole (période de semis, de croissance et de récolte de l'arachide ou du mil)."
+        "1) La rotation : mouvement de la Terre sur elle-même d'Ouest en Est autour de son axe des pôles. Durée : 23 h 56 min 4 s (arrondie à 24 h). Conséquences : alternance du jour et de la nuit, découpage du monde en 24 fuseaux horaires (15° par heure), déviation apparente des vents et courants marins.",
+        "2) La révolution : mouvement de la Terre autour du Soleil sur une orbite elliptique. Durée : 365 jours et 6 heures (d'où une année bissextile de 366 jours tous les 4 ans). Conséquences (combinées à l'inclinaison de l'axe de 23°27') : succession des saisons, inégale durée du jour et de la nuit selon les latitudes et les périodes de l'année.",
+        "3) Synthèse : ces deux mouvements simultanés rendent le climat terrestre équilibré et rythment les calendriers agricoles (comme l'hivernage au Sénégal) et la vie quotidienne."
       ],
       "necessite_schema": false
     },
     {
       "numero": 4,
-      "type": "Sujet_Examen",
-      "titre": "Étude des caractéristiques physiques de la Terre au BFEM",
-      "enonce": "Lors d'une épreuve de géographie, il vous est demandé d'analyser les facteurs qui permettent à la Terre de se distinguer des autres planètes du système solaire. Citez trois caractéristiques physiques majeures de la Terre et expliquez leur rôle dans le maintien de la vie.",
+      "type": "Approfondissement",
+      "titre": "Expliquer les conditions exceptionnelles de la vie sur Terre",
+      "enonce": "Vénus et Mars sont les deux voisines immédiates de la Terre, mais aucune d'elles n'abrite de vie connue en surface (Vénus dépasse +460 °C et Mars avoisine -63 °C). Explique, en quatre arguments précis, pourquoi la Terre bénéficie au contraire d'une température moyenne de +15 °C et de conditions favorables à la vie.",
       "corrige_etapes": [
-        "Première caractéristique : L'atmosphère (riche en oxygène et dotée d'une couche d'ozone protectrice).",
-        "Deuxième caractéristique : L'hydrosphère (présence d'eau liquide à la surface, indispensable à tout organisme vivant).",
-        "Troisième caractéristique : Le champ magnétique terrestre (qui protège la surface des rayonnements cosmiques et du vent solaire).",
-        "Synthèse : L'interaction de ces trois éléments dans la zone habitable crée un équilibre unique."
+        "Argument 1 (Position dans la zone habitable) : à 150 millions de km du Soleil, la Terre reçoit une quantité optimale d'énergie solaire permettant à l'eau d'exister à l'état liquide, contrairement à Vénus (trop chaude) et Mars (trop froide).",
+        "Argument 2 (Rôle de l'atmosphère et de l'effet de serre naturel) : l'atmosphère terrestre (78 % azote, 21 % oxygène) retient juste assez de chaleur pour maintenir +15 °C en moyenne (contre -18 °C sans effet de serre), tout en fournissant le dioxygène indispensable à la respiration.",
+        "Argument 3 (Protection contre les radiations) : la couche d'ozone stratosphérique filtre les rayons ultraviolets nocifs et le champ magnétique terrestre dévie le vent solaire destructeur.",
+        "Argument 4 (Présence massive d'eau liquide) : l'hydrosphère couvre 71 % de la surface et régule le climat mondial tout en servant de milieu d'apparition et de maintien de la vie."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "Sujet type BFEM — Dissertation géographique",
+      "enonce": "Sujet : « Sans le Soleil et sans les caractéristiques physiques qui lui sont propres, la Terre ne serait qu'une planète morte comme les autres astres du système solaire. » Après avoir montré l'influence vitale du Soleil sur notre planète, tu présenteras les caractéristiques physiques de la Terre qui permettent le développement de la vie.",
+      "corrige_etapes": [
+        "Introduction : Amener le sujet (la Terre, 3e planète du système solaire à 150 millions de km du Soleil, est la seule planète connue à abriter la vie). Poser la problématique : comment l'énergie solaire et les propriétés physiques de la Terre se combinent-elles pour rendre notre planète habitable ? Annoncer le plan en deux parties.",
+        "Partie I — L'influence vitale du Soleil sur la Terre : 1) Source de lumière et de chaleur (insolation, température moyenne clémente, photosynthèse produisant oxygène et nourriture) ; 2) Moteur du cycle de l'eau (évaporation, nuages, pluies) et des vents ; 3) Déterminant des grandes zones climatiques et des saisons (en lien avec la révolution et l'inclinaison de 23°27', exemple de l'alternance saison sèche / hivernage au Sénégal).",
+        "Partie II — Les caractéristiques physiques propres à la Terre : 1) L'atmosphère protectrice (78 % azote, 21 % oxygène, couche d'ozone anti-UV, effet de serre naturel maintenant +15 °C) ; 2) L'hydrosphère abondante (71 % d'eau en surface, régulation thermique, existence d'eau douce) ; 3) La lithosphère (continents et sols fertiles), la gravité (qui retient l'air et l'eau) et le champ magnétique (bouclier contre le vent solaire).",
+        "Conclusion : Bilan (la vie sur Terre résulte d'un équilibre fragile entre sa position face au Soleil et ses enveloppes physiques). Ouverture : cet équilibre naturel est aujourd'hui menacé par la surexploitation des ressources et le réchauffement climatique."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Sujet type BFEM — Commentaire de tableau statistique",
+      "enonce": "Document : Caractéristiques comparées de quatre planètes du système solaire.\n- Mercure : Distance au Soleil = 58 millions km | Type = Tellurique | Température moyenne = +167 °C | Eau liquide = Absente | Atmosphère = Quasi nulle.\n- Vénus : Distance au Soleil = 108 millions km | Type = Tellurique | Température moyenne = +464 °C | Eau liquide = Absente | Atmosphère = Très dense (96 % CO2).\n- Terre : Distance au Soleil = 150 millions km | Type = Tellurique | Température moyenne = +15 °C | Eau liquide = Abondante (71 %) | Atmosphère = Azote (78 %), Oxygène (21 %).\n- Mars : Distance au Soleil = 228 millions km | Type = Tellurique | Température moyenne = -63 °C | Eau liquide = Absente (glace) | Atmosphère = Très fine (95 % CO2).\nQuestions : 1) Présente le document et précise à quelle grande famille appartiennent ces quatre planètes. 2) Pourquoi Vénus est-elle plus chaude que Mercure alors qu'elle est plus éloignée du Soleil ? 3) À partir du tableau et de tes connaissances, explique pourquoi seule la Terre abrite la vie.",
+      "corrige_etapes": [
+        "1) Présentation : Le document est un tableau statistique comparant les caractéristiques physiques (distance, type, température, eau liquide, atmosphère) des quatre premières planètes du système solaire. Elles appartiennent toutes à la famille des planètes telluriques (rocheuses et solides).",
+        "2) Cas de Vénus : Bien que Vénus soit située à 108 millions de km du Soleil (contre 58 millions pour Mercure), elle possède une atmosphère très dense composée à 96 % de dioxyde de carbone (CO2), ce qui crée un effet de serre extrême piégeant la chaleur jusqu'à +464 °C. Mercure, sans atmosphère, ne retient pas la chaleur.",
+        "3) Singularité de la Terre : Le tableau montre que la Terre réunit trois atouts absents chez ses voisines : une distance idéale (150 millions de km, zone habitable), une température moyenne modérée (+15 °C) permettant l'existence d'eau liquide sur 71 % de sa surface, et une atmosphère équilibrée riche en oxygène (21 %) sans excès de CO2. À cela s'ajoutent la couche d'ozone et le champ magnétique protecteur."
       ],
       "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "Quelle est la position de la Terre par rapport au Soleil dans le système solaire ?",
+      "question": "Combien de planètes principales compte officiellement le système solaire ?",
       "options": [
-        "Première position",
-        "Deuxième position",
-        "Troisième position",
-        "Quatrième position"
-      ],
-      "correctIndex": 2,
-      "explanation": "La Terre est la troisième planète du système solaire, située entre Vénus et Mars."
-    },
-    {
-      "question": "Quelle est la valeur approximative d'une Unité Astronomique (UA) ?",
-      "options": [
-        "15 millions de kilomètres",
-        "150 millions de kilomètres",
-        "1,5 milliard de kilomètres",
-        "150 000 kilomètres"
+        "7 planètes",
+        "8 planètes",
+        "9 planètes",
+        "12 planètes"
       ],
       "correctIndex": 1,
-      "explanation": "Une UA correspond à la distance moyenne entre la Terre et le Soleil, soit environ 150 millions de kilomètres."
+      "explanation": "Depuis 2006, le système solaire compte officiellement 8 planètes principales (Pluton étant classée planète naine)."
     },
     {
-      "question": "Quel gaz est le plus abondant dans l'atmosphère terrestre au niveau du sol ?",
+      "question": "Quelle planète se trouve immédiatement avant la Terre en partant du Soleil ?",
       "options": [
-        "L'oxygène",
-        "Le dioxyde de carbone",
-        "L'azote",
-        "L'hydrogène"
-      ],
-      "correctIndex": 2,
-      "explanation": "L'azote compose environ 78 % de l'atmosphère terrestre, tandis que l'oxygène représente 21 %."
-    },
-    {
-      "question": "Quel phénomène est principalement responsable de l'alternance des saisons sur Terre ?",
-      "options": [
-        "La rotation de la Terre sur elle-même",
-        "L'inclinaison de l'axe de rotation de la Terre combinée à sa révolution",
-        "La variation de la distance entre la Terre et le Soleil au cours de l'année",
-        "L'activité éruptive du Soleil"
+        "Mercure",
+        "Vénus",
+        "Mars",
+        "Jupiter"
       ],
       "correctIndex": 1,
-      "explanation": "C'est l'inclinaison de l'axe terrestre (23,5°) couplée au mouvement de révolution autour du Soleil qui provoque l'inégalité des jours et des saisons."
+      "explanation": "Vénus est la 2e planète et la Terre est la 3e planète du système solaire."
     },
     {
-      "question": "Quelle proportion approximative de la surface terrestre est recouverte par l'hydrosphère (les océans et mers) ?",
+      "question": "À combien équivaut approximativement 1 Unité Astronomique (UA) ?",
       "options": [
-        "50 %",
-        "61 %",
-        "71 %",
-        "90 %"
-      ],
-      "correctIndex": 2,
-      "explanation": "Les océans et mers recouvrent environ 71 % de la surface de notre planète."
-    },
-    {
-      "question": "Quel est le rôle principal du champ magnétique terrestre ?",
-      "options": [
-        "Réguler les marées océaniques",
-        "Protéger la Terre contre les vents solaires et les rayonnements cosmiques",
-        "Maintenir la rotation de la Terre",
-        "Provoquer les précipitations"
+        "15 millions de km",
+        "150 millions de km",
+        "1,5 milliard de km",
+        "40 075 km"
       ],
       "correctIndex": 1,
-      "explanation": "Le champ magnétique terrestre agit comme un bouclier protecteur en déviant les particules chargées du vent solaire."
+      "explanation": "L'Unité Astronomique correspond à la distance moyenne Terre-Soleil, soit environ 150 millions de km."
+    },
+    {
+      "question": "Quelles sont les quatre planètes telluriques du système solaire ?",
+      "options": [
+        "Jupiter, Saturne, Uranus, Neptune",
+        "Mercure, Vénus, Terre, Mars",
+        "Terre, Mars, Jupiter, Saturne",
+        "Mercure, Terre, Uranus, Neptune"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les quatre planètes proches du Soleil sont rocheuses et denses : Mercure, Vénus, Terre et Mars."
+    },
+    {
+      "question": "Dans quel sens la Terre tourne-t-elle sur elle-même ?",
+      "options": [
+        "D'Est en Ouest",
+        "D'Ouest en Est",
+        "Du Nord au Sud",
+        "Du Sud au Nord"
+      ],
+      "correctIndex": 1,
+      "explanation": "La Terre tourne d'Ouest en Est, ce qui fait apparaître le Soleil à l'Est le matin."
+    },
+    {
+      "question": "Quelle largeur en longitude correspond théoriquement à un fuseau horaire ?",
+      "options": [
+        "10 degrés",
+        "15 degrés",
+        "24 degrés",
+        "30 degrés"
+      ],
+      "correctIndex": 1,
+      "explanation": "360 degrés divisés par 24 heures donnent 15 degrés de longitude par fuseau horaire."
+    },
+    {
+      "question": "Quelle est l'heure légale du Sénégal par rapport au temps universel (UTC/GMT) ?",
+      "options": [
+        "UTC-1",
+        "UTC+0",
+        "UTC+1",
+        "UTC+2"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le Sénégal applique l'heure du méridien de Greenwich (UTC+0) toute l'année."
+    },
+    {
+      "question": "Quelle est la durée approximative de la révolution de la Terre autour du Soleil ?",
+      "options": [
+        "24 heures",
+        "29,5 jours",
+        "365 jours et 6 heures",
+        "400 jours"
+      ],
+      "correctIndex": 2,
+      "explanation": "La révolution dure environ 365 jours et 6 heures, ce qui impose une année bissextile de 366 jours tous les 4 ans."
+    },
+    {
+      "question": "Quel est l’angle d’inclinaison de l’axe de rotation de la Terre par rapport à la perpendiculaire de son orbite ?",
+      "options": [
+        "0°",
+        "15°",
+        "23°27’ (environ 23,5°)",
+        "45°"
+      ],
+      "correctIndex": 2,
+      "explanation": "Cette inclinaison constante de 23°27', combinée à la révolution, est la cause directe des saisons."
+    },
+    {
+      "question": "Quelle est la composition principale de l’air sec dans l’atmosphère terrestre ?",
+      "options": [
+        "78 % oxygène et 21 % azote",
+        "78 % azote et 21 % oxygène",
+        "50 % azote et 50 % dioxyde de carbone",
+        "95 % dioxyde de carbone et 5 % oxygène"
+      ],
+      "correctIndex": 1,
+      "explanation": "L'atmosphère terrestre contient environ 78 % de diazote, 21 % de dioxygène et 1 % d'autres gaz."
+    },
+    {
+      "question": "Quelle serait la température moyenne de la Terre sans l'effet de serre naturel de son atmosphère ?",
+      "options": [
+        "+30 °C",
+        "+15 °C",
+        "0 °C",
+        "-18 °C"
+      ],
+      "correctIndex": 3,
+      "explanation": "Sans l'effet de serre naturel, la Terre serait glacée à environ -18 °C au lieu des +15 °C actuels."
+    },
+    {
+      "question": "Quel rôle joue le champ magnétique terrestre (la magnétosphère) ?",
+      "options": [
+        "Il provoque les marées océaniques",
+        "Il dévie les particules nocives du vent solaire",
+        "Il crée la saison des pluies au Sahel",
+        "Il produit le dioxygène atmosphérique"
+      ],
+      "correctIndex": 1,
+      "explanation": "Généré par le noyau métallique de la Terre, le champ magnétique agit comme un bouclier contre le vent solaire."
     }
   ],
   "fiche_memo": [
-    "La Terre est la troisième planète du système solaire, située entre Vénus et Mars à une distance moyenne de 1 UA (150 millions de km).",
-    "Le Soleil est l'étoile centrale et le moteur énergétique du système solaire, fournissant lumière, chaleur et régulant le cycle de l'eau.",
-    "L'axe de la Terre est incliné de 23,5°, ce qui, combiné à la révolution annuelle, détermine les saisons.",
-    "L'atmosphère terrestre est composée de 78 % d'azote et de 21 % d'oxygène, offrant protection et effet de serre modéré.",
-    "L'hydrosphère couvre 71 % de la surface terrestre, faisant de la Terre la planète bleue.",
-    "La combinaison de la gravité et du champ magnétique terrestre assure la stabilité de l'enveloppe gazeuse et protège la vie."
+    "La Terre est la 3e planète du système solaire, entre Vénus et Mars, à 150 millions de km du Soleil (1 UA).",
+    "Elle appartient aux 4 planètes telluriques (rocheuses), distinctes des 4 géantes gazeuses (Jupiter, Saturne, Uranus, Neptune).",
+    "Rotation sur elle-même (24 h, d'Ouest en Est) : alternance jour/nuit et 24 fuseaux horaires de 15° (Sénégal = UTC+0).",
+    "Révolution autour du Soleil (365 j 6 h) + inclinaison de l'axe (23°27') : saisons et inégale durée du jour et de la nuit.",
+    "Le Soleil est le moteur de la vie : lumière, chaleur, photosynthèse, cycle de l'eau, vents et grandes zones climatiques.",
+    "L'atmosphère (78 % azote, 21 % oxygène, 1 % autres gaz) filtre les UV (ozone) et maintient +15 °C (effet de serre naturel).",
+    "L'hydrosphère couvre 71 % du globe (dont seulement 2,5 % d'eau douce) et la lithosphère forme les continents (29 %).",
+    "La gravité et le champ magnétique complètent la protection qui fait de la Terre une planète habitable unique."
   ],
   "lexique": [
     {
       "terme": "Système solaire",
-      "definition": "Ensemble constitué par le Soleil et l'ensemble des corps célestes qui gravitent autour de lui sous l'effet de la gravitation."
-    },
-    {
-      "terme": "Unité Astronomique (UA)",
-      "definition": "Unité de mesure correspondant à la distance moyenne de la Terre au Soleil (environ 150 millions de kilomètres)."
+      "definition": "Ensemble formé par le Soleil et tous les astres (huit planètes, satellites, astéroïdes, comètes) qui gravitent autour de lui."
     },
     {
       "terme": "Planète tellurique",
-      "definition": "Planète rocheuse, de densité élevée, dotée d'une surface solide (comme Mercure, Vénus, la Terre et Mars)."
+      "definition": "Planète rocheuse, dense et de taille relativement modeste (Mercure, Vénus, Terre, Mars)."
+    },
+    {
+      "terme": "Unité Astronomique (UA)",
+      "definition": "Unité de distance égale à la distance moyenne entre la Terre et le Soleil, soit environ 150 millions de kilomètres."
+    },
+    {
+      "terme": "Rotation",
+      "definition": "Mouvement de la Terre sur elle-même d'Ouest en Est en environ 24 heures, à l'origine du jour et de la nuit."
+    },
+    {
+      "terme": "Révolution",
+      "definition": "Mouvement de la Terre autour du Soleil en 365 jours et 6 heures, qui détermine l'année et, avec l'inclinaison de l'axe, les saisons."
+    },
+    {
+      "terme": "Fuseau horaire",
+      "definition": "Zone de la surface terrestre large de 15° de longitude où l'on adopte en principe la même heure légale par rapport au méridien de Greenwich (UTC)."
+    },
+    {
+      "terme": "Équinoxe",
+      "definition": "Moment de l'année (21 mars et 23 septembre) où le Soleil est à la verticale de l'équateur et où le jour et la nuit ont la même durée (12 h)."
+    },
+    {
+      "terme": "Atmosphère",
+      "definition": "Enveloppe gazeuse qui entoure la Terre, composée à 78 % d'azote, 21 % d'oxygène et 1 % d'autres gaz."
     },
     {
       "terme": "Hydrosphère",
-      "definition": "Ensemble des eaux de la Terre, qu'elles soient à l'état liquide, solide ou gazeux (océans, mers, lacs, rivières, calottes glaciaires)."
+      "definition": "Ensemble des eaux présentes sur la Terre (océans, mers, fleuves, lacs, glaciers, nappes souterraines et vapeur d'eau)."
     },
     {
-      "terme": "Révolution terrestre",
-      "definition": "Mouvement de la Terre décrivant une orbite autour du Soleil en une année (365 jours et un quart)."
+      "terme": "Lithosphère",
+      "definition": "Enveloppe rocheuse rigide externe de la Terre formant les continents et le fond des océans."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Système solaire",
+      "front": "Quelle est la position exacte de la Terre dans le système solaire ?",
+      "back": "3e planète à partir du Soleil, entre Vénus et Mars, planète tellurique située à 150 millions de km (1 UA) dans la zone habitable."
     },
     {
-      "terme": "Champ magnétique",
-      "definition": "Zone d'influence magnétique générée par le noyau terrestre qui protège la planète des rayonnements solaires nocifs."
+      "tag": "Mouvements",
+      "front": "Quelles sont les deux conséquences principales de la rotation terrestre ?",
+      "back": "L'alternance du jour et de la nuit (cycle de 24 h) et le découpage en 24 fuseaux horaires de 15° de longitude."
+    },
+    {
+      "tag": "Saisons",
+      "front": "Pourquoi y a-t-il des saisons sur Terre ?",
+      "back": "Parce que la Terre effectue une révolution autour du Soleil (365 j 6 h) tout en gardant son axe incliné à 23°27'."
+    },
+    {
+      "tag": "Fuseaux horaires",
+      "front": "Comment calculer l'heure d'un pays par rapport à Dakar (UTC+0) ?",
+      "back": "On ajoute 1 h par fuseau de 15° vers l'Est (ex. Dubaï UTC+4) et on retranche 1 h par fuseau vers l'Ouest (ex. New York UTC-5)."
+    },
+    {
+      "tag": "Atmosphère",
+      "front": "Quelle est la composition de l’atmosphère et son double rôle protecteur ?",
+      "back": "78 % azote, 21 % oxygène, 1 % autres gaz. Elle filtre les UV (couche d'ozone) et maintient +15 °C (effet de serre naturel)."
+    },
+    {
+      "tag": "Planète bleue",
+      "front": "Comment se répartissent eau salée et eau douce dans l’hydrosphère ?",
+      "back": "L'eau couvre 71 % du globe, mais 97,5 % est salée et seulement 2,5 % est de l'eau douce."
     }
   ],
   "metadata_future": {
     "wolof_pret": false
-  },
-  "partie": "Programme officiel",
-  "resume_court": "Étude détaillée de la position de la Terre dans le système solaire, de l'importance vitale du rayonnement solaire et des caractéristiques physiques uniques (atmosphère, hydrosphère, gravité, champ magnétique) qui rendent la vie possible."
+  }
 }

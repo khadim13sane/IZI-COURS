@@ -1,82 +1,144 @@
 {
   "id": "3eme-geo-08-cooperation-multilaterale",
   "niveau": "3eme",
-  "serie": "Tronc Commun",
+  "serie": "Collège — BFEM",
   "matiere": "geographie",
   "numero_chapitre": 8,
   "titre_chapitre": "La coopération multilatérale",
   "duree_heures": 4,
+  "partie": "Partie 3 : Systèmes économiques et coopération internationale",
+  "resume_court": "Étude de l'architecture de la coopération multilatérale à l'échelle mondiale (ONU, FMI, Banque mondiale, OMC, partenariat UE-ACP) et à l'échelle africaine et ouest-africaine (UA, CEDEAO, UEMOA, OMVS), de ses atouts et de ses défis de gouvernance.",
   "objectifs_pedagogiques": [
-    "Definir la cooperation multilaterale et comprendre son importance dans les relations internationales.",
-    "Identifier et decrire le role des grandes organisations mondiales (ONU, OMS, UNESCO, FMI, Banque mondiale).",
-    "Analyser les enjeux de l'integration regionale en Afrique a travers l'UA, la CEDEAO, l'UEMOA et l'OMVS.",
-    "Evaluer les apports economiques, sociaux et politiques du multilateralisme ainsi que ses limites actuelles."
+    "Définir le multilatéralisme et expliquer le rôle de l'ONU et de ses grandes agences spécialisées au Sénégal.",
+    "Identifier les missions du FMI, de la Banque mondiale, de l'OMC et du partenariat Union européenne – pays ACP.",
+    "Analyser le rôle des organisations d'intégration africaine et ouest-africaine (UA, CEDEAO, UEMOA, OMVS).",
+    "Évaluer les apports et les limites actuelles de la coopération multilatérale pour les pays du Sud."
   ],
   "prerequis": [
-    "Notions de base sur les relations internationales et la souverainete des Etats.",
-    "Connaissance generale de la colonisation et des independances en Afrique.",
-    "Notions elementaires sur l'economie du Senegal et les flux commerciaux."
+    "Distinction entre coopération bilatérale et coopération multilatérale (chapitre 7).",
+    "Repères historiques sur la fin de la Seconde Guerre mondiale (1945) et les indépendances africaines (1960).",
+    "Connaissance de la carte politique de l'Afrique de l'Ouest et du bassin du fleuve Sénégal."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "En quelle année l'Organisation des Nations unies (ONU) a-t-elle été créée ?",
+      "options": [
+        "1914",
+        "1945",
+        "1960",
+        "2002"
+      ],
+      "correctIndex": 1,
+      "explanation": "L'ONU a été fondée en 1945, au lendemain de la Seconde Guerre mondiale, pour maintenir la paix et promouvoir la coopération internationale."
+    },
+    {
+      "question": "Quelle organisation ouest-africaine regroupe les huit États partageant la monnaie franc CFA ?",
+      "options": [
+        "L'UEMOA",
+        "L'OMC",
+        "L'UNESCO",
+        "L'OTAN"
+      ],
+      "correctIndex": 0,
+      "explanation": "L'UEMOA (Union Économique et Monétaire Ouest-Africaine) rassemble huit pays partageant le franc CFA émis par la BCEAO."
+    },
+    {
+      "question": "Quels quatre pays sont membres de l'OMVS (Organisation pour la Mise en Valeur du fleuve Sénégal) ?",
+      "options": [
+        "Sénégal, Gambie, Ghana, Nigeria",
+        "Sénégal, Mali, Mauritanie, Guinée",
+        "Sénégal, Maroc, Algérie, Tunisie",
+        "Sénégal, Côte d'Ivoire, Togo, Bénin"
+      ],
+      "correctIndex": 1,
+      "explanation": "L'OMVS réunit les quatre pays riverains du fleuve Sénégal : la Guinée (où le fleuve prend sa source), le Mali, la Mauritanie et le Sénégal."
+    }
   ],
   "sections": [
     {
-      "titre": "1. Les organisations mondiales : le systeme des Nations unies",
+      "titre": "1. Le système des Nations unies : pilier du multilatéralisme mondial",
       "explication_complete": [
-        "La cooperation multilaterale designe l'association de plusieurs Etats souverains qui s'unissent pour coordonner leurs politiques, resoudre des problemes communs et promouvoir la paix ou le developpement a l'echelle planetaire. Contrairement au bilateralisme qui unit deux pays, le multilateralisme repose sur des regles communes et des institutions permanentes.",
-        "Au sommet de cette architecture mondiale se trouve l'Organisation des Nations unies (ONU), fondee en 1945 au lendemain de la Seconde Guerre mondiale. Son objectif premier est le maintien de la paix et de la securite internationales, le respect des droits de l'homme et la promotion du progres social.",
-        "Autour de l'ONU gravite un ensemble d'agences specialisees qui interviennent dans des domaines precis. L'UNESCO oeuvre pour l'education, la science et la culture, favorisant par exemple la preservation du patrimoine mondial comme l'ile de Goree au Senegal. L'OMS coordonne les politiques de sante publique, jouant un role crucial lors des crises sanitaires mondiales ou regionales. La FAO lutte contre la faim et ameliore la securite alimentaire, tandis que le FMI et la Banque mondiale regissent les grandes orientations financieres et accordent des prets aux Etats en developpement."
+        "La coopération multilatérale réunit plusieurs États souverains (trois ou davantage) au sein d'organisations internationales permanentes régies par des traités et des règles communes. Son principal pilier à l'échelle planétaire est l'Organisation des Nations unies (ONU), fondée en 1945 après la Seconde Guerre mondiale. L'ONU rassemble aujourd'hui 193 États membres avec pour missions le maintien de la paix et de la sécurité internationales, la défense des droits humains, l'aide humanitaire et le développement durable.",
+        "L'architecture de l'ONU repose sur plusieurs organes majeurs : l'Assemblée générale (où chaque État dispose d'une voix selon le principe d'égalité souveraine), le Conseil de sécurité (chargé du maintien de la paix, dont cinq membres permanents — États-Unis, Russie, Chine, France, Royaume-Uni — détiennent un droit de veto), le Secrétariat général et la Cour internationale de justice. Le Sénégal est un acteur respecté au sein de l'ONU, notamment par sa participation régulière aux opérations de maintien de la paix (Casques bleus).",
+        "Autour de l'ONU agissent de nombreuses agences spécialisées et programmes très présents sur le terrain au Sénégal. L'UNESCO œuvre pour l'éducation, la science et la culture : elle a classé plusieurs sites sénégalais au patrimoine mondial de l'humanité (l'île de Gorée, l'île de Saint-Louis, le parc national des oiseaux du Djoudj, les cercles mégalithiques de Sénégambie, le delta du Saloum). L'OMS coordonne la lutte contre les maladies et appuie les campagnes de vaccination.",
+        "D'autres agences jouent un rôle vital au quotidien : l'UNICEF protège les droits de l'enfant et soutient la scolarisation des jeunes filles dans les régions défavorisées (Kolda, Sédhiou, Tambacounda) ; la FAO accompagne la sécurité alimentaire et la modernisation agricole ; le PNUD appuie la gouvernance et la lutte contre la pauvreté. Dakar accueille d'ailleurs de nombreux bureaux régionaux de l'ONU pour toute l'Afrique de l'Ouest et du Centre."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "Definition fondamentale du multilateralisme",
-          "contenu": "Le multilateralisme est un mode de gestion des affaires mondiales fonde sur la cooperation de trois Etats ou plus, regis par le droit international et des principes d'egalite souveraine, par opposition a l'unilateralisme.",
-          "conclusion": "Il garantit un cadre de dialogue pacifique pour eviter les conflits ouverts."
+          "titre": "Définition du multilatéralisme",
+          "contenu": "Le multilatéralisme est un mode de coopération qui associe plusieurs États autour de règles communes et d'institutions permanentes afin de résoudre ensemble des problèmes dépassant les frontières nationales (paix, climat, santé, commerce)."
         },
         {
           "type": "EXEMPLE_RESOLU",
-          "titre": "Illustration des agences onusiennes au Senegal",
-          "contenu": "Au Senegal, l'UNICEF soutient la scolarisation des jeunes filles et la protection de l'enfance dans les regions reculees comme Kolda ou Tambacounda. L'OMS appuie le Ministere de la Sante dans l'eradication des maladies tropicales negligees.",
-          "conclusion": "Ces interventions illustrent la traduction concrete des accords mondiaux sur le terrain local."
+          "titre": "L'action concrète du système onusien au Sénégal",
+          "contenu": "Au Sénégal, l'OMS et l'UNICEF appuient les campagnes nationales de vaccination infantile, la FAO soutient la résilience des agriculteurs face à la sécheresse au Sahel, et l'UNESCO contribue à la sauvegarde de l'île de Gorée et du patrimoine immatériel comme le thiéboudienne."
         }
       ],
       "formules": []
     },
     {
-      "titre": "2. L'integration regionale : un levier cle pour l'Afrique",
+      "titre": "2. Les institutions financières, commerciales et le partenariat UE-ACP",
       "explication_complete": [
-        "Face a la mondialisation et a la faiblesse des economies nationales prises isolees, les Etats africains ont choisi la voie de l'integration regionale. L'Union Africaine (UA), nee en 2002 en remplacement de l'OUA, vise a accelerer l'unite politique et economique du continent et a promouvoir la paix et la democratie.",
-        "Sur le plan sous-regional, l'Afrique de l'Ouest dispose d'organisations dynamiques. La Communaute Economique des Etats de l'Afrique de l'Ouest (CEDEAO), creee en 1975, cherche a stimuler l'integration economique et la libre circulation des personnes et des biens au sein de l'espace ouest-africain.",
-        "L'Union Economique et Monetaire Ouest-Africaine (UEMOA) va plus loin en integrant les economies partageant la meme monnaie, le franc CFA. Elle assure une harmonisation des politiques fiscales et douanieres. Parallelement, des organisations specialisees comme l'Organisation pour la Mise en Valeur du fleuve Senegal (OMVS) regroupant le Senegal, la Mauritanie, le Mali et la Guinee, illustrent une cooperation technique et environnementale reussie autour de la gestion partagee des ressources hydriques."
+        "Aux côtés des agences humanitaires et sociales de l'ONU, la coopération multilatérale comprend de puissantes institutions économiques et financières mondiales. Créés en 1944 lors des accords de Bretton Woods, le Fonds Monétaire International (FMI) et la Banque mondiale influencent profondément les politiques économiques des pays en développement. Le FMI veille à la stabilité financière mondiale et accorde des prêts d'urgence aux États confrontés à de graves déficits budgétaires ou de balance des paiements, souvent assortis de réformes économiques strictes.",
+        "La Banque mondiale (notamment à travers l'IDA pour les pays à faible revenu) finance des projets de développement à long terme : construction de routes, accès à l'électricité rurale, modernisation de l'agriculture, réformes éducatives et filets sociaux. Quant à l'Organisation Mondiale du Commerce (OMC), créée en 1995 pour succéder au GATT, elle fixe les règles du commerce international, encourage la baisse des droits de douane et arbitre les litiges commerciaux entre États membres.",
+        "À l'échelle interrégionale, le partenariat entre l'Union européenne (UE) et les États d'Afrique, des Caraïbes et du Pacifique (ACP, aujourd'hui OEACP) constitue l'un des cadres multilatéraux les plus anciens. Successivement encadré par les conventions de Yaoundé, de Lomé, de Cotonou (2000) puis par l'accord de Samoa (2023), ce partenariat associe dialogue politique, aide au développement (longtemps via le Fonds Européen de Développement) et accords commerciaux.",
+        "Pour le Sénégal et l'Afrique de l'Ouest, ces relations multilatérales soulèvent des débats majeurs. Les pays africains demandent par exemple à l'OMC la suppression des subventions agricoles des pays riches qui pénalisent le coton et les produits agricoles africains, et examinent avec prudence les Accords de Partenariat Économique (APE) avec l'Union européenne afin de protéger leurs jeunes industries locales contre une concurrence européenne trop puissante."
+      ],
+      "encadres": [
+        {
+          "type": "ATTENTION",
+          "titre": "Ne pas confondre FMI, Banque mondiale et OMC",
+          "contenu": "FMI = stabilité monétaire et financière (prêts d'urgence face aux crises budgétaires). Banque mondiale = financement de projets de développement à long terme (routes, écoles, énergie). OMC = règles et arbitrage du commerce mondial."
+        },
+        {
+          "type": "METHODE",
+          "titre": "Maîtriser les sigles incontournables du BFEM",
+          "contenu": "Lors d'une épreuve d'histoire-géographie au BFEM, écrivez toujours le nom complet d'une organisation lors de sa première apparition avant d'utiliser son sigle : par exemple « Organisation Mondiale du Commerce (OMC) »."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "3. L'intégration africaine et sous-régionale (UA, CEDEAO, UEMOA, OMVS)",
+      "explication_complete": [
+        "Convaincus que des marchés nationaux trop étroits freinent l'industrialisation, les États africains ont misé sur la coopération multilatérale régionale. À l'échelle du continent, l'Union Africaine (UA), créée en 2002 à Durban en remplacement de l'OUA (1963), regroupe 55 États membres avec son siège à Addis-Abeba (Éthiopie). Elle promeut la paix, la démocratie, la solidarité continentale et l'intégration économique, notamment par le lancement de la Zone de Libre-Échange Continentale Africaine (ZLECAf) destinée à stimuler le commerce intra-africain.",
+        "En Afrique de l'Ouest, deux grandes organisations économiques structurent l'espace régional. La Communauté Économique des États de l'Afrique de l'Ouest (CEDEAO), fondée en 1975 à Lagos, vise la création d'un vaste marché commun et la libre circulation des personnes, des biens et des capitaux (carte d'identité biométrique, passeport CEDEAO sans visa entre pays membres), tout en intervenant dans la médiation politique et la sécurité régionale. Elle traverse toutefois des défis politiques récents avec le retrait annoncé de trois États sahéliens (Mali, Burkina Faso, Niger).",
+        "L'Union Économique et Monétaire Ouest-Africaine (UEMOA), créée en 1994 à Dakar, va plus loin dans l'intégration en réunissant huit pays (Bénin, Burkina Faso, Côte d'Ivoire, Guinée-Bissau, Mali, Niger, Sénégal, Togo) autour d'une monnaie commune, le franc CFA, géré par la Banque Centrale des États de l'Afrique de l'Ouest (BCEAO) dont le siège est à Dakar. L'UEMOA harmonise les tarifs douaniers (Tarif Extérieur Commun), la fiscalité et les normes budgétaires.",
+        "Enfin, la coopération sous-régionale brille par des réalisations techniques concrètes à travers l'Organisation pour la Mise en Valeur du fleuve Sénégal (OMVS), créée en 1972 et regroupant le Sénégal, le Mali, la Mauritanie et la Guinée. Reconnue mondialement comme un modèle de gestion partagée d'un bassin fluvial, l'OMVS a construit en copropriété les barrages de Diama (empêchant la remontée d'eau salée et permettant l'irrigation) et de Manantali (produisant de l'électricité hydroélectrique partagée entre les États membres), complétés par le barrage de Félou."
+      ],
+      "encadres": [
+        {
+          "type": "ATTENTION",
+          "titre": "Distinction essentielle : CEDEAO vs UEMOA",
+          "contenu": "Ne confondez pas la CEDEAO (espace économique et politique ouest-africain plus large, incluant des pays anglophones comme le Nigeria et le Ghana avec leurs propres monnaies) et l'UEMOA (union économique et monétaire de 8 pays partageant le franc CFA et la BCEAO)."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "L'OMVS : une réussite emblématique du multilatéralisme africain",
+          "contenu": "Grâce au barrage antisel de Diama (Sénégal/Mauritanie) et au barrage hydroélectrique de Manantali (Mali), les pays membres de l'OMVS ont développé des milliers d'hectares de riziculture irriguée dans la vallée du fleuve Sénégal et sécurisé une partie de l'approvisionnement en électricité et en eau potable."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "4. Atouts, limites et réforme de la coopération multilatérale",
+      "explication_complete": [
+        "La coopération multilatérale offre des atouts indispensables dans un monde interdépendant. Elle permet de mutualiser des financements considérables qu'aucun État isolé ne pourrait réunir, et d'apporter des réponses coordonnées aux défis transnationaux tels que le réchauffement climatique, les pandémies, l'insécurité au Sahel ou la gestion des fleuves partagés. Sur le plan diplomatique, elle protège les États les moins puissants grâce au droit international et au principe d'égalité formelle des nations, tout en évitant les pressions directes d'un seul bailleur bilatéral.",
+        "Pourtant, le système multilatéral traverse une crise d'efficacité et de légitimité. Au niveau mondial, la gouvernance des grandes institutions est jugée inégalitaire et dépassée : l'Afrique, qui compte plus de 1,4 milliard d'habitants et 54 États à l'ONU, ne dispose toujours d'aucun siège permanent avec droit de veto au Conseil de sécurité. Au FMI et à la Banque mondiale, le poids des votes dépend des contributions financières, donnant une influence écrasante aux pays occidentaux et aux grandes puissances.",
+        "D'autres limites freinent l'action multilatérale : la lourdeur bureaucratique et la lenteur des décaissements, les conditionnalités économiques parfois socialement coûteuses (comme les anciens Plans d'Ajustement Structurel du FMI qui avaient réduit les budgets de santé et d'éducation en Afrique dans les années 1980-1990), ainsi que la montée des nationalismes et des rivalités entre grandes puissances qui paralysent parfois le Conseil de sécurité.",
+        "À l'échelle africaine, les organisations régionales (UA, CEDEAO, UEMOA) souffrent elles aussi d'un manque de moyens financiers propres, de retards dans l'application des textes communautaires (tracasseries routières aux frontières malgré la libre circulation) et de crises politiques internes. L'avenir du multilatéralisme passe donc par une double exigence : réformer les institutions mondiales pour donner une juste représentation à l'Afrique, et renforcer l'efficacité concrète des organisations africaines au service des citoyens."
       ],
       "encadres": [
         {
           "type": "METHODE",
-          "titre": "Comment analyser une organisation regionale",
-          "contenu": "Pour etudier une organisation comme la CEDEAO ou l'UEMOA au BFEM, il faut toujours structurer sa reponse en trois points : la date et l'objectif de creation, les principaux instruments d'integration (ex. : tarif exterieur commun, monnaie unique) et les resultats tangibles ou defis persistants.",
-          "conclusion": "Cette methode evite l'ecueil de la simple recitation de sigles."
+          "titre": "Nuancer le bilan du multilatéralisme au BFEM",
+          "contenu": "Montrez toujours les deux faces : 1) Indispensable (paix, santé, gestion de l'OMVS, libre circulation CEDEAO, financements massifs) ; 2) Perfectible (absence de siège permanent africain au Conseil de sécurité de l'ONU, lourdeurs bureaucratiques, crises politiques régionales)."
         },
         {
-          "type": "ATTENTION",
-          "titre": "Confusions frequentes entre CEDEAO et UEMOA",
-          "contenu": "Ne pas confondre la CEDEAO (vaste espace economique et politique de 15 pays, incluant le Nigeria anglophone) et l'UEMOA (zone monetaire restreinte a 8 pays francophones partageant le franc CFA).",
-          "conclusion": "Leurs perimetres geographiques et leurs competences ne sont pas identiques."
-        }
-      ],
-      "formules": []
-    },
-    {
-      "titre": "3. Atouts et defis du multilateralisme",
-      "explication_complete": [
-        "Le multilateralisme offre des avantages indescriptibles pour les pays en developpement comme le Senegal. Il permet de mutualiser les ressources financieres et technologiques pour faire face a des defis transnationaux tels que le changement climatique, le terrorisme au Sahel ou les pandemies. Il donne egalement une voix aux petites nations dans les instances internationales grace au principe d'egalite formelle des Etats.",
-        "Cependant, le systeme multilateral fait face a des defis structurels majeurs. Le principal reproche adresse aux grandes institutions comme le Conseil de securite de l'ONU ou le FMI est leur gouvernance jugee anachronique et inegalitaire, ou les pays industrialises detiennent un pouvoir de decision disproportionne (droits de veto, quotas financiers).",
-        "De plus, la lourdeur bureaucratique, le manque de moyens coercitifs pour faire appliquer les resolutions internationales et le retour du nationalisme ou du souverainisme chez certaines grandes puissances menacent l'efficacite de la cooperation mondiale."
-      ],
-      "encadres": [
-        {
           "type": "REGLE",
-          "titre": "Le principe d'egalite souveraine",
-          "contenu": "En droit international, chaque Etat dispose d'une voix aux Assemblees generales des organisations mondiales, conferant aux pays du Sud un poids diplomatique non negligeable.",
-          "conclusion": "Ce cadre protege juridiquement les nations vulnerables face aux rapports de force bruts."
+          "titre": "Le principe de subsidiarité régionale",
+          "contenu": "Les défis mondiaux (climat, commerce global) se traitent à l'échelle de l'ONU ou de l'OMC, tandis que les enjeux de proximité (monnaie, fleuve Sénégal, libre circulation) gagnent à être gérés par les organisations africaines (UEMOA, OMVS, CEDEAO, UA)."
         }
       ],
       "formules": []
@@ -86,162 +148,296 @@
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Identification des organisations mondiales et regionales",
-      "enonce": "Associez chaque sigle a sa definition exacte parmi les propositions suivantes : ONU, UNESCO, OMVS, UEMOA.",
+      "titre": "Identifier les organisations multilatérales et leurs missions",
+      "enonce": "Associez chaque sigle à sa signification complète et à sa mission principale : ONU, UNESCO, FMI, OMC, UEMOA, OMVS.",
       "corrige_etapes": [
-        "Etape 1 : Analyser chaque sigle propose.",
-        "Etape 2 : Relier l'ONU a l'organisation mondiale chargee de la paix universelle.",
-        "Etape 3 : Relier l'UNESCO a l'agence specialisee pour l'education, la science et la culture.",
-        "Etape 4 : Relier l'OMVS a l'organisation de mise en valeur du fleuve Senegal regroupant quatre Etats.",
-        "Etape 5 : Relier l'UEMOA a l'union economique et monetaire partageant le franc CFA."
+        "ONU (Organisation des Nations unies) : maintenir la paix et la sécurité internationales, défendre les droits humains et coordonner la coopération mondiale.",
+        "UNESCO (Organisation des Nations unies pour l'éducation, la science et la culture) : promouvoir l'éducation, la science et protéger le patrimoine culturel mondial (ex. île de Gorée).",
+        "FMI (Fonds Monétaire International) : assurer la stabilité financière mondiale et accorder des prêts d'urgence aux États en difficulté budgétaire.",
+        "OMC (Organisation Mondiale du Commerce) : fixer les règles du commerce international et régler les différends commerciaux entre États.",
+        "UEMOA (Union Économique et Monétaire Ouest-Africaine) : intégrer huit pays d'Afrique de l'Ouest partageant le franc CFA et un tarif extérieur commun.",
+        "OMVS (Organisation pour la Mise en Valeur du fleuve Sénégal) : gérer ensemble les ressources en eau et les barrages (Diama, Manantali) entre le Sénégal, le Mali, la Mauritanie et la Guinée."
       ],
       "necessite_schema": false
     },
     {
       "numero": 2,
-      "type": "Approfondissement",
-      "titre": "Le role de la CEDEAO dans l'integration ouest-africaine",
-      "enonce": "Dans un texte argumenté d'une dizaine de lignes, montrez en quoi la CEDEAO constitue un atout economique majeur pour un pays comme le Senegal, tout en soulignant un defi auquel elle fait face.",
+      "type": "Application",
+      "titre": "Classer les organisations selon leur échelle géographique",
+      "enonce": "Classez les organisations suivantes dans un tableau à trois colonnes (Échelle mondiale, Échelle continentale/interrégionale, Échelle sous-régionale ouest-africaine) :\nOMS, CEDEAO, Banque mondiale, Union Africaine (UA), OMVS, Partenariat UE-ACP, UEMOA, UNICEF.",
       "corrige_etapes": [
-        "Etape 1 : Introduire la CEDEAO et son objectif de libre circulation des personnes et des biens.",
-        "Etape 2 : Expliquer l'atout economique pour le Senegal (marche elargi pour les entreprises dakaroises, exportation des produits senegalais vers les pays voisins).",
-        "Etape 3 : Exposer un defi majeur (instabilite politique recente dans certains pays membres et retissance sur la monnaie unique).",
-        "Etape 4 : Conclure sur la necessite de renforcer la solidarite regionale."
+        "Échelle mondiale : OMS, Banque mondiale, UNICEF.",
+        "Échelle continentale / interrégionale : Union Africaine (UA — continent africain), Partenariat UE-ACP (interrégional entre Europe et pays d'Afrique, des Caraïbes et du Pacifique).",
+        "Échelle sous-régionale ouest-africaine : CEDEAO, UEMOA, OMVS."
       ],
       "necessite_schema": false
     },
     {
       "numero": 3,
-      "type": "Sujet_Examen",
-      "titre": "Etude de cas sur les apports de l'OMVS",
-      "enonce": "Le barrage de Manantali et la digue de Diama sont des realisations phares de l'OMVS. Expliquez comment cette organisation illustre la reussite d'une cooperation regionale sectorielle entre le Senegal, le Mali, la Mauritanie et la Guinee.",
+      "type": "Approfondissement",
+      "titre": "L'OMVS, un modèle de coopération sous-régionale",
+      "enonce": "Le fleuve Sénégal traverse quatre pays : la Guinée, le Mali, la Mauritanie et le Sénégal. Plutôt que de se disputer l'eau, ces pays ont créé l'OMVS en 1972.\n1. Quel principe original régit les grands ouvrages construits par l'OMVS ?\n2. Citez les deux grands barrages emblématiques de l'OMVS et précisez le rôle de chacun.\n3. Expliquez en quoi l'OMVS profite concrètement aux populations sénégalaises de la vallée du fleuve et de Dakar.",
       "corrige_etapes": [
-        "Etape 1 : Definir l'OMVS et identifier ses pays membres riverains du fleuve Senegal.",
-        "Etape 2 : Analyser le partage equitable des infrastructures (energie hydroelectrique, irrigation agricole, navigation fluviale).",
-        "Etape 3 : Montrer les impacts positifs au Senegal (securite alimentaire dans la valle du fleuve, approvisionnement en electricite).",
-        "Etape 4 : Conclure sur l'exemplarite de cette integration technique face aux frontieres nationales."
+        "1. Principe original : la copropriété commune et solidaire des grands ouvrages, financés et gérés collectivement par les États membres dans l'intérêt partagé du bassin.",
+        "2. Les deux barrages : le barrage de Diama (situé près de l'embouchure, qui bloque la remontée de l'eau salée de l'océan Atlantique et crée une réserve d'eau douce pour l'irrigation) et le barrage de Manantali au Mali (qui régularise le débit du fleuve et produit de l'électricité hydroélectrique).",
+        "3. Retombées concrètes pour le Sénégal : développement de l'agriculture irriguée (riziculture, maraîchage) dans la vallée du fleuve Sénégal, alimentation en eau douce (notamment vers le lac de Guiers qui approvisionne Dakar en eau potable) et fourniture d'électricité à moindre coût."
       ],
-      "necessite_schema": true,
-      "description_schema": "Carte simplifiee du bassin du fleuve Senegal montrant l'emplacement du barrage de Manantali au Mali, de la digue de Diama au Senegal et les frontieres des quatre pays membres."
+      "necessite_schema": false
     },
     {
       "numero": 4,
-      "type": "Application",
-      "titre": "Vrai ou Faux sur le systeme onusien",
-      "enonce": "Repondez par Vrai ou Faux en justifiant brievement : 1. L'OMS s'occupe de la preservation du patrimoine culturel. 2. Le siege de l'ONU se trouve a New York.",
+      "type": "Approfondissement",
+      "titre": "Pourquoi l'Afrique réclame-t-elle la réforme du Conseil de sécurité de l'ONU ?",
+      "enonce": "L'ONU compte aujourd'hui 193 États membres, dont 54 États africains. Pourtant, les décisions les plus importantes en matière de paix et de sécurité sont prises par le Conseil de sécurité où siègent cinq membres permanents dotés du droit de veto (États-Unis, Russie, Chine, France, Royaume-Uni).\n1. Pourquoi cette composition est-elle qualifiée d'héritage de 1945 ?\n2. Expliquez deux raisons pour lesquelles les pays africains jugent cette gouvernance inéquitable.\n3. Quelle réforme l'Union africaine propose-t-elle ?",
       "corrige_etapes": [
-        "Etape 1 : Traiter la premiere affirmation : Faux, c'est l'UNESCO qui s'occupe du patrimoine culturel, l'OMS gere la sante.",
-        "Etape 2 : Traiter la seconde affirmation : Vrai, le siege principal de l'Organisation des Nations unies est etabli a New York aux Etats-Unis."
+        "1. Héritage de 1945 : Les cinq membres permanents correspondent aux puissances victorieuses de la Seconde Guerre mondiale à une époque où la quasi-totalité de l'Afrique était encore colonisée et absente de la fondation de l'ONU.",
+        "2. Raisons de l'iniquité : Premièrement, l'Afrique représente plus d'un quart des États membres de l'ONU et plus de 1,4 milliard d'habitants mais n'a aucun siège permanent. Deuxièmement, la majorité des crises examinées par le Conseil de sécurité concernent le continent africain, sans que l'Afrique dispose du même pouvoir de décision que les cinq membres permanents.",
+        "3. Réforme proposée : L'Union africaine (position commune dite « Consensus d'Ezulwini ») demande l'attribution d'au moins deux sièges permanents avec droit de veto et de sièges non permanents supplémentaires pour le continent africain."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "Sujet type BFEM — Dissertation : L'intégration régionale en Afrique de l'Ouest",
+      "enonce": "Sujet de dissertation (type BFEM) :\n« Face aux défis de la mondialisation, l'intégration régionale en Afrique de l'Ouest apparaît comme une nécessité incontournable, malgré les obstacles qu'elle rencontre. »\nAprès avoir présenté les principaux instruments et réussites de l'intégration ouest-africaine (CEDEAO, UEMOA, OMVS), analysez les difficultés qui freinent encore son plein accomplissement.",
+      "corrige_etapes": [
+        "Introduction : Accroche sur l'étroitesse des marchés nationaux africains face aux grands blocs économiques mondiaux (UE, ALENA/AEUMC, ASEAN). Définition de l'intégration régionale (coopération multilatérale entre États voisins). Problématique : Quels sont les acquis de l'intégration ouest-africaine et quels obstacles limitent encore son efficacité ? Annonce du plan.",
+        "Partie I — Des organisations complémentaires et des acquis réels : 1) La CEDEAO (1975) : libre circulation des personnes et passeport commun, marché régional élargi, médiation politique et sécurité. 2) L'UEMOA (1994) : monnaie commune (franc CFA, BCEAO à Dakar), Tarif Extérieur Commun, harmonisation des politiques économiques. 3) L'OMVS (1972) : gestion pacifique et exemplaire du fleuve Sénégal (barrages de Diama et Manantali, irrigation et hydroélectricité).",
+        "Transition : Malgré ces avancées institutionnelles et techniques, l'intégration ouest-africaine se heurte encore à de sérieux freins politiques et économiques.",
+        "Partie II — Des obstacles persistants à surmonter : 1) Obstacles économiques et infrastructurels : faible part du commerce intra-régional (autour de 10-15 %), économies peu complémentaires tournées vers l'exportation de matières premières, insuffisance des liaisons routières et ferroviaires inter-États, tracasseries douanières. 2) Obstacles politiques et sécuritaires : instabilité politique, coups d'État et insécurité au Sahel ayant fragilisé l'unité de la CEDEAO, souverainismes nationaux et faible financement propre des institutions.",
+        "Conclusion : L'intégration régionale reste la meilleure réponse pour peser dans la mondialisation et développer les économies ouest-africaines, à condition de renforcer la solidarité politique, les infrastructures communes et l'industrialisation locale (en lien avec la ZLECAf)."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Sujet type BFEM — Commentaire de tableau : Quelques organisations multilatérales du Sénégal",
+      "enonce": "Document : Tableau synthétique d'organisations multilatérales dont le Sénégal est membre :\n- ONU | Création : 1945 | Membres : 193 États | Domaines clés : Paix, droits humains, développement (UNESCO, OMS, UNICEF, FAO).\n- UA | Création : 2002 (ex-OUA 1963) | Membres : 55 États africains | Domaines clés : Unité africaine, paix, marché continental (ZLECAf).\n- CEDEAO | Création : 1975 | Membres : États d'Afrique de l'Ouest | Domaines clés : Libre circulation, marché commun, stabilité régionale.\n- UEMOA | Création : 1994 | Membres : 8 États ouest-africains | Domaines clés : Monnaie commune (franc CFA), union douanière et budgétaire.\n- OMVS | Création : 1972 | Membres : 4 États (Sénégal, Mali, Mauritanie, Guinée) | Domaines clés : Gestion du fleuve Sénégal, barrages, irrigation, énergie.\n\nConsignes :\n1. Présentez le document et montrez que le Sénégal s'inscrit dans un multilatéralisme à plusieurs échelles.\n2. Comparez la CEDEAO et l'UEMOA en relevant un point commun et une différence majeure.\n3. Expliquez l'intérêt pour le Sénégal d'appartenir à la fois à l'ONU et à des organisations africaines spécialisées comme l'OMVS.",
+      "corrige_etapes": [
+        "1. Présentation et multi-échelles : Il s'agit d'un tableau récapitulatif présentant cinq organisations multilatérales dont le Sénégal est membre. Il montre un emboîtement d'échelles : mondiale (ONU), continentale (UA), sous-régionale générale (CEDEAO, UEMOA) et sous-régionale spécialisée autour d'un bassin fluvial (OMVS).",
+        "2. Comparaison CEDEAO / UEMOA : Point commun : ce sont toutes deux des organisations d'intégration économique en Afrique de l'Ouest visant à faciliter les échanges et le développement régional. Différence majeure : l'UEMOA rassemble 8 pays autour d'une monnaie commune (le franc CFA) et d'une union douanière poussée, tandis que la CEDEAO couvre un espace plus large incluant des pays ayant d'autres monnaies (comme le naira au Nigeria ou le cedi au Ghana) et une compétence politique et sécuritaire plus vaste.",
+        "3. Complémentarité ONU / OMVS : L'appartenance à l'ONU donne au Sénégal une tribune diplomatique mondiale, une protection du droit international et l'appui d'agences spécialisées (santé, éducation, patrimoine). L'OMVS, plus restreinte et technique, répond de façon immédiate et concrète à des besoins vitaux de proximité (eau potable, agriculture irriguée, électricité) partagés avec ses voisins immédiats."
       ],
       "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "Que signifie le sigle ONU ?",
+      "question": "Combien d'États membres compte approximativement l'Organisation des Nations unies (ONU) aujourd'hui ?",
       "options": [
-        "Organisation des Nations Unies",
-        "Ordre National Universel",
-        "Organisation Nord-Unifiee",
-        "Office National de l'Urbanisme"
+        "54 États",
+        "193 États",
+        "15 États",
+        "8 États"
       ],
-      "correctIndex": 0,
-      "explanation": "L'ONU est l'Organisation des Nations Unies, fondee en 1945 pour maintenir la paix mondiale."
+      "correctIndex": 1,
+      "explanation": "L'ONU rassemble 193 États souverains, soit la quasi-totalité des pays de la planète."
     },
     {
-      "question": "Quelle organisation gere la monnaie commune dans l'espace ouest-africain francophone ?",
+      "question": "Quelle agence de l'ONU a classé l'île de Gorée et l'île de Saint-Louis au patrimoine mondial ?",
+      "options": [
+        "L'OMS",
+        "La FAO",
+        "L'UNESCO",
+        "Le FMI"
+      ],
+      "correctIndex": 2,
+      "explanation": "L'UNESCO est chargée de l'éducation, de la science et de la préservation du patrimoine culturel et naturel mondial."
+    },
+    {
+      "question": "Quelle est la mission principale de l'OMS ?",
+      "options": [
+        "Arbitrer les litiges commerciaux internationaux",
+        "Coordonner les politiques de santé publique et lutter contre les épidémies",
+        "Émettre le franc CFA",
+        "Gérer les barrages du fleuve Sénégal"
+      ],
+      "correctIndex": 1,
+      "explanation": "L'Organisation Mondiale de la Santé (OMS) pilote la coopération sanitaire internationale."
+    },
+    {
+      "question": "Quel organisme financier international accorde des prêts d'urgence pour rétablir les équilibres budgétaires et monétaires des États ?",
+      "options": [
+        "Le FMI (Fonds Monétaire International)",
+        "L'UNICEF",
+        "L'OMVS",
+        "L'UNESCO"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le FMI intervient pour stabiliser les finances publiques et les balances des paiements en crise."
+    },
+    {
+      "question": "Quelle institution internationale créée en 1995 fixe les règles du commerce mondial ?",
+      "options": [
+        "L'OMC (Organisation Mondiale du Commerce)",
+        "La FAO",
+        "L'UEMOA",
+        "La BCEAO"
+      ],
+      "correctIndex": 0,
+      "explanation": "L'OMC encadre les échanges commerciaux mondiaux et règle les litiges commerciaux entre pays."
+    },
+    {
+      "question": "Quelle organisation a précédé l'Union Africaine (UA) créée en 2002 ?",
       "options": [
         "La CEDEAO",
+        "L'OUA (Organisation de l'Unité Africaine)",
         "L'UEMOA",
-        "L'UA",
         "L'OMVS"
       ],
       "correctIndex": 1,
-      "explanation": "L'UEMOA regroupe les Etats qui partagent le franc CFA et harmonisent leurs politiques economiques."
+      "explanation": "L'OUA, fondée en 1963 à Addis-Abeba, est devenue l'Union Africaine (UA) en 2002."
     },
     {
-      "question": "Quel est le domaine d'intervention principal de l'UNESCO ?",
+      "question": "Que signifie le sigle ZLECAf lancé sous l'égide de l'Union Africaine ?",
       "options": [
-        "La sante publique",
-        "L'education, la science et la culture",
-        "La cooperation militaire",
-        "La reglementation financiere"
+        "Zone de Libre-Échange Continentale Africaine",
+        "Zone Linguistique des Écoles Africaines",
+        "Zone Locale d'Élevage et de Culture en Afrique",
+        "Zone Logistique des Exportations de Café"
+      ],
+      "correctIndex": 0,
+      "explanation": "La ZLECAf vise à créer un grand marché commun à l'échelle du continent africain en réduisant les barrières douanières."
+    },
+    {
+      "question": "Où se trouve le siège de la BCEAO, la banque centrale de l'UEMOA ?",
+      "options": [
+        "À Lagos",
+        "À Dakar",
+        "À Addis-Abeba",
+        "À Genève"
       ],
       "correctIndex": 1,
-      "explanation": "L'UNESCO oeuvre pour la cooperation internationale dans l'education, la science, la culture et la communication."
+      "explanation": "Le siège de la Banque Centrale des États de l'Afrique de l'Ouest (BCEAO) est situé à Dakar."
     },
     {
-      "question": "Lequel de ces pays n'est PAS membre de l'OMVS ?",
+      "question": "Quel rôle joue le barrage de Diama construit par l'OMVS ?",
       "options": [
-        "Le Senegal",
-        "Le Mali",
-        "La Cote d'Ivoire",
-        "La Guinee"
-      ],
-      "correctIndex": 2,
-      "explanation": "La Cote d'Ivoire ne fait pas partie du bassin du fleuve Senegal et n'est donc pas membre de l'OMVS."
-    },
-    {
-      "question": "Quel est le principal objectif de la CEDEAO ?",
-      "options": [
-        "Gerer une monnaie unique pour tout le continent",
-        "Promouvoir l'integration economique et la cooperation en Afrique de l'Ouest",
-        "Arbitrer les conflits en Europe",
-        "Gerer les ressources petrolieres mondiales"
+        "Relier Dakar à Gorée par train",
+        "Empêcher la remontée de l'eau salée dans le fleuve Sénégal et permettre l'irrigation",
+        "Produire du pétrole offshore",
+        "Contrôler les passeports à la frontière"
       ],
       "correctIndex": 1,
-      "explanation": "La CEDEAO vise a promouvoir l'integration economique et politique des pays de l'Afrique de l'Ouest."
+      "explanation": "Le barrage antisel de Diama bloque les eaux marines et constitue une réserve d'eau douce pour l'agriculture et l'alimentation en eau."
     },
     {
-      "question": "Quelle critique principale formule-t-on a l'egard des institutions de Bretton Woods (FMI et Banque mondiale) ?",
+      "question": "Quel grand reproche les pays africains adressent-ils au Conseil de sécurité de l'ONU ?",
       "options": [
-        "Elles n'interviennent jamais en Afrique",
-        "Leur gouvernance favorise disproportionnellement les pays industrialises",
-        "Elles refusent d'utiliser l'anglais",
-        "Elles n'ont aucun budget"
+        "Il siège à Dakar",
+        "L'Afrique ne dispose d'aucun siège permanent avec droit de veto",
+        "Il interdit la création d'écoles",
+        "Il ne s'intéresse jamais à la paix"
       ],
       "correctIndex": 1,
-      "explanation": "Le FMI et la Banque mondiale sont souvent critiques pour le poids excessif des pays riches dans leurs prises de decision."
+      "explanation": "Les cinq sièges permanents datent de 1945 et excluent encore le continent africain."
+    },
+    {
+      "question": "Que regroupe le partenariat UE-ACP (aujourd'hui UE-OEACP) ?",
+      "options": [
+        "L'Union européenne et les pays d'Afrique, des Caraïbes et du Pacifique",
+        "Les États-Unis et l'Asie centrale",
+        "Uniquement les pays riverains du fleuve Sénégal",
+        "Les banques privées d'Afrique du Nord"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ce partenariat historique lie l'Union européenne aux pays d'Afrique, des Caraïbes et du Pacifique autour de l'aide et du commerce."
+    },
+    {
+      "question": "Quel obstacle freine encore l'intégration économique au sein de la CEDEAO ?",
+      "options": [
+        "Un commerce intra-régional encore faible, des infrastructures insuffisantes et des crises politiques",
+        "L'absence totale de population jeune",
+        "L'interdiction d'utiliser le téléphone mobile",
+        "L'absence de ports maritimes en Afrique de l'Ouest"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le faible volume des échanges entre voisins, les tracasseries frontalières et les tensions politiques ralentissent l'intégration."
     }
   ],
   "fiche_memo": [
-    "La cooperation multilaterale reunit plusieurs Etats autour d'objectifs communs regis par le droit international.",
-    "L'ONU (1945) est l'organisation mondiale cle pour la paix, la securite et les droits humains.",
-    "L'UNESCO, l'OMS, la FAO et l'UNICEF sont des agences specialisees de l'ONU aux missions ciblees.",
-    "L'Union Africaine (UA) remplace l'OUA depuis 2002 pour accelerer l'unite et le developpement du continent.",
-    "La CEDEAO (1975) et l'UEMOA structurent l'integration economique et monetaire en Afrique de l'Ouest.",
-    "L'OMVS demontre l'efficacite d'une gestion solidaire et partagee des ressources fluviales entre pays voisins.",
-    "Le multilateralisme garantit l'egalite juridique des Etats mais souffre parfois de lourdeurs et de desequilibres de pouvoir."
+    "Coopération multilatérale : association de plusieurs États (3 ou plus) au sein d'organisations internationales régies par des règles communes.",
+    "ONU (1945, 193 membres) : paix, droits humains et développement via ses agences (UNESCO, OMS, UNICEF, FAO, PNUD), très actives au Sénégal.",
+    "Institutions économiques mondiales : FMI (stabilité financière), Banque mondiale (projets de développement), OMC (règles du commerce mondial).",
+    "Partenariat UE-ACP (accords de Cotonou puis Samoa) : dialogue politique, aide au développement et enjeux commerciaux (APE).",
+    "Union Africaine (UA, 2002, 55 États) : unité continentale, paix et marché commun africain (ZLECAf).",
+    "CEDEAO (1975) : marché ouest-africain élargi et libre circulation des personnes ; UEMOA (1994, 8 États) : monnaie commune franc CFA (BCEAO à Dakar).",
+    "OMVS (1972 : Sénégal, Mali, Mauritanie, Guinée) : modèle mondial de gestion partagée d'un fleuve (barrages de Diama et Manantali).",
+    "Limites du multilatéralisme : gouvernance inégalitaire (aucun siège permanent africain au Conseil de sécurité de l'ONU), lourdeurs bureaucratiques et crises régionales."
   ],
   "lexique": [
     {
-      "terme": "Multilateralisme",
-      "definition": "Mode de cooperation internationale impliquant au moins trois Etats coordonnant leurs actions selon des regles communes."
+      "terme": "Multilatéralisme",
+      "definition": "Mode de coopération réunissant plusieurs États au sein d'institutions permanentes fondées sur le droit international et des règles communes."
     },
     {
-      "terme": "Integration regionale",
-      "definition": "Processus par lequel des Etats d'une meme zone geographique unissent leurs economies et politiques pour renforcer leur puissance."
+      "terme": "Droit de veto",
+      "definition": "Pouvoir détenu par les cinq membres permanents du Conseil de sécurité de l'ONU permettant de bloquer l'adoption d'une résolution."
     },
     {
-      "terme": "Agence specialisee",
-      "definition": "Organisation autonome liee a l'ONU chargee d'un domaine technique particulier (sante, education, agriculture)."
+      "terme": "Intégration régionale",
+      "definition": "Processus par lequel des États voisins rapprochent leurs économies, leurs marchés et leurs politiques publiques pour se développer ensemble."
     },
     {
-      "terme": "Souverainete",
-      "definition": "Principe selon lequel un Etat exerce son pouvoir supreme sur son territoire sans ingerence exterieure."
+      "terme": "UEMOA",
+      "definition": "Union Économique et Monétaire Ouest-Africaine regroupant 8 pays partageant le franc CFA et une union douanière."
     },
     {
-      "terme": "Tarif exterieur commun",
-      "definition": "Taxe douaniere unique appliquee par les pays d'une union douaniere aux marchandises provenant de pays tiers."
+      "terme": "CEDEAO",
+      "definition": "Communauté Économique des États de l'Afrique de l'Ouest visant l'intégration économique, la libre circulation et la stabilité régionale."
     },
     {
-      "terme": "Bassin versant",
-      "definition": "Zone de terre de laquelle toutes les eaux de surface s'ecoulent vers un meme fleuve, comme pour l'OMVS."
+      "terme": "OMVS",
+      "definition": "Organisation pour la Mise en Valeur du fleuve Sénégal unissant le Sénégal, le Mali, la Mauritanie et la Guinée autour d'ouvrages communs."
+    },
+    {
+      "terme": "ZLECAf",
+      "definition": "Zone de Libre-Échange Continentale Africaine lancée par l'Union Africaine pour stimuler les échanges commerciaux entre pays africains."
+    },
+    {
+      "terme": "Tarif Extérieur Commun (TEC)",
+      "definition": "Droit de douane identique appliqué par tous les pays membres d'une union douanière (comme l'UEMOA) aux produits importés de l'extérieur."
+    },
+    {
+      "terme": "APE",
+      "definition": "Accords de Partenariat Économique négociés entre l'Union européenne et les régions ACP pour organiser l'ouverture commerciale réciproque."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "ONU",
+      "front": "Citez 4 agences de l'ONU et leur rôle au Sénégal.",
+      "back": "UNESCO (patrimoine : Gorée, Saint-Louis), OMS (santé et vaccination), UNICEF (enfants et scolarisation des filles), FAO (sécurité alimentaire et agriculture)."
+    },
+    {
+      "tag": "Économie mondiale",
+      "front": "Quelle est la différence de mission entre le FMI, la Banque mondiale et l'OMC ?",
+      "back": "FMI : stabilité financière et prêts d'urgence ; Banque mondiale : financement de projets de développement ; OMC : règles et arbitrage du commerce mondial."
+    },
+    {
+      "tag": "Afrique de l'Ouest",
+      "front": "Comment distinguer facilement la CEDEAO de l'UEMOA ?",
+      "back": "La CEDEAO est un espace économique et politique plus vaste (pays francophones, anglophones, lusophones), alors que l'UEMOA regroupe 8 pays partageant la monnaie franc CFA."
+    },
+    {
+      "tag": "OMVS",
+      "front": "Quels sont les deux barrages clés de l'OMVS et leurs fonctions ?",
+      "back": "Diama (barrage antisel pour l'irrigation et l'eau douce) et Manantali (hydroélectricité et régularisation du fleuve)."
+    },
+    {
+      "tag": "Afrique",
+      "front": "Qu'est-ce que l'Union Africaine (UA) et son grand projet commercial ?",
+      "back": "Organisation continentale créée en 2002 (55 États) remplaçant l'OUA ; son projet commercial phare est la ZLECAf (marché commun africain)."
+    },
+    {
+      "tag": "Limites",
+      "front": "Quelle injustice majeure l'Afrique dénonce-t-elle au Conseil de sécurité de l'ONU ?",
+      "back": "L'absence totale de siège permanent africain avec droit de veto, alors que le continent compte 54 États membres."
     }
   ],
   "metadata_future": {
     "wolof_pret": false
-  },
-  "partie": "Programme officiel",
-  "resume_court": "Etude approfondie de la cooperation multilaterale, des organisations mondiales (ONU et agences) et des dynamiques d'integration regionale en Afrique (UA, CEDEAO, UEMOA, OMVS), avec evaluation de leurs atouts et defis."
+  }
 }

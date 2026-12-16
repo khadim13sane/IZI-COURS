@@ -1,79 +1,145 @@
 {
   "id": "3eme-geo-04-consequences-climatiques",
   "niveau": "3eme",
-  "serie": "Tronc Commun",
+  "serie": "Collège — BFEM",
   "matiere": "geographie",
   "numero_chapitre": 4,
   "titre_chapitre": "Les conséquences climatiques de l’exploitation économique de la planète",
   "duree_heures": 4.5,
+  "partie": "Partie 2 : L’exploitation économique de la planète et ses conséquences",
+  "resume_court": "L'exploitation économique fondée sur les énergies fossiles et la déforestation accentue l'effet de serre naturel et provoque un réchauffement climatique mondial sans précédent, distinct de la dégradation de la couche d'ozone. Bien que peu émetteur, le Sénégal subit sévèrement ses impacts (inondations, vagues de chaleur, montée des eaux). La réponse passe par les COP, l'Accord de Paris et la transition énergétique.",
   "objectifs_pedagogiques": [
-    "Distinguer l'effet de serre naturel de l'effet de serre additionnel cause par les activites humaines.",
-    "Identifier les impacts du changement climatique a l'echelle mondiale et au Senegal.",
-    "Analyser la vulnerabilite inegale des populations face aux dereglement climatiques.",
-    "Connaitre les enjeux de l'attenuation, de l'adaptation et de la gouvernance environnementale mondiale."
+    "Distinguer clairement l'effet de serre naturel (indispensable à la vie) de l'effet de serre additionnel causé par les activités humaines.",
+    "Différencier le réchauffement climatique de la dégradation de la couche d'ozone (causes, effets et Protocole de Montréal).",
+    "Identifier les manifestations concrètes du changement climatique à l’échelle mondiale et au Sénégal (inondations, sécheresses, avancée de la mer).",
+    "Présenter les grands rendez-vous de la gouvernance climatique mondiale (GIEC, COP, Accord de Paris de 2015) et les enjeux de justice climatique.",
+    "Analyser les stratégies d'atténuation et d'adaptation au changement climatique, notamment la transition énergétique au Sénégal."
   ],
   "prerequis": [
-    "Notions de base sur les climats et les zones bioclimatiques mondiales.",
-    "Connaissance generale des sources d'energie fossile et des activites industrielles.",
-    "Etude anterieure des milieux naturels au Senegal et en Afrique."
+    "Connaître la composition de l'atmosphère et le rôle de la couche d'ozone et de l'effet de serre naturel.",
+    "Connaître les principales sources d’énergie fossiles (charbon, pétrole, gaz) et leurs usages économiques.",
+    "Maîtriser les notions de cycle du carbone et de puits de carbone."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Quel gaz à effet de serre est principalement émis par la combustion du charbon, du pétrole et du gaz naturel ?",
+      "options": [
+        "Le dioxygène (O2)",
+        "Le dioxyde de carbone (CO2)",
+        "L’azote (N2)",
+        "L’hélium"
+      ],
+      "correctIndex": 1,
+      "explanation": "La combustion des énergies fossiles libère massivement du dioxyde de carbone (CO2), premier responsable du réchauffement climatique."
+    },
+    {
+      "question": "La dégradation de la couche d’ozone et le réchauffement climatique sont-ils le même phénomène ?",
+      "options": [
+        "Oui, ce sont deux noms pour exactement le même phénomène",
+        "Non : la couche d’ozone a été dégradée par les CFC dans la stratosphère, tandis que le réchauffement vient des gaz à effet de serre (CO2, CH4)",
+        "Oui, ils sont tous deux causés uniquement par les volcans",
+        "Non, la couche d’ozone n’existe pas autour de la Terre"
+      ],
+      "correctIndex": 1,
+      "explanation": "Ce sont deux problèmes atmosphériques distincts qu'il ne faut jamais confondre au BFEM."
+    },
+    {
+      "question": "Quel accord international majeur sur le climat a été adopté lors de la COP 21 en 2015 ?",
+      "options": [
+        "Le Protocole de Montréal",
+        "L’Accord de Paris",
+        "Le Traité de Versailles",
+        "Le Rapport Brundtland"
+      ],
+      "correctIndex": 1,
+      "explanation": "L'Accord de Paris (2015) vise à limiter le réchauffement planétaire bien en dessous de +2 °C, et si possible à +1,5 °C."
+    }
   ],
   "sections": [
     {
-      "titre": "1. Des activites economiques au rechauffement climatique",
+      "titre": "1. De l’effet de serre naturel à l’effet de serre additionnel",
       "explication_complete": [
-        "L'essor economique mondial depuis la revolution industrielle repose massivement sur l'utilisation des energies fossiles telles que le charbon, le petrole et le gaz naturel. Ces combustibles, brules pour produire de l'electricite, alimenter les transports ou faire tourner les industries, liberent d'immenses quantites de dioxyde de carbone (CO2) dans l'atmosphere.",
-        "A cela s'ajoutent l'agriculture intensive et l'elevage qui emettent du methane (CH4), ainsi que la deforestation massive qui reduit considerablement la surface des forets tropicales capables d'absorber le carbone. Ce desequilibre perturbe le cycle naturel du carbone et renforce l'effet de serre, entrainant une hausse anormale de la temperature moyenne de la planete.",
-        "A l'echelle du Senegal, bien que la contribution historique aux emissions globales soit minime, le pays subit de plein fouet les consequences de ce rechauffement generalise. L'intensification des activites economiques locales, conjuguee aux pressions demographiques et climatiques, accentue la degradation des milieux naturels."
+        "L'effet de serre est à l'origine un phénomène naturel bénéfique et indispensable à la vie. Lorsque le rayonnement solaire atteint la Terre, une partie est absorbée par la surface qui se réchauffe et réémet de la chaleur sous forme de rayons infrarouges. Certains gaz présents naturellement dans l'atmosphère — appelés gaz à effet de serre (GES), comme la vapeur d'eau, le dioxyde de carbone (CO2) et le méthane (CH4) — retiennent une partie de cette chaleur, à la manière des vitres d'une serre agricole. Sans cet effet de serre naturel, la température moyenne de la Terre serait de -18 °C au lieu de +15 °C.",
+        "Cependant, depuis la révolution industrielle au XIXe siècle, les activités économiques humaines ont bouleversé cet équilibre en injectant des quantités massives de gaz à effet de serre supplémentaires dans l'atmosphère : on parle d'effet de serre additionnel (ou anthropique). La première cause, responsable de plus des trois quarts des émissions mondiales, est la combustion des énergies fossiles (charbon, pétrole, gaz naturel) dans les centrales électriques, les usines, les transports routiers, aériens et maritimes, ainsi que le chauffage.",
+        "À cette combustion s'ajoutent deux autres facteurs majeurs. D'une part, l'agriculture intensive et l'élevage mondial libèrent d'importantes quantités de méthane (CH4) et de protoxyde d'azote (N2O), des gaz au pouvoir réchauffant très élevé. D'autre part, la déforestation massive détruit les forêts qui absorbaient le carbone (puits de carbone) et libère le carbone stocké dans les arbres brûlés ou coupés.",
+        "L'accumulation de ces GES épaissit le « couvercle thermique » autour de la planète. Selon les experts du GIEC (Groupe d'experts intergouvernemental sur l'évolution du climat), la température moyenne mondiale a déjà augmenté de plus de +1,1 °C par rapport à l'époque préindustrielle, à un rythme sans précédent dans l'histoire humaine. Les grands pays industrialisés et émergents (Chine, États-Unis, Union européenne, Inde) concentrent l'essentiel des émissions, tandis que l'Afrique entière ne représente qu'environ 3 à 4 % des émissions mondiales de CO2."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "Effet de serre naturel versus additionnel",
-          "contenu": "L'effet de serre naturel est indispensable a la vie sur Terre car il maintient une temperature moyenne de 15 C. L'effet de serre additionnel, ou anthropique, resulte de l'accumulation excessive de gaz a effet de serre dus aux activites humaines, piegeant une quantite anormale de chaleur."
-        },
-        {
-          "type": "ATTENTION",
-          "titre": "Confusion frequente sur les gaz",
-          "contenu": "Il ne faut pas confondre la couche d'ozone (situee dans la stratosphere et dont le trou est lie aux CFC) avec l'effet de serre (lie au CO2 et au CH4 dans la troposphere). Leurs causes et leurs impacts sont differents."
-        }
-      ],
-      "formules": [
-        "Emission nette de carbone = Emissions anthropiques - Absorption naturelle (puits de carbone)"
-      ]
-    },
-    {
-      "titre": "2. Une vulnerabilite inegale face aux dereglement climatiques",
-      "explication_complete": [
-        "Tous les pays ne sont pas egaux devant les consequences du changement climatique. Les pays industrialises, principaux emetteurs historiques de gaz a effet de serre, disposent de ressources financieres et technologiques importantes pour se proteger et s'adapter.",
-        "A l'inverse, les pays en developpement, notamment en Afrique sub-saharienne comme le Senegal, sont les plus vulnerables malgre leur faible responsabilite dans les emissions mondiales. Cette vulnerabilite s'explique par la forte dependance economique aux secteurs primaires sensibles au climat, tels que l'agriculture pluviale, la peche et l'elevage.",
-        "Au Senegal, les manifestations de ces dereglement sont multiples : avancee de la mer et erosion cotiere menacant les infrastructures a Saint-Louis et Dakar, secheresses recurrentes au Sahel entrainant la degradation des terres, et inondations urbaines chroniques liees a la mauvaise maitrise de l'urbanisation et a l'irregularite des precipitations."
-      ],
-      "encadres": [
-        {
-          "type": "EXEMPLE_RESOLU",
-          "titre": "Cas d'etude : L'erosion cotiere a Saint-Louis du Senegal",
-          "contenu": "La langue de Barbarie subit une montee des eaux et des houles de tempete destructrices. Les activites economiques traditionnelles comme la peche artisanale sont perturbees et des centaines de familles doivent etre deplacees vers des sites de reinstallation comme Agnam."
+          "titre": "Effet de serre naturel vs effet de serre additionnel",
+          "contenu": "Effet de serre naturel = bénéfique, maintient +15 °C sur Terre. Effet de serre additionnel = causé par l'excès de GES humains (CO2, CH4, N2O), provoque le réchauffement climatique global."
         },
         {
           "type": "METHODE",
-          "titre": "Analyser une carte de vulnerabilite climatique",
-          "contenu": "1. Identifier l'indicateur mesure (ex: exposition aux risques d'inondation).\n2. Croiser les donnees physiques avec les donnees socio-economiques (densite de population, pauvrete).\n3. Conclure sur les zones prioritaires d'intervention."
+          "titre": "Expliquer les causes du réchauffement climatique au BFEM",
+          "contenu": "Structurez toujours votre réponse autour de trois secteurs clés : 1) Énergie, industrie et transports (combustion du charbon, pétrole, gaz -> CO2) ; 2) Déforestation (perte de puits de carbone) ; 3) Agriculture intensive et élevage (méthane CH4 et protoxyde d'azote)."
         }
       ],
       "formules": []
     },
     {
-      "titre": "3. Attenuation, adaptation et gouvernance mondiale",
+      "titre": "2. La dégradation de la couche d’ozone : un problème distinct",
       "explication_complete": [
-        "Face a l'urgence climatique, la communaute internationale tente d'organiser une riposte a travers la diplomatie environnementale. Les Conferences des Parties (COP), sous l'egide de l'ONU, constituent le cadre principal de negotiation. L'Accord de Paris (2015) marque un tournant en fixant l'objectif de contenir le rechauffement bien en dessous de 2 C par rapport aux niveaux preindustriels.",
-        "Les strategies mondiales et nationales reposent sur deux piliers complementaires : l'attenuation (reduire les emissions de gaz a effet de serre en developpant les energies renouvelables et l'efficacite energetique) et l'adaptation (ajuster les systemes naturels et humains pour attenuer les dommages, comme la construction de digues ou l'adoption de semences resistantes a la secheresse).",
-        "Au Senegal, des initiatives majeures sont menees, telles que le projet de la Grande Muraille Verte pour lutter contre la desertification, le developpement de centrales solaires (a Bokhol ou Merina Dakhar) et la mise en place de politiques de gestion integree des zones cotieres."
+        "Dans le langage courant, on confond souvent le réchauffement climatique et le « trou » dans la couche d'ozone. En géographie, il est indispensable de bien distinguer ces deux phénomènes atmosphériques. La couche d'ozone se situe en altitude, dans la stratosphère (entre 20 et 35 km au-dessus du sol). Elle est constituée d'ozone (O3), un gaz qui joue un rôle de bouclier vital en filtrant la majeure partie des rayons ultraviolets (UV) dangereux émis par le Soleil.",
+        "À partir des années 1970 et 1980, les scientifiques ont observé un amincissement spectaculaire de cette couche protectrice, particulièrement au-dessus de l'Antarctique : c'est ce que l'on a appelé le « trou dans la couche d'ozone ». La cause n'était pas le CO2, mais des gaz industriels fabriqués par l'homme appelés chlorofluorocarbures (CFC) et halons, alors largement utilisés dans les réfrigérateurs, les climatiseurs, les mousses isolantes et les bombes aérosols.",
+        "L'affaiblissement de la couche d'ozone laisse passer davantage de rayons ultraviolets nocifs jusqu'au sol, ce qui augmente les risques de cancers de la peau, de maladies oculaires (cataractes) et d'affaiblissement du système immunitaire chez l'être humain, tout en perturbant la croissance des plantes et du phytoplancton marin.",
+        "Face à ce danger prouvé scientifiquement, la communauté internationale a réagi rapidement en signant en 1987 le Protocole de Montréal, ratifié par presque tous les pays du monde. Cet accord a interdit progressivement la production et l'utilisation des CFC. Grâce à cette coopération internationale exemplaire, la couche d'ozone est aujourd'hui en voie de reconstitution progressive et devrait retrouver son niveau d'avant 1980 au cours de la seconde moitié du XXIe siècle."
+      ],
+      "encadres": [
+        {
+          "type": "ATTENTION",
+          "titre": "Ne jamais confondre couche d’ozone et effet de serre",
+          "contenu": "Trou d'ozone = stratosphère, causé par les CFC, laisse passer les rayons UV, combattu avec succès par le Protocole de Montréal (1987). Réchauffement climatique = effet de serre additionnel causé par le CO2 et le CH4, combattu par l'Accord de Paris (2015)."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Pourquoi cite-t-on le Protocole de Montréal en exemple ?",
+          "contenu": "Le Protocole de Montréal (1987) prouve que lorsque les États respectent des règles internationales contraignantes et remplacent des produits polluants (les CFC), un problème environnemental mondial peut être efficacement résolu."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "3. Les manifestations mondiales et sénégalaises du réchauffement climatique",
+      "explication_complete": [
+        "Le réchauffement climatique modifie profondément l'équilibre de la planète. À l'échelle mondiale, il entraîne la fonte accélérée des glaciers de montagne (Alpes, Himalaya, Andes) et des calottes polaires (Groenland, Antarctique). Cette fonte, ajoutée à la dilatation thermique de l'eau qui se réchauffe, provoque l'élévation du niveau moyen des océans, menaçant les îles basses (Maldives, Tuvalu) et les grands deltas peuplés (Bangladesh, Nil). Parallèlement, les événements climatiques extrêmes se multiplient et s'intensifient : canicules meurtrières, sécheresses prolongées, mégafeux de forêts, cyclones tropicaux plus violents et pluies torrentielles.",
+        "Bien que sa responsabilité historique dans les émissions de GES soit très faible, le Sénégal fait partie des pays les plus vulnérables au dérèglement climatique. Le premier impact visible est la grande irrégularité de l'hivernage : les pluies arrivent parfois en retard ou s'interrompent brutalement (pauses pluviométriques nuisibles aux récoltes de mil et d'arachide), puis tombent sous forme d'averses diluviennes concentrées en quelques heures.",
+        "Ces pluies extrêmes, combinées à une urbanisation rapide dans des zones basses, provoquent des inondations urbaines récurrentes et coûteuses dans la banlieue de Dakar (Pikine, Guédiawaye, Keur Massar, Yeumbeul), ainsi qu'à Touba, Kaolack et Saint-Louis. Dans le même temps, les régions continentales du Nord et de l'Est (Matam, Podor, Linguère, Tambacounda, Bakel) enregistrent des vagues de chaleur de plus en plus intenses dépassant fréquemment 45 °C, éprouvant la santé des populations et le bétail.",
+        "Sur le littoral sénégalais, l'élévation du niveau de la mer amplifie l'érosion côtière (Saint-Louis, Rufisque, Bargny) et accélère l'intrusion d'eau salée dans les nappes phréatiques et les rizières de Casamance et du Sine-Saloum. En mer, le réchauffement des eaux pousse certaines espèces de poissons à migrer vers des latitudes plus fraîches, fragilisant davantage la sécurité alimentaire et l'économie nationale."
+      ],
+      "encadres": [
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Les quatre grands impacts du réchauffement climatique au Sénégal",
+          "contenu": "1) Inondations urbaines liées aux pluies extrêmes (Keur Massar, Pikine, Touba, Kaolack) ; 2) Vagues de chaleur et sécheresses au Nord/Est (Matam, Podor, Ferlo) ; 3) Montée des eaux et érosion côtière (Saint-Louis, Rufisque) ; 4) Salinisation des rizières en Casamance et perturbation de la pêche."
+        },
+        {
+          "type": "REGLE",
+          "titre": "Le paradoxe de la justice climatique",
+          "contenu": "Les pays en développement, notamment en Afrique (environ 3 à 4 % des émissions mondiales de CO2), subissent de manière disproportionnée les conséquences d'un réchauffement causé principalement par les pays industrialisés et émergents."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "4. Gouvernance climatique mondiale : COP, Accord de Paris et transition énergétique",
+      "explication_complete": [
+        "Face à un défi qui ne connaît aucune frontière, la communauté internationale a mis en place une gouvernance climatique sous l'égide de l'ONU. En 1988, le GIEC a été créé pour évaluer scientifiquement le changement climatique. Au Sommet de la Terre de Rio en 1992, les États ont adopté la Convention-cadre sur les changements climatiques, donnant naissance aux conférences annuelles appelées COP (Conférences des Parties). En 1997, le Protocole de Kyoto a imposé pour la première fois des objectifs de réduction d'émissions aux pays industrialisés, mais sa portée est restée limitée.",
+        "Une étape historique a été franchie en décembre 2015 lors de la COP 21 avec l'adoption de l'Accord de Paris, signé par presque tous les États du monde. Son objectif central est de maintenir l'augmentation de la température moyenne mondiale « bien en dessous de +2 °C » par rapport à l'ère préindustrielle, et de poursuivre les efforts pour la limiter à +1,5 °C. Chaque pays s'engage à travers des Contributions Déterminées au niveau National (CDN) régulièrement révisées à la hausse. Lors des COP récentes (COP 27 en Égypte, COP 28 à Dubaï), la question de la justice climatique a abouti à la création d'un Fonds pour les pertes et préjudices destiné à aider financièrement les pays vulnérables du Sud.",
+        "L'action climatique repose sur deux stratégies complémentaires : l'atténuation (réduire les émissions de GES à la source) et l'adaptation (se préparer aux effets déjà inévitables du réchauffement). L'atténuation passe avant tout par la transition énergétique : remplacer progressivement le charbon et le pétrole par des énergies renouvelables propres (solaire, éolien, hydroélectricité), développer les transports collectifs propres, améliorer l'efficacité énergétique et protéger les forêts.",
+        "Le Sénégal s'est engagé dans cette double voie. En matière d'atténuation, le pays a développé d'importantes infrastructures d'énergies renouvelables — centrales solaires de Bokhol, Santhiou Mékhé, Malicounda, Kahone et Diass, parc éolien de Taïba Ndiaye — qui fournissent déjà près d'un tiers de la capacité électrique nationale, ainsi que des transports propres à Dakar (Train Express Régional TER et Bus Rapid Transit BRT 100 % électrique). En matière d'adaptation, le Sénégal investit dans les ouvrages de drainage contre les inondations, les digues côtières, les variétés agricoles résistantes à la sécheresse et le reboisement."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "Attenuation versus Adaptation",
-          "contenu": "L'attenuation consiste a agir sur les causes du changement climatique (reduire les emissions). L'adaptation consiste a agir sur les consequences en renforcant la resilience des populations face aux impacts inevitables."
+          "titre": "Atténuation vs Adaptation : deux notions clés du BFEM",
+          "contenu": "Atténuation = agir sur les causes en réduisant les émissions de GES (solaire, éolien, transports propres, reboisement). Adaptation = agir sur les conséquences pour protéger les populations (digues, drainage des inondations, semences résistantes à la sécheresse)."
+        },
+        {
+          "type": "METHODE",
+          "titre": "Citer les grandes dates de la lutte climatique",
+          "contenu": "Retenez quatre repères chronologiques simples : 1987 (Protocole de Montréal sur l'ozone), 1988 (création du GIEC), 1992 (Sommet de Rio), 1997 (Protocole de Kyoto) et 2015 (Accord de Paris à la COP 21)."
         }
       ],
       "formules": []
@@ -83,138 +149,298 @@
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Distinguer effet de serre naturel et additionnel",
-      "enonce": "Definissez en quelques lignes l'effet de serre naturel et expliquez en quoi l'activite humaine le transforme en menace climatique.",
+      "titre": "Distinguer effet de serre et couche d’ozone",
+      "enonce": "Complète mentalement puis rédige un tableau comparatif distinguant le réchauffement climatique et la dégradation de la couche d'ozone selon quatre critères : 1) Couche atmosphérique concernée ; 2) Principaux gaz responsables ; 3) Conséquence majeure ; 4) Grand accord international dédié.",
       "corrige_etapes": [
-        "Rappeler que l'effet de serre naturel retient la chaleur solaire grace a la vapeur d'eau et au CO2 de base, permettant une temperature viable de 15 C.",
-        "Expliquer que les activites humaines (combustion d'energies fossiles, deforestation) injectent du CO2 et du methane en quantites massives.",
-        "Conclure que cette surcharge artificielle amplifie la retention de chaleur, provoquant le rechauffement global."
+        "1) Couche concernée : Réchauffement climatique = basse atmosphère (troposphère) ; Couche d'ozone = stratosphère (20 à 35 km d'altitude).",
+        "2) Gaz responsables : Réchauffement = gaz à effet de serre (CO2, CH4, N2O) ; Couche d'ozone = gaz industriels CFC et halons.",
+        "3) Conséquence majeure : Réchauffement = hausse des températures, fonte des glaces, montée des mers, événements extrêmes ; Couche d'ozone = passage accru de rayons UV dangereux (cancers de la peau, cataractes).",
+        "4) Accord international : Réchauffement = Accord de Paris (COP 21, 2015) ; Couche d'ozone = Protocole de Montréal (1987)."
       ],
       "necessite_schema": false
     },
     {
       "numero": 2,
-      "type": "Approfondissement",
-      "titre": "Impacts socio-economiques du changement climatique au Senegal",
-      "enonce": "Dans un paragraphe argumente, analysez les impacts de la montee des eaux et de la salinisation des sols sur l'economie rurale et cotiere au Senegal.",
+      "type": "Application",
+      "titre": "Classer des actions entre atténuation et adaptation",
+      "enonce": "Classe les six mesures suivantes prises au Sénégal en deux catégories (Atténuation / Adaptation) en justifiant brièvement chaque choix : 1) Construire le parc éolien de Taïba Ndiaye ; 2) Bâtir une digue de protection à Saint-Louis ; 3) Mettre en service les bus électriques du BRT à Dakar ; 4) Créer des bassins de rétention d'eau contre les inondations à Keur Massar ; 5) Planter des arbres dans la Grande Muraille Verte ; 6) Diffuser des semences de mil résistantes à la sécheresse dans le Ferlo.",
       "corrige_etapes": [
-        "Identifier les zones touchees : le littoral (Saint-Louis, Dakar) et les zones estuariennes (delta du Saloum, Basse-Casamance).",
-        "Expliquer l'impact sur l'agriculture : la salinisation des terres rend improductives de vaste superficies de riziculture.",
-        "Expliquer l'impact sur la peche : l'erosion cotiere detruit les infrastructures de debarquement et menace les habitats halieutiques.",
-        "Montrer la consequence globale sur les revenus des menages et l'exode rural."
+        "Mesures d'atténuation (réduisent ou absorbent les GES) : 1) Parc éolien de Taïba Ndiaye (électricité sans CO2) ; 3) Bus électriques du BRT (réduction des émissions des transports urbains) ; 5) Reboisement de la Grande Muraille Verte (les arbres absorbent le CO2).",
+        "Mesures d'adaptation (protègent contre les effets déjà présents du climat) : 2) Digue de protection à Saint-Louis (protège contre la montée de la mer) ; 4) Bassins de rétention à Keur Massar (évacuent les pluies diluviennes) ; 6) Semences résistantes à la sécheresse (maintiennent l'agriculture malgré l'irrégularité des pluies)."
       ],
-      "necessite_schema": true,
-      "description_schema": "Schema fonctionnel montrant l'intrusion saline dans les terres agricoles a cause de la montee du niveau de la mer et de la baisse du debit des fleuves."
+      "necessite_schema": false
     },
     {
       "numero": 3,
-      "type": "Sujet_Examen",
-      "titre": "Strategie d'adaptation et gouvernance internationale",
-      "enonce": "A partir de vos connaissances sur l'Accord de Paris et les politiques nationales, montrez comment le Senegal concilie developpement economique et lutte contre le changement climatique.",
+      "type": "Approfondissement",
+      "titre": "Expliquer le paradoxe climatique du Sénégal et de l’Afrique",
+      "enonce": "L'Afrique ne représente qu'environ 3 à 4 % des émissions mondiales de CO2, mais elle subit de plein fouet le réchauffement climatique. Explique cette injustice climatique en t'appuyant sur trois impacts précis observés au Sénégal, puis explique ce que réclament les pays africains lors des COP.",
       "corrige_etapes": [
-        "Presenter le cadre de l'Accord de Paris et l'engagement du Senegal a travers ses Contributions Determines au Niveau National (CDN).",
-        "Mettre en avant la transition energetique : developpement du solaire et de l'eolien pour reduire la dependance au petrole.",
-        "Citer les actions d'adaptation : reforestation (Grande Muraille Verte), protection des cotes et promotion d'une agriculture climato-intelligente.",
-        "Conclure sur la necessite d'un financement climatique equitable de la part des pays industrialises."
+        "1) Origine de l'injustice : le réchauffement résulte surtout de deux siècles d'industrialisation fondée sur les énergies fossiles dans les pays développés puis dans les grands pays émergents, alors que l'Afrique consomme beaucoup moins d'énergie fossile par habitant.",
+        "2) Trois impacts précis au Sénégal : a) Inondations urbaines lors des pluies extrêmes (Pikine, Keur Massar, Touba, Kaolack) ; b) Vagues de chaleur intenses et irrégularité des pluies menaçant l'agriculture dans le Nord et le Centre (Matam, Podor, Bassin arachidier) ; c) Élévation du niveau marin aggravant l'érosion côtière (Saint-Louis, Rufisque) et la salinisation des rizières en Casamance.",
+        "3) Revendications lors des COP : réduction rapide des émissions par les grands pollueurs, respect des financements climatiques promis aux pays du Sud, opérationnalisation du Fonds pertes et préjudices et transferts de technologies propres pour une transition énergétique juste."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Analyser la transition énergétique du Sénégal",
+      "enonce": "Montre comment le Sénégal valorise ses atouts naturels pour engager sa transition énergétique tout en répondant aux besoins croissants en électricité de sa population.",
+      "corrige_etapes": [
+        "1) Le défi énergétique : avec une population jeune et urbaine en forte croissance, le Sénégal doit produire plus d'électricité tout en réduisant sa facture pétrolière et ses émissions de CO2.",
+        "2) Les atouts naturels : plus de 3 000 heures d'ensoleillement par an (potentiel solaire exceptionnel) et des vents alizés réguliers le long de la Grande Côte (potentiel éolien).",
+        "3) Les réalisations concrètes : centrales solaires de Bokhol, Santhiou Mékhé, Malicounda, Kahone et Diass ; parc éolien de Taïba Ndiaye ; transports collectifs propres (TER et BRT électrique à Dakar).",
+        "4) Enjeu d'équilibre : concilier le développement des énergies renouvelables avec l'exploitation raisonnée du gaz naturel national comme énergie de transition pour favoriser l'industrialisation."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "Sujet type BFEM — Dissertation géographique",
+      "enonce": "Sujet : L'exploitation économique de la planète provoque aujourd'hui un dérèglement climatique majeur dont aucun pays n'est à l'abri. Après avoir expliqué les causes du réchauffement climatique, tu présenteras ses principales conséquences dans le monde et au Sénégal, puis les solutions mises en œuvre pour y faire face.",
+      "corrige_etapes": [
+        "Introduction : Constat de la hausse des températures (+1,1 °C) due à l'essor économique mondial. Problématique : quelles sont les causes et les manifestations du réchauffement climatique, et comment la communauté internationale et le Sénégal tentent-ils d'y répondre ? Annonce du plan en trois parties.",
+        "Partie I — Les causes anthropiques du réchauffement climatique : distinction effet de serre naturel (+15 °C) vs additionnel. Rôle majeur de la combustion des énergies fossiles (charbon, pétrole, gaz dans l'industrie, l'électricité et les transports -> CO2), de la déforestation (perte de puits de carbone) et de l'agriculture/élevage intensifs (CH4, N2O). Préciser que ce phénomène est distinct du trou d'ozone (CFC).",
+        "Partie II — Des conséquences graves dans le monde et au Sénégal : à l'échelle mondiale (fonte des glaces, montée des océans, canicules, cyclones, sécheresses) ; au Sénégal, malgré de faibles émissions (inondations à Dakar-banlieue/Touba/Kaolack, vagues de chaleur à Matam/Podor, avancée de la mer à Saint-Louis/Rufisque, salinisation des terres en Casamance).",
+        "Partie III — Gouvernance mondiale et solutions : rôle du GIEC et des COP, Accord de Paris (2015 : limiter à +1,5 °C / +2 °C) et Fonds pertes et préjudices. Combinaison de l'atténuation (transition énergétique : solaire de Bokhol/Mékhé, éolien de Taïba Ndiaye, TER/BRT, reboisement) et de l'adaptation (digues, drainage, agriculture résiliente).",
+        "Conclusion : Bilan (urgence d'une solidarité mondiale face à un défi planétaire). Ouverture : la vulnérabilité face au climat révèle aussi de profondes inégalités de développement entre les pays du Nord et ceux du Sud."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Sujet type BFEM — Commentaire de tableau statistique",
+      "enonce": "Document : Part approximative dans les émissions mondiales de CO2 et émissions moyennes par habitant (ordres de grandeur récents).\n- Chine : 31 % des émissions mondiales | 8,0 tonnes de CO2/hab./an\n- États-Unis : 14 % des émissions mondiales | 14,5 tonnes de CO2/hab./an\n- Union européenne : 7 % des émissions mondiales | 6,0 tonnes de CO2/hab./an\n- Inde : 7 % des émissions mondiales | 2,0 tonnes de CO2/hab./an\n- Ensemble de l'Afrique : 4 % des émissions mondiales | 1,0 tonne de CO2/hab./an\n- Sénégal : < 0,05 % des émissions mondiales | 0,7 tonne de CO2/hab./an\nQuestions : 1) Quel pays émet le plus de CO2 au total ? Quel pays émet le plus par habitant ? 2) Compare la situation de l'Afrique et du Sénégal à celle des États-Unis. 3) Explique pourquoi ce tableau illustre la notion de « responsabilité commune mais différenciée » lors des négociations de l'Accord de Paris.",
+      "corrige_etapes": [
+        "1) Lecture du tableau : la Chine est le premier émetteur mondial en volume total (31 % du total), mais les États-Unis ont les émissions par habitant les plus élevées (14,5 tonnes/hab./an, soit presque le double d'un Chinois et plus du double d'un Européen).",
+        "2) Comparaison Afrique/Sénégal vs États-Unis : l'ensemble du continent africain n'émet que 4 % du CO2 mondial (1 tonne/hab./an) et un Sénégalais émet en moyenne 0,7 tonne/an, soit environ vingt fois moins qu'un Américain (14,5 tonnes/an).",
+        "3) Responsabilité commune mais différenciée : tous les pays partagent la même atmosphère et doivent participer à la lutte climatique, mais les pays historiquement industrialisés et les très gros émetteurs doivent réduire leurs émissions en priorité et soutenir financièrement et technologiquement l'adaptation et la transition énergétique des pays peu émetteurs et vulnérables comme le Sénégal."
       ],
       "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "Quel gaz est le principal responsable de l'effet de serre additionnel d'origine humaine ?",
+      "question": "Quelle serait la température moyenne sur Terre sans l’effet de serre naturel ?",
       "options": [
-        "L'oxygene",
-        "Le dioxyde de carbone (CO2)",
-        "L'azote",
-        "L'helium"
+        "+35 °C",
+        "+15 °C",
+        "0 °C",
+        "-18 °C"
       ],
-      "correctIndex": 1,
-      "explanation": "Le dioxyde de carbone emmis par la combustion des energies fossiles est le principal gaz a effet de serre d'origine anthropique."
+      "correctIndex": 3,
+      "explanation": "L'effet de serre naturel réchauffe la surface de 33 °C, la faisant passer de -18 °C à +15 °C."
     },
     {
-      "question": "Quelle est la difference fondamentale entre attenuation et adaptation ?",
+      "question": "Quelle activité humaine est la première source mondiale d’émissions de dioxyde de carbone (CO2) ?",
       "options": [
-        "L'attenuation concerne l'agriculture et l'adaptation l'industrie.",
-        "L'attenuation reduit les emissions de GES tandis que l'adaptation gere les impacts du climat.",
-        "L'adaptation n'concerne que les pays developpes.",
-        "Il n'y a aucune difference."
+        "La pêche artisanale",
+        "La combustion des énergies fossiles (charbon, pétrole, gaz)",
+        "L’énergie éolienne",
+        "La plantation de forêts"
       ],
       "correctIndex": 1,
-      "explanation": "L'attenuation vise a prevenir le rechauffement en agissant sur les causes, l'adaptation vise a vivre avec les changements inevitables en renforcant la resilience."
+      "explanation": "La combustion du charbon, du pétrole et du gaz dans l'énergie, l'industrie et les transports domine les émissions de CO2."
     },
     {
-      "question": "Quel secteur economique est le plus vulnerable aux secheresses au Senegal ?",
+      "question": "Quel gaz à effet de serre est fortement émis par l’élevage intensif et certaines rizières ?",
       "options": [
-        "L'industrie aeronautique",
-        "L'agriculture pluviale et l'elevage pastoral",
-        "Les technologies de l'information",
-        "Le secteur bancaire"
+        "Le méthane (CH4)",
+        "L’ozone (O3)",
+        "L’argon",
+        "Le néon"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le méthane (CH4) est un puissant gaz à effet de serre issu notamment de l'élevage bovin et de la décomposition organique."
+    },
+    {
+      "question": "Dans quelle couche de l’atmosphère se situe la couche d’ozone qui protège la Terre des rayons UV ?",
+      "options": [
+        "La troposphère",
+        "La stratosphère",
+        "La lithosphère",
+        "L’hydrosphère"
       ],
       "correctIndex": 1,
-      "explanation": "L'agriculture pluviale depend entierement de la pluviometrie, ce qui la rend extremement vulnerable aux secheresses et aux ruptures de saison des pluies."
+      "explanation": "La couche d'ozone se trouve dans la stratosphère, entre 20 et 35 km d'altitude."
     },
     {
-      "question": "Quel accord international majeur fixe l'objectif de contenir le rechauffement global en dessous de 2 C ?",
+      "question": "Quels gaz industriels ont provoqué la dégradation de la couche d’ozone ?",
       "options": [
+        "Les CFC (chlorofluorocarbures) et les halons",
+        "La vapeur d’eau",
+        "Le diazote",
+        "Le dioxygène"
+      ],
+      "correctIndex": 0,
+      "explanation": "Utilisés dans les anciens réfrigérateurs et aérosols, les CFC détruisaient les molécules d'ozone stratosphérique."
+    },
+    {
+      "question": "Quel accord international de 1987 a permis de stopper l’aggravation du trou dans la couche d’ozone ?",
+      "options": [
+        "L’Accord de Paris",
+        "Le Protocole de Montréal",
         "Le Protocole de Kyoto",
-        "L'Accord de Paris (2015)",
-        "La Convention de Stockholm",
-        "Le Traite de Dakar"
+        "La Charte de Dakar"
       ],
       "correctIndex": 1,
-      "explanation": "L'Accord de Paris signe lors de la COP21 fixe l'objectif de limiter la hausse de la temperature mondiale bien en dessous de 2 C."
+      "explanation": "Le Protocole de Montréal (1987) a organisé l'interdiction mondiale des CFC."
     },
     {
-      "question": "Quel phenomene côtier menace directement la ville historique de Saint-Louis au Senegal ?",
+      "question": "Quel est l’objectif principal de l’Accord de Paris (COP 21, 2015) ?",
       "options": [
-        "La desertification",
-        "L'erosion cotiere et la montee des eaux",
-        "Le volcanisme actif",
-        "Les seismes sous-marins"
+        "Interdire toute agriculture en Afrique",
+        "Limiter le réchauffement mondial bien en dessous de +2 °C et si possible à +1,5 °C",
+        "Doubler la production de charbon",
+        "Créer de nouveaux fuseaux horaires"
       ],
       "correctIndex": 1,
-      "explanation": "Saint-Louis subit une forte erosion cotiere due a la montee du niveau de la mer et aux houles qui grignotent la langue de Barbarie."
+      "explanation": "L'Accord de Paris fixe le seuil de +2 °C (et idéalement +1,5 °C) pour éviter les conséquences climatiques catastrophiques."
+    },
+    {
+      "question": "Que signifie le sigle GIEC ?",
+      "options": [
+        "Groupe d’experts intergouvernemental sur l’évolution du climat",
+        "Groupement international des énergies carbonées",
+        "Gestion intégrée des eaux continentales",
+        "Grande initiative écologique côtière"
+      ],
+      "correctIndex": 0,
+      "explanation": "Créé en 1988 par l'ONU, le GIEC synthétise l'état des connaissances scientifiques sur le climat."
+    },
+    {
+      "question": "Quelle est la part approximative de l’ensemble de l’Afrique dans les émissions mondiales de CO2 ?",
+      "options": [
+        "Environ 3 à 4 %",
+        "Environ 25 %",
+        "Environ 50 %",
+        "Plus de 70 %"
+      ],
+      "correctIndex": 0,
+      "explanation": "L'Afrique contribue très peu aux émissions mondiales (3 à 4 %), mais figure parmi les continents les plus vulnérables."
+    },
+    {
+      "question": "Parmi ces mesures prises au Sénégal, laquelle relève de l’atténuation du réchauffement climatique ?",
+      "options": [
+        "La construction d’une digue contre les vagues à Saint-Louis",
+        "La mise en service du parc éolien de Taïba Ndiaye et des centrales solaires",
+        "Le pompage des eaux de pluie après une inondation",
+        "Le relogement de familles sinistrées"
+      ],
+      "correctIndex": 1,
+      "explanation": "Produire de l'électricité éolienne et solaire réduit directement les émissions de CO2 : c'est une mesure d'atténuation."
+    },
+    {
+      "question": "Quelle est la conséquence de la fonte des calottes polaires et du réchauffement des océans ?",
+      "options": [
+        "La baisse du niveau des mers",
+        "L’élévation du niveau des océans qui menace les littoraux",
+        "La disparition des saisons",
+        "L’arrêt de la rotation terrestre"
+      ],
+      "correctIndex": 1,
+      "explanation": "La fonte des glaces continentales et la dilatation thermique de l'eau font monter le niveau marin."
+    },
+    {
+      "question": "À quoi sert le Fonds « pertes et préjudices » décidé lors des COP récentes ?",
+      "options": [
+        "À financer de nouvelles mines de charbon",
+        "À aider financièrement les pays vulnérables du Sud face aux dommages climatiques déjà subis",
+        "À acheter des avions de ligne",
+        "À remplacer l’Accord de Paris"
+      ],
+      "correctIndex": 1,
+      "explanation": "Ce fonds traduit le principe de justice climatique en soutenant les pays les plus touchés par les catastrophes climatiques."
     }
   ],
   "fiche_memo": [
-    "Effet de serre naturel : phenomene vital maintenant la temperature de la Terre a 15 C.",
-    "Effet de serre additionnel : surcharge en GES liee aux activites humaines (industrie, transports, deforestation).",
-    "Vulnerabilite inegale : les pays du Sud emettent le moins mais souffrent le plus des impacts.",
-    "Impacts au Senegal : secheresses, inondations urbaines, erosion cotiere et salinisation des sols.",
-    "Attenuation : actions visant a reduire les emissions de gaz a effet de serre (energies renouvelables).",
-    "Adaptation : mesures pour proteger les populations et lesecosystemes face aux degats climatiques.",
-    "Governance mondiale : les COP et l'Accord de Paris organisent la cooperation internationale."
+    "L’effet de serre naturel (+15 °C) est vital ; l’effet de serre additionnel dû aux GES humains (CO2, CH4, N2O) cause le réchauffement climatique (> +1,1 °C).",
+    "Causes principales : combustion des énergies fossiles (charbon, pétrole, gaz), déforestation et agriculture/élevage intensifs.",
+    "Ne pas confondre avec la couche d’ozone (stratosphère), dégradée par les CFC et protégée avec succès par le Protocole de Montréal (1987).",
+    "Impacts mondiaux : fonte des glaciers et calottes polaires, montée des océans, canicules, sécheresses, cyclones et incendies.",
+    "Impacts au Sénégal : pluies irrégulières et inondations (Dakar-banlieue, Touba, Kaolack), vagues de chaleur (Matam, Podor), avancée de la mer (Saint-Louis, Rufisque) et salinisation en Casamance.",
+    "Injustice climatique : l’Afrique émet seulement 3 à 4 % du CO2 mondial mais subit très fortement le réchauffement.",
+    "Gouvernance mondiale : GIEC (1988), Sommet de Rio (1992), Kyoto (1997), Accord de Paris (COP 21, 2015 : < +2 °C / +1,5 °C) et Fonds pertes et préjudices.",
+    "Deux leviers complémentaires : atténuation (solaire de Bokhol/Mékhé, éolien de Taïba Ndiaye, TER/BRT, reboisement) et adaptation (digues, drainage, semences résistantes)."
   ],
   "lexique": [
     {
-      "terme": "Effet de serre",
-      "definition": "Processus par lequel les gaz de l'atmosphere retiennent une partie de la chaleur emmise par la surface terrestre."
+      "terme": "Effet de serre naturel",
+      "definition": "Phénomène naturel par lequel certains gaz atmosphériques retiennent une partie de la chaleur solaire, maintenant +15 °C sur Terre."
     },
     {
-      "terme": "Energies fossiles",
-      "definition": "Combustibles issus de la decomposition de matiere organique (charbon, petrole, gaz naturel), emetteurs massifs de CO2."
+      "terme": "Gaz à effet de serre (GES)",
+      "definition": "Gaz qui piègent la chaleur dans l'atmosphère : vapeur d'eau, dioxyde de carbone (CO2), méthane (CH4), protoxyde d'azote (N2O)."
     },
     {
-      "terme": "Vulnerabilite",
-      "definition": "Degre auquel un systeme est susceptible de subir les effets nefastes du changement climatique."
+      "terme": "Réchauffement climatique",
+      "definition": "Hausse durable de la température moyenne de la planète due à l'effet de serre additionnel provoqué par les activités humaines."
     },
     {
-      "terme": "Attenuation",
-      "definition": "Effort visant a reduire ou a prevenir les emissions de gaz a effet de serre pour limiter le rechauffement."
+      "terme": "Couche d’ozone",
+      "definition": "Zone de la stratosphère riche en ozone (O3) qui filtre les rayons ultraviolets nocifs du Soleil."
+    },
+    {
+      "terme": "Protocole de Montréal (1987)",
+      "definition": "Accord international ayant interdit les gaz CFC pour protéger et reconstituer la couche d'ozone."
+    },
+    {
+      "terme": "GIEC",
+      "definition": "Groupe d'experts intergouvernemental sur l'évolution du climat, organisme scientifique de l'ONU créé en 1988."
+    },
+    {
+      "terme": "COP (Conférence des Parties)",
+      "definition": "Sommet annuel réunissant les États signataires de la convention de l'ONU sur le climat pour négocier des engagements communs."
+    },
+    {
+      "terme": "Accord de Paris (2015)",
+      "definition": "Traité international adopté à la COP 21 visant à limiter le réchauffement bien en dessous de +2 °C, et si possible à +1,5 °C."
+    },
+    {
+      "terme": "Atténuation",
+      "definition": "Ensemble des actions visant à réduire les émissions de gaz à effet de serre et à augmenter les puits de carbone."
     },
     {
       "terme": "Adaptation",
-      "definition": "Processus d'ajustement au climat actuel ou attendu et a ses effets pour moderer les dommages."
+      "definition": "Ensemble des mesures permettant aux sociétés de s'ajuster et de se protéger face aux effets déjà présents ou prévus du changement climatique."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Mécanisme",
+      "front": "Quelle différence y a-t-il entre effet de serre naturel et additionnel ?",
+      "back": "L'effet de serre naturel maintient +15 °C et permet la vie ; l'effet de serre additionnel est dû à l'excès de GES humains et réchauffe anormalement la Terre."
     },
     {
-      "terme": "Erosion cotiere",
-      "definition": "Recul du trait de cote sous l'action combinee de la mer, des vagues et des activites humaines."
+      "tag": "Piège BFEM",
+      "front": "Comment distinguer trou d’ozone et réchauffement climatique ?",
+      "back": "Trou d'ozone = stratosphère, causé par les CFC (rayons UV), traité par le Protocole de Montréal (1987). Réchauffement = CO2/CH4, traité par l'Accord de Paris (2015)."
+    },
+    {
+      "tag": "Sénégal",
+      "front": "Quels sont trois impacts majeurs du changement climatique au Sénégal ?",
+      "back": "Inondations urbaines (Keur Massar, Pikine, Touba), vagues de chaleur au Nord (Matam, Podor), montée des eaux (Saint-Louis, Rufisque) et salinisation des rizières."
+    },
+    {
+      "tag": "Accord de Paris",
+      "front": "Quel objectif de température fixe l’Accord de Paris (COP 21, 2015) ?",
+      "back": "Maintenir le réchauffement mondial bien en dessous de +2 °C par rapport à l'ère préindustrielle, et poursuivre les efforts pour le limiter à +1,5 °C."
+    },
+    {
+      "tag": "Stratégies",
+      "front": "Quelle est la différence entre atténuation et adaptation ?",
+      "back": "Atténuation = réduire les émissions de GES (solaire, éolien, BRT). Adaptation = se protéger des effets du climat (digues, drainage, semences résistantes)."
+    },
+    {
+      "tag": "Transition",
+      "front": "Citez deux grands projets d’énergies propres ou de mobilité durable au Sénégal.",
+      "back": "Le parc éolien de Taïba Ndiaye, les centrales solaires (Bokhol, Santhiou Mékhé, Diass) et les transports propres de Dakar (TER et BRT électrique)."
     }
   ],
   "metadata_future": {
     "wolof_pret": false
-  },
-  "partie": "Programme officiel",
-  "resume_court": "Etude approfondie des causes economiques du rechauffement climatique, de la vulnerabilite particuliere du Senegal face aux impacts environnementaux, et des strategies d'attenuation et d'adaptation promues par la gouvernance mondiale."
+  }
 }

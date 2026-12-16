@@ -1,254 +1,445 @@
 {
   "id": "3eme-fr-05-oeuvre-integrale",
   "niveau": "3eme",
-  "serie": "Tronc commun (BFEM)",
+  "serie": "Collège — BFEM",
   "matiere": "francais",
   "numero_chapitre": 5,
   "titre_chapitre": "Lire une œuvre intégrale",
   "duree_heures": 4,
+  "partie": "Partie 2 : Lecture",
+  "resume_court": "Lire, comprendre et analyser une œuvre intégrale au programme de 3ème au Sénégal : genre, structure, personnages, thèmes majeurs d’Une si longue lettre, Sous l’orage, Vol de nuit, Le Vieux Nègre et la médaille et L’Enfant noir, pour réussir la rédaction et le TSQ du BFEM.",
   "objectifs_pedagogiques": [
-    "Analyser la structure, le genre et le contexte historique et social d'une oeuvre integrale.",
-    "Etudier l'evolution des personnages et les grands themes (condition feminine, tradition et modernite, engagement).",
-    "Mobiliser des exemples precis de l'oeuvre dans une dissertation au BFEM."
+    "Identifier le genre, la structure narrative, le narrateur et le contexte historique et culturel d’une œuvre intégrale.",
+    "Analyser le portrait, le rôle, les relations et l’évolution psychologique des personnages principaux.",
+    "Connaître les grands thèmes et repères essentiels des œuvres intégrales au programme de 3ème au Sénégal (Mariama Bâ, Seydou Badian, Antoine de Saint-Exupéry, Ferdinand Oyono, Camara Laye).",
+    "Construire une fiche de lecture personnelle efficace et mémorisable en vue du BFEM.",
+    "Mobiliser avec précision des exemples tirés d’une œuvre intégrale pour illustrer une rédaction ou répondre aux questions du BFEM."
   ],
   "prerequis": [
-    "Connaissance des genres litteraires (roman, theatre, poesie).",
-    "Maitrise des techniques de resume et d'analyse de texte.",
-    "Capacite a rediger un paragraphe argumente."
+    "Connaître les grands genres littéraires étudiés au collège (roman, récit autobiographique, conte, théâtre, poésie).",
+    "Savoir distinguer l’auteur, le narrateur et le personnage principal d’un récit.",
+    "Maîtriser les étapes du schéma narratif (situation initiale, élément perturbateur, péripéties, dénouement, situation finale)."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "À quel sous-genre romanesque appartient « Une si longue lettre » de Mariama Bâ ?",
+      "options": [
+        "Le roman policier",
+        "Le roman épistolaire",
+        "Le roman de science-fiction",
+        "La pièce de théâtre comique"
+      ],
+      "correctIndex": 1,
+      "explanation": "« Une si longue lettre » (1979) est un roman épistolaire : Ramatoulaye écrit une longue lettre-journal à son amie d’enfance Aïssatou pendant sa période de veuvage."
+    },
+    {
+      "question": "Dans « Sous l’orage » de Seydou Badian, quel conflit majeur oppose Kany et Samou au père Benfa ?",
+      "options": [
+        "Un conflit lié à la colonisation militaire",
+        "Le conflit entre tradition (mariage arrangé avec Famagan) et modernité (libre choix amoureux)",
+        "Une rivalité entre deux pilotes d’avion",
+        "Une dispute autour d’un héritage de terres"
+      ],
+      "correctIndex": 1,
+      "explanation": "Dans « Sous l’orage », le père Benfa veut marier sa fille Kany au riche marchand Famagan selon la coutume, alors que Kany aime Samou et revendique le droit de choisir son époux."
+    },
+    {
+      "question": "Dans un roman, quelle est la différence entre l’auteur et le narrateur ?",
+      "options": [
+        "Il n’y a aucune différence, c’est toujours la même personne.",
+        "L’auteur est l’écrivain réel ; le narrateur est la voix fictive qui raconte l’histoire dans le livre.",
+        "Le narrateur écrit la couverture et l’auteur lit le livre.",
+        "Le narrateur n’existe que dans les romans policiers."
+      ],
+      "correctIndex": 1,
+      "explanation": "L’auteur est une personne réelle (ex. : Mariama Bâ) ; le narrateur est une instance du texte créée par l’auteur pour raconter l’histoire (ex. : Ramatoulaye)."
+    }
   ],
   "sections": [
     {
-      "titre": "1. Situer l'oeuvre dans son genre et son contexte",
+      "titre": "1. Entrer dans une œuvre intégrale : genre, structure, contexte et paratexte",
       "explication_complete": [
-        "L'etude d'une oeuvre integrale necessite d'abord de la situer dans son epoque, son mouvement litteraire et son genre d'appartenance. Qu'il s'agisse du roman epistolaire avec 'Une si longue lettre' de Mariama Ba ou du theatre engage avec 'Le Lion et la Perle' de Wole Soyinka, le texte reflete des realites socioculturelles precises.",
-        "Le contexte de production eclaire les intentions de l'auteur. Situer l'oeuvre, c'est comprendre comment l'ecrivain reagit aux defis de sa societe, qu'il s'agisse de la colonisation, des independances ou des bouleversements lies a la confrontation entre tradition et modernite."
+        "Lire une œuvre intégrale en classe de 3ème ne consiste pas seulement à lire une histoire du début à la fin pour connaître la fin de l’intrigue : c’est apprendre à observer comment un livre est construit et ce que son auteur veut transmettre à ses lecteurs. Avant même de lire le premier chapitre, l’observation du paratexte (titre, nom de l’auteur, illustration de couverture, quatrième de couverture, préface, table des matières, date de publication) fournit des indices précieux sur le genre et l’atmosphère du livre.",
+        "L’identification précise du genre littéraire oriente immédiatement la lecture. Un roman épistolaire comme « Une si longue lettre » de Mariama Bâ privilégie la confidence intime et la réflexion personnelle à la première personne ; un récit autobiographique comme « L’Enfant noir » de Camara Laye mêle souvenirs d’enfance, nostalgie et hommage aux origines ; un roman satirique comme « Le Vieux Nègre et la médaille » de Ferdinand Oyono utilise l’humour et l’ironie pour dénoncer les injustices ; un roman d’action et de réflexion morale comme « Vol de nuit » d’Antoine de Saint-Exupéry met en scène le sens du devoir et le dépassement de soi.",
+        "Pour comprendre la construction du récit, l’élève de 3ème doit repérer trois éléments essentiels : le schéma narratif (situation initiale, élément perturbateur, péripéties, élément de résolution, situation finale), le statut du narrateur (narrateur-personnage qui dit « je » ou narrateur extérieur qui dit « il/elle ») et le point de vue adopté (focalisation interne quand on voit par les yeux d’un personnage, externe quand on observe de dehors, ou omnisciente quand le narrateur sait tout des pensées de chacun).",
+        "Enfin, aucune œuvre n’est écrite hors du temps : situer le livre dans son contexte historique, géographique et social est indispensable. Les œuvres africaines étudiées en 3ème au Sénégal s’éclairent à la lumière de la période coloniale (années 1950), des bouleversements liés à l’école moderne, ou des défis sociaux du Sénégal et de l’Afrique post-indépendance (place de la femme, dialogue entre générations, quête d’identité). Relier le texte à son contexte évite les contresens et enrichit considérablement les réponses au BFEM."
       ],
       "encadres": [
-        {
-          "type": "REGLE",
-          "titre": "L'ancrage generique et contextuel",
-          "contenu": "Toute analyse litteraire commence par l'identification precise du genre (roman, piece de theatre, recit autobiographique) et la mise en relation de la date de publication avec les evenements historiques marquants de l'epoque.",
-          "conclusion": "L'oeuvre n'est pas isolee ; elle dialogue avec son temps."
-        },
         {
           "type": "METHODE",
-          "titre": "Comment presenter une oeuvre en introduction",
-          "contenu": "Il faut mentionner le titre exact, le nom complet de l'auteur, la date de parution, le genre litteraire et resumer en une phrase l'enjeu principal du livre.",
-          "conclusion": "Cette presentation doit tenir en trois ou quatre lignes maximum dans une introduction de dissertation."
-        }
-      ],
-      "formules": [
-        "Oeuvre = Forme litteraire (Genre) + Contexte historique + Vision du monde de l'auteur"
-      ]
-    },
-    {
-      "titre": "2. Analyser personnages et conflits de valeurs",
-      "explication_complete": [
-        "Les personnages d'une oeuvre integrale ne sont pas de simples fictions ; ils incarnent des idees, des valeurs ou des contradictions sociales. L'etude de leur evolution permet de saisir la progression dramatique ou narrative de l'oeuvre.",
-        "Le conflit de valeurs est le moteur de l'intrigue. Dans les oeuvres inscrites au programme du BFEM, l'opposition entre les valeurs ancestrales (respect des traditions, solidarite communautaire, gerontocratie) et les apports de la modernite (emancipation feminine, scolarisation, individualism) constitue l'axe central des tensions."
-      ],
-      "encadres": [
-        {
-          "type": "EXEMPLE_RESOLU",
-          "titre": "L'evolution de Ramatoulaye dans 'Une si longue lettre'",
-          "contenu": "Au debut du roman, Ramatoulaye est une veuve accablee par le poids des traditions funeraires. A travers sa longue lettre adressee a Aissatou, elle se libere peu a peu de l'emprise des convenances sociales pour affirmer son autonomie financiere et sa dignite de femme moderne, tout en restant attachee aux valeurs de solidarite.",
-          "conclusion": "Le personnage passe du statut de victime passive a celui de femme engagee et lucide."
+          "titre": "Les 5 questions à se poser dès les premières pages d’un roman",
+          "contenu": "1. Quel est le genre de l’œuvre et sa date de publication ? 2. Qui raconte l’histoire (narrateur) et selon quel point de vue ? 3. Où et quand se déroule l’action (cadre spatio-temporel) ? 4. Quel événement déclenche l’intrigue (élément perturbateur) ? 5. Quels thèmes de société apparaissent déjà dans l’incipit ?"
         },
         {
           "type": "ATTENTION",
-          "titre": "Ne pas confondre auteur et narrateur",
-          "contenu": "Dans une oeuvre de fiction, meme ecrite a la premiere personne (je), le narrateur ou le personnage principal ne se confond pas totalement avec l'auteur biographique.",
-          "conclusion": "Il convient d'utiliser des expressions comme 'le narrateur', 'le personnage' ou 'l'instance narrative'."
+          "titre": "Ne jamais confondre l’auteur et le narrateur",
+          "contenu": "Sauf dans une autobiographie déclarée (où l’auteur, le narrateur et le personnage principal portent le même nom, comme dans « L’Enfant noir »), il faut toujours écrire « la narratrice Ramatoulaye raconte... » et non « Mariama Bâ raconte sa vie »."
         }
       ],
-      "formules": [
-        "Personnage + Conflit de valeurs = Sens de l'oeuvre"
-      ]
+      "formules": []
     },
     {
-      "titre": "3. Utiliser l'oeuvre le jour du BFEM",
+      "titre": "2. Étudier les personnages, leurs relations et leur évolution",
       "explication_complete": [
-        "L'epreuve de francais au BFEM, notamment la dissertation ou le texte argumentatif, exige des candidats qu'ils mobilisent des references precises tirees des oeuvres etudiees en classe. Une citation approximative ou un resume flou ne suffit pas.",
-        "Pour convaincre le correcteur, l'eleve doit citer l'oeuvre avec exactitude, situer l'extrait ou l'evenement evoque dans la structure globale du livre, et l'analyser pour repondre a la problematique posee par le sujet."
+        "Dans un roman, les personnages sont les moteurs de l’action et les porte-parole des idées ou des conflits de la société. Étudier un personnage en classe de 3ème implique d’analyser trois dimensions complémentaires : son portrait physique (apparence, gestes, tenue), son portrait moral et psychologique (caractère, valeurs, qualités, failles, sentiments) et son statut social (âge, métier, niveau d’instruction, place dans la famille ou la communauté).",
+        "Un personnage ne se comprend jamais isolément : il se définit par le réseau de relations qu’il entretient avec les autres figures du livre. L’outil du schéma actantiel (simplifié pour le collège) aide à clarifier ces liens : quel est le héros (sujet), quel est son objectif (objet de la quête), qui l’aide à réussir (adjuvants) et qui ou quoi lui fait obstacle (opposants) ? Par exemple, dans « Sous l’orage » de Seydou Badian, Kany et Samou sont soutenus par les jeunes instruits (Sibiri, Birama) et par la sagesse du vieux Djigui (adjuvants), tandis que le père Benfa et la coutume rigide incarnée par Famagan jouent le rôle d’opposants.",
+        "L’un des aspects les plus intéressants d’une œuvre intégrale est l’évolution des personnages entre le début et la fin du livre. Certains personnages connaissent une véritable prise de conscience ou une désillusion qui transforme leur regard sur le monde. C’est le cas de Meka dans « Le Vieux Nègre et la médaille » : au début, il croit sincèrement à la générosité et à l’amitié de l’administration coloniale ; à la fin, après l’humiliation de la cérémonie et la nuit passée en prison, il ouvre les yeux sur l’hypocrisie coloniale et retrouve sa lucidité.",
+        "De même, l’opposition entre deux personnages proches permet souvent à l’auteur de présenter deux choix de vie face à une même épreuve. Dans « Une si longue lettre », Ramatoulaye et Aïssatou subissent toutes deux la trahison de leur mari par la polygamie, mais réagissent différemment : Aïssatou choisit la rupture nette, le divorce et l’émancipation à l’étranger, tandis que Ramatoulaye choisit de rester digne dans sa maison pour ses enfants avant de reconstruire son autonomie morale. Comparer deux personnages est une excellente stratégie pour argumenter dans une rédaction de BFEM."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Les quatre axes d’analyse d’un personnage littéraire",
+          "contenu": "1. Identité et statut social (nom, âge, milieu, métier). 2. Portrait physique et moral (qualités, défauts, valeurs). 3. Relations aux autres (alliés/adjuvants et rivaux/opposants). 4. Évolution au fil du récit (épreuves traversées, prise de conscience, choix final)."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Comparer deux attitudes face à une même épreuve (Mariama Bâ)",
+          "contenu": "Face à la polygamie imposée par leurs époux (Modou Fall et Mawdo Bâ), Aïssatou incarne la révolte résolue et l’indépendance immédiate (elle divorce et part aux États-Unis), tandis que Ramatoulaye incarne la patience douloureuse, la fidélité aux valeurs morales et l’émancipation progressive par l’écriture et l’éducation de ses enfants."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "3. Panorama des œuvres intégrales au programme de 3ème au Sénégal",
+      "explication_complete": [
+        "Le programme officiel de français en classe de 3ème au Sénégal privilégie des œuvres majeures de la littérature africaine et francophone qui font écho aux grandes questions humaines, culturelles et sociales. « Une si longue lettre » (1979) de l’écrivaine sénégalaise Mariama Bâ est un roman épistolaire situé à Dakar : pendant son veuvage traditionnel (le « mirasse »), Ramatoulaye écrit à son amie Aïssatou et dresse le bilan de sa vie. L’œuvre aborde la condition féminine, la polygamie, le poids des castes et des coutumes, l’amitié fidèle, l’éducation des jeunes et l’espoir d’une société plus juste.",
+        "« Sous l’orage » (1957) du Malien Seydou Badian met en scène le conflit de générations entre tradition et modernité à travers l’histoire d’amour de Kany et Samou, contrariée par le père Benfa qui veut imposer le mariage avec le riche Famagan. Loin de caricaturer les anciens, Seydou Badian montre grâce au sage père Djigui que le dialogue et la conciliation restent possibles entre le respect des racines et l’ouverture au progrès. « L’Enfant noir » (1953) du Guinéen Camara Laye est un récit autobiographique émouvant qui retrace l’enfance et l’adolescence de l’auteur à Kouroussa puis à Conakry : il célèbre le travail sacré du père forgeron, l’amour maternel, les rites d’initiation (circoncision) et exprime le déchirement du départ vers l’école moderne et l’Europe.",
+        "« Le Vieux Nègre et la médaille » (1956) du Camerounais Ferdinand Oyono est un roman satirique qui suit Meka, un vieil homme naïf ayant tout donné aux colons (ses terres et ses deux fils morts à la guerre) et convié à recevoir une médaille le 14 juillet. Par un humour mordant, Oyono démonte les illusions de la « fraternité coloniale » : la médaille dérisoire et la brutalité policière qui suit la réception provoquent le réveil lucide de Meka et de tout son village.",
+        "Enfin, « Vol de nuit » (1931) du Français Antoine de Saint-Exupéry, inspiré par l’aventure de l’Aéropostale (qui reliait aussi Toulouse à Dakar et l’Amérique du Sud), raconte le combat héroïque du pilote Fabien pris dans un cyclone nocturne et la rigueur implacable de son chef Rivière. Ce roman invite l’élève de 3ème à réfléchir au sens du devoir, au courage face au danger, à la responsabilité du chef et à la grandeur de l’action humaine. Connaître avec précision au moins deux ou trois de ces œuvres assure un solide bagage culturel pour le BFEM."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Repères essentiels des 5 œuvres clés de 3ème au Sénégal",
+          "contenu": "1. Une si longue lettre (Mariama Bâ, 1979) : condition féminine, amitié, tradition/modernité à Dakar. 2. Sous l’orage (Seydou Badian, 1957) : conflit de générations, mariage forcé, dialogue. 3. L’Enfant noir (Camara Laye, 1953) : enfance africaine, rites, école et déracinement. 4. Le Vieux Nègre et la médaille (Ferdinand Oyono, 1956) : satire et désillusion coloniale. 5. Vol de nuit (Saint-Exupéry, 1931) : courage, devoir et dépassement de soi."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Orthographier exactement les titres, auteurs et noms de personnages",
+          "contenu": "Sur une copie du BFEM, on souligne toujours le titre d’une œuvre intégrale (à la main) ou on le met en italique (à l’ordinateur) : Une si longue lettre de Mariama Bâ, Sous l’orage de Seydou Badian, L’Enfant noir de Camara Laye. Vérifiez bien l’orthographe des noms propres (Ramatoulaye, Aïssatou, Kany, Famagan, Meka, Fabien, Rivière)."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "4. Exploiter une œuvre intégrale dans la rédaction et les questions du BFEM",
+      "explication_complete": [
+        "Au BFEM, la lecture des œuvres intégrales est directement rentabilisée dans les deux volets de l’examen : lors du Texte Suivi de Questions (lorsque l’extrait proposé est tiré d’un roman du programme ou traite d’un thème voisin) et surtout lors de l’épreuve de Rédaction (composition française de type argumentatif ou narratif). Un élève qui illustre ses arguments avec des exemples précis tirés des livres étudiés en classe démontre sa culture et obtient nettement plus de points qu’un élève qui reste dans des généralités vagues.",
+        "Pour réussir à mémoriser une œuvre sans tout oublier avant le mois de juillet, la meilleure technique consiste à rédiger une fiche de lecture structurée sur une seule feuille recto-verso dès la fin de l’étude en classe. Cette fiche doit comporter cinq rubriques claires : (1) Carte d’identité du livre (titre, auteur, nationalité, date, genre), (2) Résumé concis de l’intrigue en 6 à 8 lignes, (3) Liste commentée des 4 ou 5 personnages principaux, (4) Trois ou quatre grands thèmes illustrés chacun par une scène précise, et (5) Trois courtes citations ou répliques marquantes faciles à retenir.",
+        "Lorsqu’on insère un exemple littéraire dans un paragraphe argumentatif de rédaction au BFEM, il faut respecter la règle « Idée + Explication + Exemple précis + Lien avec le sujet ». Il ne suffit pas d’écrire : « Comme dans Sous l’orage, les parents doivent écouter leurs enfants. » Un exemple réussi nomme l’auteur, souligne le titre, rappelle brièvement l’épisode concerné et montre en quoi il prouve l’argument : « Dans Sous l’orage de Seydou Badian, l’intransigeance du père Benfa, qui veut imposer le mariage de sa fille Kany avec Famagan sans l’écouter, provoque une crise familiale profonde ; seule l’intervention apaisante du vieux Djigui permet de renouer le dialogue entre les générations. »",
+        "Enfin, veillez à ne jamais raconter toute l’histoire du roman dans votre rédaction : l’exemple littéraire doit rester bref (trois à quatre lignes au maximum) et strictement au service de l’idée que vous défendez. Cette discipline méthodique transforme la lecture d’œuvres intégrales en un véritable levier de réussite au BFEM."
       ],
       "encadres": [
         {
           "type": "METHODE",
-          "titre": "L'utilisation de la citation au BFEM",
-          "contenu": "La citation doit etre courte, entre guillemets, suivie de la reference entre parentheses (ex: Mariama Ba, Une si longue lettre). Elle doit etre immediatement expliquee et mise en lien avec l'argument en cours.",
-          "conclusion": "Une citation non expliquee n'apporte aucun point supplementaire."
+          "titre": "Insérer un exemple littéraire en 4 temps dans une rédaction BFEM",
+          "contenu": "1. Annoncer l’idée (argument). 2. Introduire l’exemple (« C’est ce qu’illustre... », « Ainsi, dans... ») avec le titre souligné et le nom de l’auteur. 3. Rappeler en 2 phrases une scène précise et les personnages concernés. 4. Conclure en reliant l’exemple à la question posée."
         },
         {
-          "type": "REGLE",
-          "titre": "La pertinence de l'exemple litteraire",
-          "contenu": "L'exemple tire de l'oeuvre integrale doit illustrer directement l'idee avancee dans le paragraphe. Il est interdit d'inventer des evenements qui ne figurent pas dans le texte.",
-          "conclusion": "La fidelite au texte garantit la validite de la demonstration."
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Paragraphe argumentatif modèle utilisant « Une si longue lettre »",
+          "contenu": "« L’amitié sincère constitue un soutien indispensable dans les moments d’épreuve. Ainsi, dans Une si longue lettre de Mariama Bâ, Ramatoulaye puise la force de surmonter la trahison de son mari puis son veuvage en se confiant longuement à son amie d’enfance Aïssatou ; celle-ci lui témoigne en retour une solidarité concrète en lui offrant une voiture pour faciliter son quotidien. Cet exemple montre combien une amitié fidèle aide à préserver sa dignité face aux difficultés de la vie. »"
         }
       ],
-      "formules": [
-        "Argument + Exemple precis + Interpretation = Paragraphe argumente reussi"
-      ]
+      "formules": []
     }
   ],
   "exercices": [
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Identification du contexte et du genre",
-      "enonce": "A partir de vos connaissances sur 'Une si longue lettre' de Mariama Ba, redigez un paragraphe introductif de cinq lignes situant l'oeuvre dans son genre et son contexte de publication.",
+      "titre": "Associer œuvres, auteurs, genres et thèmes du programme de 3ème",
+      "enonce": "Pour chacune des quatre œuvres suivantes, indiquez le nom exact de l’auteur, le genre littéraire précis et deux thèmes majeurs abordés dans le livre :\n1. Une si longue lettre\n2. Sous l’orage\n3. L’Enfant noir\n4. Le Vieux Nègre et la médaille",
       "corrige_etapes": [
-        "Identifier le genre de l'oeuvre : il s'agit d'un roman epistolaire.",
-        "Mentionner l'auteur et la date : Mariama Ba, publie en 1979.",
-        "Rappeler le contexte historique : le Senegal post-independance et les luttes pour l'emancipation des femmes.",
-        "Rediger le paragraphe en assemblant ces elements avec fluidite."
+        "1. Une si longue lettre — Auteure : Mariama Bâ (Sénégal). Genre : roman épistolaire. Thèmes : la condition féminine et la polygamie, l’amitié fidèle, le poids des traditions et l’émancipation par l’éducation.",
+        "2. Sous l’orage — Auteur : Seydou Badian (Mali). Genre : roman réaliste et social. Thèmes : le conflit de générations (tradition et modernité), le mariage forcé face au libre choix amoureux, le dialogue.",
+        "3. L’Enfant noir — Auteur : Camara Laye (Guinée). Genre : récit autobiographique. Thèmes : la nostalgie de l’enfance africaine et des rites traditionnels, le respect du travail artisanal et de la famille, le déracinement lié à l’école moderne.",
+        "4. Le Vieux Nègre et la médaille — Auteur : Ferdinand Oyono (Cameroun). Genre : roman satirique. Thèmes : la critique de l’hypocrisie coloniale, la naïveté suivie de la prise de conscience (désillusion), la dignité africaine."
       ],
       "necessite_schema": false
     },
     {
       "numero": 2,
-      "type": "Approfondissement",
-      "titre": "Analyse d'un conflit de valeurs",
-      "enonce": "Dans un developpement argumente d'une dizaine de lignes, expliquez comment le mariage force ou la polygamie represente un conflit majeur entre tradition et modernite dans la litterature africaine au programme de 3eme.",
+      "type": "Application",
+      "titre": "Distinguer narrateur et point de vue dans un extrait",
+      "enonce": "Lisez les deux courts débuts de récit suivants et indiquez pour chacun : le statut du narrateur (personnage ou extérieur) et le point de vue dominant (interne, externe ou omniscient).\nExtrait A : « Aïssatou, j’ai reçu ton mot. En guise de réponse, j’ouvre ce cahier, point d’appui dans mon désarroi. » (Mariama Bâ)\nExtrait B : « Rivière savait ce que pensait chacun de ses pilotes et connaissait déjà le danger qui guettait Fabien au-dessus de la cordillère, alors même que Fabien croyait le ciel dégagé. »",
       "corrige_etapes": [
-        "Poser l'idee principale : la confrontation entre les choix individuels et les decisions familiales imposees par la tradition.",
-        "Donner un exemple precis tire d'une oeuvre etudiee (ex: le refus d'Aissatou face a la co-epouse ou le choix de Modou Fall dans 'Une si longue lettre').",
-        "Analyser les consequences de ce conflit sur l'evolution des personnages.",
-        "Conclure sur la portee sociale de l'oeuvre."
+        "Extrait A : Narrateur-personnage (emploi de la 1re personne « j’ », « mon » : Ramatoulaye raconte sa propre histoire). Point de vue interne : le lecteur accède directement aux sentiments intimes de la narratrice (« mon désarroi »).",
+        "Extrait B : Narrateur extérieur à l’histoire (emploi de la 3e personne « Rivière », « Fabien »). Point de vue omniscient : le narrateur connaît simultanément les pensées secrètes de Rivière, les illusions de Fabien et le danger à venir que le pilote ignore encore."
       ],
       "necessite_schema": false
     },
     {
       "numero": 3,
-      "type": "Sujet_Examen",
-      "titre": "Mobilisation d'une oeuvre dans une dissertation du BFEM",
-      "enonce": "Sujet : 'La litterature est-elle une arme efficace pour denoncer les injustice sociales ?' En vous appuyant sur l'oeuvre integrale etudiee en classe, redigez un argument illustre par un exemple precis.",
+      "type": "Approfondissement",
+      "titre": "Analyser l’évolution d’un personnage principal",
+      "enonce": "En vous appuyant sur votre connaissance de « Le Vieux Nègre et la médaille » de Ferdinand Oyono, expliquez en deux courts paragraphes organisés comment évolue le personnage de Meka entre le début et la fin du roman (ses illusions initiales, l’événement déclencheur de sa désillusion, sa prise de conscience finale).",
       "corrige_etapes": [
-        "Formuler l'argument : Oui, la litterature permet de mettre en lumiere la condition des groupes vulnerables, notamment les femmes.",
-        "Mobiliser l'oeuvre : 'Une si longue lettre' de Mariama Ba denonce le poids des traditions et l'abandon des epouses.",
-        "Fournir un exemple precis : L'epreuve du deuil et la solitude de Ramatoulaye face aux exigences des belle-familles.",
-        "Lier l'exemple au sujet pour montrer le role de denonciation de l'ecrivain."
+        "Paragraphe 1 (Les illusions initiales) : Au début du roman, Meka apparaît comme un vieil homme sincère, pieux et naïf, fier d’être considéré comme un « ami des Blancs ». Il a donné ses meilleures terres à la mission et perdu ses deux fils à la guerre, persuadé que la médaille du 14 juillet va consacrer son égalité et sa fraternité avec les autorités coloniales.",
+        "Paragraphe 2 (La désillusion et la prise de conscience) : Lors de la cérémonie officielle, Meka est humilié (attente sous un soleil de plomb, médaille sans valeur, ivresse encouragée), puis brutalement arrêté et battu par la police coloniale la nuit même. Cette épreuve ouvre définitivement les yeux de Meka : il rejette les faux honneurs, comprend l’hypocrisie du système colonial et retrouve sa lucidité auprès des siens."
       ],
       "necessite_schema": false
     },
     {
       "numero": 4,
-      "type": "Application",
-      "titre": "Utilisation correcte d'une citation",
-      "enonce": "Integrez la citation suivante dans un court paragraphe argumentatif : 'Le compte n'y est pas, epouse de mon frere.' (Une si longue lettre). Expliquez sa signification dans le roman.",
+      "type": "Approfondissement",
+      "titre": "Construire le schéma actantiel simplifié de « Sous l’orage »",
+      "enonce": "À partir du roman « Sous l’orage » de Seydou Badian, identifiez précisément : 1. Le sujet (les héros) ; 2. L’objet de leur quête ; 3. Les principaux opposants (personnages et valeurs) ; 4. Les principaux adjuvants (personnages qui les aident) ; 5. La leçon finale qui se dégage du dénouement.",
       "corrige_etapes": [
-        "Introduire l'argument sur le poids de la belle-famille apres le deces du mari.",
-        "Inserer la citation entre guillemets avec la reference.",
-        "Expliquer que cette phrase illustre la venalite et le desinteret de la belle-famille pour le chagrin de la veuve, reduite a un simple objet d'heritage.",
-        "Conclure sur la violence du choc culturel et moral."
+        "1. Sujet (héros) : Kany et Samou, deux jeunes gens instruits qui s’aiment.",
+        "2. Objet de la quête : Obtenir l’accord de la famille de Kany pour se marier librement par amour.",
+        "3. Opposants : Le père Benfa (attaché à son autorité absolue et à la coutume), le riche marchand Famagan (prétendant imposé), et certains anciens refusant toute évolution.",
+        "4. Adjuvants : Les jeunes amis et frères (Birama, Sibiri), Maman Téné (la mère de Kany, discrètement favorable au bonheur de sa fille) et surtout le vieux sage Djigui, respecté de tous.",
+        "5. Leçon finale : Le roman ne détruit pas la tradition ; il montre que le respect mutuel et le dialogue entre anciens et jeunes permettent de concilier les racines africaines et la liberté individuelle."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "Type BFEM (Rédaction) : Rédiger un paragraphe argumentatif illustré",
+      "enonce": "Sujet de rédaction de type BFEM : « Pensez-vous que la tradition soit toujours un obstacle au progrès et à l’épanouissement des jeunes ? »\nRédigez UN paragraphe argumentatif complet (8 à 10 lignes) défendant une position nuancée (la tradition peut être un frein lorsqu’elle est rigide, mais elle devient une richesse lorsqu’elle s’ouvre au dialogue) en vous appuyant sur un exemple précis tiré d’une œuvre intégrale au programme de 3ème.",
+      "corrige_etapes": [
+        "Étape 1 — Formulation claire de l’argument : La tradition ne s’oppose pas nécessairement au bonheur des jeunes, à condition qu’elle sache dialoguer avec son époque.",
+        "Étape 2 — Explication : Si certaines coutumes appliquées avec rigidité empêchent l’épanouissement individuel, les valeurs ancestrales de solidarité, de respect et de sagesse restent des repères précieux.",
+        "Étape 3 — Exemple littéraire précis : Dans Sous l’orage de Seydou Badian, l’entêtement du père Benfa qui veut imposer Famagan à sa fille Kany illustre les dérives d’une tradition fermée ; mais c’est précisément un ancien, le père Djigui, qui plaide pour la compréhension et permet de réconcilier les générations.",
+        "Étape 4 — Phrase de conclusion du paragraphe : Ainsi, loin d’être condamnée à disparaître, la tradition devient une force lorsqu’elle s’adapte avec sagesse aux aspirations légitimes de la jeunesse."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Type BFEM (TSQ) : Analyser le rôle du titre et des valeurs dans « Vol de nuit »",
+      "enonce": "En vous appuyant sur votre lecture de « Vol de nuit » d’Antoine de Saint-Exupéry, répondez de manière rédigée aux trois questions suivantes :\n1. Pourquoi le titre « Vol de nuit » revêt-il à la fois un sens propre et une portée symbolique ?\n2. Quel trait de caractère oppose et rapproche à la fois le pilote Fabien et le directeur Rivière ?\n3. Quelle valeur morale essentielle ce roman transmet-il à un collégien de 3ème préparant son examen ?",
+      "corrige_etapes": [
+        "1. Au sens propre, « Vol de nuit » désigne les liaisons postales aériennes effectuées dans l’obscurité pour gagner du temps sur les autres moyens de transport. Au sens symbolique, la nuit représente l’inconnu, le danger et l’épreuve que l’être humain affronte par son courage et sa lucidité.",
+        "2. Rivière semble dur et impitoyable dans sa discipline, tandis que Fabien paraît plus sensible et attaché à son épouse ; pourtant, tous deux partagent la même passion exigeante du métier, le sens du devoir et la volonté de se dépasser pour une œuvre collective qui les dépasse.",
+        "3. Pour un élève de 3ème, le roman transmet le goût de l’effort persévérant, le sens de la responsabilité et l’idée que la réussite véritable exige de la rigueur et du courage face aux difficultés."
       ],
       "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "Quel est le genre litteraire du livre 'Une si longue lettre' de Mariama Ba ?",
+      "question": "Qu’appelle-t-on le « paratexte » d’une œuvre intégrale ?",
       "options": [
-        "Une piece de theatre",
-        "Un roman epistolaire",
-        "Un recit de poesie lyrique",
-        "Un recueil de nouvelles fantastiques"
+        "Le dernier chapitre du roman uniquement",
+        "L’ensemble des éléments qui entourent le texte (titre, couverture, nom de l’auteur, préface, quatrième de couverture)",
+        "Les dialogues entre les personnages",
+        "Les figures de style employées par l’auteur"
       ],
       "correctIndex": 1,
-      "explanation": "Une si longue lettre se presente sous la forme d'une longue lettre adressee par Ramatoulaye a son amie d'enfance Aissatou."
+      "explanation": "Le paratexte regroupe tous les indices extérieurs au récit lui-même qui guident la découverte du livre avant la lecture."
     },
     {
-      "question": "Quelle est l'annee de publication de 'Une si longue lettre' ?",
+      "question": "Qui est la destinataire de la longue lettre écrite par Ramatoulaye dans le roman de Mariama Bâ ?",
       "options": [
-        "1960",
-        "1979",
-        "1985",
-        "1990"
+        "Kany",
+        "Aïssatou",
+        "Binetou",
+        "Maman Téné"
       ],
       "correctIndex": 1,
-      "explanation": "Le roman a ete publie en 1979 aux Nouvelles Editions Africaines (NEA)."
+      "explanation": "Ramatoulaye adresse sa longue lettre-journal à son amie d’enfance Aïssatou, partie vivre aux États-Unis."
     },
     {
-      "question": "Quel theme majeur traverse l'oeuvre 'Une si longue lettre' ?",
+      "question": "Qui est l’auteur du récit autobiographique « L’Enfant noir » (1953) ?",
       "options": [
-        "La conquete spatiale",
-        "La condition feminine et l'emancipation",
-        "Les guerres napoleoniennes",
-        "L'industrialisation en Europe"
+        "Ferdinand Oyono",
+        "Seydou Badian",
+        "Camara Laye",
+        "Léopold Sédar Senghor"
       ],
-      "correctIndex": 1,
-      "explanation": "Le roman aborde frontalement la condition de la femme africaine, la question de la polygamie et le droit a l'education."
+      "correctIndex": 2,
+      "explanation": "« L’Enfant noir » a été écrit par l’écrivain guinéen Camara Laye, qui y évoque son enfance à Kouroussa."
     },
     {
-      "question": "Comment appelle-t-on l'instance qui raconte l'histoire en utilisant le pronom 'je' dans un roman ?",
+      "question": "Dans « Le Vieux Nègre et la médaille » de Ferdinand Oyono, quel registre littéraire domine pour critiquer la colonisation ?",
       "options": [
-        "L'auteur biographique",
-        "Le narrateur",
-        "Le metteur en scene",
-        "Le dramaturge"
+        "Le registre merveilleux",
+        "Le registre satirique et ironique",
+        "Le registre fantastique",
+        "Le registre épique uniquement"
       ],
       "correctIndex": 1,
-      "explanation": "Le narrateur est l'entite fictive qui prend en charge le recit, meme s'il utilise le 'je'."
+      "explanation": "Ferdinand Oyono utilise l’ironie, la caricature et l’humour amer (satire) pour dénoncer l’hypocrisie du système colonial."
     },
     {
-      "question": "Pourquoi est-il indispensable de citer une oeuvre integrale lors d'une dissertation au BFEM ?",
+      "question": "Dans « Sous l’orage » de Seydou Badian, quel personnage âgé joue le rôle de médiateur sage entre les anciens et les jeunes ?",
       "options": [
-        "Pour faire de grandes phrases sans rapport avec le sujet",
-        "Pour prouver sa lecture et appuyer son argumentation par des faits precis",
-        "Pour atteindre le nombre de lignes demande sans reflechir",
-        "Pour impressionner le correcteur avec des mots compliques"
+        "Famagan",
+        "Le père Djigui",
+        "Meka",
+        "Modou Fall"
       ],
       "correctIndex": 1,
-      "explanation": "Les exemples tires de l'oeuvre integrale garantissent la solidite et la pertinence de la demonstration argumentative."
+      "explanation": "Le vieux père Djigui incarne la sagesse ouverte : il écoute Kany et aide le père Benfa à accepter le dialogue avec la jeune génération."
     },
     {
-      "question": "Quel personnage incarne la rupture avec la tradition en quittant son mari polygame dans 'Une si longue lettre' ?",
+      "question": "Dans « Vol de nuit » d’Antoine de Saint-Exupéry, quel est le rôle du personnage de Rivière ?",
       "options": [
-        "Ramatoulaye",
-        "Aissatou",
-        "Daba",
-        "Farmata"
+        "Un mécanicien débutant",
+        "Le directeur exigeant du réseau aérien, garant de la discipline et de la mission",
+        "Un voyageur clandestin",
+        "Un journaliste critique"
       ],
       "correctIndex": 1,
-      "explanation": "Aissatou choisit la dignite et refuse l'affront de la co-epouse en quittant Mawdo Bâ avec ses enfants."
+      "explanation": "Rivière dirige le réseau de l’Aéropostale avec une rigueur sévère mais animée par un haut idéal du devoir."
+    },
+    {
+      "question": "Comment appelle-t-on le point de vue dans lequel le narrateur sait tout des pensées passées, présentes et futures de tous les personnages ?",
+      "options": [
+        "Point de vue externe",
+        "Point de vue interne",
+        "Point de vue omniscient",
+        "Point de vue épistolaire"
+      ],
+      "correctIndex": 2,
+      "explanation": "Le point de vue omniscient (focalisation zéro) donne au narrateur un savoir total sur les personnages et les événements."
+    },
+    {
+      "question": "Dans un schéma actantiel, comment nomme-t-on les personnages ou éléments qui aident le héros dans sa quête ?",
+      "options": [
+        "Les opposants",
+        "Les adjuvants",
+        "Les narrataires",
+        "Les péripéties"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les adjuvants soutiennent le sujet (héros) pour atteindre son objectif, tandis que les opposants lui font obstacle."
+    },
+    {
+      "question": "Quelle est la règle de présentation du titre d’une œuvre intégrale sur une copie manuscrite du BFEM ?",
+      "options": [
+        "On l’écrit entièrement en majuscules sans ponctuation.",
+        "On le souligne proprement à la règle.",
+        "On l’écrit entre parenthèses uniquement.",
+        "On n’a pas besoin de mentionner le nom de l’auteur."
+      ],
+      "correctIndex": 1,
+      "explanation": "À la main, le titre d’un livre (œuvre intégrale) se souligne toujours (à l’imprimé, il se met en italique), accompagné du nom de son auteur."
+    },
+    {
+      "question": "Quel métier exerce le père du narrateur dans « L’Enfant noir » de Camara Laye ?",
+      "options": [
+        "Pêcheur",
+        "Forgeron et orfèvre",
+        "Pilote d’avion",
+        "Commerçant de tissus"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le père de Camara Laye est un forgeron-orfèvre respecté dont le travail de l’or est décrit comme un véritable rituel sacré."
+    },
+    {
+      "question": "Quelle erreur faut-il absolument éviter lorsqu’on utilise un exemple tiré d’une œuvre intégrale dans une rédaction au BFEM ?",
+      "options": [
+        "Citer le nom de l’auteur",
+        "Raconter toute l’histoire du roman au lieu de cibler une scène précise qui prouve l’argument",
+        "Souligner le titre du roman",
+        "Nommer les personnages concernés"
+      ],
+      "correctIndex": 1,
+      "explanation": "Un bon exemple littéraire est bref (3 à 4 lignes), précis et directement relié à l’argument du paragraphe : il ne doit jamais devenir un long résumé."
+    },
+    {
+      "question": "Dans « Une si longue lettre », que représente l’écriture de la lettre pour Ramatoulaye ?",
+      "options": [
+        "Un simple passe-temps sans importance",
+        "Une thérapie morale, un bilan lucide de sa vie et un acte de libération de la parole féminine",
+        "Une demande officielle adressée au tribunal",
+        "Un récit purement imaginaire sans lien avec sa vie"
+      ],
+      "correctIndex": 1,
+      "explanation": "L’écriture du cahier-lettre permet à Ramatoulaye de surmonter son chagrin, d’analyser la société sénégalaise avec lucidité et de transmettre un message d’espoir et de dignité."
     }
   ],
   "fiche_memo": [
-    "Situer toujours l'oeuvre par son titre, son auteur, sa date et son genre des l'introduction.",
-    "Distinguer l'auteur reel du narrateur fictif dans l'analyse litteraire.",
-    "Identifier le conflit central (tradition / modernite, condition feminine) des l'amorce de l'etude.",
-    "Utiliser des citations courtes, exactes et systematiquement expliquees dans les dissertations.",
-    "Maitriser la structure globale de l'oeuvre etudiee pour l'illustrer au BFEM.",
-    "Eviter les resumes de recit purs et privilgier l'analyse argumentative."
+    "Toujours observer le paratexte (titre, auteur, date, genre, couverture) avant d’entrer dans l’étude d’une œuvre intégrale.",
+    "Ne jamais confondre l’auteur (écrivain réel) et le narrateur (voix qui raconte le récit) ; repérer le point de vue (interne, externe ou omniscient).",
+    "Étudier un personnage selon 4 axes : identité sociale, portrait physique/moral, relations (adjuvants/opposants) et évolution du début à la fin.",
+    "Une si longue lettre (Mariama Bâ, 1979) : roman épistolaire à Dakar ; condition féminine, polygamie, amitié Ramatoulaye/Aïssatou, tradition et modernité.",
+    "Sous l’orage (Seydou Badian, 1957) : conflit de générations (Kany et Samou face au père Benfa et Famagan) ; rôle conciliateur du vieux Djigui.",
+    "L’Enfant noir (Camara Laye, 1953) : autobiographie ; hommage au père forgeron, à la mère et aux rites africains ; déchirement du départ pour l’école.",
+    "Le Vieux Nègre et la médaille (Ferdinand Oyono, 1956) : satire coloniale ; de la naïveté à la désillusion lucide de Meka. Vol de nuit (Saint-Exupéry, 1931) : courage, devoir et dépassement de soi (Fabien et Rivière).",
+    "En rédaction BFEM : toujours souligner le titre du livre à la main, nommer l’auteur, cibler une scène précise en 3-4 lignes sans résumer tout le roman."
   ],
   "lexique": [
     {
-      "terme": "Oeuvre integrale",
-      "definition": "Texte litteraire complet etudie dans son integralite et non sous forme d'extrait isole."
+      "terme": "Œuvre intégrale",
+      "definition": "Livre étudié dans sa totalité (du début à la fin) et non par simples extraits isolés."
     },
     {
-      "terme": "Roman epistolaire",
-      "definition": "Recit fictif redige sous forme de lettres echangees ou envoyees par un ou plusieurs personnages."
+      "terme": "Paratexte",
+      "definition": "Ensemble des éléments entourant le texte d’un livre (titre, couverture, préface, nom d’auteur, quatrième de couverture)."
     },
     {
-      "terme": "Conflit de valeurs",
-      "definition": "Opposition entre differentes conceptions morales, culturelles ou sociales au sein d'une intrigue."
+      "terme": "Roman épistolaire",
+      "definition": "Roman composé d’une ou de plusieurs lettres échangées par des personnages (ex. : Une si longue lettre)."
     },
     {
-      "terme": "Emancipation",
-      "definition": "Affranchissement d'une tutelle, d'une autorite ou de contraintes sociales restrictives."
+      "terme": "Autobiographie",
+      "definition": "Récit rétrospectif en prose dans lequel l’auteur raconte sa propre vie (auteur = narrateur = personnage principal)."
     },
     {
-      "terme": "Polygamie",
-      "definition": "Regime matrimonial autorisant un homme a epouser plusieurs femmes simultanement."
+      "terme": "Satire",
+      "definition": "Procédé littéraire qui utilise l’humour, la moquerie ou l’ironie pour dénoncer les défauts d’une société ou d’un système."
     },
     {
-      "terme": "Portee litteraire",
-      "definition": "Valeur esthetique, morale et sociale durable d'une oeuvre a travers les generations."
+      "terme": "Incipit",
+      "definition": "Premières lignes ou premières pages d’un roman, qui posent le cadre, les personnages et l’atmosphère du récit."
+    },
+    {
+      "terme": "Point de vue (focalisation)",
+      "definition": "Angle sous lequel le narrateur perçoit et raconte l’histoire (interne, externe ou omniscient)."
+    },
+    {
+      "terme": "Adjuvant",
+      "definition": "Personnage ou élément qui aide le héros à accomplir sa quête dans le récit."
+    },
+    {
+      "terme": "Opposant",
+      "definition": "Personnage, valeur ou obstacle qui freine ou empêche le héros d’atteindre son objectif."
+    },
+    {
+      "terme": "Fiche de lecture",
+      "definition": "Synthèse structurée d’une œuvre intégrale (carte d’identité, résumé, personnages, thèmes, citations) destinée aux révisions."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Mariama Bâ",
+      "front": "Quel est le genre et quels sont les thèmes clés d’« Une si longue lettre » ?",
+      "back": "Roman épistolaire (1979) situé à Dakar : Ramatoulaye écrit à son amie Aïssatou pendant son veuvage. Thèmes : condition féminine, polygamie, amitié fidèle, poids des traditions et éducation."
+    },
+    {
+      "tag": "Seydou Badian",
+      "front": "Quel message final transmet « Sous l’orage » face au conflit tradition / modernité ?",
+      "back": "À travers Kany, Samou, le père Benfa et la médiation du sage père Djigui, le roman prône le dialogue entre les générations plutôt que la rupture brutale."
+    },
+    {
+      "tag": "Ferdinand Oyono",
+      "front": "Quelle évolution majeure vit Meka dans « Le Vieux Nègre et la médaille » ?",
+      "back": "D’abord naïf et fier d’être « l’ami des Blancs », Meka subit l’humiliation lors de la cérémonie du 14 juillet puis la prison, ce qui provoque sa prise de conscience lucide face à l’hypocrisie coloniale."
+    },
+    {
+      "tag": "Camara Laye",
+      "front": "Qu’est-ce qui caractérise « L’Enfant noir » (1953) ?",
+      "back": "Un récit autobiographique nostalgique célébrant l’enfance en Guinée, le père forgeron, l’amour maternel et les rites traditionnels, tout en évoquant le déchirement du départ vers l’école moderne."
+    },
+    {
+      "tag": "Saint-Exupéry",
+      "front": "Quels thèmes majeurs illustre « Vol de nuit » à travers Fabien et Rivière ?",
+      "back": "Le courage face au danger (le cyclone nocturne), le sens du devoir, la discipline exigeante du chef et le dépassement de soi au service d’une mission collective."
+    },
+    {
+      "tag": "Méthode BFEM",
+      "front": "Comment bien utiliser une œuvre intégrale dans une rédaction du BFEM ?",
+      "back": "Citer l’auteur, souligner le titre, évoquer en 3-4 lignes une scène précise avec le nom des personnages (sans résumer tout le livre) et montrer clairement comment cet exemple prouve l’argument."
     }
   ],
   "metadata_future": {
     "wolof_pret": false
-  },
-  "partie": "Partie 2 : Lecture",
-  "resume_court": "Ce chapitre aborde l'etude methodologique d'une oeuvre integrale en classe de troisieme, en mettant l'accent sur le contexte, l'analyse des personnages, les conflits de valeurs et l'exploitation des references litteraires pour l'epreuve du BFEM."
+  }
 }

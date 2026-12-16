@@ -1,256 +1,443 @@
 {
   "id": "3eme-geo-02-potentiel-equilibres",
   "niveau": "3eme",
-  "serie": "Tronc Commun",
+  "serie": "Collège — BFEM",
   "matiere": "geographie",
   "numero_chapitre": 2,
   "titre_chapitre": "Potentiel et équilibres",
   "duree_heures": 4.5,
+  "partie": "Partie 1 : La Terre, une planète du système solaire",
+  "resume_court": "La Terre dispose d'un riche potentiel naturel (ressources renouvelables, non renouvelables et inépuisables) inégalement réparti entre les continents. Ce potentiel fonctionne grâce à des équilibres écologiques dynamiques (écosystèmes, chaînes trophiques, cycles de l'eau et du carbone) que les activités humaines fragilisent aujourd'hui, imposant une gestion durable au Sénégal comme dans le monde.",
   "objectifs_pedagogiques": [
-    "Classer les ressources de la planète en distinguant renouvelables, non renouvelables et inépuisables",
-    "Comprendre le fonctionnement des grands équilibres naturels tels que les cycles biogéochimiques et les chaînes trophiques",
-    "Analyser l'impact des activités anthropiques sur la rupture des équilibres dynamiques de la biosphère",
-    "Appréhender les enjeux géographiques liés à la gestion durable des ressources au Sénégal et dans le monde"
+    "Classer les ressources naturelles de la planète en ressources renouvelables, non renouvelables et inépuisables.",
+    "Expliquer le fonctionnement des écosystèmes, des chaînes alimentaires et des grands cycles naturels (eau et carbone).",
+    "Identifier les grands milieux naturels du Sénégal et leurs équilibres fragiles (Sahel, savane, forêt, littoral).",
+    "Analyser comment les activités humaines rompent les équilibres naturels et définir les principes du développement durable.",
+    "Exploiter un document statistique ou rédiger une dissertation géographique sur la gestion des ressources au BFEM."
   ],
   "prerequis": [
-    "Notions de milieu naturel et de biosphère acquises en classe de sixième et cinquième",
-    "Connaissance de base des grands climats et des zones bioclimatiques mondiales",
-    "Premières notions sur l'eau et les sols abordées en sciences de la vie et de la terre"
+    "Connaître les grandes enveloppes de la Terre (atmosphère, hydrosphère, lithosphère, biosphère).",
+    "Distinguer les grands domaines climatiques et végétaux du Sénégal et du monde.",
+    "Maîtriser les notions élémentaires d'écosystème et de photosynthèse vues en SVT."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Parmi ces ressources, laquelle est une ressource naturelle non renouvelable ?",
+      "options": [
+        "Le vent",
+        "Le pétrole",
+        "Le rayonnement solaire",
+        "Le poisson"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le pétrole s'est formé sur des millions d'années ; son stock est limité et ne se reconstitue pas à l'échelle humaine."
+    },
+    {
+      "question": "De quoi est constitué un écosystème ?",
+      "options": [
+        "Uniquement des animaux sauvages",
+        "D'un milieu physique (biotope) et de l'ensemble des êtres vivants qui y interagissent (biocénose)",
+        "Uniquement des forêts tropicales",
+        "Des villes et des zones industrielles"
+      ],
+      "correctIndex": 1,
+      "explanation": "Un écosystème associe toujours un milieu de vie (biotope : sol, eau, climat) et une communauté vivante (biocénose : faune, flore, micro-organismes)."
+    },
+    {
+      "question": "Quels sont les trois piliers du développement durable ?",
+      "options": [
+        "Agriculture, pêche et élevage",
+        "Économique, social et environnemental",
+        "Industrie, transport et commerce",
+        "Nord, Sud et pays émergents"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le développement durable concilie efficacité économique, équité sociale et préservation de l'environnement."
+    }
   ],
   "sections": [
     {
-      "titre": "1. Un potentiel immense mais inégalement réparti",
+      "titre": "1. La diversité du potentiel naturel de la Terre",
       "explication_complete": [
-        "La surface de la Terre offre à l'humanité un ensemble de ressources naturelles indispensable à sa survie et à son développement socio-économique. Ces ressources englobent l'eau, les sols arables, les minerais, les sources d'énergie et la biodiversité. Toutefois, ce potentiel n'est pas réparti de manière homogène à la surface du globe, ce qui génère des disparités majeures entre les États et les régions.",
-        "On distingue traditionnellement trois grandes catégories de ressources selon leur capacité de régénération. Les ressources renouvelables disposent d'un cycle de renouvellement rapide à l'échelle humaine, à l'instar de la biomasse forestière ou des ressources halieutiques. Les ressources non renouvelables, telles que les combustibles fossiles (pétrole, gaz, charbon) et les minerais métalliques, se sont constituées sur des millions d'années et leur stock est par conséquent fini. Enfin, les ressources inépuisables, comme l'énergie solaire ou éolienne, sont disponibles en quantité illimitée face aux besoins humains.",
-        "À l'échelle mondiale, l'accès et le contrôle de ces ressources sont au cœur des rapports de force géopolitiques. Les pays industrialisés et émergents exercent une pression considérable sur les gisements situés souvent dans les pays en développement. Au Sénégal, la découverte récente d'hydrocarbures off-shore au large de Saint-Louis et de Cayar illustre parfaitement cette confrontation entre valorisation des richesses nationales et impératifs de préservation environnementale."
+        "La planète Terre offre aux sociétés humaines un immense potentiel de ressources naturelles, c'est-à-dire d'éléments issus de la nature que l'homme exploite pour satisfaire ses besoins vitaux et développer son économie : eau douce, sols arables, forêts, faune, ressources halieutiques, minerais et sources d'énergie. Toutefois, ces richesses sont très inégalement réparties à la surface du globe : certains pays possèdent de vastes réserves d'hydrocarbures (Moyen-Orient, Russie, Nigeria), d'autres concentrent les grandes forêts tropicales (Brésil, République démocratique du Congo) ou les minerais stratégiques.",
+        "En géographie, on classe les ressources naturelles en trois grandes catégories selon leur vitesse de régénération. Les ressources renouvelables se reconstituent naturellement à l'échelle d'une vie humaine : c'est le cas des forêts, des poissons, des sols fertiles et de l'eau douce alimentée par les pluies. Attention cependant : une ressource renouvelable n'est pas inépuisable ; si les prélèvements dépassent sa capacité naturelle de renouvellement, elle peut s'épuiser durablement.",
+        "Les ressources non renouvelables existent en quantités finies car leur formation géologique a demandé des millions d'années. Elles regroupent les combustibles fossiles (charbon, pétrole, gaz naturel) et les minerais métalliques ou non métalliques (fer, or, uranium, phosphates, zircon). Une fois extraites et consommées, elles disparaissent définitivement des gisements. Enfin, les ressources inépuisables (ou flux continus), telles que l'énergie solaire, l'énergie éolienne, la géothermie et la force des marées, se renouvellent en permanence sans être diminuées par l'usage humain.",
+        "Le Sénégal illustre bien la diversité de ce potentiel naturel. Il dispose de ressources halieutiques grâce à ses 700 km de côtes atlantiques, de sols agricoles variés (vallée du fleuve Sénégal, Niayes, Casamance), d'un ensoleillement exceptionnel et de ressources minières notables : phosphates de Taïba et de Matam, or de Sabodala (Kédougou), zircon de Diogo, fer de la Falémé. Depuis 2024, l'entrée en production du pétrole de Sangomar et du gaz naturel de Grand Tortue Ahmeyim (au large de Saint-Louis) renforce ce potentiel, tout en posant le défi majeur de sa gestion responsable."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "Typologie des ressources naturelles",
-          "contenu": "La classification repose strictement sur la vitesse de régénération par rapport au rythme de consommation humaine : renouvelable si inférieure à une génération, non renouvelable si supérieure à l'échelle des temps géologiques."
+          "titre": "Les trois catégories de ressources naturelles",
+          "contenu": "1) Renouvelables : se régénèrent si elles sont gérées raisonnablement (forêts, poissons, eau, sols). 2) Non renouvelables : stocks limités formés en millions d'années (pétrole, gaz, charbon, phosphates, or). 3) Inépuisables : flux permanents (soleil, vent, marées)."
         },
         {
           "type": "ATTENTION",
-          "titre": "Le piège de la ressource dite renouvelable",
-          "contenu": "Une ressource renouvelable ne le reste que si son taux de prélèvement ne dépasse pas son taux de renouvellement naturel. Un stock de poisson surexploité peut s'effondrer définitivement."
+          "titre": "Renouvelable ne signifie pas illimité",
+          "contenu": "Au BFEM, ne confondez jamais ressource renouvelable et ressource inépuisable. Une forêt rasée ou un banc de poissons surexploité perd sa capacité de régénération et disparaît."
         }
       ],
-      "formules": [
-        "Taux de renouvellement > Taux de prélèvement : Durabilité de la ressource",
-        "Taux de prélèvement > Taux de renouvellement : Épuisement du stock"
-      ]
+      "formules": []
     },
     {
-      "titre": "2. Les grands équilibres de la biosphère",
+      "titre": "2. Les grands équilibres naturels et les écosystèmes",
       "explication_complete": [
-        "La biosphère fonctionne grâce à un ensemble d'équilibres dynamiques complexes qui régulent les flux de matière et d'énergie entre l'atmosphère, l'hydrosphère, la lithosphère et les êtres vivants. Parmi ces régulations fondamentales figurent les grands cycles biogéochimiques, dont le cycle de l'eau et le cycle du carbone constituent les piliers essentiels.",
-        "Le cycle de l'eau assure la circulation permanente de l'eau sous ses trois états physiques grâce à l'énergie solaire et à la gravité. L'évaporation des océans et des continents, la condensation formant les nuages, les précipitations et le ruissellement alimentent les nappes phréatiques et les cours d'eau. Ce cycle garantit l'approvisionnement en eau douce des écosystèmes terrestres, indispensable aux activités agropastorales.",
-        "Parallèlement, les flux énergétiques structurant les chaînes alimentaires, ou réseaux trophiques, permettent le transfert d'énergie du producteur primaire (végétaux chlorophylliens) aux consommateurs successifs (herbivores, carnivores) puis aux décomposeurs. Cet équilibre garantit la stabilité des écosystèmes, où chaque espèce joue un rôle irremplaçable dans le maintien de la biodiversité."
+        "Le potentiel naturel de la Terre ne se maintient pas par hasard : il repose sur des équilibres écologiques complexes et dynamiques. L'unité de base de cet équilibre est l'écosystème, formé par l'interaction permanente entre un milieu physique appelé biotope (sol, climat, lumière, eau) et une communauté d'êtres vivants appelée biocénose (plantes, animaux, bactéries, champignons). Chaque espèce joue un rôle précis dans le maintien de l'ensemble.",
+        "Au sein de tout écosystème, l'énergie et la matière circulent à travers les chaînes alimentaires (ou chaînes trophiques). Les végétaux verts, appelés producteurs primaires, fabriquent leur matière organique grâce à la photosynthèse. Ils nourrissent les herbivores (consommateurs primaires), qui servent eux-mêmes de proies aux carnivores (consommateurs secondaires). En fin de cycle, les décomposeurs (bactéries, champignons, insectes du sol) transforment les déchets organiques en sels minéraux qui fertilisent à nouveau le sol. La disparition d'un seul maillon déséquilibre toute la chaîne.",
+        "À l'échelle planétaire, ces équilibres sont assurés par de grands cycles biogéochimiques. Le cycle de l'eau fait circuler en continu l'eau entre les océans, l'atmosphère et les continents grâce à l'évaporation, la condensation, les précipitations, le ruissellement et l'infiltration. Il renouvelle ainsi l'eau douce des fleuves et des nappes phréatiques. De son côté, le cycle du carbone régule la quantité de dioxyde de carbone dans l'atmosphère : les forêts tropicales (Amazonie, Bassin du Congo) et les océans agissent comme des « puits de carbone » naturels qui absorbent une grande partie du CO2.",
+        "Ces équilibres ne sont pas figés : on parle d'équilibres dynamiques car la nature possède une capacité d'autorégulation (résilience) face aux petites variations saisonnières ou climatiques. Mais cette résilience a des limites : lorsque les perturbations deviennent trop intenses ou trop rapides, l'écosystème bascule vers une dégradation parfois irréversible."
       ],
       "encadres": [
         {
           "type": "METHODE",
-          "titre": "Analyser un schéma de cycle biogéochimique",
-          "contenu": "Pour étudier un cycle naturel lors d'une épreuve, il faut identifier : 1. Les réservoirs principaux (ex: océans, atmosphère). 2. Les flux de transfert (ex: évaporation, photosynthèse). 3. Les points de rupture potentiels liés aux activités humaines."
+          "titre": "Expliquer un équilibre écologique en 3 étapes",
+          "contenu": "Dans un devoir, montrez toujours : 1) les éléments en interaction (biotope et biocénose) ; 2) le mécanisme de régulation (chaîne alimentaire, cycle de l'eau ou du carbone) ; 3) ce qui se passe si un élément est détruit (rupture d'équilibre)."
         },
         {
           "type": "EXEMPLE_RESOLU",
-          "titre": "Le cycle de l'eau au Sahel",
-          "contenu": "Dans la zone soudano-sahélienne du Sénégal, le cycle de l'eau est marqué par l'unimodalité des précipitations (hivernage). L'évapotranspiration élevée et le ruissellement intense sur des sols souvent encroûtés limitent l'infiltration, rendant la recharge des nappes phréatiques particulièrement vulnérable."
+          "titre": "La mangrove du Delta du Saloum, un écosystème équilibré",
+          "contenu": "Dans le Delta du Saloum, les palétuviers (flore) fixent les berges contre l'érosion marine, filtrent l'eau et servent de nurserie aux poissons, crevettes et huîtres (faune), qui nourrissent les oiseaux et les populations locales. Couper la mangrove détruit à la fois la protection côtière et la ressource halieutique."
         }
       ],
-      "formules": [
-        "Bilan hydrique = Précipitations (P) - Évapotranspiration réelle (ETR) ± Variation des stocks"
-      ]
+      "formules": []
     },
     {
-      "titre": "3. Des équilibres dynamiques menacés",
+      "titre": "3. Les milieux naturels et leurs équilibres fragiles au Sénégal et dans le monde",
       "explication_complete": [
-        "Les équilibres de la biosphère, bien que dynamiques et dotés d'une certaine résilience, font face aujourd'hui à une pression anthropique sans précédent. L'explosion démographique, l'urbanisation galopante, l'industrialisation et l'intensification agricole perturbent durablement les grands cycles naturels et menacent l'intégrité de la planète.",
-        "Au Sénégal, ces menaces se traduisent concrètement par la dégradation des terres, la désertification dans la zone sylvopastorale, la déforestation liée à la coupe abusive du bois de chauffe et à la fabrication de charbon de bois, ainsi que par l'érosion côtière particulièrement visible sur le littoral de Saint-Louis à Rufisque. La surexploitation des ressources halieutiques par les navires usines étrangers fragilise également la sécurité alimentaire des populations côtières.",
-        "À l'échelle planétaire, l'artificialisation des sols et l'émission massive de gaz à effet de serre amplifient le réchauffement climatique, modifiant les régimes pluviométriques et accentuant la fréquence des phénomènes extrêmes (sécheresses prolongées, inondations subites). Dès lors, la transition vers un développement durable s'impose comme une impérieuse nécessité pour préserver le capital naturel à destination des générations futures."
+        "À la surface du globe, la combinaison des climats, des reliefs et des sols dessine de grands domaines bioclimatiques : la forêt dense équatoriale, les savanes et steppes tropicales, les déserts chauds, les milieux tempérés (forêts, prairies) et les milieux polaires (toundra, banquise). Chacun de ces milieux présente un équilibre spécifique entre les précipitations, la couverture végétale et la richesse des sols.",
+        "Le Sénégal, qui s'étend du Sahel au Nord jusqu'aux zones subguinéennes au Sud, offre un remarquable résumé des milieux tropicaux ouest-africains. Au Nord et dans le Ferlo domine le domaine sahélien, caractérisé par de faibles pluies (200 à 400 mm par an) et une steppe à épineux (acacias, gommiers) dédiée à l'élevage pastoral. Au Centre (bassin arachidier, Sénégal oriental), le domaine soudanien reçoit 500 à 900 mm de pluie et porte une savane arborée à baobabs, rôniers et karités, cœur de l'agriculture pluviale.",
+        "Au Sud, en Basse et Moyenne Casamance, le domaine subguinéen bénéficie de précipitations abondantes (plus de 1 000 mm par an) qui permettent le développement de forêts denses sèches, de palmeraies et de vastes mangroves le long des bolongs. Enfin, le littoral atlantique sénégalais profite d'un phénomène océanique appelé upwelling (remontée d'eaux profondes froides et riches en nutriments), qui fait des côtes sénégalaises l'une des zones les plus poissonneuses d'Afrique de l'Ouest.",
+        "Or, tous ces milieux reposent sur des équilibres naturels particulièrement fragiles. Dans le Sahel, une baisse même modérée des pluies provoque l'assèchement des mares, la raréfaction des pâturages et l'avancée du sable. En Casamance, la diminution des apports d'eau douce favorise la remontée du sel dans les rizières. La fragilité de ces milieux impose une grande prudence dans leur mise en valeur économique."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "Le principe de résilience écologique",
-          "contenu": "La résilience est la capacité d'un écosystème à récupérer après une perturbation extérieure. Au-delà d'un certain seuil critique, dit point de bascule, l'écosystème subit des dommages irréversibles."
+          "titre": "Les trois grands domaines bioclimatiques du Sénégal (du Nord au Sud)",
+          "contenu": "1) Domaine sahélien (Nord, Ferlo) : steppe à épineux, pluies faibles (< 400 mm). 2) Domaine soudanien (Centre, Est) : savane arborée, pluies moyennes (500–900 mm). 3) Domaine subguinéen (Casamance) : forêt dense et mangroves, pluies abondantes (> 1 000 mm)."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Le rôle de l'upwelling sur le littoral sénégalais",
+          "contenu": "En saison sèche, les alizés poussent les eaux chaudes de surface vers le large, faisant remonter des eaux profondes riches en sels minéraux. Le phytoplancton prolifère, attirant sardinelles, thons et thiofs : c'est la base biologique de la pêche à Kayar, Mbour et Saint-Louis."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "4. Rupture des équilibres et principes de gestion durable",
+      "explication_complete": [
+        "Depuis le XIXe siècle, et plus encore depuis 1950, la pression exercée par les sociétés humaines sur la planète s'est considérablement accrue. La population mondiale a dépassé 8 milliards d'habitants, l'urbanisation s'est accélérée et le modèle de consommation industrielle exige toujours plus de matières premières, d'énergie et de terres agricoles. L'empreinte écologique globale de l'humanité dépasse désormais la capacité annuelle de régénération de la Terre.",
+        "Lorsque l'homme prélève trop vite ou rejette trop de pollutions, les équilibres naturels se rompent : les sols surexploités perdent leur humus et s'érodent, la déforestation perturbe le cycle de l'eau et détruit la biodiversité, les rejets industriels et plastiques asphyxient les cours d'eau et les océans. Au Sénégal, la croissance démographique rapide (plus de 18 millions d'habitants), l'étalement urbain autour de Dakar et de la Petite Côte ainsi que les pratiques agricoles ou halieutiques non maîtrisées mettent directement ces équilibres sous tension.",
+        "Face à ces menaces, la communauté internationale a défini en 1987 (Rapport Brundtland) le concept de développement durable : un développement qui répond aux besoins du présent sans compromettre la capacité des générations futures à répondre aux leurs. Il repose sur l'équilibre entre trois piliers indissociables : la croissance économique, le progrès social (lutte contre la pauvreté, santé, éducation) et la protection de l'environnement.",
+        "Concrètement, préserver le potentiel terrestre passe par la gestion rationnelle des ressources renouvelables, la transition vers les énergies propres (solaire, éolien), le recyclage et la création d'aires protégées. Le Sénégal s'est engagé dans cette voie avec des réserves majeures classées au patrimoine mondial de l'UNESCO — comme le Parc national des oiseaux du Djoudj, le Parc national du Niokolo-Koba et le Delta du Saloum — ainsi que des Aires Marines Protégées et des programmes de reboisement communautaire."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Définition officielle du développement durable (1987)",
+          "contenu": "« Un développement qui répond aux besoins du présent sans compromettre la capacité des générations futures à répondre aux leurs. » Il concilie trois piliers : économie, social et environnement."
         },
         {
           "type": "ATTENTION",
-          "titre": "L'illusion de l'abondance",
-          "contenu": "L'immensité apparente des espaces naturels, notamment maritimes ou forestiers en Afrique de l'Ouest, ne doit pas masquer la fragilité réelle des écosystèmes face aux technologies modernes de prélèvement intensif."
+          "titre": "Protection de la nature et besoins des populations",
+          "contenu": "La gestion durable n'interdit pas d'exploiter les ressources ; elle vise à les exploiter de manière raisonnée et équitable afin que les populations locales (pêcheurs, agriculteurs, éleveurs) puissent en vivre aujourd'hui et demain."
         }
       ],
-      "formules": [
-        "Pression anthropique + Vulnérabilité des milieux = Risque de rupture écosystémique"
-      ]
+      "formules": []
     }
   ],
   "exercices": [
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Classification des ressources naturelles",
-      "enonce": "Classez les éléments suivants dans un tableau comportant trois colonnes (Ressources renouvelables, Ressources non renouvelables, Ressources inépuisables) : Le poisson du plateau continental sénégalais, le minerai de fer de la Falémé, l'énergie solaire captée à Diamniadio, les forêts de mangroves de la Casamance, le pétrole du bloc de Sangomar, l'eau douce du lac de Guiers.",
+      "titre": "Classer des ressources naturelles du Sénégal et du monde",
+      "enonce": "Classe les dix ressources suivantes dans un tableau à trois colonnes (Ressources renouvelables / Ressources non renouvelables / Ressources inépuisables) : pétrole de Sangomar, rayonnement solaire de Bokhol, poissons de Kayar, phosphates de Taïba, bois de la forêt de Casamance, vent de Taïba Ndiaye, or de Sabodala, eau du fleuve Sénégal, charbon, gaz naturel de Grand Tortue Ahmeyim.",
       "corrige_etapes": [
-        "Étape 1 : Définir brièvement chaque critère de classification (renouvelable avec gestion, non renouvelable épuisable, inépuisable par nature).",
-        "Étape 2 : Analyser chaque ressource proposée dans le contexte géographique sénégalais.",
-        "Étape 3 : Organiser les éléments dans le tableau : - Renouvelables : Le poisson du plateau continental (sous réserve de quotas), les forêts de mangroves de la Casamance, l'eau douce du lac de Guiers (alimenté par le fleuve). - Non renouvelables : Le minerai de fer de la Falémé, le pétrole du bloc de Sangomar. - Inépuisables : L'énergie solaire captée à Diamniadio."
+        "Ressources renouvelables (3) : poissons de Kayar, bois de la forêt de Casamance, eau du fleuve Sénégal (elles se reconstituent naturellement si leur exploitation reste raisonnée).",
+        "Ressources non renouvelables (5) : pétrole de Sangomar, phosphates de Taïba, or de Sabodala, charbon, gaz naturel de Grand Tortue Ahmeyim (stocks finis formés sur des millions d'années).",
+        "Ressources inépuisables (2) : rayonnement solaire de Bokhol, vent de Taïba Ndiaye (flux naturels permanents non diminués par l'usage humain)."
       ],
       "necessite_schema": false
     },
     {
       "numero": 2,
       "type": "Application",
-      "titre": "Analyse du cycle de l'eau et stress hydrique",
-      "enonce": "Dans la région de Thiès, l'approvisionnement en eau potable dépend en grande partie des nappes souterraines profondes. Expliquez comment un déficit pluviométrique conjugué à une urbanisation rapide modifie le cycle local de l'eau et provoque un abaissement du niveau de la nappe phréatique.",
+      "titre": "Expliquer le fonctionnement d'un écosystème",
+      "enonce": "Dans la réserve du Djoudj au nord du Sénégal, on trouve de l'eau douce, des roseaux, des poissons, des pélicans et des bactéries décomposeuses dans la vase. 1) Distingue ce qui relève du biotope et ce qui relève de la biocénose. 2) Reconstitue une chaîne alimentaire simple reliant ces éléments. 3) Que se passerait-il si les eaux du Djoudj étaient gravement polluées ?",
       "corrige_etapes": [
-        "Étape 1 : Rappeler le rôle des précipitations dans l'alimentation des nappes souterraines au sein du cycle de l'eau.",
-        "Étape 2 : Expliquer l'impact de l'urbanisation (bétonnage, bitumage) qui imperméabilise les sols et empêche l'infiltration naturelle de l'eau de pluie, favorisant le ruissellement de surface.",
-        "Étape 3 : Mettre en relation le prélèvement accru lié à la croissance démographique urbaine et la diminution de la recharge naturelle, ce qui conduit mécaniquement à l'épuisement progressif (baisse piézométrique) de la nappe."
+        "1) Biotope : l'eau douce, la vase, le climat et la lumière solaire. Biocénose : les roseaux (végétaux), les poissons, les pélicans (animaux) et les bactéries décomposeuses.",
+        "2) Chaîne alimentaire : végétaux aquatiques/roseaux (producteurs) -> poissons herbivores (consommateurs primaires) -> pélicans (consommateurs secondaires) -> bactéries de la vase (décomposeurs qui recyclent la matière organique).",
+        "3) Conséquence d'une pollution grave : la mortalité des végétaux et des poissons priverait les pélicans et oiseaux migrateurs de nourriture, provoquant la rupture de l'équilibre écologique de toute la réserve."
       ],
       "necessite_schema": false
     },
     {
       "numero": 3,
       "type": "Approfondissement",
-      "titre": "La rupture des équilibres halieutiques au large des côtes sénégalaises",
-      "enonce": "Le secteur de la pêche artisanale au Sénégal emploie des centaines de milliers de personnes, de Saint-Louis à Ziguinchor. Rédigez un paragraphe argumenté montrant comment la surpêche industrielle internationale perturbe l'équilibre des écosystèmes marins et menace l'économie locale.",
+      "titre": "Analyser le paradoxe d'une ressource renouvelable menacée",
+      "enonce": "Un élève affirme : « Puisque les forêts et les poissons sont des ressources renouvelables, on peut les exploiter sans aucune limite. » Réfute cette affirmation en t'appuyant sur deux exemples précis pris au Sénégal ou dans le monde.",
       "corrige_etapes": [
-        "Étape 1 : Contextualiser l'importance de la ressource halieutique dans l'économie nationale et la sécurité alimentaire sénégalaise (consommation de produits halieutiques).",
-        "Étape 2 : Mettre en évidence le mécanisme de rupture : les prélèvements massifs effectués par les chalutiers industriels dépassent largement le taux de renouvellement naturel des espèces pélagiques (comme la sardinelle).",
-        "Étape 3 : Conclure sur les conséquences socio-économiques désastreuses pour les pêcheurs artisanaux locaux (baisse des captures, raréfaction du poisson sur les marchés locaux, paupérisation des communautés côtières)."
+        "Principe géographique : une ressource renouvelable ne se maintient que si le rythme des prélèvements reste inférieur ou égal à sa vitesse naturelle de régénération.",
+        "Exemple 1 (Les forêts) : en Casamance comme en Amazonie, les coupes abusives pour le bois d'œuvre, le charbon de bois ou l'extension agricole détruisent les arbres beaucoup plus vite qu'ils ne repoussent, entraînant une disparition durable du couvert forestier.",
+        "Exemple 2 (Les ressources halieutiques) : sur les côtes sénégalaises (Mbour, Kayar, Saint-Louis), la capture de poissons juvéniles avant leur âge de reproduction empêche le renouvellement des bancs de sardinelles et de thiofs.",
+        "Conclusion : sans règles de gestion (repos biologique, reboisement, quotas), une ressource renouvelable devient une ressource épuisable."
       ],
       "necessite_schema": false
     },
     {
       "numero": 4,
-      "type": "Sujet_Examen",
-      "titre": "Étude de cas : Gestion des ressources et équilibres environnementaux au Sénégal",
-      "enonce": "Face aux défis climatiques et démographiques, le Sénégal met en œuvre des politiques de reboisement et de transition énergétique. À partir de vos connaissances, montrez d'une part l'importance des équilibres naturels pour le pays, et d'autre part comment l'action humaine (positive ou négative) modifie ces équilibres.",
+      "type": "Approfondissement",
+      "titre": "Mettre en relation les milieux naturels du Sénégal et les activités humaines",
+      "enonce": "Montre comment les trois grands domaines bioclimatiques du Sénégal (sahélien, soudanien, subguinéen) offrent chacun un potentiel naturel spécifique, mais présentent aussi des fragilités particulières.",
       "corrige_etapes": [
-        "Étape 1 : Introduction posant la problématique de la fragilité des milieux naturels au Sénégal face aux activités anthropiques et au changement climatique.",
-        "Étape 2 : Premier axe (Les équilibres fondamentaux) : Insister sur le rôle régulateur des écosystèmes (mangroves, forêts classées, cycles climatiques et hydriques) qui garantissent les conditions de vie et les activités agropastorales.",
-        "Étape 3 : Deuxième axe (Les ruptures anthropiques) : Analyser les impacts négatifs de la déforestation, de la surexploitation agricole et marine, ainsi que de l'urbanisation non maîtrisée.",
-        "Étape 4 : Troisième axe (Les réponses correctives) : Présenter les actions correctrices telles que la Grande Muraille Verte, le développement des énergies solaires (centrales de Bokhol ou Kahone) et la gestion participative des ressources.",
-        "Étape 5 : Conclusion synthétique résumant la nécessité d'un équilibre entre exploitation économique et préservation écologique durable."
+        "1) Domaine sahélien (Nord, Ferlo) : potentiel pastoral (steppes, élevage extensif) et cultures irriguées dans la vallée du fleuve Sénégal. Fragilité : faibles pluies (< 400 mm), sécheresses récurrentes, dégradation des pâturages et avancée de la désertification.",
+        "2) Domaine soudanien (Centre, bassin arachidier, Est) : potentiel agricole majeur (arachide, mil, sorgho, coton) et richesses minières (phosphates, or). Fragilité : appauvrissement des sols par culture continue, déboisement et variabilité des pluies.",
+        "3) Domaine subguinéen (Casamance) : potentiel forestier, fruitier (mangues, anacarde), rizicole et halieutique (mangroves). Fragilité : coupes illicites de bois, recul de la mangrove et salinisation des rizières.",
+        "Synthèse : chaque milieu exige des pratiques adaptées pour concilier mise en valeur économique et préservation des équilibres."
       ],
-      "necessite_schema": true,
-      "description_schema": "Schéma fonctionnel simple illustrant les interactions entre les prélèvements humains (agriculture, pêche, urbanisation), la perturbation des cycles naturels (eau, carbone) et les conséquences environnementales (érosion, raréfaction des ressources)."
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "Sujet type BFEM — Dissertation géographique",
+      "enonce": "Sujet : La Terre dispose d'un potentiel naturel immense mais fragile. Après avoir présenté la diversité des ressources naturelles de la planète, tu expliqueras comment les activités humaines menacent les équilibres écologiques et quelles solutions permet le développement durable.",
+      "corrige_etapes": [
+        "Introduction : Accroche sur la richesse naturelle de la Terre qui nourrit plus de 8 milliards d'humains. Problématique : quelle est la nature du potentiel terrestre et comment le préserver face aux pressions humaines ? Annonce du plan en deux ou trois parties.",
+        "Partie I — Un potentiel naturel riche, varié mais inégalement réparti : distinction entre ressources renouvelables (forêts, eau, poissons, sols), non renouvelables (pétrole, gaz, charbon, minerais comme les phosphates de Taïba ou l'or de Sabodala) et inépuisables (soleil, vent). Inégale répartition mondiale et fonctionnement grâce aux écosystèmes et aux grands cycles (eau, carbone).",
+        "Partie II — Des équilibres naturels fragilisés par l'homme : croissance démographique, urbanisation, industrialisation et surconsommation. Rupture des chaînes trophiques, déboisement, appauvrissement des sols, pollutions et épuisement des stocks non renouvelables.",
+        "Partie III — Le développement durable comme réponse : définition (Rapport Brundtland 1987, 3 piliers économique, social, environnemental), gestion rationnelle des ressources renouvelables, transition vers les énergies propres (solaire, éolien au Sénégal), protection de la biodiversité (parcs du Djoudj, Niokolo-Koba, Delta du Saloum).",
+        "Conclusion : Bilan (la richesse de la Terre n'est pas illimitée et dépend de la préservation de ses équilibres). Ouverture vers les conséquences concrètes de la surexploitation des ressources."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Sujet type BFEM — Commentaire de tableau statistique",
+      "enonce": "Document : Part estimée des principales sources d'énergie dans la consommation mondiale (ordre de grandeur récent).\n- Pétrole : 31 % (Non renouvelable)\n- Charbon : 27 % (Non renouvelable)\n- Gaz naturel : 23 % (Non renouvelable)\n- Hydroélectricité et énergies renouvelables modernes (solaire, éolien) : 15 % (Renouvelables / inépuisables)\n- Nucléaire : 4 % (Non renouvelable)\nQuestions : 1) Calcule la part totale des énergies fossiles (pétrole, charbon, gaz naturel) dans la consommation mondiale. 2) Quel problème géographique et écologique pose cette forte dépendance ? 3) Cite deux énergies propres que le Sénégal peut valoriser pour diversifier son mix énergétique et justifie ta réponse.",
+      "corrige_etapes": [
+        "1) Calcul : 31 % (pétrole) + 27 % (charbon) + 23 % (gaz naturel) = 81 %. Les énergies fossiles représentent plus des quatre cinquièmes de l'énergie consommée dans le monde.",
+        "2) Problèmes posés : d'une part, ce sont des ressources non renouvelables dont les réserves finiront par s'épuiser et qui sont inégalement réparties (sources de tensions géopolitiques) ; d'autre part, leur combustion libère d'énormes quantités de CO2 qui rompent le cycle du carbone et aggravent le réchauffement climatique.",
+        "3) Atouts du Sénégal : l'énergie solaire (plus de 3 000 heures d'ensoleillement par an, centrales de Bokhol et Santhiou Mékhé) et l'énergie éolienne (vents alizés réguliers sur le littoral, parc éolien de Taïba Ndiaye). Ces énergies sont inépuisables, propres et réduisent la dépendance aux importations d'hydrocarbures."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "Quelle ressource naturelle est qualifiée d'inépuisable à l'échelle humaine ?",
+      "question": "Laquelle de ces ressources appartient à la catégorie des ressources inépuisables ?",
       "options": [
-        "Le pétrole brut",
-        "L'énergie solaire",
-        "Le minerai de fer",
-        "Les nappes fossiles"
-      ],
-      "correctIndex": 1,
-      "explanation": "L'énergie solaire est disponible en quantité illimitée par rapport aux besoins de l'humanité, contrairement aux combustibles fossiles ou minerais."
-    },
-    {
-      "question": "Qu'est-ce qu'une ressource non renouvelable ?",
-      "options": [
-        "Une ressource qui se régénère en quelques jours",
-        "Une ressource dont le stock est fini et se constitue sur des temps géologiques",
-        "Une ressource disponible uniquement dans les pays industrialisés",
-        "Une ressource qui ne peut jamais être exploitée par l'homme"
-      ],
-      "correctIndex": 1,
-      "explanation": "Les ressources non renouvelables (pétrole, charbon, minerais) possèdent un stock fixe dont la reconstitution demande des millions d'années."
-    },
-    {
-      "question": "Quel grand cycle naturel assure le transfert de l'eau entre les océans, l'atmosphère et les continents ?",
-      "options": [
-        "Le cycle du carbone",
-        "Le cycle de l'azote",
-        "Le cycle de l'eau ou cycle hydrologique",
-        "La chaîne trophique"
+        "Le gaz naturel",
+        "Les phosphates",
+        "Le rayonnement solaire",
+        "Le bois de forêt"
       ],
       "correctIndex": 2,
-      "explanation": "Le cycle de l'eau décrit les mouvements continus de l'eau sur, sous et à la surface de la Terre grâce à l'évaporation, la condensation et les précipitations."
+      "explanation": "Le rayonnement solaire est un flux continu qui ne s'épuise pas lorsqu'on l'utilise."
     },
     {
-      "question": "Quel phénomène menace particulièrement le littoral sénégalais entre Saint-Louis et Dakar ?",
+      "question": "Qu’est-ce que le biotope dans un écosystème ?",
       "options": [
-        "La désertification saharienne",
-        "L'érosion côtière et la montée du niveau de la mer",
-        "L'assèchement définitif du fleuve Sénégal",
-        "La formation de volcans actifs"
+        "L'ensemble des animaux carnivores",
+        "Le milieu physique et climatique (sol, eau, lumière, température)",
+        "La totalité des plantes cultivées",
+        "Une réserve naturelle créée par l’État"
       ],
       "correctIndex": 1,
-      "explanation": "L'érosion côtière, accentuée par la houle, les aménagements anthropiques et la montée des océans, menace gravement les infrastructures et les populations du littoral."
+      "explanation": "Le biotope désigne le support physique et les conditions physico-chimiques d'un écosystème."
     },
     {
-      "question": "Dans une chaîne alimentaire, quel groupe constitue les producteurs primaires ?",
+      "question": "Quel terme désigne l’ensemble des êtres vivants d’un écosystème ?",
       "options": [
-        "Les herbivores",
-        "Les carnivores",
-        "Les végétaux chlorophylliens",
-        "Les décomposeurs"
+        "La lithosphère",
+        "La biocénose",
+        "Le biotope",
+        "L’upwelling"
       ],
-      "correctIndex": 2,
-      "explanation": "Les végétaux chlorophylliens réalisent la photosynthèse et constituent le premier maillon producteur d'énergie organique de la chaîne trophique."
+      "correctIndex": 1,
+      "explanation": "La biocénose regroupe toute la faune, la flore et les micro-organismes vivant dans un biotope."
     },
     {
-      "question": "Quelle action humaine contribue positivement à la restauration des équilibres écologiques au Sénégal ?",
+      "question": "Quel rôle jouent les décomposeurs dans une chaîne trophique ?",
       "options": [
-        "La coupe intensive du bois de chauffe",
-        "Le surpâturage dans la zone sylvopastorale",
-        "Le reboisement et l'initiative de la Grande Muraille Verte",
-        "L'imperméabilisation totale des sols urbains"
+        "Ils chassent les herbivores",
+        "Ils recyclent la matière organique morte en sels minéraux",
+        "Ils produisent les vents alizés",
+        "Ils absorbent les rayons ultraviolets"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les bactéries et champignons du sol restituent les nutriments minéraux indispensables aux plantes."
+    },
+    {
+      "question": "Pourquoi appelle-t-on les forêts tropicales et les océans des « puits de carbone » ?",
+      "options": [
+        "Parce qu’ils contiennent du charbon",
+        "Parce qu’ils absorbent et stockent une grande partie du CO2 atmosphérique",
+        "Parce qu’ils rejettent uniquement du méthane",
+        "Parce qu’ils bloquent le cycle de l’eau"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les forêts (par photosynthèse) et les océans (par dissolution et plancton) captent le CO2 et régulent le climat."
+    },
+    {
+      "question": "Quel phénomène océanique explique la grande richesse en poissons des côtes sénégalaises ?",
+      "options": [
+        "La désertification",
+        "L’upwelling",
+        "La tectonique des plaques",
+        "L’effet de serre"
+      ],
+      "correctIndex": 1,
+      "explanation": "L'upwelling est la remontée d'eaux profondes froides riches en nutriments, favorisant le plancton et les poissons."
+    },
+    {
+      "question": "Quel domaine bioclimatique caractérise la Casamance au sud du Sénégal ?",
+      "options": [
+        "Le domaine sahélien",
+        "Le domaine désertique",
+        "Le domaine subguinéen",
+        "Le domaine polaire"
       ],
       "correctIndex": 2,
-      "explanation": "Le reboisement et la Grande Muraille Verte visent à lutter contre la désertification et à restaurer la couverture végétale et les sols."
+      "explanation": "Grâce à des pluies dépassant 1 000 mm/an, la Casamance appartient au domaine subguinéen (forêts denses et mangroves)."
+    },
+    {
+      "question": "Quel minerai est historiquement exploité à Taïba au Sénégal ?",
+      "options": [
+        "Le charbon",
+        "Les phosphates",
+        "Le diamant",
+        "La bauxite"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les phosphates de Taïba (région de Thiès) constituent l'une des principales richesses minières du Sénégal."
+    },
+    {
+      "question": "En quelle année le Rapport Brundtland a-t-il popularisé la définition du développement durable ?",
+      "options": [
+        "1945",
+        "1960",
+        "1987",
+        "2015"
+      ],
+      "correctIndex": 2,
+      "explanation": "C'est en 1987 que le rapport « Notre avenir à tous » (Rapport Brundtland) a défini le développement durable."
+    },
+    {
+      "question": "Lequel de ces sites sénégalais est un parc national célèbre pour ses oiseaux migrateurs au Nord ?",
+      "options": [
+        "Le parc du Djoudj",
+        "Le parc du Niokolo-Koba",
+        "La forêt de Bandia",
+        "Le lac Rose"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le Parc national des oiseaux du Djoudj (près de Saint-Louis) est classé au patrimoine mondial de l'UNESCO."
+    },
+    {
+      "question": "Que se passe-t-il lorsqu’une ressource renouvelable est prélevée plus vite qu’elle ne se régénère ?",
+      "options": [
+        "Elle devient automatiquement inépuisable",
+        "Elle se dégrade et risque de s’épuiser",
+        "Son stock double chaque année",
+        "Elle se transforme en énergie fossile"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le dépassement du seuil de régénération entraîne la surexploitation et la disparition progressive de la ressource."
+    },
+    {
+      "question": "Que mesure l’empreinte écologique ?",
+      "options": [
+        "La distance entre la Terre et le Soleil",
+        "La pression exercée par les activités humaines sur les ressources naturelles de la planète",
+        "Le nombre de fuseaux horaires sur Terre",
+        "La profondeur moyenne des océans"
+      ],
+      "correctIndex": 1,
+      "explanation": "L'empreinte écologique compare la surface productive nécessaire aux besoins humains avec la capacité de régénération de la Terre."
     }
   ],
   "fiche_memo": [
-    "Les ressources naturelles se divisent en trois groupes : renouvelables, non renouvelables et inépuisables.",
-    "La durabilité d'une ressource dépend du respect de son taux de renouvellement naturel face à la pression des prélèvements.",
-    "La biosphère repose sur des équilibres dynamiques assurés par les cycles biogéochimiques (eau, carbone) et les flux énergétiques (chaînes trophiques).",
-    "Les activités humaines (urbanisation, agriculture intensive, surpêche, industrie) modifient et rompent fréquemment ces équilibres fragiles.",
-    "Au Sénégal, les défis majeurs concernent la gestion de l'eau, la lutte contre l'érosion côtière, la préservation des stocks halieutiques et la lutte contre la désertification.",
-    "La transition vers le développement durable est indispensable pour concilier croissance socio-économique et protection de l'environnement."
+    "Les ressources naturelles se divisent en 3 types : renouvelables (forêts, poissons, eau, sols), non renouvelables (pétrole, gaz, charbon, minerais) et inépuisables (soleil, vent).",
+    "Les ressources sont inégalement réparties dans le monde ; le Sénégal possède poissons, sols, soleil, phosphates, or, zircon, pétrole et gaz.",
+    "Un écosystème = biotope (milieu physique) + biocénose (êtres vivants en interaction).",
+    "Les chaînes trophiques (producteurs -> consommateurs -> décomposeurs) et les cycles de l’eau et du carbone assurent les équilibres naturels.",
+    "Les forêts tropicales et les océans jouent le rôle de « puits de carbone » régulateurs du climat.",
+    "Du Nord au Sud, le Sénégal présente 3 domaines bioclimatiques : sahélien (steppe), soudanien (savane) et subguinéen (forêt dense et mangrove).",
+    "Une ressource renouvelable mal gérée peut s’épuiser si le prélèvement dépasse la régénération.",
+    "Le développement durable (1987) concilie 3 piliers : économique, social et environnemental (aires protégées, énergies propres, gestion rationnelle)."
   ],
   "lexique": [
     {
-      "terme": "Biosphère",
-      "definition": "Ensemble des milieux terrestres où se développe la vie, englobant l'atmosphère, l'hydrosphère et la lithosphère."
-    },
-    {
       "terme": "Ressource renouvelable",
-      "definition": "Ressource naturelle capable de se reconstituer naturellement à l'échelle humaine si son taux d'exploitation est maîtrisé."
+      "definition": "Ressource naturelle capable de se régénérer à l'échelle humaine si son exploitation reste raisonnable (forêt, poisson, eau douce)."
     },
     {
       "terme": "Ressource non renouvelable",
-      "definition": "Ressource dont le stock est limité et épuisable car sa formation s'étale sur des temps géologiques très longs."
+      "definition": "Ressource présente en stock limité car formée en millions d'années (pétrole, charbon, gaz naturel, minerais)."
     },
     {
-      "terme": "Cycle biogéochimique",
-      "definition": "Voie de passage par laquelle un élément chimique ou une molécule circule entre les différents grands réservoirs de la planète."
+      "terme": "Ressource inépuisable",
+      "definition": "Source naturelle permanente que l'exploitation humaine ne réduit pas (soleil, vent, marées)."
+    },
+    {
+      "terme": "Écosystème",
+      "definition": "Système formé par un milieu physique (biotope) et l'ensemble des êtres vivants (biocénose) qui y vivent et interagissent."
     },
     {
       "terme": "Chaîne trophique",
-      "definition": "Suite d'organismes vivants dans laquelle chacun se nourrit du précédent, assurant le transfert de la matière et de l'énergie."
+      "definition": "Suite d'êtres vivants dans laquelle chacun mange celui qui le précède (producteurs, consommateurs, décomposeurs)."
     },
     {
-      "terme": "Pression anthropique",
-      "definition": "Ensemble des impacts et des transformations exercés par les activités humaines sur l'environnement naturel."
+      "terme": "Puits de carbone",
+      "definition": "Milieu naturel (forêt, océan, sol) capable d'absorber et de stocker davantage de CO2 qu'il n'en rejette."
     },
     {
-      "terme": "Résilience écologique",
-      "definition": "Capacité d'un écosystème ou d'un milieu naturel à retrouver un fonctionnement normal après avoir subi une perturbation."
+      "terme": "Upwelling",
+      "definition": "Remontée d'eaux océaniques profondes froides et riches en nutriments le long des côtes, très favorable à la pêche au Sénégal."
+    },
+    {
+      "terme": "Biodiversité",
+      "definition": "Diversité de toutes les formes de vie sur Terre (espèces animales, végétales, micro-organismes et écosystèmes)."
+    },
+    {
+      "terme": "Développement durable",
+      "definition": "Mode de développement qui satisfait les besoins actuels sans compromettre ceux des générations futures, en conciliant économie, social et environnement."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Ressources",
+      "front": "Quelle différence y a-t-il entre ressource renouvelable et ressource inépuisable ?",
+      "back": "Une ressource renouvelable (forêt, poisson) peut s'épuiser si on la surexploite ; une ressource inépuisable (soleil, vent) est un flux permanent."
+    },
+    {
+      "tag": "Écologie",
+      "front": "Quelle est la formule simple d’un écosystème ?",
+      "back": "Écosystème = Biotope (milieu physique : sol, eau, climat) + Biocénose (faune, flore et micro-organismes)."
+    },
+    {
+      "tag": "Cycles",
+      "front": "Quels sont les deux grands « puits de carbone » naturels de la Terre ?",
+      "back": "Les océans et les grandes forêts (notamment tropicales), qui absorbent une part majeure du CO2 atmosphérique."
+    },
+    {
+      "tag": "Sénégal",
+      "front": "Quels sont les trois domaines bioclimatiques du Sénégal du Nord au Sud ?",
+      "back": "Sahélien (steppe au Nord/Ferlo), Soudanien (savane au Centre/Est) et Subguinéen (forêt dense et mangroves en Casamance)."
+    },
+    {
+      "tag": "Littoral",
+      "front": "Pourquoi les eaux sénégalaises sont-elles naturellement très poissonneuses ?",
+      "back": "Grâce à l'upwelling, remontée d'eaux profondes froides riches en nutriments qui alimente le plancton."
+    },
+    {
+      "tag": "Durabilité",
+      "front": "Quels sont les trois piliers du développement durable ?",
+      "back": "Le pilier économique, le pilier social et le pilier environnemental (Rapport Brundtland, 1987)."
     }
   ],
   "metadata_future": {
     "wolof_pret": false
-  },
-  "partie": "Programme officiel",
-  "resume_court": "Ce chapitre analyse la typologie des ressources naturelles (renouvelables, non renouvelables, inépuisables) et étudie le fonctionnement des grands équilibres de la biosphère. Il met en lumière la manière dont les activités anthropiques rompent ces équilibres dynamiques, en s'appuyant particulièrement sur les réalités géographiques et environnementales du Sénégal."
+  }
 }

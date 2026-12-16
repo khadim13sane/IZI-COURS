@@ -1,84 +1,145 @@
 {
   "id": "3eme-geo-05-inegalites-developpement",
   "niveau": "3eme",
-  "serie": "Tronc Commun",
+  "serie": "Collège — BFEM",
   "matiere": "geographie",
   "numero_chapitre": 5,
   "titre_chapitre": "Inégalités de développement",
   "duree_heures": 4.5,
+  "partie": "Partie 2 : L’exploitation économique de la planète et ses conséquences",
+  "resume_court": "Les richesses produites sur Terre sont très inégalement partagées. Mesuré par le PIB par habitant, le taux d'alphabétisation et surtout l'Indice de Développement Humain (IDH), le développement oppose schématiquement un Nord développé et un Sud très diversifié (pays émergents, pays en développement, PMA). Ces écarts s'observent aussi à l'intérieur des États, comme au Sénégal, et appellent des politiques d'éducation, d'industrialisation et de solidarité.",
   "objectifs_pedagogiques": [
-    "Distinguer croissance economique et developpement humain",
-    "Analyser les indicateurs de richesse et de bien-etre",
-    "Decrire la diversite actuelle du monde entre pays developpes, pays emergents et PMA",
-    "Expliquer les causes structurelles et spatiales des inegalites a l'echelle mondiale et interne"
+    "Distinguer la croissance économique (PIB, PIB/habitant) du développement humain mesuré par l’IDH et les indicateurs sociaux.",
+    "Décrire la géographie mondiale des inégalités entre pays développés (Nord), pays émergents et Pays les Moins Avancés (PMA).",
+    "Expliquer les causes historiques, économiques, démographiques et politiques des inégalités de développement.",
+    "Analyser les inégalités territoriales et sociales à l’intérieur d’un pays comme le Sénégal (Dakar face aux régions intérieures, villes/campagnes).",
+    "Présenter les principaux leviers permettant de réduire les inégalités (éducation, santé, transformation locale, intégration régionale, ODD)."
   ],
   "prerequis": [
-    "Notions de population et d'economie de base",
-    "Cartographie de base et lecture de cartes thematiques",
-    "Connaissance generale des continents et des grands ensembles geopolitiques"
+    "Connaître les grands continents et savoir lire un tableau statistique ou une carte thématique.",
+    "Maîtriser les notions de base de population, d’agriculture, d’industrie et de commerce international.",
+    "Avoir compris que les ressources naturelles de la planète sont inégalement réparties et exploitées."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Quels sont les trois critères qui servent à calculer l’Indice de Développement Humain (IDH) ?",
+      "options": [
+        "Superficie, climat et nombre de villes",
+        "Espérance de vie, niveau d’instruction et niveau de vie (RNB/habitant)",
+        "Nombre d’usines, longueur des routes et réserves de pétrole",
+        "Production agricole, pêche et tourisme"
+      ],
+      "correctIndex": 1,
+      "explanation": "Créé par le PNUD en 1990, l'IDH associe santé (espérance de vie), éducation (scolarisation) et niveau de vie (RNB/hab.)."
+    },
+    {
+      "question": "Entre quelles valeurs numériques est toujours compris l’IDH d’un pays ?",
+      "options": [
+        "Entre 0 et 100",
+        "Entre 0 et 1",
+        "Entre 1 et 20",
+        "Entre -10 et +10"
+      ],
+      "correctIndex": 1,
+      "explanation": "L'IDH est toujours un nombre décimal compris entre 0 et 1 ; plus il se rapproche de 1, plus le développement humain est élevé."
+    },
+    {
+      "question": "Quel groupe de pays regroupe les États les plus fragiles sur le plan économique et social selon l’ONU ?",
+      "options": [
+        "La Triade",
+        "Les Pays les Moins Avancés (PMA)",
+        "Les pays émergents (BRICS)",
+        "Les pays de l’OCDE"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les PMA (majoritairement situés en Afrique subsaharienne) cumulent faible revenu par habitant, vulnérabilité économique et retards sociaux."
+    }
   ],
   "sections": [
     {
-      "titre": "1. Mesurer le developpement : du PIB a l'IDH",
+      "titre": "1. Mesurer le développement : du PIB par habitant à l’IDH",
       "explication_complete": [
-        "Pendant longtemps, la puissance et la reussite d'un Etat se mesuraient exclusivement a l'aune de sa production economique globale. Le Produit Interieur Brut (PIB), qui comptabilise la valeur totale des biens et services produits sur un territoire donne au cours d'une annee, est l'indicateur historique de la croissance economique. Cependant, la croissance economique ne reflete pas necessairement le bien-etre des populations.",
-        "En effet, un pays peut enregistrer un PIB eleve tout en connaissant de fortes inegalites sociales, un systeme de sante defaillant ou un taux d'alphabetisation faible. C'est pourquoi le Programme des Nations Unies pour le Developpement (PNUD) a introduit en 1990 l'Indice de Developpement Humain (IDH). Cet indice composite integre trois dimensions fondamentales de l'existence humaine : la longevite et la sante (mesurees par l'esperance de vie a la naissance), l'instruction et l'acces au savoir (mesures par la duree moyenne de scolarisation et la duree attendue de scolarisation), ainsi que le niveau de vie decent (mesure par le RNB par habitant en Parite de Pouvoir d'Achat).",
-        "L'IDH varie de 0 a 1. Plus l'indice se rapproche de 1, plus le niveau de developpement humain est eleve. Cet outil revolutionnaire a permis de deplacer le regard de la simple quantite de richesses produites vers la capacite reelle des individus a mener une vie qu'ils ont des raisons de valoriser."
+        "En géographie, il est fondamental de ne pas confondre la croissance économique et le développement. La croissance économique est un phénomène purement quantitatif qui se mesure par l'augmentation du Produit Intérieur Brut (PIB), c'est-à-dire la valeur totale des biens et des services produits dans un pays en une année. Pour comparer des pays de tailles très différentes (comme le Sénégal et la Chine), on divise le PIB par le nombre d'habitants afin d'obtenir le PIB par habitant, exprimé en dollars.",
+        "Toutefois, le PIB par habitant est un indicateur insuffisant car il s'agit d'une moyenne qui masque les écarts de revenus entre riches et pauvres et ne dit rien sur la qualité de vie réelle : accès à l'école, aux hôpitaux, à l'eau potable ou à l'électricité. Un pays exportateur de pétrole peut afficher un PIB par habitant élevé tout en laissant une large part de sa population dans la précarité.",
+        "Pour combler cette limite, le Programme des Nations Unies pour le Développement (PNUD) a créé en 1990 l'Indice de Développement Humain (IDH). L'IDH mesure le bien-être global des populations à travers un score compris entre 0 (développement très faible) et 1 (développement très élevé). Il combine trois dimensions essentielles : la santé et la longévité (mesurées par l'espérance de vie à la naissance), l'instruction (durée moyenne et attendue de scolarisation, taux d'alphabétisation) et le niveau de vie (Revenu National Brut par habitant en parité de pouvoir d'achat).",
+        "Pour affiner encore l'analyse au BFEM, les géographes complètent l'IDH par d'autres indicateurs sociaux : le taux d'alphabétisation des adultes (part des personnes sachant lire et écrire), le taux de mortalité infantile (décès d'enfants de moins d'un an pour 1 000 naissances), l'accès à l'eau potable, à l'électricité et à Internet, ainsi que l'indice de Gini qui mesure les inégalités de revenus à l'intérieur d'un même État."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "Croissance vs Developpement",
-          "contenu": "La croissance economique est un phenomene quantitatif (augmentation du PIB). Le developpement est un phenomene qualitatif et multidimensionnel qui englobe la sante, l'education et le niveau de vie des populations."
+          "titre": "Les quatre seuils d’interprétation de l’IDH",
+          "contenu": "IDH très élevé : 0,800 et plus (pays développés) | IDH élevé : de 0,700 à 0,799 (nombreux pays émergents) | IDH moyen : de 0,550 à 0,699 | IDH faible : inférieur à 0,550 (majorité des PMA)."
         },
         {
           "type": "METHODE",
-          "titre": "Analyser un tableau d'indicateurs socio-economiques",
-          "contenu": "Pour etudier le developpement d'un pays, ne vous fiez jamais au seul PIB brut. Comparez systematiquement le PIB par habitant et l'IDH pour reperer les ecarts de performance sociale par rapport a la performance purement economique."
-        }
-      ],
-      "formules": [
-        "IDH = Racine_cubique (Indice Sante x Indice Education x Indice Revenu)"
-      ]
-    },
-    {
-      "titre": "2. Une carte mondiale de plus en plus complexe",
-      "explication_complete": [
-        "La representation binaire du monde qui opposait autrefois les Pays du Nord (riches et industrialises) aux Pays du Sud (pauvres et en developpement) est aujourd'hui obsolete. La geographie economique contemporaine revele une partition beaucoup plus nuancee et mouvante de la planete.",
-        "D'un cote, les pays developpes a haut revenu concentrent la majorite des richesses mondiales, des technologies de pointe et des infrastructures performantes, malgre des crises recurrentes. De l'autre, les pays en developpement se fracturent en deux groupes distincts : d'une part, les pays emergents, portes par une croissance soutenue, une industrialisation rapide et une insertion accrue dans la mondialisation (notamment les BRICS comme le Bresil, la Russie, l'Inde, la Chine et l'Afrique du Sud) ; d'autre part, les Pays Moins Avances (PMA), principalement situes en Afrique subsaharienne, qui cumulenta la fois des retards structurels majeurs, une dependance aux exportations de matieres premieres et une vulnerabilite extreme aux changements climatiques.",
-        "Cette complexite met en evidence la fluidite des trajectoires economiques, certains pays du Sud connaissant des progressions fulgurantes tandis que d'autres restent marginalises dans les flux mondiaux."
-      ],
-      "encadres": [
-        {
-          "type": "EXEMPLE_RESOLU",
-          "titre": "Le cas des pays emergents",
-          "contenu": "Les pays emergents se caracterisent par un decollage industriel rapide et l'emergence d'une classe moyenne consommatrice. La Chine est l'exemple type d'une economie passee du statut d'atelier du monde a celui de puissance technologique globale."
-        },
-        {
-          "type": "ATTENTION",
-          "titre": "Piens garde au bloc monolithique du 'Sud'",
-          "contenu": "Il ne faut jamais considerer le 'Sud' comme un ensemble homogene. L'ecart de developpement entre un pays emergent dynamique d'Asie et un PMA d'Afrique sub-saharienne est considerable."
+          "titre": "Commenter un tableau d’indicateurs de développement au BFEM",
+          "contenu": "Ne vous limitez jamais au PIB seul. Comparez toujours au moins trois colonnes : 1) le PIB par habitant (richesse produite) ; 2) l'IDH (développement global) ; 3) l'espérance de vie ou le taux d'alphabétisation (conditions sociales concrètes)."
         }
       ],
       "formules": []
     },
     {
-      "titre": "3. Des inegalites aussi a l'interieur des Etats",
+      "titre": "2. La géographie mondiale des inégalités : Nord, Sud et diversité des États",
       "explication_complete": [
-        "Les inegalites de developpement ne s'observent pas seulement a l'echelle internationale entre les Etats, elles se creusent egalement au cœur de chaque nation, qu'elle soit developpee ou en developpement. La fracture spatiale oppose traditionnellement les metropoles dynamiques, beneficiaires des investissements et des flux mondiaux, aux espaces ruraux enclavés ou en declin demographique.",
-        "A l'interieur meme des grandes villes, la dualite urbaine saute aux yeux : les quartiers d'affaires modernes et les zones residentielles securisees cohabitent avec des quartiers populaires sous-equipés ou des zones d'habitat spontané. Sur le plan social, la concentration des richesses entre les mains d'une minorite contraste avec la precarite d'une frange importante de la population, limitant l'acces aux soins de qualite, a l'education superieure et a l'emploi decent.",
-        "Reduire ces inegalites internes constitue un defi majeur pour les politiques publiques, necessitant des strategies ciblees de decentralisation, de redistribution fiscale et d'amenagement du territoire."
+        "Traditionnellement, on représente la fracture mondiale par une ligne séparant le « Nord » (pays riches et industrialisés, majoritairement dans l'hémisphère Nord, plus l'Australie et la Nouvelle-Zélande) et le « Sud » (pays en développement d'Afrique, d'Amérique latine et d'une grande partie de l'Asie). Si cette opposition reste utile pour visualiser les grands écarts de richesse, la réalité actuelle est beaucoup plus nuancée : il n'existe plus un seul Sud homogène, mais des « Suds » aux trajectoires très différentes.",
+        "Le premier ensemble regroupe les pays développés du Nord, dominés par la Triade (Amérique du Nord, Union européenne, Japon) auxquels s'ajoutent la Corée du Sud, Singapour, l'Australie et le Canada. Ils affichent un PIB par habitant élevé (souvent supérieur à 35 000 dollars), un IDH très élevé (supérieur à 0,88), une espérance de vie dépassant 80 ans, une alphabétisation quasi totale et une économie fondée sur les hautes technologies et les services.",
+        "Le deuxième ensemble est celui des pays émergents, anciens pays du Sud ayant connu une industrialisation rapide et une forte intégration au commerce mondial. Parmi eux figurent notamment les BRICS (Brésil, Russie, Inde, Chine, Afrique du Sud) ainsi que le Mexique, la Turquie, l'Indonésie ou le Vietnam. La Chine est devenue la deuxième puissance économique mondiale et l'atelier du monde. Cependant, malgré des progrès spectaculaires, ces pays conservent d'importantes inégalités sociales et régionales internes (bidonvilles à côté de quartiers d'affaires ultramodernes).",
+        "Le troisième ensemble rassemble les pays en développement intermédiaires (comme le Maroc, le Ghana, la Côte d'Ivoire ou le Sénégal, qui progresse dans ses infrastructures et son taux de scolarisation tout en faisant face à des défis sociaux) et, en bas de l'échelle, les Pays les Moins Avancés (PMA). Recensés par l'ONU (environ 45 pays, dont une trentaine en Afrique subsaharienne comme le Niger, le Tchad ou la République centrafricaine), les PMA cumulent un PIB par habitant très bas, un IDH inférieur à 0,55, une forte vulnérabilité alimentaire et un accès insuffisant aux services de base."
+      ],
+      "encadres": [
+        {
+          "type": "ATTENTION",
+          "titre": "L’expression « Nord / Sud » est économique, pas strictement géographique",
+          "contenu": "L'Australie et la Nouvelle-Zélande sont situées dans l'hémisphère Sud, mais elles appartiennent au « Nord » économique (pays développés). À l'inverse, de nombreux pays du « Sud » économique (Sénégal, Inde, Mexique) sont dans l'hémisphère Nord."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Situer le Sénégal dans la typologie mondiale",
+          "contenu": "Avec un IDH autour de 0,52–0,53 et une économie dynamique en diversification (services, agriculture, mines, hydrocarbures), le Sénégal reste confronté aux défis des pays en développement (emploi des jeunes, alphabétisation, santé) mais dispose d'atouts majeurs (stabilité politique, position géographique, infrastructures)."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "3. Les causes multiples des inégalités de développement",
+      "explication_complete": [
+        "Les écarts de développement entre les nations ne résultent jamais d'une cause unique ; ils s'expliquent par la combinaison de facteurs historiques, économiques, démographiques, politiques et naturels. Sur le plan historique, l'Afrique et une grande partie du Sud ont été profondément marquées par la traite négrière puis par la colonisation européenne (XIXe–XXe siècles). Le système colonial a organisé des économies extraverties, tournées vers l'exportation de matières premières brutes (arachide, coton, cacao, minerais) vers les métropoles et l'importation de produits manufacturés, sans développer d'industries locales solides.",
+        "Sur le plan économique actuel, de nombreux pays du Sud souffrent encore de la détérioration des termes de l'échange : les prix des matières premières agricoles ou minières qu'ils vendent sont faibles et instables, tandis que les machines, médicaments, carburants et technologies qu'ils achètent au Nord ou aux pays émergents coûtent toujours plus cher. S'ajoutent le poids de la dette extérieure (qui absorbe une part des budgets publics au détriment de l'école et de la santé), la faiblesse de l'industrialisation locale et la dépendance technologique.",
+        "Des facteurs démographiques et sociaux pèsent également. Alors que les pays développés ont une population vieillissante à croissance lente, de nombreux pays d'Afrique subsaharienne connaissent une croissance démographique rapide : cette jeunesse nombreuse représente un formidable potentiel de travail et d'innovation, mais elle exige des investissements considérables chaque année pour construire des écoles, des universités, des hôpitaux, des logements et créer des emplois décents.",
+        "Enfin, des facteurs politiques et environnementaux aggravent les retards : l'instabilité politique, les conflits armés (comme dans certaines zones du Sahel ou d'Afrique centrale), la mauvaise gouvernance ou la corruption découragent les investissements et détournent les ressources publiques. De plus, l'enclavement géographique de certains pays sans accès à la mer (Mali, Niger, Burkina Faso, Tchad) renchérit le coût des échanges, tandis que les sécheresses et le réchauffement climatique fragilisent les économies rurales."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "La fracture spatiale",
-          "contenu": "La fracture spatiale designe l'ecart de developpement et d'equipements entre les centres urbains majeurs et les peripheries rurales marginalisees."
+          "titre": "Qu’est-ce que la détérioration des termes de l’échange ?",
+          "contenu": "C'est le déséquilibre commercial qui pénalise les pays exportateurs de matières premières brutes (bon marché et instables) lorsqu'ils doivent importer des produits industriels et technologiques beaucoup plus coûteux."
         },
         {
           "type": "METHODE",
-          "titre": "Caracteriser l'inegalite interne",
-          "contenu": "Pour analyser une inegalite interne, appuye-toi sur deux axes : l'axe spatial (centre-ville/peripherie ou ville/campagne) et l'axe social (inegalites de revenus et d'acces aux services de base)."
+          "titre": "Classer les causes des inégalités dans une dissertation",
+          "contenu": "Organisez vos arguments en quatre familles claires : 1) Causes historiques (colonisation, économie extravertie) ; 2) Causes économiques (termes de l'échange, dette, faible industrialisation) ; 3) Causes politiques et sociales (conflits, gouvernance, pression démographique) ; 4) Contraintes naturelles (climat, enclavement)."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "4. Les inégalités internes et les stratégies pour réduire les écarts",
+      "explication_complete": [
+        "Les inégalités de développement n'existent pas seulement entre pays riches et pays pauvres ; elles sont aussi très marquées à l'intérieur de chaque pays, y compris dans les pays développés et émergents. Au Sénégal, la géographie nationale est marquée par un fort déséquilibre territorial appelé macrocéphalie urbaine : la région de Dakar, qui couvre à peine 0,3 % du territoire national, concentre près du quart de la population, la majorité des industries, des universités, des hôpitaux de référence, des emplois formels et des investissements.",
+        "À l'inverse, certaines régions de l'intérieur et des zones rurales (Kédougou, Matam, Kaffrine, Sédhiou, Tambacounda) souffrent encore d'un accès plus limité aux infrastructures routières, à l'électricité, à l'eau potable, aux centres de santé spécialisés et aux emplois qualifiés. À ces écarts géographiques (villes contre campagnes, littoral contre intérieur) s'ajoutent des inégalités sociales entre quartiers aisés et quartiers précaires, ainsi que des inégalités de genre dans l'accès à la terre, au crédit ou aux études supérieures.",
+        "Pour réduire durablement les inégalités de développement, les États du Sud et le Sénégal misent sur plusieurs leviers prioritaires. Le premier est l'investissement massif dans le capital humain : généraliser l'éducation de qualité (notamment la scolarisation des filles), développer la formation professionnelle et technique adaptée aux besoins du marché, et renforcer la couverture maladie universelle. Le deuxième levier est la transformation locale des matières premières (arachide, phosphates, coton, fruits, poisson, pétrole et gaz) afin de créer de la valeur ajoutée et des emplois sur place au lieu d'exporter des produits bruts.",
+        "Le troisième levier est l'aménagement équilibré du territoire (désenclavement routier et ferroviaire, pôles économiques régionaux, électrification rurale) et le renforcement de l'intégration régionale africaine à travers l'UEMOA, la CEDEAO et la Zone de libre-échange continentale africaine (ZLECAf). Enfin, à l'échelle mondiale, la réduction des inégalités passe par des échanges commerciaux plus équitables, l'allègement de la dette, la bonne gouvernance et la mise en œuvre des 17 Objectifs de Développement Durable (ODD) fixés par l'ONU à l'horizon 2030."
+      ],
+      "encadres": [
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "La macrocéphalie de Dakar au Sénégal",
+          "contenu": "Dakar concentre environ 23 % de la population sénégalaise et plus de 70 % des activités industrielles et commerciales modernes sur 0,3 % de la superficie du pays. D'où l'importance de la décentralisation et des pôles régionaux (Diamniadio, Thiès, Saint-Louis, Ziguinchor, Touba) pour rééquilibrer le territoire."
+        },
+        {
+          "type": "REGLE",
+          "titre": "Les quatre piliers pour réduire les inégalités de développement",
+          "contenu": "1) Capital humain (éducation, formation professionnelle, santé) ; 2) Industrialisation et transformation locale des matières premières ; 3) Aménagement équilibré du territoire et bonne gouvernance ; 4) Intégration régionale (UEMOA, CEDEAO, ZLECAf) et commerce mondial plus juste."
         }
       ],
       "formules": []
@@ -88,158 +149,296 @@
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Calcul et interpretation de l'IDH",
-      "enonce": "Soit deux pays fictifs de la sous-region : le Pays A affiche un PIB par habitant eleve grace au}_{\text{petrole, mais une esperance de vie faible et un taux d'alphabetisation de 45 %. Le Pays B possede un PIB par habitant modeste mais investit massivement dans l'education et la sante, affichant un taux d'alphabetisation de 85 % et une forte esperance de vie. 1. Lequel des deux pays a selon vous le meilleur IDH ? Justifiez. 2. Expliquez pourquoi le PIB ne suffit pas a mesurer le developpement.",
+      "titre": "Distinguer croissance économique et développement humain",
+      "enonce": "Lis les deux affirmations suivantes et indique pour chacune si elle est vraie ou fausse, en justifiant ta réponse en deux phrases : 1) « Si un pays a un PIB élevé, cela prouve automatiquement que tous ses habitants vivent bien et vont à l'école. » 2) « L'IDH permet de mieux mesurer le bien-être d'une population que le PIB seul. »",
       "corrige_etapes": [
-        "Etape 1 : Analyser les composantes de l'IDH (sante, education, niveau de vie).",
-        "Etape 2 : Conclure que le Pays B possedera un IDH superieur malgre un PIB inferieur, car l'education et la sante pese lourdement dans le calcul de l'IDH.",
-        "Etape 3 : Expliquer que le PIB mesure uniquement la production marchande globale et ignore la repartition des richesses et le bien-etre social."
+        "1) FAUX. Le PIB mesure uniquement la valeur totale des richesses produites dans le pays en un an, sans indiquer comment elles sont réparties ni si les habitants ont accès à la santé, à l'éducation ou à l'eau potable.",
+        "2) VRAI. Créé par le PNUD en 1990, l'IDH (compris entre 0 et 1) combine trois critères essentiels du bien-être : l'espérance de vie à la naissance (santé), le niveau d'instruction (scolarisation/alphabétisation) et le revenu par habitant (niveau de vie)."
       ],
       "necessite_schema": false
     },
     {
       "numero": 2,
-      "type": "Approfondissement",
-      "titre": "La diversite economique mondiale",
-      "enonce": "A partir de vos connaissances, classez les pays suivants dans leur categorie respective (Pays developpes, Pays emergents, PMA) : la France, le Senegal, le Bresil, le Japon, le Niger. Justifiez brievement chaque choix en vous appuyant sur des criteres economiques et sociaux.",
+      "type": "Application",
+      "titre": "Classer des pays selon leur niveau de développement",
+      "enonce": "Classe les neuf pays suivants en trois groupes (Pays développés / Pays émergents / Pays les Moins Avancés ou en développement fragile) en donnant une caractéristique commune à chaque groupe : Japon, Niger, Brésil, France, Chine, Tchad, États-Unis, Inde, Burkina Faso.",
       "corrige_etapes": [
-        "Etape 1 : Identifier la France et le Japon comme Pays developpes (IDH tres eleve, economies post-industrielles).",
-        "Etape 2 : Identifier le Bresil comme Pays emergent (puissance economique regionale, membre des BRICS, industrialisation avancee malgre de fortes inegalites).",
-        "Etape 3 : Identifier le Senegal et le Niger comme des Pays Moins Avances ou pays en developpement a faible IDH, caracterises par la vulnerabilite economique et le poids du secteur primaire."
+        "1) Pays développés (Nord) : Japon, France, États-Unis. Caractéristiques : PIB/hab. élevé, IDH > 0,88, espérance de vie > 80 ans, économies très industrialisées et tertiarisées.",
+        "2) Pays émergents : Brésil, Chine, Inde. Caractéristiques : forte croissance économique et industrialisation rapide, poids croissant dans le commerce mondial, mais persistance d'inégalités sociales et régionales internes.",
+        "3) Pays les Moins Avancés (PMA) : Niger, Tchad, Burkina Faso. Caractéristiques : faible PIB/hab., IDH faible (< 0,55), économies peu diversifiées et vulnérabilité face aux aléas climatiques et aux défis sociaux."
       ],
-      "necessite_schema": true,
-      "description_schema": "Schema structurel representant la pyramide du developpement mondial avec les pays developpes au sommet, les pays emergents au milieu et les PMA a la base."
+      "necessite_schema": false
     },
     {
       "numero": 3,
-      "type": "Sujet_Examen",
-      "titre": "Etude de cas sur les inegalites spatiales au Senegal",
-      "enonce": "Au Senegal, la region de Dakar concentre plus de 60 % des activites industrielles et des services financiers du pays, alors que certaines regions rurales de l'interieur font face a l'enclavement et a un deficit d'infrastructures sanitaires. 1. Nommez ce phenomene geographique. 2. Quelles en sont les consequences sur les populations ? 3. Proposez deux solutions pour reduire ces desequilibres.",
+      "type": "Approfondissement",
+      "titre": "Expliquer les inégalités territoriales à l’intérieur du Sénégal",
+      "enonce": "Pourquoi parle-t-on de « macrocéphalie urbaine » au Sénégal ? Donne trois exemples concrets montrant le déséquilibre entre la région de Dakar et les régions de l'intérieur, puis propose deux mesures pour mieux équilibrer le territoire national.",
       "corrige_etapes": [
-        "Etape 1 : Nommer le phenomene : la macrocephalie urbaine et la fracture spatiale centre-peripherie.",
-        "Etape 2 : Decrire les consequences : exode rural, pression sur les services a Dakar, sous-developpement et pauvrete persistante dans les zones rurales enclavées.",
-        "Etape 3 : Suggérer des solutions : la politique d'amenagement du territoire, la decentralisation effective, l'investissement dans les infrastructures rurales (pistes de production, electrification, hopitaux)."
+        "1) Définition : la macrocéphalie urbaine désigne la concentration excessive de la population, des richesses et des services dans une seule métropole (Dakar) au détriment du reste du pays.",
+        "2) Trois exemples de déséquilibres : a) Sur 0,3 % du territoire, Dakar regroupe près d'un quart de la population sénégalaise ; b) Elle concentre la grande majorité des usines, des banques, des sièges d'entreprises et des emplois formels ; c) Les meilleurs hôpitaux, grandes universités et infrastructures de transport (port, aéroport, autoroutes, TER/BRT) y sont majoritairement regroupés par rapport à des régions comme Kédougou, Matam ou Sédhiou.",
+        "3) Deux mesures de rééquilibrage : investir dans les routes, l'électricité, les hôpitaux et les centres de formation professionnelle dans les régions intérieures ; créer des pôles économiques régionaux (agropoles au Centre, au Nord et en Casamance) pour fixer les jeunes sur place."
       ],
       "necessite_schema": false
     },
     {
       "numero": 4,
-      "type": "Application",
-      "titre": "Vrai ou Faux : Indicateurs et Realites",
-      "enonce": "Repondez par Vrai ou Faux et justifiez en une phrase : 1. La croissance economique garantit automatiquement le developpement humain. 2. Tous les pays du Sud connaissent la meme croissance economique. 3. Les inegalites n'existent que entre les pays et jamais a l'interieur d'un meme pays.",
+      "type": "Approfondissement",
+      "titre": "Analyser le rôle de la transformation locale et de l’éducation",
+      "enonce": "Montre en un paragraphe argumenté pourquoi l'éducation et la transformation locale des matières premières sont deux armes décisives pour permettre à un pays comme le Sénégal de sortir durablement de la dépendance économique.",
       "corrige_etapes": [
-        "Etape 1 : Faux. La croissance est quantitative, le developpement est qualitatif et depend de la redistribution.",
-        "Etape 2 : Faux. Il y a une fracture profonde entre les pays emergents dynamiques et les PMA en difficulte.",
-        "Etape 3 : Faux. Les inegalites internes (villes/campagnes, riches/pauvres) sont presentes dans tous les pays."
+        "1) Rôle de l'éducation et de la formation professionnelle : une population instruite et bien formée (ingénieurs, techniciens, agriculteurs modernes, médecins, entrepreneurs) innove, améliore la productivité économique, réduit la pauvreté et fait progresser directement l'IDH.",
+        "2) Rôle de la transformation locale : vendre de l'arachide brute, des phosphates bruts ou des mangues non transformées rapporte peu (détérioration des termes de l'échange). Transformer ces produits au Sénégal (huile raffinée, engrais, jus, conserves, industries pétrochimiques) multiplie la valeur ajoutée, crée des milliers d'emplois pour les jeunes et réduit la dépendance aux importations coûteuses.",
+        "3) Lien entre les deux : il faut des jeunes formés pour faire tourner les usines modernes et les entreprises locales."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "Sujet type BFEM — Dissertation géographique",
+      "enonce": "Sujet : Le monde contemporain reste marqué par de profondes inégalités de développement entre les pays et à l'intérieur des États. Après avoir montré comment on mesure ces inégalités et comment elles s'organisent dans le monde, tu analyseras leurs principales causes et les stratégies permettant de les réduire.",
+      "corrige_etapes": [
+        "Introduction : Constat d'un monde riche mais profondément inégalitaire. Problématique : comment mesure-t-on et observe-t-on les inégalités de développement dans le monde, quelles en sont les causes et quels leviers permettent de les réduire ? Annonce du plan en trois parties.",
+        "Partie I — Mesure et géographie des inégalités : limites du PIB/habitant seul et apport de l'IDH (PNUD, 1990 : espérance de vie, instruction, RNB/hab.) et des taux d'alphabétisation et de mortalité infantile. Géographie contrastée : pays développés du Nord (Triade, IDH > 0,88), pays émergents dynamiques mais inégaux (BRICS : Chine, Inde, Brésil, Afrique du Sud), pays en développement intermédiaires (Sénégal) et PMA (majoritairement en Afrique subsaharienne). Mention des inégalités internes (Dakar vs régions intérieures).",
+        "Partie II — Des causes multiples et cumulatives : héritage historique (colonisation, économies extraverties), mécanismes économiques (détérioration des termes de l'échange, dette extérieure, faible industrialisation), défis démographiques et politiques (pression sur les écoles et l'emploi, conflits, gouvernance) et contraintes naturelles (climat, enclavement).",
+        "Partie III — Les stratégies pour réduire les écarts : investissement dans le capital humain (éducation, formation des jeunes, santé), transformation locale des matières premières et aménagement équilibré des territoires, intégration régionale africaine (UEMOA, CEDEAO, ZLECAf) et coopération mondiale plus équitable (ODD 2030, commerce juste).",
+        "Conclusion : Bilan (les inégalités ne sont pas une fatalité mais le résultat de facteurs historiques et économiques surmontables). Ouverture : la réussite du développement au XXIe siècle devra aussi être durable et respectueuse du climat."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Sujet type BFEM — Commentaire de tableau statistique",
+      "enonce": "Document : Indicateurs comparés de développement de quatre pays dans le monde (ordres de grandeur récents, PNUD / Banque mondiale).\n- Norvège : PIB/hab. = 87 000 $ | IDH = 0,966 | Espérance de vie = 83 ans | Alphabétisation adultes = 99 %\n- Brésil : PIB/hab. = 10 200 $ | IDH = 0,760 | Espérance de vie = 73 ans | Alphabétisation adultes = 94 %\n- Sénégal : PIB/hab. = 1 700 $ | IDH = 0,517 | Espérance de vie = 68 ans | Alphabétisation adultes = 58 %\n- Niger : PIB/hab. = 620 $ | IDH = 0,394 | Espérance de vie = 62 ans | Alphabétisation adultes = 38 %\nQuestions : 1) Classe ces quatre pays du plus développé au moins développé et rattache chacun à sa grande catégorie (pays développé, pays émergent, pays en développement, PMA). 2) Calcule le rapport entre le PIB par habitant de la Norvège et celui du Sénégal, puis compare leur espérance de vie. 3) À partir du tableau, identifie deux domaines prioritaires sur lesquels le Sénégal doit agir pour augmenter rapidement son IDH.",
+      "corrige_etapes": [
+        "1) Classement et catégories : 1er Norvège (IDH 0,966 : pays développé du Nord) ; 2e Brésil (IDH 0,760 : pays émergent) ; 3e Sénégal (IDH 0,517 : pays en développement en transition) ; 4e Niger (IDH 0,394 : Pays le Moins Avancé / PMA).",
+        "2) Comparaison Norvège / Sénégal : Rapport du PIB/habitant = 87 000 / 1 700 = environ 51 fois plus élevé en Norvège qu'au Sénégal. Pour l'espérance de vie, l'écart est de 83 - 68 = 15 années de vie supplémentaires en moyenne en Norvège.",
+        "3) Deux priorités pour le Sénégal : d'une part, l'éducation et l'alphabétisation (58 % contre 94 % au Brésil et 99 % en Norvège : scolarisation universelle, alphabétisation des adultes et formation professionnelle) ; d'autre part, la création de richesses et d'emplois (PIB/hab. de 1 700 $) grâce à l'industrialisation, à la transformation agricole et à la valorisation des ressources, tout en poursuivant les progrès en santé (espérance de vie déjà portée à 68 ans)."
       ],
       "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "Que mesure principalement le PIB ?",
+      "question": "Que mesure précisément le Produit Intérieur Brut (PIB) d’un pays ?",
       "options": [
-        "Le niveau d'education d'une population",
-        "La valeur totale des biens et services produits sur un territoire",
-        "L'esperance de vie a la naissance",
-        "Le taux de pauvrete absolue"
+        "Le niveau d’instruction de la population",
+        "La valeur totale des biens et services produits sur son territoire en une année",
+        "Le nombre total d’habitants du pays",
+        "L’espérance de vie moyenne à la naissance"
       ],
       "correctIndex": 1,
-      "explanation": "Le PIB (Produit Interieur Brut) est l'indicateur quantitatif de la production economique globale d'un pays."
+      "explanation": "Le PIB est un indicateur strictement économique mesurant la production annuelle de richesses d'un pays."
     },
     {
-      "question": "Quel organisme international a cree l'Indice de Developpement Humain (IDH) ?",
+      "question": "Quelle organisation de l’ONU a créé l’Indice de Développement Humain (IDH) en 1990 ?",
       "options": [
-        "La Banque Mondiale",
-        "Le Fonds Monetaire International",
-        "Le Programme des Nations Unies pour le Developpement",
-        "L'Organisation Mondiale de la Sante"
+        "L’UNESCO",
+        "Le PNUD",
+        "L’OMS",
+        "La FAO"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le Programme des Nations Unies pour le Développement (PNUD) publie chaque année le classement mondial de l'IDH."
+    },
+    {
+      "question": "Lequel de ces indicateurs n’entre PAS directement dans le calcul de l’IDH ?",
+      "options": [
+        "L’espérance de vie à la naissance",
+        "Le niveau d’instruction (scolarisation)",
+        "Le Revenu National Brut par habitant",
+        "La superficie du pays en kilomètres carrés"
+      ],
+      "correctIndex": 3,
+      "explanation": "La superficie d'un pays n'a rien à voir avec son niveau de développement humain."
+    },
+    {
+      "question": "Un pays ayant un IDH de 0,920 appartient à quelle catégorie ?",
+      "options": [
+        "Pays à développement humain très élevé (pays développé)",
+        "Pays les Moins Avancés (PMA)",
+        "Pays à IDH faible",
+        "Pays sans croissance économique"
+      ],
+      "correctIndex": 0,
+      "explanation": "Au-dessus de 0,800, le développement humain est classé très élevé ; les pays développés dépassent généralement 0,880."
+    },
+    {
+      "question": "Quels pays composent historiquement le groupe des BRICS parmi les pays émergents ?",
+      "options": [
+        "Belgique, Roumanie, Italie, Canada, Suisse",
+        "Brésil, Russie, Inde, Chine, Afrique du Sud",
+        "Bénin, Rwanda, Irak, Chili, Sénégal",
+        "Burkina, République du Congo, Indonésie, Cuba, Soudan"
+      ],
+      "correctIndex": 1,
+      "explanation": "L'acronyme BRICS désigne historiquement le Brésil, la Russie, l'Inde, la Chine et l'Afrique du Sud."
+    },
+    {
+      "question": "Dans quelle région du monde se concentre la majorité des Pays les Moins Avancés (PMA) ?",
+      "options": [
+        "En Europe occidentale",
+        "En Amérique du Nord",
+        "En Afrique subsaharienne",
+        "En Océanie développée"
       ],
       "correctIndex": 2,
-      "explanation": "L'IDH a ete cree en 1990 par le PNUD pour evaluer le developpement sous l'angle qualitatif."
+      "explanation": "Sur environ 45 PMA recensés par l'ONU, plus de trente se situent en Afrique subsaharienne."
     },
     {
-      "question": "Quels sont les trois axes retenus pour calculer l'IDH ?",
+      "question": "Pourquoi l’Australie est-elle classée dans les pays du « Nord » économique ?",
       "options": [
-        "Agriculture, industrie, services",
-        "Sante/longevite, education/savoir, niveau de vie decent",
-        "PIB, PNB, inflation",
-        "Superficie, population, ressources naturelles"
+        "Parce qu’elle se situe au pôle Nord",
+        "Parce qu’elle possède un PIB par habitant et un IDH très élevés",
+        "Parce qu’elle est membre de l’Union européenne",
+        "Parce qu’elle n’a aucune industrie"
       ],
       "correctIndex": 1,
-      "explanation": "L'IDH combine la sante (esperance de vie), l'education (duree de scolarisation) et le revenu national brut par habitant."
+      "explanation": "La notion de « Nord » désigne le niveau de développement économique et social, non la latitude exacte."
     },
     {
-      "question": "Parmi ces pays, lequel fait partie des BRICS (pays emergents) ?",
+      "question": "Qu’est-ce qu’une économie extravertie héritée de la colonisation ?",
       "options": [
-        "Le Senegal",
-        "La France",
-        "Le Bresil",
-        "Le Niger"
+        "Une économie tournée vers l’exportation de matières premières brutes et l’importation de produits finis",
+        "Une économie qui interdit tout commerce avec l’étranger",
+        "Une économie exclusivement fondée sur l’informatique",
+        "Une économie sans aucune agriculture"
       ],
-      "correctIndex": 2,
-      "explanation": "Le Bresil est l'un des membres fondateurs des BRICS, aux cotés de la Russie, de l'Inde, de la Chine et de l'Afrique du Sud."
+      "correctIndex": 0,
+      "explanation": "L'extraversion rend les pays du Sud dépendants des cours mondiaux des matières premières et des produits manufacturés étrangers."
     },
     {
-      "question": "Que signifie l'acronyme PMA ?",
+      "question": "Que désigne la « macrocéphalie urbaine » au Sénégal ?",
       "options": [
-        "Pays a Moyenne Activite",
-        "Pays Moins Avances",
-        "Programme Mondial d'Aide",
-        "Production Mondiale Agricole"
-      ],
-      "correctIndex": 1,
-      "explanation": "Les PMA designent les Pays Moins Avances, qui font face aux defis structurels de developpement les plus graves."
-    },
-    {
-      "question": "Qu'appelle-t-on fracture spatiale a l'interieur d'un pays ?",
-      "options": [
-        "Une frontiere politique entre deux regions",
-        "L'ecart de developpement et d'equipements entre les metropoles et les peripheries rurales",
-        "La difference de climat entre le nord et le sud du pays",
-        "La separation des pouvoirs legislatif et executif"
+        "L’égalité parfaite entre toutes les régions du pays",
+        "La concentration excessive de la population, des industries et des services dans la région de Dakar",
+        "La disparition complète des villes au profit des villages",
+        "L’absence de port maritime au Sénégal"
       ],
       "correctIndex": 1,
-      "explanation": "La fracture spatiale reflete les desequilibres territoriaux, notamment l'opposition entre espaces urbains dynamiques et espaces ruraux marginalises."
+      "explanation": "Sur 0,3 % du territoire, Dakar concentre près d'un quart des Sénégalais et l'essentiel des activités modernes."
+    },
+    {
+      "question": "Que mesure le taux d’alphabétisation des adultes ?",
+      "options": [
+        "Le pourcentage d’adultes sachant lire et écrire un texte simple",
+        "Le nombre d’écoles primaires par kilomètre carré",
+        "Le revenu moyen d’une famille en FCFA",
+        "La part des exportations agricoles"
+      ],
+      "correctIndex": 0,
+      "explanation": "L'alphabétisation est un indicateur social majeur du niveau d'instruction d'une population."
+    },
+    {
+      "question": "Quel est l’intérêt majeur de la transformation locale des matières premières pour un pays en développement ?",
+      "options": [
+        "Diminuer le nombre d’emplois locaux",
+        "Créer de la valeur ajoutée, des emplois qualifiés et réduire la dépendance aux importations",
+        "Augmenter la détérioration des termes de l’échange",
+        "Supprimer les échanges régionaux"
+      ],
+      "correctIndex": 1,
+      "explanation": "Transformer sur place les produits agricoles et miniers permet de vendre des biens plus rentables et de développer l'industrie nationale."
+    },
+    {
+      "question": "Que sont les ODD adoptés par l’ONU à l’horizon 2030 ?",
+      "options": [
+        "Les Organisations de Défense Douanière",
+        "Les 17 Objectifs de Développement Durable visant à éradiquer la pauvreté et réduire les inégalités",
+        "Les Offices de Distribution de Données",
+        "Les Ordres de Déplacement Démographique"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les 17 ODD fixent un programme mondial commun contre la pauvreté, la faim, les inégalités et pour l'éducation, la santé et le climat."
     }
   ],
   "fiche_memo": [
-    "Le PIB mesure la richesse produite, tandis que l'IDH evalue le bien-etre humain (sante, education, revenu).",
-    "L'IDH varie de 0 a 1 ; plus il est proche de 1, plus le developpement humain est eleve.",
-    "Le monde contemporain n'est plus binaire (Nord/Sud) mais complexe : pays developpes, pays emergents et PMA.",
-    "Les pays emergents se caracterisent par une forte croissance economique et une insertion acceleree dans la mondialisation.",
-    "Les PMA souffrent de retards structurels et d'une grande vulnerabilite economique et climatique.",
-    "Les inegalites existent aussi a l'interieur des Etats entre centres urbains et espaces ruraux, ainsi qu'entre classes sociales."
+    "Ne pas confondre croissance économique (hausse quantitative du PIB) et développement humain (amélioration globale des conditions de vie).",
+    "L’IDH (PNUD, 1990), compris entre 0 et 1, associe 3 critères : espérance de vie, niveau d’instruction et RNB par habitant.",
+    "Indicateurs complémentaires essentiels : PIB/habitant, taux d’alphabétisation, mortalité infantile, accès à l’eau potable et à l’électricité.",
+    "Typologie mondiale : pays développés du Nord (Triade, IDH > 0,88), pays émergents (BRICS : Chine, Inde, Brésil, Afrique du Sud), pays en développement intermédiaires (Sénégal) et PMA (IDH < 0,55).",
+    "Causes des inégalités : héritage colonial (économies extraverties), détérioration des termes de l’échange, endettement, faible industrialisation, pression démographique, conflits et aléas climatiques.",
+    "Inégalités internes au Sénégal : macrocéphalie de Dakar (0,3 % du territoire, ~23 % de la population, majorité des industries et services) face aux régions intérieures.",
+    "Leviers de réduction des inégalités : éducation et formation professionnelle, santé, transformation locale des matières premières et aménagement équilibré du territoire.",
+    "Coopération et intégration : UEMOA, CEDEAO, ZLECAf en Afrique et Objectifs de Développement Durable (ODD 2030) à l’échelle mondiale."
   ],
   "lexique": [
     {
-      "terme": "PIB",
-      "definition": "Produit Interieur Brut : valeur totale des biens et services produites a l'interieur d'un pays donne au cours d'une annee."
+      "terme": "PIB (Produit Intérieur Brut)",
+      "definition": "Valeur totale des biens et services produits sur le territoire d'un pays au cours d'une année."
     },
     {
-      "terme": "IDH",
-      "definition": "Indice de Developpement Humain : indicateur composite mesurant la sante, l'education et le revenu par habitant."
+      "terme": "PIB par habitant",
+      "definition": "Richesse moyenne produite par habitant (PIB divisé par la population totale), utilisée pour comparer les niveaux économiques."
     },
     {
-      "terme": "Pays emergent",
-      "definition": "Pays dont la croissance economique est forte et dont le niveau de vie et les structures se rapprochent de ceux des pays developpes."
+      "terme": "IDH (Indice de Développement Humain)",
+      "definition": "Indicateur du PNUD compris entre 0 et 1 mesurant le développement selon l'espérance de vie, l'instruction et le niveau de vie."
     },
     {
-      "terme": "PMA",
-      "definition": "Pays Moins Avances : categorie de pays les plus pauvres de la planete selon l'ONU."
+      "terme": "Taux d’alphabétisation",
+      "definition": "Pourcentage de la population adulte (15 ans et plus) capable de lire et d'écrire."
     },
     {
-      "terme": "Fracture spatiale",
-      "definition": "Ingegalite de developpement et d'amenagement entre differents territoires d'un meme pays."
+      "terme": "Pays émergent",
+      "definition": "Pays du Sud connaissant une forte croissance économique et une industrialisation rapide (ex. Chine, Inde, Brésil, Afrique du Sud)."
     },
     {
-      "terme": "Macrocephalie urbaine",
-      "definition": "Developpement demographique et economique disproportionne d'une seule ville (souvent la capitale) par rapport au reste du pays."
+      "terme": "PMA (Pays les Moins Avancés)",
+      "definition": "Catégorie de l'ONU regroupant les pays les plus pauvres et les plus vulnérables économiquement et socialement."
+    },
+    {
+      "terme": "Termes de l’échange",
+      "definition": "Rapport entre les prix des produits exportés par un pays et les prix des produits qu'il importe."
+    },
+    {
+      "terme": "Macrocéphalie urbaine",
+      "definition": "Concentration disproportionnée de la population, des richesses et des infrastructures dans une seule grande ville (comme Dakar au Sénégal)."
+    },
+    {
+      "terme": "ZLECAf",
+      "definition": "Zone de Libre-Échange Continentale Africaine destinée à stimuler le commerce intra-africain et l'industrialisation."
+    },
+    {
+      "terme": "ODD (Objectifs de Développement Durable)",
+      "definition": "Ensemble de 17 objectifs adoptés par l'ONU pour 2030 afin d'éradiquer la pauvreté, protéger la planète et réduire les inégalités."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Indicateurs",
+      "front": "Quels sont les trois critères qui composent l’IDH ?",
+      "back": "1) Santé (espérance de vie à la naissance) ; 2) Éducation (durée de scolarisation / alphabétisation) ; 3) Niveau de vie (RNB par habitant en PPA)."
+    },
+    {
+      "tag": "Définition",
+      "front": "Quelle différence y a-t-il entre croissance économique et développement ?",
+      "back": "La croissance est quantitative (augmentation du PIB) ; le développement est qualitatif et inclut la santé, l'éducation et le bien-être de tous."
+    },
+    {
+      "tag": "Typologie",
+      "front": "Quelles sont les trois grandes catégories de pays dans le monde actuel ?",
+      "back": "Les pays développés du Nord (Triade, IDH > 0,88), les pays émergents (BRICS) et les pays en développement / PMA (IDH < 0,55)."
+    },
+    {
+      "tag": "Causes",
+      "front": "Qu’est-ce que la détérioration des termes de l’échange ?",
+      "back": "Le fait que les matières premières brutes exportées par le Sud se vendent peu cher alors que les produits industriels importés coûtent toujours plus cher."
+    },
+    {
+      "tag": "Sénégal",
+      "front": "Comment se manifestent les inégalités territoriales au Sénégal ?",
+      "back": "Par la macrocéphalie de Dakar (0,3 % du territoire mais ~23 % de la population et l'essentiel des industries/services) face aux régions intérieures."
+    },
+    {
+      "tag": "Solutions",
+      "front": "Citez quatre leviers majeurs pour réduire les inégalités de développement.",
+      "back": "Investir dans l'éducation et la santé, transformer localement les matières premières, équilibrer l'aménagement du territoire et renforcer l'intégration africaine (ZLECAf)."
     }
   ],
   "metadata_future": {
     "wolof_pret": false
-  },
-  "partie": "Programme officiel",
-  "resume_court": "Ce chapitre analyse les mutations de la geographie economique mondiale en distinguant croissance et developpement, en cartographiant les pays developpes, emergents et PMA, et en mettant en lumiere les inegalites spatiales et sociales au sein des Etats."
+  }
 }

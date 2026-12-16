@@ -5366,1900 +5366,3276 @@ export const GENERATED_CHAPTERS_RAW = [
   {
     "id": "3eme-fr-01-phrase-subordination",
     "niveau": "3eme",
-    "serie": "Tronc commun (BFEM)",
+    "serie": "Collège — BFEM",
     "matiere": "francais",
     "numero_chapitre": 1,
     "titre_chapitre": "La phrase simple, la phrase complexe et la subordination",
     "duree_heures": 4,
+    "partie": "Partie 1 : Étude de la langue",
+    "resume_court": "Maîtriser l’analyse logique de la phrase complexe au BFEM : distinguer juxtaposition, coordination et subordination, identifier la nature et la fonction des subordonnées relatives, complétives et circonstancielles, et choisir le bon mode verbal.",
     "objectifs_pedagogiques": [
-      "Identifier la nature et la fonction de chaque proposition dans une phrase complexe.",
-      "Maîtriser les procédés de liaison entre propositions : juxtaposition, coordination et subordination.",
-      "Analyser avec rigueur les subordonnées relatives, complétives et interrogatives indirectes.",
-      "Maîtriser les nuances et les modes verbaux employés dans les subordonnées circonstancielles."
+      "Distinguer une phrase simple d’une phrase complexe en repérant les verbes conjugués et les propositions.",
+      "Différencier avec rigueur les trois procédés de liaison : juxtaposition, coordination et subordination.",
+      "Analyser la nature et la fonction grammaticale des propositions subordonnées relatives, complétives et interrogatives indirectes.",
+      "Identifier les valeurs logiques (temps, cause, conséquence, but, condition, opposition, concession) et les modes verbaux des subordonnées circonstancielles.",
+      "Transformer une phrase simple en phrase complexe (et inversement) pour enrichir son expression écrite au BFEM."
     ],
     "prerequis": [
-      "Notion de phrase simple, sujet, verbe, attribut et compléments d'objet.",
-      "Reconnaissance des natures de mots (classes grammaticales) et de leurs fonctions.",
-      "Connaissance des conjonctions de coordination et des subordonnants courants."
+      "Savoir repérer le verbe conjugué et le sujet dans une phrase simple.",
+      "Connaître les principales fonctions grammaticales (COD, COI, complément du nom, complément circonstanciel).",
+      "Reconnaître les conjonctions de coordination (mais, ou, et, donc, or, ni, car) et les signes de ponctuation."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Combien de propositions contient la phrase suivante : « Le train de Thiès arriva à l’heure, mais les voyageurs restèrent sur le quai parce qu’une pluie soudaine tombait » ?",
+        "options": [
+          "Deux propositions",
+          "Trois propositions",
+          "Quatre propositions",
+          "Une seule proposition"
+        ],
+        "correctIndex": 1,
+        "explanation": "Il y a trois verbes conjugués (« arriva », « restèrent », « tombait »), donc trois propositions : deux indépendantes coordonnées par « mais » et une subordonnée circonstancielle de cause introduite par « parce qu’ »."
+      },
+      {
+        "question": "Dans la phrase « Le livre que Fatou a emprunté à la bibliothèque de Dakar est passionnant », quelle est la nature de la proposition « que Fatou a emprunté à la bibliothèque de Dakar » ?",
+        "options": [
+          "Proposition subordonnée complétive conjonctive",
+          "Proposition subordonnée relative",
+          "Proposition subordonnée circonstancielle de cause",
+          "Proposition indépendante coordonnée"
+        ],
+        "correctIndex": 1,
+        "explanation": "Elle est introduite par le pronom relatif « que », qui reprend l’antécédent nominal « Le livre » : c’est donc une proposition subordonnée relative, complément de l’antécédent « livre »."
+      },
+      {
+        "question": "Quel mode verbal emploie-t-on obligatoirement après la locution conjonctive « bien que » ?",
+        "options": [
+          "L’indicatif",
+          "Le conditionnel",
+          "Le subjonctif",
+          "L’impératif"
+        ],
+        "correctIndex": 2,
+        "explanation": "Les locutions conjonctives de concession « bien que » et « quoique » commandent toujours le mode subjonctif (ex. : « bien qu’il soit fatigué »)."
+      }
     ],
     "sections": [
       {
-        "titre": "1. Analyse logique : nature et fonction des propositions",
+        "titre": "1. De la phrase simple à la phrase complexe : juxtaposition et coordination",
         "explication_complete": [
-          "L'étude de la phrase complexe constitue l'un des piliers de l'épreuve de français au BFEM. Contrairement à la phrase simple qui ne comporte qu'un seul verbe conjugué (et donc une seule proposition), la phrase complexe en contient au moins deux, introduisant ainsi autant de propositions qu'il y a de noyaux verbaux.",
-          "Le passage de la phrase simple à la phrase complexe s'opère par trois procédés syntaxiques fondamentaux : la juxtaposition, la coordination et la subordination. La juxtaposition relie les propositions par un simple signe de ponctuation (virgule, point-virgule, deux-points), établissant une relation de sens implicite. La coordination les unit au moyen d'une conjonction de coordination (mais, ou, et, donc, or, ni, car) ou d'un adverbe de liaison (cependant, puis, ensuite), conférant une autonomie syntaxique équivalente aux propositions coordonnées.",
-          "La subordination, quant à elle, introduit une hiérarchie syntaxique. La proposition subordonnée dépend d'une proposition principale (ou matrice) dont elle complète ou modifie le sens. Elle ne peut être isolée et remplit une fonction grammaticale précise à l'égard de la principale ou d'un de ses éléments."
+          "En grammaire française, la proposition est un groupe de mots organisé autour d’un verbe noyau, le plus souvent conjugué. Une phrase simple ne contient qu’un seul verbe conjugué et ne comporte donc qu’une seule proposition, appelée proposition indépendante. Par exemple, « Les élèves de 3ème révisent sérieusement au CDI du collège » est une phrase simple, même si elle est longue et comporte plusieurs compléments. À l’inverse, une phrase complexe comporte au moins deux verbes conjugués, et donc au moins deux propositions reliées entre elles selon un rapport d’égalité ou de dépendance.",
+          "Lorsque deux propositions indépendantes ont le même statut syntaxique (aucune ne dépend de l’autre), elles peuvent être reliées par juxtaposition ou par coordination. La juxtaposition consiste à placer les propositions côte à côte en les séparant uniquement par un signe de ponctuation faible : une virgule, un point-virgule ou deux-points. Par exemple : « Le soleil se couche sur la Corniche de Dakar ; la brise marine rafraîchit enfin les rues. » Même si aucun mot de liaison n’apparaît, le lecteur perçoit un lien logique implicite (simultanéité, cause ou conséquence).",
+          "La coordination relie des propositions de même nature grammaticale à l’aide d’une conjonction de coordination (mais, ou, et, donc, or, ni, car) ou d’un adverbe de liaison (puis, ensuite, cependant, pourtant, en effet, toutefois). Contrairement à la juxtaposition, la coordination explicite clairement la relation logique : l’addition (et), l’opposition (mais, cependant), la cause (car), la conséquence (donc) ou le choix (ou). Par exemple : « Moussa a bien relu sa copie, donc il a évité les fautes d’accord. »",
+          "Dans une épreuve de BFEM (Texte Suivi de Questions ou Dictée-Questions), la première étape de l’analyse logique consiste toujours à compter les verbes conjugués, puis à délimiter les frontières de chaque proposition par des crochets. Attention aux verbes à l’infinitif ou au participe employés seuls : sauf cas particulier des propositions infinitives ou participiales, ils ne forment pas de proposition autonome autour d’un verbe conjugué. Maîtriser la différence entre juxtaposition, coordination et subordination permet également d’éviter les phrases hachées en rédaction."
         ],
         "encadres": [
           {
             "type": "REGLE",
-            "titre": "Définition de la proposition et liens syntaxiques",
-            "contenu": "Une proposition s'articule autour d'un verbe conjugué. Dans une phrase complexe, les propositions peuvent être juxtaposées (séparées par une ponctuation), coordonnées (reliées par une conjonction de coordination) ou subordonnées (introduites par un subordonnant et dépendantes d'une principale)."
+            "titre": "Compter les propositions et identifier les liens d’égalité",
+            "contenu": "En règle générale, il y a autant de propositions que de verbes conjugués. Deux propositions indépendantes séparées par une virgule, un point-virgule ou deux-points sont juxtaposées. Deux propositions indépendantes reliées par mais, ou, et, donc, or, ni, car (ou un adverbe de liaison) sont coordonnées."
           },
           {
             "type": "METHODE",
-            "titre": "Méthode pour l'analyse logique au BFEM",
-            "contenu": "1. Compter les verbes conjugués pour déterminer le nombre de propositions.\n2. Repérer les signes de ponctuation ou les connecteurs (conjonctions, pronoms relatifs, subordonnants).\n3. Isoler chaque proposition en précisant si elle est indépendante, principale ou subordonnée.\n4. Pour chaque subordonnée, indiquer sa nature exacte (sa classe grammaticale) et sa fonction par rapport à la principale ou au mot qu'elle complète."
+            "titre": "Démarche en 4 étapes pour faire l’analyse logique au BFEM",
+            "contenu": "1. Souligner tous les verbes conjugués de la phrase. 2. Encadrer les mots de liaison (ponctuation, conjonctions de coordination, subordonnants). 3. Délimiter chaque proposition avec des crochets. 4. Nommer la nature (indépendante, principale, subordonnée) et la fonction exacte de chaque proposition."
           }
         ],
-        "formules": [
-          "Nombre de propositions = Nombre de verbes conjugués",
-          "Proposition subordonnée = Subordonnant + Proposition dépendante"
-        ]
+        "formules": []
       },
       {
-        "titre": "2. Subordonnées circonstancielles et modes",
+        "titre": "2. Les propositions subordonnées relatives : expanser le nom avec précision",
         "explication_complete": [
-          "Les propositions subordonnées circonstancielles expriment les différentes circonstances de l'action principale : le temps, la cause, la conséquence, le but, la concession, l'opposition ou la condition. Elles occupent la fonction de complément circonstanciel du verbe de la proposition principale et sont généralement déplaçables et supprimables.",
-          "L'une des difficultés majeures réside dans le choix du mode verbal (indicatif, subjonctif ou conditionnel) exigé par la conjonction ou la locution conjonctive de subordination. Par exemple, la cause s'exprime traditionnellement à l'indicatif (parce que, puisque), tandis que le but et la condition exigent le subjonctif (afin que, à condition que) ou le conditionnel selon la nuance apportée.",
-          "Dans le contexte de rédaction des copies de français au BFEM, la maîtrise des nuances de cause et de conséquence permet d'éviter les confusions fréquentes entre des locutions proches comme 'si bien que' (conséquence, indicatif) et 'pour que' (but, subjonctif)."
+          "Contrairement à la juxtaposition et à la coordination, la subordination établit une hiérarchie entre deux propositions : une proposition principale (qui porte l’idée essentielle) et une proposition subordonnée (qui dépend de la principale et ne peut pas fonctionner seule comme phrase complète). La proposition subordonnée relative est l’une des subordonnées les plus fréquentes. Elle sert à compléter ou préciser un nom ou un pronom placé avant elle dans la principale, que l’on appelle son antécédent.",
+          "La proposition subordonnée relative est introduite par un pronom relatif simple (qui, que, quoi, dont, où) ou composé (lequel, laquelle, auquel, duquel, auxquels, desquelles). Ce pronom relatif joue un double rôle capital : d’une part, il relie la subordonnée à la principale ; d’autre part, il remplace l’antécédent et occupe une fonction précise à l’intérieur de la subordonnée relative. Ainsi, « qui » est presque toujours sujet du verbe de la relative, « que » est COD, « dont » est complément du nom, COI ou complément d’agent, et « où » est complément circonstanciel de lieu ou de temps.",
+          "La fonction globale de la proposition subordonnée relative par rapport à la principale est toujours la même lorsqu’elle possède un antécédent : elle est complément de l’antécédent (expansion du nom), au même titre qu’un adjectif épithète ou un complément du nom. On distingue parfois la relative déterminative (indispensable au sens, sans virgule : « Les candidats qui travaillent régulièrement réussissent au BFEM ») et la relative explicative (encadrée de virgules, supprimable : « Le fleuve Sénégal, qui prend sa source en Guinée, traverse Saint-Louis »).",
+          "En 3ème, il faut également savoir éviter le piège classique de la confusion entre le pronom relatif « que » et la conjonction de subordination « que ». Le test est infaillible : si « que » est placé juste après un nom (ou un pronom) qu’il reprend, c’est un pronom relatif introduisant une subordonnée relative ; s’il est placé après un verbe (comme penser, dire, espérer, croire), c’est une conjonction de subordination introduisant une subordonnée complétive."
+        ],
+        "encadres": [
+          {
+            "type": "EXEMPLE_RESOLU",
+            "titre": "Analyser une relative et la fonction de son pronom relatif",
+            "contenu": "Phrase : « La pirogue dont le pêcheur répare les filets appareillera demain à Cayar. » Principale : « La pirogue [...] appareillera demain à Cayar. » Subordonnée relative : « dont le pêcheur répare les filets », introduite par le pronom relatif « dont », complément de l’antécédent « pirogue ». À l’intérieur de la relative, « dont » (= de la pirogue) est complément du nom « filets »."
+          },
+          {
+            "type": "ATTENTION",
+            "titre": "Ne pas confondre « que » relatif et « que » conjonction",
+            "contenu": "Dans « Le roman que je lis est émouvant », « que » suit le nom « roman » : c’est une subordonnée relative. Dans « Je sais que ce roman est émouvant », « que » suit le verbe « sais » : c’est une subordonnée complétive conjonctive."
+          }
+        ],
+        "formules": []
+      },
+      {
+        "titre": "3. Les propositions subordonnées complétives et interrogatives indirectes",
+        "explication_complete": [
+          "La proposition subordonnée complétive est une proposition essentielle qui complète directement un verbe de la principale. Contrairement aux circonstancielles, elle ne peut généralement ni être supprimée ni être déplacée sans rendre la phrase incorrecte ou incomplète. Sa fonction la plus courante est celle de complément d’objet direct (COD) du verbe principal, mais elle peut aussi être sujet, attribut du sujet ou complément d’objet indirect (COI).",
+          "La complétive conjonctive pure est introduite par la conjonction de subordination « que » (ou « à ce que », « de ce que »). Le mode du verbe dans la complétive dépend du sens du verbe de la principale : on emploie l’indicatif après les verbes de déclaration, d’opinion ou de certitude à la forme affirmative (dire, affirmer, constater, penser, savoir : « Le professeur annonce que la dictée commencera à huit heures »). On emploie le subjonctif après les verbes de volonté, d’obligation, de souhait, de sentiment ou de doute (vouloir, exiger, craindre, regretter, douter, il faut que : « Les parents souhaitent que leurs enfants réussissent l’examen »).",
+          "La proposition subordonnée interrogative indirecte appartient à la famille des complétives. Elle rapporte une question de manière indirecte après un verbe exprimant l’interrogation, l’ignorance ou la recherche (demander, se demander, ignorer, chercher à savoir, ne pas savoir). Elle se termine par un point simple, jamais par un point d’interrogation, et ne présente pas d’inversion du sujet. Si la question porte sur toute la phrase (interrogation totale), elle est introduite par la conjonction « si » (« Le surveillant demande si tous les élèves sont présents »).",
+          "Si la question porte sur un élément précis (interrogation partielle), la subordonnée interrogative indirecte est introduite par un mot interrogatif : adverbe (où, quand, comment, pourquoi, combien), pronom interrogatif (qui, ce que, lequel) ou déterminant interrogatif (quel, quelle). Par exemple : « Aminata ignore comment résoudre cette équation. » Dans tous les cas, sa fonction grammaticale est COD du verbe principal. Attention à ne pas confondre le « si » de l’interrogative indirecte (qui suit un verbe comme « demander ») avec le « si » de la subordonnée circonstancielle de condition."
         ],
         "encadres": [
           {
             "type": "REGLE",
-            "titre": "Modes des subordonnées circonstancielles",
-            "contenu": "- Cause (parce que, puisque) : Indicatif.\n- Conséquence (si bien que, de sorte que) : Indicatif.\n- But (afin que, de peur que) : Subjonctif.\n- Concession / Opposition (bien que, alors que) : Subjonctif (concession) ou Indicatif (opposition).\n- Condition (si, à condition que) : Indicatif (après si) ou Subjonctif (après locutions conjonctives)."
+            "titre": "Indicatif ou subjonctif dans la complétive par « que »",
+            "contenu": "Verbe principal de certitude, perception ou déclaration (affirmatif) → Indicatif (« Je sais qu’il vient »). Verbe principal de volonté, doute, crainte, souhait, sentiment ou tournure impersonnelle d’obligation → Subjonctif (« Je crains qu’il ne soit en retard », « Il faut que tu révises »)."
+          },
+          {
+            "type": "ATTENTION",
+            "titre": "Deux erreurs fréquentes sur l’interrogative indirecte",
+            "contenu": "1. Ne jamais mettre de point d’interrogation à la fin d’une interrogative indirecte (« Il demande où tu vas. »). 2. Ne pas confondre « si » interrogatif (« Je demande si tu viens » = COD) et « si » conditionnel (« Si tu viens, nous réviserons » = CC de condition)."
+          }
+        ],
+        "formules": []
+      },
+      {
+        "titre": "4. Les propositions subordonnées circonstancielles : nuances logiques et modes verbaux",
+        "explication_complete": [
+          "Les propositions subordonnées circonstancielles précisent les circonstances de l’action exprimée dans la proposition principale. Elles sont introduites par une conjonction ou une locution conjonctive de subordination qui indique clairement la nuance logique. En général, elles sont déplaçables et supprimables (sauf certaines consécutives liées à un mot corrélateur comme « si... que » ou « tellement... que »). En classe de 3ème, sept grandes circonstances doivent être parfaitement maîtrisées pour le BFEM.",
+          "Les circonstancielles de temps situent l’action dans la durée : antériorité (avant que + subjonctif, jusqu’à ce que + subjonctif), simultanéité (quand, lorsque, pendant que, tandis que + indicatif) et postériorité (après que + indicatif, dès que, aussitôt que + indicatif). Les circonstancielles de cause expliquent l’origine du fait (parce que, puisque, comme, vu que, attendu que + indicatif ; non que + subjonctif). Les circonstancielles de conséquence expriment le résultat (de sorte que, si bien que, si... que, tellement... que, tant... que + indicatif ; trop... pour que + subjonctif).",
+          "Les circonstancielles de but indiquent l’objectif recherché ou l’effet à éviter (pour que, afin que, de peur que, de crainte que) et commandent toujours le subjonctif. Les circonstancielles de condition (ou d’hypothèse) posent une condition nécessaire à la réalisation de l’action principale : elles emploient « si » suivi de l’indicatif (jamais du conditionnel juste après « si » !), ou bien « à condition que », « pourvu que », « à moins que » suivis du subjonctif, ou encore « au cas où » suivi du conditionnel.",
+          "Enfin, il faut distinguer l’opposition (qui met en contraste deux faits indépendants, avec « alors que », « tandis que » + indicatif) et la concession (où la cause ne produit pas l’effet attendu, avec « bien que », « quoique », « sans que » + subjonctif, ou « même si » + indicatif). Par exemple : « Bien que la chaleur soit intense à Kaolack, les élèves poursuivent leurs révisions avec courage. » Savoir employer ces connecteurs avec le bon mode verbal donne immédiatement de la rigueur et de la fluidité aux rédactions du BFEM."
+        ],
+        "encadres": [
+          {
+            "type": "METHODE",
+            "titre": "Tableau mental des modes dans les circonstancielles",
+            "contenu": "Toujours SUBJONCTIF : avant que, jusqu’à ce que (temps) ; pour que, afin que, de peur que (but) ; bien que, quoique (concession) ; à condition que, pourvu que, à moins que (condition). Toujours INDICATIF : quand, lorsque, après que, parce que, puisque, comme, alors que, tandis que, même si, si (condition)."
           },
           {
             "type": "EXEMPLE_RESOLU",
-            "titre": "Analyse d'une circonstancielle de cause",
-            "contenu": "Phrase : 'Les élèves ont révisé avec ardeur parce que l'examen approche.'\n- Proposition principale : 'Les élèves ont révisé avec ardeur'.\n- Proposition subordonnée circonstancielle de cause : 'parce que l'examen approche'.\n- Nature : Proposition subordonnée conjonctive, introduite par la locution 'parce que'.\n- Fonction : Complément circonstanciel de cause du verbe 'ont révisé'."
-          },
-          {
-            "type": "ATTENTION",
-            "titre": "Piège fréquent sur le mode après 'à condition que'",
-            "contenu": "Ne jamais employer l'indicatif après la locution 'à condition que'. On écrit : 'Je viendrai à condition que tu m'invites' (au subjonctif présent), et non 'à condition que tu m'invites' avec un futur."
+            "titre": "Transformer un complément circonstanciel nominal en subordonnée",
+            "contenu": "Phrase simple : « À cause de la pluie, le match de navétanes a été reporté. » Transformation en subordonnée circonstancielle de cause : « Comme il pleuvait abondamment (ou : Parce qu’il pleuvait), le match de navétanes a été reporté. » On remplace le groupe nominal par un subordonnant + un verbe conjugué."
           }
         ],
-        "formules": [
-          "Subordonnée circonstancielle = Locution conjonctive + Verbe conjugué au mode requis"
-        ]
-      },
-      {
-        "titre": "3. L’interrogative indirecte et autres subordonnées nominales",
-        "explication_complete": [
-          "La phrase complexe intègre également des subordonnées qui jouent le rôle d'un groupe nominal au sein de la phrase, à l'instar des propositions subordonnées complétives conjonctives (introduites par 'que') et des propositions subordonnées interrogatives indirectes.",
-          "L'interrogative indirecte dépend d'un verbe exprimant une interrogation, un doute ou une recherche d'information (demander, ignorer, savoir, se demander). Elle n'est encadrée par aucun point d'interrogation et se place après la matrice. Elle est introduite par un pronom interrogatif (qui, que, quoi, lequel), un adjectif interrogatif (quel), un adverbe interrogatif (comment, où, quand, pourquoi) ou par la conjonction 'si' dans le cas d'une question totale.",
-          "Sur le plan syntaxique, la subordonnée interrogative indirecte assume la fonction de complément d'objet direct (COD) du verbe introducteur. Il convient de veiller rigoureusement à l'absence d'inversion du sujet dans la subordonnée interrogative indirecte par rapport à l'interrogative directe."
-        ],
-        "encadres": [
-          {
-            "type": "REGLE",
-            "titre": "Structure de l'interrogative indirecte",
-            "contenu": "Verbe introducteur (ex: savoir, demander) + Mot interrogatif (ou 'si') + Sujet + Verbe.\nExemple : 'Je me demande quand le train pour Saint-Louis partira.'"
-          },
-          {
-            "type": "ATTENTION",
-            "titre": "Inversion du sujet interdite",
-            "contenu": "Dans l'interrogative indirecte, l'ordre sujet-verbe est direct. Il est incorrect d'écrire : 'Il demande quand part le train'. Il faut écrire : 'Il demande quand le train part'."
-          }
-        ],
-        "formules": [
-          "Interrogative indirecte = Verbe de questionnement + Mot interrogatif (ou si) + Sujet + Verbe"
-        ]
+        "formules": []
       }
     ],
     "exercices": [
       {
         "numero": 1,
         "type": "Application",
-        "titre": "Reconnaissance des types de liaison",
-        "enonce": "Dans les phrases suivantes extraites de chroniques sénégalaises, identifiez le nombre de propositions, puis indiquez si la liaison entre elles est une juxtaposition, une coordination ou une subordination : \n1. Fatou prépare le thiébou dien, pendant que les enfants jouent dans la cour de la concession.\n2. Le car rapide s'est arrêté brusquement ; le chauffeur a descendu pour réparer le pneu.\n3. Les étudiants manifestent de la détermination et ils réussiront brillamment au BFEM.",
+        "titre": "Identifier phrase simple, juxtaposition, coordination et subordination",
+        "enonce": "Indiquez si chacune des phrases suivantes est simple ou complexe. Pour les phrases complexes, précisez le procédé de liaison entre les propositions (juxtaposition, coordination ou subordination).\n1. Les pêcheurs de Guet-Ndar réparent leurs filets sur la plage dès l’aube.\n2. Le ciel s’assombrit brutalement ; les marchandes rangent aussitôt leurs étals.\n3. Ibrahima a révisé ses leçons toute la semaine, donc il aborde le devoir sereinement.\n4. Nous savons que la persévérance mène toujours à la réussite.",
         "corrige_etapes": [
-          "Phrase 1 : Deux verbes (prépare, jouent). 2 propositions. Liaison par 'pendant que' -> Subordination.",
-          "Phrase 2 : Deux verbes (s'est arrêté, a descendu). 2 propositions. Liaison par un point-virgule (;) -> Juxtaposition.",
-          "Phrase 3 : Deux verbes (manifestent, réussiront). 2 propositions. Liaison par la conjonction 'et' précédée d'une virgule -> Coordination."
+          "1. Un seul verbe conjugué (« réparent ») : c’est une phrase simple (une seule proposition indépendante).",
+          "2. Deux verbes conjugués (« s’assombrit », « rangent ») séparés par un point-virgule : phrase complexe formée de deux propositions indépendantes juxtaposées.",
+          "3. Deux verbes conjugués (« a révisé », « aborde ») reliés par la conjonction de coordination « donc » : phrase complexe formée de deux propositions indépendantes coordonnées.",
+          "4. Deux verbes conjugués (« savons », « mène ») reliés par la conjonction de subordination « que » : phrase complexe par subordination (une principale et une subordonnée complétive)."
         ],
         "necessite_schema": false
       },
       {
         "numero": 2,
         "type": "Application",
-        "titre": "Analyse logique de subordonnées relatives et complétives",
-        "enonce": "Analysez la nature et la fonction exacte des propositions subordonnées soulignées dans l'extrait suivant : \n'Le proviseur annonça <u>que les résultats du concours seraient proclamés lundi</u>. C'est un événement <u>qui mobilise toute la ville de Thiès</u>.'",
+        "titre": "Distinguer subordonnée relative et subordonnée complétive",
+        "enonce": "Dans chaque phrase, soulignez la proposition subordonnée introduite par « que », dites s’il s’agit d’une subordonnée relative ou d’une subordonnée complétive, puis indiquez sa fonction grammaticale.\n1. Le proviseur espère que les résultats du BFEM progresseront cette année.\n2. Le conte que grand-mère nous a raconté hier soir parlait de Leuk le Lièvre.\n3. Tout le monde constate que la propreté du collège est l’affaire de chacun.\n4. Les conseils que tu m’as donnés m’ont beaucoup aidé.",
         "corrige_etapes": [
-          "Première subordonnée ('que les résultats... lundi') : Nature : Proposition subordonnée conjonctive introduite par 'que'. Fonction : Complément d'objet direct (COD) du verbe 'annonça'.",
-          "Seconde subordonnée ('qui mobilise... Thiès') : Nature : Proposition subordonnée relative introduite par le pronom relatif 'qui'. Fonction : Complément de l'antécédent 'un événement'."
+          "1. « que les résultats du BFEM progresseront cette année » : introduite par la conjonction « que » après le verbe « espère » → subordonnée complétive conjonctive, COD du verbe « espère ».",
+          "2. « que grand-mère nous a raconté hier soir » : introduite par le pronom relatif « que » après le nom « conte » → subordonnée relative, complément de l’antécédent « conte ».",
+          "3. « que la propreté du collège est l’affaire de chacun » : introduite par la conjonction « que » après le verbe « constate » → subordonnée complétive conjonctive, COD du verbe « constate ».",
+          "4. « que tu m’as donnés » : introduite par le pronom relatif « que » après le nom « conseils » → subordonnée relative, complément de l’antécédent « conseils »."
         ],
         "necessite_schema": false
       },
       {
         "numero": 3,
         "type": "Approfondissement",
-        "titre": "Maîtrise des subordonnées circonstancielles et des modes",
-        "enonce": "Mettez le verbe entre parenthèses au mode et au temps qui conviennent, puis justifiez votre choix : \n1. Bien que la saison des pluies (commencer), les agriculteurs attendent encore de nouvelles semences à l'hypermarché de Dakar.\n2. Le conseil municipal a voté le budget afin que les travaux de voirie (être) achevés avant l'hivernage.",
+        "titre": "Choisir le bon mode verbal dans les subordonnées circonstancielles",
+        "enonce": "Conjuguez les verbes entre parenthèses au mode et au temps qui conviennent (indicatif ou subjonctif présent) et justifiez chaque choix en nommant la nuance circonstancielle.\n1. Les élèves travaillent en groupe afin que chacun (comprendre) la leçon.\n2. Bien qu’il (faire) très chaud à Tambacounda, les ouvriers ne ralentissent pas.\n3. Après que le professeur (expliquer) la consigne, la classe se met au travail.\n4. Nous irons visiter l’île de Gorée à condition que la mer (être) calme.",
         "corrige_etapes": [
-          "Phrase 1 : Le verbe 'commencer' doit être conjugué au subjonctif présent ('commence') car la locution conjonctive 'bien que' exprime la concession et exige le subjonctif.",
-          "Phrase 2 : Le verbe 'être' doit être conjugué au subjonctif présent ('soient') car la locution conjonctive 'afin que' exprime le but et impose l'emploi du subjonctif."
+          "1. « comprenne » (subjonctif présent) : « afin que » introduit une subordonnée circonstancielle de but, qui exige toujours le subjonctif.",
+          "2. « fasse » (subjonctif présent) : « Bien que » introduit une subordonnée circonstancielle de concession, qui exige toujours le subjonctif.",
+          "3. « a expliqué » (indicatif passé composé, ou « explique » au présent) : « Après que » introduit une subordonnée circonstancielle de temps (postériorité) et commande l’indicatif (fait accompli et réel).",
+          "4. « soit » (subjonctif présent) : « à condition que » introduit une subordonnée circonstancielle de condition et commande le subjonctif."
         ],
         "necessite_schema": false
       },
       {
         "numero": 4,
-        "type": "Sujet_Examen",
-        "titre": "Transformation et analyse type BFEM",
-        "enonce": "Transformez l'interrogative directe suivante en interrogative indirecte introduite par le verbe 'Le jury demande' : 'Où les candidats ont-ils déposé leurs dossiers de candidature pour le BFEM ?'",
+        "type": "Approfondissement",
+        "titre": "Transformer des phrases simples en phrases complexes par subordination",
+        "enonce": "Remplacez le groupe nominal souligné (entre guillemets) par une proposition subordonnée circonstancielle de même sens, en variant les subordonnants.\n1. « Malgré son jeune âge », Mariama gère parfaitement le club de lecture.\n2. Le directeur a réuni les parents « pour la préparation des examens ».\n3. « En raison de la panne d’électricité », la séance informatique a été reportée.\n4. « Dès le lever du jour », les cultivateurs se rendent aux champs.",
         "corrige_etapes": [
-          "1. Identifier le verbe introducteur : 'Le jury demande'.",
-          "2. Repérer le mot interrogatif de l'interrogative directe : 'Où'.",
-          "3. Rétablir l'ordre syntaxique direct (Sujet + Verbe) en évitant l'inversion : le sujet 'les candidats' précède le verbe 'ont déposé'.",
-          "4. Phrase finale : 'Le jury demande où les candidats ont déposé leurs dossiers de candidature pour le BFEM.'"
+          "1. Concession : « Bien qu’elle soit jeune, Mariama gère parfaitement le club de lecture. » (subordonnée circonstancielle de concession au subjonctif).",
+          "2. But : « Le directeur a réuni les parents afin qu’ils préparent ensemble les examens. » (subordonnée circonstancielle de but au subjonctif).",
+          "3. Cause : « Parce qu’il y a eu une panne d’électricité (ou : Comme une panne d’électricité s’est produite), la séance informatique a été reportée. » (subordonnée circonstancielle de cause à l’indicatif).",
+          "4. Temps : « Dès que le jour se lève, les cultivateurs se rendent aux champs. » (subordonnée circonstancielle de temps à l’indicatif)."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 5,
+        "type": "Sujet_Examen",
+        "titre": "Type BFEM (TSQ) : Analyse logique complète d’une phrase complexe",
+        "enonce": "Faites l’analyse logique complète (délimitation, nature, mot introducteur et fonction de chaque proposition) de la phrase suivante inspirée d’un sujet de Texte Suivi de Questions du BFEM :\n« Quand la cloche retentit dans la cour du collège, les élèves qui avaient terminé leur composition sortirent calmement tandis que le surveillant vérifiait si toutes les copies étaient bien signées. »",
+        "corrige_etapes": [
+          "Étape 1 — Repérage des 5 verbes conjugués : « retentit », « avaient terminé », « sortirent », « vérifiait », « étaient signées » → la phrase compte 5 propositions.",
+          "Proposition 1 : « Quand la cloche retentit dans la cour du collège » — Proposition subordonnée circonstancielle de temps, introduite par la conjonction « Quand », complément circonstanciel de temps du verbe « sortirent ».",
+          "Proposition 2 : « les élèves [...] sortirent calmement » — Proposition principale (elle commande les subordonnées).",
+          "Proposition 3 : « qui avaient terminé leur composition » — Proposition subordonnée relative, introduite par le pronom relatif « qui », complément de l’antécédent « élèves ».",
+          "Proposition 4 : « tandis que le surveillant vérifiait » — Proposition subordonnée circonstancielle de temps (simultanéité) ou d’opposition, introduite par la locution conjonctive « tandis que », CC de temps/opposition du verbe « sortirent ».",
+          "Proposition 5 : « si toutes les copies étaient bien signées » — Proposition subordonnée interrogative indirecte (complétive), introduite par la conjonction « si », COD du verbe « vérifiait »."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Type BFEM (Dictée-Questions) : Réécriture et nuances logiques",
+        "enonce": "Soient les deux phrases indépendantes suivantes : « La lecture développe l’esprit critique. Beaucoup de jeunes passent encore trop de temps sur les écrans. »\n1. Reliez ces deux propositions par coordination en exprimant une opposition.\n2. Reliez-les par subordination en exprimant une concession (utilisez « bien que »).\n3. Reliez-les par subordination en faisant de la seconde phrase une proposition principale et en mettant la première en subordonnée circonstancielle d’opposition (utilisez « alors que »).\n4. Précisez dans chaque cas le mode verbal employé.",
+        "corrige_etapes": [
+          "1. Coordination (opposition) : « La lecture développe l’esprit critique, mais beaucoup de jeunes passent encore trop de temps sur les écrans. » (Indicatif présent dans les deux propositions indépendantes coordonnées).",
+          "2. Subordination (concession avec « bien que ») : « Bien que la lecture développe l’esprit critique, beaucoup de jeunes passent encore trop de temps sur les écrans. » (« développe » est au subjonctif présent ; « passent » est à l’indicatif présent).",
+          "3. Subordination (opposition avec « alors que ») : « Beaucoup de jeunes passent encore trop de temps sur les écrans alors que la lecture développe l’esprit critique. » (Indicatif présent dans les deux propositions).",
+          "4. Rappel de vigilance BFEM : pour vérifier que « développe » est bien au subjonctif après « bien que », on peut remplacer mentalement par un verbe du 3ème groupe comme « faire » (« Bien que la lecture fasse grandir l’esprit... »)."
         ],
         "necessite_schema": false
       }
     ],
     "quiz": [
       {
-        "question": "Combien de propositions compte une phrase simple ?",
+        "question": "Qu’est-ce qui caractérise une phrase simple ?",
         "options": [
-          "Une seule proposition",
-          "Deux propositions",
-          "Trois propositions",
-          "Autant de propositions que de verbes à l'infinitif"
+          "Elle comporte moins de dix mots.",
+          "Elle ne comporte qu’un seul verbe conjugué et donc une seule proposition.",
+          "Elle ne contient aucune virgule.",
+          "Elle comporte toujours un sujet et un COD."
+        ],
+        "correctIndex": 1,
+        "explanation": "Une phrase simple s’organise autour d’un unique verbe conjugué (une seule proposition indépendante), quelle que soit sa longueur."
+      },
+      {
+        "question": "Comment sont reliées les propositions dans : « Il fait nuit, les lampadaires s’allument sur l’avenue Bourguiba » ?",
+        "options": [
+          "Par subordination",
+          "Par coordination",
+          "Par juxtaposition",
+          "Par apposition"
+        ],
+        "correctIndex": 2,
+        "explanation": "Les deux propositions indépendantes sont reliées uniquement par une virgule, sans mot de liaison : elles sont juxtaposées."
+      },
+      {
+        "question": "Quelle liste contient uniquement des conjonctions de coordination ?",
+        "options": [
+          "mais, ou, et, donc, or, ni, car",
+          "qui, que, quoi, dont, où",
+          "parce que, bien que, afin que, lorsque",
+          "cependant, puisque, quand, si"
         ],
         "correctIndex": 0,
-        "explanation": "Une phrase simple ne comporte qu'un seul verbe conjugué, et par conséquent une seule proposition."
+        "explanation": "Les sept conjonctions de coordination du français sont : mais, ou, et, donc, or, ni, car."
       },
       {
-        "question": "Quel procédé syntaxique relie deux propositions par une simple ponctuation ?",
+        "question": "Quelle est la fonction globale d’une proposition subordonnée relative avec antécédent ?",
         "options": [
-          "La coordination",
-          "La subordination",
-          "La juxtaposition",
-          "L'emphase"
-        ],
-        "correctIndex": 2,
-        "explanation": "La juxtaposition unit des propositions par un signe de ponctuation (virgule, point-virgule, deux-points) sans mot de liaison."
-      },
-      {
-        "question": "Quelle est la nature de la proposition introduite par un pronom relatif comme 'qui' ou 'que' ?",
-        "options": [
-          "Une proposition subordonnée complétive",
-          "Une proposition subordonnée relative",
-          "Une proposition subordonnée circonstancielle",
-          "Une proposition indépendante"
-        ],
-        "correctIndex": 1,
-        "explanation": "La subordonnée relative est introduite par un pronom relatif et complète généralement un nom antécédent."
-      },
-      {
-        "question": "Quel mode verbal est exigé par la locution conjonctive 'bien que' exprimant la concession ?",
-        "options": [
-          "L'indicatif",
-          "Le conditionnel",
-          "Le subjonctif",
-          "L'impératif"
-        ],
-        "correctIndex": 2,
-        "explanation": "La conjonction 'bien que' exprime la concession et impose l'emploi du mode subjonctif."
-      },
-      {
-        "question": "Dans l'interrogative indirecte, quelle est la règle concernant l'ordre des mots ?",
-        "options": [
-          "Le verbe se place toujours avant le sujet",
-          "Le sujet se place avant le verbe (ordre direct)",
-          "Il n'y a ni sujet ni verbe",
-          "Le pronom interrogatif est toujours supprimé"
-        ],
-        "correctIndex": 1,
-        "explanation": "L'interrogative indirecte adopte l'ordre direct avec le sujet placé avant le verbe, contrairement à l'interrogative directe."
-      },
-      {
-        "question": "Quelle fonction occupe généralement une proposition subordonnée conjonctive introduite par 'que' après un verbe déclaratif ?",
-        "options": [
+          "COD du verbe principal",
           "Complément circonstanciel de temps",
-          "Complément d'objet direct (COD)",
-          "Attribut du sujet",
-          "Complément du nom"
+          "Complément de l’antécédent",
+          "Sujet du verbe principal"
+        ],
+        "correctIndex": 2,
+        "explanation": "La subordonnée relative complète le nom ou le pronom qui la précède : elle est complément de l’antécédent."
+      },
+      {
+        "question": "Dans « Le village où je suis né se trouve en Casamance », quelle est la nature du mot « où » ?",
+        "options": [
+          "Conjonction de coordination",
+          "Pronom relatif",
+          "Adverbe interrogatif",
+          "Préposition"
         ],
         "correctIndex": 1,
-        "explanation": "La subordonnée complétive joue le rôle d'un groupe nominal et assume le plus souvent la fonction de COD du verbe principal."
+        "explanation": "« où » reprend l’antécédent « village » et introduit la subordonnée relative « où je suis né » : c’est un pronom relatif (CC de lieu de « suis né »)."
+      },
+      {
+        "question": "Dans « Le professeur exige que les élèves rendent leur devoir à l’heure », la subordonnée est :",
+        "options": [
+          "Relative",
+          "Circonstancielle de but",
+          "Complétive conjonctive",
+          "Interrogative indirecte"
+        ],
+        "correctIndex": 2,
+        "explanation": "Elle suit le verbe « exige » et répond à la question « exige quoi ? » : c’est une subordonnée complétive conjonctive, COD de « exige »."
+      },
+      {
+        "question": "Quelle phrase contient une proposition subordonnée interrogative indirecte ?",
+        "options": [
+          "Si tu travailles bien, tu auras une mention.",
+          "Dis-moi si tu as compris cet exercice.",
+          "Il court si vite qu’il remporte la course.",
+          "Je viens même si la pluie tombe."
+        ],
+        "correctIndex": 1,
+        "explanation": "Dans « Dis-moi si tu as compris cet exercice », la subordonnée « si tu as compris cet exercice » rapporte une question indirectement et est COD de « Dis »."
+      },
+      {
+        "question": "Quelle nuance logique exprime la subordonnée dans : « Il parle si doucement que personne ne l’entend » ?",
+        "options": [
+          "La cause",
+          "Le but",
+          "La conséquence",
+          "La concession"
+        ],
+        "correctIndex": 2,
+        "explanation": "La corrélation « si... que » exprime la conséquence : ne pas être entendu est le résultat de parler trop doucement."
+      },
+      {
+        "question": "Quelle phrase est grammaticalement correcte ?",
+        "options": [
+          "Si j’aurais su, je serais venu plus tôt.",
+          "Si j’avais su, je serais venu plus tôt.",
+          "Bien qu’il pleut, nous sortons.",
+          "Afin qu’il réussit, il révise chaque soir."
+        ],
+        "correctIndex": 1,
+        "explanation": "Après « si » conditionnel, on n’emploie jamais le conditionnel : on utilise l’imparfait ou le plus-que-parfait de l’indicatif (« Si j’avais su »)."
+      },
+      {
+        "question": "Quel mode verbal doit suivre la locution « de peur que » ?",
+        "options": [
+          "L’indicatif",
+          "Le subjonctif",
+          "L’infinitif",
+          "Le participe passé"
+        ],
+        "correctIndex": 1,
+        "explanation": "« de peur que » exprime un but à éviter (subordonnée circonstancielle de but) et commande toujours le subjonctif."
+      },
+      {
+        "question": "Dans « La voiture dont le moteur est en panne appartient à mon oncle », quelle est la fonction du pronom relatif « dont » dans la relative ?",
+        "options": [
+          "Sujet",
+          "COD",
+          "Complément du nom « moteur »",
+          "Attribut du sujet"
+        ],
+        "correctIndex": 2,
+        "explanation": "« dont » signifie « de la voiture » : « le moteur de la voiture est en panne ». Il est donc complément du nom « moteur »."
+      },
+      {
+        "question": "Quelle est la différence entre opposition et concession ?",
+        "options": [
+          "Il n’y a aucune différence, ce sont des synonymes exacts.",
+          "L’opposition compare deux faits indépendants ; la concession montre qu’une cause n’empêche pas le fait contraire.",
+          "L’opposition utilise toujours le subjonctif et la concession toujours l’indicatif.",
+          "La concession ne s’emploie qu’à l’oral."
+        ],
+        "correctIndex": 1,
+        "explanation": "L’opposition met en parallèle deux réalités contrastées (« tandis que »), tandis que la concession marque un obstacle surmonté (« bien que » + subjonctif)."
       }
     ],
     "fiche_memo": [
-      "Une phrase complexe contient au moins deux verbes conjugués et donc au moins deux propositions.",
-      "Les trois modes de liaison entre propositions sont la juxtaposition, la coordination et la subordination.",
-      "La proposition subordonnée relative est introduite par un pronom relatif (qui, que, dont, où, lequel...) et complète un antécédent.",
-      "La subordonnée complétive (introduite par 'que') est le plus souvent COD du verbe de la proposition principale.",
-      "Les subordonnées circonstancielles expriment le temps, la cause, le but, la conséquence, la condition ou la concession.",
-      "Les subordonnées de but et de condition exigent rigoureusement le subjonctif.",
-      "L'interrogative indirecte supprime le point d'interrogation et respecte l'ordre direct sujet-verbe."
+      "Autant de verbes conjugués = autant de propositions (1 verbe = phrase simple ; 2 verbes ou plus = phrase complexe).",
+      "Juxtaposition = ponctuation faible (, ; :). Coordination = mais, ou, et, donc, or, ni, car ou adverbe de liaison.",
+      "Subordonnée relative = suit un nom/pronom (antécédent), introduite par qui, que, quoi, dont, où, lequel ; fonction = complément de l’antécédent.",
+      "Subordonnée complétive conjonctive = suit un verbe, introduite par que ; fonction principale = COD du verbe principal.",
+      "Subordonnée interrogative indirecte = rapporte une question après demander/ignorer/savoir, sans point d’interrogation ni inversion du sujet ; fonction = COD.",
+      "Modes des circonstancielles : subjonctif après avant que, pour que, afin que, bien que, quoique, à condition que, pourvu que ; indicatif après quand, après que, parce que, puisque, alors que, même si.",
+      "Règle d’or de l’hypothèse : jamais de conditionnel directement après le « si » de condition (« Si tu venais... », jamais « Si tu viendrais... »).",
+      "Pour distinguer « que » relatif et « que » conjonction : nom avant « que » = relative ; verbe avant « que » = complétive."
     ],
     "lexique": [
       {
         "terme": "Proposition",
-        "definition": "Ensemble syntaxique s'articulant autour d'un verbe conjugué."
+        "definition": "Ensemble de mots structuré autour d’un verbe noyau (le plus souvent conjugué)."
+      },
+      {
+        "terme": "Phrase complexe",
+        "definition": "Phrase contenant au moins deux verbes conjugués et donc au moins deux propositions."
       },
       {
         "terme": "Juxtaposition",
-        "definition": "Liaison de propositions indépendantes au moyen d'un simple signe de ponctuation."
+        "definition": "Procédé qui relie deux propositions de même statut par un simple signe de ponctuation (, ; :)."
       },
       {
         "terme": "Coordination",
-        "definition": "Liaison de propositions par une conjonction de coordination ou un adverbe de liaison."
+        "definition": "Procédé qui unit deux propositions de même nature par une conjonction de coordination ou un adverbe de liaison."
       },
       {
         "terme": "Subordination",
-        "definition": "Liaison par laquelle une proposition dépend syntaxiquement d'une autre appelée principale."
+        "definition": "Lien de dépendance syntaxique entre une proposition principale et une proposition subordonnée."
       },
       {
         "terme": "Antécédent",
-        "definition": "Nom ou groupe nominal placé devant un pronom relatif et que celui-ci représente."
+        "definition": "Nom ou pronom placé avant le pronom relatif et que la proposition subordonnée relative complète."
+      },
+      {
+        "terme": "Subordonnée complétive",
+        "definition": "Proposition subordonnée essentielle complétant un verbe de la principale (le plus souvent en fonction COD)."
+      },
+      {
+        "terme": "Interrogative indirecte",
+        "definition": "Subordonnée complétive qui rapporte une question sans point d’interrogation ni inversion sujet-verbe."
+      },
+      {
+        "terme": "Subordonnée circonstancielle",
+        "definition": "Proposition qui précise une circonstance (temps, cause, conséquence, but, condition, opposition, concession) de l’action principale."
       },
       {
         "terme": "Concession",
-        "definition": "Nuance exprimant un fait qui s'oppose sans succès à la réalisation de l'action principale."
+        "definition": "Relation logique exprimant qu’un fait se réalise malgré un obstacle qui aurait dû l’empêcher (ex. : bien que + subjonctif)."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Méthode",
+        "front": "Comment distinguer rapidement une phrase simple d’une phrase complexe ?",
+        "back": "On compte les verbes conjugués : 1 seul verbe conjugué = phrase simple (1 proposition indépendante) ; 2 verbes conjugués ou plus = phrase complexe."
+      },
+      {
+        "tag": "Piège BFEM",
+        "front": "Comment différencier « que » pronom relatif et « que » conjonction de subordination ?",
+        "back": "On regarde le mot placé juste avant « que » : si c’est un nom ou un pronom (antécédent), c’est une relative ; si c’est un verbe, c’est une complétive conjonctive."
+      },
+      {
+        "tag": "Modes verbaux",
+        "front": "Quelles subordonnées circonstancielles exigent systématiquement le subjonctif ?",
+        "back": "Le but (pour que, afin que, de peur que), la concession (bien que, quoique), l’antériorité (avant que, jusqu’à ce que) et certaines conditions (à condition que, pourvu que, à moins que)."
+      },
+      {
+        "tag": "Interrogative indirecte",
+        "front": "Quelles sont les deux règles de forme de la subordonnée interrogative indirecte ?",
+        "back": "1. Elle ne prend jamais de point d’interrogation final. 2. Elle conserve l’ordre normal sujet + verbe (pas d’inversion). Sa fonction est COD du verbe principal."
+      },
+      {
+        "tag": "Pronom relatif",
+        "front": "Quel double rôle joue le pronom relatif dans une phrase complexe ?",
+        "back": "Il relie la subordonnée relative à la principale ET il occupe une fonction précise à l’intérieur de la relative (sujet pour qui, COD pour que, complément du nom/COI pour dont, CC pour où)."
+      },
+      {
+        "tag": "Nuance logique",
+        "front": "Quelle est la différence de sens entre « parce que » et « pour que » ?",
+        "back": "« Parce que » (+ indicatif) exprime la cause (ce qui précède et explique le fait) ; « pour que » (+ subjonctif) exprime le but (l’objectif visé dans l’avenir)."
       }
     ],
     "metadata_future": {
       "wolof_pret": false
-    },
-    "partie": "Partie 1 : Étude de la langue",
-    "resume_court": "Chapitre complet consacré à la distinction entre phrase simple et phrase complexe, aux procédés de liaison (juxtaposition, coordination, subordination) ainsi qu'à l'analyse logique approfondie des propositions subordonnées relatives, complétives, circonstancielles et interrogatives indirectes en classe de troisième."
+    }
   },
   {
     "id": "3eme-fr-02-verbe-modes-voix",
     "niveau": "3eme",
-    "serie": "Tronc commun (BFEM)",
+    "serie": "Collège — BFEM",
     "matiere": "francais",
     "numero_chapitre": 2,
     "titre_chapitre": "Le verbe : modes, temps et voix",
     "duree_heures": 4.5,
+    "partie": "Partie 1 : Étude de la langue",
+    "resume_court": "Maîtriser le système verbal du français au BFEM : valeurs des modes personnels et impersonnels, emplois des temps du récit et du discours, transformations entre voix active, passive et pronominale, et concordance des temps.",
     "objectifs_pedagogiques": [
-      "Maîtriser toutes les valeurs des temps et modes au programme du BFEM.",
-      "Réussir les transformations actif ↔ passif à tous les temps et identifier les valeurs des verbes pronominaux.",
-      "Appliquer rigoureusement les règles de concordance des temps dans l'hypothèse."
+      "Identifier les valeurs des modes personnels (indicatif, subjonctif, conditionnel, impératif) et impersonnels (infinitif, participe, gérondif).",
+      "Expliquer avec précision les valeurs des temps de l’indicatif (présent, imparfait, passé simple, passé composé, plus-que-parfait, futur) dans un texte.",
+      "Transformer correctement une phrase de la voix active à la voix passive (et inversement) en respectant le temps et les accords.",
+      "Distinguer les quatre valeurs des verbes à la voix pronominale (réfléchie, réciproque, passive, essentiellement pronominale).",
+      "Appliquer la concordance des temps dans la phrase complexe, le système hypothétique et le discours indirect."
     ],
     "prerequis": [
-      "Reconnaissance des groupes de verbes et des radicaux.",
-      "Identification des temps simples et composés de l'indicatif.",
-      "Notions de sujet, d'objet direct et d'objet indirect."
+      "Connaître les trois groupes de verbes et les terminaisons des temps simples et composés.",
+      "Savoir distinguer un sujet, un complément d’objet direct (COD) et un complément d’objet indirect (COI).",
+      "Reconnaître la différence entre phrase simple et phrase complexe."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Dans la phrase « L’eau bout à 100 degrés Celsius », quelle est la valeur du présent de l’indicatif ?",
+        "options": [
+          "Présent de narration",
+          "Présent de vérité générale",
+          "Présent d’énonciation immédiate",
+          "Présent de futur proche"
+        ],
+        "correctIndex": 1,
+        "explanation": "Le fait énoncé est vrai en tout temps et en tout lieu : il s’agit d’un présent de vérité générale."
+      },
+      {
+        "question": "Quelle est la transformation correcte à la voix passive de : « Les élèves préparaient le spectacle de fin d’année » ?",
+        "options": [
+          "Le spectacle de fin d’année est préparé par les élèves.",
+          "Le spectacle de fin d’année était préparé par les élèves.",
+          "Le spectacle de fin d’année fut préparé par les élèves.",
+          "Le spectacle de fin d’année a été préparé par les élèves."
+        ],
+        "correctIndex": 1,
+        "explanation": "À la voix active, « préparaient » est à l’imparfait : à la voix passive, l’auxiliaire « être » doit impérativement être conjugué au même temps, soit l’imparfait (« était préparé »)."
+      },
+      {
+        "question": "Dans « Le griot déclara qu’il raconterait l’histoire de Soundiata », quel temps remplace le futur simple lors du passage au discours indirect au passé ?",
+        "options": [
+          "L’imparfait de l’indicatif",
+          "Le conditionnel présent (futur dans le passé)",
+          "Le subjonctif présent",
+          "Le passé simple"
+        ],
+        "correctIndex": 1,
+        "explanation": "Lorsque le verbe introducteur est au passé (« déclara »), le futur simple du discours direct (« raconterai ») devient un conditionnel présent à valeur de futur dans le passé (« raconterait »)."
+      }
     ],
     "sections": [
       {
-        "titre": "1. Valeurs des modes et des temps",
+        "titre": "1. Les modes personnels et impersonnels : attitudes du locuteur",
         "explication_complete": [
-          "Le mode exprime l'attitude du locuteur face à l'énoncé qu'il produit. On distingue les modes personnels, qui varient selon les personnes grammaticales, et les modes impersonnels. Au BFEM, la maîtrise des valeurs modales et temporelles est indispensable pour analyser le discours littéraire ou argumentatif.",
-          "L'indicatif est le mode du réel, de l'énonciation objective et de la certitude. Le présent de l'indicatif possède plusieurs valeurs stylistiques notables : le présent d'actualité (qui coïncide avec le moment où l'on parle), le présent d'énonciation ou de narration (qui rend un récit du passé plus vivant) et le présent de vérité générale (utilisé dans les proverbes et les maximes). Le passé simple, quant à lui, est le temps du récit de premier plan dans le texte littéraire, marquant des actions soudaines et achevées.",
-          "Le subjonctif est le mode de l'incertitude, du souhait, de l'ordre ou de l'obligation. Il s'emploie principalement dans les propositions subordonnées complétives après des verbes exprimant la volonté, le doute ou le sentiment. Le conditionnel exprime le potentiel, l'irréel ou l'atténuation. Quant à l'impératif, il sert à formuler un ordre, un conseil ou une interdiction à un temps direct sans mentionner le pronom sujet."
+          "Le mode verbal traduit la manière dont celui qui parle ou qui écrit envisage l’action exprimée par le verbe : comme un fait certain, un souhait, une hypothèse ou un ordre. On classe les modes du français en deux grandes familles : les modes personnels, qui se conjuguent selon les personnes grammaticales (indicatif, subjonctif, conditionnel, impératif), et les modes impersonnels, qui ne varient pas en personne (infinitif, participe, gérondif).",
+          "L’indicatif est le mode du réel, de la certitude et de la chronologie précise : il permet de situer les faits dans le passé, le présent ou l’avenir. Le subjonctif est le mode de la subjectivité, du souhait, du doute, de l’obligation ou du sentiment ; on le rencontre surtout dans les propositions subordonnées introduites par « que » (« Il faut que vous révisiez »), mais aussi en proposition indépendante pour exprimer un souhait ou un ordre à la 3ème personne (« Que la paix règne ! »).",
+          "Le conditionnel exprime un fait soumis à une condition (« Si j’avais le temps, je visiterais le parc du Djoudj »), un souhait poli ou une atténuation (« Je voudrais un renseignement »), une information non confirmée par un journaliste (« Le navire aurait quitté le port ») ou encore le futur dans le passé dans un récit. L’impératif, qui n’existe qu’à trois personnes (2e du singulier, 1re et 2e du pluriel) sans pronom sujet exprimé, sert à formuler un ordre, un conseil, une prière ou une interdiction (« Relis ta dictée avant de rendre la copie ! »).",
+          "Les modes impersonnels jouent un rôle syntaxique précieux. L’infinitif est la forme nominale du verbe : il peut être sujet (« Lire enrichit l’esprit »), COD ou complément circonstanciel, et sert à exprimer un ordre général dans une consigne ou une recette. Le participe (présent ou passé) fonctionne comme un adjectif ou permet de former les temps composés. Quant au gérondif (« en » + participe présent, ex. : « en marchant »), il exprime la simultanéité, la manière, le moyen ou la condition, et son sujet implicite doit toujours être le même que celui du verbe principal."
         ],
         "encadres": [
           {
             "type": "REGLE",
-            "titre": "Les modes personnels et leurs fonctions",
-            "contenu": "L'indicatif exprime le fait réel. Le subjonctif exprime l'éventualité ou le souhait. Le conditionnel exprime l'incertitude liée à une condition. L'impératif formule l'injonction."
+            "titre": "Les 4 modes personnels et les 3 modes impersonnels",
+            "contenu": "Modes personnels (varient en personne) : Indicatif (réel), Subjonctif (doute, souhait, volonté), Conditionnel (hypothèse, politesse, futur dans le passé), Impératif (ordre, conseil). Modes impersonnels (invariables en personne) : Infinitif, Participe (présent et passé), Gérondif (en + participe présent)."
           },
+          {
+            "type": "ATTENTION",
+            "titre": "L’orthographe de l’impératif présent des verbes en -er",
+            "contenu": "À la 2ème personne du singulier de l’impératif présent, les verbes du 1er groupe (et « aller ») ne prennent PAS de « -s » final : « Chante ! », « Parle ! », « Va ! ». Exception : on remet le « -s » devant les pronoms « en » et « y » pour la liaison sonore (« Parles-en ! », « Vas-y ! »)."
+          }
+        ],
+        "formules": []
+      },
+      {
+        "titre": "2. Les valeurs des temps de l’indicatif dans le récit et le discours",
+        "explication_complete": [
+          "Au BFEM, les questions de Texte Suivi de Questions demandent très souvent de justifier l’emploi d’un temps verbal dans un extrait littéraire. Il ne suffit donc pas de savoir conjuguer : il faut nommer la valeur précise du temps en contexte. Le présent de l’indicatif possède cinq valeurs majeures : le présent d’énonciation (l’action a lieu au moment où l’on parle : « J’écris ma rédaction »), le présent de vérité générale (proverbes, lois scientifiques : « La nuit porte conseil »), le présent d’habitude (« Chaque matin, Awa prend le bus pour le collège »), le présent de narration (inséré dans un récit au passé pour rendre une scène soudaine plus vive) et le présent à valeur de futur proche ou de passé récent (« J’arrive dans cinq minutes »).",
+          "Dans un récit au passé, le couple imparfait / passé simple structure toute la narration. L’imparfait est le temps de l’arrière-plan : il exprime une action qui dure ou qui est inachevée (imparfait de durée), une action qui se répète (imparfait d’habitude : « Tous les dimanches, nous allions à la plage de Ngor »), ou encore le cadre d’une scène (imparfait de description : « Le vent soufflait doucement sur les filaos »). Le passé simple est le temps du premier plan : il relate des actions soudaines, brèves, uniques et totalement achevées qui font progresser l’histoire (« Soudain, un éclair déchira le ciel et l’orage éclata »).",
+          "Dans le discours oral, les lettres ou les récits ancrés dans le présent, c’est le passé composé qui exprime l’action passée achevée ayant un lien avec le présent du locuteur (« J’ai terminé mes exercices, je peux maintenant me reposer »). Le plus-que-parfait et le passé antérieur expriment l’antériorité par rapport à un autre temps du passé : le plus-que-parfait marque une action achevée avant un imparfait ou un passé simple (« Quand Moussa arriva, son ami était déjà parti ») ; le passé antérieur s’emploie surtout dans une subordonnée de temps après « dès que », « aussitôt que » ou « quand » devant un passé simple (« Dès qu’il eut fini, il remit sa feuille »).",
+          "Enfin, le futur simple situe un fait dans l’avenir, mais il peut aussi prendre une valeur d’ordre atténué (« Vous relirez ce chapitre pour demain ») ou de promesse. Le futur antérieur, quant à lui, exprime une action future qui sera achevée avant une autre action future (« Quand tu auras fini ton devoir, nous corrigerons ensemble ») ou parfois une supposition portant sur le passé (« Il aura oublié son cahier à la maison »)."
+        ],
+        "encadres": [
           {
             "type": "METHODE",
-            "titre": "Identifier la valeur d'un temps dans un texte",
-            "contenu": "1. Repérer le verbe et son mode. 2. Analyser le contexte phrastique et textuel (présence d'indicateurs temporels, nature du texte argumentatif ou narratif). 3. Conclure sur la nuance de sens apportée par le temps (ex: habitude, vérité générale, action brève)."
+            "titre": "Comment justifier la valeur d’un temps au BFEM",
+            "contenu": "1. Identifier exactement le temps et le mode du verbe (ex. : imparfait de l’indicatif). 2. Observer le contexte : s’agit-il d’une description, d’une habitude, d’une action soudaine ou d’une loi générale ? 3. Formuler une réponse complète : « Le verbe X est à l’imparfait à valeur de description : il peint le décor dans lequel va se dérouler l’action. »"
           },
           {
             "type": "EXEMPLE_RESOLU",
-            "titre": "Analyse d'un présent de vérité générale",
-            "contenu": "Phrase : \"Qui terre a, guerre a.\"\nAnalyse : Le verbe a est au présent de l'indicatif. Sa valeur est celle de la vérité générale (proverbe sénégalais illustrant la constance d'une réalité sociale)."
+            "titre": "Opposition imparfait / passé simple dans un récit",
+            "contenu": "Phrase : « Les marchandes du marché Sandaga installaient tranquillement leurs tissus colorés quand une averse tropicale s’abattit sur le quartier. » « installaient » = imparfait de durée/arrière-plan (action en cours, cadre). « s’abattit » = passé simple de premier plan (événement soudain qui interrompt le cadre et fait avancer le récit)."
           }
         ],
-        "formules": [
-          "Indicatif = Réel / Certitude",
-          "Subjonctif = Volonté / Doute / Souhait",
-          "Conditionnel = Hypothèse / Atténuation",
-          "Impératif = Injonction"
-        ]
+        "formules": []
       },
       {
-        "titre": "2. Voix active, voix passive et voix pronominale",
+        "titre": "3. Les voix du verbe : voix active, voix passive et voix pronominale",
         "explication_complete": [
-          "La voix d'un verbe indique le rôle du sujet par rapport à l'action. À la voix active, le sujet fait l'action exprimée par le verbe. À la voix passive, le sujet subit l'action accomplie par un agent (introduit le plus souvent par la préposition 'par' ou 'de'). Seuls les verbes transitifs directs peuvent se mettre à la voix passive.",
-          "Pour transformer une phrase active en phrase passive, on procède à des modifications structurelles précises : le complément d'objet direct (COD) de la phrase active devient le sujet de la phrase passive ; le sujet de la phrase active devient le complément d'agent ; le verbe est conjugué à l'aide de l'auxiliaire 'être' au même temps que le verbe actif, suivi du participe passé du verbe principal qui s'accorde en genre et en nombre avec le nouveau sujet.",
-          "La voix pronominale se caractérise par la présence d'un pronom réfléchi de la même personne que le sujet. Les verbes pronominaux peuvent être réfléchis (le sujet fait l'action sur lui-même), réciproques (plusieurs sujets agissent les uns sur les autres) ou de sens passif / essentiellement pronominaux (le verbe n'existe qu'à cette forme, comme s'envoler ou se souvenir)."
+          "La voix indique le rôle joué par le sujet grammatical par rapport à l’action exprimée par le verbe. À la voix active, le sujet fait l’action : « Le jury récompense la meilleure élève. » À la voix passive, le sujet subit l’action : « La meilleure élève est récompensée par le jury. » Seuls les verbes transitifs directs (ceux qui admettent un COD) peuvent se mettre à la voix passive. Le verbe « avoir », bien que transitif direct, ne se met jamais à la voix passive.",
+          "La transformation de la voix active à la voix passive suit une mécanique stricte : le COD de la phrase active devient le sujet de la phrase passive ; le sujet de la phrase active devient le complément d’agent, introduit par la préposition « par » (ou « de » avec certains verbes de sentiment ou de description comme aimer, entourer, accompagner) ; le verbe se conjugue avec l’auxiliaire « être » au même temps que le verbe actif, suivi du participe passé qui s’accorde en genre et en nombre avec le nouveau sujet. Lorsque le sujet actif est le pronom indéfini « on », le complément d’agent disparaît généralement au passif (« On a construit un nouveau lycée à Thiès » devient « Un nouveau lycée a été construit à Thiès »).",
+          "La voix pronominale concerne les verbes conjugués avec un pronom personnel réfléchi de la même personne que le sujet (me, te, se, nous, vous). Il existe quatre valeurs de verbes pronominaux à savoir distinguer en 3ème : le pronominal réfléchi (le sujet fait l’action sur lui-même : « Aïssatou se coiffe »), le pronominal réciproque (plusieurs sujets font l’action l’un sur l’autre : « Les deux camarades se saluent »), le pronominal à sens passif (le sujet subit l’action, équivalent d’un passif : « Ce livre se lit facilement » = est lu facilement) et le verbe essentiellement pronominal (qui n’existe qu’à la forme pronominale ou change complètement de sens sans « se », comme s’évader, s’évanouir, se souvenir, s’emparer).",
+          "Sur le plan stylistique, le choix de la voix n’est jamais anodin. La voix passive permet de mettre en valeur la personne ou l’objet qui subit l’action, ou encore de taire volontairement l’auteur de l’action lorsque celui-ci est inconnu ou secondaire (très fréquent dans les articles de presse et les règlements). Maîtriser les trois voix évite aussi l’erreur très fréquente qui consiste à confondre un passé composé actif avec « être » (« Elle est partie ») et un présent passif (« Elle est félicitée »)."
         ],
         "encadres": [
           {
             "type": "REGLE",
-            "titre": "La transformation passive",
-            "contenu": "Sujet actif + Verbe actif + COD ---> Sujet passif + Être (temps du verbe actif) + Participe passé accordé + par + Complément d'agent."
+            "titre": "Correspondance des temps entre voix active et voix passive",
+            "contenu": "Présent actif (« lit ») → Présent passif (« est lu »). Imparfait (« lisait ») → Imparfait passif (« était lu »). Passé simple (« lut ») → Passé simple passif (« fut lu »). Passé composé (« a lu ») → Passé composé passif (« a été lu »). Futur simple (« lira ») → Futur passif (« sera lu »)."
           },
           {
             "type": "ATTENTION",
-            "titre": "Impossibilité de la mise au passif",
-            "contenu": "Les verbes intransitifs (ex: aller, venir, dormir) et les verbes transitifs indirects (ex: obéir à, penser à) ne peuvent pas se mettre à la voix passive car ils n'ont pas de complément d'objet direct."
-          },
-          {
-            "type": "EXEMPLE_RESOLU",
-            "titre": "Transformation d'une phrase active au passé composé",
-            "contenu": "Phrase active : \"Les élèves ont récité un poème.\"\nPhrase passive : \"Un poème a été récité par les élèves.\""
+            "titre": "Ne pas confondre passé composé avec « être » et présent passif",
+            "contenu": "« Le train est arrivé » est à la voix ACTIVE (passé composé du verbe intransitif « arriver » : le train fait l’action). « Le train est conduit par un mécanicien » est à la voix PASSIVE (présent passif du verbe transitif « conduire » : le train subit l’action)."
           }
         ],
-        "formules": [
-          "Voix active : Sujet + Verbe + COD",
-          "Voix passive : Sujet + Être (conjugué) + Participe Passé (+ accord) + par + Agent"
-        ]
+        "formules": []
       },
       {
-        "titre": "3. Concordance des temps dans l'hypothèse",
+        "titre": "4. La concordance des temps dans la phrase complexe et le discours rapporté",
         "explication_complete": [
-          "La concordance des temps règle l'harmonie temporelle entre la proposition subordonnée introduite par la conjonction 'si' et la proposition principale. L'expression de l'hypothèse ou de la condition obéit à des schémas stricts qu'il convient de maîtriser pour l'examen du BFEM.",
-          "Premier cas (le fait est possible ou réalisable) : Si + Présent de l'indicatif ---> Futur simple (ou Présent de l'indicatif ou Impératif). Exemple : « Si tu travailles régulièrement, tu réussiras ton BFEM. »",
-          "Deuxième cas (le fait est irréalisable dans le présent ou relève du potentiel) : Si + Imparfait de l'indicatif ---> Conditionnel présent. Exemple : « Si j'avais assez d'argent, j'achèterais ce livre de grammaire. »",
-          "Troisième cas (le fait relève du regret ou de l'irréel dans le passé) : Si + Plus-que-parfait de l'indicatif ---> Conditionnel passé (première ou deuxième forme). Exemple : « Si Fatou était partie plus tôt, elle aurait attrapé le bus pour Saint-Louis. »"
+          "La concordance des temps désigne l’harmonie obligatoire entre le temps du verbe de la proposition principale et le temps du verbe de la proposition subordonnée, selon que l’action subordonnée est antérieure, simultanée ou postérieure à l’action principale. Cette règle est particulièrement évaluée au BFEM dans deux situations : le passage du discours direct au discours indirect et le système hypothétique introduit par « si ».",
+          "Dans le discours rapporté, tout dépend du temps du verbe introducteur (dire, affirmer, demander, répondre). Si le verbe introducteur est au présent ou au futur (« Le professeur dit que... »), les temps de la subordonnée ne changent pas (seuls les pronoms personnels et certains possessifs s’adaptent). En revanche, si le verbe introducteur est à un temps du passé (« Le professeur a dit que... », « Le professeur déclara que... »), les temps basculent selon une table précise : le présent devient imparfait, le passé composé devient plus-que-parfait, le futur simple devient conditionnel présent (futur dans le passé), le futur antérieur devient conditionnel passé, et l’impératif devient « de + infinitif ».",
+          "Les repères de temps et de lieu se transforment également dans le discours indirect au passé : « aujourd’hui » devient « ce jour-là », « hier » devient « la veille », « demain » devient « le lendemain », « ici » devient « là ». Par exemple, « Demain, j’irai à Rufisque » annoncé par « Il promit » devient : « Il promit que le lendemain il irait à Rufisque. » Oublier cette double adaptation (temps verbaux + indicateurs spatio-temporels) fait perdre des points précieux à l’examen.",
+          "Dans le système hypothétique avec « si », la concordance des temps exprime trois degrés de probabilité : 1) Le réel ou le potentiel (condition réalisable) : « Si » + présent de l’indicatif → présent, futur ou impératif dans la principale (« Si tu travailles, tu réussiras »). 2) L’irréel du présent ou potentiel peu probable : « Si » + imparfait de l’indicatif → conditionnel présent dans la principale (« Si j’avais une pirogue, je traverserais le fleuve »). 3) L’irréel du passé (regret sur un fait qui ne s’est pas produit) : « Si » + plus-que-parfait de l’indicatif → conditionnel passé dans la principale (« Si tu avais écouté mon conseil, tu aurais évité cette erreur »)."
         ],
         "encadres": [
           {
             "type": "REGLE",
-            "titre": "Les trois règles d'or de l'hypothèse avec SI",
-            "contenu": "1. Si + Présent ---> Futur.\n2. Si + Imparfait ---> Conditionnel Présent.\n3. Si + Plus-que-parfait ---> Conditionnel Passé.\nAttention : on ne met jamais de conditionnel ou de futur après la conjonction 'si'."
+            "titre": "Les trois systèmes hypothétiques avec « si »",
+            "contenu": "1. Réel / Potentiel : Si + Présent → Futur / Présent / Impératif. 2. Irréel du présent : Si + Imparfait → Conditionnel présent. 3. Irréel du passé : Si + Plus-que-parfait → Conditionnel passé. Jamais de futur ni de conditionnel juste après le « si » de condition."
           },
           {
-            "type": "ATTENTION",
-            "titre": "L'interdiction absolue après SI",
-            "contenu": "Il est incorrect d'écrire : *'Si tu aurais su, tu serais venu.'* Il faut impérativement écrire : « Si tu avais su, tu serais venu. »"
+            "type": "EXEMPLE_RESOLU",
+            "titre": "Passer du discours direct au discours indirect au passé",
+            "contenu": "Direct : Le surveillant annonça aux candidats : « Vous avez bien travaillé aujourd’hui et vous recevrez vos résultats demain. » Indirect : Le surveillant annonça aux candidats qu’ils avaient bien travaillé ce jour-là et qu’ils recevraient leurs résultats le lendemain. (Passé composé → plus-que-parfait ; futur simple → conditionnel présent ; aujourd’hui → ce jour-là ; demain → le lendemain)."
           }
         ],
-        "formules": [
-          "Si + Présent ---> Futur simple",
-          "Si + Imparfait ---> Conditionnel présent",
-          "Si + Plus-que-parfait ---> Conditionnel passé"
-        ]
+        "formules": []
       }
     ],
     "exercices": [
       {
         "numero": 1,
         "type": "Application",
-        "titre": "Reconnaissance des valeurs des modes et des temps",
-        "enonce": "Indiquez le mode, le temps et la valeur précise du verbe souligné dans les phrases suivantes :\n1. « Le fleuve Sénégal déborde souvent pendant l'hivernage. »\n2. « Qu'il réussisse son examen est le vœu le plus cher de sa mère. »\n3. « Si nous partions tôt, nous éviterions les embouteillages de la corniche à Dakar. »",
+        "titre": "Identifier les valeurs des temps de l’indicatif",
+        "enonce": "Pour chaque phrase, indiquez le temps du verbe souligné (entre guillemets) et précisez sa valeur exacte en contexte.\n1. La Terre « tourne » autour du Soleil.\n2. Autrefois, les anciens « se réunissaient » chaque soir sous l’arbre à palabres.\n3. Nous marchions depuis une heure quand un cri « retentit » derrière nous.\n4. Je « rentre » tout de suite à la maison.",
         "corrige_etapes": [
-          "1. 'déborde' : Mode indicatif, temps présent. Valeur : présent d'habitude ou de vérité générale.",
-          "2. 'réussisse' : Mode subjonctif, temps présent. Valeur : expression du souhait, complétive sujet.",
-          "3. 'partions' : Mode indicatif, temps imparfait. Valeur : hypothèse irréelle dans le présent."
+          "1. « tourne » : présent de l’indicatif à valeur de vérité générale (loi scientifique permanente).",
+          "2. « se réunissaient » : imparfait de l’indicatif à valeur d’habitude dans le passé (action répétée, renforcée par « chaque soir »).",
+          "3. « retentit » : passé simple de l’indicatif à valeur d’action soudaine de premier plan (événement bref qui interrompt l’action en cours).",
+          "4. « rentre » : présent de l’indicatif à valeur de futur proche (action imminente, marquée par « tout de suite »)."
         ],
         "necessite_schema": false
       },
       {
         "numero": 2,
         "type": "Application",
-        "titre": "Transformations de la voix active à la voix passive",
-        "enonce": "Transformez les phrases suivantes de la voix active à la voix passive en veillant aux accords :\n1. Le gouvernement sénégalais inaugure le nouveau tronçon d'autoroute.\n2. L'artisan a sculpté un magnifique masque en bois.\n3. Les braves sapeurs-pompiers éteindront l'incendie du marché.",
+        "titre": "Transformer de la voix active à la voix passive",
+        "enonce": "Mettez les phrases suivantes à la voix passive en veillant scrupuleusement au temps de l’auxiliaire « être » et à l’accord du participe passé.\n1. Les artisans de Soumbédioune fabriquent des colliers magnifiques.\n2. Le directeur a félicité les lauréates du concours de poésie.\n3. Un vent violent déracina plusieurs arbres sur l’avenue.\n4. On distribuera les sujets d’examen à huit heures précises.",
         "corrige_etapes": [
-          "1. Le nouveau tronçon d'autoroute est inauguré par le gouvernement sénégalais.",
-          "2. Un magnifique masque en bois a été sculpté par l'artisan.",
-          "3. L'incendie du marché sera éteint par les braves sapeurs-pompiers."
+          "1. Présent actif → présent passif : « Des colliers magnifiques sont fabriqués par les artisans de Soumbédioune. »",
+          "2. Passé composé actif → passé composé passif : « Les lauréates du concours de poésie ont été félicitées par le directeur. » (accord féminin pluriel).",
+          "3. Passé simple actif → passé simple passif : « Plusieurs arbres furent déracinés par un vent violent sur l’avenue. »",
+          "4. Futur simple actif avec sujet « on » → futur simple passif sans complément d’agent : « Les sujets d’examen seront distribués à huit heures précises. »"
         ],
         "necessite_schema": false
       },
       {
         "numero": 3,
         "type": "Approfondissement",
-        "titre": "Maniement de la concordance des temps dans l'hypothèse",
-        "enonce": "Mettez le verbe entre parenthèses au temps qui convient :\n1. Si les écoliers (apprendre) leurs leçons chaque soir, ils obtiendraient de meilleures notes.\n2. Si la pluie (tomber) abondamment hier, les récoltes d'arachides auraient été sauvées.\n3. Si tu passes à Thiès, tu (visiter) les célèbres ateliers de tapisserie.",
+        "titre": "Distinguer les quatre valeurs des verbes pronominaux",
+        "enonce": "Classez chaque phrase selon la valeur du verbe pronominal employé : réfléchie, réciproque, passive ou essentiellement pronominale. Justifiez brièvement.\n1. Les mangues de Casamance se vendent très vite sur les marchés de Dakar.\n2. Avant la cérémonie, Samba se regarde dans le miroir.\n3. Les deux capitaines se sont serré la main avant le coup d’envoi.\n4. Les oiseaux se sont envolés dès le premier bruit.",
         "corrige_etapes": [
-          "1. apprenaient (Imparfait de l'indicatif car la principale est au conditionnel présent 'obtiendraient').",
-          "2. était tombée (Plus-que-parfait de l'indicatif car la principale est au conditionnel passé 'auraient été sauvées').",
-          "3. visiteras (Futur simple car la subordonnée est au présent 'passes')."
+          "1. « se vendent » : sens passif (= sont vendues très vite ; les mangues subissent l’action).",
+          "2. « se regarde » : sens réfléchi (Samba fait l’action sur lui-même).",
+          "3. « se sont serré la main » : sens réciproque (chacun serre la main de l’autre).",
+          "4. « se sont envolés » : verbe essentiellement pronominal (« envoler » n’existe pas à la forme non pronominale)."
         ],
         "necessite_schema": false
       },
       {
         "numero": 4,
-        "type": "Sujet_Examen",
-        "titre": "Synthèse grammaticale style BFEM",
-        "enonce": "Lisez l'extrait suivant et répondez aux questions :\n« Si l'Afrique unissait ses forces économiques, elle surmonterait tous ses défis. Les autorités encouragent l'agriculture locale pour que le pays atteigne l'autosuffisance alimentaire. »\n1. Relevez le verbe de la proposition subordonnée conditionnelle et justifiez son temps.\n2. Mettez la phrase « Les autorités encouragent l'agriculture locale » à la voix passive.\n3. Donnez la valeur du présent dans le verbe « encourage ».",
+        "type": "Approfondissement",
+        "titre": "Maîtriser la concordance des temps dans l’hypothèse",
+        "enonce": "Complétez chaque phrase en conjuguant le verbe entre parenthèses au temps et au mode convenables, puis précisez la valeur de l’hypothèse (potentiel, irréel du présent ou irréel du passé).\n1. Si vous révisez régulièrement ce trimestre, vous (obtenir) votre BFEM sans difficulté.\n2. Si nous avions une bibliothèque dans le village, les enfants (lire) davantage.\n3. Si Oumar (partir) dix minutes plus tôt, il n’aurait pas raté le car de Kaolack.\n4. Si tu étais plus attentif en classe, tu (comprendre) immédiatement cette règle.",
         "corrige_etapes": [
-          "1. Verbe 'unissait' : Imparfait de l'indicatif, employé dans une hypothèse exprimant l'irréel dans le présent, en corrélation avec le conditionnel présent 'surmonterait'.",
-          "2. Voix passive : « L'agriculture locale est encouragée par les autorités. »",
-          "3. Valeur du présent dans 'encouragent' : Présent d'actualité ou d'énonciation décrivant une action en train de se dérouler."
+          "1. « obtiendrez » (futur simple) — Potentiel / réel (Si + présent → futur simple).",
+          "2. « liraient » (conditionnel présent) — Irréel du présent (Si + imparfait → conditionnel présent).",
+          "3. « était parti » (plus-que-parfait de l’indicatif) — Irréel du passé (Si + plus-que-parfait → conditionnel passé).",
+          "4. « comprendrais » (conditionnel présent) — Irréel du présent (Si + imparfait → conditionnel présent)."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 5,
+        "type": "Sujet_Examen",
+        "titre": "Type BFEM (TSQ) : Transposition au discours indirect au passé",
+        "enonce": "Transposez le passage suivant au discours indirect en commençant par « La mère expliqua à sa fille qu’... » et en respectant toutes les modifications de pronoms, de temps verbaux et de repères temporels :\nLa mère dit à sa fille : « Tu as beaucoup progressé cette année. Je suis fière de toi. Demain, ton père t’achètera les livres dont tu as besoin, mais n’oublie jamais de rester humble ! »",
+        "corrige_etapes": [
+          "Étape 1 — Pronoms et déterminants : « Tu / toi » → « elle » ; « Je » → « elle » ; « ton père » → « son père » ; « t’ » → « lui ».",
+          "Étape 2 — Concordance des temps (verbe introducteur « expliqua » au passé) : « as progressé » (passé composé) → « avait progressé » (plus-que-parfait) ; « suis » (présent) → « était » (imparfait) ; « achètera » (futur) → « achèterait » (conditionnel présent) ; « as besoin » (présent) → « avait besoin » (imparfait) ; « n’oublie jamais » (impératif négatif) → « de ne jamais oublier » (infinitif).",
+          "Étape 3 — Repères de temps : « cette année » → « cette année-là » ; « Demain » → « Le lendemain ».",
+          "Phrase finale rédigée : « La mère expliqua à sa fille qu’elle avait beaucoup progressé cette année-là et qu’elle était fière d’elle. Elle ajouta que le lendemain son père lui achèterait les livres dont elle avait besoin, mais lui recommanda de ne jamais oublier de rester humble. »"
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Type BFEM (Dictée-Questions) : Analyse complète de verbes en contexte",
+        "enonce": "Lisez l’extrait suivant : « La pirogue glissait silencieusement sur les eaux calmes du Sine-Saloum. Soudain, un banc de poissons bondit à la surface. Les filets furent aussitôt lancés par les jeunes pêcheurs afin que la prise soit abondante. »\n1. Relevez deux verbes à l’indicatif de temps différents et expliquez l’effet produit par leur opposition.\n2. Identifiez la voix et le temps de « furent lancés », puis réécrivez cette proposition à la voix active.\n3. Indiquez le mode et le temps de « soit » et justifiez son emploi.",
+        "corrige_etapes": [
+          "1. « glissait » (imparfait de l’indicatif : arrière-plan, durée calme) s’oppose à « bondit » (passé simple de l’indicatif : action soudaine de premier plan). Cette opposition crée un effet de surprise et de rupture dynamique dans le récit.",
+          "2. « furent lancés » est au passé simple de la voix passive. À la voix active (en gardant le passé simple) : « Les jeunes pêcheurs lancèrent aussitôt les filets. »",
+          "3. « soit » est au subjonctif présent du verbe « être ». Il est obligatoire parce qu’il se trouve dans une proposition subordonnée circonstancielle de but introduite par la locution conjonctive « afin que »."
         ],
         "necessite_schema": false
       }
     ],
     "quiz": [
       {
-        "question": "Quel mode exprime principalement le fait réel ou certain ?",
+        "question": "Lequel de ces modes est un mode impersonnel ?",
         "options": [
           "Le subjonctif",
-          "L'indicatif",
           "Le conditionnel",
-          "L'impératif"
+          "L’impératif",
+          "Le gérondif"
+        ],
+        "correctIndex": 3,
+        "explanation": "Le gérondif (« en » + participe présent) ne se conjugue pas aux personnes grammaticales : c’est un mode impersonnel, comme l’infinitif et le participe."
+      },
+      {
+        "question": "Dans « Il marchait vite quand, tout à coup, il aperçoit son ami et lui crie de s’arrêter », quelle est la valeur de « aperçoit » et « crie » ?",
+        "options": [
+          "Présent de vérité générale",
+          "Présent de narration",
+          "Présent d’habitude",
+          "Présent de futur proche"
         ],
         "correctIndex": 1,
-        "explanation": "L'indicatif est le mode de la certitude et de la réalité."
+        "explanation": "Inséré dans un récit au passé (« marchait »), le présent de narration rend l’action soudaine plus vivante et plus immédiate."
       },
       {
-        "question": "Quelle est la transformation passive correcte de : 'Le vent soulève la poussière' ?",
+        "question": "Quel temps est utilisé pour l’arrière-plan et les descriptions dans un récit au passé ?",
         "options": [
-          "La poussière a été soulevée par le vent.",
-          "La poussière soulève le vent.",
-          "La poussière est soulevée par le vent.",
-          "La poussière sera soulevée par le vent."
+          "Le passé simple",
+          "L’imparfait",
+          "Le futur antérieur",
+          "Le passé antérieur"
+        ],
+        "correctIndex": 1,
+        "explanation": "L’imparfait décrit le décor, les habitudes et les actions en cours en arrière-plan du récit."
+      },
+      {
+        "question": "Quelle phrase NE PEUT PAS être transformée à la voix passive ?",
+        "options": [
+          "Le vent renverse les parasols.",
+          "La bibliothécaire range les romans.",
+          "Les candidats sont arrivés très tôt.",
+          "Le professeur corrige les copies."
         ],
         "correctIndex": 2,
-        "explanation": "Le verbe 'soulève' est au présent, l'auxiliaire être doit donc être au présent ('est') suivi du participe passé accordé ('soulevée')."
+        "explanation": "Le verbe « arriver » est intransitif (il n’a pas de COD) : seuls les verbes transitifs directs (sauf « avoir ») peuvent se mettre à la voix passive."
       },
       {
-        "question": "Quel temps emploie-t-on obligatoirement après la conjonction 'si' pour exprimer une condition irréalisable dans le présent ?",
+        "question": "Quelle est la forme active correspondant à : « Ce pont a été inauguré par le maire » ?",
         "options": [
-          "Le présent de l'indicatif",
-          "L'imparfait de l'indicatif",
+          "Le maire inaugure ce pont.",
+          "Le maire inaugurait ce pont.",
+          "Le maire a inauguré ce pont.",
+          "Le maire inaugura ce pont."
+        ],
+        "correctIndex": 2,
+        "explanation": "« a été inauguré » est au passé composé passif ; le verbe actif doit donc être au passé composé : « Le maire a inauguré ce pont. »"
+      },
+      {
+        "question": "Dans « Cette porte s’ouvre vers l’extérieur », quelle est la valeur du verbe pronominal ?",
+        "options": [
+          "Valeur réfléchie",
+          "Valeur réciproque",
+          "Valeur passive",
+          "Verbe essentiellement pronominal"
+        ],
+        "correctIndex": 2,
+        "explanation": "La porte n’ouvre pas elle-même : elle est ouverte vers l’extérieur. C’est donc un pronominal à sens passif."
+      },
+      {
+        "question": "Quelle est la forme correcte de l’impératif présent à la 2ème personne du singulier ?",
+        "options": [
+          "Écoutes bien la consigne !",
+          "Va-y sans crainte !",
+          "Penses-y sérieusement !",
+          "Parles plus fort !"
+        ],
+        "correctIndex": 2,
+        "explanation": "Les verbes du 1er groupe ne prennent pas de « -s » à l’impératif (« Écoute », « Parle »), sauf devant « y » ou « en » (« Penses-y », « Vas-y »)."
+      },
+      {
+        "question": "Dans « Le ministre aurait annoncé une réforme des transports », quelle est la valeur du conditionnel passé ?",
+        "options": [
+          "Un ordre poli",
+          "Une information incertaine ou non confirmée",
+          "Une habitude passée",
+          "Une vérité scientifique"
+        ],
+        "correctIndex": 1,
+        "explanation": "Le conditionnel journalistique (ici au passé) permet de rapporter une information avec prudence, sans la présenter comme certaine."
+      },
+      {
+        "question": "Dans un système hypothétique exprimant l’irréel du passé, quelle combinaison de temps est correcte ?",
+        "options": [
+          "Si + présent → futur simple",
+          "Si + imparfait → conditionnel présent",
+          "Si + plus-que-parfait → conditionnel passé",
+          "Si + conditionnel passé → plus-que-parfait"
+        ],
+        "correctIndex": 2,
+        "explanation": "L’irréel du passé s’exprime avec « Si + plus-que-parfait de l’indicatif » dans la subordonnée et « conditionnel passé » dans la principale."
+      },
+      {
+        "question": "Au discours indirect introduit par un verbe au passé (« Il a affirmé que... »), que devient le passé composé du discours direct ?",
+        "options": [
+          "L’imparfait",
           "Le plus-que-parfait",
+          "Le passé simple",
           "Le conditionnel présent"
         ],
         "correctIndex": 1,
-        "explanation": "La règle de l'hypothèse exige l'imparfait de l'indicatif après 'si' lorsque la conséquence est au conditionnel présent."
+        "explanation": "Pour marquer l’antériorité dans le passé, le passé composé du discours direct devient un plus-que-parfait au discours indirect."
       },
       {
-        "question": "Parmi ces verbes, lequel peut se mettre à la voix passive ?",
+        "question": "Quel temps exprime une action future qui sera accomplie avant une autre action future ?",
         "options": [
-          "Aller",
-          "Venir",
-          "Manger (une mangue)",
-          "Dormir"
+          "Le futur simple",
+          "Le futur antérieur",
+          "Le conditionnel présent",
+          "Le passé antérieur"
         ],
-        "correctIndex": 2,
-        "explanation": "Seuls les verbes transitifs directs possédant un COD (manger une mangue) peuvent se mettre à la voix passive."
+        "correctIndex": 1,
+        "explanation": "Le futur antérieur marque l’antériorité dans le futur (ex. : « Dès que tu auras fini, tu sortiras »)."
       },
       {
-        "question": "Quelle est la valeur du présent dans le proverbe : 'L'union fait la force' ?",
+        "question": "Quelle phrase emploie correctement le gérondif ?",
         "options": [
-          "Présent d'actualité",
-          "Présent de narration",
-          "Présent de vérité générale",
-          "Présent d'habitude"
+          "En traversant la rue, une voiture a failli me renverser.",
+          "En travaillant avec méthode, Fatou a progressé rapidement.",
+          "En ayant fini tôt, la cloche a sonné.",
+          "En marchant vite, le cahier est tombé."
         ],
-        "correctIndex": 2,
-        "explanation": "Les proverbes et maximes expriment des vérités permanentes, d'où le présent de vérité générale."
-      },
-      {
-        "question": "Quel est l'intrus dans la conjugaison d'une hypothèse valide ?",
-        "options": [
-          "Si + présent ---> futur",
-          "Si + imparfait ---> conditionnel présent",
-          "Si + conditionnel ---> futur",
-          "Si + plus-que-parfait ---> conditionnel passé"
-        ],
-        "correctIndex": 2,
-        "explanation": "Il est strictement interdit d'employer le conditionnel directement après la conjonction 'si'."
+        "correctIndex": 1,
+        "explanation": "Le sujet implicite du gérondif doit être identique au sujet du verbe principal : ici, c’est bien Fatou qui travaille et qui progresse."
       }
     ],
     "fiche_memo": [
-      "L'indicatif exprime la réalité, le subjonctif le souhait ou le doute, le conditionnel l'hypothèse, l'impératif l'ordre.",
-      "Voix active : le sujet fait l'action. Voix passive : le sujet subit l'action de l'agent.",
-      "La transformation passive nécessite un COD actif qui devient sujet passif, et l'auxiliaire être au même temps.",
-      "Les verbes intransitifs et transitifs indirects n'ont pas de voix passive.",
-      "Règle de l'hypothèse 1 : Si + Présent ---> Futur simple.",
-      "Règle de l'hypothèse 2 : Si + Imparfait ---> Conditionnel présent.",
-      "Règle de l'hypothèse 3 : Si + Plus-que-parfait ---> Conditionnel passé."
+      "Modes personnels : indicatif (réel), subjonctif (souhait, doute, volonté), conditionnel (hypothèse, politesse, futur dans le passé), impératif (ordre).",
+      "Modes impersonnels : infinitif, participe (présent/passé), gérondif (en + participe présent, même sujet que le verbe principal).",
+      "Récit au passé : imparfait = arrière-plan (description, durée, habitude) ; passé simple = premier plan (actions soudaines et achevées).",
+      "Voix passive = auxiliaire « être » conjugué AU MÊME TEMPS que le verbe actif + participe passé accordé avec le sujet.",
+      "Ne jamais confondre un passé composé actif avec « être » (« il est parti ») et un présent passif (« il est appelé »).",
+      "4 valeurs pronominales : réfléchie (sur soi), réciproque (l’un l’autre), passive (subit l’action), essentiellement pronominale (s’enfuir, se souvenir).",
+      "Discours indirect au passé : présent → imparfait ; passé composé → plus-que-parfait ; futur simple → conditionnel présent ; impératif → de + infinitif.",
+      "Hypothèse avec « si » : Si + présent → futur ; Si + imparfait → conditionnel présent ; Si + plus-que-parfait → conditionnel passé."
     ],
     "lexique": [
       {
-        "terme": "Mode",
-        "definition": "Catégorie grammaticale du verbe qui exprime l'attitude du locuteur par rapport à la réalité de l'action."
+        "terme": "Mode verbal",
+        "definition": "Catégorie grammaticale qui exprime l’attitude du locuteur envers le fait énoncé (certitude, doute, souhait, ordre)."
+      },
+      {
+        "terme": "Présent de narration",
+        "definition": "Emploi du présent de l’indicatif dans un récit au passé pour rendre une action plus vive et immédiate."
+      },
+      {
+        "terme": "Présent de vérité générale",
+        "definition": "Emploi du présent pour énoncer un fait toujours vrai (proverbe, maxime, loi scientifique)."
+      },
+      {
+        "terme": "Voix active",
+        "definition": "Forme du verbe dans laquelle le sujet grammatical accomplit l’action."
       },
       {
         "terme": "Voix passive",
-        "definition": "Forme verbale où le sujet grammatical subit l'action accomplie par un complément d'agent."
+        "definition": "Forme du verbe (être + participe passé) dans laquelle le sujet grammatical subit l’action."
       },
       {
-        "terme": "Complément d'agent",
-        "definition": "Nom ou groupe nominal qui, dans une phrase passive, désigne celui qui fait l'action."
-      },
-      {
-        "terme": "Concordance des temps",
-        "definition": "Règle syntaxique qui assure l'harmonie des temps verbaux entre la proposition principale et la subordonnée."
-      },
-      {
-        "terme": "Hypothèse",
-        "definition": "Supposition ou condition posée pour envisager un fait dont la réalisation est incertaine."
+        "terme": "Complément d’agent",
+        "definition": "Complément du verbe à la voix passive (introduit par « par » ou « de ») qui désigne l’auteur réel de l’action."
       },
       {
         "terme": "Verbe pronominal",
-        "definition": "Verbe conjugué avec un pronom réfléchi de la même personne que le sujet."
+        "definition": "Verbe conjugué avec un pronom réfléchi (me, te, se, nous, vous) représentant la même personne que le sujet."
+      },
+      {
+        "terme": "Concordance des temps",
+        "definition": "Ensemble des règles qui ajustent le temps d’une subordonnée par rapport au temps du verbe principal."
+      },
+      {
+        "terme": "Futur dans le passé",
+        "definition": "Emploi du conditionnel présent pour exprimer un événement postérieur à un moment du passé."
+      },
+      {
+        "terme": "Gérondif",
+        "definition": "Mode impersonnel formé de « en » + participe présent, exprimant la simultanéité, la manière ou le moyen."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Voix passive",
+        "front": "Quelle est la règle absolue pour réussir une transformation actif → passif ?",
+        "back": "Conjuguer l’auxiliaire « être » exactement au même temps que le verbe actif, accorder le participe passé avec le nouveau sujet et ne mettre au passif que des verbes transitifs directs."
+      },
+      {
+        "tag": "Valeurs des temps",
+        "front": "Comment s’opposent l’imparfait et le passé simple dans un récit littéraire ?",
+        "back": "L’imparfait pose l’arrière-plan (description, durée, habitude), tandis que le passé simple marque les actions soudaines, brèves et achevées du premier plan."
+      },
+      {
+        "tag": "Discours indirect",
+        "front": "Comment changent le présent, le passé composé et le futur au discours indirect au passé ?",
+        "back": "Présent → Imparfait ; Passé composé → Plus-que-parfait ; Futur simple → Conditionnel présent (et hier → la veille, demain → le lendemain)."
+      },
+      {
+        "tag": "Hypothèse",
+        "front": "Comment conjugue-t-on une phrase exprimant l’irréel du passé avec « si » ?",
+        "back": "Si + plus-que-parfait de l’indicatif dans la subordonnée, et conditionnel passé dans la principale (ex. : « Si j’avais révisé, j’aurais réussi »)."
+      },
+      {
+        "tag": "Voix pronominale",
+        "front": "Comment reconnaître un verbe pronominal à sens passif ?",
+        "back": "On peut le remplacer par « être + participe passé » : « Le riz se cultive en Casamance » = « Le riz est cultivé en Casamance »."
+      },
+      {
+        "tag": "Orthographe impératif",
+        "front": "Quand un verbe du 1er groupe prend-il un « -s » à la 2e personne du singulier de l’impératif ?",
+        "back": "Uniquement lorsqu’il est suivi directement des pronoms « en » ou « y » pour permettre la liaison : « Manges-en ! », « Penses-y ! » (mais « Mange ! », « Pense ! »)."
       }
     ],
     "metadata_future": {
       "wolof_pret": false
-    },
-    "partie": "Partie 1 : Étude de la langue",
-    "resume_court": "Étude approfondie des modes, temps et valeurs verbales, des voix active, passive et pronominale, ainsi que de la concordance des temps dans l'hypothèse, conformément au programme du BFEM."
+    }
   },
   {
     "id": "3eme-fr-03-accords-orthographe",
     "niveau": "3eme",
-    "serie": "Tronc commun (BFEM)",
+    "serie": "Collège — BFEM",
     "matiere": "francais",
     "numero_chapitre": 3,
     "titre_chapitre": "Les accords et l’orthographe",
     "duree_heures": 4,
+    "partie": "Partie 1 : Étude de la langue",
+    "resume_court": "Sécuriser la dictée et l’expression écrite du BFEM : maîtriser l’accord sujet-verbe complexe, les règles d’accord du participe passé (être, avoir, infinitif, verbes pronominaux) et déjouer les principaux homophones grammaticaux.",
     "objectifs_pedagogiques": [
-      "Maîtriser les cas particuliers d'accord du participe passé avec être, avoir, pronominaux et suivi d'un infinitif.",
-      "Appliquer rigoureusement les règles d'accord des adjectifs de couleur et des adjectifs composés.",
-      "Maîtriser l'orthographe des mots piégeux tels que demi, nu, ci-joint, même, tout, quelque.",
-      "Développer une stratégie méthodique de relecture ciblée pour réussir la dictée de l'examen du BFEM."
+      "Réussir l’accord du verbe avec des sujets inversés, éloignés, collectifs ou coordonnés.",
+      "Appliquer sans faute les règles d’accord du participe passé avec « être », avec « avoir » et devant un infinitif.",
+      "Accorder correctement le participe passé des verbes essentiellement et occasionnellement pronominaux.",
+      "Distinguer les principaux homophones grammaticaux et les accords particuliers (tout, même, quelque, adjectifs de couleur) en dictée.",
+      "Mettre en œuvre une méthode de relecture systématique pour limiter les fautes à l’épreuve de Dictée du BFEM."
     ],
     "prerequis": [
-      "Connaissance des fonctions grammaticales de base (sujet, COD, attribut).",
-      "Distinction des classes grammaticales (verbe, nom, adjectif, pronom, adverbe).",
-      "Règles d'accord fondamentales du participe passé avec l'auxiliaire être et l'auxiliaire avoir."
+      "Savoir identifier le sujet réel et le complément d’objet direct (COD) d’un verbe.",
+      "Distinguer les classes grammaticales (déterminant, pronom, adverbe, conjonction, verbe).",
+      "Connaître la conjugaison des auxiliaires être et avoir aux temps courants."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Quelle phrase est correctement orthographiée ?",
+        "options": [
+          "Les lettres qu’Awa a écrite sont très émouvantes.",
+          "Les lettres qu’Awa a écrites sont très émouvantes.",
+          "Les lettres qu’Awa a écrit sont très émouvantes.",
+          "Les lettres qu’Awa a écrits sont très émouvantes."
+        ],
+        "correctIndex": 1,
+        "explanation": "Avec l’auxiliaire « avoir », le participe passé s’accorde avec le COD « qu’ » (= les lettres, féminin pluriel) placé avant le verbe : « écrites »."
+      },
+      {
+        "question": "Complétez correctement : « Les deux amies se sont ...... longtemps après la cérémonie. »",
+        "options": [
+          "parlées",
+          "parlé",
+          "parlés",
+          "parlée"
+        ],
+        "correctIndex": 1,
+        "explanation": "On dit « parler à quelqu’un » : le pronom « se » est donc COI et non COD. Le participe passé reste invariable : « se sont parlé »."
+      },
+      {
+        "question": "Quel homophone convient dans : « ...... belles que soient ces plages, il faut les protéger » ?",
+        "options": [
+          "Quelques",
+          "Quelque",
+          "Quelles que",
+          "Quel que"
+        ],
+        "correctIndex": 1,
+        "explanation": "Placé devant un adjectif (« belles ») suivi de « que », « quelque » a le sens de « si / aussi » : c’est un adverbe, donc toujours invariable (« Quelque belles que... »)."
+      }
     ],
     "sections": [
       {
-        "titre": "1. Pièges du participe passé",
+        "titre": "1. L’accord sujet-verbe : sujets inversés, collectifs et complexes",
         "explication_complete": [
-          "L'accord du participe passé représente l'une des difficultés majeures de l'orthographe française, en particulier lors de l'épreuve de la dictée au BFEM. Si la règle générale avec l'auxiliaire être (accord en genre et en nombre avec le sujet) et avec l'auxiliaire avoir (accord avec le complément d'objet direct si celui-ci est placé avant le verbe) est généralement acquise, de nombreux cas particuliers sèment le doute.",
-          "Le premier piège réside dans le participe passé employé avec l'auxiliaire avoir suivi d'un infinitif. Dans cette configuration, il faut déterminer si le COD fait l'action exprimée par l'infinitif ou s'il la subit. Si le COD fait l'action, le participe passé s'accorde. S'il la subit, il reste invariable. Par exemple, dans la phrase 'les mélodies que j'ai entendues chanter', le pronom 'que' (mis pour mélodies) est COD du verbe entendre et c'est bien les mélodies qui chantent : le participe s'accorde. En revanche, dans 'les chansons que j'ai entendu interpréter', le COD 'que' subit l'action d'être interprété par un tiers : le participe reste invariable.",
-          "Le second piège concerne les verbes pronominaux. Avec un verbe essentiellement pronominal ou à sens passif, l'accord se fait toujours avec le sujet. En revanche, avec un verbe occasionnellement pronominal, le participe passé s'accorde avec le complément d'objet direct si celui-ci est placé avant le verbe, exactement comme avec l'auxiliaire avoir. Il faut donc analyser méthodiquement la nature du pronom réfléchi (me, te, se, nous, vous) : est-il véritablement COD ou est-il COI ?"
+          "En français, le verbe s’accorde toujours en personne et en nombre avec son sujet grammatical. Si cette règle paraît simple dans une phrase canonique, les textes de dictée du BFEM multiplient volontairement les configurations piégeuses : sujets inversés, sujets éloignés du verbe par un complément ou une proposition relative, pronoms écrans et noms collectifs.",
+          "Le premier piège classique est le sujet inversé, placé après le verbe, notamment après un complément circonstanciel de lieu ou dans une phrase interrogative : « Sur la place de l’Indépendance se dressent de grands bâtiments. » Pour éviter l’erreur, il faut toujours poser la question « Qui est-ce qui ? » ou « Qu’est-ce qui ? » avant le verbe : ce sont « de grands bâtiments » qui se dressent → pluriel. Le deuxième piège est le pronom écran (« les », « leur », « nous », « vous ») placé juste devant le verbe : dans « Le professeur les interroge », le sujet est bien « Le professeur » (3e personne du singulier) et non « les » (COD pluriel) ; on écrit donc « interroge » sans « -nt ».",
+          "Lorsque le sujet est un nom collectif suivi d’un complément au pluriel (« une foule de spectateurs », « la plupart des élèves », « un grand nombre de candidats »), l’accord dépend du sens que l’on veut privilégier. Avec « la plupart de », « beaucoup de », « peu de », « nombre de » ou « la majorité des », le verbe s’accorde presque toujours au pluriel avec le complément (« La plupart des élèves réussissent »). Avec « une foule de », « une troupe de », « un groupe de », le singulier insiste sur l’ensemble et le pluriel sur les individus, mais après « la moitié de » ou « la totalité de », le sens impose souvent l’accord le plus logique.",
+          "Enfin, lorsque le pronom relatif « qui » est sujet du verbe d’une subordonnée relative, le verbe prend la personne et le nombre de l’antécédent de « qui » : « C’est moi qui ai rédigé ce résumé », « C’est nous qui avons organisé la visite à Saint-Louis », « Toi qui travailles avec sérieux, tu seras récompensé. » Ce point d’accord est l’un des plus fréquemment testés dans les dictées de 3ème."
+        ],
+        "encadres": [
+          {
+            "type": "METHODE",
+            "titre": "Déjouer les pièges d’accord sujet-verbe en dictée",
+            "contenu": "Avant d’écrire la terminaison d’un verbe, posez systématiquement la question « Qui est-ce qui + verbe ? » et reliez mentalement le verbe à son vrai sujet par une flèche, en ignorant les compléments du nom et les pronoms « les / leur » intercalés."
+          },
+          {
+            "type": "ATTENTION",
+            "titre": "Accord avec le pronom relatif « qui » et avec « ni l’un ni l’autre »",
+            "contenu": "Le verbe qui a pour sujet « qui » s’accorde avec l’antécédent en personne ET en nombre : « C’est vous qui avez raison » (et non « qui a raison »). De même, « plus d’un » commande le singulier (« Plus d’un élève a réussi ») tandis que « moins de deux » commande le pluriel."
+          }
+        ],
+        "formules": []
+      },
+      {
+        "titre": "2. L’accord du participe passé avec être, avoir et suivi d’un infinitif",
+        "explication_complete": [
+          "L’accord du participe passé constitue le cœur de l’évaluation orthographique au BFEM. Trois règles de base doivent être automatisées. Premièrement, employé sans auxiliaire (comme adjectif épithète ou apposé), le participe passé s’accorde en genre et en nombre avec le nom qu’il qualifie (« Des feuilles jaunies par l’harmattan »). Deuxièmement, employé avec l’auxiliaire « être » (temps composés des verbes de mouvement ou voix passive), il s’accorde toujours en genre et en nombre avec le sujet (« Les candidates sont arrivées tôt et ont été félicitées »).",
+          "Troisièmement, employé avec l’auxiliaire « avoir », le participe passé ne s’accorde jamais avec le sujet. Il reste invariable si le verbe n’a pas de COD ou si le COD est placé après le verbe (« Mariama a lu deux romans »). En revanche, il s’accorde en genre et en nombre avec le COD lorsque celui-ci est placé AVANT le verbe — le plus souvent sous forme de pronom personnel (le, la, les, l’), de pronom relatif (que, qu’) ou de nom dans une phrase interrogative ou exclamative (« Quels romans Mariama a-t-elle lus ? » ; « Les romans qu’elle a lus »). Attention : le pronom « en » COD laisse généralement le participe passé invariable (« Des mangues, j’en ai acheté ce matin »).",
+          "Un cas particulier important en 3ème est le participe passé employé avec « avoir » et suivi d’un verbe à l’infinitif (notamment après voir, entendre, écouter, regarder, sentir, laisser). La règle est logique : si le COD placé avant le verbe fait l’action exprimée par l’infinitif, le participe passé s’accorde ; si le COD subit l’action de l’infinitif (ou est COD de l’infinitif), le participe passé reste invariable. Comparez : « La cantatrice que j’ai entendue chanter » (c’est la cantatrice qui chante → accord) et « La chanson que j’ai entendu chanter » (la chanson est chantée, elle ne chante pas → invariable).",
+          "Une exception absolue simplifie toutefois la tâche : le participe passé « fait » suivi d’un infinitif est TOUJOURS invariable (« Les robes qu’elle a fait coudre chez le tailleur de Thiès »), de même que les participes passés des verbes impersonnels (« Les chaleurs qu’il a fait cet été ») ou de certains verbes de mesure pris au sens propre (« Les dix mille francs que ce livre a coûté »)."
         ],
         "encadres": [
           {
             "type": "REGLE",
-            "titre": "Règle générale des auxiliaires être et avoir",
-            "contenu": "Le participe passé employé avec être s'accorde en genre et en nombre avec le sujet. Employé avec avoir, il s'accorde uniquement si le complément d'objet direct (COD) est placé avant lui."
-          },
-          {
-            "type": "ATTENTION",
-            "titre": "Participe passé suivi d'un infinitif",
-            "contenu": "Ne pas accorder machinalement. Posez la question : le COD fait-il l'action de l'infinitif ? Si oui, accord. Si non, pas d'accord."
+            "titre": "Les 3 réflexes du participe passé avec « avoir »",
+            "contenu": "1. Chercher le COD en posant la question « sujet + verbe + qui/quoi ? ». 2. Vérifier si ce COD est placé AVANT le participe passé. 3. Si le participe est suivi d’un infinitif, vérifier si le COD fait l’action de l’infinitif (accord) ou la subit (invariable). « Fait » + infinitif reste toujours invariable."
           },
           {
             "type": "EXEMPLE_RESOLU",
-            "titre": "Application sur les verbes pronominaux",
-            "contenu": "Elles se sont lavé les mains. Le COD est 'les mains', placé après le verbe. Le participe passé 'lavé' reste donc invariable. En revanche : 'Elles se sont lavées.' Le pronom réfléchi 'se' est COD et placé avant. Accord au féminin pluriel."
+            "titre": "Participe passé suivi d’un infinitif : deux phrases comparées",
+            "contenu": "1. « Les joueurs que nous avons vus courir sur le terrain. » → Ce sont les joueurs qui courent : « que » fait l’action de courir → accord « vus ». 2. « Les maisons que nous avons vu construire à Diamniadio. » → Les maisons ne construisent pas, elles sont construites : « que » subit l’action → invariable « vu »."
           }
         ],
-        "formules": [
-          "Auxiliaire être + Sujet = Accord systématique",
-          "Auxiliaire avoir + COD antéposé = Accord",
-          "Auxiliaire avoir + COD postposé = Invariabilité"
-        ]
+        "formules": []
       },
       {
-        "titre": "2. Demi, nu, ci-joint, même, tout",
+        "titre": "3. L’accord du participe passé des verbes pronominaux",
         "explication_complete": [
-          "L'orthographe lexicale et grammaticale au BFEM fait la part belle aux mots d'emprunt délicats et aux adjectifs d'usage spécifique. L'adjectif 'demi' placé avant un nom est invariable et s'unit au nom par un trait d'union (ex: une demi-heure). Placé après le nom, il s'accorde en genre avec ce nom, mais reste toujours au singulier (ex: une heure et demie).",
-          "L'adjectif 'nu' obéit à une règle similaire : placé avant le nom, il est invariable et relié par un trait d'union (ex: nu-pieds, nu-tête). Placé après, il s'accorde normalement en genre et en nombre avec le nom qu'il qualifie (ex: les pieds nus).",
-          "Les expressions 'ci-joint' et 'ci-inclus' varient selon leur position. S'ils sont placés au début d'une phrase ou suivis d'un nom sans déterminant, ils restent invariables. S'ils sont suivis d'un nom déterminé (précédé d'un article ou d'un adjectif démonstratif), ils s'accordent avec ce nom.",
-          "Enfin, le mot 'tout' est un caméléon grammatical. Adjectif, il s'accorde en genre et en nombre. Pronom, il varie également. Adverbe, il est invariable, sauf devant un adjectif féminin commençant par une consonnes ou un h aspiré, auquel cas il s'accorde en genre et en nombre pour des raisons d'euphonie (ex: elle est toute surprise)."
+          "Bien que les verbes pronominaux se conjuguent tous aux temps composés avec l’auxiliaire « être », ils n’obéissent pas tous à la règle d’accord avec le sujet ! C’est l’un des pièges les plus sélectifs de la dictée au BFEM. Pour accorder un participe passé pronominal sans jamais hésiter, il faut d’abord identifier la catégorie du verbe pronominal.",
+          "Premier cas : les verbes essentiellement pronominaux (qui n’existent qu’avec « se », comme s’évader, s’évanouir, se souvenir, se méfier, s’enfuir, s’emparer) et les verbes pronominaux à sens passif (« Les billets se sont vendus en une heure »). Pour ces deux catégories, le participe passé s’accorde TOUJOURS en genre et en nombre avec le sujet : « Elles se sont souvenues de leur promesse », « Les portes se sont fermées ». (Seule exception rare : « s’arroger », qui suit la règle du COD).",
+          "Deuxième cas : les verbes occasionnellement pronominaux (verbes réfléchis ou réciproques qui peuvent s’employer sans « se », comme se laver, se parler, se téléphoner, s’écrire, s’acheter). Pour eux, l’auxiliaire « être » fonctionne exactement comme l’auxiliaire « avoir » : le participe passé s’accorde avec le COD uniquement si ce COD est placé avant le verbe. Pour le savoir, on remplace mentalement « être » par « avoir » et on pose la question « qui ? » ou « quoi ? ».",
+          "Appliquons ce test infaillible sur deux exemples voisins : « Fatou s’est lavée » → Fatou a lavé qui ? « s’ » (= elle-même, COD placé avant) → accord « lavée ». Mais « Fatou s’est lavé les mains » → Fatou a lavé quoi ? « les mains » (COD placé APRÈS le verbe, tandis que « s’ » signifie « à elle-même » = COI) → invariable « lavé » ! De même, les verbes construits avec « à » (se plaire, se succéder, se nuire, se parler, se sourire, se téléphoner, se rendre compte) n’ont jamais de COD : leur participe passé est donc toujours invariable (« Les rois se sont succédé », « Ils se sont souri »)."
+        ],
+        "encadres": [
+          {
+            "type": "METHODE",
+            "titre": "Test rapide pour les verbes pronominaux occasionnels",
+            "contenu": "Remplacez « être » par « avoir » dans votre tête : « Elles se sont écrit des lettres » → « Elles ont écrit quoi ? des lettres (COD après) ; à qui ? à elles (COI) » → pas d’accord : « se sont écrit ». Mais « Les lettres qu’elles se sont écrites » → COD « qu’ » (= les lettres) avant → accord : « écrites »."
+          },
+          {
+            "type": "ATTENTION",
+            "titre": "Liste de verbes pronominaux au participe passé toujours invariable",
+            "contenu": "Retenez cette liste précieuse pour la dictée du BFEM : se plaire, se déplaire, se complaire, se rire, se sourire, se parler, se téléphoner, se succéder, se nuire, se mentir, se suffire, se ressembler. Leur pronom « se » est toujours COI : « Elles se sont plu à Dakar », « Ils se sont téléphoné »."
+          }
+        ],
+        "formules": []
+      },
+      {
+        "titre": "4. Les homophones grammaticaux et les accords particuliers à la dictée du BFEM",
+        "explication_complete": [
+          "Au-delà des accords verbaux, les dictées du BFEM testent systématiquement la maîtrise des homophones grammaticaux (mots qui se prononcent de la même manière mais ont des natures et des orthographes différentes). Pour ne plus hésiter, chaque paire d’homophones possède une astuce de remplacement infaillible : « a / à » (remplacer par « avait »), « et / est » (remplacer par « était »), « son / sont » (remplacer par « étaient »), « ce / se » (« ce » devant un nom ou « être », « se » devant un verbe), « ces / ses » (« ces » démonstratif = ceux-là, « ses » possessif = les siens), « ou / où » (« ou » = ou bien, « où » = lieu ou temps).",
+          "Des homophones plus fins apparaissent régulièrement en 3ème : « quand » (conjonction de temps = lorsque), « quant à » (locution prépositive = en ce qui concerne, toujours suivi de à/au/aux) et « qu’en » (que + en) ; « quoique » en un mot (= bien que + subjonctif : « Quoiqu’il soit tard ») et « quoi que » en deux mots (= quelle que soit la chose que : « Quoi que tu décides ») ; « plutôt » (= de préférence) et « plus tôt » (= contraire de plus tard) ; « quelque(s) » (déterminant variable devant un nom : « quelques livres » ; adverbe invariable devant un adjectif + que ou devant un nombre : « quelque cinq cents élèves ») et « quel(le)(s) que » en deux mots devant le verbe « être » au subjonctif (« Quelles que soient vos difficultés »).",
+          "Certains mots obéissent à des règles d’accord particulières très prisées des correcteurs. « Tout » est déterminant variable devant un nom (« tous les élèves, toutes les classes »), mais adverbe invariable devant un adjectif (« Ils sont tout contents ») — sauf devant un adjectif féminin commençant par une consonne ou un « h » aspiré, où il s’accorde par euphonie (« Elle est toute contente », mais « Elle est tout heureuse »). « Même » s’accorde après un pronom ou devant un nom (« les mêmes cahiers », « eux-mêmes »), mais reste invariable lorsqu’il est adverbe (= aussi, y compris : « Même les plus jeunes ont applaudi »). « Demi » et « nu » sont invariables devant un nom (avec trait d’union : « une demi-heure », « nu-pieds »), mais s’accordent après le nom (« une heure et demie », « pieds nus »).",
+          "Enfin, les adjectifs de couleur s’accordent normalement lorsqu’ils sont simples (« des robes bleues, des tissus verts »), mais restent invariables dans deux cas : lorsqu’ils dérivent d’un nom de fruit, de fleur ou de matière (« des boubous marron, des foulards orange, des yeux noisette », sauf rose, mauve, pourpre, écarlate, fauve qui s’accordent) et lorsqu’ils sont composés de deux mots (« des uniformes bleu marine, des yeux vert clair »). Une relecture méthodique en quatre passes (sens, accords noms/adjectifs, accords sujets/verbes et participes, homophones) garantit une excellente note à la dictée."
         ],
         "encadres": [
           {
             "type": "REGLE",
-            "titre": "Accord de demi et nu",
-            "contenu": "Avant le nom : invariable avec trait d'union (demi-heure, nu-pieds). Après le nom : accord en genre uniquement pour demi, accord en genre et nombre pour nu."
+            "titre": "Synthèse sur « tout », « quelque / quel que » et les couleurs",
+            "contenu": "« Tout » adverbe est invariable, sauf devant un adjectif féminin commençant par une consonne ou un h aspiré (« toute prête », « tout étonnée »). « Quel que / Quelle que » s’écrit en deux mots devant « être » au subjonctif (« Quelle que soit ta note »). Les couleurs issues d’un nom (marron, orange) ou composées (bleu foncé) sont invariables."
           },
           {
             "type": "METHODE",
-            "titre": "Identifier la classe grammaticale de tout",
-            "contenu": "Remplacez 'tout' par 'complètement' : s'il ne change pas, c'est un adverbe (invariable, sauf euphonie au féminin). S'il qualifie un nom, c'est un adjectif (variable)."
+            "titre": "La méthode des 4 relectures pour réussir la dictée du BFEM",
+            "contenu": "Passe 1 : Vérifier le sens global, les majuscules et la ponctuation. Passe 2 : Contrôler chaque groupe nominal (déterminant + nom + adjectif). Passe 3 : Relier chaque verbe à son sujet et appliquer les règles du participe passé. Passe 4 : Traquer les homophones (a/à, se/ce, ces/ses, quel que/quelque, quoique/quoi que)."
           }
         ],
-        "formules": [
-          "Demi (avant) + Nom = Invariable (ex: demi-kilo)",
-          "Nu (avant) + Nom = Invariable (ex: nu-propriété)",
-          "Tout (adverbe) + Adjectif féminin consonne = Accord euphonique (toutes joyeuses)"
-        ]
-      },
-      {
-        "titre": "3. Méthode de relecture d’une dictée au BFEM",
-        "explication_complete": [
-          "La dictée est un exercice redouté qui sanctionne l'orthographe d'usage et l'orthographe grammaticale. Réussir cet exercice ne relève pas du hasard mais d'une méthode rigoureuse de relecture en plusieurs passes successives, indispensable pour les candidats au BFEM.",
-          "La première lecture globale, pendant la dictée du professeur, permet de s'imprégner du sens général du texte et du contexte narratif ou argumentatif. Lors de la phase d'écriture, il faut veiller à une calligraphie irréprochable et à une ponctuation précise.",
-          "La phase décisive est la relecture ciblée. Le correcteur en herbe doit procéder par balayages successifs. Premier balayage : repérer tous les verbes, identifier leur sujet et vérifier l'accord. Deuxième balayage : traquer les participes passés et appliquer la méthode de l'auxiliaire et du COD. Troisième balayage : analyser les accords dans le groupe nominal (adjectifs de couleur, noms composés, adjectifs qualificatifs). Quatrième balayage : vérifier l'orthographe lexicale des mots invariables et des homophones grammaticaux (leur/leurs, a/à, ont/on, ou/où)."
-        ],
-        "encadres": [
-          {
-            "type": "METHODE",
-            "titre": "Les quatre passes de relecture de la dictée",
-            "contenu": "1. Chasse aux verbes et accords sujets. 2. Traque des participes passés. 3. Accords dans les groupes nominaux. 4. Mots invariables et homophones."
-          },
-          {
-            "type": "ATTENTION",
-            "titre": "Les pièges contextuels sénégalais",
-            "contenu": "Attention aux noms propres locaux (Thiès, Sine-Saloum) et aux termes spécifiques qui ne doivent pas induire en erreur sur les règles d'accord grammatical français."
-          }
-        ],
-        "formules": [
-          "Relecture = Sujets + Participe Passé + Groupe Nominal + Homophones"
-        ]
+        "formules": []
       }
     ],
     "exercices": [
       {
         "numero": 1,
         "type": "Application",
-        "titre": "Accord des participes passés au marché de Tilène",
-        "enonce": "Mettez les participes passés entre parenthèses au temps et à l'accord qui conviennent : Awa a (acheter) de superbes mangues qu'elle a (choisir) avec soin. Les pagnes qu'elle a (vouloir) confectionner pour la fête de Tabaski sont superbes. Les élèves que le professeur a (entendre) réciter leur poésie ont brillamment réussi.",
+        "titre": "Accorder le verbe avec des sujets complexes ou inversés",
+        "enonce": "Conjuguez les verbes entre parenthèses au présent de l’indicatif en identifiant d’abord le sujet réel.\n1. Au loin (retentir) les tam-tams de la cérémonie.\n2. C’est toi qui (devoir) présenter l’exposé devant la classe.\n3. La maîtresse les (féliciter) pour leur excellente conduite.\n4. La plupart des candidats (aborder) l’épreuve avec calme.",
         "corrige_etapes": [
-          "Étape 1 : Analyser la première proposition 'Awa a acheté'. L'auxiliaire est avoir, le COD 'de superbes mangues' est placé après. Le participe reste invariable : 'acheté'.",
-          "Étape 2 : Analyser 'qu'elle a choisies'. L'auxiliaire est avoir, le pronom relatif 'qu'' (mis pour les mangues) est COD et placé avant le verbe. Accord au féminin pluriel : 'choisies'.",
-          "Étape 3 : Analyser 'qu'elle a voulu confectionner'. Le participe passé 'voulu' est suivi d'un infinitif. Le COD 'qu'' fait l'action de confectionner (c'est elle qui veut confectionner). Accord au féminin pluriel : 'oulues'.",
-          "Étape 4 : Analyser 'que le professeur a entendus'. Le COD 'que' (les élèves) fait l'action de réciter. Accord au masculin pluriel : 'entendus'."
+          "1. « retentissent » : sujet inversé « les tam-tams de la cérémonie » (3e personne du pluriel).",
+          "2. « dois » : le sujet est « qui », dont l’antécédent est « toi » (2e personne du singulier).",
+          "3. « félicite » : le sujet est « La maîtresse » (3e personne du singulier) ; « les » est un pronom écran COD.",
+          "4. « abordent » : après « la plupart des + nom pluriel », le verbe s’accorde au pluriel avec « candidats »."
         ],
         "necessite_schema": false
       },
       {
         "numero": 2,
         "type": "Application",
-        "titre": "Gestion des mots piégeux : demi, nu et tout",
-        "enonce": "Complétez les phrases suivantes en accordant correctement les mots entre parenthèses : 1. Les fidèles ont marché (nu) pieds vers la grande mosquée de Touba. 2. Cette épreuve du BFEM a duré une heure et (demi). 3. Les candidates sont arrivées (toute) souriantes au centre d'examen. 4. Les dossiers ci-joint sont (requis) pour votre inscription.",
+        "titre": "Accorder le participe passé avec être, avoir et infinitif",
+        "enonce": "Accordez correctement les participes passés entre parenthèses et justifiez chaque choix.\n1. Les mangues que mon oncle a (cueillir) à Ziguinchor sont sucrées.\n2. Les élèves sont (descendre) dans la cour dès la sonnerie.\n3. Les musiciennes que nous avons (entendre) jouer étaient talentueuses.\n4. Les cahiers que le directeur a (faire) distribuer sont neufs.",
         "corrige_etapes": [
-          "Étape 1 : 'nu-pieds' est placé avant le nom et fait partie d'une locution figée : il reste invariable, on écrit 'nu-pieds'.",
-          "Étape 2 : 'demi' placé après le nom s'accorde en genre : 'une heure et demie'.",
-          "Étape 3 : 'toute' est un adverbe modifiant l'adjectif féminin pluriel 'souriantes' commençant par une consonne. Il s'accorde par euphonie : 'toutes souriantes'.",
-          "Étape 4 : 'ci-joint' est suivi du nom sans article 'dossiers' (ou l'article implicite des) : il s'accorde et devient 'ci-joints'."
+          "1. « cueillies » : auxiliaire « avoir », COD « que » (= les mangues, féminin pluriel) placé avant le verbe.",
+          "2. « descendus » (ou « descendues » si toutes des filles) : auxiliaire « être », accord avec le sujet « Les élèves ».",
+          "3. « entendues » : suivi d’un infinitif, le COD « que » (= les musiciennes) fait l’action de jouer → accord féminin pluriel.",
+          "4. « fait » : le participe passé « fait » suivi d’un infinitif est toujours invariable."
         ],
         "necessite_schema": false
       },
       {
         "numero": 3,
         "type": "Approfondissement",
-        "titre": "Les verbes pronominaux et homophones à Dakar",
-        "enonce": "Analysez et corrigez si nécessaire les accords dans le texte suivant : 'Les jeunes filles se sont succédé sur la scène du Théâtre National Daniel Sorano. Les danses qu'elles ont exécutées ont ravis le public. Les spectateurs se sont donné le mot pour venir en nombre.'",
+        "titre": "Accorder le participe passé des verbes pronominaux",
+        "enonce": "Accordez les participes passés des verbes pronominaux entre parenthèses et justifiez en précisant la catégorie du verbe ou la fonction du pronom.\n1. Les deux sœurs se sont (écrire) pendant toutes les vacances.\n2. Les lettres qu’elles se sont (écrire) sont rangées dans un coffret.\n3. La foule s’est (souvenir) des paroles du vieux sage.\n4. Aminata s’est (couper) le doigt en préparant le repas.",
         "corrige_etapes": [
-          "Étape 1 : 'se sont succédé'. Le verbe 'succéder à' est indirect. Le pronom réfléchi 'se' est COI et non COD. Le participe passé reste invariable : 'succédé' (correct).",
-          "Étape 2 : 'ont ravis'. L'auxiliaire est avoir, le COD 'les danses' est représenté par le pronom 'qu'' placé avant. L'accord doit se faire au féminin pluriel : 'ravies' (correction de 'ravis').",
-          "Étape 3 : 'se sont donné'. Le verbe 'donner' a pour COD 'le mot', placé après le verbe. Le pronom 'se' est COI. Le participe reste invariable : 'donné' (correct)."
+          "1. « écrit » (invariable) : verbe occasionnellement pronominal ; on écrit « à quelqu’un », donc « se » est COI (pas de COD avant).",
+          "2. « écrites » (féminin pluriel) : le COD « qu’ » (= les lettres) est placé avant le verbe → accord avec ce COD.",
+          "3. « souvenue » (féminin singulier) : « se souvenir » est un verbe essentiellement pronominal → accord avec le sujet « La foule ».",
+          "4. « coupé » (invariable) : « Aminata a coupé quoi ? le doigt » (COD placé APRÈS le verbe ; « s’ » est COI = à elle-même)."
         ],
         "necessite_schema": false
       },
       {
         "numero": 4,
-        "type": "Sujet_Examen",
-        "titre": "Extrait de dictée type BFEM - Contrôle orthographique intégral",
-        "enonce": "Rétablissez l'orthographe correcte des accords dans cet extrait : 'Les inondations survenues dans la banlieue dakaroise ont surpris les populations. Celles-ci se sont réfugiées dans les écoles. Les autorités ont aussitôt envoyé des secours que l'on croyait insuffisants. Les familles, toutes émus, ont salué cet élan de solidarité.'",
+        "type": "Approfondissement",
+        "titre": "Choisir le bon homophone et accorder les mots particuliers",
+        "enonce": "Complétez les phrases en choisissant la forme correcte entre parenthèses.\n1. (Quoique / Quoi que) tu fasses, reste toujours honnête.\n2. (Quelque / Quelques / Quelles que) soient les difficultés, nous ne renoncerons pas.\n3. Elle est (tout / toute) émue en recevant son diplôme, mais sa sœur est (tout / toute) joyeuse.\n4. Les danseurs portent des tuniques (orange / oranges) et des ceintures (bleu clair / bleues claires).",
         "corrige_etapes": [
-          "Étape 1 : 'survenues' s'accorde avec le sujet 'les inondations' (féminin pluriel) avec l'auxiliaire être (correct).",
-          "Étape 2 : 'se sont réfugiées' s'accorde avec le sujet 'celles-ci' (féminin pluriel) avec un verbe pronominal (correct).",
-          "Étape 3 : 'ont envoyé' avec l'auxiliaire avoir, le COD 'des secours' est postposé : invariable (correct).",
-          "Étape 4 : 'que l'on croyait insuffisants'. Le participe 'cru' ou 'croyait' ? Ici verbe conjugué à l'imparfait (correct). Attention à l'attribut du COD 'insuffisants' qui s'accorde avec 'que' (les secours, masculin pluriel) (correct).",
-          "Étape 5 : 'toutes émues'. 'Toutes' est adverbe devant l'adjectif féminin pluriel 'émues' commençant par une voyelle (muette ? non, voyelle e) -> 'toutes émues'. Correction de 'émus' en 'émues'."
+          "1. « Quoi que » (en deux mots) : signifie « quelle que soit la chose que ».",
+          "2. « Quelles que » (en deux mots, féminin pluriel) : placé devant le verbe « être » au subjonctif (« soient »), il s’accorde avec le sujet « les difficultés ».",
+          "3. « tout émue » (adverbe invariable devant une voyelle) ; « toute joyeuse » (accord par euphonie devant un adjectif féminin commençant par la consonne « j »).",
+          "4. « orange » (invariable car issu d’un nom de fruit) ; « bleu clair » (invariable car adjectif de couleur composé de deux mots)."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 5,
+        "type": "Sujet_Examen",
+        "titre": "Type BFEM (Dictée-Questions) : Corriger un texte truffé de pièges",
+        "enonce": "Le paragraphe suivant contient 5 fautes d’orthographe grammaticale (accords et homophones), ainsi qu’un participe passé pronominal piège (« se sont souri ») à vérifier. Relevez et corrigez les 5 erreurs, puis justifiez pourquoi « se sont souri » est juste :\n« Sur le quai de Dakar attendait plusieurs familles venues accueillir le bateau Aline Sitoé Diatta. Les valises que les voyageurs s’étaient préparé paraissaient lourdes. Quant au capitaine, il les saluaient depuis la passerelle. Quelques fatigués qu’ils fussent, les passagers se sont souri avec joie, tous habillés de boubous marrons. »",
+        "corrige_etapes": [
+          "1. « attendait » → « attendaient » : sujet inversé au pluriel (« plusieurs familles »).",
+          "2. « préparé » → « préparées » : verbe pronominal occasionnel (« préparer quelque chose pour soi ») avec le COD « que » (= les valises, féminin pluriel) placé avant le verbe.",
+          "3. « saluaient » → « saluait » : le sujet est « il » (3e personne du singulier) ; « les » est un pronom écran COD.",
+          "4. « Quelques fatigués » → « Quelque fatigués » : placé devant un adjectif suivi de « que », « quelque » est un adverbe (= si) donc invariable.",
+          "5. « marrons » → « marron » : adjectif de couleur issu d’un nom de fruit, donc invariable.",
+          "6. Justification de « se sont souri » : le verbe « sourire » se construit avec « à » (sourire à quelqu’un) ; il n’a jamais de COD, donc le pronom « se » est COI et le participe passé reste toujours invariable."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Type BFEM (Dictée-Questions) : Réécriture et justification d’accords",
+        "enonce": "Soit la phrase : « La jeune fille s’est rappelé les conseils que sa grand-mère lui avait donnés, puis elle s’est rendue à l’école, toute fière de sa réussite. »\n1. Justifiez l’orthographe des trois participes passés : « rappelé », « donnés », « rendue ».\n2. Justifiez l’accord de « toute » dans « toute fière ».\n3. Réécrivez la phrase en remplaçant « La jeune fille » par « Les jeunes garçons » et « les conseils » par « les recommandations », en effectuant toutes les modifications nécessaires.",
+        "corrige_etapes": [
+          "1. « rappelé » : invariable car le COD « les conseils » est placé après le verbe (« elle a rappelé quoi ? les conseils » ; « s’ » est COI). « donnés » : auxiliaire « avoir », accord masculin pluriel avec le COD « que » (= les conseils) placé avant. « rendue » : « se rendre » (= aller) s’accorde avec le sujet « elle » (féminin singulier).",
+          "2. « toute » : adverbe signifiant « entièrement », qui s’accorde par euphonie devant l’adjectif féminin « fière » commençant par la consonne « f ».",
+          "3. Réécriture : « Les jeunes garçons se sont rappelé les recommandations que leur grand-mère leur avait données, puis ils se sont rendus à l’école, tout fiers de leur réussite. » (Notez : « rappelé » reste invariable ; « données » s’accorde au féminin pluriel avec « recommandations » ; « tout fiers » : au masculin pluriel, l’adverbe « tout » reste invariable « tout » !)"
         ],
         "necessite_schema": false
       }
     ],
     "quiz": [
       {
-        "question": "Quel est l'accord correct du participe passé dans la phrase : 'Les lettres que j'ai ... à la poste' ?",
+        "question": "Dans « C’est nous qui ...... préparé cette affiche », quelle forme verbale convient ?",
         "options": [
-          "écrit",
-          "écrites",
-          "écrite",
-          "écrits"
+          "ont",
+          "avons",
+          "avez",
+          "a"
         ],
         "correctIndex": 1,
-        "explanation": "L'auxiliaire est avoir et le COD 'que' (mis pour les lettres, féminin pluriel) est placé avant le verbe. Le participe s'accorde donc en genre et en nombre."
+        "explanation": "Le sujet est le pronom relatif « qui », dont l’antécédent est « nous » (1re personne du pluriel) : « qui avons préparé »."
       },
       {
-        "question": "Comment s'orthographie 'demi' dans l'expression 'trois heures et ...' ?",
+        "question": "Quelle phrase est correctement orthographiée ?",
         "options": [
-          "demi",
-          "demies",
-          "demi-s",
-          "demies-heures"
+          "Des fruits, j’en ai achetés au marché.",
+          "Des fruits, j’en ai acheté au marché.",
+          "La robe que j’ai acheté est bleue.",
+          "Les élèves ont réussi leurs examens et ont été félicité."
         ],
         "correctIndex": 1,
-        "explanation": "Placé après le nom (ou l'heure sous-entendue), 'demi' s'accorde en genre avec le nom (féminin pluriel), mais reste invariable en nombre (toujours singulier dans sa structure, donc 'et demie')."
+        "explanation": "Avec le pronom « en » COD, le participe passé conjugué avec « avoir » reste invariable (« j’en ai acheté »)."
       },
       {
-        "question": "Dans quelle phrase l'accord du participe passé suivi d'un infinitif est-il correct ?",
+        "question": "Complétez : « Les oiseaux que j’ai ...... chanter à l’aube étaient des tisserins. »",
         "options": [
-          "La cantatrice que j'ai entendue chanter.",
-          "La chanson que j'ai entendue chanter par l'artiste.",
-          "Les poèmes que j'ai écouté réciter.",
-          "Les mélodies que j'ai entendue interpréter."
-        ],
-        "correctIndex": 0,
-        "explanation": "Dans la phrase 1, la cantatrice fait l'action de chanter (le COD fait l'action de l'infinitif), donc le participe s'accorde."
-      },
-      {
-        "question": "Quel est l'accord correct pour : 'Elle est ... surprise par cette nouvelle' ?",
-        "options": [
-          "tout",
-          "toute",
-          "toutes",
-          "tout-à-fait"
+          "entendu",
+          "entendus",
+          "entendues",
+          "entendue"
         ],
         "correctIndex": 1,
-        "explanation": "L'adverbe 'tout' prend le féminin devant un adjectif féminin commençant par une consonne ou un h aspiré pour des raisons d'euphonie."
+        "explanation": "Ce sont bien les oiseaux (COD masculin pluriel « que ») qui font l’action de chanter : le participe passé s’accorde (« entendus »)."
       },
       {
-        "question": "Comment s'accorde 'ci-joint' dans : 'Veuillez trouver ... les documents demandés' ?",
+        "question": "Complétez : « Les maisons que l’architecte a ...... bâtir sont solides. »",
         "options": [
-          "ci-joint",
-          "ci-joints",
-          "ci-jointe",
-          "ci-jointes"
-        ],
-        "correctIndex": 1,
-        "explanation": "'ci-joint' est suivi d'un nom déterminé ('les documents', masculin pluriel). Il s'accorde donc avec lui."
-      },
-      {
-        "question": "Quel verbe pronominal présente un participe passé invariable ?",
-        "options": [
-          "Elles se sont andouillées.",
-          "Elles se sont lavées.",
-          "Elles se sont parlé.",
-          "Elles se sont moquées."
+          "faites",
+          "faits",
+          "fait",
+          "faite"
         ],
         "correctIndex": 2,
-        "explanation": "'Parler à' est un verbe indirect. Le pronom réfléchi 'se' est COI. Le participe passé reste invariable."
+        "explanation": "Le participe passé « fait » suivi d’un infinitif est toujours invariable (« a fait bâtir »)."
+      },
+      {
+        "question": "Quelle phrase comporte un participe passé pronominal correctement accordé ?",
+        "options": [
+          "Elles se sont lavées les mains.",
+          "Elles se sont téléphonées hier soir.",
+          "Elles se sont enfuies dès la fin du cours.",
+          "Elles se sont plues à Saint-Louis."
+        ],
+        "correctIndex": 2,
+        "explanation": "« s’enfuir » est essentiellement pronominal → accord avec le sujet (« enfuies »). Dans les autres phrases, « se » est COI (lavé les mains, téléphoné, plu)."
+      },
+      {
+        "question": "Choisissez la bonne orthographe : « ...... soit votre décision, je la respecterai. »",
+        "options": [
+          "Quelque",
+          "Quelle que",
+          "Quel que",
+          "Quelles que"
+        ],
+        "correctIndex": 1,
+        "explanation": "Devant le verbe « être » au subjonctif (« soit »), on écrit « quelle que » en deux mots, accordé au féminin singulier avec « votre décision »."
+      },
+      {
+        "question": "Quelle phrase emploie correctement « quoique » / « quoi que » ?",
+        "options": [
+          "Quoi qu’il fasse chaud, nous irons au stade.",
+          "Quoique tu dises, je te crois.",
+          "Quoiqu’il soit fatigué, il termine son devoir.",
+          "Quoique vous décidiez, prévenez-moi."
+        ],
+        "correctIndex": 2,
+        "explanation": "« Quoique » en un mot signifie « bien que » (« Quoiqu’il soit fatigué »). « Quoi que » en deux mots signifie « quelle que soit la chose que »."
+      },
+      {
+        "question": "Comment s’accordent les adjectifs de couleur dans : « Des chaussures ...... et des chemises ...... » ?",
+        "options": [
+          "marrons / bleues claires",
+          "marron / bleu clair",
+          "marron / bleues clair",
+          "marrons / bleu clairs"
+        ],
+        "correctIndex": 1,
+        "explanation": "« marron » (nom de fruit) et « bleu clair » (adjectif de couleur composé) restent tous deux invariables."
+      },
+      {
+        "question": "Quelle phrase respecte la règle d’accord de « tout » adverbe ?",
+        "options": [
+          "Les filles sont toutes heureuses de leur note.",
+          "Les filles sont tout contentes de leur note.",
+          "Les filles sont toutes contentes et tout heureuses.",
+          "Les garçons sont tous fiers de leur travail."
+        ],
+        "correctIndex": 2,
+        "explanation": "L’adverbe « tout » s’accorde uniquement devant un adjectif féminin commençant par une consonne ou un h aspiré (« toutes contentes »), et reste invariable devant une voyelle ou un h muet (« tout heureuses ») et au masculin (« tout fiers »)."
+      },
+      {
+        "question": "Complétez : « ...... moi, je préfère réviser le matin ...... que le soir. »",
+        "options": [
+          "Quand à / plus tôt",
+          "Quant à / plutôt",
+          "Quant à / plus tôt",
+          "Qu’en / plutôt"
+        ],
+        "correctIndex": 1,
+        "explanation": "« Quant à » signifie « en ce qui concerne » ; « plutôt » en un mot signifie « de préférence »."
+      },
+      {
+        "question": "Comment orthographie-t-on correctement le mot « demi » dans les deux cas suivants ?",
+        "options": [
+          "Une demie-heure et deux heures et demi.",
+          "Une demi-heure et deux heures et demie.",
+          "Une demi-heure et deux heures et demies.",
+          "Une demie-heure et deux heures et demie."
+        ],
+        "correctIndex": 1,
+        "explanation": "« demi » est invariable devant le nom (« une demi-heure ») et s’accorde en genre seulement (jamais au pluriel) après le nom (« deux heures et demie »)."
+      },
+      {
+        "question": "Dans « Les deux équipes se sont ...... au stade Léopold Sédar Senghor », quelle forme est correcte ?",
+        "options": [
+          "succédées",
+          "succédés",
+          "succédé",
+          "succédée"
+        ],
+        "correctIndex": 2,
+        "explanation": "On succède « à » quelqu’un : le verbe « se succéder » n’a pas de COD, donc son participe passé reste toujours invariable (« se sont succédé »)."
       }
     ],
     "fiche_memo": [
-      "Auxiliaire être : accord systématique du participe passé avec le sujet.",
-      "Auxiliaire avoir : accord du participe passé uniquement si le COD est placé avant.",
-      "Verbes pronominaux : analyser si le pronom réfléchi est COD ou COI.",
-      "Participe suivi d'un infinitif : accord si le COD fait l'action de l'infinitif.",
-      "Demi et nu : invariables et avec trait d'union placés avant le nom.",
-      "Tout adverbe : variable par euphonie devant un adjectif féminin commençant par une consonne.",
-      "Relecture de dictée : procéder en 4 passes méthodiques (sujets, participes, groupes nominaux, homophones)."
+      "Sujet-verbe : toujours poser « Qui est-ce qui ? » ; se méfier des sujets inversés et des pronoms écrans (« les », « leur »).",
+      "Avec le pronom relatif « qui », le verbe s’accorde en personne et en nombre avec l’antécédent (« C’est moi qui ai... »).",
+      "Participe passé avec « être » : accord avec le sujet. Avec « avoir » : accord uniquement avec le COD placé AVANT le verbe (invariable avec « en »).",
+      "Participe passé + infinitif : accord si le COD fait l’action de l’infinitif ; invariable s’il la subit. « Fait » + infinitif = toujours invariable.",
+      "Verbes pronominaux : accord avec le sujet pour les essentiellement pronominaux et sens passif ; règle du COD placé avant pour les occasionnels (se parler, se sourire, se succéder, se plaire = invariables).",
+      "Homophones clés : quant à (= en ce qui concerne) / quand (= lorsque) ; quoique (= bien que) / quoi que (= quelle que soit la chose que) ; plutôt (= préférence) / plus tôt (= temps).",
+      "Adjectifs de couleur : invariables s’ils viennent d’un nom (marron, orange, noisette) ou s’ils sont composés (bleu marine, vert foncé).",
+      "« Demi » est invariable devant un nom (« une demi-heure ») et s’accorde en genre après le nom (« une heure et demie »)."
     ],
     "lexique": [
       {
-        "terme": "Accord",
-        "definition": "Modification de la forme d'un mot en genre, en nombre ou en personne pour manifester un lien grammatical avec un autre mot."
+        "terme": "Sujet inversé",
+        "definition": "Sujet grammatical placé après le verbe, mais qui commande néanmoins l’accord du verbe."
       },
       {
-        "terme": "COD (Complément d'Objet Direct)",
-        "definition": "Mot ou groupe de mots relié au verbe sans précaution de préposition, qui subit l'action."
+        "terme": "Pronom écran",
+        "definition": "Pronom complément (« les », « leur », « nous ») intercalé entre le sujet et le verbe, qui ne doit pas perturber l’accord."
       },
       {
-        "terme": "Antéposé",
-        "definition": "Qualifie un élément (comme un pronom ou un groupe nominal) placé avant le verbe ou le nom."
+        "terme": "Nom collectif",
+        "definition": "Nom au singulier désignant un ensemble d’êtres ou d’objets (une foule, la plupart, un groupe)."
+      },
+      {
+        "terme": "Participe passé",
+        "definition": "Forme verbale utilisée dans les temps composés, la voix passive ou comme adjectif, soumise à des règles d’accord précises."
+      },
+      {
+        "terme": "Verbe essentiellement pronominal",
+        "definition": "Verbe qui n’existe qu’à la forme pronominale (s’enfuir, se souvenir, s’évader) et dont le participe passé s’accorde avec le sujet."
+      },
+      {
+        "terme": "Verbe occasionnellement pronominal",
+        "definition": "Verbe pouvant s’employer avec ou sans « se » (se laver, s’écrire), dont le participe passé suit la règle du COD placé avant."
+      },
+      {
+        "terme": "Homophones grammaticaux",
+        "definition": "Mots qui se prononcent de façon identique mais diffèrent par leur nature grammaticale et leur orthographe (a/à, ses/ces, quand/quant)."
       },
       {
         "terme": "Euphonie",
-        "definition": "Recherche d'une sonorité agréable ou facilité de prononciation modifiant parfois l'orthographe d'un mot."
+        "definition": "Recherche d’une prononciation harmonieuse, expliquant par exemple l’accord de l’adverbe « tout » devant un adjectif féminin commençant par une consonne."
       },
       {
-        "terme": "Homophone",
-        "definition": "Mot qui se prononce de la même manière qu'un autre mais dont l'orthographe et le sens diffèrent."
+        "terme": "Adjectif de couleur composé",
+        "definition": "Adjectif de couleur formé de deux mots (bleu ciel, vert olive), toujours invariable en genre et en nombre."
       },
       {
-        "terme": "Verbe pronominal",
-        "definition": "Verbe conjugué avec un pronom réfléchi de la même personne que le sujet."
+        "terme": "Relecture ciblée",
+        "definition": "Technique de vérification de la dictée en plusieurs passes distinctes (sens, groupes nominaux, verbes/participes, homophones)."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Participe passé",
+        "front": "Quelle est la règle du participe passé suivi d’un infinitif (avec « avoir ») ?",
+        "back": "On vérifie si le COD placé avant fait l’action de l’infinitif (accord) ou la subit (invariable). Exception absolue : « fait » + infinitif reste toujours invariable."
+      },
+      {
+        "tag": "Pronominaux",
+        "front": "Pourquoi écrit-on « Elles se sont lavées » mais « Elles se sont lavé les mains » ?",
+        "back": "Dans le 1er cas, « se » est COD avant le verbe (accord). Dans le 2e cas, le COD « les mains » est placé après le verbe et « se » est COI (invariable)."
+      },
+      {
+        "tag": "Homophones",
+        "front": "Comment distinguer « quoique » (en un mot) et « quoi que » (en deux mots) ?",
+        "back": "« Quoique » = « bien que » (concession : « Quoiqu’il pleuve »). « Quoi que » = « quelle que soit la chose que » (« Quoi que tu choisisses »)."
+      },
+      {
+        "tag": "Homophones",
+        "front": "Comment distinguer « quelque(s) » et « quel(le)(s) que » ?",
+        "back": "« Quel(le)(s) que » en deux mots se place toujours devant le verbe « être » au subjonctif (« Quelles que soient tes notes »). « Quelque » devant un adjectif + que est adverbe invariable (« Quelque grandes que soient... »)."
+      },
+      {
+        "tag": "Couleurs",
+        "front": "Quand un adjectif de couleur reste-t-il invariable ?",
+        "back": "1. Lorsqu’il vient d’un nom (marron, orange, citron, noisette — sauf rose, mauve, pourpre, écarlate, fauve). 2. Lorsqu’il est composé de deux mots (bleu nuit, vert pomme)."
+      },
+      {
+        "tag": "Piège sujet-verbe",
+        "front": "Comment accorde-t-on le verbe dans « C’est nous qui (finir) le projet » ?",
+        "back": "Le sujet est le pronom relatif « qui », qui reprend la personne et le nombre de son antécédent « nous » : « C’est nous qui finissons le projet »."
       }
     ],
     "metadata_future": {
       "wolof_pret": false
-    },
-    "partie": "Partie 1 : Étude de la langue",
-    "resume_court": "Chapitre complet consacré aux difficultés majeures de l'orthographe et des accords en classe de troisième en vue du BFEM, incluant les pièges du participe passé, des adjectifs spécifiques et une méthode rigoureuse de relecture de dictée."
+    }
   },
   {
     "id": "3eme-fr-04-lexique",
     "niveau": "3eme",
-    "serie": "Tronc commun (BFEM)",
+    "serie": "Collège — BFEM",
     "matiere": "francais",
     "numero_chapitre": 4,
     "titre_chapitre": "Le lexique",
     "duree_heures": 4,
+    "partie": "Partie 1 : Étude de la langue",
+    "resume_court": "Enrichir son vocabulaire et réussir les questions de lexique au BFEM : formation des mots (dérivation et composition), polysémie, champ lexical et champ sémantique, niveaux de langue et figures de style au programme de 3ème.",
     "objectifs_pedagogiques": [
-      "Analyser un mot en contexte à travers la polysémie et le champ sémantique",
-      "Maîtriser la formation des mots et la notion de famille de mots",
-      "Identifier et manier les figures de style exigées au BFEM (oxymore, métonymie, périphrase, ironie)",
-      "Enrichir son expression écrite pour le commentaire et l'argumentation"
+      "Analyser la formation d’un mot par dérivation (radical, préfixe, suffixe) ou par composition et reconstituer une famille de mots.",
+      "Distinguer le sens propre et le sens figuré d’un mot polysémique, ainsi que le champ lexical et le champ sémantique.",
+      "Maîtriser les relations de sens (synonymie, antonymie, homonymie, paronymie) et adapter son registre de langue au contexte.",
+      "Identifier, nommer et interpréter les principales figures de style au programme du BFEM (comparaison, métaphore, personnification, hyperbole, antithèse, oxymore, métonymie, périphrase, anaphore, gradation, ironie).",
+      "Expliquer avec précision le sens d’un mot en contexte dans une épreuve de Texte Suivi de Questions."
     ],
     "prerequis": [
-      "Notions de radical, préfixe et suffixe",
-      "Reconnaissance des classes grammaticales",
-      "Premières approches des figures d'analogie (comparaison, métaphore)"
+      "Savoir utiliser le contexte d’une phrase pour deviner le sens d’un mot inconnu.",
+      "Reconnaître les classes grammaticales (nom, verbe, adjectif, adverbe).",
+      "Connaître les notions élémentaires de comparaison et de métaphore étudiées en 5ème et 4ème."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Dans le mot « inoubliable », quels sont les trois éléments qui composent sa formation ?",
+        "options": [
+          "Préfixe « in- » + radical « oubli » + suffixe « -able »",
+          "Préfixe « inou- » + radical « bli » + suffixe « -able »",
+          "Radical « inoubli » + suffixe « -able »",
+          "Deux mots composés sans préfixe"
+        ],
+        "correctIndex": 0,
+        "explanation": "« inoubliable » est formé par dérivation parasynthétique autour du radical « oubli » : préfixe négatif « in- » (« qui ne peut pas ») + radical « oubli » + suffixe « -able » (« qui peut être »)."
+      },
+      {
+        "question": "Quelle est la différence entre un champ lexical et un champ sémantique ?",
+        "options": [
+          "Le champ lexical regroupe plusieurs mots autour d’un même thème ; le champ sémantique regroupe les différents sens d’un même mot.",
+          "Le champ sémantique regroupe plusieurs mots d’un même thème ; le champ lexical regroupe les sens d’un seul mot.",
+          "Ce sont deux expressions strictement synonymes.",
+          "Le champ lexical ne contient que des noms communs."
+        ],
+        "correctIndex": 0,
+        "explanation": "Le champ lexical réunit différents mots liés à un thème dans un texte (ex. : la mer → vague, pirogue, écume, naviguer) ; le champ sémantique réunit toutes les significations d’un même mot (ex. : « feuille » d’arbre, de papier, de route)."
+      },
+      {
+        "question": "Quelle figure de style reconnaît-on dans l’expression « un silence assourdissant » ?",
+        "options": [
+          "Une comparaison",
+          "Un oxymore",
+          "Une périphrase",
+          "Une métonymie"
+        ],
+        "correctIndex": 1,
+        "explanation": "L’oxymore réunit côte à côte, dans un même groupe grammatical, deux mots de sens contraires (« silence » et « assourdissant ») pour créer une image saisissante."
+      }
     ],
     "sections": [
       {
-        "titre": "1. Polysémie et champs sémantiques",
+        "titre": "1. La formation des mots : dérivation, composition et familles de mots",
         "explication_complete": [
-          "La langue française se caractérise par sa richesse et sa complexité, où un même signe linguistique peut revêtir plusieurs acceptions selon le contexte dans lequel il est employé. C'est le phénomène de la polysémie. Comprendre la polysémie est indispensable pour éviter les contresens en lecture et pour affiner son style en écriture. Un mot polysémique possède un sens premier (ou propre) et des sens seconds (ou figurés) qui s'articulent autour d'un noyau de signification commun.",
-          "Parallèlement à la polysémie, l'étude du lexique nécessite de distinguer le champ lexical du champ sémantique. Le champ lexical regroupe l'ensemble des mots qui, dans un texte, se rapportent à un même thème (par exemple, le champ lexical de la mer : navire, vague, écume, marin). En revanche, le champ sémantique concerne un mot unique et l'ensemble de ses significations et de ses emplois possibles en contexte. Maîtriser ces notions permet non seulement de décoder les intentions d'un auteur, mais aussi d'éviter les répétitions dans les rédactions et les dissertations."
+          "Comprendre comment les mots du français sont construits est un atout précieux pour l’épreuve de BFEM : cela permet à la fois d’expliquer un mot difficile rencontré dans un texte sans dictionnaire et d’éviter des fautes d’orthographe. La plupart des mots français se forment selon deux grands procédés : la dérivation et la composition. À la base d’un mot dérivé se trouve le radical (ou racine), qui porte le sens principal et reste commun à tous les mots d’une même famille (par exemple, autour du radical « terr- » : terre, terrain, enterrer, atterrir, souterrain, extraterrestre).",
+          "La dérivation consiste à ajouter au radical un préfixe (placé devant) et/ou un suffixe (placé derrière). Le préfixe modifie le sens du mot sans changer sa classe grammaticale : « faire » (verbe) devient « refaire » (répétition) ou « défaire » (action contraire) ; « légal » (adjectif) devient « illégal » (négation). À l’inverse, le suffixe change très souvent la classe grammaticale du mot : « courage » (nom) devient « courageux » (adjectif) ou « courageusement » (adverbe) ; « libre » (adjectif) devient « liberté » (nom) ou « libérer » (verbe). Lorsqu’on ajoute simultanément un préfixe et un suffixe à un radical pour créer un mot nouveau, on parle de dérivation parasynthétique (ex. : « en-courage-ment », « im-pardon-nable »).",
+          "La composition consiste à assembler au moins deux mots existants (composition populaire : « porte-monnaie », « grand-mère », « arc-en-ciel », « pomme de terre ») ou deux racines savantes issues du grec ou du latin (composition savante). Au collège, connaître quelques racines grecques et latines très fréquentes permet de déchiffrer immédiatement de nombreux termes scolaires et scientifiques : « bio- » (vie), « chrono- » (temps), « graph- » (écrire), « phon- » (voix, son), « télé- » (loin), « auto- » (soi-même), « hydro- » (eau), « -logie » (étude, science). Ainsi, « chronologie » signifie littéralement « étude du temps » et « autobiographie » désigne « l’écriture de sa propre vie ».",
+          "Attention enfin aux faux amis de famille : deux mots qui se ressemblent par leur orthographe n’appartiennent pas forcément à la même famille s’ils n’ont pas la même origine ni le même sens de base. Par exemple, « terreur » (qui vient du latin « terror », peur) n’appartient pas à la famille de « terre » (sol), tout comme « laitue » n’appartient pas à la famille de « lait ». En question de vocabulaire au BFEM, vérifiez toujours le lien de sens avant de regrouper deux mots dans une même famille."
         ],
         "encadres": [
           {
             "type": "REGLE",
-            "titre": "Polysémie vs Monosémie",
-            "contenu": "Un mot polysémique a plusieurs sens. Un mot monosémique n'en a qu'un seul. Le sens d'un mot polysémique est toujours déterminé par son contexte immédiat (la phrase, le paragraphe, la situation d'énonciation)."
+            "titre": "Préfixe vs Suffixe",
+            "contenu": "Le préfixe se place AVANT le radical et modifie le sens sans changer la nature du mot (« heureux » → « malheureux », deux adjectifs). Le suffixe se place APRÈS le radical et change souvent la nature du mot (« lire » verbe → « lecture » nom, « lisible » adjectif)."
           },
           {
             "type": "METHODE",
-            "titre": "Comment analyser la polysémie d'un mot en épreuve",
-            "contenu": "1. Relever le mot dans le texte. 2. Identifier sa classe grammaticale. 3. Observer les mots qui l'entourent (le voisinage syntaxique et sémantique). 4. Déterminer s'il s'agit du sens propre ou d'un sens figuré. 5. Expliquer l'effet produit par cet emploi."
+            "titre": "Expliquer un mot inconnu par sa formation au BFEM",
+            "contenu": "1. Découper le mot en préfixe + radical + suffixe (ex. : « dé-boise-ment »). 2. Identifier le sens du radical (« bois / forêt »), du préfixe (« dé- » = suppression) et du suffixe (« -ment » = action). 3. Formuler une définition claire adaptée au contexte : « action de détruire ou de couper les arbres d’une forêt »."
+          }
+        ],
+        "formules": []
+      },
+      {
+        "titre": "2. Polysémie, sens propre, sens figuré, champ lexical et champ sémantique",
+        "explication_complete": [
+          "Un mot qui ne possède qu’un seul sens est dit monosémique (souvent des termes techniques précis comme « stéthoscope » ou « baobab »). Cependant, l’immense majorité des mots courants du français sont polysémiques : ils possèdent plusieurs significations qui s’actualisent selon le contexte de la phrase. Par exemple, le mot « cœur » désigne tour à tour l’organe vital (« son cœur bat vite »), le centre d’un lieu (« au cœur de Dakar »), le courage (« avoir du cœur à l’ouvrage ») ou les sentiments (« un homme au grand cœur »).",
+          "Pour analyser un mot polysémique, on distingue son sens propre (le sens premier, concret, le plus direct) de son sens figuré (un sens second, imagé ou abstrait). Ainsi, dans « Le pêcheur dévore son thiéboudienne après une longue journée en mer », « dévorer » est employé au sens propre (manger avidement) ; dans « Aminata dévore un roman de Mariama Bâ », « dévorer » est employé au sens figuré (lire avec une grande passion). Lors d’une épreuve de TSQ, il faut toujours relire la phrase entière du texte pour donner le sens exact en contexte et non la première définition qui vient à l’esprit.",
+          "Il est indispensable en 3ème de ne jamais confondre le champ lexical et le champ sémantique. Le champ lexical est l’ensemble des mots (noms, verbes, adjectifs, adverbes) qui, dans un texte donné, se rapportent à un même thème ou à une même idée. Par exemple, dans un récit sur l’hivernage au Sénégal, le champ lexical de la pluie peut réunir : « nuages, orage, gouttes, ruisseler, humide, inonder, tonnerre ». Relever un champ lexical dans une question de lecture permet de prouver quel est le thème dominant ou l’atmosphère d’un passage.",
+          "Le champ sémantique, quant à lui, concerne un seul mot : c’est l’ensemble de tous les sens et emplois que peut prendre ce mot selon les contextes. On peut donc dire que le champ lexical rassemble « plusieurs mots pour une seule idée », tandis que le champ sémantique rassemble « plusieurs sens pour un seul mot ». On peut également enrichir l’analyse d’un mot en observant sa dénotation (son sens objectif de dictionnaire) et sa connotation (les impressions positives, péjoratives, affectives ou culturelles qu’il évoque)."
+        ],
+        "encadres": [
+          {
+            "type": "ATTENTION",
+            "titre": "Ne jamais confondre champ lexical et champ sémantique",
+            "contenu": "Champ lexical = PLUSIEURS MOTS liés à un même thème dans un texte (ex. : thème de l’école → cahier, tableau, étudier, professeur, studieux). Champ sémantique = PLUSIEURS SENS d’un SEUL MOT selon les contextes (ex. : « pièce » = salle d’une maison, monnaie, œuvre de théâtre, morceau)."
           },
           {
             "type": "EXEMPLE_RESOLU",
-            "titre": "Étude du mot 'courant' dans un texte littéraire",
-            "contenu": "Exemple : 'Il nageait à contre-courant dans le fleuve Sénégal.' vs 'Il a des idées qui vont à contre-courant de la société.' Dans la première phrase, 'courant' a un sens physique (mouvement d'eau). Dans la seconde, il a un sens abstrait et figuré (tendance d'esprit)."
+            "titre": "Répondre à une question de champ lexical au BFEM",
+            "contenu": "Question : « Relevez quatre mots appartenant au champ lexical de la peur dans le paragraphe 2. » Réponse attendue : citer exactement entre guillemets des mots de classes variées tirés du texte (ex. : « tremblement », « effrayé », « frissonner », « angoisse ») et préciser l’effet produit (créer une atmosphère de tension et montrer l’inquiétude du personnage)."
           }
         ],
-        "formules": [
-          "Champ lexical = Ensemble de mots de thèmes proches",
-          "Champ sémantique = Ensemble des sens d'un même mot"
-        ]
+        "formules": []
       },
       {
-        "titre": "2. Figures de style de troisième",
+        "titre": "3. Relations de sens et niveaux de langue : synonymes, antonymes, registres",
         "explication_complete": [
-          "Les figures de style sont des procédés d'expression qui s'écartent de l'usage ordinaire de la langue pour frapper l'imagination, émouvoir ou argumenter plus efficacement. Au niveau de la classe de troisième et pour la préparation du BFEM, quatre figures méritent une attention toute particulière : l'oxymore, la métonymie, la périphrase et l'ironie.",
-          "L'oxymore associe dans un même syntagme deux mots aux sens opposés (ex. : un silence assourdissant). La métonymie remplace un terme par un autre qui lui est lié par un rapport logique (le contenant pour le contenu, la cause pour l'effet). La périphrase remplace un mot par une expression descriptive qui le définit (ex. : la ville aux deux mers pour désigner une cité portuaire). Enfin, l'ironie consiste à dire le contraire de ce que l'on pense pour faire rire, critiquer ou faire réfléchir."
+          "Pour éviter les répétitions en rédaction et nuancer sa pensée, l’élève de 3ème doit maîtriser les grandes relations sémantiques entre les mots. Les synonymes sont des mots de même classe grammaticale ayant un sens proche (« maison / demeure / habitation » ; « parler / s’exprimer / discourir »). Attention : il n’existe presque pas de synonymes parfaits ; ils diffèrent par leur nuance d’intensité (« content / ravi / comblé ») ou par leur niveau de langue. Les antonymes sont des mots de même classe grammaticale et de sens contraires (« généreux / avare », « avancer / reculer », « légal / illégal »).",
+          "Deux autres notions sont souvent sources de confusion en orthographe et en vocabulaire : les homonymes et les paronymes. Les homonymes se prononcent (homophones) ou s’écrivent (homographes) de la même façon mais ont des sens totalement différents : « mer / mère / maire », « verre / vert / ver / vers ». Les paronymes sont des mots dont la prononciation et l’orthographe sont très proches, mais dont le sens diffère nettement : « éruption » (volcan) et « irruption » (entrée brusque), « collision » (choc) et « collusion » (entente secrète), « conjoncture » (situation) et « conjecture » (hypothèse), « attention » et « intention ». Les confondre provoque des impropriétés graves en rédaction.",
+          "L’emploi juste du vocabulaire repose aussi sur la maîtrise des trois niveaux (ou registres) de langue. Le niveau familier s’emploie à l’oral entre amis proches ; il se caractérise par un lexique relâché, des abréviations et des tournures syntaxiques abrégées (« un bouquin », « bosser », « j’ai pas le temps »). Le niveau courant est la langue correcte et neutre utilisée à l’école, dans la presse et dans la vie quotidienne (« un livre », « travailler », « je n’ai pas le temps »).",
+          "Le niveau soutenu se rencontre dans la littérature, les discours officiels et les écrits soignés ; il recherche la précision lexicale, la variété syntaxique et l’élégance (« un ouvrage », « œuvrer / labeur », « je ne dispose guère de temps »). À l’examen du BFEM, la rédaction doit être écrite en niveau courant soigné ou soutenu : le niveau familier y est proscrit, sauf s’il est volontairement placé dans la bouche d’un personnage à l’intérieur d’un dialogue réaliste."
         ],
         "encadres": [
           {
             "type": "REGLE",
-            "titre": "Reconnaissance de l'oxymore",
-            "contenu": "L'oxymore rapproche deux mots de sens contraires (souvent un nom et un adjectif) pour créer une réalité nouvelle et saisissante. Attention à ne pas le confondre avec l'antithèse, qui oppose deux idées dans des propositions distinctes."
+            "titre": "Même classe grammaticale pour synonymes et antonymes",
+            "contenu": "Le synonyme ou l’antonyme d’un nom doit être un nom (« courage » / « lâcheté »), celui d’un adjectif un adjectif (« courageux » / « lâche »), celui d’un verbe un verbe (« construire » / « détruire »). Vérifiez toujours cette correspondance au BFEM !"
+          },
+          {
+            "type": "EXEMPLE_RESOLU",
+            "titre": "Tableau comparatif des trois niveaux de langue",
+            "contenu": "Familier → Courant → Soutenu : « un pote » → « un ami » → « un compagnon » ; « avoir la trouille » → « avoir peur » → « éprouver de l’effroi » ; « se planter » → « se tromper » → « commettre une méprise » ; « une bagnole » → « une voiture » → « un véhicule / une automobile »."
+          }
+        ],
+        "formules": []
+      },
+      {
+        "titre": "4. Les figures de style au programme du BFEM : identifier et interpréter",
+        "explication_complete": [
+          "Une figure de style est un procédé d’écriture qui s’écarte de l’usage ordinaire de la langue pour rendre une idée plus expressive, plus imagée ou plus persuasive. En classe de 3ème, il ne suffit pas de réciter les définitions : au BFEM, il faut savoir repérer une figure dans un texte, la nommer exactement et expliquer l’effet qu’elle produit. On regroupe traditionnellement les figures de style en quatre grandes familles.",
+          "1. Les figures d’analogie rapprochent deux réalités pour créer une image. La comparaison rapproche un comparé et un comparant à l’aide d’un outil comparatif (comme, tel, semblable à, pareil à, ressembler à) : « Le baobab se dresse comme un géant protecteur. » La métaphore opère le même rapprochement SANS outil comparatif : « Ce vieillard est une bibliothèque vivante. » La personnification attribue des qualités ou des comportements humains à un objet, un animal ou une idée : « L’harmattan gémit dans les ruelles désertes. »",
+          "2. Les figures d’insistance et d’amplification soulignent une émotion ou une idée. L’anaphore répète le même mot ou groupe de mots en début de phrase ou de vers (« Pour les enfants, pour l’école, pour l’avenir de la nation »). La gradation ordonne des termes de façon croissante (ou décroissante) en intensité (« Il marche, il court, il vole vers la ligne d’arrivée »). L’hyperbole exagère volontairement la réalité pour frapper l’esprit (« Mourir de soif », « verser un torrent de larmes »). À l’inverse, l’euphémisme atténue une réalité pénible (« il nous a quittés » pour « il est mort »).",
+          "3. Les figures d’opposition créent un contraste saisissant : l’antithèse oppose deux termes ou deux idées dans une même phrase ou un même paragraphe (« Les uns vivent dans l’opulence tandis que les autres souffrent de la misère ») ; l’oxymore colle directement deux mots contradictoires dans le même groupe grammatical (« une obscure clarté », « une douce violence »). 4. Les figures de substitution remplacent un mot par un autre : la métonymie désigne un objet par un élément qui lui est lié (le contenant pour le contenu : « boire un verre » ; le lieu pour les personnes : « toute la classe applaudit ») ; la périphrase remplace un mot par une expression descriptive (« la capitale de la Teranga » pour Dakar, « l’astre du jour » pour le soleil). Enfin, l’ironie (ou antiphrase) consiste à dire le contraire de ce que l’on pense pour se moquer ou critiquer (« Quel génie ! » devant une grosse maladresse)."
+        ],
+        "encadres": [
+          {
+            "type": "METHODE",
+            "titre": "Comment analyser une figure de style en 3 étapes au BFEM",
+            "contenu": "1. Citer précisément l’expression du texte entre guillemets. 2. Nommer la figure de style exacte (ex. : métaphore, hyperbole, personnification). 3. Expliquer l’effet produit sur le lecteur (ex. : « Cette personnification rend la nature vivante et accentue l’impression de menace »)."
           },
           {
             "type": "ATTENTION",
-            "titre": "Piège classique au BFEM sur l'ironie",
-            "contenu": "L'ironie repose sur l'implicite et le contexte. Un énoncé ironique ne peut pas être compris hors de sa situation d'énonciation. Il faut toujours chercher l'indice textuel (guillemets, exagération, ton) qui trahit la distance de l'auteur."
-          },
-          {
-            "type": "EXEMPLE_RESOLU",
-            "titre": "Analyse d'une périphrase et d'une métonymie",
-            "contenu": "Périphrase : 'Le dromafTèbe du désert' ou 'L'astre du jour' (le soleil). Métonymie : 'Boire un verre' (le contenant pour le contenu) ou 'Lire un Sembène Ousmane' (l'auteur pour son œuvre)."
+            "titre": "Ne pas confondre antithèse et oxymore",
+            "contenu": "Dans l’antithèse, les deux mots contraires sont séparés dans la phrase (« Le jour succède à la nuit » ; « Je vis, je meurs »). Dans l’oxymore, ils sont collés ensemble dans le même groupe nominal ou verbal (« un soleil noir », « un silence assourdissant »)."
           }
         ],
-        "formules": [
-          "Oxymore = Adjectif + Nom antithétiques",
-          "Métonymie = Substitution par contiguïté"
-        ]
-      },
-      {
-        "titre": "3. Enrichir son expression écrite",
-        "explication_complete": [
-          "Pour réussir les épreuves de français au BFEM, qu'il s'agisse de la rédaction, de la dictée ou du commentaire de texte, l'élève doit faire preuve de rigueur lexicale. L'utilisation d'un vocabulaire précis, varié et nuancé témoigne d'une maîtrise de la langue française.",
-          "L'enrichissement de l'expression passe par la connaissance de la formation des mots (dérivation par préfixation et suffixation, composition) et par l'évitement des termes passe-partout comme 'chose', 'faire', 'dire' ou 'beau'. En argumentation, le choix des verbes introducteurs d'opinion (soutenir, affirmer, contester, nuancer) et des connecteurs logiques structure solidement la pensée et convainc le lecteur."
-        ],
-        "encadres": [
-          {
-            "type": "METHODE",
-            "titre": "Bannir les mots faibles",
-            "contenu": "Remplacez 'il y a' par des verbes d'état ou de localisation précis (se dresse, abonde, subsiste). Remplacez 'faire' par accomplir, concevoir, façonner, exécuter selon le contexte."
-          },
-          {
-            "type": "REGLE",
-            "titre": "Famille de mots et dérivation",
-            "contenu": "Une famille de mots regroupe tous les mots formés sur un même radical. L'ajout d'un préfixe modifie le sens (souvent par opposition ou répétition), tandis que l'ajout d'un suffixe modifie généralement la classe grammaticale."
-          }
-        ],
-        "formules": [
-          "Radical + Préfixe = Mot dérivé à sens modifié",
-          "Radical + Suffixe = Mot dérivé à classe modifiée"
-        ]
+        "formules": []
       }
     ],
     "exercices": [
       {
         "numero": 1,
         "type": "Application",
-        "titre": "Identification de la polysémie",
-        "enonce": "Soit le mot 'compte' dans les phrases suivantes : 1. Il a vérifié son compte bancaire à la fin du mois. 2. L'enfant a appris à compter jusqu'à cent. 3. Le conteur captivait son auditoire par son compte merveilleux. 4. Elle a perdu le compte de ses amis à Dakar. Donnez le sens précis du mot 'compte' ou de son radical verbal dans chaque phrase.",
+        "titre": "Décomposer des mots dérivés et identifier leur formation",
+        "enonce": "Pour chacun des mots suivants, identifiez le radical, le préfixe et/ou le suffixe, indiquez la classe grammaticale du mot obtenu et proposez un autre mot de la même famille.\n1. déracinement\n2. illisible\n3. courageusement\n4. préhistoire",
         "corrige_etapes": [
-          "Étape 1 : Analyser la phrase 1. 'Compte' désigne ici un solde financier, une somme d'argent.",
-          "Étape 2 : Analyser la phrase 2. 'Compter' est un verbe qui signifie énumérer des nombres dans l'ordre.",
-          "Étape 3 : Analyser la phrase 3. 'Compte' (ou conte) désigne un récit traditionnel, une histoire.",
-          "Étape 4 : Analyser la phrase 4. 'Le compte' signifie la quantité exacte, le calcul des unités."
+          "1. « dé-racine-ment » : préfixe « dé- » + radical « racine » + suffixe « -ment » (dérivation parasynthétique). Nom commun. Même famille : enraciner, racine, déraciner.",
+          "2. « il-lis-ible » : préfixe négatif « il- » + radical « lis- » (lire) + suffixe « -ible ». Adjectif qualificatif. Même famille : lire, lecture, lecteur, relecture.",
+          "3. « courage-use-ment » : radical « courage » + suffixe adjectival « -euse » + suffixe adverbial « -ment ». Adverbe. Même famille : encourager, découragement, courageux.",
+          "4. « pré-histoire » : préfixe « pré- » (avant) + radical « histoire ». Nom commun. Même famille : historique, historien, préhistorique."
         ],
         "necessite_schema": false
       },
       {
         "numero": 2,
         "type": "Application",
-        "titre": "Reconnaissance des figures de style",
-        "enonce": "Identifiez la figure de style présente dans chacune de ces phrases inspirées de la littérature sénégalaise : a) 'Cette obscure clarté qui tombe des étoiles.' b) 'Il a bu la mort dans cette coupe empoisonnée.' c) 'La perle de l'Atlantique s'endort sous le soleil de minuit.' d) 'Quel magnifique travail! Tu as obtenu zéro sur vingt.'",
+        "titre": "Distinguer sens propre et sens figuré",
+        "enonce": "Indiquez si le mot entre guillemets est employé au sens propre ou au sens figuré, puis donnez un synonyme adapté au contexte.\n1. L’ouvrier porte un « lourd » sac de ciment sur son épaule.\n2. Le directeur porte une « lourde » responsabilité devant les parents.\n3. La « flamme » de la bougie éclaire la chambre.\n4. La « flamme » de l’espoir brille toujours dans le regard des jeunes.",
         "corrige_etapes": [
-          "Phrase a : 'obscure clarté' associe deux termes opposés -> Oxymore.",
-          "Phrase b : 'boire la mort' remplace le poison par sa conséquence fatale -> Métonymie.",
-          "Phrase c : 'La perle de l'Atlantique' désigne une ville côtière par une périphrase.",
-          "Phrase d : Dire qu'un zéro est un magnifique travail pour signifier l'échec -> Ironie."
+          "1. « lourd » = sens propre (qui a un poids élevé). Synonyme : pesant.",
+          "2. « lourde » = sens figuré (difficile à assumer, importante). Synonyme : grande, exigeante, pesante.",
+          "3. « flamme » = sens propre (gaz incandescent produit par un feu). Synonyme : lueur, feu.",
+          "4. « flamme » = sens figuré (ardeur, force intérieure, enthousiasme). Synonyme : ardeur, vivacité, élan."
         ],
         "necessite_schema": false
       },
       {
         "numero": 3,
         "type": "Approfondissement",
-        "titre": "Création d'un champ lexical contextualisé",
-        "enonce": "Rédigez un paragraphe argumentatif de 8 à 10 lignes sur l'importance du civisme à l'école, dans lequel vous intégrerez obligatoirement six mots appartenant au champ lexical de la justice et des lois.",
+        "titre": "Identifier et interpréter des figures de style",
+        "enonce": "Nommez la figure de style présente dans chaque phrase et expliquez en une phrase l’effet qu’elle produit.\n1. « Le fleuve Sénégal déroule son ruban argenté jusqu’à l’océan. »\n2. « Les vagues furieuses giflaient la coque de la pirogue. »\n3. « J’ai attendu mille ans devant le portail du collège ! »\n4. « La cité tricentenaire accueille chaque année le festival de jazz. »",
         "corrige_etapes": [
-          "Étape 1 : Sélectionner six mots du champ lexical de la justice (ex. : règle, sanction, devoir, équité, droit, respect).",
-          "Étape 2 : Rédiger l'introduction du paragraphe en posant le problème du civisme.",
-          "Étape 3 : Insérer harmonieusement les termes sélectionnés au sein de l'argumentation.",
-          "Étape 4 : Conclure en soulignant l'harmonie nécessaire au sein de la communauté scolaire."
+          "1. Métaphore (« son ruban argenté » désigne le fleuve sans outil de comparaison) : elle met en valeur la beauté sinueuse et lumineuse du cours d’eau.",
+          "2. Personnification (« furieuses », « giflaient » prêtent des sentiments et des gestes humains aux vagues) : elle dramatise la scène et rend la mer menaçante.",
+          "3. Hyperbole (« mille ans » exagère fortement la durée réelle de l’attente) : elle traduit avec force l’impatience du locuteur.",
+          "4. Périphrase (« La cité tricentenaire » remplace le nom propre « Saint-Louis ») : elle évite la répétition et rappelle la richesse historique de la ville."
         ],
         "necessite_schema": false
       },
       {
         "numero": 4,
-        "type": "Sujet_Examen",
-        "titre": "Analyse lexicale et stylistique (Type BFEM)",
-        "enonce": "Dans un texte littéraire décrivant le marché de Tilène à Thiès, l'auteur écrit : 'C'était une fourmilière humaine où le vacarme assourdissant des charrettes et des klaxons composait une douce mélodie urbaine.' 1. Relevez l'oxymore présent dans cet extrait et expliquez son effet. 2. Analysez la métaphore filée ou la comparaison contenue dans 'fourmilière humaine'.",
+        "type": "Approfondissement",
+        "titre": "Déjouer les paronymes et adapter le niveau de langue",
+        "enonce": "A. Choisissez le paronyme qui convient dans chaque phrase :\n1. Un bruit soudain a fait (éruption / irruption) dans le silence de la salle.\n2. Le professeur loue l’(attention / intention) soutenue de ses élèves.\nB. Réécrivez les deux phrases familières suivantes en niveau courant, puis en niveau soutenu :\n3. « Ce bouquin est super, je l’ai fini en deux jours. »\n4. « Il s’est gouré de chemin en allant à la gare. »",
         "corrige_etapes": [
-          "Étape 1 : Relever l'oxymore : 'vacarme assourdissant' associé à 'douce mélodie'.",
-          "Étape 2 : Expliquer l'oxymore : Il met en valeur le contraste saisissant entre le bruit chaotique du marché et la poésie que l'auteur trouve dans cette animation populaire.",
-          "Étape 3 : Analyser 'fourmilière humaine' : C'est une métaphore qui compare l'agitation des habitants du marché au travail incessant des fourmis, soulignant le mouvement et la densité de la foule."
+          "1. « irruption » (entrée brusque et soudaine ; « éruption » s’emploie pour un volcan ou la peau).",
+          "2. « attention » (concentration de l’esprit ; « intention » signifie but ou projet).",
+          "3. Niveau courant : « Ce livre est très intéressant, je l’ai terminé en deux jours. » Niveau soutenu : « Cet ouvrage est remarquable ; je l’ai achevé en l’espace de deux journées. »",
+          "4. Niveau courant : « Il s’est trompé de chemin en allant à la gare. » Niveau soutenu : « Il s’est égaré en se rendant à la gare. »"
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 5,
+        "type": "Sujet_Examen",
+        "titre": "Type BFEM (TSQ) : Étude lexicale complète d’un extrait littéraire",
+        "enonce": "Lisez l’extrait suivant : « Sous le soleil de plomb de midi, les ruelles de la médina s’assoupissent. Seul un vent brûlant murmure encore entre les murs ocres. Tout le quartier retient son souffle, prisonnier d’une chaleur étouffante qui fige les pas, alourdit les paupières et paralyse la ville entière. »\n1. Relevez quatre mots appartenant au champ lexical de la chaleur.\n2. Relevez et nommez trois figures de style différentes présentes dans ce passage, en citant le texte.\n3. Expliquez le sens en contexte du verbe « fige » et proposez un synonyme de même classe grammaticale.",
+        "corrige_etapes": [
+          "1. Champ lexical de la chaleur (4 mots) : « soleil », « midi », « brûlant », « chaleur » (ou « étouffante »).",
+          "2. Trois figures de style distinctes : (a) Métaphore : « soleil de plomb » (rend la chaleur écrasante et lourde). (b) Personnification : « les ruelles [...] s’assoupissent » ou « un vent brûlant murmure » (présente la ville comme un être vivant fatigué). (c) Métonymie : « Tout le quartier retient son souffle » (le lieu désigne les habitants) ; on peut aussi relever la gradation croissante : « fige les pas, alourdit les paupières et paralyse la ville entière ».",
+          "3. Dans ce contexte, « fige » (verbe) signifie « immobilise brusquement, arrête tout mouvement » sous l’effet de la chaleur accablante. Synonyme de même classe grammaticale (verbe) : « immobilise » ou « pétrifie »."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Type BFEM (Composition) : Enrichir un paragraphe par le lexique et les figures",
+        "enonce": "Voici un paragraphe trop pauvre et répétitif rédigé par un élève : « Le matin au marché, il y a beaucoup de bruit. Il y a beaucoup de gens qui parlent fort. Il y a des vendeuses qui crient. Il y a aussi beaucoup de couleurs partout. »\nRéécrivez ce paragraphe en 4 à 5 lignes en niveau courant soigné en supprimant toutes les répétitions de « il y a », en mobilisant un champ lexical précis de l’animation sonore et visuelle, et en intégrant au moins une comparaison (ou métaphore) et une gradation.",
+        "corrige_etapes": [
+          "Étape 1 — Remplacer les verbes ternes (« il y a ») par des verbes précis : s’éveiller, résonner, interpeller, chatoyer, déborder.",
+          "Étape 2 — Enrichir le champ lexical sonore (brouhaha, clameur, marchandages, rires) et visuel (tissus multicolores, étals chatoyants, pyramides de mangues).",
+          "Étape 3 — Intégrer une comparaison ou métaphore (« tel un immense orchestre matinal ») et une gradation (« murmure, s’anime, puis explose en une symphonie joyeuse »).",
+          "Proposition de réécriture modèle : « Dès les premières lueurs du jour, le marché de Tilène s’éveille tel un immense orchestre matinal. La foule murmure, s’anime, puis explose en une symphonie joyeuse où se mêlent rires, clameurs et marchandages animés. Entre les étals chatoyants de tissus multicolores et les pyramides de fruits frais, les voix chaleureuses des vendeuses interpellent les passants dans une effervescence ininterrompue. »"
         ],
         "necessite_schema": false
       }
     ],
     "quiz": [
       {
-        "question": "Qu'est-ce qu'un mot polysémique ?",
+        "question": "Quel élément d’un mot dérivé change très souvent sa classe grammaticale ?",
         "options": [
-          "Un mot qui n'a qu'un seul sens",
-          "Un mot qui possède plusieurs sens selon le contexte",
-          "Un mot formé à partir de plusieurs radicaux",
-          "Un mot qui a la même prononciation qu'un autre"
+          "Le radical",
+          "Le préfixe",
+          "Le suffixe",
+          "Le trait d’union"
         ],
-        "correctIndex": 1,
-        "explanation": "La polysémie désigne la propriété d'un mot qui a plusieurs acceptions ou significations."
+        "correctIndex": 2,
+        "explanation": "Le suffixe permet souvent de passer d’une classe grammaticale à une autre (ex. : « lent » adjectif → « lenteur » nom, « lentement » adverbe)."
       },
       {
-        "question": "Quelle figure de style associe deux mots aux sens opposés dans un même groupe ?",
+        "question": "Que signifie la racine grecque « chrono- » dans « chronologie » et « chronomètre » ?",
         "options": [
-          "La métaphore",
-          "L'oxymore",
-          "La métonymie",
-          "L'hyperbole"
+          "La couleur",
+          "Le temps",
+          "La terre",
+          "L’écriture"
         ],
         "correctIndex": 1,
-        "explanation": "L'oxymore rapproche deux termes contradictoires (ex. : un silence assourdissant)."
+        "explanation": "La racine grecque « chronos » signifie « le temps » (chronologie = ordre des événements dans le temps ; chronomètre = instrument qui mesure le temps)."
       },
       {
-        "question": "Comment appelle-t-on le remplacement d'un mot par une expression descriptive ?",
+        "question": "Lequel de ces mots N’APPARTIENT PAS à la famille du mot « terre » ?",
         "options": [
-          "Une périphrase",
-          "Une litote",
-          "Une ellipse",
-          "Un euphémisme"
+          "Souterrain",
+          "Atterrir",
+          "Terreur",
+          "Terrain"
+        ],
+        "correctIndex": 2,
+        "explanation": "« Terreur » vient du latin « terror » (grande peur) et n’a aucun lien de sens ni d’origine avec « terre » (le sol)."
+      },
+      {
+        "question": "Dans « Le soleil se lève sur la baie de Dakar » et « L’élève se lève pour répondre », quel phénomène lexical observe-t-on pour le verbe « se lever » ?",
+        "options": [
+          "La monosémie",
+          "La polysémie",
+          "L’antonymie",
+          "La paronymie"
+        ],
+        "correctIndex": 1,
+        "explanation": "Un même mot (« se lever ») prend plusieurs sens selon le contexte : c’est la polysémie."
+      },
+      {
+        "question": "Quelle liste constitue un champ lexical de la justice ?",
+        "options": [
+          "Tribunal, juger, équitable, avocat, verdict",
+          "Juste, justement, justesse, ajuster, injuste",
+          "Vert, verre, vers, ver",
+          "Grand, immense, gigantesque, colossal"
         ],
         "correctIndex": 0,
-        "explanation": "La périphrase sert à dire en plusieurs mots ce que l'on pourrait exprimer par un seul."
+        "explanation": "« Tribunal, juger, équitable, avocat, verdict » regroupe des mots de familles et de classes différentes liés au même thème : c’est un champ lexical. (La liste 2 est une famille de mots)."
       },
       {
-        "question": "Dans l'expression 'boire un verre', de quelle figure s'agit-il ?",
+        "question": "Quel mot est l’antonyme de l’adjectif « éphémère » ?",
         "options": [
-          "Une personnification",
+          "Rapide",
+          "Durable",
+          "Durée",
+          "Fragile"
+        ],
+        "correctIndex": 1,
+        "explanation": "« Éphémère » signifie « qui dure très peu de temps » ; son antonyme de même classe grammaticale (adjectif) est « durable » (ou « éternel »)."
+      },
+      {
+        "question": "Comment appelle-t-on deux mots presque identiques par leur son mais de sens différent, comme « accident » et « incident » ?",
+        "options": [
+          "Des synonymes",
+          "Des paronymes",
+          "Des antonymes",
+          "Des homographes"
+        ],
+        "correctIndex": 1,
+        "explanation": "Les paronymes sont des mots très proches par la prononciation et l’orthographe mais de sens distinct (accident/incident, éruption/irruption)."
+      },
+      {
+        "question": "À quel niveau de langue appartient la phrase : « Cet élève fait preuve d’une assiduité exemplaire » ?",
+        "options": [
+          "Niveau familier",
+          "Niveau populaire",
+          "Niveau soutenu",
+          "Niveau argotique"
+        ],
+        "correctIndex": 2,
+        "explanation": "Le vocabulaire précis et recherché (« faire preuve de », « assiduité », « exemplaire ») caractérise le niveau soutenu."
+      },
+      {
+        "question": "Quelle figure de style reconnaît-on dans : « Toute la salle a applaudi la chorale » ?",
+        "options": [
+          "Une hyperbole",
           "Une métonymie",
-          "Une antithèse",
+          "Un oxymore",
+          "Une anaphore"
+        ],
+        "correctIndex": 1,
+        "explanation": "La métonymie désigne ici le contenu (les spectateurs) par le contenant (la salle)."
+      },
+      {
+        "question": "Quelle figure de style est employée dans : « Je ne vous félicite pas pour ce retard ! » ou « Bravo, tu as encore oublié ton cahier ! » ?",
+        "options": [
+          "La comparaison",
+          "La périphrase",
+          "L’ironie (antiphrase)",
+          "La personnification"
+        ],
+        "correctIndex": 2,
+        "explanation": "L’ironie (ou antiphrase) consiste à dire le contraire de ce que l’on pense pour critiquer ou railler."
+      },
+      {
+        "question": "Quelle est la différence entre une comparaison et une métaphore ?",
+        "options": [
+          "La comparaison utilise un outil comparatif (comme, tel, semblable à) ; la métaphore n’en utilise pas.",
+          "La métaphore n’existe qu’en poésie.",
+          "La comparaison exagère toujours la réalité.",
+          "Il n’y a aucune différence entre les deux."
+        ],
+        "correctIndex": 0,
+        "explanation": "Toutes deux rapprochent un comparé et un comparant, mais seule la comparaison emploie un mot outil explicite."
+      },
+      {
+        "question": "Quelle figure de style reconnaît-on dans : « Il a hésité, puis il a tremblé, puis il s’est effondré en larmes » ?",
+        "options": [
+          "Une périphrase",
+          "Une gradation croissante",
+          "Un euphémisme",
           "Un oxymore"
         ],
         "correctIndex": 1,
-        "explanation": "Il s'agit d'une métonymie car on utilise le contenant (le verre) pour désigner le contenu (la boisson)."
-      },
-      {
-        "question": "Qu'est-ce que l'ironie en littérature ?",
-        "options": [
-          "L'art de raconter des histoires vraies",
-          "Le fait de dire le contraire de ce que l'on pense pour critiquer",
-          "L'exagération excessive d'un sentiment",
-          "La répétition d'une même consonne"
-        ],
-        "correctIndex": 1,
-        "explanation": "L'ironie consiste à manier l'antiphrase pour exprimer une moquerie ou un désaccord."
-      },
-      {
-        "question": "Quelle est la différence principale entre champ lexical et champ sémantique ?",
-        "options": [
-          "Il n'y a aucune différence.",
-          "Le champ lexical concerne un thème à travers plusieurs mots, le champ sémantique concerne les sens multiples d'un seul mot.",
-          "Le champ sémantique s'applique uniquement aux verbes.",
-          "Le champ lexical est propre à la poésie."
-        ],
-        "correctIndex": 1,
-        "explanation": "Le champ lexical rassemble divers mots d'un même thème, tandis que le champ sémantique explore la polysémie d'un terme unique."
+        "explanation": "Les verbes se succèdent selon une intensité émotionnelle de plus en plus forte : c’est une gradation croissante."
       }
     ],
     "fiche_memo": [
-      "La polysémie : un mot possède plusieurs sens définis par le contexte.",
-      "Champ lexical : ensemble de mots liés à un même thème dans un texte.",
-      "Champ sémantique : ensemble des significations d'un mot unique.",
-      "Oxymore : alliance de mots de sens opposés (ex. : clarté obscure).",
-      "Métonymie : remplacement par un rapport logique (contenant/contenu, auteur/œuvre).",
-      "Périphrase : expression qui remplace un mot par sa définition imagée.",
-      "Ironie : dire le contraire de ce que l'on pense pour faire réfléchir ou critiquer."
+      "Formation des mots : dérivation (préfixe + radical + suffixe) et composition (mots assemblés ou racines grecques/latines comme bio-, chrono-, graph-, télé-).",
+      "Un préfixe modifie le sens sans changer la classe grammaticale ; un suffixe change très souvent la classe grammaticale.",
+      "Polysémie : un même mot possède un sens propre (concret, premier) et un ou plusieurs sens figurés (imagés, abstraits) déterminés par le contexte.",
+      "Champ lexical = plusieurs mots autour d’un même thème dans un texte. Champ sémantique = plusieurs sens d’un même mot.",
+      "Synonymes et antonymes doivent toujours appartenir à la même classe grammaticale que le mot de départ.",
+      "Trois niveaux de langue : familier (oral relâché), courant (neutre et correct), soutenu (recherché et élégant). Au BFEM : courant soigné ou soutenu.",
+      "Figures d’analogie : comparaison (avec outil), métaphore (sans outil), personnification (traits humains donnés à un objet/élément naturel).",
+      "Figures clés BFEM : anaphore (répétition en début), gradation (intensité progressive), hyperbole (exagération), antithèse (opposition séparée), oxymore (opposition collée), métonymie (contenant/contenu), périphrase (expression descriptive), ironie (dire le contraire)."
     ],
     "lexique": [
       {
+        "terme": "Radical",
+        "definition": "Élément de base d’un mot qui porte son sens essentiel et se retrouve dans tous les mots d’une même famille."
+      },
+      {
+        "terme": "Dérivation",
+        "definition": "Procédé de formation des mots consistant à ajouter un préfixe et/ou un suffixe à un radical."
+      },
+      {
         "terme": "Polysémie",
-        "definition": "Caractère d'un mot qui présente plusieurs sens."
+        "definition": "Propriété d’un mot de posséder plusieurs sens différents selon le contexte dans lequel il est employé."
       },
       {
         "terme": "Champ lexical",
-        "definition": "Ensemble de mots se rapportant à une même idée ou un même thème."
+        "definition": "Ensemble des mots qui, dans un texte, se rapportent à un même thème ou à une même notion."
+      },
+      {
+        "terme": "Champ sémantique",
+        "definition": "Ensemble des différentes significations et emplois que peut revêtir un même mot."
+      },
+      {
+        "terme": "Paronyme",
+        "definition": "Mot très proche d’un autre par sa prononciation et son orthographe, mais de sens différent (ex. : éruption / irruption)."
+      },
+      {
+        "terme": "Niveau de langue",
+        "definition": "Degré de soin et de correction du langage choisi selon la situation de communication (familier, courant, soutenu)."
+      },
+      {
+        "terme": "Métaphore",
+        "definition": "Figure d’analogie qui rapproche deux réalités sans utiliser d’outil de comparaison."
       },
       {
         "terme": "Oxymore",
-        "definition": "Figure de style qui unit deux termes de sens contraires dans un même groupe de mots."
+        "definition": "Figure d’opposition qui réunit directement, dans le même groupe grammatical, deux termes de sens contraires."
       },
       {
         "terme": "Métonymie",
-        "definition": "Figure de style remplaçant un mot par un autre qui lui est lié par un rapport de contiguïté."
+        "definition": "Figure de substitution qui remplace un mot par un autre qui lui est logiquement lié (le contenant pour le contenu, le lieu pour les habitants)."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Distinction clé",
+        "front": "Quelle est la différence entre champ lexical et champ sémantique ?",
+        "back": "Champ lexical = plusieurs mots différents se rapportant à un même thème dans un texte. Champ sémantique = tous les sens possibles d’un seul et même mot."
       },
       {
-        "terme": "Périphrase",
-        "definition": "Figure consistant à remplacer un terme par une formule explicative ou descriptive."
+        "tag": "Formation des mots",
+        "front": "Quelle est la différence de rôle entre un préfixe et un suffixe ?",
+        "back": "Le préfixe (avant le radical) change le sens sans changer la classe grammaticale ; le suffixe (après le radical) change le plus souvent la classe grammaticale."
       },
       {
-        "terme": "Ironie",
-        "definition": "Procédé consistant à affirmer le contraire de la vérité pour exprimer un jugement critique."
+        "tag": "Figures d’opposition",
+        "front": "Comment distinguer une antithèse d’un oxymore ?",
+        "back": "Dans l’antithèse, deux mots ou idées contraires sont séparés dans la phrase (« le jour et la nuit »). Dans l’oxymore, ils sont collés ensemble (« une obscure clarté »)."
+      },
+      {
+        "tag": "Figures de substitution",
+        "front": "Quelle différence y a-t-il entre une métonymie et une périphrase ?",
+        "back": "La métonymie remplace un mot par un mot lié (ex. : « boire un verre »). La périphrase remplace un mot par une expression descriptive plus longue (ex. : « le roi des animaux » pour le lion)."
+      },
+      {
+        "tag": "Piège vocabulaire",
+        "front": "Donnez deux paires de paronymes à ne pas confondre en rédaction.",
+        "back": "« Éruption » (volcan) / « irruption » (entrée brusque) ; « attention » (concentration) / « intention » (projet, volonté)."
+      },
+      {
+        "tag": "Méthode BFEM",
+        "front": "Quelles sont les 3 étapes pour réussir une question sur une figure de style au BFEM ?",
+        "back": "1. Citer l’expression exacte entre guillemets. 2. Nommer la figure avec précision. 3. Expliquer l’effet produit sur le sens ou l’émotion du passage."
       }
     ],
     "metadata_future": {
       "wolof_pret": false
-    },
-    "partie": "Partie 1 : Étude de la langue",
-    "resume_court": "Chapitre consacré à l'étude approfondie du lexique : maîtrise de la polysémie, des champs lexicaux et sémantiques, des figures de style du BFEM (oxymore, métonymie, périphrase, ironie) et techniques d'enrichissement de l'expression écrite."
+    }
   },
   {
     "id": "3eme-fr-05-oeuvre-integrale",
     "niveau": "3eme",
-    "serie": "Tronc commun (BFEM)",
+    "serie": "Collège — BFEM",
     "matiere": "francais",
     "numero_chapitre": 5,
     "titre_chapitre": "Lire une œuvre intégrale",
     "duree_heures": 4,
+    "partie": "Partie 2 : Lecture",
+    "resume_court": "Lire, comprendre et analyser une œuvre intégrale au programme de 3ème au Sénégal : genre, structure, personnages, thèmes majeurs d’Une si longue lettre, Sous l’orage, Vol de nuit, Le Vieux Nègre et la médaille et L’Enfant noir, pour réussir la rédaction et le TSQ du BFEM.",
     "objectifs_pedagogiques": [
-      "Analyser la structure, le genre et le contexte historique et social d'une oeuvre integrale.",
-      "Etudier l'evolution des personnages et les grands themes (condition feminine, tradition et modernite, engagement).",
-      "Mobiliser des exemples precis de l'oeuvre dans une dissertation au BFEM."
+      "Identifier le genre, la structure narrative, le narrateur et le contexte historique et culturel d’une œuvre intégrale.",
+      "Analyser le portrait, le rôle, les relations et l’évolution psychologique des personnages principaux.",
+      "Connaître les grands thèmes et repères essentiels des œuvres intégrales au programme de 3ème au Sénégal (Mariama Bâ, Seydou Badian, Antoine de Saint-Exupéry, Ferdinand Oyono, Camara Laye).",
+      "Construire une fiche de lecture personnelle efficace et mémorisable en vue du BFEM.",
+      "Mobiliser avec précision des exemples tirés d’une œuvre intégrale pour illustrer une rédaction ou répondre aux questions du BFEM."
     ],
     "prerequis": [
-      "Connaissance des genres litteraires (roman, theatre, poesie).",
-      "Maitrise des techniques de resume et d'analyse de texte.",
-      "Capacite a rediger un paragraphe argumente."
+      "Connaître les grands genres littéraires étudiés au collège (roman, récit autobiographique, conte, théâtre, poésie).",
+      "Savoir distinguer l’auteur, le narrateur et le personnage principal d’un récit.",
+      "Maîtriser les étapes du schéma narratif (situation initiale, élément perturbateur, péripéties, dénouement, situation finale)."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "À quel sous-genre romanesque appartient « Une si longue lettre » de Mariama Bâ ?",
+        "options": [
+          "Le roman policier",
+          "Le roman épistolaire",
+          "Le roman de science-fiction",
+          "La pièce de théâtre comique"
+        ],
+        "correctIndex": 1,
+        "explanation": "« Une si longue lettre » (1979) est un roman épistolaire : Ramatoulaye écrit une longue lettre-journal à son amie d’enfance Aïssatou pendant sa période de veuvage."
+      },
+      {
+        "question": "Dans « Sous l’orage » de Seydou Badian, quel conflit majeur oppose Kany et Samou au père Benfa ?",
+        "options": [
+          "Un conflit lié à la colonisation militaire",
+          "Le conflit entre tradition (mariage arrangé avec Famagan) et modernité (libre choix amoureux)",
+          "Une rivalité entre deux pilotes d’avion",
+          "Une dispute autour d’un héritage de terres"
+        ],
+        "correctIndex": 1,
+        "explanation": "Dans « Sous l’orage », le père Benfa veut marier sa fille Kany au riche marchand Famagan selon la coutume, alors que Kany aime Samou et revendique le droit de choisir son époux."
+      },
+      {
+        "question": "Dans un roman, quelle est la différence entre l’auteur et le narrateur ?",
+        "options": [
+          "Il n’y a aucune différence, c’est toujours la même personne.",
+          "L’auteur est l’écrivain réel ; le narrateur est la voix fictive qui raconte l’histoire dans le livre.",
+          "Le narrateur écrit la couverture et l’auteur lit le livre.",
+          "Le narrateur n’existe que dans les romans policiers."
+        ],
+        "correctIndex": 1,
+        "explanation": "L’auteur est une personne réelle (ex. : Mariama Bâ) ; le narrateur est une instance du texte créée par l’auteur pour raconter l’histoire (ex. : Ramatoulaye)."
+      }
     ],
     "sections": [
       {
-        "titre": "1. Situer l'oeuvre dans son genre et son contexte",
+        "titre": "1. Entrer dans une œuvre intégrale : genre, structure, contexte et paratexte",
         "explication_complete": [
-          "L'etude d'une oeuvre integrale necessite d'abord de la situer dans son epoque, son mouvement litteraire et son genre d'appartenance. Qu'il s'agisse du roman epistolaire avec 'Une si longue lettre' de Mariama Ba ou du theatre engage avec 'Le Lion et la Perle' de Wole Soyinka, le texte reflete des realites socioculturelles precises.",
-          "Le contexte de production eclaire les intentions de l'auteur. Situer l'oeuvre, c'est comprendre comment l'ecrivain reagit aux defis de sa societe, qu'il s'agisse de la colonisation, des independances ou des bouleversements lies a la confrontation entre tradition et modernite."
+          "Lire une œuvre intégrale en classe de 3ème ne consiste pas seulement à lire une histoire du début à la fin pour connaître la fin de l’intrigue : c’est apprendre à observer comment un livre est construit et ce que son auteur veut transmettre à ses lecteurs. Avant même de lire le premier chapitre, l’observation du paratexte (titre, nom de l’auteur, illustration de couverture, quatrième de couverture, préface, table des matières, date de publication) fournit des indices précieux sur le genre et l’atmosphère du livre.",
+          "L’identification précise du genre littéraire oriente immédiatement la lecture. Un roman épistolaire comme « Une si longue lettre » de Mariama Bâ privilégie la confidence intime et la réflexion personnelle à la première personne ; un récit autobiographique comme « L’Enfant noir » de Camara Laye mêle souvenirs d’enfance, nostalgie et hommage aux origines ; un roman satirique comme « Le Vieux Nègre et la médaille » de Ferdinand Oyono utilise l’humour et l’ironie pour dénoncer les injustices ; un roman d’action et de réflexion morale comme « Vol de nuit » d’Antoine de Saint-Exupéry met en scène le sens du devoir et le dépassement de soi.",
+          "Pour comprendre la construction du récit, l’élève de 3ème doit repérer trois éléments essentiels : le schéma narratif (situation initiale, élément perturbateur, péripéties, élément de résolution, situation finale), le statut du narrateur (narrateur-personnage qui dit « je » ou narrateur extérieur qui dit « il/elle ») et le point de vue adopté (focalisation interne quand on voit par les yeux d’un personnage, externe quand on observe de dehors, ou omnisciente quand le narrateur sait tout des pensées de chacun).",
+          "Enfin, aucune œuvre n’est écrite hors du temps : situer le livre dans son contexte historique, géographique et social est indispensable. Les œuvres africaines étudiées en 3ème au Sénégal s’éclairent à la lumière de la période coloniale (années 1950), des bouleversements liés à l’école moderne, ou des défis sociaux du Sénégal et de l’Afrique post-indépendance (place de la femme, dialogue entre générations, quête d’identité). Relier le texte à son contexte évite les contresens et enrichit considérablement les réponses au BFEM."
         ],
         "encadres": [
-          {
-            "type": "REGLE",
-            "titre": "L'ancrage generique et contextuel",
-            "contenu": "Toute analyse litteraire commence par l'identification precise du genre (roman, piece de theatre, recit autobiographique) et la mise en relation de la date de publication avec les evenements historiques marquants de l'epoque.",
-            "conclusion": "L'oeuvre n'est pas isolee ; elle dialogue avec son temps."
-          },
           {
             "type": "METHODE",
-            "titre": "Comment presenter une oeuvre en introduction",
-            "contenu": "Il faut mentionner le titre exact, le nom complet de l'auteur, la date de parution, le genre litteraire et resumer en une phrase l'enjeu principal du livre.",
-            "conclusion": "Cette presentation doit tenir en trois ou quatre lignes maximum dans une introduction de dissertation."
-          }
-        ],
-        "formules": [
-          "Oeuvre = Forme litteraire (Genre) + Contexte historique + Vision du monde de l'auteur"
-        ]
-      },
-      {
-        "titre": "2. Analyser personnages et conflits de valeurs",
-        "explication_complete": [
-          "Les personnages d'une oeuvre integrale ne sont pas de simples fictions ; ils incarnent des idees, des valeurs ou des contradictions sociales. L'etude de leur evolution permet de saisir la progression dramatique ou narrative de l'oeuvre.",
-          "Le conflit de valeurs est le moteur de l'intrigue. Dans les oeuvres inscrites au programme du BFEM, l'opposition entre les valeurs ancestrales (respect des traditions, solidarite communautaire, gerontocratie) et les apports de la modernite (emancipation feminine, scolarisation, individualism) constitue l'axe central des tensions."
-        ],
-        "encadres": [
-          {
-            "type": "EXEMPLE_RESOLU",
-            "titre": "L'evolution de Ramatoulaye dans 'Une si longue lettre'",
-            "contenu": "Au debut du roman, Ramatoulaye est une veuve accablee par le poids des traditions funeraires. A travers sa longue lettre adressee a Aissatou, elle se libere peu a peu de l'emprise des convenances sociales pour affirmer son autonomie financiere et sa dignite de femme moderne, tout en restant attachee aux valeurs de solidarite.",
-            "conclusion": "Le personnage passe du statut de victime passive a celui de femme engagee et lucide."
+            "titre": "Les 5 questions à se poser dès les premières pages d’un roman",
+            "contenu": "1. Quel est le genre de l’œuvre et sa date de publication ? 2. Qui raconte l’histoire (narrateur) et selon quel point de vue ? 3. Où et quand se déroule l’action (cadre spatio-temporel) ? 4. Quel événement déclenche l’intrigue (élément perturbateur) ? 5. Quels thèmes de société apparaissent déjà dans l’incipit ?"
           },
           {
             "type": "ATTENTION",
-            "titre": "Ne pas confondre auteur et narrateur",
-            "contenu": "Dans une oeuvre de fiction, meme ecrite a la premiere personne (je), le narrateur ou le personnage principal ne se confond pas totalement avec l'auteur biographique.",
-            "conclusion": "Il convient d'utiliser des expressions comme 'le narrateur', 'le personnage' ou 'l'instance narrative'."
+            "titre": "Ne jamais confondre l’auteur et le narrateur",
+            "contenu": "Sauf dans une autobiographie déclarée (où l’auteur, le narrateur et le personnage principal portent le même nom, comme dans « L’Enfant noir »), il faut toujours écrire « la narratrice Ramatoulaye raconte... » et non « Mariama Bâ raconte sa vie »."
           }
         ],
-        "formules": [
-          "Personnage + Conflit de valeurs = Sens de l'oeuvre"
-        ]
+        "formules": []
       },
       {
-        "titre": "3. Utiliser l'oeuvre le jour du BFEM",
+        "titre": "2. Étudier les personnages, leurs relations et leur évolution",
         "explication_complete": [
-          "L'epreuve de francais au BFEM, notamment la dissertation ou le texte argumentatif, exige des candidats qu'ils mobilisent des references precises tirees des oeuvres etudiees en classe. Une citation approximative ou un resume flou ne suffit pas.",
-          "Pour convaincre le correcteur, l'eleve doit citer l'oeuvre avec exactitude, situer l'extrait ou l'evenement evoque dans la structure globale du livre, et l'analyser pour repondre a la problematique posee par le sujet."
+          "Dans un roman, les personnages sont les moteurs de l’action et les porte-parole des idées ou des conflits de la société. Étudier un personnage en classe de 3ème implique d’analyser trois dimensions complémentaires : son portrait physique (apparence, gestes, tenue), son portrait moral et psychologique (caractère, valeurs, qualités, failles, sentiments) et son statut social (âge, métier, niveau d’instruction, place dans la famille ou la communauté).",
+          "Un personnage ne se comprend jamais isolément : il se définit par le réseau de relations qu’il entretient avec les autres figures du livre. L’outil du schéma actantiel (simplifié pour le collège) aide à clarifier ces liens : quel est le héros (sujet), quel est son objectif (objet de la quête), qui l’aide à réussir (adjuvants) et qui ou quoi lui fait obstacle (opposants) ? Par exemple, dans « Sous l’orage » de Seydou Badian, Kany et Samou sont soutenus par les jeunes instruits (Sibiri, Birama) et par la sagesse du vieux Djigui (adjuvants), tandis que le père Benfa et la coutume rigide incarnée par Famagan jouent le rôle d’opposants.",
+          "L’un des aspects les plus intéressants d’une œuvre intégrale est l’évolution des personnages entre le début et la fin du livre. Certains personnages connaissent une véritable prise de conscience ou une désillusion qui transforme leur regard sur le monde. C’est le cas de Meka dans « Le Vieux Nègre et la médaille » : au début, il croit sincèrement à la générosité et à l’amitié de l’administration coloniale ; à la fin, après l’humiliation de la cérémonie et la nuit passée en prison, il ouvre les yeux sur l’hypocrisie coloniale et retrouve sa lucidité.",
+          "De même, l’opposition entre deux personnages proches permet souvent à l’auteur de présenter deux choix de vie face à une même épreuve. Dans « Une si longue lettre », Ramatoulaye et Aïssatou subissent toutes deux la trahison de leur mari par la polygamie, mais réagissent différemment : Aïssatou choisit la rupture nette, le divorce et l’émancipation à l’étranger, tandis que Ramatoulaye choisit de rester digne dans sa maison pour ses enfants avant de reconstruire son autonomie morale. Comparer deux personnages est une excellente stratégie pour argumenter dans une rédaction de BFEM."
+        ],
+        "encadres": [
+          {
+            "type": "REGLE",
+            "titre": "Les quatre axes d’analyse d’un personnage littéraire",
+            "contenu": "1. Identité et statut social (nom, âge, milieu, métier). 2. Portrait physique et moral (qualités, défauts, valeurs). 3. Relations aux autres (alliés/adjuvants et rivaux/opposants). 4. Évolution au fil du récit (épreuves traversées, prise de conscience, choix final)."
+          },
+          {
+            "type": "EXEMPLE_RESOLU",
+            "titre": "Comparer deux attitudes face à une même épreuve (Mariama Bâ)",
+            "contenu": "Face à la polygamie imposée par leurs époux (Modou Fall et Mawdo Bâ), Aïssatou incarne la révolte résolue et l’indépendance immédiate (elle divorce et part aux États-Unis), tandis que Ramatoulaye incarne la patience douloureuse, la fidélité aux valeurs morales et l’émancipation progressive par l’écriture et l’éducation de ses enfants."
+          }
+        ],
+        "formules": []
+      },
+      {
+        "titre": "3. Panorama des œuvres intégrales au programme de 3ème au Sénégal",
+        "explication_complete": [
+          "Le programme officiel de français en classe de 3ème au Sénégal privilégie des œuvres majeures de la littérature africaine et francophone qui font écho aux grandes questions humaines, culturelles et sociales. « Une si longue lettre » (1979) de l’écrivaine sénégalaise Mariama Bâ est un roman épistolaire situé à Dakar : pendant son veuvage traditionnel (le « mirasse »), Ramatoulaye écrit à son amie Aïssatou et dresse le bilan de sa vie. L’œuvre aborde la condition féminine, la polygamie, le poids des castes et des coutumes, l’amitié fidèle, l’éducation des jeunes et l’espoir d’une société plus juste.",
+          "« Sous l’orage » (1957) du Malien Seydou Badian met en scène le conflit de générations entre tradition et modernité à travers l’histoire d’amour de Kany et Samou, contrariée par le père Benfa qui veut imposer le mariage avec le riche Famagan. Loin de caricaturer les anciens, Seydou Badian montre grâce au sage père Djigui que le dialogue et la conciliation restent possibles entre le respect des racines et l’ouverture au progrès. « L’Enfant noir » (1953) du Guinéen Camara Laye est un récit autobiographique émouvant qui retrace l’enfance et l’adolescence de l’auteur à Kouroussa puis à Conakry : il célèbre le travail sacré du père forgeron, l’amour maternel, les rites d’initiation (circoncision) et exprime le déchirement du départ vers l’école moderne et l’Europe.",
+          "« Le Vieux Nègre et la médaille » (1956) du Camerounais Ferdinand Oyono est un roman satirique qui suit Meka, un vieil homme naïf ayant tout donné aux colons (ses terres et ses deux fils morts à la guerre) et convié à recevoir une médaille le 14 juillet. Par un humour mordant, Oyono démonte les illusions de la « fraternité coloniale » : la médaille dérisoire et la brutalité policière qui suit la réception provoquent le réveil lucide de Meka et de tout son village.",
+          "Enfin, « Vol de nuit » (1931) du Français Antoine de Saint-Exupéry, inspiré par l’aventure de l’Aéropostale (qui reliait aussi Toulouse à Dakar et l’Amérique du Sud), raconte le combat héroïque du pilote Fabien pris dans un cyclone nocturne et la rigueur implacable de son chef Rivière. Ce roman invite l’élève de 3ème à réfléchir au sens du devoir, au courage face au danger, à la responsabilité du chef et à la grandeur de l’action humaine. Connaître avec précision au moins deux ou trois de ces œuvres assure un solide bagage culturel pour le BFEM."
+        ],
+        "encadres": [
+          {
+            "type": "REGLE",
+            "titre": "Repères essentiels des 5 œuvres clés de 3ème au Sénégal",
+            "contenu": "1. Une si longue lettre (Mariama Bâ, 1979) : condition féminine, amitié, tradition/modernité à Dakar. 2. Sous l’orage (Seydou Badian, 1957) : conflit de générations, mariage forcé, dialogue. 3. L’Enfant noir (Camara Laye, 1953) : enfance africaine, rites, école et déracinement. 4. Le Vieux Nègre et la médaille (Ferdinand Oyono, 1956) : satire et désillusion coloniale. 5. Vol de nuit (Saint-Exupéry, 1931) : courage, devoir et dépassement de soi."
+          },
+          {
+            "type": "ATTENTION",
+            "titre": "Orthographier exactement les titres, auteurs et noms de personnages",
+            "contenu": "Sur une copie du BFEM, on souligne toujours le titre d’une œuvre intégrale (à la main) ou on le met en italique (à l’ordinateur) : Une si longue lettre de Mariama Bâ, Sous l’orage de Seydou Badian, L’Enfant noir de Camara Laye. Vérifiez bien l’orthographe des noms propres (Ramatoulaye, Aïssatou, Kany, Famagan, Meka, Fabien, Rivière)."
+          }
+        ],
+        "formules": []
+      },
+      {
+        "titre": "4. Exploiter une œuvre intégrale dans la rédaction et les questions du BFEM",
+        "explication_complete": [
+          "Au BFEM, la lecture des œuvres intégrales est directement rentabilisée dans les deux volets de l’examen : lors du Texte Suivi de Questions (lorsque l’extrait proposé est tiré d’un roman du programme ou traite d’un thème voisin) et surtout lors de l’épreuve de Rédaction (composition française de type argumentatif ou narratif). Un élève qui illustre ses arguments avec des exemples précis tirés des livres étudiés en classe démontre sa culture et obtient nettement plus de points qu’un élève qui reste dans des généralités vagues.",
+          "Pour réussir à mémoriser une œuvre sans tout oublier avant le mois de juillet, la meilleure technique consiste à rédiger une fiche de lecture structurée sur une seule feuille recto-verso dès la fin de l’étude en classe. Cette fiche doit comporter cinq rubriques claires : (1) Carte d’identité du livre (titre, auteur, nationalité, date, genre), (2) Résumé concis de l’intrigue en 6 à 8 lignes, (3) Liste commentée des 4 ou 5 personnages principaux, (4) Trois ou quatre grands thèmes illustrés chacun par une scène précise, et (5) Trois courtes citations ou répliques marquantes faciles à retenir.",
+          "Lorsqu’on insère un exemple littéraire dans un paragraphe argumentatif de rédaction au BFEM, il faut respecter la règle « Idée + Explication + Exemple précis + Lien avec le sujet ». Il ne suffit pas d’écrire : « Comme dans Sous l’orage, les parents doivent écouter leurs enfants. » Un exemple réussi nomme l’auteur, souligne le titre, rappelle brièvement l’épisode concerné et montre en quoi il prouve l’argument : « Dans Sous l’orage de Seydou Badian, l’intransigeance du père Benfa, qui veut imposer le mariage de sa fille Kany avec Famagan sans l’écouter, provoque une crise familiale profonde ; seule l’intervention apaisante du vieux Djigui permet de renouer le dialogue entre les générations. »",
+          "Enfin, veillez à ne jamais raconter toute l’histoire du roman dans votre rédaction : l’exemple littéraire doit rester bref (trois à quatre lignes au maximum) et strictement au service de l’idée que vous défendez. Cette discipline méthodique transforme la lecture d’œuvres intégrales en un véritable levier de réussite au BFEM."
         ],
         "encadres": [
           {
             "type": "METHODE",
-            "titre": "L'utilisation de la citation au BFEM",
-            "contenu": "La citation doit etre courte, entre guillemets, suivie de la reference entre parentheses (ex: Mariama Ba, Une si longue lettre). Elle doit etre immediatement expliquee et mise en lien avec l'argument en cours.",
-            "conclusion": "Une citation non expliquee n'apporte aucun point supplementaire."
+            "titre": "Insérer un exemple littéraire en 4 temps dans une rédaction BFEM",
+            "contenu": "1. Annoncer l’idée (argument). 2. Introduire l’exemple (« C’est ce qu’illustre... », « Ainsi, dans... ») avec le titre souligné et le nom de l’auteur. 3. Rappeler en 2 phrases une scène précise et les personnages concernés. 4. Conclure en reliant l’exemple à la question posée."
           },
           {
-            "type": "REGLE",
-            "titre": "La pertinence de l'exemple litteraire",
-            "contenu": "L'exemple tire de l'oeuvre integrale doit illustrer directement l'idee avancee dans le paragraphe. Il est interdit d'inventer des evenements qui ne figurent pas dans le texte.",
-            "conclusion": "La fidelite au texte garantit la validite de la demonstration."
+            "type": "EXEMPLE_RESOLU",
+            "titre": "Paragraphe argumentatif modèle utilisant « Une si longue lettre »",
+            "contenu": "« L’amitié sincère constitue un soutien indispensable dans les moments d’épreuve. Ainsi, dans Une si longue lettre de Mariama Bâ, Ramatoulaye puise la force de surmonter la trahison de son mari puis son veuvage en se confiant longuement à son amie d’enfance Aïssatou ; celle-ci lui témoigne en retour une solidarité concrète en lui offrant une voiture pour faciliter son quotidien. Cet exemple montre combien une amitié fidèle aide à préserver sa dignité face aux difficultés de la vie. »"
           }
         ],
-        "formules": [
-          "Argument + Exemple precis + Interpretation = Paragraphe argumente reussi"
-        ]
+        "formules": []
       }
     ],
     "exercices": [
       {
         "numero": 1,
         "type": "Application",
-        "titre": "Identification du contexte et du genre",
-        "enonce": "A partir de vos connaissances sur 'Une si longue lettre' de Mariama Ba, redigez un paragraphe introductif de cinq lignes situant l'oeuvre dans son genre et son contexte de publication.",
+        "titre": "Associer œuvres, auteurs, genres et thèmes du programme de 3ème",
+        "enonce": "Pour chacune des quatre œuvres suivantes, indiquez le nom exact de l’auteur, le genre littéraire précis et deux thèmes majeurs abordés dans le livre :\n1. Une si longue lettre\n2. Sous l’orage\n3. L’Enfant noir\n4. Le Vieux Nègre et la médaille",
         "corrige_etapes": [
-          "Identifier le genre de l'oeuvre : il s'agit d'un roman epistolaire.",
-          "Mentionner l'auteur et la date : Mariama Ba, publie en 1979.",
-          "Rappeler le contexte historique : le Senegal post-independance et les luttes pour l'emancipation des femmes.",
-          "Rediger le paragraphe en assemblant ces elements avec fluidite."
+          "1. Une si longue lettre — Auteure : Mariama Bâ (Sénégal). Genre : roman épistolaire. Thèmes : la condition féminine et la polygamie, l’amitié fidèle, le poids des traditions et l’émancipation par l’éducation.",
+          "2. Sous l’orage — Auteur : Seydou Badian (Mali). Genre : roman réaliste et social. Thèmes : le conflit de générations (tradition et modernité), le mariage forcé face au libre choix amoureux, le dialogue.",
+          "3. L’Enfant noir — Auteur : Camara Laye (Guinée). Genre : récit autobiographique. Thèmes : la nostalgie de l’enfance africaine et des rites traditionnels, le respect du travail artisanal et de la famille, le déracinement lié à l’école moderne.",
+          "4. Le Vieux Nègre et la médaille — Auteur : Ferdinand Oyono (Cameroun). Genre : roman satirique. Thèmes : la critique de l’hypocrisie coloniale, la naïveté suivie de la prise de conscience (désillusion), la dignité africaine."
         ],
         "necessite_schema": false
       },
       {
         "numero": 2,
-        "type": "Approfondissement",
-        "titre": "Analyse d'un conflit de valeurs",
-        "enonce": "Dans un developpement argumente d'une dizaine de lignes, expliquez comment le mariage force ou la polygamie represente un conflit majeur entre tradition et modernite dans la litterature africaine au programme de 3eme.",
+        "type": "Application",
+        "titre": "Distinguer narrateur et point de vue dans un extrait",
+        "enonce": "Lisez les deux courts débuts de récit suivants et indiquez pour chacun : le statut du narrateur (personnage ou extérieur) et le point de vue dominant (interne, externe ou omniscient).\nExtrait A : « Aïssatou, j’ai reçu ton mot. En guise de réponse, j’ouvre ce cahier, point d’appui dans mon désarroi. » (Mariama Bâ)\nExtrait B : « Rivière savait ce que pensait chacun de ses pilotes et connaissait déjà le danger qui guettait Fabien au-dessus de la cordillère, alors même que Fabien croyait le ciel dégagé. »",
         "corrige_etapes": [
-          "Poser l'idee principale : la confrontation entre les choix individuels et les decisions familiales imposees par la tradition.",
-          "Donner un exemple precis tire d'une oeuvre etudiee (ex: le refus d'Aissatou face a la co-epouse ou le choix de Modou Fall dans 'Une si longue lettre').",
-          "Analyser les consequences de ce conflit sur l'evolution des personnages.",
-          "Conclure sur la portee sociale de l'oeuvre."
+          "Extrait A : Narrateur-personnage (emploi de la 1re personne « j’ », « mon » : Ramatoulaye raconte sa propre histoire). Point de vue interne : le lecteur accède directement aux sentiments intimes de la narratrice (« mon désarroi »).",
+          "Extrait B : Narrateur extérieur à l’histoire (emploi de la 3e personne « Rivière », « Fabien »). Point de vue omniscient : le narrateur connaît simultanément les pensées secrètes de Rivière, les illusions de Fabien et le danger à venir que le pilote ignore encore."
         ],
         "necessite_schema": false
       },
       {
         "numero": 3,
-        "type": "Sujet_Examen",
-        "titre": "Mobilisation d'une oeuvre dans une dissertation du BFEM",
-        "enonce": "Sujet : 'La litterature est-elle une arme efficace pour denoncer les injustice sociales ?' En vous appuyant sur l'oeuvre integrale etudiee en classe, redigez un argument illustre par un exemple precis.",
+        "type": "Approfondissement",
+        "titre": "Analyser l’évolution d’un personnage principal",
+        "enonce": "En vous appuyant sur votre connaissance de « Le Vieux Nègre et la médaille » de Ferdinand Oyono, expliquez en deux courts paragraphes organisés comment évolue le personnage de Meka entre le début et la fin du roman (ses illusions initiales, l’événement déclencheur de sa désillusion, sa prise de conscience finale).",
         "corrige_etapes": [
-          "Formuler l'argument : Oui, la litterature permet de mettre en lumiere la condition des groupes vulnerables, notamment les femmes.",
-          "Mobiliser l'oeuvre : 'Une si longue lettre' de Mariama Ba denonce le poids des traditions et l'abandon des epouses.",
-          "Fournir un exemple precis : L'epreuve du deuil et la solitude de Ramatoulaye face aux exigences des belle-familles.",
-          "Lier l'exemple au sujet pour montrer le role de denonciation de l'ecrivain."
+          "Paragraphe 1 (Les illusions initiales) : Au début du roman, Meka apparaît comme un vieil homme sincère, pieux et naïf, fier d’être considéré comme un « ami des Blancs ». Il a donné ses meilleures terres à la mission et perdu ses deux fils à la guerre, persuadé que la médaille du 14 juillet va consacrer son égalité et sa fraternité avec les autorités coloniales.",
+          "Paragraphe 2 (La désillusion et la prise de conscience) : Lors de la cérémonie officielle, Meka est humilié (attente sous un soleil de plomb, médaille sans valeur, ivresse encouragée), puis brutalement arrêté et battu par la police coloniale la nuit même. Cette épreuve ouvre définitivement les yeux de Meka : il rejette les faux honneurs, comprend l’hypocrisie du système colonial et retrouve sa lucidité auprès des siens."
         ],
         "necessite_schema": false
       },
       {
         "numero": 4,
-        "type": "Application",
-        "titre": "Utilisation correcte d'une citation",
-        "enonce": "Integrez la citation suivante dans un court paragraphe argumentatif : 'Le compte n'y est pas, epouse de mon frere.' (Une si longue lettre). Expliquez sa signification dans le roman.",
+        "type": "Approfondissement",
+        "titre": "Construire le schéma actantiel simplifié de « Sous l’orage »",
+        "enonce": "À partir du roman « Sous l’orage » de Seydou Badian, identifiez précisément : 1. Le sujet (les héros) ; 2. L’objet de leur quête ; 3. Les principaux opposants (personnages et valeurs) ; 4. Les principaux adjuvants (personnages qui les aident) ; 5. La leçon finale qui se dégage du dénouement.",
         "corrige_etapes": [
-          "Introduire l'argument sur le poids de la belle-famille apres le deces du mari.",
-          "Inserer la citation entre guillemets avec la reference.",
-          "Expliquer que cette phrase illustre la venalite et le desinteret de la belle-famille pour le chagrin de la veuve, reduite a un simple objet d'heritage.",
-          "Conclure sur la violence du choc culturel et moral."
+          "1. Sujet (héros) : Kany et Samou, deux jeunes gens instruits qui s’aiment.",
+          "2. Objet de la quête : Obtenir l’accord de la famille de Kany pour se marier librement par amour.",
+          "3. Opposants : Le père Benfa (attaché à son autorité absolue et à la coutume), le riche marchand Famagan (prétendant imposé), et certains anciens refusant toute évolution.",
+          "4. Adjuvants : Les jeunes amis et frères (Birama, Sibiri), Maman Téné (la mère de Kany, discrètement favorable au bonheur de sa fille) et surtout le vieux sage Djigui, respecté de tous.",
+          "5. Leçon finale : Le roman ne détruit pas la tradition ; il montre que le respect mutuel et le dialogue entre anciens et jeunes permettent de concilier les racines africaines et la liberté individuelle."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 5,
+        "type": "Sujet_Examen",
+        "titre": "Type BFEM (Rédaction) : Rédiger un paragraphe argumentatif illustré",
+        "enonce": "Sujet de rédaction de type BFEM : « Pensez-vous que la tradition soit toujours un obstacle au progrès et à l’épanouissement des jeunes ? »\nRédigez UN paragraphe argumentatif complet (8 à 10 lignes) défendant une position nuancée (la tradition peut être un frein lorsqu’elle est rigide, mais elle devient une richesse lorsqu’elle s’ouvre au dialogue) en vous appuyant sur un exemple précis tiré d’une œuvre intégrale au programme de 3ème.",
+        "corrige_etapes": [
+          "Étape 1 — Formulation claire de l’argument : La tradition ne s’oppose pas nécessairement au bonheur des jeunes, à condition qu’elle sache dialoguer avec son époque.",
+          "Étape 2 — Explication : Si certaines coutumes appliquées avec rigidité empêchent l’épanouissement individuel, les valeurs ancestrales de solidarité, de respect et de sagesse restent des repères précieux.",
+          "Étape 3 — Exemple littéraire précis : Dans Sous l’orage de Seydou Badian, l’entêtement du père Benfa qui veut imposer Famagan à sa fille Kany illustre les dérives d’une tradition fermée ; mais c’est précisément un ancien, le père Djigui, qui plaide pour la compréhension et permet de réconcilier les générations.",
+          "Étape 4 — Phrase de conclusion du paragraphe : Ainsi, loin d’être condamnée à disparaître, la tradition devient une force lorsqu’elle s’adapte avec sagesse aux aspirations légitimes de la jeunesse."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Type BFEM (TSQ) : Analyser le rôle du titre et des valeurs dans « Vol de nuit »",
+        "enonce": "En vous appuyant sur votre lecture de « Vol de nuit » d’Antoine de Saint-Exupéry, répondez de manière rédigée aux trois questions suivantes :\n1. Pourquoi le titre « Vol de nuit » revêt-il à la fois un sens propre et une portée symbolique ?\n2. Quel trait de caractère oppose et rapproche à la fois le pilote Fabien et le directeur Rivière ?\n3. Quelle valeur morale essentielle ce roman transmet-il à un collégien de 3ème préparant son examen ?",
+        "corrige_etapes": [
+          "1. Au sens propre, « Vol de nuit » désigne les liaisons postales aériennes effectuées dans l’obscurité pour gagner du temps sur les autres moyens de transport. Au sens symbolique, la nuit représente l’inconnu, le danger et l’épreuve que l’être humain affronte par son courage et sa lucidité.",
+          "2. Rivière semble dur et impitoyable dans sa discipline, tandis que Fabien paraît plus sensible et attaché à son épouse ; pourtant, tous deux partagent la même passion exigeante du métier, le sens du devoir et la volonté de se dépasser pour une œuvre collective qui les dépasse.",
+          "3. Pour un élève de 3ème, le roman transmet le goût de l’effort persévérant, le sens de la responsabilité et l’idée que la réussite véritable exige de la rigueur et du courage face aux difficultés."
         ],
         "necessite_schema": false
       }
     ],
     "quiz": [
       {
-        "question": "Quel est le genre litteraire du livre 'Une si longue lettre' de Mariama Ba ?",
+        "question": "Qu’appelle-t-on le « paratexte » d’une œuvre intégrale ?",
         "options": [
-          "Une piece de theatre",
-          "Un roman epistolaire",
-          "Un recit de poesie lyrique",
-          "Un recueil de nouvelles fantastiques"
+          "Le dernier chapitre du roman uniquement",
+          "L’ensemble des éléments qui entourent le texte (titre, couverture, nom de l’auteur, préface, quatrième de couverture)",
+          "Les dialogues entre les personnages",
+          "Les figures de style employées par l’auteur"
         ],
         "correctIndex": 1,
-        "explanation": "Une si longue lettre se presente sous la forme d'une longue lettre adressee par Ramatoulaye a son amie d'enfance Aissatou."
+        "explanation": "Le paratexte regroupe tous les indices extérieurs au récit lui-même qui guident la découverte du livre avant la lecture."
       },
       {
-        "question": "Quelle est l'annee de publication de 'Une si longue lettre' ?",
+        "question": "Qui est la destinataire de la longue lettre écrite par Ramatoulaye dans le roman de Mariama Bâ ?",
         "options": [
-          "1960",
-          "1979",
-          "1985",
-          "1990"
+          "Kany",
+          "Aïssatou",
+          "Binetou",
+          "Maman Téné"
         ],
         "correctIndex": 1,
-        "explanation": "Le roman a ete publie en 1979 aux Nouvelles Editions Africaines (NEA)."
+        "explanation": "Ramatoulaye adresse sa longue lettre-journal à son amie d’enfance Aïssatou, partie vivre aux États-Unis."
       },
       {
-        "question": "Quel theme majeur traverse l'oeuvre 'Une si longue lettre' ?",
+        "question": "Qui est l’auteur du récit autobiographique « L’Enfant noir » (1953) ?",
         "options": [
-          "La conquete spatiale",
-          "La condition feminine et l'emancipation",
-          "Les guerres napoleoniennes",
-          "L'industrialisation en Europe"
+          "Ferdinand Oyono",
+          "Seydou Badian",
+          "Camara Laye",
+          "Léopold Sédar Senghor"
         ],
-        "correctIndex": 1,
-        "explanation": "Le roman aborde frontalement la condition de la femme africaine, la question de la polygamie et le droit a l'education."
+        "correctIndex": 2,
+        "explanation": "« L’Enfant noir » a été écrit par l’écrivain guinéen Camara Laye, qui y évoque son enfance à Kouroussa."
       },
       {
-        "question": "Comment appelle-t-on l'instance qui raconte l'histoire en utilisant le pronom 'je' dans un roman ?",
+        "question": "Dans « Le Vieux Nègre et la médaille » de Ferdinand Oyono, quel registre littéraire domine pour critiquer la colonisation ?",
         "options": [
-          "L'auteur biographique",
-          "Le narrateur",
-          "Le metteur en scene",
-          "Le dramaturge"
+          "Le registre merveilleux",
+          "Le registre satirique et ironique",
+          "Le registre fantastique",
+          "Le registre épique uniquement"
         ],
         "correctIndex": 1,
-        "explanation": "Le narrateur est l'entite fictive qui prend en charge le recit, meme s'il utilise le 'je'."
+        "explanation": "Ferdinand Oyono utilise l’ironie, la caricature et l’humour amer (satire) pour dénoncer l’hypocrisie du système colonial."
       },
       {
-        "question": "Pourquoi est-il indispensable de citer une oeuvre integrale lors d'une dissertation au BFEM ?",
+        "question": "Dans « Sous l’orage » de Seydou Badian, quel personnage âgé joue le rôle de médiateur sage entre les anciens et les jeunes ?",
         "options": [
-          "Pour faire de grandes phrases sans rapport avec le sujet",
-          "Pour prouver sa lecture et appuyer son argumentation par des faits precis",
-          "Pour atteindre le nombre de lignes demande sans reflechir",
-          "Pour impressionner le correcteur avec des mots compliques"
+          "Famagan",
+          "Le père Djigui",
+          "Meka",
+          "Modou Fall"
         ],
         "correctIndex": 1,
-        "explanation": "Les exemples tires de l'oeuvre integrale garantissent la solidite et la pertinence de la demonstration argumentative."
+        "explanation": "Le vieux père Djigui incarne la sagesse ouverte : il écoute Kany et aide le père Benfa à accepter le dialogue avec la jeune génération."
       },
       {
-        "question": "Quel personnage incarne la rupture avec la tradition en quittant son mari polygame dans 'Une si longue lettre' ?",
+        "question": "Dans « Vol de nuit » d’Antoine de Saint-Exupéry, quel est le rôle du personnage de Rivière ?",
         "options": [
-          "Ramatoulaye",
-          "Aissatou",
-          "Daba",
-          "Farmata"
+          "Un mécanicien débutant",
+          "Le directeur exigeant du réseau aérien, garant de la discipline et de la mission",
+          "Un voyageur clandestin",
+          "Un journaliste critique"
         ],
         "correctIndex": 1,
-        "explanation": "Aissatou choisit la dignite et refuse l'affront de la co-epouse en quittant Mawdo Bâ avec ses enfants."
+        "explanation": "Rivière dirige le réseau de l’Aéropostale avec une rigueur sévère mais animée par un haut idéal du devoir."
+      },
+      {
+        "question": "Comment appelle-t-on le point de vue dans lequel le narrateur sait tout des pensées passées, présentes et futures de tous les personnages ?",
+        "options": [
+          "Point de vue externe",
+          "Point de vue interne",
+          "Point de vue omniscient",
+          "Point de vue épistolaire"
+        ],
+        "correctIndex": 2,
+        "explanation": "Le point de vue omniscient (focalisation zéro) donne au narrateur un savoir total sur les personnages et les événements."
+      },
+      {
+        "question": "Dans un schéma actantiel, comment nomme-t-on les personnages ou éléments qui aident le héros dans sa quête ?",
+        "options": [
+          "Les opposants",
+          "Les adjuvants",
+          "Les narrataires",
+          "Les péripéties"
+        ],
+        "correctIndex": 1,
+        "explanation": "Les adjuvants soutiennent le sujet (héros) pour atteindre son objectif, tandis que les opposants lui font obstacle."
+      },
+      {
+        "question": "Quelle est la règle de présentation du titre d’une œuvre intégrale sur une copie manuscrite du BFEM ?",
+        "options": [
+          "On l’écrit entièrement en majuscules sans ponctuation.",
+          "On le souligne proprement à la règle.",
+          "On l’écrit entre parenthèses uniquement.",
+          "On n’a pas besoin de mentionner le nom de l’auteur."
+        ],
+        "correctIndex": 1,
+        "explanation": "À la main, le titre d’un livre (œuvre intégrale) se souligne toujours (à l’imprimé, il se met en italique), accompagné du nom de son auteur."
+      },
+      {
+        "question": "Quel métier exerce le père du narrateur dans « L’Enfant noir » de Camara Laye ?",
+        "options": [
+          "Pêcheur",
+          "Forgeron et orfèvre",
+          "Pilote d’avion",
+          "Commerçant de tissus"
+        ],
+        "correctIndex": 1,
+        "explanation": "Le père de Camara Laye est un forgeron-orfèvre respecté dont le travail de l’or est décrit comme un véritable rituel sacré."
+      },
+      {
+        "question": "Quelle erreur faut-il absolument éviter lorsqu’on utilise un exemple tiré d’une œuvre intégrale dans une rédaction au BFEM ?",
+        "options": [
+          "Citer le nom de l’auteur",
+          "Raconter toute l’histoire du roman au lieu de cibler une scène précise qui prouve l’argument",
+          "Souligner le titre du roman",
+          "Nommer les personnages concernés"
+        ],
+        "correctIndex": 1,
+        "explanation": "Un bon exemple littéraire est bref (3 à 4 lignes), précis et directement relié à l’argument du paragraphe : il ne doit jamais devenir un long résumé."
+      },
+      {
+        "question": "Dans « Une si longue lettre », que représente l’écriture de la lettre pour Ramatoulaye ?",
+        "options": [
+          "Un simple passe-temps sans importance",
+          "Une thérapie morale, un bilan lucide de sa vie et un acte de libération de la parole féminine",
+          "Une demande officielle adressée au tribunal",
+          "Un récit purement imaginaire sans lien avec sa vie"
+        ],
+        "correctIndex": 1,
+        "explanation": "L’écriture du cahier-lettre permet à Ramatoulaye de surmonter son chagrin, d’analyser la société sénégalaise avec lucidité et de transmettre un message d’espoir et de dignité."
       }
     ],
     "fiche_memo": [
-      "Situer toujours l'oeuvre par son titre, son auteur, sa date et son genre des l'introduction.",
-      "Distinguer l'auteur reel du narrateur fictif dans l'analyse litteraire.",
-      "Identifier le conflit central (tradition / modernite, condition feminine) des l'amorce de l'etude.",
-      "Utiliser des citations courtes, exactes et systematiquement expliquees dans les dissertations.",
-      "Maitriser la structure globale de l'oeuvre etudiee pour l'illustrer au BFEM.",
-      "Eviter les resumes de recit purs et privilgier l'analyse argumentative."
+      "Toujours observer le paratexte (titre, auteur, date, genre, couverture) avant d’entrer dans l’étude d’une œuvre intégrale.",
+      "Ne jamais confondre l’auteur (écrivain réel) et le narrateur (voix qui raconte le récit) ; repérer le point de vue (interne, externe ou omniscient).",
+      "Étudier un personnage selon 4 axes : identité sociale, portrait physique/moral, relations (adjuvants/opposants) et évolution du début à la fin.",
+      "Une si longue lettre (Mariama Bâ, 1979) : roman épistolaire à Dakar ; condition féminine, polygamie, amitié Ramatoulaye/Aïssatou, tradition et modernité.",
+      "Sous l’orage (Seydou Badian, 1957) : conflit de générations (Kany et Samou face au père Benfa et Famagan) ; rôle conciliateur du vieux Djigui.",
+      "L’Enfant noir (Camara Laye, 1953) : autobiographie ; hommage au père forgeron, à la mère et aux rites africains ; déchirement du départ pour l’école.",
+      "Le Vieux Nègre et la médaille (Ferdinand Oyono, 1956) : satire coloniale ; de la naïveté à la désillusion lucide de Meka. Vol de nuit (Saint-Exupéry, 1931) : courage, devoir et dépassement de soi (Fabien et Rivière).",
+      "En rédaction BFEM : toujours souligner le titre du livre à la main, nommer l’auteur, cibler une scène précise en 3-4 lignes sans résumer tout le roman."
     ],
     "lexique": [
       {
-        "terme": "Oeuvre integrale",
-        "definition": "Texte litteraire complet etudie dans son integralite et non sous forme d'extrait isole."
+        "terme": "Œuvre intégrale",
+        "definition": "Livre étudié dans sa totalité (du début à la fin) et non par simples extraits isolés."
       },
       {
-        "terme": "Roman epistolaire",
-        "definition": "Recit fictif redige sous forme de lettres echangees ou envoyees par un ou plusieurs personnages."
+        "terme": "Paratexte",
+        "definition": "Ensemble des éléments entourant le texte d’un livre (titre, couverture, préface, nom d’auteur, quatrième de couverture)."
       },
       {
-        "terme": "Conflit de valeurs",
-        "definition": "Opposition entre differentes conceptions morales, culturelles ou sociales au sein d'une intrigue."
+        "terme": "Roman épistolaire",
+        "definition": "Roman composé d’une ou de plusieurs lettres échangées par des personnages (ex. : Une si longue lettre)."
       },
       {
-        "terme": "Emancipation",
-        "definition": "Affranchissement d'une tutelle, d'une autorite ou de contraintes sociales restrictives."
+        "terme": "Autobiographie",
+        "definition": "Récit rétrospectif en prose dans lequel l’auteur raconte sa propre vie (auteur = narrateur = personnage principal)."
       },
       {
-        "terme": "Polygamie",
-        "definition": "Regime matrimonial autorisant un homme a epouser plusieurs femmes simultanement."
+        "terme": "Satire",
+        "definition": "Procédé littéraire qui utilise l’humour, la moquerie ou l’ironie pour dénoncer les défauts d’une société ou d’un système."
       },
       {
-        "terme": "Portee litteraire",
-        "definition": "Valeur esthetique, morale et sociale durable d'une oeuvre a travers les generations."
+        "terme": "Incipit",
+        "definition": "Premières lignes ou premières pages d’un roman, qui posent le cadre, les personnages et l’atmosphère du récit."
+      },
+      {
+        "terme": "Point de vue (focalisation)",
+        "definition": "Angle sous lequel le narrateur perçoit et raconte l’histoire (interne, externe ou omniscient)."
+      },
+      {
+        "terme": "Adjuvant",
+        "definition": "Personnage ou élément qui aide le héros à accomplir sa quête dans le récit."
+      },
+      {
+        "terme": "Opposant",
+        "definition": "Personnage, valeur ou obstacle qui freine ou empêche le héros d’atteindre son objectif."
+      },
+      {
+        "terme": "Fiche de lecture",
+        "definition": "Synthèse structurée d’une œuvre intégrale (carte d’identité, résumé, personnages, thèmes, citations) destinée aux révisions."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Mariama Bâ",
+        "front": "Quel est le genre et quels sont les thèmes clés d’« Une si longue lettre » ?",
+        "back": "Roman épistolaire (1979) situé à Dakar : Ramatoulaye écrit à son amie Aïssatou pendant son veuvage. Thèmes : condition féminine, polygamie, amitié fidèle, poids des traditions et éducation."
+      },
+      {
+        "tag": "Seydou Badian",
+        "front": "Quel message final transmet « Sous l’orage » face au conflit tradition / modernité ?",
+        "back": "À travers Kany, Samou, le père Benfa et la médiation du sage père Djigui, le roman prône le dialogue entre les générations plutôt que la rupture brutale."
+      },
+      {
+        "tag": "Ferdinand Oyono",
+        "front": "Quelle évolution majeure vit Meka dans « Le Vieux Nègre et la médaille » ?",
+        "back": "D’abord naïf et fier d’être « l’ami des Blancs », Meka subit l’humiliation lors de la cérémonie du 14 juillet puis la prison, ce qui provoque sa prise de conscience lucide face à l’hypocrisie coloniale."
+      },
+      {
+        "tag": "Camara Laye",
+        "front": "Qu’est-ce qui caractérise « L’Enfant noir » (1953) ?",
+        "back": "Un récit autobiographique nostalgique célébrant l’enfance en Guinée, le père forgeron, l’amour maternel et les rites traditionnels, tout en évoquant le déchirement du départ vers l’école moderne."
+      },
+      {
+        "tag": "Saint-Exupéry",
+        "front": "Quels thèmes majeurs illustre « Vol de nuit » à travers Fabien et Rivière ?",
+        "back": "Le courage face au danger (le cyclone nocturne), le sens du devoir, la discipline exigeante du chef et le dépassement de soi au service d’une mission collective."
+      },
+      {
+        "tag": "Méthode BFEM",
+        "front": "Comment bien utiliser une œuvre intégrale dans une rédaction du BFEM ?",
+        "back": "Citer l’auteur, souligner le titre, évoquer en 3-4 lignes une scène précise avec le nom des personnages (sans résumer tout le livre) et montrer clairement comment cet exemple prouve l’argument."
       }
     ],
     "metadata_future": {
       "wolof_pret": false
-    },
-    "partie": "Partie 2 : Lecture",
-    "resume_court": "Ce chapitre aborde l'etude methodologique d'une oeuvre integrale en classe de troisieme, en mettant l'accent sur le contexte, l'analyse des personnages, les conflits de valeurs et l'exploitation des references litteraires pour l'epreuve du BFEM."
+    }
   },
   {
     "id": "3eme-fr-06-resumer-discuter",
     "niveau": "3eme",
-    "serie": "Tronc commun (BFEM)",
+    "serie": "Collège — BFEM",
     "matiere": "francais",
     "numero_chapitre": 6,
     "titre_chapitre": "Résumer et discuter un texte argumentatif",
     "duree_heures": 4,
+    "partie": "Partie 3 : Expression écrite",
+    "resume_court": "Maîtriser la méthode du résumé de texte argumentatif (compréhension, reformulation fidèle, respect du nombre de mots) et apprendre à discuter une thèse avec nuance et rigueur pour l'épreuve de français du BFEM.",
     "objectifs_pedagogiques": [
-      "Repérer la thèse et les étapes logiques d’un texte argumentatif.",
-      "Résumer fidèlement sans recopier ni commenter, en respectant la limite de mots.",
-      "Discuter la thèse de l’auteur de façon nuancée à l'aide d'arguments et d'exemples."
+      "Repérer rapidement le thème, la thèse, les arguments majeurs et les connecteurs logiques d'un texte argumentatif.",
+      "Résumer un texte au quart ou au tiers de sa longueur avec fidélité, neutralité et sans recopier les phrases d'origine.",
+      "Éliminer les détails superflus (exemples anecdotiques, répétitions, énumérations longues) pour ne garder que l'essentiel.",
+      "Discuter la thèse d'un auteur de manière équilibrée en construisant une réflexion structurée et illustrée d'exemples précis.",
+      "Gérer son temps et relire sa copie de résumé-discussion selon les critères d'évaluation du BFEM."
     ],
     "prerequis": [
-      "Identifier les types de textes (narratif, descriptif, argumentatif).",
-      "Reconnaître les connecteurs logiques et leur valeur.",
-      "Maîtriser les temps et les modes de la conjugaison française."
+      "Distinguer un texte argumentatif d’un texte narratif ou descriptif.",
+      "Identifier la valeur logique des principaux connecteurs (cause, conséquence, opposition, addition).",
+      "Maîtriser la construction de phrases simples et complexes ainsi que la concordance des temps."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Dans un résumé de texte argumentatif, quel est le rôle du candidat ?",
+        "options": [
+          "Donner son avis personnel dès la première phrase",
+          "Restituer fidèlement la pensée de l'auteur de manière plus courte",
+          "Recopier les phrases les plus longues du texte initial",
+          "Ajouter de nouveaux exemples tirés de sa propre expérience"
+        ],
+        "correctIndex": 1,
+        "explanation": "Le résumé consiste à condenser fidèlement la pensée de l'auteur sans y mêler son opinion personnelle ni recopier le texte."
+      },
+      {
+        "question": "Lorsqu'un texte argumentatif contient une anecdote personnelle de quatre lignes pour illustrer une idée, que faut-il en faire dans le résumé ?",
+        "options": [
+          "La recopier mot pour mot entre guillemets",
+          "La supprimer ou la réduire à l'idée générale qu'elle illustre",
+          "La remplacer par une autre anecdote plus longue",
+          "La placer en titre du résumé"
+        ],
+        "correctIndex": 1,
+        "explanation": "Les exemples détaillés et les anecdotes servent à illustrer un argument : dans un résumé, on conserve l'argument et on élimine le détail superflu."
+      },
+      {
+        "question": "Quelle attitude doit-on adopter dans la partie « discussion » qui suit le résumé ?",
+        "options": [
+          "Répéter simplement le résumé avec d'autres mots",
+          "Critiquer violemment l'auteur sans aucun argument",
+          "Examiner la part de vérité de la thèse puis en montrer les limites de façon nuancée",
+          "Écrire une liste de mots-clés sans faire de phrases"
+        ],
+        "correctIndex": 2,
+        "explanation": "Discuter une thèse consiste à l'examiner de manière réfléchie et nuancée : reconnaître sa pertinence, puis apporter des limites ou un point de vue complémentaire."
+      }
     ],
     "sections": [
       {
-        "titre": "1. Les regles d'or du resume",
+        "titre": "1. Comprendre un texte argumentatif avant de le résumer",
         "explication_complete": [
-          "Le résumé de texte argumentatif est un exercice de synthèse rigoureux qui consiste à condenser un texte en respectant un volume imposé (généralement le quart ou le tiers du texte initial). L'objectif fondamental est de restituer la pensée de l'auteur sans trahir son propos initial.",
-          "La première règle absolue est l'objectivité et la fidélité. Le rédacteur du résumé endosse la voix de l'auteur : il ne doit en aucun cas manifester son accord ou son désaccord, ni introduire des jugements de valeur ou des connaissances personnelles. Les pronoms personnels de la première personne (je, nous) doivent être strictement proscrits au profit de la troisième personne ou de formulations impersonnelles.",
-          "La deuxième règle concerne la technique de la reformulation. Le résumé n'est pas une simple juxtaposition de citations prélevées çà et là dans le texte d'origine. Il exige un travail de réécriture en propres termes, ce qui prouve la bonne compréhension du message. Cependant, les termes clés et les notions fondamentales de l'argumentation peuvent être conservés s'ils ne peuvent être remplacés sans perte de sens."
-        ],
-        "encadres": [
-          {
-            "type": "REGLE",
-            "titre": "Les impératifs du résumé",
-            "contenu": "Fidélité absolue à la pensée de l'auteur, absence totale de commentaire personnel, respect strict de la longueur demandée et interdiction formelle du plagiat par collage de phrases."
-          },
-          {
-            "type": "ATTENTION",
-            "titre": "Le piège de la paraphrase excessive",
-            "contenu": "Résumer ne consiste pas à changer chaque mot par un synonyme en conservant la même structure syntaxique. Il s'agit d'extraire l'ossature logique et de la réexprimer de manière condensée et fluide."
-          }
-        ],
-        "formules": [
-          "Longueur du résumé = Longueur du texte initial / 4 (ou / 3) à plus ou moins 10% près."
-        ]
-      },
-      {
-        "titre": "2. Methode pas a pas",
-        "explication_complete": [
-          "La réussite d'un résumé repose sur une méthode rigoureuse en plusieurs étapes successives. Sauter une étape conduit inévitablement à un contresens ou à un hors-sujet.",
-          "Première étape : La lecture analytique et le repérage de la structure. Il faut lire le texte plusieurs fois en identifiant la thèse défendue par l'auteur, les arguments qu'il avance pour l'étayer, ainsi que les exemples et les illustrations. Il est conseillé de souligner les connecteurs logiques qui marquent les articulations du texte (cependant, par conséquent, en effet).",
-          "Deuxième étape : La rédaction du plan logique et l'élimination du superflu. Dans cette phase, le candidat écarte les exemples trop détaillés, les citations superflues, les redondances et les figures de style purement ornementales. Seule l'ossature argumentative est conservée.",
-          "Troisième étape : La rédaction proprement dite et le comptage des mots. Le résumé doit être un texte unique, cohérent, sans tirets ni énumérations, relié par des connecteurs logiques adaptés. Le respect du volume exigé est sanctionné par les examinateurs."
+          "Avant d'écrire la moindre ligne de résumé, la première étape indispensable est une lecture active et méthodique du texte support. Beaucoup d'élèves de 3ème commettent l'erreur de commencer à résumer phrase par phrase dès la première lecture : ils risquent alors de perdre le fil conducteur et de donner trop d'importance à un détail secondaire. Une bonne compréhension globale exige au moins deux lectures attentives, crayon en main.",
+          "Lors de la première lecture, on cherche à identifier le thème (de quoi parle le texte ?) et la thèse défendue par l'auteur (quelle position adopte-t-il sur ce thème ?). Par exemple, dans un article consacré à la propreté urbaine à Dakar ou à Saint-Louis, le thème est l'environnement urbain, tandis que la thèse peut être que « la propreté des villes dépend avant tout du civisme quotidien des habitants ». Repérer le titre, le nom de l'auteur et la source aide souvent à cerner l'enjeu du texte.",
+          "La seconde lecture sert à dégager le squelette logique du texte. On entoure les connecteurs logiques (d'abord, en effet, cependant, par conséquent, enfin) qui indiquent les articulations de la pensée. On souligne ensuite les idées essentielles (les arguments principaux) et l'on met entre parenthèses tout ce qui relève de l'illustration : anecdotes personnelles, chiffres secondaires, longues énumérations ou comparaisons purement décoratives.",
+          "À la fin de ce travail préparatoire au brouillon, il devient facile de découper le texte en deux, trois ou quatre unités de sens correspondant aux grandes étapes du raisonnement. Si vous êtes capable de formuler en une seule phrase l'idée maîtresse de chaque paragraphe sans regarder le texte, c'est que vous avez véritablement compris la démarche de l'auteur et que vous êtes prêt à rédiger le résumé."
         ],
         "encadres": [
           {
             "type": "METHODE",
-            "titre": "Les 4 étapes du résumé parfait",
-            "contenu": "1. Lecture active et repérage de la thèse. 2. Établissement du plan des arguments majeurs. 3. Rédaction du brouillon en reformulant. 4. Comptage des mots et vérification de la fidélité."
+            "titre": "Le code de surlignage au brouillon",
+            "contenu": "Pendant votre deuxième lecture, utilisez un code simple : soulignez la thèse d'un double trait, les arguments principaux d'un trait simple, entourez les connecteurs logiques et mettez entre crochets [ ] les exemples détaillés à écarter lors de la rédaction du résumé."
           },
           {
             "type": "EXEMPLE_RESOLU",
-            "titre": "Traitement d'un argument illustré",
-            "contenu": "Texte initial : « La lecture est indispensable car elle élargit l'esprit, comme le prouve le cas de Fatou qui a réussi son concours après avoir lu de nombreux romans sénégalais. » Reformulation dans le résumé : « La lecture développe l'esprit critique. » (L'exemple personnel sur Fatou est éliminé et l'argument est synthétisé)."
+            "titre": "Distinction entre idée essentielle et détail superflu",
+            "contenu": "Texte initial : « La lecture régulière enrichit le vocabulaire des collégiens. Ainsi, mon voisin Abdou, élève en 3ème au CEM de Rufisque, lit deux romans par mois et obtient toujours 16 sur 20 en rédaction. »\nAnalyse : L'idée essentielle est que la lecture régulière enrichit le vocabulaire et améliore l'expression écrite. L'anecdote d'Abdou à Rufisque est un exemple particulier à supprimer dans le résumé."
           }
         ],
-        "formules": [
-          "Décompte final = Nombre exact de mots du résumé consigné à la fin de la copie."
-        ]
+        "formules": []
       },
       {
-        "titre": "3. Discuter une these",
+        "titre": "2. Les règles d'or et la méthode pas à pas du résumé",
         "explication_complete": [
-          "La discussion critique est la seconde partie de l'épreuve d'expression écrite liée au texte argumentatif. Contrairement au résumé qui exige la neutralité absolue, la discussion invite le candidat à prendre position, à analyser la pertinence de la thèse de l'auteur et à proposer un point de vue personnel argumenté.",
-          "La discussion s'articule traditionnellement autour du plan dialectique ou analytique, bien que d'autres approches soient possibles. Elle comprend trois mouvements essentiels : l'explication et la validation partielle (thèse), la nuance ou l'opposition (antithèse), et le dépassement ou la synthèse personnelle.",
-          "Dans la première phase (thèse), le candidat montre qu'il a compris la position de l'auteur et en reconnaît la pertinence ou la part de vérité en s'appuyant sur des arguments valables. Dans la deuxième phase (antithèse), il apporte des limites, des contre-exemples ou un point de vue divergent qui nuancent la position initiale. Enfin, la synthèse permet de proposer une ouverture ou un équilibre supérieur."
+          "Le résumé de texte obéit à quatre règles strictes que les correcteurs du BFEM vérifient systématiquement. La première est la fidélité absolue : vous devez restituer exactement la pensée de l'auteur, en suivant l'ordre de ses idées, sans rien inventer et sans rien déformer. Même si vous n'êtes pas d'accord avec l'auteur, votre résumé ne doit laisser transparaître aucune critique ni aucun jugement personnel.",
+          "La deuxième règle est la neutralité énonciative. Vous devez écrire comme si vous étiez l'auteur lui-même en train de dire l'essentiel plus brièvement, mais sans introduire de formules extérieures telles que « Dans ce texte, l'auteur dit que... » ou « L'écrivain nous explique que... ». Si le texte initial emploie la troisième personne ou une tournure impersonnelle, gardez cette même objectivité. Ne dites jamais « je pense que » dans un résumé.",
+          "La troisième règle est la reformulation personnelle. Résumer ne consiste pas à faire du copier-coller en supprimant une phrase sur deux (ce que l'on appelle le montage ou le patchwork). Vous devez réexprimer les idées avec votre propre vocabulaire et vos propres tournures de phrases, tout en gardant les mots-clés indispensables du thème (comme « éducation », « environnement », « numérique ») lorsqu'ils n'ont pas d'équivalent exact.",
+          "La quatrième règle est le respect impératif du nombre de mots imposé. En classe de 3ème, la consigne demande généralement de réduire le texte au quart ou au tiers de sa longueur, avec une marge de tolérance de plus ou moins 10 %. Par exemple, pour un résumé demandé en 80 mots, la copie doit compter entre 72 et 88 mots. Chaque unité séparée par un espace ou une apostrophe compte généralement pour un mot (par exemple, « l'école » compte pour deux mots, « aujourd'hui » pour un seul mot). Il faut toujours indiquer le total exact de mots à la fin du résumé."
         ],
         "encadres": [
           {
             "type": "REGLE",
-            "titre": "L'exigence de l'argumentation nuancée",
-            "contenu": "Une discussion de qualité ne consiste jamais à dire simplement « je suis d'accord » ou « je ne suis pas d'accord ». Chaque prise de position doit être justifiée par des arguments précis et illustrée par des exemples tirés de la vie quotidienne, de l'actualité ou de la culture générale."
+            "titre": "Les 4 commandements du résumé au BFEM",
+            "contenu": "1. Suivre l'ordre des idées du texte initial sans ajouter d'avis personnel.\n2. Reformuler avec ses propres mots sans recopier de phrases entières.\n3. Proscrire les formules de commentaire (« L'auteur montre que... », « Selon moi... »).\n4. Respecter strictement la limite de mots (avec la tolérance de plus ou moins 10 %) et inscrire le décompte final."
           },
           {
             "type": "ATTENTION",
-            "titre": "Le piège de la contradiction stérile",
-            "contenu": "Évitez la caricature de la pensée de l'auteur. Discuter ne signifie pas injurier ou rejeter en bloc, mais examiner les limites d'un raisonnement avec objectivité et rigueur intellectuelle."
+            "titre": "Attention au piège de la paraphrase",
+            "contenu": "Remplacer simplement chaque mot par un synonyme en gardant la même longueur de phrase n'est pas résumer, c'est paraphraser. Pour condenser réellement, remplacez une énumération par un terme générique (par exemple « les bus, les cars rapides et les taxis » devient « les transports en commun ») et transformez les phrases longues en formules courtes et précises."
           }
         ],
-        "formules": [
-          "Structure de la discussion : Thèse admise + Antithèse nuancée + Synthèse ou ouverture."
-        ]
+        "formules": []
+      },
+      {
+        "titre": "3. Passer du résumé à la discussion critique",
+        "explication_complete": [
+          "Contrairement au résumé où vous devez rester totalement neutre, la discussion vous invite à prendre la parole pour examiner de manière personnelle et argumentée la thèse de l'auteur (ou une affirmation précise tirée du texte). Au collège, il ne s'agit pas de mener un débat philosophique abstrait, mais de réfléchir avec bon sens à des questions concrètes qui touchent la jeunesse et la société sénégalaise : l'école, la lecture, les réseaux sociaux, les langues, le civisme ou la tradition.",
+          "Pour discuter efficacement une thèse, évitez les prises de position brutales du type « l'auteur a totalement tort » ou « je suis 100 % d'accord ». Une réflexion mûre et convaincante est toujours nuancée. Elle s'organise le plus souvent en deux grands mouvements équilibrés, suivis d'un bilan personnel : d'abord, on montre en quoi l'auteur a raison (la part de vérité de sa thèse) ; ensuite, on montre les limites de son propos ou un autre aspect du problème (la nuance ou l'antithèse).",
+          "Chaque partie de la discussion doit reposer sur deux arguments solides, clairement expliqués et illustrés par des exemples concrets et vérifiables. Vous pouvez puiser vos exemples dans la vie quotidienne au Sénégal (la vie au collège, les quartiers, les campagnes de reboisement, les associations sportives et culturelles), dans l'actualité ou dans les œuvres étudiées en classe de 4ème et 3ème (contes d'Amadou Koumba, romans de Mariama Bâ, Ousmane Sembène ou Camara Laye).",
+          "Enfin, veillez à bien relier vos deux parties par une phrase de transition qui clôt le premier point de vue et annonce la nuance. Cette articulation logique prouve au correcteur que vous maîtrisez votre raisonnement et que vous ne vous contredisez pas : vous approfondissez simplement la question sous deux angles complémentaires."
+        ],
+        "encadres": [
+          {
+            "type": "METHODE",
+            "titre": "Le plan type de la discussion en 3ème",
+            "contenu": "1. Introduction courte (3 à 4 lignes) : situer le thème, rappeler la thèse à discuter, poser la question et annoncer les deux étapes.\n2. Partie 1 (Part de vérité) : 2 arguments + explications + exemples qui montrent pourquoi la thèse est fondée.\n3. Transition + Partie 2 (Limites / Nuance) : 2 arguments + explications + exemples qui montrent les limites de cette position.\n4. Conclusion courte : bilan équilibré et ouverture simple."
+          },
+          {
+            "type": "EXEMPLE_RESOLU",
+            "titre": "Formuler une transition nuancée",
+            "contenu": "Sujet : « Les téléphones portables nuisent aux études des collégiens. »\nTransition entre la Partie 1 (les dangers) et la Partie 2 (les atouts) : « S'il est indéniable qu'un usage excessif du téléphone portable distrait de nombreux élèves et nuit à leur sommeil, il serait toutefois injuste d'ignorer que cet outil, bien encadré, peut aussi devenir un précieux allié pour les révisions. »"
+          }
+        ],
+        "formules": []
+      },
+      {
+        "titre": "4. Rédiger et relire une copie complète au BFEM",
+        "explication_complete": [
+          "Le jour de l'examen ou lors d'un devoir surveillé de deux heures, une bonne gestion du temps fait souvent la différence entre une copie moyenne et une excellente note. Consacrez environ 25 minutes à la lecture analytique et au plan du résumé, 25 minutes à sa rédaction au brouillon, au comptage des mots et à la mise au propre. Gardez ensuite une heure complète pour la discussion (15 minutes de recherche d'idées et de plan au brouillon, 35 minutes de rédaction soignée et 10 minutes de relecture finale).",
+          "La présentation matérielle de la copie joue un rôle majeur dans l'impression laissée au correcteur. Le résumé doit former un texte continu, fluide et cohérent, sans tirets, sans puces et sans sous-titres. Sautez une ligne bien visible entre le résumé (suivi de la mention « Nombre de mots : ... ») et la discussion. Dans la discussion, aérez votre devoir : un alinéa en début de chaque paragraphe et une ligne sautée entre l'introduction, les grandes parties du développement et la conclusion.",
+          "Lors de la relecture des dix dernières minutes, procédez de manière méthodique au lieu de tout relire machinalement. Vérifiez d'abord le sens et la ponctuation (phrases trop longues à couper, virgules bien placées). Vérifiez ensuite les accords grammaticaux les plus sanctionnés au BFEM : accord sujet-verbe, accord dans le groupe nominal, accord du participe passé, distinction entre « a/à », « et/est », « ce/se », « ces/ses » et « ou/où ».",
+          "Assurez-vous enfin que votre résumé ne dépasse pas la marge de mots autorisée et que votre discussion répond bien à la question exacte posée par le sujet. Une copie propre, structurée, sans ratures excessives et écrite dans un français clair et correct obtient toujours une très bonne appréciation."
+        ],
+        "encadres": [
+          {
+            "type": "REGLE",
+            "titre": "Comment compter correctement les mots ?",
+            "contenu": "Un mot est une unité typographique séparée par un espace. Les mots élidés avec apostrophe (l'élève, d'un, qu'il) comptent pour deux mots ; les mots composés avec trait d'union comptent généralement selon les unités qui les composent (c'est-à-dire = 4 mots ; aujourd'hui = 1 mot). Les nombres écrits en chiffres (2025) comptent pour un mot."
+          },
+          {
+            "type": "ATTENTION",
+            "titre": "Ne jamais sacrifier la relecture",
+            "contenu": "Mieux vaut une discussion légèrement plus courte mais claire, bien ponctuée et sans fautes d'orthographe grossières, qu'une copie de trois pages bâclée dans les cinq dernières minutes. Réservez toujours 10 minutes finales exclusivement à la relecture."
+          }
+        ],
+        "formules": []
       }
     ],
     "exercices": [
       {
         "numero": 1,
         "type": "Application",
-        "titre": "Repérage de la thèse et des connecteurs",
-        "enonce": "Soit un extrait de texte argumentatif traitant de l'importance du civisme dans les transports en commun à Dakar : « Le respect des règles dans les bus urbains est une nécessité absolue. En effet, la civilité garantit la sécurité de tous les passagers. De surcroît, elle favorise la cohésion sociale. Par conséquent, chaque citoyen doit faire preuve de discipline. » Identifiez la thèse de l'auteur et relevez les connecteurs logiques en précisant leur rôle.",
+        "titre": "Repérer thèse, arguments et connecteurs logiques",
+        "enonce": "Lisez attentivement cet extrait sur le civisme dans les transports en commun à Dakar : « Le respect des règles de courtoisie dans les bus urbains est une nécessité absolue pour mieux vivre ensemble. En effet, céder sa place aux personnes âgées et aux femmes enceintes témoigne de notre attachement aux valeurs de solidarité. De plus, éviter de jeter des sachets par la fenêtre protège la propreté des rues de la capitale. Par conséquent, chaque usager doit faire preuve de discipline au quotidien. »\n1. Identifiez le thème et la thèse défendue par l'auteur.\n2. Relevez les deux arguments avancés.\n3. Citez les trois connecteurs logiques et précisez le rôle de chacun.",
         "corrige_etapes": [
-          "Étape 1 : Lecture attentive du texte pour isoler l'idée principale défendue.",
-          "Étape 2 : Identification de la thèse : « Le respect des règles dans les bus urbains est une nécessité absolue » (ou « chaque citoyen doit faire preuve de discipline »).",
-          "Étape 3 : Repérage des connecteurs logiques : 'En effet' (introduit l'argument de la sécurité), 'De surcroît' (introduit l'argument de la cohésion sociale), 'Par conséquent' (introduit la conclusion logique)."
+          "1. Thème : Le comportement des usagers dans les transports en commun à Dakar. Thèse : Le respect des règles de courtoisie dans les bus urbains est indispensable au vivre-ensemble.",
+          "2. Les deux arguments : (a) la courtoisie (céder sa place) entretient les valeurs de solidarité ; (b) le respect de la propreté (ne pas jeter de déchets) préserve l'environnement urbain.",
+          "3. Les trois connecteurs logiques : « En effet » (introduit la première justification / cause), « De plus » (ajoute un second argument), « Par conséquent » (introduit la conséquence et la conclusion logique)."
         ],
         "necessite_schema": false
       },
       {
         "numero": 2,
         "type": "Application",
-        "titre": "Élimination des détails superflus",
-        "enonce": "Parmi les propositions suivantes extraites d'un passage sur l'exode rural, indiquez celles qui relèvent du superflu et doivent être éliminées dans le résumé : a) L'exode rural vide les campagnes. b) Mon oncle Moussa a quitté son village de Casamance en 2015 avec une valise en cuir pour s'installer à Pikine. c) Ce phénomène provoque la désertification agricole et la surpopulation urbaine.",
+        "titre": "Éliminer le superflu et condenser une phrase",
+        "enonce": "Condensez chacun des passages suivants en une seule phrase courte et fidèle (sans recopier les anecdotes) :\nA) « L'exode rural fragilise nos campagnes. Par exemple, mon cousin Ibrahima a quitté son village près de Kolda en octobre dernier avec un grand sac bleu pour chercher un emploi de vendeur à Pikine. Ainsi, les champs manquent de bras valides pendant l'hivernage. »\nB) « Dans les bibliothèques scolaires, on trouve des romans, des recueils de contes, des dictionnaires, des encyclopédies et des manuels de sciences qui aident les élèves à progresser. »",
         "corrige_etapes": [
-          "Étape 1 : Analyser la nature des informations de chaque proposition.",
-          "Étape 2 : Identifier la phrase b comme un exemple personnel et anecdotique trop précis.",
-          "Étape 3 : Conclure que la proposition b doit être supprimée dans le résumé, tandis que les propositions a et c, qui constituent l'argumentation générale, doivent être conservées et reformulées."
+          "Passage A : On supprime l'anecdote personnelle sur le cousin Ibrahima et on garde l'idée essentielle. Reformulation possible (13 mots) : « L'exode rural vide les villages de leur main-d'œuvre et affaiblit l'agriculture. »",
+          "Passage B : On remplace l'énumération des types de livres par un terme générique (« ouvrages variés »). Reformulation possible (11 mots) : « Les bibliothèques scolaires offrent des ouvrages variés favorisant la réussite scolaire. »",
+          "Vérification : Aucune opinion personnelle ajoutée, sens fidèle, réduction nette du nombre de mots."
         ],
         "necessite_schema": false
       },
       {
         "numero": 3,
         "type": "Approfondissement",
-        "titre": "Exercice complet de résumé",
-        "enonce": "Résumez un texte argumentatif de 300 mots portant sur l'impact des technologies modernes sur la jeunesse sénégalaise en respectant le quart du texte (environ 75 mots). Votre résumé devra être neutre et rédigé sans aucune citation textuelle longue.",
+        "titre": "Résumer au quart un texte complet sur les écrans",
+        "enonce": "Résumez au quart de sa longueur (environ 45 mots, marge tolérée de 40 à 50 mots) le texte suivant de 180 mots :\n« Depuis quelques années, le smartphone occupe une place immense dans la vie des adolescents sénégalais. À la sortie des collèges de Thiès, de Dakar ou de Ziguinchor, il est fréquent de voir des groupes d'élèves les yeux rivés sur leur écran, échangeant des messages vocaux ou regardant de courtes vidéos amusantes. Certes, cet outil moderne présente des avantages indéniables : il facilite la communication rapide avec la famille, permet de consulter un dictionnaire en ligne et donne accès à des exercices corrigés pour préparer le BFEM. Cependant, un usage excessif et sans contrôle comporte de réels dangers. De nombreux collégiens veillent tard la nuit sur les réseaux sociaux, ce qui entraîne une grande fatigue en classe et une baisse sensible de la concentration. Par ailleurs, le temps consacré aux vidéos distrayantes réduit le goût pour la lecture de livres complets. Il devient donc urgent que les parents et les enseignants accompagnent les jeunes afin qu'ils apprennent à utiliser le numérique avec mesure et intelligence. »",
         "corrige_etapes": [
-          "Étape 1 : Lecture et découpage du texte en trois parties logiques (constat de l'utilisation massive des réseaux sociaux, effets positifs sur la communication, risques de dépendance et de perte de repères culturels).",
-          "Étape 2 : Rédaction de la synthèse au brouillon en un seul paragraphe en utilisant des connecteurs de liaison (D'une part, en outre, toutefois).",
-          "Étape 3 : Comptage rigoureux des mots pour s'assurer de la conformité avec la consigne des 75 mots (+ ou - 10%)."
+          "Étape 1 — Découpage des idées essentielles : (1) Omniprésence du smartphone chez les collégiens. (2) Atouts pour la communication et les révisions. (3) Dangers d'un usage excessif : fatigue, baisse d'attention et recul de la lecture. (4) Nécessité d'un encadrement adulte.",
+          "Étape 2 — Éléments supprimés : les villes citées (Thiès, Dakar, Ziguinchor), les détails sur les messages vocaux et les courtes vidéos amusantes.",
+          "Étape 3 — Résumé modèle (46 mots) : « Très présent chez les adolescents, le smartphone facilite certes la communication et l'apprentissage scolaire. Toutefois, son utilisation excessive provoque fatigue, manque de concentration et désintérêt pour la lecture. Les parents et les professeurs doivent donc guider les jeunes vers un usage raisonnable et utile du numérique. »",
+          "Étape 4 — Contrôle final : 46 mots (dans la marge 40-50 mots), fidèle à l'ordre du texte, sans « l'auteur dit que » ni jugement personnel."
         ],
         "necessite_schema": false
       },
       {
         "numero": 4,
-        "type": "Sujet_Examen",
-        "titre": "Sujet type BFEM : Résumé et Discussion",
-        "enonce": "Dans le cadre d'un sujet d'examen du BFEM, un auteur soutient que l'enseignement des langues nationales (wolof, pulaar, seereer, etc.) est le seul véritable garant d'un développement endogène au Sénégal. 1. Résumez ce texte de 400 mots au quart de sa longueur (100 mots). 2. Discutez cette affirmation en montrant d'une part l'importance de ces langues pour l'ancrage culturel, et d'autre part la nécessité d'ouvrir l'économie sénégalaise aux langues internationales.",
+        "type": "Approfondissement",
+        "titre": "Bâtir un plan détaillé de discussion sur le civisme écologique",
+        "enonce": "Un article de presse affirme : « Pour rendre nos villes plus propres, les sanctions financières contre les pollueurs sont la seule solution efficace. »\nConstruisez le plan détaillé d'une discussion nuancée (introduction, deux parties avec deux arguments et deux exemples chacune, et conclusion) adaptée au niveau 3ème BFEM.",
         "corrige_etapes": [
-          "Étape 1 : Pour le résumé, extraire la thèse (rôle primordial des langues nationales), les arguments (transmission des valeurs, accessibilité du savoir) et rédiger en 100 mots maximum sans avis personnel.",
-          "Étape 2 : Pour la discussion, structurer la réflexion en deux parties : reconnaître l'apport des langues nationales dans l'éducation de base et l'affirmation de l'identité culturelle (thèse).",
-          "Étape 3 : Nuancer en soulignant que les langues internationales (comme le français ou l'anglais) demeurent indispensables pour les échanges scientifiques, technologiques et le commerce mondial (antithèse/synthèse)."
+          "Introduction : Partir du constat de l'accumulation des déchets plastiques dans de nombreux quartiers urbains ; rappeler la thèse de l'article ; poser la problématique : « Les amendes suffisent-elles à rendre nos villes propres, ou faut-il aussi miser sur l'éducation et les infrastructures ? » ; annoncer le plan en deux temps.",
+          "Partie I — Pourquoi les sanctions financières peuvent être utiles : Argument 1 : Elles ont un effet dissuasif immédiat face aux comportements inciviques (exemple : les amendes contre les dépôts sauvages d'ordures sur la voie publique). Argument 2 : Elles rappellent que la loi protège le bien commun et finance le nettoyage (exemple : fonds réinvestis dans l'entretien des rues et des marchés).",
+          "Transition : Si la sanction dissuade les récidivistes, elle ne suffit pourtant pas à changer durablement les mentalités à elle seule.",
+          "Partie II — Pourquoi l'éducation et les moyens matériels sont indispensables : Argument 1 : L'éducation civique dès le collège ancre des réflexes durables (exemple : les journées « Set Setal » et les clubs environnement dans les CEM). Argument 2 : On ne peut sanctionner efficacement sans fournir des poubelles et un ramassage régulier (exemple : multiplication des bacs à ordures dans les quartiers et les écoles).",
+          "Conclusion : Bilan combinant fermeté de la loi, sensibilisation citoyenne et équipements adaptés ; ouverture sur la responsabilité collective de la jeunesse pour l'avenir du pays."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 5,
+        "type": "Sujet_Examen",
+        "titre": "Sujet type BFEM : Résumé et Discussion (Langues nationales et langues internationales)",
+        "enonce": "Texte support (160 mots) : « L'introduction des langues nationales telles que le wolof, le pulaar, le seereer, le joola ou le mandinka dans les premières années d'école représente une chance majeure pour l'éducation au Sénégal. En effet, un enfant comprend beaucoup plus vite les notions de calcul, de lecture et de sciences lorsqu'on les lui explique dans la langue qu'il parle chaque jour en famille. De plus, valoriser nos langues maternelles renforce la fierté culturelle et permet de transmettre les contes, les proverbes et la sagesse des anciens aux nouvelles générations. Néanmoins, l'école ne doit pas refermer l'élève sur son seul milieu local. Dans un monde où les échanges scientifiques, commerciaux et universitaires se font à l'échelle planétaire, la maîtrise du français et de l'anglais demeure un atout indispensable. L'avenir de l'école sénégalaise réside donc dans un bilinguisme harmonieux qui unit enracinement culturel et ouverture sur le monde. »\nConsignes :\n1. Résumez ce texte au quart de sa longueur (environ 40 mots, marge 36 à 44 mots).\n2. Discussion : Partagez-vous l'idée qu'un enseignement alliant langues nationales et langues internationales est la meilleure voie pour la réussite des élèves sénégalais ? Rédigez une réponse complète et structurée.",
+        "corrige_etapes": [
+          "1. Résumé modèle (41 mots) : « Enseigner en langues nationales dès le plus jeune âge facilite les apprentissages scolaires et préserve l'identité culturelle. Toutefois, maîtriser des langues internationales comme le français et l'anglais reste essentiel pour les échanges mondiaux. Un bilinguisme équilibré constitue donc l'avenir de l'école sénégalaise. » (41 mots).",
+          "2. Discussion — Introduction rédigée : Au Sénégal, pays riche de sa diversité linguistique, la question des langues d'enseignement suscite de nombreux débats. Comme le souligne le texte, l'alliance entre langues nationales et langues internationales apparaît comme une voie prometteuse pour l'école. Dans quelle mesure ce bilinguisme favorise-t-il à la fois la réussite scolaire et l'ouverture sur le monde ? Nous verrons d'abord l'apport essentiel des langues nationales dans la compréhension et l'identité, puis la nécessité des langues internationales pour l'avenir des jeunes.",
+          "2. Discussion — Partie I rédigée : D'une part, l'utilisation des langues nationales à l'école constitue un formidable levier pédagogique et culturel. En effet, lorsque le jeune élève découvre la lecture ou les mathématiques dans la langue parlée à la maison, il comprend plus rapidement les consignes et participe sans crainte en classe. Des expériences de classes bilingues menées dans plusieurs régions du Sénégal ont montré que les élèves y progressent plus vite et abandonnent moins l'école. De plus, enseigner nos langues permet de sauvegarder un patrimoine oral précieux fait de contes, de chants et de valeurs de solidarité. Ainsi, l'élève grandit en étant fier de ses racines.",
+          "2. Discussion — Transition et Partie II rédigées : Cependant, se limiter aux seules langues nationales risquerait d'isoler la jeunesse face aux exigences du monde contemporain. D'autre part, la maîtrise de langues internationales comme le français et l'anglais demeure indispensable pour poursuivre des études supérieures et accéder à de nombreux métiers. En effet, l'essentiel des manuels scientifiques, des ressources numériques et des échanges économiques internationaux utilise ces langues. Par exemple, un jeune Sénégalais qui souhaite devenir médecin, ingénieur ou entrepreneur a besoin de communiquer aisément avec des partenaires étrangers et de consulter des documents techniques rédigés en français ou en anglais. Ces langues sont donc de véritables passeports vers la connaissance universelle.",
+          "2. Discussion — Conclusion rédigée : En définitive, loin de s'opposer, les langues nationales et les langues internationales se complètent harmonieusement. Les premières assurent un apprentissage solide et un fort enracinement culturel, tandis que les secondes ouvrent les portes de la science et du monde. Comme l'exprimait déjà le poète Léopold Sédar Senghor, l'idéal consiste à s'enraciner dans ses propres valeurs tout en s'ouvrant aux apports extérieurs."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Sujet type BFEM : Discussion complète sur le téléphone portable au collège",
+        "enonce": "Sujet : À la suite d'un texte traitant des nouvelles technologies à l'école, on vous demande de discuter l'opinion suivante : « Le téléphone portable n'a rien à faire entre les mains d'un collégien, car il l'empêche de travailler sérieusement. »\nRédigez une discussion complète (introduction, deux parties argumentées avec exemples, transition et conclusion) en une trentaine de lignes.",
+        "corrige_etapes": [
+          "Introduction modèle : Aujourd'hui, le téléphone portable est devenu un objet familier dans presque tous les foyers sénégalais, y compris chez les adolescents. Face aux distractions qu'il provoque, certains parents et éducateurs estiment qu'il devrait être totalement interdit aux collégiens parce qu'il nuirait à leur travail scolaire. Cette position sévère est-elle entièrement justifiée ? Nous montrerons d'abord pourquoi le téléphone peut effectivement nuire aux études, avant d'expliquer comment un usage encadré peut au contraire aider l'élève à réussir.",
+          "Développement — Partie I (Part de vérité) : Il est vrai que le téléphone portable représente souvent un obstacle sérieux à la concentration des collégiens. D'abord, les notifications incessantes des réseaux sociaux et des messageries interrompent sans cesse le temps consacré aux devoirs. Un élève de 3ème qui garde son téléphone allumé sur sa table pendant qu'il révise un exercice de mathématiques finit souvent par passer deux heures sur des vidéos au lieu d'achever son travail. Ensuite, l'utilisation tardive de l'écran le soir réduit le temps de sommeil indispensable à la mémorisation. De nombreux professeurs constatent en classe des élèves fatigués, inattentifs et moins performants lors des évaluations.",
+          "Transition et Partie II (Nuance) : Toutefois, condamner définitivement le téléphone portable serait oublier les services éducatifs qu'il peut rendre lorsqu'il est utilisé avec discipline. En effet, le smartphone offre un accès rapide à des ressources pédagogiques précieuses, surtout lorsque la bibliothèque du quartier est éloignée. Grâce à des applications éducatives ou à des fiches de révision hors ligne, un collégien peut revoir une leçon de grammaire, s'entraîner à des quiz ou écouter un cours audio pendant un trajet. De plus, les groupes de travail encadrés permettent aux camarades de classe de s'entraider pour préparer le BFEM et de partager des exercices corrigés.",
+          "Conclusion modèle : En somme, le téléphone portable n'est ni un ennemi absolu ni un outil miracle : tout dépend de l'usage que l'on en fait. S'il doit rester éteint en classe et rangé pendant les heures de sommeil, il peut devenir un allié précieux pour apprendre dès lors que les parents fixent des règles claires et que le collégien fait preuve de responsabilité. L'essentiel n'est donc pas d'interdire la technologie, mais d'apprendre aux jeunes à la maîtriser."
         ],
         "necessite_schema": false
       }
     ],
     "quiz": [
       {
-        "question": "Quel est le principe fondamental du résumé de texte argumentatif ?",
+        "question": "Quelle est la règle la plus importante lors de la rédaction d'un résumé ?",
         "options": [
-          "Donner son avis personnel sur le sujet",
-          "Recopier les phrases les plus importantes du texte",
-          "Restituer fidèlement la pensée de l'auteur sans commentaire",
-          "Allonger le texte initial avec des exemples personnels"
+          "Donner son opinion personnelle sur les idées du texte",
+          "Restituer fidèlement la pensée de l'auteur sans jugement personnel",
+          "Recopier les phrases les plus longues du texte initial",
+          "Inventer de nouveaux exemples pour enrichir le texte"
+        ],
+        "correctIndex": 1,
+        "explanation": "Le résumé exige une fidélité et une neutralité totales : il condense la pensée de l'auteur sans ajout ni commentaire."
+      },
+      {
+        "question": "Quelle formule est à éviter absolument dans un résumé de texte ?",
+        "options": [
+          "« En effet, la lecture développe l'imagination. »",
+          "« Toutefois, l'excès d'écrans fatigue les élèves. »",
+          "« Dans ce texte, l'auteur nous explique que la lecture est bien. »",
+          "« Par conséquent, un encadrement s'impose. »"
         ],
         "correctIndex": 2,
-        "explanation": "Le résumé exige une objectivité totale et l'interdiction de tout jugement ou commentaire personnel."
+        "explanation": "Il ne faut pas prendre de recul extérieur en écrivant « l'auteur explique que... » ; on résume directement les idées comme si l'on condensait le discours."
       },
       {
-        "question": "Quelle est la longueur généralement exigée pour un résumé au BFEM ?",
+        "question": "Si un texte compte 200 mots et qu'on demande de le résumer au quart (tolérance ±10 %), combien de mots votre résumé doit-il compter ?",
         "options": [
-          "La moitié ou le tiers du texte initial",
-          "Le quart ou le tiers du texte initial",
-          "Le double du texte initial",
-          "Exactement 500 mots"
+          "Entre 90 et 110 mots",
+          "Entre 45 et 55 mots",
+          "Entre 20 et 30 mots",
+          "Exactement 100 mots"
         ],
         "correctIndex": 1,
-        "explanation": "Les consignes officielles demandent le plus souvent le quart ou le tiers du texte initial, avec une marge de tolérance."
+        "explanation": "Le quart de 200 mots est 50 mots. Avec une tolérance de ±10 % (±5 mots), la fourchette autorisée est de 45 à 55 mots."
       },
       {
-        "question": "Peut-on utiliser la première personne (je, nous) dans un résumé ?",
+        "question": "Comment traiter une longue énumération comme « les mangues, les oranges, les bananes et les goyaves » dans un résumé ?",
         "options": [
-          "Oui, pour montrer qu'on a compris",
-          "Non, le résumé doit être rédigé à la troisième personne ou de manière impersonnelle",
-          "Oui, si l'auteur du texte l'utilise",
-          "Seulement dans l'introduction du résumé"
+          "La recopier intégralement",
+          "La remplacer par un terme générique comme « les fruits »",
+          "Ajouter d'autres noms de fruits",
+          "La mettre en note de bas de page"
         ],
         "correctIndex": 1,
-        "explanation": "L'utilisation de la première personne brise la neutralité et trahit le point de vue du rédacteur au lieu de restituer celui de l'auteur."
+        "explanation": "Remplacer une énumération par un terme englobant (hyperonyme) est une technique clé pour condenser sans perdre le sens."
       },
       {
-        "question": "Que doit-on éliminer en priorité lors de la préparation d'un résumé ?",
+        "question": "Dans un résumé, doit-on respecter l'ordre des idées du texte d'origine ?",
         "options": [
-          "Les connecteurs logiques",
-          "Les idées principales",
-          "Les exemples détaillés et les illustrations secondaires",
-          "La thèse de l'auteur"
+          "Oui, on suit la progression logique du texte",
+          "Non, il faut toujours commencer par la fin",
+          "Non, on classe les idées par ordre alphabétique",
+          "Seulement si le texte fait plus de dix pages"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le résumé suit fidèlement le mouvement et l'enchaînement logique de la pensée de l'auteur."
+      },
+      {
+        "question": "Combien de mots compte généralement l'expression « l'école d'aujourd'hui » dans le décompte d'un résumé ?",
+        "options": [
+          "2 mots",
+          "4 mots",
+          "6 mots",
+          "1 seul mot"
+        ],
+        "correctIndex": 1,
+        "explanation": "« l' » (1) + « école » (2) + « d' » (3) + « aujourd'hui » (4) : les mots élidés par apostrophe comptent comme des unités distinctes, tandis qu'« aujourd'hui » compte pour un seul mot."
+      },
+      {
+        "question": "Comment doit se présenter visuellement un résumé sur la copie du BFEM ?",
+        "options": [
+          "Sous forme d'une liste à puces ou de tirets",
+          "Sous forme d'un tableau en deux colonnes",
+          "Sous forme d'un texte rédigé continu et cohérent, sans tirets",
+          "Sous forme de notes abrégées au crayon"
         ],
         "correctIndex": 2,
-        "explanation": "Les exemples et les illustrations ne servent qu'à appuyer les arguments ; ils sont donc éliminés ou synthétisés dans le résumé."
+        "explanation": "Le résumé est un véritable texte rédigé, articulé par des connecteurs logiques, jamais une liste de tirets."
       },
       {
-        "question": "Quelle est la structure classique d'une discussion critique ?",
+        "question": "Quelle est la différence majeure entre le résumé et la discussion ?",
         "options": [
-          "Résumé, conclusion, introduction",
-          "Thèse, antithèse, synthèse",
-          "Introduction, poème, bibliographie",
-          "Question, réponse, énigme"
+          "Le résumé est neutre et fidèle ; la discussion exprime un point de vue personnel nuancé et argumenté",
+          "Le résumé doit être plus long que le texte ; la discussion doit faire trois lignes",
+          "La discussion interdit l'usage d'exemples concrets",
+          "Il n'y a aucune différence entre les deux exercices"
         ],
-        "correctIndex": 1,
-        "explanation": "La discussion s'appuie sur un plan dialectique qui examine le pour (thèse), le contre (antithèse) et propose un dépassement (synthèse)."
+        "correctIndex": 0,
+        "explanation": "Le résumé efface l'avis du candidat au profit de l'auteur, alors que la discussion invite le candidat à réfléchir et argumenter personnellement."
       },
       {
-        "question": "Quel élément permet de repérer les articulations logiques d'un texte ?",
+        "question": "À quoi sert une transition dans la discussion ?",
         "options": [
-          "Les majuscules",
-          "Les connecteurs logiques",
-          "La ponctuation finale",
-          "Le nombre de paragraphes"
+          "À recopier le sujet une deuxième fois",
+          "À faire le bilan de la première partie et à introduire la nuance de la deuxième partie",
+          "À remplacer la conclusion",
+          "À compter le nombre de mots"
         ],
         "correctIndex": 1,
-        "explanation": "Les connecteurs logiques (cependant, donc, en effet) structurent la pensée et guident l'analyse du texte."
+        "explanation": "La transition assure la fluidité du raisonnement entre la part de vérité (Partie I) et la nuance ou les limites (Partie II)."
+      },
+      {
+        "question": "Quel défaut appelle-t-on la « paraphrase » ?",
+        "options": [
+          "Résumer fidèlement une idée en la condensant",
+          "Répéter une phrase presque à la même longueur en changeant seulement quelques mots par des synonymes",
+          "Utiliser des connecteurs logiques variés",
+          "Illustrer un argument par un exemple précis"
+        ],
+        "correctIndex": 1,
+        "explanation": "La paraphrase ne condense pas vraiment la pensée : elle se contente de redire le texte autrement sans dégager l'essentiel."
+      },
+      {
+        "question": "Parmi ces connecteurs, lequel introduit une nuance ou une opposition au début de la deuxième partie d'une discussion ?",
+        "options": [
+          "En effet",
+          "Par ailleurs",
+          "Toutefois",
+          "Ainsi"
+        ],
+        "correctIndex": 2,
+        "explanation": "« Toutefois » (comme « cependant » ou « néanmoins ») marque une opposition ou une nuance logique."
+      },
+      {
+        "question": "Que doit-on faire obligatoirement à la toute fin de son résumé ?",
+        "options": [
+          "Signer de son nom complet",
+          "Indiquer le nombre exact de mots utilisés",
+          "Recopier le titre du manuel",
+          "Écrire une liste de définitions"
+        ],
+        "correctIndex": 1,
+        "explanation": "Indiquer le nombre exact de mots prouve que l'on a vérifié le respect de la consigne de longueur."
       }
     ],
     "fiche_memo": [
-      "Le résumé restitue fidèlement la pensée de l'auteur sans aucun jugement personnel.",
-      "La longueur du résumé doit respecter strictement les normes fixées (généralement le quart ou le tiers).",
-      "L'utilisation de la première personne (je, mon, nous) est strictement interdite dans le résumé.",
-      "Le résumé se présente sous la forme d'un texte unique et cohérent, sans tirets ni listes.",
-      "La discussion critique exige un point de vue nuancé articulant une thèse, une antithèse et une synthèse.",
-      "Les exemples du texte d'origine doivent être résumés ou supprimés, pas recopiés intégralement."
+      "Lire le texte au moins deux fois avant d'écrire : repérer thème, thèse, arguments et connecteurs logiques.",
+      "Éliminer les anecdotes détaillées, les répétitions et les longues énumérations (les remplacer par un terme générique).",
+      "Rester strictement fidèle et neutre dans le résumé : aucun avis personnel, aucun « l'auteur dit que... ».",
+      "Reformuler avec ses propres mots : interdiction du copier-coller et de la paraphrase.",
+      "Respecter la limite de mots imposée (±10 %) et inscrire le décompte exact à la fin du résumé.",
+      "Présenter le résumé comme un texte continu et cohérent, sans tirets ni sous-titres.",
+      "Dans la discussion, adopter une position nuancée : introduction, part de vérité (Partie I), transition, limites/nuances (Partie II) et conclusion.",
+      "Appuyer chaque argument de la discussion par une explication claire et un exemple concret issu du quotidien ou des lectures."
     ],
     "lexique": [
       {
+        "terme": "Thème",
+        "definition": "Sujet général dont traite le texte (ex. : l'école, l'environnement, les réseaux sociaux)."
+      },
+      {
         "terme": "Thèse",
-        "definition": "Idée principale ou point de vue défendu par l'auteur dans un texte argumentatif."
+        "definition": "Point de vue précis ou opinion défendue par l'auteur sur le thème abordé."
       },
       {
-        "terme": "Antithèse",
-        "definition": "Thèse opposée ou nuancée présentée pour discuter ou relativiser la position initiale."
-      },
-      {
-        "terme": "Synthèse",
-        "definition": "Étape finale de la discussion qui propose un dépassement ou un équilibre entre les points de vue."
+        "terme": "Reformulation",
+        "definition": "Fait d'exprimer une idée avec ses propres mots tout en conservant fidèlement son sens d'origine."
       },
       {
         "terme": "Paraphrase",
-        "definition": "Action de répéter un texte en modifiant peu les mots ; elle est à éviter au profit d'une véritable reformulation."
+        "definition": "Défaut consistant à répéter une phrase presque à l'identique en changeant seulement quelques mots, sans véritablement condenser."
       },
       {
-        "terme": "Connecteur logique",
-        "definition": "Mot ou expression qui marque les relations logiques (cause, opposition, conséquence) entre les idées."
+        "terme": "Terme générique (hyperonyme)",
+        "definition": "Mot de sens large qui englobe plusieurs éléments d'une énumération (ex. : « fruits » pour mangues, bananes et oranges)."
       },
       {
-        "terme": "Objectivité",
-        "definition": "Qualité consistant à rapporter les faits ou les idées sans y mêler ses sentiments personnels."
+        "terme": "Neutralité",
+        "definition": "Attitude d'objectivité absolue exigée dans le résumé, sans jugement ni prise de position personnelle."
+      },
+      {
+        "terme": "Discussion critique",
+        "definition": "Exercice d'expression écrite qui consiste à examiner de façon nuancée et argumentée la thèse d'un auteur."
+      },
+      {
+        "terme": "Transition",
+        "definition": "Phrase de liaison qui résume une partie achevée et introduit logiquement la partie suivante."
+      },
+      {
+        "terme": "Marge de tolérance",
+        "definition": "Écart autorisé (souvent ±10 %) autour du nombre de mots exigé pour un résumé."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Résumé",
+        "front": "Quelles sont les 4 règles d'or du résumé au BFEM ?",
+        "back": "1. Fidélité à la pensée et à l'ordre du texte. 2. Neutralité totale (pas d'avis ni « l'auteur dit que »). 3. Reformulation personnelle (pas de copier-coller). 4. Respect du nombre de mots (±10 %)."
+      },
+      {
+        "tag": "Méthode",
+        "front": "Que fait-on des exemples détaillés et des anecdotes dans un résumé ?",
+        "back": "On les supprime ou on les réduit à l'idée générale (l'argument) qu'ils servent à illustrer."
+      },
+      {
+        "tag": "Technique",
+        "front": "Comment condenser une longue énumération dans un résumé ?",
+        "back": "En la remplaçant par un terme générique (hyperonyme) : ex. « bus, taxis et cars rapides » -> « les transports en commun »."
+      },
+      {
+        "tag": "Décompte",
+        "front": "Pour un texte de 240 mots à résumer au quart (±10 %), quelle est la fourchette autorisée ?",
+        "back": "Le quart est 60 mots ; avec ±10 % (±6 mots), le résumé doit compter entre 54 et 66 mots."
+      },
+      {
+        "tag": "Discussion",
+        "front": "Quelle est la structure la plus efficace pour discuter une thèse en 3ème ?",
+        "back": "Introduction courte -> Partie I (part de vérité de la thèse) -> Transition -> Partie II (limites ou point de vue complémentaire) -> Conclusion équilibrée."
+      },
+      {
+        "tag": "Piège",
+        "front": "Pourquoi faut-il éviter d'écrire « je pense que » dans un résumé ?",
+        "back": "Parce que le résumé doit restituer uniquement la pensée de l'auteur de manière objective ; l'avis personnel est réservé à la discussion."
       }
     ],
     "metadata_future": {
       "wolof_pret": false
-    },
-    "partie": "Partie 3 : Expression écrite",
-    "resume_court": "Étude approfondie de la technique du résumé de texte argumentatif (fidélité, objectivité, respect du volume) et de la discussion critique (thèse, antithèse, synthèse) conforme au programme du BFEM."
+    }
   },
   {
     "id": "3eme-fr-07-dissertation",
     "niveau": "3eme",
-    "serie": "Tronc commun (BFEM)",
+    "serie": "Collège — BFEM",
     "matiere": "francais",
     "numero_chapitre": 7,
     "titre_chapitre": "La dissertation",
     "duree_heures": 4,
+    "partie": "Partie 3 : Expression écrite",
+    "resume_court": "Apprendre à réussir la dissertation au niveau 3ème BFEM : analyser le sujet sans hors-sujet, choisir entre plan dialectique et plan thématique, rédiger une introduction en trois temps, bâtir des paragraphes argumentés avec exemples et soigner transitions et conclusion.",
     "objectifs_pedagogiques": [
-      "Distinguer un sujet appelant un plan dialectique d’un sujet thématique ou analytique.",
-      "Formuler une problématique pertinente et bâtir un plan équilibré.",
-      "Rédiger une introduction et une conclusion conformes aux exigences du BFEM.",
-      "Argumenter avec rigueur en mobilisant des exemples culturels et sociaux précis."
+      "Analyser un sujet de dissertation au brouillon en repérant les mots-clés et en évitant le hors-sujet.",
+      "Choisir le plan adapté à la consigne : plan dialectique (discussion) ou plan thématique/analytique (explication).",
+      "Rédiger une introduction en trois temps (amorce, problématique, annonce du plan) et une conclusion (bilan et ouverture).",
+      "Construire des paragraphes argumentés solides (Argument + Explication + Exemple) reliés par des transitions fluides.",
+      "Mobiliser des exemples variés issus de la société sénégalaise et des œuvres étudiées au collège."
     ],
     "prerequis": [
-      "Maîtrise de l'argumentation et des types d'arguments",
-      "Capacité à analyser un sujet et à identifier les mots-clés",
-      "Connaissance des connecteurs logiques et des liens d'articulation"
+      "Savoir distinguer thème, thèse, argument et exemple.",
+      "Utiliser avec précision les connecteurs logiques courants.",
+      "Maîtriser la structure d'un paragraphe simple et les règles essentielles d'orthographe."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Quelle consigne appelle généralement un plan dialectique (thèse / antithèse ou limites) ?",
+        "options": [
+          "« Racontez une journée de rentrée scolaire. »",
+          "« Partagez-vous ce point de vue ? »",
+          "« Décrivez le marché de votre quartier. »",
+          "« Citez trois causes de la pollution. »"
+        ],
+        "correctIndex": 1,
+        "explanation": "Les questions ouvertes au débat (« Partagez-vous ce point de vue ? », « Qu'en pensez-vous ? ») invitent à examiner le pour et le contre dans un plan dialectique."
+      },
+      {
+        "question": "Quelles sont les trois étapes classiques d'une introduction de dissertation en 3ème ?",
+        "options": [
+          "Exemple, résumé, conclusion",
+          "Amorce, présentation du sujet et problématique, annonce du plan",
+          "Thèse, antithèse, synthèse",
+          "Définition du dictionnaire, liste d'arguments, signature"
+        ],
+        "correctIndex": 1,
+        "explanation": "Une introduction complète amène le sujet (amorce), pose le problème (problématique) et annonce les grandes parties du développement (annonce du plan)."
+      },
+      {
+        "question": "Dans le développement, pourquoi un argument doit-il toujours être suivi d'un exemple ?",
+        "options": [
+          "Uniquement pour remplir plus de lignes sur la copie",
+          "Pour prouver concrètement l'argument et le rendre convaincant",
+          "Pour remplacer les connecteurs logiques",
+          "Pour éviter d'écrire une conclusion"
+        ],
+        "correctIndex": 1,
+        "explanation": "Sans exemple concret, un argument reste trop abstrait ; l'exemple ancre la réflexion dans la réalité et convainc le lecteur."
+      }
     ],
     "sections": [
       {
-        "titre": "1. Choisir le bon plan selon la consigne",
+        "titre": "1. Analyser un sujet de dissertation et choisir le bon plan",
         "explication_complete": [
-          "La dissertation littéraire ou sociologique au BFEM n'est pas une récitation de cours, mais un exercice de réflexion personnelle guidée par une rigueur méthodologique absolue. La première étape cruciale consiste à analyser minutieusement la consigne afin d'identifier la structure logique attendue par le correcteur. On distingue principalement deux grands types de plans : le plan dialectique et le plan analytique ou thématique.",
-          "Le plan dialectique s'impose lorsque le sujet invite à la discussion, c'est-à-dire lorsqu'il présente une affirmation tranchée ou une citation sujette à controverse. Face à une telle interrogation, l'élève doit examiner la question sous plusieurs angles. La structure classique se compose de trois mouvements : la thèse, qui admet le point de vue exprimé ou suggéré par l'énoncé ; l'antithèse, qui nuance, contredit ou complète la première approche en apportant un contre-point argumenté ; et enfin la synthèse, qui dépasse la contradiction initiale en proposant une ouverture ou un dépassement de la problématique.",
-          "À l'inverse, le plan thématique ou analytique est requis lorsque le sujet demande d'analyser un phénomène, d'expliquer une notion ou de démontrer une vérité qui ne prête pas à controverse frontale. Il ne s'agit plus alors d'opposer deux thèses contraires, mais de procéder par gradation. Le devoir examine le problème en allant du plus simple au plus complexe, ou en étudiant successivement plusieurs aspects complémentaires du sujet, tels que les causes, les manifestations et les conséquences."
+          "La dissertation en classe de 3ème (souvent appelée « sujet de réflexion » dans l'épreuve de Composition française du BFEM) consiste à répondre de manière organisée et personnelle à une question portant sur un thème de société, d'éducation, de culture ou de littérature. Avant de rédiger, il est essentiel de passer 15 à 20 minutes au brouillon pour comprendre exactement ce que le sujet demande : c'est la meilleure garantie contre le hors-sujet.",
+          "L'analyse du sujet commence par la lecture attentive de chaque mot. On souligne les mots-clés (les notions principales) et l'on observe attentivement la consigne finale. Un sujet comprend généralement deux éléments : une affirmation ou une citation qui présente une idée, suivie d'une question ou d'un verbe de consigne qui indique le travail attendu. Reformuler le sujet dans ses propres mots au brouillon permet de vérifier qu'on en a bien saisi le sens profond.",
+          "La consigne détermine le choix du plan. Le plan dialectique s'impose lorsque le sujet invite à discuter une opinion tranchée, avec des formules comme « Qu'en pensez-vous ? », « Partagez-vous ce point de vue ? » ou « Pensez-vous que... ? ». En 3ème, ce plan comporte le plus souvent deux grandes parties équilibrées (Partie I : la part de vérité de l'affirmation ; Partie II : ses limites ou le point de vue opposé), suivies d'une conclusion qui exprime une synthèse nuancée.",
+          "Le plan thématique (ou analytique) convient lorsque le sujet ne demande pas de débattre pour ou contre, mais d'expliquer, de montrer ou d'analyser un phénomène sous plusieurs aspects complémentaires. Par exemple, face à une consigne comme « Montrez les causes de la dégradation de l'environnement et proposez des solutions à la portée des jeunes », la Partie I traitera les causes et la Partie II présentera les solutions concrètes. Choisir le bon plan dès le brouillon rend la rédaction beaucoup plus claire et naturelle."
         ],
         "encadres": [
           {
-            "type": "REGLE",
-            "titre": "La règle d'or de l'analyse du sujet",
-            "contenu": "Ne jamais recopier ou paraphraser le sujet en guise d'introduction sans l'avoir préalablement analysé mot à mot. Chaque terme (nom, verbe, adjectif, adverbe) possède une fonction logique et sémantique précise qui délimite le cadre du devoir."
-          },
-          {
             "type": "METHODE",
-            "titre": "Comment identifier le type de plan ?",
-            "contenu": "Repérer les indicateurs de consigne : 'Qu'en pensez-vous ?', 'Partagez-vous ce point de vue ?', 'Dans quelle mesure...' annoncent généralement un plan dialectique. Les formules de type 'Analysez...', 'Expliquez...', 'Quels sont les rôles de...' orientent vers un plan analytique ou thématique."
+            "titre": "Reconnaître le plan grâce à la consigne",
+            "contenu": "- Plan dialectique (débat nuancé) : « Qu'en pensez-vous ? », « Partagez-vous cet avis ? », « Dans quelle mesure... ? », « Est-il vrai que... ? ».\n- Plan thématique / analytique (explication par aspects) : « Expliquez... », « Montrez pourquoi... », « Quels sont les avantages et les dangers de... ? », « Analysez les causes et les solutions... »."
           },
           {
             "type": "ATTENTION",
-            "titre": "Piège fréquent de la dissertation",
-            "contenu": "Évitez le piège du 'oui et non' superficiel dans le plan dialectique. L'antithèse ne doit pas être un simple refus de la thèse, mais une réfutation argumentée et appuyée par de nouveaux exemples pertinents."
+            "titre": "Éviter le piège du hors-sujet",
+            "contenu": "Ne vous contentez pas de repérer un seul mot du sujet pour réciter tout ce que vous savez dessus. Si le sujet porte sur « le rôle du sport dans la fraternité entre jeunes », ne parlez pas uniquement de la santé physique ou des salaires des footballeurs : chaque paragraphe doit répondre directement à la question précise posée."
           }
         ],
-        "formules": [
-          "Thèse -> Antithèse -> Synthèse",
-          "Analyse des causes -> Manifestations -> Conséquences"
-        ]
+        "formules": []
       },
       {
-        "titre": "2. L’introduction et la conclusion",
+        "titre": "2. Réussir l'introduction en trois temps et la conclusion",
         "explication_complete": [
-          "L'introduction et la conclusion sont les deux vitrines de la copie. Lues avec une attention particulière par le correcteur, elles doivent faire l'objet d'un soin rédactionnel irréprochable et être rédigées au brouillon avant d'être recopiées proprement.",
-          "L'introduction se compose de trois étapes indissociables : l'amener, le poser et le diviser. L'amener consiste à introduire le sujet à partir d'une considération générale, historique, littéraire ou sociologique en évitant les généralités creuses. Le poser amène la citation ou la formulation exacte du sujet, replacée dans son contexte. Enfin, le diviser énonce la problématique sous forme de question claire et annonce le plan retenu pour y répondre.",
-          "La conclusion, quant à elle, opère le mouvement inverse. Elle dresse d'abord le bilan synthétique des grandes étapes du développement en rappelant la réponse apportée à la problématique. Dans un second temps, elle propose une ouverture, c'est-à-dire une perspective de réflexion plus large, un élargissement du débat vers une autre question connexe sans pour autant introduire un nouveau développement."
-        ],
-        "encadres": [
-          {
-            "type": "METHODE",
-            "titre": "Structure type de l'introduction",
-            "contenu": "1. Amorce (citation d'auteur, fait de société, contexte culturel).\n2. Citation ou présentation du sujet.\n3. Problématique (question centrale).\n4. Annonce du plan (I, II, III)."
-          },
-          {
-            "type": "EXEMPLE_RESOLU",
-            "titre": "Exemple d'amorce pour un sujet sur la lecture",
-            "contenu": "Sujet : 'La lecture est une fenêtre ouverte sur le monde.' Amorce possible : 'Longtemps considéré comme le privilège d'une élite lettrée, le livre demeure à l'ère du numérique un outil irremplaçable d'évasion et de construction intellectuelle.'",
-            "conclusion": "Cette amorce ancre immédiatement le devoir dans une réflexion de fond."
-          }
-        ],
-        "formules": [
-          "Introduction = Amorce + Sujet + Problématique + Annonce du plan",
-          "Conclusion = Bilan + Réponse à la problématique + Ouverture"
-        ]
-      },
-      {
-        "titre": "3. Soigner le développement et les transitions",
-        "explication_complete": [
-          "Le développement constitue le cœur de la dissertation. Il est structuré en parties, elles-mêmes subdivisées en paragraphes argumentatifs. Chaque partie doit défendre une grande idée directrice clairement énoncée dès l'introduction de la partie.",
-          "Un paragraphe argumentatif standard respecte la structure tripartite : l'affirmation de l'argument (l'idée directrice), l'explication ou l'illustration de cet argument (par le raisonnement ou la théorie), et l'exemple précis et authentique qui vient ancrer la théorie dans la réalité littéraire ou sociale.",
-          "Les transitions jouent un rôle fondamental pour assurer la fluidité du devoir. Placées à la fin de chaque grande partie, elles dressent un bilan rapide de ce qui vient d'être démontré et introduisent, sous forme de question ou d'affirmation, la nécessité d'aborder la partie suivante."
+          "L'introduction et la conclusion sont les deux parties les plus décisives d'une dissertation, car elles encadrent votre réflexion et donnent au correcteur sa première et sa dernière impression. Elles doivent toujours être intégralement rédigées au brouillon avant d'être recopiées au propre, afin d'éviter les maladresses et les ratures.",
+          "Une bonne introduction suit la règle des trois temps. Premier temps : l'amorce (ou entrée en matière). Elle part d'un constat général, d'un fait d'actualité ou d'une observation concrète liée au thème, sans formule banale comme « Depuis la nuit des temps... ». Deuxième temps : la présentation du sujet et la problématique. On reprend l'idée du sujet (en la reformulant ou en citant brièvement une phrase courte) et on la transforme en une question centrale claire qui guidera tout le devoir. Troisième temps : l'annonce du plan, qui indique sobrement en une ou deux phrases les grandes étapes du développement.",
+          "La conclusion réalise le mouvement inverse de l'introduction et comporte deux étapes indispensables. D'abord, le bilan : il résume en quelques phrases claires les principaux enseignements de vos parties et apporte une réponse nette et nuancée à la problématique posée au début. Attention : on n'introduit jamais un nouvel argument dans la conclusion.",
+          "Ensuite vient l'ouverture. Il s'agit d'une dernière phrase qui élargit la réflexion vers une question voisine ou une perspective d'avenir, afin de laisser le lecteur sur une pensée stimulante. Par exemple, à la fin d'une dissertation sur le rôle de l'école dans la formation du citoyen, on peut ouvrir sur le rôle complémentaire de la famille et des associations de quartier dans l'éducation des jeunes."
         ],
         "encadres": [
           {
             "type": "REGLE",
-            "titre": "La règle de l'exemple probant",
-            "contenu": "Un argument sans exemple est une affirmation gratuite ; un exemple sans argument est une simple illustration sans portée démonstrative. L'exemple doit être précis (titre d'œuvre, auteur, situation vécue, fait historique ou social vérifiable)."
+            "titre": "Formule de l'introduction et de la conclusion",
+            "contenu": "Introduction (1 seul paragraphe, 6 à 10 lignes) = Amorce concrète + Présentation du sujet et Problématique + Annonce du plan.\nConclusion (1 seul paragraphe, 5 à 7 lignes) = Bilan synthétique + Réponse claire à la problématique + Ouverture."
           },
           {
-            "type": "METHODE",
-            "titre": "Construire une transition efficace",
-            "contenu": "Formule type : 'Si nous avons vu dans une première étape que [bilan de la partie précédente], il convient désormais de nous demander si [annonce de la partie suivante].'"
+            "type": "EXEMPLE_RESOLU",
+            "titre": "Introduction modèle (Thème : Tradition et modernité)",
+            "contenu": "Sujet : « La tradition est-elle un obstacle au progrès ? »\nIntroduction : « Dans les sociétés africaines contemporaines, les jeunes grandissent entre les valeurs héritées de leurs ancêtres et les innovations rapides du monde moderne. Certains estiment alors que l'attachement aux traditions freinerait le développement. Dès lors, faut-il considérer la tradition comme un obstacle au progrès ou comme un socle utile pour avancer ? Nous verrons dans un premier temps que certaines pratiques figées peuvent effectivement ralentir l'évolution, avant de montrer dans un second temps que les valeurs traditionnelles positives constituent une force pour le progrès. »"
           }
         ],
-        "formules": [
-          "Paragraphe = Idée directrice + Explication + Exemple précis"
-        ]
+        "formules": []
+      },
+      {
+        "titre": "3. Construire le développement : paragraphes argumentés et transitions",
+        "explication_complete": [
+          "Le développement est le cœur de la dissertation. Il s'organise en deux ou trois grandes parties clairement séparées par un saut de ligne, et chaque partie comprend généralement deux paragraphes argumentés (un paragraphe par idée importante). Ne rédigez jamais un développement d'un seul bloc compact : un paragraphe correspond toujours à un argument précis, signalé par un alinéa et introduit par un connecteur logique.",
+          "Chaque paragraphe argumenté suit une construction simple et très efficace en trois étapes, appelée méthode A-E-E : Argument, Explication, Exemple. On commence par énoncer clairement l'argument (l'idée directrice du paragraphe). On développe ensuite cet argument en expliquant pourquoi il est vrai et quelles en sont les conséquences. Enfin, on l'illustre par un exemple concret, précis et convaincant qui prouve la justesse de l'idée.",
+          "Entre deux grandes parties (par exemple entre la Partie I et la Partie II d'un plan dialectique), il est indispensable de rédiger une phrase de transition. Placée à la fin de la première partie ou au début de la seconde, la transition accomplit deux tâches : elle résume en quelques mots ce qui vient d'être démontré, puis elle annonce l'idée nouvelle qui va suivre grâce à un connecteur d'opposition ou de progression (cependant, toutefois, par ailleurs).",
+          "Veillez également à l'équilibre entre vos parties : si votre première partie compte vingt lignes et votre seconde seulement cinq lignes, le devoir paraît bancal. Au brouillon, assurez-vous d'avoir trouvé au moins deux arguments et deux exemples solides pour chaque grande partie avant de commencer à rédiger au propre."
+        ],
+        "encadres": [
+          {
+            "type": "METHODE",
+            "titre": "La charpente d’un paragraphe argumenté (A-E-E)",
+            "contenu": "1. Connecteur + Argument : « Tout d'abord, la lecture développe l'esprit critique et l'empathie... »\n2. Explication : « En effet, suivre le parcours d'un personnage permet de comprendre des situations humaines différentes de la nôtre... »\n3. Exemple précis : « Ainsi, dans Une si longue lettre de Mariama Bâ, le témoignage de Ramatoulaye amène le lecteur à réfléchir avec sensibilité à la dignité et aux droits des femmes. »"
+          },
+          {
+            "type": "REGLE",
+            "titre": "L’utilité des transitions",
+            "contenu": "Une transition réussie évite l'effet « catalogue » où les parties semblent collées sans lien. Modèle simple : « S'il est vrai que [bilan de la Partie I], il convient toutefois de remarquer que [annonce de la Partie II]. »"
+          }
+        ],
+        "formules": []
+      },
+      {
+        "titre": "4. Mobiliser des exemples variés et soigner la langue au BFEM",
+        "explication_complete": [
+          "La richesse d'une dissertation de 3ème se mesure en grande partie à la qualité et à la variété de ses exemples. Un bon élève ne se contente pas d'exemples vagues du type « parfois des gens font cela ». Il cite des situations concrètes tirées de la vie au Sénégal (l'école, les navétanes, les campagnes de reboisement, la solidarité dans les quartiers, les transports, les marchés), de l'actualité ou encore de ses lectures scolaires.",
+          "Les œuvres littéraires étudiées au collège constituent un réservoir précieux d'exemples valorisés par les correcteurs du BFEM. Vous pouvez par exemple évoquer la sagesse et la transmission orale dans Les Contes d'Amadou Koumba de Birago Diop, le dialogue difficile entre tradition et modernité dans Sous l'orage de Seydou Badian, le souvenir de l'enfance et du travail artisanal dans L'Enfant noir de Camara Laye, ou encore la condition féminine et l'amitié dans Une si longue lettre de Mariama Bâ.",
+          "Pour que vos idées soient pleinement appréciées, la qualité de la langue reste primordiale. Adoptez un niveau de langue courant ou soutenu : bannissez les expressions familières, les abréviations de SMS et les tournures orales (« genre », « truc », « y a »). Variez vos verbes et vos connecteurs logiques afin d'éviter la répétition monotone de « faire », « être », « mais » ou « donc ».",
+          "Enfin, utilisez le pronom « nous » (ou des tournures impersonnelles comme « il convient de », « on constate que ») plutôt que le « je » trop familier, sauf lorsque le sujet demande explicitement votre témoignage personnel. Relisez toujours votre copie phrase par phrase pour corriger l'orthographe, les accords et la ponctuation."
+        ],
+        "encadres": [
+          {
+            "type": "EXEMPLE_RESOLU",
+            "titre": "Banque d’œuvres utiles au niveau 3ème BFEM",
+            "contenu": "- Tradition, ruse et sagesse orale : Birago Diop, Les Contes d'Amadou Koumba.\n- Conflit de générations (tradition et modernité) : Seydou Badian, Sous l'orage.\n- Enfance, famille et respect du travail : Camara Laye, L'Enfant noir.\n- Éducation, dignité et amitié : Mariama Bâ, Une si longue lettre."
+          },
+          {
+            "type": "ATTENTION",
+            "titre": "Ne jamais écrire les titres de parties dans la copie",
+            "contenu": "Dans une dissertation de français, on n'écrit pas « Introduction », « I. Thèse », « II. Antithèse » ni « Conclusion » comme dans un cours. C'est la mise en page (sauts de lignes, alinéas) et vos phrases d'annonce et de transition qui font apparaître la structure du devoir."
+          }
+        ],
+        "formules": []
       }
     ],
     "exercices": [
       {
         "numero": 1,
         "type": "Application",
-        "titre": "Analyse de consignes et choix du plan",
-        "enonce": "Pour chacun des sujets suivants proposés au BFEM, indiquez s'il relève d'un plan dialectique ou d'un plan thématique, et justifiez votre choix en une phrase.\n1. 'Certains affirment que la tradition est un frein au développement. Qu'en pensez-vous ?'\n2. 'Analysez les causes et les conséquences de l'exode rural au Sénégal.'\n3. 'La littérature africaine doit-elle nécessairement être engagée ?'",
+        "titre": "Choisir le bon plan selon la consigne",
+        "enonce": "Pour chacun des 4 sujets suivants, indiquez s'il appelle un plan dialectique ou un plan thématique (analytique) et justifiez votre réponse en une phrase :\n1. « Certains pensent que la télévision et Internet rendent les jeunes moins cultivés. Partagez-vous cet avis ? »\n2. « Montrez quelles sont les causes de l'abandon scolaire et proposez des moyens de le réduire. »\n3. « L'argent fait-il à lui seul le bonheur ? »\n4. « Expliquez quels bienfaits la pratique régulière du sport apporte aux adolescents. »",
         "corrige_etapes": [
-          "Sujet 1 : Plan dialectique. La présence de la formule 'Qu'en pensez-vous ?' et d'une affirmation sujette à débat invite à confronter la valeur protectrice de la tradition et ses éventuelles limites face à la modernité.",
-          "Sujet 2 : Plan thématique (ou analytique). Le verbe 'Analysez' associé à la recherche des 'causes et conséquences' indique qu'il s'agit d'expliquer un phénomène sociologique sans opposition frontale de thèses.",
-          "Sujet 3 : Plan dialectique. La question 'Doit-elle nécessairement...' interroge le rôle de l'écrivain entre esthétique pure et engagement militant, nécessitant une thèse et une antithèse."
+          "1. Plan dialectique : la formule « Partagez-vous cet avis ? » invite à examiner d'abord les risques des écrans (part de vérité), puis leurs apports culturels et éducatifs (nuance).",
+          "2. Plan thématique (analytique) : le sujet demande d'expliquer deux aspects complémentaires (Partie I : les causes de l'abandon scolaire ; Partie II : les solutions pour le réduire).",
+          "3. Plan dialectique : la question fermée « fait-il à lui seul... ? » appelle un débat nuancé entre l'utilité matérielle de l'argent (Partie I) et les valeurs non matérielles essentielles au bonheur comme la santé, la famille ou l'amitié (Partie II).",
+          "4. Plan thématique (analytique) : le verbe « Expliquez » oriente vers l'étude de plusieurs bienfaits complémentaires du sport (ex. : bienfaits sur la santé physique, puis bienfaits sur le mental et la vie sociale)."
         ],
         "necessite_schema": false
       },
       {
         "numero": 2,
         "type": "Application",
-        "titre": "Rédaction d'une introduction type BFEM",
-        "enonce": "Rédigez l'introduction complète (amorce, problématique et annonce du plan) pour le sujet suivant : 'Pensez-vous que les nouvelles technologies de l'information et de la communication (NTIC) éloignent les jeunes de la lecture traditionnelle ?'",
+        "titre": "Rédiger une introduction complète en trois temps",
+        "enonce": "Rédigez une introduction complète (amorce, présentation du sujet et problématique, annonce du plan) pour le sujet suivant : « Pensez-vous que les écrans (téléphones, tablettes, ordinateurs) détournent définitivement les jeunes de la lecture ? »",
         "corrige_etapes": [
-          "Amorce : Évoquer l'omniprésence des smartphones et d'Internet dans le quotidien de la jeunesse sénégalaise.",
-          "Présentation du sujet : Poser la question de l'impact des NTIC sur le rapport des jeunes au livre imprimé.",
-          "Problématique : Dans quelle mesure les écrans constituent-ils une menace pour la lecture-plaisir tout en pouvant parfois stimuler de nouvelles formes d'accès au savoir ?",
-          "Annonce du plan : Nous verrons dans un premier temps en quoi les NTIC détournent une partie de la jeunesse de la lecture, avant d'analyser comment elles peuvent paradoxalement encourager de nouvelles pratiques lettrées."
+          "Étape 1 — Amorce : Partir de la place grandissante des smartphones et d'Internet dans le quotidien des collégiens sénégalais.",
+          "Étape 2 — Sujet et problématique : Poser la question du rapport entre les écrans et le livre papier sans recopier mécaniquement l'énoncé.",
+          "Étape 3 — Annonce du plan : Annoncer deux parties équilibrées (dangers pour la lecture traditionnelle, puis nouvelles possibilités de lecture offertes par le numérique).",
+          "Rédaction modèle : « À l'heure où les smartphones et les réseaux sociaux occupent une place centrale dans les loisirs des adolescents, de nombreux parents et enseignants s'inquiètent de voir les bibliothèques se vider. Les écrans éloignent-ils véritablement et définitivement la jeunesse du plaisir de lire ? Nous verrons dans un premier temps en quoi le numérique concurrence fortement le livre imprimé, avant de montrer dans un second temps qu'il peut aussi ouvrir de nouvelles portes vers la lecture et le savoir. »"
         ],
         "necessite_schema": false
       },
       {
         "numero": 3,
         "type": "Approfondissement",
-        "titre": "Construction d'un paragraphe argumentatif",
-        "enonce": "Rédigez un paragraphe argumentatif complet pour défendre l'idée selon laquelle la lecture de romans permet de développer l'empathie et la compréhension d'autrui. Utilisez un exemple littéraire précis.",
+        "titre": "Rédiger un paragraphe argumenté (Méthode A-E-E)",
+        "enonce": "Rédigez un paragraphe argumenté complet de 8 à 10 lignes défendant l'idée suivante : « La lecture d'œuvres littéraires africaines aide les collégiens à mieux comprendre leur société et ses valeurs. » Respectez strictement la structure Argument + Explication + Exemple précis.",
         "corrige_etapes": [
-          "Idée directrice : La fréquentation des œuvres littéraires permet au lecteur de s'immerger dans la conscience d'autrui et d'aiguiser sa sensibilité humaine.",
-          "Explication : En vivant par procuration les épreuves des personnages, le lecteur dépasse son ego pour expérimenter des réalités sociales ou psychologiques différentes.",
-          "Exemple : Dans 'Une Si Longue Lettre' de Mariama Bâ, le lecteur partage la douleur mais aussi la dignité de Ramatoulaye face à l'épreuve du widou, ce qui suscite une profonde réflexion sur la condition des femmes."
+          "Étape 1 — Argument : Énoncer l'idée directrice avec un connecteur logique (« Tout d'abord... »).",
+          "Étape 2 — Explication : Montrer comment les récits mettent en scène des réalités sociales, des dilemmes moraux et des valeurs culturelles.",
+          "Étape 3 — Exemple précis : S'appuyer sur une œuvre connue au collège (par exemple Sous l'orage de Seydou Badian ou Les Contes d'Amadou Koumba de Birago Diop).",
+          "Paragraphe modèle : « Tout d'abord, la lecture des œuvres littéraires africaines constitue un véritable miroir qui permet aux collégiens de mieux comprendre les réalités et les valeurs de leur société. En effet, à travers le destin des personnages, les écrivains mettent en lumière aussi bien la richesse de nos traditions que les défis posés par les changements modernes, invitant le jeune lecteur à réfléchir avec recul. Ainsi, dans Sous l'orage de Seydou Badian, le conflit entre le père Benfa, attaché au mariage arrangé, et sa fille Kany, qui aspire à choisir librement son avenir, aide les élèves à comprendre l'importance du dialogue entre les générations. Lire ces textes forme donc des jeunes à la fois lucides et enracinés dans leur culture. »"
         ],
         "necessite_schema": false
       },
       {
         "numero": 4,
-        "type": "Sujet_Examen",
-        "titre": "Dissertation complète - Sujet type BFEM",
-        "enonce": "Sujet : 'On dit souvent que l'école a pour unique mission de transmettre des savoirs techniques et scientifiques. Partagez-vous ce point de vue ?' Rédigez le plan détaillé (parties et sous-parties) ainsi que la conclusion.",
+        "type": "Approfondissement",
+        "titre": "Construire une transition et une conclusion complètes",
+        "enonce": "Vous traitez le sujet : « La solidarité traditionnelle disparaît-elle dans les grandes villes modernes ? »\nVous venez de terminer votre Partie I (qui montre que le rythme de vie urbain et l'individualisme affaiblissent parfois l'entraide) et vous allez rédiger votre Partie II (qui montre que de nouvelles formes de solidarité existent toujours en ville).\n1. Rédigez une phrase de transition entre la Partie I et la Partie II.\n2. Rédigez la conclusion complète du devoir (bilan + réponse à la problématique + ouverture).",
         "corrige_etapes": [
-          "I. Thèse : L'école transmet effectivement des compétences techniques indispensables au développement économique (sciences, mathématiques, insertion professionnelle).",
-          "II. Antithèse : Mais l'école ne saurait se limiter à cela ; elle a une mission fondamentale d'éducation civique, morale et d'éveil artistique (formation du citoyen, humanités).",
-          "III. Synthèse : La véritable mission de l'école réside dans l'alliance harmonieuse du savoir technique et de l'humanisme, formant ainsi un citoyen à la fois compétent et éclairé.",
-          "Conclusion (bilan et ouverture) : Bilan récapitulant les deux dimensions de l'enseignement ; ouverture sur le rôle de l'éducation informelle (famille, société) en complément de l'école."
+          "1. Transition modèle : « S'il est vrai que la vie rapide des grandes villes pousse parfois certains habitants au repli sur soi, il serait toutefois exagéré d'affirmer que l'esprit d'entraide a disparu, car la solidarité se manifeste encore sous des formes anciennes et nouvelles. »",
+          "2. Conclusion — Bilan et réponse : « En conclusion, l'urbanisation et les contraintes quotidiennes modifient incontestablement les relations de voisinage, mais elles ne font pas disparaître la solidarité. Qu'elle s'exprime à travers l'accueil chaleureux de la teranga, les tontines de quartier ou les cagnottes solidaires organisées par les jeunes, l'entraide demeure une valeur vivante dans nos villes. »",
+          "3. Ouverture ajoutée à la conclusion : « À l'ère des réseaux sociaux, on peut même se demander comment le numérique peut renforcer davantage ces élans de générosité au service des plus vulnérables. »"
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 5,
+        "type": "Sujet_Examen",
+        "titre": "Composition française BFEM (Plan dialectique) : La mission de l’école",
+        "enonce": "Sujet : « On entend souvent dire que l'école sert uniquement à obtenir un diplôme et à trouver un métier bien payé. Partagez-vous ce point de vue ? »\nRédigez une dissertation complète (introduction, deux parties argumentées avec exemples, transition et conclusion).",
+        "corrige_etapes": [
+          "Introduction modèle : Dans un contexte où les familles consentent de lourds sacrifices pour la scolarité de leurs enfants, la réussite professionnelle apparaît souvent comme le but principal des études. Beaucoup affirment ainsi que l'école aurait pour seule fonction d'offrir un diplôme et un emploi rémunérateur. Cette vision utilitaire suffit-elle à définir la véritable mission de l'école ? Nous verrons d'abord pourquoi la préparation à un métier constitue effectivement un objectif essentiel, puis nous montrerons que l'école a aussi un rôle irremplaçable dans la formation humaine et citoyenne.",
+          "Partie I — L'école prépare au métier et à l'autonomie : D'une part, il est légitime d'attendre de l'école qu'elle donne aux jeunes les compétences nécessaires pour exercer une profession et subvenir à leurs besoins. En effet, les savoirs scientifiques, techniques et linguistiques acquis du primaire au lycée ouvrent l'accès aux métiers qualifiés indispensables au développement du Sénégal. Par exemple, un élève qui travaille sérieusement en mathématiques, en sciences et en français pourra devenir médecin, ingénieur agronome, informaticien ou enseignant, assurant ainsi son indépendance financière et aidant sa famille. De plus, le diplôme sanctionne un effort régulier et rassure les employeurs sur les aptitudes du candidat.",
+          "Transition et Partie II — L'école forme avant tout un esprit libre et un citoyen : Cependant, réduire l'école à une simple usine à diplômes serait oublier sa dimension la plus noble. D'autre part, l'institution scolaire a pour mission fondamentale d'éveiller l'esprit critique, d'enrichir la culture générale et d'apprendre à vivre ensemble. En étudiant l'histoire, la géographie, l'éducation civique et la littérature, le collégien apprend à respecter les lois, à tolérer les différences et à défendre l'intérêt général. Ainsi, la lecture d'auteurs comme Mariama Bâ ou Léopold Sédar Senghor nourrit la sensibilité et le sens moral, bien au-delà de toute recherche de salaire. En outre, la vie quotidienne au collège — travail en groupe, clubs scolaires, respect du règlement — prépare les jeunes à devenir des citoyens responsables.",
+          "Conclusion modèle : En définitive, si l'école joue un rôle majeur dans l'insertion professionnelle et la réussite matérielle, sa vocation ne saurait s'y limiter. Elle est à la fois un tremplin vers le métier et un lieu d'épanouissement intellectuel, moral et civique. Former des travailleurs compétents mais aussi des citoyens honnêtes et éclairés : tel est le véritable défi de l'école d'aujourd'hui, un défi qu'elle ne peut relever pleinement qu'avec le soutien actif des familles."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Composition française BFEM (Plan thématique) : Les jeunes et l’environnement",
+        "enonce": "Sujet : « La protection de l'environnement est l'affaire de tous, et particulièrement des jeunes. Montrez pourquoi il est urgent de protéger notre cadre de vie, puis expliquez comment les collégiens peuvent agir concrètement au Sénégal. »\nRédigez une dissertation complète structurée selon un plan thématique en deux parties.",
+        "corrige_etapes": [
+          "Introduction modèle : Inondations pendant l'hivernage, accumulation de sachets plastiques dans les rues, recul des arbres et avancée de la mer sur nos côtes : les atteintes à l'environnement touchent directement notre quotidien au Sénégal. Face à cette situation préoccupante, la mobilisation de la jeunesse devient indispensable. Pourquoi est-il urgent de protéger notre cadre de vie, et quelles actions concrètes les collégiens peuvent-ils mener dès aujourd'hui ? Nous analyserons d'abord les raisons de cette urgence écologique, avant de présenter les gestes et initiatives à la portée des élèves.",
+          "Partie I — Pourquoi l'action écologique est urgente : Tout d'abord, la dégradation de l'environnement menace directement la santé des populations. En effet, les eaux stagnantes et les dépôts sauvages d'ordures favorisent la prolifération des moustiques responsables du paludisme ainsi que des maladies respiratoires ou digestives. Dans plusieurs quartiers urbains, l'obstruction des caniveaux par les déchets plastiques aggrave également les inondations lors des fortes pluies. Ensuite, la destruction de la nature compromet l'avenir économique du pays. La coupe abusive des arbres accélère la désertification dans le nord et le centre du Sénégal, appauvrissant les sols agricoles dont dépendent des milliers de familles. Protéger la nature, c'est donc protéger notre santé et nos ressources.",
+          "Transition et Partie II — Comment les collégiens peuvent agir concrètement : Face à ces dangers bien réels, les jeunes ne doivent pas attendre passivement que les adultes agissent seuls ; ils disposent de nombreux moyens d'action efficaces. En premier lieu, chaque collégien peut adopter des écogestes simples au quotidien : jeter ses déchets dans les poubelles, éviter de gaspiller l'eau et l'électricité à la maison comme à l'école, et réduire l'utilisation des sachets plastiques à usage unique. En second lieu, les élèves peuvent s'engager collectivement au sein de leur établissement et de leur quartier. Par exemple, créer un club environnement au collège permet d'organiser des campagnes de reboisement dans la cour scolaire pendant l'hivernage, de participer à des journées de nettoyage citoyen (« Set Setal ») et de sensibiliser les plus jeunes par des affiches ou des sketches.",
+          "Conclusion modèle : En somme, la préservation de l'environnement est une urgence vitale pour la santé, l'agriculture et l'avenir du Sénégal. Loin d'être impuissants, les collégiens peuvent devenir de véritables ambassadeurs de l'écologie grâce à leurs gestes quotidiens et à leur engagement collectif. C'est en unissant l'éducation des jeunes, la responsabilité des citoyens et le soutien des autorités locales que nous léguerons aux générations futures un pays plus vert et plus sain."
         ],
         "necessite_schema": false
       }
     ],
     "quiz": [
       {
-        "question": "Quel type de plan convient le mieux à un sujet formulé ainsi : 'Qu'en pensez-vous ?'",
+        "question": "Quelle est la première étape indispensable avant de rédiger une dissertation au BFEM ?",
         "options": [
-          "Un plan thématique",
+          "Commencer directement à écrire l'introduction au propre",
+          "Analyser attentivement les mots-clés et la consigne du sujet au brouillon",
+          "Recopier une dissertation apprise par cœur",
+          "Écrire la conclusion avant de lire le sujet"
+        ],
+        "correctIndex": 1,
+        "explanation": "Analyser le sujet et ses mots-clés au brouillon permet de comprendre exactement la question posée et d'éviter le hors-sujet."
+      },
+      {
+        "question": "Quel type de plan choisit-on pour le sujet : « Pensez-vous que l'école doive interdire totalement les téléphones portables ? »",
+        "options": [
+          "Un plan narratif",
           "Un plan dialectique",
-          "Un plan chronologique",
-          "Un plan géographique"
+          "Un plan descriptif",
+          "Un plan chronologique"
         ],
         "correctIndex": 1,
-        "explanation": "La formule 'Qu'en pensez-vous ?' invite à la discussion et à l'examen de pour et de contre, ce qui caractérise le plan dialectique."
+        "explanation": "La question « Pensez-vous que... ? » appelle un examen nuancé du pour et du contre, donc un plan dialectique."
       },
       {
-        "question": "Quelles sont les trois étapes fondamentales de l'introduction d'une dissertation ?",
+        "question": "Quel type de plan convient au sujet : « Analysez les causes de l'exode rural et ses conséquences sur les villes » ?",
         "options": [
-          "Résumé, critique, conclusion",
-          "Thèse, antithèse, synthèse",
-          "Amorce, problématique, annonce du plan",
-          "Exemple, explication, conclusion"
+          "Un plan thématique (ou analytique)",
+          "Un plan dialectique (oui / non)",
+          "Un plan poétique",
+          "Un plan dialogué"
         ],
-        "correctIndex": 2,
-        "explanation": "L'introduction classique comprend l'amorce (mise en contexte), la problématique (question posée) et l'annonce du plan."
+        "correctIndex": 0,
+        "explanation": "Le sujet propose déjà deux aspects complémentaires (causes puis conséquences) sans opposition de thèses : c'est un plan thématique/analytique."
       },
       {
-        "question": "Que doit contenir principalement l'antithèse dans un plan dialectique ?",
+        "question": "Dans l'introduction, quel est le rôle de l'amorce ?",
         "options": [
-          "Une simple répétition de la thèse",
-          "Des insultes envers les auteurs cités",
-          "Un point de vue nuancé ou contradictoire argumenté",
-          "Un résumé complet du roman étudié"
-        ],
-        "correctIndex": 2,
-        "explanation": "L'antithèse apporte un contre-point argumenté et étayé par des exemples pour battre en brèche ou nuancer la thèse initiale."
-      },
-      {
-        "question": "Quel est le rôle de la transition dans le développement ?",
-        "options": [
-          "Remplir des lignes pour atteindre la longueur exigée",
-          "Faire le bilan d'une partie et introduire la suivante",
-          "Donner la solution définitive au sujet dès le premier paragraphe",
-          "Remplacer l'introduction"
+          "Donner directement la conclusion du devoir",
+          "Amener le thème à partir d'un constat général ou d'un fait concret",
+          "Lister tous les exemples du développement",
+          "Donner une note au sujet"
         ],
         "correctIndex": 1,
-        "explanation": "La transition assure la liaison logique entre les grandes parties du devoir en résumant l'acquis et en posant la nouvelle étape."
+        "explanation": "L'amorce introduit progressivement le thème de manière pertinente avant de poser le sujet et la problématique."
       },
       {
-        "question": "Dans un paragraphe argumentatif, à quoi sert l'exemple ?",
+        "question": "Quelle formule d'amorce faut-il éviter dans une dissertation ?",
         "options": [
-          "À décorer la copie",
-          "À remplacer la rédaction de l'argument",
-          "À illustrer et à prouver la validité de l'argument théorique",
-          "À fatiguer le correcteur"
-        ],
-        "correctIndex": 2,
-        "explanation": "L'exemple est une preuve concrète (littéraire, historique ou sociale) qui donne corps et crédibilité à l'argument avancé."
-      },
-      {
-        "question": "Comment doit se terminer la conclusion d'une dissertation ?",
-        "options": [
-          "Par un point d'interrogation brutal sans réponse",
-          "Par une ouverture élargissant le débat",
-          "Par une récitation intégrale du poème étudié",
-          "Par la mention 'Fin du devoir'"
+          "« Aujourd'hui, le numérique transforme les habitudes des collégiens. »",
+          "« Depuis la nuit des temps, l'homme a toujours existé. »",
+          "« Au Sénégal, la question de la propreté urbaine mobilise de nombreux citoyens. »",
+          "« Dans de nombreux romans africains, le dialogue entre générations occupe une place centrale. »"
         ],
         "correctIndex": 1,
-        "explanation": "L'ouverture est la dernière étape de la conclusion ; elle élargit la perspective de réflexion vers un horizon plus vaste."
+        "explanation": "« Depuis la nuit des temps... » est un cliché vague et creux que les correcteurs déconseillent fortement."
+      },
+      {
+        "question": "Quels sont les trois éléments d'un paragraphe argumenté (méthode A-E-E) ?",
+        "options": [
+          "Auteur, Époque, Épilogue",
+          "Argument, Explication, Exemple",
+          "Amorce, Énumération, Excuse",
+          "Antithèse, Erreur, Évaluation"
+        ],
+        "correctIndex": 1,
+        "explanation": "Chaque paragraphe du développement énonce un argument, l'explique clairement puis l'illustre par un exemple concret."
+      },
+      {
+        "question": "Où place-t-on une phrase de transition dans une dissertation ?",
+        "options": [
+          "Avant le titre du devoir",
+          "Entre deux grandes parties du développement",
+          "Après la dernière phrase de la conclusion",
+          "Uniquement au brouillon"
+        ],
+        "correctIndex": 1,
+        "explanation": "La transition fait le pont entre la partie qui s'achève et la partie suivante."
+      },
+      {
+        "question": "Doit-on écrire les titres « Introduction », « I. Thèse », « II. Antithèse », « Conclusion » sur sa copie de dissertation ?",
+        "options": [
+          "Oui, en grosses lettres rouges",
+          "Non, on montre la structure par des sauts de lignes, des alinéas et des transitions",
+          "Uniquement pour l'introduction",
+          "Oui, suivis de numéros de page"
+        ],
+        "correctIndex": 1,
+        "explanation": "Une dissertation est un texte rédigé continu : sa structure apparaît grâce à la mise en page (alinéas, lignes sautées) et aux articulations rédigées."
+      },
+      {
+        "question": "Que doit contenir la conclusion d'une dissertation ?",
+        "options": [
+          "Un nouvel argument oublié dans le développement",
+          "Un bilan synthétique répondant à la problématique, suivi d'une ouverture",
+          "La recopie intégrale de l'introduction",
+          "Une liste de mots de vocabulaire"
+        ],
+        "correctIndex": 1,
+        "explanation": "La conclusion clôt la réflexion en dressant le bilan des parties, en répondant à la problématique et en ouvrant vers une perspective élargie."
+      },
+      {
+        "question": "Quelle œuvre étudiée au collège illustre particulièrement bien le conflit entre tradition et modernité ?",
+        "options": [
+          "Sous l'orage de Seydou Badian",
+          "Le dictionnaire Larousse",
+          "Un manuel de géométrie",
+          "Une notice de téléphone"
+        ],
+        "correctIndex": 0,
+        "explanation": "Sous l'orage de Seydou Badian met en scène le conflit de générations autour du mariage entre le père Benfa et sa fille Kany."
+      },
+      {
+        "question": "Que signifie l'expression « faire un hors-sujet » ?",
+        "options": [
+          "Écrire une introduction trop courte",
+          "Traiter un thème différent ou ne pas répondre à la question précise posée par le sujet",
+          "Utiliser des exemples sénégalais",
+          "Sauter une ligne entre les parties"
+        ],
+        "correctIndex": 1,
+        "explanation": "Le hors-sujet survient lorsqu'on s'éloigne de la consigne précise et qu'on répond à une autre question."
+      },
+      {
+        "question": "Quel pronom est généralement recommandé dans une dissertation pour exprimer une réflexion structurée ?",
+        "options": [
+          "Le « tu » familier",
+          "Le « nous » de modestie ou les tournures impersonnelles (« on constate », « il convient »)",
+          "Aucun pronom",
+          "Uniquement des abréviations"
+        ],
+        "correctIndex": 1,
+        "explanation": "Le « nous » (ou les tournures impersonnelles) donne un ton posé, rigoureux et adapté à l'examen du BFEM."
       }
     ],
     "fiche_memo": [
-      "La dissertation évalue la capacité à réfléchir et à argumenter avec méthode, et non à restituer passivement un cours.",
-      "Le plan dialectique comporte trois mouvements obligatoires : Thèse, Antithèse, Synthèse.",
-      "L'introduction suit l'ordre logique : Amorce, Problématique, Annonce du plan.",
-      "Un paragraphe argumentatif s'articule autour d'une idée directrice, d'une explication et d'un exemple précis.",
-      "La conclusion dresse un bilan des parties et s'achève par une ouverture pertinente.",
-      "L'utilisation d'exemples littéraires ou sociologiques précis est indispensable pour valider chaque argument."
+      "Toujours analyser le sujet au brouillon (mots-clés, reformulation, consigne) avant de rédiger pour éviter le hors-sujet.",
+      "Choisir le plan dialectique pour les sujets qui invitent au débat (« Qu'en pensez-vous ? », « Partagez-vous cet avis ? »).",
+      "Choisir le plan thématique/analytique pour les sujets qui demandent d'expliquer des aspects complémentaires (causes/solutions, rôles, avantages).",
+      "Rédiger l'introduction en 3 temps : amorce concrète, présentation du sujet et problématique, annonce du plan.",
+      "Bâtir chaque paragraphe du développement selon la méthode A-E-E : Argument + Explication + Exemple précis.",
+      "Relier les grandes parties par une phrase de transition qui résume la partie achevée et annonce la suivante.",
+      "Terminer par une conclusion en 2 temps : bilan répondant à la problématique + ouverture pertinente (sans nouvel argument).",
+      "Soigner la présentation : sauts de lignes, alinéas, zéro titre apparent (« I. », « Conclusion ») et 10 minutes de relecture."
     ],
     "lexique": [
       {
         "terme": "Dissertation",
-        "definition": "Exercice écrit consistant à traiter de manière méthodique et argumentée un sujet d'ordre littéraire, philosophique ou social."
+        "definition": "Devoir écrit organisé dans lequel on répond de façon personnelle et argumentée à une question de réflexion."
       },
       {
         "terme": "Problématique",
-        "definition": "Ensemble des questions posées par un sujet et qui orientent toute la réflexion du devoir."
+        "definition": "Question centrale formulée à partir du sujet, qui oriente l'ensemble du développement."
       },
       {
-        "terme": "Thèse",
-        "definition": "Première position ou point de vue défendu dans le cadre d'un plan dialectique."
+        "terme": "Amorce",
+        "definition": "Première phrase de l'introduction qui amène naturellement le thème du sujet."
       },
       {
-        "terme": "Antithèse",
-        "definition": "Point de vue opposé ou nuancé venant contredire ou compléter la thèse initiale."
+        "terme": "Plan dialectique",
+        "definition": "Plan de discussion confrontant deux points de vue complémentaires (part de vérité puis limites/antithèse) avant un bilan nuancé."
       },
       {
-        "terme": "Synthèse",
-        "definition": "Dépassement de la contradiction entre thèse et antithèse offrant une conclusion nuancée au problème posé."
+        "terme": "Plan thématique",
+        "definition": "Plan explicatif qui étudie successivement plusieurs aspects d'un même sujet (par exemple causes puis solutions)."
+      },
+      {
+        "terme": "Hors-sujet",
+        "definition": "Erreur grave consistant à développer des idées qui ne répondent pas à la question exacte posée par le sujet."
+      },
+      {
+        "terme": "Alinéa",
+        "definition": "Retrait de quelques carreaux en début de ligne qui signale visuellement le commencement d'un nouveau paragraphe."
       },
       {
         "terme": "Transition",
-        "definition": "Phrase ou paragraphe de liaison assurant la continuité logique entre deux grandes parties du devoir."
+        "definition": "Phrase reliant deux grandes parties en résumant la première et en introduisant la seconde."
       },
       {
         "terme": "Ouverture",
-        "definition": "Dernière phrase de la conclusion qui élargit la réflexion sur un nouveau questionnement connexe."
+        "definition": "Dernière phrase de la conclusion élargissant la réflexion vers une question voisine ou une perspective d'avenir."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Plans",
+        "front": "Quand utilise-t-on un plan dialectique plutôt qu'un plan thématique ?",
+        "back": "On utilise le plan dialectique quand le sujet invite à débattre (« Qu'en pensez-vous ? », « Partagez-vous cet avis ? »), et le plan thématique quand il demande d'expliquer plusieurs aspects (causes, conséquences, solutions)."
+      },
+      {
+        "tag": "Introduction",
+        "front": "Quelles sont les 3 étapes d'une introduction réussie au BFEM ?",
+        "back": "1. L'amorce (constat général). 2. La présentation du sujet et la problématique (question centrale). 3. L'annonce du plan."
+      },
+      {
+        "tag": "Paragraphe",
+        "front": "Que signifie la méthode A-E-E dans le développement ?",
+        "back": "Argument (idée principale) + Explication (pourquoi c'est vrai) + Exemple précis (fait concret ou référence littéraire)."
+      },
+      {
+        "tag": "Conclusion",
+        "front": "Que doit contenir la conclusion, et que doit-on éviter d'y mettre ?",
+        "back": "Elle contient un bilan répondant à la problématique suivi d'une ouverture. Il ne faut jamais y ajouter un nouvel argument."
+      },
+      {
+        "tag": "Présentation",
+        "front": "Faut-il écrire « I. Thèse » ou « Conclusion » dans sa copie de dissertation ?",
+        "back": "Non ! On ne met pas de titres apparents : on utilise des sauts de lignes, des alinéas et des phrases de transition."
+      },
+      {
+        "tag": "Exemples",
+        "front": "Citez deux œuvres étudiées au collège utiles pour illustrer une dissertation sur la société africaine.",
+        "back": "Sous l'orage de Seydou Badian (tradition et modernité) et Les Contes d'Amadou Koumba de Birago Diop (sagesse et transmission orale), ou Une si longue lettre de Mariama Bâ."
       }
     ],
     "metadata_future": {
       "wolof_pret": false
-    },
-    "partie": "Partie 3 : Expression écrite",
-    "resume_court": "Chapitre méthodologique complet sur la dissertation au BFEM : analyse de sujet, choix du plan (dialectique ou thématique), rédaction de l'introduction, des transitions, du développement et de la conclusion."
+    }
   },
   {
     "id": "3eme-fr-08-commentaire-compose",
     "niveau": "3eme",
-    "serie": "Tronc commun (BFEM)",
+    "serie": "Collège — BFEM",
     "matiere": "francais",
     "numero_chapitre": 8,
     "titre_chapitre": "Le commentaire composé",
     "duree_heures": 4,
+    "partie": "Partie 3 : Expression écrite",
+    "resume_court": "Initiation claire et progressive au commentaire composé en classe de 3ème : relier le fond et la forme, appliquer la règle d'or (Citer, Nommer, Interpréter), éviter la paraphrase et structurer un devoir en deux axes équilibrés.",
     "objectifs_pedagogiques": [
-      "Dégager deux ou trois grands axes d’analyse à partir d’un texte littéraire.",
-      "Associer toujours citations précises, procédés d’écriture et interprétation.",
-      "Rédiger l’introduction, un paragraphe de commentaire et la conclusion selon les normes du BFEM."
+      "Comprendre l'objectif du commentaire composé au collège : montrer comment les choix d'écriture (la forme) expriment le sens et les émotions (le fond).",
+      "Appliquer rigoureusement la règle d'or « Citer, Nommer le procédé, Interpréter » sans tomber dans la paraphrase.",
+      "Repérer les procédés essentiels au niveau 3ème : champs lexicaux, figures de style, temps verbaux, types de phrases et rythme.",
+      "Organiser ses observations en deux axes de lecture équilibrés et rédiger des paragraphes analytiques fluides.",
+      "Rédiger une introduction en quatre temps et une conclusion complète adaptées au niveau 3ème BFEM."
     ],
     "prerequis": [
-      "Identification des genres littéraires (roman, poème, théâtre)",
-      "Reconnaissance des figures de style fondamentales (métaphore, comparaison, personnification)",
-      "Analyse grammaticale et logique de la phrase"
+      "Distinguer les trois grands genres littéraires : récit (roman/conte), poésie et théâtre.",
+      "Reconnaître les figures de style de base (comparaison, métaphore, personnification, anaphore, hyperbole, antithèse).",
+      "Identifier un champ lexical et la valeur des principaux temps verbaux (imparfait, passé simple, présent)."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Quel est l'objectif principal d'un commentaire composé ?",
+        "options": [
+          "Raconter l'histoire du texte avec d'autres mots",
+          "Expliquer comment les procédés d'écriture de l'auteur mettent en valeur les thèmes et les émotions du texte",
+          "Résumer le texte en vingt mots maximum",
+          "Donner uniquement la biographie de l'auteur"
+        ],
+        "correctIndex": 1,
+        "explanation": "Le commentaire composé étudie ensemble le fond (ce que dit le texte) et la forme (comment l'auteur l'écrit pour produire un effet)."
+      },
+      {
+        "question": "Quelle est la règle d'or d'un paragraphe de commentaire composé ?",
+        "options": [
+          "Résumer, Recopier, Conclure",
+          "Citer, Nommer le procédé, Interpréter",
+          "Inventer, Décrire, Dialoguer",
+          "Lire, Souligner, Recopier sans guillemets"
+        ],
+        "correctIndex": 1,
+        "explanation": "Chaque remarque d'analyse doit s'appuyer sur une citation exacte entre guillemets, nommer le procédé utilisé et en expliquer l'effet (interprétation)."
+      },
+      {
+        "question": "Pourquoi la paraphrase est-elle considérée comme le principal défaut à éviter en commentaire composé ?",
+        "options": [
+          "Parce qu'elle est trop difficile à écrire",
+          "Parce qu'elle répète le contenu du texte sans analyser le travail d'écriture de l'auteur",
+          "Parce qu'elle utilise trop de figures de style",
+          "Parce qu'elle est trop courte"
+        ],
+        "correctIndex": 1,
+        "explanation": "Paraphraser, c'est redire platement ce que raconte le texte sans expliquer les procédés stylistiques ni leurs effets sur le lecteur."
+      }
     ],
     "sections": [
       {
-        "titre": "1. Qu'est-ce que le commentaire composé ?",
+        "titre": "1. S'initier au commentaire composé en classe de 3ème",
         "explication_complete": [
-          "Le commentaire composé est un exercice littéraire fondamental de l'épreuve de français au BFEM. Il consiste à étudier de manière méthodique un texte littéraire qu'il soit extrait d'un roman, d'un recueil de poésie ou d'une pièce de théâtre. Contrairement au résumé ou à la discussion, le commentaire composé n'est pas une simple paraphrase du texte.",
-          "Il exige de l'élève qu'il mène une réflexion ordonnée, démontrant comment l'auteur exprime une vision du monde, transmet des émotions ou défend des idées à travers l'alliance intime du fond et de la forme.",
-          "Le fond englobe les thèmes abordés, les sentiments exprimés, l'atmosphère et les intentions de l'auteur. La forme regroupe tous les choix d'écriture : le vocabulaire, la syntaxe, la versification dans un poème, les temps verbaux et les figures de style. Analyser un texte en commentaire composé, c'est refuser de séparer ce que l'auteur dit de la manière dont il le dit."
+          "En classe de 3ème, l'initiation au commentaire composé permet aux élèves de découvrir une nouvelle manière de lire les textes littéraires (extraits de romans, contes, poèmes ou scènes de théâtre). Contrairement au résumé qui condense des idées ou à la dissertation qui discute un thème général, le commentaire composé est un examen attentif d'un texte précis pour comprendre comment l'auteur parvient à émouvoir, faire rire, convaincre ou faire rêver son lecteur.",
+          "Le principe fondamental de cet exercice est l'union constante du fond et de la forme. Le fond désigne tout ce que le texte exprime : le thème principal, les sentiments des personnages, l'atmosphère d'un lieu ou le message de l'auteur. La forme désigne tous les outils de langue choisis par l'écrivain : le vocabulaire (champs lexicaux), les figures de style, la ponctuation, les temps verbaux ou encore la musique des vers dans un poème.",
+          "Commenter un texte, c'est donc répondre en permanence à une double question : « Que veut exprimer l'auteur ? » et « Par quels moyens d'écriture y parvient-il ? ». Si vous expliquez seulement l'histoire sans regarder les mots employés, vous tombez dans la paraphrase. À l'inverse, si vous relevez des figures de style sans expliquer à quoi elles servent, vous faites un catalogue mécanique sans intérêt.",
+          "Au niveau du collège (3ème BFEM), on n'attend pas une étude savante ni un vocabulaire complexe : on attend avant tout une lecture sensible, juste et organisée, capable de montrer sur deux grands axes simples comment un passage produit un effet précis sur le lecteur."
         ],
         "encadres": [
           {
             "type": "REGLE",
-            "titre": "Définition fondamentale du commentaire composé",
-            "contenu": "Le commentaire composé est l'étude méthodique d'un texte littéraire visant à expliquer comment la forme (les procédés d'écriture) sert le fond (les thèmes et le sens du texte) à travers un plan structuré en axes de lecture."
+            "titre": "Ne jamais séparer le fond et la forme",
+            "contenu": "Un bon commentaire ne fait jamais une partie sur « le fond » et une autre sur « la forme ». Dans chaque paragraphe, vous expliquez une idée ou une émotion (le fond) en vous appuyant directement sur les procédés d'écriture du texte (la forme)."
           },
           {
             "type": "ATTENTION",
-            "titre": "Pièges à éviter dans l'approche du texte",
-            "contenu": "Ne faites jamais de paraphrase, c'est-à-dire une simple redite du texte avec d'autres mots. Ne dressez pas non plus un catalogue de figures de style sans expliquer à quoi elles servent pour la compréhension du sens."
+            "titre": "Paraphrase vs Analyse littéraire",
+            "contenu": "- Paraphrase (à éviter) : « Le texte dit que le soleil brûle la terre sèche et que les paysans sont tristes. »\n- Analyse (attendue) : « Par la métaphore d'un « soleil de feu » et le champ lexical de l'aridité (« craquelée », « poussière »), l'auteur met en relief la violence de la sécheresse qui accable les paysans. »"
           }
         ],
         "formules": []
       },
       {
-        "titre": "2. La règle d'or : Citer, Nommer, Interpréter",
+        "titre": "2. Lecture au brouillon et règle d'or : Citer, Nommer, Interpréter",
         "explication_complete": [
-          "La réussite d'un paragraphe de commentaire composé repose sur une démarche rigoureuse que l'on nomme la règle d'or. Chaque argument avancé pour soutenir votre axe de lecture doit obligatoirement s'appuyer sur cette triple démarche analytique.",
-          "Premièrement, il faut citer le texte. La citation est la preuve matérielle de ce que vous avancez ; elle doit être exacte, courte et placée entre guillemets. Deuxièmement, il faut nommer précisément le procédé d'écriture employé par l'auteur (champ lexical, nature grammaticale particulière, figure de style, ponctuation expressive).",
-          "Troisièmement, et c'est le moment le plus important, il faut interpréter ce procédé. Il s'agit de répondre à la question : pourquoi l'auteur a-t-il utilisé ce procédé précis à cet endroit exact du texte, et quel effet cela produit-il sur le lecteur ?"
+          "Pour réussir un commentaire composé, tout commence par un bon travail d'observation au brouillon. Lisez le texte deux ou trois fois en notant vos premières impressions : quelle est l'atmosphère du passage (joie, nostalgie, tension, admiration) ? Quels sont les deux grands thèmes qui ressortent ? Ensuite, cherchez dans le texte les indices précis qui justifient ces impressions.",
+          "Au niveau 3ème, cinq grandes familles de procédés suffisent largement pour mener une analyse riche et convaincante : (1) le lexique (champs lexicaux, mots mélioratifs ou péjoratifs), (2) les figures de style (comparaison, métaphore, personnification, anaphore, hyperbole, antithèse), (3) la grammaire et les temps verbaux (imparfait descriptif, passé simple soudain, présent de vérité générale), (4) la ponctuation et les types de phrases (exclamations, questions rhétoriques, phrases courtes qui accélèrent le rythme), et (5) les marques propres au genre (rimes et strophes en poésie ; didascalies et répliques rapides au théâtre).",
+          "Une fois vos indices repérés, chaque remarque rédigée dans votre devoir doit appliquer la règle d'or en trois temps : Citer, Nommer, Interpréter. D'abord, on cite brièvement le texte entre guillemets (un mot, une expression ou un court vers, jamais un paragraphe entier). Ensuite, on nomme avec précision le procédé utilisé par l'auteur. Enfin — et c'est l'étape la plus valorisée — on interprète, c'est-à-dire qu'on explique l'effet produit et le sens profond de ce choix.",
+          "Pour rendre vos phrases fluides et naturelles, variez les verbes d'interprétation : « traduit », « met en valeur », « souligne », « exprime », « suggère », « renforce l'impression de... ». Ce réflexe simple transforme immédiatement une remarque scolaire en une véritable analyse littéraire."
         ],
         "encadres": [
           {
             "type": "METHODE",
-            "titre": "La trilogie analytique indispensable",
-            "contenu": "1. Citer : Intégrer un extrait textuel précis entre guillemets.\n2. Nommer : Identifier la nature du procédé (ex : anaphore, champ lexical de la nostalgie).\n3. Interpréter : Expliquer la portée esthétique, psychologique ou philosophique de ce choix d'écriture."
+            "titre": "La règle d’or : Citer -> Nommer -> Interpréter",
+            "contenu": "1. Citer : intégrer une courte citation exacte entre guillemets.\n2. Nommer : identifier le procédé d'écriture (champ lexical, métaphore, anaphore, ponctuation exclamative...).\n3. Interpréter : expliquer pourquoi l'auteur a fait ce choix et quel effet il produit sur le lecteur."
           },
           {
             "type": "EXEMPLE_RESOLU",
-            "titre": "Application de la règle d'or sur un vers poétique",
-            "contenu": "Extrait : \"Le soleil brille sur les toits de Dakar.\"\n- Citation : \"Le soleil brille\"\n- Procédé : Emploi d'un verbe d'état à valeur d'action et du champ lexical de la lumière.\n- Interprétation : Ce choix traduit l'optimisme du poète et l'éclat matinal qui insuffle une énergie vitale à la cité.",
-            "conclusion": "La combinaison de la citation, du nom du procédé et de l'interprétation garantit la validité de l'argument."
+            "titre": "Application de la règle d’or sur une phrase de récit",
+            "contenu": "Extrait : « Les premières gouttes tambourinaient joyeusement sur les toits de tôle, réveillant tout le village. »\nAnalyse : Grâce à la personnification contenue dans les verbes « tambourinaient » et « réveillant », renforcée par l'adverbe mélioratif « joyeusement », l'auteur présente l'arrivée de la pluie comme une véritable fête musicale qui redonne vie au village."
           }
         ],
         "formules": []
       },
       {
-        "titre": "3. Plan d'ensemble et construction des axes",
+        "titre": "3. Organiser son devoir en deux axes de lecture équilibrés",
         "explication_complete": [
-          "Une fois le texte lu et analysé au brouillon, vous devez regrouper vos observations en deux ou trois centres d'intérêt majeurs que l'on appelle des axes de lecture. Ces axes constituent la charpente de votre devoir.",
-          "Chaque axe doit être clairement formulé dans son titre et correspondre à une grande idée directrice. Par exemple, dans un poème lyrique, le premier axe peut étudier l'expression de la souffrance du poète, tandis que le second axe met en lumière la beauté salvatrice de la nature.",
-          "Il est impératif d'équilibrer les parties de votre devoir : chaque axe doit comporter le même nombre de sous-parties (généralement deux paragraphes argumentés)."
+          "Une fois vos relevés terminés au brouillon, il ne faut surtout pas commenter le texte ligne par ligne dans l'ordre du début à la fin : ce serait une explication linéaire, pas un commentaire composé. Dans un commentaire composé, on regroupe ses observations par grandes idées directrices appelées « axes de lecture ».",
+          "En classe de 3ème, un plan en deux grands axes équilibrés est le format le plus clair et le plus efficace. Chaque axe correspond à une grande facette du texte. Par exemple, devant un texte décrivant une sécheresse au Sahel, le premier axe peut étudier « Le tableau d'une nature hostile et écrasante » et le second axe « Le courage et la dignité des paysans face à l'épreuve ». On passe ainsi de l'aspect le plus visible vers le sens le plus profond du texte.",
+          "Chaque axe se divise en deux paragraphes (deux sous-parties) qui approfondissent l'idée générale. Un paragraphe de commentaire commence par une phrase qui annonce clairement la sous-idée, puis enchaîne deux ou trois analyses construites selon la règle « Citer, Nommer, Interpréter », et se clôt par une courte phrase de bilan partiel.",
+          "N'oubliez pas d'insérer une phrase de transition entre votre premier axe et votre second axe. Elle résume ce que le premier axe a mis en lumière et montre comment le texte révèle une seconde dimension tout aussi importante. Cette architecture donne à votre copie une cohérence remarquable."
         ],
         "encadres": [
           {
             "type": "REGLE",
-            "titre": "Structure type d'un devoir de commentaire composé",
-            "contenu": "1. Introduction : Amener le texte, situer l'auteur et l'œuvre, présenter le texte, formuler la problématique et annoncer le plan.\n2. Développement : Deux ou trois axes, chacun subdivisé en sous-parties.\n3. Conclusion : Bilan synthétique et ouverture culturelle ou littéraire."
+            "titre": "Schéma d’un développement en 2 axes (niveau 3ème)",
+            "contenu": "- Axe I : Idée générale 1 -> Paragraphe 1 (sous-idée A + citations/procédés/interprétations) + Paragraphe 2 (sous-idée B + citations/procédés/interprétations).\n- Transition courte.\n- Axe II : Idée générale 2 -> Paragraphe 1 (sous-idée A) + Paragraphe 2 (sous-idée B)."
+          },
+          {
+            "type": "EXEMPLE_RESOLU",
+            "titre": "Exemple de deux axes sur un poème nostalgique",
+            "contenu": "Texte : Un poème où un jeune étudiant à Dakar évoque son village natal en Casamance.\n- Axe I : L'expression d'une nostalgie douloureuse liée à l'éloignement (A. Le manque affectif ; B. Le contraste entre le bruit de la ville et le calme du village).\n- Axe II : Un chant d'amour lumineux célébrant les racines (A. La beauté poétique des paysages ; B. La mémoire des ancêtres comme source de force)."
           }
         ],
         "formules": []
       },
       {
-        "titre": "4. Rédaction de l'introduction et de la conclusion",
+        "titre": "4. Rédiger l'introduction et la conclusion d'un commentaire au BFEM",
         "explication_complete": [
-          "L'introduction est la vitrine de votre copie ; elle doit être rédigée entièrement au brouillon avant d'être reportée au propre. Elle se compose de quatre étapes progressives : l'amentation, qui consiste à éveiller l'intérêt du lecteur par une considération générale sur l'œuvre ou le thème ; la présentation de l'auteur et du texte (titre, date, source) ; la formulation de la problématique, qui est la question centrale à laquelle le devoir va répondre ; et enfin l'annonce du plan.",
-          "La conclusion, quant à elle, vient clore le devoir en deux mouvements distincts : le bilan, qui résume brièvement les grands résultats de l'analyse menée dans les axes, et l'ouverture, qui élargit la perspective vers une autre œuvre du même auteur ou un thème littéraire connexe."
+          "L'introduction du commentaire composé se rédige en un seul paragraphe fluide qui suit quatre étapes précises. Première étape : l'amorce, qui situe brièvement le thème général ou le genre littéraire du texte. Deuxième étape : la présentation précise du texte support, en indiquant le nom de l'auteur, le titre de l'œuvre (souligné sur une copie manuscrite), la date si elle est fournie et une phrase très courte résumant la situation de l'extrait.",
+          "Troisième étape : la problématique. C'est la question centrale à laquelle votre commentaire va répondre ; elle commence souvent par « Comment l'auteur parvient-il à... ? » ou « En quoi ce texte... ? ». Quatrième étape : l'annonce du plan, qui présente clairement vos deux axes de lecture sans écrire de chiffres ni de titres rigides.",
+          "La conclusion, rédigée elle aussi en un seul paragraphe, comporte deux temps essentiels. D'abord, le bilan synthétique : il rassemble en trois ou quatre lignes les grandes découvertes de vos deux axes et répond explicitement à la problématique posée dans l'introduction. On y souligne l'originalité ou la réussite littéraire de l'extrait.",
+          "Ensuite vient l'ouverture : une phrase finale qui rapproche le texte d'une autre œuvre étudiée en classe portant sur un thème proche (par exemple la nature, l'enfance, le courage ou les traditions), ou qui élargit la réflexion sur le pouvoir de la littérature. Comme pour la dissertation, ne mettez jamais les mots « Introduction », « Axe I » ou « Conclusion » en titre sur votre copie propre."
         ],
         "encadres": [
           {
             "type": "METHODE",
-            "titre": "Les étapes incontournables de l'introduction",
-            "contenu": "- Amener le sujet par une amorce pertinente.\n- Présenter le texte (auteur, titre, date, contexte).\n- Énoncer la problématique sous forme de question.\n- Annoncer clairement les axes de lecture retenus."
+            "titre": "Les 4 temps de l’introduction du commentaire",
+            "contenu": "1. Amorce : situer le thème ou le genre.\n2. Présentation : auteur, titre de l'œuvre (souligné), nature du passage et situation.\n3. Problématique : question centrale reliant fond et forme.\n4. Annonce du plan : présenter sobrement les deux axes de lecture."
+          },
+          {
+            "type": "ATTENTION",
+            "titre": "Respecter la typographie des titres et citations",
+            "contenu": "Sur votre copie manuscrite, soulignez toujours le titre d'un livre (ex. : L'Enfant noir) et placez entre guillemets le titre d'un poème ou d'un chapitre ainsi que toutes vos citations exactes du texte. Si vous coupez un passage dans une citation, utilisez des crochets avec trois points : [...]."
           }
         ],
         "formules": []
@@ -7269,248 +8645,436 @@ export const GENERATED_CHAPTERS_RAW = [
       {
         "numero": 1,
         "type": "Application",
-        "titre": "Identification des constituants de la règle d'or",
-        "enonce": "Soit l'extrait suivant d'un roman sénégalais : \"La vieille horloge égrenait le temps avec une lenteur implacable dans la pièce sombre.\" Identifiez la citation, nommez le procédé stylistique et proposez une interprétation de cet extrait en trois lignes.",
+        "titre": "Appliquer la règle d’or : Citer, Nommer, Interpréter",
+        "enonce": "Appliquez la règle « Citer, Nommer, Interpréter » sur chacun des deux courts extraits suivants :\nA) « Au marché Sandaga, les voix s'entrecroisaient comme les vagues d'un océan infatigable. »\nB) « Mon village, mon enfance, mon refuge : jamais la grande ville n'effacera ton visage de ma mémoire. »",
         "corrige_etapes": [
-          "1. Relever la citation exacte : \"la vieille horloge égrenait le temps avec une lenteur implacable\".",
-          "2. Nommer le procédé : Utilisation d'une personnification (\"égrenait\", \"implacable\") associée au champ lexical du temps et de la lourdeur.",
-          "3. Interpréter : Ce procédé anthropomorphique traduit l'angoisse du personnage et l'atmosphère pesante de solitude qui règne dans la pièce."
+          "Extrait A — Citation : « les voix s'entrecroisaient comme les vagues d'un océan infatigable ». Procédé : comparaison (introduite par « comme ») associée à une hyperbole (« océan infatigable »). Interprétation : cette image marine met en relief l'animation incessante, l'énergie débordante et la vitalité collective du marché.",
+          "Extrait B — Citation : « Mon village, mon enfance, mon refuge ». Procédé : anaphore du déterminant possessif « mon » et gradation affective, suivies d'une personnification (« ton visage »). Interprétation : l'auteur exprime un attachement profond et intime à sa terre natale, perçue comme un être cher qui le protège malgré l'éloignement."
         ],
         "necessite_schema": false
       },
       {
         "numero": 2,
         "type": "Application",
-        "titre": "Formulation d'une problématique littéraire",
-        "enonce": "À partir d'un poème évoquant la nostalgie du village natal par un étudiant expatrié à Dakar, formulez une problématique pertinente en lien avec la dualité entre tradition et modernité.",
+        "titre": "Distinguer paraphrase et véritable analyse",
+        "enonce": "On étudie la phrase suivante : « La nuit tombait brusquement, avalant les cases, les sentiers et jusqu'au moindre murmure. »\nParmi les trois propositions ci-dessous, indiquez laquelle relève de la paraphrase, laquelle est un simple catalogue technique, et laquelle constitue une vraie analyse de commentaire composé. Justifiez votre choix.\n1. « Le texte raconte qu'il fait nuit très vite et qu'on ne voit plus les cases ni les chemins et qu'il n'y a plus de bruit. »\n2. « Il y a un adverbe (« brusquement »), un participe présent (« avalant ») et une énumération. »\n3. « Par la personnification de la nuit qui « avale » le paysage et l'énumération (« les cases, les sentiers et jusqu'au moindre murmure »), l'auteur crée une atmosphère soudaine de silence et de mystère. »",
         "corrige_etapes": [
-          "1. Analyser le thème central : L'arrachement aux racines terriennes face à l'attrait de la grande ville.",
-          "2. Interroger la forme : Comment le poète traduit-il cette douleur intime à travers l'imagerie paysagère ?",
-          "3. Rédiger la problématique : En quoi ce poème constitue-t-il à la fois l'expression d'une nostalgie douloureuse et un chant d'amour vibrant adressé au terroir d'origine ?"
+          "Proposition 1 : Paraphrase. Elle se contente de redire ce qui se passe avec des mots plus plats, sans mentionner aucun procédé d'écriture.",
+          "Proposition 2 : Catalogue technique. Elle nomme des outils grammaticaux mais n'explique absolument pas leur effet ni leur sens.",
+          "Proposition 3 : Vraie analyse de commentaire composé. Elle réunit exactement les trois temps de la règle d'or : citation (« avalant », « les cases, les sentiers... »), nom des procédés (personnification, énumération) et interprétation (atmosphère soudaine de silence et de mystère)."
         ],
         "necessite_schema": false
       },
       {
         "numero": 3,
         "type": "Approfondissement",
-        "titre": "Construction d'un plan détaillé en deux axes",
-        "enonce": "Vous disposez d'un texte théâtral mettant en scène un conflit de générations entre un père attaché aux traditions rurales à Foundiougne et son fils influencé par la vie urbaine. Proposez un plan détaillé en deux axes avec les titres des parties.",
+        "titre": "Bâtir un plan en deux axes sur une scène de théâtre",
+        "enonce": "Vous devez commenter une scène de théâtre où un père, cultivateur attaché aux coutumes dans son village près de Kaolack, discute vivement avec sa fille, collégienne brillante qui souhaite poursuivre ses études au lycée en ville. Le texte comporte de nombreuses phrases exclamatives, des répliques courtes qui s'interrompent, le champ lexical du devoir familial chez le père et celui de l'avenir et de la liberté chez la fille.\nProposez une problématique et un plan détaillé en deux axes équilibrés (avec deux sous-parties par axe).",
         "corrige_etapes": [
-          "1. Axe 1 : L'expression théâtrale d'un fossé culturel et générationnel (A. L'ancrage rigide du père dans les valeurs ancestrales. B. L'affirmation des aspirations modernes du fils).",
-          "2. Axe 2 : La portée dramatique et morale du dialogue (A. La tension psychologique rendue par les didascalies et les interjections. B. Vers une tentative de conciliation ou de rupture inévitable)."
+          "Problématique : Comment cette scène de théâtre met-elle en lumière le choc entre deux visions du monde tout en laissant entrevoir l'affection qui unit le père et sa fille ?",
+          "Axe I — La mise en scène d'un vif conflit de générations : (A) L'attachement ferme du père aux traditions, visible à travers le champ lexical du devoir familial et les phrases impératives ; (B) La détermination moderne de la fille, exprimée par le champ lexical de l'avenir et les réponses fermes.",
+          "Axe II — Une tension dramatique porteuse d'émotion et d'espoir : (A) Un rythme haletant créé par les répliques brèves, les interruptions et les exclamations ; (B) Au-delà de la dispute, un dialogue sincère qui montre le respect mutuel et l'aspiration à concilier famille et réussite scolaire."
         ],
         "necessite_schema": false
       },
       {
         "numero": 4,
-        "type": "Sujet_Examen",
-        "titre": "Rédaction d'une introduction type BFEM",
-        "enonce": "Rédigez l'introduction complète d'un commentaire composé portant sur un texte romanesque décrivant la sécheresse dans le Sahel et son impact sur la vie des paysans.",
+        "type": "Approfondissement",
+        "titre": "Rédiger un paragraphe de commentaire sur un court poème",
+        "enonce": "Lisez cette strophe évoquant la fin de la saison sèche :\n« Enfin le ciel se couvre d'un manteau d'encre grise,\nLe vent frais du matin chasse la lourde brise,\nLa terre ouvre ses bras au cadeau des nuages,\nEt le rire des enfants résonne dans le village. »\nRédigez un paragraphe complet de commentaire (8 à 10 lignes) pour montrer comment le poète exprime le soulagement et la joie face à l'arrivée de la pluie.",
         "corrige_etapes": [
-          "1. Amorce : Évoquer la fragilité de l'agriculture sahélienne soumise aux aléas climatiques.",
-          "2. Présentation : Introduire l'extrait du roman sénégalais, auteur, titre et date.",
-          "3. Problématique : Comment l'auteur parvient-il à transformer une catastrophe naturelle en un tableau tragique et poétique de la résistance paysanne ?",
-          "4. Annonce du plan : Dans un premier temps, nous étudierons la représentation saisissante d'une nature hostile, puis dans un second temps, la mise en valeur de la dignité humaine face à l'adversité."
+          "Repérage au brouillon : adverbe « Enfin » (soulagement attendu), métaphore « manteau d'encre grise », contraste « vent frais » / « lourde brise », personnification « La terre ouvre ses bras », métaphore « cadeau des nuages », notation sonore joyeuse « le rire des enfants résonne ».",
+          "Paragraphe modèle rédigé : « Dans cette strophe, le poète traduit avec émotion le soulagement et la joie collective que suscite l'arrivée tant attendue de l'hivernage. Dès le premier mot, l'adverbe « Enfin » marque la fin d'une longue attente et libère une impression de délivrance. Ce changement climatique est rendu sensible par l'antithèse entre le « vent frais » et la « lourde brise » de la saison sèche. De plus, la nature semble accueillir cette pluie avec gratitude grâce à la personnification « La terre ouvre ses bras » et à la métaphore méliorative du « cadeau des nuages », qui présente l'eau comme une richesse précieuse. Enfin, le dernier vers élargit ce bonheur à toute la communauté humaine en faisant entendre « le rire des enfants » qui « résonne dans le village », transformant l'averse en une véritable fête partagée. »"
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 5,
+        "type": "Sujet_Examen",
+        "titre": "Sujet type BFEM : Commentaire composé complet (Récit sur l’hivernage)",
+        "enonce": "Texte support : « Depuis des semaines, le soleil écrasait la plaine sans pitié. Les herbes jaunies craquaient sous les pas, et les champs attendaient en silence la promesse du ciel. Pourtant, chaque matin, le vieux Samba repartait vers sa parcelle, la houe sur l'épaule, le dos droit malgré la fatigue. Ses mains calleuses préparaient la terre avec une patience infinie. Soudain, un soir de juillet, un grondement lointain fit lever tous les visages. L'odeur humide de la terre mouillée envahit les concessions. Samba sourit doucement : la saison de l'espoir venait de commencer. »\nConsigne : Faites le commentaire composé de ce texte en étudiant d'abord la dureté de l'attente face à une nature sèche, puis la dignité du paysan et le retour de l'espoir.",
+        "corrige_etapes": [
+          "Introduction modèle : Dans la littérature africaine, la terre et le rythme des saisons occupent une place essentielle, car ils conditionnent la vie des campagnes. Cet extrait narratif met en scène le vieux Samba, un paysan confronté à la fin pénible de la saison sèche juste avant l'arrivée des premières pluies de juillet. Comment ce court récit parvient-il à rendre sensible l'épreuve de la sécheresse tout en célébrant le courage silencieux du cultivateur ? Nous étudierons dans un premier temps la peinture d'une nature accablante, puis dans un second temps la dignité persévérante de Samba couronnée par le retour de l'espoir.",
+          "Axe I rédigé : Dès l'ouverture du passage, l'auteur dresse le tableau d'une nature hostile qui met les hommes à rude épreuve. La violence du climat est traduite par la personnification du soleil qui « écrasait la plaine sans pitié », donnant à l'astre l'apparence d'un adversaire cruel. Le champ lexical de l'aridité et de la durée (« Depuis des semaines », « herbes jaunies », « craquaient ») renforce cette impression de souffrance et d'épuisement. Par ailleurs, la nature elle-même semble suspendue dans une attente inquiète, comme le montre la seconde personnification des « champs » qui « attendaient en silence la promesse du ciel ». L'imparfait descriptif (« écrasait », « craquaient », « attendaient ») prolonge encore ce temps pénible qui paraît interminable.",
+          "Transition et Axe II rédigés : Toutefois, loin de céder au découragement devant cette chaleur accablante, le personnage principal incarne la force tranquille du travail et la confiance en l'avenir. L'adverbe d'opposition « Pourtant » marque d'emblée la résistance morale de Samba. Son portrait met en valeur sa noblesse et sa ténacité à travers des détails concrets : « le dos droit malgré la fatigue », ses « mains calleuses » façonnées par le labeur, et l'hyperbole d'une « patience infinie ». Ce courage trouve sa récompense dans la seconde moitié du texte, introduite par l'adverbe « Soudain » et le passage au passé simple (« fit lever », « envahit », « sourit »), qui marquent une rupture heureuse. Les sensations auditives et olfactives (« grondement lointain », « odeur humide de la terre mouillée ») éveillent la joie collective, résumée par la métaphore finale de « la saison de l'espoir ».",
+          "Conclusion modèle : En définitive, ce récit sobre et expressif réussit à opposer la rudesse de la saison sèche à la grandeur silencieuse du paysan. Grâce au jeu des temps verbaux, aux personnifications de la nature et aux notations sensorielles, l'auteur transforme un moment ordinaire de la vie rurale en un hommage vibrant au courage et à l'espérance. Ce portrait plein de respect rappelle la manière dont des écrivains comme Camara Laye ou Birago Diop célèbrent la dignité des travailleurs de la terre."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Sujet type BFEM : Commentaire composé complet (Poème sur la terre natale)",
+        "enonce": "Texte support (poème) :\n« Ô terre de mes pères, berceau de sable d'or,\nSous l'ombre du baobab où veille encore l'histoire,\nTes chants du crépuscule apaisent mon effort,\nEt gravent dans mon cœur une douce mémoire.\n\nMême loin de tes fleuves, au milieu des grands murs,\nJe garde ton soleil comme une flamme vive ;\nTu guides tous mes pas sur les chemins obscurs,\nÔ mère généreuse où mon âme survit. »\nConsigne : Rédigez un commentaire composé de ce poème en montrant comment le poète célèbre la beauté de sa terre natale et en fait une source de force intérieure.",
+        "corrige_etapes": [
+          "Introduction modèle : Le thème du lien profond avec la terre natale inspire de nombreux poètes africains qui chantent leurs racines avec émotion. Ce poème composé de deux quatrains en alexandrins est un hommage lyrique adressé par un locuteur éloigné à son pays d'origine. Comment le poète exprime-t-il à la fois son admiration pour son terroir et le réconfort qu'il y puise loin de chez lui ? Nous verrons d'abord que le poème célèbre une terre belle et chargée d'histoire, avant de montrer que ce pays natal devient un guide moral dans l'éloignement.",
+          "Axe I rédigé : Le poète dresse avant tout un portrait lumineux et respectueux de sa terre natale. Dès le premier vers, l'apostrophe lyrique « Ô terre de mes pères » place le texte sous le signe du recueillement et de la filiation. La métaphore précieuse du « berceau de sable d'or » unit la tendresse de l'enfance à l'éclat du paysage africain. De plus, l'évocation du « baobab où veille encore l'histoire » associe l'arbre emblématique du Sénégal à la mémoire des ancêtres grâce à une personnification solennelle. La douceur de ce lieu est enfin renforcée par la musicalité des « chants du crépuscule » et l'adjectif mélioratif « douce mémoire », qui transforment le terroir en un refuge harmonieux.",
+          "Transition et Axe II rédigés : Mais cet attachement ne reste pas un simple souvenir du passé : il devient une véritable force vivante lorsque le poète se trouve exilé loin des siens. Dans le second quatrain, l'antithèse entre « tes fleuves » (espace ouvert et naturel) et « les grands murs » (univers fermé de la ville étrangère) souligne la douleur de la séparation. Face à cette solitude, le souvenir du pays apporte lumière et courage, comme l'exprime la comparaison « Je garde ton soleil comme une flamme vive ». Enfin, la personnification maternelle finale (« Ô mère généreuse ») et le verbe d'action « Tu guides tous mes pas sur les chemins obscurs » montrent que les valeurs reçues dans l'enfance éclairent et soutiennent le poète dans les moments difficiles.",
+          "Conclusion modèle : En conclusion, ce poème émouvant unit la beauté des paysages africains à la force intime des racines. Par ses apostrophes lyriques, ses métaphores lumineuses et l'image protectrice de la mère, l'auteur prouve que l'on peut vivre loin de sa terre natale sans jamais perdre ce qu'elle nous a transmis. Cette célébration fidèle du terroir fait écho aux grands poèmes de Léopold Sédar Senghor dédiés à son royaume d'enfance à Joal."
         ],
         "necessite_schema": false
       }
     ],
     "quiz": [
       {
-        "question": "Qu'est-ce que le commentaire composé ?",
+        "question": "Dans un commentaire composé, que désigne le mot « fond » ?",
         "options": [
-          "Un résumé détaillé du texte",
-          "L'étude méthodique d'un texte littéraire reliant le fond et la forme",
-          "Une biographie de l'auteur du texte",
-          "Une discussion critique sur les idées de l'auteur"
+          "Les rimes et le nombre de syllabes",
+          "Les thèmes, les idées, les sentiments et le message du texte",
+          "Uniquement la ponctuation",
+          "La taille de l'écriture sur la copie"
         ],
         "correctIndex": 1,
-        "explanation": "Le commentaire composé analyse conjointement les thèmes (fond) et les choix d'écriture (forme)."
+        "explanation": "Le fond regroupe le sens, les thèmes et les émotions exprimés dans le texte ; la forme regroupe les procédés d'écriture."
       },
       {
-        "question": "Quelle est la règle d'or du commentaire composé ?",
+        "question": "Dans un commentaire composé, que désigne le mot « forme » ?",
         "options": [
-          "Paraphraser, Résumer, Conclure",
-          "Citer, Nommer le procédé, Interpréter",
-          "Inventer, Imaginer, Raconter",
-          "Critiquer, Juger, Noter"
+          "Les choix d'écriture : vocabulaire, figures de style, syntaxe, temps verbaux, rythme",
+          "La morale de l'histoire uniquement",
+          "La date de naissance de l'auteur",
+          "Le nombre de pages du livre"
+        ],
+        "correctIndex": 0,
+        "explanation": "La forme correspond à l'ensemble des moyens linguistiques et stylistiques utilisés par l'auteur."
+      },
+      {
+        "question": "Quelle est la troisième étape — la plus importante — de la règle d'or « Citer, Nommer, ... » ?",
+        "options": [
+          "Recopier",
+          "Interpréter",
+          "Résumer",
+          "Traduction"
         ],
         "correctIndex": 1,
-        "explanation": "La règle d'or exige de s'appuyer sur une citation, de nommer le procédé littéraire et d'en donner l'interprétation."
+        "explanation": "Interpréter consiste à expliquer l'effet produit par le procédé nommé et son lien avec le sens du texte."
       },
       {
-        "question": "Combien d'axes de lecture recommande-t-on généralement au BFEM ?",
+        "question": "Dans l'expression « le soleil écrasait la plaine sans pitié », quel procédé stylistique reconnaît-on ?",
         "options": [
-          "Un seul axe",
-          "Entre deux et trois axes",
-          "Cinq ou six axes",
-          "Autant que de paragraphes"
+          "Une personnification",
+          "Une rime embrassée",
+          "Une didascalie",
+          "Un dialogue"
+        ],
+        "correctIndex": 0,
+        "explanation": "On attribue au soleil un comportement humain cruel (« sans pitié », « écrasait ») : c'est une personnification."
+      },
+      {
+        "question": "Comment doit-on organiser le développement d'un commentaire composé en 3ème ?",
+        "options": [
+          "En commentant le texte ligne par ligne du début à la fin",
+          "En regroupant les remarques en deux grands axes de lecture équilibrés",
+          "En faisant une partie sur le fond puis une partie séparée sur la forme",
+          "En écrivant un seul bloc sans aucun paragraphe"
         ],
         "correctIndex": 1,
-        "explanation": "Un devoir équilibré et solide comporte généralement deux ou trois axes de lecture."
+        "explanation": "Le commentaire composé est thématique et organisé autour de deux (ou trois) grands axes qui relient toujours fond et forme."
       },
       {
-        "question": "Que doit contenir obligatoirement l'introduction d'un commentaire composé ?",
+        "question": "Quelles sont les quatre étapes de l'introduction d'un commentaire composé ?",
         "options": [
-          "Uniquement le résumé de l'histoire",
-          "L'amorce, la présentation, la problématique et l'annonce du plan",
-          "La correction de tous les exercices",
-          "L'avis personnel de l'élève sur l'auteur"
+          "Résumé, paraphrase, citation, signature",
+          "Amorce, présentation du texte, problématique, annonce du plan",
+          "Thèse, antithèse, synthèse, ouverture",
+          "Titre, date, définition, conclusion"
         ],
         "correctIndex": 1,
-        "explanation": "L'introduction obéit à une structure canonique en quatre étapes précises."
+        "explanation": "L'introduction amène le thème, présente le texte (auteur, œuvre, situation), pose la problématique et annonce les axes."
       },
       {
-        "question": "Qu'est-ce qu'une paraphrase ?",
+        "question": "Sur une copie manuscrite, comment doit-on présenter le titre d'un roman comme L'Enfant noir ?",
         "options": [
-          "Une figure de style",
-          "Une analyse approfondie",
-          "Une simple redite du texte avec d'autres mots sans analyse",
-          "Une citation entre guillemets"
+          "En le soulignant",
+          "En le mettant entre parenthèses",
+          "En l'écrivant tout en minuscules sans marque",
+          "En le rayant"
         ],
-        "correctIndex": 2,
-        "explanation": "La paraphrase est un piège majeur à éviter car elle ne constitue pas une analyse littéraire."
+        "correctIndex": 0,
+        "explanation": "À la main, le titre d'une œuvre complète (roman, recueil, pièce) se souligne ; les citations et titres de poèmes se mettent entre guillemets."
       },
       {
-        "question": "Quel élément de la forme étudie-t-on dans un poème ?",
+        "question": "Comment cite-t-on le texte dans un commentaire composé ?",
         "options": [
-          "Uniquement l'intrigue policière",
-          "La versification, les rimes et les figures de style",
-          "Les didascalies de théâtre",
-          "Le budget financier des personnages"
+          "En recopiant un paragraphe entier de dix lignes",
+          "En intégrant des citations courtes et exactes entre guillemets dans ses propres phrases",
+          "En changeant les mots de l'auteur sans mettre de guillemets",
+          "Il est interdit de citer le texte"
         ],
         "correctIndex": 1,
-        "explanation": "Dans un poème, la forme englobe la structure rythmique, les rimes et la disposition strophique."
+        "explanation": "Des citations courtes, exactes et bien intégrées entre guillemets prouvent chaque remarque d'analyse."
+      },
+      {
+        "question": "Dans une scène de théâtre, quel élément de forme propre au genre peut-on commenter ?",
+        "options": [
+          "Les didascalies et la longueur des répliques",
+          "Les chapitres numérotés",
+          "Les notes de bas de page d'un dictionnaire",
+          "Le nombre de colonnes"
+        ],
+        "correctIndex": 0,
+        "explanation": "Au théâtre, les didascalies (indications scéniques), les interruptions et le rythme des répliques traduisent les émotions et les tensions."
+      },
+      {
+        "question": "Quel verbe est le plus adapté pour introduire une interprétation ?",
+        "options": [
+          "« Cela prouve que le texte est long. »",
+          "« Ce procédé met en valeur l'angoisse du personnage. »",
+          "« L'auteur a utilisé un mot français. »",
+          "« On voit ici trois virgules. »"
+        ],
+        "correctIndex": 1,
+        "explanation": "Des verbes comme « met en valeur », « traduit », « souligne » ou « suggère » relient directement le procédé à son effet de sens."
+      },
+      {
+        "question": "Que doit contenir la conclusion d'un commentaire composé ?",
+        "options": [
+          "Uniquement la définition d'une figure de style",
+          "Un bilan synthétique répondant à la problématique et une ouverture littéraire",
+          "La recopie intégrale du texte étudié",
+          "Une nouvelle liste de citations non commentées"
+        ],
+        "correctIndex": 1,
+        "explanation": "La conclusion résume les apports des deux axes, répond à la problématique et ouvre vers une autre œuvre ou un thème proche."
+      },
+      {
+        "question": "Que fait-on si l'on veut couper quelques mots inutiles à l'intérieur d'une citation ?",
+        "options": [
+          "On efface les mots sans rien signaler",
+          "On remplace les mots coupés par des crochets avec trois points [...]",
+          "On écrit « etc. » en majuscules",
+          "On change l'ordre des mots"
+        ],
+        "correctIndex": 1,
+        "explanation": "Les crochets [...] signalent loyalement qu'une partie de la phrase originale a été omise."
       }
     ],
     "fiche_memo": [
-      "Le commentaire composé unit indissociablement le fond (ce qui est dit) et la forme (comment c'est dit).",
-      "Appliquez rigoureusement la règle d'or : Citer la preuve, Nommer le procédé, Interpréter le sens.",
-      "Bannissez la paraphrase : n'expliquez pas l'histoire, analysez l'écriture.",
-      "Structurez votre devoir en deux ou trois axes équilibrés et clairement annoncés dans l'introduction.",
-      "L'introduction comprend l'amorce, la présentation du texte, la problématique et l'annonce du plan.",
-      "La conclusion offre un bilan synthétique et une ouverture culturelle ou littéraire."
+      "Le commentaire composé étudie ensemble le fond (idées, thèmes, émotions) et la forme (procédés d'écriture).",
+      "Appliquer dans chaque analyse la règle d'or : Citer entre guillemets -> Nommer le procédé -> Interpréter l'effet produit.",
+      "Bannir la paraphrase (redire l'histoire) et le catalogue technique (nommer des procédés sans les interpréter).",
+      "Observer 5 pistes clés au brouillon : champs lexicaux, figures de style, temps verbaux, ponctuation/rythme et marques du genre.",
+      "Organiser le développement en 2 axes de lecture équilibrés, divisés chacun en 2 paragraphes et reliés par une transition.",
+      "Rédiger l'introduction en 4 temps : amorce, présentation du texte (auteur, titre souligné, situation), problématique, annonce du plan.",
+      "Conclure en 2 temps : bilan répondant à la problématique + ouverture vers une œuvre ou un thème voisin.",
+      "Ne pas écrire les titres de parties (« Axe I », « Conclusion ») sur la copie propre : soigner les sauts de lignes et les alinéas."
     ],
     "lexique": [
       {
         "terme": "Commentaire composé",
-        "definition": "Étude méthodique et ordonnée d'un texte littéraire mettant en relief les liens entre les thèmes et les procédés d'écriture."
+        "definition": "Étude organisée d'un texte littéraire montrant comment les choix d'écriture (forme) expriment le sens et les émotions (fond)."
       },
       {
         "terme": "Axe de lecture",
-        "definition": "Grande orientation interprétative qui structure le développement du devoir."
-      },
-      {
-        "terme": "Procédé stylistique",
-        "definition": "Moyen d'expression particulier (figure de style, syntaxe, lexique) utilisé par l'auteur pour produire un effet précis."
+        "definition": "Grande idée directrice autour de laquelle on regroupe plusieurs observations pour structurer une partie du commentaire."
       },
       {
         "terme": "Paraphrase",
-        "definition": "Défaut consistant à répéter ou à raconter le texte avec d'autres mots sans procéder à une véritable analyse."
+        "definition": "Défaut consistant à raconter ou répéter le texte avec d'autres mots sans analyser les procédés d'écriture."
       },
       {
-        "terme": "Problématique",
-        "definition": "Question centrale qui guide l'ensemble de l'analyse et à laquelle le devoir apporte des éléments de réponse."
+        "terme": "Champ lexical",
+        "definition": "Ensemble de mots se rapportant à un même thème ou à une même idée dans un texte."
       },
       {
-        "terme": "Citation",
-        "definition": "Extrait textuel précis rapporté entre guillemets pour justifier une observation critique."
+        "terme": "Personnification",
+        "definition": "Figure de style qui attribue des qualités, des actions ou des sentiments humains à un objet, un animal ou un élément naturel."
+      },
+      {
+        "terme": "Métaphore",
+        "definition": "Comparaison implicite (sans outil de comparaison comme « tel » ou « comme ») entre deux réalités."
+      },
+      {
+        "terme": "Anaphore",
+        "definition": "Répétition d'un même mot ou groupe de mots en début de plusieurs phrases, propositions ou vers pour créer un effet d'insistance."
+      },
+      {
+        "terme": "Didascalie",
+        "definition": "Indication scénique écrite par l'auteur de théâtre (gestes, ton, décor, déplacements) et non prononcée par les acteurs."
+      },
+      {
+        "terme": "Interprétation",
+        "definition": "Explication de l'effet produit par un procédé d'écriture et de sa signification dans le texte."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Principe",
+        "front": "Que relie toujours un commentaire composé ?",
+        "back": "Il relie en permanence le fond (thèmes, sentiments, message) et la forme (vocabulaire, figures de style, temps, ponctuation, rythme)."
+      },
+      {
+        "tag": "Règle d’or",
+        "front": "Quelles sont les 3 étapes d'une analyse réussie en commentaire composé ?",
+        "back": "1. Citer brièvement entre guillemets. 2. Nommer précisément le procédé d'écriture. 3. Interpréter l'effet produit sur le lecteur."
+      },
+      {
+        "tag": "Pièges",
+        "front": "Quels sont les deux pièges opposés à éviter absolument ?",
+        "back": "La paraphrase (raconter le texte sans analyser la forme) et le catalogue de procédés (nommer des figures de style sans expliquer leur sens)."
+      },
+      {
+        "tag": "Plan",
+        "front": "Combien d'axes de lecture recommande-t-on pour un commentaire composé en 3ème ?",
+        "back": "Deux grands axes de lecture équilibrés (avec deux paragraphes chacun), reliés par une transition claire."
+      },
+      {
+        "tag": "Introduction",
+        "front": "Quelles sont les 4 étapes de l'introduction du commentaire composé ?",
+        "back": "1. Amorce. 2. Présentation du texte (auteur, œuvre soulignée, situation). 3. Problématique. 4. Annonce des deux axes."
+      },
+      {
+        "tag": "Typographie",
+        "front": "Comment présente-t-on à la main le titre d'un roman et une citation ?",
+        "back": "Le titre du roman est souligné (ex. : Sous l'orage) ; la citation exacte est placée entre guillemets (« ... »)."
       }
     ],
     "metadata_future": {
       "wolof_pret": false
-    },
-    "partie": "Partie 3 : Expression écrite",
-    "resume_court": "Ce chapitre détaille la méthodologie rigoureuse de l'épreuve du commentaire composé au BFEM, en articulant l'analyse du fond et de la forme à travers la règle d'or de la citation, du procédé et de l'interprétation."
+    }
   },
   {
     "id": "3eme-francais-argumentatif",
     "niveau": "3eme",
-    "serie": "Tronc Commun",
+    "serie": "Collège — BFEM",
     "matiere": "francais",
     "numero_chapitre": 9,
     "titre_chapitre": "Le texte argumentatif et la rédaction au BFEM",
     "duree_heures": 4,
+    "partie": "Partie 3 : Expression écrite",
+    "resume_court": "Synthèse complète sur l'argumentation et l'épreuve de Composition française au BFEM : maîtriser thème, thèse, arguments et exemples, manier les connecteurs logiques, bâtir une rédaction solide de l'introduction à la conclusion et réussir selon les critères du correcteur.",
     "objectifs_pedagogiques": [
-      "Distinguer clairement le theme, la these, les arguments et les exemples dans un texte argumentatif.",
-      "Structurer rigoureusement un paragraphe argumentatif autour d'une idee directrice.",
-      "Maitriser l'utilisation des connecteurs logiques pour assurer la cohesion du discours.",
-      "Rediger une introduction et une conclusion efficaces conformes aux attente du BFEM."
+      "Distinguer avec précision le thème, la thèse défendue, la thèse réfutée, les types d'arguments et les exemples dans tout texte argumentatif.",
+      "Employer avec justesse et variété les connecteurs logiques (addition, cause, conséquence, opposition, concession, illustration).",
+      "Construire une rédaction argumentative complète conforme aux exigences de la Composition française au BFEM.",
+      "Appliquer la méthode du paragraphe argumenté (Argument + Explication + Exemple) et soigner les transitions.",
+      "Maîtriser la gestion du temps, le barème officiel et la grille de relecture le jour de l'examen du BFEM."
     ],
     "prerequis": [
-      "Connaitre les types de textes etudies en classe de quatrieme (narratif, descriptif, injonctif).",
-      "Savoir reperer le point de vue d'un locuteur dans un texte d'opinion.",
-      "Maitriser l'accord des participes passes et la ponctuation de base."
+      "Reconnaître les différents types de textes (narratif, descriptif, explicatif, argumentatif).",
+      "Savoir repérer le point de vue d'un locuteur dans un court texte d'opinion.",
+      "Maîtriser la ponctuation de base et les accords grammaticaux courants."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Quelle différence existe-t-il entre le thème et la thèse d'un texte argumentatif ?",
+        "options": [
+          "Le thème est l'avis de l'auteur ; la thèse est le sujet général",
+          "Le thème est le sujet général ; la thèse est la position précise défendue par l'auteur sur ce sujet",
+          "Il n'y a aucune différence entre les deux",
+          "La thèse se trouve uniquement dans les contes"
+        ],
+        "correctIndex": 1,
+        "explanation": "Le thème désigne le domaine général (ex. : le sport), tandis que la thèse est l'opinion défendue (ex. : le sport renforce la cohésion des jeunes)."
+      },
+      {
+        "question": "Lequel de ces connecteurs logiques exprime la concession ou l'opposition ?",
+        "options": [
+          "Par conséquent",
+          "En effet",
+          "Néanmoins",
+          "De plus"
+        ],
+        "correctIndex": 2,
+        "explanation": "« Néanmoins » (comme « cependant » ou « toutefois ») introduit une opposition ou une nuance par rapport à l'idée précédente."
+      },
+      {
+        "question": "Sur une copie de Composition française au BFEM, quel élément valorise le plus un argument ?",
+        "options": [
+          "Le répéter trois fois avec les mêmes mots",
+          "L'expliquer clairement et l'illustrer par un exemple précis et vérifiable",
+          "L'écrire en lettres majuscules",
+          "Le placer dans la conclusion sans explication"
+        ],
+        "correctIndex": 1,
+        "explanation": "Un argument convaincant s'appuie toujours sur une explication logique suivie d'un exemple concret (méthode A-E-E)."
+      }
     ],
     "sections": [
       {
-        "titre": "1. Architecture d’un paragraphe argumentatif",
+        "titre": "1. Comprendre les rouages du texte argumentatif",
         "explication_complete": [
-          "Dans l'epreuve de francais du BFEM, la maitrise du texte argumentatif est fondamentale, qu'il s'agisse d'une question de comprehension sur un texte d'auteur ou de la production ecrite. Le paragraphe argumentatif constitue la brique elementaire de toute demonstration. Il ne s'agit pas d'aligner des idees de maniere desordonnee, mais de batir une forteresse logique inattaquable.",
-          "Un paragraphe argumentatif standard se compose d'une structure tripartite bien precise : l'affirmation de l'idee (l'argument), l'explication ou la justification de cette idee, et enfin l'illustration par un exemple concret. Cette methode garantit la clarte et la puissance persuasive du propos."
-        ],
-        "encadres": [
-          {
-            "type": "REGLE",
-            "titre": "La regle d'or du paragraphe argumentatif",
-            "contenu": "Tout argument avance doit imperativement etre suivi d'une explication et d'un exemple precis. Un argument seul reste une assertion gratuite, non recevable dans une copie d'examen."
-          },
-          {
-            "type": "METHODE",
-            "titre": "Comment batir son paragraphe (Methode AEA)",
-            "contenu": "1. Annoncer l'argument : enoncer clairement l'idee principale du paragraphe.\n2. Expliquer l'argument : developper, analyser ou justifier le 'pourquoi' de cet argument.\n3. Illustrer par un exemple : ancrer l'idee dans le reel (fait d'actualite, situation vecue, reference culturelle)."
-          }
-        ],
-        "formules": [
-          "Argument + Explication + Exemple = Paragraphe argumentatif valide"
-        ]
-      },
-      {
-        "titre": "2. Les composantes fondamentales : Theme, These, Arguments et Exemples",
-        "explication_complete": [
-          "Pour analyser un texte argumentatif ou rediger une dissertation, l'eleve de troisieme doit operer une distinction rigoureuse entre quatre notions cles qui structurent toute communication persuasive.",
-          "Le theme est le sujet general dont parle le texte (par exemple : l'exode rural, la scolarisation des filles, l'usage des reseaux sociaux). La these represente la position precise, l'avis ou le jugement que l'auteur soutient a propos de ce theme. Les arguments sont les raisons abstraites ou logiques qui appuient cette these. Enfin, les exemples sont des faits concrets, des chiffres ou des citations qui prouvent la veracite des arguments."
+          "Argumenter, c'est défendre une opinion (une thèse) afin de convaincre un lecteur par la raison ou de le persuader en faisant appel à sa sensibilité. Au BFEM, la maîtrise du texte argumentatif est doublement essentielle : elle aide à répondre aux questions de compréhension de texte et elle constitue le cœur de l'épreuve de Composition française (rédaction).",
+          "Tout texte argumentatif repose sur quatre composantes fondamentales qu'il faut savoir distinguer sans hésitation. Le thème est le sujet général abordé (par exemple : l'usage des réseaux sociaux, la scolarisation des filles, la propreté des villes). La thèse défendue est la prise de position précise de l'auteur sur ce thème. Parfois, l'auteur mentionne aussi une thèse adverse (ou thèse réfutée) pour mieux la contredire ensuite.",
+          "Pour soutenir sa thèse, l'auteur avance des arguments, c'est-à-dire des raisons générales et logiques. En classe de 3ème, on rencontre quatre grands types d'arguments : l'argument logique (fondé sur une relation de cause à effet), l'argument d'expérience (tiré de l'observation de la vie quotidienne), l'argument par les valeurs (fondé sur la justice, la solidarité, le respect) et l'argument d'autorité (qui s'appuie sur la parole d'un spécialiste, d'un proverbe ou d'un écrivain reconnu).",
+          "Enfin, les exemples viennent concrétiser chaque argument. Un exemple peut être un fait d'actualité, une situation vécue au Sénégal (au collège, dans un quartier, sur un terrain de navétanes), un chiffre fiable ou une référence littéraire. Rappelez-vous toujours cette règle : un argument est une idée générale, tandis qu'un exemple est un cas particulier qui sert de preuve."
         ],
         "encadres": [
           {
             "type": "EXEMPLE_RESOLU",
-            "titre": "Illustration des notions cles",
-            "contenu": "Theme : Les nouvelles technologies.\nThese : Les reseaux sociaux derobent le temps d'etude des jeunes.\nArgument : L'addiction numerique reduit la concentration des eleves.\nExemple : Selon une enquete recente a Dakar, les collegiens passent en moyenne quatre heures par jour sur TikTok au detriment des devoirs."
+            "titre": "Décomposer une argumentation sur les réseaux sociaux",
+            "contenu": "- Thème : Les réseaux sociaux chez les collégiens.\n- Thèse défendue : Un usage non contrôlé des réseaux sociaux nuit aux résultats scolaires.\n- Argument : Le temps passé sur les écrans réduit la concentration et le temps consacré aux devoirs.\n- Exemple : De nombreux élèves de 3ème veillent tard sur des vidéos courtes et peinent ensuite à rester attentifs pendant le cours de mathématiques du lendemain matin."
           },
           {
             "type": "ATTENTION",
-            "titre": "Confusion frequente entre argument et exemple",
-            "contenu": "Ne confondez jamais une idee generale (argument) avec un cas particulier (exemple). Un exemple commence souvent par des expressions telles que 'Ainsi', 'Par exemple', 'Tel est le cas de'."
+            "titre": "Ne pas confondre argument et exemple",
+            "contenu": "Un exemple seul ne remplace jamais un argument. Écrire simplement « Mon voisin Moussa a réussi son BFEM grâce à la bibliothèque » ne suffit pas : il faut d'abord formuler l'argument général (« La fréquentation des bibliothèques favorise la réussite scolaire en offrant un cadre calme et des ouvrages variés »), puis citer l'exemple."
           }
         ],
         "formules": []
       },
       {
-        "titre": "3. Le role strategique des connecteurs logiques",
+        "titre": "2. Maîtriser les connecteurs logiques et la progression du raisonnement",
         "explication_complete": [
-          "Les connecteurs logiques sont les articulations de la pensee. Sans eux, le texte argumentatif perd sa fluidite et le correcteur peine a suivre le cheminement intellectuel du candidat. Ils indiquent les relations de cause, de consequence, d'opposition, de concession ou de transition.",
-          "A l'ecrit du BFEM, l'utilisation variee et pertinente des connecteurs logiques est un critere majeur d'evaluation de la langue. Il convient d'eviter la repetition excessive de 'donc' ou de 'mais' en variant le vocabulaire connectif."
+          "Les connecteurs logiques sont les panneaux de signalisation d'un texte argumentatif. Ils indiquent au lecteur le chemin exact que suit votre pensée : ajoutez-vous une nouvelle idée ? Donnez-vous une cause ou une conséquence ? Introduisez-vous une nuance ou une opposition ? Sans connecteurs bien choisis, même de bonnes idées paraissent décousues et perdent leur force de conviction.",
+          "En rédaction au BFEM, il est très important de varier ses connecteurs logiques. De nombreux candidats répètent sans cesse « et », « mais » ou « donc » d'un bout à l'autre de la copie. Remplacer ces mots trop fréquents par des termes précis (« en outre », « toutefois », « par conséquent », « en effet », « certes... mais ») améliore immédiatement la fluidité et la qualité de la langue.",
+          "Parmi les stratégies argumentatives les plus efficaces en 3ème figure la concession. Faire une concession consiste à reconnaître d'abord une part de vérité dans l'opinion adverse (avec « certes », « il est vrai que », « bien que »), avant de réaffirmer avec plus de force son propre point de vue (avec « mais », « cependant », « toutefois », « néanmoins »). Cette tournure prouve au correcteur que vous réfléchissez avec mesure et intelligence.",
+          "Veillez toutefois à ne pas accumuler les connecteurs inutilement : un connecteur n'a de valeur que s'il correspond vraiment au lien logique entre les deux phrases. Relisez toujours vos articulations pour vérifier qu'un « donc » introduit bien une conséquence et qu'un « car » ou un « en effet » introduit bien une cause ou une justification."
         ],
         "encadres": [
           {
             "type": "REGLE",
-            "titre": "Classification des connecteurs logiques essentiels",
-            "contenu": "- Pour additionner : De plus, en outre, par ailleurs, d'une part... d'autre part.\n- Pour opposer : Cependant, neanmoins, en revanche, toutefois, alors que.\n- Pour exprimer la cause : Car, en effet, etant donne que, sous pretexte que.\n- Pour exprimer la consequence : Par consequent, ainsi, des lors, c'est pourquoi."
+            "titre": "Boîte à outils des connecteurs logiques (BFEM)",
+            "contenu": "- Classer / Additionner : Tout d'abord, ensuite, de plus, en outre, par ailleurs, enfin.\n- Expliquer / Cause : Car, en effet, parce que, puisque, grâce à, à cause de.\n- Conséquence : Donc, ainsi, par conséquent, c'est pourquoi, dès lors.\n- Opposition / Nuance : Mais, cependant, toutefois, néanmoins, en revanche, pourtant.\n- Concession : Certes... mais ; il est vrai que... cependant ; bien que (+ subjonctif).\n- Illustrer / Conclure : Par exemple, ainsi, tel est le cas de / En somme, en définitive, pour conclure."
+          },
+          {
+            "type": "METHODE",
+            "titre": "Réussir une concession en une phrase",
+            "contenu": "Structure modèle : « Certes, [argument adverse reconnu], mais [votre argument plus fort]. »\nExemple : « Certes, les supermarchés offrent un cadre climatisé et moderne, mais les marchés traditionnels comme Sandaga ou Tilène restent irremplaçables par leur chaleur humaine et la fraîcheur des produits locaux. »"
           }
         ],
         "formules": []
       },
       {
-        "titre": "4. L'art de l'introduction et de la conclusion au BFEM",
+        "titre": "3. Construire une rédaction argumentative complète pour le BFEM",
         "explication_complete": [
-          "L'introduction et la conclusion sont les vitrines de votre copie. Une introduction reussie capte l'attention du correcteur et presente clairement la problematique. Elle se compose generalement de trois mouvements : l'amenee du sujet (generalite), la pose du sujet (citation de la these ou presentation du probleme) et l'annonce du plan.",
-          "La conclusion, quant a elle, dresse le bilan synthetique des parties developpees et s'ouvre sur une perspective elargie (ouverture) qui donne a flechir sur une question connexe."
+          "Lors de l'épreuve de Composition française au BFEM (qui dure généralement 2 heures), le candidat a souvent le choix entre un sujet de réflexion (texte argumentatif ou dissertation) et un sujet d'imagination. Si vous choisissez le sujet argumentatif, suivez toujours une démarche méthodique en quatre étapes : analyser le sujet, rassembler et classer ses idées au brouillon, rédiger au propre en respectant la mise en page, puis relire attentivement.",
+          "Au brouillon, tracez deux colonnes si le sujet invite à nuancer (ex. : « Atouts / Dangers » ou « Part de vérité / Limites »), ou deux rubriques si le sujet est thématique (ex. : « Causes / Solutions »). Notez vos idées en vrac, sélectionnez les deux meilleurs arguments par partie et associez immédiatement à chacun un exemple précis. Ne rédigez pas tout le développement au brouillon : vous manqueriez de temps. Seuls le plan détaillé, l'introduction et la conclusion doivent être entièrement préparés au brouillon.",
+          "Dans le développement, respectez scrupuleusement la règle « une idée = un paragraphe ». Chaque paragraphe suit la progression A-E-E (Argument + Explication + Exemple) et commence par un alinéa et un connecteur logique. Entre vos grandes parties, sautez une ligne et rédigez une transition claire.",
+          "L'introduction présente le thème par une amorce concrète, pose le problème sous forme de question et annonce les étapes du devoir. La conclusion dresse le bilan des arguments développés, répond clairement à la question initiale et propose une ouverture simple. Cette architecture claire permet au correcteur de suivre votre raisonnement du début à la fin sans effort."
         ],
         "encadres": [
           {
             "type": "METHODE",
-            "titre": "Rediger une introduction type BFEM",
-            "contenu": "1. Amenee : Partir d'un fait historique, litteraire ou d'une constation generale sur la societe.\n2. Pose : Introduire le texte ou le sujet et formuler clairement la problematique.\n3. Annonce du plan : Indiquer brievement les grandes etapes de la reflexion."
+            "titre": "Répartition idéale du temps (Épreuve de 2 heures)",
+            "contenu": "- 0 à 25 min : Choix du sujet, analyse des mots-clés, recherche d'arguments/exemples et plan détaillé au brouillon.\n- 25 à 40 min : Rédaction au brouillon de l'introduction et de la conclusion.\n- 40 à 105 min : Rédaction soignée au propre (introduction, développement, transitions, conclusion).\n- 105 à 120 min : Relecture méthodique (sens, accords, ponctuation, orthographe)."
+          },
+          {
+            "type": "EXEMPLE_RESOLU",
+            "titre": "Transformer des notes de brouillon en paragraphe rédigé",
+            "contenu": "Brouillon : « Idée : sport = santé + lutte contre sédentarité. Exemple : navétanes et footing sur la Corniche. »\nParagraphe rédigé : « En premier lieu, la pratique régulière d'une activité sportive est indispensable pour préserver la santé des adolescents. En effet, l'exercice physique renforce le cœur, lutte contre la sédentarité liée aux écrans et évacue le stress accumulé pendant les semaines de cours. Ainsi, les jeunes qui participent aux tournois de navétanes ou qui courent en groupe le week-end développent une meilleure endurance et abordent leurs études avec plus de dynamisme. »"
+          }
+        ],
+        "formules": []
+      },
+      {
+        "titre": "4. Réussir le jour de l'épreuve de Composition française au BFEM",
+        "explication_complete": [
+          "Pour obtenir une excellente note en Composition française au BFEM, il est utile de connaître précisément ce que les correcteurs évaluent. La note sur 20 repose habituellement sur quatre critères complémentaires : la compréhension du sujet (absence de hors-sujet et respect de la consigne), la richesse et la pertinence des idées (arguments variés et exemples concrets), l'organisation du devoir (introduction, paragraphes cohérents, transitions, conclusion) et la correction de la langue (orthographe, grammaire, vocabulaire, ponctuation et présentation).",
+          "Une copie contenant de bonnes idées peut perdre plusieurs points si elle est truffée de fautes d'accord ou mal ponctuée. Les erreurs les plus fréquentes en 3ème concernent les homophones grammaticaux (« a/à », « et/est », « son/sont », « ce/se », « ces/ses », « ou/où »), l'accord du verbe avec un sujet éloigné ou inversé, l'accord du participe passé avec « être » et « avoir », et la confusion entre l'infinitif en « -er » et le participe passé en « -é » (astuce : remplacer le verbe par « vendre » ou « vendu »).",
+          "La ponctuation mérite également toute votre attention. Évitez les phrases interminables de huit lignes reliées seulement par des virgules : une phrase claire exprime une seule idée principale et se termine par un point. Utilisez la virgule pour aérer les compléments et les connecteurs, le point d'interrogation pour la problématique, et les guillemets pour citer un proverbe ou une phrase du sujet.",
+          "Enfin, soignez la lisibilité matérielle de votre copie : écriture régulière, marges respectées, alinéas bien marqués, lignes sautées entre les grandes parties et zéro rature sale (si vous vous trompez, barrez proprement d'un seul trait à la règle). Une copie agréable à lire dispose toujours favorablement le correcteur."
+        ],
+        "encadres": [
+          {
+            "type": "REGLE",
+            "titre": "La grille de relecture en 5 points avant de rendre sa copie",
+            "contenu": "1. Ai-je bien répondu à la question exacte du sujet (zéro hors-sujet) ?\n2. Mon devoir a-t-il une introduction, des paragraphes A-E-E, une transition et une conclusion ?\n3. Ai-je vérifié les accords sujet-verbe et les participes passés (-é / -er) ?\n4. Ai-je vérifié les homophones (a/à, et/est, ce/se, ces/ses, ou/où) ?\n5. Mes phrases sont-elles bien ponctuées et ma copie proprement présentée ?"
+          },
+          {
+            "type": "ATTENTION",
+            "titre": "L’astuce infaillible pour -é / -er",
+            "contenu": "Pour ne plus jamais confondre l'infinitif (-er) et le participe passé (-é), remplacez le verbe du 1er groupe par un verbe du 3ème groupe comme « prendre / pris » ou « vendre / vendu ». Exemple : « Il veut réussir à protég... l'environnement » -> « à vendre » (infinitif) -> « protéger »."
           }
         ],
         "formules": []
@@ -7520,965 +9084,1779 @@ export const GENERATED_CHAPTERS_RAW = [
       {
         "numero": 1,
         "type": "Application",
-        "titre": "Identification des elements de l'argumentation",
-        "enonce": "Lisez l'extrait suivant : 'La lecture des livres papier doit etre preservee a l'ere du numerique. En effet, elle offre un confort visuel inegable que les ecrans ne peuvent garantir. Des etudes ophtalmologiques menees dans les lycees de Saint-Louis ont montre que la fatigue oculaire est nettement moindre sur le papier.' Identifiez le theme, la these, l'argument et l'exemple.",
+        "titre": "Identifier thème, thèse, argument et exemple",
+        "enonce": "Lisez attentivement cet extrait : « La lecture des livres papier doit être préservée à l'ère du numérique. En effet, le livre imprimé offre un confort visuel et une concentration profonde que les écrans lumineux, sans cesse interrompus par des notifications, ne permettent pas toujours. Ainsi, dans plusieurs collèges de Saint-Louis, les élèves qui révisent sur des manuels papier déclarent ressentir moins de fatigue oculaire et retenir plus durablement leurs leçons. »\nRelevez avec précision : 1. Le thème. 2. La thèse défendue. 3. L'argument. 4. L'exemple.",
         "corrige_etapes": [
-          "1. Theme : La lecture des livres papier face au numerique.",
-          "2. These : La lecture sur papier doit imperativement etre preservee.",
-          "3. Argument : La lecture papier offre un confort visuel superieur aux ecrans.",
-          "4. Exemple : Les etudes ophtalmologiques menees dans les lycees de Saint-Louis montrant la diminution de la fatigue oculaire."
+          "1. Thème : La lecture sur papier face aux écrans numériques.",
+          "2. Thèse défendue : La lecture des livres papier doit être préservée malgré l'essor du numérique.",
+          "3. Argument : Le livre imprimé assure un meilleur confort visuel et une concentration plus profonde sans distractions.",
+          "4. Exemple : Le constat fait dans plusieurs collèges de Saint-Louis où les élèves révisant sur papier ont moins de fatigue oculaire et mémorisent mieux."
         ],
         "necessite_schema": false
       },
       {
         "numero": 2,
         "type": "Application",
-        "titre": "Insertion de connecteurs logiques",
-        "enonce": "Completez les espaces vides par le connecteur logique adapte parmi : 'Cependant', 'En effet', 'Par consequent', 'De plus'. Texte : 'Le sport est indispensable pour la sante des jeunes. (a)..., il permet de lutter contre la sementarite. (b)..., il favorise la cohésion sociale a travers les navetanes. (c)..., certains jeunes delaissent les terrains de quartier au profit des jeux video. (d)..., il est urgent de reactiver les associations sportives de quartier.'",
+        "titre": "Insérer les bons connecteurs logiques",
+        "enonce": "Complétez le texte suivant avec le connecteur adapté parmi : « Cependant », « En effet », « Par conséquent », « De plus ».\n« Le sport est indispensable pour l'épanouissement des jeunes. (a) ...................., il permet de lutter contre la sédentarité et de rester en bonne santé. (b) ...................., il renforce la fraternité dans les quartiers grâce aux tournois de navétanes. (c) ...................., de nombreux collégiens délaissent aujourd'hui les terrains de sport au profit des écrans. (d) ...................., il est urgent d'encourager davantage les activités sportives à l'école et dans les communes. »",
         "corrige_etapes": [
-          "1. Espace (a) : 'En effet' (justification de l'idee precedente).",
-          "2. Espace (b) : 'De plus' (ajout d'un nouvel argument positif).",
-          "3. Espace (c) : 'Cependant' (marquage d'une opposition avec la realite observee).",
-          "4. Espace (d) : 'Par consequent' (deduction logique et recommandation finale)."
+          "(a) « En effet » : introduit la première explication/justification de l'idée principale.",
+          "(b) « De plus » : ajoute un second argument positif (cohésion sociale).",
+          "(c) « Cependant » : introduit une opposition avec un constat négatif actuel.",
+          "(d) « Par conséquent » : introduit la conséquence logique et la recommandation finale."
         ],
         "necessite_schema": false
       },
       {
         "numero": 3,
         "type": "Approfondissement",
-        "titre": "Redaction d'un paragraphe argumentatif autonome",
-        "enonce": "Redigez un paragraphe argumentatif complet d'une dizaine de lignes repondant a la question suivante : 'Les marches traditionnels resistent-ils encore a la concurrence des supermarches a Dakar ?' Veillez a respecter la structure Argument - Explication - Exemple.",
+        "titre": "Rédiger un paragraphe argumenté autonome (Méthode A-E-E)",
+        "enonce": "Rédigez un paragraphe argumenté complet de 8 à 10 lignes pour répondre à la question suivante : « Pourquoi les marchés traditionnels sénégalais (Sandaga, Tilène, marché central de Kaolack) résistent-ils encore face aux supermarchés modernes ? » Respectez strictement la structure Argument + Explication + Exemple et utilisez au moins deux connecteurs logiques.",
         "corrige_etapes": [
-          "1. Formuler l'argument principal : Les marches traditionnels conservent une place centrale malgre l'essor des grandes surfaces.",
-          "2. Rediger l'explication : Mettre en avant la proximite culturelle, la possibilite de marchandage et la fraicheur des produits locaux.",
-          "3. Ajouter un exemple precis : Mentionner le marche de Sandaga ou de Tilene et l'attachement des menageres dakaroises.",
-          "4. Verifier la cohesion grace aux connecteurs logiques."
+          "Étape 1 — Argument : Les marchés traditionnels conservent la préférence de nombreuses familles grâce à leur convivialité et à leur souplesse économique.",
+          "Étape 2 — Explication : Mettre en valeur le contact humain, la possibilité de négocier les prix en FCFA et la fraîcheur quotidienne des produits locaux.",
+          "Étape 3 — Exemple : Citer le marché Tilène à Dakar ou le marché central de Kaolack.",
+          "Paragraphe modèle : « Tout d'abord, les marchés traditionnels continuent d'attirer de nombreuses familles sénégalaises parce qu'ils allient proximité humaine et accessibilité financière. En effet, contrairement aux supermarchés où les prix sont fixes et les échanges impersonnels, le marché de quartier permet de discuter chaleureusement avec les commerçants, de marchander selon son budget en FCFA et de choisir des produits frais arrivés le matin même des champs ou de la mer. Ainsi, au marché Tilène à Dakar comme au marché central de Kaolack, les ménagères retrouvent chaque jour leurs vendeurs habituels qui leur accordent parfois un petit supplément ou un crédit de confiance. Par conséquent, loin d'être dépassés, ces lieux vivants demeurent un pilier économique et social de nos villes. »"
         ],
         "necessite_schema": false
       },
       {
         "numero": 4,
-        "type": "Sujet_Examen",
-        "titre": "Sujet type BFEM : Production ecrite argumentee",
-        "enonce": "Sujet : 'Certaines personnes pensent que l'utilisation des langues nationales (wolof, pulaar, seereer, etc.) dans l'enseignement public au Senegal est un frein a l'ouverture internationale, tandis que d'autres y voient le socle indispensable du developpement. Redigez une argumentation argumentee de vingt lignes developpant votre point de vue personnel.'",
+        "type": "Approfondissement",
+        "titre": "Corriger et améliorer un paragraphe type BFEM",
+        "enonce": "Voici un brouillon d'élève comportant 5 erreurs (orthographe, homophones, accord et connecteur mal choisi) : « Les jeune doivent protégé leur école car c'est leur deuxième maison. En effet, certains élèves abîme les tables-bancs et écrivent sur les murs. Il faut donc sensibiliser tout le monde a respecter le matériel scolaire. »\n1. Repérez et corrigez les 5 erreurs.\n2. Réécrivez le paragraphe corrigé en ajoutant un exemple concret.",
         "corrige_etapes": [
-          "1. Etape 1 : Rediger une introduction presentant le debat sur l'education bilingue au Senegal et annoncant votre position.",
-          "2. Etape 2 : Developper un premier paragraphe argumentatif defendant l'enracinement culturel et la facilitation des apprentissages precoces grace aux langues nationales.",
-          "3. Etape 3 : Developper un second paragraphe abordant l'importance complementaire des langues partenaires (francais, anglais) pour l'insertion mondiale.",
-          "4. Etape 4 : Rediger une conclusion synthetique qui etablit l'equilibre necessaire entre ancrage local et ouverture globale."
+          "1. Les 5 erreurs corrigées : (1) « Les jeune » -> « Les jeunes » (accord au pluriel) ; (2) « doivent protégé » -> « doivent protéger » (infinitif après « doivent ») ; (3) « En effet » -> « Cependant » ou « Pourtant » (relation d'opposition, pas de justification !) ; (4) « certains élèves abîme » -> « certains élèves abîment » (accord sujet-verbe au pluriel) ; (5) « a respecter » -> « à respecter » (préposition « à » avec accent).",
+          "2. Version corrigée et enrichie avec un exemple : « Les jeunes doivent protéger leur école, car c'est leur deuxième maison. Cependant, certains élèves abîment les tables-bancs et écrivent sur les murs, ce qui dégrade les conditions d'apprentissage de toute la classe. Par exemple, lorsqu'un tableau est rayé ou qu'une porte est cassée, les cours deviennent plus difficiles à suivre et l'établissement doit dépenser des sommes importantes en réparations. Il faut donc sensibiliser tout le monde à respecter le matériel scolaire au quotidien. »"
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 5,
+        "type": "Sujet_Examen",
+        "titre": "Composition française BFEM : La solidarité dans la société moderne",
+        "enonce": "Sujet : « Certains observateurs affirment que la solidarité et l'entraide (la teranga) tendent à disparaître dans la société moderne au profit de l'égoïsme. Partagez-vous ce point de vue ? »\nRédigez une Composition française complète et soignée (introduction, deux parties argumentées avec exemples, transition et conclusion).",
+        "corrige_etapes": [
+          "Introduction modèle : Depuis des générations, le Sénégal est reconnu pour ses valeurs d'hospitalité, de partage et de solidarité, incarnées par la célèbre teranga. Pourtant, face aux bouleversements de la vie moderne, certains estiment aujourd'hui que l'entraide reculerait devant l'individualisme et l'égoïsme. La solidarité est-elle réellement en voie de disparition dans notre société actuelle ? Nous verrons d'abord que certains comportements modernes fragilisent effectivement l'esprit de partage, avant de montrer que la solidarité demeure bien vivante et se réinvente chaque jour.",
+          "Partie I — Les facteurs qui affaiblissent parfois la solidarité : D'une part, il faut reconnaître que les conditions de vie actuelles rendent parfois les relations plus distantes, surtout dans les grandes villes. En effet, la cherté de la vie, la longueur des trajets professionnels et la pression quotidienne laissent moins de temps aux habitants pour rendre visite à leurs voisins ou partager leurs repas comme autrefois. Dans certains quartiers urbains récents, il arrive que des voisins habitant le même immeuble connaissent à peine leurs prénoms. De plus, l'attachement excessif aux biens matériels et aux écrans pousse parfois les jeunes à se replier sur eux-mêmes. Un adolescent absorbé par son téléphone peut ainsi oublier de saluer les aînés ou d'aider un camarade en difficulté.",
+          "Transition et Partie II — La vitalité permanente de l'entraide : Cependant, ce constat inquiétant ne doit pas masquer les innombrables preuves de générosité qui continuent d'animer la société sénégalaise. D'autre part, la solidarité reste profondément ancrée dans les moments décisifs de la vie familiale et communautaire. Lors des cérémonies familiales, des épreuves de deuil ou des difficultés financières, les proches, les voisins et les associations de quartier se mobilisent spontanément pour soutenir ceux qui sont dans le besoin. Par exemple, pendant les inondations de l'hivernage ou le mois de Ramadan, des groupes de jeunes organisent des collectes de vivres, de vêtements et de médicaments pour venir en aide aux familles sinistrées. En outre, dans les collèges, les groupes de révision entre camarades prouvent que l'entraide scolaire demeure une force précieuse pour réussir ensemble le BFEM.",
+          "Conclusion modèle : En définitive, si le rythme rapide de la vie moderne fait parfois naître des attitudes plus individualistes, la solidarité n'a nullement disparu au Sénégal. Elle s'adapte simplement à son époque et continue de s'exprimer dans les familles, les quartiers et les écoles. Il appartient donc à la nouvelle génération d'entretenir précieusement cette valeur de partage, qui reste la véritable richesse d'une nation."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Composition française BFEM : Réseaux sociaux et réussite scolaire",
+        "enonce": "Sujet : « Les réseaux sociaux sont-ils un atout ou un danger pour la réussite scolaire des collégiens ? »\nRédigez une Composition française complète répondant de manière nuancée et argumentée à cette question.",
+        "corrige_etapes": [
+          "Introduction modèle : Omniprésents sur les téléphones portables, les réseaux sociaux occupent aujourd'hui une place considérable dans la vie quotidienne des adolescents sénégalais. Alors que les jeunes y voient un espace d'échange et de découverte, de nombreux parents craignent leurs effets sur les résultats scolaires. Dès lors, les réseaux sociaux constituent-ils une chance ou un danger pour la réussite des collégiens ? Nous montrerons dans un premier temps les risques réels qu'ils font peser sur les études, puis nous verrons dans un second temps qu'ils peuvent devenir un véritable atout lorsqu'ils sont utilisés avec méthode.",
+          "Partie I — Les dangers des réseaux sociaux pour les études : En premier lieu, un usage excessif des réseaux sociaux représente une source majeure de distraction et de perte de temps. En effet, les vidéos courtes et les discussions instantanées captent l'attention pendant des heures, au détriment des devoirs, de la lecture et du sommeil. Un élève de 3ème qui consulte son téléphone jusque tard dans la nuit arrive fatigué en classe et mémorise moins bien ses leçons d'histoire ou de sciences. En second lieu, l'habitude d'écrire en langage abrégé sur les messageries fragilise parfois la maîtrise de l'orthographe et de la syntaxe françaises, ce qui pénalise lourdement les candidats lors des compositions écrites du BFEM. Enfin, les fausses informations circulent vite en ligne et peuvent induire en erreur les élèves qui ne vérifient pas leurs sources.",
+          "Transition et Partie II — Les atouts éducatifs d'un usage raisonné : Toutefois, il serait réducteur de ne voir dans les réseaux sociaux qu'une menace, car ils offrent aussi de précieuses opportunités d'apprentissage lorsqu'on sait les maîtriser. Tout d'abord, ils facilitent l'entraide et le travail collaboratif entre élèves. Grâce aux groupes de classe, les collégiens peuvent partager un cours manqué après une absence, échanger des conseils de méthode et s'expliquer mutuellement un exercice difficile de mathématiques avant un devoir. Par ailleurs, de nombreux professeurs et plateformes éducatives publient en ligne des résumés clairs, des vidéos explicatives et des annales corrigées qui aident les élèves, même dans les zones éloignées des grandes bibliothèques, à mieux préparer leurs examens.",
+          "Conclusion modèle : En somme, les réseaux sociaux sont à double tranchant : dangereux lorsqu'ils remplacent le travail personnel et le sommeil, ils deviennent utiles dès qu'ils servent à s'informer et à s'entraider. La réussite scolaire au collège ne dépend donc pas de l'outil lui-même, mais de la discipline de l'élève et de l'accompagnement des parents. Apprendre à gérer son temps d'écran est aujourd'hui une compétence essentielle pour réussir ses études et préparer son avenir."
         ],
         "necessite_schema": false
       }
     ],
     "quiz": [
       {
-        "question": "Qu'appelle-t-on 'these' dans un texte argumentatif ?",
+        "question": "Dans un texte argumentatif, qu'appelle-t-on le « thème » ?",
         "options": [
-          "Le sujet general aborde par l'auteur",
-          "La position ou l'opinion defendue par l'auteur",
-          "L'exemple chiffre cite pour prouver un fait",
-          "Le connecteur logique de fin de paragraphe"
+          "L'opinion défendue par l'auteur",
+          "Le sujet général dont parle le texte",
+          "Le connecteur logique final",
+          "L'exemple chiffré"
         ],
         "correctIndex": 1,
-        "explanation": "La these est l'idee directrice, l'avis ou la position que l'auteur cherche a faire accepter par son lecteur."
+        "explanation": "Le thème est le sujet global abordé (ex. : l'éducation, l'environnement) ; la thèse est la position prise sur ce thème."
       },
       {
-        "question": "Quel est le role principal d'un exemple dans un argument ?",
+        "question": "Qu'est-ce qu'un argument d'autorité ?",
         "options": [
-          "Contredire l'argument principal",
-          "Remplacer l'explication theorique",
-          "Illustrer et prouver la veracite de l'argument",
-          "Donner un titre au paragraphe"
+          "Un argument qui s'appuie sur la parole d'un expert, d'un écrivain reconnu ou d'un proverbe",
+          "Un ordre donné par le professeur",
+          "Une insulte envers la thèse adverse",
+          "Une simple répétition du titre"
         ],
-        "correctIndex": 2,
-        "explanation": "L'exemple sert a ancrer l'argument dans le reel et a verifier sa pertinence par un fait concret."
+        "correctIndex": 0,
+        "explanation": "L'argument d'autorité renforce une thèse en invoquant une source reconnue pour sa compétence ou sa sagesse."
       },
       {
-        "question": "Parmi ces mots, lequel est un connecteur d'opposition ?",
+        "question": "Quel connecteur logique exprime la conséquence ?",
         "options": [
-          "Par consequent",
+          "Car",
           "Cependant",
-          "En effet",
-          "D'une part"
-        ],
-        "correctIndex": 1,
-        "explanation": "Cependant exprime la restriction ou l'opposition, tout comme 'neanmoins' ou 'toutefois'."
-      },
-      {
-        "question": "Quelle est la structure correcte d'un paragraphe argumentatif ?",
-        "options": [
-          "Exemple - Argument - Explication",
-          "Conclusion - Introduction - Argument",
-          "Argument - Explication - Exemple",
-          "Theme - These - Conclusion"
+          "Par conséquent",
+          "Bien que"
         ],
         "correctIndex": 2,
-        "explanation": "On enonce d'abord l'idee (argument), on l'analyse (explication) et on l'illustre (exemple)."
+        "explanation": "« Par conséquent » (comme « donc », « ainsi », « c'est pourquoi ») introduit la conséquence d'un fait ou d'un raisonnement."
       },
       {
-        "question": "Que doit contenir la conclusion d'un texte argumentatif au BFEM ?",
+        "question": "Quel connecteur logique introduit une cause ou une justification ?",
         "options": [
-          "Une nouvelle argumentation complexe",
-          "Un bilan synthetique et une ouverture",
-          "Un resume detaille de tous les exemples",
-          "Des excuses pour les erreurs de copie"
+          "En effet",
+          "Toutefois",
+          "En revanche",
+          "Enfin"
+        ],
+        "correctIndex": 0,
+        "explanation": "« En effet » (comme « car » ou « parce que ») sert à justifier ou expliquer l'idée qui vient d'être énoncée."
+      },
+      {
+        "question": "En quoi consiste la « concession » dans une argumentation ?",
+        "options": [
+          "Abandonner totalement sa propre thèse",
+          "Reconnaître une part de vérité dans l'opinion adverse avant de réaffirmer son propre point de vue",
+          "Refuser d'utiliser des exemples",
+          "Écrire une conclusion de deux mots"
         ],
         "correctIndex": 1,
-        "explanation": "La conclusion dresse le bilan des developpements et elargit le debat par une ouverture."
+        "explanation": "La concession (« Certes... mais... ») montre une réflexion nuancée et rend la réfutation encore plus convaincante."
+      },
+      {
+        "question": "Quelle est la structure d'un paragraphe argumenté complet ?",
+        "options": [
+          "Exemple -> Titre -> Conclusion",
+          "Argument -> Explication -> Exemple",
+          "Thème -> Thèse -> Signature",
+          "Question -> Virgule -> Point"
+        ],
+        "correctIndex": 1,
+        "explanation": "La méthode A-E-E (Argument + Explication + Exemple) garantit un paragraphe clair, logique et probant."
+      },
+      {
+        "question": "Que doit-on rédiger entièrement au brouillon avant de passer au propre lors d'une épreuve de 2 heures ?",
+        "options": [
+          "Absolument toute la copie mot pour mot",
+          "Le plan détaillé, l'introduction et la conclusion",
+          "Rien du tout",
+          "Uniquement la liste des connecteurs"
+        ],
+        "correctIndex": 1,
+        "explanation": "Rédiger toute la copie au brouillon fait perdre trop de temps ; il faut y préparer le plan détaillé, l'introduction et la conclusion."
+      },
+      {
+        "question": "Dans la phrase « Les élèves doivent protég... leur environnement », comment écrit-on le verbe ?",
+        "options": [
+          "protégé",
+          "protéger",
+          "protégés",
+          "protégeait"
+        ],
+        "correctIndex": 1,
+        "explanation": "Après un verbe conjugué (« doivent »), on emploie l'infinitif (« doivent vendre » -> « doivent protéger »)."
+      },
+      {
+        "question": "Quel homophone convient dans la phrase : « Il faut sensibiliser les jeunes ... respecter la propreté » ?",
+        "options": [
+          "a",
+          "à",
+          "as",
+          "ha"
+        ],
+        "correctIndex": 1,
+        "explanation": "On ne peut pas remplacer par « avait » : il s'agit de la préposition « à » (avec accent grave)."
+      },
+      {
+        "question": "Combien de temps est-il conseillé de garder à la fin d'une épreuve de 2 heures pour relire sa copie ?",
+        "options": [
+          "1 minute",
+          "10 à 15 minutes",
+          "1 heure",
+          "0 minute"
+        ],
+        "correctIndex": 1,
+        "explanation": "Garder 10 à 15 minutes finales permet de corriger de nombreuses fautes d'accord, d'homophones et de ponctuation."
+      },
+      {
+        "question": "Parmi ces critères, lequel fait partie de l'évaluation officielle de la Composition française au BFEM ?",
+        "options": [
+          "Compréhension du sujet, richesse des idées, organisation du devoir et correction de la langue",
+          "Uniquement la longueur de la copie en nombre de pages",
+          "La couleur du stylo utilisé",
+          "Le nombre de citations en anglais"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le correcteur évalue à la fois le respect du sujet, la qualité de l'argumentation, la structure et la maîtrise de la langue."
+      },
+      {
+        "question": "Quelle est la bonne règle de mise en page pour montrer les paragraphes sur une copie d'examen ?",
+        "options": [
+          "Écrire tout le devoir en un seul bloc sans revenir à la ligne",
+          "Marquer un alinéa au début de chaque paragraphe et sauter une ligne entre les grandes parties",
+          "Numéroter chaque phrase de 1 à 50",
+          "Souligner toutes les phrases du devoir"
+        ],
+        "correctIndex": 1,
+        "explanation": "Les alinéas et les sauts de lignes aèrent la copie et rendent la structure du devoir immédiatement visible."
       }
     ],
     "fiche_memo": [
-      "Le theme designe le sujet general du texte, tandis que la these represente l'avis de l'auteur sur ce theme.",
-      "Un argument sans exemple n'a pas de valeur probante : appliquez toujours la formule Argument + Explication + Exemple.",
-      "Les connecteurs logiques de cause (car, en effet) et de consequence (donc, par consequent) structurent le raisonnement.",
-      "L'introduction comporte trois etapes : l'amenee du sujet, la pose du probleme et l'annonce du plan.",
-      "La conclusion resume l'essentiel de la demarche et s'ouvre sur une perspective nouvelle.",
-      "A l'examen du BFEM, veillez a soigner l'orthographe lexicale et grammaticale des connecteurs logiques."
+      "Distinguer thème (sujet général), thèse (avis défendu), arguments (raisons) et exemples (preuves concrètes).",
+      "Appliquer dans chaque paragraphe la méthode A-E-E : Argument + Explication + Exemple précis.",
+      "Varier les connecteurs logiques (en effet, de plus, cependant, par conséquent) et éviter les répétitions de « mais » et « donc ».",
+      "Utiliser la concession (« Certes... mais... ») pour rendre son argumentation plus nuancée et plus convaincante.",
+      "Préparer au brouillon l'analyse du sujet, le plan détaillé, l'introduction (3 temps) et la conclusion (bilan + ouverture).",
+      "Respecter la règle « une idée = un paragraphe » avec alinéas, sauts de lignes et phrases de transition.",
+      "Vérifier lors de la relecture les accords sujet-verbe, les terminaisons -é/-er et les homophones (a/à, et/est, ce/se, ces/ses).",
+      "Soigner la ponctuation (phrases claires et pas trop longues) et la présentation matérielle de la copie."
     ],
     "lexique": [
       {
-        "terme": "Theme",
-        "definition": "Sujet general ou domaine traite dans un texte ou un discours."
+        "terme": "Texte argumentatif",
+        "definition": "Texte dans lequel un auteur défend une thèse à l'aide d'arguments et d'exemples pour convaincre ou persuader son lecteur."
       },
       {
-        "terme": "These",
-        "definition": "Prise de position, opinion ou idee soutenue par l'auteur face au theme."
+        "terme": "Thèse réfutée (adverse)",
+        "definition": "Opinion opposée à celle de l'auteur, que ce dernier mentionne pour la critiquer ou la nuancer."
       },
       {
-        "terme": "Argument",
-        "definition": "Raisonnement logique ou idee abstraite destinee a prouver la validite de la these."
+        "terme": "Argument logique",
+        "definition": "Raisonnement fondé sur un lien rationnel de cause à effet."
       },
       {
-        "terme": "Exemple",
-        "definition": "Fait concret, situation particuliere ou reference utilisee pour illustrer un argument."
+        "terme": "Argument d'autorité",
+        "definition": "Argument s'appuyant sur l'avis d'un spécialiste, d'un écrivain reconnu ou sur une sagesse partagée."
       },
       {
         "terme": "Connecteur logique",
-        "definition": "Mot ou groupe de mots servant a relier les enonces en precisant leur relation logique."
+        "definition": "Mot ou locution qui relie deux idées en précisant leur rapport (cause, conséquence, opposition, addition)."
       },
       {
         "terme": "Concession",
-        "definition": "Action de conceder un point de vue adverse avant de reaffirmer sa propre these."
+        "definition": "Stratégie argumentative qui consiste à admettre partiellement un argument adverse avant de renforcer sa propre thèse."
+      },
+      {
+        "terme": "Convaincre",
+        "definition": "Amener quelqu'un à adhérer à une thèse en faisant appel à sa raison et à des preuves logiques."
+      },
+      {
+        "terme": "Persuader",
+        "definition": "Amener quelqu'un à adhérer à une thèse en faisant appel à ses sentiments et à ses émotions."
+      },
+      {
+        "terme": "Homophones grammaticaux",
+        "definition": "Mots qui se prononcent de la même façon mais s'écrivent différemment selon leur nature grammaticale (ex. : a/à, et/est, ce/se)."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Notions clés",
+        "front": "Quelle est la différence entre thème, thèse, argument et exemple ?",
+        "back": "Thème = sujet général ; Thèse = position défendue ; Argument = raison logique qui soutient la thèse ; Exemple = fait concret qui prouve l'argument."
+      },
+      {
+        "tag": "Connecteurs",
+        "front": "Citez 3 connecteurs d'opposition et 3 connecteurs de conséquence.",
+        "back": "Opposition : cependant, toutefois, néanmoins (ou en revanche). Conséquence : par conséquent, ainsi, c'est pourquoi (ou dès lors)."
+      },
+      {
+        "tag": "Stratégie",
+        "front": "Comment construit-on une phrase de concession ?",
+        "back": "En admettant une part de vérité puis en la nuançant : « Certes, [point adverse], mais/toutefois [point plus fort]. »"
+      },
+      {
+        "tag": "Temps BFEM",
+        "front": "Que doit-on rédiger entièrement au brouillon pour une Composition française de 2 heures ?",
+        "back": "Le plan détaillé, l'introduction et la conclusion (pas tout le développement, pour garder le temps de bien rédiger et relire)."
+      },
+      {
+        "tag": "Orthographe",
+        "front": "Quelle astuce permet de choisir entre -é (participe passé) et -er (infinitif) ?",
+        "back": "Remplacer le verbe par « vendu » (-é) ou « vendre » (-er) : ex. « il veut protég... » -> « il veut vendre » -> « protéger »."
+      },
+      {
+        "tag": "Barème BFEM",
+        "front": "Quels sont les 4 critères évalués en Composition française au BFEM ?",
+        "back": "1. Compréhension du sujet. 2. Richesse des arguments et exemples. 3. Organisation et cohérence. 4. Correction de la langue et présentation."
       }
     ],
     "metadata_future": {
       "wolof_pret": false
-    },
-    "partie": "Programme officiel",
-    "resume_court": "Etude approfondie de la structure du texte argumentatif, distinction entre theme, these, arguments et exemples, maitrise des connecteurs logiques et methodologie de redaction de l'introduction et de la conclusion pour le BFEM."
+    }
   },
   {
     "id": "3eme-geo-01-terre-systeme-solaire",
     "niveau": "3eme",
-    "serie": "Tronc Commun",
+    "serie": "Collège — BFEM",
     "matiere": "geographie",
     "numero_chapitre": 1,
     "titre_chapitre": "Étude de situation : place de la Terre dans le système solaire, influence du Soleil, caractéristiques de la Terre",
     "duree_heures": 4,
+    "partie": "Partie 1 : La Terre, une planète du système solaire",
+    "resume_court": "Troisième planète du système solaire, située à 150 millions de kilomètres du Soleil, la Terre bénéficie d'une position privilégiée dans la zone habitable. Ses deux mouvements (rotation et révolution), l'énergie solaire et ses enveloppes physiques (atmosphère, hydrosphère, lithosphère) expliquent l'alternance des jours, des saisons, les fuseaux horaires et la présence exceptionnelle de la vie.",
     "objectifs_pedagogiques": [
-      "Situer la Terre dans le système solaire en précisant sa position, sa distance au Soleil et ses planètes voisines.",
-      "Expliquer l'influence vitale du Soleil sur la Terre à travers la lumière, la chaleur, le cycle de l'eau, les saisons et les climats.",
-      "Identifier les caractéristiques physiques propres à la Terre notamment son atmosphère, son hydrosphère, sa gravité et son champ magnétique."
+      "Situer avec précision la Terre dans le système solaire (rang, distance au Soleil, planètes voisines et famille planétaire).",
+      "Expliquer les mouvements de rotation et de révolution de la Terre et leurs conséquences géographiques (jour/nuit, fuseaux horaires, saisons).",
+      "Analyser l'influence vitale du Soleil sur les températures, les grands climats mondiaux, le cycle de l'eau et les saisons au Sénégal.",
+      "Décrire les caractéristiques physiques de la Terre (atmosphère, hydrosphère, lithosphère, gravité et champ magnétique) qui rendent la vie possible.",
+      "Calculer une heure légale à partir des fuseaux horaires et commenter un tableau comparatif des planètes au BFEM."
     ],
     "prerequis": [
-      "Notions de base sur les planètes du système solaire acquises en classe de sixième.",
-      "Compréhension élémentaire des mouvements de la Terre (rotation et révolution)."
+      "Connaître les grandes lignes de repère sur le globe terrestre (équateur, tropiques, parallèles et méridiens).",
+      "Savoir distinguer une étoile, une planète et un satellite naturel.",
+      "Maîtriser les notions de base sur les grands types de climats et les saisons au Sénégal."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Quel rang occupe la Terre dans le système solaire en partant du Soleil ?",
+        "options": [
+          "Deuxième planète",
+          "Troisième planète",
+          "Quatrième planète",
+          "Cinquième planète"
+        ],
+        "correctIndex": 1,
+        "explanation": "En partant du Soleil, on trouve Mercure (1re), Vénus (2e), la Terre (3e) et Mars (4e). La Terre est donc située entre Vénus et Mars."
+      },
+      {
+        "question": "Quel mouvement de la Terre est directement responsable de la succession des jours et des nuits ?",
+        "options": [
+          "La révolution autour du Soleil",
+          "La rotation sur elle-même",
+          "La dérive des continents",
+          "Le mouvement des marées"
+        ],
+        "correctIndex": 1,
+        "explanation": "La Terre tourne sur elle-même d'Ouest en Est en environ 24 heures : la face tournée vers le Soleil connaît le jour, l'autre la nuit."
+      },
+      {
+        "question": "Quelle est la part approximative de la surface terrestre recouverte par les eaux (océans, mers, cours d'eau) ?",
+        "options": [
+          "Environ 29 %",
+          "Environ 50 %",
+          "Environ 71 %",
+          "Environ 90 %"
+        ],
+        "correctIndex": 2,
+        "explanation": "L'hydrosphère couvre environ 71 % de la surface du globe, ce qui vaut à la Terre son surnom de « planète bleue »."
+      }
     ],
     "sections": [
       {
-        "titre": "1. Place de la Terre dans la vaste architecture du système solaire",
+        "titre": "1. La place de la Terre dans le système solaire",
         "explication_complete": [
-          "Le système solaire constitue un ensemble dynamique dominé par une étoile centrale, le Soleil, autour de laquelle gravitent huit planètes principales, des planètes naines, des astéroïdes, des comètes et des poussières interplanétaires. La Terre y occupe une place singulière qui a longtemps fait l'objet de débats philosophiques et scientifiques majeurs avant d'être rigoureusement cartographiée par l'astronomie moderne.",
-          "Située à la troisième position en partant du Soleil, la Terre évolue à une distance moyenne d'environ 150 millions de kilomètres, une distance que l'on nomme une unité astronomique (UA). Cette orbite, presque circulaire, se trouve entre celle de Vénus, la planète voisine intérieure, et celle de Mars, la planète voisine extérieure. Cette position intermédiaire lui confère des conditions thermiques particulièrement stables.",
-          "Sur le plan structurel, le système solaire se divise en deux grands groupes planétaires : les planètes telluriques, rocheuses et denses, dont la Terre est le plus grand représentant, et les planètes géantes gazeuses, situées plus loin. La Terre se distingue donc par sa nature minérale solide en surface, recouverte en majeure partie par de l'eau à l'état liquide, ce qui la différencie radicalement de ses homologues immédiates."
+          "Le système solaire est un ensemble astronomique organisé autour d'une étoile centrale, le Soleil, qui concentre à lui seul plus de 99,8 % de la masse totale du système. Autour du Soleil gravitent huit planètes principales, des satellites naturels comme la Lune, des planètes naines (telles que Pluton), des astéroïdes et des comètes. Le système solaire appartient lui-même à une immense galaxie appelée la Voie lactée, qui compte des centaines de milliards d'étoiles.",
+          "Les huit planètes se répartissent en deux grandes familles selon leur composition et leur distance au Soleil. Les quatre planètes les plus proches — Mercure, Vénus, la Terre et Mars — sont des planètes telluriques : elles sont relativement petites, denses et constituées de roches et de métaux. Au-delà de la ceinture d'astéroïdes se trouvent les quatre planètes géantes gazeuses et glacées — Jupiter, Saturne, Uranus et Neptune — beaucoup plus volumineuses mais moins denses, dépourvues de surface solide.",
+          "Dans cette architecture, la Terre occupe la troisième position en partant du Soleil, entre Vénus (planète intérieure) et Mars (planète extérieure). Elle évolue sur une orbite quasi circulaire à une distance moyenne d'environ 150 millions de kilomètres du Soleil, distance qui sert d'étalon astronomique sous le nom d'Unité Astronomique (1 UA). La lumière émise par le Soleil, qui voyage à environ 300 000 km/s, met ainsi près de 8 minutes et 20 secondes pour atteindre le sol sénégalais.",
+          "Cette position médiane place la Terre au cœur de la « zone habitable » du système solaire : elle n'est ni trop proche du Soleil comme Mercure ou Vénus (où la chaleur extrême vaporise toute eau liquide), ni trop éloignée comme Mars ou les géantes gazeuses (où le froid gèle l'eau en permanence). C'est la première condition fondamentale qui fait de la Terre une planète singulière, capable d'abriter la vie."
         ],
         "encadres": [
           {
             "type": "REGLE",
-            "titre": "La notion d'Unité Astronomique (UA)",
-            "contenu": "L'Unité Astronomique correspond à la distance moyenne séparant la Terre du Soleil, soit environ 149 597 870 kilomètres. Elle sert d'étalon de mesure fondamental pour exprimer les distances au sein du système solaire."
+            "titre": "Ordre des huit planètes du système solaire",
+            "contenu": "De la plus proche à la plus éloignée du Soleil : Mercure, Vénus, Terre, Mars (les 4 planètes telluriques), puis Jupiter, Saturne, Uranus, Neptune (les 4 planètes géantes). Distance Soleil-Terre = 150 millions de km = 1 Unité Astronomique (1 UA)."
           },
           {
             "type": "METHODE",
-            "titre": "Comment situer une planète dans le système solaire",
-            "contenu": "Pour situer correctement un corps céleste comme la Terre lors d'une étude géographique ou astronomique, il faut préciser son rang par rapport au centre du système, nommer ses deux planètes voisines directes et indiquer la nature de sa composition (tellurique ou gazeuse)."
+            "titre": "Présenter la situation de la Terre dans un devoir de BFEM",
+            "contenu": "Pour réussir une question de localisation, citez toujours quatre éléments précis : l'étoile centrale (le Soleil), le rang de la Terre (3e planète), ses voisines immédiates (entre Vénus et Mars) et sa distance moyenne (150 millions de km, dans la zone habitable)."
           }
         ],
-        "formules": [
-          "1 UA = environ 150 000 000 km",
-          "Vitesse de la lumière = environ 300 000 km/s (met environ 8 minutes et 20 secondes pour parcourir la distance Soleil-Terre)"
-        ]
+        "formules": []
       },
       {
-        "titre": "2. L’influence déterminante et vitale du Soleil",
+        "titre": "2. Les mouvements de la Terre : rotation, fuseaux horaires et révolution",
         "explication_complete": [
-          "Le Soleil n'est pas seulement le centre gravitationnel autour duquel s'organise l'orbite terrestre, il est surtout le moteur énergétique absolu de notre planète. Sans l'apport constant et régulier de l'énergie solaire, la Terre serait un astre mort, figé dans une obscurité glaciale avoisinant le zéro absolu.",
-          "L'influence lumineuse et thermique du Soleil régule l'ensemble des grands systèmes terrestres. La quantité d'énergie reçue, appelée insolation, varie selon la latitude et les saisons en raison de l'inclinaison de l'axe de rotation de la Terre. Au Sénégal, cette position tropicale garantit un ensoleillement généreux tout au long de l'année, rythmé par l'alternance entre la saison des pluies, liée à la mousson, et la saison sèche, dominée par l'alizé continental.",
-          "De plus, le rayonnement solaire est le moteur thermodynamique du cycle de l'eau et des vents. En chauffant les océans, il provoque l'évaporation de l'eau, alimentant la formation des nuages et des précipitations indispensables à l'agriculture sahélienne. Les différences de température créent également la circulation atmosphérique globale, influençant directement les climats."
+          "La Terre n'est jamais immobile : elle effectue simultanément deux mouvements majeurs qui rythment toute la vie sur la planète. Le premier est la rotation : la Terre tourne sur elle-même autour de son axe des pôles, d'Ouest en Est, en 23 heures 56 minutes et 4 secondes (arrondies à 24 heures pour le jour solaire). C'est ce sens de rotation qui donne l'impression que le Soleil se lève à l'Est et se couche à l'Ouest. La conséquence immédiate de la rotation est l'alternance régulière du jour et de la nuit, évitant qu'une face ne surchauffe indéfiniment pendant que l'autre gèlerait.",
+          "La rotation terrestre explique également le découpage du globe en 24 fuseaux horaires. Comme la Terre est une sphère de 360 degrés de longitude qui effectue un tour complet en 24 heures, elle tourne de 15 degrés de longitude chaque heure (360 divisé par 24). Chaque fuseau horaire couvre théoriquement 15 degrés de longitude à partir du méridien d'origine, le méridien de Greenwich (0 degré, temps universel UTC ou GMT). On ajoute une heure par fuseau en se déplaçant vers l'Est, et on retranche une heure par fuseau vers l'Ouest. Le Sénégal, situé autour de 14 à 17 degrés de longitude Ouest, applique l'heure du méridien de Greenwich (UTC+0) toute l'année.",
+          "Le second mouvement est la révolution : la Terre décrit une orbite elliptique autour du Soleil en 365 jours et 6 heures environ. Pour compenser ces 6 heures excédentaires, on ajoute un jour supplémentaire (le 29 février) tous les quatre ans : c'est l'année bissextile de 366 jours. Surtout, l'axe de rotation de la Terre n'est pas vertical par rapport au plan de son orbite : il est incliné d'un angle constant de 23 degrés 27 minutes (environ 23,5 degrés).",
+          "La combinaison de la révolution et de l'inclinaison de l'axe terrestre produit deux effets géographiques majeurs : l'inégale durée du jour et de la nuit selon les latitudes et les périodes de l'année, et la succession des saisons. Aux équinoxes (21 mars et 23 septembre), les rayons solaires tombent à la verticale de l'équateur et le jour dure 12 heures partout sur Terre. Au solstice du 21 juin, l'hémisphère Nord est incliné vers le Soleil (été boréal, jours plus longs), tandis qu'au solstice du 21 décembre, c'est l'hémisphère Sud qui reçoit le maximum d'ensoleillement (hiver boréal au Nord, été austral au Sud)."
         ],
         "encadres": [
           {
             "type": "EXEMPLE_RESOLU",
-            "titre": "L'impact de l'inclinaison terrestre sur le climat sénégalais",
-            "contenu": "En raison de l'inclinaison de l'axe de la Terre de 23,5 degrés, les rayons du Soleil frappent différemment la surface au cours de l'année. Au Sénégal, cela se traduit par une variation de la hauteur du Soleil dans le ciel, influençant directement les températures et le déplacement du front intertropical (FIT), qui détermine l'hivernage."
+            "titre": "Calculer un décalage horaire depuis Dakar (UTC+0)",
+            "contenu": "Lorsqu'il est 12 h 00 à Dakar (UTC+0), quelle heure est-il à Tokyo (situé à 135° Est, soit UTC+9) et à New York (75° Ouest, soit UTC-5 en hiver) ? Vers l'Est, on ajoute : 12 h + 9 h = 21 h 00 à Tokyo. Vers l'Ouest, on retranche : 12 h - 5 h = 7 h 00 à New York."
           },
           {
             "type": "ATTENTION",
-            "titre": "Confusion fréquente entre révolution et rotation",
-            "contenu": "Ne pas confondre la rotation de la Terre sur elle-même (qui dure 24 heures et cause l'alternance des jours et des nuits) et la révolution de la Terre autour du Soleil (qui dure 365 jours et un quart et détermine, avec l'inclinaison de l'axe, les saisons)."
+            "titre": "Ne pas confondre cause des saisons et distance au Soleil",
+            "contenu": "Les saisons ne s'expliquent pas par le fait que la Terre serait plus proche du Soleil en été. En réalité, la Terre est légèrement plus proche du Soleil début janvier (en plein hiver de l'hémisphère Nord). Les saisons résultent uniquement de la révolution combinée à l'inclinaison de l'axe terrestre (23°27')."
           }
         ],
-        "formules": [
-          "Angle d'inclinaison de l'axe terrestre = 23,5°",
-          "Durée d'une révolution = 365,25 jours"
-        ]
+        "formules": []
       },
       {
-        "titre": "3. Des caractéristiques physiques exceptionnelles propices à la vie",
+        "titre": "3. L'influence vitale du Soleil sur la Terre et les climats",
         "explication_complete": [
-          "La Terre se distingue des autres planètes du système solaire par un ensemble de conditions physiques uniques qui ont permis l'émergence et le maintien de la vie. Ces caractéristiques forment un système complexe où interagissent la lithosphère, l'hydrosphère, l'atmosphère et la biosphère.",
-          "L'atmosphère terrestre, enveloppe gazeuse composée majoritairement d'azote (78 %) et d'oxygène (21 %), joue un double rôle protecteur et régulateur. Elle filtre les rayonnements solaires mortels, tels que les ultraviolet, grâce à la couche d'ozone, et retient une partie de la chaleur par l'effet de serre naturel, maintenant une température moyenne propice à l'eau liquide.",
-          "L'hydrosphère recouvre environ 71 % de la surface terrestre. L'eau y est présente sous ses trois états, constituant les océans, les mers, les fleuves comme le fleuve Sénégal ou la Casamance, ainsi que les calottes glaciaires. Enfin, la gravité terrestre, liée à la masse de la planète, retient cette atmosphère et cette eau, tandis que le champ magnétique généré par les mouvements du noyau métallique protège la surface des vents solaires destructeurs."
+          "Le Soleil est le véritable moteur énergétique de la Terre. Par les réactions thermonucléaires qui se déroulent en son cœur, il rayonne en permanence de la lumière et de la chaleur dans l'espace. Sans cet apport solaire continu, la surface terrestre serait plongée dans une obscurité totale et une température proche du zéro absolu, rendant toute forme de vie impossible. Grâce à la lumière solaire, les végétaux chlorophylliens réalisent la photosynthèse : ils absorbent le dioxyde de carbone, produisent la matière organique qui nourrit les chaînes alimentaires et libèrent l'oxygène que nous respirons.",
+          "En raison de la forme sphérique de la Terre et de l'inclinaison de son axe, la quantité d'énergie solaire reçue par unité de surface (l'insolation) varie fortement selon la latitude. Près de l'équateur et des tropiques, les rayons solaires arrivent presque à la verticale et chauffent intensément une petite surface. Vers les pôles, les rayons arrivent de manière très oblique, traversent une plus grande épaisseur d'atmosphère et s'étalent sur une vaste surface, produisant un faible réchauffement. Cette inégale répartition thermique détermine trois grandes zones climatiques : la zone chaude ou intertropicale (entre le tropique du Cancer et le tropique du Capricorne), les deux zones tempérées et les deux zones froides ou polaires.",
+          "L'énergie solaire est aussi le moteur du cycle de l'eau et de la circulation atmosphérique. En chauffant les océans et les surfaces continentales, le Soleil provoque l'évaporation de l'eau ; la vapeur s'élève, se refroidit en altitude, se condense en nuages et retombe sous forme de pluies ou de neige qui alimentent les fleuves et les nappes phréatiques. De même, les contrastes de température entre zones chaudes et zones froides créent des différences de pression atmosphérique qui mettent l'air en mouvement : ce sont les vents (alizés, mousson, vents d'Ouest).",
+          "Au Sénégal, situé dans la zone intertropicale de l'hémisphère Nord (entre 12° et 16° de latitude Nord), l'influence du Soleil se traduit par des températures élevées toute l'année et un fort potentiel d'énergie solaire (plus de 3 000 heures d'ensoleillement par an). Le balancement saisonnier du Soleil entraîne le déplacement du Front Intertropical (FIT) : de novembre à mai, les alizés (maritime sur la côte de Dakar, continental ou harmattan à l'intérieur) imposent la saison sèche ; de juin à octobre, la mousson humide venue de l'océan Atlantique apporte l'hivernage, vital pour l'agriculture sénégalaise."
         ],
         "encadres": [
           {
             "type": "REGLE",
-            "titre": "Composition de l'atmosphère terrestre",
-            "contenu": "L'air sec au niveau du sol est composé de 78 % d'azote, de 21 % d'oxygène et de 1 % de gaz rares (dont l'argon et le dioxyde de carbone). Cette composition chimique est le fruit d'une longue évolution géologique."
+            "titre": "Les quatre rôles vitaux du Soleil",
+            "contenu": "Le Soleil assure quatre fonctions essentielles : 1) il éclaire et réchauffe la planète ; 2) il permet la photosynthèse des plantes ; 3) il actionne le cycle de l'eau (évaporation et précipitations) ; 4) il met en mouvement les vents et façonne les grandes zones climatiques."
+          },
+          {
+            "type": "EXEMPLE_RESOLU",
+            "titre": "Pourquoi fait-il chaud toute l’année au Sénégal ?",
+            "contenu": "Situé entre l'équateur et le tropique du Cancer, le Sénégal reçoit des rayons solaires peu inclinés toute l'année. Ainsi, on n'y distingue pas quatre saisons thermiques comme en Europe, mais deux saisons rythmées par les pluies : la saison sèche et la saison des pluies (hivernage)."
+          }
+        ],
+        "formules": []
+      },
+      {
+        "titre": "4. Les caractéristiques physiques de la Terre : atmosphère, hydrosphère et lithosphère",
+        "explication_complete": [
+          "La Terre possède une forme presque sphérique légèrement aplatie aux pôles et renflée à l'équateur : on parle d'un géoïde. Son rayon moyen est d'environ 6 371 km, sa circonférence à l'équateur atteint 40 075 km et sa superficie totale est d'environ 510 millions de kilomètres carrés. Sa masse relativement importante crée une force de gravité suffisante pour retenir durablement son atmosphère et son eau, contrairement à la Lune ou à Mars.",
+          "La planète s'organise autour de trois grandes enveloppes physiques en interaction constante, au sein desquelles se développe la biosphère (l'ensemble des êtres vivants). La première est l'atmosphère, une fine couche gazeuse composée d'environ 78 % de diazote, 21 % de dioxygène et 1 % d'autres gaz (argon, vapeur d'eau, dioxyde de carbone). Elle joue un rôle de bouclier vital : elle fournit l'oxygène nécessaire à la respiration, protège la surface des rayonnements ultraviolets mortels grâce à la couche d'ozone stratosphérique, brûle la majorité des météorites et maintient une température moyenne clémente de +15 °C grâce à l'effet de serre naturel.",
+          "La deuxième enveloppe est l'hydrosphère, qui regroupe toutes les eaux de la planète sous leurs trois états (liquide, solide et gazeux). Elle recouvre 71 % de la surface terrestre, donnant à la Terre son aspect bleu depuis l'espace. Cependant, 97,5 % de cette eau est salée (océans et mers) et seulement 2,5 % est de l'eau douce, dont la majeure partie est piégée dans les glaciers et les nappes souterraines. L'eau liquide des fleuves (comme le Sénégal, la Gambie ou la Casamance), des lacs et des pluies reste donc une richesse précieuse indispensable à la vie.",
+          "La troisième enveloppe est la lithosphère, l'écorce rocheuse rigide qui forme les continents (29 % de la surface) et le fond des océans. Découpée en plaques tectoniques mobiles, elle porte les reliefs (montagnes, plateaux, plaines) et les sols arables qui nourrissent l'humanité. Enfin, les mouvements du noyau métallique liquide au centre de la Terre génèrent un champ magnétique (la magnétosphère) qui dévie les particules nocives du vent solaire, complétant ainsi l'ensemble unique de protections qui font de la Terre une planète vivante."
+        ],
+        "encadres": [
+          {
+            "type": "REGLE",
+            "titre": "Les quatre sphères de la planète Terre",
+            "contenu": "Atmosphère (enveloppe gazeuse : 78 % azote, 21 % oxygène, 1 % autres gaz) + Hydrosphère (eaux : 71 % de la surface) + Lithosphère (roches et continents : 29 % de la surface) = cadre physique de la Biosphère (ensemble des êtres vivants)."
           },
           {
             "type": "METHODE",
-            "titre": "Analyser les facteurs de habitabilité d'une planète",
-            "contenu": "Pour expliquer pourquoi la Terre abrite la vie, il faut analyser quatre piliers fondamentaux : la distance au Soleil (zone habitable), la présence d'une atmosphère protectrice, l'existence d'eau liquide en abondance et la présence d'un champ magnétique."
+            "titre": "Démontrer pourquoi la Terre abrite la vie",
+            "contenu": "Appuyez toujours votre démonstration sur cinq facteurs complémentaires : la bonne distance au Soleil (eau liquide), l'atmosphère riche en oxygène et dotée d'ozone, l'effet de serre naturel (+15 °C), la gravité et le champ magnétique protecteur."
           }
         ],
-        "formules": [
-          "Azote (N2) = 78%",
-          "Oxygène (O2) = 21%",
-          "Autres gaz (CO2, Ar, etc.) = 1%"
-        ]
+        "formules": []
       }
     ],
     "exercices": [
       {
         "numero": 1,
         "type": "Application",
-        "titre": "Localisation de la Terre dans le système solaire",
-        "enonce": "Dans le cadre d'un exposé de géographie au collège à Dakar, un élève affirme que la Terre est la deuxième planète du système solaire et qu'elle se trouve entre Mercure et Mars. Corrige cette affirmation en rédigeant un paragraphe scientifique rigoureux.",
+        "titre": "Identifier les erreurs sur la place de la Terre",
+        "enonce": "Lors d'une révision en classe de 3ème à Thiès, un camarade affirme : « La Terre est la deuxième planète du système solaire, elle appartient aux planètes gazeuses et se situe entre Mercure et Mars, à 15 millions de kilomètres du Soleil. » Relève les quatre erreurs contenues dans cette phrase et rédige une version scientifiquement exacte.",
         "corrige_etapes": [
-          "Identifier l'erreur : La Terre n'est pas la deuxième mais la troisième planète.",
-          "Préciser le rang exact : La Terre occupe la troisième position en partant du Soleil.",
-          "Identifier les voisins corrects : Vénus est la planète intérieure (deuxième) et Mars est la planète extérieure (quatrième).",
-          "Conclure en rappelant que la Terre est une planète tellurique."
+          "Erreur 1 : Le rang. La Terre n'est pas la deuxième planète mais la troisième en partant du Soleil.",
+          "Erreur 2 : La famille planétaire. La Terre n'est pas une planète gazeuse, mais une planète tellurique (rocheuse et solide).",
+          "Erreur 3 : Les voisines. Elle ne se situe pas entre Mercure et Mars, mais entre Vénus et Mars.",
+          "Erreur 4 : La distance. Elle n'est pas à 15 millions de km du Soleil, mais à environ 150 millions de km (1 Unité Astronomique).",
+          "Phrase corrigée : « La Terre est la troisième planète du système solaire, elle appartient à la famille des planètes telluriques et se situe entre Vénus et Mars, à environ 150 millions de kilomètres du Soleil. »"
         ],
         "necessite_schema": false
       },
       {
         "numero": 2,
         "type": "Application",
-        "titre": "Calcul de distance en unités astronomiques",
-        "enonce": "La planète Mars se trouve à une distance moyenne de 228 millions de kilomètres du Soleil. Exprime cette distance en unités astronomiques (UA), sachant qu'une UA vaut environ 150 millions de kilomètres. Compare cette distance à celle de la Terre.",
+        "titre": "Calculer des heures avec les fuseaux horaires",
+        "enonce": "Un match international de l'équipe du Sénégal est diffusé en direct depuis Dakar (UTC+0) à 19 h 00. Calcule l'heure locale de diffusion pour des supporters sénégalais résidant dans les villes suivantes : 1) Paris (UTC+1 en hiver) ; 2) Dubaï (UTC+4) ; 3) New York (UTC-5 en hiver) ; 4) Tokyo (UTC+9). Justifie brièvement la règle utilisée.",
         "corrige_etapes": [
-          "Rapper la valeur d'une UA : 1 UA = 150 000 000 km.",
-          "Poser le calcul pour Mars : 228 000 000 / 150 000 000.",
-          "Effectuer la division : 1,52 UA.",
-          "Comparer avec la Terre : La Terre est à 1 UA, donc Mars est plus éloignée du Soleil que la Terre."
+          "Rappel de la règle : la Terre tourne d'Ouest en Est de 15 degrés par heure. On ajoute 1 heure par fuseau vers l'Est et on retranche 1 heure par fuseau vers l'Ouest à partir de UTC+0 (Dakar).",
+          "1) Paris (UTC+1) : 19 h 00 + 1 h = 20 h 00 le même jour.",
+          "2) Dubaï (UTC+4) : 19 h 00 + 4 h = 23 h 00 le même jour.",
+          "3) New York (UTC-5) : 19 h 00 - 5 h = 14 h 00 le même jour.",
+          "4) Tokyo (UTC+9) : 19 h 00 + 9 h = 28 h 00, soit 04 h 00 du matin le lendemain."
         ],
         "necessite_schema": false
       },
       {
         "numero": 3,
         "type": "Approfondissement",
-        "titre": "L'influence du Soleil sur les activités agricoles au Sénégal",
-        "enonce": "Explique en deux arguments précis comment l'énergie solaire influence directement l'économie agricole dans une région du bassin arachidier au Sénégal comme la zone de Thiès ou de Kaolack.",
+        "titre": "Comparer rotation et révolution de la Terre",
+        "enonce": "Construis dans ta copie une comparaison structurée entre les deux grands mouvements de la Terre (rotation et révolution) en précisant pour chacun : la définition, la durée exacte, le repère géométrique concerné et au moins deux conséquences géographiques concrètes.",
         "corrige_etapes": [
-          "Premier argument : Le rayonnement solaire fournit la chaleur nécessaire à la croissance des cultures et active le cycle de l'eau par l'évaporation des océans, provoquant les pluies de l'hivernage.",
-          "Second argument : L'alternance des saisons, régie par la position apparente du Soleil et l'inclinaison terrestre, détermine le calendrier agricole (période de semis, de croissance et de récolte de l'arachide ou du mil)."
+          "1) La rotation : mouvement de la Terre sur elle-même d'Ouest en Est autour de son axe des pôles. Durée : 23 h 56 min 4 s (arrondie à 24 h). Conséquences : alternance du jour et de la nuit, découpage du monde en 24 fuseaux horaires (15° par heure), déviation apparente des vents et courants marins.",
+          "2) La révolution : mouvement de la Terre autour du Soleil sur une orbite elliptique. Durée : 365 jours et 6 heures (d'où une année bissextile de 366 jours tous les 4 ans). Conséquences (combinées à l'inclinaison de l'axe de 23°27') : succession des saisons, inégale durée du jour et de la nuit selon les latitudes et les périodes de l'année.",
+          "3) Synthèse : ces deux mouvements simultanés rendent le climat terrestre équilibré et rythment les calendriers agricoles (comme l'hivernage au Sénégal) et la vie quotidienne."
         ],
         "necessite_schema": false
       },
       {
         "numero": 4,
-        "type": "Sujet_Examen",
-        "titre": "Étude des caractéristiques physiques de la Terre au BFEM",
-        "enonce": "Lors d'une épreuve de géographie, il vous est demandé d'analyser les facteurs qui permettent à la Terre de se distinguer des autres planètes du système solaire. Citez trois caractéristiques physiques majeures de la Terre et expliquez leur rôle dans le maintien de la vie.",
+        "type": "Approfondissement",
+        "titre": "Expliquer les conditions exceptionnelles de la vie sur Terre",
+        "enonce": "Vénus et Mars sont les deux voisines immédiates de la Terre, mais aucune d'elles n'abrite de vie connue en surface (Vénus dépasse +460 °C et Mars avoisine -63 °C). Explique, en quatre arguments précis, pourquoi la Terre bénéficie au contraire d'une température moyenne de +15 °C et de conditions favorables à la vie.",
         "corrige_etapes": [
-          "Première caractéristique : L'atmosphère (riche en oxygène et dotée d'une couche d'ozone protectrice).",
-          "Deuxième caractéristique : L'hydrosphère (présence d'eau liquide à la surface, indispensable à tout organisme vivant).",
-          "Troisième caractéristique : Le champ magnétique terrestre (qui protège la surface des rayonnements cosmiques et du vent solaire).",
-          "Synthèse : L'interaction de ces trois éléments dans la zone habitable crée un équilibre unique."
+          "Argument 1 (Position dans la zone habitable) : à 150 millions de km du Soleil, la Terre reçoit une quantité optimale d'énergie solaire permettant à l'eau d'exister à l'état liquide, contrairement à Vénus (trop chaude) et Mars (trop froide).",
+          "Argument 2 (Rôle de l'atmosphère et de l'effet de serre naturel) : l'atmosphère terrestre (78 % azote, 21 % oxygène) retient juste assez de chaleur pour maintenir +15 °C en moyenne (contre -18 °C sans effet de serre), tout en fournissant le dioxygène indispensable à la respiration.",
+          "Argument 3 (Protection contre les radiations) : la couche d'ozone stratosphérique filtre les rayons ultraviolets nocifs et le champ magnétique terrestre dévie le vent solaire destructeur.",
+          "Argument 4 (Présence massive d'eau liquide) : l'hydrosphère couvre 71 % de la surface et régule le climat mondial tout en servant de milieu d'apparition et de maintien de la vie."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 5,
+        "type": "Sujet_Examen",
+        "titre": "Sujet type BFEM — Dissertation géographique",
+        "enonce": "Sujet : « Sans le Soleil et sans les caractéristiques physiques qui lui sont propres, la Terre ne serait qu'une planète morte comme les autres astres du système solaire. » Après avoir montré l'influence vitale du Soleil sur notre planète, tu présenteras les caractéristiques physiques de la Terre qui permettent le développement de la vie.",
+        "corrige_etapes": [
+          "Introduction : Amener le sujet (la Terre, 3e planète du système solaire à 150 millions de km du Soleil, est la seule planète connue à abriter la vie). Poser la problématique : comment l'énergie solaire et les propriétés physiques de la Terre se combinent-elles pour rendre notre planète habitable ? Annoncer le plan en deux parties.",
+          "Partie I — L'influence vitale du Soleil sur la Terre : 1) Source de lumière et de chaleur (insolation, température moyenne clémente, photosynthèse produisant oxygène et nourriture) ; 2) Moteur du cycle de l'eau (évaporation, nuages, pluies) et des vents ; 3) Déterminant des grandes zones climatiques et des saisons (en lien avec la révolution et l'inclinaison de 23°27', exemple de l'alternance saison sèche / hivernage au Sénégal).",
+          "Partie II — Les caractéristiques physiques propres à la Terre : 1) L'atmosphère protectrice (78 % azote, 21 % oxygène, couche d'ozone anti-UV, effet de serre naturel maintenant +15 °C) ; 2) L'hydrosphère abondante (71 % d'eau en surface, régulation thermique, existence d'eau douce) ; 3) La lithosphère (continents et sols fertiles), la gravité (qui retient l'air et l'eau) et le champ magnétique (bouclier contre le vent solaire).",
+          "Conclusion : Bilan (la vie sur Terre résulte d'un équilibre fragile entre sa position face au Soleil et ses enveloppes physiques). Ouverture : cet équilibre naturel est aujourd'hui menacé par la surexploitation des ressources et le réchauffement climatique."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Sujet type BFEM — Commentaire de tableau statistique",
+        "enonce": "Document : Caractéristiques comparées de quatre planètes du système solaire.\n- Mercure : Distance au Soleil = 58 millions km | Type = Tellurique | Température moyenne = +167 °C | Eau liquide = Absente | Atmosphère = Quasi nulle.\n- Vénus : Distance au Soleil = 108 millions km | Type = Tellurique | Température moyenne = +464 °C | Eau liquide = Absente | Atmosphère = Très dense (96 % CO2).\n- Terre : Distance au Soleil = 150 millions km | Type = Tellurique | Température moyenne = +15 °C | Eau liquide = Abondante (71 %) | Atmosphère = Azote (78 %), Oxygène (21 %).\n- Mars : Distance au Soleil = 228 millions km | Type = Tellurique | Température moyenne = -63 °C | Eau liquide = Absente (glace) | Atmosphère = Très fine (95 % CO2).\nQuestions : 1) Présente le document et précise à quelle grande famille appartiennent ces quatre planètes. 2) Pourquoi Vénus est-elle plus chaude que Mercure alors qu'elle est plus éloignée du Soleil ? 3) À partir du tableau et de tes connaissances, explique pourquoi seule la Terre abrite la vie.",
+        "corrige_etapes": [
+          "1) Présentation : Le document est un tableau statistique comparant les caractéristiques physiques (distance, type, température, eau liquide, atmosphère) des quatre premières planètes du système solaire. Elles appartiennent toutes à la famille des planètes telluriques (rocheuses et solides).",
+          "2) Cas de Vénus : Bien que Vénus soit située à 108 millions de km du Soleil (contre 58 millions pour Mercure), elle possède une atmosphère très dense composée à 96 % de dioxyde de carbone (CO2), ce qui crée un effet de serre extrême piégeant la chaleur jusqu'à +464 °C. Mercure, sans atmosphère, ne retient pas la chaleur.",
+          "3) Singularité de la Terre : Le tableau montre que la Terre réunit trois atouts absents chez ses voisines : une distance idéale (150 millions de km, zone habitable), une température moyenne modérée (+15 °C) permettant l'existence d'eau liquide sur 71 % de sa surface, et une atmosphère équilibrée riche en oxygène (21 %) sans excès de CO2. À cela s'ajoutent la couche d'ozone et le champ magnétique protecteur."
         ],
         "necessite_schema": false
       }
     ],
     "quiz": [
       {
-        "question": "Quelle est la position de la Terre par rapport au Soleil dans le système solaire ?",
+        "question": "Combien de planètes principales compte officiellement le système solaire ?",
         "options": [
-          "Première position",
-          "Deuxième position",
-          "Troisième position",
-          "Quatrième position"
-        ],
-        "correctIndex": 2,
-        "explanation": "La Terre est la troisième planète du système solaire, située entre Vénus et Mars."
-      },
-      {
-        "question": "Quelle est la valeur approximative d'une Unité Astronomique (UA) ?",
-        "options": [
-          "15 millions de kilomètres",
-          "150 millions de kilomètres",
-          "1,5 milliard de kilomètres",
-          "150 000 kilomètres"
+          "7 planètes",
+          "8 planètes",
+          "9 planètes",
+          "12 planètes"
         ],
         "correctIndex": 1,
-        "explanation": "Une UA correspond à la distance moyenne entre la Terre et le Soleil, soit environ 150 millions de kilomètres."
+        "explanation": "Depuis 2006, le système solaire compte officiellement 8 planètes principales (Pluton étant classée planète naine)."
       },
       {
-        "question": "Quel gaz est le plus abondant dans l'atmosphère terrestre au niveau du sol ?",
+        "question": "Quelle planète se trouve immédiatement avant la Terre en partant du Soleil ?",
         "options": [
-          "L'oxygène",
-          "Le dioxyde de carbone",
-          "L'azote",
-          "L'hydrogène"
-        ],
-        "correctIndex": 2,
-        "explanation": "L'azote compose environ 78 % de l'atmosphère terrestre, tandis que l'oxygène représente 21 %."
-      },
-      {
-        "question": "Quel phénomène est principalement responsable de l'alternance des saisons sur Terre ?",
-        "options": [
-          "La rotation de la Terre sur elle-même",
-          "L'inclinaison de l'axe de rotation de la Terre combinée à sa révolution",
-          "La variation de la distance entre la Terre et le Soleil au cours de l'année",
-          "L'activité éruptive du Soleil"
+          "Mercure",
+          "Vénus",
+          "Mars",
+          "Jupiter"
         ],
         "correctIndex": 1,
-        "explanation": "C'est l'inclinaison de l'axe terrestre (23,5°) couplée au mouvement de révolution autour du Soleil qui provoque l'inégalité des jours et des saisons."
+        "explanation": "Vénus est la 2e planète et la Terre est la 3e planète du système solaire."
       },
       {
-        "question": "Quelle proportion approximative de la surface terrestre est recouverte par l'hydrosphère (les océans et mers) ?",
+        "question": "À combien équivaut approximativement 1 Unité Astronomique (UA) ?",
         "options": [
-          "50 %",
-          "61 %",
-          "71 %",
-          "90 %"
-        ],
-        "correctIndex": 2,
-        "explanation": "Les océans et mers recouvrent environ 71 % de la surface de notre planète."
-      },
-      {
-        "question": "Quel est le rôle principal du champ magnétique terrestre ?",
-        "options": [
-          "Réguler les marées océaniques",
-          "Protéger la Terre contre les vents solaires et les rayonnements cosmiques",
-          "Maintenir la rotation de la Terre",
-          "Provoquer les précipitations"
+          "15 millions de km",
+          "150 millions de km",
+          "1,5 milliard de km",
+          "40 075 km"
         ],
         "correctIndex": 1,
-        "explanation": "Le champ magnétique terrestre agit comme un bouclier protecteur en déviant les particules chargées du vent solaire."
+        "explanation": "L'Unité Astronomique correspond à la distance moyenne Terre-Soleil, soit environ 150 millions de km."
+      },
+      {
+        "question": "Quelles sont les quatre planètes telluriques du système solaire ?",
+        "options": [
+          "Jupiter, Saturne, Uranus, Neptune",
+          "Mercure, Vénus, Terre, Mars",
+          "Terre, Mars, Jupiter, Saturne",
+          "Mercure, Terre, Uranus, Neptune"
+        ],
+        "correctIndex": 1,
+        "explanation": "Les quatre planètes proches du Soleil sont rocheuses et denses : Mercure, Vénus, Terre et Mars."
+      },
+      {
+        "question": "Dans quel sens la Terre tourne-t-elle sur elle-même ?",
+        "options": [
+          "D'Est en Ouest",
+          "D'Ouest en Est",
+          "Du Nord au Sud",
+          "Du Sud au Nord"
+        ],
+        "correctIndex": 1,
+        "explanation": "La Terre tourne d'Ouest en Est, ce qui fait apparaître le Soleil à l'Est le matin."
+      },
+      {
+        "question": "Quelle largeur en longitude correspond théoriquement à un fuseau horaire ?",
+        "options": [
+          "10 degrés",
+          "15 degrés",
+          "24 degrés",
+          "30 degrés"
+        ],
+        "correctIndex": 1,
+        "explanation": "360 degrés divisés par 24 heures donnent 15 degrés de longitude par fuseau horaire."
+      },
+      {
+        "question": "Quelle est l'heure légale du Sénégal par rapport au temps universel (UTC/GMT) ?",
+        "options": [
+          "UTC-1",
+          "UTC+0",
+          "UTC+1",
+          "UTC+2"
+        ],
+        "correctIndex": 1,
+        "explanation": "Le Sénégal applique l'heure du méridien de Greenwich (UTC+0) toute l'année."
+      },
+      {
+        "question": "Quelle est la durée approximative de la révolution de la Terre autour du Soleil ?",
+        "options": [
+          "24 heures",
+          "29,5 jours",
+          "365 jours et 6 heures",
+          "400 jours"
+        ],
+        "correctIndex": 2,
+        "explanation": "La révolution dure environ 365 jours et 6 heures, ce qui impose une année bissextile de 366 jours tous les 4 ans."
+      },
+      {
+        "question": "Quel est l’angle d’inclinaison de l’axe de rotation de la Terre par rapport à la perpendiculaire de son orbite ?",
+        "options": [
+          "0°",
+          "15°",
+          "23°27’ (environ 23,5°)",
+          "45°"
+        ],
+        "correctIndex": 2,
+        "explanation": "Cette inclinaison constante de 23°27', combinée à la révolution, est la cause directe des saisons."
+      },
+      {
+        "question": "Quelle est la composition principale de l’air sec dans l’atmosphère terrestre ?",
+        "options": [
+          "78 % oxygène et 21 % azote",
+          "78 % azote et 21 % oxygène",
+          "50 % azote et 50 % dioxyde de carbone",
+          "95 % dioxyde de carbone et 5 % oxygène"
+        ],
+        "correctIndex": 1,
+        "explanation": "L'atmosphère terrestre contient environ 78 % de diazote, 21 % de dioxygène et 1 % d'autres gaz."
+      },
+      {
+        "question": "Quelle serait la température moyenne de la Terre sans l'effet de serre naturel de son atmosphère ?",
+        "options": [
+          "+30 °C",
+          "+15 °C",
+          "0 °C",
+          "-18 °C"
+        ],
+        "correctIndex": 3,
+        "explanation": "Sans l'effet de serre naturel, la Terre serait glacée à environ -18 °C au lieu des +15 °C actuels."
+      },
+      {
+        "question": "Quel rôle joue le champ magnétique terrestre (la magnétosphère) ?",
+        "options": [
+          "Il provoque les marées océaniques",
+          "Il dévie les particules nocives du vent solaire",
+          "Il crée la saison des pluies au Sahel",
+          "Il produit le dioxygène atmosphérique"
+        ],
+        "correctIndex": 1,
+        "explanation": "Généré par le noyau métallique de la Terre, le champ magnétique agit comme un bouclier contre le vent solaire."
       }
     ],
     "fiche_memo": [
-      "La Terre est la troisième planète du système solaire, située entre Vénus et Mars à une distance moyenne de 1 UA (150 millions de km).",
-      "Le Soleil est l'étoile centrale et le moteur énergétique du système solaire, fournissant lumière, chaleur et régulant le cycle de l'eau.",
-      "L'axe de la Terre est incliné de 23,5°, ce qui, combiné à la révolution annuelle, détermine les saisons.",
-      "L'atmosphère terrestre est composée de 78 % d'azote et de 21 % d'oxygène, offrant protection et effet de serre modéré.",
-      "L'hydrosphère couvre 71 % de la surface terrestre, faisant de la Terre la planète bleue.",
-      "La combinaison de la gravité et du champ magnétique terrestre assure la stabilité de l'enveloppe gazeuse et protège la vie."
+      "La Terre est la 3e planète du système solaire, entre Vénus et Mars, à 150 millions de km du Soleil (1 UA).",
+      "Elle appartient aux 4 planètes telluriques (rocheuses), distinctes des 4 géantes gazeuses (Jupiter, Saturne, Uranus, Neptune).",
+      "Rotation sur elle-même (24 h, d'Ouest en Est) : alternance jour/nuit et 24 fuseaux horaires de 15° (Sénégal = UTC+0).",
+      "Révolution autour du Soleil (365 j 6 h) + inclinaison de l'axe (23°27') : saisons et inégale durée du jour et de la nuit.",
+      "Le Soleil est le moteur de la vie : lumière, chaleur, photosynthèse, cycle de l'eau, vents et grandes zones climatiques.",
+      "L'atmosphère (78 % azote, 21 % oxygène, 1 % autres gaz) filtre les UV (ozone) et maintient +15 °C (effet de serre naturel).",
+      "L'hydrosphère couvre 71 % du globe (dont seulement 2,5 % d'eau douce) et la lithosphère forme les continents (29 %).",
+      "La gravité et le champ magnétique complètent la protection qui fait de la Terre une planète habitable unique."
     ],
     "lexique": [
       {
         "terme": "Système solaire",
-        "definition": "Ensemble constitué par le Soleil et l'ensemble des corps célestes qui gravitent autour de lui sous l'effet de la gravitation."
-      },
-      {
-        "terme": "Unité Astronomique (UA)",
-        "definition": "Unité de mesure correspondant à la distance moyenne de la Terre au Soleil (environ 150 millions de kilomètres)."
+        "definition": "Ensemble formé par le Soleil et tous les astres (huit planètes, satellites, astéroïdes, comètes) qui gravitent autour de lui."
       },
       {
         "terme": "Planète tellurique",
-        "definition": "Planète rocheuse, de densité élevée, dotée d'une surface solide (comme Mercure, Vénus, la Terre et Mars)."
+        "definition": "Planète rocheuse, dense et de taille relativement modeste (Mercure, Vénus, Terre, Mars)."
+      },
+      {
+        "terme": "Unité Astronomique (UA)",
+        "definition": "Unité de distance égale à la distance moyenne entre la Terre et le Soleil, soit environ 150 millions de kilomètres."
+      },
+      {
+        "terme": "Rotation",
+        "definition": "Mouvement de la Terre sur elle-même d'Ouest en Est en environ 24 heures, à l'origine du jour et de la nuit."
+      },
+      {
+        "terme": "Révolution",
+        "definition": "Mouvement de la Terre autour du Soleil en 365 jours et 6 heures, qui détermine l'année et, avec l'inclinaison de l'axe, les saisons."
+      },
+      {
+        "terme": "Fuseau horaire",
+        "definition": "Zone de la surface terrestre large de 15° de longitude où l'on adopte en principe la même heure légale par rapport au méridien de Greenwich (UTC)."
+      },
+      {
+        "terme": "Équinoxe",
+        "definition": "Moment de l'année (21 mars et 23 septembre) où le Soleil est à la verticale de l'équateur et où le jour et la nuit ont la même durée (12 h)."
+      },
+      {
+        "terme": "Atmosphère",
+        "definition": "Enveloppe gazeuse qui entoure la Terre, composée à 78 % d'azote, 21 % d'oxygène et 1 % d'autres gaz."
       },
       {
         "terme": "Hydrosphère",
-        "definition": "Ensemble des eaux de la Terre, qu'elles soient à l'état liquide, solide ou gazeux (océans, mers, lacs, rivières, calottes glaciaires)."
+        "definition": "Ensemble des eaux présentes sur la Terre (océans, mers, fleuves, lacs, glaciers, nappes souterraines et vapeur d'eau)."
       },
       {
-        "terme": "Révolution terrestre",
-        "definition": "Mouvement de la Terre décrivant une orbite autour du Soleil en une année (365 jours et un quart)."
+        "terme": "Lithosphère",
+        "definition": "Enveloppe rocheuse rigide externe de la Terre formant les continents et le fond des océans."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Système solaire",
+        "front": "Quelle est la position exacte de la Terre dans le système solaire ?",
+        "back": "3e planète à partir du Soleil, entre Vénus et Mars, planète tellurique située à 150 millions de km (1 UA) dans la zone habitable."
       },
       {
-        "terme": "Champ magnétique",
-        "definition": "Zone d'influence magnétique générée par le noyau terrestre qui protège la planète des rayonnements solaires nocifs."
+        "tag": "Mouvements",
+        "front": "Quelles sont les deux conséquences principales de la rotation terrestre ?",
+        "back": "L'alternance du jour et de la nuit (cycle de 24 h) et le découpage en 24 fuseaux horaires de 15° de longitude."
+      },
+      {
+        "tag": "Saisons",
+        "front": "Pourquoi y a-t-il des saisons sur Terre ?",
+        "back": "Parce que la Terre effectue une révolution autour du Soleil (365 j 6 h) tout en gardant son axe incliné à 23°27'."
+      },
+      {
+        "tag": "Fuseaux horaires",
+        "front": "Comment calculer l'heure d'un pays par rapport à Dakar (UTC+0) ?",
+        "back": "On ajoute 1 h par fuseau de 15° vers l'Est (ex. Dubaï UTC+4) et on retranche 1 h par fuseau vers l'Ouest (ex. New York UTC-5)."
+      },
+      {
+        "tag": "Atmosphère",
+        "front": "Quelle est la composition de l’atmosphère et son double rôle protecteur ?",
+        "back": "78 % azote, 21 % oxygène, 1 % autres gaz. Elle filtre les UV (couche d'ozone) et maintient +15 °C (effet de serre naturel)."
+      },
+      {
+        "tag": "Planète bleue",
+        "front": "Comment se répartissent eau salée et eau douce dans l’hydrosphère ?",
+        "back": "L'eau couvre 71 % du globe, mais 97,5 % est salée et seulement 2,5 % est de l'eau douce."
       }
     ],
     "metadata_future": {
       "wolof_pret": false
-    },
-    "partie": "Programme officiel",
-    "resume_court": "Étude détaillée de la position de la Terre dans le système solaire, de l'importance vitale du rayonnement solaire et des caractéristiques physiques uniques (atmosphère, hydrosphère, gravité, champ magnétique) qui rendent la vie possible."
+    }
   },
   {
     "id": "3eme-geo-02-potentiel-equilibres",
     "niveau": "3eme",
-    "serie": "Tronc Commun",
+    "serie": "Collège — BFEM",
     "matiere": "geographie",
     "numero_chapitre": 2,
     "titre_chapitre": "Potentiel et équilibres",
     "duree_heures": 4.5,
+    "partie": "Partie 1 : La Terre, une planète du système solaire",
+    "resume_court": "La Terre dispose d'un riche potentiel naturel (ressources renouvelables, non renouvelables et inépuisables) inégalement réparti entre les continents. Ce potentiel fonctionne grâce à des équilibres écologiques dynamiques (écosystèmes, chaînes trophiques, cycles de l'eau et du carbone) que les activités humaines fragilisent aujourd'hui, imposant une gestion durable au Sénégal comme dans le monde.",
     "objectifs_pedagogiques": [
-      "Classer les ressources de la planète en distinguant renouvelables, non renouvelables et inépuisables",
-      "Comprendre le fonctionnement des grands équilibres naturels tels que les cycles biogéochimiques et les chaînes trophiques",
-      "Analyser l'impact des activités anthropiques sur la rupture des équilibres dynamiques de la biosphère",
-      "Appréhender les enjeux géographiques liés à la gestion durable des ressources au Sénégal et dans le monde"
+      "Classer les ressources naturelles de la planète en ressources renouvelables, non renouvelables et inépuisables.",
+      "Expliquer le fonctionnement des écosystèmes, des chaînes alimentaires et des grands cycles naturels (eau et carbone).",
+      "Identifier les grands milieux naturels du Sénégal et leurs équilibres fragiles (Sahel, savane, forêt, littoral).",
+      "Analyser comment les activités humaines rompent les équilibres naturels et définir les principes du développement durable.",
+      "Exploiter un document statistique ou rédiger une dissertation géographique sur la gestion des ressources au BFEM."
     ],
     "prerequis": [
-      "Notions de milieu naturel et de biosphère acquises en classe de sixième et cinquième",
-      "Connaissance de base des grands climats et des zones bioclimatiques mondiales",
-      "Premières notions sur l'eau et les sols abordées en sciences de la vie et de la terre"
+      "Connaître les grandes enveloppes de la Terre (atmosphère, hydrosphère, lithosphère, biosphère).",
+      "Distinguer les grands domaines climatiques et végétaux du Sénégal et du monde.",
+      "Maîtriser les notions élémentaires d'écosystème et de photosynthèse vues en SVT."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Parmi ces ressources, laquelle est une ressource naturelle non renouvelable ?",
+        "options": [
+          "Le vent",
+          "Le pétrole",
+          "Le rayonnement solaire",
+          "Le poisson"
+        ],
+        "correctIndex": 1,
+        "explanation": "Le pétrole s'est formé sur des millions d'années ; son stock est limité et ne se reconstitue pas à l'échelle humaine."
+      },
+      {
+        "question": "De quoi est constitué un écosystème ?",
+        "options": [
+          "Uniquement des animaux sauvages",
+          "D'un milieu physique (biotope) et de l'ensemble des êtres vivants qui y interagissent (biocénose)",
+          "Uniquement des forêts tropicales",
+          "Des villes et des zones industrielles"
+        ],
+        "correctIndex": 1,
+        "explanation": "Un écosystème associe toujours un milieu de vie (biotope : sol, eau, climat) et une communauté vivante (biocénose : faune, flore, micro-organismes)."
+      },
+      {
+        "question": "Quels sont les trois piliers du développement durable ?",
+        "options": [
+          "Agriculture, pêche et élevage",
+          "Économique, social et environnemental",
+          "Industrie, transport et commerce",
+          "Nord, Sud et pays émergents"
+        ],
+        "correctIndex": 1,
+        "explanation": "Le développement durable concilie efficacité économique, équité sociale et préservation de l'environnement."
+      }
     ],
     "sections": [
       {
-        "titre": "1. Un potentiel immense mais inégalement réparti",
+        "titre": "1. La diversité du potentiel naturel de la Terre",
         "explication_complete": [
-          "La surface de la Terre offre à l'humanité un ensemble de ressources naturelles indispensable à sa survie et à son développement socio-économique. Ces ressources englobent l'eau, les sols arables, les minerais, les sources d'énergie et la biodiversité. Toutefois, ce potentiel n'est pas réparti de manière homogène à la surface du globe, ce qui génère des disparités majeures entre les États et les régions.",
-          "On distingue traditionnellement trois grandes catégories de ressources selon leur capacité de régénération. Les ressources renouvelables disposent d'un cycle de renouvellement rapide à l'échelle humaine, à l'instar de la biomasse forestière ou des ressources halieutiques. Les ressources non renouvelables, telles que les combustibles fossiles (pétrole, gaz, charbon) et les minerais métalliques, se sont constituées sur des millions d'années et leur stock est par conséquent fini. Enfin, les ressources inépuisables, comme l'énergie solaire ou éolienne, sont disponibles en quantité illimitée face aux besoins humains.",
-          "À l'échelle mondiale, l'accès et le contrôle de ces ressources sont au cœur des rapports de force géopolitiques. Les pays industrialisés et émergents exercent une pression considérable sur les gisements situés souvent dans les pays en développement. Au Sénégal, la découverte récente d'hydrocarbures off-shore au large de Saint-Louis et de Cayar illustre parfaitement cette confrontation entre valorisation des richesses nationales et impératifs de préservation environnementale."
+          "La planète Terre offre aux sociétés humaines un immense potentiel de ressources naturelles, c'est-à-dire d'éléments issus de la nature que l'homme exploite pour satisfaire ses besoins vitaux et développer son économie : eau douce, sols arables, forêts, faune, ressources halieutiques, minerais et sources d'énergie. Toutefois, ces richesses sont très inégalement réparties à la surface du globe : certains pays possèdent de vastes réserves d'hydrocarbures (Moyen-Orient, Russie, Nigeria), d'autres concentrent les grandes forêts tropicales (Brésil, République démocratique du Congo) ou les minerais stratégiques.",
+          "En géographie, on classe les ressources naturelles en trois grandes catégories selon leur vitesse de régénération. Les ressources renouvelables se reconstituent naturellement à l'échelle d'une vie humaine : c'est le cas des forêts, des poissons, des sols fertiles et de l'eau douce alimentée par les pluies. Attention cependant : une ressource renouvelable n'est pas inépuisable ; si les prélèvements dépassent sa capacité naturelle de renouvellement, elle peut s'épuiser durablement.",
+          "Les ressources non renouvelables existent en quantités finies car leur formation géologique a demandé des millions d'années. Elles regroupent les combustibles fossiles (charbon, pétrole, gaz naturel) et les minerais métalliques ou non métalliques (fer, or, uranium, phosphates, zircon). Une fois extraites et consommées, elles disparaissent définitivement des gisements. Enfin, les ressources inépuisables (ou flux continus), telles que l'énergie solaire, l'énergie éolienne, la géothermie et la force des marées, se renouvellent en permanence sans être diminuées par l'usage humain.",
+          "Le Sénégal illustre bien la diversité de ce potentiel naturel. Il dispose de ressources halieutiques grâce à ses 700 km de côtes atlantiques, de sols agricoles variés (vallée du fleuve Sénégal, Niayes, Casamance), d'un ensoleillement exceptionnel et de ressources minières notables : phosphates de Taïba et de Matam, or de Sabodala (Kédougou), zircon de Diogo, fer de la Falémé. Depuis 2024, l'entrée en production du pétrole de Sangomar et du gaz naturel de Grand Tortue Ahmeyim (au large de Saint-Louis) renforce ce potentiel, tout en posant le défi majeur de sa gestion responsable."
         ],
         "encadres": [
           {
             "type": "REGLE",
-            "titre": "Typologie des ressources naturelles",
-            "contenu": "La classification repose strictement sur la vitesse de régénération par rapport au rythme de consommation humaine : renouvelable si inférieure à une génération, non renouvelable si supérieure à l'échelle des temps géologiques."
+            "titre": "Les trois catégories de ressources naturelles",
+            "contenu": "1) Renouvelables : se régénèrent si elles sont gérées raisonnablement (forêts, poissons, eau, sols). 2) Non renouvelables : stocks limités formés en millions d'années (pétrole, gaz, charbon, phosphates, or). 3) Inépuisables : flux permanents (soleil, vent, marées)."
           },
           {
             "type": "ATTENTION",
-            "titre": "Le piège de la ressource dite renouvelable",
-            "contenu": "Une ressource renouvelable ne le reste que si son taux de prélèvement ne dépasse pas son taux de renouvellement naturel. Un stock de poisson surexploité peut s'effondrer définitivement."
+            "titre": "Renouvelable ne signifie pas illimité",
+            "contenu": "Au BFEM, ne confondez jamais ressource renouvelable et ressource inépuisable. Une forêt rasée ou un banc de poissons surexploité perd sa capacité de régénération et disparaît."
           }
         ],
-        "formules": [
-          "Taux de renouvellement > Taux de prélèvement : Durabilité de la ressource",
-          "Taux de prélèvement > Taux de renouvellement : Épuisement du stock"
-        ]
+        "formules": []
       },
       {
-        "titre": "2. Les grands équilibres de la biosphère",
+        "titre": "2. Les grands équilibres naturels et les écosystèmes",
         "explication_complete": [
-          "La biosphère fonctionne grâce à un ensemble d'équilibres dynamiques complexes qui régulent les flux de matière et d'énergie entre l'atmosphère, l'hydrosphère, la lithosphère et les êtres vivants. Parmi ces régulations fondamentales figurent les grands cycles biogéochimiques, dont le cycle de l'eau et le cycle du carbone constituent les piliers essentiels.",
-          "Le cycle de l'eau assure la circulation permanente de l'eau sous ses trois états physiques grâce à l'énergie solaire et à la gravité. L'évaporation des océans et des continents, la condensation formant les nuages, les précipitations et le ruissellement alimentent les nappes phréatiques et les cours d'eau. Ce cycle garantit l'approvisionnement en eau douce des écosystèmes terrestres, indispensable aux activités agropastorales.",
-          "Parallèlement, les flux énergétiques structurant les chaînes alimentaires, ou réseaux trophiques, permettent le transfert d'énergie du producteur primaire (végétaux chlorophylliens) aux consommateurs successifs (herbivores, carnivores) puis aux décomposeurs. Cet équilibre garantit la stabilité des écosystèmes, où chaque espèce joue un rôle irremplaçable dans le maintien de la biodiversité."
+          "Le potentiel naturel de la Terre ne se maintient pas par hasard : il repose sur des équilibres écologiques complexes et dynamiques. L'unité de base de cet équilibre est l'écosystème, formé par l'interaction permanente entre un milieu physique appelé biotope (sol, climat, lumière, eau) et une communauté d'êtres vivants appelée biocénose (plantes, animaux, bactéries, champignons). Chaque espèce joue un rôle précis dans le maintien de l'ensemble.",
+          "Au sein de tout écosystème, l'énergie et la matière circulent à travers les chaînes alimentaires (ou chaînes trophiques). Les végétaux verts, appelés producteurs primaires, fabriquent leur matière organique grâce à la photosynthèse. Ils nourrissent les herbivores (consommateurs primaires), qui servent eux-mêmes de proies aux carnivores (consommateurs secondaires). En fin de cycle, les décomposeurs (bactéries, champignons, insectes du sol) transforment les déchets organiques en sels minéraux qui fertilisent à nouveau le sol. La disparition d'un seul maillon déséquilibre toute la chaîne.",
+          "À l'échelle planétaire, ces équilibres sont assurés par de grands cycles biogéochimiques. Le cycle de l'eau fait circuler en continu l'eau entre les océans, l'atmosphère et les continents grâce à l'évaporation, la condensation, les précipitations, le ruissellement et l'infiltration. Il renouvelle ainsi l'eau douce des fleuves et des nappes phréatiques. De son côté, le cycle du carbone régule la quantité de dioxyde de carbone dans l'atmosphère : les forêts tropicales (Amazonie, Bassin du Congo) et les océans agissent comme des « puits de carbone » naturels qui absorbent une grande partie du CO2.",
+          "Ces équilibres ne sont pas figés : on parle d'équilibres dynamiques car la nature possède une capacité d'autorégulation (résilience) face aux petites variations saisonnières ou climatiques. Mais cette résilience a des limites : lorsque les perturbations deviennent trop intenses ou trop rapides, l'écosystème bascule vers une dégradation parfois irréversible."
         ],
         "encadres": [
           {
             "type": "METHODE",
-            "titre": "Analyser un schéma de cycle biogéochimique",
-            "contenu": "Pour étudier un cycle naturel lors d'une épreuve, il faut identifier : 1. Les réservoirs principaux (ex: océans, atmosphère). 2. Les flux de transfert (ex: évaporation, photosynthèse). 3. Les points de rupture potentiels liés aux activités humaines."
+            "titre": "Expliquer un équilibre écologique en 3 étapes",
+            "contenu": "Dans un devoir, montrez toujours : 1) les éléments en interaction (biotope et biocénose) ; 2) le mécanisme de régulation (chaîne alimentaire, cycle de l'eau ou du carbone) ; 3) ce qui se passe si un élément est détruit (rupture d'équilibre)."
           },
           {
             "type": "EXEMPLE_RESOLU",
-            "titre": "Le cycle de l'eau au Sahel",
-            "contenu": "Dans la zone soudano-sahélienne du Sénégal, le cycle de l'eau est marqué par l'unimodalité des précipitations (hivernage). L'évapotranspiration élevée et le ruissellement intense sur des sols souvent encroûtés limitent l'infiltration, rendant la recharge des nappes phréatiques particulièrement vulnérable."
+            "titre": "La mangrove du Delta du Saloum, un écosystème équilibré",
+            "contenu": "Dans le Delta du Saloum, les palétuviers (flore) fixent les berges contre l'érosion marine, filtrent l'eau et servent de nurserie aux poissons, crevettes et huîtres (faune), qui nourrissent les oiseaux et les populations locales. Couper la mangrove détruit à la fois la protection côtière et la ressource halieutique."
           }
         ],
-        "formules": [
-          "Bilan hydrique = Précipitations (P) - Évapotranspiration réelle (ETR) ± Variation des stocks"
-        ]
+        "formules": []
       },
       {
-        "titre": "3. Des équilibres dynamiques menacés",
+        "titre": "3. Les milieux naturels et leurs équilibres fragiles au Sénégal et dans le monde",
         "explication_complete": [
-          "Les équilibres de la biosphère, bien que dynamiques et dotés d'une certaine résilience, font face aujourd'hui à une pression anthropique sans précédent. L'explosion démographique, l'urbanisation galopante, l'industrialisation et l'intensification agricole perturbent durablement les grands cycles naturels et menacent l'intégrité de la planète.",
-          "Au Sénégal, ces menaces se traduisent concrètement par la dégradation des terres, la désertification dans la zone sylvopastorale, la déforestation liée à la coupe abusive du bois de chauffe et à la fabrication de charbon de bois, ainsi que par l'érosion côtière particulièrement visible sur le littoral de Saint-Louis à Rufisque. La surexploitation des ressources halieutiques par les navires usines étrangers fragilise également la sécurité alimentaire des populations côtières.",
-          "À l'échelle planétaire, l'artificialisation des sols et l'émission massive de gaz à effet de serre amplifient le réchauffement climatique, modifiant les régimes pluviométriques et accentuant la fréquence des phénomènes extrêmes (sécheresses prolongées, inondations subites). Dès lors, la transition vers un développement durable s'impose comme une impérieuse nécessité pour préserver le capital naturel à destination des générations futures."
+          "À la surface du globe, la combinaison des climats, des reliefs et des sols dessine de grands domaines bioclimatiques : la forêt dense équatoriale, les savanes et steppes tropicales, les déserts chauds, les milieux tempérés (forêts, prairies) et les milieux polaires (toundra, banquise). Chacun de ces milieux présente un équilibre spécifique entre les précipitations, la couverture végétale et la richesse des sols.",
+          "Le Sénégal, qui s'étend du Sahel au Nord jusqu'aux zones subguinéennes au Sud, offre un remarquable résumé des milieux tropicaux ouest-africains. Au Nord et dans le Ferlo domine le domaine sahélien, caractérisé par de faibles pluies (200 à 400 mm par an) et une steppe à épineux (acacias, gommiers) dédiée à l'élevage pastoral. Au Centre (bassin arachidier, Sénégal oriental), le domaine soudanien reçoit 500 à 900 mm de pluie et porte une savane arborée à baobabs, rôniers et karités, cœur de l'agriculture pluviale.",
+          "Au Sud, en Basse et Moyenne Casamance, le domaine subguinéen bénéficie de précipitations abondantes (plus de 1 000 mm par an) qui permettent le développement de forêts denses sèches, de palmeraies et de vastes mangroves le long des bolongs. Enfin, le littoral atlantique sénégalais profite d'un phénomène océanique appelé upwelling (remontée d'eaux profondes froides et riches en nutriments), qui fait des côtes sénégalaises l'une des zones les plus poissonneuses d'Afrique de l'Ouest.",
+          "Or, tous ces milieux reposent sur des équilibres naturels particulièrement fragiles. Dans le Sahel, une baisse même modérée des pluies provoque l'assèchement des mares, la raréfaction des pâturages et l'avancée du sable. En Casamance, la diminution des apports d'eau douce favorise la remontée du sel dans les rizières. La fragilité de ces milieux impose une grande prudence dans leur mise en valeur économique."
         ],
         "encadres": [
           {
             "type": "REGLE",
-            "titre": "Le principe de résilience écologique",
-            "contenu": "La résilience est la capacité d'un écosystème à récupérer après une perturbation extérieure. Au-delà d'un certain seuil critique, dit point de bascule, l'écosystème subit des dommages irréversibles."
+            "titre": "Les trois grands domaines bioclimatiques du Sénégal (du Nord au Sud)",
+            "contenu": "1) Domaine sahélien (Nord, Ferlo) : steppe à épineux, pluies faibles (< 400 mm). 2) Domaine soudanien (Centre, Est) : savane arborée, pluies moyennes (500–900 mm). 3) Domaine subguinéen (Casamance) : forêt dense et mangroves, pluies abondantes (> 1 000 mm)."
+          },
+          {
+            "type": "EXEMPLE_RESOLU",
+            "titre": "Le rôle de l'upwelling sur le littoral sénégalais",
+            "contenu": "En saison sèche, les alizés poussent les eaux chaudes de surface vers le large, faisant remonter des eaux profondes riches en sels minéraux. Le phytoplancton prolifère, attirant sardinelles, thons et thiofs : c'est la base biologique de la pêche à Kayar, Mbour et Saint-Louis."
+          }
+        ],
+        "formules": []
+      },
+      {
+        "titre": "4. Rupture des équilibres et principes de gestion durable",
+        "explication_complete": [
+          "Depuis le XIXe siècle, et plus encore depuis 1950, la pression exercée par les sociétés humaines sur la planète s'est considérablement accrue. La population mondiale a dépassé 8 milliards d'habitants, l'urbanisation s'est accélérée et le modèle de consommation industrielle exige toujours plus de matières premières, d'énergie et de terres agricoles. L'empreinte écologique globale de l'humanité dépasse désormais la capacité annuelle de régénération de la Terre.",
+          "Lorsque l'homme prélève trop vite ou rejette trop de pollutions, les équilibres naturels se rompent : les sols surexploités perdent leur humus et s'érodent, la déforestation perturbe le cycle de l'eau et détruit la biodiversité, les rejets industriels et plastiques asphyxient les cours d'eau et les océans. Au Sénégal, la croissance démographique rapide (plus de 18 millions d'habitants), l'étalement urbain autour de Dakar et de la Petite Côte ainsi que les pratiques agricoles ou halieutiques non maîtrisées mettent directement ces équilibres sous tension.",
+          "Face à ces menaces, la communauté internationale a défini en 1987 (Rapport Brundtland) le concept de développement durable : un développement qui répond aux besoins du présent sans compromettre la capacité des générations futures à répondre aux leurs. Il repose sur l'équilibre entre trois piliers indissociables : la croissance économique, le progrès social (lutte contre la pauvreté, santé, éducation) et la protection de l'environnement.",
+          "Concrètement, préserver le potentiel terrestre passe par la gestion rationnelle des ressources renouvelables, la transition vers les énergies propres (solaire, éolien), le recyclage et la création d'aires protégées. Le Sénégal s'est engagé dans cette voie avec des réserves majeures classées au patrimoine mondial de l'UNESCO — comme le Parc national des oiseaux du Djoudj, le Parc national du Niokolo-Koba et le Delta du Saloum — ainsi que des Aires Marines Protégées et des programmes de reboisement communautaire."
+        ],
+        "encadres": [
+          {
+            "type": "REGLE",
+            "titre": "Définition officielle du développement durable (1987)",
+            "contenu": "« Un développement qui répond aux besoins du présent sans compromettre la capacité des générations futures à répondre aux leurs. » Il concilie trois piliers : économie, social et environnement."
           },
           {
             "type": "ATTENTION",
-            "titre": "L'illusion de l'abondance",
-            "contenu": "L'immensité apparente des espaces naturels, notamment maritimes ou forestiers en Afrique de l'Ouest, ne doit pas masquer la fragilité réelle des écosystèmes face aux technologies modernes de prélèvement intensif."
+            "titre": "Protection de la nature et besoins des populations",
+            "contenu": "La gestion durable n'interdit pas d'exploiter les ressources ; elle vise à les exploiter de manière raisonnée et équitable afin que les populations locales (pêcheurs, agriculteurs, éleveurs) puissent en vivre aujourd'hui et demain."
           }
         ],
-        "formules": [
-          "Pression anthropique + Vulnérabilité des milieux = Risque de rupture écosystémique"
-        ]
+        "formules": []
       }
     ],
     "exercices": [
       {
         "numero": 1,
         "type": "Application",
-        "titre": "Classification des ressources naturelles",
-        "enonce": "Classez les éléments suivants dans un tableau comportant trois colonnes (Ressources renouvelables, Ressources non renouvelables, Ressources inépuisables) : Le poisson du plateau continental sénégalais, le minerai de fer de la Falémé, l'énergie solaire captée à Diamniadio, les forêts de mangroves de la Casamance, le pétrole du bloc de Sangomar, l'eau douce du lac de Guiers.",
+        "titre": "Classer des ressources naturelles du Sénégal et du monde",
+        "enonce": "Classe les dix ressources suivantes dans un tableau à trois colonnes (Ressources renouvelables / Ressources non renouvelables / Ressources inépuisables) : pétrole de Sangomar, rayonnement solaire de Bokhol, poissons de Kayar, phosphates de Taïba, bois de la forêt de Casamance, vent de Taïba Ndiaye, or de Sabodala, eau du fleuve Sénégal, charbon, gaz naturel de Grand Tortue Ahmeyim.",
         "corrige_etapes": [
-          "Étape 1 : Définir brièvement chaque critère de classification (renouvelable avec gestion, non renouvelable épuisable, inépuisable par nature).",
-          "Étape 2 : Analyser chaque ressource proposée dans le contexte géographique sénégalais.",
-          "Étape 3 : Organiser les éléments dans le tableau : - Renouvelables : Le poisson du plateau continental (sous réserve de quotas), les forêts de mangroves de la Casamance, l'eau douce du lac de Guiers (alimenté par le fleuve). - Non renouvelables : Le minerai de fer de la Falémé, le pétrole du bloc de Sangomar. - Inépuisables : L'énergie solaire captée à Diamniadio."
+          "Ressources renouvelables (3) : poissons de Kayar, bois de la forêt de Casamance, eau du fleuve Sénégal (elles se reconstituent naturellement si leur exploitation reste raisonnée).",
+          "Ressources non renouvelables (5) : pétrole de Sangomar, phosphates de Taïba, or de Sabodala, charbon, gaz naturel de Grand Tortue Ahmeyim (stocks finis formés sur des millions d'années).",
+          "Ressources inépuisables (2) : rayonnement solaire de Bokhol, vent de Taïba Ndiaye (flux naturels permanents non diminués par l'usage humain)."
         ],
         "necessite_schema": false
       },
       {
         "numero": 2,
         "type": "Application",
-        "titre": "Analyse du cycle de l'eau et stress hydrique",
-        "enonce": "Dans la région de Thiès, l'approvisionnement en eau potable dépend en grande partie des nappes souterraines profondes. Expliquez comment un déficit pluviométrique conjugué à une urbanisation rapide modifie le cycle local de l'eau et provoque un abaissement du niveau de la nappe phréatique.",
+        "titre": "Expliquer le fonctionnement d'un écosystème",
+        "enonce": "Dans la réserve du Djoudj au nord du Sénégal, on trouve de l'eau douce, des roseaux, des poissons, des pélicans et des bactéries décomposeuses dans la vase. 1) Distingue ce qui relève du biotope et ce qui relève de la biocénose. 2) Reconstitue une chaîne alimentaire simple reliant ces éléments. 3) Que se passerait-il si les eaux du Djoudj étaient gravement polluées ?",
         "corrige_etapes": [
-          "Étape 1 : Rappeler le rôle des précipitations dans l'alimentation des nappes souterraines au sein du cycle de l'eau.",
-          "Étape 2 : Expliquer l'impact de l'urbanisation (bétonnage, bitumage) qui imperméabilise les sols et empêche l'infiltration naturelle de l'eau de pluie, favorisant le ruissellement de surface.",
-          "Étape 3 : Mettre en relation le prélèvement accru lié à la croissance démographique urbaine et la diminution de la recharge naturelle, ce qui conduit mécaniquement à l'épuisement progressif (baisse piézométrique) de la nappe."
+          "1) Biotope : l'eau douce, la vase, le climat et la lumière solaire. Biocénose : les roseaux (végétaux), les poissons, les pélicans (animaux) et les bactéries décomposeuses.",
+          "2) Chaîne alimentaire : végétaux aquatiques/roseaux (producteurs) -> poissons herbivores (consommateurs primaires) -> pélicans (consommateurs secondaires) -> bactéries de la vase (décomposeurs qui recyclent la matière organique).",
+          "3) Conséquence d'une pollution grave : la mortalité des végétaux et des poissons priverait les pélicans et oiseaux migrateurs de nourriture, provoquant la rupture de l'équilibre écologique de toute la réserve."
         ],
         "necessite_schema": false
       },
       {
         "numero": 3,
         "type": "Approfondissement",
-        "titre": "La rupture des équilibres halieutiques au large des côtes sénégalaises",
-        "enonce": "Le secteur de la pêche artisanale au Sénégal emploie des centaines de milliers de personnes, de Saint-Louis à Ziguinchor. Rédigez un paragraphe argumenté montrant comment la surpêche industrielle internationale perturbe l'équilibre des écosystèmes marins et menace l'économie locale.",
+        "titre": "Analyser le paradoxe d'une ressource renouvelable menacée",
+        "enonce": "Un élève affirme : « Puisque les forêts et les poissons sont des ressources renouvelables, on peut les exploiter sans aucune limite. » Réfute cette affirmation en t'appuyant sur deux exemples précis pris au Sénégal ou dans le monde.",
         "corrige_etapes": [
-          "Étape 1 : Contextualiser l'importance de la ressource halieutique dans l'économie nationale et la sécurité alimentaire sénégalaise (consommation de produits halieutiques).",
-          "Étape 2 : Mettre en évidence le mécanisme de rupture : les prélèvements massifs effectués par les chalutiers industriels dépassent largement le taux de renouvellement naturel des espèces pélagiques (comme la sardinelle).",
-          "Étape 3 : Conclure sur les conséquences socio-économiques désastreuses pour les pêcheurs artisanaux locaux (baisse des captures, raréfaction du poisson sur les marchés locaux, paupérisation des communautés côtières)."
+          "Principe géographique : une ressource renouvelable ne se maintient que si le rythme des prélèvements reste inférieur ou égal à sa vitesse naturelle de régénération.",
+          "Exemple 1 (Les forêts) : en Casamance comme en Amazonie, les coupes abusives pour le bois d'œuvre, le charbon de bois ou l'extension agricole détruisent les arbres beaucoup plus vite qu'ils ne repoussent, entraînant une disparition durable du couvert forestier.",
+          "Exemple 2 (Les ressources halieutiques) : sur les côtes sénégalaises (Mbour, Kayar, Saint-Louis), la capture de poissons juvéniles avant leur âge de reproduction empêche le renouvellement des bancs de sardinelles et de thiofs.",
+          "Conclusion : sans règles de gestion (repos biologique, reboisement, quotas), une ressource renouvelable devient une ressource épuisable."
         ],
         "necessite_schema": false
       },
       {
         "numero": 4,
-        "type": "Sujet_Examen",
-        "titre": "Étude de cas : Gestion des ressources et équilibres environnementaux au Sénégal",
-        "enonce": "Face aux défis climatiques et démographiques, le Sénégal met en œuvre des politiques de reboisement et de transition énergétique. À partir de vos connaissances, montrez d'une part l'importance des équilibres naturels pour le pays, et d'autre part comment l'action humaine (positive ou négative) modifie ces équilibres.",
+        "type": "Approfondissement",
+        "titre": "Mettre en relation les milieux naturels du Sénégal et les activités humaines",
+        "enonce": "Montre comment les trois grands domaines bioclimatiques du Sénégal (sahélien, soudanien, subguinéen) offrent chacun un potentiel naturel spécifique, mais présentent aussi des fragilités particulières.",
         "corrige_etapes": [
-          "Étape 1 : Introduction posant la problématique de la fragilité des milieux naturels au Sénégal face aux activités anthropiques et au changement climatique.",
-          "Étape 2 : Premier axe (Les équilibres fondamentaux) : Insister sur le rôle régulateur des écosystèmes (mangroves, forêts classées, cycles climatiques et hydriques) qui garantissent les conditions de vie et les activités agropastorales.",
-          "Étape 3 : Deuxième axe (Les ruptures anthropiques) : Analyser les impacts négatifs de la déforestation, de la surexploitation agricole et marine, ainsi que de l'urbanisation non maîtrisée.",
-          "Étape 4 : Troisième axe (Les réponses correctives) : Présenter les actions correctrices telles que la Grande Muraille Verte, le développement des énergies solaires (centrales de Bokhol ou Kahone) et la gestion participative des ressources.",
-          "Étape 5 : Conclusion synthétique résumant la nécessité d'un équilibre entre exploitation économique et préservation écologique durable."
+          "1) Domaine sahélien (Nord, Ferlo) : potentiel pastoral (steppes, élevage extensif) et cultures irriguées dans la vallée du fleuve Sénégal. Fragilité : faibles pluies (< 400 mm), sécheresses récurrentes, dégradation des pâturages et avancée de la désertification.",
+          "2) Domaine soudanien (Centre, bassin arachidier, Est) : potentiel agricole majeur (arachide, mil, sorgho, coton) et richesses minières (phosphates, or). Fragilité : appauvrissement des sols par culture continue, déboisement et variabilité des pluies.",
+          "3) Domaine subguinéen (Casamance) : potentiel forestier, fruitier (mangues, anacarde), rizicole et halieutique (mangroves). Fragilité : coupes illicites de bois, recul de la mangrove et salinisation des rizières.",
+          "Synthèse : chaque milieu exige des pratiques adaptées pour concilier mise en valeur économique et préservation des équilibres."
         ],
-        "necessite_schema": true,
-        "description_schema": "Schéma fonctionnel simple illustrant les interactions entre les prélèvements humains (agriculture, pêche, urbanisation), la perturbation des cycles naturels (eau, carbone) et les conséquences environnementales (érosion, raréfaction des ressources)."
+        "necessite_schema": false
+      },
+      {
+        "numero": 5,
+        "type": "Sujet_Examen",
+        "titre": "Sujet type BFEM — Dissertation géographique",
+        "enonce": "Sujet : La Terre dispose d'un potentiel naturel immense mais fragile. Après avoir présenté la diversité des ressources naturelles de la planète, tu expliqueras comment les activités humaines menacent les équilibres écologiques et quelles solutions permet le développement durable.",
+        "corrige_etapes": [
+          "Introduction : Accroche sur la richesse naturelle de la Terre qui nourrit plus de 8 milliards d'humains. Problématique : quelle est la nature du potentiel terrestre et comment le préserver face aux pressions humaines ? Annonce du plan en deux ou trois parties.",
+          "Partie I — Un potentiel naturel riche, varié mais inégalement réparti : distinction entre ressources renouvelables (forêts, eau, poissons, sols), non renouvelables (pétrole, gaz, charbon, minerais comme les phosphates de Taïba ou l'or de Sabodala) et inépuisables (soleil, vent). Inégale répartition mondiale et fonctionnement grâce aux écosystèmes et aux grands cycles (eau, carbone).",
+          "Partie II — Des équilibres naturels fragilisés par l'homme : croissance démographique, urbanisation, industrialisation et surconsommation. Rupture des chaînes trophiques, déboisement, appauvrissement des sols, pollutions et épuisement des stocks non renouvelables.",
+          "Partie III — Le développement durable comme réponse : définition (Rapport Brundtland 1987, 3 piliers économique, social, environnemental), gestion rationnelle des ressources renouvelables, transition vers les énergies propres (solaire, éolien au Sénégal), protection de la biodiversité (parcs du Djoudj, Niokolo-Koba, Delta du Saloum).",
+          "Conclusion : Bilan (la richesse de la Terre n'est pas illimitée et dépend de la préservation de ses équilibres). Ouverture vers les conséquences concrètes de la surexploitation des ressources."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Sujet type BFEM — Commentaire de tableau statistique",
+        "enonce": "Document : Part estimée des principales sources d'énergie dans la consommation mondiale (ordre de grandeur récent).\n- Pétrole : 31 % (Non renouvelable)\n- Charbon : 27 % (Non renouvelable)\n- Gaz naturel : 23 % (Non renouvelable)\n- Hydroélectricité et énergies renouvelables modernes (solaire, éolien) : 15 % (Renouvelables / inépuisables)\n- Nucléaire : 4 % (Non renouvelable)\nQuestions : 1) Calcule la part totale des énergies fossiles (pétrole, charbon, gaz naturel) dans la consommation mondiale. 2) Quel problème géographique et écologique pose cette forte dépendance ? 3) Cite deux énergies propres que le Sénégal peut valoriser pour diversifier son mix énergétique et justifie ta réponse.",
+        "corrige_etapes": [
+          "1) Calcul : 31 % (pétrole) + 27 % (charbon) + 23 % (gaz naturel) = 81 %. Les énergies fossiles représentent plus des quatre cinquièmes de l'énergie consommée dans le monde.",
+          "2) Problèmes posés : d'une part, ce sont des ressources non renouvelables dont les réserves finiront par s'épuiser et qui sont inégalement réparties (sources de tensions géopolitiques) ; d'autre part, leur combustion libère d'énormes quantités de CO2 qui rompent le cycle du carbone et aggravent le réchauffement climatique.",
+          "3) Atouts du Sénégal : l'énergie solaire (plus de 3 000 heures d'ensoleillement par an, centrales de Bokhol et Santhiou Mékhé) et l'énergie éolienne (vents alizés réguliers sur le littoral, parc éolien de Taïba Ndiaye). Ces énergies sont inépuisables, propres et réduisent la dépendance aux importations d'hydrocarbures."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [
       {
-        "question": "Quelle ressource naturelle est qualifiée d'inépuisable à l'échelle humaine ?",
+        "question": "Laquelle de ces ressources appartient à la catégorie des ressources inépuisables ?",
         "options": [
-          "Le pétrole brut",
-          "L'énergie solaire",
-          "Le minerai de fer",
-          "Les nappes fossiles"
-        ],
-        "correctIndex": 1,
-        "explanation": "L'énergie solaire est disponible en quantité illimitée par rapport aux besoins de l'humanité, contrairement aux combustibles fossiles ou minerais."
-      },
-      {
-        "question": "Qu'est-ce qu'une ressource non renouvelable ?",
-        "options": [
-          "Une ressource qui se régénère en quelques jours",
-          "Une ressource dont le stock est fini et se constitue sur des temps géologiques",
-          "Une ressource disponible uniquement dans les pays industrialisés",
-          "Une ressource qui ne peut jamais être exploitée par l'homme"
-        ],
-        "correctIndex": 1,
-        "explanation": "Les ressources non renouvelables (pétrole, charbon, minerais) possèdent un stock fixe dont la reconstitution demande des millions d'années."
-      },
-      {
-        "question": "Quel grand cycle naturel assure le transfert de l'eau entre les océans, l'atmosphère et les continents ?",
-        "options": [
-          "Le cycle du carbone",
-          "Le cycle de l'azote",
-          "Le cycle de l'eau ou cycle hydrologique",
-          "La chaîne trophique"
+          "Le gaz naturel",
+          "Les phosphates",
+          "Le rayonnement solaire",
+          "Le bois de forêt"
         ],
         "correctIndex": 2,
-        "explanation": "Le cycle de l'eau décrit les mouvements continus de l'eau sur, sous et à la surface de la Terre grâce à l'évaporation, la condensation et les précipitations."
+        "explanation": "Le rayonnement solaire est un flux continu qui ne s'épuise pas lorsqu'on l'utilise."
       },
       {
-        "question": "Quel phénomène menace particulièrement le littoral sénégalais entre Saint-Louis et Dakar ?",
+        "question": "Qu’est-ce que le biotope dans un écosystème ?",
         "options": [
-          "La désertification saharienne",
-          "L'érosion côtière et la montée du niveau de la mer",
-          "L'assèchement définitif du fleuve Sénégal",
-          "La formation de volcans actifs"
+          "L'ensemble des animaux carnivores",
+          "Le milieu physique et climatique (sol, eau, lumière, température)",
+          "La totalité des plantes cultivées",
+          "Une réserve naturelle créée par l’État"
         ],
         "correctIndex": 1,
-        "explanation": "L'érosion côtière, accentuée par la houle, les aménagements anthropiques et la montée des océans, menace gravement les infrastructures et les populations du littoral."
+        "explanation": "Le biotope désigne le support physique et les conditions physico-chimiques d'un écosystème."
       },
       {
-        "question": "Dans une chaîne alimentaire, quel groupe constitue les producteurs primaires ?",
+        "question": "Quel terme désigne l’ensemble des êtres vivants d’un écosystème ?",
         "options": [
-          "Les herbivores",
-          "Les carnivores",
-          "Les végétaux chlorophylliens",
-          "Les décomposeurs"
+          "La lithosphère",
+          "La biocénose",
+          "Le biotope",
+          "L’upwelling"
         ],
-        "correctIndex": 2,
-        "explanation": "Les végétaux chlorophylliens réalisent la photosynthèse et constituent le premier maillon producteur d'énergie organique de la chaîne trophique."
+        "correctIndex": 1,
+        "explanation": "La biocénose regroupe toute la faune, la flore et les micro-organismes vivant dans un biotope."
       },
       {
-        "question": "Quelle action humaine contribue positivement à la restauration des équilibres écologiques au Sénégal ?",
+        "question": "Quel rôle jouent les décomposeurs dans une chaîne trophique ?",
         "options": [
-          "La coupe intensive du bois de chauffe",
-          "Le surpâturage dans la zone sylvopastorale",
-          "Le reboisement et l'initiative de la Grande Muraille Verte",
-          "L'imperméabilisation totale des sols urbains"
+          "Ils chassent les herbivores",
+          "Ils recyclent la matière organique morte en sels minéraux",
+          "Ils produisent les vents alizés",
+          "Ils absorbent les rayons ultraviolets"
+        ],
+        "correctIndex": 1,
+        "explanation": "Les bactéries et champignons du sol restituent les nutriments minéraux indispensables aux plantes."
+      },
+      {
+        "question": "Pourquoi appelle-t-on les forêts tropicales et les océans des « puits de carbone » ?",
+        "options": [
+          "Parce qu’ils contiennent du charbon",
+          "Parce qu’ils absorbent et stockent une grande partie du CO2 atmosphérique",
+          "Parce qu’ils rejettent uniquement du méthane",
+          "Parce qu’ils bloquent le cycle de l’eau"
+        ],
+        "correctIndex": 1,
+        "explanation": "Les forêts (par photosynthèse) et les océans (par dissolution et plancton) captent le CO2 et régulent le climat."
+      },
+      {
+        "question": "Quel phénomène océanique explique la grande richesse en poissons des côtes sénégalaises ?",
+        "options": [
+          "La désertification",
+          "L’upwelling",
+          "La tectonique des plaques",
+          "L’effet de serre"
+        ],
+        "correctIndex": 1,
+        "explanation": "L'upwelling est la remontée d'eaux profondes froides riches en nutriments, favorisant le plancton et les poissons."
+      },
+      {
+        "question": "Quel domaine bioclimatique caractérise la Casamance au sud du Sénégal ?",
+        "options": [
+          "Le domaine sahélien",
+          "Le domaine désertique",
+          "Le domaine subguinéen",
+          "Le domaine polaire"
         ],
         "correctIndex": 2,
-        "explanation": "Le reboisement et la Grande Muraille Verte visent à lutter contre la désertification et à restaurer la couverture végétale et les sols."
+        "explanation": "Grâce à des pluies dépassant 1 000 mm/an, la Casamance appartient au domaine subguinéen (forêts denses et mangroves)."
+      },
+      {
+        "question": "Quel minerai est historiquement exploité à Taïba au Sénégal ?",
+        "options": [
+          "Le charbon",
+          "Les phosphates",
+          "Le diamant",
+          "La bauxite"
+        ],
+        "correctIndex": 1,
+        "explanation": "Les phosphates de Taïba (région de Thiès) constituent l'une des principales richesses minières du Sénégal."
+      },
+      {
+        "question": "En quelle année le Rapport Brundtland a-t-il popularisé la définition du développement durable ?",
+        "options": [
+          "1945",
+          "1960",
+          "1987",
+          "2015"
+        ],
+        "correctIndex": 2,
+        "explanation": "C'est en 1987 que le rapport « Notre avenir à tous » (Rapport Brundtland) a défini le développement durable."
+      },
+      {
+        "question": "Lequel de ces sites sénégalais est un parc national célèbre pour ses oiseaux migrateurs au Nord ?",
+        "options": [
+          "Le parc du Djoudj",
+          "Le parc du Niokolo-Koba",
+          "La forêt de Bandia",
+          "Le lac Rose"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le Parc national des oiseaux du Djoudj (près de Saint-Louis) est classé au patrimoine mondial de l'UNESCO."
+      },
+      {
+        "question": "Que se passe-t-il lorsqu’une ressource renouvelable est prélevée plus vite qu’elle ne se régénère ?",
+        "options": [
+          "Elle devient automatiquement inépuisable",
+          "Elle se dégrade et risque de s’épuiser",
+          "Son stock double chaque année",
+          "Elle se transforme en énergie fossile"
+        ],
+        "correctIndex": 1,
+        "explanation": "Le dépassement du seuil de régénération entraîne la surexploitation et la disparition progressive de la ressource."
+      },
+      {
+        "question": "Que mesure l’empreinte écologique ?",
+        "options": [
+          "La distance entre la Terre et le Soleil",
+          "La pression exercée par les activités humaines sur les ressources naturelles de la planète",
+          "Le nombre de fuseaux horaires sur Terre",
+          "La profondeur moyenne des océans"
+        ],
+        "correctIndex": 1,
+        "explanation": "L'empreinte écologique compare la surface productive nécessaire aux besoins humains avec la capacité de régénération de la Terre."
       }
     ],
     "fiche_memo": [
-      "Les ressources naturelles se divisent en trois groupes : renouvelables, non renouvelables et inépuisables.",
-      "La durabilité d'une ressource dépend du respect de son taux de renouvellement naturel face à la pression des prélèvements.",
-      "La biosphère repose sur des équilibres dynamiques assurés par les cycles biogéochimiques (eau, carbone) et les flux énergétiques (chaînes trophiques).",
-      "Les activités humaines (urbanisation, agriculture intensive, surpêche, industrie) modifient et rompent fréquemment ces équilibres fragiles.",
-      "Au Sénégal, les défis majeurs concernent la gestion de l'eau, la lutte contre l'érosion côtière, la préservation des stocks halieutiques et la lutte contre la désertification.",
-      "La transition vers le développement durable est indispensable pour concilier croissance socio-économique et protection de l'environnement."
+      "Les ressources naturelles se divisent en 3 types : renouvelables (forêts, poissons, eau, sols), non renouvelables (pétrole, gaz, charbon, minerais) et inépuisables (soleil, vent).",
+      "Les ressources sont inégalement réparties dans le monde ; le Sénégal possède poissons, sols, soleil, phosphates, or, zircon, pétrole et gaz.",
+      "Un écosystème = biotope (milieu physique) + biocénose (êtres vivants en interaction).",
+      "Les chaînes trophiques (producteurs -> consommateurs -> décomposeurs) et les cycles de l’eau et du carbone assurent les équilibres naturels.",
+      "Les forêts tropicales et les océans jouent le rôle de « puits de carbone » régulateurs du climat.",
+      "Du Nord au Sud, le Sénégal présente 3 domaines bioclimatiques : sahélien (steppe), soudanien (savane) et subguinéen (forêt dense et mangrove).",
+      "Une ressource renouvelable mal gérée peut s’épuiser si le prélèvement dépasse la régénération.",
+      "Le développement durable (1987) concilie 3 piliers : économique, social et environnemental (aires protégées, énergies propres, gestion rationnelle)."
     ],
     "lexique": [
       {
-        "terme": "Biosphère",
-        "definition": "Ensemble des milieux terrestres où se développe la vie, englobant l'atmosphère, l'hydrosphère et la lithosphère."
-      },
-      {
         "terme": "Ressource renouvelable",
-        "definition": "Ressource naturelle capable de se reconstituer naturellement à l'échelle humaine si son taux d'exploitation est maîtrisé."
+        "definition": "Ressource naturelle capable de se régénérer à l'échelle humaine si son exploitation reste raisonnable (forêt, poisson, eau douce)."
       },
       {
         "terme": "Ressource non renouvelable",
-        "definition": "Ressource dont le stock est limité et épuisable car sa formation s'étale sur des temps géologiques très longs."
+        "definition": "Ressource présente en stock limité car formée en millions d'années (pétrole, charbon, gaz naturel, minerais)."
       },
       {
-        "terme": "Cycle biogéochimique",
-        "definition": "Voie de passage par laquelle un élément chimique ou une molécule circule entre les différents grands réservoirs de la planète."
+        "terme": "Ressource inépuisable",
+        "definition": "Source naturelle permanente que l'exploitation humaine ne réduit pas (soleil, vent, marées)."
+      },
+      {
+        "terme": "Écosystème",
+        "definition": "Système formé par un milieu physique (biotope) et l'ensemble des êtres vivants (biocénose) qui y vivent et interagissent."
       },
       {
         "terme": "Chaîne trophique",
-        "definition": "Suite d'organismes vivants dans laquelle chacun se nourrit du précédent, assurant le transfert de la matière et de l'énergie."
+        "definition": "Suite d'êtres vivants dans laquelle chacun mange celui qui le précède (producteurs, consommateurs, décomposeurs)."
       },
       {
-        "terme": "Pression anthropique",
-        "definition": "Ensemble des impacts et des transformations exercés par les activités humaines sur l'environnement naturel."
+        "terme": "Puits de carbone",
+        "definition": "Milieu naturel (forêt, océan, sol) capable d'absorber et de stocker davantage de CO2 qu'il n'en rejette."
       },
       {
-        "terme": "Résilience écologique",
-        "definition": "Capacité d'un écosystème ou d'un milieu naturel à retrouver un fonctionnement normal après avoir subi une perturbation."
+        "terme": "Upwelling",
+        "definition": "Remontée d'eaux océaniques profondes froides et riches en nutriments le long des côtes, très favorable à la pêche au Sénégal."
+      },
+      {
+        "terme": "Biodiversité",
+        "definition": "Diversité de toutes les formes de vie sur Terre (espèces animales, végétales, micro-organismes et écosystèmes)."
+      },
+      {
+        "terme": "Développement durable",
+        "definition": "Mode de développement qui satisfait les besoins actuels sans compromettre ceux des générations futures, en conciliant économie, social et environnement."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Ressources",
+        "front": "Quelle différence y a-t-il entre ressource renouvelable et ressource inépuisable ?",
+        "back": "Une ressource renouvelable (forêt, poisson) peut s'épuiser si on la surexploite ; une ressource inépuisable (soleil, vent) est un flux permanent."
+      },
+      {
+        "tag": "Écologie",
+        "front": "Quelle est la formule simple d’un écosystème ?",
+        "back": "Écosystème = Biotope (milieu physique : sol, eau, climat) + Biocénose (faune, flore et micro-organismes)."
+      },
+      {
+        "tag": "Cycles",
+        "front": "Quels sont les deux grands « puits de carbone » naturels de la Terre ?",
+        "back": "Les océans et les grandes forêts (notamment tropicales), qui absorbent une part majeure du CO2 atmosphérique."
+      },
+      {
+        "tag": "Sénégal",
+        "front": "Quels sont les trois domaines bioclimatiques du Sénégal du Nord au Sud ?",
+        "back": "Sahélien (steppe au Nord/Ferlo), Soudanien (savane au Centre/Est) et Subguinéen (forêt dense et mangroves en Casamance)."
+      },
+      {
+        "tag": "Littoral",
+        "front": "Pourquoi les eaux sénégalaises sont-elles naturellement très poissonneuses ?",
+        "back": "Grâce à l'upwelling, remontée d'eaux profondes froides riches en nutriments qui alimente le plancton."
+      },
+      {
+        "tag": "Durabilité",
+        "front": "Quels sont les trois piliers du développement durable ?",
+        "back": "Le pilier économique, le pilier social et le pilier environnemental (Rapport Brundtland, 1987)."
       }
     ],
     "metadata_future": {
       "wolof_pret": false
-    },
-    "partie": "Programme officiel",
-    "resume_court": "Ce chapitre analyse la typologie des ressources naturelles (renouvelables, non renouvelables, inépuisables) et étudie le fonctionnement des grands équilibres de la biosphère. Il met en lumière la manière dont les activités anthropiques rompent ces équilibres dynamiques, en s'appuyant particulièrement sur les réalités géographiques et environnementales du Sénégal."
+    }
   },
   {
     "id": "3eme-geo-03-surexploitation-ressources",
     "niveau": "3eme",
-    "serie": "Tronc Commun",
+    "serie": "Collège — BFEM",
     "matiere": "geographie",
     "numero_chapitre": 3,
     "titre_chapitre": "La surexploitation des ressources et ses conséquences",
     "duree_heures": 4,
+    "partie": "Partie 2 : L’exploitation économique de la planète et ses conséquences",
+    "resume_court": "Sous l'effet de la croissance démographique et d'une exploitation économique intensive, les ressources de la planète subissent une surexploitation alarmante : déforestation, appauvrissement des sols, surpêche sur les côtes sénégalaises, désertification au Sahel et érosion côtière à Saint-Louis et Rufisque. Face à ces crises écologiques et sociales, des solutions durables s'imposent.",
     "objectifs_pedagogiques": [
-      "Identifier les causes de la surexploitation des forêts, des sols, des océans et des réserves d'eau",
-      "Analyser ses conséquences écologiques et humaines comme la désertification et les pénuries alimentaires",
-      "Présenter des solutions concrètes de gestion durable telles que la Grande Muraille Verte et le repos biologique"
+      "Expliquer les causes et les conséquences de la déforestation et de la dégradation des sols dans le monde et au Sénégal.",
+      "Analyser le phénomène de surpêche sur les côtes sénégalaises et le recul du littoral dû à l’érosion côtière (Saint-Louis, Rufisque, Bargny).",
+      "Comprendre les mécanismes de la désertification au Sahel et les tensions autour de la ressource en eau.",
+      "Présenter les stratégies concrètes de lutte et de gestion durable (Grande Muraille Verte, repos biologique, Aires Marines Protégées, reboisement).",
+      "Traiter un sujet de dissertation ou commenter un tableau statistique sur la surexploitation des ressources au BFEM."
     ],
     "prerequis": [
-      "Notions de milieu naturel et de ressources renouvelables et non renouvelables",
-      "Connaissance générale des grands types de climats et de végétations au Sénégal",
-      "Activités économiques traditionnelles (agriculture, pêche, élevage)"
+      "Distinguer les ressources renouvelables, non renouvelables et inépuisables.",
+      "Connaître les grands domaines bioclimatiques et les principales activités économiques du Sénégal (agriculture, pêche, élevage).",
+      "Savoir définir un écosystème et le développement durable."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Quand parle-t-on de surexploitation d’une ressource naturelle ?",
+        "options": [
+          "Quand une ressource est exportée vers l’étranger",
+          "Quand le rythme de prélèvement dépasse sa capacité naturelle de renouvellement",
+          "Quand une ressource est exploitée de manière artisanale",
+          "Quand un pays découvre un nouveau gisement"
+        ],
+        "correctIndex": 1,
+        "explanation": "Il y a surexploitation dès que les prélèvements humains sont plus rapides que la régénération naturelle de la ressource."
+      },
+      {
+        "question": "Quelle mesure permet aux poissons de se reproduire et de reconstituer leurs stocks ?",
+        "options": [
+          "L’augmentation du nombre de chalutiers",
+          "Le repos biologique et les Aires Marines Protégées",
+          "L’utilisation de filets à très petites mailles",
+          "L’extraction de sable sur les plages"
+        ],
+        "correctIndex": 1,
+        "explanation": "Le repos biologique suspend temporairement la pêche durant la période de reproduction des espèces marines."
+      },
+      {
+        "question": "Quel grand projet africain vise à freiner l’avancée de la désertification au Sahel ?",
+        "options": [
+          "Le Canal de Suez",
+          "La Grande Muraille Verte",
+          "Le Barrage d’Assouan",
+          "Le Protocole de Montréal"
+        ],
+        "correctIndex": 1,
+        "explanation": "La Grande Muraille Verte est une bande de reboisement et de restauration des terres traversant le Sahel de Dakar à Djibouti."
+      }
     ],
     "sections": [
       {
-        "titre": "1. Sols, forêts et eau sous pression",
+        "titre": "1. La déforestation et la dégradation des sols",
         "explication_complete": [
-          "Les ressources terrestres du Sénégal font face à une pression anthropique sans précédent, exacerbée par la croissance démographique et les aléas climatiques. Les sols, supports essentiels de l'agriculture, subissent une dégradation continue due à la surexploitation agricole, à la réduction des jachères et à l'utilisation intensive d'intrants chimiques. Cette situation conduit à leur appauvrissement chimique et physique, favorisant l'érosion éolienne et hydrique.",
-          "Le couvert forestier régresse de manière alarmante sous l'effet de la coupe abusive du bois de chauffe, de la production de charbon de bois et de l'extension des surfaces cultivées. Les formations forestières sahéliennes et soudaniennes, notamment la zone sylvo-pastorale et la Casamance, perdent chaque année des milliers d'hectares. Cette déforestation accentue l'avancée du désert et prive les populations rurales de leurs ressources ligneuses et médicinales.",
-          "Parallèlement, la ressource en eau subit de fortes tensions. Qu'il s'agisse des eaux de surface, affectées par la baisse du débit des fleuves comme le Sénégal et la Casamance, ou des eaux souterraines menacées par la surexploitation des nappes phréatiques (comme le Maestrichtien ou le Plio-quaternaire), la gestion quantitative et qualitative devient critique. La salinisation des terres dans la vallée du fleuve Sénégal et les intrusions salines sur le littoral aggravent cette crise hydrique."
+          "La déforestation désigne la diminution durable des surfaces forestières sous l'action humaine. À l'échelle mondiale, elle frappe particulièrement les grandes forêts tropicales d'Amazonie (pour l'élevage bovin et le soja), d'Asie du Sud-Est (plantations de palmiers à huile) et du Bassin du Congo. Chaque année, plusieurs millions d'hectares de forêts disparaissent, détruisant des habitats essentiels pour la biodiversité et réduisant la capacité de la planète à absorber le dioxyde de carbone.",
+          "Au Sénégal, le couvert forestier recule également de façon préoccupante, notamment en Casamance, au Sénégal oriental (Tambacounda, Kédougou) et dans la zone sylvo-pastorale. Les causes sont multiples : la coupe massive d'arbres pour le bois de chauffe et la fabrication du charbon de bois (qui reste une source d'énergie domestique majeure), l'extension des terres agricoles, les feux de brousse incontrôlés et le trafic illicite de bois précieux comme le vène (bois de rose) en Casamance.",
+          "Parallèlement, les sols arables subissent une dégradation rapide. Dans le Bassin arachidier (Diourbel, Fatick, Kaolack, Louga), la croissance démographique a conduit au raccourcissement, voire à la suppression, de la jachère traditionnelle qui permettait autrefois à la terre de se reposer et de reconstituer sa fertilité organique. La monoculture répétée de l'arachide, le surpâturage et l'usage parfois mal maîtrisé d'engrais chimiques appauvrissent les sols.",
+          "Privés de couverture végétale protectrice, ces sols nus deviennent extrêmement vulnérables à l'érosion éolienne (le vent emporte la couche fertile) et à l'érosion hydrique (les pluies torrentielles ravinent les terres). De plus, dans les zones basses du Sine-Saloum, de la Casamance et de la vallée du fleuve Sénégal, la salinisation transforme des milliers d'hectares de terres fertiles en « tannes » stériles, compromettant la sécurité alimentaire des familles rurales."
         ],
         "encadres": [
           {
             "type": "REGLE",
-            "titre": "Définition de la surexploitation",
-            "contenu": "La surexploitation survient lorsque le taux de prélèvement d'une ressource naturelle dépasse sa capacité naturelle de régénération ou de renouvellement."
+            "titre": "Lien direct entre déforestation et dégradation des sols",
+            "contenu": "Les racines des arbres fixent la terre et leurs feuilles protègent le sol de la pluie violente et du soleil brûlant. Quand on coupe la forêt, le sol s'assèche, perd son humus et est rapidement emporté par le vent et le ruissellement."
           },
           {
             "type": "ATTENTION",
-            "titre": "Le piège de la jachère courte",
-            "contenu": "La réduction ou la suppression totale de la jachère, consécutive au manque de terres arables, empêche la reconstitution organique des sols et accélère leur stérilisation."
+            "titre": "Ne pas négliger le rôle du bois-énergie au Sénégal",
+            "contenu": "Dans un devoir sur le Sénégal, ne citez pas seulement l'industrie du bois : la demande quotidienne en bois de chauffe et en charbon de bois des ménages urbains et ruraux constitue l'une des premières causes de pression sur les forêts nationales."
           }
         ],
-        "formules": [
-          "Taux de dégradation = (Surface dégradée / Surface totale) x 100",
-          "Bilan hydrique = Précipitations - (Évapotranspiration + Ruissellement + Infiltration)"
-        ]
+        "formules": []
       },
       {
-        "titre": "2. Surpêche et dégradation des littoraux",
+        "titre": "2. La surpêche et l’érosion côtière sur le littoral sénégalais",
         "explication_complete": [
-          "Le littoral sénégalais, long de plus de 700 kilomètres, abrite des écosystèmes marins et halieutiques d'une richesse exceptionnelle, soutenus par le phénomène d'upwelling. Cependant, ces écosystèmes font face à une surexploitation drastique. La surpêche, exercée à la fois par la pêche artisanale locale intensifiée et par les flottes industrielles étrangères dotées d'accords de pêche, entraîne l'effondrement des stocks de poissons pélagiques et démersaux, menaçant directement la sécurité alimentaire et l'économie nationale.",
-          "La mangrove, écosystème littoral crucial situé principalement en Casamance et dans le Sine Saloum, subit une destruction massive. Coupée pour le bois de service ou défrichée pour la riziculture de décrue dans un contexte de sécheresse, la mangrove perd son rôle de nurserie naturelle pour les poissons et de rempart contre l'érosion côtière.",
-          "L'érosion côtière, amplifiée par la montée du niveau de la mer et les prélèvements illégaux de sable marin sur les plages, grignote inexorablement le littoral. Des localités côtières subissent des destructions d'infrastructures majeures, forçant parfois des communautés de pêcheurs à un déplacement forcé."
+          "À l'échelle mondiale, plus du tiers des stocks de poissons marins sont aujourd'hui surexploités en raison de l'industrialisation des flottes de pêche équipées de radars et de filets géants. Ce phénomène touche de plein fouet les côtes sénégalaises, pourtant naturellement très poissonneuses grâce à l'upwelling. Le secteur de la pêche, qui emploie des centaines de milliers de personnes (pêcheurs, mareyeurs, femmes transformatrices de poisson) et fournit une grande part des protéines animales des Sénégalais, traverse une crise profonde.",
+          "Sur le littoral sénégalais — de Saint-Louis à Kafountine en passant par Kayar, Soumbédioune (Dakar), Mbour et Joal — la surpêche résulte de plusieurs facteurs combinés : la présence de chalutiers industriels (nationaux et étrangers) qui raclent les fonds marins, la pêche illicite, non déclarée et non réglementée (pêche INN), l'utilisation de filets monofilaments interdits qui capturent les juvéniles, la multiplication des pirogues motorisées et l'essor d'usines de farine et d'huile de poisson qui absorbent des tonnes de sardinelles (yaboy). Conséquence directe : des espèces emblématiques comme le thiof (mérou blanc) et la sardinelle se raréfient, les pêcheurs doivent aller toujours plus loin en mer et le prix du poisson augmente sur les marchés.",
+          "À cette crise halieutique s'ajoute un autre drame littoral : l'érosion côtière, c'est-à-dire le recul progressif du trait de côte sous l'action des vagues et des courants marins. Le littoral sénégalais recule en moyenne de 1 à 2 mètres par an dans les zones les plus exposées. À Saint-Louis, sur la Langue de Barbarie (quartier de Guet Ndar), la mer a détruit des centaines de maisons, d'écoles et de mosquées, aggravée par l'ouverture en 2003 d'une brèche qui s'est élargie de façon incontrôlée.",
+          "Le phénomène frappe aussi durement Rufisque, Bargny, Saly-Portudal et Djiffère. Si la montée du niveau de la mer liée au changement climatique joue un rôle, les activités humaines en sont des accélérateurs majeurs : le prélèvement illégal de sable marin sur les plages pour la construction immobilière, la destruction des dunes littorales et des mangroves, ainsi que l'urbanisation anarchique trop proche du rivage privent la côte de ses défenses naturelles."
+        ],
+        "encadres": [
+          {
+            "type": "EXEMPLE_RESOLU",
+            "titre": "Saint-Louis et Rufisque : deux symboles de l’érosion côtière",
+            "contenu": "À Guet Ndar (Saint-Louis) comme à Bargny et Rufisque, les houles violentes détruisent habitations, routes et sites de transformation du poisson. L'extraction de sable marin pour le bâtiment et la disparition des dunes littorales ont fortement accéléré cette avancée de la mer."
+          },
+          {
+            "type": "METHODE",
+            "titre": "Structurer une réponse sur la surpêche au Sénégal",
+            "contenu": "Distinguez toujours : 1) les causes (chalutiers industriels, pêche INN, filets non réglementaires, usines de farine de poisson) ; 2) les conséquences écologiques (raréfaction du thiof et de la sardinelle) ; 3) les conséquences sociales (baisse des revenus des pêcheurs, cherté du poisson, migrations)."
+          }
+        ],
+        "formules": []
+      },
+      {
+        "titre": "3. La désertification au Sahel et la crise de l’eau",
+        "explication_complete": [
+          "La désertification n'est pas simplement l'avancée du sable du Sahara ; c'est la dégradation durable des terres dans les zones arides et semi-arides, qui perdent progressivement leur végétation, leur humidité et leur capacité à produire des récoltes. La bande sahélienne — qui s'étend du Sénégal au Soudan en passant par la Mauritanie, le Mali, le Niger et le Tchad — est l'une des régions les plus vulnérables au monde face à ce fléau.",
+          "Au Sénégal, les régions du Nord et du Centre-Nord (Louga, Matam, Saint-Louis, Diourbel, Ferlo) subissent la conjugaison de facteurs climatiques (sécheresses sévères depuis les années 1970, baisse et irrégularité des pluies, vents secs de l'harmattan) et de facteurs humains (déboisement, surpâturage autour des forages, surexploitation des sols). La steppe se clairseme, les dunes se remettent en mouvement et les terres fertiles reculent.",
+          "La surexploitation menace également l'eau douce, pourtant essentielle à la vie et au développement. Dans le monde, l'agriculture irriguée intensive, l'industrie et les grandes métropoles pompent excessivement les fleuves et les nappes souterraines. Au Sénégal, la forte croissance de l'agglomération dakaroise exerce une pression considérable sur le lac de Guiers et sur les nappes phréatiques (nappe des sables quaternaires et nappe profonde du Maestrichtien). Sur le littoral, le pompage excessif provoque même l'infiltration d'eau salée dans les nappes douces, comme dans la zone maraîchère des Niayes.",
+          "Les conséquences humaines de cette double crise (désertification et stress hydrique) sont lourdes : baisse des rendements agricoles et perte de bétail, insécurité alimentaire, corvée d'eau alourdie pour les femmes et les jeunes filles en milieu rural, tensions locales entre agriculteurs et éleveurs autour des points d'eau et des pâturages, et accélération de l'exode rural vers Dakar, Touba ou l'émigration internationale."
+        ],
+        "encadres": [
+          {
+            "type": "REGLE",
+            "titre": "Définition exacte de la désertification",
+            "contenu": "La désertification est la dégradation des terres dans les zones arides et semi-arides (comme le Sahel), causée à la fois par les variations climatiques (sécheresses) et par les activités humaines (surpâturage, déboisement, surexploitation agricole)."
+          },
+          {
+            "type": "ATTENTION",
+            "titre": "Éviter une idée reçue fréquente",
+            "contenu": "La désertification ne signifie pas que le Sahara « marche » comme un mur de sable ; elle naît sur place partout où les sols sahéliens sont dénudés et épuisés par l'homme et le climat."
+          }
+        ],
+        "formules": []
+      },
+      {
+        "titre": "4. Les stratégies de lutte et de gestion durable des ressources",
+        "explication_complete": [
+          "La surexploitation n'est pas une fatalité : des solutions techniques, juridiques et communautaires sont mises en œuvre à l'échelle locale, nationale et internationale. Pour lutter contre la déforestation et la désertification au Sahel, l'initiative phare est la Grande Muraille Verte, lancée en 2007 par l'Union africaine. Loin d'être un simple mur d'arbres, c'est une mosaïque de reboisements (acacias, gommiers, balanites), de jardins polyvalents villageois et de bassins de rétention d'eau qui traverse le nord du Sénégal (de Louga à Matam et Tambacounda) pour restaurer les sols et fixer les populations rurales.",
+          "En complément, la lutte contre le déboisement passe par la promotion d'énergies domestiques alternatives au bois et au charbon : généralisation du gaz butane, diffusion de foyers améliorés (qui consomment deux fois moins de bois), solaire domestique et reboisement participatif (comme la Journée nationale de l'Arbre au Sénégal). En agriculture, l'agroforesterie (associer arbres fertilisants comme le kadd et cultures), le compostage, les cordons pierreux contre le ruissellement et l'irrigation goutte-à-goutte permettent de produire mieux tout en protégeant les sols et l'eau.",
+          "Dans le secteur de la pêche, la gestion durable repose sur le respect strict des périodes de repos biologique (pour laisser les poissons se reproduire), l'interdiction effective des filets à petites mailles, le contrôle renforcé des chalutiers et de la pêche INN grâce à la surveillance maritime, ainsi que l'immatriculation des pirogues. La création d'Aires Marines Protégées (AMP) cogérées avec les pêcheurs locaux — comme celles de Joal-Fadiouth, de Bamboung (Sine-Saloum), de Kayar ou de Saint-Louis — a déjà montré des résultats encourageants sur la reconstitution de la faune marine.",
+          "Enfin, face à l'érosion côtière, les autorités combinent des ouvrages de protection (digues en enrochements à Saint-Louis et Rufisque, brise-lames à Saly), l'interdiction stricte du prélèvement de sable marin, la restauration des mangroves et des filaos fixateurs de dunes, et, lorsque le danger est trop élevé, le relogement planifié des familles sinistrées dans des zones sûres. La réussite de toutes ces mesures dépend de l'éducation environnementale des citoyens et de l'application ferme des lois."
         ],
         "encadres": [
           {
             "type": "METHODE",
-            "titre": "Analyser une crise halieutique",
-            "contenu": "Pour étudier la surpêche au Sénégal, il convient de croiser trois indicateurs : l'évolution des tonnages débarqués, la baisse de la taille des spécimens capturés et la raréfaction des espèces nobles."
+            "titre": "Classer les solutions dans une dissertation BFEM",
+            "contenu": "Pour proposer des solutions claires et convaincantes, regroupez-les par domaine : 1) Forêts et sols (Grande Muraille Verte, foyers améliorés, agroforesterie) ; 2) Mer et littoral (repos biologique, AMP, digues, arrêt du pillage de sable) ; 3) Gouvernance et éducation (lois, contrôle, sensibilisation)."
           },
           {
             "type": "EXEMPLE_RESOLU",
-            "titre": "Cas de la langouste et du thiof",
-            "contenu": "Espèces emblématiques comme le thiof (Epinephelus aeneus) ou la langouste verte, le thiof a vu son prix exploser sur les marchés locaux en raison de sa rareté croissante causée par la surpêche et la capture de jeunes individus."
+            "titre": "Le rôle écologique du kadd (Faidherbia albida) au Sénégal",
+            "contenu": "Dans le Bassin arachidier, conserver l'arbre kadd au milieu des champs est une technique traditionnelle d'agroforesterie : il perd ses feuilles en saison des pluies (laissant passer la lumière pour le mil et l'arachide) et enrichit naturellement le sol en azote."
           }
         ],
-        "formules": [
-          "Indice de surexploitation = Captures annuelles / Capacité maximale de renouvellement du stock"
-        ]
-      },
-      {
-        "titre": "3. Des solutions pour préserver les ressources",
-        "explication_complete": [
-          "Face à l'urgence environnementale, le Sénégal met en œuvre des stratégies de gestion durable axées sur la restauration des écosystèmes et la rationalisation des prélèvements. L'une des initiatives phares est la Grande Muraille Verte, projet panafricain visant à rétablir la couverture végétale sur une bande traversant le pays d'ouest en est, luttant ainsi contre la désertification tout en créant des activités génératrices de revenus pour les populations locales.",
-          "Dans le secteur de la pêche, l'instauration de périodes de repos biologique et l'imposition de quotas stricts permettent aux stocks halieutiques de se reconstituer. Les aires marines protégées (AMP), cogérées avec les communautés locales de pêcheurs, jouent un rôle fondamental dans la préservation de la biodiversité marine.",
-          "Enfin, la transition énergétique et la gestion intégrée des ressources en eau (GIRE) s'imposent comme des impératifs. Le développement des énergies propres, telles que le solaire photovoltaïque dans les zones rurales, réduit la pression sur le bois de chauffe, tandis que les infrastructures de valorisation des eaux usées et l'optimisation de l'irrigation agricole préservent les réserves hydriques pour les générations futures."
-        ],
-        "encadres": [
-          {
-            "type": "REGLE",
-            "titre": "Le principe du développement durable",
-            "contenu": "Développer sans compromettre la capacité des générations futures à répondre à leurs propres besoins, en conciliant impératifs économiques, sociaux et environnementaux."
-          },
-          {
-            "type": "ATTENTION",
-            "titre": "L'implication des populations locales",
-            "contenu": "Aucune politique de conservation (forêts, parcs, réserves marines) ne peut réussir durablement sans l'adhésion et la participation active des communautés riveraines."
-          }
-        ],
-        "formules": [
-          "Rendement durable optimal = Taux de croissance de la ressource / 2"
-        ]
+        "formules": []
       }
     ],
     "exercices": [
       {
         "numero": 1,
         "type": "Application",
-        "titre": "Identification des causes de la dégradation des sols",
-        "enonce": "Dans la région de Louga, les paysans constatent une baisse importante des rendements agricoles de l'arachide et du mil, liée à une dégradation prononcée des sols. Citez trois causes majeures de cette dégradation des terres dans la zone sylvo-pastorale du Sénégal.",
+        "titre": "Associer chaque menace écologique à ses causes et conséquences",
+        "enonce": "Pour chacune des quatre situations suivantes observées au Sénégal, indique une cause humaine précise et une conséquence concrète : 1) La déforestation en Casamance ; 2) La raréfaction du thiof et de la sardinelle à Mbour ; 3) Le recul de la plage à Rufisque ; 4) L'appauvrissement des sols dans le Bassin arachidier.",
         "corrige_etapes": [
-          "Étape 1 : Analyser le contexte géographique de Louga (zone sahélienne, agropastorale).",
-          "Étape 2 : Identifier la première cause : l'érosion éolienne et hydrique facilitée par la disparition du couvert végétal.",
-          "Étape 3 : Identifier la deuxième cause : la surexploitation agricole sans jachère suffisante, qui épuise les nutriments du sol.",
-          "Étape 4 : Identifier la troisième cause : le surpâturage par le cheptel qui piétine et détruit la structure superficielle du sol."
+          "1) Déforestation en Casamance : Cause = coupe illicite de bois précieux (vène), production de charbon de bois ou feux de brousse. Conséquence = perte de biodiversité, érosion des sols et baisse de la capacité d'absorption du CO2.",
+          "2) Raréfaction du thiof et de la sardinelle à Mbour : Cause = surpêche (chalutiers industriels, pêche INN, capture de juvéniles, usines de farine de poisson). Conséquence = baisse des revenus des pêcheurs artisanaux et hausse du prix du poisson sur les marchés.",
+          "3) Recul de la plage à Rufisque : Cause = prélèvement illégal de sable marin pour la construction et urbanisation trop proche du rivage. Conséquence = destruction d'habitations, d'infrastructures et déplacement de familles.",
+          "4) Appauvrissement des sols dans le Bassin arachidier : Cause = suppression de la jachère et monoculture intensive de l'arachide. Conséquence = chute des rendements agricoles et exode rural."
         ],
         "necessite_schema": false
       },
       {
         "numero": 2,
-        "type": "Approfondissement",
-        "titre": "L'impact de la surpêche sur l'économie locale à Saint-Louis",
-        "enonce": "À Saint-Louis, la communauté des pêcheurs artisans fait face à des difficultés économiques majeures. Les pirogues doivent aller de plus en plus loin en mer pour un tonnage de poisson inférieur à celui des décennies précédentes. Expliquez les conséquences socio-économiques de cette situation sur la filière pêche.",
+        "type": "Application",
+        "titre": "Proposer des solutions locales de gestion durable",
+        "enonce": "Tu es membre du club environnement de ton collège à Louga ou à Joal. Rédige quatre propositions concrètes et réalistes pour lutter contre : 1) la coupe abusive du bois ; 2) la surpêche ; 3) la désertification ; 4) le gaspillage de l'eau.",
         "corrige_etapes": [
-          "Étape 1 : Mettre en évidence la raréfaction des ressources halieutiques côtières due à la surpêche industrielle et artisanale.",
-          "Étape 2 : Analyser l'impact financier : augmentation des coûts de carburant pour les pirogues qui vont plus loin, entraînant un endettement des pêcheurs.",
-          "Étape 3 : Examiner les conséquences sur la transformation locale : les femmes transformatrices de poisson manquent de matière première (le thiof, la sardinelle), ce qui fragilise leurs revenus.",
-          "Étape 4 : Conclure sur la menace pesant sur la sécurité alimentaire nationale (baisse de l'apport en protéines animales abordables)."
+          "1) Contre la coupe abusive du bois : utiliser des foyers améliorés économes en bois, favoriser le gaz butane ou l'énergie solaire et organiser des campagnes de reboisement communautaire.",
+          "2) Contre la surpêche : respecter les périodes de repos biologique, interdire les filets à petites mailles capturant les juvéniles et soutenir les Aires Marines Protégées (comme Joal-Fadiouth ou Bamboung).",
+          "3) Contre la désertification : planter des essences locales adaptées dans le cadre de la Grande Muraille Verte (acacias, gommiers) et pratiquer l'agroforesterie.",
+          "4) Contre le gaspillage de l'eau : réparer les fuites des réseaux, adopter l'irrigation goutte-à-goutte en maraîchage et sensibiliser les familles aux gestes d'économie d'eau."
         ],
         "necessite_schema": false
       },
       {
         "numero": 3,
-        "type": "Sujet_Examen",
-        "titre": "Étude comparative des solutions de préservation au Sénégal",
-        "enonce": "Le Sénégal déploie plusieurs programmes pour contrer la surexpendion des ressources naturelles. Présentez deux solutions concrètes mises en œuvre, l'une concernant le milieu terrestre et l'autre le milieu marin.",
+        "type": "Approfondissement",
+        "titre": "Expliquer les facteurs de l’érosion côtière à Saint-Louis",
+        "enonce": "La ville historique de Saint-Louis, et en particulier le quartier de pêcheurs de Guet Ndar sur la Langue de Barbarie, est l'un des sites les plus menacés par l'érosion côtière en Afrique de l'Ouest. Explique comment des facteurs naturels et des facteurs humains se combinent pour aggraver cette situation, puis indique deux mesures de protection.",
         "corrige_etapes": [
-          "Étape 1 : Présenter la solution terrestre : la Grande Muraille Verte. Expliquer son rôle dans la plantation d'espèces résistantes à la sécheresse (acacias), la lutte contre l'avancée du désert et la restauration des sols.",
-          "Étape 2 : Présenter la solution marine : les Aires Marines Protégées (AMP) et le repos biologique. Expliquer comment ces mesures interdisent temporairement la pêche dans des zones clés pour permettre la reproduction des espèces.",
-          "Étape 3 : Souligner l'importance de l'implication des communautés locales dans la gestion de ces projets pour garantir leur efficacité."
+          "1) Facteurs naturels : la Langue de Barbarie est un cordon sableux étroit et bas, directement exposé aux fortes houles de l'océan Atlantique et à l'élévation progressive du niveau marin liée au réchauffement climatique.",
+          "2) Facteurs humains : l'ouverture en 2003 d'une brèche artificielle pour évacuer une crue du fleuve Sénégal (qui s'est élargie de quelques mètres à plusieurs kilomètres), la très forte densité d'habitations sur le littoral et le prélèvement de sable marin ont fragilisé le cordon littoral.",
+          "3) Mesures de protection : construction d'une digue de protection en enrochements le long de Guet Ndar, interdiction du prélèvement de sable marin, fixation des dunes par la végétation (filaos) et relogement planifié des familles les plus exposées sur des sites sécurisés à l'intérieur des terres."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Analyser les conséquences socio-économiques de la désertification au Sahel",
+        "enonce": "Montre en un développement structuré que la désertification au Sahel n'est pas seulement un problème écologique, mais aussi une grave crise économique et sociale pour les populations.",
+        "corrige_etapes": [
+          "1) Crise écologique de départ : disparition du couvert végétal, appauvrissement des sols, tarissement des mares et avancée des zones stériles.",
+          "2) Conséquences économiques : chute des rendements des cultures vivrières (mil, sorgho, niébé), mortalité ou affaiblissement du bétail par manque de pâturages, baisse des revenus des paysans et des éleveurs.",
+          "3) Conséquences sociales : aggravation de l'insécurité alimentaire et de la pauvreté rurale, conflits d'usage entre agriculteurs et éleveurs autour des terres et des points d'eau, accélération de l'exode rural vers les grandes villes (Dakar, Thiès, Touba) et départs en migration.",
+          "4) Conclusion : restaurer les terres (Grande Muraille Verte, agroforesterie) est donc indispensable pour garantir la paix sociale et la sécurité alimentaire."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 5,
+        "type": "Sujet_Examen",
+        "titre": "Sujet type BFEM — Dissertation géographique",
+        "enonce": "Sujet : La surexploitation des ressources naturelles menace gravement l'avenir écologique et économique du Sénégal et de la planète. Après avoir analysé deux formes majeures de surexploitation des ressources au Sénégal (avec leurs causes et conséquences), tu proposeras des solutions durables pour y remédier.",
+        "corrige_etapes": [
+          "Introduction : Contextualiser la pression croissante sur les ressources naturelles (croissance démographique, besoins économiques). Problématique : comment se manifeste la surexploitation des ressources au Sénégal et quelles stratégies permettent d'assurer leur gestion durable ? Annonce du plan en deux parties.",
+          "Partie I — Deux formes majeures de surexploitation au Sénégal : 1) La déforestation et la dégradation des sols (coupe pour le bois de chauffe et charbon, trafic de bois en Casamance, raccourcissement de la jachère dans le Bassin arachidier -> érosion, désertification, baisse des rendements agricoles) ; 2) La surpêche et la dégradation du littoral (chalutiers industriels, pêche INN, filets interdits, usines de farine de poisson, pillage de sable marin -> raréfaction du thiof et de la sardinelle, érosion côtière à Saint-Louis et Rufisque, crise sociale des pêcheurs).",
+          "Partie II — Des solutions durables pour restaurer et protéger les ressources : 1) Pour les terres et forêts : Grande Muraille Verte, reboisement, foyers améliorés, gaz butane, agroforesterie (kadd) ; 2) Pour les océans et côtes : repos biologique, Aires Marines Protégées (Joal-Fadiouth, Bamboung, Kayar), lutte contre la pêche INN, digues de protection et arrêt du prélèvement de sable ; 3) Sensibilisation citoyenne et application rigoureuse des lois environnementales.",
+          "Conclusion : Bilan (la surexploitation compromet à la fois la nature et l'économie). Ouverture : ces atteintes locales aux ressources s'ajoutent aujourd'hui à un défi planétaire majeur, le dérèglement climatique."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Sujet type BFEM — Commentaire de tableau statistique",
+        "enonce": "Document : Évolution estimée de la superficie forestière et du recul moyen du littoral dans quelques zones sensibles du Sénégal.\n- Superficie forestière du Sénégal : 1990 = 9,3 millions ha | 2005 = 8,6 millions ha | 2020 = 8,0 millions ha.\n- Recul moyen du trait de côte (érosion côtière) : Saint-Louis (Langue de Barbarie) = 1,5 à 2 m/an | Rufisque-Bargny = 1 à 1,5 m/an | Saly-Portudal = 1 à 2 m/an.\nQuestions : 1) Calcule la perte de superficie forestière du Sénégal entre 1990 et 2020 (en millions d'hectares et en pourcentage arrondi). 2) Cite trois causes principales de ce recul forestier. 3) Explique pourquoi le recul du trait de côte dans les trois zones citées constitue un problème majeur pour le Sénégal et propose deux solutions.",
+        "corrige_etapes": [
+          "1) Calculs : Perte absolue = 9,3 - 8,0 = 1,3 million d'hectares perdus en 30 ans. Pourcentage de baisse = (1,3 / 9,3) x 100 = environ 14 % de la superficie forestière disparue entre 1990 et 2020.",
+          "2) Trois causes du recul forestier : la coupe de bois pour le bois de chauffe et le charbon de bois, l'extension des surfaces agricoles (défrichements), les feux de brousse et l'exploitation illicite de bois en Casamance.",
+          "3) Enjeux de l'érosion côtière et solutions : Saint-Louis, Rufisque-Bargny et Saly concentrent des quartiers densément peuplés, des activités de pêche, des usines et des infrastructures touristiques. Un recul de 1 à 2 m par an détruit les habitations, les routes, les hôtels et menace l'économie littorale. Solutions : interdire le prélèvement de sable marin, construire des ouvrages de protection (digues, brise-lames), restaurer les dunes et les mangroves, et reloger les populations des zones à haut risque."
         ],
         "necessite_schema": false
       }
     ],
     "quiz": [
       {
-        "question": "Quel phénomène climatique et anthropique accentue la désertification dans le nord du Sénégal ?",
+        "question": "Quelle est l’une des principales causes de déforestation au Sénégal ?",
         "options": [
-          "L'augmentation des précipitations tropicales",
-          "La déforestation et le surpâturage",
-          "La prolifération des mangroves",
-          "L'intensification de la pêche en eau douce"
+          "L’exploitation du charbon de terre souterrain",
+          "La coupe de bois de chauffe, la production de charbon de bois et les feux de brousse",
+          "La fonte des glaciers de montagne",
+          "La construction de lignes ferroviaires en mer"
         ],
         "correctIndex": 1,
-        "explanation": "La déforestation pour le bois de chauffe et le surpâturage détruisent le couvert végétal, accélérant la désertification."
+        "explanation": "Les besoins domestiques en bois-énergie, les défrichements agricoles, les coupes illicites et les feux de brousse expliquent l'essentiel du recul forestier."
       },
       {
-        "question": "Qu'appelle-t-on le 'repos biologique' dans le secteur de la pêche ?",
+        "question": "Pourquoi la suppression de la jachère appauvrit-elle les sols agricoles ?",
         "options": [
-          "Une période de vacances pour les pêcheurs",
-          "Une interdiction temporaire de pêche pour laisser les espèces se reproduire",
-          "La fermeture définitive des ports de pêche",
-          "Une subvention accordée aux chalutiers industriels"
+          "Parce que le sol ne dispose plus de temps de repos pour reconstituer sa matière organique",
+          "Parce qu’elle augmente les précipitations",
+          "Parce qu’elle transforme le sol en forêt dense",
+          "Parce qu’elle empêche le vent de souffler"
         ],
-        "correctIndex": 1,
-        "explanation": "Le repos biologique est une mesure de gestion qui suspend temporairement les activités de capture afin de reconstituer les stocks halieutiques."
+        "correctIndex": 0,
+        "explanation": "La jachère permettait au sol de se régénérer naturellement ; la culture continue sans repos épuise les éléments nutritifs."
       },
       {
-        "question": "Quel est l'objectif principal du projet de la Grande Muraille Verte au Sénégal ?",
+        "question": "Que désigne le sigle « pêche INN » ?",
         "options": [
-          "Construire une barrière militaire frontalière",
-          "Lutter contre la désertification et restaurer les terres dégradées",
-          "Produire du pétrole offshore",
-          "Favoriser l'urbanisation des zones rurales"
+          "Pêche Internationale Naturelle et Normale",
+          "Pêche Illicite, Non déclarée et Non réglementée",
+          "Pêche Industrielle du Nord-Niger",
+          "Pêche Intérieure des Nappes Naturelles"
         ],
         "correctIndex": 1,
-        "explanation": "La Grande Muraille Verte vise à stopper l'avancée du désert par le reboisement et la gestion durable des terres."
+        "explanation": "La pêche INN regroupe toutes les pratiques de pêche illégales qui pillent les stocks halieutiques sans contrôle."
       },
       {
-        "question": "Quelle est la principale menace qui pèse sur les mangroves en Casamance ?",
+        "question": "Quel quartier historique de Saint-Louis est particulièrement frappé par l’érosion côtière ?",
         "options": [
-          "La surfequipement en stations balnéaires",
-          "La coupe pour le bois et le défrichement",
-          "L'invasion de plantes aquatiques d'eau douce",
-          "L'absence totale de marées"
+          "Almadies",
+          "Guet Ndar (Langue de Barbarie)",
+          "Médina (Dakar)",
+          "Keur Massar"
         ],
         "correctIndex": 1,
-        "explanation": "La mangrove est menacée par la coupe abusive pour le bois de service et la transformation des terres pour l'agriculture."
+        "explanation": "Guet Ndar, situé sur le cordon sableux de la Langue de Barbarie, subit directement les assauts de l'océan Atlantique."
       },
       {
-        "question": "Quel terme désigne la baisse de la fertilité et la dégradation des terres dans les zones arides ?",
+        "question": "Quelle activité humaine sur les plages aggrave directement l’érosion côtière à Rufisque et Bargny ?",
         "options": [
-          "La salinisation",
-          "La désertification",
-          "L'eutrophisation",
-          "L'alluvionnement"
+          "La plantation de filaos",
+          "Le prélèvement illégal de sable marin pour la construction",
+          "Le repos biologique",
+          "L’énergie solaire"
         ],
         "correctIndex": 1,
-        "explanation": "La désertification est le processus de dégradation des terres dans les zones arides, semi-arides et subhumides sèches."
+        "explanation": "Retirer le sable des plages détruit le bouclier naturel qui amortit l'énergie des vagues."
+      },
+      {
+        "question": "Qu’est-ce qu’un « tanne » dans le Sine-Saloum ou en Casamance ?",
+        "options": [
+          "Une forêt tropicale très humide",
+          "Une terre basse devenue stérile à cause de l’accumulation de sel",
+          "Un barrage hydroélectrique",
+          "Une espèce de poisson marin"
+        ],
+        "correctIndex": 1,
+        "explanation": "La salinisation des terres basses forme des tannes impropres à la culture du riz et des céréales."
+      },
+      {
+        "question": "Quel lac constitue une réserve stratégique d’eau douce alimentant une grande partie de Dakar ?",
+        "options": [
+          "Le lac Rose",
+          "Le lac de Guiers",
+          "Le lac Victoria",
+          "Le lac Tchad"
+        ],
+        "correctIndex": 1,
+        "explanation": "Le lac de Guiers, relié au fleuve Sénégal, fournit une part essentielle de l'eau potable de l'agglomération dakaroise."
+      },
+      {
+        "question": "Quel est l’objectif principal de la Grande Muraille Verte au Sahel ?",
+        "options": [
+          "Construire un mur de béton entre les pays",
+          "Restaurer les terres dégradées et freiner la désertification par le reboisement",
+          "Développer la pêche industrielle en haute mer",
+          "Extraire du pétrole dans le Sahara"
+        ],
+        "correctIndex": 1,
+        "explanation": "La Grande Muraille Verte associe reboisement, gestion de l'eau et activités rurales durables pour reverdir le Sahel."
+      },
+      {
+        "question": "En quoi consiste le repos biologique dans le secteur de la pêche ?",
+        "options": [
+          "À pêcher uniquement la nuit",
+          "À suspendre temporairement la pêche dans une zone pour permettre aux poissons de se reproduire",
+          "À remplacer les pirogues par de grands chalutiers",
+          "À transformer tout le poisson en farine"
+        ],
+        "correctIndex": 1,
+        "explanation": "Le repos biologique laisse aux espèces halieutiques le temps de pondre et de renouveler les stocks."
+      },
+      {
+        "question": "Lequel de ces sites est une Aire Marine Protégée (AMP) connue au Sénégal ?",
+        "options": [
+          "Joal-Fadiouth",
+          "Taïba",
+          "Sabodala",
+          "Touba"
+        ],
+        "correctIndex": 0,
+        "explanation": "L'AMP de Joal-Fadiouth (comme celles de Bamboung, Kayar ou Saint-Louis) protège la biodiversité marine et la pêche artisanale."
+      },
+      {
+        "question": "Pourquoi les usines de farine de poisson sont-elles critiquées par de nombreux pêcheurs artisanaux au Sénégal ?",
+        "options": [
+          "Parce qu’elles consomment d’énormes quantités de sardinelles au détriment de l’alimentation locale",
+          "Parce qu’elles plantent trop de mangroves",
+          "Parce qu’elles réduisent le prix du gaz butane",
+          "Parce qu’elles empêchent l’érosion côtière"
+        ],
+        "correctIndex": 0,
+        "explanation": "Elles accentuent la pression sur les petits pélagiques (sardinelles), raréfiant un poisson essentiel à l'alimentation quotidienne."
+      },
+      {
+        "question": "Quelle pratique agricole traditionnelle consiste à associer des arbres utiles (comme le kadd) aux cultures dans le même champ ?",
+        "options": [
+          "La monoculture",
+          "L’agroforesterie",
+          "Le surpâturage",
+          "L’urbanisation"
+        ],
+        "correctIndex": 1,
+        "explanation": "L'agroforesterie protège les sols de l'érosion, améliore leur fertilité naturelle et limite la désertification."
       }
     ],
     "fiche_memo": [
-      "La surexploitation dépasse la capacité de régénération naturelle des ressources.",
-      "Sols menacés au Sénégal : érosion, perte de fertilité, réduction de la jachère.",
-      "Forêts fragilisées : coupe du bois de chauffe et production de charbon.",
-      "Ressources en eau : tensions sur les nappes phréatiques et salinisation des terres.",
-      "Littoral et mer : surpêche menaçant les stocks halieutiques (thiof, sardinelles) et destruction de la mangrove.",
-      "Solutions terrestres : Grande Muraille Verte, énergies propres (solaire).",
-      "Solutions marines : Aires Marines Protégées (AMP), repos biologique et quotas."
+      "La surexploitation survient quand le prélèvement d’une ressource dépasse sa capacité naturelle de régénération.",
+      "Déforestation mondiale (Amazonie, Congo, Asie) et sénégalaise (bois de chauffe, charbon, feux de brousse, coupes illicites en Casamance).",
+      "Dégradation des sols : suppression de la jachère, monoculture arachidière, surpâturage, érosion et salinisation (tannes).",
+      "Surpêche sur les côtes sénégalaises (Mbour, Kayar, Joal, Saint-Louis) : chalutiers, pêche INN, filets interdits, usines de farine de poisson -> raréfaction du thiof et de la sardinelle.",
+      "Érosion côtière critique à Saint-Louis (Guet Ndar), Rufisque, Bargny et Saly : 1 à 2 m de recul/an aggravés par le pillage de sable marin.",
+      "Désertification au Sahel : conjonction de sécheresses et de pressions humaines entraînant baisse des rendements, stress hydrique et exode rural.",
+      "Solutions terrestres : Grande Muraille Verte, reboisement, foyers améliorés, gaz butane, agroforesterie (kadd) et gestion économe de l’eau.",
+      "Solutions marines et côtières : repos biologique, Aires Marines Protégées (Joal-Fadiouth, Bamboung, Kayar), lutte contre la pêche INN, digues et arrêt du prélèvement de sable."
     ],
     "lexique": [
       {
         "terme": "Surexploitation",
-        "definition": "Utilisation excessive d'une ressource naturelle au-delà de sa capacité de renouvellement."
+        "definition": "Prélèvement excessif d'une ressource naturelle à un rythme supérieur à sa capacité naturelle de renouvellement."
+      },
+      {
+        "terme": "Déforestation",
+        "definition": "Disparition durable du couvert forestier due aux activités humaines (coupe de bois, défrichements, feux)."
       },
       {
         "terme": "Jachère",
-        "definition": "Période pendant laquelle on laisse une terre au repos sans culture pour qu'elle recupère sa fertilité."
+        "definition": "Mise au repos temporaire d'une terre cultivée pour lui permettre de reconstituer naturellement sa fertilité."
       },
       {
-        "terme": "Mangrove",
-        "definition": "Écosystème forestier des zones littorales tropicales et marécageuses dominé par des palétuviers."
+        "terme": "Surpêche",
+        "definition": "Capture excessive de poissons et d'espèces marines empêchant le renouvellement naturel des stocks halieutiques."
       },
       {
-        "terme": "Repos biologique",
-        "definition": "Suspension temporaire de la pêche pour permettre aux espèces marines de se reproduire."
+        "terme": "Pêche INN",
+        "definition": "Pêche Illicite, Non déclarée et Non réglementée, pratiquée en violation des lois et quotas."
+      },
+      {
+        "terme": "Érosion côtière",
+        "definition": "Recul progressif du trait de côte sous l'action des vagues, des courants marins et des activités humaines (pillage de sable)."
       },
       {
         "terme": "Désertification",
-        "definition": "Dégradation des terres dans les régions arides sous l'effet combiné du climat et des activités humaines."
+        "definition": "Dégradation durable des terres dans les zones arides et semi-arides (Sahel) sous l'effet combiné du climat et de l'homme."
       },
       {
-        "terme": "Upwelling",
-        "definition": "Remontée d'eaux profondes riches en nutriments, favorisant l'abondance du plancton et du poisson."
+        "terme": "Repos biologique",
+        "definition": "Arrêt temporaire et réglementé de la pêche dans une zone donnée pour laisser les poissons se reproduire."
+      },
+      {
+        "terme": "Aire Marine Protégée (AMP)",
+        "definition": "Espace maritime délimité et géré pour protéger les écosystèmes marins, les nurseries de poissons et la pêche durable."
+      },
+      {
+        "terme": "Agroforesterie",
+        "definition": "Système agricole associant sur la même parcelle des arbres (comme le kadd) et des cultures pour protéger et fertiliser les sols."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Forêts & sols",
+        "front": "Quelles sont les causes majeures de la déforestation au Sénégal ?",
+        "back": "Coupe pour le bois de chauffe et le charbon de bois, défrichements agricoles, feux de brousse et trafic illicite de bois (Casamance)."
+      },
+      {
+        "tag": "Océans",
+        "front": "Qu’est-ce qui provoque la surpêche sur les côtes sénégalaises ?",
+        "back": "Chalutiers industriels, pêche INN, filets à petites mailles capturant les juvéniles, surnombre de pirogues et usines de farine de poisson."
+      },
+      {
+        "tag": "Littoral",
+        "front": "Citez quatre localités sénégalaises fortement touchées par l’érosion côtière.",
+        "back": "Saint-Louis (Langue de Barbarie / Guet Ndar), Rufisque, Bargny et Saly-Portudal."
+      },
+      {
+        "tag": "Sahel",
+        "front": "Qu’est-ce que la désertification ?",
+        "back": "La dégradation durable des terres en zones arides et semi-arides due aux sécheresses et aux pressions humaines (surpâturage, déboisement)."
+      },
+      {
+        "tag": "Solutions terre",
+        "front": "Qu’est-ce que la Grande Muraille Verte ?",
+        "back": "Un vaste programme africain de reboisement, de restauration des sols et de gestion de l'eau traversant le Sahel de Dakar à Djibouti."
+      },
+      {
+        "tag": "Solutions mer",
+        "front": "Quels sont les deux outils clés pour restaurer les stocks de poissons au Sénégal ?",
+        "back": "Le repos biologique (arrêt temporaire en période de reproduction) et les Aires Marines Protégées (ex. Joal-Fadiouth, Bamboung, Kayar)."
       }
     ],
     "metadata_future": {
       "wolof_pret": false
-    },
-    "partie": "Programme officiel",
-    "resume_court": "Ce chapitre analyse les causes et les conséquences de la surexploitation des sols, des forêts, de l'eau et des ressources marines au Sénégal, tout en exposant les solutions de gestion durable mises en œuvre."
+    }
   },
   {
     "id": "3eme-geo-04-consequences-climatiques",
     "niveau": "3eme",
-    "serie": "Tronc Commun",
+    "serie": "Collège — BFEM",
     "matiere": "geographie",
     "numero_chapitre": 4,
     "titre_chapitre": "Les conséquences climatiques de l’exploitation économique de la planète",
     "duree_heures": 4.5,
+    "partie": "Partie 2 : L’exploitation économique de la planète et ses conséquences",
+    "resume_court": "L'exploitation économique fondée sur les énergies fossiles et la déforestation accentue l'effet de serre naturel et provoque un réchauffement climatique mondial sans précédent, distinct de la dégradation de la couche d'ozone. Bien que peu émetteur, le Sénégal subit sévèrement ses impacts (inondations, vagues de chaleur, montée des eaux). La réponse passe par les COP, l'Accord de Paris et la transition énergétique.",
     "objectifs_pedagogiques": [
-      "Distinguer l'effet de serre naturel de l'effet de serre additionnel cause par les activites humaines.",
-      "Identifier les impacts du changement climatique a l'echelle mondiale et au Senegal.",
-      "Analyser la vulnerabilite inegale des populations face aux dereglement climatiques.",
-      "Connaitre les enjeux de l'attenuation, de l'adaptation et de la gouvernance environnementale mondiale."
+      "Distinguer clairement l'effet de serre naturel (indispensable à la vie) de l'effet de serre additionnel causé par les activités humaines.",
+      "Différencier le réchauffement climatique de la dégradation de la couche d'ozone (causes, effets et Protocole de Montréal).",
+      "Identifier les manifestations concrètes du changement climatique à l’échelle mondiale et au Sénégal (inondations, sécheresses, avancée de la mer).",
+      "Présenter les grands rendez-vous de la gouvernance climatique mondiale (GIEC, COP, Accord de Paris de 2015) et les enjeux de justice climatique.",
+      "Analyser les stratégies d'atténuation et d'adaptation au changement climatique, notamment la transition énergétique au Sénégal."
     ],
     "prerequis": [
-      "Notions de base sur les climats et les zones bioclimatiques mondiales.",
-      "Connaissance generale des sources d'energie fossile et des activites industrielles.",
-      "Etude anterieure des milieux naturels au Senegal et en Afrique."
+      "Connaître la composition de l'atmosphère et le rôle de la couche d'ozone et de l'effet de serre naturel.",
+      "Connaître les principales sources d’énergie fossiles (charbon, pétrole, gaz) et leurs usages économiques.",
+      "Maîtriser les notions de cycle du carbone et de puits de carbone."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Quel gaz à effet de serre est principalement émis par la combustion du charbon, du pétrole et du gaz naturel ?",
+        "options": [
+          "Le dioxygène (O2)",
+          "Le dioxyde de carbone (CO2)",
+          "L’azote (N2)",
+          "L’hélium"
+        ],
+        "correctIndex": 1,
+        "explanation": "La combustion des énergies fossiles libère massivement du dioxyde de carbone (CO2), premier responsable du réchauffement climatique."
+      },
+      {
+        "question": "La dégradation de la couche d’ozone et le réchauffement climatique sont-ils le même phénomène ?",
+        "options": [
+          "Oui, ce sont deux noms pour exactement le même phénomène",
+          "Non : la couche d’ozone a été dégradée par les CFC dans la stratosphère, tandis que le réchauffement vient des gaz à effet de serre (CO2, CH4)",
+          "Oui, ils sont tous deux causés uniquement par les volcans",
+          "Non, la couche d’ozone n’existe pas autour de la Terre"
+        ],
+        "correctIndex": 1,
+        "explanation": "Ce sont deux problèmes atmosphériques distincts qu'il ne faut jamais confondre au BFEM."
+      },
+      {
+        "question": "Quel accord international majeur sur le climat a été adopté lors de la COP 21 en 2015 ?",
+        "options": [
+          "Le Protocole de Montréal",
+          "L’Accord de Paris",
+          "Le Traité de Versailles",
+          "Le Rapport Brundtland"
+        ],
+        "correctIndex": 1,
+        "explanation": "L'Accord de Paris (2015) vise à limiter le réchauffement planétaire bien en dessous de +2 °C, et si possible à +1,5 °C."
+      }
     ],
     "sections": [
       {
-        "titre": "1. Des activites economiques au rechauffement climatique",
+        "titre": "1. De l’effet de serre naturel à l’effet de serre additionnel",
         "explication_complete": [
-          "L'essor economique mondial depuis la revolution industrielle repose massivement sur l'utilisation des energies fossiles telles que le charbon, le petrole et le gaz naturel. Ces combustibles, brules pour produire de l'electricite, alimenter les transports ou faire tourner les industries, liberent d'immenses quantites de dioxyde de carbone (CO2) dans l'atmosphere.",
-          "A cela s'ajoutent l'agriculture intensive et l'elevage qui emettent du methane (CH4), ainsi que la deforestation massive qui reduit considerablement la surface des forets tropicales capables d'absorber le carbone. Ce desequilibre perturbe le cycle naturel du carbone et renforce l'effet de serre, entrainant une hausse anormale de la temperature moyenne de la planete.",
-          "A l'echelle du Senegal, bien que la contribution historique aux emissions globales soit minime, le pays subit de plein fouet les consequences de ce rechauffement generalise. L'intensification des activites economiques locales, conjuguee aux pressions demographiques et climatiques, accentue la degradation des milieux naturels."
+          "L'effet de serre est à l'origine un phénomène naturel bénéfique et indispensable à la vie. Lorsque le rayonnement solaire atteint la Terre, une partie est absorbée par la surface qui se réchauffe et réémet de la chaleur sous forme de rayons infrarouges. Certains gaz présents naturellement dans l'atmosphère — appelés gaz à effet de serre (GES), comme la vapeur d'eau, le dioxyde de carbone (CO2) et le méthane (CH4) — retiennent une partie de cette chaleur, à la manière des vitres d'une serre agricole. Sans cet effet de serre naturel, la température moyenne de la Terre serait de -18 °C au lieu de +15 °C.",
+          "Cependant, depuis la révolution industrielle au XIXe siècle, les activités économiques humaines ont bouleversé cet équilibre en injectant des quantités massives de gaz à effet de serre supplémentaires dans l'atmosphère : on parle d'effet de serre additionnel (ou anthropique). La première cause, responsable de plus des trois quarts des émissions mondiales, est la combustion des énergies fossiles (charbon, pétrole, gaz naturel) dans les centrales électriques, les usines, les transports routiers, aériens et maritimes, ainsi que le chauffage.",
+          "À cette combustion s'ajoutent deux autres facteurs majeurs. D'une part, l'agriculture intensive et l'élevage mondial libèrent d'importantes quantités de méthane (CH4) et de protoxyde d'azote (N2O), des gaz au pouvoir réchauffant très élevé. D'autre part, la déforestation massive détruit les forêts qui absorbaient le carbone (puits de carbone) et libère le carbone stocké dans les arbres brûlés ou coupés.",
+          "L'accumulation de ces GES épaissit le « couvercle thermique » autour de la planète. Selon les experts du GIEC (Groupe d'experts intergouvernemental sur l'évolution du climat), la température moyenne mondiale a déjà augmenté de plus de +1,1 °C par rapport à l'époque préindustrielle, à un rythme sans précédent dans l'histoire humaine. Les grands pays industrialisés et émergents (Chine, États-Unis, Union européenne, Inde) concentrent l'essentiel des émissions, tandis que l'Afrique entière ne représente qu'environ 3 à 4 % des émissions mondiales de CO2."
         ],
         "encadres": [
           {
             "type": "REGLE",
-            "titre": "Effet de serre naturel versus additionnel",
-            "contenu": "L'effet de serre naturel est indispensable a la vie sur Terre car il maintient une temperature moyenne de 15 C. L'effet de serre additionnel, ou anthropique, resulte de l'accumulation excessive de gaz a effet de serre dus aux activites humaines, piegeant une quantite anormale de chaleur."
-          },
-          {
-            "type": "ATTENTION",
-            "titre": "Confusion frequente sur les gaz",
-            "contenu": "Il ne faut pas confondre la couche d'ozone (situee dans la stratosphere et dont le trou est lie aux CFC) avec l'effet de serre (lie au CO2 et au CH4 dans la troposphere). Leurs causes et leurs impacts sont differents."
-          }
-        ],
-        "formules": [
-          "Emission nette de carbone = Emissions anthropiques - Absorption naturelle (puits de carbone)"
-        ]
-      },
-      {
-        "titre": "2. Une vulnerabilite inegale face aux dereglement climatiques",
-        "explication_complete": [
-          "Tous les pays ne sont pas egaux devant les consequences du changement climatique. Les pays industrialises, principaux emetteurs historiques de gaz a effet de serre, disposent de ressources financieres et technologiques importantes pour se proteger et s'adapter.",
-          "A l'inverse, les pays en developpement, notamment en Afrique sub-saharienne comme le Senegal, sont les plus vulnerables malgre leur faible responsabilite dans les emissions mondiales. Cette vulnerabilite s'explique par la forte dependance economique aux secteurs primaires sensibles au climat, tels que l'agriculture pluviale, la peche et l'elevage.",
-          "Au Senegal, les manifestations de ces dereglement sont multiples : avancee de la mer et erosion cotiere menacant les infrastructures a Saint-Louis et Dakar, secheresses recurrentes au Sahel entrainant la degradation des terres, et inondations urbaines chroniques liees a la mauvaise maitrise de l'urbanisation et a l'irregularite des precipitations."
-        ],
-        "encadres": [
-          {
-            "type": "EXEMPLE_RESOLU",
-            "titre": "Cas d'etude : L'erosion cotiere a Saint-Louis du Senegal",
-            "contenu": "La langue de Barbarie subit une montee des eaux et des houles de tempete destructrices. Les activites economiques traditionnelles comme la peche artisanale sont perturbees et des centaines de familles doivent etre deplacees vers des sites de reinstallation comme Agnam."
+            "titre": "Effet de serre naturel vs effet de serre additionnel",
+            "contenu": "Effet de serre naturel = bénéfique, maintient +15 °C sur Terre. Effet de serre additionnel = causé par l'excès de GES humains (CO2, CH4, N2O), provoque le réchauffement climatique global."
           },
           {
             "type": "METHODE",
-            "titre": "Analyser une carte de vulnerabilite climatique",
-            "contenu": "1. Identifier l'indicateur mesure (ex: exposition aux risques d'inondation).\n2. Croiser les donnees physiques avec les donnees socio-economiques (densite de population, pauvrete).\n3. Conclure sur les zones prioritaires d'intervention."
+            "titre": "Expliquer les causes du réchauffement climatique au BFEM",
+            "contenu": "Structurez toujours votre réponse autour de trois secteurs clés : 1) Énergie, industrie et transports (combustion du charbon, pétrole, gaz -> CO2) ; 2) Déforestation (perte de puits de carbone) ; 3) Agriculture intensive et élevage (méthane CH4 et protoxyde d'azote)."
           }
         ],
         "formules": []
       },
       {
-        "titre": "3. Attenuation, adaptation et gouvernance mondiale",
+        "titre": "2. La dégradation de la couche d’ozone : un problème distinct",
         "explication_complete": [
-          "Face a l'urgence climatique, la communaute internationale tente d'organiser une riposte a travers la diplomatie environnementale. Les Conferences des Parties (COP), sous l'egide de l'ONU, constituent le cadre principal de negotiation. L'Accord de Paris (2015) marque un tournant en fixant l'objectif de contenir le rechauffement bien en dessous de 2 C par rapport aux niveaux preindustriels.",
-          "Les strategies mondiales et nationales reposent sur deux piliers complementaires : l'attenuation (reduire les emissions de gaz a effet de serre en developpant les energies renouvelables et l'efficacite energetique) et l'adaptation (ajuster les systemes naturels et humains pour attenuer les dommages, comme la construction de digues ou l'adoption de semences resistantes a la secheresse).",
-          "Au Senegal, des initiatives majeures sont menees, telles que le projet de la Grande Muraille Verte pour lutter contre la desertification, le developpement de centrales solaires (a Bokhol ou Merina Dakhar) et la mise en place de politiques de gestion integree des zones cotieres."
+          "Dans le langage courant, on confond souvent le réchauffement climatique et le « trou » dans la couche d'ozone. En géographie, il est indispensable de bien distinguer ces deux phénomènes atmosphériques. La couche d'ozone se situe en altitude, dans la stratosphère (entre 20 et 35 km au-dessus du sol). Elle est constituée d'ozone (O3), un gaz qui joue un rôle de bouclier vital en filtrant la majeure partie des rayons ultraviolets (UV) dangereux émis par le Soleil.",
+          "À partir des années 1970 et 1980, les scientifiques ont observé un amincissement spectaculaire de cette couche protectrice, particulièrement au-dessus de l'Antarctique : c'est ce que l'on a appelé le « trou dans la couche d'ozone ». La cause n'était pas le CO2, mais des gaz industriels fabriqués par l'homme appelés chlorofluorocarbures (CFC) et halons, alors largement utilisés dans les réfrigérateurs, les climatiseurs, les mousses isolantes et les bombes aérosols.",
+          "L'affaiblissement de la couche d'ozone laisse passer davantage de rayons ultraviolets nocifs jusqu'au sol, ce qui augmente les risques de cancers de la peau, de maladies oculaires (cataractes) et d'affaiblissement du système immunitaire chez l'être humain, tout en perturbant la croissance des plantes et du phytoplancton marin.",
+          "Face à ce danger prouvé scientifiquement, la communauté internationale a réagi rapidement en signant en 1987 le Protocole de Montréal, ratifié par presque tous les pays du monde. Cet accord a interdit progressivement la production et l'utilisation des CFC. Grâce à cette coopération internationale exemplaire, la couche d'ozone est aujourd'hui en voie de reconstitution progressive et devrait retrouver son niveau d'avant 1980 au cours de la seconde moitié du XXIe siècle."
+        ],
+        "encadres": [
+          {
+            "type": "ATTENTION",
+            "titre": "Ne jamais confondre couche d’ozone et effet de serre",
+            "contenu": "Trou d'ozone = stratosphère, causé par les CFC, laisse passer les rayons UV, combattu avec succès par le Protocole de Montréal (1987). Réchauffement climatique = effet de serre additionnel causé par le CO2 et le CH4, combattu par l'Accord de Paris (2015)."
+          },
+          {
+            "type": "EXEMPLE_RESOLU",
+            "titre": "Pourquoi cite-t-on le Protocole de Montréal en exemple ?",
+            "contenu": "Le Protocole de Montréal (1987) prouve que lorsque les États respectent des règles internationales contraignantes et remplacent des produits polluants (les CFC), un problème environnemental mondial peut être efficacement résolu."
+          }
+        ],
+        "formules": []
+      },
+      {
+        "titre": "3. Les manifestations mondiales et sénégalaises du réchauffement climatique",
+        "explication_complete": [
+          "Le réchauffement climatique modifie profondément l'équilibre de la planète. À l'échelle mondiale, il entraîne la fonte accélérée des glaciers de montagne (Alpes, Himalaya, Andes) et des calottes polaires (Groenland, Antarctique). Cette fonte, ajoutée à la dilatation thermique de l'eau qui se réchauffe, provoque l'élévation du niveau moyen des océans, menaçant les îles basses (Maldives, Tuvalu) et les grands deltas peuplés (Bangladesh, Nil). Parallèlement, les événements climatiques extrêmes se multiplient et s'intensifient : canicules meurtrières, sécheresses prolongées, mégafeux de forêts, cyclones tropicaux plus violents et pluies torrentielles.",
+          "Bien que sa responsabilité historique dans les émissions de GES soit très faible, le Sénégal fait partie des pays les plus vulnérables au dérèglement climatique. Le premier impact visible est la grande irrégularité de l'hivernage : les pluies arrivent parfois en retard ou s'interrompent brutalement (pauses pluviométriques nuisibles aux récoltes de mil et d'arachide), puis tombent sous forme d'averses diluviennes concentrées en quelques heures.",
+          "Ces pluies extrêmes, combinées à une urbanisation rapide dans des zones basses, provoquent des inondations urbaines récurrentes et coûteuses dans la banlieue de Dakar (Pikine, Guédiawaye, Keur Massar, Yeumbeul), ainsi qu'à Touba, Kaolack et Saint-Louis. Dans le même temps, les régions continentales du Nord et de l'Est (Matam, Podor, Linguère, Tambacounda, Bakel) enregistrent des vagues de chaleur de plus en plus intenses dépassant fréquemment 45 °C, éprouvant la santé des populations et le bétail.",
+          "Sur le littoral sénégalais, l'élévation du niveau de la mer amplifie l'érosion côtière (Saint-Louis, Rufisque, Bargny) et accélère l'intrusion d'eau salée dans les nappes phréatiques et les rizières de Casamance et du Sine-Saloum. En mer, le réchauffement des eaux pousse certaines espèces de poissons à migrer vers des latitudes plus fraîches, fragilisant davantage la sécurité alimentaire et l'économie nationale."
+        ],
+        "encadres": [
+          {
+            "type": "EXEMPLE_RESOLU",
+            "titre": "Les quatre grands impacts du réchauffement climatique au Sénégal",
+            "contenu": "1) Inondations urbaines liées aux pluies extrêmes (Keur Massar, Pikine, Touba, Kaolack) ; 2) Vagues de chaleur et sécheresses au Nord/Est (Matam, Podor, Ferlo) ; 3) Montée des eaux et érosion côtière (Saint-Louis, Rufisque) ; 4) Salinisation des rizières en Casamance et perturbation de la pêche."
+          },
+          {
+            "type": "REGLE",
+            "titre": "Le paradoxe de la justice climatique",
+            "contenu": "Les pays en développement, notamment en Afrique (environ 3 à 4 % des émissions mondiales de CO2), subissent de manière disproportionnée les conséquences d'un réchauffement causé principalement par les pays industrialisés et émergents."
+          }
+        ],
+        "formules": []
+      },
+      {
+        "titre": "4. Gouvernance climatique mondiale : COP, Accord de Paris et transition énergétique",
+        "explication_complete": [
+          "Face à un défi qui ne connaît aucune frontière, la communauté internationale a mis en place une gouvernance climatique sous l'égide de l'ONU. En 1988, le GIEC a été créé pour évaluer scientifiquement le changement climatique. Au Sommet de la Terre de Rio en 1992, les États ont adopté la Convention-cadre sur les changements climatiques, donnant naissance aux conférences annuelles appelées COP (Conférences des Parties). En 1997, le Protocole de Kyoto a imposé pour la première fois des objectifs de réduction d'émissions aux pays industrialisés, mais sa portée est restée limitée.",
+          "Une étape historique a été franchie en décembre 2015 lors de la COP 21 avec l'adoption de l'Accord de Paris, signé par presque tous les États du monde. Son objectif central est de maintenir l'augmentation de la température moyenne mondiale « bien en dessous de +2 °C » par rapport à l'ère préindustrielle, et de poursuivre les efforts pour la limiter à +1,5 °C. Chaque pays s'engage à travers des Contributions Déterminées au niveau National (CDN) régulièrement révisées à la hausse. Lors des COP récentes (COP 27 en Égypte, COP 28 à Dubaï), la question de la justice climatique a abouti à la création d'un Fonds pour les pertes et préjudices destiné à aider financièrement les pays vulnérables du Sud.",
+          "L'action climatique repose sur deux stratégies complémentaires : l'atténuation (réduire les émissions de GES à la source) et l'adaptation (se préparer aux effets déjà inévitables du réchauffement). L'atténuation passe avant tout par la transition énergétique : remplacer progressivement le charbon et le pétrole par des énergies renouvelables propres (solaire, éolien, hydroélectricité), développer les transports collectifs propres, améliorer l'efficacité énergétique et protéger les forêts.",
+          "Le Sénégal s'est engagé dans cette double voie. En matière d'atténuation, le pays a développé d'importantes infrastructures d'énergies renouvelables — centrales solaires de Bokhol, Santhiou Mékhé, Malicounda, Kahone et Diass, parc éolien de Taïba Ndiaye — qui fournissent déjà près d'un tiers de la capacité électrique nationale, ainsi que des transports propres à Dakar (Train Express Régional TER et Bus Rapid Transit BRT 100 % électrique). En matière d'adaptation, le Sénégal investit dans les ouvrages de drainage contre les inondations, les digues côtières, les variétés agricoles résistantes à la sécheresse et le reboisement."
         ],
         "encadres": [
           {
             "type": "REGLE",
-            "titre": "Attenuation versus Adaptation",
-            "contenu": "L'attenuation consiste a agir sur les causes du changement climatique (reduire les emissions). L'adaptation consiste a agir sur les consequences en renforcant la resilience des populations face aux impacts inevitables."
+            "titre": "Atténuation vs Adaptation : deux notions clés du BFEM",
+            "contenu": "Atténuation = agir sur les causes en réduisant les émissions de GES (solaire, éolien, transports propres, reboisement). Adaptation = agir sur les conséquences pour protéger les populations (digues, drainage des inondations, semences résistantes à la sécheresse)."
+          },
+          {
+            "type": "METHODE",
+            "titre": "Citer les grandes dates de la lutte climatique",
+            "contenu": "Retenez quatre repères chronologiques simples : 1987 (Protocole de Montréal sur l'ozone), 1988 (création du GIEC), 1992 (Sommet de Rio), 1997 (Protocole de Kyoto) et 2015 (Accord de Paris à la COP 21)."
           }
         ],
         "formules": []
@@ -8488,222 +10866,443 @@ export const GENERATED_CHAPTERS_RAW = [
       {
         "numero": 1,
         "type": "Application",
-        "titre": "Distinguer effet de serre naturel et additionnel",
-        "enonce": "Definissez en quelques lignes l'effet de serre naturel et expliquez en quoi l'activite humaine le transforme en menace climatique.",
+        "titre": "Distinguer effet de serre et couche d’ozone",
+        "enonce": "Complète mentalement puis rédige un tableau comparatif distinguant le réchauffement climatique et la dégradation de la couche d'ozone selon quatre critères : 1) Couche atmosphérique concernée ; 2) Principaux gaz responsables ; 3) Conséquence majeure ; 4) Grand accord international dédié.",
         "corrige_etapes": [
-          "Rappeler que l'effet de serre naturel retient la chaleur solaire grace a la vapeur d'eau et au CO2 de base, permettant une temperature viable de 15 C.",
-          "Expliquer que les activites humaines (combustion d'energies fossiles, deforestation) injectent du CO2 et du methane en quantites massives.",
-          "Conclure que cette surcharge artificielle amplifie la retention de chaleur, provoquant le rechauffement global."
+          "1) Couche concernée : Réchauffement climatique = basse atmosphère (troposphère) ; Couche d'ozone = stratosphère (20 à 35 km d'altitude).",
+          "2) Gaz responsables : Réchauffement = gaz à effet de serre (CO2, CH4, N2O) ; Couche d'ozone = gaz industriels CFC et halons.",
+          "3) Conséquence majeure : Réchauffement = hausse des températures, fonte des glaces, montée des mers, événements extrêmes ; Couche d'ozone = passage accru de rayons UV dangereux (cancers de la peau, cataractes).",
+          "4) Accord international : Réchauffement = Accord de Paris (COP 21, 2015) ; Couche d'ozone = Protocole de Montréal (1987)."
         ],
         "necessite_schema": false
       },
       {
         "numero": 2,
-        "type": "Approfondissement",
-        "titre": "Impacts socio-economiques du changement climatique au Senegal",
-        "enonce": "Dans un paragraphe argumente, analysez les impacts de la montee des eaux et de la salinisation des sols sur l'economie rurale et cotiere au Senegal.",
+        "type": "Application",
+        "titre": "Classer des actions entre atténuation et adaptation",
+        "enonce": "Classe les six mesures suivantes prises au Sénégal en deux catégories (Atténuation / Adaptation) en justifiant brièvement chaque choix : 1) Construire le parc éolien de Taïba Ndiaye ; 2) Bâtir une digue de protection à Saint-Louis ; 3) Mettre en service les bus électriques du BRT à Dakar ; 4) Créer des bassins de rétention d'eau contre les inondations à Keur Massar ; 5) Planter des arbres dans la Grande Muraille Verte ; 6) Diffuser des semences de mil résistantes à la sécheresse dans le Ferlo.",
         "corrige_etapes": [
-          "Identifier les zones touchees : le littoral (Saint-Louis, Dakar) et les zones estuariennes (delta du Saloum, Basse-Casamance).",
-          "Expliquer l'impact sur l'agriculture : la salinisation des terres rend improductives de vaste superficies de riziculture.",
-          "Expliquer l'impact sur la peche : l'erosion cotiere detruit les infrastructures de debarquement et menace les habitats halieutiques.",
-          "Montrer la consequence globale sur les revenus des menages et l'exode rural."
+          "Mesures d'atténuation (réduisent ou absorbent les GES) : 1) Parc éolien de Taïba Ndiaye (électricité sans CO2) ; 3) Bus électriques du BRT (réduction des émissions des transports urbains) ; 5) Reboisement de la Grande Muraille Verte (les arbres absorbent le CO2).",
+          "Mesures d'adaptation (protègent contre les effets déjà présents du climat) : 2) Digue de protection à Saint-Louis (protège contre la montée de la mer) ; 4) Bassins de rétention à Keur Massar (évacuent les pluies diluviennes) ; 6) Semences résistantes à la sécheresse (maintiennent l'agriculture malgré l'irrégularité des pluies)."
         ],
-        "necessite_schema": true,
-        "description_schema": "Schema fonctionnel montrant l'intrusion saline dans les terres agricoles a cause de la montee du niveau de la mer et de la baisse du debit des fleuves."
+        "necessite_schema": false
       },
       {
         "numero": 3,
-        "type": "Sujet_Examen",
-        "titre": "Strategie d'adaptation et gouvernance internationale",
-        "enonce": "A partir de vos connaissances sur l'Accord de Paris et les politiques nationales, montrez comment le Senegal concilie developpement economique et lutte contre le changement climatique.",
+        "type": "Approfondissement",
+        "titre": "Expliquer le paradoxe climatique du Sénégal et de l’Afrique",
+        "enonce": "L'Afrique ne représente qu'environ 3 à 4 % des émissions mondiales de CO2, mais elle subit de plein fouet le réchauffement climatique. Explique cette injustice climatique en t'appuyant sur trois impacts précis observés au Sénégal, puis explique ce que réclament les pays africains lors des COP.",
         "corrige_etapes": [
-          "Presenter le cadre de l'Accord de Paris et l'engagement du Senegal a travers ses Contributions Determines au Niveau National (CDN).",
-          "Mettre en avant la transition energetique : developpement du solaire et de l'eolien pour reduire la dependance au petrole.",
-          "Citer les actions d'adaptation : reforestation (Grande Muraille Verte), protection des cotes et promotion d'une agriculture climato-intelligente.",
-          "Conclure sur la necessite d'un financement climatique equitable de la part des pays industrialises."
+          "1) Origine de l'injustice : le réchauffement résulte surtout de deux siècles d'industrialisation fondée sur les énergies fossiles dans les pays développés puis dans les grands pays émergents, alors que l'Afrique consomme beaucoup moins d'énergie fossile par habitant.",
+          "2) Trois impacts précis au Sénégal : a) Inondations urbaines lors des pluies extrêmes (Pikine, Keur Massar, Touba, Kaolack) ; b) Vagues de chaleur intenses et irrégularité des pluies menaçant l'agriculture dans le Nord et le Centre (Matam, Podor, Bassin arachidier) ; c) Élévation du niveau marin aggravant l'érosion côtière (Saint-Louis, Rufisque) et la salinisation des rizières en Casamance.",
+          "3) Revendications lors des COP : réduction rapide des émissions par les grands pollueurs, respect des financements climatiques promis aux pays du Sud, opérationnalisation du Fonds pertes et préjudices et transferts de technologies propres pour une transition énergétique juste."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Analyser la transition énergétique du Sénégal",
+        "enonce": "Montre comment le Sénégal valorise ses atouts naturels pour engager sa transition énergétique tout en répondant aux besoins croissants en électricité de sa population.",
+        "corrige_etapes": [
+          "1) Le défi énergétique : avec une population jeune et urbaine en forte croissance, le Sénégal doit produire plus d'électricité tout en réduisant sa facture pétrolière et ses émissions de CO2.",
+          "2) Les atouts naturels : plus de 3 000 heures d'ensoleillement par an (potentiel solaire exceptionnel) et des vents alizés réguliers le long de la Grande Côte (potentiel éolien).",
+          "3) Les réalisations concrètes : centrales solaires de Bokhol, Santhiou Mékhé, Malicounda, Kahone et Diass ; parc éolien de Taïba Ndiaye ; transports collectifs propres (TER et BRT électrique à Dakar).",
+          "4) Enjeu d'équilibre : concilier le développement des énergies renouvelables avec l'exploitation raisonnée du gaz naturel national comme énergie de transition pour favoriser l'industrialisation."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 5,
+        "type": "Sujet_Examen",
+        "titre": "Sujet type BFEM — Dissertation géographique",
+        "enonce": "Sujet : L'exploitation économique de la planète provoque aujourd'hui un dérèglement climatique majeur dont aucun pays n'est à l'abri. Après avoir expliqué les causes du réchauffement climatique, tu présenteras ses principales conséquences dans le monde et au Sénégal, puis les solutions mises en œuvre pour y faire face.",
+        "corrige_etapes": [
+          "Introduction : Constat de la hausse des températures (+1,1 °C) due à l'essor économique mondial. Problématique : quelles sont les causes et les manifestations du réchauffement climatique, et comment la communauté internationale et le Sénégal tentent-ils d'y répondre ? Annonce du plan en trois parties.",
+          "Partie I — Les causes anthropiques du réchauffement climatique : distinction effet de serre naturel (+15 °C) vs additionnel. Rôle majeur de la combustion des énergies fossiles (charbon, pétrole, gaz dans l'industrie, l'électricité et les transports -> CO2), de la déforestation (perte de puits de carbone) et de l'agriculture/élevage intensifs (CH4, N2O). Préciser que ce phénomène est distinct du trou d'ozone (CFC).",
+          "Partie II — Des conséquences graves dans le monde et au Sénégal : à l'échelle mondiale (fonte des glaces, montée des océans, canicules, cyclones, sécheresses) ; au Sénégal, malgré de faibles émissions (inondations à Dakar-banlieue/Touba/Kaolack, vagues de chaleur à Matam/Podor, avancée de la mer à Saint-Louis/Rufisque, salinisation des terres en Casamance).",
+          "Partie III — Gouvernance mondiale et solutions : rôle du GIEC et des COP, Accord de Paris (2015 : limiter à +1,5 °C / +2 °C) et Fonds pertes et préjudices. Combinaison de l'atténuation (transition énergétique : solaire de Bokhol/Mékhé, éolien de Taïba Ndiaye, TER/BRT, reboisement) et de l'adaptation (digues, drainage, agriculture résiliente).",
+          "Conclusion : Bilan (urgence d'une solidarité mondiale face à un défi planétaire). Ouverture : la vulnérabilité face au climat révèle aussi de profondes inégalités de développement entre les pays du Nord et ceux du Sud."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Sujet type BFEM — Commentaire de tableau statistique",
+        "enonce": "Document : Part approximative dans les émissions mondiales de CO2 et émissions moyennes par habitant (ordres de grandeur récents).\n- Chine : 31 % des émissions mondiales | 8,0 tonnes de CO2/hab./an\n- États-Unis : 14 % des émissions mondiales | 14,5 tonnes de CO2/hab./an\n- Union européenne : 7 % des émissions mondiales | 6,0 tonnes de CO2/hab./an\n- Inde : 7 % des émissions mondiales | 2,0 tonnes de CO2/hab./an\n- Ensemble de l'Afrique : 4 % des émissions mondiales | 1,0 tonne de CO2/hab./an\n- Sénégal : < 0,05 % des émissions mondiales | 0,7 tonne de CO2/hab./an\nQuestions : 1) Quel pays émet le plus de CO2 au total ? Quel pays émet le plus par habitant ? 2) Compare la situation de l'Afrique et du Sénégal à celle des États-Unis. 3) Explique pourquoi ce tableau illustre la notion de « responsabilité commune mais différenciée » lors des négociations de l'Accord de Paris.",
+        "corrige_etapes": [
+          "1) Lecture du tableau : la Chine est le premier émetteur mondial en volume total (31 % du total), mais les États-Unis ont les émissions par habitant les plus élevées (14,5 tonnes/hab./an, soit presque le double d'un Chinois et plus du double d'un Européen).",
+          "2) Comparaison Afrique/Sénégal vs États-Unis : l'ensemble du continent africain n'émet que 4 % du CO2 mondial (1 tonne/hab./an) et un Sénégalais émet en moyenne 0,7 tonne/an, soit environ vingt fois moins qu'un Américain (14,5 tonnes/an).",
+          "3) Responsabilité commune mais différenciée : tous les pays partagent la même atmosphère et doivent participer à la lutte climatique, mais les pays historiquement industrialisés et les très gros émetteurs doivent réduire leurs émissions en priorité et soutenir financièrement et technologiquement l'adaptation et la transition énergétique des pays peu émetteurs et vulnérables comme le Sénégal."
         ],
         "necessite_schema": false
       }
     ],
     "quiz": [
       {
-        "question": "Quel gaz est le principal responsable de l'effet de serre additionnel d'origine humaine ?",
+        "question": "Quelle serait la température moyenne sur Terre sans l’effet de serre naturel ?",
         "options": [
-          "L'oxygene",
-          "Le dioxyde de carbone (CO2)",
-          "L'azote",
-          "L'helium"
+          "+35 °C",
+          "+15 °C",
+          "0 °C",
+          "-18 °C"
         ],
-        "correctIndex": 1,
-        "explanation": "Le dioxyde de carbone emmis par la combustion des energies fossiles est le principal gaz a effet de serre d'origine anthropique."
+        "correctIndex": 3,
+        "explanation": "L'effet de serre naturel réchauffe la surface de 33 °C, la faisant passer de -18 °C à +15 °C."
       },
       {
-        "question": "Quelle est la difference fondamentale entre attenuation et adaptation ?",
+        "question": "Quelle activité humaine est la première source mondiale d’émissions de dioxyde de carbone (CO2) ?",
         "options": [
-          "L'attenuation concerne l'agriculture et l'adaptation l'industrie.",
-          "L'attenuation reduit les emissions de GES tandis que l'adaptation gere les impacts du climat.",
-          "L'adaptation n'concerne que les pays developpes.",
-          "Il n'y a aucune difference."
+          "La pêche artisanale",
+          "La combustion des énergies fossiles (charbon, pétrole, gaz)",
+          "L’énergie éolienne",
+          "La plantation de forêts"
         ],
         "correctIndex": 1,
-        "explanation": "L'attenuation vise a prevenir le rechauffement en agissant sur les causes, l'adaptation vise a vivre avec les changements inevitables en renforcant la resilience."
+        "explanation": "La combustion du charbon, du pétrole et du gaz dans l'énergie, l'industrie et les transports domine les émissions de CO2."
       },
       {
-        "question": "Quel secteur economique est le plus vulnerable aux secheresses au Senegal ?",
+        "question": "Quel gaz à effet de serre est fortement émis par l’élevage intensif et certaines rizières ?",
         "options": [
-          "L'industrie aeronautique",
-          "L'agriculture pluviale et l'elevage pastoral",
-          "Les technologies de l'information",
-          "Le secteur bancaire"
+          "Le méthane (CH4)",
+          "L’ozone (O3)",
+          "L’argon",
+          "Le néon"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le méthane (CH4) est un puissant gaz à effet de serre issu notamment de l'élevage bovin et de la décomposition organique."
+      },
+      {
+        "question": "Dans quelle couche de l’atmosphère se situe la couche d’ozone qui protège la Terre des rayons UV ?",
+        "options": [
+          "La troposphère",
+          "La stratosphère",
+          "La lithosphère",
+          "L’hydrosphère"
         ],
         "correctIndex": 1,
-        "explanation": "L'agriculture pluviale depend entierement de la pluviometrie, ce qui la rend extremement vulnerable aux secheresses et aux ruptures de saison des pluies."
+        "explanation": "La couche d'ozone se trouve dans la stratosphère, entre 20 et 35 km d'altitude."
       },
       {
-        "question": "Quel accord international majeur fixe l'objectif de contenir le rechauffement global en dessous de 2 C ?",
+        "question": "Quels gaz industriels ont provoqué la dégradation de la couche d’ozone ?",
         "options": [
+          "Les CFC (chlorofluorocarbures) et les halons",
+          "La vapeur d’eau",
+          "Le diazote",
+          "Le dioxygène"
+        ],
+        "correctIndex": 0,
+        "explanation": "Utilisés dans les anciens réfrigérateurs et aérosols, les CFC détruisaient les molécules d'ozone stratosphérique."
+      },
+      {
+        "question": "Quel accord international de 1987 a permis de stopper l’aggravation du trou dans la couche d’ozone ?",
+        "options": [
+          "L’Accord de Paris",
+          "Le Protocole de Montréal",
           "Le Protocole de Kyoto",
-          "L'Accord de Paris (2015)",
-          "La Convention de Stockholm",
-          "Le Traite de Dakar"
+          "La Charte de Dakar"
         ],
         "correctIndex": 1,
-        "explanation": "L'Accord de Paris signe lors de la COP21 fixe l'objectif de limiter la hausse de la temperature mondiale bien en dessous de 2 C."
+        "explanation": "Le Protocole de Montréal (1987) a organisé l'interdiction mondiale des CFC."
       },
       {
-        "question": "Quel phenomene côtier menace directement la ville historique de Saint-Louis au Senegal ?",
+        "question": "Quel est l’objectif principal de l’Accord de Paris (COP 21, 2015) ?",
         "options": [
-          "La desertification",
-          "L'erosion cotiere et la montee des eaux",
-          "Le volcanisme actif",
-          "Les seismes sous-marins"
+          "Interdire toute agriculture en Afrique",
+          "Limiter le réchauffement mondial bien en dessous de +2 °C et si possible à +1,5 °C",
+          "Doubler la production de charbon",
+          "Créer de nouveaux fuseaux horaires"
         ],
         "correctIndex": 1,
-        "explanation": "Saint-Louis subit une forte erosion cotiere due a la montee du niveau de la mer et aux houles qui grignotent la langue de Barbarie."
+        "explanation": "L'Accord de Paris fixe le seuil de +2 °C (et idéalement +1,5 °C) pour éviter les conséquences climatiques catastrophiques."
+      },
+      {
+        "question": "Que signifie le sigle GIEC ?",
+        "options": [
+          "Groupe d’experts intergouvernemental sur l’évolution du climat",
+          "Groupement international des énergies carbonées",
+          "Gestion intégrée des eaux continentales",
+          "Grande initiative écologique côtière"
+        ],
+        "correctIndex": 0,
+        "explanation": "Créé en 1988 par l'ONU, le GIEC synthétise l'état des connaissances scientifiques sur le climat."
+      },
+      {
+        "question": "Quelle est la part approximative de l’ensemble de l’Afrique dans les émissions mondiales de CO2 ?",
+        "options": [
+          "Environ 3 à 4 %",
+          "Environ 25 %",
+          "Environ 50 %",
+          "Plus de 70 %"
+        ],
+        "correctIndex": 0,
+        "explanation": "L'Afrique contribue très peu aux émissions mondiales (3 à 4 %), mais figure parmi les continents les plus vulnérables."
+      },
+      {
+        "question": "Parmi ces mesures prises au Sénégal, laquelle relève de l’atténuation du réchauffement climatique ?",
+        "options": [
+          "La construction d’une digue contre les vagues à Saint-Louis",
+          "La mise en service du parc éolien de Taïba Ndiaye et des centrales solaires",
+          "Le pompage des eaux de pluie après une inondation",
+          "Le relogement de familles sinistrées"
+        ],
+        "correctIndex": 1,
+        "explanation": "Produire de l'électricité éolienne et solaire réduit directement les émissions de CO2 : c'est une mesure d'atténuation."
+      },
+      {
+        "question": "Quelle est la conséquence de la fonte des calottes polaires et du réchauffement des océans ?",
+        "options": [
+          "La baisse du niveau des mers",
+          "L’élévation du niveau des océans qui menace les littoraux",
+          "La disparition des saisons",
+          "L’arrêt de la rotation terrestre"
+        ],
+        "correctIndex": 1,
+        "explanation": "La fonte des glaces continentales et la dilatation thermique de l'eau font monter le niveau marin."
+      },
+      {
+        "question": "À quoi sert le Fonds « pertes et préjudices » décidé lors des COP récentes ?",
+        "options": [
+          "À financer de nouvelles mines de charbon",
+          "À aider financièrement les pays vulnérables du Sud face aux dommages climatiques déjà subis",
+          "À acheter des avions de ligne",
+          "À remplacer l’Accord de Paris"
+        ],
+        "correctIndex": 1,
+        "explanation": "Ce fonds traduit le principe de justice climatique en soutenant les pays les plus touchés par les catastrophes climatiques."
       }
     ],
     "fiche_memo": [
-      "Effet de serre naturel : phenomene vital maintenant la temperature de la Terre a 15 C.",
-      "Effet de serre additionnel : surcharge en GES liee aux activites humaines (industrie, transports, deforestation).",
-      "Vulnerabilite inegale : les pays du Sud emettent le moins mais souffrent le plus des impacts.",
-      "Impacts au Senegal : secheresses, inondations urbaines, erosion cotiere et salinisation des sols.",
-      "Attenuation : actions visant a reduire les emissions de gaz a effet de serre (energies renouvelables).",
-      "Adaptation : mesures pour proteger les populations et lesecosystemes face aux degats climatiques.",
-      "Governance mondiale : les COP et l'Accord de Paris organisent la cooperation internationale."
+      "L’effet de serre naturel (+15 °C) est vital ; l’effet de serre additionnel dû aux GES humains (CO2, CH4, N2O) cause le réchauffement climatique (> +1,1 °C).",
+      "Causes principales : combustion des énergies fossiles (charbon, pétrole, gaz), déforestation et agriculture/élevage intensifs.",
+      "Ne pas confondre avec la couche d’ozone (stratosphère), dégradée par les CFC et protégée avec succès par le Protocole de Montréal (1987).",
+      "Impacts mondiaux : fonte des glaciers et calottes polaires, montée des océans, canicules, sécheresses, cyclones et incendies.",
+      "Impacts au Sénégal : pluies irrégulières et inondations (Dakar-banlieue, Touba, Kaolack), vagues de chaleur (Matam, Podor), avancée de la mer (Saint-Louis, Rufisque) et salinisation en Casamance.",
+      "Injustice climatique : l’Afrique émet seulement 3 à 4 % du CO2 mondial mais subit très fortement le réchauffement.",
+      "Gouvernance mondiale : GIEC (1988), Sommet de Rio (1992), Kyoto (1997), Accord de Paris (COP 21, 2015 : < +2 °C / +1,5 °C) et Fonds pertes et préjudices.",
+      "Deux leviers complémentaires : atténuation (solaire de Bokhol/Mékhé, éolien de Taïba Ndiaye, TER/BRT, reboisement) et adaptation (digues, drainage, semences résistantes)."
     ],
     "lexique": [
       {
-        "terme": "Effet de serre",
-        "definition": "Processus par lequel les gaz de l'atmosphere retiennent une partie de la chaleur emmise par la surface terrestre."
+        "terme": "Effet de serre naturel",
+        "definition": "Phénomène naturel par lequel certains gaz atmosphériques retiennent une partie de la chaleur solaire, maintenant +15 °C sur Terre."
       },
       {
-        "terme": "Energies fossiles",
-        "definition": "Combustibles issus de la decomposition de matiere organique (charbon, petrole, gaz naturel), emetteurs massifs de CO2."
+        "terme": "Gaz à effet de serre (GES)",
+        "definition": "Gaz qui piègent la chaleur dans l'atmosphère : vapeur d'eau, dioxyde de carbone (CO2), méthane (CH4), protoxyde d'azote (N2O)."
       },
       {
-        "terme": "Vulnerabilite",
-        "definition": "Degre auquel un systeme est susceptible de subir les effets nefastes du changement climatique."
+        "terme": "Réchauffement climatique",
+        "definition": "Hausse durable de la température moyenne de la planète due à l'effet de serre additionnel provoqué par les activités humaines."
       },
       {
-        "terme": "Attenuation",
-        "definition": "Effort visant a reduire ou a prevenir les emissions de gaz a effet de serre pour limiter le rechauffement."
+        "terme": "Couche d’ozone",
+        "definition": "Zone de la stratosphère riche en ozone (O3) qui filtre les rayons ultraviolets nocifs du Soleil."
+      },
+      {
+        "terme": "Protocole de Montréal (1987)",
+        "definition": "Accord international ayant interdit les gaz CFC pour protéger et reconstituer la couche d'ozone."
+      },
+      {
+        "terme": "GIEC",
+        "definition": "Groupe d'experts intergouvernemental sur l'évolution du climat, organisme scientifique de l'ONU créé en 1988."
+      },
+      {
+        "terme": "COP (Conférence des Parties)",
+        "definition": "Sommet annuel réunissant les États signataires de la convention de l'ONU sur le climat pour négocier des engagements communs."
+      },
+      {
+        "terme": "Accord de Paris (2015)",
+        "definition": "Traité international adopté à la COP 21 visant à limiter le réchauffement bien en dessous de +2 °C, et si possible à +1,5 °C."
+      },
+      {
+        "terme": "Atténuation",
+        "definition": "Ensemble des actions visant à réduire les émissions de gaz à effet de serre et à augmenter les puits de carbone."
       },
       {
         "terme": "Adaptation",
-        "definition": "Processus d'ajustement au climat actuel ou attendu et a ses effets pour moderer les dommages."
+        "definition": "Ensemble des mesures permettant aux sociétés de s'ajuster et de se protéger face aux effets déjà présents ou prévus du changement climatique."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Mécanisme",
+        "front": "Quelle différence y a-t-il entre effet de serre naturel et additionnel ?",
+        "back": "L'effet de serre naturel maintient +15 °C et permet la vie ; l'effet de serre additionnel est dû à l'excès de GES humains et réchauffe anormalement la Terre."
       },
       {
-        "terme": "Erosion cotiere",
-        "definition": "Recul du trait de cote sous l'action combinee de la mer, des vagues et des activites humaines."
+        "tag": "Piège BFEM",
+        "front": "Comment distinguer trou d’ozone et réchauffement climatique ?",
+        "back": "Trou d'ozone = stratosphère, causé par les CFC (rayons UV), traité par le Protocole de Montréal (1987). Réchauffement = CO2/CH4, traité par l'Accord de Paris (2015)."
+      },
+      {
+        "tag": "Sénégal",
+        "front": "Quels sont trois impacts majeurs du changement climatique au Sénégal ?",
+        "back": "Inondations urbaines (Keur Massar, Pikine, Touba), vagues de chaleur au Nord (Matam, Podor), montée des eaux (Saint-Louis, Rufisque) et salinisation des rizières."
+      },
+      {
+        "tag": "Accord de Paris",
+        "front": "Quel objectif de température fixe l’Accord de Paris (COP 21, 2015) ?",
+        "back": "Maintenir le réchauffement mondial bien en dessous de +2 °C par rapport à l'ère préindustrielle, et poursuivre les efforts pour le limiter à +1,5 °C."
+      },
+      {
+        "tag": "Stratégies",
+        "front": "Quelle est la différence entre atténuation et adaptation ?",
+        "back": "Atténuation = réduire les émissions de GES (solaire, éolien, BRT). Adaptation = se protéger des effets du climat (digues, drainage, semences résistantes)."
+      },
+      {
+        "tag": "Transition",
+        "front": "Citez deux grands projets d’énergies propres ou de mobilité durable au Sénégal.",
+        "back": "Le parc éolien de Taïba Ndiaye, les centrales solaires (Bokhol, Santhiou Mékhé, Diass) et les transports propres de Dakar (TER et BRT électrique)."
       }
     ],
     "metadata_future": {
       "wolof_pret": false
-    },
-    "partie": "Programme officiel",
-    "resume_court": "Etude approfondie des causes economiques du rechauffement climatique, de la vulnerabilite particuliere du Senegal face aux impacts environnementaux, et des strategies d'attenuation et d'adaptation promues par la gouvernance mondiale."
+    }
   },
   {
     "id": "3eme-geo-05-inegalites-developpement",
     "niveau": "3eme",
-    "serie": "Tronc Commun",
+    "serie": "Collège — BFEM",
     "matiere": "geographie",
     "numero_chapitre": 5,
     "titre_chapitre": "Inégalités de développement",
     "duree_heures": 4.5,
+    "partie": "Partie 2 : L’exploitation économique de la planète et ses conséquences",
+    "resume_court": "Les richesses produites sur Terre sont très inégalement partagées. Mesuré par le PIB par habitant, le taux d'alphabétisation et surtout l'Indice de Développement Humain (IDH), le développement oppose schématiquement un Nord développé et un Sud très diversifié (pays émergents, pays en développement, PMA). Ces écarts s'observent aussi à l'intérieur des États, comme au Sénégal, et appellent des politiques d'éducation, d'industrialisation et de solidarité.",
     "objectifs_pedagogiques": [
-      "Distinguer croissance economique et developpement humain",
-      "Analyser les indicateurs de richesse et de bien-etre",
-      "Decrire la diversite actuelle du monde entre pays developpes, pays emergents et PMA",
-      "Expliquer les causes structurelles et spatiales des inegalites a l'echelle mondiale et interne"
+      "Distinguer la croissance économique (PIB, PIB/habitant) du développement humain mesuré par l’IDH et les indicateurs sociaux.",
+      "Décrire la géographie mondiale des inégalités entre pays développés (Nord), pays émergents et Pays les Moins Avancés (PMA).",
+      "Expliquer les causes historiques, économiques, démographiques et politiques des inégalités de développement.",
+      "Analyser les inégalités territoriales et sociales à l’intérieur d’un pays comme le Sénégal (Dakar face aux régions intérieures, villes/campagnes).",
+      "Présenter les principaux leviers permettant de réduire les inégalités (éducation, santé, transformation locale, intégration régionale, ODD)."
     ],
     "prerequis": [
-      "Notions de population et d'economie de base",
-      "Cartographie de base et lecture de cartes thematiques",
-      "Connaissance generale des continents et des grands ensembles geopolitiques"
+      "Connaître les grands continents et savoir lire un tableau statistique ou une carte thématique.",
+      "Maîtriser les notions de base de population, d’agriculture, d’industrie et de commerce international.",
+      "Avoir compris que les ressources naturelles de la planète sont inégalement réparties et exploitées."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Quels sont les trois critères qui servent à calculer l’Indice de Développement Humain (IDH) ?",
+        "options": [
+          "Superficie, climat et nombre de villes",
+          "Espérance de vie, niveau d’instruction et niveau de vie (RNB/habitant)",
+          "Nombre d’usines, longueur des routes et réserves de pétrole",
+          "Production agricole, pêche et tourisme"
+        ],
+        "correctIndex": 1,
+        "explanation": "Créé par le PNUD en 1990, l'IDH associe santé (espérance de vie), éducation (scolarisation) et niveau de vie (RNB/hab.)."
+      },
+      {
+        "question": "Entre quelles valeurs numériques est toujours compris l’IDH d’un pays ?",
+        "options": [
+          "Entre 0 et 100",
+          "Entre 0 et 1",
+          "Entre 1 et 20",
+          "Entre -10 et +10"
+        ],
+        "correctIndex": 1,
+        "explanation": "L'IDH est toujours un nombre décimal compris entre 0 et 1 ; plus il se rapproche de 1, plus le développement humain est élevé."
+      },
+      {
+        "question": "Quel groupe de pays regroupe les États les plus fragiles sur le plan économique et social selon l’ONU ?",
+        "options": [
+          "La Triade",
+          "Les Pays les Moins Avancés (PMA)",
+          "Les pays émergents (BRICS)",
+          "Les pays de l’OCDE"
+        ],
+        "correctIndex": 1,
+        "explanation": "Les PMA (majoritairement situés en Afrique subsaharienne) cumulent faible revenu par habitant, vulnérabilité économique et retards sociaux."
+      }
     ],
     "sections": [
       {
-        "titre": "1. Mesurer le developpement : du PIB a l'IDH",
+        "titre": "1. Mesurer le développement : du PIB par habitant à l’IDH",
         "explication_complete": [
-          "Pendant longtemps, la puissance et la reussite d'un Etat se mesuraient exclusivement a l'aune de sa production economique globale. Le Produit Interieur Brut (PIB), qui comptabilise la valeur totale des biens et services produits sur un territoire donne au cours d'une annee, est l'indicateur historique de la croissance economique. Cependant, la croissance economique ne reflete pas necessairement le bien-etre des populations.",
-          "En effet, un pays peut enregistrer un PIB eleve tout en connaissant de fortes inegalites sociales, un systeme de sante defaillant ou un taux d'alphabetisation faible. C'est pourquoi le Programme des Nations Unies pour le Developpement (PNUD) a introduit en 1990 l'Indice de Developpement Humain (IDH). Cet indice composite integre trois dimensions fondamentales de l'existence humaine : la longevite et la sante (mesurees par l'esperance de vie a la naissance), l'instruction et l'acces au savoir (mesures par la duree moyenne de scolarisation et la duree attendue de scolarisation), ainsi que le niveau de vie decent (mesure par le RNB par habitant en Parite de Pouvoir d'Achat).",
-          "L'IDH varie de 0 a 1. Plus l'indice se rapproche de 1, plus le niveau de developpement humain est eleve. Cet outil revolutionnaire a permis de deplacer le regard de la simple quantite de richesses produites vers la capacite reelle des individus a mener une vie qu'ils ont des raisons de valoriser."
+          "En géographie, il est fondamental de ne pas confondre la croissance économique et le développement. La croissance économique est un phénomène purement quantitatif qui se mesure par l'augmentation du Produit Intérieur Brut (PIB), c'est-à-dire la valeur totale des biens et des services produits dans un pays en une année. Pour comparer des pays de tailles très différentes (comme le Sénégal et la Chine), on divise le PIB par le nombre d'habitants afin d'obtenir le PIB par habitant, exprimé en dollars.",
+          "Toutefois, le PIB par habitant est un indicateur insuffisant car il s'agit d'une moyenne qui masque les écarts de revenus entre riches et pauvres et ne dit rien sur la qualité de vie réelle : accès à l'école, aux hôpitaux, à l'eau potable ou à l'électricité. Un pays exportateur de pétrole peut afficher un PIB par habitant élevé tout en laissant une large part de sa population dans la précarité.",
+          "Pour combler cette limite, le Programme des Nations Unies pour le Développement (PNUD) a créé en 1990 l'Indice de Développement Humain (IDH). L'IDH mesure le bien-être global des populations à travers un score compris entre 0 (développement très faible) et 1 (développement très élevé). Il combine trois dimensions essentielles : la santé et la longévité (mesurées par l'espérance de vie à la naissance), l'instruction (durée moyenne et attendue de scolarisation, taux d'alphabétisation) et le niveau de vie (Revenu National Brut par habitant en parité de pouvoir d'achat).",
+          "Pour affiner encore l'analyse au BFEM, les géographes complètent l'IDH par d'autres indicateurs sociaux : le taux d'alphabétisation des adultes (part des personnes sachant lire et écrire), le taux de mortalité infantile (décès d'enfants de moins d'un an pour 1 000 naissances), l'accès à l'eau potable, à l'électricité et à Internet, ainsi que l'indice de Gini qui mesure les inégalités de revenus à l'intérieur d'un même État."
         ],
         "encadres": [
           {
             "type": "REGLE",
-            "titre": "Croissance vs Developpement",
-            "contenu": "La croissance economique est un phenomene quantitatif (augmentation du PIB). Le developpement est un phenomene qualitatif et multidimensionnel qui englobe la sante, l'education et le niveau de vie des populations."
+            "titre": "Les quatre seuils d’interprétation de l’IDH",
+            "contenu": "IDH très élevé : 0,800 et plus (pays développés) | IDH élevé : de 0,700 à 0,799 (nombreux pays émergents) | IDH moyen : de 0,550 à 0,699 | IDH faible : inférieur à 0,550 (majorité des PMA)."
           },
           {
             "type": "METHODE",
-            "titre": "Analyser un tableau d'indicateurs socio-economiques",
-            "contenu": "Pour etudier le developpement d'un pays, ne vous fiez jamais au seul PIB brut. Comparez systematiquement le PIB par habitant et l'IDH pour reperer les ecarts de performance sociale par rapport a la performance purement economique."
-          }
-        ],
-        "formules": [
-          "IDH = Racine_cubique (Indice Sante x Indice Education x Indice Revenu)"
-        ]
-      },
-      {
-        "titre": "2. Une carte mondiale de plus en plus complexe",
-        "explication_complete": [
-          "La representation binaire du monde qui opposait autrefois les Pays du Nord (riches et industrialises) aux Pays du Sud (pauvres et en developpement) est aujourd'hui obsolete. La geographie economique contemporaine revele une partition beaucoup plus nuancee et mouvante de la planete.",
-          "D'un cote, les pays developpes a haut revenu concentrent la majorite des richesses mondiales, des technologies de pointe et des infrastructures performantes, malgre des crises recurrentes. De l'autre, les pays en developpement se fracturent en deux groupes distincts : d'une part, les pays emergents, portes par une croissance soutenue, une industrialisation rapide et une insertion accrue dans la mondialisation (notamment les BRICS comme le Bresil, la Russie, l'Inde, la Chine et l'Afrique du Sud) ; d'autre part, les Pays Moins Avances (PMA), principalement situes en Afrique subsaharienne, qui cumulenta la fois des retards structurels majeurs, une dependance aux exportations de matieres premieres et une vulnerabilite extreme aux changements climatiques.",
-          "Cette complexite met en evidence la fluidite des trajectoires economiques, certains pays du Sud connaissant des progressions fulgurantes tandis que d'autres restent marginalises dans les flux mondiaux."
-        ],
-        "encadres": [
-          {
-            "type": "EXEMPLE_RESOLU",
-            "titre": "Le cas des pays emergents",
-            "contenu": "Les pays emergents se caracterisent par un decollage industriel rapide et l'emergence d'une classe moyenne consommatrice. La Chine est l'exemple type d'une economie passee du statut d'atelier du monde a celui de puissance technologique globale."
-          },
-          {
-            "type": "ATTENTION",
-            "titre": "Piens garde au bloc monolithique du 'Sud'",
-            "contenu": "Il ne faut jamais considerer le 'Sud' comme un ensemble homogene. L'ecart de developpement entre un pays emergent dynamique d'Asie et un PMA d'Afrique sub-saharienne est considerable."
+            "titre": "Commenter un tableau d’indicateurs de développement au BFEM",
+            "contenu": "Ne vous limitez jamais au PIB seul. Comparez toujours au moins trois colonnes : 1) le PIB par habitant (richesse produite) ; 2) l'IDH (développement global) ; 3) l'espérance de vie ou le taux d'alphabétisation (conditions sociales concrètes)."
           }
         ],
         "formules": []
       },
       {
-        "titre": "3. Des inegalites aussi a l'interieur des Etats",
+        "titre": "2. La géographie mondiale des inégalités : Nord, Sud et diversité des États",
         "explication_complete": [
-          "Les inegalites de developpement ne s'observent pas seulement a l'echelle internationale entre les Etats, elles se creusent egalement au cœur de chaque nation, qu'elle soit developpee ou en developpement. La fracture spatiale oppose traditionnellement les metropoles dynamiques, beneficiaires des investissements et des flux mondiaux, aux espaces ruraux enclavés ou en declin demographique.",
-          "A l'interieur meme des grandes villes, la dualite urbaine saute aux yeux : les quartiers d'affaires modernes et les zones residentielles securisees cohabitent avec des quartiers populaires sous-equipés ou des zones d'habitat spontané. Sur le plan social, la concentration des richesses entre les mains d'une minorite contraste avec la precarite d'une frange importante de la population, limitant l'acces aux soins de qualite, a l'education superieure et a l'emploi decent.",
-          "Reduire ces inegalites internes constitue un defi majeur pour les politiques publiques, necessitant des strategies ciblees de decentralisation, de redistribution fiscale et d'amenagement du territoire."
+          "Traditionnellement, on représente la fracture mondiale par une ligne séparant le « Nord » (pays riches et industrialisés, majoritairement dans l'hémisphère Nord, plus l'Australie et la Nouvelle-Zélande) et le « Sud » (pays en développement d'Afrique, d'Amérique latine et d'une grande partie de l'Asie). Si cette opposition reste utile pour visualiser les grands écarts de richesse, la réalité actuelle est beaucoup plus nuancée : il n'existe plus un seul Sud homogène, mais des « Suds » aux trajectoires très différentes.",
+          "Le premier ensemble regroupe les pays développés du Nord, dominés par la Triade (Amérique du Nord, Union européenne, Japon) auxquels s'ajoutent la Corée du Sud, Singapour, l'Australie et le Canada. Ils affichent un PIB par habitant élevé (souvent supérieur à 35 000 dollars), un IDH très élevé (supérieur à 0,88), une espérance de vie dépassant 80 ans, une alphabétisation quasi totale et une économie fondée sur les hautes technologies et les services.",
+          "Le deuxième ensemble est celui des pays émergents, anciens pays du Sud ayant connu une industrialisation rapide et une forte intégration au commerce mondial. Parmi eux figurent notamment les BRICS (Brésil, Russie, Inde, Chine, Afrique du Sud) ainsi que le Mexique, la Turquie, l'Indonésie ou le Vietnam. La Chine est devenue la deuxième puissance économique mondiale et l'atelier du monde. Cependant, malgré des progrès spectaculaires, ces pays conservent d'importantes inégalités sociales et régionales internes (bidonvilles à côté de quartiers d'affaires ultramodernes).",
+          "Le troisième ensemble rassemble les pays en développement intermédiaires (comme le Maroc, le Ghana, la Côte d'Ivoire ou le Sénégal, qui progresse dans ses infrastructures et son taux de scolarisation tout en faisant face à des défis sociaux) et, en bas de l'échelle, les Pays les Moins Avancés (PMA). Recensés par l'ONU (environ 45 pays, dont une trentaine en Afrique subsaharienne comme le Niger, le Tchad ou la République centrafricaine), les PMA cumulent un PIB par habitant très bas, un IDH inférieur à 0,55, une forte vulnérabilité alimentaire et un accès insuffisant aux services de base."
+        ],
+        "encadres": [
+          {
+            "type": "ATTENTION",
+            "titre": "L’expression « Nord / Sud » est économique, pas strictement géographique",
+            "contenu": "L'Australie et la Nouvelle-Zélande sont situées dans l'hémisphère Sud, mais elles appartiennent au « Nord » économique (pays développés). À l'inverse, de nombreux pays du « Sud » économique (Sénégal, Inde, Mexique) sont dans l'hémisphère Nord."
+          },
+          {
+            "type": "EXEMPLE_RESOLU",
+            "titre": "Situer le Sénégal dans la typologie mondiale",
+            "contenu": "Avec un IDH autour de 0,52–0,53 et une économie dynamique en diversification (services, agriculture, mines, hydrocarbures), le Sénégal reste confronté aux défis des pays en développement (emploi des jeunes, alphabétisation, santé) mais dispose d'atouts majeurs (stabilité politique, position géographique, infrastructures)."
+          }
+        ],
+        "formules": []
+      },
+      {
+        "titre": "3. Les causes multiples des inégalités de développement",
+        "explication_complete": [
+          "Les écarts de développement entre les nations ne résultent jamais d'une cause unique ; ils s'expliquent par la combinaison de facteurs historiques, économiques, démographiques, politiques et naturels. Sur le plan historique, l'Afrique et une grande partie du Sud ont été profondément marquées par la traite négrière puis par la colonisation européenne (XIXe–XXe siècles). Le système colonial a organisé des économies extraverties, tournées vers l'exportation de matières premières brutes (arachide, coton, cacao, minerais) vers les métropoles et l'importation de produits manufacturés, sans développer d'industries locales solides.",
+          "Sur le plan économique actuel, de nombreux pays du Sud souffrent encore de la détérioration des termes de l'échange : les prix des matières premières agricoles ou minières qu'ils vendent sont faibles et instables, tandis que les machines, médicaments, carburants et technologies qu'ils achètent au Nord ou aux pays émergents coûtent toujours plus cher. S'ajoutent le poids de la dette extérieure (qui absorbe une part des budgets publics au détriment de l'école et de la santé), la faiblesse de l'industrialisation locale et la dépendance technologique.",
+          "Des facteurs démographiques et sociaux pèsent également. Alors que les pays développés ont une population vieillissante à croissance lente, de nombreux pays d'Afrique subsaharienne connaissent une croissance démographique rapide : cette jeunesse nombreuse représente un formidable potentiel de travail et d'innovation, mais elle exige des investissements considérables chaque année pour construire des écoles, des universités, des hôpitaux, des logements et créer des emplois décents.",
+          "Enfin, des facteurs politiques et environnementaux aggravent les retards : l'instabilité politique, les conflits armés (comme dans certaines zones du Sahel ou d'Afrique centrale), la mauvaise gouvernance ou la corruption découragent les investissements et détournent les ressources publiques. De plus, l'enclavement géographique de certains pays sans accès à la mer (Mali, Niger, Burkina Faso, Tchad) renchérit le coût des échanges, tandis que les sécheresses et le réchauffement climatique fragilisent les économies rurales."
         ],
         "encadres": [
           {
             "type": "REGLE",
-            "titre": "La fracture spatiale",
-            "contenu": "La fracture spatiale designe l'ecart de developpement et d'equipements entre les centres urbains majeurs et les peripheries rurales marginalisees."
+            "titre": "Qu’est-ce que la détérioration des termes de l’échange ?",
+            "contenu": "C'est le déséquilibre commercial qui pénalise les pays exportateurs de matières premières brutes (bon marché et instables) lorsqu'ils doivent importer des produits industriels et technologiques beaucoup plus coûteux."
           },
           {
             "type": "METHODE",
-            "titre": "Caracteriser l'inegalite interne",
-            "contenu": "Pour analyser une inegalite interne, appuye-toi sur deux axes : l'axe spatial (centre-ville/peripherie ou ville/campagne) et l'axe social (inegalites de revenus et d'acces aux services de base)."
+            "titre": "Classer les causes des inégalités dans une dissertation",
+            "contenu": "Organisez vos arguments en quatre familles claires : 1) Causes historiques (colonisation, économie extravertie) ; 2) Causes économiques (termes de l'échange, dette, faible industrialisation) ; 3) Causes politiques et sociales (conflits, gouvernance, pression démographique) ; 4) Contraintes naturelles (climat, enclavement)."
+          }
+        ],
+        "formules": []
+      },
+      {
+        "titre": "4. Les inégalités internes et les stratégies pour réduire les écarts",
+        "explication_complete": [
+          "Les inégalités de développement n'existent pas seulement entre pays riches et pays pauvres ; elles sont aussi très marquées à l'intérieur de chaque pays, y compris dans les pays développés et émergents. Au Sénégal, la géographie nationale est marquée par un fort déséquilibre territorial appelé macrocéphalie urbaine : la région de Dakar, qui couvre à peine 0,3 % du territoire national, concentre près du quart de la population, la majorité des industries, des universités, des hôpitaux de référence, des emplois formels et des investissements.",
+          "À l'inverse, certaines régions de l'intérieur et des zones rurales (Kédougou, Matam, Kaffrine, Sédhiou, Tambacounda) souffrent encore d'un accès plus limité aux infrastructures routières, à l'électricité, à l'eau potable, aux centres de santé spécialisés et aux emplois qualifiés. À ces écarts géographiques (villes contre campagnes, littoral contre intérieur) s'ajoutent des inégalités sociales entre quartiers aisés et quartiers précaires, ainsi que des inégalités de genre dans l'accès à la terre, au crédit ou aux études supérieures.",
+          "Pour réduire durablement les inégalités de développement, les États du Sud et le Sénégal misent sur plusieurs leviers prioritaires. Le premier est l'investissement massif dans le capital humain : généraliser l'éducation de qualité (notamment la scolarisation des filles), développer la formation professionnelle et technique adaptée aux besoins du marché, et renforcer la couverture maladie universelle. Le deuxième levier est la transformation locale des matières premières (arachide, phosphates, coton, fruits, poisson, pétrole et gaz) afin de créer de la valeur ajoutée et des emplois sur place au lieu d'exporter des produits bruts.",
+          "Le troisième levier est l'aménagement équilibré du territoire (désenclavement routier et ferroviaire, pôles économiques régionaux, électrification rurale) et le renforcement de l'intégration régionale africaine à travers l'UEMOA, la CEDEAO et la Zone de libre-échange continentale africaine (ZLECAf). Enfin, à l'échelle mondiale, la réduction des inégalités passe par des échanges commerciaux plus équitables, l'allègement de la dette, la bonne gouvernance et la mise en œuvre des 17 Objectifs de Développement Durable (ODD) fixés par l'ONU à l'horizon 2030."
+        ],
+        "encadres": [
+          {
+            "type": "EXEMPLE_RESOLU",
+            "titre": "La macrocéphalie de Dakar au Sénégal",
+            "contenu": "Dakar concentre environ 23 % de la population sénégalaise et plus de 70 % des activités industrielles et commerciales modernes sur 0,3 % de la superficie du pays. D'où l'importance de la décentralisation et des pôles régionaux (Diamniadio, Thiès, Saint-Louis, Ziguinchor, Touba) pour rééquilibrer le territoire."
+          },
+          {
+            "type": "REGLE",
+            "titre": "Les quatre piliers pour réduire les inégalités de développement",
+            "contenu": "1) Capital humain (éducation, formation professionnelle, santé) ; 2) Industrialisation et transformation locale des matières premières ; 3) Aménagement équilibré du territoire et bonne gouvernance ; 4) Intégration régionale (UEMOA, CEDEAO, ZLECAf) et commerce mondial plus juste."
           }
         ],
         "formules": []
@@ -8713,233 +11312,440 @@ export const GENERATED_CHAPTERS_RAW = [
       {
         "numero": 1,
         "type": "Application",
-        "titre": "Calcul et interpretation de l'IDH",
-        "enonce": "Soit deux pays fictifs de la sous-region : le Pays A affiche un PIB par habitant eleve grace au}_{\text{petrole, mais une esperance de vie faible et un taux d'alphabetisation de 45 %. Le Pays B possede un PIB par habitant modeste mais investit massivement dans l'education et la sante, affichant un taux d'alphabetisation de 85 % et une forte esperance de vie. 1. Lequel des deux pays a selon vous le meilleur IDH ? Justifiez. 2. Expliquez pourquoi le PIB ne suffit pas a mesurer le developpement.",
+        "titre": "Distinguer croissance économique et développement humain",
+        "enonce": "Lis les deux affirmations suivantes et indique pour chacune si elle est vraie ou fausse, en justifiant ta réponse en deux phrases : 1) « Si un pays a un PIB élevé, cela prouve automatiquement que tous ses habitants vivent bien et vont à l'école. » 2) « L'IDH permet de mieux mesurer le bien-être d'une population que le PIB seul. »",
         "corrige_etapes": [
-          "Etape 1 : Analyser les composantes de l'IDH (sante, education, niveau de vie).",
-          "Etape 2 : Conclure que le Pays B possedera un IDH superieur malgre un PIB inferieur, car l'education et la sante pese lourdement dans le calcul de l'IDH.",
-          "Etape 3 : Expliquer que le PIB mesure uniquement la production marchande globale et ignore la repartition des richesses et le bien-etre social."
+          "1) FAUX. Le PIB mesure uniquement la valeur totale des richesses produites dans le pays en un an, sans indiquer comment elles sont réparties ni si les habitants ont accès à la santé, à l'éducation ou à l'eau potable.",
+          "2) VRAI. Créé par le PNUD en 1990, l'IDH (compris entre 0 et 1) combine trois critères essentiels du bien-être : l'espérance de vie à la naissance (santé), le niveau d'instruction (scolarisation/alphabétisation) et le revenu par habitant (niveau de vie)."
         ],
         "necessite_schema": false
       },
       {
         "numero": 2,
-        "type": "Approfondissement",
-        "titre": "La diversite economique mondiale",
-        "enonce": "A partir de vos connaissances, classez les pays suivants dans leur categorie respective (Pays developpes, Pays emergents, PMA) : la France, le Senegal, le Bresil, le Japon, le Niger. Justifiez brievement chaque choix en vous appuyant sur des criteres economiques et sociaux.",
+        "type": "Application",
+        "titre": "Classer des pays selon leur niveau de développement",
+        "enonce": "Classe les neuf pays suivants en trois groupes (Pays développés / Pays émergents / Pays les Moins Avancés ou en développement fragile) en donnant une caractéristique commune à chaque groupe : Japon, Niger, Brésil, France, Chine, Tchad, États-Unis, Inde, Burkina Faso.",
         "corrige_etapes": [
-          "Etape 1 : Identifier la France et le Japon comme Pays developpes (IDH tres eleve, economies post-industrielles).",
-          "Etape 2 : Identifier le Bresil comme Pays emergent (puissance economique regionale, membre des BRICS, industrialisation avancee malgre de fortes inegalites).",
-          "Etape 3 : Identifier le Senegal et le Niger comme des Pays Moins Avances ou pays en developpement a faible IDH, caracterises par la vulnerabilite economique et le poids du secteur primaire."
+          "1) Pays développés (Nord) : Japon, France, États-Unis. Caractéristiques : PIB/hab. élevé, IDH > 0,88, espérance de vie > 80 ans, économies très industrialisées et tertiarisées.",
+          "2) Pays émergents : Brésil, Chine, Inde. Caractéristiques : forte croissance économique et industrialisation rapide, poids croissant dans le commerce mondial, mais persistance d'inégalités sociales et régionales internes.",
+          "3) Pays les Moins Avancés (PMA) : Niger, Tchad, Burkina Faso. Caractéristiques : faible PIB/hab., IDH faible (< 0,55), économies peu diversifiées et vulnérabilité face aux aléas climatiques et aux défis sociaux."
         ],
-        "necessite_schema": true,
-        "description_schema": "Schema structurel representant la pyramide du developpement mondial avec les pays developpes au sommet, les pays emergents au milieu et les PMA a la base."
+        "necessite_schema": false
       },
       {
         "numero": 3,
-        "type": "Sujet_Examen",
-        "titre": "Etude de cas sur les inegalites spatiales au Senegal",
-        "enonce": "Au Senegal, la region de Dakar concentre plus de 60 % des activites industrielles et des services financiers du pays, alors que certaines regions rurales de l'interieur font face a l'enclavement et a un deficit d'infrastructures sanitaires. 1. Nommez ce phenomene geographique. 2. Quelles en sont les consequences sur les populations ? 3. Proposez deux solutions pour reduire ces desequilibres.",
+        "type": "Approfondissement",
+        "titre": "Expliquer les inégalités territoriales à l’intérieur du Sénégal",
+        "enonce": "Pourquoi parle-t-on de « macrocéphalie urbaine » au Sénégal ? Donne trois exemples concrets montrant le déséquilibre entre la région de Dakar et les régions de l'intérieur, puis propose deux mesures pour mieux équilibrer le territoire national.",
         "corrige_etapes": [
-          "Etape 1 : Nommer le phenomene : la macrocephalie urbaine et la fracture spatiale centre-peripherie.",
-          "Etape 2 : Decrire les consequences : exode rural, pression sur les services a Dakar, sous-developpement et pauvrete persistante dans les zones rurales enclavées.",
-          "Etape 3 : Suggérer des solutions : la politique d'amenagement du territoire, la decentralisation effective, l'investissement dans les infrastructures rurales (pistes de production, electrification, hopitaux)."
+          "1) Définition : la macrocéphalie urbaine désigne la concentration excessive de la population, des richesses et des services dans une seule métropole (Dakar) au détriment du reste du pays.",
+          "2) Trois exemples de déséquilibres : a) Sur 0,3 % du territoire, Dakar regroupe près d'un quart de la population sénégalaise ; b) Elle concentre la grande majorité des usines, des banques, des sièges d'entreprises et des emplois formels ; c) Les meilleurs hôpitaux, grandes universités et infrastructures de transport (port, aéroport, autoroutes, TER/BRT) y sont majoritairement regroupés par rapport à des régions comme Kédougou, Matam ou Sédhiou.",
+          "3) Deux mesures de rééquilibrage : investir dans les routes, l'électricité, les hôpitaux et les centres de formation professionnelle dans les régions intérieures ; créer des pôles économiques régionaux (agropoles au Centre, au Nord et en Casamance) pour fixer les jeunes sur place."
         ],
         "necessite_schema": false
       },
       {
         "numero": 4,
-        "type": "Application",
-        "titre": "Vrai ou Faux : Indicateurs et Realites",
-        "enonce": "Repondez par Vrai ou Faux et justifiez en une phrase : 1. La croissance economique garantit automatiquement le developpement humain. 2. Tous les pays du Sud connaissent la meme croissance economique. 3. Les inegalites n'existent que entre les pays et jamais a l'interieur d'un meme pays.",
+        "type": "Approfondissement",
+        "titre": "Analyser le rôle de la transformation locale et de l’éducation",
+        "enonce": "Montre en un paragraphe argumenté pourquoi l'éducation et la transformation locale des matières premières sont deux armes décisives pour permettre à un pays comme le Sénégal de sortir durablement de la dépendance économique.",
         "corrige_etapes": [
-          "Etape 1 : Faux. La croissance est quantitative, le developpement est qualitatif et depend de la redistribution.",
-          "Etape 2 : Faux. Il y a une fracture profonde entre les pays emergents dynamiques et les PMA en difficulte.",
-          "Etape 3 : Faux. Les inegalites internes (villes/campagnes, riches/pauvres) sont presentes dans tous les pays."
+          "1) Rôle de l'éducation et de la formation professionnelle : une population instruite et bien formée (ingénieurs, techniciens, agriculteurs modernes, médecins, entrepreneurs) innove, améliore la productivité économique, réduit la pauvreté et fait progresser directement l'IDH.",
+          "2) Rôle de la transformation locale : vendre de l'arachide brute, des phosphates bruts ou des mangues non transformées rapporte peu (détérioration des termes de l'échange). Transformer ces produits au Sénégal (huile raffinée, engrais, jus, conserves, industries pétrochimiques) multiplie la valeur ajoutée, crée des milliers d'emplois pour les jeunes et réduit la dépendance aux importations coûteuses.",
+          "3) Lien entre les deux : il faut des jeunes formés pour faire tourner les usines modernes et les entreprises locales."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 5,
+        "type": "Sujet_Examen",
+        "titre": "Sujet type BFEM — Dissertation géographique",
+        "enonce": "Sujet : Le monde contemporain reste marqué par de profondes inégalités de développement entre les pays et à l'intérieur des États. Après avoir montré comment on mesure ces inégalités et comment elles s'organisent dans le monde, tu analyseras leurs principales causes et les stratégies permettant de les réduire.",
+        "corrige_etapes": [
+          "Introduction : Constat d'un monde riche mais profondément inégalitaire. Problématique : comment mesure-t-on et observe-t-on les inégalités de développement dans le monde, quelles en sont les causes et quels leviers permettent de les réduire ? Annonce du plan en trois parties.",
+          "Partie I — Mesure et géographie des inégalités : limites du PIB/habitant seul et apport de l'IDH (PNUD, 1990 : espérance de vie, instruction, RNB/hab.) et des taux d'alphabétisation et de mortalité infantile. Géographie contrastée : pays développés du Nord (Triade, IDH > 0,88), pays émergents dynamiques mais inégaux (BRICS : Chine, Inde, Brésil, Afrique du Sud), pays en développement intermédiaires (Sénégal) et PMA (majoritairement en Afrique subsaharienne). Mention des inégalités internes (Dakar vs régions intérieures).",
+          "Partie II — Des causes multiples et cumulatives : héritage historique (colonisation, économies extraverties), mécanismes économiques (détérioration des termes de l'échange, dette extérieure, faible industrialisation), défis démographiques et politiques (pression sur les écoles et l'emploi, conflits, gouvernance) et contraintes naturelles (climat, enclavement).",
+          "Partie III — Les stratégies pour réduire les écarts : investissement dans le capital humain (éducation, formation des jeunes, santé), transformation locale des matières premières et aménagement équilibré des territoires, intégration régionale africaine (UEMOA, CEDEAO, ZLECAf) et coopération mondiale plus équitable (ODD 2030, commerce juste).",
+          "Conclusion : Bilan (les inégalités ne sont pas une fatalité mais le résultat de facteurs historiques et économiques surmontables). Ouverture : la réussite du développement au XXIe siècle devra aussi être durable et respectueuse du climat."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Sujet type BFEM — Commentaire de tableau statistique",
+        "enonce": "Document : Indicateurs comparés de développement de quatre pays dans le monde (ordres de grandeur récents, PNUD / Banque mondiale).\n- Norvège : PIB/hab. = 87 000 $ | IDH = 0,966 | Espérance de vie = 83 ans | Alphabétisation adultes = 99 %\n- Brésil : PIB/hab. = 10 200 $ | IDH = 0,760 | Espérance de vie = 73 ans | Alphabétisation adultes = 94 %\n- Sénégal : PIB/hab. = 1 700 $ | IDH = 0,517 | Espérance de vie = 68 ans | Alphabétisation adultes = 58 %\n- Niger : PIB/hab. = 620 $ | IDH = 0,394 | Espérance de vie = 62 ans | Alphabétisation adultes = 38 %\nQuestions : 1) Classe ces quatre pays du plus développé au moins développé et rattache chacun à sa grande catégorie (pays développé, pays émergent, pays en développement, PMA). 2) Calcule le rapport entre le PIB par habitant de la Norvège et celui du Sénégal, puis compare leur espérance de vie. 3) À partir du tableau, identifie deux domaines prioritaires sur lesquels le Sénégal doit agir pour augmenter rapidement son IDH.",
+        "corrige_etapes": [
+          "1) Classement et catégories : 1er Norvège (IDH 0,966 : pays développé du Nord) ; 2e Brésil (IDH 0,760 : pays émergent) ; 3e Sénégal (IDH 0,517 : pays en développement en transition) ; 4e Niger (IDH 0,394 : Pays le Moins Avancé / PMA).",
+          "2) Comparaison Norvège / Sénégal : Rapport du PIB/habitant = 87 000 / 1 700 = environ 51 fois plus élevé en Norvège qu'au Sénégal. Pour l'espérance de vie, l'écart est de 83 - 68 = 15 années de vie supplémentaires en moyenne en Norvège.",
+          "3) Deux priorités pour le Sénégal : d'une part, l'éducation et l'alphabétisation (58 % contre 94 % au Brésil et 99 % en Norvège : scolarisation universelle, alphabétisation des adultes et formation professionnelle) ; d'autre part, la création de richesses et d'emplois (PIB/hab. de 1 700 $) grâce à l'industrialisation, à la transformation agricole et à la valorisation des ressources, tout en poursuivant les progrès en santé (espérance de vie déjà portée à 68 ans)."
         ],
         "necessite_schema": false
       }
     ],
     "quiz": [
       {
-        "question": "Que mesure principalement le PIB ?",
+        "question": "Que mesure précisément le Produit Intérieur Brut (PIB) d’un pays ?",
         "options": [
-          "Le niveau d'education d'une population",
-          "La valeur totale des biens et services produits sur un territoire",
-          "L'esperance de vie a la naissance",
-          "Le taux de pauvrete absolue"
+          "Le niveau d’instruction de la population",
+          "La valeur totale des biens et services produits sur son territoire en une année",
+          "Le nombre total d’habitants du pays",
+          "L’espérance de vie moyenne à la naissance"
         ],
         "correctIndex": 1,
-        "explanation": "Le PIB (Produit Interieur Brut) est l'indicateur quantitatif de la production economique globale d'un pays."
+        "explanation": "Le PIB est un indicateur strictement économique mesurant la production annuelle de richesses d'un pays."
       },
       {
-        "question": "Quel organisme international a cree l'Indice de Developpement Humain (IDH) ?",
+        "question": "Quelle organisation de l’ONU a créé l’Indice de Développement Humain (IDH) en 1990 ?",
         "options": [
-          "La Banque Mondiale",
-          "Le Fonds Monetaire International",
-          "Le Programme des Nations Unies pour le Developpement",
-          "L'Organisation Mondiale de la Sante"
+          "L’UNESCO",
+          "Le PNUD",
+          "L’OMS",
+          "La FAO"
+        ],
+        "correctIndex": 1,
+        "explanation": "Le Programme des Nations Unies pour le Développement (PNUD) publie chaque année le classement mondial de l'IDH."
+      },
+      {
+        "question": "Lequel de ces indicateurs n’entre PAS directement dans le calcul de l’IDH ?",
+        "options": [
+          "L’espérance de vie à la naissance",
+          "Le niveau d’instruction (scolarisation)",
+          "Le Revenu National Brut par habitant",
+          "La superficie du pays en kilomètres carrés"
+        ],
+        "correctIndex": 3,
+        "explanation": "La superficie d'un pays n'a rien à voir avec son niveau de développement humain."
+      },
+      {
+        "question": "Un pays ayant un IDH de 0,920 appartient à quelle catégorie ?",
+        "options": [
+          "Pays à développement humain très élevé (pays développé)",
+          "Pays les Moins Avancés (PMA)",
+          "Pays à IDH faible",
+          "Pays sans croissance économique"
+        ],
+        "correctIndex": 0,
+        "explanation": "Au-dessus de 0,800, le développement humain est classé très élevé ; les pays développés dépassent généralement 0,880."
+      },
+      {
+        "question": "Quels pays composent historiquement le groupe des BRICS parmi les pays émergents ?",
+        "options": [
+          "Belgique, Roumanie, Italie, Canada, Suisse",
+          "Brésil, Russie, Inde, Chine, Afrique du Sud",
+          "Bénin, Rwanda, Irak, Chili, Sénégal",
+          "Burkina, République du Congo, Indonésie, Cuba, Soudan"
+        ],
+        "correctIndex": 1,
+        "explanation": "L'acronyme BRICS désigne historiquement le Brésil, la Russie, l'Inde, la Chine et l'Afrique du Sud."
+      },
+      {
+        "question": "Dans quelle région du monde se concentre la majorité des Pays les Moins Avancés (PMA) ?",
+        "options": [
+          "En Europe occidentale",
+          "En Amérique du Nord",
+          "En Afrique subsaharienne",
+          "En Océanie développée"
         ],
         "correctIndex": 2,
-        "explanation": "L'IDH a ete cree en 1990 par le PNUD pour evaluer le developpement sous l'angle qualitatif."
+        "explanation": "Sur environ 45 PMA recensés par l'ONU, plus de trente se situent en Afrique subsaharienne."
       },
       {
-        "question": "Quels sont les trois axes retenus pour calculer l'IDH ?",
+        "question": "Pourquoi l’Australie est-elle classée dans les pays du « Nord » économique ?",
         "options": [
-          "Agriculture, industrie, services",
-          "Sante/longevite, education/savoir, niveau de vie decent",
-          "PIB, PNB, inflation",
-          "Superficie, population, ressources naturelles"
+          "Parce qu’elle se situe au pôle Nord",
+          "Parce qu’elle possède un PIB par habitant et un IDH très élevés",
+          "Parce qu’elle est membre de l’Union européenne",
+          "Parce qu’elle n’a aucune industrie"
         ],
         "correctIndex": 1,
-        "explanation": "L'IDH combine la sante (esperance de vie), l'education (duree de scolarisation) et le revenu national brut par habitant."
+        "explanation": "La notion de « Nord » désigne le niveau de développement économique et social, non la latitude exacte."
       },
       {
-        "question": "Parmi ces pays, lequel fait partie des BRICS (pays emergents) ?",
+        "question": "Qu’est-ce qu’une économie extravertie héritée de la colonisation ?",
         "options": [
-          "Le Senegal",
-          "La France",
-          "Le Bresil",
-          "Le Niger"
+          "Une économie tournée vers l’exportation de matières premières brutes et l’importation de produits finis",
+          "Une économie qui interdit tout commerce avec l’étranger",
+          "Une économie exclusivement fondée sur l’informatique",
+          "Une économie sans aucune agriculture"
         ],
-        "correctIndex": 2,
-        "explanation": "Le Bresil est l'un des membres fondateurs des BRICS, aux cotés de la Russie, de l'Inde, de la Chine et de l'Afrique du Sud."
+        "correctIndex": 0,
+        "explanation": "L'extraversion rend les pays du Sud dépendants des cours mondiaux des matières premières et des produits manufacturés étrangers."
       },
       {
-        "question": "Que signifie l'acronyme PMA ?",
+        "question": "Que désigne la « macrocéphalie urbaine » au Sénégal ?",
         "options": [
-          "Pays a Moyenne Activite",
-          "Pays Moins Avances",
-          "Programme Mondial d'Aide",
-          "Production Mondiale Agricole"
-        ],
-        "correctIndex": 1,
-        "explanation": "Les PMA designent les Pays Moins Avances, qui font face aux defis structurels de developpement les plus graves."
-      },
-      {
-        "question": "Qu'appelle-t-on fracture spatiale a l'interieur d'un pays ?",
-        "options": [
-          "Une frontiere politique entre deux regions",
-          "L'ecart de developpement et d'equipements entre les metropoles et les peripheries rurales",
-          "La difference de climat entre le nord et le sud du pays",
-          "La separation des pouvoirs legislatif et executif"
+          "L’égalité parfaite entre toutes les régions du pays",
+          "La concentration excessive de la population, des industries et des services dans la région de Dakar",
+          "La disparition complète des villes au profit des villages",
+          "L’absence de port maritime au Sénégal"
         ],
         "correctIndex": 1,
-        "explanation": "La fracture spatiale reflete les desequilibres territoriaux, notamment l'opposition entre espaces urbains dynamiques et espaces ruraux marginalises."
+        "explanation": "Sur 0,3 % du territoire, Dakar concentre près d'un quart des Sénégalais et l'essentiel des activités modernes."
+      },
+      {
+        "question": "Que mesure le taux d’alphabétisation des adultes ?",
+        "options": [
+          "Le pourcentage d’adultes sachant lire et écrire un texte simple",
+          "Le nombre d’écoles primaires par kilomètre carré",
+          "Le revenu moyen d’une famille en FCFA",
+          "La part des exportations agricoles"
+        ],
+        "correctIndex": 0,
+        "explanation": "L'alphabétisation est un indicateur social majeur du niveau d'instruction d'une population."
+      },
+      {
+        "question": "Quel est l’intérêt majeur de la transformation locale des matières premières pour un pays en développement ?",
+        "options": [
+          "Diminuer le nombre d’emplois locaux",
+          "Créer de la valeur ajoutée, des emplois qualifiés et réduire la dépendance aux importations",
+          "Augmenter la détérioration des termes de l’échange",
+          "Supprimer les échanges régionaux"
+        ],
+        "correctIndex": 1,
+        "explanation": "Transformer sur place les produits agricoles et miniers permet de vendre des biens plus rentables et de développer l'industrie nationale."
+      },
+      {
+        "question": "Que sont les ODD adoptés par l’ONU à l’horizon 2030 ?",
+        "options": [
+          "Les Organisations de Défense Douanière",
+          "Les 17 Objectifs de Développement Durable visant à éradiquer la pauvreté et réduire les inégalités",
+          "Les Offices de Distribution de Données",
+          "Les Ordres de Déplacement Démographique"
+        ],
+        "correctIndex": 1,
+        "explanation": "Les 17 ODD fixent un programme mondial commun contre la pauvreté, la faim, les inégalités et pour l'éducation, la santé et le climat."
       }
     ],
     "fiche_memo": [
-      "Le PIB mesure la richesse produite, tandis que l'IDH evalue le bien-etre humain (sante, education, revenu).",
-      "L'IDH varie de 0 a 1 ; plus il est proche de 1, plus le developpement humain est eleve.",
-      "Le monde contemporain n'est plus binaire (Nord/Sud) mais complexe : pays developpes, pays emergents et PMA.",
-      "Les pays emergents se caracterisent par une forte croissance economique et une insertion acceleree dans la mondialisation.",
-      "Les PMA souffrent de retards structurels et d'une grande vulnerabilite economique et climatique.",
-      "Les inegalites existent aussi a l'interieur des Etats entre centres urbains et espaces ruraux, ainsi qu'entre classes sociales."
+      "Ne pas confondre croissance économique (hausse quantitative du PIB) et développement humain (amélioration globale des conditions de vie).",
+      "L’IDH (PNUD, 1990), compris entre 0 et 1, associe 3 critères : espérance de vie, niveau d’instruction et RNB par habitant.",
+      "Indicateurs complémentaires essentiels : PIB/habitant, taux d’alphabétisation, mortalité infantile, accès à l’eau potable et à l’électricité.",
+      "Typologie mondiale : pays développés du Nord (Triade, IDH > 0,88), pays émergents (BRICS : Chine, Inde, Brésil, Afrique du Sud), pays en développement intermédiaires (Sénégal) et PMA (IDH < 0,55).",
+      "Causes des inégalités : héritage colonial (économies extraverties), détérioration des termes de l’échange, endettement, faible industrialisation, pression démographique, conflits et aléas climatiques.",
+      "Inégalités internes au Sénégal : macrocéphalie de Dakar (0,3 % du territoire, ~23 % de la population, majorité des industries et services) face aux régions intérieures.",
+      "Leviers de réduction des inégalités : éducation et formation professionnelle, santé, transformation locale des matières premières et aménagement équilibré du territoire.",
+      "Coopération et intégration : UEMOA, CEDEAO, ZLECAf en Afrique et Objectifs de Développement Durable (ODD 2030) à l’échelle mondiale."
     ],
     "lexique": [
       {
-        "terme": "PIB",
-        "definition": "Produit Interieur Brut : valeur totale des biens et services produites a l'interieur d'un pays donne au cours d'une annee."
+        "terme": "PIB (Produit Intérieur Brut)",
+        "definition": "Valeur totale des biens et services produits sur le territoire d'un pays au cours d'une année."
       },
       {
-        "terme": "IDH",
-        "definition": "Indice de Developpement Humain : indicateur composite mesurant la sante, l'education et le revenu par habitant."
+        "terme": "PIB par habitant",
+        "definition": "Richesse moyenne produite par habitant (PIB divisé par la population totale), utilisée pour comparer les niveaux économiques."
       },
       {
-        "terme": "Pays emergent",
-        "definition": "Pays dont la croissance economique est forte et dont le niveau de vie et les structures se rapprochent de ceux des pays developpes."
+        "terme": "IDH (Indice de Développement Humain)",
+        "definition": "Indicateur du PNUD compris entre 0 et 1 mesurant le développement selon l'espérance de vie, l'instruction et le niveau de vie."
       },
       {
-        "terme": "PMA",
-        "definition": "Pays Moins Avances : categorie de pays les plus pauvres de la planete selon l'ONU."
+        "terme": "Taux d’alphabétisation",
+        "definition": "Pourcentage de la population adulte (15 ans et plus) capable de lire et d'écrire."
       },
       {
-        "terme": "Fracture spatiale",
-        "definition": "Ingegalite de developpement et d'amenagement entre differents territoires d'un meme pays."
+        "terme": "Pays émergent",
+        "definition": "Pays du Sud connaissant une forte croissance économique et une industrialisation rapide (ex. Chine, Inde, Brésil, Afrique du Sud)."
       },
       {
-        "terme": "Macrocephalie urbaine",
-        "definition": "Developpement demographique et economique disproportionne d'une seule ville (souvent la capitale) par rapport au reste du pays."
+        "terme": "PMA (Pays les Moins Avancés)",
+        "definition": "Catégorie de l'ONU regroupant les pays les plus pauvres et les plus vulnérables économiquement et socialement."
+      },
+      {
+        "terme": "Termes de l’échange",
+        "definition": "Rapport entre les prix des produits exportés par un pays et les prix des produits qu'il importe."
+      },
+      {
+        "terme": "Macrocéphalie urbaine",
+        "definition": "Concentration disproportionnée de la population, des richesses et des infrastructures dans une seule grande ville (comme Dakar au Sénégal)."
+      },
+      {
+        "terme": "ZLECAf",
+        "definition": "Zone de Libre-Échange Continentale Africaine destinée à stimuler le commerce intra-africain et l'industrialisation."
+      },
+      {
+        "terme": "ODD (Objectifs de Développement Durable)",
+        "definition": "Ensemble de 17 objectifs adoptés par l'ONU pour 2030 afin d'éradiquer la pauvreté, protéger la planète et réduire les inégalités."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Indicateurs",
+        "front": "Quels sont les trois critères qui composent l’IDH ?",
+        "back": "1) Santé (espérance de vie à la naissance) ; 2) Éducation (durée de scolarisation / alphabétisation) ; 3) Niveau de vie (RNB par habitant en PPA)."
+      },
+      {
+        "tag": "Définition",
+        "front": "Quelle différence y a-t-il entre croissance économique et développement ?",
+        "back": "La croissance est quantitative (augmentation du PIB) ; le développement est qualitatif et inclut la santé, l'éducation et le bien-être de tous."
+      },
+      {
+        "tag": "Typologie",
+        "front": "Quelles sont les trois grandes catégories de pays dans le monde actuel ?",
+        "back": "Les pays développés du Nord (Triade, IDH > 0,88), les pays émergents (BRICS) et les pays en développement / PMA (IDH < 0,55)."
+      },
+      {
+        "tag": "Causes",
+        "front": "Qu’est-ce que la détérioration des termes de l’échange ?",
+        "back": "Le fait que les matières premières brutes exportées par le Sud se vendent peu cher alors que les produits industriels importés coûtent toujours plus cher."
+      },
+      {
+        "tag": "Sénégal",
+        "front": "Comment se manifestent les inégalités territoriales au Sénégal ?",
+        "back": "Par la macrocéphalie de Dakar (0,3 % du territoire mais ~23 % de la population et l'essentiel des industries/services) face aux régions intérieures."
+      },
+      {
+        "tag": "Solutions",
+        "front": "Citez quatre leviers majeurs pour réduire les inégalités de développement.",
+        "back": "Investir dans l'éducation et la santé, transformer localement les matières premières, équilibrer l'aménagement du territoire et renforcer l'intégration africaine (ZLECAf)."
       }
     ],
     "metadata_future": {
       "wolof_pret": false
-    },
-    "partie": "Programme officiel",
-    "resume_court": "Ce chapitre analyse les mutations de la geographie economique mondiale en distinguant croissance et developpement, en cartographiant les pays developpes, emergents et PMA, et en mettant en lumiere les inegalites spatiales et sociales au sein des Etats."
+    }
   },
   {
     "id": "3eme-geo-06-systemes-economiques",
     "niveau": "3eme",
-    "serie": "Tronc Commun",
+    "serie": "Collège — BFEM",
     "matiere": "geographie",
     "numero_chapitre": 6,
     "titre_chapitre": "Les systèmes économiques",
     "duree_heures": 4,
+    "partie": "Partie 3 : Systèmes économiques et coopération internationale",
+    "resume_court": "Étude comparative des grands systèmes économiques contemporains : le système capitaliste (économie de marché), le système socialiste (économie planifiée), la réalité dominante de l'économie mixte et le poids déterminant de l'économie informelle au Sénégal et en Afrique.",
     "objectifs_pedagogiques": [
-      "Definir un systeme economique et ses trois grandes questions fondamentales.",
-      "Comparer les fondements du systeme capitaliste et du systeme socialiste.",
-      "Comprendre les caracteristiques et les enjeux des economies mixtes dans le contexte contemporain."
+      "Définir un système économique et identifier les trois questions économiques fondamentales (quoi, comment et pour qui produire).",
+      "Expliquer les principes, les atouts et les limites du système capitaliste (économie de marché) et du système socialiste (économie planifiée).",
+      "Analyser le fonctionnement de l'économie mixte en distinguant le rôle du secteur privé et celui de l'État régulateur.",
+      "Caractériser l'importance, les atouts et les défis de l'économie informelle au Sénégal."
     ],
     "prerequis": [
-      "Notions de production, de consommation et d'echanges marchands.",
-      "Connaissance generale de l'organisation de l'Etat et du secteur prive au Senegal."
+      "Notions de production, de consommation, d'épargne et d'échanges marchands.",
+      "Connaissance de base des secteurs d'activité (primaire, secondaire, tertiaire) au Sénégal.",
+      "Repères historiques sur la Guerre froide et l'opposition entre bloc occidental et bloc soviétique."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Quelle est la principale caractéristique du système capitaliste ?",
+        "options": [
+          "La propriété collective de toutes les terres et usines par l'État",
+          "La propriété privée des moyens de production et la libre concurrence sur le marché",
+          "La fixation autoritaire de tous les prix par un plan quinquennal",
+          "L'interdiction totale du commerce avec l'étranger"
+        ],
+        "correctIndex": 1,
+        "explanation": "Le système capitaliste repose sur la propriété privée des moyens de production, la liberté d'entreprendre et la régulation des prix par le marché."
+      },
+      {
+        "question": "Comment appelle-t-on le système économique qui combine secteur privé et intervention de l'État ?",
+        "options": [
+          "L'économie de subsistance",
+          "L'économie planifiée intégrale",
+          "L'économie mixte",
+          "Le troc traditionnel"
+        ],
+        "correctIndex": 2,
+        "explanation": "L'économie mixte associe la liberté d'entreprise propre au marché et l'intervention régulatrice, sociale et stratégique de l'État."
+      },
+      {
+        "question": "Au Sénégal, un artisan menuisier de Colobane ou une vendeuse de légumes au marché Tilène non déclarés au registre du commerce relèvent principalement de :",
+        "options": [
+          "L'économie informelle",
+          "L'économie planifiée soviétique",
+          "La fonction publique d'État",
+          "Les firmes multinationales cotées en bourse"
+        ],
+        "correctIndex": 0,
+        "explanation": "L'économie informelle regroupe les activités légales de production de biens et services qui échappent à l'enregistrement officiel, à la fiscalité formelle et à la protection sociale classique."
+      }
     ],
     "sections": [
       {
-        "titre": "1. Le systeme capitaliste ou economie de marche",
+        "titre": "1. Le système capitaliste ou économie de marché",
         "explication_complete": [
-          "Le systeme capitaliste, egalement appele economie de marche ou liberalisme economique, repose sur la propriete privee des moyens de production et sur la liberte d'entreprise. Dans ce systeme, l'allocation des ressources et la determination des prix resultent fondamentalement de la confrontation entre l'offre et la demande sur le marche.",
-          "La motivation principale des agents economiques prives est la recherche du profit individuel. C'est la main invisible du marche, concept theorise par Adam Smith, qui est censee reguler l'activite economique de maniere optimale sans intervention excessive de l'Etat. La concurrence joue ici un role central en stimulant l'innovation et en incitant a la baisse des prix.",
-          "Cependant, le systeme capitaliste montre des limites structurelles, notamment les inegalites sociales accrues, les cycles economiques recurrents et les defaillances du marche en matiere de biens publics ou d'externalites environnementales negatives."
+          "Un système économique désigne l'ensemble des règles, des institutions et des mécanismes qu'une société met en place pour répondre à trois questions fondamentales face à la rareté des ressources : quoi produire, comment produire et pour qui produire. Né en Europe occidentale avec l'essor du commerce et de la Révolution industrielle aux XVIIIe et XIXe siècles, le système capitaliste — également appelé économie de marché ou système libéral — est devenu le modèle économique dominant à l'échelle mondiale.",
+          "Le capitalisme repose sur trois piliers indissociables : la propriété privée des moyens de production (terres, usines, machines, capitaux), la liberté d'entreprendre et de commercer, et la régulation des échanges par le marché. Sur ce marché, les prix ne sont pas imposés par l'État mais résultent de la confrontation entre l'offre (les producteurs) et la demande (les consommateurs). La recherche du profit individuel constitue le moteur de l'activité : selon l'économiste écossais Adam Smith (1776), la poursuite des intérêts individuels guidée par la « main invisible » du marché favorise l'efficacité collective.",
+          "La concurrence entre entreprises stimule l'innovation technologique, améliore la qualité des produits et tend à faire baisser les prix pour les consommateurs. Par exemple, au Sénégal, la concurrence entre opérateurs privés de téléphonie mobile (Orange, Yas/Free, Expresso) ou entre services de transfert d'argent (Wave, Orange Money) a fortement réduit les tarifs et accéléré la modernisation des services.",
+          "Toutefois, le système capitaliste présente des limites structurelles importantes. Livré à lui-même, il creuse les inégalités sociales entre détenteurs de capitaux et travailleurs peu qualifiés, provoque des crises économiques cycliques (chômage, faillites, inflation) et peut négliger les biens collectifs peu rentables (écoles rurales, hôpitaux publics) ou la protection de l'environnement (pollution, surexploitation des ressources)."
         ],
         "encadres": [
           {
             "type": "REGLE",
-            "titre": "Les piliers du capitalisme",
-            "contenu": "Le capitalisme repose sur trois piliers indissociables : la propriete privee des moyens de production, la liberte d'entreprendre et le liberte des echanges regie par la loi de l'offre et de la demande."
+            "titre": "Les 4 principes clés du système capitaliste",
+            "contenu": "1) Propriété privée des moyens de production ; 2) Liberté d'entreprise et d'échange ; 3) Recherche du profit comme moteur ; 4) Fixation des prix par la loi de l'offre et de la demande dans un cadre concurrentiel."
           },
           {
             "type": "EXEMPLE_RESOLU",
-            "titre": "Cas d'application au Senegal",
-            "contenu": "L'ouverture des marches au Senegal, avec la presence d'entreprises privees nationales et multinationales dans les secteurs des telecommunications (Orange, Expresso, Free) et de la grande distribution, illustre la dynamique de la libre concurrence propre au systeme de marche."
+            "titre": "La loi de l'offre et de la demande sur un marché sénégalais",
+            "contenu": "À l'approche de la Tabaski à Dakar ou à Thiès, la demande de moutons et d'oignons augmente fortement. Si l'offre disponible reste limitée, les prix grimpent rapidement (parfois de 100 000 FCFA à plus de 180 000 FCFA pour un mouton). À l'inverse, en pleine saison de récolte des mangues en Casamance, l'offre abondante fait chuter le prix du kilogramme."
           }
         ],
         "formules": []
       },
       {
-        "titre": "2. Le systeme socialiste ou economie planifiee",
+        "titre": "2. Le système socialiste ou économie planifiée",
         "explication_complete": [
-          "A l'oppose du capitalisme, le systeme socialiste ou economie planifiee repose sur la propriete collective ou publique des moyens de production. L'Etat detient et controle l'ensemble des industries, des terres et des infrastructures de transport.",
-          "Dans cette organisation, il n'y a pas de place pour le marche concurrentiel au sens capitaliste. C'est une instance centrale de planfication qui determine de maniere imperative ce qui doit etre produit, en quelles quantites, selon quelles methodes et a quels prix. L'objectif affiche est la justice sociale, l'egalite entre les citoyens et l'eradication de l'exploitation de l'homme par l'homme.",
-          "Historiquement incarne par l'URSS et les pays du bloc de l'Est, ce systeme a connu de graves dysfonctionnements : penuries chroniques de biens de consommation, manque d'incitation a l'innovation, bureaucratisation excessive et lourdeurs de gestion."
+          "Apparu au XXe siècle en réaction aux inégalités sociales du capitalisme industriel, le système socialiste — ou économie planifiée — s'inspire des théories de Karl Marx et a été appliqué pour la première fois en Union soviétique (URSS) après la révolution de 1917, puis dans les pays d'Europe de l'Est, en Chine populaire (1949) et à Cuba. Son objectif affiché est d'instaurer une société plus juste et égalitaire en supprimant l'exploitation des travailleurs par les propriétaires privés.",
+          "Dans une économie planifiée intégrale, les moyens de production (terres agricoles, mines, usines, banques, transports) appartiennent à la collectivité, c'est-à-dire à l'État ou à des coopératives publiques. La propriété privée productive est supprimée ou réduite à une part marginale. Ce n'est plus le marché qui coordonne l'économie, mais une administration centrale qui élabore une planification impérative, souvent organisée sous forme de plans quinquennaux (sur cinq ans).",
+          "L'État décide autoritairement des quantités à produire, des secteurs prioritaires (souvent l'industrie lourde), des salaires et des prix de vente des marchandises. Ce modèle a permis dans certains pays une industrialisation rapide, la généralisation de la scolarisation, l'accès gratuit aux soins de santé et le plein emploi officiel. Après les indépendances africaines dans les années 1960, plusieurs États ont expérimenté des formes de socialisme africain ou de forte planification étatique pour bâtir leurs jeunes économies.",
+          "Cependant, l'économie planifiée centralisée a révélé de graves dysfonctionnements structurels qui ont conduit à l'effondrement du bloc soviétique en 1991. L'absence de concurrence et de récompense du mérite individuel a freiné l'innovation et la productivité. La lourdeur bureaucratique empêchait d'ajuster l'offre aux besoins réels des ménages, engendrant des pénuries chroniques de biens de consommation courante, de longues files d'attente et le développement d'un marché noir. Aujourd'hui, très peu d'États (comme la Corée du Nord ou partiellement Cuba) maintiennent ce modèle strict, tandis que la Chine a évolué vers une « économie socialiste de marché »."
         ],
         "encadres": [
           {
             "type": "REGLE",
-            "titre": "Le role de la Planification Imperative",
-            "contenu": "Dans l'economie planifiee, le plan remplace le marche. Les prix et les volumes de production sont fixes par decret de l'Etat pour une periode determinee (ex: plans quinquennaux)."
+            "titre": "Planification impérative vs Planification indicative",
+            "contenu": "La planification impérative (système socialiste) impose par la loi des quotas de production et des prix fixes aux entreprises publiques. La planification indicative (utilisée dans les économies mixtes comme le Sénégal) fixe de grandes orientations et encourage le secteur privé sans le contraindre par décret."
           },
           {
             "type": "ATTENTION",
-            "titre": "Confusion frequente",
-            "contenu": "Ne pas confondre socialisme democratique (courant politique) et economie planifiee integrale (modele economique et historique strict)."
+            "titre": "Éviter l'anachronisme au BFEM",
+            "contenu": "Ne pas écrire que l'URSS existe encore aujourd'hui ni que la Chine actuelle est une économie purement planifiée sans entreprises privées. Préciser que l'URSS s'est disloquée en 1991 et que la Chine combine contrôle politique de l'État et ouverture au marché capitaliste."
           }
         ],
         "formules": []
       },
       {
-        "titre": "3. La realite contemporaine : l'economie mixte",
+        "titre": "3. L'économie mixte : le modèle dominant aujourd'hui",
         "explication_complete": [
-          "Aujourd'hui, la quasi-totalite des nations de la planete, y compris le Senegal, ont adopte un systeme hybride appele economie mixte. Ce systeme combine la liberte d'entreprise et le dynamisme du marche prive avec une intervention regulatrice et sociale de l'Etat.",
-          "L'Etat intervient pour corriger les defaillances du marche, assurer la redistribution des richesses a travers l'impot et les prestations sociales, produire des biens publics (education, sante, infrastructures de base) et reglementer les activites economiques pour proteger les consommateurs et l'environnement.",
-          "Dans les pays en developpement comme le Senegal, l'Etat joue egalement un role strategique d'impulsion a travers des plans de developpement (comme le Plan Senegal Emergent) pour attirer les investissements et developper les infrastructures structurantes."
+          "Face aux excès du capitalisme pur (inégalités, crises) et à l'échec de la planification intégrale (pénuries, bureaucratie), la grande majorité des pays du monde — en Europe, en Amérique, en Asie comme en Afrique — fonctionnent aujourd'hui selon le modèle de l'économie mixte. Ce système hybride associe la liberté d'entreprise et les mécanismes du marché à une intervention régulatrice, sociale et stratégique de l'État.",
+          "Dans une économie mixte, deux secteurs coexistent et se complètent. D'une part, le secteur privé regroupe les entreprises individuelles, les PME et les grandes sociétés privées qui produisent la majorité des biens et services marchands dans un cadre concurrentiel. D'autre part, le secteur public comprend les administrations (ministères, collectivités territoriales) et les entreprises publiques ou parapubliques intervenant dans des domaines jugés stratégiques.",
+          "L'État remplit trois fonctions majeures dans une économie mixte : une fonction d'allocation (produire des biens et services publics essentiels comme les routes, les écoles publiques, les hôpitaux, la sécurité et la justice), une fonction de redistribution (prélever des impôts et cotisations pour financer les bourses scolaires, les filets sociaux et réduire les inégalités) et une fonction de régulation (fixer le salaire minimum, contrôler les prix de denrées de première nécessité, protéger les consommateurs et l'environnement).",
+          "Le Sénégal illustre parfaitement ce modèle d'économie mixte. Aux côtés d'un secteur privé dynamique (banques, télécommunications, agro-industrie, BTP, commerce), l'État sénégalais conserve un rôle d'impulsion à travers ses stratégies nationales de développement (infrastructures structurantes, souveraineté alimentaire et énergétique) et des entreprises publiques ou partenariats public-privé (SENELEC pour l'électricité, Port autonome de Dakar, gestion de l'eau, transports publics comme Dakar Dem Dikk et le TER)."
         ],
         "encadres": [
           {
             "type": "METHODE",
-            "titre": "Analyser une economie mixte",
-            "contenu": "Pour analyser une economie mixte, il faut identifier : 1) Le secteur prive (entreprises, marche, concurrence) ; 2) Le secteur public (entreprises nationales, services publics) ; 3) Le cadre reglementaire et fiscal de l'Etat."
+            "titre": "Analyser une économie mixte en trois étapes",
+            "contenu": "Pour caractériser l'économie d'un pays comme le Sénégal dans un devoir de géographie, identifiez toujours : 1) le poids du secteur privé et du marché ; 2) les entreprises et services publics gérés par l'État ; 3) les outils de régulation (impôts, subventions, contrôle des prix du riz, de l'huile ou du carburant)."
+          },
+          {
+            "type": "EXEMPLE_RESOLU",
+            "titre": "L'intervention régulatrice de l'État sénégalais sur les prix",
+            "contenu": "En période d'inflation mondiale, l'État du Sénégal intervient dans le marché libre en plafonnant les prix ou en subventionnant des produits de première nécessité (riz brisé, sucre, huile, pain, gaz butane, électricité) afin de préserver le pouvoir d'achat des ménages tout en laissant le secteur privé importer et distribuer ces biens."
+          }
+        ],
+        "formules": []
+      },
+      {
+        "titre": "4. Le poids et les enjeux de l'économie informelle au Sénégal",
+        "explication_complete": [
+          "Dans les pays en développement, et particulièrement en Afrique subsaharienne, l'étude des systèmes économiques serait incomplète sans analyser l'économie informelle. Celle-ci désigne l'ensemble des activités économiques légales de production de biens ou de services qui s'exercent en marge du cadre administratif, fiscal et juridique officiel : absence d'immatriculation au registre du commerce, comptabilité non normée et absence de déclaration systématique des travailleurs aux organismes de sécurité sociale.",
+          "Au Sénégal, l'économie informelle occupe une place considérable : selon les enquêtes nationales de l'ANSD (Agence nationale de la statistique et de la démographie), elle concentre plus de 80 % des emplois non agricoles et contribue pour près de 40 % à 50 % du PIB. Elle est visible partout dans les villes comme dans les campagnes : commerçants des marchés Sandaga, Colobane, Tilène ou Ocass à Touba, tailleurs, mécaniciens, menuisiers, coiffeurs, vendeurs ambulants, chauffeurs de cars rapides ou de motos-taxis Jakarta, ainsi que la petite agriculture familiale et la pêche artisanale.",
+          "Ce secteur joue un rôle économique et social irremplaçable. Il constitue un véritable amortisseur social face au chômage des jeunes diplômés et à l'exode rural, en permettant à des millions de familles de générer des revenus quotidiens en FCFA avec un faible capital de départ. Il fait preuve d'une grande souplesse d'adaptation aux besoins locaux (vente au détail en petites quantités accessibles aux ménages modestes) et sert souvent de centre d'apprentissage pratique pour les métiers artisanaux.",
+          "Néanmoins, la prédominance de l'informel pose d'importants défis pour le développement national. Les travailleurs informels souffrent de revenus irréguliers, de conditions de travail parfois pénibles et d'une absence de protection sociale (retraite, assurance maladie, congés payés). Pour les entreprises informelles, le manque de documents officiels bloque l'accès au crédit bancaire et aux marchés publics. Enfin, pour l'État, la faible fiscalisation de ce secteur limite les recettes budgétaires nécessaires au financement des écoles, des routes et des hôpitaux. Les pouvoirs publics cherchent donc à accompagner une formalisation progressive grâce à la simplification fiscale, à la microfinance et à la Couverture Maladie Universelle (CMU)."
+        ],
+        "encadres": [
+          {
+            "type": "ATTENTION",
+            "titre": "Économie informelle ne signifie pas économie illégale",
+            "contenu": "Ne confondez jamais le secteur informel (activités utiles et licites mais non enregistrées, comme un cordonnier ou une restauratrice de rue) avec l'économie criminelle ou illicite (trafic de drogue, contrebande d'armes, blanchiment d'argent)."
+          },
+          {
+            "type": "METHODE",
+            "titre": "Présenter un bilan nuancé de l'économie informelle au BFEM",
+            "contenu": "Dans un paragraphe argumenté, opposez toujours les deux faces de l'informel : d'un côté ses atouts (création d'emplois, lutte contre la pauvreté, formation par apprentissage, dynamisme commercial) et de l'autre ses limites (précarité sociale, manque à gagner fiscal pour l'État, difficulté d'accès au crédit bancaire)."
           }
         ],
         "formules": []
@@ -8949,216 +11755,440 @@ export const GENERATED_CHAPTERS_RAW = [
       {
         "numero": 1,
         "type": "Application",
-        "titre": "Identification des systemes economiques",
-        "enonce": "Associez chaque caracteristique suivante au systeme economique correspondant (Capitaliste ou Socialiste) : a) Propriete privee des usines ; b) Fixation autoritaire des prix par l'Etat ; c) Recherche du profit individuel ; d) Planification imperative de la production.",
+        "titre": "Classer les caractéristiques des systèmes économiques",
+        "enonce": "Classez chacune des caractéristiques suivantes dans le système économique correspondant (Capitalisme, Socialisme planifié ou Économie mixte) :\n1. L'État fixe par décret les quantités de blé et d'acier à produire pendant cinq ans.\n2. Les entreprises privées fixent librement leurs prix selon l'offre et la demande sans intervention publique.\n3. Le secteur privé coexiste avec des entreprises publiques comme la SENELEC et des écoles publiques gratuites.\n4. La propriété privée des usines et des banques est interdite.\n5. La recherche du profit individuel et la concurrence stimulent l'innovation.\n6. L'État prélève des impôts sur les entreprises privées pour subventionner le riz et financer les hôpitaux.",
         "corrige_etapes": [
-          "Etape 1 : Analyser la caracteristique a) -> La propriete privee est le fondement du systeme capitaliste.",
-          "Etape 2 : Analyser la caracteristique b) -> La fixation autoritaire des prix releve de l'economie planifiee (socialiste).",
-          "Etape 3 : Analyser la caracteristique c) -> La recherche du profit individuel motive les acteurs du capitalisme.",
-          "Etape 4 : Analyser la caracteristique d) -> La planification imperative est l'outil central du systeme socialiste."
+          "Étape 1 — Identifier les caractéristiques du système socialiste (économie planifiée) : propositions 1 (planification quinquennale impérative par décret) et 4 (interdiction de la propriété privée des moyens de production).",
+          "Étape 2 — Identifier les caractéristiques du système capitaliste (économie de marché) : propositions 2 (prix fixés uniquement par l'offre et la demande) et 5 (recherche du profit et libre concurrence).",
+          "Étape 3 — Identifier les caractéristiques de l'économie mixte : propositions 3 (coexistence du secteur privé et du secteur public comme la SENELEC) et 6 (fiscalité et redistribution sociale de l'État pour soutenir le pouvoir d'achat et les services publics)."
         ],
         "necessite_schema": false
       },
       {
         "numero": 2,
-        "type": "Approfondissement",
-        "titre": "Les trois questions fondamentales de l'economie",
-        "enonce": "Tout systeme economique doit repondre a trois questions de base : Quoi produire ? Comment produire ? Pour qui produire ? Expliquez comment une economie de marche repond a ces questions par rapport a une economie planifiee, en prenant l'exemple de la filiere agricole au Senegal.",
+        "type": "Application",
+        "titre": "Distinguer secteur formel, secteur public et secteur informel au Sénégal",
+        "enonce": "Pour chaque acteur économique sénégalais ci-dessous, indiquez s'il appartient au secteur public, au secteur privé formel ou au secteur informel, puis justifiez brièvement :\na) Un lycée public de Saint-Louis.\nb) Une vendeuse de poissons frais non déclarée sur la plage de Soumbédioune.\nc) Une usine agroalimentaire déclarée au registre du commerce à Rufisque et cotisant à l'IPRES.\nd) Un atelier de mécanique automobile sans registre fiscal installé à Pikine.\ne) Le Port autonome de Dakar (société nationale).",
         "corrige_etapes": [
-          "Etape 1 : Definir les trois questions fondamentales face a la rarete des ressources.",
-          "Etape 2 : Dans l'economie de marche (cas de la production d'arachide par des agriculteurs prives au Senegal), 'quoi produire' est dicte par les cours mondiaux et la demande ; 'comment produire' depend de la rentabilite et de la technologie choisie par le producteur ; 'pour qui produire' s'adresse a ceux qui ont le pouvoir d'achat sur le marche.",
-          "Etape 3 : Dans l'economie planifiee, c'est l'Etat qui decide par avance des quotas de production, des techniques imposees et de la repartition centralisee des denrees."
+          "a) Lycée public de Saint-Louis : Secteur public, car il est financé et géré par l'État pour assurer le service public d'éducation.",
+          "b) Vendeuse de poissons non déclarée à Soumbédioune : Secteur informel, car il s'agit d'une activité commerciale légale exercée sans immatriculation officielle ni déclaration fiscale formelle.",
+          "c) Usine agroalimentaire à Rufisque : Secteur privé formel, car elle appartient à des capitaux privés, est enregistrée officiellement et respecte les obligations sociales (cotisations IPRES).",
+          "d) Atelier de mécanique sans registre fiscal à Pikine : Secteur informel, car il produit un service légal en dehors du cadre administratif et fiscal officiel.",
+          "e) Port autonome de Dakar : Secteur public, car il s'agit d'une société nationale stratégique placée sous tutelle de l'État sénégalais."
         ],
         "necessite_schema": false
       },
       {
         "numero": 3,
-        "type": "Sujet_Examen",
-        "titre": "Dissertation : Le role de l'Etat dans l'economie mixte senegalaise",
-        "enonce": "Dans le cadre de l'economie mixte du Senegal, l'Etat intervient a la fois comme regulateur et comme promoteur du developpement. Redigez un texte argumente illustrant cette double casquette a travers des exemples concrets (ex : fixation du prix de l'eau et de l'electricite, grands travaux d'infrastructures).",
+        "type": "Approfondissement",
+        "titre": "Les trois questions fondamentales appliquées à la filière rizicole",
+        "enonce": "Tout système économique doit répondre à trois questions : Quoi produire ? Comment produire ? Pour qui produire ?\nExpliquez de façon structurée comment une économie de marché pure et une économie planifiée apportent des réponses opposées à ces trois questions, en prenant l'exemple de la production de riz dans la vallée du fleuve Sénégal.",
         "corrige_etapes": [
-          "Etape 1 : Introduire le concept d'economie mixte au Senegal combinant secteur prive et intervention publique.",
-          "Etape 2 : Developper le role de regulateur de l'Etat (protection du pouvoir d'achat, regulation des tarifs de l'eau et de l'electricite via la CRSE ou les subventions).",
-          "Etape 3 : Developper le role de promoteur (investissements dans les autoroutes, le TER, le pole urbain de Diamniadio pour stimuler l'economie).",
-          "Etape 4 : Conclure sur la necessite d'un equilibre dynamique entre marche et action publique."
+          "Étape 1 — Rappel introductif : Les ressources (terres irrigables, eau, engrais, main-d'œuvre) sont limitées ; chaque système organise donc différemment la production et la répartition du riz.",
+          "Étape 2 — Réponse en économie de marché (capitaliste) : « Quoi produire ? » Les agriculteurs privés choisissent de cultiver du riz parfumé ou ordinaire selon les variétés les plus demandées et rentables sur le marché. « Comment produire ? » Ils choisissent librement leurs techniques (mécanisation, main-d'œuvre saisonnière) afin de réduire leurs coûts et maximiser leur profit. « Pour qui produire ? » Le riz est vendu aux consommateurs qui disposent du pouvoir d'achat nécessaire au prix fixé par l'offre et la demande.",
+          "Étape 3 — Réponse en économie planifiée (socialiste) : « Quoi produire ? » L'État fixe par plan les tonnes exactes de riz à produire dans la vallée. « Comment produire ? » Les fermes d'État ou coopératives appliquent les méthodes et utilisent les intrants fournis par l'administration centrale. « Pour qui produire ? » L'État collecte la récolte et la distribue à la population à un prix administré unique, indépendamment des lois du marché.",
+          "Étape 4 — Ouverture sur la réalité sénégalaise : Dans l'économie mixte du Sénégal, les producteurs privés cultivent et vendent librement, mais l'État intervient en subventionnant les engrais, en aménageant les périmètres irrigués (SAED) et en régulant les importations pour protéger la production locale."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Comprendre les atouts et les défis de la formalisation de l'informel",
+        "enonce": "Au Sénégal, l'économie informelle emploie plus de 8 actifs sur 10 dans les secteurs non agricoles. Pourtant, les autorités encouragent les artisans et commerçants à formaliser leurs activités.\n1. Donnez deux raisons pour lesquelles de nombreux petits entrepreneurs hésitent encore à se formaliser.\n2. Présentez deux avantages concrets que la formalisation peut leur apporter.\n3. Proposez deux mesures incitatives que l'État peut prendre pour réussir cette transition.",
+        "corrige_etapes": [
+          "1. Freins à la formalisation : la crainte d'une pression fiscale trop lourde par rapport à des revenus modestes et irréguliers ; la complexité perçue des démarches administratives et comptables ; le faible niveau d'information sur les statuts simplifiés.",
+          "2. Avantages concrets de la formalisation : accès plus facile aux crédits bancaires et aux financements publics pour agrandir l'atelier ou acheter des machines ; possibilité de répondre aux appels d'offres et marchés publics ; meilleure protection sociale (retraite, couverture maladie) pour l'entrepreneur et ses employés.",
+          "3. Mesures incitatives de l'État : mise en place d'une fiscalité simplifiée et progressive (impôt synthétique adapté aux très petites entreprises), création de guichets uniques numériques gratuits ou à faible coût, accompagnement par la formation en gestion et l'accès à la Couverture Maladie Universelle (CMU)."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 5,
+        "type": "Sujet_Examen",
+        "titre": "Sujet type BFEM — Dissertation : Capitalisme, socialisme et économie mixte",
+        "enonce": "Sujet de dissertation (type BFEM) :\n« Entre le système capitaliste fondé sur le marché et le système socialiste fondé sur la planification, l'économie mixte s'est imposée dans la plupart des pays contemporains comme le Sénégal. »\nAprès avoir comparé les principes et limites du capitalisme et du socialisme planifié, montrez comment l'économie mixte cherche à concilier efficacité économique et justice sociale.",
+        "corrige_etapes": [
+          "Introduction : Accroche sur la diversité des modes d'organisation économique dans le monde contemporain. Définition rapide de « système économique ». Problématique : En quoi les limites respectives du capitalisme pur et du socialisme planifié expliquent-elles l'adoption généralisée de l'économie mixte, notamment au Sénégal ? Annonce du plan en deux parties.",
+          "Partie I — Deux systèmes théoriques opposés aux limites avérées : 1) Le système capitaliste (propriété privée, libre entreprise, loi de l'offre et de la demande, recherche du profit) stimule l'innovation et la croissance, mais engendre des inégalités sociales, des crises cycliques et délaisse les biens non rentables. 2) Le système socialiste planifié (propriété collective, planification impérative, prix administrés) vise l'égalité et le plein emploi, mais souffre de lourdeur bureaucratique, de pénuries et d'un manque d'incitation à innover (échec historique de l'URSS en 1991).",
+          "Transition : Face aux faiblesses de ces deux modèles extrêmes, la plupart des États ont opté pour une voie médiane combinant les avantages du marché et de l'action publique.",
+          "Partie II — L'économie mixte : un équilibre entre dynamisme privé et régulation publique : 1) Un moteur privé encouragé pour créer de la richesse et des emplois (PME, télécommunications, commerce, secteur informel dynamique au Sénégal). 2) Un État stratège et protecteur qui corrige les défaillances du marché : production de biens publics (écoles, hôpitaux, routes), redistribution par l'impôt et les subventions sur les denrées de base (riz, huile, énergie), régulation juridique et environnementale.",
+          "Conclusion : Bilan rappelant que l'économie mixte reste le modèle le plus adapté pour concilier croissance et solidarité, tout en exigeant une bonne gouvernance et une intégration progressive de l'économie informelle au Sénégal."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Sujet type BFEM — Commentaire de tableau : Structure économique comparée",
+        "enonce": "Document : Indicateurs comparatifs de deux économies fictives inspirées de modèles réels et du Sénégal :\n- Pays A (Économie planifiée intégrale) : Part du secteur privé dans le PIB : 5 % | Fixation des prix : 95 % par l'État | Secteur informel : non reconnu | Accès aux biens de consommation : pénuries fréquentes.\n- Pays B (Économie mixte en développement, cas proche du Sénégal) : Part du secteur privé (formel + informel) dans le PIB : 78 % | Part du secteur public : 22 % | Fixation des prix : libre sur la majorité des biens, plafonnée par l'État sur les denrées de base | Part de l'emploi informel non agricole : 82 %.\n\nConsignes :\n1. Présentez la nature du document et identifiez le système économique de chaque pays.\n2. Relevez deux différences majeures entre le Pays A et le Pays B à l'aide des chiffres du tableau.\n3. Expliquez pourquoi, dans le Pays B, l'État intervient sur les prix des denrées de base malgré la prédominance du secteur privé, et quel défi pose le chiffre de 82 % d'emploi informel.",
+        "corrige_etapes": [
+          "1. Nature et identification : Il s'agit d'un tableau statistique comparatif portant sur l'organisation économique de deux pays. Le Pays A correspond à un système socialiste à économie planifiée intégrale (95 % de prix fixés par l'État, 5 % seulement de secteur privé). Le Pays B correspond à une économie mixte en développement proche du Sénégal (78 % de secteur privé et 22 % de secteur public).",
+          "2. Deux différences majeures chiffrées : Premièrement, la place du secteur privé est presque nulle dans le Pays A (5 % du PIB) alors qu'elle est très majoritaire dans le Pays B (78 % du PIB). Deuxièmement, la formation des prix est quasi totalement administrée par l'État dans le Pays A (95 %), ce qui s'accompagne de pénuries, tandis qu'elle reste majoritairement libre dans le Pays B avec une intervention ciblée de l'État.",
+          "3. Analyse critique sur le Pays B (cas du Sénégal) : Malgré la liberté du marché, l'État plafonne ou subventionne les denrées de base (riz, sucre, huile, pain) pour protéger le pouvoir d'achat des ménages vulnérables et maintenir la cohésion sociale. Par ailleurs, les 82 % d'emplois informels montrent que ce secteur absorbe le chômage, mais posent un défi majeur de précarité sociale (absence de retraite et d'assurance maladie) et de faiblesse des recettes fiscales pour financer les infrastructures publiques."
         ],
         "necessite_schema": false
       }
     ],
     "quiz": [
       {
-        "question": "Quel est le principe fondamental du systeme capitaliste ?",
+        "question": "Quelles sont les trois questions fondamentales auxquelles tout système économique doit répondre ?",
         "options": [
-          "La propriete collective des moyens de production",
-          "La propriete privee et la liberte d'entreprise",
-          "La fixation de tous les prix par l'Etat",
-          "L'absence totale de monnaie"
+          "Où voyager, quand dormir et combien épargner ?",
+          "Quoi produire, comment produire et pour qui produire ?",
+          "Qui vote, qui gouverne et qui juge ?",
+          "Quelle langue parler, quelle monnaie imprimer et quelle frontière tracer ?"
         ],
         "correctIndex": 1,
-        "explanation": "Le capitalisme repose sur la propriete privee des moyens de production et la liberte d'entreprendre."
+        "explanation": "Face à la rareté des ressources, toute société doit déterminer quels biens produire, avec quelles techniques et comment les répartir."
       },
       {
-        "question": "Qui a theorise la 'main invisible' regulatrice du marche ?",
+        "question": "Quel économiste écossais est célèbre pour avoir théorisé la « main invisible » du marché ?",
         "options": [
           "Karl Marx",
-          "John Maynard Keynes",
           "Adam Smith",
-          "David Ricardo"
-        ],
-        "correctIndex": 2,
-        "explanation": "Adam Smith est le celebre economiste liberal qui a introduit le concept de la main invisible."
-      },
-      {
-        "question": "Qu'est-ce qu'une economie mixte ?",
-        "options": [
-          "Une economie strictement agricole",
-          "Une economie sans echanges internationaux",
-          "Une economie combinant secteur prive (marche) et intervention de l'Etat",
-          "Une economie basee uniquement sur le troc"
-        ],
-        "correctIndex": 2,
-        "explanation": "L'economie mixte associe le dynamisme du marche prive et la regulation publique de l'Etat."
-      },
-      {
-        "question": "Quelle est la principale limite historique du systeme planifie integral ?",
-        "options": [
-          "La surabondance permanente de produits de luxe",
-          "Les penuries chroniques et le manque d'incitation a l'innovation",
-          "La concurrence excessive entre entreprises privees",
-          "La fluctuation constante des cours boursiers"
+          "Marshall McLuhan",
+          "Léopold Sédar Senghor"
         ],
         "correctIndex": 1,
-        "explanation": "La planification imperative a engendre des lourdeurs bureaucratiques et des penuries de biens de consommation."
+        "explanation": "Adam Smith (1776) a théorisé l'idée selon laquelle la libre confrontation des intérêts individuels sur le marché régule l'économie."
       },
       {
-        "question": "Dans quel type de systeme economique s'inscrit le Senegal contemporain ?",
+        "question": "Dans le système capitaliste, comment sont principalement déterminés les prix des biens ?",
         "options": [
-          "Une economie planifiee integrale",
-          "Une economie de marche totalement deregulee",
-          "Une economie mixte",
-          "Une economie de subsistance pure"
+          "Par décret présidentiel chaque mois",
+          "Par la confrontation entre l'offre et la demande sur le marché",
+          "Par tirage au sort au parlement",
+          "Par un plan quinquennal centralisé"
+        ],
+        "correctIndex": 1,
+        "explanation": "En économie de marché, les prix fluctuent selon la loi de l'offre et de la demande."
+      },
+      {
+        "question": "Quelle est la principale motivation des entrepreneurs dans le système capitaliste ?",
+        "options": [
+          "La suppression de la monnaie",
+          "La recherche du profit",
+          "L'exécution d'un plan quinquennal d'État",
+          "La nationalisation des entreprises"
+        ],
+        "correctIndex": 1,
+        "explanation": "La recherche du profit incite les agents privés à investir, innover et satisfaire la demande."
+      },
+      {
+        "question": "Quel pays a incarné historiquement le modèle de l'économie socialiste planifiée jusqu'en 1991 ?",
+        "options": [
+          "Les États-Unis",
+          "L'Union soviétique (URSS)",
+          "Le Japon",
+          "Le Royaume-Uni"
+        ],
+        "correctIndex": 1,
+        "explanation": "L'URSS a mis en place la planification centrale impérative dès les années 1920 jusqu'à sa dissolution en 1991."
+      },
+      {
+        "question": "Quelle limite majeure a fragilisé les économies planifiées intégrales ?",
+        "options": [
+          "L'excès de concurrence entre banques privées",
+          "La bureaucratie lourde, le manque d'innovation et les pénuries de biens de consommation",
+          "La disparition totale des entreprises publiques",
+          "L'absence de contrôle de l'État sur les prix"
+        ],
+        "correctIndex": 1,
+        "explanation": "La planification rigide peinait à répondre aux besoins réels des consommateurs, provoquant pénuries et faible productivité."
+      },
+      {
+        "question": "Dans quel système économique s'inscrit le Sénégal contemporain ?",
+        "options": [
+          "Une économie planifiée intégrale",
+          "Une économie mixte",
+          "Un capitalisme sans aucun service public",
+          "Une économie de troc sans monnaie"
+        ],
+        "correctIndex": 1,
+        "explanation": "Le Sénégal combine un secteur privé libre, un secteur informel important et un État régulateur qui gère des services publics et oriente le développement."
+      },
+      {
+        "question": "Lequel de ces exemples relève de la fonction de redistribution de l'État dans une économie mixte ?",
+        "options": [
+          "Une entreprise privée qui lance un nouveau smartphone",
+          "L'État qui prélève des impôts pour financer des bourses scolaires et des filets sociaux",
+          "Un commerçant qui augmente ses prix pendant une pénurie",
+          "Une banque privée qui accorde un prêt immobilier"
+        ],
+        "correctIndex": 1,
+        "explanation": "La redistribution consiste à réduire les inégalités grâce aux prélèvements fiscaux et aux aides ou services sociaux."
+      },
+      {
+        "question": "Quelle part approximative des emplois non agricoles l'économie informelle représente-t-elle au Sénégal ?",
+        "options": [
+          "Moins de 5 %",
+          "Environ 15 %",
+          "Plus de 80 %",
+          "Exactement 0 %"
         ],
         "correctIndex": 2,
-        "explanation": "Le Senegal pratique une economie mixte ou coexistent initiatives privees et politiques publiques de developpement."
+        "explanation": "Au Sénégal, l'économie informelle concentre plus de 80 % des emplois non agricoles (commerce, artisanat, petits services)."
+      },
+      {
+        "question": "Pourquoi dit-on que l'économie informelle joue un rôle d'« amortisseur social » au Sénégal ?",
+        "options": [
+          "Parce qu'elle garantit une retraite élevée à tous les citoyens",
+          "Parce qu'elle permet à de nombreux jeunes et ménages d'obtenir un revenu malgré le chômage formel",
+          "Parce qu'elle finance à elle seule tout le budget de l'État",
+          "Parce qu'elle interdit l'usage du franc CFA"
+        ],
+        "correctIndex": 1,
+        "explanation": "En offrant des activités accessibles avec peu de capital, le secteur informel limite la pauvreté extrême et absorbe une grande part de la main-d'œuvre."
+      },
+      {
+        "question": "Quel est l'un des principaux inconvénients de la prédominance du secteur informel pour l'État ?",
+        "options": [
+          "Un manque à gagner fiscal qui réduit les ressources pour financer les infrastructures publiques",
+          "Une disparition totale des marchés de quartier",
+          "Un excès de cotisations à la retraite",
+          "L'impossibilité d'utiliser la téléphonie mobile"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les unités informelles échappant largement à l'impôt formel, l'État dispose de moins de recettes fiscales pour investir dans la santé, l'éducation et les routes."
+      },
+      {
+        "question": "Quelle affirmation distingue correctement l'économie informelle de l'économie criminelle ?",
+        "options": [
+          "Il n'existe aucune différence entre les deux",
+          "L'économie informelle produit des biens et services légaux mais non enregistrés officiellement",
+          "L'économie informelle est uniquement pratiquée par des fonctionnaires",
+          "L'économie criminelle paie toujours ses impôts à l'État"
+        ],
+        "correctIndex": 1,
+        "explanation": "Vendre des légumes, réparer des voitures ou coudre des vêtements sont des activités parfaitement licites ; elles sont informelles uniquement parce qu'elles ne sont pas enregistrées."
       }
     ],
     "fiche_memo": [
-      "Systeme economique : ensemble des regles et institutions organisant la production et la repartition des richesses.",
-      "Capitalisme : propriete privee, liberte d'entreprise, loi de l'offre et de la demande, recherche du profit.",
-      "Socialisme / Economie planifiee : propriete collective, planification imperative par l'Etat, absence de marche concurrentiel.",
-      "Economie mixte : systeme hybride combinant marche et intervention publique regulatrice.",
-      "Les 3 questions economiques : Quoi produire ? Comment produire ? Pour qui produire ?",
-      "Role de l'Etat dans l'economie mixte : regulation, production de biens publics et redistribution sociale."
+      "Un système économique répond à 3 questions : Quoi produire ? Comment produire ? Pour qui produire ?",
+      "Capitalisme (économie de marché) : propriété privée des moyens de production, libre entreprise, recherche du profit, prix fixés par l'offre et la demande.",
+      "Limites du capitalisme : inégalités sociales, crises économiques cycliques, faible prise en compte des biens publics et de l'environnement.",
+      "Socialisme (économie planifiée) : propriété collective/étatique, planification impérative (plans quinquennaux), prix fixés par l'État.",
+      "Limites du socialisme planifié : bureaucratie lourde, pénuries chroniques, manque d'innovation (chute de l'URSS en 1991).",
+      "Économie mixte (modèle du Sénégal) : coexistence du secteur privé concurrentiel et d'un État qui régule, redistribue et produit des biens publics.",
+      "Économie informelle au Sénégal : plus de 80 % des emplois non agricoles (marchés, artisanat, transports) ; amortisseur social mais précarité et manque à gagner fiscal.",
+      "Enjeu actuel au Sénégal : encourager une formalisation progressive et douce (fiscalité simplifiée, accès au crédit, CMU) sans détruire les emplois."
     ],
     "lexique": [
       {
+        "terme": "Système économique",
+        "definition": "Mode d'organisation de la production, des échanges et de la répartition des richesses au sein d'une société."
+      },
+      {
         "terme": "Capitalisme",
-        "definition": "Systeme economique fonde sur la propriete privee des moyens de production et la liberte du marche."
+        "definition": "Système économique fondé sur la propriété privée des moyens de production, la liberté d'entreprise, la recherche du profit et la régulation par le marché."
       },
       {
-        "terme": "Economie planifiee",
-        "definition": "Systeme ou l'Etat detient les moyens de production et decide centralement de l'activite economique."
+        "terme": "Loi de l'offre et de la demande",
+        "definition": "Mécanisme de marché selon lequel le prix d'un bien augmente quand la demande dépasse l'offre, et baisse quand l'offre dépasse la demande."
       },
       {
-        "terme": "Economie mixte",
-        "definition": "Systeme economique associant le secteur prive concurrentiel et l'intervention corrective de l'Etat."
+        "terme": "Économie planifiée",
+        "definition": "Système économique socialiste dans lequel l'État possède les moyens de production et fixe de manière centrale les quantités produites et les prix."
       },
       {
-        "terme": "Marche",
-        "definition": "Lieu reel ou figurent l'offre et la demande se rencontrent pour fixer les prix et les quantites."
+        "terme": "Plan quinquennal",
+        "definition": "Programme économique établi pour cinq ans par un État afin de fixer des objectifs de production et d'investissement."
       },
       {
-        "terme": "Planification",
-        "definition": "Action de prevoir et d'organiser de maniere centrale l'activite economique d'un pays."
+        "terme": "Économie mixte",
+        "definition": "Système hybride combinant la liberté du secteur privé sur le marché et l'intervention régulatrice, sociale et stratégique de l'État."
       },
       {
         "terme": "Bien public",
-        "definition": "Bien ou service accessible a tous dont la gestion releve generalement de l'action de l'Etat."
+        "definition": "Bien ou service utile à toute la collectivité (école publique, route, éclairage public, sécurité) généralement financé par l'État."
+      },
+      {
+        "terme": "Économie informelle",
+        "definition": "Ensemble des activités économiques légales exercées en dehors de l'enregistrement administratif, de la fiscalité formelle et de la protection sociale classique."
+      },
+      {
+        "terme": "Redistribution",
+        "definition": "Action par laquelle l'État prélève des impôts et cotisations pour financer des aides sociales et des services publics afin de réduire les inégalités."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Définition",
+        "front": "Quelles sont les trois questions fondamentales d'un système économique ?",
+        "back": "1) Quoi produire ? 2) Comment produire ? 3) Pour qui produire ?"
+      },
+      {
+        "tag": "Capitalisme",
+        "front": "Quels sont les trois piliers du système capitaliste ?",
+        "back": "La propriété privée des moyens de production, la liberté d'entreprise et la régulation des prix par la loi de l'offre et de la demande."
+      },
+      {
+        "tag": "Socialisme",
+        "front": "Comment les prix et quantités sont-ils fixés dans une économie planifiée intégrale ?",
+        "back": "Par l'État central de manière impérative (souvent via des plans quinquennaux), et non par le marché."
+      },
+      {
+        "tag": "Économie mixte",
+        "front": "Quels sont les trois rôles clés de l'État dans une économie mixte comme le Sénégal ?",
+        "back": "Allocation (biens publics : écoles, routes), redistribution (impôts, subventions, filets sociaux) et régulation (lois, plafonnement des denrées de base)."
+      },
+      {
+        "tag": "Sénégal",
+        "front": "Quels sont deux atouts et deux limites de l'économie informelle au Sénégal ?",
+        "back": "Atouts : crée plus de 80 % des emplois non agricoles et amortit la pauvreté. Limites : absence de protection sociale pour les travailleurs et manque à gagner fiscal pour l'État."
+      },
+      {
+        "tag": "Piège BFEM",
+        "front": "L'économie informelle est-elle synonyme d'économie illégale ?",
+        "back": "Non : l'économie informelle regroupe des activités licites et utiles (couture, commerce, mécanique) mais non enregistrées officiellement."
       }
     ],
     "metadata_future": {
       "wolof_pret": false
-    },
-    "partie": "Programme officiel",
-    "resume_court": "Etude comparative des systemes economiques contemporains : du capitalisme de marche a l'economie planifiee, en passant par la realite de l'economie mixte."
+    }
   },
   {
     "id": "3eme-geo-07-cooperation-bilaterale",
     "niveau": "3eme",
-    "serie": "Tronc Commun",
+    "serie": "Collège — BFEM",
     "matiere": "geographie",
     "numero_chapitre": 7,
     "titre_chapitre": "La coopération bilatérale",
     "duree_heures": 3,
+    "partie": "Partie 3 : Systèmes économiques et coopération internationale",
+    "resume_court": "Analyse des mécanismes, domaines et enjeux de la coopération bilatérale (d'État à État) à travers les grands partenariats du Sénégal avec la France, le Japon, les États-Unis et la Chine, entre opportunités de développement et risques de dépendance.",
     "objectifs_pedagogiques": [
-      "Definir la cooperation bilaterale et la distinguer de la cooperation multilaterale",
-      "Identifier ses principaux domaines d'application",
-      "Analyser ses avantages et ses risques economiques et politiques"
+      "Définir la coopération bilatérale et la distinguer clairement de la coopération multilatérale.",
+      "Identifier les principaux instruments de la coopération bilatérale (APD, dons, prêts concessionnels, assistance technique, bourses).",
+      "Présenter des exemples concrets de partenariats bilatéraux du Sénégal (France, Chine, Japon/JICA, États-Unis).",
+      "Évaluer les avantages et les limites (dette, aide liée, conditionnalités) de la coopération bilatérale."
     ],
     "prerequis": [
-      "Notions de base sur les relations internationales",
-      "Connaissance generale de l'economie du Senegal"
+      "Notions d'État souverain, de diplomatie et d'indépendance nationale.",
+      "Connaissance des inégalités de développement entre pays du Nord et pays du Sud.",
+      "Repères géographiques sur les grandes puissances économiques mondiales."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Combien d'États souverains sont directement impliqués dans un accord de coopération bilatérale ?",
+        "options": [
+          "Un seul État agissant isolément",
+          "Deux États souverains",
+          "Au moins quinze États au sein de l'ONU",
+          "Uniquement des entreprises privées sans gouvernement"
+        ],
+        "correctIndex": 1,
+        "explanation": "Le préfixe « bi- » signifie deux : la coopération bilatérale unit directement deux États souverains sans intermédiaire multilatéral."
+      },
+      {
+        "question": "Lequel de ces sigles désigne l'agence japonaise de coopération internationale très active au Sénégal ?",
+        "options": [
+          "JICA",
+          "CEDEAO",
+          "FMI",
+          "OMS"
+        ],
+        "correctIndex": 0,
+        "explanation": "La JICA (Japan International Cooperation Agency) met en œuvre la coopération bilatérale du Japon au Sénégal (santé, pêche, formation professionnelle)."
+      },
+      {
+        "question": "Que signifie l'expression « aide liée » dans la coopération bilatérale ?",
+        "options": [
+          "Un don totalement libre d'utilisation",
+          "Une aide accordée à condition d'acheter des biens ou de recourir aux entreprises du pays donateur",
+          "Un prêt sans jamais avoir à signer d'accord",
+          "Une aide réservée aux organisations sportives"
+        ],
+        "correctIndex": 1,
+        "explanation": "L'aide liée oblige le pays bénéficiaire à dépenser tout ou partie du financement auprès d'entreprises ou de fournisseurs du pays donateur."
+      }
     ],
     "sections": [
       {
-        "titre": "1. Definition et mecanismes de la cooperation bilaterale",
+        "titre": "1. Définition, principes et instruments de la coopération bilatérale",
         "explication_complete": [
-          "La cooperation bilaterale designe l'ensemble des relations d'aide, d'echanges et de partenariats etablies directement entre deux Etats souverains, sans l'intermediaire d'une organisation internationale. Elle se distingue fondamentalement de la cooperation multilaterale, qui implique plusieurs Etats et des institutions supranationales telles que l'ONU, la Banque mondiale ou l'Union europeenne.",
-          "Les mecanismes de cette cooperation reposent sur des accords intergouvernementaux, des conventions de financement, des programmes d'aide publique au developpement et des echanges culturels ou techniques. Pour un pays comme le Senegal, la cooperation bilaterale s'illustre par des partenariats privilegies avec des pays partenaires du Nord (France, Etats-Unis, Canada, Japon) ou des pays emergents du Sud (Chine, Inde, Bresil).",
-          "Ces partenariats prennent la forme de dons, de prets concessionnels, de transferts de technologies ou encore de l'envoi d'experts techniques et de volontaires. Ils repondent a des logiques geopolitiques, economiques et strategiques propres a chaque partie signataire."
+          "La coopération bilatérale désigne l'ensemble des relations d'entraide, d'échanges économiques, techniques, scientifiques, culturels ou financiers établies directement entre deux États souverains. Elle se distingue de la coopération multilatérale, qui passe par une organisation internationale regroupant plusieurs pays (ONU, Banque mondiale, Union européenne, CEDEAO). Elle repose sur des traités, des accords-cadres ou des conventions signées entre deux gouvernements.",
+          "L'un des principaux piliers de cette coopération entre pays développés et pays en développement est l'Aide Publique au Développement (APD). Celle-ci prend deux formes financières principales : les dons non remboursables (souvent destinés à l'éducation, à la santé, à l'hydraulique rurale ou à l'aide alimentaire d'urgence) et les prêts concessionnels, c'est-à-dire des emprunts accordés à des taux d'intérêt très faibles et avec de longs délais de remboursement pour financer des infrastructures lourdes.",
+          "Au-delà des flux financiers, la coopération bilatérale mobilise l'assistance technique (envoi d'experts, d'ingénieurs, de médecins ou de volontaires), la coopération universitaire et culturelle (bourses d'études, échanges de chercheurs, centres culturels), ainsi que la coopération commerciale et sécuritaire. Elle s'appuie souvent sur des agences publiques nationales spécialisées comme l'AFD pour la France, la JICA pour le Japon ou l'USAID pour les États-Unis.",
+          "Depuis son indépendance en 1960, le Sénégal mène une diplomatie ouverte et pragmatique qui lui a permis de bâtir un large réseau de partenaires bilatéraux. Longtemps tournée vers l'ancienne puissance coloniale et les pays occidentaux (coopération Nord-Sud), cette diplomatie s'est fortement diversifiée vers les pays émergents (coopération Sud-Sud) afin de multiplier les sources de financement et de technologie."
         ],
         "encadres": [
           {
             "type": "REGLE",
-            "titre": "Definition fondamentale",
-            "contenu": "La cooperation bilaterale met en relation exclusive deux Etats. Elle se materialise par des accords directs signes entre les gouvernements concernes."
+            "titre": "Critère simple pour reconnaître la coopération bilatérale",
+            "contenu": "Coopération bilatérale = 2 États (ex. Sénégal – Japon, Sénégal – France, Sénégal – Chine). Dès qu'une organisation internationale intervient (ONU, Banque mondiale, UEMOA, UE), il s'agit de coopération multilatérale."
           },
           {
-            "type": "EXEMPLE_RESOLU",
-            "titre": "Cas pratique : Le Senegal et la France",
-            "contenu": "La signature d'un accord-cadre de partenariat de defense ou le financement par l'Agence Francaise de Developpement (AFD) de projets d'infrastructure a Dakar illustre parfaitement la cooperation bilaterale."
+            "type": "ATTENTION",
+            "titre": "Aide au développement ne veut pas dire uniquement don gratuit",
+            "contenu": "En géographie au BFEM, ne réduisez jamais l'APD à des dons gratuits : une part importante de la coopération bilatérale est constituée de prêts qui doivent être remboursés par l'État bénéficiaire, même à taux préférentiel."
           }
         ],
         "formules": []
       },
       {
-        "titre": "2. Domaines d'application et avantages de l'approche bilaterale",
+        "titre": "2. Les partenariats historiques et occidentaux du Sénégal (France, Japon, États-Unis)",
         "explication_complete": [
-          "Les domaines d'application de la cooperation bilaterale sont vastes et touchent les secteurs clefs du developpement socio-economique. On y retrouve l'aide publique au developpement (APD) orientee vers la sante, l'education et l'hydraulique rurale, le commerce bilateral favorisant les echanges de biens et services, l'attribution de bourses d'etudes superieures, et le financement de grands chantiers d'infrastructures.",
-          "Le principal avantage de cette approche reside dans sa rapidite de mise en oeuvre et son ciblage precis. Contrairement aux lourdeurs bureaucratiques des institutions multilaterales, deux Etats peuvent negocier et decaisser des fonds plus rapidement pour faire face a une urgence ou realiser un projet cible.",
-          "De plus, la personnalisation des relations permet au Senegal de negocier des projets repondant exactement a ses priorites nationales definies dans les plans de developpement successifs, comme le Plan Senegal Emergent (PSE)."
+          "La coopération entre le Sénégal et la France est la plus ancienne en raison des liens historiques, linguistiques et humains hérités de l'histoire coloniale puis refondés sur la souveraineté. La France demeure un partenaire économique et financier majeur à travers l'Agence Française de Développement (AFD). Cette coopération a contribué au financement d'infrastructures majeures comme le Train Express Régional (TER) Dakar-Diamniadio, l'assainissement urbain, l'accès à l'eau potable, la formation universitaire (Campus franco-sénégalais) et des programmes agricoles.",
+          "La coopération entre le Sénégal et le Japon, pilotée par la JICA (Agence japonaise de coopération internationale), jouit d'une excellente réputation pour son efficacité technique et son orientation sociale. Depuis plusieurs décennies, le Japon finance sous forme de dons et de projets techniques le développement de la pêche artisanale (quais de pêche modernisés), la construction d'écoles élémentaires et de collèges, l'équipement d'hôpitaux, l'hydraulique rurale et surtout la formation professionnelle, illustrée par le célèbre Centre de Formation Professionnelle et Technique (CFPT) Sénégal-Japon de Dakar.",
+          "Les États-Unis entretiennent également un partenariat bilatéral solide avec le Sénégal, reconnu pour sa stabilité démocratique en Afrique de l'Ouest. Par l'intermédiaire de l'USAID et du Millennium Challenge Corporation (MCC), la coopération américaine intervient dans la lutte contre le paludisme, la santé maternelle et infantile, la sécurité alimentaire, l'éducation de base, ainsi que la modernisation du réseau électrique (compact énergie du MCC) et la réhabilitation de grands axes routiers en Casamance et dans le Nord.",
+          "D'autres pays développés comme l'Allemagne (GIZ, énergies renouvelables et formation professionnelle), le Canada (éducation, égalité des genres, entrepreneuriat) et l'Espagne (pêche, gestion des migrations, développement local) complètent cette coopération Nord-Sud diversifiée au profit des régions sénégalaises."
+        ],
+        "encadres": [
+          {
+            "type": "EXEMPLE_RESOLU",
+            "titre": "Associer chaque agence bilatérale à son pays et à un projet au Sénégal",
+            "contenu": "AFD (France) : financement du TER et de l'assainissement. JICA (Japon) : CFPT Sénégal-Japon et quais de pêche. USAID / MCC (États-Unis) : lutte contre le paludisme et modernisation du réseau électrique. GIZ (Allemagne) : énergies solaires et formation professionnelle."
+          },
+          {
+            "type": "METHODE",
+            "titre": "Citer des exemples précis au BFEM",
+            "contenu": "Pour valoriser votre copie d'examen, évitez les phrases vagues (« les pays étrangers aident le Sénégal »). Citez toujours le couple de pays, le nom de l'agence (AFD, JICA, USAID) et un domaine concret (formation technique, santé, énergie, transport)."
+          }
+        ],
+        "formules": []
+      },
+      {
+        "titre": "3. La coopération Sud-Sud et l'essor des partenaires émergents (Chine, Maroc, Turquie)",
+        "explication_complete": [
+          "Depuis le début des années 2000, la coopération bilatérale du Sénégal connaît une mutation profonde avec la montée en puissance de la coopération Sud-Sud, c'est-à-dire entre pays en développement ou émergents. Parmi ces nouveaux partenaires, la République populaire de Chine occupe une place de premier plan depuis le rétablissement des relations diplomatiques en 2005.",
+          "La coopération Sénégal-Chine se caractérise par la réalisation rapide de grandes infrastructures visibles et structurantes, financées par des dons ou des prêts chinois (notamment via Exim Bank of China). À Dakar et dans les régions, on peut citer le Grand Théâtre national, le Musée des Civilisations noires, l'Arène nationale de lutte de Pikine, l'autoroute Ila Touba reliant Thiès à Touba, le pont de Foundiougne, ainsi que la réhabilitation de stades régionaux et de forages ruraux. La Chine est aussi devenue l'un des tout premiers partenaires commerciaux du Sénégal.",
+          "Parallèlement, le Sénégal développe des partenariats bilatéraux dynamiques avec d'autres puissances émergentes et africaines. La coopération Sénégal-Maroc repose sur des liens historiques, religieux et économiques forts : banques, assurances, engrais agricoles, immobilier, pêche et accueil de milliers d'étudiants sénégalais dans les universités marocaines. La Turquie investit activement dans la construction (stade Abdoulaye Wade de Diamniadio, centre de conférences, marché d'intérêt national), l'énergie et les transports.",
+          "Cette diversification des partenaires bilatéraux (incluant aussi l'Inde dans le machinisme agricole et la santé, ou les pays du Golfe dans les infrastructures) donne au Sénégal une plus grande marge de manœuvre diplomatique. Elle lui permet de comparer les offres de financement, de ne plus dépendre d'un seul partenaire historique et de négocier des projets mieux alignés sur ses priorités nationales."
+        ],
+        "encadres": [
+          {
+            "type": "REGLE",
+            "titre": "Coopération Nord-Sud vs Coopération Sud-Sud",
+            "contenu": "La coopération Nord-Sud lie un pays développé (France, Japon, États-Unis) à un pays en développement (Sénégal). La coopération Sud-Sud lie deux pays en développement ou émergents (Sénégal-Chine, Sénégal-Maroc, Sénégal-Inde) dans une logique affichée de complémentarité."
+          },
+          {
+            "type": "EXEMPLE_RESOLU",
+            "titre": "Des infrastructures issues de la coopération Sud-Sud au Sénégal",
+            "contenu": "L'autoroute Ila Touba (financée et construite dans le cadre de la coopération Sénégal-Chine) a réduit le temps de trajet entre Dakar et Touba à environ deux heures, facilitant les échanges commerciaux et les déplacements lors du Grand Magal."
+          }
+        ],
+        "formules": []
+      },
+      {
+        "titre": "4. Avantages, limites et exigences d'une coopération bilatérale équilibrée",
+        "explication_complete": [
+          "La coopération bilatérale présente des avantages indéniables pour un pays comme le Sénégal. D'abord, elle offre une grande rapidité de négociation et de mise en œuvre : deux gouvernements peuvent s'entendre beaucoup plus vite que des dizaines d'États réunis dans une organisation internationale. Ensuite, elle permet un ciblage précis des besoins prioritaires (un hôpital régional, un pont, un centre de formation) et favorise des transferts de savoir-faire adaptés.",
+          "Toutefois, cette forme de coopération comporte des limites et des risques réels qu'il faut analyser avec esprit critique. Le premier risque est la dépendance financière et l'endettement extérieur : lorsque les prêts bilatéraux s'accumulent, leur remboursement pèse lourdement sur le budget national au détriment des investissements sociaux. Le deuxième risque est l'aide liée, pratique par laquelle le pays donateur impose que les travaux soient réalisés par ses propres entreprises et avec ses propres matériaux, réduisant ainsi les retombées pour les PME et la main-d'œuvre locales.",
+          "S'ajoutent à cela des conditionnalités politiques ou géostratégiques : un État puissant peut utiliser son aide pour influencer les décisions diplomatiques du pays receveur, obtenir des contrats avantageux dans les ressources naturelles (pêche, mines, pétrole, gaz) ou sécuriser ses propres intérêts commerciaux. Enfin, la multiplication d'accords bilatéraux mal coordonnés peut fragmenter les projets sur le terrain et compliquer la planification globale de l'État sénégalais.",
+          "Pour rendre la coopération bilatérale véritablement bénéfique et durable, les pays africains défendent aujourd'hui le passage d'une logique d'assistanat à un véritable partenariat gagnant-gagnant. Cela suppose la transparence des contrats, le transfert effectif de technologies vers les ingénieurs et artisans locaux, la préférence pour le contenu local (emploi de jeunes Sénégalais et sous-traitance aux entreprises nationales) et la mobilisation prioritaire des ressources fiscales internes."
         ],
         "encadres": [
           {
             "type": "METHODE",
-            "titre": "Identifier les avantages",
-            "contenu": "Pour une dissertation ou une etude de cas, il faut toujours structurer les avantages de la cooperation bilaterale autour de deux axes : la rapidite d'execution et l'adequation avec les besoins specifiques du pays receveur."
+            "titre": "Construire un bilan équilibré en dissertation",
+            "contenu": "Pour répondre à un sujet sur la coopération bilatérale, présentez toujours deux volets : 1) Les apports positifs (infrastructures, santé, formation, rapidité d'exécution) ; 2) Les limites et vigilances (endettement, aide liée, asymétrie commerciale, risque de dépendance politique)."
           },
-          {
-            "type": "ATTENTION",
-            "titre": "Piège à éviter",
-            "contenu": "Ne pas confondre aide bilaterale et don gratuit. Une grande partie de l'aide bilaterale prend la forme de prets qui doivent etre rembourses, parfois avec des interets."
-          }
-        ],
-        "formules": []
-      },
-      {
-        "titre": "3. Limites, risques et vigilance necessaire",
-        "explication_complete": [
-          "Malgré ses nombreux aspects positifs, la cooperation bilaterale comporte des risques reels qu'il convient d'analyser avec rigueur. Le premier risque est celui de la dependance economique et politique vis-a-vis de l'Etat donateur. Lorsque l'aide d'un pays represente une part importante du budget d'investissement, le pays receveur peut perdre une partie de sa souverainete decisionnelle.",
-          "Le deuxieme risque majeur concerne les conditionnalites politiques ou economiques imposees par le partenaire. Certains Etats lient leur aide au respect de criteres ideologiques, a l'achat obligatoire de biens et services dans le pays donateur (aide liee), ou a l'attribution de marches publics a leurs propres entreprises nationales.",
-          "Enfin, la bilateralisation excessive peut entrainer une fragmentation de l'aide, chaque pays donateur menant ses propres projets de maniere isolee, ce qui complique la coordination globale des politiques publiques pour l'Etat senegalais."
-        ],
-        "encadres": [
           {
             "type": "REGLE",
-            "titre": "Le principe de souverainete",
-            "contenu": "Tout Etat partenaire dans la cooperation bilaterale doit veiller a preserver ses interets nationaux et sa liberte de decision face aux pressions exterieures."
-          },
-          {
-            "type": "EXEMPLE_RESOLU",
-            "titre": "L'aide liee",
-            "contenu": "Un pays accorde un financement pour la construction d'une route au Senegal a condition que l'entreprise de construction soit obligatoirement originaire de ce pays donateur."
+            "titre": "Vers un partenariat gagnant-gagnant",
+            "contenu": "Une coopération bilatérale réussie doit respecter la souveraineté nationale, favoriser le transfert de compétences et renforcer l'autonomie économique du pays bénéficiaire plutôt que d'entretenir sa dépendance."
           }
         ],
         "formules": []
@@ -9168,203 +12198,439 @@ export const GENERATED_CHAPTERS_RAW = [
       {
         "numero": 1,
         "type": "Application",
-        "titre": "Distinction des formes de cooperation",
-        "enonce": "Classez les situations suivantes selon qu'elles relevent de la cooperation bilaterale ou de la cooperation multilaterale : 1. Le Senegal signe un accord avec le Japon pour construire des hopitaux. 2. La Banque Mondiale octroie un pret pour moderniser l'agriculture senegalaise. 3. La France finance la formation de professeurs senegalais.",
+        "titre": "Distinguer coopération bilatérale et coopération multilatérale",
+        "enonce": "Indiquez pour chacune des six actions suivantes s'il s'agit d'une coopération bilatérale ou d'une coopération multilatérale, puis justifiez en une phrase :\n1. La JICA (Japon) finance l'équipement du CFPT Sénégal-Japon à Dakar.\n2. L'UNICEF soutient la scolarisation des filles dans la région de Kolda.\n3. La France et le Sénégal signent une convention de financement pour l'assainissement de Kaolack.\n4. La Banque mondiale accorde un prêt pour moderniser les routes rurales au Sénégal.\n5. La Chine construit le Musée des Civilisations noires en accord avec l'État sénégalais.\n6. L'OMVS gère les barrages hydroélectriques entre le Sénégal, le Mali, la Mauritanie et la Guinée.",
         "corrige_etapes": [
-          "Analyser chaque situation en identifiant les acteurs impliques.",
-          "Situation 1 : Relation directe entre le Senegal et le Japon -> Cooperation bilaterale.",
-          "Situation 2 : Intervention de la Banque Mondiale (institution internationale) -> Cooperation multilaterale.",
-          "Situation 3 : Relation directe entre le Senegal et la France -> Cooperation bilaterale."
+          "1. Coopération bilatérale : elle lie directement deux États souverains (le Sénégal et le Japon via la JICA).",
+          "2. Coopération multilatérale : l'UNICEF est une agence spécialisée de l'ONU regroupant de nombreux États.",
+          "3. Coopération bilatérale : elle repose sur une convention directe entre deux pays (la France et le Sénégal).",
+          "4. Coopération multilatérale : la Banque mondiale est une institution financière internationale.",
+          "5. Coopération bilatérale : elle découle d'un accord direct entre deux États (le Sénégal et la Chine).",
+          "6. Coopération multilatérale (sous-régionale) : l'OMVS associe quatre États riverains du fleuve Sénégal."
         ],
         "necessite_schema": false
       },
       {
         "numero": 2,
-        "type": "Approfondissement",
-        "titre": "Analyse d'un accord de cooperation",
-        "enonce": "Dans le cadre du Plan Senegal Emergent (PSE), le Senegal signe un accord bilateral avec un pays partenaire pour la construction d'un pole urbain a Diamniadio. Expliquez pourquoi cette approche bilaterale est preferee pour ce type de grand projet.",
+        "type": "Application",
+        "titre": "Relier partenaires bilatéraux, agences et réalisations au Sénégal",
+        "enonce": "Complétez le tableau d'association en reliant chaque pays partenaire (France, Japon, États-Unis, Chine) à son agence ou instrument principal et à deux domaines ou réalisations concrètes au Sénégal.",
         "corrige_etapes": [
-          "Rappeler la definition de la cooperation bilaterale basee sur la relation directe entre deux Etats.",
-          "Mettre en avant la rapidite de negociation et de decaissement des fonds necessaires a un projet d'infrastructure d'envergure.",
-          "Souligner la possibilite d'obtenir des technologies de pointe adaptees et un transfert de competences cible."
+          "France — Agence : AFD (Agence Française de Développement). Réalisations/domaines : cofinancement du TER, assainissement, eau potable, coopération universitaire.",
+          "Japon — Agence : JICA (Agence japonaise de coopération internationale). Réalisations/domaines : CFPT Sénégal-Japon (formation professionnelle), quais de pêche artisanale, écoles et hôpitaux.",
+          "États-Unis — Agences : USAID et MCC (Millennium Challenge Corporation). Réalisations/domaines : lutte contre le paludisme, sécurité alimentaire, modernisation du réseau électrique.",
+          "Chine — Instrument : accords d'État et financements Exim Bank of China. Réalisations/domaines : autoroute Ila Touba, Musée des Civilisations noires, Grand Théâtre national, Arène nationale."
         ],
         "necessite_schema": false
       },
       {
         "numero": 3,
-        "type": "Sujet_Examen",
-        "titre": "Dissertation geographique sur les risques de la cooperation",
-        "enonce": "Redigez un paragraphe argumente montrant comment la cooperation bilaterale peut engendrer une dependance economique et politique pour le Senegal.",
+        "type": "Approfondissement",
+        "titre": "Analyser le mécanisme de l'aide liée",
+        "enonce": "Un pays développé accorde au Sénégal un prêt concessionnel de 30 milliards de FCFA pour construire une centrale électrique, mais le contrat stipule que les turbines doivent être achetées exclusivement auprès d'une usine du pays prêteur et que le chantier doit être dirigé par ses ingénieurs.\n1. Comment appelle-t-on ce type de financement ?\n2. Quel est son avantage immédiat pour le Sénégal ?\n3. Quelles en sont les limites économiques pour les entreprises et les travailleurs sénégalais ?\n4. Quelle clause le Sénégal devrait-il négocier pour améliorer cet accord ?",
         "corrige_etapes": [
-          "Introduction du paragraphe en posant le probleme de la dependance.",
-          "Developpement de l'argument financier : le poids des prets et de l'aide budgetaire qui lie le pays donateur.",
-          "Developpement de l'argument politique : les conditionnalites imposees dans les prises de decision.",
-          "Conclusion sur la necessite de diversifier les partenaires pour equilibrer les relations."
+          "1. Ce mécanisme s'appelle l'aide liée (le financement est conditionné à l'achat de biens et services dans le pays donateur).",
+          "2. Avantage immédiat : le Sénégal obtient rapidement un financement à taux préférentiel et dispose d'une infrastructure électrique moderne pour répondre aux besoins des ménages et des industries.",
+          "3. Limites économiques : une grande partie des 30 milliards de FCFA retourne directement vers les entreprises du pays prêteur ; les PME sénégalaises sont écartées des marchés et le transfert de compétences vers les ingénieurs locaux reste limité, alors que le Sénégal devra rembourser l'intégralité du prêt.",
+          "4. Clause à négocier : exiger une part obligatoire de « contenu local » (recrutement de techniciens sénégalais, sous-traitance à des entreprises nationales) et un programme structuré de formation pour assurer la maintenance locale de la centrale."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Pourquoi le Sénégal diversifie-t-il ses partenaires bilatéraux ?",
+        "enonce": "Depuis les années 2000, le Sénégal associe à ses partenaires traditionnels européens et américains de nouveaux partenaires comme la Chine, le Maroc ou la Turquie.\nExpliquez en trois arguments structurés pourquoi cette diversification constitue une stratégie diplomatique et économique avantageuse, tout en rappelant un risque à surveiller.",
+        "corrige_etapes": [
+          "Argument 1 — Mobiliser davantage de financements pour les infrastructures : les besoins du Sénégal en routes, énergie, écoles et hôpitaux dépassent la capacité d'un seul bailleur ; multiplier les partenaires permet d'accélérer les chantiers.",
+          "Argument 2 — Réduire la dépendance vis-à-vis d'un partenaire unique : en mettant en concurrence plusieurs offres techniques et financières (Nord-Sud et Sud-Sud), l'État sénégalais renforce son pouvoir de négociation et sa souveraineté.",
+          "Argument 3 — Profiter de savoir-faire complémentaires : chaque partenaire a ses points forts (formation technique japonaise, infrastructures rapides chinoises, coopération bancaire et agricole marocaine, santé et énergie américaines).",
+          "Risque à surveiller : la multiplication des prêts bilatéraux mal coordonnés peut accroître le poids de la dette publique extérieure et rendre plus difficile le suivi cohérent des politiques nationales."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 5,
+        "type": "Sujet_Examen",
+        "titre": "Sujet type BFEM — Dissertation : La coopération bilatérale, chance ou piège ?",
+        "enonce": "Sujet de dissertation (type BFEM) :\n« La coopération bilatérale est-elle un véritable levier de développement pour le Sénégal ou un facteur de dépendance extérieure ? »\nVous répondrez à cette question dans un devoir organisé (introduction, développement en deux parties avec transition, conclusion) en vous appuyant sur des exemples précis.",
+        "corrige_etapes": [
+          "Introduction : Accroche sur l'ouverture diplomatique du Sénégal depuis 1960. Définition de la coopération bilatérale (relation directe d'État à État via dons, prêts, assistance technique). Problématique : Dans quelle mesure cette coopération accélère-t-elle le développement sénégalais sans compromettre sa souveraineté ? Annonce du plan.",
+          "Partie I — Un levier efficace de développement économique et social : 1) Rapidité et ciblage des projets par rapport aux procédures multilatérales. 2) Contribution majeure aux infrastructures et au capital humain : AFD (TER, assainissement), JICA (CFPT Sénégal-Japon, quais de pêche), Chine (autoroute Ila Touba, Musée des Civilisations noires), USAID/MCC (santé, électricité). 3) Diversification Nord-Sud et Sud-Sud renforçant les capacités nationales.",
+          "Transition : Cependant, ces retombées positives ne doivent pas masquer les déséquilibres et les risques liés à la logique bilatérale.",
+          "Partie II — Des risques réels de dépendance et d'asymétrie : 1) Alourdissement de la dette publique lorsque les prêts concessionnels ou commerciaux s'accumulent. 2) Pratique de l'aide liée qui favorise les entreprises étrangères au détriment du secteur privé sénégalais. 3) Conditionnalités politiques ou commerciales et asymétrie des échanges (exportation de matières premières contre importation de produits manufacturés).",
+          "Conclusion : La coopération bilatérale n'est ni un miracle ni une fatalité ; elle devient un véritable levier de développement à condition d'être encadrée par une gouvernance rigoureuse, le respect du contenu local et la priorité donnée aux ressources nationales."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Sujet type BFEM — Commentaire de document : Extrait sur la coopération Sénégal-Japon",
+        "enonce": "Document : Extrait adapté d'un rapport sur la coopération bilatérale au Sénégal :\n« Depuis 1979, la coopération entre le Sénégal et le Japon, mise en œuvre par la JICA, s'est concentrée sur des secteurs essentiels à la vie quotidienne des populations : l'éducation, la santé, l'eau potable, la pêche artisanale et la formation technique. Le Centre de Formation Professionnelle et Technique (CFPT) Sénégal-Japon de Dakar forme chaque année des centaines de techniciens supérieurs très recherchés par les entreprises sénégalaises et ouest-africaines. Contrairement aux prêts lourds, une grande part de cette coopération repose sur des dons et le transfert direct de compétences. »\n\nConsignes :\n1. Identifiez la nature du document, la forme de coopération évoquée et les deux États concernés.\n2. Relevez dans le texte les domaines d'intervention et les deux modalités principales de cette coopération.\n3. Expliquez en quoi le modèle du CFPT Sénégal-Japon répond aux critiques habituellement adressées à la coopération bilatérale (aide liée, dépendance).",
+        "corrige_etapes": [
+          "1. Présentation : Il s'agit d'un extrait de rapport traitant de la coopération bilatérale (Nord-Sud) entre deux États souverains : le Sénégal et le Japon, par l'intermédiaire de la JICA.",
+          "2. Relevé dans le texte : Les domaines cités sont l'éducation, la santé, l'eau potable, la pêche artisanale et la formation technique. Les deux modalités principales mises en avant sont les dons (non remboursables) et le transfert direct de compétences.",
+          "3. Analyse critique : Ce modèle répond aux critiques habituelles de la coopération bilatérale pour deux raisons. D'une part, en privilégiant les dons plutôt que des prêts lourds, il évite d'aggraver l'endettement du Sénégal. D'autre part, en formant sur place des techniciens supérieurs sénégalais et ouest-africains, le CFPT favorise l'autonomie technique et l'emploi local au lieu de maintenir une dépendance permanente envers des experts étrangers."
         ],
         "necessite_schema": false
       }
     ],
     "quiz": [
       {
-        "question": "Qu'est-ce que la cooperation bilaterale ?",
+        "question": "Quelle définition correspond exactement à la coopération bilatérale ?",
         "options": [
-          "Une cooperation entre plusieurs Etats et l'ONU",
-          "Une relation d'aide et d'echange entre deux Etats souverains",
-          "Une alliance militaire regionale",
-          "Un accord commercial exclusif regional"
+          "Un partenariat établi directement entre deux États souverains",
+          "Une aide distribuée uniquement par l'Organisation des Nations unies",
+          "Un accord commercial interne entre deux régions d'un même pays",
+          "Une union monétaire regroupant huit États"
         ],
-        "correctIndex": 1,
-        "explanation": "La cooperation bilaterale implique strictement deux pays partenaires."
+        "correctIndex": 0,
+        "explanation": "La coopération bilatérale relie directement deux États souverains par des accords intergouvernementaux."
       },
       {
-        "question": "Quel est un avantage majeur de l'approche bilaterale ?",
+        "question": "Que signifie le sigle APD en géographie du développement ?",
         "options": [
-          "La lenteur administrative",
-          "L'absence totale de conditions",
-          "La rapidite de mise en oeuvre et le ciblage precis",
-          "La suppression de la dette publique"
-        ],
-        "correctIndex": 2,
-        "explanation": "Les accords bilateraux permettent des negociations directes et rapides."
-      },
-      {
-        "question": "Quel risque presente l'aide liee dans la cooperation bilaterale ?",
-        "options": [
-          "Elle est toujours gratuite",
-          "Elle oblige a acheter des biens ou services dans le pays donateur",
-          "Elle interdit tout echange commercial",
-          "Elle est geree par l'Union Europeenne"
+          "Association des Ports de Dakar",
+          "Aide Publique au Développement",
+          "Accord Politique Durable",
+          "Agence de Planification Démographique"
         ],
         "correctIndex": 1,
-        "explanation": "L'aide liee impose des contraintes sur l'origine des depenses financees."
+        "explanation": "L'APD désigne les dons et prêts concessionnels accordés par des États ou organismes publics pour soutenir le développement."
       },
       {
-        "question": "Laquelle de ces institutions releve de la cooperation multilaterale et non bilaterale ?",
+        "question": "Quelle est la différence entre un don et un prêt concessionnel ?",
         "options": [
-          "L'Agence Francaise de Developpement",
-          "La Banque Mondiale",
-          "Un accord bilateral Senegal-Chine",
-          "Un partenariat Dakar-Tokyo"
+          "Le don doit être remboursé avec de forts intérêts, pas le prêt",
+          "Le don n'est pas remboursable, tandis que le prêt concessionnel doit être remboursé à un taux d'intérêt avantageux",
+          "Il n'y a aucune différence entre les deux",
+          "Le prêt concessionnel est réservé aux particuliers"
         ],
         "correctIndex": 1,
-        "explanation": "La Banque Mondiale est une organisation internationale multilaterale."
+        "explanation": "Un don est définitif, alors qu'un prêt concessionnel reste une dette à rembourser, mais à des conditions plus souples que le marché bancaire."
+      },
+      {
+        "question": "Quelle agence met en œuvre la coopération bilatérale de la France au Sénégal ?",
+        "options": [
+          "L'AFD (Agence Française de Développement)",
+          "La JICA",
+          "L'USAID",
+          "La BCEAO"
+        ],
+        "correctIndex": 0,
+        "explanation": "L'AFD est l'opérateur principal de la coopération financière française dans les pays partenaires comme le Sénégal."
+      },
+      {
+        "question": "Quel établissement dakarois célèbre symbolise la coopération technique entre le Sénégal et le Japon ?",
+        "options": [
+          "Le Grand Théâtre national",
+          "Le CFPT Sénégal-Japon",
+          "Le siège de la BCEAO",
+          "Le Port autonome de Dakar"
+        ],
+        "correctIndex": 1,
+        "explanation": "Le Centre de Formation Professionnelle et Technique (CFPT) Sénégal-Japon est un fleuron de la coopération technique japonaise."
+      },
+      {
+        "question": "Quelle infrastructure majeure a été réalisée dans le cadre de la coopération bilatérale Sénégal-Chine ?",
+        "options": [
+          "L'autoroute Ila Touba et le Musée des Civilisations noires",
+          "Le barrage de Manantali",
+          "Le siège de l'Union africaine à Addis-Abeba",
+          "Le canal de Suez"
+        ],
+        "correctIndex": 0,
+        "explanation": "La Chine a financé et construit plusieurs grandes infrastructures au Sénégal, dont l'autoroute Ila Touba et le Musée des Civilisations noires."
+      },
+      {
+        "question": "Dans quels domaines la coopération bilatérale américaine (USAID, MCC) intervient-elle particulièrement au Sénégal ?",
+        "options": [
+          "Uniquement la construction de stades de lutte",
+          "La santé (lutte contre le paludisme), l'agriculture et la modernisation du réseau électrique",
+          "La gestion de la monnaie franc CFA",
+          "La construction du métro de Paris"
+        ],
+        "correctIndex": 1,
+        "explanation": "L'USAID et le MCC soutiennent notamment la santé publique, la sécurité alimentaire et l'accès à l'électricité au Sénégal."
+      },
+      {
+        "question": "Comment qualifie-t-on la coopération bilatérale entre le Sénégal et le Maroc ou la Chine ?",
+        "options": [
+          "Coopération Nord-Nord",
+          "Coopération Sud-Sud",
+          "Coopération unilatérale",
+          "Coopération municipale"
+        ],
+        "correctIndex": 1,
+        "explanation": "La coopération Sud-Sud désigne les partenariats entre pays en développement ou pays émergents."
+      },
+      {
+        "question": "Quel est l'un des principaux avantages de la coopération bilatérale par rapport à la coopération multilatérale ?",
+        "options": [
+          "Elle supprime totalement les frontières",
+          "Elle est souvent plus rapide à négocier et mieux ciblée sur un projet précis",
+          "Elle ne nécessite aucun accord écrit",
+          "Elle interdit les échanges commerciaux"
+        ],
+        "correctIndex": 1,
+        "explanation": "Négocier entre deux États évite les lourdeurs décisionnelles des grandes organisations internationales."
+      },
+      {
+        "question": "Quel risque majeur présente l'accumulation de prêts bilatéraux pour un pays en développement ?",
+        "options": [
+          "Une baisse immédiate de la population",
+          "Le surendettement extérieur et la perte de marge de manœuvre budgétaire",
+          "L'impossibilité de construire des routes",
+          "La disparition du secteur privé"
+        ],
+        "correctIndex": 1,
+        "explanation": "Rembourser une dette extérieure excessive absorbe une part importante des recettes publiques."
+      },
+      {
+        "question": "Pourquoi l'« aide liée » est-elle souvent critiquée par les économistes africains ?",
+        "options": [
+          "Parce qu'elle oblige à acheter dans le pays donateur et profite moins aux entreprises locales",
+          "Parce qu'elle est toujours versée en espèces dans la rue",
+          "Parce qu'elle interdit la formation des ingénieurs étrangers",
+          "Parce qu'elle supprime les droits de douane sur les produits agricoles locaux"
+        ],
+        "correctIndex": 0,
+        "explanation": "L'aide liée réduit les retombées économiques locales puisque les contrats reviennent aux fournisseurs du pays bailleur."
+      },
+      {
+        "question": "Quelle approche vise à remplacer l'assistanat dans la coopération bilatérale contemporaine ?",
+        "options": [
+          "L'isolement complet du pays",
+          "Le partenariat gagnant-gagnant fondé sur le transfert de compétences et le contenu local",
+          "L'arrêt de tout échange commercial",
+          "La suppression des accords écrits"
+        ],
+        "correctIndex": 1,
+        "explanation": "Un partenariat équilibré respecte la souveraineté, privilégie la formation locale et profite mutuellement aux deux pays."
       }
     ],
     "fiche_memo": [
-      "La cooperation bilaterale unit deux Etats directement par des accords specifiques.",
-      "Elle se distingue de la cooperation multilaterale qui implique des organisations internationales.",
-      "Ses domaines cles sont l'aide au developpement, les infrastructures, le commerce et la formation.",
-      "Avantages : rapidite, flexibilite et adaptation aux besoins precis du pays receveur.",
-      "Risques : dependance economique, aide liee et conditionnalites politiques.",
-      "La diversification des partenaires est une strategie cle pour preserver la souverainete."
+      "Coopération bilatérale : partenariat direct entre deux États souverains (accords intergouvernementaux), distinct de la coopération multilatérale.",
+      "Instruments de l'APD : dons non remboursables, prêts concessionnels (taux bas), assistance technique, bourses d'études et échanges commerciaux.",
+      "Sénégal – France (AFD) : partenaire historique (TER, eau potable, assainissement, enseignement supérieur).",
+      "Sénégal – Japon (JICA) : modèle axé sur les dons et le transfert de compétences (CFPT Sénégal-Japon, pêche artisanale, santé, écoles).",
+      "Sénégal – États-Unis (USAID, MCC) : santé (paludisme), agriculture, éducation et modernisation du réseau électrique.",
+      "Coopération Sud-Sud (Chine, Maroc, Turquie) : grandes infrastructures rapides (autoroute Ila Touba, Musée des Civilisations noires, Arène nationale, stade de Diamniadio).",
+      "Avantages : rapidité de décaissement, ciblage précis des besoins, diversification des sources de financement.",
+      "Limites : risque d'endettement, aide liée, conditionnalités politiques et nécessité d'un véritable partenariat gagnant-gagnant."
     ],
     "lexique": [
       {
-        "terme": "Cooperation bilaterale",
-        "definition": "Relation d'assistance et d'echange etablie directement entre deux Etats souverains."
+        "terme": "Coopération bilatérale",
+        "definition": "Ensemble des relations d'aide, d'échanges économiques, techniques ou culturels établies directement entre deux États souverains."
       },
       {
-        "terme": "Cooperation multilaterale",
-        "definition": "Collaboration regroupant plusieurs Etats sous l'egide d'organisations internationales."
+        "terme": "Aide Publique au Développement (APD)",
+        "definition": "Financements publics (dons et prêts à conditions avantageuses) accordés par des États ou agences publiques pour soutenir le développement économique et social."
       },
       {
-        "terme": "Aide publique au developpement (APD)",
-        "definition": "Ensemble des dons et prets concesionnels accordes par les pays developpes aux pays en developpement."
+        "terme": "Prêt concessionnel",
+        "definition": "Prêt accordé à des conditions plus favorables que celles du marché (taux d'intérêt réduit et longue durée de remboursement)."
       },
       {
-        "terme": "Aide liee",
-        "definition": "Aide financiere conditionnee a l'achat de biens ou de services dans le pays donateur."
+        "terme": "Aide liée",
+        "definition": "Aide financière accordée sous condition que le pays bénéficiaire achète des biens ou confie les travaux aux entreprises du pays donateur."
       },
       {
-        "terme": "Pret concessionnel",
-        "definition": "Pret accorde a des conditions plus avantageuses que celles du marche financier (taux bas, delai de grace)."
+        "terme": "Assistance technique",
+        "definition": "Mise à disposition d'experts, de formateurs et de savoir-faire pour renforcer les capacités d'un pays partenaire."
+      },
+      {
+        "terme": "Coopération Sud-Sud",
+        "definition": "Collaboration économique, technique ou diplomatique entre pays en développement ou pays émergents (ex. Sénégal-Chine, Sénégal-Maroc)."
+      },
+      {
+        "terme": "Conditionnalité",
+        "definition": "Exigence politique, économique ou commerciale imposée par un bailleur de fonds en contrepartie de son aide."
+      },
+      {
+        "terme": "Contenu local",
+        "definition": "Part des emplois, des biens et des services d'un projet attribuée aux travailleurs et entreprises nationales du pays hôte."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Définition",
+        "front": "Qu'est-ce qui distingue la coopération bilatérale de la coopération multilatérale ?",
+        "back": "La coopération bilatérale unit directement 2 États souverains, tandis que la coopération multilatérale passe par une organisation internationale regroupant plusieurs États."
+      },
+      {
+        "tag": "Partenaires",
+        "front": "Citez 4 grands partenaires bilatéraux du Sénégal et leurs agences ou réalisations.",
+        "back": "France (AFD, TER), Japon (JICA, CFPT Sénégal-Japon), États-Unis (USAID/MCC, santé et électricité), Chine (autoroute Ila Touba, Musée des Civilisations noires)."
+      },
+      {
+        "tag": "Notion clé",
+        "front": "Qu'est-ce qu'un prêt concessionnel ?",
+        "back": "Un emprunt remboursable accordé à des conditions avantageuses (faible taux d'intérêt et long délai de remboursement)."
+      },
+      {
+        "tag": "Critique",
+        "front": "Pourquoi l'aide liée pose-t-elle problème au pays bénéficiaire ?",
+        "back": "Elle oblige à acheter auprès des entreprises du pays donateur, ce qui limite les retombées pour les PME et travailleurs locaux."
+      },
+      {
+        "tag": "Géopolitique",
+        "front": "Quel est l'intérêt de la coopération Sud-Sud pour le Sénégal ?",
+        "back": "Diversifier ses partenaires (Chine, Maroc, Turquie, Inde), accélérer les infrastructures et réduire la dépendance envers un seul bailleur."
+      },
+      {
+        "tag": "Bilan",
+        "front": "Quels sont deux avantages et deux risques de la coopération bilatérale ?",
+        "back": "Avantages : rapidité d'exécution et ciblage précis. Risques : endettement extérieur, aide liée et pressions politiques."
       }
     ],
     "metadata_future": {
       "wolof_pret": false
-    },
-    "partie": "Programme officiel",
-    "resume_court": "Etude approfondie de la cooperation bilaterale, de ses mecanismes directs entre Etats, de ses avantages en termes de rapidite ainsi que des risques de dependance economique et politique."
+    }
   },
   {
     "id": "3eme-geo-08-cooperation-multilaterale",
     "niveau": "3eme",
-    "serie": "Tronc Commun",
+    "serie": "Collège — BFEM",
     "matiere": "geographie",
     "numero_chapitre": 8,
     "titre_chapitre": "La coopération multilatérale",
     "duree_heures": 4,
+    "partie": "Partie 3 : Systèmes économiques et coopération internationale",
+    "resume_court": "Étude de l'architecture de la coopération multilatérale à l'échelle mondiale (ONU, FMI, Banque mondiale, OMC, partenariat UE-ACP) et à l'échelle africaine et ouest-africaine (UA, CEDEAO, UEMOA, OMVS), de ses atouts et de ses défis de gouvernance.",
     "objectifs_pedagogiques": [
-      "Definir la cooperation multilaterale et comprendre son importance dans les relations internationales.",
-      "Identifier et decrire le role des grandes organisations mondiales (ONU, OMS, UNESCO, FMI, Banque mondiale).",
-      "Analyser les enjeux de l'integration regionale en Afrique a travers l'UA, la CEDEAO, l'UEMOA et l'OMVS.",
-      "Evaluer les apports economiques, sociaux et politiques du multilateralisme ainsi que ses limites actuelles."
+      "Définir le multilatéralisme et expliquer le rôle de l'ONU et de ses grandes agences spécialisées au Sénégal.",
+      "Identifier les missions du FMI, de la Banque mondiale, de l'OMC et du partenariat Union européenne – pays ACP.",
+      "Analyser le rôle des organisations d'intégration africaine et ouest-africaine (UA, CEDEAO, UEMOA, OMVS).",
+      "Évaluer les apports et les limites actuelles de la coopération multilatérale pour les pays du Sud."
     ],
     "prerequis": [
-      "Notions de base sur les relations internationales et la souverainete des Etats.",
-      "Connaissance generale de la colonisation et des independances en Afrique.",
-      "Notions elementaires sur l'economie du Senegal et les flux commerciaux."
+      "Distinction entre coopération bilatérale et coopération multilatérale (chapitre 7).",
+      "Repères historiques sur la fin de la Seconde Guerre mondiale (1945) et les indépendances africaines (1960).",
+      "Connaissance de la carte politique de l'Afrique de l'Ouest et du bassin du fleuve Sénégal."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "En quelle année l'Organisation des Nations unies (ONU) a-t-elle été créée ?",
+        "options": [
+          "1914",
+          "1945",
+          "1960",
+          "2002"
+        ],
+        "correctIndex": 1,
+        "explanation": "L'ONU a été fondée en 1945, au lendemain de la Seconde Guerre mondiale, pour maintenir la paix et promouvoir la coopération internationale."
+      },
+      {
+        "question": "Quelle organisation ouest-africaine regroupe les huit États partageant la monnaie franc CFA ?",
+        "options": [
+          "L'UEMOA",
+          "L'OMC",
+          "L'UNESCO",
+          "L'OTAN"
+        ],
+        "correctIndex": 0,
+        "explanation": "L'UEMOA (Union Économique et Monétaire Ouest-Africaine) rassemble huit pays partageant le franc CFA émis par la BCEAO."
+      },
+      {
+        "question": "Quels quatre pays sont membres de l'OMVS (Organisation pour la Mise en Valeur du fleuve Sénégal) ?",
+        "options": [
+          "Sénégal, Gambie, Ghana, Nigeria",
+          "Sénégal, Mali, Mauritanie, Guinée",
+          "Sénégal, Maroc, Algérie, Tunisie",
+          "Sénégal, Côte d'Ivoire, Togo, Bénin"
+        ],
+        "correctIndex": 1,
+        "explanation": "L'OMVS réunit les quatre pays riverains du fleuve Sénégal : la Guinée (où le fleuve prend sa source), le Mali, la Mauritanie et le Sénégal."
+      }
     ],
     "sections": [
       {
-        "titre": "1. Les organisations mondiales : le systeme des Nations unies",
+        "titre": "1. Le système des Nations unies : pilier du multilatéralisme mondial",
         "explication_complete": [
-          "La cooperation multilaterale designe l'association de plusieurs Etats souverains qui s'unissent pour coordonner leurs politiques, resoudre des problemes communs et promouvoir la paix ou le developpement a l'echelle planetaire. Contrairement au bilateralisme qui unit deux pays, le multilateralisme repose sur des regles communes et des institutions permanentes.",
-          "Au sommet de cette architecture mondiale se trouve l'Organisation des Nations unies (ONU), fondee en 1945 au lendemain de la Seconde Guerre mondiale. Son objectif premier est le maintien de la paix et de la securite internationales, le respect des droits de l'homme et la promotion du progres social.",
-          "Autour de l'ONU gravite un ensemble d'agences specialisees qui interviennent dans des domaines precis. L'UNESCO oeuvre pour l'education, la science et la culture, favorisant par exemple la preservation du patrimoine mondial comme l'ile de Goree au Senegal. L'OMS coordonne les politiques de sante publique, jouant un role crucial lors des crises sanitaires mondiales ou regionales. La FAO lutte contre la faim et ameliore la securite alimentaire, tandis que le FMI et la Banque mondiale regissent les grandes orientations financieres et accordent des prets aux Etats en developpement."
+          "La coopération multilatérale réunit plusieurs États souverains (trois ou davantage) au sein d'organisations internationales permanentes régies par des traités et des règles communes. Son principal pilier à l'échelle planétaire est l'Organisation des Nations unies (ONU), fondée en 1945 après la Seconde Guerre mondiale. L'ONU rassemble aujourd'hui 193 États membres avec pour missions le maintien de la paix et de la sécurité internationales, la défense des droits humains, l'aide humanitaire et le développement durable.",
+          "L'architecture de l'ONU repose sur plusieurs organes majeurs : l'Assemblée générale (où chaque État dispose d'une voix selon le principe d'égalité souveraine), le Conseil de sécurité (chargé du maintien de la paix, dont cinq membres permanents — États-Unis, Russie, Chine, France, Royaume-Uni — détiennent un droit de veto), le Secrétariat général et la Cour internationale de justice. Le Sénégal est un acteur respecté au sein de l'ONU, notamment par sa participation régulière aux opérations de maintien de la paix (Casques bleus).",
+          "Autour de l'ONU agissent de nombreuses agences spécialisées et programmes très présents sur le terrain au Sénégal. L'UNESCO œuvre pour l'éducation, la science et la culture : elle a classé plusieurs sites sénégalais au patrimoine mondial de l'humanité (l'île de Gorée, l'île de Saint-Louis, le parc national des oiseaux du Djoudj, les cercles mégalithiques de Sénégambie, le delta du Saloum). L'OMS coordonne la lutte contre les maladies et appuie les campagnes de vaccination.",
+          "D'autres agences jouent un rôle vital au quotidien : l'UNICEF protège les droits de l'enfant et soutient la scolarisation des jeunes filles dans les régions défavorisées (Kolda, Sédhiou, Tambacounda) ; la FAO accompagne la sécurité alimentaire et la modernisation agricole ; le PNUD appuie la gouvernance et la lutte contre la pauvreté. Dakar accueille d'ailleurs de nombreux bureaux régionaux de l'ONU pour toute l'Afrique de l'Ouest et du Centre."
         ],
         "encadres": [
           {
             "type": "REGLE",
-            "titre": "Definition fondamentale du multilateralisme",
-            "contenu": "Le multilateralisme est un mode de gestion des affaires mondiales fonde sur la cooperation de trois Etats ou plus, regis par le droit international et des principes d'egalite souveraine, par opposition a l'unilateralisme.",
-            "conclusion": "Il garantit un cadre de dialogue pacifique pour eviter les conflits ouverts."
+            "titre": "Définition du multilatéralisme",
+            "contenu": "Le multilatéralisme est un mode de coopération qui associe plusieurs États autour de règles communes et d'institutions permanentes afin de résoudre ensemble des problèmes dépassant les frontières nationales (paix, climat, santé, commerce)."
           },
           {
             "type": "EXEMPLE_RESOLU",
-            "titre": "Illustration des agences onusiennes au Senegal",
-            "contenu": "Au Senegal, l'UNICEF soutient la scolarisation des jeunes filles et la protection de l'enfance dans les regions reculees comme Kolda ou Tambacounda. L'OMS appuie le Ministere de la Sante dans l'eradication des maladies tropicales negligees.",
-            "conclusion": "Ces interventions illustrent la traduction concrete des accords mondiaux sur le terrain local."
+            "titre": "L'action concrète du système onusien au Sénégal",
+            "contenu": "Au Sénégal, l'OMS et l'UNICEF appuient les campagnes nationales de vaccination infantile, la FAO soutient la résilience des agriculteurs face à la sécheresse au Sahel, et l'UNESCO contribue à la sauvegarde de l'île de Gorée et du patrimoine immatériel comme le thiéboudienne."
           }
         ],
         "formules": []
       },
       {
-        "titre": "2. L'integration regionale : un levier cle pour l'Afrique",
+        "titre": "2. Les institutions financières, commerciales et le partenariat UE-ACP",
         "explication_complete": [
-          "Face a la mondialisation et a la faiblesse des economies nationales prises isolees, les Etats africains ont choisi la voie de l'integration regionale. L'Union Africaine (UA), nee en 2002 en remplacement de l'OUA, vise a accelerer l'unite politique et economique du continent et a promouvoir la paix et la democratie.",
-          "Sur le plan sous-regional, l'Afrique de l'Ouest dispose d'organisations dynamiques. La Communaute Economique des Etats de l'Afrique de l'Ouest (CEDEAO), creee en 1975, cherche a stimuler l'integration economique et la libre circulation des personnes et des biens au sein de l'espace ouest-africain.",
-          "L'Union Economique et Monetaire Ouest-Africaine (UEMOA) va plus loin en integrant les economies partageant la meme monnaie, le franc CFA. Elle assure une harmonisation des politiques fiscales et douanieres. Parallelement, des organisations specialisees comme l'Organisation pour la Mise en Valeur du fleuve Senegal (OMVS) regroupant le Senegal, la Mauritanie, le Mali et la Guinee, illustrent une cooperation technique et environnementale reussie autour de la gestion partagee des ressources hydriques."
+          "Aux côtés des agences humanitaires et sociales de l'ONU, la coopération multilatérale comprend de puissantes institutions économiques et financières mondiales. Créés en 1944 lors des accords de Bretton Woods, le Fonds Monétaire International (FMI) et la Banque mondiale influencent profondément les politiques économiques des pays en développement. Le FMI veille à la stabilité financière mondiale et accorde des prêts d'urgence aux États confrontés à de graves déficits budgétaires ou de balance des paiements, souvent assortis de réformes économiques strictes.",
+          "La Banque mondiale (notamment à travers l'IDA pour les pays à faible revenu) finance des projets de développement à long terme : construction de routes, accès à l'électricité rurale, modernisation de l'agriculture, réformes éducatives et filets sociaux. Quant à l'Organisation Mondiale du Commerce (OMC), créée en 1995 pour succéder au GATT, elle fixe les règles du commerce international, encourage la baisse des droits de douane et arbitre les litiges commerciaux entre États membres.",
+          "À l'échelle interrégionale, le partenariat entre l'Union européenne (UE) et les États d'Afrique, des Caraïbes et du Pacifique (ACP, aujourd'hui OEACP) constitue l'un des cadres multilatéraux les plus anciens. Successivement encadré par les conventions de Yaoundé, de Lomé, de Cotonou (2000) puis par l'accord de Samoa (2023), ce partenariat associe dialogue politique, aide au développement (longtemps via le Fonds Européen de Développement) et accords commerciaux.",
+          "Pour le Sénégal et l'Afrique de l'Ouest, ces relations multilatérales soulèvent des débats majeurs. Les pays africains demandent par exemple à l'OMC la suppression des subventions agricoles des pays riches qui pénalisent le coton et les produits agricoles africains, et examinent avec prudence les Accords de Partenariat Économique (APE) avec l'Union européenne afin de protéger leurs jeunes industries locales contre une concurrence européenne trop puissante."
+        ],
+        "encadres": [
+          {
+            "type": "ATTENTION",
+            "titre": "Ne pas confondre FMI, Banque mondiale et OMC",
+            "contenu": "FMI = stabilité monétaire et financière (prêts d'urgence face aux crises budgétaires). Banque mondiale = financement de projets de développement à long terme (routes, écoles, énergie). OMC = règles et arbitrage du commerce mondial."
+          },
+          {
+            "type": "METHODE",
+            "titre": "Maîtriser les sigles incontournables du BFEM",
+            "contenu": "Lors d'une épreuve d'histoire-géographie au BFEM, écrivez toujours le nom complet d'une organisation lors de sa première apparition avant d'utiliser son sigle : par exemple « Organisation Mondiale du Commerce (OMC) »."
+          }
+        ],
+        "formules": []
+      },
+      {
+        "titre": "3. L'intégration africaine et sous-régionale (UA, CEDEAO, UEMOA, OMVS)",
+        "explication_complete": [
+          "Convaincus que des marchés nationaux trop étroits freinent l'industrialisation, les États africains ont misé sur la coopération multilatérale régionale. À l'échelle du continent, l'Union Africaine (UA), créée en 2002 à Durban en remplacement de l'OUA (1963), regroupe 55 États membres avec son siège à Addis-Abeba (Éthiopie). Elle promeut la paix, la démocratie, la solidarité continentale et l'intégration économique, notamment par le lancement de la Zone de Libre-Échange Continentale Africaine (ZLECAf) destinée à stimuler le commerce intra-africain.",
+          "En Afrique de l'Ouest, deux grandes organisations économiques structurent l'espace régional. La Communauté Économique des États de l'Afrique de l'Ouest (CEDEAO), fondée en 1975 à Lagos, vise la création d'un vaste marché commun et la libre circulation des personnes, des biens et des capitaux (carte d'identité biométrique, passeport CEDEAO sans visa entre pays membres), tout en intervenant dans la médiation politique et la sécurité régionale. Elle traverse toutefois des défis politiques récents avec le retrait annoncé de trois États sahéliens (Mali, Burkina Faso, Niger).",
+          "L'Union Économique et Monétaire Ouest-Africaine (UEMOA), créée en 1994 à Dakar, va plus loin dans l'intégration en réunissant huit pays (Bénin, Burkina Faso, Côte d'Ivoire, Guinée-Bissau, Mali, Niger, Sénégal, Togo) autour d'une monnaie commune, le franc CFA, géré par la Banque Centrale des États de l'Afrique de l'Ouest (BCEAO) dont le siège est à Dakar. L'UEMOA harmonise les tarifs douaniers (Tarif Extérieur Commun), la fiscalité et les normes budgétaires.",
+          "Enfin, la coopération sous-régionale brille par des réalisations techniques concrètes à travers l'Organisation pour la Mise en Valeur du fleuve Sénégal (OMVS), créée en 1972 et regroupant le Sénégal, le Mali, la Mauritanie et la Guinée. Reconnue mondialement comme un modèle de gestion partagée d'un bassin fluvial, l'OMVS a construit en copropriété les barrages de Diama (empêchant la remontée d'eau salée et permettant l'irrigation) et de Manantali (produisant de l'électricité hydroélectrique partagée entre les États membres), complétés par le barrage de Félou."
+        ],
+        "encadres": [
+          {
+            "type": "ATTENTION",
+            "titre": "Distinction essentielle : CEDEAO vs UEMOA",
+            "contenu": "Ne confondez pas la CEDEAO (espace économique et politique ouest-africain plus large, incluant des pays anglophones comme le Nigeria et le Ghana avec leurs propres monnaies) et l'UEMOA (union économique et monétaire de 8 pays partageant le franc CFA et la BCEAO)."
+          },
+          {
+            "type": "EXEMPLE_RESOLU",
+            "titre": "L'OMVS : une réussite emblématique du multilatéralisme africain",
+            "contenu": "Grâce au barrage antisel de Diama (Sénégal/Mauritanie) et au barrage hydroélectrique de Manantali (Mali), les pays membres de l'OMVS ont développé des milliers d'hectares de riziculture irriguée dans la vallée du fleuve Sénégal et sécurisé une partie de l'approvisionnement en électricité et en eau potable."
+          }
+        ],
+        "formules": []
+      },
+      {
+        "titre": "4. Atouts, limites et réforme de la coopération multilatérale",
+        "explication_complete": [
+          "La coopération multilatérale offre des atouts indispensables dans un monde interdépendant. Elle permet de mutualiser des financements considérables qu'aucun État isolé ne pourrait réunir, et d'apporter des réponses coordonnées aux défis transnationaux tels que le réchauffement climatique, les pandémies, l'insécurité au Sahel ou la gestion des fleuves partagés. Sur le plan diplomatique, elle protège les États les moins puissants grâce au droit international et au principe d'égalité formelle des nations, tout en évitant les pressions directes d'un seul bailleur bilatéral.",
+          "Pourtant, le système multilatéral traverse une crise d'efficacité et de légitimité. Au niveau mondial, la gouvernance des grandes institutions est jugée inégalitaire et dépassée : l'Afrique, qui compte plus de 1,4 milliard d'habitants et 54 États à l'ONU, ne dispose toujours d'aucun siège permanent avec droit de veto au Conseil de sécurité. Au FMI et à la Banque mondiale, le poids des votes dépend des contributions financières, donnant une influence écrasante aux pays occidentaux et aux grandes puissances.",
+          "D'autres limites freinent l'action multilatérale : la lourdeur bureaucratique et la lenteur des décaissements, les conditionnalités économiques parfois socialement coûteuses (comme les anciens Plans d'Ajustement Structurel du FMI qui avaient réduit les budgets de santé et d'éducation en Afrique dans les années 1980-1990), ainsi que la montée des nationalismes et des rivalités entre grandes puissances qui paralysent parfois le Conseil de sécurité.",
+          "À l'échelle africaine, les organisations régionales (UA, CEDEAO, UEMOA) souffrent elles aussi d'un manque de moyens financiers propres, de retards dans l'application des textes communautaires (tracasseries routières aux frontières malgré la libre circulation) et de crises politiques internes. L'avenir du multilatéralisme passe donc par une double exigence : réformer les institutions mondiales pour donner une juste représentation à l'Afrique, et renforcer l'efficacité concrète des organisations africaines au service des citoyens."
         ],
         "encadres": [
           {
             "type": "METHODE",
-            "titre": "Comment analyser une organisation regionale",
-            "contenu": "Pour etudier une organisation comme la CEDEAO ou l'UEMOA au BFEM, il faut toujours structurer sa reponse en trois points : la date et l'objectif de creation, les principaux instruments d'integration (ex. : tarif exterieur commun, monnaie unique) et les resultats tangibles ou defis persistants.",
-            "conclusion": "Cette methode evite l'ecueil de la simple recitation de sigles."
+            "titre": "Nuancer le bilan du multilatéralisme au BFEM",
+            "contenu": "Montrez toujours les deux faces : 1) Indispensable (paix, santé, gestion de l'OMVS, libre circulation CEDEAO, financements massifs) ; 2) Perfectible (absence de siège permanent africain au Conseil de sécurité de l'ONU, lourdeurs bureaucratiques, crises politiques régionales)."
           },
           {
-            "type": "ATTENTION",
-            "titre": "Confusions frequentes entre CEDEAO et UEMOA",
-            "contenu": "Ne pas confondre la CEDEAO (vaste espace economique et politique de 15 pays, incluant le Nigeria anglophone) et l'UEMOA (zone monetaire restreinte a 8 pays francophones partageant le franc CFA).",
-            "conclusion": "Leurs perimetres geographiques et leurs competences ne sont pas identiques."
-          }
-        ],
-        "formules": []
-      },
-      {
-        "titre": "3. Atouts et defis du multilateralisme",
-        "explication_complete": [
-          "Le multilateralisme offre des avantages indescriptibles pour les pays en developpement comme le Senegal. Il permet de mutualiser les ressources financieres et technologiques pour faire face a des defis transnationaux tels que le changement climatique, le terrorisme au Sahel ou les pandemies. Il donne egalement une voix aux petites nations dans les instances internationales grace au principe d'egalite formelle des Etats.",
-          "Cependant, le systeme multilateral fait face a des defis structurels majeurs. Le principal reproche adresse aux grandes institutions comme le Conseil de securite de l'ONU ou le FMI est leur gouvernance jugee anachronique et inegalitaire, ou les pays industrialises detiennent un pouvoir de decision disproportionne (droits de veto, quotas financiers).",
-          "De plus, la lourdeur bureaucratique, le manque de moyens coercitifs pour faire appliquer les resolutions internationales et le retour du nationalisme ou du souverainisme chez certaines grandes puissances menacent l'efficacite de la cooperation mondiale."
-        ],
-        "encadres": [
-          {
             "type": "REGLE",
-            "titre": "Le principe d'egalite souveraine",
-            "contenu": "En droit international, chaque Etat dispose d'une voix aux Assemblees generales des organisations mondiales, conferant aux pays du Sud un poids diplomatique non negligeable.",
-            "conclusion": "Ce cadre protege juridiquement les nations vulnerables face aux rapports de force bruts."
+            "titre": "Le principe de subsidiarité régionale",
+            "contenu": "Les défis mondiaux (climat, commerce global) se traitent à l'échelle de l'ONU ou de l'OMC, tandis que les enjeux de proximité (monnaie, fleuve Sénégal, libre circulation) gagnent à être gérés par les organisations africaines (UEMOA, OMVS, CEDEAO, UA)."
           }
         ],
         "formules": []
@@ -9374,237 +12640,440 @@ export const GENERATED_CHAPTERS_RAW = [
       {
         "numero": 1,
         "type": "Application",
-        "titre": "Identification des organisations mondiales et regionales",
-        "enonce": "Associez chaque sigle a sa definition exacte parmi les propositions suivantes : ONU, UNESCO, OMVS, UEMOA.",
+        "titre": "Identifier les organisations multilatérales et leurs missions",
+        "enonce": "Associez chaque sigle à sa signification complète et à sa mission principale : ONU, UNESCO, FMI, OMC, UEMOA, OMVS.",
         "corrige_etapes": [
-          "Etape 1 : Analyser chaque sigle propose.",
-          "Etape 2 : Relier l'ONU a l'organisation mondiale chargee de la paix universelle.",
-          "Etape 3 : Relier l'UNESCO a l'agence specialisee pour l'education, la science et la culture.",
-          "Etape 4 : Relier l'OMVS a l'organisation de mise en valeur du fleuve Senegal regroupant quatre Etats.",
-          "Etape 5 : Relier l'UEMOA a l'union economique et monetaire partageant le franc CFA."
+          "ONU (Organisation des Nations unies) : maintenir la paix et la sécurité internationales, défendre les droits humains et coordonner la coopération mondiale.",
+          "UNESCO (Organisation des Nations unies pour l'éducation, la science et la culture) : promouvoir l'éducation, la science et protéger le patrimoine culturel mondial (ex. île de Gorée).",
+          "FMI (Fonds Monétaire International) : assurer la stabilité financière mondiale et accorder des prêts d'urgence aux États en difficulté budgétaire.",
+          "OMC (Organisation Mondiale du Commerce) : fixer les règles du commerce international et régler les différends commerciaux entre États.",
+          "UEMOA (Union Économique et Monétaire Ouest-Africaine) : intégrer huit pays d'Afrique de l'Ouest partageant le franc CFA et un tarif extérieur commun.",
+          "OMVS (Organisation pour la Mise en Valeur du fleuve Sénégal) : gérer ensemble les ressources en eau et les barrages (Diama, Manantali) entre le Sénégal, le Mali, la Mauritanie et la Guinée."
         ],
         "necessite_schema": false
       },
       {
         "numero": 2,
-        "type": "Approfondissement",
-        "titre": "Le role de la CEDEAO dans l'integration ouest-africaine",
-        "enonce": "Dans un texte argumenté d'une dizaine de lignes, montrez en quoi la CEDEAO constitue un atout economique majeur pour un pays comme le Senegal, tout en soulignant un defi auquel elle fait face.",
+        "type": "Application",
+        "titre": "Classer les organisations selon leur échelle géographique",
+        "enonce": "Classez les organisations suivantes dans un tableau à trois colonnes (Échelle mondiale, Échelle continentale/interrégionale, Échelle sous-régionale ouest-africaine) :\nOMS, CEDEAO, Banque mondiale, Union Africaine (UA), OMVS, Partenariat UE-ACP, UEMOA, UNICEF.",
         "corrige_etapes": [
-          "Etape 1 : Introduire la CEDEAO et son objectif de libre circulation des personnes et des biens.",
-          "Etape 2 : Expliquer l'atout economique pour le Senegal (marche elargi pour les entreprises dakaroises, exportation des produits senegalais vers les pays voisins).",
-          "Etape 3 : Exposer un defi majeur (instabilite politique recente dans certains pays membres et retissance sur la monnaie unique).",
-          "Etape 4 : Conclure sur la necessite de renforcer la solidarite regionale."
+          "Échelle mondiale : OMS, Banque mondiale, UNICEF.",
+          "Échelle continentale / interrégionale : Union Africaine (UA — continent africain), Partenariat UE-ACP (interrégional entre Europe et pays d'Afrique, des Caraïbes et du Pacifique).",
+          "Échelle sous-régionale ouest-africaine : CEDEAO, UEMOA, OMVS."
         ],
         "necessite_schema": false
       },
       {
         "numero": 3,
-        "type": "Sujet_Examen",
-        "titre": "Etude de cas sur les apports de l'OMVS",
-        "enonce": "Le barrage de Manantali et la digue de Diama sont des realisations phares de l'OMVS. Expliquez comment cette organisation illustre la reussite d'une cooperation regionale sectorielle entre le Senegal, le Mali, la Mauritanie et la Guinee.",
+        "type": "Approfondissement",
+        "titre": "L'OMVS, un modèle de coopération sous-régionale",
+        "enonce": "Le fleuve Sénégal traverse quatre pays : la Guinée, le Mali, la Mauritanie et le Sénégal. Plutôt que de se disputer l'eau, ces pays ont créé l'OMVS en 1972.\n1. Quel principe original régit les grands ouvrages construits par l'OMVS ?\n2. Citez les deux grands barrages emblématiques de l'OMVS et précisez le rôle de chacun.\n3. Expliquez en quoi l'OMVS profite concrètement aux populations sénégalaises de la vallée du fleuve et de Dakar.",
         "corrige_etapes": [
-          "Etape 1 : Definir l'OMVS et identifier ses pays membres riverains du fleuve Senegal.",
-          "Etape 2 : Analyser le partage equitable des infrastructures (energie hydroelectrique, irrigation agricole, navigation fluviale).",
-          "Etape 3 : Montrer les impacts positifs au Senegal (securite alimentaire dans la valle du fleuve, approvisionnement en electricite).",
-          "Etape 4 : Conclure sur l'exemplarite de cette integration technique face aux frontieres nationales."
+          "1. Principe original : la copropriété commune et solidaire des grands ouvrages, financés et gérés collectivement par les États membres dans l'intérêt partagé du bassin.",
+          "2. Les deux barrages : le barrage de Diama (situé près de l'embouchure, qui bloque la remontée de l'eau salée de l'océan Atlantique et crée une réserve d'eau douce pour l'irrigation) et le barrage de Manantali au Mali (qui régularise le débit du fleuve et produit de l'électricité hydroélectrique).",
+          "3. Retombées concrètes pour le Sénégal : développement de l'agriculture irriguée (riziculture, maraîchage) dans la vallée du fleuve Sénégal, alimentation en eau douce (notamment vers le lac de Guiers qui approvisionne Dakar en eau potable) et fourniture d'électricité à moindre coût."
         ],
-        "necessite_schema": true,
-        "description_schema": "Carte simplifiee du bassin du fleuve Senegal montrant l'emplacement du barrage de Manantali au Mali, de la digue de Diama au Senegal et les frontieres des quatre pays membres."
+        "necessite_schema": false
       },
       {
         "numero": 4,
-        "type": "Application",
-        "titre": "Vrai ou Faux sur le systeme onusien",
-        "enonce": "Repondez par Vrai ou Faux en justifiant brievement : 1. L'OMS s'occupe de la preservation du patrimoine culturel. 2. Le siege de l'ONU se trouve a New York.",
+        "type": "Approfondissement",
+        "titre": "Pourquoi l'Afrique réclame-t-elle la réforme du Conseil de sécurité de l'ONU ?",
+        "enonce": "L'ONU compte aujourd'hui 193 États membres, dont 54 États africains. Pourtant, les décisions les plus importantes en matière de paix et de sécurité sont prises par le Conseil de sécurité où siègent cinq membres permanents dotés du droit de veto (États-Unis, Russie, Chine, France, Royaume-Uni).\n1. Pourquoi cette composition est-elle qualifiée d'héritage de 1945 ?\n2. Expliquez deux raisons pour lesquelles les pays africains jugent cette gouvernance inéquitable.\n3. Quelle réforme l'Union africaine propose-t-elle ?",
         "corrige_etapes": [
-          "Etape 1 : Traiter la premiere affirmation : Faux, c'est l'UNESCO qui s'occupe du patrimoine culturel, l'OMS gere la sante.",
-          "Etape 2 : Traiter la seconde affirmation : Vrai, le siege principal de l'Organisation des Nations unies est etabli a New York aux Etats-Unis."
+          "1. Héritage de 1945 : Les cinq membres permanents correspondent aux puissances victorieuses de la Seconde Guerre mondiale à une époque où la quasi-totalité de l'Afrique était encore colonisée et absente de la fondation de l'ONU.",
+          "2. Raisons de l'iniquité : Premièrement, l'Afrique représente plus d'un quart des États membres de l'ONU et plus de 1,4 milliard d'habitants mais n'a aucun siège permanent. Deuxièmement, la majorité des crises examinées par le Conseil de sécurité concernent le continent africain, sans que l'Afrique dispose du même pouvoir de décision que les cinq membres permanents.",
+          "3. Réforme proposée : L'Union africaine (position commune dite « Consensus d'Ezulwini ») demande l'attribution d'au moins deux sièges permanents avec droit de veto et de sièges non permanents supplémentaires pour le continent africain."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 5,
+        "type": "Sujet_Examen",
+        "titre": "Sujet type BFEM — Dissertation : L'intégration régionale en Afrique de l'Ouest",
+        "enonce": "Sujet de dissertation (type BFEM) :\n« Face aux défis de la mondialisation, l'intégration régionale en Afrique de l'Ouest apparaît comme une nécessité incontournable, malgré les obstacles qu'elle rencontre. »\nAprès avoir présenté les principaux instruments et réussites de l'intégration ouest-africaine (CEDEAO, UEMOA, OMVS), analysez les difficultés qui freinent encore son plein accomplissement.",
+        "corrige_etapes": [
+          "Introduction : Accroche sur l'étroitesse des marchés nationaux africains face aux grands blocs économiques mondiaux (UE, ALENA/AEUMC, ASEAN). Définition de l'intégration régionale (coopération multilatérale entre États voisins). Problématique : Quels sont les acquis de l'intégration ouest-africaine et quels obstacles limitent encore son efficacité ? Annonce du plan.",
+          "Partie I — Des organisations complémentaires et des acquis réels : 1) La CEDEAO (1975) : libre circulation des personnes et passeport commun, marché régional élargi, médiation politique et sécurité. 2) L'UEMOA (1994) : monnaie commune (franc CFA, BCEAO à Dakar), Tarif Extérieur Commun, harmonisation des politiques économiques. 3) L'OMVS (1972) : gestion pacifique et exemplaire du fleuve Sénégal (barrages de Diama et Manantali, irrigation et hydroélectricité).",
+          "Transition : Malgré ces avancées institutionnelles et techniques, l'intégration ouest-africaine se heurte encore à de sérieux freins politiques et économiques.",
+          "Partie II — Des obstacles persistants à surmonter : 1) Obstacles économiques et infrastructurels : faible part du commerce intra-régional (autour de 10-15 %), économies peu complémentaires tournées vers l'exportation de matières premières, insuffisance des liaisons routières et ferroviaires inter-États, tracasseries douanières. 2) Obstacles politiques et sécuritaires : instabilité politique, coups d'État et insécurité au Sahel ayant fragilisé l'unité de la CEDEAO, souverainismes nationaux et faible financement propre des institutions.",
+          "Conclusion : L'intégration régionale reste la meilleure réponse pour peser dans la mondialisation et développer les économies ouest-africaines, à condition de renforcer la solidarité politique, les infrastructures communes et l'industrialisation locale (en lien avec la ZLECAf)."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Sujet type BFEM — Commentaire de tableau : Quelques organisations multilatérales du Sénégal",
+        "enonce": "Document : Tableau synthétique d'organisations multilatérales dont le Sénégal est membre :\n- ONU | Création : 1945 | Membres : 193 États | Domaines clés : Paix, droits humains, développement (UNESCO, OMS, UNICEF, FAO).\n- UA | Création : 2002 (ex-OUA 1963) | Membres : 55 États africains | Domaines clés : Unité africaine, paix, marché continental (ZLECAf).\n- CEDEAO | Création : 1975 | Membres : États d'Afrique de l'Ouest | Domaines clés : Libre circulation, marché commun, stabilité régionale.\n- UEMOA | Création : 1994 | Membres : 8 États ouest-africains | Domaines clés : Monnaie commune (franc CFA), union douanière et budgétaire.\n- OMVS | Création : 1972 | Membres : 4 États (Sénégal, Mali, Mauritanie, Guinée) | Domaines clés : Gestion du fleuve Sénégal, barrages, irrigation, énergie.\n\nConsignes :\n1. Présentez le document et montrez que le Sénégal s'inscrit dans un multilatéralisme à plusieurs échelles.\n2. Comparez la CEDEAO et l'UEMOA en relevant un point commun et une différence majeure.\n3. Expliquez l'intérêt pour le Sénégal d'appartenir à la fois à l'ONU et à des organisations africaines spécialisées comme l'OMVS.",
+        "corrige_etapes": [
+          "1. Présentation et multi-échelles : Il s'agit d'un tableau récapitulatif présentant cinq organisations multilatérales dont le Sénégal est membre. Il montre un emboîtement d'échelles : mondiale (ONU), continentale (UA), sous-régionale générale (CEDEAO, UEMOA) et sous-régionale spécialisée autour d'un bassin fluvial (OMVS).",
+          "2. Comparaison CEDEAO / UEMOA : Point commun : ce sont toutes deux des organisations d'intégration économique en Afrique de l'Ouest visant à faciliter les échanges et le développement régional. Différence majeure : l'UEMOA rassemble 8 pays autour d'une monnaie commune (le franc CFA) et d'une union douanière poussée, tandis que la CEDEAO couvre un espace plus large incluant des pays ayant d'autres monnaies (comme le naira au Nigeria ou le cedi au Ghana) et une compétence politique et sécuritaire plus vaste.",
+          "3. Complémentarité ONU / OMVS : L'appartenance à l'ONU donne au Sénégal une tribune diplomatique mondiale, une protection du droit international et l'appui d'agences spécialisées (santé, éducation, patrimoine). L'OMVS, plus restreinte et technique, répond de façon immédiate et concrète à des besoins vitaux de proximité (eau potable, agriculture irriguée, électricité) partagés avec ses voisins immédiats."
         ],
         "necessite_schema": false
       }
     ],
     "quiz": [
       {
-        "question": "Que signifie le sigle ONU ?",
+        "question": "Combien d'États membres compte approximativement l'Organisation des Nations unies (ONU) aujourd'hui ?",
         "options": [
-          "Organisation des Nations Unies",
-          "Ordre National Universel",
-          "Organisation Nord-Unifiee",
-          "Office National de l'Urbanisme"
+          "54 États",
+          "193 États",
+          "15 États",
+          "8 États"
         ],
-        "correctIndex": 0,
-        "explanation": "L'ONU est l'Organisation des Nations Unies, fondee en 1945 pour maintenir la paix mondiale."
+        "correctIndex": 1,
+        "explanation": "L'ONU rassemble 193 États souverains, soit la quasi-totalité des pays de la planète."
       },
       {
-        "question": "Quelle organisation gere la monnaie commune dans l'espace ouest-africain francophone ?",
+        "question": "Quelle agence de l'ONU a classé l'île de Gorée et l'île de Saint-Louis au patrimoine mondial ?",
+        "options": [
+          "L'OMS",
+          "La FAO",
+          "L'UNESCO",
+          "Le FMI"
+        ],
+        "correctIndex": 2,
+        "explanation": "L'UNESCO est chargée de l'éducation, de la science et de la préservation du patrimoine culturel et naturel mondial."
+      },
+      {
+        "question": "Quelle est la mission principale de l'OMS ?",
+        "options": [
+          "Arbitrer les litiges commerciaux internationaux",
+          "Coordonner les politiques de santé publique et lutter contre les épidémies",
+          "Émettre le franc CFA",
+          "Gérer les barrages du fleuve Sénégal"
+        ],
+        "correctIndex": 1,
+        "explanation": "L'Organisation Mondiale de la Santé (OMS) pilote la coopération sanitaire internationale."
+      },
+      {
+        "question": "Quel organisme financier international accorde des prêts d'urgence pour rétablir les équilibres budgétaires et monétaires des États ?",
+        "options": [
+          "Le FMI (Fonds Monétaire International)",
+          "L'UNICEF",
+          "L'OMVS",
+          "L'UNESCO"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le FMI intervient pour stabiliser les finances publiques et les balances des paiements en crise."
+      },
+      {
+        "question": "Quelle institution internationale créée en 1995 fixe les règles du commerce mondial ?",
+        "options": [
+          "L'OMC (Organisation Mondiale du Commerce)",
+          "La FAO",
+          "L'UEMOA",
+          "La BCEAO"
+        ],
+        "correctIndex": 0,
+        "explanation": "L'OMC encadre les échanges commerciaux mondiaux et règle les litiges commerciaux entre pays."
+      },
+      {
+        "question": "Quelle organisation a précédé l'Union Africaine (UA) créée en 2002 ?",
         "options": [
           "La CEDEAO",
+          "L'OUA (Organisation de l'Unité Africaine)",
           "L'UEMOA",
-          "L'UA",
           "L'OMVS"
         ],
         "correctIndex": 1,
-        "explanation": "L'UEMOA regroupe les Etats qui partagent le franc CFA et harmonisent leurs politiques economiques."
+        "explanation": "L'OUA, fondée en 1963 à Addis-Abeba, est devenue l'Union Africaine (UA) en 2002."
       },
       {
-        "question": "Quel est le domaine d'intervention principal de l'UNESCO ?",
+        "question": "Que signifie le sigle ZLECAf lancé sous l'égide de l'Union Africaine ?",
         "options": [
-          "La sante publique",
-          "L'education, la science et la culture",
-          "La cooperation militaire",
-          "La reglementation financiere"
+          "Zone de Libre-Échange Continentale Africaine",
+          "Zone Linguistique des Écoles Africaines",
+          "Zone Locale d'Élevage et de Culture en Afrique",
+          "Zone Logistique des Exportations de Café"
+        ],
+        "correctIndex": 0,
+        "explanation": "La ZLECAf vise à créer un grand marché commun à l'échelle du continent africain en réduisant les barrières douanières."
+      },
+      {
+        "question": "Où se trouve le siège de la BCEAO, la banque centrale de l'UEMOA ?",
+        "options": [
+          "À Lagos",
+          "À Dakar",
+          "À Addis-Abeba",
+          "À Genève"
         ],
         "correctIndex": 1,
-        "explanation": "L'UNESCO oeuvre pour la cooperation internationale dans l'education, la science, la culture et la communication."
+        "explanation": "Le siège de la Banque Centrale des États de l'Afrique de l'Ouest (BCEAO) est situé à Dakar."
       },
       {
-        "question": "Lequel de ces pays n'est PAS membre de l'OMVS ?",
+        "question": "Quel rôle joue le barrage de Diama construit par l'OMVS ?",
         "options": [
-          "Le Senegal",
-          "Le Mali",
-          "La Cote d'Ivoire",
-          "La Guinee"
-        ],
-        "correctIndex": 2,
-        "explanation": "La Cote d'Ivoire ne fait pas partie du bassin du fleuve Senegal et n'est donc pas membre de l'OMVS."
-      },
-      {
-        "question": "Quel est le principal objectif de la CEDEAO ?",
-        "options": [
-          "Gerer une monnaie unique pour tout le continent",
-          "Promouvoir l'integration economique et la cooperation en Afrique de l'Ouest",
-          "Arbitrer les conflits en Europe",
-          "Gerer les ressources petrolieres mondiales"
+          "Relier Dakar à Gorée par train",
+          "Empêcher la remontée de l'eau salée dans le fleuve Sénégal et permettre l'irrigation",
+          "Produire du pétrole offshore",
+          "Contrôler les passeports à la frontière"
         ],
         "correctIndex": 1,
-        "explanation": "La CEDEAO vise a promouvoir l'integration economique et politique des pays de l'Afrique de l'Ouest."
+        "explanation": "Le barrage antisel de Diama bloque les eaux marines et constitue une réserve d'eau douce pour l'agriculture et l'alimentation en eau."
       },
       {
-        "question": "Quelle critique principale formule-t-on a l'egard des institutions de Bretton Woods (FMI et Banque mondiale) ?",
+        "question": "Quel grand reproche les pays africains adressent-ils au Conseil de sécurité de l'ONU ?",
         "options": [
-          "Elles n'interviennent jamais en Afrique",
-          "Leur gouvernance favorise disproportionnellement les pays industrialises",
-          "Elles refusent d'utiliser l'anglais",
-          "Elles n'ont aucun budget"
+          "Il siège à Dakar",
+          "L'Afrique ne dispose d'aucun siège permanent avec droit de veto",
+          "Il interdit la création d'écoles",
+          "Il ne s'intéresse jamais à la paix"
         ],
         "correctIndex": 1,
-        "explanation": "Le FMI et la Banque mondiale sont souvent critiques pour le poids excessif des pays riches dans leurs prises de decision."
+        "explanation": "Les cinq sièges permanents datent de 1945 et excluent encore le continent africain."
+      },
+      {
+        "question": "Que regroupe le partenariat UE-ACP (aujourd'hui UE-OEACP) ?",
+        "options": [
+          "L'Union européenne et les pays d'Afrique, des Caraïbes et du Pacifique",
+          "Les États-Unis et l'Asie centrale",
+          "Uniquement les pays riverains du fleuve Sénégal",
+          "Les banques privées d'Afrique du Nord"
+        ],
+        "correctIndex": 0,
+        "explanation": "Ce partenariat historique lie l'Union européenne aux pays d'Afrique, des Caraïbes et du Pacifique autour de l'aide et du commerce."
+      },
+      {
+        "question": "Quel obstacle freine encore l'intégration économique au sein de la CEDEAO ?",
+        "options": [
+          "Un commerce intra-régional encore faible, des infrastructures insuffisantes et des crises politiques",
+          "L'absence totale de population jeune",
+          "L'interdiction d'utiliser le téléphone mobile",
+          "L'absence de ports maritimes en Afrique de l'Ouest"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le faible volume des échanges entre voisins, les tracasseries frontalières et les tensions politiques ralentissent l'intégration."
       }
     ],
     "fiche_memo": [
-      "La cooperation multilaterale reunit plusieurs Etats autour d'objectifs communs regis par le droit international.",
-      "L'ONU (1945) est l'organisation mondiale cle pour la paix, la securite et les droits humains.",
-      "L'UNESCO, l'OMS, la FAO et l'UNICEF sont des agences specialisees de l'ONU aux missions ciblees.",
-      "L'Union Africaine (UA) remplace l'OUA depuis 2002 pour accelerer l'unite et le developpement du continent.",
-      "La CEDEAO (1975) et l'UEMOA structurent l'integration economique et monetaire en Afrique de l'Ouest.",
-      "L'OMVS demontre l'efficacite d'une gestion solidaire et partagee des ressources fluviales entre pays voisins.",
-      "Le multilateralisme garantit l'egalite juridique des Etats mais souffre parfois de lourdeurs et de desequilibres de pouvoir."
+      "Coopération multilatérale : association de plusieurs États (3 ou plus) au sein d'organisations internationales régies par des règles communes.",
+      "ONU (1945, 193 membres) : paix, droits humains et développement via ses agences (UNESCO, OMS, UNICEF, FAO, PNUD), très actives au Sénégal.",
+      "Institutions économiques mondiales : FMI (stabilité financière), Banque mondiale (projets de développement), OMC (règles du commerce mondial).",
+      "Partenariat UE-ACP (accords de Cotonou puis Samoa) : dialogue politique, aide au développement et enjeux commerciaux (APE).",
+      "Union Africaine (UA, 2002, 55 États) : unité continentale, paix et marché commun africain (ZLECAf).",
+      "CEDEAO (1975) : marché ouest-africain élargi et libre circulation des personnes ; UEMOA (1994, 8 États) : monnaie commune franc CFA (BCEAO à Dakar).",
+      "OMVS (1972 : Sénégal, Mali, Mauritanie, Guinée) : modèle mondial de gestion partagée d'un fleuve (barrages de Diama et Manantali).",
+      "Limites du multilatéralisme : gouvernance inégalitaire (aucun siège permanent africain au Conseil de sécurité de l'ONU), lourdeurs bureaucratiques et crises régionales."
     ],
     "lexique": [
       {
-        "terme": "Multilateralisme",
-        "definition": "Mode de cooperation internationale impliquant au moins trois Etats coordonnant leurs actions selon des regles communes."
+        "terme": "Multilatéralisme",
+        "definition": "Mode de coopération réunissant plusieurs États au sein d'institutions permanentes fondées sur le droit international et des règles communes."
       },
       {
-        "terme": "Integration regionale",
-        "definition": "Processus par lequel des Etats d'une meme zone geographique unissent leurs economies et politiques pour renforcer leur puissance."
+        "terme": "Droit de veto",
+        "definition": "Pouvoir détenu par les cinq membres permanents du Conseil de sécurité de l'ONU permettant de bloquer l'adoption d'une résolution."
       },
       {
-        "terme": "Agence specialisee",
-        "definition": "Organisation autonome liee a l'ONU chargee d'un domaine technique particulier (sante, education, agriculture)."
+        "terme": "Intégration régionale",
+        "definition": "Processus par lequel des États voisins rapprochent leurs économies, leurs marchés et leurs politiques publiques pour se développer ensemble."
       },
       {
-        "terme": "Souverainete",
-        "definition": "Principe selon lequel un Etat exerce son pouvoir supreme sur son territoire sans ingerence exterieure."
+        "terme": "UEMOA",
+        "definition": "Union Économique et Monétaire Ouest-Africaine regroupant 8 pays partageant le franc CFA et une union douanière."
       },
       {
-        "terme": "Tarif exterieur commun",
-        "definition": "Taxe douaniere unique appliquee par les pays d'une union douaniere aux marchandises provenant de pays tiers."
+        "terme": "CEDEAO",
+        "definition": "Communauté Économique des États de l'Afrique de l'Ouest visant l'intégration économique, la libre circulation et la stabilité régionale."
       },
       {
-        "terme": "Bassin versant",
-        "definition": "Zone de terre de laquelle toutes les eaux de surface s'ecoulent vers un meme fleuve, comme pour l'OMVS."
+        "terme": "OMVS",
+        "definition": "Organisation pour la Mise en Valeur du fleuve Sénégal unissant le Sénégal, le Mali, la Mauritanie et la Guinée autour d'ouvrages communs."
+      },
+      {
+        "terme": "ZLECAf",
+        "definition": "Zone de Libre-Échange Continentale Africaine lancée par l'Union Africaine pour stimuler les échanges commerciaux entre pays africains."
+      },
+      {
+        "terme": "Tarif Extérieur Commun (TEC)",
+        "definition": "Droit de douane identique appliqué par tous les pays membres d'une union douanière (comme l'UEMOA) aux produits importés de l'extérieur."
+      },
+      {
+        "terme": "APE",
+        "definition": "Accords de Partenariat Économique négociés entre l'Union européenne et les régions ACP pour organiser l'ouverture commerciale réciproque."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "ONU",
+        "front": "Citez 4 agences de l'ONU et leur rôle au Sénégal.",
+        "back": "UNESCO (patrimoine : Gorée, Saint-Louis), OMS (santé et vaccination), UNICEF (enfants et scolarisation des filles), FAO (sécurité alimentaire et agriculture)."
+      },
+      {
+        "tag": "Économie mondiale",
+        "front": "Quelle est la différence de mission entre le FMI, la Banque mondiale et l'OMC ?",
+        "back": "FMI : stabilité financière et prêts d'urgence ; Banque mondiale : financement de projets de développement ; OMC : règles et arbitrage du commerce mondial."
+      },
+      {
+        "tag": "Afrique de l'Ouest",
+        "front": "Comment distinguer facilement la CEDEAO de l'UEMOA ?",
+        "back": "La CEDEAO est un espace économique et politique plus vaste (pays francophones, anglophones, lusophones), alors que l'UEMOA regroupe 8 pays partageant la monnaie franc CFA."
+      },
+      {
+        "tag": "OMVS",
+        "front": "Quels sont les deux barrages clés de l'OMVS et leurs fonctions ?",
+        "back": "Diama (barrage antisel pour l'irrigation et l'eau douce) et Manantali (hydroélectricité et régularisation du fleuve)."
+      },
+      {
+        "tag": "Afrique",
+        "front": "Qu'est-ce que l'Union Africaine (UA) et son grand projet commercial ?",
+        "back": "Organisation continentale créée en 2002 (55 États) remplaçant l'OUA ; son projet commercial phare est la ZLECAf (marché commun africain)."
+      },
+      {
+        "tag": "Limites",
+        "front": "Quelle injustice majeure l'Afrique dénonce-t-elle au Conseil de sécurité de l'ONU ?",
+        "back": "L'absence totale de siège permanent africain avec droit de veto, alors que le continent compte 54 États membres."
       }
     ],
     "metadata_future": {
       "wolof_pret": false
-    },
-    "partie": "Programme officiel",
-    "resume_court": "Etude approfondie de la cooperation multilaterale, des organisations mondiales (ONU et agences) et des dynamiques d'integration regionale en Afrique (UA, CEDEAO, UEMOA, OMVS), avec evaluation de leurs atouts et defis."
+    }
   },
   {
     "id": "3eme-geo-09-communication-mondiale",
     "niveau": "3eme",
-    "serie": "Tronc Commun",
+    "serie": "Collège — BFEM",
     "matiere": "geographie",
     "numero_chapitre": 9,
     "titre_chapitre": "Les formes et problèmes de communication",
     "duree_heures": 4,
+    "partie": "Partie 4 : La mondialisation et le village planétaire",
+    "resume_court": "Découverte des deux grands volets de la communication moderne — les transports matériels (Port de Dakar, AIBD, TER, autoroutes) et les télécommunications immatérielles (câbles sous-marins, mobile, Internet) — ainsi que des défis majeurs : fracture numérique, coûts d'accès, désenclavement et sécurité.",
     "objectifs_pedagogiques": [
-      "Distinguer les deux grands volets de la communication : transports et telecommunications",
-      "Expliquer le role des cables sous-marins, satellites, Internet et telephonie mobile dans la mondialisation",
-      "Identifier les problemes contemporains : fracture numerique, cout d'acces et dependance technologique"
+      "Distinguer les deux grands volets de la communication : les transports (flux matériels) et les télécommunications (flux immatériels).",
+      "Présenter les infrastructures modernes de transport au Sénégal (Port de Dakar, AIBD, TER, autoroutes) et leur rôle dans l'ouverture au monde.",
+      "Expliquer la révolution numérique et le rôle des câbles sous-marins, des satellites, de la téléphonie mobile et d'Internet.",
+      "Analyser les problèmes contemporains de communication : fracture numérique, coûts d'accès, dépendance technologique et défis culturels et sécuritaires."
     ],
     "prerequis": [
-      "Notion d'infrastructure de base",
-      "Reperage spatial de l'Afrique et du Senegal",
-      "Defis du developpement socio-economique"
+      "Localisation des grandes régions et villes du Sénégal (Dakar, Thiès, Touba, Kaolack, Ziguinchor, Matam, Kédougou).",
+      "Notions de base sur les échanges économiques et les infrastructures.",
+      "Connaissance des inégalités de développement entre pays du Nord et pays du Sud."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Quels sont les deux grands volets de la communication géographique contemporaine ?",
+        "options": [
+          "L'agriculture et la pêche",
+          "Les transports (flux matériels) et les télécommunications (flux immatériels)",
+          "La météo et le relief",
+          "L'industrie lourde et le tourisme"
+        ],
+        "correctIndex": 1,
+        "explanation": "La communication associe les transports qui déplacent des personnes et des marchandises, et les télécommunications qui font circuler l'information."
+      },
+      {
+        "question": "Par quel support physique transite la quasi-totalité du trafic Internet intercontinental arrivant à Dakar ?",
+        "options": [
+          "Les câbles sous-marins à fibre optique",
+          "Les lignes de chemin de fer",
+          "Les bateaux porte-conteneurs",
+          "Les poteaux télégraphiques anciens"
+        ],
+        "correctIndex": 0,
+        "explanation": "Plus de 95 % des données Internet intercontinentales circulent par des câbles sous-marins en fibre optique atterrissant notamment sur la côte dakaroise."
+      },
+      {
+        "question": "Que désigne l'expression « fracture numérique » ?",
+        "options": [
+          "Une panne temporaire de batterie de téléphone",
+          "Les inégalités d'accès et de maîtrise des technologies numériques entre territoires et populations",
+          "La casse matérielle d'un ordinateur",
+          "L'invention des réseaux sociaux"
+        ],
+        "correctIndex": 1,
+        "explanation": "La fracture numérique désigne le fossé entre ceux qui disposent d'un accès fiable, abordable et maîtrisé au numérique et ceux qui en sont exclus."
+      }
     ],
     "sections": [
       {
-        "titre": "1. Les formes materielles et immaterielles de communication",
+        "titre": "1. Les transports modernes : colonne vertébrale des flux matériels",
         "explication_complete": [
-          "La communication dans l'espace geographique contemporain se scinde en deux volets indissociables : les flux materiels representes par les transports et les flux immateriiels constitues par les telecommunications et les technologies de l'information et de la communication (TIC). Les transports assurent la mobilite physique des personnes et des marchandises par voie routiere, ferroviaire, aerienne et maritime. Au Senegal, le reseau s'articule principalement autour du pole dakarois avec les axes majeurs comme l'autoroute a peage et la ligne ferroviaire en reconstruction.",
-          "A cote de cette materialite, les telecommunications gerent la circulation de l'information a grande vitesse. L'avenement du numerique a transforme les echanges en abolissant les distances. Les infrastructures immaterielles reposent sur des supports physiques complexes tels que les cables sous-marins a fibre optique atterissant a Dakar, les stations terriennes et les relais hertziens. Ces technologies permettent une connectivite globale indispensable a l'economie moderne, inserant le Senegal dans les reseaux mondiaux d'information."
+          "En géographie, la communication ne se limite pas aux médias : elle englobe d'abord les transports, qui assurent la circulation matérielle des marchandises et des personnes à travers l'espace. Depuis la seconde moitié du XXe siècle, la révolution des transports a abaissé les coûts et raccourci les temps de trajet à l'échelle mondiale grâce aux porte-conteneurs géants (conteneurisation), aux avions long-courriers, aux trains à grande vitesse et aux réseaux autoroutiers.",
+          "Par sa position géographique privilégiée à la pointe occidentale de l'Afrique, le Sénégal joue le rôle de porte d'entrée maritime et aérienne de l'Afrique de l'Ouest. Le transport maritime assure l'essentiel du commerce extérieur sénégalais grâce au Port autonome de Dakar (PAD), qui dessert non seulement le Sénégal mais aussi des pays enclavés voisins comme le Mali. Pour répondre à la croissance du trafic et désengorger la presqu'île du Cap-Vert, le pays développe également le projet de port en eau profonde de Ndayane.",
+          "Dans le domaine aérien, l'Aéroport International Blaise Diagne (AIBD) de Diass, inauguré en 2017, relie directement Dakar aux grandes métropoles africaines, européennes, américaines et du Moyen-Orient, renforçant le tourisme, les voyages d'affaires et les liens avec la diaspora sénégalaise. Le transport maritime intérieur assure quant à lui une liaison vitale entre Dakar et Ziguinchor grâce aux ferries (comme l'Aline Sitoé Diatta).",
+          "Sur le plan terrestre, le Sénégal a entrepris de moderniser ses réseaux routiers et ferroviaires pour désenclaver les régions et fluidifier la mobilité urbaine. Le Train Express Régional (TER) relie rapidement Dakar à Diamniadio et vers l'AIBD, complété à Dakar par le Bus Rapid Transit (BRT). Les autoroutes à péage (Dakar-Diamniadio-AIBD-Mbour et Ila Touba) ainsi que des ponts structurants (pont de la Sénégambie, pont de Foundiougne) raccourcissent les distances, même si l'état des pistes rurales et la vétusté de l'ancienne ligne ferroviaire Dakar-Bamako restent des défis majeurs."
         ],
         "encadres": [
           {
             "type": "REGLE",
-            "titre": "Complementarite des flux",
-            "contenu": "Il n'y a pas de developpement economique moderne sans la synergie entre les transports (mobilite des biens) et les telecommunications (mobilite des idees)."
+            "titre": "Complémentarité des modes de transport",
+            "contenu": "Le transport maritime domine les marchandises lourdes et volumineuses à longue distance (conteneurs), l'aérien privilégie les passagers et produits périssables à haute valeur, tandis que la route et le rail assurent la desserte intérieure et urbaine."
           },
           {
             "type": "EXEMPLE_RESOLU",
-            "titre": "Cas du port autonome de Dakar",
-            "contenu": "Le port de Dakar combine transports maritimes internationaux et systemes de gestion numerique par douane electronique (Gainde) pour fluidifier le passage des marchandises."
-          }
-        ],
-        "formules": [
-          "Flux mondiaux = Transports (Biens/Personnes) + Telecommunications (Information)"
-        ]
-      },
-      {
-        "titre": "2. Le dynamisme numerique en Afrique et ses limites",
-        "explication_complete": [
-          "L'Afrique, et particulierement le Senegal, connait une revolution numerique spectaculaire portee par la telephonie mobile. Le taux de penetration du mobile depasse les 100 pourcent dans plusieurs pays de la sous-region grace au pre-paye et a la multiplication des operateurs. Cette connectivite mobile a favorise l'emergence de services financiers innovants tels que l'argent mobile (Orange Money, Wave), revolutionnant l'inclusion financiere des populations non bancarisees des zones rurales et urbaines.",
-          "Cependant, ce dynamisme masque des limites structurelles profondes. La fracture numerique persiste tant au niveau international qu'interne. A l'echelle nationale, l'inegalite d'acces entre Dakar et les regions peripheriques (Kédougou, Matam) est criarde. Les couts d'acces a Internet haut debit restent eleves par rapport au pouvoir d'achat median, et la dependance technologique envers les equipements et les technologies importes freine l'autonomie souveraine du continent dans le domaine numerique."
-        ],
-        "encadres": [
-          {
-            "type": "ATTENTION",
-            "titre": "La fracture numerique",
-            "contenu": "La simple possession d'un telephone mobile de base ne garantit pas l'acces au haut debit ni la maitrise des usages numeriques avances."
-          },
-          {
-            "type": "METHODE",
-            "titre": "Analyser une carte des telecommunications",
-            "contenu": "Pour etudier la repartition des infrastructures, il faut toujours mettre en correlation la densite des BTS (antennes-relais) avec la repartition demographique et economique."
+            "titre": "La multimodalité autour du pôle Dakar – Diamniadio – AIBD",
+            "contenu": "Un voyageur arrivant à l'AIBD par avion peut rejoindre Diamniadio et le centre de Dakar par l'autoroute ou le TER, illustrant l'interconnexion entre transport aérien, routier et ferroviaire."
           }
         ],
         "formules": []
       },
       {
-        "titre": "3. Problemes culturels, politiques et de securite",
+        "titre": "2. Les télécommunications et la révolution numérique",
         "explication_complete": [
-          "L'expansion fulgurante des reseaux de communication et d'Internet souleve des defis majeurs d'ordre culturel, politique et securitaire. Sur le plan culturel, la surabondance de contenus etrangers menace les repères identitaires locaux et favorise une forme d'acculturation de la jeunesse africaine, exposee aux modeles occidentaux ou asiatiques vehicules par les reseaux sociaux.",
-          "Sur le plan politique et securitaire, la libre circulation de l'information s'accompagne de la proliferation des fausses nouvelles (fake news), de la cybercriminalite et des risques d'atteinte a la souverainete des Etats. Les gouvernements font face a un dilemme permanent entre la preservation des libertes publiques d'expression et la necessite de reglementer l'espace numerique pour lutter contre la destabilisation politique, le terrorisme et la criminalite transnationale organisee."
+          "Le second grand volet de la communication repose sur les flux immatériels d'informations, d'images, de sons et de capitaux transportés par les télécommunications et les Technologies de l'Information et de la Communication (TIC). Grâce aux satellites, aux antennes-relais et surtout aux câbles sous-marins à fibre optique (comme SAT-3, ACE ou 2Africa) qui atterrissent à Dakar, l'information circule désormais instantanément d'un continent à l'autre.",
+          "En Afrique, et tout particulièrement au Sénégal, la révolution numérique a pris un visage spectaculaire grâce à la téléphonie mobile. En contournant le faible développement historique des lignes téléphoniques fixes, le téléphone portable a équipé la majorité des ménages urbains et ruraux, avec un taux de pénétration dépassant 100 % (plusieurs cartes SIM par habitant). L'extension des réseaux 3G, 4G et l'arrivée progressive de la 5G ont démocratisé l'accès à Internet sur smartphone.",
+          "Cette connectivité mobile a transformé en profondeur l'économie et la vie quotidienne sénégalaises. L'essor spectaculaire du paiement mobile (mobile money : Wave, Orange Money) a permis à des millions de personnes non bancarisées d'envoyer de l'argent en FCFA vers les villages, de régler leurs factures d'eau ou d'électricité, de payer leurs achats au marché ou de recevoir des transferts de la diaspora en quelques secondes.",
+          "Les TIC stimulent également l'innovation dans de nombreux secteurs : plateformes d'éducation numérique et de révision hors ligne pour les élèves, télémédecine pour relier des postes de santé isolés à des spécialistes dakarois, commerce en ligne via WhatsApp et les réseaux sociaux, ainsi que services agricoles envoyant par SMS les prévisions météorologiques ou les prix des marchés aux paysans."
+        ],
+        "encadres": [
+          {
+            "type": "EXEMPLE_RESOLU",
+            "titre": "Dakar, carrefour numérique ouest-africain",
+            "contenu": "Grâce à sa façade atlantique, Dakar constitue un point d'atterrissement stratégique de plusieurs câbles sous-marins internationaux à fibre optique qui alimentent en haut débit le Sénégal ainsi que des pays voisins enclavés comme le Mali."
+          },
+          {
+            "type": "METHODE",
+            "titre": "Relier transports et télécommunications dans une copie",
+            "contenu": "Montrez que les deux volets sont indissociables : par exemple, le Port autonome de Dakar combine transport maritime de conteneurs et gestion numérique dématérialisée des douanes (système Gaindé) pour accélérer le dédouanement."
+          }
+        ],
+        "formules": []
+      },
+      {
+        "titre": "3. La fracture numérique et les inégalités territoriales",
+        "explication_complete": [
+          "Malgré l'essor remarquable de la téléphonie mobile et des grandes infrastructures, la communication moderne reste marquée par de profondes inégalités à toutes les échelles. À l'échelle mondiale, la fracture numérique oppose les pays du Nord — où l'accès au très haut débit fixe et mobile est quasi universel — à une grande partie de l'Afrique subsaharienne, où les débits moyens restent plus faibles et les coûts relativement plus élevés.",
+          "À l'intérieur même du Sénégal, le déséquilibre territorial est frappant entre la région de Dakar (et l'axe Dakar-Thiès-Mbour), qui concentre les autoroutes, le TER, la fibre optique et la 4G/5G, et les régions périphériques ou rurales comme Matam, Kédougou, Tambacounda, Kolda ou certaines zones insulaires du Saloum. Dans de nombreux villages reculés, la couverture réseau demeure instable (« zones blanches »), les pistes deviennent impraticables durant l'hivernage et l'accès insuffisant à l'électricité empêche d'utiliser durablement ordinateurs et équipements numériques.",
+          "La fracture numérique n'est pas seulement technique ; elle est aussi financière et sociale. L'achat d'un smartphone fiable ou d'un ordinateur et le coût mensuel des forfaits data en FCFA pèsent lourdement sur le budget des familles modestes. De plus, la fracture générationnelle et éducative exclut une partie des populations non alphabétisées ou ne maîtrisant pas les langues dominantes d'Internet (français, anglais), ce qui limite l'usage productif du numérique au-delà de la simple messagerie vocale.",
+          "Dans les grandes agglomérations comme Dakar, les transports connaissent quant à eux des problèmes spécifiques de saturation : congestion routière quotidienne, perte d'heures de travail dans les embouteillages, pollution atmosphérique et coût élevé des déplacements pour les habitants des banlieues éloignées (Guédiawaye, Pikine, Keur Massar, Rufisque)."
+        ],
+        "encadres": [
+          {
+            "type": "ATTENTION",
+            "titre": "Posséder un téléphone ne supprime pas la fracture numérique",
+            "contenu": "Au BFEM, précisez que la fracture numérique comporte trois dimensions : l'accès aux infrastructures (réseau, électricité), le coût financier (matériel, data en FCFA) et la maîtrise des usages (alphabétisation numérique, formation)."
+          },
+          {
+            "type": "REGLE",
+            "titre": "Enclavement et sous-développement",
+            "contenu": "Un territoire privé de routes praticables et de réseau de télécommunication fiable (enclavement) peine à écouler sa production agricole, à attirer des investisseurs et à accéder aux services d'éducation et de santé."
+          }
+        ],
+        "formules": []
+      },
+      {
+        "titre": "4. Les problèmes économiques, culturels et sécuritaires de la communication",
+        "explication_complete": [
+          "L'essor rapide des réseaux mondiaux de communication soulève enfin d'importants défis économiques, culturels et sécuritaires. Sur le plan économique et technologique, les pays africains restent fortement dépendants des grandes puissances et des géants étrangers du numérique (GAFAM américains, géants chinois comme Huawei ou TikTok). Les équipements (câbles, satellites, serveurs, smartphones) sont majoritairement importés et une grande partie des données des utilisateurs africains sont hébergées hors du continent, posant la question de la souveraineté numérique.",
+          "Sur le plan culturel et social, la circulation massive de contenus audiovisuels et de modèles venus d'Occident ou d'Asie via les télévisions satellitaires et les réseaux sociaux expose particulièrement la jeunesse à des risques d'acculturation, c'est-à-dire d'affaiblissement progressif des repères identitaires, des langues nationales et des valeurs locales. L'usage excessif des écrans peut aussi nuire à la concentration scolaire et au dialogue familial.",
+          "Sur le plan informationnel et sécuritaire, la liberté instantanée des réseaux sociaux s'accompagne de la prolifération de fausses informations (fake news ou infox), de rumeurs capables d'alimenter des tensions sociales, du cyberharcèlement et de la cybercriminalité (escroqueries par téléphone ou via mobile money, piratage de comptes, vol de données personnelles).",
+          "Face à ces dérives, les États comme le Sénégal doivent trouver un équilibre délicat entre la protection de la liberté d'expression et la régulation nécessaire de l'espace numérique. Les solutions passent par la construction de datacenters nationaux (comme celui de Diamniadio) pour héberger les données locales, la sensibilisation à la cybersécurité, le renforcement de l'éducation aux médias dès le collège et la promotion de contenus culturels et éducatifs africains sur Internet."
         ],
         "encadres": [
           {
             "type": "REGLE",
-            "titre": "Souverainete numerique",
-            "contenu": "La protection des donnees personnelles et la securisation des infrastructures critiques sont des imperatifs de securite nationale."
+            "titre": "Souveraineté numérique et éducation aux médias",
+            "contenu": "La souveraineté numérique consiste pour un État à maîtriser ses infrastructures critiques et la protection des données de ses citoyens. L'éducation aux médias apprend aux jeunes à vérifier les sources avant de partager une information."
+          },
+          {
+            "type": "METHODE",
+            "titre": "Structurer les problèmes de communication en 3 axes",
+            "contenu": "Pour une réponse claire au BFEM, classez toujours les problèmes en trois catégories : 1) Problèmes d'infrastructures et de coûts (fracture numérique, enclavement, embouteillages) ; 2) Dépendance technologique ; 3) Risques culturels et sécuritaires (fake news, cybercriminalité, acculturation)."
           }
         ],
         "formules": []
@@ -9614,394 +13083,744 @@ export const GENERATED_CHAPTERS_RAW = [
       {
         "numero": 1,
         "type": "Application",
-        "titre": "Identification des flux de communication",
-        "enonce": "Classez les elements suivants selon qu'ils relevent des transports ou des telecommunications au Senegal : L'autoroute Ila Touba, la connexion par cable sous-marin ACE, le train express regional (TER), l'application Wave, le port de Dakar.",
+        "titre": "Classer les moyens de communication : transports vs télécommunications",
+        "enonce": "Classez les éléments suivants en deux catégories (Transports matériels / Télécommunications immatérielles) :\n1. Le Train Express Régional (TER) Dakar-Diamniadio.\n2. Le câble sous-marin à fibre optique ACE atterrissant à Dakar.\n3. L'Aéroport International Blaise Diagne (AIBD).\n4. Les transferts d'argent via Wave et Orange Money.\n5. Le Port autonome de Dakar.\n6. Une antenne-relais 4G à Tambacounda.\n7. L'autoroute Ila Touba.\n8. Une plateforme de cours en ligne pour élèves de 3ème.",
         "corrige_etapes": [
-          "Rappel de la distinction fondamentale entre transport (materiel) et telecommunication (immateriel).",
-          "Transports (materiels) : L'autoroute Ila Touba, le train express regional (TER), le port de Dakar.",
-          "Telecommunications (immaterielles) : La connexion par cable sous-marin ACE, l'application Wave."
+          "Transports (flux matériels de personnes et de marchandises) : 1. Le TER Dakar-Diamniadio ; 3. L'AIBD ; 5. Le Port autonome de Dakar ; 7. L'autoroute Ila Touba.",
+          "Télécommunications (flux immatériels d'informations et de capitaux numériques) : 2. Le câble sous-marin ACE ; 4. Wave et Orange Money ; 6. L'antenne-relais 4G ; 8. La plateforme de cours en ligne."
         ],
         "necessite_schema": false
       },
       {
         "numero": 2,
-        "type": "Approfondissement",
-        "titre": "Analyse de la fracture numerique au Senegal",
-        "enonce": "A partir des realites socio-economiques du Senegal, expliquez pourquoi la fracture numerique ne se limite pas seulement a un probleme d'infrastructure technique, mais constitue egalement un defi financier et educationnel.",
-        "corrige_etapes": [
-          "Introduction definissant la fracture numerique au Senegal (fossé Dakar/provinces).",
-          "Argument 1 : L'infrastructure technique (le reseau fibre optique est concentre dans les grands centres urbains).",
-          "Argument 2 : Le defi financier (le cout des abonnements data par rapport au revenu moyen des menages ruraux).",
-          "Argument 3 : Le defi educationnel (le taux d'alphabetisation numerique et la maitrise des langues de navigation)."
-        ],
-        "necessite_schema": false
-      },
-      {
-        "numero": 3,
-        "type": "Sujet_Examen",
-        "titre": "Dissertation geographique sur la mondialisation et les TIC",
-        "enonce": "En quoi les telecommunications et les transports integrent-ils le Senegal dans la mondialisation tout en posant de nouveaux defis de securite et de souverainete ?",
-        "corrige_etapes": [
-          "Problématique : Comment l'ouverture du Senegal par les reseaux de communication stimule l'economie tout en fragilisant sa souverainete ?",
-          "Partie 1 : Le role d'integration mondiale (cables sous-marins, diaspora connectee, transferts d'argent, hub aerien et portuaire).",
-          "Partie 2 : Les defis internes et externes (dependance technologique, cybercriminalite, desinformation, menace culturelle).",
-          "Conclusion : Synthese montrant la necessite d'une politique publique de transition et de securite numerique vigoureuse."
-        ],
-        "necessite_schema": false
-      }
-    ],
-    "quiz": [
-      {
-        "question": "Quel est le principal support physique international pour le haut debit Internet au Senegal ?",
-        "options": [
-          "Les satellites meteo",
-          "Les cables sous-marins a fibre optique",
-          "Les lignes telephoniques en cuivre",
-          "Les relais hertziens analogiques"
-        ],
-        "correctIndex": 1,
-        "explanation": "Les cables sous-marins (comme ACE) acheminent l'essentiel du trafic Internet mondial et relient le Senegal au reste du monde."
-      },
-      {
-        "question": "Que designe l'expression 'fracture numerique' ?",
-        "options": [
-          "La panne des reseaux telephoniques pendant l'hivernage",
-          "La distance physique entre Dakar et les regions de l'Est",
-          "L'inégalité d'accès aux technologies de l'information et de la communication",
-          "La difference de prix entre les operateurs de telephonie"
-        ],
-        "correctIndex": 2,
-        "explanation": "La fracture numerique traduit la disparite d'acces et d'usage des TIC entre les territoires ou les couches sociales."
-      },
-      {
-        "question": "Lequel de ces elements releve des transports et non des telecommunications ?",
-        "options": [
-          "Le reseau social TikTok",
-          "L'autoroute a peage Dakar-Diamniadio",
-          "La fibre optique",
-          "La telephonie mobile 4G"
-        ],
-        "correctIndex": 1,
-        "explanation": "L'autoroute a peage est une infrastructure de transport routier assurant la mobilite physique."
-      },
-      {
-        "question": "Quel secteur a connu l'impact economique le plus rapide et populaire en Afrique rurale ces dernieres annees ?",
-        "options": [
-          "Le transport ferroviaire a grande vitesse",
-          "La telephonie mobile et les services financiers mobiles",
-          "L'industrie spatiale",
-          "La construction navale"
-        ],
-        "correctIndex": 1,
-        "explanation": "La telephonie mobile et les services associes (Mobile Money) ont transforme l'inclusion financiere en milieu rural."
-      },
-      {
-        "question": "Quel est un des risques majeurs lies a la mondialisation des flux immateriels d'information ?",
-        "options": [
-          "L'augmentation du prix du carburant",
-          "La saturation des routes nationales",
-          "La propagation rapide de fausses nouvelles (fake news) et la cybercriminalite",
-          "La baisse de la production agricole"
-        ],
-        "correctIndex": 2,
-        "explanation": "La circulation instantanee de l'information favorise la desinformation et les cybermenaces a l'echelle planetaire."
-      }
-    ],
-    "fiche_memo": [
-      "Communication = Transports (flux materiels) + Telecommunications (flux immateriels).",
-      "Les cables sous-marins et les satellites sont les piliers mondiaux de la connexion Internet.",
-      "Le Senegal beneficie d'une forte penetration du mobile, moteur de l'inclusion financiere (Mobile Money).",
-      "La fracture numerique se manifeste par des inegalites geographiques (urbain/rural) et financieres.",
-      "Les defis contemporains incluent la cybersecurite, la protection des donnees et la preservation culturelle.",
-      "La souverainete numerique est un enjeu strategique majeur pour les Etats africains."
-    ],
-    "lexique": [
-      {
-        "terme": "Cable sous-marin",
-        "definition": "Cable pose au fond des oceans servant a la transmission telephonique et numerique a haut debit entre continents."
-      },
-      {
-        "terme": "Fracture numerique",
-        "definition": "Fosse creuse entre les individus, les menages ou les regions selon leur acces aux technologies numeriques."
-      },
-      {
-        "terme": "Mondialisation",
-        "definition": "Processus d'intensification des echanges et des flux de toute nature a l'echelle planetaire."
-      },
-      {
-        "terme": "TIC",
-        "definition": "Technologies de l'information et de la communication regroupant informatique, internet et telecommunications."
-      },
-      {
-        "terme": "Souverainete numerique",
-        "definition": "Capacite d'un Etat a maitriser et securiser ses infrastructures, ses donnees et ses technologies numeriques."
-      },
-      {
-        "terme": "Mobile Money",
-        "definition": "Service financier accessible via un telephone mobile permettant de transferer de l'argent et de payer des biens."
-      }
-    ],
-    "metadata_future": {
-      "wolof_pret": false
-    },
-    "partie": "Programme officiel",
-    "resume_court": "Etude approfondie des formes materielles (transports) et immaterielles (TIC) de communication, du dynamisme numerique en Afrique ainsi que des defis lies a la fracture numerique et a la securite."
-  },
-  {
-    "id": "3eme-geo-10-terre-village-planetaire",
-    "niveau": "3eme",
-    "serie": "Tronc Commun",
-    "matiere": "geographie",
-    "numero_chapitre": 10,
-    "titre_chapitre": "La planète Terre, un village ?",
-    "duree_heures": 4,
-    "objectifs_pedagogiques": [
-      "Comprendre l'origine et le sens de l'expression village planetaire de Marshall McLuhan",
-      "Montrer les preuves d'une interdependance croissante dans les domaines economique, culturel, climatique et sanitaire",
-      "Nuancer cette image en rappelant les fractures persistantes telles que les inegalites, les frontieres, les conflits et les replis identitaires"
-    ],
-    "prerequis": [
-      "La mondialisation et ses acteurs en geographie",
-      "Les inegalites de developpement entre pays du Nord et pays du Sud",
-      "Les reseaux de communication et les transports a l'echelle mondiale"
-    ],
-    "sections": [
-      {
-        "titre": "1. Pourquoi parle-t-on de village planetaire ?",
-        "explication_complete": [
-          "L'expression de village planetaire a ete popularisee au debut des annees 1960 par le philosophe et theoreticien canadien de la communication Marshall McLuhan. A travers cette formule evocative, l'auteur cherchait a rendre compte de la maniere dont les progres foudroyants des technologies de l'information et de la communication (TIC) reduisaient les distances espace-temps. Sur un plan strictement geographique, la Terre ne rapetisse pas physiquement, mais l'abolition progressive des distances par la vitesse des echanges donne l'impression que l'humanite vit desormais dans un espace unique, interconnecte et de taille restreinte, a l'image d'un village traditionnel.",
-          "Cette compression spatio-temporelle repose d'abord sur la revolution des transports et des communications. Les avancees de l'aviation civile, le developpement des reseaux de fibres optiques sous-marines, la generalisation de la telephonie mobile et l'expansion d'Internet permettent desormais de relier n'importe quel point de la planete a un autre en quelques secondes ou en quelques heures. Un appel telephonique ou un transfert de donnees entre Dakar, Paris et Tokyo est instantane, tout comme le deplacement d'un voyageur traversant plusieurs continents en moins d'une journee.",
-          "Sur le plan economique, cette interconnexion se traduit par l'emergence d'un marche mondial unifie ou les capitaux, les marchandises et les services circulent de maniere fluide. Les entreprises multinationales (EMN) organisent leur production a l'echelle de la planete grace a la fragmentation de la chaine de valeur. Un smartphone concu aux Etats-Unis, assemble en Chine avec des composants fabriques au Japon et a Taiwan, et commercialise au Senegal illustre parfaitement cette interdependance economique.",
-          "Enfin, le village planetaire se manifeste a travers le partage d'une culture de masse globalisee et la prise de conscience des defis planetaires communs. Les flux d'informations et les reseaux sociaux favorisent la diffusion instantanee d'idees, de modes de vie, de productions culturelles et d'evenements mediatiques suivis en direct par des milliards d'individus. De plus, des problematiques comme le rechauffement climatique, la preservation de la biodiversite ou les crises sanitaires mondiales rappellent que l'humanite partage un destin commun indissociable."
-        ],
-        "encadres": [
-          {
-            "type": "REGLE",
-            "titre": "Definition du village planetaire",
-            "contenu": "Le village planetaire designe la reduction de la planete a l'echelle d'un village grace a l'abolition des distances par les technologies de l'information, des transports et l'intensification des echanges economiques et culturels.",
-            "conclusion": "Cette expression met en relief l'interdependance generalisee des societes humaines."
-          },
-          {
-            "type": "EXEMPLE_RESOLU",
-            "titre": "Illustration par les telecommunications au Senegal",
-            "contenu": "La generalisation de l'Internet a haut debit et la couverture 4G/5G au Senegal permettent aux jeunes entrepreneurs dakarois de gerer des entreprises de services numeriques (start-ups) destinees a des clients en Europe ou en Amerique du Nord sans quitter le territoire national.",
-            "conclusion": "La proximite virtuelle abolit la distance geographique."
-          }
-        ],
-        "formules": [
-          "Compression spatio-temporelle = Reduction perue des distances / Vitesse accrue des transports et communications"
-        ]
-      },
-      {
-        "titre": "2. Les limites du village : un monde encore divise",
-        "explication_complete": [
-          "S'il est seduisant de comparer la Terre a un village, cette image presente d'importantes limites theoriques et empiriques et risque de masquer la realite d'un monde profondement fragmente et inegalitaire. Dans un veritable village, les habitants partagent generalement un espace de proximite, des regles communes et une solidarite organique. Sur la planete Terre, la realite est tout autre : les inegalites de developpement socio-economique creusent des abimes entre les populations.",
-          "La fracture numerique illustre de maniere eclatante ces disparites. Alors que les pays de la Triade (Amerique du Nord, Europe occidentale, Asie de l'Est) et les couches aisees des pays en developpement beneficient d'un acces illimite et ultra-rapide aux technologies numeriques, des millions d'individus, notamment dans les zones rurales d'Afrique subsaharienne ou d'Asie du Sud, n'ont pas acces a l'electricite de maniere fiable, encore moins a Internet. Pour ces populations, le village planetaire releve de l'abstraction.",
-          "Parallelement, les frontieres et les barrieres nationales ne cessent de se durcir. Loin d'un monde sans visas ni douanes, on assiste a la proliferation de murs frontaliers, de politiques migratoires restrictives et au renforcement des controles etatiques. Les inegalites de richesse font des frontieres des zones de tension majeure, ou des migrants fuient la pauvrete ou les conflits au peril de leur vie, se heurtant a des barriere juridiques et materielles impermeables.",
-          "Enfin, les conflits geopolitiques, les nationalismes exacerbess et les replis identitaires contredisent l'idee d'une harmonie universelle. Les rivalites entre puissances pour le controle des ressources energetiques et strategiques, les guerres regionales et la montee des intolerances culturelles ou religieuses prouvent que la planete reste un espace de confrontations et de fractures profondes, bien loin de la concorde villageoise."
-        ],
-        "encadres": [
-          {
-            "type": "ATTENTION",
-            "titre": "Piege a eviter en dissertation",
-            "contenu": "Ne pas affirmer que la mondialisation a supprime toutes les frontieres. Dire que les frontieres se deplacent, se virtualisent pour les capitaux mais se durcissent et se renforcent pour les hommes les plus vulnerables.",
-            "conclusion": "Nuancer systematiquement l'idee de fluidite universelle."
-          },
-          {
-            "type": "METHODE",
-            "titre": "Analyser les limites du village planetaire",
-            "contenu": "Pour traiter ce sujet au BFEM, structurez votre argumentation en opposant la fluidite des flux (capitaux, informations) aux rigidites des barriere (frontieres physiques, inegalites d'acces aux services de base).",
-            "conclusion": "L'analyse critique est la cle d'une bonne note en geographie."
-          }
-        ],
-        "formules": []
-      },
-      {
-        "titre": "3. Vers une citoyennete mondiale responsable",
-        "explication_complete": [
-          "Face aux defis globaux qui transcendent les frontieres nationales, l'emergence d'une conscience citoyenne planetaire apparait comme une necessite absolue. Les crises climatiques, les pandemies, la securite alimentaire ou la preservation des biens communs de l'humanite (les oceans, l'atmosphere, les grandes forets) ne peuvent etre resolues par des etats agissant de maniere isolee. C'est le principe du multilateralisme et de la cooperation internationale.",
-          "La citoyennete mondiale ne remplace pas la citoyennete nationale ou locale, mais elle la complete en y ajoutant une dimension de responsabilite solidaire. Elle implique que chaque citoyen, qu'il vive a Dakar, New York, Tokyo ou Buenos Aires, prenne conscience que ses modes de consommation et ses actes ont des impacts environnementaux et humains a l'autre bout du monde. Par exemple, la surconsommation dans les pays du Nord engendre des dechets electroniques qui finissent souvent dans des decharges a ciel ouvert en Afrique de l'Ouest, posant des problemes sanitaires et ecologiques graves.",
-          "Les mouvements de la societe civile internationale, les organisations non gouvernementales (ONG), les mobilisations de la jeunesse pour le climat (a l'image de initiatives menees dans les ecoles et universites au Senegal et dans le monde) illustrent la vitalite de cette conscience collective. Des accords internationaux sur le climat (COP) aux objectifs de developpement durable (ODD) des Nations Unies, la commun tente de batir des regles communes pour reguler la globalisation et preserver l'habitabilite de la Terre.",
-          "Ainsi, pour que le village planetaire devienne un espace de paix, de justice et de developpement durable, il est impératif de depasser la simple logique marchande et concurrentielle au profit d'une gouvernance mondiale renforcee et equitable, fondee sur le respect des droits humains et la solidarite intergenerationnelle."
-        ],
-        "encadres": [
-          {
-            "type": "REGLE",
-            "titre": "Definition de la citoyennete mondiale",
-            "contenu": "La citoyennete mondiale est la conscience d'appartenir a une communaute humaine partageant un destin commun sur une planete aux ressources limitees, impliquant des devoirs de solidarite et de preservation de l'environnement.",
-            "conclusion": "Elle appelle a une action locale connectee a une vision globale."
-          },
-          {
-            "type": "EXEMPLE_RESOLU",
-            "titre": "Lutte contre la peche illegale au large des cotes senegalaises",
-            "contenu": "La preservation des ressources halieutiques au Senegal necessite une cooperation internationale entre l'Etat senegalais, les pays voisins (Mauritanie, Gambie) et l'Union Europeenne pour surveiller les navires-usines etrangers.",
-            "conclusion": "C'est l'illustration concrete qu'un probleme local possede des causes et des solutions globales."
-          }
-        ],
-        "formules": []
-      }
-    ],
-    "exercices": [
-      {
-        "numero": 1,
         "type": "Application",
-        "titre": "Identification des facteurs de la compression spatio-temporal",
-        "enonce": "Citez trois innovations technologiques majeures qui ont permis de realiser la vision du village planetaire de Marshall McLuhan et expliquez brievement pour chacune son impact sur la reduction des distances.",
+        "titre": "Associer chaque infrastructure sénégalaise à son rôle économique",
+        "enonce": "Expliquez en deux phrases maximum le rôle économique et géographique de chacune de ces quatre infrastructures au Sénégal :\na) Le Port autonome de Dakar.\nb) L'AIBD de Diass.\nc) Le TER et le BRT.\nd) Les câbles sous-marins à fibre optique.",
         "corrige_etapes": [
-          "Etape 1 : Identifier la premiere innovation, par exemple les cables sous-marins a fibre optique. Explication : ils permettent le transport instantane de millions de donnees informatiques et d'appels entre les continents.",
-          "Etape 2 : Identifier la deuxieme innovation, l'aviation civile moderne (avions a reaction). Explication : elle permet de transporter des passagers d'un continent a un autre en moins de vingt-quatre heures.",
-          "Etape 3 : Identifier la troisieme innovation, la telephonie mobile et Internet haut debit (4G/5G). Explication : ils permettent une communication en temps reel et l'acces instantane a l'information mondiale depuis n'importe quel terminal mobile."
-        ],
-        "necessite_schema": false
-      },
-      {
-        "numero": 2,
-        "type": "Approfondissement",
-        "titre": "Etude de cas : La fracture numerique entre le Nord et le Sud",
-        "enonce": "Dans un paragraphe argumente d'une dizaine de lignes, montrez en quoi la fracture numerique contredit l'idee d'un village planetaire homogene, en prenant des exemples concrets entre l'Europe et l'Afrique subsaharienne.",
-        "corrige_etapes": [
-          "Etape 1 : Poser le paradoxe. Le village planetaire suppose une connexion universelle, or la fracture numerique etablit une separation nette entre connectes et deconnectes.",
-          "Etape 2 : Apporter des donnees ou arguments comparatifs. En Europe, le taux de penetration d'Internet depasse 90 % avec une couverture haut debit generalisee, facilitant le teletravail et l'e-education.",
-          "Etape 3 : Montrer la realite dans les zones rurales d'Afrique subsaharienne, ou le manque d'infrastructure electrique de base et le cout eleve des abonnements freinent l'acces aux technologies.",
-          "Etape 4 : Conclure en affirmant que le village planetaire est une realite privilegiee pour une minorite connectee, tandis que les exclus vivent en marge de cette revolution."
+          "a) Port autonome de Dakar : principale porte maritime du commerce extérieur sénégalais et corridor vital d'approvisionnement pour le Mali enclavé.",
+          "b) AIBD de Diass : hub aérien moderne reliant le Sénégal à l'Afrique, l'Europe, l'Amérique et le Moyen-Orient pour le tourisme, les affaires et la diaspora.",
+          "c) TER et BRT : transports collectifs modernes visant à réduire les embouteillages, gagner du temps de trajet et améliorer la mobilité urbaine entre Dakar et sa banlieue.",
+          "d) Câbles sous-marins à fibre optique : infrastructures physiques acheminant Internet à haut débit au Sénégal et soutenant l'économie numérique (services, mobile money, entreprises)."
         ],
         "necessite_schema": false
       },
       {
         "numero": 3,
-        "type": "Sujet_Examen",
-        "titre": "Dissertation de geographie (Sujet type BFEM)",
-        "enonce": "Sujet : Peut-on affirmer aujourd'hui que la planete Terre est devenue un village ? Redigez l'introduction et le plan detaille de votre devoir.",
+        "type": "Approfondissement",
+        "titre": "Comprendre les trois dimensions de la fracture numérique au Sénégal",
+        "enonce": "Un élève de 3ème vivant dans un village rural de la région de Kédougou souhaite réviser son BFEM sur Internet, comme son cousin vivant à Dakar. Il rencontre pourtant plusieurs obstacles.\nExpliquez pourquoi la fracture numérique entre ces deux élèves est à la fois technique, financière et éducative, puis proposez deux solutions concrètes pour réduire cet écart.",
         "corrige_etapes": [
-          "Etape 1 : Redaction de l'introduction. Amenee : la reference a Marshall McLuhan et au concept de village planetaire grace aux TIC. Definition des termes : mondialisation, interdependance. Problematique : Dans quelle mesure la planete est-elle un espace unifie et interdependant, tout en restant marque par des fractures economiques et spatiales profondes ? Annonce du plan : 1. Les manifestations de l'unite et de l'interdependance planetaires. 2. Les limites et les fractures qui persistent. 3. Vers la necessite d'une responsabilite partagee.",
-          "Etape 2 : Plan detaille de la partie 1 (Unite). A. La revolution des transports et des communications (abolition des distances). B. L'economie mondialisee et l'interdependance des marches (chaines de valeur, EMN).",
-          "Etape 3 : Plan detaille de la partie 2 (Fractures). A. Les inegalites de developpement et la fracture numerique. B. Le renforcement des frontieres et les conflits geopolitiques.",
-          "Etape 4 : Plan detaille de la partie 3 (Responsabilite). A. Les defis globaux exigeant une action collective (climat, sante). B. L'emergence d'une citoyennete mondiale et du multilateralisme."
+          "Dimension technique : le village peut souffrir d'une absence d'électricité fiable et d'une couverture réseau mobile faible ou limitée à la 2G/3G, contrairement à Dakar équipée en fibre optique et 4G/5G.",
+          "Dimension financière : le coût d'un smartphone ou d'une tablette et l'achat régulier de forfaits data en FCFA représentent une charge lourde pour un ménage rural à revenus modestes.",
+          "Dimension éducative : l'absence de salles informatiques équipées au collège ou d'accompagnement à la recherche fiable sur Internet limite la maîtrise des outils numériques.",
+          "Deux solutions concrètes : 1) Déployer des salles numériques solaires dans les collèges ruraux et étendre la couverture 4G via le fonds de service universel des télécommunications ; 2) Promouvoir des applications éducatives ultra-légères utilisables hors ligne (PWA) et des tarifs data éducatifs réduits."
         ],
         "necessite_schema": false
       },
       {
         "numero": 4,
-        "type": "Application",
-        "titre": "Schema fonctionnel des flux et des barrieres mondiales",
-        "enonce": "Realisez un schema de synthese representant les flux mondiaux qui unissent la planete et les obstacles qui la divisent.",
+        "type": "Approfondissement",
+        "titre": "Réseaux sociaux, fake news et cybersécurité chez les collégiens",
+        "enonce": "Les réseaux sociaux (WhatsApp, TikTok, Facebook) sont massivement utilisés par les jeunes Sénégalais. Toutefois, ils véhiculent parfois de fausses rumeurs (fake news) et des tentatives d'escroquerie par téléphone.\n1. Donnez un exemple concret d'arnaque numérique ou de fausse information rencontrée dans la vie quotidienne.\n2. Citez trois réflexes simples d'éducation aux médias et de cybersécurité qu'un élève de 3ème doit adopter.",
         "corrige_etapes": [
-          "Etape 1 : Dessiner un globe terrestre central symbolisant la Terre.",
-          "Etape 2 : Tracer des fleches multidirectionnelles epaisses representant les flux de capitaux, d'informations et de marchandises entre les poles de la Triade et les pays emergents.",
-          "Etape 3 : Tracer des barrieres ou des murs de separation (lignes hachees rouges) representant les frontieres securitaires et la fracture numerique.",
-          "Etape 4 : Ajouter une legende claire et un titre approprie au schema."
+          "1. Exemples concrets : un message frauduleux prétendant qu'on a gagné une forte somme en FCFA et demandant son code secret Wave/Orange Money ; ou une fausse annonce virale sur WhatsApp prétendant qu'un examen du BFEM est annulé sans confirmation officielle du ministère.",
+          "2. Trois réflexes de prudence : a) Vérifier la source officielle (ministère, médias reconnus) avant de croire ou transférer un message viral ; b) Ne jamais communiquer ses codes secrets, mots de passe ou photos personnelles à des inconnus ; c) Limiter son temps d'écran et privilégier des usages utiles (révisions, culture, échanges constructifs)."
         ],
-        "necessite_schema": true,
-        "description_schema": "Schema conceptuel montrant d'un cote des flux rapides de capitaux et d'informations reliant les grandes metropoles mondiales, et de l'autre des barrieres physiques et numeriques separant les pays deverses dans la pauvrete."
+        "necessite_schema": false
+      },
+      {
+        "numero": 5,
+        "type": "Sujet_Examen",
+        "titre": "Sujet type BFEM — Dissertation : Transports, TIC et développement au Sénégal",
+        "enonce": "Sujet de dissertation (type BFEM) :\n« Les progrès des transports et des télécommunications rapprochent les territoires et dynamisent l'économie, mais créent aussi de nouveaux défis pour un pays comme le Sénégal. »\nAprès avoir montré comment les transports et les TIC transforment l'espace et l'économie du Sénégal, analysez les principaux problèmes qui limitent encore leur impact.",
+        "corrige_etapes": [
+          "Introduction : Accroche sur la place stratégique du Sénégal en Afrique de l'Ouest et l'explosion récente de ses infrastructures de mobilité et du numérique. Définition de la communication (transports matériels + télécommunications immatérielles). Problématique : En quoi ces réseaux accélèrent-ils le développement sénégalais et quels obstacles restent à surmonter ? Annonce du plan.",
+          "Partie I — Un puissant moteur d'ouverture et de modernisation économique : 1) Modernisation des transports : Port de Dakar (commerce international et desserte du Mali), AIBD (ouverture aérienne), TER, BRT et autoroutes (Dakar-AIBD, Ila Touba) facilitant la mobilité et les échanges. 2) Révolution des télécommunications : câbles sous-marins à Dakar, généralisation du mobile, inclusion financière massive grâce au mobile money (Wave, Orange Money), essor des services numériques et de l'e-éducation.",
+          "Transition : Toutefois, ces progrès remarquables ne profitent pas également à tous les territoires et s'accompagnent de vulnérabilités nouvelles.",
+          "Partie II — Des problèmes persistants d'inégalités, de dépendance et de sécurité : 1) Inégalités territoriales et fracture numérique : forte concentration à Dakar face à l'enclavement de zones rurales (Kédougou, Matam, pistes impraticables en hivernage, zones blanches, coût de la data en FCFA) et congestion urbaine à Dakar. 2) Dépendance technologique et risques culturels/sécuritaires : importation des équipements, hébergement étranger des données, fake news, cybercriminalité et risques d'acculturation.",
+          "Conclusion : Les transports et les TIC sont des leviers décisifs d'émergence pour le Sénégal, à condition d'investir dans le désenclavement des régions rurales, la souveraineté numérique (datacenter national) et l'éducation aux médias."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Sujet type BFEM — Commentaire de tableau : Inégalités d'accès au numérique",
+        "enonce": "Document : Indicateurs illustratifs d'accès aux communications (comparaison Nord / Afrique subsaharienne / Sénégal) :\n- Europe / Amérique du Nord : Abonnements mobiles / 100 hab. : 125 | Utilisateurs d'Internet : 91 % | Coût d'un forfait data mensuel rapporté au revenu mensuel moyen : < 0,5 %.\n- Sénégal : Abonnements mobiles / 100 hab. : 120 | Utilisateurs d'Internet : 60 % (fort écart Dakar / zones rurales) | Coût d'un forfait data mensuel rapporté au revenu mensuel moyen : environ 3 à 4 %.\n- Moyenne Afrique subsaharienne : Abonnements mobiles / 100 hab. : 88 | Utilisateurs d'Internet : 37 % | Coût d'un forfait data mensuel rapporté au revenu mensuel moyen : > 5 %.\n\nConsignes :\n1. Présentez la nature du document et son thème principal.\n2. Comparez la situation du Sénégal à celle de la moyenne de l'Afrique subsaharienne, puis à celle de l'Europe et de l'Amérique du Nord à l'aide des données chiffrées.\n3. Expliquez, en vous appuyant sur le tableau et vos connaissances, pourquoi le taux élevé d'abonnements mobiles au Sénégal (120 / 100 hab.) ne signifie pas que la fracture numérique a disparu.",
+        "corrige_etapes": [
+          "1. Nature et thème : Il s'agit d'un tableau statistique comparatif illustrant les inégalités d'accès à la téléphonie mobile et à Internet (la fracture numérique) entre les pays développés du Nord, le Sénégal et la moyenne de l'Afrique subsaharienne.",
+          "2. Comparaison chiffrée : Le Sénégal se situe nettement au-dessus de la moyenne de l'Afrique subsaharienne (120 abonnements mobiles pour 100 habitants contre 88 ; 60 % d'internautes contre 37 % ; coût relatif de la data plus bas). En revanche, un écart important subsiste avec l'Europe et l'Amérique du Nord, où 91 % de la population utilise Internet pour un coût inférieur à 0,5 % du revenu mensuel moyen (contre 3 à 4 % au Sénégal).",
+          "3. Explication critique : Un taux de 120 abonnements pour 100 habitants s'explique par la détention de plusieurs cartes SIM par les mêmes utilisateurs (multi-SIM) et inclut de simples téléphones sans Internet. En réalité, 40 % de la population n'est pas encore connectée à Internet, le coût des forfaits pèse lourdement sur les ménages modestes, et de forts écarts subsistent entre Dakar et les campagnes en matière de haut débit, d'électricité et de maîtrise numérique."
+        ],
+        "necessite_schema": false
       }
     ],
     "quiz": [
       {
-        "question": "Qui a popularise l'expression village planetaire au debut des annees 1960 ?",
+        "question": "Quelle infrastructure est la principale porte d'entrée maritime des marchandises au Sénégal et vers le Mali ?",
         "options": [
-          "Albert Jacquard",
-          "Marshall McLuhan",
-          "Kofi Annan",
-          "Elie Reclus"
+          "L'AIBD de Diass",
+          "Le Port autonome de Dakar",
+          "Le barrage de Diama",
+          "Le TER"
         ],
         "correctIndex": 1,
-        "explanation": "Marshall McLuhan est le theoreticien canadien des media qui a forge l'expression village planetaire pour decrire l'impact des technologies de communication."
+        "explanation": "Le Port autonome de Dakar assure la majorité du commerce maritime sénégalais et sert de corridor d'approvisionnement au Mali."
       },
       {
-        "question": "Quel facteur principal contribue le plus a la reduction de la distance espace-temps ?",
+        "question": "Quel grand aéroport international a été inauguré en 2017 à Diass pour remplacer l'ancien aéroport de Dakar ?",
         "options": [
-          "L'augmentation de la population mondiale",
-          "La diminution des terres agricoles",
-          "La revolution des transports et des TIC",
-          "L'expansion des zones arides"
+          "L'Aéroport International Blaise Diagne (AIBD)",
+          "L'Aéroport de Saint-Louis",
+          "L'Aéroport de Cap Skirring",
+          "L'Aéroport de Kaolack"
         ],
-        "correctIndex": 2,
-        "explanation": "Ce sont les progres fulgurants de l'aviation, des telecommunications et d'Internet qui accelerent les echanges et compressent l'espace-temps."
+        "correctIndex": 0,
+        "explanation": "L'AIBD de Diass est le principal hub aérien international du Sénégal."
       },
       {
-        "question": "Que met en evidence la notion de fracture numerique ?",
+        "question": "Quel moyen de transport ferroviaire moderne relie Dakar à Diamniadio et vers l'AIBD ?",
         "options": [
-          "L'egalite parfaite d'acces a Internet dans le monde",
-          "La disparite d'acces aux technologies de l'information entre regions et populations",
-          "La disparition complete de la television au profit de la radio",
-          "L'unification des systemes informatiques mondiaux"
-        ],
-        "correctIndex": 1,
-        "explanation": "La fracture numerique designe la fosse qui separe les connectes des deconnectes, illustrant les inegalites de developpement."
-      },
-      {
-        "question": "Laquelle de ces affirmations caracterise le mieux les frontieres dans le monde actuel ?",
-        "options": [
-          "Elles ont toutes ete supprimees par les accords de libre-echange",
-          "Elles sont totalement impermeables pour tous les flux",
-          "Elles se durcissent pour les hommes vulnerables tout en s'effacant pour les capitaux",
-          "Elles n'existent plus que sur les cartes anciennes"
-        ],
-        "correctIndex": 2,
-        "explanation": "La mondialisation liberalise les flux immateriels et financiers, mais renforce les controles et les barrieres physiques pour les flux migratoires."
-      },
-      {
-        "question": "Quel defi global necessite imperativement une cooperation internationale ?",
-        "options": [
-          "La celebration des fetes nationales locales",
-          "Le rechauffement climatique et la preservation de l'environnement",
-          "La fixation des monnaies nationales de maniere isolee",
-          "L'interdiction des echanges culturels transfrontaliers"
+          "Le ferry Aline Sitoé Diatta",
+          "Le Train Express Régional (TER)",
+          "L'autoroute Ila Touba",
+          "Le câble sous-marin ACE"
         ],
         "correctIndex": 1,
-        "explanation": "Le rechauffement climatique ignore les frontieres et exige une reponse solidaire et multilateraliste de tous les etats."
+        "explanation": "Le TER modernise les transports collectifs entre Dakar et le pôle urbain de Diamniadio."
       },
       {
-        "question": "Qu'est-ce qu'une entreprise multinatioanale (EMN) illustre dans le village planetaire ?",
+        "question": "Quelle innovation liée au transport maritime a fortement réduit le coût mondial du fret ?",
         "options": [
-          "L'autarcie economique totale de chaque pays",
-          "La fragmentation de la chaine de valeur a l'echelle mondiale",
-          "La fin de toute production industrielle dans les pays du Sud",
-          "L'absence d'echange commercial entre continents"
+          "La conteneurisation",
+          "La navigation à voile",
+          "Les charrettes",
+          "Les câbles téléphoniques"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les conteneurs standardisés permettent un chargement rapide et intermodal entre navires, trains et camions."
+      },
+      {
+        "question": "Pourquoi Dakar est-elle un carrefour stratégique des télécommunications en Afrique de l'Ouest ?",
+        "options": [
+          "Parce qu'elle est située au centre du Sahara",
+          "Parce que plusieurs câbles sous-marins à fibre optique atterrissent sur sa côte atlantique",
+          "Parce qu'elle interdit la téléphonie mobile",
+          "Parce qu'elle n'a pas de port"
         ],
         "correctIndex": 1,
-        "explanation": "Les EMN organisent la production en decomposant les etapes de fabrication dans plusieurs pays, illustrant l'interdependance economique."
+        "explanation": "Les câbles sous-marins internationaux (SAT-3, ACE, 2Africa) atterrissent à Dakar et alimentent le Sénégal et la sous-région."
+      },
+      {
+        "question": "Quel service numérique a révolutionné l'inclusion financière au Sénégal grâce au téléphone mobile ?",
+        "options": [
+          "Le télégraphe papier",
+          "L'argent mobile (mobile money : Wave, Orange Money)",
+          "Les cassettes vidéo",
+          "Les cabines téléphoniques à pièces"
+        ],
+        "correctIndex": 1,
+        "explanation": "Le mobile money permet aux populations non bancarisées de transférer, épargner et payer en FCFA facilement."
+      },
+      {
+        "question": "Pourquoi le taux de pénétration mobile peut-il dépasser 100 % dans un pays comme le Sénégal ?",
+        "options": [
+          "Parce que chaque habitant possède obligatoirement deux ordinateurs",
+          "Parce que de nombreux utilisateurs possèdent plusieurs cartes SIM chez différents opérateurs",
+          "Parce qu'il n'y a plus aucune zone rurale",
+          "Parce que la population a diminué de moitié"
+        ],
+        "correctIndex": 1,
+        "explanation": "Le multi-SIM (utiliser 2 ou 3 puces) fait dépasser le nombre d'abonnements actifs par rapport au nombre d'habitants."
+      },
+      {
+        "question": "Qu'appelle-t-on une « zone blanche » en télécommunications ?",
+        "options": [
+          "Un quartier équipé en fibre optique très haut débit",
+          "Un territoire non couvert ou très mal couvert par les réseaux mobiles et Internet",
+          "Un datacenter national",
+          "Un port maritime en eau profonde"
+        ],
+        "correctIndex": 1,
+        "explanation": "Les zones blanches désignent les espaces, souvent ruraux et isolés, privés de couverture réseau fiable."
+      },
+      {
+        "question": "Quelles sont les trois dimensions de la fracture numérique ?",
+        "options": [
+          "Climatique, géologique et agricole",
+          "Technique (infrastructures), financière (coût du matériel et data) et éducative (maîtrise des usages)",
+          "Maritime, aérienne et ferroviaire",
+          "Politique, sportive et musicale"
+        ],
+        "correctIndex": 1,
+        "explanation": "La fracture numérique combine accès aux réseaux/électricité, pouvoir d'achat et compétences numériques."
+      },
+      {
+        "question": "Que désigne le terme « souveraineté numérique » pour un État ?",
+        "options": [
+          "La fermeture définitive d'Internet dans le pays",
+          "La capacité à maîtriser ses infrastructures critiques et protéger les données de ses citoyens",
+          "L'obligation d'acheter tous les serveurs à l'étranger",
+          "La suppression de la presse écrite"
+        ],
+        "correctIndex": 1,
+        "explanation": "La souveraineté numérique vise à sécuriser les infrastructures et héberger localement les données sensibles (ex. datacenter de Diamniadio)."
+      },
+      {
+        "question": "Quel risque informationnel est fortement amplifié par la vitesse des réseaux sociaux ?",
+        "options": [
+          "La propagation rapide de fausses informations (fake news)",
+          "La disparition totale des téléphones portables",
+          "La baisse du nombre de routes",
+          "L'arrêt des vols internationaux"
+        ],
+        "correctIndex": 0,
+        "explanation": "Sans vérification des sources, les rumeurs et fausses informations deviennent virales en quelques minutes."
+      },
+      {
+        "question": "Quel problème majeur touche quotidiennement les transports urbains dans l'agglomération de Dakar ?",
+        "options": [
+          "L'absence totale de véhicules",
+          "La congestion routière (embouteillages) et la pollution atmosphérique",
+          "Le gel hivernal des routes",
+          "L'absence de population active"
+        ],
+        "correctIndex": 1,
+        "explanation": "La concentration des activités dans le centre de Dakar entraîne d'importants embouteillages que le TER et le BRT cherchent à résorber."
       }
     ],
     "fiche_memo": [
-      "Marshall McLuhan a popularise le concept de village planetaire dans les annees 1960 grace aux progres des TIC.",
-      "La compression spatio-temporal designe l'acceleration des transports et des communications qui rapproche virtuellement les territoires.",
-      "L'interdependance mondiale se manifeste dans les domaines economique, culturel, climatique et sanitaire.",
-      "La fracture numerique et les inegalites de developpement constituent les principales limites de l'image du village.",
-      "Les frontieres se renforcent pour les migrations humaines malgre la fluidite des flux financiers.",
-      "La citoyennete mondiale implique une responsabilite partagee face aux defis globaux et environnementaux."
+      "La communication comporte deux volets complémentaires : les transports (flux matériels) et les télécommunications/TIC (flux immatériels).",
+      "Transports majeurs du Sénégal : Port autonome de Dakar (et projet Ndayane), AIBD de Diass, TER, BRT, autoroutes (Dakar-AIBD, Ila Touba) et ponts structurants.",
+      "Révolution numérique : câbles sous-marins à fibre optique à Dakar (ACE, SAT-3, 2Africa), téléphonie mobile (> 100 % de taux de pénétration) et 4G/5G.",
+      "Impact économique des TIC au Sénégal : inclusion financière par le mobile money (Wave, Orange Money), e-commerce, télémédecine et éducation numérique.",
+      "Fracture numérique : inégalités Nord-Sud et écarts internes Dakar / zones rurales (Matam, Kédougou, Tambacounda) sur les plans technique, financier et éducatif.",
+      "Problèmes de transport : enclavement de pistes rurales en hivernage, vétusté ferroviaire inter-États, congestion routière et pollution à Dakar.",
+      "Défis sécuritaires et culturels : dépendance technologique envers les géants étrangers, fake news, cybercriminalité et risques d'acculturation.",
+      "Pistes de solutions : désenclavement rural, datacenter national (Diamniadio), applications hors ligne et éducation aux médias."
     ],
     "lexique": [
       {
-        "terme": "Village planetaire",
-        "definition": "Expression designant la planete vue comme un espace unifie et interconnecte ou les distances sont abolies par les technologies."
+        "terme": "Flux matériels",
+        "definition": "Déplacements physiques de personnes et de marchandises assurés par les réseaux de transport (route, rail, mer, air)."
       },
       {
-        "terme": "Compression spatio-temporelle",
-        "definition": "Phenomene par lequel la perception de la distance diminue en raison de l'acceleration des vitesses de transport et de communication."
+        "terme": "Flux immatériels",
+        "definition": "Circulation instantanée d'informations, de données numériques, d'images et de capitaux par les télécommunications et Internet."
       },
       {
-        "terme": "Fracture numerique",
-        "definition": "Inegalite d'acces aux technologies de l'information et de la communication, notamment entre pays du Nord et pays du Sud."
+        "terme": "Conteneurisation",
+        "definition": "Utilisation de caisses métalliques standardisées (conteneurs) facilitant le transport maritime et intermodal des marchandises."
       },
       {
-        "terme": "Interdependance",
-        "definition": "Situation de dependance mutuelle entre plusieurs acteurs ou pays dont les economies et les destins sont lies."
+        "terme": "Câble sous-marin à fibre optique",
+        "definition": "Câble posé au fond des océans qui transmet à très haute vitesse la quasi-totalité des données Internet intercontinentales."
       },
       {
-        "terme": "Multilateralisme",
-        "definition": "Mode de relations internationales fondé sur la cooperation entre plusieurs etats pour resoudre des problemes communs."
+        "terme": "Fracture numérique",
+        "definition": "Inégalité d'accès, de coût et de maîtrise des technologies numériques entre pays ou entre régions d'un même pays."
       },
       {
-        "terme": "Citoyennete mondiale",
-        "definition": "Conscience d'appartenir a la communaute humaine globale et engagement pour la solidarite et la preservation de la planete."
+        "terme": "Zone blanche",
+        "definition": "Territoire non couvert ou insuffisamment couvert par les réseaux de téléphonie mobile et d'Internet."
+      },
+      {
+        "terme": "Inclusion financière",
+        "definition": "Accès des populations, notamment non bancarisées, à des services financiers utiles et abordables comme le mobile money."
+      },
+      {
+        "terme": "Souveraineté numérique",
+        "definition": "Maîtrise par un État de ses infrastructures numériques critiques et de la sécurité des données de ses citoyens."
+      },
+      {
+        "terme": "Acculturation",
+        "definition": "Processus de modification culturelle résultant de l'exposition intense à une culture étrangère dominante."
+      },
+      {
+        "terme": "Cybercriminalité",
+        "definition": "Ensemble des infractions commises à l'aide des réseaux informatiques et téléphoniques (escroqueries en ligne, piratage, vol de données)."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Structure",
+        "front": "Quels sont les deux grands volets de la communication moderne ?",
+        "back": "Les transports (flux matériels de personnes et marchandises) et les télécommunications/TIC (flux immatériels d'informations et de capitaux)."
+      },
+      {
+        "tag": "Sénégal",
+        "front": "Citez 4 infrastructures majeures de transport au Sénégal.",
+        "back": "Le Port autonome de Dakar, l'Aéroport International Blaise Diagne (AIBD), le Train Express Régional (TER) et l'autoroute Ila Touba (plus le BRT)."
+      },
+      {
+        "tag": "Numérique",
+        "front": "Comment Internet arrive-t-il principalement au Sénégal depuis les autres continents ?",
+        "back": "Par des câbles sous-marins à fibre optique (comme SAT-3, ACE, 2Africa) qui atterrissent sur la côte de Dakar."
+      },
+      {
+        "tag": "Inégalités",
+        "front": "Quelles sont les trois dimensions de la fracture numérique ?",
+        "back": "Technique (réseau et électricité), financière (coût du smartphone et des forfaits data) et éducative (maîtrise des usages numériques)."
+      },
+      {
+        "tag": "Société",
+        "front": "Quels sont trois risques majeurs liés aux réseaux sociaux et au numérique ?",
+        "back": "La désinformation (fake news), la cybercriminalité (arnaques, vol de données) et le risque d'acculturation culturelle."
+      },
+      {
+        "tag": "Innovation",
+        "front": "Quel rôle joue le mobile money (Wave, Orange Money) dans l'économie sénégalaise ?",
+        "back": "Il favorise l'inclusion financière en permettant aux populations non bancarisées de transférer et payer facilement en FCFA."
       }
     ],
     "metadata_future": {
       "wolof_pret": false
-    },
-    "partie": "Programme officiel",
-    "resume_court": "Etude critique de la notion de village planetaire, analysant les facteurs d'interconnexion mondiale et les fractures persistantes."
+    }
+  },
+  {
+    "id": "3eme-geo-10-terre-village-planetaire",
+    "niveau": "3eme",
+    "serie": "Collège — BFEM",
+    "matiere": "geographie",
+    "numero_chapitre": 10,
+    "titre_chapitre": "La planète Terre, un village ?",
+    "duree_heures": 4,
+    "partie": "Partie 4 : La mondialisation et le village planétaire",
+    "resume_court": "Réflexion critique sur la mondialisation et le concept de « village planétaire » de Marshall McLuhan : interdépendance économique et échanges culturels, persistance des fractures et frontières, opportunités et défis pour la jeunesse sénégalaise et exigence d'une citoyenneté mondiale responsable.",
+    "objectifs_pedagogiques": [
+      "Expliquer l'origine et le sens de l'expression « village planétaire » formulée par Marshall McLuhan.",
+      "Montrer les manifestations économiques, culturelles et environnementales de la mondialisation et de l'interdépendance.",
+      "Nuancer l'image du village planétaire en analysant les fractures persistantes (inégalités, frontières, conflits, replis identitaires).",
+      "Identifier les opportunités et les défis de la mondialisation pour la jeunesse sénégalaise ainsi que les principes de la citoyenneté mondiale."
+    ],
+    "prerequis": [
+      "Les formes et problèmes de communication dans le monde (chapitre 9).",
+      "Les inégalités de développement entre pays du Nord et pays du Sud (chapitre 5).",
+      "La coopération internationale bilatérale et multilatérale (chapitres 7 et 8)."
+    ],
+    "diagnostic_quiz": [
+      {
+        "question": "Quel penseur canadien de la communication a popularisé l'expression « village planétaire » dans les années 1960 ?",
+        "options": [
+          "Adam Smith",
+          "Marshall McLuhan",
+          "Karl Marx",
+          "Cheikh Anta Diop"
+        ],
+        "correctIndex": 1,
+        "explanation": "Marshall McLuhan a forgé l'expression « village planétaire » pour décrire le rapprochement des sociétés humaines grâce aux médias électroniques."
+      },
+      {
+        "question": "Que signifie la « compression de l'espace-temps » dans la mondialisation ?",
+        "options": [
+          "La réduction physique du diamètre de la planète Terre",
+          "La diminution spectaculaire du temps nécessaire pour parcourir les distances grâce aux transports rapides et aux TIC",
+          "La suppression de tous les fuseaux horaires",
+          "L'arrêt des échanges maritimes"
+        ],
+        "correctIndex": 1,
+        "explanation": "La Terre ne rétrécit pas physiquement, mais les avions, Internet et les satellites donnent l'impression que tous les lieux sont devenus proches."
+      },
+      {
+        "question": "Pourquoi les géographes nuancent-ils l'idée que la Terre serait déjà un véritable village harmonieux ?",
+        "options": [
+          "Parce qu'il n'existe aucun moyen de communication entre continents",
+          "Parce que de profondes inégalités sociales, des frontières durcies et des conflits divisent encore le monde",
+          "Parce que personne ne regarde la télévision",
+          "Parce que le commerce mondial a disparu"
+        ],
+        "correctIndex": 1,
+        "explanation": "L'interconnexion technique coexiste avec des fractures économiques, numériques, migratoires et géopolitiques majeures."
+      }
+    ],
+    "sections": [
+      {
+        "titre": "1. Pourquoi parle-t-on de « village planétaire » ?",
+        "explication_complete": [
+          "Au début des années 1960, le théoricien canadien de la communication Marshall McLuhan a popularisé la formule célèbre de « village planétaire » (global village). Par cette métaphore, il expliquait que l'essor fulgurant des médias électroniques, des télécommunications et des transports rapides abolissait progressivement la barrière de la distance. Physiquement, la Terre conserve sa circonférence de 40 000 kilomètres, mais la vitesse des échanges crée une compression de l'espace-temps qui donne le sentiment que tous les habitants de la planète vivent désormais comme les voisins d'un même village.",
+          "Cette interconnexion se manifeste d'abord par la mondialisation économique, c'est-à-dire la mise en relation généralisée des territoires par les flux de marchandises, de capitaux, d'informations et de services. Les firmes multinationales (FMN) organisent la production à l'échelle mondiale selon une division internationale du travail : un smartphone vendu dans une boutique de Dakar peut être conçu aux États-Unis, doté de puces fabriquées à Taïwan et au Japon, avec des minerais africains, puis assemblé en Chine ou au Vietnam.",
+          "Les événements économiques ou sanitaires survenant dans une région se répercutent immédiatement sur toute la planète. Une guerre en Europe de l'Est fait grimper le prix du blé, du pain et de l'engrais au Sénégal ; une pandémie comme celle de la Covid-19 en 2020 a paralysé en quelques semaines les échanges aériens et scolaires sur les cinq continents. De même, les liens quotidiens entre les familles sénégalaises et leur diaspora en Europe, en Amérique du Nord ou en Afrique centrale (appels vidéo WhatsApp, transferts financiers) illustrent concrètement ce rapprochement planétaire.",
+          "Enfin, les défis écologiques globaux rappellent que l'humanité partage une seule et même maison commune. Le réchauffement climatique, la fonte des glaces, l'érosion côtière (visible à Saint-Louis, Rufisque ou Bargny) ou la pollution des océans ne s'arrêtent pas aux frontières nationales : les émissions de gaz à effet de serre des grands pays industrialisés affectent directement le climat et les récoltes du Sahel."
+        ],
+        "encadres": [
+          {
+            "type": "REGLE",
+            "titre": "Définition du village planétaire et de la mondialisation",
+            "contenu": "La mondialisation est le processus d'intensification des échanges économiques, humains, culturels et informationnels à l'échelle du globe. Le « village planétaire » est l'image utilisée par Marshall McLuhan pour désigner l'interdépendance instantanée qui en résulte."
+          },
+          {
+            "type": "EXEMPLE_RESOLU",
+            "titre": "La vie quotidienne à Dakar à l'heure du village planétaire",
+            "contenu": "Un collégien sénégalais peut suivre en direct sur son téléphone un match de football européen ou la CAN, discuter par appel vidéo avec un oncle vivant à New York ou à Milan, et consommer du riz importé d'Asie tout en écoutant de la musique produite à Dakar ou Lagos."
+          }
+        ],
+        "formules": []
+      },
+      {
+        "titre": "2. Échanges culturels : entre uniformisation et métissage",
+        "explication_complete": [
+          "Dans le village planétaire, les échanges ne sont pas uniquement économiques ; ils sont aussi profondément culturels. La diffusion mondiale des chaînes de télévision, des plateformes de streaming, du cinéma, de la musique et des réseaux sociaux favorise le partage instantané de références communes : modes vestimentaires, grands événements sportifs (Coupe du monde, Jeux olympiques), vocabulaire numérique ou habitudes alimentaires (restauration rapide).",
+          "Cette mondialisation culturelle suscite une crainte légitime : celle d'une uniformisation ou standardisation des modes de vie autour des modèles dominants occidentaux (en particulier américains) ou asiatiques. Certains observateurs dénoncent un risque d'appauvrissement de la diversité linguistique et culturelle, lorsque les traditions locales, les contes ou les langues nationales reculent face à une culture de masse standardisée.",
+          "Pourtant, la réalité culturelle de la mondialisation est plus complexe qu'une simple disparition des identités locales : elle favorise aussi le métissage culturel et le rayonnement international des cultures du Sud. Loin d'être seulement des consommateurs passifs, les créateurs africains et sénégalais enrichissent la culture mondiale grâce aux réseaux numériques et aux festivals internationaux.",
+          "Le Sénégal en offre de brillants exemples : la musique mbalax et les artistes sénégalais (Youssou Ndour, Baaba Maal, Wally Seck, Dip Doundou Guiss) se produisent sur les scènes du monde entier ; le cinéma sénégalais (d'Ousmane Sembène à Mati Diop) est primé dans les plus grands festivals ; la littérature sénégalaise rayonne internationalement ; et la gastronomie sénégalaise a été consacrée avec l'inscription du ceebu jën (thiéboudienne) au patrimoine culturel immatériel de l'UNESCO en 2021. Comme le souhaitait Léopold Sédar Senghor, l'enjeu est de participer au « rendez-vous du donner et du recevoir » en restant enraciné dans sa culture tout en s'ouvrant au monde."
+        ],
+        "encadres": [
+          {
+            "type": "ATTENTION",
+            "titre": "Éviter une vision caricaturale de la mondialisation culturelle",
+            "contenu": "Au BFEM, ne dites pas que la mondialisation détruit totalement les cultures locales. Montrez la double tendance : d'un côté une pression à l'uniformisation (culture de masse dominante), de l'autre une créativité métissée et une diffusion mondiale des cultures africaines."
+          },
+          {
+            "type": "EXEMPLE_RESOLU",
+            "titre": "Le « donner et le recevoir » illustré par le Sénégal",
+            "contenu": "La mode sénégalaise (tissus wax, bazin, créateurs dakarois), le cinéma, les footballeurs internationaux sénégalais (Sadio Mané et les Lions de la Téranga) et le thiéboudienne montrent que le Sénégal exporte aussi sa culture dans le village planétaire."
+          }
+        ],
+        "formules": []
+      },
+      {
+        "titre": "3. Les limites du village planétaire : un monde fracturé et inégalitaire",
+        "explication_complete": [
+          "Si l'image du « village planétaire » décrit bien la vitesse des communications, elle reste trompeuse si on la prend au pied de la lettre. Dans un véritable village africain ou sénégalais, les habitants partagent une solidarité quotidienne, une proximité réelle et un sentiment d'appartenance commune. Or, la planète Terre demeure profondément divisée par des fractures économiques, sociales, territoriales et politiques.",
+          "La première fracture est celle des inégalités de richesse et de développement. La mondialisation profite de manière très inégale aux territoires : elle concentre la richesse, la recherche technologique et les sièges des grandes entreprises dans les pays du Nord (Amérique du Nord, Europe occidentale, Japon) et quelques métropoles émergentes (Chine, Corée du Sud), tandis que de vastes régions d'Afrique subsaharienne, d'Asie du Sud et d'Amérique latine restent marginalisées. Les écarts de revenus sont aussi saisissants à l'intérieur des pays et des grandes villes.",
+          "La deuxième fracture réside dans le paradoxe des frontières. Contrairement à l'idée d'un monde sans barrières, les frontières s'ouvrent largement pour les capitaux, les données et les marchandises, mais se ferment et se durcissent pour les êtres humains les plus vulnérables. Les politiques de visas très restrictives, les murs frontaliers et la surveillance maritime transforment les routes migratoires (Méditerranée, route atlantique vers les îles Canaries) en espaces de drames humains qui touchent cruellement la jeunesse ouest-africaine.",
+          "Enfin, la persistance des conflits armés (au Moyen-Orient, en Ukraine, au Soudan, au Sahel), les rivalités géopolitiques entre grandes puissances, le terrorisme transnational et la montée des nationalismes ou des replis identitaires contredisent l'illusion d'une paix villageoise universelle. Le village planétaire est donc un espace très connecté, mais encore profondément asymétrique et conflictuel."
+        ],
+        "encadres": [
+          {
+            "type": "METHODE",
+            "titre": "L'argument incontournable sur les frontières au BFEM",
+            "contenu": "Retenez cette formule claire pour vos dissertations : « Dans la mondialisation, les frontières s'effacent pour les capitaux et les informations, mais se durcissent pour les migrants pauvres. »"
+          },
+          {
+            "type": "REGLE",
+            "titre": "Mondialisation sélective",
+            "contenu": "La mondialisation est sélective : elle intègre fortement les métropoles, les ports et les régions riches en technologies, mais laisse à l'écart de nombreux espaces ruraux et pays peu industrialisés."
+          }
+        ],
+        "formules": []
+      },
+      {
+        "titre": "4. Opportunités, défis pour la jeunesse sénégalaise et citoyenneté mondiale",
+        "explication_complete": [
+          "Pour le Sénégal, où plus de 60 % de la population a moins de 25 ans, le village planétaire représente à la fois une immense opportunité et un défi exigeant. Du côté des opportunités, l'ouverture au monde donne aux jeunes Sénégalais un accès sans précédent au savoir (cours en ligne, bibliothèques numériques, langues étrangères), à l'entrepreneuriat technologique (start-ups dakaroises développant des services pour l'Afrique et le monde) et aux échanges académiques, sportifs ou culturels.",
+          "Du côté des défis, cette jeunesse affronte la concurrence internationale, le chômage ou le sous-emploi des diplômés, l'exode des cerveaux (départ de médecins, d'ingénieurs et d'enseignants formés au Sénégal vers les pays riches) et la tentation douloureuse de l'émigration irrégulière. Relever ces défis implique de miser sur une formation de qualité (sciences, métiers techniques, numérique), l'agriculture moderne, la transformation locale des ressources naturelles (phosphates, agriculture, pétrole, gaz) et la confiance dans les potentialités du continent africain.",
+          "Parallèlement, vivre dans un monde interdépendant appelle l'émergence d'une véritable citoyenneté mondiale responsable. Celle-ci ne remplace pas l'attachement à la patrie sénégalaise ni aux valeurs de téranga (hospitalité, respect, solidarité) : elle les prolonge à l'échelle de l'humanité. Être citoyen du monde, c'est comprendre que nos actes quotidiens — consommer, gaspiller l'eau, trier les déchets plastiques, respecter autrui — ont un impact global.",
+          "Cette conscience citoyenne s'incarne dans les engagements internationaux comme les Objectifs de Développement Durable (ODD) de l'ONU à l'horizon 2030 (éradiquer la pauvreté, assurer une éducation de qualité, lutter contre le changement climatique, réduire les inégalités) et les conférences sur le climat (COP). Bâtir un « village planétaire » plus juste exige ainsi une coopération internationale équitable et l'engagement actif des jeunes générations."
+        ],
+        "encadres": [
+          {
+            "type": "REGLE",
+            "titre": "Définition de la citoyenneté mondiale",
+            "contenu": "La citoyenneté mondiale est la conscience d'appartenir à une communauté humaine partageant un destin commun sur une planète fragile, impliquant des devoirs de solidarité, de tolérance et de protection de l'environnement."
+          },
+          {
+            "type": "EXEMPLE_RESOLU",
+            "titre": "Agir localement en pensant globalement au Sénégal",
+            "contenu": "Participer à une opération de reboisement contre la désertification ou de nettoyage des plages à Dakar ou Saint-Louis, économiser l'eau et l'électricité, ou rejeter les discours de haine sur Internet sont des gestes concrets de citoyenneté mondiale."
+          }
+        ],
+        "formules": []
+      }
+    ],
+    "exercices": [
+      {
+        "numero": 1,
+        "type": "Application",
+        "titre": "Vrai ou Faux justifié sur le village planétaire",
+        "enonce": "Indiquez si chaque affirmation est vraie ou fausse, puis justifiez votre réponse en une phrase :\n1. L'expression « village planétaire » a été inventée par Marshall McLuhan dans les années 1960.\n2. La mondialisation a supprimé toutes les frontières pour les voyageurs et les migrants.\n3. La mondialisation culturelle entraîne uniquement la disparition des cultures africaines.\n4. Les problèmes climatiques comme l'érosion côtière à Saint-Louis illustrent l'interdépendance écologique de la planète.\n5. Être citoyen du monde signifie abandonner son identité nationale sénégalaise.",
+        "corrige_etapes": [
+          "1. Vrai : Marshall McLuhan a formulé cette expression pour décrire le rapprochement des humains grâce aux médias et aux télécommunications.",
+          "2. Faux : si les frontières s'ouvrent aux capitaux et aux informations, elles se durcissent pour les migrants pauvres (visas restrictifs, contrôles renforcés).",
+          "3. Faux : malgré une tendance à l'uniformisation, la mondialisation favorise aussi le métissage et le rayonnement international des cultures africaines (musique, cinéma, thiéboudienne).",
+          "4. Vrai : les émissions mondiales de gaz à effet de serre provoquent la montée des eaux et l'érosion côtière bien au-delà des pays pollueurs.",
+          "5. Faux : la citoyenneté mondiale complète la citoyenneté nationale et les valeurs locales (comme la téranga) par une solidarité envers l'ensemble de l'humanité."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 2,
+        "type": "Application",
+        "titre": "Retracer le parcours mondialisé d'un objet du quotidien",
+        "enonce": "Observez le parcours d'un smartphone vendu à Dakar : conception logicielle aux États-Unis, extraction du cobalt en République démocratique du Congo, fabrication des microprocesseurs à Taïwan, assemblage en Chine, transport maritime jusqu'au Port de Dakar, vente dans un magasin du plateau.\n1. Quel phénomène géographique ce parcours illustre-t-il ?\n2. Relevez les deux types de communication (chapitre 9) indispensables à cette chaîne mondiale.\n3. Quelle place occupe principalement le continent africain dans cet exemple, et comment pourrait-il améliorer sa position ?",
+        "corrige_etapes": [
+          "1. Ce parcours illustre la mondialisation économique et la division internationale du travail orchestrée par les firmes multinationales.",
+          "2. Les deux volets indispensables sont les transports maritimes/aériens (acheminement des composants et du produit fini jusqu'au Port de Dakar) et les télécommunications (coordination instantanée des usines, commandes et paiements numériques).",
+          "3. L'Afrique intervient surtout en début de chaîne comme fournisseur de matières premières (cobalt) et en fin de chaîne comme marché de consommation. Elle peut améliorer sa position en transformant localement ses minerais, en formant des ingénieurs et en développant des industries et services numériques africains."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 3,
+        "type": "Approfondissement",
+        "titre": "Mondialisation culturelle : menace ou chance pour le Sénégal ?",
+        "enonce": "En vous appuyant sur la pensée de Léopold Sédar Senghor (« le rendez-vous du donner et du recevoir ») et sur des exemples sénégalais actuels, montrez en deux paragraphes organisés :\n1. Quels risques culturels la mondialisation fait peser sur la jeunesse sénégalaise.\n2. Comment le Sénégal fait rayonner sa propre culture dans le village planétaire.",
+        "corrige_etapes": [
+          "Paragraphe 1 — Les risques culturels : L'exposition massive aux séries, réseaux sociaux et modes de consommation occidentaux ou asiatiques peut entraîner une forme d'acculturation, un recul de la pratique soignée des langues nationales (wolof, pulaar, sérère, diola, etc.) et l'adoption de comportements individualistes éloignés des valeurs traditionnelles de solidarité.",
+          "Paragraphe 2 — Le rayonnement culturel sénégalais : Grâce aux mêmes médias mondiaux et aux échanges internationaux, le Sénégal « donne » aussi au monde : rayonnement de la musique sénégalaise (mbalax, hip-hop dakarois), succès internationaux du cinéma et de la littérature sénégalais, prestige sportif des Lions de la Téranga et inscription du ceebu jën (thiéboudienne) au patrimoine culturel immatériel de l'UNESCO en 2021."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 4,
+        "type": "Approfondissement",
+        "titre": "Opportunités et défis du village planétaire pour la jeunesse sénégalaise",
+        "enonce": "La population du Sénégal est très jeune (plus de 60 % a moins de 25 ans). Présentez dans un tableau ou un texte structuré deux grandes opportunités et deux grands défis que la mondialisation offre à cette jeunesse, puis indiquez deux leviers pour réussir son insertion dans le monde actuel.",
+        "corrige_etapes": [
+          "Deux opportunités : 1) Accès mondial au savoir et aux formations (plateformes éducatives, bourses, langues étrangères) ; 2) Entrepreneuriat numérique et ouverture de marchés extérieurs permettant de travailler ou de vendre des services depuis le Sénégal.",
+          "Deux défis : 1) Chômage et concurrence internationale qui alimentent l'exode des cerveaux et les drames de l'émigration irrégulière ; 2) Inégalités d'accès au numérique et au financement entre jeunes urbains et jeunes ruraux.",
+          "Deux leviers de réussite : 1) Renforcer la formation professionnelle, scientifique et numérique adaptée aux besoins de l'économie ; 2) Soutenir l'entrepreneuriat local (agriculture modernisée, artisanat valorisé, start-ups) pour créer des emplois décents au Sénégal."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 5,
+        "type": "Sujet_Examen",
+        "titre": "Sujet type BFEM — Dissertation : La planète Terre est-elle vraiment un village ?",
+        "enonce": "Sujet de dissertation (type BFEM) :\n« Grâce aux progrès des transports et des télécommunications, la planète Terre est souvent comparée à un village planétaire. Pourtant, de nombreuses fractures rappellent que le monde reste profondément divisé. »\nAprès avoir montré les réalités qui justifient l'expression de « village planétaire », expliquez les limites de cette image et les conditions d'une mondialisation plus juste.",
+        "corrige_etapes": [
+          "Introduction : Accroche sur la formule de Marshall McLuhan (années 1960) et l'instantanéité des échanges actuels. Définition du « village planétaire » (interconnexion et compression espace-temps). Problématique : Dans quelle mesure la Terre fonctionne-t-elle aujourd'hui comme un village, et quelles fractures contredisent encore cette image ? Annonce du plan.",
+          "Partie I — Une planète effectivement interconnectée et interdépendante : 1) Révolution des transports (aviation, conteneurs) et des TIC (câbles sous-marins, Internet, mobile) qui abolissent les distances (ex. liens quotidiens entre le Sénégal et sa diaspora). 2) Interdépendance économique (firmes multinationales, commerce mondial) et échanges culturels intenses (sport, musique, rayonnement du Sénégal). 3) Destin écologique et sanitaire partagé (changement climatique, pandémies).",
+          "Transition : Toutefois, être connecté ne signifie pas vivre dans l'égalité et la concorde d'un véritable village.",
+          "Partie II — Un village fracturé qui appelle une citoyenneté mondiale : 1) Persistance des inégalités Nord-Sud et internes, ainsi que de la fracture numérique. 2) Durcissement des frontières pour les migrants pauvres contrastant avec la liberté des capitaux. 3) Conflits géopolitiques, nationalismes et replis identitaires. 4) Nécessité d'une gouvernance mondiale plus équitable (réforme de l'ONU, ODD) et d'une citoyenneté mondiale responsable.",
+          "Conclusion : La Terre est un village sur le plan technique et informationnel, mais pas encore sur le plan social et politique. L'enjeu du XXIe siècle est de transformer cette interconnexion en véritable solidarité internationale."
+        ],
+        "necessite_schema": false
+      },
+      {
+        "numero": 6,
+        "type": "Sujet_Examen",
+        "titre": "Sujet type BFEM — Commentaire de texte : Les paradoxes du village planétaire",
+        "enonce": "Document : Texte adapté d'un géographe contemporain :\n« En un clic, un jeune de Dakar échange en temps réel avec un ami à Paris, suit une conférence diffusée depuis Tokyo et découvre les dernières tendances culturelles du monde entier. Les marchandises traversent les océans en quelques jours. Pourtant, ce même monde connecté élève chaque année de nouveaux murs aux frontières, concentre plus de la moitié des richesses entre les mains d'une minorité et laisse des centaines de millions de personnes sans électricité ni accès fiable à Internet. La mondialisation rapproche les lieux, mais elle ne rapproche pas automatiquement les conditions de vie. »\n\nConsignes :\n1. Présentez la nature du document et son idée générale.\n2. Relevez dans le texte deux manifestations du « village planétaire » et trois limites qui nuancent cette image.\n3. Expliquez la dernière phrase du texte (« La mondialisation rapproche les lieux, mais elle ne rapproche pas automatiquement les conditions de vie ») en vous appuyant sur un exemple précis tiré de l'actualité ou du Sénégal.",
+        "corrige_etapes": [
+          "1. Nature et idée générale : Il s'agit d'un texte d'analyse géographique qui met en lumière les paradoxes du village planétaire : une forte interconnexion technique et culturelle coexistant avec de profondes inégalités et barrières.",
+          "2. Relevé dans le texte : Manifestations du village planétaire : 1) échanges instantanés à distance entre Dakar, Paris et Tokyo (TIC et culture mondiale) ; 2) circulation rapide des marchandises à travers les océans. Limites relevées : 1) élévation de nouveaux murs aux frontières ; 2) forte concentration des richesses mondiales entre les mains d'une minorité ; 3) persistance de centaines de millions de personnes privées d'électricité et d'Internet (fracture numérique).",
+          "3. Explication de la dernière phrase : La vitesse des avions et d'Internet réduit le temps de communication entre l'Afrique et l'Europe (les lieux sont proches), mais les niveaux de vie, d'accès aux soins, à l'emploi ou au haut débit restent très inégaux entre un pays développé du Nord et un pays en développement comme le Sénégal, ou même entre le centre de Dakar et un village enclavé de Kédougou. C'est pourquoi la mondialisation doit s'accompagner de politiques de développement et de solidarité."
+        ],
+        "necessite_schema": false
+      }
+    ],
+    "quiz": [
+      {
+        "question": "Qui a popularisé la notion de « village planétaire » dans les années 1960 ?",
+        "options": [
+          "Marshall McLuhan",
+          "Adam Smith",
+          "Christophe Colomb",
+          "Vasco de Gama"
+        ],
+        "correctIndex": 0,
+        "explanation": "Le penseur canadien Marshall McLuhan a forgé l'expression pour illustrer l'effet des médias modernes sur les distances."
+      },
+      {
+        "question": "Quel facteur principal explique l'impression de « rétrécissement » de la planète ?",
+        "options": [
+          "La dérive rapide des continents",
+          "L'accélération des transports et des télécommunications",
+          "La baisse de la population mondiale",
+          "La disparition des océans"
+        ],
+        "correctIndex": 1,
+        "explanation": "La vitesse des avions, des porte-conteneurs et d'Internet crée une compression de l'espace-temps."
+      },
+      {
+        "question": "Quels acteurs économiques organisent la production d'un même objet dans plusieurs pays du monde ?",
+        "options": [
+          "Les firmes multinationales (FMN)",
+          "Les communes rurales",
+          "Les bibliothèques scolaires",
+          "Les coopératives de quartier"
+        ],
+        "correctIndex": 0,
+        "explanation": "Les firmes multinationales fragmentent leurs chaînes de production à l'échelle mondiale pour optimiser leurs coûts."
+      },
+      {
+        "question": "Quel élément du patrimoine sénégalais a été inscrit au patrimoine culturel immatériel de l'UNESCO en 2021 ?",
+        "options": [
+          "Le ceebu jën (thiéboudienne)",
+          "Le Train Express Régional",
+          "L'autoroute Ila Touba",
+          "Le câble sous-marin ACE"
+        ],
+        "correctIndex": 0,
+        "explanation": "L'art culinaire du ceebu jën a été reconnu par l'UNESCO, illustrant le rayonnement culturel du Sénégal."
+      },
+      {
+        "question": "Quelle expression célèbre de Léopold Sédar Senghor résume l'idéal d'un échange culturel équilibré ?",
+        "options": [
+          "La main invisible du marché",
+          "Le rendez-vous du donner et du recevoir",
+          "Le plan quinquennal impératif",
+          "La zone blanche numérique"
+        ],
+        "correctIndex": 1,
+        "explanation": "Senghor défendait l'ouverture aux autres cultures tout en partageant la richesse des cultures africaines."
+      },
+      {
+        "question": "Quel paradoxe caractérise les frontières dans la mondialisation actuelle ?",
+        "options": [
+          "Elles sont fermées aux marchandises mais ouvertes sans visa à tout le monde",
+          "Elles s'ouvrent facilement aux capitaux et informations mais se durcissent pour les migrants pauvres",
+          "Elles n'existent plus sur aucun continent",
+          "Elles empêchent totalement la circulation d'Internet"
+        ],
+        "correctIndex": 1,
+        "explanation": "La fluidité des flux financiers contraste avec le renforcement des murs et des restrictions migratoires."
+      },
+      {
+        "question": "Pourquoi le changement climatique prouve-t-il que l'humanité partage un destin commun ?",
+        "options": [
+          "Parce qu'il ne touche qu'un seul pays",
+          "Parce que les émissions polluantes d'une région affectent le climat de toute la planète",
+          "Parce qu'il est causé uniquement par les collégiens",
+          "Parce qu'il n'a aucun effet sur l'Afrique"
+        ],
+        "correctIndex": 1,
+        "explanation": "L'atmosphère et les océans sont des biens communs : le réchauffement global affecte directement des régions vulnérables comme le Sahel et les côtes sénégalaises."
+      },
+      {
+        "question": "Qu'appelle-t-on l'« exode des cerveaux » pour un pays comme le Sénégal ?",
+        "options": [
+          "L'arrivée massive de touristes sur la Petite Côte",
+          "Le départ durable de diplômés et professionnels qualifiés (médecins, ingénieurs) vers les pays riches",
+          "La construction de nouvelles universités régionales",
+          "L'utilisation d'ordinateurs dans les collèges"
+        ],
+        "correctIndex": 1,
+        "explanation": "L'exode des cerveaux prive les pays en développement de compétences formées localement."
+      },
+      {
+        "question": "Que désigne le sigle ODD adopté par l'ONU pour l'horizon 2030 ?",
+        "options": [
+          "Organisations de Défense Douanière",
+          "Objectifs de Développement Durable",
+          "Opérateurs de Données Digitales",
+          "Offres de Dons Directs"
+        ],
+        "correctIndex": 1,
+        "explanation": "Les 17 Objectifs de Développement Durable fixent un cap mondial contre la pauvreté, les inégalités et la crise climatique."
+      },
+      {
+        "question": "Quelle opportunité majeure le village planétaire offre-t-il à la jeunesse sénégalaise ?",
+        "options": [
+          "L'accès mondial au savoir, aux formations numériques et à l'entrepreneuriat innovant",
+          "La suppression de tous les examens scolaires",
+          "La fin de toute concurrence économique",
+          "La gratuité automatique des billets d'avion"
+        ],
+        "correctIndex": 0,
+        "explanation": "Internet et l'ouverture internationale permettent aux jeunes d'apprendre, de créer des start-ups et de rayonner dans le monde."
+      },
+      {
+        "question": "Qu'est-ce que la citoyenneté mondiale ?",
+        "options": [
+          "Le fait de renoncer à sa nationalité sénégalaise",
+          "La conscience d'appartenir à une communauté humaine solidaire et responsable face aux défis planétaires",
+          "L'obligation de vivre sur un autre continent",
+          "L'appartenance exclusive à une firme multinationale"
+        ],
+        "correctIndex": 1,
+        "explanation": "La citoyenneté mondiale associe enracinement local et responsabilité solidaire envers la planète et autrui."
+      },
+      {
+        "question": "Quelle conclusion géographique nuance le mieux la question « La planète Terre, un village ? »",
+        "options": [
+          "La Terre n'est connectée par aucun réseau",
+          "La Terre est un village sur le plan technique des échanges, mais reste profondément divisée par les inégalités et les frontières",
+          "Tous les habitants de la Terre ont exactement le même niveau de vie",
+          "La mondialisation n'a aucun impact sur l'Afrique"
+        ],
+        "correctIndex": 1,
+        "explanation": "Une bonne analyse au BFEM distingue toujours l'interconnexion technique réelle des fractures sociales et politiques persistantes."
+      }
+    ],
+    "fiche_memo": [
+      "« Village planétaire » (Marshall McLuhan, années 1960) : image désignant le rapprochement des sociétés par les transports rapides et les TIC (compression espace-temps).",
+      "Interdépendance économique : mondialisation des échanges, firmes multinationales, division internationale du travail et rôle actif des diasporas (transferts vers le Sénégal).",
+      "Échanges culturels : double mouvement entre risque d'uniformisation (culture de masse dominante) et métissage / rayonnement des cultures africaines (mbalax, cinéma, thiéboudienne à l'UNESCO).",
+      "Limites du village planétaire : fortes inégalités de richesse Nord-Sud et internes, fracture numérique et marginalisation de certains espaces ruraux.",
+      "Paradoxe des frontières : libre circulation des capitaux et données, mais durcissement des visas et des murs pour les migrants vulnérables.",
+      "Divisions géopolitiques : guerres, terrorisme, rivalités entre puissances et replis identitaires contredisent l'harmonie villageoise.",
+      "Jeunesse sénégalaise (> 60 % de moins de 25 ans) : opportunités (savoir mondial, start-ups, ouverture) mais défis (chômage, exode des cerveaux, émigration irrégulière).",
+      "Citoyenneté mondiale : solidarité internationale, protection de l'environnement, Objectifs de Développement Durable (ODD) et enracinement dans la téranga."
+    ],
+    "lexique": [
+      {
+        "terme": "Village planétaire",
+        "definition": "Expression de Marshall McLuhan désignant le sentiment de proximité mondiale créé par la vitesse des médias, des télécommunications et des transports."
+      },
+      {
+        "terme": "Mondialisation",
+        "definition": "Processus d'intensification et d'interdépendance des échanges économiques, financiers, humains et culturels à l'échelle de la planète."
+      },
+      {
+        "terme": "Compression de l'espace-temps",
+        "definition": "Réduction spectaculaire du temps nécessaire pour parcourir les distances ou transmettre une information grâce au progrès technique."
+      },
+      {
+        "terme": "Firme multinationale (FMN)",
+        "definition": "Grande entreprise qui implante ses filiales et organise sa production ou sa vente dans plusieurs pays à travers le monde."
+      },
+      {
+        "terme": "Uniformisation culturelle",
+        "definition": "Tendance à la standardisation des modes de vie, de consommation et des références culturelles sous l'influence des modèles dominants."
+      },
+      {
+        "terme": "Métissage culturel",
+        "definition": "Rencontre et enrichissement réciproque de plusieurs cultures donnant naissance à de nouvelles créations originales."
+      },
+      {
+        "terme": "Diaspora",
+        "definition": "Ensemble des ressortissants d'un pays vivant à l'étranger tout en conservant des liens familiaux, économiques et culturels avec leur pays d'origine."
+      },
+      {
+        "terme": "Exode des cerveaux",
+        "definition": "Émigration durable de travailleurs hautement qualifiés (médecins, ingénieurs, chercheurs) des pays en développement vers les pays développés."
+      },
+      {
+        "terme": "Citoyenneté mondiale",
+        "definition": "Conscience d'appartenir à une communauté humaine partageant un destin commun et impliquant des responsabilités écologiques et solidaires."
+      },
+      {
+        "terme": "Objectifs de Développement Durable (ODD)",
+        "definition": "Programme de 17 objectifs adoptés par l'ONU pour 2030 visant à réduire la pauvreté, protéger la planète et garantir la paix et la prospérité."
+      }
+    ],
+    "flashcards": [
+      {
+        "tag": "Concept clé",
+        "front": "Qui a créé l'expression « village planétaire » et que signifie-t-elle ?",
+        "back": "Marshall McLuhan (années 1960) : l'abolition des distances par les médias et transports donne l'impression que l'humanité vit dans un même village."
+      },
+      {
+        "tag": "Économie",
+        "front": "Comment les firmes multinationales participent-elles au village planétaire ?",
+        "back": "Elles fragmentent la production d'un même bien sur plusieurs continents (conception, matières premières, composants, assemblage et vente)."
+      },
+      {
+        "tag": "Culture",
+        "front": "Quelles sont les deux faces de la mondialisation culturelle ?",
+        "back": "Un risque d'uniformisation autour des modèles dominants, mais aussi le métissage et le rayonnement international des cultures africaines (musique, cinéma, thiéboudienne)."
+      },
+      {
+        "tag": "Limites",
+        "front": "Quel paradoxe observe-t-on à propos des frontières dans le monde actuel ?",
+        "back": "Les frontières s'ouvrent aux capitaux, aux marchandises et aux données, mais se durcissent pour les migrants pauvres."
+      },
+      {
+        "tag": "Jeunesse",
+        "front": "Citez deux opportunités et deux défis de la mondialisation pour la jeunesse sénégalaise.",
+        "back": "Opportunités : accès au savoir mondial et entrepreneuriat numérique. Défis : chômage face à la concurrence, exode des cerveaux et émigration irrégulière."
+      },
+      {
+        "tag": "Citoyenneté",
+        "front": "Qu'implique la citoyenneté mondiale au quotidien ?",
+        "back": "Agir localement en pensant globalement : préserver l'environnement, lutter contre la désinformation, respecter la diversité et soutenir les ODD."
+      }
+    ],
+    "metadata_future": {
+      "wolof_pret": false
+    }
   },
   {
     "id": "3eme-hist-02-capitalisme-societe",

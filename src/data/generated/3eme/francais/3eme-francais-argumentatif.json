@@ -1,91 +1,145 @@
 {
   "id": "3eme-francais-argumentatif",
   "niveau": "3eme",
-  "serie": "Tronc Commun",
+  "serie": "Collège — BFEM",
   "matiere": "francais",
   "numero_chapitre": 9,
   "titre_chapitre": "Le texte argumentatif et la rédaction au BFEM",
   "duree_heures": 4,
+  "partie": "Partie 3 : Expression écrite",
+  "resume_court": "Synthèse complète sur l'argumentation et l'épreuve de Composition française au BFEM : maîtriser thème, thèse, arguments et exemples, manier les connecteurs logiques, bâtir une rédaction solide de l'introduction à la conclusion et réussir selon les critères du correcteur.",
   "objectifs_pedagogiques": [
-    "Distinguer clairement le theme, la these, les arguments et les exemples dans un texte argumentatif.",
-    "Structurer rigoureusement un paragraphe argumentatif autour d'une idee directrice.",
-    "Maitriser l'utilisation des connecteurs logiques pour assurer la cohesion du discours.",
-    "Rediger une introduction et une conclusion efficaces conformes aux attente du BFEM."
+    "Distinguer avec précision le thème, la thèse défendue, la thèse réfutée, les types d'arguments et les exemples dans tout texte argumentatif.",
+    "Employer avec justesse et variété les connecteurs logiques (addition, cause, conséquence, opposition, concession, illustration).",
+    "Construire une rédaction argumentative complète conforme aux exigences de la Composition française au BFEM.",
+    "Appliquer la méthode du paragraphe argumenté (Argument + Explication + Exemple) et soigner les transitions.",
+    "Maîtriser la gestion du temps, le barème officiel et la grille de relecture le jour de l'examen du BFEM."
   ],
   "prerequis": [
-    "Connaitre les types de textes etudies en classe de quatrieme (narratif, descriptif, injonctif).",
-    "Savoir reperer le point de vue d'un locuteur dans un texte d'opinion.",
-    "Maitriser l'accord des participes passes et la ponctuation de base."
+    "Reconnaître les différents types de textes (narratif, descriptif, explicatif, argumentatif).",
+    "Savoir repérer le point de vue d'un locuteur dans un court texte d'opinion.",
+    "Maîtriser la ponctuation de base et les accords grammaticaux courants."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Quelle différence existe-t-il entre le thème et la thèse d'un texte argumentatif ?",
+      "options": [
+        "Le thème est l'avis de l'auteur ; la thèse est le sujet général",
+        "Le thème est le sujet général ; la thèse est la position précise défendue par l'auteur sur ce sujet",
+        "Il n'y a aucune différence entre les deux",
+        "La thèse se trouve uniquement dans les contes"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le thème désigne le domaine général (ex. : le sport), tandis que la thèse est l'opinion défendue (ex. : le sport renforce la cohésion des jeunes)."
+    },
+    {
+      "question": "Lequel de ces connecteurs logiques exprime la concession ou l'opposition ?",
+      "options": [
+        "Par conséquent",
+        "En effet",
+        "Néanmoins",
+        "De plus"
+      ],
+      "correctIndex": 2,
+      "explanation": "« Néanmoins » (comme « cependant » ou « toutefois ») introduit une opposition ou une nuance par rapport à l'idée précédente."
+    },
+    {
+      "question": "Sur une copie de Composition française au BFEM, quel élément valorise le plus un argument ?",
+      "options": [
+        "Le répéter trois fois avec les mêmes mots",
+        "L'expliquer clairement et l'illustrer par un exemple précis et vérifiable",
+        "L'écrire en lettres majuscules",
+        "Le placer dans la conclusion sans explication"
+      ],
+      "correctIndex": 1,
+      "explanation": "Un argument convaincant s'appuie toujours sur une explication logique suivie d'un exemple concret (méthode A-E-E)."
+    }
   ],
   "sections": [
     {
-      "titre": "1. Architecture d’un paragraphe argumentatif",
+      "titre": "1. Comprendre les rouages du texte argumentatif",
       "explication_complete": [
-        "Dans l'epreuve de francais du BFEM, la maitrise du texte argumentatif est fondamentale, qu'il s'agisse d'une question de comprehension sur un texte d'auteur ou de la production ecrite. Le paragraphe argumentatif constitue la brique elementaire de toute demonstration. Il ne s'agit pas d'aligner des idees de maniere desordonnee, mais de batir une forteresse logique inattaquable.",
-        "Un paragraphe argumentatif standard se compose d'une structure tripartite bien precise : l'affirmation de l'idee (l'argument), l'explication ou la justification de cette idee, et enfin l'illustration par un exemple concret. Cette methode garantit la clarte et la puissance persuasive du propos."
-      ],
-      "encadres": [
-        {
-          "type": "REGLE",
-          "titre": "La regle d'or du paragraphe argumentatif",
-          "contenu": "Tout argument avance doit imperativement etre suivi d'une explication et d'un exemple precis. Un argument seul reste une assertion gratuite, non recevable dans une copie d'examen."
-        },
-        {
-          "type": "METHODE",
-          "titre": "Comment batir son paragraphe (Methode AEA)",
-          "contenu": "1. Annoncer l'argument : enoncer clairement l'idee principale du paragraphe.\n2. Expliquer l'argument : developper, analyser ou justifier le 'pourquoi' de cet argument.\n3. Illustrer par un exemple : ancrer l'idee dans le reel (fait d'actualite, situation vecue, reference culturelle)."
-        }
-      ],
-      "formules": [
-        "Argument + Explication + Exemple = Paragraphe argumentatif valide"
-      ]
-    },
-    {
-      "titre": "2. Les composantes fondamentales : Theme, These, Arguments et Exemples",
-      "explication_complete": [
-        "Pour analyser un texte argumentatif ou rediger une dissertation, l'eleve de troisieme doit operer une distinction rigoureuse entre quatre notions cles qui structurent toute communication persuasive.",
-        "Le theme est le sujet general dont parle le texte (par exemple : l'exode rural, la scolarisation des filles, l'usage des reseaux sociaux). La these represente la position precise, l'avis ou le jugement que l'auteur soutient a propos de ce theme. Les arguments sont les raisons abstraites ou logiques qui appuient cette these. Enfin, les exemples sont des faits concrets, des chiffres ou des citations qui prouvent la veracite des arguments."
+        "Argumenter, c'est défendre une opinion (une thèse) afin de convaincre un lecteur par la raison ou de le persuader en faisant appel à sa sensibilité. Au BFEM, la maîtrise du texte argumentatif est doublement essentielle : elle aide à répondre aux questions de compréhension de texte et elle constitue le cœur de l'épreuve de Composition française (rédaction).",
+        "Tout texte argumentatif repose sur quatre composantes fondamentales qu'il faut savoir distinguer sans hésitation. Le thème est le sujet général abordé (par exemple : l'usage des réseaux sociaux, la scolarisation des filles, la propreté des villes). La thèse défendue est la prise de position précise de l'auteur sur ce thème. Parfois, l'auteur mentionne aussi une thèse adverse (ou thèse réfutée) pour mieux la contredire ensuite.",
+        "Pour soutenir sa thèse, l'auteur avance des arguments, c'est-à-dire des raisons générales et logiques. En classe de 3ème, on rencontre quatre grands types d'arguments : l'argument logique (fondé sur une relation de cause à effet), l'argument d'expérience (tiré de l'observation de la vie quotidienne), l'argument par les valeurs (fondé sur la justice, la solidarité, le respect) et l'argument d'autorité (qui s'appuie sur la parole d'un spécialiste, d'un proverbe ou d'un écrivain reconnu).",
+        "Enfin, les exemples viennent concrétiser chaque argument. Un exemple peut être un fait d'actualité, une situation vécue au Sénégal (au collège, dans un quartier, sur un terrain de navétanes), un chiffre fiable ou une référence littéraire. Rappelez-vous toujours cette règle : un argument est une idée générale, tandis qu'un exemple est un cas particulier qui sert de preuve."
       ],
       "encadres": [
         {
           "type": "EXEMPLE_RESOLU",
-          "titre": "Illustration des notions cles",
-          "contenu": "Theme : Les nouvelles technologies.\nThese : Les reseaux sociaux derobent le temps d'etude des jeunes.\nArgument : L'addiction numerique reduit la concentration des eleves.\nExemple : Selon une enquete recente a Dakar, les collegiens passent en moyenne quatre heures par jour sur TikTok au detriment des devoirs."
+          "titre": "Décomposer une argumentation sur les réseaux sociaux",
+          "contenu": "- Thème : Les réseaux sociaux chez les collégiens.\n- Thèse défendue : Un usage non contrôlé des réseaux sociaux nuit aux résultats scolaires.\n- Argument : Le temps passé sur les écrans réduit la concentration et le temps consacré aux devoirs.\n- Exemple : De nombreux élèves de 3ème veillent tard sur des vidéos courtes et peinent ensuite à rester attentifs pendant le cours de mathématiques du lendemain matin."
         },
         {
           "type": "ATTENTION",
-          "titre": "Confusion frequente entre argument et exemple",
-          "contenu": "Ne confondez jamais une idee generale (argument) avec un cas particulier (exemple). Un exemple commence souvent par des expressions telles que 'Ainsi', 'Par exemple', 'Tel est le cas de'."
+          "titre": "Ne pas confondre argument et exemple",
+          "contenu": "Un exemple seul ne remplace jamais un argument. Écrire simplement « Mon voisin Moussa a réussi son BFEM grâce à la bibliothèque » ne suffit pas : il faut d'abord formuler l'argument général (« La fréquentation des bibliothèques favorise la réussite scolaire en offrant un cadre calme et des ouvrages variés »), puis citer l'exemple."
         }
       ],
       "formules": []
     },
     {
-      "titre": "3. Le role strategique des connecteurs logiques",
+      "titre": "2. Maîtriser les connecteurs logiques et la progression du raisonnement",
       "explication_complete": [
-        "Les connecteurs logiques sont les articulations de la pensee. Sans eux, le texte argumentatif perd sa fluidite et le correcteur peine a suivre le cheminement intellectuel du candidat. Ils indiquent les relations de cause, de consequence, d'opposition, de concession ou de transition.",
-        "A l'ecrit du BFEM, l'utilisation variee et pertinente des connecteurs logiques est un critere majeur d'evaluation de la langue. Il convient d'eviter la repetition excessive de 'donc' ou de 'mais' en variant le vocabulaire connectif."
+        "Les connecteurs logiques sont les panneaux de signalisation d'un texte argumentatif. Ils indiquent au lecteur le chemin exact que suit votre pensée : ajoutez-vous une nouvelle idée ? Donnez-vous une cause ou une conséquence ? Introduisez-vous une nuance ou une opposition ? Sans connecteurs bien choisis, même de bonnes idées paraissent décousues et perdent leur force de conviction.",
+        "En rédaction au BFEM, il est très important de varier ses connecteurs logiques. De nombreux candidats répètent sans cesse « et », « mais » ou « donc » d'un bout à l'autre de la copie. Remplacer ces mots trop fréquents par des termes précis (« en outre », « toutefois », « par conséquent », « en effet », « certes... mais ») améliore immédiatement la fluidité et la qualité de la langue.",
+        "Parmi les stratégies argumentatives les plus efficaces en 3ème figure la concession. Faire une concession consiste à reconnaître d'abord une part de vérité dans l'opinion adverse (avec « certes », « il est vrai que », « bien que »), avant de réaffirmer avec plus de force son propre point de vue (avec « mais », « cependant », « toutefois », « néanmoins »). Cette tournure prouve au correcteur que vous réfléchissez avec mesure et intelligence.",
+        "Veillez toutefois à ne pas accumuler les connecteurs inutilement : un connecteur n'a de valeur que s'il correspond vraiment au lien logique entre les deux phrases. Relisez toujours vos articulations pour vérifier qu'un « donc » introduit bien une conséquence et qu'un « car » ou un « en effet » introduit bien une cause ou une justification."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "Classification des connecteurs logiques essentiels",
-          "contenu": "- Pour additionner : De plus, en outre, par ailleurs, d'une part... d'autre part.\n- Pour opposer : Cependant, neanmoins, en revanche, toutefois, alors que.\n- Pour exprimer la cause : Car, en effet, etant donne que, sous pretexte que.\n- Pour exprimer la consequence : Par consequent, ainsi, des lors, c'est pourquoi."
+          "titre": "Boîte à outils des connecteurs logiques (BFEM)",
+          "contenu": "- Classer / Additionner : Tout d'abord, ensuite, de plus, en outre, par ailleurs, enfin.\n- Expliquer / Cause : Car, en effet, parce que, puisque, grâce à, à cause de.\n- Conséquence : Donc, ainsi, par conséquent, c'est pourquoi, dès lors.\n- Opposition / Nuance : Mais, cependant, toutefois, néanmoins, en revanche, pourtant.\n- Concession : Certes... mais ; il est vrai que... cependant ; bien que (+ subjonctif).\n- Illustrer / Conclure : Par exemple, ainsi, tel est le cas de / En somme, en définitive, pour conclure."
+        },
+        {
+          "type": "METHODE",
+          "titre": "Réussir une concession en une phrase",
+          "contenu": "Structure modèle : « Certes, [argument adverse reconnu], mais [votre argument plus fort]. »\nExemple : « Certes, les supermarchés offrent un cadre climatisé et moderne, mais les marchés traditionnels comme Sandaga ou Tilène restent irremplaçables par leur chaleur humaine et la fraîcheur des produits locaux. »"
         }
       ],
       "formules": []
     },
     {
-      "titre": "4. L'art de l'introduction et de la conclusion au BFEM",
+      "titre": "3. Construire une rédaction argumentative complète pour le BFEM",
       "explication_complete": [
-        "L'introduction et la conclusion sont les vitrines de votre copie. Une introduction reussie capte l'attention du correcteur et presente clairement la problematique. Elle se compose generalement de trois mouvements : l'amenee du sujet (generalite), la pose du sujet (citation de la these ou presentation du probleme) et l'annonce du plan.",
-        "La conclusion, quant a elle, dresse le bilan synthetique des parties developpees et s'ouvre sur une perspective elargie (ouverture) qui donne a flechir sur une question connexe."
+        "Lors de l'épreuve de Composition française au BFEM (qui dure généralement 2 heures), le candidat a souvent le choix entre un sujet de réflexion (texte argumentatif ou dissertation) et un sujet d'imagination. Si vous choisissez le sujet argumentatif, suivez toujours une démarche méthodique en quatre étapes : analyser le sujet, rassembler et classer ses idées au brouillon, rédiger au propre en respectant la mise en page, puis relire attentivement.",
+        "Au brouillon, tracez deux colonnes si le sujet invite à nuancer (ex. : « Atouts / Dangers » ou « Part de vérité / Limites »), ou deux rubriques si le sujet est thématique (ex. : « Causes / Solutions »). Notez vos idées en vrac, sélectionnez les deux meilleurs arguments par partie et associez immédiatement à chacun un exemple précis. Ne rédigez pas tout le développement au brouillon : vous manqueriez de temps. Seuls le plan détaillé, l'introduction et la conclusion doivent être entièrement préparés au brouillon.",
+        "Dans le développement, respectez scrupuleusement la règle « une idée = un paragraphe ». Chaque paragraphe suit la progression A-E-E (Argument + Explication + Exemple) et commence par un alinéa et un connecteur logique. Entre vos grandes parties, sautez une ligne et rédigez une transition claire.",
+        "L'introduction présente le thème par une amorce concrète, pose le problème sous forme de question et annonce les étapes du devoir. La conclusion dresse le bilan des arguments développés, répond clairement à la question initiale et propose une ouverture simple. Cette architecture claire permet au correcteur de suivre votre raisonnement du début à la fin sans effort."
       ],
       "encadres": [
         {
           "type": "METHODE",
-          "titre": "Rediger une introduction type BFEM",
-          "contenu": "1. Amenee : Partir d'un fait historique, litteraire ou d'une constation generale sur la societe.\n2. Pose : Introduire le texte ou le sujet et formuler clairement la problematique.\n3. Annonce du plan : Indiquer brievement les grandes etapes de la reflexion."
+          "titre": "Répartition idéale du temps (Épreuve de 2 heures)",
+          "contenu": "- 0 à 25 min : Choix du sujet, analyse des mots-clés, recherche d'arguments/exemples et plan détaillé au brouillon.\n- 25 à 40 min : Rédaction au brouillon de l'introduction et de la conclusion.\n- 40 à 105 min : Rédaction soignée au propre (introduction, développement, transitions, conclusion).\n- 105 à 120 min : Relecture méthodique (sens, accords, ponctuation, orthographe)."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Transformer des notes de brouillon en paragraphe rédigé",
+          "contenu": "Brouillon : « Idée : sport = santé + lutte contre sédentarité. Exemple : navétanes et footing sur la Corniche. »\nParagraphe rédigé : « En premier lieu, la pratique régulière d'une activité sportive est indispensable pour préserver la santé des adolescents. En effet, l'exercice physique renforce le cœur, lutte contre la sédentarité liée aux écrans et évacue le stress accumulé pendant les semaines de cours. Ainsi, les jeunes qui participent aux tournois de navétanes ou qui courent en groupe le week-end développent une meilleure endurance et abordent leurs études avec plus de dynamisme. »"
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "4. Réussir le jour de l'épreuve de Composition française au BFEM",
+      "explication_complete": [
+        "Pour obtenir une excellente note en Composition française au BFEM, il est utile de connaître précisément ce que les correcteurs évaluent. La note sur 20 repose habituellement sur quatre critères complémentaires : la compréhension du sujet (absence de hors-sujet et respect de la consigne), la richesse et la pertinence des idées (arguments variés et exemples concrets), l'organisation du devoir (introduction, paragraphes cohérents, transitions, conclusion) et la correction de la langue (orthographe, grammaire, vocabulaire, ponctuation et présentation).",
+        "Une copie contenant de bonnes idées peut perdre plusieurs points si elle est truffée de fautes d'accord ou mal ponctuée. Les erreurs les plus fréquentes en 3ème concernent les homophones grammaticaux (« a/à », « et/est », « son/sont », « ce/se », « ces/ses », « ou/où »), l'accord du verbe avec un sujet éloigné ou inversé, l'accord du participe passé avec « être » et « avoir », et la confusion entre l'infinitif en « -er » et le participe passé en « -é » (astuce : remplacer le verbe par « vendre » ou « vendu »).",
+        "La ponctuation mérite également toute votre attention. Évitez les phrases interminables de huit lignes reliées seulement par des virgules : une phrase claire exprime une seule idée principale et se termine par un point. Utilisez la virgule pour aérer les compléments et les connecteurs, le point d'interrogation pour la problématique, et les guillemets pour citer un proverbe ou une phrase du sujet.",
+        "Enfin, soignez la lisibilité matérielle de votre copie : écriture régulière, marges respectées, alinéas bien marqués, lignes sautées entre les grandes parties et zéro rature sale (si vous vous trompez, barrez proprement d'un seul trait à la règle). Une copie agréable à lire dispose toujours favorablement le correcteur."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "La grille de relecture en 5 points avant de rendre sa copie",
+          "contenu": "1. Ai-je bien répondu à la question exacte du sujet (zéro hors-sujet) ?\n2. Mon devoir a-t-il une introduction, des paragraphes A-E-E, une transition et une conclusion ?\n3. Ai-je vérifié les accords sujet-verbe et les participes passés (-é / -er) ?\n4. Ai-je vérifié les homophones (a/à, et/est, ce/se, ces/ses, ou/où) ?\n5. Mes phrases sont-elles bien ponctuées et ma copie proprement présentée ?"
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "L’astuce infaillible pour -é / -er",
+          "contenu": "Pour ne plus jamais confondre l'infinitif (-er) et le participe passé (-é), remplacez le verbe du 1er groupe par un verbe du 3ème groupe comme « prendre / pris » ou « vendre / vendu ». Exemple : « Il veut réussir à protég... l'environnement » -> « à vendre » (infinitif) -> « protéger »."
         }
       ],
       "formules": []
@@ -95,150 +149,295 @@
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Identification des elements de l'argumentation",
-      "enonce": "Lisez l'extrait suivant : 'La lecture des livres papier doit etre preservee a l'ere du numerique. En effet, elle offre un confort visuel inegable que les ecrans ne peuvent garantir. Des etudes ophtalmologiques menees dans les lycees de Saint-Louis ont montre que la fatigue oculaire est nettement moindre sur le papier.' Identifiez le theme, la these, l'argument et l'exemple.",
+      "titre": "Identifier thème, thèse, argument et exemple",
+      "enonce": "Lisez attentivement cet extrait : « La lecture des livres papier doit être préservée à l'ère du numérique. En effet, le livre imprimé offre un confort visuel et une concentration profonde que les écrans lumineux, sans cesse interrompus par des notifications, ne permettent pas toujours. Ainsi, dans plusieurs collèges de Saint-Louis, les élèves qui révisent sur des manuels papier déclarent ressentir moins de fatigue oculaire et retenir plus durablement leurs leçons. »\nRelevez avec précision : 1. Le thème. 2. La thèse défendue. 3. L'argument. 4. L'exemple.",
       "corrige_etapes": [
-        "1. Theme : La lecture des livres papier face au numerique.",
-        "2. These : La lecture sur papier doit imperativement etre preservee.",
-        "3. Argument : La lecture papier offre un confort visuel superieur aux ecrans.",
-        "4. Exemple : Les etudes ophtalmologiques menees dans les lycees de Saint-Louis montrant la diminution de la fatigue oculaire."
+        "1. Thème : La lecture sur papier face aux écrans numériques.",
+        "2. Thèse défendue : La lecture des livres papier doit être préservée malgré l'essor du numérique.",
+        "3. Argument : Le livre imprimé assure un meilleur confort visuel et une concentration plus profonde sans distractions.",
+        "4. Exemple : Le constat fait dans plusieurs collèges de Saint-Louis où les élèves révisant sur papier ont moins de fatigue oculaire et mémorisent mieux."
       ],
       "necessite_schema": false
     },
     {
       "numero": 2,
       "type": "Application",
-      "titre": "Insertion de connecteurs logiques",
-      "enonce": "Completez les espaces vides par le connecteur logique adapte parmi : 'Cependant', 'En effet', 'Par consequent', 'De plus'. Texte : 'Le sport est indispensable pour la sante des jeunes. (a)..., il permet de lutter contre la sementarite. (b)..., il favorise la cohésion sociale a travers les navetanes. (c)..., certains jeunes delaissent les terrains de quartier au profit des jeux video. (d)..., il est urgent de reactiver les associations sportives de quartier.'",
+      "titre": "Insérer les bons connecteurs logiques",
+      "enonce": "Complétez le texte suivant avec le connecteur adapté parmi : « Cependant », « En effet », « Par conséquent », « De plus ».\n« Le sport est indispensable pour l'épanouissement des jeunes. (a) ...................., il permet de lutter contre la sédentarité et de rester en bonne santé. (b) ...................., il renforce la fraternité dans les quartiers grâce aux tournois de navétanes. (c) ...................., de nombreux collégiens délaissent aujourd'hui les terrains de sport au profit des écrans. (d) ...................., il est urgent d'encourager davantage les activités sportives à l'école et dans les communes. »",
       "corrige_etapes": [
-        "1. Espace (a) : 'En effet' (justification de l'idee precedente).",
-        "2. Espace (b) : 'De plus' (ajout d'un nouvel argument positif).",
-        "3. Espace (c) : 'Cependant' (marquage d'une opposition avec la realite observee).",
-        "4. Espace (d) : 'Par consequent' (deduction logique et recommandation finale)."
+        "(a) « En effet » : introduit la première explication/justification de l'idée principale.",
+        "(b) « De plus » : ajoute un second argument positif (cohésion sociale).",
+        "(c) « Cependant » : introduit une opposition avec un constat négatif actuel.",
+        "(d) « Par conséquent » : introduit la conséquence logique et la recommandation finale."
       ],
       "necessite_schema": false
     },
     {
       "numero": 3,
       "type": "Approfondissement",
-      "titre": "Redaction d'un paragraphe argumentatif autonome",
-      "enonce": "Redigez un paragraphe argumentatif complet d'une dizaine de lignes repondant a la question suivante : 'Les marches traditionnels resistent-ils encore a la concurrence des supermarches a Dakar ?' Veillez a respecter la structure Argument - Explication - Exemple.",
+      "titre": "Rédiger un paragraphe argumenté autonome (Méthode A-E-E)",
+      "enonce": "Rédigez un paragraphe argumenté complet de 8 à 10 lignes pour répondre à la question suivante : « Pourquoi les marchés traditionnels sénégalais (Sandaga, Tilène, marché central de Kaolack) résistent-ils encore face aux supermarchés modernes ? » Respectez strictement la structure Argument + Explication + Exemple et utilisez au moins deux connecteurs logiques.",
       "corrige_etapes": [
-        "1. Formuler l'argument principal : Les marches traditionnels conservent une place centrale malgre l'essor des grandes surfaces.",
-        "2. Rediger l'explication : Mettre en avant la proximite culturelle, la possibilite de marchandage et la fraicheur des produits locaux.",
-        "3. Ajouter un exemple precis : Mentionner le marche de Sandaga ou de Tilene et l'attachement des menageres dakaroises.",
-        "4. Verifier la cohesion grace aux connecteurs logiques."
+        "Étape 1 — Argument : Les marchés traditionnels conservent la préférence de nombreuses familles grâce à leur convivialité et à leur souplesse économique.",
+        "Étape 2 — Explication : Mettre en valeur le contact humain, la possibilité de négocier les prix en FCFA et la fraîcheur quotidienne des produits locaux.",
+        "Étape 3 — Exemple : Citer le marché Tilène à Dakar ou le marché central de Kaolack.",
+        "Paragraphe modèle : « Tout d'abord, les marchés traditionnels continuent d'attirer de nombreuses familles sénégalaises parce qu'ils allient proximité humaine et accessibilité financière. En effet, contrairement aux supermarchés où les prix sont fixes et les échanges impersonnels, le marché de quartier permet de discuter chaleureusement avec les commerçants, de marchander selon son budget en FCFA et de choisir des produits frais arrivés le matin même des champs ou de la mer. Ainsi, au marché Tilène à Dakar comme au marché central de Kaolack, les ménagères retrouvent chaque jour leurs vendeurs habituels qui leur accordent parfois un petit supplément ou un crédit de confiance. Par conséquent, loin d'être dépassés, ces lieux vivants demeurent un pilier économique et social de nos villes. »"
       ],
       "necessite_schema": false
     },
     {
       "numero": 4,
-      "type": "Sujet_Examen",
-      "titre": "Sujet type BFEM : Production ecrite argumentee",
-      "enonce": "Sujet : 'Certaines personnes pensent que l'utilisation des langues nationales (wolof, pulaar, seereer, etc.) dans l'enseignement public au Senegal est un frein a l'ouverture internationale, tandis que d'autres y voient le socle indispensable du developpement. Redigez une argumentation argumentee de vingt lignes developpant votre point de vue personnel.'",
+      "type": "Approfondissement",
+      "titre": "Corriger et améliorer un paragraphe type BFEM",
+      "enonce": "Voici un brouillon d'élève comportant 5 erreurs (orthographe, homophones, accord et connecteur mal choisi) : « Les jeune doivent protégé leur école car c'est leur deuxième maison. En effet, certains élèves abîme les tables-bancs et écrivent sur les murs. Il faut donc sensibiliser tout le monde a respecter le matériel scolaire. »\n1. Repérez et corrigez les 5 erreurs.\n2. Réécrivez le paragraphe corrigé en ajoutant un exemple concret.",
       "corrige_etapes": [
-        "1. Etape 1 : Rediger une introduction presentant le debat sur l'education bilingue au Senegal et annoncant votre position.",
-        "2. Etape 2 : Developper un premier paragraphe argumentatif defendant l'enracinement culturel et la facilitation des apprentissages precoces grace aux langues nationales.",
-        "3. Etape 3 : Developper un second paragraphe abordant l'importance complementaire des langues partenaires (francais, anglais) pour l'insertion mondiale.",
-        "4. Etape 4 : Rediger une conclusion synthetique qui etablit l'equilibre necessaire entre ancrage local et ouverture globale."
+        "1. Les 5 erreurs corrigées : (1) « Les jeune » -> « Les jeunes » (accord au pluriel) ; (2) « doivent protégé » -> « doivent protéger » (infinitif après « doivent ») ; (3) « En effet » -> « Cependant » ou « Pourtant » (relation d'opposition, pas de justification !) ; (4) « certains élèves abîme » -> « certains élèves abîment » (accord sujet-verbe au pluriel) ; (5) « a respecter » -> « à respecter » (préposition « à » avec accent).",
+        "2. Version corrigée et enrichie avec un exemple : « Les jeunes doivent protéger leur école, car c'est leur deuxième maison. Cependant, certains élèves abîment les tables-bancs et écrivent sur les murs, ce qui dégrade les conditions d'apprentissage de toute la classe. Par exemple, lorsqu'un tableau est rayé ou qu'une porte est cassée, les cours deviennent plus difficiles à suivre et l'établissement doit dépenser des sommes importantes en réparations. Il faut donc sensibiliser tout le monde à respecter le matériel scolaire au quotidien. »"
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "Composition française BFEM : La solidarité dans la société moderne",
+      "enonce": "Sujet : « Certains observateurs affirment que la solidarité et l'entraide (la teranga) tendent à disparaître dans la société moderne au profit de l'égoïsme. Partagez-vous ce point de vue ? »\nRédigez une Composition française complète et soignée (introduction, deux parties argumentées avec exemples, transition et conclusion).",
+      "corrige_etapes": [
+        "Introduction modèle : Depuis des générations, le Sénégal est reconnu pour ses valeurs d'hospitalité, de partage et de solidarité, incarnées par la célèbre teranga. Pourtant, face aux bouleversements de la vie moderne, certains estiment aujourd'hui que l'entraide reculerait devant l'individualisme et l'égoïsme. La solidarité est-elle réellement en voie de disparition dans notre société actuelle ? Nous verrons d'abord que certains comportements modernes fragilisent effectivement l'esprit de partage, avant de montrer que la solidarité demeure bien vivante et se réinvente chaque jour.",
+        "Partie I — Les facteurs qui affaiblissent parfois la solidarité : D'une part, il faut reconnaître que les conditions de vie actuelles rendent parfois les relations plus distantes, surtout dans les grandes villes. En effet, la cherté de la vie, la longueur des trajets professionnels et la pression quotidienne laissent moins de temps aux habitants pour rendre visite à leurs voisins ou partager leurs repas comme autrefois. Dans certains quartiers urbains récents, il arrive que des voisins habitant le même immeuble connaissent à peine leurs prénoms. De plus, l'attachement excessif aux biens matériels et aux écrans pousse parfois les jeunes à se replier sur eux-mêmes. Un adolescent absorbé par son téléphone peut ainsi oublier de saluer les aînés ou d'aider un camarade en difficulté.",
+        "Transition et Partie II — La vitalité permanente de l'entraide : Cependant, ce constat inquiétant ne doit pas masquer les innombrables preuves de générosité qui continuent d'animer la société sénégalaise. D'autre part, la solidarité reste profondément ancrée dans les moments décisifs de la vie familiale et communautaire. Lors des cérémonies familiales, des épreuves de deuil ou des difficultés financières, les proches, les voisins et les associations de quartier se mobilisent spontanément pour soutenir ceux qui sont dans le besoin. Par exemple, pendant les inondations de l'hivernage ou le mois de Ramadan, des groupes de jeunes organisent des collectes de vivres, de vêtements et de médicaments pour venir en aide aux familles sinistrées. En outre, dans les collèges, les groupes de révision entre camarades prouvent que l'entraide scolaire demeure une force précieuse pour réussir ensemble le BFEM.",
+        "Conclusion modèle : En définitive, si le rythme rapide de la vie moderne fait parfois naître des attitudes plus individualistes, la solidarité n'a nullement disparu au Sénégal. Elle s'adapte simplement à son époque et continue de s'exprimer dans les familles, les quartiers et les écoles. Il appartient donc à la nouvelle génération d'entretenir précieusement cette valeur de partage, qui reste la véritable richesse d'une nation."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Composition française BFEM : Réseaux sociaux et réussite scolaire",
+      "enonce": "Sujet : « Les réseaux sociaux sont-ils un atout ou un danger pour la réussite scolaire des collégiens ? »\nRédigez une Composition française complète répondant de manière nuancée et argumentée à cette question.",
+      "corrige_etapes": [
+        "Introduction modèle : Omniprésents sur les téléphones portables, les réseaux sociaux occupent aujourd'hui une place considérable dans la vie quotidienne des adolescents sénégalais. Alors que les jeunes y voient un espace d'échange et de découverte, de nombreux parents craignent leurs effets sur les résultats scolaires. Dès lors, les réseaux sociaux constituent-ils une chance ou un danger pour la réussite des collégiens ? Nous montrerons dans un premier temps les risques réels qu'ils font peser sur les études, puis nous verrons dans un second temps qu'ils peuvent devenir un véritable atout lorsqu'ils sont utilisés avec méthode.",
+        "Partie I — Les dangers des réseaux sociaux pour les études : En premier lieu, un usage excessif des réseaux sociaux représente une source majeure de distraction et de perte de temps. En effet, les vidéos courtes et les discussions instantanées captent l'attention pendant des heures, au détriment des devoirs, de la lecture et du sommeil. Un élève de 3ème qui consulte son téléphone jusque tard dans la nuit arrive fatigué en classe et mémorise moins bien ses leçons d'histoire ou de sciences. En second lieu, l'habitude d'écrire en langage abrégé sur les messageries fragilise parfois la maîtrise de l'orthographe et de la syntaxe françaises, ce qui pénalise lourdement les candidats lors des compositions écrites du BFEM. Enfin, les fausses informations circulent vite en ligne et peuvent induire en erreur les élèves qui ne vérifient pas leurs sources.",
+        "Transition et Partie II — Les atouts éducatifs d'un usage raisonné : Toutefois, il serait réducteur de ne voir dans les réseaux sociaux qu'une menace, car ils offrent aussi de précieuses opportunités d'apprentissage lorsqu'on sait les maîtriser. Tout d'abord, ils facilitent l'entraide et le travail collaboratif entre élèves. Grâce aux groupes de classe, les collégiens peuvent partager un cours manqué après une absence, échanger des conseils de méthode et s'expliquer mutuellement un exercice difficile de mathématiques avant un devoir. Par ailleurs, de nombreux professeurs et plateformes éducatives publient en ligne des résumés clairs, des vidéos explicatives et des annales corrigées qui aident les élèves, même dans les zones éloignées des grandes bibliothèques, à mieux préparer leurs examens.",
+        "Conclusion modèle : En somme, les réseaux sociaux sont à double tranchant : dangereux lorsqu'ils remplacent le travail personnel et le sommeil, ils deviennent utiles dès qu'ils servent à s'informer et à s'entraider. La réussite scolaire au collège ne dépend donc pas de l'outil lui-même, mais de la discipline de l'élève et de l'accompagnement des parents. Apprendre à gérer son temps d'écran est aujourd'hui une compétence essentielle pour réussir ses études et préparer son avenir."
       ],
       "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "Qu'appelle-t-on 'these' dans un texte argumentatif ?",
+      "question": "Dans un texte argumentatif, qu'appelle-t-on le « thème » ?",
       "options": [
-        "Le sujet general aborde par l'auteur",
-        "La position ou l'opinion defendue par l'auteur",
-        "L'exemple chiffre cite pour prouver un fait",
-        "Le connecteur logique de fin de paragraphe"
+        "L'opinion défendue par l'auteur",
+        "Le sujet général dont parle le texte",
+        "Le connecteur logique final",
+        "L'exemple chiffré"
       ],
       "correctIndex": 1,
-      "explanation": "La these est l'idee directrice, l'avis ou la position que l'auteur cherche a faire accepter par son lecteur."
+      "explanation": "Le thème est le sujet global abordé (ex. : l'éducation, l'environnement) ; la thèse est la position prise sur ce thème."
     },
     {
-      "question": "Quel est le role principal d'un exemple dans un argument ?",
+      "question": "Qu'est-ce qu'un argument d'autorité ?",
       "options": [
-        "Contredire l'argument principal",
-        "Remplacer l'explication theorique",
-        "Illustrer et prouver la veracite de l'argument",
-        "Donner un titre au paragraphe"
+        "Un argument qui s'appuie sur la parole d'un expert, d'un écrivain reconnu ou d'un proverbe",
+        "Un ordre donné par le professeur",
+        "Une insulte envers la thèse adverse",
+        "Une simple répétition du titre"
       ],
-      "correctIndex": 2,
-      "explanation": "L'exemple sert a ancrer l'argument dans le reel et a verifier sa pertinence par un fait concret."
+      "correctIndex": 0,
+      "explanation": "L'argument d'autorité renforce une thèse en invoquant une source reconnue pour sa compétence ou sa sagesse."
     },
     {
-      "question": "Parmi ces mots, lequel est un connecteur d'opposition ?",
+      "question": "Quel connecteur logique exprime la conséquence ?",
       "options": [
-        "Par consequent",
+        "Car",
         "Cependant",
-        "En effet",
-        "D'une part"
-      ],
-      "correctIndex": 1,
-      "explanation": "Cependant exprime la restriction ou l'opposition, tout comme 'neanmoins' ou 'toutefois'."
-    },
-    {
-      "question": "Quelle est la structure correcte d'un paragraphe argumentatif ?",
-      "options": [
-        "Exemple - Argument - Explication",
-        "Conclusion - Introduction - Argument",
-        "Argument - Explication - Exemple",
-        "Theme - These - Conclusion"
+        "Par conséquent",
+        "Bien que"
       ],
       "correctIndex": 2,
-      "explanation": "On enonce d'abord l'idee (argument), on l'analyse (explication) et on l'illustre (exemple)."
+      "explanation": "« Par conséquent » (comme « donc », « ainsi », « c'est pourquoi ») introduit la conséquence d'un fait ou d'un raisonnement."
     },
     {
-      "question": "Que doit contenir la conclusion d'un texte argumentatif au BFEM ?",
+      "question": "Quel connecteur logique introduit une cause ou une justification ?",
       "options": [
-        "Une nouvelle argumentation complexe",
-        "Un bilan synthetique et une ouverture",
-        "Un resume detaille de tous les exemples",
-        "Des excuses pour les erreurs de copie"
+        "En effet",
+        "Toutefois",
+        "En revanche",
+        "Enfin"
+      ],
+      "correctIndex": 0,
+      "explanation": "« En effet » (comme « car » ou « parce que ») sert à justifier ou expliquer l'idée qui vient d'être énoncée."
+    },
+    {
+      "question": "En quoi consiste la « concession » dans une argumentation ?",
+      "options": [
+        "Abandonner totalement sa propre thèse",
+        "Reconnaître une part de vérité dans l'opinion adverse avant de réaffirmer son propre point de vue",
+        "Refuser d'utiliser des exemples",
+        "Écrire une conclusion de deux mots"
       ],
       "correctIndex": 1,
-      "explanation": "La conclusion dresse le bilan des developpements et elargit le debat par une ouverture."
+      "explanation": "La concession (« Certes... mais... ») montre une réflexion nuancée et rend la réfutation encore plus convaincante."
+    },
+    {
+      "question": "Quelle est la structure d'un paragraphe argumenté complet ?",
+      "options": [
+        "Exemple -> Titre -> Conclusion",
+        "Argument -> Explication -> Exemple",
+        "Thème -> Thèse -> Signature",
+        "Question -> Virgule -> Point"
+      ],
+      "correctIndex": 1,
+      "explanation": "La méthode A-E-E (Argument + Explication + Exemple) garantit un paragraphe clair, logique et probant."
+    },
+    {
+      "question": "Que doit-on rédiger entièrement au brouillon avant de passer au propre lors d'une épreuve de 2 heures ?",
+      "options": [
+        "Absolument toute la copie mot pour mot",
+        "Le plan détaillé, l'introduction et la conclusion",
+        "Rien du tout",
+        "Uniquement la liste des connecteurs"
+      ],
+      "correctIndex": 1,
+      "explanation": "Rédiger toute la copie au brouillon fait perdre trop de temps ; il faut y préparer le plan détaillé, l'introduction et la conclusion."
+    },
+    {
+      "question": "Dans la phrase « Les élèves doivent protég... leur environnement », comment écrit-on le verbe ?",
+      "options": [
+        "protégé",
+        "protéger",
+        "protégés",
+        "protégeait"
+      ],
+      "correctIndex": 1,
+      "explanation": "Après un verbe conjugué (« doivent »), on emploie l'infinitif (« doivent vendre » -> « doivent protéger »)."
+    },
+    {
+      "question": "Quel homophone convient dans la phrase : « Il faut sensibiliser les jeunes ... respecter la propreté » ?",
+      "options": [
+        "a",
+        "à",
+        "as",
+        "ha"
+      ],
+      "correctIndex": 1,
+      "explanation": "On ne peut pas remplacer par « avait » : il s'agit de la préposition « à » (avec accent grave)."
+    },
+    {
+      "question": "Combien de temps est-il conseillé de garder à la fin d'une épreuve de 2 heures pour relire sa copie ?",
+      "options": [
+        "1 minute",
+        "10 à 15 minutes",
+        "1 heure",
+        "0 minute"
+      ],
+      "correctIndex": 1,
+      "explanation": "Garder 10 à 15 minutes finales permet de corriger de nombreuses fautes d'accord, d'homophones et de ponctuation."
+    },
+    {
+      "question": "Parmi ces critères, lequel fait partie de l'évaluation officielle de la Composition française au BFEM ?",
+      "options": [
+        "Compréhension du sujet, richesse des idées, organisation du devoir et correction de la langue",
+        "Uniquement la longueur de la copie en nombre de pages",
+        "La couleur du stylo utilisé",
+        "Le nombre de citations en anglais"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le correcteur évalue à la fois le respect du sujet, la qualité de l'argumentation, la structure et la maîtrise de la langue."
+    },
+    {
+      "question": "Quelle est la bonne règle de mise en page pour montrer les paragraphes sur une copie d'examen ?",
+      "options": [
+        "Écrire tout le devoir en un seul bloc sans revenir à la ligne",
+        "Marquer un alinéa au début de chaque paragraphe et sauter une ligne entre les grandes parties",
+        "Numéroter chaque phrase de 1 à 50",
+        "Souligner toutes les phrases du devoir"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les alinéas et les sauts de lignes aèrent la copie et rendent la structure du devoir immédiatement visible."
     }
   ],
   "fiche_memo": [
-    "Le theme designe le sujet general du texte, tandis que la these represente l'avis de l'auteur sur ce theme.",
-    "Un argument sans exemple n'a pas de valeur probante : appliquez toujours la formule Argument + Explication + Exemple.",
-    "Les connecteurs logiques de cause (car, en effet) et de consequence (donc, par consequent) structurent le raisonnement.",
-    "L'introduction comporte trois etapes : l'amenee du sujet, la pose du probleme et l'annonce du plan.",
-    "La conclusion resume l'essentiel de la demarche et s'ouvre sur une perspective nouvelle.",
-    "A l'examen du BFEM, veillez a soigner l'orthographe lexicale et grammaticale des connecteurs logiques."
+    "Distinguer thème (sujet général), thèse (avis défendu), arguments (raisons) et exemples (preuves concrètes).",
+    "Appliquer dans chaque paragraphe la méthode A-E-E : Argument + Explication + Exemple précis.",
+    "Varier les connecteurs logiques (en effet, de plus, cependant, par conséquent) et éviter les répétitions de « mais » et « donc ».",
+    "Utiliser la concession (« Certes... mais... ») pour rendre son argumentation plus nuancée et plus convaincante.",
+    "Préparer au brouillon l'analyse du sujet, le plan détaillé, l'introduction (3 temps) et la conclusion (bilan + ouverture).",
+    "Respecter la règle « une idée = un paragraphe » avec alinéas, sauts de lignes et phrases de transition.",
+    "Vérifier lors de la relecture les accords sujet-verbe, les terminaisons -é/-er et les homophones (a/à, et/est, ce/se, ces/ses).",
+    "Soigner la ponctuation (phrases claires et pas trop longues) et la présentation matérielle de la copie."
   ],
   "lexique": [
     {
-      "terme": "Theme",
-      "definition": "Sujet general ou domaine traite dans un texte ou un discours."
+      "terme": "Texte argumentatif",
+      "definition": "Texte dans lequel un auteur défend une thèse à l'aide d'arguments et d'exemples pour convaincre ou persuader son lecteur."
     },
     {
-      "terme": "These",
-      "definition": "Prise de position, opinion ou idee soutenue par l'auteur face au theme."
+      "terme": "Thèse réfutée (adverse)",
+      "definition": "Opinion opposée à celle de l'auteur, que ce dernier mentionne pour la critiquer ou la nuancer."
     },
     {
-      "terme": "Argument",
-      "definition": "Raisonnement logique ou idee abstraite destinee a prouver la validite de la these."
+      "terme": "Argument logique",
+      "definition": "Raisonnement fondé sur un lien rationnel de cause à effet."
     },
     {
-      "terme": "Exemple",
-      "definition": "Fait concret, situation particuliere ou reference utilisee pour illustrer un argument."
+      "terme": "Argument d'autorité",
+      "definition": "Argument s'appuyant sur l'avis d'un spécialiste, d'un écrivain reconnu ou sur une sagesse partagée."
     },
     {
       "terme": "Connecteur logique",
-      "definition": "Mot ou groupe de mots servant a relier les enonces en precisant leur relation logique."
+      "definition": "Mot ou locution qui relie deux idées en précisant leur rapport (cause, conséquence, opposition, addition)."
     },
     {
       "terme": "Concession",
-      "definition": "Action de conceder un point de vue adverse avant de reaffirmer sa propre these."
+      "definition": "Stratégie argumentative qui consiste à admettre partiellement un argument adverse avant de renforcer sa propre thèse."
+    },
+    {
+      "terme": "Convaincre",
+      "definition": "Amener quelqu'un à adhérer à une thèse en faisant appel à sa raison et à des preuves logiques."
+    },
+    {
+      "terme": "Persuader",
+      "definition": "Amener quelqu'un à adhérer à une thèse en faisant appel à ses sentiments et à ses émotions."
+    },
+    {
+      "terme": "Homophones grammaticaux",
+      "definition": "Mots qui se prononcent de la même façon mais s'écrivent différemment selon leur nature grammaticale (ex. : a/à, et/est, ce/se)."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Notions clés",
+      "front": "Quelle est la différence entre thème, thèse, argument et exemple ?",
+      "back": "Thème = sujet général ; Thèse = position défendue ; Argument = raison logique qui soutient la thèse ; Exemple = fait concret qui prouve l'argument."
+    },
+    {
+      "tag": "Connecteurs",
+      "front": "Citez 3 connecteurs d'opposition et 3 connecteurs de conséquence.",
+      "back": "Opposition : cependant, toutefois, néanmoins (ou en revanche). Conséquence : par conséquent, ainsi, c'est pourquoi (ou dès lors)."
+    },
+    {
+      "tag": "Stratégie",
+      "front": "Comment construit-on une phrase de concession ?",
+      "back": "En admettant une part de vérité puis en la nuançant : « Certes, [point adverse], mais/toutefois [point plus fort]. »"
+    },
+    {
+      "tag": "Temps BFEM",
+      "front": "Que doit-on rédiger entièrement au brouillon pour une Composition française de 2 heures ?",
+      "back": "Le plan détaillé, l'introduction et la conclusion (pas tout le développement, pour garder le temps de bien rédiger et relire)."
+    },
+    {
+      "tag": "Orthographe",
+      "front": "Quelle astuce permet de choisir entre -é (participe passé) et -er (infinitif) ?",
+      "back": "Remplacer le verbe par « vendu » (-é) ou « vendre » (-er) : ex. « il veut protég... » -> « il veut vendre » -> « protéger »."
+    },
+    {
+      "tag": "Barème BFEM",
+      "front": "Quels sont les 4 critères évalués en Composition française au BFEM ?",
+      "back": "1. Compréhension du sujet. 2. Richesse des arguments et exemples. 3. Organisation et cohérence. 4. Correction de la langue et présentation."
     }
   ],
   "metadata_future": {
     "wolof_pret": false
-  },
-  "partie": "Programme officiel",
-  "resume_court": "Etude approfondie de la structure du texte argumentatif, distinction entre theme, these, arguments et exemples, maitrise des connecteurs logiques et methodologie de redaction de l'introduction et de la conclusion pour le BFEM."
+  }
 }

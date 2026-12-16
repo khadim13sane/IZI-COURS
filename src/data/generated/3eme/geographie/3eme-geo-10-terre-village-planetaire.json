@@ -1,92 +1,144 @@
 {
   "id": "3eme-geo-10-terre-village-planetaire",
   "niveau": "3eme",
-  "serie": "Tronc Commun",
+  "serie": "Collège — BFEM",
   "matiere": "geographie",
   "numero_chapitre": 10,
   "titre_chapitre": "La planète Terre, un village ?",
   "duree_heures": 4,
+  "partie": "Partie 4 : La mondialisation et le village planétaire",
+  "resume_court": "Réflexion critique sur la mondialisation et le concept de « village planétaire » de Marshall McLuhan : interdépendance économique et échanges culturels, persistance des fractures et frontières, opportunités et défis pour la jeunesse sénégalaise et exigence d'une citoyenneté mondiale responsable.",
   "objectifs_pedagogiques": [
-    "Comprendre l'origine et le sens de l'expression village planetaire de Marshall McLuhan",
-    "Montrer les preuves d'une interdependance croissante dans les domaines economique, culturel, climatique et sanitaire",
-    "Nuancer cette image en rappelant les fractures persistantes telles que les inegalites, les frontieres, les conflits et les replis identitaires"
+    "Expliquer l'origine et le sens de l'expression « village planétaire » formulée par Marshall McLuhan.",
+    "Montrer les manifestations économiques, culturelles et environnementales de la mondialisation et de l'interdépendance.",
+    "Nuancer l'image du village planétaire en analysant les fractures persistantes (inégalités, frontières, conflits, replis identitaires).",
+    "Identifier les opportunités et les défis de la mondialisation pour la jeunesse sénégalaise ainsi que les principes de la citoyenneté mondiale."
   ],
   "prerequis": [
-    "La mondialisation et ses acteurs en geographie",
-    "Les inegalites de developpement entre pays du Nord et pays du Sud",
-    "Les reseaux de communication et les transports a l'echelle mondiale"
+    "Les formes et problèmes de communication dans le monde (chapitre 9).",
+    "Les inégalités de développement entre pays du Nord et pays du Sud (chapitre 5).",
+    "La coopération internationale bilatérale et multilatérale (chapitres 7 et 8)."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Quel penseur canadien de la communication a popularisé l'expression « village planétaire » dans les années 1960 ?",
+      "options": [
+        "Adam Smith",
+        "Marshall McLuhan",
+        "Karl Marx",
+        "Cheikh Anta Diop"
+      ],
+      "correctIndex": 1,
+      "explanation": "Marshall McLuhan a forgé l'expression « village planétaire » pour décrire le rapprochement des sociétés humaines grâce aux médias électroniques."
+    },
+    {
+      "question": "Que signifie la « compression de l'espace-temps » dans la mondialisation ?",
+      "options": [
+        "La réduction physique du diamètre de la planète Terre",
+        "La diminution spectaculaire du temps nécessaire pour parcourir les distances grâce aux transports rapides et aux TIC",
+        "La suppression de tous les fuseaux horaires",
+        "L'arrêt des échanges maritimes"
+      ],
+      "correctIndex": 1,
+      "explanation": "La Terre ne rétrécit pas physiquement, mais les avions, Internet et les satellites donnent l'impression que tous les lieux sont devenus proches."
+    },
+    {
+      "question": "Pourquoi les géographes nuancent-ils l'idée que la Terre serait déjà un véritable village harmonieux ?",
+      "options": [
+        "Parce qu'il n'existe aucun moyen de communication entre continents",
+        "Parce que de profondes inégalités sociales, des frontières durcies et des conflits divisent encore le monde",
+        "Parce que personne ne regarde la télévision",
+        "Parce que le commerce mondial a disparu"
+      ],
+      "correctIndex": 1,
+      "explanation": "L'interconnexion technique coexiste avec des fractures économiques, numériques, migratoires et géopolitiques majeures."
+    }
   ],
   "sections": [
     {
-      "titre": "1. Pourquoi parle-t-on de village planetaire ?",
+      "titre": "1. Pourquoi parle-t-on de « village planétaire » ?",
       "explication_complete": [
-        "L'expression de village planetaire a ete popularisee au debut des annees 1960 par le philosophe et theoreticien canadien de la communication Marshall McLuhan. A travers cette formule evocative, l'auteur cherchait a rendre compte de la maniere dont les progres foudroyants des technologies de l'information et de la communication (TIC) reduisaient les distances espace-temps. Sur un plan strictement geographique, la Terre ne rapetisse pas physiquement, mais l'abolition progressive des distances par la vitesse des echanges donne l'impression que l'humanite vit desormais dans un espace unique, interconnecte et de taille restreinte, a l'image d'un village traditionnel.",
-        "Cette compression spatio-temporelle repose d'abord sur la revolution des transports et des communications. Les avancees de l'aviation civile, le developpement des reseaux de fibres optiques sous-marines, la generalisation de la telephonie mobile et l'expansion d'Internet permettent desormais de relier n'importe quel point de la planete a un autre en quelques secondes ou en quelques heures. Un appel telephonique ou un transfert de donnees entre Dakar, Paris et Tokyo est instantane, tout comme le deplacement d'un voyageur traversant plusieurs continents en moins d'une journee.",
-        "Sur le plan economique, cette interconnexion se traduit par l'emergence d'un marche mondial unifie ou les capitaux, les marchandises et les services circulent de maniere fluide. Les entreprises multinationales (EMN) organisent leur production a l'echelle de la planete grace a la fragmentation de la chaine de valeur. Un smartphone concu aux Etats-Unis, assemble en Chine avec des composants fabriques au Japon et a Taiwan, et commercialise au Senegal illustre parfaitement cette interdependance economique.",
-        "Enfin, le village planetaire se manifeste a travers le partage d'une culture de masse globalisee et la prise de conscience des defis planetaires communs. Les flux d'informations et les reseaux sociaux favorisent la diffusion instantanee d'idees, de modes de vie, de productions culturelles et d'evenements mediatiques suivis en direct par des milliards d'individus. De plus, des problematiques comme le rechauffement climatique, la preservation de la biodiversite ou les crises sanitaires mondiales rappellent que l'humanite partage un destin commun indissociable."
+        "Au début des années 1960, le théoricien canadien de la communication Marshall McLuhan a popularisé la formule célèbre de « village planétaire » (global village). Par cette métaphore, il expliquait que l'essor fulgurant des médias électroniques, des télécommunications et des transports rapides abolissait progressivement la barrière de la distance. Physiquement, la Terre conserve sa circonférence de 40 000 kilomètres, mais la vitesse des échanges crée une compression de l'espace-temps qui donne le sentiment que tous les habitants de la planète vivent désormais comme les voisins d'un même village.",
+        "Cette interconnexion se manifeste d'abord par la mondialisation économique, c'est-à-dire la mise en relation généralisée des territoires par les flux de marchandises, de capitaux, d'informations et de services. Les firmes multinationales (FMN) organisent la production à l'échelle mondiale selon une division internationale du travail : un smartphone vendu dans une boutique de Dakar peut être conçu aux États-Unis, doté de puces fabriquées à Taïwan et au Japon, avec des minerais africains, puis assemblé en Chine ou au Vietnam.",
+        "Les événements économiques ou sanitaires survenant dans une région se répercutent immédiatement sur toute la planète. Une guerre en Europe de l'Est fait grimper le prix du blé, du pain et de l'engrais au Sénégal ; une pandémie comme celle de la Covid-19 en 2020 a paralysé en quelques semaines les échanges aériens et scolaires sur les cinq continents. De même, les liens quotidiens entre les familles sénégalaises et leur diaspora en Europe, en Amérique du Nord ou en Afrique centrale (appels vidéo WhatsApp, transferts financiers) illustrent concrètement ce rapprochement planétaire.",
+        "Enfin, les défis écologiques globaux rappellent que l'humanité partage une seule et même maison commune. Le réchauffement climatique, la fonte des glaces, l'érosion côtière (visible à Saint-Louis, Rufisque ou Bargny) ou la pollution des océans ne s'arrêtent pas aux frontières nationales : les émissions de gaz à effet de serre des grands pays industrialisés affectent directement le climat et les récoltes du Sahel."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "Definition du village planetaire",
-          "contenu": "Le village planetaire designe la reduction de la planete a l'echelle d'un village grace a l'abolition des distances par les technologies de l'information, des transports et l'intensification des echanges economiques et culturels.",
-          "conclusion": "Cette expression met en relief l'interdependance generalisee des societes humaines."
+          "titre": "Définition du village planétaire et de la mondialisation",
+          "contenu": "La mondialisation est le processus d'intensification des échanges économiques, humains, culturels et informationnels à l'échelle du globe. Le « village planétaire » est l'image utilisée par Marshall McLuhan pour désigner l'interdépendance instantanée qui en résulte."
         },
         {
           "type": "EXEMPLE_RESOLU",
-          "titre": "Illustration par les telecommunications au Senegal",
-          "contenu": "La generalisation de l'Internet a haut debit et la couverture 4G/5G au Senegal permettent aux jeunes entrepreneurs dakarois de gerer des entreprises de services numeriques (start-ups) destinees a des clients en Europe ou en Amerique du Nord sans quitter le territoire national.",
-          "conclusion": "La proximite virtuelle abolit la distance geographique."
-        }
-      ],
-      "formules": [
-        "Compression spatio-temporelle = Reduction perue des distances / Vitesse accrue des transports et communications"
-      ]
-    },
-    {
-      "titre": "2. Les limites du village : un monde encore divise",
-      "explication_complete": [
-        "S'il est seduisant de comparer la Terre a un village, cette image presente d'importantes limites theoriques et empiriques et risque de masquer la realite d'un monde profondement fragmente et inegalitaire. Dans un veritable village, les habitants partagent generalement un espace de proximite, des regles communes et une solidarite organique. Sur la planete Terre, la realite est tout autre : les inegalites de developpement socio-economique creusent des abimes entre les populations.",
-        "La fracture numerique illustre de maniere eclatante ces disparites. Alors que les pays de la Triade (Amerique du Nord, Europe occidentale, Asie de l'Est) et les couches aisees des pays en developpement beneficient d'un acces illimite et ultra-rapide aux technologies numeriques, des millions d'individus, notamment dans les zones rurales d'Afrique subsaharienne ou d'Asie du Sud, n'ont pas acces a l'electricite de maniere fiable, encore moins a Internet. Pour ces populations, le village planetaire releve de l'abstraction.",
-        "Parallelement, les frontieres et les barrieres nationales ne cessent de se durcir. Loin d'un monde sans visas ni douanes, on assiste a la proliferation de murs frontaliers, de politiques migratoires restrictives et au renforcement des controles etatiques. Les inegalites de richesse font des frontieres des zones de tension majeure, ou des migrants fuient la pauvrete ou les conflits au peril de leur vie, se heurtant a des barriere juridiques et materielles impermeables.",
-        "Enfin, les conflits geopolitiques, les nationalismes exacerbess et les replis identitaires contredisent l'idee d'une harmonie universelle. Les rivalites entre puissances pour le controle des ressources energetiques et strategiques, les guerres regionales et la montee des intolerances culturelles ou religieuses prouvent que la planete reste un espace de confrontations et de fractures profondes, bien loin de la concorde villageoise."
-      ],
-      "encadres": [
-        {
-          "type": "ATTENTION",
-          "titre": "Piege a eviter en dissertation",
-          "contenu": "Ne pas affirmer que la mondialisation a supprime toutes les frontieres. Dire que les frontieres se deplacent, se virtualisent pour les capitaux mais se durcissent et se renforcent pour les hommes les plus vulnerables.",
-          "conclusion": "Nuancer systematiquement l'idee de fluidite universelle."
-        },
-        {
-          "type": "METHODE",
-          "titre": "Analyser les limites du village planetaire",
-          "contenu": "Pour traiter ce sujet au BFEM, structurez votre argumentation en opposant la fluidite des flux (capitaux, informations) aux rigidites des barriere (frontieres physiques, inegalites d'acces aux services de base).",
-          "conclusion": "L'analyse critique est la cle d'une bonne note en geographie."
+          "titre": "La vie quotidienne à Dakar à l'heure du village planétaire",
+          "contenu": "Un collégien sénégalais peut suivre en direct sur son téléphone un match de football européen ou la CAN, discuter par appel vidéo avec un oncle vivant à New York ou à Milan, et consommer du riz importé d'Asie tout en écoutant de la musique produite à Dakar ou Lagos."
         }
       ],
       "formules": []
     },
     {
-      "titre": "3. Vers une citoyennete mondiale responsable",
+      "titre": "2. Échanges culturels : entre uniformisation et métissage",
       "explication_complete": [
-        "Face aux defis globaux qui transcendent les frontieres nationales, l'emergence d'une conscience citoyenne planetaire apparait comme une necessite absolue. Les crises climatiques, les pandemies, la securite alimentaire ou la preservation des biens communs de l'humanite (les oceans, l'atmosphere, les grandes forets) ne peuvent etre resolues par des etats agissant de maniere isolee. C'est le principe du multilateralisme et de la cooperation internationale.",
-        "La citoyennete mondiale ne remplace pas la citoyennete nationale ou locale, mais elle la complete en y ajoutant une dimension de responsabilite solidaire. Elle implique que chaque citoyen, qu'il vive a Dakar, New York, Tokyo ou Buenos Aires, prenne conscience que ses modes de consommation et ses actes ont des impacts environnementaux et humains a l'autre bout du monde. Par exemple, la surconsommation dans les pays du Nord engendre des dechets electroniques qui finissent souvent dans des decharges a ciel ouvert en Afrique de l'Ouest, posant des problemes sanitaires et ecologiques graves.",
-        "Les mouvements de la societe civile internationale, les organisations non gouvernementales (ONG), les mobilisations de la jeunesse pour le climat (a l'image de initiatives menees dans les ecoles et universites au Senegal et dans le monde) illustrent la vitalite de cette conscience collective. Des accords internationaux sur le climat (COP) aux objectifs de developpement durable (ODD) des Nations Unies, la commun tente de batir des regles communes pour reguler la globalisation et preserver l'habitabilite de la Terre.",
-        "Ainsi, pour que le village planetaire devienne un espace de paix, de justice et de developpement durable, il est impératif de depasser la simple logique marchande et concurrentielle au profit d'une gouvernance mondiale renforcee et equitable, fondee sur le respect des droits humains et la solidarite intergenerationnelle."
+        "Dans le village planétaire, les échanges ne sont pas uniquement économiques ; ils sont aussi profondément culturels. La diffusion mondiale des chaînes de télévision, des plateformes de streaming, du cinéma, de la musique et des réseaux sociaux favorise le partage instantané de références communes : modes vestimentaires, grands événements sportifs (Coupe du monde, Jeux olympiques), vocabulaire numérique ou habitudes alimentaires (restauration rapide).",
+        "Cette mondialisation culturelle suscite une crainte légitime : celle d'une uniformisation ou standardisation des modes de vie autour des modèles dominants occidentaux (en particulier américains) ou asiatiques. Certains observateurs dénoncent un risque d'appauvrissement de la diversité linguistique et culturelle, lorsque les traditions locales, les contes ou les langues nationales reculent face à une culture de masse standardisée.",
+        "Pourtant, la réalité culturelle de la mondialisation est plus complexe qu'une simple disparition des identités locales : elle favorise aussi le métissage culturel et le rayonnement international des cultures du Sud. Loin d'être seulement des consommateurs passifs, les créateurs africains et sénégalais enrichissent la culture mondiale grâce aux réseaux numériques et aux festivals internationaux.",
+        "Le Sénégal en offre de brillants exemples : la musique mbalax et les artistes sénégalais (Youssou Ndour, Baaba Maal, Wally Seck, Dip Doundou Guiss) se produisent sur les scènes du monde entier ; le cinéma sénégalais (d'Ousmane Sembène à Mati Diop) est primé dans les plus grands festivals ; la littérature sénégalaise rayonne internationalement ; et la gastronomie sénégalaise a été consacrée avec l'inscription du ceebu jën (thiéboudienne) au patrimoine culturel immatériel de l'UNESCO en 2021. Comme le souhaitait Léopold Sédar Senghor, l'enjeu est de participer au « rendez-vous du donner et du recevoir » en restant enraciné dans sa culture tout en s'ouvrant au monde."
+      ],
+      "encadres": [
+        {
+          "type": "ATTENTION",
+          "titre": "Éviter une vision caricaturale de la mondialisation culturelle",
+          "contenu": "Au BFEM, ne dites pas que la mondialisation détruit totalement les cultures locales. Montrez la double tendance : d'un côté une pression à l'uniformisation (culture de masse dominante), de l'autre une créativité métissée et une diffusion mondiale des cultures africaines."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Le « donner et le recevoir » illustré par le Sénégal",
+          "contenu": "La mode sénégalaise (tissus wax, bazin, créateurs dakarois), le cinéma, les footballeurs internationaux sénégalais (Sadio Mané et les Lions de la Téranga) et le thiéboudienne montrent que le Sénégal exporte aussi sa culture dans le village planétaire."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "3. Les limites du village planétaire : un monde fracturé et inégalitaire",
+      "explication_complete": [
+        "Si l'image du « village planétaire » décrit bien la vitesse des communications, elle reste trompeuse si on la prend au pied de la lettre. Dans un véritable village africain ou sénégalais, les habitants partagent une solidarité quotidienne, une proximité réelle et un sentiment d'appartenance commune. Or, la planète Terre demeure profondément divisée par des fractures économiques, sociales, territoriales et politiques.",
+        "La première fracture est celle des inégalités de richesse et de développement. La mondialisation profite de manière très inégale aux territoires : elle concentre la richesse, la recherche technologique et les sièges des grandes entreprises dans les pays du Nord (Amérique du Nord, Europe occidentale, Japon) et quelques métropoles émergentes (Chine, Corée du Sud), tandis que de vastes régions d'Afrique subsaharienne, d'Asie du Sud et d'Amérique latine restent marginalisées. Les écarts de revenus sont aussi saisissants à l'intérieur des pays et des grandes villes.",
+        "La deuxième fracture réside dans le paradoxe des frontières. Contrairement à l'idée d'un monde sans barrières, les frontières s'ouvrent largement pour les capitaux, les données et les marchandises, mais se ferment et se durcissent pour les êtres humains les plus vulnérables. Les politiques de visas très restrictives, les murs frontaliers et la surveillance maritime transforment les routes migratoires (Méditerranée, route atlantique vers les îles Canaries) en espaces de drames humains qui touchent cruellement la jeunesse ouest-africaine.",
+        "Enfin, la persistance des conflits armés (au Moyen-Orient, en Ukraine, au Soudan, au Sahel), les rivalités géopolitiques entre grandes puissances, le terrorisme transnational et la montée des nationalismes ou des replis identitaires contredisent l'illusion d'une paix villageoise universelle. Le village planétaire est donc un espace très connecté, mais encore profondément asymétrique et conflictuel."
+      ],
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "L'argument incontournable sur les frontières au BFEM",
+          "contenu": "Retenez cette formule claire pour vos dissertations : « Dans la mondialisation, les frontières s'effacent pour les capitaux et les informations, mais se durcissent pour les migrants pauvres. »"
+        },
+        {
+          "type": "REGLE",
+          "titre": "Mondialisation sélective",
+          "contenu": "La mondialisation est sélective : elle intègre fortement les métropoles, les ports et les régions riches en technologies, mais laisse à l'écart de nombreux espaces ruraux et pays peu industrialisés."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "4. Opportunités, défis pour la jeunesse sénégalaise et citoyenneté mondiale",
+      "explication_complete": [
+        "Pour le Sénégal, où plus de 60 % de la population a moins de 25 ans, le village planétaire représente à la fois une immense opportunité et un défi exigeant. Du côté des opportunités, l'ouverture au monde donne aux jeunes Sénégalais un accès sans précédent au savoir (cours en ligne, bibliothèques numériques, langues étrangères), à l'entrepreneuriat technologique (start-ups dakaroises développant des services pour l'Afrique et le monde) et aux échanges académiques, sportifs ou culturels.",
+        "Du côté des défis, cette jeunesse affronte la concurrence internationale, le chômage ou le sous-emploi des diplômés, l'exode des cerveaux (départ de médecins, d'ingénieurs et d'enseignants formés au Sénégal vers les pays riches) et la tentation douloureuse de l'émigration irrégulière. Relever ces défis implique de miser sur une formation de qualité (sciences, métiers techniques, numérique), l'agriculture moderne, la transformation locale des ressources naturelles (phosphates, agriculture, pétrole, gaz) et la confiance dans les potentialités du continent africain.",
+        "Parallèlement, vivre dans un monde interdépendant appelle l'émergence d'une véritable citoyenneté mondiale responsable. Celle-ci ne remplace pas l'attachement à la patrie sénégalaise ni aux valeurs de téranga (hospitalité, respect, solidarité) : elle les prolonge à l'échelle de l'humanité. Être citoyen du monde, c'est comprendre que nos actes quotidiens — consommer, gaspiller l'eau, trier les déchets plastiques, respecter autrui — ont un impact global.",
+        "Cette conscience citoyenne s'incarne dans les engagements internationaux comme les Objectifs de Développement Durable (ODD) de l'ONU à l'horizon 2030 (éradiquer la pauvreté, assurer une éducation de qualité, lutter contre le changement climatique, réduire les inégalités) et les conférences sur le climat (COP). Bâtir un « village planétaire » plus juste exige ainsi une coopération internationale équitable et l'engagement actif des jeunes générations."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "Definition de la citoyennete mondiale",
-          "contenu": "La citoyennete mondiale est la conscience d'appartenir a une communaute humaine partageant un destin commun sur une planete aux ressources limitees, impliquant des devoirs de solidarite et de preservation de l'environnement.",
-          "conclusion": "Elle appelle a une action locale connectee a une vision globale."
+          "titre": "Définition de la citoyenneté mondiale",
+          "contenu": "La citoyenneté mondiale est la conscience d'appartenir à une communauté humaine partageant un destin commun sur une planète fragile, impliquant des devoirs de solidarité, de tolérance et de protection de l'environnement."
         },
         {
           "type": "EXEMPLE_RESOLU",
-          "titre": "Lutte contre la peche illegale au large des cotes senegalaises",
-          "contenu": "La preservation des ressources halieutiques au Senegal necessite une cooperation internationale entre l'Etat senegalais, les pays voisins (Mauritanie, Gambie) et l'Union Europeenne pour surveiller les navires-usines etrangers.",
-          "conclusion": "C'est l'illustration concrete qu'un probleme local possede des causes et des solutions globales."
+          "titre": "Agir localement en pensant globalement au Sénégal",
+          "contenu": "Participer à une opération de reboisement contre la désertification ou de nettoyage des plages à Dakar ou Saint-Louis, économiser l'eau et l'électricité, ou rejeter les discours de haine sur Internet sont des gestes concrets de citoyenneté mondiale."
         }
       ],
       "formules": []
@@ -96,161 +148,298 @@
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Identification des facteurs de la compression spatio-temporal",
-      "enonce": "Citez trois innovations technologiques majeures qui ont permis de realiser la vision du village planetaire de Marshall McLuhan et expliquez brievement pour chacune son impact sur la reduction des distances.",
+      "titre": "Vrai ou Faux justifié sur le village planétaire",
+      "enonce": "Indiquez si chaque affirmation est vraie ou fausse, puis justifiez votre réponse en une phrase :\n1. L'expression « village planétaire » a été inventée par Marshall McLuhan dans les années 1960.\n2. La mondialisation a supprimé toutes les frontières pour les voyageurs et les migrants.\n3. La mondialisation culturelle entraîne uniquement la disparition des cultures africaines.\n4. Les problèmes climatiques comme l'érosion côtière à Saint-Louis illustrent l'interdépendance écologique de la planète.\n5. Être citoyen du monde signifie abandonner son identité nationale sénégalaise.",
       "corrige_etapes": [
-        "Etape 1 : Identifier la premiere innovation, par exemple les cables sous-marins a fibre optique. Explication : ils permettent le transport instantane de millions de donnees informatiques et d'appels entre les continents.",
-        "Etape 2 : Identifier la deuxieme innovation, l'aviation civile moderne (avions a reaction). Explication : elle permet de transporter des passagers d'un continent a un autre en moins de vingt-quatre heures.",
-        "Etape 3 : Identifier la troisieme innovation, la telephonie mobile et Internet haut debit (4G/5G). Explication : ils permettent une communication en temps reel et l'acces instantane a l'information mondiale depuis n'importe quel terminal mobile."
+        "1. Vrai : Marshall McLuhan a formulé cette expression pour décrire le rapprochement des humains grâce aux médias et aux télécommunications.",
+        "2. Faux : si les frontières s'ouvrent aux capitaux et aux informations, elles se durcissent pour les migrants pauvres (visas restrictifs, contrôles renforcés).",
+        "3. Faux : malgré une tendance à l'uniformisation, la mondialisation favorise aussi le métissage et le rayonnement international des cultures africaines (musique, cinéma, thiéboudienne).",
+        "4. Vrai : les émissions mondiales de gaz à effet de serre provoquent la montée des eaux et l'érosion côtière bien au-delà des pays pollueurs.",
+        "5. Faux : la citoyenneté mondiale complète la citoyenneté nationale et les valeurs locales (comme la téranga) par une solidarité envers l'ensemble de l'humanité."
       ],
       "necessite_schema": false
     },
     {
       "numero": 2,
-      "type": "Approfondissement",
-      "titre": "Etude de cas : La fracture numerique entre le Nord et le Sud",
-      "enonce": "Dans un paragraphe argumente d'une dizaine de lignes, montrez en quoi la fracture numerique contredit l'idee d'un village planetaire homogene, en prenant des exemples concrets entre l'Europe et l'Afrique subsaharienne.",
+      "type": "Application",
+      "titre": "Retracer le parcours mondialisé d'un objet du quotidien",
+      "enonce": "Observez le parcours d'un smartphone vendu à Dakar : conception logicielle aux États-Unis, extraction du cobalt en République démocratique du Congo, fabrication des microprocesseurs à Taïwan, assemblage en Chine, transport maritime jusqu'au Port de Dakar, vente dans un magasin du plateau.\n1. Quel phénomène géographique ce parcours illustre-t-il ?\n2. Relevez les deux types de communication (chapitre 9) indispensables à cette chaîne mondiale.\n3. Quelle place occupe principalement le continent africain dans cet exemple, et comment pourrait-il améliorer sa position ?",
       "corrige_etapes": [
-        "Etape 1 : Poser le paradoxe. Le village planetaire suppose une connexion universelle, or la fracture numerique etablit une separation nette entre connectes et deconnectes.",
-        "Etape 2 : Apporter des donnees ou arguments comparatifs. En Europe, le taux de penetration d'Internet depasse 90 % avec une couverture haut debit generalisee, facilitant le teletravail et l'e-education.",
-        "Etape 3 : Montrer la realite dans les zones rurales d'Afrique subsaharienne, ou le manque d'infrastructure electrique de base et le cout eleve des abonnements freinent l'acces aux technologies.",
-        "Etape 4 : Conclure en affirmant que le village planetaire est une realite privilegiee pour une minorite connectee, tandis que les exclus vivent en marge de cette revolution."
+        "1. Ce parcours illustre la mondialisation économique et la division internationale du travail orchestrée par les firmes multinationales.",
+        "2. Les deux volets indispensables sont les transports maritimes/aériens (acheminement des composants et du produit fini jusqu'au Port de Dakar) et les télécommunications (coordination instantanée des usines, commandes et paiements numériques).",
+        "3. L'Afrique intervient surtout en début de chaîne comme fournisseur de matières premières (cobalt) et en fin de chaîne comme marché de consommation. Elle peut améliorer sa position en transformant localement ses minerais, en formant des ingénieurs et en développant des industries et services numériques africains."
       ],
       "necessite_schema": false
     },
     {
       "numero": 3,
-      "type": "Sujet_Examen",
-      "titre": "Dissertation de geographie (Sujet type BFEM)",
-      "enonce": "Sujet : Peut-on affirmer aujourd'hui que la planete Terre est devenue un village ? Redigez l'introduction et le plan detaille de votre devoir.",
+      "type": "Approfondissement",
+      "titre": "Mondialisation culturelle : menace ou chance pour le Sénégal ?",
+      "enonce": "En vous appuyant sur la pensée de Léopold Sédar Senghor (« le rendez-vous du donner et du recevoir ») et sur des exemples sénégalais actuels, montrez en deux paragraphes organisés :\n1. Quels risques culturels la mondialisation fait peser sur la jeunesse sénégalaise.\n2. Comment le Sénégal fait rayonner sa propre culture dans le village planétaire.",
       "corrige_etapes": [
-        "Etape 1 : Redaction de l'introduction. Amenee : la reference a Marshall McLuhan et au concept de village planetaire grace aux TIC. Definition des termes : mondialisation, interdependance. Problematique : Dans quelle mesure la planete est-elle un espace unifie et interdependant, tout en restant marque par des fractures economiques et spatiales profondes ? Annonce du plan : 1. Les manifestations de l'unite et de l'interdependance planetaires. 2. Les limites et les fractures qui persistent. 3. Vers la necessite d'une responsabilite partagee.",
-        "Etape 2 : Plan detaille de la partie 1 (Unite). A. La revolution des transports et des communications (abolition des distances). B. L'economie mondialisee et l'interdependance des marches (chaines de valeur, EMN).",
-        "Etape 3 : Plan detaille de la partie 2 (Fractures). A. Les inegalites de developpement et la fracture numerique. B. Le renforcement des frontieres et les conflits geopolitiques.",
-        "Etape 4 : Plan detaille de la partie 3 (Responsabilite). A. Les defis globaux exigeant une action collective (climat, sante). B. L'emergence d'une citoyennete mondiale et du multilateralisme."
+        "Paragraphe 1 — Les risques culturels : L'exposition massive aux séries, réseaux sociaux et modes de consommation occidentaux ou asiatiques peut entraîner une forme d'acculturation, un recul de la pratique soignée des langues nationales (wolof, pulaar, sérère, diola, etc.) et l'adoption de comportements individualistes éloignés des valeurs traditionnelles de solidarité.",
+        "Paragraphe 2 — Le rayonnement culturel sénégalais : Grâce aux mêmes médias mondiaux et aux échanges internationaux, le Sénégal « donne » aussi au monde : rayonnement de la musique sénégalaise (mbalax, hip-hop dakarois), succès internationaux du cinéma et de la littérature sénégalais, prestige sportif des Lions de la Téranga et inscription du ceebu jën (thiéboudienne) au patrimoine culturel immatériel de l'UNESCO en 2021."
       ],
       "necessite_schema": false
     },
     {
       "numero": 4,
-      "type": "Application",
-      "titre": "Schema fonctionnel des flux et des barrieres mondiales",
-      "enonce": "Realisez un schema de synthese representant les flux mondiaux qui unissent la planete et les obstacles qui la divisent.",
+      "type": "Approfondissement",
+      "titre": "Opportunités et défis du village planétaire pour la jeunesse sénégalaise",
+      "enonce": "La population du Sénégal est très jeune (plus de 60 % a moins de 25 ans). Présentez dans un tableau ou un texte structuré deux grandes opportunités et deux grands défis que la mondialisation offre à cette jeunesse, puis indiquez deux leviers pour réussir son insertion dans le monde actuel.",
       "corrige_etapes": [
-        "Etape 1 : Dessiner un globe terrestre central symbolisant la Terre.",
-        "Etape 2 : Tracer des fleches multidirectionnelles epaisses representant les flux de capitaux, d'informations et de marchandises entre les poles de la Triade et les pays emergents.",
-        "Etape 3 : Tracer des barrieres ou des murs de separation (lignes hachees rouges) representant les frontieres securitaires et la fracture numerique.",
-        "Etape 4 : Ajouter une legende claire et un titre approprie au schema."
+        "Deux opportunités : 1) Accès mondial au savoir et aux formations (plateformes éducatives, bourses, langues étrangères) ; 2) Entrepreneuriat numérique et ouverture de marchés extérieurs permettant de travailler ou de vendre des services depuis le Sénégal.",
+        "Deux défis : 1) Chômage et concurrence internationale qui alimentent l'exode des cerveaux et les drames de l'émigration irrégulière ; 2) Inégalités d'accès au numérique et au financement entre jeunes urbains et jeunes ruraux.",
+        "Deux leviers de réussite : 1) Renforcer la formation professionnelle, scientifique et numérique adaptée aux besoins de l'économie ; 2) Soutenir l'entrepreneuriat local (agriculture modernisée, artisanat valorisé, start-ups) pour créer des emplois décents au Sénégal."
       ],
-      "necessite_schema": true,
-      "description_schema": "Schema conceptuel montrant d'un cote des flux rapides de capitaux et d'informations reliant les grandes metropoles mondiales, et de l'autre des barrieres physiques et numeriques separant les pays deverses dans la pauvrete."
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "Sujet type BFEM — Dissertation : La planète Terre est-elle vraiment un village ?",
+      "enonce": "Sujet de dissertation (type BFEM) :\n« Grâce aux progrès des transports et des télécommunications, la planète Terre est souvent comparée à un village planétaire. Pourtant, de nombreuses fractures rappellent que le monde reste profondément divisé. »\nAprès avoir montré les réalités qui justifient l'expression de « village planétaire », expliquez les limites de cette image et les conditions d'une mondialisation plus juste.",
+      "corrige_etapes": [
+        "Introduction : Accroche sur la formule de Marshall McLuhan (années 1960) et l'instantanéité des échanges actuels. Définition du « village planétaire » (interconnexion et compression espace-temps). Problématique : Dans quelle mesure la Terre fonctionne-t-elle aujourd'hui comme un village, et quelles fractures contredisent encore cette image ? Annonce du plan.",
+        "Partie I — Une planète effectivement interconnectée et interdépendante : 1) Révolution des transports (aviation, conteneurs) et des TIC (câbles sous-marins, Internet, mobile) qui abolissent les distances (ex. liens quotidiens entre le Sénégal et sa diaspora). 2) Interdépendance économique (firmes multinationales, commerce mondial) et échanges culturels intenses (sport, musique, rayonnement du Sénégal). 3) Destin écologique et sanitaire partagé (changement climatique, pandémies).",
+        "Transition : Toutefois, être connecté ne signifie pas vivre dans l'égalité et la concorde d'un véritable village.",
+        "Partie II — Un village fracturé qui appelle une citoyenneté mondiale : 1) Persistance des inégalités Nord-Sud et internes, ainsi que de la fracture numérique. 2) Durcissement des frontières pour les migrants pauvres contrastant avec la liberté des capitaux. 3) Conflits géopolitiques, nationalismes et replis identitaires. 4) Nécessité d'une gouvernance mondiale plus équitable (réforme de l'ONU, ODD) et d'une citoyenneté mondiale responsable.",
+        "Conclusion : La Terre est un village sur le plan technique et informationnel, mais pas encore sur le plan social et politique. L'enjeu du XXIe siècle est de transformer cette interconnexion en véritable solidarité internationale."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Sujet type BFEM — Commentaire de texte : Les paradoxes du village planétaire",
+      "enonce": "Document : Texte adapté d'un géographe contemporain :\n« En un clic, un jeune de Dakar échange en temps réel avec un ami à Paris, suit une conférence diffusée depuis Tokyo et découvre les dernières tendances culturelles du monde entier. Les marchandises traversent les océans en quelques jours. Pourtant, ce même monde connecté élève chaque année de nouveaux murs aux frontières, concentre plus de la moitié des richesses entre les mains d'une minorité et laisse des centaines de millions de personnes sans électricité ni accès fiable à Internet. La mondialisation rapproche les lieux, mais elle ne rapproche pas automatiquement les conditions de vie. »\n\nConsignes :\n1. Présentez la nature du document et son idée générale.\n2. Relevez dans le texte deux manifestations du « village planétaire » et trois limites qui nuancent cette image.\n3. Expliquez la dernière phrase du texte (« La mondialisation rapproche les lieux, mais elle ne rapproche pas automatiquement les conditions de vie ») en vous appuyant sur un exemple précis tiré de l'actualité ou du Sénégal.",
+      "corrige_etapes": [
+        "1. Nature et idée générale : Il s'agit d'un texte d'analyse géographique qui met en lumière les paradoxes du village planétaire : une forte interconnexion technique et culturelle coexistant avec de profondes inégalités et barrières.",
+        "2. Relevé dans le texte : Manifestations du village planétaire : 1) échanges instantanés à distance entre Dakar, Paris et Tokyo (TIC et culture mondiale) ; 2) circulation rapide des marchandises à travers les océans. Limites relevées : 1) élévation de nouveaux murs aux frontières ; 2) forte concentration des richesses mondiales entre les mains d'une minorité ; 3) persistance de centaines de millions de personnes privées d'électricité et d'Internet (fracture numérique).",
+        "3. Explication de la dernière phrase : La vitesse des avions et d'Internet réduit le temps de communication entre l'Afrique et l'Europe (les lieux sont proches), mais les niveaux de vie, d'accès aux soins, à l'emploi ou au haut débit restent très inégaux entre un pays développé du Nord et un pays en développement comme le Sénégal, ou même entre le centre de Dakar et un village enclavé de Kédougou. C'est pourquoi la mondialisation doit s'accompagner de politiques de développement et de solidarité."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "Qui a popularise l'expression village planetaire au debut des annees 1960 ?",
+      "question": "Qui a popularisé la notion de « village planétaire » dans les années 1960 ?",
       "options": [
-        "Albert Jacquard",
         "Marshall McLuhan",
-        "Kofi Annan",
-        "Elie Reclus"
+        "Adam Smith",
+        "Christophe Colomb",
+        "Vasco de Gama"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le penseur canadien Marshall McLuhan a forgé l'expression pour illustrer l'effet des médias modernes sur les distances."
+    },
+    {
+      "question": "Quel facteur principal explique l'impression de « rétrécissement » de la planète ?",
+      "options": [
+        "La dérive rapide des continents",
+        "L'accélération des transports et des télécommunications",
+        "La baisse de la population mondiale",
+        "La disparition des océans"
       ],
       "correctIndex": 1,
-      "explanation": "Marshall McLuhan est le theoreticien canadien des media qui a forge l'expression village planetaire pour decrire l'impact des technologies de communication."
+      "explanation": "La vitesse des avions, des porte-conteneurs et d'Internet crée une compression de l'espace-temps."
     },
     {
-      "question": "Quel facteur principal contribue le plus a la reduction de la distance espace-temps ?",
+      "question": "Quels acteurs économiques organisent la production d'un même objet dans plusieurs pays du monde ?",
       "options": [
-        "L'augmentation de la population mondiale",
-        "La diminution des terres agricoles",
-        "La revolution des transports et des TIC",
-        "L'expansion des zones arides"
+        "Les firmes multinationales (FMN)",
+        "Les communes rurales",
+        "Les bibliothèques scolaires",
+        "Les coopératives de quartier"
       ],
-      "correctIndex": 2,
-      "explanation": "Ce sont les progres fulgurants de l'aviation, des telecommunications et d'Internet qui accelerent les echanges et compressent l'espace-temps."
+      "correctIndex": 0,
+      "explanation": "Les firmes multinationales fragmentent leurs chaînes de production à l'échelle mondiale pour optimiser leurs coûts."
     },
     {
-      "question": "Que met en evidence la notion de fracture numerique ?",
+      "question": "Quel élément du patrimoine sénégalais a été inscrit au patrimoine culturel immatériel de l'UNESCO en 2021 ?",
       "options": [
-        "L'egalite parfaite d'acces a Internet dans le monde",
-        "La disparite d'acces aux technologies de l'information entre regions et populations",
-        "La disparition complete de la television au profit de la radio",
-        "L'unification des systemes informatiques mondiaux"
+        "Le ceebu jën (thiéboudienne)",
+        "Le Train Express Régional",
+        "L'autoroute Ila Touba",
+        "Le câble sous-marin ACE"
       ],
-      "correctIndex": 1,
-      "explanation": "La fracture numerique designe la fosse qui separe les connectes des deconnectes, illustrant les inegalites de developpement."
+      "correctIndex": 0,
+      "explanation": "L'art culinaire du ceebu jën a été reconnu par l'UNESCO, illustrant le rayonnement culturel du Sénégal."
     },
     {
-      "question": "Laquelle de ces affirmations caracterise le mieux les frontieres dans le monde actuel ?",
+      "question": "Quelle expression célèbre de Léopold Sédar Senghor résume l'idéal d'un échange culturel équilibré ?",
       "options": [
-        "Elles ont toutes ete supprimees par les accords de libre-echange",
-        "Elles sont totalement impermeables pour tous les flux",
-        "Elles se durcissent pour les hommes vulnerables tout en s'effacant pour les capitaux",
-        "Elles n'existent plus que sur les cartes anciennes"
-      ],
-      "correctIndex": 2,
-      "explanation": "La mondialisation liberalise les flux immateriels et financiers, mais renforce les controles et les barrieres physiques pour les flux migratoires."
-    },
-    {
-      "question": "Quel defi global necessite imperativement une cooperation internationale ?",
-      "options": [
-        "La celebration des fetes nationales locales",
-        "Le rechauffement climatique et la preservation de l'environnement",
-        "La fixation des monnaies nationales de maniere isolee",
-        "L'interdiction des echanges culturels transfrontaliers"
+        "La main invisible du marché",
+        "Le rendez-vous du donner et du recevoir",
+        "Le plan quinquennal impératif",
+        "La zone blanche numérique"
       ],
       "correctIndex": 1,
-      "explanation": "Le rechauffement climatique ignore les frontieres et exige une reponse solidaire et multilateraliste de tous les etats."
+      "explanation": "Senghor défendait l'ouverture aux autres cultures tout en partageant la richesse des cultures africaines."
     },
     {
-      "question": "Qu'est-ce qu'une entreprise multinatioanale (EMN) illustre dans le village planetaire ?",
+      "question": "Quel paradoxe caractérise les frontières dans la mondialisation actuelle ?",
       "options": [
-        "L'autarcie economique totale de chaque pays",
-        "La fragmentation de la chaine de valeur a l'echelle mondiale",
-        "La fin de toute production industrielle dans les pays du Sud",
-        "L'absence d'echange commercial entre continents"
+        "Elles sont fermées aux marchandises mais ouvertes sans visa à tout le monde",
+        "Elles s'ouvrent facilement aux capitaux et informations mais se durcissent pour les migrants pauvres",
+        "Elles n'existent plus sur aucun continent",
+        "Elles empêchent totalement la circulation d'Internet"
       ],
       "correctIndex": 1,
-      "explanation": "Les EMN organisent la production en decomposant les etapes de fabrication dans plusieurs pays, illustrant l'interdependance economique."
+      "explanation": "La fluidité des flux financiers contraste avec le renforcement des murs et des restrictions migratoires."
+    },
+    {
+      "question": "Pourquoi le changement climatique prouve-t-il que l'humanité partage un destin commun ?",
+      "options": [
+        "Parce qu'il ne touche qu'un seul pays",
+        "Parce que les émissions polluantes d'une région affectent le climat de toute la planète",
+        "Parce qu'il est causé uniquement par les collégiens",
+        "Parce qu'il n'a aucun effet sur l'Afrique"
+      ],
+      "correctIndex": 1,
+      "explanation": "L'atmosphère et les océans sont des biens communs : le réchauffement global affecte directement des régions vulnérables comme le Sahel et les côtes sénégalaises."
+    },
+    {
+      "question": "Qu'appelle-t-on l'« exode des cerveaux » pour un pays comme le Sénégal ?",
+      "options": [
+        "L'arrivée massive de touristes sur la Petite Côte",
+        "Le départ durable de diplômés et professionnels qualifiés (médecins, ingénieurs) vers les pays riches",
+        "La construction de nouvelles universités régionales",
+        "L'utilisation d'ordinateurs dans les collèges"
+      ],
+      "correctIndex": 1,
+      "explanation": "L'exode des cerveaux prive les pays en développement de compétences formées localement."
+    },
+    {
+      "question": "Que désigne le sigle ODD adopté par l'ONU pour l'horizon 2030 ?",
+      "options": [
+        "Organisations de Défense Douanière",
+        "Objectifs de Développement Durable",
+        "Opérateurs de Données Digitales",
+        "Offres de Dons Directs"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les 17 Objectifs de Développement Durable fixent un cap mondial contre la pauvreté, les inégalités et la crise climatique."
+    },
+    {
+      "question": "Quelle opportunité majeure le village planétaire offre-t-il à la jeunesse sénégalaise ?",
+      "options": [
+        "L'accès mondial au savoir, aux formations numériques et à l'entrepreneuriat innovant",
+        "La suppression de tous les examens scolaires",
+        "La fin de toute concurrence économique",
+        "La gratuité automatique des billets d'avion"
+      ],
+      "correctIndex": 0,
+      "explanation": "Internet et l'ouverture internationale permettent aux jeunes d'apprendre, de créer des start-ups et de rayonner dans le monde."
+    },
+    {
+      "question": "Qu'est-ce que la citoyenneté mondiale ?",
+      "options": [
+        "Le fait de renoncer à sa nationalité sénégalaise",
+        "La conscience d'appartenir à une communauté humaine solidaire et responsable face aux défis planétaires",
+        "L'obligation de vivre sur un autre continent",
+        "L'appartenance exclusive à une firme multinationale"
+      ],
+      "correctIndex": 1,
+      "explanation": "La citoyenneté mondiale associe enracinement local et responsabilité solidaire envers la planète et autrui."
+    },
+    {
+      "question": "Quelle conclusion géographique nuance le mieux la question « La planète Terre, un village ? »",
+      "options": [
+        "La Terre n'est connectée par aucun réseau",
+        "La Terre est un village sur le plan technique des échanges, mais reste profondément divisée par les inégalités et les frontières",
+        "Tous les habitants de la Terre ont exactement le même niveau de vie",
+        "La mondialisation n'a aucun impact sur l'Afrique"
+      ],
+      "correctIndex": 1,
+      "explanation": "Une bonne analyse au BFEM distingue toujours l'interconnexion technique réelle des fractures sociales et politiques persistantes."
     }
   ],
   "fiche_memo": [
-    "Marshall McLuhan a popularise le concept de village planetaire dans les annees 1960 grace aux progres des TIC.",
-    "La compression spatio-temporal designe l'acceleration des transports et des communications qui rapproche virtuellement les territoires.",
-    "L'interdependance mondiale se manifeste dans les domaines economique, culturel, climatique et sanitaire.",
-    "La fracture numerique et les inegalites de developpement constituent les principales limites de l'image du village.",
-    "Les frontieres se renforcent pour les migrations humaines malgre la fluidite des flux financiers.",
-    "La citoyennete mondiale implique une responsabilite partagee face aux defis globaux et environnementaux."
+    "« Village planétaire » (Marshall McLuhan, années 1960) : image désignant le rapprochement des sociétés par les transports rapides et les TIC (compression espace-temps).",
+    "Interdépendance économique : mondialisation des échanges, firmes multinationales, division internationale du travail et rôle actif des diasporas (transferts vers le Sénégal).",
+    "Échanges culturels : double mouvement entre risque d'uniformisation (culture de masse dominante) et métissage / rayonnement des cultures africaines (mbalax, cinéma, thiéboudienne à l'UNESCO).",
+    "Limites du village planétaire : fortes inégalités de richesse Nord-Sud et internes, fracture numérique et marginalisation de certains espaces ruraux.",
+    "Paradoxe des frontières : libre circulation des capitaux et données, mais durcissement des visas et des murs pour les migrants vulnérables.",
+    "Divisions géopolitiques : guerres, terrorisme, rivalités entre puissances et replis identitaires contredisent l'harmonie villageoise.",
+    "Jeunesse sénégalaise (> 60 % de moins de 25 ans) : opportunités (savoir mondial, start-ups, ouverture) mais défis (chômage, exode des cerveaux, émigration irrégulière).",
+    "Citoyenneté mondiale : solidarité internationale, protection de l'environnement, Objectifs de Développement Durable (ODD) et enracinement dans la téranga."
   ],
   "lexique": [
     {
-      "terme": "Village planetaire",
-      "definition": "Expression designant la planete vue comme un espace unifie et interconnecte ou les distances sont abolies par les technologies."
+      "terme": "Village planétaire",
+      "definition": "Expression de Marshall McLuhan désignant le sentiment de proximité mondiale créé par la vitesse des médias, des télécommunications et des transports."
     },
     {
-      "terme": "Compression spatio-temporelle",
-      "definition": "Phenomene par lequel la perception de la distance diminue en raison de l'acceleration des vitesses de transport et de communication."
+      "terme": "Mondialisation",
+      "definition": "Processus d'intensification et d'interdépendance des échanges économiques, financiers, humains et culturels à l'échelle de la planète."
     },
     {
-      "terme": "Fracture numerique",
-      "definition": "Inegalite d'acces aux technologies de l'information et de la communication, notamment entre pays du Nord et pays du Sud."
+      "terme": "Compression de l'espace-temps",
+      "definition": "Réduction spectaculaire du temps nécessaire pour parcourir les distances ou transmettre une information grâce au progrès technique."
     },
     {
-      "terme": "Interdependance",
-      "definition": "Situation de dependance mutuelle entre plusieurs acteurs ou pays dont les economies et les destins sont lies."
+      "terme": "Firme multinationale (FMN)",
+      "definition": "Grande entreprise qui implante ses filiales et organise sa production ou sa vente dans plusieurs pays à travers le monde."
     },
     {
-      "terme": "Multilateralisme",
-      "definition": "Mode de relations internationales fondé sur la cooperation entre plusieurs etats pour resoudre des problemes communs."
+      "terme": "Uniformisation culturelle",
+      "definition": "Tendance à la standardisation des modes de vie, de consommation et des références culturelles sous l'influence des modèles dominants."
     },
     {
-      "terme": "Citoyennete mondiale",
-      "definition": "Conscience d'appartenir a la communaute humaine globale et engagement pour la solidarite et la preservation de la planete."
+      "terme": "Métissage culturel",
+      "definition": "Rencontre et enrichissement réciproque de plusieurs cultures donnant naissance à de nouvelles créations originales."
+    },
+    {
+      "terme": "Diaspora",
+      "definition": "Ensemble des ressortissants d'un pays vivant à l'étranger tout en conservant des liens familiaux, économiques et culturels avec leur pays d'origine."
+    },
+    {
+      "terme": "Exode des cerveaux",
+      "definition": "Émigration durable de travailleurs hautement qualifiés (médecins, ingénieurs, chercheurs) des pays en développement vers les pays développés."
+    },
+    {
+      "terme": "Citoyenneté mondiale",
+      "definition": "Conscience d'appartenir à une communauté humaine partageant un destin commun et impliquant des responsabilités écologiques et solidaires."
+    },
+    {
+      "terme": "Objectifs de Développement Durable (ODD)",
+      "definition": "Programme de 17 objectifs adoptés par l'ONU pour 2030 visant à réduire la pauvreté, protéger la planète et garantir la paix et la prospérité."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Concept clé",
+      "front": "Qui a créé l'expression « village planétaire » et que signifie-t-elle ?",
+      "back": "Marshall McLuhan (années 1960) : l'abolition des distances par les médias et transports donne l'impression que l'humanité vit dans un même village."
+    },
+    {
+      "tag": "Économie",
+      "front": "Comment les firmes multinationales participent-elles au village planétaire ?",
+      "back": "Elles fragmentent la production d'un même bien sur plusieurs continents (conception, matières premières, composants, assemblage et vente)."
+    },
+    {
+      "tag": "Culture",
+      "front": "Quelles sont les deux faces de la mondialisation culturelle ?",
+      "back": "Un risque d'uniformisation autour des modèles dominants, mais aussi le métissage et le rayonnement international des cultures africaines (musique, cinéma, thiéboudienne)."
+    },
+    {
+      "tag": "Limites",
+      "front": "Quel paradoxe observe-t-on à propos des frontières dans le monde actuel ?",
+      "back": "Les frontières s'ouvrent aux capitaux, aux marchandises et aux données, mais se durcissent pour les migrants pauvres."
+    },
+    {
+      "tag": "Jeunesse",
+      "front": "Citez deux opportunités et deux défis de la mondialisation pour la jeunesse sénégalaise.",
+      "back": "Opportunités : accès au savoir mondial et entrepreneuriat numérique. Défis : chômage face à la concurrence, exode des cerveaux et émigration irrégulière."
+    },
+    {
+      "tag": "Citoyenneté",
+      "front": "Qu'implique la citoyenneté mondiale au quotidien ?",
+      "back": "Agir localement en pensant globalement : préserver l'environnement, lutter contre la désinformation, respecter la diversité et soutenir les ODD."
     }
   ],
   "metadata_future": {
     "wolof_pret": false
-  },
-  "partie": "Programme officiel",
-  "resume_court": "Etude critique de la notion de village planetaire, analysant les facteurs d'interconnexion mondiale et les fractures persistantes."
+  }
 }

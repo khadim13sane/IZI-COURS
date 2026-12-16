@@ -1,254 +1,451 @@
 {
   "id": "3eme-fr-01-phrase-subordination",
   "niveau": "3eme",
-  "serie": "Tronc commun (BFEM)",
+  "serie": "Collège — BFEM",
   "matiere": "francais",
   "numero_chapitre": 1,
   "titre_chapitre": "La phrase simple, la phrase complexe et la subordination",
   "duree_heures": 4,
+  "partie": "Partie 1 : Étude de la langue",
+  "resume_court": "Maîtriser l’analyse logique de la phrase complexe au BFEM : distinguer juxtaposition, coordination et subordination, identifier la nature et la fonction des subordonnées relatives, complétives et circonstancielles, et choisir le bon mode verbal.",
   "objectifs_pedagogiques": [
-    "Identifier la nature et la fonction de chaque proposition dans une phrase complexe.",
-    "Maîtriser les procédés de liaison entre propositions : juxtaposition, coordination et subordination.",
-    "Analyser avec rigueur les subordonnées relatives, complétives et interrogatives indirectes.",
-    "Maîtriser les nuances et les modes verbaux employés dans les subordonnées circonstancielles."
+    "Distinguer une phrase simple d’une phrase complexe en repérant les verbes conjugués et les propositions.",
+    "Différencier avec rigueur les trois procédés de liaison : juxtaposition, coordination et subordination.",
+    "Analyser la nature et la fonction grammaticale des propositions subordonnées relatives, complétives et interrogatives indirectes.",
+    "Identifier les valeurs logiques (temps, cause, conséquence, but, condition, opposition, concession) et les modes verbaux des subordonnées circonstancielles.",
+    "Transformer une phrase simple en phrase complexe (et inversement) pour enrichir son expression écrite au BFEM."
   ],
   "prerequis": [
-    "Notion de phrase simple, sujet, verbe, attribut et compléments d'objet.",
-    "Reconnaissance des natures de mots (classes grammaticales) et de leurs fonctions.",
-    "Connaissance des conjonctions de coordination et des subordonnants courants."
+    "Savoir repérer le verbe conjugué et le sujet dans une phrase simple.",
+    "Connaître les principales fonctions grammaticales (COD, COI, complément du nom, complément circonstanciel).",
+    "Reconnaître les conjonctions de coordination (mais, ou, et, donc, or, ni, car) et les signes de ponctuation."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Combien de propositions contient la phrase suivante : « Le train de Thiès arriva à l’heure, mais les voyageurs restèrent sur le quai parce qu’une pluie soudaine tombait » ?",
+      "options": [
+        "Deux propositions",
+        "Trois propositions",
+        "Quatre propositions",
+        "Une seule proposition"
+      ],
+      "correctIndex": 1,
+      "explanation": "Il y a trois verbes conjugués (« arriva », « restèrent », « tombait »), donc trois propositions : deux indépendantes coordonnées par « mais » et une subordonnée circonstancielle de cause introduite par « parce qu’ »."
+    },
+    {
+      "question": "Dans la phrase « Le livre que Fatou a emprunté à la bibliothèque de Dakar est passionnant », quelle est la nature de la proposition « que Fatou a emprunté à la bibliothèque de Dakar » ?",
+      "options": [
+        "Proposition subordonnée complétive conjonctive",
+        "Proposition subordonnée relative",
+        "Proposition subordonnée circonstancielle de cause",
+        "Proposition indépendante coordonnée"
+      ],
+      "correctIndex": 1,
+      "explanation": "Elle est introduite par le pronom relatif « que », qui reprend l’antécédent nominal « Le livre » : c’est donc une proposition subordonnée relative, complément de l’antécédent « livre »."
+    },
+    {
+      "question": "Quel mode verbal emploie-t-on obligatoirement après la locution conjonctive « bien que » ?",
+      "options": [
+        "L’indicatif",
+        "Le conditionnel",
+        "Le subjonctif",
+        "L’impératif"
+      ],
+      "correctIndex": 2,
+      "explanation": "Les locutions conjonctives de concession « bien que » et « quoique » commandent toujours le mode subjonctif (ex. : « bien qu’il soit fatigué »)."
+    }
   ],
   "sections": [
     {
-      "titre": "1. Analyse logique : nature et fonction des propositions",
+      "titre": "1. De la phrase simple à la phrase complexe : juxtaposition et coordination",
       "explication_complete": [
-        "L'étude de la phrase complexe constitue l'un des piliers de l'épreuve de français au BFEM. Contrairement à la phrase simple qui ne comporte qu'un seul verbe conjugué (et donc une seule proposition), la phrase complexe en contient au moins deux, introduisant ainsi autant de propositions qu'il y a de noyaux verbaux.",
-        "Le passage de la phrase simple à la phrase complexe s'opère par trois procédés syntaxiques fondamentaux : la juxtaposition, la coordination et la subordination. La juxtaposition relie les propositions par un simple signe de ponctuation (virgule, point-virgule, deux-points), établissant une relation de sens implicite. La coordination les unit au moyen d'une conjonction de coordination (mais, ou, et, donc, or, ni, car) ou d'un adverbe de liaison (cependant, puis, ensuite), conférant une autonomie syntaxique équivalente aux propositions coordonnées.",
-        "La subordination, quant à elle, introduit une hiérarchie syntaxique. La proposition subordonnée dépend d'une proposition principale (ou matrice) dont elle complète ou modifie le sens. Elle ne peut être isolée et remplit une fonction grammaticale précise à l'égard de la principale ou d'un de ses éléments."
+        "En grammaire française, la proposition est un groupe de mots organisé autour d’un verbe noyau, le plus souvent conjugué. Une phrase simple ne contient qu’un seul verbe conjugué et ne comporte donc qu’une seule proposition, appelée proposition indépendante. Par exemple, « Les élèves de 3ème révisent sérieusement au CDI du collège » est une phrase simple, même si elle est longue et comporte plusieurs compléments. À l’inverse, une phrase complexe comporte au moins deux verbes conjugués, et donc au moins deux propositions reliées entre elles selon un rapport d’égalité ou de dépendance.",
+        "Lorsque deux propositions indépendantes ont le même statut syntaxique (aucune ne dépend de l’autre), elles peuvent être reliées par juxtaposition ou par coordination. La juxtaposition consiste à placer les propositions côte à côte en les séparant uniquement par un signe de ponctuation faible : une virgule, un point-virgule ou deux-points. Par exemple : « Le soleil se couche sur la Corniche de Dakar ; la brise marine rafraîchit enfin les rues. » Même si aucun mot de liaison n’apparaît, le lecteur perçoit un lien logique implicite (simultanéité, cause ou conséquence).",
+        "La coordination relie des propositions de même nature grammaticale à l’aide d’une conjonction de coordination (mais, ou, et, donc, or, ni, car) ou d’un adverbe de liaison (puis, ensuite, cependant, pourtant, en effet, toutefois). Contrairement à la juxtaposition, la coordination explicite clairement la relation logique : l’addition (et), l’opposition (mais, cependant), la cause (car), la conséquence (donc) ou le choix (ou). Par exemple : « Moussa a bien relu sa copie, donc il a évité les fautes d’accord. »",
+        "Dans une épreuve de BFEM (Texte Suivi de Questions ou Dictée-Questions), la première étape de l’analyse logique consiste toujours à compter les verbes conjugués, puis à délimiter les frontières de chaque proposition par des crochets. Attention aux verbes à l’infinitif ou au participe employés seuls : sauf cas particulier des propositions infinitives ou participiales, ils ne forment pas de proposition autonome autour d’un verbe conjugué. Maîtriser la différence entre juxtaposition, coordination et subordination permet également d’éviter les phrases hachées en rédaction."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "Définition de la proposition et liens syntaxiques",
-          "contenu": "Une proposition s'articule autour d'un verbe conjugué. Dans une phrase complexe, les propositions peuvent être juxtaposées (séparées par une ponctuation), coordonnées (reliées par une conjonction de coordination) ou subordonnées (introduites par un subordonnant et dépendantes d'une principale)."
+          "titre": "Compter les propositions et identifier les liens d’égalité",
+          "contenu": "En règle générale, il y a autant de propositions que de verbes conjugués. Deux propositions indépendantes séparées par une virgule, un point-virgule ou deux-points sont juxtaposées. Deux propositions indépendantes reliées par mais, ou, et, donc, or, ni, car (ou un adverbe de liaison) sont coordonnées."
         },
         {
           "type": "METHODE",
-          "titre": "Méthode pour l'analyse logique au BFEM",
-          "contenu": "1. Compter les verbes conjugués pour déterminer le nombre de propositions.\n2. Repérer les signes de ponctuation ou les connecteurs (conjonctions, pronoms relatifs, subordonnants).\n3. Isoler chaque proposition en précisant si elle est indépendante, principale ou subordonnée.\n4. Pour chaque subordonnée, indiquer sa nature exacte (sa classe grammaticale) et sa fonction par rapport à la principale ou au mot qu'elle complète."
+          "titre": "Démarche en 4 étapes pour faire l’analyse logique au BFEM",
+          "contenu": "1. Souligner tous les verbes conjugués de la phrase. 2. Encadrer les mots de liaison (ponctuation, conjonctions de coordination, subordonnants). 3. Délimiter chaque proposition avec des crochets. 4. Nommer la nature (indépendante, principale, subordonnée) et la fonction exacte de chaque proposition."
         }
       ],
-      "formules": [
-        "Nombre de propositions = Nombre de verbes conjugués",
-        "Proposition subordonnée = Subordonnant + Proposition dépendante"
-      ]
+      "formules": []
     },
     {
-      "titre": "2. Subordonnées circonstancielles et modes",
+      "titre": "2. Les propositions subordonnées relatives : expanser le nom avec précision",
       "explication_complete": [
-        "Les propositions subordonnées circonstancielles expriment les différentes circonstances de l'action principale : le temps, la cause, la conséquence, le but, la concession, l'opposition ou la condition. Elles occupent la fonction de complément circonstanciel du verbe de la proposition principale et sont généralement déplaçables et supprimables.",
-        "L'une des difficultés majeures réside dans le choix du mode verbal (indicatif, subjonctif ou conditionnel) exigé par la conjonction ou la locution conjonctive de subordination. Par exemple, la cause s'exprime traditionnellement à l'indicatif (parce que, puisque), tandis que le but et la condition exigent le subjonctif (afin que, à condition que) ou le conditionnel selon la nuance apportée.",
-        "Dans le contexte de rédaction des copies de français au BFEM, la maîtrise des nuances de cause et de conséquence permet d'éviter les confusions fréquentes entre des locutions proches comme 'si bien que' (conséquence, indicatif) et 'pour que' (but, subjonctif)."
+        "Contrairement à la juxtaposition et à la coordination, la subordination établit une hiérarchie entre deux propositions : une proposition principale (qui porte l’idée essentielle) et une proposition subordonnée (qui dépend de la principale et ne peut pas fonctionner seule comme phrase complète). La proposition subordonnée relative est l’une des subordonnées les plus fréquentes. Elle sert à compléter ou préciser un nom ou un pronom placé avant elle dans la principale, que l’on appelle son antécédent.",
+        "La proposition subordonnée relative est introduite par un pronom relatif simple (qui, que, quoi, dont, où) ou composé (lequel, laquelle, auquel, duquel, auxquels, desquelles). Ce pronom relatif joue un double rôle capital : d’une part, il relie la subordonnée à la principale ; d’autre part, il remplace l’antécédent et occupe une fonction précise à l’intérieur de la subordonnée relative. Ainsi, « qui » est presque toujours sujet du verbe de la relative, « que » est COD, « dont » est complément du nom, COI ou complément d’agent, et « où » est complément circonstanciel de lieu ou de temps.",
+        "La fonction globale de la proposition subordonnée relative par rapport à la principale est toujours la même lorsqu’elle possède un antécédent : elle est complément de l’antécédent (expansion du nom), au même titre qu’un adjectif épithète ou un complément du nom. On distingue parfois la relative déterminative (indispensable au sens, sans virgule : « Les candidats qui travaillent régulièrement réussissent au BFEM ») et la relative explicative (encadrée de virgules, supprimable : « Le fleuve Sénégal, qui prend sa source en Guinée, traverse Saint-Louis »).",
+        "En 3ème, il faut également savoir éviter le piège classique de la confusion entre le pronom relatif « que » et la conjonction de subordination « que ». Le test est infaillible : si « que » est placé juste après un nom (ou un pronom) qu’il reprend, c’est un pronom relatif introduisant une subordonnée relative ; s’il est placé après un verbe (comme penser, dire, espérer, croire), c’est une conjonction de subordination introduisant une subordonnée complétive."
+      ],
+      "encadres": [
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Analyser une relative et la fonction de son pronom relatif",
+          "contenu": "Phrase : « La pirogue dont le pêcheur répare les filets appareillera demain à Cayar. » Principale : « La pirogue [...] appareillera demain à Cayar. » Subordonnée relative : « dont le pêcheur répare les filets », introduite par le pronom relatif « dont », complément de l’antécédent « pirogue ». À l’intérieur de la relative, « dont » (= de la pirogue) est complément du nom « filets »."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Ne pas confondre « que » relatif et « que » conjonction",
+          "contenu": "Dans « Le roman que je lis est émouvant », « que » suit le nom « roman » : c’est une subordonnée relative. Dans « Je sais que ce roman est émouvant », « que » suit le verbe « sais » : c’est une subordonnée complétive conjonctive."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "3. Les propositions subordonnées complétives et interrogatives indirectes",
+      "explication_complete": [
+        "La proposition subordonnée complétive est une proposition essentielle qui complète directement un verbe de la principale. Contrairement aux circonstancielles, elle ne peut généralement ni être supprimée ni être déplacée sans rendre la phrase incorrecte ou incomplète. Sa fonction la plus courante est celle de complément d’objet direct (COD) du verbe principal, mais elle peut aussi être sujet, attribut du sujet ou complément d’objet indirect (COI).",
+        "La complétive conjonctive pure est introduite par la conjonction de subordination « que » (ou « à ce que », « de ce que »). Le mode du verbe dans la complétive dépend du sens du verbe de la principale : on emploie l’indicatif après les verbes de déclaration, d’opinion ou de certitude à la forme affirmative (dire, affirmer, constater, penser, savoir : « Le professeur annonce que la dictée commencera à huit heures »). On emploie le subjonctif après les verbes de volonté, d’obligation, de souhait, de sentiment ou de doute (vouloir, exiger, craindre, regretter, douter, il faut que : « Les parents souhaitent que leurs enfants réussissent l’examen »).",
+        "La proposition subordonnée interrogative indirecte appartient à la famille des complétives. Elle rapporte une question de manière indirecte après un verbe exprimant l’interrogation, l’ignorance ou la recherche (demander, se demander, ignorer, chercher à savoir, ne pas savoir). Elle se termine par un point simple, jamais par un point d’interrogation, et ne présente pas d’inversion du sujet. Si la question porte sur toute la phrase (interrogation totale), elle est introduite par la conjonction « si » (« Le surveillant demande si tous les élèves sont présents »).",
+        "Si la question porte sur un élément précis (interrogation partielle), la subordonnée interrogative indirecte est introduite par un mot interrogatif : adverbe (où, quand, comment, pourquoi, combien), pronom interrogatif (qui, ce que, lequel) ou déterminant interrogatif (quel, quelle). Par exemple : « Aminata ignore comment résoudre cette équation. » Dans tous les cas, sa fonction grammaticale est COD du verbe principal. Attention à ne pas confondre le « si » de l’interrogative indirecte (qui suit un verbe comme « demander ») avec le « si » de la subordonnée circonstancielle de condition."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "Modes des subordonnées circonstancielles",
-          "contenu": "- Cause (parce que, puisque) : Indicatif.\n- Conséquence (si bien que, de sorte que) : Indicatif.\n- But (afin que, de peur que) : Subjonctif.\n- Concession / Opposition (bien que, alors que) : Subjonctif (concession) ou Indicatif (opposition).\n- Condition (si, à condition que) : Indicatif (après si) ou Subjonctif (après locutions conjonctives)."
+          "titre": "Indicatif ou subjonctif dans la complétive par « que »",
+          "contenu": "Verbe principal de certitude, perception ou déclaration (affirmatif) → Indicatif (« Je sais qu’il vient »). Verbe principal de volonté, doute, crainte, souhait, sentiment ou tournure impersonnelle d’obligation → Subjonctif (« Je crains qu’il ne soit en retard », « Il faut que tu révises »)."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Deux erreurs fréquentes sur l’interrogative indirecte",
+          "contenu": "1. Ne jamais mettre de point d’interrogation à la fin d’une interrogative indirecte (« Il demande où tu vas. »). 2. Ne pas confondre « si » interrogatif (« Je demande si tu viens » = COD) et « si » conditionnel (« Si tu viens, nous réviserons » = CC de condition)."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "4. Les propositions subordonnées circonstancielles : nuances logiques et modes verbaux",
+      "explication_complete": [
+        "Les propositions subordonnées circonstancielles précisent les circonstances de l’action exprimée dans la proposition principale. Elles sont introduites par une conjonction ou une locution conjonctive de subordination qui indique clairement la nuance logique. En général, elles sont déplaçables et supprimables (sauf certaines consécutives liées à un mot corrélateur comme « si... que » ou « tellement... que »). En classe de 3ème, sept grandes circonstances doivent être parfaitement maîtrisées pour le BFEM.",
+        "Les circonstancielles de temps situent l’action dans la durée : antériorité (avant que + subjonctif, jusqu’à ce que + subjonctif), simultanéité (quand, lorsque, pendant que, tandis que + indicatif) et postériorité (après que + indicatif, dès que, aussitôt que + indicatif). Les circonstancielles de cause expliquent l’origine du fait (parce que, puisque, comme, vu que, attendu que + indicatif ; non que + subjonctif). Les circonstancielles de conséquence expriment le résultat (de sorte que, si bien que, si... que, tellement... que, tant... que + indicatif ; trop... pour que + subjonctif).",
+        "Les circonstancielles de but indiquent l’objectif recherché ou l’effet à éviter (pour que, afin que, de peur que, de crainte que) et commandent toujours le subjonctif. Les circonstancielles de condition (ou d’hypothèse) posent une condition nécessaire à la réalisation de l’action principale : elles emploient « si » suivi de l’indicatif (jamais du conditionnel juste après « si » !), ou bien « à condition que », « pourvu que », « à moins que » suivis du subjonctif, ou encore « au cas où » suivi du conditionnel.",
+        "Enfin, il faut distinguer l’opposition (qui met en contraste deux faits indépendants, avec « alors que », « tandis que » + indicatif) et la concession (où la cause ne produit pas l’effet attendu, avec « bien que », « quoique », « sans que » + subjonctif, ou « même si » + indicatif). Par exemple : « Bien que la chaleur soit intense à Kaolack, les élèves poursuivent leurs révisions avec courage. » Savoir employer ces connecteurs avec le bon mode verbal donne immédiatement de la rigueur et de la fluidité aux rédactions du BFEM."
+      ],
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "Tableau mental des modes dans les circonstancielles",
+          "contenu": "Toujours SUBJONCTIF : avant que, jusqu’à ce que (temps) ; pour que, afin que, de peur que (but) ; bien que, quoique (concession) ; à condition que, pourvu que, à moins que (condition). Toujours INDICATIF : quand, lorsque, après que, parce que, puisque, comme, alors que, tandis que, même si, si (condition)."
         },
         {
           "type": "EXEMPLE_RESOLU",
-          "titre": "Analyse d'une circonstancielle de cause",
-          "contenu": "Phrase : 'Les élèves ont révisé avec ardeur parce que l'examen approche.'\n- Proposition principale : 'Les élèves ont révisé avec ardeur'.\n- Proposition subordonnée circonstancielle de cause : 'parce que l'examen approche'.\n- Nature : Proposition subordonnée conjonctive, introduite par la locution 'parce que'.\n- Fonction : Complément circonstanciel de cause du verbe 'ont révisé'."
-        },
-        {
-          "type": "ATTENTION",
-          "titre": "Piège fréquent sur le mode après 'à condition que'",
-          "contenu": "Ne jamais employer l'indicatif après la locution 'à condition que'. On écrit : 'Je viendrai à condition que tu m'invites' (au subjonctif présent), et non 'à condition que tu m'invites' avec un futur."
+          "titre": "Transformer un complément circonstanciel nominal en subordonnée",
+          "contenu": "Phrase simple : « À cause de la pluie, le match de navétanes a été reporté. » Transformation en subordonnée circonstancielle de cause : « Comme il pleuvait abondamment (ou : Parce qu’il pleuvait), le match de navétanes a été reporté. » On remplace le groupe nominal par un subordonnant + un verbe conjugué."
         }
       ],
-      "formules": [
-        "Subordonnée circonstancielle = Locution conjonctive + Verbe conjugué au mode requis"
-      ]
-    },
-    {
-      "titre": "3. L’interrogative indirecte et autres subordonnées nominales",
-      "explication_complete": [
-        "La phrase complexe intègre également des subordonnées qui jouent le rôle d'un groupe nominal au sein de la phrase, à l'instar des propositions subordonnées complétives conjonctives (introduites par 'que') et des propositions subordonnées interrogatives indirectes.",
-        "L'interrogative indirecte dépend d'un verbe exprimant une interrogation, un doute ou une recherche d'information (demander, ignorer, savoir, se demander). Elle n'est encadrée par aucun point d'interrogation et se place après la matrice. Elle est introduite par un pronom interrogatif (qui, que, quoi, lequel), un adjectif interrogatif (quel), un adverbe interrogatif (comment, où, quand, pourquoi) ou par la conjonction 'si' dans le cas d'une question totale.",
-        "Sur le plan syntaxique, la subordonnée interrogative indirecte assume la fonction de complément d'objet direct (COD) du verbe introducteur. Il convient de veiller rigoureusement à l'absence d'inversion du sujet dans la subordonnée interrogative indirecte par rapport à l'interrogative directe."
-      ],
-      "encadres": [
-        {
-          "type": "REGLE",
-          "titre": "Structure de l'interrogative indirecte",
-          "contenu": "Verbe introducteur (ex: savoir, demander) + Mot interrogatif (ou 'si') + Sujet + Verbe.\nExemple : 'Je me demande quand le train pour Saint-Louis partira.'"
-        },
-        {
-          "type": "ATTENTION",
-          "titre": "Inversion du sujet interdite",
-          "contenu": "Dans l'interrogative indirecte, l'ordre sujet-verbe est direct. Il est incorrect d'écrire : 'Il demande quand part le train'. Il faut écrire : 'Il demande quand le train part'."
-        }
-      ],
-      "formules": [
-        "Interrogative indirecte = Verbe de questionnement + Mot interrogatif (ou si) + Sujet + Verbe"
-      ]
+      "formules": []
     }
   ],
   "exercices": [
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Reconnaissance des types de liaison",
-      "enonce": "Dans les phrases suivantes extraites de chroniques sénégalaises, identifiez le nombre de propositions, puis indiquez si la liaison entre elles est une juxtaposition, une coordination ou une subordination : \n1. Fatou prépare le thiébou dien, pendant que les enfants jouent dans la cour de la concession.\n2. Le car rapide s'est arrêté brusquement ; le chauffeur a descendu pour réparer le pneu.\n3. Les étudiants manifestent de la détermination et ils réussiront brillamment au BFEM.",
+      "titre": "Identifier phrase simple, juxtaposition, coordination et subordination",
+      "enonce": "Indiquez si chacune des phrases suivantes est simple ou complexe. Pour les phrases complexes, précisez le procédé de liaison entre les propositions (juxtaposition, coordination ou subordination).\n1. Les pêcheurs de Guet-Ndar réparent leurs filets sur la plage dès l’aube.\n2. Le ciel s’assombrit brutalement ; les marchandes rangent aussitôt leurs étals.\n3. Ibrahima a révisé ses leçons toute la semaine, donc il aborde le devoir sereinement.\n4. Nous savons que la persévérance mène toujours à la réussite.",
       "corrige_etapes": [
-        "Phrase 1 : Deux verbes (prépare, jouent). 2 propositions. Liaison par 'pendant que' -> Subordination.",
-        "Phrase 2 : Deux verbes (s'est arrêté, a descendu). 2 propositions. Liaison par un point-virgule (;) -> Juxtaposition.",
-        "Phrase 3 : Deux verbes (manifestent, réussiront). 2 propositions. Liaison par la conjonction 'et' précédée d'une virgule -> Coordination."
+        "1. Un seul verbe conjugué (« réparent ») : c’est une phrase simple (une seule proposition indépendante).",
+        "2. Deux verbes conjugués (« s’assombrit », « rangent ») séparés par un point-virgule : phrase complexe formée de deux propositions indépendantes juxtaposées.",
+        "3. Deux verbes conjugués (« a révisé », « aborde ») reliés par la conjonction de coordination « donc » : phrase complexe formée de deux propositions indépendantes coordonnées.",
+        "4. Deux verbes conjugués (« savons », « mène ») reliés par la conjonction de subordination « que » : phrase complexe par subordination (une principale et une subordonnée complétive)."
       ],
       "necessite_schema": false
     },
     {
       "numero": 2,
       "type": "Application",
-      "titre": "Analyse logique de subordonnées relatives et complétives",
-      "enonce": "Analysez la nature et la fonction exacte des propositions subordonnées soulignées dans l'extrait suivant : \n'Le proviseur annonça <u>que les résultats du concours seraient proclamés lundi</u>. C'est un événement <u>qui mobilise toute la ville de Thiès</u>.'",
+      "titre": "Distinguer subordonnée relative et subordonnée complétive",
+      "enonce": "Dans chaque phrase, soulignez la proposition subordonnée introduite par « que », dites s’il s’agit d’une subordonnée relative ou d’une subordonnée complétive, puis indiquez sa fonction grammaticale.\n1. Le proviseur espère que les résultats du BFEM progresseront cette année.\n2. Le conte que grand-mère nous a raconté hier soir parlait de Leuk le Lièvre.\n3. Tout le monde constate que la propreté du collège est l’affaire de chacun.\n4. Les conseils que tu m’as donnés m’ont beaucoup aidé.",
       "corrige_etapes": [
-        "Première subordonnée ('que les résultats... lundi') : Nature : Proposition subordonnée conjonctive introduite par 'que'. Fonction : Complément d'objet direct (COD) du verbe 'annonça'.",
-        "Seconde subordonnée ('qui mobilise... Thiès') : Nature : Proposition subordonnée relative introduite par le pronom relatif 'qui'. Fonction : Complément de l'antécédent 'un événement'."
+        "1. « que les résultats du BFEM progresseront cette année » : introduite par la conjonction « que » après le verbe « espère » → subordonnée complétive conjonctive, COD du verbe « espère ».",
+        "2. « que grand-mère nous a raconté hier soir » : introduite par le pronom relatif « que » après le nom « conte » → subordonnée relative, complément de l’antécédent « conte ».",
+        "3. « que la propreté du collège est l’affaire de chacun » : introduite par la conjonction « que » après le verbe « constate » → subordonnée complétive conjonctive, COD du verbe « constate ».",
+        "4. « que tu m’as donnés » : introduite par le pronom relatif « que » après le nom « conseils » → subordonnée relative, complément de l’antécédent « conseils »."
       ],
       "necessite_schema": false
     },
     {
       "numero": 3,
       "type": "Approfondissement",
-      "titre": "Maîtrise des subordonnées circonstancielles et des modes",
-      "enonce": "Mettez le verbe entre parenthèses au mode et au temps qui conviennent, puis justifiez votre choix : \n1. Bien que la saison des pluies (commencer), les agriculteurs attendent encore de nouvelles semences à l'hypermarché de Dakar.\n2. Le conseil municipal a voté le budget afin que les travaux de voirie (être) achevés avant l'hivernage.",
+      "titre": "Choisir le bon mode verbal dans les subordonnées circonstancielles",
+      "enonce": "Conjuguez les verbes entre parenthèses au mode et au temps qui conviennent (indicatif ou subjonctif présent) et justifiez chaque choix en nommant la nuance circonstancielle.\n1. Les élèves travaillent en groupe afin que chacun (comprendre) la leçon.\n2. Bien qu’il (faire) très chaud à Tambacounda, les ouvriers ne ralentissent pas.\n3. Après que le professeur (expliquer) la consigne, la classe se met au travail.\n4. Nous irons visiter l’île de Gorée à condition que la mer (être) calme.",
       "corrige_etapes": [
-        "Phrase 1 : Le verbe 'commencer' doit être conjugué au subjonctif présent ('commence') car la locution conjonctive 'bien que' exprime la concession et exige le subjonctif.",
-        "Phrase 2 : Le verbe 'être' doit être conjugué au subjonctif présent ('soient') car la locution conjonctive 'afin que' exprime le but et impose l'emploi du subjonctif."
+        "1. « comprenne » (subjonctif présent) : « afin que » introduit une subordonnée circonstancielle de but, qui exige toujours le subjonctif.",
+        "2. « fasse » (subjonctif présent) : « Bien que » introduit une subordonnée circonstancielle de concession, qui exige toujours le subjonctif.",
+        "3. « a expliqué » (indicatif passé composé, ou « explique » au présent) : « Après que » introduit une subordonnée circonstancielle de temps (postériorité) et commande l’indicatif (fait accompli et réel).",
+        "4. « soit » (subjonctif présent) : « à condition que » introduit une subordonnée circonstancielle de condition et commande le subjonctif."
       ],
       "necessite_schema": false
     },
     {
       "numero": 4,
-      "type": "Sujet_Examen",
-      "titre": "Transformation et analyse type BFEM",
-      "enonce": "Transformez l'interrogative directe suivante en interrogative indirecte introduite par le verbe 'Le jury demande' : 'Où les candidats ont-ils déposé leurs dossiers de candidature pour le BFEM ?'",
+      "type": "Approfondissement",
+      "titre": "Transformer des phrases simples en phrases complexes par subordination",
+      "enonce": "Remplacez le groupe nominal souligné (entre guillemets) par une proposition subordonnée circonstancielle de même sens, en variant les subordonnants.\n1. « Malgré son jeune âge », Mariama gère parfaitement le club de lecture.\n2. Le directeur a réuni les parents « pour la préparation des examens ».\n3. « En raison de la panne d’électricité », la séance informatique a été reportée.\n4. « Dès le lever du jour », les cultivateurs se rendent aux champs.",
       "corrige_etapes": [
-        "1. Identifier le verbe introducteur : 'Le jury demande'.",
-        "2. Repérer le mot interrogatif de l'interrogative directe : 'Où'.",
-        "3. Rétablir l'ordre syntaxique direct (Sujet + Verbe) en évitant l'inversion : le sujet 'les candidats' précède le verbe 'ont déposé'.",
-        "4. Phrase finale : 'Le jury demande où les candidats ont déposé leurs dossiers de candidature pour le BFEM.'"
+        "1. Concession : « Bien qu’elle soit jeune, Mariama gère parfaitement le club de lecture. » (subordonnée circonstancielle de concession au subjonctif).",
+        "2. But : « Le directeur a réuni les parents afin qu’ils préparent ensemble les examens. » (subordonnée circonstancielle de but au subjonctif).",
+        "3. Cause : « Parce qu’il y a eu une panne d’électricité (ou : Comme une panne d’électricité s’est produite), la séance informatique a été reportée. » (subordonnée circonstancielle de cause à l’indicatif).",
+        "4. Temps : « Dès que le jour se lève, les cultivateurs se rendent aux champs. » (subordonnée circonstancielle de temps à l’indicatif)."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "Type BFEM (TSQ) : Analyse logique complète d’une phrase complexe",
+      "enonce": "Faites l’analyse logique complète (délimitation, nature, mot introducteur et fonction de chaque proposition) de la phrase suivante inspirée d’un sujet de Texte Suivi de Questions du BFEM :\n« Quand la cloche retentit dans la cour du collège, les élèves qui avaient terminé leur composition sortirent calmement tandis que le surveillant vérifiait si toutes les copies étaient bien signées. »",
+      "corrige_etapes": [
+        "Étape 1 — Repérage des 5 verbes conjugués : « retentit », « avaient terminé », « sortirent », « vérifiait », « étaient signées » → la phrase compte 5 propositions.",
+        "Proposition 1 : « Quand la cloche retentit dans la cour du collège » — Proposition subordonnée circonstancielle de temps, introduite par la conjonction « Quand », complément circonstanciel de temps du verbe « sortirent ».",
+        "Proposition 2 : « les élèves [...] sortirent calmement » — Proposition principale (elle commande les subordonnées).",
+        "Proposition 3 : « qui avaient terminé leur composition » — Proposition subordonnée relative, introduite par le pronom relatif « qui », complément de l’antécédent « élèves ».",
+        "Proposition 4 : « tandis que le surveillant vérifiait » — Proposition subordonnée circonstancielle de temps (simultanéité) ou d’opposition, introduite par la locution conjonctive « tandis que », CC de temps/opposition du verbe « sortirent ».",
+        "Proposition 5 : « si toutes les copies étaient bien signées » — Proposition subordonnée interrogative indirecte (complétive), introduite par la conjonction « si », COD du verbe « vérifiait »."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Type BFEM (Dictée-Questions) : Réécriture et nuances logiques",
+      "enonce": "Soient les deux phrases indépendantes suivantes : « La lecture développe l’esprit critique. Beaucoup de jeunes passent encore trop de temps sur les écrans. »\n1. Reliez ces deux propositions par coordination en exprimant une opposition.\n2. Reliez-les par subordination en exprimant une concession (utilisez « bien que »).\n3. Reliez-les par subordination en faisant de la seconde phrase une proposition principale et en mettant la première en subordonnée circonstancielle d’opposition (utilisez « alors que »).\n4. Précisez dans chaque cas le mode verbal employé.",
+      "corrige_etapes": [
+        "1. Coordination (opposition) : « La lecture développe l’esprit critique, mais beaucoup de jeunes passent encore trop de temps sur les écrans. » (Indicatif présent dans les deux propositions indépendantes coordonnées).",
+        "2. Subordination (concession avec « bien que ») : « Bien que la lecture développe l’esprit critique, beaucoup de jeunes passent encore trop de temps sur les écrans. » (« développe » est au subjonctif présent ; « passent » est à l’indicatif présent).",
+        "3. Subordination (opposition avec « alors que ») : « Beaucoup de jeunes passent encore trop de temps sur les écrans alors que la lecture développe l’esprit critique. » (Indicatif présent dans les deux propositions).",
+        "4. Rappel de vigilance BFEM : pour vérifier que « développe » est bien au subjonctif après « bien que », on peut remplacer mentalement par un verbe du 3ème groupe comme « faire » (« Bien que la lecture fasse grandir l’esprit... »)."
       ],
       "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "Combien de propositions compte une phrase simple ?",
+      "question": "Qu’est-ce qui caractérise une phrase simple ?",
       "options": [
-        "Une seule proposition",
-        "Deux propositions",
-        "Trois propositions",
-        "Autant de propositions que de verbes à l'infinitif"
+        "Elle comporte moins de dix mots.",
+        "Elle ne comporte qu’un seul verbe conjugué et donc une seule proposition.",
+        "Elle ne contient aucune virgule.",
+        "Elle comporte toujours un sujet et un COD."
+      ],
+      "correctIndex": 1,
+      "explanation": "Une phrase simple s’organise autour d’un unique verbe conjugué (une seule proposition indépendante), quelle que soit sa longueur."
+    },
+    {
+      "question": "Comment sont reliées les propositions dans : « Il fait nuit, les lampadaires s’allument sur l’avenue Bourguiba » ?",
+      "options": [
+        "Par subordination",
+        "Par coordination",
+        "Par juxtaposition",
+        "Par apposition"
+      ],
+      "correctIndex": 2,
+      "explanation": "Les deux propositions indépendantes sont reliées uniquement par une virgule, sans mot de liaison : elles sont juxtaposées."
+    },
+    {
+      "question": "Quelle liste contient uniquement des conjonctions de coordination ?",
+      "options": [
+        "mais, ou, et, donc, or, ni, car",
+        "qui, que, quoi, dont, où",
+        "parce que, bien que, afin que, lorsque",
+        "cependant, puisque, quand, si"
       ],
       "correctIndex": 0,
-      "explanation": "Une phrase simple ne comporte qu'un seul verbe conjugué, et par conséquent une seule proposition."
+      "explanation": "Les sept conjonctions de coordination du français sont : mais, ou, et, donc, or, ni, car."
     },
     {
-      "question": "Quel procédé syntaxique relie deux propositions par une simple ponctuation ?",
+      "question": "Quelle est la fonction globale d’une proposition subordonnée relative avec antécédent ?",
       "options": [
-        "La coordination",
-        "La subordination",
-        "La juxtaposition",
-        "L'emphase"
-      ],
-      "correctIndex": 2,
-      "explanation": "La juxtaposition unit des propositions par un signe de ponctuation (virgule, point-virgule, deux-points) sans mot de liaison."
-    },
-    {
-      "question": "Quelle est la nature de la proposition introduite par un pronom relatif comme 'qui' ou 'que' ?",
-      "options": [
-        "Une proposition subordonnée complétive",
-        "Une proposition subordonnée relative",
-        "Une proposition subordonnée circonstancielle",
-        "Une proposition indépendante"
-      ],
-      "correctIndex": 1,
-      "explanation": "La subordonnée relative est introduite par un pronom relatif et complète généralement un nom antécédent."
-    },
-    {
-      "question": "Quel mode verbal est exigé par la locution conjonctive 'bien que' exprimant la concession ?",
-      "options": [
-        "L'indicatif",
-        "Le conditionnel",
-        "Le subjonctif",
-        "L'impératif"
-      ],
-      "correctIndex": 2,
-      "explanation": "La conjonction 'bien que' exprime la concession et impose l'emploi du mode subjonctif."
-    },
-    {
-      "question": "Dans l'interrogative indirecte, quelle est la règle concernant l'ordre des mots ?",
-      "options": [
-        "Le verbe se place toujours avant le sujet",
-        "Le sujet se place avant le verbe (ordre direct)",
-        "Il n'y a ni sujet ni verbe",
-        "Le pronom interrogatif est toujours supprimé"
-      ],
-      "correctIndex": 1,
-      "explanation": "L'interrogative indirecte adopte l'ordre direct avec le sujet placé avant le verbe, contrairement à l'interrogative directe."
-    },
-    {
-      "question": "Quelle fonction occupe généralement une proposition subordonnée conjonctive introduite par 'que' après un verbe déclaratif ?",
-      "options": [
+        "COD du verbe principal",
         "Complément circonstanciel de temps",
-        "Complément d'objet direct (COD)",
-        "Attribut du sujet",
-        "Complément du nom"
+        "Complément de l’antécédent",
+        "Sujet du verbe principal"
+      ],
+      "correctIndex": 2,
+      "explanation": "La subordonnée relative complète le nom ou le pronom qui la précède : elle est complément de l’antécédent."
+    },
+    {
+      "question": "Dans « Le village où je suis né se trouve en Casamance », quelle est la nature du mot « où » ?",
+      "options": [
+        "Conjonction de coordination",
+        "Pronom relatif",
+        "Adverbe interrogatif",
+        "Préposition"
       ],
       "correctIndex": 1,
-      "explanation": "La subordonnée complétive joue le rôle d'un groupe nominal et assume le plus souvent la fonction de COD du verbe principal."
+      "explanation": "« où » reprend l’antécédent « village » et introduit la subordonnée relative « où je suis né » : c’est un pronom relatif (CC de lieu de « suis né »)."
+    },
+    {
+      "question": "Dans « Le professeur exige que les élèves rendent leur devoir à l’heure », la subordonnée est :",
+      "options": [
+        "Relative",
+        "Circonstancielle de but",
+        "Complétive conjonctive",
+        "Interrogative indirecte"
+      ],
+      "correctIndex": 2,
+      "explanation": "Elle suit le verbe « exige » et répond à la question « exige quoi ? » : c’est une subordonnée complétive conjonctive, COD de « exige »."
+    },
+    {
+      "question": "Quelle phrase contient une proposition subordonnée interrogative indirecte ?",
+      "options": [
+        "Si tu travailles bien, tu auras une mention.",
+        "Dis-moi si tu as compris cet exercice.",
+        "Il court si vite qu’il remporte la course.",
+        "Je viens même si la pluie tombe."
+      ],
+      "correctIndex": 1,
+      "explanation": "Dans « Dis-moi si tu as compris cet exercice », la subordonnée « si tu as compris cet exercice » rapporte une question indirectement et est COD de « Dis »."
+    },
+    {
+      "question": "Quelle nuance logique exprime la subordonnée dans : « Il parle si doucement que personne ne l’entend » ?",
+      "options": [
+        "La cause",
+        "Le but",
+        "La conséquence",
+        "La concession"
+      ],
+      "correctIndex": 2,
+      "explanation": "La corrélation « si... que » exprime la conséquence : ne pas être entendu est le résultat de parler trop doucement."
+    },
+    {
+      "question": "Quelle phrase est grammaticalement correcte ?",
+      "options": [
+        "Si j’aurais su, je serais venu plus tôt.",
+        "Si j’avais su, je serais venu plus tôt.",
+        "Bien qu’il pleut, nous sortons.",
+        "Afin qu’il réussit, il révise chaque soir."
+      ],
+      "correctIndex": 1,
+      "explanation": "Après « si » conditionnel, on n’emploie jamais le conditionnel : on utilise l’imparfait ou le plus-que-parfait de l’indicatif (« Si j’avais su »)."
+    },
+    {
+      "question": "Quel mode verbal doit suivre la locution « de peur que » ?",
+      "options": [
+        "L’indicatif",
+        "Le subjonctif",
+        "L’infinitif",
+        "Le participe passé"
+      ],
+      "correctIndex": 1,
+      "explanation": "« de peur que » exprime un but à éviter (subordonnée circonstancielle de but) et commande toujours le subjonctif."
+    },
+    {
+      "question": "Dans « La voiture dont le moteur est en panne appartient à mon oncle », quelle est la fonction du pronom relatif « dont » dans la relative ?",
+      "options": [
+        "Sujet",
+        "COD",
+        "Complément du nom « moteur »",
+        "Attribut du sujet"
+      ],
+      "correctIndex": 2,
+      "explanation": "« dont » signifie « de la voiture » : « le moteur de la voiture est en panne ». Il est donc complément du nom « moteur »."
+    },
+    {
+      "question": "Quelle est la différence entre opposition et concession ?",
+      "options": [
+        "Il n’y a aucune différence, ce sont des synonymes exacts.",
+        "L’opposition compare deux faits indépendants ; la concession montre qu’une cause n’empêche pas le fait contraire.",
+        "L’opposition utilise toujours le subjonctif et la concession toujours l’indicatif.",
+        "La concession ne s’emploie qu’à l’oral."
+      ],
+      "correctIndex": 1,
+      "explanation": "L’opposition met en parallèle deux réalités contrastées (« tandis que »), tandis que la concession marque un obstacle surmonté (« bien que » + subjonctif)."
     }
   ],
   "fiche_memo": [
-    "Une phrase complexe contient au moins deux verbes conjugués et donc au moins deux propositions.",
-    "Les trois modes de liaison entre propositions sont la juxtaposition, la coordination et la subordination.",
-    "La proposition subordonnée relative est introduite par un pronom relatif (qui, que, dont, où, lequel...) et complète un antécédent.",
-    "La subordonnée complétive (introduite par 'que') est le plus souvent COD du verbe de la proposition principale.",
-    "Les subordonnées circonstancielles expriment le temps, la cause, le but, la conséquence, la condition ou la concession.",
-    "Les subordonnées de but et de condition exigent rigoureusement le subjonctif.",
-    "L'interrogative indirecte supprime le point d'interrogation et respecte l'ordre direct sujet-verbe."
+    "Autant de verbes conjugués = autant de propositions (1 verbe = phrase simple ; 2 verbes ou plus = phrase complexe).",
+    "Juxtaposition = ponctuation faible (, ; :). Coordination = mais, ou, et, donc, or, ni, car ou adverbe de liaison.",
+    "Subordonnée relative = suit un nom/pronom (antécédent), introduite par qui, que, quoi, dont, où, lequel ; fonction = complément de l’antécédent.",
+    "Subordonnée complétive conjonctive = suit un verbe, introduite par que ; fonction principale = COD du verbe principal.",
+    "Subordonnée interrogative indirecte = rapporte une question après demander/ignorer/savoir, sans point d’interrogation ni inversion du sujet ; fonction = COD.",
+    "Modes des circonstancielles : subjonctif après avant que, pour que, afin que, bien que, quoique, à condition que, pourvu que ; indicatif après quand, après que, parce que, puisque, alors que, même si.",
+    "Règle d’or de l’hypothèse : jamais de conditionnel directement après le « si » de condition (« Si tu venais... », jamais « Si tu viendrais... »).",
+    "Pour distinguer « que » relatif et « que » conjonction : nom avant « que » = relative ; verbe avant « que » = complétive."
   ],
   "lexique": [
     {
       "terme": "Proposition",
-      "definition": "Ensemble syntaxique s'articulant autour d'un verbe conjugué."
+      "definition": "Ensemble de mots structuré autour d’un verbe noyau (le plus souvent conjugué)."
+    },
+    {
+      "terme": "Phrase complexe",
+      "definition": "Phrase contenant au moins deux verbes conjugués et donc au moins deux propositions."
     },
     {
       "terme": "Juxtaposition",
-      "definition": "Liaison de propositions indépendantes au moyen d'un simple signe de ponctuation."
+      "definition": "Procédé qui relie deux propositions de même statut par un simple signe de ponctuation (, ; :)."
     },
     {
       "terme": "Coordination",
-      "definition": "Liaison de propositions par une conjonction de coordination ou un adverbe de liaison."
+      "definition": "Procédé qui unit deux propositions de même nature par une conjonction de coordination ou un adverbe de liaison."
     },
     {
       "terme": "Subordination",
-      "definition": "Liaison par laquelle une proposition dépend syntaxiquement d'une autre appelée principale."
+      "definition": "Lien de dépendance syntaxique entre une proposition principale et une proposition subordonnée."
     },
     {
       "terme": "Antécédent",
-      "definition": "Nom ou groupe nominal placé devant un pronom relatif et que celui-ci représente."
+      "definition": "Nom ou pronom placé avant le pronom relatif et que la proposition subordonnée relative complète."
+    },
+    {
+      "terme": "Subordonnée complétive",
+      "definition": "Proposition subordonnée essentielle complétant un verbe de la principale (le plus souvent en fonction COD)."
+    },
+    {
+      "terme": "Interrogative indirecte",
+      "definition": "Subordonnée complétive qui rapporte une question sans point d’interrogation ni inversion sujet-verbe."
+    },
+    {
+      "terme": "Subordonnée circonstancielle",
+      "definition": "Proposition qui précise une circonstance (temps, cause, conséquence, but, condition, opposition, concession) de l’action principale."
     },
     {
       "terme": "Concession",
-      "definition": "Nuance exprimant un fait qui s'oppose sans succès à la réalisation de l'action principale."
+      "definition": "Relation logique exprimant qu’un fait se réalise malgré un obstacle qui aurait dû l’empêcher (ex. : bien que + subjonctif)."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Méthode",
+      "front": "Comment distinguer rapidement une phrase simple d’une phrase complexe ?",
+      "back": "On compte les verbes conjugués : 1 seul verbe conjugué = phrase simple (1 proposition indépendante) ; 2 verbes conjugués ou plus = phrase complexe."
+    },
+    {
+      "tag": "Piège BFEM",
+      "front": "Comment différencier « que » pronom relatif et « que » conjonction de subordination ?",
+      "back": "On regarde le mot placé juste avant « que » : si c’est un nom ou un pronom (antécédent), c’est une relative ; si c’est un verbe, c’est une complétive conjonctive."
+    },
+    {
+      "tag": "Modes verbaux",
+      "front": "Quelles subordonnées circonstancielles exigent systématiquement le subjonctif ?",
+      "back": "Le but (pour que, afin que, de peur que), la concession (bien que, quoique), l’antériorité (avant que, jusqu’à ce que) et certaines conditions (à condition que, pourvu que, à moins que)."
+    },
+    {
+      "tag": "Interrogative indirecte",
+      "front": "Quelles sont les deux règles de forme de la subordonnée interrogative indirecte ?",
+      "back": "1. Elle ne prend jamais de point d’interrogation final. 2. Elle conserve l’ordre normal sujet + verbe (pas d’inversion). Sa fonction est COD du verbe principal."
+    },
+    {
+      "tag": "Pronom relatif",
+      "front": "Quel double rôle joue le pronom relatif dans une phrase complexe ?",
+      "back": "Il relie la subordonnée relative à la principale ET il occupe une fonction précise à l’intérieur de la relative (sujet pour qui, COD pour que, complément du nom/COI pour dont, CC pour où)."
+    },
+    {
+      "tag": "Nuance logique",
+      "front": "Quelle est la différence de sens entre « parce que » et « pour que » ?",
+      "back": "« Parce que » (+ indicatif) exprime la cause (ce qui précède et explique le fait) ; « pour que » (+ subjonctif) exprime le but (l’objectif visé dans l’avenir)."
     }
   ],
   "metadata_future": {
     "wolof_pret": false
-  },
-  "partie": "Partie 1 : Étude de la langue",
-  "resume_court": "Chapitre complet consacré à la distinction entre phrase simple et phrase complexe, aux procédés de liaison (juxtaposition, coordination, subordination) ainsi qu'à l'analyse logique approfondie des propositions subordonnées relatives, complétives, circonstancielles et interrogatives indirectes en classe de troisième."
+  }
 }

@@ -1,75 +1,144 @@
 {
   "id": "3eme-geo-06-systemes-economiques",
   "niveau": "3eme",
-  "serie": "Tronc Commun",
+  "serie": "Collège — BFEM",
   "matiere": "geographie",
   "numero_chapitre": 6,
   "titre_chapitre": "Les systèmes économiques",
   "duree_heures": 4,
+  "partie": "Partie 3 : Systèmes économiques et coopération internationale",
+  "resume_court": "Étude comparative des grands systèmes économiques contemporains : le système capitaliste (économie de marché), le système socialiste (économie planifiée), la réalité dominante de l'économie mixte et le poids déterminant de l'économie informelle au Sénégal et en Afrique.",
   "objectifs_pedagogiques": [
-    "Definir un systeme economique et ses trois grandes questions fondamentales.",
-    "Comparer les fondements du systeme capitaliste et du systeme socialiste.",
-    "Comprendre les caracteristiques et les enjeux des economies mixtes dans le contexte contemporain."
+    "Définir un système économique et identifier les trois questions économiques fondamentales (quoi, comment et pour qui produire).",
+    "Expliquer les principes, les atouts et les limites du système capitaliste (économie de marché) et du système socialiste (économie planifiée).",
+    "Analyser le fonctionnement de l'économie mixte en distinguant le rôle du secteur privé et celui de l'État régulateur.",
+    "Caractériser l'importance, les atouts et les défis de l'économie informelle au Sénégal."
   ],
   "prerequis": [
-    "Notions de production, de consommation et d'echanges marchands.",
-    "Connaissance generale de l'organisation de l'Etat et du secteur prive au Senegal."
+    "Notions de production, de consommation, d'épargne et d'échanges marchands.",
+    "Connaissance de base des secteurs d'activité (primaire, secondaire, tertiaire) au Sénégal.",
+    "Repères historiques sur la Guerre froide et l'opposition entre bloc occidental et bloc soviétique."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Quelle est la principale caractéristique du système capitaliste ?",
+      "options": [
+        "La propriété collective de toutes les terres et usines par l'État",
+        "La propriété privée des moyens de production et la libre concurrence sur le marché",
+        "La fixation autoritaire de tous les prix par un plan quinquennal",
+        "L'interdiction totale du commerce avec l'étranger"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le système capitaliste repose sur la propriété privée des moyens de production, la liberté d'entreprendre et la régulation des prix par le marché."
+    },
+    {
+      "question": "Comment appelle-t-on le système économique qui combine secteur privé et intervention de l'État ?",
+      "options": [
+        "L'économie de subsistance",
+        "L'économie planifiée intégrale",
+        "L'économie mixte",
+        "Le troc traditionnel"
+      ],
+      "correctIndex": 2,
+      "explanation": "L'économie mixte associe la liberté d'entreprise propre au marché et l'intervention régulatrice, sociale et stratégique de l'État."
+    },
+    {
+      "question": "Au Sénégal, un artisan menuisier de Colobane ou une vendeuse de légumes au marché Tilène non déclarés au registre du commerce relèvent principalement de :",
+      "options": [
+        "L'économie informelle",
+        "L'économie planifiée soviétique",
+        "La fonction publique d'État",
+        "Les firmes multinationales cotées en bourse"
+      ],
+      "correctIndex": 0,
+      "explanation": "L'économie informelle regroupe les activités légales de production de biens et services qui échappent à l'enregistrement officiel, à la fiscalité formelle et à la protection sociale classique."
+    }
   ],
   "sections": [
     {
-      "titre": "1. Le systeme capitaliste ou economie de marche",
+      "titre": "1. Le système capitaliste ou économie de marché",
       "explication_complete": [
-        "Le systeme capitaliste, egalement appele economie de marche ou liberalisme economique, repose sur la propriete privee des moyens de production et sur la liberte d'entreprise. Dans ce systeme, l'allocation des ressources et la determination des prix resultent fondamentalement de la confrontation entre l'offre et la demande sur le marche.",
-        "La motivation principale des agents economiques prives est la recherche du profit individuel. C'est la main invisible du marche, concept theorise par Adam Smith, qui est censee reguler l'activite economique de maniere optimale sans intervention excessive de l'Etat. La concurrence joue ici un role central en stimulant l'innovation et en incitant a la baisse des prix.",
-        "Cependant, le systeme capitaliste montre des limites structurelles, notamment les inegalites sociales accrues, les cycles economiques recurrents et les defaillances du marche en matiere de biens publics ou d'externalites environnementales negatives."
+        "Un système économique désigne l'ensemble des règles, des institutions et des mécanismes qu'une société met en place pour répondre à trois questions fondamentales face à la rareté des ressources : quoi produire, comment produire et pour qui produire. Né en Europe occidentale avec l'essor du commerce et de la Révolution industrielle aux XVIIIe et XIXe siècles, le système capitaliste — également appelé économie de marché ou système libéral — est devenu le modèle économique dominant à l'échelle mondiale.",
+        "Le capitalisme repose sur trois piliers indissociables : la propriété privée des moyens de production (terres, usines, machines, capitaux), la liberté d'entreprendre et de commercer, et la régulation des échanges par le marché. Sur ce marché, les prix ne sont pas imposés par l'État mais résultent de la confrontation entre l'offre (les producteurs) et la demande (les consommateurs). La recherche du profit individuel constitue le moteur de l'activité : selon l'économiste écossais Adam Smith (1776), la poursuite des intérêts individuels guidée par la « main invisible » du marché favorise l'efficacité collective.",
+        "La concurrence entre entreprises stimule l'innovation technologique, améliore la qualité des produits et tend à faire baisser les prix pour les consommateurs. Par exemple, au Sénégal, la concurrence entre opérateurs privés de téléphonie mobile (Orange, Yas/Free, Expresso) ou entre services de transfert d'argent (Wave, Orange Money) a fortement réduit les tarifs et accéléré la modernisation des services.",
+        "Toutefois, le système capitaliste présente des limites structurelles importantes. Livré à lui-même, il creuse les inégalités sociales entre détenteurs de capitaux et travailleurs peu qualifiés, provoque des crises économiques cycliques (chômage, faillites, inflation) et peut négliger les biens collectifs peu rentables (écoles rurales, hôpitaux publics) ou la protection de l'environnement (pollution, surexploitation des ressources)."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "Les piliers du capitalisme",
-          "contenu": "Le capitalisme repose sur trois piliers indissociables : la propriete privee des moyens de production, la liberte d'entreprendre et le liberte des echanges regie par la loi de l'offre et de la demande."
+          "titre": "Les 4 principes clés du système capitaliste",
+          "contenu": "1) Propriété privée des moyens de production ; 2) Liberté d'entreprise et d'échange ; 3) Recherche du profit comme moteur ; 4) Fixation des prix par la loi de l'offre et de la demande dans un cadre concurrentiel."
         },
         {
           "type": "EXEMPLE_RESOLU",
-          "titre": "Cas d'application au Senegal",
-          "contenu": "L'ouverture des marches au Senegal, avec la presence d'entreprises privees nationales et multinationales dans les secteurs des telecommunications (Orange, Expresso, Free) et de la grande distribution, illustre la dynamique de la libre concurrence propre au systeme de marche."
+          "titre": "La loi de l'offre et de la demande sur un marché sénégalais",
+          "contenu": "À l'approche de la Tabaski à Dakar ou à Thiès, la demande de moutons et d'oignons augmente fortement. Si l'offre disponible reste limitée, les prix grimpent rapidement (parfois de 100 000 FCFA à plus de 180 000 FCFA pour un mouton). À l'inverse, en pleine saison de récolte des mangues en Casamance, l'offre abondante fait chuter le prix du kilogramme."
         }
       ],
       "formules": []
     },
     {
-      "titre": "2. Le systeme socialiste ou economie planifiee",
+      "titre": "2. Le système socialiste ou économie planifiée",
       "explication_complete": [
-        "A l'oppose du capitalisme, le systeme socialiste ou economie planifiee repose sur la propriete collective ou publique des moyens de production. L'Etat detient et controle l'ensemble des industries, des terres et des infrastructures de transport.",
-        "Dans cette organisation, il n'y a pas de place pour le marche concurrentiel au sens capitaliste. C'est une instance centrale de planfication qui determine de maniere imperative ce qui doit etre produit, en quelles quantites, selon quelles methodes et a quels prix. L'objectif affiche est la justice sociale, l'egalite entre les citoyens et l'eradication de l'exploitation de l'homme par l'homme.",
-        "Historiquement incarne par l'URSS et les pays du bloc de l'Est, ce systeme a connu de graves dysfonctionnements : penuries chroniques de biens de consommation, manque d'incitation a l'innovation, bureaucratisation excessive et lourdeurs de gestion."
+        "Apparu au XXe siècle en réaction aux inégalités sociales du capitalisme industriel, le système socialiste — ou économie planifiée — s'inspire des théories de Karl Marx et a été appliqué pour la première fois en Union soviétique (URSS) après la révolution de 1917, puis dans les pays d'Europe de l'Est, en Chine populaire (1949) et à Cuba. Son objectif affiché est d'instaurer une société plus juste et égalitaire en supprimant l'exploitation des travailleurs par les propriétaires privés.",
+        "Dans une économie planifiée intégrale, les moyens de production (terres agricoles, mines, usines, banques, transports) appartiennent à la collectivité, c'est-à-dire à l'État ou à des coopératives publiques. La propriété privée productive est supprimée ou réduite à une part marginale. Ce n'est plus le marché qui coordonne l'économie, mais une administration centrale qui élabore une planification impérative, souvent organisée sous forme de plans quinquennaux (sur cinq ans).",
+        "L'État décide autoritairement des quantités à produire, des secteurs prioritaires (souvent l'industrie lourde), des salaires et des prix de vente des marchandises. Ce modèle a permis dans certains pays une industrialisation rapide, la généralisation de la scolarisation, l'accès gratuit aux soins de santé et le plein emploi officiel. Après les indépendances africaines dans les années 1960, plusieurs États ont expérimenté des formes de socialisme africain ou de forte planification étatique pour bâtir leurs jeunes économies.",
+        "Cependant, l'économie planifiée centralisée a révélé de graves dysfonctionnements structurels qui ont conduit à l'effondrement du bloc soviétique en 1991. L'absence de concurrence et de récompense du mérite individuel a freiné l'innovation et la productivité. La lourdeur bureaucratique empêchait d'ajuster l'offre aux besoins réels des ménages, engendrant des pénuries chroniques de biens de consommation courante, de longues files d'attente et le développement d'un marché noir. Aujourd'hui, très peu d'États (comme la Corée du Nord ou partiellement Cuba) maintiennent ce modèle strict, tandis que la Chine a évolué vers une « économie socialiste de marché »."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "Le role de la Planification Imperative",
-          "contenu": "Dans l'economie planifiee, le plan remplace le marche. Les prix et les volumes de production sont fixes par decret de l'Etat pour une periode determinee (ex: plans quinquennaux)."
+          "titre": "Planification impérative vs Planification indicative",
+          "contenu": "La planification impérative (système socialiste) impose par la loi des quotas de production et des prix fixes aux entreprises publiques. La planification indicative (utilisée dans les économies mixtes comme le Sénégal) fixe de grandes orientations et encourage le secteur privé sans le contraindre par décret."
         },
         {
           "type": "ATTENTION",
-          "titre": "Confusion frequente",
-          "contenu": "Ne pas confondre socialisme democratique (courant politique) et economie planifiee integrale (modele economique et historique strict)."
+          "titre": "Éviter l'anachronisme au BFEM",
+          "contenu": "Ne pas écrire que l'URSS existe encore aujourd'hui ni que la Chine actuelle est une économie purement planifiée sans entreprises privées. Préciser que l'URSS s'est disloquée en 1991 et que la Chine combine contrôle politique de l'État et ouverture au marché capitaliste."
         }
       ],
       "formules": []
     },
     {
-      "titre": "3. La realite contemporaine : l'economie mixte",
+      "titre": "3. L'économie mixte : le modèle dominant aujourd'hui",
       "explication_complete": [
-        "Aujourd'hui, la quasi-totalite des nations de la planete, y compris le Senegal, ont adopte un systeme hybride appele economie mixte. Ce systeme combine la liberte d'entreprise et le dynamisme du marche prive avec une intervention regulatrice et sociale de l'Etat.",
-        "L'Etat intervient pour corriger les defaillances du marche, assurer la redistribution des richesses a travers l'impot et les prestations sociales, produire des biens publics (education, sante, infrastructures de base) et reglementer les activites economiques pour proteger les consommateurs et l'environnement.",
-        "Dans les pays en developpement comme le Senegal, l'Etat joue egalement un role strategique d'impulsion a travers des plans de developpement (comme le Plan Senegal Emergent) pour attirer les investissements et developper les infrastructures structurantes."
+        "Face aux excès du capitalisme pur (inégalités, crises) et à l'échec de la planification intégrale (pénuries, bureaucratie), la grande majorité des pays du monde — en Europe, en Amérique, en Asie comme en Afrique — fonctionnent aujourd'hui selon le modèle de l'économie mixte. Ce système hybride associe la liberté d'entreprise et les mécanismes du marché à une intervention régulatrice, sociale et stratégique de l'État.",
+        "Dans une économie mixte, deux secteurs coexistent et se complètent. D'une part, le secteur privé regroupe les entreprises individuelles, les PME et les grandes sociétés privées qui produisent la majorité des biens et services marchands dans un cadre concurrentiel. D'autre part, le secteur public comprend les administrations (ministères, collectivités territoriales) et les entreprises publiques ou parapubliques intervenant dans des domaines jugés stratégiques.",
+        "L'État remplit trois fonctions majeures dans une économie mixte : une fonction d'allocation (produire des biens et services publics essentiels comme les routes, les écoles publiques, les hôpitaux, la sécurité et la justice), une fonction de redistribution (prélever des impôts et cotisations pour financer les bourses scolaires, les filets sociaux et réduire les inégalités) et une fonction de régulation (fixer le salaire minimum, contrôler les prix de denrées de première nécessité, protéger les consommateurs et l'environnement).",
+        "Le Sénégal illustre parfaitement ce modèle d'économie mixte. Aux côtés d'un secteur privé dynamique (banques, télécommunications, agro-industrie, BTP, commerce), l'État sénégalais conserve un rôle d'impulsion à travers ses stratégies nationales de développement (infrastructures structurantes, souveraineté alimentaire et énergétique) et des entreprises publiques ou partenariats public-privé (SENELEC pour l'électricité, Port autonome de Dakar, gestion de l'eau, transports publics comme Dakar Dem Dikk et le TER)."
       ],
       "encadres": [
         {
           "type": "METHODE",
-          "titre": "Analyser une economie mixte",
-          "contenu": "Pour analyser une economie mixte, il faut identifier : 1) Le secteur prive (entreprises, marche, concurrence) ; 2) Le secteur public (entreprises nationales, services publics) ; 3) Le cadre reglementaire et fiscal de l'Etat."
+          "titre": "Analyser une économie mixte en trois étapes",
+          "contenu": "Pour caractériser l'économie d'un pays comme le Sénégal dans un devoir de géographie, identifiez toujours : 1) le poids du secteur privé et du marché ; 2) les entreprises et services publics gérés par l'État ; 3) les outils de régulation (impôts, subventions, contrôle des prix du riz, de l'huile ou du carburant)."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "L'intervention régulatrice de l'État sénégalais sur les prix",
+          "contenu": "En période d'inflation mondiale, l'État du Sénégal intervient dans le marché libre en plafonnant les prix ou en subventionnant des produits de première nécessité (riz brisé, sucre, huile, pain, gaz butane, électricité) afin de préserver le pouvoir d'achat des ménages tout en laissant le secteur privé importer et distribuer ces biens."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "4. Le poids et les enjeux de l'économie informelle au Sénégal",
+      "explication_complete": [
+        "Dans les pays en développement, et particulièrement en Afrique subsaharienne, l'étude des systèmes économiques serait incomplète sans analyser l'économie informelle. Celle-ci désigne l'ensemble des activités économiques légales de production de biens ou de services qui s'exercent en marge du cadre administratif, fiscal et juridique officiel : absence d'immatriculation au registre du commerce, comptabilité non normée et absence de déclaration systématique des travailleurs aux organismes de sécurité sociale.",
+        "Au Sénégal, l'économie informelle occupe une place considérable : selon les enquêtes nationales de l'ANSD (Agence nationale de la statistique et de la démographie), elle concentre plus de 80 % des emplois non agricoles et contribue pour près de 40 % à 50 % du PIB. Elle est visible partout dans les villes comme dans les campagnes : commerçants des marchés Sandaga, Colobane, Tilène ou Ocass à Touba, tailleurs, mécaniciens, menuisiers, coiffeurs, vendeurs ambulants, chauffeurs de cars rapides ou de motos-taxis Jakarta, ainsi que la petite agriculture familiale et la pêche artisanale.",
+        "Ce secteur joue un rôle économique et social irremplaçable. Il constitue un véritable amortisseur social face au chômage des jeunes diplômés et à l'exode rural, en permettant à des millions de familles de générer des revenus quotidiens en FCFA avec un faible capital de départ. Il fait preuve d'une grande souplesse d'adaptation aux besoins locaux (vente au détail en petites quantités accessibles aux ménages modestes) et sert souvent de centre d'apprentissage pratique pour les métiers artisanaux.",
+        "Néanmoins, la prédominance de l'informel pose d'importants défis pour le développement national. Les travailleurs informels souffrent de revenus irréguliers, de conditions de travail parfois pénibles et d'une absence de protection sociale (retraite, assurance maladie, congés payés). Pour les entreprises informelles, le manque de documents officiels bloque l'accès au crédit bancaire et aux marchés publics. Enfin, pour l'État, la faible fiscalisation de ce secteur limite les recettes budgétaires nécessaires au financement des écoles, des routes et des hôpitaux. Les pouvoirs publics cherchent donc à accompagner une formalisation progressive grâce à la simplification fiscale, à la microfinance et à la Couverture Maladie Universelle (CMU)."
+      ],
+      "encadres": [
+        {
+          "type": "ATTENTION",
+          "titre": "Économie informelle ne signifie pas économie illégale",
+          "contenu": "Ne confondez jamais le secteur informel (activités utiles et licites mais non enregistrées, comme un cordonnier ou une restauratrice de rue) avec l'économie criminelle ou illicite (trafic de drogue, contrebande d'armes, blanchiment d'argent)."
+        },
+        {
+          "type": "METHODE",
+          "titre": "Présenter un bilan nuancé de l'économie informelle au BFEM",
+          "contenu": "Dans un paragraphe argumenté, opposez toujours les deux faces de l'informel : d'un côté ses atouts (création d'emplois, lutte contre la pauvreté, formation par apprentissage, dynamisme commercial) et de l'autre ses limites (précarité sociale, manque à gagner fiscal pour l'État, difficulté d'accès au crédit bancaire)."
         }
       ],
       "formules": []
@@ -79,136 +148,296 @@
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Identification des systemes economiques",
-      "enonce": "Associez chaque caracteristique suivante au systeme economique correspondant (Capitaliste ou Socialiste) : a) Propriete privee des usines ; b) Fixation autoritaire des prix par l'Etat ; c) Recherche du profit individuel ; d) Planification imperative de la production.",
+      "titre": "Classer les caractéristiques des systèmes économiques",
+      "enonce": "Classez chacune des caractéristiques suivantes dans le système économique correspondant (Capitalisme, Socialisme planifié ou Économie mixte) :\n1. L'État fixe par décret les quantités de blé et d'acier à produire pendant cinq ans.\n2. Les entreprises privées fixent librement leurs prix selon l'offre et la demande sans intervention publique.\n3. Le secteur privé coexiste avec des entreprises publiques comme la SENELEC et des écoles publiques gratuites.\n4. La propriété privée des usines et des banques est interdite.\n5. La recherche du profit individuel et la concurrence stimulent l'innovation.\n6. L'État prélève des impôts sur les entreprises privées pour subventionner le riz et financer les hôpitaux.",
       "corrige_etapes": [
-        "Etape 1 : Analyser la caracteristique a) -> La propriete privee est le fondement du systeme capitaliste.",
-        "Etape 2 : Analyser la caracteristique b) -> La fixation autoritaire des prix releve de l'economie planifiee (socialiste).",
-        "Etape 3 : Analyser la caracteristique c) -> La recherche du profit individuel motive les acteurs du capitalisme.",
-        "Etape 4 : Analyser la caracteristique d) -> La planification imperative est l'outil central du systeme socialiste."
+        "Étape 1 — Identifier les caractéristiques du système socialiste (économie planifiée) : propositions 1 (planification quinquennale impérative par décret) et 4 (interdiction de la propriété privée des moyens de production).",
+        "Étape 2 — Identifier les caractéristiques du système capitaliste (économie de marché) : propositions 2 (prix fixés uniquement par l'offre et la demande) et 5 (recherche du profit et libre concurrence).",
+        "Étape 3 — Identifier les caractéristiques de l'économie mixte : propositions 3 (coexistence du secteur privé et du secteur public comme la SENELEC) et 6 (fiscalité et redistribution sociale de l'État pour soutenir le pouvoir d'achat et les services publics)."
       ],
       "necessite_schema": false
     },
     {
       "numero": 2,
-      "type": "Approfondissement",
-      "titre": "Les trois questions fondamentales de l'economie",
-      "enonce": "Tout systeme economique doit repondre a trois questions de base : Quoi produire ? Comment produire ? Pour qui produire ? Expliquez comment une economie de marche repond a ces questions par rapport a une economie planifiee, en prenant l'exemple de la filiere agricole au Senegal.",
+      "type": "Application",
+      "titre": "Distinguer secteur formel, secteur public et secteur informel au Sénégal",
+      "enonce": "Pour chaque acteur économique sénégalais ci-dessous, indiquez s'il appartient au secteur public, au secteur privé formel ou au secteur informel, puis justifiez brièvement :\na) Un lycée public de Saint-Louis.\nb) Une vendeuse de poissons frais non déclarée sur la plage de Soumbédioune.\nc) Une usine agroalimentaire déclarée au registre du commerce à Rufisque et cotisant à l'IPRES.\nd) Un atelier de mécanique automobile sans registre fiscal installé à Pikine.\ne) Le Port autonome de Dakar (société nationale).",
       "corrige_etapes": [
-        "Etape 1 : Definir les trois questions fondamentales face a la rarete des ressources.",
-        "Etape 2 : Dans l'economie de marche (cas de la production d'arachide par des agriculteurs prives au Senegal), 'quoi produire' est dicte par les cours mondiaux et la demande ; 'comment produire' depend de la rentabilite et de la technologie choisie par le producteur ; 'pour qui produire' s'adresse a ceux qui ont le pouvoir d'achat sur le marche.",
-        "Etape 3 : Dans l'economie planifiee, c'est l'Etat qui decide par avance des quotas de production, des techniques imposees et de la repartition centralisee des denrees."
+        "a) Lycée public de Saint-Louis : Secteur public, car il est financé et géré par l'État pour assurer le service public d'éducation.",
+        "b) Vendeuse de poissons non déclarée à Soumbédioune : Secteur informel, car il s'agit d'une activité commerciale légale exercée sans immatriculation officielle ni déclaration fiscale formelle.",
+        "c) Usine agroalimentaire à Rufisque : Secteur privé formel, car elle appartient à des capitaux privés, est enregistrée officiellement et respecte les obligations sociales (cotisations IPRES).",
+        "d) Atelier de mécanique sans registre fiscal à Pikine : Secteur informel, car il produit un service légal en dehors du cadre administratif et fiscal officiel.",
+        "e) Port autonome de Dakar : Secteur public, car il s'agit d'une société nationale stratégique placée sous tutelle de l'État sénégalais."
       ],
       "necessite_schema": false
     },
     {
       "numero": 3,
-      "type": "Sujet_Examen",
-      "titre": "Dissertation : Le role de l'Etat dans l'economie mixte senegalaise",
-      "enonce": "Dans le cadre de l'economie mixte du Senegal, l'Etat intervient a la fois comme regulateur et comme promoteur du developpement. Redigez un texte argumente illustrant cette double casquette a travers des exemples concrets (ex : fixation du prix de l'eau et de l'electricite, grands travaux d'infrastructures).",
+      "type": "Approfondissement",
+      "titre": "Les trois questions fondamentales appliquées à la filière rizicole",
+      "enonce": "Tout système économique doit répondre à trois questions : Quoi produire ? Comment produire ? Pour qui produire ?\nExpliquez de façon structurée comment une économie de marché pure et une économie planifiée apportent des réponses opposées à ces trois questions, en prenant l'exemple de la production de riz dans la vallée du fleuve Sénégal.",
       "corrige_etapes": [
-        "Etape 1 : Introduire le concept d'economie mixte au Senegal combinant secteur prive et intervention publique.",
-        "Etape 2 : Developper le role de regulateur de l'Etat (protection du pouvoir d'achat, regulation des tarifs de l'eau et de l'electricite via la CRSE ou les subventions).",
-        "Etape 3 : Developper le role de promoteur (investissements dans les autoroutes, le TER, le pole urbain de Diamniadio pour stimuler l'economie).",
-        "Etape 4 : Conclure sur la necessite d'un equilibre dynamique entre marche et action publique."
+        "Étape 1 — Rappel introductif : Les ressources (terres irrigables, eau, engrais, main-d'œuvre) sont limitées ; chaque système organise donc différemment la production et la répartition du riz.",
+        "Étape 2 — Réponse en économie de marché (capitaliste) : « Quoi produire ? » Les agriculteurs privés choisissent de cultiver du riz parfumé ou ordinaire selon les variétés les plus demandées et rentables sur le marché. « Comment produire ? » Ils choisissent librement leurs techniques (mécanisation, main-d'œuvre saisonnière) afin de réduire leurs coûts et maximiser leur profit. « Pour qui produire ? » Le riz est vendu aux consommateurs qui disposent du pouvoir d'achat nécessaire au prix fixé par l'offre et la demande.",
+        "Étape 3 — Réponse en économie planifiée (socialiste) : « Quoi produire ? » L'État fixe par plan les tonnes exactes de riz à produire dans la vallée. « Comment produire ? » Les fermes d'État ou coopératives appliquent les méthodes et utilisent les intrants fournis par l'administration centrale. « Pour qui produire ? » L'État collecte la récolte et la distribue à la population à un prix administré unique, indépendamment des lois du marché.",
+        "Étape 4 — Ouverture sur la réalité sénégalaise : Dans l'économie mixte du Sénégal, les producteurs privés cultivent et vendent librement, mais l'État intervient en subventionnant les engrais, en aménageant les périmètres irrigués (SAED) et en régulant les importations pour protéger la production locale."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Comprendre les atouts et les défis de la formalisation de l'informel",
+      "enonce": "Au Sénégal, l'économie informelle emploie plus de 8 actifs sur 10 dans les secteurs non agricoles. Pourtant, les autorités encouragent les artisans et commerçants à formaliser leurs activités.\n1. Donnez deux raisons pour lesquelles de nombreux petits entrepreneurs hésitent encore à se formaliser.\n2. Présentez deux avantages concrets que la formalisation peut leur apporter.\n3. Proposez deux mesures incitatives que l'État peut prendre pour réussir cette transition.",
+      "corrige_etapes": [
+        "1. Freins à la formalisation : la crainte d'une pression fiscale trop lourde par rapport à des revenus modestes et irréguliers ; la complexité perçue des démarches administratives et comptables ; le faible niveau d'information sur les statuts simplifiés.",
+        "2. Avantages concrets de la formalisation : accès plus facile aux crédits bancaires et aux financements publics pour agrandir l'atelier ou acheter des machines ; possibilité de répondre aux appels d'offres et marchés publics ; meilleure protection sociale (retraite, couverture maladie) pour l'entrepreneur et ses employés.",
+        "3. Mesures incitatives de l'État : mise en place d'une fiscalité simplifiée et progressive (impôt synthétique adapté aux très petites entreprises), création de guichets uniques numériques gratuits ou à faible coût, accompagnement par la formation en gestion et l'accès à la Couverture Maladie Universelle (CMU)."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "Sujet type BFEM — Dissertation : Capitalisme, socialisme et économie mixte",
+      "enonce": "Sujet de dissertation (type BFEM) :\n« Entre le système capitaliste fondé sur le marché et le système socialiste fondé sur la planification, l'économie mixte s'est imposée dans la plupart des pays contemporains comme le Sénégal. »\nAprès avoir comparé les principes et limites du capitalisme et du socialisme planifié, montrez comment l'économie mixte cherche à concilier efficacité économique et justice sociale.",
+      "corrige_etapes": [
+        "Introduction : Accroche sur la diversité des modes d'organisation économique dans le monde contemporain. Définition rapide de « système économique ». Problématique : En quoi les limites respectives du capitalisme pur et du socialisme planifié expliquent-elles l'adoption généralisée de l'économie mixte, notamment au Sénégal ? Annonce du plan en deux parties.",
+        "Partie I — Deux systèmes théoriques opposés aux limites avérées : 1) Le système capitaliste (propriété privée, libre entreprise, loi de l'offre et de la demande, recherche du profit) stimule l'innovation et la croissance, mais engendre des inégalités sociales, des crises cycliques et délaisse les biens non rentables. 2) Le système socialiste planifié (propriété collective, planification impérative, prix administrés) vise l'égalité et le plein emploi, mais souffre de lourdeur bureaucratique, de pénuries et d'un manque d'incitation à innover (échec historique de l'URSS en 1991).",
+        "Transition : Face aux faiblesses de ces deux modèles extrêmes, la plupart des États ont opté pour une voie médiane combinant les avantages du marché et de l'action publique.",
+        "Partie II — L'économie mixte : un équilibre entre dynamisme privé et régulation publique : 1) Un moteur privé encouragé pour créer de la richesse et des emplois (PME, télécommunications, commerce, secteur informel dynamique au Sénégal). 2) Un État stratège et protecteur qui corrige les défaillances du marché : production de biens publics (écoles, hôpitaux, routes), redistribution par l'impôt et les subventions sur les denrées de base (riz, huile, énergie), régulation juridique et environnementale.",
+        "Conclusion : Bilan rappelant que l'économie mixte reste le modèle le plus adapté pour concilier croissance et solidarité, tout en exigeant une bonne gouvernance et une intégration progressive de l'économie informelle au Sénégal."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Sujet type BFEM — Commentaire de tableau : Structure économique comparée",
+      "enonce": "Document : Indicateurs comparatifs de deux économies fictives inspirées de modèles réels et du Sénégal :\n- Pays A (Économie planifiée intégrale) : Part du secteur privé dans le PIB : 5 % | Fixation des prix : 95 % par l'État | Secteur informel : non reconnu | Accès aux biens de consommation : pénuries fréquentes.\n- Pays B (Économie mixte en développement, cas proche du Sénégal) : Part du secteur privé (formel + informel) dans le PIB : 78 % | Part du secteur public : 22 % | Fixation des prix : libre sur la majorité des biens, plafonnée par l'État sur les denrées de base | Part de l'emploi informel non agricole : 82 %.\n\nConsignes :\n1. Présentez la nature du document et identifiez le système économique de chaque pays.\n2. Relevez deux différences majeures entre le Pays A et le Pays B à l'aide des chiffres du tableau.\n3. Expliquez pourquoi, dans le Pays B, l'État intervient sur les prix des denrées de base malgré la prédominance du secteur privé, et quel défi pose le chiffre de 82 % d'emploi informel.",
+      "corrige_etapes": [
+        "1. Nature et identification : Il s'agit d'un tableau statistique comparatif portant sur l'organisation économique de deux pays. Le Pays A correspond à un système socialiste à économie planifiée intégrale (95 % de prix fixés par l'État, 5 % seulement de secteur privé). Le Pays B correspond à une économie mixte en développement proche du Sénégal (78 % de secteur privé et 22 % de secteur public).",
+        "2. Deux différences majeures chiffrées : Premièrement, la place du secteur privé est presque nulle dans le Pays A (5 % du PIB) alors qu'elle est très majoritaire dans le Pays B (78 % du PIB). Deuxièmement, la formation des prix est quasi totalement administrée par l'État dans le Pays A (95 %), ce qui s'accompagne de pénuries, tandis qu'elle reste majoritairement libre dans le Pays B avec une intervention ciblée de l'État.",
+        "3. Analyse critique sur le Pays B (cas du Sénégal) : Malgré la liberté du marché, l'État plafonne ou subventionne les denrées de base (riz, sucre, huile, pain) pour protéger le pouvoir d'achat des ménages vulnérables et maintenir la cohésion sociale. Par ailleurs, les 82 % d'emplois informels montrent que ce secteur absorbe le chômage, mais posent un défi majeur de précarité sociale (absence de retraite et d'assurance maladie) et de faiblesse des recettes fiscales pour financer les infrastructures publiques."
       ],
       "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "Quel est le principe fondamental du systeme capitaliste ?",
+      "question": "Quelles sont les trois questions fondamentales auxquelles tout système économique doit répondre ?",
       "options": [
-        "La propriete collective des moyens de production",
-        "La propriete privee et la liberte d'entreprise",
-        "La fixation de tous les prix par l'Etat",
-        "L'absence totale de monnaie"
+        "Où voyager, quand dormir et combien épargner ?",
+        "Quoi produire, comment produire et pour qui produire ?",
+        "Qui vote, qui gouverne et qui juge ?",
+        "Quelle langue parler, quelle monnaie imprimer et quelle frontière tracer ?"
       ],
       "correctIndex": 1,
-      "explanation": "Le capitalisme repose sur la propriete privee des moyens de production et la liberte d'entreprendre."
+      "explanation": "Face à la rareté des ressources, toute société doit déterminer quels biens produire, avec quelles techniques et comment les répartir."
     },
     {
-      "question": "Qui a theorise la 'main invisible' regulatrice du marche ?",
+      "question": "Quel économiste écossais est célèbre pour avoir théorisé la « main invisible » du marché ?",
       "options": [
         "Karl Marx",
-        "John Maynard Keynes",
         "Adam Smith",
-        "David Ricardo"
-      ],
-      "correctIndex": 2,
-      "explanation": "Adam Smith est le celebre economiste liberal qui a introduit le concept de la main invisible."
-    },
-    {
-      "question": "Qu'est-ce qu'une economie mixte ?",
-      "options": [
-        "Une economie strictement agricole",
-        "Une economie sans echanges internationaux",
-        "Une economie combinant secteur prive (marche) et intervention de l'Etat",
-        "Une economie basee uniquement sur le troc"
-      ],
-      "correctIndex": 2,
-      "explanation": "L'economie mixte associe le dynamisme du marche prive et la regulation publique de l'Etat."
-    },
-    {
-      "question": "Quelle est la principale limite historique du systeme planifie integral ?",
-      "options": [
-        "La surabondance permanente de produits de luxe",
-        "Les penuries chroniques et le manque d'incitation a l'innovation",
-        "La concurrence excessive entre entreprises privees",
-        "La fluctuation constante des cours boursiers"
+        "Marshall McLuhan",
+        "Léopold Sédar Senghor"
       ],
       "correctIndex": 1,
-      "explanation": "La planification imperative a engendre des lourdeurs bureaucratiques et des penuries de biens de consommation."
+      "explanation": "Adam Smith (1776) a théorisé l'idée selon laquelle la libre confrontation des intérêts individuels sur le marché régule l'économie."
     },
     {
-      "question": "Dans quel type de systeme economique s'inscrit le Senegal contemporain ?",
+      "question": "Dans le système capitaliste, comment sont principalement déterminés les prix des biens ?",
       "options": [
-        "Une economie planifiee integrale",
-        "Une economie de marche totalement deregulee",
-        "Une economie mixte",
-        "Une economie de subsistance pure"
+        "Par décret présidentiel chaque mois",
+        "Par la confrontation entre l'offre et la demande sur le marché",
+        "Par tirage au sort au parlement",
+        "Par un plan quinquennal centralisé"
+      ],
+      "correctIndex": 1,
+      "explanation": "En économie de marché, les prix fluctuent selon la loi de l'offre et de la demande."
+    },
+    {
+      "question": "Quelle est la principale motivation des entrepreneurs dans le système capitaliste ?",
+      "options": [
+        "La suppression de la monnaie",
+        "La recherche du profit",
+        "L'exécution d'un plan quinquennal d'État",
+        "La nationalisation des entreprises"
+      ],
+      "correctIndex": 1,
+      "explanation": "La recherche du profit incite les agents privés à investir, innover et satisfaire la demande."
+    },
+    {
+      "question": "Quel pays a incarné historiquement le modèle de l'économie socialiste planifiée jusqu'en 1991 ?",
+      "options": [
+        "Les États-Unis",
+        "L'Union soviétique (URSS)",
+        "Le Japon",
+        "Le Royaume-Uni"
+      ],
+      "correctIndex": 1,
+      "explanation": "L'URSS a mis en place la planification centrale impérative dès les années 1920 jusqu'à sa dissolution en 1991."
+    },
+    {
+      "question": "Quelle limite majeure a fragilisé les économies planifiées intégrales ?",
+      "options": [
+        "L'excès de concurrence entre banques privées",
+        "La bureaucratie lourde, le manque d'innovation et les pénuries de biens de consommation",
+        "La disparition totale des entreprises publiques",
+        "L'absence de contrôle de l'État sur les prix"
+      ],
+      "correctIndex": 1,
+      "explanation": "La planification rigide peinait à répondre aux besoins réels des consommateurs, provoquant pénuries et faible productivité."
+    },
+    {
+      "question": "Dans quel système économique s'inscrit le Sénégal contemporain ?",
+      "options": [
+        "Une économie planifiée intégrale",
+        "Une économie mixte",
+        "Un capitalisme sans aucun service public",
+        "Une économie de troc sans monnaie"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le Sénégal combine un secteur privé libre, un secteur informel important et un État régulateur qui gère des services publics et oriente le développement."
+    },
+    {
+      "question": "Lequel de ces exemples relève de la fonction de redistribution de l'État dans une économie mixte ?",
+      "options": [
+        "Une entreprise privée qui lance un nouveau smartphone",
+        "L'État qui prélève des impôts pour financer des bourses scolaires et des filets sociaux",
+        "Un commerçant qui augmente ses prix pendant une pénurie",
+        "Une banque privée qui accorde un prêt immobilier"
+      ],
+      "correctIndex": 1,
+      "explanation": "La redistribution consiste à réduire les inégalités grâce aux prélèvements fiscaux et aux aides ou services sociaux."
+    },
+    {
+      "question": "Quelle part approximative des emplois non agricoles l'économie informelle représente-t-elle au Sénégal ?",
+      "options": [
+        "Moins de 5 %",
+        "Environ 15 %",
+        "Plus de 80 %",
+        "Exactement 0 %"
       ],
       "correctIndex": 2,
-      "explanation": "Le Senegal pratique une economie mixte ou coexistent initiatives privees et politiques publiques de developpement."
+      "explanation": "Au Sénégal, l'économie informelle concentre plus de 80 % des emplois non agricoles (commerce, artisanat, petits services)."
+    },
+    {
+      "question": "Pourquoi dit-on que l'économie informelle joue un rôle d'« amortisseur social » au Sénégal ?",
+      "options": [
+        "Parce qu'elle garantit une retraite élevée à tous les citoyens",
+        "Parce qu'elle permet à de nombreux jeunes et ménages d'obtenir un revenu malgré le chômage formel",
+        "Parce qu'elle finance à elle seule tout le budget de l'État",
+        "Parce qu'elle interdit l'usage du franc CFA"
+      ],
+      "correctIndex": 1,
+      "explanation": "En offrant des activités accessibles avec peu de capital, le secteur informel limite la pauvreté extrême et absorbe une grande part de la main-d'œuvre."
+    },
+    {
+      "question": "Quel est l'un des principaux inconvénients de la prédominance du secteur informel pour l'État ?",
+      "options": [
+        "Un manque à gagner fiscal qui réduit les ressources pour financer les infrastructures publiques",
+        "Une disparition totale des marchés de quartier",
+        "Un excès de cotisations à la retraite",
+        "L'impossibilité d'utiliser la téléphonie mobile"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les unités informelles échappant largement à l'impôt formel, l'État dispose de moins de recettes fiscales pour investir dans la santé, l'éducation et les routes."
+    },
+    {
+      "question": "Quelle affirmation distingue correctement l'économie informelle de l'économie criminelle ?",
+      "options": [
+        "Il n'existe aucune différence entre les deux",
+        "L'économie informelle produit des biens et services légaux mais non enregistrés officiellement",
+        "L'économie informelle est uniquement pratiquée par des fonctionnaires",
+        "L'économie criminelle paie toujours ses impôts à l'État"
+      ],
+      "correctIndex": 1,
+      "explanation": "Vendre des légumes, réparer des voitures ou coudre des vêtements sont des activités parfaitement licites ; elles sont informelles uniquement parce qu'elles ne sont pas enregistrées."
     }
   ],
   "fiche_memo": [
-    "Systeme economique : ensemble des regles et institutions organisant la production et la repartition des richesses.",
-    "Capitalisme : propriete privee, liberte d'entreprise, loi de l'offre et de la demande, recherche du profit.",
-    "Socialisme / Economie planifiee : propriete collective, planification imperative par l'Etat, absence de marche concurrentiel.",
-    "Economie mixte : systeme hybride combinant marche et intervention publique regulatrice.",
-    "Les 3 questions economiques : Quoi produire ? Comment produire ? Pour qui produire ?",
-    "Role de l'Etat dans l'economie mixte : regulation, production de biens publics et redistribution sociale."
+    "Un système économique répond à 3 questions : Quoi produire ? Comment produire ? Pour qui produire ?",
+    "Capitalisme (économie de marché) : propriété privée des moyens de production, libre entreprise, recherche du profit, prix fixés par l'offre et la demande.",
+    "Limites du capitalisme : inégalités sociales, crises économiques cycliques, faible prise en compte des biens publics et de l'environnement.",
+    "Socialisme (économie planifiée) : propriété collective/étatique, planification impérative (plans quinquennaux), prix fixés par l'État.",
+    "Limites du socialisme planifié : bureaucratie lourde, pénuries chroniques, manque d'innovation (chute de l'URSS en 1991).",
+    "Économie mixte (modèle du Sénégal) : coexistence du secteur privé concurrentiel et d'un État qui régule, redistribue et produit des biens publics.",
+    "Économie informelle au Sénégal : plus de 80 % des emplois non agricoles (marchés, artisanat, transports) ; amortisseur social mais précarité et manque à gagner fiscal.",
+    "Enjeu actuel au Sénégal : encourager une formalisation progressive et douce (fiscalité simplifiée, accès au crédit, CMU) sans détruire les emplois."
   ],
   "lexique": [
     {
+      "terme": "Système économique",
+      "definition": "Mode d'organisation de la production, des échanges et de la répartition des richesses au sein d'une société."
+    },
+    {
       "terme": "Capitalisme",
-      "definition": "Systeme economique fonde sur la propriete privee des moyens de production et la liberte du marche."
+      "definition": "Système économique fondé sur la propriété privée des moyens de production, la liberté d'entreprise, la recherche du profit et la régulation par le marché."
     },
     {
-      "terme": "Economie planifiee",
-      "definition": "Systeme ou l'Etat detient les moyens de production et decide centralement de l'activite economique."
+      "terme": "Loi de l'offre et de la demande",
+      "definition": "Mécanisme de marché selon lequel le prix d'un bien augmente quand la demande dépasse l'offre, et baisse quand l'offre dépasse la demande."
     },
     {
-      "terme": "Economie mixte",
-      "definition": "Systeme economique associant le secteur prive concurrentiel et l'intervention corrective de l'Etat."
+      "terme": "Économie planifiée",
+      "definition": "Système économique socialiste dans lequel l'État possède les moyens de production et fixe de manière centrale les quantités produites et les prix."
     },
     {
-      "terme": "Marche",
-      "definition": "Lieu reel ou figurent l'offre et la demande se rencontrent pour fixer les prix et les quantites."
+      "terme": "Plan quinquennal",
+      "definition": "Programme économique établi pour cinq ans par un État afin de fixer des objectifs de production et d'investissement."
     },
     {
-      "terme": "Planification",
-      "definition": "Action de prevoir et d'organiser de maniere centrale l'activite economique d'un pays."
+      "terme": "Économie mixte",
+      "definition": "Système hybride combinant la liberté du secteur privé sur le marché et l'intervention régulatrice, sociale et stratégique de l'État."
     },
     {
       "terme": "Bien public",
-      "definition": "Bien ou service accessible a tous dont la gestion releve generalement de l'action de l'Etat."
+      "definition": "Bien ou service utile à toute la collectivité (école publique, route, éclairage public, sécurité) généralement financé par l'État."
+    },
+    {
+      "terme": "Économie informelle",
+      "definition": "Ensemble des activités économiques légales exercées en dehors de l'enregistrement administratif, de la fiscalité formelle et de la protection sociale classique."
+    },
+    {
+      "terme": "Redistribution",
+      "definition": "Action par laquelle l'État prélève des impôts et cotisations pour financer des aides sociales et des services publics afin de réduire les inégalités."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Définition",
+      "front": "Quelles sont les trois questions fondamentales d'un système économique ?",
+      "back": "1) Quoi produire ? 2) Comment produire ? 3) Pour qui produire ?"
+    },
+    {
+      "tag": "Capitalisme",
+      "front": "Quels sont les trois piliers du système capitaliste ?",
+      "back": "La propriété privée des moyens de production, la liberté d'entreprise et la régulation des prix par la loi de l'offre et de la demande."
+    },
+    {
+      "tag": "Socialisme",
+      "front": "Comment les prix et quantités sont-ils fixés dans une économie planifiée intégrale ?",
+      "back": "Par l'État central de manière impérative (souvent via des plans quinquennaux), et non par le marché."
+    },
+    {
+      "tag": "Économie mixte",
+      "front": "Quels sont les trois rôles clés de l'État dans une économie mixte comme le Sénégal ?",
+      "back": "Allocation (biens publics : écoles, routes), redistribution (impôts, subventions, filets sociaux) et régulation (lois, plafonnement des denrées de base)."
+    },
+    {
+      "tag": "Sénégal",
+      "front": "Quels sont deux atouts et deux limites de l'économie informelle au Sénégal ?",
+      "back": "Atouts : crée plus de 80 % des emplois non agricoles et amortit la pauvreté. Limites : absence de protection sociale pour les travailleurs et manque à gagner fiscal pour l'État."
+    },
+    {
+      "tag": "Piège BFEM",
+      "front": "L'économie informelle est-elle synonyme d'économie illégale ?",
+      "back": "Non : l'économie informelle regroupe des activités licites et utiles (couture, commerce, mécanique) mais non enregistrées officiellement."
     }
   ],
   "metadata_future": {
     "wolof_pret": false
-  },
-  "partie": "Programme officiel",
-  "resume_court": "Etude comparative des systemes economiques contemporains : du capitalisme de marche a l'economie planifiee, en passant par la realite de l'economie mixte."
+  }
 }

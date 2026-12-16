@@ -1,263 +1,450 @@
 {
   "id": "3eme-fr-03-accords-orthographe",
   "niveau": "3eme",
-  "serie": "Tronc commun (BFEM)",
+  "serie": "Collège — BFEM",
   "matiere": "francais",
   "numero_chapitre": 3,
   "titre_chapitre": "Les accords et l’orthographe",
   "duree_heures": 4,
+  "partie": "Partie 1 : Étude de la langue",
+  "resume_court": "Sécuriser la dictée et l’expression écrite du BFEM : maîtriser l’accord sujet-verbe complexe, les règles d’accord du participe passé (être, avoir, infinitif, verbes pronominaux) et déjouer les principaux homophones grammaticaux.",
   "objectifs_pedagogiques": [
-    "Maîtriser les cas particuliers d'accord du participe passé avec être, avoir, pronominaux et suivi d'un infinitif.",
-    "Appliquer rigoureusement les règles d'accord des adjectifs de couleur et des adjectifs composés.",
-    "Maîtriser l'orthographe des mots piégeux tels que demi, nu, ci-joint, même, tout, quelque.",
-    "Développer une stratégie méthodique de relecture ciblée pour réussir la dictée de l'examen du BFEM."
+    "Réussir l’accord du verbe avec des sujets inversés, éloignés, collectifs ou coordonnés.",
+    "Appliquer sans faute les règles d’accord du participe passé avec « être », avec « avoir » et devant un infinitif.",
+    "Accorder correctement le participe passé des verbes essentiellement et occasionnellement pronominaux.",
+    "Distinguer les principaux homophones grammaticaux et les accords particuliers (tout, même, quelque, adjectifs de couleur) en dictée.",
+    "Mettre en œuvre une méthode de relecture systématique pour limiter les fautes à l’épreuve de Dictée du BFEM."
   ],
   "prerequis": [
-    "Connaissance des fonctions grammaticales de base (sujet, COD, attribut).",
-    "Distinction des classes grammaticales (verbe, nom, adjectif, pronom, adverbe).",
-    "Règles d'accord fondamentales du participe passé avec l'auxiliaire être et l'auxiliaire avoir."
+    "Savoir identifier le sujet réel et le complément d’objet direct (COD) d’un verbe.",
+    "Distinguer les classes grammaticales (déterminant, pronom, adverbe, conjonction, verbe).",
+    "Connaître la conjugaison des auxiliaires être et avoir aux temps courants."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Quelle phrase est correctement orthographiée ?",
+      "options": [
+        "Les lettres qu’Awa a écrite sont très émouvantes.",
+        "Les lettres qu’Awa a écrites sont très émouvantes.",
+        "Les lettres qu’Awa a écrit sont très émouvantes.",
+        "Les lettres qu’Awa a écrits sont très émouvantes."
+      ],
+      "correctIndex": 1,
+      "explanation": "Avec l’auxiliaire « avoir », le participe passé s’accorde avec le COD « qu’ » (= les lettres, féminin pluriel) placé avant le verbe : « écrites »."
+    },
+    {
+      "question": "Complétez correctement : « Les deux amies se sont ...... longtemps après la cérémonie. »",
+      "options": [
+        "parlées",
+        "parlé",
+        "parlés",
+        "parlée"
+      ],
+      "correctIndex": 1,
+      "explanation": "On dit « parler à quelqu’un » : le pronom « se » est donc COI et non COD. Le participe passé reste invariable : « se sont parlé »."
+    },
+    {
+      "question": "Quel homophone convient dans : « ...... belles que soient ces plages, il faut les protéger » ?",
+      "options": [
+        "Quelques",
+        "Quelque",
+        "Quelles que",
+        "Quel que"
+      ],
+      "correctIndex": 1,
+      "explanation": "Placé devant un adjectif (« belles ») suivi de « que », « quelque » a le sens de « si / aussi » : c’est un adverbe, donc toujours invariable (« Quelque belles que... »)."
+    }
   ],
   "sections": [
     {
-      "titre": "1. Pièges du participe passé",
+      "titre": "1. L’accord sujet-verbe : sujets inversés, collectifs et complexes",
       "explication_complete": [
-        "L'accord du participe passé représente l'une des difficultés majeures de l'orthographe française, en particulier lors de l'épreuve de la dictée au BFEM. Si la règle générale avec l'auxiliaire être (accord en genre et en nombre avec le sujet) et avec l'auxiliaire avoir (accord avec le complément d'objet direct si celui-ci est placé avant le verbe) est généralement acquise, de nombreux cas particuliers sèment le doute.",
-        "Le premier piège réside dans le participe passé employé avec l'auxiliaire avoir suivi d'un infinitif. Dans cette configuration, il faut déterminer si le COD fait l'action exprimée par l'infinitif ou s'il la subit. Si le COD fait l'action, le participe passé s'accorde. S'il la subit, il reste invariable. Par exemple, dans la phrase 'les mélodies que j'ai entendues chanter', le pronom 'que' (mis pour mélodies) est COD du verbe entendre et c'est bien les mélodies qui chantent : le participe s'accorde. En revanche, dans 'les chansons que j'ai entendu interpréter', le COD 'que' subit l'action d'être interprété par un tiers : le participe reste invariable.",
-        "Le second piège concerne les verbes pronominaux. Avec un verbe essentiellement pronominal ou à sens passif, l'accord se fait toujours avec le sujet. En revanche, avec un verbe occasionnellement pronominal, le participe passé s'accorde avec le complément d'objet direct si celui-ci est placé avant le verbe, exactement comme avec l'auxiliaire avoir. Il faut donc analyser méthodiquement la nature du pronom réfléchi (me, te, se, nous, vous) : est-il véritablement COD ou est-il COI ?"
+        "En français, le verbe s’accorde toujours en personne et en nombre avec son sujet grammatical. Si cette règle paraît simple dans une phrase canonique, les textes de dictée du BFEM multiplient volontairement les configurations piégeuses : sujets inversés, sujets éloignés du verbe par un complément ou une proposition relative, pronoms écrans et noms collectifs.",
+        "Le premier piège classique est le sujet inversé, placé après le verbe, notamment après un complément circonstanciel de lieu ou dans une phrase interrogative : « Sur la place de l’Indépendance se dressent de grands bâtiments. » Pour éviter l’erreur, il faut toujours poser la question « Qui est-ce qui ? » ou « Qu’est-ce qui ? » avant le verbe : ce sont « de grands bâtiments » qui se dressent → pluriel. Le deuxième piège est le pronom écran (« les », « leur », « nous », « vous ») placé juste devant le verbe : dans « Le professeur les interroge », le sujet est bien « Le professeur » (3e personne du singulier) et non « les » (COD pluriel) ; on écrit donc « interroge » sans « -nt ».",
+        "Lorsque le sujet est un nom collectif suivi d’un complément au pluriel (« une foule de spectateurs », « la plupart des élèves », « un grand nombre de candidats »), l’accord dépend du sens que l’on veut privilégier. Avec « la plupart de », « beaucoup de », « peu de », « nombre de » ou « la majorité des », le verbe s’accorde presque toujours au pluriel avec le complément (« La plupart des élèves réussissent »). Avec « une foule de », « une troupe de », « un groupe de », le singulier insiste sur l’ensemble et le pluriel sur les individus, mais après « la moitié de » ou « la totalité de », le sens impose souvent l’accord le plus logique.",
+        "Enfin, lorsque le pronom relatif « qui » est sujet du verbe d’une subordonnée relative, le verbe prend la personne et le nombre de l’antécédent de « qui » : « C’est moi qui ai rédigé ce résumé », « C’est nous qui avons organisé la visite à Saint-Louis », « Toi qui travailles avec sérieux, tu seras récompensé. » Ce point d’accord est l’un des plus fréquemment testés dans les dictées de 3ème."
+      ],
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "Déjouer les pièges d’accord sujet-verbe en dictée",
+          "contenu": "Avant d’écrire la terminaison d’un verbe, posez systématiquement la question « Qui est-ce qui + verbe ? » et reliez mentalement le verbe à son vrai sujet par une flèche, en ignorant les compléments du nom et les pronoms « les / leur » intercalés."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Accord avec le pronom relatif « qui » et avec « ni l’un ni l’autre »",
+          "contenu": "Le verbe qui a pour sujet « qui » s’accorde avec l’antécédent en personne ET en nombre : « C’est vous qui avez raison » (et non « qui a raison »). De même, « plus d’un » commande le singulier (« Plus d’un élève a réussi ») tandis que « moins de deux » commande le pluriel."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "2. L’accord du participe passé avec être, avoir et suivi d’un infinitif",
+      "explication_complete": [
+        "L’accord du participe passé constitue le cœur de l’évaluation orthographique au BFEM. Trois règles de base doivent être automatisées. Premièrement, employé sans auxiliaire (comme adjectif épithète ou apposé), le participe passé s’accorde en genre et en nombre avec le nom qu’il qualifie (« Des feuilles jaunies par l’harmattan »). Deuxièmement, employé avec l’auxiliaire « être » (temps composés des verbes de mouvement ou voix passive), il s’accorde toujours en genre et en nombre avec le sujet (« Les candidates sont arrivées tôt et ont été félicitées »).",
+        "Troisièmement, employé avec l’auxiliaire « avoir », le participe passé ne s’accorde jamais avec le sujet. Il reste invariable si le verbe n’a pas de COD ou si le COD est placé après le verbe (« Mariama a lu deux romans »). En revanche, il s’accorde en genre et en nombre avec le COD lorsque celui-ci est placé AVANT le verbe — le plus souvent sous forme de pronom personnel (le, la, les, l’), de pronom relatif (que, qu’) ou de nom dans une phrase interrogative ou exclamative (« Quels romans Mariama a-t-elle lus ? » ; « Les romans qu’elle a lus »). Attention : le pronom « en » COD laisse généralement le participe passé invariable (« Des mangues, j’en ai acheté ce matin »).",
+        "Un cas particulier important en 3ème est le participe passé employé avec « avoir » et suivi d’un verbe à l’infinitif (notamment après voir, entendre, écouter, regarder, sentir, laisser). La règle est logique : si le COD placé avant le verbe fait l’action exprimée par l’infinitif, le participe passé s’accorde ; si le COD subit l’action de l’infinitif (ou est COD de l’infinitif), le participe passé reste invariable. Comparez : « La cantatrice que j’ai entendue chanter » (c’est la cantatrice qui chante → accord) et « La chanson que j’ai entendu chanter » (la chanson est chantée, elle ne chante pas → invariable).",
+        "Une exception absolue simplifie toutefois la tâche : le participe passé « fait » suivi d’un infinitif est TOUJOURS invariable (« Les robes qu’elle a fait coudre chez le tailleur de Thiès »), de même que les participes passés des verbes impersonnels (« Les chaleurs qu’il a fait cet été ») ou de certains verbes de mesure pris au sens propre (« Les dix mille francs que ce livre a coûté »)."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "Règle générale des auxiliaires être et avoir",
-          "contenu": "Le participe passé employé avec être s'accorde en genre et en nombre avec le sujet. Employé avec avoir, il s'accorde uniquement si le complément d'objet direct (COD) est placé avant lui."
-        },
-        {
-          "type": "ATTENTION",
-          "titre": "Participe passé suivi d'un infinitif",
-          "contenu": "Ne pas accorder machinalement. Posez la question : le COD fait-il l'action de l'infinitif ? Si oui, accord. Si non, pas d'accord."
+          "titre": "Les 3 réflexes du participe passé avec « avoir »",
+          "contenu": "1. Chercher le COD en posant la question « sujet + verbe + qui/quoi ? ». 2. Vérifier si ce COD est placé AVANT le participe passé. 3. Si le participe est suivi d’un infinitif, vérifier si le COD fait l’action de l’infinitif (accord) ou la subit (invariable). « Fait » + infinitif reste toujours invariable."
         },
         {
           "type": "EXEMPLE_RESOLU",
-          "titre": "Application sur les verbes pronominaux",
-          "contenu": "Elles se sont lavé les mains. Le COD est 'les mains', placé après le verbe. Le participe passé 'lavé' reste donc invariable. En revanche : 'Elles se sont lavées.' Le pronom réfléchi 'se' est COD et placé avant. Accord au féminin pluriel."
+          "titre": "Participe passé suivi d’un infinitif : deux phrases comparées",
+          "contenu": "1. « Les joueurs que nous avons vus courir sur le terrain. » → Ce sont les joueurs qui courent : « que » fait l’action de courir → accord « vus ». 2. « Les maisons que nous avons vu construire à Diamniadio. » → Les maisons ne construisent pas, elles sont construites : « que » subit l’action → invariable « vu »."
         }
       ],
-      "formules": [
-        "Auxiliaire être + Sujet = Accord systématique",
-        "Auxiliaire avoir + COD antéposé = Accord",
-        "Auxiliaire avoir + COD postposé = Invariabilité"
-      ]
+      "formules": []
     },
     {
-      "titre": "2. Demi, nu, ci-joint, même, tout",
+      "titre": "3. L’accord du participe passé des verbes pronominaux",
       "explication_complete": [
-        "L'orthographe lexicale et grammaticale au BFEM fait la part belle aux mots d'emprunt délicats et aux adjectifs d'usage spécifique. L'adjectif 'demi' placé avant un nom est invariable et s'unit au nom par un trait d'union (ex: une demi-heure). Placé après le nom, il s'accorde en genre avec ce nom, mais reste toujours au singulier (ex: une heure et demie).",
-        "L'adjectif 'nu' obéit à une règle similaire : placé avant le nom, il est invariable et relié par un trait d'union (ex: nu-pieds, nu-tête). Placé après, il s'accorde normalement en genre et en nombre avec le nom qu'il qualifie (ex: les pieds nus).",
-        "Les expressions 'ci-joint' et 'ci-inclus' varient selon leur position. S'ils sont placés au début d'une phrase ou suivis d'un nom sans déterminant, ils restent invariables. S'ils sont suivis d'un nom déterminé (précédé d'un article ou d'un adjectif démonstratif), ils s'accordent avec ce nom.",
-        "Enfin, le mot 'tout' est un caméléon grammatical. Adjectif, il s'accorde en genre et en nombre. Pronom, il varie également. Adverbe, il est invariable, sauf devant un adjectif féminin commençant par une consonnes ou un h aspiré, auquel cas il s'accorde en genre et en nombre pour des raisons d'euphonie (ex: elle est toute surprise)."
+        "Bien que les verbes pronominaux se conjuguent tous aux temps composés avec l’auxiliaire « être », ils n’obéissent pas tous à la règle d’accord avec le sujet ! C’est l’un des pièges les plus sélectifs de la dictée au BFEM. Pour accorder un participe passé pronominal sans jamais hésiter, il faut d’abord identifier la catégorie du verbe pronominal.",
+        "Premier cas : les verbes essentiellement pronominaux (qui n’existent qu’avec « se », comme s’évader, s’évanouir, se souvenir, se méfier, s’enfuir, s’emparer) et les verbes pronominaux à sens passif (« Les billets se sont vendus en une heure »). Pour ces deux catégories, le participe passé s’accorde TOUJOURS en genre et en nombre avec le sujet : « Elles se sont souvenues de leur promesse », « Les portes se sont fermées ». (Seule exception rare : « s’arroger », qui suit la règle du COD).",
+        "Deuxième cas : les verbes occasionnellement pronominaux (verbes réfléchis ou réciproques qui peuvent s’employer sans « se », comme se laver, se parler, se téléphoner, s’écrire, s’acheter). Pour eux, l’auxiliaire « être » fonctionne exactement comme l’auxiliaire « avoir » : le participe passé s’accorde avec le COD uniquement si ce COD est placé avant le verbe. Pour le savoir, on remplace mentalement « être » par « avoir » et on pose la question « qui ? » ou « quoi ? ».",
+        "Appliquons ce test infaillible sur deux exemples voisins : « Fatou s’est lavée » → Fatou a lavé qui ? « s’ » (= elle-même, COD placé avant) → accord « lavée ». Mais « Fatou s’est lavé les mains » → Fatou a lavé quoi ? « les mains » (COD placé APRÈS le verbe, tandis que « s’ » signifie « à elle-même » = COI) → invariable « lavé » ! De même, les verbes construits avec « à » (se plaire, se succéder, se nuire, se parler, se sourire, se téléphoner, se rendre compte) n’ont jamais de COD : leur participe passé est donc toujours invariable (« Les rois se sont succédé », « Ils se sont souri »)."
+      ],
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "Test rapide pour les verbes pronominaux occasionnels",
+          "contenu": "Remplacez « être » par « avoir » dans votre tête : « Elles se sont écrit des lettres » → « Elles ont écrit quoi ? des lettres (COD après) ; à qui ? à elles (COI) » → pas d’accord : « se sont écrit ». Mais « Les lettres qu’elles se sont écrites » → COD « qu’ » (= les lettres) avant → accord : « écrites »."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Liste de verbes pronominaux au participe passé toujours invariable",
+          "contenu": "Retenez cette liste précieuse pour la dictée du BFEM : se plaire, se déplaire, se complaire, se rire, se sourire, se parler, se téléphoner, se succéder, se nuire, se mentir, se suffire, se ressembler. Leur pronom « se » est toujours COI : « Elles se sont plu à Dakar », « Ils se sont téléphoné »."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "4. Les homophones grammaticaux et les accords particuliers à la dictée du BFEM",
+      "explication_complete": [
+        "Au-delà des accords verbaux, les dictées du BFEM testent systématiquement la maîtrise des homophones grammaticaux (mots qui se prononcent de la même manière mais ont des natures et des orthographes différentes). Pour ne plus hésiter, chaque paire d’homophones possède une astuce de remplacement infaillible : « a / à » (remplacer par « avait »), « et / est » (remplacer par « était »), « son / sont » (remplacer par « étaient »), « ce / se » (« ce » devant un nom ou « être », « se » devant un verbe), « ces / ses » (« ces » démonstratif = ceux-là, « ses » possessif = les siens), « ou / où » (« ou » = ou bien, « où » = lieu ou temps).",
+        "Des homophones plus fins apparaissent régulièrement en 3ème : « quand » (conjonction de temps = lorsque), « quant à » (locution prépositive = en ce qui concerne, toujours suivi de à/au/aux) et « qu’en » (que + en) ; « quoique » en un mot (= bien que + subjonctif : « Quoiqu’il soit tard ») et « quoi que » en deux mots (= quelle que soit la chose que : « Quoi que tu décides ») ; « plutôt » (= de préférence) et « plus tôt » (= contraire de plus tard) ; « quelque(s) » (déterminant variable devant un nom : « quelques livres » ; adverbe invariable devant un adjectif + que ou devant un nombre : « quelque cinq cents élèves ») et « quel(le)(s) que » en deux mots devant le verbe « être » au subjonctif (« Quelles que soient vos difficultés »).",
+        "Certains mots obéissent à des règles d’accord particulières très prisées des correcteurs. « Tout » est déterminant variable devant un nom (« tous les élèves, toutes les classes »), mais adverbe invariable devant un adjectif (« Ils sont tout contents ») — sauf devant un adjectif féminin commençant par une consonne ou un « h » aspiré, où il s’accorde par euphonie (« Elle est toute contente », mais « Elle est tout heureuse »). « Même » s’accorde après un pronom ou devant un nom (« les mêmes cahiers », « eux-mêmes »), mais reste invariable lorsqu’il est adverbe (= aussi, y compris : « Même les plus jeunes ont applaudi »). « Demi » et « nu » sont invariables devant un nom (avec trait d’union : « une demi-heure », « nu-pieds »), mais s’accordent après le nom (« une heure et demie », « pieds nus »).",
+        "Enfin, les adjectifs de couleur s’accordent normalement lorsqu’ils sont simples (« des robes bleues, des tissus verts »), mais restent invariables dans deux cas : lorsqu’ils dérivent d’un nom de fruit, de fleur ou de matière (« des boubous marron, des foulards orange, des yeux noisette », sauf rose, mauve, pourpre, écarlate, fauve qui s’accordent) et lorsqu’ils sont composés de deux mots (« des uniformes bleu marine, des yeux vert clair »). Une relecture méthodique en quatre passes (sens, accords noms/adjectifs, accords sujets/verbes et participes, homophones) garantit une excellente note à la dictée."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "Accord de demi et nu",
-          "contenu": "Avant le nom : invariable avec trait d'union (demi-heure, nu-pieds). Après le nom : accord en genre uniquement pour demi, accord en genre et nombre pour nu."
+          "titre": "Synthèse sur « tout », « quelque / quel que » et les couleurs",
+          "contenu": "« Tout » adverbe est invariable, sauf devant un adjectif féminin commençant par une consonne ou un h aspiré (« toute prête », « tout étonnée »). « Quel que / Quelle que » s’écrit en deux mots devant « être » au subjonctif (« Quelle que soit ta note »). Les couleurs issues d’un nom (marron, orange) ou composées (bleu foncé) sont invariables."
         },
         {
           "type": "METHODE",
-          "titre": "Identifier la classe grammaticale de tout",
-          "contenu": "Remplacez 'tout' par 'complètement' : s'il ne change pas, c'est un adverbe (invariable, sauf euphonie au féminin). S'il qualifie un nom, c'est un adjectif (variable)."
+          "titre": "La méthode des 4 relectures pour réussir la dictée du BFEM",
+          "contenu": "Passe 1 : Vérifier le sens global, les majuscules et la ponctuation. Passe 2 : Contrôler chaque groupe nominal (déterminant + nom + adjectif). Passe 3 : Relier chaque verbe à son sujet et appliquer les règles du participe passé. Passe 4 : Traquer les homophones (a/à, se/ce, ces/ses, quel que/quelque, quoique/quoi que)."
         }
       ],
-      "formules": [
-        "Demi (avant) + Nom = Invariable (ex: demi-kilo)",
-        "Nu (avant) + Nom = Invariable (ex: nu-propriété)",
-        "Tout (adverbe) + Adjectif féminin consonne = Accord euphonique (toutes joyeuses)"
-      ]
-    },
-    {
-      "titre": "3. Méthode de relecture d’une dictée au BFEM",
-      "explication_complete": [
-        "La dictée est un exercice redouté qui sanctionne l'orthographe d'usage et l'orthographe grammaticale. Réussir cet exercice ne relève pas du hasard mais d'une méthode rigoureuse de relecture en plusieurs passes successives, indispensable pour les candidats au BFEM.",
-        "La première lecture globale, pendant la dictée du professeur, permet de s'imprégner du sens général du texte et du contexte narratif ou argumentatif. Lors de la phase d'écriture, il faut veiller à une calligraphie irréprochable et à une ponctuation précise.",
-        "La phase décisive est la relecture ciblée. Le correcteur en herbe doit procéder par balayages successifs. Premier balayage : repérer tous les verbes, identifier leur sujet et vérifier l'accord. Deuxième balayage : traquer les participes passés et appliquer la méthode de l'auxiliaire et du COD. Troisième balayage : analyser les accords dans le groupe nominal (adjectifs de couleur, noms composés, adjectifs qualificatifs). Quatrième balayage : vérifier l'orthographe lexicale des mots invariables et des homophones grammaticaux (leur/leurs, a/à, ont/on, ou/où)."
-      ],
-      "encadres": [
-        {
-          "type": "METHODE",
-          "titre": "Les quatre passes de relecture de la dictée",
-          "contenu": "1. Chasse aux verbes et accords sujets. 2. Traque des participes passés. 3. Accords dans les groupes nominaux. 4. Mots invariables et homophones."
-        },
-        {
-          "type": "ATTENTION",
-          "titre": "Les pièges contextuels sénégalais",
-          "contenu": "Attention aux noms propres locaux (Thiès, Sine-Saloum) et aux termes spécifiques qui ne doivent pas induire en erreur sur les règles d'accord grammatical français."
-        }
-      ],
-      "formules": [
-        "Relecture = Sujets + Participe Passé + Groupe Nominal + Homophones"
-      ]
+      "formules": []
     }
   ],
   "exercices": [
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Accord des participes passés au marché de Tilène",
-      "enonce": "Mettez les participes passés entre parenthèses au temps et à l'accord qui conviennent : Awa a (acheter) de superbes mangues qu'elle a (choisir) avec soin. Les pagnes qu'elle a (vouloir) confectionner pour la fête de Tabaski sont superbes. Les élèves que le professeur a (entendre) réciter leur poésie ont brillamment réussi.",
+      "titre": "Accorder le verbe avec des sujets complexes ou inversés",
+      "enonce": "Conjuguez les verbes entre parenthèses au présent de l’indicatif en identifiant d’abord le sujet réel.\n1. Au loin (retentir) les tam-tams de la cérémonie.\n2. C’est toi qui (devoir) présenter l’exposé devant la classe.\n3. La maîtresse les (féliciter) pour leur excellente conduite.\n4. La plupart des candidats (aborder) l’épreuve avec calme.",
       "corrige_etapes": [
-        "Étape 1 : Analyser la première proposition 'Awa a acheté'. L'auxiliaire est avoir, le COD 'de superbes mangues' est placé après. Le participe reste invariable : 'acheté'.",
-        "Étape 2 : Analyser 'qu'elle a choisies'. L'auxiliaire est avoir, le pronom relatif 'qu'' (mis pour les mangues) est COD et placé avant le verbe. Accord au féminin pluriel : 'choisies'.",
-        "Étape 3 : Analyser 'qu'elle a voulu confectionner'. Le participe passé 'voulu' est suivi d'un infinitif. Le COD 'qu'' fait l'action de confectionner (c'est elle qui veut confectionner). Accord au féminin pluriel : 'oulues'.",
-        "Étape 4 : Analyser 'que le professeur a entendus'. Le COD 'que' (les élèves) fait l'action de réciter. Accord au masculin pluriel : 'entendus'."
+        "1. « retentissent » : sujet inversé « les tam-tams de la cérémonie » (3e personne du pluriel).",
+        "2. « dois » : le sujet est « qui », dont l’antécédent est « toi » (2e personne du singulier).",
+        "3. « félicite » : le sujet est « La maîtresse » (3e personne du singulier) ; « les » est un pronom écran COD.",
+        "4. « abordent » : après « la plupart des + nom pluriel », le verbe s’accorde au pluriel avec « candidats »."
       ],
       "necessite_schema": false
     },
     {
       "numero": 2,
       "type": "Application",
-      "titre": "Gestion des mots piégeux : demi, nu et tout",
-      "enonce": "Complétez les phrases suivantes en accordant correctement les mots entre parenthèses : 1. Les fidèles ont marché (nu) pieds vers la grande mosquée de Touba. 2. Cette épreuve du BFEM a duré une heure et (demi). 3. Les candidates sont arrivées (toute) souriantes au centre d'examen. 4. Les dossiers ci-joint sont (requis) pour votre inscription.",
+      "titre": "Accorder le participe passé avec être, avoir et infinitif",
+      "enonce": "Accordez correctement les participes passés entre parenthèses et justifiez chaque choix.\n1. Les mangues que mon oncle a (cueillir) à Ziguinchor sont sucrées.\n2. Les élèves sont (descendre) dans la cour dès la sonnerie.\n3. Les musiciennes que nous avons (entendre) jouer étaient talentueuses.\n4. Les cahiers que le directeur a (faire) distribuer sont neufs.",
       "corrige_etapes": [
-        "Étape 1 : 'nu-pieds' est placé avant le nom et fait partie d'une locution figée : il reste invariable, on écrit 'nu-pieds'.",
-        "Étape 2 : 'demi' placé après le nom s'accorde en genre : 'une heure et demie'.",
-        "Étape 3 : 'toute' est un adverbe modifiant l'adjectif féminin pluriel 'souriantes' commençant par une consonne. Il s'accorde par euphonie : 'toutes souriantes'.",
-        "Étape 4 : 'ci-joint' est suivi du nom sans article 'dossiers' (ou l'article implicite des) : il s'accorde et devient 'ci-joints'."
+        "1. « cueillies » : auxiliaire « avoir », COD « que » (= les mangues, féminin pluriel) placé avant le verbe.",
+        "2. « descendus » (ou « descendues » si toutes des filles) : auxiliaire « être », accord avec le sujet « Les élèves ».",
+        "3. « entendues » : suivi d’un infinitif, le COD « que » (= les musiciennes) fait l’action de jouer → accord féminin pluriel.",
+        "4. « fait » : le participe passé « fait » suivi d’un infinitif est toujours invariable."
       ],
       "necessite_schema": false
     },
     {
       "numero": 3,
       "type": "Approfondissement",
-      "titre": "Les verbes pronominaux et homophones à Dakar",
-      "enonce": "Analysez et corrigez si nécessaire les accords dans le texte suivant : 'Les jeunes filles se sont succédé sur la scène du Théâtre National Daniel Sorano. Les danses qu'elles ont exécutées ont ravis le public. Les spectateurs se sont donné le mot pour venir en nombre.'",
+      "titre": "Accorder le participe passé des verbes pronominaux",
+      "enonce": "Accordez les participes passés des verbes pronominaux entre parenthèses et justifiez en précisant la catégorie du verbe ou la fonction du pronom.\n1. Les deux sœurs se sont (écrire) pendant toutes les vacances.\n2. Les lettres qu’elles se sont (écrire) sont rangées dans un coffret.\n3. La foule s’est (souvenir) des paroles du vieux sage.\n4. Aminata s’est (couper) le doigt en préparant le repas.",
       "corrige_etapes": [
-        "Étape 1 : 'se sont succédé'. Le verbe 'succéder à' est indirect. Le pronom réfléchi 'se' est COI et non COD. Le participe passé reste invariable : 'succédé' (correct).",
-        "Étape 2 : 'ont ravis'. L'auxiliaire est avoir, le COD 'les danses' est représenté par le pronom 'qu'' placé avant. L'accord doit se faire au féminin pluriel : 'ravies' (correction de 'ravis').",
-        "Étape 3 : 'se sont donné'. Le verbe 'donner' a pour COD 'le mot', placé après le verbe. Le pronom 'se' est COI. Le participe reste invariable : 'donné' (correct)."
+        "1. « écrit » (invariable) : verbe occasionnellement pronominal ; on écrit « à quelqu’un », donc « se » est COI (pas de COD avant).",
+        "2. « écrites » (féminin pluriel) : le COD « qu’ » (= les lettres) est placé avant le verbe → accord avec ce COD.",
+        "3. « souvenue » (féminin singulier) : « se souvenir » est un verbe essentiellement pronominal → accord avec le sujet « La foule ».",
+        "4. « coupé » (invariable) : « Aminata a coupé quoi ? le doigt » (COD placé APRÈS le verbe ; « s’ » est COI = à elle-même)."
       ],
       "necessite_schema": false
     },
     {
       "numero": 4,
-      "type": "Sujet_Examen",
-      "titre": "Extrait de dictée type BFEM - Contrôle orthographique intégral",
-      "enonce": "Rétablissez l'orthographe correcte des accords dans cet extrait : 'Les inondations survenues dans la banlieue dakaroise ont surpris les populations. Celles-ci se sont réfugiées dans les écoles. Les autorités ont aussitôt envoyé des secours que l'on croyait insuffisants. Les familles, toutes émus, ont salué cet élan de solidarité.'",
+      "type": "Approfondissement",
+      "titre": "Choisir le bon homophone et accorder les mots particuliers",
+      "enonce": "Complétez les phrases en choisissant la forme correcte entre parenthèses.\n1. (Quoique / Quoi que) tu fasses, reste toujours honnête.\n2. (Quelque / Quelques / Quelles que) soient les difficultés, nous ne renoncerons pas.\n3. Elle est (tout / toute) émue en recevant son diplôme, mais sa sœur est (tout / toute) joyeuse.\n4. Les danseurs portent des tuniques (orange / oranges) et des ceintures (bleu clair / bleues claires).",
       "corrige_etapes": [
-        "Étape 1 : 'survenues' s'accorde avec le sujet 'les inondations' (féminin pluriel) avec l'auxiliaire être (correct).",
-        "Étape 2 : 'se sont réfugiées' s'accorde avec le sujet 'celles-ci' (féminin pluriel) avec un verbe pronominal (correct).",
-        "Étape 3 : 'ont envoyé' avec l'auxiliaire avoir, le COD 'des secours' est postposé : invariable (correct).",
-        "Étape 4 : 'que l'on croyait insuffisants'. Le participe 'cru' ou 'croyait' ? Ici verbe conjugué à l'imparfait (correct). Attention à l'attribut du COD 'insuffisants' qui s'accorde avec 'que' (les secours, masculin pluriel) (correct).",
-        "Étape 5 : 'toutes émues'. 'Toutes' est adverbe devant l'adjectif féminin pluriel 'émues' commençant par une voyelle (muette ? non, voyelle e) -> 'toutes émues'. Correction de 'émus' en 'émues'."
+        "1. « Quoi que » (en deux mots) : signifie « quelle que soit la chose que ».",
+        "2. « Quelles que » (en deux mots, féminin pluriel) : placé devant le verbe « être » au subjonctif (« soient »), il s’accorde avec le sujet « les difficultés ».",
+        "3. « tout émue » (adverbe invariable devant une voyelle) ; « toute joyeuse » (accord par euphonie devant un adjectif féminin commençant par la consonne « j »).",
+        "4. « orange » (invariable car issu d’un nom de fruit) ; « bleu clair » (invariable car adjectif de couleur composé de deux mots)."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "Type BFEM (Dictée-Questions) : Corriger un texte truffé de pièges",
+      "enonce": "Le paragraphe suivant contient 5 fautes d’orthographe grammaticale (accords et homophones), ainsi qu’un participe passé pronominal piège (« se sont souri ») à vérifier. Relevez et corrigez les 5 erreurs, puis justifiez pourquoi « se sont souri » est juste :\n« Sur le quai de Dakar attendait plusieurs familles venues accueillir le bateau Aline Sitoé Diatta. Les valises que les voyageurs s’étaient préparé paraissaient lourdes. Quant au capitaine, il les saluaient depuis la passerelle. Quelques fatigués qu’ils fussent, les passagers se sont souri avec joie, tous habillés de boubous marrons. »",
+      "corrige_etapes": [
+        "1. « attendait » → « attendaient » : sujet inversé au pluriel (« plusieurs familles »).",
+        "2. « préparé » → « préparées » : verbe pronominal occasionnel (« préparer quelque chose pour soi ») avec le COD « que » (= les valises, féminin pluriel) placé avant le verbe.",
+        "3. « saluaient » → « saluait » : le sujet est « il » (3e personne du singulier) ; « les » est un pronom écran COD.",
+        "4. « Quelques fatigués » → « Quelque fatigués » : placé devant un adjectif suivi de « que », « quelque » est un adverbe (= si) donc invariable.",
+        "5. « marrons » → « marron » : adjectif de couleur issu d’un nom de fruit, donc invariable.",
+        "6. Justification de « se sont souri » : le verbe « sourire » se construit avec « à » (sourire à quelqu’un) ; il n’a jamais de COD, donc le pronom « se » est COI et le participe passé reste toujours invariable."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Type BFEM (Dictée-Questions) : Réécriture et justification d’accords",
+      "enonce": "Soit la phrase : « La jeune fille s’est rappelé les conseils que sa grand-mère lui avait donnés, puis elle s’est rendue à l’école, toute fière de sa réussite. »\n1. Justifiez l’orthographe des trois participes passés : « rappelé », « donnés », « rendue ».\n2. Justifiez l’accord de « toute » dans « toute fière ».\n3. Réécrivez la phrase en remplaçant « La jeune fille » par « Les jeunes garçons » et « les conseils » par « les recommandations », en effectuant toutes les modifications nécessaires.",
+      "corrige_etapes": [
+        "1. « rappelé » : invariable car le COD « les conseils » est placé après le verbe (« elle a rappelé quoi ? les conseils » ; « s’ » est COI). « donnés » : auxiliaire « avoir », accord masculin pluriel avec le COD « que » (= les conseils) placé avant. « rendue » : « se rendre » (= aller) s’accorde avec le sujet « elle » (féminin singulier).",
+        "2. « toute » : adverbe signifiant « entièrement », qui s’accorde par euphonie devant l’adjectif féminin « fière » commençant par la consonne « f ».",
+        "3. Réécriture : « Les jeunes garçons se sont rappelé les recommandations que leur grand-mère leur avait données, puis ils se sont rendus à l’école, tout fiers de leur réussite. » (Notez : « rappelé » reste invariable ; « données » s’accorde au féminin pluriel avec « recommandations » ; « tout fiers » : au masculin pluriel, l’adverbe « tout » reste invariable « tout » !)"
       ],
       "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "Quel est l'accord correct du participe passé dans la phrase : 'Les lettres que j'ai ... à la poste' ?",
+      "question": "Dans « C’est nous qui ...... préparé cette affiche », quelle forme verbale convient ?",
       "options": [
-        "écrit",
-        "écrites",
-        "écrite",
-        "écrits"
+        "ont",
+        "avons",
+        "avez",
+        "a"
       ],
       "correctIndex": 1,
-      "explanation": "L'auxiliaire est avoir et le COD 'que' (mis pour les lettres, féminin pluriel) est placé avant le verbe. Le participe s'accorde donc en genre et en nombre."
+      "explanation": "Le sujet est le pronom relatif « qui », dont l’antécédent est « nous » (1re personne du pluriel) : « qui avons préparé »."
     },
     {
-      "question": "Comment s'orthographie 'demi' dans l'expression 'trois heures et ...' ?",
+      "question": "Quelle phrase est correctement orthographiée ?",
       "options": [
-        "demi",
-        "demies",
-        "demi-s",
-        "demies-heures"
+        "Des fruits, j’en ai achetés au marché.",
+        "Des fruits, j’en ai acheté au marché.",
+        "La robe que j’ai acheté est bleue.",
+        "Les élèves ont réussi leurs examens et ont été félicité."
       ],
       "correctIndex": 1,
-      "explanation": "Placé après le nom (ou l'heure sous-entendue), 'demi' s'accorde en genre avec le nom (féminin pluriel), mais reste invariable en nombre (toujours singulier dans sa structure, donc 'et demie')."
+      "explanation": "Avec le pronom « en » COD, le participe passé conjugué avec « avoir » reste invariable (« j’en ai acheté »)."
     },
     {
-      "question": "Dans quelle phrase l'accord du participe passé suivi d'un infinitif est-il correct ?",
+      "question": "Complétez : « Les oiseaux que j’ai ...... chanter à l’aube étaient des tisserins. »",
       "options": [
-        "La cantatrice que j'ai entendue chanter.",
-        "La chanson que j'ai entendue chanter par l'artiste.",
-        "Les poèmes que j'ai écouté réciter.",
-        "Les mélodies que j'ai entendue interpréter."
-      ],
-      "correctIndex": 0,
-      "explanation": "Dans la phrase 1, la cantatrice fait l'action de chanter (le COD fait l'action de l'infinitif), donc le participe s'accorde."
-    },
-    {
-      "question": "Quel est l'accord correct pour : 'Elle est ... surprise par cette nouvelle' ?",
-      "options": [
-        "tout",
-        "toute",
-        "toutes",
-        "tout-à-fait"
+        "entendu",
+        "entendus",
+        "entendues",
+        "entendue"
       ],
       "correctIndex": 1,
-      "explanation": "L'adverbe 'tout' prend le féminin devant un adjectif féminin commençant par une consonne ou un h aspiré pour des raisons d'euphonie."
+      "explanation": "Ce sont bien les oiseaux (COD masculin pluriel « que ») qui font l’action de chanter : le participe passé s’accorde (« entendus »)."
     },
     {
-      "question": "Comment s'accorde 'ci-joint' dans : 'Veuillez trouver ... les documents demandés' ?",
+      "question": "Complétez : « Les maisons que l’architecte a ...... bâtir sont solides. »",
       "options": [
-        "ci-joint",
-        "ci-joints",
-        "ci-jointe",
-        "ci-jointes"
-      ],
-      "correctIndex": 1,
-      "explanation": "'ci-joint' est suivi d'un nom déterminé ('les documents', masculin pluriel). Il s'accorde donc avec lui."
-    },
-    {
-      "question": "Quel verbe pronominal présente un participe passé invariable ?",
-      "options": [
-        "Elles se sont andouillées.",
-        "Elles se sont lavées.",
-        "Elles se sont parlé.",
-        "Elles se sont moquées."
+        "faites",
+        "faits",
+        "fait",
+        "faite"
       ],
       "correctIndex": 2,
-      "explanation": "'Parler à' est un verbe indirect. Le pronom réfléchi 'se' est COI. Le participe passé reste invariable."
+      "explanation": "Le participe passé « fait » suivi d’un infinitif est toujours invariable (« a fait bâtir »)."
+    },
+    {
+      "question": "Quelle phrase comporte un participe passé pronominal correctement accordé ?",
+      "options": [
+        "Elles se sont lavées les mains.",
+        "Elles se sont téléphonées hier soir.",
+        "Elles se sont enfuies dès la fin du cours.",
+        "Elles se sont plues à Saint-Louis."
+      ],
+      "correctIndex": 2,
+      "explanation": "« s’enfuir » est essentiellement pronominal → accord avec le sujet (« enfuies »). Dans les autres phrases, « se » est COI (lavé les mains, téléphoné, plu)."
+    },
+    {
+      "question": "Choisissez la bonne orthographe : « ...... soit votre décision, je la respecterai. »",
+      "options": [
+        "Quelque",
+        "Quelle que",
+        "Quel que",
+        "Quelles que"
+      ],
+      "correctIndex": 1,
+      "explanation": "Devant le verbe « être » au subjonctif (« soit »), on écrit « quelle que » en deux mots, accordé au féminin singulier avec « votre décision »."
+    },
+    {
+      "question": "Quelle phrase emploie correctement « quoique » / « quoi que » ?",
+      "options": [
+        "Quoi qu’il fasse chaud, nous irons au stade.",
+        "Quoique tu dises, je te crois.",
+        "Quoiqu’il soit fatigué, il termine son devoir.",
+        "Quoique vous décidiez, prévenez-moi."
+      ],
+      "correctIndex": 2,
+      "explanation": "« Quoique » en un mot signifie « bien que » (« Quoiqu’il soit fatigué »). « Quoi que » en deux mots signifie « quelle que soit la chose que »."
+    },
+    {
+      "question": "Comment s’accordent les adjectifs de couleur dans : « Des chaussures ...... et des chemises ...... » ?",
+      "options": [
+        "marrons / bleues claires",
+        "marron / bleu clair",
+        "marron / bleues clair",
+        "marrons / bleu clairs"
+      ],
+      "correctIndex": 1,
+      "explanation": "« marron » (nom de fruit) et « bleu clair » (adjectif de couleur composé) restent tous deux invariables."
+    },
+    {
+      "question": "Quelle phrase respecte la règle d’accord de « tout » adverbe ?",
+      "options": [
+        "Les filles sont toutes heureuses de leur note.",
+        "Les filles sont tout contentes de leur note.",
+        "Les filles sont toutes contentes et tout heureuses.",
+        "Les garçons sont tous fiers de leur travail."
+      ],
+      "correctIndex": 2,
+      "explanation": "L’adverbe « tout » s’accorde uniquement devant un adjectif féminin commençant par une consonne ou un h aspiré (« toutes contentes »), et reste invariable devant une voyelle ou un h muet (« tout heureuses ») et au masculin (« tout fiers »)."
+    },
+    {
+      "question": "Complétez : « ...... moi, je préfère réviser le matin ...... que le soir. »",
+      "options": [
+        "Quand à / plus tôt",
+        "Quant à / plutôt",
+        "Quant à / plus tôt",
+        "Qu’en / plutôt"
+      ],
+      "correctIndex": 1,
+      "explanation": "« Quant à » signifie « en ce qui concerne » ; « plutôt » en un mot signifie « de préférence »."
+    },
+    {
+      "question": "Comment orthographie-t-on correctement le mot « demi » dans les deux cas suivants ?",
+      "options": [
+        "Une demie-heure et deux heures et demi.",
+        "Une demi-heure et deux heures et demie.",
+        "Une demi-heure et deux heures et demies.",
+        "Une demie-heure et deux heures et demie."
+      ],
+      "correctIndex": 1,
+      "explanation": "« demi » est invariable devant le nom (« une demi-heure ») et s’accorde en genre seulement (jamais au pluriel) après le nom (« deux heures et demie »)."
+    },
+    {
+      "question": "Dans « Les deux équipes se sont ...... au stade Léopold Sédar Senghor », quelle forme est correcte ?",
+      "options": [
+        "succédées",
+        "succédés",
+        "succédé",
+        "succédée"
+      ],
+      "correctIndex": 2,
+      "explanation": "On succède « à » quelqu’un : le verbe « se succéder » n’a pas de COD, donc son participe passé reste toujours invariable (« se sont succédé »)."
     }
   ],
   "fiche_memo": [
-    "Auxiliaire être : accord systématique du participe passé avec le sujet.",
-    "Auxiliaire avoir : accord du participe passé uniquement si le COD est placé avant.",
-    "Verbes pronominaux : analyser si le pronom réfléchi est COD ou COI.",
-    "Participe suivi d'un infinitif : accord si le COD fait l'action de l'infinitif.",
-    "Demi et nu : invariables et avec trait d'union placés avant le nom.",
-    "Tout adverbe : variable par euphonie devant un adjectif féminin commençant par une consonne.",
-    "Relecture de dictée : procéder en 4 passes méthodiques (sujets, participes, groupes nominaux, homophones)."
+    "Sujet-verbe : toujours poser « Qui est-ce qui ? » ; se méfier des sujets inversés et des pronoms écrans (« les », « leur »).",
+    "Avec le pronom relatif « qui », le verbe s’accorde en personne et en nombre avec l’antécédent (« C’est moi qui ai... »).",
+    "Participe passé avec « être » : accord avec le sujet. Avec « avoir » : accord uniquement avec le COD placé AVANT le verbe (invariable avec « en »).",
+    "Participe passé + infinitif : accord si le COD fait l’action de l’infinitif ; invariable s’il la subit. « Fait » + infinitif = toujours invariable.",
+    "Verbes pronominaux : accord avec le sujet pour les essentiellement pronominaux et sens passif ; règle du COD placé avant pour les occasionnels (se parler, se sourire, se succéder, se plaire = invariables).",
+    "Homophones clés : quant à (= en ce qui concerne) / quand (= lorsque) ; quoique (= bien que) / quoi que (= quelle que soit la chose que) ; plutôt (= préférence) / plus tôt (= temps).",
+    "Adjectifs de couleur : invariables s’ils viennent d’un nom (marron, orange, noisette) ou s’ils sont composés (bleu marine, vert foncé).",
+    "« Demi » est invariable devant un nom (« une demi-heure ») et s’accorde en genre après le nom (« une heure et demie »)."
   ],
   "lexique": [
     {
-      "terme": "Accord",
-      "definition": "Modification de la forme d'un mot en genre, en nombre ou en personne pour manifester un lien grammatical avec un autre mot."
+      "terme": "Sujet inversé",
+      "definition": "Sujet grammatical placé après le verbe, mais qui commande néanmoins l’accord du verbe."
     },
     {
-      "terme": "COD (Complément d'Objet Direct)",
-      "definition": "Mot ou groupe de mots relié au verbe sans précaution de préposition, qui subit l'action."
+      "terme": "Pronom écran",
+      "definition": "Pronom complément (« les », « leur », « nous ») intercalé entre le sujet et le verbe, qui ne doit pas perturber l’accord."
     },
     {
-      "terme": "Antéposé",
-      "definition": "Qualifie un élément (comme un pronom ou un groupe nominal) placé avant le verbe ou le nom."
+      "terme": "Nom collectif",
+      "definition": "Nom au singulier désignant un ensemble d’êtres ou d’objets (une foule, la plupart, un groupe)."
+    },
+    {
+      "terme": "Participe passé",
+      "definition": "Forme verbale utilisée dans les temps composés, la voix passive ou comme adjectif, soumise à des règles d’accord précises."
+    },
+    {
+      "terme": "Verbe essentiellement pronominal",
+      "definition": "Verbe qui n’existe qu’à la forme pronominale (s’enfuir, se souvenir, s’évader) et dont le participe passé s’accorde avec le sujet."
+    },
+    {
+      "terme": "Verbe occasionnellement pronominal",
+      "definition": "Verbe pouvant s’employer avec ou sans « se » (se laver, s’écrire), dont le participe passé suit la règle du COD placé avant."
+    },
+    {
+      "terme": "Homophones grammaticaux",
+      "definition": "Mots qui se prononcent de façon identique mais diffèrent par leur nature grammaticale et leur orthographe (a/à, ses/ces, quand/quant)."
     },
     {
       "terme": "Euphonie",
-      "definition": "Recherche d'une sonorité agréable ou facilité de prononciation modifiant parfois l'orthographe d'un mot."
+      "definition": "Recherche d’une prononciation harmonieuse, expliquant par exemple l’accord de l’adverbe « tout » devant un adjectif féminin commençant par une consonne."
     },
     {
-      "terme": "Homophone",
-      "definition": "Mot qui se prononce de la même manière qu'un autre mais dont l'orthographe et le sens diffèrent."
+      "terme": "Adjectif de couleur composé",
+      "definition": "Adjectif de couleur formé de deux mots (bleu ciel, vert olive), toujours invariable en genre et en nombre."
     },
     {
-      "terme": "Verbe pronominal",
-      "definition": "Verbe conjugué avec un pronom réfléchi de la même personne que le sujet."
+      "terme": "Relecture ciblée",
+      "definition": "Technique de vérification de la dictée en plusieurs passes distinctes (sens, groupes nominaux, verbes/participes, homophones)."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Participe passé",
+      "front": "Quelle est la règle du participe passé suivi d’un infinitif (avec « avoir ») ?",
+      "back": "On vérifie si le COD placé avant fait l’action de l’infinitif (accord) ou la subit (invariable). Exception absolue : « fait » + infinitif reste toujours invariable."
+    },
+    {
+      "tag": "Pronominaux",
+      "front": "Pourquoi écrit-on « Elles se sont lavées » mais « Elles se sont lavé les mains » ?",
+      "back": "Dans le 1er cas, « se » est COD avant le verbe (accord). Dans le 2e cas, le COD « les mains » est placé après le verbe et « se » est COI (invariable)."
+    },
+    {
+      "tag": "Homophones",
+      "front": "Comment distinguer « quoique » (en un mot) et « quoi que » (en deux mots) ?",
+      "back": "« Quoique » = « bien que » (concession : « Quoiqu’il pleuve »). « Quoi que » = « quelle que soit la chose que » (« Quoi que tu choisisses »)."
+    },
+    {
+      "tag": "Homophones",
+      "front": "Comment distinguer « quelque(s) » et « quel(le)(s) que » ?",
+      "back": "« Quel(le)(s) que » en deux mots se place toujours devant le verbe « être » au subjonctif (« Quelles que soient tes notes »). « Quelque » devant un adjectif + que est adverbe invariable (« Quelque grandes que soient... »)."
+    },
+    {
+      "tag": "Couleurs",
+      "front": "Quand un adjectif de couleur reste-t-il invariable ?",
+      "back": "1. Lorsqu’il vient d’un nom (marron, orange, citron, noisette — sauf rose, mauve, pourpre, écarlate, fauve). 2. Lorsqu’il est composé de deux mots (bleu nuit, vert pomme)."
+    },
+    {
+      "tag": "Piège sujet-verbe",
+      "front": "Comment accorde-t-on le verbe dans « C’est nous qui (finir) le projet » ?",
+      "back": "Le sujet est le pronom relatif « qui », qui reprend la personne et le nombre de son antécédent « nous » : « C’est nous qui finissons le projet »."
     }
   ],
   "metadata_future": {
     "wolof_pret": false
-  },
-  "partie": "Partie 1 : Étude de la langue",
-  "resume_court": "Chapitre complet consacré aux difficultés majeures de l'orthographe et des accords en classe de troisième en vue du BFEM, incluant les pièges du participe passé, des adjectifs spécifiques et une méthode rigoureuse de relecture de dictée."
+  }
 }

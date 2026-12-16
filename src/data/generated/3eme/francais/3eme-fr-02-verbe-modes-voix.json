@@ -1,265 +1,448 @@
 {
   "id": "3eme-fr-02-verbe-modes-voix",
   "niveau": "3eme",
-  "serie": "Tronc commun (BFEM)",
+  "serie": "Collège — BFEM",
   "matiere": "francais",
   "numero_chapitre": 2,
   "titre_chapitre": "Le verbe : modes, temps et voix",
   "duree_heures": 4.5,
+  "partie": "Partie 1 : Étude de la langue",
+  "resume_court": "Maîtriser le système verbal du français au BFEM : valeurs des modes personnels et impersonnels, emplois des temps du récit et du discours, transformations entre voix active, passive et pronominale, et concordance des temps.",
   "objectifs_pedagogiques": [
-    "Maîtriser toutes les valeurs des temps et modes au programme du BFEM.",
-    "Réussir les transformations actif ↔ passif à tous les temps et identifier les valeurs des verbes pronominaux.",
-    "Appliquer rigoureusement les règles de concordance des temps dans l'hypothèse."
+    "Identifier les valeurs des modes personnels (indicatif, subjonctif, conditionnel, impératif) et impersonnels (infinitif, participe, gérondif).",
+    "Expliquer avec précision les valeurs des temps de l’indicatif (présent, imparfait, passé simple, passé composé, plus-que-parfait, futur) dans un texte.",
+    "Transformer correctement une phrase de la voix active à la voix passive (et inversement) en respectant le temps et les accords.",
+    "Distinguer les quatre valeurs des verbes à la voix pronominale (réfléchie, réciproque, passive, essentiellement pronominale).",
+    "Appliquer la concordance des temps dans la phrase complexe, le système hypothétique et le discours indirect."
   ],
   "prerequis": [
-    "Reconnaissance des groupes de verbes et des radicaux.",
-    "Identification des temps simples et composés de l'indicatif.",
-    "Notions de sujet, d'objet direct et d'objet indirect."
+    "Connaître les trois groupes de verbes et les terminaisons des temps simples et composés.",
+    "Savoir distinguer un sujet, un complément d’objet direct (COD) et un complément d’objet indirect (COI).",
+    "Reconnaître la différence entre phrase simple et phrase complexe."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Dans la phrase « L’eau bout à 100 degrés Celsius », quelle est la valeur du présent de l’indicatif ?",
+      "options": [
+        "Présent de narration",
+        "Présent de vérité générale",
+        "Présent d’énonciation immédiate",
+        "Présent de futur proche"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le fait énoncé est vrai en tout temps et en tout lieu : il s’agit d’un présent de vérité générale."
+    },
+    {
+      "question": "Quelle est la transformation correcte à la voix passive de : « Les élèves préparaient le spectacle de fin d’année » ?",
+      "options": [
+        "Le spectacle de fin d’année est préparé par les élèves.",
+        "Le spectacle de fin d’année était préparé par les élèves.",
+        "Le spectacle de fin d’année fut préparé par les élèves.",
+        "Le spectacle de fin d’année a été préparé par les élèves."
+      ],
+      "correctIndex": 1,
+      "explanation": "À la voix active, « préparaient » est à l’imparfait : à la voix passive, l’auxiliaire « être » doit impérativement être conjugué au même temps, soit l’imparfait (« était préparé »)."
+    },
+    {
+      "question": "Dans « Le griot déclara qu’il raconterait l’histoire de Soundiata », quel temps remplace le futur simple lors du passage au discours indirect au passé ?",
+      "options": [
+        "L’imparfait de l’indicatif",
+        "Le conditionnel présent (futur dans le passé)",
+        "Le subjonctif présent",
+        "Le passé simple"
+      ],
+      "correctIndex": 1,
+      "explanation": "Lorsque le verbe introducteur est au passé (« déclara »), le futur simple du discours direct (« raconterai ») devient un conditionnel présent à valeur de futur dans le passé (« raconterait »)."
+    }
   ],
   "sections": [
     {
-      "titre": "1. Valeurs des modes et des temps",
+      "titre": "1. Les modes personnels et impersonnels : attitudes du locuteur",
       "explication_complete": [
-        "Le mode exprime l'attitude du locuteur face à l'énoncé qu'il produit. On distingue les modes personnels, qui varient selon les personnes grammaticales, et les modes impersonnels. Au BFEM, la maîtrise des valeurs modales et temporelles est indispensable pour analyser le discours littéraire ou argumentatif.",
-        "L'indicatif est le mode du réel, de l'énonciation objective et de la certitude. Le présent de l'indicatif possède plusieurs valeurs stylistiques notables : le présent d'actualité (qui coïncide avec le moment où l'on parle), le présent d'énonciation ou de narration (qui rend un récit du passé plus vivant) et le présent de vérité générale (utilisé dans les proverbes et les maximes). Le passé simple, quant à lui, est le temps du récit de premier plan dans le texte littéraire, marquant des actions soudaines et achevées.",
-        "Le subjonctif est le mode de l'incertitude, du souhait, de l'ordre ou de l'obligation. Il s'emploie principalement dans les propositions subordonnées complétives après des verbes exprimant la volonté, le doute ou le sentiment. Le conditionnel exprime le potentiel, l'irréel ou l'atténuation. Quant à l'impératif, il sert à formuler un ordre, un conseil ou une interdiction à un temps direct sans mentionner le pronom sujet."
+        "Le mode verbal traduit la manière dont celui qui parle ou qui écrit envisage l’action exprimée par le verbe : comme un fait certain, un souhait, une hypothèse ou un ordre. On classe les modes du français en deux grandes familles : les modes personnels, qui se conjuguent selon les personnes grammaticales (indicatif, subjonctif, conditionnel, impératif), et les modes impersonnels, qui ne varient pas en personne (infinitif, participe, gérondif).",
+        "L’indicatif est le mode du réel, de la certitude et de la chronologie précise : il permet de situer les faits dans le passé, le présent ou l’avenir. Le subjonctif est le mode de la subjectivité, du souhait, du doute, de l’obligation ou du sentiment ; on le rencontre surtout dans les propositions subordonnées introduites par « que » (« Il faut que vous révisiez »), mais aussi en proposition indépendante pour exprimer un souhait ou un ordre à la 3ème personne (« Que la paix règne ! »).",
+        "Le conditionnel exprime un fait soumis à une condition (« Si j’avais le temps, je visiterais le parc du Djoudj »), un souhait poli ou une atténuation (« Je voudrais un renseignement »), une information non confirmée par un journaliste (« Le navire aurait quitté le port ») ou encore le futur dans le passé dans un récit. L’impératif, qui n’existe qu’à trois personnes (2e du singulier, 1re et 2e du pluriel) sans pronom sujet exprimé, sert à formuler un ordre, un conseil, une prière ou une interdiction (« Relis ta dictée avant de rendre la copie ! »).",
+        "Les modes impersonnels jouent un rôle syntaxique précieux. L’infinitif est la forme nominale du verbe : il peut être sujet (« Lire enrichit l’esprit »), COD ou complément circonstanciel, et sert à exprimer un ordre général dans une consigne ou une recette. Le participe (présent ou passé) fonctionne comme un adjectif ou permet de former les temps composés. Quant au gérondif (« en » + participe présent, ex. : « en marchant »), il exprime la simultanéité, la manière, le moyen ou la condition, et son sujet implicite doit toujours être le même que celui du verbe principal."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "Les modes personnels et leurs fonctions",
-          "contenu": "L'indicatif exprime le fait réel. Le subjonctif exprime l'éventualité ou le souhait. Le conditionnel exprime l'incertitude liée à une condition. L'impératif formule l'injonction."
+          "titre": "Les 4 modes personnels et les 3 modes impersonnels",
+          "contenu": "Modes personnels (varient en personne) : Indicatif (réel), Subjonctif (doute, souhait, volonté), Conditionnel (hypothèse, politesse, futur dans le passé), Impératif (ordre, conseil). Modes impersonnels (invariables en personne) : Infinitif, Participe (présent et passé), Gérondif (en + participe présent)."
         },
+        {
+          "type": "ATTENTION",
+          "titre": "L’orthographe de l’impératif présent des verbes en -er",
+          "contenu": "À la 2ème personne du singulier de l’impératif présent, les verbes du 1er groupe (et « aller ») ne prennent PAS de « -s » final : « Chante ! », « Parle ! », « Va ! ». Exception : on remet le « -s » devant les pronoms « en » et « y » pour la liaison sonore (« Parles-en ! », « Vas-y ! »)."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "2. Les valeurs des temps de l’indicatif dans le récit et le discours",
+      "explication_complete": [
+        "Au BFEM, les questions de Texte Suivi de Questions demandent très souvent de justifier l’emploi d’un temps verbal dans un extrait littéraire. Il ne suffit donc pas de savoir conjuguer : il faut nommer la valeur précise du temps en contexte. Le présent de l’indicatif possède cinq valeurs majeures : le présent d’énonciation (l’action a lieu au moment où l’on parle : « J’écris ma rédaction »), le présent de vérité générale (proverbes, lois scientifiques : « La nuit porte conseil »), le présent d’habitude (« Chaque matin, Awa prend le bus pour le collège »), le présent de narration (inséré dans un récit au passé pour rendre une scène soudaine plus vive) et le présent à valeur de futur proche ou de passé récent (« J’arrive dans cinq minutes »).",
+        "Dans un récit au passé, le couple imparfait / passé simple structure toute la narration. L’imparfait est le temps de l’arrière-plan : il exprime une action qui dure ou qui est inachevée (imparfait de durée), une action qui se répète (imparfait d’habitude : « Tous les dimanches, nous allions à la plage de Ngor »), ou encore le cadre d’une scène (imparfait de description : « Le vent soufflait doucement sur les filaos »). Le passé simple est le temps du premier plan : il relate des actions soudaines, brèves, uniques et totalement achevées qui font progresser l’histoire (« Soudain, un éclair déchira le ciel et l’orage éclata »).",
+        "Dans le discours oral, les lettres ou les récits ancrés dans le présent, c’est le passé composé qui exprime l’action passée achevée ayant un lien avec le présent du locuteur (« J’ai terminé mes exercices, je peux maintenant me reposer »). Le plus-que-parfait et le passé antérieur expriment l’antériorité par rapport à un autre temps du passé : le plus-que-parfait marque une action achevée avant un imparfait ou un passé simple (« Quand Moussa arriva, son ami était déjà parti ») ; le passé antérieur s’emploie surtout dans une subordonnée de temps après « dès que », « aussitôt que » ou « quand » devant un passé simple (« Dès qu’il eut fini, il remit sa feuille »).",
+        "Enfin, le futur simple situe un fait dans l’avenir, mais il peut aussi prendre une valeur d’ordre atténué (« Vous relirez ce chapitre pour demain ») ou de promesse. Le futur antérieur, quant à lui, exprime une action future qui sera achevée avant une autre action future (« Quand tu auras fini ton devoir, nous corrigerons ensemble ») ou parfois une supposition portant sur le passé (« Il aura oublié son cahier à la maison »)."
+      ],
+      "encadres": [
         {
           "type": "METHODE",
-          "titre": "Identifier la valeur d'un temps dans un texte",
-          "contenu": "1. Repérer le verbe et son mode. 2. Analyser le contexte phrastique et textuel (présence d'indicateurs temporels, nature du texte argumentatif ou narratif). 3. Conclure sur la nuance de sens apportée par le temps (ex: habitude, vérité générale, action brève)."
+          "titre": "Comment justifier la valeur d’un temps au BFEM",
+          "contenu": "1. Identifier exactement le temps et le mode du verbe (ex. : imparfait de l’indicatif). 2. Observer le contexte : s’agit-il d’une description, d’une habitude, d’une action soudaine ou d’une loi générale ? 3. Formuler une réponse complète : « Le verbe X est à l’imparfait à valeur de description : il peint le décor dans lequel va se dérouler l’action. »"
         },
         {
           "type": "EXEMPLE_RESOLU",
-          "titre": "Analyse d'un présent de vérité générale",
-          "contenu": "Phrase : \"Qui terre a, guerre a.\"\nAnalyse : Le verbe a est au présent de l'indicatif. Sa valeur est celle de la vérité générale (proverbe sénégalais illustrant la constance d'une réalité sociale)."
+          "titre": "Opposition imparfait / passé simple dans un récit",
+          "contenu": "Phrase : « Les marchandes du marché Sandaga installaient tranquillement leurs tissus colorés quand une averse tropicale s’abattit sur le quartier. » « installaient » = imparfait de durée/arrière-plan (action en cours, cadre). « s’abattit » = passé simple de premier plan (événement soudain qui interrompt le cadre et fait avancer le récit)."
         }
       ],
-      "formules": [
-        "Indicatif = Réel / Certitude",
-        "Subjonctif = Volonté / Doute / Souhait",
-        "Conditionnel = Hypothèse / Atténuation",
-        "Impératif = Injonction"
-      ]
+      "formules": []
     },
     {
-      "titre": "2. Voix active, voix passive et voix pronominale",
+      "titre": "3. Les voix du verbe : voix active, voix passive et voix pronominale",
       "explication_complete": [
-        "La voix d'un verbe indique le rôle du sujet par rapport à l'action. À la voix active, le sujet fait l'action exprimée par le verbe. À la voix passive, le sujet subit l'action accomplie par un agent (introduit le plus souvent par la préposition 'par' ou 'de'). Seuls les verbes transitifs directs peuvent se mettre à la voix passive.",
-        "Pour transformer une phrase active en phrase passive, on procède à des modifications structurelles précises : le complément d'objet direct (COD) de la phrase active devient le sujet de la phrase passive ; le sujet de la phrase active devient le complément d'agent ; le verbe est conjugué à l'aide de l'auxiliaire 'être' au même temps que le verbe actif, suivi du participe passé du verbe principal qui s'accorde en genre et en nombre avec le nouveau sujet.",
-        "La voix pronominale se caractérise par la présence d'un pronom réfléchi de la même personne que le sujet. Les verbes pronominaux peuvent être réfléchis (le sujet fait l'action sur lui-même), réciproques (plusieurs sujets agissent les uns sur les autres) ou de sens passif / essentiellement pronominaux (le verbe n'existe qu'à cette forme, comme s'envoler ou se souvenir)."
+        "La voix indique le rôle joué par le sujet grammatical par rapport à l’action exprimée par le verbe. À la voix active, le sujet fait l’action : « Le jury récompense la meilleure élève. » À la voix passive, le sujet subit l’action : « La meilleure élève est récompensée par le jury. » Seuls les verbes transitifs directs (ceux qui admettent un COD) peuvent se mettre à la voix passive. Le verbe « avoir », bien que transitif direct, ne se met jamais à la voix passive.",
+        "La transformation de la voix active à la voix passive suit une mécanique stricte : le COD de la phrase active devient le sujet de la phrase passive ; le sujet de la phrase active devient le complément d’agent, introduit par la préposition « par » (ou « de » avec certains verbes de sentiment ou de description comme aimer, entourer, accompagner) ; le verbe se conjugue avec l’auxiliaire « être » au même temps que le verbe actif, suivi du participe passé qui s’accorde en genre et en nombre avec le nouveau sujet. Lorsque le sujet actif est le pronom indéfini « on », le complément d’agent disparaît généralement au passif (« On a construit un nouveau lycée à Thiès » devient « Un nouveau lycée a été construit à Thiès »).",
+        "La voix pronominale concerne les verbes conjugués avec un pronom personnel réfléchi de la même personne que le sujet (me, te, se, nous, vous). Il existe quatre valeurs de verbes pronominaux à savoir distinguer en 3ème : le pronominal réfléchi (le sujet fait l’action sur lui-même : « Aïssatou se coiffe »), le pronominal réciproque (plusieurs sujets font l’action l’un sur l’autre : « Les deux camarades se saluent »), le pronominal à sens passif (le sujet subit l’action, équivalent d’un passif : « Ce livre se lit facilement » = est lu facilement) et le verbe essentiellement pronominal (qui n’existe qu’à la forme pronominale ou change complètement de sens sans « se », comme s’évader, s’évanouir, se souvenir, s’emparer).",
+        "Sur le plan stylistique, le choix de la voix n’est jamais anodin. La voix passive permet de mettre en valeur la personne ou l’objet qui subit l’action, ou encore de taire volontairement l’auteur de l’action lorsque celui-ci est inconnu ou secondaire (très fréquent dans les articles de presse et les règlements). Maîtriser les trois voix évite aussi l’erreur très fréquente qui consiste à confondre un passé composé actif avec « être » (« Elle est partie ») et un présent passif (« Elle est félicitée »)."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "La transformation passive",
-          "contenu": "Sujet actif + Verbe actif + COD ---> Sujet passif + Être (temps du verbe actif) + Participe passé accordé + par + Complément d'agent."
+          "titre": "Correspondance des temps entre voix active et voix passive",
+          "contenu": "Présent actif (« lit ») → Présent passif (« est lu »). Imparfait (« lisait ») → Imparfait passif (« était lu »). Passé simple (« lut ») → Passé simple passif (« fut lu »). Passé composé (« a lu ») → Passé composé passif (« a été lu »). Futur simple (« lira ») → Futur passif (« sera lu »)."
         },
         {
           "type": "ATTENTION",
-          "titre": "Impossibilité de la mise au passif",
-          "contenu": "Les verbes intransitifs (ex: aller, venir, dormir) et les verbes transitifs indirects (ex: obéir à, penser à) ne peuvent pas se mettre à la voix passive car ils n'ont pas de complément d'objet direct."
-        },
-        {
-          "type": "EXEMPLE_RESOLU",
-          "titre": "Transformation d'une phrase active au passé composé",
-          "contenu": "Phrase active : \"Les élèves ont récité un poème.\"\nPhrase passive : \"Un poème a été récité par les élèves.\""
+          "titre": "Ne pas confondre passé composé avec « être » et présent passif",
+          "contenu": "« Le train est arrivé » est à la voix ACTIVE (passé composé du verbe intransitif « arriver » : le train fait l’action). « Le train est conduit par un mécanicien » est à la voix PASSIVE (présent passif du verbe transitif « conduire » : le train subit l’action)."
         }
       ],
-      "formules": [
-        "Voix active : Sujet + Verbe + COD",
-        "Voix passive : Sujet + Être (conjugué) + Participe Passé (+ accord) + par + Agent"
-      ]
+      "formules": []
     },
     {
-      "titre": "3. Concordance des temps dans l'hypothèse",
+      "titre": "4. La concordance des temps dans la phrase complexe et le discours rapporté",
       "explication_complete": [
-        "La concordance des temps règle l'harmonie temporelle entre la proposition subordonnée introduite par la conjonction 'si' et la proposition principale. L'expression de l'hypothèse ou de la condition obéit à des schémas stricts qu'il convient de maîtriser pour l'examen du BFEM.",
-        "Premier cas (le fait est possible ou réalisable) : Si + Présent de l'indicatif ---> Futur simple (ou Présent de l'indicatif ou Impératif). Exemple : « Si tu travailles régulièrement, tu réussiras ton BFEM. »",
-        "Deuxième cas (le fait est irréalisable dans le présent ou relève du potentiel) : Si + Imparfait de l'indicatif ---> Conditionnel présent. Exemple : « Si j'avais assez d'argent, j'achèterais ce livre de grammaire. »",
-        "Troisième cas (le fait relève du regret ou de l'irréel dans le passé) : Si + Plus-que-parfait de l'indicatif ---> Conditionnel passé (première ou deuxième forme). Exemple : « Si Fatou était partie plus tôt, elle aurait attrapé le bus pour Saint-Louis. »"
+        "La concordance des temps désigne l’harmonie obligatoire entre le temps du verbe de la proposition principale et le temps du verbe de la proposition subordonnée, selon que l’action subordonnée est antérieure, simultanée ou postérieure à l’action principale. Cette règle est particulièrement évaluée au BFEM dans deux situations : le passage du discours direct au discours indirect et le système hypothétique introduit par « si ».",
+        "Dans le discours rapporté, tout dépend du temps du verbe introducteur (dire, affirmer, demander, répondre). Si le verbe introducteur est au présent ou au futur (« Le professeur dit que... »), les temps de la subordonnée ne changent pas (seuls les pronoms personnels et certains possessifs s’adaptent). En revanche, si le verbe introducteur est à un temps du passé (« Le professeur a dit que... », « Le professeur déclara que... »), les temps basculent selon une table précise : le présent devient imparfait, le passé composé devient plus-que-parfait, le futur simple devient conditionnel présent (futur dans le passé), le futur antérieur devient conditionnel passé, et l’impératif devient « de + infinitif ».",
+        "Les repères de temps et de lieu se transforment également dans le discours indirect au passé : « aujourd’hui » devient « ce jour-là », « hier » devient « la veille », « demain » devient « le lendemain », « ici » devient « là ». Par exemple, « Demain, j’irai à Rufisque » annoncé par « Il promit » devient : « Il promit que le lendemain il irait à Rufisque. » Oublier cette double adaptation (temps verbaux + indicateurs spatio-temporels) fait perdre des points précieux à l’examen.",
+        "Dans le système hypothétique avec « si », la concordance des temps exprime trois degrés de probabilité : 1) Le réel ou le potentiel (condition réalisable) : « Si » + présent de l’indicatif → présent, futur ou impératif dans la principale (« Si tu travailles, tu réussiras »). 2) L’irréel du présent ou potentiel peu probable : « Si » + imparfait de l’indicatif → conditionnel présent dans la principale (« Si j’avais une pirogue, je traverserais le fleuve »). 3) L’irréel du passé (regret sur un fait qui ne s’est pas produit) : « Si » + plus-que-parfait de l’indicatif → conditionnel passé dans la principale (« Si tu avais écouté mon conseil, tu aurais évité cette erreur »)."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "Les trois règles d'or de l'hypothèse avec SI",
-          "contenu": "1. Si + Présent ---> Futur.\n2. Si + Imparfait ---> Conditionnel Présent.\n3. Si + Plus-que-parfait ---> Conditionnel Passé.\nAttention : on ne met jamais de conditionnel ou de futur après la conjonction 'si'."
+          "titre": "Les trois systèmes hypothétiques avec « si »",
+          "contenu": "1. Réel / Potentiel : Si + Présent → Futur / Présent / Impératif. 2. Irréel du présent : Si + Imparfait → Conditionnel présent. 3. Irréel du passé : Si + Plus-que-parfait → Conditionnel passé. Jamais de futur ni de conditionnel juste après le « si » de condition."
         },
         {
-          "type": "ATTENTION",
-          "titre": "L'interdiction absolue après SI",
-          "contenu": "Il est incorrect d'écrire : *'Si tu aurais su, tu serais venu.'* Il faut impérativement écrire : « Si tu avais su, tu serais venu. »"
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Passer du discours direct au discours indirect au passé",
+          "contenu": "Direct : Le surveillant annonça aux candidats : « Vous avez bien travaillé aujourd’hui et vous recevrez vos résultats demain. » Indirect : Le surveillant annonça aux candidats qu’ils avaient bien travaillé ce jour-là et qu’ils recevraient leurs résultats le lendemain. (Passé composé → plus-que-parfait ; futur simple → conditionnel présent ; aujourd’hui → ce jour-là ; demain → le lendemain)."
         }
       ],
-      "formules": [
-        "Si + Présent ---> Futur simple",
-        "Si + Imparfait ---> Conditionnel présent",
-        "Si + Plus-que-parfait ---> Conditionnel passé"
-      ]
+      "formules": []
     }
   ],
   "exercices": [
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Reconnaissance des valeurs des modes et des temps",
-      "enonce": "Indiquez le mode, le temps et la valeur précise du verbe souligné dans les phrases suivantes :\n1. « Le fleuve Sénégal déborde souvent pendant l'hivernage. »\n2. « Qu'il réussisse son examen est le vœu le plus cher de sa mère. »\n3. « Si nous partions tôt, nous éviterions les embouteillages de la corniche à Dakar. »",
+      "titre": "Identifier les valeurs des temps de l’indicatif",
+      "enonce": "Pour chaque phrase, indiquez le temps du verbe souligné (entre guillemets) et précisez sa valeur exacte en contexte.\n1. La Terre « tourne » autour du Soleil.\n2. Autrefois, les anciens « se réunissaient » chaque soir sous l’arbre à palabres.\n3. Nous marchions depuis une heure quand un cri « retentit » derrière nous.\n4. Je « rentre » tout de suite à la maison.",
       "corrige_etapes": [
-        "1. 'déborde' : Mode indicatif, temps présent. Valeur : présent d'habitude ou de vérité générale.",
-        "2. 'réussisse' : Mode subjonctif, temps présent. Valeur : expression du souhait, complétive sujet.",
-        "3. 'partions' : Mode indicatif, temps imparfait. Valeur : hypothèse irréelle dans le présent."
+        "1. « tourne » : présent de l’indicatif à valeur de vérité générale (loi scientifique permanente).",
+        "2. « se réunissaient » : imparfait de l’indicatif à valeur d’habitude dans le passé (action répétée, renforcée par « chaque soir »).",
+        "3. « retentit » : passé simple de l’indicatif à valeur d’action soudaine de premier plan (événement bref qui interrompt l’action en cours).",
+        "4. « rentre » : présent de l’indicatif à valeur de futur proche (action imminente, marquée par « tout de suite »)."
       ],
       "necessite_schema": false
     },
     {
       "numero": 2,
       "type": "Application",
-      "titre": "Transformations de la voix active à la voix passive",
-      "enonce": "Transformez les phrases suivantes de la voix active à la voix passive en veillant aux accords :\n1. Le gouvernement sénégalais inaugure le nouveau tronçon d'autoroute.\n2. L'artisan a sculpté un magnifique masque en bois.\n3. Les braves sapeurs-pompiers éteindront l'incendie du marché.",
+      "titre": "Transformer de la voix active à la voix passive",
+      "enonce": "Mettez les phrases suivantes à la voix passive en veillant scrupuleusement au temps de l’auxiliaire « être » et à l’accord du participe passé.\n1. Les artisans de Soumbédioune fabriquent des colliers magnifiques.\n2. Le directeur a félicité les lauréates du concours de poésie.\n3. Un vent violent déracina plusieurs arbres sur l’avenue.\n4. On distribuera les sujets d’examen à huit heures précises.",
       "corrige_etapes": [
-        "1. Le nouveau tronçon d'autoroute est inauguré par le gouvernement sénégalais.",
-        "2. Un magnifique masque en bois a été sculpté par l'artisan.",
-        "3. L'incendie du marché sera éteint par les braves sapeurs-pompiers."
+        "1. Présent actif → présent passif : « Des colliers magnifiques sont fabriqués par les artisans de Soumbédioune. »",
+        "2. Passé composé actif → passé composé passif : « Les lauréates du concours de poésie ont été félicitées par le directeur. » (accord féminin pluriel).",
+        "3. Passé simple actif → passé simple passif : « Plusieurs arbres furent déracinés par un vent violent sur l’avenue. »",
+        "4. Futur simple actif avec sujet « on » → futur simple passif sans complément d’agent : « Les sujets d’examen seront distribués à huit heures précises. »"
       ],
       "necessite_schema": false
     },
     {
       "numero": 3,
       "type": "Approfondissement",
-      "titre": "Maniement de la concordance des temps dans l'hypothèse",
-      "enonce": "Mettez le verbe entre parenthèses au temps qui convient :\n1. Si les écoliers (apprendre) leurs leçons chaque soir, ils obtiendraient de meilleures notes.\n2. Si la pluie (tomber) abondamment hier, les récoltes d'arachides auraient été sauvées.\n3. Si tu passes à Thiès, tu (visiter) les célèbres ateliers de tapisserie.",
+      "titre": "Distinguer les quatre valeurs des verbes pronominaux",
+      "enonce": "Classez chaque phrase selon la valeur du verbe pronominal employé : réfléchie, réciproque, passive ou essentiellement pronominale. Justifiez brièvement.\n1. Les mangues de Casamance se vendent très vite sur les marchés de Dakar.\n2. Avant la cérémonie, Samba se regarde dans le miroir.\n3. Les deux capitaines se sont serré la main avant le coup d’envoi.\n4. Les oiseaux se sont envolés dès le premier bruit.",
       "corrige_etapes": [
-        "1. apprenaient (Imparfait de l'indicatif car la principale est au conditionnel présent 'obtiendraient').",
-        "2. était tombée (Plus-que-parfait de l'indicatif car la principale est au conditionnel passé 'auraient été sauvées').",
-        "3. visiteras (Futur simple car la subordonnée est au présent 'passes')."
+        "1. « se vendent » : sens passif (= sont vendues très vite ; les mangues subissent l’action).",
+        "2. « se regarde » : sens réfléchi (Samba fait l’action sur lui-même).",
+        "3. « se sont serré la main » : sens réciproque (chacun serre la main de l’autre).",
+        "4. « se sont envolés » : verbe essentiellement pronominal (« envoler » n’existe pas à la forme non pronominale)."
       ],
       "necessite_schema": false
     },
     {
       "numero": 4,
-      "type": "Sujet_Examen",
-      "titre": "Synthèse grammaticale style BFEM",
-      "enonce": "Lisez l'extrait suivant et répondez aux questions :\n« Si l'Afrique unissait ses forces économiques, elle surmonterait tous ses défis. Les autorités encouragent l'agriculture locale pour que le pays atteigne l'autosuffisance alimentaire. »\n1. Relevez le verbe de la proposition subordonnée conditionnelle et justifiez son temps.\n2. Mettez la phrase « Les autorités encouragent l'agriculture locale » à la voix passive.\n3. Donnez la valeur du présent dans le verbe « encourage ».",
+      "type": "Approfondissement",
+      "titre": "Maîtriser la concordance des temps dans l’hypothèse",
+      "enonce": "Complétez chaque phrase en conjuguant le verbe entre parenthèses au temps et au mode convenables, puis précisez la valeur de l’hypothèse (potentiel, irréel du présent ou irréel du passé).\n1. Si vous révisez régulièrement ce trimestre, vous (obtenir) votre BFEM sans difficulté.\n2. Si nous avions une bibliothèque dans le village, les enfants (lire) davantage.\n3. Si Oumar (partir) dix minutes plus tôt, il n’aurait pas raté le car de Kaolack.\n4. Si tu étais plus attentif en classe, tu (comprendre) immédiatement cette règle.",
       "corrige_etapes": [
-        "1. Verbe 'unissait' : Imparfait de l'indicatif, employé dans une hypothèse exprimant l'irréel dans le présent, en corrélation avec le conditionnel présent 'surmonterait'.",
-        "2. Voix passive : « L'agriculture locale est encouragée par les autorités. »",
-        "3. Valeur du présent dans 'encouragent' : Présent d'actualité ou d'énonciation décrivant une action en train de se dérouler."
+        "1. « obtiendrez » (futur simple) — Potentiel / réel (Si + présent → futur simple).",
+        "2. « liraient » (conditionnel présent) — Irréel du présent (Si + imparfait → conditionnel présent).",
+        "3. « était parti » (plus-que-parfait de l’indicatif) — Irréel du passé (Si + plus-que-parfait → conditionnel passé).",
+        "4. « comprendrais » (conditionnel présent) — Irréel du présent (Si + imparfait → conditionnel présent)."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "Type BFEM (TSQ) : Transposition au discours indirect au passé",
+      "enonce": "Transposez le passage suivant au discours indirect en commençant par « La mère expliqua à sa fille qu’... » et en respectant toutes les modifications de pronoms, de temps verbaux et de repères temporels :\nLa mère dit à sa fille : « Tu as beaucoup progressé cette année. Je suis fière de toi. Demain, ton père t’achètera les livres dont tu as besoin, mais n’oublie jamais de rester humble ! »",
+      "corrige_etapes": [
+        "Étape 1 — Pronoms et déterminants : « Tu / toi » → « elle » ; « Je » → « elle » ; « ton père » → « son père » ; « t’ » → « lui ».",
+        "Étape 2 — Concordance des temps (verbe introducteur « expliqua » au passé) : « as progressé » (passé composé) → « avait progressé » (plus-que-parfait) ; « suis » (présent) → « était » (imparfait) ; « achètera » (futur) → « achèterait » (conditionnel présent) ; « as besoin » (présent) → « avait besoin » (imparfait) ; « n’oublie jamais » (impératif négatif) → « de ne jamais oublier » (infinitif).",
+        "Étape 3 — Repères de temps : « cette année » → « cette année-là » ; « Demain » → « Le lendemain ».",
+        "Phrase finale rédigée : « La mère expliqua à sa fille qu’elle avait beaucoup progressé cette année-là et qu’elle était fière d’elle. Elle ajouta que le lendemain son père lui achèterait les livres dont elle avait besoin, mais lui recommanda de ne jamais oublier de rester humble. »"
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Type BFEM (Dictée-Questions) : Analyse complète de verbes en contexte",
+      "enonce": "Lisez l’extrait suivant : « La pirogue glissait silencieusement sur les eaux calmes du Sine-Saloum. Soudain, un banc de poissons bondit à la surface. Les filets furent aussitôt lancés par les jeunes pêcheurs afin que la prise soit abondante. »\n1. Relevez deux verbes à l’indicatif de temps différents et expliquez l’effet produit par leur opposition.\n2. Identifiez la voix et le temps de « furent lancés », puis réécrivez cette proposition à la voix active.\n3. Indiquez le mode et le temps de « soit » et justifiez son emploi.",
+      "corrige_etapes": [
+        "1. « glissait » (imparfait de l’indicatif : arrière-plan, durée calme) s’oppose à « bondit » (passé simple de l’indicatif : action soudaine de premier plan). Cette opposition crée un effet de surprise et de rupture dynamique dans le récit.",
+        "2. « furent lancés » est au passé simple de la voix passive. À la voix active (en gardant le passé simple) : « Les jeunes pêcheurs lancèrent aussitôt les filets. »",
+        "3. « soit » est au subjonctif présent du verbe « être ». Il est obligatoire parce qu’il se trouve dans une proposition subordonnée circonstancielle de but introduite par la locution conjonctive « afin que »."
       ],
       "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "Quel mode exprime principalement le fait réel ou certain ?",
+      "question": "Lequel de ces modes est un mode impersonnel ?",
       "options": [
         "Le subjonctif",
-        "L'indicatif",
         "Le conditionnel",
-        "L'impératif"
+        "L’impératif",
+        "Le gérondif"
+      ],
+      "correctIndex": 3,
+      "explanation": "Le gérondif (« en » + participe présent) ne se conjugue pas aux personnes grammaticales : c’est un mode impersonnel, comme l’infinitif et le participe."
+    },
+    {
+      "question": "Dans « Il marchait vite quand, tout à coup, il aperçoit son ami et lui crie de s’arrêter », quelle est la valeur de « aperçoit » et « crie » ?",
+      "options": [
+        "Présent de vérité générale",
+        "Présent de narration",
+        "Présent d’habitude",
+        "Présent de futur proche"
       ],
       "correctIndex": 1,
-      "explanation": "L'indicatif est le mode de la certitude et de la réalité."
+      "explanation": "Inséré dans un récit au passé (« marchait »), le présent de narration rend l’action soudaine plus vivante et plus immédiate."
     },
     {
-      "question": "Quelle est la transformation passive correcte de : 'Le vent soulève la poussière' ?",
+      "question": "Quel temps est utilisé pour l’arrière-plan et les descriptions dans un récit au passé ?",
       "options": [
-        "La poussière a été soulevée par le vent.",
-        "La poussière soulève le vent.",
-        "La poussière est soulevée par le vent.",
-        "La poussière sera soulevée par le vent."
+        "Le passé simple",
+        "L’imparfait",
+        "Le futur antérieur",
+        "Le passé antérieur"
+      ],
+      "correctIndex": 1,
+      "explanation": "L’imparfait décrit le décor, les habitudes et les actions en cours en arrière-plan du récit."
+    },
+    {
+      "question": "Quelle phrase NE PEUT PAS être transformée à la voix passive ?",
+      "options": [
+        "Le vent renverse les parasols.",
+        "La bibliothécaire range les romans.",
+        "Les candidats sont arrivés très tôt.",
+        "Le professeur corrige les copies."
       ],
       "correctIndex": 2,
-      "explanation": "Le verbe 'soulève' est au présent, l'auxiliaire être doit donc être au présent ('est') suivi du participe passé accordé ('soulevée')."
+      "explanation": "Le verbe « arriver » est intransitif (il n’a pas de COD) : seuls les verbes transitifs directs (sauf « avoir ») peuvent se mettre à la voix passive."
     },
     {
-      "question": "Quel temps emploie-t-on obligatoirement après la conjonction 'si' pour exprimer une condition irréalisable dans le présent ?",
+      "question": "Quelle est la forme active correspondant à : « Ce pont a été inauguré par le maire » ?",
       "options": [
-        "Le présent de l'indicatif",
-        "L'imparfait de l'indicatif",
+        "Le maire inaugure ce pont.",
+        "Le maire inaugurait ce pont.",
+        "Le maire a inauguré ce pont.",
+        "Le maire inaugura ce pont."
+      ],
+      "correctIndex": 2,
+      "explanation": "« a été inauguré » est au passé composé passif ; le verbe actif doit donc être au passé composé : « Le maire a inauguré ce pont. »"
+    },
+    {
+      "question": "Dans « Cette porte s’ouvre vers l’extérieur », quelle est la valeur du verbe pronominal ?",
+      "options": [
+        "Valeur réfléchie",
+        "Valeur réciproque",
+        "Valeur passive",
+        "Verbe essentiellement pronominal"
+      ],
+      "correctIndex": 2,
+      "explanation": "La porte n’ouvre pas elle-même : elle est ouverte vers l’extérieur. C’est donc un pronominal à sens passif."
+    },
+    {
+      "question": "Quelle est la forme correcte de l’impératif présent à la 2ème personne du singulier ?",
+      "options": [
+        "Écoutes bien la consigne !",
+        "Va-y sans crainte !",
+        "Penses-y sérieusement !",
+        "Parles plus fort !"
+      ],
+      "correctIndex": 2,
+      "explanation": "Les verbes du 1er groupe ne prennent pas de « -s » à l’impératif (« Écoute », « Parle »), sauf devant « y » ou « en » (« Penses-y », « Vas-y »)."
+    },
+    {
+      "question": "Dans « Le ministre aurait annoncé une réforme des transports », quelle est la valeur du conditionnel passé ?",
+      "options": [
+        "Un ordre poli",
+        "Une information incertaine ou non confirmée",
+        "Une habitude passée",
+        "Une vérité scientifique"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le conditionnel journalistique (ici au passé) permet de rapporter une information avec prudence, sans la présenter comme certaine."
+    },
+    {
+      "question": "Dans un système hypothétique exprimant l’irréel du passé, quelle combinaison de temps est correcte ?",
+      "options": [
+        "Si + présent → futur simple",
+        "Si + imparfait → conditionnel présent",
+        "Si + plus-que-parfait → conditionnel passé",
+        "Si + conditionnel passé → plus-que-parfait"
+      ],
+      "correctIndex": 2,
+      "explanation": "L’irréel du passé s’exprime avec « Si + plus-que-parfait de l’indicatif » dans la subordonnée et « conditionnel passé » dans la principale."
+    },
+    {
+      "question": "Au discours indirect introduit par un verbe au passé (« Il a affirmé que... »), que devient le passé composé du discours direct ?",
+      "options": [
+        "L’imparfait",
         "Le plus-que-parfait",
+        "Le passé simple",
         "Le conditionnel présent"
       ],
       "correctIndex": 1,
-      "explanation": "La règle de l'hypothèse exige l'imparfait de l'indicatif après 'si' lorsque la conséquence est au conditionnel présent."
+      "explanation": "Pour marquer l’antériorité dans le passé, le passé composé du discours direct devient un plus-que-parfait au discours indirect."
     },
     {
-      "question": "Parmi ces verbes, lequel peut se mettre à la voix passive ?",
+      "question": "Quel temps exprime une action future qui sera accomplie avant une autre action future ?",
       "options": [
-        "Aller",
-        "Venir",
-        "Manger (une mangue)",
-        "Dormir"
+        "Le futur simple",
+        "Le futur antérieur",
+        "Le conditionnel présent",
+        "Le passé antérieur"
       ],
-      "correctIndex": 2,
-      "explanation": "Seuls les verbes transitifs directs possédant un COD (manger une mangue) peuvent se mettre à la voix passive."
+      "correctIndex": 1,
+      "explanation": "Le futur antérieur marque l’antériorité dans le futur (ex. : « Dès que tu auras fini, tu sortiras »)."
     },
     {
-      "question": "Quelle est la valeur du présent dans le proverbe : 'L'union fait la force' ?",
+      "question": "Quelle phrase emploie correctement le gérondif ?",
       "options": [
-        "Présent d'actualité",
-        "Présent de narration",
-        "Présent de vérité générale",
-        "Présent d'habitude"
+        "En traversant la rue, une voiture a failli me renverser.",
+        "En travaillant avec méthode, Fatou a progressé rapidement.",
+        "En ayant fini tôt, la cloche a sonné.",
+        "En marchant vite, le cahier est tombé."
       ],
-      "correctIndex": 2,
-      "explanation": "Les proverbes et maximes expriment des vérités permanentes, d'où le présent de vérité générale."
-    },
-    {
-      "question": "Quel est l'intrus dans la conjugaison d'une hypothèse valide ?",
-      "options": [
-        "Si + présent ---> futur",
-        "Si + imparfait ---> conditionnel présent",
-        "Si + conditionnel ---> futur",
-        "Si + plus-que-parfait ---> conditionnel passé"
-      ],
-      "correctIndex": 2,
-      "explanation": "Il est strictement interdit d'employer le conditionnel directement après la conjonction 'si'."
+      "correctIndex": 1,
+      "explanation": "Le sujet implicite du gérondif doit être identique au sujet du verbe principal : ici, c’est bien Fatou qui travaille et qui progresse."
     }
   ],
   "fiche_memo": [
-    "L'indicatif exprime la réalité, le subjonctif le souhait ou le doute, le conditionnel l'hypothèse, l'impératif l'ordre.",
-    "Voix active : le sujet fait l'action. Voix passive : le sujet subit l'action de l'agent.",
-    "La transformation passive nécessite un COD actif qui devient sujet passif, et l'auxiliaire être au même temps.",
-    "Les verbes intransitifs et transitifs indirects n'ont pas de voix passive.",
-    "Règle de l'hypothèse 1 : Si + Présent ---> Futur simple.",
-    "Règle de l'hypothèse 2 : Si + Imparfait ---> Conditionnel présent.",
-    "Règle de l'hypothèse 3 : Si + Plus-que-parfait ---> Conditionnel passé."
+    "Modes personnels : indicatif (réel), subjonctif (souhait, doute, volonté), conditionnel (hypothèse, politesse, futur dans le passé), impératif (ordre).",
+    "Modes impersonnels : infinitif, participe (présent/passé), gérondif (en + participe présent, même sujet que le verbe principal).",
+    "Récit au passé : imparfait = arrière-plan (description, durée, habitude) ; passé simple = premier plan (actions soudaines et achevées).",
+    "Voix passive = auxiliaire « être » conjugué AU MÊME TEMPS que le verbe actif + participe passé accordé avec le sujet.",
+    "Ne jamais confondre un passé composé actif avec « être » (« il est parti ») et un présent passif (« il est appelé »).",
+    "4 valeurs pronominales : réfléchie (sur soi), réciproque (l’un l’autre), passive (subit l’action), essentiellement pronominale (s’enfuir, se souvenir).",
+    "Discours indirect au passé : présent → imparfait ; passé composé → plus-que-parfait ; futur simple → conditionnel présent ; impératif → de + infinitif.",
+    "Hypothèse avec « si » : Si + présent → futur ; Si + imparfait → conditionnel présent ; Si + plus-que-parfait → conditionnel passé."
   ],
   "lexique": [
     {
-      "terme": "Mode",
-      "definition": "Catégorie grammaticale du verbe qui exprime l'attitude du locuteur par rapport à la réalité de l'action."
+      "terme": "Mode verbal",
+      "definition": "Catégorie grammaticale qui exprime l’attitude du locuteur envers le fait énoncé (certitude, doute, souhait, ordre)."
+    },
+    {
+      "terme": "Présent de narration",
+      "definition": "Emploi du présent de l’indicatif dans un récit au passé pour rendre une action plus vive et immédiate."
+    },
+    {
+      "terme": "Présent de vérité générale",
+      "definition": "Emploi du présent pour énoncer un fait toujours vrai (proverbe, maxime, loi scientifique)."
+    },
+    {
+      "terme": "Voix active",
+      "definition": "Forme du verbe dans laquelle le sujet grammatical accomplit l’action."
     },
     {
       "terme": "Voix passive",
-      "definition": "Forme verbale où le sujet grammatical subit l'action accomplie par un complément d'agent."
+      "definition": "Forme du verbe (être + participe passé) dans laquelle le sujet grammatical subit l’action."
     },
     {
-      "terme": "Complément d'agent",
-      "definition": "Nom ou groupe nominal qui, dans une phrase passive, désigne celui qui fait l'action."
-    },
-    {
-      "terme": "Concordance des temps",
-      "definition": "Règle syntaxique qui assure l'harmonie des temps verbaux entre la proposition principale et la subordonnée."
-    },
-    {
-      "terme": "Hypothèse",
-      "definition": "Supposition ou condition posée pour envisager un fait dont la réalisation est incertaine."
+      "terme": "Complément d’agent",
+      "definition": "Complément du verbe à la voix passive (introduit par « par » ou « de ») qui désigne l’auteur réel de l’action."
     },
     {
       "terme": "Verbe pronominal",
-      "definition": "Verbe conjugué avec un pronom réfléchi de la même personne que le sujet."
+      "definition": "Verbe conjugué avec un pronom réfléchi (me, te, se, nous, vous) représentant la même personne que le sujet."
+    },
+    {
+      "terme": "Concordance des temps",
+      "definition": "Ensemble des règles qui ajustent le temps d’une subordonnée par rapport au temps du verbe principal."
+    },
+    {
+      "terme": "Futur dans le passé",
+      "definition": "Emploi du conditionnel présent pour exprimer un événement postérieur à un moment du passé."
+    },
+    {
+      "terme": "Gérondif",
+      "definition": "Mode impersonnel formé de « en » + participe présent, exprimant la simultanéité, la manière ou le moyen."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Voix passive",
+      "front": "Quelle est la règle absolue pour réussir une transformation actif → passif ?",
+      "back": "Conjuguer l’auxiliaire « être » exactement au même temps que le verbe actif, accorder le participe passé avec le nouveau sujet et ne mettre au passif que des verbes transitifs directs."
+    },
+    {
+      "tag": "Valeurs des temps",
+      "front": "Comment s’opposent l’imparfait et le passé simple dans un récit littéraire ?",
+      "back": "L’imparfait pose l’arrière-plan (description, durée, habitude), tandis que le passé simple marque les actions soudaines, brèves et achevées du premier plan."
+    },
+    {
+      "tag": "Discours indirect",
+      "front": "Comment changent le présent, le passé composé et le futur au discours indirect au passé ?",
+      "back": "Présent → Imparfait ; Passé composé → Plus-que-parfait ; Futur simple → Conditionnel présent (et hier → la veille, demain → le lendemain)."
+    },
+    {
+      "tag": "Hypothèse",
+      "front": "Comment conjugue-t-on une phrase exprimant l’irréel du passé avec « si » ?",
+      "back": "Si + plus-que-parfait de l’indicatif dans la subordonnée, et conditionnel passé dans la principale (ex. : « Si j’avais révisé, j’aurais réussi »)."
+    },
+    {
+      "tag": "Voix pronominale",
+      "front": "Comment reconnaître un verbe pronominal à sens passif ?",
+      "back": "On peut le remplacer par « être + participe passé » : « Le riz se cultive en Casamance » = « Le riz est cultivé en Casamance »."
+    },
+    {
+      "tag": "Orthographe impératif",
+      "front": "Quand un verbe du 1er groupe prend-il un « -s » à la 2e personne du singulier de l’impératif ?",
+      "back": "Uniquement lorsqu’il est suivi directement des pronoms « en » ou « y » pour permettre la liaison : « Manges-en ! », « Penses-y ! » (mais « Mange ! », « Pense ! »)."
     }
   ],
   "metadata_future": {
     "wolof_pret": false
-  },
-  "partie": "Partie 1 : Étude de la langue",
-  "resume_court": "Étude approfondie des modes, temps et valeurs verbales, des voix active, passive et pronominale, ainsi que de la concordance des temps dans l'hypothèse, conformément au programme du BFEM."
+  }
 }

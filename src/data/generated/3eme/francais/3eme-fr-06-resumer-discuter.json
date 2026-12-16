@@ -1,248 +1,445 @@
 {
   "id": "3eme-fr-06-resumer-discuter",
   "niveau": "3eme",
-  "serie": "Tronc commun (BFEM)",
+  "serie": "Collège — BFEM",
   "matiere": "francais",
   "numero_chapitre": 6,
   "titre_chapitre": "Résumer et discuter un texte argumentatif",
   "duree_heures": 4,
+  "partie": "Partie 3 : Expression écrite",
+  "resume_court": "Maîtriser la méthode du résumé de texte argumentatif (compréhension, reformulation fidèle, respect du nombre de mots) et apprendre à discuter une thèse avec nuance et rigueur pour l'épreuve de français du BFEM.",
   "objectifs_pedagogiques": [
-    "Repérer la thèse et les étapes logiques d’un texte argumentatif.",
-    "Résumer fidèlement sans recopier ni commenter, en respectant la limite de mots.",
-    "Discuter la thèse de l’auteur de façon nuancée à l'aide d'arguments et d'exemples."
+    "Repérer rapidement le thème, la thèse, les arguments majeurs et les connecteurs logiques d'un texte argumentatif.",
+    "Résumer un texte au quart ou au tiers de sa longueur avec fidélité, neutralité et sans recopier les phrases d'origine.",
+    "Éliminer les détails superflus (exemples anecdotiques, répétitions, énumérations longues) pour ne garder que l'essentiel.",
+    "Discuter la thèse d'un auteur de manière équilibrée en construisant une réflexion structurée et illustrée d'exemples précis.",
+    "Gérer son temps et relire sa copie de résumé-discussion selon les critères d'évaluation du BFEM."
   ],
   "prerequis": [
-    "Identifier les types de textes (narratif, descriptif, argumentatif).",
-    "Reconnaître les connecteurs logiques et leur valeur.",
-    "Maîtriser les temps et les modes de la conjugaison française."
+    "Distinguer un texte argumentatif d’un texte narratif ou descriptif.",
+    "Identifier la valeur logique des principaux connecteurs (cause, conséquence, opposition, addition).",
+    "Maîtriser la construction de phrases simples et complexes ainsi que la concordance des temps."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Dans un résumé de texte argumentatif, quel est le rôle du candidat ?",
+      "options": [
+        "Donner son avis personnel dès la première phrase",
+        "Restituer fidèlement la pensée de l'auteur de manière plus courte",
+        "Recopier les phrases les plus longues du texte initial",
+        "Ajouter de nouveaux exemples tirés de sa propre expérience"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le résumé consiste à condenser fidèlement la pensée de l'auteur sans y mêler son opinion personnelle ni recopier le texte."
+    },
+    {
+      "question": "Lorsqu'un texte argumentatif contient une anecdote personnelle de quatre lignes pour illustrer une idée, que faut-il en faire dans le résumé ?",
+      "options": [
+        "La recopier mot pour mot entre guillemets",
+        "La supprimer ou la réduire à l'idée générale qu'elle illustre",
+        "La remplacer par une autre anecdote plus longue",
+        "La placer en titre du résumé"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les exemples détaillés et les anecdotes servent à illustrer un argument : dans un résumé, on conserve l'argument et on élimine le détail superflu."
+    },
+    {
+      "question": "Quelle attitude doit-on adopter dans la partie « discussion » qui suit le résumé ?",
+      "options": [
+        "Répéter simplement le résumé avec d'autres mots",
+        "Critiquer violemment l'auteur sans aucun argument",
+        "Examiner la part de vérité de la thèse puis en montrer les limites de façon nuancée",
+        "Écrire une liste de mots-clés sans faire de phrases"
+      ],
+      "correctIndex": 2,
+      "explanation": "Discuter une thèse consiste à l'examiner de manière réfléchie et nuancée : reconnaître sa pertinence, puis apporter des limites ou un point de vue complémentaire."
+    }
   ],
   "sections": [
     {
-      "titre": "1. Les regles d'or du resume",
+      "titre": "1. Comprendre un texte argumentatif avant de le résumer",
       "explication_complete": [
-        "Le résumé de texte argumentatif est un exercice de synthèse rigoureux qui consiste à condenser un texte en respectant un volume imposé (généralement le quart ou le tiers du texte initial). L'objectif fondamental est de restituer la pensée de l'auteur sans trahir son propos initial.",
-        "La première règle absolue est l'objectivité et la fidélité. Le rédacteur du résumé endosse la voix de l'auteur : il ne doit en aucun cas manifester son accord ou son désaccord, ni introduire des jugements de valeur ou des connaissances personnelles. Les pronoms personnels de la première personne (je, nous) doivent être strictement proscrits au profit de la troisième personne ou de formulations impersonnelles.",
-        "La deuxième règle concerne la technique de la reformulation. Le résumé n'est pas une simple juxtaposition de citations prélevées çà et là dans le texte d'origine. Il exige un travail de réécriture en propres termes, ce qui prouve la bonne compréhension du message. Cependant, les termes clés et les notions fondamentales de l'argumentation peuvent être conservés s'ils ne peuvent être remplacés sans perte de sens."
-      ],
-      "encadres": [
-        {
-          "type": "REGLE",
-          "titre": "Les impératifs du résumé",
-          "contenu": "Fidélité absolue à la pensée de l'auteur, absence totale de commentaire personnel, respect strict de la longueur demandée et interdiction formelle du plagiat par collage de phrases."
-        },
-        {
-          "type": "ATTENTION",
-          "titre": "Le piège de la paraphrase excessive",
-          "contenu": "Résumer ne consiste pas à changer chaque mot par un synonyme en conservant la même structure syntaxique. Il s'agit d'extraire l'ossature logique et de la réexprimer de manière condensée et fluide."
-        }
-      ],
-      "formules": [
-        "Longueur du résumé = Longueur du texte initial / 4 (ou / 3) à plus ou moins 10% près."
-      ]
-    },
-    {
-      "titre": "2. Methode pas a pas",
-      "explication_complete": [
-        "La réussite d'un résumé repose sur une méthode rigoureuse en plusieurs étapes successives. Sauter une étape conduit inévitablement à un contresens ou à un hors-sujet.",
-        "Première étape : La lecture analytique et le repérage de la structure. Il faut lire le texte plusieurs fois en identifiant la thèse défendue par l'auteur, les arguments qu'il avance pour l'étayer, ainsi que les exemples et les illustrations. Il est conseillé de souligner les connecteurs logiques qui marquent les articulations du texte (cependant, par conséquent, en effet).",
-        "Deuxième étape : La rédaction du plan logique et l'élimination du superflu. Dans cette phase, le candidat écarte les exemples trop détaillés, les citations superflues, les redondances et les figures de style purement ornementales. Seule l'ossature argumentative est conservée.",
-        "Troisième étape : La rédaction proprement dite et le comptage des mots. Le résumé doit être un texte unique, cohérent, sans tirets ni énumérations, relié par des connecteurs logiques adaptés. Le respect du volume exigé est sanctionné par les examinateurs."
+        "Avant d'écrire la moindre ligne de résumé, la première étape indispensable est une lecture active et méthodique du texte support. Beaucoup d'élèves de 3ème commettent l'erreur de commencer à résumer phrase par phrase dès la première lecture : ils risquent alors de perdre le fil conducteur et de donner trop d'importance à un détail secondaire. Une bonne compréhension globale exige au moins deux lectures attentives, crayon en main.",
+        "Lors de la première lecture, on cherche à identifier le thème (de quoi parle le texte ?) et la thèse défendue par l'auteur (quelle position adopte-t-il sur ce thème ?). Par exemple, dans un article consacré à la propreté urbaine à Dakar ou à Saint-Louis, le thème est l'environnement urbain, tandis que la thèse peut être que « la propreté des villes dépend avant tout du civisme quotidien des habitants ». Repérer le titre, le nom de l'auteur et la source aide souvent à cerner l'enjeu du texte.",
+        "La seconde lecture sert à dégager le squelette logique du texte. On entoure les connecteurs logiques (d'abord, en effet, cependant, par conséquent, enfin) qui indiquent les articulations de la pensée. On souligne ensuite les idées essentielles (les arguments principaux) et l'on met entre parenthèses tout ce qui relève de l'illustration : anecdotes personnelles, chiffres secondaires, longues énumérations ou comparaisons purement décoratives.",
+        "À la fin de ce travail préparatoire au brouillon, il devient facile de découper le texte en deux, trois ou quatre unités de sens correspondant aux grandes étapes du raisonnement. Si vous êtes capable de formuler en une seule phrase l'idée maîtresse de chaque paragraphe sans regarder le texte, c'est que vous avez véritablement compris la démarche de l'auteur et que vous êtes prêt à rédiger le résumé."
       ],
       "encadres": [
         {
           "type": "METHODE",
-          "titre": "Les 4 étapes du résumé parfait",
-          "contenu": "1. Lecture active et repérage de la thèse. 2. Établissement du plan des arguments majeurs. 3. Rédaction du brouillon en reformulant. 4. Comptage des mots et vérification de la fidélité."
+          "titre": "Le code de surlignage au brouillon",
+          "contenu": "Pendant votre deuxième lecture, utilisez un code simple : soulignez la thèse d'un double trait, les arguments principaux d'un trait simple, entourez les connecteurs logiques et mettez entre crochets [ ] les exemples détaillés à écarter lors de la rédaction du résumé."
         },
         {
           "type": "EXEMPLE_RESOLU",
-          "titre": "Traitement d'un argument illustré",
-          "contenu": "Texte initial : « La lecture est indispensable car elle élargit l'esprit, comme le prouve le cas de Fatou qui a réussi son concours après avoir lu de nombreux romans sénégalais. » Reformulation dans le résumé : « La lecture développe l'esprit critique. » (L'exemple personnel sur Fatou est éliminé et l'argument est synthétisé)."
+          "titre": "Distinction entre idée essentielle et détail superflu",
+          "contenu": "Texte initial : « La lecture régulière enrichit le vocabulaire des collégiens. Ainsi, mon voisin Abdou, élève en 3ème au CEM de Rufisque, lit deux romans par mois et obtient toujours 16 sur 20 en rédaction. »\nAnalyse : L'idée essentielle est que la lecture régulière enrichit le vocabulaire et améliore l'expression écrite. L'anecdote d'Abdou à Rufisque est un exemple particulier à supprimer dans le résumé."
         }
       ],
-      "formules": [
-        "Décompte final = Nombre exact de mots du résumé consigné à la fin de la copie."
-      ]
+      "formules": []
     },
     {
-      "titre": "3. Discuter une these",
+      "titre": "2. Les règles d'or et la méthode pas à pas du résumé",
       "explication_complete": [
-        "La discussion critique est la seconde partie de l'épreuve d'expression écrite liée au texte argumentatif. Contrairement au résumé qui exige la neutralité absolue, la discussion invite le candidat à prendre position, à analyser la pertinence de la thèse de l'auteur et à proposer un point de vue personnel argumenté.",
-        "La discussion s'articule traditionnellement autour du plan dialectique ou analytique, bien que d'autres approches soient possibles. Elle comprend trois mouvements essentiels : l'explication et la validation partielle (thèse), la nuance ou l'opposition (antithèse), et le dépassement ou la synthèse personnelle.",
-        "Dans la première phase (thèse), le candidat montre qu'il a compris la position de l'auteur et en reconnaît la pertinence ou la part de vérité en s'appuyant sur des arguments valables. Dans la deuxième phase (antithèse), il apporte des limites, des contre-exemples ou un point de vue divergent qui nuancent la position initiale. Enfin, la synthèse permet de proposer une ouverture ou un équilibre supérieur."
+        "Le résumé de texte obéit à quatre règles strictes que les correcteurs du BFEM vérifient systématiquement. La première est la fidélité absolue : vous devez restituer exactement la pensée de l'auteur, en suivant l'ordre de ses idées, sans rien inventer et sans rien déformer. Même si vous n'êtes pas d'accord avec l'auteur, votre résumé ne doit laisser transparaître aucune critique ni aucun jugement personnel.",
+        "La deuxième règle est la neutralité énonciative. Vous devez écrire comme si vous étiez l'auteur lui-même en train de dire l'essentiel plus brièvement, mais sans introduire de formules extérieures telles que « Dans ce texte, l'auteur dit que... » ou « L'écrivain nous explique que... ». Si le texte initial emploie la troisième personne ou une tournure impersonnelle, gardez cette même objectivité. Ne dites jamais « je pense que » dans un résumé.",
+        "La troisième règle est la reformulation personnelle. Résumer ne consiste pas à faire du copier-coller en supprimant une phrase sur deux (ce que l'on appelle le montage ou le patchwork). Vous devez réexprimer les idées avec votre propre vocabulaire et vos propres tournures de phrases, tout en gardant les mots-clés indispensables du thème (comme « éducation », « environnement », « numérique ») lorsqu'ils n'ont pas d'équivalent exact.",
+        "La quatrième règle est le respect impératif du nombre de mots imposé. En classe de 3ème, la consigne demande généralement de réduire le texte au quart ou au tiers de sa longueur, avec une marge de tolérance de plus ou moins 10 %. Par exemple, pour un résumé demandé en 80 mots, la copie doit compter entre 72 et 88 mots. Chaque unité séparée par un espace ou une apostrophe compte généralement pour un mot (par exemple, « l'école » compte pour deux mots, « aujourd'hui » pour un seul mot). Il faut toujours indiquer le total exact de mots à la fin du résumé."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "L'exigence de l'argumentation nuancée",
-          "contenu": "Une discussion de qualité ne consiste jamais à dire simplement « je suis d'accord » ou « je ne suis pas d'accord ». Chaque prise de position doit être justifiée par des arguments précis et illustrée par des exemples tirés de la vie quotidienne, de l'actualité ou de la culture générale."
+          "titre": "Les 4 commandements du résumé au BFEM",
+          "contenu": "1. Suivre l'ordre des idées du texte initial sans ajouter d'avis personnel.\n2. Reformuler avec ses propres mots sans recopier de phrases entières.\n3. Proscrire les formules de commentaire (« L'auteur montre que... », « Selon moi... »).\n4. Respecter strictement la limite de mots (avec la tolérance de plus ou moins 10 %) et inscrire le décompte final."
         },
         {
           "type": "ATTENTION",
-          "titre": "Le piège de la contradiction stérile",
-          "contenu": "Évitez la caricature de la pensée de l'auteur. Discuter ne signifie pas injurier ou rejeter en bloc, mais examiner les limites d'un raisonnement avec objectivité et rigueur intellectuelle."
+          "titre": "Attention au piège de la paraphrase",
+          "contenu": "Remplacer simplement chaque mot par un synonyme en gardant la même longueur de phrase n'est pas résumer, c'est paraphraser. Pour condenser réellement, remplacez une énumération par un terme générique (par exemple « les bus, les cars rapides et les taxis » devient « les transports en commun ») et transformez les phrases longues en formules courtes et précises."
         }
       ],
-      "formules": [
-        "Structure de la discussion : Thèse admise + Antithèse nuancée + Synthèse ou ouverture."
-      ]
+      "formules": []
+    },
+    {
+      "titre": "3. Passer du résumé à la discussion critique",
+      "explication_complete": [
+        "Contrairement au résumé où vous devez rester totalement neutre, la discussion vous invite à prendre la parole pour examiner de manière personnelle et argumentée la thèse de l'auteur (ou une affirmation précise tirée du texte). Au collège, il ne s'agit pas de mener un débat philosophique abstrait, mais de réfléchir avec bon sens à des questions concrètes qui touchent la jeunesse et la société sénégalaise : l'école, la lecture, les réseaux sociaux, les langues, le civisme ou la tradition.",
+        "Pour discuter efficacement une thèse, évitez les prises de position brutales du type « l'auteur a totalement tort » ou « je suis 100 % d'accord ». Une réflexion mûre et convaincante est toujours nuancée. Elle s'organise le plus souvent en deux grands mouvements équilibrés, suivis d'un bilan personnel : d'abord, on montre en quoi l'auteur a raison (la part de vérité de sa thèse) ; ensuite, on montre les limites de son propos ou un autre aspect du problème (la nuance ou l'antithèse).",
+        "Chaque partie de la discussion doit reposer sur deux arguments solides, clairement expliqués et illustrés par des exemples concrets et vérifiables. Vous pouvez puiser vos exemples dans la vie quotidienne au Sénégal (la vie au collège, les quartiers, les campagnes de reboisement, les associations sportives et culturelles), dans l'actualité ou dans les œuvres étudiées en classe de 4ème et 3ème (contes d'Amadou Koumba, romans de Mariama Bâ, Ousmane Sembène ou Camara Laye).",
+        "Enfin, veillez à bien relier vos deux parties par une phrase de transition qui clôt le premier point de vue et annonce la nuance. Cette articulation logique prouve au correcteur que vous maîtrisez votre raisonnement et que vous ne vous contredisez pas : vous approfondissez simplement la question sous deux angles complémentaires."
+      ],
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "Le plan type de la discussion en 3ème",
+          "contenu": "1. Introduction courte (3 à 4 lignes) : situer le thème, rappeler la thèse à discuter, poser la question et annoncer les deux étapes.\n2. Partie 1 (Part de vérité) : 2 arguments + explications + exemples qui montrent pourquoi la thèse est fondée.\n3. Transition + Partie 2 (Limites / Nuance) : 2 arguments + explications + exemples qui montrent les limites de cette position.\n4. Conclusion courte : bilan équilibré et ouverture simple."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Formuler une transition nuancée",
+          "contenu": "Sujet : « Les téléphones portables nuisent aux études des collégiens. »\nTransition entre la Partie 1 (les dangers) et la Partie 2 (les atouts) : « S'il est indéniable qu'un usage excessif du téléphone portable distrait de nombreux élèves et nuit à leur sommeil, il serait toutefois injuste d'ignorer que cet outil, bien encadré, peut aussi devenir un précieux allié pour les révisions. »"
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "4. Rédiger et relire une copie complète au BFEM",
+      "explication_complete": [
+        "Le jour de l'examen ou lors d'un devoir surveillé de deux heures, une bonne gestion du temps fait souvent la différence entre une copie moyenne et une excellente note. Consacrez environ 25 minutes à la lecture analytique et au plan du résumé, 25 minutes à sa rédaction au brouillon, au comptage des mots et à la mise au propre. Gardez ensuite une heure complète pour la discussion (15 minutes de recherche d'idées et de plan au brouillon, 35 minutes de rédaction soignée et 10 minutes de relecture finale).",
+        "La présentation matérielle de la copie joue un rôle majeur dans l'impression laissée au correcteur. Le résumé doit former un texte continu, fluide et cohérent, sans tirets, sans puces et sans sous-titres. Sautez une ligne bien visible entre le résumé (suivi de la mention « Nombre de mots : ... ») et la discussion. Dans la discussion, aérez votre devoir : un alinéa en début de chaque paragraphe et une ligne sautée entre l'introduction, les grandes parties du développement et la conclusion.",
+        "Lors de la relecture des dix dernières minutes, procédez de manière méthodique au lieu de tout relire machinalement. Vérifiez d'abord le sens et la ponctuation (phrases trop longues à couper, virgules bien placées). Vérifiez ensuite les accords grammaticaux les plus sanctionnés au BFEM : accord sujet-verbe, accord dans le groupe nominal, accord du participe passé, distinction entre « a/à », « et/est », « ce/se », « ces/ses » et « ou/où ».",
+        "Assurez-vous enfin que votre résumé ne dépasse pas la marge de mots autorisée et que votre discussion répond bien à la question exacte posée par le sujet. Une copie propre, structurée, sans ratures excessives et écrite dans un français clair et correct obtient toujours une très bonne appréciation."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Comment compter correctement les mots ?",
+          "contenu": "Un mot est une unité typographique séparée par un espace. Les mots élidés avec apostrophe (l'élève, d'un, qu'il) comptent pour deux mots ; les mots composés avec trait d'union comptent généralement selon les unités qui les composent (c'est-à-dire = 4 mots ; aujourd'hui = 1 mot). Les nombres écrits en chiffres (2025) comptent pour un mot."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Ne jamais sacrifier la relecture",
+          "contenu": "Mieux vaut une discussion légèrement plus courte mais claire, bien ponctuée et sans fautes d'orthographe grossières, qu'une copie de trois pages bâclée dans les cinq dernières minutes. Réservez toujours 10 minutes finales exclusivement à la relecture."
+        }
+      ],
+      "formules": []
     }
   ],
   "exercices": [
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Repérage de la thèse et des connecteurs",
-      "enonce": "Soit un extrait de texte argumentatif traitant de l'importance du civisme dans les transports en commun à Dakar : « Le respect des règles dans les bus urbains est une nécessité absolue. En effet, la civilité garantit la sécurité de tous les passagers. De surcroît, elle favorise la cohésion sociale. Par conséquent, chaque citoyen doit faire preuve de discipline. » Identifiez la thèse de l'auteur et relevez les connecteurs logiques en précisant leur rôle.",
+      "titre": "Repérer thèse, arguments et connecteurs logiques",
+      "enonce": "Lisez attentivement cet extrait sur le civisme dans les transports en commun à Dakar : « Le respect des règles de courtoisie dans les bus urbains est une nécessité absolue pour mieux vivre ensemble. En effet, céder sa place aux personnes âgées et aux femmes enceintes témoigne de notre attachement aux valeurs de solidarité. De plus, éviter de jeter des sachets par la fenêtre protège la propreté des rues de la capitale. Par conséquent, chaque usager doit faire preuve de discipline au quotidien. »\n1. Identifiez le thème et la thèse défendue par l'auteur.\n2. Relevez les deux arguments avancés.\n3. Citez les trois connecteurs logiques et précisez le rôle de chacun.",
       "corrige_etapes": [
-        "Étape 1 : Lecture attentive du texte pour isoler l'idée principale défendue.",
-        "Étape 2 : Identification de la thèse : « Le respect des règles dans les bus urbains est une nécessité absolue » (ou « chaque citoyen doit faire preuve de discipline »).",
-        "Étape 3 : Repérage des connecteurs logiques : 'En effet' (introduit l'argument de la sécurité), 'De surcroît' (introduit l'argument de la cohésion sociale), 'Par conséquent' (introduit la conclusion logique)."
+        "1. Thème : Le comportement des usagers dans les transports en commun à Dakar. Thèse : Le respect des règles de courtoisie dans les bus urbains est indispensable au vivre-ensemble.",
+        "2. Les deux arguments : (a) la courtoisie (céder sa place) entretient les valeurs de solidarité ; (b) le respect de la propreté (ne pas jeter de déchets) préserve l'environnement urbain.",
+        "3. Les trois connecteurs logiques : « En effet » (introduit la première justification / cause), « De plus » (ajoute un second argument), « Par conséquent » (introduit la conséquence et la conclusion logique)."
       ],
       "necessite_schema": false
     },
     {
       "numero": 2,
       "type": "Application",
-      "titre": "Élimination des détails superflus",
-      "enonce": "Parmi les propositions suivantes extraites d'un passage sur l'exode rural, indiquez celles qui relèvent du superflu et doivent être éliminées dans le résumé : a) L'exode rural vide les campagnes. b) Mon oncle Moussa a quitté son village de Casamance en 2015 avec une valise en cuir pour s'installer à Pikine. c) Ce phénomène provoque la désertification agricole et la surpopulation urbaine.",
+      "titre": "Éliminer le superflu et condenser une phrase",
+      "enonce": "Condensez chacun des passages suivants en une seule phrase courte et fidèle (sans recopier les anecdotes) :\nA) « L'exode rural fragilise nos campagnes. Par exemple, mon cousin Ibrahima a quitté son village près de Kolda en octobre dernier avec un grand sac bleu pour chercher un emploi de vendeur à Pikine. Ainsi, les champs manquent de bras valides pendant l'hivernage. »\nB) « Dans les bibliothèques scolaires, on trouve des romans, des recueils de contes, des dictionnaires, des encyclopédies et des manuels de sciences qui aident les élèves à progresser. »",
       "corrige_etapes": [
-        "Étape 1 : Analyser la nature des informations de chaque proposition.",
-        "Étape 2 : Identifier la phrase b comme un exemple personnel et anecdotique trop précis.",
-        "Étape 3 : Conclure que la proposition b doit être supprimée dans le résumé, tandis que les propositions a et c, qui constituent l'argumentation générale, doivent être conservées et reformulées."
+        "Passage A : On supprime l'anecdote personnelle sur le cousin Ibrahima et on garde l'idée essentielle. Reformulation possible (13 mots) : « L'exode rural vide les villages de leur main-d'œuvre et affaiblit l'agriculture. »",
+        "Passage B : On remplace l'énumération des types de livres par un terme générique (« ouvrages variés »). Reformulation possible (11 mots) : « Les bibliothèques scolaires offrent des ouvrages variés favorisant la réussite scolaire. »",
+        "Vérification : Aucune opinion personnelle ajoutée, sens fidèle, réduction nette du nombre de mots."
       ],
       "necessite_schema": false
     },
     {
       "numero": 3,
       "type": "Approfondissement",
-      "titre": "Exercice complet de résumé",
-      "enonce": "Résumez un texte argumentatif de 300 mots portant sur l'impact des technologies modernes sur la jeunesse sénégalaise en respectant le quart du texte (environ 75 mots). Votre résumé devra être neutre et rédigé sans aucune citation textuelle longue.",
+      "titre": "Résumer au quart un texte complet sur les écrans",
+      "enonce": "Résumez au quart de sa longueur (environ 45 mots, marge tolérée de 40 à 50 mots) le texte suivant de 180 mots :\n« Depuis quelques années, le smartphone occupe une place immense dans la vie des adolescents sénégalais. À la sortie des collèges de Thiès, de Dakar ou de Ziguinchor, il est fréquent de voir des groupes d'élèves les yeux rivés sur leur écran, échangeant des messages vocaux ou regardant de courtes vidéos amusantes. Certes, cet outil moderne présente des avantages indéniables : il facilite la communication rapide avec la famille, permet de consulter un dictionnaire en ligne et donne accès à des exercices corrigés pour préparer le BFEM. Cependant, un usage excessif et sans contrôle comporte de réels dangers. De nombreux collégiens veillent tard la nuit sur les réseaux sociaux, ce qui entraîne une grande fatigue en classe et une baisse sensible de la concentration. Par ailleurs, le temps consacré aux vidéos distrayantes réduit le goût pour la lecture de livres complets. Il devient donc urgent que les parents et les enseignants accompagnent les jeunes afin qu'ils apprennent à utiliser le numérique avec mesure et intelligence. »",
       "corrige_etapes": [
-        "Étape 1 : Lecture et découpage du texte en trois parties logiques (constat de l'utilisation massive des réseaux sociaux, effets positifs sur la communication, risques de dépendance et de perte de repères culturels).",
-        "Étape 2 : Rédaction de la synthèse au brouillon en un seul paragraphe en utilisant des connecteurs de liaison (D'une part, en outre, toutefois).",
-        "Étape 3 : Comptage rigoureux des mots pour s'assurer de la conformité avec la consigne des 75 mots (+ ou - 10%)."
+        "Étape 1 — Découpage des idées essentielles : (1) Omniprésence du smartphone chez les collégiens. (2) Atouts pour la communication et les révisions. (3) Dangers d'un usage excessif : fatigue, baisse d'attention et recul de la lecture. (4) Nécessité d'un encadrement adulte.",
+        "Étape 2 — Éléments supprimés : les villes citées (Thiès, Dakar, Ziguinchor), les détails sur les messages vocaux et les courtes vidéos amusantes.",
+        "Étape 3 — Résumé modèle (46 mots) : « Très présent chez les adolescents, le smartphone facilite certes la communication et l'apprentissage scolaire. Toutefois, son utilisation excessive provoque fatigue, manque de concentration et désintérêt pour la lecture. Les parents et les professeurs doivent donc guider les jeunes vers un usage raisonnable et utile du numérique. »",
+        "Étape 4 — Contrôle final : 46 mots (dans la marge 40-50 mots), fidèle à l'ordre du texte, sans « l'auteur dit que » ni jugement personnel."
       ],
       "necessite_schema": false
     },
     {
       "numero": 4,
-      "type": "Sujet_Examen",
-      "titre": "Sujet type BFEM : Résumé et Discussion",
-      "enonce": "Dans le cadre d'un sujet d'examen du BFEM, un auteur soutient que l'enseignement des langues nationales (wolof, pulaar, seereer, etc.) est le seul véritable garant d'un développement endogène au Sénégal. 1. Résumez ce texte de 400 mots au quart de sa longueur (100 mots). 2. Discutez cette affirmation en montrant d'une part l'importance de ces langues pour l'ancrage culturel, et d'autre part la nécessité d'ouvrir l'économie sénégalaise aux langues internationales.",
+      "type": "Approfondissement",
+      "titre": "Bâtir un plan détaillé de discussion sur le civisme écologique",
+      "enonce": "Un article de presse affirme : « Pour rendre nos villes plus propres, les sanctions financières contre les pollueurs sont la seule solution efficace. »\nConstruisez le plan détaillé d'une discussion nuancée (introduction, deux parties avec deux arguments et deux exemples chacune, et conclusion) adaptée au niveau 3ème BFEM.",
       "corrige_etapes": [
-        "Étape 1 : Pour le résumé, extraire la thèse (rôle primordial des langues nationales), les arguments (transmission des valeurs, accessibilité du savoir) et rédiger en 100 mots maximum sans avis personnel.",
-        "Étape 2 : Pour la discussion, structurer la réflexion en deux parties : reconnaître l'apport des langues nationales dans l'éducation de base et l'affirmation de l'identité culturelle (thèse).",
-        "Étape 3 : Nuancer en soulignant que les langues internationales (comme le français ou l'anglais) demeurent indispensables pour les échanges scientifiques, technologiques et le commerce mondial (antithèse/synthèse)."
+        "Introduction : Partir du constat de l'accumulation des déchets plastiques dans de nombreux quartiers urbains ; rappeler la thèse de l'article ; poser la problématique : « Les amendes suffisent-elles à rendre nos villes propres, ou faut-il aussi miser sur l'éducation et les infrastructures ? » ; annoncer le plan en deux temps.",
+        "Partie I — Pourquoi les sanctions financières peuvent être utiles : Argument 1 : Elles ont un effet dissuasif immédiat face aux comportements inciviques (exemple : les amendes contre les dépôts sauvages d'ordures sur la voie publique). Argument 2 : Elles rappellent que la loi protège le bien commun et finance le nettoyage (exemple : fonds réinvestis dans l'entretien des rues et des marchés).",
+        "Transition : Si la sanction dissuade les récidivistes, elle ne suffit pourtant pas à changer durablement les mentalités à elle seule.",
+        "Partie II — Pourquoi l'éducation et les moyens matériels sont indispensables : Argument 1 : L'éducation civique dès le collège ancre des réflexes durables (exemple : les journées « Set Setal » et les clubs environnement dans les CEM). Argument 2 : On ne peut sanctionner efficacement sans fournir des poubelles et un ramassage régulier (exemple : multiplication des bacs à ordures dans les quartiers et les écoles).",
+        "Conclusion : Bilan combinant fermeté de la loi, sensibilisation citoyenne et équipements adaptés ; ouverture sur la responsabilité collective de la jeunesse pour l'avenir du pays."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "Sujet type BFEM : Résumé et Discussion (Langues nationales et langues internationales)",
+      "enonce": "Texte support (160 mots) : « L'introduction des langues nationales telles que le wolof, le pulaar, le seereer, le joola ou le mandinka dans les premières années d'école représente une chance majeure pour l'éducation au Sénégal. En effet, un enfant comprend beaucoup plus vite les notions de calcul, de lecture et de sciences lorsqu'on les lui explique dans la langue qu'il parle chaque jour en famille. De plus, valoriser nos langues maternelles renforce la fierté culturelle et permet de transmettre les contes, les proverbes et la sagesse des anciens aux nouvelles générations. Néanmoins, l'école ne doit pas refermer l'élève sur son seul milieu local. Dans un monde où les échanges scientifiques, commerciaux et universitaires se font à l'échelle planétaire, la maîtrise du français et de l'anglais demeure un atout indispensable. L'avenir de l'école sénégalaise réside donc dans un bilinguisme harmonieux qui unit enracinement culturel et ouverture sur le monde. »\nConsignes :\n1. Résumez ce texte au quart de sa longueur (environ 40 mots, marge 36 à 44 mots).\n2. Discussion : Partagez-vous l'idée qu'un enseignement alliant langues nationales et langues internationales est la meilleure voie pour la réussite des élèves sénégalais ? Rédigez une réponse complète et structurée.",
+      "corrige_etapes": [
+        "1. Résumé modèle (41 mots) : « Enseigner en langues nationales dès le plus jeune âge facilite les apprentissages scolaires et préserve l'identité culturelle. Toutefois, maîtriser des langues internationales comme le français et l'anglais reste essentiel pour les échanges mondiaux. Un bilinguisme équilibré constitue donc l'avenir de l'école sénégalaise. » (41 mots).",
+        "2. Discussion — Introduction rédigée : Au Sénégal, pays riche de sa diversité linguistique, la question des langues d'enseignement suscite de nombreux débats. Comme le souligne le texte, l'alliance entre langues nationales et langues internationales apparaît comme une voie prometteuse pour l'école. Dans quelle mesure ce bilinguisme favorise-t-il à la fois la réussite scolaire et l'ouverture sur le monde ? Nous verrons d'abord l'apport essentiel des langues nationales dans la compréhension et l'identité, puis la nécessité des langues internationales pour l'avenir des jeunes.",
+        "2. Discussion — Partie I rédigée : D'une part, l'utilisation des langues nationales à l'école constitue un formidable levier pédagogique et culturel. En effet, lorsque le jeune élève découvre la lecture ou les mathématiques dans la langue parlée à la maison, il comprend plus rapidement les consignes et participe sans crainte en classe. Des expériences de classes bilingues menées dans plusieurs régions du Sénégal ont montré que les élèves y progressent plus vite et abandonnent moins l'école. De plus, enseigner nos langues permet de sauvegarder un patrimoine oral précieux fait de contes, de chants et de valeurs de solidarité. Ainsi, l'élève grandit en étant fier de ses racines.",
+        "2. Discussion — Transition et Partie II rédigées : Cependant, se limiter aux seules langues nationales risquerait d'isoler la jeunesse face aux exigences du monde contemporain. D'autre part, la maîtrise de langues internationales comme le français et l'anglais demeure indispensable pour poursuivre des études supérieures et accéder à de nombreux métiers. En effet, l'essentiel des manuels scientifiques, des ressources numériques et des échanges économiques internationaux utilise ces langues. Par exemple, un jeune Sénégalais qui souhaite devenir médecin, ingénieur ou entrepreneur a besoin de communiquer aisément avec des partenaires étrangers et de consulter des documents techniques rédigés en français ou en anglais. Ces langues sont donc de véritables passeports vers la connaissance universelle.",
+        "2. Discussion — Conclusion rédigée : En définitive, loin de s'opposer, les langues nationales et les langues internationales se complètent harmonieusement. Les premières assurent un apprentissage solide et un fort enracinement culturel, tandis que les secondes ouvrent les portes de la science et du monde. Comme l'exprimait déjà le poète Léopold Sédar Senghor, l'idéal consiste à s'enraciner dans ses propres valeurs tout en s'ouvrant aux apports extérieurs."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Sujet type BFEM : Discussion complète sur le téléphone portable au collège",
+      "enonce": "Sujet : À la suite d'un texte traitant des nouvelles technologies à l'école, on vous demande de discuter l'opinion suivante : « Le téléphone portable n'a rien à faire entre les mains d'un collégien, car il l'empêche de travailler sérieusement. »\nRédigez une discussion complète (introduction, deux parties argumentées avec exemples, transition et conclusion) en une trentaine de lignes.",
+      "corrige_etapes": [
+        "Introduction modèle : Aujourd'hui, le téléphone portable est devenu un objet familier dans presque tous les foyers sénégalais, y compris chez les adolescents. Face aux distractions qu'il provoque, certains parents et éducateurs estiment qu'il devrait être totalement interdit aux collégiens parce qu'il nuirait à leur travail scolaire. Cette position sévère est-elle entièrement justifiée ? Nous montrerons d'abord pourquoi le téléphone peut effectivement nuire aux études, avant d'expliquer comment un usage encadré peut au contraire aider l'élève à réussir.",
+        "Développement — Partie I (Part de vérité) : Il est vrai que le téléphone portable représente souvent un obstacle sérieux à la concentration des collégiens. D'abord, les notifications incessantes des réseaux sociaux et des messageries interrompent sans cesse le temps consacré aux devoirs. Un élève de 3ème qui garde son téléphone allumé sur sa table pendant qu'il révise un exercice de mathématiques finit souvent par passer deux heures sur des vidéos au lieu d'achever son travail. Ensuite, l'utilisation tardive de l'écran le soir réduit le temps de sommeil indispensable à la mémorisation. De nombreux professeurs constatent en classe des élèves fatigués, inattentifs et moins performants lors des évaluations.",
+        "Transition et Partie II (Nuance) : Toutefois, condamner définitivement le téléphone portable serait oublier les services éducatifs qu'il peut rendre lorsqu'il est utilisé avec discipline. En effet, le smartphone offre un accès rapide à des ressources pédagogiques précieuses, surtout lorsque la bibliothèque du quartier est éloignée. Grâce à des applications éducatives ou à des fiches de révision hors ligne, un collégien peut revoir une leçon de grammaire, s'entraîner à des quiz ou écouter un cours audio pendant un trajet. De plus, les groupes de travail encadrés permettent aux camarades de classe de s'entraider pour préparer le BFEM et de partager des exercices corrigés.",
+        "Conclusion modèle : En somme, le téléphone portable n'est ni un ennemi absolu ni un outil miracle : tout dépend de l'usage que l'on en fait. S'il doit rester éteint en classe et rangé pendant les heures de sommeil, il peut devenir un allié précieux pour apprendre dès lors que les parents fixent des règles claires et que le collégien fait preuve de responsabilité. L'essentiel n'est donc pas d'interdire la technologie, mais d'apprendre aux jeunes à la maîtriser."
       ],
       "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "Quel est le principe fondamental du résumé de texte argumentatif ?",
+      "question": "Quelle est la règle la plus importante lors de la rédaction d'un résumé ?",
       "options": [
-        "Donner son avis personnel sur le sujet",
-        "Recopier les phrases les plus importantes du texte",
-        "Restituer fidèlement la pensée de l'auteur sans commentaire",
-        "Allonger le texte initial avec des exemples personnels"
+        "Donner son opinion personnelle sur les idées du texte",
+        "Restituer fidèlement la pensée de l'auteur sans jugement personnel",
+        "Recopier les phrases les plus longues du texte initial",
+        "Inventer de nouveaux exemples pour enrichir le texte"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le résumé exige une fidélité et une neutralité totales : il condense la pensée de l'auteur sans ajout ni commentaire."
+    },
+    {
+      "question": "Quelle formule est à éviter absolument dans un résumé de texte ?",
+      "options": [
+        "« En effet, la lecture développe l'imagination. »",
+        "« Toutefois, l'excès d'écrans fatigue les élèves. »",
+        "« Dans ce texte, l'auteur nous explique que la lecture est bien. »",
+        "« Par conséquent, un encadrement s'impose. »"
       ],
       "correctIndex": 2,
-      "explanation": "Le résumé exige une objectivité totale et l'interdiction de tout jugement ou commentaire personnel."
+      "explanation": "Il ne faut pas prendre de recul extérieur en écrivant « l'auteur explique que... » ; on résume directement les idées comme si l'on condensait le discours."
     },
     {
-      "question": "Quelle est la longueur généralement exigée pour un résumé au BFEM ?",
+      "question": "Si un texte compte 200 mots et qu'on demande de le résumer au quart (tolérance ±10 %), combien de mots votre résumé doit-il compter ?",
       "options": [
-        "La moitié ou le tiers du texte initial",
-        "Le quart ou le tiers du texte initial",
-        "Le double du texte initial",
-        "Exactement 500 mots"
+        "Entre 90 et 110 mots",
+        "Entre 45 et 55 mots",
+        "Entre 20 et 30 mots",
+        "Exactement 100 mots"
       ],
       "correctIndex": 1,
-      "explanation": "Les consignes officielles demandent le plus souvent le quart ou le tiers du texte initial, avec une marge de tolérance."
+      "explanation": "Le quart de 200 mots est 50 mots. Avec une tolérance de ±10 % (±5 mots), la fourchette autorisée est de 45 à 55 mots."
     },
     {
-      "question": "Peut-on utiliser la première personne (je, nous) dans un résumé ?",
+      "question": "Comment traiter une longue énumération comme « les mangues, les oranges, les bananes et les goyaves » dans un résumé ?",
       "options": [
-        "Oui, pour montrer qu'on a compris",
-        "Non, le résumé doit être rédigé à la troisième personne ou de manière impersonnelle",
-        "Oui, si l'auteur du texte l'utilise",
-        "Seulement dans l'introduction du résumé"
+        "La recopier intégralement",
+        "La remplacer par un terme générique comme « les fruits »",
+        "Ajouter d'autres noms de fruits",
+        "La mettre en note de bas de page"
       ],
       "correctIndex": 1,
-      "explanation": "L'utilisation de la première personne brise la neutralité et trahit le point de vue du rédacteur au lieu de restituer celui de l'auteur."
+      "explanation": "Remplacer une énumération par un terme englobant (hyperonyme) est une technique clé pour condenser sans perdre le sens."
     },
     {
-      "question": "Que doit-on éliminer en priorité lors de la préparation d'un résumé ?",
+      "question": "Dans un résumé, doit-on respecter l'ordre des idées du texte d'origine ?",
       "options": [
-        "Les connecteurs logiques",
-        "Les idées principales",
-        "Les exemples détaillés et les illustrations secondaires",
-        "La thèse de l'auteur"
+        "Oui, on suit la progression logique du texte",
+        "Non, il faut toujours commencer par la fin",
+        "Non, on classe les idées par ordre alphabétique",
+        "Seulement si le texte fait plus de dix pages"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le résumé suit fidèlement le mouvement et l'enchaînement logique de la pensée de l'auteur."
+    },
+    {
+      "question": "Combien de mots compte généralement l'expression « l'école d'aujourd'hui » dans le décompte d'un résumé ?",
+      "options": [
+        "2 mots",
+        "4 mots",
+        "6 mots",
+        "1 seul mot"
+      ],
+      "correctIndex": 1,
+      "explanation": "« l' » (1) + « école » (2) + « d' » (3) + « aujourd'hui » (4) : les mots élidés par apostrophe comptent comme des unités distinctes, tandis qu'« aujourd'hui » compte pour un seul mot."
+    },
+    {
+      "question": "Comment doit se présenter visuellement un résumé sur la copie du BFEM ?",
+      "options": [
+        "Sous forme d'une liste à puces ou de tirets",
+        "Sous forme d'un tableau en deux colonnes",
+        "Sous forme d'un texte rédigé continu et cohérent, sans tirets",
+        "Sous forme de notes abrégées au crayon"
       ],
       "correctIndex": 2,
-      "explanation": "Les exemples et les illustrations ne servent qu'à appuyer les arguments ; ils sont donc éliminés ou synthétisés dans le résumé."
+      "explanation": "Le résumé est un véritable texte rédigé, articulé par des connecteurs logiques, jamais une liste de tirets."
     },
     {
-      "question": "Quelle est la structure classique d'une discussion critique ?",
+      "question": "Quelle est la différence majeure entre le résumé et la discussion ?",
       "options": [
-        "Résumé, conclusion, introduction",
-        "Thèse, antithèse, synthèse",
-        "Introduction, poème, bibliographie",
-        "Question, réponse, énigme"
+        "Le résumé est neutre et fidèle ; la discussion exprime un point de vue personnel nuancé et argumenté",
+        "Le résumé doit être plus long que le texte ; la discussion doit faire trois lignes",
+        "La discussion interdit l'usage d'exemples concrets",
+        "Il n'y a aucune différence entre les deux exercices"
       ],
-      "correctIndex": 1,
-      "explanation": "La discussion s'appuie sur un plan dialectique qui examine le pour (thèse), le contre (antithèse) et propose un dépassement (synthèse)."
+      "correctIndex": 0,
+      "explanation": "Le résumé efface l'avis du candidat au profit de l'auteur, alors que la discussion invite le candidat à réfléchir et argumenter personnellement."
     },
     {
-      "question": "Quel élément permet de repérer les articulations logiques d'un texte ?",
+      "question": "À quoi sert une transition dans la discussion ?",
       "options": [
-        "Les majuscules",
-        "Les connecteurs logiques",
-        "La ponctuation finale",
-        "Le nombre de paragraphes"
+        "À recopier le sujet une deuxième fois",
+        "À faire le bilan de la première partie et à introduire la nuance de la deuxième partie",
+        "À remplacer la conclusion",
+        "À compter le nombre de mots"
       ],
       "correctIndex": 1,
-      "explanation": "Les connecteurs logiques (cependant, donc, en effet) structurent la pensée et guident l'analyse du texte."
+      "explanation": "La transition assure la fluidité du raisonnement entre la part de vérité (Partie I) et la nuance ou les limites (Partie II)."
+    },
+    {
+      "question": "Quel défaut appelle-t-on la « paraphrase » ?",
+      "options": [
+        "Résumer fidèlement une idée en la condensant",
+        "Répéter une phrase presque à la même longueur en changeant seulement quelques mots par des synonymes",
+        "Utiliser des connecteurs logiques variés",
+        "Illustrer un argument par un exemple précis"
+      ],
+      "correctIndex": 1,
+      "explanation": "La paraphrase ne condense pas vraiment la pensée : elle se contente de redire le texte autrement sans dégager l'essentiel."
+    },
+    {
+      "question": "Parmi ces connecteurs, lequel introduit une nuance ou une opposition au début de la deuxième partie d'une discussion ?",
+      "options": [
+        "En effet",
+        "Par ailleurs",
+        "Toutefois",
+        "Ainsi"
+      ],
+      "correctIndex": 2,
+      "explanation": "« Toutefois » (comme « cependant » ou « néanmoins ») marque une opposition ou une nuance logique."
+    },
+    {
+      "question": "Que doit-on faire obligatoirement à la toute fin de son résumé ?",
+      "options": [
+        "Signer de son nom complet",
+        "Indiquer le nombre exact de mots utilisés",
+        "Recopier le titre du manuel",
+        "Écrire une liste de définitions"
+      ],
+      "correctIndex": 1,
+      "explanation": "Indiquer le nombre exact de mots prouve que l'on a vérifié le respect de la consigne de longueur."
     }
   ],
   "fiche_memo": [
-    "Le résumé restitue fidèlement la pensée de l'auteur sans aucun jugement personnel.",
-    "La longueur du résumé doit respecter strictement les normes fixées (généralement le quart ou le tiers).",
-    "L'utilisation de la première personne (je, mon, nous) est strictement interdite dans le résumé.",
-    "Le résumé se présente sous la forme d'un texte unique et cohérent, sans tirets ni listes.",
-    "La discussion critique exige un point de vue nuancé articulant une thèse, une antithèse et une synthèse.",
-    "Les exemples du texte d'origine doivent être résumés ou supprimés, pas recopiés intégralement."
+    "Lire le texte au moins deux fois avant d'écrire : repérer thème, thèse, arguments et connecteurs logiques.",
+    "Éliminer les anecdotes détaillées, les répétitions et les longues énumérations (les remplacer par un terme générique).",
+    "Rester strictement fidèle et neutre dans le résumé : aucun avis personnel, aucun « l'auteur dit que... ».",
+    "Reformuler avec ses propres mots : interdiction du copier-coller et de la paraphrase.",
+    "Respecter la limite de mots imposée (±10 %) et inscrire le décompte exact à la fin du résumé.",
+    "Présenter le résumé comme un texte continu et cohérent, sans tirets ni sous-titres.",
+    "Dans la discussion, adopter une position nuancée : introduction, part de vérité (Partie I), transition, limites/nuances (Partie II) et conclusion.",
+    "Appuyer chaque argument de la discussion par une explication claire et un exemple concret issu du quotidien ou des lectures."
   ],
   "lexique": [
     {
+      "terme": "Thème",
+      "definition": "Sujet général dont traite le texte (ex. : l'école, l'environnement, les réseaux sociaux)."
+    },
+    {
       "terme": "Thèse",
-      "definition": "Idée principale ou point de vue défendu par l'auteur dans un texte argumentatif."
+      "definition": "Point de vue précis ou opinion défendue par l'auteur sur le thème abordé."
     },
     {
-      "terme": "Antithèse",
-      "definition": "Thèse opposée ou nuancée présentée pour discuter ou relativiser la position initiale."
-    },
-    {
-      "terme": "Synthèse",
-      "definition": "Étape finale de la discussion qui propose un dépassement ou un équilibre entre les points de vue."
+      "terme": "Reformulation",
+      "definition": "Fait d'exprimer une idée avec ses propres mots tout en conservant fidèlement son sens d'origine."
     },
     {
       "terme": "Paraphrase",
-      "definition": "Action de répéter un texte en modifiant peu les mots ; elle est à éviter au profit d'une véritable reformulation."
+      "definition": "Défaut consistant à répéter une phrase presque à l'identique en changeant seulement quelques mots, sans véritablement condenser."
     },
     {
-      "terme": "Connecteur logique",
-      "definition": "Mot ou expression qui marque les relations logiques (cause, opposition, conséquence) entre les idées."
+      "terme": "Terme générique (hyperonyme)",
+      "definition": "Mot de sens large qui englobe plusieurs éléments d'une énumération (ex. : « fruits » pour mangues, bananes et oranges)."
     },
     {
-      "terme": "Objectivité",
-      "definition": "Qualité consistant à rapporter les faits ou les idées sans y mêler ses sentiments personnels."
+      "terme": "Neutralité",
+      "definition": "Attitude d'objectivité absolue exigée dans le résumé, sans jugement ni prise de position personnelle."
+    },
+    {
+      "terme": "Discussion critique",
+      "definition": "Exercice d'expression écrite qui consiste à examiner de façon nuancée et argumentée la thèse d'un auteur."
+    },
+    {
+      "terme": "Transition",
+      "definition": "Phrase de liaison qui résume une partie achevée et introduit logiquement la partie suivante."
+    },
+    {
+      "terme": "Marge de tolérance",
+      "definition": "Écart autorisé (souvent ±10 %) autour du nombre de mots exigé pour un résumé."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Résumé",
+      "front": "Quelles sont les 4 règles d'or du résumé au BFEM ?",
+      "back": "1. Fidélité à la pensée et à l'ordre du texte. 2. Neutralité totale (pas d'avis ni « l'auteur dit que »). 3. Reformulation personnelle (pas de copier-coller). 4. Respect du nombre de mots (±10 %)."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Que fait-on des exemples détaillés et des anecdotes dans un résumé ?",
+      "back": "On les supprime ou on les réduit à l'idée générale (l'argument) qu'ils servent à illustrer."
+    },
+    {
+      "tag": "Technique",
+      "front": "Comment condenser une longue énumération dans un résumé ?",
+      "back": "En la remplaçant par un terme générique (hyperonyme) : ex. « bus, taxis et cars rapides » -> « les transports en commun »."
+    },
+    {
+      "tag": "Décompte",
+      "front": "Pour un texte de 240 mots à résumer au quart (±10 %), quelle est la fourchette autorisée ?",
+      "back": "Le quart est 60 mots ; avec ±10 % (±6 mots), le résumé doit compter entre 54 et 66 mots."
+    },
+    {
+      "tag": "Discussion",
+      "front": "Quelle est la structure la plus efficace pour discuter une thèse en 3ème ?",
+      "back": "Introduction courte -> Partie I (part de vérité de la thèse) -> Transition -> Partie II (limites ou point de vue complémentaire) -> Conclusion équilibrée."
+    },
+    {
+      "tag": "Piège",
+      "front": "Pourquoi faut-il éviter d'écrire « je pense que » dans un résumé ?",
+      "back": "Parce que le résumé doit restituer uniquement la pensée de l'auteur de manière objective ; l'avis personnel est réservé à la discussion."
     }
   ],
   "metadata_future": {
     "wolof_pret": false
-  },
-  "partie": "Partie 3 : Expression écrite",
-  "resume_court": "Étude approfondie de la technique du résumé de texte argumentatif (fidélité, objectivité, respect du volume) et de la discussion critique (thèse, antithèse, synthèse) conforme au programme du BFEM."
+  }
 }
