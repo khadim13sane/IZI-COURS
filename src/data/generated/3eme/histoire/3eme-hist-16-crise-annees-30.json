@@ -1,70 +1,152 @@
 {
   "id": "3eme-hist-16-crise-annees-30",
   "niveau": "3eme",
-  "serie": "Tronc Commun",
+  "serie": "Collège — BFEM",
   "matiere": "histoire",
   "numero_chapitre": 16,
   "titre_chapitre": "La crise des années 30",
   "duree_heures": 4,
+  "partie": "Partie 4 : Les crises et conflits du XXe siècle",
+  "resume_court": "Déclenchée par le krach boursier de Wall Street le 24 octobre 1929, la crise des années 30 se transforme en Grande Dépression mondiale. Elle provoque un chômage massif, frappe durement l’Afrique et l’AOF (chute des cours de l’arachide) et suscite des réponses opposées : le New Deal démocratique de Roosevelt aux États-Unis et la montée des régimes fascistes en Europe.",
   "objectifs_pedagogiques": [
-    "Expliquer les origines du krach boursier de Wall Street et son extension mondiale.",
-    "Décrire les manifestations économiques et sociales de la Grande Dépression, notamment l'impact sur les colonies.",
-    "Comparer les réponses démocratiques et autoritaires à la crise : le New Deal et la montée des fascismes."
+    "Expliquer les origines économiques et financières du krach boursier de Wall Street du 24 octobre 1929.",
+    "Décrire le mécanisme de passage du krach à la Grande Dépression et sa mondialisation.",
+    "Analyser les répercussions économiques, sociales et politiques de la crise en Afrique coloniale et en AOF (Sénégal).",
+    "Comparer les réponses démocratiques (New Deal de Roosevelt) et autoritaires (montée des fascismes en Europe)."
   ],
   "prerequis": [
-    "Première Guerre mondiale et ses conséquences économiques en Europe.",
-    "Fonctionnement général du capitalisme libéral et du système boursier."
+    "La Première Guerre mondiale et l’affirmation de la puissance financière américaine en 1919.",
+    "Le fonctionnement général du capitalisme industriel, de la Bourse et du crédit.",
+    "L’économie coloniale de traite en Afrique occidentale française (AOF)."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "À quelle date exacte éclate le « Jeudi noir » à la Bourse de Wall Street ?",
+      "options": [
+        "11 novembre 1918",
+        "24 octobre 1929",
+        "30 janvier 1933",
+        "1er septembre 1939"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le jeudi 24 octobre 1929 (« Jeudi noir »), la panique s’empare de Wall Street, suivie du « Mardi noir » le 29 octobre."
+    },
+    {
+      "question": "Comment s’appelle le programme de relance économique lancé en 1933 par le président américain Franklin D. Roosevelt ?",
+      "options": [
+        "Le Big Stick",
+        "Le New Deal",
+        "La NEP",
+        "Le Plan Marshall"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le New Deal (« Nouvelle Donne ») repose sur l’intervention active de l’État fédéral pour lutter contre la crise et le chômage."
+    },
+    {
+      "question": "Quel produit d’exportation phare du Sénégal voit son prix s’effondrer durant la crise des années 30 ?",
+      "options": [
+        "Le pétrole",
+        "L’arachide",
+        "Le cuivre",
+        "Le thé"
+      ],
+      "correctIndex": 1,
+      "explanation": "Au Sénégal et en AOF, l’effondrement des cours mondiaux de l’arachide ruine les paysans alors que les impôts coloniaux demeurent lourds."
+    }
   ],
   "sections": [
     {
-      "titre": "1. Du krach boursier de 1929 à la Grande Dépression",
+      "titre": "1. Les origines et le krach de Wall Street (24 octobre 1929)",
       "explication_complete": [
-        "Durant les années 1920, les États-Unis connaissent une prospérité économique insolente, qualifiée d'Années folles ou de 'Roaring Twenties'. L'économie repose sur la production de masse, le fordisme et le développement de la société de consommation. Cependant, cette croissance est artificielle et masque de profondes fragilités structurelles. L'agriculture américaine souffre d'une surproduction chronique qui entraîne la baisse des prix agricoles. Parallèlement, la spéculation boursière atteint des sommets à Wall Street, alimentée par l'achat d'actions à crédit.",
-        "Le jeudi 24 octobre 1929, connu sous le nom de 'Jeudi noir', la bulle spéculative éclate. Pris de panique, les investisseurs vendent massivement leurs titres. Les cours s'effondrent brutalement, détruisant des milliards de dollars de capital virtuel. Ce krach boursier provoque une panique bancaire généralisée : les épargnants se ruent pour retirer leurs fonds, entraînant la faillite de milliers d'établissements de crédit et la disparition de l'épargne populaire.",
-        "La crise financière se transmet rapidement à l'économie réelle, transformant le krach en une Grande Dépression durable. Privées de financement, les entreprises réduisent leur production ou ferment leurs portes. Le chômage explose, touchant le quart de la population active américaine. Par le jeu des investissements et du commerce international, la crise s'étend à l'Europe, très endettée envers les banques américaines, et aux colonies d'Afrique et d'Asie, dont l'économie dépend entièrement de l'exportation de matières premières et de produits agricoles vers les métropoles."
+        "Au lendemain de la Première Guerre mondiale, les États-Unis apparaissent comme les grands vainqueurs économiques : durant les années 1920, appelées les « Années folles » (Roaring Twenties), le pays connaît une prospérité spectaculaire fondée sur la production de masse (automobile, électroménager, fordisme) et le développement du crédit à la consommation. Pourtant, cette croissance cache de graves déséquilibres structurels. Dès le milieu des années 1920, l’agriculture américaine souffre d’une surproduction chronique (la reprise de l’agriculture européenne réduit les exportations américaines), ce qui fait chuter les prix agricoles et endette lourdement les fermiers.",
+        "Dans l’industrie également, la production augmente beaucoup plus vite que les salaires et le pouvoir d’achat des ménages : les stocks invendus commencent à s’accumuler. Parallèlement, la spéculation boursière s’emballe à la Bourse de New York (Wall Street). Encouragés par le crédit facile, des millions de particuliers et de banques achètent des actions à crédit dans l’espoir de les revendre plus cher, faisant grimper les cours bien au-delà de la valeur réelle des entreprises. Une gigantesque bulle spéculative se forme.",
+        "En octobre 1929, la bulle éclate brutalement. Le jeudi 24 octobre 1929, resté dans l’histoire sous le nom de « Jeudi noir », près de 13 millions d’actions sont mises en vente dans la panique sans trouver d’acheteurs ; les cours s’effondrent, phénomène aggravé le « Mardi noir » (29 octobre). En quelques jours, des milliards de dollars de richesse boursière partent en fumée et des centaines de milliers d’épargnants sont ruinés.",
+        "Ce qui n’était au départ qu’un krach boursier se propage immédiatement au système bancaire. Incapables de rembourser les crédits contractés pour acheter des actions, les spéculateurs font défaut ; pris de panique, les clients se ruent aux guichets pour retirer leurs dépôts. Des milliers de banques font faillite, engloutissant les économies de millions de familles américaines et paralysant totalement le crédit."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "La contagion de la crise",
-          "contenu": "La mondialisation libérale du début du XXe siècle fait des États-Unis le cœur battant de l'économie mondiale. Toute défaillance de ce centre névralgique se propage par effet domino aux pays périphériques et colonisés."
+          "titre": "Les causes du krach de 1929",
+          "contenu": "1) Surproduction agricole et industrielle face à un pouvoir d’achat insuffisant. 2) Développement excessif du crédit facile. 3) Spéculation boursière déconnectée de l’économie réelle à Wall Street, aboutissant au « Jeudi noir » du 24 octobre 1929.",
+          "conclusion": "Le krach n’est pas un accident isolé : il révèle les déséquilibres profonds du capitalisme libéral des années 1920."
         },
         {
           "type": "ATTENTION",
-          "titre": "Krach boursier et Dépression",
-          "contenu": "Il ne faut pas confondre le krach (événement financier ponctuel localisé à la Bourse) et la Grande Dépression (crise économique et sociale profonde, structurelle et durable)."
+          "titre": "Ne pas confondre krach boursier et Grande Dépression",
+          "contenu": "Le krach de Wall Street (octobre 1929) est un effondrement financier brutal et ponctuel. La Grande Dépression (1929-1939) est la crise économique, sociale et mondiale durable qui en résulte.",
+          "conclusion": "Utilisez les deux termes avec précision dans vos copies de BFEM."
         }
       ],
       "formules": []
     },
     {
-      "titre": "2. La réponse démocratique : le New Deal de Roosevelt",
+      "titre": "2. De la Grande Dépression à la mondialisation de la crise",
       "explication_complete": [
-        "Face à l'échec de la politique de non-intervention prônée par l'administration républicaine de Herbert Hoover, Franklin Delano Roosevelt est élu président des États-Unis en novembre 1932. Il propose une rupture radicale baptisée le 'New Deal' (la Nouvelle Donne). Cette politique s'inspire des théories économiques selon lesquelles l'État doit intervenir activement pour réguler le capitalisme et relancer la demande globale.",
-        "Le New Deal s'articule autour de trois axes principaux, résumés par les trois 'R' : Relief (secours immédiat aux plus démunis), Recovery (relance de l'économie) et Reform (réformes structurelles pour éviter qu'une telle crise ne se reproduise). Des programmes massifs de travaux publics sont lancés pour absorber le chômage, comme la Tennessee Valley Authority (TVA) qui aménage des barrages hydroélectriques.",
-        "Sur le plan social et financier, le gouvernement fédéral instaure la régulation de la Bourse (création de la SEC), garantit les dépôts bancaires et vote le Social Security Act en 1935, instaurant les bases de l'État-providence américain (retraites, assurance chômage). Bien que le New Deal ne résolve totalement le chômage qu'à l'entrée des États-Unis dans la Seconde Guerre mondiale, il sauve la démocratie américaine du chaos social et politique."
-      ],
-      "encadres": [
-        {
-          "type": "METHODE",
-          "titre": "Analyser une politique de sortie de crise",
-          "contenu": "Pour étudier une réponse à la crise, il faut identifier : 1. Les causes ciblées par la politique ; 2. Les acteurs principaux (ici l'État fédéral) ; 3. Les mesures concrètes (financières, sociales, économiques) ; 4. Les limites ou les résultats obtenus."
-        }
-      ],
-      "formules": []
-    },
-    {
-      "titre": "3. La crise politique et la montée des totalitarismes",
-      "explication_complete": [
-        "En Europe, la Grande Dépression frappe des pays déjà fragilisés par les séquelles de la Grande Guerre et l'instabilité politique. L'Allemagne, lourdement tributaire des emprunts américains et frappée par un chômage massif, sombre dans une crise politique sans précédent. Les gouvernements successifs de la République de Weimar échouent à enrayer la misère sociale, ce qui discrédite le système parlementaire et libéral aux yeux de la population.",
-        "Cette désillusion profite aux mouvements extrémistes et nationalistes. En Allemagne, le Parti national-socialiste des travailleurs allemands (NSDAP) dirigé par Adolf Hitler instrumentalise la crise, promet du travail, du pain et la revanche contre le Traité de Versailles. Hitler accède légalement au pouvoir en janvier 1933 et met immédiatement en place un régime totalitaire, raciste et belliqueux.",
-        "Dans d'autres pays européens, comme l'Italie fasciste (déjà en place depuis 1922) ou l'Espagne, la crise renforce le repli autoritaire. L'autarcie économique et la militarisation de la société deviennent des priorités pour relancer l'activité par l'industrie d'armement, préparant insidieusement le terrain pour le déclenchement d'un nouveau conflit mondial."
+        "Privées de crédits bancaires et confrontées à la chute brutale de la consommation des ménages ruinés, les entreprises américaines réduisent leur production ou ferment leurs portes : la crise financière devient une crise économique générale, appelée la Grande Dépression. Entre 1929 et 1932, la production industrielle américaine chute de près de moitié. La déflation (baisse générale des prix) ruine les producteurs et les fermiers, dont beaucoup sont expulsés de leurs terres.",
+        "Les conséquences sociales sont dramatiques. Le chômage explose aux États-Unis, passant d’environ 1,5 million de chômeurs en 1929 à près de 13 millions en 1933 (soit environ un quart de la population active). Sans assurance-chômage fédérale, des millions d’Américains sombrent dans la misère, dépendent des soupes populaires et s’entassent dans des bidonvilles surnommés « Hoovervilles », du nom du président républicain Herbert Hoover jugé impuissant face à la catastrophe.",
+        "Parce que les États-Unis étaient devenus depuis 1919 le cœur financier du monde, la crise se mondialise rapidement par effet domino. Pour faire face à leurs difficultés, les banques américaines rapatrient brutalement leurs capitaux prêtés à l’étranger. L’Autriche et surtout l’Allemagne, dont la reconstruction reposait sur les crédits américains, sont frappées de plein fouet dès 1931 : faillites bancaires en chaîne et explosion du chômage (6 millions de chômeurs en Allemagne en 1932). Le Royaume-Uni (1931) puis la France (à partir de 1931-1932) sont touchés à leur tour.",
+        "Pour protéger leurs économies nationales, les grandes puissances adoptent le protectionnisme : elles relèvent fortement leurs droits de douane (tarif Hawley-Smoot aux États-Unis en 1930) et dévaluent leurs monnaies (la livre sterling en 1931, le dollar en 1933). Ce repli nationaliste (« chacun pour soi ») provoque l’effondrement du commerce international (divisé par trois entre 1929 et 1933) et prolonge la crise pendant toute la décennie. Seule l’URSS, isolée du marché capitaliste par son économie planifiée, échappe à la dépression."
       ],
       "encadres": [
         {
           "type": "EXEMPLE_RESOLU",
-          "titre": "Le terreau fertile du fascisme",
-          "contenu": "En 1932, l'Allemagne compte plus de six millions de chômeurs. Cette détresse sociale absolue pousse une partie de la classe moyenne et de la classe ouvrière à voter pour le parti nazi, perçu comme le seul rempart contre le communisme et l'incapacité démocratique."
+          "titre": "L’engrenage de la Grande Dépression (en 5 étapes)",
+          "contenu": "1) Krach de Wall Street (oct. 1929) -> 2) Faillites bancaires et arrêt du crédit -> 3) Baisse de la consommation et fermeture d’usines -> 4) Chômage de masse et misère sociale -> 5) Rapatriement des capitaux américains et protectionnisme qui mondialisent la crise.",
+          "conclusion": "Retenir cette chaîne logique permet d’expliquer clairement la crise dans toute épreuve."
+        },
+        {
+          "type": "METHODE",
+          "titre": "Expliquer pourquoi l’URSS échappe à la crise de 1929",
+          "contenu": "Si une question porte sur l’extension mondiale de la crise, mentionnez l’exception soviétique : en 1929, l’URSS de Staline est engagée dans son premier plan quinquennal, sans bourse privée et avec un commerce extérieur contrôlé par l’État, ce qui la protège de la contagion financière capitaliste.",
+          "conclusion": "Cette nuance montre une excellente maîtrise du programme de 3ème."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "3. Les répercussions profondes en Afrique et en AOF (Sénégal)",
+      "explication_complete": [
+        "Loin d’être épargnées, les colonies d’Afrique, d’Asie et d’Amérique latine subissent très violemment la crise des années 30. Leur économie coloniale, dite « économie de traite », repose entièrement sur l’exportation de quelques matières premières agricoles ou minières (arachide, cacao, café, coton, caoutchouc, minerais) vers les métropoles industrielles. Or, avec la dépression en Europe et aux États-Unis, la demande industrielle s’effondre et les prix mondiaux des matières premières chutent brutalement de 50 % à 70 % entre 1929 et 1933.",
+        "En Afrique occidentale française (AOF), et tout particulièrement au Sénégal dont l’économie dépend massivement de la monoculture de l’arachide, la crise provoque un véritable désastre social. Le prix d’achat du kilogramme d’arachide payé au paysan sénégalais s’effondre à des niveaux dérisoires, tandis que les prix des produits manufacturés importés (tissus, riz, sucre, outils) baissent beaucoup moins vite : c’est la détérioration des termes de l’échange. En même temps, l’administration coloniale maintient, voire alourdit, le recouvrement de l’impôt de capitation (impôt par tête) en argent, contraignant les paysans à s’endetter ou à vendre leurs réserves vivrières pour payer l’impôt.",
+        "Dans les villes coloniales comme Dakar, Saint-Louis, Rufisque ou Kaolack, les grandes maisons de commerce européennes (CFAO, SCOA, Maurel & Prom) réduisent leurs effectifs et leurs achats ; le chômage urbain s’accroît, les salaires des ouvriers, cheminots et employés sont abaissés, et l’exode rural vers les centres urbains s’intensifie. Les budgets coloniaux s’effondrent, ralentissant ou interrompant de nombreux chantiers d’infrastructures.",
+        "Pour faire face à la crise, les métropoles coloniales pratiquent le « repli impérial » : la France et le Royaume-Uni renforcent les échanges privilégiés avec leurs propres colonies (préférence impériale, protection du marché français pour l’arachide sénégalaise à partir de 1933) et accentuent l’exploitation fiscale et le travail forcé. Sur le plan politique, cette misère accrue et les injustices du système colonial provoquent un vif mécontentement : elles stimulent la naissance des premiers syndicats africains, des grèves (notamment chez les cheminots du Dakar-Niger à la fin des années 1930) et renforcent la conscience anticoloniale."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "La crise des années 30 au Sénégal et en AOF",
+          "contenu": "Trois mécanismes frappent l’AOF : 1) Effondrement du cours de l’arachide et des matières premières ; 2) Maintien d’une lourde fiscalité coloniale (impôt de capitation) entraînant endettement paysan et misère ; 3) Chômage urbain (Dakar, Saint-Louis, Rufisque), repli impérial de la France et essor des revendications syndicales.",
+          "conclusion": "Toujours intégrer l’impact sur l’Afrique et le Sénégal dans une copie au BFEM."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Expliquer la « détérioration des termes de l’échange »",
+          "contenu": "Pendant la crise des années 30, un paysan sénégalais doit vendre deux à trois fois plus d’arachides qu’en 1928 pour pouvoir acheter la même quantité de tissu ou de riz importé et payer son impôt colonial. C’est cet appauvrissement mécanique lié à la chute des prix agricoles face aux produits industriels qu’on appelle la détérioration des termes de l’échange.",
+          "conclusion": "Un exemple concret qui illustre clairement la vulnérabilité de l’économie de traite."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "4. Les réponses à la crise : New Deal et montée des fascismes",
+      "explication_complete": [
+        "Face à l’échec du libéralisme classique (« laisser-faire ») incapable de résorber seul la dépression, les États cherchent de nouvelles réponses qui divisent profondément le monde entre solutions démocratiques et dérives autoritaires. Aux États-Unis, le démocrate Franklin Delano Roosevelt est largement élu président en novembre 1932. Dès mars 1933, il lance le « New Deal » (« Nouvelle Donne »), inspiré par les idées interventionnistes de l’économiste britannique John Maynard Keynes : l’État fédéral doit intervenir activement pour soutenir la demande, créer des emplois et encadrer le capitalisme.",
+        "Le New Deal s’articule autour de grandes mesures concrètes : assainissement et contrôle strict des banques et de la Bourse ; soutien aux prix agricoles par l’AAA (Agricultural Adjustment Act) qui indemnise les fermiers réduisant leurs surfaces cultivées ; vastes programmes de grands travaux publics financés par l’État (routes, barrages, reboisement, notamment l’aménagement de la vallée du Tennessee par la TVA) pour résorber le chômage ; et réformes sociales majeures comme le Social Security Act de 1935 (instaurant les retraites et l’assurance-chômage) et la reconnaissance des droits syndicaux. Le New Deal ne fait pas disparaître totalement le chômage avant la Seconde Guerre mondiale, mais il redonne confiance aux Américains et sauve la démocratie. En France, le Front populaire (1936, Léon Blum) apporte aussi une réponse démocratique et sociale (congés payés, semaine de 40 heures, accords de Matignon).",
+        "À l’inverse, dans plusieurs pays d’Europe fragilisés par la guerre et la dépression, la misère, le chômage massif et la peur du communisme favorisent la montée des régimes fascistes et totalitaires. En Allemagne, la jeune République de Weimar est incapable de contenir les 6 millions de chômeurs : le parti nazi (NSDAP) d’Adolf Hitler progresse rapidement aux élections et Hitler est nommé chancelier le 30 janvier 1933. Il détruit aussitôt la démocratie, instaure la dictature totalitaire du IIIe Reich, élimine les opposants et relance l’économie par les grands travaux et surtout par un réarmement massif et une politique d’autarcie.",
+        "Parallèlement, en Italie, Benito Mussolini (au pouvoir depuis 1922) durcit sa dictature fasciste et cherche dans l’expansion coloniale un exutoire à la crise (invasion de l’Éthiopie en 1935). En Asie, le Japon, frappé par la fermeture des marchés étrangers, bascule sous la domination des militaires ultranationalistes qui envahissent la Mandchourie dès 1931 puis la Chine en 1937. Ainsi, en ruinant la coopération internationale et en portant des régimes agressifs au pouvoir, la crise des années 30 ouvre directement la voie à la Seconde Guerre mondiale."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Les deux grandes réponses politiques à la crise",
+          "contenu": "1) Voie démocratique et interventionniste : le New Deal de F. D. Roosevelt (1933) aux États-Unis (grands travaux, aide agricole, protection sociale) et le Front populaire (1936) en France. 2) Voie autoritaire et totalitaire : nazisme en Allemagne (Hitler, 1933), fascisme en Italie (Mussolini), militarisme au Japon, fondés sur l’autarcie, le réarmement et l’expansionnisme.",
+          "conclusion": "La crise économique de 1929 se transforme en une crise politique mondiale majeure."
+        },
+        {
+          "type": "METHODE",
+          "titre": "Relier la crise des années 30 à la Seconde Guerre mondiale",
+          "contenu": "Dans la conclusion d’un devoir sur la crise des années 30, soulignez toujours le lien direct avec 1939 : le chômage porte Hitler au pouvoir (1933), le protectionnisme détruit la solidarité internationale et les régimes fascistes cherchent une sortie de crise dans le réarmement et les conquêtes militaires.",
+          "conclusion": "Cette ouverture assure une transition parfaite avec le chapitre suivant sur la Seconde Guerre mondiale."
         }
       ],
       "formules": []
@@ -74,134 +156,296 @@
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Définition et origines du krach de 1929",
-      "enonce": "Définissez l'expression 'Jeudi noir' et expliquez les deux causes principales ayant conduit au krach boursier de Wall Street en octobre 1929.",
+      "titre": "Repères chronologiques de la crise des années 30",
+      "enonce": "Associe chaque date à l’événement correspondant : 24 octobre 1929 ; 1930 ; 1931 ; novembre 1932 / mars 1933 ; 30 janvier 1933 ; 1936.",
       "corrige_etapes": [
-        "1. Définition du 'Jeudi noir' : Le 24 octobre 1929, date marquant l'effondrement brutal des cours boursiers à Wall Street (New York) suite à une vente panique d'actions.",
-        "2. Première cause : La surproduction chronique, en particulier dans l'agriculture et l'industrie automobile, déconnectée de la demande réelle solvable.",
-        "3. Seconde cause : La spéculation boursière excessive alimentée par l'achat d'actions à crédit, créant une bulle financière artificielle."
+        "24 octobre 1929 : « Jeudi noir », krach boursier de Wall Street à New York.",
+        "1930 : Adoption du tarif douanier protectionniste Hawley-Smoot aux États-Unis, qui freine le commerce mondial.",
+        "1931 : Extension de la crise bancaire à l’Autriche, à l’Allemagne et dévaluation de la livre sterling au Royaume-Uni.",
+        "Novembre 1932 / mars 1933 : Élection de Franklin D. Roosevelt et lancement du New Deal aux États-Unis.",
+        "30 janvier 1933 : Nomination d’Adolf Hitler au poste de chancelier en Allemagne.",
+        "1936 : Victoire du Front populaire en France (congés payés, semaine de 40 heures)."
       ],
       "necessite_schema": false
     },
     {
       "numero": 2,
-      "type": "Approfondissement",
-      "titre": "L'impact de la crise sur les colonies d'Afrique occidentale",
-      "enonce": "À partir de vos connaissances, expliquez comment la Grande Dépression née aux États-Unis s'est répercutée sur les populations et l'économie des colonies françaises d'Afrique de l'Ouest (AOF), notamment à travers l'exemple de l'arachide au Sénégal.",
+      "type": "Application",
+      "titre": "Définir le vocabulaire économique et politique de la crise",
+      "enonce": "Donne une définition claire et précise des cinq termes suivants : a) Krach boursier ; b) Déflation ; c) Protectionnisme ; d) New Deal ; e) Autarcie.",
       "corrige_etapes": [
-        "1. Transmission de la crise : La métropole française, touchée par la crise, réduit ses importations en provenance des colonies.",
-        "2. Effondrement des cours : Les prix des matières premières et des produits agricoles coloniaux, en particulier l'arachide au Sénégal, s'effondrent sur les marchés internationaux.",
-        "3. Conséquences sociales : Les paysans sénégalais, prisonniers de la monoculture arachidière, voient leurs revenus chuter drastiquement, entraînant une incapacité à payer l'impôt colonial et une paupérisation généralisée des campagnes."
+        "a) Krach boursier : effondrement brutal et massif des cours des actions à la Bourse (comme à Wall Street le 24 octobre 1929).",
+        "b) Déflation : baisse générale et durable des prix, des salaires et de l’activité économique, qui aggrave le chômage et l’endettement.",
+        "c) Protectionnisme : politique économique consistant à protéger la production nationale contre la concurrence étrangère en augmentant les droits de douane ou en limitant les importations.",
+        "d) New Deal : (« Nouvelle Donne ») politique d’intervention économique et sociale lancée par le président F. D. Roosevelt en 1933 pour relancer l’économie américaine.",
+        "e) Autarcie : politique visant l’autosuffisance économique d’un pays en réduisant au maximum ses importations (pratiquée notamment par l’Allemagne nazie et l’Italie fasciste)."
       ],
       "necessite_schema": false
     },
     {
       "numero": 3,
-      "type": "Sujet_Examen",
-      "titre": "Comparaison des politiques de sortie de crise",
-      "enonce": "Comparez la réponse démocratique apportée par les États-Unis (le New Deal) et la réponse autoritaire apportée par l'Allemagne nazie face à la crise des années 1930.",
+      "type": "Approfondissement",
+      "titre": "Comment la crise américaine frappe-t-elle le Sénégal et l’AOF ?",
+      "enonce": "Explique en deux paragraphes structurés pourquoi une crise née à la Bourse de New York en 1929 touche durement les paysans et les citadins du Sénégal dans les années 1930, et quelles conséquences politiques elle entraîne.",
       "corrige_etapes": [
-        "1. Cadre politique : Les États-Unis maintiennent et renforcent le système démocratique sous la houlette de F.D. Roosevelt, tandis que l'Allemagne supprime la démocratie pour instaurer une dictature totalitaire sous Hitler.",
-        "2. Méthodes économiques : Le New Deal privilégie les grands travaux civils, la régulation bancaire et la protection sociale (État-providence). L'Allemagne nazie mise sur l'autarcie, le réarmement intensif et la préparation à la guerre.",
-        "3. Finalités : Le New Deal vise à sauver le capitalisme libéral et le bien-être social ; le nazisme vise la soumission totale de la société, l'exclusion raciale et la conquête de l'espace vital (Lebensraum)."
+        "1) Mécanisme de transmission économique et sociale : intégrée à l’économie mondiale par le système colonial de traite, l’AOF exporte surtout des matières premières agricoles, notamment l’arachide au Sénégal. La dépression en Europe fait s’effondrer les cours mondiaux de l’arachide, ruinant les producteurs sénégalais (détérioration des termes de l’échange), alors que l’administration coloniale maintient la pression fiscale (impôt de capitation). En ville (Dakar, Saint-Louis, Rufisque), les maisons de commerce licencient, les salaires chutent et le chômage augmente.",
+        "2) Conséquences politiques : la détresse économique et le durcissement colonial (repli impérial, fiscalité, travail forcé) accentuent la contestation du système colonial, favorisent l’organisation syndicale, les mouvements de grève et l’éveil des revendications politiques africaines."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Comparer le New Deal de Roosevelt et la réponse nazie en Allemagne",
+      "enonce": "Montre dans un texte comparatif les points communs (rôle de l’État) et les oppositions fondamentales (nature du régime, libertés, finalité économique) entre le New Deal aux États-Unis et la politique d’Adolf Hitler en Allemagne.",
+      "corrige_etapes": [
+        "1) Point commun économique : les deux politiques rompent avec le libéralisme du « laisser-faire » en recourant massivement à l’intervention de l’État et aux grands travaux publics pour relancer l’activité et faire baisser le chômage.",
+        "2) Oppositions fondamentales : le New Deal de Roosevelt s’inscrit dans un cadre démocratique respectant les élections, la liberté syndicale et le progrès social (Social Security Act de 1935, aménagement pacifique de la TVA). À l’inverse, le régime nazi d’Hitler (dès 1933) détruit la démocratie, interdit les syndicats, persécute les opposants et les minorités, et oriente toute l’économie vers l’autarcie et le réarmement en vue d’une guerre de conquête."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "Dissertation type BFEM : Origines, mondialisation et conséquences de la crise des années 30",
+      "enonce": "Sujet de dissertation (BFEM) : « Parti de Wall Street en octobre 1929, un krach boursier se transforme en une crise mondiale aux conséquences économiques, sociales et politiques considérables. » Expliquez comment la crise américaine s’est mondialisée (y compris en Afrique), puis analysez les différentes réponses politiques qu’elle a suscitées dans le monde.",
+      "corrige_etapes": [
+        "Analyse du sujet : Deux grandes parties attendues : 1) Du krach de Wall Street à la mondialisation de la Grande Dépression (Europe et colonies d’Afrique/AOF) ; 2) Les réponses opposées à la crise (démocraties avec le New Deal / Front populaire vs montée des régimes fascistes et totalitaires).",
+        "Introduction rédigée : Après une décennie de prospérité apparente aux États-Unis, le krach boursier de Wall Street du 24 octobre 1929 plonge le monde capitaliste dans la plus grave crise économique de l’histoire contemporaine : la Grande Dépression. Loin de rester confinée au territoire américain, cette secousse financière gagne rapidement l’Europe et les empires coloniaux d’Afrique, bouleversant l’équilibre politique de la planète. Comment la crise américaine s’est-elle étendue au reste du monde et quelles réponses politiques a-t-elle engendrées ? Nous étudierons d’abord les mécanismes de la mondialisation de la crise jusqu’en Afrique, puis les solutions divergentes apportées par les démocraties et les régimes autoritaires.",
+        "Développement — Partie I (Du krach de Wall Street à la mondialisation de la crise) : 1) Aux États-Unis : surproduction et spéculation provoquent le « Jeudi noir » (24 octobre 1929), suivi de faillites bancaires, de fermetures d’usines et de 13 millions de chômeurs en 1933. 2) Contagion à l’Europe et au commerce mondial : rapatriement des capitaux américains frappant l’Autriche et l’Allemagne (6 millions de chômeurs en 1932), puis le Royaume-Uni et la France ; généralisation du protectionnisme qui effondre les échanges (seule l’URSS planifiée y échappe). 3) Impact sévère en Afrique et en AOF : effondrement des cours des matières premières (chute du prix de l’arachide au Sénégal), détérioration des termes de l’échange, maintien de l’impôt de capitation, ruine paysanne, chômage dans les villes coloniales (Dakar, Saint-Louis) et repli impérial. Transition : Face à l’ampleur de cette détresse économique et sociale, les États abandonnent le libéralisme classique mais choisissent des voies politiques radicalement opposées.",
+        "Développement — Partie II (Des réponses politiques opposées : New Deal contre fascismes) : 1) La réponse démocratique et sociale : aux États-Unis, F. D. Roosevelt lance en 1933 le New Deal fondé sur l’intervention de l’État (contrôle bancaire, soutien agricole de l’AAA, grands travaux de la TVA, protection sociale du Social Security Act de 1935) ; en France, le Front populaire (1936) adopte d’importantes réformes sociales. 2) La montée des fascismes et des totalitarismes : dans les pays fragilisés, la misère favorise les extrémismes ; Adolf Hitler devient chancelier en Allemagne (30 janvier 1933), détruit la démocratie et relance l’économie par l’autarcie et le réarmement ; Mussolini durcit le fascisme italien (conquête de l’Éthiopie en 1935) et les militaires japonais envahissent la Chine.",
+        "Conclusion rédigée : Ainsi, la crise des années 30 démontre l’interdépendance profonde de l’économie mondiale, reliant le sort de la Bourse de New York à celui des usines d’Europe et des producteurs d’arachide du Sénégal. Si les démocraties américaines et françaises tentent d’y répondre par l’intervention sociale de l’État, la crise porte au pouvoir des régimes fascistes belliqueux en Europe et en Asie, précipitant le monde vers la Seconde Guerre mondiale."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Commentaire de texte historique type BFEM : Discours d’investiture de F. D. Roosevelt (1933)",
+      "enonce": "Document : « La seule chose dont nous devons avoir peur, c’est de la peur elle-même. [...] Les valeurs se sont effondrées à des niveaux fantastiques ; les impôts ont augmenté ; notre capacité de payer a baissé ; les moyens d’échange sont gelés dans les courants commerciaux ; les feuilles mortes des entreprises industrielles jonchent le sol ; les fermiers ne trouvent pas de marchés pour leurs récoltes ; et les économies de tant d’années dans des milliers de familles ont disparu. Plus grave encore, une foule de citoyens sans emploi fait face au sinistre problème de la survie. [...] Notre tâche la plus urgente est de remettre le peuple au travail. Cela peut être accompli en partie par le recrutement direct par le gouvernement lui-même, en traitant cette tâche comme nous traiterions l’urgence d’une guerre. » — Franklin D. Roosevelt, discours d’investiture, 4 mars 1933.\n\nConsignes :\n1. Présente le document (auteur, nature, date, contexte historique).\n2. Relève dans le texte quatre manifestations concrètes de la Grande Dépression aux États-Unis.\n3. Quelle solution originale Roosevelt annonce-t-il à la fin du texte ? Indique deux réalisations concrètes du New Deal et montre en quoi cette réponse diffère de celle adoptée au même moment en Allemagne.",
+      "corrige_etapes": [
+        "1. Présentation et contexte : Il s’agit d’un extrait du discours d’investiture prononcé le 4 mars 1933 par le nouveau président démocrate des États-Unis, Franklin Delano Roosevelt. Le contexte est le pire moment de la Grande Dépression, trois ans et demi après le krach de Wall Street (octobre 1929) : les États-Unis comptent alors environ 13 millions de chômeurs et le système bancaire est au bord de l’effondrement.",
+        "2. Manifestations de la Grande Dépression relevées dans le texte : 1) L’effondrement boursier et la déflation (« les valeurs se sont effondrées ») ; 2) Les faillites bancaires et la ruine des épargnants (« les économies [...] ont disparu ») ; 3) La crise agricole et industrielle (« les feuilles mortes des entreprises industrielles », « les fermiers ne trouvent pas de marchés ») ; 4) Le chômage de masse et la misère (« une foule de citoyens sans emploi fait face au sinistre problème de la survie »).",
+        "3. La solution du New Deal et comparaison avec l’Allemagne : Roosevelt annonce l’intervention directe et massive de l’État fédéral pour créer des emplois (« recrutement direct par le gouvernement »), rompant avec le libéralisme traditionnel. Deux réalisations concrètes : les grands travaux publics (comme la Tennessee Valley Authority — TVA) et les lois sociales/agricoles (AAA, Social Security Act de 1935). Différence avec l’Allemagne : alors qu’Adolf Hitler, arrivé au pouvoir quelques semaines plus tôt (30 janvier 1933), détruit les libertés et relance l’économie par la dictature et le réarmement, Roosevelt choisit de combattre la crise tout en préservant les institutions démocratiques américaines."
       ],
       "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "En quelle année s'est produit le krach boursier de Wall Street ?",
+      "question": "Où et quand éclate le krach boursier déclencheur de la crise des années 30 ?",
       "options": [
-        "1918",
-        "1929",
-        "1936",
-        "1945"
+        "À Londres le 11 novembre 1918",
+        "À Wall Street (New York) le 24 octobre 1929",
+        "À Paris le 14 juillet 1930",
+        "À Berlin le 30 janvier 1933"
       ],
       "correctIndex": 1,
-      "explanation": "Le krach boursier marquant le début de la crise s'est produit le 24 octobre 1929 (Jeudi noir)."
+      "explanation": "Le « Jeudi noir » du 24 octobre 1929 à la Bourse de New York marque le début de la crise."
     },
     {
-      "question": "Quel président américain a mis en place le New Deal ?",
+      "question": "Quel déséquilibre économique majeur fragilise les États-Unis dès avant octobre 1929 ?",
+      "options": [
+        "Une pénurie absolue de charbon et d’acier",
+        "La surproduction agricole et industrielle couplée à une spéculation boursière à crédit",
+        "L’absence totale d’usines modernes",
+        "La fermeture de toutes les banques en 1920"
+      ],
+      "correctIndex": 1,
+      "explanation": "La production dépasse le pouvoir d’achat réel tandis que les achats d’actions à crédit créent une bulle spéculative."
+    },
+    {
+      "question": "Environ combien de chômeurs comptent les États-Unis au pire moment de la dépression en 1933 ?",
+      "options": [
+        "500 000",
+        "2 millions",
+        "Près de 13 millions (environ 25 % de la population active)",
+        "50 millions"
+      ],
+      "correctIndex": 2,
+      "explanation": "Un quart de la population active américaine se retrouve sans emploi en 1933."
+    },
+    {
+      "question": "Comment la crise américaine se propage-t-elle rapidement à l’Europe dès 1931 ?",
+      "options": [
+        "Par l’invasion militaire de l’Europe par les États-Unis",
+        "Par le rapatriement des capitaux américains et le repli protectionniste",
+        "Par la destruction du canal de Panama",
+        "Par la disparition du chemin de fer en Europe"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les banques américaines retirent leurs prêts d’Autriche et d’Allemagne, provoquant des faillites en chaîne."
+    },
+    {
+      "question": "Quel grand pays échappe largement à la dépression capitaliste des années 30 ?",
+      "options": [
+        "L’Allemagne",
+        "Le Royaume-Uni",
+        "L’URSS",
+        "La France"
+      ],
+      "correctIndex": 2,
+      "explanation": "Grâce à son économie planifiée (plans quinquennaux) isolée des marchés capitalistes, l’URSS échappe à la contagion."
+    },
+    {
+      "question": "Comment la crise des années 30 frappe-t-elle particulièrement le Sénégal et l’AOF ?",
+      "options": [
+        "Par la fermeture des mines d’or de Dakar",
+        "Par l’effondrement des cours de l’arachide alors que l’impôt colonial reste lourd",
+        "Par l’indépendance immédiate de l’AOF en 1931",
+        "Par la hausse spectaculaire des revenus paysans"
+      ],
+      "correctIndex": 1,
+      "explanation": "La chute des prix de l’arachide ruine les paysans sénégalais, accentuant l’endettement et le mécontentement colonial."
+    },
+    {
+      "question": "Qu’est-ce que le protectionnisme adopté par de nombreux États dans les années 1930 ?",
+      "options": [
+        "La suppression de tous les droits de douane",
+        "La hausse des barrières douanières pour protéger la production nationale, ce qui effondre le commerce mondial",
+        "L’aide financière gratuite aux colonies africaines",
+        "La création d’une monnaie unique mondiale"
+      ],
+      "correctIndex": 1,
+      "explanation": "En relevant leurs droits de douane, les États divisent par trois le volume du commerce international entre 1929 et 1933."
+    },
+    {
+      "question": "Quel président américain met en œuvre le New Deal à partir de 1933 ?",
       "options": [
         "Herbert Hoover",
-        "Woodrow Wilson",
         "Franklin Delano Roosevelt",
-        "Harry Truman"
-      ],
-      "correctIndex": 2,
-      "explanation": "Franklin Delano Roosevelt est élu en 1932 et met en place le programme de réformes du New Deal."
-    },
-    {
-      "question": "Quelle est la principale caractéristique de la Grande Dépression sur le plan social ?",
-      "options": [
-        "Une pénurie de main-d'œuvre qualifiée",
-        "Une explosion du chômage et de la pauvreté",
-        "Une hausse générale et continue des salaires",
-        "Un exode rural vers les zones industrielles prospères"
+        "Théodore Roosevelt",
+        "Woodrow Wilson"
       ],
       "correctIndex": 1,
-      "explanation": "La crise économique entraîne la faillite des entreprises et une explosion inédite du chômage dans le monde."
+      "explanation": "Élu en novembre 1932, Franklin D. Roosevelt lance le New Deal dès mars 1933."
     },
     {
-      "question": "Comment la crise s'est-elle transmise aux colonies d'Afrique de l'Ouest ?",
+      "question": "Sur quel principe économique repose le New Deal de Roosevelt ?",
       "options": [
-        "Par l'introduction d'une monnaie unique européenne",
-        "Par l'effondrement des prix des produits agricoles exportés",
-        "Par l'arrêt total des liaisons maritimes",
-        "Par l'invasion militaire américaine"
+        "Le retrait complet de l’État de la vie économique",
+        "L’intervention active de l’État (grands travaux, encadrement bancaire, aides sociales)",
+        "La suppression de toute propriété privée",
+        "La conquête militaire de l’Amérique du Sud"
       ],
       "correctIndex": 1,
-      "explanation": "L'économie coloniale étant axée sur l'exportation, la chute de la demande métropolitaine entraîne l'effondrement des cours des matières premières."
+      "explanation": "Le New Deal s’appuie sur l’interventionnisme étatique pour relancer l’emploi et la consommation."
     },
     {
-      "question": "Quel régime politique profite directement de la crise en Allemagne pour s'emparer du pouvoir ?",
+      "question": "Quelle célèbre agence du New Deal aménage la vallée du Tennessee par des barrages et grands travaux ?",
       "options": [
-        "La République de Weimar",
-        "Le Parti communiste",
-        "Le Parti national-socialiste (nazi)",
-        "La monarchie constitutionnelle"
+        "La SDN",
+        "La TVA (Tennessee Valley Authority)",
+        "La CFAO",
+        "La NEP"
       ],
-      "correctIndex": 2,
-      "explanation": "Le NSDAP d'Adolf Hitler exploite le désespoir économique pour accéder légalement au pouvoir en 1933."
+      "correctIndex": 1,
+      "explanation": "La Tennessee Valley Authority (TVA) crée des milliers d’emplois en construisant barrages et centrales électriques."
+    },
+    {
+      "question": "Quelle conséquence politique majeure la crise des années 30 entraîne-t-elle en Allemagne ?",
+      "options": [
+        "La consolidation durable de la République de Weimar",
+        "L’arrivée au pouvoir d’Adolf Hitler et du parti nazi le 30 janvier 1933",
+        "L’adhésion de l’Allemagne au New Deal américain",
+        "Le retour immédiat de la monarchie parlementaire"
+      ],
+      "correctIndex": 1,
+      "explanation": "Avec 6 millions de chômeurs, la détresse sociale favorise l’ascension électorale du parti nazi et la nomination d’Hitler en 1933."
+    },
+    {
+      "question": "Quel gouvernement mène en France en 1936 une réponse démocratique et sociale à la crise ?",
+      "options": [
+        "Le Directoire",
+        "Le Front populaire",
+        "La Triple Alliance",
+        "Le régime de Vichy"
+      ],
+      "correctIndex": 1,
+      "explanation": "Dirigé par Léon Blum, le Front populaire adopte en 1936 les congés payés et la semaine de 40 heures."
     }
   ],
   "fiche_memo": [
-    "Le krach de Wall Street a lieu le 24 octobre 1929 ('Jeudi noir').",
-    "La surproduction et la spéculation boursière sont les causes principales du krach.",
-    "La Grande Dépression se caractérise par la faillite des banques, la baisse des prix et l'explosion du chômage.",
-    "Les colonies fournisseuses de matières premières subissent de plein fouet la chute des cours mondiaux.",
-    "Le New Deal de Roosevelt (1933) est une réponse démocratique fondée sur l'intervention de l'État.",
-    "En Europe, la crise favorise la montée des régimes totalitaires et fascistes, notamment en Allemagne avec l'arrivée d'Hitler au pouvoir."
+    "24 octobre 1929 (« Jeudi noir ») : krach boursier de Wall Street causé par la surproduction et la spéculation à crédit.",
+    "Grande Dépression aux États-Unis : faillites bancaires, effondrement industriel, 13 millions de chômeurs en 1933 (25 % des actifs).",
+    "Mondialisation (dès 1931) : rapatriement des capitaux américains (crise en Autriche et en Allemagne) et protectionnisme qui effondre le commerce mondial (exception : l’URSS).",
+    "Impact en Afrique et en AOF (Sénégal) : chute brutale des cours de l’arachide et des matières premières, détérioration des termes de l’échange, maintien de l’impôt de capitation, chômage urbain et éveil syndical.",
+    "1933 : New Deal de Franklin D. Roosevelt aux États-Unis : intervention de l’État (contrôle bancaire, AAA, grands travaux de la TVA, Social Security Act de 1935) dans un cadre démocratique.",
+    "1936 : Front populaire en France (congés payés, 40 heures).",
+    "Montée des fascismes : Hitler nommé chancelier en Allemagne (30 janvier 1933), durcissement de Mussolini en Italie (Éthiopie, 1935), militarisme japonais (Chine).",
+    "Conséquence ultime : autarcie, réarmement et agressions des régimes fascistes mènent directement à la Seconde Guerre mondiale."
   ],
   "lexique": [
     {
       "terme": "Krach boursier",
-      "definition": "Effondrement brutal et soudain des cours des actions sur une bourse des valeurs."
+      "definition": "Chute brutale et massive des cours des actions à la Bourse, comme le « Jeudi noir » du 24 octobre 1929 à Wall Street."
+    },
+    {
+      "terme": "Spéculation",
+      "definition": "Achat de titres financiers ou de biens dans le seul but de les revendre rapidement plus cher pour réaliser un profit."
     },
     {
       "terme": "Grande Dépression",
-      "definition": "Période de récession économique mondiale sévère débutant en 1929 et s'étendant sur les années 1930."
+      "definition": "Grave crise économique et sociale mondiale des années 1930 marquée par la chute de la production, la déflation et le chômage de masse."
+    },
+    {
+      "terme": "Déflation",
+      "definition": "Baisse générale et prolongée des prix et des revenus, freinant l’investissement et aggravant le chômage."
+    },
+    {
+      "terme": "Protectionnisme",
+      "definition": "Politique visant à limiter les importations par des droits de douane élevés afin de protéger l’économie nationale."
+    },
+    {
+      "terme": "Économie de traite",
+      "definition": "Système économique colonial fondé sur l’exportation de matières premières brutes (comme l’arachide au Sénégal) et l’importation de produits manufacturés."
+    },
+    {
+      "terme": "Impôt de capitation",
+      "definition": "Impôt colonial personnel payé en argent par chaque adulte soumis, devenu écrasant pour les paysans d’AOF pendant la crise."
     },
     {
       "terme": "New Deal",
-      "definition": "Ensemble de programmes économiques et sociaux mis en place aux États-Unis par F.D. Roosevelt pour surmonter la crise."
+      "definition": "Programme d’intervention économique et sociale lancé par Franklin D. Roosevelt en 1933 pour sortir les États-Unis de la dépression."
     },
     {
-      "terme": "Surproduction",
-      "definition": "Situation où la production de biens dépasse la demande solvable sur le marché, provoquant la chute des prix."
+      "terme": "Fascisme",
+      "definition": "Régime politique dictatorial, ultranationaliste, militariste et antidémocratique (Italie de Mussolini, Allemagne nazie d’Hitler)."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Date clé",
+      "front": "Que se passe-t-il le 24 octobre 1929 à New York ?",
+      "back": "Le « Jeudi noir » : la bulle spéculative éclate à Wall Street, déclenchant un krach boursier qui entraîne faillites bancaires et Grande Dépression."
     },
     {
-      "terme": "Totalitarisme",
-      "definition": "Régime politique dans lequel l'État exerce un contrôle total sur la société, l'économie et la vie privée des citoyens."
+      "tag": "Mécanisme",
+      "front": "Comment la crise américaine devient-elle mondiale dès 1931 ?",
+      "back": "Les banques américaines rapatrient leurs capitaux prêtés à l’Europe (frappant l’Autriche et l’Allemagne) et les États adoptent le protectionnisme, effondrant le commerce mondial."
     },
     {
-      "terme": "Autarcie",
-      "definition": "Système économique visant à l'autosuffisance d'un pays par la réduction maximale de ses échanges extérieurs."
+      "tag": "Sénégal / AOF",
+      "front": "Quelles sont les conséquences de la crise des années 30 au Sénégal ?",
+      "back": "Effondrement du prix de l’arachide, ruine des paysans écrasés par l’impôt de capitation, chômage dans les villes (Dakar, Saint-Louis) et essor des revendications syndicales."
+    },
+    {
+      "tag": "États-Unis",
+      "front": "Quelles sont les grandes mesures du New Deal de Roosevelt (1933) ?",
+      "back": "Encadrement des banques, soutien aux fermiers (AAA), grands travaux publics (TVA) et lois sociales (Social Security Act de 1935) pour relancer l’emploi en démocratie."
+    },
+    {
+      "tag": "Europe",
+      "front": "Quel lien existe-t-il entre la crise de 1929 et l’arrivée d’Hitler au pouvoir ?",
+      "back": "La crise porte le chômage à 6 millions en Allemagne en 1932, discrédite la République de Weimar et favorise l’ascension du parti nazi jusqu’à la nomination d’Hitler le 30 janvier 1933."
+    },
+    {
+      "tag": "Exception",
+      "front": "Pourquoi l’URSS échappe-t-elle à la crise capitaliste de 1929 ?",
+      "back": "Son économie planifiée (premier plan quinquennal lancé en 1928) est coupée des bourses et des capitaux occidentaux."
     }
   ],
   "metadata_future": {
     "wolof_pret": false
-  },
-  "partie": "Programme officiel",
-  "resume_court": "Étude de la crise économique mondiale née du krach de 1929, de ses répercussions sociales et coloniales, ainsi que des réponses démocratiques (New Deal) et autoritaires (totalitarismes) qui s'en suivirent."
+  }
 }

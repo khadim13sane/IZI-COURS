@@ -1,73 +1,141 @@
 {
   "id": "3eme-hist-10-imperialisme-japonais",
   "niveau": "3eme",
-  "serie": "Tronc Commun",
+  "serie": "Collège — BFEM",
   "matiere": "histoire",
   "numero_chapitre": 10,
   "titre_chapitre": "L’impérialisme japonais",
   "duree_heures": 4,
+  "partie": "Partie 3 : L’impérialisme dans le reste du monde",
+  "resume_court": "Étude de la modernisation fulgurante du Japon sous l’ère Meiji (1868), des causes économiques et démographiques de son expansionnisme, de ses victoires militaires (1895, 1905) et de la portée mondiale de son ascension.",
   "objectifs_pedagogiques": [
-    "Expliquer comment les réformes de l’ère Meiji (1868) ont modernisé le Japon",
-    "Analyser les causes économiques et démographiques de l’expansionnisme japonais",
-    "Retracer les étapes de l’expansion en Asie (guerres contre la Chine en 1895 et la Russie en 1905, annexion de la Corée)"
+    "Expliquer comment l’ouverture forcée de 1853 et les réformes de l’ère Meiji (1868) ont transformé le Japon féodal en puissance industrielle et militaire moderne.",
+    "Analyser les causes économiques, démographiques, stratégiques et idéologiques de l’impérialisme japonais.",
+    "Retracer les grandes étapes de l’expansion japonaise en Asie orientale (guerre sino-japonaise de 1894-1895, guerre russo-japonaise de 1904-1905, Mandchourie, annexion de la Corée en 1910).",
+    "Mesurer la portée géopolitique et psychologique mondiale de la victoire japonaise de 1905 face à la Russie.",
+    "Traiter avec rigueur une dissertation ou un commentaire de texte BFEM sur l’impérialisme japonais."
   ],
   "prerequis": [
-    "La révolution industrielle en Europe au XIXe siècle",
-    "L'expansion coloniale européenne en Asie et en Afrique"
+    "La révolution industrielle et le développement du capitalisme au XIXe siècle.",
+    "Les mécanismes généraux de l’impérialisme colonial européen.",
+    "La situation géopolitique de l’Asie orientale (affaiblissement de la Chine des Qing au XIXe siècle)."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Quel événement de 1853 contraint le Japon à sortir de sa politique d’isolement (sakoku) ?",
+      "options": [
+        "La bataille de Tsushima",
+        "L’arrivée de la flotte américaine du commodore Matthew Perry",
+        "La conférence de Berlin",
+        "La révolte des Cipayes"
+      ],
+      "correctIndex": 1,
+      "explanation": "En 1853, les navires de guerre américains du commodore Perry forcent le Japon à ouvrir ses ports au commerce occidental."
+    },
+    {
+      "question": "En quelle année débute la Restauration Meiji au Japon ?",
+      "options": [
+        "1853",
+        "1868",
+        "1889",
+        "1905"
+      ],
+      "correctIndex": 1,
+      "explanation": "En 1868, l’empereur Mutsuhito récupère le pouvoir effectif et inaugure l’ère Meiji (« gouvernement éclairé »)."
+    },
+    {
+      "question": "Contre quelle puissance européenne le Japon remporte-t-il une victoire historique en 1904-1905 ?",
+      "options": [
+        "La France",
+        "La Grande-Bretagne",
+        "La Russie",
+        "L’Allemagne"
+      ],
+      "correctIndex": 2,
+      "explanation": "La guerre russo-japonaise (1904-1905) se conclut par une victoire éclatante du Japon, première défaite militaire moderne d’une grande puissance européenne face à un pays asiatique."
+    }
   ],
   "sections": [
     {
-      "titre": "1. L’ère Meiji : la modernisation éclair du Japon (1868-1912)",
+      "titre": "1. De l’isolement féodal à la révolution Meiji (1868-1912)",
       "explication_complete": [
-        "Jusqu'au milieu du XIXe siècle, le Japon vit sous le régime féodal des shoguns de la dynastie Tokugawa et pratique une politique d'isolement volontaire, le sakoku, le protégeant des influences extérieures. En 1853, l'arrivée brutale des navires de guerre américains du commodore Matthew Perry force le Japon à s'ouvrir au commerce international par la signature de traités inégaux, menaçant sa souveraineté à l'instar de la Chine affaiblie par les guerres de l'opium.",
-        "Face à cette humiliation, une révolution politique éclate en 1868, connue sous le nom de Restauration Meiji. Le jeune empereur Mutsuhito récupère le pouvoir effectif des mains du shogun et insuffle une politique de modernisation rapide résumée par la devise nationale : Fukoku Kyohei, qui signifie enrichir le pays et renforcer l'armée. Le Japon se lance alors dans une mutation structurelle sans précédent dans l'histoire moderne.",
-        "Sur le plan politique et institutionnel, le féodalisme est aboli au profit d'un État centralisé moderne. En 1889, une constitution inspirée du modèle prussien est octroyée, instaurant un parlement bicaméral tout en maintenant un pouvoir exécutif fort aux mains de l'empereur et de son conseil. L'armée et la marine sont totalement réorganisées sur les modèles occidentaux, avec l'introduction du service militaire obligatoire.",
-        "Sur le plan économique et social, l'État finance la création d'infrastructures de transport, notamment les chemins de fer, et favorise l'émergence de conglomérats industriels et financiers puissants appelés zaibatsu, tels que Mitsubishi ou Mitsui. L'enseignement devient obligatoire et généralisé, permettant de former rapidement une main-d'œuvre qualifiée et de diffuser l'idéologie nationaliste."
+        "Jusqu’au milieu du XIXe siècle, le Japon est un pays féodal gouverné par le shogun de la dynastie Tokugawa, tandis que l’empereur n’exerce qu’un rôle symbolique. Depuis le XVIIe siècle, l’archipel pratique une politique d’isolement volontaire appelée sakoku, fermant ses ports aux étrangers pour préserver son ordre social. Ce système s’effondre brutalement en 1853 lorsque les navires de guerre américains du commodore Matthew Perry pénètrent dans la baie d’Edo (Tokyo) et imposent par la menace l’ouverture commerciale du pays, bientôt suivie de traités inégaux avec les puissances européennes. Craignant de subir le même sort humiliant que la Chine vaincue lors des guerres de l’opium, de jeunes samouraïs réformateurs renversent le shogunat en 1868.",
+        "Cette révolution politique porte le nom de Restauration Meiji (« gouvernement éclairé ») sous l’autorité du jeune empereur Mutsuhito (1868-1912). Les dirigeants adoptent une ligne directrice claire : « Enrichir le pays, renforcer l’armée » (Fukoku Kyohei), en empruntant les sciences, les techniques et les institutions de l’Occident tout en conservant l’identité et la discipline japonaises (Wakon Yosai). En quelques décennies, le Japon abolit les privilèges féodaux des seigneurs (daimyos) et des samouraïs, unifie le territoire, installe sa capitale à Tokyo et adopte en 1889 une Constitution inspirée du modèle prussien qui crée un Parlement (la Diète) tout en maintenant un pouvoir fort autour de l’empereur.",
+        "La transformation économique, éducative et militaire est spectaculaire. L’État crée une monnaie nationale (le yen), une banque centrale, des voies ferrées, des usines modèles et un réseau télégraphique, avant de confier de grandes entreprises à des conglomérats familiaux puissants appelés zaibatsu (Mitsubishi, Mitsui, Sumitomo). L’école primaire devient obligatoire dès 1872, permettant d’alphabétiser massivement la population et de former ingénieurs, ouvriers et soldats. L’armée est modernisée sur le modèle allemand avec le service militaire obligatoire, et la marine est bâtie sur le modèle britannique. En moins de quarante ans, le Japon réussit l’unique révolution industrielle autonome hors d’Europe et d’Amérique du Nord."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "La devise de l'ère Meiji",
-          "contenu": "La modernisation du Japon repose sur le triptyque : 'Esprit japonais, savoir-faire occidental' (Wakon Yosai). Il s'agit d'assimiler les technologies et les sciences européennes tout en préservant l'identité culturelle et la soumission sacrée à l'empereur."
+          "titre": "Les deux devises clés de l’ère Meiji",
+          "contenu": "1) Fukoku Kyohei (« Enrichir le pays, renforcer l’armée ») résume l’objectif économique et militaire. 2) Wakon Yosai (« Esprit japonais, savoir-faire occidental ») résume la méthode : adopter la modernité technique sans perdre l’identité nationale."
         },
         {
           "type": "EXEMPLE_RESOLU",
-          "titre": "Les zaibatsu",
-          "contenu": "Ces grands monopoles industriels et financiers contrôlés par des familles alliées au pouvoir politique ont permis de concentrer les capitaux nécessaires pour doter rapidement le Japon d'une industrie lourde compétitive sur le plan international."
+          "titre": "Le rôle moteur de l’État et des zaibatsu",
+          "contenu": "Ne disposant pas encore d’une grande bourgeoisie industrielle en 1868, l’État Meiji finance d’abord les infrastructures (chemins de fer, chantiers navals, filatures), puis les vend à bas prix à de puissants groupes familiaux, les zaibatsu, qui propulsent le Japon parmi les grandes puissances industrielles."
         }
       ],
       "formules": []
     },
     {
-      "titre": "2. Les moteurs de l’impérialisme japonais",
+      "titre": "2. Les causes de l’impérialisme japonais",
       "explication_complete": [
-        "La modernisation fulgurante de l'archipel nippon s'accompagne de contraintes structurelles majeures qui poussent le pays vers l'expansionnisme extérieur. Le Japon est un pays insulaire pauvre en ressources naturelles et en matières premières indispensables au fonctionnement de son industrie lourde naissante, telles que le charbon, le fer et le pétrole.",
-        "Sur le plan démographique, les réformes sanitaires et l'amélioration des conditions de vie provoquent une explosion démographique rapide. La population passe d'environ 35 millions d'habitants au début de l'ère Meiji à plus de 50 millions au début du XXe siècle, créant une surpopulation rurale et une pression sur les terres arables limitées du territoire national.",
-        "Pour résoudre ces goulots d'étranglement économiques et démographiques, les dirigeants japonais adoptent la doctrine de l'expansion territoriale. Inspirés par les méthodes impérialistes des puissances occidentales en Asie et en Afrique, ils estiment que la survie et la puissance de la nation exigent la constitution d'un empire colonial capable de fournir des débouchés commerciaux, des matières premières et des terres de peuplement.",
-        "Cette politique expansionniste est également motivée par un nationalisme exacerbé et par la volonté de faire du Japon la puissance hégémonique incontestée de l'Asie orientale, capable de chasser les impérialismes occidentaux du continent et de s'affirmer comme le leader incontesté de la sphère asiatique."
-      ],
-      "encadres": [
-        {
-          "type": "ATTENTION",
-          "titre": "Ne pas confondre impérialisme et simple commerce",
-          "contenu": "L'impérialisme japonais ne se limite pas à des échanges inégaux ; il implique une domination politique, militaire et économique directe par la force des armes et l'annexion de territoires étrangers."
-        }
-      ],
-      "formules": []
-    },
-    {
-      "titre": "3. Portée mondiale de la victoire de 1905",
-      "explication_complete": [
-        "La volonté expansionniste du Japon se heurte inévitablement aux empires voisins, la Chine et la Russie, tous deux intéressés par la péninsule coréenne et la Mandchourie. La première confrontation majeure a lieu lors de la guerre sino-japonaise de 1894-1895. L'armée et la marine modernes du Japon écrasent les forces de la dynastie Qing, obtenant l'annexion de Taïwan, des îles Pescadores et la reconnaissance de l'indépendance de la Corée.",
-        "Le conflit le plus décisif survient en 1904-1905 avec la guerre russo-japonaise. Opposé à l'immense Empire russe pour le contrôle de la Mandchourie et de la Corée, le Japon surprend le monde entier en détruisant la flotte russe de Port-Arthur et en infligeant une défaite écrasante aux troupes tsaristes lors de la bataille de Moukden, puis de la flotte de la Baltique à Tsushima.",
-        "Le Traité de Portsmouth, signé en 1905 sous l'égide du président américain Theodore Roosevelt, consacre la victoire du Japon. Celui-ci obtient le contrôle de la Mandchourie méridionale, la moitié sud de l'île de Sakhaline et un protectorat de fait sur la Corée, qui est formellement annexée en 1910.",
-        "La portée de cette victoire est considérable à l'échelle mondiale. Pour la première fois de l'époque contemporaine, une nation non blanche et non européenne bat militairement une grande puissance européenne. Cet événement brise le mythe de l'invincibilité de l'homme blanc et constitue une source d'inspiration majeure pour les mouvements nationalistes naissants à travers le monde colonisé, y compris en Asie et en Afrique."
+        "La réussite rapide de l’industrialisation place le Japon face à des contraintes géographiques et économiques pressantes qui nourrissent son expansionnisme. L’archipel nippon est un pays montagneux, étroit et très pauvre en matières premières indispensables à l’industrie lourde et à l’armement : il manque cruellement de fer, de charbon de qualité, de pétrole et de coton. En même temps, la production croissante de ses usines textiles et métallurgiques exige des marchés extérieurs sûrs pour écouler ses marchandises.",
+        "À ces besoins économiques s’ajoute une forte pression démographique. Grâce aux progrès de l’hygiène, de la médecine et de l’agriculture, la population japonaise passe d’environ 35 millions d’habitants en 1868 à plus de 50 millions en 1912. Les terres cultivables étant limitées, les campagnes souffrent de surpopulation. Les dirigeants japonais envisagent alors la conquête de territoires voisins sur le continent asiatique (Corée, Mandchourie) comme des colonies de peuplement capables d’accueillir les paysans japonais et de fournir du riz et des minerais.",
+        "Enfin, l’impérialisme japonais obéit à des raisons stratégiques et idéologiques. Pour échapper définitivement à la menace occidentale et faire réviser les traités inégaux, le Japon estime devoir sécuriser son voisinage immédiat — la péninsule coréenne étant décrite par les militaires comme un « poignard pointé vers le cœur du Japon ». L’école et l’armée diffusent un nationalisme ardent, fondé sur le culte sacré de l’empereur et sur l’idée que le Japon a pour mission de devenir le guide de l’Asie orientale face aux empires européens."
       ],
       "encadres": [
         {
           "type": "METHODE",
-          "titre": "Analyser la portée d'un événement historique en dissertation",
-          "contenu": "Pour traiter de la victoire de 1905, il faut toujours structurer l'analyse en deux volets : les conséquences géopolitiques régionales immédiates (hégémonie japonaise en Asie) et la portée psychologique et mondiale à long terme (éveil des nationalismes anti-coloniaux)."
+          "titre": "Classer les causes de l’impérialisme japonais au BFEM",
+          "contenu": "Organisez toujours votre explication en trois axes complémentaires : 1) Causes économiques (manque de matières premières et recherche de débouchés) ; 2) Causes démographiques (surpopulation et besoin de terres) ; 3) Causes stratégiques et nationalistes (sécurité régionale et volonté de puissance)."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Comparer avec l’impérialisme européen",
+          "contenu": "Les moteurs économiques du Japon ressemblent à ceux de l’Europe industrielle, mais sa motivation initiale est aussi défensive : devenir une puissance impérialiste pour ne pas devenir une colonie."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "3. Les grandes étapes de l’expansion japonaise en Asie (1894-1910)",
+      "explication_complete": [
+        "L’expansion territoriale japonaise commence par un affrontement avec l’Empire chinois affaibli pour le contrôle de la Corée. Lors de la guerre sino-japonaise (1894-1895), l’armée et la flotte modernes du Japon écrasent rapidement les forces de la dynastie Qing sur terre et sur mer. Par le traité de Shimonoseki (avril 1895), la Chine doit reconnaître la fin de sa suzeraineté sur la Corée, verser une lourde indemnité de guerre et céder au Japon l’île de Taïwan (Formose), les îles Pescadores et la presqu’île du Liaodong en Mandchourie méridionale. Toutefois, l’intervention diplomatique conjointe de la Russie, de la France et de l’Allemagne oblige le Japon à rétrocéder le Liaodong, créant une vive frustration à Tokyo.",
+        "La rivalité se concentre alors entre le Japon et l’Empire russe, qui étend son influence en Mandchourie (grâce au chemin de fer et au port libre de glaces de Port-Arthur) et convoite la Corée. Assuré de la neutralité bienveillante de la Grande-Bretagne depuis l’alliance anglo-japonaise de 1902, le Japon déclenche la guerre russo-japonaise (1904-1905) par une attaque surprise sur Port-Arthur. À la stupéfaction générale, les forces japonaises remportent une série de victoires décisives : prise de Port-Arthur, victoire terrestre de Moukden en Mandchourie, et surtout anéantissement de la flotte russe de la Baltique lors de la bataille navale de Tsushima en mai 1905.",
+        "Épuisés financièrement et confrontés à une révolution intérieure en Russie, les deux belligérants signent le traité de Portsmouth (septembre 1905) sous la médiation du président américain Theodore Roosevelt. Le Japon récupère Port-Arthur et le contrôle économique de la Mandchourie méridionale (notamment le chemin de fer sud-mandchourien), obtient la moitié sud de l’île de Sakhaline et reçoit les mains libres en Corée. Dès 1905, il impose un protectorat sur la Corée avant de l’annexer formellement en 1910. Plus tard, dans les années 1930, cette dynamique impérialiste culminera avec l’invasion totale de la Mandchourie (1931) puis de la Chine (1937)."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "La chronologie incontournable des conquêtes japonaises",
+          "contenu": "1894-1895 : Guerre sino-japonaise (traité de Shimonoseki -> Taïwan). 1904-1905 : Guerre russo-japonaise (Tsushima, traité de Portsmouth -> Mandchourie du Sud, Sakhaline du Sud, protectorat sur la Corée). 1910 : Annexion officielle de la Corée."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "L’importance stratégique de la Mandchourie",
+          "contenu": "Riche en charbon, en fer et en terres agricoles fertiles, la Mandchourie représente pour le Japon la réponse directe à sa pauvreté en matières premières et à sa croissance démographique."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "4. La portée mondiale de la victoire japonaise de 1905",
+      "explication_complete": [
+        "La victoire du Japon sur la Russie en 1905 constitue un véritable séisme géopolitique et psychologique à l’échelle planétaire. Sur le plan diplomatique et militaire, le Japon entre officiellement dans le club très fermé des grandes puissances mondiales aux côtés des États européens et des États-Unis. Il obtient la révision définitive des anciens traités inégaux, devient la puissance dominante en Asie orientale et inquiète désormais les États-Unis dans le Pacifique. En Russie, l’humiliation de la défaite accélère la crise du régime tsariste et déclenche la révolution russe de 1905.",
+        "Mais la conséquence la plus profonde de 1905 est psychologique et anticoloniale. Pour la première fois depuis le début de l’expansion européenne moderne, une nation asiatique et non blanche bat militairement, sur terre comme sur mer, une grande puissance impériale européenne. Le mythe raciste de l’invincibilité de l’homme blanc et de la supériorité naturelle de l’Occident vole en éclats. La nouvelle de Tsushima et de Portsmouth se répand rapidement dans la presse du monde colonisé.",
+        "En Asie (Inde, Chine, Indochine, Indonésie), dans le monde arabe et jusqu’en Afrique, les jeunes intellectuels et les premiers mouvements nationalistes y puisent un immense espoir : l’exemple japonais prouve que la domination européenne n’est pas une fatalité et qu’un peuple non européen peut rattraper son retard scientifique et militaire pour défendre sa souveraineté. Paradoxalement, tout en inspirant l’éveil des peuples colonisés, le Japon impose lui-même une domination coloniale très dure et assimilatrice aux peuples qu’il soumet, en particulier aux Coréens."
+      ],
+      "encadres": [
+        {
+          "type": "ATTENTION",
+          "titre": "Le double visage du modèle japonais après 1905",
+          "contenu": "Veillez à nuancer votre analyse au BFEM : la victoire de 1905 inspire les luttes anticoloniales en brisant le mythe de l’invincibilité européenne, mais le Japon lui-même se comporte en colonisateur brutal en Corée et en Mandchourie."
+        },
+        {
+          "type": "METHODE",
+          "titre": "Analyser la portée d’un événement historique",
+          "contenu": "Pour expliquer la portée de 1905, distinguez trois échelles : 1) Échelle régionale (hégémonie japonaise en Asie orientale) ; 2) Échelle européenne (affaiblissement de la Russie tsariste) ; 3) Échelle mondiale (éveil des nationalismes dans les colonies d’Asie et d’Afrique)."
         }
       ],
       "formules": []
@@ -77,157 +145,295 @@
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Les réformes politiques de l'ère Meiji",
-      "enonce": "Citez et expliquez brièvement deux réformes majeures entreprises par l'empereur Mutsuhito à partir de 1868 pour moderniser les structures politiques et militaires du Japon.",
+      "titre": "Identifier les réformes de l’ère Meiji",
+      "enonce": "Classez les réformes suivantes de l’ère Meiji (1868-1912) en trois domaines (politique, économique, militaire et éducatif) : 1. Abolition du système féodal ; 2. Création des zaibatsu et du yen ; 3. Constitution de 1889 ; 4. Service militaire obligatoire ; 5. École primaire obligatoire en 1872 ; 6. Construction de chemins de fer et d’usines modèles.",
       "corrige_etapes": [
-        "Étape 1 : Identifier la nature des réformes Meiji dans le domaine politique et militaire.",
-        "Étape 2 : Citer l'abolition du système féodal et l'adoption de la Constitution de 1889 inspirée du modèle prussien.",
-        "Étape 3 : Expliquer la création d'une armée nationale moderne basée sur le service militaire obligatoire pour remplacer les anciens samouraïs."
+        "Domaine politique : 1. Abolition du système féodal ; 3. Constitution de 1889 instaurant un Parlement tout en maintenant un pouvoir impérial fort.",
+        "Domaine économique : 2. Création des zaibatsu et du yen ; 6. Construction de chemins de fer et d’usines modèles.",
+        "Domaine militaire et éducatif : 4. Service militaire obligatoire et modernisation de l’armée/marine ; 5. École primaire obligatoire en 1872 pour alphabétiser et former des cadres."
       ],
       "necessite_schema": false
     },
     {
       "numero": 2,
       "type": "Application",
-      "titre": "Les causes de l'expansionnisme",
-      "enonce": "Dans le cadre de l'expansionnisme japonais, montrez comment la géographie et la démographie ont agi comme des moteurs de conquête.",
+      "titre": "Reconstituer la chronologie de l’impérialisme japonais",
+      "enonce": "Remettez dans l’ordre chronologique les événements suivants en indiquant leur date et leur signification principale : a) Annexion formelle de la Corée ; b) Traité de Shimonoseki ; c) Arrivée du commodore Perry ; d) Bataille de Tsushima et traité de Portsmouth ; e) Début de la Restauration Meiji.",
       "corrige_etapes": [
-        "Étape 1 : Mettre en évidence la pauvreté du sol japonais en matières premières indispensables à l'industrialisation.",
-        "Étape 2 : Analyser la forte croissance démographique créant une surpopulation nationale.",
-        "Étape 3 : Conclure que ces contraintes ont poussé l'État à rechercher des ressources et des terres à l'extérieur par la conquête."
+        "1. 1853 — c) Arrivée du commodore Perry : fin forcée de l’isolement (sakoku) et ouverture commerciale du Japon.",
+        "2. 1868 — e) Début de la Restauration Meiji : chute du shogunat, retour au pouvoir de l’empereur Mutsuhito et début de la modernisation.",
+        "3. 1895 — b) Traité de Shimonoseki : fin de la guerre sino-japonaise, le Japon obtient Taïwan.",
+        "4. 1905 — d) Bataille de Tsushima et traité de Portsmouth : victoire du Japon sur la Russie, contrôle de la Mandchourie du Sud et protectorat sur la Corée.",
+        "5. 1910 — a) Annexion formelle de la Corée : intégration complète de la péninsule dans l’Empire du Japon."
       ],
       "necessite_schema": false
     },
     {
       "numero": 3,
       "type": "Approfondissement",
-      "titre": "La guerre russo-japonaise de 1904-1905",
-      "enonce": "Analysez les causes et les conséquences géopolitiques de la guerre russo-japonaise de 1904-1905 pour le Japon et pour l'équilibre mondial.",
+      "titre": "Expliquer le lien entre modernisation Meiji et impérialisme",
+      "enonce": "Dans un paragraphe argumenté, expliquez comment la modernisation industrielle réussie sous l’ère Meiji a conduit le Japon à adopter une politique impérialiste en Asie.",
       "corrige_etapes": [
-        "Étape 1 : Préciser les rivalités entre la Russie et le Japon pour le contrôle de la Mandchourie et de la Corée.",
-        "Étape 2 : Exposer le déroulement succinct de la guerre marqué par les victoires japonaises terrestres et navales (Tsushima).",
-        "Étape 3 : Détailler les clauses du traité de Portsmouth et la portée historique mondiale de la défaite d'une puissance européenne par un pays asiatique."
+        "Rappeler que l’industrialisation rapide (zaibatsu, industrie lourde, textile) crée des besoins massifs en charbon, fer, pétrole et débouchés commerciaux que le petit archipel japonais ne peut satisfaire seul.",
+        "Ajouter le facteur démographique : la modernisation sanitaire et économique provoque une forte croissance de la population (de 35 à plus de 50 millions), créant un manque de terres arables.",
+        "Montrer le facteur militaire et nationaliste : la nouvelle armée moderne et la volonté de sécuriser la Corée et la Mandchourie poussent le Japon à imiter les puissances coloniales occidentales par la conquête."
       ],
-      "necessite_schema": true,
-      "description_schema": "Carte schématique de l'Asie orientale montrant les zones d'expansion du Japon entre 1895 et 1910 (Taïwan, Corée, Mandchourie méridionale)."
+      "necessite_schema": false
     },
     {
       "numero": 4,
-      "type": "Sujet_Examen",
-      "titre": "Dissertation historique sur l'impérialisme japonais",
-      "enonce": "En vous appuyant sur vos connaissances, vous montrerez comment le Japon est passé d'un pays isolé et menacé par l'Occident au statut de grande puissance impérialiste en Asie entre 1868 et 1910.",
+      "type": "Approfondissement",
+      "titre": "Analyser le paradoxe de la victoire de 1905",
+      "enonce": "Pourquoi dit-on que la victoire japonaise de 1905 contre la Russie a eu une portée à la fois libératrice sur le plan psychologique pour les peuples colonisés et impérialiste sur le plan géopolitique ?",
       "corrige_etapes": [
-        "Étape 1 : Introduction posant le contexte de l'isolement (sakoku), le choc de l'arrivée américaine en 1853 et la problématique de la transformation rapide du pays.",
-        "Étape 2 : Première partie sur la révolution de l'ère Meiji et la modernisation éclair politique, économique et militaire.",
-        "Étape 3 : Deuxième partie sur les motivations de l'impérialisme (besoin de matières premières, démographie, nationalisme).",
-        "Étape 4 : Troisième partie sur les étapes de l'expansion militaire (guerres de 1895 et 1905, annexion de la Corée en 1910).",
-        "Étape 5 : Conclusion résumant la trajectoire unique du Japon et sa portée mondiale."
+        "Aspect psychologique libérateur : pour la première fois, un pays non européen bat militairement une grande puissance européenne ; cela brise le mythe de l’invincibilité occidentale et encourage l’éveil des mouvements nationalistes en Asie et en Afrique.",
+        "Aspect impérialiste concret : loin de libérer ses voisins asiatiques, le Japon profite de sa victoire pour imposer son contrôle en Mandchourie méridionale et annexer brutalement la Corée en 1910.",
+        "Conclure sur cette ambivalence qui caractérise l’impérialisme japonais au début du XXe siècle."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "Dissertation BFEM : Du Japon isolé à la puissance impérialiste (1868-1910)",
+      "enonce": "Sujet de dissertation (BFEM) : En moins d’un demi-siècle, le Japon est passé du statut de pays féodal menacé par l’Occident à celui de grande puissance impérialiste en Asie. Après avoir expliqué les réformes de l’ère Meiji, vous analyserez les causes et les étapes de l’expansion japonaise jusqu’en 1910, puis vous montrerez la portée mondiale de la victoire de 1905.",
+      "corrige_etapes": [
+        "Introduction : Rappeler le choc de 1853 (commodore Perry) mettant fin au sakoku. Poser la problématique : comment le Japon a-t-il réussi sa modernisation éclair et comment celle-ci a-t-elle débouché sur un impérialisme conquérant ? Annoncer le plan en trois parties.",
+        "Partie I — La modernisation éclair de l’ère Meiji (1868-1912) : Restauration de l’empereur Mutsuhito, abolition de la féodalité, Constitution de 1889, rôle de l’État et des zaibatsu, école obligatoire, armée et marine modernes (devise Fukoku Kyohei).",
+        "Partie II — Causes et étapes de l’impérialisme japonais : Causes économiques (manque de matières premières, débouchés), démographiques (surpopulation) et stratégiques. Étapes : guerre sino-japonaise (1894-1895, traité de Shimonoseki, Taïwan), guerre russo-japonaise (1904-1905, Moukden, Tsushima, traité de Portsmouth, Mandchourie du Sud), annexion de la Corée (1910).",
+        "Partie III — La portée mondiale de 1905 : Entrée du Japon parmi les grandes puissances, crise en Russie, fin du mythe de l’invincibilité européenne et espoir pour les mouvements anticoloniaux d’Asie et d’Afrique (malgré la dureté coloniale japonaise en Corée).",
+        "Conclusion : Résumer la trajectoire exceptionnelle du Japon et ouvrir sur la poursuite de son expansion en Mandchourie (1931) et en Chine dans les années 1930."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Commentaire de texte historique BFEM : Le choc de la victoire de 1905",
+      "enonce": "Texte : « Lorsque la nouvelle de la victoire du Japon sur la Russie se répandit, un frisson d’enthousiasme parcourut toute l’Asie. Une grande puissance européenne avait été vaincue par une nation asiatique ! Les peuples d’Inde, d’Indochine et d’Égypte comprirent alors que la domination de l’Europe n’était pas éternelle et que, par l’instruction et la modernisation, les peuples colonisés pouvaient eux aussi relever la tête. » (D’après les souvenirs de dirigeants nationalistes asiatiques, début du XXe siècle). Questions : 1) Présentez le contexte historique évoqué par ce texte (guerre, dates, traité final). 2) Relevez dans le texte la raison pour laquelle cette victoire a suscité un tel enthousiasme chez les peuples colonisés. 3) Expliquez comment le Japon a pourtant mené lui-même une politique impérialiste en Asie après 1905.",
+      "corrige_etapes": [
+        "Question 1 (Contexte) : Le texte fait référence à la guerre russo-japonaise de 1904-1905, marquée par les victoires japonaises de Port-Arthur, Moukden et surtout la bataille navale de Tsushima (mai 1905), et conclue par le traité de Portsmouth en septembre 1905.",
+        "Question 2 (Analyse du texte) : L’enthousiasme vient du fait qu’« une grande puissance européenne avait été vaincue par une nation asiatique ». Cela brise le sentiment d’impuissance des peuples colonisés et montre que « par l’instruction et la modernisation », la domination occidentale peut être contestée.",
+        "Question 3 (Connaissances et nuance) : Malgré cet espoir, le Japon poursuit sa propre politique impérialiste : il contrôle la Mandchourie méridionale, impose son protectorat puis annexe la Corée en 1910 en y appliquant une politique autoritaire et d’exploitation économique, avant d’envahir toute la Mandchourie en 1931."
       ],
       "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "En quelle année débute l'ère Meiji au Japon ?",
+      "question": "Comment appelait-on la politique d’isolement volontaire du Japon avant 1853 ?",
       "options": [
-        "1853",
+        "Le zaibatsu",
+        "Le sakoku",
+        "Le Meiji",
+        "Le daimyo"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le sakoku (« pays fermé ») limitait strictement les contacts du Japon avec les étrangers depuis le XVIIe siècle."
+    },
+    {
+      "question": "Quel empereur incarne la Restauration Meiji à partir de 1868 ?",
+      "options": [
+        "Hirohito",
+        "Mutsuhito",
+        "Tokugawa",
+        "Sun Yat-sen"
+      ],
+      "correctIndex": 1,
+      "explanation": "L’empereur Mutsuhito a régné de 1868 à 1912 et dirigé la modernisation rapide du Japon."
+    },
+    {
+      "question": "Que signifie la devise japonaise « Fukoku Kyohei » ?",
+      "options": [
+        "Fermer le pays aux étrangers",
+        "Enrichir le pays, renforcer l’armée",
+        "Paix et désarmement",
+        "Retour à la féodalité"
+      ],
+      "correctIndex": 1,
+      "explanation": "Fukoku Kyohei résume la priorité de l’ère Meiji : bâtir une économie industrielle puissante et une armée moderne."
+    },
+    {
+      "question": "De quel modèle européen la Constitution japonaise de 1889 s’est-elle principalement inspirée ?",
+      "options": [
+        "Du modèle français",
+        "Du modèle prussien (allemand)",
+        "Du modèle suisse",
+        "Du modèle espagnol"
+      ],
+      "correctIndex": 1,
+      "explanation": "La Constitution Meiji de 1889 s’inspire du modèle prussien, conciliant Parlement (Diète) et pouvoir impérial fort."
+    },
+    {
+      "question": "Que désigne le terme « zaibatsu » dans l’économie japonaise ?",
+      "options": [
+        "Des syndicats ouvriers",
+        "De grands conglomérats industriels et financiers familiaux soutenus par l’État",
+        "Des terres agricoles collectives",
+        "Des ports de commerce chinois"
+      ],
+      "correctIndex": 1,
+      "explanation": "Mitsubishi, Mitsui ou Sumitomo étaient de grands zaibatsu au cœur de l’industrialisation japonaise."
+    },
+    {
+      "question": "Quelle contrainte géographique pousse fortement le Japon vers l’expansionnisme ?",
+      "options": [
+        "L’excès de pétrole et de fer sur son territoire",
+        "La pauvreté de son sous-sol en matières premières et l’exiguïté des terres arables",
+        "L’absence d’accès à la mer",
+        "La baisse rapide de sa population"
+      ],
+      "correctIndex": 1,
+      "explanation": "L’archipel japonais manquait de matières premières industrielles et de terres agricoles face à sa forte croissance démographique."
+    },
+    {
+      "question": "Quel traité met fin à la guerre sino-japonaise en 1895 ?",
+      "options": [
+        "Le traité de Nankin",
+        "Le traité de Shimonoseki",
+        "Le traité de Portsmouth",
+        "Le traité de Versailles"
+      ],
+      "correctIndex": 1,
+      "explanation": "Par le traité de Shimonoseki (1895), la Chine vaincue cède notamment Taïwan au Japon."
+    },
+    {
+      "question": "Quelle île le Japon obtient-il à l’issue de la guerre sino-japonaise de 1894-1895 ?",
+      "options": [
+        "Les Philippines",
+        "Taïwan (Formose)",
+        "Java",
+        "Ceylan"
+      ],
+      "correctIndex": 1,
+      "explanation": "Taïwan devient la première colonie ultramarine importante de l’Empire du Japon en 1895."
+    },
+    {
+      "question": "Quelle bataille navale de mai 1905 scelle la défaite russe face au Japon ?",
+      "options": [
+        "Trafalgar",
+        "Tsushima",
+        "Adoua",
+        "Port-Saïd"
+      ],
+      "correctIndex": 1,
+      "explanation": "À Tsushima, la flotte de l’amiral Togo détruit la flotte russe venue de la Baltique."
+    },
+    {
+      "question": "Quel traité met fin à la guerre russo-japonaise en septembre 1905 ?",
+      "options": [
+        "Le traité de Portsmouth",
+        "Le traité de Berlin",
+        "Le traité de Shimonoseki",
+        "Le traité d’Addis-Abeba"
+      ],
+      "correctIndex": 0,
+      "explanation": "Signé aux États-Unis sous la médiation de Theodore Roosevelt, le traité de Portsmouth consacre la victoire japonaise."
+    },
+    {
+      "question": "En quelle année le Japon annexe-t-il officiellement la Corée ?",
+      "options": [
         "1868",
         "1895",
-        "1905"
+        "1905",
+        "1910"
       ],
-      "correctIndex": 1,
-      "explanation": "L'ère Meiji commence en 1868 avec la restauration du pouvoir effectif de l'empereur Mutsuhito et le début des grandes réformes de modernisation."
+      "correctIndex": 3,
+      "explanation": "Après l’avoir placée sous protectorat en 1905, le Japon annexe formellement la Corée en 1910."
     },
     {
-      "question": "Quel événement a forcé le Japon à sortir de son isolement en 1853 ?",
+      "question": "Quelle région du nord-est de la Chine, riche en charbon et en fer, est au cœur des ambitions japonaises dès 1905 puis en 1931 ?",
       "options": [
-        "L'invasion de la Chine par les troupes britanniques",
-        "L'arrivée des navires de guerre américains du commodore Matthew Perry",
-        "La signature du traité de Portsmouth",
-        "La guerre russo-japonaise"
-      ],
-      "correctIndex": 1,
-      "explanation": "L'arrivée des navires de guerre du commodore américain Matthew Perry en 1853 contraint le Japon à signer des traités commerciaux et à abandonner sa politique d'isolement."
-    },
-    {
-      "question": "Que signifient les zaibatsu dans l'économie japonaise de l'ère Meiji ?",
-      "options": [
-        "Des corporations de samouraïs traditionnels",
-        "Des conglomérats industriels et financiers contrôlés par de grandes familles",
-        "Des impôts fonciers levés sur les paysans",
-        "Des partis politiques représentés au parlement"
-      ],
-      "correctIndex": 1,
-      "explanation": "Les zaibatsu sont de puissants conglomérats industriels et financiers soutenus par l'État qui ont joué un rôle moteur dans l'industrialisation rapide du Japon."
-    },
-    {
-      "question": "Contre quel pays le Japon remporte-t-il une guerre décisive en 1904-1905 ?",
-      "options": [
-        "La Chine",
-        "Les États-Unis",
-        "La Russie",
-        "La Grande-Bretagne"
-      ],
-      "correctIndex": 2,
-      "explanation": "La guerre oppose le Japon à la Russie impériale entre 1904 et 1905, se soldant par une victoire éclatante des forces nippones."
-    },
-    {
-      "question": "Quelle île ou territoire le Japon annexe-t-il formellement en 1910 ?",
-      "options": [
-        "Taïwan",
-        "La Corée",
+        "Le Tibet",
         "La Mandchourie",
-        "Les Philippines"
+        "Le Yunnan",
+        "Le Cachemire"
       ],
       "correctIndex": 1,
-      "explanation": "Après en avoir fait un protectorat à la suite de la guerre de 1905, le Japon procède à l'annexion formelle de la Corée en 1910."
-    },
-    {
-      "question": "Quelle a été la portée mondiale majeure de la victoire japonaise de 1905 ?",
-      "options": [
-        "La fin définitive du colonialisme en Afrique",
-        "La preuve qu'une nation non européenne pouvait battre militairement une grande puissance blanche",
-        "Le partage pacifique de l'Asie entre la Chine et le Japon",
-        "L'abolition de l'esclavage à l'échelle internationale"
-      ],
-      "correctIndex": 1,
-      "explanation": "La victoire de 1905 brise le mythe de la supériorité militaire européenne et inspire les mouvements nationalistes dans le monde colonisé."
+      "explanation": "Le Japon obtient la Mandchourie méridionale en 1905 avant d’occuper l’ensemble de la Mandchourie en 1931."
     }
   ],
   "fiche_memo": [
-    "1853 : Arrivée du commodore Perry et fin de l'isolement japonais (sakoku).",
-    "1868 : Début de la Restauration Meiji et accession au trône de l'empereur Mutsuhito.",
-    "1889 : Adoption de la Constitution inspirée du modèle prussien.",
-    "1894-1895 : Guerre sino-japonaise : victoire du Japon et acquisition de Taïwan.",
-    "1904-1905 : Guerre russo-japonaise : victoire éclatante du Japon sur terre et sur mer.",
-    "1905 : Traité de Portsmouth consacrant l'ascension géopolitique du Japon.",
-    "1910 : Annexion officielle de la Corée par l'Empire du Japon."
+    "1853 : Arrivée du commodore américain Perry, fin du sakoku (isolement) et signature de traités inégaux.",
+    "1868 : Restauration Meiji (empereur Mutsuhito) ; devises Fukoku Kyohei (« Enrichir le pays, renforcer l’armée ») et Wakon Yosai (« Esprit japonais, savoir-faire occidental »).",
+    "Réformes Meiji : abolition de la féodalité, Constitution de 1889, école obligatoire (1872), armée moderne, essor industriel porté par l’État et les zaibatsu.",
+    "Moteurs de l’impérialisme : pauvreté en matières premières (fer, charbon, pétrole), besoin de débouchés, forte croissance démographique et nationalisme.",
+    "1894-1895 : Guerre sino-japonaise -> victoire japonaise, traité de Shimonoseki (annexion de Taïwan).",
+    "1904-1905 : Guerre russo-japonaise -> victoires de Port-Arthur, Moukden et Tsushima ; traité de Portsmouth (Mandchourie du Sud, Sakhaline du Sud, protectorat sur la Corée).",
+    "1910 : Annexion officielle de la Corée par le Japon ; plus tard, conquête totale de la Mandchourie (1931).",
+    "Portée mondiale de 1905 : le Japon devient grande puissance, le mythe de l’invincibilité européenne s’effondre et les nationalismes anticoloniaux s’éveillent en Asie et en Afrique."
   ],
   "lexique": [
     {
       "terme": "Sakoku",
-      "definition": "Politique d'isolement volontaire pratiquée par le Japon du XVIIe au XIXe siècle pour limiter les influences extérieures."
+      "definition": "Politique de fermeture et d’isolement volontaire du Japon appliquée du XVIIe siècle jusqu’en 1853."
+    },
+    {
+      "terme": "Shogun",
+      "definition": "Chef militaire qui détenait réellement le pouvoir au Japon sous le régime féodal avant 1868."
     },
     {
       "terme": "Restauration Meiji",
-      "definition": "Période de l'histoire du Japon débutant en 1868 caractérisée par la modernisation rapide et l'occidentalisation du pays sous l'égide de l'empereur."
+      "definition": "Révolution politique et programme de modernisation accélérée engagés en 1868 sous l’empereur Mutsuhito."
+    },
+    {
+      "terme": "Fukoku Kyohei",
+      "definition": "Devise officielle de l’ère Meiji signifiant « Enrichir le pays, renforcer l’armée »."
     },
     {
       "terme": "Zaibatsu",
-      "definition": "Grands conglomérats industriels et financiers japonais contrôlés par des familles influentes, soutenus par l'État."
+      "definition": "Puissants conglomérats industriels, commerciaux et financiers contrôlés par de grandes familles japonaises (Mitsubishi, Mitsui...)."
+    },
+    {
+      "terme": "Traité de Shimonoseki",
+      "definition": "Traité signé en 1895 à la fin de la guerre sino-japonaise, cédant Taïwan au Japon."
+    },
+    {
+      "terme": "Traité de Portsmouth",
+      "definition": "Traité signé en septembre 1905 mettant fin à la guerre russo-japonaise et consacrant l’hégémonie japonaise en Corée et Mandchourie du Sud."
+    },
+    {
+      "terme": "Mandchourie",
+      "definition": "Vaste région du nord-est de la Chine, riche en matières premières et terres agricoles, convoitée par la Russie puis dominée par le Japon."
     },
     {
       "terme": "Expansionnisme",
-      "definition": "Politique visant à étendre le territoire, l'influence économique ou politique d'un État au détriment d'autres nations."
+      "definition": "Politique d’un État cherchant à agrandir son territoire et sa zone d’influence par la conquête militaire ou économique."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Rupture 1868",
+      "front": "Pourquoi le Japon lance-t-il la Restauration Meiji en 1868 ?",
+      "back": "Pour moderniser rapidement son État, son économie et son armée afin d’échapper à la domination coloniale occidentale après l’ouverture forcée de 1853."
     },
     {
-      "terme": "Protectorat",
-      "definition": "État ou territoire contrôlé et protégé par une puissance dominante qui en dirige la politique extérieure et militaire."
+      "tag": "Économie Meiji",
+      "front": "Quel rôle les zaibatsu ont-ils joué dans l’industrialisation du Japon ?",
+      "back": "Soutenus par l’État, ces grands conglomérats familiaux (Mitsubishi, Mitsui) ont concentré les capitaux et développé l’industrie lourde, les banques et les transports."
+    },
+    {
+      "tag": "Causes",
+      "front": "Quelles sont les deux causes matérielles majeures de l’impérialisme japonais ?",
+      "back": "Le manque cruel de matières premières (fer, charbon, pétrole) pour son industrie et la forte croissance démographique sur un territoire étroit."
+    },
+    {
+      "tag": "Victoire 1895",
+      "front": "Que gagne le Japon à l’issue de la guerre sino-japonaise (1894-1895) ?",
+      "back": "Par le traité de Shimonoseki, il obtient Taïwan, les îles Pescadores, une forte indemnité et l’éviction de la Chine hors de Corée."
+    },
+    {
+      "tag": "Victoire 1905",
+      "front": "Quelles sont les batailles et le traité clés de la guerre russo-japonaise (1904-1905) ?",
+      "back": "Prise de Port-Arthur, victoire de Moukden, victoire navale de Tsushima (mai 1905) et traité de Portsmouth (septembre 1905)."
+    },
+    {
+      "tag": "Portée mondiale",
+      "front": "Pourquoi la victoire japonaise de 1905 a-t-elle bouleversé le monde colonisé ?",
+      "back": "Parce qu’une nation asiatique a vaincu une grande puissance européenne, brisant le mythe de l’invincibilité occidentale et inspirant les nationalismes anticoloniaux."
     }
   ],
   "metadata_future": {
     "wolof_pret": false
-  },
-  "partie": "Programme officiel",
-  "resume_court": "Ce chapitre étudie la transformation fulgurante du Japon à partir de la Restauration Meiji en 1868, ses motivations économiques et démographiques conduisant à l'impérialisme, ainsi que les victoires militaires de 1895 et 1905 qui ont bouleversé l'équilibre géopolitique mondial."
+  }
 }

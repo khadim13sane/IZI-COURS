@@ -1,78 +1,152 @@
 {
   "id": "3eme-hist-14-premiere-guerre-mondiale",
   "niveau": "3eme",
-  "serie": "Tronc Commun",
+  "serie": "Collège — BFEM",
   "matiere": "histoire",
   "numero_chapitre": 14,
   "titre_chapitre": "La première guerre mondiale : causes et conséquences",
   "duree_heures": 4,
+  "partie": "Partie 4 : Les crises et conflits du XXe siècle",
+  "resume_court": "Déclenchée par l’attentat de Sarajevo le 28 juin 1914 sur fond de rivalités impérialistes et d’alliances militaires rigides, la Première Guerre mondiale (1914-1918) est une guerre totale meurtrière qui mobilise massivement l’Afrique et ses tirailleurs, redessine la carte du monde au traité de Versailles (1919) et entraîne la création de la SDN.",
   "objectifs_pedagogiques": [
-    "Distinguer les causes profondes et l'etincelle de Sarajevo",
-    "Caracteriser la guerre totale et la participation des colonies",
-    "Analyser le bilan et les consequences geopolitiques mondiales"
+    "Distinguer les causes profondes de la Première Guerre mondiale de l’événement déclencheur de Sarajevo (28 juin 1914).",
+    "Caractériser la guerre totale et la guerre de position dans les tranchées (1914-1918).",
+    "Montrer le rôle humain, militaire et économique de l’Afrique et des tirailleurs sénégalais dans le conflit.",
+    "Analyser le bilan humain, le traité de Versailles (1919), le déclin de l’Europe et la création de la Société des Nations (SDN)."
   ],
   "prerequis": [
-    "Imperialisme et colonialisme en Afrique au XIXe siecle",
-    "Conflits europeens et alliances de la fin du XIXe siecle"
+    "Les rivalités coloniales entre grandes puissances européennes en Afrique et en Asie au XIXe siècle.",
+    "L’industrialisation de l’Europe et la montée des nationalismes au XIXe siècle.",
+    "L’organisation de l’Afrique occidentale française (AOF) sous la colonisation."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Quel événement du 28 juin 1914 sert d’étincelle au déclenchement de la Première Guerre mondiale ?",
+      "options": [
+        "La signature du traité de Versailles",
+        "L’assassinat de l’archiduc François-Ferdinand à Sarajevo",
+        "L’attaque allemande sur Verdun",
+        "Le débarquement américain en Europe"
+      ],
+      "correctIndex": 1,
+      "explanation": "L’attentat de Sarajevo (28 juin 1914) met en marche l’engrenage des alliances militaires en juillet-août 1914."
+    },
+    {
+      "question": "Quels pays forment initialement la Triple Entente en 1914 ?",
+      "options": [
+        "Allemagne, Autriche-Hongrie, Italie",
+        "France, Royaume-Uni, Russie",
+        "États-Unis, Japon, Allemagne",
+        "France, Espagne, Italie"
+      ],
+      "correctIndex": 1,
+      "explanation": "La Triple Entente réunit la France, le Royaume-Uni et l’Empire russe face à la Triple Alliance."
+    },
+    {
+      "question": "Quelle organisation internationale est créée en 1919 pour préserver la paix mondiale ?",
+      "options": [
+        "L’ONU",
+        "La Société des Nations (SDN)",
+        "L’Union africaine",
+        "L’OTAN"
+      ],
+      "correctIndex": 1,
+      "explanation": "Proposée par le président américain Wilson, la Société des Nations (SDN) siège à Genève dès 1920."
+    }
   ],
   "sections": [
     {
-      "titre": "1. Les causes de la Grande Guerre",
+      "titre": "1. Les causes profondes et l’étincelle de Sarajevo (28 juin 1914)",
       "explication_complete": [
-        "La Premiere Guerre mondiale, appelee aussi la Grande Guerre, trouve ses origines dans des tensions accumulees de longue date entre les puissances europeennes. L'imperialisme colonial engendre des rivalites acerees pour le controle des territoires en Afrique et en Asie. Les crises marocaine et balkanique illustrent parfaitement ces confrontations d'interets.",
-        "Parallelement, le nationalisme exacerbe les passions. L'Alsace-Lorraine, annexion allemande de 1871, reste une source permanente de revanchisme francais. Dans les Balkans, le panslavisme soutenu par la Russie se heurte aux ambitions de l'Autriche-Hongrie.",
-        "Enfin, la course aux armements et la constitution d'un systeme d'alliances rigides (la Triple-Entente et la Triple-Alliance) transforment le moindre incident regional en un conflit generalise. L'attentat de Sarajevo du 28 juin 1914 constitue l'etincelle fatale qui met le feu aux poudres."
+        "La Première Guerre mondiale (1914-1918), appelée aussi la Grande Guerre, résulte d’une accumulation de tensions politiques, économiques et militaires entre les grandes puissances européennes depuis la fin du XIXe siècle. Sur le plan économique et colonial, la montée en puissance de l’Allemagne inquiète le Royaume-Uni (qui redoute la concurrence de la flotte et des produits allemands) et la France. Les rivalités impérialistes provoquent de graves crises internationales, notamment les crises marocaines de 1905 et 1911 entre Paris et Berlin.",
+        "Les nationalismes exacerbés enveniment la situation sur le continent européen. La France n’a jamais accepté la perte de l’Alsace-Lorraine, annexée par l’Allemagne après la défaite de 1871, ce qui entretient un fort esprit de revanche. En Europe du Sud-Est, les Balkans forment une véritable « poudrière » : la Serbie, soutenue par la Russie au nom du panslavisme, s’oppose aux ambitions territoriales de l’Empire austro-hongrois qui contrôle la Bosnie-Herzégovine.",
+        "Ces tensions nourrissent une intense course aux armements (allongement du service militaire, modernisation de l’artillerie et des flottes de guerre) et divisent l’Europe en deux blocs d’alliances militaires rigides : la Triple Alliance (ou Triplice), qui unit l’Allemagne, l’Autriche-Hongrie et l’Italie (rejointe ensuite par l’Empire ottoman, tandis que l’Italie changera de camp en 1915), et la Triple Entente, qui regroupe la France, le Royaume-Uni et la Russie.",
+        "L’étincelle éclate le 28 juin 1914 à Sarajevo (Bosnie) : l’archiduc François-Ferdinand, héritier du trône d’Autriche-Hongrie, est assassiné par un jeune nationaliste bosno-serbe, Gavrilo Princip. Soutenue par l’Allemagne, l’Autriche-Hongrie adresse un ultimatum inacceptable à la Serbie et lui déclare la guerre le 28 juillet 1914. Aussitôt, le jeu automatique des alliances déclenche une réaction en chaîne : la Russie mobilise pour protéger la Serbie, l’Allemagne déclare la guerre à la Russie (1er août) puis à la France (3 août) et envahit la Belgique neutre, provoquant l’entrée en guerre du Royaume-Uni (4 août 1914). En quelques jours, une crise balkanique devient un conflit européen puis mondial."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "Le systeme des alliances",
-          "contenu": "L'Europe est divisee en deux blocs antagonistes : la Triple-Alliance (Allemagne, Autriche-Hongrie, Italie) et la Triple-Entente (France, Royaume-Uni, Russie). L'engrenage des alliances automatiques transforme une crise locale en guerre continentale.",
-          "conclusion": "La solidarite militaire l'emporte sur la diplomatie."
+          "titre": "Les deux blocs d’alliances en 1914",
+          "contenu": "Triple Entente (les Alliés) : France, Royaume-Uni, Russie (rejoints par le Japon, l’Italie en 1915, les États-Unis en 1917). Triple Alliance (Empires centraux) : Allemagne, Autriche-Hongrie (rejointes par l’Empire ottoman et la Bulgarie ; l’Italie reste neutre en 1914 avant de passer aux Alliés).",
+          "conclusion": "Cet engrenage diplomatique transforme automatiquement un incident local en guerre générale."
         },
         {
           "type": "ATTENTION",
-          "titre": "Causes profondes versus etincelle",
-          "contenu": "Ne pas confondre l'assassinat de l'archiduc Francois-Ferdinand a Sarajevo avec les causes profondes du conflit. L'attentat n'est que le pretexte declencheur d'une guerre dont les fondements economiques et territoriaux etaient deja poses depuis des decennies."
+          "titre": "Ne pas confondre cause profonde et cause immédiate",
+          "contenu": "L’attentat de Sarajevo (28 juin 1914) n’est pas la cause profonde de la guerre : il n’en est que l’étincelle déclencheuse. Les causes profondes sont les rivalités économiques et coloniales, les nationalismes, la course aux armements et le système des alliances.",
+          "conclusion": "Cette distinction est très attendue dans les dissertations du BFEM."
         }
       ],
       "formules": []
     },
     {
-      "titre": "2. Une guerre totale et mondiale (1914-1918)",
+      "titre": "2. Les grandes phases du conflit et la guerre totale des tranchées",
       "explication_complete": [
-        "La Grande Guerre revet le caractere inedit de guerre totale. Elle mobilise toutes les ressources economiques, scientifiques, psychologiques et humaines des Etats belligerants. L'economie est entierement orientee vers l'effort de guerre : reconversion des usines, rationnement, emprunts nationaux et travail des femmes.",
-        "Sur le plan militaire, l'enlisement conduit a la guerre de position dans les tranchees, ou les soldats subissent l'horreur des nouvelles armes de destruction : gaz asphyxiants, artillerie lourde, mitrailleuses, chars et aviation. Les batailles de Verdun et de la Somme symbolisent cette boucherie industrielle.",
-        "Le conflit est mondial par la participation des colonies. La France et le Royaume-Uni font massivement appel a leurs empires. Des centaines de milliers de soldats et de travailleurs coloniaux, notamment les fameux Tirailleurs Senegalais en provenance d'Afrique Occidentale Francaise (AOF), sont deplaces sur les fronts europeens et dans les usines."
-      ],
-      "encadres": [
-        {
-          "type": "METHODE",
-          "titre": "Analyser une notion de guerre totale",
-          "contenu": "Pour demontrer qu'il s'agit d'une guerre totale, il faut mobiliser quatre dimensions : militaire (armees de masse, nouvelles armes), economique (mobilisation industrielle), psychologique (propagande, bourrage de crane) et sociale (role des civils et des femmes)."
-        },
-        {
-          "type": "EXEMPLE_RESOLU",
-          "titre": "La contribution des colonies",
-          "contenu": "L'AOF fournit plus de 200 000 hommes engages comme combattants ou travailleurs. Blaise Diagne, premier depute noir africain elu a l'Assemblee nationale francaise, joue un role cle dans le recrutement de 1918 en echange de promesses d'assimilation et de citoyennete.",
-          "conclusion": "Les colonies paient un lourd tribut humain et economique."
-        }
-      ],
-      "formules": []
-    },
-    {
-      "titre": "3. Les consequences et l'eveil des colonies",
-      "explication_complete": [
-        "Le bilan de la Premiere Guerre mondiale est desastreux. On denombre environ 10 millions de morts, des millions de mutiles et de traumatises, ainsi qu'une ruine economique totale de l'Europe qui perd sa suprematie financiere au profit des Etats-Unis.",
-        "Sur le plan geopolitique, les traites de paix, en particulier le traite de Versailles signe en juin 1919, redessinent la carte de l'Europe. Les grands empires autoritaires (allemand, austro-hongrois, ottoman, russe) s'effondrent au profit de nouveaux Etats-nations. La Societe des Nations (SDN) est creee pour maintenir la paix internationale.",
-        "Pour les colonies, la guerre marque le debut de la prise de conscience nationaliste. Les anciens combattants africains, ayant combattu aux cotes des Europeens et constate leurs faiblesses, reviennent avec un esprit critique nouveau. C'est le debut de l'eveil politique en Afrique."
+        "Contrairement aux prévisions des états-majors qui imaginaient une guerre courte, le conflit dure plus de quatre ans et passe par trois grandes phases. D’août à novembre 1914, c’est la guerre de mouvement : l’Allemagne applique le plan Schlieffen pour écraser rapidement la France en passant par la Belgique, mais l’offensive est stoppée en septembre 1914 lors de la bataille de la Marne. Les deux armées s’enterrent alors face à face sur un front continu de plus de 700 kilomètres, de la mer du Nord à la frontière suisse.",
+        "De fin 1914 à 1917, la guerre s’enlise dans une effroyable guerre de position : c’est la guerre des tranchées. Les soldats (les « Poilus » français et les troupes coloniales) vivent dans la boue, le froid, les rats et sous des bombardements incessants d’artillerie. De nouvelles armes industrielles décuplent la violence de masse : mitrailleuses, gaz asphyxiants (utilisés dès 1915), lance-flammes, chars d’assaut et aviation. Les grandes batailles de 1916 — Verdun (plus de 300 000 morts) et la Somme — illustrent cette boucherie sans percée décisive.",
+        "La Première Guerre mondiale est la première « guerre totale » de l’histoire : elle mobilise non seulement les soldats au front, mais l’ensemble des sociétés et des économies à l’arrière. Les usines sont reconverties pour produire des obus et des canons, les femmes remplacent massivement les hommes mobilisés dans les champs et les usines d’armement (les « munitionnettes »), les États recourent aux emprunts nationaux, au rationnement, à la censure de la presse et à une propagande intense (« bourrage de crâne ») pour maintenir le moral.",
+        "L’année 1917 constitue un tournant décisif. Affaiblie par la révolution russe, la Russie bolchevique signe l’armistice puis la paix séparée de Brest-Litovsk (mars 1918) avec l’Allemagne. Mais cet avantage allemand est largement compensé par l’entrée en guerre des États-Unis aux côtés des Alliés en avril 1917, en réaction à la guerre sous-marine à outrance menée par Berlin. Grâce à l’afflux des soldats, du matériel et des crédits américains, les Alliés lancent des contre-offensives victorieuses en 1918 (reprise de la guerre de mouvement). Épuisée et gagnée par la révolution intérieure, l’Allemagne signe l’armistice le 11 novembre 1918 à Rethondes."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "Les decisions du traite de Versailles",
-          "contenu": "L'Allemagne est consideree comme seule responsable du conflit. Elle subit de lourdes sanctions territoriales (perte de l'Alsace-Lorraine et de ses colonies), militaires (diminution drastique de son armee) et financieres (reparations de guerre faramineuses).",
-          "conclusion": "Ce traite est qualifie de 'dikte' par les Allemands, nourrissant un esprit de revanche."
+          "titre": "Qu’est-ce qu’une guerre totale ?",
+          "contenu": "Une guerre totale mobilise toutes les ressources humaines (soldats du front, travailleurs de l’arrière, femmes, colonies), économiques (usines d’armement, réquisitions, emprunts), scientifiques (nouvelles armes) et morales (propagande, censure) d’un pays pour vaincre l’ennemi.",
+          "conclusion": "La frontière entre militaires et civils s’estompe profondément entre 1914 et 1918."
+        },
+        {
+          "type": "METHODE",
+          "titre": "Retenir les 3 phases militaires (1914-1918)",
+          "contenu": "1) 1914 : Guerre de mouvement (bataille de la Marne). 2) 1915-1917 : Guerre de position / tranchées (Verdun, la Somme) et tournant de 1917 (retrait russe, entrée des États-Unis). 3) 1918 : Reprise de la guerre de mouvement et armistice du 11 novembre 1918.",
+          "conclusion": "Ce plan chronologique simple structure parfaitement une question sur le déroulement du conflit."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "3. Le rôle décisif de l’Afrique et des tirailleurs sénégalais",
+      "explication_complete": [
+        "La Première Guerre mondiale n’est pas un conflit uniquement européen : en raison des empires coloniaux, l’Afrique y est entraînée dès août 1914 et y paie un lourd tribut humain, économique et financier. D’une part, le continent africain est lui-même un théâtre d’opérations militaires : les troupes françaises et britanniques attaquent et conquièrent les colonies allemandes d’Afrique — le Togo dès août 1914, le Cameroun (1914-1916), le Sud-Ouest africain (Namibie) et l’Afrique orientale allemande (Tanganyika) après de durs combats mobilisant des centaines de milliers de porteurs africains.",
+        "D’autre part, les métropoles, en particulier la France, mobilisent massivement des combattants africains sur les fronts européens et orientaux. En Afrique occidentale française (AOF), environ 180 000 à 200 000 soldats africains — appelés « tirailleurs sénégalais » bien qu’ils viennent de toute l’AOF (Sénégal, Soudan français/Mali, Guinée, Haute-Volta/Burkina Faso, Côte d’Ivoire, Dahomey/Bénin) — sont recrutés, souvent par réquisition forcée suscitant parfois des résistances locales. En 1918, Blaise Diagne, premier député noir africain élu au Parlement français (député des Quatre Communes du Sénégal), est nommé commissaire de la République pour organiser un grand recrutement en échange de promesses de droits citoyens et d’améliorations sociales.",
+        "Les tirailleurs sénégalais, ainsi que les troupes nord-africaines, combattent avec un courage remarquable dans les batailles les plus meurtrières : sur la Marne, aux Dardanelles (1915), à Verdun (notamment la reprise du fort de Douaumont en 1916), dans la Somme et au Chemin des Dames (1917), souffrant terriblement du froid hivernal européen. Plus de 30 000 tirailleurs d’AOF trouvent la mort au combat ou des suites de leurs blessures. En parallèle, l’effort de guerre pèse lourdement sur les colonies : l’AOF et le Sénégal doivent fournir d’importantes quantités de matières premières (arachides, huile de palme, caoutchouc, bétail, bois), de travailleurs envoyés en métropole et de contributions financières.",
+        "Cette participation massive a des conséquences politiques et psychologiques majeures pour l’Afrique. En combattant aux côtés et face aux Européens dans les tranchées, les anciens combattants africains découvrent la vulnérabilité du colonisateur et le mythe de son invincibilité s’effondre. De retour au pays, beaucoup se heurtent au non-respect des promesses coloniales, ce qui alimente l’éveil de la conscience politique, les revendications d’égalité et, à terme, les premiers jalons des luttes anticoloniales."
+      ],
+      "encadres": [
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Expliquer le rôle de Blaise Diagne pendant la guerre",
+          "contenu": "Élu député du Sénégal en 1914, Blaise Diagne fait voter les lois de 1915-1916 confirmant la pleine citoyenneté française aux originaires des Quatre Communes (Dakar, Gorée, Rufisque, Saint-Louis). En 1918, il accepte de conduire la mission de recrutement en AOF (plus de 60 000 hommes) dans l’espoir que « l’impôt du sang » ouvrirait la voie à l’égalité des droits pour les Africains.",
+          "conclusion": "Un repère incontournable du programme d’histoire du Sénégal en 3ème."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Le sens exact de l’expression « tirailleurs sénégalais »",
+          "contenu": "Créé dès 1857 à Saint-Louis du Sénégal par Faidherbe, le corps des « tirailleurs sénégalais » ne regroupe pas uniquement des Sénégalais : pendant la Première Guerre mondiale, il réunit des soldats originaires de toute l’Afrique occidentale et équatoriale française.",
+          "conclusion": "Précisez toujours cette origine pan-africaine dans vos devoirs."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "4. Le bilan, le traité de Versailles (1919) et la SDN",
+      "explication_complete": [
+        "Le bilan de la Première Guerre mondiale est effroyable. Sur le plan humain, on dénombre environ 10 millions de soldats tués et près de 20 millions de blessés, dont des millions de mutilés et de « gueules cassées », auxquels s’ajoutent des millions de victimes civiles (famines, épidémie de grippe espagnole en 1918-1919, génocide arménien dans l’Empire ottoman dès 1915). La démographie européenne est durablement brisée par des « classes creuses », des millions de veuves et d’orphelins. Sur le plan matériel et financier, le nord de la France, la Belgique et l’Est européen sont dévastés ; les États européens sont ruinés et lourdement endettés envers les États-Unis.",
+        "Les vainqueurs (États-Unis de Wilson, France de Clemenceau, Royaume-Uni de Lloyd George, Italie d’Orlando) rédigent les traités de paix lors de la conférence de Paris en 1919, sans y associer les vaincus. Le principal accord est le traité de Versailles, signé avec l’Allemagne le 28 juin 1919. L’Allemagne, déclarée responsable de la guerre, doit restituer l’Alsace-Lorraine à la France, céder des territoires à la Pologne reconstituée, perdre toutes ses colonies africaines et asiatiques (le Togo et le Cameroun sont placés sous mandats français et britannique), réduire son armée à 100 000 hommes et payer de très lourdes réparations financières.",
+        "La carte politique de l’Europe et du Moyen-Orient est profondément bouleversée. Quatre grands empires disparaissent : les empires allemand, austro-hongrois, russe et ottoman. De nouveaux États naissent ou renaissent en Europe centrale (Pologne, Tchécoslovaquie, Yougoslavie, Autriche, Hongrie, pays baltes). Mais de nombreuses minorités nationales restent insatisfaites et l’Allemagne vit le traité de Versailles comme une humiliation imposée par la force (un « Diktat »), ce qui nourrira plus tard le revanchisme et la montée du nazisme.",
+        "Sur le plan mondial, l’Europe perd sa suprématie économique et financière séculaire au profit des États-Unis, devenus les grands créanciers de la planète, et du Japon qui s’affirme en Asie. Pour éviter le retour d’une telle catastrophe, le président américain Woodrow Wilson fait créer en 1919 la Société des Nations (SDN), siégeant à Genève, chargée de régler pacifiquement les différends internationaux. Toutefois, affaiblie dès sa naissance par le refus du Sénat américain d’y adhérer, par l’exclusion initiale de l’Allemagne et de l’URSS et par l’absence d’armée propre, la SDN se révélera impuissante face aux agressions des années 1930."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Les 4 grandes clauses du traité de Versailles (28 juin 1919)",
+          "contenu": "1) Clause territoriale : perte de l’Alsace-Lorraine, de territoires à l’Est et de toutes les colonies allemandes (placées sous mandats). 2) Clause militaire : armée réduite à 100 000 hommes, fin du service militaire, démilitarisation de la Rhénanie. 3) Clause financière : paiement de lourdes réparations. 4) Clause morale : article 231 déclarant l’Allemagne responsable de la guerre.",
+          "conclusion": "Surnommé « Diktat » par les Allemands, ce traité porte en germe de futures tensions."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Pourquoi la SDN échoue-t-elle à garantir une paix durable ?",
+          "contenu": "Trois faiblesses structurelles expliquent l’impuissance de la SDN : 1) L’absence des États-Unis (pourtant initiateurs du projet), et initialement de l’Allemagne et de la Russie soviétique ; 2) La règle de l’unanimité qui bloque les décisions ; 3) L’absence de force armée internationale capable d’imposer des sanctions militaires aux agresseurs.",
+          "conclusion": "Ce bilan prépare directement la compréhension de la marche vers la Seconde Guerre mondiale."
         }
       ],
       "formules": []
@@ -82,143 +156,294 @@
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Definition et identification des causes",
-      "enonce": "Definissez les notions de 'Triple-Entente' et de 'guerre totale'. Expliquez en deux lignes pourquoi l'attentat de Sarajevo n'est qu'un element declencheur.",
+      "titre": "Repères chronologiques de la Grande Guerre",
+      "enonce": "Indique l’événement majeur correspondant à chacune des dates suivantes : 28 juin 1914 ; 1916 ; avril 1917 ; 11 novembre 1918 ; 28 juin 1919.",
       "corrige_etapes": [
-        "1. Triple-Entente : alliance militaire unissant la France, le Royaume-Uni et la Russie face a la Triple-Alliance.",
-        "2. Guerre totale : conflit mobilisant l'ensemble des ressources humaines, economiques, militaires et psychologiques d'une nation.",
-        "3. L'attentat de Sarajevo : il declenche le jeu des alliances automatiques, mais les rivalites imperialistes et nationalistes rendaient la guerre inévitable depuis des annees."
+        "28 juin 1914 : Attentat de Sarajevo (assassinat de l’archiduc François-Ferdinand), étincelle de la Première Guerre mondiale.",
+        "1916 : Grandes batailles meurtrières de la guerre des tranchées (Verdun et la Somme).",
+        "Avril 1917 : Entrée en guerre des États-Unis aux côtés des Alliés (Triple Entente).",
+        "11 novembre 1918 : Signature de l’armistice à Rethondes mettant fin aux combats.",
+        "28 juin 1919 : Signature du traité de Versailles entre les Alliés et l’Allemagne."
       ],
       "necessite_schema": false
     },
     {
       "numero": 2,
-      "type": "Approfondissement",
-      "titre": "Le role des Tirailleurs Senegalais",
-      "enonce": "A partir de l'exemple des colonies de l'AOF, analysez les raisons de la participation africaine a la Grande Guerre et les consequences de cet engagement pour Saint-Louis ou Dakar.",
+      "type": "Application",
+      "titre": "Classer les causes de la Première Guerre mondiale",
+      "enonce": "Classe les éléments suivants en deux catégories (causes profondes / cause immédiate) puis rédige une courte phrase explicative pour chacun : attentat de Sarajevo ; rivalités coloniales (crises marocaines) ; question de l’Alsace-Lorraine ; système des alliances (Triple Entente / Triple Alliance) ; course aux armements.",
       "corrige_etapes": [
-        "1. Contexte : la France colonialiste a un besoin urgent de main-d'oeuvre et de chair a canon pour compenser ses pertes demographiques.",
-        "2. Acteurs : recrutement force ou negocie par les chefs traditionnels et des figures politiques comme Blaise Diagne.",
-        "3. Consequences : deuil dans les familles, arrivee d'une conscience politique nouvelle chez les anciens combattants a leur retour au Senegal."
+        "Causes profondes : rivalités coloniales (crises marocaines de 1905 et 1911 entre France et Allemagne) ; question de l’Alsace-Lorraine (nationalisme et revanchisme français depuis 1871) ; course aux armements (préparation militaire massive des grandes puissances) ; système des alliances (division de l’Europe en deux blocs hostiles).",
+        "Cause immédiate (étincelle) : attentat de Sarajevo du 28 juin 1914 (assassinat de l’héritier austro-hongrois par Gavrilo Princip), qui déclenche le jeu des ultimatums et des alliances."
       ],
-      "necessite_schema": true,
-      "description_schema": "Carte geographique stylisee montrant les flux de mobilisation des troupes depuis les territoires de l'AOF vers les fronts de la Somme et de Verdun en Europe."
+      "necessite_schema": false
     },
     {
       "numero": 3,
-      "type": "Sujet_Examen",
-      "titre": "Dissertation historique : Le bilan de la Grande Guerre",
-      "enonce": "Redigez un paragraphe argumente montrant comment la Premiere Guerre mondiale a transforme durablement la geographie politique de l'Europe et fragilise les empires coloniaux.",
+      "type": "Approfondissement",
+      "titre": "La contribution de l’Afrique et du Sénégal à la Grande Guerre",
+      "enonce": "Dans un paragraphe argumenté d’une quinzaine de lignes, présente les différentes formes de participation de l’Afrique (et particulièrement de l’AOF/Sénégal) à la Première Guerre mondiale, ainsi que les conséquences de cette participation sur les mentalités africaines.",
       "corrige_etapes": [
-        "1. Introduction : enonce du sujet et annonce du plan (chute des empires europeens et eveil des nationalismes coloniaux).",
-        "2. Argument 1 : L'effondrement des quatre grands empires (allemand, austro-hongrois, russe, ottoman) et la creation de nouveaux Etats par le traite de Versailles.",
-        "3. Argument 2 : La montee du desenchantement et des revendications d'autonomie dans les colonies face au mythe de la superiorite europeenne brise par la guerre.",
-        "4. Conclusion : Bilan general du basculement geopolitique mondial."
+        "1) Participation militaire et humaine : près de 200 000 tirailleurs sénégalais recrutés en AOF (notamment lors de la mission de Blaise Diagne en 1918) combattent sur les fronts européens (Marne, Verdun, Somme, Chemin des Dames) et orientaux (Dardanelles), faisant plus de 30 000 morts. L’Afrique sert aussi de champ de bataille pour la conquête des colonies allemandes (Togo, Cameroun, Afrique orientale).",
+        "2) Contribution économique et financière : les colonies fournissent des denrées et matières premières indispensables (arachides du Sénégal, huile de palme, caoutchouc, bétail) ainsi que des travailleurs et des souscriptions aux emprunts de guerre.",
+        "3) Conséquences sur les mentalités : les soldats africains découvrent la fragilité des puissances européennes ; le mythe de l’invincibilité coloniale s’effondre et les promesses non tenues alimentent une prise de conscience politique et les futures revendications d’égalité et d’indépendance."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Le déclin de l’Europe au profit des puissances extra-européennes",
+      "enonce": "Explique en quoi la Première Guerre mondiale marque le début du déclin de l’hégémonie européenne au profit des États-Unis et du Japon.",
+      "corrige_etapes": [
+        "1) Affaiblissement européen : l’Europe sort saignée démographiquement (environ 10 millions de morts), dévastée matériellement (usines, terres, infrastructures détruites) et écrasée de dettes contractées pour financer la guerre.",
+        "2) Essor des États-Unis : épargnés par les destructions sur leur sol, ils deviennent les fournisseurs d’armes, de vivres et de capitaux des Alliés ; en 1919, ils détiennent la première économie mondiale, la plus grande part du stock d’or et imposent le dollar.",
+        "3) Progression du Japon : profitant de l’absence des Européens en Asie, le Japon conquiert des marchés asiatiques et s’empare des possessions allemandes du Pacifique et du Shandong."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "Dissertation type BFEM : Les conséquences de la Première Guerre mondiale",
+      "enonce": "Sujet de dissertation (BFEM) : « La Première Guerre mondiale a profondément bouleversé le monde sur les plans humain, économique et politique. » Après avoir présenté le bilan humain et économique du conflit, analysez ses principales conséquences politiques et géopolitiques en Europe et dans le monde.",
+      "corrige_etapes": [
+        "Analyse du sujet : Le sujet demande exclusivement d’étudier les conséquences de la Grande Guerre (ne pas raconter longuement les causes ni les batailles) en deux grands axes équilibrés : bilan humain et économique, puis bouleversements politiques et géopolitiques.",
+        "Introduction rédigée : Déclenchée en août 1914 à la suite de l’attentat de Sarajevo, la Première Guerre mondiale s’achève le 11 novembre 1918 après plus de quatre années d’une guerre totale sans précédent. Par son ampleur planétaire et sa violence industrielle, ce conflit constitue une rupture majeure du XXe siècle. Quels sont le bilan humain et économique de la Grande Guerre, et quelles transformations politiques et géopolitiques entraîne-t-elle en Europe et dans le monde ? Nous dresserons d’abord le bilan humain et économique de ce conflit, avant d’analyser la recomposition politique et territoriale issue des traités de paix.",
+        "Développement — Partie I (Un bilan humain et économique catastrophique) : 1) Bilan humain : environ 10 millions de morts, 20 millions de blessés et mutilés, millions de veuves et d’orphelins, déficit des naissances (« classes creuses »), traumatisme moral et pertes lourdes parmi les troupes coloniales (plus de 30 000 tirailleurs d’AOF). 2) Bilan économique : régions industrielles et agricoles dévastées en France et en Belgique, effondrement de la production européenne, inflation et endettement massif des États européens qui amorce le déclin de l’Europe au profit des États-Unis et du Japon. Transition : À ces ruines humaines et matérielles s’ajoutent de profonds bouleversements politiques et territoriaux.",
+        "Développement — Partie II (De profonds bouleversements politiques et géopolitiques) : 1) Une nouvelle carte de l’Europe : disparition de quatre empires (allemand, austro-hongrois, russe, ottoman) et naissance de nouveaux États (Pologne, Tchécoslovaquie, Yougoslavie). 2) Le traité de Versailles (28 juin 1919) : l’Allemagne perd l’Alsace-Lorraine et ses colonies africaines (Togo et Cameroun placés sous mandats), voit son armée limitée et doit payer de lourdes réparations ; ce « Diktat » crée un désir de revanche. 3) La création de la SDN (1919) pour préserver la paix, mais affaiblie par l’absence américaine et le manque de moyens militaires ; parallèlement, la révolution russe de 1917 donne naissance au premier État communiste et la guerre éveille la conscience politique en Afrique coloniale.",
+        "Conclusion rédigée : Au terme de cette analyse, la Première Guerre mondiale laisse une Europe exsangue, endettée et politiquement fragilisée, tandis que les États-Unis s’imposent comme la nouvelle grande puissance mondiale. Loin d’instaurer une paix définitive, les frustrations nées du traité de Versailles et les faiblesses de la SDN préparent les crises graves des années 1930 et la Seconde Guerre mondiale."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Commentaire de texte historique type BFEM : Les tirailleurs africains dans la Grande Guerre",
+      "enonce": "Document : « En appelant les populations de l’Afrique occidentale française à défendre la France sur les champs de bataille d’Europe, la République a contracté envers elles une dette sacrée. Des milliers de tirailleurs sont venus du Sénégal, du Soudan, de Guinée et de toute l’AOF partager les souffrances des tranchées, le froid, la boue et le feu de l’artillerie à Verdun comme sur la Somme. Ceux qui ont versé leur sang pour la liberté ne peuvent plus être traités comme de simples sujets sans droits. » — Extrait adapté d’un discours prononcé par un représentant africain à l’issue de la guerre, 1919.\n\nConsignes :\n1. Présente le document et situe-le dans son contexte historique.\n2. Relève et explique les deux grandes réalités vécues par les tirailleurs évoquées dans le texte.\n3. Explique la phrase « ne peuvent plus être traités comme de simples sujets sans droits » en lien avec le statut colonial en AOF et l’action de Blaise Diagne.",
+      "corrige_etapes": [
+        "1. Présentation et contexte : Il s’agit d’un extrait de discours prononcé en 1919, au lendemain de l’armistice du 11 novembre 1918 et à l’heure des traités de paix. Le contexte est celui du retour des tirailleurs sénégalais mobilisés par la France en AOF pendant la Première Guerre mondiale (près de 200 000 hommes recrutés, plus de 30 000 morts).",
+        "2. Les réalités vécues par les tirailleurs : Premièrement, l’origine diverse des troupes (« Sénégal, Soudan, Guinée et toute l’AOF »), rappelant que le terme « tirailleurs sénégalais » désigne l’ensemble des combattants ouest-africains. Deuxièmement, l’extrême dureté de la guerre de position (« tranchées, froid, boue, feu de l’artillerie à Verdun comme sur la Somme »), épreuve d’autant plus terrible que ces soldats n’étaient pas habitués au climat hivernal européen et étaient souvent engagés en première ligne.",
+        "3. La revendication de droits et le rôle de Blaise Diagne : Dans le système colonial français en AOF, l’immense majorité des Africains avait le statut de « sujets » soumis au régime de l’indigénat (travail forcé, sanctions arbitraires, absence de droits politiques), contrairement aux citoyens des Quatre Communes du Sénégal (lois Blaise Diagne de 1915-1916). Le texte rappelle la « dette sacrée » (l’impôt du sang) : les anciens combattants réclament la suppression des injustices coloniales et l’égalité civique, prémices de l’éveil nationaliste africain."
       ],
       "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "Quelle est la date exacte de l'attentat de Sarajevo ?",
+      "question": "À quelle date a lieu l’attentat de Sarajevo ?",
       "options": [
+        "14 juillet 1914",
         "28 juin 1914",
+        "3 août 1914",
+        "11 novembre 1918"
+      ],
+      "correctIndex": 1,
+      "explanation": "L’archiduc François-Ferdinand est assassiné à Sarajevo le 28 juin 1914."
+    },
+    {
+      "question": "Qui sont les membres de la Triple Alliance à la veille du conflit ?",
+      "options": [
+        "France, Royaume-Uni, Russie",
+        "Allemagne, Autriche-Hongrie, Italie",
+        "États-Unis, France, Japon",
+        "Russie, Serbie, Belgique"
+      ],
+      "correctIndex": 1,
+      "explanation": "La Triple Alliance (Triplice) associe l’Allemagne, l’Autriche-Hongrie et l’Italie (qui rejoindra toutefois les Alliés en 1915)."
+    },
+    {
+      "question": "Quelle bataille de septembre 1914 stoppe l’avancée allemande vers Paris ?",
+      "options": [
+        "La bataille de Verdun",
+        "La bataille de la Marne",
+        "La bataille de Stalingrad",
+        "La bataille de Waterloo"
+      ],
+      "correctIndex": 1,
+      "explanation": "La bataille de la Marne (septembre 1914) met fin à la guerre de mouvement initiale et ouvre la guerre de position."
+    },
+    {
+      "question": "Comment appelle-t-on la phase du conflit marquée par les tranchées (1915-1917) ?",
+      "options": [
+        "La guerre éclair",
+        "La guerre de position",
+        "La guerre froide",
+        "La drôle de guerre"
+      ],
+      "correctIndex": 1,
+      "explanation": "Entre fin 1914 et 1917, les fronts se stabilisent dans une guerre de position meurtrière."
+    },
+    {
+      "question": "Quelles sont les deux batailles les plus célèbres et les plus meurtrières de l’année 1916 sur le front ouest ?",
+      "options": [
+        "Marne et Ypres",
+        "Verdun et la Somme",
+        "Sarajevo et Berlin",
+        "Dardanelles et Cameroun"
+      ],
+      "correctIndex": 1,
+      "explanation": "Verdun et la Somme (1916) symbolisent l’extrême violence de la guerre des tranchées."
+    },
+    {
+      "question": "Quel double événement bouleverse le cours de la guerre en 1917 ?",
+      "options": [
+        "L’entrée en guerre de l’Espagne et la défaite du Japon",
+        "La révolution russe (retrait de la Russie) et l’entrée en guerre des États-Unis",
+        "La signature du traité de Versailles et la création de la SDN",
+        "L’invention de la bombe atomique et la fin de la colonisation"
+      ],
+      "correctIndex": 1,
+      "explanation": "En 1917, la Russie révolutionnaire quitte le conflit tandis que les États-Unis rejoignent les Alliés."
+    },
+    {
+      "question": "Quel député du Sénégal joue un rôle majeur dans le recrutement des tirailleurs en AOF en 1918 ?",
+      "options": [
+        "Léopold Sédar Senghor",
+        "Blaise Diagne",
+        "Lamine Guèye",
+        "Lat Dior"
+      ],
+      "correctIndex": 1,
+      "explanation": "Blaise Diagne, premier député noir africain au Parlement français, conduit la mission de recrutement de 1918."
+    },
+    {
+      "question": "Environ combien de tirailleurs sénégalais d’AOF sont mobilisés par la France durant la Grande Guerre ?",
+      "options": [
+        "10 000",
+        "30 000",
+        "Près de 180 000 à 200 000",
+        "2 millions"
+      ],
+      "correctIndex": 2,
+      "explanation": "Près de 180 000 à 200 000 hommes d’AOF sont recrutés, dont plus de 30 000 meurent au combat."
+    },
+    {
+      "question": "À quelle date l’armistice met-il fin aux combats de la Première Guerre mondiale ?",
+      "options": [
+        "8 mai 1945",
         "11 novembre 1918",
         "28 juin 1919",
-        "1er aout 1914"
-      ],
-      "correctIndex": 0,
-      "explanation": "L'archiduc Francois-Ferdinand est assassine a Sarajevo le 28 juin 1914, declenchant la crise de l'ete 1914."
-    },
-    {
-      "question": "Quels pays composaient initialement la Triple-Entente ?",
-      "options": [
-        "Allemagne, Autriche-Hongrie, Italie",
-        "France, Royaume-Uni, Russie",
-        "France, Allemagne, Russie",
-        "Etats-Unis, Royaume-Uni, France"
+        "1er septembre 1939"
       ],
       "correctIndex": 1,
-      "explanation": "La Triple-Entente regroupait la France, le Royaume-Uni et l'Empire russe."
+      "explanation": "L’armistice est signé le 11 novembre 1918 à Rethondes."
     },
     {
-      "question": "Que signifie l'expression 'guerre totale' ?",
+      "question": "Quel traité impose de lourdes conditions territoriales, militaires et financières à l’Allemagne en 1919 ?",
       "options": [
-        "Une guerre qui dure exactement quatre ans",
-        "Une guerre restreinte aux zones frontalieres",
-        "Une guerre mobilisant toutes les ressources militaires, economiques, humaines et psychologiques",
-        "Une guerre menee uniquement par l'armee de terre"
-      ],
-      "correctIndex": 2,
-      "explanation": "La guerre totale implique toute la societe et l'economie des pays belligerants."
-    },
-    {
-      "question": "Quel homme politique senegalais a joue un grand role dans le recrutement des troupes en 1918 ?",
-      "options": [
-        "Lamine Senghor",
-        "Blaise Diagne",
-        "Valentin Drane",
-        "Leopold Sedar Senghor"
+        "Le traité de Paris",
+        "Le traité de Versailles",
+        "Le traité de Brest-Litovsk",
+        "Le traité de Rome"
       ],
       "correctIndex": 1,
-      "explanation": "Blaise Diagne est nomme commissaire general de la Republique charge du recrutement indigene en 1918."
+      "explanation": "Signé le 28 juin 1919, le traité de Versailles est ressenti par les Allemands comme un « Diktat »."
     },
     {
-      "question": "Quel traite officialise les sanctions contre l'Allemagne en 1919 ?",
+      "question": "Que deviennent les colonies allemandes d’Afrique (Togo, Cameroun) après 1919 ?",
       "options": [
-        "Le traite de Paris",
-        "Le traite de Versailles",
-        "Le traite de Berlin",
-        "Le traite de Sarajevo"
+        "Elles deviennent immédiatement indépendantes",
+        "Elles sont placées sous mandats de la SDN confiés à la France et au Royaume-Uni",
+        "Elles sont cédées aux États-Unis",
+        "Elles restent sous administration allemande"
       ],
       "correctIndex": 1,
-      "explanation": "Le traite de Versailles est signe le 28 juin 1919 et impose de lourdes conditions a l'Allemagne."
+      "explanation": "L’Allemagne perd toutes ses colonies ; le Togo et le Cameroun sont partagés sous mandats franco-britanniques."
     },
     {
-      "question": "Quelle organisation internationale est creee en 1919 pour preserver la paix ?",
+      "question": "Quelle faiblesse majeure paralyse la Société des Nations (SDN) dès sa création ?",
       "options": [
-        "L'ONU",
-        "L'OIT",
-        "La SDN",
-        "L'Union Africaine"
+        "Son siège est installé à New York",
+        "L’absence des États-Unis et l’absence de force armée propre",
+        "Son refus d’accepter la France et le Royaume-Uni",
+        "Son interdiction de discuter des traités européens"
       ],
-      "correctIndex": 2,
-      "explanation": "La Societe des Nations (SDN) est fondee en 1919 a l'initiative du president americain Woodrow Wilson."
+      "correctIndex": 1,
+      "explanation": "Le Sénat américain refuse d’adhérer à la SDN, qui ne dispose en outre d’aucune armée pour faire respecter ses décisions."
     }
   ],
   "fiche_memo": [
-    "1914-1918 : Duree de la Premiere Guerre mondiale.",
-    "28 juin 1914 : Attentat de Sarajevo et declenchement du conflit.",
-    "Guerre totale : Mobilisation generale de l'economie, de la societe et des armees.",
-    "Tirailleurs senegalais : Soldats africains enroles dans l'armee francaise.",
-    "28 juin 1919 : Signature du traite de Versailles.",
-    "SDN : Creation de la Societe des Nations pour eviter de nouvelles guerres."
+    "Causes profondes : rivalités économiques et coloniales (Maroc), nationalismes (Alsace-Lorraine, Balkans), course aux armements, blocs d’alliances (Triple Entente vs Triple Alliance).",
+    "28 juin 1914 : Attentat de Sarajevo (assassinat de l’archiduc François-Ferdinand), étincelle qui déclenche l’engrenage des alliances en août 1914.",
+    "Guerre de mouvement (1914, Marne), puis guerre de position dans les tranchées (1915-1917 : Verdun, Somme) et guerre totale mobilisant fronts, arrières et colonies.",
+    "1917 : Double tournant — retrait de la Russie révolutionnaire et entrée en guerre des États-Unis aux côtés des Alliés.",
+    "Rôle de l’Afrique : combats dans les colonies allemandes, près de 200 000 tirailleurs sénégalais d’AOF (rôle de Blaise Diagne en 1918), fourniture de matières premières et éveil politique.",
+    "11 novembre 1918 : Armistice de Rethondes ; bilan terrible (environ 10 millions de morts, ruines et déclin économique de l’Europe au profit des États-Unis).",
+    "28 juin 1919 : Traité de Versailles (« Diktat » pour l’Allemagne : perte de l’Alsace-Lorraine et des colonies, réparations, armée limitée) et disparition de 4 empires.",
+    "1919 : Création de la Société des Nations (SDN) à Genève pour maintenir la paix, mais affaiblie par l’absence américaine et le manque de force armée."
   ],
   "lexique": [
     {
-      "terme": "Guerre de tranchees",
-      "definition": "Mode de combat ou les soldats s'enterrent dans des fosses pour se proteger du feu ennemi."
+      "terme": "Triple Entente",
+      "definition": "Alliance militaire regroupant la France, le Royaume-Uni et la Russie face à la Triple Alliance."
     },
     {
-      "terme": "Imperialisme",
-      "definition": "Politique d'expansion visant a etablir une domination politique et economique sur d'autres territoires."
+      "terme": "Triple Alliance",
+      "definition": "Alliance conclue entre l’Allemagne, l’Autriche-Hongrie et l’Italie avant 1914 (les deux premiers formant les Empires centraux)."
     },
     {
-      "terme": "Nationalisme",
-      "definition": "Exaltation de la nation, sentiment d'appartenance et volonte d'independance ou de suprematie."
+      "terme": "Guerre de position",
+      "definition": "Forme de guerre où les armées s’enterrent dans des tranchées fortifiées sur des fronts presque immobiles (1915-1917)."
     },
     {
-      "terme": "Arriere",
-      "definition": "Ensemble des populations civiles qui travaillent a l'exterieur des zones de combat pour soutenir l'effort de guerre."
+      "terme": "Guerre totale",
+      "definition": "Conflit mobilisant l’ensemble des forces humaines, économiques, industrielles, coloniales et morales des pays belligérants."
     },
     {
-      "terme": "Reparations de guerre",
-      "definition": "Sommes d'argent ou biens payes par le vaincu aux vainqueurs pour reparer les dommages causes."
+      "terme": "Tirailleurs sénégalais",
+      "definition": "Corps de soldats africains recrutés dans toute l’AOF et l’AEF par l’armée française, engagés massivement en Europe et en Orient."
+    },
+    {
+      "terme": "Armistice",
+      "definition": "Accord mettant fin aux combats militaires (signé le 11 novembre 1918), avant la signature des traités de paix."
+    },
+    {
+      "terme": "Traité de Versailles",
+      "definition": "Traité de paix signé le 28 juin 1919 imposant de lourdes sanctions territoriales, militaires et financières à l’Allemagne."
+    },
+    {
+      "terme": "Diktat",
+      "definition": "Terme allemand signifiant « paix imposée sans négociation », utilisé pour dénoncer le traité de Versailles."
+    },
+    {
+      "terme": "Société des Nations (SDN)",
+      "definition": "Organisation internationale créée en 1919 pour préserver la paix mondiale par la diplomatie et la sécurité collective."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Causes",
+      "front": "Quelle est la différence entre causes profondes et cause immédiate de la guerre de 1914 ?",
+      "back": "Causes profondes : rivalités coloniales et économiques, nationalismes, course aux armements et alliances. Cause immédiate : l’attentat de Sarajevo du 28 juin 1914."
+    },
+    {
+      "tag": "Alliances",
+      "front": "Quels blocs s’opposent en août 1914 ?",
+      "back": "La Triple Entente (France, Royaume-Uni, Russie) contre les Empires centraux issus de la Triple Alliance (Allemagne, Autriche-Hongrie)."
+    },
+    {
+      "tag": "Afrique",
+      "front": "Quel rôle jouent les tirailleurs sénégalais et Blaise Diagne durant le conflit ?",
+      "back": "Près de 200 000 tirailleurs d’AOF combattent sur les fronts européens et africains (plus de 30 000 morts) ; en 1918, Blaise Diagne organise le recrutement en échange de promesses de droits."
+    },
+    {
+      "tag": "Tournant",
+      "front": "Pourquoi l’année 1917 est-elle décisive ?",
+      "back": "La Russie se retire après sa révolution, mais l’entrée en guerre des États-Unis (avril 1917) apporte aux Alliés les hommes et le matériel nécessaires à la victoire."
+    },
+    {
+      "tag": "Paix",
+      "front": "Que prévoit le traité de Versailles (28 juin 1919) contre l’Allemagne ?",
+      "back": "Perte de l’Alsace-Lorraine et des colonies (Togo, Cameroun sous mandats), limitation de l’armée à 100 000 hommes, paiement de lourdes réparations et reconnaissance de responsabilité."
+    },
+    {
+      "tag": "Géopolitique",
+      "front": "Quelles sont les deux grandes limites de la SDN créée en 1919 ?",
+      "back": "Les États-Unis refusent d’y adhérer et l’organisation ne dispose d’aucune armée propre pour sanctionner les États agresseurs."
     }
   ],
   "metadata_future": {
     "wolof_pret": false
-  },
-  "partie": "Programme officiel",
-  "resume_court": "Etude des causes, du deroulement en tant que guerre totale et des consequences geopolitiques et coloniales de la Premiere Guerre mondiale (1914-1918)."
+  }
 }

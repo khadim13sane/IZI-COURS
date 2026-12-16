@@ -1,85 +1,125 @@
 {
   "id": "3eme-hist-20-decolonisation-causes-formes",
   "niveau": "3eme",
-  "serie": "Tronc Commun",
+  "serie": "Collège — BFEM",
   "matiere": "histoire",
   "numero_chapitre": 20,
   "titre_chapitre": "Causes et formes de la décolonisation",
   "duree_heures": 4,
+  "partie": "Partie 5 : Décolonisation et Tiers-Monde",
+  "resume_court": "Entre 1945 et les années 1970, les empires coloniaux européens s'effondrent en Asie puis en Afrique. Cette décolonisation résulte à la fois de causes internes (exploitation coloniale, éveil nationaliste) et externes (Seconde Guerre mondiale, ONU, anticolonialisme des deux Grands, Bandoeng) et prend deux grandes formes : la voie pacifique négociée et la lutte armée.",
   "objectifs_pedagogiques": [
-    "Classer les causes internes et externes de la décolonisation",
-    "Distinguer la voie pacifique de la voie armée",
-    "Illustrer chaque forme de décolonisation par des exemples précis en Asie et en Afrique"
+    "Définir la décolonisation et situer ses deux grandes vagues chronologiques (Asie 1945-1955, Afrique 1956-1975).",
+    "Expliquer les causes internes de la décolonisation (exploitation coloniale, élites intellectuelles, partis politiques, syndicats).",
+    "Expliquer les causes externes de la décolonisation (Seconde Guerre mondiale, ONU, États-Unis et URSS, solidarité afro-asiatique).",
+    "Comparer les deux formes de décolonisation : la voie pacifique/négociée et la voie violente/armée, avec des exemples précis.",
+    "Dégager les difficultés rencontrées par les nouveaux États indépendants."
   ],
   "prerequis": [
-    "La Seconde Guerre mondiale et ses conséquences",
-    "L'Empire colonial français et l'Empire britannique en 1939"
+    "L'impérialisme européen du XIXe siècle et le partage de l'Afrique à la conférence de Berlin (1884-1885).",
+    "Le bilan géopolitique de la Seconde Guerre mondiale et la Charte des Nations unies (1945).",
+    "Le rôle des tirailleurs sénégalais et des colonies africaines dans l'effort de guerre."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Qu'est-ce que la décolonisation ?",
+      "options": [
+        "La conquête de nouveaux territoires par l'Europe",
+        "Le processus par lequel les peuples colonisés accèdent à l'indépendance politique",
+        "La création de comptoirs commerciaux en Afrique",
+        "La division de l'Europe en deux blocs"
+      ],
+      "correctIndex": 1,
+      "explanation": "La décolonisation met fin à la domination politique des métropoles européennes et donne naissance à des États souverains."
+    },
+    {
+      "question": "Sur quel continent commence la première grande vague de décolonisation dès 1945-1947 ?",
+      "options": [
+        "En Amérique du Sud",
+        "En Asie",
+        "En Océanie",
+        "En Europe"
+      ],
+      "correctIndex": 1,
+      "explanation": "L'Asie s'émancipe la première (Inde et Pakistan en 1947, Indonésie en 1949, Indochine en 1954), avant l'Afrique."
+    },
+    {
+      "question": "Lequel de ces pays a accédé à l'indépendance au terme d'une longue guerre de libération nationale ?",
+      "options": [
+        "Le Sénégal",
+        "Le Ghana",
+        "L'Algérie",
+        "Le Maroc"
+      ],
+      "correctIndex": 2,
+      "explanation": "L'Algérie mène une guerre d'indépendance très meurtrière (1954-1962) menée par le FLN jusqu'aux accords d'Évian."
+    }
   ],
   "sections": [
     {
-      "titre": "1. Les causes profondes de la décolonisation",
-      "explication_complete": [
-        "La décolonisation est un processus historique majeur du XXe siècle marquant la fin des empires coloniaux et l'accession des peuples dominés à la souveraineté internationale. Ce mouvement irrésistible trouve ses racines dans la conjonction de facteurs internes aux colonies et de bouleversements géopolitiques externes nés de la Seconde Guerre mondiale.",
-        "Parmi les causes internes, le réveil des nationalismes joue un rôle primordial. L'exploitation économique, l'oppression politique et le mépris culturel inhérents au système colonial ont cristallisé le ressentiment des populations locales. Les élites indigènes, souvent formées dans les métropoles occidentales et imprégnées des idéaux de liberté, d'égalité et de démocratie, structurent la contestation en créant des partis politiques et des syndicats revendicatifs.",
-        "Le rôle des anciens combattants est également décisif. Des centaines de milliers de soldats coloniaux ont combattu sur les champs de bataille européens et asiatiques pour défendre la liberté contre le nazisme et le fascisme. De retour dans leurs foyers, auréolés de prestige mais confrontés au maintien du statut colonial subalterne et au racisme institutionnel, ils refusent l'ordre colonial établi et constituent l'avant-garde des mouvements indépendantistes.",
-        "Les causes externes agissent comme des catalyseurs puissants. La Seconde Guerre mondiale a affaibli considérablement les métropoles européennes, ruinées économiquement et militairement discréditées par leurs défaites face aux puissances de l'Axe. Parallèlement, l'émergence des deux superpuissances, les États-Unis et l'URSS, modifie radicalement l'équilibre mondial. Hostiles aux empires coloniaux pour des raisons idéologiques et économiques, Washington et Moscou soutiennent, de manière ouverte ou masquée, l'émancipation des peuples colonisés.",
-        "Enfin, la création de l'Organisation des Nations Unies en 1945 institutionnalise l'anticolonialisme. La Charte de l'ONU proclame le droit des peuples à disposer d'eux-mêmes, offrant une tribune internationale permanente aux nationalistes pour porter leurs revendications à la face du monde et condamner la domination coloniale."
-      ],
+      "titre": "1. Les causes internes : l'éveil des nationalismes dans les colonies",
+      "explication_complete": "La décolonisation s'explique d'abord par les contradictions profondes du système colonial lui-même. Partout en Asie et en Afrique, les populations subissent une exploitation économique intense : cultures d'exportation imposées (arachide au Sénégal, cacao en Gold Coast, coton), prélèvement des matières premières minières au profit des métropoles, impôts de capitation lourds et travail forcé. Sur le plan social et juridique, les colonisés sont maintenus dans un statut d'infériorité (code de l'Indigénat dans les colonies françaises, ségrégation raciale dans les colonies britanniques), ce qui alimente un ressentiment profond et généralisé.\n\nParadoxalement, l'école coloniale contribue à former les futurs dirigeants de la contestation. Une nouvelle élite intellectuelle autochtone — instituteurs, médecins, avocats, écrivains — formée dans les lycées coloniaux (comme l'École normale William-Ponty de Gorée puis Sébikotane au Sénégal) ou dans les universités européennes, s'approprie les idéaux de liberté, d'égalité et de souveraineté nationale pour les retourner contre le colonisateur. Des figures comme Gandhi et Nehru en Inde, Kwame Nkrumah en Gold Coast, Léopold Sédar Senghor et Cheikh Anta Diop au Sénégal, ou encore Aimé Césaire (mouvement de la Négritude) réhabilitent les cultures et l'histoire des peuples colonisés.\n\nCet éveil intellectuel s'appuie sur une structuration politique et syndicale puissante. Des partis nationalistes de masse voient le jour : le Parti du Congrès en Inde, le Rassemblement démocratique africain (RDA, fondé à Bamako en 1946), le Bloc démocratique sénégalais (BDS) ou la Convention People's Party (CPP) de Nkrumah. Les syndicats jouent également un rôle décisif en mobilisant les travailleurs, comme la grande grève historique des cheminots du Dakar-Niger (1947-1948), immortalisée par Ousmane Sembène dans Les Bouts de bois de Dieu, qui démontre la capacité d'organisation et de résistance des peuples africains.\n\nEnfin, les anciens combattants — en particulier les tirailleurs sénégalais revenus des deux guerres mondiales — ainsi que les étudiants (comme la FEANF, Fédération des étudiants d'Afrique noire en France) diffusent partout l'exigence de dignité et d'émancipation. À la fin des années 1940, le rejet de la tutelle coloniale n'est plus seulement le fait d'une petite élite urbaine : il devient une aspiration populaire partagée des villes aux campagnes.",
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "La double origine de la décolonisation",
-          "contenu": "La décolonisation n'est pas le fruit du hasard ou d'une générosité des métropoles, mais le résultat d'une double dynamique : interne (poussée des nationalismes, élites, anciens combattants) et externe (affaiblissement de l'Europe, rôle de l'ONU, anticolonialisme des superpuissances)."
+          "titre": "Les 4 piliers des causes internes",
+          "contenu": "1) L'exploitation économique et l'humiliation sociale (impôts, travail forcé, Indigénat). 2) L'émergence d'élites intellectuelles et culturelles (Négritude, École William-Ponty, universités). 3) L'action des partis politiques (RDA, Parti du Congrès, CPP) et des syndicats (grève du Dakar-Niger 1947-1948). 4) Le rôle des anciens combattants et des étudiants."
         },
         {
           "type": "EXEMPLE_RESOLU",
-          "titre": "Analyse d'un facteur externe",
-          "contenu": "En quoi la Seconde Guerre mondiale a-t-elle sapé les fondements du colonialisme ? \n1. Ruine financière de la Grande-Bretagne et de la France.\n2. Perte de prestige des Blancs face aux victoires japonaises en Asie.\n3. Diffusion de la Charte de l'Atlantique proclamant le droit des peuples à choisir leur forme de gouvernement."
+          "titre": "Le rôle de l'École William-Ponty dans l'éveil africain",
+          "contenu": "Située au Sénégal (Gorée puis Sébikotane), l'École normale William-Ponty a formé des générations d'instituteurs, de cadres et de futurs chefs d'État d'AOF (Félix Houphouët-Boigny, Modibo Keïta, Mamadou Dia, Hubert Maga) qui sont devenus les artisans de l'indépendance."
         }
       ],
       "formules": []
     },
     {
-      "titre": "2. La voie pacifique ou négociée",
-      "explication_complete": [
-        "La voie pacifique, ou négociée, caractérise un processus d'accession à l'indépendance fondé sur le dialogue politique, la concertation institutionnelle et des accords paraphés entre les autorités de la métropole et les représentants légitimes des colonies.",
-        "Cette modalité d'émancipation a été privilégiée par l'Empire britannique dans nombre de ses possessions, selon sa tradition politique pragmatique consistant à céder le pouvoir avant qu'il ne lui soit arraché par la force, afin de préserver ses intérêts économiques et culturels futurs au sein du Commonwealth.",
-        "En Asie, l'Inde illustre de manière éclatante cette voie. Sous la direction du Mahatma Gandhi et de Jawaharlal Nehru, le mouvement du Congrès mène une lutte de longue haleine fondée sur la non-violence (Satyagraha) et la désobéissance civile. Face à l'ampleur de la mobilisation populaire et aux coûts insurmontables du maintien de l'ordre, Londres accorde l'indépendance à l'Inde en août 1947, marquée tragiquement par sa partition avec le Pakistan.",
-        "En Afrique noire francophone, la voie négociée s'inscrit dans un cadre institutionnel particulier marqué par la Quatrième et la Cinquième République française. Les réformes successives, telles que la loi-cadre Defferre de 1956 et la Communauté française de 1958, accordent progressivement l'autonomie interne puis ouvrent la voie aux indépendances de 1960. Des figures politiques majeures de l'Afrique de l'Ouest, issues de territoires comme le Sénégal, participent activement à ces négociations au sein du Parlement français avant de proclamer la souveraineté de leurs États."
-      ],
+      "titre": "2. Les causes externes : un contexte international favorable après 1945",
+      "explication_complete": "L'émancipation des peuples colonisés est fortement accélérée par le bouleversement mondial né de la Seconde Guerre mondiale. Les métropoles européennes (France, Royaume-Uni, Pays-Bas, Belgique) sortent du conflit économiquement ruinées, militairement affaiblies et moralement diminuées. Les défaites initiales de 1940-1942 — chute de la France devant l'Allemagne, victoires japonaises en Asie du Sud-Est — ont brisé à jamais le mythe de l'invincibilité de l'homme blanc. De plus, l'effort de guerre imposé aux colonies pousse les métropoles à promettre des réformes, comme lors de la conférence de Brazzaville (1944).\n\nLe nouvel ordre international se montre ouvertement anticolonialiste. Les deux nouvelles superpuissances issues de 1945 s'opposent, pour des raisons différentes, au maintien des empires européens. Les États-Unis, ancienne colonie britannique, invoquent la liberté des peuples (Charte de l'Atlantique, 1941) et souhaitent surtout ouvrir les marchés coloniaux protégés à leurs entreprises et éviter que les mouvements nationalistes ne basculent dans le camp communiste. De son côté, l'URSS dénonce l'impérialisme colonial au nom de l'idéologie marxiste-léniniste et apporte un soutien diplomatique, voire militaire, aux mouvements de libération nationale pour affaiblir le bloc occidental.\n\nL'Organisation des Nations unies (ONU), créée en juin 1945, devient la grande tribune mondiale de l'anticolonialisme. Sa Charte proclame « le droit des peuples à disposer d'eux-mêmes » et l'égalité souveraine des nations. À mesure que de nouveaux États indépendants y entrent, l'Assemblée générale adopte des résolutions de plus en plus fermes contre le colonialisme, culminant avec la célèbre résolution 1514 de décembre 1960 exigeant l'octroi immédiat de l'indépendance à tous les peuples colonisés.\n\nEnfin, la solidarité afro-asiatique joue un effet d'entraînement décisif. L'indépendance de l'Inde en 1947, puis la victoire du Viêt Minh à Diên Biên Phu en 1954 prouvent qu'une puissance coloniale peut être vaincue. En avril 1955, la conférence de Bandoeng (Indonésie) réunit 29 pays d'Asie et d'Afrique qui condamnent solennellement le colonialisme sous toutes ses formes et encouragent les peuples encore dominés — notamment en Afrique — à intensifier leur combat pour la liberté.",
       "encadres": [
         {
-          "type": "METHODE",
-          "titre": "Caractériser la voie pacifique",
-          "contenu": "Pour analyser un processus d'indépendance pacifique, il faut identifier : 1. Les négociations diplomatiques et institutionnelles. 2. L'absence de guerre ouverte prolongée. 3. Le rôle des partis modérés et des leaders charismatiques. 4. Le maintien de liens étroits post-indépendance (coopération, Commonwealth, francophonie)."
+          "type": "REGLE",
+          "titre": "Les 4 causes externes à retenir pour le BFEM",
+          "contenu": "1) L'affaiblissement économique, militaire et moral de l'Europe après 1945. 2) L'anticolonialisme des deux superpuissances (États-Unis et URSS). 3) L'action de l'ONU (Charte de 1945, résolution 1514 de 1960). 4) La solidarité afro-asiatique et l'effet d'entraînement de Bandoeng (1955)."
         },
         {
           "type": "ATTENTION",
-          "titre": "Pacifique ne signifie pas sans heurts",
-          "contenu": "Il ne faut pas confondre voie pacifique et absence totale de violences. Des manifestations réprimées, des grèves générales ou des émeutes émaillent souvent les négociations politiques, mais l'issue finale reste institutionnelle et diplomatique."
+          "titre": "Des motivations différentes chez les USA et l'URSS",
+          "contenu": "Si les États-Unis et l'URSS soutiennent tous deux la décolonisation, leurs intérêts divergent : les USA cherchent de nouveaux marchés et veulent empêcher la contagion communiste ; l'URSS veut affaiblir le camp capitaliste occidental."
         }
       ],
       "formules": []
     },
     {
-      "titre": "3. La voie armée : guerres de libération nationale",
-      "explication_complete": [
-        "Lorsque la métropole refuse obstinément toute négociation et s'accroche à ses possessions par la force militaire, les mouvements nationalistes n'ont d'autre alternative que de recourir à la lutte armée. Cette voie violente se solde par de sanglantes guerres de libération nationale.",
-        "En Asie, l'Indochine française offre un exemple paradigmatique. Dès septembre 1945, le Việt Minh dirigé par Hồ Chí Minh proclame l'indépendance de la République démocratique du Việt Nam. S'ensuit une longue guerre d'Indochine (1946-1954) qui s'achève par la défaite humiliante du corps expéditionnaire français à la bataille de Diên Biên Phu, consacrant la fin de la présence coloniale française en Asie du Sud-Est.",
-        "Toujours en Asie, l'Indonésie arrache son indépendance aux Pays-Bas au terme d'un conflit armé et diplomatique acharné entre 1945 et 1949.",
-        "En Afrique, le cas le plus emblématique de la lutte armée est celui de l'Algérie. La France, considérant l'Algérie comme une terre française divisée en départements, refuse toute émancipation. Le 1er novembre 1954, le Front de libération nationale (FLN) déclenche l'insurrection armée. La guerre d'Algérie, extrêmement violente et marquée par la guérilla, le terrorisme urbain et la répression, dure plus de sept ans et s'achève par les accords d'Évian en mars 1962, consacrant la naissance de l'Algérie indépendante.",
-        "Ces guerres de libération ont profondément traumatisé les sociétés, tant dans les jeunes nations nées de la violence que dans les métropoles, tout en redessinant durablement la carte géopolitique mondiale."
+      "titre": "3. La forme pacifique ou négociée de la décolonisation",
+      "explication_complete": "La décolonisation n'a pas suivi partout le même chemin. Dans de nombreux territoires, elle s'est réalisée de manière globalement pacifique, par le dialogue politique, la pression syndicale, les réformes constitutionnelles et la négociation entre les leaders nationalistes et la métropole. Cette voie s'observe surtout là où le peuplement européen était faible et où la métropole a préféré préserver ses intérêts économiques et culturels par des accords de coopération plutôt que de mener une guerre coûteuse.\n\nEn Asie, l'exemple le plus célèbre est celui de l'Inde britannique. Sous l'impulsion du Mahatma Gandhi (prônant la non-violence et la désobéissance civile) et de Jawaharlal Nehru (Parti du Congrès), le Royaume-Uni accepte de négocier le départ. L'indépendance est proclamée en août 1947, mais elle s'accompagne toutefois de la partition douloureuse entre l'Union indienne (à majorité hindoue) et le Pakistan (à majorité musulmane).\n\nEn Afrique anglophone, le Royaume-Uni applique une politique pragmatique d'autonomie progressive (self-government). La Gold Coast, dirigée par Kwame Nkrumah (CPP), obtient pacifiquement son indépendance le 6 mars 1957 et prend le nom de Ghana : c'est le premier pays d'Afrique noire subsaharienne colonisée à devenir indépendant, ouvrant la voie au Nigeria (1960), à la Sierra Leone (1961) et au Tanganyika/Tanzanie (1961). Seul le Kenya, colonie de peuplement européen, connaît une révolte armée (les Mau-Mau) avant son indépendance en 1963.\n\nEn Afrique noire française (AOF et AEF), la décolonisation suit également une voie politique et constitutionnelle progressive : création de l'Union française (1946), vote de la Loi-cadre Defferre accordant l'autonomie interne (1956), référendum sur la Communauté franco-africaine (septembre 1958, où la Guinée de Sékou Touré vote « Non » et devient immédiatement indépendante), puis négociation des indépendances en 1960 (« l'année de l'Afrique », qui voit 17 pays africains accéder à la souveraineté, dont le Sénégal, le Mali, la Côte d'Ivoire et le Cameroun). Le Maroc et la Tunisie obtiennent aussi leur indépendance par la négociation en 1956 après des phases de tension.",
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "Citer des exemples précis pour la forme pacifique",
+          "contenu": "Asie : Inde (1947, Gandhi et Nehru). Afrique anglophone : Gold Coast / Ghana (6 mars 1957, Kwame Nkrumah). Afrique francophone : Sénégal, Côte d'Ivoire, Mali (1960), Guinée (1958 par le « Non » au référendum), Tunisie et Maroc (1956)."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "« Pacifique » ne veut pas dire « sans lutte »",
+          "contenu": "Même sans guerre ouverte, la voie négociée a exigé des grèves (Dakar-Niger), des boycotts, des manifestations et parfois des emprisonnements de leaders (Gandhi, Nkrumah, Bourguiba)."
+        }
       ],
+      "formules": []
+    },
+    {
+      "titre": "4. La forme violente ou armée : les guerres de libération nationale",
+      "explication_complete": "Lorsque les métropoles refusent toute idée d'indépendance — souvent parce que la colonie abrite une importante population de colons européens, des richesses stratégiques ou un attachement politique fort — les mouvements nationalistes recourent à la lutte armée. Cette forme violente marque profondément l'histoire du XXe siècle par la longueur des conflits et l'ampleur des pertes humaines.\n\nEn Asie, l'Indochine française est le théâtre d'une guerre acharnée de 1946 à 1954. Après avoir proclamé l'indépendance du Vietnam en septembre 1945, Hô Chi Minh et le mouvement communiste du Viêt Minh affrontent le corps expéditionnaire français. La défaite retentissante de l'armée française dans la cuvette de Diên Biên Phu (7 mai 1954) conduit aux accords de Genève (juillet 1954), qui mettent fin à la présence française et reconnaissent l'indépendance du Laos, du Cambodge et d'un Vietnam provisoirement divisé en deux.\n\nEn Afrique du Nord, la guerre d'Algérie (1954-1962) constitue le conflit de décolonisation le plus long et le plus traumatisant de l'empire français. Considérée comme trois départements français peuplés d'environ un million d'Européens (les « Pieds-Noirs »), l'Algérie s'embrase le 1er novembre 1954 (« Toussaint rouge ») lorsque le Front de libération nationale (FLN) déclenche l'insurrection. Après huit années de guérilla, d'attentats, de répression brutale et de crise politique en France (retour du général de Gaulle en 1958), les accords d'Évian (18 mars 1962) ouvrent la voie à l'indépendance de l'Algérie le 5 juillet 1962.\n\nEn Afrique subsaharienne, les guerres de libération nationale les plus tardives touchent les colonies portugaises (Guinée-Bissau et Cap-Vert, Angola, Mozambique) car la dictature salazariste du Portugal refuse catégoriquement toute décolonisation. À nos frontières sud du Sénégal, le PAIGC dirigé par Amílcar Cabral mène une lutte armée héroïque en Guinée-Bissau (1963-1974), soutenue sur le plan diplomatique et humanitaire dans la région. Il faut attendre la « Révolution des Œillets » au Portugal en avril 1974 pour que ces pays accèdent à l'indépendance (1974-1975). Enfin, en Afrique australe, les peuples du Zimbabwe (1980), de la Namibie (1990) et d'Afrique du Sud (fin de l'apartheid en 1994) doivent eux aussi mener de longues luttes contre les régimes racistes minoritaires.",
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "Conditions d'émergence de la voie armée",
-          "contenu": "La voie armée s'impose généralement lorsque : 1. La métropole pratique un colonialisme d'peuplement inflexible. 2. Les voies de la négociation politique ont été totalement bloquées. 3. Le mouvement nationaliste est structuré militairement (guérilla)."
+          "titre": "Tableau comparatif des deux formes de décolonisation",
+          "contenu": "Forme pacifique/négociée : dialogue politique, grèves, réformes constitutionnelles (Inde 1947, Ghana 1957, Sénégal et AOF 1960). Forme violente/armée : guérilla et guerre de libération nationale face au refus de la métropole (Indochine 1946-1954, Algérie 1954-1962, Guinée-Bissau/Angola/Mozambique 1961-1975)."
         },
         {
           "type": "EXEMPLE_RESOLU",
-          "titre": "L'impact de Diên Biên Phu",
-          "contenu": "Quelle fut la portée de la bataille de Diên Biên Phu (1954) ? Cette défaite militaire française en Indochine a prouvé au monde entier qu'une armée occidentale moderne pouvait être vaincue par une armée de libération populaire, galvanisant les mouvements nationalistes à travers le monde entier."
+          "titre": "Amílcar Cabral et la Guinée-Bissau, un exemple proche du Sénégal",
+          "contenu": "Citer la lutte du PAIGC d'Amílcar Cabral en Guinée-Bissau (voisine directe de la Casamance) montre au correcteur du BFEM une excellente maîtrise de l'histoire régionale ouest-africaine."
         }
       ],
       "formules": []
@@ -89,135 +129,292 @@
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Classement des causes de la décolonisation",
-      "enonce": "Classez les éléments suivants dans le tableau adéquat en distinguant les causes internes des causes externes : \n- La création de l'ONU en 1945\n- Le rôle des anciens combattants\n- L'anticolonialisme des États-Unis et de l'URSS\n- Le réveil des nationalismes et l'action des élites locales\n- L'affaiblissement économique et militaire de la France et de la Grande-Bretagne",
+      "titre": "Classer causes internes et causes externes",
+      "enonce": "Classez les facteurs suivants en deux catégories (Causes internes / Causes externes) : a) L'action de l'ONU et la résolution 1514 ; b) L'exploitation économique et le code de l'Indigénat ; c) L'anticolonialisme des États-Unis et de l'URSS ; d) La formation d'élites intellectuelles et de partis nationalistes ; e) La conférence de Bandoeng (1955) ; f) La grève des cheminots du Dakar-Niger (1947-1948).",
       "corrige_etapes": [
-        "Identifier la distinction entre interne (au sein des colonies) et externe (sur la scène internationale ou dans les métropoles).",
-        "Ranger les causes internes : Le réveil des nationalismes et l'action des élites locales ; Le rôle des anciens combattants.",
-        "Ranger les causes externes : La création de l'ONU en 1945 ; L'anticolonialisme des États-Unis et de l'URSS ; L'affaiblissement économique et militaire de la France et de la Grande-Bretagne."
+        "Causes internes : b) exploitation économique et Indigénat ; d) élites intellectuelles et partis nationalistes ; f) grève des cheminots du Dakar-Niger.",
+        "Causes externes : a) action de l'ONU et résolution 1514 ; c) anticolonialisme des États-Unis et de l'URSS ; e) conférence de Bandoeng (1955)."
       ],
       "necessite_schema": false
     },
     {
       "numero": 2,
-      "type": "Approfondissement",
-      "titre": "Comparaison des formes de décolonisation",
-      "enonce": "À travers les exemples de l'Inde et de l'Algérie, comparez les deux grandes formes de décolonisation en mettant en évidence leurs méthodes et leurs conséquences politiques.",
+      "type": "Application",
+      "titre": "Associer pays, leaders et formes de décolonisation",
+      "enonce": "Pour chacun des pays suivants, indiquez la date d'indépendance, un leader majeur et la forme de décolonisation (pacifique ou violente) : Inde ; Ghana ; Algérie ; Guinée-Bissau ; Sénégal.",
       "corrige_etapes": [
-        "Présenter l'Inde comme modèle de la voie pacifiée et négociée, menée par le Congrès et Gandhi (non-violence, accords de 1947).",
-        "Présenter l'Algérie comme modèle de la voie armée, menée par le FLN (guerre de libération de 1954 à 1962, accords d'Évian).",
-        "Comparer les conséquences : transition institutionnelle négociée pour l'Inde versus conflit extrêmement violent, traumatismes profonds et rupture brutale pour l'Algérie."
+        "Inde : 1947 — Gandhi / Nehru — forme pacifique/négociée (malgré les violences liées à la partition).",
+        "Ghana (ex-Gold Coast) : 6 mars 1957 — Kwame Nkrumah — forme pacifique/négociée.",
+        "Algérie : 5 juillet 1962 — FLN (Ahmed Ben Bella, etc.) — forme violente/armée (guerre de 1954 à 1962).",
+        "Guinée-Bissau : 1973-1974 — Amílcar Cabral (PAIGC) — forme violente/armée contre le Portugal.",
+        "Sénégal : 4 avril 1960 — Léopold Sédar Senghor / Mamadou Dia — forme pacifique/négociée."
       ],
       "necessite_schema": false
     },
     {
       "numero": 3,
-      "type": "Sujet_Examen",
-      "titre": "Dissertation historique (Type BFEM)",
-      "enonce": "Sujet : 'La Seconde Guerre mondiale a sonné le glas des empires coloniaux.' Discutez cette affirmation en analysant les causes de la décolonisation.",
+      "type": "Approfondissement",
+      "titre": "Pourquoi certains territoires connaissent-ils une guerre et d'autres non ?",
+      "enonce": "Expliquez en deux paragraphes pourquoi la décolonisation a été négociée au Sénégal et au Ghana, alors qu'elle a donné lieu à des guerres longues en Algérie et en Guinée-Bissau.",
       "corrige_etapes": [
-        "Introduction : Poser le contexte de la Seconde Guerre mondiale (1939-1945), définir la décolonisation et formuler la problématique (dans quelle mesure le conflit mondial est-il le déclencheur fondamental de la fin des empires ?).",
-        "Première partie : Analyser l'impact direct du conflit (affaiblissement des métropoles, mythe de l'invincibilité balayé par les défaites face au Japon, Charte de l'Atlantique et principe du droit des peuples).",
-        "Deuxième partie : Montrer que les causes internes étaient déjà à l'œuvre (rôle des élites formées en occident, revendications des anciens combattants, prise de conscience nationaliste).",
-        "Conclusion : Synthétiser les arguments en montrant que la guerre a agi comme un puissant accélérateur d'un processus inéluctable."
+        "1) Cas pacifiques (Sénégal, Ghana) : territoires d'exploitation à faible peuplement européen permanent ; les métropoles britannique et française préfèrent négocier des étapes d'autonomie puis l'indépendance afin de maintenir des liens économiques et diplomatiques amicaux.",
+        "2) Cas violents (Algérie, Guinée-Bissau) : en Algérie, la présence d'un million de colons européens et le statut de départements français bloquent le dialogue ; dans les colonies portugaises, la dictature de Salazar refuse obstinément toute réforme, obligeant les nationalistes (FLN, PAIGC) à prendre les armes."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Le rôle décisif de l'ONU dans la décolonisation",
+      "enonce": "Montrez comment l'ONU a soutenu le mouvement de décolonisation entre 1945 et 1960.",
+      "corrige_etapes": [
+        "1) Principe fondateur : la Charte de San Francisco (1945) reconnaît l'égalité des nations et le droit des peuples à disposer d'eux-mêmes.",
+        "2) Tribune diplomatique : les nouveaux pays indépendants d'Asie et d'Afrique y dénoncent les abus coloniaux et font pression sur les métropoles européennes.",
+        "3) Acte juridique majeur : le 14 décembre 1960, l'Assemblée générale adopte la résolution 1514 (« Déclaration sur l'octroi de l'indépendance aux pays et aux peuples coloniaux »), qui déclare le colonialisme contraire aux droits de l'homme."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "Dissertation BFEM : Causes et formes de la décolonisation",
+      "enonce": "Sujet type BFEM : « Entre 1945 et 1975, la décolonisation a bouleversé la carte politique de l'Asie et de l'Afrique. » Après avoir analysé les causes internes et externes de ce mouvement, présentez les deux principales formes qu'il a revêtues en vous appuyant sur des exemples précis.",
+      "corrige_etapes": [
+        "Introduction : définition de la décolonisation, cadre spatio-temporel (Asie puis Afrique entre 1945 et 1975), problématique (quels facteurs expliquent l'effondrement des empires coloniaux et selon quelles modalités les peuples colonisés ont-ils conquis leur indépendance ?), annonce du plan.",
+        "Partie I — Les causes de la décolonisation : 1) Causes internes (exploitation économique, Indigénat, élites intellectuelles, partis politiques comme le RDA, syndicats, anciens combattants). 2) Causes externes (affaiblissement de l'Europe après 1945, anticolonialisme des États-Unis et de l'URSS, rôle de l'ONU et conférence de Bandoeng en 1955).",
+        "Transition : selon l'attitude des métropoles et la nature des colonies, cette aspiration commune à la liberté emprunte deux voies distinctes.",
+        "Partie II — Les deux grandes formes de décolonisation : 1) La voie pacifique ou négociée : dialogue, grèves et étapes constitutionnelles (Inde de Gandhi en 1947, Ghana de Nkrumah en 1957, Afrique noire française dont le Sénégal en 1960). 2) La voie violente ou armée : guerres de libération nationale face au blocage colonial (Indochine 1946-1954 et Diên Biên Phu, Algérie 1954-1962 avec le FLN, colonies portugaises comme la Guinée-Bissau d'Amílcar Cabral).",
+        "Conclusion : bilan de la disparition des empires coloniaux et ouverture sur l'émergence du Tiers-Monde et les défis du développement des jeunes États."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Commentaire de texte historique BFEM : Résolution 1514 de l'ONU (14 décembre 1960)",
+      "enonce": "Texte : « L'Assemblée générale [...] déclare que : 1. La sujétion des peuples à une subjugation, à une domination et à une exploitation étrangères constitue un déni des droits fondamentaux de l'homme, est contraire à la Charte des Nations unies et compromet la cause de la paix et de la coopération mondiales. 2. Tous les peuples ont le droit de libre détermination ; en vertu de ce droit, ils déterminent librement leur statut politique et poursuivent librement leur développement économique, social et culturel. 3. Le manque de préparation dans les domaines politique, économique ou social ou dans celui de l'enseignement ne doit jamais être pris comme prétexte pour retarder l'indépendance. » (ONU, Résolution 1514, 14 décembre 1960).\nQuestions : 1) Présentez le document (nature, date, contexte historique de l'année 1960). 2) Pour quelles raisons l'ONU condamne-t-elle la colonisation dans l'article 1 ? 3) Quel argument souvent utilisé par les puissances coloniales l'article 3 rejette-t-il fermement ?",
+      "corrige_etapes": [
+        "1) Présentation : extrait de la résolution 1514 adoptée par l'Assemblée générale de l'ONU le 14 décembre 1960. Le contexte est celui de « l'année de l'Afrique » (17 États africains deviennent indépendants en 1960 et entrent à l'ONU, renforçant le camp anticolonialiste).",
+        "2) Motifs de condamnation : l'ONU affirme que la domination coloniale viole les droits fondamentaux de l'homme, contredit la Charte de 1945 et menace la paix mondiale.",
+        "3) Rejet du prétexte colonial : l'article 3 réfute l'argument paternaliste des métropoles selon lequel les peuples colonisés ne seraient « pas encore prêts » ou « pas assez formés » pour se gouverner eux-mêmes ; il exige l'indépendance sans délai."
       ],
       "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "Quel événement international créé en 1945 consacre le droit des peuples à disposer d'eux-mêmes ?",
+      "question": "Quel grand événement de 1947-1948 illustre la force du mouvement syndical en AOF ?",
       "options": [
-        "La Société des Nations",
-        "L'Organisation des Nations Unies",
-        "Le Pacte de Varsovie",
-        "La Conférence de Bandoeng"
+        "La conférence de Munich",
+        "La grève des cheminots du Dakar-Niger",
+        "La bataille de Diên Biên Phu",
+        "La révolution des Œillets"
       ],
       "correctIndex": 1,
-      "explanation": "L'ONU, créée en 1945, inscrit dans sa Charte le principe fondamental du droit des peuples à disposer d'eux-mêmes, servant de tribune aux nationalistes."
+      "explanation": "Durant cinq mois, les cheminots d'AOF font grève pour obtenir l'égalité de statut avec les travailleurs européens."
     },
     {
-      "question": "Quelle superpuissance était la plus farouchement opposée au maintien des colonies européennes pour des raisons idéologiques et économiques ?",
+      "question": "Quel grand parti interterritorial africain est fondé à Bamako en octobre 1946 ?",
       "options": [
-        "La France",
-        "La Grande-Bretagne",
-        "Les États-Unis et l'URSS",
-        "Le Japon"
-      ],
-      "correctIndex": 2,
-      "explanation": "Les États-Unis et l'URSS, bien que rivaux, partageaient un anticolonialisme prononcé, les premiers pour ouvrir les marchés mondiaux, les seconds par idéologie marxiste-léniniste anti-impérialiste."
-    },
-    {
-      "question": "Quelle figure historique symbolise la lutte pacifique et la non-violence pour l'indépendance de l'Inde ?",
-      "options": [
-        "Hồ Chí Minh",
-        "Mahatma Gandhi",
-        "Ahmed Ben Bella",
-        "Kwame Nkrumah"
+        "Le FLN",
+        "Le RDA (Rassemblement démocratique africain)",
+        "Le PAIGC",
+        "Le Parti du Congrès"
       ],
       "correctIndex": 1,
-      "explanation": "Mahatma Gandhi a théorisé et appliqué le Satyagraha (la force de la vérité et la non-violence) pour arracher l'indépendance de l'Inde face à la Couronne britannique."
+      "explanation": "Le RDA fédère des sections politiques dans presque toute l'AOF et l'AEF pour lutter contre les abus coloniaux."
     },
     {
-      "question": "En quelle année s'est déroulée la décisive bataille de Diên Biên Phu marquant la défaite française en Indochine ?",
+      "question": "Quel pays d'Asie accède à l'indépendance en août 1947 grâce à la lutte non-violente de Gandhi ?",
       "options": [
-        "1945",
-        "1954",
-        "1956",
-        "1962"
+        "Le Vietnam",
+        "L'Inde",
+        "L'Indonésie",
+        "La Corée"
       ],
       "correctIndex": 1,
-      "explanation": "La bataille de Diên Biên Phu s'est achevée en mai 1954 par la victoire des troupes du Việt Minh sur le corps expéditionnaire français."
+      "explanation": "L'Inde britannique devient indépendante en août 1947 (avec partition en Inde et Pakistan)."
     },
     {
-      "question": "Quel territoire français d'Afrique du Nord a connu une longue guerre d'indépendance de 1954 à 1962 ?",
+      "question": "Quel est le premier pays d'Afrique noire subsaharienne colonisée à obtenir son indépendance en 1957 ?",
       "options": [
         "Le Sénégal",
-        "Le Maroc",
+        "Le Ghana (ex-Gold Coast)",
         "L'Algérie",
-        "La Tunisie"
+        "La Guinée-Bissau"
       ],
-      "correctIndex": 2,
-      "explanation": "L'Algérie, considérée comme partie intégrante de la France, a mené une guerre de libération nationale très dure dirigée par le FLN entre 1954 et 1962."
+      "correctIndex": 1,
+      "explanation": "Dirigé par Kwame Nkrumah, le Ghana proclame son indépendance le 6 mars 1957."
+    },
+    {
+      "question": "Quelle bataille de mai 1954 met fin à la présence coloniale française en Indochine ?",
+      "options": [
+        "Stalingrad",
+        "Diên Biên Phu",
+        "El-Alamein",
+        "Verdun"
+      ],
+      "correctIndex": 1,
+      "explanation": "La défaite française à Diên Biên Phu (7 mai 1954) conduit aux accords de Genève."
+    },
+    {
+      "question": "Quels accords de mars 1962 mettent fin à la guerre d'Algérie ?",
+      "options": [
+        "Les accords d'Helsinki",
+        "Les accords d'Évian",
+        "Les accords de Genève",
+        "Les accords de Yalta"
+      ],
+      "correctIndex": 1,
+      "explanation": "Signés le 18 mars 1962, les accords d'Évian reconnaissent l'indépendance de l'Algérie."
+    },
+    {
+      "question": "Pourquoi appelle-t-on 1960 « l'année de l'Afrique » ?",
+      "options": [
+        "Parce que le premier sommet de l'UA y a lieu",
+        "Parce que 17 pays africains accèdent à l'indépendance cette année-là",
+        "Parce que le mur de Berlin tombe",
+        "Parce que le Portugal libère toutes ses colonies"
+      ],
+      "correctIndex": 1,
+      "explanation": "En 1960, 17 pays africains (dont le Sénégal, le Mali, le Nigeria, le Congo...) deviennent indépendants."
+    },
+    {
+      "question": "Quel leader a conduit la lutte armée de libération de la Guinée-Bissau et du Cap-Vert avec le PAIGC ?",
+      "options": [
+        "Kwame Nkrumah",
+        "Amílcar Cabral",
+        "Jawaharlal Nehru",
+        "Hô Chi Minh"
+      ],
+      "correctIndex": 1,
+      "explanation": "Amílcar Cabral, fondateur du PAIGC, est une figure majeure de la lutte anticoloniale en Afrique lusophone."
+    },
+    {
+      "question": "Quelle résolution de l'ONU de décembre 1960 exige l'octroi de l'indépendance à tous les peuples colonisés ?",
+      "options": [
+        "La résolution 1514",
+        "Le plan Marshall",
+        "La loi-cadre",
+        "La Charte de l'Atlantique"
+      ],
+      "correctIndex": 0,
+      "explanation": "Adoptée le 14 décembre 1960, la résolution 1514 condamne fermement le colonialisme."
+    },
+    {
+      "question": "Quelle puissance coloniale européenne a refusé la décolonisation jusqu'à la Révolution des Œillets en 1974 ?",
+      "options": [
+        "Le Royaume-Uni",
+        "Le Portugal",
+        "La Belgique",
+        "Les Pays-Bas"
+      ],
+      "correctIndex": 1,
+      "explanation": "La dictature portugaise n'abandonne l'Angola, le Mozambique et la Guinée-Bissau qu'après la chute du régime en 1974."
+    },
+    {
+      "question": "Quel mouvement culturel fondé par Senghor, Césaire et Damas valorise la dignité des cultures noires ?",
+      "options": [
+        "La Perestroïka",
+        "La Négritude",
+        "L'Ostpolitik",
+        "Le Non-Alignement"
+      ],
+      "correctIndex": 1,
+      "explanation": "La Négritude affirme l'identité et la valeur des civilisations africaines face à l'assimilation coloniale."
+    },
+    {
+      "question": "Pourquoi les États-Unis s'opposent-ils aux empires coloniaux européens après 1945 ?",
+      "options": [
+        "Pour soutenir le communisme en Afrique",
+        "Par tradition anticoloniale, pour accéder à de nouveaux marchés et freiner l'influence soviétique",
+        "Pour annexer l'Inde et l'AOF",
+        "Pour dissoudre l'ONU"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les USA souhaitent la liberté commerciale et craignent que la persistance du colonialisme ne pousse les peuples vers l'URSS."
     }
   ],
   "fiche_memo": [
-    "La décolonisation est la fin des empires coloniaux et l'accès à la souveraineté des peuples dominés.",
-    "Causes internes : réveil des nationalismes, rôle des élites intellectuelles et des anciens combattants.",
-    "Causes externes : Seconde Guerre mondiale, affaiblissement de l'Europe, rôle de l'ONU, anticolonialisme des superpuissances.",
-    "Voie pacifique (négociée) : dialogue institutionnel, réformes, transition politique (ex: l'Inde en 1947).",
-    "Voie armée (violente) : guerres de libération nationale face au refus des métropoles (ex: Indochine, Algérie).",
-    "Diên Biên Phu (1954) : symbole de la défaite militaire d'une puissance coloniale face à une armée de libération."
+    "Décolonisation : processus d'accession à l'indépendance des peuples colonisés, en deux grandes vagues (Asie 1945-1955, Afrique 1956-1975).",
+    "Causes internes : exploitation économique et Indigénat, formation d'élites (William-Ponty, Négritude), partis politiques (RDA, Parti du Congrès), syndicats (grève Dakar-Niger 1947-1948) et anciens combattants.",
+    "Causes externes : affaiblissement de l'Europe après 1945, anticolonialisme des États-Unis et de l'URSS, Charte de l'ONU (1945) et résolution 1514 (1960), conférence de Bandoeng (1955).",
+    "Forme pacifique/négociée : dialogue politique, grèves et étapes constitutionnelles (Inde de Gandhi 1947, Ghana de Nkrumah 1957, Sénégal et AOF en 1960).",
+    "Forme violente/armée : guerres de libération nationale face au refus des métropoles (Indochine 1946-1954 / Diên Biên Phu ; Algérie 1954-1962 / FLN / accords d'Évian).",
+    "Colonies portugaises : lutte armée tardive (PAIGC d'Amílcar Cabral en Guinée-Bissau, Angola, Mozambique) achevée après la Révolution des Œillets (1974).",
+    "1960 est « l'année de l'Afrique » avec l'indépendance de 17 pays africains."
   ],
   "lexique": [
     {
       "terme": "Décolonisation",
-      "definition": "Processus historique par lequel une colonie accède à l'indépendance et à la souveraineté internationale."
+      "definition": "Processus historique par lequel un territoire colonisé met fin à la tutelle étrangère et accède à la souveraineté politique."
     },
     {
       "terme": "Nationalisme",
-      "definition": "Idéologie politique affirmant la conscience d'appartenir à une nation et revendiquant son droit à l'indépendance et à l'autodétermination."
+      "definition": "Mouvement politique et culturel revendiquant la dignité, l'unité et l'indépendance d'un peuple ou d'une nation."
     },
     {
-      "terme": "Commonwealth",
-      "definition": "Association politique intergouvernementale regroupant la Grande-Bretagne et la plupart de ses anciennes colonies."
+      "terme": "Négritude",
+      "definition": "Mouvement littéraire et politique initié dans les années 1930 par Senghor, Césaire et Damas pour défendre et valoriser les cultures noires."
     },
     {
-      "terme": "Satyagraha",
-      "definition": "Concept de résistance à l'injustice par la non-violence et la désobéissance civile, forgé par Gandhi."
+      "terme": "RDA",
+      "definition": "Rassemblement démocratique africain, grand parti politique interterritorial fondé à Bamako en octobre 1946."
     },
     {
-      "terme": "Guérilla",
-      "definition": "Forme de guerre de harcèlement menée par des combattants irréguliers utilisant l'effet de surprise contre une armée régulière."
+      "terme": "Self-government",
+      "definition": "Politique britannique d'autonomie interne progressive préparant certains territoires à l'indépendance négociée."
     },
     {
-      "terme": "Métropole",
-      "definition": "Pays colonisateur exerçant sa domination politique et économique sur des territoires extérieurs appelés colonies."
+      "terme": "Viêt Minh",
+      "definition": "Mouvement nationaliste et communiste vietnamien dirigé par Hô Chi Minh contre la colonisation française (1946-1954)."
+    },
+    {
+      "terme": "FLN",
+      "definition": "Front de libération nationale, organisation politique et armée algérienne ayant mené la guerre d'indépendance (1954-1962)."
+    },
+    {
+      "terme": "PAIGC",
+      "definition": "Parti africain pour l'indépendance de la Guinée et du Cap-Vert, fondé par Amílcar Cabral pour libérer la Guinée-Bissau du Portugal."
+    },
+    {
+      "terme": "Résolution 1514",
+      "definition": "Texte adopté par l'ONU le 14 décembre 1960 proclamant le droit immédiat de tous les peuples colonisés à l'indépendance."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Chronologie",
+      "front": "Quelles sont les deux grandes vagues géographiques de la décolonisation ?",
+      "back": "1) L'Asie de 1945 à 1955 (Inde 1947, Indochine 1954) ; 2) L'Afrique de 1956 à 1975 (Maghreb, Ghana 1957, 17 pays en 1960, colonies portugaises 1974-1975)."
+    },
+    {
+      "tag": "Causes internes",
+      "front": "Citez quatre facteurs internes qui expliquent l'éveil anticolonial.",
+      "back": "L'exploitation économique/Indigénat, les élites intellectuelles (William-Ponty, Négritude), les partis et syndicats (RDA, Dakar-Niger) et les anciens combattants."
+    },
+    {
+      "tag": "Causes externes",
+      "front": "Citez quatre facteurs externes favorables à la décolonisation après 1945.",
+      "back": "L'affaiblissement de l'Europe, l'anticolonialisme des USA et de l'URSS, l'action de l'ONU (Charte 1945, résolution 1514) et la conférence de Bandoeng (1955)."
+    },
+    {
+      "tag": "Forme pacifique",
+      "front": "Donnez trois exemples de décolonisation pacifique/négociée avec leur leader.",
+      "back": "Inde (1947, Gandhi/Nehru), Ghana (1957, Kwame Nkrumah) et Sénégal (1960, Léopold Sédar Senghor)."
+    },
+    {
+      "tag": "Forme violente",
+      "front": "Donnez trois exemples de décolonisation par la lutte armée.",
+      "back": "L'Indochine (1946-1954, Viêt Minh), l'Algérie (1954-1962, FLN) et la Guinée-Bissau (1963-1974, PAIGC d'Amílcar Cabral)."
+    },
+    {
+      "tag": "1960",
+      "front": "Pourquoi l'année 1960 est-elle appelée « l'année de l'Afrique » ?",
+      "back": "Parce que 17 pays africains accèdent à l'indépendance en 1960 et que l'ONU adopte la résolution 1514 en décembre 1960."
     }
   ],
   "metadata_future": {
     "wolof_pret": false
-  },
-  "partie": "Programme officiel",
-  "resume_court": "Étude approfondie des causes internes et externes de la décolonisation ainsi que des deux voies d'accession à l'indépendance : la voie pacifique et la voie armée."
+  }
 }

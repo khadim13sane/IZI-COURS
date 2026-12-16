@@ -1,77 +1,141 @@
 {
   "id": "3eme-hist-11-imperialisme-asie",
   "niveau": "3eme",
-  "serie": "Tronc Commun",
+  "serie": "Collège — BFEM",
   "matiere": "histoire",
   "numero_chapitre": 11,
   "titre_chapitre": "L’impérialisme européen en Asie (y compris l’impérialisme russe)",
   "duree_heures": 4,
+  "partie": "Partie 3 : L’impérialisme dans le reste du monde",
+  "resume_court": "Analyse de l’impérialisme européen en Asie au XIXe siècle : colonies maritimes (Inde britannique, Indochine française, Indes néerlandaises), mise sous tutelle de la Chine par les traités inégaux et expansion continentale de la Russie.",
   "objectifs_pedagogiques": [
-    "Localiser les grands empires coloniaux européens en Asie dans les espaces indochinois, indiens et insulaires.",
-    "Expliquer les mécanismes de domination subis par la Chine impériale à travers le système des traités inégaux.",
-    "Décrire les axes de l'expansion territoriale russe en Sibérie, en Asie centrale et en Extrême-Orient.",
-    "Analyser les conséquences géopolitiques de la pénétration impérialiste en Asie au XIXe siècle."
+    "Expliquer l’organisation et l’exploitation des grands empires maritimes européens en Asie : l’Inde britannique, l’Indochine française et les Indes néerlandaises.",
+    "Analyser les mécanismes par lesquels la Chine impériale est réduite au statut de semi-colonie (guerres de l’opium, traités inégaux, zones d’influence).",
+    "Décrire la spécificité et les axes géographiques de l’impérialisme continental russe (Sibérie et Transsibérien, Asie centrale, Extrême-Orient).",
+    "Comparer les formes maritime et continentale de l’impérialisme en Asie et mesurer leurs conséquences sur les sociétés asiatiques.",
+    "Réussir une dissertation ou un commentaire de document historique de niveau BFEM sur l’impérialisme en Asie."
   ],
   "prerequis": [
-    "La révolution industrielle en Europe et ses besoins en matières premières et débouchés.",
-    "Le concept général d'impérialisme et de colonialisme au XIXe siècle.",
-    "La pénétration coloniale en Afrique à la même époque pour établir des comparaisons méthodologiques."
+    "La révolution industrielle en Europe et les moteurs du capitalisme colonial.",
+    "La comparaison avec la conquête coloniale et les systèmes coloniaux en Afrique.",
+    "L’émergence de l’impérialisme japonais étudiée au chapitre 10."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Quel événement de 1857 conduit la Couronne britannique à administrer directement l’Inde ?",
+      "options": [
+        "La guerre de l’opium",
+        "La révolte des Cipayes",
+        "La révolte des Boxers",
+        "La bataille de Tsushima"
+      ],
+      "correctIndex": 1,
+      "explanation": "Après la grande révolte des Cipayes en 1857, la Compagnie des Indes orientales est dissoute et l’Inde passe sous administration directe de la Couronne britannique."
+    },
+    {
+      "question": "Quel territoire asiatique la France regroupe-t-elle en une Union coloniale en 1887 ?",
+      "options": [
+        "L’Indonésie",
+        "L’Indochine",
+        "La Corée",
+        "La Birmanie"
+      ],
+      "correctIndex": 1,
+      "explanation": "L’Union indochinoise (1887) rassemble la Cochinchine, l’Annam, le Tonkin et le Cambodge, rejoints par le Laos en 1893."
+    },
+    {
+      "question": "Quelle grande ligne ferroviaire commencée en 1891 symbolise l’expansion russe vers l’Extrême-Orient ?",
+      "options": [
+        "Le Dakar-Niger",
+        "Le Transsibérien",
+        "Le Transsaharien",
+        "L’Orient-Express"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le Transsibérien relie la Russie européenne à Vladivostok sur le Pacifique et accélère la colonisation de la Sibérie."
+    }
   ],
   "sections": [
     {
-      "titre": "1. Les empires maritimes européens en Asie du Sud et du Sud-Est",
+      "titre": "1. L’Inde britannique : le « joyau de la Couronne »",
       "explication_complete": [
-        "Au cours du XIXe siècle, les puissances maritimes européennes, au premier rang desquelles la Grande-Bretagne, la France et les Pays-Bas, accentuent considérablement leur emprise sur le continent asiatique. L'Asie du Sud et du Sud-Est, carrefour des routes maritimes mondiales et réservoir de denrées précieuses, devient le théâtre d'une expansion coloniale méthodique et agressive.",
-        "En Inde, qualifiée de joyau de la couronne britannique, la transition s'effectue progressivement d'une domination commerciale exercée par la Compagnie des Indes orientales vers une administration directe par la Couronne britannique. La révolte des Cipayes en 1857 constitue le tournant décisif qui entraîne la dissolution de la Compagnie et la proclamation de l'Empire des Indes en 1876. L'administration coloniale britannique s'appuie sur une bureaucratie centralisée, le développement d'un réseau ferroviaire destiné à l'acheminement des matières premières (coton, jute, thé) vers les ports d'exportation, et sur le maintien d'une élite locale subordonnée.",
-        "Parallèlement, la France s'implique durablement dans la péninsule indochinoise. À partir de la seconde moitié du XIXe siècle, sous le Second Empire puis la Troisième République, la conquête progresse par étapes successives à partir de la Cochinchine pour englober progressivement l'Annam, le Tonkin et le Cambodge, avant d'intégrer le Laos pour former l'Union indochinoise en 1887. L'objectif français, outre le prestige géopolitique, est de concurrencer les Britanniques en ouvrant une voie commerciale vers le sud de la Chine. Les Pays-Bas, quant à their, consolident leur domination sur l'archipel des Indes néerlandaises (actuelle Indonésie), où ils imposent un système d'exploitation agricole rigoureux, le système des cultures obligatoires, drainant vers la métropole café, tabac et caoutchouc."
+        "Au XIXe siècle, l’Inde constitue la pièce maîtresse de l’Empire colonial britannique et le pivot de la puissance maritime de Londres dans l’océan Indien. Pendant longtemps, le sous-continent est contrôlé par une puissante société commerciale privée, la Compagnie britannique des Indes orientales (East India Company). Mais en 1857 éclate la grande révolte des Cipayes — soldats indiens enrôlés dans l’armée de la Compagnie — qui se transforme en vaste soulèvement contre les injustices fiscales, culturelles et politiques. Après une répression sanglante, le gouvernement britannique dissout la Compagnie en 1858 et place l’Inde sous l’autorité directe de la Couronne (le British Raj) ; en 1876, la reine Victoria est proclamée impératrice des Indes.",
+        "Pour gouverner cet immense territoire peuplé de centaines de millions d’habitants, la Grande-Bretagne associe deux méthodes. Les provinces stratégiques sont administrées directement par un corps d’élite de fonctionnaires britanniques (l’Indian Civil Service) sous la direction d’un vice-roi, tandis que plus de cinq cents États princiers conservent leurs maharadjahs sous la tutelle de résidents britanniques. Londres s’appuie également sur un réseau ferroviaire dense et sur le télégraphe, autant pour déplacer rapidement ses troupes que pour acheminer les richesses vers les grands ports de Bombay, Calcutta et Madras.",
+        "Sur le plan économique, l’Inde subit pleinement le pacte colonial. Jadis grande exportatrice de cotonnades artisanales réputées, son industrie textile traditionnelle est ruinée par l’afflux des tissus industriels bon marché venus de Manchester. L’Inde est alors spécialisée dans la fourniture de matières premières agricoles (coton brut, jute, thé, indigo, opium) et devient le premier marché d’exportation de l’industrie britannique. Cette domination provoque toutefois l’émergence d’une élite indienne formée à l’occidentale qui fonde en 1885 le Parti du Congrès national indien, futur moteur de la lutte pour l’indépendance."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "La logique économique de l'impérialisme maritime",
-          "contenu": "L'expansion coloniale européenne en Asie du Sud et du Sud-Est ne relève pas d'un simple désir d'exploration, mais répond à un impératif structurel du capitalisme industriel : sécuriser des sources d'approvisionnement en matières premières bon marché et s'assurer des marchés captifs pour l'écoulement des produits manufacturés européens."
+          "titre": "Le rôle central de l’Inde dans l’Empire britannique",
+          "contenu": "L’Inde fournit à la Grande-Bretagne des matières premières, un immense marché commercial, des revenus fiscaux et une armée coloniale qui sert à sécuriser les routes maritimes vers la Chine, la Birmanie et Singapour."
         },
         {
           "type": "EXEMPLE_RESOLU",
-          "titre": "L'organisation territoriale de l'Inde britannique",
-          "contenu": "La Grande-Bretagne a administré l'Inde en combinant deux méthodes : le contrôle direct des provinces par des fonctionnaires civils britanniques (l'Indian Civil Service) et le contrôle indirect des États princiers, dont les souverains conservaient une autonomie interne sous la stricte tutelle d'un résident britannique."
+          "titre": "La désindustrialisation de l’Inde coloniale",
+          "contenu": "Au XVIIIe siècle, l’Inde exportait des tissus de coton vers l’Europe. Au XIXe siècle, sous domination britannique, elle exporte du coton brut vers les usines anglaises et importe les tissus manufacturés de Grande-Bretagne : c’est un cas classique de pacte colonial."
         }
       ],
       "formules": []
     },
     {
-      "titre": "2. La Chine : souveraineté bafouée et traités inégaux",
+      "titre": "2. L’Indochine française et les autres empires maritimes en Asie du Sud-Est",
       "explication_complete": [
-        "Contrairement à l'Inde ou à l'Indochine, la Chine de la dynastie Qing parvient à préserver formellement son indépendance politique, mais elle subit une domination économique et territoriale multiforme exercée par une coalition de puissances occidentales et, ultérieurement, par le Japon. Cet affaiblissement s'amorce à l'issue des guerres de l'opium (1839-1842 et 1856-1860), conflits déclenchés par la volonté britannique de briser le monopole commercial chinois et d'imposer l'importation de l'opium produit en Inde.",
-        "La défaite militaire de la Chine consacre le système des traités inégaux, inauguré par le traité de Nankin en 1842. Ces accords imposés par la force accordent aux puissances étrangères des avantages exorbitants : cession de territoires (comme Hong Kong à la Grande-Bretagne), ouverture de ports au commerce international (les ports traités), exemption de la juridiction locale pour les ressortissants étrangers (principe de l'extraterritorialité) et fixation unilatérale de tarifs douaniers très bas.",
-        "À la fin du XIXe siècle, affaiblie par des révoltes intérieures majeures comme celle des Taiping et par sa défaite face au Japon lors de la guerre sino-japonaise de 1894-1895, la Chine est découpée en zones d'influence par les puissances européennes et le Japon. Chaque puissance y exerce des privilèges exclusifs en matière de construction ferroviaire, d'exploitation minière et d'investissements financiers, réduisant l'Empire du Milieu au statut de semi-colonie."
+        "Pour rivaliser avec la puissance britannique en Asie et ouvrir une voie commerciale vers le sud de la Chine, la France s’engage à son tour dans la conquête de la péninsule indochinoise à partir de la seconde moitié du XIXe siècle. Prenant prétexte de la persécution de missionnaires catholiques, les troupes de Napoléon III s’emparent de Saïgon et imposent à l’empereur d’Annam la cession de la Cochinchine (1862-1867), qui devient une colonie directe. En 1863, le Cambodge est placé sous protectorat français afin de bloquer l’influence du Siam (actuelle Thaïlande).",
+        "Sous la Troisième République, portée par Jules Ferry, la conquête s’accélère vers le nord malgré la vive résistance des mandarins et des combattants locaux (notamment les Pavillons noirs). En 1883-1885, la France impose son protectorat sur l’Annam et le Tonkin (au nord de l’actuel Vietnam). En 1887, ces territoires sont regroupés au sein de l’Union indochinoise, dirigée par un gouverneur général résidant à Hanoï, à laquelle s’ajoute le Laos en 1893. La mise en valeur coloniale repose sur la riziculture d’exportation en Cochinchine, les plantations d’hévéa (caoutchouc) et l’exploitation du charbon du Tonkin, au prix d’impôts lourds et de conditions de travail très dures pour les paysans et ouvriers indochinois.",
+        "Parallèlement, les Pays-Bas consolident leur emprise sur le riche archipel des Indes néerlandaises (actuelle Indonésie : Java, Sumatra, Bornéo). Ils y appliquent un système d’exploitation agricole rigoureux (le système des cultures obligatoires), drainant vers Amsterdam café, sucre, tabac, épices et caoutchouc. Quant aux États-Unis, ils s’implantent en Asie en 1898 en prenant les Philippines à l’Espagne. Seul le royaume du Siam (Thaïlande) parvient à préserver son indépendance en jouant le rôle d’État tampon entre l’Inde/Birmanie britanniques et l’Indochine française."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "La composition de l’Union indochinoise (1887-1893)",
+          "contenu": "L’Indochine française réunit cinq territoires aux statuts différents : une colonie d’administration directe (la Cochinchine) et quatre protectorats (le Cambodge, l’Annam, le Tonkin et le Laos)."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Ne pas confondre Inde britannique, Indochine et Indes néerlandaises",
+          "contenu": "Au BFEM, localisez précisément chaque espace : l’Inde appartient à la Grande-Bretagne ; l’Indochine (Vietnam, Cambodge, Laos actuels) à la France ; les Indes néerlandaises (Indonésie actuelle) aux Pays-Bas."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "3. La Chine impériale réduite au statut de semi-colonie",
+      "explication_complete": [
+        "Contrairement à l’Inde ou à l’Indochine, l’immense Empire chinois de la dynastie Qing n’est pas officiellement annexé par une seule puissance européenne : il conserve son empereur et son administration à Pékin. Pourtant, au cours du XIXe siècle, la Chine perd l’essentiel de sa souveraineté économique, douanière et judiciaire, ce qui conduit les historiens à la qualifier de « semi-colonie ». Cette chute brutale commence avec la première guerre de l’opium (1839-1842) : lorsque le gouvernement chinois interdit le trafic d’opium que les marchands britanniques importent d’Inde pour équilibrer leur commerce, Londres envoie sa flotte de guerre qui écrase facilement les jonques chinoises.",
+        "Vaincue, la Chine doit signer le traité de Nankin en 1842, premier d’une longue série de « traités inégaux » aggravés après la seconde guerre de l’opium (1856-1860, marquée par le sac du Palais d’Été par les troupes franco-britanniques). Ces traités imposent à Pékin des conditions humiliantes : cession de l’île de Hong Kong à la Grande-Bretagne, versement de lourdes indemnités de guerre, ouverture forcée de nombreux ports au commerce étranger (les ports traités comme Shanghai et Canton), fixation de droits de douane très bas contrôlés par les étrangers et privilège d’extraterritorialité soustrayant les ressortissants occidentaux aux tribunaux chinois.",
+        "Affaiblie par de graves crises internes (comme la révolte des Taiping) puis humiliée par sa défaite face au Japon en 1895, la Chine est découpée à la fin du XIXe siècle en « zones d’influence » par la Grande-Bretagne, la France, l’Allemagne, la Russie et le Japon, qui s’y attribuent concessions minières, lignes ferroviaires et ports à bail. En 1900, un violent sursaut populaire et xénophobe, la révolte des Boxers, assiège les ambassades étrangères à Pékin, mais une armée internationale de huit puissances écrase le mouvement et alourdit encore la tutelle étrangère, précipitant la chute de l’Empire chinois en 1911."
       ],
       "encadres": [
         {
           "type": "ATTENTION",
-          "titre": "Le statut particulier de la Chine",
-          "contenu": "Il ne faut jamais qualifier la Chine du XIXe siècle de colonie classique. Elle conserve son gouvernement impérial, sa capitale et ses institutions, mais elle est qualifiée de semi-colonie en raison de la perte totale de sa souveraineté économique, douanière et judiciaire."
+          "titre": "Pourquoi parle-t-on de « semi-colonie » pour la Chine ?",
+          "contenu": "La Chine n’est pas une colonie classique car elle garde un gouvernement officiel indépendant. Mais les traités inégaux, l’extraterritorialité et les zones d’influence étrangères la privent de sa souveraineté réelle : elle est donc une semi-colonie."
         },
         {
           "type": "METHODE",
-          "titre": "Analyser un traité inégaux dans une dissertation historique",
-          "contenu": "Pour traiter d'un traité inégal en composition historique, il faut systématiquement identifier trois éléments : les causes de sa signature (défaite militaire), les clauses concrètes (perte territoriale, extraterritorialité, indemnités de guerre) et les conséquences géopolitiques à long terme sur la souveraineté de l'État concerné."
+          "titre": "Présenter un traité inégal dans une copie BFEM",
+          "contenu": "Citez toujours un exemple précis (traité de Nankin, 1842) et détaillez ses trois types de clauses : territoriale (Hong Kong), commerciale/douanière (ports ouverts, taxes imposées) et juridique (extraterritorialité)."
         }
       ],
       "formules": []
     },
     {
-      "titre": "3. L’impérialisme continental de la Russie",
+      "titre": "4. L’impérialisme continental de la Russie en Asie",
       "explication_complete": [
-        "L'expansion de l'Empire russe en Asie constitue une forme singulière d'impérialisme, caractérisée par une continuité territoriale terrestre directe avec la métropole, contrastant avec les empires coloniaux maritimes. Cette poussée vers l'Est et le Sud s'articule autour de trois grands axes géographiques majeurs : la Sibérie, l'Asie centrale et l'Extrême-Orient.",
-        "En Sibérie, la colonisation s'accélère tout au long du XIXe siècle, stimulée par la construction titanesque du Transsibérien à partir de 1891. Cette ligne ferroviaire transcontinentale relie Saint-Pétersbourg à Vladivostok, facilitant l'acheminement de millions de colons russes et slaves, l'exploitation des immenses ressources forestières et minières, et l'affirmation de la souveraineté russe sur des territoires auparavant peu peuplés.",
-        "En Asie centrale, la Russie mène une avancée méthodique aux dépens des khanats locaux (Khiva, Boukhara, Kokand), achevant sa conquête dans les années 1860-1880 pour atteindre les confins de l'Afghanistan et de la Perse. Cette expansion amène la Russie en situation de rivalité directe avec l'Empire britannique pour le contrôle de la région, un affrontement géopolitique majeur connu sous le nom du Grand Jeu. Enfin, en Extrême-Orient, la Russie obtient de la Chine affaiblie des concessions territoriales significatives dans la région de l'Amour et du bassin maritime, et fonde Vladivostok, cherchant désespérément un accès aux mers chaudes libres de glaces, ce qui la conduira à l'affrontement fatal contre le Japon en 1904-1905."
+        "À la différence des puissances maritimes d’Europe occidentale (Grande-Bretagne, France, Pays-Bas) qui projettent leur domination outre-mer grâce à leurs flottes, l’Empire russe mène en Asie un impérialisme continental et contigu : il agrandit directement ses frontières terrestres vers l’Est et vers le Sud. Cette expansion poursuit trois objectifs majeurs : exploiter les immenses richesses naturelles et terres agricoles de l’Asie intérieure, sécuriser les frontières méridionales de l’Empire et conquérir enfin un accès permanent aux mers chaudes libres de glaces toute l’année.",
+        "L’expansion russe progresse selon trois grands axes. Vers l’Est, la Russie consolide son contrôle sur l’immense Sibérie et atteint le Pacifique en obtenant de la Chine affaiblie les territoires de l’Amour et en fondant le port de Vladivostok en 1860. Pour relier cet Extrême-Orient à Moscou et Saint-Pétersbourg, le tsar lance en 1891 la construction gigantesque du chemin de fer Transsibérien (plus de 9 000 km). Cette voie ferrée permet d’acheminer des millions de paysans colons russes, de transporter des troupes et d’exploiter les forêts et minerais sibériens.",
+        "Vers le Sud, en Asie centrale (Turkestan), l’armée russe conquiert entre les années 1860 et 1880 les anciens khanats musulmans de Tachkent, Boukhara, Khiva et Kokand, développant la culture du coton pour ses usines textiles. Cette poussée vers les frontières de la Perse et de l’Afghanistan provoque une vive rivalité géopolitique avec la Grande-Bretagne, soucieuse de protéger l’Inde : cet affrontement diplomatique et stratégique est appelé le « Grand Jeu ». Enfin, en voulant étendre son influence en Mandchourie et vers le port libre de glaces de Port-Arthur, l’impérialisme russe se heurte directement à l’impérialisme japonais, ce qui conduit à sa lourde défaite de 1904-1905."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "La spécificité de l'impérialisme russe",
-          "contenu": "L'impérialisme russe se distingue par sa nature contiguë et continentale. Contrairement aux puissances maritimes qui projettent leur puissance outre-mer par des flottes de guerre et des compagnies commerciales, la Russie étend ses frontières terrestres par la conquête militaire directe et la colonisation agraire de peuplement."
+          "titre": "Spécificité de l’impérialisme russe",
+          "contenu": "L’impérialisme russe est continental (extension par continuité terrestre), ferroviaire (Transsibérien dès 1891) et de peuplement (installation durable de millions de colons russes en Sibérie et en Asie centrale)."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Le « Grand Jeu » en Asie centrale",
+          "contenu": "La Grande-Bretagne redoutait que la Russie, après avoir conquis les khanats d’Asie centrale, ne menace l’Inde par l’Afghanistan. Les deux empires évitent finalement la guerre directe en 1907 en délimitant leurs zones d’influence en Perse et en maintenant l’Afghanistan comme État tampon."
         }
       ],
       "formules": []
@@ -81,148 +145,294 @@
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Localisation des empires coloniaux en Asie",
-      "enonce": "À partir des connaissances acquises sur le programme d'histoire, associez chaque puissance coloniale européenne à sa zone d'implantation principale en Asie : 1. Grande-Bretagne, 2. France, 3. Pays-Bas, 4. Russie. Zones : A. Indochine, B. Inde, C. Indes néerlandaises, D. Sibérie et Asie centrale.",
+      "titre": "Localiser les puissances impérialistes en Asie",
+      "enonce": "Associez chaque puissance impérialiste à son principal espace de domination en Asie et citez un fait précis pour chacune : 1. Grande-Bretagne ; 2. France ; 3. Pays-Bas ; 4. Russie.",
       "corrige_etapes": [
-        "Identifier la puissance 1 (Grande-Bretagne) : elle contrôle l'Inde et la Birmanie, donc 1 correspond à B.",
-        "Identifier la puissance 2 (France) : elle est implantée en Indochine, donc 2 correspond à A.",
-        "Identifier la puissance 3 (Pays-Bas) : elle domine l'archipel des Indes néerlandaises, donc 3 correspond à C.",
-        "Identifier la puissance 4 (Russie) : son expansion s'effectue en Sibérie et en Asie centrale, donc 4 correspond à D."
+        "1. Grande-Bretagne -> Inde (et Birmanie, Malaisie) : administration directe de la Couronne après la révolte des Cipayes (1857) et Empire des Indes (1876).",
+        "2. France -> Indochine : création de l’Union indochinoise en 1887 (Cochinchine, Annam, Tonkin, Cambodge, puis Laos en 1893).",
+        "3. Pays-Bas -> Indes néerlandaises (Indonésie actuelle) : système des cultures obligatoires (café, tabac, sucre, caoutchouc).",
+        "4. Russie -> Sibérie, Asie centrale (khanats) et Extrême-Orient : construction du Transsibérien (1891) et fondation de Vladivostok."
       ],
       "necessite_schema": false
     },
     {
       "numero": 2,
       "type": "Application",
-      "titre": "Définition et application du concept de traité inégal",
-      "enonce": "Expliquez pourquoi le traité de Nankin (1842) conclu entre la Grande-Bretagne et la Chine est qualifié de 'traité inégal'. Citez deux clauses concrètes de ce type de traité.",
+      "titre": "Comprendre le mécanisme des traités inégaux en Chine",
+      "enonce": "Expliquez pourquoi le traité de Nankin (1842) est qualifié de « traité inégal » et citez trois de ses conséquences concrètes sur la souveraineté de la Chine.",
       "corrige_etapes": [
-        "Définir le traité inégal comme un accord imposé par la force militaire par une puissance étrangère à un État souverain en position de faiblesse, créant un déséquilibre flagrant des droits et devoirs.",
-        "Citer la première clause : la cession territoriale à perpétuité de l'île de Hong Kong à la Couronne britannique.",
-        "Citer la seconde clause : l'ouverture de cinq ports au commerce international avec exemption des lois locales (extraterritorialité) pour les sujets britanniques."
+        "Définition : le traité de Nankin est imposé par la force militaire britannique à la Chine vaincue lors de la première guerre de l’opium ; il accorde des privilèges unilatéraux aux vainqueurs sans aucune réciprocité pour la Chine.",
+        "Conséquence 1 (territoriale) : cession de l’île de Hong Kong à la Grande-Bretagne.",
+        "Conséquence 2 (économique et douanière) : ouverture forcée de cinq ports au commerce étranger (ports traités) et perte du contrôle chinois sur ses tarifs douaniers.",
+        "Conséquence 3 (juridique) : privilège d’extraterritorialité permettant aux citoyens britanniques d’échapper aux lois et tribunaux chinois."
       ],
       "necessite_schema": false
     },
     {
       "numero": 3,
       "type": "Approfondissement",
-      "titre": "Comparaison des impérialismes maritime et continental",
-      "enonce": "Rédigez un paragraphe argumenté comparant les méthodes d'expansion de l'Empire britannique en Inde et de l'Empire russe en Asie centrale au XIXe siècle.",
+      "titre": "Comparer l’impérialisme maritime britannique et l’impérialisme continental russe",
+      "enonce": "Dans un paragraphe structuré, comparez les méthodes et les caractéristiques de l’impérialisme britannique en Inde et de l’impérialisme russe en Asie au XIXe siècle.",
       "corrige_etapes": [
-        "Mettre en évidence le caractère maritime et commercial de l'expansion britannique, s'appuyant sur une domination navale, une compagnie à charte puis une administration coloniale centralisée outre-mer.",
-        "Mettre en évidence le caractère continental et militaire de l'expansion russe, caractérisée par la conquête de territoires contigus, la colonisation agraire et l'intégration administrative directe au sein de l'empire.",
-        "Conclure sur la finalité commune de ces deux impérialismes : l'exploitation des ressources et l'affirmation de la puissance géopolitique mondiale au détriment des souverainetés locales."
+        "Montrer le caractère maritime et commercial de l’impérialisme britannique : conquête outre-mer par la marine et une compagnie à charte (Compagnie des Indes orientales), puis administration coloniale (vice-roi, Indian Civil Service) reposant sur un faible nombre de Britanniques encadrant une immense population locale.",
+        "Montrer le caractère continental et contigu de l’impérialisme russe : agrandissement direct des frontières terrestres vers la Sibérie et l’Asie centrale, colonisation agricole de peuplement appuyée sur le chemin de fer Transsibérien et intégration directe dans l’Empire tsariste.",
+        "Conclure sur leur point commun : les deux empires cherchent des matières premières, des débouchés et une position stratégique dominante, ce qui les oppose dans le « Grand Jeu » en Asie centrale."
       ],
       "necessite_schema": false
     },
     {
       "numero": 4,
-      "type": "Sujet_Examen",
-      "titre": "Dissertation : La Chine face aux appétits impérialistes au XIXe siècle",
-      "enonce": "Dans un devoir structuré comprenant une introduction, un développement en deux parties et une conclusion, montrez comment la Chine impériale, grande puissance traditionnelle, a perdu sa souveraineté au cours du XIXe siècle face à l'offensive combinée des puissances occidentales et du Japon.",
+      "type": "Approfondissement",
+      "titre": "Expliquer la spécificité du statut chinois par rapport à l’Inde",
+      "enonce": "Comparez la situation politique de l’Inde et celle de la Chine face à l’impérialisme européen à la fin du XIXe siècle. Pourquoi utilise-t-on deux termes différents pour les qualifier ?",
       "corrige_etapes": [
-        "Introduction : Poser le contexte de la Chine des Qing, introduire la problématique de la transformation d'un empire puissant en semi-colonie, et annoncer le plan (1. L'ouverture forcée et les traités inégaux, 2. Le partage en zones d'influence et les résistances).",
-        "Développement - Partie 1 : Analyser le déclenchement des guerres de l'opium et la signature des traités inégaux (Nankin, ports ouverts, extraterritorialité, pertes douanières).",
-        "Développement - Partie 2 : Étudier le découpage de la Chine en zones d'influence suite aux défaites face au Japon en 1895, et mentionner les sursauts nationalistes (révolte des Boxers).",
-        "Conclusion : Faire le bilan de la soumission de la Chine et ouvrir sur les bouleversements politiques du XXe siècle (chute de l'Empire en 1911)."
+        "L’Inde est une colonie directe intégrale (British Raj) : la Couronne britannique y exerce officiellement la souveraineté politique par l’intermédiaire d’un vice-roi et de son administration.",
+        "La Chine est une semi-colonie : elle conserve formellement son empereur (dynastie Qing), sa capitale (Pékin) et son administration, mais sa souveraineté réelle est confisquée par plusieurs puissances étrangères via les traités inégaux, l’extraterritorialité et le partage en zones d’influence.",
+        "Conclure que les Européens ont adapté les formes de domination (colonie directe, protectorat ou semi-colonie) selon la taille des États et les rivalités entre puissances."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "Dissertation BFEM : Les visages de l’impérialisme européen en Asie au XIXe siècle",
+      "enonce": "Sujet de dissertation (BFEM) : Au XIXe siècle, l’Asie devient un vaste champ d’expansion pour les puissances européennes. Après avoir présenté les empires coloniaux maritimes (Inde britannique, Indochine française), vous analyserez la mise sous tutelle de la Chine par les traités inégaux, puis vous montrerez la spécificité de l’impérialisme continental russe.",
+      "corrige_etapes": [
+        "Introduction : Situer le contexte (essor industriel européen et recherche de matières premières, de débouchés et de prestige). Poser la problématique : sous quelles formes diverses l’impérialisme européen s’est-il imposé sur le continent asiatique au XIXe siècle ? Annoncer le plan en trois parties.",
+        "Partie I — Les empires maritimes en Asie du Sud et du Sud-Est : 1) L’Inde britannique (passage de la Compagnie des Indes à la Couronne après la révolte des Cipayes de 1857, Empire des Indes en 1876, exploitation économique). 2) L’Indochine française (Cochinchine, Annam, Tonkin, Cambodge, Laos, Union indochinoise en 1887) et les Indes néerlandaises.",
+        "Partie II — La Chine réduite au statut de semi-colonie : Guerres de l’opium (1839-1842 et 1856-1860), traité de Nankin, traités inégaux (Hong Kong, ports ouverts, extraterritorialité, douanes), découpage en zones d’influence et écrasement de la révolte des Boxers (1900).",
+        "Partie III — L’impérialisme continental russe : Extension par continuité terrestre vers la Sibérie (Transsibérien en 1891, Vladivostok), l’Asie centrale (khanats, rivalité du « Grand Jeu » avec Londres) et l’Extrême-Orient (choc avec le Japon en 1904-1905).",
+        "Conclusion : Synthétiser la diversité des formes de domination (colonies, protectorats, semi-colonie, empire continental) et ouvrir sur la montée des mouvements nationalistes asiatiques au XXe siècle."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Commentaire de texte historique BFEM : Le traité de Nankin (1842)",
+      "enonce": "Texte : « Article 2 : Sa Majesté l’Empereur de Chine consent à ce que les sujets britanniques puissent résider et faire librement le commerce dans les ports de Canton, Amoy, Foutchéou, Ningpo et Shanghai. Article 3 : Sa Majesté l’Empereur de Chine cède à Sa Majesté la Reine de Grande-Bretagne l’île de Hong Kong pour être possédée à perpétuité. Article 6 : L’Empereur de Chine s’engage à payer la somme de vingt et un millions de dollars d’indemnité. » (Extraits adaptés du traité de Nankin, 29 août 1842). Questions : 1) Présentez le document (nature, date, signataires et guerre qui l’a précédé). 2) Relevez dans le texte les trois catégories de concessions imposées à la Chine. 3) Expliquez pourquoi ce traité marque le début de la perte de souveraineté de la Chine au XIXe siècle.",
+      "corrige_etapes": [
+        "Question 1 (Présentation) : Extraits d’un traité diplomatique international signé le 29 août 1842 entre la Grande-Bretagne et l’Empire chinois (dynastie Qing), à l’issue de la première guerre de l’opium (1839-1842) remportée par les Britanniques.",
+        "Question 2 (Analyse du texte) : Trois concessions majeures : 1) Commerciale (ouverture forcée de cinq ports au commerce britannique : Canton, Amoy, Foutchéou, Ningpo, Shanghai) ; 2) Territoriale (cession à perpétuité de Hong Kong) ; 3) Financière (lourde indemnité de guerre de 21 millions de dollars).",
+        "Question 3 (Portée historique) : Ce traité inaugure le système des « traités inégaux » bientôt imités par la France, les États-Unis et la Russie. Complété par l’extraterritorialité et le contrôle des douanes, puis par le découpage en zones d’influence, il réduit la Chine impériale au statut de semi-colonie."
       ],
       "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "Quel événement marque le passage de l'administration de l'Inde de la Compagnie des Indes orientales à la Couronne britannique ?",
+      "question": "Quelle compagnie privée a administré l’Inde avant 1858 ?",
       "options": [
-        "La signature du traité de Nankin",
-        "La révolte des Cipayes en 1857",
-        "La guerre russo-japonaise",
-        "La proclamation de l'Indochine française"
+        "La Compagnie du Sénégal",
+        "La Compagnie britannique des Indes orientales",
+        "La Compagnie du Congo",
+        "La Compagnie du Transsibérien"
       ],
       "correctIndex": 1,
-      "explanation": "La grande révolte des Cipayes en 1857 met en évidence les limites de la gestion par une compagnie privée, entraînant la nationalisation de l'administration indienne par la Couronne britannique."
+      "explanation": "La Compagnie britannique des Indes orientales (East India Company) a contrôlé l’Inde jusqu’à sa dissolution après la révolte des Cipayes de 1857."
     },
     {
-      "question": "Comment qualifie-t-on le statut de la Chine au XIXe siècle face aux puissances impérialistes ?",
+      "question": "En quelle année la reine Victoria est-elle proclamée impératrice des Indes ?",
       "options": [
-        "Une colonie intégrale",
-        "Un protectorat total",
-        "Une semi-colonie",
-        "Un État allié égal"
+        "1842",
+        "1857",
+        "1876",
+        "1895"
       ],
       "correctIndex": 2,
-      "explanation": "La Chine conserve ses institutions et son empereur mais perd totalement sa souveraineté économique, douanière et judiciaire, ce qui la définit comme une semi-colonie."
+      "explanation": "L’Empire des Indes (British Raj) est officiellement proclamé en 1876."
     },
     {
-      "question": "Quel grand projet ferroviaire symbolise l'impérialisme continental de la Russie en Asie ?",
+      "question": "Quel parti politique nationaliste indien est fondé en 1885 par l’élite scolarisée ?",
       "options": [
-        "Le Transsaharien",
-        "Le Transsibérien",
-        "Le chemin de fer de Bagdad",
-        "Le Cap-Le Caire"
+        "Le Parti communiste chinois",
+        "Le Parti du Congrès national indien",
+        "Le Kuomintang",
+        "La Ligue arabe"
       ],
       "correctIndex": 1,
-      "explanation": "Le Transsibérien, commencé en 1891, relie Saint-Pétersbourg à Vladivostok et permet le peuplement et l'exploitation de la Sibérie."
+      "explanation": "Fondé en 1885, le Congrès national indien deviendra la principale force de la lutte pour l’indépendance de l’Inde."
     },
     {
-      "question": "Qu'appelle-t-on le 'Grand Jeu' au XIXe siècle ?",
+      "question": "Quel territoire constituait la seule colonie directe au sein de l’Union indochinoise française ?",
       "options": [
-        "La compétition commerciale entre la France et l'Allemagne en Chine",
-        "La rivalité géopolitique entre la Russie et la Grande-Bretagne en Asie centrale",
-        "La guerre entre la Chine et le Japon",
-        "Le partage colonial de l'Afrique"
+        "Le Cambodge",
+        "La Cochinchine",
+        "Le Laos",
+        "L’Annam"
       ],
       "correctIndex": 1,
-      "explanation": "Le Grand Jeu désigne l'affrontement diplomatique et stratégique entre l'Empire russe et l'Empire britannique pour le contrôle de l'Asie centrale."
+      "explanation": "La Cochinchine (sud du Vietnam actuel) était une colonie directe, tandis que le Cambodge, l’Annam, le Tonkin et le Laos étaient des protectorats."
     },
     {
-      "question": "Quel territoire asiatique la France regroupe-t-elle en une Union en 1887 ?",
+      "question": "Quel pays européen dominait les Indes néerlandaises (actuelle Indonésie) ?",
       "options": [
-        "Les Indes néerlandaises",
-        "L'Indochine",
-        "L'Inde du Sud",
-        "La Corée"
+        "La France",
+        "Les Pays-Bas",
+        "La Russie",
+        "L’Allemagne"
       ],
       "correctIndex": 1,
-      "explanation": "L'Union indochinoise regroupe la Cochinchine, l'Annam, le Tonkin et le Cambodge, auxquels s'ajoutera le Laos ultérieurement."
+      "explanation": "Les Pays-Bas contrôlaient l’archipel indonésien où ils exploitaient café, sucre, tabac et caoutchouc."
+    },
+    {
+      "question": "Quel royaume d’Asie du Sud-Est est resté indépendant comme État tampon entre Britanniques et Français ?",
+      "options": [
+        "Le Siam (Thaïlande)",
+        "La Birmanie",
+        "Le Cambodge",
+        "Le Laos"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le Siam a préservé son indépendance en jouant habilement sur la rivalité franco-britannique."
+    },
+    {
+      "question": "Quel conflit déclenche le système des traités inégaux en Chine en 1839-1842 ?",
+      "options": [
+        "La guerre russo-japonaise",
+        "La première guerre de l’opium",
+        "La révolte des Cipayes",
+        "La guerre de Crimée"
+      ],
+      "correctIndex": 1,
+      "explanation": "La défaite chinoise face à la Grande-Bretagne lors de la première guerre de l’opium aboutit au traité de Nankin (1842)."
+    },
+    {
+      "question": "Quelle île la Chine doit-elle céder à la Grande-Bretagne par le traité de Nankin en 1842 ?",
+      "options": [
+        "Taïwan",
+        "Hong Kong",
+        "Ceylan",
+        "Sakhaline"
+      ],
+      "correctIndex": 1,
+      "explanation": "Hong Kong est cédée à la Couronne britannique par le traité de Nankin de 1842."
+    },
+    {
+      "question": "Que signifie le privilège d’extraterritorialité imposé à la Chine ?",
+      "options": [
+        "Les étrangers résidant en Chine échappent aux lois et tribunaux chinois",
+        "Les Chinois peuvent juger les étrangers à Londres",
+        "La Chine annexe de nouveaux territoires",
+        "Les étrangers paient deux fois plus d’impôts"
+      ],
+      "correctIndex": 0,
+      "explanation": "L’extraterritorialité soustrait les ressortissants étrangers à la justice du pays hôte, portant atteinte à sa souveraineté."
+    },
+    {
+      "question": "Quelle révolte populaire anticoloniale chinoise est écrasée par huit puissances étrangères en 1900 ?",
+      "options": [
+        "La révolte des Cipayes",
+        "La révolte des Boxers",
+        "La révolution Meiji",
+        "La révolte d’Aba"
+      ],
+      "correctIndex": 1,
+      "explanation": "En 1900, les Boxers assiègent les légations étrangères à Pékin avant d’être écrasés par une coalition internationale."
+    },
+    {
+      "question": "Quelle est la caractéristique principale de l’impérialisme russe en Asie ?",
+      "options": [
+        "Un impérialisme exclusivement maritime",
+        "Un impérialisme continental et contigu appuyé sur la conquête terrestre et le Transsibérien",
+        "Une domination limitée aux îles du Pacifique",
+        "Une simple alliance commerciale sans annexion"
+      ],
+      "correctIndex": 1,
+      "explanation": "Contrairement aux empires maritimes européens, la Russie étend ses frontières terrestres en Sibérie, en Asie centrale et en Extrême-Orient."
+    },
+    {
+      "question": "Quelles deux puissances s’opposent dans le « Grand Jeu » en Asie centrale au XIXe siècle ?",
+      "options": [
+        "La France et les Pays-Bas",
+        "La Russie et la Grande-Bretagne",
+        "Le Japon et l’Espagne",
+        "L’Allemagne et l’Italie"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le Grand Jeu désigne la rivalité stratégique entre la Russie tsariste progressant en Asie centrale et la Grande-Bretagne défendant l’Inde."
     }
   ],
   "fiche_memo": [
-    "L'impérialisme européen en Asie se manifeste sous deux formes principales : maritime (Grande-Bretagne, France, Pays-Bas) et continental (Russie).",
-    "L'Inde est le pivot de l'Empire colonial britannique, administrée directement après la révolte des Cipayes de 1857.",
-    "La France constitue l'Union indochinoise pour asseoir sa présence en Asie du Sud-Est.",
-    "La Chine subit les guerres de l'opium et se voit imposer des traités inégaux instaurant l'extraterritorialité.",
-    "La Russie étend son empire de manière contiguë à travers la Sibérie et l'Asie centrale, cherchant des accès aux mers chaudes.",
-    "Le partage de la Chine en zones d'influence à la fin du XIXe siècle illustre la domination des puissances occidentales et du Japon."
+    "Deux formes d’impérialisme européen en Asie : impérialisme maritime (Grande-Bretagne, France, Pays-Bas) et impérialisme continental (Russie).",
+    "Inde britannique (« joyau de la Couronne ») : passage de la Compagnie des Indes orientales à la Couronne après la révolte des Cipayes (1857) ; Empire des Indes (1876) ; désindustrialisation textile et pacte colonial.",
+    "Indochine française : conquête par étapes (Cochinchine colonie directe, puis protectorats sur Cambodge, Annam, Tonkin et Laos) ; Union indochinoise créée en 1887.",
+    "Indes néerlandaises (Indonésie) dominées par les Pays-Bas ; Siam (Thaïlande) seul État tampon resté indépendant en Asie du Sud-Est.",
+    "Chine semi-colonie : guerres de l’opium (1839-1842, 1856-1860), traité de Nankin (1842, cession de Hong Kong), traités inégaux (ports ouverts, extraterritorialité, douanes), zones d’influence et révolte des Boxers (1900).",
+    "Impérialisme continental russe : conquête de la Sibérie (Vladivostok 1860, Transsibérien dès 1891) et des khanats d’Asie centrale.",
+    "Rivalités impérialistes en Asie : « Grand Jeu » entre Russie et Grande-Bretagne en Asie centrale ; choc russo-japonais en Extrême-Orient (1904-1905)."
   ],
   "lexique": [
     {
-      "terme": "Impérialisme",
-      "definition": "Politique d'expansion par laquelle un État étend sa domination politique, économique et culturelle sur d'autres peuples ou territoires."
+      "terme": "Cipaye",
+      "definition": "Soldat indien enrôlé dans l’armée de la Compagnie britannique des Indes orientales ; leur révolte de 1857 entraîne l’administration directe de l’Inde par Londres."
+    },
+    {
+      "terme": "British Raj",
+      "definition": "Régime d’administration directe de l’Inde par la Couronne britannique de 1858 à 1947."
+    },
+    {
+      "terme": "Union indochinoise",
+      "definition": "Fédération coloniale créée par la France en 1887 regroupant la Cochinchine, l’Annam, le Tonkin, le Cambodge puis le Laos (1893)."
     },
     {
       "terme": "Traité inégal",
-      "definition": "Accord commercial et politique imposé par la force par une puissance victorieuse à un État vaincu, portant atteinte à sa souveraineté."
+      "definition": "Accord imposé par la force militaire à un État affaibli (comme la Chine), lui retirant une partie de sa souveraineté sans réciprocité."
     },
     {
       "terme": "Extraterritorialité",
-      "definition": "Privilège accordé aux ressortissants étrangers d'échapper aux lois et aux tribunaux du pays hôte pour être jugés selon les lois de leur pays d'origine."
-    },
-    {
-      "terme": "Cipaye",
-      "definition": "Soldat indien recruté dans l'infanterie de l'armée de la Compagnie des Indes orientales sous commandement britannique."
+      "definition": "Privilège permettant aux ressortissants étrangers d’être jugés selon les lois de leur pays et non selon celles de l’État où ils résident."
     },
     {
       "terme": "Semi-colonie",
-      "definition": "État qui conserve formellement son indépendance politique et ses institutions, mais dont l'économie et la souveraineté sont sous le contrôle total de puissances étrangères."
+      "definition": "État qui conserve formellement son gouvernement et son indépendance, mais dont l’économie, les douanes et la souveraineté sont contrôlées par des puissances étrangères."
     },
     {
-      "terme": "Ports traités",
-      "definition": "Ports chinois ouverts par force au commerce international en vertu des traités inégaux."
+      "terme": "Zones d’influence",
+      "definition": "Régions de Chine dans lesquelles une puissance étrangère se réservait des privilèges exclusifs (chemins de fer, mines, commerce)."
+    },
+    {
+      "terme": "Transsibérien",
+      "definition": "Ligne ferroviaire transcontinentale commencée en 1891 reliant la Russie européenne à Vladivostok sur le Pacifique."
+    },
+    {
+      "terme": "Grand Jeu",
+      "definition": "Rivalité géopolitique et diplomatique du XIXe siècle entre l’Empire russe et l’Empire britannique en Asie centrale."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Inde britannique",
+      "front": "Quel événement de 1857 transforme le statut administratif de l’Inde ?",
+      "back": "La révolte des Cipayes entraîne la dissolution de la Compagnie des Indes orientales et le passage sous administration directe de la Couronne britannique (British Raj)."
+    },
+    {
+      "tag": "Indochine",
+      "front": "Quels cinq territoires composent l’Union indochinoise française ?",
+      "back": "La Cochinchine (colonie directe), ainsi que le Cambodge, l’Annam, le Tonkin et le Laos (protectorats)."
+    },
+    {
+      "tag": "Chine",
+      "front": "Quelles sont les trois clauses types des traités inégaux inaugurés à Nankin (1842) ?",
+      "back": "Cessions territoriales (Hong Kong), ouverture forcée de ports et baisse des douanes, et privilège d’extraterritorialité pour les étrangers."
+    },
+    {
+      "tag": "Statut chinois",
+      "front": "Pourquoi qualifie-t-on la Chine du XIXe siècle de « semi-colonie » ?",
+      "back": "Parce qu’elle garde son empereur et ses institutions formelles, mais perd sa souveraineté économique, douanière et judiciaire au profit des puissances étrangères."
+    },
+    {
+      "tag": "Russie",
+      "front": "En quoi l’impérialisme russe se distingue-t-il des impérialismes britannique et français ?",
+      "back": "C’est un impérialisme continental par continuité terrestre (Sibérie, Asie centrale), appuyé sur la colonisation de peuplement et le Transsibérien."
+    },
+    {
+      "tag": "Rivalités",
+      "front": "Qu’appelle-t-on le « Grand Jeu » au XIXe siècle ?",
+      "back": "La rivalité stratégique entre la Russie progressant en Asie centrale et la Grande-Bretagne cherchant à protéger les accès à l’Inde."
     }
   ],
   "metadata_future": {
     "wolof_pret": false
-  },
-  "partie": "Programme officiel",
-  "resume_court": "Étude de l'impérialisme européen en Asie au XIXe siècle, analysant les empires maritimes (Inde, Indochine), la soumission de la Chine par les traités inégaux et l'expansion continentale de la Russie."
+  }
 }

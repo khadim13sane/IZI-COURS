@@ -1,66 +1,140 @@
 {
   "id": "3eme-hist-05-missions-explorations",
   "niveau": "3eme",
-  "serie": "Tronc Commun",
+  "serie": "Collège — BFEM",
   "matiere": "histoire",
   "numero_chapitre": 5,
   "titre_chapitre": "Les missions et les explorations",
   "duree_heures": 4,
+  "partie": "Partie 2 : L’impérialisme en Afrique",
+  "resume_court": "Au XIXe siècle, l’Europe industrielle ne se contente plus des comptoirs côtiers africains. Animés par des motivations économiques, scientifiques, politiques et religieuses, explorateurs (Mungo Park, René Caillié, Livingstone, Stanley, Brazza) et missionnaires catholiques et protestants pénètrent l’intérieur du continent et préparent directement la conquête coloniale.",
   "objectifs_pedagogiques": [
-    "Expliquer les motivations économiques, politiques, scientifiques et religieuses des explorations",
-    "Citer les principaux explorateurs européens en Afrique au XIXe siècle",
-    "Montrer comment les missions religieuses et scientifiques ont préparé la conquête coloniale"
+    "Expliquer les causes économiques, politiques, scientifiques et religieuses des explorations européennes en Afrique au XIXe siècle",
+    "Identifier les grands explorateurs européens et leurs principaux itinéraires (Niger, Tombouctou, Nil, Congo, Zambèze)",
+    "Analyser le rôle des missions religieuses catholiques et protestantes en Afrique",
+    "Montrer comment les explorateurs et les missionnaires ont servi d’éclaireurs à la conquête coloniale"
   ],
   "prerequis": [
-    "La traite des noirs et son abolition",
-    "La situation de l'Europe au XIXe siècle avec la révolution industrielle"
+    "La révolution industrielle et le développement du capitalisme en Europe au XIXe siècle",
+    "La traite négrière atlantique et son abolition progressive au XIXe siècle",
+    "La présence européenne limitée aux comptoirs côtiers avant 1800 (Saint-Louis, Gorée, Elmina, Le Cap)"
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Avant le XIXe siècle, où se situait l’essentiel de la présence européenne en Afrique ?",
+      "options": [
+        "Dans les forêts équatoriales du centre",
+        "Dans des comptoirs commerciaux sur les côtes (Saint-Louis, Gorée, Le Cap)",
+        "Dans la vallée du Nil supérieur uniquement",
+        "Au cœur du Sahara"
+      ],
+      "correctIndex": 1,
+      "explanation": "Jusqu’au début du XIXe siècle, les Européens connaissaient surtout les littoraux grâce aux comptoirs de traite et ignoraient l’intérieur du continent."
+    },
+    {
+      "question": "Quel explorateur français a atteint Tombouctou en 1828 en partant de la côte guinéenne ?",
+      "options": [
+        "René Caillié",
+        "David Livingstone",
+        "Henry Morton Stanley",
+        "Vasco de Gama"
+      ],
+      "correctIndex": 0,
+      "explanation": "René Caillié, déguisé en pèlerin musulman, atteint Tombouctou en avril 1828 et en rapporte le premier récit européen détaillé."
+    },
+    {
+      "question": "Quel fleuve d’Afrique de l’Ouest l’Écossais Mungo Park a-t-il exploré à la fin du XVIIIe et au début du XIXe siècle ?",
+      "options": [
+        "Le Congo",
+        "Le Zambèze",
+        "Le Niger",
+        "Le Limpopo"
+      ],
+      "correctIndex": 2,
+      "explanation": "Mungo Park a mené deux expéditions (1795-1797 et 1805-1806) pour reconnaître le cours du fleuve Niger."
+    }
   ],
   "sections": [
     {
-      "titre": "Pourquoi explorer l'intérieur de l'Afrique ?",
+      "titre": "1. Les causes de l’intérêt européen pour l’intérieur de l’Afrique au XIXe siècle",
       "explication_complete": [
-        "Jusqu'au début du XIXe siècle, la présence européenne en Afrique se limitait essentiellement aux comptoirs côtiers. L'intérieur du continent, souvent qualifié de 'Terre incognita' par les Européens, restait mystérieux et impénétrable. Les motivations de la pénétration européenne étaient multiples et s'inscrivaient dans le contexte de la révolution industrielle.",
-        "Sur le plan économique, la fin de la traite négrière et le développement du capitalisme industriel en Europe créèrent un besoin urgent de nouvelles sources de matières premières (coton, huile de palme, caoutchouc, minerais) et de nouveaux débouchés pour écouler les produits manufacturés européens. L'exploration géographique devenait ainsi le prélude indispensable à l'expansion commerciale.",
-        "Sur le plan politique et nationaliste, la puissance d'une nation européenne se mesurait désormais à l'étendue de ses possessions territoriales. La course aux colonies devint un enjeu de prestige international, exacerbé par la rivalité entre les grandes nations comme la France, la Grande-Bretagne, l'Allemagne et la Belgique.",
-        "Enfin, les motivations scientifiques et humanitaires jouèrent un rôle décisif. La curiosité scientifique, portée par des sociétés de géographie nouvellement créées, cherchait à cartographier les fleuves (le Niger, le Nil, le Congo), à identifier les ressources naturelles et à comprendre les civilisations locales. Parallèlement, l'idéologie de la 'mission civilisatrice' et le désir d'abolir l'esclavage intérieur pratiqué en Afrique servirent de justification morale à l'entreprise coloniale."
+        "Jusqu’à la fin du XVIIIe siècle, les Européens ne connaissent de l’Afrique que ses côtes, où ils ont installé des comptoirs commerciaux liés à la traite négrière (comme Saint-Louis et Gorée au Sénégal, Elmina au Ghana ou Le Cap en Afrique du Sud). L’intérieur du continent reste sur leurs cartes une immense zone blanche qualifiée de « terra incognita », protégée par les barrières naturelles (Sahara, forêts denses, chutes fluviales), les maladies tropicales (paludisme, fièvre jaune) et la puissance des royaumes africains.",
+        "Au XIXe siècle, plusieurs bouleversements poussent l’Europe à pénétrer l’intérieur du continent. Les causes économiques sont déterminantes : avec l’abolition progressive de la traite négrière (1807 en Grande-Bretagne, 1848 en France) et l’essor de la révolution industrielle, les capitalistes européens cherchent un « commerce légitime » capable de fournir des matières premières à bas prix (huile de palme, arachide au Sénégal, caoutchouc, coton, ivoire, minerais) et d’offrir de nouveaux débouchés à leurs produits manufacturés.",
+        "S’y ajoutent des causes scientifiques, politiques et idéologiques. Des sociétés savantes, comme l’African Association fondée à Londres en 1788 ou la Société de Géographie de Paris (1821), financent des expéditions pour percer les mystères géographiques (cours du Niger, sources du Nil, bassin du Congo). Les progrès techniques — découverte de la quinine contre le paludisme, bateaux à vapeur fluviaux et armes à feu perfectionnées — rendent les voyages possibles. Enfin, le nationalisme européen (prestige national) et l’idéologie de la « mission civilisatrice » (volonté proclamée d’évangéliser l’Afrique et de mettre fin à la traite esclavagiste intérieure) servent de justification morale à cette pénétration."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "Les causes multiples de l'expansion",
-          "contenu": "L'exploration de l'Afrique au XIXe siècle n'est pas le fruit du hasard mais la convergence d'intérêts économiques (matières premières, marchés), politiques (prestige national) et idéologiques (mission civilisatrice)."
-        }
-      ],
-      "formules": []
-    },
-    {
-      "titre": "Le rôle des missions religieuses",
-      "explication_complete": [
-        "Les missions religieuses, tant catholiques (Pères Blancs, Spiritains) que protestantes, ont accompagné et parfois devancé les explorations géographiques et militaires. Leur objectif affiché était l'évangélisation des populations africaines, perçues par les missionnaires de l'époque comme vivant dans les ténèbres du paganisme.",
-        "Cependant, l'action des missionnaires ne se limitait pas à la prédication. En s'installant durablement dans l'arrière-pays, ils fondèrent des missions, des écoles et des dispensaires. Ces infrastructures permirent de diffuser la culture, la langue et les valeurs européennes au détriment des cultures locales, instaurant ainsi une domination culturelle.",
-        "Les missionnaires ont également joué un rôle de premier plan en tant d'auxiliaires de la colonisation. Leurs observations ethnographiques et linguistiques fournirent des renseignements précieux aux gouvernements métropolitains et aux états-majors militaires. En pacifiant les esprits et en prônant la soumission à l'ordre établi, ils facilitèrent grandement la pénétration et l'acceptation de la domination coloniale."
-      ],
-      "encadres": [
+          "titre": "Les quatre moteurs des explorations au XIXe siècle",
+          "contenu": "1. Économique : matières premières et débouchés pour l’industrie européenne. 2. Scientifique : cartographier les fleuves et les ressources. 3. Politique : prestige et rivalités entre puissances. 4. Religieux et humanitaire : évangélisation et lutte contre l’esclavage intérieur."
+        },
         {
           "type": "ATTENTION",
-          "titre": "Foi et politique",
-          "contenu": "Il ne faut pas réduire les missionnaires à de simples agents secrets, mais leur action humanitaire et spirituelle a objectivement servi de tête de pont à la conquête coloniale, en créant des liens de dépendance et en affaiblissant les structures politiques traditionnelles."
+          "titre": "Les progrès techniques décisifs",
+          "contenu": "Sans la quinine (qui protège du paludisme) et les canonnières à vapeur (qui remontent les fleuves contre le courant), les Européens n’auraient pas pu pénétrer durablement l’intérieur de l’Afrique au XIXe siècle."
         }
       ],
       "formules": []
     },
     {
-      "titre": "Des explorations aux traités de protectorat",
+      "titre": "2. Les grandes explorations géographiques en Afrique",
       "explication_complete": [
-        "Les récits des explorateurs comme Mungo Park, René Caillié, David Livingstone, Henry Morton Stanley ou Pierre Savorgnan de Brazza captivèrent l'opinion publique européenne et cartographièrent les voies de pénitration du continent. Leurs voyages fournirent une base cartographique indispensable aux armées coloniales.",
-        "Munis de ces connaissances géographiques et stratégiques, les représentants des puissances européennes, qu'ils soient explorateurs, militaires ou agents de compagnies commerciales, entamèrent une diplomatie agressive. Ils sillonnèrent l'Afrique pour négocier des 'traités d'amitié' et de 'protectorat' avec les rois et chefs locaux.",
-        "Ces traités, souvent rédigés dans des langues incompréhensibles pour les souverains africains et obtenus par la ruse, la promesse de protection ou la menace, permirent aux Européens d'acquérir des droits de souveraineté et d'exclusivité commerciale. C'est sur la base de ces traités bilatéraux que fut convoquée la Conférence de Berlin (1884-1885), visant à codifier le partage officiel de l'Afrique et à légitimer la conquête militaire qui s'ensuivit."
+        "Les explorations européennes s’organisent autour des grands bassins fluviaux, qui constituent les voies naturelles de pénétration vers l’intérieur du continent. En Afrique de l’Ouest, l’objectif prioritaire est le fleuve Niger et la cité mythique de Tombouctou. L’Écossais Mungo Park explore le Niger lors de deux expéditions (1795-1797 puis 1805-1806, où il meurt dans les rapides de Boussa). En 1818, le Français Gaspard Théodore Mollien découvre les sources des fleuves Sénégal et Gambie dans le Fouta-Djalon. En 1828, le Français René Caillié, parti de Boké en Guinée et déguisé en pèlerin musulman, atteint Tombouctou et traverse le Sahara jusqu’au Maroc. Plus tard, l’Allemand Heinrich Barth parcourt le Sahara et le Soudan central (Tchad, Niger, Tombouctou) de 1850 à 1855 et publie des récits scientifiques remarquables.",
+        "En Afrique orientale, la grande énigme géographique concerne les sources du Nil. Les Britanniques Richard Burton et John Hanning Speke explorent la région des Grands Lacs ; en 1858, Speke atteint le lac Victoria qu’il identifie comme la source principale du Nil Blanc, confirmé lors d’un second voyage en 1862. Ces expéditions s’appuient presque toujours sur des guides, porteurs et interprètes africains sans lesquels les explorateurs européens n’auraient pas survécu.",
+        "En Afrique australe et centrale, trois figures dominent. Le médecin et missionnaire écossais David Livingstone consacre près de trente ans (1841-1873) à explorer le bassin du Zambèze (il baptise les chutes Victoria en 1855) et l’Afrique des Grands Lacs, tout en dénonçant la traite arabo-swahilie. En 1871, le journaliste anglo-américain Henry Morton Stanley, envoyé par le New York Herald, retrouve Livingstone à Ujiji sur le lac Tanganyika ; puis Stanley descend tout le fleuve Congo de 1874 à 1877 avant d’être engagé par le roi Léopold II de Belgique. Parallèlement, l’explorateur franco-italien Pierre Savorgnan de Brazza remonte l’Ogooué au Gabon et atteint le fleuve Congo, où il signe en 1880 un traité avec le roi Makoko des Tékés, ouvrant la voie au Congo français."
       ],
       "encadres": [
         {
           "type": "METHODE",
-          "titre": "Analyser un traité de protectorat colonial",
-          "contenu": "Pour analyser un texte de traité colonial, il faut identifier la nature du document, la date et le contexte, les signataires (asymétrie du pouvoir), les contreparties promises (protection illusoire) et les concessions territoriales ou commerciales arrachées aux chefs locaux."
+          "titre": "Retenir les explorateurs par zone géographique",
+          "contenu": "Afrique de l’Ouest : Mungo Park (Niger), Mollien (Sénégal/Gambie), René Caillié (Tombouctou, 1828), Heinrich Barth (Soudan central). Afrique de l’Est : Burton et Speke (sources du Nil, lac Victoria). Afrique centrale/australe : Livingstone (Zambèze), Stanley (Congo pour Léopold II), Brazza (Congo pour la France, traité Makoko 1880)."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Distinguer Livingstone et Stanley",
+          "contenu": "Livingstone (médecin-missionnaire) privilégiait l’exploration pacifique, la médecine et la lutte contre l’esclavage (« 3 C » : Commerce, Christianisme, Civilisation). Stanley, plus brutal, travailla directement pour les ambitions territoriales du roi Léopold II de Belgique dans le bassin du Congo."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "3. L’action des missions religieuses chrétiennes en Afrique",
+      "explication_complete": [
+        "Aux côtés des explorateurs laïcs, les missions religieuses chrétiennes jouent un rôle majeur dans la pénétration européenne en Afrique au XIXe siècle. Les sociétés missionnaires protestantes, surtout britanniques et françaises, sont très actives dès le début du siècle : la London Missionary Society (LMS, dont fait partie Livingstone), la Church Missionary Society (CMS, active au Nigeria et en Sierra Leone) et la Société des Missions Évangéliques de Paris (active en Afrique australe et au Sénégal).",
+        "Les missions catholiques connaissent également un vigoureux essor, encouragées par la papauté. Plusieurs congrégations se spécialisent dans l’évangélisation de l’Afrique : les Pères du Saint-Esprit (Spiritains), très présents au Sénégal (où Mgr Aloys Kobès fonde des missions à Dakar, Ngazobil et Joal) et en Afrique centrale ; la Société des Missions Africaines de Lyon (SMA), implantée au Dahomey et en Côte d’Ivoire ; et les Pères Blancs (Missionnaires d’Afrique), fondés à Alger en 1868 par le cardinal Charles Lavigerie, qui s’installent autour des Grands Lacs (Ouganda, Rwanda, Burundi) et au Soudan.",
+        "L’action missionnaire dépasse largement la prédication religieuse. Pour s’implanter durablement, les missionnaires ouvrent des écoles, des ateliers d’apprentissage agricole ou artisanal, des dispensaires et des hôpitaux, et rachètent parfois des esclaves. Ils étudient et transcrivent des langues africaines (comme les dictionnaires wolof et sérère rédigés au Sénégal par les Spiritains) pour traduire la Bible. Cependant, leur action comporte une profonde ambiguïté : en combattant les religions traditionnelles, la polygamie et les coutumes locales jugées « païennes », et en diffusant les langues et valeurs européennes, les missions fragilisent les sociétés africaines et forment les futurs auxiliaires (interprètes, commis) de l’administration coloniale."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Les principales sociétés missionnaires à connaître",
+          "contenu": "Protestantes : London Missionary Society (LMS), Church Missionary Society (CMS), Missions Évangéliques de Paris. Catholiques : Spiritains (Pères du Saint-Esprit, ex. au Sénégal), Pères Blancs (cardinal Lavigerie, 1868), Missions Africaines de Lyon (SMA)."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Une action à double visage",
+          "contenu": "Au BFEM, il faut nuancer le bilan des missions : elles ont apporté des écoles, des soins médicaux et la lutte contre l’esclavage, mais elles ont aussi affaibli les cultures africaines et facilité l’implantation politique des puissances coloniales."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "4. Explorateurs et missionnaires : les éclaireurs de la conquête coloniale",
+      "explication_complete": [
+        "Même lorsque certains explorateurs ou missionnaires étaient animés au départ par une sincère curiosité scientifique ou une foi religieuse, leurs travaux ont directement préparé la conquête militaire et politique de l’Afrique. Les explorateurs rapportent en Europe des cartes précises des fleuves navigables, des pistes caravanières et des reliefs, ainsi que des inventaires détaillés des richesses agricoles (arachide, caoutchouc, huile de palme) et minières (or, cuivre, diamants).",
+        "Ils fournissent également aux gouvernements européens de précieux renseignements politiques et militaires sur les royaumes africains : effectifs des armées, type d’armement, rivalités entre souverains ou tensions internes entre ethnies. Ces informations permettront ensuite aux colonnes militaires européennes d’appliquer la stratégie du « diviser pour régner ».",
+        "Enfin, de nombreux explorateurs deviennent directement des agents diplomatiques de leur pays. Ils signent avec les chefs africains des traités de commerce ou de « protectorat » rédigés en langues européennes, dont les chefs locaux ne mesurent pas toujours la portée réelle (comme les centaines de traités signés par Stanley pour Léopold II au Congo ou le traité Brazza-Makoko de 1880). De même, lorsque des missionnaires rencontrent l’hostilité d’un royaume africain (comme en Ouganda ou au Dahomey), les puissances européennes utilisent la « protection des missionnaires » comme prétexte pour envoyer des troupes et annexer le territoire. Ainsi, à la devise des « 3 C » de Livingstone (Commerce, Christianisme, Civilisation) s’ajoute rapidement un quatrième C : la Conquête."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Comment les explorations ont préparé la colonisation",
+          "contenu": "1. Cartographie des fleuves et routes. 2. Inventaire des richesses économiques. 3. Renseignements sur les royaumes africains. 4. Signature de traités de protectorat. 5. Prétexte d’intervention militaire en cas d’incident."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Un exemple concret : le traité Brazza-Makoko (1880)",
+          "contenu": "En signant un traité avec le roi Makoko des Tékés sur la rive droite du fleuve Congo en septembre 1880, l’explorateur Savorgnan de Brazza offre à la France une base juridique pour revendiquer le Congo français face à Léopold II."
         }
       ],
       "formules": []
@@ -70,156 +144,293 @@
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Identification des explorateurs et de leurs parcours",
-      "enonce": "Associez chaque explorateur européen du XIXe siècle à son principal fait d'armes ou parcours géographique en Afrique : Mungo Park, René Caillié, David Livingstone, Pierre Savorgnan de Brazza.",
+      "titre": "Relier explorateurs, régions et découvertes",
+      "enonce": "Pour chacun des cinq explorateurs suivants, indique sa nationalité (ou le pays qui l’emploie), la région ou le fleuve exploré et une date ou un fait marquant : 1) Mungo Park ; 2) René Caillié ; 3) David Livingstone ; 4) Henry Morton Stanley ; 5) Pierre Savorgnan de Brazza.",
       "corrige_etapes": [
-        "Mungo Park : Explorateur britannique qui a reconnu le fleuve Niger et cherché à identifier la source et l'embouchure.",
-        "René Caillié : Explorateur français connu pour son voyage à Tombouctou et son retour à travers le Sahara vers le Maroc.",
-        "David Livingstone : Missionnaire et explorateur britannique, célèbre pour ses traversées de l'Afrique australe et centrale et la découverte des chutes Victoria.",
-        "Pierre Savorgnan de Brazza : Officier de marine français qui a exploré le bassin du Congo et fondé Brazzaville, signant des traités avec le roi Makoko."
+        "1) Mungo Park : Écossais (Grande-Bretagne) ; fleuve Niger en Afrique de l’Ouest (1795-1797 et 1805-1806).",
+        "2) René Caillié : Français ; Afrique de l’Ouest et Sahara ; atteint Tombouctou en 1828 déguisé en pèlerin musulman.",
+        "3) David Livingstone : Écossais (Grande-Bretagne) ; Zambèze et Grands Lacs (1841-1873) ; découvre les chutes Victoria en 1855.",
+        "4) Henry Morton Stanley : Anglo-Américain (puis au service de Léopold II de Belgique) ; retrouve Livingstone à Ujiji (1871) et descend le fleuve Congo (1874-1877).",
+        "5) Pierre Savorgnan de Brazza : Franco-Italien au service de la France ; Gabon et fleuve Congo ; signe le traité avec le roi Makoko en 1880."
       ],
       "necessite_schema": false
     },
     {
       "numero": 2,
       "type": "Application",
-      "titre": "Les motivations de l'exploration",
-      "enonce": "Expliquez en deux paragraphes en quoi la révolution industrielle en Europe a stimulé la curiosité géographique et la volonté d'explorer l'intérieur de l'Afrique au XIXe siècle.",
+      "titre": "Distinguer missions catholiques et missions protestantes",
+      "enonce": "Cite deux congrégations missionnaires catholiques et deux sociétés missionnaires protestantes actives en Afrique au XIXe siècle, puis indique trois domaines dans lesquels les missionnaires sont intervenus.",
       "corrige_etapes": [
-        "Premier paragraphe : Mettre en avant le besoin croissant de matières premières (coton, huile de palme, minerais) pour alimenter les usines européennes après l'interdiction de la traite négrière, ainsi que la nécessité de trouver de nouveaux marchés de consommation.",
-        "Second paragraphe : Montrer comment le développement technique (progrès de la médecine avec la quinine, armement moderne) a rendu possible l'exploration des zones intérieures réputées mortelles pour les Européens, transformant la science en instrument d'hégémonie."
+        "Missions catholiques : les Spiritains (Pères du Saint-Esprit, très actifs au Sénégal), les Pères Blancs (fondés par le cardinal Lavigerie en 1868) ou les Missions Africaines de Lyon (SMA).",
+        "Missions protestantes : la London Missionary Society (LMS), la Church Missionary Society (CMS) ou la Société des Missions Évangéliques de Paris.",
+        "Trois domaines d’intervention : 1) L’évangélisation (diffusion du christianisme) ; 2) L’éducation et la culture (écoles, transcription des langues africaines) ; 3) La santé et le social (dispensaires, hôpitaux, rachat d’esclaves)."
       ],
       "necessite_schema": false
     },
     {
       "numero": 3,
       "type": "Approfondissement",
-      "titre": "Le rôle ambigu des missions religieuses",
-      "enonce": "À partir de vos connaissances, rédigez une analyse argumentée montrant comment les missions chrétiennes ont pu constituer un relais efficace de la politique coloniale française ou britannique en Afrique.",
+      "titre": "Expliquer la formule des « 3 C » de Livingstone",
+      "enonce": "Explique en un paragraphe structuré ce que signifie la formule des « 3 C » (Commerce, Christianisme, Civilisation) défendue par David Livingstone, et montre pourquoi les historiens affirment qu’elle a débouché sur un quatrième « C » : la Conquête.",
       "corrige_etapes": [
-        "Introduction : Poser le rôle des missionnaires comme vecteurs de christianisation et de civilisation.",
-        "Argument 1 : L'implantation des stations missionnaires crée des points d'appui durables à l'intérieur des terres, servant de relais logistiques pour les explorateurs et les troupes.",
-        "Argument 2 : L'enseignement dispensé dans les écoles missionnaires véhicule la culture européenne et favorise l'émergence d'une élite locale acculturée, tout en affaiblissant les traditions religieuses et politiques autochtones.",
-        "Conclusion : Les missions, mues par une foi sincère, ont objectivement préparé le terrain de la domination politique et militaire."
+        "Signification des « 3 C » : pour Livingstone, développer le Commerce légitime (produits agricoles et matières premières) devait remplacer la traite des esclaves ; diffuser le Christianisme devait sauver les âmes ; apporter la Civilisation européenne (médecine, écoles, techniques) devait selon lui faire progresser l’Afrique.",
+        "Passage au 4e « C » (Conquête) : en réalité, cette idéologie justifie l’ingérence européenne dans les affaires africaines. Les routes commerciales ouvertes, les cartes dressées, les traités signés et les rivalités entre puissances transforment rapidement l’exploration pacifique en conquête militaire et en domination coloniale."
       ],
       "necessite_schema": false
     },
     {
       "numero": 4,
-      "type": "Sujet_Examen",
-      "titre": "Dissertation historique : De l'exploration à la conquête",
-      "enonce": "Dans un développement structuré, vous montrerez comment les explorations géographiques et scientifiques du XIXe siècle ont directement préparé le partage et la domination coloniale de l'Afrique.",
+      "type": "Approfondissement",
+      "titre": "Analyser l’ambiguïté de l’action missionnaire en Afrique",
+      "enonce": "Montre en deux courts paragraphes que l’action des missions religieuses en Afrique au XIXe siècle a eu à la fois des aspects humanitaires/sociaux et des conséquences favorables à la domination coloniale.",
       "corrige_etapes": [
-        "Introduction : Définir le cadre chronologique (XIXe siècle), situer l'Afrique face aux convoitises européennes, et formuler la problématique : comment les voyageurs pacifiques ont-ils ouvert la voie aux canons coloniaux ?",
-        "Première partie : Les motivations et la cartographie de l'inconnu (rôle des explorateurs, levée des zones d'ombre géographiques, identification des richesses).",
-        "Seconde partie : L'alliance des savoirs et de la force (les missions scientifiques et religieuses comme instruments d'influence et de pénétration pacifique).",
-        "Troisième partie : La transition diplomatique et militaire (les traités de protectorat extorqués, menant directement à la Conférence de Berlin et à la conquête militaire).",
-        "Conclusion : Bilan montrant que l'exploration fut la phase intellectuelle et préparatoire indispensable de l'impérialisme triomphant."
+        "Aspects humanitaires et sociaux : les missionnaires ont fondé les premières écoles modernes, construit des dispensaires et des hôpitaux pour soigner les maladies tropicales, lutté contre la traite esclavagiste et transcrit plusieurs langues africaines (comme le wolof et le sérère au Sénégal).",
+        "Rôle dans la domination coloniale : en condamnant les religions et coutumes traditionnelles africaines, ils ont favorisé l’acculturation ; ils ont fourni des renseignements aux puissances européennes, formé des auxiliaires locaux pour l’administration coloniale et parfois servi de prétexte à des interventions militaires."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "Dissertation historique (type BFEM Sénégal)",
+      "enonce": "Sujet : Après avoir expliqué les raisons qui poussent les Européens à explorer l’intérieur de l’Afrique au XIXe siècle, montrez comment les explorateurs et les missionnaires ont préparé la conquête coloniale du continent.",
+      "corrige_etapes": [
+        "Introduction : rappel de la présence européenne limitée aux comptoirs côtiers avant 1800 ; définition des explorations et missions du XIXe siècle ; problématique : quelles motivations expliquent la pénétration européenne à l’intérieur de l’Afrique au XIXe siècle, et en quoi explorateurs et missionnaires ont-ils ouvert la voie à la colonisation ? Annonce du plan en deux parties.",
+        "Partie I — Les motivations multiples de la pénétration européenne : 1) Causes économiques liées à la révolution industrielle et à l’abolition de la traite négrière (matières premières : huile de palme, arachide, caoutchouc, minerais ; débouchés commerciaux) ; 2) Causes scientifiques et techniques (Sociétés de géographie, découverte de la quinine, bateaux à vapeur) ; 3) Causes politiques et idéologiques (prestige national, évangélisation, « mission civilisatrice »).",
+        "Transition : portée par ces ambitions, l’action conjuguée des explorateurs et des missionnaires prépare directement la mainmise coloniale.",
+        "Partie II — Explorateurs et missionnaires, éclaireurs de la colonisation : 1) Les grandes explorations (Mungo Park et René Caillié en Afrique de l’Ouest, Burton et Speke vers le Nil, Livingstone, Stanley et Brazza en Afrique centrale) fournissent cartes, inventaires des richesses, renseignements politiques et traités de protectorat (ex. Brazza-Makoko en 1880, Stanley pour Léopold II) ; 2) Les missions chrétiennes (Spiritains, Pères Blancs de Lavigerie, LMS, CMS) diffusent la culture européenne par les écoles et dispensaires, affaiblissent les structures traditionnelles et servent parfois de prétexte aux interventions militaires.",
+        "Conclusion : bilan montrant que l’exploration et l’évangélisation ont été les préludes décisifs de l’impérialisme ; ouverture vers l’exacerbation des rivalités européennes qui conduit à la Conférence de Berlin (1884-1885)."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Commentaire de texte historique (type BFEM Sénégal)",
+      "enonce": "Texte : « Le roi Makoko, qui a la souveraineté du pays situé entre les sources de la Léfini et Ncouna, ayant ratifié la cession de territoire faite par Nga-Mpey pour l’établissement d’une station française et fait en outre cession de son territoire à la France, à laquelle il cède ses droits héréditaires de suprématie, désirant en signe de cette cession arborer les couleurs de la France, je lui ai remis un pavillon français et par le présent document fait en double, revêtu de son signe et de ma signature, j’ai pris acte des mesures qu’il a prises à mon égard en me considérant comme le représentant du gouvernement français. » — Extrait du traité signé entre Pierre Savorgnan de Brazza et le roi Makoko à Mbé, le 10 septembre 1880.\n\nQuestions :\n1) Présente le document (nature, signataires, date, lieu, contexte).\n2) Que cède officiellement le roi Makoko à la France selon ce texte ?\n3) Pourquoi les historiens estiment-ils que ce type de traité reposait souvent sur un malentendu entre chefs africains et explorateurs européens ?\n4) Quelle rivalité européenne ce traité a-t-il avivée dans le bassin du Congo ?",
+      "corrige_etapes": [
+        "1) Présentation : extrait d’un traité diplomatique de cession/protectorat signé le 10 septembre 1880 à Mbé (bassin du Congo) entre l’explorateur Pierre Savorgnan de Brazza (au nom de la France) et le roi Makoko (souverain des Tékés), dans le contexte de la course européenne à l’intérieur de l’Afrique.",
+        "2) Ce qui est cédé : selon le texte rédigé en français, le roi Makoko cède son territoire et ses droits de souveraineté héréditaires à la France et accepte d’arborer le drapeau français.",
+        "3) Malentendu fréquent : ces traités étaient rédigés dans une langue européenne que les souverains africains ne lisaient pas. Beaucoup de chefs africains pensaient signer un simple accord d’amitié, de commerce ou d’alliance militaire, et non renoncer à l’indépendance de leurs terres.",
+        "4) Rivalité avivée : ce traité oppose directement la France (Brazza sur la rive droite du Congo) au roi Léopold II de Belgique (qui emploie Stanley sur la rive gauche) ainsi qu’au Portugal, ce qui constitue l’une des causes majeures de la Conférence de Berlin (1884-1885)."
       ],
       "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "Quel explorateur français a réussi à atteindre Tombouctou et à en revenir en 1828 ?",
+      "question": "Quel médicament découvert au XIXe siècle a permis aux Européens de résister au paludisme à l’intérieur de l’Afrique ?",
       "options": [
+        "L’aspirine",
+        "La quinine",
+        "La pénicilline",
+        "L’insuline"
+      ],
+      "correctIndex": 1,
+      "explanation": "La quinine, extraite de l’écorce de quinquina, réduit fortement la mortalité due au paludisme lors des expéditions."
+    },
+    {
+      "question": "Quelle cité célèbre d’Afrique de l’Ouest René Caillié atteint-il en 1828 ?",
+      "options": [
+        "Tombouctou",
+        "Le Caire",
+        "Le Cap",
+        "Addis-Abeba"
+      ],
+      "correctIndex": 0,
+      "explanation": "René Caillié entre à Tombouctou en avril 1828 et remporte le prix de la Société de Géographie de Paris."
+    },
+    {
+      "question": "Quel explorateur écossais a mené deux expéditions sur le fleuve Niger entre 1795 et 1806 ?",
+      "options": [
+        "John Speke",
         "Mungo Park",
-        "René Caillié",
+        "Savorgnan de Brazza",
+        "Heinrich Barth"
+      ],
+      "correctIndex": 1,
+      "explanation": "Mungo Park a exploré une grande partie du cours du fleuve Niger avant de périr dans les rapides de Boussa en 1806."
+    },
+    {
+      "question": "Qui a découvert les sources des fleuves Sénégal et Gambie dans le Fouta-Djalon en 1818 ?",
+      "options": [
+        "Gaspard Théodore Mollien",
         "David Livingstone",
+        "Richard Burton",
         "Henry Morton Stanley"
       ],
-      "correctIndex": 1,
-      "explanation": "René Caillié est le premier Européen à être entré à Tombouctou et à en être revenu vivant, déguisé en musulman."
+      "correctIndex": 0,
+      "explanation": "Le Français Gaspard Théodore Mollien atteint en 1818 les sources du Sénégal et de la Gambie."
     },
     {
-      "question": "Quelle est la principale motivation économique de l'exploration de l'Afrique au XIXe siècle ?",
+      "question": "Quels explorateurs britanniques sont associés à la recherche des sources du Nil et au lac Victoria (1858) ?",
       "options": [
-        "Trouver des terres agricoles pour nourrir l'Europe",
-        "Acheter des esclaves pour les usines",
-        "Trouver des matières premières et de nouveaux débouchés commerciaux",
-        "Investir dans l'industrie locale africaine"
-      ],
-      "correctIndex": 2,
-      "explanation": "La révolution industrielle européenne exigeait des matières premières et des marchés pour écouler la surproduction."
-    },
-    {
-      "question": "Quel rôle ont joué les missions religieuses chrétiennes dans la pénétration de l'Afrique ?",
-      "options": [
-        "Elles ont combattu militairement les armées européennes",
-        "Elles ont favorisé uniquement le commerce local sans arrière-pensée",
-        "Elles ont préparé le terrain par l'évangélisation, l'éducation et la connaissance du terrain",
-        "Elles ont soutenu l'expansion de l'islam"
-      ],
-      "correctIndex": 2,
-      "explanation": "Les missions ont implanté des infrastructures durables et diffusé la culture européenne, facilitant la domination."
-    },
-    {
-      "question": "Qu'est-ce qu'un traité de protectorat conclu au XIXe siècle en Afrique ?",
-      "options": [
-        "Un accord d'égal à égal garantissant l'indépendance totale de l'État africain",
-        "Un contrat commercial pour l'achat de bétail",
-        "Un acte par lequel un chef local cède sa souveraineté extérieure et commerciale à une puissance européenne",
-        "Un traité de paix entre deux royaumes africains"
-      ],
-      "correctIndex": 2,
-      "explanation": "Le protectorat permettait à la puissance européenne de contrôler la politique extérieure et les ressources tout en maintenant une façade d'autorité locale."
-    },
-    {
-      "question": "Quel explorateur a retrouvé David Livingstone au cœur de l'Afrique et exploré le bassin du Congo ?",
-      "options": [
-        "Pierre Savorgnan de Brazza",
-        "Mungo Park",
-        "Henry Morton Stanley",
-        "Faidherbe"
-      ],
-      "correctIndex": 2,
-      "explanation": "Henry Morton Stanley est célèbre pour sa formule 'Doctor Livingstone, I presume ?' et ses expéditions pour le compte du roi Léopold II de Belgique."
-    },
-    {
-      "question": "Quelle réunion internationale a formalisé le partage de l'Afrique suite aux explorations ?",
-      "options": [
-        "Le Congrès de Vienne",
-        "La Conférence de Berlin",
-        "Le Traité de Versailles",
-        "La Conférence de Brazzaville"
+        "Mungo Park et René Caillié",
+        "Richard Burton et John Speke",
+        "Brazza et Mollien",
+        "Barth et Lavigerie"
       ],
       "correctIndex": 1,
-      "explanation": "La Conférence de Berlin (1884-1885) a fixé les règles de l'occupation effective et du partage de l'Afrique."
+      "explanation": "Richard Burton et John Hanning Speke explorent l’Afrique des Grands Lacs ; Speke identifie le lac Victoria comme source du Nil Blanc."
+    },
+    {
+      "question": "Quel fleuve d’Afrique australe David Livingstone a-t-il longuement exploré (y compris les chutes Victoria en 1855) ?",
+      "options": [
+        "Le Niger",
+        "Le Zambèze",
+        "Le Sénégal",
+        "Le Nil"
+      ],
+      "correctIndex": 1,
+      "explanation": "David Livingstone a exploré le bassin du Zambèze et nommé les chutes Mosi-oa-Tunya « chutes Victoria » en 1855."
+    },
+    {
+      "question": "Pour quel souverain européen Henry Morton Stanley a-t-il travaillé dans le bassin du Congo à partir de 1879 ?",
+      "options": [
+        "Napoléon III",
+        "Le roi Léopold II de Belgique",
+        "La reine Victoria",
+        "Le tsar de Russie"
+      ],
+      "correctIndex": 1,
+      "explanation": "Stanley a été engagé par Léopold II pour fonder des postes et signer des traités dans le bassin du Congo."
+    },
+    {
+      "question": "Avec quel souverain africain Pierre Savorgnan de Brazza signe-t-il un célèbre traité en septembre 1880 ?",
+      "options": [
+        "Le roi Makoko",
+        "Samory Touré",
+        "Lat Dior Diop",
+        "Ménélik II"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le traité Brazza-Makoko (1880) donne naissance à la colonie du Congo français."
+    },
+    {
+      "question": "Qui a fondé la congrégation catholique des Pères Blancs en 1868 ?",
+      "options": [
+        "Le cardinal Charles Lavigerie",
+        "David Livingstone",
+        "Otto von Bismarck",
+        "Karl Marx"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le cardinal Lavigerie fonde les Missionnaires d’Afrique (Pères Blancs) à Alger en 1868."
+    },
+    {
+      "question": "Quelle congrégation catholique s’est particulièrement implantée au Sénégal au XIXe siècle (Dakar, Ngazobil, Joal) ?",
+      "options": [
+        "Les Spiritains (Pères du Saint-Esprit)",
+        "L’African Association",
+        "La Royal Niger Company",
+        "Les Trade Unions"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les Pères du Saint-Esprit (Spiritains), notamment sous Mgr Kobès, ont développé missions, écoles et travaux linguistiques au Sénégal."
+    },
+    {
+      "question": "Que désigne le « commerce légitime » promu par les Européens au XIXe siècle ?",
+      "options": [
+        "La reprise de la traite négrière",
+        "Le commerce des produits agricoles et matières premières africaines après l’abolition de la traite des esclaves",
+        "Le commerce réservé aux seuls rois africains",
+        "L’interdiction de tout échange maritime"
+      ],
+      "correctIndex": 1,
+      "explanation": "Après l’abolition de la traite négrière, les Européens développent le commerce de l’arachide, de l’huile de palme, du caoutchouc et de l’ivoire."
+    },
+    {
+      "question": "Pourquoi qualifie-t-on les explorateurs et les missionnaires d’« éclaireurs de la colonisation » ?",
+      "options": [
+        "Parce qu’ils ont empêché les armées européennes de venir en Afrique",
+        "Parce que leurs cartes, renseignements, écoles et traités ont facilité la conquête militaire et politique",
+        "Parce qu’ils ont construit tous les chemins de fer africains",
+        "Parce qu’ils ont fondé l’OUA"
+      ],
+      "correctIndex": 1,
+      "explanation": "Leur connaissance du terrain, des richesses et des sociétés africaines a directement servi les projets de conquête des États européens."
     }
   ],
   "fiche_memo": [
-    "Les explorations du XIXe siècle répondent à des besoins économiques (matières premières, marchés), politiques (prestige) et scientifiques.",
-    "Mungo Park et René Caillié ont cartographié le fleuve Niger et percé le mystère de Tombouctou.",
-    "David Livingstone et Henry Morton Stanley ont ouvert les routes de l'Afrique centrale et australe.",
-    "Les missions religieuses ont servi d'auxiliaires culturels et sociaux à l'expansion coloniale.",
-    "Les traités de protectorat, souvent léser les souverains africains, ont servi de base juridique au partage de l'Afrique.",
-    "La connaissance géographique préalable a transformé l'exploration pacifique en conquête militaire."
+    "Avant 1800 : présence européenne limitée aux comptoirs côtiers (Saint-Louis, Gorée, Elmina, Le Cap) ; intérieur méconnu.",
+    "Causes des explorations : besoins industriels (matières premières, débouchés), abolition de la traite (« commerce légitime »), curiosité scientifique (Sociétés de géographie), prestige national et « mission civilisatrice ».",
+    "Progrès techniques décisifs : quinine contre le paludisme, bateaux à vapeur fluviaux, armes modernes.",
+    "Afrique de l’Ouest : Mungo Park (Niger, 1795-1806), Mollien (sources du Sénégal/Gambie, 1818), René Caillié (Tombouctou, 1828), Heinrich Barth (1850-1855).",
+    "Afrique de l’Est, australe et centrale : Burton et Speke (lac Victoria, 1858), Livingstone (Zambèze, « 3 C »), Stanley (Congo pour Léopold II), Brazza (traité Makoko, 1880).",
+    "Missions religieuses : protestantes (LMS, CMS, Missions Évangéliques de Paris) et catholiques (Spiritains au Sénégal, Pères Blancs de Lavigerie en 1868, SMA).",
+    "Rôle d’éclaireurs : cartes, inventaires des richesses, renseignements politiques, traités de protectorat et diffusion culturelle préparant la conquête coloniale."
   ],
   "lexique": [
     {
-      "terme": "Exploration",
-      "definition": "Action de parcourir une région inconnue dans un but scientifique, géographique ou commercial."
+      "terme": "Impérialisme",
+      "definition": "Politique d’expansion par laquelle une puissance cherche à dominer économiquement, politiquement et militairement d’autres territoires."
     },
     {
-      "terme": "Mission civilisatrice",
-      "definition": "Idéologie du XIXe siècle selon laquelle les Européens avaient le devoir moral d'apporter le progrès et le christianisme aux peuples non européens."
+      "terme": "Comptoir commercial",
+      "definition": "Établissement côtier fondé par des marchands européens pour pratiquer le commerce avec les populations locales."
     },
     {
-      "terme": "Protectorat",
-      "definition": "Forme de domination où un État fort (la métropole) contrôle la politique extérieure et l'économie d'un État faible tout en laissant en place ses autorités traditionnelles."
+      "terme": "Commerce légitime",
+      "definition": "Commerce des produits agricoles et matières premières (arachide, huile de palme, gomme, caoutchouc) développé au XIXe siècle après l’abolition de la traite négrière."
     },
     {
       "terme": "Société de géographie",
-      "definition": "Institution savante du XIXe siècle finançant et encourageant les voyages d'exploration pour enrichir la connaissance scientifique."
+      "definition": "Association savante européenne (Londres 1788, Paris 1821) finançant les voyages d’exploration et la cartographie."
     },
     {
-      "terme": "Comptoir",
-      "definition": "Établissement commercial établi par une puissance étrangère sur une côte lointaine."
+      "terme": "Missionnaire",
+      "definition": "Religieux chrétien (catholique ou protestant) envoyé hors d’Europe pour évangéliser les populations, fonder des écoles et des dispensaires."
+    },
+    {
+      "terme": "Évangélisation",
+      "definition": "Action de diffuser la religion chrétienne et ses enseignements auprès de populations non chrétiennes."
+    },
+    {
+      "terme": "Traité de protectorat",
+      "definition": "Accord par lequel un souverain local place son territoire sous l’autorité diplomatique et militaire d’une puissance européenne."
+    },
+    {
+      "terme": "Mission civilisatrice",
+      "definition": "Idéologie européenne du XIXe siècle prétendant justifier la colonisation par l’apport du progrès technique, moral et religieux."
+    },
+    {
+      "terme": "Acculturation",
+      "definition": "Transformation d’une culture locale au contact d’une culture étrangère dominante."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Causes",
+      "front": "Quelles sont les 4 grandes causes des explorations européennes en Afrique au XIXe siècle ?",
+      "back": "Économiques (matières premières et débouchés), scientifiques (Sociétés de géographie), politiques (prestige national) et religieuses/idéologiques (évangélisation, « mission civilisatrice »)."
+    },
+    {
+      "tag": "Afrique de l’Ouest",
+      "front": "Associe Mungo Park, Mollien et René Caillié à leurs exploits.",
+      "back": "Mungo Park : fleuve Niger (1795-1806). Mollien : sources du Sénégal et de la Gambie (1818). René Caillié : atteint Tombouctou (1828)."
+    },
+    {
+      "tag": "Afrique centrale",
+      "front": "Quel rôle joue le traité Brazza-Makoko de 1880 ?",
+      "back": "Signé entre Savorgnan de Brazza et le roi Makoko sur la rive droite du Congo, il sert de base à la France pour revendiquer le Congo français face à Léopold II."
+    },
+    {
+      "tag": "Missions",
+      "front": "Cite deux missions catholiques et deux missions protestantes en Afrique au XIXe siècle.",
+      "back": "Catholiques : Spiritains (Pères du Saint-Esprit) et Pères Blancs (cardinal Lavigerie, 1868). Protestantes : London Missionary Society (LMS) et Church Missionary Society (CMS)."
+    },
+    {
+      "tag": "Idéologie",
+      "front": "Que représentent les « 3 C » de David Livingstone ?",
+      "back": "Commerce (légitime), Christianisme et Civilisation — qui ouvrent en pratique la voie à un 4e C : la Conquête coloniale."
+    },
+    {
+      "tag": "Colonisation",
+      "front": "Comment les explorateurs ont-ils directement aidé la conquête militaire ?",
+      "back": "En dressant des cartes précises, en inventoriant les ressources, en renseignant sur les divisions des royaumes africains et en signant des traités de protectorat."
     }
   ],
   "metadata_future": {
     "wolof_pret": false
-  },
-  "partie": "Programme officiel",
-  "resume_court": "Ce chapitre analyse les motivations économiques, politiques et religieuses des explorations européennes en Afrique au XIXe siècle et montre comment les missionnaires et les explorateurs ont préparé la voie aux traités de protectorat et à la conquête coloniale."
+  }
 }

@@ -1,247 +1,424 @@
 {
   "id": "3eme-hist-22-bandoeng-tiers-monde",
   "niveau": "3eme",
-  "serie": "Tronc Commun",
+  "serie": "Collège — BFEM",
   "matiere": "histoire",
   "numero_chapitre": 22,
   "titre_chapitre": "Bandoeng et l’émergence du Tiers-monde",
   "duree_heures": 4,
+  "partie": "Partie 5 : Décolonisation et Tiers-Monde",
+  "resume_court": "Nés de la décolonisation en pleine Guerre froide, les jeunes États d'Asie et d'Afrique s'affirment sur la scène internationale lors de la conférence de Bandoeng (avril 1955). Ils donnent naissance au Mouvement des Non-Alignés (Belgrade, 1961) et s'organisent économiquement au sein du Groupe des 77 (1964) pour revendiquer un développement plus juste face aux pays riches.",
   "objectifs_pedagogiques": [
-    "Situer la conférence de Bandoeng (avril 1955) et identifier ses figures motrices",
-    "Énoncer les grands principes adoptés à Bandoeng et leur prolongement dans le Mouvement des non-alignés",
-    "Analyser l’émergence politique du Tiers-monde et ses défis économiques et d’unité"
+    "Définir la notion de « Tiers-Monde » (Alfred Sauvy, 1952) et expliquer son contexte d'apparition.",
+    "Présenter la conférence de Bandoeng (avril 1955) : participants, grands leaders et principaux principes adoptés.",
+    "Expliquer la naissance, les objectifs et les limites du Mouvement des Non-Alignés (conférence de Belgrade, 1961).",
+    "Analyser les revendications économiques du Tiers-Monde (CNUCED, G77 en 1964, Nouvel Ordre Économique International).",
+    "Montrer l'éclatement progressif du Tiers-Monde entre pays émergents et Pays les moins avancés (PMA)."
   ],
   "prerequis": [
-    "La fin de la Seconde Guerre mondiale et l'affaiblissement des puissances coloniales européennes",
-    "Le début de la guerre froide et la bipolarisation du monde",
-    "Les prémices des mouvements nationalistes en Afrique et en Asie"
+    "La Guerre froide et l'existence des deux blocs (États-Unis / OTAN et URSS / Pacte de Varsovie).",
+    "La première vague de décolonisation en Asie (1945-1954) et le début de l'émancipation en Afrique.",
+    "Le rôle de l'ONU comme tribune des nouveaux États indépendants."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "En quelle année et dans quel pays se tient la célèbre conférence de Bandoeng ?",
+      "options": [
+        "En 1945 aux États-Unis",
+        "En avril 1955 en Indonésie",
+        "En 1960 au Sénégal",
+        "En 1961 en Yougoslavie"
+      ],
+      "correctIndex": 1,
+      "explanation": "Du 18 au 24 avril 1955, 29 pays d'Asie et d'Afrique se réunissent à Bandoeng, en Indonésie."
+    },
+    {
+      "question": "Qui a inventé l'expression « Tiers-Monde » en 1952 ?",
+      "options": [
+        "Jawaharlal Nehru",
+        "Alfred Sauvy",
+        "Kwame Nkrumah",
+        "Gamal Abdel Nasser"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le démographe et économiste français Alfred Sauvy crée l'expression en 1952 par analogie avec le Tiers-État de 1789."
+    },
+    {
+      "question": "Quelle conférence de septembre 1961 donne officiellement naissance au Mouvement des Non-Alignés ?",
+      "options": [
+        "La conférence de Yalta",
+        "La conférence de Belgrade",
+        "La conférence de Brazzaville",
+        "La conférence de Munich"
+      ],
+      "correctIndex": 1,
+      "explanation": "La conférence de Belgrade (1961), impulsée par Tito, Nasser et Nehru, fonde officiellement le Mouvement des Non-Alignés."
+    }
   ],
   "sections": [
     {
-      "titre": "1. La conférence de Bandoeng (avril 1955) : un acte fondateur",
-      "explication_complete": [
-        "La conférence de Bandoeng, qui s'est tenue du 18 au 24 avril 1955 en Indonésie, constitue un tournant majeur dans l'histoire des relations internationales du vingtième siècle. Pour la première fois de l'histoire moderne, vingt-neuf pays d'Asie et d'Afrique, représentant plus de la moitié de la population mondiale, se sont réunis sans la participation des puissances occidentales ou de l'Union Soviétique. Cette rencontre historique matérialise la volonté des peuples colonisés ou récemment décolonisés de prendre leur destin en main dans un contexte international dominé par la bipolarisation de la guerre froide.",
-        "L'initiative de cette conférence revient à cinq pays initiateurs, souvent appelés le groupe de Colombo : l'Inde, l'Indonésie, le Pakistan, la Birmanie et Ceylan. Autour d'eux se sont rassemblés des régimes aux orientations politiques et idéologiques très diverses, allant de la république populaire de Chine à des monarchies traditionnelles ou des démocraties parlementaires. Malgré cette hétérogénéité, un ciment puissant unissait l'ensemble des participants : le rejet unanime du colonialisme, du racisme et la volonté affirmée d'exister sur la scène internationale en tant qu'entité autonome.",
-        "Les figures motrices de Bandoeng ont joué un rôle déterminant dans la réussite et la portée idéologique de l'événement. Jawaharlal Nehru, Premier ministre de l'Inde, a incarné la voix de la modération, de la diplomatie non-alignée et de la paix. Sukarno, président de l'Indonésie et hôte de la conférence, a prononcé un discours inaugural retentissant, appelant les peuples opprimés à se réveiller. Gamal Abdel Nasser, jeune leader de l'Égypte révolutionnaire, a captivé l'assemblée par sa défense intransigeante du nationalisme arabe et de l'anticolonialisme. Enfin, Zhou Enlai, Premier ministre de la République populaire de Chine, a su rassurer les pays non communistes par une diplomatie pragmatique fondée sur la coexistence pacifique.",
-        "Le communiqué final de Bandoeng a posé des principes fondateurs indélébiles. Il a condamné sans réserve le colonialisme sous toutes ses formes, le qualifiant de mal qu'il faut promptement éliminer. Les participants ont affirmé le droit des peuples à l'autodétermination, prôné le respect de la souveraineté et de l'intégrité territoriale de toutes les nations, et rejeté toute ingérence dans les affaires intérieures. De plus, la conférence a insisté sur la nécessité du développement économique et culturel mutuel entre les nations afro-asiatiques, jetant ainsi les bases de ce qu'on appellera plus tard la solidarité Sud-Sud."
-      ],
+      "titre": "1. La naissance du concept de « Tiers-Monde » et le contexte de 1955",
+      "explication_complete": "Au début des années 1950, le monde est dominé par l'affrontement de la Guerre froide entre le bloc capitaliste occidental (Premier Monde) et le bloc communiste soviétique (Deuxième Monde). Pourtant, une troisième réalité humaine, politique et économique émerge avec la décolonisation de l'Asie et les débuts de celle de l'Afrique : des centaines de millions d'hommes et de femmes nouvellement indépendants ou encore colonisés qui partagent des problèmes communs — pauvreté, retard industriel, forte croissance démographique, analphabétisme et dépendance économique vis-à-vis des anciennes métropoles.\n\nEn août 1952, le démographe et économiste français Alfred Sauvy forge l'expression « Tiers-Monde » dans un article célèbre. Il choisit cette formule en référence directe au Tiers-État de la Révolution française de 1789, concluant : « Car enfin, ce Tiers-Monde ignoré, exploité, méprisé comme le Tiers-État, veut, lui aussi, être quelque chose. » Le terme revêt donc un double sens : il désigne à la fois un troisième ensemble refusant de se réduire aux deux blocs de la Guerre froide et l'ensemble des pays pauvres en voie de développement qui revendiquent leur place et leur dignité sur la scène mondiale.\n\nDans ce contexte, les nouveaux États asiatiques — notamment l'Inde de Jawaharlal Nehru, l'Indonésie de Sukarno, le Pakistan, la Birmanie et Ceylan (Sri Lanka), réunis au sein du « groupe de Colombo » — souhaitent organiser une grande rencontre afro-asiatique sans aucune puissance occidentale ni l'URSS. Leur objectif est triple : affirmer la solidarité des peuples anciennement colonisés, soutenir activement la libération des peuples encore sous tutelle (en particulier en Afrique du Nord et en Afrique noire) et défendre la paix mondiale menacée par la course aux armements de la Guerre froide.\n\nCette initiative aboutit à la convocation de la conférence de Bandoeng en avril 1955, qui marque symboliquement l'entrée politique du Tiers-Monde sur la scène internationale.",
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "Les critères d'invitation à Bandoeng",
-          "contenu": "Seuls les pays souverains d'Asie et d'Afrique ont été conviés. Les critères reposaient sur la rupture effective avec le statut colonial et la volonté de refuser l'alignement strict sur l'un des deux blocs de la guerre froide."
-        },
-        {
-          "type": "METHODE",
-          "titre": "Analyser un document historique sur la décolonisation",
-          "contenu": "Pour étudier un discours prononcé lors de la conférence de Bandoeng, il convient d'identifier l'auteur et sa position géopolitique, de repérer les destinataires, de contextualiser la date (1955, en pleine guerre froide et début de la guerre d'Algérie) et de dégager les mots-clés liés à l'émancipation et à la souveraineté."
-        }
-      ]
-    },
-    {
-      "titre": "2. Du message de Bandoeng au Mouvement des non-alignés",
-      "explication_complete": [
-        "L'esprit de Bandoeng n'est pas resté une simple déclaration d'intention ; il a stimulé le processus d'émancipation politique à travers le monde, notamment en Afrique subsaharienne et en Afrique du Nord. La conférence a agi comme un puissant catalyseur, galvanisant les mouvements indépendantistes qui luttaient contre les dominations françaises, britanniques, belges ou portugaises. L'accession à l'indépendance de nombreux pays au cours des décennies 1950 et 1960 a directement nourri la volonté de structurer cette force politique naissante.",
-        "C'est dans cette dynamique que s'inscrit la création officielle du Mouvement des non-alignés lors de la conférence de Belgrade, en septembre 1961. Impulsé par des dirigeants emblématiques tels que Josip Broz Tito (Yougoslavie), Jawaharlal Nehru (Inde), Gamal Abdel Nasser (Égypte), Sukarno (Indonésie) et Kwame Nkrumah (Ghana), ce mouvement se positionne explicitement en dehors des deux blocs rivaux : l'Ouest capitaliste mené par les États-Unis et l'Est communiste dirigé par l'Union Soviétique.",
-        "Le Mouvement des non-alignés refusait la logique implacable de la guerre froide qui sommait chaque pays de choisir son camp. Les pays membres prônaient le désarmement général, la fin des pactes militaires bilatéraux liés à la confrontation Est-Ouest, la lutte contre l'apartheid et le soutien indéfectible aux mouvements de libération nationale. Toutefois, le mouvement a rapidement été confronté à des contradictions internes, les différents pays membres conservant des affinités économiques ou stratégiques prononcées avec l'une ou l'autre superpuissance.",
-        "Malgré ces tensions internes et les divergences idéologiques, le non-alignement a offert aux jeunes nations une tribune internationale indispensable. Il leur a permis de porter leur voix dans les instances multilatérales, en particulier au sein de l'Organisation des Nations Unies, où le bloc afro-asiatique a commencé à peser de tout son poids démographique et moral pour infléchir les politiques mondiales en faveur du développement et de la paix."
-      ],
-      "encadres": [
-        {
-          "type": "EXEMPLE_RESOLU",
-          "titre": "La filiation directe entre Bandoeng et Belgrade",
-          "contenu": "Enoncé : Expliquez comment la conférence de Bandoeng de 1955 a préparé le terrain pour la création du Mouvement des non-alignés en 1961.\nCorrection : Bandoeng a posé les jalons de la concertation afro-asiatique en rejetant le pacte colonial et l'alignement automatique. Belgrade (1961) a institutionnalisé cette posture en l'élargissant à l'échelle intercontinentale (avec la Yougoslavie et Cuba) sous forme de mouvement politique permanent."
+          "titre": "Le double sens du mot « Tiers-Monde » (Alfred Sauvy, 1952)",
+          "contenu": "1) Sens politique : un « troisième monde » qui refuse de choisir entre le bloc de l'Ouest (USA) et le bloc de l'Est (URSS). 2) Sens économique et social : l'ensemble des pays sous-développés ou en développement, « ignorés, exploités, méprisés » comme le Tiers-État de 1789, qui réclament justice et développement."
         },
         {
           "type": "ATTENTION",
-          "titre": "Confusion fréquente entre non-alignement et neutralité",
-          "contenu": "Le non-alignement ne signifie pas la neutralité passive. Les pays non-alignés s'impliquent activement dans les affaires internationales, prennent position contre l'injustice, le colonialisme et l'impérialisme, contrairement au pays neutre qui observe une stricte réserve militaire."
+          "titre": "Ne pas confondre Tiers-Monde et Afrique seule",
+          "contenu": "Le Tiers-Monde regroupe les pays en développement d'Asie, d'Afrique et d'Amérique latine. En 1955 à Bandoeng, ce sont surtout les pays d'Asie qui sont les plus nombreux car la décolonisation de l'Afrique noire n'a pas encore vraiment commencé."
         }
-      ]
+      ],
+      "formules": []
     },
     {
-      "titre": "3. Solidarité politique et difficultés du Tiers-monde",
-      "explication_complete": [
-        "L'émergence du Tiers-monde sur la scène internationale s'est accompagnée de la prise de conscience d'une condition économique commune profondément défavorable. L'appellation 'Tiers-monde', forgée par l'démographe Alfred Sauvy en référence au Tiers-état de la Révolution française, désigne cet ensemble de nations nouvellement indépendantes qui subissent les affres du sous-développement. Ces pays partagent un héritage colonial marqué par l'économie de traite, l'extraversion agricole et l'absence d'industrialisation endogène.",
-        "Face à ces défis structurels, la solidarité politique s'est rapidement doublée de revendications économiques majeures. Les pays du Tiers-monde ont exigé la création d'un Nouvel Ordre Économique International (NOEI), réclamant une juste rémunération de leurs matières premières, un transfert des technologies du Nord vers le Sud, et un allègement significatif de la dette extérieure qui asphyxiait leurs économies naissantes. Des organisations de producteurs, comme l'OPEP créée en 1960, ont ponctuellement démontré la force de frappe des matières premières face aux économies industrialisées.",
-        "Cependant, l'unité affichée du Tiers-monde s'est rapidement heurtée à de multiples obstacles internes et externes. Sur le plan politique, les rivalités frontalières héritées du tracé colonial arbitraire, les coups d'État militaires à répétition et les ingérences des superpuissances ont fragilisé la stabilité de nombreux États. Sur le plan économique, la fracture s'est creusée entre les pays exportateurs de pétrole (les 'nouveaux riches') et les pays les moins avancés (PMA), incapables de faire face à la flambée des prix de l'énergie et des produits manufacturés.",
-        "De surcroît, le poids de la dette extérieure dans les années 1970 et 1980 a contraint de nombreux gouvernements à accepter les programmes d'ajustement structurel (PAS) imposés par le Fonds monétaire international et la Banque mondiale. Ces politiques d'austérité ont lourdement pesé sur les populations, entraînant des coupes sombres dans les budgets sociaux (éducation, santé) et montrant les limites de l'émancipation économique réelle des États du Sud."
-      ],
+      "titre": "2. La conférence de Bandoeng (18-24 avril 1955) : l'éveil afro-asiatique",
+      "explication_complete": "Du 18 au 24 avril 1955, 29 pays indépendants d'Asie (23 États) et d'Afrique (6 États : Égypte, Éthiopie, Libéria, Libye, Soudan et la Gold Coast/futur Ghana représentée comme observateur) se réunissent à Bandoeng, en Indonésie. Ensemble, ces délégations représentent plus de la moitié de la population mondiale, mais seulement une faible part des richesses de la planète. La conférence rassemble des figures charismatiques devenues les porte-parole du Tiers-Monde : le président indonésien Sukarno (hôte du sommet), le Premier ministre indien Jawaharlal Nehru, le dirigeant égyptien Gamal Abdel Nasser et le Premier ministre chinois Zhou Enlai.\n\nMalgré la diversité des régimes représentés — certains pro-occidentaux comme le Pakistan ou la Turquie, d'autres communistes comme la Chine, d'autres neutralistes comme l'Inde et l'Égypte — les participants parviennent à adopter un communiqué final commun fondé sur dix principes célèbres (les « Dix principes de Bandoeng »). Ce texte proclame d'abord une condamnation solennelle et sans appel du colonialisme « dans toutes ses manifestations », qualifié de mal auquel il faut mettre fin rapidement. Il affirme le droit des peuples à disposer d'eux-mêmes et soutient expressément la lutte d'indépendance des peuples du Maghreb (Algérie, Tunisie, Maroc).\n\nLes principes de Bandoeng défendent également l'égalité absolue de toutes les races et de toutes les nations, grandes ou petites — dénonçant ainsi la ségrégation raciale et l'apartheid en Afrique du Sud. Sur le plan diplomatique, les participants réclament la coexistence pacifique, le respect de la souveraineté et de l'intégrité territoriale, la non-ingérence dans les affaires intérieures des États, le désarmement nucléaire et le règlement pacifique des conflits.\n\nLa portée historique de Bandoeng est immense. Même si la conférence ne crée pas d'organisation permanente, l'« esprit de Bandoeng » provoque un véritable électrochoc en Afrique colonisée : les leaders nationalistes africains comprennent qu'ils bénéficient désormais d'une solidarité internationale puissante à l'ONU et dans le monde. Bandoeng accélère ainsi la vague des indépendances africaines des années 1956-1960.",
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "Les composantes du sous-développement",
-          "contenu": "Le sous-développement se caractérise par la faiblesse du PIB par habitant, la prédominance du secteur primaire, la malnutrition, le taux d'analphabétisme élevé, la dépendance technologique et commerciale vis-à-vis des anciennes métropoles."
+          "titre": "Les 4 grandes revendications de Bandoeng (avril 1955)",
+          "contenu": "1) Condamnation totale du colonialisme et soutien aux peuples encore dominés. 2) Égalité des races et des nations (rejet de l'apartheid). 3) Coexistence pacifique, non-ingérence et désarmement. 4) Coopération économique et culturelle entre pays d'Asie et d'Afrique."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Pourquoi n'y avait-il que 6 pays africains à Bandoeng en 1955 ?",
+          "contenu": "Parce qu'en avril 1955, la quasi-totalité de l'Afrique subsaharienne et du Maghreb était encore colonisée par la France, le Royaume-Uni, la Belgique et le Portugal. Le Sénégal, par exemple, n'était pas encore indépendant (il le devient en 1960)."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "3. Le Mouvement des Non-Alignés : de Belgrade (1961) aux défis politiques",
+      "explication_complete": "Dans le prolongement direct de l'esprit de Bandoeng, plusieurs dirigeants du Tiers-Monde souhaitent dépasser le simple cadre afro-asiatique et bâtir une véritable force politique indépendante des deux blocs de la Guerre froide. Du 1er au 6 septembre 1961 se tient la conférence de Belgrade (en Yougoslavie), qui fonde officiellement le Mouvement des Non-Alignés (MNA). Vingt-cinq États y participent, rejoints par la suite par la majorité des pays nouvellement indépendants d'Afrique — dont le Sénégal — ainsi que par des pays d'Amérique latine (comme Cuba).\n\nCinq grands leaders incarnent la naissance du Non-Alignement : le maréchal Josip Broz Tito (Yougoslavie, pays communiste européen ayant rompu avec Staline), Jawaharlal Nehru (Inde), Gamal Abdel Nasser (Égypte), Sukarno (Indonésie) et Kwame Nkrumah (Ghana, figure majeure du panafricanisme). Le non-alignement ne signifie pas la passivité ni l'indifférence face aux problèmes du monde : il s'agit d'un « neutralisme positif » ou actif. Pour être membre, un pays doit refuser d'adhérer aux alliances militaires des deux Grands (OTAN et Pacte de Varsovie), refuser l'installation de bases militaires étrangères liées à la Guerre froide sur son sol, et soutenir les mouvements de libération nationale.\n\nGrâce aux indépendances africaines de 1960, les pays non-alignés deviennent rapidement majoritaires à l'Assemblée générale de l'ONU, où ils imposent à l'ordre du jour la lutte contre l'apartheid en Afrique du Sud, la décolonisation des colonies portugaises et la cause palestinienne. En Afrique, cette volonté d'unité et de non-alignement inspire aussi la création de l'Organisation de l'unité africaine (OUA) à Addis-Abeba en mai 1963.\n\nCependant, le Mouvement des Non-Alignés montre vite des limites politiques. D'abord, les divisions idéologiques et les rivalités régionales fragilisent son unité : des guerres éclatent entre pays membres (guerre sino-indienne en 1962, guerres indo-pakistanaises, guerre Iran-Irak dans les années 1980). Ensuite, beaucoup de pays officiellement « non-alignés » restent en pratique dépendants économiquement ou militairement de l'une des deux superpuissances (Cuba ou l'Angola proches de l'URSS ; la Côte d'Ivoire ou le Zaïre proches des États-Unis et de l'Occident). Enfin, la fin de la Guerre froide en 1991 prive le non-alignement de sa raison d'être initiale.",
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Les 5 pères fondateurs du Non-Alignement (Belgrade, 1961)",
+          "contenu": "Retiens les 5 leaders phares : Tito (Yougoslavie), Nehru (Inde), Nasser (Égypte), Sukarno (Indonésie) et Kwame Nkrumah (Ghana)."
         },
         {
           "type": "METHODE",
-          "titre": "Argumenter sur les défis du Tiers-monde",
-          "contenu": "Dans une dissertation ou une épreuve d'histoire au BFEM, il faut toujours structurer l'analyse en distinguant les facteurs externes (colonialisme, commerce inéquitable, guerre froide) et les facteurs internes (instabilité politique, corruption, faiblesse des infrastructures nationales)."
+          "titre": "Nuancer le bilan du Non-Alignement au BFEM",
+          "contenu": "Un bon devoir montre toujours les succès (majorité morale à l'ONU, accélération de la décolonisation, lutte contre l'apartheid) ET les limites (guerres entre membres, dépendance réelle envers les USA ou l'URSS, difficultés économiques)."
         }
-      ]
+      ],
+      "formules": []
+    },
+    {
+      "titre": "4. Les revendications économiques du Tiers-Monde (G77, NOEI) et son éclatement",
+      "explication_complete": "Très vite après les indépendances politiques, les dirigeants du Tiers-Monde constatent que la souveraineté reste incomplète sans indépendance économique. La plupart des jeunes États héritent d'économies extraverties, spécialisées dans l'exportation de quelques matières premières agricoles ou minières (arachide au Sénégal, cacao en Côte d'Ivoire et au Ghana, cuivre en Zambie, pétrole) dont les prix sont fixés dans les bourses des pays riches. Ils subissent la « détérioration des termes de l'échange » : les prix de leurs matières premières stagnent ou baissent, tandis que les prix des produits industriels importés des pays développés ne cessent d'augmenter.\n\nPour faire entendre leurs revendications économiques à l'ONU, les pays en développement obtiennent en 1964 la création de la CNUCED (Conférence des Nations unies sur le commerce et le développement) et fondent en marge de cette conférence le Groupe des 77 (G77) — qui rassemble aujourd'hui plus de 130 États. Sous l'impulsion du G77 et de dirigeants comme l'Algérien Houari Boumédiène ou le Sénégalais Léopold Sédar Senghor (qui dénonce l'injustice des échanges Nord-Sud), le Tiers-Monde réclame lors du sommet d'Alger (1973) puis à l'ONU en 1974 un Nouvel Ordre Économique International (NOEI).\n\nLe programme du NOEI exige une revalorisation et une stabilisation des cours des matières premières, la souveraineté des États sur leurs ressources naturelles, le transfert de technologies, la réforme des institutions financières (FMI, Banque mondiale) et l'allègement de la dette. Dans les années 1970, les pays producteurs de pétrole réunis au sein de l'OPEP parviennent temporairement à imposer une forte hausse des prix du baril (chocs pétroliers de 1973 et 1979), donnant l'illusion d'un basculement du rapport de force. Mais les pays développés du Nord résistent et la crise de la dette des années 1980 contraint de nombreux pays africains aux plans d'ajustement structurel (PAS) du FMI.\n\nÀ partir des années 1980-1990, l'unité du Tiers-Monde éclate sous l'effet de trajectoires économiques très contrastées. D'un côté, certains pays s'enrichissent rapidement grâce au pétrole (pays du Golfe) ou à une industrialisation spectaculaire : ce sont les Nouveaux Pays Industrialisés (NPI) d'Asie (Corée du Sud, Singapour, Taïwan) puis de grands pays émergents (Chine, Inde, Brésil). De l'autre, de nombreux pays d'Afrique subsaharienne restent confrontés à la pauvreté, à l'endettement et aux aléas climatiques : l'ONU les classe parmi les Pays les moins avancés (PMA). On parle désormais davantage de dialogue « Nord-Sud » et de « Sud global » que de Tiers-Monde homogène.",
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Les grandes étapes économiques du Tiers-Monde",
+          "contenu": "1964 : création de la CNUCED et du Groupe des 77 (G77) pour défendre les pays pauvres dans le commerce mondial. 1973-1974 : revendication d'un Nouvel Ordre Économique International (NOEI) et lutte contre la détérioration des termes de l'échange. Années 1980-1990 : crise de la dette et éclatement entre NPI/émergents et PMA."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Comprendre la « détérioration des termes de l'échange »",
+          "contenu": "Exemple concret au Sénégal : si en 1960 il fallait exporter 5 tonnes d'arachide pour acheter un camion importé d'Europe, et qu'en 1975 il faut exporter 10 tonnes d'arachide pour acheter le même camion, le pays s'appauvrit même en produisant autant. C'est la détérioration des termes de l'échange."
+        }
+      ],
+      "formules": []
     }
   ],
   "exercices": [
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Identification des personnalités de Bandoeng",
-      "enonce": "Associez chaque personnalité historique à son pays d'origine et à son rôle clé lors de la conférence de Bandoeng en 1955 : Jawaharlal Nehru, Sukarno, Gamal Abdel Nasser, Zhou Enlai.",
+      "titre": "Identifier les conférences, dates et sigles clés",
+      "enonce": "Indiquez la date et la signification de chacun des éléments suivants : Conférence de Bandoeng ; Conférence de Belgrade ; G77 ; CNUCED ; NOEI ; PMA.",
       "corrige_etapes": [
-        "Identifier Jawaharlal Nehru : Premier ministre de l'Inde, promoteur de la paix et de la coexistence pacifique.",
-        "Identifier Sukarno : Président de l'Indonésie, hôte de la conférence et ardent défenseur de l'anticolonialisme.",
-        "Identifier Gamal Abdel Nasser : Dirigeant de l'Égypte, symbole du nationalisme arabe et de la lutte anti-impérialiste.",
-        "Identifier Zhou Enlai : Premier ministre de la République populaire de Chine, artisan de la diplomatie d'ouverture et du dialogue afro-asiatique."
+        "Conférence de Bandoeng : 18-24 avril 1955 (Indonésie), première grande conférence afro-asiatique condamnant le colonialisme.",
+        "Conférence de Belgrade : septembre 1961 (Yougoslavie), conférence fondatrice du Mouvement des Non-Alignés.",
+        "G77 : Groupe des 77, coalition de pays en développement créée en 1964 à l'ONU pour défendre leurs intérêts économiques.",
+        "CNUCED : Conférence des Nations unies sur le commerce et le développement (créée en 1964).",
+        "NOEI : Nouvel Ordre Économique International, revendiqué en 1973-1974 pour rééquilibrer les échanges Nord-Sud.",
+        "PMA : Pays les moins avancés, catégorie de l'ONU désignant les pays les plus pauvres et les plus vulnérables."
       ],
       "necessite_schema": false
     },
     {
       "numero": 2,
-      "type": "Approfondissement",
-      "titre": "Analyse de texte : Les principes de Bandoeng",
-      "enonce": "À partir de vos connaissances et de l'étude du communiqué final de Bandoeng, rédigez un paragraphe argumenté montrant en quoi la condamnation du colonialisme et du racisme a constitué le ciment de l'unité des vingt-neuf nations participantes.",
+      "type": "Application",
+      "titre": "Associer chaque leader à son pays et à son rôle",
+      "enonce": "Associez chaque dirigeant à son pays : Sukarno ; Jawaharlal Nehru ; Gamal Abdel Nasser ; Josip Broz Tito ; Kwame Nkrumah ; Zhou Enlai.",
       "corrige_etapes": [
-        "Introduction de l'argument : Rappeler que les pays participants sortaient d'une domination coloniale destructrice d'identités.",
-        "Argument 1 : Le colonialisme et le racisme étaient vécus comme des négations de la dignité humaine par l'ensemble des délégués, indépendamment de leurs régimes politiques.",
-        "Argument 2 : Le refus de la tutelle étrangère a permis de transcender les divergences idéologiques (capitalisme versus socialisme).",
-        "Conclusion : Cette union sacrée autour des valeurs de liberté et d'égalité a fondé la conscience politique du Tiers-monde."
+        "Sukarno : Indonésie (hôte de Bandoeng en 1955, cofondateur du Non-Alignement).",
+        "Jawaharlal Nehru : Inde (figure majeure de Bandoeng et du Non-Alignement).",
+        "Gamal Abdel Nasser : Égypte (leader du panarabisme, présent à Bandoeng et Belgrade).",
+        "Josip Broz Tito : Yougoslavie (hôte de la conférence de Belgrade en 1961).",
+        "Kwame Nkrumah : Ghana (figure du panafricanisme, cofondateur du Non-Alignement).",
+        "Zhou Enlai : Chine populaire (Premier ministre chinois présent à Bandoeng en 1955)."
       ],
       "necessite_schema": false
     },
     {
       "numero": 3,
-      "type": "Sujet_Examen",
-      "titre": "Dissertation historique : De Bandoeng au Mouvement des non-alignés",
-      "enonce": "Sujet type BFEM : 'La conférence de Bandoeng d'avril 1955 a marqué l'entrée fracassante du Tiers-monde sur la scène internationale.' Analysez cette affirmation en montrant les objectifs de la conférence, ses décisions majeures et son prolongement à travers le Mouvement des non-alignés.",
+      "type": "Approfondissement",
+      "titre": "Expliquer le passage du combat politique au combat économique",
+      "enonce": "Pourquoi les pays du Tiers-Monde, après avoir mis l'accent sur la décolonisation à Bandoeng (1955) et le non-alignement à Belgrade (1961), concentrent-ils leurs efforts sur les questions économiques à partir de 1964 ?",
       "corrige_etapes": [
-        "1. Problématique et plan : Comment Bandoeng a-t-il transformé les peuples colonisés en acteurs géopolitiques autonomes face à la bipolarisation ? Plan : 1. Le contexte et les acteurs de Bandoeng. 2. Les principes adoptés et la naissance du non-alignement. 3. Les limites et les défis de cette émergence.",
-        "2. Développement - Partie 1 : Contexte de guerre froide, affaiblissement de l'Europe, rôle du groupe de Colombo et des leaders charismatiques (Nehru, Nasser, Sukarno, Zhou Enlai).",
-        "3. Développement - Partie 2 : Condamnation du colonialisme, droit à l'autodétermination, transition vers la conférence de Belgrade de 1961 et la doctrine du non-alignement.",
-        "4. Développement - Partie 3 : Fragilités économiques (sous-développement, dette, inégalités Sud-Sud) et instabilités politiques internes.",
-        "5. Bilan synthétique : Bandoeng a ouvert la voie à la multipolarité et à la prise de conscience solidaire des pays du Sud."
+        "1) Constat d'une indépendance incomplète : après la vague des indépendances africaines de 1960, les nouveaux États découvrent que la souveraineté politique ne suffit pas à sortir de la pauvreté car leurs économies restent dépendantes des anciennes métropoles.",
+        "2) Injustice du commerce mondial : confrontés à la détérioration des termes de l'échange (baisse des cours des matières premières, hausse des produits manufacturés), ils s'unissent au sein de la CNUCED et du G77 (1964) puis réclament un NOEI (1974) pour obtenir des prix rémunérateurs et financer leur développement."
       ],
-      "necessite_schema": true,
-      "description_schema": "Schéma conceptuel ou carte géographique localisant les pays fondateurs de Bandoeng (Asie et Afrique) et montrant leur positionnement équidistant des deux blocs de la guerre froide (USA et URSS)."
+      "necessite_schema": false
     },
     {
       "numero": 4,
-      "type": "Application",
-      "titre": "Étude socio-économique du Tiers-monde",
-      "enonce": "Expliquez pourquoi le concept de 'Tiers-monde', inventé par Alfred Sauvy, traduit à la fois une situation de pauvreté matérielle et une ambition politique d'émancipation sur le plan international.",
+      "type": "Approfondissement",
+      "titre": "L'éclatement du Tiers-Monde",
+      "enonce": "Montrez en deux paragraphes pourquoi on parle d'« éclatement du Tiers-Monde » à partir des années 1980.",
       "corrige_etapes": [
-        "Définition du terme : Référence au Tiers-état (ceux qui ne sont rien et veulent être tout).",
-        "Dimension matérielle : Désigne les pays en développement confrontés au sous-développement économique, à la dépendance commerciale et à la pauvreté.",
-        "Dimension politique : Revendication d'une place à part entière dans les relations internationales, refus d'être réduits à de simples enjeux de la guerre froide.",
-        "Synthèse : Le Tiers-monde est à la fois la victime d'un ordre mondial injuste et le porteur d'un projet d'émancipation collective."
+        "1) Réussites économiques et pays émergents : certains pays autrefois pauvres connaissent un décollage spectaculaire grâce aux exportations industrielles (NPI d'Asie comme la Corée du Sud et Singapour, puis géants émergents comme la Chine, l'Inde et le Brésil) ou à la rente pétrolière (pays du Golfe).",
+        "2) Persistance de la pauvreté dans les PMA : à l'inverse, de nombreux pays d'Afrique subsaharienne et d'Asie du Sud restent frappés par la dette, la faible industrialisation et les crises climatiques, brisant l'homogénéité initiale du Tiers-Monde."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "Dissertation BFEM : Bandoeng et l'affirmation du Tiers-Monde (1955-années 1980)",
+      "enonce": "Sujet type BFEM : « De la conférence de Bandoeng en 1955 aux revendications économiques du G77, les pays du Tiers-Monde ont cherché à s'affirmer face aux deux blocs de la Guerre froide et aux pays développés. » Expliquez la naissance et les principes de ce mouvement, puis analysez ses actions politiques et économiques ainsi que ses limites.",
+      "corrige_etapes": [
+        "Introduction : définition du Tiers-Monde (Alfred Sauvy, 1952) dans le contexte de la décolonisation et de la Guerre froide, problématique (comment les jeunes États d'Asie et d'Afrique se sont-ils organisés pour peser sur la scène internationale et quelles limites ont-ils rencontrées ?), annonce du plan.",
+        "Partie I — L'éveil politique : de Bandoeng (1955) au Non-Alignement (1961) : 1) La conférence de Bandoeng (avril 1955, 29 pays, Sukarno, Nehru, Nasser, Zhou Enlai) et ses principes (anticolonialisme, égalité raciale, coexistence pacifique). 2) La conférence de Belgrade (1961) et le Mouvement des Non-Alignés (Tito, Nehru, Nasser, Nkrumah, Sukarno) : refus des pactes militaires de la Guerre froide et majorité à l'ONU.",
+        "Transition : une fois la plupart des pays décolonisés, la priorité se déplace vers la lutte contre le sous-développement.",
+        "Partie II — Le combat économique et les limites du Tiers-Monde : 1) Revendications économiques : création de la CNUCED et du G77 (1964), dénonciation de la détérioration des termes de l'échange, demande d'un NOEI (1974). 2) Limites et éclatement : conflits entre membres, alignements de fait durant la Guerre froide, crise de la dette des années 1980 et divergence entre pays émergents/NPI et PMA.",
+        "Conclusion : bilan du rôle historique majeur de Bandoeng dans la décolonisation et ouverture sur les enjeux actuels du dialogue Nord-Sud et de l'intégration africaine."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Commentaire de texte historique BFEM : Extrait du communiqué final de Bandoeng (24 avril 1955)",
+      "enonce": "Texte : « La Conférence afro-asiatique a discuté les problèmes des peuples dépendants et du colonialisme, ainsi que des maux résultant de la soumission des peuples à l'assujettissement, à la domination et à l'exploitation étrangères. La Conférence est d'accord : a) pour déclarer que le colonialisme, dans toutes ses manifestations, est un mal auquel il doit être mis fin rapidement ; b) pour déclarer que la soumission des peuples à un joug étranger constitue une négation des droits fondamentaux de l'homme, est contraire à la Charte des Nations unies et empêche de favoriser la paix et la coopération mondiales ; c) pour déclarer qu'elle appuie la cause de la liberté et de l'indépendance de ces peuples. » (Communiqué final de la conférence de Bandoeng, 24 avril 1955).\nQuestions : 1) Présentez le document (nature, date, lieu, participants). 2) Sur quel grand texte international de 1945 la conférence s'appuie-t-elle pour condamner le colonialisme ? 3) Montrez quel a été l'impact de cette déclaration sur la décolonisation de l'Afrique entre 1955 et 1960.",
+      "corrige_etapes": [
+        "1) Présentation : extrait du communiqué final adopté le 24 avril 1955 à Bandoeng (Indonésie) par 29 États indépendants d'Asie (23) et d'Afrique (6), réunis autour de dirigeants comme Sukarno, Nehru, Nasser et Zhou Enlai.",
+        "2) Référence juridique : la conférence s'appuie sur la Charte des Nations unies (signée à San Francisco en juin 1945), qui proclame les droits fondamentaux de l'homme et le droit des peuples à disposer d'eux-mêmes.",
+        "3) Impact sur l'Afrique : l'« esprit de Bandoeng » donne un élan moral et diplomatique décisif aux mouvements nationalistes africains (Maroc et Tunisie indépendants en 1956, Ghana en 1957, Guinée en 1958, puis 17 pays africains dont le Sénégal en 1960) et pousse l'ONU à voter la résolution 1514 en décembre 1960."
       ],
       "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "En quelle année s'est tenue la conférence historique de Bandoeng ?",
+      "question": "En référence à quel groupe social de la Révolution française Alfred Sauvy invente-t-il l'expression « Tiers-Monde » en 1952 ?",
       "options": [
-        "1945",
-        "1955",
-        "1961",
-        "1973"
+        "La Noblesse",
+        "Le Clergé",
+        "Le Tiers-État",
+        "La Bourgeoisie industrielle"
       ],
-      "correctIndex": 1,
-      "explanation": "La conférence de Bandoeng s'est déroulée du 18 au 24 avril 1955 en Indonésie."
+      "correctIndex": 2,
+      "explanation": "Sauvy compare les pays pauvres et colonisés au Tiers-État de 1789, « ignoré, exploité, méprisé » qui veut « être quelque chose »."
     },
     {
-      "question": "Combien de pays ont participé à la conférence de Bandoeng ?",
+      "question": "Combien de pays participent à la conférence de Bandoeng en avril 1955 ?",
       "options": [
         "10 pays",
         "29 pays",
-        "50 pays",
-        "120 pays"
+        "51 pays",
+        "77 pays"
       ],
       "correctIndex": 1,
-      "explanation": "Vingt-neuf pays d'Asie et d'Afrique ont participé à cette conférence fondatrice."
+      "explanation": "29 États indépendants (23 d'Asie et 6 d'Afrique) se réunissent à Bandoeng du 18 au 24 avril 1955."
     },
     {
-      "question": "Quelle personnalité n'appartient pas au groupe des figures motrices de Bandoeng ?",
+      "question": "Quel dirigeant accueille la conférence de Bandoeng dans son pays en 1955 ?",
       "options": [
-        "Jawaharlal Nehru",
-        "Gamal Abdel Nasser",
-        "Winston Churchill",
-        "Sukarno"
+        "Josip Broz Tito",
+        "Sukarno (Indonésie)",
+        "Léopold Sédar Senghor",
+        "Fidel Castro"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le président indonésien Sukarno est l'hôte de la conférence de Bandoeng."
+    },
+    {
+      "question": "Parmi ces pays, lequel n'était PAS invité à la conférence de Bandoeng ?",
+      "options": [
+        "L'Inde",
+        "L'Égypte",
+        "Les États-Unis",
+        "La Chine"
       ],
       "correctIndex": 2,
-      "explanation": "Winston Churchill était le Premier ministre britannique, représentant d'une puissance coloniale, et non un dirigeant du Tiers-monde."
+      "explanation": "Bandoeng réunit exclusivement des pays d'Asie et d'Afrique, sans les puissances occidentales ni l'URSS."
     },
     {
-      "question": "Quel événement marque le prolongement institutionnel direct de Bandoeng en 1961 ?",
+      "question": "Quel est l'un des principes majeurs proclamés à Bandoeng ?",
       "options": [
-        "La création de l'Organisation de l'unité africaine",
-        "La conférence de Belgrade et la naissance du Mouvement des non-alignés",
-        "La signature des accords de Genève",
-        "La création de la Banque mondiale"
+        "L'adhésion obligatoire à l'OTAN",
+        "La condamnation du colonialisme sous toutes ses formes et l'égalité des races",
+        "Le partage de l'Afrique",
+        "La création du Pacte de Varsovie"
       ],
       "correctIndex": 1,
-      "explanation": "La conférence de Belgrade en septembre 1961 formalise le Mouvement des non-alignés, dans la continuité directe de Bandoeng."
+      "explanation": "Les 10 principes de Bandoeng condamnent le colonialisme, le racisme et prônent la coexistence pacifique."
     },
     {
-      "question": "Qui a inventé l'expression 'Tiers-monde' en 1952 ?",
+      "question": "Quel leader africain participe à la fondation du Mouvement des Non-Alignés à Belgrade en 1961 aux côtés de Tito, Nehru, Nasser et Sukarno ?",
       "options": [
-        "Alfred Sauvy",
-        "Kwame Nkrumah",
-        "Karl Marx",
-        "Léopold Sédar Senghor"
+        "Kwame Nkrumah (Ghana)",
+        "Blaise Diagne",
+        "Louis Faidherbe",
+        "Harry Truman"
       ],
       "correctIndex": 0,
-      "explanation": "L'démographe et économiste français Alfred Sauvy a forgé le terme en référence au Tiers-état."
+      "explanation": "Kwame Nkrumah, premier président du Ghana indépendant, est l'un des cinq pères fondateurs du Non-Alignement."
     },
     {
-      "question": "Quel était l'objectif principal du Mouvement des non-alignés pendant la guerre froide ?",
+      "question": "Que signifie être « non-aligné » pendant la Guerre froide ?",
       "options": [
-        "Créer une superpuissance militaire pour dominer l'Europe",
-        "Refuser l'alignement automatique sur le bloc de l'Est ou le bloc de l'Ouest",
-        "Restaurer les empires coloniaux européens",
-        "Instaurer le capitalisme libéral dans tous les pays du Sud"
+        "Refuser d'adhérer aux alliances militaires des deux blocs (OTAN et Pacte de Varsovie)",
+        "Ne pas avoir de gouvernement",
+        "Rompre toutes les relations diplomatiques avec l'ONU",
+        "Soutenir le colonialisme européen"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le non-alignement est un neutralisme actif refusant l'enrôlement dans les blocs militaires de Washington ou de Moscou."
+    },
+    {
+      "question": "Quelle coalition économique de pays en développement est créée à l'ONU en 1964 ?",
+      "options": [
+        "L'OTAN",
+        "Le Groupe des 77 (G77)",
+        "Le CAEM",
+        "Le G7"
       ],
       "correctIndex": 1,
-      "explanation": "Le non-alignement consistait à refuser la soumission aux deux superpuissances et à préserver l'indépendance politique des jeunes nations."
+      "explanation": "Le G77 naît en 1964 en marge de la première CNUCED pour défendre les intérêts commerciaux du Tiers-Monde."
+    },
+    {
+      "question": "Que désigne la « détérioration des termes de l'échange » ?",
+      "options": [
+        "La baisse des prix des matières premières exportées par les pays pauvres face à la hausse des prix des produits industriels importés",
+        "La suppression des frontières douanières",
+        "L'augmentation rapide des salaires en Afrique",
+        "La fin des échanges maritimes"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ce mécanisme appauvrit les pays exportateurs de matières premières agricoles ou minières."
+    },
+    {
+      "question": "Que signifie le sigle NOEI revendiqué par le Tiers-Monde en 1973-1974 ?",
+      "options": [
+        "Nouvelle Organisation Européenne Internationale",
+        "Nouvel Ordre Économique International",
+        "Norme Officielle d'Échange Industriel",
+        "Nations Ouest-africaines pour l'Éducation et l'Industrie"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le NOEI vise à rééquilibrer les échanges entre pays riches du Nord et pays en développement du Sud."
+    },
+    {
+      "question": "Quelle limite politique affaiblit le Mouvement des Non-Alignés dès les années 1960-1980 ?",
+      "options": [
+        "L'absence de pays membres",
+        "Les conflits entre pays membres et la dépendance réelle de certains États envers les USA ou l'URSS",
+        "L'interdiction de siéger à l'ONU",
+        "La disparition de l'Asie"
+      ],
+      "correctIndex": 1,
+      "explanation": "Des guerres entre membres (Inde/Chine, Iran/Irak) et des alignements de fait ont fragilisé l'unité du mouvement."
+    },
+    {
+      "question": "Pourquoi parle-t-on d'éclatement du Tiers-Monde depuis les années 1980 ?",
+      "options": [
+        "Parce que tous les pays du Sud sont devenus riches",
+        "Parce que les trajectoires divergent fortement entre pays émergents/NPI (Corée du Sud, Chine, Inde) et Pays les moins avancés (PMA)",
+        "Parce que l'ONU a été dissoute",
+        "Parce que l'Europe a recolonisé l'Asie"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le Tiers-Monde n'est plus homogène : certains pays s'industrialisent rapidement tandis que les PMA restent fragiles."
     }
   ],
   "fiche_memo": [
-    "Bandoeng (avril 1955) : Première grande conférence internationale sans les puissances occidentales, réunissant 29 pays d'Asie et d'Afrique.",
-    "Figures clés : Nehru (Inde), Nasser (Égypte), Sukarno (Indonésie), Zhou Enlai (Chine).",
-    "Principes adoptés : Condamnation du colonialisme et du racisme, droit des peuples à disposer d'eux-mêmes, coexistence pacifique.",
-    "Mouvement des non-alignés (Belgrade, 1961) : Institutionnalisation de la neutralité active face à la guerre froide.",
-    "Tiers-monde : Concept d'Alfred Sauvy (1952) désignant les pays en développement, victimes du sous-développement et porteurs d'aspirations émancipatrices.",
-    "Défis majeurs : Instabilité politique interne, dette extérieure, domination économique et nécessité d'un Nouvel Ordre Économique International (NOEI)."
+    "Tiers-Monde : expression créée en 1952 par Alfred Sauvy (en référence au Tiers-État de 1789) désignant les pays en développement qui veulent exister hors des deux blocs.",
+    "Conférence de Bandoeng (18-24 avril 1955, Indonésie) : 29 pays d'Asie (23) et d'Afrique (6), leaders phares (Sukarno, Nehru, Nasser, Zhou Enlai).",
+    "Principes de Bandoeng : condamnation totale du colonialisme, égalité des races et des nations, coexistence pacifique, non-ingérence et coopération afro-asiatique.",
+    "Conférence de Belgrade (septembre 1961) : fondation du Mouvement des Non-Alignés (Tito, Nehru, Nasser, Sukarno, Kwame Nkrumah) prônant le « neutralisme positif » hors OTAN et Pacte de Varsovie.",
+    "Revendications économiques : création de la CNUCED et du Groupe des 77 (G77) en 1964, lutte contre la détérioration des termes de l'échange, demande d'un NOEI (1974).",
+    "Limites politiques : conflits entre membres, alignements de fait sur Washington ou Moscou durant la Guerre froide, perte de repères après 1991.",
+    "Éclatement du Tiers-Monde : divergence croissante entre pays pétroliers / NPI / émergents (Chine, Inde, Brésil, Corée du Sud) et Pays les moins avancés (PMA)."
   ],
   "lexique": [
     {
-      "terme": "Bandoeng",
-      "definition": "Ville d'Indonésie ayant abrité en avril 1955 la conférence fondatrice de l'affirmation politique des peuples afro-asiatiques."
+      "terme": "Tiers-Monde",
+      "definition": "Expression forgée par Alfred Sauvy en 1952 désignant l'ensemble des pays en développement d'Asie, d'Afrique et d'Amérique latine cherchant une troisième voie hors des deux blocs."
     },
     {
-      "terme": "Tiers-monde",
-      "definition": "Ensemble des pays caractérisés par le sous-développement et issus pour la plupart de la décolonisation, cherchant à s'affirmer sur la scène internationale."
+      "terme": "Conférence de Bandoeng",
+      "definition": "Sommet historique tenu du 18 au 24 avril 1955 en Indonésie réunissant 29 États d'Asie et d'Afrique pour condamner le colonialisme et affirmer leur solidarité."
     },
     {
-      "terme": "Non-alignement",
-      "definition": "Posture diplomatique consistant à refuser l'appartenance aux blocs militaires rivaux de la guerre froide (Est/Ouest)."
+      "terme": "Non-Alignement",
+      "definition": "Politique internationale fondée à Belgrade en 1961 consistant à refuser l'adhésion aux blocs militaires de la Guerre froide tout en défendant activement la paix et la décolonisation."
     },
     {
-      "terme": "Autodétermination",
-      "definition": "Droit inaliénable des peuples à choisir librement leur statut politique et à se gouverner eux-mêmes sans ingérence externe."
+      "terme": "Neutralisme positif",
+      "definition": "Attitude active des pays non-alignés qui refusent les alliances militaires des superpuissances mais prennent position sur les grands enjeux mondiaux."
     },
     {
-      "terme": "Coexistence pacifique",
-      "definition": "Concept diplomatique prônant la paix et la coopération entre États aux systèmes politiques et idéologiques différents."
+      "terme": "CNUCED",
+      "definition": "Conférence des Nations unies sur le commerce et le développement, créée en 1964 pour intégrer les pays en développement dans l'économie mondiale."
     },
     {
-      "terme": "Sous-développement",
-      "definition": "État structurel d'une économie caractérisé par la faiblesse des indicateurs de bien-être, la dépendance externe et la précarité des infrastructures."
+      "terme": "Groupe des 77 (G77)",
+      "definition": "Coalition de pays en développement formée en 1964 à l'ONU pour négocier collectivement des conditions économiques plus justes."
+    },
+    {
+      "terme": "Détérioration des termes de l'échange",
+      "definition": "Baisse relative du prix des matières premières exportées par les pays du Sud par rapport au prix des produits manufacturés importés du Nord."
+    },
+    {
+      "terme": "NOEI",
+      "definition": "Nouvel Ordre Économique International, projet revendiqué en 1973-1974 par le Tiers-Monde pour rééquilibrer les échanges Nord-Sud."
+    },
+    {
+      "terme": "PMA",
+      "definition": "Pays les moins avancés, catégorie définie par l'ONU pour désigner les pays présentant le niveau de développement socio-économique le plus faible."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Concept",
+      "front": "Qui a créé l'expression « Tiers-Monde » en 1952 et quelle est sa référence historique ?",
+      "back": "Alfred Sauvy, par référence au Tiers-État de la Révolution française de 1789 (« ignoré, exploité, méprisé »)."
+    },
+    {
+      "tag": "Bandoeng",
+      "front": "Quand, où et avec combien de pays se tient la conférence de Bandoeng ?",
+      "back": "Du 18 au 24 avril 1955 à Bandoeng (Indonésie), avec 29 pays indépendants (23 d'Asie et 6 d'Afrique)."
+    },
+    {
+      "tag": "Principes",
+      "front": "Citez quatre grands principes adoptés à Bandoeng.",
+      "back": "Condamnation du colonialisme, égalité des races et des nations, coexistence pacifique/non-ingérence, et coopération économique afro-asiatique."
+    },
+    {
+      "tag": "Belgrade",
+      "front": "Qui sont les 5 grands fondateurs du Mouvement des Non-Alignés à Belgrade en 1961 ?",
+      "back": "Tito (Yougoslavie), Nehru (Inde), Nasser (Égypte), Sukarno (Indonésie) et Kwame Nkrumah (Ghana)."
+    },
+    {
+      "tag": "Économie",
+      "front": "Que créent les pays du Tiers-Monde en 1964 et que réclament-ils en 1974 ?",
+      "back": "En 1964 : la CNUCED et le Groupe des 77 (G77). En 1974 : un Nouvel Ordre Économique International (NOEI) contre la détérioration des termes de l'échange."
+    },
+    {
+      "tag": "Évolution",
+      "front": "Qu'est-ce que l'éclatement du Tiers-Monde ?",
+      "back": "La divergence croissante depuis les années 1980 entre des pays émergents/NPI qui s'industrialisent (Corée du Sud, Chine, Inde) et les Pays les moins avancés (PMA)."
     }
   ],
   "metadata_future": {
     "wolof_pret": false
-  },
-  "partie": "Programme officiel",
-  "resume_court": "Étude approfondie de la conférence de Bandoeng (1955), de ses figures emblématiques, de ses principes fondateurs et de son prolongement dans le Mouvement des non-alignés, tout en analysant les défis économiques et politiques du Tiers-monde."
+  }
 }

@@ -1,196 +1,445 @@
 {
   "id": "3eme-hist-02-capitalisme-societe",
   "niveau": "3eme",
-  "serie": "Tronc Commun",
+  "serie": "Collège — BFEM",
   "matiere": "histoire",
   "numero_chapitre": 2,
   "titre_chapitre": "Le développement du capitalisme et les mutations sociales",
   "duree_heures": 4,
+  "partie": "Partie 1 : La révolution industrielle et ses conséquences",
+  "resume_court": "Dans la seconde moitié du XIXe siècle, la révolution industrielle transforme profondément l’économie et la société européennes. Le capitalisme devient financier et concentré autour des banques, des bourses et des grands trusts, tandis que la société se polarise entre une bourgeoisie dominante et un prolétariat ouvrier confronté à une misère qui fait naître la question sociale.",
   "objectifs_pedagogiques": [
-    "Definir les formes de concentration capitaliste",
-    "Expliquer le role des banques et des bourses",
-    "Decrire les transformations de la societe industrielle"
+    "Expliquer le passage du capitalisme industriel familial au capitalisme financier",
+    "Distinguer les formes de concentration capitaliste (horizontale, verticale, trust, cartel, holding)",
+    "Analyser le rôle des banques, des sociétés anonymes et des bourses dans l’économie du XIXe siècle",
+    "Décrire l’ascension et les modes de vie de la bourgeoisie",
+    "Caractériser les conditions de vie et de travail du prolétariat ainsi que la naissance de la question sociale"
   ],
   "prerequis": [
-    "La premiere revolution industrielle",
-    "L'apparition du machinisme"
+    "Les grandes innovations de la première et de la deuxième révolution industrielle",
+    "Le passage de l’atelier artisanal à l’usine mécanisée (machinisme)",
+    "L’essor des transports modernes (chemins de fer et bateaux à vapeur)"
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Quel système économique repose sur la propriété privée des moyens de production et la recherche du profit ?",
+      "options": [
+        "Le féodalisme",
+        "Le capitalisme",
+        "Le troc traditionnel",
+        "Le collectivisme"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le capitalisme est fondé sur la propriété privée des usines, des terres et des capitaux, avec pour moteur la recherche du profit dans un marché concurrentiel."
+    },
+    {
+      "question": "Comment appelle-t-on la classe sociale composée des ouvriers qui ne possèdent que leur force de travail ?",
+      "options": [
+        "La noblesse",
+        "Le clergé",
+        "Le prolétariat",
+        "La haute bourgeoisie"
+      ],
+      "correctIndex": 2,
+      "explanation": "Le prolétariat désigne l’ensemble des travailleurs salariés des usines et des mines qui vivent uniquement de la vente de leur force de travail."
+    },
+    {
+      "question": "Quelle institution permet aux entreprises de réunir de gros capitaux en vendant des actions au public ?",
+      "options": [
+        "La Bourse des valeurs",
+        "La mairie",
+        "La guilde médiévale",
+        "Le tribunal de commerce"
+      ],
+      "correctIndex": 0,
+      "explanation": "La Bourse des valeurs est le marché où s’échangent les actions et obligations émises par les sociétés anonymes pour financer leurs investissements."
+    }
   ],
   "sections": [
     {
-      "titre": "Du capitalisme industriel au capitalisme financier",
+      "titre": "1. L’essor du capitalisme financier : banques, bourses et sociétés anonymes",
       "explication_complete": [
-        "A partir de la seconde moitie du XIXe siecle, le capitalisme entre dans une phase nouvelle caracterisee par une concentration accrue des entreprises. Face a la concurrence et aux besoins massifs de capitaux pour financer les innovations technologiques, les petites entreprises familiales cedent la place a de gigantesques societes anonymes.",
-        "Cette evolution s'accompagne d'une interpénétration croissante entre le capital industriel et le capital bancaire. Les banques ne se contentent plus de stocker l'epargne mais investissent directement dans les entreprises et creent des conglomérats financiers puissants."
+        "Au début de la révolution industrielle, vers 1780-1840, la plupart des ateliers et des usines appartiennent à un seul entrepreneur ou à une famille : c’est le capitalisme familial et industriel. Mais à partir de 1850, la construction des réseaux ferroviaires, des aciéries géantes, des paquebots et des usines chimiques exige des sommes colossales qu’aucune fortune individuelle ne peut plus réunir seule. Le capitalisme entre alors dans une nouvelle phase : le capitalisme financier.",
+        "Pour rassembler ces capitaux, les entrepreneurs créent des Sociétés Anonymes (SA), dont le capital est divisé en milliers de parts appelées actions, vendues à des épargnants en échange d’une part des bénéfices (les dividendes). Ces titres s’achètent et se vendent dans les grandes Bourses de valeurs comme Londres (la City), Paris, Berlin ou New York (Wall Street). Parallèlement, les banques connaissent un essor spectaculaire : les banques de dépôt (comme le Crédit Lyonnais fondé en 1863 en France) collectent l’épargne populaire, tandis que les banques d’affaires (comme le Crédit Mobilier des frères Pereire en 1852 ou la Deutsche Bank en 1870) investissent directement dans l’industrie et les chemins de fer.",
+        "Ce système s’appuie sur le libéralisme économique, théorisé dès le XVIIIe siècle par l’Écossais Adam Smith : l’État ne doit pas intervenir dans l’économie (« laissez-faire, laissez-passer »), la libre concurrence et le libre-échange devant réguler naturellement le marché. Cependant, cette économie de marché reste fragile et connaît des crises cycliques de surproduction, lorsque les usines fabriquent plus de marchandises que la population ne peut en acheter. La plus grave au XIXe siècle est la Grande Dépression (1873-1896), qui provoque faillites, chute des prix et chômage massif, poussant de nombreux États à revenir au protectionnisme douanier."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "Les formes de concentration",
-          "contenu": "La concentration horizontale rassemble des entreprises de meme secteur pour eliminer la concurrence. La concentration verticale integre toutes les etapes de production d'un meme produit au sein d'une seule firme."
+          "titre": "Du capitalisme industriel au capitalisme financier",
+          "contenu": "Le capitalisme financier naît de l’alliance étroite entre le capital industriel (les usines) et le capital bancaire (les banques et la Bourse). Grâce aux sociétés anonymes, des milliers d’actionnaires financent de grands projets impossibles à réaliser par un seul patron."
         },
         {
-          "type": "EXEMPLE_RESOLU",
-          "titre": "Les structures monopolistiques",
-          "contenu": "Le trust regroupe des entreprises fusionnees sous une direction unique. Le cartel est une entente entre entreprises independantes pour fixer les prix et repartir les marches."
-        }
-      ],
-      "formules": [
-        "Capital financier = Capital industriel + Capital bancaire"
-      ]
-    },
-    {
-      "titre": "L’explosion urbaine et le recul rural",
-      "explication_complete": [
-        "L'industrialisation provoque un exode rural massif. Les paysans, pousses par la mecanisation agricole et la misere des campagnes, se dirigent vers les villes usines a la recherche d'un emploi salarie.",
-        "Cette arrivee massive d'une population laborieuse entraine une explosion urbaine sans precedent. Les villes se transformment rapidement : apparition des quartiers ouvriers insalubres et surpeuples, developpement des infrastructures de transport et structuration de l'espace urbain selon les classes sociales."
-      ],
-      "encadres": [
-        {
           "type": "ATTENTION",
-          "titre": "L'insalubrite urbaine",
-          "contenu": "La croissance demographique rapide des villes au XIXe siecle s'est faite sans planification sanitaire, entrainant des epidemies recurrentes de cholera et de typhus dans les faubourgs ouvriers."
+          "titre": "Ne pas confondre action et obligation",
+          "contenu": "Une action représente une part de propriété dans une entreprise et rapporte un dividende variable selon les bénéfices. Une obligation est un prêt fait à une entreprise ou à un État, qui rapporte un intérêt fixe."
         }
-      ]
+      ],
+      "formules": []
     },
     {
-      "titre": "Une société polarisée : bourgeoisie et classe ouvrière",
+      "titre": "2. La concentration des entreprises : trusts, cartels et holdings",
       "explication_complete": [
-        "La societe du XIXe siecle est dominee par la bourgeoisie, detentrice des moyens de production et du pouvoir politique. Elle se divise en haute bourgeoisie (banquiers, grands industriels) et en moyenne bourgeoisie (professions liberales, cadres).",
-        "A l'oppose, le proletariat regroupe les ouvriers d'usine soumis a des conditions de travail tres dures, a des salaires de misere et a des horaires prolongees. Cette situation favorise la prise de conscience de classe et l'emergence des luttes syndicales et politiques pour ameliorer leur condition."
+        "Pour survivre à la concurrence féroce et surmonter les crises économiques comme celle de 1873, les grandes entreprises choisissent de s’unir ou d’absorber leurs rivales plus faibles : c’est le phénomène de concentration capitaliste. Cette concentration permet de réduire les coûts de production grâce aux économies d’échelle, de moderniser les machines et de contrôler les prix sur le marché en formant parfois un monopole.",
+        "Les historiens et les économistes distinguent deux grandes stratégies de concentration. La concentration horizontale consiste à regrouper des entreprises exerçant la même activité afin d’éliminer la concurrence et de dominer un secteur précis (par exemple, plusieurs raffineries de pétrole ou plusieurs compagnies ferroviaires). La concentration verticale consiste à réunir sous une même direction toutes les étapes de fabrication et de distribution d’un produit, de l’extraction des matières premières jusqu’à la vente finale (par exemple, une aciérie qui possède ses propres mines de charbon, ses mines de fer, ses chemins de fer et ses chantiers navals).",
+        "Cette concentration prend différentes formes juridiques selon les pays. Aux États-Unis se développent les trusts, fusions totales d’entreprises sous une direction unique, comme la Standard Oil de John D. Rockefeller (qui contrôle près de 90 % du raffinage pétrolier américain en 1882) ou Carnegie Steel dans la sidérurgie. En Allemagne dominent les cartels (ententes entre entreprises juridiquement indépendantes qui se partagent les marchés et fixent les prix) et les Konzerns (comme Krupp dans la métallurgie et l’armement). Enfin, la holding est une société financière qui ne produit rien directement mais contrôle plusieurs entreprises en détenant la majorité de leurs actions."
       ],
       "encadres": [
         {
           "type": "METHODE",
-          "titre": "Analyser une structure sociale",
-          "contenu": "Pour etudier les mutations sociales, il faut identifier les acteurs economiques majeurs, analyser la repartition des richesses et observer l'emergence des revendications collectives."
+          "titre": "Distinguer rapidement trust, cartel et holding au BFEM",
+          "contenu": "Trust = fusion d’entreprises qui perdent leur indépendance (modèle américain, ex. Standard Oil). Cartel = accord entre entreprises qui restent indépendantes pour fixer prix et quotas (modèle allemand). Holding = société financière qui contrôle d’autres sociétés par leurs actions."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Identifier le type de concentration",
+          "contenu": "Si une grande firme sidérurgique comme Krupp achète des mines de charbon, des hauts-fourneaux, des usines de canons et une flotte marchande, il s’agit d’une concentration verticale, car elle maîtrise toute la filière de l’amont à l’aval."
         }
-      ]
+      ],
+      "formules": []
+    },
+    {
+      "titre": "3. La bourgeoisie, classe dominante du XIXe siècle",
+      "explication_complete": [
+        "La révolution industrielle bouleverse la hiérarchie sociale héritée de l’Ancien Régime. L’aristocratie foncière, dont la richesse reposait sur la terre et les titres de noblesse, recule progressivement au profit d’une nouvelle classe dirigeante : la bourgeoisie. Celle-ci tire sa puissance de l’argent, de la propriété des moyens de production, du savoir et de la réussite individuelle.",
+        "La bourgeoisie n’est toutefois pas un bloc uniforme ; elle se divise en trois strates bien distinctes. Au sommet, la haute bourgeoisie rassemble les grands banquiers (comme les Rothschild), les puissants industriels (Schneider au Creusot, Krupp en Allemagne) et les grands armateurs. En dessous, la bourgeoisie moyenne regroupe les professions libérales (médecins, avocats, notaires), les ingénieurs, les professeurs et les hauts fonctionnaires. À la base, la petite bourgeoisie comprend les commerçants, les artisans aisés et les employés de bureau ou de banque.",
+        "Malgré ces différences de fortune, les bourgeois partagent des valeurs communes : le culte du travail, de l’épargne, du mérite, de la famille et du respect de la propriété privée. Leur mode de vie affiche leur réussite : ils résident dans les beaux quartiers rénovés des villes (comme les grands boulevards créés par le baron Haussmann à Paris sous Napoléon III), emploient des domestiques, envoient leurs fils au lycée et à l’université, fréquentent l’opéra et prennent des vacances dans les stations balnéaires. Sur le plan politique, ils contrôlent l’État, d’abord par le suffrage censitaire puis par leur influence dans les parlements, la presse et l’administration."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Les trois composantes de la bourgeoisie",
+          "contenu": "La bourgeoisie du XIXe siècle comprend la haute bourgeoisie (capitaines d’industrie et banquiers), la bourgeoisie moyenne (cadres et professions libérales) et la petite bourgeoisie (commerçants et employés), unies par l’attachement à la propriété privée et à l’instruction."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Bourgeoisie et noblesse",
+          "contenu": "Au XIXe siècle, la bourgeoisie ne détruit pas totalement la noblesse : la haute bourgeoisie adopte souvent des codes aristocratiques (châteaux, mariages d’alliance) tout en imposant ses valeurs économiques capitalistes."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "4. Le prolétariat, l’urbanisation et la question sociale",
+      "explication_complete": [
+        "L’industrialisation s’accompagne d’une croissance démographique sans précédent en Europe : la population passe d’environ 187 millions d’habitants en 1800 à plus de 400 millions en 1900. Cette révolution démographique s’explique par le recul des famines grâce aux progrès agricoles et aux transports, et par la baisse de la mortalité due aux progrès de l’hygiène et de la médecine (découverte des microbes et des vaccins par Louis Pasteur dans la seconde moitié du XIXe siècle). En parallèle, la mécanisation des campagnes provoque un massif exode rural : des millions de paysans quittent leurs villages pour travailler dans les villes industrielles comme Manchester, Liverpool, Londres, Lille, Paris ou les cités de la Ruhr.",
+        "Ces nouveaux citadins forment le prolétariat, une classe ouvrière nombreuse qui ne possède que sa force de travail. Dans les usines et les mines de la première moitié du XIXe siècle, les conditions de travail sont inhumaines : la journée dure de 12 à 16 heures, six jours sur sept, sans congés payés ni retraite. Les salaires sont si faibles que les femmes et les enfants, parfois dès l’âge de 6 ou 8 ans, doivent travailler dans les filatures de coton ou pousser des wagonnets au fond des mines de charbon pour un salaire encore plus réduit. Les accidents du travail, les maladies professionnelles et les licenciements sans indemnité plongent les familles dans la détresse.",
+        "Les conditions de vie hors de l’usine sont tout aussi précaires. Les ouvriers s’entassent dans des quartiers insalubres, des caves humides ou des cités ouvrières (corons) privées d’eau courante et d’égouts, où sévissent la tuberculose, le choléra, l’alcoolisme et une forte mortalité infantile. Ce contraste brutal entre l’enrichissement spectaculaire de la bourgeoisie et la misère ouvrière fait naître ce que l’on appelle au XIXe siècle la « question sociale ». Des enquêtes médicales et parlementaires (comme le rapport du docteur Villermé en France en 1840) révèlent ce scandale, tandis que les premières révoltes ouvrières éclatent, telles que le luddisme en Angleterre (briseurs de machines vers 1811-1812) et les révoltes des Canuts (ouvriers de la soie) à Lyon en 1831 et 1834."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Qu’est-ce que la question sociale ?",
+          "contenu": "La « question sociale » désigne l’ensemble des problèmes posés par la misère du prolétariat industriel au XIXe siècle (bas salaires, travail des enfants, insalubrité, insécurité) et les débats sur les solutions à y apporter."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Relier exode rural et croissance du prolétariat",
+          "contenu": "Dans un devoir, il faut montrer l’enchaînement logique : progrès agricoles + croissance démographique -> surplus de main-d’œuvre dans les campagnes -> exode rural vers les bassins miniers et industriels -> urbanisation rapide et formation du prolétariat."
+        }
+      ],
+      "formules": []
     }
   ],
   "exercices": [
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Definition des formes de concentration",
-      "enonce": "Definissez clairement les notions de cartel et de trust en montrant leur difference fondamentale.",
+      "titre": "Définir les mécanismes du capitalisme financier",
+      "enonce": "Définis avec précision chacun des quatre termes suivants : a) Société anonyme ; b) Action ; c) Concentration horizontale ; d) Concentration verticale.",
       "corrige_etapes": [
-        "Donner la definition du cartel comme une entente commerciale temporaire.",
-        "Donner la definition du trust comme une fusion juridique et financiere.",
-        "Conclure sur le degre d'integration et d'independance des entreprises."
+        "a) Société anonyme (SA) : grande entreprise dont le capital est divisé en parts appelées actions, détenues par de nombreux investisseurs dont la responsabilité est limitée au montant de leur apport.",
+        "b) Action : titre de propriété représentant une fraction du capital d’une société anonyme et donnant droit à une part des bénéfices appelée dividende.",
+        "c) Concentration horizontale : regroupement d’entreprises appartenant au même secteur d’activité afin de réduire la concurrence et de contrôler le marché.",
+        "d) Concentration verticale : regroupement sous une même direction d’entreprises complémentaires couvrant toutes les étapes de la production, de l’extraction de la matière première jusqu’à la vente du produit fini."
       ],
       "necessite_schema": false
     },
     {
       "numero": 2,
-      "type": "Approfondissement",
-      "titre": "Le role des banques dans le capitalisme moderne",
-      "enonce": "Expliquez comment le capital bancaire est devenu le moteur du developpement industriel enonce au XIXe siecle.",
+      "type": "Application",
+      "titre": "Identifier les acteurs sociaux du XIXe siècle",
+      "enonce": "Classe les personnages suivants dans la classe sociale qui leur correspond (haute bourgeoisie, bourgeoisie moyenne, petite bourgeoisie ou prolétariat) et justifie en une phrase : 1) Un banquier parisien ; 2) Un ouvrier travaillant 14 heures par jour dans une filature à Manchester ; 3) Un médecin de ville ; 4) Un petit commerçant tenant une épicerie de quartier.",
       "corrige_etapes": [
-        "Montrer le passage d'une epargne passive a un investissement actif.",
-        "Expliquer la creation des banques d'affaires.",
-        "Montrer l'impact sur le financement des grands chantiers et des industries lourdes."
+        "1) Banquier parisien : haute bourgeoisie, car il détient d’importants capitaux financiers et dirige des investissements industriels.",
+        "2) Ouvrier d’une filature à Manchester : prolétariat, car il ne possède pas de moyens de production et vend sa force de travail pour un faible salaire.",
+        "3) Médecin de ville : bourgeoisie moyenne, car il exerce une profession libérale nécessitant des études supérieures et offrant une aisance matérielle.",
+        "4) Petit commerçant : petite bourgeoisie, car il possède son petit fonds de commerce mais dispose de revenus modestes et travaille lui-même au quotidien."
       ],
       "necessite_schema": false
     },
     {
       "numero": 3,
-      "type": "Sujet_Examen",
-      "titre": "Dissertation historique : Les mutations de la societe industrielle",
-      "enonce": "Dans un texte argumente, analysez les consequences de l'industrialisation sur la structure de la societe europeenne au XIXe siecle en insistant sur la dualite bourgeoisie et proletariat.",
+      "type": "Approfondissement",
+      "titre": "Expliquer une crise capitaliste de surproduction",
+      "enonce": "Explique en un paragraphe structuré (8 à 10 lignes) comment fonctionne une crise de surproduction dans le système capitaliste du XIXe siècle, puis cite l’exemple de la Grande Dépression de 1873-1896 et deux de ses conséquences.",
       "corrige_etapes": [
-        "Introduction : poser le contexte de la revolution industrielle et formuler la problematique autour de la polarisation sociale.",
-        "Developpement partie 1 : l'ascension de la bourgeoisie triomphante et son controle economique.",
-        "Developpement partie 2 : la creation du proletariat, les conditions de vie et de travail difficiles.",
-        "Developpement partie 3 : les premieres formes de reaction ouvriere (syndicalisme).",
-        "Conclusion : bilan de cette dualite et ouverture sur le XXe siecle."
+        "Mécanisme : attirées par le profit en période de croissance, les entreprises investissent et produisent de plus en plus de marchandises. Or, les salaires ouvriers restent faibles, ce qui limite la consommation.",
+        "Déclenchement : la production dépasse la demande (surproduction). Les marchandises invendues s’accumulent, les prix chutent, les entreprises perdent de l’argent et certaines font faillite.",
+        "Conséquences en chaîne : les patrons licencient, le chômage augmente, ce qui réduit encore la consommation et aggrave la crise.",
+        "Exemple historique : la Grande Dépression (1873-1896) entraîne de nombreuses faillites bancaires et industrielles, accélère la concentration des entreprises (trusts et cartels) et pousse plusieurs pays européens à rétablir des tarifs douaniers protectionnistes."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Comparer la bourgeoisie et le prolétariat",
+      "enonce": "Construis une comparaison organisée en trois critères (source de revenus, conditions de logement, accès à l’instruction et au pouvoir) entre la bourgeoisie et le prolétariat dans l’Europe industrielle du XIXe siècle.",
+      "corrige_etapes": [
+        "1. Source de revenus : la bourgeoisie tire ses revenus du capital (profits industriels, dividendes, loyers) ou de professions qualifiées ; le prolétariat vit uniquement d’un salaire quotidien ou hebdomadaire faible et précaire.",
+        "2. Conditions de logement : la bourgeoisie habite des hôtels particuliers ou des appartements spacieux dans les quartiers rénovés (ex. boulevards haussmanniens) ; le prolétariat vit dans des taudis, des caves ou des corons surpeuplés et insalubres.",
+        "3. Accès à l’instruction et au pouvoir : les enfants bourgeois fréquentent le lycée et l’université, et la bourgeoisie domine la vie politique ; les enfants ouvriers travaillent très jeunes, restent souvent illettrés avant les lois sur l’école obligatoire et sont longtemps exclus du pouvoir politique."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "Dissertation historique (type BFEM Sénégal)",
+      "enonce": "Sujet : « La révolution industrielle a profondément transformé l’économie et la société européennes au XIXe siècle. » Après avoir montré comment le capitalisme s’est développé et concentré, analyse les bouleversements sociaux qu’il a engendrés.",
+      "corrige_etapes": [
+        "Introduction : accroche sur la révolution industrielle du XIXe siècle en Europe ; définition du capitalisme et des mutations sociales ; problématique : comment le développement du capitalisme a-t-il transformé les structures économiques tout en divisant la société en deux classes antagonistes ? Annonce du plan en deux parties.",
+        "Partie I — L’essor et la concentration du capitalisme : 1) Du capitalisme familial au capitalisme financier (sociétés anonymes, Bourses de Londres et Paris, banques de dépôt comme le Crédit Lyonnais et banques d’affaires comme la Deutsche Bank) ; 2) La concentration des entreprises face à la concurrence et aux crises (concentration horizontale et verticale ; trusts américains comme la Standard Oil de Rockefeller, cartels allemands, holdings).",
+        "Transition : cette transformation économique spectaculaire redessine en profondeur la société européenne.",
+        "Partie II — Les bouleversements sociaux : 1) Croissance démographique (progrès agricoles et médicaux, Pasteur), exode rural et urbanisation rapide ; 2) Triomphe de la bourgeoisie (haute, moyenne et petite bourgeoisie, valeurs de propriété et domination politique) ; 3) Naissance du prolétariat et de la question sociale (journées de 12 à 16 h, travail des femmes et des enfants, taudis, rapport Villermé de 1840, premières révoltes comme les Canuts de Lyon).",
+        "Conclusion : bilan montrant le contraste entre prospérité capitaliste et misère ouvrière ; ouverture vers la naissance du syndicalisme et des doctrines socialistes pour défendre les travailleurs."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Commentaire de texte historique (type BFEM Sénégal)",
+      "enonce": "Texte : « Il faut voir cette multitude d’enfants maigres, pâles, couverts de haillons, qui s’y rendent pieds nus par la pluie et la boue, portant à la main le morceau de pain qui doit les nourrir jusqu’à leur retour. Ils restent seize à dix-sept heures debout chaque jour, dont treize au moins dans une pièce fermée, sans presque changer de place ni d’attitude. Ce n’est plus là un travail, une tâche, c’est une torture ; et on l’inflige à des enfants de six à huit ans, mal nourris, mal vêtus. » — D’après le docteur Louis René Villermé, Tableau de l’état physique et moral des ouvriers employés dans les manufactures de coton, de laine et de soie, 1840.\n\nQuestions :\n1) Présente le document (nature, auteur, date, contexte historique).\n2) Relève dans le texte trois éléments qui montrent la dureté des conditions de travail et de vie des enfants ouvriers.\n3) Explique pourquoi les patrons employaient massivement des femmes et des enfants dans les usines du XIXe siècle.\n4) Quelle est la portée historique de ce type d’enquête sur la société européenne du XIXe siècle ?",
+      "corrige_etapes": [
+        "1) Présentation : extrait d’un rapport d’enquête sociale et médicale rédigé par le docteur français Louis René Villermé en 1840, en pleine première révolution industrielle, alors que l’industrie textile se développe rapidement sans législation protectrice.",
+        "2) Trois éléments du texte : la pauvreté extrême (« couverts de haillons », « pieds nus », « morceau de pain »), la durée écrasante du travail (« seize à dix-sept heures debout chaque jour ») et le très jeune âge des travailleurs (« des enfants de six à huit ans »).",
+        "3) Intérêt pour les patrons : les femmes et les enfants recevaient des salaires nettement inférieurs à ceux des hommes adultes, étaient considérés comme plus dociles, et la petite taille des enfants permettait de se faufiler sous les métiers à tisser ou dans les galeries étroites des mines.",
+        "4) Portée historique : le rapport Villermé sensibilise l’opinion publique et les gouvernements à la « question sociale » et aboutit directement, en France, à la première grande loi sociale du 22 mars 1841 interdisant le travail des enfants de moins de 8 ans dans les manufactures de plus de 20 ouvriers."
       ],
       "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "Qu'est-ce qu'une concentration horizontale ?",
+      "question": "À partir de quelle période le capitalisme devient-il principalement un capitalisme financier en Europe ?",
       "options": [
-        "Le regroupement d'entreprises du meme secteur",
-        "L'integration de toutes les etapes de production",
-        "Une entente secrete entre banques",
-        "La creation d'une societe anonyme"
+        "Au XVIe siècle",
+        "Dans la seconde moitié du XIXe siècle (après 1850)",
+        "Après 1945 uniquement",
+        "Au Moyen Âge"
+      ],
+      "correctIndex": 1,
+      "explanation": "À partir de 1850, les investissements colossaux des chemins de fer et de l’industrie lourde imposent le recours aux banques et aux sociétés anonymes."
+    },
+    {
+      "question": "Comment appelle-t-on la part de bénéfices versée chaque année aux propriétaires d’actions ?",
+      "options": [
+        "Le salaire",
+        "Le dividende",
+        "L’impôt de capitation",
+        "La dîme"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les actionnaires reçoivent une fraction des bénéfices de l’entreprise appelée dividende."
+    },
+    {
+      "question": "Quelle célèbre entreprise américaine fondée par John D. Rockefeller illustre le modèle du trust ?",
+      "options": [
+        "La Standard Oil",
+        "La Compagnie des Indes",
+        "Renault",
+        "La Banque de France"
       ],
       "correctIndex": 0,
-      "explanation": "La concentration horizontale consiste a regrouper des entreprises concurrentes exercant la meme activite."
+      "explanation": "La Standard Oil, créée par John D. Rockefeller, a fusionné de nombreuses raffineries pour contrôler près de 90 % du pétrole américain en 1882."
     },
     {
-      "question": "Quel est le role principal d'un trust ?",
+      "question": "Qu’est-ce qui caractérise un cartel ?",
       "options": [
-        "Gerer les impots de l'Etat",
-        "Regrouper des entreprises sous une direction unique",
-        "Preter uniquement aux agriculteurs",
-        "Reduire le temps de travail"
+        "Une fusion totale sous une seule direction",
+        "Une entente entre entreprises indépendantes pour fixer les prix et se partager les marchés",
+        "Une banque appartenant uniquement à l’État",
+        "Un syndicat d’ouvriers métallurgistes"
       ],
       "correctIndex": 1,
-      "explanation": "Un trust est un regroupement d'entreprises fusionnees qui perdent leur independance sous une direction centrale."
+      "explanation": "Dans un cartel (très répandu en Allemagne), les entreprises conservent leur autonomie juridique mais s’entendent pour limiter la concurrence."
     },
     {
-      "question": "Comment appelle-t-on la classe sociale formee par les ouvriers d'usine ?",
+      "question": "Une aciérie qui achète des mines de fer, des mines de charbon et une compagnie de transport réalise une :",
       "options": [
-        "La bourgeoisie",
-        "L'aristocratie",
-        "Le proletariat",
-        "Le clerge"
-      ],
-      "correctIndex": 2,
-      "explanation": "Le proletariat designe l'ensemble des ouvriers salaries qui ne possedent pas les moyens de production."
-    },
-    {
-      "question": "Quel phenomene demographique accompagne l'industrialisation au XIXe siecle ?",
-      "options": [
-        "Le retour massif a la terre",
-        "L'exode rural et l'urbanisation",
-        "La baisse generale de la population",
-        "La disparition des villes"
+        "Concentration horizontale",
+        "Concentration verticale",
+        "Nationalisation",
+        "Coopérative agricole"
       ],
       "correctIndex": 1,
-      "explanation": "L'industrialisation provoque l'exode rural et une forte croissance des villes (urbanisation)."
+      "explanation": "La concentration verticale consiste à maîtriser toutes les étapes successives de la production d’un même bien."
+    },
+    {
+      "question": "Quelle grande crise économique frappe le monde capitaliste entre 1873 et 1896 ?",
+      "options": [
+        "La Grande Dépression du XIXe siècle",
+        "Le choc pétrolier",
+        "La crise des tulipes",
+        "La guerre de Cent Ans"
+      ],
+      "correctIndex": 0,
+      "explanation": "La Grande Dépression de 1873-1896 est une crise de surproduction qui entraîne chute des prix, faillites et retour au protectionnisme."
+    },
+    {
+      "question": "Quel principe résume la doctrine du libéralisme économique défendue par Adam Smith ?",
+      "options": [
+        "« Tout par l’État »",
+        "« Laissez-faire, laissez-passer »",
+        "« La propriété, c’est le vol »",
+        "« Prolétaires de tous les pays, unissez-vous »"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le libéralisme économique refuse l’intervention de l’État dans l’économie et défend la liberté d’entreprendre et de commercer."
+    },
+    {
+      "question": "À quelle catégorie sociale appartiennent les médecins, avocats et ingénieurs au XIXe siècle ?",
+      "options": [
+        "Le prolétariat",
+        "La bourgeoisie moyenne",
+        "La noblesse d’épée",
+        "La paysannerie pauvre"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les professions libérales et les cadres forment la bourgeoisie moyenne, située entre la haute bourgeoisie d’affaires et la petite bourgeoisie."
+    },
+    {
+      "question": "Quel facteur explique principalement la baisse de la mortalité en Europe dans la seconde moitié du XIXe siècle ?",
+      "options": [
+        "La fermeture des usines",
+        "Les progrès de l’alimentation, de l’hygiène et de la médecine (ex. Pasteur)",
+        "La fin de l’urbanisation",
+        "L’interdiction des voyages en train"
+      ],
+      "correctIndex": 1,
+      "explanation": "L’amélioration des récoltes, l’assainissement des villes et les découvertes médicales comme les vaccins de Pasteur font reculer la mortalité."
+    },
+    {
+      "question": "Comment nomme-t-on le départ massif des populations rurales vers les villes industrielles ?",
+      "options": [
+        "L’exode rural",
+        "La colonisation",
+        "Le nomadisme",
+        "La délocalisation"
+      ],
+      "correctIndex": 0,
+      "explanation": "L’exode rural alimente la croissance rapide des villes industrielles et fournit la main-d’œuvre du prolétariat."
+    },
+    {
+      "question": "Qui a rédigé en 1840 le célèbre rapport dénonçant la misère et le travail des enfants dans les manufactures textiles en France ?",
+      "options": [
+        "Le docteur Louis René Villermé",
+        "Otto von Bismarck",
+        "Adam Smith",
+        "Henry Morton Stanley"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le rapport du docteur Villermé (1840) révèle l’ampleur de la misère ouvrière et prépare la loi française de 1841 sur le travail des enfants."
+    },
+    {
+      "question": "Qu’étaient les « Canuts » qui se sont révoltés à Lyon en 1831 et 1834 ?",
+      "options": [
+        "Des banquiers parisiens",
+        "Des ouvriers tisserands de la soie",
+        "Des propriétaires terriens anglais",
+        "Des marins de la mer du Nord"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les Canuts étaient les ouvriers de la soie de Lyon ; leurs révoltes en 1831 et 1834 comptent parmi les premiers grands soulèvements ouvriers."
     }
   ],
   "fiche_memo": [
-    "Le capitalisme financier associe banques et industries.",
-    "Concentration horizontale : meme secteur d'activite.",
-    "Concentration verticale : toutes les etapes de fabrication.",
-    "Trust : fusion d'entreprises sous une direction unique.",
-    "Cartel : entente commerciale entre entreprises independantes.",
-    "Bourgeoisie : detentrice des capitaux et du pouvoir.",
-    "Proletariat : classe ouvriere salariee et exploitee."
+    "Seconde moitié du XIXe siècle : passage du capitalisme industriel familial au capitalisme financier (banques, Bourses, sociétés anonymes).",
+    "Concentration horizontale = entreprises du même secteur ; concentration verticale = contrôle de toute la filière de production.",
+    "Trust (fusion, ex. Standard Oil de Rockefeller), Cartel (entente sur prix/quotas en Allemagne), Holding (société financière contrôlant des actions).",
+    "Crises cycliques de surproduction : Grande Dépression (1873-1896) entraînant faillites, chômage et retour au protectionnisme.",
+    "Révolution démographique : la population européenne double au XIXe siècle (de 187 à 400 millions) et l’exode rural gonfle les villes industrielles.",
+    "Bourgeoisie dominante : haute (banquiers, industriels), moyenne (médecins, avocats, ingénieurs) et petite (commerçants, employés).",
+    "Prolétariat : ouvriers salariés soumis à 12-16 h de travail, bas salaires, travail des femmes et des enfants, logements insalubres (taudis, corons).",
+    "Question sociale : rapport Villermé (1840), loi de 1841 en France sur le travail des enfants, révoltes des Canuts à Lyon (1831, 1834)."
   ],
   "lexique": [
     {
       "terme": "Capitalisme",
-      "definition": "Systeme economique fonde sur la propriete privee des moyens de production et la recherche du profit."
+      "definition": "Système économique fondé sur la propriété privée des moyens de production, la libre entreprise et la recherche du profit."
     },
     {
-      "terme": "Concentration",
-      "definition": "Processus de regroupement des entreprises pour accroitre la taille et reduire la concurrence."
+      "terme": "Société anonyme (SA)",
+      "definition": "Entreprise dont le capital est réparti en actions vendues au public et dont les propriétaires ne sont responsables qu’à hauteur de leur mise."
+    },
+    {
+      "terme": "Bourse des valeurs",
+      "definition": "Marché financier où s’achètent et se vendent les actions des entreprises et les obligations."
+    },
+    {
+      "terme": "Trust",
+      "definition": "Regroupement d’entreprises qui fusionnent sous une direction unique pour dominer un marché (modèle américain)."
+    },
+    {
+      "terme": "Cartel",
+      "definition": "Entente entre plusieurs entreprises juridiquement indépendantes pour fixer les prix et répartir les marchés (modèle allemand)."
+    },
+    {
+      "terme": "Holding",
+      "definition": "Société financière qui ne produit pas directement mais contrôle plusieurs entreprises en détenant leurs actions."
+    },
+    {
+      "terme": "Libéralisme économique",
+      "definition": "Doctrine prônant la liberté d’entreprendre, la libre concurrence et la non-intervention de l’État dans l’économie."
     },
     {
       "terme": "Bourgeoisie",
-      "definition": "Classe sociale dominante possedant le capital et les moyens de production."
+      "definition": "Classe sociale dominante du XIXe siècle, propriétaire des capitaux, des usines et des commerces."
     },
     {
-      "terme": "Proletariat",
-      "definition": "Classe ouvriere ne vivant que du produit de son travail salarie."
+      "terme": "Prolétariat",
+      "definition": "Classe ouvrière ne possédant pas de moyens de production et vivant de la vente de sa force de travail."
     },
     {
       "terme": "Exode rural",
-      "definition": "Migration massive des populations des campagnes vers les villes."
+      "definition": "Départ massif et durable des habitants des campagnes vers les villes industrielles à la recherche d’un emploi."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Économie",
+      "front": "Quelle est la différence entre capitalisme industriel et capitalisme financier ?",
+      "back": "Le capitalisme industriel (début XIXe) repose sur des entreprises familiales ; le capitalisme financier (après 1850) repose sur les banques, les Bourses et les sociétés anonymes pour réunir d’immenses capitaux."
     },
     {
-      "terme": "Monopole",
-      "definition": "Situation ou une seule entreprise controle l'ensemble du marche d'un produit."
+      "tag": "Concentration",
+      "front": "Distingue trust, cartel et holding.",
+      "back": "Trust : fusion totale d’entreprises (ex. Standard Oil). Cartel : entente sur les prix entre entreprises indépendantes. Holding : société financière contrôlant d’autres entreprises par leurs actions."
+    },
+    {
+      "tag": "Concentration",
+      "front": "Concentration horizontale vs concentration verticale ?",
+      "back": "Horizontale : regroupe des entreprises du même secteur pour éliminer la concurrence. Verticale : regroupe toutes les étapes de fabrication d’un produit, de la matière première à la vente."
+    },
+    {
+      "tag": "Société",
+      "front": "Quelles sont les trois strates de la bourgeoisie au XIXe siècle ?",
+      "back": "Haute bourgeoisie (banquiers, grands industriels), bourgeoisie moyenne (professions libérales, cadres, ingénieurs) et petite bourgeoisie (commerçants, artisans, employés)."
+    },
+    {
+      "tag": "Société",
+      "front": "Quelles étaient les conditions de travail du prolétariat au début du XIXe siècle ?",
+      "back": "Journées de 12 à 16 h, salaires de misère, travail des femmes et des enfants dès 6-8 ans, aucune protection sociale et logements insalubres (taudis, corons)."
+    },
+    {
+      "tag": "Repère",
+      "front": "Que dénonce le rapport Villermé en 1840 ?",
+      "back": "Les conditions de travail et de vie inhumaines des ouvriers et des enfants dans les manufactures textiles françaises, ce qui conduit à la loi sociale de 1841."
     }
   ],
   "metadata_future": {
     "wolof_pret": false
-  },
-  "partie": "Programme officiel",
-  "resume_court": "Etude du passage du capitalisme industriel au capitalisme financier, de l'explosion urbaine et des mutations de la societe divisee entre bourgeoisie et proletariat."
+  }
 }

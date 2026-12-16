@@ -1,83 +1,141 @@
 {
   "id": "3eme-hist-04-dissertation-historique",
   "niveau": "3eme",
-  "serie": "Tronc Commun",
+  "serie": "Collège — BFEM",
   "matiere": "histoire",
   "numero_chapitre": 4,
   "titre_chapitre": "Exercices de dissertation historique (activité de consolidation)",
   "duree_heures": 4,
+  "partie": "Partie 1 : La révolution industrielle et ses conséquences",
+  "resume_court": "Ce chapitre de consolidation entraîne l’élève de 3ème à maîtriser l’épreuve de dissertation historique au BFEM au Sénégal. Il détaille toutes les étapes clés : analyse du sujet, formulation de la problématique, construction d’un plan équilibré, rédaction de l’introduction, du développement argumenté et de la conclusion, en s’appuyant sur les acquis de la Partie 1.",
   "objectifs_pedagogiques": [
-    "Analyser un libellé de sujet en identifiant les mots-clés, les bornes chronologiques et spatiales",
-    "Formuler une problématique historique pertinente",
-    "Construire un plan structuré en parties équilibrées et cohérentes avec des transitions",
-    "Rédiger une introduction complète comprenant l'accroche, la définition des termes, la problématique et l'annonce du plan",
-    "Rédiger une conclusion comportant un bilan synthétique et une ouverture historique"
+    "Analyser méthodiquement un sujet de dissertation historique au BFEM (mots-clés, bornes chronologiques et spatiales)",
+    "Formuler une problématique historique claire et pertinente",
+    "Construire un plan détaillé et équilibré en deux ou trois parties",
+    "Rédiger une introduction complète en quatre étapes et une conclusion en deux étapes",
+    "Argumenter un développement historique avec des dates, des faits précis et des transitions fluides"
   ],
   "prerequis": [
-    "Maîtrise des repères chronologiques fondamentaux de l'histoire contemporaine",
-    "Capacité à rédiger un texte argumenté en français",
-    "Connaissance des faits historiques du programme de troisième"
+    "Les connaissances de la Partie 1 : révolution industrielle, capitalisme, mutations sociales, syndicalisme et socialisme",
+    "La maîtrise des principaux repères chronologiques du XIXe siècle",
+    "La capacité à rédiger des phrases correctes et des paragraphes cohérents en français"
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Quelle est la toute première étape à réaliser au brouillon devant un sujet de dissertation historique au BFEM ?",
+      "options": [
+        "Commencer immédiatement à recopier le cours au propre",
+        "Lire attentivement le sujet pour repérer les mots-clés, les bornes chronologiques et spatiales",
+        "Rédiger la conclusion avant de comprendre le sujet",
+        "Écrire toutes les dates du programme dans le désordre"
+      ],
+      "correctIndex": 1,
+      "explanation": "L’analyse précise du sujet au brouillon (mots-clés, dates, espace) est indispensable pour éviter le hors-sujet."
+    },
+    {
+      "question": "Combien d’étapes essentielles comporte une introduction réussie en dissertation historique ?",
+      "options": [
+        "Une seule étape",
+        "Deux étapes",
+        "Quatre étapes",
+        "Sept étapes"
+      ],
+      "correctIndex": 2,
+      "explanation": "Une introduction complète comporte 4 étapes : accroche/contexte, définition et délimitation, problématique, annonce du plan."
+    },
+    {
+      "question": "Que doit contenir la conclusion d’une dissertation historique ?",
+      "options": [
+        "De nouveaux exemples oubliés dans le développement",
+        "Un bilan répondant à la problématique suivi d’une ouverture historique",
+        "Uniquement la recopie du sujet",
+        "La liste des définitions du lexique"
+      ],
+      "correctIndex": 1,
+      "explanation": "La conclusion synthétise la réponse à la problématique (bilan) puis élargit la réflexion vers une période ou une thématique liée (ouverture)."
+    }
   ],
   "sections": [
     {
-      "titre": "1. Analyser le sujet et formuler la problématique",
+      "titre": "1. Comprendre l’épreuve au BFEM et analyser le sujet au brouillon",
       "explication_complete": [
-        "L'exercice de la dissertation historique au BFEM exige avant tout une rigueur méthodologique absolue dans l'analyse du libellé. Tout candidat doit comprendre que rédiger une dissertation ne consiste pas à réciter le cours de manière passive, mais à répondre à un problème historique précis posé par le sujet.",
-        "La première étape de cette analyse consiste à décortiquer le libellé pour en extraire trois éléments fondamentaux : les mots-clés qui dictent le champ lexical et conceptuel, les bornes spatiales qui définissent le cadre géographique de l'étude, et les bornes chronologiques qui délimitent la période temporelle concernée.",
-        "Une fois ces éléments isolés, le travail intellectuel se poursuit par la formulation de la problématique. La problématique est le fil conducteur de tout le devoir. Elle prend généralement la forme d'une question centrale qui met en lumière les tensions, les paradoxes ou les enjeux majeurs soulevés par le sujet proposé."
+        "À l’examen du BFEM au Sénégal, l’épreuve d’Histoire-Géographie laisse généralement au candidat le choix entre deux exercices en Histoire : la dissertation historique et le commentaire de document (texte, carte ou tableau statistique). La dissertation consiste à répondre de façon organisée, argumentée et personnelle à une question historique précise. Elle ne consiste jamais à réciter mécaniquement tout un chapitre du cahier, mais à sélectionner les connaissances exactes qui répondent au sujet posé.",
+        "La réussite d’une dissertation commence par une lecture très attentive du libellé au brouillon (pendant 5 à 10 minutes). Il faut souligner trois types d’éléments : d’abord les mots-clés et notions historiques (par exemple « capitalisme financier », « prolétariat », « syndicalisme ») ainsi que les verbes de consigne (« montrer », « expliquer », « analyser », « comparer ») ; ensuite les bornes chronologiques (par exemple « au XIXe siècle » ou « de 1850 à 1914 ») ; enfin le cadre spatial (par exemple « en Europe » ou « en Europe et en Amérique du Nord »).",
+        "Une fois le sujet délimité, l’élève doit formuler une problématique. La problématique est la question centrale, le fil conducteur auquel tout le devoir va répondre. Elle ne doit pas simplement recopier le sujet avec un point d’interrogation : elle doit mettre en évidence un enjeu, une évolution ou un paradoxe historique. Par exemple, sur le sujet « Les mutations sociales liées à la révolution industrielle en Europe au XIXe siècle », une bonne problématique est : « Comment l’essor industriel et capitaliste a-t-il transformé la société européenne en creusant l’écart entre une bourgeoisie dominante et un prolétariat exploité ? »"
       ],
       "encadres": [
         {
           "type": "METHODE",
-          "titre": "La méthode d'analyse du libellé",
-          "contenu": "1. Souligner les mots-clés et définir chaque terme important. 2. Délimiter précisément le cadre chronologique (dates de début et de fin) pour éviter tout hors-sujet. 3. Fixer le cadre spatial (pays, continent, zone géopolitique). 4. Dégager la problématique sous forme interrogative."
+          "titre": "Les 4 réflexes d’analyse au brouillon",
+          "contenu": "1. Lire le sujet trois fois. 2. Souligner les mots-clés et les définir brièvement. 3. Encadrer les bornes temporelles (quand ?) et spatiales (où ?). 4. Reformuler la question centrale sous forme de problématique."
         },
         {
           "type": "ATTENTION",
-          "titre": "Erreurs fréquentes dans l'analyse",
-          "contenu": "Ne pas confondre le thème général du chapitre et la question spécifique posée par le libellé. Ignorer les bornes chronologiques conduit inévitablement à un hors-sujet partiel ou total."
+          "titre": "Éviter le piège du hors-sujet",
+          "contenu": "Parler de la décolonisation africaine du XXe siècle dans un sujet portant sur la révolution industrielle en Europe au XIXe siècle est un hors-sujet. Respecte toujours strictement le cadre chronologique et géographique du sujet."
         }
       ],
       "formules": []
     },
     {
-      "titre": "2. Bâtir un plan détaillé et rédiger",
+      "titre": "2. Mobiliser ses connaissances et construire un plan équilibré",
       "explication_complete": [
-        "Le plan d'une dissertation historique découle directement de la problématique formulée lors de l'analyse. Il s'agit d'une architecture logique qui se compose généralement de deux ou trois grandes parties, elles-mêmes subdivisées en sous-parties.",
-        "Chaque grande partie doit défendre un argument principal qui contribue à la résolution de la problématique. L'équilibre entre les parties est une exigence académique incontournable : les sous-parties doivent être harmonieuses en termes de longueur et de contenu.",
-        "La rédaction exige l'utilisation de connecteurs logiques rigoureux et la maîtrise des transitions. La transition permet de faire le point à la fin d'une partie tout en annonçant la problématique de la partie suivante, assurant ainsi la fluidité et la cohérence de la démonstration."
+        "Après avoir posé la problématique, le candidat note rapidement au brouillon toutes les idées, dates, acteurs et exemples précis liés au sujet (en s’appuyant sur la Partie 1 : inventions, banques, trusts, bourgeoisie, prolétariat, syndicats, Marx, Proudhon, Internationales). Il regroupe ensuite ces idées par thèmes logiques pour bâtir un plan détaillé.",
+        "Au niveau 3ème (BFEM), un bon plan comprend généralement deux ou trois grandes parties équilibrées (jamais une seule partie, et rarement quatre). Selon la nature du sujet, trois types de plans sont les plus fréquents : le plan thématique (par exemple : I. Les transformations économiques / II. Les bouleversements sociaux), le plan chronologique (par exemple : I. La première révolution industrielle / II. La deuxième révolution industrielle) et le plan analytique ou causes/conséquences (par exemple : I. Les causes de la misère ouvrière / II. Les réponses syndicales et socialistes).",
+        "Chaque grande partie doit être subdivisée en deux ou trois sous-parties claires, correspondant chacune à une idée directrice illustrée par des faits historiques précis. Avant de commencer à rédiger au propre, il est indispensable de vérifier que toutes les parties répondent bien à la problématique, qu’elles ne se répètent pas et qu’elles ont une longueur comparable."
       ],
       "encadres": [
         {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Construire un plan sur un sujet type BFEM",
+          "contenu": "Sujet : « Montrez comment les ouvriers européens se sont organisés au XIXe siècle face aux injustices du capitalisme. » Plan en 2 parties : I. L’action syndicale et les conquêtes sociales (Trade Unions 1824, droit de grève 1864, loi Waldeck-Rousseau 1884, lois sociales) ; II. Les doctrines socialistes et les Internationales ouvrières (utopisme, anarchisme, marxisme, 1re et 2e Internationales)."
+        },
+        {
           "type": "REGLE",
-          "titre": "Structure du plan type",
-          "contenu": "Le plan dialectique (thèse, antithèse, synthèse) ou thématique (constat, analyse des causes, conséquences et bilans) est privilégié en classe de troisième. Chaque partie comporte un paragraphe introductif, des arguments illustrés par des exemples précis, et un mini-bilan."
+          "titre": "La règle d’or du plan au BFEM",
+          "contenu": "Le plan du devoir ne doit jamais faire apparaître de titres apparents (pas de « I. » ni de titres soulignés dans la rédaction finale en Histoire-Géographie au BFEM), mais sa structure doit se voir clairement grâce aux paragraphes et aux transitions."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "3. Rédiger une introduction et une conclusion irréprochables",
+      "explication_complete": [
+        "L’introduction est la vitrine de la copie : c’est elle qui donne au correcteur du BFEM sa première impression. Elle doit être entièrement rédigée au brouillon avant d’être recopiée au propre, et respecter rigoureusement quatre étapes enchaînées dans un seul paragraphe fluide (sans tirets ni numéros) : 1) L’accroche ou mise en contexte historique ; 2) La définition des termes clés et la délimitation spatio-temporelle ; 3) L’énoncé de la problématique (sous forme d’une question directe ou indirecte) ; 4) L’annonce du plan qui présente brièvement les grandes axes du devoir.",
+        "Pour l’annonce du plan, il convient d’éviter les formules lourdes ou maladroites comme « Dans un premier temps je vais parler de... puis dans un deuxième temps je vais dire... ». On préfère un style historique sobre et précis, par exemple : « Nous analyserons d’abord les mécanismes de l’essor et de la concentration capitalistes, avant d’étudier les profondes mutations sociales qu’ils ont engendrées. »",
+        "La conclusion termine le devoir avec la même exigence de rigueur. Elle s’organise en deux temps dans un paragraphe distinct, après un saut de ligne : 1) Le bilan synthétique, qui résume l’essentiel de la démonstration et apporte une réponse claire et nuancée à la problématique posée en introduction ; 2) L’ouverture historique, qui relie le sujet à la suite logique de l’histoire (par exemple, ouvrir un sujet sur le capitalisme européen du XIXe siècle vers la recherche de matières premières et de débouchés en Afrique, c’est-à-dire l’impérialisme colonial). Attention : on n’introduit jamais de nouvel exemple ou de nouvelle idée non traitée dans le développement au moment de conclure."
+      ],
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "Les 4 étapes de l’introduction + les 2 étapes de la conclusion",
+          "contenu": "Introduction = Accroche + Définition/Cadre + Problématique + Annonce du plan. Conclusion = Bilan répondant à la problématique + Ouverture vers une suite historique logique."
         },
         {
           "type": "EXEMPLE_RESOLU",
-          "titre": "Exemple de transition",
-          "contenu": "Si la première partie a analysé les causes économiques de la colonisation, la transition vers la deuxième partie s'énoncera ainsi : 'Si les impératifs économiques ont poussé les puissances européennes à dominer l'Afrique, il convient désormais d'examiner les motivations politiques et idéologiques qui ont parachevé cette expansion impérialiste.'"
+          "titre": "Modèle de conclusion réussie (Partie 1)",
+          "contenu": "« En définitive, le développement du capitalisme financier au XIXe siècle a profondément enrichi l’Europe et assuré la domination de la bourgeoisie, mais au prix d’une misère ouvrière qui a donné naissance au syndicalisme et aux doctrines socialistes. Pour surmonter ses crises de surproduction et trouver de nouveaux débouchés, ce capitalisme européen va bientôt se lancer à la conquête d’autres continents, notamment l’Afrique. »"
         }
       ],
       "formules": []
     },
     {
-      "titre": "3. Application guidée sur la 2e révolution industrielle",
+      "titre": "4. Rédiger le développement, soigner les transitions et gérer son temps",
       "explication_complete": [
-        "Pour illustrer la mise en pratique de la méthode, prenons un sujet type du programme d'histoire : 'Les conséquences économiques et sociales de la Deuxième Révolution industrielle en Europe et dans le monde à la fin du XIXe siècle.'",
-        "L'analyse de ce libellé montre que les mots-clés sont 'Deuxième Révolution industrielle', 'conséquences économiques et sociales'. Les bornes chronologiques couvrent le dernier tiers du XIXe siècle et le début du XXe siècle, tandis que le cadre spatial est mondial avec un foyer principal en Europe et en Amérique du Nord.",
-        "La problématique pourrait être formulée ainsi : Dans quelle mesure la Deuxième Révolution industrielle a-t-elle profondément transformé les structures économiques et bouleversé l'ordre social des pays industrialisés tout en créant de nouvelles disparités ?"
+        "Le développement est le cœur de la dissertation. Chaque sous-partie correspond à un paragraphe structuré selon la méthode « I-E-E » : on commence par l’Idée directrice (une phrase claire qui annonce l’argument), on poursuit par l’Explication (qui analyse le pourquoi et le comment), puis on appuie l’argument par un ou plusieurs Exemples historiques précis (avec dates exactes, lieux et noms d’acteurs). Par exemple, au lieu d’écrire « Les entreprises deviennent très grandes », on écrit : « Pour résister à la concurrence, les entreprises se concentrent, comme le trust américain de la Standard Oil de John D. Rockefeller, qui contrôle près de 90 % du raffinage pétrolier en 1882. »",
+        "Entre deux grandes parties, il faut toujours rédiger une phrase de transition qui clôt l’idée précédente et introduit naturellement la suivante, puis sauter une ligne pour aérer la copie. L’utilisation de connecteurs logiques variés (« Tout d’abord », « Par ailleurs », « En revanche », « Par conséquent », « Ainsi ») renforce la clarté et la fluidité de l’argumentation. La présentation matérielle compte également dans l’appréciation : écriture lisible, alinéas au début de chaque paragraphe, sauts de ligne entre l’introduction, les grandes parties et la conclusion.",
+        "Enfin, la gestion du temps le jour du BFEM est décisive. Sur une épreuve d’Histoire-Géographie de 2 heures (dont environ 1 heure consacrée à la dissertation d’Histoire), il est conseillé de consacrer 15 minutes au brouillon (analyse du sujet, problématique, plan détaillé et rédaction de l’introduction), 35 à 40 minutes à la rédaction soignée au propre, et 5 à 10 minutes à la relecture attentive pour corriger les fautes d’orthographe, vérifier l’accord des verbes et contrôler l’exactitude des dates et des noms propres (Marx, Bismarck, Villermé, Waldeck-Rousseau)."
       ],
       "encadres": [
         {
           "type": "METHODE",
-          "titre": "Rédaction de l'introduction",
-          "contenu": "L'introduction se rédige en un seul bloc et comprend : 1. L'accroche (ex: l'apparition de l'électricité et du pétrole). 2. La définition des termes du sujet. 3. La problématique. 4. L'annonce claire du plan en deux ou trois axes."
+          "titre": "La structure d’un paragraphe argumenté (I-E-E)",
+          "contenu": "I = Idée principale claire. E = Explication historique du mécanisme. E = Exemple précis (date + lieu + acteur). Chaque paragraphe doit prouver un élément de réponse à la problématique."
         },
         {
           "type": "ATTENTION",
-          "titre": "Attention à la conclusion",
-          "contenu": "La conclusion ne doit jamais être bâclée. Elle comporte obligatoirement un bilan résumé des parties développées et une ouverture sur un événement historique ultérieur (par exemple, l'entrée dans le XXe siècle et les tensions menant à la Première Guerre mondiale)."
+          "titre": "Erreurs de forme qui coûtent des points au BFEM",
+          "contenu": "Évite les abréviations (« XIXe s. », « bcp », « ex. »), le style télégraphique ou les listes à puces dans la rédaction finale, les ratures excessives et l’oubli des majuscules aux noms propres et aux noms de peuples ou de pays."
         }
       ],
       "formules": []
@@ -87,146 +145,290 @@
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Analyse de libellé et identification des bornes",
-      "enonce": "Soit le sujet suivant : 'L'impact de la Première Guerre mondiale sur l'économie des colonies françaises d'Afrique de l'Ouest (AOF) entre 1914 et 1918.' Identifiez les mots-clés, le cadre spatial et les bornes chronologiques.",
+      "titre": "Analyser un libellé de sujet BFEM",
+      "enonce": "Soit le sujet suivant : « Expliquez les causes et les manifestations de la misère ouvrière en Europe au XIXe siècle. » Identifie au brouillon : a) Les mots-clés ; b) Le verbe de consigne ; c) Les bornes chronologiques et spatiales ; d) Une problématique adaptée.",
       "corrige_etapes": [
-        "Étape 1 : Mots-clés : impact, Première Guerre mondiale, économie, colonies françaises, AOF.",
-        "Étape 2 : Cadre spatial : L'Afrique de l'Ouest française (AOF).",
-        "Étape 3 : Bornes chronologiques : De 1914 (début du conflit) à 1918 (fin du conflit)."
+        "a) Mots-clés : « causes », « manifestations », « misère ouvrière » (condition du prolétariat industriel).",
+        "b) Verbe de consigne : « Expliquez » (il faut montrer le pourquoi et le comment de façon argumentée).",
+        "c) Bornes : chronologiques = XIXe siècle (environ 1800-1900) ; spatiales = l’Europe industrielle (Grande-Bretagne, France, Allemagne).",
+        "d) Problématique possible : « Quels facteurs expliquent la dégradation des conditions de vie des ouvriers européens au XIXe siècle, et comment cette misère se traduit-elle au travail comme dans la vie quotidienne ? »"
       ],
       "necessite_schema": false
     },
     {
       "numero": 2,
       "type": "Application",
-      "titre": "Formulation d'une problématique historique",
-      "enonce": "À partir du sujet 'Les résistances africaines face à la pénétration coloniale française au Sénégal au XIXe siècle', formulez une problématique pertinente.",
+      "titre": "Corriger une introduction maladroite",
+      "enonce": "Voici l’introduction d’un élève sur le sujet « Le développement du capitalisme au XIXe siècle » : « Aujourd’hui je vais parler du capitalisme. Le capitalisme c’est quand il y a des banques et des usines. Dans un premier temps je vais parler des banques et dans un deuxième temps je vais parler des trusts. » Relève trois défauts dans cette introduction, puis propose une version améliorée en 4 étapes.",
       "corrige_etapes": [
-        "Étape 1 : Analyser le sujet en reprenant les figures de résistance (El Hadj Omar Tall, Lat Dior, etc.) et le cadre géographique (Sénégal).",
-        "Étape 2 : Identifier le paradoxe ou l'enjeu : Comment des royaumes traditionnels ont-ils lutté face à une armée coloniale technologiquement supérieure ?",
-        "Étape 3 : Rédiger la problématique : 'Dans quelle mesure les résistances armées et politiques menées par les souverains sénégalais face à la conquête française ont-elles retardé l'implantation coloniale tout en révélant les limites des stratégies de défense traditionnelle ?'"
+        "Défauts relevés : 1) Absence de cadre spatio-temporel précis et d’accroche historique (« Aujourd’hui je vais parler... » est à proscrire) ; 2) Absence totale de problématique ; 3) Annonce du plan maladroite et trop personnelle (« je vais parler de »).",
+        "Version améliorée : « Dans la seconde moitié du XIXe siècle, la révolution industrielle propulse l’Europe et l’Amérique du Nord dans une ère de croissance économique sans précédent. Le capitalisme, système économique fondé sur la propriété privée des moyens de production et la recherche du profit, connaît alors une profonde mutation. Comment ce système s’est-il transformé en un capitalisme financier et concentré entre 1850 et 1914 ? Nous étudierons d’abord le rôle croissant des banques, des sociétés anonymes et des bourses, avant d’analyser les formes de concentration des entreprises. »"
       ],
       "necessite_schema": false
     },
     {
       "numero": 3,
       "type": "Approfondissement",
-      "titre": "Construction d'un plan détaillé en deux parties",
-      "enonce": "Élaborez le plan détaillé (grandes parties et sous-parties) pour le sujet : 'Les causes et les manifestations de l'impérialisme européen en Afrique à la fin du XIXe siècle.'",
+      "titre": "Rédiger un paragraphe argumenté selon la méthode I-E-E",
+      "enonce": "À partir de l’idée directrice suivante : « Au XIXe siècle, les ouvriers s’organisent en syndicats pour arracher des droits sociaux », rédige un paragraphe complet (8 à 10 lignes) respectant la méthode I-E-E (Idée, Explication, Exemples datés et précis).",
       "corrige_etapes": [
-        "Étape 1 : Proposer la première grande partie sur les causes de l'impérialisme (A. Les besoins économiques des puissances industrielles, B. Les motivations politiques et le nationalisme, C. La mission civilisatrice et l'idéologie).",
-        "Étape 2 : Proposer la deuxième grande partie sur les manifestations de cet impérialisme (A. L'exploration scientifique et géographique, B. La course aux clochers et la Conférence de Berlin de 1884-1885, C. L'imposition des administrations coloniales)."
+        "Idée directrice : Au XIXe siècle, les ouvriers européens comprennent que seule l’organisation collective au sein de syndicats permet de défendre efficacement leurs droits face au patronat.",
+        "Explication : Longtemps interdits par les États libéraux, les syndicats utilisent la grève, les manifestations et la négociation collective pour exiger de meilleurs salaires, la baisse du temps de travail et la protection contre les accidents.",
+        "Exemples datés : La Grande-Bretagne autorise les Trade Unions dès 1824. En France, après l’obtention du droit de grève en 1864 (loi Ollivier), la loi Waldeck-Rousseau légalise les syndicats en 1884, permettant la fondation de la CGT en 1895. Ces luttes aboutissent à des conquêtes majeures comme la limitation du travail des enfants (1841 en France) ou le repos hebdomadaire obligatoire en 1906."
       ],
       "necessite_schema": false
     },
     {
       "numero": 4,
-      "type": "Sujet_Examen",
-      "titre": "Rédaction guidée d'une introduction de dissertation",
-      "enonce": "Rédigez l'introduction complète (accroche, définition, problématique, annonce du plan) pour le sujet de BFEM : 'La crise économique de 1929 et ses répercussions dans le monde.'",
+      "type": "Approfondissement",
+      "titre": "Construire un plan détaillé et une phrase de transition",
+      "enonce": "Soit le sujet : « En quoi le socialisme scientifique de Karl Marx se distingue-t-il des autres doctrines sociales du XIXe siècle ? » Propose un plan détaillé en deux grandes parties (avec deux sous-parties chacune) et rédige la phrase de transition reliant la Partie I à la Partie II.",
       "corrige_etapes": [
-        "Étape 1 : Rédiger l'accroche évoquant le krach boursier de Wall Street en octobre 1929.",
-        "Étape 2 : Définir la crise de 1929 comme un effondrement financier parti des États-Unis et s'étendant à l'économie réelle mondiale.",
-        "Étape 3 : Poser la problématique sur la propagation et la profondeur de la crise.",
-        "Étape 4 : Annoncer le plan en deux axes (les origines et la propagation de la crise, puis les conséquences économiques et sociales mondiales)."
+        "Partie I — Les autres doctrines sociales : utopisme, anarchisme et réformisme : A) Le socialisme utopique (Owen, Fourier, Saint-Simon, Louis Blanc) qui cherche une réforme pacifique par la coopération ; B) L’anarchisme (Proudhon, Bakounine) qui rejette tout État, et le réformisme (Bernstein, Jaurès) qui privilégie les élections.",
+        "Phrase de transition : « Si ces courants critiquent tous les injustices du capitalisme, Karl Marx et Friedrich Engels leur reprochent leur manque de réalisme et élaborent une doctrine fondée sur l’analyse économique et la révolution prolétarienne. »",
+        "Partie II — L’originalité du socialisme scientifique (marxisme) : A) Une analyse matérielle du capitalisme fondée sur la lutte des classes et la plus-value (Manifeste de 1848, Le Capital de 1867) ; B) Un projet révolutionnaire précis : prise du pouvoir par le prolétariat, collectivisation des moyens de production et société communiste sans classes."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "Dissertation historique complète (type BFEM Sénégal)",
+      "enonce": "Sujet : « La révolution industrielle au XIXe siècle a enrichi l’Europe mais a profondément divisé sa société. » Commentez et expliquez cette affirmation en vous appuyant sur des exemples précis.",
+      "corrige_etapes": [
+        "Introduction : accroche sur la révolution industrielle qui bouleverse l’Europe au XIXe siècle ; définition de la révolution industrielle et de ses enjeux économiques et sociaux ; problématique : comment l’industrialisation a-t-elle à la fois accru la richesse matérielle de l’Europe et engendré de profondes fractures sociales ? Annonce du plan en deux parties.",
+        "Partie I — Un enrichissement spectaculaire de l’Europe : 1) Essor technique et industriel (machine à vapeur, charbon, acier, électricité, chemins de fer) multipliant la production ; 2) Puissance du capitalisme financier (banques comme le Crédit Lyonnais et la Deutsche Bank, Bourses de Londres et Paris, sociétés anonymes, trusts et cartels) et enrichissement de la haute bourgeoisie.",
+        "Transition : toutefois, cette prospérité profite très inégalement aux Européens et provoque de vives tensions sociales.",
+        "Partie II — Une société profondément divisée : 1) Opposition entre bourgeoisie dominante (propriété, instruction, beaux quartiers) et prolétariat misérable (exode rural, 12 à 16 h de travail, travail des enfants dénoncé par le rapport Villermé en 1840, taudis) ; 2) Conflits sociaux et réponses ouvrières : grèves, naissance des syndicats (Trade Unions 1824, loi Waldeck-Rousseau 1884) et affrontements idéologiques autour du socialisme (utopique, anarchiste, marxiste avec Marx et Engels).",
+        "Conclusion : bilan confirmant le double visage du XIXe siècle industriel (progrès matériel et fractures sociales) ; ouverture vers l’expansion impérialiste européenne en Afrique à la fin du XIXe siècle pour trouver de nouveaux marchés et matières premières."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Commentaire de texte historique — Évaluer une démarche (type BFEM Sénégal)",
+      "enonce": "Texte : « En moins d’un siècle, la vapeur, le fer et la banque ont transformé l’Europe occidentale en atelier du monde. Des villes immenses ont surgi autour des mines et des usines. Mais à côté des palais de la finance s’étendent les faubourgs ouvriers où la faim, la fatigue et l’incertitude du lendemain poussent les travailleurs à s’unir dans des syndicats et des partis nouveaux. » — Synthèse historique sur l’Europe au XIXe siècle.\n\nQuestions :\n1) Identifie les deux grands thèmes de la Partie 1 évoqués dans ce texte.\n2) Explique l’expression « l’Europe occidentale en atelier du monde ».\n3) Relève le contraste social décrit dans la troisième phrase et illustre-le par deux faits précis du cours.\n4) Propose un plan de dissertation en deux parties qui pourrait être construit à partir de ce texte.",
+      "corrige_etapes": [
+        "1) Deux grands thèmes : l’essor de la révolution industrielle et du capitalisme financier (« vapeur, fer, banque ») d’une part, et les mutations sociales suivies des luttes ouvrières (« faubourgs ouvriers », « syndicats et partis nouveaux ») d’autre part.",
+        "2) « L’atelier du monde » : grâce à son avance technologique (machinisme, sidérurgie, chemins de fer), l’Europe occidentale (en particulier la Grande-Bretagne, la France et l’Allemagne) fabrique et exporte la majorité des produits manufacturés dans le monde au XIXe siècle.",
+        "3) Contraste social : opposition entre les « palais de la finance » (haute bourgeoisie vivant dans les quartiers rénovés comme les boulevards haussmanniens) et les « faubourgs ouvriers » (prolétariat entassé dans les taudis et corons, travaillant 12 à 16 h/jour). Réponse ouvrière : légalisation des syndicats (1824 en G.-B., 1884 en France) et création des partis socialistes (SPD, SFIO).",
+        "4) Plan de dissertation possible : Partie I — Les fondements de la puissance industrielle et financière de l’Europe au XIXe siècle ; Partie II — Les fractures sociales et l’essor du mouvement ouvrier (syndicalisme et socialisme)."
       ],
       "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "Quel est le rôle principal de la problématique dans une dissertation historique ?",
+      "question": "Que signifie « problématiser » un sujet de dissertation historique ?",
       "options": [
-        "Raconter l'histoire de manière chronologique",
-        "Poser la question centrale à laquelle tout le devoir va répondre",
-        "Donner la liste des dates importantes",
-        "Conclure le devoir en une seule phrase"
+        "Recopier le cours sans réfléchir",
+        "Poser une question centrale qui met en lumière les enjeux du sujet",
+        "Écrire uniquement des dates",
+        "Faire un dessin au milieu de la copie"
       ],
       "correctIndex": 1,
-      "explanation": "La problématique est la question directrice qui donne tout son sens à l'argumentation du devoir."
+      "explanation": "La problématique est la question directrice qui guide toute l’argumentation du devoir."
     },
     {
-      "question": "Que doit contenir obligatoirement l'introduction d'une dissertation ?",
+      "question": "Parmi ces éléments, lequel ne fait PAS partie de l’introduction ?",
       "options": [
-        "Uniquement un résumé du cours",
-        "Une liste de questions sans rapport",
-        "Une accroche, la définition des termes, la problématique et l'annonce du plan",
-        "Une bibliographie complète"
+        "L’accroche",
+        "La problématique",
+        "L’annonce du plan",
+        "L’ouverture historique"
       ],
-      "correctIndex": 2,
-      "explanation": "L'introduction obéit à une structure canonique stricte incluant l'accroche, la définition, la problématique et l'annonce du plan."
+      "correctIndex": 3,
+      "explanation": "L’ouverture historique se place à la toute fin de la conclusion, jamais dans l’introduction."
     },
     {
-      "question": "Que signifie délimiter les bornes chronologiques d'un sujet ?",
+      "question": "Combien de grandes parties équilibrées comporte généralement une dissertation historique au BFEM ?",
       "options": [
-        "Choisir les pays à étudier",
-        "Fixer la date de début et la date de fin de la période étudiée",
-        "Écrire le texte en un temps limité",
-        "Classer les rois par ordre alphabétique"
-      ],
-      "correctIndex": 1,
-      "explanation": "Les bornes chronologiques définissent strictement le cadre temporel pour éviter le hors-sujet."
-    },
-    {
-      "question": "Quel est le rôle d'une transition dans un devoir de dissertation ?",
-      "options": [
-        "Remplacer la conclusion",
-        "Faire le lien logique entre deux parties en résumant et en annonçant la suite",
-        "Changer de sujet complètement",
-        "Corriger les fautes d'orthographe"
+        "1 seule partie",
+        "2 ou 3 grandes parties",
+        "6 parties",
+        "Aucune partie"
       ],
       "correctIndex": 1,
-      "explanation": "La transition assure la fluidité et montre le cheminement logique de la pensée de l'élève."
+      "explanation": "Un plan clair au BFEM s’organise en 2 ou 3 grandes parties de longueur équilibrée."
     },
     {
-      "question": "Que doit contenir la conclusion d'une dissertation historique ?",
+      "question": "Dans la méthode I-E-E d’un paragraphe argumenté, que signifient les trois lettres ?",
       "options": [
-        "Des idées nouvelles non étudiées dans le corps du texte",
-        "Un bilan synthétique et une ouverture historique",
-        "Une critique du professeur",
-        "La liste des sources bibliographiques"
+        "Introduction - Étude - Examen",
+        "Idée directrice - Explication - Exemple précis",
+        "Image - Écriture - Évaluation",
+        "Information - Erreur - Excuse"
       ],
       "correctIndex": 1,
-      "explanation": "La conclusion dresse le bilan des arguments développés et s'ouvre sur une perspective historique ultérieure."
+      "explanation": "Chaque paragraphe développe une Idée, l’Explique clairement et l’appuie par un Exemple historique daté."
+    },
+    {
+      "question": "À quoi sert une phrase de transition dans une dissertation ?",
+      "options": [
+        "À remplacer la conclusion",
+        "À relier logiquement deux grandes parties en résumant l’une et en annonçant l’autre",
+        "À donner la date du jour",
+        "À recopier l’énoncé"
+      ],
+      "correctIndex": 1,
+      "explanation": "La transition assure la fluidité et la cohérence logique du raisonnement entre deux grandes parties."
+    },
+    {
+      "question": "Dans une dissertation d’Histoire au BFEM, faut-il écrire des titres apparents soulignés (ex. « I. Le capitalisme ») au propre ?",
+      "options": [
+        "Oui, obligatoirement en rouge",
+        "Non, la rédaction doit être entièrement rédigée avec des paragraphes, des sauts de ligne et des transitions",
+        "Oui, uniquement avec des puces",
+        "Seulement dans la conclusion"
+      ],
+      "correctIndex": 1,
+      "explanation": "La dissertation historique est un texte rédigé en continu, aéré par des sauts de ligne et des alinéas, sans titres apparents."
+    },
+    {
+      "question": "Quel type de plan convient le mieux au sujet : « Comparez le socialisme utopique et le marxisme au XIXe siècle » ?",
+      "options": [
+        "Un plan chronologique sur l’Antiquité",
+        "Un plan comparatif ou thématique (points communs / différences, ou une doctrine par partie)",
+        "Une simple liste de dates",
+        "Un récit biographique sans lien avec les doctrines"
+      ],
+      "correctIndex": 1,
+      "explanation": "Un sujet de comparaison appelle un plan comparatif ou thématique mettant clairement en évidence ressemblances et divergences."
+    },
+    {
+      "question": "Quelle erreur grave commet un élève qui introduit de nouveaux exemples historiques dans sa conclusion ?",
+      "options": [
+        "Il améliore sa note",
+        "Il déséquilibre sa conclusion, qui doit uniquement faire le bilan et ouvrir",
+        "Il respecte la méthode I-E-E",
+        "Il prouve sa problématique"
+      ],
+      "correctIndex": 1,
+      "explanation": "Tous les arguments et exemples doivent être traités dans le développement ; la conclusion ne fait que synthétiser et ouvrir."
+    },
+    {
+      "question": "Combien de temps est-il conseillé de consacrer au travail au brouillon sur une dissertation d’une heure ?",
+      "options": [
+        "0 minute",
+        "Environ 15 minutes",
+        "50 minutes",
+        "5 secondes"
+      ],
+      "correctIndex": 1,
+      "explanation": "Consacrer environ 15 minutes au brouillon (analyse, plan, introduction) garantit un devoir structuré tout en laissant le temps de rédiger et relire."
+    },
+    {
+      "question": "Quelle ouverture historique est la plus pertinente à la fin d’une dissertation sur « Le développement du capitalisme en Europe au XIXe siècle » ?",
+      "options": [
+        "La construction des pyramides d’Égypte",
+        "L’expansion impérialiste européenne en Afrique à la recherche de matières premières et de débouchés",
+        "L’invention de l’écriture en Mésopotamie",
+        "La préhistoire en Afrique australe"
+      ],
+      "correctIndex": 1,
+      "explanation": "L’essor du capitalisme industriel et financier mène directement à la Partie 2 du programme : l’impérialisme européen en Afrique."
+    },
+    {
+      "question": "Pourquoi faut-il relire sa copie pendant 5 à 10 minutes avant de la rendre ?",
+      "options": [
+        "Pour effacer la problématique",
+        "Pour corriger les fautes d’orthographe, vérifier les accords et contrôler les dates et noms propres",
+        "Pour ajouter des abréviations",
+        "Pour changer complètement de sujet"
+      ],
+      "correctIndex": 1,
+      "explanation": "La relecture finale permet d’éliminer les fautes d’étourderie, d’orthographe et d’inexactitude chronologique."
+    },
+    {
+      "question": "Quel élément permet de prouver qu’un élève a bien compris les bornes d’un sujet ?",
+      "options": [
+        "Il traite uniquement la période et l’espace géographique demandés par le libellé",
+        "Il parle de tous les continents et de tous les siècles",
+        "Il évite de citer la moindre date",
+        "Il recopie l’introduction à la place du développement"
+      ],
+      "correctIndex": 0,
+      "explanation": "Le respect rigoureux des bornes chronologiques et spatiales est la première condition pour éviter le hors-sujet."
     }
   ],
   "fiche_memo": [
-    "L'analyse du libellé exige l'identification rigoureuse des mots-clés, du cadre spatial et des bornes chronologiques.",
-    "La problématique est une question formulée qui exprime le problème central du sujet.",
-    "L'introduction se rédige en un seul paragraphe structuré : accroche, définition, problématique, annonce du plan.",
-    "Le plan doit comporter des parties équilibrées et des transitions fluides.",
-    "La conclusion comprend impérativement un bilan synthétique et une ouverture historique.",
-    "La dissertation historique n'est pas une récitation de cours, mais une argumentation construite."
+    "Dissertation au BFEM : répondre de façon organisée et argumentée à un problème historique, sans réciter mécaniquement le cours.",
+    "Au brouillon (15 min) : souligner mots-clés, verbes de consigne, bornes chronologiques et spatiales, puis formuler la problématique.",
+    "Plan équilibré : 2 ou 3 grandes parties, subdivisées en sous-parties, sans titres apparents dans la copie finale.",
+    "Introduction en 4 étapes : Accroche + Définition/Délimitation + Problématique + Annonce fluide du plan.",
+    "Développement : méthode I-E-E (Idée directrice + Explication + Exemple daté et précis) et connecteurs logiques.",
+    "Transitions : relier chaque grande partie par une phrase de transition suivie d’un saut de ligne.",
+    "Conclusion en 2 étapes : Bilan synthétique répondant à la problématique + Ouverture historique pertinente (jamais de nouvel exemple).",
+    "Relecture finale (5-10 min) : orthographe, accords, lisibilité, exactitude des dates et des noms propres."
   ],
   "lexique": [
     {
-      "terme": "Dissertation",
-      "definition": "Exercice écrit consistant à rédiger une composition argumentée autour d'un sujet historique précis."
+      "terme": "Dissertation historique",
+      "definition": "Exercice écrit consistant à répondre à une question d’histoire par une démonstration organisée (introduction, développement, conclusion)."
     },
     {
-      "terme": "Problématique",
-      "definition": "Angle d'attaque ou question centrale qui guide toute la démonstration d'un devoir."
+      "terme": "Libellé",
+      "definition": "Énoncé exact du sujet proposé à l’examen, dont chaque mot doit être analysé avec soin."
     },
     {
       "terme": "Bornes chronologiques",
-      "definition": "Limites de temps (dates de début et de fin) imposées par l'étude d'un sujet historique."
+      "definition": "Dates de début et de fin qui délimitent la période historique à traiter dans le devoir."
+    },
+    {
+      "terme": "Cadre spatial",
+      "definition": "Espace géographique (pays, région, continent) concerné par le sujet."
+    },
+    {
+      "terme": "Problématique",
+      "definition": "Question centrale dégagée à partir du sujet, qui sert de fil conducteur à toute la démonstration."
+    },
+    {
+      "terme": "Hors-sujet",
+      "definition": "Erreur consistant à traiter des faits situés en dehors du thème, de la période ou de l’espace demandés."
     },
     {
       "terme": "Transition",
-      "definition": "Phrase ou paragraphe de liaison assurant le passage logique entre deux grandes parties du devoir."
+      "definition": "Phrase courte placée entre deux grandes parties pour clore la première et annoncer logiquement la suivante."
     },
     {
-      "terme": "Bilan",
-      "definition": "Synthèse des principaux résultats et arguments démontrés dans la conclusion."
+      "terme": "Ouverture historique",
+      "definition": "Dernière phrase de la conclusion qui relie le sujet étudié à un événement ou une évolution ultérieure."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Brouillon",
+      "front": "Quels sont les 3 éléments à repérer immédiatement dans un sujet de dissertation ?",
+      "back": "1. Les mots-clés et verbes de consigne. 2. Les bornes chronologiques (quand ?). 3. Le cadre spatial (où ?)."
     },
     {
-      "terme": "Ouverture",
-      "definition": "Élargissement de la réflexion historique en fin de conclusion vers un événement ou une période ultérieure."
+      "tag": "Introduction",
+      "front": "Cite dans l’ordre les 4 étapes de l’introduction.",
+      "back": "1. Accroche / contexte. 2. Définition des termes et délimitation. 3. Problématique. 4. Annonce fluide du plan."
+    },
+    {
+      "tag": "Plan",
+      "front": "Quels sont les 3 principaux types de plans en Histoire au BFEM ?",
+      "back": "Le plan thématique (par domaines), le plan chronologique (par périodes) et le plan analytique (causes/manifestations/conséquences)."
+    },
+    {
+      "tag": "Développement",
+      "front": "Que signifie la règle I-E-E pour rédiger un paragraphe ?",
+      "back": "Idée directrice (l’argument) -> Explication (le mécanisme) -> Exemple précis (date, lieu, acteur historique)."
+    },
+    {
+      "tag": "Conclusion",
+      "front": "Quelles sont les 2 étapes obligatoires de la conclusion ?",
+      "back": "1. Un bilan synthétique qui répond clairement à la problématique. 2. Une ouverture historique vers la suite du programme."
+    },
+    {
+      "tag": "Présentation",
+      "front": "Quelle est la répartition idéale du temps pour une dissertation d’1 heure au BFEM ?",
+      "back": "Environ 15 min de brouillon (analyse, plan, introduction), 35-40 min de rédaction au propre et 5-10 min de relecture."
     }
   ],
   "metadata_future": {
     "wolof_pret": false
-  },
-  "partie": "Programme officiel",
-  "resume_court": "Chapitre méthodologique consacré à l'exercice de la dissertation historique en classe de troisième, détaillant l'analyse du libellé, la formulation de la problématique, la construction du plan et la rédaction de l'introduction et de la conclusion."
+  }
 }

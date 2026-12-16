@@ -1,90 +1,152 @@
 {
   "id": "3eme-hist-12-imperialisme-americain",
   "niveau": "3eme",
-  "serie": "Tronc Commun",
+  "serie": "Collège — BFEM",
   "matiere": "histoire",
   "numero_chapitre": 12,
   "titre_chapitre": "L’impérialisme américain",
   "duree_heures": 4,
+  "partie": "Partie 3 : L’impérialisme dans le reste du monde",
+  "resume_court": "De la conquête de l’Ouest au contrôle du canal de Panama, les États-Unis bâtissent à la fin du XIXe et au début du XXe siècle une puissance impériale originale, combinant intervention militaire (Big Stick) et domination économique (diplomatie du dollar) en Amérique latine et dans le Pacifique.",
   "objectifs_pedagogiques": [
-    "Comprendre les fondements de l'expansion americaine (Destinee manifeste, doctrine Monroe)",
-    "Identifier les conquetes de 1898 (Cuba, Porto Rico, Philippines) et le controle du canal de Panama",
-    "Distinguer les formes d'imperialisme des Etats-Unis : Big Stick militaire et diplomatie du dollar"
+    "Expliquer les fondements économiques et idéologiques de l’impérialisme américain (Destinée manifeste, doctrine Monroe).",
+    "Analyser le tournant de la guerre hispano-américaine de 1898 et l’expansion outre-mer dans les Caraïbes et le Pacifique.",
+    "Distinguer les méthodes de domination américaine : politique du « Gros Bâton » (Big Stick) et diplomatie du dollar.",
+    "Montrer l’enjeu stratégique du canal de Panama et les conséquences de l’hégémonie américaine sur l’Amérique latine."
   ],
   "prerequis": [
-    "L'essor industriel des Etats-Unis au XIXe siecle",
-    "La doctrine Monroe de 1823 et ses evolutions",
-    "Le contexte general du partage du monde et de l'imperialisme colonial"
+    "L’essor industriel et économique des États-Unis après la guerre de Sécession (1865).",
+    "Les grandes caractéristiques de l’impérialisme européen en Afrique et en Asie au XIXe siècle.",
+    "La carte des Amériques, des Caraïbes et de l’océan Pacifique."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Quel président américain formule en 1823 la doctrine affirmant « L’Amérique aux Américains » ?",
+      "options": [
+        "Abraham Lincoln",
+        "James Monroe",
+        "Théodore Roosevelt",
+        "Woodrow Wilson"
+      ],
+      "correctIndex": 1,
+      "explanation": "En 1823, le président James Monroe proclame que le continent américain ne doit plus être colonisé par les puissances européennes."
+    },
+    {
+      "question": "Quelle puissance européenne les États-Unis battent-ils lors de la guerre de 1898 ?",
+      "options": [
+        "La France",
+        "Le Royaume-Uni",
+        "L’Espagne",
+        "Le Portugal"
+      ],
+      "correctIndex": 2,
+      "explanation": "La guerre hispano-américaine de 1898 oppose les États-Unis à l’Espagne, qui perd Cuba, Porto Rico, Guam et les Philippines."
+    },
+    {
+      "question": "Quel grand ouvrage inauguré en 1914 relie l’océan Atlantique à l’océan Pacifique sous contrôle américain ?",
+      "options": [
+        "Le canal de Suez",
+        "Le canal de Panama",
+        "Le canal de Kiel",
+        "Le canal de Corinthe"
+      ],
+      "correctIndex": 1,
+      "explanation": "Inauguré en août 1914, le canal de Panama permet à la flotte commerciale et militaire américaine de passer rapidement d’un océan à l’autre."
+    }
   ],
   "sections": [
     {
-      "titre": "1. De la conquete de l'Ouest a la guerre de 1898",
+      "titre": "1. Les fondements idéologiques et économiques de l’expansion américaine",
       "explication_complete": [
-        "A la fin du XIXe siecle, les Etats-Unis achevent leur expansion continentale a travers la celebre conquete de l'Ouest. Cette marche vers le Pacifique s'accompagne d'une ideologie puissante, la Destinee manifeste, qui presente la nation americaine comme investie d'une mission divine pour civiliser et etendre la liberte sur le continent americain.",
-        "La doctrine Monroe, formulee des 1823, sert de cadre theorique initial en affirmant l'isolement des Ameriques face aux puissances europeennes et en posant le principe selon lequel le continent americain n'est plus ouvert a la colonisation. Cependant, cette doctrine est detournee pour justifier l'hegemonie des Etats-Unis sur leur voisinage.",
-        "Le tournant majeur s'opere avec la guerre hispano-americaine de 1898. Declenchee a la suite de l'explosion du cuirasse Maine dans le port de La Havane et habilement entretenue par la presse a sensation, cette guerre consacre l'emergence des Etats-Unis comme puissance imperiale mondiale. En quelques mois, l'Espagne est defaite. Le traite de Paris de 1898 consacre la perte des derniers vestiges de l'empire colonial espagnol.",
-        "Par ce traite, les Etats-Unis acquierent un controle direct ou indirect sur Cuba, Porto Rico, l'ile de Guam et les Philippines. Desormais, la puissance americaine ne se contente plus de ses frontieres continentales mais se projette activement dans les Caraibes et en Asie-Pacifique, rivalisant ouvertement avec les empires europeens."
+        "À la fin du XIXe siècle, les États-Unis achèvent leur expansion continentale avec la fin de la conquête de l’Ouest (la « Frontière » est officiellement déclarée close en 1890). Après la guerre de Sécession (1861-1865), le pays connaît une croissance industrielle et agricole spectaculaire : première puissance mondiale pour l’acier, le charbon, le pétrole et les chemins de fer, l’économie américaine produit désormais plus que son marché intérieur ne peut absorber. Les grands industriels, banquiers et armateurs réclament alors l’ouverture de nouveaux débouchés commerciaux, des zones d’investissement pour leurs capitaux et un accès sécurisé aux matières premières tropicales (sucre, café, caoutchouc, minerais).",
+        "Cette poussée économique s’appuie sur deux justifications idéologiques majeures. La première est la « Destinée manifeste » (Manifest Destiny), une croyance née au milieu du XIXe siècle selon laquelle les États-Unis auraient reçu une mission providentielle pour étendre leur territoire, leurs institutions démocratiques et leur modèle de civilisation d’un océan à l’autre, puis au-delà des mers. Cette idéologie, mêlée au sentiment de supériorité culturelle et religieuse, sert à légitimer moralement l’expansionnisme.",
+        "La seconde référence est la doctrine Monroe, proclamée dès le 2 décembre 1823 par le président James Monroe. À l’origine, cette doctrine visait à empêcher le retour des puissances coloniales européennes sur le continent américain (« L’Amérique aux Américains ») en échange de la non-ingérence des États-Unis dans les affaires européennes. Toutefois, à mesure que la puissance américaine grandit, cette doctrine défensive est progressivement détournée en instrument d’hégémonie : l’Amérique latine et les Caraïbes sont considérées comme une zone d’influence réservée exclusivement à Washington.",
+        "Enfin, des considérations stratégiques renforcent ce tournant impérialiste. L’amiral Alfred Mahan publie en 1890 un ouvrage très influent sur la puissance maritime, expliquant qu’une grande nation doit posséder une puissante marine de guerre, des bases navales outre-mer et des stations de ravitaillement en charbon dans les Caraïbes et le Pacifique pour rivaliser avec les empires coloniaux européens et le Japon."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "La Destinee manifeste",
-          "contenu": "Concept ideologique du XIXe siecle selon lequel les Etats-Unis ont recu de Dieu la mission providentielle d'etendre leurs institutions democratiques et leur territoire d'un ocean a l'autre, puis au-dela.",
-          "conclusion": "Ce mythe politique legitime moralement la violence de l'expansion territoriale et de l'imperialisme."
-        },
-        {
-          "type": "EXEMPLE_RESOLU",
-          "titre": "Analyse d'un tournant geopolitique : 1898",
-          "contenu": "Expliquer pourquoi l'annee 1898 marque une rupture dans la politique etrangere des Etats-Unis.",
-          "conclusion": "1898 marque le passage d'un imperialisme continental et regional (base sur la proximite) a un imperialisme transoceanique et mondial, par l'acquisition de colonies lointaines comme les Philippines."
-        }
-      ],
-      "formules": []
-    },
-    {
-      "titre": "2. Le Big Stick et le canal de Panama",
-      "explication_complete": [
-        "Au debut du XXe siecle, Theodore Roosevelt accede a la presidence des Etats-Unis et insuffle une nouvelle vigueur a la politique etrangere americaine. Il formalise sa vision strategique a travers la celebre maxime : 'Parler calmement et tenir un gros baton' (Speak softly and carry a big stick). Le Big Stick symbolise l'usage systematique de la force militaire ou la menace credible de son emploi pour imposer les interets americains, en particulier dans la zone des Caraibes et en Amerique latine.",
-        "Pour renforcer cette politique, Roosevelt complete la doctrine Monroe par le corollaire de Roosevelt en 1904. Les Etats-Unis s'octroient ainsi le role de 'gendarme international' dans l'hemisphere occidental, s'estimant autorises a intervenir dans les affaires interieures des Etats souverains d'Amerique latine en cas de 'faute chronique' ou d'instabilite politique.",
-        "La realisation la plus spectaculaire de cette politique est la construction du canal de Panama. Desireux de relier rapidement les oceans Atlantique et Pacifique pour des raisons tanto economiques que militaires, les Etats-Unis fomentent et soutiennent la secession du Panama vis-a-vis de la Colombie en 1903. En echange de ce soutien, le nouveau gouvernement panameen accorde aux Etats-Unis la souverainete perpetuelle sur la zone du canal.",
-        "Inaugure en 1914, le canal de Panama devient un verrou strategique mondial, assurant aux Etats-Unis une domination incontestee sur les routes maritimes interoceaniques et illustrant parfaitement l'efficacite redoutable du Big Stick."
-      ],
-      "encadres": [
-        {
-          "type": "METHODE",
-          "titre": "Caracteriser le Big Stick dans une dissertation",
-          "contenu": "Il faut definir la formule de Theodore Roosevelt, l'illustrer par le corollaire de 1904 et donner un exemple precis comme l'intervention au Panama ou en republique Dominicaine.",
-          "conclusion": "Eviter de reduire le Big Stick a de la simple brutalite : c'est une doctrine geopolitique mûrement reflechie au service de la puissance economique."
+          "titre": "Doctrine Monroe (1823) et Destinée manifeste",
+          "contenu": "La doctrine Monroe interdit toute nouvelle colonisation européenne sur le continent américain, tandis que la Destinée manifeste affirme que les États-Unis ont une mission providentielle d’expansion. Réunies à la fin du XIXe siècle, ces deux idées justifient l’impérialisme américain.",
+          "conclusion": "Retenir ces deux notions fondamentales pour expliquer les causes de l’expansionnisme américain au BFEM."
         },
         {
           "type": "ATTENTION",
-          "titre": "Confusion frequente sur le canal de Panama",
-          "contenu": "Ne pas croire que le canal a ete directement construit par la Colombie. Ce sont les Etats-Unis qui ont cree artificiellement l'etat du Panama apres avoir ecarte la Colombie qui refusait leurs conditions.",
-          "conclusion": "Toujours verifier la chronologie : secession (1903), debut des travaux, inauguration (1914)."
+          "titre": "Un impérialisme différent du modèle européen",
+          "contenu": "Contrairement à la France ou au Royaume-Uni qui annexent d’immenses territoires coloniaux en Afrique, les États-Unis privilégient souvent le contrôle économique, financier et stratégique d’États officiellement indépendants, tout en possédant quelques colonies directes.",
+          "conclusion": "On parle fréquemment d’impérialisme informel ou de néocolonialisme avant l’heure en Amérique latine."
         }
       ],
       "formules": []
     },
     {
-      "titre": "3. La diplomatie du dollar et la Porte ouverte",
+      "titre": "2. Le tournant de 1898 et l’expansion outre-mer",
       "explication_complete": [
-        "Sous la presidence de William Howard Taft (1909-1913), l'imperialisme americain se dote d'un nouvel instrument privilegie : la diplomatie du dollar. Plutot que de recourir systematiquement aux canonniers et aux marines du Big Stick, Taft prefere substituer 'les balles par des dollars'. Cette approche consiste a utiliser la puissance financiere et les investissements massifs des banques americaines pour subordonner economiquement les pays d'Amerique centrale et des Caraibes.",
-        "Concretement, les Etats-Unis rachetent la dette exterieure de ces pays endettes envers les banques europeennes, placant ainsi ces gouvernements sous tutelle financiere directe de Washington. Si un pays refuse de se soumettre aux exigences economiques americaines, la menace d'une intervention militaire reste latente, combinant ainsi habilement finance et force armee.",
-        "Parallelement, en Asie, les Etats-Unis deploient la politique de la Porte ouverte (Open Door Policy), initiee des 1899 par le secretaire d'Etat John Hay. Face au partage de la Chine en zones d'influence par les puissances europeennes et le Japon, Washington exige que tous les pays disposent d'un acces egal et non discrimine aux marches chinois.",
-        "Cette politique ne differe pas d'un imperialisme traditionnel par le refus de la colonisation territoriale directe, mais elle impose un imperialisme informel fonde sur la penetration economique, commerciale et financiere, garantissant aux entreprises americaines un acces illimite aux ressources et aux debouches asiatiques sans les couts administratifs d'une administration coloniale."
+        "L’année 1898 marque l’entrée décisive des États-Unis dans le club des puissances impériales mondiales. Depuis plusieurs années, l’île de Cuba, dernière grande colonie espagnole des Caraïbes, est secouée par une guerre d’indépendance que l’Espagne réprime durement. Les hommes d’affaires américains, qui ont investi massivement dans les plantations de canne à sucre cubaines, s’inquiètent de cette instabilité, tandis que la presse populaire américaine sensibilise l’opinion contre la brutalité coloniale espagnole.",
+        "Le 15 février 1898, le cuirassé américain USS Maine explose mystérieusement dans le port de La Havane, faisant plus de 260 morts. Sans attendre les résultats d’une enquête rigoureuse, les États-Unis accusent l’Espagne et lui déclarent la guerre en avril 1898. Supérieure sur mer comme sur terre, l’armée américaine remporte une victoire rapide à la fois dans les Caraïbes (Cuba, Porto Rico) et dans le Pacifique (bataille navale de la baie de Manille aux Philippines).",
+        "Signé le 10 décembre 1898, le traité de Paris consacre l’effondrement de l’empire colonial espagnol. Les États-Unis annexent directement Porto Rico dans les Caraïbes, ainsi que l’île de Guam et l’archipel des Philippines dans le Pacifique (moyennant une indemnité de 20 millions de dollars versée à l’Espagne). Aux Philippines, l’annexion provoque une guerre sanglante de résistance menée par les indépendantistes d’Emilio Aguinaldo entre 1899 et 1902. La même année 1898, Washington annexe également l’archipel d’Hawaï, verrou stratégique du Pacifique central.",
+        "Cuba obtient une indépendance formelle, mais reste étroitement placée sous tutelle américaine. En 1901, l’amendement Platt imposé dans la Constitution cubaine accorde aux États-Unis un droit d’intervention militaire pour maintenir l’ordre ainsi que la concession de la base navale de Guantanamo. Parallèlement, en Asie, le secrétaire d’État John Hay lance en 1899 la politique de la « Porte ouverte » (Open Door) afin de garantir aux marchands américains un libre accès au marché chinois face aux sphères d’influence européennes et japonaise."
+      ],
+      "encadres": [
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Pourquoi 1898 est-elle une date charnière ?",
+          "contenu": "Question type BFEM : Montrez que la guerre hispano-américaine de 1898 transforme la nature de la puissance américaine. Réponse structurée : avant 1898, l’expansion américaine restait continentale (Ouest nord-américain, achat de l’Alaska en 1867). Après le traité de Paris (1898), les États-Unis détiennent des territoires outre-mer dans deux océans (Porto Rico et tutelle sur Cuba dans les Caraïbes ; Hawaï, Guam et Philippines dans le Pacifique).",
+          "conclusion": "1898 marque la naissance d’un véritable empire maritime et transocéanique américain."
+        },
+        {
+          "type": "METHODE",
+          "titre": "Localiser les deux zones d’expansion américaine",
+          "contenu": "Dans une dissertation ou un commentaire de carte, distinguez toujours les deux espaces clés : 1) la mer des Caraïbes et l’Amérique centrale (Cuba, Porto Rico, Panama), considérés comme la « Méditerranée américaine » ; 2) l’océan Pacifique et l’Extrême-Orient (Hawaï, Guam, Philippines, accès à la Chine).",
+          "conclusion": "Ce découpage géographique rend votre copie claire et rigoureuse."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "3. Les méthodes de domination : Big Stick et diplomatie du dollar",
+      "explication_complete": [
+        "Pour consolider leur prépondérance sur l’Amérique centrale et les Caraïbes au début du XXe siècle, les présidents américains développent deux instruments complémentaires : la force militaire et la puissance financière. Entre 1901 et 1909, le président Théodore Roosevelt incarne la politique dite du « Gros Bâton » (Big Stick), inspirée d’un proverbe qu’il aimait citer : « Parle doucement et porte un gros bâton, tu iras loin. » Cette formule signifie que la diplomatie doit s’appuyer sur une armée et une marine prêtes à intervenir immédiatement.",
+        "En décembre 1904, Théodore Roosevelt complète la doctrine Monroe par le « Corollaire Roosevelt ». Alors que des puissances européennes menaçaient d’intervenir militairement au Venezuela et en République dominicaine pour recouvrer des dettes impayées, Roosevelt affirme que seuls les États-Unis ont le droit d’exercer un « pouvoir de police internationale » dans l’hémisphère américain en cas de troubles politiques ou d’insolvabilité financière. Au nom de ce corollaire, les Marines américains interviennent à de multiples reprises à Cuba, en République dominicaine, au Nicaragua, en Haïti (occupée de 1915 à 1934) ou encore au Mexique.",
+        "Succédant à Roosevelt, le président William Howard Taft (1909-1913) privilégie une seconde approche appelée la « diplomatie du dollar » (Dollar Diplomacy), résumée par la formule « substituer les dollars aux balles ». L’objectif est d’encourager les banques et les grandes entreprises américaines à investir massivement en Amérique latine et en Asie, en rachetant les dettes publiques des États fragiles et en prenant le contrôle de leurs douanes, de leurs chemins de fer et de leurs ressources naturelles.",
+        "Cette pénétration économique donne naissance aux « républiques bananières » en Amérique centrale (Honduras, Guatemala, Costa Rica), où de puissantes compagnies privées américaines comme la United Fruit Company détiennent d’immenses plantations, des ports et des lignes ferroviaires, pesant lourdement sur les gouvernements locaux. En pratique, la diplomatie du dollar et le Big Stick se renforcent mutuellement : lorsque les intérêts financiers américains sont menacés par une révolte ou un gouvernement nationaliste, l’armée intervient pour rétablir un pouvoir favorable à Washington."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "Diplomatie du dollar versus Big Stick",
-          "contenu": "Le Big Stick privilegie l'intervention militaire directe et la force brute, tandis que la diplomatie du dollar utilise l'investissement financier et la dette comme leviers de domination.",
-          "conclusion": "Les deux methodes sont complementaires et visent le meme objectif : la domination economique et politique des Etats-Unis."
+          "titre": "Big Stick vs Diplomatie du dollar",
+          "contenu": "Le Big Stick (Théodore Roosevelt, 1901-1909) repose sur la dissuasion et l’intervention militaire directe (Corollaire Roosevelt de 1904). La diplomatie du dollar (William H. Taft, 1909-1913) repose sur la domination financière, les prêts bancaires et les investissements privés américains.",
+          "conclusion": "Ce sont les deux visages complémentaires d’un même impérialisme américain."
         },
         {
+          "type": "ATTENTION",
+          "titre": "Ne pas opposer totalement les deux politiques",
+          "contenu": "Il serait erroné de penser que la diplomatie du dollar a mis fin aux interventions militaires. Sous Taft comme sous Woodrow Wilson (1913-1921), les États-Unis ont continué d’envoyer leurs troupes en Amérique centrale et dans les Caraïbes pour protéger leurs investissements et leurs positions stratégiques.",
+          "conclusion": "Économie et force armée agissent de concert dans l’espace caraïbe."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "4. Le canal de Panama et les conséquences de l’impérialisme américain",
+      "explication_complete": [
+        "Le projet le plus emblématique de l’impérialisme américain est la construction et le contrôle du canal de Panama. Depuis l’acquisition de territoires dans le Pacifique en 1898, les États-Unis jugent indispensable de percer l’isthme centraméricain pour éviter à leurs navires de guerre et de commerce le long contournement de l’Amérique du Sud par le cap Horn. Après l’échec de la compagnie française de Ferdinand de Lesseps dans les années 1880, Washington décide de reprendre le chantier à son compte.",
+        "L’isthme de Panama appartenait alors à la Colombie. Lorsque le Sénat colombien refuse en 1903 les conditions financières jugées humiliantes proposées par Washington, le président Théodore Roosevelt soutient ouvertement un mouvement séparatiste local et envoie des navires de guerre empêcher l’armée colombienne d’intervenir. Le 3 novembre 1903, le Panama proclame son indépendance ; quelques jours plus tard, le traité Hay-Bunau-Varilla concède à perpétuité aux États-Unis une zone large de 16 kilomètres de part et d’autre du futur canal, avec pleine souveraineté américaine.",
+        "Au prix de travaux gigantesques et de la lutte contre la fièvre jaune et le paludisme, le canal de Panama est inauguré le 15 août 1914. Il constitue un triomphe technique, commercial et militaire pour les États-Unis, qui contrôlent désormais la principale route maritime reliant l’Atlantique au Pacifique et peuvent déplacer rapidement leur flotte entre les deux océans. Le canal ne sera finalement rétrocédé à la souveraineté panaméenne qu’en 1999.",
+        "Les conséquences de l’impérialisme américain sont profondes et durables. Sur le plan international, les États-Unis s’imposent dès la veille de la Première Guerre mondiale comme une puissance de premier plan, capable de rivaliser avec les vieilles puissances européennes. Pour les pays d’Amérique latine et des Caraïbes, cette tutelle entraîne une forte dépendance économique (spécialisation dans quelques produits d’exportation), des ingérences politiques répétées et un vif ressentiment anti-américain. Ce sentiment nourrit des luttes nationalistes et anti-impérialistes, comme la résistance d’Augusto César Sandino au Nicaragua dans les années 1920-1930 ou la défense de la souveraineté nationale lors de la révolution mexicaine."
+      ],
+      "encadres": [
+        {
           "type": "EXEMPLE_RESOLU",
-          "titre": "Comprendre la Porte ouverte en Chine",
-          "contenu": "Pourquoi les Etats-Unis defendent-ils l'integrite territoriale de la Chine tout en voulant y commercer ?",
-          "conclusion": "Parce que les Etats-Unis arrivent tardivement dans le partage de l'Asie et n'ont pas de zone d'influence exclusive. La regle de la porte ouverte leur permet d'acceder au immense marche chinois grace a leur superiorite industrielle."
+          "titre": "Le canal de Panama : une illustration complète du Big Stick",
+          "contenu": "Comment le canal de Panama illustre-t-il l’impérialisme américain ? 1) Un intérêt économique et militaire majeur (raccourcir le trajet Atlantique-Pacifique). 2) Une ingérence politique et militaire (soutien à la sécession du Panama contre la Colombie en 1903). 3) Un traité inégal (traité Hay-Bunau-Varilla offrant aux États-Unis la souveraineté sur la zone du canal).",
+          "conclusion": "Cet exemple concret est indispensable dans toute dissertation sur l’impérialisme américain."
+        },
+        {
+          "type": "METHODE",
+          "titre": "Évaluer les conséquences d’un impérialisme",
+          "contenu": "Pour nuancer votre analyse au BFEM, présentez toujours les conséquences selon deux points de vue : d’abord pour la puissance dominante (essor commercial, bases stratégiques, prestige mondial), puis pour les pays dominés (dépendance économique, atteinte à la souveraineté, naissance de résistances nationalistes).",
+          "conclusion": "Cette double perspective valorise immédiatement la réflexion historique."
         }
       ],
       "formules": []
@@ -94,161 +156,295 @@
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Definitions et reperes chronologiques",
-      "enonce": "Donnez les definitions precises des notions suivantes : Destinee manifeste, Corollaire de Roosevelt, Diplomatie du dollar. Associez ensuite chaque evenement a sa date exacte : A) Traite de Paris, B) Inauguration du canal de Panama, C) Declaration de la doctrine Monroe.",
+      "titre": "Repères chronologiques de l’impérialisme américain",
+      "enonce": "Associe chacune des dates suivantes à l’événement correspondant et indique en une phrase son importance historique : 1823, 1898, 1903, 1904, 1914.",
       "corrige_etapes": [
-        "1. Definir la Destinee manifeste : ideologie americaine affirmant la mission divine d'expansion territoriale.",
-        "2. Definir le corollaire de Roosevelt (1904) : extension de la doctrine Monroe faisant des Etats-Unis le gendarme de l'hemisphere.",
-        "3. Definir la diplomatie du dollar : politique de Taft utilisant les investissements financiers pour dominer l'Amerique centrale.",
-        "4. Associer les dates : Doctrine Monroe (1823), Traite de Paris (1898), Inauguration du canal de Panama (1914)."
+        "1823 : Proclamation de la doctrine Monroe (« L’Amérique aux Américains »). Elle écarte les puissances européennes du continent américain et servira plus tard à justifier l’hégémonie des États-Unis.",
+        "1898 : Guerre hispano-américaine et traité de Paris. Les États-Unis vainquent l’Espagne, annexent Porto Rico, Guam, les Philippines (ainsi qu’Hawaï) et placent Cuba sous tutelle, devenant une puissance impériale mondiale.",
+        "1903 : Sécession du Panama soutenue par Washington et signature du traité Hay-Bunau-Varilla. Les États-Unis obtiennent le contrôle souverain de la zone du futur canal.",
+        "1904 : Corollaire Roosevelt à la doctrine Monroe. Il légitime le droit d’intervention militaire des États-Unis (« police internationale ») en Amérique latine et dans les Caraïbes.",
+        "1914 : Inauguration du canal de Panama. Cet ouvrage stratégique relie l’Atlantique au Pacifique sous contrôle américain."
       ],
       "necessite_schema": false
     },
     {
       "numero": 2,
-      "type": "Approfondissement",
-      "titre": "Etude comparative des methodes imperialistes",
-      "enonce": "Dans un developpement structure de vingt lignes, comparez le Big Stick de Theodore Roosevelt et la diplomatie du dollar de William Howard Taft. Vous montrerez leurs differences methodologiques et leur objectif commun.",
+      "type": "Application",
+      "titre": "Définir et distinguer les notions clés",
+      "enonce": "Explique clairement, en trois à quatre lignes chacun, les concepts suivants : a) Destinée manifeste ; b) Amendement Platt ; c) Big Stick ; d) Diplomatie du dollar.",
       "corrige_etapes": [
-        "1. Introduction : presenter l'imperialisme americain du debut du XXe siecle et poser la problematique des methodes.",
-        "2. Developpement partie 1 : Analyser le Big Stick (intervention militaire, corollaire de Roosevelt, force brute).",
-        "3. Developpement partie 2 : Analyser la diplomatie du dollar (prets bancaires, rachat de dette, domination financiere).",
-        "4. Developpement partie 3 : Montrer que les deux politiques partagent le meme objectif d'hegemonie continentale et s'articulent souvent.",
-        "5. Conclusion : Bilan resumant la transition d'un imperialisme de force vers un imperialisme financier."
+        "a) Destinée manifeste : idéologie du XIXe siècle affirmant que les États-Unis ont reçu une mission providentielle pour étendre leur territoire et leurs valeurs démocratiques sur le continent américain, puis outre-mer.",
+        "b) Amendement Platt (1901) : clause imposée par Washington dans la Constitution de Cuba indépendante, donnant aux États-Unis un droit d’intervention militaire sur l’île et la concession de la base navale de Guantanamo.",
+        "c) Big Stick (« Gros Bâton ») : politique étrangère du président Théodore Roosevelt associant diplomatie ferme et recours à la force militaire pour imposer la volonté américaine en Amérique centrale et dans les Caraïbes.",
+        "d) Diplomatie du dollar : politique promue par le président William H. Taft visant à étendre l’influence américaine par les investissements privés, les prêts bancaires et le contrôle financier des États latino-américains."
       ],
       "necessite_schema": false
     },
     {
       "numero": 3,
-      "type": "Sujet_Examen",
-      "titre": "Commentaire de texte historique",
-      "enonce": "A partir de vos connaissances et d'une analyse rigoureuse, expliquez comment la guerre de 1898 contre l'Espagne constitue le basculement des Etats-Unis vers un statut de puissance imperiale mondiale, en precisant le sort des territoires conquis.",
+      "type": "Approfondissement",
+      "titre": "Comparer l’impérialisme américain et l’impérialisme européen",
+      "enonce": "À l’aide de tes connaissances sur l’impérialisme au XIXe siècle, montre en deux paragraphes organisés : 1) les points communs entre l’impérialisme américain et l’impérialisme européen en Afrique ; 2) les spécificités propres à l’impérialisme américain.",
       "corrige_etapes": [
-        "1. Contextualiser la guerre hispano-americaine (explosion du Maine, pretexte humanitaire et strategique).",
-        "2. Exposer le deroulement rapide du conflit et la defaite de l'Espagne.",
-        "3. Analyser le traite de Paris (1898) : cession de Porto Rico, de Guam, des Philippines et tutelle sur Cuba.",
-        "4. Conclure sur la fin de l'isolement americain et l'entree dans le concert des grandes puissances imperialistes mondiales."
+        "1) Points communs : comme les puissances européennes (France, Royaume-Uni, Allemagne), les États-Unis sont poussés par l’essor du capitalisme industriel (recherche de débouchés commerciaux, de matières premières et de lieux d’investissement), par des motifs stratégiques (bases navales, routes maritimes) et par une idéologie de supériorité (« Destinée manifeste » comparable à la « mission civilisatrice » européenne). Ils recourent aussi à la force militaire (Philippines, Caraïbes).",
+        "2) Spécificités américaines : contrairement aux Européens qui partagent l’Afrique en colonies administrées directement après le congrès de Berlin, les États-Unis n’annexent que quelques territoires insulaires (Porto Rico, Philippines, Hawaï, Guam). En Amérique latine, ils privilégient un impérialisme indirect ou économique (diplomatie du dollar, contrôle des douanes, grandes compagnies comme la United Fruit), appuyé par des interventions militaires ponctuelles (Big Stick) sur des États restés officiellement indépendants."
       ],
-      "necessite_schema": true,
-      "description_schema": "Carte geographique stylisee montrant les flux d'expansion americaine de 1898 dans les Caraibes et le Pacifique, incluant Cuba, Porto Rico et les Philippines."
+      "necessite_schema": false
     },
     {
       "numero": 4,
-      "type": "Application",
-      "titre": "Le role strategique du canal de Panama",
-      "enonce": "Repondez aux questions suivantes : A quel interet economique et militaire repondait le percement du canal de Panama ? Quel role les Etats-Unis ont-ils joue dans l'independance du Panama en 1903 ?",
+      "type": "Approfondissement",
+      "titre": "L’affaire du canal de Panama : enjeux et conséquences",
+      "enonce": "Rédige une réponse construite expliquant pourquoi les États-Unis tenaient tant à contrôler le canal de Panama, comment ils y sont parvenus en 1903 et quelles réactions cela a suscitées en Amérique latine.",
       "corrige_etapes": [
-        "1. Interet economique et militaire : relier rapidement les deux oceans pour accelerer le commerce international et permettre le redploiement rapide de la marine de guerre (US Navy).",
-        "2. Role en 1903 : soutien militaire et diplomatique a la revolte des separatistes panameens contre la Colombie pour obtenir le controle de la zone du canal."
+        "1) Enjeux stratégiques et commerciaux : depuis 1898, les États-Unis possèdent des intérêts dans deux océans (Atlantique/Caraïbes et Pacifique). Percer l’isthme de Panama réduit considérablement la distance maritime entre New York et San Francisco, favorise le commerce vers l’Asie et permet à la marine de guerre américaine de transférer rapidement ses navires.",
+        "2) Méthode employée en 1903 : devant le refus du Sénat colombien de ratifier l’accord proposé par Washington, le président Théodore Roosevelt encourage la sécession de la province de Panama, envoie des navires de guerre bloquer l’armée colombienne, reconnaît immédiatement le nouvel État panaméen et signe le traité Hay-Bunau-Varilla qui cède aux États-Unis la souveraineté sur la zone du canal.",
+        "3) Réactions en Amérique latine : ce coup de force révèle le visage brutal du Big Stick, suscite la colère de la Colombie et renforce la méfiance ainsi que le sentiment anti-impérialiste dans toute l’Amérique latine face au « colosse du Nord »."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "Dissertation type BFEM : Causes et manifestations de l’impérialisme américain",
+      "enonce": "Sujet de dissertation (BFEM) : « À partir de la fin du XIXe siècle, les États-Unis s’engagent dans une vigoureuse politique impérialiste. » Après avoir expliqué les fondements de cet impérialisme, analysez ses principales formes et manifestations jusqu’en 1914.",
+      "corrige_etapes": [
+        "Analyse du sujet : le sujet porte sur les origines (économiques, idéologiques, stratégiques) puis sur les formes (militaire/Big Stick, financière/diplomatie du dollar) et les réalisations concrètes (1898, Caraïbes, Pacifique, canal de Panama) de l’impérialisme américain de la fin du XIXe siècle à 1914.",
+        "Introduction rédigée : Longtemps absorbés par la conquête de leur propre espace continental, les États-Unis achèvent la marche vers l’Ouest en 1890 et s’affirment comme la première puissance industrielle mondiale. Dès la fin du XIXe siècle, ils se lancent à leur tour dans une politique d’expansion extérieure, à l’image des grandes puissances européennes. Dès lors, quels sont les fondements de l’impérialisme américain et sous quelles formes concrètes se manifeste-t-il jusqu’en 1914 ? Nous analyserons d’abord les causes économiques et idéologiques de cette expansion, avant d’étudier ses manifestations territoriales, militaires et financières.",
+        "Développement — Partie I (Les fondements de l’impérialisme américain) : 1) Causes économiques : surproduction industrielle et agricole nécessitant de nouveaux marchés, recherche de matières premières tropicales et exportation de capitaux. 2) Causes idéologiques : la Destinée manifeste (mission providentielle de civilisation) et la réinterprétation hégémonique de la doctrine Monroe de 1823. 3) Causes stratégiques : théories navales de l’amiral Mahan prônant la maîtrise des mers et l’acquisition de bases navales. Transition : Forts de cette puissance économique et de ces justifications idéologiques, les États-Unis passent rapidement à l’action outre-mer à partir de 1898.",
+        "Développement — Partie II (Les formes et manifestations jusqu’en 1914) : 1) Le tournant militaire de 1898 : victoire sur l’Espagne (explosion du Maine), traité de Paris donnant Porto Rico, Guam et les Philippines, annexion d’Hawaï, protectorat de fait sur Cuba (amendement Platt, 1901) et politique de la « Porte ouverte » en Chine (1899). 2) Le Big Stick et le canal de Panama : Corollaire Roosevelt (1904) légitimant les interventions armées dans les Caraïbes ; sécession du Panama (1903) et inauguration du canal en 1914. 3) La diplomatie du dollar : sous William H. Taft, prise de contrôle financière (prêts, douanes, grandes compagnies comme la United Fruit) créant une forte dépendance en Amérique centrale.",
+        "Conclusion rédigée : Ainsi, entre la fin du XIXe siècle et 1914, l’impérialisme américain combine des ressorts économiques puissants, des justifications idéologiques anciennes et des méthodes originales mêlant intervention militaire (Big Stick) et pénétration financière (diplomatie du dollar). À la veille de la Première Guerre mondiale, les États-Unis dominent les Caraïbes et pèsent sur le Pacifique. Cette puissance économique et stratégique nouvelle va bientôt leur permettre de jouer un rôle décisif dans le premier conflit mondial."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Commentaire de texte historique type BFEM : Le Corollaire Roosevelt (1904)",
+      "enonce": "Document : « Tout pays dont le peuple se conduit bien peut compter sur notre amitié cordiale. Si une nation montre qu’elle sait agir avec une efficacité raisonnable et avec décence en matière sociale et politique, si elle maintient l’ordre et paie ses obligations, elle n’a à craindre aucune ingérence des États-Unis. Une mauvaise conduite chronique ou une impuissance qui aboutit à un relâchement général des liens de la société civilisée peut, en Amérique comme ailleurs, nécessiter finalement l’intervention d’une nation civilisée ; et, dans l’hémisphère occidental, l’adhésion des États-Unis à la doctrine Monroe peut forcer les États-Unis, même à contrecœur, dans des cas flagrants de mauvaise conduite ou d’impuissance, à exercer un pouvoir de police internationale. » — Théodore Roosevelt, Message au Congrès, 6 décembre 1904.\n\nConsignes :\n1. Présente le document (nature, auteur, date, contexte historique).\n2. Explique comment Théodore Roosevelt détourne la doctrine Monroe dans ce texte.\n3. Donne deux exemples concrets d’application de ce « pouvoir de police internationale » en Amérique latine et dans les Caraïbes, puis montre la portée historique de ce texte.",
+      "corrige_etapes": [
+        "1. Présentation et contexte : Il s’agit d’un extrait du message annuel au Congrès prononcé le 6 décembre 1904 par le président américain Théodore Roosevelt (en fonction de 1901 à 1909). Ce texte, célèbre sous le nom de « Corollaire Roosevelt », intervient dans le contexte de l’affirmation impérialiste des États-Unis après la guerre de 1898 et la sécession du Panama (1903), alors que des États européens menaçaient d’intervenir en Amérique latine (Venezuela, République dominicaine) pour recouvrer des dettes.",
+        "2. Détournement de la doctrine Monroe : En 1823, la doctrine Monroe avait un caractère défensif : elle visait à empêcher les Européens de recoloniser les Amériques. Ici, Roosevelt la transforme en droit d’ingérence américain : il affirme que si un État latino-américain connaît des troubles (« mauvaise conduite chronique ») ou ne paie pas ses dettes (« paie ses obligations »), les États-Unis doivent intervenir eux-mêmes comme « police internationale » afin d’éviter toute intervention européenne. Le ton paternaliste (« nation civilisée », « se conduit bien ») justifie moralement la politique du Big Stick.",
+        "3. Exemples d’application et portée historique : Ce texte est immédiatement appliqué en République dominicaine (contrôle des douanes en 1905 puis occupation), à Cuba (interventions au titre de l’amendement Platt), au Nicaragua (interventions dès 1909-1912) et en Haïti (occupation de 1915 à 1934). Portée historique : le Corollaire Roosevelt officialise la tutelle militaire et politique de Washington sur l’Amérique centrale et les Caraïbes, nourrissant durablement un fort sentiment anti-impérialiste en Amérique latine."
       ],
       "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "Quel concept ideologique justifie l'expansion territoriale des Etats-Unis au XIXe siecle ?",
+      "question": "En quelle année la doctrine Monroe est-elle proclamée ?",
       "options": [
-        "La doctrine Monroe",
-        "La Destinee manifeste",
-        "Le Big Stick",
-        "La Porte ouverte"
-      ],
-      "correctIndex": 1,
-      "explanation": "La Destinee manifeste est le mythe religieux et politique qui attribue aux Etats-Unis la mission divine d'etendre leur territoire."
-    },
-    {
-      "question": "En quelle annee se deroule la guerre hispano-americaine qui consacre l'emergence imperiale des Etats-Unis ?",
-      "options": [
+        "1776",
         "1823",
-        "1898",
-        "1904",
-        "1914"
+        "1865",
+        "1898"
       ],
       "correctIndex": 1,
-      "explanation": "La guerre de 1898 oppose les Etats-Unis a l'Espagne et se solde par la perte des dernieres colonies espagnoles au profit de Washington."
+      "explanation": "Le président James Monroe énonce sa doctrine le 2 décembre 1823 devant le Congrès."
     },
     {
-      "question": "Quel president americain est associe a la politique du 'Big Stick' ?",
+      "question": "Que signifie l’expression « Destinée manifeste » ?",
       "options": [
-        "William McKinley",
-        "Theodore Roosevelt",
-        "William Howard Taft",
-        "John Hay"
+        "Le refus absolu de toute expansion hors d’Amérique du Nord",
+        "La croyance en une mission providentielle des États-Unis pour étendre leur territoire et leurs valeurs",
+        "L’alliance militaire entre les États-Unis et l’Espagne",
+        "Un programme d’aide financière à l’Europe"
       ],
       "correctIndex": 1,
-      "explanation": "Theodore Roosevelt est l'artisan du Big Stick, consistant a utiliser la force militaire pour imposer les interets americains dans les Caraibes."
+      "explanation": "La Destinée manifeste légitime l’expansion continentale puis outre-mer comme une mission voulue par la Providence."
     },
     {
-      "question": "Quel territoire n'est PAS acquis par les Etats-Unis lors du traite de Paris de 1898 ?",
+      "question": "Quel événement déclenche la guerre hispano-américaine en 1898 ?",
       "options": [
-        "Les Philippines",
+        "L’attaque de Pearl Harbor",
+        "L’explosion du cuirassé USS Maine dans le port de La Havane",
+        "Le blocage du canal de Suez",
+        "L’invasion du Mexique par l’Espagne"
+      ],
+      "correctIndex": 1,
+      "explanation": "L’explosion du cuirassé Maine à La Havane en février 1898 sert de prétexte à la déclaration de guerre contre l’Espagne."
+    },
+    {
+      "question": "Quel traité met fin à la guerre hispano-américaine en décembre 1898 ?",
+      "options": [
+        "Le traité de Versailles",
+        "Le traité de Paris",
+        "Le traité de Brest-Litovsk",
+        "Le traité de Nankin"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le traité de Paris (10 décembre 1898) acte la cession de Porto Rico, Guam et des Philippines aux États-Unis."
+    },
+    {
+      "question": "Lequel de ces territoires n’est PAS acquis ou placé sous tutelle américaine en 1898 ?",
+      "options": [
         "Porto Rico",
-        "Le Panama",
-        "Guam"
+        "Les Philippines",
+        "Hawaï",
+        "Le Brésil"
       ],
-      "correctIndex": 2,
-      "explanation": "Le Panama obtient sa secession en 1903 grace a l'appui des Etats-Unis, mais il n'est pas conquis lors du traite de Paris de 1898."
+      "correctIndex": 3,
+      "explanation": "Le Brésil est un État indépendant d’Amérique du Sud et n’est pas acquis par les États-Unis en 1898."
     },
     {
-      "question": "Que signifie la 'diplomatie du dollar' mise en place par le president Taft ?",
+      "question": "Quel est l’effet principal de l’amendement Platt (1901) à Cuba ?",
       "options": [
-        "Substituer les interventions militaires par des investissements et des prets financiers",
-        "Instaurer une monnaie unique dans toute l'Amerique latine",
-        "Rembourser integralement la dette exterieure de l'Europe",
-        "Interdire tout commerce avec les pays europeens"
+        "Accorder à Cuba une souveraineté totale sans aucune ingérence",
+        "Donner aux États-Unis un droit d’intervention militaire à Cuba et la base de Guantanamo",
+        "Rendre Cuba à la couronne espagnole",
+        "Créer une monnaie commune entre Cuba et le Mexique"
       ],
-      "correctIndex": 0,
-      "explanation": "La diplomatie du dollar utilise la puissance financiere des banques americaines pour subordonner les pays d'Amerique centrale."
+      "correctIndex": 1,
+      "explanation": "L’amendement Platt impose un véritable protectorat de fait américain sur Cuba."
     },
     {
-      "question": "Quel est l'objectif principal de la politique de la 'Porte ouverte' en Chine ?",
+      "question": "À quel président américain associe-t-on la politique du Big Stick (« Gros Bâton ») ?",
       "options": [
-        "Coloniser militairement le territoire chinois",
-        "Imposer le christianisme a toute la population chinoise",
-        "Garantir un acces commercial egal a toutes les puissances sans monopole",
-        "Soutenir la dynastie Qing contre les revolutions"
+        "Abraham Lincoln",
+        "Théodore Roosevelt",
+        "Franklin D. Roosevelt",
+        "William McKinley"
+      ],
+      "correctIndex": 1,
+      "explanation": "Théodore Roosevelt (1901-1909) théorise et applique la politique du Big Stick et son Corollaire de 1904."
+    },
+    {
+      "question": "Quel rôle les États-Unis s’attribuent-ils dans le Corollaire Roosevelt de 1904 ?",
+      "options": [
+        "Celui de simple observateur neutre",
+        "Celui d’un pouvoir de police internationale en Amérique latine et dans les Caraïbes",
+        "Celui de médiateur en Afrique australe",
+        "Celui de membre de la Triple Alliance"
+      ],
+      "correctIndex": 1,
+      "explanation": "Roosevelt affirme le droit d’intervention américaine pour maintenir l’ordre et garantir le paiement des dettes."
+    },
+    {
+      "question": "Sur quoi repose principalement la « diplomatie du dollar » promue par William H. Taft ?",
+      "options": [
+        "L’isolement commercial total des États-Unis",
+        "Les prêts bancaires, investissements privés et le contrôle financier des pays voisins",
+        "La suppression de la marine de guerre américaine",
+        "La colonisation directe de l’Europe occidentale"
+      ],
+      "correctIndex": 1,
+      "explanation": "La diplomatie du dollar cherche à « substituer les dollars aux balles » pour dominer économiquement l’Amérique latine."
+    },
+    {
+      "question": "De quel pays la province de Panama fait-elle sécession en 1903 avec l’appui des États-Unis ?",
+      "options": [
+        "Le Mexique",
+        "Le Venezuela",
+        "La Colombie",
+        "Le Pérou"
       ],
       "correctIndex": 2,
-      "explanation": "La politique de la Porte ouverte exige l'egalite des droits commerciaux pour toutes les nations sur le marche chinois."
+      "explanation": "Devant le refus du Sénat colombien, Washington soutient l’indépendance du Panama en novembre 1903."
+    },
+    {
+      "question": "En quelle année le canal de Panama est-il inauguré ?",
+      "options": [
+        "1898",
+        "1903",
+        "1914",
+        "1929"
+      ],
+      "correctIndex": 2,
+      "explanation": "Le canal de Panama est ouvert à la navigation le 15 août 1914."
+    },
+    {
+      "question": "Qu’est-ce que la politique de la « Porte ouverte » (1899) défendue par les États-Unis ?",
+      "options": [
+        "La libre immigration européenne vers le Canada",
+        "L’égalité d’accès commercial de toutes les puissances au marché chinois",
+        "L’ouverture des frontières entre les États-Unis et le Mexique",
+        "La fermeture des ports japonais au commerce occidental"
+      ],
+      "correctIndex": 1,
+      "explanation": "Par la politique de la « Porte ouverte », les États-Unis exigent de pouvoir commercer librement en Chine sans être exclus par les zones d’influence européennes."
     }
   ],
   "fiche_memo": [
-    "1823 : Publication de la doctrine Monroe (l'America aux Americains).",
-    "1898 : Guerre hispano-americaine et traite de Paris (conquete des Philippines, de Porto Rico et de Guam).",
-    "1903 : Secession du Panama soutenue par les Etats-Unis pour controler la zone du canal.",
-    "1904 : Corollaire de Roosevelt a la doctrine Monroe (role autoproclame de gendarme international).",
-    "1909-1913 : Mise en oeuvre de la diplomatie du dollar par le president Taft.",
-    "1914 : Inauguration officielle du canal de Panama."
+    "1823 : Doctrine Monroe (« L’Amérique aux Américains »), réinterprétée plus tard pour justifier l’hégémonie américaine.",
+    "Destinée manifeste : idéologie d’une mission providentielle légitimant l’expansion territoriale et culturelle.",
+    "1898 : Guerre hispano-américaine (explosion du Maine) et traité de Paris : acquisition de Porto Rico, Guam, Philippines ; annexion d’Hawaï ; tutelle sur Cuba (amendement Platt, 1901).",
+    "1899 : Politique de la « Porte ouverte » (Open Door) pour accéder au marché chinois.",
+    "1903 : Sécession du Panama soutenue par Washington et traité Hay-Bunau-Varilla ; 1914 : inauguration du canal de Panama.",
+    "1904 : Corollaire Roosevelt et politique du Big Stick (« Gros Bâton ») : droit de police internationale dans les Caraïbes.",
+    "1909-1913 : Diplomatie du dollar (William H. Taft) : domination par les capitaux, emprunts et compagnies privées (United Fruit).",
+    "Conséquences : affirmation mondiale des États-Unis, dépendance économique latino-américaine et résistances nationalistes."
   ],
   "lexique": [
     {
-      "terme": "Destinee manifeste",
-      "definition": "Ideologie americaine du XIXe siecle fondant l'expansion territoriale sur une mission divine civilisatrice."
+      "terme": "Impérialisme",
+      "definition": "Politique d’expansion par laquelle une grande puissance étend sa domination politique, militaire, économique ou culturelle sur d’autres territoires."
     },
     {
       "terme": "Doctrine Monroe",
-      "definition": "Principe de politique etrangere (1823) s'opposant a toute nouvelle colonisation europeenne sur le continent americain."
+      "definition": "Principe formulé en 1823 par le président James Monroe s’opposant à toute nouvelle intervention européenne en Amérique, puis utilisé pour justifier la tutelle des États-Unis."
+    },
+    {
+      "terme": "Destinée manifeste",
+      "definition": "Idéologie affirmant que les États-Unis ont reçu de la Providence la mission d’étendre leur modèle politique et leur territoire."
     },
     {
       "terme": "Big Stick",
-      "definition": "Politique etrangere de Theodore Roosevelt associant la diplomatie a la menace permanente de la force militaire."
+      "definition": "Expression (« Gros Bâton ») désignant la politique d’interventionnisme militaire et de fermeté diplomatique du président Théodore Roosevelt."
+    },
+    {
+      "terme": "Corollaire Roosevelt",
+      "definition": "Ajout de 1904 à la doctrine Monroe attribuant aux États-Unis un rôle de police internationale sur le continent américain."
     },
     {
       "terme": "Diplomatie du dollar",
-      "definition": "Politique utilisant les investissements financiers et la dette pour exercer un controle economique sur l'Amerique latine."
+      "definition": "Stratégie promue par le président Taft consistant à étendre l’influence américaine par les investissements privés, les prêts et le contrôle financier."
     },
     {
-      "terme": "Porte ouverte",
-      "definition": "Doctrine commerciale exigeant l'egalite d'acces economique au marche chinois pour toutes les puissances."
+      "terme": "Amendement Platt",
+      "definition": "Clause imposée en 1901 à Cuba autorisant les États-Unis à intervenir militairement dans l’île et leur concédant la base navale de Guantanamo."
     },
     {
-      "terme": "Imperialisme",
-      "definition": "Politique d'expansion par laquelle un Etat etend sa domination politique, economique ou militaire sur d'autres nations."
+      "terme": "Politique de la Porte ouverte",
+      "definition": "Principe défendu par les États-Unis dès 1899 exigeant la liberté de commerce pour toutes les puissances en Chine."
+    },
+    {
+      "terme": "République bananière",
+      "definition": "Expression désignant un pays d’Amérique centrale officiellement indépendant mais dominé économiquement et politiquement par de grandes compagnies américaines comme la United Fruit."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Idéologie",
+      "front": "Quels sont les deux piliers idéologiques de l’impérialisme américain ?",
+      "back": "La Destinée manifeste (mission providentielle d’expansion) et la doctrine Monroe (1823), réinterprétée pour faire des Amériques la zone réservée des États-Unis."
+    },
+    {
+      "tag": "Date clé",
+      "front": "Qu’apporte la guerre hispano-américaine de 1898 aux États-Unis ?",
+      "back": "Par le traité de Paris, les États-Unis acquièrent Porto Rico, Guam et les Philippines, placent Cuba sous tutelle et s’affirment comme puissance impériale mondiale."
+    },
+    {
+      "tag": "Méthode",
+      "front": "Que signifie la politique du Big Stick (Théodore Roosevelt) ?",
+      "back": "« Parle doucement et porte un gros bâton » : s’appuyer sur la force militaire et le Corollaire Roosevelt (1904) pour jouer le rôle de police internationale en Amérique latine."
+    },
+    {
+      "tag": "Économie",
+      "front": "En quoi consiste la diplomatie du dollar de William H. Taft ?",
+      "back": "Substituer les dollars aux balles : dominer les pays voisins grâce aux prêts bancaires, au contrôle des douanes et aux investissements des firmes américaines."
+    },
+    {
+      "tag": "Stratégie",
+      "front": "Comment les États-Unis obtiennent-ils le contrôle du canal de Panama ?",
+      "back": "En soutenant la sécession du Panama contre la Colombie en 1903, puis en signant le traité Hay-Bunau-Varilla ; le canal est inauguré en 1914."
+    },
+    {
+      "tag": "Asie",
+      "front": "Quel est l’objectif de la politique de la « Porte ouverte » (1899) ?",
+      "back": "Empêcher le démembrement exclusif de la Chine par les Européens et garantir aux produits américains un accès libre au marché chinois."
     }
   ],
   "metadata_future": {
     "wolof_pret": false
-  },
-  "partie": "Programme officiel",
-  "resume_court": "Etude approfondie de l'imperialisme americain de la fin du XIXe siecle au debut du XXe siecle, abordant la Destinee manifeste, la guerre de 1898, le Big Stick de Theodore Roosevelt, le canal de Panama et la diplomatie du dollar."
+  }
 }

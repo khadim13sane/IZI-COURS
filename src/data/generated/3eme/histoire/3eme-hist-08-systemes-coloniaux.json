@@ -1,206 +1,435 @@
 {
   "id": "3eme-hist-08-systemes-coloniaux",
   "niveau": "3eme",
-  "serie": "Tronc Commun",
+  "serie": "Collège — BFEM",
   "matiere": "histoire",
   "numero_chapitre": 8,
   "titre_chapitre": "Les systèmes coloniaux (exemples français et britannique)",
   "duree_heures": 4,
+  "partie": "Partie 2 : L’impérialisme en Afrique",
+  "resume_court": "Étude comparée des systèmes coloniaux français (administration directe, AOF/AEF, indigénat, Quatre Communes du Sénégal) et britannique (Indirect Rule de Lord Lugard), suivie de l’analyse du pacte colonial et des mutations sociales et culturelles.",
   "objectifs_pedagogiques": [
-    "Comparer l'administration directe française et l'Indirect Rule britannique",
-    "Expliquer les mécanismes économiques du pacte colonial",
-    "Analyser les conséquences sociales et culturelles de la domination coloniale"
+    "Décrire l’organisation de l’administration directe française en Afrique (AOF, AEF, commandants de cercle, code de l’indigénat) et la spécificité des Quatre Communes du Sénégal.",
+    "Expliquer le fonctionnement et les objectifs de l’Indirect Rule britannique théorisé par Lord Lugard.",
+    "Analyser les mécanismes de l’exploitation économique coloniale : pacte colonial, économie de traite, impôt de capitation et travail forcé.",
+    "Identifier les transformations sociales et culturelles engendrées par la colonisation (élite scolarisée, École William Ponty, urbanisation, acculturation).",
+    "Comparer rigoureusement les deux systèmes coloniaux dans un devoir structuré de type BFEM."
   ],
   "prerequis": [
-    "La conférence de Berlin et le partage de l'Afrique",
-    "La résistance africaine à la conquête coloniale"
+    "Le partage colonial de l’Afrique issu de la conférence de Berlin (1884-1885).",
+    "L’issue militaire des résistances africaines et l’installation de la souveraineté européenne.",
+    "Les besoins économiques des puissances industrielles européennes (matières premières et débouchés)."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Quelle ville était la capitale fédérale de l’Afrique Occidentale Française (AOF) à partir de 1902 ?",
+      "options": [
+        "Abidjan",
+        "Bamako",
+        "Dakar",
+        "Conakry"
+      ],
+      "correctIndex": 2,
+      "explanation": "Dakar devient le siège du Gouverneur général de l’AOF en 1902, succédant à Saint-Louis, et joue le rôle de capitale administrative et portuaire."
+    },
+    {
+      "question": "Quel administrateur britannique a théorisé le système de l’Indirect Rule ?",
+      "options": [
+        "Jules Ferry",
+        "Lord Lugard",
+        "Louis Faidherbe",
+        "Otto von Bismarck"
+      ],
+      "correctIndex": 1,
+      "explanation": "Lord Frederick Lugard a théorisé et appliqué l’Indirect Rule au Nigeria avant son extension à d’autres colonies britanniques."
+    },
+    {
+      "question": "Quelle culture d’exportation a dominé l’économie coloniale du Sénégal ?",
+      "options": [
+        "Le cacao",
+        "Le café",
+        "L’arachide",
+        "Le caoutchouc"
+      ],
+      "correctIndex": 2,
+      "explanation": "Dans le cadre de l’économie de traite, la France a spécialisé le Sénégal dans la monoculture de l’arachide pour alimenter les huileries métropolitaines."
+    }
   ],
   "sections": [
     {
-      "titre": "1. L'administration directe française vs l'Indirect Rule britannique",
+      "titre": "1. Le système colonial français : administration directe, AOF/AEF et Quatre Communes",
       "explication_complete": [
-        "La mise en place de la domination européenne sur le continent africain à la fin du XIXe siècle a nécessité l'organisation de systèmes administratifs destinés à contrôler les populations et les territoires conquis. Deux modèles principaux se sont affrontés et ont structuré la gestion coloniale : l'administration directe française et l'Indirect Rule britannique.",
-        "Le modèle français repose sur le principe de l'assimilation, qui évoluera plus tard vers l'association. Dans les colonies françaises, regroupées au sein de grands ensembles comme l'Afrique Occidentale Française (AOF) et l'Afrique Équatoriale Française (AEF), l'administration est centralisée. Le pouvoir suprême est exercé depuis Paris par le ministère des Colonies, relayé sur place par le gouverneur général établi à Dakar. Les territoires sont divisés en cercles administrés par des fonctionnaires coloniaux européens, les commandants de cercle. Ce système se caractérise par l'absence d'autonomie des autorités traditionnelles, souvent réduites au rôle de simples exécutants, et par l'application du régime de l'indigénat, un code d'exception privant les populations locales de leurs droits fondamentaux et instaurant des punitions arbitraires.",
-        "À l'inverse, le modèle britannique de l'Indirect Rule (administration indirecte), théorisé par Lord Lugard au Nigeria, privilégie la gestion des affaires locales par l'intermédiaire des chefs traditionnels et des structures coutumières existantes. Les Britanniques n'imposent pas directement leur culture juridique ou administrative. Ils maintiennent les rois et chefs locaux sur leurs trônes, mais sous la supervision étroite de résidents ou de commissaires britanniques. Ce système permet à la Grande-Bretagne de réduire les coûts financiers et humains de l'administration coloniale tout en s'assurant la soumission des populations par le biais de figures d'autorité qu'elles respectent déjà traditionnellement."
+        "Après la conquête, la France organise son empire africain selon un modèle très centralisé appelé administration directe, inspiré au départ par la doctrine de l’assimilation (faire des colonisés des Français par la langue, les lois et la culture), puis assoupli vers une politique d’association. Les territoires sont regroupés en deux vastes fédérations : l’Afrique Occidentale Française (AOF), créée en 1895 avec Dakar pour capitale fédérale dès 1902 (regroupant Sénégal, Soudan français, Guinée, Côte d’Ivoire, Dahomey, Niger, Haute-Volta et Mauritanie), et l’Afrique Équatoriale Française (AEF), créée en 1910 avec Brazzaville pour capitale.",
+        "La pyramide administrative est strictement hiérarchisée : au sommet se trouve le ministre des Colonies à Paris ; sur place, le Gouverneur général dirige la fédération, secondé dans chaque territoire par un lieutenant-gouverneur. Chaque colonie est découpée en cercles confiés à des fonctionnaires européens tout-puissants, les commandants de cercle, assistés de chefs de canton et de chefs de village africains choisis ou révoqués par l’administration. Dans ce système, les souverains traditionnels perdent leur indépendance et deviennent de simples auxiliaires chargés de lever l’impôt et de recruter la main-d’œuvre.",
+        "L’immense majorité des Africains relève du statut de « sujets français » soumis au code de l’indigénat (1887-1946), un régime d’exception qui les prive de droits politiques et permet au commandant de cercle d’infliger sans procès amendes, peines de prison et corvées. Le Sénégal présente toutefois une exception historique unique en Afrique noire : les Quatre Communes (Saint-Louis, Gorée, Dakar et Rufisque), dont les habitants originaires bénéficient de droits civiques et élisent un député à l’Assemblée nationale française. En 1914, Blaise Diagne devient ainsi le premier député noir africain au Parlement français et obtient en 1916 les lois confirmant la citoyenneté française des originaires des Quatre Communes."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "Caracteristique fondamentale de l'administration directe",
-          "contenu": "L'administration directe française nie les souverainetés locales et impose un encadrement bureaucratique rigide géré par des fonctionnaires européens, appliquant le code de l'indigénat."
-        },
-        {
-          "type": "METHODE",
-          "titre": "Comparer deux systemes administratifs",
-          "contenu": "Pour réussir une comparaison en histoire au BFEM, il faut structurer l'analyse autour de trois axes : le principe politique de base (assimilation vs association/gouvernance indirecte), les agents d'exécution (fonctionnaires français vs chefs traditionnels) et le coût/impact sur les structures locales."
-        }
-      ]
-    },
-    {
-      "titre": "2. L'exploitation economique : le pacte colonial",
-      "explication_complete": [
-        "Le pacte colonial constitue le fondement de l'organisation économique des empires coloniaux. Il s'agit d'un système d'échanges inégaux et exclusifs établi entre la métropole et ses colonies. Selon ce principe, la colonie a pour unique vocation économique de fournir des matières premières et des produits agricoles à la métropole à bas prix, tout en constituant un marché exclusif pour l'écoulement des produits manufacturés de cette même métropole, à l'abri de toute concurrence étrangère.",
-        "Pour contraindre les populations locales à produire pour l'exportation plutôt que pour leur subsistance, les administrations coloniales ont mis en place des mécanismes coercitifs redoutables. L'impôt de capitation, un impôt personnel et obligatoire exigé en monnaie coloniale, a obligé les paysans africains à cultiver des produits de rente (arachide au Sénégal, coton, cacao) pour obtenir du numéraire. Parallèlement, le travail forcé a été institutionnalisé pour la réalisation des grands travaux d'infrastructure, tels que la construction du chemin de fer Dakar-Niger ou l'aménagement du port de Dakar.",
-        "Cette orientation exclusive vers l'économie de traite a profondément désarticulé les économies traditionnelles locales. Elle a entraîné la dépendance de pays entiers vis-à-vis d'une culture unique d'exportation, rendant les colonies extrêmement vulnérables aux fluctuations des cours mondiaux des matières premières."
-      ],
-      "encadres": [
-        {
-          "type": "EXEMPLE_RESOLU",
-          "titre": "Le cas de l'economie arachidiere au Senegal",
-          "contenu": "Au Sénégal, le pacte colonial s'est traduit par la spécialisation de la région du Sine-Saloum et du Baol dans la culture intensive de l'arachide. Les maisons de commerce françaises (Buhan et Teisseire, Maurel et Prom) fixaient les prix d'achat aux producteurs sénégalais et revendaient les produits finis importés, organisant ainsi un pillage systématique des ressources."
+          "titre": "Les trois piliers de l’administration directe française",
+          "contenu": "Centralisation depuis Paris (ministère des Colonies et Gouverneur général), encadrement par des fonctionnaires européens (commandants de cercle) et régime juridique discriminatoire (code de l’indigénat pour les sujets)."
         },
         {
           "type": "ATTENTION",
-          "titre": "Confusion frequente sur le travail force",
-          "contenu": "Ne pas confondre le travail forcé (prestation obligatoire non rémunérée pour des chantiers d'intérêt public ou colonial) avec le salariat agricole libre qui émerge timidement vers la fin de la période coloniale."
+          "titre": "Bien distinguer « sujets » et « citoyens » au Sénégal",
+          "contenu": "Ne généralisez pas le statut des Quatre Communes à tout le Sénégal : jusqu’en 1946, seule une minorité urbaine (les originaires de Saint-Louis, Gorée, Dakar et Rufisque) avait le statut de citoyen ; l’écrasante majorité des Sénégalais des protectorats restait soumise au code de l’indigénat."
         }
-      ]
+      ],
+      "formules": []
     },
     {
-      "titre": "3. Transformations sociales et culturelles",
+      "titre": "2. Le système colonial britannique : l’Indirect Rule de Lord Lugard",
       "explication_complete": [
-        "La domination coloniale a provoqué des bouleversements profonds dans la structure des sociétés africaines. L'introduction de l'économie de marché et de l'administration européenne a favorisé l'émergence de nouvelles classes sociales. Dans les colonies françaises, une petite élite d'indigènes, les 'assimilés' ou 'évolués', a bénéficié de l'accès à l'instruction occidentale dans des établissements prestigieux comme l'École William Ponty. Cette élite urbaine, bien que marginalisée par le racisme colonial, jouera un rôle déterminant dans la prise de conscience politique et la future lutte pour l'indépendance.",
-        "Sur le plan culturel, la politique d'acculturation s'est manifestée par la généralisation de l'école européenne et l'introduction des langues métropolitaines, au détriment des langues et des cultures locales. Les missions chrétiennes (catholiques et protestantes), souvent associées à l'œuvre civilisatrice de l'État colonial, ont mené une intense campagne d'évangélisation, modifiant durablement le paysage religieux aux côtés de l'islam qui, lui aussi, a connu des dynamiques d'expansion complexes face au pouvoir colonial.",
-        "Enfin, la société traditionnelle, fondée sur la solidarité clanique et la gérontocratie, a été ébranlée par l'exode rural vers les grands centres urbains en construction comme Dakar, Saint-Louis ou Thiès. Ces villes coloniales ségréguées ont vu naître un prolétariat urbain confronté à la précarité et aux discriminations raciales et sociales quotidiennes."
+        "Contrairement au centralisme juridique français, la Grande-Bretagne adopte une approche plus pragmatique et décentralisée appelée Indirect Rule (administration indirecte). Théorisée par Lord Frederick Lugard dans son ouvrage The Dual Mandate (1922) à partir de son expérience dans le nord du Nigeria, cette doctrine part d’un constat simple : administrer directement un immense empire coûte trop cher en argent et en fonctionnaires européens. Il est donc plus efficace de gouverner les populations par l’intermédiaire de leurs propres autorités et institutions traditionnelles.",
+        "Dans la pratique, les Britanniques maintiennent en place les émirs, rois, sultans et chefs coutumiers (comme les émirs haoussa-peuls du Nigeria du Nord ou le Kabaka du Bouganda), qui conservent leurs tribunaux coutumiers, leur trésorerie locale (Native Treasury) et leur police locale pour gérer les affaires courantes. Toutefois, cette autonomie reste strictement encadrée : un fonctionnaire britannique, le Résident ou Commissaire de district, supervise les chefs, contrôle le budget, interdit les pratiques jugées contraires aux intérêts britanniques et peut déposer tout chef qui désobéit. Le pouvoir réel et la souveraineté suprême restent donc fermement entre les mains de la Couronne britannique.",
+        "Par ailleurs, l’Empire britannique varie ses statuts selon les territoires : colonies de la Couronne (comme la Gold Coast ou la Sierra Leone), protectorats (Nigeria, Ouganda) et colonies de peuplement disposant d’une large autonomie pour les colons blancs (Afrique du Sud, Rhodésie du Sud, Kenya). Sur le plan culturel, l’Indirect Rule ne cherche pas à assimiler les Africains à la culture britannique : elle tolère les langues locales dans l’enseignement primaire et maintient une séparation sociale marquée entre colonisateurs et colonisés."
+      ],
+      "encadres": [
+        {
+          "type": "METHODE",
+          "titre": "Comparer administration directe et Indirect Rule au BFEM",
+          "contenu": "Pour comparer efficacement les deux modèles, utilisez quatre critères : 1) le principe (centralisation/assimilation vs pragmatisme/autonomie locale) ; 2) la place des chefs traditionnels (subordonnés révocables vs intermédiaires maintenus) ; 3) le coût administratif (élevé vs réduit) ; 4) le résultat final (dans les deux cas, la souveraineté appartient au colonisateur)."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Les limites de l’Indirect Rule",
+          "contenu": "Là où il n’existait pas de royaumes centralisés (par exemple chez les Igbo du sud-est du Nigeria), les Britanniques ont dû inventer des « chefs à brevet » (warrant chiefs) sans légitimité coutumière, provoquant de vives résistances populaires comme la révolte des femmes d’Aba en 1929."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "3. L’exploitation économique : le pacte colonial et l’économie de traite",
+      "explication_complete": [
+        "Qu’elle soit française ou britannique, la colonisation poursuit un objectif économique fondamental : le pacte colonial. Ce système d’échanges inégaux et exclusifs assigne à la colonie un double rôle : fournir à bas prix des matières premières agricoles et minières à l’industrie métropolitaine, et acheter exclusivement les produits manufacturés (tissus, outils, denrées transformées) fabriqués par la métropole. Toute industrialisation locale susceptible de concurrencer la métropole est bloquée ou découragée.",
+        "Cette logique donne naissance à l’économie de traite, dominée par de grandes compagnies commerciales européennes (telles que la CFAO, la SCOA ou Maurel et Prom en Afrique de l’Ouest, et l’United Africa Company en Afrique britannique) qui contrôlent les prix d’achat aux producteurs et les prix de vente des marchandises importées. Au Sénégal, la colonisation spécialise le bassin arachidier (Cayor, Baol, Sine-Saloum) dans la monoculture de l’arachide au détriment des cultures vivrières comme le mil et le sorgho, exposant les paysans aux disettes et aux crises des cours mondiaux.",
+        "Pour briser l’économie de subsistance et contraindre les populations à produire pour l’exportation, l’État colonial recourt à deux instruments coercitifs redoutables. Le premier est l’impôt de capitation, exigé chaque année en monnaie coloniale pour chaque adulte : pour se procurer des billets, le paysan est obligé de cultiver des produits de rente ou de vendre sa force de travail. Le second est le travail forcé (prestations obligatoires non rémunérées), qui mobilise des centaines de milliers d’Africains dans des conditions très dures pour bâtir les infrastructures d’évacuation des richesses : ports (Dakar, Abidjan, Lagos) et chemins de fer (Dakar-Niger, Congo-Océan), tous orientés de l’intérieur vers la côte pour drainer les produits vers l’Europe."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "Impact de l'ecole coloniale",
-          "contenu": "L'école coloniale ne visait pas l'émancipation universelle mais la formation d'auxiliaires subalternes (interprètes, commis, instituteurs) indispensables au fonctionnement de l'appareil administratif et commercial."
+          "titre": "La fonction réelle des infrastructures coloniales",
+          "contenu": "Les routes, ports et voies ferrées construits durant la période coloniale ne visaient pas à relier les régions africaines entre elles, mais à relier les zones de production (arachide, cacao, minerais) aux ports d’exportation vers la métropole."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Le mécanisme de l’impôt de capitation au Sénégal",
+          "contenu": "Un paysan du Sine ou du Baol qui vivait auparavant du mil et du troc devait payer l’impôt en francs coloniaux. Pour obtenir cet argent, il était contraint de consacrer ses meilleures terres à l’arachide et de vendre sa récolte aux traitants européens au prix fixé par ces derniers."
         }
-      ]
+      ],
+      "formules": []
+    },
+    {
+      "titre": "4. Les transformations sociales et culturelles des sociétés africaines",
+      "explication_complete": [
+        "La domination coloniale bouleverse profondément les structures sociales traditionnelles fondées sur la famille élargie, la solidarité lignagère et l’autorité des anciens. Le développement des ports, des gares ferroviaires et des centres administratifs provoque un exode rural croissant vers les villes coloniales (Dakar, Saint-Louis, Thiès, Lagos, Accra). Ces villes sont souvent marquées par la ségrégation spatiale entre le quartier européen résidentiel (comme le Plateau à Dakar) et les quartiers africains populaires (comme la Médina, créée en 1914 après une épidémie de peste). Un prolétariat urbain composé de dockers, de cheminots et d’ouvriers y émerge, confronté à de bas salaires et aux discriminations.",
+        "Parallèlement, l’école coloniale fait naître une nouvelle couche sociale : l’élite scolarisée ou « évolués ». Son but initial est utilitaire : former des cadres subalternes indispensables à la machine coloniale (interprètes, commis d’administration, instituteurs, médecins auxiliaires). En AOF, l’École normale William Ponty (successivement implantée à Saint-Louis, Gorée puis Sébikotane) joue un rôle historique majeur en formant l’élite intellectuelle ouest-africaine. Paradoxalement, c’est au sein de cette élite formée dans les écoles coloniales que naîtront les premiers syndicats, les journaux anticoloniaux et les futurs dirigeants des indépendances.",
+        "Sur le plan culturel et religieux, la colonisation accélère l’acculturation par la diffusion des langues européennes (français, anglais), des modes de vie occidentaux et des missions chrétiennes (catholiques et protestantes), qui ouvrent des écoles et des dispensaires. Dans le même temps, l’islam poursuit une forte progression en Afrique de l’Ouest grâce aux confréries qui offrent un refuge identitaire face à la domination étrangère. Enfin, l’introduction de la médecine moderne et des campagnes de vaccination fait reculer certaines grandes endémies, amorçant une lente reprise démographique après les chocs de la conquête."
+      ],
+      "encadres": [
+        {
+          "type": "ATTENTION",
+          "titre": "Le paradoxe de l’école coloniale",
+          "contenu": "Conçue pour former des auxiliaires obéissants et diffuser la culture métropolitaine, l’école coloniale a aussi fourni aux Africains les outils intellectuels, juridiques et politiques pour contester la colonisation au nom même des principes de liberté et d’égalité."
+        },
+        {
+          "type": "REGLE",
+          "titre": "Une société coloniale profondément inégalitaire",
+          "contenu": "La société coloniale repose sur une hiérarchie raciale et juridique : au sommet les administrateurs et colons européens, au milieu une mince élite africaine scolarisée et les commerçants intermédiaires, et à la base la masse des paysans et ouvriers africains."
+        }
+      ],
+      "formules": []
     }
   ],
   "exercices": [
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Definition et identification des systemes",
-      "enonce": "Définissez le concept de 'pacte colonial' et donnez deux instruments économiques majeurs utilisés par l'administration française en AOF pour contraindre les populations à y participer.",
+      "titre": "Tableau comparatif : administration directe vs Indirect Rule",
+      "enonce": "Classez les éléments suivants selon qu’ils appartiennent au système colonial français ou au système colonial britannique : 1. Lord Lugard ; 2. Commandants de cercle ; 3. Code de l’indigénat ; 4. Native Treasury (trésorerie locale coutumière) ; 5. Fédérations de l’AOF et de l’AEF ; 6. Résidents supervisant des émirs maintenus en place.",
       "corrige_etapes": [
-        "1. Définition du pacte colonial : système d'échanges exclusifs et inégaux entre la métropole et sa colonie, où la colonie fournit matières premières et achète les produits manufacturés métropolitains.",
-        "2. Premier instrument : L'impôt de capitation, qui obligeait chaque adulte à verser un impôt en monnaie, forçant les paysans à produire pour l'exportation.",
-        "3. Second instrument : Le travail forcé, qui mobilisait la main-d'œuvre locale pour les grands chantiers et les cultures de rapport."
+        "Système colonial français (administration directe) : 2. Commandants de cercle ; 3. Code de l’indigénat ; 5. Fédérations de l’AOF et de l’AEF.",
+        "Système colonial britannique (Indirect Rule) : 1. Lord Lugard ; 4. Native Treasury (trésorerie locale coutumière) ; 6. Résidents supervisant des émirs maintenus en place."
       ],
       "necessite_schema": false
     },
     {
       "numero": 2,
-      "type": "Approfondissement",
-      "titre": "Comparaison de l'administration directe et de l'Indirect Rule",
-      "enonce": "Rédigez un paragraphe argumenté comparant la place accordée aux autorités traditionnelles dans l'administration directe française et dans l'Indirect Rule britannique.",
+      "type": "Application",
+      "titre": "Expliquer les outils du pacte colonial",
+      "enonce": "Définissez le pacte colonial, puis expliquez le rôle précis de deux outils utilisés pour le faire fonctionner en Afrique : l’impôt de capitation et le travail forcé.",
       "corrige_etapes": [
-        "1. Introduction de la comparaison en soulignant l'opposition fondamentale des deux doctrines coloniales.",
-        "2. Analyse du modèle français : négation de l'autorité traditionnelle autonome, chefs transformés en simples agents subalternes sous les ordres directs du commandant de cercle.",
-        "3. Analyse du modèle britannique : maintien des chefs traditionnels à la tête des affaires locales et coutumières, encadrés et conseillés par des résidents britanniques.",
-        "4. Conclusion sur l'efficacité perçue de chaque méthode au regard des objectifs métropolitains."
+        "Définition du pacte colonial : système économique exclusif et inégal dans lequel la colonie fournit des matières premières bon marché à sa métropole et lui achète ses produits manufacturés.",
+        "Rôle de l’impôt de capitation : impôt personnel obligatoire payable en monnaie coloniale, qui contraint les paysans à abandonner une partie des cultures vivrières pour produire des cultures de rente (arachide, cacao, coton) ou devenir salariés.",
+        "Rôle du travail forcé : réquisition obligatoire et non rémunérée de main-d’œuvre africaine pour construire les routes, ports et chemins de fer nécessaires à l’évacuation des matières premières."
       ],
       "necessite_schema": false
     },
     {
       "numero": 3,
-      "type": "Sujet_Examen",
-      "titre": "Dissertation historique : Les consequences de la colonisation",
-      "enonce": "À partir de vos connaissances et en vous appuyant sur des exemples précis en Afrique de l'Ouest, analysez les transformations économiques et sociales entraînées par la domination coloniale française.",
+      "type": "Approfondissement",
+      "titre": "La spécificité des Quatre Communes du Sénégal",
+      "enonce": "Expliquez en quoi le statut des Quatre Communes du Sénégal constituait une exception au sein de l’administration coloniale française en AOF, tout en précisant ses limites.",
       "corrige_etapes": [
-        "1. Élaboration d'une introduction posant la problématique : comment la domination française a-t-elle détruit les équilibres traditionnels au profit d'une exploitation capitaliste dépendante ?",
-        "2. Premier axe (Économique) : Monoculture de l'arachide au Sénégal, économie de traite, destruction de l'autosuffisance alimentaire.",
-        "3. Second axe (Social) : Apparition d'une nouvelle élite scolarisée (diplômés de l'École William Ponty), exode rural, naissance du prolétariat urbain à Dakar et Thiès.",
-        "4. Rédaction d'une conclusion synthétisant les aspects ambivalents de cet héritage colonial."
+        "Citer les Quatre Communes : Saint-Louis, Gorée, Dakar et Rufisque.",
+        "Expliquer leur statut exceptionnel : leurs habitants originaires échappent au code de l’indigénat, disposent de droits civiques (conseils municipaux, élection d’un député à Paris, comme Blaise Diagne en 1914) et voient leur citoyenneté française confirmée par les lois de 1916.",
+        "Préciser les limites : cette citoyenneté ne concerne qu’une petite minorité urbaine ; la grande majorité des Sénégalais vivant dans les cercles de l’intérieur restent des « sujets français » soumis à l’indigénat et au travail forcé jusqu’en 1946."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Nuancer l’opposition entre système français et système britannique",
+      "enonce": "Dans un paragraphe argumenté, montrez que malgré des différences administratives réelles entre l’administration directe française et l’Indirect Rule britannique, les deux systèmes aboutissaient aux mêmes réalités fondamentales pour les peuples africains.",
+      "corrige_etapes": [
+        "Rappeler les différences de méthode : centralisation, assimilation théorique et fonctionnaires français d’un côté ; pragmatisme, recours aux chefs coutumiers et moindre coût de l’autre.",
+        "Montrer les convergences profondes : dans les deux cas, la souveraineté politique appartient totalement à la métropole (le chef traditionnel britannique peut être destitué par le Résident) et l’économie est organisée au profit exclusif de l’Europe (économie de traite, monoculture, inégalités).",
+        "Conclure que les deux systèmes différaient par la forme administrative mais partageaient la même finalité : domination politique et exploitation économique."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "Dissertation BFEM : Comparer les systèmes coloniaux français et britannique",
+      "enonce": "Sujet de dissertation (BFEM) : Pour administrer et exploiter leurs empires africains, la France et la Grande-Bretagne ont mis en place des systèmes coloniaux aux méthodes différentes mais aux objectifs communs. Après avoir comparé leurs modes d’administration, vous analyserez les mécanismes de l’exploitation économique et les transformations sociales qu’ils ont provoquées en Afrique.",
+      "corrige_etapes": [
+        "Introduction : Situer la période (fin XIXe - première moitié du XXe siècle, après la conquête). Poser la problématique : comment la France et la Grande-Bretagne ont-elles administré leurs colonies africaines et quels ont été les effets économiques et sociaux de cette domination ? Annoncer le plan en trois parties.",
+        "Partie I — Deux modèles administratifs différents : 1) Administration directe française (AOF/AEF, Gouverneur général à Dakar, commandants de cercle, code de l’indigénat, exception des Quatre Communes du Sénégal). 2) Indirect Rule britannique de Lord Lugard (maintien encadré des chefs traditionnels, Native Treasury, rôle des Résidents). Souligner que la souveraineté finale reste toujours européenne.",
+        "Partie II — Une même exploitation économique : Pacte colonial, économie de traite dominée par les grandes compagnies (CFAO, SCOA, UAC), monocultures d’exportation (arachide au Sénégal), impôt de capitation, travail forcé et infrastructures extraverties (ports, rail).",
+        "Partie III — Des bouleversements sociaux et culturels durables : Exode rural et ségrégation urbaine (Plateau vs Médina à Dakar), émergence d’un prolétariat urbain et d’une élite scolarisée (École William Ponty), acculturation, mais aussi prise de conscience anticoloniale.",
+        "Conclusion : Résumer la dualité entre différences administratives et unité d’exploitation, puis ouvrir sur la contestation anticoloniale après 1945."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Commentaire de texte historique BFEM : Lord Lugard et l’Indirect Rule",
+      "enonce": "Texte : « Les principes essentiels de notre politique sont de maintenir et de renforcer le prestige des chefs indigènes, et d’exercer notre autorité par leur intermédiaire plutôt que de les remplacer par des fonctionnaires britanniques. Toutefois, le chef doit comprendre qu’il ne gouverne pas en souverain indépendant, mais comme un délégué du gouvernement britannique, sous le contrôle constant du Résident. » (Adapté de Lord Frederick Lugard, The Dual Mandate in British Tropical Africa, 1922). Questions : 1) Présentez l’auteur et le document dans son contexte historique. 2) Relevez dans le texte les deux règles fondamentales du système décrit par Lord Lugard. 3) En quoi ce système se distingue-t-il de l’administration directe française appliquée en AOF ?",
+      "corrige_etapes": [
+        "Question 1 (Présentation) : Extrait adapté de l’ouvrage The Dual Mandate (1922) de Lord Frederick Lugard, haut administrateur colonial britannique au Nigeria. Le texte expose la doctrine officielle de l’Indirect Rule au moment où les puissances européennes consolident la gestion de leurs empires africains après la Première Guerre mondiale.",
+        "Question 2 (Analyse du texte) : Première règle : gouverner par l’intermédiaire des chefs traditionnels en maintenant leur prestige plutôt que de multiplier les fonctionnaires européens. Deuxième règle : subordonner strictement ces chefs à l’autorité britannique, puisqu’ils ne sont pas souverains mais « délégués » placés « sous le contrôle constant du Résident ».",
+        "Question 3 (Comparaison) : Contrairement à l’Indirect Rule, l’administration directe française en AOF centralise le pouvoir depuis Paris et Dakar, place des fonctionnaires européens (commandants de cercle) à la tête de chaque circonscription, destitue ou réduit les chefs traditionnels au rang de simples agents d’exécution et applique uniformément le code de l’indigénat."
       ],
       "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "Quel pays européen a théorisé et appliqué le système de l'Indirect Rule ?",
+      "question": "En quelle année l’Afrique Occidentale Française (AOF) a-t-elle été créée ?",
       "options": [
-        "La France",
-        "La Grande-Bretagne",
-        "Le Portugal",
-        "L'Allemagne"
-      ],
-      "correctIndex": 1,
-      "explanation": "L'Indirect Rule a été principalement mis en œuvre par les Britanniques, notamment au Nigeria sous l'impulsion de Lord Lugard."
-    },
-    {
-      "question": "Qu'est-ce que le pacte colonial ?",
-      "options": [
-        "Un traité de paix signé entre chefs africains",
-        "Un accord militaire entre colonies",
-        "Un système d'échanges exclusifs et inégaux entre la métropole et sa colonie",
-        "Une alliance entre la France et la Grande-Bretagne"
+        "1857",
+        "1884",
+        "1895",
+        "1914"
       ],
       "correctIndex": 2,
-      "explanation": "Le pacte colonial subordonne l'économie de la colonie aux besoins exclusifs de la métropole."
+      "explanation": "La fédération de l’AOF est créée en 1895 et sa capitale est transférée de Saint-Louis à Dakar en 1902."
     },
     {
-      "question": "Quel était le rôle des commandants de cercle dans l'administration française en AOF ?",
+      "question": "Quelle ville était la capitale de l’Afrique Équatoriale Française (AEF) ?",
       "options": [
-        "Conseillers des rois locaux",
-        "Représentants tout-puissants de l'administration directe française",
-        "Commerçants indépendants",
-        "Députés à l'Assemblée nationale"
+        "Dakar",
+        "Brazzaville",
+        "Lagos",
+        "Abomey"
       ],
       "correctIndex": 1,
-      "explanation": "Les commandants de cercle incarnaient l'autorité absolue de l'État colonial français au niveau local."
+      "explanation": "L’AEF, fondée en 1910, avait pour capitale fédérale Brazzaville."
     },
     {
-      "question": "Quel impôt a obligé les Africains à produire des cultures de rente pour obtenir de la monnaie ?",
+      "question": "Quelles étaient les Quatre Communes de plein exercice du Sénégal ?",
       "options": [
-        "L'impôt sur le revenu",
-        "L'impôt de capitation",
-        "La douane maritime",
-        "La dîme"
+        "Dakar, Thiès, Kaolack, Ziguinchor",
+        "Saint-Louis, Gorée, Dakar, Rufisque",
+        "Saint-Louis, Podor, Matam, Bakel",
+        "Dakar, Touba, Tivaouane, Diourbel"
       ],
       "correctIndex": 1,
-      "explanation": "L'impôt de capitation était exigible en numéraire, ce qui contraignait les paysans à vendre des récoltes ou à travailler."
+      "explanation": "Saint-Louis, Gorée, Dakar et Rufisque formaient les Quatre Communes dont les originaires jouissaient de droits civiques particuliers."
     },
     {
-      "question": "Quelle école de formation a fourni l'essentiel de l'élite administrative indigène de l'AOF ?",
+      "question": "Qui est devenu en 1914 le premier député noir africain élu à l’Assemblée nationale française ?",
       "options": [
-        "L'Université de Dakar",
-        "L'École William Ponty",
-        "L'École normale supérieure de Saint-Cloud",
-        "Le Collège Van Vollenhoven"
+        "Léopold Sédar Senghor",
+        "Blaise Diagne",
+        "Lamine Guèye",
+        "Félix Houphouët-Boigny"
       ],
       "correctIndex": 1,
-      "explanation": "L'École William Ponty, située successivement à Saint-Louis puis à Gorée et Sébikotane, a formé les cadres africains de l'AOF."
+      "explanation": "Blaise Diagne a été élu député du Sénégal en 1914 et a fait voter les lois de 1916 confirmant la citoyenneté des originaires des Quatre Communes."
+    },
+    {
+      "question": "Quel régime juridique d’exception privait la majorité des colonisés français de droits politiques jusqu’en 1946 ?",
+      "options": [
+        "Le code Napoléon",
+        "Le code de l’indigénat",
+        "La charte de l’Atlantique",
+        "Le statut des dominions"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le code de l’indigénat autorisait les commandants de cercle à infliger des sanctions arbitraires (amendes, prison, corvées) aux « sujets français »."
+    },
+    {
+      "question": "Quel fonctionnaire incarnait l’autorité directe de la France au niveau local en AOF ?",
+      "options": [
+        "Le Résident britannique",
+        "Le commandant de cercle",
+        "Le sénateur",
+        "Le consul"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le commandant de cercle disposait de pouvoirs administratifs, judiciaires et policiers considérables dans sa circonscription."
+    },
+    {
+      "question": "Dans quel pays africain Lord Lugard a-t-il principalement expérimenté l’Indirect Rule ?",
+      "options": [
+        "Le Sénégal",
+        "Le Nigeria",
+        "Le Gabon",
+        "La Guinée"
+      ],
+      "correctIndex": 1,
+      "explanation": "Lord Lugard a mis au point l’Indirect Rule dans le nord du Nigeria en s’appuyant sur les émirats haoussa-peuls."
+    },
+    {
+      "question": "Quel avantage principal les Britanniques recherchaient-ils avec l’Indirect Rule ?",
+      "options": [
+        "Accorder l’indépendance immédiate aux colonies",
+        "Réduire les coûts financiers et le nombre de fonctionnaires européens nécessaires",
+        "Imposer la langue anglaise à tous les villageois",
+        "Supprimer totalement les chefs coutumiers"
+      ],
+      "correctIndex": 1,
+      "explanation": "L’Indirect Rule permettait d’administrer de vastes territoires à moindre coût en utilisant l’autorité déjà reconnue des chefs traditionnels."
+    },
+    {
+      "question": "Comment appelle-t-on le système commercial inégal reliant une colonie exclusivement à sa métropole ?",
+      "options": [
+        "Le libre-échange",
+        "Le pacte colonial",
+        "Le plan Marshall",
+        "Le marché commun"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le pacte colonial impose à la colonie de fournir des matières premières à sa métropole et de lui acheter ses produits manufacturés."
+    },
+    {
+      "question": "Quel était l’effet économique principal de l’impôt de capitation sur les paysans africains ?",
+      "options": [
+        "Encourager l’autosuffisance vivrière",
+        "Les obliger à cultiver des produits d’exportation ou à travailler contre salaire pour obtenir de la monnaie",
+        "Financer des usines africaines indépendantes",
+        "Supprimer les échanges commerciaux"
+      ],
+      "correctIndex": 1,
+      "explanation": "Exigé en monnaie coloniale, l’impôt de capitation poussait les paysans vers les cultures de rente comme l’arachide ou le cacao."
+    },
+    {
+      "question": "Quelle célèbre école a formé l’essentiel de l’élite administrative et intellectuelle de l’AOF ?",
+      "options": [
+        "L’École normale William Ponty",
+        "L’École polytechnique de Paris",
+        "L’Université d’Oxford",
+        "Le lycée de Tombouctou"
+      ],
+      "correctIndex": 0,
+      "explanation": "Installée successivement à Saint-Louis, Gorée puis Sébikotane, l’École William Ponty a formé les cadres et futurs leaders de l’AOF."
+    },
+    {
+      "question": "Quel quartier africain de Dakar a été créé en 1914 dans un contexte de ségrégation urbaine coloniale ?",
+      "options": [
+        "Le Plateau",
+        "La Médina",
+        "Almadies",
+        "Diamniadio"
+      ],
+      "correctIndex": 1,
+      "explanation": "À la suite d’une épidémie de peste en 1914, l’administration coloniale a déplacé une partie de la population africaine du Plateau vers le nouveau quartier de la Médina."
     }
   ],
   "fiche_memo": [
-    "Administration directe française : centralisation, assimilation, commandants de cercle, code de l'indigénat.",
-    "Indirect Rule britannique : gestion par les chefs traditionnels intermédiaires, supervision par des résidents.",
-    "Pacte colonial : monopole commercial de la métropole, économie de traite orientée vers l'exportation.",
-    "Impôt de capitation : impôt personnel en monnaie contraignant la population au salariat ou à la culture de rapport.",
-    "Évolution sociale : naissance d'une élite scolarisée et d'un prolétariat urbain dans les villes coloniales."
+    "Administration directe française : centralisée (Paris -> Gouverneur général -> commandants de cercle), fédérations AOF (Dakar, 1895) et AEF (Brazzaville, 1910), code de l’indigénat.",
+    "Exception sénégalaise : les Quatre Communes (Saint-Louis, Gorée, Dakar, Rufisque), citoyenneté confirmée en 1916 grâce à Blaise Diagne (premier député noir africain en 1914).",
+    "Indirect Rule britannique (Lord Lugard, Nigeria) : administration moins coûteuse s’appuyant sur les chefs traditionnels, mais sous contrôle strict d’un Résident britannique.",
+    "Pacte colonial et économie de traite : exportation de matières premières (arachide au Sénégal), importation de produits finis européens, monopole des grandes compagnies (CFAO, SCOA, UAC).",
+    "Instruments coercitifs : impôt de capitation (en monnaie) et travail forcé pour construire les ports et chemins de fer extravertis (Dakar-Niger).",
+    "Transformations sociales : exode rural, villes coloniales ségréguées (Plateau / Médina à Dakar), naissance d’un prolétariat urbain.",
+    "Paradoxe culturel : l’école coloniale (École William Ponty) vise à former des auxiliaires mais fait émerger l’élite qui mènera la lutte pour les indépendances."
   ],
   "lexique": [
     {
-      "terme": "Assimilation",
-      "definition": "Politique coloniale visant à inculquer la langue, la culture et les lois françaises aux populations colonisées pour les intégrer à la nation."
+      "terme": "Administration directe",
+      "definition": "Système colonial français centralisé dans lequel des fonctionnaires métropolitains dirigent directement les territoires en réduisant les chefs locaux au rôle d’exécutants."
     },
     {
       "terme": "Indirect Rule",
-      "definition": "Système d'administration coloniale britannique s'appuyant sur les structures et les chefs traditionnels locaux."
+      "definition": "Système d’administration indirecte britannique théorisé par Lord Lugard, qui gouverne par l’intermédiaire des autorités coutumières sous la tutelle d’un Résident."
     },
     {
-      "terme": "Indigénat",
-      "definition": "Régime d'exception juridique et répressif appliqué par la France dans ses colonies aux populations non citoyennes."
+      "terme": "AOF / AEF",
+      "definition": "Afrique Occidentale Française (créée en 1895, capitale Dakar) et Afrique Équatoriale Française (créée en 1910, capitale Brazzaville)."
+    },
+    {
+      "terme": "Code de l’indigénat",
+      "definition": "Régime juridique d’exception (1887-1946) privant les sujets coloniaux français de droits civiques et permettant des sanctions administratives arbitraires."
+    },
+    {
+      "terme": "Quatre Communes",
+      "definition": "Saint-Louis, Gorée, Dakar et Rufisque, villes du Sénégal dont les habitants originaires jouissaient du statut de citoyens français."
     },
     {
       "terme": "Pacte colonial",
-      "definition": "Monopoly commercial unilatéral liant exclusivement une colonie à sa métropole."
+      "definition": "Système économique exclusif réservant à la métropole les matières premières de ses colonies et le monopole de la vente de ses produits manufacturés."
     },
     {
       "terme": "Économie de traite",
-      "definition": "Système économique fondé sur l'exportation de matières premières agricoles ou minières et l'importation de produits manufacturés."
+      "definition": "Économie coloniale extravertie fondée sur la monoculture d’exportation et contrôlée par de grandes maisons de commerce européennes."
+    },
+    {
+      "terme": "Impôt de capitation",
+      "definition": "Impôt personnel annuel exigé en monnaie coloniale par tête d’habitant adulte."
+    },
+    {
+      "terme": "Travail forcé",
+      "definition": "Réquisition obligatoire et non rémunérée de populations colonisées pour les grands chantiers publics ou les plantations."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Modèle français",
+      "front": "Comment s’organise la hiérarchie de l’administration directe française en AOF ?",
+      "back": "Ministre des Colonies (Paris) -> Gouverneur général (Dakar) -> Lieutenant-gouverneur -> Commandant de cercle (fonctionnaire français) -> Chefs de canton et de village."
+    },
+    {
+      "tag": "Modèle britannique",
+      "front": "Quel est le principe central de l’Indirect Rule de Lord Lugard ?",
+      "back": "Gouverner à moindre coût en maintenant les chefs et tribunaux traditionnels pour les affaires locales, mais sous le contrôle souverain d’un Résident britannique."
+    },
+    {
+      "tag": "Sénégal",
+      "front": "Quelle est la particularité des Quatre Communes (Saint-Louis, Gorée, Dakar, Rufisque) ?",
+      "back": "Leurs habitants originaires étaient citoyens français, échappaient au code de l’indigénat et élisaient un député à Paris (Blaise Diagne en 1914)."
+    },
+    {
+      "tag": "Économie",
+      "front": "Pourquoi l’impôt de capitation a-t-il transformé l’agriculture sénégalaise ?",
+      "back": "Parce qu’il devait être payé en monnaie coloniale, obligeant les paysans à développer la monoculture de l’arachide au détriment des cultures vivrières."
+    },
+    {
+      "tag": "Société",
+      "front": "Quel rôle historique l’École William Ponty a-t-elle joué en AOF ?",
+      "back": "Elle a formé les cadres administratifs et enseignants africains, dont beaucoup deviendront les leaders politiques des mouvements d’indépendance."
+    },
+    {
+      "tag": "Comparaison",
+      "front": "Quel point commun fondamental unit les systèmes coloniaux français et britannique ?",
+      "back": "Malgré des méthodes administratives différentes, les deux reposent sur la perte de souveraineté africaine et l’exploitation économique au profit de la métropole."
     }
   ],
   "metadata_future": {
     "wolof_pret": false
-  },
-  "partie": "Programme officiel",
-  "resume_court": "Etude comparee des systemes d'administration coloniale (directe francaise et indirecte britannique), des mecanismes d'exploitation economique du pacte colonial et de leurs impacts sociaux et culturels en Afrique."
+  }
 }

@@ -1,76 +1,140 @@
 {
   "id": "3eme-hist-03-syndicalisme-socialisme",
   "niveau": "3eme",
-  "serie": "Tronc Commun",
+  "serie": "Collège — BFEM",
   "matiere": "histoire",
   "numero_chapitre": 3,
   "titre_chapitre": "Les doctrines sociales : syndicalisme et socialisme",
   "duree_heures": 4,
+  "partie": "Partie 1 : La révolution industrielle et ses conséquences",
+  "resume_court": "Face à la misère ouvrière engendrée par le capitalisme libéral au XIXe siècle, les travailleurs s’organisent en syndicats pour arracher des droits sociaux, tandis que des penseurs élaborent diverses doctrines socialistes (utopique, anarchiste, marxiste, réformiste) qui se structurent au sein des Internationales ouvrières.",
   "objectifs_pedagogiques": [
-    "Distinguer le liberalisme economique des doctrines socialistes (utopique, marxiste, anarchiste, reformiste)",
-    "Retracer les conquetes du syndicalisme (droit de greve, legalisation des syndicats, lois sociales)",
-    "Comprendre le role des Internationales ouvrieres dans l'histoire contemporaine"
+    "Retracer la naissance du syndicalisme et les grandes conquêtes ouvrières en Europe",
+    "Distinguer le socialisme utopique, l’anarchisme, le socialisme scientifique (marxisme) et le réformisme",
+    "Expliquer les idées essentielles de Karl Marx, Friedrich Engels et Pierre-Joseph Proudhon",
+    "Analyser le rôle et les limites de la Première et de la Deuxième Internationale ouvrière"
   ],
   "prerequis": [
-    "La Revolution industrielle et l'essor du capitalisme au XIXe siecle",
-    "L'emergence de la classe ouvriere (proletariat) dans les centres urbains et miniers"
+    "Le développement du capitalisme libéral au XIXe siècle",
+    "Les conditions de vie et de travail du prolétariat (la question sociale)",
+    "Les premières révoltes ouvrières spontanées (luddisme, Canuts de Lyon)"
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Qu’est-ce qu’un syndicat ?",
+      "options": [
+        "Une banque qui prête aux industriels",
+        "Une association de travailleurs défendant leurs droits professionnels et sociaux",
+        "Une usine appartenant à l’État",
+        "Une taxe sur les marchandises importées"
+      ],
+      "correctIndex": 1,
+      "explanation": "Un syndicat regroupe des salariés pour défendre leurs salaires, leurs conditions de travail et leurs droits face au patronat et à l’État."
+    },
+    {
+      "question": "Qui sont les deux principaux auteurs du « Manifeste du Parti communiste » (1848) ?",
+      "options": [
+        "Adam Smith et John D. Rockefeller",
+        "Karl Marx et Friedrich Engels",
+        "Otto von Bismarck et Jules Ferry",
+        "David Livingstone et Henry Morton Stanley"
+      ],
+      "correctIndex": 1,
+      "explanation": "Karl Marx et Friedrich Engels publient le Manifeste du Parti communiste en 1848, texte fondateur du socialisme scientifique."
+    },
+    {
+      "question": "Quel moyen de pression collectif consiste pour les ouvriers à cesser le travail afin de faire aboutir leurs revendications ?",
+      "options": [
+        "Le monopole",
+        "La grève",
+        "Le suffrage censitaire",
+        "Le protectionnisme"
+      ],
+      "correctIndex": 1,
+      "explanation": "La grève est l’arrêt collectif et concerté du travail utilisé par les salariés pour obtenir de meilleures conditions de travail ou de salaire."
+    }
   ],
   "sections": [
     {
-      "titre": "1. Naissance du syndicalisme et conquetes ouvrieres",
+      "titre": "1. La naissance du syndicalisme et les conquêtes ouvrières",
       "explication_complete": [
-        "Face aux conditions de travail extrêmement dures de la révolution industrielle, caractérisées par des journées de travail de plus de douze heures, l'absence de sécurité sociale et la misère des salaires, la classe ouvrière s'est progressivement organisée. Le syndicalisme est né de la nécessité pour les travailleurs de défendre leurs intérêts matériels et moraux face au patronat.",
-        "Les premières formes de résistance furent spontanées et parfois destructrices, comme le luddisme où les ouvriers brisaient les machines qu'ils accusaient de voler leur travail. Rapidement, les travailleurs ont compris que seule une organisation collective et structurée pouvait peser face au capital. La lutte pour la reconnaissance juridique des syndicats a été longue et parsemée d'embûches, les gouvernements bourgeois voyant d'un mauvais œil ces associations jugées subversives.",
-        "Au fil des décennies, à travers des grèves dures et des négociations, le mouvement syndical a arraché des conquêtes fondamentales : le droit de grève, la dépénalisation des coalitions ouvrières, la réduction progressive du temps de travail, ainsi que l'adoption de lois protégeant les femmes et les enfants au travail. Ces acquis ont transformé le visage des sociétés occidentales et ont inspiré, par la suite, les luttes syndicales dans les colonies, notamment en Afrique Occidentale Française avec les grands mouvements de grève des chemins de fer."
+        "Au début du XIXe siècle, les États européens défendent le libéralisme économique et interdisent aux ouvriers de s’associer : en France, la loi Le Chapelier (1791) prohibe toute coalition et toute grève, tout comme les Combination Acts en Grande-Bretagne (1799). Les travailleurs commencent alors par créer des sociétés de secours mutuels clandestines pour s’entraider en cas de maladie, d’accident ou de chômage, avant de comprendre que seule une organisation collective durable — le syndicat — peut équilibrer le rapport de force face au patronat.",
+        "La légalisation du syndicalisme est le fruit de longues luttes. La Grande-Bretagne, pays le plus industrialisé, ouvre la voie en autorisant les syndicats (Trade Unions) dès 1824, puis en leur donnant un statut légal complet en 1871. En France, le droit de grève est accordé par la loi Ollivier en 1864 sous Napoléon III, et la liberté syndicale est reconnue par la loi Waldeck-Rousseau en 1884 ; la Confédération Générale du Travail (CGT) est fondée en 1895. En Allemagne, malgré les lois antisocialistes de Bismarck (1878-1890), le mouvement syndical devient l’un des plus puissants d’Europe.",
+        "Grâce aux grèves, aux manifestations (comme celle du 1er Mai, choisie en souvenir des ouvriers de Chicago tués en 1886 lors de la lutte pour la journée de 8 heures) et aux négociations collectives, les travailleurs arrachent progressivement des lois sociales majeures : limitation du travail des enfants (Factory Act de 1833 en Angleterre, loi de 1841 en France), assurances sociales contre la maladie, les accidents et la vieillesse instituées par Bismarck en Allemagne (1883-1889), repos hebdomadaire obligatoire en France (1906) et journée de 8 heures adoptée en 1919 dans plusieurs pays européens."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "La reconnaissance du fait syndical",
-          "contenu": "Le droit syndical implique la liberté d'adhésion, le droit de négocier collectivement des conventions de travail et le droit de recourir à la grève pour faire valoir ses revendications lorsque le dialogue social est rompu."
+          "titre": "Les grandes dates du syndicalisme à retenir pour le BFEM",
+          "contenu": "1824 : autorisation des Trade Unions en Grande-Bretagne. 1864 : droit de grève en France. 1884 : légalisation des syndicats en France (loi Waldeck-Rousseau). 1883-1889 : premières assurances sociales en Allemagne."
         },
         {
           "type": "METHODE",
-          "titre": "Analyser une conquête sociale",
-          "contenu": "Pour étudier une loi sociale ou une conquête syndicale, il faut analyser le contexte de crise qui l'a motivée, les acteurs impliqués (syndicats, patrons, État) et la portée de la mesure sur l'amélioration des conditions de vie des travailleurs."
+          "titre": "Montrer l’efficacité de l’action syndicale",
+          "contenu": "Pour répondre à une question sur le syndicalisme, relie toujours trois éléments : les revendications (salaires, horaires, sécurité), les moyens d’action (grève, négociation, manifestation) et les conquêtes obtenues (lois sociales)."
         }
       ],
       "formules": []
     },
     {
-      "titre": "2. Les grands courants du socialisme",
+      "titre": "2. Le socialisme utopique et l’anarchisme",
       "explication_complete": [
-        "Le socialisme naît en réaction aux excès du libéralisme économique et à la paupérisation de la classe ouvrière. Il regroupe plusieurs courants de pensée qui partagent un objectif commun : la transformation de la société et l'abolition ou la régulation stricte de la propriété privée des moyens de production.",
-        "Le socialisme utopique, incarné par des penseurs comme Robert Owen, Charles Fourier ou Henri de Saint-Simon, imagine des cités idéales basées sur la coopération et la solidarité, sans toutefois proposer une stratégie politique concrète pour renverser le capitalisme. À l'opposé, le socialisme scientifique ou marxiste, fondé par Karl Marx et Friedrich Engels, repose sur l'analyse matérialiste de l'histoire. Pour Marx, l'histoire est celle de la lutte des classes ; le prolétariat doit s'emparer du pouvoir politique par la révolution pour instaurer une société sans classes.",
-        "D'autres courants viennent enrichir le débat. L'anarchisme, représenté par Bakounine, rejette toute forme d'autorité étatique et préconise l'abolition immédiate de l'État. Enfin, le socialisme réformiste ou social-démocratie privilégie la voie légale et parlementaire, par le biais d'élections et de réformes progressives, pour transformer le capitalisme de l'intérieur."
+        "Parallèlement aux luttes syndicales, des penseurs s’indignent des injustices du capitalisme et proposent de construire une société plus juste et solidaire : c’est la naissance du socialisme. Dans la première moitié du XIXe siècle, le premier courant est appelé « socialisme utopique » (terme utilisé plus tard par Marx) car ses auteurs imaginent des sociétés idéales fondées sur la fraternité et la coopération, sans recourir à la révolution violente.",
+        "Parmi les principaux socialistes utopiques figurent l’industriel britannique Robert Owen, qui améliore les conditions de vie et crée des écoles dans son usine modèle de New Lanark en Écosse, ainsi que les penseurs français Claude-Henri de Saint-Simon (qui souhaite une société dirigée par les savants et les producteurs), Charles Fourier (inventeur des « phalanstères », communautés de vie et de travail harmonieuses) et Louis Blanc (partisan d’« ateliers sociaux » financés par l’État, brièvement tentés en France en 1848). Malgré leur générosité, ces expériences locales échouent à transformer l’ensemble du système capitaliste.",
+        "Un autre courant critique radical apparaît au milieu du XIXe siècle : l’anarchisme (ou socialisme libertaire). Le Français Pierre-Joseph Proudhon, célèbre pour sa formule « La propriété, c’est le vol » (1840), rejette la grande propriété capitaliste comme l’État autoritaire et propose le mutuellisme (associations libres d’ouvriers et de paysans). Plus tard, le Russe Mikhaïl Bakounine prône la destruction immédiate de l’État, de l’Église et du capitalisme par une révolution spontanée, afin de créer une fédération de communes libres sans aucun gouvernement."
       ],
       "encadres": [
         {
-          "type": "EXEMPLE_RESOLU",
-          "titre": "Comparaison entre socialisme utopique et marxisme",
-          "contenu": "Le socialisme utopique compte sur la persuasion des patrons pour créer des communautés harmonieuses, tandis que le marxisme théorise la lutte des classes et la révolution prolétarienne comme uniques moteurs du changement social.",
-          "conclusion": "Le marxisme s'imposera durablement comme la doctrine de référence pour la majorité des partis ouvriers européens au tournant du XXe siècle."
+          "type": "ATTENTION",
+          "titre": "Ne pas confondre socialisme utopique et anarchisme",
+          "contenu": "Les socialistes utopiques (Owen, Fourier, Saint-Simon, Louis Blanc) veulent réformer la société pacifiquement par l’exemple et la coopération. Les anarchistes (Proudhon, Bakounine) refusent toute forme d’État et d’autorité politique."
         },
         {
-          "type": "ATTENTION",
-          "titre": "Confusion fréquente entre socialisme et anarchisme",
-          "contenu": "Bien que tous deux opposés au capitalisme libéral, les socialistes marxistes acceptent la nécessité d'un État transitoire (la dictature du prolétariat), alors que les anarchistes refusent catégoriquement l'État sous toutes ses formes dès le départ."
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Comprendre la formule de Proudhon",
+          "contenu": "Quand Proudhon écrit « La propriété, c’est le vol » en 1840, il ne condamne pas le petit outil de l’artisan, mais la grande propriété capitaliste qui permet à un propriétaire de s’enrichir sans travailler grâce au labeur d’autrui."
         }
       ],
       "formules": []
     },
     {
-      "titre": "3. Les Internationales et le catholicisme social",
+      "titre": "3. Le socialisme scientifique : Karl Marx et Friedrich Engels",
       "explication_complete": [
-        "La conscience de l'appartenance à une même classe ouvrière au-delà des frontières nationales a conduit à la création des Internationales ouvrières. La Première Internationale (Association internationale des travailleurs), fondée en 1864, visait à coordonner les luttes ouvrières à l'échelle européenne mais fut traversée par des luttes acharnées entre marxistes et anarchistes.",
-        "La Deuxième Internationale, créée en 1889, institutionnalisa la journée internationale des travailleurs du 1er mai. Cependant, elle se fractura irrémédiablement en 1914 lorsque les partis socialistes nationaux votèrent les crédits de guerre pour la Première Guerre mondiale, trahissant l'idéal pacifiste et internationaliste.",
-        "Parallèlement, face à la déchristianisation des masses ouvrières et à la misère sociale, l'Église catholique réagit. Le pape Léon XIII publie en 1891 l'encyclique Rerum Novarum (Des choses nouvelles). Ce texte fondateur du catholicisme social condamne les excès du capitalisme sauvage tout en rejetant le socialisme athée. Il préconise la collaboration entre classes, la juste rémunération du travailleur et la reconnaissance du droit d'association, posant ainsi les bases de la doctrine sociale de l'Église."
+        "Au milieu du XIXe siècle, deux penseurs allemands, Karl Marx (1818-1883) et Friedrich Engels (1820-1895), jugent les socialistes utopiques trop naïfs et élaborent une théorie fondée sur l’analyse économique et historique du capitalisme : le socialisme scientifique, aussi appelé marxisme. Leurs deux ouvrages fondamentaux sont le Manifeste du Parti communiste (1848) et Le Capital (premier volume publié en 1867).",
+        "Selon Marx, toute l’histoire humaine est dominée par la « lutte des classes » entre ceux qui possèdent les moyens de production et ceux qui travaillent pour eux (maîtres contre esclaves dans l’Antiquité, seigneurs contre serfs au Moyen Âge). À l’ère industrielle, la société se divise en deux classes antagonistes : la bourgeoisie, propriétaire des usines et des capitaux, et le prolétariat, qui ne possède que sa force de travail. Marx explique que le profit capitaliste provient de la « plus-value » : l’ouvrier produit par son travail une richesse supérieure au salaire qui lui est versé, et le patron accapare cette différence.",
+        "Pour Marx et Engels, les contradictions du capitalisme (crises répétées, concentration des richesses, paupérisation ouvrière) conduiront inévitablement le prolétariat à prendre conscience de sa force et à renverser la bourgeoisie par une révolution. Après une phase transitoire appelée « dictature du prolétariat », au cours de laquelle l’État ouvrier collectivise les usines, les banques et les terres, la société évoluera vers le communisme : une société sans classes sociales, sans propriété privée des moyens de production et sans exploitation."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "L'internationalisme ouvrier",
-          "contenu": "La devise 'Prolétaires de tous les pays, unissez-vous !' exprime la solidarité transnationale des travailleurs, dont les intérêts économiques et sociaux transcendent les frontières des États-nations bourgeois."
+          "titre": "Les trois notions clés du marxisme",
+          "contenu": "1. Lutte des classes : opposition fondamentale entre bourgeoisie et prolétariat. 2. Plus-value : part de la valeur créée par l’ouvrier mais conservée par le patron comme profit. 3. Révolution prolétarienne : prise du pouvoir par les travailleurs pour collectiviser les moyens de production."
+        },
+        {
+          "type": "METHODE",
+          "titre": "Présenter Marx et Engels au BFEM",
+          "contenu": "Dans une dissertation, associe toujours Karl Marx et Friedrich Engels à leurs œuvres clés (Manifeste du Parti communiste en 1848, Le Capital en 1867) et distingue clairement leur démarche révolutionnaire de celle des utopistes et des réformistes."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "4. Les Internationales ouvrières et le débat réformiste",
+      "explication_complete": [
+        "Convaincus que les ouvriers de tous les pays subissent la même exploitation capitaliste, les mouvements ouvriers cherchent à s’unir au-delà des frontières. En 1864 est fondée à Londres la Première Internationale, officiellement nommée Association Internationale des Travailleurs (AIT), animée par Karl Marx autour du mot d’ordre : « Prolétaires de tous les pays, unissez-vous ! ». Elle coordonne des grèves et soutient la solidarité ouvrière, mais elle s’affaiblit rapidement à cause de la violente opposition entre les marxistes (favorables à un parti ouvrier centralisé pour conquérir l’État) et les anarchistes de Bakounine (hostiles à tout État). Après l’écrasement de la Commune de Paris (1871) et l’exclusion des anarchistes en 1872, l’AIT est dissoute en 1876.",
+        "En 1889 est créée à Paris la Deuxième Internationale, qui rassemble cette fois de grands partis socialistes nationaux de masse : le SPD (Parti social-démocrate allemand), le Parti travailliste britannique (Labour) et, en France, la SFIO (Section Française de l’Internationale Ouvrière) unifiée en 1905 autour de Jean Jaurès et Jules Guesde. C’est la Deuxième Internationale qui institue la journée internationale des travailleurs du 1er Mai pour revendiquer la journée de huit heures.",
+        "Au sein de ces partis apparaît cependant un grand débat entre deux stratégies : les marxistes révolutionnaires (comme Jules Guesde en France ou Rosa Luxemburg en Allemagne) restent fidèles au renversement révolutionnaire du capitalisme, tandis que les socialistes réformistes (comme l’Allemand Eduard Bernstein ou le Français Jean Jaurès) estiment que les travailleurs peuvent améliorer progressivement leur sort par le suffrage universel, les élections et le vote de lois sociales au Parlement. En 1914, malgré son pacifisme affiché, la Deuxième Internationale échoue à empêcher la Première Guerre mondiale : Jean Jaurès est assassiné le 31 juillet 1914 et la majorité des partis socialistes soutiennent l’effort de guerre de leur propre pays."
+      ],
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Première vs Deuxième Internationale",
+          "contenu": "1re Internationale (AIT, 1864-1876, Londres) : syndicats et militants divisés entre Marx et Bakounine. 2e Internationale (1889-1914, Paris) : grands partis socialistes nationaux (SPD, SFIO), divisés entre révolutionnaires et réformistes, brisée par la guerre de 1914."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Ne pas confondre réformisme et libéralisme",
+          "contenu": "Le socialisme réformiste reste un socialisme qui veut réduire les inégalités et encadrer le capitalisme par des lois votées démocratiquement, contrairement au libéralisme qui refuse l’intervention de l’État."
         }
       ],
       "formules": []
@@ -80,161 +144,296 @@
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Définition et distinction des doctrines",
-      "enonce": "Définissez le libéralisme économique et opposez-le aux grands principes du socialisme marxiste en deux points précis.",
+      "titre": "Associer chaque penseur à sa doctrine",
+      "enonce": "Associe chacun des penseurs suivants à son courant (socialisme utopique, anarchisme, socialisme scientifique ou socialisme réformiste) et cite une idée ou une œuvre qui lui est liée : a) Karl Marx ; b) Charles Fourier ; c) Pierre-Joseph Proudhon ; d) Jean Jaurès.",
       "corrige_etapes": [
-        "Définition du libéralisme économique : doctrine prônant la libre entreprise, la non-intervention de l'État dans l'économie et la loi du marché.",
-        "Premier point de contraste : la propriété des moyens de production. Le libéralisme défend la propriété privée absolue, tandis que le marxisme exige la collectivisation des moyens de production.",
-        "Deuxième point de contraste : le rôle de l'État. Le libéralisme veut un État gendarme minimal, alors que le marxisme préconise un État fort dirigé par les travailleurs pour réorganiser la société."
+        "a) Karl Marx : socialisme scientifique (marxisme) ; auteur avec Engels du Manifeste du Parti communiste (1848) et du Capital (1867), théoricien de la lutte des classes et de la plus-value.",
+        "b) Charles Fourier : socialisme utopique ; inventeur des phalanstères, communautés idéales de travail et de vie fraternelle.",
+        "c) Pierre-Joseph Proudhon : anarchisme (socialisme libertaire) ; auteur de la formule « La propriété, c’est le vol » (1840) et partisan du mutuellisme sans État.",
+        "d) Jean Jaurès : socialisme réformiste ; dirigeant de la SFIO en France (1905), favorable à l’obtention de réformes sociales par la démocratie et le suffrage universel."
       ],
       "necessite_schema": false
     },
     {
       "numero": 2,
       "type": "Application",
-      "titre": "Les courants socialistes",
-      "enonce": "Associez chaque penseur ou courant à sa définition doctrinale : socialisme utopique, marxisme, anarchisme, socialisme réformiste.",
+      "titre": "Repères chronologiques des conquêtes ouvrières",
+      "enonce": "Remets dans l’ordre chronologique les cinq événements suivants en précisant leur date exacte : 1) Légalisation des syndicats en France (loi Waldeck-Rousseau) ; 2) Publication du Manifeste du Parti communiste ; 3) Autorisation des Trade Unions en Grande-Bretagne ; 4) Création de la Deuxième Internationale à Paris ; 5) Reconnaissance du droit de grève en France (loi Ollivier).",
       "corrige_etapes": [
-        "Socialisme utopique : fondé sur la coopération pacifique et la création de cités idéales (ex: Fourier, Owen).",
-        "Marxisme : fondé sur la lutte des classes et la révolution violente menée par le prolétariat.",
-        "Anarchisme : rejet total de l'État et de toute autorité hiérarchique.",
-        "Socialisme réformiste : transformation progressive de la société par la voie parlementaire et les réformes légales."
+        "1. 1824 : Autorisation des Trade Unions en Grande-Bretagne.",
+        "2. 1848 : Publication du Manifeste du Parti communiste par Marx et Engels.",
+        "3. 1864 : Reconnaissance du droit de grève en France (loi Ollivier) — même année que la fondation de la 1re Internationale.",
+        "4. 1884 : Légalisation des syndicats en France (loi Waldeck-Rousseau).",
+        "5. 1889 : Création de la Deuxième Internationale à Paris."
       ],
       "necessite_schema": false
     },
     {
       "numero": 3,
       "type": "Approfondissement",
-      "titre": "L'impact de Rerum Novarum",
-      "enonce": "Expliquez comment l'encyclique Rerum Novarum de Léon XIII positionne l'Église catholique face au capitalisme et au socialisme à la fin du XIXe siècle.",
+      "titre": "Expliquer la rupture entre marxistes et anarchistes",
+      "enonce": "Explique en deux paragraphes distincts les points d’accord puis les points de désaccord entre Karl Marx et Mikhaïl Bakounine au sein de la Première Internationale (1864-1876).",
       "corrige_etapes": [
-        "Analyse du contexte : fin du XIXe siècle, misère ouvrière grandissante et risque de déchristianisation des masses attirées par le socialisme athée.",
-        "Position face au capitalisme : condamnation de l'exploitation excessive des ouvriers et exigence d'un salaire juste garantissant la dignité humaine.",
-        "Position face au socialisme : rejet du marxisme en raison de son matérialisme athée et de son appel à la lutte des classes destructrice de l'ordre social.",
-        "Solution proposée : promotion du catholicisme social, collaboration harmonieuse entre patrons et ouvriers, et création de syndicats chrétiens."
+        "Points d’accord : Marx et Bakounine dénoncent tous deux l’exploitation du prolétariat par le capitalisme, rejettent la propriété privée des grands moyens de production et appellent à une révolution sociale internationale pour émanciper les travailleurs.",
+        "Points de désaccord : Marx veut organiser un parti politique ouvrier discipliné pour conquérir l’État et instaurer une « dictature du prolétariat » transitoire avant la disparition de l’État. Bakounine rejette toute autorité, tout parti centralisé et tout État, même ouvrier, qu’il juge source d’une nouvelle tyrannie.",
+        "Conséquence : cette opposition irréconciliable entraîne l’exclusion des anarchistes au congrès de La Haye en 1872 et affaiblit la Première Internationale jusqu’à sa dissolution en 1876."
       ],
       "necessite_schema": false
     },
     {
       "numero": 4,
-      "type": "Sujet_Examen",
-      "titre": "Dissertation historique : Naissance et évolution du syndicalisme",
-      "enonce": "Dans un développement structuré, montrez comment le syndicalisme est passé d'une phase de clandestinité et de répression à une force reconnue obtenant des conquêtes sociales majeures au cours du XIXe et du début du XXe siècle.",
+      "type": "Approfondissement",
+      "titre": "Comprendre la notion de plus-value chez Marx",
+      "enonce": "À l’aide d’un exemple chiffré simple, explique comment Karl Marx définit la « plus-value » et pourquoi il affirme qu’elle est au cœur de l’exploitation capitaliste.",
       "corrige_etapes": [
-        "Introduction : Définir le syndicalisme, poser la problématique de son émancipation face à l'État et au patronat libéral, et annoncer le plan (répression et clandestinité, conquêtes juridiques, impact sur les lois sociales).",
-        "Développement - Partie 1 : La dure condition ouvrière et l'interdiction des coalitions (Loi Le Chapelier en France). Les grèves réprimées et les mouvements spontanés.",
-        "Développement - Partie 2 : La légalisation progressive du syndicalisme (ex: Loi Waldeck-Rousseau en 1884) et l'institutionnalisation du droit de grève.",
-        "Développement - Partie 3 : Les grandes conquêtes obtenues : diminution du temps de travail, interdiction du travail des enfants, repos hebdomadaire et assurances sociales.",
-        "Conclusion : Bilan de l'action syndicale qui a humanisé le capitalisme et redonné sa dignité au travailleur, ouvrant la voie au dialogue social contemporain."
+        "Principe : dans une usine, l’ouvrier vend sa force de travail au patron pour un salaire fixe qui lui permet tout juste de survivre et d’entretenir sa famille.",
+        "Exemple chiffré : supposons qu’en une journée de 12 heures, un ouvrier crée par son travail une richesse nette de 10 francs, mais que son patron ne lui verse qu’un salaire de 4 francs. La différence de 6 francs constitue la plus-value.",
+        "Analyse marxiste : cette plus-value est créée par le travail non payé de l’ouvrier mais accaparée par le capitaliste sous forme de profit. Pour augmenter ce profit, le patron cherche à allonger la journée de travail ou à baisser les salaires, ce qui nourrit la lutte des classes."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "Dissertation historique (type BFEM Sénégal)",
+      "enonce": "Sujet : Face à la misère ouvrière du XIXe siècle, quelles ont été les réponses syndicales et idéologiques élaborées pour défendre le prolétariat en Europe ?",
+      "corrige_etapes": [
+        "Introduction : contexte de la révolution industrielle et de la question sociale en Europe au XIXe siècle ; définition du syndicalisme et du socialisme ; problématique : comment les travailleurs et les penseurs ont-ils organisé la défense du prolétariat face au capitalisme libéral ? Annonce du plan en deux parties.",
+        "Partie I — L’action syndicale et les conquêtes ouvrières : 1) Sortie de l’interdiction (loi Le Chapelier 1791) vers la reconnaissance légale (Trade Unions 1824, droit de grève 1864, loi Waldeck-Rousseau 1884, CGT 1895) ; 2) Moyens d’action (grèves, manifestations du 1er Mai) et conquêtes sociales (limitation du travail des enfants en 1833 et 1841, assurances sociales de Bismarck 1883-1889, repos hebdomadaire 1906).",
+        "Transition : aux luttes syndicales quotidiennes s’ajoutent des doctrines politiques cherchant à transformer ou renverser le capitalisme.",
+        "Partie II — La diversité des doctrines socialistes et les Internationales : 1) Socialisme utopique (Owen, Fourier, Saint-Simon, Louis Blanc) et anarchisme (Proudhon, Bakounine) ; 2) Socialisme scientifique de Marx et Engels (Manifeste de 1848, Le Capital de 1867, lutte des classes, plus-value, révolution) et courant réformiste (Bernstein, Jean Jaurès) ; 3) Organisation internationale : 1re Internationale (1864-1876) et 2e Internationale (1889-1914) et leurs divisions.",
+        "Conclusion : bilan montrant que syndicalisme et socialisme ont transformé la condition ouvrière et la vie politique européenne, malgré leurs divisions internes ; ouverture vers la reprise de ces luttes syndicales au XXe siècle, y compris dans les colonies africaines."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Commentaire de texte historique (type BFEM Sénégal)",
+      "enonce": "Texte : « L’histoire de toute société jusqu’à nos jours n’a été que l’histoire de luttes de classes. Homme libre et esclave, patricien et plébéien, baron et serf, maître de jurande et compagnon, en un mot oppresseurs et opprimés, en opposition constante, ont mené une guerre ininterrompue [...]. La société tout entière se divise de plus en plus en deux vastes camps ennemis, en deux grandes classes diamétralement opposées : la bourgeoisie et le prolétariat. [...] Prolétaires de tous les pays, unissez-vous ! » — Karl Marx et Friedrich Engels, Manifeste du Parti communiste, février 1848.\n\nQuestions :\n1) Présente le document (nature, auteurs, date, contexte).\n2) D’après le texte, quel est le moteur de l’histoire humaine et quelles sont les deux classes qui s’opposent au XIXe siècle ?\n3) Explique la signification de l’appel final : « Prolétaires de tous les pays, unissez-vous ! ».\n4) Quelle organisation créée en 1864 met en pratique cet appel, et pourquoi finit-elle par se dissoudre en 1876 ?",
+      "corrige_etapes": [
+        "1) Présentation : extrait d’un texte politique et philosophique (manifeste), rédigé par les penseurs allemands Karl Marx et Friedrich Engels en février 1848, année des révolutions européennes (« Printemps des peuples ») et d’essor du capitalisme industriel.",
+        "2) Moteur de l’histoire : la lutte des classes entre « oppresseurs et opprimés ». Au XIXe siècle, les deux grandes classes ennemies sont la bourgeoisie (propriétaire des moyens de production) et le prolétariat (ouvriers salariés).",
+        "3) Sens de l’appel final : Marx et Engels affirment que les ouvriers subissent la même exploitation capitaliste quel que soit leur pays (France, Angleterre, Allemagne). Ils doivent donc dépasser les frontières nationales et s’unir solidairement pour renverser le capitalisme (internationalisme ouvrier).",
+        "4) Organisation de 1864 : l’Association Internationale des Travailleurs (Première Internationale), fondée à Londres en 1864. Elle se dissout en 1876 à cause de la répression après la Commune de Paris (1871) et surtout du conflit irréconciliable entre marxistes (Marx) et anarchistes (Bakounine)."
       ],
       "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "Quel penseur est considéré comme le principal fondateur du socialisme scientifique ou marxisme ?",
+      "question": "Quelle loi française de 1791 interdisait aux ouvriers de former des coalitions et de faire grève ?",
       "options": [
-        "Charles Fourier",
+        "La loi Waldeck-Rousseau",
+        "La loi Le Chapelier",
+        "La loi Ollivier",
+        "Le Factory Act"
+      ],
+      "correctIndex": 1,
+      "explanation": "La loi Le Chapelier (1791) a interdit les corporations, les coalitions ouvrières et les grèves au nom de la liberté économique."
+    },
+    {
+      "question": "En quelle année la loi Waldeck-Rousseau légalise-t-elle les syndicats en France ?",
+      "options": [
+        "1824",
+        "1848",
+        "1864",
+        "1884"
+      ],
+      "correctIndex": 3,
+      "explanation": "La loi Waldeck-Rousseau du 21 mars 1884 reconnaît officiellement la liberté de créer des syndicats professionnels en France."
+    },
+    {
+      "question": "Quel pays européen a reconnu le premier le droit de former des syndicats (Trade Unions) en 1824 ?",
+      "options": [
+        "La Grande-Bretagne",
+        "L’Allemagne",
+        "La Russie",
+        "L’Italie"
+      ],
+      "correctIndex": 0,
+      "explanation": "La Grande-Bretagne, berceau de la révolution industrielle, abroge les Combination Acts et autorise les Trade Unions dès 1824."
+    },
+    {
+      "question": "Quel chancelier allemand a institué les premières assurances sociales (maladie, accidents, retraite) entre 1883 et 1889 ?",
+      "options": [
         "Karl Marx",
-        "Mikhaïl Bakounine",
+        "Otto von Bismarck",
+        "Napoléon III",
         "Robert Owen"
       ],
       "correctIndex": 1,
-      "explanation": "Karl Marx, aux côtés de Friedrich Engels, a fondé le socialisme scientifique basé sur le matérialisme historique et la lutte des classes."
+      "explanation": "Bismarck a créé ces assurances sociales afin de couper l’herbe sous le pied des socialistes tout en améliorant la protection des ouvriers."
     },
     {
-      "question": "Quelle loi française de 1884 a légalisé les syndicats professionnels ?",
+      "question": "Quel penseur socialiste utopique a imaginé les « phalanstères » ?",
       "options": [
-        "La loi Le Chapelier",
-        "La loi sur les 35 heures",
-        "La loi Waldeck-Rousseau",
-        "La loi Ferry"
+        "Charles Fourier",
+        "Mikhaïl Bakounine",
+        "Eduard Bernstein",
+        "Friedrich Engels"
       ],
-      "correctIndex": 2,
-      "explanation": "La loi Waldeck-Rousseau de 1884 abroge la loi Le Chapelier et autorise officiellement la création des syndicats professionnels."
+      "correctIndex": 0,
+      "explanation": "Charles Fourier a conçu le phalanstère comme une communauté idéale où chacun travaillerait selon ses goûts dans l’harmonie."
     },
     {
-      "question": "Quelle encyclique papale de 1891 pose les bases du catholicisme social ?",
+      "question": "À qui attribue-t-on la célèbre formule « La propriété, c’est le vol » (1840) ?",
       "options": [
-        "Pacem in Terris",
-        "Rerum Novarum",
-        "Populorum Progressio",
-        "Laudato si"
-      ],
-      "correctIndex": 1,
-      "explanation": "L'encyclique Rerum Novarum, publiée par le pape Léon XIII en 1891, traite de la condition des ouvriers et de la doctrine sociale de l'Église."
-    },
-    {
-      "question": "Quel courant politique et social rejette catégoriquement toute forme d'État ?",
-      "options": [
-        "Le libéralisme",
-        "Le socialisme réformiste",
-        "L'anarchisme",
-        "Le socialisme utopique"
-      ],
-      "correctIndex": 2,
-      "explanation": "L'anarchisme prône l'abolition immédiate de l'État et de toute forme de domination hiérarchique."
-    },
-    {
-      "question": "Quelle Internationale ouvrière a institué la journée du 1er mai comme fête internationale des travailleurs ?",
-      "options": [
-        "La Première Internationale",
-        "La Deuxième Internationale",
-        "La Troisième Internationale",
-        "La Quatrième Internationale"
+        "Jean Jaurès",
+        "Pierre-Joseph Proudhon",
+        "Louis Blanc",
+        "Robert Owen"
       ],
       "correctIndex": 1,
-      "explanation": "Créée en 1889, la Deuxième Internationale décide en 1889 de faire du 1er mai une journée de manifestation internationale pour la réduction du temps de travail."
+      "explanation": "Pierre-Joseph Proudhon, figure fondatrice de l’anarchisme français, publie cette formule dans Qu’est-ce que la propriété ? en 1840."
     },
     {
-      "question": "Quel est le principal moyen d'action pacifique du syndicat pour obtenir des améliorations salariales ?",
+      "question": "Quel est le titre du grand ouvrage économique publié par Karl Marx à partir de 1867 ?",
       "options": [
-        "Le sabotage",
-        "Le lock-out",
-        "La grève",
-        "L'exil fiscal"
+        "La Richesse des nations",
+        "Le Capital",
+        "Du contrat social",
+        "L’Esprit des lois"
+      ],
+      "correctIndex": 1,
+      "explanation": "Dans Le Capital (1867), Marx analyse les mécanismes du système capitaliste et la formation de la plus-value."
+    },
+    {
+      "question": "Selon Marx, d’où provient le profit du patron capitaliste ?",
+      "options": [
+        "Des dons de l’État",
+        "De la plus-value, c’est-à-dire la part du travail ouvrier non rémunérée",
+        "Des cotisations syndicales",
+        "Des droits de douane"
+      ],
+      "correctIndex": 1,
+      "explanation": "La plus-value est la différence entre la richesse produite par l’ouvrier et le salaire que lui verse le patron."
+    },
+    {
+      "question": "Quel désaccord majeur a provoqué la scission de la Première Internationale en 1872 ?",
+      "options": [
+        "Le choix de la capitale de l’Europe",
+        "L’opposition entre marxistes (conquête de l’État) et anarchistes (suppression immédiate de l’État)",
+        "La question des chemins de fer",
+        "Le prix du charbon"
+      ],
+      "correctIndex": 1,
+      "explanation": "Marx et Bakounine se sont opposés sur le rôle de l’État et de l’organisation politique dans la révolution."
+    },
+    {
+      "question": "Quelle journée internationale de mobilisation ouvrière a été instaurée par la Deuxième Internationale en 1889 ?",
+      "options": [
+        "Le 14 juillet",
+        "Le 1er Mai",
+        "Le 11 novembre",
+        "Le 25 décembre"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le 1er Mai a été choisi en 1889 en hommage aux ouvriers de Chicago mobilisés pour la journée de 8 heures en 1886."
+    },
+    {
+      "question": "Quelle méthode préconisent les socialistes réformistes comme Jean Jaurès ou Eduard Bernstein ?",
+      "options": [
+        "L’insurrection armée immédiate",
+        "La suppression de toutes les élections",
+        "L’obtention progressive de lois sociales par le suffrage universel et le Parlement",
+        "Le retour au système féodal"
       ],
       "correctIndex": 2,
-      "explanation": "La grève, cessation concertée du travail, constitue l'arme majeure du syndicat pour contraindre le patronat à négocier."
+      "explanation": "Les réformistes privilégient la voie démocratique et parlementaire pour améliorer le sort des travailleurs."
+    },
+    {
+      "question": "Quel événement historique entraîne l’éclatement de la Deuxième Internationale en 1914 ?",
+      "options": [
+        "La Révolution française",
+        "Le déclenchement de la Première Guerre mondiale",
+        "La Conférence de Berlin",
+        "L’abolition de l’esclavage"
+      ],
+      "correctIndex": 1,
+      "explanation": "En août 1914, la plupart des partis socialistes européens rallient l’effort de guerre national, brisant la solidarité internationale."
     }
   ],
   "fiche_memo": [
-    "Le syndicalisme naît pour défendre les intérêts matériels et moraux de la classe ouvrière face aux abus du capitalisme libéral.",
-    "Le socialisme utopique (Fourier, Owen) mise sur la coopération pacifique, tandis que le marxisme prône la révolution et la lutte des classes.",
-    "L'anarchisme refuse l'État et toute forme d'autorité, contrairement au socialisme réformiste qui privilégie la voie parlementaire.",
-    "Les conquetes syndicales majeures incluent la legalisation des syndicats, le droit de greve et la reduction du temps de travail.",
-    "Les Internationales ouvrieres (1864 et 1889) ont structure la solidarite transnationale du proletariat.",
-    "L'encyclique Rerum Novarum (1891) marque l'engagement de l'Église catholique en faveur de la justice sociale et du juste salaire."
+    "Syndicalisme : association d’ouvriers pour défendre salaires et conditions de travail par la grève et la négociation.",
+    "Conquêtes clés : Trade Unions (1824, G.-B.), droit de grève (1864, France), loi Waldeck-Rousseau (1884, France), assurances sociales de Bismarck (1883-1889).",
+    "Socialisme utopique : Owen, Fourier (phalanstères), Saint-Simon, Louis Blanc — recherche d’une société fraternelle sans violence.",
+    "Anarchisme : Proudhon (« La propriété, c’est le vol », 1840) et Bakounine — rejet total de l’État et de toute autorité.",
+    "Marxisme (socialisme scientifique) : Marx et Engels (Manifeste du Parti communiste 1848, Le Capital 1867) — lutte des classes, plus-value, révolution prolétarienne.",
+    "1re Internationale (AIT, Londres 1864-1876) : solidarité internationale, brisée par la scission Marx/Bakounine (1872).",
+    "2e Internationale (Paris 1889-1914) : grands partis socialistes (SPD, SFIO), instaure le 1er Mai, divisée entre révolutionnaires et réformistes (Jaurès, Bernstein), brisée en 1914."
   ],
   "lexique": [
     {
-      "terme": "Prolétariat",
-      "definition": "Classe sociale des travailleurs salariés ne possédant pas les moyens de production et vivant de la vente de leur force de travail."
-    },
-    {
-      "terme": "Syndicalisme",
-      "definition": "Mouvement d'organisation des travailleurs en associations professionnelles pour la défense de leurs droits et intérêts."
-    },
-    {
-      "terme": "Lutte des classes",
-      "definition": "Concept marxiste selon lequel l'histoire est mue par l'affrontement permanent entre les exploiteurs (détenteurs du capital) et les exploités."
-    },
-    {
-      "terme": "Encyclique",
-      "definition": "Lettre circulaire adressée par le pape aux évêques et aux fidèles catholiques, abordant des questions doctrinales ou sociales."
+      "terme": "Syndicat",
+      "definition": "Organisation permanente de travailleurs créée pour défendre leurs intérêts professionnels, matériels et moraux."
     },
     {
       "terme": "Grève",
-      "definition": "Cessation concertée et collective du travail par les salariés pour faire aboutir des revendications professionnelles."
+      "definition": "Arrêt collectif et concerté du travail décidé par des salariés pour appuyer leurs revendications."
     },
     {
       "terme": "Socialisme utopique",
-      "definition": "Courant de pensée socialiste du début du XIXe siècle visant à réorganiser la société sur des bases coopératives sans lutte révolutionnaire."
+      "definition": "Premier courant socialiste du XIXe siècle cherchant à créer pacifiquement des communautés idéales égalitaires."
+    },
+    {
+      "terme": "Anarchisme",
+      "definition": "Doctrine politique qui rejette toute autorité, en particulier l’État, et défend une société librement fédérée."
+    },
+    {
+      "terme": "Marxisme",
+      "definition": "Doctrine de Karl Marx et Friedrich Engels analysant le capitalisme par la lutte des classes et appelant à la révolution prolétarienne."
+    },
+    {
+      "terme": "Lutte des classes",
+      "definition": "Conflit permanent, selon Marx, entre la classe dominante qui possède les moyens de production et la classe exploitée."
+    },
+    {
+      "terme": "Plus-value",
+      "definition": "Dans l’analyse marxiste, différence entre la valeur créée par le travail de l’ouvrier et le salaire que lui verse le patron."
+    },
+    {
+      "terme": "Réformisme",
+      "definition": "Courant socialiste qui privilégie les élections et les réformes légales progressives plutôt que la révolution violente."
+    },
+    {
+      "terme": "Internationale ouvrière",
+      "definition": "Organisation regroupant les mouvements, syndicats ou partis ouvriers de différents pays pour coordonner leurs luttes."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Syndicalisme",
+      "front": "Quelles sont les deux grandes lois françaises de 1864 et 1884 ?",
+      "back": "1864 (loi Ollivier) : reconnaissance du droit de grève. 1884 (loi Waldeck-Rousseau) : légalisation des syndicats professionnels."
+    },
+    {
+      "tag": "Utopisme",
+      "front": "Cite quatre grands représentants du socialisme utopique.",
+      "back": "Robert Owen (New Lanark), Charles Fourier (phalanstères), Claude-Henri de Saint-Simon et Louis Blanc (ateliers sociaux)."
+    },
+    {
+      "tag": "Anarchisme",
+      "front": "Quelle est la position de Proudhon et Bakounine vis-à-vis de l’État ?",
+      "back": "Ils rejettent toute forme d’État et d’autorité centralisée, jugeant qu’un État — même dirigé par des ouvriers — reste un instrument d’oppression."
+    },
+    {
+      "tag": "Marxisme",
+      "front": "Quelles sont les étapes prévues par Marx pour passer du capitalisme au communisme ?",
+      "back": "Prise de conscience du prolétariat -> révolution prolétarienne -> dictature du prolétariat et collectivisation -> société communiste sans classes."
+    },
+    {
+      "tag": "Internationales",
+      "front": "Pourquoi la Première Internationale (1864-1876) a-t-elle échoué ?",
+      "back": "À cause de la répression après la Commune de Paris (1871) et surtout de la scission entre marxistes (Marx) et anarchistes (Bakounine) en 1872."
+    },
+    {
+      "tag": "Réformisme",
+      "front": "Quelle différence sépare révolutionnaires et réformistes dans la 2e Internationale ?",
+      "back": "Les révolutionnaires veulent renverser le capitalisme par la révolution ; les réformistes (Bernstein, Jaurès) veulent obtenir des lois sociales par le suffrage universel."
     }
   ],
   "metadata_future": {
     "wolof_pret": false
-  },
-  "partie": "Programme officiel",
-  "resume_court": "Étude approfondie de la naissance du syndicalisme, des grands courants du socialisme et du rôle des Internationales ouvrières et du catholicisme social face au capitalisme libéral du XIXe siècle."
+  }
 }

@@ -1,72 +1,125 @@
 {
   "id": "3eme-hist-19-tirailleurs-senegalais",
   "niveau": "3eme",
-  "serie": "Tronc Commun",
+  "serie": "Collège — BFEM",
   "matiere": "histoire",
   "numero_chapitre": 19,
   "titre_chapitre": "Dossier sur les tirailleurs sénégalais dans les deux guerres (activité de consolidation)",
   "duree_heures": 4,
+  "partie": "Partie 4 : Les crises et conflits du XXe siècle",
+  "resume_court": "Créé en 1857 par Louis Faidherbe à Saint-Louis, le corps des tirailleurs sénégalais a réuni des soldats venus de toute l'Afrique occidentale et centrale. Mobilisés massivement durant les deux guerres mondiales (recrutement de Blaise Diagne en 1918, Verdun, Chemin des Dames, Libération en 1944), ils ont payé un lourd « impôt du sang », marqué par le drame de Thiaroye le 1er décembre 1944, qui a accéléré la prise de conscience anticoloniale.",
   "objectifs_pedagogiques": [
-    "Expliquer l'origine du corps des tirailleurs senegalais et son recrutement massif en 1914-1918 et 1939-1945",
-    "Retracer leur engagement sur les fronts d'Europe, d'Afrique et d'Orient",
-    "Analyser les consequences politiques et memorielles incluant le role de Blaise Diagne et le drame de Thiaroye 1944"
+    "Expliquer les origines du corps des tirailleurs sénégalais créé en 1857 par Louis Faidherbe.",
+    "Analyser les modalités du recrutement en AOF, notamment le rôle de Blaise Diagne en 1918.",
+    "Identifier les grands fronts où se sont illustrés les tirailleurs durant la Première et la Seconde Guerre mondiale.",
+    "Expliquer les causes, le déroulement et la portée historique du massacre de Thiaroye (1er décembre 1944).",
+    "Mesurer le rôle des anciens combattants dans l'éveil nationaliste et la mémoire contemporaine au Sénégal."
   ],
   "prerequis": [
-    "La premiere guerre mondiale et ses consequences generales",
-    "L'establishment et le fonctionnement du systeme colonial en Afrique Occidentale Francaise",
-    "La seconde guerre mondiale et la liberation de la France"
+    "La conquête coloniale française en Afrique occidentale et le statut de l'AOF (sujets coloniaux et citoyens des Quatre Communes).",
+    "Les grandes étapes de la Première Guerre mondiale (1914-1918) et de la Seconde Guerre mondiale (1939-1945).",
+    "La notion de « guerre totale » et la mobilisation des empires coloniaux."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Qui a fondé le corps des tirailleurs sénégalais par décret en juillet 1857 ?",
+      "options": [
+        "Charles Mangin",
+        "Louis Faidherbe",
+        "Blaise Diagne",
+        "Charles de Gaulle"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le gouverneur du Sénégal Louis Faidherbe crée le premier bataillon de tirailleurs sénégalais à Saint-Louis en 1857."
+    },
+    {
+      "question": "Quel homme politique sénégalais dirige la grande campagne de recrutement de 1918 en AOF ?",
+      "options": [
+        "Léopold Sédar Senghor",
+        "Blaise Diagne",
+        "Lamine Guèye",
+        "Mamadou Dia"
+      ],
+      "correctIndex": 1,
+      "explanation": "Premier député noir africain à l'Assemblée nationale française, Blaise Diagne est nommé commissaire de la République en 1918 pour recruter des tirailleurs."
+    },
+    {
+      "question": "À quelle date exacte a lieu le massacre des tirailleurs rapatriés au camp de Thiaroye, près de Dakar ?",
+      "options": [
+        "11 novembre 1918",
+        "18 juin 1940",
+        "1er décembre 1944",
+        "8 mai 1945"
+      ],
+      "correctIndex": 2,
+      "explanation": "Le 1er décembre 1944, l'armée coloniale ouvre le feu sur des tirailleurs qui réclamaient le paiement de leurs soldes et primes de démobilisation."
+    }
   ],
   "sections": [
     {
-      "titre": "1. Origine et recrutement dans les deux guerres mondiales",
-      "explication_complete": [
-        "Le corps des tirailleurs senegalais trouve ses origines au XIXe siecle, plus precisement en 1857 sous l'impulsion de Louis Faidherbe, gouverneur de l'Afrique Occidentale Francaise (AOF). Confronte a des resistants redoutables comme El Hadj Omar Tall ou Lat Dior, Faidherbe ressent le besoin urgent de creer une force militaire locale pour epargner les troupes europeennes aux prises avec le climat tropical et les maladies. Initialement compose de recus de la traite, d'esclaves rachetes et de volontaires, ce corps militaire integre des hommes de toute l'Afrique de l'Ouest, bien que l'appellation generique de tirailleurs senegalais soit restee collee a l'ensemble des soldats indigenes de l'AOF.",
-        "Durant la Premiere Guerre mondiale (1914-1918), face a l'enlisement du conflit et a l'enorme saignee demographique dans les tranchees, la France met en oeuvre une politique de recrutement intensif et souvent force. C'est dans ce contexte que le depute Blaise Diagne, premier Noir africain elu a la Chambre des deputes francaise, est nomme Commissaire de la Republique en 1918. Charge d'accelerer le recrutement, il parcourt le Senegal et l'AOF pour promettre l'extension des droits civiques et politiques en echange de l'enrolement massif des jeunes Africains. Ce pacte moral conduit a l'envoi de dizaines de milliers de soldats sur les fronts europeens.",
-        "Lors de la Seconde Guerre mondiale (1939-1945), le processus de recrutement se repete malgre l'affaiblissement de l'autorite coloniale apres la defaite de la France en 1940. Les tirailleurs jouent un role cle dans les operations de reconquete, notamment lors de la campagne de France en 1940, puis dans les armees de la Liberation conduites par le General de Gaulle. Ils se distinguent lors des debarquements en Provence et de la liberation de plusieurs villes europeennes, confirmant leur statut de combattants d'elite tout en subissant de lourdes pertes materielles et humaines."
-      ],
+      "titre": "1. Naissance du corps (1857) et mobilisation dans la Grande Guerre (1914-1918)",
+      "explication_complete": "Le corps des « tirailleurs sénégalais » est créé officiellement le 21 juillet 1857 à Saint-Louis du Sénégal par le gouverneur français Louis Faidherbe, qui souhaite disposer d'une infanterie locale aguerrie, adaptée au climat et moins coûteuse que les troupes européennes. Malgré l'adjectif « sénégalais », hérité du lieu de leur création, ces régiments recrutent rapidement dans toute l'Afrique occidentale française (Sénégal, Soudan français/Mali, Haute-Volta/Burkina Faso, Guinée, Côte d'Ivoire, Dahomey/Bénin, Niger) ainsi qu'en Afrique équatoriale. D'abord utilisés dans la conquête coloniale, ils sont ensuite théorisés par le général Charles Mangin dans son livre La Force noire (1910) comme un réservoir d'hommes indispensable pour défendre la France face à l'Allemagne.\n\nDès le déclenchement de la Première Guerre mondiale en août 1914, la France fait appel à ses colonies. Plus de 180 000 tirailleurs d'AOF sont mobilisés entre 1914 et 1918, dont environ 135 000 combattent directement sur les fronts européens et orientaux. Au début, le recrutement s'effectue souvent de manière brutale et forcée par l'intermédiaire des chefs de canton, provoquant des fuites dans la brousse et même des révoltes armées dans plusieurs régions d'AOF.\n\nEn 1918, alors que la France manque cruellement de soldats, le président du Conseil Georges Clemenceau fait appel à Blaise Diagne, élu en 1914 premier député africain des Quatre Communes du Sénégal (Saint-Louis, Gorée, Dakar, Rufisque). Nommé « commissaire de la République » avec rang de gouverneur général, Blaise Diagne mène une vaste tournée en AOF et obtient l'enrôlement de plus de 63 000 hommes. Il accepte cette mission dans l'espoir d'obtenir en contrepartie l'égalité des droits civiques et la citoyenneté française pour les combattants africains — ce qu'il appelle « l'impôt du sang » — même si les promesses faites aux sujets coloniaux ne seront que très partiellement tenues après 1918.\n\nSur les champs de bataille, les tirailleurs sénégalais affrontent des conditions terribles : froid glacial des tranchées, boue, gaz de combat et assauts meurtriers. Ils s'illustrent sur la Marne, aux Dardanelles, dans la Somme, lors de la reprise du fort de Douaumont à Verdun (octobre 1916) et surtout dans l'offensive catastrophique du Chemin des Dames (avril 1917), où des milliers d'entre eux tombent sous les mitrailleuses allemandes. Environ 30 000 tirailleurs périssent durant la Grande Guerre, laissant une empreinte durable dans les familles sénégalaises et africaines.",
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "L'appellation generique du tirailleur",
-          "contenu": "Le terme de tirailleur senegalais est un abus de langage administratif. Les soldats provenaient de l'ensemble des colonies de l'Afrique Occidentale Francaise et de l'Afrique Equatoriale Francaise, englobant des populations du Senegal, du Soudan francais (actuel Mali), de la Haute-Volta (actuel Burkina Faso), de la Guinee ou du Dahomey (actuel Benin)."
+          "titre": "Pourquoi les appelle-t-on « tirailleurs sénégalais » ?",
+          "contenu": "Le nom vient du fait que le premier bataillon a été créé au Sénégal (Saint-Louis) par Faidherbe en 1857. En réalité, ces unités regroupaient des soldats originaires de l'ensemble de l'AOF et de l'AEF (Mali, Guinée, Burkina Faso, Côte d'Ivoire, Bénin, Tchad, Sénégal, etc.)."
         },
         {
           "type": "ATTENTION",
-          "titre": "La realite du recrutement",
-          "contenu": "Contrairement au mythe du volontariat systematique, le recrutement reposait tres souvent sur des methodes autoritaires : les chefs de canton et les administrateurs coloniaux fixaient des quotas par village, recourant parfois a la force et a la contrainte directe pour remplir les contingents militaires."
+          "titre": "La différence entre originaires des Quatre Communes et sujets de l'AOF",
+          "contenu": "Grâce aux lois Blaise Diagne de 1915-1916, les originaires des Quatre Communes du Sénégal (Saint-Louis, Gorée, Dakar, Rufisque) sont reconnus citoyens français et servent dans l'armée régulière métropolitaine, alors que les autres Africains, soumis au régime de l'Indigénat, servent comme tirailleurs."
         }
       ],
       "formules": []
     },
     {
-      "titre": "2. Des champs de bataille au drame de Thiaroye (1944)",
-      "explication_complete": [
-        "Sur les champs de bataille, la bravoure des tirailleurs senegalais est largement saluee par l'etat-major mais elle se paie au prix fort. Ils sont souvent employes comme chair a canon, envoyes en premiere ligne dans les offensives les plus meurtries, notamment dans les boues de Verdun ou lors des combats d'hiver en Europe. Cette participation massive a la defense de la metropole cree un lien paradoxal entre la colonie et la puissance tutrice, fonde sur le sang verse.",
-        "Le paroxysme de l'injustice coloniale eclate au lendemain de la Seconde Guerre mondiale avec le drame du camp de Thiaroye, situe pres de Dakar au Senegal. Le 1er decembre 1944, des centaines de tirailleurs demobilises, rentrant d'europe ou ils ont ete prisonniers de guerre, se reunissent dans ce camp de transit pour reclamer le paiement de leurs soldes arrierees et de leurs primes de demobilisation. Les autorites coloniales, craignant une contamination subversive et refusant de ceder a leurs revendications legitimes, qualifient leur mouvement de mutinerie.",
-        "La reponse de l'armee francaise est d'une violence extreme. Des forces regulieres accompagnées de chars d'assaut ouvrent le feu sur les ex-combattants desarmes ou endormis. Le bilan officiel minimise les pertes, mais les recherches historiques contemporaines attestent de dizaines de morts, de blesses graves et de condamnations arbitraires a des peines de prison pour les survivants. Ce massacre marque une fracture irremediable dans les relations entre la France et ses colonies."
-      ],
+      "titre": "2. Les tirailleurs dans la Seconde Guerre mondiale : de 1940 à la Libération (1944-1945)",
+      "explication_complete": "Lors de la Seconde Guerre mondiale, la France mobilise à nouveau massivement l'Afrique : près de 200 000 tirailleurs sénégalais participent au conflit entre 1939 et 1945. Dès la campagne de France de mai-juin 1940, environ 40 000 d'entre eux combattent courageusement face à l'offensive éclair de la Wehrmacht. Dans cette débâcle, plusieurs unités de tirailleurs résistent jusqu'à la dernière cartouche, notamment à Chasselay (près de Lyon), où l'armée nazie, animée par son idéologie raciste, exécute sommairement des centaines de prisonniers africains en juin 1940. Des milliers d'autres tirailleurs faits prisonniers (dont le futur président Léopold Sédar Senghor) sont internés dans des camps en France occupée (les Frontstalags).\n\nAprès l'armistice de juin 1940, les tirailleurs se retrouvent au cœur de la reconstitution de la France libre du général de Gaulle, notamment en Afrique équatoriale française (ralliée par Félix Éboué au Tchad) puis en AOF après le ralliement de Dakar en novembre 1942. Les bataillons africains se distinguent en Libye (Bir Hakeim, 1942), en Tunisie, en Corse, en Italie (bataille de Monte Cassino) et sur l'île d'Elbe.\n\nLeur contribution devient décisive lors de la libération de la France métropolitaine. Le 15 août 1944, les tirailleurs sénégalais et les troupes coloniales forment une part essentielle de l'Armée B (future 1re armée française du général de Lattre de Tassigny) qui débarque en Provence. Ils libèrent Toulon, Marseille, la vallée du Rhône, Lyon et progressent vers les Vosges et l'Alsace. Leur bravoure est saluée par la population française libérée.\n\nPourtant, dès l'automne 1944, les autorités françaises procèdent au « blanchiment » des troupes : officiellement pour protéger les soldats africains de l'hiver européen, mais aussi pour donner un visage exclusivement métropolitain à l'armée victorieuse et intégrer les résistants des FFI, environ 20 000 tirailleurs sont retirés du front, remplacés par de jeunes Français et dirigés vers des camps de transit en vue de leur rapatriement en Afrique. Beaucoup ressentent cette décision comme une profonde injustice après tant de sacrifices.",
       "encadres": [
         {
           "type": "EXEMPLE_RESOLU",
-          "titre": "Analyse d'un temoignage du drame de Thiaroye",
-          "contenu": "Enonce : Comment interpreter la reaction des autorites coloniales face aux revendications des tirailleurs en decembre 1944 ?\nResolution : Les autorites coloniales craignaient que des soldats africains formes au maniement des armes et ayant connu l'egalite relative sur le sol europeen ne constituent un foyer de contestation anticoloniale une fois rentres dans leurs villages. La repression sanglante visait donc a dissuader toute velleite d'emancipation par la terreur.",
-          "conclusion": "Le massacre de Thiaroye revele la nature oppressive du systeme colonial qui deniait aux Africains les droits elementaires garantis aux autres veterans de guerre."
+          "titre": "Qu'est-ce que le « blanchiment » des troupes en 1944 ?",
+          "contenu": "À l'automne 1944, juste après que les tirailleurs africains ont contribué à libérer le sud de la France (débarquement de Provence), l'état-major français retire environ 20 000 soldats noirs de la 1re armée pour les remplacer par des jeunes métropolitains. Cette mesure prive de nombreux tirailleurs de la victoire finale et de la reconnaissance attendue."
+        },
+        {
+          "type": "METHODE",
+          "titre": "Comparer 1914-1918 et 1939-1945 pour les tirailleurs",
+          "contenu": "Dans les deux guerres : recrutement massif en AOF (~180 000 en 14-18 ; ~200 000 en 39-45), combats décisifs en Europe (Verdun/Chemin des Dames en 14-18 ; campagne de France 1940, Italie, Provence 1944 en 39-45) et espoir déçu d'égalité avec la métropole."
         }
       ],
       "formules": []
     },
     {
-      "titre": "3. La « dette du sang » et l'eveil politique",
-      "explication_complete": [
-        "Le concept de la dette du sang est brandi par les elites africaines et les anciens combattants pour exiger une reconnaissance politique et sociale de la part de la metropole. Ayant verse leur sang pour sauver la France du peril allemand a deux reprises, les Africains estiment que le pacte colonial doit etre profondement revise. Cet argument moral et historique sert de levier ideologique aux mouvements nationalistes naissants en AOF.",
-        "Au lendemain de 1945, l'influence politique se structure autour d'hommes formes par l'experience de la guerre et des parlements francais. L'abolition du Code de l'indigenat et le vote de la loi Lamine Gueye en 1946, qui accorde la citoyennete francaise a tous les ressortissants d'outre-mer sans pour autant supprimer toutes les discriminations, illustrent les premiers resultats de cette pression politique. De plus, de futurs leaders de l'independance comme Leopold Sedar Senghor tirent de cette periode les enseignements de la necessite d'une emancipation structurelle.",
-        "Ainsi, la participation des tirailleurs senegalais aux guerres mondiales, loin de consolider definitivement l'Empire francais, a paradoxalement accelere sa desintegration. En se frottant aux realites europeennes et en prenant conscience de leur valeur humaine sur le champ de bataille, les soldats ont nourri la prise de conscience anticoloniale qui aboutira aux independances des annees 1960."
+      "titre": "3. Le massacre de Thiaroye (1er décembre 1944) : un tournant tragique",
+      "explication_complete": "À la fin de l'année 1944, plus d'un millier de tirailleurs sénégalais, anciens prisonniers de guerre libérés des camps allemands en France, sont rapatriés par bateau à Dakar et regroupés au camp militaire de Thiaroye, dans la banlieue dakaroise, en attendant leur démobilisation. Ces hommes ont survécu aux combats de 1940 et à quatre années de captivité. Avant leur départ de France, les autorités leur avaient promis le versement intégral de leurs arriérés de solde, de leurs indemnités de captivité et de leurs primes de démobilisation.\n\nArrivés à Thiaroye en novembre 1944, les tirailleurs découvrent avec colère que l'administration coloniale refuse de leur payer la totalité des sommes dues et applique un taux de change fortement défavorable par rapport aux soldats métropolitains, les privant d'une grande partie de leurs économies. Excédés par cette discrimination flagrante et par le mépris de certains officiers, les tirailleurs manifestent pacifiquement dans le camp et refusent d'être renvoyés dans leurs villages tant que leurs droits financiers ne sont pas respectés.\n\nAu lieu d'écouter leurs revendications légitimes, le commandement militaire français en AOF (général Dagnan et général Boisboissel) considère cette protestation comme une « mutinerie » dangereuse pour l'ordre colonial. À l'aube du 1er décembre 1944, le camp de Thiaroye est encerclé par des troupes lourdement armées appuyées par des blindés. L'ordre est donné d'ouvrir le feu sur les tirailleurs rassemblés et désarmés. Le bilan officiel français de l'époque annonce 35 morts, mais les travaux des historiens contemporains estiment le nombre réel de victimes à plusieurs dizaines, voire plusieurs centaines de tués, enterrés à la hâte dans des fosses communes. Trente-quatre survivants sont en outre jugés et condamnés à de lourdes peines de prison avant d'être amnistiés en 1947.\n\nLe massacre de Thiaroye constitue un choc immense dans toute l'Afrique occidentale. Il révèle de façon brutale l'hypocrisie du système colonial, qui exigeait le sang des Africains pour libérer la France de la tyrannie nazie mais répondait par les balles lorsque ces mêmes soldats réclamaient l'égalité et la justice. Cet événement marque une rupture morale définitive entre l'Afrique et l'ordre colonial.",
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Les 3 éléments clés du drame de Thiaroye (1er décembre 1944)",
+          "contenu": "1) Cause : refus de l'administration coloniale de verser intégralement les soldes, rappels de captivité et primes de démobilisation aux tirailleurs rapatriés. 2) Fait : répression sanglante à l'aube du 1er décembre 1944 au camp de Thiaroye (banlieue de Dakar). 3) Portée : prise de conscience brutale de l'injustice coloniale et accélération du nationalisme africain."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Thiaroye et la justice mémorielle",
+          "contenu": "Le massacre de Thiaroye a longtemps été occulté ou minimisé. Des œuvres majeures comme le poème « Tyaroye » de Léopold Sédar Senghor (Hosties noires, 1948) et le film « Camp de Thiaroye » d'Ousmane Sembène (1988) ont contribué à rétablir la vérité historique."
+        }
       ],
+      "formules": []
+    },
+    {
+      "titre": "4. Anciens combattants, éveil nationaliste et mémoire au Sénégal",
+      "explication_complete": "Le retour des tirailleurs sénégalais après 1918 et surtout après 1945 transforme profondément les sociétés africaines. Ces anciens combattants ont voyagé, découvert l'Europe, combattu côte à côte avec des soldats blancs et constaté que le colonisateur n'était ni invincible ni supérieur. Beaucoup reviennent avec une conscience politique aiguë : ayant risqué leur vie au nom de la liberté et de la démocratie contre le nazisme, ils refusent désormais le statut humiliant de « sujet » colonial, le travail forcé et le code de l'Indigénat.\n\nDans les villages comme dans les villes du Sénégal (Dakar, Thiès, Saint-Louis, Kaolack, Ziguinchor), les anciens combattants jouissent d'un grand prestige moral. Ils s'engagent activement dans les nouveaux partis politiques (SFIO, BDS de Senghor, RDA) et les syndicats, contribuant à diffuser les idées d'égalité, de dignité et d'émancipation. Leur sacrifice est aussi un argument politique majeur utilisé par les élus africains à l'Assemblée nationale française (Lamine Guèye, Léopold Sédar Senghor, Félix Houphouët-Boigny) pour obtenir l'abolition du travail forcé et de l'Indigénat en 1946.\n\nMalgré leur rôle historique, les tirailleurs subissent après les indépendances de 1960 une nouvelle injustice : la « cristallisation » des pensions décidée par la France en 1959, qui gèle leurs retraites militaires à un niveau très inférieur à celui de leurs camarades français. Il faudra des décennies de mobilisation juridique et politique pour obtenir la « décristallisation » progressive des pensions dans les années 2000-2010, alors que la grande majorité des vétérans avait déjà disparu.\n\nAujourd'hui, le Sénégal entretient activement la mémoire des tirailleurs sénégalais. En 2004, le Sénégal instaure la « Journée du Tirailleur » célébrée chaque 23 août (date anniversaire de la libération de Toulon en 1944). À Dakar, la statue emblématique « Demba et Dupont » (le tirailleur et le poilu français côte à côte) a été réinstallée devant la gare de Dakar, sur la place du Tirailleur, et le cimetière militaire de Thiaroye demeure un haut lieu de recueillement pour transmettre aux jeunes générations l'histoire de ce sacrifice commun.",
       "encadres": [
         {
           "type": "METHODE",
-          "titre": "Comment traiter une dissertation sur les tirailleurs et l'eveil politique",
-          "contenu": "1. Introduire en definissant le corps des tirailleurs et en posant la problematique liee au paradoxe entre l'engagement militaire et l'exploitation coloniale.\n2. Developper dans un premier temps l'apport militaire et les promesses faites (Blaise Diagne).\n3. Analyser dans un second temps la trahison coloniale illustree par Thiaroye 1944.\n4. Conclure sur l'impact de ces evenements dans la prise de conscience politique menant aux independances."
+          "titre": "Relier les tirailleurs au chapitre sur la décolonisation",
+          "contenu": "Au BFEM, les tirailleurs sont un exemple incontournable pour illustrer les causes internes et externes de la décolonisation : la fin du mythe de l'invincibilité du colonisateur, la prise de conscience des droits et le choc moral de Thiaroye."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Citer des lieux et symboles de mémoire au Sénégal",
+          "contenu": "Pour enrichir une conclusion au BFEM, tu peux citer : le cimetière militaire de Thiaroye, la place du Tirailleur à Dakar (statue « Demba et Dupont »), la Journée du Tirailleur (23 août), le poème « Tyaroye » de Senghor (1948) et le film « Camp de Thiaroye » d'Ousmane Sembène (1988)."
         }
       ],
       "formules": []
@@ -76,157 +129,287 @@
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Les origines du corps des tirailleurs",
-      "enonce": "Donnez la date de creation du corps des tirailleurs senegalais ainsi que le nom du gouverneur general de l'AOF qui en est a l'origine. Expliquez brievement la motivation strategique de cette decision a l'epoque.",
+      "titre": "Vrai ou Faux sur les tirailleurs sénégalais",
+      "enonce": "Indiquez si chacune des affirmations suivantes est vraie ou fausse, puis corrigez les affirmations fausses : a) Les tirailleurs sénégalais étaient tous originaires du Sénégal actuel. b) Le corps a été créé en 1857 par Louis Faidherbe. c) Blaise Diagne a dirigé la campagne de recrutement de 1918. d) Le massacre de Thiaroye s'est produit en 1918.",
       "corrige_etapes": [
-        "Etape 1 : Identifier la date et le personnage cle : annee 1857, gouverneur Louis Faidherbe.",
-        "Etape 2 : Exposer la motivation : pallier le manque de troupes europeennes dans les zones tropicales et reduire les pertes dues aux maladies endemiques face aux resistances locales."
+        "a) Faux : ils venaient de toute l'AOF et de l'AEF (Mali, Burkina Faso, Guinée, Côte d'Ivoire, Bénin, Tchad, Sénégal...), même si le premier bataillon a été fondé au Sénégal.",
+        "b) Vrai : Louis Faidherbe a créé le premier bataillon de tirailleurs sénégalais à Saint-Louis en juillet 1857.",
+        "c) Vrai : nommé commissaire de la République par Clemenceau, Blaise Diagne a recruté plus de 63 000 hommes en AOF en 1918.",
+        "d) Faux : le massacre de Thiaroye a eu lieu le 1er décembre 1944, vers la fin de la Seconde Guerre mondiale."
       ],
       "necessite_schema": false
     },
     {
       "numero": 2,
       "type": "Application",
-      "titre": "Le role de Blaise Diagne en 1918",
-      "enonce": "Quel role politique majeur Blaise Diagne a-t-il joue durant la Premiere Guerre mondiale concernant le recrutement des tirailleurs senegalais au Senegal et en AOF ?",
+      "titre": "Situer les grands fronts des tirailleurs",
+      "enonce": "Classez les lieux suivants selon qu'ils appartiennent à la Première Guerre mondiale (1914-1918) ou à la Seconde Guerre mondiale (1939-1945) : Verdun ; Débarquement de Provence ; Chemin des Dames ; Chasselay ; Bir Hakeim ; Thiaroye.",
       "corrige_etapes": [
-        "Etape 1 : Rappeler le statut de Blaise Diagne (premier depute noir africain elu).",
-        "Etape 2 : Expliquer sa mission de Commissaire de la Republique en 1918 charge de negocier et d'intensifier le recrutement militaire en echange de garanties sur les droits civiques."
+        "Première Guerre mondiale (1914-1918) : Verdun (fort de Douaumont, 1916), Chemin des Dames (avril 1917).",
+        "Seconde Guerre mondiale (1939-1945) : Chasselay (juin 1940), Bir Hakeim (1942), Débarquement de Provence (août 1944), Thiaroye (1er décembre 1944)."
       ],
       "necessite_schema": false
     },
     {
       "numero": 3,
       "type": "Approfondissement",
-      "titre": "L'analyse du drame de Thiaroye",
-      "enonce": "Redigez un paragraphe argumente expliquant les causes profondes du massacre du 1er decembre 1944 au camp de Thiaroye pres de Dakar.",
+      "titre": "Expliquer le recrutement de 1918 et le pari de Blaise Diagne",
+      "enonce": "Pourquoi Georges Clemenceau fait-il appel à Blaise Diagne en 1918, et quelles contreparties Blaise Diagne espérait-il obtenir pour les Africains ?",
       "corrige_etapes": [
-        "Etape 1 : Contextualiser le retour des anciens combattants demobilises reclamant leurs soldes et primes legitimes apres des annees de captivite ou de combats.",
-        "Etape 2 : Analyser la peur de l'administration coloniale face a des soldats aguerris reclamant l'egalite de traitement.",
-        "Etape 3 : Conclure sur la volonte d'etouffer toute velleite d'emancipation par une repression militaire sanglante."
+        "1) Besoin français : en 1918, la France est saignée par quatre ans de guerre et les recrutements forcés menés par l'administration coloniale provoquaient des résistances en AOF. Clemenceau s'appuie sur le prestige du premier député noir africain pour convaincre les populations.",
+        "2) Pari politique de Blaise Diagne : il accepte pour prouver que les Africains méritent l'égalité civique par « l'impôt du sang ». Il espère l'extension de la citoyenneté, la fin de l'Indigénat, des pensions et des écoles, promesses qui seront largement déçues après la guerre."
       ],
       "necessite_schema": false
     },
     {
       "numero": 4,
-      "type": "Sujet_Examen",
-      "titre": "Dissertation historique : Guerres mondiales et emancipation africaine",
-      "enonce": "Dans quelle mesure la participation des tirailleurs senegalais aux deux guerres mondiales a-t-elle contribue a l'eveil de la conscience politique anticoloniale en Afrique de l'Ouest ?",
+      "type": "Approfondissement",
+      "titre": "Analyser le choc de Thiaroye dans l'histoire coloniale",
+      "enonce": "Expliquez les causes du drame de Thiaroye (1er décembre 1944) et montrez en quoi cet événement a accéléré l'éveil nationaliste en Afrique occidentale.",
       "corrige_etapes": [
-        "Etape 1 : Introduction avec definition des termes, accroche historique sur l'engagement et problematique sur le basculement de la collaboration a la contestation.",
-        "Etape 2 : Developpement partie 1 : L'effort de guerre massif et le mythe de la reconnaissance metropolitaine (1914-1918, 1939-1945).",
-        "Etape 3 : Developpement partie 2 : Les frustrations et la rupture definitive incarnee par le drame de Thiaroye.",
-        "Etape 4 : Developpement partie 3 : L'emergence d'une nouvelle elite politique et la revendication de la dette du sang.",
-        "Etape 5 : Conclusion resumant les apports et ouvrant sur les independances."
+        "1) Causes : les tirailleurs rapatriés de captivité en France réclamaient le versement intégral de leurs arriérés de solde, indemnités de captivité et primes de démobilisation, que l'administration coloniale refusait ou minorait par un taux de change injuste.",
+        "2) Impact politique : la répression armée contre des soldats ayant défendu la France montre l'impossibilité d'une véritable égalité dans le cadre colonial. Ce traumatisme renforce la solidarité africaine et nourrit les revendications d'émancipation et d'indépendance dès 1945."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "Dissertation BFEM : Les tirailleurs sénégalais dans les deux guerres mondiales",
+      "enonce": "Sujet type BFEM : « Créés au XIXe siècle, les tirailleurs sénégalais ont joué un rôle majeur dans les deux guerres mondiales et dans l'éveil politique de l'Afrique. » Après avoir retracé leur engagement sur les champs de bataille de 1914-1918 et de 1939-1945, expliquez les injustices qu'ils ont subies et leur rôle dans la prise de conscience anticoloniale.",
+      "corrige_etapes": [
+        "Introduction : origine du corps créé en 1857 par Faidherbe à Saint-Louis, définition du sujet (engagement dans les deux guerres mondiales), problématique (quelle a été la contribution des tirailleurs aux deux conflits et comment leur expérience a-t-elle transformé le rapport au système colonial ?), annonce du plan.",
+        "Partie I — Un engagement massif sur tous les fronts : 1) Grande Guerre (180 000 mobilisés, recrutement de Blaise Diagne en 1918, Verdun, Chemin des Dames, 30 000 morts). 2) Seconde Guerre mondiale (200 000 mobilisés, campagne de France 1940 et massacres de Chasselay, Afrique du Nord, Italie, débarquement de Provence en août 1944 et libération de la France).",
+        "Transition : pourtant, loin d'être récompensés à hauteur de leur sacrifice, les tirailleurs sont confrontés à de graves discriminations.",
+        "Partie II — Injustices coloniales et éveil nationaliste : 1) Discriminations (« blanchiment » des troupes en 1944, massacre de Thiaroye le 1er décembre 1944 pour des soldes impayées, puis cristallisation des pensions en 1959). 2) Conséquences politiques (fin du mythe de l'invincibilité coloniale, retour d'anciens combattants politisés qui militent contre l'Indigénat et le travail forcé et soutiennent la marche vers l'indépendance).",
+        "Conclusion : bilan du « prix du sang » payé par l'Afrique et ouverture sur le devoir de mémoire au Sénégal (Journée du Tirailleur du 23 août, Thiaroye)."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Commentaire de texte historique BFEM : Poème « Tyaroye » de Léopold Sédar Senghor (1948)",
+      "enonce": "Texte : « Prisonniers noirs je dis bien prisonniers français, est-ce donc vrai que la France n'est plus la France ? / Est-ce donc vrai que l'ennemi lui a dérobé son visage ? / Est-ce vrai que la haine des banquiers a acheté ses bras d'acier ? / Et votre sang n'a-t-il pas ablué la nation oublieuse de sa mission d'hier ? / [...] Non, vous n'êtes pas morts gratuits. Vous êtes les témoins de l'Afrique immortelle, / Vous êtes les témoins du monde nouveau qui sera demain. » (Léopold Sédar Senghor, « Tyaroye », recueil Hosties noires, décembre 1944, publié en 1948).\nQuestions : 1) Présentez l'auteur et l'événement historique évoqué dans ce poème. 2) Pourquoi Senghor écrit-il « Prisonniers noirs je dis bien prisonniers français » et dénonce-t-il une « nation oublieuse » ? 3) Que signifie la dernière phrase : « Vous êtes les témoins du monde nouveau qui sera demain » ?",
+      "corrige_etapes": [
+        "1) Présentation : texte poétique engagé de Léopold Sédar Senghor (poète, agrégé, ancien prisonnier de guerre en 1940-1942 et futur premier président du Sénégal), écrit au lendemain du massacre de Thiaroye du 1er décembre 1944 et publié dans Hosties noires en 1948.",
+        "2) Dénonciation de l'ingratitude coloniale : Senghor rappelle que les tirailleurs tués à Thiaroye avaient combattu et subi la captivité sous l'uniforme français pour libérer la France. En les faisant massacrer pour des questions d'argent (« haine des banquiers »), l'autorité coloniale trahit les valeurs de liberté et d'égalité (« nation oublieuse »).",
+        "3) Portée historique et prophétique : Senghor affirme que le sacrifice des martyrs de Thiaroye n'est pas vain : il annonce la fin de la soumission coloniale et la naissance d'une Afrique libre et digne (« le monde nouveau qui sera demain »), préfigurant la lutte pour la décolonisation."
       ],
       "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "Qui est considere comme le createur du corps des tirailleurs senegalais en 1857 ?",
+      "question": "En quelle année Louis Faidherbe crée-t-il le corps des tirailleurs sénégalais ?",
       "options": [
-        "Blaise Diagne",
-        "Louis Faidherbe",
-        "Leopold Sedar Senghor",
-        "Lamine Gueye"
+        "1848",
+        "1857",
+        "1914",
+        "1944"
       ],
       "correctIndex": 1,
-      "explanation": "Louis Faidherbe, gouverneur de l'AOF, a cree ce corps militaire en 1857 pour renforcer l'armee coloniale."
+      "explanation": "Le décret impérial du 21 juillet 1857 crée le premier bataillon de tirailleurs sénégalais à Saint-Louis."
     },
     {
-      "question": "Quel homme politique africain a ete nomme Commissaire de la Republique en 1918 pour accelerer le recrutement ?",
+      "question": "Qui est l'auteur de l'ouvrage « La Force noire » (1910) prônant l'utilisation de soldats africains en Europe ?",
       "options": [
+        "Louis Faidherbe",
+        "Charles Mangin",
         "Blaise Diagne",
-        "Mamadou Dia",
-        "Valentin Vigneron",
-        "Galandou Diouf"
+        "Félix Éboué"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le lieutenant-colonel (puis général) Charles Mangin défend le recrutement massif en Afrique pour compenser la faiblesse démographique française."
+    },
+    {
+      "question": "Environ combien de tirailleurs d'AOF sont mobilisés durant la Première Guerre mondiale (1914-1918) ?",
+      "options": [
+        "15 000",
+        "50 000",
+        "180 000",
+        "800 000"
+      ],
+      "correctIndex": 2,
+      "explanation": "Plus de 180 000 tirailleurs sont recrutés en AOF entre 1914 et 1918, dont environ 30 000 perdent la vie."
+    },
+    {
+      "question": "Quelle bataille d'avril 1917 est particulièrement meurtrière pour les tirailleurs sénégalais ?",
+      "options": [
+        "El-Alamein",
+        "Le Chemin des Dames",
+        "Stalingrad",
+        "Midway"
+      ],
+      "correctIndex": 1,
+      "explanation": "Lors de l'offensive Nivelle au Chemin des Dames (avril 1917), les tirailleurs subissent des pertes terribles dans le froid et sous les mitrailleuses."
+    },
+    {
+      "question": "Quel rôle joue Blaise Diagne en 1918 ?",
+      "options": [
+        "Il dirige le débarquement de Provence",
+        "Il mène la grande mission de recrutement en AOF comme commissaire de la République",
+        "Il fonde le corps des tirailleurs à Saint-Louis",
+        "Il ordonne le blanchiment des troupes"
+      ],
+      "correctIndex": 1,
+      "explanation": "Nommé par Clemenceau, Blaise Diagne recrute plus de 63 000 hommes en AOF en échange de promesses de droits."
+    },
+    {
+      "question": "Dans quelle ville française des prisonniers tirailleurs sont-ils massacrés par l'armée nazie en juin 1940 ?",
+      "options": [
+        "Chasselay",
+        "Normandie",
+        "Verdun",
+        "Marseille"
       ],
       "correctIndex": 0,
-      "explanation": "Blaise Diagne a parcouru l'AOF en 1918 pour encourager l'enrolement massif en echange de droits civiques."
+      "explanation": "En juin 1940, à Chasselay (près de Lyon), des unités allemandes exécutent sommairement des tirailleurs prisonniers par racisme nazi."
     },
     {
-      "question": "A quelle date exacte s'est produit le drame du camp de Thiaroye ?",
+      "question": "À quel grand débarquement du 15 août 1944 les tirailleurs participent-ils massivement ?",
       "options": [
-        "11 novembre 1918",
-        "1er decembre 1944",
-        "26 aout 1940",
+        "Le débarquement de Normandie",
+        "Le débarquement de Provence",
+        "Le débarquement de Sicile",
+        "Le débarquement d'Okinawa"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le 15 août 1944, les troupes coloniales et tirailleurs libèrent Toulon, Marseille et la vallée du Rhône."
+    },
+    {
+      "question": "Que désigne le « blanchiment » des troupes à l'automne 1944 ?",
+      "options": [
+        "Le nettoyage des uniformes militaires",
+        "Le retrait d'environ 20 000 tirailleurs noirs du front pour les remplacer par des jeunes métropolitains",
+        "La construction du camp de Thiaroye",
+        "L'octroi de la citoyenneté à tous les tirailleurs"
+      ],
+      "correctIndex": 1,
+      "explanation": "L'état-major retire des unités africaines de la 1re armée française avant la victoire finale en Allemagne."
+    },
+    {
+      "question": "Quelle est la revendication principale des tirailleurs au camp de Thiaroye en novembre 1944 ?",
+      "options": [
+        "L'indépendance immédiate de l'Algérie",
+        "Le paiement intégral de leurs soldes, arriérés de captivité et primes de démobilisation",
+        "Le retour sur le front de l'Est",
+        "La création de l'ONU"
+      ],
+      "correctIndex": 1,
+      "explanation": "Ils exigeaient le versement juste et complet des sommes promises après leur captivité en France."
+    },
+    {
+      "question": "Quelle est la date du massacre de Thiaroye ?",
+      "options": [
+        "1er décembre 1944",
+        "8 mai 1945",
+        "15 août 1944",
         "4 avril 1960"
       ],
-      "correctIndex": 1,
-      "explanation": "Le massacre de Thiaroye a eu lieu le 1er decembre 1944, visant des tirailleurs demobilises."
-    },
-    {
-      "question": "Quel etait le principal motif de la revolte des tirailleurs a Thiaroye en 1944 ?",
-      "options": [
-        "Le refus de repartir au front en Europe",
-        "La reclamation des soldes arretees et des primes de demobilisation",
-        "La volonte de proclamer l'independance immediate du Senegal",
-        "La protestation contre la nomination des officiers blancs"
-      ],
-      "correctIndex": 1,
-      "explanation": "Les tirailleurs reclamaient le paiement equitable de leurs arrieres de solde et de leurs primes promises par l'armee."
-    },
-    {
-      "question": "Que designe l'expression 'dette du sang' dans l'historiographie coloniale ?",
-      "options": [
-        "L'obligation pour la France de reconnaitre les droits des Africains en echange des sacrifices militaires consentis",
-        "Un impot special paye en nature par les paysans de l'AOF",
-        "Le tribut verse par les rois locaux aux chefs de canton",
-        "Les indemnites versees aux familles de soldats decedes de maladie tropicale"
-      ],
       "correctIndex": 0,
-      "explanation": "La dette du sang represente la reconnaissance morale et politique due par la metropole aux Africains morts pour sa defense."
+      "explanation": "Le massacre a lieu à l'aube du 1er décembre 1944 au camp de Thiaroye, près de Dakar."
     },
     {
-      "question": "Quel texte de loi vote en 1946 accorde la citoyennete francaise a tous les ressortissants d'outre-mer ?",
+      "question": "Que signifie la « cristallisation » des pensions décidée par la France en 1959 ?",
       "options": [
-        "Le Code de l'indigenat",
-        "La loi Lamine Gueye",
-        "La loi cadre Defferre",
-        "Les accords de Dakar"
+        "L'augmentation automatique des pensions africaines",
+        "Le gel des pensions militaires des anciens combattants des anciennes colonies à un niveau inférieur à celui des Français",
+        "La construction d'un monument à Dakar",
+        "L'annulation du service militaire"
       ],
       "correctIndex": 1,
-      "explanation": "La loi Lamine Gueye de 1946 abroge une partie des discriminations et etend la citoyennete a l'ensemble des habitants des colonies."
+      "explanation": "La loi de 1959 gèle les pensions des vétérans issus des pays devenus indépendants, créant une inégalité durable."
+    },
+    {
+      "question": "Quelle date a été choisie par le Sénégal en 2004 pour célébrer la « Journée du Tirailleur » ?",
+      "options": [
+        "Le 4 avril",
+        "Le 23 août",
+        "Le 11 novembre",
+        "Le 8 mai"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le 23 août commémore la libération de Toulon en 1944 par les troupes africaines."
     }
   ],
   "fiche_memo": [
-    "Creation des tirailleurs senegalais : 1857 par Louis Faidherbe pour secourir et completer l'armee coloniale.",
-    "Role de Blaise Diagne : Depute et Commissaire de la Republique en 1918, negociateur du recrutement massif en AOF.",
-    "Engagements majeurs : Premiere Guerre mondiale (tranchees) et Seconde Guerre mondiale (campagne de France et Liberation).",
-    "Drame de Thiaroye : 1er decembre 1944, repression sanglante de tirailleurs demobilises reclamant leurs dus.",
-    "Concept cle : La dette du sang servant de fondement aux revendications politiques d'apres-guerre.",
-    "Consequence directe : Acceleration de la prise de conscience anticoloniale menant vers les independances des annees 1960."
+    "21 juillet 1857 : création du corps des tirailleurs sénégalais à Saint-Louis par le gouverneur Louis Faidherbe (soldats recrutés dans toute l'AOF et l'AEF).",
+    "Première Guerre mondiale (1914-1918) : plus de 180 000 mobilisés en AOF (recrutement de Blaise Diagne en 1918), combats à Verdun (Douaumont) et au Chemin des Dames (1917), environ 30 000 morts.",
+    "Seconde Guerre mondiale (1939-1945) : près de 200 000 mobilisés ; campagne de France 1940 (massacres de Chasselay), Afrique du Nord, Italie et débarquement de Provence (15 août 1944).",
+    "Automne 1944 : « blanchiment » des troupes (retrait d'environ 20 000 tirailleurs du front européen).",
+    "1er décembre 1944 : massacre de Thiaroye (banlieue de Dakar) contre des tirailleurs rapatriés réclamant le paiement intégral de leurs soldes et primes.",
+    "Impact politique : fin du mythe de l'invincibilité du colonisateur, retour d'anciens combattants politisés qui accélèrent la lutte anticoloniale et l'abolition de l'Indigénat (1946).",
+    "Injustice d'après-guerre : « cristallisation » des pensions en 1959, corrigée très tardivement.",
+    "Mémoire au Sénégal : Journée du Tirailleur (23 août), cimetière de Thiaroye, statue « Demba et Dupont » à Dakar, poème « Tyaroye » de Senghor et film « Camp de Thiaroye » d'Ousmane Sembène."
   ],
   "lexique": [
     {
-      "terme": "Tirailleur senegalais",
-      "definition": "Soldat d'infanterie appartenant au corps militaire cree au Senegal et recrute dans l'ensemble des colonies de l'AOF et de l'AEF."
+      "terme": "Tirailleurs sénégalais",
+      "definition": "Corps d'infanterie coloniale créé en 1857 à Saint-Louis par Faidherbe et composé de soldats recrutés dans toute l'Afrique occidentale et équatoriale française."
     },
     {
-      "terme": "AOF",
-      "definition": "Afrique Occidentale Francaise, federation de colonies regroupant plusieurs territoires d'Afrique de l'Ouest sous administration francaise."
+      "terme": "Impôt du sang",
+      "definition": "Expression désignant le sacrifice humain consenti par les colonies africaines sur les champs de bataille pour défendre la France."
     },
     {
-      "terme": "Dette du sang",
-      "definition": "Argument moral selon lequel la metropole francaise est redevable politiquement et socialement envers les Africains ayant verse leur sang pour elle."
+      "terme": "Quatre Communes",
+      "definition": "Les quatre villes coloniales du Sénégal (Saint-Louis, Gorée, Dakar, Rufisque) dont les originaires bénéficiaient du statut de citoyens français."
     },
     {
-      "terme": "Code de l'indigenat",
-      "definition": "Ensemble de lois d'exception imposant un regime penal arbitraire et des discriminations systematiques aux sujets indigenes des colonies."
+      "terme": "Code de l'Indigénat",
+      "definition": "Régime juridique discriminatoire imposant aux sujets coloniaux des sanctions arbitraires et des travaux forcés jusqu'à son abolition en 1946."
     },
     {
-      "terme": "Demobilisation",
-      "definition": "Action de renvoyer dans leurs foyers les militaires mobilisés a l'occasion d'un conflit armée une fois la paix retablie."
+      "terme": "Frontstalags",
+      "definition": "Camps de prisonniers établis en France occupée par l'Allemagne nazie où furent internés des milliers de tirailleurs africains capturés en 1940."
     },
     {
-      "terme": "Conscience anticoloniale",
-      "definition": "Prise de conscience progressive de l'injustice du systeme colonial et volonte de s'en affranchir pour obtenir l'independance."
+      "terme": "Blanchiment des troupes",
+      "definition": "Remplacement à l'automne 1944 d'environ 20 000 soldats africains de la 1re armée française par des recrues métropolitaines."
+    },
+    {
+      "terme": "Massacre de Thiaroye",
+      "definition": "Répression sanglante menée le 1er décembre 1944 par l'armée coloniale au camp de Thiaroye (près de Dakar) contre des tirailleurs réclamant leurs soldes impayées."
+    },
+    {
+      "terme": "Cristallisation des pensions",
+      "definition": "Décision française de 1959 gelant les pensions militaires des anciens combattants issus des pays africains devenus indépendants."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Origine",
+      "front": "Quand, où et par qui le corps des tirailleurs sénégalais a-t-il été créé ?",
+      "back": "Le 21 juillet 1857 à Saint-Louis du Sénégal, par le gouverneur Louis Faidherbe."
+    },
+    {
+      "tag": "1914-1918",
+      "front": "Quel rôle a joué Blaise Diagne en 1918 ?",
+      "back": "Nommé commissaire de la République, il a mené une campagne de recrutement en AOF (plus de 63 000 hommes) dans l'espoir d'obtenir l'égalité des droits pour les Africains."
+    },
+    {
+      "tag": "Batailles",
+      "front": "Citez deux grandes batailles de 1914-1918 et deux engagements majeurs de 1939-1945 des tirailleurs.",
+      "back": "1914-1918 : Verdun (Douaumont) et le Chemin des Dames. 1939-1945 : campagne de France 1940 (Chasselay) et débarquement de Provence (15 août 1944)."
+    },
+    {
+      "tag": "Thiaroye",
+      "front": "Que s'est-il passé le 1er décembre 1944 à Thiaroye ?",
+      "back": "L'armée coloniale a ouvert le feu sur des tirailleurs rapatriés qui réclamaient le paiement intégral de leurs soldes et primes de démobilisation."
+    },
+    {
+      "tag": "Nationalisme",
+      "front": "Comment le retour des tirailleurs a-t-il favorisé la décolonisation ?",
+      "back": "Ils ont brisé le mythe de l'invincibilité européenne, exigé la fin de l'Indigénat et du travail forcé, et rejoint les luttes politiques et syndicales."
+    },
+    {
+      "tag": "Mémoire",
+      "front": "Citez deux œuvres culturelles sénégalaises célèbres sur le massacre de Thiaroye.",
+      "back": "Le poème « Tyaroye » de Léopold Sédar Senghor (Hosties noires, 1948) et le film « Camp de Thiaroye » d'Ousmane Sembène (1988)."
     }
   ],
   "metadata_future": {
     "wolof_pret": false
-  },
-  "partie": "Programme officiel",
-  "resume_court": "Etude approfondie de l'histoire des tirailleurs senegalais de leur creation en 1857 a leur engagement dans les deux guerres mondiales, en passant par le drame de Thiaroye en 1944 et son impact sur l'eveil politique anticolonial."
+  }
 }

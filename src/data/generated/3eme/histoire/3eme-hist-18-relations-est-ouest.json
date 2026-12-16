@@ -1,216 +1,426 @@
 {
   "id": "3eme-hist-18-relations-est-ouest",
   "niveau": "3eme",
-  "serie": "Tronc Commun",
+  "serie": "Collège — BFEM",
   "matiere": "histoire",
   "numero_chapitre": 18,
   "titre_chapitre": "Les relations Est-Ouest de 1945 aux années 90",
   "duree_heures": 4,
+  "partie": "Partie 5 : Le monde de 1945 aux années 90",
+  "resume_court": "De 1947 à 1991, le monde est structuré par la rivalité idéologique, politique, économique et militaire entre les États-Unis (bloc de l'Ouest) et l'URSS (bloc de l'Est). Cette Guerre froide alterne crises majeures (Berlin, Corée, Cuba), phases de détente et reprise des tensions avant de s'achever par la chute du mur de Berlin (1989) et la dislocation de l'URSS (1991).",
   "objectifs_pedagogiques": [
-    "Comprendre la formation des deux blocs antagonistes (Etats-Unis / OTAN vs URSS / Pacte de Varsovie).",
-    "Retracer les grandes crises de la guerre froide (Berlin, Coree, Cuba) et la phase de detente.",
-    "Expliquer l’effondrement du bloc de l’Est (Gorbatchev, chute du mur de Berlin en 1989, fin de l’URSS en 1991)."
+    "Expliquer la rupture de 1947 et la formation des deux blocs rivaux (Ouest et Est) sur les plans idéologique, économique et militaire.",
+    "Analyser les grandes crises de la Guerre froide (blocus de Berlin, guerre de Corée, crise des missiles de Cuba).",
+    "Expliquer le passage à la coexistence pacifique et à la Détente (1962-1975) puis la « guerre fraîche » (1975-1985).",
+    "Présenter les réformes de Gorbatchev, la chute du mur de Berlin (1989) et la dislocation de l'URSS (1991).",
+    "Mesurer l'impact des relations Est-Ouest sur le Tiers-Monde et l'Afrique."
   ],
   "prerequis": [
-    "La fin de la Seconde Guerre mondiale (1945) et le bilan humain et materiel.",
-    "Le role de l'ONU dans les relations internationales.",
-    "La conference de Yalta et le partage du monde."
+    "Le bilan géopolitique de la Seconde Guerre mondiale et l'émergence des deux superpuissances (États-Unis et URSS).",
+    "Les conférences de Yalta et de Potsdam (1945) et la division de l'Allemagne en zones d'occupation.",
+    "La différence entre le modèle capitaliste libéral et le modèle communiste soviétique."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Pourquoi parle-t-on de « Guerre froide » entre les États-Unis et l'URSS ?",
+      "options": [
+        "Parce que les combats se déroulent uniquement en hiver",
+        "Parce que les deux superpuissances s'affrontent indirectement sans jamais entrer en guerre directe l'une contre l'autre",
+        "Parce qu'aucune arme n'est fabriquée entre 1947 et 1991",
+        "Parce que l'ONU a interdit les alliances militaires"
+      ],
+      "correctIndex": 1,
+      "explanation": "La dissuasion nucléaire empêche un affrontement direct ; la rivalité passe par la propagande, la course aux armements et les conflits périphériques."
+    },
+    {
+      "question": "Quelle alliance militaire regroupe les États-Unis et leurs alliés occidentaux à partir de 1949 ?",
+      "options": [
+        "Le Pacte de Varsovie",
+        "L'OTAN",
+        "Le CAEM",
+        "La SDN"
+      ],
+      "correctIndex": 1,
+      "explanation": "L'OTAN (Organisation du traité de l'Atlantique Nord) est créée en avril 1949 pour défendre le bloc occidental."
+    },
+    {
+      "question": "En quelle année tombe le mur de Berlin, symbole de la division de l'Europe ?",
+      "options": [
+        "1961",
+        "1975",
+        "1989",
+        "1991"
+      ],
+      "correctIndex": 2,
+      "explanation": "Érigé en août 1961, le mur de Berlin est ouvert et abattu dans la nuit du 9 novembre 1989."
+    }
   ],
   "sections": [
     {
-      "titre": "1. La formation des deux blocs et les grandes crises (1947-1962)",
-      "explication_complete": [
-        "Des la fin de la Seconde Guerre mondiale en 1945, la grande alliance entre les Etats-Unis et l'URSS se disloque. L'Europe est affaiblie et ruinee, laissant place a deux superpuissances aux ideologies opposees : le capitalisme liberal incarne par les Etats-Unis et le communisme totalitaire incarne par l'URSS.",
-        "Cette opposition ideologique et politique se traduit sur le plan economique et militaire par la division de l'Europe et du monde en deux blocs antagonistes. Face a la doctrine Truman et au plan Marshall americains, l'URSS repond par la creation du Kominform et du CAEM. Sur le plan militaire, l'OTAN est creee en 1949 par les Occidentaux, tandis que l'URSS et ses allies signent le Pacte de Varsovie en 1955.",
-        "Cette confrontation indirecte, marquee par la course aux armements nucleaires, est appelee la guerre froide. Elle engendre de graves crises internationales qui menacent la paix mondiale, notamment le blocus de Berlin en 1948-1949, la guerre de Coree entre 1950 et 1953, et la crise des missiles de Cuba en octobre 1962."
-      ],
+      "titre": "1. La rupture de 1947 et la formation d'un monde bipolaire",
+      "explication_complete": "Dès le lendemain de la Seconde Guerre mondiale, la Grande Alliance qui avait uni les États-Unis et l'URSS contre Hitler se fissure. En Europe centrale et orientale, l'Armée rouge libératrice maintient sa présence et favorise l'installation de gouvernements communistes fidèles à Moscou — les « démocraties populaires » (Pologne, Hongrie, Roumanie, Tchécoslovaquie). Dès mars 1946, Winston Churchill dénonce un « rideau de fer » qui coupe l'Europe en deux, de la mer Baltique à l'Adriatique.\n\nL'année 1947 marque la rupture officielle et le début de la Guerre froide. En mars 1947, le président américain Harry Truman expose la doctrine de l'endiguement (containment) : les États-Unis s'engagent à soutenir tout pays menacé par l'expansion communiste. En juin 1947, le secrétaire d'État George Marshall propose un vaste programme d'aide financière — le plan Marshall — pour reconstruire les économies européennes et empêcher la progression des partis communistes. Staline refuse ce plan pour l'URSS et ses satellites, et riposte en septembre 1947 par la doctrine Jdanov, qui présente le monde comme divisé en deux camps irréconciliables (le camp « impérialiste » américain et le camp « anti-impérialiste » soviétique), et crée le Kominform pour coordonner les partis communistes.\n\nChacune des deux superpuissances structure alors son bloc sur les plans économique et militaire. Le bloc de l'Ouest, autour des États-Unis, repose sur la démocratie libérale et le capitalisme ; il s'organise économiquement grâce au plan Marshall et à l'OECE (1948), et militairement autour de l'OTAN (Organisation du traité de l'Atlantique Nord, avril 1949), complétée par des pactes régionaux dans le monde. Le bloc de l'Est, dirigé par l'URSS, repose sur le parti unique et l'économie planifiée ; il s'unit économiquement au sein du CAEM (ou Comecon, 1949) et militairement dans le Pacte de Varsovie (1955).\n\nCe monde bipolaire repose sur une rivalité totale : idéologique (propagande, cinéma, sport), scientifique et technologique (course à l'espace avec le satellite soviétique Spoutnik en 1957 puis le premier homme sur la Lune par les Américains en 1969) et militaire (course aux armements nucléaires). Paradoxalement, c'est « l'équilibre de la terreur » — la certitude qu'une guerre nucléaire détruirait les deux camps — qui maintient une guerre « froide » sans affrontement armé direct entre Washington et Moscou.",
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "La definition de la Guerre froide",
-          "contenu": "La guerre froide est un etat de tension permanente sans confrontation militaire directe entre les deux superpuissances (Etats-Unis et URSS), mais caracterise par une guerre ideologique, economique, psychologique et des conflits peripheriques interposes."
+          "titre": "Tableau comparatif des deux blocs (1947-1955)",
+          "contenu": "Bloc de l'Ouest (États-Unis) : démocratie libérale, capitalisme, doctrine Truman (endiguement), plan Marshall (1947), OTAN (1949). Bloc de l'Est (URSS) : régime communiste à parti unique, économie planifiée, doctrine Jdanov (1947), CAEM/Comecon (1949), Pacte de Varsovie (1955)."
         },
         {
           "type": "ATTENTION",
-          "titre": "Ne pas confondre les alliances militaires",
-          "contenu": "L'OTAN (Organisation du Traite de l'Atlantique Nord) regroupe les Etats-Unis et leurs allies europeens occidentaux. Le Pacte de Varsovie rassemble l'URSS et les pays d'Europe de l'Est dits du bloc sovietique."
+          "titre": "Ne pas confondre « guerre froide » et « absence de guerres »",
+          "contenu": "La Guerre froide exclut l'affrontement direct entre USA et URSS, mais elle provoque des guerres très meurtrières par pays interposés en Asie et en Afrique (Corée, Vietnam, Angola, Corne de l'Afrique)."
         }
-      ]
+      ],
+      "formules": []
     },
     {
-      "titre": "2. De la Detente au regain de tension (1963-1985)",
-      "explication_complete": [
-        "Apres la frayeur de la crise de Cuba en 1962, les deux grands prennent conscience du risque d'une destruction mutuelle en cas de guerre nucleaire. Une nouvelle periode s'ouvre : la Detente (1963-1979).",
-        "Cette phase est marquee par le dialogue diplomatique, l'instauration du telephone rouge entre Washington et Moscou, et la signature d'accords de limitation des armements strategiques comme les accords SALT I en 1972. La Conference de Helsinki en 1975 consacre la reconnaissance des frontieres europeennes et l'engagement des Etats a respecter les droits de l'homme.",
-        "Cependant, cette detente s'essouffle a la fin des annees 1970. Le regain de tension, parfois appele la 'petite guerre froide', est provoque par l'invasion de l'Afghanistan par l'URSS en 1979 et le deploiement de missiles nucleaires sovietiques en Europe (crise des euromissiles), auquel les Etats-Unis ripostent sous la presidence de Ronald Reagan."
-      ],
+      "titre": "2. Les grandes crises de la Guerre froide (1948-1962)",
+      "explication_complete": "La première grande crise éclate en Allemagne, au cœur de l'Europe. Divisée depuis 1945 en quatre zones d'occupation (comme sa capitale Berlin, située en zone soviétique), l'Allemagne cristallise les tensions lorsque les Occidentaux décident de fusionner leurs trois zones et d'y créer une monnaie commune. En juin 1948, Staline réplique par le blocus de Berlin-Ouest, coupant toutes les voies terrestres et fluviales d'accès. Les États-Unis et leurs alliés évitent l'affrontement armé en organisant un gigantesque pont aérien qui ravitaille la ville pendant onze mois. En mai 1949, Staline lève le blocus, mais la division de l'Allemagne devient officielle : naissent deux États, la RFA (République fédérale d'Allemagne) à l'Ouest et la RDA (République démocratique allemande) à l'Est.\n\nEn 1950, la Guerre froide s'étend violemment à l'Asie, juste après la victoire des communistes de Mao Zedong en Chine (octobre 1949). En juin 1950, la Corée du Nord communiste envahit la Corée du Sud pro-occidentale. Profitant de l'absence temporaire de l'URSS au Conseil de sécurité de l'ONU, les États-Unis obtiennent un mandat onusien et interviennent militairement sous le commandement du général MacArthur, tandis que la Chine envoie des centaines de milliers de volontaires soutenir le Nord. La guerre de Corée (1950-1953) fait environ 3 millions de morts et s'achève par l'armistice de Panmunjom qui maintient la division du pays autour du 38e parallèle.\n\nEn Europe, Berlin reste un point de friction majeur : des millions d'Allemands de l'Est fuient le régime communiste vers Berlin-Ouest. Pour stopper cette hémorragie démographique, la RDA construit dans la nuit du 12 au 13 août 1961 le mur de Berlin, véritable « mur de la honte » qui coupe la ville en deux pendant 28 ans.\n\nLe moment le plus dangereux de toute la Guerre froide survient en octobre 1962 avec la crise des missiles de Cuba. Depuis la révolution de Fidel Castro (1959), Cuba s'est rapprochée de l'URSS. En octobre 1962, des avions-espions américains découvrent des rampes de missiles nucléaires soviétiques en construction sur l'île, à 150 km des côtes américaines. Le président John F. Kennedy impose un blocus maritime autour de Cuba et exige le retrait des missiles. Pendant treize jours, le monde frôle la guerre nucléaire. Finalement, Nikita Khrouchtchev accepte de démonter les missiles en échange de la promesse américaine de ne pas envahir Cuba et du retrait discret des missiles américains de Turquie.",
       "encadres": [
         {
-          "type": "METHODE",
-          "titre": "Analyser une phase de crise ou de detente",
-          "contenu": "Pour etudier une phase des relations internationales, il faut toujours structurer l'analyse en trois dimensions : les causes politiques et economiques, les evenements declencheurs ou les accords signes, et les consequences durables sur l'equilibre mondial."
+          "type": "EXEMPLE_RESOLU",
+          "titre": "Pourquoi la crise de Cuba (1962) est-elle un tournant ?",
+          "contenu": "Parce que les deux superpuissances ont pris conscience qu'elles étaient passées à deux doigts d'une destruction nucléaire mutuelle. Dès 1963, elles installent le « téléphone rouge » (liaison directe Washington-Moscou) et ouvrent la période de la Détente."
         },
         {
-          "type": "EXEMPLE_RESOLU",
-          "titre": "L'impact de la crise afghane",
-          "contenu": "L'intervention sovietique en Afghanistan en 1979 brise la dynamique de la Detente. Les Etats-Unis reagissent par le boycott des Jeux Olympiques de Moscou en 1980 et le soutien militaire aux resistants afghans (les moudjahidines), relancant la course aux armements."
+          "type": "METHODE",
+          "titre": "Analyser une crise de la Guerre froide en 3 temps",
+          "contenu": "Pour chaque crise (Berlin, Corée, Cuba), structure toujours ta réponse ainsi : 1) Origine / déclencheur ; 2) Déroulement et réaction des deux Grands ; 3) Issue et conséquence sur l'équilibre mondial."
         }
-      ]
+      ],
+      "formules": []
     },
     {
-      "titre": "3. L’effondrement du bloc soviétique (1985-1991)",
-      "explication_complete": [
-        "Au milieu des annees 1980, l'URSS fait face a une crise economique structurelle profonde (penuries chroniques, retard technologique) et a l'enlisement de son armee en Afghanistan. L'arrivee au pouvoir de Mikhail Gorbatchev en 1985 marque un tournant radical.",
-        "Gorbatchev initie deux reformes majeures : la 'perestroïka' (restructuration economique) et la 'glasnost' (transparence politique). Sur le plan exterieur, il renonce a la doctrine Brejnev qui justifiait l'ingerence sovietique dans les pays de l'Est, permettant a ces derniers de choisir librement leur destin.",
-        "Cette liberalisation entraine une reaction en chaine : contestation populaire dans les pays d'Europe de l'Est, chute du mur de Berlin le 9 novembre 1989, et reunification de l'Allemagne en 1990. Enfin, fragilise par les soubresauts nationalistes internes, le bloc sovietique se dissout definitivement avec la disparition officielle de l'URSS en decembre 1991, marquant la fin de la guerre froide et l'avenement d'un monde unipolaire."
-      ],
+      "titre": "3. De la Détente (1962-1975) à la « guerre fraîche » (1975-1985)",
+      "explication_complete": "Après la mort de Staline en 1953, son successeur Nikita Khrouchtchev avait déjà esquissé l'idée de « coexistence pacifique ». Mais c'est surtout après la peur de la crise de Cuba en 1962 que s'ouvre véritablement la période de la Détente (1962-1975). Les deux superpuissances cherchent à réduire les coûts écrasants de la course aux armements et à éviter tout conflit nucléaire accidentel. Elles signent d'importants accords de limitation des armes stratégiques : le traité de non-prolifération nucléaire (TNP, 1968) puis les accords SALT I (1972) signés à Moscou par Richard Nixon et Léonid Brejnev.\n\nEn Europe, la Détente progresse grâce à l'Ostpolitik (« politique vers l'Est ») du chancelier ouest-allemand Willy Brandt, qui normalise les relations entre la RFA, la RDA et l'URSS. Elle culmine avec les accords d'Helsinki (août 1975), signés par 35 États européens, les États-Unis et le Canada : l'Ouest reconnaît les frontières issues de 1945, tandis que l'Est s'engage sur le papier à respecter les droits de l'homme et les libertés fondamentales. Cependant, cette Détente reste fragile et incomplète : la guerre du Vietnam (1964-1975) oppose durement les États-Unis aux communistes vietnamiens soutenus par l'URSS et la Chine, tandis que l'URSS écrase le « Printemps de Prague » en Tchécoslovaquie en 1968.\n\nParallèlement, les deux blocs connaissent des fissures internes. À l'Ouest, la France du général de Gaulle affirme son indépendance en quittant le commandement militaire intégré de l'OTAN en 1966. À l'Est, la Chine de Mao Zedong rompt idéologiquement avec l'URSS dès le début des années 1960 et se rapproche des États-Unis en 1972. En Afrique et dans le Tiers-Monde, les nouveaux États indépendants tentent d'échapper à l'emprise des blocs par le Non-Alignement, même si le continent devient un terrain d'affrontement indirect (Angola, Mozambique, Éthiopie-Somalie).\n\nEntre 1975 et 1985, la Détente s'effondre et laisse place à la « guerre fraîche ». Profitant de l'affaiblissement américain après la défaite au Vietnam, l'URSS déploie de nouveaux missiles SS-20 en Europe de l'Est (crise des euromissiles) et envahit l'Afghanistan en décembre 1979. Les États-Unis boycottent les Jeux olympiques de Moscou en 1980. Élu président américain en 1980, Ronald Reagan qualifie l'URSS d'« Empire du Mal », installe des missiles Pershing II en Europe de l'Ouest et lance en 1983 le coûteux programme spatial de défense antimissile (IDS, surnommé « Guerre des étoiles »), relançant une course aux armements que l'économie soviétique ne peut plus suivre.",
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "Les concepts cles de Gorbatchev",
-          "contenu": "Perestroïka designe la reforme economique visant a introduire un peu d'economie de marche. Glasnost designe la liberte d'expression et la transparence politique permettant la critique du systeme."
+          "titre": "Les jalons essentiels de la Détente et de la guerre fraîche",
+          "contenu": "Détente (1962-1975) : téléphone rouge (1963), TNP (1968), accords SALT I (1972), accords d'Helsinki (1975). Guerre fraîche (1975-1985) : crise des euromissiles (SS-20 / Pershing II), invasion soviétique de l'Afghanistan (1979), projet américain « Guerre des étoiles » (1983)."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "La Détente n'est pas la paix mondiale",
+          "contenu": "Même pendant la Détente, la guerre fait rage au Vietnam (jusqu'en 1975) et les conflits régionaux se multiplient en Afrique australe et au Moyen-Orient."
         }
-      ]
+      ],
+      "formules": []
+    },
+    {
+      "titre": "4. L'effondrement du bloc de l'Est et la fin de la Guerre froide (1985-1991)",
+      "explication_complete": "En mars 1985, Mikhaïl Gorbatchev arrive à la tête d'une URSS en profonde crise économique, technologique et sociale. Les dépenses militaires absorbent une part excessive du budget, les pénuries de biens courants se multiplient et la guerre d'Afghanistan s'enlise. Conscient que le système soviétique risque la faillite, Gorbatchev lance deux grandes réformes : la Perestroïka (« restructuration » économique pour moderniser le pays) et la Glasnost (« transparence » politique autorisant la liberté d'expression et la critique). Pour alléger le fardeau militaire, il renoue le dialogue avec Ronald Reagan et signe le traité de Washington (décembre 1987) qui élimine toute une catégorie de missiles nucléaires en Europe, puis retire l'Armée rouge d'Afghanistan en 1989.\n\nSurtout, Gorbatchev renonce à intervenir militairement pour maintenir par la force les régimes communistes d'Europe de l'Est. Cette décision libère une vague de contestations démocratiques pacifiques à travers tout le bloc soviétique au cours de l'année 1989. En Pologne, le syndicat libre Solidarnosc remporte des élections semi-libres ; la Hongrie ouvre sa frontière avec l'Autriche, perçant le « rideau de fer ». En RDA, des manifestations massives réclament la liberté : le 9 novembre 1989, les autorités est-allemandes ouvrent les points de passage et la foule démolit le mur de Berlin. Moins d'un an plus tard, le 3 octobre 1990, l'Allemagne est officiellement réunifiée.\n\nLa vague démocratique emporte tous les régimes communistes d'Europe de l'Est (Tchécoslovaquie, Bulgarie, Roumanie) et entraîne la dissolution du CAEM et du Pacte de Varsovie en 1991. En URSS même, la Glasnost réveille les nationalismes des républiques fédérées (pays baltes, Ukraine, Caucase) tandis que la situation économique se dégrade encore. Après l'échec d'un coup d'État mené par des communistes conservateurs en août 1991, les républiques proclament tour à tour leur indépendance.\n\nLe 25 décembre 1991, Mikhaïl Gorbatchev démissionne et le drapeau rouge est abaissé du Kremlin : l'URSS cesse d'exister et éclate en 15 États indépendants, dont la Fédération de Russie dirigée par Boris Eltsine. La Guerre froide prend définitivement fin. Les États-Unis demeurent alors l'unique « hyperpuissance » dans un monde qui bascule d'un ordre bipolaire vers un monde unipolaire puis multipolaire, entraînant aussi en Afrique la fin des soutiens automatiques aux régimes autoritaires et une vague de conférences nationales et de démocratisation au début des années 1990.",
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Les deux dates finales incontournables",
+          "contenu": "9 novembre 1989 : chute du mur de Berlin (suivie de la réunification allemande le 3 octobre 1990). 25 décembre 1991 : démission de Gorbatchev et disparition officielle de l'URSS, qui marque la fin définitive de la Guerre froide."
+        },
+        {
+          "type": "METHODE",
+          "titre": "Relier la fin de la Guerre froide à l'Afrique",
+          "contenu": "N'oublie pas que la fin de la rivalité Est-Ouest a des effets directs en Afrique : fin de la guerre froide en Angola/Namibie, recul de l'apartheid en Afrique du Sud (libération de Nelson Mandela en 1990) et ouverture démocratique dans plusieurs pays africains."
+        }
+      ],
+      "formules": []
     }
   ],
   "exercices": [
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Chronologie des crises de la Guerre froide",
-      "enonce": "Classez les evenements suivants dans l'ordre chronologique : La crise des missiles de Cuba, Le blocus de Berlin, La chute du mur de Berlin, L'invasion de l'Afghanistan.",
+      "titre": "Classer les notions dans le bon bloc",
+      "enonce": "Classez les éléments suivants en deux colonnes (Bloc de l'Ouest / Bloc de l'Est) : OTAN ; Plan Marshall ; Pacte de Varsovie ; Doctrine Jdanov ; Doctrine Truman ; CAEM (Comecon) ; RFA ; RDA.",
       "corrige_etapes": [
-        "Etape 1 : Identifier la date de chaque evenement. Le blocus de Berlin a lieu en 1948-1949.",
-        "Etape 2 : Situer la crise de Cuba en octobre 1962.",
-        "Etape 3 : Placer l'invasion de l'Afghanistan en 1979.",
-        "Etape 4 : Conclure avec la chute du mur de Berlin le 9 novembre 1989.",
-        "Ordre final : 1. Blocus de Berlin (1948) ; 2. Crise de Cuba (1962) ; 3. Invasion de l'Afghanistan (1979) ; 4. Chute du mur de Berlin (1989)."
+        "Bloc de l'Ouest (autour des États-Unis) : Doctrine Truman, Plan Marshall, OTAN, RFA.",
+        "Bloc de l'Est (autour de l'URSS) : Doctrine Jdanov, CAEM (Comecon), Pacte de Varsovie, RDA."
       ],
       "necessite_schema": false
     },
     {
       "numero": 2,
-      "type": "Sujet_Examen",
-      "titre": "Dissertation historique : Les facteurs de la chute du bloc de l'Est",
-      "enonce": "Dans un developpement structure, expliquez les causes internes et externes qui ont conduit a l'effondrement de l'URSS et du bloc sovietique entre 1985 et 1991.",
+      "type": "Application",
+      "titre": "Définir les concepts clés de la Guerre froide",
+      "enonce": "Définissez en deux à trois lignes chacun des termes suivants : rideau de fer ; endiguement (containment) ; équilibre de la terreur ; Perestroïka ; Glasnost.",
       "corrige_etapes": [
-        "Introduction : Poser le contexte de la fin de la guerre froide, definir les limites du systeme sovietique et formuler la problematique autour de la faillite interne et des reformes de Gorbatchev.",
-        "Developpement - Partie 1 : Les causes internes. Echec economique du modele collectiviste, penuries de biens de consommation, couteuse course aux armements face aux Etats-Unis.",
-        "Developpement - Partie 2 : Le role des reformes de Gorbatchev. La perestroika et la glasnost ont libere les aspirations democratiques et nationalistes comprimees.",
-        "Developpement - Partie 3 : Les causes externes. L'abandon de la doctrine Brejnev, la contestation populaire en Europe de l'Est et la chute du mur de Berlin en 1989.",
-        "Conclusion : Bilan de la fin de l'URSS en decembre 1991 et passage d'un monde bipolaire a un monde unipolaire domine par les Etats-Unis."
+        "Rideau de fer : expression popularisée par Churchill en 1946 désignant la frontière politique, idéologique et militaire séparant l'Europe de l'Ouest démocratique de l'Europe de l'Est communiste.",
+        "Endiguement (containment) : stratégie américaine définie par Truman en 1947 visant à bloquer toute nouvelle expansion du communisme dans le monde.",
+        "Équilibre de la terreur : situation de dissuasion nucléaire dans laquelle les deux superpuissances possèdent suffisamment d'armes atomiques pour se détruire mutuellement, empêchant la guerre directe.",
+        "Perestroïka : politique de restructuration économique lancée par Gorbatchev après 1985 pour tenter de moderniser l'URSS.",
+        "Glasnost : politique de transparence et d'ouverture démocratique autorisant la liberté de parole en URSS sous Gorbatchev."
       ],
       "necessite_schema": false
     },
     {
       "numero": 3,
       "type": "Approfondissement",
-      "titre": "Etude de carte : La division de l'Europe",
-      "enonce": "A partir de vos connaissances, decrivez comment l'Europe a ete partagee en deux spheres d'influence distinctes des 1947, en precisant le role des alliances economiques et militaires.",
+      "titre": "Berlin, symbole de toute la Guerre froide",
+      "enonce": "Montrez en vous appuyant sur trois dates précises (1948-1949, 1961, 1989) que la ville de Berlin résume à elle seule l'histoire des relations Est-Ouest.",
       "corrige_etapes": [
-        "Etape 1 : Localiser la ligne de fracture en Europe (le rideau de fer evoque par Winston Churchill).",
-        "Etape 2 : Decrire l'Europe occidentale sous influence americaine (democratie liberale, plan Marshall, OTAN).",
-        "Etape 3 : Decrire l'Europe orientale sous influence sovietique (regimes communistes, CAEM, Pacte de Varsovie)."
+        "1948-1949 (blocus de Berlin) : première grande crise de la Guerre froide ; Staline bloque Berlin-Ouest, les Occidentaux répliquent par un pont aérien, ce qui aboutit à la création de deux États allemands (RFA et RDA).",
+        "Août 1961 (construction du mur de Berlin) : symbole physique de la coupure du monde en deux blocs et de la dictature communiste qui empêche ses citoyens de fuir vers l'Ouest.",
+        "9 novembre 1989 (chute du mur de Berlin) : effondrement pacifique du rideau de fer qui annonce la réunification allemande (1990) et la fin imminente de la Guerre froide."
       ],
-      "necessite_schema": true,
-      "description_schema": "Carte geographique de l'Europe separee par le Rideau de fer, montrant d'un cote les pays membres de l'OTAN et du plan Marshall, et de l'autre les pays du Pacte de Varsovie et du CAEM."
+      "necessite_schema": false
+    },
+    {
+      "numero": 4,
+      "type": "Approfondissement",
+      "titre": "Pourquoi l'URSS s'effondre-t-elle en 1991 ?",
+      "enonce": "Expliquez en trois arguments distincts les causes de la disparition de l'URSS en décembre 1991.",
+      "corrige_etapes": [
+        "1) Faillite économique : le modèle planifié souffre de pénuries chroniques, de retard technologique et d'un poids écrasant des dépenses militaires (course aux armements face aux États-Unis et enlisement en Afghanistan).",
+        "2) Effet incontrôlé des réformes de Gorbatchev : la Glasnost libère la parole et les critiques contre le parti communiste sans que la Perestroïka ne parvienne à redresser le niveau de vie.",
+        "3) Réveil des nationalismes : les peuples des républiques fédérées (pays baltes, Ukraine, Russie...) réclament leur souveraineté, ce qui conduit à l'éclatement de l'Union en 15 États indépendants en décembre 1991."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "Dissertation BFEM : Les relations Est-Ouest de 1947 à 1991",
+      "enonce": "Sujet type BFEM : « De 1947 à 1991, les relations entre l'Est et l'Ouest ont alterné phases de vives tensions et périodes de dialogue, jusqu'à l'effondrement du bloc soviétique. » Expliquez la mise en place de ce monde bipolaire, puis retracez ses principales étapes jusqu'à la fin de la Guerre froide.",
+      "corrige_etapes": [
+        "Introduction : présentation de l'opposition entre les États-Unis et l'URSS issue de 1945, définition de la Guerre froide, problématique (comment la rivalité Est-Ouest a-t-elle évolué de 1947 jusqu'à la disparition de l'URSS en 1991 ?), annonce du plan.",
+        "Partie I — La rupture de 1947 et l'affrontement des deux blocs (1947-1962) : 1) Formation des blocs (doctrines Truman/Jdanov, plan Marshall/CAEM, OTAN/Pacte de Varsovie). 2) Les grandes crises (blocus de Berlin 1948-1949, guerre de Corée 1950-1953, mur de Berlin 1961, crise de Cuba 1962).",
+        "Transition : la peur d'une apocalypse nucléaire à Cuba pousse les deux Grands à dialoguer sans supprimer leur rivalité.",
+        "Partie II — De la Détente à la fin de la Guerre froide (1962-1991) : 1) La Détente (téléphone rouge, SALT I, Ostpolitik, accords d'Helsinki 1975) malgré la guerre du Vietnam. 2) La « guerre fraîche » (euromissiles, Afghanistan 1979, Reagan et IDS). 3) L'effondrement final (Gorbatchev, Perestroïka/Glasnost, chute du mur de Berlin le 9 novembre 1989, dislocation de l'URSS le 25 décembre 1991).",
+        "Conclusion : synthèse de la victoire du bloc occidental et ouverture sur les défis du nouvel ordre mondial et la démocratisation en Afrique."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Commentaire de texte historique BFEM : La doctrine Truman (12 mars 1947)",
+      "enonce": "Texte : « À l'heure actuelle, presque toutes les nations doivent choisir entre deux modes de vie différents. Le premier est fondé sur la volonté de la majorité et se caractérise par des institutions libres, des gouvernements représentatifs, des élections libres, des garanties de liberté individuelle. Le second repose sur la volonté d'une minorité imposée par la force à la majorité. Il s'appuie sur la terreur et l'oppression. Je crois que la politique des États-Unis doit être de soutenir les peuples libres qui résistent à des tentatives d'asservissement par des minorités armées ou par des pressions venues de l'extérieur. » (Discours du président Harry Truman devant le Congrès américain, 12 mars 1947).\nQuestions : 1) Présentez le document (auteur, nature, date, contexte). 2) Quels sont les deux « modes de vie » opposés par Truman ? 3) Quelle politique américaine annonce-t-il ici et par quel plan économique est-elle complétée trois mois plus tard ?",
+      "corrige_etapes": [
+        "1) Présentation : discours politique prononcé le 12 mars 1947 devant le Congrès par Harry Truman, président des États-Unis, au début de la rupture entre anciens alliés (installation de régimes communistes en Europe de l'Est, guerre civile en Grèce).",
+        "2) Opposition idéologique : le premier mode de vie désigne le modèle démocratique libéral et capitaliste du bloc de l'Ouest ; le second désigne le régime communiste soviétique, dénoncé comme une dictature imposée par la force.",
+        "3) Politique annoncée et prolongement : Truman définit la doctrine de l'endiguement (containment), qui engage les États-Unis à soutenir financièrement et militairement les pays menacés par le communisme. Elle est complétée dès juin 1947 par le plan Marshall, vaste programme d'aide à la reconstruction de l'Europe occidentale."
+      ],
+      "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "En quelle annee a eu lieu le blocus de Berlin ?",
-      "options": [
-        "1945-1946",
-        "1948-1949",
-        "1956-1957",
-        "1961-1962"
-      ],
-      "correctIndex": 1,
-      "explanation": "Le blocus de Berlin orchestre par l'URSS s'est deroule de juin 1948 a mai 1949."
-    },
-    {
-      "question": "Quel dirigeant sovietique lance la 'perestroika' et la 'glasnost' ?",
+      "question": "Qui popularise l'expression « rideau de fer » en mars 1946 ?",
       "options": [
         "Joseph Staline",
-        "Nikita Khrouchtchev",
-        "Leonid Brejnev",
-        "Mikhail Gorbatchev"
+        "Winston Churchill",
+        "Charles de Gaulle",
+        "Mikhaïl Gorbatchev"
       ],
-      "correctIndex": 3,
-      "explanation": "Mikhail Gorbatchev arrive au pouvoir en 1985 et initie ces reformes majeures pour sauver l'economie sovietique."
+      "correctIndex": 1,
+      "explanation": "Dans son discours de Fulton (mars 1946), Winston Churchill décrit le « rideau de fer » coupant l'Europe en deux."
     },
     {
-      "question": "Quelle alliance militaire est creee par les Etats-Unis et leurs allies en 1949 ?",
+      "question": "Quel est l'objectif principal du plan Marshall proposé en juin 1947 ?",
+      "options": [
+        "Envahir l'URSS",
+        "Aider économiquement l'Europe à se reconstruire pour freiner le communisme",
+        "Créer une armée européenne unique",
+        "Financer la construction du mur de Berlin"
+      ],
+      "correctIndex": 1,
+      "explanation": "L'aide financière américaine vise à redresser l'Europe occidentale et à empêcher la misère qui favorise les partis communistes."
+    },
+    {
+      "question": "Quelle doctrine soviétique répond à la doctrine Truman en septembre 1947 ?",
+      "options": [
+        "La doctrine Monroe",
+        "La doctrine Jdanov",
+        "L'Ostpolitik",
+        "La Glasnost"
+      ],
+      "correctIndex": 1,
+      "explanation": "Andreï Jdanov oppose le camp « anti-impérialiste et démocratique » (URSS) au camp « impérialiste » (États-Unis)."
+    },
+    {
+      "question": "Quelle alliance militaire du bloc de l'Est est créée en 1955 face à l'OTAN ?",
       "options": [
         "Le Pacte de Varsovie",
-        "L'OTAN",
-        "Le CAEM",
-        "Le Kominform"
+        "La SDN",
+        "Le Kominform",
+        "L'OECE"
       ],
-      "correctIndex": 1,
-      "explanation": "L'OTAN (Organisation du Traite de l'Atlantique Nord) est signee en avril 1949."
+      "correctIndex": 0,
+      "explanation": "Le Pacte de Varsovie (1955) unit militairement l'URSS et ses satellites d'Europe de l'Est."
     },
     {
-      "question": "Quel evenement symbolique marque la fin de la division de Berlin en 1989 ?",
+      "question": "Comment les Occidentaux déjouent-ils le blocus de Berlin-Ouest (1948-1949) ?",
       "options": [
-        "La signature des accords de Helsinki",
-        "La crise des missiles de Cuba",
-        "La chute du mur de Berlin",
-        "La dissolution du Pacte de Varsovie"
+        "En bombardant Moscou",
+        "En organisant un pont aérien continu",
+        "En cédant la ville à Staline",
+        "En construisant un mur"
+      ],
+      "correctIndex": 1,
+      "explanation": "Pendant 11 mois, les avions alliés ravitaillent jour et nuit les habitants de Berlin-Ouest."
+    },
+    {
+      "question": "Quel conflit asiatique de 1950 à 1953 s'achève par le maintien d'une frontière au 38e parallèle ?",
+      "options": [
+        "La guerre du Vietnam",
+        "La guerre de Corée",
+        "La guerre d'Indochine",
+        "La guerre d'Afghanistan"
+      ],
+      "correctIndex": 1,
+      "explanation": "La guerre de Corée laisse deux États distincts : la Corée du Nord communiste et la Corée du Sud pro-occidentale."
+    },
+    {
+      "question": "En quelle année est construit le mur de Berlin ?",
+      "options": [
+        "1945",
+        "1949",
+        "1961",
+        "1989"
       ],
       "correctIndex": 2,
-      "explanation": "La chute du mur de Berlin survient le 9 novembre 1989, ouvrant la voie a la reunification de l'Allemagne."
+      "explanation": "La RDA érige le mur dans la nuit du 12 au 13 août 1961 pour stopper l'exode vers Berlin-Ouest."
     },
     {
-      "question": "Quand intervient la dissolution officielle de l'URSS ?",
+      "question": "Quelle crise d'octobre 1962 fait craindre une guerre nucléaire imminente ?",
       "options": [
-        "En decembre 1989",
-        "En decembre 1991",
-        "En novembre 1989",
-        "En janvier 1993"
+        "La crise de Suez",
+        "La crise des missiles de Cuba",
+        "La crise des Sudètes",
+        "Le blocus de Berlin"
       ],
       "correctIndex": 1,
-      "explanation": "L'URSS disparait officiellement en decembre 1991, eclatant en plusieurs Etats independants."
+      "explanation": "L'installation de missiles nucléaires soviétiques à Cuba provoque un bras de fer de 13 jours entre Kennedy et Khrouchtchev."
+    },
+    {
+      "question": "Quel accord de 1975 marque l'apogée de la Détente en Europe ?",
+      "options": [
+        "Les accords d'Évian",
+        "Les accords d'Helsinki",
+        "Le traité de Versailles",
+        "Le pacte germano-soviétique"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les accords d'Helsinki (août 1975) reconnaissent les frontières européennes et affirment le respect des droits de l'homme."
+    },
+    {
+      "question": "Quel événement de décembre 1979 relance fortement la « guerre fraîche » ?",
+      "options": [
+        "La mort de Staline",
+        "L'invasion de l'Afghanistan par l'URSS",
+        "La création de l'ONU",
+        "La chute de Saigon"
+      ],
+      "correctIndex": 1,
+      "explanation": "L'intervention militaire soviétique en Afghanistan provoque le boycott américain des JO de Moscou (1980) et le durcissement des relations."
+    },
+    {
+      "question": "Quels sont les noms des deux grandes réformes lancées par Mikhaïl Gorbatchev après 1985 ?",
+      "options": [
+        "Blitzkrieg et Anschluss",
+        "Perestroïka et Glasnost",
+        "Containment et Plan Marshall",
+        "Ostpolitik et Détente"
+      ],
+      "correctIndex": 1,
+      "explanation": "La Perestroïka vise la restructuration économique et la Glasnost la transparence politique."
+    },
+    {
+      "question": "Que se passe-t-il le 25 décembre 1991 ?",
+      "options": [
+        "La construction du mur de Berlin",
+        "La démission de Gorbatchev et la fin officielle de l'URSS",
+        "La signature des accords SALT I",
+        "La réunification de la Corée"
+      ],
+      "correctIndex": 1,
+      "explanation": "La disparition officielle de l'URSS le 25 décembre 1991 clôt définitivement la Guerre froide."
     }
   ],
   "fiche_memo": [
-    "1947 : Doctrine Truman et Plan Marshall ; debut de la Guerre froide.",
-    "1949 : Creation de l'OTAN et division de l'Allemagne en RFA et RDA.",
-    "1955 : Signature du Pacte de Varsovie.",
-    "1962 : Crise des missiles de Cuba, paroxysme des tensions.",
-    "1963-1979 : Phase de la Detente et accords de limitation des armements.",
-    "1989 : Chute du mur de Berlin et effondrement des regimes communistes en Europe de l'Est.",
-    "1991 : Disparition de l'URSS et fin de la Guerre froide."
+    "1947 : rupture officielle et naissance du monde bipolaire (doctrine Truman et plan Marshall à l'Ouest ; doctrine Jdanov et Kominform à l'Est).",
+    "Alliances : Ouest = capitalisme, démocratie, OTAN (1949) ; Est = communisme, économie planifiée, CAEM (1949), Pacte de Varsovie (1955).",
+    "Grandes crises (1948-1962) : blocus de Berlin (1948-1949 -> RFA et RDA), guerre de Corée (1950-1953), mur de Berlin (août 1961), crise des missiles de Cuba (octobre 1962).",
+    "Équilibre de la terreur : la dissuasion nucléaire empêche la guerre directe entre USA et URSS, mais les guerres périphériques font rage (Vietnam, Afrique).",
+    "Détente (1962-1975) : téléphone rouge (1963), accords SALT I (1972), Ostpolitik, accords d'Helsinki (1975).",
+    "Guerre fraîche (1975-1985) : euromissiles, invasion soviétique de l'Afghanistan (1979), politique ferme de Ronald Reagan (IDS).",
+    "Réformes de Gorbatchev (1985) : Perestroïka et Glasnost pour sauver une URSS en faillite économique.",
+    "Fin de la Guerre froide : chute du mur de Berlin (9 novembre 1989), réunification allemande (3 octobre 1990), dislocation de l'URSS (25 décembre 1991)."
   ],
   "lexique": [
     {
       "terme": "Guerre froide",
-      "definition": "Conflit ideologique, economique et politique entre les Etats-Unis et l'URSS, sans affrontement militaire direct."
+      "definition": "Période de tension idéologique, politique, économique et militaire (1947-1991) opposant les États-Unis et l'URSS sans affrontement armé direct."
     },
     {
-      "terme": "Bipolarisation",
-      "definition": "Division de la planete en deux blocs rivalisant sous l'autorite de deux superpuissances."
-    },
-    {
-      "terme": "Detente",
-      "definition": "Periode de rechauffement des relations diplomatiques entre les Etats-Unis et l'URSS a partir des annees 1960."
-    },
-    {
-      "terme": "Perestroika",
-      "definition": "Mot russe signifiant 'restructuration', designant les reformes economiques de Gorbatchev."
-    },
-    {
-      "terme": "Glasnost",
-      "definition": "Mot russe signifiant 'transparence', designant la liberalisation politique et la liberte d'expression."
+      "terme": "Monde bipolaire",
+      "definition": "Organisation des relations internationales dominée par deux superpuissances et leurs blocs alliés respectifs."
     },
     {
       "terme": "Rideau de fer",
-      "definition": "Expression popularisee par Winston Churchill pour designer la frontiere ideologique coupant l'Europe en deux."
+      "definition": "Ligne de séparation politique et militaire coupant l'Europe en deux entre bloc de l'Ouest et bloc de l'Est."
+    },
+    {
+      "terme": "Endiguement (Containment)",
+      "definition": "Doctrine définie par le président Truman en 1947 visant à empêcher toute extension du communisme dans le monde."
+    },
+    {
+      "terme": "Plan Marshall",
+      "definition": "Programme américain d'aide financière (1947) destiné à reconstruire les économies européennes après 1945."
+    },
+    {
+      "terme": "OTAN",
+      "definition": "Organisation du traité de l'Atlantique Nord (1949), alliance militaire défensive du bloc occidental dirigée par les États-Unis."
+    },
+    {
+      "terme": "Pacte de Varsovie",
+      "definition": "Alliance militaire du bloc de l'Est créée en 1955 autour de l'URSS en réponse à l'OTAN."
+    },
+    {
+      "terme": "Détente",
+      "definition": "Période d'apaisement et de dialogue (1962-1975) entre les deux superpuissances marquée par des accords de désarmement (SALT, Helsinki)."
+    },
+    {
+      "terme": "Perestroïka",
+      "definition": "Réforme de restructuration économique engagée par Mikhaïl Gorbatchev en URSS à partir de 1985."
+    },
+    {
+      "terme": "Glasnost",
+      "definition": "Politique de transparence et de liberté d'expression introduite par Gorbatchev en URSS dans la seconde moitié des années 1980."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Blocs",
+      "front": "Quelles sont les deux alliances militaires rivales de la Guerre froide ?",
+      "back": "L'OTAN (1949) pour le bloc de l'Ouest (États-Unis) et le Pacte de Varsovie (1955) pour le bloc de l'Est (URSS)."
+    },
+    {
+      "tag": "Berlin",
+      "front": "Quelles sont les trois dates majeures de l'histoire de Berlin pendant la Guerre froide ?",
+      "back": "1948-1949 (blocus et pont aérien -> RFA/RDA), 13 août 1961 (construction du mur), 9 novembre 1989 (chute du mur)."
+    },
+    {
+      "tag": "Cuba",
+      "front": "Quelle est l'issue de la crise des missiles de Cuba en octobre 1962 ?",
+      "back": "L'URSS retire ses missiles de Cuba ; en échange, les États-Unis promettent de ne pas envahir Cuba et retirent discrètement leurs missiles de Turquie. Elle ouvre la Détente."
+    },
+    {
+      "tag": "Détente",
+      "front": "Citez trois symboles de la Détente entre 1962 et 1975.",
+      "back": "Le téléphone rouge (1963), les accords de limitation des armes nucléaires SALT I (1972) et les accords d'Helsinki (1975)."
+    },
+    {
+      "tag": "Gorbatchev",
+      "front": "Que signifient Perestroïka et Glasnost ?",
+      "back": "Perestroïka = restructuration économique ; Glasnost = transparence politique et liberté d'expression."
+    },
+    {
+      "tag": "Fin",
+      "front": "Quels deux événements mettent fin à la Guerre froide ?",
+      "back": "La chute du mur de Berlin (9 novembre 1989) et la dislocation officielle de l'URSS (25 décembre 1991)."
     }
   ],
   "metadata_future": {
     "wolof_pret": false
-  },
-  "partie": "Programme officiel",
-  "resume_court": "Etude approfondie des relations Est-Ouest de 1945 aux annees 1990, couvrant la formation des blocs, les crises majeures, la detente et l'effondrement final du bloc sovietique."
+  }
 }

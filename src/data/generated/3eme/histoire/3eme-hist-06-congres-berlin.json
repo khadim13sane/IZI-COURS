@@ -1,81 +1,140 @@
 {
   "id": "3eme-hist-06-congres-berlin",
   "niveau": "3eme",
-  "serie": "Tronc Commun",
+  "serie": "Collège — BFEM",
   "matiere": "histoire",
   "numero_chapitre": 6,
   "titre_chapitre": "Les rivalités coloniales : le congrès de Berlin et ses conséquences",
   "duree_heures": 4,
+  "partie": "Partie 2 : L’impérialisme en Afrique",
+  "resume_court": "À la fin du XIXe siècle, les rivalités entre puissances européennes pour le contrôle de l’Afrique (Congo, Niger, Égypte) menacent de déclencher une guerre. Convoquée par Bismarck du 15 novembre 1884 au 26 février 1885 sans aucun représentant africain, la Conférence de Berlin fixe les règles du partage colonial — dont le principe d’occupation effective —, accélérant la conquête et imposant à l’Afrique des frontières arbitraires aux conséquences durables.",
   "objectifs_pedagogiques": [
-    "Expliquer les rivalités européennes (Congo, Niger, Égypte) ayant conduit à la conférence de Berlin",
-    "Énoncer les principales décisions de l'Acte général de Berlin (février 1885)",
-    "Analyser les conséquences territoriales et politiques du partage de l'Afrique (frontières artificielles)"
+    "Expliquer les rivalités coloniales européennes (Congo, Niger, Égypte, entrée de l’Allemagne) à l’origine de la Conférence de Berlin",
+    "Présenter le déroulement et les grandes décisions de l’Acte général de Berlin (15 novembre 1884 – 26 février 1885)",
+    "Analyser l’accélération de la conquête coloniale et les crises persistantes après 1885 (Fachoda, crises marocaines)",
+    "Évaluer les conséquences territoriales, politiques, économiques et culturelles du partage de Berlin pour l’Afrique"
   ],
   "prerequis": [
-    "La révolution industrielle en Europe et ses besoins en matières premières",
-    "L'abolition de la traite négrière et le passage au commerce dit légitime",
-    "Les premières explorations européennes en Afrique intérieure (XIXe siècle)"
+    "Les causes de l’impérialisme européen au XIXe siècle (révolution industrielle et capitalisme)",
+    "Les explorations européennes (Stanley, Brazza) et les traités signés avec des chefs africains",
+    "L’ouverture du canal de Suez en 1869 et l’importance stratégique de l’Égypte"
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "À quelles dates exactes s’est tenue la Conférence de Berlin ?",
+      "options": [
+        "Du 15 novembre 1884 au 26 février 1885",
+        "Du 14 juillet 1789 au 4 août 1789",
+        "Du 1er septembre 1939 au 8 mai 1945",
+        "Du 1er janvier 1860 au 31 décembre 1861"
+      ],
+      "correctIndex": 0,
+      "explanation": "La Conférence de Berlin s’est réunie du 15 novembre 1884 au 26 février 1885 sous la présidence du chancelier allemand Otto von Bismarck."
+    },
+    {
+      "question": "Combien de dirigeants ou représentants africains ont été invités à la Conférence de Berlin ?",
+      "options": [
+        "Quatorze",
+        "Cinq",
+        "Deux",
+        "Aucun"
+      ],
+      "correctIndex": 3,
+      "explanation": "Aucun Africain n’a été invité : 14 puissances occidentales (et l’Empire ottoman) ont décidé seules des règles du partage du continent africain."
+    },
+    {
+      "question": "Quel roi européen obtient la reconnaissance de l’État indépendant du Congo comme propriété personnelle à Berlin ?",
+      "options": [
+        "Le roi Léopold II de Belgique",
+        "Napoléon III",
+        "Guillaume II d’Allemagne",
+        "Le roi d’Espagne"
+      ],
+      "correctIndex": 0,
+      "explanation": "Léopold II de Belgique fait reconnaître l’État indépendant du Congo en tant que domaine personnel, qu’il cède à la Belgique en 1908."
+    }
   ],
   "sections": [
     {
-      "titre": "1. Des rivalités exacerbées avant 1884",
+      "titre": "1. Les rivalités européennes en Afrique avant 1884",
       "explication_complete": [
-        "Durant le dernier quart du XIXe siècle, l'industrialisation galopante des nations européennes engendre un besoin vital de matières premières (coton, caoutchouc, minerais) et de nouveaux marchés pour écouler les surplus de production. C'est le début de l'impérialisme triomphant, qui pousse les puissances à se tourner vers le continent africain, qualifié à tort de terra nullius.",
-        "Plusieurs foyers de tension majeurs cristallisent les convoitises européennes. Dans le bassin du Congo, le roi Léopold II de Belgique, à travers l'Association Internationale Africaine, mandate l'explorateur Henry Morton Stanley pour signer des traités léonins avec les chefs locaux, entrant en collision directe avec les intérêts de la France et du Portugal. Au même moment, la vallée du Niger fait l'objet d'une lutte acharnée entre la France et la Grande-Bretagne pour le contrôle des voies navigables et des zones de production.",
-        "Enfin, la question égyptienne empoisonne les relations franco-britanniques. suite à la banqueroute de l'Égypte, la Grande-Bretagne occupe unilatéralement le pays en 1882 pour sécuriser la route des Indes et le canal de Suez, écartant ainsi la France qui y possédait d'importants investissements financiers et culturels. Cette instabilité permanente et le risque imminent d'un conflit armé généralisé entre puissances européennes imposent la nécessité d'une concertation internationale."
+        "À partir de 1875-1880, l’expansion européenne en Afrique change de nature : les puissances industrielles ne se contentent plus de comptoirs commerciaux ni d’explorations scientifiques, mais se lancent dans une véritable « ruée vers l’Afrique » (Scramble for Africa) pour annexer de vastes territoires. Cette course coloniale provoque de graves tensions diplomatiques entre les États européens, qui risquent à tout moment de dégénérer en guerre ouverte.",
+        "Trois grands foyers de rivalités cristallisent la crise avant 1884. Le premier est le bassin du Congo : le roi Léopold II de Belgique, qui a fondé l’Association Internationale Africaine (1876) puis l’Association Internationale du Congo, emploie Henry Morton Stanley pour signer des traités sur la rive gauche du fleuve. Il se heurte aussitôt à la France (où Savorgnan de Brazza a signé le traité avec le roi Makoko en 1880 sur la rive droite) et au Portugal, qui revendique l’embouchure du Congo au nom de ses anciennes découvertes avec l’appui de la Grande-Bretagne (traité anglo-portugais de février 1884).",
+        "Le deuxième foyer est le bassin du Niger, où les compagnies commerciales britanniques (animées par George Goldie et la future Royal Niger Company) et les maisons de commerce françaises luttent farouchement pour le monopole de l’huile de palme et des voies navigables. Le troisième foyer est l’Égypte : après l’ouverture du canal de Suez en 1869, voie vitale vers l’Inde, la Grande-Bretagne profite de la crise financière égyptienne pour occuper unilatéralement le pays en 1882, évinçant la France. Enfin, en 1884, l’Allemagne du chancelier Otto von Bismarck entre brutalement dans la course coloniale en proclamant son protectorat sur le Togo, le Cameroun, le Sud-Ouest africain (Namibie) et l’Afrique orientale (Tanzanie). Pour éviter un conflit européen, Bismarck, en accord avec le président du Conseil français Jules Ferry, convoque une conférence internationale à Berlin."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "Le mobile économique de la colonisation",
-          "contenu": "La course aux colonies s'explique fondamentalement par la nécessité de trouver des débouchés industriels et des sources d'approvisionnement en matières premières à bas coût, dans un contexte de crise de surproduction en Europe."
+          "titre": "Les quatre tensions qui déclenchent la Conférence de Berlin",
+          "contenu": "1. Bassin du Congo (Léopold II / France / Portugal-Grande-Bretagne). 2. Bassin du Niger (Grande-Bretagne / France). 3. Égypte et canal de Suez (occupation britannique en 1882 écartant la France). 4. Entrée tardive de l’Allemagne en 1884 (Togo, Cameroun, Namibie)."
         },
         {
           "type": "ATTENTION",
-          "titre": "Ne pas confondre exploration et conquête",
-          "contenu": "Les explorateurs comme Stanley ou Savorgnan de Brazza n'agissaient pas seulement par curiosité scientifique ; leurs expéditions étaient financées par des sociétés géographiques et des gouvernements dans un but stratégique d'annexion territoriale."
+          "titre": "Le rôle stratégique de Bismarck",
+          "contenu": "En réunissant la conférence à Berlin, Bismarck cherche à la fois à arbitrer les rivalités européennes, à isoler la Grande-Bretagne sur la question du Congo et à détourner la France de sa revanche sur l’Alsace-Lorraine en l’encourageant vers l’Afrique."
         }
       ],
       "formules": []
     },
     {
-      "titre": "2. Les décisions de l'Acte final de Berlin (26 février 1885)",
+      "titre": "2. La Conférence de Berlin (15 novembre 1884 – 26 février 1885)",
       "explication_complete": [
-        "Afin d'éviter que la compétition coloniale ne dégénère en guerre européenne, le chancelier allemand Otto von Bismarck convoque une conférence internationale à Berlin, qui se tient du 15 novembre 1884 au 26 février 1885. Quatorze nations y participent, mais aucun représentant africain n'est invité à la table des négociations, consacrant le mépris total des puissances européennes pour la souveraineté des peuples du continent.",
-        "L'Acte général de Berlin, signé le 26 février 1885, pose les règles juridiques et diplomatiques du partage de l'Afrique. La première grande décision concerne la liberté de navigation et de commerce dans les bassins du Congo et du Niger, garantissant l'accès aux fleuves pour toutes les puissances signataires, indépendamment de leurs possessions côtières.",
-        "La deuxième décision, capitale, est l'introduction du principe d'occupation effective. Dorénavant, une puissance européenne ne peut revendiquer une portion de territoire africain par simple déclaration de principe ou par la découverte de la côte ; elle doit y établir une administration réelle, signer des traités reconnus et disposer d'une force militaire suffisante pour y maintenir l'ordre. Cette clause accélère dramatiquement la course au clocher, c'est-à-dire l'invasion militaire foudroyante de l'intérieur des terres."
+        "La Conférence de Berlin s’ouvre le 15 novembre 1884 et s’achève le 26 février 1885 sous la présidence du chancelier Otto von Bismarck. Elle réunit 14 puissances : l’Allemagne, la France, la Grande-Bretagne, la Belgique, le Portugal, l’Espagne, l’Italie, les Pays-Bas, l’Autriche-Hongrie, la Russie, le Danemark, la Suède-Norvège, l’Empire ottoman et les États-Unis (en tant qu’observateurs). Fait historique majeur et révélateur de l’impérialisme : aucun chef d’État ni aucun délégué africain n’est convié. Les puissances européennes considèrent l’Afrique comme une terre sans maître (« terra nullius ») dont elles peuvent fixer les règles de partage.",
+        "Au terme de plus de trois mois de négociations, les participants signent l’Acte général de Berlin le 26 février 1885, qui repose sur quatre grandes décisions. Premièrement, la liberté totale de commerce dans le bassin conventionnel du Congo et la liberté de navigation sur les fleuves Congo et Niger pour toutes les nations. Deuxièmement, la reconnaissance internationale de l’État indépendant du Congo comme propriété personnelle du roi Léopold II de Belgique (un territoire immense, près de 80 fois la superficie de la Belgique).",
+        "Troisièmement — et c’est la clause la plus lourde de conséquences — les articles 34 et 35 établissent le principe de l’« occupation effective » : désormais, il ne suffit plus de planter un drapeau sur une côte pour revendiquer un territoire. Toute puissance européenne qui s’empare d’une région côtière doit en informer officiellement les autres puissances signataires et y installer une autorité réelle (administration, police, justice) pour faire respecter l’ordre et étendre sa souveraineté vers l’arrière-pays (hinterland). Quatrièmement, les signataires affichent un engagement humanitaire de façade en promettant de supprimer la traite esclavagiste et d’améliorer le sort moral et matériel des populations africaines."
       ],
       "encadres": [
         {
-          "type": "METHODE",
-          "titre": "Analyser un texte historique (Acte de Berlin)",
-          "contenu": "Pour analyser un extrait de l'Acte général de Berlin, il faut identifier la nature du document (traité international), son auteur (les puissances européennes), sa date (1885) et confronter ses grands principes affichés (liberté de commerce) à sa réalité cynique (le partage de l'Afrique)."
+          "type": "REGLE",
+          "titre": "Les 4 décisions majeures de l’Acte général de Berlin (26 février 1885)",
+          "contenu": "1. Liberté de commerce et de navigation sur les fleuves Congo et Niger. 2. Reconnaissance de l’État indépendant du Congo à Léopold II. 3. Principe d’occupation effective (notification + administration réelle sur le terrain). 4. Promesse officielle de lutte contre la traite des esclaves."
         },
+        {
+          "type": "ATTENTION",
+          "titre": "Berlin fixe les règles, mais ne trace pas toute la carte en 1885",
+          "contenu": "Contrairement à une idée simplifiée, les diplomates de Berlin n’ont pas dessiné en 1885 toutes les frontières définitives de l’Afrique : ils ont surtout fixé les règles du jeu (occupation effective) qui ont déclenché le partage concret sur le terrain entre 1885 et 1905."
+        }
+      ],
+      "formules": []
+    },
+    {
+      "titre": "3. L’accélération de la conquête et les rivalités persistantes après 1885",
+      "explication_complete": [
+        "Le principe de l’occupation effective inscrit dans l’Acte de Berlin produit un effet immédiat : il déclenche une véritable « course au clocher » vers l’intérieur du continent. Chaque puissance européenne dépêche des colonnes militaires et des missions diplomatiques pour devancer ses rivales, signer des traités et occuper militairement le terrain. Alors qu’en 1880 près de 80 % de l’Afrique était encore gouvernée par des États africains indépendants, en 1914 la quasi-totalité du continent est colonisée, à deux exceptions près : l’Éthiopie (qui bat l’armée italienne à la bataille d’Adoua en 1896 sous l’empereur Ménélik II) et le Liberia (république indépendante depuis 1847).",
+        "Cette conquête brutale ne se fait pas sans opposition : partout sur le continent, les peuples et souverains africains organisent d’héroïques résistances, armées ou culturelles, comme Lat Dior Diop (damel du Cayor) et Alboury Ndiaye (bourba du Djolof) au Sénégal, Samory Touré en Afrique de l’Ouest, Béhanzin au Dahomey ou les peuples Herero et Nama en Namibie. Toutefois, la supériorité de l’armement européen (fusils à répétition, mitrailleuses Maxim, canons) et les divisions entre royaumes finissent par imposer la domination coloniale.",
+        "Par ailleurs, la Conférence de Berlin ne supprime pas toutes les rivalités entre puissances européennes. En 1898 éclate la grave crise de Fachoda (au Soudan) : l’axe impérial français Ouest-Est (de Dakar à Djibouti, incarné par la mission du capitaine Marchand) entre en collision directe avec l’axe britannique Nord-Sud (du Caire au Cap, mené par Lord Kitchener). Pour éviter la guerre, la France recule, ce qui prépare le rapprochement diplomatique de l’Entente cordiale (1904) où la France laisse les mains libres à la Grande-Bretagne en Égypte en échange du Maroc. Plus tard, les ambitions allemandes au Maroc provoquent deux crises majeures avec la France : la crise de Tanger (1905) et le coup d’Agadir (1911), qui contribuent à tendre le climat international à la veille de la Première Guerre mondiale."
+      ],
+      "encadres": [
         {
           "type": "EXEMPLE_RESOLU",
-          "titre": "L'application du principe d'occupation effective",
-          "contenu": "La France, déjà solidement ancrée à Saint-Louis du Sénégal, s'appuie sur le principe d'occupation effective pour lancer les missions de pénitration vers le Soudan français (actuel Mali) et le bassin du Niger, afin de devancer les Britanniques."
+          "titre": "Comprendre la crise de Fachoda (1898)",
+          "contenu": "La crise de Fachoda oppose deux projets géopolitiques incompatibles : le projet français Ouest-Est (Dakar-Djibouti) et le projet britannique Nord-Sud (Le Caire-Le Cap). Le recul français de 1898 évite la guerre et débouche sur l’Entente cordiale franco-britannique de 1904."
+        },
+        {
+          "type": "REGLE",
+          "titre": "Les deux seuls États africains restés indépendants en 1914",
+          "contenu": "Seuls l’Éthiopie (victorieuse de l’Italie à Adoua en 1896 grâce à Ménélik II) et le Liberia (indépendant depuis 1847, protégé par ses liens avec les États-Unis) échappent à la colonisation européenne."
         }
       ],
       "formules": []
     },
     {
-      "titre": "3. Les conséquences du partage pour l'Afrique",
+      "titre": "4. Les conséquences profondes du partage de Berlin pour l’Afrique",
       "explication_complete": [
-        "Les répercussions du Congrès de Berlin sur le continent africain ont été profondes, durables et tragiques. Sur le plan politique et territorial, l'Afrique est découpée à la hache par les chancelleries européennes sans tenir compte des réalités ethniques, linguistiques, culturelles ou économiques préexistantes. Des peuples unis ont été séparés par des frontières artificielles, tandis que des communautés ennemies ont été enfermées dans un même cadre étatique.",
-        "Cette balkanisation forcée a brisé les grands empires traditionnels africains et détruit les réseaux commerciaux transsahariens et régionaux qui structuraient le continent depuis des siècles. De surcroît, le partage a servi de justification juridique à la soumission brutale des populations locales, soumises au travail forcé, à l'impôt de capitation et à l'accaparement des meilleures terres arables au profit des métropoles.",
-        "À l'ère contemporaine, ces frontières héritées de Berlin, maintenues par le principe de l'intangibilité des frontières proclamé par l'Organisation de l'Unité Africaine en 1964, continuent d'alimenter des tensions géopolitiques, des conflits irrédentistes et des défis majeurs pour l'intégration régionale, notamment au sein de l'espace ouest-africain."
+        "Les conséquences territoriales et politiques du partage colonial sont considérables. Les puissances européennes délimitent leurs colonies par des accords bilatéraux, souvent à la règle sur des cartes imprécises, en suivant des parallèles, des méridiens ou des fleuves, sans aucun respect pour les réalités historiques, ethniques ou linguistiques africaines. Ces frontières artificielles coupent en deux des peuples jadis unis — par exemple les Wolofs, les Sérères et les Peuls répartis entre le Sénégal français et la Gambie britannique, les Mandingues ou les BaKongo — tandis qu’elles rassemblent dans un même territoire des groupes qui n’avaient pas d’histoire politique commune. Les anciens royaumes et empires africains (Cayor, Djolof, Wassoulou, Dahomey, Ashanti) perdent leur souveraineté.",
+        "Sur le plan économique, le partage instaure une économie de traite extravertie, entièrement tournée vers les besoins des métropoles européennes. Les colonies sont spécialisées dans l’exportation de matières premières brutes (arachide au Sénégal, cacao en Côte d’Ivoire et en Gold Coast, caoutchouc au Congo, cuivre et or en Afrique australe) et deviennent des marchés captifs pour les produits industriels européens. L’exploitation repose sur l’impôt de capitation, les réquisitions et le travail forcé — qui atteint un degré extrême de violence dans l’État indépendant du Congo de Léopold II — tout en ruinant l’artisanat local.",
+        "Sur le plan social et culturel, la colonisation bouleverse les hiérarchies traditionnelles, impose les langues européennes (français, anglais, portugais) dans l’administration et l’école, et introduit de nouveaux modes de vie urbains. Pourtant, ce partage arbitraire laisse un héritage politique durable : au moment des indépendances africaines des années 1960, pour éviter des guerres généralisées de redécoupage territorial, l’Organisation de l’Unité Africaine (OUA) adopte au Caire en 1964 le principe de l’intangibilité des frontières héritées de la colonisation."
       ],
       "encadres": [
         {
-          "type": "ATTENTION",
-          "titre": "Frontières artificielles et conflits actuels",
-          "contenu": "Il ne faut jamais minorer l'impact historique de Berlin : de nombreux conflits frontaliers ou ethniques contemporains en Afrique trouvent leur racine directe dans le tracé arbitraire des frontières coloniales de 1885."
+          "type": "REGLE",
+          "titre": "Synthèse des 3 grandes catégories de conséquences pour l’Afrique",
+          "contenu": "1. Politiques et territoriales : disparition des royaumes africains, frontières artificielles divisant les peuples (ex. Sénégal/Gambie). 2. Économiques : économie de traite extravertie, monocultures (arachide), travail forcé et impôt. 3. Culturelles : langues coloniales, acculturation mais aussi éveil futur du nationalisme africain."
         },
         {
-          "type": "REGLE",
-          "titre": "L'intangibilité des frontières",
-          "contenu": "Malgré leur origine coloniale, les frontières héritées de la Conférence de Berlin ont été entérinées par les jeunes États indépendants africains pour éviter le chaos généralisé qu'aurait entraîné la remise en cause de chaque tracé."
+          "type": "METHODE",
+          "titre": "Faire une ouverture pertinente au BFEM",
+          "contenu": "Dans une conclusion sur le Congrès de Berlin, tu peux ouvrir soit vers les résistances africaines face à la conquête coloniale (chapitre suivant), soit vers la décision de l’OUA en 1964 sur l’intangibilité des frontières héritées de la colonisation."
         }
       ],
       "formules": []
@@ -85,158 +144,293 @@
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Définition et acteurs de la Conférence de Berlin",
-      "enonce": "Dans le cadre de vos révisions pour le BFEM, répondez aux questions suivantes : 1. Donnez la date exacte et le lieu de la Conférence de Berlin. 2. Quel chancelier européen a présidé cette conférence ? 3. Citez deux nations européennes majeures qui y ont pris part et indiquez l'absent notable de cette concertation.",
+      "titre": "Maîtriser les repères de la Conférence de Berlin",
+      "enonce": "Réponds brièvement et précisément aux cinq questions suivantes : 1) Quelles sont les dates exactes de la Conférence de Berlin ? 2) Qui l’a convoquée et présidée ? 3) Combien de puissances y ont participé et combien d’Africains y étaient présents ? 4) Quels sont les deux fleuves africains déclarés libres au commerce et à la navigation ? 5) Quels sont les deux pays africains restés indépendants en 1914 ?",
       "corrige_etapes": [
-        "Étape 1 : Préciser la date (15 novembre 1884 au 26 février 1885) et le lieu (Berlin, Allemagne).",
-        "Étape 2 : Identifier le président de la conférence, le chancelier allemand Otto von Bismarck.",
-        "Étape 3 : Citer deux nations participantes (la France, la Grande-Bretagne ou l'Allemagne) et mentionner l'absence totale de représentants africains."
+        "1) Dates exactes : du 15 novembre 1884 au 26 février 1885.",
+        "2) Initiateur et président : le chancelier allemand Otto von Bismarck (en accord avec la France de Jules Ferry).",
+        "3) Participants : 14 puissances occidentales (plus l’Empire ottoman), et aucun représentant africain (0).",
+        "4) Deux fleuves : le Congo et le Niger.",
+        "5) Deux États restés indépendants en 1914 : l’Éthiopie (victoire d’Adoua en 1896) et le Liberia (indépendant depuis 1847)."
       ],
       "necessite_schema": false
     },
     {
       "numero": 2,
       "type": "Application",
-      "titre": "Le principe d'occupation effective",
-      "enonce": "À Saint-Louis, un professeur d'histoire propose l'exercice suivant à ses élèves de troisième : Expliquez en quoi consiste le principe d'occupation effective adopté lors de l'Acte général de Berlin et montrez comment il a stimulé la conquête militaire de l'Afrique de l'Ouest par la France.",
+      "titre": "Expliquer le principe d’occupation effective",
+      "enonce": "Explique en 4 à 6 lignes ce qu’est le « principe d’occupation effective » adopté par l’Acte général de Berlin en 1885, et montre quel effet immédiat il a eu sur la conquête de l’Afrique.",
       "corrige_etapes": [
-        "Étape 1 : Définir le principe : interdiction de revendiquer un territoire par simple découverte côtière ; obligation d'y installer une administration et des forces militaires.",
-        "Étape 2 : Montrer l'impact : course effrénée des puissances pour signer des traités avec les chefs locaux et soumettre l'intérieur des terres.",
-        "Étape 3 : Relier au contexte sénégalais et ouest-africain : départ des missions coloniales depuis les comptoirs côtiers (comme Saint-Louis ou Dakar) vers le Soudan français."
+        "Définition : selon les articles 34 et 35 de l’Acte de Berlin, une puissance européenne qui revendique une côte africaine ne peut plus se contenter d’y planter un drapeau ; elle doit notifier son annexion aux autres puissances et y établir une autorité réelle (administration, police, contrôle du territoire) pour s’étendre vers l’arrière-pays.",
+        "Effet immédiat : cette règle déclenche une course effrénée (« course au clocher ») vers l’intérieur du continent. Entre 1885 et 1905, les armées européennes accélèrent la conquête militaire de presque toute l’Afrique afin de devancer leurs rivales."
       ],
       "necessite_schema": false
     },
     {
       "numero": 3,
       "type": "Approfondissement",
-      "titre": "Les rivalités précurseurs dans le bassin du Congo et au Niger",
-      "enonce": "Lisez l'énoncé et traitez le sujet : Expliquez comment les rivalités économiques et territoriales entre la France, la Belgique et la Grande-Bretagne dans les bassins du Congo et du Niger ont rendu indispensable la tenue de la Conférence de Berlin.",
+      "titre": "Analyser les rivalités après Berlin : Fachoda et le Maroc",
+      "enonce": "Montre que la Conférence de Berlin n’a pas mis fin aux rivalités coloniales européennes en présentant : a) La crise de Fachoda (1898) et son dénouement ; b) Les crises marocaines de 1905 et 1911.",
       "corrige_etapes": [
-        "Étape 1 : Présenter le contexte de rivalité exacerbée pour les richesses du bassin du Congo entre Léopold II de Belgique, la France (Brazza) et le Portugal.",
-        "Étape 2 : Exposer la concurrence franco-britannique pour le contrôle du fleuve Niger et de ses routes commerciales.",
-        "Étape 3 : Conclure sur le risque imminent de guerre en Europe et la nécessité pour Bismarck de canaliser ces convoitises par des règles juridiques communes."
+        "a) Crise de Fachoda (1898) : au Soudan, la colonne française du capitaine Marchand (projet Ouest-Est Dakar-Djibouti) rencontre l’armée britannique de Lord Kitchener (projet Nord-Sud Le Caire-Le Cap). Au bord de la guerre, la France cède. Cette crise débouche sur l’Entente cordiale franco-britannique de 1904.",
+        "b) Crises marocaines (1905 et 1911) : l’Allemagne de Guillaume II s’oppose à l’implantation française au Maroc lors de la crise de Tanger (1905) puis du coup d’Agadir (1911). Un accord cède à l’Allemagne une partie du Congo français en échange du protectorat français sur le Maroc (1912), mais la tension franco-allemande s’aggrave fortement avant 1914."
       ],
       "necessite_schema": false
     },
     {
       "numero": 4,
-      "type": "Sujet_Examen",
-      "titre": "Dissertation historique : Les conséquences du partage de l'Afrique",
-      "enonce": "Sujet type BFEM : « Le Congrès de Berlin (1884-1885) a ouvert la voie au pillage et à la balkanisation du continent africain. » Analysez cette affirmation en étudiant les décisions de l'Acte final et leurs conséquences politiques et territoriales pour l'Afrique.",
+      "type": "Approfondissement",
+      "titre": "Étudier un exemple ouest-africain de frontières artificielles",
+      "enonce": "En prenant l’exemple du Sénégal et de la Gambie (ou d’une autre région africaine de ton choix), explique comment les frontières issues du partage colonial ont divisé des peuples africains et quel principe l’OUA a adopté en 1964 face à cet héritage.",
       "corrige_etapes": [
-        "Étape 1 : Introduction : amener le sujet sur l'impérialisme triomphant, poser la problématique des conséquences du Congrès de Berlin et annoncer le plan (décisions de Berlin, bouleversements territoriaux, conséquences humaines et politiques).",
-        "Étape 2 : Développement partie 1 : Analyser l'Acte général, la liberté de navigation et surtout le principe d'occupation effective qui valide la loi du plus fort.",
-        "Étape 3 : Développement partie 2 : Étudier la balkanisation, le tracé arbitraire des frontières artificielles, la division des peuples et la destruction des empires traditionnels.",
-        "Étape 4 : Conclusion : Bilan global soulignant que l'Afrique porte encore aujourd'hui les stigmates institutionnels et frontaliers de cet événement décisif."
+        "Exemple Sénégal / Gambie : la France colonise le bassin du fleuve Sénégal et l’intérieur, tandis que la Grande-Bretagne conserve une étroite bande de terre le long du fleuve Gambie. La frontière coloniale coupe artificiellement en deux des populations partageant les mêmes langues, familles et cultures (Wolofs, Sérères, Peuls, Mandingues, Diolas) et enclavant la Gambie à l’intérieur du Sénégal.",
+        "Décision de l’OUA (1964) : lors du sommet du Caire en 1964, les jeunes États africains indépendants adoptent le principe de l’intangibilité des frontières héritées de la colonisation afin d’éviter des conflits armés généralisés sur tout le continent."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "Dissertation historique (type BFEM Sénégal)",
+      "enonce": "Sujet : Après avoir présenté les causes et les principales décisions de la Conférence de Berlin (1884-1885), analysez les conséquences de ce partage colonial pour le continent africain.",
+      "corrige_etapes": [
+        "Introduction : accroche sur la ruée vers l’Afrique à la fin du XIXe siècle ; présentation de la Conférence de Berlin (15 nov. 1884 – 26 fév. 1885) ; problématique : pourquoi les puissances européennes se sont-elles réunies à Berlin pour fixer les règles du partage de l’Afrique, et quelles conséquences durables ce partage a-t-il entraînées pour le continent ? Annonce du plan en deux parties.",
+        "Partie I — Causes et décisions de la Conférence de Berlin : 1) Des rivalités européennes explosives avant 1884 : bassin du Congo (Léopold II/Stanley, France/Brazza, Portugal), bassin du Niger (France/Grande-Bretagne), occupation britannique de l’Égypte (1882), entrée de l’Allemagne (1884) ; 2) Les décisions de l’Acte général du 26 février 1885 (14 puissances, 0 Africain) : liberté de commerce et de navigation sur le Congo et le Niger, reconnaissance de l’État indépendant du Congo à Léopold II, principe d’occupation effective (articles 34-35), promesse de façade contre l’esclavage.",
+        "Transition : loin d’apaiser durablement les ambitions impérialistes, ces décisions précipitent la conquête et bouleversent profondément l’Afrique.",
+        "Partie II — Les conséquences du partage pour l’Afrique : 1) Accélération de la conquête (quasi-totalité du continent colonisée sauf Éthiopie et Liberia) malgré les résistances africaines (Lat Dior, Alboury Ndiaye, Samory Touré, Béhanzin) et persistance de crises européennes (Fachoda 1898, Maroc 1905/1911) ; 2) Conséquences politiques et territoriales : disparition des États précoloniaux et tracé de frontières artificielles divisant les peuples (ex. Sénégal/Gambie) ; 3) Conséquences économiques et culturelles : économie de traite extravertie (arachide, caoutchouc, minerais), impôt et travail forcé, imposition des langues coloniales.",
+        "Conclusion : bilan soulignant que Berlin a légalisé la domination européenne sans les Africains et redessiné durablement la carte du continent ; ouverture vers l’organisation des résistances africaines ou vers le principe d’intangibilité des frontières adopté par l’OUA en 1964."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Commentaire de texte historique (type BFEM Sénégal)",
+      "enonce": "Texte : « Article 34 : La Puissance qui dorénavant prendra possession d’un territoire sur les côtes du continent africain situé en dehors de ses possessions actuelles [...] accompagnera l’acte respectif d’une notification adressée aux autres Puissances signataires du présent Acte, afin de les mettre à même de faire valoir, s’il y a lieu, leurs réclamations.\nArticle 35 : Les Puissances signataires du présent Acte reconnaissent l’obligation d’assurer, dans les territoires occupés par elles, sur les côtes du continent africain, l’existence d’une autorité suffisante pour faire respecter les droits acquis et, le cas échéant, la liberté du commerce et du transit. » — Extrait de l’Acte général de la Conférence de Berlin, 26 février 1885.\n\nQuestions :\n1) Présente le document (nature, date, lieu, contexte historique).\n2) Quelles sont les deux conditions imposées par les articles 34 et 35 à toute puissance européenne qui occupe une côte africaine ?\n3) Quel nom les historiens donnent-ils à ce principe, et quelle a été sa conséquence immédiate sur la conquête de l’Afrique ?\n4) Quel aspect choquant du document montre que le point de vue des peuples africains était totalement ignoré ?",
+      "corrige_etapes": [
+        "1) Présentation : extrait d’un traité diplomatique international (l’Acte général de la Conférence de Berlin), signé le 26 février 1885 à Berlin par 14 puissances occidentales sous la présidence du chancelier Otto von Bismarck, pour réglementer la course aux colonies en Afrique.",
+        "2) Deux conditions : d’après l’article 34, informer officiellement (« notification ») les autres puissances signataires ; d’après l’article 35, installer sur place une « autorité suffisante » (administration, police) pour assurer l’ordre et la liberté du commerce.",
+        "3) Nom et conséquence immédiate : c’est le principe de l’« occupation effective ». Il déclenche immédiatement une course accélérée vers l’intérieur du continent (« course au clocher »), aboutissant à la colonisation presque totale de l’Afrique en une vingtaine d’années.",
+        "4) Mépris des peuples africains : les puissances européennes ne s’adressent qu’entre elles (« aux autres Puissances signataires ») pour valider leurs réclamations, sans jamais demander l’accord des souverains ni des populations africaines, traitant leurs terres comme vacantes (terra nullius)."
       ],
       "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "En quelle année s'est tenue la Conférence de Berlin ?",
-      "options": [
-        "1870-1871",
-        "1884-1885",
-        "1914-1918",
-        "1945-1946"
-      ],
-      "correctIndex": 1,
-      "explanation": "La Conférence de Berlin s'est déroulée du 15 novembre 1884 au 26 février 1885."
-    },
-    {
-      "question": "Quel chancelier européen a pris l'initiative de convoquer la Conférence de Berlin ?",
+      "question": "Qui a convoqué et présidé la Conférence de Berlin (1884-1885) ?",
       "options": [
         "Jules Ferry",
         "Otto von Bismarck",
-        "Winston Churchill",
-        "Napoléon III"
+        "Léopold II",
+        "Lord Kitchener"
       ],
       "correctIndex": 1,
-      "explanation": "C'est le chancelier allemand Otto von Bismarck qui a convoqué et présidé la conférence pour arbitrer les rivalités coloniales."
+      "explanation": "Le chancelier allemand Otto von Bismarck a convoqué et présidé la Conférence de Berlin avec l’accord de la France."
     },
     {
-      "question": "Quel principe majeur de l'Acte de Berlin exigeait l'installation d'une administration sur place pour valider une possession ?",
+      "question": "Quelle puissance européenne occupe unilatéralement l’Égypte en 1882 pour sécuriser le canal de Suez ?",
       "options": [
-        "Le principe du pacte colonial",
-        "Le principe d'occupation effective",
-        "Le principe de l'assimilation",
-        "Le principe de la souveraineté partagée"
+        "La France",
+        "La Grande-Bretagne",
+        "L’Allemagne",
+        "Le Portugal"
       ],
       "correctIndex": 1,
-      "explanation": "Le principe d'occupation effective interdisait les revendications fictives basées sur de simples découvertes côtières."
+      "explanation": "En 1882, la Grande-Bretagne occupe l’Égypte afin de contrôler le canal de Suez, route stratégique vers l’Inde."
     },
     {
-      "question": "Combien de représentants d'États ou de peuples africains ont participé à la Conférence de Berlin ?",
+      "question": "En 1884, dans quels territoires africains l’Allemagne de Bismarck établit-elle ses premiers protectorats ?",
       "options": [
-        "Aucun",
-        "5",
-        "12",
-        "25"
+        "Sénégal et Algérie",
+        "Togo, Cameroun, Sud-Ouest africain (Namibie) et Afrique orientale",
+        "Égypte et Soudan",
+        "Angola et Mozambique"
+      ],
+      "correctIndex": 1,
+      "explanation": "L’entrée tardive de l’Allemagne dans la course coloniale en 1884 porte sur le Togo, le Cameroun, le Sud-Ouest africain et l’Afrique orientale."
+    },
+    {
+      "question": "Combien de puissances ont participé à la Conférence de Berlin ?",
+      "options": [
+        "4",
+        "14",
+        "30",
+        "54"
+      ],
+      "correctIndex": 1,
+      "explanation": "Quatorze puissances occidentales (et l’Empire ottoman) ont siégé à Berlin, sans aucun représentant africain."
+    },
+    {
+      "question": "Quel principe fondamental est établi par les articles 34 et 35 de l’Acte général de Berlin ?",
+      "options": [
+        "Le droit des peuples africains à l’autodétermination",
+        "Le principe de l’occupation effective",
+        "L’interdiction de toute colonie en Afrique",
+        "Le partage égalitaire entre l’Afrique et l’Europe"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le principe d’occupation effective oblige toute puissance revendiquant une côte à notifier les autres et à y exercer une autorité réelle."
+    },
+    {
+      "question": "À qui la Conférence de Berlin reconnaît-elle la souveraineté personnelle sur l’État indépendant du Congo ?",
+      "options": [
+        "Au roi Léopold II de Belgique",
+        "À Savorgnan de Brazza",
+        "À Otto von Bismarck",
+        "À la reine Victoria"
       ],
       "correctIndex": 0,
-      "explanation": "Aucun Africain n'a été invité ni consulté lors de cette conférence qui a pourtant décidé du sort de leur continent."
+      "explanation": "L’État indépendant du Congo est reconnu comme domaine privé de Léopold II de Belgique (avant son annexion par l’État belge en 1908)."
     },
     {
-      "question": "Quel fleuve africain a vu sa liberté de navigation garantie par l'Acte général de Berlin aux côtés du Niger ?",
+      "question": "Quels deux grands fleuves africains sont déclarés ouverts à la libre navigation internationale à Berlin ?",
       "options": [
-        "Le Sénégal",
-        "Le Nil",
-        "Le Congo",
-        "Le Zambèze"
-      ],
-      "correctIndex": 2,
-      "explanation": "L'Acte général de Berlin a proclamé la libre navigation et le libre commerce dans les bassins du Congo et du Niger."
-    },
-    {
-      "question": "Quelle est la principale conséquence politique des tracés coloniaux issus du Congrès de Berlin pour l'Afrique ?",
-      "options": [
-        "L'unification de tous les peuples bantous",
-        "La création de frontières artificielles et la balkanisation",
-        "La suppression définitive des frontières",
-        "L'autonomie totale immédiate des provinces"
+        "Le Nil et le Zambèze",
+        "Le Congo et le Niger",
+        "Le Sénégal et la Gambie",
+        "Le Limpopo et l’Orange"
       ],
       "correctIndex": 1,
-      "explanation": "Le tracé arbitraire des frontières a conduit à la balkanisation du continent et à la division de nombreux peuples."
+      "explanation": "L’Acte de Berlin proclame la liberté de navigation et de commerce sur les fleuves Congo et Niger."
+    },
+    {
+      "question": "Quels sont les deux seuls pays africains à rester indépendants à la veille de la Première Guerre mondiale (1914) ?",
+      "options": [
+        "Le Sénégal et le Ghana",
+        "L’Éthiopie et le Liberia",
+        "L’Égypte et le Maroc",
+        "Le Nigeria et le Cameroun"
+      ],
+      "correctIndex": 1,
+      "explanation": "L’Éthiopie (victorieuse de l’Italie à Adoua en 1896) et le Liberia (indépendant depuis 1847) sont les deux seuls États africains non colonisés en 1914."
+    },
+    {
+      "question": "Quelles deux puissances européennes s’affrontent lors de la crise de Fachoda au Soudan en 1898 ?",
+      "options": [
+        "L’Allemagne et le Portugal",
+        "La France (Marchand) et la Grande-Bretagne (Kitchener)",
+        "La Belgique et l’Italie",
+        "L’Espagne et la Russie"
+      ],
+      "correctIndex": 1,
+      "explanation": "Fachoda oppose le projet français Dakar-Djibouti au projet britannique Le Caire-Le Cap ; la France recule pour éviter la guerre."
+    },
+    {
+      "question": "Quel accord diplomatique franco-britannique règle leurs différends coloniaux (Égypte et Maroc) en 1904 ?",
+      "options": [
+        "L’Acte de Berlin",
+        "L’Entente cordiale",
+        "Le traité de Versailles",
+        "La Charte de l’OUA"
+      ],
+      "correctIndex": 1,
+      "explanation": "Signée en avril 1904, l’Entente cordiale scelle le rapprochement entre la France et la Grande-Bretagne."
+    },
+    {
+      "question": "Quelle est l’une des conséquences territoriales les plus durables du partage de Berlin pour l’Afrique ?",
+      "options": [
+        "L’unification politique de tout le continent en un seul État",
+        "Le tracé arbitraire de frontières artificielles divisant des peuples africains",
+        "Le maintien intact de tous les royaumes précoloniaux",
+        "La suppression de toutes les frontières en Afrique de l’Ouest"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les frontières coloniales tracées sans tenir compte des réalités ethniques ont divisé de nombreux peuples (comme entre le Sénégal et la Gambie)."
+    },
+    {
+      "question": "Quel principe l’OUA adopte-t-elle au Caire en 1964 face aux frontières héritées de la colonisation ?",
+      "options": [
+        "Le redécoupage immédiat de toutes les frontières",
+        "L’intangibilité des frontières héritées de la colonisation",
+        "Le retour aux frontières de 1800",
+        "La cession des frontières à l’Europe"
+      ],
+      "correctIndex": 1,
+      "explanation": "Pour éviter des guerres frontalières généralisées après les indépendances, l’OUA choisit de maintenir les frontières héritées de la colonisation."
     }
   ],
   "fiche_memo": [
-    "Date clé : Conférence de Berlin du 15 novembre 1884 au 26 février 1885.",
-    "Promoteur : Le chancelier allemand Otto von Bismarck.",
-    "Règle majeure : Le principe d'occupation effective remplace les revendications côtières théoriques.",
-    "Absence totale : Aucun dirigeant ni représentant africain n'a participé aux négociations.",
-    "Conséquence majeure : Balkanisation de l'Afrique et création de frontières artificielles ignorant les réalités ethniques.",
-    "Impact économique : Destruction des réseaux commerciaux traditionnels et mise en place du pacte colonial."
+    "Rivalités avant 1884 : Congo (Léopold II/Stanley, France/Brazza, Portugal), Niger (France/G.-B.), Égypte (occupée par la G.-B. en 1882), Allemagne (1884 : Togo, Cameroun, Namibie).",
+    "Conférence de Berlin : du 15 novembre 1884 au 26 février 1885, convoquée par Bismarck, 14 puissances, aucun représentant africain.",
+    "Acte général de Berlin (26 février 1885) : liberté de navigation sur le Congo et le Niger ; État indépendant du Congo reconnu à Léopold II ; principe d’occupation effective (articles 34-35).",
+    "Conséquence immédiate : « course au clocher » vers l’intérieur ; en 1914, toute l’Afrique est colonisée sauf l’Éthiopie (Adoua, 1896) et le Liberia (1847).",
+    "Rivalités persistantes après 1885 : crise de Fachoda (1898, France/G.-B.) suivie de l’Entente cordiale (1904) ; crises marocaines (Tanger 1905, Agadir 1911) entre France et Allemagne.",
+    "Conséquences politiques : disparition des royaumes africains et frontières artificielles divisant les peuples (ex. Wolofs, Sérères et Peuls entre Sénégal et Gambie).",
+    "Conséquences économiques et culturelles : économie de traite extravertie (arachide, caoutchouc, minerais), travail forcé, impôt de capitation, langues coloniales.",
+    "Héritage : en 1964, l’OUA adopte le principe de l’intangibilité des frontières héritées de la colonisation."
   ],
   "lexique": [
     {
-      "terme": "Impérialisme",
-      "definition": "Politique d'expansion et de domination exercée par un État sur d'autres territoires ou peuples."
+      "terme": "Conférence de Berlin",
+      "definition": "Réunion diplomatique de 14 puissances tenue du 15 novembre 1884 au 26 février 1885 à l’initiative de Bismarck pour fixer les règles du partage colonial de l’Afrique."
     },
     {
-      "terme": "Balkanisation",
-      "definition": "Division politique d'un territoire en plusieurs petits États souvent rivaux ou fragiles."
+      "terme": "Acte général de Berlin",
+      "definition": "Traité final signé le 26 février 1885 à l’issue de la Conférence de Berlin."
     },
     {
       "terme": "Occupation effective",
-      "definition": "Principe juridique selon lequel une puissance ne peut posséder un territoire qu'en y installant une administration et des forces armées réelles."
+      "definition": "Principe adopté à Berlin exigeant qu’une puissance européenne administre réellement un territoire et notifie son annexion pour en revendiquer la souveraineté."
+    },
+    {
+      "terme": "Hinterland",
+      "definition": "Arrière-pays situé derrière une zone côtière, que les puissances coloniales cherchaient à annexer à partir de leurs comptoirs."
     },
     {
       "terme": "Terra nullius",
-      "definition": "Expression latine signifiant terre sans maître, utilisée à tort par les Européens pour justifier la conquête de l'Afrique."
+      "definition": "Expression latine signifiant « terre sans maître », utilisée abusivement par les Européens pour justifier la colonisation de l’Afrique."
     },
     {
-      "terme": "Pacte colonial",
-      "definition": "Système économique organisant l'exclusivité des échanges entre la métropole et sa colonie au profit exclusif de la première."
+      "terme": "Frontières artificielles",
+      "definition": "Limites territoriales tracées arbitrairement par les puissances coloniales sans tenir compte des réalités ethniques, linguistiques ou historiques."
     },
     {
-      "terme": "Traités léonins",
-      "definition": "Accords inéquitables imposés par la force ou la tromperie à des chefs locaux africains au profit des puissances européennes."
+      "terme": "Crise de Fachoda",
+      "definition": "Confrontation diplomatique franco-britannique au Soudan en 1898 entre les projets impériaux Dakar-Djibouti et Le Caire-Le Cap."
+    },
+    {
+      "terme": "Économie de traite",
+      "definition": "Système économique colonial basé sur l’exportation de matières premières brutes vers la métropole et l’importation de produits manufacturés européens."
+    },
+    {
+      "terme": "Intangibilité des frontières",
+      "definition": "Principe adopté par l’OUA en 1964 interdisant de modifier par la force les frontières héritées de la colonisation."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Repère",
+      "front": "Quelles sont les dates exactes, le président et les participants de la Conférence de Berlin ?",
+      "back": "15 novembre 1884 – 26 février 1885 ; présidée par le chancelier allemand Otto von Bismarck ; 14 puissances occidentales (et Empire ottoman), aucun représentant africain."
+    },
+    {
+      "tag": "Décisions",
+      "front": "Quelles sont les 3 décisions clés de l’Acte général de Berlin (1885) ?",
+      "back": "1. Liberté de commerce et de navigation sur le Congo et le Niger. 2. Reconnaissance de l’État indépendant du Congo à Léopold II. 3. Principe d’occupation effective (articles 34-35)."
+    },
+    {
+      "tag": "Rivalités",
+      "front": "Quels étaient les 3 principaux foyers de tensions avant 1884 ?",
+      "back": "Le bassin du Congo (Léopold II, France, Portugal), le bassin du Niger (France, Grande-Bretagne) et l’Égypte/canal de Suez (occupation britannique en 1882)."
+    },
+    {
+      "tag": "Crises",
+      "front": "Qu’est-ce que la crise de Fachoda (1898) ?",
+      "back": "La rencontre au Soudan entre la mission française Marchand (axe Dakar-Djibouti) et l’armée britannique Kitchener (axe Le Caire-Le Cap) ; la France recule, ouvrant la voie à l’Entente cordiale (1904)."
+    },
+    {
+      "tag": "Exceptions",
+      "front": "Quels sont les deux seuls pays africains restés indépendants en 1914 et pourquoi ?",
+      "back": "L’Éthiopie (qui a vaincu l’Italie à Adoua en 1896 sous Ménélik II) et le Liberia (indépendant depuis 1847, proche des États-Unis)."
+    },
+    {
+      "tag": "Conséquences",
+      "front": "Quelles sont les conséquences territoriales et économiques du partage de Berlin ?",
+      "back": "Frontières artificielles divisant les peuples (ex. Sénégal/Gambie), disparition des royaumes africains, et économie de traite extravertie (monocultures, travail forcé, impôt)."
     }
   ],
   "metadata_future": {
     "wolof_pret": false
-  },
-  "partie": "Programme officiel",
-  "resume_court": "Étude approfondie des rivalités coloniales en Afrique, de la tenue du Congrès de Berlin (1884-1885), des clauses de son Acte général et des conséquences politiques et territoriales de la balkanisation du continent."
+  }
 }

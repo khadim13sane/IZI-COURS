@@ -1,247 +1,426 @@
 {
   "id": "3eme-hist-17-deuxieme-guerre-mondiale",
   "niveau": "3eme",
-  "serie": "Tronc Commun",
+  "serie": "Collège — BFEM",
   "matiere": "histoire",
   "numero_chapitre": 17,
   "titre_chapitre": "La deuxième guerre mondiale : causes et conséquences",
   "duree_heures": 4,
+  "partie": "Partie 4 : Les crises et conflits du XXe siècle",
+  "resume_court": "Conflit total et planétaire de 1939 à 1945 opposant l'Axe aux Alliés, la Seconde Guerre mondiale résulte de la montée des fascismes, de la crise de 1929 et de l'échec de la SDN. Son bilan humain, matériel et moral est sans précédent et débouche sur la création de l'ONU et un monde bipolaire.",
   "objectifs_pedagogiques": [
-    "Identifier les causes profondes et immédiates de la Seconde Guerre mondiale",
-    "Comprendre la faillite de la Société des Nations et les agressions des régimes fascistes",
-    "Analyser les grandes phases du conflit de 1939 à 1945",
-    "Mesurer le lourd bilan humain, moral et matériel du conflit",
-    "Appréhender les bouleversements géopolitiques mondiaux nés de la guerre et leurs répercussions sur l'Afrique"
+    "Expliquer les causes lointaines et immédiates du déclenchement de la Seconde Guerre mondiale en 1939.",
+    "Identifier les grandes phases militaires du conflit (1939-1945) et les camps en présence (Axe et Alliés).",
+    "Mesurer l'ampleur du bilan humain, matériel et moral de la guerre, notamment la Shoah et les bombardements atomiques.",
+    "Expliquer le rôle de l'Afrique et du Sénégal dans l'effort de guerre allié.",
+    "Présenter la naissance, les buts et les principaux organes de l'Organisation des Nations unies (ONU) en 1945."
   ],
   "prerequis": [
-    "Les conséquences du traité de Versailles de 1919",
-    "La crise économique mondiale de 1929 et ses impacts politiques",
-    "L'émergence des régimes totalitaires en Europe (fascisme, nazisme, stalinisme)"
+    "Le traité de Versailles de 1919 et les faiblesses de la Société des Nations (SDN).",
+    "La crise économique de 1929 et ses conséquences sociales et politiques en Europe.",
+    "La mise en place des régimes totalitaires en Italie (Mussolini) et en Allemagne (Hitler)."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Quel événement déclenche directement la Seconde Guerre mondiale le 1er septembre 1939 ?",
+      "options": [
+        "L'attaque japonaise de Pearl Harbor",
+        "L'invasion de la Pologne par l'Allemagne nazie",
+        "La signature du traité de Versailles",
+        "Le débarquement allié en Normandie"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le 1er septembre 1939, la Wehrmacht envahit la Pologne ; deux jours plus tard, la France et le Royaume-Uni déclarent la guerre à l'Allemagne."
+    },
+    {
+      "question": "Quels pays forment les principales puissances de l'Axe durant la Seconde Guerre mondiale ?",
+      "options": [
+        "France, Royaume-Uni, États-Unis",
+        "Allemagne, Italie, Japon",
+        "URSS, Chine, Royaume-Uni",
+        "Allemagne, URSS, France"
+      ],
+      "correctIndex": 1,
+      "explanation": "L'Axe réunit l'Allemagne nazie d'Hitler, l'Italie fasciste de Mussolini et l'Empire du Japon."
+    },
+    {
+      "question": "Quelle organisation internationale est créée en 1945 pour maintenir la paix mondiale ?",
+      "options": [
+        "La Société des Nations (SDN)",
+        "L'Organisation des Nations unies (ONU)",
+        "L'Union africaine (UA)",
+        "L'Organisation mondiale du commerce (OMC)"
+      ],
+      "correctIndex": 1,
+      "explanation": "La Charte de San Francisco du 26 juin 1945 fonde l'ONU pour remplacer la SDN jugée impuissante."
+    }
   ],
   "sections": [
     {
-      "titre": "1. Les causes et l'éclatement du conflit",
-      "explication_complete": [
-        "La Seconde Guerre mondiale trouve ses racines profondes dans les failles du Traité de Versailles (1919), perçu en Allemagne comme une humiliation intolérable (« Diktat »), et dans les ravages économiques de la Grande Dépression de 1929. Cette crise favorise l'ascension de régimes nationalistes, belliqueux et totalitaires, désireux de réviser par la force la carte géopolitique de l'Europe et du monde.",
-        "La Société des Nations (SDN), créée pour garantir la paix collective, se révèle totalement impuissante face aux actes d'agression successifs des puissances de l'Axe. L'Italie fasciste envahit l'Éthiopie en 1935 sans qu'aucune sanction réelle ne soit appliquée. L'Allemagne nazie dirigée par Adolf Hitler viole impunément le traité de Versailles en remilitarisant la Rhénanie (1936), en réalisant l'Anschluss avec l'Autriche (1938) et en démembrant la Tchécoslovaquie lors des accords de Munich (1938), encouragée par la politique d'apaisement menée par la France et le Royaume-Uni.",
-        "L'élément déclencheur immédiat survient le 1er septembre 1939 avec l'invasion de la Pologne par l'armée allemande. Face à cette agression caractérisée, la France et le Royaume-Uni déclarent la guerre à l'Allemagne le 3 septembre 1939. En amont, la signature du pacte germano-soviétique en août 1939, un pacte de non-agression assorti d'un protocole secret de partage de l'Europe de l'Est, lève le dernier obstacle géostratégique à l'offensive hitlérienne."
-      ],
+      "titre": "1. Les causes profondes et immédiates du conflit (1919-1939)",
+      "explication_complete": "La Seconde Guerre mondiale trouve d'abord ses racines dans les rancœurs issues du traité de Versailles (28 juin 1919). Jugé humiliant par les Allemands qui le qualifient de « Diktat », ce traité impose à l'Allemagne la perte de territoires, la limitation de son armée et le paiement de lourdes réparations. En Italie, la déception de la « victoire mutilée » alimente également un nationalisme agressif. La grande crise économique de 1929, partie des États-Unis, aggrave brutalement ces tensions : le chômage de masse et la misère discréditent les démocraties et favorisent l'arrivée au pouvoir d'Adolf Hitler en Allemagne en janvier 1933.\n\nDans les années 1930, les régimes dictatoriaux et militaristes — Allemagne nazie, Italie fasciste de Benito Mussolini et Empire du Japon — se rapprochent pour former l'Axe et mènent une politique expansionniste fondée sur la conquête d'un « espace vital » (Lebensraum). Le Japon envahit la Mandchourie dès 1931 puis la Chine en 1937 ; l'Italie conquiert l'Éthiopie en 1935-1936 malgré les protestations de l'empereur Haïlé Sélassié ; l'Allemagne réarme en violation du traité de Versailles, remilitarise la Rhénanie (1936), annexe l'Autriche lors de l'Anschluss (mars 1938) puis réclame les Sudètes en Tchécoslovaquie.\n\nFace à ces agressions répétées, la Société des Nations (SDN), dépourvue d'armée et affaiblie par l'absence des États-Unis, se montre incapable de faire respecter la paix. Les démocraties occidentales (France et Royaume-Uni), traumatisées par la Première Guerre mondiale et mal préparées militairement, choisissent la politique d'apaisement : à la conférence de Munich (septembre 1938), elles abandonnent les Sudètes à Hitler dans l'illusion de sauver la paix. Loin d'être satisfait, Hitler occupe le reste de la Tchécoslovaquie en mars 1939.\n\nLa cause immédiate survient à l'été 1939. Le 23 août 1939, Hitler et Staline signent le pacte germano-soviétique de non-agression, accompagné d'un protocole secret prévoyant le partage de la Pologne. Rassuré à l'Est, Hitler lance l'invasion de la Pologne le 1er septembre 1939. Liés par un traité d'alliance avec Varsovie, le Royaume-Uni et la France déclarent la guerre à l'Allemagne le 3 septembre 1939 : la Seconde Guerre mondiale commence en Europe.",
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "La politique d'apaisement",
-          "contenu": "La politique d'apaisement menée par les démocraties occidentales (France et Grande-Bretagne) face aux exigences hitlériennes a consisté à faire des concessions territoriales successives dans l'espoir illusoire d'éviter un nouveau conflit mondial. Cette stratégie a renforcé le sentiment d'impunité de l'Allemagne nazie."
+          "titre": "Distinction entre causes profondes et cause immédiate",
+          "contenu": "Au BFEM, distingue toujours les causes lointaines (traité de Versailles, crise de 1929, montée des totalitarismes, faillite de la SDN et politique d'apaisement de Munich) de la cause immédiate (invasion de la Pologne le 1er septembre 1939 après le pacte germano-soviétique)."
         },
         {
           "type": "ATTENTION",
-          "titre": "Le pacte germano-soviétique",
-          "contenu": "Il ne faut pas voir dans le pacte germano-soviétique une alliance idéologique durable. Il s'agissait d'un pacte de convenance tactique et opportuniste entre deux régimes que tout opposait, permettant à Hitler d'éviter une guerre sur deux fronts à l'ouest et à Staline de gagner du temps pour réorganiser son armée."
+          "titre": "Ne pas confondre 1914 et 1939",
+          "contenu": "L'assassinat de Sarajevo (28 juin 1914) déclenche la Première Guerre mondiale. La Seconde Guerre mondiale débute le 1er septembre 1939 avec l'invasion de la Pologne par l'Allemagne nazie."
         }
-      ]
+      ],
+      "formules": []
     },
     {
-      "titre": "2. Un conflit planétaire : de l'apogée de l'Axe à la victoire alliée",
-      "explication_complete": [
-        "Le conflit se déroule en deux phases majeures. La première phase, de 1939 à 1942, est caractérisée par l'hégémonie militaire des forces de l'Axe (Allemagne, Italie, Japon). L'utilisation de la tactique de la guerre éclair (« Blitzkrieg ») permet à la Wehrmacht de terrasser la Pologne, de submerger la France en mai-juin 1940 et de soumettre une grande partie de l'Europe continentale. Seul le Royaume-Uni résiste lors de la bataille d'Adversité aérienne. Le conflit change d'échelle et devient véritablement planétaire en 1941 avec l'attaque surprise de l'URSS par l'Allemagne (Opération Barberousse) en juin et l'attaque japonaise sur la base américaine de Pearl Harbor en décembre, qui entraîne l'entrée en guerre des États-Unis.",
-        "La seconde phase, de 1942 à 1945, marque le tournant décisif du conflit et la contre-offensive victorieuse des Alliés (Royaume-Uni, URSS, États-Unis et la France libre). Plusieurs batailles majeures brisent la dynamique de l'Axe : Stalingrad (1942-1943) en URSS stoppe l'avancée allemande ; El Alamein (1942) en Égypte chasse les forces de l'Axe d'Afrique du Nord ; Midway (1942) dans le Pacifique brise l'expansion japonaise.",
-        "L'encerclement de l'Allemagne se resserre avec le débarquement des Alliés en Normandie le 6 juin 1944 (Jour J) et l'avancée implacable de l'Armée rouge vers Berlin. L'Allemagne capitule sans conditions le 8 mai 1945. Dans le Pacifique, malgré la capitulation de l'Allemagne, le Japon refuse de plier. La guerre s'achève tragiquement en août 1945 par les bombardements atomiques américains sur les villes d'Hiroshima et de Nagasaki, conduisant à la capitulation japonaise signée le 2 septembre 1945."
-      ],
+      "titre": "2. Les grandes phases d'une guerre mondiale et totale (1939-1945)",
+      "explication_complete": "De septembre 1939 à fin 1941, la guerre est marquée par les victoires foudroyantes de l'Axe grâce à la tactique allemande de la Blitzkrieg (« guerre éclair ») associant aviation (Luftwaffe) et chars rapides (Panzers). La Pologne est écrasée en un mois, puis en mai-juin 1940, la Belgique, les Pays-Bas et la France s'effondrent : le maréchal Pétain signe l'armistice du 22 juin 1940 et instaure le régime de Vichy, tandis que le général de Gaulle lance depuis Londres l'Appel du 18 juin 1940 pour poursuivre le combat. Seul le Royaume-Uni de Winston Churchill résiste lors de la bataille d'Angleterre. L'année 1941 mondialise le conflit : le 22 juin 1941, Hitler rompt le pacte germano-soviétique et envahit l'URSS (opération Barbarossa) ; le 7 décembre 1941, le Japon attaque par surprise la base américaine de Pearl Harbor, provoquant l'entrée en guerre des États-Unis aux côtés des Alliés.\n\nLes années 1942 et 1943 constituent le grand tournant de la guerre sur tous les fronts. Dans le Pacifique, les Américains stoppent l'avancée japonaise à la bataille de Midway (juin 1942). En Afrique du Nord, les troupes britanniques et alliées battent l'Afrika Korps de Rommel à El-Alamein (octobre-novembre 1942), suivi du débarquement anglo-américain en Afrique du Nord (opération Torch). Sur le front de l'Est, la victoire soviétique de Stalingrad (février 1943), au terme d'une bataille terrible, brise le mythe de l'invincibilité allemande et amorce la reconquête vers l'Ouest.\n\nDe 1944 à 1945, les Alliés (États-Unis, URSS, Royaume-Uni, France libre et troupes coloniales) mènent l'offensive finale. Le 6 juin 1944, le débarquement de Normandie (opération Overlord) ouvre un second front en Europe de l'Ouest, complété le 15 août 1944 par le débarquement de Provence auquel participent massivement les tirailleurs sénégalais et les troupes africaines. Pris en étau entre les Anglo-Américains à l'Ouest et l'Armée rouge à l'Est, le Reich s'effondre : Hitler se suicide le 30 avril 1945 dans son bunker de Berlin et l'Allemagne capitule sans condition le 8 mai 1945.\n\nDans le Pacifique, le Japon refuse de capituler malgré les pertes lourdes. Pour abréger la guerre et démontrer la puissance américaine, le président Harry Truman ordonne le largage de deux bombes atomiques sur Hiroshima (6 août 1945) et Nagasaki (9 août 1945). Dévasté, le Japon capitule officiellement le 2 septembre 1945. Ce conflit a été une « guerre totale » : toute l'économie, la science, la propagande et les populations civiles — y compris les colonies africaines réquisitionnées pour l'effort de guerre (soldats, vivres, matières premières comme l'arachide du Sénégal) — ont été mobilisées.",
       "encadres": [
         {
           "type": "METHODE",
-          "titre": "Analyser une carte historique des opérations militaires",
-          "contenu": "Pour analyser les phases de la Seconde Guerre mondiale sur une carte, il faut identifier : 1. La légende et les alliances en présence ; 2. Les zones de conquête maximale de l'Axe (1942) ; 3. Les fronts d'affrontement majeurs (front de l'Est, front de l'Ouest, Pacifique) ; 4. Les points de rupture (batailles tournantes) et les axes de reconquête alliée."
+          "titre": "Retenir les 3 grandes phases militaires",
+          "contenu": "Phase 1 (1939-1941) : Victoires de l'Axe et mondialisation (Barbarossa, Pearl Harbor). Phase 2 (1942-1943) : Le tournant (Midway, El-Alamein, Stalingrad). Phase 3 (1944-1945) : Victoire des Alliés (Normandie, Provence, 8 mai 1945 en Europe, Hiroshima/Nagasaki et 2 septembre 1945 en Asie)."
         },
         {
           "type": "EXEMPLE_RESOLU",
-          "titre": "La mondialisation du conflit en 1941",
-          "contenu": "En quoi l'année 1941 constitue-t-elle un tournant dans la nature du conflit ? Réponse : Jusqu'en 1941, la guerre était essentiellement européenne. En juin 1941, l'attaque de l'URSS ouvre le front de l'Est, le plus meurtrier. En décembre 1941, l'attaque de Pearl Harbor jette les États-Unis dans la bataille. La guerre devient alors mondiale, opposant deux coalitions dotées de ressources continentales."
+          "titre": "Pourquoi parle-t-on de guerre totale ?",
+          "contenu": "Question : Montrez en trois points que la Seconde Guerre mondiale est une guerre totale. Réponse : 1) Mobilisation économique (usines reconverties pour l'armement, rationnement, réquisitions en AOF). 2) Mobilisation idéologique et scientifique (propagande, radar, bombe atomique). 3) Ciblage des civils (bombardements massifs de villes, travail forcé, génocides)."
         }
-      ]
+      ],
+      "formules": []
     },
     {
-      "titre": "3. Conséquences et naissance d'un monde nouveau",
-      "explication_complete": [
-        "Le bilan humain de la Seconde Guerre mondiale est effroyable : on dénombre entre 50 et 60 millions de morts, dont une majorité de civils. L'Europe et l'Asie sont exsangues, leurs économies ruinées et leurs infrastructures détruites. Le conflit révèle également une barbarie morale absolue avec la Shoah, l'extermination méthodique et industrielle de six millions de Juifs et de millions d'autres 'indésirables' (Tsiganes, opposants, handicapés) par le régime nazi dans les camps de la mort. L'usage de l'arme atomique à Hiroshima et Nagasaki inaugure l'ère de la terreur nucléaire.",
-        "Sur le plan géopolitique, l'Europe perd sa centralité historique et sa suprématie mondiale. Le monde sort de la guerre bipolaire, dominé par deux superpuissances aux idéologies antagonistes : les États-Unis (capitaliste) et l'URSS (communiste). C'est le début de la Guerre froide.",
-        "Pour maintenir la paix et éviter de nouveaux cataclysmes, les vainqueurs fondent en octobre 1945 l'Organisation des Nations Unies (ONU), dotée d'une Charte affirmant les droits fondamentaux de l'homme. Enfin, pour les colonies africaines et asiatiques, la participation à l'effort de guerre des métropoles (notamment à travers les troupes coloniales françaises et britanniques, incluant les tirailleurs sénégalais) éveille une conscience nationaliste accrue. La promesse trahie de l'émancipation et la faiblesse apparente des métropoles amorcent inexorablement la marche vers les indépendances."
-      ],
+      "titre": "3. Un bilan humain, matériel et moral catastrophique",
+      "explication_complete": "Le bilan humain de la Seconde Guerre mondiale est le plus lourd de toute l'histoire de l'humanité : entre 50 et 60 millions de morts, dont plus de la moitié sont des civils. L'URSS paie le tribut le plus élevé avec plus de 20 millions de victimes, suivie par la Chine (plus de 10 millions), la Pologne, l'Allemagne et le Japon. À ces morts s'ajoutent des dizaines de millions de blessés, de mutilés, d'orphelins et de personnes déplacées. L'Afrique et l'Afrique occidentale française (AOF) ont également fourni un lourd tribut humain à travers les dizaines de milliers de tirailleurs sénégalais tombés sur les champs de bataille d'Europe, d'Afrique du Nord ou dans les camps de prisonniers.\n\nSur le plan moral, le monde découvre avec horreur l'ampleur des crimes contre l'humanité commis par le régime nazi. Au nom de son idéologie raciste et antisémite, l'Allemagne nazie a organisé l'extermination systématique et industrielle des Juifs d'Europe — la Shoah — ainsi que des Tsiganes, des handicapés et des opposants politiques. Environ 6 millions de Juifs sont assassinés dans les ghettos, par les Einsatzgruppen ou dans les camps d'extermination comme Auschwitz-Birkenau et Treblinka. La découverte des bombardements atomiques d'Hiroshima et Nagasaki ajoute un choc moral supplémentaire : l'humanité possède désormais l'arme capable de s'autodétruire.\n\nLe bilan matériel et économique est tout aussi désastreux, surtout en Europe et en Asie. Des villes entières (Varsovie, Berlin, Stalingrad, Dresde, Tokyo, Hiroshima) sont rasées ; les usines, les ports, les voies ferrées et les ponts sont détruits. Les productions agricoles et industrielles s'effondrent, provoquant pénuries, rationnement et inflation. Les États européens sortent ruinés et lourdement endettés auprès des États-Unis.\n\nSur le plan géopolitique, la guerre met fin à la domination de l'Europe sur le monde. La France et le Royaume-Uni sont affaiblis, et leur prestige auprès des peuples colonisés est profondément entamé, ce qui accélère la marche vers la décolonisation. Deux superpuissances émergent et dominent désormais la planète : les États-Unis (seule grande économie épargnée sur son sol et détentrice de la bombe atomique en 1945) et l'URSS (auréolée de sa victoire contre le nazisme et maîtresse de l'Europe de l'Est). Les procès de Nuremberg (1945-1946) et de Tokyo jugent les responsables nazis et japonais pour crimes de guerre et crimes contre l'humanité.",
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "Le devoir de mémoire",
-          "contenu": "La reconnaissance des crimes de masse perpétrés pendant la Seconde Guerre mondiale, symbolisée par le procès de Nuremberg (1945-1946) pour les criminels nazis, a consacré la notion de « crime contre l'humanité » dans le droit international, imprescriptible et universel."
+          "titre": "Les quatre dimensions du bilan à citer au BFEM",
+          "contenu": "Pour un bilan complet, classe toujours tes arguments en 4 rubriques : 1) Bilan humain (50-60 millions de morts, majorité de civils) ; 2) Bilan moral (Shoah, génocide, bombe atomique, procès de Nuremberg) ; 3) Bilan matériel et économique (Europe ruinée, États-Unis enrichis) ; 4) Bilan géopolitique (déclin de l'Europe, émergence des USA et de l'URSS, essor des mouvements anticoloniaux)."
+        },
+        {
+          "type": "ATTENTION",
+          "titre": "Crime contre l'humanité et génocide",
+          "contenu": "Un génocide est l'extermination volontaire, planifiée et systématique d'un groupe humain en raison de son origine, de sa religion ou de son ethnie. La Shoah (6 millions de Juifs exterminés) en est l'exemple majeur défini au procès de Nuremberg."
         }
-      ]
+      ],
+      "formules": []
+    },
+    {
+      "titre": "4. Les conférences alliées et la création de l'ONU (1945)",
+      "explication_complete": "Avant même la fin des combats, les dirigeants des « Trois Grands » (États-Unis, URSS, Royaume-Uni) se réunissent pour préparer la paix et réorganiser le monde. À la conférence de Yalta (février 1945), Franklin Roosevelt, Joseph Staline et Winston Churchill décident le partage de l'Allemagne en quatre zones d'occupation (avec la France), la tenue d'élections libres en Europe libérée et le principe d'une nouvelle organisation internationale pour remplacer la SDN. À la conférence de Potsdam (juillet-août 1945), les tensions apparaissent déjà entre Harry Truman et Staline sur l'avenir de l'Europe de l'Est, mais l'accord est confirmé sur la dénazification et la démilitarisation de l'Allemagne.\n\nLe 26 juin 1945, 51 États signent la Charte de San Francisco qui donne naissance à l'Organisation des Nations unies (ONU), dont le siège est installé à New York. L'ONU se fixe quatre objectifs fondamentaux : maintenir la paix et la sécurité internationales, développer des relations amicales fondées sur le droit des peuples à disposer d'eux-mêmes, réaliser la coopération économique, sociale et culturelle, et promouvoir le respect des droits de l'homme (concrétisé par la Déclaration universelle des droits de l'homme du 10 décembre 1948).\n\nPour éviter l'impuissance de l'ancienne SDN, l'ONU est dotée d'organes précis. L'Assemblée générale réunit tous les États membres sur le principe d'égalité (« un État, une voix ») mais n'émet que des recommandations. Le Conseil de sécurité, chargé du maintien de la paix, peut prendre des décisions obligatoires et envoyer des forces d'interposition (les Casques bleus) : il compte 5 membres permanents disposant chacun d'un droit de veto (États-Unis, URSS/Russie, Royaume-Uni, France, Chine) ainsi que des membres non permanents élus. Le Secrétariat général, dirigé par un Secrétaire général, assure l'administration et la médiation diplomatique.\n\nL'ONU s'appuie également sur la Cour internationale de justice (La Haye), le Conseil économique et social (ECOSOC) et des institutions spécialisées très actives en Afrique et au Sénégal : l'UNESCO (éducation et culture), l'OMS (santé), l'UNICEF (enfance), la FAO (alimentation et agriculture) et le HCR (réfugiés). Par sa Charte proclamant l'égalité des peuples, l'ONU offrira dès les années 1950 une tribune décisive aux peuples colonisés revendiquant leur indépendance.",
+      "encadres": [
+        {
+          "type": "REGLE",
+          "titre": "Les 5 membres permanents du Conseil de sécurité",
+          "contenu": "Retiens les 5 vainqueurs de 1945 qui disposent du droit de veto au Conseil de sécurité de l'ONU : États-Unis, URSS (aujourd'hui Russie), Royaume-Uni, France et Chine. Un seul veto suffit à bloquer une résolution."
+        },
+        {
+          "type": "METHODE",
+          "titre": "Relier la Seconde Guerre mondiale à la décolonisation",
+          "contenu": "En conclusion d'un devoir sur 1939-1945, souligne toujours que la Charte de l'ONU (droit des peuples à disposer d'eux-mêmes) et l'affaiblissement des métropoles européennes ouvrent directement la voie à la décolonisation en Asie et en Afrique."
+        }
+      ],
+      "formules": []
     }
   ],
   "exercices": [
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Les causes immédiates et lointaines",
-      "enonce": "Classez les événements suivants selon qu'ils relèvent d'une cause lointaine ou d'une cause immédiate de la Seconde Guerre mondiale : A) La signature du traité de Versailles en 1919 ; B) L'invasion de la Pologne par l'Allemagne le 1er septembre 1939 ; C) La crise économique mondiale de 1929 ; D) La déclaration de guerre de la France et du Royaume-Uni le 3 septembre 1939.",
+      "titre": "Frise chronologique de la Seconde Guerre mondiale",
+      "enonce": "Associez chacune des dates suivantes à l'événement correspondant : 1er septembre 1939 ; 22 juin 1941 ; 7 décembre 1941 ; février 1943 ; 6 juin 1944 ; 8 mai 1945 ; 26 juin 1945 ; 2 septembre 1945.",
       "corrige_etapes": [
-        "Identifier la distinction chronologique et logique entre les causes profondes (lointaines) qui préparent le terrain et les causes immédiates (déclencheurs).",
-        "Analyser l'événement A : Traité de Versailles (1919) = Cause lointaine (création du revanchisme allemand).",
-        "Analyser l'événement B : Invasion de la Pologne (1939) = Cause immédiate (l'acte d'agression direct).",
-        "Analyser l'événement C : Crise de 1929 = Cause lointaine (montée des régimes extrémistes).",
-        "Analyser l'événement D : Déclaration de guerre franco-britannique = Cause immédiate (réaction légale à l'agression).",
-        "Rédiger la conclusion : Causes lointaines (A et C) ; Causes immédiates (B et D)."
+        "1er septembre 1939 : invasion de la Pologne par l'Allemagne nazie (début de la guerre).",
+        "22 juin 1941 : invasion de l'URSS par l'Allemagne (opération Barbarossa).",
+        "7 décembre 1941 : attaque japonaise de Pearl Harbor et entrée en guerre des États-Unis.",
+        "Février 1943 : victoire soviétique de Stalingrad (tournant sur le front de l'Est).",
+        "6 juin 1944 : débarquement allié en Normandie (opération Overlord).",
+        "8 mai 1945 : capitulation sans condition de l'Allemagne nazie.",
+        "26 juin 1945 : signature de la Charte de San Francisco créant l'ONU.",
+        "2 septembre 1945 : capitulation officielle du Japon (fin de la Seconde Guerre mondiale)."
       ],
       "necessite_schema": false
     },
     {
       "numero": 2,
       "type": "Application",
-      "titre": "Chronologie des tournants de la guerre",
-      "enonce": "Replacez les batailles et événements suivants dans l'ordre chronologique : 1) Débarquement de Normandie ; 2) Attaque de Pearl Harbor ; 3) Capitulation de l'Allemagne ; 4) Bataille de Stalingrad ; 5) Invasion de la Pologne. Donnez les années correspondantes.",
+      "titre": "Identifier les organes et agences de l'ONU",
+      "enonce": "Indiquez quel organe ou quelle institution spécialisée de l'ONU intervient dans chacun des cas suivants : a) voter l'envoi de Casques bleus ; b) protéger les enfants et la vaccination au Sénégal ; c) classer l'île de Gorée au patrimoine mondial ; d) lutter contre les épidémies mondiales.",
       "corrige_etapes": [
-        "Rappeler la chronologie générale du conflit entre 1939 et 1945.",
-        "Étape 1 : Invasion de la Pologne (1er septembre 1939).",
-        "Étape 2 : Attaque de Pearl Harbor (7 décembre 1941).",
-        "Étape 3 : Bataille de Stalingrad (victoire soviétique achevée en février 1943).",
-        "Étape 4 : Débarquement de Normandie (6 juin 1944).",
-        "Étape 5 : Capitulation de l'Allemagne (8 mai 1945).",
-        "Présenter la liste ordonnée finale."
+        "a) Le Conseil de sécurité de l'ONU (seul organe habilité à prendre des décisions contraignantes pour la paix et envoyer des Casques bleus).",
+        "b) L'UNICEF (Fonds des Nations unies pour l'enfance).",
+        "c) L'UNESCO (Organisation des Nations unies pour l'éducation, la science et la culture).",
+        "d) L'OMS (Organisation mondiale de la santé)."
       ],
       "necessite_schema": false
     },
     {
       "numero": 3,
       "type": "Approfondissement",
-      "titre": "Le rôle de l'Afrique et du Sénégal dans le conflit mondial",
-      "enonce": "À Dakar, comme dans l'ensemble des colonies françaises d'Afrique, la Seconde Guerre mondiale a eu un impact direct à partir de 1940 (notamment lors de l'épisode de la tentative de ralliement de Dakar par les Forces françaises libres en septembre 1940). Expliquez de quelle manière l'Afrique a contribué à l'effort de guerre et quelles en ont été les conséquences politiques pour le continent.",
+      "titre": "Expliquer le rôle de la crise de 1929 et de la conférence de Munich",
+      "enonce": "En deux paragraphes argumentés, montrez comment la crise économique de 1929 puis la conférence de Munich (1938) ont facilité la marche vers la guerre.",
       "corrige_etapes": [
-        "Contextualiser la position stratégique de l'Afrique occidentale française (AOF) et de Dakar pendant le conflit.",
-        "Expliquer la contribution militaire : mobilisation de soldats (notamment les tirailleurs sénégalais) sur les fronts européens et coloniaux, et fourniture de matières premières stratégiques.",
-        "Souligner la contribution économique et logistique : ports transformés, ravitaillement des métropoles.",
-        "Analyser les conséquences politiques : prise de conscience nationaliste, rupture du mythe de l'invincibilité coloniale, émergence de revendications d'émancipation après 1945.",
-        "Conclure sur le fait que la Seconde Guerre mondiale marque le début de la fin du système colonial."
+        "Paragraphe 1 (crise de 1929) : partie de Wall Street, la crise provoque un chômage massif en Allemagne (6 millions de chômeurs en 1932), radicalise la population et permet à Hitler d'accéder au pouvoir en 1933. Les régimes fascistes choisissent le réarmement et l'expansionnisme pour sortir de la crise.",
+        "Paragraphe 2 (conférence de Munich, septembre 1938) : face aux exigences d'Hitler sur les Sudètes, la France et le Royaume-Uni cèdent au nom de la politique d'apaisement. Cette faiblesse convainc Hitler que les démocraties ne réagiront pas, ce qui l'encourage à envahir la Tchécoslovaquie puis la Pologne."
       ],
       "necessite_schema": false
     },
     {
       "numero": 4,
-      "type": "Sujet_Examen",
-      "titre": "Dissertation historique : Bilan et conséquences de la Seconde Guerre mondiale",
-      "enonce": "Dans le cadre de l'épreuve d'histoire au BFEM, rédigez un paragraphe argumenté sur le thème suivant : « La Seconde Guerre mondiale a profondément bouleversé l'ordre mondial, tant sur le plan humain que géopolitique. »",
+      "type": "Approfondissement",
+      "titre": "L'Afrique dans la Seconde Guerre mondiale",
+      "enonce": "Montrez par trois arguments précis que l'Afrique, et en particulier l'Afrique occidentale française (AOF), n'est pas restée à l'écart de la Seconde Guerre mondiale.",
       "corrige_etapes": [
-        "Poser l'introduction : définir le cadre temporel (1939-1945) et formuler la problématique (comment le conflit a-t-il accouché d'un monde nouveau et fracturé ?).",
-        "Premier axe (Le bilan humain et moral) : mentionner les 50 à 60 millions de morts, les massacres de civils, la Shoah et l'utilisation de la bombe atomique qui ont traumatisé l'humanité.",
-        "Deuxième axe (Le bouleversement géopolitique) : expliquer l'affaiblissement durable de l'Europe, l'émergence de la bipolarisation autour des États-Unis et de l'URSS, et la création de l'ONU.",
-        "Troisième axe (Les prémices de la décolonisation) : évoquer l'impact de la guerre sur les peuples colonisés (notamment en Afrique) qui amorcent leur lutte pour l'indépendance.",
-        "Rédiger une conclusion synthétique résumant l'entrée de l'humanité dans l'ère atomique et la Guerre froide."
+        "1) Un enjeu stratégique et militaire : l'Afrique du Nord (El-Alamein, opération Torch) et l'Afrique orientale (Éthiopie) sont des théâtres d'opérations majeurs ; Dakar joue un rôle stratégique dans l'Atlantique.",
+        "2) Un effort humain considérable : près de 200 000 tirailleurs sénégalais et soldats africains combattent en 1940, en Italie, lors du débarquement de Provence (août 1944) et dans la libération de la France.",
+        "3) Un effort économique pesant sur les populations : réquisitions agricoles (arachide, mil, caoutchouc), hausse des impôts et travail forcé alimentent la métropole et les armées alliées, renforçant ensuite les revendications anticoloniales."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "Dissertation BFEM : Causes et conséquences de la Seconde Guerre mondiale",
+      "enonce": "Sujet type BFEM : « La Seconde Guerre mondiale, provoquée par la montée des périls dans les années 1930, a profondément bouleversé le monde en 1945. » Après avoir expliqué les principales causes du conflit, analysez ses conséquences humaines, économiques et géopolitiques.",
+      "corrige_etapes": [
+        "Introduction : accroche sur le caractère planétaire et destructeur du conflit (1939-1945), définition du cadre chronologique, problématique (comment les tensions des années 1930 ont-elles mené à un conflit total qui a redessiné l'ordre mondial ?), annonce du plan en deux parties.",
+        "Partie I — Les causes de la guerre : 1) Causes profondes (rancœurs du traité de Versailles, crise de 1929, essor des totalitarismes allemand, italien et japonais). 2) Faiblesse des démocraties et de la SDN (agressions impunies en Éthiopie et en Chine, apaisement à Munich). 3) Cause immédiate (pacte germano-soviétique d'août 1939 et invasion de la Pologne le 1er septembre 1939).",
+        "Transition : déclenchée en Europe, cette guerre devenue totale s'achève en 1945 sur un bilan sans précédent.",
+        "Partie II — Les conséquences profondes en 1945 : 1) Bilan humain et moral tragique (50 à 60 millions de morts, Shoah, bombes atomiques d'Hiroshima et Nagasaki, procès de Nuremberg). 2) Bilan économique (ruine de l'Europe, prospérité des États-Unis). 3) Bouleversement géopolitique (déclin de l'Europe coloniale, émergence des deux superpuissances USA et URSS, création de l'ONU en juin 1945).",
+        "Conclusion : bilan synthétique répondant à la problématique et ouverture sur le début de la Guerre froide et de la décolonisation."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Commentaire de texte historique BFEM : Préambule de la Charte de l'ONU (1945)",
+      "enonce": "Texte : « Nous, peuples des Nations unies, résolus à préserver les générations futures du fléau de la guerre qui deux fois en l'espace d'une vie humaine a infligé à l'humanité d'indicibles souffrances, à proclamer à nouveau notre foi dans les droits fondamentaux de l'homme, dans la dignité et la valeur de la personne humaine, dans l'égalité de droits des hommes et des femmes, ainsi que des nations, grandes et petites [...] avons décidé d'associer nos efforts pour réaliser ces desseins. » (Charte des Nations unies, San Francisco, 26 juin 1945).\nQuestions : 1) Présentez le document (nature, date, contexte historique). 2) À quels événements précis l'expression « deux fois en l'espace d'une vie humaine » fait-elle allusion ? 3) Relevez deux objectifs majeurs de l'ONU dans ce texte et montrez en quoi ce texte intéresse les peuples colonisés.",
+      "corrige_etapes": [
+        "1) Présentation : extrait du préambule de la Charte des Nations unies, texte juridique fondateur signé le 26 juin 1945 à San Francisco par 51 États, dans le contexte de la fin de la Seconde Guerre mondiale (après la capitulation allemande du 8 mai 1945).",
+        "2) Explication historique : l'expression désigne les deux guerres mondiales (1914-1918 et 1939-1945), survenues à seulement vingt-et-un ans d'intervalle et responsables de dizaines de millions de morts et de crimes de masse (dont la Shoah).",
+        "3) Objectifs et portée anticoloniale : le texte fixe comme buts le maintien de la paix (« préserver du fléau de la guerre ») et la défense des droits fondamentaux et de l'égalité des nations. En proclamant l'égalité des « nations, grandes et petites » et le droit des peuples à disposer d'eux-mêmes, cette Charte donne un argument moral et juridique puissant aux mouvements nationalistes d'Asie et d'Afrique qui réclament l'indépendance."
       ],
       "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "Quelle date marque le déclenchement officiel de la Seconde Guerre mondiale en Europe ?",
+      "question": "Quelle conférence de septembre 1938 symbolise la politique d'apaisement face à Hitler ?",
       "options": [
-        "28 juin 1919",
-        "1er septembre 1939",
-        "22 juin 1941",
-        "8 mai 1945"
+        "La conférence de Yalta",
+        "La conférence de Munich",
+        "La conférence de Bandoeng",
+        "La conférence de Berlin"
       ],
       "correctIndex": 1,
-      "explanation": "L'invasion de la Pologne par l'Allemagne nazie le 1er septembre 1939 entraîne la déclaration de guerre de la France et du Royaume-Uni."
+      "explanation": "À Munich (septembre 1938), la France et le Royaume-Uni cèdent les Sudètes à Hitler pour éviter la guerre."
     },
     {
-      "question": "Quel événement provoque l'entrée en guerre des États-Unis en décembre 1941 ?",
+      "question": "Quel pacte signé le 23 août 1939 laisse les mains libres à Hitler pour attaquer la Pologne ?",
       "options": [
-        "Le débarquement en Normandie",
-        "L'attaque de Pearl Harbor par le Japon",
-        "La signature du pacte germano-soviétique",
-        "La chute de Berlin"
+        "Le pacte de Varsovie",
+        "Le pacte germano-soviétique",
+        "Le traité de Rome",
+        "La Charte de l'Atlantique"
       ],
       "correctIndex": 1,
-      "explanation": "L'attaque surprise de la flotte américaine à Pearl Harbor par le Japon le 7 décembre 1941 pousse les États-Unis à abandonner leur neutralité."
+      "explanation": "Le pacte germano-soviétique de non-agression prévoit secrètement le partage de la Pologne entre l'Allemagne et l'URSS."
     },
     {
-      "question": "Quelle bataille sur le front de l'Est constitue le grand tournant de la guerre entre 1942 et 1943 ?",
+      "question": "Comment appelle-t-on la tactique allemande de « guerre éclair » utilisée en 1939-1940 ?",
       "options": [
-        "La bataille d'Angleterre",
-        "La bataille de Stalingrad",
-        "La bataille de Verdun",
-        "La bataille d'El Alamein"
-      ],
-      "correctIndex": 1,
-      "explanation": "La bataille de Stalingrad s'achève en février 1943 par la première grande défaite stratégique de la Wehrmacht face à l'Armée rouge."
-    },
-    {
-      "question": "Comment appelle-t-on l'extermination systématique des Juifs d'Europe par le régime nazi ?",
-      "options": [
-        "Le Blitzkrieg",
         "L'Anschluss",
-        "La Shoah",
-        "La dénazification"
-      ],
-      "correctIndex": 2,
-      "explanation": "La Shoah désigne l'assassinat méthodique de six millions de Juifs européens par les nazis durant le conflit."
-    },
-    {
-      "question": "Quelle organisation internationale est créée en octobre 1945 pour préserver la paix mondiale ?",
-      "options": [
-        "La Société des Nations (SDN)",
-        "L'Organisation des Nations Unies (ONU)",
-        "L'Union européenne",
-        "Le Pacte de Varsovie"
+        "La Blitzkrieg",
+        "La Détente",
+        "L'Endiguement"
       ],
       "correctIndex": 1,
-      "explanation": "L'ONU succède à la SDN en octobre 1945 avec pour mission principale de maintenir la paix et la sécurité internationales."
+      "explanation": "La Blitzkrieg combine aviation (Luftwaffe) et blindés (Panzers) pour percer rapidement les lignes ennemies."
     },
     {
-      "question": "Quel pays subit les premiers bombardements atomiques de l'histoire en août 1945 ?",
+      "question": "Quelle bataille de 1942-1943 marque le tournant majeur sur le front de l'Est ?",
       "options": [
-        "L'Allemagne",
-        "L'Italie",
-        "Le Japon",
-        "L'URSS"
+        "Verdun",
+        "Stalingrad",
+        "Midway",
+        "Dunkerque"
       ],
-      "correctIndex": 2,
-      "explanation": "Les États-Unis larguent des bombes atomiques sur Hiroshima et Nagasaki en août 1945, provoquant la capitulation du Japon."
+      "correctIndex": 1,
+      "explanation": "La capitulation de la VIe armée allemande à Stalingrad en février 1943 amorce le recul définitif de l'Allemagne à l'Est."
+    },
+    {
+      "question": "Quelle opération désigne le débarquement allié en Normandie le 6 juin 1944 ?",
+      "options": [
+        "Opération Barbarossa",
+        "Opération Overlord",
+        "Opération Torch",
+        "Opération Husky"
+      ],
+      "correctIndex": 1,
+      "explanation": "L'opération Overlord ouvre le second front en Europe de l'Ouest le 6 juin 1944."
+    },
+    {
+      "question": "Quelle est la date de la capitulation sans condition de l'Allemagne nazie ?",
+      "options": [
+        "11 novembre 1918",
+        "8 mai 1945",
+        "6 août 1945",
+        "2 septembre 1945"
+      ],
+      "correctIndex": 1,
+      "explanation": "L'Allemagne capitule le 8 mai 1945, mettant fin à la guerre en Europe."
+    },
+    {
+      "question": "Quelles villes japonaises sont frappées par les bombes atomiques américaines en août 1945 ?",
+      "options": [
+        "Tokyo et Kyoto",
+        "Hiroshima et Nagasaki",
+        "Osaka et Yokohama",
+        "Okinawa et Sapporo"
+      ],
+      "correctIndex": 1,
+      "explanation": "Hiroshima est bombardée le 6 août 1945 et Nagasaki le 9 août 1945."
+    },
+    {
+      "question": "Quel bilan humain global estime-t-on pour la Seconde Guerre mondiale ?",
+      "options": [
+        "Environ 10 millions de morts",
+        "Entre 50 et 60 millions de morts",
+        "Environ 2 millions de morts",
+        "Environ 100 000 morts"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le conflit cause entre 50 et 60 millions de morts, dont une majorité de civils."
+    },
+    {
+      "question": "Comment appelle-t-on l'extermination systématique d'environ 6 millions de Juifs par les nazis ?",
+      "options": [
+        "La Blitzkrieg",
+        "La Shoah",
+        "L'Anschluss",
+        "La Décolonisation"
+      ],
+      "correctIndex": 1,
+      "explanation": "La Shoah (catastrophe en hébreu) désigne le génocide des Juifs d'Europe par l'Allemagne nazie."
+    },
+    {
+      "question": "Quel procès juge les principaux criminels nazis en 1945-1946 ?",
+      "options": [
+        "Le procès de Versailles",
+        "Le procès de Nuremberg",
+        "Le procès de Genève",
+        "Le procès de Yalta"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le tribunal militaire international de Nuremberg définit et condamne les crimes contre l'humanité."
+    },
+    {
+      "question": "Où et quand la Charte des Nations unies est-elle signée ?",
+      "options": [
+        "À Genève en 1919",
+        "À San Francisco le 26 juin 1945",
+        "À Yalta en février 1945",
+        "À Bandoeng en 1955"
+      ],
+      "correctIndex": 1,
+      "explanation": "La Charte de l'ONU est signée le 26 juin 1945 à San Francisco par 51 États."
+    },
+    {
+      "question": "Combien de membres permanents disposent du droit de veto au Conseil de sécurité de l'ONU ?",
+      "options": [
+        "3 membres",
+        "5 membres",
+        "10 membres",
+        "15 membres"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les 5 membres permanents sont les États-Unis, la Russie (ex-URSS), le Royaume-Uni, la France et la Chine."
     }
   ],
   "fiche_memo": [
-    "1er septembre 1939 : Invasion de la Pologne par l'Allemagne et début de la guerre en Europe.",
-    "Juin-décembre 1941 : Mondialisation du conflit avec l'attaque de l'URSS et l'attaque de Pearl Harbor.",
-    "1942-1943 : Tournant de la guerre (victoires de Stalingrad, El Alamein et Midway).",
-    "6 juin 1944 : Débarquement des Alliés en Normandie (Jour J).",
-    "8 mai 1945 : Capitulation sans conditions de l'Allemagne nazie.",
-    "Août 1945 : Bombardements atomiques d'Hiroshima et Nagasaki ; capitulation du Japon le 2 septembre.",
-    "Bilan : 50 à 60 millions de morts, création de l'ONU et avènement de la bipolarisation (Guerre froide)."
+    "Causes profondes : traité de Versailles (1919), crise de 1929, montée des totalitarismes (Hitler, Mussolini, Japon), impuissance de la SDN et apaisement (Munich, 1938).",
+    "Cause immédiate : pacte germano-soviétique (23 août 1939) suivi de l'invasion de la Pologne le 1er septembre 1939.",
+    "Mondialisation en 1941 : opération Barbarossa contre l'URSS (22 juin) et attaque japonaise de Pearl Harbor (7 décembre) entraînant les États-Unis.",
+    "Tournant de 1942-1943 : victoires alliées à Midway (Pacifique), El-Alamein (Afrique du Nord) et Stalingrad (URSS).",
+    "Victoire alliée : débarquement de Normandie (6 juin 1944), de Provence (15 août 1944), capitulation allemande (8 mai 1945), bombes atomiques sur Hiroshima et Nagasaki (6 et 9 août 1945), capitulation japonaise (2 septembre 1945).",
+    "Bilan catastrophique : 50 à 60 millions de morts (majorité de civils), Shoah (6 millions de Juifs), ruine de l'Europe, déclin des empires coloniaux.",
+    "Nouvel ordre mondial : émergence des deux superpuissances (États-Unis et URSS) et procès de Nuremberg (1945-1946).",
+    "ONU (Charte de San Francisco, 26 juin 1945) : maintenir la paix, défendre les droits de l'homme et l'égalité des peuples (Assemblée générale, Conseil de sécurité à 5 membres permanents avec droit de veto)."
   ],
   "lexique": [
     {
       "terme": "Axe",
-      "definition": "Coalition militaire et politique regroupant l'Allemagne, l'Italie et le Japon pendant la Seconde Guerre mondiale."
+      "definition": "Alliance militaire regroupant principalement l'Allemagne nazie, l'Italie fasciste et l'Empire du Japon durant la Seconde Guerre mondiale."
+    },
+    {
+      "terme": "Alliés",
+      "definition": "Coalition opposée à l'Axe, formée notamment du Royaume-Uni, de l'URSS, des États-Unis, de la France libre et des forces des colonies."
     },
     {
       "terme": "Blitzkrieg",
-      "definition": "Tactique militaire allemande de 'guerre éclair' combinant aviation et divisions blindées pour surprendre et terrasser rapidement l'adversaire."
+      "definition": "Tactique militaire allemande de « guerre éclair » associant aviation et divisions blindées pour vaincre rapidement l'adversaire."
+    },
+    {
+      "terme": "Politique d'apaisement",
+      "definition": "Stratégie de concessions adoptée par la France et le Royaume-Uni face à Hitler dans les années 1930 (symbolisée par Munich en 1938) pour tenter d'éviter la guerre."
+    },
+    {
+      "terme": "Guerre totale",
+      "definition": "Conflit mobilisant toutes les ressources humaines, économiques, scientifiques et idéologiques des pays belligérants et frappant directement les populations civiles."
     },
     {
       "terme": "Shoah",
-      "definition": "Terme hébreu signifiant 'catastrophe', désignant l'extermination méthodique de six millions de Juifs par le régime nazi."
+      "definition": "Extermination systématique et planifiée d'environ 6 millions de Juifs d'Europe par l'Allemagne nazie entre 1941 et 1945."
     },
     {
-      "terme": "Pacte germano-soviétique",
-      "definition": "Traité de non-agression signé en août 1939 entre l'Allemagne nazie et l'URSS, prévoyant également le partage secret de l'Europe de l'Est."
+      "terme": "Crime contre l'humanité",
+      "definition": "Notion juridique définie lors du procès de Nuremberg (1945-1946) pour qualifier les persécutions et exterminations massives de populations civiles."
     },
     {
-      "terme": "Bipolarisation",
-      "definition": "Division du monde en deux blocs antagonistes, menés respectivement par les États-Unis et l'URSS après 1945."
+      "terme": "Droit de veto",
+      "definition": "Pouvoir dont dispose chacun des 5 membres permanents du Conseil de sécurité de l'ONU permettant de bloquer toute résolution par un seul vote négatif."
     },
     {
-      "terme": "Tirailleurs sénégalais",
-      "definition": "Corps de troupes coloniales levées par la France en Afrique subsaharienne, ayant massivement combattu lors des deux guerres mondiales."
+      "terme": "Casques bleus",
+      "definition": "Forces militaires de maintien de la paix placées sous l'autorité de l'ONU et fournies par les États membres."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Dates clés",
+      "front": "Quelles sont les dates exactes de début et de fin de la Seconde Guerre mondiale ?",
+      "back": "Début : 1er septembre 1939 (invasion de la Pologne). Fin : 8 mai 1945 en Europe (capitulation allemande) et 2 septembre 1945 en Asie (capitulation japonaise)."
+    },
+    {
+      "tag": "Causes",
+      "front": "Citez quatre causes profondes de la Seconde Guerre mondiale.",
+      "back": "Les rancœurs du traité de Versailles, la crise économique de 1929, l'expansionnisme des régimes totalitaires (Axe) et l'échec de la SDN / politique d'apaisement."
+    },
+    {
+      "tag": "Tournant",
+      "front": "Quelles sont les trois grandes batailles qui marquent le tournant de 1942-1943 ?",
+      "back": "Midway (Pacifique, juin 1942), El-Alamein (Afrique du Nord, oct.-nov. 1942) et Stalingrad (front de l'Est, février 1943)."
+    },
+    {
+      "tag": "Bilan",
+      "front": "Pourquoi la Seconde Guerre mondiale provoque-t-elle un choc moral sans précédent ?",
+      "back": "À cause de la Shoah (extermination industrielle de 6 millions de Juifs), des autres massacres nazis et de l'utilisation de la bombe atomique à Hiroshima et Nagasaki."
+    },
+    {
+      "tag": "ONU",
+      "front": "Quels sont les 5 membres permanents du Conseil de sécurité de l'ONU ?",
+      "back": "États-Unis, Russie (ex-URSS), Royaume-Uni, France et Chine. Chacun dispose d'un droit de veto."
+    },
+    {
+      "tag": "Afrique",
+      "front": "Comment la Seconde Guerre mondiale favorise-t-elle la décolonisation ?",
+      "back": "Elle affaiblit les métropoles européennes, mobilise des centaines de milliers de soldats africains qui réclament l'égalité, et aboutit à la Charte de l'ONU qui proclame le droit des peuples à disposer d'eux-mêmes."
     }
   ],
   "metadata_future": {
     "wolof_pret": false
-  },
-  "partie": "Programme officiel",
-  "resume_court": "Étude approfondie de la Seconde Guerre mondiale : de ses causes profondes et la faillite de la SDN, à son déroulement planétaire en deux phases, pour s'achever sur son lourd bilan humain et les bouleversements géopolitiques mondiaux de 1945."
+  }
 }

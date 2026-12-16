@@ -1,222 +1,440 @@
 {
   "id": "3eme-hist-07-resistances-africaines",
   "niveau": "3eme",
-  "serie": "Tronc Commun",
+  "serie": "Collège — BFEM",
   "matiere": "histoire",
   "numero_chapitre": 7,
   "titre_chapitre": "Les résistances : formes, exemples, bilan",
   "duree_heures": 4,
+  "partie": "Partie 2 : L’impérialisme en Afrique",
+  "resume_court": "Analyse complète des résistances africaines face à la conquête coloniale : formes armées, diplomatiques et pacifiques ou culturelles, figures emblématiques du Sénégal et du continent, bilan humain et causes de l’échec militaire.",
   "objectifs_pedagogiques": [
-    "Distinguer les formes de resistance : armee, diplomatique et culturelle ou religieuse",
-    "Presenter des figures majeures de resistance au Senegal, en Afrique de l'Ouest et ailleurs sur le continent",
-    "Dresser le bilan des resistances et expliquer les causes de la victoire militaire europeenne"
+    "Distinguer les différentes formes de résistance africaine : armée, diplomatique, culturelle, religieuse et populaire.",
+    "Présenter des figures majeures de la résistance armée au Sénégal (Lat Dior Diop, El Hadj Omar Tall, Aline Sitoé Diatta) et en Afrique (Samory Touré, Béhanzin, Ménélik II).",
+    "Expliquer l’originalité et la portée des résistances pacifiques et culturelles incarnées au Sénégal par Cheikh Ahmadou Bamba et El Hadj Malick Sy.",
+    "Dresser le bilan humain, économique et politique des résistances et analyser les causes structurelles de la victoire militaire européenne.",
+    "Rédiger une dissertation ou un commentaire de texte historique de niveau BFEM sur les résistances africaines."
   ],
   "prerequis": [
-    "La conference de Berlin et le partage de l'Afrique",
-    "L'imperialisme colonial europeen a la fin du XIXe siecle",
-    "La penetration francaise au Senegal avec Faidherbe"
+    "Les causes économiques, politiques et idéologiques de l’impérialisme européen au XIXe siècle.",
+    "La conférence de Berlin (1884-1885) et les principes du partage colonial de l’Afrique.",
+    "La pénétration française au Sénégal depuis les comptoirs côtiers jusqu’à l’action de Faidherbe."
+  ],
+  "diagnostic_quiz": [
+    {
+      "question": "Comment les populations africaines ont-elles réagi à la conquête coloniale européenne au XIXe siècle ?",
+      "options": [
+        "Elles ont accepté la domination sans aucune opposition.",
+        "Elles ont opposé des résistances variées : armées, diplomatiques et pacifiques.",
+        "Elles ont uniquement utilisé la voie diplomatique.",
+        "Seuls les royaumes d’Afrique du Nord ont résisté."
+      ],
+      "correctIndex": 1,
+      "explanation": "Partout sur le continent, les Africains ont opposé une résistance multiforme combinant luttes armées, négociations diplomatiques et mouvements culturels ou religieux."
+    },
+    {
+      "question": "Quelle bataille de 1886 est liée à la résistance de Lat Dior Diop au Sénégal ?",
+      "options": [
+        "La bataille d’Adoua",
+        "La bataille de Dékheulé",
+        "La bataille de Ségou",
+        "La bataille d’Abomey"
+      ],
+      "correctIndex": 1,
+      "explanation": "Lat Dior Ngoné Latyr Diop, Damel du Cayor, est tombé les armes à la main le 26 octobre 1886 à la bataille de Dékheulé."
+    },
+    {
+      "question": "Quel pays africain a réussi à vaincre militairement une puissance européenne en 1896 ?",
+      "options": [
+        "Le Dahomey",
+        "Le Cayor",
+        "L’Éthiopie",
+        "L’Empire du Wassoulou"
+      ],
+      "correctIndex": 2,
+      "explanation": "Sous la conduite de l’empereur Ménélik II, l’Éthiopie a écrasé l’armée italienne à Adoua le 1er mars 1896 et préservé son indépendance."
+    }
   ],
   "sections": [
     {
-      "titre": "1. Les resistances armees et diplomatiques",
+      "titre": "1. La résistance armée : défendre la souveraineté par les armes",
       "explication_complete": [
-        "Face a l'avancee coloniale europeenne au XIXe siecle, les populations africaines et leurs souverains ont oppose des reactions variees. L'une des reponses les plus directes et immediate fut la resistance armee. Des chefs d'etat, des souverains traditionnels et des guerriers ont pris les armes pour defendre leur souverainete territoriale, leurs routes commerciales et leur liberte politique. Cette resistance armee a pris plusieurs visages : la guerre de mouvement, la politique de la terre brulee et l'utilisation de fortifications.",
-        "Cependant, la violence des affrontements et l'inferiorite technologique des armees africaines face aux troupes coloniales dotees d'armes a feu modernes ont pousse certains dirigeants a opter pour des strategies diplomatiques. La resistance diplomatique consistait a negocier des traites de protectorat ou de commerce dans le but de gagner du temps, de diviser les ennemis europeens ou de preserver l'essentiel des structures traditionnelles sans effusion de sang immediate. Lat Dior Ngone Latyr Diop au Cayor illustre parfaitement cette double approche, alternant alliances tactiques, negociations et combats acharnes."
+        "Dès que les puissances européennes passent du simple commerce côtier à la conquête territoriale, de nombreux souverains et peuples africains choisissent la résistance armée pour défendre leur indépendance, leurs terres et leurs circuits commerciaux. Au Sénégal, El Hadj Omar Tall (1797-1864), fondateur de l’Empire toucouleur, affronte la progression française le long du fleuve Sénégal et assiège le fort de Médine en 1857 face aux troupes de Faidherbe avant de se replier vers l’Est. Dans le Cayor, Lat Dior Ngoné Latyr Diop (1842-1886), dernier grand Damel, alterne combats et manœuvres diplomatiques, puis refuse catégoriquement la construction du chemin de fer Dakar-Saint-Louis, symbole de la perte de souveraineté. Il meurt héroïquement à la bataille de Dékheulé le 26 octobre 1886. Plus tard, en Casamance, durant la Seconde Guerre mondiale, Aline Sitoé Diatta (1920-1944) incarne la résistance populaire diola contre les réquisitions de riz, l’impôt colonial et le recrutement forcé, ce qui lui vaut d’être arrêtée et déportée à Tombouctou.",
+        "À l’échelle de l’Afrique de l’Ouest, l’Almamy Samory Touré (1830-1900), fondateur de l’Empire du Wassoulou, mène pendant près de dix-huit ans la résistance militaire la plus organisée contre la France. Il met sur pied une armée permanente disciplinée, les sofas, équipée de fusils modernes achetés aux Britanniques de Sierra Leone ou fabriqués par ses propres forgerons. Face à la supériorité numérique et matérielle de l’adversaire, il invente une guerre de mouvement mobile accompagnée de la tactique de la terre brûlée, déplaçant tout son empire vers l’Est avant d’être capturé par surprise à Guélémou en 1898 et déporté au Gabon. Dans le golfe de Guinée, le roi Béhanzin du Dahomey (actuel Bénin) résiste farouchement aux troupes françaises entre 1890 et 1894, en s’appuyant notamment sur le corps d’élite des Amazones (Agoodjié), avant d’être contraint à la reddition et exilé en Martinique puis en Algérie.",
+        "La résistance armée connaît toutefois une victoire éclatante et décisive en Afrique de l’Est : celle de l’Éthiopie dirigée par le négus Ménélik II. Lorsque l’Italie tente d’imposer son protectorat en s’appuyant sur une version falsifiée du traité de Wuchale (1889), Ménélik II dénonce l’accord, réalise l’union sacrée des provinces éthiopiennes et modernise son armée grâce à l’achat d’armes à feu modernes. Le 1er mars 1896, à la bataille d’Adoua, l’armée éthiopienne inflige une défaite cuisante aux troupes italiennes. Contrainte de signer le traité d’Addis-Abeba, l’Italie reconnaît la pleine souveraineté de l’Éthiopie, qui devient un symbole majeur de fierté pour toute l’Afrique."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "La dualite des reponses",
-          "contenu": "La resistance africaine n'etait pas monolithique. Elle combinait habilement des tactiques militaires de terrain et des manœuvres diplomatiques pour ralentir la machine coloniale."
+          "titre": "Les tactiques de la résistance armée",
+          "contenu": "Les chefs militaires africains ne se sont pas contentés de batailles rangées : ils ont combiné guerre de mouvement, embuscades, fortifications (tatas), tactique de la terre brûlée (Samory Touré) et mobilisation de corps spécialisés (sofas, tiédos, Amazones du Dahomey)."
         },
         {
           "type": "EXEMPLE_RESOLU",
-          "titre": "Le cas de Lat Dior au Cayor",
-          "contenu": "Lat Dior a d'abord signe des accords avec les Francais pour preserver son pouvoir avant d'entrer en conflit ouvert lorsque le projet de construction de la ligne de chemin de fer Dakar-Saint-Louis menacait l'independance politique et economique du Cayor, culminant a la bataille de Dekhele en 1886."
+          "titre": "Pourquoi Lat Dior s’oppose-t-il au chemin de fer Dakar-Saint-Louis ?",
+          "contenu": "Pour Lat Dior, le rail n’est pas un simple moyen de transport : il traverse le cœur du Cayor, permet l’acheminement rapide des troupes françaises, impose des postes militaires le long de la voie et soumet l’économie arachidière aux maisons de commerce coloniales. Accepter le rail équivalait à signer la mort politique du Cayor."
         }
-      ]
+      ],
+      "formules": []
     },
     {
-      "titre": "2. Les resistances pacifiques, religieuses et populaires",
+      "titre": "2. La résistance diplomatique : négocier pour préserver l’essentiel",
       "explication_complete": [
-        "A cote des armes et de la diplomatie, les populations africaines ont developpe des formes de resistance pacifique, religieuse et populaire. La conquete coloniale ne remettait pas seulement en cause l'integrite territoriale, elle menacait egalement les valeurs culturelles, l'identite spirituelle et les structures sociales traditionnelles. Face a l'assimilation culturelle et a l'imposition de l'ordre colonial, la resistance s'est organisee autour des confreries religieuses et des mouvements spirituels.",
-        "Au Senegal, des figures spirituelles comme Cheikh Amadou Bamba ont incarne une resistance pacifique remarquable fondee sur le refus de la soumission culturelle et morale, le travail et l'attachement aux valeurs islamiques. De meme, les mouvements populaires de refus de l'impot, le boycott des produits europeens, l'exode des populations vers des zones inaccessibles ou le sabotage des infrastructures coloniales constituaient des armes redoutables entre les mains des paysans et des artisans."
+        "La résistance africaine ne s’est pas limitée au maniement des armes. Conscients du rapport de forces militaire défavorable, de nombreux souverains ont pratiqué une résistance diplomatique subtile afin de gagner du temps, d’éviter des destructions massives ou d’exploiter les rivalités entre puissances européennes. Cette stratégie reposait sur la signature de traités de commerce ou de paix temporaires, l’envoi d’émissaires et la recherche d’alliances tactiques.",
+        "Samory Touré illustre parfaitement cette combinaison entre diplomatie et guerre : en 1886 et 1887, il signe avec la France les traités de Kéniéba-Koura et de Bissandougou pour consolider son arrière-pays, tout en négociant avec les Britanniques de Sierra Leone afin de s’approvisionner en armes modernes. De son côté, Lat Dior signe en 1871 et 1879 des accords avec le gouverneur du Sénégal qui lui permettent de récupérer son trône du Cayor et de réorganiser son royaume, avant de rompre dès que les Français exigent la cession de terres pour le chemin de fer.",
+        "Cependant, la résistance diplomatique s’est souvent heurtée à la mauvaise foi coloniale et aux déséquilibres juridiques. Les traités étaient rédigés dans des langues européennes que les souverains africains ne maîtrisaient pas toujours, avec des traductions divergentes comme dans le cas du traité de Wuchale entre l’Éthiopie et l’Italie. Pour les puissances européennes, un traité d’amitié ou de commerce servait le plus souvent de simple étape provisoire avant l’imposition d’un protectorat ou d’une annexion pure et simple."
       ],
       "encadres": [
         {
           "type": "METHODE",
-          "titre": "Analyser une resistance pacifique",
-          "contenu": "Pour etudier une resistance pacifique, il faut identifier la menace culturelle ou religieuse initiale, analyser le mode d'action choisi (exile, refus de collaboration, enseignement alternatif) et mesurer l'impact a long terme sur la preservation de l'identite."
+          "titre": "Identifier la résistance diplomatique dans un sujet",
+          "contenu": "Ne qualifiez jamais de « soumission » un traité signé par un souverain africain sans analyser son contexte. Demandez-vous quel avantage tactique il cherchait : gagner du temps, obtenir des armes, diviser deux puissances coloniales ou épargner ses populations."
         },
         {
           "type": "ATTENTION",
-          "titre": "Nuance historique importante",
-          "contenu": "Resistance pacifique ne signifie pas absence d'impact politique. La resistance spirituelle a souvent constitue un rempart plus durable contre l'acculturation que la lutte armee ephemerisee."
+          "titre": "L’ambiguïté des traités coloniaux",
+          "contenu": "Un même texte pouvait être interprété comme un simple accord commercial par le souverain africain et comme un acte de cession de souveraineté par l’administration coloniale européenne."
         }
-      ]
+      ],
+      "formules": []
     },
     {
-      "titre": "3. Bilan et causes de l'echec militaire africain",
+      "titre": "3. Les résistances pacifiques, culturelles et religieuses",
       "explication_complete": [
-        "Malgré l'heroisme et la determination des combattants africains, la quasi-totalite du continent finit par tomber sous le joug colonial au debut du XXe siecle. Le bilan humain et materiel des resistances fut extremement lourd : destructions massives de villages, deplacement force de populations, desorganisation des circuits economiques traditionnels et pertes en vies humaines considerables parmi les souverains et les guerriers.",
-        "Plusieurs facteurs expliquent la victoire militaire europeenne. D'une part, la superiorite technologique et militaire des armees coloniales (mitrailleuses Maxim, artillerie lourde, fusils a repetition). D'autre part, la desunion politique de l'Afrique : l'absence d'un front commun et les rivalites permanentes entre royaumes voisins ont permis aux Europeens d'appliquer la celebre strategie du diviser pour regner. Enfin, l'avantage logistique des Europeens grace aux voies de communication et aux appuis exterieurs a scelle le sort des armees africaines."
+        "Lorsque la défaite militaire des royaumes traditionnels devient inévitable à la fin du XIXe siècle, la résistance change de terrain : elle devient pacifique, spirituelle, culturelle et populaire. La colonisation ne menaçait pas seulement les frontières politiques ; elle visait aussi à transformer les mentalités par la politique d’assimilation, l’école coloniale et la remise en cause des valeurs endogènes. Face à ce danger d’acculturation, les confréries religieuses et les guides spirituels jouent au Sénégal un rôle décisif de rempart identitaire.",
+        "Cheikh Ahmadou Bamba Mbacké (1853-1927), fondateur de la confrérie mouride, incarne l’une des formes les plus originales de résistance pacifique en Afrique. Il rejette la lutte armée, qu’il juge vouée à l’échec sanglant, mais refuse toute soumission morale et culturelle au colonisateur. Par la création de villages de travail et d’enseignement coranique (daaras), la valorisation de la dignité par le travail agricole et la diffusion de ses écrits (khassaïdes), il rassemble des foules considérables, notamment d’anciens guerriers du Cayor et du Baol. Inquiète de son influence, l’administration coloniale française le convoque à Saint-Louis en 1895 et le déporte au Gabon (1895-1902), puis en Mauritanie (1903-1907), avant de le placer en résidence surveillée à Diourbel. Malgré ces persécutions, son mouvement ne cesse de grandir et protège durablement la société sénégalaise contre l’assimilation.",
+        "Dans le même esprit, El Hadj Malick Sy (1855-1922), grand propagateur de la Tidjaniya au Sénégal, s’installe à Tivaouane en 1902 et fait de l’éducation islamique, de la formation de lettrés et de l’organisation de zawiya un instrument de préservation culturelle et sociale. Parallèlement, les populations rurales et urbaines pratiquent une résistance quotidienne et populaire : refus de payer l’impôt de capitation, fuite devant le recrutement militaire et le travail forcé, boycott de l’école coloniale dans un premier temps, et maintien vivant des langues, des chants et des traditions locales."
       ],
       "encadres": [
         {
           "type": "REGLE",
-          "titre": "Les causes structurelles de la defaite",
-          "contenu": "L'echec des resistances africaines resulte principalement de l'asymetrie technologique et militaire conjuguee aux divisions geopolitiques internes du continent."
+          "titre": "Le sens profond de la résistance culturelle",
+          "contenu": "La résistance pacifique et culturelle n’est pas une passivité : elle refuse l’effacement identitaire, reconstruit la cohésion sociale brisée par la conquête et prépare les consciences à la reconquête future de la liberté."
+        },
+        {
+          "type": "EXEMPLE_RESOLU",
+          "titre": "L’efficacité du modèle mouride et tidjane au Sénégal",
+          "contenu": "Alors que les royaumes traditionnels du Cayor, du Djolof et du Sine sont militairement soumis avant 1900, les foyers spirituels de Touba et de Tivaouane créent des réseaux solidaires autonomes qui échappent à l’emprise culturelle coloniale et encadrent durablement la paysannerie sénégalaise."
         }
-      ]
+      ],
+      "formules": []
+    },
+    {
+      "titre": "4. Bilan des résistances et causes de l’échec militaire africain",
+      "explication_complete": [
+        "À la veille de la Première Guerre mondiale en 1914, à l’exception de l’Éthiopie et du Liberia, presque toute l’Afrique est passée sous domination coloniale européenne. Le bilan immédiat des guerres de conquête est particulièrement lourd. Sur le plan humain, les combats, les répressions, les famines provoquées par la destruction des récoltes et les déportations de chefs causent des centaines de milliers de morts et dépeuplent des régions entières. Sur le plan politique et économique, les anciens États souverains sont démantelés, leurs dynasties destituées ou exilées, les pistes caravanières traditionnelles ruinées et les populations soumises à l’ordre colonial.",
+        "Plusieurs causes structurelles expliquent la défaite militaire des résistants africains malgré leur courage et leur génie tactique. La première est l’écrasante supériorité technologique et logistique des armées européennes : fusils à répétition à longue portée, canons de campagne, mitrailleuses Maxim capables de tirer des centaines de balles par minute, canonnières sur les fleuves, télégraphe et chemins de fer pour ravitailler les colonnes. Face à cet arsenal industriel, la plupart des armées africaines combattaient avec des armes blanches ou des fusils de traite anciens manquant souvent de munitions.",
+        "La seconde cause majeure réside dans la désunion politique de l’Afrique. Loin de former un front uni face à l’envahisseur, de nombreux royaumes et empires africains étaient divisés par des rivalités anciennes, des querelles de succession ou des conflits territoriaux. Les colonisateurs ont systématiquement appliqué la politique du « diviser pour régner », signant des alliances provisoires avec certains chefs pour écraser leurs voisins avant de les soumettre à leur tour, et recrutant des troupes auxiliaires africaines comme les tirailleurs sénégalais. Pourtant, sur le long terme, les résistances n’ont pas été vaines : elles ont ralenti la conquête, préservé la dignité des peuples et légué une mémoire patriotique qui nourrira les mouvements nationalistes et les luttes pour les indépendances après 1945."
+      ],
+      "encadres": [
+        {
+          "type": "ATTENTION",
+          "titre": "Éviter une lecture uniquement négative du bilan",
+          "contenu": "Au BFEM, ne concluez pas que les résistances ont totalement échoué. Distinguez toujours l’échec militaire à court terme (installation de la colonisation) de la réussite morale, culturelle et mémorielle à long terme (préservation de l’identité et inspiration des indépendances)."
+        },
+        {
+          "type": "METHODE",
+          "titre": "Classer les causes de l’échec militaire",
+          "contenu": "Regroupez toujours vos arguments en deux catégories claires : 1) les facteurs externes liés à la supériorité militaire, industrielle et financière de l’Europe ; 2) les facteurs internes liés aux divisions politiques, à l’absence d’alliance commune et à l’usure démographique."
+        }
+      ],
+      "formules": []
     }
   ],
   "exercices": [
     {
       "numero": 1,
       "type": "Application",
-      "titre": "Identification des formes de resistance",
-      "enonce": "Classez les actions suivantes selon qu'elles relevent de la resistance armee, diplomatique ou pacifique : 1. La signature d'un traite de commerce pour gagner du temps. 2. La charge de cavalerie de Lat Dior a Dekhele. 3. Le refus d'adherer aux valeurs d'assimilation par l'enseignement coranique.",
+      "titre": "Classer les formes de résistance africaine",
+      "enonce": "Classez chacune des actions suivantes dans la catégorie qui convient (résistance armée, résistance diplomatique ou résistance pacifique et culturelle) en justifiant brièvement votre choix : a) La bataille d’Adoua menée par Ménélik II en 1896 ; b) L’enseignement coranique et le travail dans les daaras de Cheikh Ahmadou Bamba ; c) Les traités de Kéniéba-Koura et de Bissandougou signés par Samory Touré ; d) Le refus de payer l’impôt et les réquisitions de riz mené par Aline Sitoé Diatta en Casamance.",
       "corrige_etapes": [
-        "Analyser chaque action proposee.",
-        "Associer l'action 1 a la resistance diplomatique car elle utilise la negociation.",
-        "Associer l'action 2 a la resistance armee en raison de l'affrontement militaire direct.",
-        "Associer l'action 3 a la resistance pacifique et culturelle par la preservation de l'identite."
+        "Action a) Résistance armée : Ménélik II utilise une armée régulière équipée d’armes modernes pour battre militairement l’Italie et défendre la souveraineté éthiopienne.",
+        "Action b) Résistance pacifique et culturelle : Cheikh Ahmadou Bamba rejette la violence armée mais s’oppose à l’assimilation culturelle en préservant la foi, la dignité et le travail communautaire.",
+        "Action c) Résistance diplomatique : Samory Touré négocie temporairement avec la France pour gagner du temps, consolider son empire et réorganiser ses forces.",
+        "Action d) Résistance populaire et culturelle (désobéissance civile) : Aline Sitoé Diatta mobilise les paysans diolas contre l’impôt colonial, les réquisitions de riz et l’enrôlement forcé sans recourir à une armée régulière."
       ],
       "necessite_schema": false
     },
     {
       "numero": 2,
-      "type": "Approfondissement",
-      "titre": "Analyse d'une figure de resistance au Senegal",
-      "enonce": "Redigez un paragraphe argumente montrant comment Lat Dior Ngone Latyr Diop a articule resistance armee et enjeux economiques face a l'administration coloniale francaise dans le Cayor.",
+      "type": "Application",
+      "titre": "Associer chaque figure de résistance à son espace et à son action",
+      "enonce": "Recopiez et complétez les informations pour chacun des quatre résistants suivants (territoire, puissance coloniale affrontée, fait marquant) : 1. Lat Dior Diop ; 2. Béhanzin ; 3. El Hadj Malick Sy ; 4. Samory Touré.",
       "corrige_etapes": [
-        "Introduire le personnage et son royaume (Lat Dior, Damel du Cayor).",
-        "Expliquer le contexte economique marque par le projet de construction du chemin de fer Dakar-Saint-Louis.",
-        "Montrer que ce projet menacait l'economie traditionnelle et la souverainete du Cayor.",
-        "Conclure sur le choix de la resistance armée aboutissant a la bataille de Dekhele en 1886."
+        "1. Lat Dior Diop : Royaume du Cayor (Sénégal) ; puissance affrontée : France ; fait marquant : opposition au chemin de fer Dakar-Saint-Louis et mort au combat à Dékheulé en 1886.",
+        "2. Béhanzin : Royaume du Dahomey (actuel Bénin) ; puissance affrontée : France ; fait marquant : résistance militaire farouche (1890-1894) avec le corps des Amazones avant sa capture et son exil.",
+        "3. El Hadj Malick Sy : Tivaouane (Sénégal) ; puissance affrontée : administration coloniale française ; fait marquant : résistance culturelle et religieuse par le rayonnement de la Tidjaniya et la formation d’érudits.",
+        "4. Samory Touré : Empire du Wassoulou (Guinée, Mali, Côte d’Ivoire) ; puissance affrontée : France ; fait marquant : 18 ans de lutte armée avec les sofas et la tactique de la terre brûlée jusqu’à sa capture en 1898."
       ],
       "necessite_schema": false
     },
     {
       "numero": 3,
-      "type": "Sujet_Examen",
-      "titre": "Dissertation historique : Bilan et causes des defaites africaines",
-      "enonce": "Dans un developpement structure, vous presenterez les principales formes de resistance en Afrique de l'Ouest avant d'expliquer les raisons pour lesquelles ces mouvements n'ont pu empecher la conquete coloniale.",
+      "type": "Approfondissement",
+      "titre": "Comparer deux stratégies : Lat Dior Diop et Cheikh Ahmadou Bamba",
+      "enonce": "Dans un paragraphe structuré d’une quinzaine de lignes, comparez la résistance de Lat Dior Diop et celle de Cheikh Ahmadou Bamba face à la colonisation française au Sénégal, en montrant leurs différences de méthodes mais aussi leur objectif commun.",
       "corrige_etapes": [
-        "Introduction : Definir le cadre chronologique (fin XIXe siecle), poser la problematique sur le duel entre velleites de liberte africaines et avancee coloniale, annoncer le plan (formes de resistance puis causes de l'echec).",
-        "Premiere partie : Exposer les formes de resistance (armee avec Samory Toure ou Lat Dior, diplomatique, et pacifique ou religieuse).",
-        "Seconde partie : Analyser le bilan et les causes de l'echec (superiorite technique europeenne, absence d'unite inter-etatique, divisions exploitees par les colons).",
-        "Conclusion : Resumer les apports de ces resistances qui fondent la memoire patriotique et annoncent les luttes pour les independances."
+        "Introduire les deux grandes figures sénégalaises qui incarnent deux moments et deux formes complémentaires de la résistance face à la France au XIXe siècle.",
+        "Montrer la différence de méthode : Lat Dior, Damel du Cayor, mène une résistance politique et armée (alternant diplomatie et guerre ouverte jusqu’à Dékheulé en 1886), tandis que Cheikh Ahmadou Bamba choisit la résistance pacifique, spirituelle et culturelle fondée sur le refus de la violence et la préservation de l’identité islamique.",
+        "Montrer la réaction coloniale dans les deux cas : répression militaire contre Lat Dior ; arrestation, exil au Gabon (1895-1902) et en Mauritanie contre Cheikh Ahmadou Bamba.",
+        "Conclure sur leur objectif commun : sauvegarder la dignité, l’autonomie morale et l’identité du peuple sénégalais face à l’ordre colonial."
       ],
       "necessite_schema": false
     },
     {
       "numero": 4,
-      "type": "Application",
-      "titre": "Etude comparative des strategies de resistance",
-      "enonce": "Comparez brievement la strategie militaire de Samory Toure en Afrique de l'Ouest (empirewassoulou) et la resistance pacifique incarnees par les mouvements spirituels au Senegal.",
+      "type": "Approfondissement",
+      "titre": "Expliquer l’exception éthiopienne de 1896",
+      "enonce": "Expliquez pourquoi l’Éthiopie de Ménélik II a réussi à vaincre l’Italie à Adoua en 1896 alors que la majorité des autres États africains ont été vaincus militairement.",
       "corrige_etapes": [
-        "Definir la strategie de Samory Toure basee sur l'armee permanente, la migration militaire (sofi) et la tactique de la terre brulee.",
-        "Definir la resistance spirituelle fondee sur le refus de l'acculturation et la sauvegarde des valeurs endogenes sans recours aux armes.",
-        "Mettre en evidence la difference fondamentale des moyens tout en soulignant la convergence du but final : la preservation de la dignite et de la souverainete."
+        "Souligner l’unité politique : Ménélik II parvient à rallier les grands chefs provinciaux autour d’un front national uni, évitant les divisions exploitées ailleurs par les Européens.",
+        "Mettre en avant la modernisation militaire : l’empereur importe massivement des fusils modernes et de l’artillerie, réduisant l’écart technologique habituel.",
+        "Noter l’avantage géographique et numérique : l’armée éthiopienne connaît parfaitement le terrain montagneux du Tigré et dispose d’effectifs très supérieurs aux troupes italiennes mal ravitaillées.",
+        "Conclure sur le résultat : la victoire d’Adoua (1er mars 1896) force l’Italie à reconnaître l’indépendance éthiopienne au traité d’Addis-Abeba."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 5,
+      "type": "Sujet_Examen",
+      "titre": "Dissertation BFEM : Formes et bilan des résistances africaines",
+      "enonce": "Sujet de dissertation (BFEM) : Face à l’expansion coloniale européenne à la fin du XIXe siècle, les Africains ont opposé des résistances diverses mais n’ont pu empêcher la conquête du continent. Après avoir présenté les principales formes de résistance en vous appuyant sur des exemples précis, vous expliquerez les causes de leur échec militaire et montrerez leur héritage historique.",
+      "corrige_etapes": [
+        "Introduction : Situer le contexte (partage de l’Afrique après la conférence de Berlin de 1884-1885). Poser la problématique : comment les Africains ont-ils résisté à la conquête coloniale et pourquoi cette lutte héroïque n’a-t-elle pas empêché la domination européenne ? Annoncer un plan en trois parties (formes de résistance, causes de l’échec militaire, bilan et héritage).",
+        "Partie I — Des résistances multiformes : 1) Résistance armée (Lat Dior à Dékheulé en 1886, El Hadj Omar Tall, Samory Touré dans le Wassoulou, Béhanzin au Dahomey, victoire de Ménélik II à Adoua en 1896). 2) Résistance diplomatique (traités tactiques pour gagner du temps). 3) Résistance pacifique, culturelle et populaire (Cheikh Ahmadou Bamba, El Hadj Malick Sy, Aline Sitoé Diatta).",
+        "Partie II — Les causes de l’échec militaire : 1) Supériorité technologique et logistique européenne (mitrailleuses Maxim, artillerie, chemin de fer, ressources financières). 2) Faiblesses internes africaines (divisions entre royaumes, absence de front commun, politique coloniale du « diviser pour régner », recrutement d’auxiliaires locaux).",
+        "Partie III — Bilan immédiat et héritage durable : Bilan lourd (pertes humaines, destruction des États traditionnels, exils) mais portée morale immense : frein à l’assimilation culturelle et source d’inspiration pour les mouvements nationalistes et les indépendances africaines.",
+        "Conclusion : Répondre à la problématique en rappelant la richesse des résistances et ouvrir sur l’organisation des systèmes coloniaux mis en place après la conquête."
+      ],
+      "necessite_schema": false
+    },
+    {
+      "numero": 6,
+      "type": "Sujet_Examen",
+      "titre": "Commentaire de texte historique BFEM : La détermination de Lat Dior",
+      "enonce": "Texte : « Tant que je vivrai, soyez assuré que je m’opposerai de toutes mes forces à la construction de ce chemin de fer. Si vous voulez le construire, il faudra passer sur mon cadavre. Le Cayor m’appartient et je ne peux accepter que des étrangers y tracent une route qui ruinerait mon autorité et livrerait mon peuple à la servitude. » (Propos attribués à Lat Dior Ngoné Latyr Diop, Damel du Cayor, vers 1882-1883). Questions : 1) Présentez le document (nature, auteur, contexte historique). 2) Relevez dans le texte les raisons pour lesquelles Lat Dior refuse le chemin de fer Dakar-Saint-Louis. 3) Expliquez quelle a été l’issue de ce conflit en 1886 et quelle place occupe Lat Dior dans la mémoire sénégalaise.",
+      "corrige_etapes": [
+        "Question 1 (Présentation) : Il s’agit d’une déclaration politique (discours rapporté) attribuée à Lat Dior Ngoné Latyr Diop, Damel du Cayor (Sénégal), prononcée au début des années 1880. Le contexte est celui de la pénétration coloniale française au Sénégal et du projet de construction de la ligne de chemin de fer Dakar-Saint-Louis inaugurée en 1885.",
+        "Question 2 (Analyse du texte) : Lat Dior avance deux raisons majeures : une raison politique (le rail ruinerait son autorité souveraine : « Le Cayor m’appartient ») et une raison économique et sociale (il livrerait son peuple à la domination coloniale : « livrerait mon peuple à la servitude »). Le ton (« passer sur mon cadavre ») montre une détermination sans compromis.",
+        "Question 3 (Connaissances et portée) : Après avoir été chassé du trône et avoir mené une guérilla acharnée, Lat Dior livre son ultime combat à la bataille de Dékheulé le 26 octobre 1886, où il meurt les armes à la main. Dans la mémoire nationale sénégalaise, il demeure le symbole suprême du refus de la servitude et du patriotisme."
       ],
       "necessite_schema": false
     }
   ],
   "quiz": [
     {
-      "question": "Quelle bataille marque la mort au combat de Lat Dior en 1886 ?",
+      "question": "En quelle année Lat Dior Diop trouve-t-il la mort à la bataille de Dékheulé ?",
       "options": [
-        "La bataille de Guilé",
-        "La bataille de Dekhele",
-        "La bataille de Logone",
-        "La bataille de Dandé"
-      ],
-      "correctIndex": 1,
-      "explanation": "Lat Dior trouve la mort a la bataille de Dekhele le 26 octobre 1886 face aux troupes coloniales francaises."
-    },
-    {
-      "question": "Quel souverain ouest-africain a dirige un vaste empire et mene une longue resistance armee contre les Francais avant d'etre capture en 1898 ?",
-      "options": [
-        "Behanzin du Dahomey",
-        "El Hadj Omar Tall",
-        "Samory Toure",
-        "Bawku"
+        "1857",
+        "1876",
+        "1886",
+        "1898"
       ],
       "correctIndex": 2,
-      "explanation": "Samory Toure a fonde l'Empirewassoulou et a mene une resistance armee methodique et prolongee contre la penetration francaise."
+      "explanation": "Lat Dior meurt au combat le 26 octobre 1886 à Dékheulé face aux troupes coloniales françaises."
     },
     {
-      "question": "Qu'appelle-t-on resistance diplomatique ?",
+      "question": "Quel ouvrage colonial a provoqué la rupture définitive entre Lat Dior et la France ?",
       "options": [
-        "Une guerre menee uniquement avec des canons",
-        "L'utilisation de negociations, de traites et d'alliances tactiques pour freiner le colonisateur",
-        "L'exil volontaire des populations",
-        "Le boycott total des monnaies europeennes"
+        "Le port de Ziguinchor",
+        "Le chemin de fer Dakar-Saint-Louis",
+        "Le pont Faidherbe",
+        "Le barrage de Diama"
       ],
       "correctIndex": 1,
-      "explanation": "La resistance diplomatique consiste a utiliser le droit, les negociations et les traites pour preserver sa souverainete ou gagner du temps."
+      "explanation": "Lat Dior a refusé la traversée du Cayor par le chemin de fer Dakar-Saint-Louis, qu’il considérait comme la fin de son indépendance."
     },
     {
-      "question": "Quelle est la principale cause technique de l'echec des resistances militaires africaines ?",
+      "question": "Quel fort français El Hadj Omar Tall a-t-il assiégé en 1857 sur le fleuve Sénégal ?",
       "options": [
-        "Le manque de courage des guerriers africains",
-        "L'inferiorite numerique absolue des Africains",
-        "La superiorite des armements et de la technologie militaire europeenne",
-        "L'absence totale de chefs militaires"
+        "Le fort de Gorée",
+        "Le fort de Médine",
+        "Le fort de Rufisque",
+        "Le fort de Podor"
+      ],
+      "correctIndex": 1,
+      "explanation": "En 1857, El Hadj Omar Tall assiège le fort de Médine défendu par Paul Holle avant l’arrivée des renforts de Faidherbe."
+    },
+    {
+      "question": "Comment appelait-on les soldats de l’armée professionnelle de Samory Touré ?",
+      "options": [
+        "Les cipayes",
+        "Les sofas",
+        "Les spahis",
+        "Les janissaires"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les sofas constituaient l’armée disciplinée et mobile de l’Empire du Wassoulou dirigé par Samory Touré."
+    },
+    {
+      "question": "Quelle tactique militaire Samory Touré utilisait-il lors de ses replis devant l’armée française ?",
+      "options": [
+        "La guerre navale",
+        "La tactique de la terre brûlée",
+        "Le blocus maritime",
+        "La guerre de tranchées"
+      ],
+      "correctIndex": 1,
+      "explanation": "La tactique de la terre brûlée consistait à détruire les vivres et les villages avant de se replier pour priver l’armée française de ravitaillement."
+    },
+    {
+      "question": "Quel souverain du Dahomey a résisté à la France entre 1890 et 1894 avec l’appui des Amazones ?",
+      "options": [
+        "Ménélik II",
+        "Alboury Ndiaye",
+        "Béhanzin",
+        "Rabah"
       ],
       "correctIndex": 2,
-      "explanation": "Les armees europeennes disposaient d'armes modernes perfectionnees (mitrailleuses, artillerie) face a des armements africains souvent traditionnels."
+      "explanation": "Le roi Béhanzin du Dahomey a opposé une résistance acharnée aux troupes françaises avant d’être capturé et exilé."
     },
     {
-      "question": "Quel role ont joue les divisions politiques en Afrique face aux conquerants ?",
+      "question": "Quelle bataille du 1er mars 1896 consacre la victoire de l’Éthiopie sur l’Italie ?",
       "options": [
-        "Elles ont renforce l'unite continentale",
-        "Elles ont permis aux Europeens d'appliquer la politique du diviser pour regner",
-        "Elles ont arrete la progression coloniale",
-        "Elles ont cree une alliance militaire indestructible"
+        "Dékheulé",
+        "Adoua",
+        "Médine",
+        "Guélémou"
       ],
       "correctIndex": 1,
-      "explanation": "Les rivalites entre royaumes africains ont ete habilement exploitees par les colonisateurs pour battre les adversaires les uns apres les autres."
+      "explanation": "À Adoua, l’empereur Ménélik II bat l’armée italienne et garantit l’indépendance de l’Éthiopie."
+    },
+    {
+      "question": "Dans quelle région du Sénégal Aline Sitoé Diatta a-t-elle mené sa résistance populaire ?",
+      "options": [
+        "Le Fouta",
+        "Le Cayor",
+        "La Casamance",
+        "Le Djolof"
+      ],
+      "correctIndex": 2,
+      "explanation": "Aline Sitoé Diatta a mobilisé les populations de Casamance contre les réquisitions de riz, l’impôt et l’enrôlement forcé."
+    },
+    {
+      "question": "Vers quel pays Cheikh Ahmadou Bamba a-t-il été déporté par l’administration coloniale de 1895 à 1902 ?",
+      "options": [
+        "L’Algérie",
+        "Le Gabon",
+        "Madagascar",
+        "La Martinique"
+      ],
+      "correctIndex": 1,
+      "explanation": "Cheikh Ahmadou Bamba a été exilé au Gabon pendant sept ans (1895-1902) en raison de son immense influence morale."
+    },
+    {
+      "question": "Quelle ville sénégalaise est devenue le grand foyer spirituel et éducatif d’El Hadj Malick Sy à partir de 1902 ?",
+      "options": [
+        "Kaolack",
+        "Tivaouane",
+        "Ziguinchor",
+        "Tambacounda"
+      ],
+      "correctIndex": 1,
+      "explanation": "El Hadj Malick Sy s’est installé à Tivaouane en 1902 et en a fait un grand centre de rayonnement de la Tidjaniya."
+    },
+    {
+      "question": "Quelle arme industrielle européenne a particulièrement pesé dans l’écrasement des armées africaines ?",
+      "options": [
+        "La mitrailleuse Maxim et l’artillerie moderne",
+        "La catapulte",
+        "L’arc long",
+        "Le char blindé"
+      ],
+      "correctIndex": 0,
+      "explanation": "Les fusils à répétition, l’artillerie de campagne et la mitrailleuse Maxim ont donné un avantage décisif aux colonnes coloniales."
+    },
+    {
+      "question": "Quelle faiblesse politique interne a facilité la conquête coloniale de l’Afrique ?",
+      "options": [
+        "L’existence d’une armée africaine unique",
+        "Les rivalités entre royaumes exploitées par la politique du « diviser pour régner »",
+        "L’absence de dirigeants africains",
+        "Le refus total du commerce"
+      ],
+      "correctIndex": 1,
+      "explanation": "Les divisions et guerres entre États africains ont permis aux puissances européennes de conclure des alliances tactiques pour les vaincre séparément."
     }
   ],
   "fiche_memo": [
-    "Les resistances africaines s'articulent autour de trois formes principales : armee, diplomatique et pacifique/religieuse.",
-    "Lat Dior au Cayor a combine negociation et guerre ouverte, illustree par la bataille de Dekhele en 1886.",
-    "Samory Toure a symbolise la resistance armee de grande envergure en Afrique de l'Ouest grace a son empire organise.",
-    "La resistance pacifique et culturelle a permis de preserver l'identite et les valeurs spirituelles face a l'assimilation.",
-    "L'echec militaire africain s'explique par l'asymetrie technologique et la desunion politique du continent.",
-    "Le bilan des conquetes coloniales fut lourd en vies humaines et en destructions economiques et sociales."
+    "Trois grandes formes de résistance : armée (guerre ouverte), diplomatique (traités tactiques) et pacifique/culturelle (confréries, refus de l’assimilation, désobéissance civile).",
+    "Sénégal — Résistances armées et populaires : El Hadj Omar Tall (siège de Médine, 1857), Lat Dior Diop (refus du rail, bataille de Dékheulé, 26 octobre 1886), Aline Sitoé Diatta (Casamance, déportée à Tombouctou).",
+    "Afrique — Grandes figures armées : Samory Touré (Empire du Wassoulou, sofas, terre brûlée, capturé en 1898), Béhanzin (Dahomey, Amazones, 1890-1894).",
+    "Exception victorieuse : Ménélik II bat l’Italie à Adoua le 1er mars 1896 et sauvegarde l’indépendance de l’Éthiopie.",
+    "Sénégal — Résistances pacifiques et culturelles : Cheikh Ahmadou Bamba (Mouridisme, exil au Gabon 1895-1902) et El Hadj Malick Sy (Tidjaniya, Tivaouane 1902).",
+    "Causes de l’échec militaire : supériorité technologique et logistique européenne + désunion politique africaine (« diviser pour régner »).",
+    "Bilan : lourdes pertes humaines et perte de souveraineté à court terme, mais sauvegarde de la dignité culturelle et source d’inspiration pour les indépendances."
   ],
   "lexique": [
     {
-      "terme": "Imperialisme",
-      "definition": "Politique d'expansion et de domination d'un Etat sur d'autres territoires ou peuples."
+      "terme": "Résistance armée",
+      "definition": "Lutte militaire directe menée par des États ou des peuples pour repousser l’invasion coloniale."
     },
     {
-      "terme": "Protectorat",
-      "definition": "Forme de domination coloniale ou un Etat conserve une autorite interieure theorique sous le controle d'une puissance tutrice."
+      "terme": "Résistance diplomatique",
+      "definition": "Stratégie utilisant les traités, négociations et alliances pour freiner le colonisateur ou gagner du temps."
     },
     {
-      "terme": "Resistance armee",
-      "definition": "Forme de lutte fondee sur l'affrontement militaire direct contre l'armee d'invasion."
+      "terme": "Résistance pacifique et culturelle",
+      "definition": "Opposition non violente visant à préserver l’identité, la religion, les valeurs et la cohésion sociale contre l’assimilation."
     },
     {
-      "terme": "Resistance pacifique",
-      "definition": "Mouvement de refus de la domination coloniale sans recours a la violence armee, souvent base sur la culture ou la spiritualite."
+      "terme": "Damel",
+      "definition": "Titre porté par le souverain du royaume du Cayor au Sénégal."
     },
     {
-      "terme": "Terre brulee",
-      "definition": "Tactique militaire consistant a detruire toutes les ressources pouvant servir a l'ennemi lors d'une retraite ou d'une avancee."
+      "terme": "Sofas",
+      "definition": "Guerriers professionnels formant l’armée permanente et disciplinée de l’Almamy Samory Touré."
     },
     {
-      "terme": "Assimilation",
-      "definition": "Politique coloniale visant a imposer la culture, la langue et les lois de la metropole aux populations colonisees."
+      "terme": "Terre brûlée",
+      "definition": "Tactique militaire consistant à détruire les récoltes et les abris lors d’un repli pour priver l’ennemi de ravitaillement."
+    },
+    {
+      "terme": "Acculturation",
+      "definition": "Processus par lequel un peuple perd progressivement ses valeurs et repères culturels sous la domination d’une culture étrangère."
+    },
+    {
+      "terme": "Diviser pour régner",
+      "definition": "Stratégie coloniale consistant à exploiter les rivalités entre royaumes ou groupes voisins pour les soumettre plus facilement."
+    },
+    {
+      "terme": "Déportation",
+      "definition": "Exil forcé imposé par l’administration coloniale à un chef résistant loin de son territoire pour briser son influence."
+    }
+  ],
+  "flashcards": [
+    {
+      "tag": "Date clé",
+      "front": "Que s’est-il passé le 26 octobre 1886 au Sénégal ?",
+      "back": "La bataille de Dékheulé, où Lat Dior Ngoné Latyr Diop, Damel du Cayor, est mort les armes à la main contre les troupes coloniales françaises."
+    },
+    {
+      "tag": "Exception africaine",
+      "front": "Quel événement du 1er mars 1896 prouve qu’une victoire militaire africaine était possible ?",
+      "back": "La victoire de l’empereur Ménélik II à la bataille d’Adoua contre l’Italie, qui garantit l’indépendance de l’Éthiopie."
+    },
+    {
+      "tag": "Résistance armée",
+      "front": "Quelles étaient les deux forces de la stratégie militaire de Samory Touré ?",
+      "back": "Une armée permanente moderne (les sofas) et une guerre de mouvement mobile appuyée sur la tactique de la terre brûlée."
+    },
+    {
+      "tag": "Résistance pacifique",
+      "front": "Comment Cheikh Ahmadou Bamba et El Hadj Malick Sy ont-ils résisté à la colonisation ?",
+      "back": "Par la résistance pacifique, spirituelle et culturelle : enseignement islamique, travail communautaire, sauvegarde de la dignité et refus de l’assimilation."
+    },
+    {
+      "tag": "Casamance",
+      "front": "Contre quoi Aline Sitoé Diatta a-t-elle mobilisé les populations de Casamance ?",
+      "back": "Contre les réquisitions de riz, l’impôt colonial, la monoculture imposée et le recrutement forcé durant la Seconde Guerre mondiale."
+    },
+    {
+      "tag": "Bilan BFEM",
+      "front": "Quelles sont les deux grandes causes structurelles de la défaite militaire africaine ?",
+      "back": "1) La supériorité technologique et logistique européenne (mitrailleuses, artillerie, rail) ; 2) La désunion politique africaine exploitée par le « diviser pour régner »."
     }
   ],
   "metadata_future": {
     "wolof_pret": false
-  },
-  "partie": "Programme officiel",
-  "resume_court": "Etude approfondie des resistances africaines face a la penetration coloniale : formes armees, diplomatiques et pacifiques, figures emblematiques et causes structurelles de la defaite militaire."
+  }
 }
